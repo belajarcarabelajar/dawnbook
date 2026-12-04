@@ -32,7 +32,7 @@ Jepang juga tidak lagi sendirian di panggung ini. Korea mencatat ekspor konten t
 
 ### Gaya Gambar yang Ditiru Mesin
 
-Tantangan terbaru datang dari kecerdasan buatan. OpenAI meluncurkan Sora 2 pada 30 September 2025. Menteri Digital Masaaki Taira, seperti diberitakan *Japan Times*, menyatakan bahwa pemerintah meminta OpenAI beralih ke sistem *opt-in*, yaitu karya hanya dipakai bila pemiliknya mengizinkan, sekaligus membuat cara untuk membayar pemegang hak. Pada 27 Oktober 2025, CODA mengirim surat kepada OpenAI yang meminta agar konten milik anggotanya tidak dipakai untuk melatih model tanpa izin.
+Tantangan terbaru datang dari kecerdasan buatan. OpenAI meluncurkan Sora 2 pada 30 September 2025. Menteri Digital Masaaki Taira menyatakan bahwa pemerintah meminta OpenAI beralih ke sistem *opt-in*, yaitu karya hanya dipakai bila pemiliknya mengizinkan, sekaligus membuat cara untuk membayar pemegang hak. Pada 27 Oktober 2025, CODA mengirim surat kepada OpenAI yang meminta agar konten milik anggotanya tidak dipakai untuk melatih model tanpa izin.
 
 Persoalan ini berakar di tempat yang sama dengan soal upah tadi. Gaya visual yang dikenali dunia dibangun oleh tangan para animator. Bila mesin bisa menirunya tanpa izin dan tanpa bayaran, orang-orang yang paling sedikit dibayar kembali menjadi pihak yang paling dirugikan.
 

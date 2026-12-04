@@ -30,7 +30,7 @@ Yang kedua Netflix, layanan yang tidak lahir dari dunia anime. Pada 7 Juli 2025,
 
 Layar bioskop menceritakan pergeseran yang sama, kali ini lewat dua film dari satu waralaba. *Demon Slayer Mugen Train* tayang di Jepang pada 16 Oktober 2020 dan, setelah 73 hari, menjadi film terlaris sepanjang masa di Jepang. Ia menggeser *Spirited Away*, yang memegang rekor itu selama 19 tahun, dan menjadi film pertama yang melewati 40 miliar yen di negerinya sendiri.
 
-Kelanjutannya, *Demon Slayer Infinity Castle*, mengukur rekornya dengan penggaris yang berbeda. Menurut pengumuman Aniplex yang diberitakan Asahi Shimbun, film ini meraup 106,3 miliar yen di seluruh dunia per 16 November 2025, menjadikannya film Jepang pertama yang melewati 100 miliar yen secara global. Bagian Jepang 37,9 miliar yen. Sisanya, lebih dari separuh, datang dari peredaran di 157 negara dan wilayah. Rekor pertama dicatat di loket Jepang. Rekor kedua sebagian besar dibayar oleh penonton di luar Jepang.
+Kelanjutannya, *Demon Slayer Infinity Castle*, mengukur rekornya dengan penggaris yang berbeda. Menurut pengumuman Aniplex, film ini meraup 106,3 miliar yen di seluruh dunia per 16 November 2025, menjadikannya film Jepang pertama yang melewati 100 miliar yen secara global. Bagian Jepang 37,9 miliar yen. Sisanya, lebih dari separuh, datang dari peredaran di 157 negara dan wilayah. Rekor pertama dicatat di loket Jepang. Rekor kedua sebagian besar dibayar oleh penonton di luar Jepang.
 
 Pengakuan juga datang dari panggung yang lebih bergengsi. *Spirited Away* memenangi Oscar untuk Film Animasi Terbaik pada 2003, dan *The Boy and the Heron* meraih penghargaan yang sama pada 2024. Dua malam itu mengapit masa ketika pasar luar negeri bergeser dari tepi ke tengah.
 
