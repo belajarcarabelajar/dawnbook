@@ -14,13 +14,13 @@ Bagi pemerintah daerah, tamu semacam ini membuka peluang. Mereka datang dengan a
 
 ### Peta Delapan Puluh Delapan Titik
 
-Kebiasaan yang spontan itu lama-lama diberi bentuk resmi. Anime Tourism Association (Asosiasi Pariwisata Anime) didirikan pada September 2016, dan [Travel Voice](https://www.travelvoice.jp/20170826-95799) melaporkan bahwa asosiasi ini mengumumkan daftar pertamanya, "88 Japanese Anime Spots" edisi 2018, pada 26 Agustus 2017. Kuki, kota yang dikenal penggemar *Lucky Star*, masuk daftar itu, begitu pula Hida, yang terkait dengan *Kimi no Na wa*.
+Kebiasaan yang spontan itu lama-lama diberi bentuk resmi. Anime Tourism Association (Asosiasi Pariwisata Anime) didirikan pada September 2016, dan Travel Voice melaporkan bahwa asosiasi ini mengumumkan daftar pertamanya, "88 Japanese Anime Spots" edisi 2018, pada 26 Agustus 2017. Kuki, kota yang dikenal penggemar *Lucky Star*, masuk daftar itu, begitu pula Hida, yang terkait dengan *Kimi no Na wa*.
 
 Daftar seperti ini bisa kamu tuntaskan satu per satu sebagai rencana kunjungan. Situs resmi asosiasi itu menunjukkan daftarnya masih diperbarui, dan pemungutan suara untuk edisi 2027 ditutup pada 20 September 2026.
 
 ### Berapa Wisatawan Datang karena Anime
 
-Semua ini berlangsung di tengah lonjakan kunjungan asing ke Jepang. Data final JNTO (Organisasi Pariwisata Nasional Jepang) mencatat 36.870.148 wisatawan mancanegara pada 2024, dan perkiraan untuk 2025 sekitar 42.683.600 orang. Untuk 2025, menurut [nippon.com](https://www.nippon.com/en/japan-data/h02673/), belanja wisatawan mencapai 9,5 triliun yen, dan pemerintah memasang target 60 juta pengunjung dengan belanja 15 triliun yen pada 2030.
+Semua ini berlangsung di tengah lonjakan kunjungan asing ke Jepang. Data final JNTO (Organisasi Pariwisata Nasional Jepang) mencatat 36.870.148 wisatawan mancanegara pada 2024, dan perkiraan untuk 2025 sekitar 42.683.600 orang. Untuk 2025, menurut nippon.com, belanja wisatawan mencapai 9,5 triliun yen, dan pemerintah memasang target 60 juta pengunjung dengan belanja 15 triliun yen pada 2030.
 
 Angka sebesar itu mudah menggoda, jadi pegang satu batasnya. Tidak ada sumber yang menyebut berapa bagian dari tamu itu datang karena anime. Data itu memperlihatkan besarnya arus tanpa menjelaskan alasan tiap orang berangkat. Meski begitu, pemerintah jelas melihat kaitannya. Lewat program J-LOD, Kementerian Ekonomi, Perdagangan, dan Industri (METI) bersama pelaksananya, VIPO, membiayai sebagian ongkos lokalisasi dan promosi konten Jepang untuk rilis luar negeri. Harapannya, "demam Jepang" di luar negeri ikut mengangkat industri terkait dan kunjungan wisata ke Jepang.
 
@@ -34,7 +34,7 @@ Bedanya, taman dan museum dirancang untuk menampung pengunjung. Ada tiket, jalur
 
 Kembali ke Kamakura. Kerumunan di perlintasan itu makin besar setelah film *Slam Dunk* dirilis pada Desember 2022. Padahal tempat itu jalur kereta dan jalan yang dipakai warga setiap hari. Inilah wajah lain wisata anime yang sering disebut *overtourism*. Kota menerima tamu sekaligus menanggung beban yang tidak tercatat dalam angka belanja.
 
-Kamakura memilih mengatur arus tanpa melarang, supaya daya tarik sebuah cerita tidak berubah menjadi gangguan. Pada pertengahan Desember 2025, seperti dilaporkan [Asahi Shimbun](https://www.asahi.com/ajw/articles/16224812), kota itu memasang 12 kamera berbasis AI di dekat Stasiun Kamakura-Koko-mae, bagian dari uji coba Badan Pariwisata Jepang dengan anggaran hingga 6 juta yen. Kota juga menyediakan area foto khusus di Taman Koshigoe Rakko, supaya penggemar tetap bisa memotret tanpa memenuhi perlintasan.
+Kamakura memilih mengatur arus tanpa melarang, supaya daya tarik sebuah cerita tidak berubah menjadi gangguan. *Asahi Shimbun* melaporkan bahwa pada pertengahan Desember 2025 kota itu memasang 12 kamera berbasis AI di dekat Stasiun Kamakura-Koko-mae, bagian dari uji coba Badan Pariwisata Jepang dengan anggaran hingga 6 juta yen. Kota juga menyediakan area foto khusus di Taman Koshigoe Rakko, supaya penggemar tetap bisa memotret tanpa memenuhi perlintasan.
 
 ### Gagasan Utama
 

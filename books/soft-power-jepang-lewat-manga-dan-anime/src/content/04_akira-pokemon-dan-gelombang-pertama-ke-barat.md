@@ -6,7 +6,7 @@ Anime sebenarnya sudah lama hadir di sana, karena Astro Boy tayang di stasiun TV
 
 ### Akira di Bioskop Seni Amerika
 
-Sekitar sebelas tahun sebelum Pokémon, jalan pertama sudah dibuka dari arah yang sama sekali berbeda. *Akira* tayang di Jepang pada 16 Juli 1988 dengan anggaran lebih dari 1 miliar yen, angka terbesar untuk film anime sampai saat itu, seperti dicatat [liputan khusus Japan Times](https://features.japantimes.co.jp/akira-new/). Di Amerika Serikat, film ini tayang perdana pada 25 Desember 1989 lewat Streamline Pictures, lalu beredar terbatas sepanjang 1990. Mula-mula ia diputar di beberapa kota, kemudian menyebar ke jaringan bioskop *arthouse* yang lebih luas.
+Sekitar sebelas tahun sebelum Pokémon, jalan pertama sudah dibuka dari arah yang sama sekali berbeda. *Akira* tayang di Jepang pada 16 Juli 1988 dengan anggaran lebih dari 1 miliar yen, angka terbesar untuk film anime sampai saat itu menurut liputan khusus Japan Times. Di Amerika Serikat, film ini tayang perdana pada 25 Desember 1989 lewat Streamline Pictures, lalu beredar terbatas sepanjang 1990. Mula-mula ia diputar di beberapa kota, kemudian menyebar ke jaringan bioskop *arthouse* yang lebih luas.
 
 Jalur peredaran itu penting. Di bioskop *arthouse*, *Akira* bersanding dengan film seni, jauh dari deretan film keluarga. Japan Times menilai film ini membantu memicu apresiasi terhadap anime di Barat, dan British Film Institute (BFI) menggambarkannya sebagai film yang mengirim gelombang kejut ke dunia film, di Jepang maupun di Barat.
 
@@ -14,7 +14,7 @@ Inggris merasakannya lewat rak video. Helen McCarthy, yang dikutip Japan Times, 
 
 ### Pokémon di Televisi Amerika
 
-Jalur kedua dibuka oleh sesuatu yang ramah anak. Di Jepang, *Pokémon* sudah menempuh rantai yang kamu lihat di bab 3, dari gim pertama pada 27 Februari 1996, serial televisi pada 1997, sampai film layar lebar pada 1998. Menurut [sejarah resmi The Pokémon Company](https://corporate.pokemon.co.jp/en/aboutus/history/), animenya mulai tayang di AS pada September 1998 di 111 stasiun televisi, pada tahun yang sama dengan peluncuran gim *Red* dan *Blue* di sana. Setahun kemudian, pada November 1999, filmnya mencetak angka box office yang kamu baca di awal bab.
+Jalur kedua dibuka oleh sesuatu yang ramah anak. Di Jepang, *Pokémon* sudah menempuh rantai yang kamu lihat di bab 3, dari gim pertama pada 27 Februari 1996, serial televisi pada 1997, sampai film layar lebar pada 1998. Menurut sejarah resmi The Pokémon Company, animenya mulai tayang di AS pada September 1998 di 111 stasiun televisi, pada tahun yang sama dengan peluncuran gim *Red* dan *Blue* di sana. Setahun kemudian, pada November 1999, filmnya mencetak angka box office yang kamu baca di awal bab.
 
 Gim, serial, dan film itu tidak datang sendiri-sendiri. Ketiganya tiba berdekatan dan kemungkinan saling mendorong. Anak yang menonton serialnya ingin memainkan gimnya, dan anak yang memainkan gimnya ikut antre di bioskop. Pola waralaba lintas media yang matang di Jepang kala itu mulai bekerja di pasar luar negeri.
 

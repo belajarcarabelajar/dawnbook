@@ -14,7 +14,7 @@ Air juga elemen perpindahan. Ia bergerak dari satu tempat ke tempat lain, dan to
 
 Sungai bergerak satu arah dan tidak pernah kembali ke hulu. Karena itu banyak pembaca menangkapnya sebagai gambaran waktu dan perubahan yang tidak berhenti. Menyeberangi sungai sering dibaca sebagai peralihan dari satu masa hidup ke masa berikutnya, misalnya dari kanak-kanak menuju dewasa.
 
-Mitologi Yunani memberi versi yang lebih muram. [Styx](https://www.theoi.com/Khthonios/PotamosStyx.html) adalah salah satu sungai yang mengelilingi dunia orang mati, dan arwah diseberangkan oleh Charon. Di sana sungai menjadi ambang. Siapa yang sudah menyeberang tidak lagi berada di dunia yang sama.
+Mitologi Yunani memberi versi yang lebih muram. Styx adalah salah satu sungai yang mengelilingi dunia orang mati, dan arwah diseberangkan oleh Charon. Di sana sungai menjadi ambang. Siapa yang sudah menyeberang tidak lagi berada di dunia yang sama.
 
 Tepi sungai karena itu menjadi tempat yang tegang. Tokoh yang berdiri di sana mirip orang yang sedang menimbang keputusan besar. Begitu kakinya masuk ke air, arus akan membawanya ke tempat yang tidak sepenuhnya bisa ia tebak. Sikapnya terhadap arus pun ikut bercerita. Melawan arus sering dibaca sebagai pemberontakan, sedangkan membiarkan diri hanyut bisa dibaca sebagai kepasrahan pada takdir.
 
@@ -24,7 +24,7 @@ Kalau sungai terasa seperti perjalanan, laut terasa seperti ujungnya, atau seper
 
 Banyak pembaca membayangkan pikiran manusia sebagai samudra. Permukaannya bisa tenang dan memantulkan cahaya matahari, dan bagian itu sering disamakan dengan kesadaran. Di bawahnya ada arus tersembunyi, tekanan yang berat, dan makhluk asing yang tidak pernah naik ke atas. Dalam bacaan semacam ini, kedalaman yang gelap mewakili sisi batin yang terpendam, seperti luka lama, keinginan yang dirahasiakan, dan naluri purba.
 
-Laut juga bisa berarti sepi yang luas atau kebebasan dari aturan di darat. Santiago yang mendayung seorang diri ke Arus Teluk dalam [The Old Man and the Sea](https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780684801223) karya Hemingway memberi rasa sepi itu, dan novelnya akan kita baca lebih dekat di bab 12. Coba ingat adegan patah hati yang pernah kamu temui di tepi pantai. Apakah debur ombak yang berulang itu terdengar seperti detak jantung, atau cakrawala yang tak berujung membuat masalah tokohnya tampak kecil?
+Laut juga bisa berarti sepi yang luas atau kebebasan dari aturan di darat. Santiago yang mendayung seorang diri ke Arus Teluk dalam The Old Man and the Sea karya Hemingway memberi rasa sepi itu, dan novelnya akan kita baca lebih dekat di bab 12. Coba ingat adegan patah hati yang pernah kamu temui di tepi pantai. Apakah debur ombak yang berulang itu terdengar seperti detak jantung, atau cakrawala yang tak berujung membuat masalah tokohnya tampak kecil?
 
 ### Hujan yang Membilas Tokoh
 

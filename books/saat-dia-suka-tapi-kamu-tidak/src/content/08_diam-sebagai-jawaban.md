@@ -6,7 +6,7 @@ Bab ini membahas diam sebagai cara mengakhiri kontak. Seberapa sering hal itu te
 
 ### Seberapa Sering Orang Menghilang Tanpa Kabar
 
-Angka di pembuka berasal dari [Freedman dan rekan (2019)](https://doi.org/10.1177/0265407517748791), yang mengumpulkan sampel daring di Amerika Serikat. Pada studi pertama dengan 554 peserta, 25,3% pernah di-*ghosting* oleh pasangan romantis dan 21,7% pernah melakukannya.
+Angka di pembuka berasal dari Freedman dan rekan (2019), yang mengumpulkan sampel daring di Amerika Serikat. Pada studi pertama dengan 554 peserta, 25,3% pernah di-*ghosting* oleh pasangan romantis dan 21,7% pernah melakukannya.
 
 Pertemanan ternyata juga tidak luput. Di studi kedua mereka, dengan 747 peserta, 38,6% pernah di-*ghosting* oleh teman, dan 31,7% pernah melakukannya kepada teman.
 
@@ -14,25 +14,25 @@ Penelitian yang sama juga melihat keyakinan orang tentang hubungan. Keyakinan *d
 
 ### Dua Peran Ghosting yang Sama-sama Dialami
 
-Dalam studi kualitatif [LeFebvre dan rekan (2019)](https://doi.org/10.1177/0276236618820519) terhadap 99 orang dewasa muda, sebagian besar peserta pernah berada di kedua posisi, sebagai orang yang menghilang dan sebagai orang yang ditinggal menghilang. Judul penelitian itu menyebut *ghosting* sebagai strategi "menghilang" untuk mengakhiri hubungan secara digital.
+Dalam studi kualitatif LeFebvre dan rekan (2019) terhadap 99 orang dewasa muda, sebagian besar peserta pernah berada di kedua posisi, sebagai orang yang menghilang dan sebagai orang yang ditinggal menghilang. Judul penelitian itu menyebut *ghosting* sebagai strategi "menghilang" untuk mengakhiri hubungan secara digital.
 
 Temuan ini membantu kamu melihat persoalan dengan lebih jernih. Membicarakan *ghosting* tidak sama dengan membagi orang menjadi pelaku dan korban, karena dalam studi itu sebagian besar peserta pernah merasakan keduanya.
 
 ### Siapa yang Lebih Terluka oleh Ghosting
 
-[Koessler, Kohut, dan Campbell (2019)](https://doi.org/10.1525/collabra.230) membandingkan cara-cara orang mengakhiri hubungan. Beberapa temuannya tercantum di bawah ini.
+Koessler, Kohut, dan Campbell (2019) membandingkan cara-cara orang mengakhiri hubungan. Beberapa temuannya tercantum di bawah ini.
 
 - Hubungan yang berakhir lewat *ghosting* cenderung lebih singkat dan komitmennya lebih rendah.
 - Pihak yang ditinggalkan merasakan tekanan dan emosi negatif lebih besar daripada pihak yang mengakhiri.
 - Di antara pihak yang mengakhiri, yang memilih *ghosting* melaporkan tekanan lebih rendah daripada yang memutuskan secara langsung.
 
-Studi itu tidak menunjukkan bahwa orang yang di-*ghosting* lebih menderita daripada orang yang ditolak secara langsung. Di sisi lain, [Pancani, Aureli, dan Riva (2022)](https://doi.org/10.5817/CP2022-2-9) dengan 176 peserta menemukan *ghosting* berujung pada hasil yang lebih buruk daripada penolakan. Emosi peserta tidak berbeda antarkondisi, tetapi rasa tersisih lebih kuat pada yang di-*ghosting* daripada yang ditolak.
+Studi itu tidak menunjukkan bahwa orang yang di-*ghosting* lebih menderita daripada orang yang ditolak secara langsung. Di sisi lain, Pancani, Aureli, dan Riva (2022) dengan 176 peserta menemukan *ghosting* berujung pada hasil yang lebih buruk daripada penolakan. Emosi peserta tidak berbeda antarkondisi, tetapi rasa tersisih lebih kuat pada yang di-*ghosting* daripada yang ditolak.
 
 Jadi, bukti tentang apakah *ghosting* lebih menyakitkan daripada penolakan langsung masih campur aduk. Jujur saja, belum ada jawaban tunggal.
 
 ### Tahap Perasaan Orang yang Ditinggal Diam
 
-[Pancani dan rekan (2021)](https://doi.org/10.1177/02654075211000417) mempelajari pengalaman 208 orang dewasa muda yang mengalami *ghosting* dan *orbiting* (harfiahnya "mengorbit"). Reaksi mereka tersusun dalam empat tahap:
+Pancani dan rekan (2021) mempelajari pengalaman 208 orang dewasa muda yang mengalami *ghosting* dan *orbiting* (harfiahnya "mengorbit"). Reaksi mereka tersusun dalam empat tahap:
 
 1. Terkejut dan bingung.
 2. Marah, sedih, dan merasa bersalah.
@@ -43,13 +43,13 @@ Para peneliti juga menyimpulkan bahwa *ghosting* dan *orbiting* dapat dianggap b
 
 ### Ketidakpastian yang Disebut Limbo
 
-Wawancara [Campaioli, Testoni, dan Zamperini (2022)](https://doi.org/10.5817/CP2022-5-10) dengan 23 orang berusia 21 sampai 34 tahun di Italia memberi gambaran yang lebih dekat. *Ghosting* terasa seperti *limbo*, keadaan menggantung tanpa kepastian. Tidak adanya penutupan digambarkan lebih menyakitkan daripada hubungan yang diakhiri secara terang-terangan. Bahkan orang yang pernah meng-*ghosting* mengaku lebih memilih "kebenaran yang pahit" (*ugly truth*) daripada ketidakpastian. Ini studi kecil, tetapi suaranya patut didengar.
+Wawancara Campaioli, Testoni, dan Zamperini (2022) dengan 23 orang berusia 21 sampai 34 tahun di Italia memberi gambaran yang lebih dekat. *Ghosting* terasa seperti *limbo*, keadaan menggantung tanpa kepastian. Tidak adanya penutupan digambarkan lebih menyakitkan daripada hubungan yang diakhiri secara terang-terangan. Bahkan orang yang pernah meng-*ghosting* mengaku lebih memilih "kebenaran yang pahit" (*ugly truth*) daripada ketidakpastian. Ini studi kecil, tetapi suaranya patut didengar.
 
 ### Dugaan Alasan Keamanan di Balik Pilihan Diam
 
-Tidak semua orang diam karena malas. Menurut [Freedman dan rekan (2022)](https://doi.org/10.1016/j.jesp.2022.104368), kekhawatiran soal keselamatan mungkin membuat orang lebih cenderung memilih *ghosting*. Penolakan bisa menjadi interaksi yang berakhir dengan kekerasan, terutama ketika perempuan menolak laki-laki.
+Tidak semua orang diam karena malas. Menurut Freedman dan rekan (2022), kekhawatiran soal keselamatan mungkin membuat orang lebih cenderung memilih *ghosting*. Penolakan bisa menjadi interaksi yang berakhir dengan kekerasan, terutama ketika perempuan menolak laki-laki.
 
-Ringkasan [Powell dan Freedman (2024)](https://www.ncfr.org/ncfr-report/summer-2024/ghosting-out-of-romantic-relationships) melaporkan bahwa pada sampel dengan rentang usia yang lebar, sekitar 50% peserta punya pengalaman *ghosting*. Alasan pribadinya antara lain perlindungan (menghindari perasaan terluka, takut dibalas) dan karena *ghosting* itu mudah. Namun ringkasan itu juga mencatat bahwa belum diketahui apakah *ghosting* memang lebih aman, apalagi orang yang di-*ghosting* sering mencoba menghubungi lagi demi kejelasan. Para penulisnya juga menyebut bahwa menyusun naskah penolakan yang disesuaikan bisa membantu.
+Ringkasan Powell dan Freedman (2024) melaporkan bahwa pada sampel dengan rentang usia yang lebar, sekitar 50% peserta punya pengalaman *ghosting*. Alasan pribadinya antara lain perlindungan (menghindari perasaan terluka, takut dibalas) dan karena *ghosting* itu mudah. Namun ringkasan itu juga mencatat bahwa belum diketahui apakah *ghosting* memang lebih aman, apalagi orang yang di-*ghosting* sering mencoba menghubungi lagi demi kejelasan. Para penulisnya juga menyebut bahwa menyusun naskah penolakan yang disesuaikan bisa membantu.
 
 ### Kapan Diam Masuk Akal
 

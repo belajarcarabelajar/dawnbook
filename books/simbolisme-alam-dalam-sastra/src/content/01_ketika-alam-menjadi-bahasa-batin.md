@@ -22,7 +22,7 @@ flowchart LR
     B --> C["Makna abstrak (identitas keluarga atau budaya)"]
 ```
 
-Teknik ini memungkinkan penulis menunjukkan perasaan tanpa menyebut namanya. Alih-alih menulis bahwa seorang tokoh sedang berduka, penulis dapat melukiskan langit yang perlahan tertutup awan kelabu yang berat. Prinsip yang dikenal sebagai *show, don't tell* ini sering dikaitkan dengan Chekhov. Prinsip itu berangkat dari nasihat dalam [surat Chekhov kepada saudaranya, Alexander, pada Mei 1886](https://quoteinvestigator.com/2013/07/30/moon-glint/). Di sana Chekhov menyarankan agar penulis menangkap detail kecil ketika melukiskan alam, misalnya kilau pecahan kaca botol di bendungan penggilingan, untuk mengisyaratkan cahaya bulan. Kalimat pendek tentang bulan dan pecahan kaca yang kerap dikutip atas namanya adalah ringkasan nasihat itu yang muncul belakangan.
+Teknik ini memungkinkan penulis menunjukkan perasaan tanpa menyebut namanya. Alih-alih menulis bahwa seorang tokoh sedang berduka, penulis dapat melukiskan langit yang perlahan tertutup awan kelabu yang berat. Prinsip yang dikenal sebagai *show, don't tell* ini sering dikaitkan dengan Chekhov. Prinsip itu berangkat dari nasihat dalam surat Chekhov kepada saudaranya, Alexander, pada Mei 1886. Di sana Chekhov menyarankan agar penulis menangkap detail kecil ketika melukiskan alam, misalnya kilau pecahan kaca botol di bendungan penggilingan, untuk mengisyaratkan cahaya bulan. Kalimat pendek tentang bulan dan pecahan kaca yang kerap dikutip atas namanya adalah ringkasan nasihat itu yang muncul belakangan.
 
 ### Mengapa Penulis Berpaling ke Alam
 

@@ -8,7 +8,7 @@ Bab ini membahas kenapa, menurut sebuah teori, orang yang tertarik bisa memilih 
 
 ### Logika di Balik Ucapan yang Memutar
 
-Pada 2008, [Pinker, Nowak, dan Lee](https://doi.org/10.1073/pnas.0707192105) menulis esai perspektif berjudul "The logic of indirect speech" di jurnal PNAS. Isinya argumen teoretis tentang mengapa manusia begitu sering berbicara secara tidak langsung, tanpa eksperimen yang dilaporkan.
+Pada 2008, Pinker, Nowak, dan Lee menulis esai perspektif berjudul "The logic of indirect speech" di jurnal PNAS. Isinya argumen teoretis tentang mengapa manusia begitu sering berbicara secara tidak langsung, tanpa eksperimen yang dilaporkan.
 
 Contoh pertama yang mereka angkat adalah rayuan. Kalimat klasik dalam bahasa Inggris, "Would you like to come up and see my etchings?" (mau mampir ke atas melihat koleksi gambar cetakku?), jelas menyimpan maksud lain di balik undangan melihat karya seni. Maksudnya bisa ditangkap, tetapi tidak pernah benar-benar diucapkan.
 
@@ -22,7 +22,7 @@ Satu kalimat dari esai itu layak diingat: "The deniability, then, doesn't have t
 
 Kembali ke pesan tadi. Kamu mungkin langsung menangkap bahwa "sudah ada yang ngajak jalan?" menanyakan hal lain di luar jadwal. Pengirimnya mungkin juga tahu bahwa kamu tahu. Tetapi selama kalimatnya masih bisa dibaca sebagai basa-basi, kedua pihak punya pintu keluar. Ia bisa bilang "cuma iseng nanya", dan kamu bisa menjawab tanpa membahas perasaan siapa pun.
 
-[Pinker dan rekan (2008)](https://doi.org/10.1073/pnas.0707192105) menyebut bahwa ketidaklangsungan membantu menghindari "the emotional cost of a relationship mismatch", yaitu ongkos emosional ketika dua orang ternyata memandang hubungan mereka secara berbeda. Mereka juga menduga cara ini membuat kedua pihak lebih mudah kembali ke hubungan semula bila tawarannya ditolak. Perlu dicatat, ini masih hipotesis mereka dan belum diuji dalam tulisan itu.
+Pinker dan rekan (2008) menyebut bahwa ketidaklangsungan membantu menghindari "the emotional cost of a relationship mismatch", yaitu ongkos emosional ketika dua orang ternyata memandang hubungan mereka secara berbeda. Mereka juga menduga cara ini membuat kedua pihak lebih mudah kembali ke hubungan semula bila tawarannya ditolak. Perlu dicatat, ini masih hipotesis mereka dan belum diuji dalam tulisan itu.
 
 ### Pengetahuan Bersama yang Tidak Bisa Ditarik
 
@@ -34,11 +34,11 @@ Pertanyaan memutar, dalam teori ini, menunda momen itu. Ia mengirim sinyal tanpa
 
 ### Penyangkalan Tingkat Kedua yang Mencegah Gosip
 
-Dua tahun kemudian, [Lee dan Pinker (2010)](https://doi.org/10.1037/a0019688) mengembangkan gagasan ini menjadi teori *strategic speaker*, atau pembicara strategis, di jurnal Psychological Review. Dalam ringkasan tulisan itu, pembicara strategis digambarkan mencari ruang penyangkalan ketika ia tidak yakin apakah pendengarnya akan bersikap kooperatif atau bermusuhan.
+Dua tahun kemudian, Lee dan Pinker (2010) mengembangkan gagasan ini menjadi teori *strategic speaker*, atau pembicara strategis, di jurnal Psychological Review. Dalam teori itu, pembicara strategis digambarkan mencari ruang penyangkalan ketika ia tidak yakin apakah pendengarnya akan bersikap kooperatif atau bermusuhan.
 
 Mereka juga mencatat bahwa dalam percakapan sehari-hari, hukuman yang ingin dihindari pembicara bisa sebatas sanksi emosional. Pertanyaan soal status hubungan bisa dibilang masuk wilayah ini.
 
-Gagasan lain dalam tulisan itu adalah *higher-order plausible deniability*, atau penyangkalan tingkat kedua. Dalam rumusan [Lee dan Pinker](https://doi.org/10.1037/a0019688), bahkan ketika kesediaan pendengar sudah diketahui, ucapan tidak langsung masih berguna karena mencegah kepastian, gosip, dan terbentuknya pengetahuan bersama tentang permintaan itu.
+Gagasan lain dalam tulisan itu adalah *higher-order plausible deniability*, atau penyangkalan tingkat kedua. Dalam rumusan Lee dan Pinker, bahkan ketika kesediaan pendengar sudah diketahui, ucapan tidak langsung masih berguna karena mencegah kepastian, gosip, dan terbentuknya pengetahuan bersama tentang permintaan itu.
 
 Jadi, menurut teori ini, orang yang cukup yakin kamu akan menyambut ajakannya mungkin tetap memilih jalan memutar. Ia menjaga agar maksudnya tidak menjadi sesuatu yang pasti dan bisa dibicarakan orang lain.
 

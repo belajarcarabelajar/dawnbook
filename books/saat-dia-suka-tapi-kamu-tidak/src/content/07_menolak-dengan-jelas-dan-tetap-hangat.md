@@ -6,7 +6,7 @@ Penolakan perasaan mirip rambu itu. Kalau pesannya terbaca jelas, orang lain bis
 
 ### Tiga Pilihan Orang yang Menolak
 
-[Freedman dan rekan (2016)](https://doi.org/10.3389/fpsyg.2016.01570) menyusun sebuah teori tentang cara melunakkan pukulan dari pengucilan sosial. Menurut mereka, orang yang menolak punya tiga pilihan:
+Freedman dan rekan (2016) menyusun sebuah teori tentang cara melunakkan pukulan dari pengucilan sosial. Menurut mereka, orang yang menolak punya tiga pilihan:
 
 - *Explicit rejection* (penolakan eksplisit), yaitu menyatakan "tidak" dengan jelas.
 - *Ostracism* (pengucilan), yaitu mendiamkan atau mengabaikan orang itu.
@@ -22,13 +22,13 @@ Coba bayangkan seorang teman sekelas mengajakmu jalan berdua lewat aplikasi chat
 
 > Hmm, lihat nanti ya, minggu ini lagi sibuk banget.
 
-Niatnya mungkin halus. Masalahnya, yang terbaca dari kalimat itu adalah "belum sekarang". Dalam penelitian [Baumeister dan rekan (1993)](https://doi.org/10.1037/0022-3514.64.3.377) tentang cinta tak berbalas, sebagian orang yang perasaannya ditolak meyakini bahwa penolakan itu tidak pernah disampaikan secara pasti.
+Niatnya mungkin halus. Masalahnya, yang terbaca dari kalimat itu adalah "belum sekarang". Dalam penelitian Baumeister dan rekan (1993) tentang cinta tak berbalas, sebagian orang yang perasaannya ditolak meyakini bahwa penolakan itu tidak pernah disampaikan secara pasti.
 
 Penelitian itu tidak mengukur apakah jawaban samar membuat orang terus mendekat. Jadi anggap ini sebagai risiko yang mungkin terjadi. Panduan praktis yang dibahas di bawah juga sama-sama meminta kamu menghindari janji atau "mungkin nanti" yang bisa memberi harapan palsu.
 
 ### Prinsip Penolakan yang Baik Hati
 
-Panduan di [Verywell Mind](https://www.verywellmind.com/how-to-reject-someone-nicely-8648281), yang ditinjau seorang konselor, memberi beberapa pegangan untuk menolak dengan baik:
+Panduan di Verywell Mind, yang ditinjau seorang konselor, memberi beberapa pegangan untuk menolak dengan baik:
 
 - Bersikap baik sekaligus langsung ke inti.
 - Hindari harapan palsu, klise, dan "mungkin nanti", termasuk kalimat "bukan kamu, tapi aku". <!-- voice-ok: klise yang dikutip sebagai contoh -->
@@ -36,7 +36,7 @@ Panduan di [Verywell Mind](https://www.verywellmind.com/how-to-reject-someone-ni
 - Ucapkan terima kasih, lalu buat pesannya singkat.
 - Ingat bahwa "tidak" bisa menjadi kalimat yang utuh, seperti dikutip dari seorang psikolog di panduan itu. Menurut saran buku ini, kamu tidak wajib memberi alasan panjang.
 
-Menurut psikolog yang diwawancarai [Klikdokter](https://www.klikdokter.com/psikologi/relationship/cara-menolak-cinta-dengan-halus-menurut-psikolog), ada empat hal yang membantu. Tunjukkan penghargaan, beri pujian yang tulus, bicara jujur, dan terima bahwa orang itu akan merasa sakit hati. Psikolog itu juga mengingatkan agar kamu tidak memberi janji yang membuat orang menunggu tanpa kepastian. Kamu boleh menawarkan tetap berteman supaya jelas bahwa penolakanmu hanya berlaku untuk hubungan romantis. Saran buku ini, tawaran itu sebaiknya hanya kamu ucapkan kalau memang kamu maksudkan.
+Menurut psikolog yang diwawancarai Klikdokter, ada empat hal yang membantu. Tunjukkan penghargaan, beri pujian yang tulus, bicara jujur, dan terima bahwa orang itu akan merasa sakit hati. Psikolog itu juga mengingatkan agar kamu tidak memberi janji yang membuat orang menunggu tanpa kepastian. Kamu boleh menawarkan tetap berteman supaya jelas bahwa penolakanmu hanya berlaku untuk hubungan romantis. Saran buku ini, tawaran itu sebaiknya hanya kamu ucapkan kalau memang kamu maksudkan.
 
 ### Contoh Kalimat Penolakan di Chat
 
@@ -54,7 +54,7 @@ Tidak ada kalimat dalam contoh itu yang menjanjikan waktu lain. Contoh samar di 
 
 ### Desakan Setelah Kata Tidak
 
-Ada kalanya penolakan yang sudah jelas tetap tidak dihormati. [Cupach dan Spitzberg (2000)](https://doi.org/10.1891/0886-6708.15.4.357) menggambarkan pola yang mirip, yang mereka sebut *obsessive relational intrusion* (gangguan relasional obsesif), yaitu pengejaran dan pelanggaran privasi fisik atau simbolis yang berulang dan tidak diinginkan, dilakukan oleh orang lain, entah orang asing atau kenalan, yang menginginkan atau menganggap ada hubungan intim. Mereka mengelompokkannya ke dalam empat jenis:
+Ada kalanya penolakan yang sudah jelas tetap tidak dihormati. Cupach dan Spitzberg (2000) menggambarkan pola yang mirip, yang mereka sebut *obsessive relational intrusion* (gangguan relasional obsesif), yaitu pengejaran dan pelanggaran privasi fisik atau simbolis yang berulang dan tidak diinginkan, dilakukan oleh orang lain, entah orang asing atau kenalan, yang menginginkan atau menganggap ada hubungan intim. Mereka mengelompokkannya ke dalam empat jenis:
 
 - pengejaran (*pursuit*);
 - pelanggaran batas (*violation*);

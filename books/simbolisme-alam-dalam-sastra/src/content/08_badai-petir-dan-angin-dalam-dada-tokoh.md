@@ -8,7 +8,7 @@ Dimas hanyalah tokoh rekaan, dan adegannya sengaja dibuat agak berlebihan. Meski
 
 Badai jarang datang tanpa tanda. Awan menebal dulu, udara terasa berat, baru kemudian langit pecah. Polanya mirip cara banyak tokoh menyimpan duka atau dendam sampai suatu hari semuanya keluar dalam satu tindakan yang tak bisa ditarik kembali. Itu sebabnya badai dalam cerita kerap muncul di dekat titik balik, ketika tokoh kehilangan pegangan atas hidupnya dan terombang-ambing oleh kekuatan yang lebih besar dari dirinya.
 
-Shakespeare menulis badai semacam itu dalam [King Lear](https://www.folger.edu/explore/shakespeares-works/king-lear/read/3/2/). Di [babak 2 adegan 4](https://www.folger.edu/explore/shakespeares-works/king-lear/read/2/4/), Goneril dan Regan bergantian mendesak ayah mereka membubarkan para kesatria pengiringnya. Lear bergegas keluar ke tengah badai, dan kedua putrinya menutup pintu kastel di belakangnya. Babak 3 adegan 2 dibuka dengan petunjuk panggung bahwa badai masih berlangsung. Lear masuk bersama sang Pandir, lalu memaki-maki badai itu dan menyebut kedua putrinya keji.
+Shakespeare menulis badai semacam itu dalam *King Lear*. Di babak 2 adegan 4, Goneril dan Regan bergantian mendesak ayah mereka membubarkan para kesatria pengiringnya. Lear bergegas keluar ke tengah badai, dan kedua putrinya menutup pintu kastel di belakangnya. Babak 3 adegan 2 dibuka dengan petunjuk panggung bahwa badai masih berlangsung. Lear masuk bersama sang Pandir, lalu memaki-maki badai itu dan menyebut kedua putrinya keji.
 
 Banyak pembaca melihat badai tersebut sebagai gambaran kewarasan Lear yang mulai goyah dan wibawanya sebagai raja yang runtuh. Di luar pintu yang sudah ditutup putri-putrinya, di tengah hujan dan angin, ia tampak kehilangan pegangan.
 

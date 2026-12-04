@@ -12,7 +12,7 @@ Cahaya bulan jarang memperlihatkan detail yang tajam. Garis wajah, warna baju, d
 
 ### Wajah yang Berganti Setiap Malam
 
-Matahari tampak bulat setiap hari, sementara bulan terus berganti rupa. Dari bulan baru yang tak terlihat, ia muncul sebagai sabit tipis, tumbuh menjadi purnama, lalu menyusut sampai hilang, dan putaran itu berulang. Satu putaran fase, dari bulan baru ke bulan baru berikutnya, berlangsung sekitar 29,5 hari, seperti dijelaskan halaman [fase bulan dari NASA](https://science.nasa.gov/moon/moon-phases/).
+Matahari tampak bulat setiap hari, sementara bulan terus berganti rupa. Dari bulan baru yang tak terlihat, ia muncul sebagai sabit tipis, tumbuh menjadi purnama, lalu menyusut sampai hilang, dan putaran itu berulang. Satu putaran fase, dari bulan baru ke bulan baru berikutnya, berlangsung sekitar 29,5 hari.
 
 Karena tidak pernah menetap, bulan menjadi lambang yang pas untuk perasaan yang naik dan turun. Dalam banyak cerita, tiap fase dapat dibaca dengan makna tersendiri. Bulan baru sering dikaitkan dengan awal yang tersembunyi, benih rahasia yang belum tampak. Sabit tipis bisa menandai harapan yang masih rapuh. Purnama sering dibaca sebagai puncak ketegangan, saat rahasia akhirnya terbuka. Bulan yang memudar lebih dekat dengan pelepasan dan tenaga yang menurun menuju akhir.
 
@@ -42,9 +42,9 @@ Manusia serigala yang berubah wujud setiap purnama ikut memperkuat kaitan itu da
 
 ### Jendela Victor dan Kamar Harker
 
-Dua adegan Gotik berikut memakai bulan untuk suasana yang ganjil, akrab sekaligus mengerikan. Dalam [Frankenstein](https://www.gutenberg.org/files/84/84-h/84-h.htm) karya Mary Shelley (1818), Victor sedang bekerja di laboratoriumnya ketika bulan terbit di atas laut. Ia mendongak dan, dalam terang bulan, melihat makhluk ciptaannya di jendela. Bagi banyak pembaca, cahaya yang menemani kerjanya kini memperlihatkan akibat kerja itu sendiri.
+Dua adegan Gotik berikut memakai bulan untuk suasana yang ganjil, akrab sekaligus mengerikan. Dalam Frankenstein karya Mary Shelley (1818), Victor sedang bekerja di laboratoriumnya ketika bulan terbit di atas laut. Ia mendongak dan, dalam terang bulan, melihat makhluk ciptaannya di jendela. Bagi banyak pembaca, cahaya yang menemani kerjanya kini memperlihatkan akibat kerja itu sendiri.
 
-[Dracula](https://www.gutenberg.org/cache/epub/345/pg345-images.html) karya Bram Stoker (1897) punya adegan sejenis. Dalam jurnalnya pada pertengahan Mei, Jonathan Harker mencatat tiga perempuan yang ia lihat dalam cahaya bulan di kamarnya di kastel. Bulan di situ dapat dibaca sebagai terang yang cukup untuk membuat sesuatu yang mustahil terlihat nyata.
+Dracula karya Bram Stoker (1897) punya adegan sejenis. Dalam jurnalnya pada pertengahan Mei, Jonathan Harker mencatat tiga perempuan yang ia lihat dalam cahaya bulan di kamarnya di kastel. Bulan di situ dapat dibaca sebagai terang yang cukup untuk membuat sesuatu yang mustahil terlihat nyata.
 
 Puisi Romantik pun mengenal bulan yang lebih sunyi, misalnya bulan yang terus mendaki langit ketika sang pelaut tertinggal sendirian di antara awak yang telah mati dalam *The Rime of the Ancient Mariner* karya Coleridge, yang dibahas lebih jauh di bab 13.
 

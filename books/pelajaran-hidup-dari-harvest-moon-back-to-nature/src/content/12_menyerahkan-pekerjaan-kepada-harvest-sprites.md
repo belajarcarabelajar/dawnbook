@@ -22,13 +22,13 @@ Hasilnya datang pelan-pelan. Satu atau dua Sprites yang ditugasi menyiram lama-l
 
 ### Lambat Dulu, Cepat Kemudian
 
-Rasa rugi di hari-hari pertama itu juga ada di luar Mineral Village. Pernah menyerahkan tugas kepada rekan baru di kantor atau adik di rumah? Hasilnya belum rapi, waktunya lebih lama, dan kamu masih harus memeriksa ulang. Sebuah artikel Harvard Business School Online ([Landry, 2020](https://online.hbs.edu/blog/post/how-to-delegate-effectively)) memberi hitungan yang jujur. Tugas yang kamu selesaikan dalam 30 menit bisa memakan satu jam bagi orang yang baru pertama kali mengerjakannya, lalu makin cepat seiring ia mengenal tugasnya.
+Rasa rugi di hari-hari pertama itu juga ada di luar Mineral Village. Pernah menyerahkan tugas kepada rekan baru di kantor atau adik di rumah? Hasilnya belum rapi, waktunya lebih lama, dan kamu masih harus memeriksa ulang. Sebuah artikel Harvard Business School Online (Landry, 2020) memberi hitungan yang jujur. Tugas yang kamu selesaikan dalam 30 menit bisa memakan satu jam bagi orang yang baru pertama kali mengerjakannya, lalu makin cepat seiring ia mengenal tugasnya.
 
 Artikel itu juga menaruh beban di pundak pemberi tugas. Kalau penerima butuh pelatihan, sumber daya, atau kewenangan, manajerlah yang wajib menyediakannya. Gim dan kantor berbeda di titik ini. Di kantor kamu bisa melatih orang. Di Mineral Village kamu cukup sabar, terus memberi mereka pekerjaan, dan tidak lupa membayar.
 
 ### Membeli Waktu, Menjaga Kendali
 
-Membayar orang lain demi waktu luang ternyata pernah diteliti. [Whillans dan rekan-rekannya (2017)](https://doi.org/10.1073/pnas.1706541114) menyurvei lebih dari 6.000 orang di empat negara, dan mereka yang membeli waktu, misalnya membayar orang lain mengurus pekerjaan rumah tangga, melaporkan kepuasan hidup lebih tinggi. Karena berupa survei, itu baru keterkaitan dan belum membuktikan sebab-akibat. Dalam eksperimen kecil dengan 60 orang dewasa yang bekerja di Vancouver, akhir pekan yang uangnya dipakai menghemat waktu meninggalkan suasana hati yang lebih positif dan tekanan waktu yang lebih rendah dibanding akhir pekan yang uangnya dibelikan barang.
+Membayar orang lain demi waktu luang ternyata pernah diteliti. Whillans dan rekan-rekannya (2017) menyurvei lebih dari 6.000 orang di empat negara, dan mereka yang membeli waktu, misalnya membayar orang lain mengurus pekerjaan rumah tangga, melaporkan kepuasan hidup lebih tinggi. Karena berupa survei, itu baru keterkaitan dan belum membuktikan sebab-akibat. Dalam eksperimen kecil dengan 60 orang dewasa yang bekerja di Vancouver, akhir pekan yang uangnya dipakai menghemat waktu meninggalkan suasana hati yang lebih positif dan tekanan waktu yang lebih rendah dibanding akhir pekan yang uangnya dibelikan barang.
 
 Para penelitinya sendiri memasang rem. Mereka menduga bahwa membeli terlalu banyak layanan penghemat waktu mungkin menggerus rasa kendali, karena orang mulai merasa tidak sanggup mengurus urusan sehari-harinya sendiri. Dugaan itu terdengar seperti pilihan kontrak di rumah para Sprites tadi, ketika makin banyak yang kamu serahkan, makin sedikit yang kamu pegang.
 

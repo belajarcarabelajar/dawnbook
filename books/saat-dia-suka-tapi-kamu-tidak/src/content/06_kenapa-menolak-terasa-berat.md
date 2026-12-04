@@ -6,35 +6,35 @@ Kenyataannya jarang semulus itu. Bayangkan seorang teman sekelas yang mulai seri
 
 ### Rasa Bersalah Pihak yang Menolak
 
-Di bab 1 kamu sudah berkenalan dengan penelitian [Baumeister dan rekan (1993)](https://doi.org/10.1037/0022-3514.64.3.377) yang mengumpulkan cerita dari dua sisi cinta yang tidak berbalas. Di bab ini kita memusatkan perhatian pada satu sisi saja, yaitu orang yang ditaksir tetapi tidak membalas.
+Di bab 1 kamu sudah berkenalan dengan penelitian Baumeister dan rekan (1993) yang mengumpulkan cerita dari dua sisi cinta yang tidak berbalas. Di bab ini kita memusatkan perhatian pada satu sisi saja, yaitu orang yang ditaksir tetapi tidak membalas.
 
-Dalam ringkasan penelitian itu, para penolak menggambarkan diri mereka tidak bersalah secara moral. Mereka tidak merasa telah berbuat jahat. Meski begitu, mereka tetap merasa bersalah karena telah menyakiti seseorang. Dua perasaan ini hidup berdampingan.
+Dalam penelitian itu, para penolak menggambarkan diri mereka tidak bersalah secara moral. Mereka tidak merasa telah berbuat jahat. Meski begitu, mereka tetap merasa bersalah karena telah menyakiti seseorang. Dua perasaan ini hidup berdampingan.
 
 Ada temuan lain dari penelitian yang sama. Banyak penolak memandang usaha gigih dari pihak yang menyukai mereka sebagai sesuatu yang mengganggu dan menjengkelkan. Jadi, penolak bisa merasa bersalah dan terganggu pada waktu yang sama.
 
-Para penolak juga menyusun cerita versi mereka sendiri, semacam penjelasan tentang apa yang terjadi, yang disusun untuk mengurangi rasa bersalah. Judul makalah itu mencantumkan kata *scriptlessness*. Ringkasannya tidak menjelaskan maksud istilah itu, jadi kita cukup mencatat bahwa judulnya menyebutnya, tanpa menebak artinya.
+Para penolak juga menyusun cerita versi mereka sendiri, semacam penjelasan tentang apa yang terjadi, yang disusun untuk mengurangi rasa bersalah.
 
 Sisi yang lain, yaitu orang yang ditolak, punya ceritanya sendiri. Kita akan mendengarnya di bab 9.
 
 ### Penolakan Bayangan Lebih Mudah daripada Penolakan Nyata
 
-Coba tanyakan pada dirimu, "Kalau ada orang yang tidak cocok denganku mengajak kencan, apakah aku akan menolak?" Mungkin kamu langsung menjawab ya. Penelitian [Joel, Teper, dan MacDonald (2014)](https://doi.org/10.1177/0956797614552828) menunjukkan bahwa jawaban itu bisa berubah ketika situasinya sungguhan.
+Coba tanyakan pada dirimu, "Kalau ada orang yang tidak cocok denganku mengajak kencan, apakah aku akan menolak?" Mungkin kamu langsung menjawab ya. Penelitian Joel, Teper, dan MacDonald (2014) menunjukkan bahwa jawaban itu bisa berubah ketika situasinya sungguhan.
 
-Dalam dua studi, orang lajang menghadapi ajakan dari calon kencan yang tidak menarik bagi mereka (studi pertama) atau yang tidak sesuai dengan preferensi mereka (studi kedua). Peserta yang percaya situasinya nyata secara signifikan kurang bersedia menolak calon yang tidak cocok itu dibandingkan peserta yang menganggap situasinya hanya hipotetis. Judul makalahnya sendiri merangkum temuan ini, karena menyebut bahwa orang melebih-lebihkan kesediaan mereka untuk menolak.
+Dalam dua studi, orang lajang menghadapi ajakan dari calon kencan yang tidak menarik bagi mereka (studi pertama) atau yang tidak sesuai dengan preferensi mereka (studi kedua). Peserta yang percaya situasinya nyata secara signifikan kurang bersedia menolak calon yang tidak cocok itu dibandingkan peserta yang menganggap situasinya hanya hipotetis. Para penelitinya menyimpulkan bahwa orang melebih-lebihkan kesediaan mereka untuk menolak.
 
 Apa yang menjelaskan selisih itu? Sebagian dijelaskan oleh *other-focused motives* (motif yang berpusat pada orang lain). Peserta yang hanya membayangkan situasi itu memperkirakan dorongan untuk tidak menyakiti perasaan orang lain lebih kecil daripada dorongan yang benar-benar dirasakan peserta dalam situasi nyata. Kata "sebagian" di sini penting, karena motif itu belum menjelaskan seluruh selisihnya.
 
-[Siaran pers ScienceDaily](https://www.sciencedaily.com/releases/2014/11/141121141234.htm) tentang penelitian ini, yang terbit 25 November 2014, merangkumnya dengan kutipan yang terasa akrab (terjemahan bebas): "ketika benar-benar berhadapan dengan calon kencan, kita tidak suka menolak seseorang dan membuatnya merasa tidak enak, dan hal itu belum tentu kita perkirakan ketika membayangkan membuat pilihan semacam ini."
+Siaran pers ScienceDaily tentang penelitian ini, yang terbit 25 November 2014, memuat kutipan yang terasa akrab (terjemahan bebas): "ketika benar-benar berhadapan dengan calon kencan, kita tidak suka menolak seseorang dan membuatnya merasa tidak enak, dan hal itu belum tentu kita perkirakan ketika membayangkan membuat pilihan semacam ini."
 
 Buku ini tidak melihat rasa berat yang kamu rasakan sebagai tanda kamu lemah. Rasa itu muncul antara lain karena kamu peduli pada perasaan orang lain.
 
 ### Alasan Penolakan yang Disimpan
 
-Kalaupun akhirnya menolak, orang sering tidak menyampaikan alasannya. Penelitian [Folkes (1982)](https://doi.org/10.1016/0022-1031(82)90052-X) mempelajari cerita orang yang pernah menolak ajakan kencan. Menurut abstraknya, para penolak sering mengaku menyimpan alasan penolakan. Alasan yang mereka ucapkan terutama bersifat impersonal (tidak menyangkut diri orang itu), di luar kendali, dan tidak menetap.
+Kalaupun akhirnya menolak, orang sering tidak menyampaikan alasannya. Penelitian Folkes (1982) mempelajari cerita orang yang pernah menolak ajakan kencan. Para penolak sering mengaku menyimpan alasan penolakan. Alasan yang mereka ucapkan terutama bersifat impersonal (tidak menyangkut diri orang itu), di luar kendali, dan tidak menetap.
 
 Sebagai gambaran, alasan seperti itu mirip kalimat "minggu ini aku sedang sibuk sekali". Kalimat itu tidak menyinggung siapa pun, terdengar seperti keadaan yang tidak bisa diubah, dan seakan bisa berbeda di lain waktu.
 
-Studi kedua dalam penelitian yang sama menemukan bahwa alasan yang berkaitan dengan penampilan atau kepribadian orang yang ditolak lebih jarang diungkapkan. Abstraknya membaca pola ini sebagai cara menjaga citra diri, yang mencerminkan tiga kekhawatiran:
+Studi kedua dalam penelitian yang sama menemukan bahwa alasan yang berkaitan dengan penampilan atau kepribadian orang yang ditolak lebih jarang diungkapkan. Folkes membaca pola ini sebagai cara menjaga citra diri, yang mencerminkan tiga kekhawatiran:
 
 - reaksi emosional orang yang ditolak,
 - harapan tentang masa depan hubungan di antara keduanya,

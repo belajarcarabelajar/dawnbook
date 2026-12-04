@@ -82,7 +82,9 @@ describe("book pelajaran-hidup-dari-harvest-moon-back-to-nature", () => {
       const size = fs.statSync(path.join(BOOK, "src/content", f)).size;
       const isRef = f === "14_referensi.md";
       const max = isRef ? 10500 : 9000;
-      const min = isRef ? 3000 : 5500;
+      // Chapter floor 4500 (owner, 2026-12-04): moving every inline link into Referensi (GEMINI.md section 29)
+      // shortened the chapters, and padding them back would add content.
+      const min = isRef ? 3000 : 4500;
       expect({ f, size, ok: size >= min && size <= max }).toEqual({ f, size, ok: true });
     }
   });

@@ -36,9 +36,9 @@ Lalu buku strategi itu menyelipkan gagasan yang mungkin paling tidak terduga dar
 
 ### Teman dan Peluang Bertahan Hidup
 
-Penelitian tentang manusia sungguhan, tentu tanpa gim apa pun, menunjuk ke arah serupa. Holt-Lunstad dan rekan (2010) menggabungkan 148 studi dengan total 308.849 peserta dalam sebuah [meta-analisis di PLoS Medicine](https://doi.org/10.1371/journal.pmed.1000316). Orang dengan hubungan sosial yang lebih kuat punya peluang (*odds*) bertahan hidup sekitar 50 persen lebih besar selama masa pengamatan, efek yang oleh para penulisnya disebut sebanding dengan berhenti merokok. Datanya observasional, jadi angka itu menunjukkan keterkaitan. Rajin datang ke acara kumpul-kumpul tidak otomatis menjamin umur panjang.
+Penelitian tentang manusia sungguhan, tentu tanpa gim apa pun, menunjuk ke arah serupa. Holt-Lunstad dan rekan (2010) menggabungkan 148 studi dengan total 308.849 peserta dalam sebuah meta-analisis di PLoS Medicine. Orang dengan hubungan sosial yang lebih kuat punya peluang (*odds*) bertahan hidup sekitar 50 persen lebih besar selama masa pengamatan, efek yang oleh para penulisnya disebut sebanding dengan berhenti merokok. Datanya observasional, jadi angka itu menunjukkan keterkaitan. Rajin datang ke acara kumpul-kumpul tidak otomatis menjamin umur panjang.
 
-Harvard Study of Adult Development, yang dimulai pada 1938 dengan 268 mahasiswa laki-laki, sampai pada gambaran senada. Menurut [laporan Harvard Gazette tahun 2017](https://news.harvard.edu/gazette/story/2017/04/over-nearly-80-years-harvard-study-has-been-showing-how-to-live-a-healthy-and-happy-life/), mereka yang paling puas dengan hubungannya di usia 50 tahun adalah yang paling sehat di usia 80 tahun, sebuah korelasi yang kuat meski belum membuktikan sebab-akibat.
+Harvard Study of Adult Development, yang dimulai pada 1938 dengan 268 mahasiswa laki-laki, sampai pada gambaran senada. Menurut laporan Harvard Gazette tahun 2017, mereka yang paling puas dengan hubungannya di usia 50 tahun adalah yang paling sehat di usia 80 tahun, sebuah korelasi yang kuat meski belum membuktikan sebab-akibat.
 
 Panci di Rose Square memang hanya ada di dalam gim. Meski begitu, festival di desa itu punya sifat yang sama dengan undangan-undangan kecil dalam hidupmu. Keduanya mudah dilewatkan, jarang mendesak, dan nilainya baru terasa lama kemudian.
 

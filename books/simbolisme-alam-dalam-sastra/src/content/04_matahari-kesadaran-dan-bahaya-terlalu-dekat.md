@@ -6,7 +6,7 @@ Pilihan itu mudah dipahami. Di langit siang, matahari berdiri sendirian, dan beg
 
 ### Mata yang Perih di Mulut Gua
 
-Dalam buku VII [Republik](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D515c), Plato menceritakan seorang tahanan yang dilepaskan dari gua yang gelap. Begitu dibawa ke luar, matanya perih dan silau. Ia butuh waktu untuk terbiasa dengan terang, dan matahari itu sendiri baru sanggup ia tatap di urutan terakhir. Matahari dalam alegori ini biasa dibaca sebagai lambang Kebaikan, kebenaran tertinggi dalam pemikiran Plato.
+Dalam buku VII Republik, Plato menceritakan seorang tahanan yang dilepaskan dari gua yang gelap. Begitu dibawa ke luar, matanya perih dan silau. Ia butuh waktu untuk terbiasa dengan terang, dan matahari itu sendiri baru sanggup ia tatap di urutan terakhir. Matahari dalam alegori ini biasa dibaca sebagai lambang Kebaikan, kebenaran tertinggi dalam pemikiran Plato.
 
 Bagi penulis, bagian yang layak dipinjam dari kisah itu adalah rasa sakitnya. Pengetahuan yang lebih tinggi tiba sebagai silau, dan mata harus belajar menatapnya pelan-pelan. Tokoh yang mendadak tercerahkan tanpa melewati rasa perih apa pun bisa terasa kurang meyakinkan, sedangkan tokoh yang menyipitkan mata, mundur sebentar, lalu mencoba lagi terasa seperti manusia sungguhan.
 
@@ -27,7 +27,7 @@ Banyak tradisi juga memasangkan matahari dengan sifat maskulin dan bulan dengan 
 
 ### Sayap Lilin di Antara Laut dan Langit
 
-Kisah Icarus dalam buku VIII [Metamorphoses](https://www.poetryintranslation.com/PITBR/Latin/Metamorph8.php) karya Ovid sering diringkas menjadi peringatan agar jangan terbang terlalu tinggi. Pesan Daedalus kepada anaknya sebenarnya dua arah. Ia meminta Icarus terbang di jalur tengah, tidak terlalu rendah dan tidak terlalu tinggi. Icarus, tergoda oleh keinginan pada langit, terus naik. Panas matahari melunakkan lilin yang merekatkan bulu-bulu sayapnya, dan ia jatuh ke laut yang kemudian menyandang namanya.
+Kisah Icarus dalam buku VIII Metamorphoses karya Ovid sering diringkas menjadi peringatan agar jangan terbang terlalu tinggi. Pesan Daedalus kepada anaknya sebenarnya dua arah. Ia meminta Icarus terbang di jalur tengah, tidak terlalu rendah dan tidak terlalu tinggi. Icarus, tergoda oleh keinginan pada langit, terus naik. Panas matahari melunakkan lilin yang merekatkan bulu-bulu sayapnya, dan ia jatuh ke laut yang kemudian menyandang namanya.
 
 Kisah ini sering dibaca sebagai gambaran hubris, kesombongan manusia yang ingin melampaui batasnya. Dalam bacaan yang lebih psikologis, matahari di sini bisa dimaknai sebagai kesadaran atau kebenaran yang terlalu besar untuk ditanggung jiwa yang belum siap. Bacaan itu terdengar seperti gema dari tahanan Plato. Bedanya, tahanan itu diberi waktu sampai matanya terbiasa, sedangkan Icarus terus naik.
 
@@ -39,7 +39,7 @@ Bayangkan kamu menulis tentang Pak Darmo, seorang kepala desa rekaan yang jatuh 
 
 ### Pisau Berkilat di Pantai Meursault
 
-Dalam [L'Étranger](https://www.penguinrandomhouse.com/books/23477/the-stranger-by-albert-camus-translated-by-matthew-ward-introduction-by-keith-gore/) (1942) karya Albert Camus, matahari ikut hadir pada detik yang menentukan. Di sebuah pantai, panas dan silau membuat Meursault kehilangan pegangan. Cahaya matahari memantul dari bilah pisau seorang lelaki Arab dan menusuk matanya seperti pedang. Meursault lalu menembak lelaki itu dengan revolver. Di persidangan, ia mengatakan bahwa ia membunuh karena matahari. Lelaki Arab itu sendiri tidak pernah diberi nama di sepanjang novel.
+Dalam L'Étranger (1942) karya Albert Camus, matahari ikut hadir pada detik yang menentukan. Di sebuah pantai, panas dan silau membuat Meursault kehilangan pegangan. Cahaya matahari memantul dari bilah pisau seorang lelaki Arab dan menusuk matanya seperti pedang. Meursault lalu menembak lelaki itu dengan revolver. Di persidangan, ia mengatakan bahwa ia membunuh karena matahari. Lelaki Arab itu sendiri tidak pernah diberi nama di sepanjang novel.
 
 Bagi banyak pembaca, matahari dalam adegan itu terasa memusuhi, menekan tokoh dari segala arah dan tidak peduli pada pertimbangan moral siapa pun. Alasan bahwa matahari yang membuatnya membunuh tetaplah pembingkaian Meursault sendiri di ruang sidang. Pembaca bisa menimbang sendiri apakah alasan itu jujur, absurd, atau sekadar dalih. Teknik meminjamkan ketegangan batin kepada cuaca seperti ini dekat dengan pathetic fallacy yang dibahas di bab 2.
 

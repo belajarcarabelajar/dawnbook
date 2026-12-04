@@ -8,7 +8,7 @@ Logika sederhana itu tumbuh menjadi mesin besar bernama *media mix*. Di belakang
 
 Stiker seperti itu pernah ada sungguhan. Di bab 2 kamu sudah bertemu stiker Astro Boy yang dibagikan bersama cokelat Meiji Seika. Marc Steinberg membedah contoh ini dalam *Anime's Media Mix: Franchising Toys and Characters in Japan* (University of Minnesota Press, 2012), dan ia melihat arah hubungannya berubah. Acara televisi tidak lagi berdiri sendiri lalu ditopang iklan. Kini tokohnya berdiri di tengah, sementara tayangan, camilan, dan barang lain saling menjual satu sama lain.
 
-Steinberg juga menyamakan *media mix* dengan apa yang di Barat dinamai konvergensi media (*convergence*). Dalam bacaannya, keduanya sama-sama berawal dari Astro Boy pada awal 1963, dan garis itu terus berlanjut ke waralaba yang datang belakangan.
+Steinberg juga menyamakan *media mix* dengan apa yang di Barat dinamai konvergensi media (*convergence*). Menurutnya, keduanya sama-sama berawal dari Astro Boy pada awal 1963, dan garis itu terus berlanjut ke waralaba yang datang belakangan.
 
 ### Satu Tokoh di Banyak Medium
 
@@ -16,15 +16,15 @@ Intinya, sebuah cerita tidak dimiliki satu medium. Manga bisa menjadi sumbernya.
 
 ### Usaha Patungan Para Pemodal
 
-Lalu, siapa yang membayar semua itu? Sebuah tulisan di [Sakuga Blog](https://blog.sakugabooru.com/2017/05/02/what-is-an-animes-production-committee/) pada Mei 2017 menjelaskan komite produksi sebagai usaha patungan beberapa perusahaan untuk mendanai satu karya. Di meja yang sama bisa duduk penerbit, stasiun televisi, produsen mainan, biro iklan, dan distributor film.
+Lalu, siapa yang membayar semua itu? Sebuah tulisan di Sakuga Blog pada Mei 2017 menjelaskan komite produksi sebagai usaha patungan beberapa perusahaan untuk mendanai satu karya. Di meja yang sama bisa duduk penerbit, stasiun televisi, produsen mainan, biro iklan, dan distributor film.
 
 Patungan semacam ini membagi risiko. Kalau sebuah judul gagal, kerugian tiap anggota masih bisa ditanggung; kalau judulnya laris, keuntungannya dibagi bersama sehingga bagian masing-masing lebih kecil. Para spesialis juga berkumpul di satu tempat, sehingga tiap anggota mengurus bidang yang paling ia kuasai. Pemodal yang menanam lebih banyak biasanya tercantum lebih tinggi di daftar kredit.
 
-Contoh yang diangkat Sakuga Blog adalah *Akira*, salah satu film awal yang dibiayai dengan cara ini, dengan anggota antara lain Kodansha, MBS, Bandai, Hakuhodo, Toho, dan Tokyo Movie. Tulisan itu juga mencatat bahwa model komite makin meluas setelah *Evangelion* (1995).
+Salah satu film awal yang dibiayai dengan cara ini adalah *Akira*, dengan anggota antara lain Kodansha, MBS, Bandai, Hakuhodo, Toho, dan Tokyo Movie. Model komite makin meluas setelah *Evangelion* (1995).
 
 ### Porsi Kecil Studio Animasi di Komite
 
-Satu pihak sering hanya kebagian ujung meja itu. Studio animasi, tempat para animator benar-benar menggambar, sering hanya menjadi anggota kecil komite, dan kerap tidak menjadi anggota sama sekali, masih menurut tulisan yang sama. Akibatnya, ketika sebuah judul laris, sebagian besar hasilnya bisa mengalir ke pihak lain dan melewatkan tangan yang membuat gambarnya bergerak. Ketimpangan ini dibahas lebih dalam di bab 12.
+Satu pihak sering hanya kebagian ujung meja itu. Studio animasi, tempat para animator benar-benar menggambar, sering hanya menjadi anggota kecil komite, dan kerap tidak menjadi anggota sama sekali. Akibatnya, ketika sebuah judul laris, sebagian besar hasilnya bisa mengalir ke pihak lain dan melewatkan tangan yang membuat gambarnya bergerak. Ketimpangan ini dibahas lebih dalam di bab 12.
 
 ### Rantai Pokémon dari Konsol ke Bioskop
 
@@ -32,7 +32,7 @@ Pokémon memperlihatkan *media mix* sebagai rantai. Gim pertamanya dirilis pada 
 
 Titik awalnya tidak harus gim. Pada judul lain, rantai bisa dimulai dari manga atau tayangan televisi, seperti Astro Boy yang kemudian sampai ke bungkus cokelat. Yang penting adalah setiap medium memberi alasan untuk mencoba medium berikutnya.
 
-Ketika banyak mitra berkepentingan pada satu judul, masing-masing bisa mendorongnya lewat salurannya sendiri, termasuk ke luar negeri. Peluncuran Pokémon di Amerika memberi gambaran seperti apa dorongan serentak itu. [Halaman sejarah The Pokémon Company](https://corporate.pokemon.co.jp/en/aboutus/history/) mencatat bahwa animenya mulai tayang di Amerika Serikat pada September 1998 di 111 stasiun, berbarengan dengan peluncuran gim *Red* dan *Blue* di sana. Anak yang mengenal tokohnya dari televisi bisa langsung menemukannya di konsol, dan sebaliknya.
+Ketika banyak mitra berkepentingan pada satu judul, masing-masing bisa mendorongnya lewat salurannya sendiri, termasuk ke luar negeri. Peluncuran Pokémon di Amerika memberi gambaran seperti apa dorongan serentak itu. Menurut The Pokémon Company, animenya mulai tayang di Amerika Serikat pada September 1998 di 111 stasiun, berbarengan dengan peluncuran gim *Red* dan *Blue* di sana. Anak yang mengenal tokohnya dari televisi bisa langsung menemukannya di konsol, dan sebaliknya.
 
 Lain halnya dengan satu studio yang menawarkan karyanya sendirian ke pasar asing. Tanpa penerbit, produsen mainan, dan perusahaan gim yang ikut bergerak, serialnya hanya punya satu pintu. Dengan komite, satu judul datang membawa banyak pintu sekaligus.
 

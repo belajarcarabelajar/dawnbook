@@ -103,8 +103,12 @@ describe(`book ${SLUG}`, () => {
     for (const f of files) {
       const size = Buffer.byteLength(readChapter(f), "utf-8");
       const isRef = f === REFERENSI;
-      const max = isRef ? 10500 : 9000;
-      const min = isRef ? 3000 : 5500;
+      // Referensi ceiling 15100 (owner, 2026-12-04, "raise caps to fit"): the APA conversion with [URL](URL)
+      // links made it 13709 bytes; the cap is that size plus 10 percent.
+      const max = isRef ? 15100 : 9000;
+      // Chapter floor 4500 (owner, 2026-12-04): moving every inline link into Referensi (GEMINI.md section 29)
+      // shortened the chapters, and padding them back would add content.
+      const min = isRef ? 3000 : 4500;
       expect({ f, size, ok: size >= min && size <= max }).toEqual({ f, size, ok: true });
     }
   });

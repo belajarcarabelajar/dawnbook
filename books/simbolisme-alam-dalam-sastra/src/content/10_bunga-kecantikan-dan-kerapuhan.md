@@ -8,7 +8,7 @@ Adegan rekaan itu memakai cara menunjukkan alih-alih memberi tahu yang sudah kit
 
 Sekuntum bunga mencapai puncak kecantikannya tepat ketika ia mulai bergerak menuju layu. Paradoks kecil ini membuka dua jalan bagi penulis. Jalan pertama bernama memento mori, ungkapan Latin yang mengingatkan setiap orang bahwa ia akan mati. Jalan kedua bernama carpe diem, ajakan untuk memetik hari ini, yang menutup ode Horace kepada Leuconoe (Odes 1.11) bersama nasihat agar ia menaruh kepercayaan sesedikit mungkin pada hari esok. Keduanya lahir dari kesadaran yang sama. Yang satu mengajak berhenti dan merenung, yang lain mengajak bergegas selagi kelopak masih segar.
 
-Perasaan itu sudah lama punya bentuk yang padat. [Mazmur 103:15-16](https://alkitab.sabda.org/passage.php?passage=Mzm+103:15-16) menyamakan hari-hari manusia dengan rumput dan dengan bunga di padang yang sedang berkembang, lalu lenyap begitu angin lewat di atasnya. Dua ayat itu tidak memerlukan badai. Cukup embusan angin biasa, dan seluruh kemekaran tadi tinggal kenangan. Jarak antara mekar dan hilang bisa sependek satu tarikan napas.
+Perasaan itu sudah lama punya bentuk yang padat. Mazmur 103:15-16 menyamakan hari-hari manusia dengan rumput dan dengan bunga di padang yang sedang berkembang, lalu lenyap begitu angin lewat di atasnya. Dua ayat itu tidak memerlukan badai. Cukup embusan angin biasa, dan seluruh kemekaran tadi tinggal kenangan. Jarak antara mekar dan hilang bisa sependek satu tarikan napas.
 
 ### Mawar, Bakung, Teratai, dan Bunga Matahari
 
@@ -16,7 +16,7 @@ Setiap bunga membawa nada perasaannya sendiri, walau banyak dari makna itu tumbu
 
 Teratai membawa jejak yang lebih jelas. Ia tumbuh dari air yang keruh lalu mekar di atas permukaannya, dan dalam seni Buddha maupun Hindu ia menjadi lambang suci kemurnian, kebangkitan kesadaran, dan perubahan diri. Bagi penulis, bunga ini pas menemani tokoh yang besar di lingkungan beracun tetapi tetap menjaga kebaikan hatinya sampai halaman terakhir.
 
-Bunga matahari biasanya dibaca sebagai lambang kesetiaan, kadang juga pemujaan berlebihan pada sesuatu yang tak tergapai, karena orang membayangkannya terus menghadap matahari. Penelitian Atamian dan kolega di jurnal [Science (2016)](https://pubmed.ncbi.nlm.nih.gov/27493185/) memberi gambaran yang lebih rinci. Tanaman muda memang mengikuti matahari dari timur ke barat, lalu berbalik lagi ke timur pada malam hari. Setelah dewasa, tanaman itu berhenti bergerak, dan kepala bunganya menetap menghadap timur. Seorang penulis bisa memanfaatkan perilaku ini untuk tokoh yang di masa muda mengejar setiap cahaya, lalu pada usia matang memilih satu arah dan tinggal di sana.
+Bunga matahari biasanya dibaca sebagai lambang kesetiaan, kadang juga pemujaan berlebihan pada sesuatu yang tak tergapai, karena orang membayangkannya terus menghadap matahari. Penelitian Atamian dan kolega di jurnal *Science* (2016) memberi gambaran yang lebih rinci. Tanaman muda memang mengikuti matahari dari timur ke barat, lalu berbalik lagi ke timur pada malam hari. Setelah dewasa, tanaman itu berhenti bergerak, dan kepala bunganya menetap menghadap timur. Seorang penulis bisa memanfaatkan perilaku ini untuk tokoh yang di masa muda mengejar setiap cahaya, lalu pada usia matang memilih satu arah dan tinggal di sana.
 
 ### Kelopak Layu dan Taman yang Membusuk
 
@@ -26,7 +26,7 @@ Anggrek Wulan termasuk keluarga ini. Kelopak yang jatuh tanpa suara memberi tahu
 
 ### Karangan Bunga Ophelia
 
-Contoh klasiknya ada di [Hamlet babak 4, adegan 5](https://www.folger.edu/explore/shakespeares-works/hamlet/read/4/5/). Dalam adegan kegilaannya, Ophelia membagikan bunga kepada orang-orang di sekitarnya, tetapi hanya sedikit yang ia beri arti. Rosemary untuk mengenang, pansy untuk pikiran, lalu rue yang ia sebut tumbuhan rahmat dan harus dikenakan dengan cara yang berbeda. Ia juga menyerahkan adas, columbine, dan sekuntum daisy tanpa menyebut maknanya. Violet, katanya, sudah layu semua ketika ayahnya meninggal.
+Contoh klasiknya ada di *Hamlet* babak 4, adegan 5. Dalam adegan kegilaannya, Ophelia membagikan bunga kepada orang-orang di sekitarnya, tetapi hanya sedikit yang ia beri arti. Rosemary untuk mengenang, pansy untuk pikiran, lalu rue yang ia sebut tumbuhan rahmat dan harus dikenakan dengan cara yang berbeda. Ia juga menyerahkan adas, columbine, dan sekuntum daisy tanpa menyebut maknanya. Violet, katanya, sudah layu semua ketika ayahnya meninggal.
 
 Bagi banyak pembaca, kalimat tentang violet itulah yang membekas lama. Duka yang tak sanggup Ophelia ucapkan secara langsung bisa dibaca menemukan wadahnya pada bunga yang tidak ada, dan kerapuhannya tersampaikan lewat karangan kecil di tangannya. Arti untuk adas, columbine, atau daisy yang kamu temukan dalam catatan sebuah edisi Hamlet datang dari tradisi para penafsir. Teksnya sendiri hanya menjelaskan rosemary, pansy, dan rue.
 

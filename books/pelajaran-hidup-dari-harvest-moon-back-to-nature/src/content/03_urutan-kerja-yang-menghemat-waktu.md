@@ -32,9 +32,9 @@ Logikanya sederhana. Makin banyak yang terbawa sekali jalan, makin jarang kamu b
 
 ### Ongkos Kecil Setiap Kali Berpindah
 
-Di luar gim, langkah bolak-balik itu punya padanan yang lebih halus, yaitu berpindah-pindah tugas. Dalam [empat eksperimen yang terbit tahun 2001](https://doi.org/10.1037/0096-1523.27.4.763), Rubinstein, Meyer, dan Evans meminta orang dewasa muda berganti-ganti tugas, misalnya dari soal matematika ke pengelompokan bentuk geometris. Setiap pergantian menambah waktu. Ongkosnya membesar saat aturan tugasnya rumit dan mengecil saat ada petunjuk tugas mana yang harus dikerjakan.
+Di luar gim, langkah bolak-balik itu punya padanan yang lebih halus, yaitu berpindah-pindah tugas. Dalam empat eksperimen yang terbit tahun 2001, Rubinstein, Meyer, dan Evans meminta orang dewasa muda berganti-ganti tugas, misalnya dari soal matematika ke pengelompokan bentuk geometris. Setiap pergantian menambah waktu. Ongkosnya membesar saat aturan tugasnya rumit dan mengecil saat ada petunjuk tugas mana yang harus dikerjakan.
 
-Angkanya kecil, sekadar beberapa per sepuluh detik untuk mengaktifkan aturan tugas yang baru. Angka itu pun diukur dalam percobaan singkat di laboratorium, tanpa melibatkan hari kerja sungguhan. Namun [halaman APA tentang multitasking](https://www.apa.org/topics/research/multitasking) mengingatkan bahwa ongkos sekecil itu bisa menumpuk ketika orang terus berpindah sepanjang hari, sampai multitasking yang tampak efisien justru memakan lebih banyak waktu dan menambah kesalahan. David Meyer pernah memperkirakan jeda mental semacam itu bisa menghabiskan hingga 40 persen waktu produktif seseorang. Angka itu perkiraannya sendiri, dan eksperimen tadi tidak mengukurnya.
+Angkanya kecil, sekadar beberapa per sepuluh detik untuk mengaktifkan aturan tugas yang baru. Angka itu pun diukur dalam percobaan singkat di laboratorium, tanpa melibatkan hari kerja sungguhan. Namun APA mengingatkan bahwa ongkos sekecil itu bisa menumpuk ketika orang terus berpindah sepanjang hari, sampai multitasking yang tampak efisien justru memakan lebih banyak waktu dan menambah kesalahan. David Meyer pernah memperkirakan jeda mental semacam itu bisa menghabiskan hingga 40 persen waktu produktif seseorang. Angka itu perkiraannya sendiri, dan eksperimen tadi tidak mengukurnya.
 
 ### Menyusun Rute Harianmu
 

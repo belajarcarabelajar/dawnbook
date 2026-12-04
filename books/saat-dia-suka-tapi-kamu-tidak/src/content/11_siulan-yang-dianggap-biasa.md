@@ -8,7 +8,7 @@ Bab ini membahas siulan dan seruan semacam itu, yang sering disebut *catcalling*
 
 ### Angka Pelecehan di Ruang Publik
 
-[Survei Koalisi Ruang Publik Aman](https://ruangaman.com/survei2019/) (KRPA) tahun 2019 dikumpulkan secara daring dari 25 November sampai 10 Desember 2018, dengan 62.224 responden di 34 provinsi. Hasilnya, 64% responden perempuan pernah mengalami pelecehan di ruang publik, atau sekitar 3 dari 5. Pada responden laki-laki, angkanya 11%.
+Survei Koalisi Ruang Publik Aman (KRPA) tahun 2019 dikumpulkan secara daring dari 25 November sampai 10 Desember 2018, dengan 62.224 responden di 34 provinsi. Hasilnya, 64% responden perempuan pernah mengalami pelecehan di ruang publik, atau sekitar 3 dari 5. Pada responden laki-laki, angkanya 11%.
 
 Bentuk yang paling banyak dilaporkan adalah pelecehan verbal (60%), seperti komentar atas tubuh, siulan, klakson, dan komentar seksual. Tempat kejadiannya dekat dengan keseharian, antara lain jalanan umum, transportasi umum, serta sekolah dan kampus. Satu dari dua korban mengalami pelecehan sebelum menginjak usia 16 tahun, dan seragam sekolah (14%) termasuk pakaian yang dikenakan korban saat kejadian. Bagian ini mengingatkan bahwa sebagian korban masih berusia sekolah.
 
@@ -16,7 +16,7 @@ Perlu dicatat, survei ini terbuka, jadi siapa saja yang mau bisa mengisinya. Kar
 
 ### Hasil Survei Lanjutan KRPA
 
-KRPA kembali mengumpulkan data dari 25 November sampai 24 Desember 2021. [Halaman survei 2022](https://ruangaman.com/survei2022/) mencatat bahwa 79% responden perempuan pernah mengalami pelecehan. Bentuk luring (di luar internet) yang paling banyak dilaporkan adalah siulan atau suitan (67%), disusul komentar atas tubuh (31%).
+KRPA kembali mengumpulkan data dari 25 November sampai 24 Desember 2021. Dalam survei itu, 79% responden perempuan pernah mengalami pelecehan. Bentuk luring (di luar internet) yang paling banyak dilaporkan adalah siulan atau suitan (67%), disusul komentar atas tubuh (31%).
 
 Sama seperti sebelumnya, angka ini hanya menggambarkan para responden survei itu.
 
@@ -26,7 +26,7 @@ Pujian dari orang yang mengenalmu terasa berbeda. Seorang teman sekelas yang bil
 
 Karena terjadi di tempat umum dan cukup sering, orang yang menonton bisa menganggapnya biasa. Namun "biasa" bagi penonton tidak sama dengan "tidak apa-apa" bagi yang mengalaminya. Siulan dan komentar atas tubuh tercatat sebagai bentuk pelecehan verbal dalam survei KRPA di atas.
 
-Peneliti menyebut pengalaman ini *stranger harassment* (pelecehan oleh orang asing). [Sebuah studi tahun 2008](https://doi.org/10.1007/s11211-008-0073-0) menyebutnya sebagai pengalaman yang sering dialami perempuan dewasa muda, dan menemukan kaitan antara pelecehan oleh orang asing dan *self-objectification* (kecenderungan memandang tubuh sendiri seperti objek yang dinilai orang lain).
+Peneliti menyebut pengalaman ini *stranger harassment* (pelecehan oleh orang asing). Sebuah studi tahun 2008 menyebutnya sebagai pengalaman yang sering dialami perempuan dewasa muda, dan menemukan kaitan antara pelecehan oleh orang asing dan *self-objectification* (kecenderungan memandang tubuh sendiri seperti objek yang dinilai orang lain).
 
 Kaitan itu muncul pada perempuan yang menghadapinya secara pasif, dengan menyalahkan diri sendiri, atau dengan menganggapnya tidak berbahaya. Kaitan itu tidak muncul pada perempuan yang memakai cara aktif (*active coping*), misalnya menegur pelaku. Dalam studi itu, cara aktif ini jarang dipakai.
 
@@ -40,7 +40,7 @@ Temuan itu berupa kaitan dan belum menunjukkan sebab. Yang dibahas juga peleceha
 
 ### Pelecehan Nonfisik dalam Undang-Undang TPKS
 
-Indonesia punya [Undang-Undang Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual](https://peraturan.bpk.go.id/Details/207944/uu-no-12-tahun-2022) (UU TPKS), yang berlaku sejak 9 Mei 2022. Menurut teks Pasal 5, perbuatan seksual nonfisik dapat dipidana sebagai pelecehan seksual nonfisik jika memenuhi unsur berikut:
+Indonesia punya Undang-Undang Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual (UU TPKS), yang berlaku sejak 9 Mei 2022. Menurut teks Pasal 5, perbuatan seksual nonfisik dapat dipidana sebagai pelecehan seksual nonfisik jika memenuhi unsur berikut:
 
 - ditujukan pada tubuh, keinginan seksual, dan/atau organ reproduksi seseorang;
 - dilakukan dengan maksud merendahkan harkat dan martabat orang itu berdasarkan seksualitas dan/atau kesusilaannya.

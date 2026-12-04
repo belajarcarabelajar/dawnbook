@@ -8,9 +8,9 @@ Bab 4 mengikuti judul-judul yang menembus Barat lewat jalur dagang. Jalur para p
 
 ### Pasar yang Ditinggal Pemiliknya
 
-Sean Leonard memetakan jalur sunyi itu dalam artikel "Progress against the law" di *International Journal of Cultural Studies* tahun 2005 ([DOI 10.1177/1367877905055679](https://doi.org/10.1177/1367877905055679)). Ia menelusuri rentang 1976 sampai 1993 dan menemukan keadaan yang terdengar janggal. Para pemegang hak di Jepang waktu itu sudah meninggalkan pasar Amerika.
+Sean Leonard memetakan jalur sunyi itu dalam artikel "Progress against the law" di *International Journal of Cultural Studies* tahun 2005. Ia menelusuri rentang 1976 sampai 1993 dan menemukan keadaan yang terdengar janggal. Para pemegang hak di Jepang waktu itu sudah meninggalkan pasar Amerika.
 
-Ruang kosong itu diisi penggemar. Mereka bekerja seperti orang yang sedang menyebarkan keyakinan. Menonton sendiri tidak cukup; mereka mengajak, membujuk, dan memperkenalkan judul demi judul kepada orang yang belum pernah mendengarnya. Dalam pembacaan Leonard, semangat menularkan kegemaran itulah yang menyalakan gerakan anime di Amerika Serikat.
+Ruang kosong itu diisi penggemar. Mereka bekerja seperti orang yang sedang menyebarkan keyakinan. Menonton sendiri tidak cukup; mereka mengajak, membujuk, dan memperkenalkan judul demi judul kepada orang yang belum pernah mendengarnya. Menurut Leonard, semangat menularkan kegemaran itulah yang menyalakan gerakan anime di Amerika Serikat.
 
 Leonard lalu menarik argumennya ke pertanyaan yang lebih luas, yaitu bagaimana sebuah budaya menjadi global. Kamu tidak perlu menguasai teorinya untuk menangkap intinya. Budaya Jepang dikirim dari Tokyo, dan orang-orang di negeri lain ikut menjemputnya dari bawah.
 
@@ -30,11 +30,11 @@ Argumen ini gampang dibaca sebagai pembenaran pembajakan, padahal konteksnya sem
 
 Belakangan, perusahaan datang dengan layanan resmi yang skalanya jauh lebih besar. Penonton tidak perlu lagi bergantung pada terjemahan buatan penggemar, karena versi resminya tinggal dibuka lewat aplikasi berlangganan.
 
-Ukurannya bisa kamu lihat dari Crunchyroll. Pada Agustus 2021, Funimation Global Group, usaha bersama Sony Pictures Entertainment dan Aniplex, menuntaskan pembelian Crunchyroll dari AT&T senilai 1,175 miliar dolar AS ([siaran pers Sony Pictures](https://www.sonypictures.com/corp/press_releases/2021/0809/sonysfunimationglobalgroupcompletesacquisitionofcrunchyrollfromatt)). Saat itu Crunchyroll punya 5 juta pelanggan berbayar dan 120 juta pengguna terdaftar. Jauh lebih banyak orang yang mendaftar daripada yang membayar.
+Ukurannya bisa kamu lihat dari Crunchyroll. Pada Agustus 2021, Funimation Global Group, usaha bersama Sony Pictures Entertainment dan Aniplex, menuntaskan pembelian Crunchyroll dari AT&T senilai 1,175 miliar dolar AS. Saat itu Crunchyroll punya 5 juta pelanggan berbayar dan 120 juta pengguna terdaftar. Jauh lebih banyak orang yang mendaftar daripada yang membayar.
 
 Manga menempuh jalan serupa. Pada Januari 2019, Shueisha meluncurkan MANGA Plus secara global. Bab baru dari serial *Weekly Shonen Jump*, *Jump SQ*, dan *Shonen Jump+* terbit bersamaan dengan Jepang, sementara tiga bab pertama dan tiga bab terbaru bisa dibaca gratis. Pembaca di luar negeri bisa membaca bab yang sama pada waktu yang sama dengan pembaca di Jepang.
 
-Lalu ada Netflix. Pengumumannya pada Juli 2025 ([pengumuman Netflix](https://about.netflix.com/en/news/anime-for-every-fan-fueling-new-era-global-fandom)) menyebut bahwa lebih dari separuh anggotanya di seluruh dunia menonton anime, dan 80 sampai 90 persen penonton anime di sana menonton versi sulih suara (*dub*). Anime kini tidak lagi terbatas pada kelompok kecil yang betah membaca teks terjemahan di bagian bawah layar.
+Lalu ada Netflix. Pengumumannya pada Juli 2025 menyebut bahwa lebih dari separuh anggotanya di seluruh dunia menonton anime, dan 80 sampai 90 persen penonton anime di sana menonton versi sulih suara (*dub*). Anime kini tidak lagi terbatas pada kelompok kecil yang betah membaca teks terjemahan di bagian bawah layar.
 
 ### Inti Pembahasan
 

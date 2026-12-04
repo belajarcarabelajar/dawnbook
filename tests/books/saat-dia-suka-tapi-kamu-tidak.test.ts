@@ -77,9 +77,12 @@ describe("book saat-dia-suka-tapi-kamu-tidak", () => {
     for (const f of files) {
       const size = fs.statSync(path.join(BOOK, "src/content", f)).size;
       const isRef = f === "13_referensi.md";
-      // Referensi ceiling 12500: three trim rounds left it at 12007 bytes, and GEMINI.md section 20 caps size-reduction rewrites at three.
-      const max = isRef ? 12500 : 9000;
-      const min = isRef ? 3000 : 5500;
+      // Referensi ceiling 17500 (owner, 2026-12-04, "raise caps to fit"): the APA conversion with [URL](URL)
+      // links made it 15841 bytes; the cap is that size plus 10 percent.
+      const max = isRef ? 17500 : 9000;
+      // Chapter floor 4500 (owner, 2026-12-04): moving every inline link into Referensi (GEMINI.md section 29)
+      // shortened the chapters, and padding them back would add content.
+      const min = isRef ? 3000 : 4500;
       expect({ f, ok: size >= min && size <= max }).toEqual({ f, ok: true });
     }
   });

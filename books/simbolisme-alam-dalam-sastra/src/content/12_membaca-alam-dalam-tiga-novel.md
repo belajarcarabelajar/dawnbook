@@ -6,7 +6,7 @@ Sampai di sini kamu sudah memegang cukup banyak alat, dari langit yang ikut berd
 
 ### Dedaunan, Batu, dan Malam Badai
 
-[Wuthering Heights](https://www.gutenberg.org/cache/epub/768/pg768-images.html) terbit pada 1847. Di bab kesembilannya, Catherine mencoba menjelaskan dua cinta yang ia rasakan, dan kata-kata biasa ternyata tidak cukup, sehingga ia meminjam alam. Cintanya kepada Linton ia samakan dengan dedaunan di hutan, yang kelak akan diubah oleh waktu. Cintanya kepada Heathcliff ia samakan dengan batu-batu abadi di bawahnya. Lalu ia sampai pada pengakuan bahwa dirinya adalah Heathcliff.
+*Wuthering Heights* terbit pada 1847. Di bab kesembilannya, Catherine mencoba menjelaskan dua cinta yang ia rasakan, dan kata-kata biasa ternyata tidak cukup, sehingga ia meminjam alam. Cintanya kepada Linton ia samakan dengan dedaunan di hutan, yang kelak akan diubah oleh waktu. Cintanya kepada Heathcliff ia samakan dengan batu-batu abadi di bawahnya. Lalu ia sampai pada pengakuan bahwa dirinya adalah Heathcliff.
 
 Perbandingan itu berlanjut. Jiwa Linton, kata Catherine, berbeda dari jiwa Heathcliff seperti cahaya bulan berbeda dari kilat, atau embun beku dari api. Ia juga menceritakan mimpi yang berakhir dengan dirinya terlempar ke padang semak di puncak Wuthering Heights, lalu terbangun sambil terisak karena bahagia. Satu tokoh dipasangkan dengan sesuatu yang lembut dan berubah, tokoh lain dengan sesuatu yang keras, liar, dan bertahan. Pembaca dapat menangkap peta perasaan Catherine dari pilihan bendanya.
 
@@ -18,11 +18,11 @@ Ronggeng Dukuh Paruk karya Ahmad Tohari, yang edisi Gramedia pertamanya terbit a
 
 Alam di dukuh ini juga memberi tanda. Menjelang musibah keracunan bongkrek, daun-daun puring layu, kamboja berbunga di luar musimnya, dan burung kedasih berbunyi sejak malam turun sampai fajar. Firasat itu datang dari tanaman dan seekor burung, dan bagi banyak pembaca rasa cemasnya tumbuh pelan sebelum petaka tiba. Kemarau di awal cerita sering dibaca sebagai gambaran kemiskinan dukuh itu, lahir maupun batin.
 
-Alam dalam novel ini juga sudah dikaji secara akademik. [Kajian ekokritik Mukhlis (2023)](https://www.syekhnurjati.ac.id/Jurnal/index.php/jeill/article/view/11655) menelusuri potret lingkungan hidup dan pesan ekologis dalam trilogi Ronggeng Dukuh Paruk. Kalau kamu ingin membaca dukuh ini dengan kacamata lingkungan, kajian itu bisa menjadi titik berangkat.
+Alam dalam novel ini juga sudah dikaji secara akademik. Kajian ekokritik Mukhlis (2023) menelusuri potret lingkungan hidup dan pesan ekologis dalam trilogi Ronggeng Dukuh Paruk. Kalau kamu ingin membaca dukuh ini dengan kacamata lingkungan, kajian itu bisa menjadi titik berangkat.
 
 ### Santiago dan Marlin di Arus Teluk
 
-Dalam [The Old Man and the Sea](https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780684801223), yang terbit pada 1952, Ernest Hemingway memulai dengan kegagalan. Santiago, nelayan yang sudah menua, telah delapan puluh empat hari tidak mendapat seekor ikan pun. Manolin, anak yang biasa menemaninya, sudah dipindahkan ke perahu lain. Pada hari kedelapan puluh lima ia mendayung sendirian ke Arus Teluk.
+Dalam *The Old Man and the Sea*, yang terbit pada 1952, Ernest Hemingway memulai dengan kegagalan. Santiago, nelayan yang sudah menua, telah delapan puluh empat hari tidak mendapat seekor ikan pun. Manolin, anak yang biasa menemaninya, sudah dipindahkan ke perahu lain. Pada hari kedelapan puluh lima ia mendayung sendirian ke Arus Teluk.
 
 Jauh di tengah laut ia mengait seekor marlin raksasa. Dalam perjalanan pulang, hiu-hiu mencabik ikan itu sedikit demi sedikit, dan yang tiba di pelabuhan hanya kerangkanya. Di tengah perjuangan itu Santiago memegang keyakinan bahwa seseorang boleh saja dihancurkan, tetapi ia tidak bisa dikalahkan. Novel ini meraih Hadiah Pulitzer untuk fiksi pada 1953.
 
