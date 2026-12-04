@@ -6,7 +6,7 @@ Di bab ini kita melihat apa kata penelitian tentang *flirting*, atau tebar peson
 
 ### Lima Gaya Tebar Pesona
 
-Hall dan rekan-rekannya menyusun sebuah alat ukur bernama *Flirting Styles Inventory* ([Hall dkk., 2010](https://doi.org/10.1080/01463373.2010.524874)). Judul penelitiannya menyebut topik ini sebagai perbedaan individual dalam cara mengomunikasikan ketertarikan romantis. Artinya, orang berbeda-beda dalam cara menunjukkan rasa suka.
+Hall dan rekan-rekannya menyusun sebuah alat ukur bernama *Flirting Styles Inventory* (Hall dkk., 2010). Penelitian itu memandang topik ini sebagai perbedaan individual dalam cara mengomunikasikan ketertarikan romantis. Artinya, orang berbeda-beda dalam cara menunjukkan rasa suka.
 
 Dari alat ukur itu dikenal lima gaya:
 
@@ -18,19 +18,19 @@ Dari alat ukur itu dikenal lima gaya:
 
 ### Gerak-gerik Tiga Gaya di Obrolan Pertama
 
-Sebagian gaya itu juga tampak dalam perilaku. [Hall dan Xing (2015)](https://doi.org/10.1007/s10919-014-0199-8) mengamati 51 pasang orang asing, atau 102 orang, yang mengobrol selama 10 sampai 12 menit. Ringkasan penelitian mereka mencatat tiga pola berikut.
+Sebagian gaya itu juga tampak dalam perilaku. Hall dan Xing (2015) mengamati 51 pasang orang asing, atau 102 orang, yang mengobrol selama 10 sampai 12 menit. Hasilnya memperlihatkan tiga pola berikut.
 
 - orang bergaya sopan menunjukkan perilaku yang lebih menahan diri dan menjaga jarak;
 - orang bergaya jenaka menunjukkan perilaku yang lebih jelas melibatkan lawan bicara dan lebih kentara menggoda;
 - orang bergaya tulus lebih banyak tersenyum dan lebih sedikit gelisah (*fidgeting*).
 
-Gambaran yang lebih hidup datang dari sebuah [rilis berita universitas](https://news.ku.edu/news/article/2013/09/11/new-book-outlines-five-types-flirting-styles) tahun 2013 tentang buku Hall. Orang bergaya jenaka, misalnya, menikmati tebar pesona demi kesenangannya sendiri, bahkan ketika hubungan atau kencan singkat adalah hal terakhir di pikirannya. Orang bergaya sopan bisa butuh waktu sangat lama sampai pesannya tersampaikan. Orang bergaya fisik lebih mungkin mengira lawan bicaranya tertarik, padahal tidak. Sementara itu, orang bergaya tulus mencari kedekatan emosional.
+Gambaran yang lebih hidup datang dari sebuah rilis berita universitas tahun 2013 tentang buku Hall. Orang bergaya jenaka, misalnya, menikmati tebar pesona demi kesenangannya sendiri, bahkan ketika hubungan atau kencan singkat adalah hal terakhir di pikirannya. Orang bergaya sopan bisa butuh waktu sangat lama sampai pesannya tersampaikan. Orang bergaya fisik lebih mungkin mengira lawan bicaranya tertarik, padahal tidak. Sementara itu, orang bergaya tulus mencari kedekatan emosional.
 
 Coba bayangkan akibatnya. Candaan dari orang bergaya jenaka bisa terasa seperti rayuan, padahal mungkin dia hanya menikmati obrolan. Sebaliknya, orang bergaya sopan bisa saja sedang tertarik tanpa kamu sadari. Perilaku yang sama bisa membawa niat yang berbeda, tergantung siapa pelakunya.
 
 ### Enam Alasan di Balik Tebar Pesona
 
-Selain gaya, ada pula alasan. [Henningsen (2004)](https://doi.org/10.1023/B:SERS.0000023068.49352.4b) menyebut enam motivasi orang melakukan *flirting*:
+Selain gaya, ada pula alasan. Henningsen (2004) menyebut enam motivasi orang melakukan *flirting*:
 
 - seks (*sex*);
 - kesenangan (*fun*);
@@ -45,7 +45,7 @@ Henningsen membingkai temuan ini sebagai sumber salah komunikasi. Kalau dua oran
 
 ### Keramahan yang Disangka Rayuan
 
-Soal keramahan yang disalahartikan ini sudah diteliti sejak lama. Judul penelitian [Abbey (1982)](https://doi.org/10.1037/0022-3514.42.5.830) langsung bertanya apakah laki-laki salah membaca keramahan perempuan. Penelitian ini berlangsung di laboratorium dalam 36 sesi dengan 144 mahasiswa. Peserta mengobrol selama lima menit, sementara pengamat lain menonton tanpa terlihat.
+Soal keramahan yang disalahartikan ini sudah diteliti sejak lama. Abbey (1982) langsung bertanya apakah laki-laki salah membaca keramahan perempuan. Penelitian ini berlangsung di laboratorium dalam 36 sesi dengan 144 mahasiswa. Peserta mengobrol selama lima menit, sementara pengamat lain menonton tanpa terlihat.
 
 Hasilnya, peserta laki-laki, baik yang ikut mengobrol maupun yang mengamati, menilai lawan bicara perempuan dalam percakapan itu lebih *promiscuous* dan *seductive*, kira-kira berarti lebih bebas secara seksual dan lebih menggoda, dibanding penilaian peserta perempuan.
 

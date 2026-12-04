@@ -36,7 +36,7 @@ Satu ranting hanya memberi satu potong kayu, satu tunggul enam, dan Panduan Prim
 
 ### Biaya Peluang
 
-Ekonom menyebut harga tersembunyi ini biaya peluang (*opportunity cost*), yakni nilai dari alternatif terbaik berikutnya yang kamu lepaskan ketika memutuskan sesuatu. Rumusan itu dikutip [St. Louis Fed](https://www.stlouisfed.org/open-vault/2020/january/real-life-examples-opportunity-cost) dari Andrea Caceres-Santamaria (2019). Halaman itu juga memberi contoh yang kebetulan datang dari ladang. Petani yang memutuskan menanam gandum melepaskan jagung atau kedelai yang bisa ia tanam, juga cara lain memakai lahan dan peralatannya.
+Ekonom menyebut harga tersembunyi ini biaya peluang (*opportunity cost*), yakni nilai dari alternatif terbaik berikutnya yang kamu lepaskan ketika memutuskan sesuatu. Rumusan itu dikutip St. Louis Fed dari Andrea Caceres-Santamaria (2019). Lembaga itu juga memberi contoh yang kebetulan datang dari ladang. Petani yang memutuskan menanam gandum melepaskan jagung atau kedelai yang bisa ia tanam, juga cara lain memakai lahan dan peralatannya.
 
 Menyerahkan cangkul ke Saibara punya pola yang sama. Yang dibayar adalah uang, bijih, dan tiga hari menggarap ladang dengan alat itu. Imbalannya datang belakangan, sebagai jangkauan yang lebih luas dan badan yang lebih jarang lelah.
 

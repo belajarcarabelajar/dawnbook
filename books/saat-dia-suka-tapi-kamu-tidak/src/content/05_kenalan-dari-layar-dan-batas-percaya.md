@@ -6,7 +6,7 @@ Sebelum lanjut, satu hal perlu jelas. Bab ini membahas cara mengatur kecepatan p
 
 ### Sapaan Rutin dalam Tahap Awal Penipuan Asmara
 
-Peneliti Whitty mewawancarai dua puluh orang yang pernah menjadi korban penipuan asmara daring (*romance scam*), baik yang kehilangan uang maupun yang tidak. Dari wawancara itu ia menyusun [model tahapan penipuan asmara daring](https://doi.org/10.1093/bjc/azt009). Tiga tahap pertamanya adalah:
+Peneliti Whitty mewawancarai dua puluh orang yang pernah menjadi korban penipuan asmara daring (*romance scam*), baik yang kehilangan uang maupun yang tidak. Dari wawancara itu ia menyusun model tahapan penipuan asmara daring. Tiga tahap pertamanya adalah:
 
 - Tahap 1, korban termotivasi untuk menemukan pasangan yang ideal.
 - Tahap 2, korban disuguhi profil yang tampak ideal.
@@ -28,21 +28,21 @@ Pesan selamat pagi tidak otomatis berbahaya, karena sapaan rutin juga bisa datan
 
 ### Ketika AI Ikut Menulis Pesan Rayuan
 
-Ada lapisan baru yang perlu kamu tahu. Survei vendor [McAfee](https://www.mcafee.com/blogs/internet-security/love-bytes-how-ai-is-shaping-modern-love/) pada Januari 2024 terhadap 7.000 orang dewasa di tujuh negara mencatat hampir satu dari empat orang Amerika pernah mempercantik foto atau konten kencan mereka dengan AI (*artificial intelligence*, kecerdasan buatan). Survei yang sama mencatat bahwa hanya 24% responden yakin bisa mengenali pesan tulisan AI.
+Ada lapisan baru yang perlu kamu tahu. Survei vendor McAfee pada Januari 2024 terhadap 7.000 orang dewasa di tujuh negara mencatat hampir satu dari empat orang Amerika pernah mempercantik foto atau konten kencan mereka dengan AI (*artificial intelligence*, kecerdasan buatan). Survei yang sama mencatat bahwa hanya 24% responden yakin bisa mengenali pesan tulisan AI.
 
-[Laporan Mashable](https://mashable.com/article/singles-using-ai-to-date-up-300-percent-match) tentang survei Match dan Kinsey Institute terhadap sekitar 5.000 lajang di Amerika Serikat mencatat 26% memakai AI untuk membantu urusan kencan, sementara 36% menganggap memakai AI untuk membuat percakapan sebagai alasan untuk mundur (*dealbreaker*).
+Laporan Mashable tentang survei Match dan Kinsey Institute terhadap sekitar 5.000 lajang di Amerika Serikat mencatat 26% memakai AI untuk membantu urusan kencan, sementara 36% menganggap memakai AI untuk membuat percakapan sebagai alasan untuk mundur (*dealbreaker*).
 
 Angka-angka ini mengingatkan bahwa pesan yang manis dan rapi belum tentu ditulis sendiri oleh pengirimnya. Kalimat indah tidak perlu langsung dicurigai. Untuk menilai seseorang, lihat juga apakah tindakannya konsisten dengan kata-katanya.
 
 ### Gambaran Kekerasan Berbasis Gender dari CATAHU 2025
 
-Di Indonesia, Komnas Perempuan mencatat dalam [CATAHU 2025](https://komnasperempuan.go.id/catatan-tahunan-detail/catahu-2025-menguatkan-data-mengatasi-kerentanan-mendesak-negara-bersikap-untuk-keadilan-korban) sebanyak 376.529 kasus kekerasan berbasis gender terhadap perempuan sepanjang 2025, dan 89,76% di antaranya terjadi di ranah personal. Angka ini menggambarkan kekerasan berbasis gender yang tercatat secara umum. Angka itu tidak mengukur risiko bertemu kenalan daring.
+Di Indonesia, Komnas Perempuan mencatat dalam CATAHU 2025 sebanyak 376.529 kasus kekerasan berbasis gender terhadap perempuan sepanjang 2025, dan 89,76% di antaranya terjadi di ranah personal. Angka ini menggambarkan kekerasan berbasis gender yang tercatat secara umum. Angka itu tidak mengukur risiko bertemu kenalan daring.
 
-[Lembar fakta CATAHU 2025](https://komnasperempuan.go.id/file-manager/frontend/Lembar%20Fakta%20CATAHU%20Komnas%20Perempuan%202025?ref=IkltVjVTakZqTWxa66993c4d1ef55c649529ce5934120c9994fNVNXcHZhVm96Vm14ak0xRnBURU5LYldGWGVHeGliVVowV2xOSk5rbHFWVFJQVjBwcFdtcGthVXhYUm1sTmFrVjBUa2RWTVU1RE1EVk5SRWw2VEZSRmVsbDZTbWhhUjBacFRUSkpORTE1TlZGU1JWbHBURU5LYTFsWVVteFlNMHBzWTFoV2JHTXpVV2xQYVVsNVRVUkpNa3hVUVhwTVZFMTNTVVJGTUU5cVZUVlBha1V5U1dsM2FWcFlhSGRoV0Vwb1pFZHNkbUpwU1RaSmFrbDNUV3BaZEUxRVRYUk5la0ZuVFZSVk5rNVVhelpOVkZscFpsRTlQU0k9Ig%3D%3D) menyebut bahwa di antara pengaduan yang masuk ke Komnas Perempuan, kekerasan berbasis gender *online* (KBGO) masih menjadi bentuk yang paling dominan, dengan 1.091 kasus pada 2025. Bacalah angka ini dengan tepat. Angka 1.091 hanya menghitung pengaduan ke Komnas Perempuan, sehingga jumlah seluruh kasus KBGO di Indonesia tidak tergambar di sana.
+Lembar fakta CATAHU 2025 menyebut bahwa di antara pengaduan yang masuk ke Komnas Perempuan, kekerasan berbasis gender *online* (KBGO) masih menjadi bentuk yang paling dominan, dengan 1.091 kasus pada 2025. Bacalah angka ini dengan tepat. Angka 1.091 hanya menghitung pengaduan ke Komnas Perempuan, sehingga jumlah seluruh kasus KBGO di Indonesia tidak tergambar di sana.
 
 ### Kebiasaan Aman Sebelum Bertemu Kenalan Daring
 
-Panduan kencan aman dari [RAINN](https://rainn.org/strategies-to-reduce-risk-increase-safety/tips-for-safer-dating-online-and-in-person/) bisa kamu sesuaikan menjadi beberapa kebiasaan sederhana:
+Panduan kencan aman dari RAINN bisa kamu sesuaikan menjadi beberapa kebiasaan sederhana:
 
 - Luangkan waktu untuk mengenal orangnya, dan bertemu hanya saat kamu sudah nyaman. Desakan untuk cepat bertemu adalah tanda bahaya (*red flag*).
 - Jangan terburu-buru memindahkan obrolan keluar dari platform tempat kalian berkenalan. McAfee juga mencatat bahwa penipu cepat memindahkan percakapan ke aplikasi chat lain.

@@ -4,7 +4,7 @@ Sarapan belum habis, jam dinding menunjuk pukul delapan, dan lagu pembuka si rob
 
 ### Robot Kucing Biru Setiap Minggu Pagi
 
-Jadwal itu punya tanggal lahir. RCTI mengambil alih hak siar Doraemon pada 9 Desember 1990 dan menayangkannya setiap Minggu pukul 08.00 WIB, setelah serial ini sempat tayang lebih dulu di TVRI, seperti dicatat [detikJogja](https://www.detik.com/jogja/budaya/d-8297372/kapan-doraemon-rilis-ini-sejarahnya-hingga-berhenti-tayang-di-tv-indonesia). Slot itu bertahan sekitar 35 tahun. Dalam rentang selama itu, anak yang dulu menonton sambil sarapan bisa saja kini sudah punya anak sendiri.
+Jadwal itu punya tanggal lahir. RCTI mengambil alih hak siar Doraemon pada 9 Desember 1990 dan menayangkannya setiap Minggu pukul 08.00 WIB, setelah serial ini sempat tayang lebih dulu di TVRI. Slot itu bertahan sekitar 35 tahun. Dalam rentang selama itu, anak yang dulu menonton sambil sarapan bisa saja kini sudah punya anak sendiri.
 
 Karena kebiasaannya begitu panjang, hilangnya dari jadwal terasa janggal. Dari akhir Desember 2025 sampai awal Januari 2026, Doraemon menghilang dari jadwal RCTI tanpa penjelasan resmi.
 
@@ -30,7 +30,7 @@ Penggemar juga butuh tempat berkumpul. *Comic Frontier*, yang akrab disebut Comi
 
 Di aula yang sama, circle Indonesia berdiri sejajar dengan kreator dari Jepang. Penggemar lokal mengolah budaya pop Jepang yang mereka terima menjadi karya baru.
 
-Pengolahan serupa tampak pada *cosplay*, kegiatan berdandan menyerupai tokoh fiksi. Ranny Rastati meneliti anak muda Muslim yang ber-cosplay dengan hijab dalam artikelnya di *Jurnal Masyarakat dan Budaya* tahun 2015 ([DOI 10.14203/jmb.v17i3.326](https://doi.org/10.14203/jmb.v17i3.326)). Para *cosplayer* itu menerima praktik ini selama mengikuti syariat, menghindari pose yang berlebihan, dan menghindari kontak dekat saat berfoto. Dengan kata lain, penggemar menyesuaikan daya tarik budaya itu dengan nilai yang mereka pegang.
+Pengolahan serupa tampak pada *cosplay*, kegiatan berdandan menyerupai tokoh fiksi. Ranny Rastati meneliti anak muda Muslim yang ber-cosplay dengan hijab dalam artikelnya di *Jurnal Masyarakat dan Budaya* tahun 2015. Para *cosplayer* itu menerima praktik ini selama mengikuti syariat, menghindari pose yang berlebihan, dan menghindari kontak dekat saat berfoto. Dengan kata lain, penggemar menyesuaikan daya tarik budaya itu dengan nilai yang mereka pegang.
 
 ### Menggambar untuk Penonton Negeri Lain
 

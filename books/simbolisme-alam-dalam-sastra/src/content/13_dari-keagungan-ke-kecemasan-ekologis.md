@@ -4,7 +4,7 @@ Apakah dua orang yang menatap puncak gunung bersalju yang sama, satu dari abad k
 
 ### Gemetar yang Menyenangkan dari Burke
 
-Romantisisme dalam seni dan sastra berkembang dari akhir abad ke-18 sampai kira-kira pertengahan abad ke-19. Salah satu gagasan yang kerap dikaitkan dengan masa itu datang dari [A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful](https://jacklynch.net/Texts/sublime.html) karya Edmund Burke, terbit 1757. Burke mengamati bahwa bahaya dan rasa sakit terasa mengerikan ketika menekan kita dari dekat. Dari jarak tertentu, keduanya malah bisa memberi rasa senang yang ganjil, dan rasa senang itulah yang ia sebut *sublime*, keagungan yang menggetarkan. Keluasan dan ketakterhinggaan termasuk hal yang membangkitkannya.
+Romantisisme dalam seni dan sastra berkembang dari akhir abad ke-18 sampai kira-kira pertengahan abad ke-19. Salah satu gagasan yang kerap dikaitkan dengan masa itu datang dari *A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful* karya Edmund Burke, terbit 1757. Burke mengamati bahwa bahaya dan rasa sakit terasa mengerikan ketika menekan kita dari dekat. Dari jarak tertentu, keduanya malah bisa memberi rasa senang yang ganjil, dan rasa senang itulah yang ia sebut *sublime*, keagungan yang menggetarkan. Keluasan dan ketakterhinggaan termasuk hal yang membangkitkannya.
 
 Gagasan Burke membantu membaca badai di tengah laut atau puncak yang diselimuti salju, yang sering muncul dalam puisi Romantik. Pemandangan semacam itu membuat manusia merasa kecil, sedikit terancam, dan pada saat yang sama terpesona. Bagi banyak pembaca, alam dalam karya-karya itu memantulkan kekuatan yang jauh melampaui akal, sesuatu yang layak dipuja.
 
@@ -22,13 +22,13 @@ Untuk cerita yang menaruh perubahan iklim di pusatnya, kini ada sebutan *cli-fi*
 
 ### Albatros di Leher Sang Pelaut
 
-Dua karya bisa memperlihatkan jarak antara kedua cara pandang itu. Yang pertama adalah [The Rime of the Ancient Mariner](https://www.poetryfoundation.org/poems/43997/the-rime-of-the-ancient-mariner-text-of-1834) karya Coleridge, yang pertama terbit pada 1798 dalam *Lyrical Ballads*. Seorang pelaut menembak seekor albatros dengan busur silang. Kapalnya kemudian terdiam tanpa angin di bawah langit sepanas tembaga dan matahari semerah darah. Air ada di mana-mana, tetapi tak setetes pun bisa diminum. Awak kapal menyalahkan si pelaut, dan albatros itu pun dikalungkan di lehernya.
+Dua karya bisa memperlihatkan jarak antara kedua cara pandang itu. Yang pertama adalah *The Rime of the Ancient Mariner* karya Coleridge, yang pertama terbit pada 1798 dalam *Lyrical Ballads*. Seorang pelaut menembak seekor albatros dengan busur silang. Kapalnya kemudian terdiam tanpa angin di bawah langit sepanas tembaga dan matahari semerah darah. Air ada di mana-mana, tetapi tak setetes pun bisa diminum. Awak kapal menyalahkan si pelaut, dan albatros itu pun dikalungkan di lehernya.
 
 Banyak pembaca menafsirkan rangkaian ini sebagai hukuman dari tatanan moral semesta. Satu tindakan terhadap seekor burung dijawab oleh langit dan laut sekaligus. Dalam bacaan itu, alam masih berdiri di atas manusia, berwibawa, dan sanggup menjatuhkan vonis.
 
 ### Abu di Jalan Ayah dan Anak
 
-Karya kedua adalah [The Road](https://www.penguinrandomhouse.com/books/110490/the-road-by-cormac-mccarthy/) karya Cormac McCarthy, terbit 2006 dan meraih Pulitzer untuk fiksi pada 2007. Seorang ayah dan anaknya berjalan menyusuri Amerika yang terbakar. Abu terbawa angin, langit gelap, dan hampir semua kehidupan sudah lenyap. Lanskap yang sunyi itu sering dibaca sebagai gambaran kepunahan dan akibat dari kegagalan manusia, dan bagi banyak pembaca diamnya terasa seperti putus asa yang sulit ditawar.
+Karya kedua adalah *The Road* karya Cormac McCarthy, terbit 2006 dan meraih Pulitzer untuk fiksi pada 2007. Seorang ayah dan anaknya berjalan menyusuri Amerika yang terbakar. Abu terbawa angin, langit gelap, dan hampir semua kehidupan sudah lenyap. Lanskap yang sunyi itu sering dibaca sebagai gambaran kepunahan dan akibat dari kegagalan manusia, dan bagi banyak pembaca diamnya terasa seperti putus asa yang sulit ditawar.
 
 Letakkan keduanya berdampingan. Pada Coleridge, langit dan laut masih punya suara, cukup lantang untuk menuntut balas atas seekor burung. Pada McCarthy, langit yang gelap tak lagi berkata apa-apa, dan yang tampak hanyalah ayah dan anak yang terus berjalan. Jarak di antara kedua karya itu kira-kira sama dengan jarak antara keagungan dan kecemasan.
 

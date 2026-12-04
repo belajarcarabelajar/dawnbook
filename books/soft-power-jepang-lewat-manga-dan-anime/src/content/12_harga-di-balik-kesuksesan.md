@@ -6,7 +6,7 @@ Sepanjang buku ini, manga dan anime tampil sebagai wajah Jepang di mata dunia. B
 
 ### Gaji Animator Antara yang Tertinggal
 
-Mulailah dari meja paling bawah. Animator antara (*douga*) menggambar bingkai-bingkai di antara gerakan kunci. Survei JAniCA tahun 2023, seperti dilaporkan [nippon.com](https://www.nippon.com/en/in-depth/d01174/), menemukan penghasilan rata-rata mereka 2,63 juta yen setahun. Rata-rata seluruh industri anime 4,56 juta yen, hampir sama dengan 4,60 juta yen untuk seluruh pegawai sektor swasta Jepang.
+Mulailah dari meja paling bawah. Animator antara (*douga*) menggambar bingkai-bingkai di antara gerakan kunci. Survei JAniCA tahun 2023 menemukan penghasilan rata-rata mereka 2,63 juta yen setahun. Rata-rata seluruh industri anime 4,56 juta yen, hampir sama dengan 4,60 juta yen untuk seluruh pegawai sektor swasta Jepang.
 
 Rata-rata industri yang tampak wajar itu menyembunyikan selisih yang lebar di bagian bawah. Animator antara dibayar jauh di bawah rata-rata industrinya sendiri.
 
@@ -20,7 +20,7 @@ Lalu ada upah per jam. Median upah per jam para responden 1.111 yen, sedikit di 
 
 ### Laporan Regulator Persaingan Usaha
 
-Keluhan semacam ini akhirnya sampai ke meja regulator. Pada 24 Desember 2025, [Komisi Perdagangan yang Adil Jepang](https://www.jftc.go.jp/en/pressreleases/yearly-2025/December/251224.html) (*Japan Fair Trade Commission*, JFTC) merilis laporan pencarian fakta tentang lingkungan transaksi para kreator di lokasi produksi film dan anime, lalu mengirimkannya kepada anggota komite produksi dan perusahaan produksi. JFTC menyatakan akan bertindak tegas atas pelanggaran Undang-Undang Antimonopoli, undang-undang transaksi usaha kecil dan menengah, serta undang-undang pekerja lepas.
+Keluhan semacam ini akhirnya sampai ke meja regulator. Pada 24 Desember 2025, Komisi Perdagangan yang Adil Jepang (*Japan Fair Trade Commission*, JFTC) merilis laporan pencarian fakta tentang lingkungan transaksi para kreator di lokasi produksi film dan anime, lalu mengirimkannya kepada anggota komite produksi dan perusahaan produksi. JFTC menyatakan akan bertindak tegas atas pelanggaran Undang-Undang Antimonopoli, undang-undang transaksi usaha kecil dan menengah, serta undang-undang pekerja lepas.
 
 Anime News Network melaporkan bahwa survei di balik laporan itu mencakup 130 perusahaan dan 165 pekerja lepas, dan 52,1 persen animator tidak puas dengan bayarannya. Keluhannya terdengar biasa sekaligus menyakitkan, seperti pembayaran yang terlambat atau dipotong, revisi yang tidak dibayar, dan kontrak yang syaratnya ditentukan sepihak. Ingat pula model komite produksi di bab 3, tempat studio animasi sering hanya menjadi anggota kecil, atau tidak menjadi anggota sama sekali.
 

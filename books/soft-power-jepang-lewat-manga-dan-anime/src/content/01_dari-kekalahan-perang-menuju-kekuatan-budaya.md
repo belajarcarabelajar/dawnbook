@@ -8,7 +8,7 @@ Buku ini menelusuri jalan itu, mulai dari siapa yang mendorongnya dan berapa uan
 
 ### Kekuatan yang Bekerja Lewat Daya Tarik
 
-Alat itu bernama *soft power*. Ilmuwan politik Joseph S. Nye Jr. menuliskannya dalam artikel ["Soft Power"](https://doi.org/10.2307/1148580) di jurnal *Foreign Policy* nomor 80, edisi musim gugur 1990. Ia membedakan dua cara membuat pihak lain melakukan apa yang kamu mau. Yang pertama adalah perintah dan paksaan, *hard power*. Cara kedua lebih halus, karena kamu membuat pihak lain menginginkan hal yang sama denganmu. Bahan bakarnya budaya, ideologi, dan lembaga internasional.
+Alat itu bernama *soft power*. Ilmuwan politik Joseph S. Nye Jr. menuliskannya dalam artikel "Soft Power" di jurnal *Foreign Policy* nomor 80, edisi musim gugur 1990. Ia membedakan dua cara membuat pihak lain melakukan apa yang kamu mau. Yang pertama adalah perintah dan paksaan, *hard power*. Cara kedua lebih halus, karena kamu membuat pihak lain menginginkan hal yang sama denganmu. Bahan bakarnya budaya, ideologi, dan lembaga internasional.
 
 Dalam buku *Soft Power: The Means to Success in World Politics* (PublicAffairs, 2004), Nye merumuskannya lebih tajam. *Soft power* adalah kemampuan menarik dan membujuk, yang lahir dari budaya, cita-cita politik, dan kebijakan sebuah negara. Lawannya adalah kemampuan memaksa yang bersandar pada kekuatan militer atau ekonomi.
 
@@ -22,7 +22,7 @@ Penilaian itu layak kamu bawa sepanjang buku ini. Daya tarik budaya sebuah bangs
 
 ### Gross National Cool Versi McGray
 
-Dua belas tahun kemudian, Douglas McGray membalik nada pesimis itu dalam artikel ["Japan's Gross National Cool"](https://doi.org/10.2307/3183487) di *Foreign Policy* nomor 130 (Mei/Juni 2002). Ekonomi Jepang saat itu sedang lesu, tetapi McGray melihat pengaruh budayanya malah membesar. Musik pop, elektronik, mode, animasi, dan makanan Jepang menyebar luas, sampai ia menilai Jepang lebih pantas disebut adidaya budaya ketimbang pada dekade 1980-an.
+Dua belas tahun kemudian, Douglas McGray membalik nada pesimis itu dalam artikel "Japan's Gross National Cool" di *Foreign Policy* nomor 130 (Mei/Juni 2002). Ekonomi Jepang saat itu sedang lesu, tetapi McGray melihat pengaruh budayanya malah membesar. Musik pop, elektronik, mode, animasi, dan makanan Jepang menyebar luas, sampai ia menilai Jepang lebih pantas disebut adidaya budaya ketimbang pada dekade 1980-an.
 
 McGray terang-terangan membingkai kekerenan nasional itu sebagai *soft power* dalam pengertian Nye. Namun ia menyisakan pertanyaan yang belum tuntas sampai sekarang. Mampukah Jepang benar-benar memanfaatkan modal itu, dengan budaya yang cenderung tertutup? Pertanyaan ini akan muncul lagi ketika kita membahas Kementerian Luar Negeri di bab 6 dan program Cool Japan di bab 7.
 
@@ -34,7 +34,7 @@ Bagi pembaca di Indonesia, sejarah ini terasa dekat. Asia Tenggara adalah salah 
 
 ### Ketika Konten Melampaui Semikonduktor
 
-Sekarang lompat ke hari ini. Asosiasi industri animasi Jepang (AJA), dalam [ringkasan *Anime Industry Report 2025*](https://aja.gr.jp/download/air2025samary_en), mencatat pasar anime Jepang pada 2024 sekitar 3,84 triliun yen, dan 56,5 persen di antaranya datang dari luar negeri. Sejak 2023, pendapatan anime dari luar negeri sudah lebih besar daripada pasar domestik.
+Sekarang lompat ke hari ini. Menurut ringkasan *Anime Industry Report 2025* dari asosiasi industri animasi Jepang (AJA), pasar anime Jepang pada 2024 bernilai sekitar 3,84 triliun yen, dan 56,5 persen di antaranya datang dari luar negeri. Sejak 2023, pendapatan anime dari luar negeri sudah lebih besar daripada pasar domestik.
 
 Gambaran yang lebih luas datang dari Kantor Kabinet Jepang. Pasar luar negeri untuk konten Jepang tercatat 5,8 triliun yen pada 2023, dan salindia Kantor Kabinet menyebut angka itu sudah melampaui ekspor semikonduktor. Menurut laporan BBT University, ekspor semikonduktor Jepang tahun itu bernilai 5,5 triliun yen, sehingga dalam perbandingan tersebut konten hanya kalah dari otomotif.
 

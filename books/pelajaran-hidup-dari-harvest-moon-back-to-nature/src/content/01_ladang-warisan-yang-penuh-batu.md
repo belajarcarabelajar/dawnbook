@@ -2,7 +2,7 @@
 
 Pada 16 Desember 1999, sebuah gim PlayStation terbit di Jepang dengan kisah seorang anak muda yang pulang untuk memulihkan ladang kakeknya.
 
-Namanya Harvest Moon: Back to Nature, buatan Victor Interactive Software, dan Natsume membawanya ke Amerika Utara pada November 2000. Serinya lahir dari gagasan Yasuhiro Wada ([Gamasutra, 2007](https://www.gamedeveloper.com/business/harvest-man-yasuhiro-wada-s-gentle-world)), yang juga tercatat sebagai produser gim ini. Bagi banyak dari kita, namanya cukup disingkat HM BTN, gim yang dimainkan sepulang sekolah sampai lupa waktu.
+Namanya Harvest Moon: Back to Nature, buatan Victor Interactive Software, dan Natsume membawanya ke Amerika Utara pada November 2000. Serinya lahir dari gagasan Yasuhiro Wada (Gamasutra, 2007), yang juga tercatat sebagai produser gim ini. Bagi banyak dari kita, namanya cukup disingkat HM BTN, gim yang dimainkan sepulang sekolah sampai lupa waktu.
 
 Tiga belas bab di buku ini masing-masing mengambil satu mekanik gim dan memasangkannya dengan satu pelajaran hidup. Gimnya hanya kacamata, pelajarannya yang jadi pokok. Fakta tentang gim bersandar pada panduan resmi Prima karya Debra McBride dan David Cassady (2000), sedangkan pelajarannya bersandar pada sumber yang disebut di tiap bab.
 
@@ -28,13 +28,13 @@ Kamu memasukkannya ke Harvest Bin, dan pukul 17.00 Zack datang mengambilnya. Mod
 
 Skripsi yang belum disentuh, utang yang menumpuk, rumah yang berantakan, karier yang terasa macet. Banyak masalah hidup datang dengan rupa ladang di hari pertama. Semuanya terasa terlalu luas untuk dimulai, sehingga akhirnya tidak dimulai sama sekali.
 
-Weick pernah menulis tentang kebuntuan semacam ini, meski untuk skala yang jauh lebih besar, seperti kelaparan, kejahatan, dan kemacetan ([Weick, 1984](https://doi.org/10.1037/0003-066X.39.1.40)). Masalah yang dibayangkan sebesar raksasa, katanya, sering justru menghalangi tindakan yang inovatif, karena melampaui batas daya pikir dan menaikkan ketegangan sampai mengganggu. Obatnya kemenangan kecil, berupa hasil yang konkret, tuntas, dan sungguh terlaksana, dengan taruhan yang sedang-sedang saja. Satu kemenangan tampak remeh, tetapi rangkaiannya menarik sekutu dan meredam penentang.
+Weick pernah menulis tentang kebuntuan semacam ini, meski untuk skala yang jauh lebih besar, seperti kelaparan, kejahatan, dan kemacetan (Weick, 1984). Masalah yang dibayangkan sebesar raksasa, katanya, sering justru menghalangi tindakan yang inovatif, karena melampaui batas daya pikir dan menaikkan ketegangan sampai mengganggu. Obatnya kemenangan kecil, berupa hasil yang konkret, tuntas, dan sungguh terlaksana, dengan taruhan yang sedang-sedang saja. Satu kemenangan tampak remeh, tetapi rangkaiannya menarik sekutu dan meredam penentang.
 
 Ini argumen konseptual tentang masalah sosial, jadi membawanya ke target pribadi adalah perluasan dari kita sendiri. Gambarannya masih pas, karena petak 13 x 13 yang sudah bersih adalah hasil yang konkret dan sudah terlaksana.
 
 ### Kemajuan Kecil dalam Catatan Harian
 
-Teresa Amabile dan Steven Kramer mendekati soal ini dari arah lain. Mereka membaca catatan harian para pekerja di tim-tim kreatif ([Amabile dan Kramer, 2011](https://hbr.org/2011/05/the-power-of-small-wins)) dan menemukan bahwa tidak ada yang lebih berkaitan dengan suasana batin yang baik daripada membuat kemajuan dalam pekerjaan yang bermakna. Langkah maju yang kecil ikut terhitung, sedangkan kemunduran kecil berkaitan dengan hari yang terasa sangat buruk. Datanya berupa laporan diri dan analisisnya korelasional, jadi temuan ini baru sebatas keterkaitan, belum sebab-akibat.
+Teresa Amabile dan Steven Kramer mendekati soal ini dari arah lain. Mereka membaca catatan harian para pekerja di tim-tim kreatif (Amabile dan Kramer, 2011) dan menemukan bahwa tidak ada yang lebih berkaitan dengan suasana batin yang baik daripada membuat kemajuan dalam pekerjaan yang bermakna. Langkah maju yang kecil ikut terhitung, sedangkan kemunduran kecil berkaitan dengan hari yang terasa sangat buruk. Datanya berupa laporan diri dan analisisnya korelasional, jadi temuan ini baru sebatas keterkaitan, belum sebab-akibat.
 
 Lobak yang siap dipanen pada hari kelima bekerja dengan cara serupa. Ia hasil kecil yang terlihat, dan hasil seperti itu memberi pegangan untuk esok. Mulailah dari petak yang bisa kamu bereskan minggu ini, letakkan dekat dengan tempat hasilnya terasa, lalu ulangi.
 

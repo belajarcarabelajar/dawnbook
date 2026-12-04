@@ -23,8 +23,12 @@ describe("book soft-power-jepang-lewat-manga-dan-anime", () => {
     for (const f of files) {
       const size = fs.statSync(path.join(BOOK, "src/content", f)).size;
       const isRef = f === "13_referensi.md";
-      const max = isRef ? 12000 : 9000;
-      const min = isRef ? 3000 : 5500;
+      // Referensi ceiling 21600 (owner, 2026-12-04, "raise caps to fit"): the APA conversion with [URL](URL)
+      // links made it 19624 bytes; the cap is that size plus 10 percent.
+      const max = isRef ? 21600 : 9000;
+      // Chapter floor 4500 (owner, 2026-12-04): moving every inline link into Referensi (GEMINI.md section 29)
+      // shortened the chapters, and padding them back would add content.
+      const min = isRef ? 3000 : 4500;
       expect({ f, ok: size >= min && size <= max }).toEqual({ f, ok: true });
     }
   });

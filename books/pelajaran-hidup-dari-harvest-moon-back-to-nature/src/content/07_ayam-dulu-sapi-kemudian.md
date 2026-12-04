@@ -10,7 +10,7 @@ Ayam tidak menjanjikan banyak. Selama ia senang dan cukup makan, ia bertelur set
 
 Kandang pertama hanya muat lima ekor. Setelah Gotz si tukang kayu memperbesarnya, isinya bisa sepuluh, asal kamu rajin menetaskan telur. Hasil per butirnya kecil, tetapi datang setiap pagi, dan modal awalnya tidak menguras dompet yang masih tipis.
 
-Saran untuk investor pemula di dunia nyata juga berbentuk tangga. Sebuah artikel KPKNL Lahat di situs [DJKN Kementerian Keuangan](https://www.djkn.kemenkeu.go.id/kpknl-lahat/baca-artikel/18366/Investasi-Bagi-Orang-Berpenghasilan-Tetap.html) (2026), yang ditujukan bagi orang dengan penghasilan tetap, menganjurkan mulai dari instrumen sederhana seperti reksa dana pasar uang atau emas digital. Yang lebih berisiko, seperti saham, dicoba belakangan, seiring waktu dan pengalaman. Tulisan itu artikel kantor daerah tanpa nama penulis, jadi anggap saja sebagai pengantar.
+Saran untuk investor pemula di dunia nyata juga berbentuk tangga. Sebuah artikel KPKNL Lahat di situs DJKN Kementerian Keuangan (2026), yang ditujukan bagi orang dengan penghasilan tetap, menganjurkan mulai dari instrumen sederhana seperti reksa dana pasar uang atau emas digital. Yang lebih berisiko, seperti saham, dicoba belakangan, seiring waktu dan pengalaman. Tulisan itu artikel kantor daerah tanpa nama penulis, jadi anggap saja sebagai pengantar.
 
 ### Pakan yang Tidak Pernah Libur
 
@@ -20,7 +20,7 @@ Satu pesan dari buku strategi itu pantas dijadikan pegangan, dan isinya berupa p
 
 Biaya rutin itu bisa ditekan. Rumput yang kamu tanam di ladang tumbuh tanpa disiram dari musim semi sampai gugur dan tidak perlu ditanam ulang, sehingga pakan bisa dipanen sendiri. Sebelum membeli dengan tergesa, ingat juga bahwa ayam seharga 1.500 G hanya laku 500 G kalau kamu menjualnya kembali ke Poultry Farm. Masuk itu mudah; keluar sering kali berarti rugi.
 
-Dalam [siaran pers SP 167](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Gelar-LIKE-IT-di-Provinsi-Banten.aspx) (September 2026), OJK mengajak masyarakat membedakan kebutuhan dari keinginan, lalu mulai berinvestasi sedini mungkin. Di kandang, urutan itu mudah dilihat. Pakan untuk ayam yang sudah ada adalah kebutuhan. Sapi kedua, selama pakan sapi pertama belum terjamin, bisa jadi hanya keinginan.
+Dalam siaran pers SP 167 (September 2026), OJK mengajak masyarakat membedakan kebutuhan dari keinginan, lalu mulai berinvestasi sedini mungkin. Di kandang, urutan itu mudah dilihat. Pakan untuk ayam yang sudah ada adalah kebutuhan. Sapi kedua, selama pakan sapi pertama belum terjamin, bisa jadi hanya keinginan.
 
 ### Telur Setiap Hari, Wol Seminggu Sekali
 
@@ -28,7 +28,7 @@ Setiap hewan menghasilkan uang dengan iramanya sendiri. Ayam bertelur setiap har
 
 Peternakan yang tumbuh pelan seperti ini pada akhir musim gugur bisa berisi sepuluh ayam ditambah dua atau tiga sapi dan domba bila digabung. Hewan-hewan itulah sumber penghasilan utama sampai musim semi kembali, dan penghasilannya tidak bertumpu pada satu jenis hewan. Kalau sapi sedang murung, telur tetap datang besok pagi.
 
-Ungkapan lama "jangan menaruh semua telur dalam satu keranjang" kebetulan pas di sini. Laman [Investor.gov milik SEC](https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/diversify-your-investments), regulator pasar modal Amerika Serikat, memakai ungkapan itu untuk menjelaskan diversifikasi, lalu jujur soal batasnya. Menyebar investasi tidak menjamin hartamu aman ketika pasar turun; ia hanya dapat memperbesar peluang tidak rugi, atau membuat ruginya lebih kecil daripada kalau semua ditaruh di satu tempat. Artikel DJKN tadi juga menyarankan agar dana tidak ditaruh di satu jenis investasi saja.
+Ungkapan lama "jangan menaruh semua telur dalam satu keranjang" kebetulan pas di sini. Laman Investor.gov milik SEC, regulator pasar modal Amerika Serikat, memakai ungkapan itu untuk menjelaskan diversifikasi, lalu jujur soal batasnya. Menyebar investasi tidak menjamin hartamu aman ketika pasar turun; ia hanya dapat memperbesar peluang tidak rugi, atau membuat ruginya lebih kecil daripada kalau semua ditaruh di satu tempat. Artikel DJKN tadi juga menyarankan agar dana tidak ditaruh di satu jenis investasi saja.
 
 ### Hitungan yang Harus Kamu Kerjakan Sendiri
 

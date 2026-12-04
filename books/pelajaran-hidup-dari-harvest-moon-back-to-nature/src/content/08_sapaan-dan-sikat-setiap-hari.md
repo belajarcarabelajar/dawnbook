@@ -32,7 +32,7 @@ Setelah badai reda, pulihkan keadaannya dengan merawat hewan sebaik-baiknya samp
 
 ### Kembali Setelah Hari yang Bolong
 
-Berapa lama kebiasaan kecil terasa otomatis? [Lally dan rekan-rekannya (2010)](https://doi.org/10.1002/ejsp.674) meminta relawan, kebanyakan mahasiswa pascasarjana, memilih satu kebiasaan makan, minum, atau olahraga, menjalankannya setiap hari setelah pemicu tertentu selama 84 hari, lalu menilai sendiri seberapa otomatis rasanya. Pada 39 peserta yang kurvanya cocok, median waktu yang diperkirakan model untuk mencapai 95 persen dari batas otomatisasi masing-masing adalah 66 hari, dengan rentang 18 sampai 254. Angka 66 itu hanya nilai tengah. Ada peserta yang jauh lebih cepat, ada pula yang jauh lebih lama.
+Berapa lama kebiasaan kecil terasa otomatis? Lally dan rekan-rekannya (2010) meminta relawan, kebanyakan mahasiswa pascasarjana, memilih satu kebiasaan makan, minum, atau olahraga, menjalankannya setiap hari setelah pemicu tertentu selama 84 hari, lalu menilai sendiri seberapa otomatis rasanya. Pada 39 peserta yang kurvanya cocok, median waktu yang diperkirakan model untuk mencapai 95 persen dari batas otomatisasi masing-masing adalah 66 hari, dengan rentang 18 sampai 254. Angka 66 itu hanya nilai tengah. Ada peserta yang jauh lebih cepat, ada pula yang jauh lebih lama.
 
 Temuan yang paling melegakan menyangkut hari yang bolong. Melewatkan satu kesempatan tidak mengganggu pembentukan kebiasaan secara berarti, walau datanya berupa penilaian diri dan yang diamati baru satu hari terlewat. Kandang setelah badai bekerja dengan cara yang sama. Rasa sayang turun, lalu kembali naik karena kamu datang lagi dengan sikat di tangan.
 

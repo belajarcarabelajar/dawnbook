@@ -12,7 +12,7 @@ Dalam cerita yang memakai teknik ini, batin yang kacau bisa tampil sebagai jalan
 
 ### Formula Emosi dalam Esai Eliot
 
-Istilah korelatif objektif (*objective correlative*) dipopulerkan oleh T.S. Eliot lewat esai ["Hamlet and His Problems"](https://human.libretexts.org/Courses/City_College_of_San_Francisco/Writing_and_Critical_Thinking_Through_Literature_%28Ringo_and_Kashyap%29/11%3A_Literary_Criticism_Readings/11.02%3A_Eliot_T.S._Hamlet_and_His_Problems_from_The_Sacred_Wood_%281919%29) yang ia tulis pada 1919 dan kemudian dimuat dalam kumpulan *The Sacred Wood* (1920). Eliot berpendapat bahwa emosi dalam karya seni hanya bisa diungkapkan dengan menemukan sekumpulan benda, sebuah situasi, atau serangkaian peristiwa yang menjadi formula bagi emosi tertentu.
+Istilah korelatif objektif (*objective correlative*) dipopulerkan oleh T.S. Eliot lewat esai "Hamlet and His Problems" yang ia tulis pada 1919 dan kemudian dimuat dalam kumpulan *The Sacred Wood* (1920). Eliot berpendapat bahwa emosi dalam karya seni hanya bisa diungkapkan dengan menemukan sekumpulan benda, sebuah situasi, atau serangkaian peristiwa yang menjadi formula bagi emosi tertentu.
 
 Bagi penulis, gagasan itu memberi pegangan yang praktis. Perasaan tokoh tidak perlu diumumkan. Cukup hadirkan benda dan kejadian yang tepat, lalu biarkan pembaca merasakannya sendiri.
 
@@ -50,7 +50,7 @@ Ukuran keberhasilannya ada pada kejujuran emosi. Pemandangan harus terasa benar 
 
 Teknik ini juga hidup di luar halaman novel. Dalam film, sutradara dan penata artistik sering memakai warna gambar dan rancangan set untuk menghadirkan lanskap batin. Kamar sempit yang berantakan, misalnya, bisa dibaca sebagai cermin pikiran tokoh yang terobsesi.
 
-Dalam terapi seni, sebagian terapis meminta orang menggambar pemandangan atau pohon. Tes menggambar [House-Tree-Person](https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/house-tree-person-test) dibaca oleh sebagian klinisi sebagai jendela menuju cara seseorang memandang dirinya, meski dukungan ilmiah untuk menafsirkan satu ciri gambar secara terpisah masih lemah.
+Dalam terapi seni, sebagian terapis meminta orang menggambar pemandangan atau pohon. Tes menggambar House-Tree-Person dibaca oleh sebagian klinisi sebagai jendela menuju cara seseorang memandang dirinya, meski dukungan ilmiah untuk menafsirkan satu ciri gambar secara terpisah masih lemah.
 
 Iklan juga berbicara dengan bahasa yang mirip. Barang mewah sering ditampilkan di puncak gunung yang sunyi supaya calon pembeli menangkap kesan pencapaian dan keistimewaan.
 

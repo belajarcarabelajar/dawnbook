@@ -1,6 +1,6 @@
 ## Pohon, Hutan, dan Labirin Batin
 
-Di tengah perjalanan hidupnya, Dante mendapati dirinya berada di sebuah hutan gelap karena jalan yang lurus sudah hilang dari hadapannya. Begitulah canto pertama [Inferno](https://danteworlds.laits.utexas.edu/prologue.html) dibuka. Adegan itu terasa dekat, karena barangkali kamu juga pernah berdiri di titik serupa, di tengah usia atau di tengah sebuah rencana, lalu menyadari bahwa arah yang tadinya terang kini tertutup ranting.
+Di tengah perjalanan hidupnya, Dante mendapati dirinya berada di sebuah hutan gelap karena jalan yang lurus sudah hilang dari hadapannya. Begitulah canto pertama Inferno dibuka. Adegan itu terasa dekat, karena barangkali kamu juga pernah berdiri di titik serupa, di tengah usia atau di tengah sebuah rencana, lalu menyadari bahwa arah yang tadinya terang kini tertutup ranting.
 
 Pohon dan hutan tersusun dari bahan yang sama, yaitu kayu, daun, dan akar. Sastra sering memberi keduanya tugas yang berlainan. Sebatang pohon yang berdiri sendirian di padang kerap dibaca sebagai individu yang tumbuh ke atas, dengan silsilah dan arah yang jelas. Hutan lebat lebih sering menjadi tempat seorang tokoh kehilangan dirinya, dan kalau beruntung, menemukannya kembali.
 
@@ -24,9 +24,9 @@ Dari hutan itu Dante melihat sebuah bukit yang lerengnya diterangi matahari, hat
 
 ### Fangorn dan Mirkwood
 
-J.R.R. Tolkien menghadirkan pohon dan hutan dengan wajah yang lebih akrab bagi pembaca fantasi. Dalam [The Two Towers](https://www.harperstacks.com/9780358380245/the-two-towers/), pada bab berjudul "Treebeard", kita bertemu Treebeard, Ent tertua yang menjaga Hutan Fangorn. Sosok pohon yang berjalan ini sering dibaca sebagai lambang kebijaksanaan kuno dan ingatan sejarah, lamban bergerak namun kuat.
+J.R.R. Tolkien menghadirkan pohon dan hutan dengan wajah yang lebih akrab bagi pembaca fantasi. Dalam The Two Towers, pada bab berjudul "Treebeard", kita bertemu Treebeard, Ent tertua yang menjaga Hutan Fangorn. Sosok pohon yang berjalan ini sering dibaca sebagai lambang kebijaksanaan kuno dan ingatan sejarah, lamban bergerak namun kuat.
 
-Wajah hutan yang lain muncul dalam The Hobbit. Di bab ["Flies and Spiders"](https://tolkiengateway.net/wiki/Flies_and_Spiders), rombongan Thorin tersesat di Mirkwood, di antara pepohonan yang seakan tidak berujung. Bagi banyak pembaca, Mirkwood memperlihatkan bagaimana lingkungan yang gelap bisa menyesatkan rombongan yang tangguh sekalipun.
+Wajah hutan yang lain muncul dalam The Hobbit. Di bab "Flies and Spiders", rombongan Thorin tersesat di Mirkwood, di antara pepohonan yang seakan tidak berujung. Bagi banyak pembaca, Mirkwood memperlihatkan bagaimana lingkungan yang gelap bisa menyesatkan rombongan yang tangguh sekalipun.
 
 ### Hutan sebagai Kepompong
 

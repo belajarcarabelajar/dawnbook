@@ -6,7 +6,7 @@ Kementerian yang sehari-hari mengurus kedutaan dan perundingan tidak sampai ke t
 
 ### Pidato Aso di Kampus Digital Hollywood
 
-Pada 28 April 2006, Menteri Luar Negeri Taro Aso berbicara di Digital Hollywood University. Ia menyapa orang-orang yang bekerja di dunia kreatif, dan [pidatonya](https://www.mofa.go.jp/announce/fm/aso/speech0604-2.html) lebih terdengar seperti undangan terbuka daripada laporan kebijakan.
+Pada 28 April 2006, Menteri Luar Negeri Taro Aso berbicara di Digital Hollywood University. Ia menyapa orang-orang yang bekerja di dunia kreatif, dan pidatonya lebih terdengar seperti undangan terbuka daripada laporan kebijakan.
 
 Logikanya sederhana. Diplomasi masa kini bergantung pada opini publik di negara lain. Kalau begitu, budaya pop yang disukai banyak orang semestinya ikut menjadi sekutu diplomasi. Aso menyatakan bahwa kementeriannya ingin memasarkan budaya pop, lalu meminta para kreator ikut menggosok citra merek Jepang.
 
@@ -16,7 +16,7 @@ Dua usulan dari pidato itu layak diingat. Yang pertama adalah hadiah manga yang 
 
 ### Hadiah Manga yang Digelar Tiap Tahun
 
-Usulan pertama terwujud setahun kemudian. Pada Mei 2007, atas prakarsa Aso, kementerian itu mendirikan [Japan International MANGA Award](https://www.mofa.go.jp/policy/culture/exchange/pop/manga/index.html). Penghargaan ini digelar setiap tahun sejak itu, dan edisi ke-20 membuka pendaftaran pada 2026.
+Usulan pertama terwujud setahun kemudian. Pada Mei 2007, atas prakarsa Aso, kementerian itu mendirikan Japan International MANGA Award. Penghargaan ini digelar setiap tahun sejak itu, dan edisi ke-20 membuka pendaftaran pada 2026.
 
 Yang membuatnya unik adalah penyelenggaranya. Hadiah ini diurus oleh kementerian yang biasa menangani hubungan antarnegara. Umurnya yang panjang juga menunjukkan bahwa ia bertahan melewati pergantian menteri.
 
@@ -44,7 +44,7 @@ timeline
 
 ### Kritik Iwabuchi atas Proyeksi Satu Arah
 
-Tidak semua orang menilainya positif. Koichi Iwabuchi menulis kritik yang tajam dalam [artikelnya di International Journal of Cultural Policy tahun 2015](https://doi.org/10.1080/10286632.2015.1042469), dan runutannya mundur jauh sebelum Aso naik podium. Diplomasi budaya Jepang pascaperang, dalam pembacaannya, mula-mula bertujuan meredakan sentimen anti-Jepang di Asia Tenggara. Kerangka itu kemudian berganti bahasa menjadi *soft power*, lalu *nation branding* atau pencitraan bangsa, dan akhirnya Cool Japan. Labelnya berubah, tetapi keinginannya serupa. Negara ingin dilihat dengan cara tertentu oleh orang lain.
+Tidak semua orang menilainya positif. Koichi Iwabuchi menulis kritik yang tajam dalam artikelnya di *International Journal of Cultural Policy* tahun 2015, dan runutannya mundur jauh sebelum Aso naik podium. Menurut Iwabuchi, diplomasi budaya Jepang pascaperang mula-mula bertujuan meredakan sentimen anti-Jepang di Asia Tenggara. Kerangka itu kemudian berganti bahasa menjadi *soft power*, lalu *nation branding* atau pencitraan bangsa, dan akhirnya Cool Japan. Labelnya berubah, tetapi keinginannya serupa. Negara ingin dilihat dengan cara tertentu oleh orang lain.
 
 Dari situ Iwabuchi mengajukan dua keberatan. Diplomasi pop semacam ini masih berupa proyeksi satu arah; Jepang mengirim citra, tetapi tidak sungguh-sungguh membuka dialog lintas batas yang memberi pihak lain ruang untuk berbicara dan didengar. Citra yang dipromosikan juga cenderung menyingkirkan keragaman budaya di dalam Jepang sendiri. Yang tampil ke luar adalah versi yang rapi dan mudah dikemas.
 

@@ -33,15 +33,15 @@ Pada hari badai, panduan resminya bahkan bercanda dengan menyuruhmu tidur saja d
 
 ### Kurang Tidur yang Tidak Terasa
 
-Dunia nyata jarang sebaik itu memberi tanda. Dalam percobaan [Van Dongen dan rekan-rekannya (2003)](https://doi.org/10.1093/sleep/26.2.117), 48 orang dewasa sehat mendapat jatah empat, enam, atau delapan jam di tempat tidur setiap malam selama dua minggu. Kemampuan berpikir kelompok empat dan enam jam terus merosot, sementara rasa kantuk yang mereka nilai sendiri hanya naik sedikit setelah hari-hari awal. Pada peserta percobaan itu, penurunan tersebut tampaknya sebagian besar tidak mereka sadari. Perasaan sendiri, alat ukur yang biasa kita andalkan, ternyata bisa meleset.
+Dunia nyata jarang sebaik itu memberi tanda. Dalam percobaan Van Dongen dan rekan-rekannya (2003), 48 orang dewasa sehat mendapat jatah empat, enam, atau delapan jam di tempat tidur setiap malam selama dua minggu. Kemampuan berpikir kelompok empat dan enam jam terus merosot, sementara rasa kantuk yang mereka nilai sendiri hanya naik sedikit setelah hari-hari awal. Pada peserta percobaan itu, penurunan tersebut tampaknya sebagian besar tidak mereka sadari. Perasaan sendiri, alat ukur yang biasa kita andalkan, ternyata bisa meleset.
 
 Bayangkan si petani tanpa animasi mengusap kening. Tenaganya terus terkuras, tetapi dari dalam, rasanya masih baik-baik saja.
 
 ### Tujuh Jam Semalam
 
-Kalau perasaan bisa meleset seperti itu, patokan dari luar jadi berguna. Konsensus American Academy of Sleep Medicine dan Sleep Research Society ([Watson dkk., 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/)) menganjurkan orang dewasa berusia 18 sampai 60 tahun tidur tujuh jam atau lebih secara teratur. Tidur kurang dari itu dikaitkan dengan gangguan kesehatan, kinerja yang menurun, kesalahan yang bertambah, dan risiko kecelakaan yang lebih tinggi, meski kebutuhan tidur tiap orang berbeda.
+Kalau perasaan bisa meleset seperti itu, patokan dari luar jadi berguna. Konsensus American Academy of Sleep Medicine dan Sleep Research Society (Watson dkk., 2015) menganjurkan orang dewasa berusia 18 sampai 60 tahun tidur tujuh jam atau lebih secara teratur. Tidur kurang dari itu dikaitkan dengan gangguan kesehatan, kinerja yang menurun, kesalahan yang bertambah, dan risiko kecelakaan yang lebih tinggi, meski kebutuhan tidur tiap orang berbeda.
 
-Jam kerja punya rambu serupa. Analisis WHO dan ILO (Pega dkk., 2021) mengaitkan kerja 55 jam atau lebih per minggu dengan perkiraan risiko stroke 35 persen lebih tinggi dan risiko meninggal karena penyakit jantung iskemik 17 persen lebih tinggi, dibanding kerja 35 sampai 40 jam ([rilis WHO, 2021](https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo)). Datanya observasional, sehingga hubungan itu belum bisa disebut sebab-akibat.
+Jam kerja punya rambu serupa. Analisis WHO dan ILO (Pega dkk., 2021) mengaitkan kerja 55 jam atau lebih per minggu dengan perkiraan risiko stroke 35 persen lebih tinggi dan risiko meninggal karena penyakit jantung iskemik 17 persen lebih tinggi, dibanding kerja 35 sampai 40 jam. Datanya observasional, sehingga hubungan itu belum bisa disebut sebab-akibat.
 
 Sejam berendam dan tidur sebelum pukul 1 adalah versi gim dari rambu-rambu tadi. Bedanya, di dunia nyata kamu sendiri yang harus menetapkan jam berhenti, sebelum tubuhmu menetapkannya dengan cara yang lebih kasar. Lembur semalam demi tenggat mungkin terasa seperti kemenangan. Kalau berubah menjadi kebiasaan, ia lebih mirip ayunan cangkul sesudah tanda ketiga.
 

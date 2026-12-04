@@ -46,9 +46,9 @@ Setelah pernikahan, ceritanya masih berlanjut. Beberapa musim kemudian, rumah it
 
 ### Jam-Jam yang Menjadikan Teman
 
-Di luar gim, [Hall (2019)](https://doi.org/10.1177/0265407518761225) mencoba menghitung berapa lama kedekatan tumbuh di antara orang yang baru saling kenal. Ia menanyai 355 orang dewasa yang baru pindah dan mengikuti 112 mahasiswa tahun pertama selama sembilan minggu. Jam bersama yang lebih banyak berkaitan dengan pertemanan yang lebih dekat, dan waktu bersantai ikut memprediksinya.
+Di luar gim, Hall (2019) mencoba menghitung berapa lama kedekatan tumbuh di antara orang yang baru saling kenal. Ia menanyai 355 orang dewasa yang baru pindah dan mengikuti 112 mahasiswa tahun pertama selama sembilan minggu. Jam bersama yang lebih banyak berkaitan dengan pertemanan yang lebih dekat, dan waktu bersantai ikut memprediksinya.
 
-Siaran pers kampusnya ([KU News, 2018](https://news.ku.edu/news/article/2018/03/06/study-reveals-number-hours-it-takes-make-friend)) menambahkan bahwa jam bekerja bersama tidak terlalu berpengaruh, lalu menaksir sekitar 50 jam dari kenalan ke teman santai dan lebih dari 200 jam ke sahabat dekat. Itu kisaran kasar dari jam yang ditaksir peserta sendiri, dan studinya hanya meneliti pertemanan.
+Siaran pers kampusnya (KU News, 2018) menambahkan bahwa jam bekerja bersama tidak terlalu berpengaruh, lalu menaksir sekitar 50 jam dari kenalan ke teman santai dan lebih dari 200 jam ke sahabat dekat. Itu kisaran kasar dari jam yang ditaksir peserta sendiri, dan studinya hanya meneliti pertemanan.
 
 Meski begitu, gambarannya terasa akrab bagi siapa pun yang pernah menunggu hati di pojok dialog berganti warna. Di gim, yang menggeser warna adalah perhatian yang diulang. Dalam studi Hall, yang berkaitan dengan pertemanan yang lebih dekat adalah jam yang terkumpul. Dua-duanya menempatkan waktu yang menumpuk di depan satu momen besar, meski studi Hall hanya soal pertemanan dan baru menunjukkan keterkaitan.
 

@@ -12,13 +12,13 @@ Taruhannya besar, karena tahun itu komik menyumbang 44,8 persen dari seluruh pas
 
 Layar yang memudahkan pembaca juga memudahkan pencuri. Salinan digital gampang disebar, dan satu situs bisa memuat banyak judul tanpa membayar apa-apa kepada pengarangnya.
 
-Besar kerugiannya berupa taksiran. CODA, organisasi antipembajakan konten Jepang, bersama PwC menempatkan kerugian 2022 di kisaran 1,95 sampai 2,202 triliun yen, sekitar lima kali lipat angka 2019. Taksiran yang lebih baru memakai cakupan konten digital dan hasilnya jauh lebih besar, sekitar 5,7 triliun yen untuk 2025 menurut [rilis bersama METI dan CODA](https://www.meti.go.jp/english/press/2026/0126_001.html) pada 26 Januari 2026.
+Besar kerugiannya berupa taksiran. CODA, organisasi antipembajakan konten Jepang, bersama PwC menempatkan kerugian 2022 di kisaran 1,95 sampai 2,202 triliun yen, sekitar lima kali lipat angka 2019. Taksiran yang lebih baru memakai cakupan konten digital dan hasilnya jauh lebih besar, sekitar 5,7 triliun yen untuk 2025 menurut rilis bersama METI dan CODA pada 26 Januari 2026.
 
 ### Jatuhnya Manga-mura
 
 Kasus yang paling terkenal bernama Manga-mura, situs bajakan yang beroperasi sejak 2016. CODA memperkirakan situs ini menimbulkan kerugian 319,2 miliar yen hanya dalam rentang September 2017 sampai Februari 2018. Pada 17 April 2018 situs itu lenyap, setelah pemerintah meminta penyedia layanan internet memblokirnya.
 
-Hilangnya situs ternyata baru babak awal. Pengelolanya, Romi Hoshino, diekstradisi dari Filipina pada September 2019 dan dijatuhi hukuman tiga tahun penjara oleh Pengadilan Distrik Fukuoka pada Juni 2021. Lalu pada 18 April 2024, [Pengadilan Distrik Tokyo](https://www.japantimes.co.jp/news/2024/04/18/japan/crime-legal/manga-mura-copyright-ruling/) memerintahkan ganti rugi 1,7 miliar yen bagi tiga penerbit besar, Kadokawa, Shueisha, dan Shogakukan.
+Hilangnya situs ternyata baru babak awal. Pengelolanya, Romi Hoshino, diekstradisi dari Filipina pada September 2019 dan dijatuhi hukuman tiga tahun penjara oleh Pengadilan Distrik Fukuoka pada Juni 2021. Lalu pada 18 April 2024, Pengadilan Distrik Tokyo memerintahkan ganti rugi 1,7 miliar yen bagi tiga penerbit besar, Kadokawa, Shueisha, dan Shogakukan.
 
 Kalau semua tanggal itu dijajarkan dari atas ke bawah, panjangnya perkara ini langsung terasa.
 
@@ -47,7 +47,7 @@ Bagi pembaca di luar Jepang, artinya sederhana. Ada pilihan resmi yang tersedia 
 
 Strategi itu bertemu permintaan yang sedang tinggi. Di Amerika Serikat dan Kanada, ICv2 mencatat penjualan komik dan novel grafis mencapai 2,075 miliar dolar AS pada 2021, naik 62 persen, dengan manga sebagai salah satu pendorong terkuat. Di Prancis, data NielsenIQ-GfK menghitung 39,6 juta eksemplar manga terjual pada 2023, dan lebih dari separuh komik yang dibeli di sana adalah manga.
 
-Namun manga harus berbagi layar ponsel dengan pesaing. Pada 2019, [Japan Times](https://www.japantimes.co.jp/news/2019/05/05/business/tech/south-koreas-booming-webtoons-put-japans-print-manga-notice/) melaporkan bahwa *webtoon* Korea, komik digital yang dibaca lewat aplikasi, mulai menjadi ancaman serius bagi manga cetak Jepang. Laporan itu melihat pembaca muda yang tumbuh bersama ponsel beralih ke judul-judul berbasis aplikasi. Dari sudut ini, bab gratis di MANGA Plus juga menjadi cara agar manga tetap hadir di layar yang sama tempat webtoon bersaing.
+Namun manga harus berbagi layar ponsel dengan pesaing. Pada 2019, *Japan Times* melaporkan bahwa *webtoon* Korea, komik digital yang dibaca lewat aplikasi, mulai menjadi ancaman serius bagi manga cetak Jepang. Laporan itu melihat pembaca muda yang tumbuh bersama ponsel beralih ke judul-judul berbasis aplikasi. Dari sudut ini, bab gratis di MANGA Plus juga menjadi cara agar manga tetap hadir di layar yang sama tempat webtoon bersaing.
 
 ### Recap
 

@@ -103,13 +103,9 @@ export const CITATION_GRANDFATHERED: ReadonlySet<string> = new Set([
   "metakognisi",
   "metodologi-microteaching",
   "neurobiologi-motivasi-dopamin",
-  "pelajaran-hidup-dari-harvest-moon-back-to-nature",
   "psikologi-positif",
   "relief-karmawibhangga-dan-hukum-sebab-akibat",
-  "saat-dia-suka-tapi-kamu-tidak",
-  "simbolisme-alam-dalam-sastra",
   "sistem-pengendalian-topik-dalam-wacana-pedagogi-di-sekolah-dasar",
-  "soft-power-jepang-lewat-manga-dan-anime",
   "strategi-manajemen-kelas-proaktif",
 ]);
 

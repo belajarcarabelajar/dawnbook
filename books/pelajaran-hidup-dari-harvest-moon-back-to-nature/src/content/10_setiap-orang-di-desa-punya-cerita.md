@@ -20,7 +20,7 @@ Panduan resmi dari Prima tidak menjelaskan foto apa itu, dan tidak pernah menyeb
 
 ### Angka tentang Banyak Orang
 
-Keadaan butuh kerja tetapi belum mendapatkannya juga ada di dunia nyata. Paul dan Moser (2009) menggabungkan ratusan studi tentang pengangguran dan kesehatan mental dalam sebuah [meta-analisis](https://doi.org/10.1016/j.jvb.2009.01.001). Rata-rata, 34 persen orang yang menganggur mengalami masalah psikologis, dibandingkan 16 persen di antara mereka yang bekerja. Studi jangka panjang dan eksperimen alamiah yang mereka tinjau mendukung dugaan bahwa pengangguran ikut menyebabkan tekanan batin itu.
+Keadaan butuh kerja tetapi belum mendapatkannya juga ada di dunia nyata. Paul dan Moser (2009) menggabungkan ratusan studi tentang pengangguran dan kesehatan mental dalam sebuah meta-analisis. Rata-rata, 34 persen orang yang menganggur mengalami masalah psikologis, dibandingkan 16 persen di antara mereka yang bekerja. Studi jangka panjang dan eksperimen alamiah yang mereka tinjau mendukung dugaan bahwa pengangguran ikut menyebabkan tekanan batin itu.
 
 Itu angka rata-rata sebuah populasi. Ia tidak menjelaskan Cliff dan tidak bisa dipakai untuk menilai siapa pun yang kamu kenal. Yang bisa kamu bawa pulang lebih sederhana. Bagi banyak orang, kehilangan pekerjaan terasa berat. Karena itu, kabar tentang sebuah lowongan, satu rekomendasi, atau ajakan untuk ikut membantu bisa berarti lebih dari yang terlihat.
 

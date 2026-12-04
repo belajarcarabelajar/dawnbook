@@ -8,7 +8,7 @@ Bab ini tidak langsung memberi jawaban. Tujuannya lebih sederhana. Bab ini ingin
 
 ### Lima Bentuk Cinta Bertepuk Sebelah Tangan
 
-Istilah yang dipakai para peneliti adalah *unrequited love*, yaitu cinta yang tidak berbalas. Dalam penelitian [Bringle dan rekan (2013)](https://doi.org/10.1177/2158244013492160), istilah ini mencakup beberapa jenis pengalaman, mulai dari naksir orang terkenal (misalnya seorang bintang), naksir seseorang yang ada di sekitar kita, mengejar seseorang, merindukan orang yang dulu pernah menjadi kekasih, sampai cinta yang tidak setara (*unequal love*). Naksir seseorang di sekitar kita pernah dialami 63% peserta, sedangkan naksir orang terkenal 48%.
+Istilah yang dipakai para peneliti adalah *unrequited love*, yaitu cinta yang tidak berbalas. Dalam penelitian Bringle dan rekan (2013), istilah ini mencakup beberapa jenis pengalaman, mulai dari naksir orang terkenal (misalnya seorang bintang), naksir seseorang yang ada di sekitar kita, mengejar seseorang, merindukan orang yang dulu pernah menjadi kekasih, sampai cinta yang tidak setara (*unequal love*). Naksir seseorang di sekitar kita pernah dialami 63% peserta, sedangkan naksir orang terkenal 48%.
 
 Jenis-jenis ini menarik karena memperlihatkan bahwa cinta tak berbalas tidak selalu berupa drama besar. Rasa naksir pada seorang bintang masuk ke dalamnya. Begitu juga rasa pada teman satu kelompok yang tidak pernah kamu ungkapkan. Yang menyatukan semuanya adalah perasaan yang tidak bertemu dengan perasaan yang sama dari pihak lain.
 
@@ -20,7 +20,7 @@ Penelitian kedua dalam laporan yang sama membandingkan rasanya. Dibanding cinta 
 
 ### Catatan Kecil tentang Sampel Penelitian Ini
 
-Sebelum menarik kesimpulan, ada tiga batasan yang perlu kamu ingat dari [penelitian tersebut](https://doi.org/10.1177/2158244013492160):
+Sebelum menarik kesimpulan, ada tiga batasan yang perlu kamu ingat dari penelitian tersebut:
 
 - Pesertanya adalah pelajar yang dipilih karena mudah dijangkau (sampel kemudahan). Sampel seperti ini tidak mewakili seluruh masyarakat.
 - Yang diukur hanya sisi orang yang menyimpan rasa. Sisi orang yang disukai tidak ikut diukur.
@@ -30,7 +30,7 @@ Karena itu, angka 88% sebaiknya dibaca sebagai petunjuk bahwa pengalaman ini laz
 
 ### Cinta Tak Berbalas Menekan Dua Pihak
 
-Kamu mungkin membayangkan hanya ada satu pihak yang terluka, yaitu orang yang cintanya ditolak. Padahal penelitian lain memotret cerita dari kedua sisi. [Baumeister dan rekan (1993)](https://doi.org/10.1037/0022-3514.64.3.377) menggambarkan cinta tak berbalas sebagai *"a bilaterally distressing experience marked by mutual incomprehension and emotional interdependence"*. Kurang lebih artinya pengalaman yang menekan bagi kedua belah pihak, ditandai dengan sikap saling tidak memahami dan perasaan yang saling bergantung.
+Kamu mungkin membayangkan hanya ada satu pihak yang terluka, yaitu orang yang cintanya ditolak. Padahal penelitian lain memotret cerita dari kedua sisi. Baumeister dan rekan (1993) menggambarkan cinta tak berbalas sebagai *"a bilaterally distressing experience marked by mutual incomprehension and emotional interdependence"*. Kurang lebih artinya pengalaman yang menekan bagi kedua belah pihak, ditandai dengan sikap saling tidak memahami dan perasaan yang saling bergantung.
 
 Kalimat itu penting untuk buku ini. Orang yang disukai dan orang yang menyukai terjebak dalam situasi yang sama, hanya dari sudut yang berbeda. Tidak ada yang perlu dipandang sebagai tokoh jahat yang dingin atau sekadar pihak yang lemah.
 

@@ -101,7 +101,7 @@ tasks:
 
 - [x] Design gate: owner approved "Approve as planned" (chapter floor 4,500), 2026-12-04.
 - [x] Intent: owner, 2026-12-04. Book batch = the link-heavy books; memahami-algoritma-x-untuk-pembaca keeps its how-to links (stays grandfathered), so the series is 5 books; this plan is the pilot (anthropos) run end to end before the other four. Sample = "Yes, this style" (corrected sample: `~/.cache/tmp/dawnbook-sdo-citation-voice/sample-anthropos-03.md`); Referensi = "Convert to APA"; size caps = "Raise caps to fit".
-- [ ] T0, W1-W5, V1, D1 (below).
+- [x] T0, W1-W5, V1, D1 (below).
 
 ## 1. Intent and Scope
 
@@ -161,9 +161,15 @@ flowchart TD
 - [x] Step 1: `additions.py` over every chapter and the URL-set check, then every command in `run[]`; each must exit 0.
 
 ### Task D1: deliver
-- [ ] Step 1: commit by explicit path, `pr-registry open`, ask the merge question, then the deploy question. Carry the citation-rules plan close-out (its D1 box) into this PR.
+- [x] Step 1: commit by explicit path, `pr-registry open`, ask the merge question, then the deploy question. Carry the citation-rules plan close-out (its D1 box) into this PR.
 
 ## 8. Backlog (LATER)
 
 - The other four books, one plan each, after this pilot merges: saat-dia-suka-tapi-kamu-tidak, simbolisme-alam-dalam-sastra (3 chapter URLs missing from Referensi), soft-power-jepang-lewat-manga-dan-anime (Referensi at 11,999 of 12,000 bytes), pelajaran-hidup-dari-harvest-moon-back-to-nature.
 - Referensi years in struktur-dan-desain-organisasi taken from URL dates (Cross & Parker 2004, Only Dead Fish 2014, Boeing 2005) are unverified against the sources.
+
+## Closeout status
+
+- 2026-12-04: kept open (owner, "Keep it open"). Merged as #306 (667e7874), deployed with `deploy-website.sh` exit 0 and `migrate-to-d1.ts` exit 0; the live chapter 1 shows 0 citation links (5 before) and chapter 3 is still gated (401). Readiness is NOT-READY only because every tick is asserted (`skip_if: false`).
+- Reopens: the owner answers a `Close plan` question for this plan.
+

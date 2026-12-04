@@ -10,7 +10,7 @@ Bayangkan sebuah grafik dengan dua garis. Yang satu menggambarkan uang dari dala
 
 Menurut catatan AJA, pasar luar negeri sudah lebih besar daripada pasar domestik sejak 2023, dan jaraknya waktu itu masih tipis. ScreenDaily, yang mengutip data AJA, mencatat pendapatan luar negeri pada 2023 sebesar 1,72 triliun yen, sedikit di atas pasar domestik yang 1,62 triliun yen. ScreenDaily juga mencatat bahwa 2023 adalah kali kedua luar negeri melampaui domestik, setelah yang pertama pada 2020.
 
-Pada 2024 selisihnya melebar. [Ringkasan *Anime Industry Report 2025*](https://aja.gr.jp/download/air2025samary_en) yang diterbitkan AJA pada Maret 2026 menempatkan pasar anime Jepang sepanjang 2024 pada rekor sekitar 3,84 triliun yen. Dari jumlah itu, 2.170,2 miliar yen datang dari luar negeri dan 1.670,5 miliar yen dari dalam negeri. Selisihnya hampir 500 miliar yen, sehingga lebih dari separuh nilai pasar kini datang dari luar Jepang.
+Pada 2024 selisihnya melebar. Ringkasan *Anime Industry Report 2025* yang diterbitkan AJA pada Maret 2026 menempatkan pasar anime Jepang sepanjang 2024 pada rekor sekitar 3,84 triliun yen. Dari jumlah itu, 2.170,2 miliar yen datang dari luar negeri dan 1.670,5 miliar yen dari dalam negeri. Selisihnya hampir 500 miliar yen, sehingga lebih dari separuh nilai pasar kini datang dari luar Jepang.
 
 ### Lonjakan dalam Dua Belas Tahun
 
@@ -24,7 +24,7 @@ Dulu anime menyeberang lewat stasiun televisi, kaset video, dan subtitle buatan 
 
 Yang pertama Crunchyroll. Di bab 5 kamu sudah melihat kelompok Sony membelinya pada Agustus 2021, ketika layanan itu baru punya 5 juta pelanggan berbayar. Per akhir Maret 2026, Sony melaporkan Crunchyroll telah melewati 21 juta pelanggan berbayar di seluruh dunia.
 
-Yang kedua Netflix, layanan yang tidak lahir dari dunia anime. Pada 7 Juli 2025, [Netflix mengumumkan](https://about.netflix.com/en/news/anime-for-every-fan-fueling-new-era-global-fandom) bahwa lebih dari separuh anggotanya di seluruh dunia menonton anime, dan jumlah penonton anime di sana naik tiga kali lipat dalam lima tahun. Sepanjang 2024, anime ditonton lebih dari 1 miliar kali di sana, dan puluhan judulnya masuk daftar *Global Top 10* kategori non-Inggris. Di daftar itu, anime bersaing langsung dengan drama dan film dari banyak negara untuk merebut perhatian penonton biasa, di luar lingkaran penggemar setianya. Kalau kamu pernah membuka aplikasi itu dan menemukan anime di deretan teratas, kamu sedang melihat pergeseran ini dari dekat.
+Yang kedua Netflix, layanan yang tidak lahir dari dunia anime. Pada 7 Juli 2025, Netflix mengumumkan bahwa lebih dari separuh anggotanya di seluruh dunia menonton anime, dan jumlah penonton anime di sana naik tiga kali lipat dalam lima tahun. Sepanjang 2024, anime ditonton lebih dari 1 miliar kali di sana, dan puluhan judulnya masuk daftar *Global Top 10* kategori non-Inggris. Di daftar itu, anime bersaing langsung dengan drama dan film dari banyak negara untuk merebut perhatian penonton biasa, di luar lingkaran penggemar setianya. Kalau kamu pernah membuka aplikasi itu dan menemukan anime di deretan teratas, kamu sedang melihat pergeseran ini dari dekat.
 
 ### Rekor Bioskop dari Kereta sampai Kastil
 

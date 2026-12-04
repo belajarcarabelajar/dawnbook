@@ -8,7 +8,7 @@ Penilaiannya perlu adil. Cool Japan terdiri atas beberapa alat sekaligus, yaitu 
 
 ### Kantor Kecil di Biro Manufaktur
 
-Awalnya sederhana. Pada Juni 2010, Kementerian Ekonomi, Perdagangan, dan Industri (METI) membentuk Kantor Promosi Industri Kreatif, seperti dicatat tajuk rencana *Japan Times* edisi 15 Agustus 2010. Tugasnya mengoordinasikan promosi desain, animasi, mode, dan film di antara lembaga-lembaga pemerintah.
+Awalnya sederhana. Pada Juni 2010, Kementerian Ekonomi, Perdagangan, dan Industri (METI) membentuk Kantor Promosi Industri Kreatif. Tugasnya mengoordinasikan promosi desain, animasi, mode, dan film di antara lembaga-lembaga pemerintah.
 
 Alamat kantor itu lebih bercerita daripada namanya. Ia ditempatkan di Biro Industri Manufaktur. Budaya pop, dengan kata lain, diperlakukan sebagai industri, sejajar dengan barang pabrikan yang bisa diekspor. Tiga tahun kemudian, negara menyiapkan alat yang jauh lebih besar, dan jauh lebih mahal.
 
@@ -16,7 +16,7 @@ Alamat kantor itu lebih bercerita daripada namanya. Ia ditempatkan di Biro Indus
 
 Cool Japan Fund Inc. diluncurkan dengan upacara pada 25 November 2013. Di atas kertas ia dana publik-swasta. Sebagai dana investasi, ia diharapkan mengembalikan modal yang ditanamkan, kalau bisa dengan keuntungan.
 
-Label "publik-swasta" terdengar seimbang sampai kamu membuka komposisi modalnya. Dalam laporannya tentang dana-dana publik-swasta, [Badan Pemeriksa Keuangan Jepang](https://report.jbaudit.go.jp/org/r06/YOUSEI2/2024-r06-Y2019-0.htm) mencatat modal dana ini 134,3 miliar yen pada akhir tahun fiskal 2023. Sebanyak 123,6 miliar yen datang dari pemerintah, dan hanya 10,7 miliar yen dari swasta. Artinya sekitar 92 persen modalnya adalah uang negara.
+Label "publik-swasta" terdengar seimbang sampai kamu membuka komposisi modalnya. Dalam laporannya tentang dana-dana publik-swasta, Badan Pemeriksa Keuangan Jepang mencatat modal dana ini 134,3 miliar yen pada akhir tahun fiskal 2023. Sebanyak 123,6 miliar yen datang dari pemerintah, dan hanya 10,7 miliar yen dari swasta. Artinya sekitar 92 persen modalnya adalah uang negara.
 
 ### Temuan Kerugian oleh Badan Pemeriksa
 
@@ -38,7 +38,7 @@ Langkah berikutnya meminjam resep tetangga. *Yomiuri* melaporkan pada 23 Juni 20
 
 ### Subsidi Lokalisasi J-LOD
 
-Ada pula alat yang jauh lebih bersahaja. J-LOD (*Japan content LOcalization and Distribution*) adalah program subsidi METI yang dijalankan oleh [VIPO](https://www.vipo.or.jp/project/j-lodr3/). Program ini menanggung sebagian biaya lokalisasi dan promosi ketika sebuah karya dirilis di luar negeri. Harapannya, karya itu memicu "demam Jepang" yang ikut mengangkat industri terkait dan pariwisata *inbound*.
+Ada pula alat yang jauh lebih bersahaja. J-LOD (*Japan content LOcalization and Distribution*) adalah program subsidi METI yang dijalankan oleh VIPO. Program ini menanggung sebagian biaya lokalisasi dan promosi ketika sebuah karya dirilis di luar negeri. Harapannya, karya itu memicu "demam Jepang" yang ikut mengangkat industri terkait dan pariwisata *inbound*.
 
 Kalau kamu pemilik sebuah judul yang ingin dibawa ke penonton di negara lain, J-LOD berarti negara ikut membayar sebagian ongkos lokalisasi dan promosinya. Negara tidak menjadi pemilik usahamu dan tidak perlu menebak judul mana yang akan laku. Karyamu bersaing sendiri di pasar, dan dalam rancangan seperti ini risiko bisnisnya tetap ada di tanganmu.
 

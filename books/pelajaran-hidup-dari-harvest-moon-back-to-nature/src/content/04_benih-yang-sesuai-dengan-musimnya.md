@@ -46,9 +46,9 @@ Kesabaran petaninya sama saja. Hothouse mengubah keadaan di sekitarnya sehingga 
 
 ### Tes Marshmallow yang Diuji Ulang
 
-Salah satu rujukan tentang riset menunda kesenangan yang dikenal sebagai tes marshmallow adalah ulasan [Mischel, Shoda, dan Rodriguez (1989)](https://doi.org/10.1126/science.2658056) di jurnal Science, yang merangkum program riset Mischel. Di sana, anak usia 4 tahun yang menunggu lebih lama dalam situasi laboratorium tertentu tumbuh menjadi remaja yang lebih cakap secara kognitif dan sosial, dengan nilai sekolah lebih tinggi dan daya tahan lebih baik menghadapi frustrasi serta stres. Yang dilaporkan adalah keterkaitan. Ulasan itu belum membuktikan bahwa menunggu menyebabkan semua itu.
+Salah satu rujukan tentang riset menunda kesenangan yang dikenal sebagai tes marshmallow adalah ulasan Mischel, Shoda, dan Rodriguez (1989) di jurnal Science, yang merangkum program riset Mischel. Di sana, anak usia 4 tahun yang menunggu lebih lama dalam situasi laboratorium tertentu tumbuh menjadi remaja yang lebih cakap secara kognitif dan sosial, dengan nilai sekolah lebih tinggi dan daya tahan lebih baik menghadapi frustrasi serta stres. Yang dilaporkan adalah keterkaitan. Ulasan itu belum membuktikan bahwa menunggu menyebabkan semua itu.
 
-[Watts, Duncan, dan Quan (2018)](https://doi.org/10.1177/0956797618761661) mengulang gagasan itu secara konseptual, dengan rancangan yang tidak persis sama, pada lebih dari 900 anak, terutama yang ibunya tidak tamat kuliah. Kaitan antara lama menunggu di usia 4 tahun dan prestasi belajar di usia 15 tahun ternyata hanya separuh dari studi-studi awal, lalu berkurang sekitar dua pertiga setelah latar belakang keluarga, kemampuan awal anak, dan lingkungan rumah diperhitungkan. Kaitan itu masih ada, hanya saja jauh lebih kecil daripada yang tampak semula.
+Watts, Duncan, dan Quan (2018) mengulang gagasan itu secara konseptual, dengan rancangan yang tidak persis sama, pada lebih dari 900 anak, terutama yang ibunya tidak tamat kuliah. Kaitan antara lama menunggu di usia 4 tahun dan prestasi belajar di usia 15 tahun ternyata hanya separuh dari studi-studi awal, lalu berkurang sekitar dua pertiga setelah latar belakang keluarga, kemampuan awal anak, dan lingkungan rumah diperhitungkan. Kaitan itu masih ada, hanya saja jauh lebih kecil daripada yang tampak semula.
 
 ### Sabar Juga Soal Keadaan
 
