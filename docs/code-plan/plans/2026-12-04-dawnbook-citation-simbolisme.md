@@ -268,3 +268,10 @@ flowchart TD
 ## 8. Backlog (LATER)
 
 - Referensi years in struktur-dan-desain-organisasi taken from URL dates (Cross & Parker 2004, Only Dead Fish 2014, Boeing 2005) are unverified against the sources.
+
+## Closeout status
+
+- 2026-12-04: kept open (owner, "Keep them open"). Delivered as PR #308; V1 gates each exit 0 (see the PR). Readiness is NOT-READY because every tick is asserted (`skip_if: false`), and D1 waits for the merge and deploy.
+- Open items carried from the writers: the Rastati DOI returns 404 (the working journal page is not in the owner's source table), `elexmedia.id/about-us` serves spam to curl, and three outlet attributions remain in Soft Power.
+- Reopens: the owner answers a `Close plan` question for this plan.
+
