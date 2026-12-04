@@ -1,0 +1,15 @@
+# Summary
+
+- [Struktur Organisasi dan Desainnya](content/01_struktur-organisasi-dan-desainnya.md)
+- [Enam Elemen Desain Organisasi](content/02_enam-elemen-desain-organisasi.md)
+- [Model Mekanistik dan Organik](content/03_model-mekanistik-dan-organik.md)
+- [Struktur Fungsional](content/04_struktur-fungsional.md)
+- [Struktur Divisional](content/05_struktur-divisional.md)
+- [Struktur Matriks dan Pelaporan Ganda](content/06_struktur-matriks-dan-pelaporan-ganda.md)
+- [Struktur Tim dan Jaringan](content/07_struktur-tim-dan-jaringan.md)
+- [Faktor Kontinjensi dalam Desain Organisasi](content/08_faktor-kontinjensi-dalam-desain-organisasi.md)
+- [Dampak Struktur pada Perilaku Karyawan](content/09_dampak-struktur-pada-perilaku-karyawan.md)
+- [Mengukur Efektivitas Struktur](content/10_mengukur-efektivitas-struktur.md)
+- [Memilih Model Struktur yang Tepat](content/11_memilih-model-struktur-yang-tepat.md)
+- [Mengelola Transisi Antarstruktur](content/12_mengelola-transisi-antarstruktur.md)
+- [Referensi](content/13_referensi.md)

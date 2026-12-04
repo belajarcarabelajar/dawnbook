@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 630" width="630" height="630">
+<defs><radialGradient id="bg" cx="0.62" cy="0.38" r="0.75"><stop offset="0" stop-color="#ffd25e"/><stop offset="1" stop-color="#f0a51c"/></radialGradient></defs>
+<rect width="630" height="630" fill="url(#bg)"/>
+<circle cx="470" cy="150" r="96" fill="#ffe08a" opacity="0.6"/>
+<rect x="0" y="556" width="630" height="74" fill="#22252b"/>
+<rect x="0" y="556" width="630" height="8" fill="#3a3e47"/>
+<g fill="none" stroke="#22252b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M80 52L30 102M80 52L600 102" stroke-width="5"/>
+<path d="M60 556V130M100 556V130" stroke-width="9"/>
+<path d="M62 170L98 200L62 230M62 230L98 260L62 290M62 290L98 320L62 350M62 350L98 380L62 410M62 410L98 440L62 470M62 470L98 500L62 530M62 530L98 560L62 590" stroke-width="6"/>
+<path d="M383 140V176" stroke-width="5"/>
+<path d="M383 184L331 200M383 184L435 200" stroke-width="5"/>
+<path d="M383 362V378M275 378H491M275 378V396M491 378V396" stroke-width="7"/>
+<path d="M275 466V472M221 472H329M221 472V482M329 472V482M491 466V472M437 472H545M437 472V482M545 472V482" stroke-width="7"/>
+</g>
+<path d="M60 102L80 48L100 102Z" fill="#22252b"/>
+<rect x="22" y="100" width="584" height="30" rx="4" fill="#22252b"/>
+<path d="M130 106H590M130 124H590" stroke="#3a3e47" stroke-width="4"/>
+<rect x="20" y="130" width="46" height="50" rx="4" fill="#3a3e47"/>
+<rect x="100" y="130" width="52" height="44" rx="6" fill="#e8553f"/>
+<rect x="112" y="140" width="28" height="18" rx="3" fill="#ffe08a"/>
+<rect x="360" y="128" width="46" height="16" rx="3" fill="#3a3e47"/>
+<circle cx="383" cy="181" r="7" fill="#22252b"/>
+<rect x="323" y="292" width="120" height="70" rx="6" fill="none" stroke="#22252b" stroke-width="5" stroke-dasharray="16 10" opacity="0.55"/>
+<rect x="323" y="200" width="120" height="70" rx="6" fill="#b23826"/><rect x="323" y="200" width="110" height="60" rx="6" fill="#e8553f"/>
+<path d="M343 214H413" stroke="#ff8a6e" stroke-width="6" stroke-linecap="round"/>
+<rect x="215" y="396" width="120" height="70" rx="6" fill="#cfc6b3"/><rect x="215" y="396" width="110" height="60" rx="6" fill="#fbf7ee"/><rect x="431" y="396" width="120" height="70" rx="6" fill="#cfc6b3"/><rect x="431" y="396" width="110" height="60" rx="6" fill="#fbf7ee"/><rect x="176" y="482" width="90" height="72" rx="6" fill="#25548f"/><rect x="176" y="482" width="80" height="62" rx="6" fill="#3d7cc9"/><rect x="284" y="482" width="90" height="72" rx="6" fill="#25548f"/><rect x="284" y="482" width="80" height="62" rx="6" fill="#3d7cc9"/><rect x="392" y="482" width="90" height="72" rx="6" fill="#25548f"/><rect x="392" y="482" width="80" height="62" rx="6" fill="#3d7cc9"/><rect x="500" y="482" width="90" height="72" rx="6" fill="#25548f"/><rect x="500" y="482" width="80" height="62" rx="6" fill="#3d7cc9"/>
+</svg>
