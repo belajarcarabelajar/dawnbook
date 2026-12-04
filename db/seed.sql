@@ -1278,8 +1278,8 @@ Nurhikmah, N. (2024). Educational management functions: Planning, organizing, ac
 Robbins, S. P., & Coulter, M. (2021). *Management* (edisi ke-15). Pearson. [https://www.pearson.com/nl/en_NL/higher-education/subject-catalogue/business-and-management/Management-15e-Robbins-Coulter.html](https://www.pearson.com/nl/en_NL/higher-education/subject-catalogue/business-and-management/Management-15e-Robbins-Coulter.html)
 
 Terry, G. R. (1972). *Principles of management* (edisi ke-6). Richard D. Irwin. [https://openlibrary.org/books/OL13797349M](https://openlibrary.org/books/OL13797349M)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -2419,8 +2419,8 @@ Sudaryat, Y., & Kuswari, U. (2021). Dinamika Perubahan Nilai Rasa Bahasa: Analis
 Traugott, E. C., & Dasher, R. B. (2001). *Regularity in Semantic Change*. Cambridge University Press. [https://doi.org/10.1017/CBO9780511486500](https://doi.org/10.1017/CBO9780511486500)
 
 Ullmann, S. (1962). *Semantics: An Introduction to the Science of Meaning*. Basil Blackwell. [https://books.google.com/books/about/Semantics.html?id=VcWkO7XZ250C](https://books.google.com/books/about/Semantics.html?id=VcWkO7XZ250C)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -4012,8 +4012,8 @@ Daftar pustaka berikut memuat buku teks kanonikal, monograf ilmiah, laporan tekn
 - Jacobs, E. N., Ward, K. E., & Pinkerton, R. M. (1933). [The Characteristics of 78 Related Airfoil Sections from Tests in the Variable-Density Wind Tunnel](https://ntrs.nasa.gov/citations/19930091108) (NACA Report No. 460). National Advisory Committee for Aeronautics.
 - Theodorsen, T. (1932). [Theory of Wing Sections of Arbitrary Shape](https://ntrs.nasa.gov/citations/19930091485) (NACA Report No. 411). National Advisory Committee for Aeronautics.
 - Whitcomb, R. T. (1976). [A Design Approach and Selected Wind-Tunnel Results at High Subsonic Speeds for Wing-Tip Mounted Winglets](https://ntrs.nasa.gov/citations/19760019075) (NASA Technical Note No. D-8260). National Aeronautics and Space Administration.',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -4974,8 +4974,8 @@ Kraut, R. (2018). Aristotle''s ethics. Dalam E. N. Zalta (Ed.), *The Stanford En
 MacIntyre, A. (2007). *After virtue: A study in moral theory* (3rd ed.). University of Notre Dame Press. <https://undpress.nd.edu/9780268035044/after-virtue/>
 
 Nussbaum, M. C. (1988). Non-relative virtues: An Aristotelian approach. *Midwest Studies in Philosophy*, 13, 32-53. [https://doi.org/10.1111/j.1475-4975.1988.tb00111.x](https://doi.org/10.1111/j.1475-4975.1988.tb00111.x)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -5695,8 +5695,8 @@ Setiap entri di bawah ini tertaut ke DOI atau halaman penerbitnya, jadi kamu bis
 
 - Pychyl, T. A. (2013). [*Solving the procrastination puzzle: A concise guide to strategies for change*](https://www.penguinrandomhouse.com/books/315695/solving-the-procrastination-puzzle-by-timothy-a-pychyl/). Tarcher/Penguin.
 - Sirois, F. M., & Pychyl, T. A. (Eds.). (2016). [*Procrastination, health, and well-being*](https://shop.elsevier.com/books/procrastination-health-and-well-being/sirois/978-0-12-802862-9). Elsevier.',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -6964,8 +6964,8 @@ Berikut adalah daftar literatur ilmiah dan buku referensi yang menjadi landasan 
 * Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one''s own incompetence lead to inflated self-assessments. *Journal of Personality and Social Psychology*, 77(6), 1121–1134. [https://doi.org/10.1037/0022-3514.77.6.1121](https://doi.org/10.1037/0022-3514.77.6.1121)
 * Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. *Review of General Psychology*, 2(2), 175–220. [https://doi.org/10.1037/1089-2680.2.2.175](https://doi.org/10.1037/1089-2680.2.2.175)
 * Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science*, 185(4157), 1124–1131. [https://doi.org/10.1126/science.185.4157.1124](https://doi.org/10.1126/science.185.4157.1124)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -7911,8 +7911,8 @@ Kim, Y. (Ed.). (2013). *The Korean wave: Korean media go global*. Routledge. [ht
 Ryoo, W. (2009). Globalization, or transnationalization? A critical approach to the Korean wave. *Asian Journal of Communication*, 19(2), 137-151. [https://doi.org/10.1080/01292980902826427](https://doi.org/10.1080/01292980902826427)
 
 Shim, D. (2006). Hybridity and the rise of Korean popular culture in Asia. *Media, Culture & Society*, 28(1), 25-44. [https://doi.org/10.1177/0163443706059278](https://doi.org/10.1177/0163443706059278)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -8826,8 +8826,8 @@ Wineburg, S., & McGrew, S. (2019). Lateral reading and the nature of expertise: 
 Lewandowsky, S., Cook, J., Ecker, U. K. H., Albarracín, D., Amazeen, M. A., Kendeou, P., Lombardi, D., Newman, E. J., Pennycook, G., Porter, E., Rand, D. G., Rapp, D. N., Reifler, J., Roozenbeek, J., Schmid, P., Seifert, C. M., Sinatra, G. M., Swire-Thompson, B., van der Linden, S., ... Zaragoza, M. S. (2020). [*The debunking handbook 2020*](https://doi.org/10.17910/b7.1182). [https://doi.org/10.17910/b7.1182](https://doi.org/10.17910/b7.1182)
 
 Wardle, C., & Derakhshan, H. (2017). [*Information disorder: Toward an interdisciplinary framework for research and policy making*](https://www.coe.int/en/web/freedom-expression/information-disorder) (Report No. DGI(2017)09). Council of Europe.',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -10068,8 +10068,8 @@ Thoreau, H. D. (1849). *On the duty of civil disobedience*. Project Gutenberg. [
 Turgot, A. R. J. (1766). *Réflexions sur la formation et la distribution des richesses*. Éphémérides du citoyen. Ditulis pada 1766, lalu dimuat bersambung dalam Éphémérides du citoyen pada 1769 sampai 1770. [https://oll.libertyfund.org/titles/turgot-reflections-on-the-formation-and-distribution-of-riches](https://oll.libertyfund.org/titles/turgot-reflections-on-the-formation-and-distribution-of-riches)
 
 Viner, J. (1927). Adam Smith and laissez faire. *Journal of Political Economy*, 35(2), 198–232. [https://doi.org/10.1086/253837](https://doi.org/10.1086/253837)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -11148,8 +11148,8 @@ Webber, J. (2006). Sartre on character. *Philosophical Papers*, 35(1), 101-116. 
 Wong, P. T. P. (2010). Meaning therapy: An integrative and positive existential psychotherapy. *Journal of Contemporary Psychotherapy*, 40(2), 85-93. <https://doi.org/10.1007/s10879-009-9132-0>
 
 Yalom, I. D. (1980). *Existential psychotherapy*. Basic Books. <https://openlibrary.org/works/OL2680414W>',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -13023,8 +13023,8 @@ Blandy, J., Orendorff, J., & Tindall, L. F. S. (2021). *Programming Rust: Fast, 
 Jung, R., Jourdan, J.-H., Krebbers, R., & Dreyer, D. (2021). Safe systems programming in Rust. *Communications of the ACM*, *64*(4), 144-152. <https://doi.org/10.1145/3418295>
 
 Klabnik, S., & Nichols, C. (2023). *The Rust programming language* (2nd ed.). No Starch Press. <https://doc.rust-lang.org/book/>',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -14173,8 +14173,8 @@ Gardner, H., & Hatch, T. (1989). Educational implications of the theory of multi
 Gardner, H., & Moran, S. (2006). The science of multiple intelligences theory: A response to Lynn Waterhouse. *Educational Psychologist*, *41*(4), 227–232. https://doi.org/10.1207/s15326985ep4104_2
 
 Kornhaber, M. L. (2019). The theory of multiple intelligences. In R. J. Sternberg (Ed.), *The Cambridge handbook of intelligence* (2nd ed., pp. 659–678). Cambridge University Press. https://doi.org/10.1017/9781108770422.028',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -15240,8 +15240,8 @@ Berikut adalah daftar referensi akademis, regulasi hukum, standar industri, sert
 1. **Google Ads Documentation.** (2024). [*About Smart Bidding and Algorithmic Targeting*](https://support.google.com/google-ads/answer/6167120). Google Help Center.
 2. **Meta Ads Manager Documentation.** (2024). [*Core Audiences, Custom Audiences, and Lookalike Audiences Mechanics*](https://www.facebook.com/business/help/343784079040060). Meta Business Help Center.
 3. **TikTok for Business.** (2023). [*Recommendation Algorithm and Ad Delivery System Overview*](https://www.tiktok.com/business/). TikTok Engineering Insights.',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -15258,8 +15258,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -16541,8 +16541,8 @@ Berikut adalah daftar literatur ilmiah dan buku acuan akademis yang mendasari ma
 *   Seligman, M. E. P. (2011). *Flourish: A visionary new understanding of happiness and well-being*. Free Press. <https://lccn.loc.gov/2010033642>
 *   Seligman, M. E. P., & Csikszentmihalyi, M. (2000). Positive psychology: An introduction. *American Psychologist*, *55*(1), 5–14. <https://doi.org/10.1037/0003-066X.55.1.5>
 *   Steger, M. F., Frazier, P., Oishi, S., & Kaler, M. (2006). The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. *Journal of Counseling Psychology*, *53*(1), 80–93. <https://doi.org/10.1037/0022-0167.53.1.80>',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -16584,7 +16584,7 @@ flowchart LR
     B --> C["Makna abstrak (identitas keluarga atau budaya)"]
 ```
 
-Teknik ini memungkinkan penulis menunjukkan perasaan tanpa menyebut namanya. Alih-alih menulis bahwa seorang tokoh sedang berduka, penulis dapat melukiskan langit yang perlahan tertutup awan kelabu yang berat. Prinsip yang dikenal sebagai *show, don''t tell* ini sering dikaitkan dengan Chekhov. Prinsip itu berangkat dari nasihat dalam [surat Chekhov kepada saudaranya, Alexander, pada Mei 1886](https://quoteinvestigator.com/2013/07/30/moon-glint/). Di sana Chekhov menyarankan agar penulis menangkap detail kecil ketika melukiskan alam, misalnya kilau pecahan kaca botol di bendungan penggilingan, untuk mengisyaratkan cahaya bulan. Kalimat pendek tentang bulan dan pecahan kaca yang kerap dikutip atas namanya adalah ringkasan nasihat itu yang muncul belakangan.
+Teknik ini memungkinkan penulis menunjukkan perasaan tanpa menyebut namanya. Alih-alih menulis bahwa seorang tokoh sedang berduka, penulis dapat melukiskan langit yang perlahan tertutup awan kelabu yang berat. Prinsip yang dikenal sebagai *show, don''t tell* ini sering dikaitkan dengan Chekhov. Prinsip itu berangkat dari nasihat dalam surat Chekhov kepada saudaranya, Alexander, pada Mei 1886. Di sana Chekhov menyarankan agar penulis menangkap detail kecil ketika melukiskan alam, misalnya kilau pecahan kaca botol di bendungan penggilingan, untuk mengisyaratkan cahaya bulan. Kalimat pendek tentang bulan dan pecahan kaca yang kerap dikutip atas namanya adalah ringkasan nasihat itu yang muncul belakangan.
 
 ### Mengapa Penulis Berpaling ke Alam
 
@@ -16629,11 +16629,11 @@ Gejala ini punya nama dalam kajian sastra, yaitu *pathetic fallacy*. Namanya ter
 
 Istilah ini menyatukan dua kata yang tampak saling bertabrakan. *Pathetic* berakar pada kata Yunani *pathetikos*, mudah tersentuh perasaan, yang diturunkan dari *paskho*, menderita. *Fallacy* datang dari kata Latin *fallacia*, tipuan, dari *fallere*, menipu. Secara harfiah, namanya kira-kira berarti tipuan yang lahir dari perasaan. Awan tidak bisa berduka dan angin tidak bisa murka, jadi menyebut keduanya begitu adalah kekeliruan dalam arti logis.
 
-Glosarium [Poetry Foundation](https://www.poetryfoundation.org/education/glossary/pathetic-fallacy) mengartikannya sebagai pemberian perasaan manusia kepada benda yang tidak bernyawa. Titik beratnya ada pada pertalian antara keadaan batin penyair dan apa yang ia lihat di sekitarnya. Kamus Merriam-Webster memberi contoh yang amat ringkas, laut yang kejam. Laut tidak punya niat apa pun. Dua kata itu sudah memberi tahu kita bagaimana hati orang yang sedang menatapnya.
+Glosarium Poetry Foundation mengartikannya sebagai pemberian perasaan manusia kepada benda yang tidak bernyawa. Titik beratnya ada pada pertalian antara keadaan batin penyair dan apa yang ia lihat di sekitarnya. Kamus Merriam-Webster memberi contoh yang amat ringkas, laut yang kejam. Laut tidak punya niat apa pun. Dua kata itu sudah memberi tahu kita bagaimana hati orang yang sedang menatapnya.
 
 ### Ruskin dan Empat Cara Memandang Alam
 
-Istilah ini berasal dari John Ruskin, kritikus seni Inggris. Ia menjadikannya judul satu bab dalam jilid ketiga [Modern Painters](https://www.gutenberg.org/files/38923/38923-h/38923-h.htm), yang kata pengantarnya bertanggal Januari 1856. Ruskin tidak sedang memuji. Baginya, kebiasaan melihat alam lewat perasaan yang meluap adalah tanda pikiran yang lemah atau sedang tidak sehat. Contoh yang ia bedah datang dari banyak penyair, dari Coleridge dan Pope sampai Kingsley, Keats, dan Tennyson, sehingga sasarannya tidak terbatas pada satu aliran.
+Istilah ini berasal dari John Ruskin, kritikus seni Inggris. Ia menjadikannya judul satu bab dalam jilid ketiga Modern Painters, yang kata pengantarnya bertanggal Januari 1856. Ruskin tidak sedang memuji. Baginya, kebiasaan melihat alam lewat perasaan yang meluap adalah tanda pikiran yang lemah atau sedang tidak sehat. Contoh yang ia bedah datang dari banyak penyair, dari Coleridge dan Pope sampai Kingsley, Keats, dan Tennyson, sehingga sasarannya tidak terbatas pada satu aliran.
 
 Ruskin lalu memilah orang menjadi empat golongan. Golongan pertama perasaannya tipis, sehingga mereka melihat dengan benar, dan Ruskin tidak menghitung mereka sebagai penyair. Penyair tingkat kedua merasa kuat, berpikir lemah, lalu melihat dengan keliru. Keats dan Tennyson ia tempatkan di sini. Penyair tingkat pertama merasa kuat sekaligus berpikir kuat, sehingga pandangannya jernih, dan Dante menjadi teladannya. Golongan terakhir adalah mereka yang dikuasai sesuatu yang lebih besar daripada dirinya, keadaan yang ia kaitkan dengan ilham kenabian.
 
@@ -16649,7 +16649,7 @@ Seorang tokoh tidak perlu berkata bahwa ia marah bila di luar jendela badai peti
 
 ### Pagi yang Tetap Gelap di Macbeth
 
-Shakespeare memberi contoh yang terkenal dalam [Macbeth](https://www.folger.edu/explore/shakespeares-works/macbeth/read/2/4/), babak 2 adegan 4. Adegan ini terjadi pada pagi setelah Raja Duncan dibunuh, ketika Ross bercakap dengan seorang lelaki tua. Jam menandakan hari sudah datang, tetapi langit tetap gelap. Lelaki tua itu teringat bahwa pada Selasa sebelumnya seekor elang dibunuh oleh burung hantu yang biasa memburu tikus. Kuda-kuda Duncan menjadi liar dan mendobrak kandangnya. Kabarnya mereka saling memangsa, dan Ross membenarkan bahwa ia melihatnya sendiri.
+Shakespeare memberi contoh yang terkenal dalam Macbeth, babak 2 adegan 4. Adegan ini terjadi pada pagi setelah Raja Duncan dibunuh, ketika Ross bercakap dengan seorang lelaki tua. Jam menandakan hari sudah datang, tetapi langit tetap gelap. Lelaki tua itu teringat bahwa pada Selasa sebelumnya seekor elang dibunuh oleh burung hantu yang biasa memburu tikus. Kuda-kuda Duncan menjadi liar dan mendobrak kandangnya. Kabarnya mereka saling memangsa, dan Ross membenarkan bahwa ia melihatnya sendiri.
 
 Penonton tidak melihat satu pun keganjilan itu terjadi di panggung. Semuanya sampai lewat percakapan dua orang. Adegan ini sering dibaca sebagai tanda bahwa pembunuhan seorang raja ikut mengguncang tatanan alam.
 
@@ -16672,13 +16672,13 @@ Takarannya perlu dijaga. Jika setiap tokoh yang bersedih disambut hujan, pembaca
 
 ## Empat Musim sebagai Perjalanan Usia
 
-Sebuah puisi dari tahun 1922 dibuka dengan tuduhan yang ganjil, yakni bahwa April, bulan musim semi ketika tunas mulai bermunculan, adalah bulan terkejam. Puisi itu [The Waste Land](https://www.poetryfoundation.org/poems/47311/the-waste-land) karya T.S. Eliot, dan larik "April is the cruellest month" membuka bagian pertamanya, "The Burial of the Dead". Di sana hujan musim semi mengusik akar-akar yang lesu dan membangunkan kenangan bersama hasrat. Musim dingin malah dikenang sebagai masa yang menghangatkan, ketika orang terlindung di bawah salju yang membuat lupa.
+Sebuah puisi dari tahun 1922 dibuka dengan tuduhan yang ganjil, yakni bahwa April, bulan musim semi ketika tunas mulai bermunculan, adalah bulan terkejam. Puisi itu The Waste Land karya T.S. Eliot, dan larik "April is the cruellest month" membuka bagian pertamanya, "The Burial of the Dead". Di sana hujan musim semi mengusik akar-akar yang lesu dan membangunkan kenangan bersama hasrat. Musim dingin malah dikenang sebagai masa yang menghangatkan, ketika orang terlindung di bawah salju yang membuat lupa.
 
 Bayangkan dibangunkan dari tidur yang nyenyak oleh cahaya yang terlalu terang. Salah satu cara membaca larik Eliot berangkat dari rasa seperti itu. Bangun berarti merasakan lagi, dan kenangan ikut hidup bersama tunas, sementara salju tadi memberi kelegaan untuk tidak mengingat apa-apa. April dalam puisi Chaucer adalah bulan yang memulihkan, dan larik Eliot dibaca sebagai pembalikan atas April yang ramah itu. Paradoks semacam ini hanya terasa tajam kalau ada pola yang dilanggar, dan pola itulah yang ingin kita urai di sini.
 
 ### Peta Musim Northrop Frye
 
-Pola itu punya rumusan yang rapi dalam kritik sastra. Northrop Frye, dalam [Anatomy of Criticism](https://press.princeton.edu/books/paperback/9780691202563/anatomy-of-criticism) (1957), memasangkan empat jenis alur cerita yang ia sebut mythoi dengan empat musim. Komedi berpasangan dengan musim semi, romansa dengan musim panas, tragedi dengan musim gugur, sedangkan ironi dan satire menempati musim dingin. R. D. Denham, dalam [uraiannya tentang metode kritik Frye](https://macblog.mcmaster.ca/fryeblog/critical-method/theory-of-myths.html), menyejajarkan keempatnya dengan tahap usia, yaitu masa muda, kedewasaan, usia tua, dan kematian.
+Pola itu punya rumusan yang rapi dalam kritik sastra. Northrop Frye, dalam Anatomy of Criticism (1957), memasangkan empat jenis alur cerita yang ia sebut mythoi dengan empat musim. Komedi berpasangan dengan musim semi, romansa dengan musim panas, tragedi dengan musim gugur, sedangkan ironi dan satire menempati musim dingin. R. D. Denham, dalam uraiannya tentang metode kritik Frye, menyejajarkan keempatnya dengan tahap usia, yaitu masa muda, kedewasaan, usia tua, dan kematian.
 
 Skema ini sebuah cara membaca, sebuah tradisi tafsir yang membantu kita menangkap gema di balik latar. Penulis tetap bebas menaruh pesta pernikahan di tengah salju atau pemakaman di bawah pohon yang sedang berbunga. Kita yang tinggal di Indonesia pun hidup dengan dua musim, kemarau dan hujan, sehingga kerangka empat musim ini adalah kacamata yang kita pinjam dari khazanah sastra yang sedang dibicarakan.
 
@@ -16727,7 +16727,7 @@ Pilihan itu mudah dipahami. Di langit siang, matahari berdiri sendirian, dan beg
 
 ### Mata yang Perih di Mulut Gua
 
-Dalam buku VII [Republik](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D515c), Plato menceritakan seorang tahanan yang dilepaskan dari gua yang gelap. Begitu dibawa ke luar, matanya perih dan silau. Ia butuh waktu untuk terbiasa dengan terang, dan matahari itu sendiri baru sanggup ia tatap di urutan terakhir. Matahari dalam alegori ini biasa dibaca sebagai lambang Kebaikan, kebenaran tertinggi dalam pemikiran Plato.
+Dalam buku VII Republik, Plato menceritakan seorang tahanan yang dilepaskan dari gua yang gelap. Begitu dibawa ke luar, matanya perih dan silau. Ia butuh waktu untuk terbiasa dengan terang, dan matahari itu sendiri baru sanggup ia tatap di urutan terakhir. Matahari dalam alegori ini biasa dibaca sebagai lambang Kebaikan, kebenaran tertinggi dalam pemikiran Plato.
 
 Bagi penulis, bagian yang layak dipinjam dari kisah itu adalah rasa sakitnya. Pengetahuan yang lebih tinggi tiba sebagai silau, dan mata harus belajar menatapnya pelan-pelan. Tokoh yang mendadak tercerahkan tanpa melewati rasa perih apa pun bisa terasa kurang meyakinkan, sedangkan tokoh yang menyipitkan mata, mundur sebentar, lalu mencoba lagi terasa seperti manusia sungguhan.
 
@@ -16748,7 +16748,7 @@ Banyak tradisi juga memasangkan matahari dengan sifat maskulin dan bulan dengan 
 
 ### Sayap Lilin di Antara Laut dan Langit
 
-Kisah Icarus dalam buku VIII [Metamorphoses](https://www.poetryintranslation.com/PITBR/Latin/Metamorph8.php) karya Ovid sering diringkas menjadi peringatan agar jangan terbang terlalu tinggi. Pesan Daedalus kepada anaknya sebenarnya dua arah. Ia meminta Icarus terbang di jalur tengah, tidak terlalu rendah dan tidak terlalu tinggi. Icarus, tergoda oleh keinginan pada langit, terus naik. Panas matahari melunakkan lilin yang merekatkan bulu-bulu sayapnya, dan ia jatuh ke laut yang kemudian menyandang namanya.
+Kisah Icarus dalam buku VIII Metamorphoses karya Ovid sering diringkas menjadi peringatan agar jangan terbang terlalu tinggi. Pesan Daedalus kepada anaknya sebenarnya dua arah. Ia meminta Icarus terbang di jalur tengah, tidak terlalu rendah dan tidak terlalu tinggi. Icarus, tergoda oleh keinginan pada langit, terus naik. Panas matahari melunakkan lilin yang merekatkan bulu-bulu sayapnya, dan ia jatuh ke laut yang kemudian menyandang namanya.
 
 Kisah ini sering dibaca sebagai gambaran hubris, kesombongan manusia yang ingin melampaui batasnya. Dalam bacaan yang lebih psikologis, matahari di sini bisa dimaknai sebagai kesadaran atau kebenaran yang terlalu besar untuk ditanggung jiwa yang belum siap. Bacaan itu terdengar seperti gema dari tahanan Plato. Bedanya, tahanan itu diberi waktu sampai matanya terbiasa, sedangkan Icarus terus naik.
 
@@ -16760,7 +16760,7 @@ Bayangkan kamu menulis tentang Pak Darmo, seorang kepala desa rekaan yang jatuh 
 
 ### Pisau Berkilat di Pantai Meursault
 
-Dalam [L''Étranger](https://www.penguinrandomhouse.com/books/23477/the-stranger-by-albert-camus-translated-by-matthew-ward-introduction-by-keith-gore/) (1942) karya Albert Camus, matahari ikut hadir pada detik yang menentukan. Di sebuah pantai, panas dan silau membuat Meursault kehilangan pegangan. Cahaya matahari memantul dari bilah pisau seorang lelaki Arab dan menusuk matanya seperti pedang. Meursault lalu menembak lelaki itu dengan revolver. Di persidangan, ia mengatakan bahwa ia membunuh karena matahari. Lelaki Arab itu sendiri tidak pernah diberi nama di sepanjang novel.
+Dalam L''Étranger (1942) karya Albert Camus, matahari ikut hadir pada detik yang menentukan. Di sebuah pantai, panas dan silau membuat Meursault kehilangan pegangan. Cahaya matahari memantul dari bilah pisau seorang lelaki Arab dan menusuk matanya seperti pedang. Meursault lalu menembak lelaki itu dengan revolver. Di persidangan, ia mengatakan bahwa ia membunuh karena matahari. Lelaki Arab itu sendiri tidak pernah diberi nama di sepanjang novel.
 
 Bagi banyak pembaca, matahari dalam adegan itu terasa memusuhi, menekan tokoh dari segala arah dan tidak peduli pada pertimbangan moral siapa pun. Alasan bahwa matahari yang membuatnya membunuh tetaplah pembingkaian Meursault sendiri di ruang sidang. Pembaca bisa menimbang sendiri apakah alasan itu jujur, absurd, atau sekadar dalih. Teknik meminjamkan ketegangan batin kepada cuaca seperti ini dekat dengan pathetic fallacy yang dibahas di bab 2.
 
@@ -16785,7 +16785,7 @@ Cahaya bulan jarang memperlihatkan detail yang tajam. Garis wajah, warna baju, d
 
 ### Wajah yang Berganti Setiap Malam
 
-Matahari tampak bulat setiap hari, sementara bulan terus berganti rupa. Dari bulan baru yang tak terlihat, ia muncul sebagai sabit tipis, tumbuh menjadi purnama, lalu menyusut sampai hilang, dan putaran itu berulang. Satu putaran fase, dari bulan baru ke bulan baru berikutnya, berlangsung sekitar 29,5 hari, seperti dijelaskan halaman [fase bulan dari NASA](https://science.nasa.gov/moon/moon-phases/).
+Matahari tampak bulat setiap hari, sementara bulan terus berganti rupa. Dari bulan baru yang tak terlihat, ia muncul sebagai sabit tipis, tumbuh menjadi purnama, lalu menyusut sampai hilang, dan putaran itu berulang. Satu putaran fase, dari bulan baru ke bulan baru berikutnya, berlangsung sekitar 29,5 hari.
 
 Karena tidak pernah menetap, bulan menjadi lambang yang pas untuk perasaan yang naik dan turun. Dalam banyak cerita, tiap fase dapat dibaca dengan makna tersendiri. Bulan baru sering dikaitkan dengan awal yang tersembunyi, benih rahasia yang belum tampak. Sabit tipis bisa menandai harapan yang masih rapuh. Purnama sering dibaca sebagai puncak ketegangan, saat rahasia akhirnya terbuka. Bulan yang memudar lebih dekat dengan pelepasan dan tenaga yang menurun menuju akhir.
 
@@ -16815,9 +16815,9 @@ Manusia serigala yang berubah wujud setiap purnama ikut memperkuat kaitan itu da
 
 ### Jendela Victor dan Kamar Harker
 
-Dua adegan Gotik berikut memakai bulan untuk suasana yang ganjil, akrab sekaligus mengerikan. Dalam [Frankenstein](https://www.gutenberg.org/files/84/84-h/84-h.htm) karya Mary Shelley (1818), Victor sedang bekerja di laboratoriumnya ketika bulan terbit di atas laut. Ia mendongak dan, dalam terang bulan, melihat makhluk ciptaannya di jendela. Bagi banyak pembaca, cahaya yang menemani kerjanya kini memperlihatkan akibat kerja itu sendiri.
+Dua adegan Gotik berikut memakai bulan untuk suasana yang ganjil, akrab sekaligus mengerikan. Dalam Frankenstein karya Mary Shelley (1818), Victor sedang bekerja di laboratoriumnya ketika bulan terbit di atas laut. Ia mendongak dan, dalam terang bulan, melihat makhluk ciptaannya di jendela. Bagi banyak pembaca, cahaya yang menemani kerjanya kini memperlihatkan akibat kerja itu sendiri.
 
-[Dracula](https://www.gutenberg.org/cache/epub/345/pg345-images.html) karya Bram Stoker (1897) punya adegan sejenis. Dalam jurnalnya pada pertengahan Mei, Jonathan Harker mencatat tiga perempuan yang ia lihat dalam cahaya bulan di kamarnya di kastel. Bulan di situ dapat dibaca sebagai terang yang cukup untuk membuat sesuatu yang mustahil terlihat nyata.
+Dracula karya Bram Stoker (1897) punya adegan sejenis. Dalam jurnalnya pada pertengahan Mei, Jonathan Harker mencatat tiga perempuan yang ia lihat dalam cahaya bulan di kamarnya di kastel. Bulan di situ dapat dibaca sebagai terang yang cukup untuk membuat sesuatu yang mustahil terlihat nyata.
 
 Puisi Romantik pun mengenal bulan yang lebih sunyi, misalnya bulan yang terus mendaki langit ketika sang pelaut tertinggal sendirian di antara awak yang telah mati dalam *The Rime of the Ancient Mariner* karya Coleridge, yang dibahas lebih jauh di bab 13.
 
@@ -16846,7 +16846,7 @@ Air juga elemen perpindahan. Ia bergerak dari satu tempat ke tempat lain, dan to
 
 Sungai bergerak satu arah dan tidak pernah kembali ke hulu. Karena itu banyak pembaca menangkapnya sebagai gambaran waktu dan perubahan yang tidak berhenti. Menyeberangi sungai sering dibaca sebagai peralihan dari satu masa hidup ke masa berikutnya, misalnya dari kanak-kanak menuju dewasa.
 
-Mitologi Yunani memberi versi yang lebih muram. [Styx](https://www.theoi.com/Khthonios/PotamosStyx.html) adalah salah satu sungai yang mengelilingi dunia orang mati, dan arwah diseberangkan oleh Charon. Di sana sungai menjadi ambang. Siapa yang sudah menyeberang tidak lagi berada di dunia yang sama.
+Mitologi Yunani memberi versi yang lebih muram. Styx adalah salah satu sungai yang mengelilingi dunia orang mati, dan arwah diseberangkan oleh Charon. Di sana sungai menjadi ambang. Siapa yang sudah menyeberang tidak lagi berada di dunia yang sama.
 
 Tepi sungai karena itu menjadi tempat yang tegang. Tokoh yang berdiri di sana mirip orang yang sedang menimbang keputusan besar. Begitu kakinya masuk ke air, arus akan membawanya ke tempat yang tidak sepenuhnya bisa ia tebak. Sikapnya terhadap arus pun ikut bercerita. Melawan arus sering dibaca sebagai pemberontakan, sedangkan membiarkan diri hanyut bisa dibaca sebagai kepasrahan pada takdir.
 
@@ -16856,7 +16856,7 @@ Kalau sungai terasa seperti perjalanan, laut terasa seperti ujungnya, atau seper
 
 Banyak pembaca membayangkan pikiran manusia sebagai samudra. Permukaannya bisa tenang dan memantulkan cahaya matahari, dan bagian itu sering disamakan dengan kesadaran. Di bawahnya ada arus tersembunyi, tekanan yang berat, dan makhluk asing yang tidak pernah naik ke atas. Dalam bacaan semacam ini, kedalaman yang gelap mewakili sisi batin yang terpendam, seperti luka lama, keinginan yang dirahasiakan, dan naluri purba.
 
-Laut juga bisa berarti sepi yang luas atau kebebasan dari aturan di darat. Santiago yang mendayung seorang diri ke Arus Teluk dalam [The Old Man and the Sea](https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780684801223) karya Hemingway memberi rasa sepi itu, dan novelnya akan kita baca lebih dekat di bab 12. Coba ingat adegan patah hati yang pernah kamu temui di tepi pantai. Apakah debur ombak yang berulang itu terdengar seperti detak jantung, atau cakrawala yang tak berujung membuat masalah tokohnya tampak kecil?
+Laut juga bisa berarti sepi yang luas atau kebebasan dari aturan di darat. Santiago yang mendayung seorang diri ke Arus Teluk dalam The Old Man and the Sea karya Hemingway memberi rasa sepi itu, dan novelnya akan kita baca lebih dekat di bab 12. Coba ingat adegan patah hati yang pernah kamu temui di tepi pantai. Apakah debur ombak yang berulang itu terdengar seperti detak jantung, atau cakrawala yang tak berujung membuat masalah tokohnya tampak kecil?
 
 ### Hujan yang Membilas Tokoh
 
@@ -16895,7 +16895,7 @@ Air dalam cerita mengambil bentuk dari wadah yang disiapkan penulis. Sungai seri
 
 ## Pohon, Hutan, dan Labirin Batin
 
-Di tengah perjalanan hidupnya, Dante mendapati dirinya berada di sebuah hutan gelap karena jalan yang lurus sudah hilang dari hadapannya. Begitulah canto pertama [Inferno](https://danteworlds.laits.utexas.edu/prologue.html) dibuka. Adegan itu terasa dekat, karena barangkali kamu juga pernah berdiri di titik serupa, di tengah usia atau di tengah sebuah rencana, lalu menyadari bahwa arah yang tadinya terang kini tertutup ranting.
+Di tengah perjalanan hidupnya, Dante mendapati dirinya berada di sebuah hutan gelap karena jalan yang lurus sudah hilang dari hadapannya. Begitulah canto pertama Inferno dibuka. Adegan itu terasa dekat, karena barangkali kamu juga pernah berdiri di titik serupa, di tengah usia atau di tengah sebuah rencana, lalu menyadari bahwa arah yang tadinya terang kini tertutup ranting.
 
 Pohon dan hutan tersusun dari bahan yang sama, yaitu kayu, daun, dan akar. Sastra sering memberi keduanya tugas yang berlainan. Sebatang pohon yang berdiri sendirian di padang kerap dibaca sebagai individu yang tumbuh ke atas, dengan silsilah dan arah yang jelas. Hutan lebat lebih sering menjadi tempat seorang tokoh kehilangan dirinya, dan kalau beruntung, menemukannya kembali.
 
@@ -16919,9 +16919,9 @@ Dari hutan itu Dante melihat sebuah bukit yang lerengnya diterangi matahari, hat
 
 ### Fangorn dan Mirkwood
 
-J.R.R. Tolkien menghadirkan pohon dan hutan dengan wajah yang lebih akrab bagi pembaca fantasi. Dalam [The Two Towers](https://www.harperstacks.com/9780358380245/the-two-towers/), pada bab berjudul "Treebeard", kita bertemu Treebeard, Ent tertua yang menjaga Hutan Fangorn. Sosok pohon yang berjalan ini sering dibaca sebagai lambang kebijaksanaan kuno dan ingatan sejarah, lamban bergerak namun kuat.
+J.R.R. Tolkien menghadirkan pohon dan hutan dengan wajah yang lebih akrab bagi pembaca fantasi. Dalam The Two Towers, pada bab berjudul "Treebeard", kita bertemu Treebeard, Ent tertua yang menjaga Hutan Fangorn. Sosok pohon yang berjalan ini sering dibaca sebagai lambang kebijaksanaan kuno dan ingatan sejarah, lamban bergerak namun kuat.
 
-Wajah hutan yang lain muncul dalam The Hobbit. Di bab ["Flies and Spiders"](https://tolkiengateway.net/wiki/Flies_and_Spiders), rombongan Thorin tersesat di Mirkwood, di antara pepohonan yang seakan tidak berujung. Bagi banyak pembaca, Mirkwood memperlihatkan bagaimana lingkungan yang gelap bisa menyesatkan rombongan yang tangguh sekalipun.
+Wajah hutan yang lain muncul dalam The Hobbit. Di bab "Flies and Spiders", rombongan Thorin tersesat di Mirkwood, di antara pepohonan yang seakan tidak berujung. Bagi banyak pembaca, Mirkwood memperlihatkan bagaimana lingkungan yang gelap bisa menyesatkan rombongan yang tangguh sekalipun.
 
 ### Hutan sebagai Kepompong
 
@@ -16966,7 +16966,7 @@ Dimas hanyalah tokoh rekaan, dan adegannya sengaja dibuat agak berlebihan. Meski
 
 Badai jarang datang tanpa tanda. Awan menebal dulu, udara terasa berat, baru kemudian langit pecah. Polanya mirip cara banyak tokoh menyimpan duka atau dendam sampai suatu hari semuanya keluar dalam satu tindakan yang tak bisa ditarik kembali. Itu sebabnya badai dalam cerita kerap muncul di dekat titik balik, ketika tokoh kehilangan pegangan atas hidupnya dan terombang-ambing oleh kekuatan yang lebih besar dari dirinya.
 
-Shakespeare menulis badai semacam itu dalam [King Lear](https://www.folger.edu/explore/shakespeares-works/king-lear/read/3/2/). Di [babak 2 adegan 4](https://www.folger.edu/explore/shakespeares-works/king-lear/read/2/4/), Goneril dan Regan bergantian mendesak ayah mereka membubarkan para kesatria pengiringnya. Lear bergegas keluar ke tengah badai, dan kedua putrinya menutup pintu kastel di belakangnya. Babak 3 adegan 2 dibuka dengan petunjuk panggung bahwa badai masih berlangsung. Lear masuk bersama sang Pandir, lalu memaki-maki badai itu dan menyebut kedua putrinya keji.
+Shakespeare menulis badai semacam itu dalam *King Lear*. Di babak 2 adegan 4, Goneril dan Regan bergantian mendesak ayah mereka membubarkan para kesatria pengiringnya. Lear bergegas keluar ke tengah badai, dan kedua putrinya menutup pintu kastel di belakangnya. Babak 3 adegan 2 dibuka dengan petunjuk panggung bahwa badai masih berlangsung. Lear masuk bersama sang Pandir, lalu memaki-maki badai itu dan menyebut kedua putrinya keji.
 
 Banyak pembaca melihat badai tersebut sebagai gambaran kewarasan Lear yang mulai goyah dan wibawanya sebagai raja yang runtuh. Di luar pintu yang sudah ditutup putri-putrinya, di tengah hujan dan angin, ia tampak kehilangan pegangan.
 
@@ -17026,7 +17026,7 @@ Tafsir kedua menjadikan gunung tempat yang suci. Banyak tradisi sastra menempatk
 
 ### Sepuluh Tahun Zarathustra di Pegunungan
 
-Tafsir ketiga adalah keterasingan. Friedrich Nietzsche membuka [Thus Spoke Zarathustra](https://www.gutenberg.org/files/1998/1998-h/1998-h.htm) dengan tokoh yang pada usia tiga puluh tahun meninggalkan kampung halamannya dan pergi ke pegunungan. Sepuluh tahun Zarathustra menikmati kesendiriannya di sana. Sesudah itu ia memutuskan turun untuk membagikan kebijaksanaannya kepada manusia.
+Tafsir ketiga adalah keterasingan. Friedrich Nietzsche membuka *Thus Spoke Zarathustra* dengan tokoh yang pada usia tiga puluh tahun meninggalkan kampung halamannya dan pergi ke pegunungan. Sepuluh tahun Zarathustra menikmati kesendiriannya di sana. Sesudah itu ia memutuskan turun untuk membagikan kebijaksanaannya kepada manusia.
 
 Urutan itu layak direnungkan. Satu cara membacanya, puncak memberi Zarathustra kejernihan, dan kejernihan itu baru bermakna ketika dibawa turun kepada orang lain. Ketinggian juga punya harga dalam banyak cerita. Orang yang terlalu lama berada di atas bisa melihat dunia di bawahnya makin kecil. Jarak itu bisa melepaskannya dari urusan remeh, dan bisa pula mengikis empatinya kepada orang-orang di dataran. Sebab itu tokoh yang bertahan di puncak sering dibaca sebagai unggul sekaligus terputus dari sesamanya.
 
@@ -17038,13 +17038,13 @@ Dinding yang melindungi itu juga membatasi pandangan. Dari dasar lembah, kamu ha
 
 ### Berjalan di Lembah Kekelaman
 
-Lembah juga menjadi tanda titik terendah perasaan. Pembaca Alkitab Terjemahan Baru mengenal gambaran ini dari [Mazmur 23:4](https://alkitab.sabda.org/passage.php?passage=Mzm+23:4), yang dibuka dengan kalimat "Sekalipun aku berjalan dalam lembah kekelaman, aku tidak takut bahaya". Lembah di ayat itu adalah tempat gelap yang tetap dilalui, dan pembicaranya menyatakan diri tidak takut di tengah gelap itu.
+Lembah juga menjadi tanda titik terendah perasaan. Pembaca Alkitab Terjemahan Baru mengenal gambaran ini dari Mazmur 23:4, yang dibuka dengan kalimat "Sekalipun aku berjalan dalam lembah kekelaman, aku tidak takut bahaya". Lembah di ayat itu adalah tempat gelap yang tetap dilalui, dan pembicaranya menyatakan diri tidak takut di tengah gelap itu.
 
 Dalam sastra, lembah gelap seperti ini sering dibaca sebagai masa putus asa, kehilangan arah, atau duka yang dalam. Tokohnya belum tentu jatuh ke sana karena kesalahannya sendiri. Kadang jalan menuju tempat yang ia tuju memang melewati lembah itu.
 
 ### Jalan Christian dari Lembah ke Kota Surgawi
 
-John Bunyan menyusun perjalanan semacam ini menjadi alegori utuh dalam [The Pilgrim''s Progress](https://www.gutenberg.org/files/131/131-h/131-h.htm) (1678). Tokohnya, Christian, lebih dulu melewati *Valley of Humiliation*, tempat ia bertarung dengan Apollyon, lalu menyusuri *Valley of the Shadow of Death*. Jauh sesudahnya, setelah lolos dari Doubting Castle, ia sampai di *Delectable Mountains*. Perjalanannya berakhir di Celestial City.
+John Bunyan menyusun perjalanan semacam ini menjadi alegori utuh dalam *The Pilgrim''s Progress* (1678). Tokohnya, Christian, lebih dulu melewati *Valley of Humiliation*, tempat ia bertarung dengan Apollyon, lalu menyusuri *Valley of the Shadow of Death*. Jauh sesudahnya, setelah lolos dari Doubting Castle, ia sampai di *Delectable Mountains*. Perjalanannya berakhir di Celestial City.
 
 Banyak pembaca melihat lembah-lembah dalam kisah ini sebagai ujian batin yang mengikis kesombongan, dan pegunungan sebagai tempat yang menyenangkan menjelang tujuan akhir. Dalam tafsir itu, naik dan turunnya jalan menjadi riwayat jiwa yang sedang bertumbuh. Bima di awal bab ini menempuh versi kecilnya dalam satu sore, dari lembah kekalahan menuju bukit yang memberinya sedikit pandangan.
 
@@ -17078,7 +17078,7 @@ Adegan rekaan itu memakai cara menunjukkan alih-alih memberi tahu yang sudah kit
 
 Sekuntum bunga mencapai puncak kecantikannya tepat ketika ia mulai bergerak menuju layu. Paradoks kecil ini membuka dua jalan bagi penulis. Jalan pertama bernama memento mori, ungkapan Latin yang mengingatkan setiap orang bahwa ia akan mati. Jalan kedua bernama carpe diem, ajakan untuk memetik hari ini, yang menutup ode Horace kepada Leuconoe (Odes 1.11) bersama nasihat agar ia menaruh kepercayaan sesedikit mungkin pada hari esok. Keduanya lahir dari kesadaran yang sama. Yang satu mengajak berhenti dan merenung, yang lain mengajak bergegas selagi kelopak masih segar.
 
-Perasaan itu sudah lama punya bentuk yang padat. [Mazmur 103:15-16](https://alkitab.sabda.org/passage.php?passage=Mzm+103:15-16) menyamakan hari-hari manusia dengan rumput dan dengan bunga di padang yang sedang berkembang, lalu lenyap begitu angin lewat di atasnya. Dua ayat itu tidak memerlukan badai. Cukup embusan angin biasa, dan seluruh kemekaran tadi tinggal kenangan. Jarak antara mekar dan hilang bisa sependek satu tarikan napas.
+Perasaan itu sudah lama punya bentuk yang padat. Mazmur 103:15-16 menyamakan hari-hari manusia dengan rumput dan dengan bunga di padang yang sedang berkembang, lalu lenyap begitu angin lewat di atasnya. Dua ayat itu tidak memerlukan badai. Cukup embusan angin biasa, dan seluruh kemekaran tadi tinggal kenangan. Jarak antara mekar dan hilang bisa sependek satu tarikan napas.
 
 ### Mawar, Bakung, Teratai, dan Bunga Matahari
 
@@ -17086,7 +17086,7 @@ Setiap bunga membawa nada perasaannya sendiri, walau banyak dari makna itu tumbu
 
 Teratai membawa jejak yang lebih jelas. Ia tumbuh dari air yang keruh lalu mekar di atas permukaannya, dan dalam seni Buddha maupun Hindu ia menjadi lambang suci kemurnian, kebangkitan kesadaran, dan perubahan diri. Bagi penulis, bunga ini pas menemani tokoh yang besar di lingkungan beracun tetapi tetap menjaga kebaikan hatinya sampai halaman terakhir.
 
-Bunga matahari biasanya dibaca sebagai lambang kesetiaan, kadang juga pemujaan berlebihan pada sesuatu yang tak tergapai, karena orang membayangkannya terus menghadap matahari. Penelitian Atamian dan kolega di jurnal [Science (2016)](https://pubmed.ncbi.nlm.nih.gov/27493185/) memberi gambaran yang lebih rinci. Tanaman muda memang mengikuti matahari dari timur ke barat, lalu berbalik lagi ke timur pada malam hari. Setelah dewasa, tanaman itu berhenti bergerak, dan kepala bunganya menetap menghadap timur. Seorang penulis bisa memanfaatkan perilaku ini untuk tokoh yang di masa muda mengejar setiap cahaya, lalu pada usia matang memilih satu arah dan tinggal di sana.
+Bunga matahari biasanya dibaca sebagai lambang kesetiaan, kadang juga pemujaan berlebihan pada sesuatu yang tak tergapai, karena orang membayangkannya terus menghadap matahari. Penelitian Atamian dan kolega di jurnal *Science* (2016) memberi gambaran yang lebih rinci. Tanaman muda memang mengikuti matahari dari timur ke barat, lalu berbalik lagi ke timur pada malam hari. Setelah dewasa, tanaman itu berhenti bergerak, dan kepala bunganya menetap menghadap timur. Seorang penulis bisa memanfaatkan perilaku ini untuk tokoh yang di masa muda mengejar setiap cahaya, lalu pada usia matang memilih satu arah dan tinggal di sana.
 
 ### Kelopak Layu dan Taman yang Membusuk
 
@@ -17096,7 +17096,7 @@ Anggrek Wulan termasuk keluarga ini. Kelopak yang jatuh tanpa suara memberi tahu
 
 ### Karangan Bunga Ophelia
 
-Contoh klasiknya ada di [Hamlet babak 4, adegan 5](https://www.folger.edu/explore/shakespeares-works/hamlet/read/4/5/). Dalam adegan kegilaannya, Ophelia membagikan bunga kepada orang-orang di sekitarnya, tetapi hanya sedikit yang ia beri arti. Rosemary untuk mengenang, pansy untuk pikiran, lalu rue yang ia sebut tumbuhan rahmat dan harus dikenakan dengan cara yang berbeda. Ia juga menyerahkan adas, columbine, dan sekuntum daisy tanpa menyebut maknanya. Violet, katanya, sudah layu semua ketika ayahnya meninggal.
+Contoh klasiknya ada di *Hamlet* babak 4, adegan 5. Dalam adegan kegilaannya, Ophelia membagikan bunga kepada orang-orang di sekitarnya, tetapi hanya sedikit yang ia beri arti. Rosemary untuk mengenang, pansy untuk pikiran, lalu rue yang ia sebut tumbuhan rahmat dan harus dikenakan dengan cara yang berbeda. Ia juga menyerahkan adas, columbine, dan sekuntum daisy tanpa menyebut maknanya. Violet, katanya, sudah layu semua ketika ayahnya meninggal.
 
 Bagi banyak pembaca, kalimat tentang violet itulah yang membekas lama. Duka yang tak sanggup Ophelia ucapkan secara langsung bisa dibaca menemukan wadahnya pada bunga yang tidak ada, dan kerapuhannya tersampaikan lewat karangan kecil di tangannya. Arti untuk adas, columbine, atau daisy yang kamu temukan dalam catatan sebuah edisi Hamlet datang dari tradisi para penafsir. Teksnya sendiri hanya menjelaskan rosemary, pansy, dan rue.
 
@@ -17125,7 +17125,7 @@ Dalam cerita yang memakai teknik ini, batin yang kacau bisa tampil sebagai jalan
 
 ### Formula Emosi dalam Esai Eliot
 
-Istilah korelatif objektif (*objective correlative*) dipopulerkan oleh T.S. Eliot lewat esai ["Hamlet and His Problems"](https://human.libretexts.org/Courses/City_College_of_San_Francisco/Writing_and_Critical_Thinking_Through_Literature_%28Ringo_and_Kashyap%29/11%3A_Literary_Criticism_Readings/11.02%3A_Eliot_T.S._Hamlet_and_His_Problems_from_The_Sacred_Wood_%281919%29) yang ia tulis pada 1919 dan kemudian dimuat dalam kumpulan *The Sacred Wood* (1920). Eliot berpendapat bahwa emosi dalam karya seni hanya bisa diungkapkan dengan menemukan sekumpulan benda, sebuah situasi, atau serangkaian peristiwa yang menjadi formula bagi emosi tertentu.
+Istilah korelatif objektif (*objective correlative*) dipopulerkan oleh T.S. Eliot lewat esai "Hamlet and His Problems" yang ia tulis pada 1919 dan kemudian dimuat dalam kumpulan *The Sacred Wood* (1920). Eliot berpendapat bahwa emosi dalam karya seni hanya bisa diungkapkan dengan menemukan sekumpulan benda, sebuah situasi, atau serangkaian peristiwa yang menjadi formula bagi emosi tertentu.
 
 Bagi penulis, gagasan itu memberi pegangan yang praktis. Perasaan tokoh tidak perlu diumumkan. Cukup hadirkan benda dan kejadian yang tepat, lalu biarkan pembaca merasakannya sendiri.
 
@@ -17163,7 +17163,7 @@ Ukuran keberhasilannya ada pada kejujuran emosi. Pemandangan harus terasa benar 
 
 Teknik ini juga hidup di luar halaman novel. Dalam film, sutradara dan penata artistik sering memakai warna gambar dan rancangan set untuk menghadirkan lanskap batin. Kamar sempit yang berantakan, misalnya, bisa dibaca sebagai cermin pikiran tokoh yang terobsesi.
 
-Dalam terapi seni, sebagian terapis meminta orang menggambar pemandangan atau pohon. Tes menggambar [House-Tree-Person](https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/house-tree-person-test) dibaca oleh sebagian klinisi sebagai jendela menuju cara seseorang memandang dirinya, meski dukungan ilmiah untuk menafsirkan satu ciri gambar secara terpisah masih lemah.
+Dalam terapi seni, sebagian terapis meminta orang menggambar pemandangan atau pohon. Tes menggambar House-Tree-Person dibaca oleh sebagian klinisi sebagai jendela menuju cara seseorang memandang dirinya, meski dukungan ilmiah untuk menafsirkan satu ciri gambar secara terpisah masih lemah.
 
 Iklan juga berbicara dengan bahasa yang mirip. Barang mewah sering ditampilkan di puncak gunung yang sunyi supaya calon pembeli menangkap kesan pencapaian dan keistimewaan.
 
@@ -17188,7 +17188,7 @@ Sampai di sini kamu sudah memegang cukup banyak alat, dari langit yang ikut berd
 
 ### Dedaunan, Batu, dan Malam Badai
 
-[Wuthering Heights](https://www.gutenberg.org/cache/epub/768/pg768-images.html) terbit pada 1847. Di bab kesembilannya, Catherine mencoba menjelaskan dua cinta yang ia rasakan, dan kata-kata biasa ternyata tidak cukup, sehingga ia meminjam alam. Cintanya kepada Linton ia samakan dengan dedaunan di hutan, yang kelak akan diubah oleh waktu. Cintanya kepada Heathcliff ia samakan dengan batu-batu abadi di bawahnya. Lalu ia sampai pada pengakuan bahwa dirinya adalah Heathcliff.
+*Wuthering Heights* terbit pada 1847. Di bab kesembilannya, Catherine mencoba menjelaskan dua cinta yang ia rasakan, dan kata-kata biasa ternyata tidak cukup, sehingga ia meminjam alam. Cintanya kepada Linton ia samakan dengan dedaunan di hutan, yang kelak akan diubah oleh waktu. Cintanya kepada Heathcliff ia samakan dengan batu-batu abadi di bawahnya. Lalu ia sampai pada pengakuan bahwa dirinya adalah Heathcliff.
 
 Perbandingan itu berlanjut. Jiwa Linton, kata Catherine, berbeda dari jiwa Heathcliff seperti cahaya bulan berbeda dari kilat, atau embun beku dari api. Ia juga menceritakan mimpi yang berakhir dengan dirinya terlempar ke padang semak di puncak Wuthering Heights, lalu terbangun sambil terisak karena bahagia. Satu tokoh dipasangkan dengan sesuatu yang lembut dan berubah, tokoh lain dengan sesuatu yang keras, liar, dan bertahan. Pembaca dapat menangkap peta perasaan Catherine dari pilihan bendanya.
 
@@ -17200,11 +17200,11 @@ Ronggeng Dukuh Paruk karya Ahmad Tohari, yang edisi Gramedia pertamanya terbit a
 
 Alam di dukuh ini juga memberi tanda. Menjelang musibah keracunan bongkrek, daun-daun puring layu, kamboja berbunga di luar musimnya, dan burung kedasih berbunyi sejak malam turun sampai fajar. Firasat itu datang dari tanaman dan seekor burung, dan bagi banyak pembaca rasa cemasnya tumbuh pelan sebelum petaka tiba. Kemarau di awal cerita sering dibaca sebagai gambaran kemiskinan dukuh itu, lahir maupun batin.
 
-Alam dalam novel ini juga sudah dikaji secara akademik. [Kajian ekokritik Mukhlis (2023)](https://www.syekhnurjati.ac.id/Jurnal/index.php/jeill/article/view/11655) menelusuri potret lingkungan hidup dan pesan ekologis dalam trilogi Ronggeng Dukuh Paruk. Kalau kamu ingin membaca dukuh ini dengan kacamata lingkungan, kajian itu bisa menjadi titik berangkat.
+Alam dalam novel ini juga sudah dikaji secara akademik. Kajian ekokritik Mukhlis (2023) menelusuri potret lingkungan hidup dan pesan ekologis dalam trilogi Ronggeng Dukuh Paruk. Kalau kamu ingin membaca dukuh ini dengan kacamata lingkungan, kajian itu bisa menjadi titik berangkat.
 
 ### Santiago dan Marlin di Arus Teluk
 
-Dalam [The Old Man and the Sea](https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780684801223), yang terbit pada 1952, Ernest Hemingway memulai dengan kegagalan. Santiago, nelayan yang sudah menua, telah delapan puluh empat hari tidak mendapat seekor ikan pun. Manolin, anak yang biasa menemaninya, sudah dipindahkan ke perahu lain. Pada hari kedelapan puluh lima ia mendayung sendirian ke Arus Teluk.
+Dalam *The Old Man and the Sea*, yang terbit pada 1952, Ernest Hemingway memulai dengan kegagalan. Santiago, nelayan yang sudah menua, telah delapan puluh empat hari tidak mendapat seekor ikan pun. Manolin, anak yang biasa menemaninya, sudah dipindahkan ke perahu lain. Pada hari kedelapan puluh lima ia mendayung sendirian ke Arus Teluk.
 
 Jauh di tengah laut ia mengait seekor marlin raksasa. Dalam perjalanan pulang, hiu-hiu mencabik ikan itu sedikit demi sedikit, dan yang tiba di pelabuhan hanya kerangkanya. Di tengah perjuangan itu Santiago memegang keyakinan bahwa seseorang boleh saja dihancurkan, tetapi ia tidak bisa dikalahkan. Novel ini meraih Hadiah Pulitzer untuk fiksi pada 1953.
 
@@ -17245,7 +17245,7 @@ Apakah dua orang yang menatap puncak gunung bersalju yang sama, satu dari abad k
 
 ### Gemetar yang Menyenangkan dari Burke
 
-Romantisisme dalam seni dan sastra berkembang dari akhir abad ke-18 sampai kira-kira pertengahan abad ke-19. Salah satu gagasan yang kerap dikaitkan dengan masa itu datang dari [A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful](https://jacklynch.net/Texts/sublime.html) karya Edmund Burke, terbit 1757. Burke mengamati bahwa bahaya dan rasa sakit terasa mengerikan ketika menekan kita dari dekat. Dari jarak tertentu, keduanya malah bisa memberi rasa senang yang ganjil, dan rasa senang itulah yang ia sebut *sublime*, keagungan yang menggetarkan. Keluasan dan ketakterhinggaan termasuk hal yang membangkitkannya.
+Romantisisme dalam seni dan sastra berkembang dari akhir abad ke-18 sampai kira-kira pertengahan abad ke-19. Salah satu gagasan yang kerap dikaitkan dengan masa itu datang dari *A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful* karya Edmund Burke, terbit 1757. Burke mengamati bahwa bahaya dan rasa sakit terasa mengerikan ketika menekan kita dari dekat. Dari jarak tertentu, keduanya malah bisa memberi rasa senang yang ganjil, dan rasa senang itulah yang ia sebut *sublime*, keagungan yang menggetarkan. Keluasan dan ketakterhinggaan termasuk hal yang membangkitkannya.
 
 Gagasan Burke membantu membaca badai di tengah laut atau puncak yang diselimuti salju, yang sering muncul dalam puisi Romantik. Pemandangan semacam itu membuat manusia merasa kecil, sedikit terancam, dan pada saat yang sama terpesona. Bagi banyak pembaca, alam dalam karya-karya itu memantulkan kekuatan yang jauh melampaui akal, sesuatu yang layak dipuja.
 
@@ -17263,13 +17263,13 @@ Untuk cerita yang menaruh perubahan iklim di pusatnya, kini ada sebutan *cli-fi*
 
 ### Albatros di Leher Sang Pelaut
 
-Dua karya bisa memperlihatkan jarak antara kedua cara pandang itu. Yang pertama adalah [The Rime of the Ancient Mariner](https://www.poetryfoundation.org/poems/43997/the-rime-of-the-ancient-mariner-text-of-1834) karya Coleridge, yang pertama terbit pada 1798 dalam *Lyrical Ballads*. Seorang pelaut menembak seekor albatros dengan busur silang. Kapalnya kemudian terdiam tanpa angin di bawah langit sepanas tembaga dan matahari semerah darah. Air ada di mana-mana, tetapi tak setetes pun bisa diminum. Awak kapal menyalahkan si pelaut, dan albatros itu pun dikalungkan di lehernya.
+Dua karya bisa memperlihatkan jarak antara kedua cara pandang itu. Yang pertama adalah *The Rime of the Ancient Mariner* karya Coleridge, yang pertama terbit pada 1798 dalam *Lyrical Ballads*. Seorang pelaut menembak seekor albatros dengan busur silang. Kapalnya kemudian terdiam tanpa angin di bawah langit sepanas tembaga dan matahari semerah darah. Air ada di mana-mana, tetapi tak setetes pun bisa diminum. Awak kapal menyalahkan si pelaut, dan albatros itu pun dikalungkan di lehernya.
 
 Banyak pembaca menafsirkan rangkaian ini sebagai hukuman dari tatanan moral semesta. Satu tindakan terhadap seekor burung dijawab oleh langit dan laut sekaligus. Dalam bacaan itu, alam masih berdiri di atas manusia, berwibawa, dan sanggup menjatuhkan vonis.
 
 ### Abu di Jalan Ayah dan Anak
 
-Karya kedua adalah [The Road](https://www.penguinrandomhouse.com/books/110490/the-road-by-cormac-mccarthy/) karya Cormac McCarthy, terbit 2006 dan meraih Pulitzer untuk fiksi pada 2007. Seorang ayah dan anaknya berjalan menyusuri Amerika yang terbakar. Abu terbawa angin, langit gelap, dan hampir semua kehidupan sudah lenyap. Lanskap yang sunyi itu sering dibaca sebagai gambaran kepunahan dan akibat dari kegagalan manusia, dan bagi banyak pembaca diamnya terasa seperti putus asa yang sulit ditawar.
+Karya kedua adalah *The Road* karya Cormac McCarthy, terbit 2006 dan meraih Pulitzer untuk fiksi pada 2007. Seorang ayah dan anaknya berjalan menyusuri Amerika yang terbakar. Abu terbawa angin, langit gelap, dan hampir semua kehidupan sudah lenyap. Lanskap yang sunyi itu sering dibaca sebagai gambaran kepunahan dan akibat dari kegagalan manusia, dan bagi banyak pembaca diamnya terasa seperti putus asa yang sulit ditawar.
 
 Letakkan keduanya berdampingan. Pada Coleridge, langit dan laut masih punya suara, cukup lantang untuk menuntut balas atas seekor burung. Pada McCarthy, langit yang gelap tak lagi berkata apa-apa, dan yang tampak hanyalah ayah dan anak yang terus berjalan. Jarak di antara kedua karya itu kira-kira sama dengan jarak antara keagungan dan kecemasan.
 
@@ -17298,76 +17298,113 @@ Buku ini berangkat dari alam sebagai bahasa batin, lalu melewati langit yang iku
 
 ## Referensi
 
-Daftar ini mengumpulkan karya dan halaman yang dibahas di buku ini, dikelompokkan menurut bab, supaya kamu bisa membaca sendiri sumber aslinya. Karya yang muncul di lebih dari satu bab dicantumkan sekali, di kelompok bab yang paling banyak membahasnya. Kelompok terakhir berisi beberapa kamus, glosarium, dan halaman lain yang dipakai untuk memeriksa fakta, sebagai bacaan tambahan.
+Daftar ini memuat semua sumber yang dipakai buku ini, disusun menurut abjad nama penulis atau lembaga, agar kamu mudah menelusuri asal setiap pembahasan. Entri kamus dan halaman daring dicantumkan atas nama situs atau lembaganya, karya klasik memakai terjemahan atau edisi yang ditunjuk tautannya, dan singkatan t.t. berarti halamannya tidak mencantumkan tahun.
 
-### Bab 1 sampai 3
+Alkitab SABDA. (t.t.-a). *Mazmur 103:15-16* (Terjemahan Baru). Alkitab SABDA. [https://alkitab.sabda.org/passage.php?passage=Mzm+103:15-16](https://alkitab.sabda.org/passage.php?passage=Mzm+103:15-16)
 
-- Quote Investigator. *Quote Origin: Don’t Tell Me the Moon Is Shining; Show Me the Glint of Light on Broken Glass*. [Quote Investigator](https://quoteinvestigator.com/2013/07/30/moon-glint/).
-- John Ruskin (1856). *Modern Painters, Volume 3 (of 5)*. Project Gutenberg. [Modern Painters, Volume 3 (of 5) by John Ruskin](https://www.gutenberg.org/ebooks/38923).
-- Shakespeare. *Macbeth*, babak 2 adegan 4. Folger Shakespeare Library. [Macbeth - Act 2, scene 4](https://www.folger.edu/explore/shakespeares-works/macbeth/read/2/4/).
-- *The Lion King* (1994). Film animasi. ScreenRant. [The Lion King (1994) Ending Explained](https://screenrant.com/lion-king-1994-animated-ending-explained/).
-- T.S. Eliot (1922). *The Waste Land*. The Poetry Foundation. [The Waste Land](https://www.poetryfoundation.org/poems/47311/the-waste-land).
-- Northrop Frye (1957). *Anatomy of Criticism*. Princeton University Press. [Anatomy of Criticism](https://press.princeton.edu/books/paperback/9780691202563/anatomy-of-criticism).
-- McMaster University. *Northrop Frye and Critical Method: Theory of Myths*. [McMaster University](https://macblog.mcmaster.ca/fryeblog/critical-method/theory-of-myths.html).
+Alkitab SABDA. (t.t.-b). *Mazmur 23:4* (Terjemahan Baru). Alkitab SABDA. [https://alkitab.sabda.org/passage.php?passage=Mzm+23:4](https://alkitab.sabda.org/passage.php?passage=Mzm+23:4)
 
-### Bab 4 sampai 6
+Atamian, H. S., Creux, N. M., Brown, R. I., Garner, A. G., Blackman, B. K., & Harmer, S. L. (2016). Circadian regulation of sunflower heliotropism, floral orientation, and pollinator visits. *Science, 353*(6299), 587-590. [https://doi.org/10.1126/science.aaf9793](https://doi.org/10.1126/science.aaf9793); PubMed: [https://pubmed.ncbi.nlm.nih.gov/27493185/](https://pubmed.ncbi.nlm.nih.gov/27493185/)
 
-- Plato. *Republic*, buku VII. Perseus Digital Library. [Plato, Republic, Book 7, section 515c](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D515c).
-- Château de Versailles. *Louis XIV*. [Château de Versailles](https://en.chateauversailles.fr/discover/history/great-characters/louis-xiv).
-- Ovid. *Metamorphoses*, buku VIII. [Poetry in Translation](https://www.poetryintranslation.com/PITBR/Latin/Metamorph8.php).
-- Albert Camus (1942). *L''Étranger* (*The Stranger*). Penguin Random House. [The Stranger by Albert Camus](https://www.penguinrandomhouse.com/books/23477/the-stranger-by-albert-camus-translated-by-matthew-ward-introduction-by-keith-gore/).
-- *Underground with Meursault: Myth and Archetype in Camus''s L''Étranger*. International Fiction Review, University of New Brunswick. [International Fiction Review](https://journals.lib.unb.ca/index.php/IFR/article/download/13245/14328/17953).
-- Jung. *Mysterium Coniunctionis* (Collected Works, volume 14). Abstrak di IAAP. [Volume 14: Mysterium Coniunctionis](https://iaap.org/resources/academic-resources/collected-works-abstracts/volume-14-mysterium-coniunctionis/).
-- NASA. *Moon Phases*. [NASA Science](https://science.nasa.gov/moon/moon-phases/).
-- Mary Shelley (1818). *Frankenstein*. [Project Gutenberg](https://www.gutenberg.org/files/84/84-h/84-h.htm).
-- Bram Stoker (1897). *Dracula*. [Project Gutenberg](https://www.gutenberg.org/cache/epub/345/pg345-images.html).
+Atsma, A. J. (t.t.). *Styx*. Theoi Project. [https://www.theoi.com/Khthonios/PotamosStyx.html](https://www.theoi.com/Khthonios/PotamosStyx.html)
 
-### Bab 7 sampai 10
+Brontë, E. (1996). *Wuthering Heights*. Project Gutenberg. (Karya asli diterbitkan 1847). [https://www.gutenberg.org/cache/epub/768/pg768-images.html](https://www.gutenberg.org/cache/epub/768/pg768-images.html)
 
-- Dante. *Inferno*, canto I. Danteworlds, University of Texas. [Dante''s Inferno - Prologue - Cantos 1 & 2](https://danteworlds.laits.utexas.edu/prologue.html).
-- Tolkien. *The Two Towers*. HarperStacks (HarperCollins). [The Two Towers](https://www.harperstacks.com/9780358380245/the-two-towers/).
-- Tolkien. *The Hobbit*, bab 8 "Flies and Spiders". Tolkien Gateway. [Flies and Spiders](https://tolkiengateway.net/wiki/Flies_and_Spiders).
-- Shakespeare. *King Lear*, babak 2 adegan 4. Folger Shakespeare Library. [King Lear - Act 2, scene 4](https://www.folger.edu/explore/shakespeares-works/king-lear/read/2/4/).
-- Shakespeare. *King Lear*, babak 3 adegan 2. Folger Shakespeare Library. [King Lear - Act 3, scene 2](https://www.folger.edu/explore/shakespeares-works/king-lear/read/3/2/).
-- Friedrich Nietzsche. *Thus Spake Zarathustra*. [Project Gutenberg](https://www.gutenberg.org/files/1998/1998-h/1998-h.htm).
-- Alkitab Terjemahan Baru. *Mazmur 23:4*. Alkitab SABDA. [Mzm 23:4 (TB)](https://alkitab.sabda.org/passage.php?passage=Mzm+23:4).
-- John Bunyan (1678). *The Pilgrim''s Progress*. [Project Gutenberg](https://www.gutenberg.org/files/131/131-h/131-h.htm).
-- Shakespeare. *Hamlet*, babak 4 adegan 5. Folger Shakespeare Library. [Hamlet - Act 4, scene 5](https://www.folger.edu/explore/shakespeares-works/hamlet/read/4/5/).
-- Alkitab Terjemahan Baru. *Mazmur 103:15-16*. Alkitab SABDA. [Mzm 103:15-16 (TB)](https://alkitab.sabda.org/passage.php?passage=Mzm+103:15-16).
-- Atamian dan rekan (2016). *Circadian regulation of sunflower heliotropism, floral orientation, and pollinator visits*. Science. [DOI 10.1126/science.aaf9793](https://doi.org/10.1126/science.aaf9793).
-- Rubin Museum of Himalayan Art. *Lotus Flower: Himalayan Art*. [Rubin Museum](https://rubinmuseum.org/the-lotus-flower-sacred-symbol-of-transcendence/).
-- Horace. *Odes*, buku I (ode 1.11). [Poetry in Translation](https://www.poetryintranslation.com/PITBR/Latin/HoraceOdesBkI.php).
-- Cornell University Library. *Written in Petals*, halaman History. [Written in Petals](https://exhibits.library.cornell.edu/written-in-petals/about/history).
+Bunyan, J. (1994). *The pilgrim''s progress from this world to that which is to come*. Project Gutenberg. [https://www.gutenberg.org/files/131/131-h/131-h.htm](https://www.gutenberg.org/files/131/131-h/131-h.htm)
 
-### Bab 11 sampai 13
+Burke, E. (t.t.). *A philosophical inquiry into the origin of our ideas of the sublime and beautiful* [Kutipan] (J. Lynch, Ed.). Jack Lynch. [https://jacklynch.net/Texts/sublime.html](https://jacklynch.net/Texts/sublime.html)
 
-- T.S. Eliot (1919). "Hamlet and His Problems", dalam *The Sacred Wood* (1920). Humanities LibreTexts. [Hamlet and His Problems](https://human.libretexts.org/Courses/City_College_of_San_Francisco/Writing_and_Critical_Thinking_Through_Literature_%28Ringo_and_Kashyap%29/11%3A_Literary_Criticism_Readings/11.02%3A_Eliot_T.S._Hamlet_and_His_Problems_from_The_Sacred_Wood_%281919%29).
-- *Analysis of the screening and predicting characteristics of the house-tree-person drawing test for mental disorders: A systematic review and meta-analysis* (2023). [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC9848786/).
-- Emily Brontë (1847). *Wuthering Heights*. [Project Gutenberg](https://www.gutenberg.org/cache/epub/768/pg768-images.html).
-- Ahmad Tohari. *Ronggeng Dukuh Paruk*. Gramedia. [Gramedia.com](https://www.gramedia.com/products/ronggeng-dukuh-paruk-2).
-- Mukhlis (2023). *Potret Lingkungan Hidup dan Pesan Ekologis dalam Novel Trilogi Ronggeng Dukuh Paruk Karya Ahmad Tohari*. Indonesian Language Education and Literature. [DOI 10.24235/ileal.v8i2.11655](https://doi.org/10.24235/ileal.v8i2.11655).
-- Ernest Hemingway (1952). *The Old Man and the Sea*. Scribner''s. [Old Man and the Sea](https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780684801223).
-- Wordsworth (1798). *Lines Composed a Few Miles above Tintern Abbey*. [The Poetry Foundation](https://www.poetryfoundation.org/poems/45527/lines-composed-a-few-miles-above-tintern-abbey-on-revisiting-the-banks-of-the-wye-during-a-tour-july-13-1798).
-- Edmund Burke (1757). *A Philosophical Enquiry into the Origin of Our Ideas of the Sublime and Beautiful*. [Edmund Burke, Selections from Philosophical Inquiry](https://jacklynch.net/Texts/sublime.html).
-- The Metropolitan Museum of Art. *Romanticism*. [The Met](https://www.metmuseum.org/essays/romanticism).
-- William Rueckert (1978). *Literature and Ecology: An Experiment in Ecocriticism*. Iowa Review 9.1. [Environment & Society Portal](https://www.environmentandsociety.org/tools/keywords/william-rueckerts-literature-and-ecology-experiment-ecocriticism).
-- Cheryll Glotfelty dan Harold Fromm, editor (1996). *The Ecocriticism Reader*. University of Georgia Press. [The Ecocriticism Reader](https://www.ugapress.org/9780820317816/the-ecocriticism-reader/).
-- University of Liverpool. *Interview with Dan Bloom*. [Literature and Science Hub](https://www.liverpool.ac.uk/literature-and-science/archive/blog/ecologyandenvironment/danbloom/).
-- Coleridge. *The Rime of the Ancient Mariner* (teks 1834). [The Poetry Foundation](https://www.poetryfoundation.org/poems/43997/the-rime-of-the-ancient-mariner-text-of-1834).
-- Cormac McCarthy (2006). *The Road*. Knopf. [The Road by Cormac McCarthy](https://www.penguinrandomhouse.com/books/110490/the-road-by-cormac-mccarthy/).
+Camus, A. (1993). *The stranger* (M. Ward, Penerj.). Penguin Random House. [https://www.penguinrandomhouse.com/books/23477/the-stranger-by-albert-camus-translated-by-matthew-ward-introduction-by-keith-gore/](https://www.penguinrandomhouse.com/books/23477/the-stranger-by-albert-camus-translated-by-matthew-ward-introduction-by-keith-gore/)
 
-### Halaman Pemeriksa Fakta
+Château de Versailles. (t.t.). *Louis XIV*. Château de Versailles. [https://en.chateauversailles.fr/discover/history/great-characters/louis-xiv](https://en.chateauversailles.fr/discover/history/great-characters/louis-xiv)
 
-- Merriam-Webster. *Pathetic fallacy*. [Definition of PATHETIC FALLACY](https://www.merriam-webster.com/dictionary/pathetic%20fallacy).
-- The Poetry Foundation. *Pathetic fallacy*, glosarium. [Pathetic fallacy](https://www.poetryfoundation.org/education/glossary/pathetic-fallacy).
-- Merriam-Webster. *Lunatic*. [Definition of LUNATIC](https://www.merriam-webster.com/dictionary/lunatic).
-- Merriam-Webster. *Memento mori*. [Definition of MEMENTO MORI](https://www.merriam-webster.com/dictionary/memento%20mori).
-- Den of Geek. *How Hollywood Changed Werewolf Lore Forever*. [Den of Geek](https://www.denofgeek.com/movies/hollywood-changed-werewolf-lore-forever/).
-- Theoi Project. *Styx*. [STYX - Greek River-Goddess & Underworld River of Hatred](https://www.theoi.com/Khthonios/PotamosStyx.html).
-- The Pulitzer Prizes. *Cormac McCarthy*. [The Pulitzer Prizes](https://www.pulitzer.org/winners/cormac-mccarthy).
-- Encyclopedia.com. *House-Tree-Person Test*. [House-Tree-Person Test](https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/house-tree-person-test).',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+Colbert, S. M. (2023). *The Lion King (1994) ending explained*. ScreenRant. [https://screenrant.com/lion-king-1994-animated-ending-explained/](https://screenrant.com/lion-king-1994-animated-ending-explained/)
+
+Coleridge, S. T. (t.t.). *The rime of the ancient mariner (text of 1834)*. Poetry Foundation. [https://www.poetryfoundation.org/poems/43997/the-rime-of-the-ancient-mariner-text-of-1834](https://www.poetryfoundation.org/poems/43997/the-rime-of-the-ancient-mariner-text-of-1834)
+
+Cornell University Library. (t.t.). *History* [Pameran daring Written in Petals]. Cornell University Library. [https://exhibits.library.cornell.edu/written-in-petals/about/history](https://exhibits.library.cornell.edu/written-in-petals/about/history)
+
+Danteworlds. (t.t.). *Dante''s Inferno, prologue, cantos 1 & 2*. The University of Texas at Austin. [https://danteworlds.laits.utexas.edu/prologue.html](https://danteworlds.laits.utexas.edu/prologue.html)
+
+Denham, R. D. (t.t.). *Northrop Frye and critical method* (Bab 3, Theory of myths). McMaster University. [https://macblog.mcmaster.ca/fryeblog/critical-method/theory-of-myths.html](https://macblog.mcmaster.ca/fryeblog/critical-method/theory-of-myths.html)
+
+Eliot, T. S. (1919). Hamlet and his problems. Dalam *The sacred wood*. Humanities LibreTexts. [https://human.libretexts.org/Courses/City_College_of_San_Francisco/Writing_and_Critical_Thinking_Through_Literature_%28Ringo_and_Kashyap%29/11%3A_Literary_Criticism_Readings/11.02%3A_Eliot_T.S._Hamlet_and_His_Problems_from_The_Sacred_Wood_%281919%29](https://human.libretexts.org/Courses/City_College_of_San_Francisco/Writing_and_Critical_Thinking_Through_Literature_%28Ringo_and_Kashyap%29/11%3A_Literary_Criticism_Readings/11.02%3A_Eliot_T.S._Hamlet_and_His_Problems_from_The_Sacred_Wood_%281919%29)
+
+Eliot, T. S. (t.t.). *The waste land*. Poetry Foundation. [https://www.poetryfoundation.org/poems/47311/the-waste-land](https://www.poetryfoundation.org/poems/47311/the-waste-land)
+
+Environment & Society Portal. (t.t.). *William Rueckert''s Literature and ecology: An experiment in ecocriticism*. Environment & Society Portal. [https://www.environmentandsociety.org/tools/keywords/william-rueckerts-literature-and-ecology-experiment-ecocriticism](https://www.environmentandsociety.org/tools/keywords/william-rueckerts-literature-and-ecology-experiment-ecocriticism)
+
+Fahmy, A. (t.t.). House-tree-person test. Dalam *The Gale encyclopedia of mental health*. Encyclopedia.com. [https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/house-tree-person-test](https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/house-tree-person-test)
+
+Frye, N. (2020). *Anatomy of criticism*. Princeton University Press. [https://press.princeton.edu/books/paperback/9780691202563/anatomy-of-criticism](https://press.princeton.edu/books/paperback/9780691202563/anatomy-of-criticism)
+
+Galitz, K. C. (2004). Romanticism. Dalam *Heilbrunn timeline of art history*. The Metropolitan Museum of Art. [https://www.metmuseum.org/essays/romanticism](https://www.metmuseum.org/essays/romanticism)
+
+Glotfelty, C., & Fromm, H. (Ed.). (1996). *The ecocriticism reader: Landmarks in literary ecology*. University of Georgia Press. [https://www.ugapress.org/9780820317816/the-ecocriticism-reader/](https://www.ugapress.org/9780820317816/the-ecocriticism-reader/)
+
+Guo, H., Feng, B., Ma, Y., Zhang, X., Fan, H., Dong, Z., Chen, T., & Gong, Q. (2023). Analysis of the screening and predicting characteristics of the house-tree-person drawing test for mental disorders: A systematic review and meta-analysis. *Frontiers in Psychiatry, 13*, Article 1041770. PubMed Central. [https://pmc.ncbi.nlm.nih.gov/articles/PMC9848786/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9848786/)
+
+Hemingway, E. (1995). *The old man and the sea*. Scribner. [https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780684801223](https://www.simonandschuster.com/books/Old-Man-and-the-Sea/Ernest-Hemingway/9780684801223)
+
+Horace. (2003). *The odes: Book I* (A. S. Kline, Penerj.). Poetry in Translation. [https://www.poetryintranslation.com/PITBR/Latin/HoraceOdesBkI.php](https://www.poetryintranslation.com/PITBR/Latin/HoraceOdesBkI.php)
+
+International Association of Analytical Psychology. (t.t.). *Volume 14: Mysterium coniunctionis* [Abstrak Collected Works of C. G. Jung]. IAAP. [https://iaap.org/resources/academic-resources/collected-works-abstracts/volume-14-mysterium-coniunctionis/](https://iaap.org/resources/academic-resources/collected-works-abstracts/volume-14-mysterium-coniunctionis/)
+
+McBride, B. (2018). *Interview with Dan Bloom*. Literature and Science Hub, University of Liverpool. [https://www.liverpool.ac.uk/literature-and-science/archive/blog/ecologyandenvironment/danbloom/](https://www.liverpool.ac.uk/literature-and-science/archive/blog/ecologyandenvironment/danbloom/)
+
+McCarthy, C. (2007). *The road*. Vintage. [https://www.penguinrandomhouse.com/books/110490/the-road-by-cormac-mccarthy/](https://www.penguinrandomhouse.com/books/110490/the-road-by-cormac-mccarthy/)
+
+Merriam-Webster. (t.t.-a). *Lunatic*. Merriam-Webster.com Dictionary. [https://www.merriam-webster.com/dictionary/lunatic](https://www.merriam-webster.com/dictionary/lunatic)
+
+Merriam-Webster. (t.t.-b). *Memento mori*. Merriam-Webster.com Dictionary. [https://www.merriam-webster.com/dictionary/memento%20mori](https://www.merriam-webster.com/dictionary/memento%20mori)
+
+Merriam-Webster. (t.t.-c). *Pathetic fallacy*. Merriam-Webster.com Dictionary. [https://www.merriam-webster.com/dictionary/pathetic%20fallacy](https://www.merriam-webster.com/dictionary/pathetic%20fallacy)
+
+Mukhlis, A. (2023). Potret lingkungan hidup dan pesan ekologis dalam novel trilogi Ronggeng Dukuh Paruk karya Ahmad Tohari. *Indonesian Language Education and Literature, 8*(2). [https://doi.org/10.24235/ileal.v8i2.11655](https://doi.org/10.24235/ileal.v8i2.11655); halaman jurnal: [https://www.syekhnurjati.ac.id/Jurnal/index.php/jeill/article/view/11655](https://www.syekhnurjati.ac.id/Jurnal/index.php/jeill/article/view/11655)
+
+NASA Science. (2026). *Moon phases*. NASA. [https://science.nasa.gov/moon/moon-phases/](https://science.nasa.gov/moon/moon-phases/)
+
+Nietzsche, F. W. (1999). *Thus spake Zarathustra: A book for all and none* (T. Common, Penerj.). Project Gutenberg. (Karya asli diterbitkan 1883-1885). [https://www.gutenberg.org/files/1998/1998-h/1998-h.htm](https://www.gutenberg.org/files/1998/1998-h/1998-h.htm)
+
+Ovid. (2000). *The metamorphoses: Book VIII* (A. S. Kline, Penerj.). Poetry in Translation. [https://www.poetryintranslation.com/PITBR/Latin/Metamorph8.php](https://www.poetryintranslation.com/PITBR/Latin/Metamorph8.php)
+
+Plato. (1969). *Republic* (P. Shorey, Penerj.; Book VII, 515c). Harvard University Press; Perseus Digital Library. [https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D515c](https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D7%3Asection%3D515c)
+
+Poetry Foundation. (t.t.). *Pathetic fallacy* [Glosarium]. Poetry Foundation. [https://www.poetryfoundation.org/education/glossary/pathetic-fallacy](https://www.poetryfoundation.org/education/glossary/pathetic-fallacy)
+
+Pulitzer Prizes. (t.t.). *Cormac McCarthy* [Pemenang Pulitzer Prize for Fiction 2007]. The Pulitzer Prizes. [https://www.pulitzer.org/winners/cormac-mccarthy](https://www.pulitzer.org/winners/cormac-mccarthy)
+
+Quote Investigator. (2013). *Quote origin: Don''t tell me the moon is shining; show me the glint of light on broken glass*. Quote Investigator. [https://quoteinvestigator.com/2013/07/30/moon-glint/](https://quoteinvestigator.com/2013/07/30/moon-glint/)
+
+Ruskin, J. (2012). *Modern painters, vol. III: Of many things*. Project Gutenberg. (Karya asli diterbitkan 1856). [https://www.gutenberg.org/ebooks/38923](https://www.gutenberg.org/ebooks/38923); Versi HTML: [https://www.gutenberg.org/files/38923/38923-h/38923-h.htm](https://www.gutenberg.org/files/38923/38923-h/38923-h.htm)
+
+Saint-Amour, D. (1977). Underground with Meursault: Myth and archetype in Camus''s L''Etranger. *The International Fiction Review, 4*. [https://journals.lib.unb.ca/index.php/IFR/article/download/13245/14328/17953](https://journals.lib.unb.ca/index.php/IFR/article/download/13245/14328/17953)
+
+Shakespeare, W. (t.t.-a). *Hamlet* (Babak 4, Adegan 5). Folger Shakespeare Library. [https://www.folger.edu/explore/shakespeares-works/hamlet/read/4/5/](https://www.folger.edu/explore/shakespeares-works/hamlet/read/4/5/)
+
+Shakespeare, W. (t.t.-b). *King Lear* (Babak 2, Adegan 4). Folger Shakespeare Library. [https://www.folger.edu/explore/shakespeares-works/king-lear/read/2/4/](https://www.folger.edu/explore/shakespeares-works/king-lear/read/2/4/)
+
+Shakespeare, W. (t.t.-c). *King Lear* (Babak 3, Adegan 2). Folger Shakespeare Library. [https://www.folger.edu/explore/shakespeares-works/king-lear/read/3/2/](https://www.folger.edu/explore/shakespeares-works/king-lear/read/3/2/)
+
+Shakespeare, W. (t.t.-d). *Macbeth* (Babak 2, Adegan 4). Folger Shakespeare Library. [https://www.folger.edu/explore/shakespeares-works/macbeth/read/2/4/](https://www.folger.edu/explore/shakespeares-works/macbeth/read/2/4/)
+
+Shelley, M. W. (1993). *Frankenstein; or, the modern Prometheus*. Project Gutenberg. (Karya asli diterbitkan 1818). [https://www.gutenberg.org/files/84/84-h/84-h.htm](https://www.gutenberg.org/files/84/84-h/84-h.htm)
+
+Sokol, T. (2022). *How Hollywood changed werewolf lore forever*. Den of Geek. [https://www.denofgeek.com/movies/hollywood-changed-werewolf-lore-forever/](https://www.denofgeek.com/movies/hollywood-changed-werewolf-lore-forever/)
+
+Stoker, B. (1995). *Dracula*. Project Gutenberg. (Karya asli diterbitkan 1897). [https://www.gutenberg.org/cache/epub/345/pg345-images.html](https://www.gutenberg.org/cache/epub/345/pg345-images.html)
+
+Tohari, A. (t.t.). *Ronggeng Dukuh Paruk*. Gramedia.com. [https://www.gramedia.com/products/ronggeng-dukuh-paruk-2](https://www.gramedia.com/products/ronggeng-dukuh-paruk-2)
+
+Tolkien Gateway. (2026). *Flies and spiders*. Tolkien Gateway. [https://tolkiengateway.net/wiki/Flies_and_Spiders](https://tolkiengateway.net/wiki/Flies_and_Spiders)
+
+Tolkien, J. R. R. (2020). *The two towers*. Clarion Books. [https://www.harperstacks.com/9780358380245/the-two-towers/](https://www.harperstacks.com/9780358380245/the-two-towers/)
+
+Watson, C. (t.t.). *The lotus flower: Sacred symbol of transcendence*. Rubin Museum of Himalayan Art. [https://rubinmuseum.org/the-lotus-flower-sacred-symbol-of-transcendence/](https://rubinmuseum.org/the-lotus-flower-sacred-symbol-of-transcendence/)
+
+Wordsworth, W. (t.t.). *Lines composed a few miles above Tintern Abbey, on revisiting the banks of the Wye during a tour. July 13, 1798*. Poetry Foundation. [https://www.poetryfoundation.org/poems/45527/lines-composed-a-few-miles-above-tintern-abbey-on-revisiting-the-banks-of-the-wye-during-a-tour-july-13-1798](https://www.poetryfoundation.org/poems/45527/lines-composed-a-few-miles-above-tintern-abbey-on-revisiting-the-banks-of-the-wye-during-a-tour-july-13-1798)',
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -18247,8 +18284,8 @@ Halaman Bantuan X tidak mencantumkan tanggal terbit. Semuanya dibaca pada 12 Okt
 ### Cakupan pemeriksaan
 
 Pemeriksaan untuk buku ini berupa pembacaan statis atas salinan pembaruan September 2025 dari twitter/the-algorithm (arsip dengan SHA-256 berawalan `92fa7db2`), ditambah repositori xai-org/x-algorithm dan halaman Bantuan X dalam kondisi 12 Oktober 2026. Konfigurasi produksi di luar nilai bawaan yang disalin ke `param.rs`, model yang sudah dilatih, data pengguna, dan eksperimen yang tidak dipublikasikan di repositori tidak tercakup. Tautan ke cabang `main` di GitHub bisa berubah isinya setelah tanggal itu, dan nama menu di aplikasi bisa berbeda menurut perangkat, wilayah, dan versi.',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -19935,8 +19972,8 @@ Rosen, R. (2013). *Linux kernel networking: Implementation and theory*. Apress. 
 Vahalia, U. (1996). *UNIX internals: The new frontiers*. Prentice Hall. [https://openlibrary.org/books/OL792642M](https://openlibrary.org/books/OL792642M)
 
 Wright, C., Cowan, C., Smalley, S., Morris, J., & Kroah-Hartman, G. (2002). Linux security modules: General security support for the Linux kernel. *Proceedings of the 11th USENIX Security Symposium*, 17-31. [https://www.usenix.org/conference/11th-usenix-security-symposium/linux-security-modules-general-security-support-linux](https://www.usenix.org/conference/11th-usenix-security-symposium/linux-security-modules-general-security-support-linux)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -21070,8 +21107,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Schraw, G., & Dennison, R. S. (1994). Assessing metacognitive awareness. *Contemporary Educational Psychology, 19*(4), 460-475. [https://doi.org/10.1006/ceps.1994.1033](https://doi.org/10.1006/ceps.1994.1033)
 - Schraw, G., & Moshman, D. (1995). Metacognitive theories. *Educational Psychology Review, 7*(4), 351-371. [https://doi.org/10.1007/BF02212307](https://doi.org/10.1007/BF02212307)
 - Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. *Theory Into Practice, 41*(2), 64-70. [https://doi.org/10.1207/s15430421tip4102_2](https://doi.org/10.1207/s15430421tip4102_2)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -22173,8 +22210,8 @@ Sebagai pasien atau orang tua yang sedang mempelajari tindakan ini, kamu bisa me
 9. Pynnonen, M., Brinkmeier, J. V., Thorne, M. C., Chong, L. Y., & Burton, M. J. (2017). Coblation versus other surgical techniques for tonsillectomy. *Cochrane Database of Systematic Reviews*, 2017(8), CD004619. [https://doi.org/10.1002/14651858.CD004619.pub3](https://doi.org/10.1002/14651858.CD004619.pub3)
 
 10. Seshamani, M., Vogtmann, E., Gatwood, J., Gibson, T. B., & Scanlon, D. (2014). Prevalence of complications from adult tonsillectomy and impact on health care expenditures. *Otolaryngology - Head and Neck Surgery*, 150(4), 574-581. [https://doi.org/10.1177/0194599813519972](https://doi.org/10.1177/0194599813519972)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -23138,8 +23175,8 @@ Bab ini merangkum **_referensi sistem peringatan dini_** yang kamu butuhkan untu
 - Untuk dokumen global, UNDRR dan WMO rutin memperbarui laporan *Global Status of MHEWS*; unduh versi terbaru lewat tautan yang sama.
 - Untuk sitasi jurnal, gunakan DOI sebagai URL permanen agar tautan tidak mati. Jika kamu butuh kutipan BibTeX, buka halaman DOI lalu pilih *Export citation*.
 - Saat menyusun *literature review*, mulai dari **Sendai Framework** sebagai payung kebijakan, turun ke **UU 24/2007** dan **UU 31/2009** sebagai konteks nasional, lalu dukung dengan bukti empiris dari **jurnal InaTEWS** di atas.',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -24319,8 +24356,8 @@ Thomas, D. C., & Inkson, K. (2017). *Cultural intelligence: Surviving and thrivi
 Triandis, H. C. (1995). *Individualism & collectivism*. Westview Press. [https://openlibrary.org/works/OL3525788W](https://openlibrary.org/works/OL3525788W)
 
 Ward, C., Bochner, S., & Furnham, A. (2001). *The psychology of culture shock* (2nd ed.). Routledge. [https://doi.org/10.4324/9780203992258](https://doi.org/10.4324/9780203992258)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -25510,8 +25547,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 ### Pedoman Kesehatan
 
 - World Health Organization. (2020). *WHO guidelines on physical activity and sedentary behaviour*. World Health Organization. [Pedoman WHO tentang aktivitas fisik](https://www.who.int/publications/i/item/9789240015128)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -26522,8 +26559,8 @@ Repko, A. F., & Szostak, R. (2020). *Interdisciplinary research: Process and the
 Spelt, E. J. H., Biemans, H. J. A., Tobi, H., Luning, P. A., & Mulder, M. (2009). Teaching and learning in interdisciplinary higher education: A systematic review. *Educational Psychology Review*, *21*(4), 365–378. [https://doi.org/10.1007/s10648-009-9113-z](https://doi.org/10.1007/s10648-009-9113-z)
 
 Trisdiono, H., Siswandari, S., Suryani, N., & Joyoatmojo, S. (2019). Multidisciplinary integrated project-based learning to improve critical thinking skills and collaboration. *International Journal of Learning, Teaching and Educational Research*, *18*(1), 16–30. [https://doi.org/10.26803/ijlter.18.1.2](https://doi.org/10.26803/ijlter.18.1.2)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -27709,8 +27746,8 @@ Berikut adalah daftar literatur ilmiah, buku teks utama, dan artikel jurnal bere
 * Oliver, R. M., Wehby, J. H., & Reschly, D. J. (2011). Teacher classroom management practices: Effects on disruptive or aggressive student behavior. *Campbell Systematic Reviews*, 7(1), 1–55. [https://doi.org/10.4073/csr.2011.4](https://doi.org/10.4073/csr.2011.4)
 * Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R. (2008). Learning styles: Concepts and evidence. *Psychological Science in the Public Interest*, 9(3), 105-119. [https://doi.org/10.1111/j.1539-6053.2009.01038.x](https://doi.org/10.1111/j.1539-6053.2009.01038.x)
 * Simonsen, B., Fairbanks, S., Briesch, A., Myers, D., & Sugai, G. (2008). Evidence-based practices in classroom management: Considerations for research to practice. *Education and Treatment of Children*, 31(3), 351–380. [https://doi.org/10.1353/etc.0.0007](https://doi.org/10.1353/etc.0.0007)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -28618,8 +28655,8 @@ Flynn, T. (2013). Jean-Paul Sartre. Dalam E. N. Zalta (Ed.), *[Stanford Encyclop
 McDonald, W. (2017). Søren Kierkegaard. Dalam E. N. Zalta (Ed.), *[Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/kierkegaard/)* (Edisi Musim Dingin 2017). Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/entries/kierkegaard/
 
 O''Connor, T., & Franklin, C. (2021). Free Will. Dalam E. N. Zalta (Ed.), *[Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/freewill/)* (Edisi Musim Panas 2021). Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/entries/freewill/',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -30171,8 +30208,8 @@ Berikut adalah daftar referensi dan karya ilmiah utama yang dapat kamu pelajari 
 13. **Selten, R.** (1965). [*Spieltheoretische Behandlung eines Oligopolmodells mit Nachfrageträgheit*](https://www.jstor.org/stable/40748834). *Zeitschrift für die gesamte Staatswissenschaft*, 121(2), 301-324.
 14. **Shapley, L. S.** (1953). [*A Value for N-Person Games*](https://doi.org/10.1515/9781400881970-018). In H. W. Kuhn & A. W. Tucker (Eds.), *Contributions to the Theory of Games* (Vol. 2, pp. 307-317). Princeton: Princeton University Press.
 15. **von Neumann, J., & Morgenstern, O.** (1944). [*Theory of Games and Economic Behavior*](https://press.princeton.edu/books/paperback/9780691130293/theory-of-games-and-economic-behavior). Princeton: Princeton University Press.',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -31319,8 +31356,8 @@ Daftar pustaka di bawah ini mencakup berbagai literatur ilmiah, buku akademik, d
 *   Robinson, O. C., Wright, G. R. T., & Smith, J. A. (2013). The Holistic Phase Model of Early Adult Crisis. *Journal of Adult Development*, *20*(1), 27–37. [https://doi.org/10.1007/s10804-013-9161-1](https://doi.org/10.1007/s10804-013-9161-1)
 *   Taleb, N. N. (2012). *Antifragile: Things that gain from disorder*. Random House. [https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/](https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/)
 *   Valentino, K., & Hendrawan, D. (2025). Tinjauan sistematis: Gambaran quarter-life crisis, dampak, serta faktor-faktor yang memengaruhinya. *Buletin Psikologi*, *33*(1). [https://doi.org/10.22146/buletinpsikologi.98848](https://doi.org/10.22146/buletinpsikologi.98848)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -32606,8 +32643,8 @@ Daftar ini menghimpun sumber resmi dan bacaan lanjutan seputar gagasan, aturan, 
 - Otoritas Jasa Keuangan. (2026). *OJK dan Bareskrim Polri sepakat perkuat kolaborasi penanganan pengaduan pada Indonesia Anti-Scam Centre* [Siaran pers]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-Bareskrim-Polri-Sepakat-Perkuat-Kolaborasi-Penanganan-Pengaduan-Pada-Indonesia-Anti-Scam-Centre.aspx)
 - Otoritas Jasa Keuangan. (2026). *Stabilitas sektor jasa keuangan terjaga di tengah meningkatnya tekanan perekonomian global* [Siaran pers RDK September 2026]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-September-2026.aspx)
 - Otoritas Jasa Keuangan, & Badan Pusat Statistik. (2025). *Indeks literasi dan inklusi keuangan masyarakat meningkat, OJK dan BPS umumkan hasil Survei Nasional Literasi dan Inklusi Keuangan (SNLIK) tahun 2025* [Siaran pers]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-BPS-Umumkan-Hasil-Survei-Nasional-Literasi-Dan-Inklusi-Keuangan-SNLIK-Tahun-2025.aspx)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -32633,15 +32670,15 @@ Buka kamus Yunani kuno, dan kamu akan menemukan keduanya. Kata pertama tertulis 
 
 ### Laki-Laki, Manusia, dan Makhluk Fana
 
-Jawabannya mulai tampak di sumber yang lebih rinci. Wiktionary mencatat bahwa [*anēr*](https://en.wiktionary.org/wiki/%E1%BC%80%CE%BD%CE%AE%CF%81) berarti laki-laki dewasa atau suami, dan juga dipakai untuk manusia fana yang dibedakan dari para dewa. [*Anthrōpos*](https://en.wiktionary.org/wiki/%E1%BC%84%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82) punya lingkup yang lebih lebar. Kata ini menyebut manusia sebagai makhluk yang berbeda dari dewa dan dari binatang, sekaligus umat manusia secara keseluruhan. Dalam tata bahasanya, ia bisa berjenis maskulin maupun feminin.
+Jawabannya mulai tampak dari arti keduanya. *Anēr* berarti laki-laki dewasa atau suami, dan juga dipakai untuk manusia fana yang dibedakan dari para dewa. *Anthrōpos* punya lingkup yang lebih lebar. Kata ini menyebut manusia sebagai makhluk yang berbeda dari dewa dan dari binatang, sekaligus umat manusia secara keseluruhan. Dalam tata bahasanya, ia bisa berjenis maskulin maupun feminin.
 
 Jadi pembagian yang rapi, *anēr* untuk laki-laki dan *anthrōpos* untuk manusia, sebaiknya kamu pegang sebagai kecenderungan. Pembagian itu cocok dengan arti pertama *anēr* saja. Begitu *anēr* dipakai untuk menyebut manusia fana di hadapan dewa, garis pemisahnya menjadi kabur.
 
-Bahasa puisi Yunani masih menyimpan kata ketiga, βροτός ([*brotos*](https://en.wiktionary.org/wiki/%CE%B2%CF%81%CE%BF%CF%84%CF%8C%CF%82)), yang berarti fana dan ditelusuri ke sebuah akar yang bermakna mati atau fana. Tiga kata itu seperti tiga jendela yang menghadap ke makhluk yang sama. Lewat *anēr*, ia terlihat sebagai laki-laki. Lewat *anthrōpos*, ia terlihat sebagai sesama manusia. Lewat *brotos*, ia terlihat sebagai makhluk yang suatu hari akan mati.
+Bahasa puisi Yunani masih menyimpan kata ketiga, βροτός (*brotos*), yang berarti fana dan ditelusuri ke sebuah akar yang bermakna mati atau fana. Tiga kata itu seperti tiga jendela yang menghadap ke makhluk yang sama. Lewat *anēr*, ia terlihat sebagai laki-laki. Lewat *anthrōpos*, ia terlihat sebagai sesama manusia. Lewat *brotos*, ia terlihat sebagai makhluk yang suatu hari akan mati.
 
 ### Socrates Menebak Asal Nama
 
-Rasa penasaran semacam ini ternyata sudah tua. Dalam dialog *Cratylus* karya Plato, pada [bagian 399c](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0172:text=Crat.:section=399c), Socrates mencoba menjelaskan nama *anthrōpos*. Binatang lain, katanya, melihat sesuatu tanpa memeriksanya dan tanpa menengadah untuk menimbangnya. Manusia lain lagi. Setelah melihat, ia menengadah dan merenungkan apa yang telah dilihatnya. Socrates lalu merangkum gagasan itu dalam frasa *anathrei ha opōpe*, kira-kira "ia menimbang apa yang telah dilihatnya", dan menganggap nama *anthrōpos* terbentuk dari sana.
+Rasa penasaran semacam ini ternyata sudah tua. Dalam dialog *Cratylus* karya Plato, pada bagian 399c, Socrates mencoba menjelaskan nama *anthrōpos*. Binatang lain, katanya, melihat sesuatu tanpa memeriksanya dan tanpa menengadah untuk menimbangnya. Manusia lain lagi. Setelah melihat, ia menengadah dan merenungkan apa yang telah dilihatnya. Socrates lalu merangkum gagasan itu dalam frasa *anathrei ha opōpe*, kira-kira "ia menimbang apa yang telah dilihatnya", dan menganggap nama *anthrōpos* terbentuk dari sana.
 
 Permainan katanya bertumpu pada dua unsur saja. Unsur pertama berarti menengadah dan menimbang, unsur kedua berarti telah melihat.
 
@@ -32649,9 +32686,9 @@ Penjelasan itu menggoda untuk langsung kamu salin sebagai jawaban akhir. Tahan d
 
 ### Jejak yang Belum Terpecahkan
 
-Kamus modern menyebut asal *anthrōpos* belum pasti. Kata ini pertama kali tercatat dalam bahasa Yunani Mikenai, dengan bentuk *a-to-ro-qo*.
+Asal *anthrōpos* belum pasti. Kata ini pertama kali tercatat dalam bahasa Yunani Mikenai, dengan bentuk *a-to-ro-qo*.
 
-Menurut ringkasan Wiktionary, gagasan yang lebih tua menggabungkan *anēr* dengan *ōps*, yang berarti wajah atau rupa, sehingga *anthrōpos* bermakna kurang lebih "yang tampak seperti laki-laki". Gagasan ini punya batu sandungan. Kalau kata itu memang turunan *anēr*, orang akan berharap menemukan bunyi δ di dalamnya, seperti pada bentuk genitif *andros*. Rosén (1986) membela gabungan tersebut. Beekes menilai *anthrōpos* kemungkinan besar kata Pra-Yunani. Garnier (2008) mengusulkan penurunan lain yang bermakna *earthly*, sesuatu yang bersifat bumi.
+Gagasan yang lebih tua menggabungkan *anēr* dengan *ōps*, yang berarti wajah atau rupa, sehingga *anthrōpos* bermakna kurang lebih "yang tampak seperti laki-laki". Gagasan ini punya batu sandungan. Kalau kata itu memang turunan *anēr*, orang akan berharap menemukan bunyi δ di dalamnya, seperti pada bentuk genitif *andros*. Rosén (1986) membela gabungan tersebut. Beekes menilai *anthrōpos* kemungkinan besar kata Pra-Yunani. Garnier (2008) mengusulkan penurunan lain yang bermakna *earthly*, sesuatu yang bersifat bumi.
 
 Bila dipilah, keempat penjelasan tadi membentuk dua cabang, permainan kata di satu sisi dan usulan para ahli bahasa di sisi lain.
 
@@ -32671,7 +32708,7 @@ Sampai di sini, kamu memegang beberapa jawaban yang saling bersaing. Ketidakpast
 
 ### Andro Datang dari Anēr
 
-Kata Inggris *androgyny*, androgini, membereskan sisa kebingungan soal dua kata tadi. Kata ini berasal dari ἀνδρόγυνος ([*androgynos*](https://en.wiktionary.org/wiki/%E1%BC%80%CE%BD%CE%B4%CF%81%CF%8C%CE%B3%CF%85%CE%BD%CE%BF%CF%82)), yang menggabungkan *anēr*, dengan bentuk dasar *andr-*, dan *gynē*, perempuan. Artinya, kata-kata berawalan andro- adalah keturunan *anēr*.
+Kata Inggris *androgyny*, androgini, membereskan sisa kebingungan soal dua kata tadi. Kata ini berasal dari ἀνδρόγυνος (*androgynos*), yang menggabungkan *anēr*, dengan bentuk dasar *andr-*, dan *gynē*, perempuan. Artinya, kata-kata berawalan andro- adalah keturunan *anēr*.
 
 Bekal ini sederhana dan berguna. Setiap kali kamu bertemu istilah yang memuat anthrop-, kamu sedang berhadapan dengan warisan *anthrōpos*, sang manusia dalam arti luas. Warisan itu akan kamu ikuti di sepanjang buku, dari antropologi sampai likantropi.
 
@@ -32679,7 +32716,7 @@ Bekal ini sederhana dan berguna. Setiap kali kamu bertemu istilah yang memuat an
 
 - *Anēr* cenderung menyebut laki-laki dewasa, sedangkan *anthrōpos* menyebut manusia dan umat manusia; pembagian ini hanya kecenderungan, karena *anēr* juga bisa menyebut manusia fana di hadapan dewa.
 - Penjelasan Socrates dalam *Cratylus*, tentang makhluk yang menengadah dan menimbang apa yang telah dilihatnya, adalah etimologi jenaka dalam sebuah dialog.
-- Asal *anthrōpos* belum pasti, dan usulan para ahli yang dicatat ringkasan Wiktionary belum bermuara pada satu jawaban; awalan andro- sendiri berasal dari *anēr*.
+- Asal *anthrōpos* belum pasti, dan usulan para ahli belum bermuara pada satu jawaban; awalan andro- sendiri berasal dari *anēr*.
 
 Makhluk yang menengadah dan menimbang itu sudah lama menjadi bahan renungan. Ilmu apa yang akhirnya menjadikannya pokok kajian, dan nama apa yang ia sandang?
 
@@ -32694,15 +32731,15 @@ Judul bab ini memuat dua arah yang bisa ditempuh ilmu tersebut. Arah pertama men
 
 ### Ilmu yang Memandang Manusia Utuh
 
-Nama antropologi berakar pada ἄνθρωπος (*anthrōpos*), kata yang asal-usulnya sudah kita telusuri di bab 1. [Wiktionary](https://en.wiktionary.org/wiki/anthropology) menyebut ilmu ini holistik, karena ia merangkai sisi etnografis, linguistik, arkeologis, dan evolusioner manusia dalam satu kajian. Kata Inggris *anthropology* sendiri berasal dari bahasa Latin Baru *anthropologia*, rangkaian *anthrōpos* dan *-logia*.
+Nama antropologi berakar pada ἄνθρωπος (*anthrōpos*), kata yang asal-usulnya sudah kita telusuri di bab 1. Ilmu ini holistik, karena ia merangkai sisi etnografis, linguistik, arkeologis, dan evolusioner manusia dalam satu kajian. Kata Inggris *anthropology* sendiri berasal dari bahasa Latin Baru *anthropologia*, rangkaian *anthrōpos* dan *-logia*.
 
-Empat bidang menjadi pilar antropologi di Amerika Serikat menurut [American Anthropological Association](https://americananthro.org/practice-teach/what-is-anthropology) (AAA), yaitu biologi manusia, arkeologi, antropologi budaya, dan linguistik. Seorang antropolog biasanya mendalami satu atau dua di antaranya, sambil tetap mengenal keempatnya. Masing-masing bidang membawa pertanyaannya sendiri tentang manusia yang sama, dari tubuhnya sampai kata-kata yang ia ucapkan.
+Di Amerika Serikat, American Anthropological Association (AAA) menghitung empat bidang sebagai pilar antropologi, yaitu biologi manusia, arkeologi, antropologi budaya, dan linguistik. Seorang antropolog biasanya mendalami satu atau dua di antaranya, sambil tetap mengenal keempatnya. Masing-masing bidang membawa pertanyaannya sendiri tentang manusia yang sama, dari tubuhnya sampai kata-kata yang ia ucapkan.
 
 ### Dua Payung dari Modul Universitas Terbuka
 
-Mahasiswa di Indonesia bisa menjumpai peta yang lain. Modul [Ruang Lingkup Ilmu Antropologi](https://repository.ut.ac.id/4295/1/ISIP4210-M1.pdf) terbitan Universitas Terbuka, yang merujuk pada Koentjaraningrat, membagi ilmu ini ke dalam dua cabang besar. Cabang pertama adalah antropologi fisik, atau antropologi ragawi dalam padanan yang dipakai judul bab ini, dan di dalamnya ada paleoantropologi yang akan kita temui lagi di bab 7. Cabang kedua adalah antropologi budaya, dengan prasejarah, etnolinguistik, dan etnologi di bawahnya.
+Mahasiswa di Indonesia bisa menjumpai peta yang lain. Modul *Ruang Lingkup Ilmu Antropologi* terbitan Universitas Terbuka, yang merujuk pada Koentjaraningrat, membagi ilmu ini ke dalam dua cabang besar. Cabang pertama adalah antropologi fisik, atau antropologi ragawi dalam padanan yang dipakai judul bab ini, dan di dalamnya ada paleoantropologi yang akan kita temui lagi di bab 7. Cabang kedua adalah antropologi budaya, dengan prasejarah, etnolinguistik, dan etnologi di bawahnya.
 
-Dua peta ini bisa kamu baca berdampingan. AAA menghitung empat bidang, sedangkan modul itu menghimpun kajiannya di bawah dua payung, tubuh di satu sisi dan budaya di sisi lain. Kedua payung itu bisa kamu lihat bekerja bersamaan.
+Dua peta ini bisa kamu baca berdampingan. AAA menghitung empat bidang, sedangkan peta kedua menghimpun kajiannya di bawah dua payung, tubuh di satu sisi dan budaya di sisi lain. Kedua payung itu bisa kamu lihat bekerja bersamaan.
 
 Sebagai contoh, bayangkan kamu diundang makan malam oleh tetangga di kota yang baru kamu tinggali. Nasi, sayur, dan ikan goreng terhidang di atas tikar, lalu tuan rumah mencelupkan jari ke mangkuk kecil berisi air dan menyuap dengan gerak yang luwes, sementara kamu masih menimbang apakah meminta sendok akan terdengar kurang sopan.
 
@@ -32712,21 +32749,21 @@ Antropolog yang duduk di tikar yang sama barangkali tidak akan sibuk menilai sia
 
 Antropologi menekankan konteks yang dalam, perbandingan, dan keterlibatan langsung yang berlangsung lama. Keterlibatan panjang itu dikenal sebagai etnografi. Bagi seorang peneliti, satu kali kunjungan jelas tidak cukup. Ia perlu datang lagi dan lagi, ikut terlibat dalam keseharian orang-orang yang ditelitinya, dan mendengarkan cerita mereka, sampai ia sanggup menceritakan sebuah kebiasaan dari sudut pandang mereka sendiri.
 
-Ada pula sikap yang dikenal sebagai relativisme budaya. Dalam rumusan sederhana, sebuah praktik dicoba dipahami di dalam konteks budayanya sendiri. Entri [Moral Relativism](https://plato.stanford.edu/entries/moral-relativism/) di Stanford Encyclopedia of Philosophy membahas latar antropologis gagasan semacam ini dan mencantumkan *Patterns of Culture* (1934) karya Ruth Benedict di antara rujukannya.
+Ada pula sikap yang dikenal sebagai relativisme budaya. Dalam rumusan sederhana, sebuah praktik dicoba dipahami di dalam konteks budayanya sendiri. Stanford Encyclopedia of Philosophy menelusuri latar antropologis gagasan ini dan mencantumkan *Patterns of Culture* (1934) karya Ruth Benedict di antara rujukannya.
 
 Dalam keseharianmu, sikap itu bisa diwujudkan dengan satu langkah kecil. Saat berjumpa dengan kebiasaan yang terasa asing, kamu bisa bertanya kepada orang yang menjalaninya, lalu sungguh-sungguh mendengarkan jawabannya sebelum memutuskan sikapmu.
 
 ### Pemakaman di Tengah Wabah Ebola
 
-Saat Ebola merebak di Liberia pada 2014, keluarga yang ditinggalkan memandikan dan menyentuh jenazah kerabatnya. Ritual pemakaman yang sangat mereka hargai itu ikut menyebarkan virus sebelum akhirnya dihentikan. Laporan [PBS NewsHour](https://pbs.org/newshour/world/bringing-safer-burial-rituals-ebola-countries) pada 14 Oktober 2014 menceritakan antropolog seperti Alain Epelboin yang membantu WHO merancang pemakaman yang lebih aman dan menghormati tradisi setempat.
+Saat Ebola merebak di Liberia pada 2014, keluarga yang ditinggalkan memandikan dan menyentuh jenazah kerabatnya. Ritual pemakaman yang sangat mereka hargai itu ikut menyebarkan virus sebelum akhirnya dihentikan. Antropolog seperti Alain Epelboin membantu WHO merancang pemakaman yang lebih aman dan menghormati tradisi setempat.
 
 Pekerjaan semacam itu meminta dua jenis pengetahuan dalam satu waktu. Ada virus yang ikut menyebar lewat ritual itu, dan ada makna yang membuat sebuah keluarga ingin memandikan orang yang mereka cintai untuk terakhir kali. Pengetahuan tentang penularan dan pengetahuan tentang makna bertemu dalam satu peristiwa yang sama.
 
-Di Republik Demokratik Kongo, antropolog sosial Julienne Anoko mendorong pemakaman yang aman dan bermartabat bagi orang yang meninggal karena Ebola, seperti ditampilkan sebuah halaman [WHO Afrika](https://www.afro.who.int/countries/democratic-republic-of-congo/multimedia/encouraging-safe-and-dignified-burial-people-who-have-died-ebola).
+Di Republik Demokratik Kongo, antropolog sosial Julienne Anoko mendorong pemakaman yang aman dan bermartabat bagi orang yang meninggal karena Ebola.
 
 ### Ringkasan
 
-- Antropologi memandang manusia secara utuh. AAA di Amerika Serikat menyebut empat bidang, sedangkan modul Universitas Terbuka yang merujuk Koentjaraningrat memakai dua cabang, antropologi fisik dan antropologi budaya.
+- Antropologi memandang manusia secara utuh. AAA di Amerika Serikat menyebut empat bidang, sedangkan peta yang merujuk Koentjaraningrat memakai dua cabang, antropologi fisik dan antropologi budaya.
 - Etnografi berarti keterlibatan yang lama dan konteks yang dalam, dan relativisme budaya mengajak kita memahami sebuah praktik dari dalam budayanya sendiri.
 - Pada wabah Ebola 2014 di Liberia, ritual pemakaman ikut menyebarkan virus, dan antropolog membantu merancang pemakaman yang lebih aman dan menghormati tradisi.
 
@@ -32737,15 +32774,15 @@ Ada cara lain untuk mendekati sesama manusia, yang tidak dimulai dengan pertanya
 
 ## Filantropi sebagai Cinta pada Sesama
 
-Pada baris kesebelas tragedi Yunani *Prometheus Bound*, kata sifat yang kelak menurunkan istilah filantropi diucapkan sebagai sebuah teguran tajam. Drama itu secara tradisional dinisbatkan kepada Aeschylus, dan kamu bisa membaca adegannya dalam [terjemahan Inggris karya Smyth](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0010:card=1). Yang berbicara adalah Kratos (Kekuasaan). Ia berkata bahwa Prometheus harus belajar berhenti dari kebiasaannya mencintai manusia, *philanthrōpou tropou*. Pada baris 28, Hephaestus mengulang ungkapan yang sama.
+Pada baris kesebelas tragedi Yunani *Prometheus Bound*, kata sifat yang kelak menurunkan istilah filantropi diucapkan sebagai sebuah teguran tajam. Drama itu secara tradisional dinisbatkan kepada Aeschylus. Yang berbicara adalah Kratos (Kekuasaan). Ia berkata bahwa Prometheus harus belajar berhenti dari kebiasaannya mencintai manusia, *philanthrōpou tropou*. Pada baris 28, Hephaestus mengulang ungkapan yang sama.
 
 Salah satu jejak tertulis awal dari kata ini, dengan begitu, berupa celaan. Mencintai manusia diperlakukan sebagai kebiasaan buruk yang harus ditinggalkan. Dalam bahasa kita hari ini, kata yang sama menyebut sebuah kebajikan.
 
 ### Watak yang Menjadi Nama Kebajikan
 
-Kata sifat itu, φιλάνθρωπος (*philanthrōpos*), berarti mencintai umat manusia. Dari sana terbentuk kata benda φιλανθρωπία (*philanthrōpia*), seperti yang dicatat [Wiktionary](https://en.wiktionary.org/wiki/%CF%86%CE%B9%CE%BB%CE%B1%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%AF%CE%B1). Separuh belakangnya adalah *anthrōpos*, manusia.
+Kata sifat itu, φιλάνθρωπος (*philanthrōpos*), berarti mencintai umat manusia. Dari sana terbentuk kata benda φιλανθρωπία (*philanthrōpia*). Separuh belakangnya adalah *anthrōpos*, manusia.
 
-Kamus masa kini memberi makna yang lebar. Entri [*philanthropy*](https://en.wiktionary.org/wiki/philanthropy) mencakup niat baik kepada sesama manusia sekaligus kegiatan menyumbang untuk tujuan amal. Di kalangan pegiat, kamu akan sering mendengar pembedaan lain. Amal dipahami sebagai pertolongan untuk kebutuhan hari ini, sedangkan filantropi diarahkan pada akar masalah. Pembedaan itu berguna sebagai cara berpikir, walau kamus tidak mencatatnya sebagai definisi.
+Makna *philanthropy* hari ini lebar, dari niat baik kepada sesama manusia sampai kegiatan menyumbang untuk tujuan amal. Di kalangan pegiat, kamu akan sering mendengar pembedaan lain. Amal dipahami sebagai pertolongan untuk kebutuhan hari ini, sedangkan filantropi diarahkan pada akar masalah. Pembedaan itu berguna sebagai cara berpikir, walau kamus tidak mencatatnya sebagai definisi.
 
 Misalnya, di akhir bulan ada sedikit uang lebih di tanganmu. Uang itu bisa menjadi sumbangan untuk paket sembako yang dibagikan pekan ini, atau ikut membiayai kursus menjahit yang membuka jalan ke penghasilan baru bagi para pesertanya. Dalam kerangka para pegiat tadi, pilihan pertama disebut amal dan pilihan kedua lebih dekat ke filantropi. Keduanya berangkat dari rasa peduli yang sama.
 
@@ -32753,25 +32790,25 @@ Lingkungan pengelolaan persembahan gereja dan dunia penggalangan dana juga akrab
 
 ### Wakaf, Yayasan, dan Umur Panjang Sebuah Pemberian
 
-[Ringkasan sejarah filantropi dari Britannica](https://www.britannica.com/topic/philanthropy) membawa kita jauh ke belakang. Sebuah dana abadi menopang Akademi Plato, yang berdiri sekitar 387 SM, selama kira-kira 900 tahun. Coba renungkan sebuah sumbangan yang masih bekerja sembilan abad setelah diberikan.
+Sebuah dana abadi menopang Akademi Plato, yang berdiri sekitar 387 SM, selama kira-kira 900 tahun. Coba renungkan sebuah sumbangan yang masih bekerja sembilan abad setelah diberikan.
 
-Wakaf dalam Islam sudah dikenal sejak abad ke-7 Masehi. Pada Abad Pertengahan, gereja mengelola dana perwalian untuk amal. Yayasan swasta berskala besar muncul menyusul kekayaan raksasa yang terkumpul pada akhir abad ke-19, dan [Rockefeller Foundation](https://rockefellerfoundation.org/about-us/our-history), misalnya, berdiri pada 1913.
+Wakaf dalam Islam sudah dikenal sejak abad ke-7 Masehi. Pada Abad Pertengahan, gereja mengelola dana perwalian untuk amal. Yayasan swasta berskala besar muncul menyusul kekayaan raksasa yang terkumpul pada akhir abad ke-19, dan Rockefeller Foundation, misalnya, berdiri pada 1913.
 
 ### Ketika Cara Kerja Bisnis Masuk ke Dunia Memberi
 
-Istilah [*philanthrocapitalism*](https://link.springer.com/article/10.1007/s12115-011-9456-1) diperkenalkan Matthew Bishop dari *The Economist* dalam sebuah artikel pada 2006. Istilah itu menamai orang-orang kaya yang memakai cara kerja bisnis untuk memberi. Dua tahun kemudian, Bishop dan Michael Green menulis buku [*Philanthrocapitalism*](https://openlibrary.org/books/OL12443734M) yang terbit di Bloomsbury Press pada 2008.
+Matthew Bishop dari *The Economist* memperkenalkan istilah *philanthrocapitalism* pada 2006 untuk menamai orang-orang kaya yang memakai cara kerja bisnis untuk memberi. Dua tahun kemudian, Bishop dan Michael Green menulis buku *Philanthrocapitalism* yang terbit di Bloomsbury Press pada 2008.
 
-[The Giving Pledge](https://givingpledge.org/wp-content/uploads/2026/07/The-Giving-Pledge_Fact-Sheet.pdf) didirikan oleh Warren Buffett, Melinda French Gates, dan Bill Gates, lalu diluncurkan pada 2010. Isinya janji orang-orang yang sangat kaya untuk menyerahkan sebagian besar kekayaan mereka bagi tujuan amal, semasa hidup atau lewat wasiat.
+The Giving Pledge didirikan oleh Warren Buffett, Melinda French Gates, dan Bill Gates, lalu diluncurkan pada 2010. Isinya janji orang-orang yang sangat kaya untuk menyerahkan sebagian besar kekayaan mereka bagi tujuan amal, semasa hidup atau lewat wasiat.
 
-Di Indonesia, wajah memberi yang lain tumbuh di internet. Alfatih Timur mendirikan [Kitabisa.com](https://indonesia.endeavor.org/profiles/alfatih-timur), platform urun dana berbasis donasi yang diluncurkan pada 2013. Sumbangan kecil dari banyak orang bisa terkumpul di sana untuk satu kebutuhan. Kata yang dulu terdengar sebagai teguran di panggung Yunani kini bisa kamu wujudkan lewat sebuah situs.
+Di Indonesia, wajah memberi yang lain tumbuh di internet. Alfatih Timur mendirikan Kitabisa.com, platform urun dana berbasis donasi yang diluncurkan pada 2013. Sumbangan kecil dari banyak orang bisa terkumpul di sana untuk satu kebutuhan. Kata yang dulu terdengar sebagai teguran di panggung Yunani kini bisa kamu wujudkan lewat sebuah situs.
 
 ### Memberi di Mata Survei dan Pemindai Otak
 
-Pada Oktober 1988, Allan Luks memperkenalkan istilah [*helper''s high*](https://religionlink.com/database/helpers-high-volunteering-makes-people-feel-good-physically-and-emotionally) lewat *Psychology Today*. Ia berangkat dari survei terhadap lebih dari 1.700 perempuan yang rutin menolong orang lain. Dalam survei itu, mereka melaporkan rasa tenang dan harga diri yang membaik.
+Pada Oktober 1988, Allan Luks memperkenalkan istilah *helper''s high* lewat *Psychology Today*. Ia berangkat dari survei terhadap lebih dari 1.700 perempuan yang rutin menolong orang lain, dan mereka melaporkan rasa tenang serta harga diri yang membaik.
 
-Dari ilmu ekonomi datang istilah lain. Model [*warm-glow giving*](https://doi.org/10.2307/2234133) dari Andreoni (1990) menggambarkan kesenangan yang datang dari tindakan memberi itu sendiri.
+Dari ilmu ekonomi datang istilah lain. Andreoni (1990) menamai kesenangan yang datang dari tindakan memberi itu sendiri sebagai *warm-glow giving*.
 
-Ilmu saraf mendekati tindakan memberi lewat pemindaian otak. Dalam penelitian [Moll dan rekan-rekannya](https://doi.org/10.1073/pnas.0604475103) pada 2006, keputusan menyumbang menggerakkan sistem imbalan mesolimbik, sebagaimana sistem itu bekerja ketika seseorang menerima imbalan uang. Setahun kemudian, [Harbaugh, Mayr, dan Burghart](https://doi.org/10.1126/science.1140738) memindai otak peserta dengan fMRI. Area imbalan mereka aktif ketika uang mengalir ke sebuah bank pangan, baik lewat pajak yang wajib maupun lewat sumbangan sukarela.
+Ilmu saraf mendekati tindakan memberi lewat pemindaian otak. Pada penelitian Moll dan rekan-rekannya (2006), keputusan menyumbang menggerakkan sistem imbalan mesolimbik, sebagaimana sistem itu bekerja ketika seseorang menerima imbalan uang. Setahun kemudian, Harbaugh, Mayr, dan Burghart memindai otak peserta dengan fMRI. Area imbalan mereka aktif ketika uang mengalir ke sebuah bank pangan, baik lewat pajak yang wajib maupun lewat sumbangan sukarela.
 
 Temuan-temuan ini sebatas menunjukkan bahwa memberi ikut menggerakkan sirkuit imbalan di otak. Kesimpulan yang lebih jauh dari itu belum bisa ditarik dari studi-studi tersebut.
 
@@ -32788,15 +32825,15 @@ Cinta seperti ini bisa juga habis. Seseorang yang dulu rajin menolong suatu hari
 
 ## Ketika Misantropi Tumbuh dari Kecewa
 
-Di atas sebuah panggung komedi berdiri seorang lelaki terhormat yang tidak sanggup ikut memuji dan berbasa-basi seperti orang-orang di sekelilingnya. Namanya Alceste, tokoh utama [*Le Misanthrope*](https://www.britannica.com/topic/Le-Misanthrope) karya Molière, komedi lima babak yang dipentaskan pada 1666 dan diterbitkan pada 1667. Kejujurannya sampai pada taraf yang menyakitkan. Sanjungan kosong dan kemunafikan dalam pergaulan kalangan terhormat membuatnya muak, dan setiap senyum sopan terasa baginya seperti kebohongan kecil.
+Di atas sebuah panggung komedi berdiri seorang lelaki terhormat yang tidak sanggup ikut memuji dan berbasa-basi seperti orang-orang di sekelilingnya. Namanya Alceste, tokoh utama *Le Misanthrope* karya Molière, komedi lima babak yang dipentaskan pada 1666 dan diterbitkan pada 1667. Kejujurannya sampai pada taraf yang menyakitkan. Sanjungan kosong dan kemunafikan dalam pergaulan kalangan terhormat membuatnya muak, dan setiap senyum sopan terasa baginya seperti kebohongan kecil.
 
 Kamu boleh menertawakan Alceste. Pada hari yang lain, kamu mungkin diam-diam membenarkannya, terutama sesudah seharian mendengar pujian yang jelas tidak tulus.
 
-Dalam [naskah terbitan 1667](https://www.theatre-classique.fr/pages/pdf/MOLIERE_MISANTHROPE.pdf), Alceste bercerita tentang dorongan mendadak untuk lari ke padang sunyi. Menjelang akhir lakon, ia mengumumkan niat mencari sudut terpencil tempat orang bebas bersikap jujur. Lakon selesai pada niat itu, dan penonton tidak pernah melihatnya benar-benar berangkat.
+Dalam naskah terbitan 1667, Alceste bercerita tentang dorongan mendadak untuk lari ke padang sunyi. Menjelang akhir lakon, ia mengumumkan niat mencari sudut terpencil tempat orang bebas bersikap jujur. Lakon selesai pada niat itu, dan penonton tidak pernah melihatnya benar-benar berangkat.
 
 ### Kebencian yang Menempel pada Kata Manusia
 
-Judul lakon itu memungut kata Yunani kuno. Bahasa Yunani punya μισάνθρωπος (*misanthrōpos*), gabungan μῖσος (*mîsos*) yang berarti kebencian dengan *anthrōpos*, akar yang sudah kita telusuri di bab 1. Kata kerja μισέω (*miseō*), membenci, tumbuh dari akar yang sama ([Wiktionary](https://en.wiktionary.org/wiki/%CE%BC%CE%B9%CF%83%CE%AC%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82)). Secara harfiah, seorang misantrop adalah pembenci manusia.
+Judul lakon itu memungut kata Yunani kuno. Bahasa Yunani punya μισάνθρωπος (*misanthrōpos*), gabungan μῖσος (*mîsos*) yang berarti kebencian dengan *anthrōpos*, akar yang sudah kita telusuri di bab 1. Kata kerja μισέω (*miseō*), membenci, tumbuh dari akar yang sama. Secara harfiah, seorang misantrop adalah pembenci manusia.
 
 Susunan itu sejajar dengan filantropi di bab 3. Unsur depannya berganti dari cinta menjadi benci, sementara sasarannya sama-sama manusia.
 
@@ -32804,7 +32841,7 @@ Arti harfiah itu terasa terlalu keras untuk Alceste. Dalam lakon itu ia tidak ta
 
 ### Lentera Diogenes di Siang Bolong
 
-Kalau kamu mencari wajah misantropi di Yunani kuno, nama Diogenes dari Sinope mungkin terlintas lebih dulu. Penulis riwayat Diogenes Laertius, dalam [*Lives of Eminent Philosophers*](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0258:book=6:chapter=2), menceritakan bahwa Diogenes menyalakan lentera di siang bolong dan berkata bahwa ia sedang mencari seorang manusia. Rumahnya sebuah tong di Metroön, tempat yang ia pilih sendiri untuk tinggal.
+Kalau kamu mencari wajah misantropi di Yunani kuno, nama Diogenes dari Sinope mungkin terlintas lebih dulu. Penulis riwayat Diogenes Laertius, dalam *Lives of Eminent Philosophers*, menceritakan bahwa Diogenes menyalakan lentera di siang bolong dan berkata bahwa ia sedang mencari seorang manusia. Rumahnya sebuah tong di Metroön, tempat yang ia pilih sendiri untuk tinggal.
 
 Kisah lentera itu gampang dibaca sebagai keputusasaan terhadap umat manusia. Menurut Laertius, orang Athena menyayangi Diogenes.
 
@@ -32812,11 +32849,11 @@ Diogenes, yang wafat sekitar 320 SM, menjadi sosok khas kaum Sinis. Ia mengejek 
 
 ### Schopenhauer dan Hidup yang Bersahaja
 
-Schopenhauer menulis tentang kesendirian dari sudut lain. Dalam *The Wisdom of Life* ([terjemahan T. Bailey Saunders](https://www.gutenberg.org/cache/epub/10741/pg10741-images.html)), ia menggambarkan orang bijak sebagai seseorang yang mencari hidup tenang dan bersahaja dengan sedikit pertemuan. Setelah cukup mengenal sesamanya, orang seperti itu boleh memilih mundur dan menyendiri. Ukurannya ada di dalam diri. Makin kaya isi diri seseorang, makin sedikit yang ia butuhkan dari orang lain.
+Schopenhauer menulis tentang kesendirian dari sudut lain. Dalam *The Wisdom of Life*, ia menggambarkan orang bijak sebagai seseorang yang mencari hidup tenang dan bersahaja dengan sedikit pertemuan. Setelah cukup mengenal sesamanya, orang seperti itu boleh memilih mundur dan menyendiri. Ukurannya ada di dalam diri. Makin kaya isi diri seseorang, makin sedikit yang ia butuhkan dari orang lain.
 
 Urutannya layak digarisbawahi. Dalam saran itu, kesendirian datang sesudah pengalaman bergaul dengan sesama.
 
-Schopenhauer sering dianggap pesimis tulen, meski ia juga menawarkan jalan keluar dari penderitaan, seperti dicatat [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/schopenhauer/). Orang yang masih memikirkan cara keluar dari penderitaan sulit dicap pembenci manusia begitu saja.
+Schopenhauer sering dianggap pesimis tulen, meski ia juga menawarkan jalan keluar dari penderitaan. Orang yang masih memikirkan cara keluar dari penderitaan sulit dicap pembenci manusia begitu saja.
 
 ### Pintu yang Ditutup Pelan-Pelan
 
@@ -32826,7 +32863,7 @@ Dari luar, tetangga itu tampak membenci orang. Dari dalam, ia mungkin hanya lela
 
 ### Garis antara Sikap dan Diagnosis
 
-Orang yang menjauh karena kecewa mungkin mulai disebut antisosial oleh lingkungannya. Dalam psikiatri, istilah itu punya arti yang jauh lebih berat. Gangguan kepribadian antisosial adalah diagnosis dalam DSM-5-TR yang ditandai pengabaian terhadap hak orang lain serta perilaku yang melanggar hukum dan impulsif, seperti dijelaskan [halaman tentang gangguan kepribadian di psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders).
+Orang yang menjauh karena kecewa mungkin mulai disebut antisosial oleh lingkungannya. Dalam psikiatri, istilah itu punya arti yang jauh lebih berat. Gangguan kepribadian antisosial adalah diagnosis dalam DSM-5-TR yang ditandai pengabaian terhadap hak orang lain serta perilaku yang melanggar hukum dan impulsif.
 
 Menjauh dari pergaulan tidak termasuk ciri yang disebut tadi, dan orang yang sekadar menjauh belum tentu merugikan siapa pun. Misantropi adalah sikap, cara seseorang memandang sesamanya, dan sikap seperti itu tidak tercantum sebagai diagnosis. Membedakan keduanya menjaga kamu agar tidak gampang menempelkan label berat pada orang yang sedang kecewa.
 
@@ -32851,35 +32888,35 @@ Momen sekecil itu punya nama yang panjang, dan nama itu dirakit dari dua kata Yu
 
 ### Manusia dan Bentuk dalam Satu Istilah
 
-Kata Inggris [*anthropomorphism*](https://en.wiktionary.org/wiki/anthropomorphism) dibentuk sekitar pertengahan abad ke-18. Bahannya ἄνθρωπος (*anthrōpos*), manusia, dan [μορφή](https://en.wiktionary.org/wiki/%CE%BC%CE%BF%CF%81%CF%86%CE%AE) (*morphē*), yang berarti bentuk atau wujud dan asal-usulnya sendiri belum jelas. Dalam bahasa Indonesia kita menyebutnya antropomorfisme, yaitu kebiasaan memberikan sifat manusia kepada sesuatu selain manusia, entah hewan, benda, atau dewa-dewa.
+Kata Inggris *anthropomorphism* dibentuk sekitar pertengahan abad ke-18. Bahannya ἄνθρωπος (*anthrōpos*), manusia, dan μορφή (*morphē*), yang berarti bentuk atau wujud dan asal-usulnya sendiri belum jelas. Dalam bahasa Indonesia kita menyebutnya antropomorfisme, yaitu kebiasaan memberikan sifat manusia kepada sesuatu selain manusia, entah hewan, benda, atau dewa-dewa.
 
 Wajah pada mobil adalah contoh yang sehari-hari. Jauh sebelum ada mobil, Xenophanes sudah mempersoalkan kebiasaan ini pada sasaran yang jauh lebih agung.
 
 ### Dewa yang Berwajah Pemujanya
 
-Dalam fragmen B14 sampai B16, yang diulas [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/xenophanes/), Xenophanes mengamati bahwa manusia membayangkan dewa-dewanya lahir, berpakaian, dan bertubuh seperti diri mereka sendiri. Orang Etiopia membuat dewa mereka berhidung pesek dan berkulit gelap. Orang Thrakia memberi dewa mereka mata biru dan rambut merah. Ia lalu membayangkan kuda dan sapi yang pandai menggambar, yang tentu akan melukis dewa berwujud kuda dan sapi. Bagian terakhir itu barangkali dimaksudkan sebagai sindiran.
+Dalam fragmen B14 sampai B16, Xenophanes mengamati bahwa manusia membayangkan dewa-dewanya lahir, berpakaian, dan bertubuh seperti diri mereka sendiri. Orang Etiopia membuat dewa mereka berhidung pesek dan berkulit gelap. Orang Thrakia memberi dewa mereka mata biru dan rambut merah. Ia lalu membayangkan kuda dan sapi yang pandai menggambar, yang tentu akan melukis dewa berwujud kuda dan sapi. Bagian terakhir itu barangkali dimaksudkan sebagai sindiran.
 
 Kedua bangsa itu menggambar yang ilahi dengan wajah mereka sendiri. Orang yang membaca mata dan mulut pada muka sebuah mobil melakukan hal yang mirip, dengan taruhan yang jauh lebih kecil.
 
 ### Kapan Kecenderungan Ini Menguat
 
-Antropomorfisme adalah hal yang umum, meski tidak muncul pada semua orang dalam segala keadaan, kata Epley, Waytz, dan Cacioppo dalam [tulisan mereka tahun 2007](https://eric.ed.gov/?id=EJ776711). Besar kecilnya dibentuk tiga faktor, yakni pengetahuan berpusat pada manusia yang mudah dipanggil, motivasi yang mereka namai *effectance*, dan motivasi sosial. Kecenderungan itu lebih mungkin muncul ketika seseorang kekurangan hubungan sosial.
+Epley, Waytz, dan Cacioppo (2007) memandang antropomorfisme sebagai hal yang umum, meski tidak muncul pada semua orang dalam segala keadaan. Besar kecilnya dibentuk tiga faktor, yakni pengetahuan berpusat pada manusia yang mudah dipanggil, motivasi yang mereka namai *effectance*, dan motivasi sosial. Kecenderungan itu lebih mungkin muncul ketika seseorang kekurangan hubungan sosial.
 
-Ada dua istilah lain yang membantu kamu menamai pengalaman melihat wajah pada benda. Premack dan Woodruff ([1978](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/does-the-chimpanzee-have-a-theory-of-mind/1E96B02CD9850016B7C93BC6D2FEF1D0)) mendefinisikan teori pikiran (*theory of mind*) sebagai kemampuan menyematkan keadaan mental pada diri sendiri dan pada pihak lain, lalu bertanya apakah simpanse memilikinya. Merasa dipandangi oleh sebuah mobil berarti menyematkan keadaan mental semacam itu pada benda mati. Wajah yang tampak pada benda semacam itu termasuk pareidolia, yaitu menangkap gambar bermakna pada pola yang acak atau samar, seperti melihat seekor anjing pada gumpalan awan ([Merriam-Webster](https://www.merriam-webster.com/dictionary/pareidolia)).
+Ada dua istilah lain yang membantu kamu menamai pengalaman melihat wajah pada benda. Premack dan Woodruff (1978) mendefinisikan teori pikiran (*theory of mind*) sebagai kemampuan menyematkan keadaan mental pada diri sendiri dan pada pihak lain, lalu bertanya apakah simpanse memilikinya. Merasa dipandangi oleh sebuah mobil berarti menyematkan keadaan mental semacam itu pada benda mati. Wajah yang tampak pada benda semacam itu termasuk pareidolia, yaitu menangkap gambar bermakna pada pola yang acak atau samar, seperti melihat seekor anjing pada gumpalan awan.
 
 ### Muka Mobil dan Rupa Robot
 
-Orang memberi sifat dan emosi pada bagian depan mobil, seperti ditemukan Windhager dan rekan-rekannya dalam [studi tahun 2008](https://link.springer.com/article/10.1007/s12110-008-9047-z). Ciri-ciri muka mobil itu berjalan seiring dengan penilaian tersebut, dengan pola yang menyerupai cara orang menilai wajah manusia.
+Windhager dan rekan-rekannya (2008) menemukan bahwa orang memberi sifat dan emosi pada bagian depan mobil. Ciri-ciri muka mobil itu berjalan seiring dengan penilaian tersebut, dengan pola yang menyerupai cara orang menilai wajah manusia.
 
-Lain ceritanya bila yang dibuat menyerupai manusia adalah sebuah robot. Dalam esai tahun 1970, [Masahiro Mori](https://spectrum.ieee.org/the-uncanny-valley) mengajukan gagasan lembah ganjil (*uncanny valley*). Rasa suka pada robot yang mirip manusia naik, lalu anjlok menjadi rasa jijik ketika rupanya mendekati makhluk hidup tanpa benar-benar sampai. Gagasan itu sebuah hipotesis, dan sebaiknya dibaca begitu.
+Lain ceritanya bila yang dibuat menyerupai manusia adalah sebuah robot. Dalam esai tahun 1970, Masahiro Mori mengajukan gagasan lembah ganjil (*uncanny valley*). Rasa suka pada robot yang mirip manusia naik, lalu anjlok menjadi rasa jijik ketika rupanya mendekati makhluk hidup tanpa benar-benar sampai. Gagasan itu sebuah hipotesis, dan sebaiknya dibaca begitu.
 
 ### Tatapan Anjing yang Kita Tafsirkan
 
 Di rumah, kebiasaan yang sama bisa mendarat pada hewan peliharaan.
 
-Ambil contoh, seekor anjing menunduk dengan mata memelas di samping sandal yang tergigit, dan pemiliknya langsung membaca rasa bersalah di sana. Tatapan itu tidak lebih sering muncul setelah anjing melanggar larangan dibanding setelah ia patuh, begitu yang didapati Horowitz ([2009](https://doi.org/10.1016/j.beproc.2009.03.014)) pada 14 anjing yang ia amati. Tatapan itu justru lebih sering muncul saat pemiliknya memarahi. Pada anjing-anjing itu, tatapan bersalah menanggapi isyarat pemilik, dan tidak menunjukkan bahwa si anjing sadar telah berbuat salah.
+Ambil contoh, seekor anjing menunduk dengan mata memelas di samping sandal yang tergigit, dan pemiliknya langsung membaca rasa bersalah di sana. Tatapan itu tidak lebih sering muncul setelah anjing melanggar larangan dibanding setelah ia patuh, begitu yang didapati Horowitz (2009) pada 14 anjing yang ia amati. Tatapan itu justru lebih sering muncul saat pemiliknya memarahi. Pada anjing-anjing itu, tatapan bersalah menanggapi isyarat pemilik, dan tidak menunjukkan bahwa si anjing sadar telah berbuat salah.
 
-Ikatan dengan hewan peliharaan sendiri punya catatan yang lebih hangat. Para pemilik hewan peliharaan yang diteliti McConnell dan rekan-rekannya ([2011](https://doi.org/10.1037/a0024506)) lebih baik pada beberapa ukuran kesejahteraan, dan hewan itu berperan sebagai dukungan sosial bagi mereka. Yang diukur di sana adalah kepemilikan hewan; penelitian itu tidak menguji apakah memanusiakan hewan ikut berperan.
+Ikatan dengan hewan peliharaan sendiri punya catatan yang lebih hangat. Para pemilik hewan peliharaan yang diteliti McConnell dan rekan-rekannya (2011) lebih baik pada beberapa ukuran kesejahteraan, dan hewan itu berperan sebagai dukungan sosial bagi mereka. Yang diukur di sana adalah kepemilikan hewan; penelitian itu tidak menguji apakah memanusiakan hewan ikut berperan.
 
 ### Inti Pembahasan
 
@@ -32900,23 +32937,23 @@ Perjalanan arti itu terdengar ganjil untuk sebuah kata yang kini dipakai dalam p
 
 ### Pusat yang Berawal dari Ujung Runcing
 
-Kata ini merangkai *anthrōpos* dengan κέντρον (*kentron*), dan jejak tusukan tadi masih terbaca di kamus. [Wiktionary](https://en.wiktionary.org/wiki/%CE%BA%CE%AD%CE%BD%CF%84%CF%81%CE%BF%CE%BD) mencatatnya sebagai ujung yang tajam, tongkat runcing penusuk, juga sengat. Kata yang sama dipakai untuk kaki jangka yang ditancapkan diam di atas kertas, dan dalam geometri untuk pusat lingkaran.
+Kata ini merangkai *anthrōpos* dengan κέντρον (*kentron*), yang berarti ujung yang tajam, tongkat runcing penusuk, juga sengat. Kata yang sama dipakai untuk kaki jangka yang ditancapkan diam di atas kertas, dan dalam geometri untuk pusat lingkaran.
 
 Gerak tangan saat menggambar lingkaran dengan jangka memperlihatkan hubungan keduanya. Satu kaki menusuk dan tidak bergeser, kaki yang lain berputar mengelilinginya. Setiap titik pada garis lingkaran mendapat tempatnya dari jarak ke tusukan pertama itu. Gambar sederhana ini cocok untuk cara pandang yang sedang kita bicarakan, karena di dalamnya manusia menjadi kaki yang diam dan segala sesuatu diukur dari sana.
 
-Dalam bahasa Inggris, *anthropocentric* berarti menempatkan manusia di pusat dan mendahulukannya di atas pertimbangan lain apa pun. Kata bendanya, [*anthropocentrism*](https://en.wiktionary.org/wiki/anthropocentrism), baru tercatat sekitar tahun 1905 sampai 1910.
+Dalam bahasa Inggris, *anthropocentric* berarti menempatkan manusia di pusat dan mendahulukannya di atas pertimbangan lain apa pun. Kata bendanya, *anthropocentrism*, baru tercatat sekitar tahun 1905 sampai 1910.
 
 ### Manusia sebagai Ukuran
 
 Jauh sebelum istilah itu lahir, Protagoras membuka karyanya yang berjudul *Kebenaran* dengan sebuah kalimat yang kini dikenal sebagai fragmen 80B1 DK. Dalam parafrase bebas, kalimat itu menyebut manusia sebagai takaran bagi semua hal. Hal yang ada diukur olehnya sebagai ada, dan hal yang tidak ada diukur olehnya sebagai tidak ada.
 
-Kalimat sependek itu mudah dipinjam untuk keperluan apa saja. Entri [Stanford Encyclopedia of Philosophy tentang Protagoras](https://plato.stanford.edu/entries/protagoras/) mengingatkan bahwa maknanya masih diperdebatkan. Ia sering dibaca sebagai pijakan awal relativisme, dan pembacaan itu tidak menyangkut etika lingkungan. Jadi, kalau kalimat itu dikutip untuk membela kepentingan manusia atas alam, kutipan itu sudah berpindah rumah dari tempat asalnya.
+Kalimat sependek itu mudah dipinjam untuk keperluan apa saja. Maknanya masih diperdebatkan. Ia sering dibaca sebagai pijakan awal relativisme, dan pembacaan itu tidak menyangkut etika lingkungan. Jadi, kalau kalimat itu dikutip untuk membela kepentingan manusia atas alam, kutipan itu sudah berpindah rumah dari tempat asalnya.
 
 ### Kuat dan Lemah menurut Norton
 
-Di dalam etika lingkungan modern, antroposentrisme punya lebih dari satu kadar. Pada 1984 Bryan Norton membedakan antroposentrisme kuat dan antroposentrisme lemah dalam [sebuah artikel di jurnal *Environmental Ethics*](https://pdcnet.org/enviroethics/content/enviroethics_1984_0006_0002_0131_0148). Ia berpendapat bahwa versi yang lemah pun bisa menopang sebuah etika lingkungan.
+Di dalam etika lingkungan modern, antroposentrisme punya lebih dari satu kadar. Pada 1984 Bryan Norton membedakan antroposentrisme kuat dan antroposentrisme lemah dalam sebuah artikel di jurnal *Environmental Ethics*. Ia berpendapat bahwa versi yang lemah pun bisa menopang sebuah etika lingkungan.
 
-Ensiklopedia yang sama, dalam [entri etika lingkungan](https://plato.stanford.edu/entries/ethics-environmental/), juga menggambarkan antroposentrisme prudensial, yaitu merawat alam karena kesejahteraan manusia bergantung padanya.
+Ada pula antroposentrisme prudensial, yaitu merawat alam karena kesejahteraan manusia bergantung padanya.
 
 Misalnya, kamu hadir dalam rapat di balai desa tentang rencana bendungan yang kelak menenggelamkan sebuah lembah. Warga bergantian bertanya tentang ganti rugi, tentang sawah yang akan teraliri, tentang jalan yang dijanjikan, dan tidak ada pertanyaan yang menyinggung raja udang yang sering hinggap di batu sungai, atau pohon-pohon tua yang akarnya menahan tebing. Semua timbangan di ruangan itu berporos pada manusia.
 
@@ -32926,13 +32963,13 @@ Dengan nada prudensial, kamu cukup bertanya apa jadinya air sumur dan ikan tangk
 
 Sebagian filsuf ingin menggeser kaki jangka itu. Biosentrisme, yang dirumuskan Paul Taylor pada 1981 dan 1986, memandang setiap makhluk hidup memiliki kebaikannya sendiri sehingga layak dihormati. Taylor merumuskan sikap itu sebagai kewajiban manusia terhadap makhluk hidup, dan ia tidak memakai bahasa hak. Dari sudut ini, sebatang pohon tua punya kebaikannya sendiri sebelum ada orang yang menghitung kayunya. Ekosentrisme melebarkan lingkaran lebih jauh lagi dengan bersandar pada gagasan Leopold tentang komunitas tanah (1949).
 
-Istilah *speciesism*, atau spesiesisme, diciptakan Richard Ryder pada 1970-an untuk prasangka yang berpusat pada manusia, sejajar dengan rasisme. Peter Singer kemudian membuat istilah itu dikenal luas, dan istilah tersebut kini dibahas dalam [kajian tentang status moral hewan](https://plato.stanford.edu/entries/moral-animal/). Dari kacamata ini, hewan ikut mendapat tempat dalam pertimbangan, walau ia tidak bisa angkat bicara.
+Istilah *speciesism*, atau spesiesisme, diciptakan Richard Ryder pada 1970-an untuk prasangka yang berpusat pada manusia, sejajar dengan rasisme. Peter Singer kemudian membuat istilah itu dikenal luas. Dari kacamata ini, hewan ikut mendapat tempat dalam pertimbangan, walau ia tidak bisa angkat bicara.
 
 ### Akar Krisis dan Ekologi Dalam
 
-Akar sejarah krisis ekologis menjadi pokok [esai Lynn White Jr. di jurnal *Science*](https://doi.org/10.1126/science.155.3767.1203) pada 1967. Ia berpendapat bahwa sejumlah untaian pemikiran Yahudi-Kristen mendorong eksploitasi alam dengan menegaskan keunggulan manusia. Gagasan itu menjadi tesis yang ramai dibahas. Statusnya masih sebuah tesis, dan ia belum terbukti sebagai penyebab.
+Akar sejarah krisis ekologis menjadi pokok esai Lynn White Jr. di jurnal *Science* pada 1967. Ia berpendapat bahwa sejumlah untaian pemikiran Yahudi-Kristen mendorong eksploitasi alam dengan menegaskan keunggulan manusia. Gagasan itu menjadi tesis yang ramai dibahas. Statusnya masih sebuah tesis, dan ia belum terbukti sebagai penyebab.
 
-Pada 1973 Arne Naess [membedakan gerakan ekologi dangkal dan gerakan ekologi dalam](https://doi.org/10.1080/00201747308601682). Sepasang nama itu memberi kamu kata-kata untuk membedakan dua cara memandang alam. Dengan kata-kata itu, kamu bisa ikut menimbang kebutuhan manusia sambil bertanya tentang sungai dan hutan sendiri.
+Pada 1973 Arne Naess membedakan gerakan ekologi dangkal dan gerakan ekologi dalam. Sepasang nama itu memberi kamu kata-kata untuk membedakan dua cara memandang alam. Dengan kata-kata itu, kamu bisa ikut menimbang kebutuhan manusia sambil bertanya tentang sungai dan hutan sendiri.
 
 ### Yang Perlu Kamu Ingat
 
@@ -32953,33 +32990,33 @@ Untuk kemiripan itu ada sebuah kata Yunani.
 
 ### Rupa yang Menyerupai Manusia
 
-Kata antropoid berasal dari ἀνθρωποειδής (*anthrōpoeidēs*), gabungan *anthrōpos* dengan akhiran *-eidēs* yang berarti serupa dalam bentuk. Dalam bahasa Inggris kata ini punya dua pemakaian menurut [Wiktionary](https://en.wiktionary.org/wiki/anthropoid), untuk sesuatu yang menyerupai manusia dan untuk seekor kera. Kedua arti itu bisa berlaku pada makhluk yang sama, karena orangutan yang tampak serupa manusia memang seekor kera.
+Kata antropoid berasal dari ἀνθρωποειδής (*anthrōpoeidēs*), gabungan *anthrōpos* dengan akhiran *-eidēs* yang berarti serupa dalam bentuk. Dalam bahasa Inggris kata ini punya dua pemakaian, untuk sesuatu yang menyerupai manusia dan untuk seekor kera. Kedua arti itu bisa berlaku pada makhluk yang sama, karena orangutan yang tampak serupa manusia memang seekor kera.
 
 ### Kera, Monyet, dan Tempat Manusia
 
-Dalam ilmu primata, antropoid adalah nama sebuah kelompok, dan kelompok ini punya dua nama. Anthropoidea dan Simiiformes menunjuk himpunan hewan yang sama, yang kini ditempatkan sebagai infraordo di dalam primata haplorhini. Skema yang lebih tua menjadikan Anthropoidea sebuah subordo yang berhadapan dengan prosimian. Nama mana yang lebih berhak didahulukan masih diperdebatkan para ahli, seperti dirangkum [artikel Wikipedia tentang simian](https://en.wikipedia.org/wiki/Simiiformes).
+Dalam ilmu primata, antropoid adalah nama sebuah kelompok, dan kelompok ini punya dua nama. Anthropoidea dan Simiiformes menunjuk himpunan hewan yang sama, yang kini ditempatkan sebagai infraordo di dalam primata haplorhini. Skema yang lebih tua menjadikan Anthropoidea sebuah subordo yang berhadapan dengan prosimian. Nama mana yang lebih berhak didahulukan masih diperdebatkan para ahli.
 
-Para simian terbagi menjadi dua cabang. Monyet Dunia Baru berada dalam Platyrrhini, sementara monyet Dunia Lama dan kera berkumpul dalam Catarrhini. Di antara kera, [owa atau gibon](https://en.wikipedia.org/wiki/Gibbon) tergolong kera kecil. Kera besar terdiri atas simpanse, gorila, orangutan, dan manusia. Orangutan dan kamu yang sedang membaca halaman ini sama-sama kera besar, sama-sama anggota Hominoidea, dan tidak ada anak tangga yang menaruh salah satunya di puncak.
+Para simian terbagi menjadi dua cabang. Monyet Dunia Baru berada dalam Platyrrhini, sementara monyet Dunia Lama dan kera berkumpul dalam Catarrhini. Di antara kera, owa atau gibon tergolong kera kecil. Kera besar terdiri atas simpanse, gorila, orangutan, dan manusia. Orangutan dan kamu yang sedang membaca halaman ini sama-sama kera besar, sama-sama anggota Hominoidea, dan tidak ada anak tangga yang menaruh salah satunya di puncak.
 
 Tarsius ikut menggeser garis lama itu. Hewan ini ditempatkan bersama simian dalam Haplorhini, sehingga kata prosimian tidak lagi bisa dipakai sebagai lawan kata antropoid.
 
 ### Angka di Balik Kemiripan Genetik
 
-Genom simpanse dibandingkan dengan genom manusia dalam [makalah urutan awal genom simpanse di Nature](https://www.nature.com/articles/nature04072) pada 2005. Perbedaan pada satu huruf DNA rata-rata sekitar 1,23 persen, dan yang sudah tetap pada tiap spesies 1,06 persen atau kurang. Potongan DNA yang tersisip atau hilang menambah sekitar 1,5 persen urutan yang khas bagi masing-masing garis keturunan.
+Genom simpanse dibandingkan dengan genom manusia dalam makalah urutan awal genom simpanse di *Nature* pada 2005. Perbedaan pada satu huruf DNA rata-rata sekitar 1,23 persen, dan yang sudah tetap pada tiap spesies 1,06 persen atau kurang. Potongan DNA yang tersisip atau hilang menambah sekitar 1,5 persen urutan yang khas bagi masing-masing garis keturunan.
 
-Simpanse adalah kerabat terdekat manusia yang masih hidup, sebut siaran berita [Broad Institute](https://broadinstitute.org/news/comparison-human-and-chimpanzee-genomes-reveals-striking-similarities-and-differences) pada tahun yang sama, yang meringkas hasil itu menjadi dua angka. Pada urutan yang bisa dibandingkan langsung, kedua genom hampir 99 persen identik. Bila sisipan dan potongan yang hilang ikut dihitung, angkanya turun menjadi sekitar 96 persen. Kedua garis keturunan berpisah kira-kira 6 juta tahun lalu. Dua angka persentase itu sama-sama sahih karena hasilnya bergantung pada cara menghitung. Jadi setiap kali kamu membaca klaim kemiripan genetik dalam persen, tanyakan dulu apa yang dihitung.
+Simpanse adalah kerabat terdekat manusia yang masih hidup, dan hasil itu bisa diringkas menjadi dua angka. Pada urutan yang bisa dibandingkan langsung, kedua genom hampir 99 persen identik. Bila sisipan dan potongan yang hilang ikut dihitung, angkanya turun menjadi sekitar 96 persen. Kedua garis keturunan berpisah kira-kira 6 juta tahun lalu. Dua angka persentase itu sama-sama sahih karena hasilnya bergantung pada cara menghitung. Jadi setiap kali kamu membaca klaim kemiripan genetik dalam persen, tanyakan dulu apa yang dihitung.
 
-Perbedaan lain terlihat pada kromosom. Manusia punya 23 pasang kromosom, sedangkan kera besar lainnya punya 24 pasang, dan owa memiliki jumlah yang berbeda lagi. Kromosom 2 manusia terbentuk dari penyatuan dua kromosom leluhur kera, sebagaimana dijelaskan dalam [analisis kromosom 2 dan 4 di genome.gov pada 2005](https://genome.gov/13514624/2005-release-scientists-analyze-chromosomes-2-and-4).
+Perbedaan lain terlihat pada kromosom. Manusia punya 23 pasang kromosom, sedangkan kera besar lainnya punya 24 pasang, dan owa memiliki jumlah yang berbeda lagi. Kromosom 2 manusia terbentuk dari penyatuan dua kromosom leluhur kera.
 
 ### Kebiasaan yang Berbeda di Tiap Komunitas Simpanse
 
-Kemiripan juga bisa dicari dalam perilaku. Data tujuh penelitian jangka panjang tentang simpanse, dengan total 151 tahun pengamatan, digabungkan Whiten dan rekan-rekannya pada 1999. Di dalamnya mereka menemukan 39 pola perilaku yang lazim di sebagian komunitas dan tidak muncul di komunitas lain. Judul makalahnya, [Cultures in chimpanzees](https://www.nature.com/articles/21415), memakai kata budaya untuk kebiasaan semacam itu.
+Kemiripan juga bisa dicari dalam perilaku. Data tujuh penelitian jangka panjang tentang simpanse, dengan total 151 tahun pengamatan, digabungkan Whiten dan rekan-rekannya pada 1999. Di dalamnya mereka menemukan 39 pola perilaku yang lazim di sebagian komunitas dan tidak muncul di komunitas lain. Judul makalahnya, *Cultures in chimpanzees*, memakai kata budaya untuk kebiasaan semacam itu.
 
-Pengamatan yang lebih sunyi menyangkut sebuah kelompok yang merawat seekor simpanse betina tua yang sedang sekarat, seperti digambarkan Anderson, Gillies, dan Lock (2010) dalam [Pan thanatology](https://stir.ac.uk/research/hub/publication/812371). Anak perempuannya tetap tinggal sepanjang malam, dan sesudahnya kelompok itu menghindari tempat tersebut. Para penulisnya menegaskan bahwa mereka tidak melihat simbol atau upacara apa pun seputar kematian. Yang tercatat adalah perawatan, kehadiran, dan jarak yang dijaga sesudahnya, dan itu sudah cukup untuk membuat kamu berhenti sejenak.
+Pengamatan yang lebih sunyi dari Anderson, Gillies, dan Lock (2010) menyangkut sebuah kelompok yang merawat seekor simpanse betina tua yang sedang sekarat. Anak perempuannya tetap tinggal sepanjang malam, dan sesudahnya kelompok itu menghindari tempat tersebut. Para penulisnya menegaskan bahwa mereka tidak melihat simbol atau upacara apa pun seputar kematian. Yang tercatat adalah perawatan, kehadiran, dan jarak yang dijaga sesudahnya, dan itu sudah cukup untuk membuat kamu berhenti sejenak.
 
 ### Paleoantropologi Membaca Tulang dan Jejak
 
-Satu turunan lagi menarik *anthrōpos* ke masa yang jauh lebih tua. Paleoantropologi menggabungkan παλαιός (*palaios*), yang [berarti tua](https://en.wiktionary.org/wiki/%CF%80%CE%B1%CE%BB%CE%B1%CE%B9%CF%8C%CF%82), dengan *anthrōpos* dan *-logia*. Bidang ini adalah cabang paleontologi sekaligus antropologi yang merekonstruksi evolusi manusia dari fosil tulang, jejak kaki, alat batu, dan situs tempat semua itu ditemukan, menurut [artikel Wikipedia tentang paleoantropologi](https://en.wikipedia.org/wiki/Paleoanthropology).
+Satu turunan lagi menarik *anthrōpos* ke masa yang jauh lebih tua. Paleoantropologi menggabungkan παλαιός (*palaios*), yang berarti tua, dengan *anthrōpos* dan *-logia*. Bidang ini adalah cabang paleontologi sekaligus antropologi yang merekonstruksi evolusi manusia dari fosil tulang, jejak kaki, alat batu, dan situs tempat semua itu ditemukan.
 
 Bahan bakunya diam, maka ilmunya meminjam dari banyak arah. Paleoantropologi bersandar pada primatologi, antropologi biologis dan budaya, dan makin lama makin banyak pada genetika.
 
@@ -33002,19 +33039,19 @@ Lapisan batuan bisa dibaca seperti halaman buku. Di lapisan bawah, mungkin hanya
 
 ### Kala Baru yang Dinamai dari Manusia
 
-Antroposen dirakit dari dua bagian. Di depan berdiri *anthrōpos*, manusia. Di belakang ada akhiran *-sen* (dalam bahasa Inggris *-cene*) yang berasal dari καινός (*kainos*), artinya baru. Akhiran ini, seperti dicatat [Wiktionary](https://en.wiktionary.org/wiki/-cene), menandai pembagian Kenozoikum, dan Antroposen sengaja dibentuk mengikuti pola nama kala yang sudah ada, yaitu Holosen dan Pleistosen.
+Antroposen dirakit dari dua bagian. Di depan berdiri *anthrōpos*, manusia. Di belakang ada akhiran *-sen* (dalam bahasa Inggris *-cene*) yang berasal dari καινός (*kainos*), artinya baru. Akhiran ini menandai pembagian Kenozoikum, dan Antroposen sengaja dibentuk mengikuti pola nama kala yang sudah ada, yaitu Holosen dan Pleistosen.
 
-Holosen adalah kala yang secara resmi masih kita tempati. Kala ini dimulai sekitar 11.700 tahun sebelum tahun 2000 Masehi, dan [batas awalnya](https://stratigraphy.org/gssps/files/holocene.pdf) ditetapkan pada inti es NGRIP dari Greenland. Dalam pembagian yang lebih halus, kita kini hidup di Zaman Meghalaya dari Holosen.
+Holosen adalah kala yang secara resmi masih kita tempati. Kala ini dimulai sekitar 11.700 tahun sebelum tahun 2000 Masehi, dan batas awalnya ditetapkan pada inti es NGRIP dari Greenland. Dalam pembagian yang lebih halus, kita kini hidup di Zaman Meghalaya dari Holosen.
 
-Gagasan menambah satu kala lagi ditulis Paul Crutzen dan Eugene Stoermer dalam [The Anthropocene](https://mpic.de/3865097/the-anthropocene), terbit di Global Change Newsletter nomor 41 pada Mei 2000. Mereka menawarkan akhir abad ke-18 sebagai titik mula, mengacu pada catatan inti es tentang gas rumah kaca yang mulai naik, sambil mengakui bahwa pilihan itu agak arbitrer. Dua tahun kemudian Crutzen menegaskan lagi gagasannya di jurnal Nature lewat [Geology of mankind](https://doi.org/10.1038/415023a).
+Gagasan menambah satu kala lagi ditulis Paul Crutzen dan Eugene Stoermer dalam *The Anthropocene*, terbit di Global Change Newsletter nomor 41 pada Mei 2000. Mereka menawarkan akhir abad ke-18 sebagai titik mula, mengacu pada catatan inti es tentang gas rumah kaca yang mulai naik, sambil mengakui bahwa pilihan itu agak arbitrer. Dua tahun kemudian Crutzen menegaskan lagi gagasannya di jurnal Nature lewat *Geology of mankind*.
 
 ### Mencari Garis Awal di Batuan
 
-Memberi nama ternyata baru langkah pertama. Usulan titik awalnya beragam, mulai dari munculnya pertanian, Revolusi Industri sekitar tahun 1780, sampai pertengahan abad ke-20. [Kelompok kerja Antroposen](https://quaternary.stratigraphy.org/working-groups/anthropocene) di bawah Subkomisi Stratigrafi Kuarter memilih yang terakhir, dengan plutonium dari uji coba nuklir sebagai penanda, dan laporan formalnya meletakkan dasar kala itu pada tahun 1952.
+Memberi nama ternyata baru langkah pertama. Usulan titik awalnya beragam, mulai dari munculnya pertanian, Revolusi Industri sekitar tahun 1780, sampai pertengahan abad ke-20. Kelompok kerja Antroposen di bawah Subkomisi Stratigrafi Kuarter memilih yang terakhir, dengan plutonium dari uji coba nuklir sebagai penanda, dan laporan formalnya meletakkan dasar kala itu pada tahun 1952.
 
 Kelompok kerja itu juga memberi suara mengikat, dan hasilnya diumumkan pada 21 Mei 2019, dengan 29 suara setuju dan 4 menolak. Pada Juli 2023 kelompok itu menunjuk Danau Crawford di Ontario sebagai lokasi rujukan yang mereka usulkan.
 
-Usulan itu kandas. Pada Maret 2024 Subkomisi Stratigrafi Kuarter memungut suara dan menolak Antroposen sebagai kala formal, lalu IUGS dan ICS menyetujui hasil itu dalam [pernyataan bersama](https://stratigraphy.org/news/152). Ketua subkomisi sendiri mempersoalkan pemungutan suara tersebut. Hasilnya, di atas kertas kita tetap hidup di Holosen, sementara kata Antroposen terus dipakai untuk menyebut pengaruh manusia pada sistem Bumi.
+Usulan itu kandas. Pada Maret 2024 Subkomisi Stratigrafi Kuarter memungut suara dan menolak Antroposen sebagai kala formal, lalu IUGS dan ICS menyetujui hasil itu dalam pernyataan bersama. Ketua subkomisi sendiri mempersoalkan pemungutan suara tersebut. Hasilnya, di atas kertas kita tetap hidup di Holosen, sementara kata Antroposen terus dipakai untuk menyebut pengaruh manusia pada sistem Bumi.
 
 Perjalanan istilah itu terangkum dalam empat titik waktu berikut.
 
@@ -33031,19 +33068,19 @@ timeline
 
 ### Lapisan yang Sedang Kita Tulis
 
-Lepas dari soal status resmi, beberapa angka tentang Bumi hari ini bisa dibaca langsung. Rata-rata tahunan karbon dioksida di atmosfer global mencapai 422,8 ppm pada 2024, menurut data NOAA yang dirangkum [Climate.gov](https://climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide). Inti es menunjukkan kadarnya tidak pernah melewati 300 ppm selama 800.000 tahun terakhir dan berada di sekitar 280 ppm sebelum Revolusi Industri.
+Lepas dari soal status resmi, beberapa angka tentang Bumi hari ini bisa dibaca langsung. Rata-rata tahunan karbon dioksida di atmosfer global mencapai 422,8 ppm pada 2024. Inti es menunjukkan kadarnya tidak pernah melewati 300 ppm selama 800.000 tahun terakhir dan berada di sekitar 280 ppm sebelum Revolusi Industri.
 
-Butiran plastik, yang mungkin kelak ikut terkunci di lapisan batu teratas, sampai ke tempat yang jauh dari pabrik. Kesebelas sampel salju yang diambil Napper dan rekan (2020) dari Gunung Everest mengandung mikroplastik, dengan kadar tertinggi di *base camp* dan sebagian di ketinggian 8.440 meter, seperti diliput [Science News](https://sciencenews.org/article/plastics-remote-places-microplastics-earth-mount-everest).
+Butiran plastik, yang mungkin kelak ikut terkunci di lapisan batu teratas, sampai ke tempat yang jauh dari pabrik. Kesebelas sampel salju yang diambil Napper dan rekan (2020) dari Gunung Everest mengandung mikroplastik, dengan kadar tertinggi di *base camp* dan sebagian di ketinggian 8.440 meter.
 
 ### Spesies yang Hilang dan Batas Suhu
 
-Hilangnya spesies vertebrata selama satu abad terakhir mencapai hingga 100 kali laju latar yang dihitung secara konservatif, menurut perbandingan Ceballos dan rekan (2015) dalam [kajian mereka](https://mahb.stanford.edu/wp-content/uploads/2015/07/2015_Ceballos-Ehrlich-Barnosky-Accelerated-Mass-Extinction.pdf). Dari perbandingan itulah mereka menyimpulkan bahwa kepunahan massal keenam sedang berlangsung.
+Ceballos dan rekan (2015) membandingkan hilangnya spesies vertebrata selama satu abad terakhir dengan laju latar yang dihitung secara konservatif, dan hilangnya spesies itu mencapai hingga 100 kali laju latar tersebut. Dari perbandingan itulah mereka menyimpulkan bahwa kepunahan massal keenam sedang berlangsung.
 
-Di meja perundingan, angka yang dikejar adalah suhu. [Persetujuan Paris](https://unfccc.int/process-and-meetings/the-paris-agreement), yang diadopsi pada 12 Desember 2015, menargetkan pemanasan global tetap jauh di bawah 2 °C di atas tingkat praindustri dan berupaya membatasinya pada 1,5 °C.
+Di meja perundingan, angka yang dikejar adalah suhu. Persetujuan Paris, yang diadopsi pada 12 Desember 2015, menargetkan pemanasan global tetap jauh di bawah 2 °C di atas tingkat praindustri dan berupaya membatasinya pada 1,5 °C.
 
 ### Ketika Perubahan Disebut Antropogenik
 
-Dari akar yang sama lahir kata sifat *antropogenik*. Kata ini, menurut [EarthWord dari USGS](https://www.usgs.gov/news/earthword-anthropogenic), menunjuk pada perubahan lingkungan yang disebabkan atau dipengaruhi manusia, baik secara langsung maupun tidak langsung. Bagian *anthropo-* menunjuk pada umat manusia, sedangkan *-genic* berkaitan dengan penciptaan. Contohnya antara lain spesies pendatang seperti ikan *snakehead* dan ular piton Burma.
+Dari akar yang sama lahir kata sifat *antropogenik*. Kata ini menunjuk pada perubahan lingkungan yang disebabkan atau dipengaruhi manusia, baik secara langsung maupun tidak langsung. Bagian *anthropo-* menunjuk pada umat manusia, sedangkan *-genic* berkaitan dengan penciptaan. Contohnya antara lain spesies pendatang seperti ikan *snakehead* dan ular piton Burma.
 
 Dua kata ini saling melengkapi. Antroposen mencoba menamai sebuah rentang waktu, sedangkan antropogenik menamai asal sebuah perubahan, entah ikan yang dibawa ke perairan baru entah perubahan lain yang bermula dari tangan manusia.
 
@@ -33066,13 +33103,13 @@ Meja seperti itu terlalu rendah bagi karyawan yang jangkung, yang lututnya membe
 
 ### Asal Nama Antropometri
 
-Kata *anthropometry* tercatat sejak 1839 dan masuk ke bahasa Inggris lewat bahasa Prancis *anthropométrie*, seperti dicatat [Wiktionary](https://en.wiktionary.org/wiki/anthropometry). Ia memadukan *anthrōpos* dengan μέτρον (*metron*), yang berarti ukuran, sehingga namanya sudah merangkum isinya sebagai ukuran manusia. Antropometri adalah pengukuran tubuh manusia untuk menemukan rentang dan rata-rata ukurannya, dan antropologi ragawi, epidemiologi, serta ergonomi sama-sama memakainya. Alatnya antara lain pita ukur, antropometer, dan pemindai tubuh tiga dimensi.
+Kata *anthropometry* tercatat sejak 1839 dan masuk ke bahasa Inggris lewat bahasa Prancis *anthropométrie*. Ia memadukan *anthrōpos* dengan μέτρον (*metron*), yang berarti ukuran, sehingga namanya sudah merangkum isinya sebagai ukuran manusia. Antropometri adalah pengukuran tubuh manusia untuk menemukan rentang dan rata-rata ukurannya, dan antropologi ragawi, epidemiologi, serta ergonomi sama-sama memakainya. Alatnya antara lain pita ukur, antropometer, dan pemindai tubuh tiga dimensi.
 
 Sejarah ilmu ini juga mencatat upaya mengaitkan ukuran tubuh dengan ras dan sifat kejiwaan, sebuah babak yang pantas diingat setiap kali angka tubuh dibaca.
 
 ### Ukuran Statis dan Ukuran Dinamis
 
-Ukuran tubuh bisa dibagi ke dalam dua kelompok, seperti dalam catatan kuliah ergonomi dari [Cornell University](https://ergo.human.cornell.edu/DEA3250Flipbook/DEA3250notes/anthropometry.html). Ukuran statis, yang disebut juga struktural, adalah jarak antara pusat-pusat sendi pada tubuh yang sedang diam dan tanpa pakaian. Ukuran dinamis, atau fungsional, diambil ketika tubuh bergerak atau bekerja. Ke dalamnya masuk jangkauan, ruang bebas, dan volume. Contoh ruang bebas dalam catatan itu terasa akrab, yaitu lebar pintu yang cukup bagi dua orang yang berpapasan.
+Ukuran tubuh bisa dibagi ke dalam dua kelompok. Ukuran statis, yang disebut juga struktural, adalah jarak antara pusat-pusat sendi pada tubuh yang sedang diam dan tanpa pakaian. Ukuran dinamis, atau fungsional, diambil ketika tubuh bergerak atau bekerja. Ke dalamnya masuk jangkauan, ruang bebas, dan volume. Contoh ruang bebas yang terasa akrab adalah lebar pintu yang cukup bagi dua orang yang berpapasan.
 
 Jarak dari sendi bahu ke sendi sikumu saat kamu duduk diam adalah ukuran statis. Seberapa jauh tanganmu bisa meraih map di ujung meja tanpa bangkit dari kursi adalah ukuran dinamis. Ukuran statis mirip sebuah potret, sedangkan ukuran dinamis lebih dekat ke rekaman video tentang tubuh yang sama. Orang bekerja sambil bergerak, jadi meja yang ramah memperhitungkan keduanya.
 
@@ -33080,23 +33117,23 @@ Jarak dari sendi bahu ke sendi sikumu saat kamu duduk diam adalah ukuran statis.
 
 Ukuran tubuh pernah pula dipakai untuk mengenali pelaku kejahatan. Alphonse Bertillon menerbitkan metode identifikasinya pada 1879. Ia mengandalkan lima ukuran, berupa panjang dan lebar kepala, jari tengah, kaki kiri, serta lengan bawah. Pada 1883 metode itu untuk pertama kalinya berhasil mengenali seorang penjahat.
 
-Cara ini tercatat sebagai metode ilmiah identifikasi kriminal pertama yang dipakai secara luas, menurut situs [History of Information](https://www.historyofinformation.com/detail.php?id=521). Bagi kamu yang terbiasa dengan kartu identitas berfoto, gagasan itu terasa ganjil sekaligus cerdik. Seseorang dikenali dari lima angka yang dibawa tubuhnya sendiri.
+Cara ini tercatat sebagai metode ilmiah identifikasi kriminal pertama yang dipakai secara luas. Bagi kamu yang terbiasa dengan kartu identitas berfoto, gagasan itu terasa ganjil sekaligus cerdik. Seseorang dikenali dari lima angka yang dibawa tubuhnya sendiri.
 
 ### Quetelet dan Lahirnya Indeks Massa Tubuh
 
-Gagasan tentang rata-rata tubuh punya sejarah yang panjang. Dalam bukunya tahun 1835, Adolphe Quetelet melukiskan sosok "manusia rata-rata". Di sebuah catatan kaki ia membandingkan dua belas orang pendek dan dua belas orang tinggi dari tiap jenis kelamin, lalu mendapati berat badan kira-kira sebanding dengan kuadrat tinggi badan. Jejak gagasan ini ditelusuri Eknoyan dalam [Nephrology Dialysis Transplantation](https://doi.org/10.1093/ndt/gfm517).
+Gagasan tentang rata-rata tubuh punya sejarah yang panjang. Dalam bukunya tahun 1835, Adolphe Quetelet melukiskan sosok "manusia rata-rata". Di sebuah catatan kaki ia membandingkan dua belas orang pendek dan dua belas orang tinggi dari tiap jenis kelamin, lalu mendapati berat badan kira-kira sebanding dengan kuadrat tinggi badan.
 
-Perbandingan itu kelak dinamai indeks massa tubuh atau IMT, yaitu berat dalam kilogram dibagi kuadrat tinggi dalam meter. [CDC](https://www.cdc.gov/bmi/about/index.html) menyebut IMT sebagai alat penyaring yang cepat dan murah, dan mengingatkan bahwa IMT tidak mengukur lemak tubuh secara langsung. Satu angka sederhana dari catatan kaki abad kesembilan belas kini dipakai untuk menyaring, dan sifatnya sebagai penyaring itulah yang perlu kamu ingat saat membacanya.
+Perbandingan itu kelak dinamai indeks massa tubuh atau IMT, yaitu berat dalam kilogram dibagi kuadrat tinggi dalam meter. IMT adalah alat penyaring yang cepat dan murah, dan tidak mengukur lemak tubuh secara langsung. Satu angka sederhana dari catatan kaki abad kesembilan belas kini dipakai untuk menyaring, dan sifatnya sebagai penyaring itulah yang perlu kamu ingat saat membacanya.
 
 ### Persentil dan Pakaian Antariksa NASA
 
 Satu jalan keluar dari jebakan rata-rata adalah merancang untuk sebuah rentang. NASA lama mensyaratkan perangkat kerasnya muat bagi orang yang ukurannya berada di antara persentil ke-5 dan ke-95, artinya lima persen ukuran terkecil dan lima persen ukuran terbesar dibiarkan di luar hitungan.
 
-Belakangan, banyak dimensi tubuh awak NASA didapati jatuh di luar rentang tersebut, sebagaimana tertulis dalam dokumen [Anthropometry IMEA 2024-b](https://ntrs.nasa.gov/api/citations/20240009834/downloads/Anthropometry%20IMEA%202024-b.pdf) di server laporan teknis NASA. Karena itu pakaian antariksa harus pas untuk populasi awak yang sesungguhnya. Meja yang tinggi dan rendahnya bisa diatur memberi tempat bagi pemakai yang jangkung maupun yang lebih pendek.
+Belakangan, banyak dimensi tubuh awak NASA didapati jatuh di luar rentang tersebut. Karena itu pakaian antariksa harus pas untuk populasi awak yang sesungguhnya. Meja yang tinggi dan rendahnya bisa diatur memberi tempat bagi pemakai yang jangkung maupun yang lebih pendek.
 
 ### Tinggi Badan yang Dibaca dari Tulang
 
-Ukuran tubuh juga dibaca ketika tubuh tinggal kerangka. Ahli antropologi forensik membantu memperkirakan jenis kelamin, tinggi badan, usia, dan asal-usul leluhur seseorang dari tulang-tulangnya, seperti dirangkum artikel [Forensic anthropology](https://en.wikipedia.org/wiki/Forensic_anthropology) di Wikipedia. Tinggi badan, misalnya, dapat diperkirakan dari tulang-tulang panjang.
+Ukuran tubuh juga dibaca ketika tubuh tinggal kerangka. Ahli antropologi forensik membantu memperkirakan jenis kelamin, tinggi badan, usia, dan asal-usul leluhur seseorang dari tulang-tulangnya. Tinggi badan, misalnya, dapat diperkirakan dari tulang-tulang panjang.
 
 Di ruang kerja seperti ini, angka tubuh berganti peran. Angka yang biasa dipakai untuk merancang benda kini menjadi petunjuk tentang siapa seseorang semasa hidupnya.
 
@@ -33117,13 +33154,13 @@ Setiap hari kamu memanggil orang dan dipanggil dengan nama, jarang sambil bertan
 
 ### Ilmu yang Menekuni Nama Orang
 
-Kajian tentang nama diri manusia disebut antroponimi. Kata ini dirangkai dari *anthrōpos* dan akhiran *-onymia*, yang berakar pada ὄνομα (*onoma*), "nama". Menurut [Wiktionary](https://en.wiktionary.org/wiki/anthroponymy), bentuk Inggris *anthroponym* baru tercatat pada 1955, sehingga istilahnya tergolong muda dibanding kebiasaan memberi nama yang ia pelajari.
+Kajian tentang nama diri manusia disebut antroponimi. Kata ini dirangkai dari *anthrōpos* dan akhiran *-onymia*, yang berakar pada ὄνομα (*onoma*), "nama". Bentuk Inggris *anthroponym* baru tercatat pada 1955, sehingga istilahnya tergolong muda dibanding kebiasaan memberi nama yang ia pelajari.
 
 Pertanyaan pokoknya terdengar ringkas, yaitu apa yang tersimpan di balik sebuah nama, dan jawabannya bisa sangat panjang.
 
 ### Empat Asal Nama Keluarga
 
-Nama keluarga belum lazim di Eropa sebelum Abad Pertengahan. [Panduan riset Library of Congress](https://guides.loc.gov/surnames) memetakan empat asal nama belakang, dan ilmu tentang sejarah dan asal-usul nama orang disebut onomastika.
+Nama keluarga belum lazim di Eropa sebelum Abad Pertengahan. Asal nama belakang bisa dipetakan ke dalam empat golongan, dan ilmu tentang sejarah dan asal-usul nama orang disebut onomastika.
 
 Sumber pertama adalah pekerjaan, seperti pada Miller, Smith, dan Tailor. Kata *smith* dalam bahasa Inggris berarti perajin logam, turunan dari bahasa Inggris Kuno *smiþ*. Baker menunjuk tukang roti, atau pemilik oven bersama.
 
@@ -33137,32 +33174,32 @@ Coba ingat nama belakang teman, penulis, atau pemain bola berbahasa Inggris yang
 
 ### Islandia dan Nama yang Berganti Tiap Generasi
 
-Islandia menjaga pola terakhir itu tetap hidup. Seorang anak di sana menerima nama belakang dari nama ayahnya dalam bentuk genitif, ditambah *-son* untuk anak laki-laki atau *-dóttir* untuk anak perempuan. Dalam sebagian kasus nama ibu yang dipakai sebagai dasar. Aturannya dijelaskan oleh lembaga registri negeri itu, [Þjóðskrá](https://skra.is/english/people/names/namegiving). Karena nama orang tua menjadi dasarnya, nama belakang di sana bisa berbeda dari satu generasi ke generasi berikutnya.
+Islandia menjaga pola terakhir itu tetap hidup. Seorang anak di sana menerima nama belakang dari nama ayahnya dalam bentuk genitif, ditambah *-son* untuk anak laki-laki atau *-dóttir* untuk anak perempuan. Dalam sebagian kasus nama ibu yang dipakai sebagai dasar. Karena nama orang tua menjadi dasarnya, nama belakang di sana bisa berbeda dari satu generasi ke generasi berikutnya.
 
-Masyarakat Minangkabau mengikuti logika lain yang juga berpusat pada keluarga. Mereka [menarik garis keturunan lewat ibu](https://en.wikipedia.org/wiki/Minangkabau_people), dan dari ibu pula seorang anak mewarisi klannya. Aturan ini mengatur garis keturunan dan keanggotaan klan, dan nama diri si anak tidak ikut diubah olehnya.
+Masyarakat Minangkabau mengikuti logika lain yang juga berpusat pada keluarga. Mereka menarik garis keturunan lewat ibu, dan dari ibu pula seorang anak mewarisi klannya. Aturan ini mengatur garis keturunan dan keanggotaan klan, dan nama diri si anak tidak ikut diubah olehnya.
 
 ### Ketika Orang Tua Dipanggil dengan Nama Anaknya
 
-Kebiasaan menyapa orang tua lewat nama anaknya disebut [teknonimi](https://en.wikipedia.org/wiki/Teknonymy). Istilahnya diperkenalkan Edward Burnett Tylor pada 1889, dari *téknon* (anak) dan *onoma* (nama).
+Kebiasaan menyapa orang tua lewat nama anaknya disebut teknonimi. Istilahnya diperkenalkan Edward Burnett Tylor pada 1889, dari *téknon* (anak) dan *onoma* (nama).
 
 Contohnya, setelah seorang bayi lahir, tetangga barangkali mulai memanggil ibunya "Ibu" disusul nama si bayi, dan nama sang ibu sendiri pelan-pelan jarang terdengar. Di sini sebuah nama mendapat tugas baru tanpa diubah satu huruf pun, karena nama si anak kini ikut menandai siapa orang tuanya.
 
 ### Doa dan Kemuliaan yang Tersimpan dalam Nama
 
-Sebagian nama membawa makna yang jauh lebih tua dari pemakainya. Nama Ibrani [Yohanan](https://en.wiktionary.org/wiki/%D7%99%D7%95%D7%97%D7%A0%D7%9F) berarti "Tuhan bermurah hati", sebuah syukur yang diucapkan setiap kali seseorang memanggilnya. [Robert](https://en.wiktionary.org/wiki/Robert) berasal dari nama Jermanik yang kurang lebih berarti "kemuliaan yang bersinar". Arti seperti itu memberi sebuah nama bobot yang melampaui bunyinya, meski pemakainya hari ini belum tentu memikirkannya.
+Sebagian nama membawa makna yang jauh lebih tua dari pemakainya. Nama Ibrani Yohanan berarti "Tuhan bermurah hati", sebuah syukur yang diucapkan setiap kali seseorang memanggilnya. Robert berasal dari nama Jermanik yang kurang lebih berarti "kemuliaan yang bersinar". Arti seperti itu memberi sebuah nama bobot yang melampaui bunyinya, meski pemakainya hari ini belum tentu memikirkannya.
 
 Coba cari arti namamu sendiri, atau nama orang-orang terdekatmu. Bisa jadi ada syukur atau pujian lama yang tersimpan di dalamnya.
 
 ### Satu Nama di Tanah Air
 
-[Sulistyo Basuki dari UIN Syarif Hidayatullah Jakarta](https://uinjkt.ac.id/id/mungkinkah-negara-mengatur-penentuan-nama) mencatat bahwa Permendagri Nomor 73 Tahun 2022 meminta nama sekurang-kurangnya dua kata, sementara beberapa suku bangsa di Indonesia terbiasa memakai satu nama. Ia memberi contoh nama tunggal Jawa seperti Respati, Tumpak, dan Gludug untuk laki-laki, serta Bawon, Demirah, dan Desimah untuk perempuan.
+Permendagri Nomor 73 Tahun 2022 meminta nama sekurang-kurangnya dua kata, sementara beberapa suku bangsa di Indonesia terbiasa memakai satu nama. Nama tunggal Jawa misalnya Respati, Tumpak, dan Gludug untuk laki-laki, serta Bawon, Demirah, dan Desimah untuk perempuan.
 
 Bagi pemiliknya, satu kata itu sudah lengkap. Nama satu kata dan nama dua kata yang diminta aturan tadi sama-sama nama yang utuh, hanya lahir dari kebiasaan yang berbeda.
 
 ### Gagasan Utama
 
 - Antroponimi, dari *anthrōpos* dan *onoma*, mengkaji nama diri manusia, dan istilah Inggrisnya baru tercatat pada 1955.
-- Library of Congress memetakan empat asal nama keluarga (pekerjaan, julukan, tempat tinggal, dan nama ayah), sedangkan Islandia masih menurunkan nama belakang dari nama ayah, dalam sebagian kasus ibu.
+- Asal nama keluarga bisa dipetakan ke dalam empat golongan (pekerjaan, julukan, tempat tinggal, dan nama ayah), sedangkan Islandia masih menurunkan nama belakang dari nama ayah, dalam sebagian kasus ibu.
 - Teknonimi memanggil orang tua lewat nama anaknya, Yohanan dan Robert masih membawa arti lamanya, dan beberapa suku bangsa di Indonesia memakai satu nama walau aturan meminta dua kata.
 
 Lewat nama, bahasa menyapa manusia dengan ramah. Namun akar yang sama juga melekat pada kata yang jauh lebih kelam, kata tentang manusia yang menjadi santapan sesamanya.
@@ -33178,41 +33215,41 @@ Ucapkan dua kata ini pelan-pelan. Kanibal langsung memanggil bayangan yang gelap
 
 ### Dua Akar Yunani dan Satu Nama dari Catatan Columbus
 
-Susunannya sederhana. Entri [anthropophagy di Wiktionary](https://en.wiktionary.org/wiki/anthropophagy) menguraikan kata itu sebagai gabungan *anthropo-* dan *-phagy*, dan bagian kedua itu berasal dari [φαγεῖν](https://en.wiktionary.org/wiki/%CF%86%CE%B1%CE%B3%CE%B5%E1%BF%96%CE%BD) (*phagein*), "makan". Hasilnya adalah nama untuk perbuatan memakan daging manusia. Separuh pertamanya sudah kamu kenal di bab 1, jadi yang baru di sini hanya separuh kata.
+Susunannya sederhana. Kata itu adalah gabungan *anthropo-* dan *-phagy*, dan bagian kedua itu berasal dari φαγεῖν (*phagein*), "makan". Hasilnya adalah nama untuk perbuatan memakan daging manusia. Separuh pertamanya sudah kamu kenal di bab 1, jadi yang baru di sini hanya separuh kata.
 
-Kata sehari-harinya menempuh jalan berbeda. [*Cannibal*](https://en.wiktionary.org/wiki/cannibal) datang lewat bahasa Spanyol dari kata Taíno *caniba*, nama yang dicatat Columbus untuk orang Karib yang ditakuti. Satu perbuatan akhirnya punya dua nama dengan riwayat yang sama sekali lain.
+Kata sehari-harinya menempuh jalan berbeda. *Cannibal* datang lewat bahasa Spanyol dari kata Taíno *caniba*, nama yang dicatat Columbus untuk orang Karib yang ditakuti. Satu perbuatan akhirnya punya dua nama dengan riwayat yang sama sekali lain.
 
 ### Dari Upacara Kematian sampai Medan Permusuhan
 
-Entri [Cannibalism di Encyclopedia.com](https://encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/customs-and-artifacts/cannibalism) mencatat bahwa para antropolog membedakan dua arah. Endokanibalisme adalah memakan anggota kelompok sosial sendiri, paling sering di dalam upacara pemakaman atau kematian. Eksokanibalisme adalah memakan anggota kelompok lain, kerap kali musuh, dan maknanya umumnya berkisar pada dominasi, balas dendam, atau penghancuran lawan.
+Para antropolog membedakan dua arah. Endokanibalisme adalah memakan anggota kelompok sosial sendiri, paling sering di dalam upacara pemakaman atau kematian. Eksokanibalisme adalah memakan anggota kelompok lain, kerap kali musuh, dan maknanya umumnya berkisar pada dominasi, balas dendam, atau penghancuran lawan.
 
 Pembedaan itu terbatas gunanya untuk menggambarkan bentuk-bentuk nyata yang rumit. Anggap saja keduanya peta kasar. Peta itu membantu kamu bertanya siapa yang dimakan dan dalam hubungan apa, sebelum buru-buru menilai.
 
 ### Kuru di Dataran Tinggi Papua Nugini
 
-Orang Fore di dataran tinggi timur (Eastern Highlands) Papua Nugini mengenal penyakit otak mematikan bernama kuru. Dalam bahasa Fore, kata itu berarti gemetar karena dingin atau demam. Gajdusek dan Zigas pertama kali melaporkannya kepada dunia kedokteran Barat pada 1957. Sekitar 1.000 orang meninggal karena kuru antara 1957 dan 1961, penyakit ini menyebar lewat jamuan dalam upacara kematian, dan masa inkubasinya bisa lebih dari 50 tahun ([Liberski, 2013](https://doi.org/10.3390/pathogens2030472); [Alpers, 2008](https://doi.org/10.1098/rstb.2008.0071)). Angka terakhir itu layak kamu renungkan sejenak. Seseorang bisa tertular saat masih muda dan baru jatuh sakit ketika rambutnya sudah memutih.
+Orang Fore di dataran tinggi timur (Eastern Highlands) Papua Nugini mengenal penyakit otak mematikan bernama kuru. Dalam bahasa Fore, kata itu berarti gemetar karena dingin atau demam. Gajdusek dan Zigas pertama kali melaporkannya kepada dunia kedokteran Barat pada 1957. Sekitar 1.000 orang meninggal karena kuru antara 1957 dan 1961, penyakit ini menyebar lewat jamuan dalam upacara kematian, dan masa inkubasinya bisa lebih dari 50 tahun (Liberski, 2013; Alpers, 2008). Angka terakhir itu layak kamu renungkan sejenak. Seseorang bisa tertular saat masih muda dan baru jatuh sakit ketika rambutnya sudah memutih.
 
 Kuru termasuk penyakit prion. Ia berkerabat dengan *bovine spongiform encephalopathy* pada sapi, meski keduanya tetap penyakit yang berbeda.
 
-Gajdusek berbagi [Hadiah Nobel Fisiologi atau Kedokteran 1976](https://www.nobelprize.org/prizes/medicine/1976/gajdusek/facts/) atas penemuan tentang asal-usul dan penyebaran penyakit infeksi. Pada 1997, [hadiah yang sama](https://nobelprize.org/prizes/medicine/1997/ceremony-speech) jatuh kepada Prusiner atas penemuan prion.
+Gajdusek berbagi Hadiah Nobel Fisiologi atau Kedokteran 1976 atas penemuan tentang asal-usul dan penyebaran penyakit infeksi. Pada 1997, hadiah yang sama jatuh kepada Prusiner atas penemuan prion.
 
 ### Herodotus dan Kaum Androphagi
 
-Manusia yang memakan sesamanya juga muncul dalam tulisan Herodotus. Dalam [Histories 4.106](https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0016.tlg001.perseus-eng2:4.106), Herodotus menggambarkan kaum *Androphagi*, "pemakan manusia", sebagai pengembara dengan bahasa sendiri yang tidak mengenal keadilan maupun hukum. Ia juga menyebut mereka satu-satunya bangsa di kawasan itu yang memakan manusia.
+Manusia yang memakan sesamanya juga muncul dalam tulisan Herodotus. Dalam *Histories*, Herodotus menggambarkan kaum *Androphagi*, "pemakan manusia", sebagai pengembara dengan bahasa sendiri yang tidak mengenal keadilan maupun hukum. Ia juga menyebut mereka satu-satunya bangsa di kawasan itu yang memakan manusia.
 
 Coba baca ulang uraian itu. Kebiasaan makan diletakkan bersebelahan dengan ketiadaan hukum, seakan keduanya tanda dari hal yang sama. Uraian semacam ini bisa kamu baca sebagai catatan tentang sebuah bangsa, sekaligus sebagai cermin cara seorang penulis memandang orang yang asing baginya.
 
 ### Yang Bisa Diceritakan Sepotong Tulang
 
-Contohnya, seorang mahasiswa arkeologi menemukan tulang manusia dengan bekas yang mencurigakan, dan godaan pertamanya tentu menyusun cerita lengkap dari bekas itu. Tinjauan [Bello (2025)](https://doi.org/10.1007/s10816-024-09676-3) menahan godaan semacam ini. Jejak pada tulang saja belum cukup untuk memisahkan kanibalisme demi bertahan hidup dari kanibalisme ritual, sehingga peneliti perlu membaca konteks temuannya.
+Contohnya, seorang mahasiswa arkeologi menemukan tulang manusia dengan bekas yang mencurigakan, dan godaan pertamanya tentu menyusun cerita lengkap dari bekas itu. Tinjauan Bello (2025) menahan godaan semacam ini. Jejak pada tulang saja belum cukup untuk memisahkan kanibalisme demi bertahan hidup dari kanibalisme ritual, sehingga peneliti perlu membaca konteks temuannya.
 
 Bagi mahasiswa itu, pekerjaan baru dimulai. Tulang itu hanya satu saksi, dan ia butuh saksi lain sebelum berani bercerita.
 
 ### Dua Kisah Bertahan Hidup
 
-Catatan [National Park Service tentang rombongan Donner-Reed](https://www.nps.gov/cali/learn/historyculture/donner-reed-party.htm) dimulai pada 1846, ketika 87 orang memulai perjalanan. Empat puluh di antaranya meninggal pada musim dingin itu. Sebagian penyintas memakan jenazah mereka yang sudah tiada, dan semua yang masih hidup diselamatkan pada musim semi 1847.
+Kisah rombongan Donner-Reed dimulai pada 1846, ketika 87 orang memulai perjalanan. Empat puluh di antaranya meninggal pada musim dingin itu. Sebagian penyintas memakan jenazah mereka yang sudah tiada, dan semua yang masih hidup diselamatkan pada musim semi 1847.
 
-Kisah kedua terjadi di Pegunungan Andes. Pada 13 Oktober 1972, [penerbangan 571 Angkatan Udara Uruguay](https://web.archive.org/web/20180614165045/https:/www.britannica.com/event/Uruguayan-Air-Force-flight-571) jatuh dengan 45 orang di dalamnya, termasuk sebuah tim rugbi amatir. Enam belas orang selamat setelah lebih dari dua bulan, dan mereka bertahan dengan memakan jenazah korban.
+Kisah kedua terjadi di Pegunungan Andes. Pada 13 Oktober 1972, penerbangan 571 Angkatan Udara Uruguay jatuh dengan 45 orang di dalamnya, termasuk sebuah tim rugbi amatir. Enam belas orang selamat setelah lebih dari dua bulan, dan mereka bertahan dengan memakan jenazah korban.
 
 Dua peristiwa itu terjadi di tempat dan masa yang berbeda, dan keduanya sampai kepada kita lewat angka yang sama dinginnya. Berapa yang berangkat, berapa yang meninggal, berapa yang pulang. Membaca dua kisah ini, kamu mungkin merasakan iba lebih kuat daripada rasa ngeri. Di sini pun konteks ikut menentukan cara kita menimbang perbuatan yang sama.
 
@@ -33229,21 +33266,21 @@ Ketakutan pada manusia yang memakan sesamanya punya saudara dalam mitos, tempat 
 
 Raja Arkadia bernama Lycaon menyajikan daging seorang sandera kepada Jupiter, lalu lari sambil melolong dengan tubuh yang berubah menjadi serigala.
 
-Jupiter sendiri yang menuturkan kisah itu dalam buku pertama [Metamorphoses karya Ovid, terjemahan Kline](https://ovid.lib.virginia.edu/trans/Metamorph.htm). Lycaon mengejek keilahian Jupiter. Diam-diam ia merencanakan pembunuhan, menunggu sang dewa terlelap agar bisa menghabisinya dalam tidur. Raja itu juga membunuh seorang sandera dan menghidangkan dagingnya. Jupiter membalas dengan menghantam rumahnya dengan api.
+Jupiter sendiri yang menuturkan kisah itu dalam buku pertama *Metamorphoses* karya Ovid. Lycaon mengejek keilahian Jupiter. Diam-diam ia merencanakan pembunuhan, menunggu sang dewa terlelap agar bisa menghabisinya dalam tidur. Raja itu juga membunuh seorang sandera dan menghidangkan dagingnya. Jupiter membalas dengan menghantam rumahnya dengan api.
 
 Lycaon kabur sambil melolong. Pakaiannya berubah menjadi bulu yang kasar dan berdiri, lengannya menjadi kaki. Rambut kelabunya tidak berubah, begitu pula wajahnya yang garang. Ovid membiarkan kedua tanda itu tinggal, sehingga serigala yang berlari itu masih menyandang rupa sang raja. Kalau kamu membayangkan adegannya, yang muncul adalah seekor serigala beruban dengan wajah garang yang sama seperti ketika ia masih duduk di singgasana.
 
 ### Serigala dan Manusia dalam Satu Kata
 
-Bahasa Yunani menyimpan pertemuan itu dalam satu kata, [λυκάνθρωπος](https://en.wiktionary.org/wiki/%CE%BB%CF%85%CE%BA%CE%AC%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82) (*lykanthrōpos*). Bagian depannya adalah λύκος (*lykos*), serigala. Bagian belakangnya adalah *anthrōpos*, kata manusia yang asal-usulnya sudah kita telusuri di bab 1. Dua kata benda dijahit menjadi satu makhluk, dan makhluk itu berdiri di perbatasan antara hutan dan rumah.
+Bahasa Yunani menyimpan pertemuan itu dalam satu kata, λυκάνθρωπος (*lykanthrōpos*). Bagian depannya adalah λύκος (*lykos*), serigala. Bagian belakangnya adalah *anthrōpos*, kata manusia yang asal-usulnya sudah kita telusuri di bab 1. Dua kata benda dijahit menjadi satu makhluk, dan makhluk itu berdiri di perbatasan antara hutan dan rumah.
 
-Dari kata itu lahir likantropi, yang dalam [kamus Wiktionary](https://en.wiktionary.org/wiki/lycanthropy) memikul dua makna sekaligus. Makna pertama adalah keadaan manusia serigala dalam mitos. Makna kedua adalah delusi seseorang yang yakin dirinya serigala atau hewan lain. Satu kata menaungi dua wilayah, yaitu dongeng dan klinik, dan bab ini akan singgah di keduanya. Ucapkan pelan-pelan, li-kan-tro-pi, dan kamu bisa mendengar serigala di suku awalnya dan manusia di sisanya.
+Dari kata itu lahir likantropi, yang memikul dua makna sekaligus. Makna pertama adalah keadaan manusia serigala dalam mitos. Makna kedua adalah delusi seseorang yang yakin dirinya serigala atau hewan lain. Satu kata menaungi dua wilayah, yaitu dongeng dan klinik, dan bab ini akan singgah di keduanya. Ucapkan pelan-pelan, li-kan-tro-pi, dan kamu bisa mendengar serigala di suku awalnya dan manusia di sisanya.
 
-Lycaon sendiri adalah [raja mitologis Arkadia](https://en.wiktionary.org/wiki/Lycaon) yang diubah Zeus menjadi serigala. Dalam puisi Ovid, dewa yang menjatuhkan hukuman itu bernama Jupiter.
+Lycaon sendiri adalah raja mitologis Arkadia yang diubah Zeus menjadi serigala. Dalam puisi Ovid, dewa yang menjatuhkan hukuman itu bernama Jupiter.
 
 ### Malam Terang di Antara Makam
 
-Kisah manusia serigala yang lain datang dari [Satyricon karya Petronius, bagian 62](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2007.01.0027%3Atext%3DSatyricon%3Asection%3D62). Penceritanya seorang tokoh bernama Niceros.
+Kisah manusia serigala yang lain datang dari *Satyricon* karya Petronius. Penceritanya seorang tokoh bernama Niceros.
 
 Seorang prajurit berjalan pada malam hari, di bawah bulan yang bersinar terang. Jalan itu melintasi deretan makam. Di sana, di antara batu-batu nisan, prajurit itu menanggalkan pakaiannya, lalu berubah menjadi serigala. Keesokan harinya ia terbaring di ranjang, sementara seorang dokter merawat lehernya. Niceros pun tahu bahwa prajurit itu seorang manusia serigala.
 
@@ -33253,13 +33290,13 @@ Bulan ada di cerita itu, dan perannya sederhana. Cahayanya menerangi jalan dan m
 
 Sebagai contoh, kamu menonton film manusia serigala lama pada suatu malam, dan sosok di layar berubah setiap kali bulan purnama muncul di langit. Kamu mungkin mengira aturan itu sudah berumur ribuan tahun, setua kisah Lycaon. Kamu melirik ke jendela, melihat bulan bulat di atas atap, lalu menarik selimut sampai ke dagu. Lolongan di layar terdengar lebih panjang dari biasanya, dan setiap kali awan menutup bulan, kamu menahan napas. Aturan yang membuatmu ngeri itu tampaknya jauh lebih muda daripada yang kamu kira.
 
-Sajak dalam film [The Wolf Man (1941)](https://en.wikipedia.org/wiki/The_Wolf_Man_%281941_film%29) ditulis oleh penulis skenario Curt Siodmak, dan versi awalnya menyebut bulan musim gugur. Film-film sesudahnya menjadikan bulan purnama sebagai pemicu perubahan. Purnama yang kita kenal sekarang lebih tepat dibaca sebagai konvensi film modern, sementara dalam kisah Niceros tadi bulan hanya menerangi panggung. Lain kali kamu menonton adegan serupa, kamu boleh menduga bahwa jam weker sang manusia serigala dipasang oleh para pembuat film.
+Sajak dalam film *The Wolf Man* (1941) ditulis oleh penulis skenario Curt Siodmak, dan versi awalnya menyebut bulan musim gugur. Film-film sesudahnya menjadikan bulan purnama sebagai pemicu perubahan. Purnama yang kita kenal sekarang lebih tepat dibaca sebagai konvensi film modern, sementara dalam kisah Niceros tadi bulan hanya menerangi panggung. Lain kali kamu menonton adegan serupa, kamu boleh menduga bahwa jam weker sang manusia serigala dipasang oleh para pembuat film.
 
 ### Ketika Seseorang Yakin Dirinya Berubah
 
 Makna kedua likantropi membawa kita keluar dari dongeng. Bagi penonton film, berubah menjadi serigala adalah tontonan yang selesai saat lampu bioskop menyala. Bagi sebagian kecil orang, perubahan itu terasa sedang terjadi pada tubuhnya sendiri.
 
-Likantropi klinis adalah delusi langka, yaitu keyakinan bahwa diri sedang berubah menjadi hewan. Tinjauan sistematis [Guessoum dan rekan-rekannya di Frontiers in Psychiatry (2021)](https://doi.org/10.3389/fpsyt.2021.718101) mengumpulkan 43 kasus, dengan hewan berupa serigala atau anjing. Kasus-kasus itu berkaitan dengan skizofrenia, depresi psikotik, gangguan bipolar, dan psikosis lain, dan obat antipsikotik mungkin membantu. Di titik ini likantropi berpindah dari cerita seram ke ruang periksa psikiater. Kalau suatu hari kamu menemukan istilah ini dalam tulisan kedokteran, makna kedua inilah yang dimaksud.
+Likantropi klinis adalah delusi langka, yaitu keyakinan bahwa diri sedang berubah menjadi hewan. Tinjauan sistematis Guessoum dan rekan-rekannya (2021) mengumpulkan 43 kasus, dengan hewan berupa serigala atau anjing. Kasus-kasus itu berkaitan dengan skizofrenia, depresi psikotik, gangguan bipolar, dan psikosis lain, dan obat antipsikotik mungkin membantu. Di titik ini likantropi berpindah dari cerita seram ke ruang periksa psikiater. Kalau suatu hari kamu menemukan istilah ini dalam tulisan kedokteran, makna kedua inilah yang dimaksud.
 
 ### Key Takeaways
 
@@ -33331,154 +33368,219 @@ Sebelas kata itu masih muat dalam satu daftar pendek, dan sebagian besar pertany
 
 ## Referensi
 
-Sumber di bawah ini dikelompokkan menurut urutan bab, sehingga kamu bisa menelusuri asal fakta penting di setiap bagian buku ini.
+Daftar ini memuat semua sumber yang dipakai buku ini, disusun menurut abjad nama penulis atau lembaga, agar kamu mudah menelusuri asal setiap fakta. Entri kamus dan ensiklopedia daring dicantumkan atas nama situsnya, karya klasik memakai terjemahan atau edisi yang ditunjuk tautannya, singkatan t.t. berarti halamannya tidak mencantumkan tahun, dan satu entri Britannica merujuk salinan arsip di web.archive.org.
 
-### Akar Kata Anthropos
+Aeschylus. (1926). *Prometheus bound* (H. W. Smyth, Penerj.). Harvard University Press; Perseus Digital Library. [https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0010:card=1](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0010:card=1)
 
-- [Plato, Cratylus, section 399c](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0172:text=Crat.:section=399c)
-- Wiktionary. [ἄνθρωπος](https://en.wiktionary.org/wiki/%E1%BC%84%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82)
-- Wiktionary. [ἀνήρ](https://en.wiktionary.org/wiki/%E1%BC%80%CE%BD%CE%AE%CF%81)
-- Wiktionary. [βροτός](https://en.wiktionary.org/wiki/%CE%B2%CF%81%CE%BF%CF%84%CF%8C%CF%82)
-- Wiktionary. [ἀνδρόγυνος](https://en.wiktionary.org/wiki/%E1%BC%80%CE%BD%CE%B4%CF%81%CF%8C%CE%B3%CF%85%CE%BD%CE%BF%CF%82)
+Alpers, M. P. (2008). The epidemiology of kuru: Monitoring the epidemic from its peak to its end. *Philosophical Transactions of the Royal Society B: Biological Sciences, 363*(1510), 3707-3713. [https://doi.org/10.1098/rstb.2008.0071](https://doi.org/10.1098/rstb.2008.0071)
 
-### Antropologi Ragawi dan Budaya
+American Anthropological Association. (2023). *What is anthropology?* American Anthropological Association. [https://americananthro.org/practice-teach/what-is-anthropology](https://americananthro.org/practice-teach/what-is-anthropology)
 
-- American Anthropological Association. [What is Anthropology?](https://americananthro.org/practice-teach/what-is-anthropology)
-- Universitas Terbuka. [Ruang Lingkup Ilmu Antropologi](https://repository.ut.ac.id/4295/1/ISIP4210-M1.pdf)
-- Stanford Encyclopedia of Philosophy. [Moral Relativism](https://plato.stanford.edu/entries/moral-relativism/)
-- PBS NewsHour (2014). [Bringing safer burial rituals to Ebola outbreak countries](https://pbs.org/newshour/world/bringing-safer-burial-rituals-ebola-countries)
-- WHO Afrika. [Encouraging safe and dignified burial of people who have died from Ebola](https://www.afro.who.int/countries/democratic-republic-of-congo/multimedia/encouraging-safe-and-dignified-burial-people-who-have-died-ebola)
-- Wiktionary. [anthropology](https://en.wiktionary.org/wiki/anthropology)
+American Psychiatric Association. (2024). *What are personality disorders?* Psychiatry.org. [https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders)
 
-### Filantropi sebagai Cinta pada Sesama
+Anderson, J. R., Gillies, A., & Lock, L. C. (2010). Pan thanatology. *Current Biology, 20*(8), R349-R351. [https://stir.ac.uk/research/hub/publication/812371](https://stir.ac.uk/research/hub/publication/812371)
 
-- [Aeschylus, Prometheus Bound, line 1 (English, Smyth)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0010:card=1)
-- Britannica. [Philanthropy | Definition, History, & Facts](https://www.britannica.com/topic/philanthropy)
-- [The Giving Pledge: Fact Sheet](https://givingpledge.org/wp-content/uploads/2026/07/The-Giving-Pledge_Fact-Sheet.pdf)
-- ReligionLink. [Helper''s High: Volunteering Makes People Feel Good, Physically and Emotionally](https://religionlink.com/database/helpers-high-volunteering-makes-people-feel-good-physically-and-emotionally)
-- Andreoni (1990). [Impure Altruism and Donations to Public Goods: A Theory of Warm-Glow Giving](https://doi.org/10.2307/2234133)
-- Moll et al. (2006). [Human fronto-mesolimbic networks guide decisions about charitable donation](https://doi.org/10.1073/pnas.0604475103)
-- Harbaugh, Mayr, dan Burghart (2007). [Neural Responses to Taxation and Voluntary Giving Reveal Motives for Charitable Donations](https://doi.org/10.1126/science.1140738)
-- Wiktionary. [φιλανθρωπία](https://en.wiktionary.org/wiki/%CF%86%CE%B9%CE%BB%CE%B1%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%AF%CE%B1)
-- Rockefeller Foundation. [Our History](https://rockefellerfoundation.org/about-us/our-history)
-- Society. [Why Philanthro-Policymaking Matters](https://link.springer.com/article/10.1007/s12115-011-9456-1)
-- Bishop dan Green (2008). [Philanthrocapitalism](https://openlibrary.org/books/OL12443734M)
-- Endeavor Indonesia. [Alfatih Timur](https://indonesia.endeavor.org/profiles/alfatih-timur)
+Andreoni, J. (1990). Impure altruism and donations to public goods: A theory of warm-glow giving. *The Economic Journal, 100*(401), 464. [https://doi.org/10.2307/2234133](https://doi.org/10.2307/2234133)
 
-### Ketika Misantropi Tumbuh dari Kecewa
+Basuki, S. (2022). *Mungkinkah negara mengatur penentuan nama?* UIN Syarif Hidayatullah Jakarta. [https://uinjkt.ac.id/id/mungkinkah-negara-mengatur-penentuan-nama](https://uinjkt.ac.id/id/mungkinkah-negara-mengatur-penentuan-nama)
 
-- Wiktionary. [μισάνθρωπος](https://en.wiktionary.org/wiki/%CE%BC%CE%B9%CF%83%CE%AC%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82)
-- [Diogenes Laertius, Lives of Eminent Philosophers, BOOK VI, Chapter 2. DIOGENES (404-323 B.C.)](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0258:book=6:chapter=2)
-- Arthur Schopenhauer. [The Essays of Arthur Schopenhauer: the Wisdom of Life](https://www.gutenberg.org/cache/epub/10741/pg10741-images.html)
-- Molière (1667). [Le Misanthrope ou l''Atrabilaire amoureux, comédie](https://www.theatre-classique.fr/pages/pdf/MOLIERE_MISANTHROPE.pdf)
-- Britannica. [Le Misanthrope | Comedy, French Theatre, Molière](https://www.britannica.com/topic/Le-Misanthrope)
-- [What are Personality Disorders?](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders)
-- Stanford Encyclopedia of Philosophy. [Arthur Schopenhauer](https://plato.stanford.edu/entries/schopenhauer/)
+Bello, S. M. (2025). The archaeology of cannibalism: A review of the taphonomic traits associated with survival and ritualistic cannibalism. *Journal of Archaeological Method and Theory, 32*(1), Article 11. [https://doi.org/10.1007/s10816-024-09676-3](https://doi.org/10.1007/s10816-024-09676-3)
 
-### Antropomorfisme di Sekitar Kita
+Bishop, M., & Green, M. (2008). *Philanthrocapitalism: How the rich are trying to save the world*. Bloomsbury Press; Open Library. [https://openlibrary.org/books/OL12443734M](https://openlibrary.org/books/OL12443734M)
 
-- Wiktionary. [anthropomorphism](https://en.wiktionary.org/wiki/anthropomorphism)
-- Stanford Encyclopedia of Philosophy. [Xenophanes](https://plato.stanford.edu/entries/xenophanes/)
-- Epley, Waytz, dan Cacioppo (2007). [On Seeing Human: A Three-Factor Theory of Anthropomorphism](https://eric.ed.gov/?id=EJ776711)
-- Horowitz (2009). [Disambiguating the guilty look](https://doi.org/10.1016/j.beproc.2009.03.014)
-- McConnell et al. (2011). [Friends with benefits: On the positive consequences of pet ownership](https://doi.org/10.1037/a0024506)
-- Masahiro Mori (1970). [The Uncanny Valley: The Original Essay by Masahiro Mori](https://spectrum.ieee.org/the-uncanny-valley)
-- Windhager et al. (2008). [Face to Face](https://link.springer.com/article/10.1007/s12110-008-9047-z)
-- Wiktionary. [μορφή](https://en.wiktionary.org/wiki/%CE%BC%CE%BF%CF%81%CF%86%CE%AE)
-- Premack dan Woodruff (1978). [Does the chimpanzee have a theory of mind?](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/does-the-chimpanzee-have-a-theory-of-mind/1E96B02CD9850016B7C93BC6D2FEF1D0)
-- Merriam-Webster. [Pareidolia](https://www.merriam-webster.com/dictionary/pareidolia)
+Bonazzi, M. (2024). Protagoras. In *The Stanford Encyclopedia of Philosophy*. Stanford University. [https://plato.stanford.edu/entries/protagoras/](https://plato.stanford.edu/entries/protagoras/)
 
-### Antroposentrisme dalam Etika Lingkungan
+Brennan, A., & Lo, N. Y. S. (2021). Environmental ethics. In *The Stanford Encyclopedia of Philosophy*. Stanford University. [https://plato.stanford.edu/entries/ethics-environmental/](https://plato.stanford.edu/entries/ethics-environmental/)
 
-- Stanford Encyclopedia of Philosophy. [Protagoras](https://plato.stanford.edu/entries/protagoras/)
-- Bryan Norton (1984). [Environmental Ethics and Weak Anthropocentrism - Volume 6, Issue 2, Summer 1984](https://pdcnet.org/enviroethics/content/enviroethics_1984_0006_0002_0131_0148)
-- Stanford Encyclopedia of Philosophy. [Environmental Ethics](https://plato.stanford.edu/entries/ethics-environmental/)
-- Stanford Encyclopedia of Philosophy. [The Moral Status of Animals](https://plato.stanford.edu/entries/moral-animal/)
-- Lynn White Jr. (1967). [The Historical Roots of Our Ecologic Crisis](https://doi.org/10.1126/science.155.3767.1203)
-- Arne Naess (1973). [The shallow and the deep, long-range ecology movement. A summary](https://doi.org/10.1080/00201747308601682)
-- Wiktionary. [κέντρον](https://en.wiktionary.org/wiki/%CE%BA%CE%AD%CE%BD%CF%84%CF%81%CE%BF%CE%BD)
-- Wiktionary. [anthropocentrism](https://en.wiktionary.org/wiki/anthropocentrism)
+Britannica Editors. (t.t.-a). *Le Misanthrope*. Encyclopaedia Britannica. [https://www.britannica.com/topic/Le-Misanthrope](https://www.britannica.com/topic/Le-Misanthrope)
 
-### Antropoid dan Kerabat Terdekat Manusia
+Britannica Editors. (t.t.-b). *Philanthropy*. Encyclopaedia Britannica. [https://www.britannica.com/topic/philanthropy](https://www.britannica.com/topic/philanthropy)
 
-- Wiktionary. [anthropoid](https://en.wiktionary.org/wiki/anthropoid)
-- [Initial sequence of the chimpanzee genome and comparison with the human genome](https://www.nature.com/articles/nature04072)
-- Broad Institute (2005). [Comparison of human and chimpanzee genomes reveals striking similarities and differences](https://broadinstitute.org/news/comparison-human-and-chimpanzee-genomes-reveals-striking-similarities-and-differences)
-- [Scientists Analyze Chromosomes 2 and 4](https://genome.gov/13514624/2005-release-scientists-analyze-chromosomes-2-and-4)
-- Whiten et al. (1999). [Cultures in chimpanzees](https://www.nature.com/articles/21415)
-- Anderson, Gillies, dan Lock (2010). [Pan thanatology](https://stir.ac.uk/research/hub/publication/812371)
-- Wikipedia. [Simian](https://en.wikipedia.org/wiki/Simiiformes)
-- Wikipedia. [Gibbon](https://en.wikipedia.org/wiki/Gibbon)
-- Wiktionary. [παλαιός](https://en.wiktionary.org/wiki/%CF%80%CE%B1%CE%BB%CE%B1%CE%B9%CF%8C%CF%82)
-- Wikipedia. [Paleoanthropology](https://en.wikipedia.org/wiki/Paleoanthropology)
+Britannica Editors. (t.t.-c). *Uruguayan Air Force flight 571*. Encyclopaedia Britannica; Internet Archive. [https://web.archive.org/web/20180614165045/https:/www.britannica.com/event/Uruguayan-Air-Force-flight-571](https://web.archive.org/web/20180614165045/https:/www.britannica.com/event/Uruguayan-Air-Force-flight-571)
 
-### Antroposen dan Jejak Manusia di Bumi
+Broad Institute. (2005). *Comparison of human and chimpanzee genomes reveals striking similarities and differences*. Broad Institute. [https://broadinstitute.org/news/comparison-human-and-chimpanzee-genomes-reveals-striking-similarities-and-differences](https://broadinstitute.org/news/comparison-human-and-chimpanzee-genomes-reveals-striking-similarities-and-differences)
 
-- Crutzen dan Stoermer (2000). [The Anthropocene](https://mpic.de/3865097/the-anthropocene)
-- Crutzen (2002). [Geology of mankind](https://doi.org/10.1038/415023a)
-- Subcommission on Quaternary Stratigraphy. [Working Group on the ''Anthropocene''](https://quaternary.stratigraphy.org/working-groups/anthropocene)
-- IUGS dan ICS (2024). [Joint statement by the IUGS and ICS on the vote by the ICS Subcommission on Quaternary Stratigraphy](https://stratigraphy.org/news/152)
-- NOAA. [Climate change: atmospheric carbon dioxide](https://climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide)
-- UNFCCC. [The Paris Agreement](https://unfccc.int/process-and-meetings/the-paris-agreement)
-- Ceballos et al. (2015). [Accelerated modern human-induced species losses: Entering the sixth mass extinction](https://mahb.stanford.edu/wp-content/uploads/2015/07/2015_Ceballos-Ehrlich-Barnosky-Accelerated-Mass-Extinction.pdf)
-- USGS. [EarthWord: Anthropogenic](https://www.usgs.gov/news/earthword-anthropogenic)
-- Wiktionary. [-cene](https://en.wiktionary.org/wiki/-cene)
-- [Formal definition and dating of the GSSP for the base of the Holocene using the Greenland NGRIP ice core, and selected auxiliary records](https://stratigraphy.org/gssps/files/holocene.pdf)
-- Science News. [Microplastics are showing up in places as remote as Mount Everest](https://sciencenews.org/article/plastics-remote-places-microplastics-earth-mount-everest)
+Brown, P., & Conklin, B. A. (2005). Cannibalism. In *Encyclopedia of religion*. Encyclopedia.com. [https://encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/customs-and-artifacts/cannibalism](https://encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/customs-and-artifacts/cannibalism)
 
-### Mengukur Tubuh lewat Antropometri
+Buchanan, C. (2026). *Surnames: Resources in local history and genealogy* [Research guide]. Library of Congress. [https://guides.loc.gov/surnames](https://guides.loc.gov/surnames)
 
-- Wiktionary. [anthropometry](https://en.wiktionary.org/wiki/anthropometry)
-- [Alphone Bertillon Develops "Bertillonage," the First Extensively Used Scientific Method of Criminal Identification](https://www.historyofinformation.com/detail.php?id=521)
-- Eknoyan. [Adolphe Quetelet (1796-1874): the average man and indices of obesity](https://doi.org/10.1093/ndt/gfm517)
-- CDC. [About Body Mass Index (BMI)](https://www.cdc.gov/bmi/about/index.html)
-- NASA. [Anthropometry IMEA 2024-b](https://ntrs.nasa.gov/api/citations/20240009834/downloads/Anthropometry%20IMEA%202024-b.pdf)
-- [Cornell University Ergonomics Web, DEA 3250/6510 class notes, Anthropometry](https://ergo.human.cornell.edu/DEA3250Flipbook/DEA3250notes/anthropometry.html)
-- Wikipedia. [Forensic anthropology](https://en.wikipedia.org/wiki/Forensic_anthropology)
+Ceballos, G., Ehrlich, P. R., Barnosky, A. D., García, A., Pringle, R. M., & Palmer, T. M. (2015). Accelerated modern human-induced species losses: Entering the sixth mass extinction. *Science Advances, 1*(5), e1400253. [https://mahb.stanford.edu/wp-content/uploads/2015/07/2015_Ceballos-Ehrlich-Barnosky-Accelerated-Mass-Extinction.pdf](https://mahb.stanford.edu/wp-content/uploads/2015/07/2015_Ceballos-Ehrlich-Barnosky-Accelerated-Mass-Extinction.pdf)
 
-### Antroponim dan Kisah di Balik Nama
+Centers for Disease Control and Prevention. (2025). *About body mass index (BMI)*. CDC. [https://www.cdc.gov/bmi/about/index.html](https://www.cdc.gov/bmi/about/index.html)
 
-- Wiktionary. [anthroponymy](https://en.wiktionary.org/wiki/anthroponymy)
-- Library of Congress. [Research Guides: Surnames: Resources in Local History and Genealogy: Introduction](https://guides.loc.gov/surnames)
-- Þjóðskrá. [Namegiving](https://skra.is/english/people/names/namegiving)
-- Sulistyo Basuki. [Mungkinkah Negara Mengatur Penentuan Nama?](https://uinjkt.ac.id/id/mungkinkah-negara-mengatur-penentuan-nama)
-- Wikipedia. [Teknonymy](https://en.wikipedia.org/wiki/Teknonymy)
-- Wiktionary. [יוחנן](https://en.wiktionary.org/wiki/%D7%99%D7%95%D7%97%D7%A0%D7%9F)
-- Wikipedia. [Minangkabau people](https://en.wikipedia.org/wiki/Minangkabau_people)
-- Wiktionary. [Robert](https://en.wiktionary.org/wiki/Robert)
+Chimpanzee Sequencing and Analysis Consortium. (2005). Initial sequence of the chimpanzee genome and comparison with the human genome. *Nature, 437*(7055), 69-87. [https://www.nature.com/articles/nature04072](https://www.nature.com/articles/nature04072)
 
-### Antropofagi dalam Sejarah dan Ilmu
+Cornell University Ergonomics Web. (t.t.). *DEA 3250/6510 class notes: Anthropometry*. Cornell University. [https://ergo.human.cornell.edu/DEA3250Flipbook/DEA3250notes/anthropometry.html](https://ergo.human.cornell.edu/DEA3250Flipbook/DEA3250notes/anthropometry.html)
 
-- Wiktionary. [cannibal](https://en.wiktionary.org/wiki/cannibal)
-- Liberski (2013). [Kuru: A Journey Back in Time from Papua New Guinea to the Neanderthals'' Extinction](https://doi.org/10.3390/pathogens2030472)
-- Alpers (2008). [The epidemiology of kuru: monitoring the epidemic from its peak to its end](https://doi.org/10.1098/rstb.2008.0071)
-- [Herodotus, Histories 4.106 (tr. A. D. Godley)](https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0016.tlg001.perseus-eng2:4.106)
-- Bello (2025). [The Archaeology of Cannibalism: a Review of the Taphonomic Traits Associated with Survival and Ritualistic Cannibalism](https://doi.org/10.1007/s10816-024-09676-3)
-- U.S. National Park Service. [Donner and Reed Wagon Train Incident - California National Historic Trail](https://www.nps.gov/cali/learn/historyculture/donner-reed-party.htm)
-- Encyclopedia.com. [Cannibalism](https://encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/customs-and-artifacts/cannibalism)
-- Wiktionary. [anthropophagy](https://en.wiktionary.org/wiki/anthropophagy)
-- Wiktionary. [φαγεῖν](https://en.wiktionary.org/wiki/%CF%86%CE%B1%CE%B3%CE%B5%E1%BF%96%CE%BD)
-- NobelPrize.org. [Nobel Prize in Physiology or Medicine 1976](https://www.nobelprize.org/prizes/medicine/1976/gajdusek/facts/)
-- NobelPrize.org. [Nobel Prize in Physiology or Medicine 1997 (award ceremony speech)](https://nobelprize.org/prizes/medicine/1997/ceremony-speech)
-- Britannica (arsip web.archive.org, 2018). [Uruguayan Air Force flight 571](https://web.archive.org/web/20180614165045/https:/www.britannica.com/event/Uruguayan-Air-Force-flight-571)
+Crutzen, P. J. (2002). Geology of mankind. *Nature, 415*(6867), 23. [https://doi.org/10.1038/415023a](https://doi.org/10.1038/415023a)
 
-### Likantropi dan Mitos Manusia Serigala
+Crutzen, P. J., & Stoermer, E. F. (2000). The "Anthropocene". *Global Change Newsletter, 41*, 17-18. Max Planck Institute for Chemistry. [https://mpic.de/3865097/the-anthropocene](https://mpic.de/3865097/the-anthropocene)
 
-- Wiktionary. [λυκάνθρωπος](https://en.wiktionary.org/wiki/%CE%BB%CF%85%CE%BA%CE%AC%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82)
-- Wiktionary. [Lycaon](https://en.wiktionary.org/wiki/Lycaon)
-- Ovid. [Metamorphoses (Kline) 1, the Ovid Collection, Univ. of Virginia E-Text Center](https://ovid.lib.virginia.edu/trans/Metamorph.htm)
-- [Petronius, Satyricon, section 62](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2007.01.0027%3Atext%3DSatyricon%3Asection%3D62)
-- Guessoum et al. (2021). [Clinical Lycanthropy, Neurobiology, Culture: A Systematic Review](https://doi.org/10.3389/fpsyt.2021.718101)
-- Wikipedia. [The Wolf Man (1941 film)](https://en.wikipedia.org/wiki/The_Wolf_Man_%281941_film%29)
-- Wiktionary. [lycanthropy](https://en.wiktionary.org/wiki/lycanthropy)
+Diogenes Laertius. (1972). *Lives of eminent philosophers* (R. D. Hicks, Ed.; Book VI, Chapter 2). Harvard University Press; Perseus Digital Library. [http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0258:book=6:chapter=2](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0258:book=6:chapter=2)
 
-### Warisan Anthropos dalam Kosakata Dunia
+Eknoyan, G. (2007). Adolphe Quetelet (1796-1874): The average man and indices of obesity. *Nephrology Dialysis Transplantation, 23*(1), 47-51. [https://doi.org/10.1093/ndt/gfm517](https://doi.org/10.1093/ndt/gfm517)
 
-- Stanford Encyclopedia of Philosophy. [Protagoras](https://plato.stanford.edu/entries/protagoras/)
-- Wiktionary. [philanthropy](https://en.wiktionary.org/wiki/philanthropy)
-- Wiktionary. [misanthropy](https://en.wiktionary.org/wiki/misanthropy)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+Endeavor Indonesia. (2021). *Alfatih Timur*. Endeavor Indonesia. [https://indonesia.endeavor.org/profiles/alfatih-timur](https://indonesia.endeavor.org/profiles/alfatih-timur)
+
+Epatko, L. (2014). *Bringing safer burial rituals to Ebola outbreak countries*. PBS News. [https://pbs.org/newshour/world/bringing-safer-burial-rituals-ebola-countries](https://pbs.org/newshour/world/bringing-safer-burial-rituals-ebola-countries)
+
+Epley, N., Waytz, A., & Cacioppo, J. T. (2007). On seeing human: A three-factor theory of anthropomorphism. *Psychological Review, 114*(4), 864-886. ERIC. [https://eric.ed.gov/?id=EJ776711](https://eric.ed.gov/?id=EJ776711)
+
+Giving Pledge. (2026). *The Giving Pledge: Fact sheet*. The Giving Pledge. [https://givingpledge.org/wp-content/uploads/2026/07/The-Giving-Pledge_Fact-Sheet.pdf](https://givingpledge.org/wp-content/uploads/2026/07/The-Giving-Pledge_Fact-Sheet.pdf)
+
+Gowans, C. (2026). Moral relativism. In *The Stanford Encyclopedia of Philosophy*. Stanford University. [https://plato.stanford.edu/entries/moral-relativism/](https://plato.stanford.edu/entries/moral-relativism/)
+
+Gruen, L., & Monsó, S. (2024). The moral status of animals. In *The Stanford Encyclopedia of Philosophy*. Stanford University. [https://plato.stanford.edu/entries/moral-animal/](https://plato.stanford.edu/entries/moral-animal/)
+
+Guessoum, S. B., Benoit, L., Minassian, S., Mallet, J., & Moro, M. R. (2021). Clinical lycanthropy, neurobiology, culture: A systematic review. *Frontiers in Psychiatry, 12*, Article 718101. [https://doi.org/10.3389/fpsyt.2021.718101](https://doi.org/10.3389/fpsyt.2021.718101)
+
+Harbaugh, W. T., Mayr, U., & Burghart, D. R. (2007). Neural responses to taxation and voluntary giving reveal motives for charitable donations. *Science, 316*(5831), 1622-1625. [https://doi.org/10.1126/science.1140738](https://doi.org/10.1126/science.1140738)
+
+Herodotus. (t.t.). *Histories* (A. D. Godley, Ed.; 4.106). Perseus Digital Library. [https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0016.tlg001.perseus-eng2:4.106](https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0016.tlg001.perseus-eng2:4.106)
+
+History of Information. (t.t.). *Alphonse Bertillon develops "Bertillonage," the first extensively used scientific method of criminal identification*. HistoryofInformation.com. [https://www.historyofinformation.com/detail.php?id=521](https://www.historyofinformation.com/detail.php?id=521)
+
+Horowitz, A. (2009). Disambiguating the "guilty look": Salient prompts to a familiar dog behaviour. *Behavioural Processes, 81*(3), 447-452. [https://doi.org/10.1016/j.beproc.2009.03.014](https://doi.org/10.1016/j.beproc.2009.03.014)
+
+International Union of Geological Sciences & International Commission on Stratigraphy. (2024). *Joint statement by the IUGS and ICS on the vote by the ICS Subcommission on Quaternary Stratigraphy*. International Commission on Stratigraphy. [https://stratigraphy.org/news/152](https://stratigraphy.org/news/152)
+
+Kim, H., & Newby, N. (2024). *Spacesuit anthropometry for crew population accommodation* [Presentation slides]. NASA Technical Reports Server. [https://ntrs.nasa.gov/api/citations/20240009834/downloads/Anthropometry%20IMEA%202024-b.pdf](https://ntrs.nasa.gov/api/citations/20240009834/downloads/Anthropometry%20IMEA%202024-b.pdf)
+
+Lesher, J. (2023). Xenophanes. In *The Stanford Encyclopedia of Philosophy*. Stanford University. [https://plato.stanford.edu/entries/xenophanes/](https://plato.stanford.edu/entries/xenophanes/)
+
+Liberski, P. (2013). Kuru: A journey back in time from Papua New Guinea to the Neanderthals'' extinction. *Pathogens, 2*(3), 472-505. [https://doi.org/10.3390/pathogens2030472](https://doi.org/10.3390/pathogens2030472)
+
+Lindsey, R. (2025). *Climate change: Atmospheric carbon dioxide*. NOAA Climate.gov. [https://climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide](https://climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide)
+
+McConnell, A. R., Brown, C. M., Shoda, T. M., Stayton, L. E., & Martin, C. E. (2011). Friends with benefits: On the positive consequences of pet ownership. *Journal of Personality and Social Psychology, 101*(6), 1239-1252. [https://doi.org/10.1037/a0024506](https://doi.org/10.1037/a0024506)
+
+Merriam-Webster. (t.t.). *Pareidolia*. Merriam-Webster.com Dictionary. [https://www.merriam-webster.com/dictionary/pareidolia](https://www.merriam-webster.com/dictionary/pareidolia)
+
+Molière. (1667). *Le Misanthrope, comédie*. Théâtre-Classique.fr. [https://www.theatre-classique.fr/pages/pdf/MOLIERE_MISANTHROPE.pdf](https://www.theatre-classique.fr/pages/pdf/MOLIERE_MISANTHROPE.pdf)
+
+Moll, J., Krueger, F., Zahn, R., Pardini, M., de Oliveira-Souza, R., & Grafman, J. (2006). Human fronto-mesolimbic networks guide decisions about charitable donation. *Proceedings of the National Academy of Sciences, 103*(42), 15623-15628. [https://doi.org/10.1073/pnas.0604475103](https://doi.org/10.1073/pnas.0604475103)
+
+Mori, M. (2012). *The uncanny valley: The original essay by Masahiro Mori* (K. F. MacDorman & N. Kageki, Penerj.). IEEE Spectrum. [https://spectrum.ieee.org/the-uncanny-valley](https://spectrum.ieee.org/the-uncanny-valley)
+
+Naess, A. (1973). The shallow and the deep, long-range ecology movement: A summary. *Inquiry, 16*(1-4), 95-100. [https://doi.org/10.1080/00201747308601682](https://doi.org/10.1080/00201747308601682)
+
+National Human Genome Research Institute. (2005). *Scientists analyze chromosomes 2 and 4*. Genome.gov. [https://genome.gov/13514624/2005-release-scientists-analyze-chromosomes-2-and-4](https://genome.gov/13514624/2005-release-scientists-analyze-chromosomes-2-and-4)
+
+National Park Service. (t.t.). *Donner and Reed wagon train incident*. California National Historic Trail. [https://www.nps.gov/cali/learn/historyculture/donner-reed-party.htm](https://www.nps.gov/cali/learn/historyculture/donner-reed-party.htm)
+
+NobelPrize.org. (t.t.). *D. Carleton Gajdusek: Facts*. NobelPrize.org. [https://www.nobelprize.org/prizes/medicine/1976/gajdusek/facts/](https://www.nobelprize.org/prizes/medicine/1976/gajdusek/facts/)
+
+Norton, B. G. (1984). Environmental ethics and weak anthropocentrism. *Environmental Ethics, 6*(2), 131-148. [https://pdcnet.org/enviroethics/content/enviroethics_1984_0006_0002_0131_0148](https://pdcnet.org/enviroethics/content/enviroethics_1984_0006_0002_0131_0148)
+
+Ovid. (t.t.). *Metamorphoses* (A. S. Kline, Penerj.; Book I). University of Virginia E-Text Center. [https://ovid.lib.virginia.edu/trans/Metamorph.htm](https://ovid.lib.virginia.edu/trans/Metamorph.htm)
+
+Petronius. (1913). *Satyricon* (M. Heseltine, Penerj.; section 62). William Heinemann; Perseus Digital Library. [http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2007.01.0027%3Atext%3DSatyricon%3Asection%3D62](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2007.01.0027%3Atext%3DSatyricon%3Asection%3D62)
+
+Pettersson, R. F. (1997). *Award ceremony speech* [Nobel Prize in Physiology or Medicine 1997]. NobelPrize.org. [https://nobelprize.org/prizes/medicine/1997/ceremony-speech](https://nobelprize.org/prizes/medicine/1997/ceremony-speech)
+
+Plato. (1921). *Cratylus* (H. N. Fowler, Penerj.; 399c). In *Plato in twelve volumes* (Vol. 12). Harvard University Press; Perseus Digital Library. [https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0172:text=Crat.:section=399c](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0172:text=Crat.:section=399c)
+
+Premack, D., & Woodruff, G. (1978). Does the chimpanzee have a theory of mind? *Behavioral and Brain Sciences, 1*(4), 515-526. [https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/does-the-chimpanzee-have-a-theory-of-mind/1E96B02CD9850016B7C93BC6D2FEF1D0](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/does-the-chimpanzee-have-a-theory-of-mind/1E96B02CD9850016B7C93BC6D2FEF1D0)
+
+ReligionLink. (2013). *Helper''s high: Volunteering makes people feel good, physically and emotionally*. ReligionLink. [https://religionlink.com/database/helpers-high-volunteering-makes-people-feel-good-physically-and-emotionally](https://religionlink.com/database/helpers-high-volunteering-makes-people-feel-good-physically-and-emotionally)
+
+Rockefeller Foundation. (t.t.). *Our history*. The Rockefeller Foundation. [https://rockefellerfoundation.org/about-us/our-history](https://rockefellerfoundation.org/about-us/our-history)
+
+Rogers, R. (2011). Why philanthro-policymaking matters. *Society, 48*(5), 376-381. [https://link.springer.com/article/10.1007/s12115-011-9456-1](https://link.springer.com/article/10.1007/s12115-011-9456-1)
+
+Ruswanto, W. (t.t.). *Ruang lingkup ilmu antropologi* (Modul 1 ISIP4210). Universitas Terbuka. [https://repository.ut.ac.id/4295/1/ISIP4210-M1.pdf](https://repository.ut.ac.id/4295/1/ISIP4210-M1.pdf)
+
+Schopenhauer, A. (2004). *The essays of Arthur Schopenhauer: The wisdom of life* (T. B. Saunders, Penerj.). Project Gutenberg. [https://www.gutenberg.org/cache/epub/10741/pg10741-images.html](https://www.gutenberg.org/cache/epub/10741/pg10741-images.html)
+
+Subcommission on Quaternary Stratigraphy. (t.t.). *Working Group on the ''Anthropocene''*. International Commission on Stratigraphy. [https://quaternary.stratigraphy.org/working-groups/anthropocene](https://quaternary.stratigraphy.org/working-groups/anthropocene)
+
+Þjóðskrá. (t.t.). *Namegiving*. Þjóðskrá Íslands. [https://skra.is/english/people/names/namegiving](https://skra.is/english/people/names/namegiving)
+
+UNFCCC. (t.t.). *The Paris Agreement*. United Nations Framework Convention on Climate Change. [https://unfccc.int/process-and-meetings/the-paris-agreement](https://unfccc.int/process-and-meetings/the-paris-agreement)
+
+U.S. Geological Survey. (2015). *EarthWord: Anthropogenic*. USGS. [https://www.usgs.gov/news/earthword-anthropogenic](https://www.usgs.gov/news/earthword-anthropogenic)
+
+Walker, M., Johnsen, S., Rasmussen, S. O., Popp, T., Steffensen, J.-P., Gibbard, P., Hoek, W., Lowe, J., Andrews, J., Björck, S., Cwynar, L. C., Hughen, K., Kershaw, P., Kromer, B., Litt, T., Lowe, D. J., Nakagawa, T., Newnham, R., & Schwander, J. (2009). Formal definition and dating of the GSSP (Global Stratotype Section and Point) for the base of the Holocene using the Greenland NGRIP ice core, and selected auxiliary records. *Journal of Quaternary Science, 24*(1), 3-17. [https://stratigraphy.org/gssps/files/holocene.pdf](https://stratigraphy.org/gssps/files/holocene.pdf)
+
+White, L. (1967). The historical roots of our ecologic crisis. *Science, 155*(3767), 1203-1207. [https://doi.org/10.1126/science.155.3767.1203](https://doi.org/10.1126/science.155.3767.1203)
+
+Whiten, A., Goodall, J., McGrew, W. C., Nishida, T., Reynolds, V., Sugiyama, Y., Tutin, C. E. G., Wrangham, R. W., & Boesch, C. (1999). Cultures in chimpanzees. *Nature, 399*(6737), 682-685. [https://www.nature.com/articles/21415](https://www.nature.com/articles/21415)
+
+Wicks, R. (2026). Arthur Schopenhauer. In *The Stanford Encyclopedia of Philosophy*. Stanford University. [https://plato.stanford.edu/entries/schopenhauer/](https://plato.stanford.edu/entries/schopenhauer/)
+
+Wikipedia. (t.t.). *Forensic anthropology*. Wikipedia. [https://en.wikipedia.org/wiki/Forensic_anthropology](https://en.wikipedia.org/wiki/Forensic_anthropology)
+
+Wikipedia. (t.t.). *Gibbon*. Wikipedia. [https://en.wikipedia.org/wiki/Gibbon](https://en.wikipedia.org/wiki/Gibbon)
+
+Wikipedia. (t.t.). *Minangkabau people*. Wikipedia. [https://en.wikipedia.org/wiki/Minangkabau_people](https://en.wikipedia.org/wiki/Minangkabau_people)
+
+Wikipedia. (t.t.). *Paleoanthropology*. Wikipedia. [https://en.wikipedia.org/wiki/Paleoanthropology](https://en.wikipedia.org/wiki/Paleoanthropology)
+
+Wikipedia. (t.t.). *Simian*. Wikipedia. [https://en.wikipedia.org/wiki/Simiiformes](https://en.wikipedia.org/wiki/Simiiformes)
+
+Wikipedia. (t.t.). *Teknonymy*. Wikipedia. [https://en.wikipedia.org/wiki/Teknonymy](https://en.wikipedia.org/wiki/Teknonymy)
+
+Wikipedia. (t.t.). *The Wolf Man (1941 film)*. Wikipedia. [https://en.wikipedia.org/wiki/The_Wolf_Man_%281941_film%29](https://en.wikipedia.org/wiki/The_Wolf_Man_%281941_film%29)
+
+Wiktionary. (t.t.). *-cene*. Wiktionary. [https://en.wiktionary.org/wiki/-cene](https://en.wiktionary.org/wiki/-cene)
+
+Wiktionary. (t.t.). *anthropocentrism*. Wiktionary. [https://en.wiktionary.org/wiki/anthropocentrism](https://en.wiktionary.org/wiki/anthropocentrism)
+
+Wiktionary. (t.t.). *anthropoid*. Wiktionary. [https://en.wiktionary.org/wiki/anthropoid](https://en.wiktionary.org/wiki/anthropoid)
+
+Wiktionary. (t.t.). *anthropology*. Wiktionary. [https://en.wiktionary.org/wiki/anthropology](https://en.wiktionary.org/wiki/anthropology)
+
+Wiktionary. (t.t.). *anthropometry*. Wiktionary. [https://en.wiktionary.org/wiki/anthropometry](https://en.wiktionary.org/wiki/anthropometry)
+
+Wiktionary. (t.t.). *anthropomorphism*. Wiktionary. [https://en.wiktionary.org/wiki/anthropomorphism](https://en.wiktionary.org/wiki/anthropomorphism)
+
+Wiktionary. (t.t.). *anthroponymy*. Wiktionary. [https://en.wiktionary.org/wiki/anthroponymy](https://en.wiktionary.org/wiki/anthroponymy)
+
+Wiktionary. (t.t.). *anthropophagy*. Wiktionary. [https://en.wiktionary.org/wiki/anthropophagy](https://en.wiktionary.org/wiki/anthropophagy)
+
+Wiktionary. (t.t.). *cannibal*. Wiktionary. [https://en.wiktionary.org/wiki/cannibal](https://en.wiktionary.org/wiki/cannibal)
+
+Wiktionary. (t.t.). *lycanthropy*. Wiktionary. [https://en.wiktionary.org/wiki/lycanthropy](https://en.wiktionary.org/wiki/lycanthropy)
+
+Wiktionary. (t.t.). *Lycaon*. Wiktionary. [https://en.wiktionary.org/wiki/Lycaon](https://en.wiktionary.org/wiki/Lycaon)
+
+Wiktionary. (t.t.). *misanthropy*. Wiktionary. [https://en.wiktionary.org/wiki/misanthropy](https://en.wiktionary.org/wiki/misanthropy)
+
+Wiktionary. (t.t.). *philanthropy*. Wiktionary. [https://en.wiktionary.org/wiki/philanthropy](https://en.wiktionary.org/wiki/philanthropy)
+
+Wiktionary. (t.t.). *Robert*. Wiktionary. [https://en.wiktionary.org/wiki/Robert](https://en.wiktionary.org/wiki/Robert)
+
+Wiktionary. (t.t.). *ἀνδρόγυνος*. Wiktionary. [https://en.wiktionary.org/wiki/%E1%BC%80%CE%BD%CE%B4%CF%81%CF%8C%CE%B3%CF%85%CE%BD%CE%BF%CF%82](https://en.wiktionary.org/wiki/%E1%BC%80%CE%BD%CE%B4%CF%81%CF%8C%CE%B3%CF%85%CE%BD%CE%BF%CF%82)
+
+Wiktionary. (t.t.). *ἀνήρ*. Wiktionary. [https://en.wiktionary.org/wiki/%E1%BC%80%CE%BD%CE%AE%CF%81](https://en.wiktionary.org/wiki/%E1%BC%80%CE%BD%CE%AE%CF%81)
+
+Wiktionary. (t.t.). *ἄνθρωπος*. Wiktionary. [https://en.wiktionary.org/wiki/%E1%BC%84%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82](https://en.wiktionary.org/wiki/%E1%BC%84%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82)
+
+Wiktionary. (t.t.). *βροτός*. Wiktionary. [https://en.wiktionary.org/wiki/%CE%B2%CF%81%CE%BF%CF%84%CF%8C%CF%82](https://en.wiktionary.org/wiki/%CE%B2%CF%81%CE%BF%CF%84%CF%8C%CF%82)
+
+Wiktionary. (t.t.). *κέντρον*. Wiktionary. [https://en.wiktionary.org/wiki/%CE%BA%CE%AD%CE%BD%CF%84%CF%81%CE%BF%CE%BD](https://en.wiktionary.org/wiki/%CE%BA%CE%AD%CE%BD%CF%84%CF%81%CE%BF%CE%BD)
+
+Wiktionary. (t.t.). *λυκάνθρωπος*. Wiktionary. [https://en.wiktionary.org/wiki/%CE%BB%CF%85%CE%BA%CE%AC%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82](https://en.wiktionary.org/wiki/%CE%BB%CF%85%CE%BA%CE%AC%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82)
+
+Wiktionary. (t.t.). *μισάνθρωπος*. Wiktionary. [https://en.wiktionary.org/wiki/%CE%BC%CE%B9%CF%83%CE%AC%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82](https://en.wiktionary.org/wiki/%CE%BC%CE%B9%CF%83%CE%AC%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82)
+
+Wiktionary. (t.t.). *μορφή*. Wiktionary. [https://en.wiktionary.org/wiki/%CE%BC%CE%BF%CF%81%CF%86%CE%AE](https://en.wiktionary.org/wiki/%CE%BC%CE%BF%CF%81%CF%86%CE%AE)
+
+Wiktionary. (t.t.). *παλαιός*. Wiktionary. [https://en.wiktionary.org/wiki/%CF%80%CE%B1%CE%BB%CE%B1%CE%B9%CF%8C%CF%82](https://en.wiktionary.org/wiki/%CF%80%CE%B1%CE%BB%CE%B1%CE%B9%CF%8C%CF%82)
+
+Wiktionary. (t.t.). *φαγεῖν*. Wiktionary. [https://en.wiktionary.org/wiki/%CF%86%CE%B1%CE%B3%CE%B5%E1%BF%96%CE%BD](https://en.wiktionary.org/wiki/%CF%86%CE%B1%CE%B3%CE%B5%E1%BF%96%CE%BD)
+
+Wiktionary. (t.t.). *φιλανθρωπία*. Wiktionary. [https://en.wiktionary.org/wiki/%CF%86%CE%B9%CE%BB%CE%B1%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%AF%CE%B1](https://en.wiktionary.org/wiki/%CF%86%CE%B9%CE%BB%CE%B1%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%AF%CE%B1)
+
+Wiktionary. (t.t.). *יוחנן*. Wiktionary. [https://en.wiktionary.org/wiki/%D7%99%D7%95%D7%97%D7%A0%D7%9F](https://en.wiktionary.org/wiki/%D7%99%D7%95%D7%97%D7%A0%D7%9F)
+
+Wilke, C. (2020). *Microplastics are showing up in places as remote as Mount Everest*. Science News. [https://sciencenews.org/article/plastics-remote-places-microplastics-earth-mount-everest](https://sciencenews.org/article/plastics-remote-places-microplastics-earth-mount-everest)
+
+Windhager, S., Slice, D. E., Schaefer, K., Oberzaucher, E., Thorstensen, T., & Grammer, K. (2008). Face to face: The perception of automotive designs. *Human Nature, 19*(4), 331-346. [https://link.springer.com/article/10.1007/s12110-008-9047-z](https://link.springer.com/article/10.1007/s12110-008-9047-z)
+
+World Health Organization Regional Office for Africa. (t.t.). *Encouraging safe and dignified burial of people who have died from Ebola*. World Health Organization. [https://www.afro.who.int/countries/democratic-republic-of-congo/multimedia/encouraging-safe-and-dignified-burial-people-who-have-died-ebola](https://www.afro.who.int/countries/democratic-republic-of-congo/multimedia/encouraging-safe-and-dignified-burial-people-who-have-died-ebola)',
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -34641,8 +34743,8 @@ Liu, C., Agrawal, P., Sarkar, N., & Chen, S. (2009). Dynamic difficulty adjustme
 ---
 
 *Semua tautan DOI diverifikasi aktif pada Juni 2026.*',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -35761,8 +35863,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Elkind, D. (1967). Egocentrism in adolescence. *Child Development, 38*(4), 1025-1034. [https://doi.org/10.2307/1127100](https://doi.org/10.2307/1127100)
 - Fischer, K. W. (1980). A theory of cognitive development: The control and construction of hierarchies of skills. *Psychological Review, 87*(6), 477-531. [https://doi.org/10.1037/0033-295X.87.6.477](https://doi.org/10.1037/0033-295X.87.6.477)
 - Pascual-Leone, J. (1970). A mathematical model for the transition rule in Piaget''s developmental stages. *Acta Psychologica, 32*, 301-345. [https://doi.org/10.1016/0001-6918(70)90108-3](https://doi.org/10.1016/0001-6918(70)90108-3)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -36765,8 +36867,8 @@ Berikut adalah daftar sumber pustaka dan referensi akademik yang dirujuk dalam k
 - Sinclair, J. M., & Coulthard, R. M. (1975). *Towards an analysis of discourse: The English used by teachers and pupils*. Oxford University Press. [https://catalog.hathitrust.org/Record/000032140](https://catalog.hathitrust.org/Record/000032140)
 - Stubbs, M. (1983). *Discourse analysis: The sociolinguistic analysis of natural language*. University of Chicago Press. [https://press.uchicago.edu/ucp/books/book/chicago/D/bo50778907.html](https://press.uchicago.edu/ucp/books/book/chicago/D/bo50778907.html)
 - van Lier, L. (1996). *Interaction in the language curriculum: Awareness, autonomy and authenticity*. Longman. [https://doi.org/10.4324/9781315843223](https://doi.org/10.4324/9781315843223)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -36794,7 +36896,7 @@ Bab ini tidak langsung memberi jawaban. Tujuannya lebih sederhana. Bab ini ingin
 
 ### Lima Bentuk Cinta Bertepuk Sebelah Tangan
 
-Istilah yang dipakai para peneliti adalah *unrequited love*, yaitu cinta yang tidak berbalas. Dalam penelitian [Bringle dan rekan (2013)](https://doi.org/10.1177/2158244013492160), istilah ini mencakup beberapa jenis pengalaman, mulai dari naksir orang terkenal (misalnya seorang bintang), naksir seseorang yang ada di sekitar kita, mengejar seseorang, merindukan orang yang dulu pernah menjadi kekasih, sampai cinta yang tidak setara (*unequal love*). Naksir seseorang di sekitar kita pernah dialami 63% peserta, sedangkan naksir orang terkenal 48%.
+Istilah yang dipakai para peneliti adalah *unrequited love*, yaitu cinta yang tidak berbalas. Dalam penelitian Bringle dan rekan (2013), istilah ini mencakup beberapa jenis pengalaman, mulai dari naksir orang terkenal (misalnya seorang bintang), naksir seseorang yang ada di sekitar kita, mengejar seseorang, merindukan orang yang dulu pernah menjadi kekasih, sampai cinta yang tidak setara (*unequal love*). Naksir seseorang di sekitar kita pernah dialami 63% peserta, sedangkan naksir orang terkenal 48%.
 
 Jenis-jenis ini menarik karena memperlihatkan bahwa cinta tak berbalas tidak selalu berupa drama besar. Rasa naksir pada seorang bintang masuk ke dalamnya. Begitu juga rasa pada teman satu kelompok yang tidak pernah kamu ungkapkan. Yang menyatukan semuanya adalah perasaan yang tidak bertemu dengan perasaan yang sama dari pihak lain.
 
@@ -36806,7 +36908,7 @@ Penelitian kedua dalam laporan yang sama membandingkan rasanya. Dibanding cinta 
 
 ### Catatan Kecil tentang Sampel Penelitian Ini
 
-Sebelum menarik kesimpulan, ada tiga batasan yang perlu kamu ingat dari [penelitian tersebut](https://doi.org/10.1177/2158244013492160):
+Sebelum menarik kesimpulan, ada tiga batasan yang perlu kamu ingat dari penelitian tersebut:
 
 - Pesertanya adalah pelajar yang dipilih karena mudah dijangkau (sampel kemudahan). Sampel seperti ini tidak mewakili seluruh masyarakat.
 - Yang diukur hanya sisi orang yang menyimpan rasa. Sisi orang yang disukai tidak ikut diukur.
@@ -36816,7 +36918,7 @@ Karena itu, angka 88% sebaiknya dibaca sebagai petunjuk bahwa pengalaman ini laz
 
 ### Cinta Tak Berbalas Menekan Dua Pihak
 
-Kamu mungkin membayangkan hanya ada satu pihak yang terluka, yaitu orang yang cintanya ditolak. Padahal penelitian lain memotret cerita dari kedua sisi. [Baumeister dan rekan (1993)](https://doi.org/10.1037/0022-3514.64.3.377) menggambarkan cinta tak berbalas sebagai *"a bilaterally distressing experience marked by mutual incomprehension and emotional interdependence"*. Kurang lebih artinya pengalaman yang menekan bagi kedua belah pihak, ditandai dengan sikap saling tidak memahami dan perasaan yang saling bergantung.
+Kamu mungkin membayangkan hanya ada satu pihak yang terluka, yaitu orang yang cintanya ditolak. Padahal penelitian lain memotret cerita dari kedua sisi. Baumeister dan rekan (1993) menggambarkan cinta tak berbalas sebagai *"a bilaterally distressing experience marked by mutual incomprehension and emotional interdependence"*. Kurang lebih artinya pengalaman yang menekan bagi kedua belah pihak, ditandai dengan sikap saling tidak memahami dan perasaan yang saling bergantung.
 
 Kalimat itu penting untuk buku ini. Orang yang disukai dan orang yang menyukai terjebak dalam situasi yang sama, hanya dari sudut yang berbeda. Tidak ada yang perlu dipandang sebagai tokoh jahat yang dingin atau sekadar pihak yang lemah.
 
@@ -36861,7 +36963,7 @@ Bab ini membahas kenapa, menurut sebuah teori, orang yang tertarik bisa memilih 
 
 ### Logika di Balik Ucapan yang Memutar
 
-Pada 2008, [Pinker, Nowak, dan Lee](https://doi.org/10.1073/pnas.0707192105) menulis esai perspektif berjudul "The logic of indirect speech" di jurnal PNAS. Isinya argumen teoretis tentang mengapa manusia begitu sering berbicara secara tidak langsung, tanpa eksperimen yang dilaporkan.
+Pada 2008, Pinker, Nowak, dan Lee menulis esai perspektif berjudul "The logic of indirect speech" di jurnal PNAS. Isinya argumen teoretis tentang mengapa manusia begitu sering berbicara secara tidak langsung, tanpa eksperimen yang dilaporkan.
 
 Contoh pertama yang mereka angkat adalah rayuan. Kalimat klasik dalam bahasa Inggris, "Would you like to come up and see my etchings?" (mau mampir ke atas melihat koleksi gambar cetakku?), jelas menyimpan maksud lain di balik undangan melihat karya seni. Maksudnya bisa ditangkap, tetapi tidak pernah benar-benar diucapkan.
 
@@ -36875,7 +36977,7 @@ Satu kalimat dari esai itu layak diingat: "The deniability, then, doesn''t have 
 
 Kembali ke pesan tadi. Kamu mungkin langsung menangkap bahwa "sudah ada yang ngajak jalan?" menanyakan hal lain di luar jadwal. Pengirimnya mungkin juga tahu bahwa kamu tahu. Tetapi selama kalimatnya masih bisa dibaca sebagai basa-basi, kedua pihak punya pintu keluar. Ia bisa bilang "cuma iseng nanya", dan kamu bisa menjawab tanpa membahas perasaan siapa pun.
 
-[Pinker dan rekan (2008)](https://doi.org/10.1073/pnas.0707192105) menyebut bahwa ketidaklangsungan membantu menghindari "the emotional cost of a relationship mismatch", yaitu ongkos emosional ketika dua orang ternyata memandang hubungan mereka secara berbeda. Mereka juga menduga cara ini membuat kedua pihak lebih mudah kembali ke hubungan semula bila tawarannya ditolak. Perlu dicatat, ini masih hipotesis mereka dan belum diuji dalam tulisan itu.
+Pinker dan rekan (2008) menyebut bahwa ketidaklangsungan membantu menghindari "the emotional cost of a relationship mismatch", yaitu ongkos emosional ketika dua orang ternyata memandang hubungan mereka secara berbeda. Mereka juga menduga cara ini membuat kedua pihak lebih mudah kembali ke hubungan semula bila tawarannya ditolak. Perlu dicatat, ini masih hipotesis mereka dan belum diuji dalam tulisan itu.
 
 ### Pengetahuan Bersama yang Tidak Bisa Ditarik
 
@@ -36887,11 +36989,11 @@ Pertanyaan memutar, dalam teori ini, menunda momen itu. Ia mengirim sinyal tanpa
 
 ### Penyangkalan Tingkat Kedua yang Mencegah Gosip
 
-Dua tahun kemudian, [Lee dan Pinker (2010)](https://doi.org/10.1037/a0019688) mengembangkan gagasan ini menjadi teori *strategic speaker*, atau pembicara strategis, di jurnal Psychological Review. Dalam ringkasan tulisan itu, pembicara strategis digambarkan mencari ruang penyangkalan ketika ia tidak yakin apakah pendengarnya akan bersikap kooperatif atau bermusuhan.
+Dua tahun kemudian, Lee dan Pinker (2010) mengembangkan gagasan ini menjadi teori *strategic speaker*, atau pembicara strategis, di jurnal Psychological Review. Dalam teori itu, pembicara strategis digambarkan mencari ruang penyangkalan ketika ia tidak yakin apakah pendengarnya akan bersikap kooperatif atau bermusuhan.
 
 Mereka juga mencatat bahwa dalam percakapan sehari-hari, hukuman yang ingin dihindari pembicara bisa sebatas sanksi emosional. Pertanyaan soal status hubungan bisa dibilang masuk wilayah ini.
 
-Gagasan lain dalam tulisan itu adalah *higher-order plausible deniability*, atau penyangkalan tingkat kedua. Dalam rumusan [Lee dan Pinker](https://doi.org/10.1037/a0019688), bahkan ketika kesediaan pendengar sudah diketahui, ucapan tidak langsung masih berguna karena mencegah kepastian, gosip, dan terbentuknya pengetahuan bersama tentang permintaan itu.
+Gagasan lain dalam tulisan itu adalah *higher-order plausible deniability*, atau penyangkalan tingkat kedua. Dalam rumusan Lee dan Pinker, bahkan ketika kesediaan pendengar sudah diketahui, ucapan tidak langsung masih berguna karena mencegah kepastian, gosip, dan terbentuknya pengetahuan bersama tentang permintaan itu.
 
 Jadi, menurut teori ini, orang yang cukup yakin kamu akan menyambut ajakannya mungkin tetap memilih jalan memutar. Ia menjaga agar maksudnya tidak menjadi sesuatu yang pasti dan bisa dibicarakan orang lain.
 
@@ -36925,7 +37027,7 @@ Di bab ini kita melihat apa kata penelitian tentang *flirting*, atau tebar peson
 
 ### Lima Gaya Tebar Pesona
 
-Hall dan rekan-rekannya menyusun sebuah alat ukur bernama *Flirting Styles Inventory* ([Hall dkk., 2010](https://doi.org/10.1080/01463373.2010.524874)). Judul penelitiannya menyebut topik ini sebagai perbedaan individual dalam cara mengomunikasikan ketertarikan romantis. Artinya, orang berbeda-beda dalam cara menunjukkan rasa suka.
+Hall dan rekan-rekannya menyusun sebuah alat ukur bernama *Flirting Styles Inventory* (Hall dkk., 2010). Penelitian itu memandang topik ini sebagai perbedaan individual dalam cara mengomunikasikan ketertarikan romantis. Artinya, orang berbeda-beda dalam cara menunjukkan rasa suka.
 
 Dari alat ukur itu dikenal lima gaya:
 
@@ -36937,19 +37039,19 @@ Dari alat ukur itu dikenal lima gaya:
 
 ### Gerak-gerik Tiga Gaya di Obrolan Pertama
 
-Sebagian gaya itu juga tampak dalam perilaku. [Hall dan Xing (2015)](https://doi.org/10.1007/s10919-014-0199-8) mengamati 51 pasang orang asing, atau 102 orang, yang mengobrol selama 10 sampai 12 menit. Ringkasan penelitian mereka mencatat tiga pola berikut.
+Sebagian gaya itu juga tampak dalam perilaku. Hall dan Xing (2015) mengamati 51 pasang orang asing, atau 102 orang, yang mengobrol selama 10 sampai 12 menit. Hasilnya memperlihatkan tiga pola berikut.
 
 - orang bergaya sopan menunjukkan perilaku yang lebih menahan diri dan menjaga jarak;
 - orang bergaya jenaka menunjukkan perilaku yang lebih jelas melibatkan lawan bicara dan lebih kentara menggoda;
 - orang bergaya tulus lebih banyak tersenyum dan lebih sedikit gelisah (*fidgeting*).
 
-Gambaran yang lebih hidup datang dari sebuah [rilis berita universitas](https://news.ku.edu/news/article/2013/09/11/new-book-outlines-five-types-flirting-styles) tahun 2013 tentang buku Hall. Orang bergaya jenaka, misalnya, menikmati tebar pesona demi kesenangannya sendiri, bahkan ketika hubungan atau kencan singkat adalah hal terakhir di pikirannya. Orang bergaya sopan bisa butuh waktu sangat lama sampai pesannya tersampaikan. Orang bergaya fisik lebih mungkin mengira lawan bicaranya tertarik, padahal tidak. Sementara itu, orang bergaya tulus mencari kedekatan emosional.
+Gambaran yang lebih hidup datang dari sebuah rilis berita universitas tahun 2013 tentang buku Hall. Orang bergaya jenaka, misalnya, menikmati tebar pesona demi kesenangannya sendiri, bahkan ketika hubungan atau kencan singkat adalah hal terakhir di pikirannya. Orang bergaya sopan bisa butuh waktu sangat lama sampai pesannya tersampaikan. Orang bergaya fisik lebih mungkin mengira lawan bicaranya tertarik, padahal tidak. Sementara itu, orang bergaya tulus mencari kedekatan emosional.
 
 Coba bayangkan akibatnya. Candaan dari orang bergaya jenaka bisa terasa seperti rayuan, padahal mungkin dia hanya menikmati obrolan. Sebaliknya, orang bergaya sopan bisa saja sedang tertarik tanpa kamu sadari. Perilaku yang sama bisa membawa niat yang berbeda, tergantung siapa pelakunya.
 
 ### Enam Alasan di Balik Tebar Pesona
 
-Selain gaya, ada pula alasan. [Henningsen (2004)](https://doi.org/10.1023/B:SERS.0000023068.49352.4b) menyebut enam motivasi orang melakukan *flirting*:
+Selain gaya, ada pula alasan. Henningsen (2004) menyebut enam motivasi orang melakukan *flirting*:
 
 - seks (*sex*);
 - kesenangan (*fun*);
@@ -36964,7 +37066,7 @@ Henningsen membingkai temuan ini sebagai sumber salah komunikasi. Kalau dua oran
 
 ### Keramahan yang Disangka Rayuan
 
-Soal keramahan yang disalahartikan ini sudah diteliti sejak lama. Judul penelitian [Abbey (1982)](https://doi.org/10.1037/0022-3514.42.5.830) langsung bertanya apakah laki-laki salah membaca keramahan perempuan. Penelitian ini berlangsung di laboratorium dalam 36 sesi dengan 144 mahasiswa. Peserta mengobrol selama lima menit, sementara pengamat lain menonton tanpa terlihat.
+Soal keramahan yang disalahartikan ini sudah diteliti sejak lama. Abbey (1982) langsung bertanya apakah laki-laki salah membaca keramahan perempuan. Penelitian ini berlangsung di laboratorium dalam 36 sesi dengan 144 mahasiswa. Peserta mengobrol selama lima menit, sementara pengamat lain menonton tanpa terlihat.
 
 Hasilnya, peserta laki-laki, baik yang ikut mengobrol maupun yang mengamati, menilai lawan bicara perempuan dalam percakapan itu lebih *promiscuous* dan *seductive*, kira-kira berarti lebih bebas secara seksual dan lebih menggoda, dibanding penilaian peserta perempuan.
 
@@ -37000,19 +37102,19 @@ Di bab 2 kita melihat teori tentang mengapa ketertarikan kadang datang secara ti
 
 ### Tebakan Keliru Si Pemberi Pujian
 
-[Zhao dan Epley (2021)](https://doi.org/10.1037/pspa0000277) menjalankan sembilan eksperimen tentang pujian. Dalam ringkasan penelitian mereka, orang yang memberi pujian meremehkan seberapa senang penerimanya nanti, sekaligus melebih-lebihkan seberapa canggung penerima itu akan merasa.
+Zhao dan Epley (2021) menjalankan sembilan eksperimen tentang pujian. Hasilnya, orang yang memberi pujian meremehkan seberapa senang penerimanya nanti, sekaligus melebih-lebihkan seberapa canggung penerima itu akan merasa.
 
 Naskah Zhao dan Epley memberi contoh dari eksperimen pertama. Di sana pemberi pujian menebak rasa canggung penerima di skor 3,46, padahal penerima sendiri melaporkan 2,06. Naskah yang sama mencatat bahwa membaca pujian tidak membuat penerima merasa lebih canggung dibanding kelompok kontrol.
 
-[Boothby dan Bohns (2021)](https://doi.org/10.1177/0146167220949003) menemukan pola yang mirip dalam lima studi. Pemberi pujian meremehkan seberapa positif perasaan penerima, dan melebih-lebihkan seberapa terganggu serta tidak nyaman penerima akan merasa. Kekeliruan ini tetap ada bahkan ketika mereka menengok ke belakang, setelah pujian itu disampaikan.
+Boothby dan Bohns (2021) menemukan pola yang mirip dalam lima studi. Pemberi pujian meremehkan seberapa positif perasaan penerima, dan melebih-lebihkan seberapa terganggu serta tidak nyaman penerima akan merasa. Kekeliruan ini tetap ada bahkan ketika mereka menengok ke belakang, setelah pujian itu disampaikan.
 
 Jadi, dalam dua penelitian ini, rasa canggung yang dibayangkan pemberi lebih besar daripada yang dilaporkan penerima.
 
 ### Kecemasan yang Membuat Pujian Ditahan
 
-Kenapa pemberi bisa salah menebak? [Boothby dan Bohns](https://doi.org/10.1177/0146167220949003) menjawab bahwa kekeliruan itu bersumber dari kecemasan pemberi sendiri tentang kecakapannya.
+Kenapa pemberi bisa salah menebak? Boothby dan Bohns menjawab bahwa kekeliruan itu bersumber dari kecemasan pemberi sendiri tentang kecakapannya.
 
-Menurut judul makalah [Zhao dan Epley](https://doi.org/10.1037/pspa0000277), meremehkan dampak positif pujian menjadi penghalang untuk mengungkapkannya. Kemungkinan, orang menahan pujian karena membayangkan suasana jadi kikuk, padahal penerimanya cenderung lebih senang daripada yang dibayangkan.
+Bagi Zhao dan Epley, meremehkan dampak positif pujian menjadi penghalang untuk mengungkapkannya. Kemungkinan, orang menahan pujian karena membayangkan suasana jadi kikuk, padahal penerimanya cenderung lebih senang daripada yang dibayangkan.
 
 Boothby dan Bohns juga melaporkan bahwa pemberi pujian merasa lebih baik setelah benar-benar menyampaikannya.
 
@@ -37073,7 +37175,7 @@ Sebelum lanjut, satu hal perlu jelas. Bab ini membahas cara mengatur kecepatan p
 
 ### Sapaan Rutin dalam Tahap Awal Penipuan Asmara
 
-Peneliti Whitty mewawancarai dua puluh orang yang pernah menjadi korban penipuan asmara daring (*romance scam*), baik yang kehilangan uang maupun yang tidak. Dari wawancara itu ia menyusun [model tahapan penipuan asmara daring](https://doi.org/10.1093/bjc/azt009). Tiga tahap pertamanya adalah:
+Peneliti Whitty mewawancarai dua puluh orang yang pernah menjadi korban penipuan asmara daring (*romance scam*), baik yang kehilangan uang maupun yang tidak. Dari wawancara itu ia menyusun model tahapan penipuan asmara daring. Tiga tahap pertamanya adalah:
 
 - Tahap 1, korban termotivasi untuk menemukan pasangan yang ideal.
 - Tahap 2, korban disuguhi profil yang tampak ideal.
@@ -37095,21 +37197,21 @@ Pesan selamat pagi tidak otomatis berbahaya, karena sapaan rutin juga bisa datan
 
 ### Ketika AI Ikut Menulis Pesan Rayuan
 
-Ada lapisan baru yang perlu kamu tahu. Survei vendor [McAfee](https://www.mcafee.com/blogs/internet-security/love-bytes-how-ai-is-shaping-modern-love/) pada Januari 2024 terhadap 7.000 orang dewasa di tujuh negara mencatat hampir satu dari empat orang Amerika pernah mempercantik foto atau konten kencan mereka dengan AI (*artificial intelligence*, kecerdasan buatan). Survei yang sama mencatat bahwa hanya 24% responden yakin bisa mengenali pesan tulisan AI.
+Ada lapisan baru yang perlu kamu tahu. Survei vendor McAfee pada Januari 2024 terhadap 7.000 orang dewasa di tujuh negara mencatat hampir satu dari empat orang Amerika pernah mempercantik foto atau konten kencan mereka dengan AI (*artificial intelligence*, kecerdasan buatan). Survei yang sama mencatat bahwa hanya 24% responden yakin bisa mengenali pesan tulisan AI.
 
-[Laporan Mashable](https://mashable.com/article/singles-using-ai-to-date-up-300-percent-match) tentang survei Match dan Kinsey Institute terhadap sekitar 5.000 lajang di Amerika Serikat mencatat 26% memakai AI untuk membantu urusan kencan, sementara 36% menganggap memakai AI untuk membuat percakapan sebagai alasan untuk mundur (*dealbreaker*).
+Laporan Mashable tentang survei Match dan Kinsey Institute terhadap sekitar 5.000 lajang di Amerika Serikat mencatat 26% memakai AI untuk membantu urusan kencan, sementara 36% menganggap memakai AI untuk membuat percakapan sebagai alasan untuk mundur (*dealbreaker*).
 
 Angka-angka ini mengingatkan bahwa pesan yang manis dan rapi belum tentu ditulis sendiri oleh pengirimnya. Kalimat indah tidak perlu langsung dicurigai. Untuk menilai seseorang, lihat juga apakah tindakannya konsisten dengan kata-katanya.
 
 ### Gambaran Kekerasan Berbasis Gender dari CATAHU 2025
 
-Di Indonesia, Komnas Perempuan mencatat dalam [CATAHU 2025](https://komnasperempuan.go.id/catatan-tahunan-detail/catahu-2025-menguatkan-data-mengatasi-kerentanan-mendesak-negara-bersikap-untuk-keadilan-korban) sebanyak 376.529 kasus kekerasan berbasis gender terhadap perempuan sepanjang 2025, dan 89,76% di antaranya terjadi di ranah personal. Angka ini menggambarkan kekerasan berbasis gender yang tercatat secara umum. Angka itu tidak mengukur risiko bertemu kenalan daring.
+Di Indonesia, Komnas Perempuan mencatat dalam CATAHU 2025 sebanyak 376.529 kasus kekerasan berbasis gender terhadap perempuan sepanjang 2025, dan 89,76% di antaranya terjadi di ranah personal. Angka ini menggambarkan kekerasan berbasis gender yang tercatat secara umum. Angka itu tidak mengukur risiko bertemu kenalan daring.
 
-[Lembar fakta CATAHU 2025](https://komnasperempuan.go.id/file-manager/frontend/Lembar%20Fakta%20CATAHU%20Komnas%20Perempuan%202025?ref=IkltVjVTakZqTWxa66993c4d1ef55c649529ce5934120c9994fNVNXcHZhVm96Vm14ak0xRnBURU5LYldGWGVHeGliVVowV2xOSk5rbHFWVFJQVjBwcFdtcGthVXhYUm1sTmFrVjBUa2RWTVU1RE1EVk5SRWw2VEZSRmVsbDZTbWhhUjBacFRUSkpORTE1TlZGU1JWbHBURU5LYTFsWVVteFlNMHBzWTFoV2JHTXpVV2xQYVVsNVRVUkpNa3hVUVhwTVZFMTNTVVJGTUU5cVZUVlBha1V5U1dsM2FWcFlhSGRoV0Vwb1pFZHNkbUpwU1RaSmFrbDNUV3BaZEUxRVRYUk5la0ZuVFZSVk5rNVVhelpOVkZscFpsRTlQU0k9Ig%3D%3D) menyebut bahwa di antara pengaduan yang masuk ke Komnas Perempuan, kekerasan berbasis gender *online* (KBGO) masih menjadi bentuk yang paling dominan, dengan 1.091 kasus pada 2025. Bacalah angka ini dengan tepat. Angka 1.091 hanya menghitung pengaduan ke Komnas Perempuan, sehingga jumlah seluruh kasus KBGO di Indonesia tidak tergambar di sana.
+Lembar fakta CATAHU 2025 menyebut bahwa di antara pengaduan yang masuk ke Komnas Perempuan, kekerasan berbasis gender *online* (KBGO) masih menjadi bentuk yang paling dominan, dengan 1.091 kasus pada 2025. Bacalah angka ini dengan tepat. Angka 1.091 hanya menghitung pengaduan ke Komnas Perempuan, sehingga jumlah seluruh kasus KBGO di Indonesia tidak tergambar di sana.
 
 ### Kebiasaan Aman Sebelum Bertemu Kenalan Daring
 
-Panduan kencan aman dari [RAINN](https://rainn.org/strategies-to-reduce-risk-increase-safety/tips-for-safer-dating-online-and-in-person/) bisa kamu sesuaikan menjadi beberapa kebiasaan sederhana:
+Panduan kencan aman dari RAINN bisa kamu sesuaikan menjadi beberapa kebiasaan sederhana:
 
 - Luangkan waktu untuk mengenal orangnya, dan bertemu hanya saat kamu sudah nyaman. Desakan untuk cepat bertemu adalah tanda bahaya (*red flag*).
 - Jangan terburu-buru memindahkan obrolan keluar dari platform tempat kalian berkenalan. McAfee juga mencatat bahwa penipu cepat memindahkan percakapan ke aplikasi chat lain.
@@ -37139,35 +37241,35 @@ Kenyataannya jarang semulus itu. Bayangkan seorang teman sekelas yang mulai seri
 
 ### Rasa Bersalah Pihak yang Menolak
 
-Di bab 1 kamu sudah berkenalan dengan penelitian [Baumeister dan rekan (1993)](https://doi.org/10.1037/0022-3514.64.3.377) yang mengumpulkan cerita dari dua sisi cinta yang tidak berbalas. Di bab ini kita memusatkan perhatian pada satu sisi saja, yaitu orang yang ditaksir tetapi tidak membalas.
+Di bab 1 kamu sudah berkenalan dengan penelitian Baumeister dan rekan (1993) yang mengumpulkan cerita dari dua sisi cinta yang tidak berbalas. Di bab ini kita memusatkan perhatian pada satu sisi saja, yaitu orang yang ditaksir tetapi tidak membalas.
 
-Dalam ringkasan penelitian itu, para penolak menggambarkan diri mereka tidak bersalah secara moral. Mereka tidak merasa telah berbuat jahat. Meski begitu, mereka tetap merasa bersalah karena telah menyakiti seseorang. Dua perasaan ini hidup berdampingan.
+Dalam penelitian itu, para penolak menggambarkan diri mereka tidak bersalah secara moral. Mereka tidak merasa telah berbuat jahat. Meski begitu, mereka tetap merasa bersalah karena telah menyakiti seseorang. Dua perasaan ini hidup berdampingan.
 
 Ada temuan lain dari penelitian yang sama. Banyak penolak memandang usaha gigih dari pihak yang menyukai mereka sebagai sesuatu yang mengganggu dan menjengkelkan. Jadi, penolak bisa merasa bersalah dan terganggu pada waktu yang sama.
 
-Para penolak juga menyusun cerita versi mereka sendiri, semacam penjelasan tentang apa yang terjadi, yang disusun untuk mengurangi rasa bersalah. Judul makalah itu mencantumkan kata *scriptlessness*. Ringkasannya tidak menjelaskan maksud istilah itu, jadi kita cukup mencatat bahwa judulnya menyebutnya, tanpa menebak artinya.
+Para penolak juga menyusun cerita versi mereka sendiri, semacam penjelasan tentang apa yang terjadi, yang disusun untuk mengurangi rasa bersalah.
 
 Sisi yang lain, yaitu orang yang ditolak, punya ceritanya sendiri. Kita akan mendengarnya di bab 9.
 
 ### Penolakan Bayangan Lebih Mudah daripada Penolakan Nyata
 
-Coba tanyakan pada dirimu, "Kalau ada orang yang tidak cocok denganku mengajak kencan, apakah aku akan menolak?" Mungkin kamu langsung menjawab ya. Penelitian [Joel, Teper, dan MacDonald (2014)](https://doi.org/10.1177/0956797614552828) menunjukkan bahwa jawaban itu bisa berubah ketika situasinya sungguhan.
+Coba tanyakan pada dirimu, "Kalau ada orang yang tidak cocok denganku mengajak kencan, apakah aku akan menolak?" Mungkin kamu langsung menjawab ya. Penelitian Joel, Teper, dan MacDonald (2014) menunjukkan bahwa jawaban itu bisa berubah ketika situasinya sungguhan.
 
-Dalam dua studi, orang lajang menghadapi ajakan dari calon kencan yang tidak menarik bagi mereka (studi pertama) atau yang tidak sesuai dengan preferensi mereka (studi kedua). Peserta yang percaya situasinya nyata secara signifikan kurang bersedia menolak calon yang tidak cocok itu dibandingkan peserta yang menganggap situasinya hanya hipotetis. Judul makalahnya sendiri merangkum temuan ini, karena menyebut bahwa orang melebih-lebihkan kesediaan mereka untuk menolak.
+Dalam dua studi, orang lajang menghadapi ajakan dari calon kencan yang tidak menarik bagi mereka (studi pertama) atau yang tidak sesuai dengan preferensi mereka (studi kedua). Peserta yang percaya situasinya nyata secara signifikan kurang bersedia menolak calon yang tidak cocok itu dibandingkan peserta yang menganggap situasinya hanya hipotetis. Para penelitinya menyimpulkan bahwa orang melebih-lebihkan kesediaan mereka untuk menolak.
 
 Apa yang menjelaskan selisih itu? Sebagian dijelaskan oleh *other-focused motives* (motif yang berpusat pada orang lain). Peserta yang hanya membayangkan situasi itu memperkirakan dorongan untuk tidak menyakiti perasaan orang lain lebih kecil daripada dorongan yang benar-benar dirasakan peserta dalam situasi nyata. Kata "sebagian" di sini penting, karena motif itu belum menjelaskan seluruh selisihnya.
 
-[Siaran pers ScienceDaily](https://www.sciencedaily.com/releases/2014/11/141121141234.htm) tentang penelitian ini, yang terbit 25 November 2014, merangkumnya dengan kutipan yang terasa akrab (terjemahan bebas): "ketika benar-benar berhadapan dengan calon kencan, kita tidak suka menolak seseorang dan membuatnya merasa tidak enak, dan hal itu belum tentu kita perkirakan ketika membayangkan membuat pilihan semacam ini."
+Siaran pers ScienceDaily tentang penelitian ini, yang terbit 25 November 2014, memuat kutipan yang terasa akrab (terjemahan bebas): "ketika benar-benar berhadapan dengan calon kencan, kita tidak suka menolak seseorang dan membuatnya merasa tidak enak, dan hal itu belum tentu kita perkirakan ketika membayangkan membuat pilihan semacam ini."
 
 Buku ini tidak melihat rasa berat yang kamu rasakan sebagai tanda kamu lemah. Rasa itu muncul antara lain karena kamu peduli pada perasaan orang lain.
 
 ### Alasan Penolakan yang Disimpan
 
-Kalaupun akhirnya menolak, orang sering tidak menyampaikan alasannya. Penelitian [Folkes (1982)](https://doi.org/10.1016/0022-1031(82)90052-X) mempelajari cerita orang yang pernah menolak ajakan kencan. Menurut abstraknya, para penolak sering mengaku menyimpan alasan penolakan. Alasan yang mereka ucapkan terutama bersifat impersonal (tidak menyangkut diri orang itu), di luar kendali, dan tidak menetap.
+Kalaupun akhirnya menolak, orang sering tidak menyampaikan alasannya. Penelitian Folkes (1982) mempelajari cerita orang yang pernah menolak ajakan kencan. Para penolak sering mengaku menyimpan alasan penolakan. Alasan yang mereka ucapkan terutama bersifat impersonal (tidak menyangkut diri orang itu), di luar kendali, dan tidak menetap.
 
 Sebagai gambaran, alasan seperti itu mirip kalimat "minggu ini aku sedang sibuk sekali". Kalimat itu tidak menyinggung siapa pun, terdengar seperti keadaan yang tidak bisa diubah, dan seakan bisa berbeda di lain waktu.
 
-Studi kedua dalam penelitian yang sama menemukan bahwa alasan yang berkaitan dengan penampilan atau kepribadian orang yang ditolak lebih jarang diungkapkan. Abstraknya membaca pola ini sebagai cara menjaga citra diri, yang mencerminkan tiga kekhawatiran:
+Studi kedua dalam penelitian yang sama menemukan bahwa alasan yang berkaitan dengan penampilan atau kepribadian orang yang ditolak lebih jarang diungkapkan. Folkes membaca pola ini sebagai cara menjaga citra diri, yang mencerminkan tiga kekhawatiran:
 
 - reaksi emosional orang yang ditolak,
 - harapan tentang masa depan hubungan di antara keduanya,
@@ -37202,7 +37304,7 @@ Penolakan perasaan mirip rambu itu. Kalau pesannya terbaca jelas, orang lain bis
 
 ### Tiga Pilihan Orang yang Menolak
 
-[Freedman dan rekan (2016)](https://doi.org/10.3389/fpsyg.2016.01570) menyusun sebuah teori tentang cara melunakkan pukulan dari pengucilan sosial. Menurut mereka, orang yang menolak punya tiga pilihan:
+Freedman dan rekan (2016) menyusun sebuah teori tentang cara melunakkan pukulan dari pengucilan sosial. Menurut mereka, orang yang menolak punya tiga pilihan:
 
 - *Explicit rejection* (penolakan eksplisit), yaitu menyatakan "tidak" dengan jelas.
 - *Ostracism* (pengucilan), yaitu mendiamkan atau mengabaikan orang itu.
@@ -37218,13 +37320,13 @@ Coba bayangkan seorang teman sekelas mengajakmu jalan berdua lewat aplikasi chat
 
 > Hmm, lihat nanti ya, minggu ini lagi sibuk banget.
 
-Niatnya mungkin halus. Masalahnya, yang terbaca dari kalimat itu adalah "belum sekarang". Dalam penelitian [Baumeister dan rekan (1993)](https://doi.org/10.1037/0022-3514.64.3.377) tentang cinta tak berbalas, sebagian orang yang perasaannya ditolak meyakini bahwa penolakan itu tidak pernah disampaikan secara pasti.
+Niatnya mungkin halus. Masalahnya, yang terbaca dari kalimat itu adalah "belum sekarang". Dalam penelitian Baumeister dan rekan (1993) tentang cinta tak berbalas, sebagian orang yang perasaannya ditolak meyakini bahwa penolakan itu tidak pernah disampaikan secara pasti.
 
 Penelitian itu tidak mengukur apakah jawaban samar membuat orang terus mendekat. Jadi anggap ini sebagai risiko yang mungkin terjadi. Panduan praktis yang dibahas di bawah juga sama-sama meminta kamu menghindari janji atau "mungkin nanti" yang bisa memberi harapan palsu.
 
 ### Prinsip Penolakan yang Baik Hati
 
-Panduan di [Verywell Mind](https://www.verywellmind.com/how-to-reject-someone-nicely-8648281), yang ditinjau seorang konselor, memberi beberapa pegangan untuk menolak dengan baik:
+Panduan di Verywell Mind, yang ditinjau seorang konselor, memberi beberapa pegangan untuk menolak dengan baik:
 
 - Bersikap baik sekaligus langsung ke inti.
 - Hindari harapan palsu, klise, dan "mungkin nanti", termasuk kalimat "bukan kamu, tapi aku". <!-- voice-ok: klise yang dikutip sebagai contoh -->
@@ -37232,7 +37334,7 @@ Panduan di [Verywell Mind](https://www.verywellmind.com/how-to-reject-someone-ni
 - Ucapkan terima kasih, lalu buat pesannya singkat.
 - Ingat bahwa "tidak" bisa menjadi kalimat yang utuh, seperti dikutip dari seorang psikolog di panduan itu. Menurut saran buku ini, kamu tidak wajib memberi alasan panjang.
 
-Menurut psikolog yang diwawancarai [Klikdokter](https://www.klikdokter.com/psikologi/relationship/cara-menolak-cinta-dengan-halus-menurut-psikolog), ada empat hal yang membantu. Tunjukkan penghargaan, beri pujian yang tulus, bicara jujur, dan terima bahwa orang itu akan merasa sakit hati. Psikolog itu juga mengingatkan agar kamu tidak memberi janji yang membuat orang menunggu tanpa kepastian. Kamu boleh menawarkan tetap berteman supaya jelas bahwa penolakanmu hanya berlaku untuk hubungan romantis. Saran buku ini, tawaran itu sebaiknya hanya kamu ucapkan kalau memang kamu maksudkan.
+Menurut psikolog yang diwawancarai Klikdokter, ada empat hal yang membantu. Tunjukkan penghargaan, beri pujian yang tulus, bicara jujur, dan terima bahwa orang itu akan merasa sakit hati. Psikolog itu juga mengingatkan agar kamu tidak memberi janji yang membuat orang menunggu tanpa kepastian. Kamu boleh menawarkan tetap berteman supaya jelas bahwa penolakanmu hanya berlaku untuk hubungan romantis. Saran buku ini, tawaran itu sebaiknya hanya kamu ucapkan kalau memang kamu maksudkan.
 
 ### Contoh Kalimat Penolakan di Chat
 
@@ -37250,7 +37352,7 @@ Tidak ada kalimat dalam contoh itu yang menjanjikan waktu lain. Contoh samar di 
 
 ### Desakan Setelah Kata Tidak
 
-Ada kalanya penolakan yang sudah jelas tetap tidak dihormati. [Cupach dan Spitzberg (2000)](https://doi.org/10.1891/0886-6708.15.4.357) menggambarkan pola yang mirip, yang mereka sebut *obsessive relational intrusion* (gangguan relasional obsesif), yaitu pengejaran dan pelanggaran privasi fisik atau simbolis yang berulang dan tidak diinginkan, dilakukan oleh orang lain, entah orang asing atau kenalan, yang menginginkan atau menganggap ada hubungan intim. Mereka mengelompokkannya ke dalam empat jenis:
+Ada kalanya penolakan yang sudah jelas tetap tidak dihormati. Cupach dan Spitzberg (2000) menggambarkan pola yang mirip, yang mereka sebut *obsessive relational intrusion* (gangguan relasional obsesif), yaitu pengejaran dan pelanggaran privasi fisik atau simbolis yang berulang dan tidak diinginkan, dilakukan oleh orang lain, entah orang asing atau kenalan, yang menginginkan atau menganggap ada hubungan intim. Mereka mengelompokkannya ke dalam empat jenis:
 
 - pengejaran (*pursuit*);
 - pelanggaran batas (*violation*);
@@ -37280,7 +37382,7 @@ Bab ini membahas diam sebagai cara mengakhiri kontak. Seberapa sering hal itu te
 
 ### Seberapa Sering Orang Menghilang Tanpa Kabar
 
-Angka di pembuka berasal dari [Freedman dan rekan (2019)](https://doi.org/10.1177/0265407517748791), yang mengumpulkan sampel daring di Amerika Serikat. Pada studi pertama dengan 554 peserta, 25,3% pernah di-*ghosting* oleh pasangan romantis dan 21,7% pernah melakukannya.
+Angka di pembuka berasal dari Freedman dan rekan (2019), yang mengumpulkan sampel daring di Amerika Serikat. Pada studi pertama dengan 554 peserta, 25,3% pernah di-*ghosting* oleh pasangan romantis dan 21,7% pernah melakukannya.
 
 Pertemanan ternyata juga tidak luput. Di studi kedua mereka, dengan 747 peserta, 38,6% pernah di-*ghosting* oleh teman, dan 31,7% pernah melakukannya kepada teman.
 
@@ -37288,25 +37390,25 @@ Penelitian yang sama juga melihat keyakinan orang tentang hubungan. Keyakinan *d
 
 ### Dua Peran Ghosting yang Sama-sama Dialami
 
-Dalam studi kualitatif [LeFebvre dan rekan (2019)](https://doi.org/10.1177/0276236618820519) terhadap 99 orang dewasa muda, sebagian besar peserta pernah berada di kedua posisi, sebagai orang yang menghilang dan sebagai orang yang ditinggal menghilang. Judul penelitian itu menyebut *ghosting* sebagai strategi "menghilang" untuk mengakhiri hubungan secara digital.
+Dalam studi kualitatif LeFebvre dan rekan (2019) terhadap 99 orang dewasa muda, sebagian besar peserta pernah berada di kedua posisi, sebagai orang yang menghilang dan sebagai orang yang ditinggal menghilang. Judul penelitian itu menyebut *ghosting* sebagai strategi "menghilang" untuk mengakhiri hubungan secara digital.
 
 Temuan ini membantu kamu melihat persoalan dengan lebih jernih. Membicarakan *ghosting* tidak sama dengan membagi orang menjadi pelaku dan korban, karena dalam studi itu sebagian besar peserta pernah merasakan keduanya.
 
 ### Siapa yang Lebih Terluka oleh Ghosting
 
-[Koessler, Kohut, dan Campbell (2019)](https://doi.org/10.1525/collabra.230) membandingkan cara-cara orang mengakhiri hubungan. Beberapa temuannya tercantum di bawah ini.
+Koessler, Kohut, dan Campbell (2019) membandingkan cara-cara orang mengakhiri hubungan. Beberapa temuannya tercantum di bawah ini.
 
 - Hubungan yang berakhir lewat *ghosting* cenderung lebih singkat dan komitmennya lebih rendah.
 - Pihak yang ditinggalkan merasakan tekanan dan emosi negatif lebih besar daripada pihak yang mengakhiri.
 - Di antara pihak yang mengakhiri, yang memilih *ghosting* melaporkan tekanan lebih rendah daripada yang memutuskan secara langsung.
 
-Studi itu tidak menunjukkan bahwa orang yang di-*ghosting* lebih menderita daripada orang yang ditolak secara langsung. Di sisi lain, [Pancani, Aureli, dan Riva (2022)](https://doi.org/10.5817/CP2022-2-9) dengan 176 peserta menemukan *ghosting* berujung pada hasil yang lebih buruk daripada penolakan. Emosi peserta tidak berbeda antarkondisi, tetapi rasa tersisih lebih kuat pada yang di-*ghosting* daripada yang ditolak.
+Studi itu tidak menunjukkan bahwa orang yang di-*ghosting* lebih menderita daripada orang yang ditolak secara langsung. Di sisi lain, Pancani, Aureli, dan Riva (2022) dengan 176 peserta menemukan *ghosting* berujung pada hasil yang lebih buruk daripada penolakan. Emosi peserta tidak berbeda antarkondisi, tetapi rasa tersisih lebih kuat pada yang di-*ghosting* daripada yang ditolak.
 
 Jadi, bukti tentang apakah *ghosting* lebih menyakitkan daripada penolakan langsung masih campur aduk. Jujur saja, belum ada jawaban tunggal.
 
 ### Tahap Perasaan Orang yang Ditinggal Diam
 
-[Pancani dan rekan (2021)](https://doi.org/10.1177/02654075211000417) mempelajari pengalaman 208 orang dewasa muda yang mengalami *ghosting* dan *orbiting* (harfiahnya "mengorbit"). Reaksi mereka tersusun dalam empat tahap:
+Pancani dan rekan (2021) mempelajari pengalaman 208 orang dewasa muda yang mengalami *ghosting* dan *orbiting* (harfiahnya "mengorbit"). Reaksi mereka tersusun dalam empat tahap:
 
 1. Terkejut dan bingung.
 2. Marah, sedih, dan merasa bersalah.
@@ -37317,13 +37419,13 @@ Para peneliti juga menyimpulkan bahwa *ghosting* dan *orbiting* dapat dianggap b
 
 ### Ketidakpastian yang Disebut Limbo
 
-Wawancara [Campaioli, Testoni, dan Zamperini (2022)](https://doi.org/10.5817/CP2022-5-10) dengan 23 orang berusia 21 sampai 34 tahun di Italia memberi gambaran yang lebih dekat. *Ghosting* terasa seperti *limbo*, keadaan menggantung tanpa kepastian. Tidak adanya penutupan digambarkan lebih menyakitkan daripada hubungan yang diakhiri secara terang-terangan. Bahkan orang yang pernah meng-*ghosting* mengaku lebih memilih "kebenaran yang pahit" (*ugly truth*) daripada ketidakpastian. Ini studi kecil, tetapi suaranya patut didengar.
+Wawancara Campaioli, Testoni, dan Zamperini (2022) dengan 23 orang berusia 21 sampai 34 tahun di Italia memberi gambaran yang lebih dekat. *Ghosting* terasa seperti *limbo*, keadaan menggantung tanpa kepastian. Tidak adanya penutupan digambarkan lebih menyakitkan daripada hubungan yang diakhiri secara terang-terangan. Bahkan orang yang pernah meng-*ghosting* mengaku lebih memilih "kebenaran yang pahit" (*ugly truth*) daripada ketidakpastian. Ini studi kecil, tetapi suaranya patut didengar.
 
 ### Dugaan Alasan Keamanan di Balik Pilihan Diam
 
-Tidak semua orang diam karena malas. Menurut [Freedman dan rekan (2022)](https://doi.org/10.1016/j.jesp.2022.104368), kekhawatiran soal keselamatan mungkin membuat orang lebih cenderung memilih *ghosting*. Penolakan bisa menjadi interaksi yang berakhir dengan kekerasan, terutama ketika perempuan menolak laki-laki.
+Tidak semua orang diam karena malas. Menurut Freedman dan rekan (2022), kekhawatiran soal keselamatan mungkin membuat orang lebih cenderung memilih *ghosting*. Penolakan bisa menjadi interaksi yang berakhir dengan kekerasan, terutama ketika perempuan menolak laki-laki.
 
-Ringkasan [Powell dan Freedman (2024)](https://www.ncfr.org/ncfr-report/summer-2024/ghosting-out-of-romantic-relationships) melaporkan bahwa pada sampel dengan rentang usia yang lebar, sekitar 50% peserta punya pengalaman *ghosting*. Alasan pribadinya antara lain perlindungan (menghindari perasaan terluka, takut dibalas) dan karena *ghosting* itu mudah. Namun ringkasan itu juga mencatat bahwa belum diketahui apakah *ghosting* memang lebih aman, apalagi orang yang di-*ghosting* sering mencoba menghubungi lagi demi kejelasan. Para penulisnya juga menyebut bahwa menyusun naskah penolakan yang disesuaikan bisa membantu.
+Ringkasan Powell dan Freedman (2024) melaporkan bahwa pada sampel dengan rentang usia yang lebar, sekitar 50% peserta punya pengalaman *ghosting*. Alasan pribadinya antara lain perlindungan (menghindari perasaan terluka, takut dibalas) dan karena *ghosting* itu mudah. Namun ringkasan itu juga mencatat bahwa belum diketahui apakah *ghosting* memang lebih aman, apalagi orang yang di-*ghosting* sering mencoba menghubungi lagi demi kejelasan. Para penulisnya juga menyebut bahwa menyusun naskah penolakan yang disesuaikan bisa membantu.
 
 ### Kapan Diam Masuk Akal
 
@@ -37350,7 +37452,7 @@ Sebagian besar buku ini berbicara kepada orang yang tidak membalas perasaan. Bab
 
 ### Otak yang Ikut Mencatat Pengucilan
 
-Apakah ditolak benar-benar terasa sakit, atau itu hanya kiasan? Pertanyaan itu menjadi judul penelitian [Eisenberger, Lieberman, dan Williams (2003)](https://doi.org/10.1126/science.1089134). Peserta bermain lempar bola virtual sambil otaknya dipindai, dan ada saat mereka diikutsertakan serta saat mereka dikucilkan dari permainan.
+Apakah ditolak benar-benar terasa sakit, atau itu hanya kiasan? Pertanyaan itu menjadi judul penelitian Eisenberger, Lieberman, dan Williams (2003). Peserta bermain lempar bola virtual sambil otaknya dipindai, dan ada saat mereka diikutsertakan serta saat mereka dikucilkan dari permainan.
 
 Hasilnya, bagian otak bernama *anterior cingulate cortex* (korteks singulat anterior) lebih aktif saat peserta dikucilkan dibandingkan saat diikutsertakan. Makin aktif bagian itu, makin tinggi rasa tertekan yang dilaporkan peserta sendiri. Sebaliknya, aktivitas *right ventral prefrontal cortex* (korteks prefrontal ventral kanan) berhubungan dengan rasa tertekan yang lebih rendah.
 
@@ -37358,7 +37460,7 @@ Penelitian ini memakai permainan sederhana, jadi ia tidak menakar seberapa sakit
 
 ### Empat Kebutuhan yang Terguncang
 
-[Williams dan Nida (2011)](https://doi.org/10.1177/0963721411402480) merangkum penelitian tentang *ostracism* (pengucilan, yaitu diabaikan atau disisihkan). Menurut mereka, pada tahap paling awal, pengucilan dirasakan sebagai rasa sakit dan sebagai ancaman terhadap empat kebutuhan dasar:
+Williams dan Nida (2011) merangkum penelitian tentang *ostracism* (pengucilan, yaitu diabaikan atau disisihkan). Menurut mereka, pada tahap paling awal, pengucilan dirasakan sebagai rasa sakit dan sebagai ancaman terhadap empat kebutuhan dasar:
 
 - **Rasa memiliki**, perasaan bahwa kamu bagian dari sesuatu dan diterima.
 - **Harga diri**, penilaian bahwa dirimu cukup berharga.
@@ -37367,7 +37469,7 @@ Penelitian ini memakai permainan sederhana, jadi ia tidak menakar seberapa sakit
 
 Bayangkan lagi layar chat yang sunyi tadi. Kamu tidak tahu apakah dia sibuk atau memang tidak ingin membalas, sehingga rasa kendali ikut goyah. Kamu bertanya-tanya apa yang salah dari dirimu, sehingga harga diri ikut tersentuh.
 
-Di bab 8 kita sudah melihat bahwa menurut para peneliti, *ghosting* (menghilang tanpa kabar) dapat dianggap salah satu bentuk pengucilan, dengan tahap reaksi yang berujung pada penerimaan ([Pancani dan rekan, 2021](https://doi.org/10.1177/02654075211000417)). Empat kebutuhan ini memberi nama untuk apa yang terasa hilang di sepanjang jalan itu.
+Di bab 8 kita sudah melihat bahwa menurut para peneliti, *ghosting* (menghilang tanpa kabar) dapat dianggap salah satu bentuk pengucilan, dengan tahap reaksi yang berujung pada penerimaan (Pancani dan rekan, 2021). Empat kebutuhan ini memberi nama untuk apa yang terasa hilang di sepanjang jalan itu.
 
 ### Tiga Tahap Setelah Diabaikan
 
@@ -37379,7 +37481,7 @@ Williams dan Nida juga membagi pengalaman dikucilkan ke dalam tiga tahap:
 
 Siapa yang mengucilkan dan apa alasannya hanya sedikit berpengaruh pada rasa sakit di tahap segera. Siapa dan mengapa baru lebih berperan di tahap menimbang. Jadi wajar kalau kamu tetap merasa perih walaupun kamu tahu dia punya alasan yang masuk akal.
 
-Bagaimana dengan tahap ketiga? Dalam tulisan sebelumnya, [Williams (2009)](https://doi.org/10.1016/S0065-2601(08)00406-1) menulis bahwa paparan pengucilan yang berkepanjangan pada akhirnya mengarah pada rasa pasrah, keterasingan, ketidakberdayaan, dan depresi. Tulisan itu tidak meramalkan nasib setiap orang yang pernah ditolak. Ia mengingatkan bahwa diabaikan terus-menerus dalam waktu lama adalah perkara serius.
+Bagaimana dengan tahap ketiga? Dalam tulisan sebelumnya, Williams (2009) menulis bahwa paparan pengucilan yang berkepanjangan pada akhirnya mengarah pada rasa pasrah, keterasingan, ketidakberdayaan, dan depresi. Tulisan itu tidak meramalkan nasib setiap orang yang pernah ditolak. Ia mengingatkan bahwa diabaikan terus-menerus dalam waktu lama adalah perkara serius.
 
 Kalau dirangkum dalam satu gambar, perjalanan dari tahap segera sampai tahap jangka panjang terlihat seperti ini.
 
@@ -37397,7 +37499,7 @@ stateDiagram-v2
 
 ### Cerita yang Disusun Pihak yang Berharap
 
-Penelitian [Baumeister, Wotman, dan Stillwell (1993)](https://doi.org/10.1037/0022-3514.64.3.377) mengumpulkan kisah dari kedua sisi cinta yang tidak berbalas. Ketika orang yang pernah berharap menengok ke belakang, mereka mengingat campuran emosi, ada yang positif dan ada yang sangat negatif. Mereka yakin bahwa ketertarikan itu sebenarnya timbal balik, dan merasa telah dibuat berharap.
+Penelitian Baumeister, Wotman, dan Stillwell (1993) mengumpulkan kisah dari kedua sisi cinta yang tidak berbalas. Ketika orang yang pernah berharap menengok ke belakang, mereka mengingat campuran emosi, ada yang positif dan ada yang sangat negatif. Mereka yakin bahwa ketertarikan itu sebenarnya timbal balik, dan merasa telah dibuat berharap.
 
 Mereka juga menyusun cerita tentang apa yang terjadi, dan cerita itu disusun untuk membangun kembali harga diri. Di mata mereka, orang yang menolak tampak tidak konsisten dan misterius. Tambahkan temuan di bab 7 tentang penolakan yang terasa tidak pernah disampaikan dengan tegas, dan kamu bisa membayangkan berapa banyak pertanyaan yang tersisa di sisi ini.
 
@@ -37434,7 +37536,7 @@ Mungkin kamu pernah menjadi penulis kertas itu. Mungkin juga penerimanya, atau t
 
 ### Cinta Remaja Bukan Perkara Sepele
 
-Ada orang dewasa yang menyebut perasaan remaja sebagai cinta monyet, seolah tidak perlu dipikirkan serius. Ulasan [Collins (2003)](https://doi.org/10.1111/1532-7795.1301001) melihatnya dari arah lain. Collins menulis bahwa penelitian tentang hubungan romantis remaja terhambat oleh anggapan keliru bahwa hubungan semacam itu remeh dan cepat berlalu.
+Ada orang dewasa yang menyebut perasaan remaja sebagai cinta monyet, seolah tidak perlu dipikirkan serius. Ulasan Collins (2003) melihatnya dari arah lain. Collins menulis bahwa penelitian tentang hubungan romantis remaja terhambat oleh anggapan keliru bahwa hubungan semacam itu remeh dan cepat berlalu.
 
 Untuk memahaminya, Collins menyebut lima ciri yang perlu dicermati:
 
@@ -37448,19 +37550,19 @@ Daftar itu menunjukkan bahwa hubungan romantis remaja punya banyak sisi yang lay
 
 ### Seberapa Banyak Remaja Terlibat Asmara
 
-Menurut ulasan [Meier dan Allen (2009)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4201847/), yang mengutip data studi *Add Health* tentang remaja di Amerika Serikat, sekitar seperempat anak berusia 12 tahun melaporkan keterlibatan romantis. Pada usia 18 tahun, angkanya hampir 75 persen.
+Menurut ulasan Meier dan Allen (2009), yang mengutip data studi *Add Health* tentang remaja di Amerika Serikat, sekitar seperempat anak berusia 12 tahun melaporkan keterlibatan romantis. Pada usia 18 tahun, angkanya hampir 75 persen.
 
 Data ini berasal dari Amerika Serikat, jadi tidak bisa langsung dipindahkan ke sekolah di sekitarmu. Meski begitu, angka itu mengingatkan bahwa dalam data tersebut, keterlibatan romantis di usia sekolah dialami banyak remaja. Data itu tidak mengukur perasaan sepihak. Menurut tafsiran buku ini, kalau dulu kamu merasa aneh karena terus memikirkan seseorang, kamu tidak sedang mengalami sesuatu yang ganjil.
 
 ### Otak Remaja yang Masih Bertumbuh
 
-[Casey dan rekan (2008)](https://doi.org/10.1196/annals.1440.010) menggambarkan masa remaja sebagai masa ketika kepekaan terhadap imbalan (*incentive*) dan suasana sosial-emosional meningkat, sementara kendali atas dorongan hati masih relatif belum matang. Menurut mereka, sistem limbik (*limbic system*) tampak sudah berkembang pada masa remaja, sedangkan sistem kendali berkembang lambat dan bertahap hingga dewasa muda. Korteks prefrontal (*prefrontal cortex*) disebut sebagai salah satu bagian otak yang paling akhir matang.
+Casey dan rekan (2008) menggambarkan masa remaja sebagai masa ketika kepekaan terhadap imbalan (*incentive*) dan suasana sosial-emosional meningkat, sementara kendali atas dorongan hati masih relatif belum matang. Menurut mereka, sistem limbik (*limbic system*) tampak sudah berkembang pada masa remaja, sedangkan sistem kendali berkembang lambat dan bertahap hingga dewasa muda. Korteks prefrontal (*prefrontal cortex*) disebut sebagai salah satu bagian otak yang paling akhir matang.
 
 Namun, para penulis juga memberi peringatan penting. Fungsi korteks prefrontal yang belum matang saja tidak cukup untuk menjelaskan perilaku remaja. Jadi, temuan ini tidak bisa dipakai untuk menyalahkan otak atas setiap pilihan di masa sekolah, dan tidak pula membuktikan bahwa remaja tidak bisa berpikir jernih.
 
 ### Jadwal Tumbuh Otak yang Tidak Serempak
 
-Ulasan [Steinberg (2005)](https://doi.org/10.1016/j.tics.2004.12.005) menyampaikan gagasan yang mirip. Sistem otak, perilaku, dan kognitif matang menurut jadwal yang berbeda-beda. Dalam keterangan gambar artikelnya, celah antarjadwal itu disebut sebagai masa yang diduga (*speculated*) membuat remaja lebih rentan terhadap masalah dalam mengatur perasaan dan perilaku.
+Ulasan Steinberg (2005) menyampaikan gagasan yang mirip. Sistem otak, perilaku, dan kognitif matang menurut jadwal yang berbeda-beda. Dalam keterangan gambar artikelnya, celah antarjadwal itu disebut sebagai masa yang diduga (*speculated*) membuat remaja lebih rentan terhadap masalah dalam mengatur perasaan dan perilaku.
 
 Kata kuncinya adalah diduga. Steinberg tidak menyajikannya sebagai kepastian, dan bab ini juga tidak. Kalau dipakai dengan hati-hati, gambaran ini cukup menenangkan, karena perasaan yang dulu terasa begitu besar muncul di masa ketika banyak hal dalam diri sedang tumbuh dengan kecepatan berbeda.
 
@@ -37506,7 +37608,7 @@ Bab ini membahas siulan dan seruan semacam itu, yang sering disebut *catcalling*
 
 ### Angka Pelecehan di Ruang Publik
 
-[Survei Koalisi Ruang Publik Aman](https://ruangaman.com/survei2019/) (KRPA) tahun 2019 dikumpulkan secara daring dari 25 November sampai 10 Desember 2018, dengan 62.224 responden di 34 provinsi. Hasilnya, 64% responden perempuan pernah mengalami pelecehan di ruang publik, atau sekitar 3 dari 5. Pada responden laki-laki, angkanya 11%.
+Survei Koalisi Ruang Publik Aman (KRPA) tahun 2019 dikumpulkan secara daring dari 25 November sampai 10 Desember 2018, dengan 62.224 responden di 34 provinsi. Hasilnya, 64% responden perempuan pernah mengalami pelecehan di ruang publik, atau sekitar 3 dari 5. Pada responden laki-laki, angkanya 11%.
 
 Bentuk yang paling banyak dilaporkan adalah pelecehan verbal (60%), seperti komentar atas tubuh, siulan, klakson, dan komentar seksual. Tempat kejadiannya dekat dengan keseharian, antara lain jalanan umum, transportasi umum, serta sekolah dan kampus. Satu dari dua korban mengalami pelecehan sebelum menginjak usia 16 tahun, dan seragam sekolah (14%) termasuk pakaian yang dikenakan korban saat kejadian. Bagian ini mengingatkan bahwa sebagian korban masih berusia sekolah.
 
@@ -37514,7 +37616,7 @@ Perlu dicatat, survei ini terbuka, jadi siapa saja yang mau bisa mengisinya. Kar
 
 ### Hasil Survei Lanjutan KRPA
 
-KRPA kembali mengumpulkan data dari 25 November sampai 24 Desember 2021. [Halaman survei 2022](https://ruangaman.com/survei2022/) mencatat bahwa 79% responden perempuan pernah mengalami pelecehan. Bentuk luring (di luar internet) yang paling banyak dilaporkan adalah siulan atau suitan (67%), disusul komentar atas tubuh (31%).
+KRPA kembali mengumpulkan data dari 25 November sampai 24 Desember 2021. Dalam survei itu, 79% responden perempuan pernah mengalami pelecehan. Bentuk luring (di luar internet) yang paling banyak dilaporkan adalah siulan atau suitan (67%), disusul komentar atas tubuh (31%).
 
 Sama seperti sebelumnya, angka ini hanya menggambarkan para responden survei itu.
 
@@ -37524,7 +37626,7 @@ Pujian dari orang yang mengenalmu terasa berbeda. Seorang teman sekelas yang bil
 
 Karena terjadi di tempat umum dan cukup sering, orang yang menonton bisa menganggapnya biasa. Namun "biasa" bagi penonton tidak sama dengan "tidak apa-apa" bagi yang mengalaminya. Siulan dan komentar atas tubuh tercatat sebagai bentuk pelecehan verbal dalam survei KRPA di atas.
 
-Peneliti menyebut pengalaman ini *stranger harassment* (pelecehan oleh orang asing). [Sebuah studi tahun 2008](https://doi.org/10.1007/s11211-008-0073-0) menyebutnya sebagai pengalaman yang sering dialami perempuan dewasa muda, dan menemukan kaitan antara pelecehan oleh orang asing dan *self-objectification* (kecenderungan memandang tubuh sendiri seperti objek yang dinilai orang lain).
+Peneliti menyebut pengalaman ini *stranger harassment* (pelecehan oleh orang asing). Sebuah studi tahun 2008 menyebutnya sebagai pengalaman yang sering dialami perempuan dewasa muda, dan menemukan kaitan antara pelecehan oleh orang asing dan *self-objectification* (kecenderungan memandang tubuh sendiri seperti objek yang dinilai orang lain).
 
 Kaitan itu muncul pada perempuan yang menghadapinya secara pasif, dengan menyalahkan diri sendiri, atau dengan menganggapnya tidak berbahaya. Kaitan itu tidak muncul pada perempuan yang memakai cara aktif (*active coping*), misalnya menegur pelaku. Dalam studi itu, cara aktif ini jarang dipakai.
 
@@ -37538,7 +37640,7 @@ Temuan itu berupa kaitan dan belum menunjukkan sebab. Yang dibahas juga peleceha
 
 ### Pelecehan Nonfisik dalam Undang-Undang TPKS
 
-Indonesia punya [Undang-Undang Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual](https://peraturan.bpk.go.id/Details/207944/uu-no-12-tahun-2022) (UU TPKS), yang berlaku sejak 9 Mei 2022. Menurut teks Pasal 5, perbuatan seksual nonfisik dapat dipidana sebagai pelecehan seksual nonfisik jika memenuhi unsur berikut:
+Indonesia punya Undang-Undang Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual (UU TPKS), yang berlaku sejak 9 Mei 2022. Menurut teks Pasal 5, perbuatan seksual nonfisik dapat dipidana sebagai pelecehan seksual nonfisik jika memenuhi unsur berikut:
 
 - ditujukan pada tubuh, keinginan seksual, dan/atau organ reproduksi seseorang;
 - dilakukan dengan maksud merendahkan harkat dan martabat orang itu berdasarkan seksualitas dan/atau kesusilaannya.
@@ -37580,9 +37682,9 @@ Sepanjang buku ini kita membahas cara menghadapi perasaan yang tidak kamu balas.
 
 ### Empat Cara Menanggapi Kabar Baik
 
-Psikolog menyebut kebiasaan menceritakan hal baik kepada orang lain sebagai *capitalization* (memetik manfaat dari kabar baik dengan membagikannya). Dalam penelitian [Gable dan rekan (2004)](https://doi.org/10.1037/0022-3514.87.2.228), membagikan peristiwa positif berkaitan dengan suasana hati positif harian dan kesejahteraan yang lebih tinggi. Manfaat itu makin besar ketika pendengarnya dirasa menanggapi secara aktif dan membangun. Pasangan yang antusias juga dikaitkan dengan hubungan yang lebih sejahtera.
+Psikolog menyebut kebiasaan menceritakan hal baik kepada orang lain sebagai *capitalization* (memetik manfaat dari kabar baik dengan membagikannya). Dalam penelitian Gable dan rekan (2004), membagikan peristiwa positif berkaitan dengan suasana hati positif harian dan kesejahteraan yang lebih tinggi. Manfaat itu makin besar ketika pendengarnya dirasa menanggapi secara aktif dan membangun. Pasangan yang antusias juga dikaitkan dengan hubungan yang lebih sejahtera.
 
-Dalam tinjauan berikutnya, [Gable dan Reis (2010)](https://doi.org/10.1016/S0065-2601(10)42004-3) memetakan empat jenis tanggapan. Bayangkan kamu baru saja bercerita, "Aku lolos seleksi beasiswa!" Berikut contoh rekaan untuk tiap jenis:
+Dalam tinjauan berikutnya, Gable dan Reis (2010) memetakan empat jenis tanggapan. Bayangkan kamu baru saja bercerita, "Aku lolos seleksi beasiswa!" Berikut contoh rekaan untuk tiap jenis:
 
 - **Aktif-konstruktif** (*active-constructive*), yaitu dukungan yang antusias dan terlibat. "Serius? Selamat! Gimana rasanya waktu baca pengumumannya? Ceritain dong prosesnya."
 - **Pasif-konstruktif** (*passive-constructive*), yaitu dukungan yang tenang atau diam. "Oh, bagus."
@@ -37593,19 +37695,19 @@ Dalam pemetaan Gable dan Reis, penanggap aktif-konstruktif menunjukkan keterliba
 
 ### Rasa Dipahami, Diakui, dan Dipedulikan
 
-[Reis (2012)](https://doi.org/10.1037/13486-002) mengajukan *perceived partner responsiveness* (kesan bahwa orang terdekat tanggap terhadap kita) sebagai salah satu prinsip yang mungkin menyatukan kajian tentang hubungan dan kesejahteraan. Dalam rumusan ulang yang dikutip [Jolink dan rekan (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8801651/), tanggap berarti kamu merasa dipahami, diakui, dan dipedulikan oleh pasanganmu. Rasa itu diukur dengan pernyataan seperti "Pasanganku memahamiku" dan "Pasanganku melihat diriku yang sebenarnya."
+Reis (2012) mengajukan *perceived partner responsiveness* (kesan bahwa orang terdekat tanggap terhadap kita) sebagai salah satu prinsip yang mungkin menyatukan kajian tentang hubungan dan kesejahteraan. Dalam rumusan ulang yang dikutip Jolink dan rekan (2021), tanggap berarti kamu merasa dipahami, diakui, dan dipedulikan oleh pasanganmu. Rasa itu diukur dengan pernyataan seperti "Pasanganku memahamiku" dan "Pasanganku melihat diriku yang sebenarnya."
 
 Dalam bacaan buku ini, cara seseorang menanggapi kabar baikmu bisa menjadi salah satu petunjuk rasa tanggap itu.
 
 ### Pasangan yang Meneguhkan Diri Idealmu
 
-[Drigotas dan rekan (1999)](https://doi.org/10.1037/0022-3514.77.2.293) menamai gagasan berikut *Michelangelo phenomenon* (fenomena Michelangelo). Menurut mereka, diri seseorang dibentuk oleh cara pasangan dekatnya memandang dan memperlakukannya. Gerak menuju diri ideal disebut sebagai hasil dari peneguhan (*affirmation*) oleh pasangan. Dalam empat studi, mereka menemukan kaitan yang kuat antara peneguhan yang dirasakan dari pasangan dan gerak diri menuju diri ideal. Peneguhan itu juga berkaitan dengan kesejahteraan dan kestabilan pasangan.
+Drigotas dan rekan (1999) menamai gagasan berikut *Michelangelo phenomenon* (fenomena Michelangelo). Menurut mereka, diri seseorang dibentuk oleh cara pasangan dekatnya memandang dan memperlakukannya. Gerak menuju diri ideal disebut sebagai hasil dari peneguhan (*affirmation*) oleh pasangan. Dalam empat studi, mereka menemukan kaitan yang kuat antara peneguhan yang dirasakan dari pasangan dan gerak diri menuju diri ideal. Peneguhan itu juga berkaitan dengan kesejahteraan dan kestabilan pasangan.
 
 Dalam penjelasan buku ini, orang yang meneguhkan melihat versi dirimu yang sedang kamu tuju, lalu memperlakukanmu seolah kamu bisa sampai ke sana.
 
 ### Kepiting di Ember dan Poppy yang Dipangkas
 
-Ada juga pola sebaliknya. Istilah *crab mentality* (mental kepiting dalam ember) sebagian besar adalah metafora rakyat. Sebagai konsep ilmiah, istilah ini belum mapan. [Çavuş dan Sarpkaya (2021)](https://files.eric.ed.gov/fulltext/EJ1311648.pdf), yang menyusun skala untuk mengukurnya di sekolah, menggambarkannya sebagai pola perilaku dengan pola pikir "kalau aku tidak bisa mendapatkannya, kamu juga tidak". Orang dengan mental ini berusaha mengecilkan arti orang yang sedang berjuang untuk berhasil, misalnya dengan mematahkan semangat, merasa iri, dan merongrong apa yang sedang dikerjakan orang lain.
+Ada juga pola sebaliknya. Istilah *crab mentality* (mental kepiting dalam ember) sebagian besar adalah metafora rakyat. Sebagai konsep ilmiah, istilah ini belum mapan. Çavuş dan Sarpkaya (2021), yang menyusun skala untuk mengukurnya di sekolah, menggambarkannya sebagai pola perilaku dengan pola pikir "kalau aku tidak bisa mendapatkannya, kamu juga tidak". Orang dengan mental ini berusaha mengecilkan arti orang yang sedang berjuang untuk berhasil, misalnya dengan mematahkan semangat, merasa iri, dan merongrong apa yang sedang dikerjakan orang lain.
 
 Istilah lain yang mirip adalah *tall poppy syndrome* (sindrom bunga poppy yang tinggi). Menurut sebuah entri ensiklopedia Springer yang merujuk Feather (1989), artinya keinginan untuk menjatuhkan orang yang terangkat di atas rekan-rekannya.
 
@@ -37613,9 +37715,9 @@ Kedua istilah ini tidak membuktikan apa pun tentang orang tertentu. Namun, kedua
 
 ### Kemiripan yang Nyata dan yang Dirasakan
 
-Lalu bagaimana dengan kesamaan? Meta-analisis [Montoya dan rekan (2008)](https://doi.org/10.1177/0265407508096700) atas 313 studi menemukan bahwa ketertarikan berkaitan dengan kemiripan nyata (*actual similarity*) dan kemiripan yang dirasakan (*perceived similarity*). Namun, dalam hubungan yang sudah berjalan, efek kemiripan nyata tidak signifikan, sementara kemiripan yang dirasakan tetap memprediksi ketertarikan. Catat juga bahwa yang diteliti adalah kemiripan sikap dan kepribadian; ringkasannya tidak menyebut "nilai hidup" secara khusus.
+Lalu bagaimana dengan kesamaan? Meta-analisis Montoya dan rekan (2008) atas 313 studi menemukan bahwa ketertarikan berkaitan dengan kemiripan nyata (*actual similarity*) dan kemiripan yang dirasakan (*perceived similarity*). Namun, dalam hubungan yang sudah berjalan, efek kemiripan nyata tidak signifikan, sementara kemiripan yang dirasakan tetap memprediksi ketertarikan. Catat juga bahwa yang diteliti adalah kemiripan sikap dan kepribadian; ringkasannya tidak menyebut "nilai hidup" secara khusus.
 
-[Joel, Eastwick, dan rekan (2020)](https://doi.org/10.1073/pnas.1917036117) memakai pembelajaran mesin (*machine learning*) pada 43 kumpulan data pasangan. Prediktor terkuat kualitas hubungan ternyata hal-hal yang khas hubungan itu sendiri, antara lain komitmen pasangan yang dirasakan, rasa dihargai (*appreciation*), kepuasan pasangan yang dirasakan, dan konflik. Ringkasan penelitian ini tidak menyebut variabel nilai bersama. Ingat pula bahwa yang diteliti adalah pasangan yang sudah terbentuk. Orang yang sedang memilih pasangan tidak termasuk di dalamnya.
+Joel, Eastwick, dan rekan (2020) memakai pembelajaran mesin (*machine learning*) pada 43 kumpulan data pasangan. Prediktor terkuat kualitas hubungan ternyata hal-hal yang khas hubungan itu sendiri, antara lain komitmen pasangan yang dirasakan, rasa dihargai (*appreciation*), kepuasan pasangan yang dirasakan, dan konflik. Ringkasan penelitian ini tidak menyebut variabel nilai bersama. Ingat pula bahwa yang diteliti adalah pasangan yang sudah terbentuk. Orang yang sedang memilih pasangan tidak termasuk di dalamnya.
 
 Temuan ini tidak berarti kesamaan tidak penting. Pandangan buku ini lebih sederhana. Daftar kesamaan mungkin hanya salah satu cara, dan belum tentu yang terbaik, untuk menilai apakah seseorang sejalan denganmu.
 
@@ -37632,7 +37734,7 @@ Tidak ada yang sempurna di semua poin. Seperti dibahas di bab 10, kedewasaan emo
 
 ### Penutup
 
-Sejalan tidak harus berarti sama dalam segala hal. Menurut bacaan buku ini sendiri, cara seseorang menanggapi kabar baikmu, rasa dipahami yang ia berikan, dan dukungannya pada diri yang sedang kamu tuju mungkin lebih banyak bercerita daripada daftar kesamaan. Penelitian tentang kabar baik, rasa tanggap, dan fenomena Michelangelo membahas hubungan dekat, jadi orang yang baru kamu kenal belum tercakup di sana. Masih menurut pandangan buku ini, orang yang terus mengecilkan mimpimu menunjukkan pola yang layak kamu catat.
+Sejalan tidak harus berarti sama dalam segala hal. Menurut bacaan buku ini sendiri, cara seseorang menanggapi kabar baikmu, rasa dipahami yang ia berikan, dan dukungannya pada diri yang sedang kamu tuju mungkin lebih banyak bercerita daripada daftar kesamaan. Penelitian tentang kabar baik, rasa tanggap, dan fenomena Michelangelo membahas hubungan dekat, jadi orang yang baru kamu kenal belum tercakup di sana. Buku ini juga memandang bahwa orang yang terus mengecilkan mimpimu menunjukkan pola yang layak kamu catat.
 
 Kalau suatu hari ada orang yang menyukaimu tetapi tidak sejalan denganmu, kamu sudah tahu dari bab 7 cara menolaknya dengan jelas dan tetap hangat. Kamu boleh berterima kasih karena disukai, dan rasa terima kasih itu tidak mewajibkanmu membalas perasaannya. Kamu layak dihargai oleh orang yang berbagi nilai denganmu. Semoga buku ini menemanimu menemukan mereka. Sumber yang dikutip di sepanjang buku ini bisa kamu telusuri di halaman Referensi.
 
@@ -37641,79 +37743,113 @@ Kalau suatu hari ada orang yang menyukaimu tetapi tidak sejalan denganmu, kamu s
 
 ## Referensi
 
-Halaman ini memuat semua sumber di balik fakta dalam 12 bab buku ini, dan setiap tautan diakses pada 19 Oktober 2026. Sebagian besar artikel jurnal dibaca dari abstrak atau catatan penerbitnya, sehingga buku ini hanya memakai temuan yang tertulis di sana.
+Daftar ini memuat semua sumber yang dipakai buku ini, disusun menurut abjad nama penulis atau lembaga, agar kamu mudah menelusuri asal setiap fakta. Artikel berita dan halaman daring dicantumkan atas nama penulis yang tertera di halamannya, atau atas nama lembaganya bila tidak ada nama orang, dan singkatan t.t. berarti halamannya tidak mencantumkan tahun.
 
-### Sumber tentang Cinta Tak Berbalas
+Abbey, A. (1982). Sex differences in attributions for friendly behavior: Do males misperceive females'' friendliness? *Journal of Personality and Social Psychology, 42*(5), 830-838. [https://doi.org/10.1037/0022-3514.42.5.830](https://doi.org/10.1037/0022-3514.42.5.830)
 
-- [Unrequited love: On heartbreak, anger, guilt, scriptlessness, and humiliation](https://doi.org/10.1037/0022-3514.64.3.377). Baumeister, Wotman, dan Stillwell, 1993, Journal of Personality and Social Psychology 64(3), 377-394, rasa bersalah pihak yang menolak dan harapan pihak yang ditolak.
-- [People overestimate their willingness to reject potential romantic partners by overlooking their concern for other people](https://doi.org/10.1177/0956797614552828). Joel, Teper, dan MacDonald, 2014, Psychological Science 25(12), 2233-2240, penolakan nyata lebih sulit daripada penolakan bayangan.
-- [Siaran pers ScienceDaily tentang studi Joel dkk.](https://www.sciencedaily.com/releases/2014/11/141121141234.htm). ScienceDaily, 25 November 2014, kutipan soal enggan membuat orang lain sedih.
-- [The prevalence and nature of unrequited love](https://doi.org/10.1177/2158244013492160). Bringle, Winnick, dan Rydell, 2013, SAGE Open 3(2), seberapa sering cinta tak berbalas dan lima bentuknya.
-- [Communicating the reasons for social rejection](https://doi.org/10.1016/0022-1031(82)90052-X). Folkes, 1982, Journal of Experimental Social Psychology 18(3), 235-252, alasan penolakan yang sering disimpan.
-- [Softening the blow of social exclusion](https://doi.org/10.3389/fpsyg.2016.01570). Freedman, Williams, dan Beer, 2016, Frontiers in Psychology 7, artikel 1570, tiga pilihan pihak yang menolak.
-- [Rejecting Someone Can Be Done Nicely](https://www.verywellmind.com/how-to-reject-someone-nicely-8648281). Verywell Mind, Sanjana Gupta, ditinjau Divya Robin, 2026, prinsip menolak dengan baik.
-- [Cara Menolak Cinta dengan Halus Menurut Psikolog](https://www.klikdokter.com/psikologi/relationship/cara-menolak-cinta-dengan-halus-menurut-psikolog). Klikdokter, Tri Yuniwati Lestari bersama Ikhsan Bella Persada, 2022, kiat menolak tanpa harapan palsu.
+Baumeister, R. F., Wotman, S. R., & Stillwell, A. M. (1993). Unrequited love: On heartbreak, anger, guilt, scriptlessness, and humiliation. *Journal of Personality and Social Psychology, 64*(3), 377-394. [https://doi.org/10.1037/0022-3514.64.3.377](https://doi.org/10.1037/0022-3514.64.3.377)
 
-### Riset Sinyal, Rayuan, dan Pujian
+Boothby, E. J., & Bohns, V. K. (2021). Why a simple act of kindness is not as simple as it seems: Underestimating the positive impact of our compliments on others. *Personality and Social Psychology Bulletin, 47*(5), 826-840. [https://doi.org/10.1177/0146167220949003](https://doi.org/10.1177/0146167220949003)
 
-- [The logic of indirect speech](https://doi.org/10.1073/pnas.0707192105). Pinker, Nowak, dan Lee, 2008, PNAS 105(3), 833-838, ucapan tidak langsung dan penyangkalan.
-- [Rationales for indirect speech: The theory of the strategic speaker](https://doi.org/10.1037/a0019688). Lee dan Pinker, 2010, Psychological Review 117(3), 785-807, penyangkalan tingkat kedua.
-- [Individual differences in the communication of romantic interest: Development of the Flirting Styles Inventory](https://doi.org/10.1080/01463373.2010.524874). Hall, Carter, Cody, dan Albright, 2010, Communication Quarterly 58(4), 365-393, lima gaya tebar pesona.
-- [The verbal and nonverbal correlates of the five flirting styles](https://doi.org/10.1007/s10919-014-0199-8). Hall dan Xing, 2015, Journal of Nonverbal Behavior 39(1), 41-68, perilaku tiga gaya dalam obrolan pertama.
-- [New book outlines five types of flirting styles](https://news.ku.edu/news/article/2013/09/11/new-book-outlines-five-types-flirting-styles). University of Kansas, 11 September 2013, ciri tiap gaya tebar pesona.
-- [Flirting with meaning](https://doi.org/10.1023/B:SERS.0000023068.49352.4b). Henningsen, 2004, Sex Roles 50, 481-489, enam motivasi tebar pesona.
-- [Sex differences in attributions for friendly behavior](https://doi.org/10.1037/0022-3514.42.5.830). Abbey, 1982, Journal of Personality and Social Psychology 42(5), 830-838, keramahan yang disangka rayuan.
-- [Insufficiently complimentary?: Underestimating the positive impact of compliments creates a barrier to expressing them](https://doi.org/10.1037/pspa0000277). Zhao dan Epley, 2021, Journal of Personality and Social Psychology 121(2), 239-256, pemberi pujian salah menebak rasa canggung penerima.
-- [Why a simple act of kindness is not as simple as it seems](https://doi.org/10.1177/0146167220949003). Boothby dan Bohns, 2021, Personality and Social Psychology Bulletin 47(5), 826-840, kecemasan yang membuat pujian ditahan.
+Bringle, R. G., Winnick, T., & Rydell, R. J. (2013). The prevalence and nature of unrequited love. *Sage Open, 3*(2), Article 2158244013492160. [https://doi.org/10.1177/2158244013492160](https://doi.org/10.1177/2158244013492160)
 
-### Kajian Ghosting dan Rasa Ditolak
+Bunn, A. (2024, 13 Februari). *Love bytes: How AI is shaping modern love*. McAfee Blog. [https://www.mcafee.com/blogs/internet-security/love-bytes-how-ai-is-shaping-modern-love/](https://www.mcafee.com/blogs/internet-security/love-bytes-how-ai-is-shaping-modern-love/)
 
-- [Ghosting in emerging adults'' romantic relationships](https://doi.org/10.1177/0276236618820519). LeFebvre dkk., 2019, Imagination, Cognition and Personality 39(2), 125-150, sebagian besar peserta pernah berada di kedua peran ghosting.
-- [Ghosting and destiny](https://doi.org/10.1177/0265407517748791). Freedman, Powell, Le, dan Williams, 2019, Journal of Social and Personal Relationships 36(3), 905-924, seberapa sering orang ghosting dan di-ghosting.
-- [When your boo becomes a ghost](https://doi.org/10.1525/collabra.230). Koessler, Kohut, dan Campbell, 2019, Collabra: Psychology 5(1), artikel 29, tekanan pihak yang ditinggal dan yang meninggalkan.
-- [Ghosting and orbiting: An analysis of victims'' experiences](https://doi.org/10.1177/02654075211000417). Pancani, Mazzoni, Aureli, dan Riva, 2021, Journal of Social and Personal Relationships 38(7), 1987-2007, tahap perasaan orang yang di-ghosting.
-- [Relationship dissolution strategies](https://doi.org/10.5817/CP2022-2-9). Pancani, Aureli, dan Riva, 2022, Cyberpsychology 16(2), artikel 9, perbandingan ghosting dengan penolakan langsung.
-- [Does rejection hurt? An fMRI study of social exclusion](https://doi.org/10.1126/science.1089134). Eisenberger, Lieberman, dan Williams, 2003, Science 302(5643), 290-292, rasa sakit dikucilkan di otak.
-- [Ostracism: Consequences and coping](https://doi.org/10.1177/0963721411402480). Williams dan Nida, 2011, Current Directions in Psychological Science 20, 71-75, empat kebutuhan yang terancam saat diabaikan.
-- [Ostracism: A temporal need-threat model](https://doi.org/10.1016/S0065-2601(08)00406-1). Williams, 2009, Advances in Experimental Social Psychology 41, dampak pengucilan jangka panjang.
-- [The role of gender and safety concerns in romantic rejection decisions](https://doi.org/10.1016/j.jesp.2022.104368). Freedman, Hales, Powell, Le, dan Williams, 2022, Journal of Experimental Social Psychology 102, artikel 104368, dugaan alasan keamanan di balik ghosting.
-- [Ghosting out of romantic relationships](https://www.ncfr.org/ncfr-report/summer-2024/ghosting-out-of-romantic-relationships). Powell dan Freedman, 2024, NCFR Report edisi musim panas, ulasan alasan dan dampak ghosting.
-- [Double blue ticks](https://doi.org/10.5817/CP2022-5-10). Campaioli, Testoni, dan Zamperini, 2022, Cyberpsychology 16(5), artikel 10, ghosting sebagai keadaan limbo.
+Campaioli, G., Testoni, I., & Zamperini, A. (2022). Double blue ticks: Reframing ghosting as ostracism through an abductive study on affordances. *Cyberpsychology: Journal of Psychosocial Research on Cyberspace, 16*(5), Article 10. [https://doi.org/10.5817/CP2022-5-10](https://doi.org/10.5817/CP2022-5-10)
 
-### Rujukan Kenalan Daring dan Keamanan Berkencan
+Casey, B. J., Jones, R. M., & Hare, T. A. (2008). The adolescent brain. *Annals of the New York Academy of Sciences, 1124*(1), 111-126. [https://doi.org/10.1196/annals.1440.010](https://doi.org/10.1196/annals.1440.010)
 
-- [The scammers persuasive techniques model](https://doi.org/10.1093/bjc/azt009). Whitty, 2013, British Journal of Criminology 53(4), 665-684, tahap awal penipuan asmara daring.
-- [CATAHU 2025 Komnas Perempuan](https://komnasperempuan.go.id/catatan-tahunan-detail/catahu-2025-menguatkan-data-mengatasi-kerentanan-mendesak-negara-bersikap-untuk-keadilan-korban). Komnas Perempuan, 2026, kasus kekerasan berbasis gender terhadap perempuan 2025.
-- [Lembar Fakta CATAHU 2025](https://komnasperempuan.go.id/file-manager/frontend/Lembar%20Fakta%20CATAHU%20Komnas%20Perempuan%202025?ref=IkltVjVTakZqTWxa66993c4d1ef55c649529ce5934120c9994fNVNXcHZhVm96Vm14ak0xRnBURU5LYldGWGVHeGliVVowV2xOSk5rbHFWVFJQVjBwcFdtcGthVXhYUm1sTmFrVjBUa2RWTVU1RE1EVk5SRWw2VEZSRmVsbDZTbWhhUjBacFRUSkpORTE1TlZGU1JWbHBURU5LYTFsWVVteFlNMHBzWTFoV2JHTXpVV2xQYVVsNVRVUkpNa3hVUVhwTVZFMTNTVVJGTUU5cVZUVlBha1V5U1dsM2FWcFlhSGRoV0Vwb1pFZHNkbUpwU1RaSmFrbDNUV3BaZEUxRVRYUk5la0ZuVFZSVk5rNVVhelpOVkZscFpsRTlQU0k9Ig%3D%3D). Komnas Perempuan, 6 Maret 2026, jumlah pengaduan kekerasan berbasis gender online.
-- [Love Bytes: How AI is shaping Modern Love](https://www.mcafee.com/blogs/internet-security/love-bytes-how-ai-is-shaping-modern-love/). McAfee, 13 Februari 2024, survei AI dalam asmara dan kiat menghindari penipuan.
-- [Singles using AI to date up 300 percent from last year, says Match](https://mashable.com/article/singles-using-ai-to-date-up-300-percent-match). Mashable, 10 Juni 2025, survei Match dan Kinsey Institute soal AI dalam kencan.
-- [Obsessive relational intrusion](https://doi.org/10.1891/0886-6708.15.4.357). Cupach dan Spitzberg, 2000, Violence and Victims 15(4), 357-372, pengejaran berulang yang tidak diinginkan.
-- [Tips for Safer Dating: Online and IRL](https://rainn.org/strategies-to-reduce-risk-increase-safety/tips-for-safer-dating-online-and-in-person/). RAINN, 2026, kebiasaan aman sebelum bertemu kenalan daring.
+Çavuş, B., & Sarpkaya, R. (2021). Measuring "crabs in a bucket" phenomenon at schools: A scale development study. *Psycho-Educational Research Reviews, 10*(2), 314-327. ERIC. [https://files.eric.ed.gov/fulltext/EJ1311648.pdf](https://files.eric.ed.gov/fulltext/EJ1311648.pdf)
 
-### Data Pelecehan di Ruang Publik dan Masa Remaja
+Collins, W. A. (2003). More than myth: The developmental significance of romantic relationships during adolescence. *Journal of Research on Adolescence, 13*(1), 1-24. [https://doi.org/10.1111/1532-7795.1301001](https://doi.org/10.1111/1532-7795.1301001)
 
-- [Survei Pelecehan di Ruang Publik 2019](https://ruangaman.com/survei2019/). Koalisi Ruang Publik Aman, 2019, bentuk dan tempat pelecehan yang dialami responden.
-- [Survei Pelecehan di Ruang Publik 2022](https://ruangaman.com/survei2022/). Koalisi Ruang Publik Aman, 2022, siulan dan komentar atas tubuh sebagai bentuk tersering.
-- [Undang-Undang Nomor 12 Tahun 2022](https://peraturan.bpk.go.id/Details/207944/uu-no-12-tahun-2022). Basis data peraturan BPK, UU TPKS, pelecehan seksual nonfisik.
-- [Everyday stranger harassment and women''s objectification](https://doi.org/10.1007/s11211-008-0073-0). Fairchild dan Rudman, 2008, Social Justice Research 21(3), 338-357, dampak pelecehan oleh orang asing; angka 31% di bab 11 dari disertasi salah satu penulisnya.
-- [More than myth](https://doi.org/10.1111/1532-7795.1301001). Collins, 2003, Journal of Research on Adolescence 13(1), 1-24, arti penting hubungan romantis remaja.
-- [Romantic relationships from adolescence to young adulthood](https://pmc.ncbi.nlm.nih.gov/articles/PMC4201847/). Meier dan Allen, 2009, ulasan di PMC, keterlibatan romantis menurut usia.
-- [The adolescent brain](https://doi.org/10.1196/annals.1440.010). Casey, Jones, dan Hare, 2008, Annals of the New York Academy of Sciences 1124, 111-126, perkembangan kendali diri remaja.
-- [Cognitive and affective development in adolescence](https://doi.org/10.1016/j.tics.2004.12.005). Steinberg, 2005, Trends in Cognitive Sciences 9(2), 69-74, sistem otak yang matang dengan laju berbeda.
+Cupach, W. R., & Spitzberg, B. H. (2000). Obsessive relational intrusion: Incidence, perceived severity, and coping. *Violence and Victims, 15*(4), 357-372. [https://doi.org/10.1891/0886-6708.15.4.357](https://doi.org/10.1891/0886-6708.15.4.357)
 
-### Studi Dukungan, Nilai, dan Kemiripan
+Drigotas, S. M., Rusbult, C. E., Wieselquist, J., & Whitton, S. W. (1999). Close partner as sculptor of the ideal self: Behavioral affirmation and the Michelangelo phenomenon. *Journal of Personality and Social Psychology, 77*(2), 293-323. [https://doi.org/10.1037/0022-3514.77.2.293](https://doi.org/10.1037/0022-3514.77.2.293)
 
-- [What do you do when things go right?](https://doi.org/10.1037/0022-3514.87.2.228). Gable, Reis, Impett, dan Asher, 2004, Journal of Personality and Social Psychology 87(2), 228-245, manfaat berbagi kabar baik.
-- [Good news! Capitalizing on positive events in an interpersonal context](https://doi.org/10.1016/S0065-2601(10)42004-3). Gable dan Reis, 2010, Advances in Experimental Social Psychology 42, empat cara menanggapi kabar baik.
-- [Perceived partner responsiveness](https://doi.org/10.1037/13486-002). Reis, 2012, bab dalam Interdisciplinary research on close relationships (APA), 27-52, merasa dipahami dan dipedulikan.
-- [Jolink dkk. tentang responsivitas pasangan (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8801651/). Jolink dkk., 2021, rumusan ulang definisi responsivitas pasangan.
-- [Close partner as sculptor of the ideal self](https://doi.org/10.1037/0022-3514.77.2.293). Drigotas, Rusbult, Wieselquist, dan Whitton, 1999, Journal of Personality and Social Psychology 77(2), 293-323, fenomena Michelangelo.
-- [Measuring "crabs in a bucket" phenomenon at schools](https://files.eric.ed.gov/fulltext/EJ1311648.pdf). Çavuş dan Sarpkaya, 2021, Psycho-Educational Research Reviews 10(2), 314-327, mentalitas kepiting.
-- [Attitudes towards the high achiever](https://doi.org/10.1080/00049538908260088). Feather, 1989, Australian Journal of Psychology 41(3), 239-267, rujukan tall poppy syndrome; definisinya dikutip lewat entri ensiklopedia Springer.
-- [Is actual similarity necessary for attraction?](https://doi.org/10.1177/0265407508096700). Montoya, Horton, dan Kirchner, 2008, Journal of Social and Personal Relationships 25(6), 889-922, kemiripan nyata dan kemiripan yang dirasakan.
-- [Machine learning uncovers the most robust self-report predictors of relationship quality](https://doi.org/10.1073/pnas.1917036117). Joel, Eastwick, dkk., 2020, PNAS 117(32), 19061-19071, peramal kualitas hubungan.',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+Eisenberger, N. I., Lieberman, M. D., & Williams, K. D. (2003). Does rejection hurt? An fMRI study of social exclusion. *Science, 302*(5643), 290-292. [https://doi.org/10.1126/science.1089134](https://doi.org/10.1126/science.1089134)
+
+Fairchild, K., & Rudman, L. A. (2008). Everyday stranger harassment and women''s objectification. *Social Justice Research, 21*(3), 338-357. [https://doi.org/10.1007/s11211-008-0073-0](https://doi.org/10.1007/s11211-008-0073-0)
+
+Feather, N. T. (1989). Attitudes towards the high achiever: The fall of the tall poppy. *Australian Journal of Psychology, 41*(3), 239-267. [https://doi.org/10.1080/00049538908260088](https://doi.org/10.1080/00049538908260088)
+
+Folkes, V. S. (1982). Communicating the reasons for social rejection. *Journal of Experimental Social Psychology, 18*(3), 235-252. [https://doi.org/10.1016/0022-1031(82)90052-X](https://doi.org/10.1016/0022-1031(82)90052-X)
+
+Freedman, G., Hales, A. H., Powell, D. N., Le, B., & Williams, K. D. (2022). The role of gender and safety concerns in romantic rejection decisions. *Journal of Experimental Social Psychology, 102*, Article 104368. [https://doi.org/10.1016/j.jesp.2022.104368](https://doi.org/10.1016/j.jesp.2022.104368)
+
+Freedman, G., Powell, D. N., Le, B., & Williams, K. D. (2019). Ghosting and destiny: Implicit theories of relationships predict beliefs about ghosting. *Journal of Social and Personal Relationships, 36*(3), 905-924. [https://doi.org/10.1177/0265407517748791](https://doi.org/10.1177/0265407517748791)
+
+Freedman, G., Williams, K. D., & Beer, J. S. (2016). Softening the blow of social exclusion: The responsive theory of social exclusion. *Frontiers in Psychology, 7*, Article 1570. [https://doi.org/10.3389/fpsyg.2016.01570](https://doi.org/10.3389/fpsyg.2016.01570)
+
+Gable, S. L., & Reis, H. T. (2010). Good news! Capitalizing on positive events in an interpersonal context. *Advances in Experimental Social Psychology, 42*, 195-257. [https://doi.org/10.1016/S0065-2601(10)42004-3](https://doi.org/10.1016/S0065-2601(10)42004-3)
+
+Gable, S. L., Reis, H. T., Impett, E. A., & Asher, E. R. (2004). What do you do when things go right? The intrapersonal and interpersonal benefits of sharing positive events. *Journal of Personality and Social Psychology, 87*(2), 228-245. [https://doi.org/10.1037/0022-3514.87.2.228](https://doi.org/10.1037/0022-3514.87.2.228)
+
+Gupta, S. (2026, 16 September). *Rejecting someone can be done nicely: Here''s how*. Verywell Mind. [https://www.verywellmind.com/how-to-reject-someone-nicely-8648281](https://www.verywellmind.com/how-to-reject-someone-nicely-8648281)
+
+Hall, J. A., Carter, S., Cody, M. J., & Albright, J. M. (2010). Individual differences in the communication of romantic interest: Development of the Flirting Styles Inventory. *Communication Quarterly, 58*(4), 365-393. [https://doi.org/10.1080/01463373.2010.524874](https://doi.org/10.1080/01463373.2010.524874)
+
+Hall, J. A., & Xing, C. (2015). The verbal and nonverbal correlates of the five flirting styles. *Journal of Nonverbal Behavior, 39*(1), 41-68. [https://doi.org/10.1007/s10919-014-0199-8](https://doi.org/10.1007/s10919-014-0199-8)
+
+Henningsen, D. D. (2004). Flirting with meaning: An examination of miscommunication in flirting interactions. *Sex Roles, 50*(7-8), 481-489. [https://doi.org/10.1023/B:SERS.0000023068.49352.4b](https://doi.org/10.1023/B:SERS.0000023068.49352.4b)
+
+Iovine, A. (2025, 10 Juni). *Singles using AI to date up 300 percent from last year, says Match*. Mashable. [https://mashable.com/article/singles-using-ai-to-date-up-300-percent-match](https://mashable.com/article/singles-using-ai-to-date-up-300-percent-match)
+
+Joel, S., Eastwick, P. W., Allison, C. J., Arriaga, X. B., Baker, Z. G., Bar-Kalifa, E., Bergeron, S., Birnbaum, G. E., Brock, R. L., Brumbaugh, C. C., Carmichael, C. L., Chen, S., Clarke, J., Cobb, R. J., Coolsen, M. K., Davis, J., de Jong, D. C., Debrot, A., DeHaas, E. C., . . . Wolf, S. (2020). Machine learning uncovers the most robust self-report predictors of relationship quality across 43 longitudinal couples studies. *Proceedings of the National Academy of Sciences, 117*(32), 19061-19071. [https://doi.org/10.1073/pnas.1917036117](https://doi.org/10.1073/pnas.1917036117)
+
+Joel, S., Teper, R., & MacDonald, G. (2014). People overestimate their willingness to reject potential romantic partners by overlooking their concern for other people. *Psychological Science, 25*(12), 2233-2240. [https://doi.org/10.1177/0956797614552828](https://doi.org/10.1177/0956797614552828)
+
+Jolink, T. A., Chang, Y.-P., & Algoe, S. B. (2022). Perceived partner responsiveness forecasts behavioral intimacy as measured by affectionate touch. *Personality and Social Psychology Bulletin, 48*(2), 203-221. [https://pmc.ncbi.nlm.nih.gov/articles/PMC8801651/](https://pmc.ncbi.nlm.nih.gov/articles/PMC8801651/)
+
+Koalisi Ruang Publik Aman. (2019). *Survei pelecehan di ruang publik (2019)*. Koalisi Ruang Publik Aman. [https://ruangaman.com/survei2019/](https://ruangaman.com/survei2019/)
+
+Koalisi Ruang Publik Aman. (2022). *Survei pelecehan seksual di ruang publik selama pandemi COVID-19 di Indonesia (2022)*. Koalisi Ruang Publik Aman. [https://ruangaman.com/survei2022/](https://ruangaman.com/survei2022/)
+
+Koessler, R. B., Kohut, T., & Campbell, L. (2019). When your boo becomes a ghost: The association between breakup strategy and breakup role in experiences of relationship dissolution. *Collabra: Psychology, 5*(1), Article 29. [https://doi.org/10.1525/collabra.230](https://doi.org/10.1525/collabra.230)
+
+Komnas Perempuan. (2026a, 23 Juni). *CATAHU 2025: Menguatkan data, mengatasi kerentanan, mendesak negara bersikap untuk keadilan korban*. Komnas Perempuan. [https://komnasperempuan.go.id/catatan-tahunan-detail/catahu-2025-menguatkan-data-mengatasi-kerentanan-mendesak-negara-bersikap-untuk-keadilan-korban](https://komnasperempuan.go.id/catatan-tahunan-detail/catahu-2025-menguatkan-data-mengatasi-kerentanan-mendesak-negara-bersikap-untuk-keadilan-korban)
+
+Komnas Perempuan. (2026b, 6 Maret). *Lembar fakta Catatan Tahunan Komnas Perempuan tahun 2025: Menguatkan data, mengatasi kerentanan, mendesak negara bersikap untuk keadilan korban* [Lembar fakta]. Komnas Perempuan. [https://komnasperempuan.go.id/file-manager/frontend/Lembar%20Fakta%20CATAHU%20Komnas%20Perempuan%202025?ref=IkltVjVTakZqTWxa66993c4d1ef55c649529ce5934120c9994fNVNXcHZhVm96Vm14ak0xRnBURU5LYldGWGVHeGliVVowV2xOSk5rbHFWVFJQVjBwcFdtcGthVXhYUm1sTmFrVjBUa2RWTVU1RE1EVk5SRWw2VEZSRmVsbDZTbWhhUjBacFRUSkpORTE1TlZGU1JWbHBURU5LYTFsWVVteFlNMHBzWTFoV2JHTXpVV2xQYVVsNVRVUkpNa3hVUVhwTVZFMTNTVVJGTUU5cVZUVlBha1V5U1dsM2FWcFlhSGRoV0Vwb1pFZHNkbUpwU1RaSmFrbDNUV3BaZEUxRVRYUk5la0ZuVFZSVk5rNVVhelpOVkZscFpsRTlQU0k9Ig%3D%3D](https://komnasperempuan.go.id/file-manager/frontend/Lembar%20Fakta%20CATAHU%20Komnas%20Perempuan%202025?ref=IkltVjVTakZqTWxa66993c4d1ef55c649529ce5934120c9994fNVNXcHZhVm96Vm14ak0xRnBURU5LYldGWGVHeGliVVowV2xOSk5rbHFWVFJQVjBwcFdtcGthVXhYUm1sTmFrVjBUa2RWTVU1RE1EVk5SRWw2VEZSRmVsbDZTbWhhUjBacFRUSkpORTE1TlZGU1JWbHBURU5LYTFsWVVteFlNMHBzWTFoV2JHTXpVV2xQYVVsNVRVUkpNa3hVUVhwTVZFMTNTVVJGTUU5cVZUVlBha1V5U1dsM2FWcFlhSGRoV0Vwb1pFZHNkbUpwU1RaSmFrbDNUV3BaZEUxRVRYUk5la0ZuVFZSVk5rNVVhelpOVkZscFpsRTlQU0k9Ig%3D%3D)
+
+Lee, J. J., & Pinker, S. (2010). Rationales for indirect speech: The theory of the strategic speaker. *Psychological Review, 117*(3), 785-807. [https://doi.org/10.1037/a0019688](https://doi.org/10.1037/a0019688)
+
+LeFebvre, L. E., Allen, M., Rasner, R. D., Garstad, S., Wilms, A., & Parrish, C. (2019). Ghosting in emerging adults'' romantic relationships: The digital dissolution disappearance strategy. *Imagination, Cognition and Personality, 39*(2), 125-150. [https://doi.org/10.1177/0276236618820519](https://doi.org/10.1177/0276236618820519)
+
+Lestari, T. Y. (2022, 20 Maret). *Cara menolak cinta dengan halus menurut psikolog*. KlikDokter. [https://www.klikdokter.com/psikologi/relationship/cara-menolak-cinta-dengan-halus-menurut-psikolog](https://www.klikdokter.com/psikologi/relationship/cara-menolak-cinta-dengan-halus-menurut-psikolog)
+
+Meier, A., & Allen, G. (2009). Romantic relationships from adolescence to young adulthood: Evidence from the National Longitudinal Study of Adolescent Health. *The Sociological Quarterly, 50*(2), 308-335. [https://pmc.ncbi.nlm.nih.gov/articles/PMC4201847/](https://pmc.ncbi.nlm.nih.gov/articles/PMC4201847/)
+
+Montoya, R. M., Horton, R. S., & Kirchner, J. (2008). Is actual similarity necessary for attraction? A meta-analysis of actual and perceived similarity. *Journal of Social and Personal Relationships, 25*(6), 889-922. [https://doi.org/10.1177/0265407508096700](https://doi.org/10.1177/0265407508096700)
+
+Pancani, L., Aureli, N., & Riva, P. (2022). Relationship dissolution strategies: Comparing the psychological consequences of ghosting, orbiting, and rejection. *Cyberpsychology: Journal of Psychosocial Research on Cyberspace, 16*(2), Article 9. [https://doi.org/10.5817/CP2022-2-9](https://doi.org/10.5817/CP2022-2-9)
+
+Pancani, L., Mazzoni, D., Aureli, N., & Riva, P. (2021). Ghosting and orbiting: An analysis of victims'' experiences. *Journal of Social and Personal Relationships, 38*(7), 1987-2007. [https://doi.org/10.1177/02654075211000417](https://doi.org/10.1177/02654075211000417)
+
+Pinker, S., Nowak, M. A., & Lee, J. J. (2008). The logic of indirect speech. *Proceedings of the National Academy of Sciences, 105*(3), 833-838. [https://doi.org/10.1073/pnas.0707192105](https://doi.org/10.1073/pnas.0707192105)
+
+Powell, D. N., & Freedman, G. (2024, 15 Juli). Ghosting out of romantic relationships. *NCFR Report*, Summer 2024. National Council on Family Relations. [https://www.ncfr.org/ncfr-report/summer-2024/ghosting-out-of-romantic-relationships](https://www.ncfr.org/ncfr-report/summer-2024/ghosting-out-of-romantic-relationships)
+
+RAINN. (2026, 31 Mei). *Tips for safer dating: Online & IRL*. RAINN. [https://rainn.org/strategies-to-reduce-risk-increase-safety/tips-for-safer-dating-online-and-in-person/](https://rainn.org/strategies-to-reduce-risk-increase-safety/tips-for-safer-dating-online-and-in-person/)
+
+Reis, H. T. (2012). Perceived partner responsiveness as an organizing theme for the study of relationships and well-being. Dalam L. Campbell & T. J. Loving (Ed.), *Interdisciplinary research on close relationships: The case for integration* (hlm. 27-52). American Psychological Association. [https://doi.org/10.1037/13486-002](https://doi.org/10.1037/13486-002)
+
+Schmidt, M. (2013, 11 September). *New book outlines five types of flirting styles*. KU News, University of Kansas. [https://news.ku.edu/news/article/2013/09/11/new-book-outlines-five-types-flirting-styles](https://news.ku.edu/news/article/2013/09/11/new-book-outlines-five-types-flirting-styles)
+
+Steinberg, L. (2005). Cognitive and affective development in adolescence. *Trends in Cognitive Sciences, 9*(2), 69-74. [https://doi.org/10.1016/j.tics.2004.12.005](https://doi.org/10.1016/j.tics.2004.12.005)
+
+Undang-Undang Nomor 12 Tahun 2022 tentang Tindak Pidana Kekerasan Seksual. (2022). Database Peraturan JDIH BPK. [https://peraturan.bpk.go.id/Details/207944/uu-no-12-tahun-2022](https://peraturan.bpk.go.id/Details/207944/uu-no-12-tahun-2022)
+
+University of Toronto. (2014, 25 November). *Rejecting unsuitable suitors is easier said than done*. ScienceDaily. [https://www.sciencedaily.com/releases/2014/11/141121141234.htm](https://www.sciencedaily.com/releases/2014/11/141121141234.htm)
+
+Whitty, M. T. (2013). The scammers persuasive techniques model: Development of a stage model to explain the online dating romance scam. *British Journal of Criminology, 53*(4), 665-684. [https://doi.org/10.1093/bjc/azt009](https://doi.org/10.1093/bjc/azt009)
+
+Williams, K. D. (2009). Ostracism. *Advances in Experimental Social Psychology, 41*, 275-314. [https://doi.org/10.1016/S0065-2601(08)00406-1](https://doi.org/10.1016/S0065-2601(08)00406-1)
+
+Williams, K. D., & Nida, S. A. (2011). Ostracism: Consequences and coping. *Current Directions in Psychological Science, 20*(2), 71-75. [https://doi.org/10.1177/0963721411402480](https://doi.org/10.1177/0963721411402480)
+
+Zhao, X., & Epley, N. (2021). Insufficiently complimentary?: Underestimating the positive impact of compliments creates a barrier to expressing them. *Journal of Personality and Social Psychology, 121*(2), 239-256. [https://doi.org/10.1037/pspa0000277](https://doi.org/10.1037/pspa0000277)',
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -38360,8 +38496,8 @@ Seluruh gagasan, eksperimen, dan angka dalam buku ini bersandar pada sumber di b
 ### Catatan Integritas Riset
 
 Ada satu kejujuran yang perlu kamu tahu tentang cara buku ini disusun. Sumber dipilih dengan pedoman ketat bahwa setiap klaim harus bisa dilacak ke sumber primer yang masih berdiri sebagai ilmu yang valid. Studi yang terkenal tapi kemudian ditarik oleh penulisnya sendiri, seperti kasus satu studi klasik tentang tenggat waktu yang diretraksi pada 2026 setelah investigasi integritas data, tidak dipakai sebagai fondasi argumen mana pun di buku ini. Angka-angka besar juga diperiksa silang ke sumber sekundernya. Misalnya, estimasi koefisien loss aversion 2,25 dari Tversky dan Kahneman (1992) disertai catatan bahwa meta-analisis modern cenderung menemukan nilai sekitar 1,5, dan klaim promosi di luar publikasi ilmiah sengaja dikeluarkan dari seluruh bab.',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -39669,8 +39805,8 @@ Thomas, K. W., & Kilmann, R. H. (1976). Thomas-Kilmann Conflict Mode Instrument.
 Uhl-Bien, M. (2006). Relational leadership theory: Exploring the social processes of leadership and organizing. *The Leadership Quarterly*, *17*(6), 654–676. [https://doi.org/10.1016/j.leaqua.2006.10.007](https://doi.org/10.1016/j.leaqua.2006.10.007)
 
 Weger, H., Jr., Castle Bell, G., Minei, E. M., & Robinson, M. C. (2014). The relative effectiveness of active listening in initial interactions. *International Journal of Listening*, *28*(1), 13–31. [https://doi.org/10.1080/10904018.2013.813234](https://doi.org/10.1080/10904018.2013.813234)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -40627,8 +40763,8 @@ Ryckman, R. M. (2012). *Theories of personality* (10th ed.). Cengage Learning. <
 Schultz, D. P., & Schultz, S. E. (2017). *Theories of personality* (11th ed.). Cengage Learning. <https://www.cengage.com/c/theories-of-personality-11e-schultz-schultz/9781305652958/>
 
 Suryabrata, S. (2011). *Psikologi kepribadian*. Rajawali Pers. <https://opac.ikbis.ac.id/index.php?p=show_detail&id=2550>',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -41835,8 +41971,8 @@ Uchino, B. N. (2006). Social support and health: A review of physiological proce
 American Psychological Association. (2020). *Publication manual of the American Psychological Association* (7th ed.). [https://doi.org/10.1037/0000165-000](https://doi.org/10.1037/0000165-000)
 
 World Health Organization. (2020). *Doing what matters in times of stress: An illustrated guide*. World Health Organization. [https://apps.who.int/iris/handle/10665/331901](https://apps.who.int/iris/handle/10665/331901)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -43078,8 +43214,8 @@ Thaler, R. H., & Sunstein, C. R. (2003). Libertarian paternalism. *American Econ
 Thaler, R. H., & Sunstein, C. R. (2008). *Nudge: Improving decisions about health, wealth, and happiness*. Yale University Press. <https://lccn.loc.gov/2007047528>
 
 Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science*, *185*(4157), 1124-1131. <https://doi.org/10.1126/science.185.4157.1124>',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -44347,8 +44483,8 @@ Pugh, S. (1990). *Total design: Integrated methods for successful product engine
 Saaty, T. L. (1980). *The analytic hierarchy process: Planning, priority setting, resource allocation*. McGraw-Hill. [https://lccn.loc.gov/79041060](https://lccn.loc.gov/79041060)
 
 Triantaphyllou, E. (2000). *Multi-criteria decision making methods: A comparative study*. Kluwer Academic Publishers. [https://doi.org/10.1007/978-1-4757-3157-6](https://doi.org/10.1007/978-1-4757-3157-6)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -44977,8 +45113,8 @@ Sihombing, E. L. (2026). Analisis Novel “Satu Per Tiga” Karya Ryandi Rachman
 Supriyanto, A., Astuti, C. W., & Munifah, S. (2023). Analisis Struktural Novel Tempat Paling Sunyi Karya Arafat Nur. LEKSIS: Jurnal Pendidikan Bahasa Dan Sastra Indonesia, 3(1). [https://jurnal.stkippgriponorogo.ac.id/index.php/Leksis/article/view/240](https://jurnal.stkippgriponorogo.ac.id/index.php/Leksis/article/view/240)
 
 Thene, R. M., Robot, M., & Djokaho, M. P. E. (2025). Analisis Sturktur Alur dalam Novel “Sang Guru” Karya Gerson Poyk. Optimisme: Jurnal Bahasa, Sastra, Dan Budaya, 6(1). [https://ejurnal.undana.ac.id/index.php/optimisme/article/view/22275](https://ejurnal.undana.ac.id/index.php/optimisme/article/view/22275)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -46192,8 +46328,8 @@ Dalam pabrik kertas, sumber beta digunakan untuk mengukur ketebalan kertas secar
 7. Pauli, W. (1930). [Surat terbuka kepada peserta pertemuan fisika di Tübingen, Zürich, 4 Desember 1930 (terjemahan Inggris dikutip dalam bahan kuliah PHYS 5380, Southern Methodist University)](https://www.physics.smu.edu/ryszard/5380fa20/lecture-4.pdf).
 
 8. Wu, C. S., Ambler, E., Hayward, R. W., Hoppes, D. D., & Hudson, R. P. (1957). [Experimental Test of Parity Conservation in Beta Decay](https://doi.org/10.1103/PhysRev.105.1413). *Physical Review*, 105(4), 1413-1415. https://doi.org/10.1103/PhysRev.105.1413',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -47294,8 +47430,8 @@ Daftar pustaka berikut memuat buku, artikel jurnal akademik, dan satu esai Georg
 7. **Sbetti, N. (2020).** Was football fascist? The 1934 World Cup in the postwar memory. *Soccer & Society*, *21*(7), 819-833. [https://doi.org/10.1080/14660970.2020.1793624](https://doi.org/10.1080/14660970.2020.1793624)
 
 8. **Scharpf, A., Gläßel, C., & Edwards, P. (2023).** International sports events and repression in autocracies: Evidence from the 1978 FIFA World Cup. *American Political Science Review*, *117*(3), 909-926. [https://doi.org/10.1017/S0003055422000958](https://doi.org/10.1017/S0003055422000958)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -47312,8 +47448,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -47934,8 +48070,8 @@ Semua sumber yang menjadi fondasi buku ini tercantum di halaman berikut dan bisa
 - Clear, J. (2018). Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones. Avery. [https://jamesclear.com/atomic-habits](https://jamesclear.com/atomic-habits)
 - Duhigg, C. (2012). The Power of Habit: Why We Do What We Do in Life and Business. Random House. [https://www.penguinrandomhouse.com/books/302638/the-power-of-habit-by-charles-duhigg/](https://www.penguinrandomhouse.com/books/302638/the-power-of-habit-by-charles-duhigg/)
 - Maltz, M. (1960). Psycho-Cybernetics. Prentice-Hall. [https://jamesclear.com/new-habit](https://jamesclear.com/new-habit) (dokumentasi asal-usul mitos 21 hari)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -49223,8 +49359,8 @@ Sweezy, P. M. (1939). Demand under conditions of oligopoly. *Journal of Politica
 Tirole, J. (1988). *The theory of industrial organization*. MIT Press. [https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/](https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/)
 
 Varian, H. R. (2014). *Intermediate microeconomics: A modern approach* (9th ed.). W. W. Norton & Company. [https://lccn.loc.gov/2015414032](https://lccn.loc.gov/2015414032)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -50135,8 +50271,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Apple. (2007, 9 Januari). *Apple Reinvents the Phone with iPhone*. Apple Newsroom. [Siaran pers peluncuran iPhone](https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/)
 - Lewis, A. [blue_beetle]. (2010, 26 Agustus). Komentar pada utas *User-driven discontent*. MetaFilter. [Komentar blue_beetle di MetaFilter](https://www.metafilter.com/95152/Userdriven-discontent#3256046)
 - Robison, J. (2006, 8 Juni). *Too Many Interruptions at Work?* Wawancara dengan Gloria Mark. Gallup Business Journal. [Wawancara Gloria Mark di Gallup](https://news.gallup.com/businessjournal/23146/too-many-interruptions-work.aspx)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -50926,8 +51062,8 @@ Bagian literatur ini paling praktis untuk pembaca. Isinya menunjukkan pengalaman
 Untuk potret kebahagiaan lintas negara yang diperbarui setiap tahun, laporan berikut menjadi sumber data komparatif paling lengkap sekaligus pengingat bahwa kebahagiaan bukan semata soal PDB.
 
 - Helliwell, J. F., dkk. (2025). [World Happiness Report 2025](https://worldhappiness.report).',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -52024,8 +52160,8 @@ Berikut daftar referensi akademis, arkeologis, filologis, dan sejarah yang menja
 
 11. **Thittila, Sayadaw U. (1996).** [*What Kamma Is*](https://www.wisdomlib.org/buddhism/book/what-kamma-is/d/doc3398.html). Penang: Sukhi Hotu.
     Uraian ringkas tentang karma sebagai hukum sebab-akibat, memuat terjemahan Inggris syair benih dan buah dari *Samyutta Nikaya* (jilid I, hlm. 227) yang dikutip pada bab filosofi karma.',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -53501,8 +53637,8 @@ Schultz, T. W. (1961). Investment in human capital. *The American Economic Revie
 Schultz, T. W. (1971). *Investment in human capital: The role of education and of research*. Free Press. [https://lccn.loc.gov/77122273](https://lccn.loc.gov/77122273)
 
 Spence, M. (1973). Job market signaling. *The Quarterly Journal of Economics*, 87(3), 355-374. [https://doi.org/10.2307/1882010](https://doi.org/10.2307/1882010)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -55145,8 +55281,8 @@ Republik Indonesia. (2007). *Undang-Undang Republik Indonesia Nomor 24 Tahun 200
 Shatz, C. J. (1992). The developing brain. *Scientific American*, 267(3), 60-67. [https://doi.org/10.1038/scientificamerican0992-60](https://doi.org/10.1038/scientificamerican0992-60)
 
 World Health Organization, War Trauma Foundation, & World Vision International. (2011). *Psychological first aid: Guide for field workers*. World Health Organization. [https://iris.who.int/handle/10665/44615](https://iris.who.int/handle/10665/44615)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -56352,8 +56488,8 @@ Fraley, R. C., Waller, N. G., & Brennan, K. A. (2000). An item response theory a
 Hazan, C., & Shaver, P. R. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology, 52*(3), 511-524. [https://doi.org/10.1037/0022-3514.52.3.511](https://doi.org/10.1037/0022-3514.52.3.511)
 
 Mikulincer, M., Shaver, P. R., & Pereg, D. (2003). Attachment theory and affect regulation: The dynamics, development, and cognitive consequences of attachment-related strategies. *Motivation and Emotion, 27*(2), 77-102. [https://doi.org/10.1023/A:1024515519160](https://doi.org/10.1023/A:1024515519160)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -57407,8 +57543,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan kutipan yang dibahas di
 ### Ensiklopedia Filsafat
 
 - Durand, M., Shogry, S., & Baltzly, D. (2023). Stoicism. Dalam *The Stanford Encyclopedia of Philosophy*. Ulasan tentang Stoa Poikile, para tokoh dari Zeno sampai Marcus Aurelius, serta logika, fisika, dan etika Stoik. [Stoicism (Stanford Encyclopedia of Philosophy)](https://plato.stanford.edu/entries/stoicism/)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -58739,8 +58875,8 @@ Keysers, C., & Gazzola, V. (2014). Hebbian learning and predictive mirror neuron
 Mischel, W., Shoda, Y., & Rodriguez, M. I. (1989). Delay of gratification in children. *Science*, *244*(4907), 933–938. [https://doi.org/10.1126/science.2658056](https://doi.org/10.1126/science.2658056)
 
 Shatz, C. J. (1992). The developing brain. *Scientific American*, *267*(3), 60–67. [https://doi.org/10.1038/scientificamerican0992-60](https://doi.org/10.1038/scientificamerican0992-60)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -60075,8 +60211,8 @@ Berikut adalah daftar literatur ilmiah, buku teks utama, dan artikel jurnal bere
 ### Sumber Daring
 
 * Blanchard, K. (2022, 8 Maret). I''ve always said "Feedback is the Breakfast of Champions," a quote from my friend Rick Tate [Unggahan LinkedIn]. [https://www.linkedin.com/posts/kenblanchard1_ive-always-said-feedback-is-the-breakfast-activity-6907015178240577536-VIuJ](https://www.linkedin.com/posts/kenblanchard1_ive-always-said-feedback-is-the-breakfast-activity-6907015178240577536-VIuJ)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -60093,8 +60229,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -60116,7 +60252,7 @@ VALUES (
 
 Pada 16 Desember 1999, sebuah gim PlayStation terbit di Jepang dengan kisah seorang anak muda yang pulang untuk memulihkan ladang kakeknya.
 
-Namanya Harvest Moon: Back to Nature, buatan Victor Interactive Software, dan Natsume membawanya ke Amerika Utara pada November 2000. Serinya lahir dari gagasan Yasuhiro Wada ([Gamasutra, 2007](https://www.gamedeveloper.com/business/harvest-man-yasuhiro-wada-s-gentle-world)), yang juga tercatat sebagai produser gim ini. Bagi banyak dari kita, namanya cukup disingkat HM BTN, gim yang dimainkan sepulang sekolah sampai lupa waktu.
+Namanya Harvest Moon: Back to Nature, buatan Victor Interactive Software, dan Natsume membawanya ke Amerika Utara pada November 2000. Serinya lahir dari gagasan Yasuhiro Wada (Gamasutra, 2007), yang juga tercatat sebagai produser gim ini. Bagi banyak dari kita, namanya cukup disingkat HM BTN, gim yang dimainkan sepulang sekolah sampai lupa waktu.
 
 Tiga belas bab di buku ini masing-masing mengambil satu mekanik gim dan memasangkannya dengan satu pelajaran hidup. Gimnya hanya kacamata, pelajarannya yang jadi pokok. Fakta tentang gim bersandar pada panduan resmi Prima karya Debra McBride dan David Cassady (2000), sedangkan pelajarannya bersandar pada sumber yang disebut di tiap bab.
 
@@ -60142,13 +60278,13 @@ Kamu memasukkannya ke Harvest Bin, dan pukul 17.00 Zack datang mengambilnya. Mod
 
 Skripsi yang belum disentuh, utang yang menumpuk, rumah yang berantakan, karier yang terasa macet. Banyak masalah hidup datang dengan rupa ladang di hari pertama. Semuanya terasa terlalu luas untuk dimulai, sehingga akhirnya tidak dimulai sama sekali.
 
-Weick pernah menulis tentang kebuntuan semacam ini, meski untuk skala yang jauh lebih besar, seperti kelaparan, kejahatan, dan kemacetan ([Weick, 1984](https://doi.org/10.1037/0003-066X.39.1.40)). Masalah yang dibayangkan sebesar raksasa, katanya, sering justru menghalangi tindakan yang inovatif, karena melampaui batas daya pikir dan menaikkan ketegangan sampai mengganggu. Obatnya kemenangan kecil, berupa hasil yang konkret, tuntas, dan sungguh terlaksana, dengan taruhan yang sedang-sedang saja. Satu kemenangan tampak remeh, tetapi rangkaiannya menarik sekutu dan meredam penentang.
+Weick pernah menulis tentang kebuntuan semacam ini, meski untuk skala yang jauh lebih besar, seperti kelaparan, kejahatan, dan kemacetan (Weick, 1984). Masalah yang dibayangkan sebesar raksasa, katanya, sering justru menghalangi tindakan yang inovatif, karena melampaui batas daya pikir dan menaikkan ketegangan sampai mengganggu. Obatnya kemenangan kecil, berupa hasil yang konkret, tuntas, dan sungguh terlaksana, dengan taruhan yang sedang-sedang saja. Satu kemenangan tampak remeh, tetapi rangkaiannya menarik sekutu dan meredam penentang.
 
 Ini argumen konseptual tentang masalah sosial, jadi membawanya ke target pribadi adalah perluasan dari kita sendiri. Gambarannya masih pas, karena petak 13 x 13 yang sudah bersih adalah hasil yang konkret dan sudah terlaksana.
 
 ### Kemajuan Kecil dalam Catatan Harian
 
-Teresa Amabile dan Steven Kramer mendekati soal ini dari arah lain. Mereka membaca catatan harian para pekerja di tim-tim kreatif ([Amabile dan Kramer, 2011](https://hbr.org/2011/05/the-power-of-small-wins)) dan menemukan bahwa tidak ada yang lebih berkaitan dengan suasana batin yang baik daripada membuat kemajuan dalam pekerjaan yang bermakna. Langkah maju yang kecil ikut terhitung, sedangkan kemunduran kecil berkaitan dengan hari yang terasa sangat buruk. Datanya berupa laporan diri dan analisisnya korelasional, jadi temuan ini baru sebatas keterkaitan, belum sebab-akibat.
+Teresa Amabile dan Steven Kramer mendekati soal ini dari arah lain. Mereka membaca catatan harian para pekerja di tim-tim kreatif (Amabile dan Kramer, 2011) dan menemukan bahwa tidak ada yang lebih berkaitan dengan suasana batin yang baik daripada membuat kemajuan dalam pekerjaan yang bermakna. Langkah maju yang kecil ikut terhitung, sedangkan kemunduran kecil berkaitan dengan hari yang terasa sangat buruk. Datanya berupa laporan diri dan analisisnya korelasional, jadi temuan ini baru sebatas keterkaitan, belum sebab-akibat.
 
 Lobak yang siap dipanen pada hari kelima bekerja dengan cara serupa. Ia hasil kecil yang terlihat, dan hasil seperti itu memberi pegangan untuk esok. Mulailah dari petak yang bisa kamu bereskan minggu ini, letakkan dekat dengan tempat hasilnya terasa, lalu ulangi.
 
@@ -60198,15 +60334,15 @@ Pada hari badai, panduan resminya bahkan bercanda dengan menyuruhmu tidur saja d
 
 ### Kurang Tidur yang Tidak Terasa
 
-Dunia nyata jarang sebaik itu memberi tanda. Dalam percobaan [Van Dongen dan rekan-rekannya (2003)](https://doi.org/10.1093/sleep/26.2.117), 48 orang dewasa sehat mendapat jatah empat, enam, atau delapan jam di tempat tidur setiap malam selama dua minggu. Kemampuan berpikir kelompok empat dan enam jam terus merosot, sementara rasa kantuk yang mereka nilai sendiri hanya naik sedikit setelah hari-hari awal. Pada peserta percobaan itu, penurunan tersebut tampaknya sebagian besar tidak mereka sadari. Perasaan sendiri, alat ukur yang biasa kita andalkan, ternyata bisa meleset.
+Dunia nyata jarang sebaik itu memberi tanda. Dalam percobaan Van Dongen dan rekan-rekannya (2003), 48 orang dewasa sehat mendapat jatah empat, enam, atau delapan jam di tempat tidur setiap malam selama dua minggu. Kemampuan berpikir kelompok empat dan enam jam terus merosot, sementara rasa kantuk yang mereka nilai sendiri hanya naik sedikit setelah hari-hari awal. Pada peserta percobaan itu, penurunan tersebut tampaknya sebagian besar tidak mereka sadari. Perasaan sendiri, alat ukur yang biasa kita andalkan, ternyata bisa meleset.
 
 Bayangkan si petani tanpa animasi mengusap kening. Tenaganya terus terkuras, tetapi dari dalam, rasanya masih baik-baik saja.
 
 ### Tujuh Jam Semalam
 
-Kalau perasaan bisa meleset seperti itu, patokan dari luar jadi berguna. Konsensus American Academy of Sleep Medicine dan Sleep Research Society ([Watson dkk., 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/)) menganjurkan orang dewasa berusia 18 sampai 60 tahun tidur tujuh jam atau lebih secara teratur. Tidur kurang dari itu dikaitkan dengan gangguan kesehatan, kinerja yang menurun, kesalahan yang bertambah, dan risiko kecelakaan yang lebih tinggi, meski kebutuhan tidur tiap orang berbeda.
+Kalau perasaan bisa meleset seperti itu, patokan dari luar jadi berguna. Konsensus American Academy of Sleep Medicine dan Sleep Research Society (Watson dkk., 2015) menganjurkan orang dewasa berusia 18 sampai 60 tahun tidur tujuh jam atau lebih secara teratur. Tidur kurang dari itu dikaitkan dengan gangguan kesehatan, kinerja yang menurun, kesalahan yang bertambah, dan risiko kecelakaan yang lebih tinggi, meski kebutuhan tidur tiap orang berbeda.
 
-Jam kerja punya rambu serupa. Analisis WHO dan ILO (Pega dkk., 2021) mengaitkan kerja 55 jam atau lebih per minggu dengan perkiraan risiko stroke 35 persen lebih tinggi dan risiko meninggal karena penyakit jantung iskemik 17 persen lebih tinggi, dibanding kerja 35 sampai 40 jam ([rilis WHO, 2021](https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo)). Datanya observasional, sehingga hubungan itu belum bisa disebut sebab-akibat.
+Jam kerja punya rambu serupa. Analisis WHO dan ILO (Pega dkk., 2021) mengaitkan kerja 55 jam atau lebih per minggu dengan perkiraan risiko stroke 35 persen lebih tinggi dan risiko meninggal karena penyakit jantung iskemik 17 persen lebih tinggi, dibanding kerja 35 sampai 40 jam. Datanya observasional, sehingga hubungan itu belum bisa disebut sebab-akibat.
 
 Sejam berendam dan tidur sebelum pukul 1 adalah versi gim dari rambu-rambu tadi. Bedanya, di dunia nyata kamu sendiri yang harus menetapkan jam berhenti, sebelum tubuhmu menetapkannya dengan cara yang lebih kasar. Lembur semalam demi tenggat mungkin terasa seperti kemenangan. Kalau berubah menjadi kebiasaan, ia lebih mirip ayunan cangkul sesudah tanda ketiga.
 
@@ -60253,9 +60389,9 @@ Logikanya sederhana. Makin banyak yang terbawa sekali jalan, makin jarang kamu b
 
 ### Ongkos Kecil Setiap Kali Berpindah
 
-Di luar gim, langkah bolak-balik itu punya padanan yang lebih halus, yaitu berpindah-pindah tugas. Dalam [empat eksperimen yang terbit tahun 2001](https://doi.org/10.1037/0096-1523.27.4.763), Rubinstein, Meyer, dan Evans meminta orang dewasa muda berganti-ganti tugas, misalnya dari soal matematika ke pengelompokan bentuk geometris. Setiap pergantian menambah waktu. Ongkosnya membesar saat aturan tugasnya rumit dan mengecil saat ada petunjuk tugas mana yang harus dikerjakan.
+Di luar gim, langkah bolak-balik itu punya padanan yang lebih halus, yaitu berpindah-pindah tugas. Dalam empat eksperimen yang terbit tahun 2001, Rubinstein, Meyer, dan Evans meminta orang dewasa muda berganti-ganti tugas, misalnya dari soal matematika ke pengelompokan bentuk geometris. Setiap pergantian menambah waktu. Ongkosnya membesar saat aturan tugasnya rumit dan mengecil saat ada petunjuk tugas mana yang harus dikerjakan.
 
-Angkanya kecil, sekadar beberapa per sepuluh detik untuk mengaktifkan aturan tugas yang baru. Angka itu pun diukur dalam percobaan singkat di laboratorium, tanpa melibatkan hari kerja sungguhan. Namun [halaman APA tentang multitasking](https://www.apa.org/topics/research/multitasking) mengingatkan bahwa ongkos sekecil itu bisa menumpuk ketika orang terus berpindah sepanjang hari, sampai multitasking yang tampak efisien justru memakan lebih banyak waktu dan menambah kesalahan. David Meyer pernah memperkirakan jeda mental semacam itu bisa menghabiskan hingga 40 persen waktu produktif seseorang. Angka itu perkiraannya sendiri, dan eksperimen tadi tidak mengukurnya.
+Angkanya kecil, sekadar beberapa per sepuluh detik untuk mengaktifkan aturan tugas yang baru. Angka itu pun diukur dalam percobaan singkat di laboratorium, tanpa melibatkan hari kerja sungguhan. Namun APA mengingatkan bahwa ongkos sekecil itu bisa menumpuk ketika orang terus berpindah sepanjang hari, sampai multitasking yang tampak efisien justru memakan lebih banyak waktu dan menambah kesalahan. David Meyer pernah memperkirakan jeda mental semacam itu bisa menghabiskan hingga 40 persen waktu produktif seseorang. Angka itu perkiraannya sendiri, dan eksperimen tadi tidak mengukurnya.
 
 ### Menyusun Rute Harianmu
 
@@ -60322,9 +60458,9 @@ Kesabaran petaninya sama saja. Hothouse mengubah keadaan di sekitarnya sehingga 
 
 ### Tes Marshmallow yang Diuji Ulang
 
-Salah satu rujukan tentang riset menunda kesenangan yang dikenal sebagai tes marshmallow adalah ulasan [Mischel, Shoda, dan Rodriguez (1989)](https://doi.org/10.1126/science.2658056) di jurnal Science, yang merangkum program riset Mischel. Di sana, anak usia 4 tahun yang menunggu lebih lama dalam situasi laboratorium tertentu tumbuh menjadi remaja yang lebih cakap secara kognitif dan sosial, dengan nilai sekolah lebih tinggi dan daya tahan lebih baik menghadapi frustrasi serta stres. Yang dilaporkan adalah keterkaitan. Ulasan itu belum membuktikan bahwa menunggu menyebabkan semua itu.
+Salah satu rujukan tentang riset menunda kesenangan yang dikenal sebagai tes marshmallow adalah ulasan Mischel, Shoda, dan Rodriguez (1989) di jurnal Science, yang merangkum program riset Mischel. Di sana, anak usia 4 tahun yang menunggu lebih lama dalam situasi laboratorium tertentu tumbuh menjadi remaja yang lebih cakap secara kognitif dan sosial, dengan nilai sekolah lebih tinggi dan daya tahan lebih baik menghadapi frustrasi serta stres. Yang dilaporkan adalah keterkaitan. Ulasan itu belum membuktikan bahwa menunggu menyebabkan semua itu.
 
-[Watts, Duncan, dan Quan (2018)](https://doi.org/10.1177/0956797618761661) mengulang gagasan itu secara konseptual, dengan rancangan yang tidak persis sama, pada lebih dari 900 anak, terutama yang ibunya tidak tamat kuliah. Kaitan antara lama menunggu di usia 4 tahun dan prestasi belajar di usia 15 tahun ternyata hanya separuh dari studi-studi awal, lalu berkurang sekitar dua pertiga setelah latar belakang keluarga, kemampuan awal anak, dan lingkungan rumah diperhitungkan. Kaitan itu masih ada, hanya saja jauh lebih kecil daripada yang tampak semula.
+Watts, Duncan, dan Quan (2018) mengulang gagasan itu secara konseptual, dengan rancangan yang tidak persis sama, pada lebih dari 900 anak, terutama yang ibunya tidak tamat kuliah. Kaitan antara lama menunggu di usia 4 tahun dan prestasi belajar di usia 15 tahun ternyata hanya separuh dari studi-studi awal, lalu berkurang sekitar dua pertiga setelah latar belakang keluarga, kemampuan awal anak, dan lingkungan rumah diperhitungkan. Kaitan itu masih ada, hanya saja jauh lebih kecil daripada yang tampak semula.
 
 ### Sabar Juga Soal Keadaan
 
@@ -60375,9 +60511,9 @@ Rezeki kecil punya tugas lain. Ia menjaga si petani tetap bergerak selama panen 
 
 Hidup di luar gim juga berjalan dari panen ke panen, entah gaji bulanan, honor proyek, atau hasil usaha yang baru cair di akhir. Masalahnya, pengeluaran tak terduga tidak pernah menunggu tanggal gajian. Di Mother''s Hill, tanaman liar tumbuh kembali di tempat yang sama, jadi si petani tahu ke mana harus melangkah besok pagi. Di luar gim, kepastian semacam itu jarang ada, sehingga bantalan paling baik dikumpulkan ketika keadaan masih tenang, jauh sebelum tagihan datang.
 
-Federal Reserve bertanya kepada orang dewasa di Amerika Serikat bagaimana mereka akan menutup pengeluaran darurat sebesar 400 dolar AS yang muncul tiba-tiba. Dalam [rilis hasil SHED 2025](https://www.federalreserve.gov/newsevents/pressreleases/other20260513a.htm), 63 persen menjawab dengan uang tunai atau yang setara, sama seperti tahun sebelumnya. Itu jawaban atas situasi andaian di negara lain, jadi angkanya tidak bisa dipindahkan begitu saja ke sini. Lebih dari sepertiga responden tidak memilih jawaban itu, dan bagian inilah yang terasa dekat.
+Federal Reserve bertanya kepada orang dewasa di Amerika Serikat bagaimana mereka akan menutup pengeluaran darurat sebesar 400 dolar AS yang muncul tiba-tiba. Dalam rilis hasil SHED 2025, 63 persen menjawab dengan uang tunai atau yang setara, sama seperti tahun sebelumnya. Itu jawaban atas situasi andaian di negara lain, jadi angkanya tidak bisa dipindahkan begitu saja ke sini. Lebih dari sepertiga responden tidak memilih jawaban itu, dan bagian inilah yang terasa dekat.
 
-Seberapa tebal bantalan yang wajar? [Sebuah artikel KPKNL Lahat di situs DJKN Kemenkeu](https://www.djkn.kemenkeu.go.id/kpknl-lahat/baca-artikel/18366/Investasi-Bagi-Orang-Berpenghasilan-Tetap.html) menyarankan orang dengan penghasilan tetap menyiapkan dana darurat paling sedikit tiga bulan pengeluaran, ditambah asuransi dasar, sebelum mulai berinvestasi. Tiga bulan itu baru batas bawahnya.
+Seberapa tebal bantalan yang wajar? Sebuah artikel KPKNL Lahat di situs DJKN Kemenkeu menyarankan orang dengan penghasilan tetap menyiapkan dana darurat paling sedikit tiga bulan pengeluaran, ditambah asuransi dasar, sebelum mulai berinvestasi. Tiga bulan itu baru batas bawahnya.
 
 Cara mengumpulkannya bisa meniru pagi di Mother''s Hill, sedikit demi sedikit dan diulang setiap hari. Pemasukan sampingan yang kecil tidak menggantikan gaji, sama seperti Truffle tidak menggantikan ladang. Namun, kalau terus disisihkan, ia bisa menjadi bantalan yang membuatmu tidak panik ketika panen besar belum tiba.
 
@@ -60430,7 +60566,7 @@ Satu ranting hanya memberi satu potong kayu, satu tunggul enam, dan Panduan Prim
 
 ### Biaya Peluang
 
-Ekonom menyebut harga tersembunyi ini biaya peluang (*opportunity cost*), yakni nilai dari alternatif terbaik berikutnya yang kamu lepaskan ketika memutuskan sesuatu. Rumusan itu dikutip [St. Louis Fed](https://www.stlouisfed.org/open-vault/2020/january/real-life-examples-opportunity-cost) dari Andrea Caceres-Santamaria (2019). Halaman itu juga memberi contoh yang kebetulan datang dari ladang. Petani yang memutuskan menanam gandum melepaskan jagung atau kedelai yang bisa ia tanam, juga cara lain memakai lahan dan peralatannya.
+Ekonom menyebut harga tersembunyi ini biaya peluang (*opportunity cost*), yakni nilai dari alternatif terbaik berikutnya yang kamu lepaskan ketika memutuskan sesuatu. Rumusan itu dikutip St. Louis Fed dari Andrea Caceres-Santamaria (2019). Lembaga itu juga memberi contoh yang kebetulan datang dari ladang. Petani yang memutuskan menanam gandum melepaskan jagung atau kedelai yang bisa ia tanam, juga cara lain memakai lahan dan peralatannya.
 
 Menyerahkan cangkul ke Saibara punya pola yang sama. Yang dibayar adalah uang, bijih, dan tiga hari menggarap ladang dengan alat itu. Imbalannya datang belakangan, sebagai jangkauan yang lebih luas dan badan yang lebih jarang lelah.
 
@@ -60457,7 +60593,7 @@ Ayam tidak menjanjikan banyak. Selama ia senang dan cukup makan, ia bertelur set
 
 Kandang pertama hanya muat lima ekor. Setelah Gotz si tukang kayu memperbesarnya, isinya bisa sepuluh, asal kamu rajin menetaskan telur. Hasil per butirnya kecil, tetapi datang setiap pagi, dan modal awalnya tidak menguras dompet yang masih tipis.
 
-Saran untuk investor pemula di dunia nyata juga berbentuk tangga. Sebuah artikel KPKNL Lahat di situs [DJKN Kementerian Keuangan](https://www.djkn.kemenkeu.go.id/kpknl-lahat/baca-artikel/18366/Investasi-Bagi-Orang-Berpenghasilan-Tetap.html) (2026), yang ditujukan bagi orang dengan penghasilan tetap, menganjurkan mulai dari instrumen sederhana seperti reksa dana pasar uang atau emas digital. Yang lebih berisiko, seperti saham, dicoba belakangan, seiring waktu dan pengalaman. Tulisan itu artikel kantor daerah tanpa nama penulis, jadi anggap saja sebagai pengantar.
+Saran untuk investor pemula di dunia nyata juga berbentuk tangga. Sebuah artikel KPKNL Lahat di situs DJKN Kementerian Keuangan (2026), yang ditujukan bagi orang dengan penghasilan tetap, menganjurkan mulai dari instrumen sederhana seperti reksa dana pasar uang atau emas digital. Yang lebih berisiko, seperti saham, dicoba belakangan, seiring waktu dan pengalaman. Tulisan itu artikel kantor daerah tanpa nama penulis, jadi anggap saja sebagai pengantar.
 
 ### Pakan yang Tidak Pernah Libur
 
@@ -60467,7 +60603,7 @@ Satu pesan dari buku strategi itu pantas dijadikan pegangan, dan isinya berupa p
 
 Biaya rutin itu bisa ditekan. Rumput yang kamu tanam di ladang tumbuh tanpa disiram dari musim semi sampai gugur dan tidak perlu ditanam ulang, sehingga pakan bisa dipanen sendiri. Sebelum membeli dengan tergesa, ingat juga bahwa ayam seharga 1.500 G hanya laku 500 G kalau kamu menjualnya kembali ke Poultry Farm. Masuk itu mudah; keluar sering kali berarti rugi.
 
-Dalam [siaran pers SP 167](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Gelar-LIKE-IT-di-Provinsi-Banten.aspx) (September 2026), OJK mengajak masyarakat membedakan kebutuhan dari keinginan, lalu mulai berinvestasi sedini mungkin. Di kandang, urutan itu mudah dilihat. Pakan untuk ayam yang sudah ada adalah kebutuhan. Sapi kedua, selama pakan sapi pertama belum terjamin, bisa jadi hanya keinginan.
+Dalam siaran pers SP 167 (September 2026), OJK mengajak masyarakat membedakan kebutuhan dari keinginan, lalu mulai berinvestasi sedini mungkin. Di kandang, urutan itu mudah dilihat. Pakan untuk ayam yang sudah ada adalah kebutuhan. Sapi kedua, selama pakan sapi pertama belum terjamin, bisa jadi hanya keinginan.
 
 ### Telur Setiap Hari, Wol Seminggu Sekali
 
@@ -60475,7 +60611,7 @@ Setiap hewan menghasilkan uang dengan iramanya sendiri. Ayam bertelur setiap har
 
 Peternakan yang tumbuh pelan seperti ini pada akhir musim gugur bisa berisi sepuluh ayam ditambah dua atau tiga sapi dan domba bila digabung. Hewan-hewan itulah sumber penghasilan utama sampai musim semi kembali, dan penghasilannya tidak bertumpu pada satu jenis hewan. Kalau sapi sedang murung, telur tetap datang besok pagi.
 
-Ungkapan lama "jangan menaruh semua telur dalam satu keranjang" kebetulan pas di sini. Laman [Investor.gov milik SEC](https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/diversify-your-investments), regulator pasar modal Amerika Serikat, memakai ungkapan itu untuk menjelaskan diversifikasi, lalu jujur soal batasnya. Menyebar investasi tidak menjamin hartamu aman ketika pasar turun; ia hanya dapat memperbesar peluang tidak rugi, atau membuat ruginya lebih kecil daripada kalau semua ditaruh di satu tempat. Artikel DJKN tadi juga menyarankan agar dana tidak ditaruh di satu jenis investasi saja.
+Ungkapan lama "jangan menaruh semua telur dalam satu keranjang" kebetulan pas di sini. Laman Investor.gov milik SEC, regulator pasar modal Amerika Serikat, memakai ungkapan itu untuk menjelaskan diversifikasi, lalu jujur soal batasnya. Menyebar investasi tidak menjamin hartamu aman ketika pasar turun; ia hanya dapat memperbesar peluang tidak rugi, atau membuat ruginya lebih kecil daripada kalau semua ditaruh di satu tempat. Artikel DJKN tadi juga menyarankan agar dana tidak ditaruh di satu jenis investasi saja.
 
 ### Hitungan yang Harus Kamu Kerjakan Sendiri
 
@@ -60526,7 +60662,7 @@ Setelah badai reda, pulihkan keadaannya dengan merawat hewan sebaik-baiknya samp
 
 ### Kembali Setelah Hari yang Bolong
 
-Berapa lama kebiasaan kecil terasa otomatis? [Lally dan rekan-rekannya (2010)](https://doi.org/10.1002/ejsp.674) meminta relawan, kebanyakan mahasiswa pascasarjana, memilih satu kebiasaan makan, minum, atau olahraga, menjalankannya setiap hari setelah pemicu tertentu selama 84 hari, lalu menilai sendiri seberapa otomatis rasanya. Pada 39 peserta yang kurvanya cocok, median waktu yang diperkirakan model untuk mencapai 95 persen dari batas otomatisasi masing-masing adalah 66 hari, dengan rentang 18 sampai 254. Angka 66 itu hanya nilai tengah. Ada peserta yang jauh lebih cepat, ada pula yang jauh lebih lama.
+Berapa lama kebiasaan kecil terasa otomatis? Lally dan rekan-rekannya (2010) meminta relawan, kebanyakan mahasiswa pascasarjana, memilih satu kebiasaan makan, minum, atau olahraga, menjalankannya setiap hari setelah pemicu tertentu selama 84 hari, lalu menilai sendiri seberapa otomatis rasanya. Pada 39 peserta yang kurvanya cocok, median waktu yang diperkirakan model untuk mencapai 95 persen dari batas otomatisasi masing-masing adalah 66 hari, dengan rentang 18 sampai 254. Angka 66 itu hanya nilai tengah. Ada peserta yang jauh lebih cepat, ada pula yang jauh lebih lama.
 
 Temuan yang paling melegakan menyangkut hari yang bolong. Melewatkan satu kesempatan tidak mengganggu pembentukan kebiasaan secara berarti, walau datanya berupa penilaian diri dan yang diamati baru satu hari terlewat. Kandang setelah badai bekerja dengan cara yang sama. Rasa sayang turun, lalu kembali naik karena kamu datang lagi dengan sikat di tangan.
 
@@ -60577,9 +60713,9 @@ Lalu buku strategi itu menyelipkan gagasan yang mungkin paling tidak terduga dar
 
 ### Teman dan Peluang Bertahan Hidup
 
-Penelitian tentang manusia sungguhan, tentu tanpa gim apa pun, menunjuk ke arah serupa. Holt-Lunstad dan rekan (2010) menggabungkan 148 studi dengan total 308.849 peserta dalam sebuah [meta-analisis di PLoS Medicine](https://doi.org/10.1371/journal.pmed.1000316). Orang dengan hubungan sosial yang lebih kuat punya peluang (*odds*) bertahan hidup sekitar 50 persen lebih besar selama masa pengamatan, efek yang oleh para penulisnya disebut sebanding dengan berhenti merokok. Datanya observasional, jadi angka itu menunjukkan keterkaitan. Rajin datang ke acara kumpul-kumpul tidak otomatis menjamin umur panjang.
+Penelitian tentang manusia sungguhan, tentu tanpa gim apa pun, menunjuk ke arah serupa. Holt-Lunstad dan rekan (2010) menggabungkan 148 studi dengan total 308.849 peserta dalam sebuah meta-analisis di PLoS Medicine. Orang dengan hubungan sosial yang lebih kuat punya peluang (*odds*) bertahan hidup sekitar 50 persen lebih besar selama masa pengamatan, efek yang oleh para penulisnya disebut sebanding dengan berhenti merokok. Datanya observasional, jadi angka itu menunjukkan keterkaitan. Rajin datang ke acara kumpul-kumpul tidak otomatis menjamin umur panjang.
 
-Harvard Study of Adult Development, yang dimulai pada 1938 dengan 268 mahasiswa laki-laki, sampai pada gambaran senada. Menurut [laporan Harvard Gazette tahun 2017](https://news.harvard.edu/gazette/story/2017/04/over-nearly-80-years-harvard-study-has-been-showing-how-to-live-a-healthy-and-happy-life/), mereka yang paling puas dengan hubungannya di usia 50 tahun adalah yang paling sehat di usia 80 tahun, sebuah korelasi yang kuat meski belum membuktikan sebab-akibat.
+Harvard Study of Adult Development, yang dimulai pada 1938 dengan 268 mahasiswa laki-laki, sampai pada gambaran senada. Menurut laporan Harvard Gazette tahun 2017, mereka yang paling puas dengan hubungannya di usia 50 tahun adalah yang paling sehat di usia 80 tahun, sebuah korelasi yang kuat meski belum membuktikan sebab-akibat.
 
 Panci di Rose Square memang hanya ada di dalam gim. Meski begitu, festival di desa itu punya sifat yang sama dengan undangan-undangan kecil dalam hidupmu. Keduanya mudah dilewatkan, jarang mendesak, dan nilainya baru terasa lama kemudian.
 
@@ -60614,7 +60750,7 @@ Panduan resmi dari Prima tidak menjelaskan foto apa itu, dan tidak pernah menyeb
 
 ### Angka tentang Banyak Orang
 
-Keadaan butuh kerja tetapi belum mendapatkannya juga ada di dunia nyata. Paul dan Moser (2009) menggabungkan ratusan studi tentang pengangguran dan kesehatan mental dalam sebuah [meta-analisis](https://doi.org/10.1016/j.jvb.2009.01.001). Rata-rata, 34 persen orang yang menganggur mengalami masalah psikologis, dibandingkan 16 persen di antara mereka yang bekerja. Studi jangka panjang dan eksperimen alamiah yang mereka tinjau mendukung dugaan bahwa pengangguran ikut menyebabkan tekanan batin itu.
+Keadaan butuh kerja tetapi belum mendapatkannya juga ada di dunia nyata. Paul dan Moser (2009) menggabungkan ratusan studi tentang pengangguran dan kesehatan mental dalam sebuah meta-analisis. Rata-rata, 34 persen orang yang menganggur mengalami masalah psikologis, dibandingkan 16 persen di antara mereka yang bekerja. Studi jangka panjang dan eksperimen alamiah yang mereka tinjau mendukung dugaan bahwa pengangguran ikut menyebabkan tekanan batin itu.
 
 Itu angka rata-rata sebuah populasi. Ia tidak menjelaskan Cliff dan tidak bisa dipakai untuk menilai siapa pun yang kamu kenal. Yang bisa kamu bawa pulang lebih sederhana. Bagi banyak orang, kehilangan pekerjaan terasa berat. Karena itu, kabar tentang sebuah lowongan, satu rekomendasi, atau ajakan untuk ikut membantu bisa berarti lebih dari yang terlihat.
 
@@ -60701,9 +60837,9 @@ Setelah pernikahan, ceritanya masih berlanjut. Beberapa musim kemudian, rumah it
 
 ### Jam-Jam yang Menjadikan Teman
 
-Di luar gim, [Hall (2019)](https://doi.org/10.1177/0265407518761225) mencoba menghitung berapa lama kedekatan tumbuh di antara orang yang baru saling kenal. Ia menanyai 355 orang dewasa yang baru pindah dan mengikuti 112 mahasiswa tahun pertama selama sembilan minggu. Jam bersama yang lebih banyak berkaitan dengan pertemanan yang lebih dekat, dan waktu bersantai ikut memprediksinya.
+Di luar gim, Hall (2019) mencoba menghitung berapa lama kedekatan tumbuh di antara orang yang baru saling kenal. Ia menanyai 355 orang dewasa yang baru pindah dan mengikuti 112 mahasiswa tahun pertama selama sembilan minggu. Jam bersama yang lebih banyak berkaitan dengan pertemanan yang lebih dekat, dan waktu bersantai ikut memprediksinya.
 
-Siaran pers kampusnya ([KU News, 2018](https://news.ku.edu/news/article/2018/03/06/study-reveals-number-hours-it-takes-make-friend)) menambahkan bahwa jam bekerja bersama tidak terlalu berpengaruh, lalu menaksir sekitar 50 jam dari kenalan ke teman santai dan lebih dari 200 jam ke sahabat dekat. Itu kisaran kasar dari jam yang ditaksir peserta sendiri, dan studinya hanya meneliti pertemanan.
+Siaran pers kampusnya (KU News, 2018) menambahkan bahwa jam bekerja bersama tidak terlalu berpengaruh, lalu menaksir sekitar 50 jam dari kenalan ke teman santai dan lebih dari 200 jam ke sahabat dekat. Itu kisaran kasar dari jam yang ditaksir peserta sendiri, dan studinya hanya meneliti pertemanan.
 
 Meski begitu, gambarannya terasa akrab bagi siapa pun yang pernah menunggu hati di pojok dialog berganti warna. Di gim, yang menggeser warna adalah perhatian yang diulang. Dalam studi Hall, yang berkaitan dengan pertemanan yang lebih dekat adalah jam yang terkumpul. Dua-duanya menempatkan waktu yang menumpuk di depan satu momen besar, meski studi Hall hanya soal pertemanan dan baru menunjukkan keterkaitan.
 
@@ -60742,13 +60878,13 @@ Hasilnya datang pelan-pelan. Satu atau dua Sprites yang ditugasi menyiram lama-l
 
 ### Lambat Dulu, Cepat Kemudian
 
-Rasa rugi di hari-hari pertama itu juga ada di luar Mineral Village. Pernah menyerahkan tugas kepada rekan baru di kantor atau adik di rumah? Hasilnya belum rapi, waktunya lebih lama, dan kamu masih harus memeriksa ulang. Sebuah artikel Harvard Business School Online ([Landry, 2020](https://online.hbs.edu/blog/post/how-to-delegate-effectively)) memberi hitungan yang jujur. Tugas yang kamu selesaikan dalam 30 menit bisa memakan satu jam bagi orang yang baru pertama kali mengerjakannya, lalu makin cepat seiring ia mengenal tugasnya.
+Rasa rugi di hari-hari pertama itu juga ada di luar Mineral Village. Pernah menyerahkan tugas kepada rekan baru di kantor atau adik di rumah? Hasilnya belum rapi, waktunya lebih lama, dan kamu masih harus memeriksa ulang. Sebuah artikel Harvard Business School Online (Landry, 2020) memberi hitungan yang jujur. Tugas yang kamu selesaikan dalam 30 menit bisa memakan satu jam bagi orang yang baru pertama kali mengerjakannya, lalu makin cepat seiring ia mengenal tugasnya.
 
 Artikel itu juga menaruh beban di pundak pemberi tugas. Kalau penerima butuh pelatihan, sumber daya, atau kewenangan, manajerlah yang wajib menyediakannya. Gim dan kantor berbeda di titik ini. Di kantor kamu bisa melatih orang. Di Mineral Village kamu cukup sabar, terus memberi mereka pekerjaan, dan tidak lupa membayar.
 
 ### Membeli Waktu, Menjaga Kendali
 
-Membayar orang lain demi waktu luang ternyata pernah diteliti. [Whillans dan rekan-rekannya (2017)](https://doi.org/10.1073/pnas.1706541114) menyurvei lebih dari 6.000 orang di empat negara, dan mereka yang membeli waktu, misalnya membayar orang lain mengurus pekerjaan rumah tangga, melaporkan kepuasan hidup lebih tinggi. Karena berupa survei, itu baru keterkaitan dan belum membuktikan sebab-akibat. Dalam eksperimen kecil dengan 60 orang dewasa yang bekerja di Vancouver, akhir pekan yang uangnya dipakai menghemat waktu meninggalkan suasana hati yang lebih positif dan tekanan waktu yang lebih rendah dibanding akhir pekan yang uangnya dibelikan barang.
+Membayar orang lain demi waktu luang ternyata pernah diteliti. Whillans dan rekan-rekannya (2017) menyurvei lebih dari 6.000 orang di empat negara, dan mereka yang membeli waktu, misalnya membayar orang lain mengurus pekerjaan rumah tangga, melaporkan kepuasan hidup lebih tinggi. Karena berupa survei, itu baru keterkaitan dan belum membuktikan sebab-akibat. Dalam eksperimen kecil dengan 60 orang dewasa yang bekerja di Vancouver, akhir pekan yang uangnya dipakai menghemat waktu meninggalkan suasana hati yang lebih positif dan tekanan waktu yang lebih rendah dibanding akhir pekan yang uangnya dibelikan barang.
 
 Para penelitinya sendiri memasang rem. Mereka menduga bahwa membeli terlalu banyak layanan penghemat waktu mungkin menggerus rasa kendali, karena orang mulai merasa tidak sanggup mengurus urusan sehari-harinya sendiri. Dugaan itu terdengar seperti pilihan kontrak di rumah para Sprites tadi, ketika makin banyak yang kamu serahkan, makin sedikit yang kamu pegang.
 
@@ -60795,13 +60931,13 @@ Karena turun tidak bisa dibatalkan, keputusan terpenting, yaitu kapan berhenti, 
 
 Waktunya pun dipilih. Tambang paling cocok didatangi setelah tanaman selesai ditanam dan disiram, pada hari ketika tidak ada acara khusus yang menunggu. Keranjang dari Supermarket, yang memuat 30 bijih sekali jalan, sebaiknya sudah dibeli lebih dulu. Pekerjaan wajib di ladang beres, bekal sudah di tangan, dan batas sudah ditetapkan. Baru setelah itu kamu menginjak lubang pertama.
 
-Aturan itu sebaiknya ditetapkan di luar, karena perkiraan tentang kemampuan sendiri bisa terlalu cerah. Dalam lima studi dengan mahasiswa, Buehler dan rekan-rekannya mendapati perkiraan peserta tentang kapan tugasnya selesai cenderung terlalu optimis, dan mereka mengaitkannya dengan kebiasaan sibuk membayangkan skenario rencana sendiri ([Buehler, Griffin, dan Ross, 1994](https://doi.org/10.1037/0022-3514.67.3.366)). Bias itu hilang pada peserta yang diminta menghubungkan perkiraannya dengan pengalaman serupa di masa lalu. Studi itu bicara soal perkiraan waktu tanpa mengukur tenaga, jadi yang dipinjam buku ini hanya pelajarannya. Saat menaksir berapa lantai lagi yang sanggup kamu tempuh, bandingkan dengan hari-hari kemarin, karena semangat pagi ini belum tentu menjadi ukuran yang tepat.
+Aturan itu sebaiknya ditetapkan di luar, karena perkiraan tentang kemampuan sendiri bisa terlalu cerah. Dalam lima studi dengan mahasiswa, Buehler, Griffin, dan Ross (1994) mendapati perkiraan peserta tentang kapan tugasnya selesai cenderung terlalu optimis, dan mereka mengaitkannya dengan kebiasaan sibuk membayangkan skenario rencana sendiri. Bias itu hilang pada peserta yang diminta menghubungkan perkiraannya dengan pengalaman serupa di masa lalu. Studi itu bicara soal perkiraan waktu tanpa mengukur tenaga, jadi yang dipinjam buku ini hanya pelajarannya. Saat menaksir berapa lantai lagi yang sanggup kamu tempuh, bandingkan dengan hari-hari kemarin, karena semangat pagi ini belum tentu menjadi ukuran yang tepat.
 
 ### Sayang Rasanya Berhenti Sekarang
 
 Menambang di HM BTN adalah kerja yang sabar. Satu-satunya alatnya cangkul, yang menggali satu petak setiap kali, bahkan setelah ditingkatkan. Kebanyakan yang muncul juga hanya bijih murah yang boleh langsung dibuang. Kamu mengayun, membuang, mengayun lagi, sambil berharap petak berikutnya menyimpan sesuatu yang berkilau.
 
-Dari situ godaan berikutnya tumbuh. Tenaga sudah banyak terpakai, beberapa lantai sudah dilewati, dan berhenti terasa seperti membuang semuanya. Arkes dan Blumer menyebut dorongan ini efek *sunk cost*, yaitu kecenderungan meneruskan usaha karena uang, tenaga, atau waktu sudah telanjur ditanamkan ([Arkes dan Blumer, 1985](https://doi.org/10.1016/0749-5978(85)90049-4)). Dalam studi lapangan mereka, pemegang tiket langganan teater yang membayar lebih mahal ternyata lebih sering datang menonton, dan para penulis mengaitkannya dengan keinginan agar tidak terlihat boros.
+Dari situ godaan berikutnya tumbuh. Tenaga sudah banyak terpakai, beberapa lantai sudah dilewati, dan berhenti terasa seperti membuang semuanya. Arkes dan Blumer (1985) menyebut dorongan ini efek *sunk cost*, yaitu kecenderungan meneruskan usaha karena uang, tenaga, atau waktu sudah telanjur ditanamkan. Dalam studi lapangan mereka, pemegang tiket langganan teater yang membayar lebih mahal ternyata lebih sering datang menonton, dan para penulis mengaitkannya dengan keinginan agar tidak terlihat boros.
 
 Kedua studi itu tidak meneliti tambang ataupun pilihan yang tidak bisa diulang; menyandingkannya dengan lubang satu arah adalah analogi buku ini. Meski begitu, pelajarannya masih terpakai. Lantai yang sudah kamu lewati tetap di atas sana, apa pun keputusanmu sekarang. Yang layak ditimbang hanyalah lantai berikutnya. Masih adakah tenaga? Masih adakah ruang di keranjang?
 
@@ -60816,81 +60952,71 @@ Sumber setiap fakta gim dan riset di buku ini bisa kamu telusuri di halaman Refe
 
 ## Referensi
 
-Sumber buku ini dikelompokkan menurut topik, dan setiap tautan di bawah ini sudah diperiksa pada 23 Oktober 2026. Buku ini karya penggemar yang tidak resmi, tidak berafiliasi dengan pengembang maupun penerbit gimnya, dan tidak mendapat dukungan dari mereka. Harvest Moon dan nama lain yang terkait adalah merek dagang milik pemiliknya masing-masing.
+Daftar ini memuat semua sumber buku ini, disusun menurut abjad nama penulis atau lembaga, agar kamu mudah menelusuri asal setiap fakta. Singkatan t.t. berarti halamannya tidak mencantumkan tahun. Buku ini karya penggemar yang tidak resmi, tidak berafiliasi dengan pengembang maupun penerbit gimnya, dan tidak mendapat dukungan dari mereka. Harvest Moon dan nama lain yang terkait adalah merek dagang milik pemiliknya masing-masing.
 
-### Gim dan Panduan Resminya
+Amabile, T., & Kramer, S. (t.t.). *The worth of small wins: Teresa Amabile and Steven Kramer on The Progress Principle* [Wawancara]. American Management Association. [https://www.amanet.org/articles/the-worth-of-small-wins-teresa-amabile-and-steven-kramer-on-the-progress-principle/](https://www.amanet.org/articles/the-worth-of-small-wins-teresa-amabile-and-steven-kramer-on-the-progress-principle/)
 
-McBride, D., dan Cassady, D. (2000). [*Harvest Moon: Back to Nature: Prima''s official strategy guide*](https://openlibrary.org/books/OL8017942M). Prima Games. ISBN 0-7615-3271-4. Catatan katalog Open Library, diakses 24 Oktober 2026.
+Amabile, T. M., & Kramer, S. J. (2011). The power of small wins. *Harvard Business Review*. [https://hbr.org/2011/05/the-power-of-small-wins](https://hbr.org/2011/05/the-power-of-small-wins)
 
-Wikipedia. (t.t.). [Harvest Moon: Back to Nature](https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature). Diakses 23 Oktober 2026.
+American Psychological Association. (t.t.). *Multitasking: Switching costs*. APA. [https://www.apa.org/topics/research/multitasking](https://www.apa.org/topics/research/multitasking)
 
-Marvelous. (t.t.). [*Bokujō Monogatari Hābesuto Mūn*](https://www.bokumono.com/sub/harvest.php). Situs resmi seri Bokujō Monogatari. Diakses 23 Oktober 2026.
+Arkes, H. R., & Blumer, C. (1985). The psychology of sunk cost. *Organizational Behavior and Human Decision Processes, 35*(1), 124-140. [https://doi.org/10.1016/0749-5978(85)90049-4](https://doi.org/10.1016/0749-5978(85)90049-4)
 
-Sheffield, B. (2007, 3 Desember). [Harvest man: Yasuhiro Wada''s gentle world](https://www.gamedeveloper.com/business/harvest-man-yasuhiro-wada-s-gentle-world). *Gamasutra*.
+Buehler, R., Griffin, D., & Ross, M. (1994). Exploring the "planning fallacy": Why people underestimate their task completion times. *Journal of Personality and Social Psychology, 67*(3), 366-381. [https://doi.org/10.1037/0022-3514.67.3.366](https://doi.org/10.1037/0022-3514.67.3.366)
 
-### Kerja, Istirahat, dan Waktu
+Cassady, D., & McBride, D. (2000). *Harvest Moon: Back to Nature: Prima''s official strategy guide*. Prima Games; Open Library. [https://openlibrary.org/books/OL8017942M](https://openlibrary.org/books/OL8017942M)
 
-Weick, K. E. (1984). [Small wins: Redefining the scale of social problems](https://doi.org/10.1037/0003-066X.39.1.40). *American Psychologist, 39*(1), 40-49.
+Direktorat Jenderal Kekayaan Negara, KPKNL Lahat. (2026, 6 Mei). *Investasi bagi orang berpenghasilan tetap*. Kementerian Keuangan Republik Indonesia. [https://www.djkn.kemenkeu.go.id/kpknl-lahat/baca-artikel/18366/Investasi-Bagi-Orang-Berpenghasilan-Tetap.html](https://www.djkn.kemenkeu.go.id/kpknl-lahat/baca-artikel/18366/Investasi-Bagi-Orang-Berpenghasilan-Tetap.html)
 
-Amabile, T. M., dan Kramer, S. J. (2011). [The power of small wins](https://hbr.org/2011/05/the-power-of-small-wins). *Harvard Business Review*, Mei 2011.
+Econlib. (t.t.). *Opportunity cost*. Library of Economics and Liberty. [https://www.econlib.org/library/Topics/College/opportunitycost.html](https://www.econlib.org/library/Topics/College/opportunitycost.html)
 
-American Management Association. (t.t.). [The worth of small wins: Teresa Amabile and Steven Kramer on the progress principle](https://www.amanet.org/articles/the-worth-of-small-wins-teresa-amabile-and-steven-kramer-on-the-progress-principle/). Wawancara. Diakses 23 Oktober 2026.
+Fagan, D. (2026, 3 Juni). *Real-life examples of opportunity cost*. Federal Reserve Bank of St. Louis. [https://www.stlouisfed.org/open-vault/2020/january/real-life-examples-opportunity-cost](https://www.stlouisfed.org/open-vault/2020/january/real-life-examples-opportunity-cost)
 
-Watson, N. F., Badr, M. S., Belenky, G., dkk. (2015). [Recommended amount of sleep for a healthy adult: A joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society](https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/). *Sleep, 38*(6), 843-844.
+Federal Reserve Board. (2026, 13 Mei). *Federal Reserve Board issues Economic Well-Being of U.S. Households in 2025 report* [Siaran pers]. [https://www.federalreserve.gov/newsevents/pressreleases/other20260513a.htm](https://www.federalreserve.gov/newsevents/pressreleases/other20260513a.htm)
 
-Van Dongen, H. P. A., Maislin, G., Mullington, J. M., dan Dinges, D. F. (2003). [The cumulative cost of additional wakefulness: Dose-response effects on neurobehavioral functions and sleep physiology from chronic sleep restriction and total sleep deprivation](https://doi.org/10.1093/sleep/26.2.117). *Sleep, 26*(2), 117-126.
+Hall, J. A. (2019). How many hours does it take to make a friend? *Journal of Social and Personal Relationships, 36*(4), 1278-1296. [https://doi.org/10.1177/0265407518761225](https://doi.org/10.1177/0265407518761225)
 
-Pega, F., Náfrádi, B., Momen, N. C., Ujita, Y., Streicher, K. N., Prüss-Üstün, A. M., dkk. (2021). [Global, regional, and national burdens of ischemic heart disease and stroke attributable to exposure to long working hours for 194 countries, 2000-2016: A systematic analysis from the WHO/ILO Joint Estimates of the Work-related Burden of Disease and Injury](https://doi.org/10.1016/j.envint.2021.106595). *Environment International, 154*, 106595.
+Hellman, R. (2018, 28 Maret). *How to make friends? Study reveals how many hours it takes*. KU News. [https://news.ku.edu/news/article/2018/03/06/study-reveals-number-hours-it-takes-make-friend](https://news.ku.edu/news/article/2018/03/06/study-reveals-number-hours-it-takes-make-friend)
 
-World Health Organization. (2021, 17 Mei). [Long working hours increasing deaths from heart disease and stroke: WHO, ILO](https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo). Siaran pers.
+Holt-Lunstad, J., Smith, T. B., & Layton, J. B. (2010). Social relationships and mortality risk: A meta-analytic review. *PLoS Medicine, 7*(7), e1000316. [https://doi.org/10.1371/journal.pmed.1000316](https://doi.org/10.1371/journal.pmed.1000316)
 
-Rubinstein, J. S., Meyer, D. E., dan Evans, J. E. (2001). [Executive control of cognitive processes in task switching](https://doi.org/10.1037/0096-1523.27.4.763). *Journal of Experimental Psychology: Human Perception and Performance, 27*(4), 763-797.
+Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., & Wardle, J. (2010). How are habits formed: Modelling habit formation in the real world. *European Journal of Social Psychology, 40*(6), 998-1009. [https://doi.org/10.1002/ejsp.674](https://doi.org/10.1002/ejsp.674)
 
-American Psychological Association. (2006, 20 Maret). [Multitasking: Switching costs](https://www.apa.org/topics/research/multitasking).
+Landry, L. (2020, 14 Januari). *How to delegate effectively: 9 tips for managers*. Harvard Business School Online. [https://online.hbs.edu/blog/post/how-to-delegate-effectively](https://online.hbs.edu/blog/post/how-to-delegate-effectively)
 
-### Kesabaran, Uang, dan Investasi
+Marvelous. (t.t.). *Bokujō Monogatari Hābesuto Mūn*. Situs resmi seri Bokujō Monogatari. [https://www.bokumono.com/sub/harvest.php](https://www.bokumono.com/sub/harvest.php)
 
-Mischel, W., Shoda, Y., dan Rodriguez, M. L. (1989). [Delay of gratification in children](https://doi.org/10.1126/science.2658056). *Science, 244*(4907), 933-938.
+Mineo, L. (2017, 11 April). Over nearly 80 years, Harvard study has been showing how to live a healthy and happy life. *Harvard Gazette*. [https://news.harvard.edu/gazette/story/2017/04/over-nearly-80-years-harvard-study-has-been-showing-how-to-live-a-healthy-and-happy-life/](https://news.harvard.edu/gazette/story/2017/04/over-nearly-80-years-harvard-study-has-been-showing-how-to-live-a-healthy-and-happy-life/)
 
-Watts, T. W., Duncan, G. J., dan Quan, H. (2018). [Revisiting the marshmallow test: A conceptual replication investigating links between early delay of gratification and later outcomes](https://doi.org/10.1177/0956797618761661). *Psychological Science, 29*(7), 1159-1177.
+Mischel, W., Shoda, Y., & Rodriguez, M. L. (1989). Delay of gratification in children. *Science, 244*(4907), 933-938. [https://doi.org/10.1126/science.2658056](https://doi.org/10.1126/science.2658056)
 
-Federal Reserve Board. (2026, 13 Mei). [Federal Reserve Board issues Economic Well-Being of U.S. Households in 2025 report](https://www.federalreserve.gov/newsevents/pressreleases/other20260513a.htm). Siaran pers hasil Survey of Household Economics and Decisionmaking (SHED).
+Otoritas Jasa Keuangan. (2026, 9 September). *OJK dorong generasi muda tingkatkan literasi keuangan untuk capai kesejahteraan, gelar LIKE IT di Provinsi Banten* [Siaran pers SP 167/DKPU/OJK/IX/2026]. [https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Gelar-LIKE-IT-di-Provinsi-Banten.aspx](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Gelar-LIKE-IT-di-Provinsi-Banten.aspx)
 
-Direktorat Jenderal Kekayaan Negara, KPKNL Lahat. (2026, 6 Mei). [Investasi bagi orang berpenghasilan tetap](https://www.djkn.kemenkeu.go.id/kpknl-lahat/baca-artikel/18366/Investasi-Bagi-Orang-Berpenghasilan-Tetap.html). Kementerian Keuangan Republik Indonesia.
+Paul, K. I., & Moser, K. (2009). Unemployment impairs mental health: Meta-analyses. *Journal of Vocational Behavior, 74*(3), 264-282. [https://doi.org/10.1016/j.jvb.2009.01.001](https://doi.org/10.1016/j.jvb.2009.01.001)
 
-Federal Reserve Bank of St. Louis. (2020, 29 Januari; diperbarui 3 Juni 2026). [Real-life examples of opportunity cost](https://www.stlouisfed.org/open-vault/2020/january/real-life-examples-opportunity-cost). *Open Vault*.
+Pega, F., Náfrádi, B., Momen, N. C., Ujita, Y., Streicher, K. N., Prüss-Üstün, A. M., Descatha, A., Driscoll, T., Fischer, F. M., Godderis, L., Kiiver, H. M., Li, J., Magnusson Hanson, L. L., Rugulies, R., Sørensen, K., & Woodruff, T. J. (2021). Global, regional, and national burdens of ischemic heart disease and stroke attributable to exposure to long working hours for 194 countries, 2000-2016: A systematic analysis from the WHO/ILO Joint Estimates of the Work-related Burden of Disease and Injury. *Environment International, 154*, Article 106595. [https://doi.org/10.1016/j.envint.2021.106595](https://doi.org/10.1016/j.envint.2021.106595)
 
-Econlib. (t.t.). [Opportunity cost](https://www.econlib.org/library/Topics/College/opportunitycost.html). Library of Economics and Liberty. Diakses 23 Oktober 2026.
+Rubinstein, J. S., Meyer, D. E., & Evans, J. E. (2001). Executive control of cognitive processes in task switching. *Journal of Experimental Psychology: Human Perception and Performance, 27*(4), 763-797. [https://doi.org/10.1037/0096-1523.27.4.763](https://doi.org/10.1037/0096-1523.27.4.763)
 
-U.S. Securities and Exchange Commission, Office of Investor Education and Advocacy. (t.t.). [Diversify your investments](https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/diversify-your-investments). Investor.gov. Diakses 23 Oktober 2026.
+Sheffield, B. (2007, 3 Desember). *Harvest man: Yasuhiro Wada''s gentle world*. Game Developer. [https://www.gamedeveloper.com/business/harvest-man-yasuhiro-wada-s-gentle-world](https://www.gamedeveloper.com/business/harvest-man-yasuhiro-wada-s-gentle-world)
 
-Otoritas Jasa Keuangan. (2026, 9 September). [OJK dorong generasi muda tingkatkan literasi keuangan untuk capai kesejahteraan, gelar LIKE IT di Provinsi Banten](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Gelar-LIKE-IT-di-Provinsi-Banten.aspx). Siaran pers SP 167/DKPU/OJK/IX/2026.
+U.S. Securities and Exchange Commission. (t.t.). *Diversify your investments*. Investor.gov. [https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/diversify-your-investments](https://www.investor.gov/introduction-investing/investing-basics/save-and-invest/diversify-your-investments)
 
-### Kebiasaan dan Relasi
+Van Dongen, H. P. A., Maislin, G., Mullington, J. M., & Dinges, D. F. (2003). The cumulative cost of additional wakefulness: Dose-response effects on neurobehavioral functions and sleep physiology from chronic sleep restriction and total sleep deprivation. *Sleep, 26*(2), 117-126. [https://doi.org/10.1093/sleep/26.2.117](https://doi.org/10.1093/sleep/26.2.117)
 
-Lally, P., van Jaarsveld, C. H. M., Potts, H. W. W., dan Wardle, J. (2010). [How are habits formed: Modelling habit formation in the real world](https://doi.org/10.1002/ejsp.674). *European Journal of Social Psychology, 40*(6), 998-1009.
+Watson, N. F., Badr, M. S., Belenky, G., Bliwise, D. L., Buxton, O. M., Buysse, D., Dinges, D. F., Gangwisch, J., Grandner, M. A., Kushida, C., Malhotra, R. K., Martin, J. L., Patel, S. R., Quan, S. F., & Tasali, E. (2015). Recommended amount of sleep for a healthy adult: A joint consensus statement of the American Academy of Sleep Medicine and Sleep Research Society. *Sleep, 38*(6), 843-844. [https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/](https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/)
 
-Holt-Lunstad, J., Smith, T. B., dan Layton, J. B. (2010). [Social relationships and mortality risk: A meta-analytic review](https://doi.org/10.1371/journal.pmed.1000316). *PLoS Medicine, 7*(7), e1000316.
+Watts, T. W., Duncan, G. J., & Quan, H. (2018). Revisiting the marshmallow test: A conceptual replication investigating links between early delay of gratification and later outcomes. *Psychological Science, 29*(7), 1159-1177. [https://doi.org/10.1177/0956797618761661](https://doi.org/10.1177/0956797618761661)
 
-Mineo, L. (2017, 11 April). [Over nearly 80 years, Harvard study has been showing how to live a healthy and happy life](https://news.harvard.edu/gazette/story/2017/04/over-nearly-80-years-harvard-study-has-been-showing-how-to-live-a-healthy-and-happy-life/). *Harvard Gazette*.
+Weick, K. E. (1984). Small wins: Redefining the scale of social problems. *American Psychologist, 39*(1), 40-49. [https://doi.org/10.1037/0003-066X.39.1.40](https://doi.org/10.1037/0003-066X.39.1.40)
 
-Paul, K. I., dan Moser, K. (2009). [Unemployment impairs mental health: Meta-analyses](https://doi.org/10.1016/j.jvb.2009.01.001). *Journal of Vocational Behavior, 74*(3), 264-282.
+Whillans, A. V., Dunn, E. W., Smeets, P., Bekkers, R., & Norton, M. I. (2017). Buying time promotes happiness. *Proceedings of the National Academy of Sciences, 114*(32), 8523-8527. [https://doi.org/10.1073/pnas.1706541114](https://doi.org/10.1073/pnas.1706541114)
 
-Hall, J. A. (2019). [How many hours does it take to make a friend?](https://doi.org/10.1177/0265407518761225) *Journal of Social and Personal Relationships, 36*(4), 1278-1296.
+Wikipedia. (t.t.). *Harvest Moon: Back to Nature*. Wikipedia. [https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature](https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature)
 
-University of Kansas. (2018). [How to make friends? Study reveals how many hours it takes](https://news.ku.edu/news/article/2018/03/06/study-reveals-number-hours-it-takes-make-friend). KU News.
-
-### Delegasi dan Keputusan
-
-Whillans, A. V., Dunn, E. W., Smeets, P., Bekkers, R., dan Norton, M. I. (2017). [Buying time promotes happiness](https://doi.org/10.1073/pnas.1706541114). *Proceedings of the National Academy of Sciences, 114*(32), 8523-8527.
-
-Landry, L. (2020, 14 Januari; diperbarui 2 Juni 2021). [How to delegate effectively: 9 tips for managers](https://online.hbs.edu/blog/post/how-to-delegate-effectively). Harvard Business School Online.
-
-Buehler, R., Griffin, D., dan Ross, M. (1994). [Exploring the "planning fallacy": Why people underestimate their task completion times](https://doi.org/10.1037/0022-3514.67.3.366). *Journal of Personality and Social Psychology, 67*(3), 366-381.
-
-Arkes, H. R., dan Blumer, C. (1985). [The psychology of sunk cost](https://doi.org/10.1016/0749-5978(85)90049-4). *Organizational Behavior and Human Decision Processes, 35*(1), 124-140.',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+World Health Organization. (2021, 17 Mei). *Long working hours increasing deaths from heart disease and stroke: WHO, ILO* [Siaran pers]. [https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo](https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo)',
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -62131,8 +62257,8 @@ Daftar pustaka berikut memuat buku teks seminal, monograf ilmiah, dan artikel ju
 16. Lopez, C., & Blanke, O. (2011). [The thalamocortical vestibular system in animals and humans](https://doi.org/10.1016/j.brainresrev.2010.12.002). *Brain Research Reviews*, 67(1-2), 119–146. https://doi.org/10.1016/j.brainresrev.2010.12.002
 
 17. Straka, H., Vibert, N., Vidal, P. P., Moore, L. E., & Dutia, M. B. (2005). [Intrinsic membrane properties of vertebrate vestibular neurons: function, development and plasticity](https://doi.org/10.1016/j.pneurobio.2005.10.002). *Progress in Neurobiology*, 76(6), 349–392. https://doi.org/10.1016/j.pneurobio.2005.10.002',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -63350,8 +63476,8 @@ Berikut adalah daftar referensi ilmiah dan buku rujukan yang digunakan untuk men
 
 *   Vartiak, L., Jaseckova, G., & Konvit, M. (2023). Logic as a tool for developing critical thinking. *Rupkatha Journal on Interdisciplinary Studies in Humanities, 15*(2), 1-12. [https://doi.org/10.21659/rupkatha.v15n2.15](https://doi.org/10.21659/rupkatha.v15n2.15)
 *   Wechsler, S. M., Saiz, C., Rivas, S. F., Vendramini, C. M. M., Almeida, L. S., Mundim, M. C., & Franco, A. (2018). Creative and critical thinking: Independent or overlapping components? *Thinking Skills and Creativity, 27*, 114-122. [https://doi.org/10.1016/j.tsc.2017.12.003](https://doi.org/10.1016/j.tsc.2017.12.003)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -65331,8 +65457,8 @@ Undang-Undang Republik Indonesia Nomor 1 Tahun 2023 tentang Kitab Undang-Undang 
 Undang-Undang Republik Indonesia Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (KUHAP). Sekretariat Negara. [https://peraturan.bpk.go.id/Details/47229/uu-no-8-tahun-1981](https://peraturan.bpk.go.id/Details/47229/uu-no-8-tahun-1981)
 
 van Dijk, T. A. (n.d.). *Discourse studies*. Discourses.org. [https://www.discourses.org](https://www.discourses.org)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -66080,8 +66206,8 @@ Hughes, J. E., Knittel, C. R., & Sperling, D. (2008). Evidence of a shift in the
 Labandeira, X., Labeaga, J. M., & López-Otero, X. (2017). A meta-analysis on the price elasticity of energy demand. *Energy Policy*, 102, 549-568. [https://doi.org/10.1016/j.enpol.2017.01.002](https://doi.org/10.1016/j.enpol.2017.01.002)
 Urbanchuk, J. M. (1997). Price elasticity of supply for major agricultural commodities. *Journal of Agricultural and Applied Economics*, 29(1), 101-115. [https://doi.org/10.1017/S107407080000760X](https://doi.org/10.1017/S107407080000760X)
 Working, E. J. (1927). What do statistical "demand curves" show? *The Quarterly Journal of Economics*, 41(2), 212-235. [https://doi.org/10.2307/1884483](https://doi.org/10.2307/1884483)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -66109,7 +66235,7 @@ Buku ini menelusuri jalan itu, mulai dari siapa yang mendorongnya dan berapa uan
 
 ### Kekuatan yang Bekerja Lewat Daya Tarik
 
-Alat itu bernama *soft power*. Ilmuwan politik Joseph S. Nye Jr. menuliskannya dalam artikel ["Soft Power"](https://doi.org/10.2307/1148580) di jurnal *Foreign Policy* nomor 80, edisi musim gugur 1990. Ia membedakan dua cara membuat pihak lain melakukan apa yang kamu mau. Yang pertama adalah perintah dan paksaan, *hard power*. Cara kedua lebih halus, karena kamu membuat pihak lain menginginkan hal yang sama denganmu. Bahan bakarnya budaya, ideologi, dan lembaga internasional.
+Alat itu bernama *soft power*. Ilmuwan politik Joseph S. Nye Jr. menuliskannya dalam artikel "Soft Power" di jurnal *Foreign Policy* nomor 80, edisi musim gugur 1990. Ia membedakan dua cara membuat pihak lain melakukan apa yang kamu mau. Yang pertama adalah perintah dan paksaan, *hard power*. Cara kedua lebih halus, karena kamu membuat pihak lain menginginkan hal yang sama denganmu. Bahan bakarnya budaya, ideologi, dan lembaga internasional.
 
 Dalam buku *Soft Power: The Means to Success in World Politics* (PublicAffairs, 2004), Nye merumuskannya lebih tajam. *Soft power* adalah kemampuan menarik dan membujuk, yang lahir dari budaya, cita-cita politik, dan kebijakan sebuah negara. Lawannya adalah kemampuan memaksa yang bersandar pada kekuatan militer atau ekonomi.
 
@@ -66123,7 +66249,7 @@ Penilaian itu layak kamu bawa sepanjang buku ini. Daya tarik budaya sebuah bangs
 
 ### Gross National Cool Versi McGray
 
-Dua belas tahun kemudian, Douglas McGray membalik nada pesimis itu dalam artikel ["Japan''s Gross National Cool"](https://doi.org/10.2307/3183487) di *Foreign Policy* nomor 130 (Mei/Juni 2002). Ekonomi Jepang saat itu sedang lesu, tetapi McGray melihat pengaruh budayanya malah membesar. Musik pop, elektronik, mode, animasi, dan makanan Jepang menyebar luas, sampai ia menilai Jepang lebih pantas disebut adidaya budaya ketimbang pada dekade 1980-an.
+Dua belas tahun kemudian, Douglas McGray membalik nada pesimis itu dalam artikel "Japan''s Gross National Cool" di *Foreign Policy* nomor 130 (Mei/Juni 2002). Ekonomi Jepang saat itu sedang lesu, tetapi McGray melihat pengaruh budayanya malah membesar. Musik pop, elektronik, mode, animasi, dan makanan Jepang menyebar luas, sampai ia menilai Jepang lebih pantas disebut adidaya budaya ketimbang pada dekade 1980-an.
 
 McGray terang-terangan membingkai kekerenan nasional itu sebagai *soft power* dalam pengertian Nye. Namun ia menyisakan pertanyaan yang belum tuntas sampai sekarang. Mampukah Jepang benar-benar memanfaatkan modal itu, dengan budaya yang cenderung tertutup? Pertanyaan ini akan muncul lagi ketika kita membahas Kementerian Luar Negeri di bab 6 dan program Cool Japan di bab 7.
 
@@ -66135,7 +66261,7 @@ Bagi pembaca di Indonesia, sejarah ini terasa dekat. Asia Tenggara adalah salah 
 
 ### Ketika Konten Melampaui Semikonduktor
 
-Sekarang lompat ke hari ini. Asosiasi industri animasi Jepang (AJA), dalam [ringkasan *Anime Industry Report 2025*](https://aja.gr.jp/download/air2025samary_en), mencatat pasar anime Jepang pada 2024 sekitar 3,84 triliun yen, dan 56,5 persen di antaranya datang dari luar negeri. Sejak 2023, pendapatan anime dari luar negeri sudah lebih besar daripada pasar domestik.
+Sekarang lompat ke hari ini. Menurut ringkasan *Anime Industry Report 2025* dari asosiasi industri animasi Jepang (AJA), pasar anime Jepang pada 2024 bernilai sekitar 3,84 triliun yen, dan 56,5 persen di antaranya datang dari luar negeri. Sejak 2023, pendapatan anime dari luar negeri sudah lebih besar daripada pasar domestik.
 
 Gambaran yang lebih luas datang dari Kantor Kabinet Jepang. Pasar luar negeri untuk konten Jepang tercatat 5,8 triliun yen pada 2023, dan salindia Kantor Kabinet menyebut angka itu sudah melampaui ekspor semikonduktor. Menurut laporan BBT University, ekspor semikonduktor Jepang tahun itu bernilai 5,5 triliun yen, sehingga dalam perbandingan tersebut konten hanya kalah dari otomotif.
 
@@ -66158,7 +66284,7 @@ Kalau kamu ingin tahu mengapa anime bisa menjadi alat *soft power* Jepang, tayan
 
 ### Serial Animasi Setengah Jam Pertama
 
-Catatan resmi [Tezuka Productions](https://tezukaosamu.net/en/anime/30.html), pengelola karya Osamu Tezuka, menyebut *Tetsuwan Atom* sebagai serial animasi televisi Jepang pertama yang berdurasi 30 menit per episode. Mushi Production membuatnya, dan serial itu tayang di Fuji TV dari 1 Januari 1963 sampai 31 Desember 1966 dengan total 193 episode.
+Tezuka Productions, pengelola karya Osamu Tezuka, menyebut *Tetsuwan Atom* sebagai serial animasi televisi Jepang pertama yang berdurasi 30 menit per episode. Mushi Production membuatnya, dan serial itu tayang di Fuji TV dari 1 Januari 1963 sampai 31 Desember 1966 dengan total 193 episode.
 
 Hitung sebentar. Empat tahun dan 193 episode berarti rata-rata hampir satu episode setiap pekan. Animasi adalah pekerjaan yang lambat, karena setiap gerakan harus digambar. Menjaga pasokan sebanyak itu menuntut studio bekerja dengan ritme yang ketat, dan ritme itu sudah ada sejak serial anime televisi yang pertama.
 
@@ -66166,9 +66292,9 @@ Penonton membalas kerja itu. Pada puncaknya, rating serial ini mencapai 40,7 per
 
 ### Cokelat Meiji Seika dan Lahirnya Waralaba Tokoh
 
-Serial setengah jam setiap pekan butuh biaya, dan di titik ini sebatang cokelat masuk ke dalam cerita. Halaman penerbit buku Marc Steinberg mencatat bahwa produsen cokelat Meiji Seika mensponsori *Astro Boy* dan memasarkan produknya bersama sang tokoh, misalnya lewat stiker yang dibagikan bersama cokelat. Anak-anak tidak lagi hanya menonton Atom. Mereka mengumpulkannya. Tokoh yang tadinya hanya hidup setengah jam sepekan kini ikut pulang ke rumah bersama sebatang cokelat.
+Serial setengah jam setiap pekan butuh biaya, dan di titik ini sebatang cokelat masuk ke dalam cerita. Produsen cokelat Meiji Seika mensponsori *Astro Boy* dan memasarkan produknya bersama sang tokoh, misalnya lewat stiker yang dibagikan bersama cokelat. Anak-anak tidak lagi hanya menonton Atom. Mereka mengumpulkannya. Tokoh yang tadinya hanya hidup setengah jam sepekan kini ikut pulang ke rumah bersama sebatang cokelat.
 
-Steinberg, peneliti media yang menulis *Anime''s Media Mix* (2012), menganggap momen ini penting. *Media mix*, istilah Jepang untuk apa yang di Barat disebut konvergensi media, ia anggap mulai menyala pada 1 Januari 1963 bersama *Astro Boy*. Dalam bacaannya, pemasaran cokelat itu mengubah Atom menjadi waralaba tokoh, sosok yang hidup di layar, di kemasan, dan di saku anak-anak sekaligus.
+Steinberg, peneliti media yang menulis *Anime''s Media Mix* (2012), menganggap momen ini penting. *Media mix*, istilah Jepang untuk apa yang di Barat disebut konvergensi media, ia anggap mulai menyala pada 1 Januari 1963 bersama *Astro Boy*. Menurutnya, pemasaran cokelat itu mengubah Atom menjadi waralaba tokoh, sosok yang hidup di layar, di kemasan, dan di saku anak-anak sekaligus.
 
 Steinberg juga menarik garis dari Atom ke waralaba yang datang belakangan, seperti Pokémon, Doraemon, dan Hello Kitty. Pelajarannya sederhana. Tokoh bisa menjadi aset yang bernilai lebih tinggi daripada tayangannya sendiri, karena ia bisa dijual berkali-kali dalam bentuk yang berbeda.
 
@@ -66182,7 +66308,7 @@ Di luar Amerika, serial ini juga tayang di Tiongkok dan Eropa. Sejak awal, anime
 
 ### Robot Ramah dalam Pidato Diplomasi
 
-Empat dekade kemudian, Atom muncul di tempat yang tak terduga, yaitu pidato seorang menteri luar negeri. Pada 28 April 2006, Taro Aso berbicara tentang diplomasi budaya di Digital Hollywood University. Dalam [pidato itu](https://www.mofa.go.jp/announce/fm/aso/speech0604-2.html), ia menyebut *Astro Boy* dan Doraemon sebagai tokoh yang membuat robot terlihat ramah, lebih seperti penolong daripada ancaman.
+Empat dekade kemudian, Atom muncul di tempat yang tak terduga, yaitu pidato seorang menteri luar negeri. Pada 28 April 2006, Taro Aso berbicara tentang diplomasi budaya di Digital Hollywood University. Dalam pidato itu, ia menyebut *Astro Boy* dan Doraemon sebagai tokoh yang membuat robot terlihat ramah, lebih seperti penolong daripada ancaman.
 
 Lintasan itu cukup jauh untuk sebuah kartun. Serial yang dulu membantu menjual stiker dan cokelat kini dianggap ikut membentuk cara orang memandang teknologi. Pemerintah Jepang menyadari nilai citra tersebut, sampai Aso mengutip Atom sebagai modal diplomasi.
 
@@ -66210,7 +66336,7 @@ Logika sederhana itu tumbuh menjadi mesin besar bernama *media mix*. Di belakang
 
 Stiker seperti itu pernah ada sungguhan. Di bab 2 kamu sudah bertemu stiker Astro Boy yang dibagikan bersama cokelat Meiji Seika. Marc Steinberg membedah contoh ini dalam *Anime''s Media Mix: Franchising Toys and Characters in Japan* (University of Minnesota Press, 2012), dan ia melihat arah hubungannya berubah. Acara televisi tidak lagi berdiri sendiri lalu ditopang iklan. Kini tokohnya berdiri di tengah, sementara tayangan, camilan, dan barang lain saling menjual satu sama lain.
 
-Steinberg juga menyamakan *media mix* dengan apa yang di Barat dinamai konvergensi media (*convergence*). Dalam bacaannya, keduanya sama-sama berawal dari Astro Boy pada awal 1963, dan garis itu terus berlanjut ke waralaba yang datang belakangan.
+Steinberg juga menyamakan *media mix* dengan apa yang di Barat dinamai konvergensi media (*convergence*). Menurutnya, keduanya sama-sama berawal dari Astro Boy pada awal 1963, dan garis itu terus berlanjut ke waralaba yang datang belakangan.
 
 ### Satu Tokoh di Banyak Medium
 
@@ -66218,15 +66344,15 @@ Intinya, sebuah cerita tidak dimiliki satu medium. Manga bisa menjadi sumbernya.
 
 ### Usaha Patungan Para Pemodal
 
-Lalu, siapa yang membayar semua itu? Sebuah tulisan di [Sakuga Blog](https://blog.sakugabooru.com/2017/05/02/what-is-an-animes-production-committee/) pada Mei 2017 menjelaskan komite produksi sebagai usaha patungan beberapa perusahaan untuk mendanai satu karya. Di meja yang sama bisa duduk penerbit, stasiun televisi, produsen mainan, biro iklan, dan distributor film.
+Lalu, siapa yang membayar semua itu? Sebuah tulisan di Sakuga Blog pada Mei 2017 menjelaskan komite produksi sebagai usaha patungan beberapa perusahaan untuk mendanai satu karya. Di meja yang sama bisa duduk penerbit, stasiun televisi, produsen mainan, biro iklan, dan distributor film.
 
 Patungan semacam ini membagi risiko. Kalau sebuah judul gagal, kerugian tiap anggota masih bisa ditanggung; kalau judulnya laris, keuntungannya dibagi bersama sehingga bagian masing-masing lebih kecil. Para spesialis juga berkumpul di satu tempat, sehingga tiap anggota mengurus bidang yang paling ia kuasai. Pemodal yang menanam lebih banyak biasanya tercantum lebih tinggi di daftar kredit.
 
-Contoh yang diangkat Sakuga Blog adalah *Akira*, salah satu film awal yang dibiayai dengan cara ini, dengan anggota antara lain Kodansha, MBS, Bandai, Hakuhodo, Toho, dan Tokyo Movie. Tulisan itu juga mencatat bahwa model komite makin meluas setelah *Evangelion* (1995).
+Salah satu film awal yang dibiayai dengan cara ini adalah *Akira*, dengan anggota antara lain Kodansha, MBS, Bandai, Hakuhodo, Toho, dan Tokyo Movie. Model komite makin meluas setelah *Evangelion* (1995).
 
 ### Porsi Kecil Studio Animasi di Komite
 
-Satu pihak sering hanya kebagian ujung meja itu. Studio animasi, tempat para animator benar-benar menggambar, sering hanya menjadi anggota kecil komite, dan kerap tidak menjadi anggota sama sekali, masih menurut tulisan yang sama. Akibatnya, ketika sebuah judul laris, sebagian besar hasilnya bisa mengalir ke pihak lain dan melewatkan tangan yang membuat gambarnya bergerak. Ketimpangan ini dibahas lebih dalam di bab 12.
+Satu pihak sering hanya kebagian ujung meja itu. Studio animasi, tempat para animator benar-benar menggambar, sering hanya menjadi anggota kecil komite, dan kerap tidak menjadi anggota sama sekali. Akibatnya, ketika sebuah judul laris, sebagian besar hasilnya bisa mengalir ke pihak lain dan melewatkan tangan yang membuat gambarnya bergerak. Ketimpangan ini dibahas lebih dalam di bab 12.
 
 ### Rantai Pokémon dari Konsol ke Bioskop
 
@@ -66234,7 +66360,7 @@ Pokémon memperlihatkan *media mix* sebagai rantai. Gim pertamanya dirilis pada 
 
 Titik awalnya tidak harus gim. Pada judul lain, rantai bisa dimulai dari manga atau tayangan televisi, seperti Astro Boy yang kemudian sampai ke bungkus cokelat. Yang penting adalah setiap medium memberi alasan untuk mencoba medium berikutnya.
 
-Ketika banyak mitra berkepentingan pada satu judul, masing-masing bisa mendorongnya lewat salurannya sendiri, termasuk ke luar negeri. Peluncuran Pokémon di Amerika memberi gambaran seperti apa dorongan serentak itu. [Halaman sejarah The Pokémon Company](https://corporate.pokemon.co.jp/en/aboutus/history/) mencatat bahwa animenya mulai tayang di Amerika Serikat pada September 1998 di 111 stasiun, berbarengan dengan peluncuran gim *Red* dan *Blue* di sana. Anak yang mengenal tokohnya dari televisi bisa langsung menemukannya di konsol, dan sebaliknya.
+Ketika banyak mitra berkepentingan pada satu judul, masing-masing bisa mendorongnya lewat salurannya sendiri, termasuk ke luar negeri. Peluncuran Pokémon di Amerika memberi gambaran seperti apa dorongan serentak itu. Menurut The Pokémon Company, animenya mulai tayang di Amerika Serikat pada September 1998 di 111 stasiun, berbarengan dengan peluncuran gim *Red* dan *Blue* di sana. Anak yang mengenal tokohnya dari televisi bisa langsung menemukannya di konsol, dan sebaliknya.
 
 Lain halnya dengan satu studio yang menawarkan karyanya sendirian ke pasar asing. Tanpa penerbit, produsen mainan, dan perusahaan gim yang ikut bergerak, serialnya hanya punya satu pintu. Dengan komite, satu judul datang membawa banyak pintu sekaligus.
 
@@ -66257,7 +66383,7 @@ Anime sebenarnya sudah lama hadir di sana, karena Astro Boy tayang di stasiun TV
 
 ### Akira di Bioskop Seni Amerika
 
-Sekitar sebelas tahun sebelum Pokémon, jalan pertama sudah dibuka dari arah yang sama sekali berbeda. *Akira* tayang di Jepang pada 16 Juli 1988 dengan anggaran lebih dari 1 miliar yen, angka terbesar untuk film anime sampai saat itu, seperti dicatat [liputan khusus Japan Times](https://features.japantimes.co.jp/akira-new/). Di Amerika Serikat, film ini tayang perdana pada 25 Desember 1989 lewat Streamline Pictures, lalu beredar terbatas sepanjang 1990. Mula-mula ia diputar di beberapa kota, kemudian menyebar ke jaringan bioskop *arthouse* yang lebih luas.
+Sekitar sebelas tahun sebelum Pokémon, jalan pertama sudah dibuka dari arah yang sama sekali berbeda. *Akira* tayang di Jepang pada 16 Juli 1988 dengan anggaran lebih dari 1 miliar yen, angka terbesar untuk film anime sampai saat itu menurut liputan khusus Japan Times. Di Amerika Serikat, film ini tayang perdana pada 25 Desember 1989 lewat Streamline Pictures, lalu beredar terbatas sepanjang 1990. Mula-mula ia diputar di beberapa kota, kemudian menyebar ke jaringan bioskop *arthouse* yang lebih luas.
 
 Jalur peredaran itu penting. Di bioskop *arthouse*, *Akira* bersanding dengan film seni, jauh dari deretan film keluarga. Japan Times menilai film ini membantu memicu apresiasi terhadap anime di Barat, dan British Film Institute (BFI) menggambarkannya sebagai film yang mengirim gelombang kejut ke dunia film, di Jepang maupun di Barat.
 
@@ -66265,7 +66391,7 @@ Inggris merasakannya lewat rak video. Helen McCarthy, yang dikutip Japan Times, 
 
 ### Pokémon di Televisi Amerika
 
-Jalur kedua dibuka oleh sesuatu yang ramah anak. Di Jepang, *Pokémon* sudah menempuh rantai yang kamu lihat di bab 3, dari gim pertama pada 27 Februari 1996, serial televisi pada 1997, sampai film layar lebar pada 1998. Menurut [sejarah resmi The Pokémon Company](https://corporate.pokemon.co.jp/en/aboutus/history/), animenya mulai tayang di AS pada September 1998 di 111 stasiun televisi, pada tahun yang sama dengan peluncuran gim *Red* dan *Blue* di sana. Setahun kemudian, pada November 1999, filmnya mencetak angka box office yang kamu baca di awal bab.
+Jalur kedua dibuka oleh sesuatu yang ramah anak. Di Jepang, *Pokémon* sudah menempuh rantai yang kamu lihat di bab 3, dari gim pertama pada 27 Februari 1996, serial televisi pada 1997, sampai film layar lebar pada 1998. Menurut sejarah resmi The Pokémon Company, animenya mulai tayang di AS pada September 1998 di 111 stasiun televisi, pada tahun yang sama dengan peluncuran gim *Red* dan *Blue* di sana. Setahun kemudian, pada November 1999, filmnya mencetak angka box office yang kamu baca di awal bab.
 
 Gim, serial, dan film itu tidak datang sendiri-sendiri. Ketiganya tiba berdekatan dan kemungkinan saling mendorong. Anak yang menonton serialnya ingin memainkan gimnya, dan anak yang memainkan gimnya ikut antre di bioskop. Pola waralaba lintas media yang matang di Jepang kala itu mulai bekerja di pasar luar negeri.
 
@@ -66300,9 +66426,9 @@ Bab 4 mengikuti judul-judul yang menembus Barat lewat jalur dagang. Jalur para p
 
 ### Pasar yang Ditinggal Pemiliknya
 
-Sean Leonard memetakan jalur sunyi itu dalam artikel "Progress against the law" di *International Journal of Cultural Studies* tahun 2005 ([DOI 10.1177/1367877905055679](https://doi.org/10.1177/1367877905055679)). Ia menelusuri rentang 1976 sampai 1993 dan menemukan keadaan yang terdengar janggal. Para pemegang hak di Jepang waktu itu sudah meninggalkan pasar Amerika.
+Sean Leonard memetakan jalur sunyi itu dalam artikel "Progress against the law" di *International Journal of Cultural Studies* tahun 2005. Ia menelusuri rentang 1976 sampai 1993 dan menemukan keadaan yang terdengar janggal. Para pemegang hak di Jepang waktu itu sudah meninggalkan pasar Amerika.
 
-Ruang kosong itu diisi penggemar. Mereka bekerja seperti orang yang sedang menyebarkan keyakinan. Menonton sendiri tidak cukup; mereka mengajak, membujuk, dan memperkenalkan judul demi judul kepada orang yang belum pernah mendengarnya. Dalam pembacaan Leonard, semangat menularkan kegemaran itulah yang menyalakan gerakan anime di Amerika Serikat.
+Ruang kosong itu diisi penggemar. Mereka bekerja seperti orang yang sedang menyebarkan keyakinan. Menonton sendiri tidak cukup; mereka mengajak, membujuk, dan memperkenalkan judul demi judul kepada orang yang belum pernah mendengarnya. Menurut Leonard, semangat menularkan kegemaran itulah yang menyalakan gerakan anime di Amerika Serikat.
 
 Leonard lalu menarik argumennya ke pertanyaan yang lebih luas, yaitu bagaimana sebuah budaya menjadi global. Kamu tidak perlu menguasai teorinya untuk menangkap intinya. Budaya Jepang dikirim dari Tokyo, dan orang-orang di negeri lain ikut menjemputnya dari bawah.
 
@@ -66322,11 +66448,11 @@ Argumen ini gampang dibaca sebagai pembenaran pembajakan, padahal konteksnya sem
 
 Belakangan, perusahaan datang dengan layanan resmi yang skalanya jauh lebih besar. Penonton tidak perlu lagi bergantung pada terjemahan buatan penggemar, karena versi resminya tinggal dibuka lewat aplikasi berlangganan.
 
-Ukurannya bisa kamu lihat dari Crunchyroll. Pada Agustus 2021, Funimation Global Group, usaha bersama Sony Pictures Entertainment dan Aniplex, menuntaskan pembelian Crunchyroll dari AT&T senilai 1,175 miliar dolar AS ([siaran pers Sony Pictures](https://www.sonypictures.com/corp/press_releases/2021/0809/sonysfunimationglobalgroupcompletesacquisitionofcrunchyrollfromatt)). Saat itu Crunchyroll punya 5 juta pelanggan berbayar dan 120 juta pengguna terdaftar. Jauh lebih banyak orang yang mendaftar daripada yang membayar.
+Ukurannya bisa kamu lihat dari Crunchyroll. Pada Agustus 2021, Funimation Global Group, usaha bersama Sony Pictures Entertainment dan Aniplex, menuntaskan pembelian Crunchyroll dari AT&T senilai 1,175 miliar dolar AS. Saat itu Crunchyroll punya 5 juta pelanggan berbayar dan 120 juta pengguna terdaftar. Jauh lebih banyak orang yang mendaftar daripada yang membayar.
 
 Manga menempuh jalan serupa. Pada Januari 2019, Shueisha meluncurkan MANGA Plus secara global. Bab baru dari serial *Weekly Shonen Jump*, *Jump SQ*, dan *Shonen Jump+* terbit bersamaan dengan Jepang, sementara tiga bab pertama dan tiga bab terbaru bisa dibaca gratis. Pembaca di luar negeri bisa membaca bab yang sama pada waktu yang sama dengan pembaca di Jepang.
 
-Lalu ada Netflix. Pengumumannya pada Juli 2025 ([pengumuman Netflix](https://about.netflix.com/en/news/anime-for-every-fan-fueling-new-era-global-fandom)) menyebut bahwa lebih dari separuh anggotanya di seluruh dunia menonton anime, dan 80 sampai 90 persen penonton anime di sana menonton versi sulih suara (*dub*). Anime kini tidak lagi terbatas pada kelompok kecil yang betah membaca teks terjemahan di bagian bawah layar.
+Lalu ada Netflix. Pengumumannya pada Juli 2025 menyebut bahwa lebih dari separuh anggotanya di seluruh dunia menonton anime, dan 80 sampai 90 persen penonton anime di sana menonton versi sulih suara (*dub*). Anime kini tidak lagi terbatas pada kelompok kecil yang betah membaca teks terjemahan di bagian bawah layar.
 
 ### Inti Pembahasan
 
@@ -66345,7 +66471,7 @@ Kementerian yang sehari-hari mengurus kedutaan dan perundingan tidak sampai ke t
 
 ### Pidato Aso di Kampus Digital Hollywood
 
-Pada 28 April 2006, Menteri Luar Negeri Taro Aso berbicara di Digital Hollywood University. Ia menyapa orang-orang yang bekerja di dunia kreatif, dan [pidatonya](https://www.mofa.go.jp/announce/fm/aso/speech0604-2.html) lebih terdengar seperti undangan terbuka daripada laporan kebijakan.
+Pada 28 April 2006, Menteri Luar Negeri Taro Aso berbicara di Digital Hollywood University. Ia menyapa orang-orang yang bekerja di dunia kreatif, dan pidatonya lebih terdengar seperti undangan terbuka daripada laporan kebijakan.
 
 Logikanya sederhana. Diplomasi masa kini bergantung pada opini publik di negara lain. Kalau begitu, budaya pop yang disukai banyak orang semestinya ikut menjadi sekutu diplomasi. Aso menyatakan bahwa kementeriannya ingin memasarkan budaya pop, lalu meminta para kreator ikut menggosok citra merek Jepang.
 
@@ -66355,7 +66481,7 @@ Dua usulan dari pidato itu layak diingat. Yang pertama adalah hadiah manga yang 
 
 ### Hadiah Manga yang Digelar Tiap Tahun
 
-Usulan pertama terwujud setahun kemudian. Pada Mei 2007, atas prakarsa Aso, kementerian itu mendirikan [Japan International MANGA Award](https://www.mofa.go.jp/policy/culture/exchange/pop/manga/index.html). Penghargaan ini digelar setiap tahun sejak itu, dan edisi ke-20 membuka pendaftaran pada 2026.
+Usulan pertama terwujud setahun kemudian. Pada Mei 2007, atas prakarsa Aso, kementerian itu mendirikan Japan International MANGA Award. Penghargaan ini digelar setiap tahun sejak itu, dan edisi ke-20 membuka pendaftaran pada 2026.
 
 Yang membuatnya unik adalah penyelenggaranya. Hadiah ini diurus oleh kementerian yang biasa menangani hubungan antarnegara. Umurnya yang panjang juga menunjukkan bahwa ia bertahan melewati pergantian menteri.
 
@@ -66383,7 +66509,7 @@ timeline
 
 ### Kritik Iwabuchi atas Proyeksi Satu Arah
 
-Tidak semua orang menilainya positif. Koichi Iwabuchi menulis kritik yang tajam dalam [artikelnya di International Journal of Cultural Policy tahun 2015](https://doi.org/10.1080/10286632.2015.1042469), dan runutannya mundur jauh sebelum Aso naik podium. Diplomasi budaya Jepang pascaperang, dalam pembacaannya, mula-mula bertujuan meredakan sentimen anti-Jepang di Asia Tenggara. Kerangka itu kemudian berganti bahasa menjadi *soft power*, lalu *nation branding* atau pencitraan bangsa, dan akhirnya Cool Japan. Labelnya berubah, tetapi keinginannya serupa. Negara ingin dilihat dengan cara tertentu oleh orang lain.
+Tidak semua orang menilainya positif. Koichi Iwabuchi menulis kritik yang tajam dalam artikelnya di *International Journal of Cultural Policy* tahun 2015, dan runutannya mundur jauh sebelum Aso naik podium. Menurut Iwabuchi, diplomasi budaya Jepang pascaperang mula-mula bertujuan meredakan sentimen anti-Jepang di Asia Tenggara. Kerangka itu kemudian berganti bahasa menjadi *soft power*, lalu *nation branding* atau pencitraan bangsa, dan akhirnya Cool Japan. Labelnya berubah, tetapi keinginannya serupa. Negara ingin dilihat dengan cara tertentu oleh orang lain.
 
 Dari situ Iwabuchi mengajukan dua keberatan. Diplomasi pop semacam ini masih berupa proyeksi satu arah; Jepang mengirim citra, tetapi tidak sungguh-sungguh membuka dialog lintas batas yang memberi pihak lain ruang untuk berbicara dan didengar. Citra yang dipromosikan juga cenderung menyingkirkan keragaman budaya di dalam Jepang sendiri. Yang tampil ke luar adalah versi yang rapi dan mudah dikemas.
 
@@ -66410,7 +66536,7 @@ Penilaiannya perlu adil. Cool Japan terdiri atas beberapa alat sekaligus, yaitu 
 
 ### Kantor Kecil di Biro Manufaktur
 
-Awalnya sederhana. Pada Juni 2010, Kementerian Ekonomi, Perdagangan, dan Industri (METI) membentuk Kantor Promosi Industri Kreatif, seperti dicatat tajuk rencana *Japan Times* edisi 15 Agustus 2010. Tugasnya mengoordinasikan promosi desain, animasi, mode, dan film di antara lembaga-lembaga pemerintah.
+Awalnya sederhana. Pada Juni 2010, Kementerian Ekonomi, Perdagangan, dan Industri (METI) membentuk Kantor Promosi Industri Kreatif. Tugasnya mengoordinasikan promosi desain, animasi, mode, dan film di antara lembaga-lembaga pemerintah.
 
 Alamat kantor itu lebih bercerita daripada namanya. Ia ditempatkan di Biro Industri Manufaktur. Budaya pop, dengan kata lain, diperlakukan sebagai industri, sejajar dengan barang pabrikan yang bisa diekspor. Tiga tahun kemudian, negara menyiapkan alat yang jauh lebih besar, dan jauh lebih mahal.
 
@@ -66418,7 +66544,7 @@ Alamat kantor itu lebih bercerita daripada namanya. Ia ditempatkan di Biro Indus
 
 Cool Japan Fund Inc. diluncurkan dengan upacara pada 25 November 2013. Di atas kertas ia dana publik-swasta. Sebagai dana investasi, ia diharapkan mengembalikan modal yang ditanamkan, kalau bisa dengan keuntungan.
 
-Label "publik-swasta" terdengar seimbang sampai kamu membuka komposisi modalnya. Dalam laporannya tentang dana-dana publik-swasta, [Badan Pemeriksa Keuangan Jepang](https://report.jbaudit.go.jp/org/r06/YOUSEI2/2024-r06-Y2019-0.htm) mencatat modal dana ini 134,3 miliar yen pada akhir tahun fiskal 2023. Sebanyak 123,6 miliar yen datang dari pemerintah, dan hanya 10,7 miliar yen dari swasta. Artinya sekitar 92 persen modalnya adalah uang negara.
+Label "publik-swasta" terdengar seimbang sampai kamu membuka komposisi modalnya. Dalam laporannya tentang dana-dana publik-swasta, Badan Pemeriksa Keuangan Jepang mencatat modal dana ini 134,3 miliar yen pada akhir tahun fiskal 2023. Sebanyak 123,6 miliar yen datang dari pemerintah, dan hanya 10,7 miliar yen dari swasta. Artinya sekitar 92 persen modalnya adalah uang negara.
 
 ### Temuan Kerugian oleh Badan Pemeriksa
 
@@ -66440,7 +66566,7 @@ Langkah berikutnya meminjam resep tetangga. *Yomiuri* melaporkan pada 23 Juni 20
 
 ### Subsidi Lokalisasi J-LOD
 
-Ada pula alat yang jauh lebih bersahaja. J-LOD (*Japan content LOcalization and Distribution*) adalah program subsidi METI yang dijalankan oleh [VIPO](https://www.vipo.or.jp/project/j-lodr3/). Program ini menanggung sebagian biaya lokalisasi dan promosi ketika sebuah karya dirilis di luar negeri. Harapannya, karya itu memicu "demam Jepang" yang ikut mengangkat industri terkait dan pariwisata *inbound*.
+Ada pula alat yang jauh lebih bersahaja. J-LOD (*Japan content LOcalization and Distribution*) adalah program subsidi METI yang dijalankan oleh VIPO. Program ini menanggung sebagian biaya lokalisasi dan promosi ketika sebuah karya dirilis di luar negeri. Harapannya, karya itu memicu "demam Jepang" yang ikut mengangkat industri terkait dan pariwisata *inbound*.
 
 Kalau kamu pemilik sebuah judul yang ingin dibawa ke penonton di negara lain, J-LOD berarti negara ikut membayar sebagian ongkos lokalisasi dan promosinya. Negara tidak menjadi pemilik usahamu dan tidak perlu menebak judul mana yang akan laku. Karyamu bersaing sendiri di pasar, dan dalam rancangan seperti ini risiko bisnisnya tetap ada di tanganmu.
 
@@ -66465,7 +66591,7 @@ Bayangkan sebuah grafik dengan dua garis. Yang satu menggambarkan uang dari dala
 
 Menurut catatan AJA, pasar luar negeri sudah lebih besar daripada pasar domestik sejak 2023, dan jaraknya waktu itu masih tipis. ScreenDaily, yang mengutip data AJA, mencatat pendapatan luar negeri pada 2023 sebesar 1,72 triliun yen, sedikit di atas pasar domestik yang 1,62 triliun yen. ScreenDaily juga mencatat bahwa 2023 adalah kali kedua luar negeri melampaui domestik, setelah yang pertama pada 2020.
 
-Pada 2024 selisihnya melebar. [Ringkasan *Anime Industry Report 2025*](https://aja.gr.jp/download/air2025samary_en) yang diterbitkan AJA pada Maret 2026 menempatkan pasar anime Jepang sepanjang 2024 pada rekor sekitar 3,84 triliun yen. Dari jumlah itu, 2.170,2 miliar yen datang dari luar negeri dan 1.670,5 miliar yen dari dalam negeri. Selisihnya hampir 500 miliar yen, sehingga lebih dari separuh nilai pasar kini datang dari luar Jepang.
+Pada 2024 selisihnya melebar. Ringkasan *Anime Industry Report 2025* yang diterbitkan AJA pada Maret 2026 menempatkan pasar anime Jepang sepanjang 2024 pada rekor sekitar 3,84 triliun yen. Dari jumlah itu, 2.170,2 miliar yen datang dari luar negeri dan 1.670,5 miliar yen dari dalam negeri. Selisihnya hampir 500 miliar yen, sehingga lebih dari separuh nilai pasar kini datang dari luar Jepang.
 
 ### Lonjakan dalam Dua Belas Tahun
 
@@ -66479,13 +66605,13 @@ Dulu anime menyeberang lewat stasiun televisi, kaset video, dan subtitle buatan 
 
 Yang pertama Crunchyroll. Di bab 5 kamu sudah melihat kelompok Sony membelinya pada Agustus 2021, ketika layanan itu baru punya 5 juta pelanggan berbayar. Per akhir Maret 2026, Sony melaporkan Crunchyroll telah melewati 21 juta pelanggan berbayar di seluruh dunia.
 
-Yang kedua Netflix, layanan yang tidak lahir dari dunia anime. Pada 7 Juli 2025, [Netflix mengumumkan](https://about.netflix.com/en/news/anime-for-every-fan-fueling-new-era-global-fandom) bahwa lebih dari separuh anggotanya di seluruh dunia menonton anime, dan jumlah penonton anime di sana naik tiga kali lipat dalam lima tahun. Sepanjang 2024, anime ditonton lebih dari 1 miliar kali di sana, dan puluhan judulnya masuk daftar *Global Top 10* kategori non-Inggris. Di daftar itu, anime bersaing langsung dengan drama dan film dari banyak negara untuk merebut perhatian penonton biasa, di luar lingkaran penggemar setianya. Kalau kamu pernah membuka aplikasi itu dan menemukan anime di deretan teratas, kamu sedang melihat pergeseran ini dari dekat.
+Yang kedua Netflix, layanan yang tidak lahir dari dunia anime. Pada 7 Juli 2025, Netflix mengumumkan bahwa lebih dari separuh anggotanya di seluruh dunia menonton anime, dan jumlah penonton anime di sana naik tiga kali lipat dalam lima tahun. Sepanjang 2024, anime ditonton lebih dari 1 miliar kali di sana, dan puluhan judulnya masuk daftar *Global Top 10* kategori non-Inggris. Di daftar itu, anime bersaing langsung dengan drama dan film dari banyak negara untuk merebut perhatian penonton biasa, di luar lingkaran penggemar setianya. Kalau kamu pernah membuka aplikasi itu dan menemukan anime di deretan teratas, kamu sedang melihat pergeseran ini dari dekat.
 
 ### Rekor Bioskop dari Kereta sampai Kastil
 
 Layar bioskop menceritakan pergeseran yang sama, kali ini lewat dua film dari satu waralaba. *Demon Slayer Mugen Train* tayang di Jepang pada 16 Oktober 2020 dan, setelah 73 hari, menjadi film terlaris sepanjang masa di Jepang. Ia menggeser *Spirited Away*, yang memegang rekor itu selama 19 tahun, dan menjadi film pertama yang melewati 40 miliar yen di negerinya sendiri.
 
-Kelanjutannya, *Demon Slayer Infinity Castle*, mengukur rekornya dengan penggaris yang berbeda. Menurut pengumuman Aniplex yang diberitakan Asahi Shimbun, film ini meraup 106,3 miliar yen di seluruh dunia per 16 November 2025, menjadikannya film Jepang pertama yang melewati 100 miliar yen secara global. Bagian Jepang 37,9 miliar yen. Sisanya, lebih dari separuh, datang dari peredaran di 157 negara dan wilayah. Rekor pertama dicatat di loket Jepang. Rekor kedua sebagian besar dibayar oleh penonton di luar Jepang.
+Kelanjutannya, *Demon Slayer Infinity Castle*, mengukur rekornya dengan penggaris yang berbeda. Menurut pengumuman Aniplex, film ini meraup 106,3 miliar yen di seluruh dunia per 16 November 2025, menjadikannya film Jepang pertama yang melewati 100 miliar yen secara global. Bagian Jepang 37,9 miliar yen. Sisanya, lebih dari separuh, datang dari peredaran di 157 negara dan wilayah. Rekor pertama dicatat di loket Jepang. Rekor kedua sebagian besar dibayar oleh penonton di luar Jepang.
 
 Pengakuan juga datang dari panggung yang lebih bergengsi. *Spirited Away* memenangi Oscar untuk Film Animasi Terbaik pada 2003, dan *The Boy and the Heron* meraih penghargaan yang sama pada 2024. Dua malam itu mengapit masa ketika pasar luar negeri bergeser dari tepi ke tengah.
 
@@ -66514,13 +66640,13 @@ Taruhannya besar, karena tahun itu komik menyumbang 44,8 persen dari seluruh pas
 
 Layar yang memudahkan pembaca juga memudahkan pencuri. Salinan digital gampang disebar, dan satu situs bisa memuat banyak judul tanpa membayar apa-apa kepada pengarangnya.
 
-Besar kerugiannya berupa taksiran. CODA, organisasi antipembajakan konten Jepang, bersama PwC menempatkan kerugian 2022 di kisaran 1,95 sampai 2,202 triliun yen, sekitar lima kali lipat angka 2019. Taksiran yang lebih baru memakai cakupan konten digital dan hasilnya jauh lebih besar, sekitar 5,7 triliun yen untuk 2025 menurut [rilis bersama METI dan CODA](https://www.meti.go.jp/english/press/2026/0126_001.html) pada 26 Januari 2026.
+Besar kerugiannya berupa taksiran. CODA, organisasi antipembajakan konten Jepang, bersama PwC menempatkan kerugian 2022 di kisaran 1,95 sampai 2,202 triliun yen, sekitar lima kali lipat angka 2019. Taksiran yang lebih baru memakai cakupan konten digital dan hasilnya jauh lebih besar, sekitar 5,7 triliun yen untuk 2025 menurut rilis bersama METI dan CODA pada 26 Januari 2026.
 
 ### Jatuhnya Manga-mura
 
 Kasus yang paling terkenal bernama Manga-mura, situs bajakan yang beroperasi sejak 2016. CODA memperkirakan situs ini menimbulkan kerugian 319,2 miliar yen hanya dalam rentang September 2017 sampai Februari 2018. Pada 17 April 2018 situs itu lenyap, setelah pemerintah meminta penyedia layanan internet memblokirnya.
 
-Hilangnya situs ternyata baru babak awal. Pengelolanya, Romi Hoshino, diekstradisi dari Filipina pada September 2019 dan dijatuhi hukuman tiga tahun penjara oleh Pengadilan Distrik Fukuoka pada Juni 2021. Lalu pada 18 April 2024, [Pengadilan Distrik Tokyo](https://www.japantimes.co.jp/news/2024/04/18/japan/crime-legal/manga-mura-copyright-ruling/) memerintahkan ganti rugi 1,7 miliar yen bagi tiga penerbit besar, Kadokawa, Shueisha, dan Shogakukan.
+Hilangnya situs ternyata baru babak awal. Pengelolanya, Romi Hoshino, diekstradisi dari Filipina pada September 2019 dan dijatuhi hukuman tiga tahun penjara oleh Pengadilan Distrik Fukuoka pada Juni 2021. Lalu pada 18 April 2024, Pengadilan Distrik Tokyo memerintahkan ganti rugi 1,7 miliar yen bagi tiga penerbit besar, Kadokawa, Shueisha, dan Shogakukan.
 
 Kalau semua tanggal itu dijajarkan dari atas ke bawah, panjangnya perkara ini langsung terasa.
 
@@ -66549,7 +66675,7 @@ Bagi pembaca di luar Jepang, artinya sederhana. Ada pilihan resmi yang tersedia 
 
 Strategi itu bertemu permintaan yang sedang tinggi. Di Amerika Serikat dan Kanada, ICv2 mencatat penjualan komik dan novel grafis mencapai 2,075 miliar dolar AS pada 2021, naik 62 persen, dengan manga sebagai salah satu pendorong terkuat. Di Prancis, data NielsenIQ-GfK menghitung 39,6 juta eksemplar manga terjual pada 2023, dan lebih dari separuh komik yang dibeli di sana adalah manga.
 
-Namun manga harus berbagi layar ponsel dengan pesaing. Pada 2019, [Japan Times](https://www.japantimes.co.jp/news/2019/05/05/business/tech/south-koreas-booming-webtoons-put-japans-print-manga-notice/) melaporkan bahwa *webtoon* Korea, komik digital yang dibaca lewat aplikasi, mulai menjadi ancaman serius bagi manga cetak Jepang. Laporan itu melihat pembaca muda yang tumbuh bersama ponsel beralih ke judul-judul berbasis aplikasi. Dari sudut ini, bab gratis di MANGA Plus juga menjadi cara agar manga tetap hadir di layar yang sama tempat webtoon bersaing.
+Namun manga harus berbagi layar ponsel dengan pesaing. Pada 2019, *Japan Times* melaporkan bahwa *webtoon* Korea, komik digital yang dibaca lewat aplikasi, mulai menjadi ancaman serius bagi manga cetak Jepang. Laporan itu melihat pembaca muda yang tumbuh bersama ponsel beralih ke judul-judul berbasis aplikasi. Dari sudut ini, bab gratis di MANGA Plus juga menjadi cara agar manga tetap hadir di layar yang sama tempat webtoon bersaing.
 
 ### Recap
 
@@ -66576,13 +66702,13 @@ Bagi pemerintah daerah, tamu semacam ini membuka peluang. Mereka datang dengan a
 
 ### Peta Delapan Puluh Delapan Titik
 
-Kebiasaan yang spontan itu lama-lama diberi bentuk resmi. Anime Tourism Association (Asosiasi Pariwisata Anime) didirikan pada September 2016, dan [Travel Voice](https://www.travelvoice.jp/20170826-95799) melaporkan bahwa asosiasi ini mengumumkan daftar pertamanya, "88 Japanese Anime Spots" edisi 2018, pada 26 Agustus 2017. Kuki, kota yang dikenal penggemar *Lucky Star*, masuk daftar itu, begitu pula Hida, yang terkait dengan *Kimi no Na wa*.
+Kebiasaan yang spontan itu lama-lama diberi bentuk resmi. Anime Tourism Association (Asosiasi Pariwisata Anime) didirikan pada September 2016, dan Travel Voice melaporkan bahwa asosiasi ini mengumumkan daftar pertamanya, "88 Japanese Anime Spots" edisi 2018, pada 26 Agustus 2017. Kuki, kota yang dikenal penggemar *Lucky Star*, masuk daftar itu, begitu pula Hida, yang terkait dengan *Kimi no Na wa*.
 
 Daftar seperti ini bisa kamu tuntaskan satu per satu sebagai rencana kunjungan. Situs resmi asosiasi itu menunjukkan daftarnya masih diperbarui, dan pemungutan suara untuk edisi 2027 ditutup pada 20 September 2026.
 
 ### Berapa Wisatawan Datang karena Anime
 
-Semua ini berlangsung di tengah lonjakan kunjungan asing ke Jepang. Data final JNTO (Organisasi Pariwisata Nasional Jepang) mencatat 36.870.148 wisatawan mancanegara pada 2024, dan perkiraan untuk 2025 sekitar 42.683.600 orang. Untuk 2025, menurut [nippon.com](https://www.nippon.com/en/japan-data/h02673/), belanja wisatawan mencapai 9,5 triliun yen, dan pemerintah memasang target 60 juta pengunjung dengan belanja 15 triliun yen pada 2030.
+Semua ini berlangsung di tengah lonjakan kunjungan asing ke Jepang. Data final JNTO (Organisasi Pariwisata Nasional Jepang) mencatat 36.870.148 wisatawan mancanegara pada 2024, dan perkiraan untuk 2025 sekitar 42.683.600 orang. Untuk 2025, menurut nippon.com, belanja wisatawan mencapai 9,5 triliun yen, dan pemerintah memasang target 60 juta pengunjung dengan belanja 15 triliun yen pada 2030.
 
 Angka sebesar itu mudah menggoda, jadi pegang satu batasnya. Tidak ada sumber yang menyebut berapa bagian dari tamu itu datang karena anime. Data itu memperlihatkan besarnya arus tanpa menjelaskan alasan tiap orang berangkat. Meski begitu, pemerintah jelas melihat kaitannya. Lewat program J-LOD, Kementerian Ekonomi, Perdagangan, dan Industri (METI) bersama pelaksananya, VIPO, membiayai sebagian ongkos lokalisasi dan promosi konten Jepang untuk rilis luar negeri. Harapannya, "demam Jepang" di luar negeri ikut mengangkat industri terkait dan kunjungan wisata ke Jepang.
 
@@ -66596,7 +66722,7 @@ Bedanya, taman dan museum dirancang untuk menampung pengunjung. Ada tiket, jalur
 
 Kembali ke Kamakura. Kerumunan di perlintasan itu makin besar setelah film *Slam Dunk* dirilis pada Desember 2022. Padahal tempat itu jalur kereta dan jalan yang dipakai warga setiap hari. Inilah wajah lain wisata anime yang sering disebut *overtourism*. Kota menerima tamu sekaligus menanggung beban yang tidak tercatat dalam angka belanja.
 
-Kamakura memilih mengatur arus tanpa melarang, supaya daya tarik sebuah cerita tidak berubah menjadi gangguan. Pada pertengahan Desember 2025, seperti dilaporkan [Asahi Shimbun](https://www.asahi.com/ajw/articles/16224812), kota itu memasang 12 kamera berbasis AI di dekat Stasiun Kamakura-Koko-mae, bagian dari uji coba Badan Pariwisata Jepang dengan anggaran hingga 6 juta yen. Kota juga menyediakan area foto khusus di Taman Koshigoe Rakko, supaya penggemar tetap bisa memotret tanpa memenuhi perlintasan.
+Kamakura memilih mengatur arus tanpa melarang, supaya daya tarik sebuah cerita tidak berubah menjadi gangguan. *Asahi Shimbun* melaporkan bahwa pada pertengahan Desember 2025 kota itu memasang 12 kamera berbasis AI di dekat Stasiun Kamakura-Koko-mae, bagian dari uji coba Badan Pariwisata Jepang dengan anggaran hingga 6 juta yen. Kota juga menyediakan area foto khusus di Taman Koshigoe Rakko, supaya penggemar tetap bisa memotret tanpa memenuhi perlintasan.
 
 ### Gagasan Utama
 
@@ -66615,7 +66741,7 @@ Sarapan belum habis, jam dinding menunjuk pukul delapan, dan lagu pembuka si rob
 
 ### Robot Kucing Biru Setiap Minggu Pagi
 
-Jadwal itu punya tanggal lahir. RCTI mengambil alih hak siar Doraemon pada 9 Desember 1990 dan menayangkannya setiap Minggu pukul 08.00 WIB, setelah serial ini sempat tayang lebih dulu di TVRI, seperti dicatat [detikJogja](https://www.detik.com/jogja/budaya/d-8297372/kapan-doraemon-rilis-ini-sejarahnya-hingga-berhenti-tayang-di-tv-indonesia). Slot itu bertahan sekitar 35 tahun. Dalam rentang selama itu, anak yang dulu menonton sambil sarapan bisa saja kini sudah punya anak sendiri.
+Jadwal itu punya tanggal lahir. RCTI mengambil alih hak siar Doraemon pada 9 Desember 1990 dan menayangkannya setiap Minggu pukul 08.00 WIB, setelah serial ini sempat tayang lebih dulu di TVRI. Slot itu bertahan sekitar 35 tahun. Dalam rentang selama itu, anak yang dulu menonton sambil sarapan bisa saja kini sudah punya anak sendiri.
 
 Karena kebiasaannya begitu panjang, hilangnya dari jadwal terasa janggal. Dari akhir Desember 2025 sampai awal Januari 2026, Doraemon menghilang dari jadwal RCTI tanpa penjelasan resmi.
 
@@ -66637,11 +66763,11 @@ Ada pula yang memilih berangkat. JNTO mencatat 517.651 pengunjung dari Indonesia
 
 ### Aula Penuh Karya Penggemar
 
-Penggemar juga butuh tempat berkumpul. *Comic Frontier*, yang akrab disebut Comifuro, memperlihatkan seberapa jauh kebutuhan itu tumbuh. Comifuro pertama pada 2012 hanya diikuti sekitar 35 *circle*, kelompok kreator yang menjual karya sendiri. Comic Frontier 22 pada 16-17 Mei 2026 di ICE BSD City menghadirkan lebih dari 1.500 circle dari Indonesia, Asia Tenggara, dan Jepang, seperti dilaporkan Kompas Ohayo Jepang.
+Penggemar juga butuh tempat berkumpul. *Comic Frontier*, yang akrab disebut Comifuro, memperlihatkan seberapa jauh kebutuhan itu tumbuh. Comifuro pertama pada 2012 hanya diikuti sekitar 35 *circle*, kelompok kreator yang menjual karya sendiri. Menurut Kompas Ohayo Jepang, Comic Frontier 22 pada 16-17 Mei 2026 di ICE BSD City menghadirkan lebih dari 1.500 circle dari Indonesia, Asia Tenggara, dan Jepang.
 
 Di aula yang sama, circle Indonesia berdiri sejajar dengan kreator dari Jepang. Penggemar lokal mengolah budaya pop Jepang yang mereka terima menjadi karya baru.
 
-Pengolahan serupa tampak pada *cosplay*, kegiatan berdandan menyerupai tokoh fiksi. Ranny Rastati meneliti anak muda Muslim yang ber-cosplay dengan hijab dalam artikelnya di *Jurnal Masyarakat dan Budaya* tahun 2015 ([DOI 10.14203/jmb.v17i3.326](https://doi.org/10.14203/jmb.v17i3.326)). Para *cosplayer* itu menerima praktik ini selama mengikuti syariat, menghindari pose yang berlebihan, dan menghindari kontak dekat saat berfoto. Dengan kata lain, penggemar menyesuaikan daya tarik budaya itu dengan nilai yang mereka pegang.
+Pengolahan serupa tampak pada *cosplay*, kegiatan berdandan menyerupai tokoh fiksi. Ranny Rastati meneliti anak muda Muslim yang ber-cosplay dengan hijab dalam artikelnya di *Jurnal Masyarakat dan Budaya* tahun 2015. Para *cosplayer* itu menerima praktik ini selama mengikuti syariat, menghindari pose yang berlebihan, dan menghindari kontak dekat saat berfoto. Dengan kata lain, penggemar menyesuaikan daya tarik budaya itu dengan nilai yang mereka pegang.
 
 ### Menggambar untuk Penonton Negeri Lain
 
@@ -66669,7 +66795,7 @@ Sepanjang buku ini, manga dan anime tampil sebagai wajah Jepang di mata dunia. B
 
 ### Gaji Animator Antara yang Tertinggal
 
-Mulailah dari meja paling bawah. Animator antara (*douga*) menggambar bingkai-bingkai di antara gerakan kunci. Survei JAniCA tahun 2023, seperti dilaporkan [nippon.com](https://www.nippon.com/en/in-depth/d01174/), menemukan penghasilan rata-rata mereka 2,63 juta yen setahun. Rata-rata seluruh industri anime 4,56 juta yen, hampir sama dengan 4,60 juta yen untuk seluruh pegawai sektor swasta Jepang.
+Mulailah dari meja paling bawah. Animator antara (*douga*) menggambar bingkai-bingkai di antara gerakan kunci. Survei JAniCA tahun 2023 menemukan penghasilan rata-rata mereka 2,63 juta yen setahun. Rata-rata seluruh industri anime 4,56 juta yen, hampir sama dengan 4,60 juta yen untuk seluruh pegawai sektor swasta Jepang.
 
 Rata-rata industri yang tampak wajar itu menyembunyikan selisih yang lebar di bagian bawah. Animator antara dibayar jauh di bawah rata-rata industrinya sendiri.
 
@@ -66683,7 +66809,7 @@ Lalu ada upah per jam. Median upah per jam para responden 1.111 yen, sedikit di 
 
 ### Laporan Regulator Persaingan Usaha
 
-Keluhan semacam ini akhirnya sampai ke meja regulator. Pada 24 Desember 2025, [Komisi Perdagangan yang Adil Jepang](https://www.jftc.go.jp/en/pressreleases/yearly-2025/December/251224.html) (*Japan Fair Trade Commission*, JFTC) merilis laporan pencarian fakta tentang lingkungan transaksi para kreator di lokasi produksi film dan anime, lalu mengirimkannya kepada anggota komite produksi dan perusahaan produksi. JFTC menyatakan akan bertindak tegas atas pelanggaran Undang-Undang Antimonopoli, undang-undang transaksi usaha kecil dan menengah, serta undang-undang pekerja lepas.
+Keluhan semacam ini akhirnya sampai ke meja regulator. Pada 24 Desember 2025, Komisi Perdagangan yang Adil Jepang (*Japan Fair Trade Commission*, JFTC) merilis laporan pencarian fakta tentang lingkungan transaksi para kreator di lokasi produksi film dan anime, lalu mengirimkannya kepada anggota komite produksi dan perusahaan produksi. JFTC menyatakan akan bertindak tegas atas pelanggaran Undang-Undang Antimonopoli, undang-undang transaksi usaha kecil dan menengah, serta undang-undang pekerja lepas.
 
 Anime News Network melaporkan bahwa survei di balik laporan itu mencakup 130 perusahaan dan 165 pekerja lepas, dan 52,1 persen animator tidak puas dengan bayarannya. Keluhannya terdengar biasa sekaligus menyakitkan, seperti pembayaran yang terlambat atau dipotong, revisi yang tidak dibayar, dan kontrak yang syaratnya ditentukan sepihak. Ingat pula model komite produksi di bab 3, tempat studio animasi sering hanya menjadi anggota kecil, atau tidak menjadi anggota sama sekali.
 
@@ -66695,7 +66821,7 @@ Jepang juga tidak lagi sendirian di panggung ini. Korea mencatat ekspor konten t
 
 ### Gaya Gambar yang Ditiru Mesin
 
-Tantangan terbaru datang dari kecerdasan buatan. OpenAI meluncurkan Sora 2 pada 30 September 2025. Menteri Digital Masaaki Taira, seperti diberitakan *Japan Times*, menyatakan bahwa pemerintah meminta OpenAI beralih ke sistem *opt-in*, yaitu karya hanya dipakai bila pemiliknya mengizinkan, sekaligus membuat cara untuk membayar pemegang hak. Pada 27 Oktober 2025, CODA mengirim surat kepada OpenAI yang meminta agar konten milik anggotanya tidak dipakai untuk melatih model tanpa izin.
+Tantangan terbaru datang dari kecerdasan buatan. OpenAI meluncurkan Sora 2 pada 30 September 2025. Menteri Digital Masaaki Taira menyatakan bahwa pemerintah meminta OpenAI beralih ke sistem *opt-in*, yaitu karya hanya dipakai bila pemiliknya mengizinkan, sekaligus membuat cara untuk membayar pemegang hak. Pada 27 Oktober 2025, CODA mengirim surat kepada OpenAI yang meminta agar konten milik anggotanya tidak dipakai untuk melatih model tanpa izin.
 
 Persoalan ini berakar di tempat yang sama dengan soal upah tadi. Gaya visual yang dikenali dunia dibangun oleh tangan para animator. Bila mesin bisa menirunya tanpa izin dan tanpa bayaran, orang-orang yang paling sedikit dibayar kembali menjadi pihak yang paling dirugikan.
 
@@ -66714,104 +66840,151 @@ Jadi, lain kali episode favoritmu selesai, jangan buru-buru menutupnya. Biarkan 
 
 ## Referensi
 
-Halaman ini memuat 71 sumber yang menjadi dasar fakta, angka, dan tanggal di seluruh bab buku ini. Semua tautan diakses 15 Oktober 2026; tiga DOI jurnal dikutip dari metadatanya karena halaman penerbitnya terblokir.
+Daftar ini memuat semua sumber yang dipakai buku ini, disusun menurut abjad nama penulis atau lembaga, agar kamu mudah menelusuri asal setiap fakta. Berita tanpa nama penulis dicantumkan atas nama medianya, nama lembaga dan judul berbahasa Jepang ditulis seperti di halamannya dan ditaruh di akhir daftar, singkatan t.t. berarti halamannya tidak mencantumkan tahun, dan dua siaran pers Kementerian Luar Negeri Jepang serta halaman profil Elex Media merujuk salinan arsip di web.archive.org.
 
-### Teori Soft Power dan Kajian Akademik
+Academy of Motion Picture Arts and Sciences. (t.t.-a). *The 75th Academy Awards: 2003*. Oscars.org. [https://www.oscars.org/oscars/ceremonies/2003](https://www.oscars.org/oscars/ceremonies/2003)
 
-- [Nye, "Soft Power"](https://doi.org/10.2307/1148580). Joseph S. Nye Jr., 1990, Foreign Policy No. 80, artikel yang memperkenalkan konsep soft power.
-- [Nye, *Soft Power*](https://www.hachettebookgroup.com/titles/joseph-s-nye-jr/soft-power/9780786738960/). Halaman penerbit (PublicAffairs, 2004), definisi soft power.
-- [McGray, "Japan''s Gross National Cool"](https://doi.org/10.2307/3183487). Douglas McGray, 2002, Foreign Policy No. 130, tentang Jepang sebagai adidaya budaya.
-- [Iwabuchi, "Pop-culture diplomacy in Japan"](https://doi.org/10.1080/10286632.2015.1042469). Koichi Iwabuchi, 2015, International Journal of Cultural Policy 21(4), kritik atas diplomasi pop.
-- [Leonard, "Progress against the law"](https://doi.org/10.1177/1367877905055679). Sean Leonard, 2005, International Journal of Cultural Studies 8(3), tentang peran fansub.
+Academy of Motion Picture Arts and Sciences. (t.t.-b). *The 96th Academy Awards: 2024*. Oscars.org. [https://www.oscars.org/oscars/ceremonies/2024](https://www.oscars.org/oscars/ceremonies/2024)
 
-### Diplomasi Pop Kementerian Luar Negeri Jepang
+Aisyah, Y. (2026, 16 Mei). Event budaya pop Comic Frontier kembali digelar, hadirkan lebih dari 1.500 circle kreatif dari Indonesia hingga Jepang. *Ohayo Jepang Kompas.com*. [https://ohayojepang.kompas.com/read/5994/event-budaya-pop-comic-frontier-kembali-digelar-hadirkan-lebih-dari-1500-circle-kreatif-dari-indonesia-hingga-jepang?page=all](https://ohayojepang.kompas.com/read/5994/event-budaya-pop-comic-frontier-kembali-digelar-hadirkan-lebih-dari-1500-circle-kreatif-dari-indonesia-hingga-jepang?page=all)
 
-- [Pidato Taro Aso](https://www.mofa.go.jp/announce/fm/aso/speech0604-2.html). MOFA, 28 April 2006, budaya pop sebagai sekutu diplomasi.
-- [Doraemon Duta Anime](https://web.archive.org/web/20081218141326/http://www.mofa.go.jp/announce/announce/2008/3/0319-3.html). Siaran pers MOFA, 19 Maret 2008, salinan Internet Archive karena halaman aslinya sudah tidak ada.
-- [Japan International MANGA Award](https://www.mofa.go.jp/policy/culture/exchange/pop/manga/index.html). MOFA, penghargaan manga gagasan Taro Aso sejak 2007.
-- [Duta Kawaii](https://web.archive.org/web/20100226215741/http://www.mofa.go.jp/announce/event/2009/2/1188515_1152.html). Siaran pers MOFA, 25 Februari 2009, salinan Internet Archive karena halaman aslinya sudah tidak ada.
+Alverson, B. (2024, 16 Februari). Circana BookScan: Fastest growing manga series. *ICv2*. [https://icv2.com/articles/news/view/56250/circana-bookscan-fastest-growing-manga-series](https://icv2.com/articles/news/view/56250/circana-bookscan-fastest-growing-manga-series)
 
-### Kebijakan Cool Japan dan Dananya
+Asahi Shimbun. (2025, 17 Agustus). Kodansha to release Young Magazine manga edition in U.S. *The Asahi Shimbun*. [https://www.asahi.com/ajw/articles/15919944](https://www.asahi.com/ajw/articles/15919944)
 
-- [Promoting Cool Japan](https://www.japantimes.co.jp/opinion/2010/08/15/editorials/promoting-cool-japan/). Editorial Japan Times, 15 Agustus 2010, kantor industri kreatif METI.
-- [Cool Japan Fund](https://www.cj-fund.co.jp/en/about/cjfund.html). Profil resmi dana publik-swasta yang berdiri November 2013.
-- [Data Cool Japan Fund](https://www.nippon.com/en/japan-data/h02825/). nippon.com, 9 Juli 2026, modal dan kerugian dana itu.
-- [Laporan Board of Audit](https://report.jbaudit.go.jp/org/r06/YOUSEI2/2024-r06-Y2019-0.htm). Badan pemeriksa keuangan Jepang (Reiwa 6), kerugian Cool Japan Fund.
-- [Rencana pembubaran dana](https://mainichi.jp/english/articles/20260821/p2a/00m/0na/015000c). Mainichi, 21 Agustus 2026, mengutip sumber pemerintah.
-- [Strategi Cool Japan Baru](https://www.cao.go.jp/cool_japan/platform/activity/000117043.pdf). Slide Cabinet Office, 3 Oktober 2025, target pasar konten 2033.
-- [Lembaga pusat komando konten](https://www.yomiuri.co.jp/politics/20260623-GYT1T00156/). Yomiuri, 23 Juni 2026, lembaga ala KOCCA dan target investasi.
-- [Usulan Keidanren](https://www.keidanren.or.jp/policy/2026/053.html). Keidanren, 29 September 2026, anggaran konten tahun fiskal 2027.
-- [Program J-LOD](https://www.vipo.or.jp/project/j-lodr3/). VIPO, subsidi METI untuk lokalisasi konten ke luar negeri.
+Aso, T. (2006, 28 April). *A new look at cultural diplomacy: A call to Japan''s cultural practitioners* [Pidato di Digital Hollywood University]. Ministry of Foreign Affairs of Japan. [https://www.mofa.go.jp/announce/fm/aso/speech0604-2.html](https://www.mofa.go.jp/announce/fm/aso/speech0604-2.html)
 
-### Pasar Anime dan Layanan Streaming
+Association of Japanese Animations. (2026, 26 Maret). *Anime industry report 2025 summary*. 日本動画協会. [https://aja.gr.jp/download/air2025samary_en](https://aja.gr.jp/download/air2025samary_en)
 
-- [AJA Anime Industry Report 2025 Summary](https://aja.gr.jp/download/air2025samary_en). Association of Japanese Animations, Maret 2026, pasar anime 2024.
-- [Pasar anime 2023](https://www.screendaily.com/news/japanese-anime-industry-generated-record-22bn-in-2023-with-overseas-surpassing-local-takings/5198698.article). ScreenDaily, pasar luar negeri melampaui domestik.
-- [Pasar anime tembus 2 triliun yen](https://japan-forward.com/anime-market-tops-%C2%A52-trillion-mark-for-the-first-time/). Japan Forward, 22 April 2019, angka pasar 2012 sampai 2017.
-- [Akuisisi Crunchyroll](https://www.sonypictures.com/corp/press_releases/2021/0809/sonysfunimationglobalgroupcompletesacquisitionofcrunchyrollfromatt). Sony Pictures, 9 Agustus 2021, pembelian senilai 1,175 miliar dolar AS.
-- [Blog Sony](https://www.sony.com/en/SonyInfo/blog/2026/05/08/). Sony, 8 Mei 2026, 21 juta pelanggan berbayar Crunchyroll.
-- [Anime for Every Fan](https://about.netflix.com/en/news/anime-for-every-fan-fueling-new-era-global-fandom). Netflix, 7 Juli 2025, separuh lebih anggotanya menonton anime.
-- [Infinity Castle di Jepang](https://www.cartoonbrew.com/feature-film/demon-slayer-infinity-castle-japan-box-office-252106.html). Cartoon Brew, pendapatan film Demon Slayer di Jepang.
-- [Infinity Castle lewati 100 miliar yen](https://www.asahi.com/ajw/articles/16165306). Asahi AJW, 18 November 2025, rekor pendapatan global.
-- [Oscar 2003](https://www.oscars.org/oscars/ceremonies/2003). Academy, kemenangan Spirited Away.
-- [Oscar 2024](https://www.oscars.org/oscars/ceremonies/2024). Academy, kemenangan The Boy and the Heron.
+Astuti, T. A. (2013, 26 Agustus). Candy Candy, pelopor tren manga di Indonesia. *detikHot*. [https://hot.detik.com/art/d-2340596/candy-candy-pelopor-tren-manga-di-indonesia](https://hot.detik.com/art/d-2340596/candy-candy-pelopor-tren-manga-di-indonesia)
 
-### Manga, Penerbitan, dan Pembajakan
+Azizah, U. N. (2026, 8 Januari). Kapan Doraemon rilis? Ini sejarahnya hingga berhenti tayang di TV Indonesia. *detikJogja*. [https://www.detik.com/jogja/budaya/d-8297372/kapan-doraemon-rilis-ini-sejarahnya-hingga-berhenti-tayang-di-tv-indonesia](https://www.detik.com/jogja/budaya/d-8297372/kapan-doraemon-rilis-ini-sejarahnya-hingga-berhenti-tayang-di-tv-indonesia)
 
-- [Pasar komik 2025](https://shuppankagaku.com/wp/wp-content/uploads/2026/02/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B92602.pdf). Shuppan Kagaku Kenkyujo, Februari 2026, komik cetak dan digital Jepang.
-- [Langganan MANGA Plus](https://www.animenewsnetwork.com/news/2023-10-04/manga-plus-launches-new-subscription-service/.203091). Anime News Network, 4 Oktober 2023, pengguna aktif MANGA Plus.
-- [Shonen Jump+ dan MANGA Plus](https://www.asahi.com/ajw/articles/15919944). Asahi AJW, 17 Agustus 2025, pembaca dan judul MANGA Plus.
-- [Penjualan komik 2021](https://icv2.com/articles/markets/view/51531/comics-graphic-novel-sales-grew-over-60-2021). ICv2, penjualan AS dan Kanada naik lebih dari 60 persen.
-- [Manga tercepat tumbuh](https://icv2.com/articles/news/view/56250/circana-bookscan-fastest-growing-manga-series). ICv2, data Circana BookScan 2023.
-- [Porsi manga di AS](https://www.animenewsnetwork.com/news/2024-09-14/circana-executive-manga-other-east-asian-style-comics-made-up-largest-share-of-graphic-novel-sales-/.215460). Anime News Network, 14 September 2024, pangsa 40 persen.
-- [Manga di Prancis 2023](https://nielseniq.com/global/fr/news-center/2024/ventes-de-bande-dessinees-et-mangas-en-france-2023/). NielsenIQ, 39,6 juta eksemplar manga terjual.
-- [Kerugian pembajakan 2022](https://internet.watch.impress.co.jp/docs/news/1497478.html). Internet Watch, estimasi CODA dan PwC.
-- [Kerugian pembajakan 2025](https://www.meti.go.jp/english/press/2026/0126_001.html). METI dan CODA, 26 Januari 2026, sekitar 5,7 triliun yen.
-- [Vonis Manga-mura](https://www.animenewsnetwork.com/news/2021-06-02/fukuoka-court-hands-guilty-sentence-to-mangamura-piracy-site-administrator/.173502). Anime News Network, 2 Juni 2021, hukuman pengadilan Fukuoka.
-- [Ganti rugi Manga-mura](https://www.japantimes.co.jp/news/2024/04/18/japan/crime-legal/manga-mura-copyright-ruling/). Japan Times, 18 April 2024, ganti rugi 1,7 miliar yen.
-- [Rekor One Piece](https://www.guinnessworldrecords.com/world-records/118397-most-copies-published-by-a-single-author-for-the-same-comic-book-series). Guinness World Records, jumlah terbitan karya Eiichiro Oda.
-- [Webtoon Korea](https://www.japantimes.co.jp/news/2019/05/05/business/tech/south-koreas-booming-webtoons-put-japans-print-manga-notice/). Japan Times, 5 Mei 2019, pembaca muda beralih ke aplikasi.
-- [Dragon Ball](https://corp.toei-anim.co.jp/en/press/press-220615.html). Toei Animation, Juni 2022, 260 juta eksemplar manga.
-- [NARUTO](https://naruto-official.com/news/01_1257). Situs resmi NARUTO, 3 Oktober 2022, lebih dari 250 juta eksemplar.
+Beattie, E. (2025, 16 Oktober). Japan''s government asks OpenAI to seek permission amid Sora 2 copyright concerns. *The Japan Times*. [https://www.japantimes.co.jp/business/2025/10/16/companies/japan-opt-in-model-sora2/](https://www.japantimes.co.jp/business/2025/10/16/companies/japan-opt-in-model-sora2/)
 
-### Sejarah dan Model Industri Anime
+Belinda, Y. (2025, 18 Juni). Southeast Asia animates the future of anime. *Animenomics*. [https://news.animenomics.com/p/southeast-asia-animates-the-future-of-anime](https://news.animenomics.com/p/southeast-asia-animates-the-future-of-anime)
 
-- [Anime Tetsuwan Atom](https://tezukaosamu.net/en/anime/30.html). Tezuka Productions, serial TV 1963-1966 dengan 193 episode.
-- [Linimasa Tezuka 1960-an](https://tezukaosamu.net/en/about/1960.html). Tezuka Productions, siaran di AS mulai September 1963.
-- [Wawancara Fred Ladd](https://www.awn.com/mag/issue1.5/articles/deneroffladd1.5.html). Animation World Magazine, versi Inggris Astro Boy untuk NBC Enterprises.
-- [Steinberg, *Anime''s Media Mix*](https://www.upress.umn.edu/9780816675500/animes-media-mix/). University of Minnesota Press, 2012, konsep media mix.
-- [Komite produksi anime](https://blog.sakugabooru.com/2017/05/02/what-is-an-animes-production-committee/). Sakuga Blog, 2 Mei 2017, model pembiayaan bersama.
-- [Fitur Akira](https://features.japantimes.co.jp/akira-new/). Japan Times, 2018, rilis Akira dan jalannya ke Barat.
-- [30 tahun Akira](https://www.bfi.org.uk/features/30-years-akira-teenage-kicks-anime-style). BFI, 16 Juli 2018, pengaruh Akira di Jepang dan Barat.
-- [Sejarah Pokémon](https://corporate.pokemon.co.jp/en/aboutus/history/). The Pokémon Company, tonggak anime, film, dan gim.
+CNBC Indonesia. (2025, 16 Desember). Nomor 2, minat warga RI ke bahasa Jepang terbesar dunia. *CNBC Indonesia*. [https://www.cnbcindonesia.com/lifestyle/20251216171114-33-694783/nomor-2-minat-warga-ri-ke-bahasa-jepang-terbesar-dunia](https://www.cnbcindonesia.com/lifestyle/20251216171114-33-694783/nomor-2-minat-warga-ri-ke-bahasa-jepang-terbesar-dunia)
 
-### Jejak di Indonesia
+Content Overseas Distribution Association. (2025, 28 Oktober). *CODA issues written request to OpenAI regarding Sora 2*. CODA. [https://coda-cj.jp/en/news/817/](https://coda-cj.jp/en/news/817/)
 
-- [Doraemon di TV Indonesia](https://www.detik.com/jogja/budaya/d-8297372/kapan-doraemon-rilis-ini-sejarahnya-hingga-berhenti-tayang-di-tv-indonesia). detikJogja, 8 Januari 2026, Doraemon di RCTI sejak 1990.
-- [Elex Media Komputindo](https://www.elexmedia.id/about-us). Profil resmi Elex, yang mengaku pelopor komik Jepang.
-- [Candy Candy pelopor manga](https://hot.detik.com/art/d-2340596/candy-candy-pelopor-tren-manga-di-indonesia). detikHot, 26 Agustus 2013, lisensi Candy Candy oleh Elex pada 1991.
-- [Minat bahasa Jepang](https://www.cnbcindonesia.com/lifestyle/20251216171114-33-694783/nomor-2-minat-warga-ri-ke-bahasa-jepang-terbesar-dunia). CNBC Indonesia, 16 Desember 2025, Indonesia di posisi kedua dunia.
-- [Comic Frontier 22](https://ohayojepang.kompas.com/read/5994/event-budaya-pop-comic-frontier-kembali-digelar-hadirkan-lebih-dari-1500-circle-kreatif-dari-indonesia-hingga-jepang?page=all). Kompas Ohayo Jepang, 16 Mei 2026, lebih dari 1.500 circle.
-- [Rilis JNTO](https://www.jnto.go.jp/news/_files/20260121_1615.pdf). JNTO, 21 Januari 2026, wisatawan Indonesia ke Jepang 2024 dan 2025.
-- [Rastati, "Dari Soft Power Jepang hingga Hijab Cosplay"](https://doi.org/10.14203/jmb.v17i3.326). Ranny Rastati, 2015, Jurnal Masyarakat dan Budaya 17(3), tentang cosplayer Muslim.
-- [Animator Asia Tenggara](https://news.animenomics.com/p/southeast-asia-animates-the-future-of-anime). Animenomics, 18 Juni 2025, animator dan studio Indonesia.
+Cool Japan Fund. (t.t.). *What is Cool Japan Fund?* Cool Japan Fund Inc. [https://www.cj-fund.co.jp/en/about/cjfund.html](https://www.cj-fund.co.jp/en/about/cjfund.html)
 
-### Tenaga Kerja, Pariwisata, dan Isu Baru
+Deneroff, H. (1996). Fred Ladd: An interview. *Animation World Magazine*, Issue 1.5. Animation World Network. [https://www.awn.com/mag/issue1.5/articles/deneroffladd1.5.html](https://www.awn.com/mag/issue1.5/articles/deneroffladd1.5.html)
 
-- [Upah animator](https://www.nippon.com/en/in-depth/d01174/). nippon.com, 30 Oktober 2025, survei JAniCA 2023.
-- [Survei NAFCA](https://animehunch.com/nafcas-2024-survey-shows-anime-industry-staff-are-still-overworked-underpaid/). Animehunch, 28 Maret 2024, jam kerja panjang dan upah rendah.
-- [Laporan JFTC](https://www.jftc.go.jp/en/pressreleases/yearly-2025/December/251224.html). Komisi Perdagangan yang Adil Jepang, 24 Desember 2025, kontrak kreator anime.
-- [Ringkasan laporan JFTC](https://www.animenewsnetwork.com/news/2026-01-17/japan-fair-trade-commission-releases-report-highlighting-transactional-contractual-issues-in-anime-/.232739). Anime News Network, 17 Januari 2026, ketidakpuasan animator soal bayaran.
-- [Kamera AI Kamakura](https://www.asahi.com/ajw/articles/16224812). Asahi AJW, 29 Desember 2025, kepadatan turis Slam Dunk.
-- [88 Tempat Anime Jepang](https://www.travelvoice.jp/20170826-95799). Travel Voice, 26 Agustus 2017, daftar pertama Anime Tourism Association.
-- [Wisatawan 2025](https://www.nippon.com/en/japan-data/h02673/). nippon.com, 23 Januari 2026, 42,7 juta pengunjung ke Jepang.
-- [Ghibli Park](https://ghibli-park.jp/en/). Situs resmi, dibuka 1 November 2022 di Aichi.
-- [Nintendo Museum](https://museum.nintendo.com/en/). Situs resmi, dibuka 2 Oktober 2024 di Uji.
-- [Ekspor konten Korea](https://www.koreaherald.com/article/10684195). Korea Herald, 27 Februari 2026, rekor 14,08 miliar dolar AS.
-- [Opt-in untuk Sora 2](https://www.japantimes.co.jp/business/2025/10/16/companies/japan-opt-in-model-sora2/). Japan Times, 16 Oktober 2025, permintaan pemerintah kepada OpenAI.
-- [Surat CODA ke OpenAI](https://coda-cj.jp/en/news/817/). CODA, 28 Oktober 2025, minta konten tak dipakai melatih AI.',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+Elex Media Komputindo. (t.t.). *About us*. Elex Media Komputindo; Internet Archive. [https://web.archive.org/web/20261002104935/https://elexmedia.id/about-us](https://web.archive.org/web/20261002104935/https://elexmedia.id/about-us)
+
+Ghibli Park. (t.t.). *Ghibli Park* [Situs resmi]. Ghibli Park. [https://ghibli-park.jp/en/](https://ghibli-park.jp/en/)
+
+Griepp, M. (2022, 30 Juni). Comics and graphic novel sales grew over 60% in 2021. *ICv2*. [https://icv2.com/articles/markets/view/51531/comics-graphic-novel-sales-grew-over-60-2021](https://icv2.com/articles/markets/view/51531/comics-graphic-novel-sales-grew-over-60-2021)
+
+Guinness World Records. (2022, 4 Agustus). *Most copies published for the same comic book series by a single author*. Guinness World Records. [https://www.guinnessworldrecords.com/world-records/118397-most-copies-published-by-a-single-author-for-the-same-comic-book-series](https://www.guinnessworldrecords.com/world-records/118397-most-copies-published-by-a-single-author-for-the-same-comic-book-series)
+
+Hodgkins, C. (2024, 15 September). Circana executive: Manga, other ''East Asian style comics'' made up largest share of graphic novel sales from July 2023-June 2024. *Anime News Network*. [https://www.animenewsnetwork.com/news/2024-09-14/circana-executive-manga-other-east-asian-style-comics-made-up-largest-share-of-graphic-novel-sales-/.215460](https://www.animenewsnetwork.com/news/2024-09-14/circana-executive-manga-other-east-asian-style-comics-made-up-largest-share-of-graphic-novel-sales-/.215460)
+
+Hodgkins, C. (2026, 17 Januari). Japan Fair Trade Commission releases report highlighting transactional, contractual issues in anime industry. *Anime News Network*. [https://www.animenewsnetwork.com/news/2026-01-17/japan-fair-trade-commission-releases-report-highlighting-transactional-contractual-issues-in-anime-/.232739](https://www.animenewsnetwork.com/news/2026-01-17/japan-fair-trade-commission-releases-report-highlighting-transactional-contractual-issues-in-anime-/.232739)
+
+Honma, E. (2019, 22 April). Anime market tops ¥2-trillion mark for the first time. *Japan Forward*. [https://japan-forward.com/anime-market-tops-%C2%A52-trillion-mark-for-the-first-time/](https://japan-forward.com/anime-market-tops-%C2%A52-trillion-mark-for-the-first-time/)
+
+Hwang, D.-h. (2026, 27 Februari). What drove South Korea''s record content exports in 2024? *The Korea Herald*. [https://www.koreaherald.com/article/10684195](https://www.koreaherald.com/article/10684195)
+
+INTERNET Watch. (2023, 1 Mei). 2022年の日本コンテンツの海賊版被害額、3年前の5倍となる2兆円前後と推計～CODA発表. *INTERNET Watch*. [https://internet.watch.impress.co.jp/docs/news/1497478.html](https://internet.watch.impress.co.jp/docs/news/1497478.html)
+
+Iwabuchi, K. (2015). Pop-culture diplomacy in Japan: Soft power, nation branding and the question of ''international cultural exchange''. *International Journal of Cultural Policy, 21*(4), 419-432. [https://doi.org/10.1080/10286632.2015.1042469](https://doi.org/10.1080/10286632.2015.1042469)
+
+Japan Fair Trade Commission. (2025, 24 Desember). *Report on the fact-finding survey on the trading environment for creators at film and anime production sites* [Siaran pers]. Japan Fair Trade Commission. [https://www.jftc.go.jp/en/pressreleases/yearly-2025/December/251224.html](https://www.jftc.go.jp/en/pressreleases/yearly-2025/December/251224.html)
+
+Japan National Tourism Organization. (2026, 21 Januari). *訪日外客数（2025年12月推計値）* [Siaran pers]. JNTO. [https://www.jnto.go.jp/news/_files/20260121_1615.pdf](https://www.jnto.go.jp/news/_files/20260121_1615.pdf)
+
+Japan Times. (2010, 15 Agustus). Promoting ''Cool Japan'' [Editorial]. *The Japan Times*. [https://www.japantimes.co.jp/opinion/2010/08/15/editorials/promoting-cool-japan/](https://www.japantimes.co.jp/opinion/2010/08/15/editorials/promoting-cool-japan/)
+
+Kaneko, K. (2024, 18 April). Manga piracy website operator ordered to pay ¥1.7 billion to publishers. *The Japan Times*. [https://www.japantimes.co.jp/news/2024/04/18/japan/crime-legal/manga-mura-copyright-ruling/](https://www.japantimes.co.jp/news/2024/04/18/japan/crime-legal/manga-mura-copyright-ruling/)
+
+Keidanren. (2026, 29 September). *緊急提言：一元的なコンテンツ支援機関の設置を求める*. 日本経済団体連合会. [https://www.keidanren.or.jp/policy/2026/053.html](https://www.keidanren.or.jp/policy/2026/053.html)
+
+kViN. (2017, 2 Mei). What is an anime''s production committee? *Sakuga Blog*. [https://blog.sakugabooru.com/2017/05/02/what-is-an-animes-production-committee/](https://blog.sakugabooru.com/2017/05/02/what-is-an-animes-production-committee/)
+
+Lang, J. (2025, 18 Agustus). Demon Slayer''s ''Infinity Castle'' breaks Japan box office records. *Cartoon Brew*. [https://www.cartoonbrew.com/feature-film/demon-slayer-infinity-castle-japan-box-office-252106.html](https://www.cartoonbrew.com/feature-film/demon-slayer-infinity-castle-japan-box-office-252106.html)
+
+Leonard, S. (2005). Progress against the law. *International Journal of Cultural Studies, 8*(3), 281-305. [https://doi.org/10.1177/1367877905055679](https://doi.org/10.1177/1367877905055679)
+
+Mainichi. (2026, 21 Agustus). Gov''t to dissolve Cool Japan Fund after heavy losses of $340 million. *The Mainichi*. [https://mainichi.jp/english/articles/20260821/p2a/00m/0na/015000c](https://mainichi.jp/english/articles/20260821/p2a/00m/0na/015000c)
+
+Mateo, A. (2023, 4 Oktober). Manga Plus launches new subscription service. *Anime News Network*. [https://www.animenewsnetwork.com/news/2023-10-04/manga-plus-launches-new-subscription-service/.203091](https://www.animenewsnetwork.com/news/2023-10-04/manga-plus-launches-new-subscription-service/.203091)
+
+Matsunaga, S. (2025, 30 Oktober). Labor challenges in Japan''s anime industry: In search of equity and sustainability. *Nippon.com*. [https://www.nippon.com/en/in-depth/d01174/](https://www.nippon.com/en/in-depth/d01174/)
+
+McGray, D. (2002). Japan''s gross national cool. *Foreign Policy*, (130), 44. [https://doi.org/10.2307/3183487](https://doi.org/10.2307/3183487)
+
+Ministry of Economy, Trade and Industry. (2026, 26 Januari). *Results of the survey on losses from online piracy of Japan-origin content compiled* [Siaran pers bersama CODA]. METI. [https://www.meti.go.jp/english/press/2026/0126_001.html](https://www.meti.go.jp/english/press/2026/0126_001.html)
+
+Ministry of Foreign Affairs of Japan. (2008, 19 Maret). *Inauguration ceremony of Anime Ambassador* [Siaran pers]. Internet Archive. [https://web.archive.org/web/20081218141326/http://www.mofa.go.jp/announce/announce/2008/3/0319-3.html](https://web.archive.org/web/20081218141326/http://www.mofa.go.jp/announce/announce/2008/3/0319-3.html)
+
+Ministry of Foreign Affairs of Japan. (2009, 25 Februari). *Commission of Trend Communicator of Japanese Pop Culture in the Field of Fashion* [Siaran pers]. Internet Archive. [https://web.archive.org/web/20100226215741/http://www.mofa.go.jp/announce/event/2009/2/1188515_1152.html](https://web.archive.org/web/20100226215741/http://www.mofa.go.jp/announce/event/2009/2/1188515_1152.html)
+
+Ministry of Foreign Affairs of Japan. (2026, 15 April). *Japan International MANGA Award*. Ministry of Foreign Affairs of Japan. [https://www.mofa.go.jp/policy/culture/exchange/pop/manga/index.html](https://www.mofa.go.jp/policy/culture/exchange/pop/manga/index.html)
+
+Murakami, J. (2025, 29 Desember). AI cameras monitor crowds, vehicles at ''Slam Dunk'' sites. *The Asahi Shimbun*. [https://www.asahi.com/ajw/articles/16224812](https://www.asahi.com/ajw/articles/16224812)
+
+NARUTO OFFICIAL SITE. (2022, 3 Oktober). *忍界のすべてがここに！「NARUTO OFFICIAL SITE」オープン！* NARUTO OFFICIAL SITE. [https://naruto-official.com/news/01_1257](https://naruto-official.com/news/01_1257)
+
+Nair, R. (2024, 28 Maret). NAFCA''s 2024 survey shows anime industry staff are still overworked & underpaid. *Animehunch*. [https://animehunch.com/nafcas-2024-survey-shows-anime-industry-staff-are-still-overworked-underpaid/](https://animehunch.com/nafcas-2024-survey-shows-anime-industry-staff-are-still-overworked-underpaid/)
+
+Netflix. (2025, 7 Juli). *Anime for every fan: Fueling a new era of global storytelling*. About Netflix. [https://about.netflix.com/en/news/anime-for-every-fan-fueling-new-era-global-fandom](https://about.netflix.com/en/news/anime-for-every-fan-fueling-new-era-global-fandom)
+
+NielsenIQ. (2024, 25 Januari). *Ventes de bande-dessinées et mangas en France 2023*. NIQ. [https://nielseniq.com/global/fr/news-center/2024/ventes-de-bande-dessinees-et-mangas-en-france-2023/](https://nielseniq.com/global/fr/news-center/2024/ventes-de-bande-dessinees-et-mangas-en-france-2023/)
+
+Nintendo. (t.t.). *Nintendo Museum* [Situs resmi]. Nintendo. [https://museum.nintendo.com/en/](https://museum.nintendo.com/en/)
+
+Nippon.com. (2026a, 9 Juli). End of the line for Cool Japan Fund? *Nippon.com*. [https://www.nippon.com/en/japan-data/h02825/](https://www.nippon.com/en/japan-data/h02825/)
+
+Nippon.com. (2026b, 23 Januari). Japan welcomes record 42.7 million international visitors in 2025. *Nippon.com*. [https://www.nippon.com/en/japan-data/h02673/](https://www.nippon.com/en/japan-data/h02673/)
+
+Nye, J. S. (1990). Soft power. *Foreign Policy*, (80), 153. [https://doi.org/10.2307/1148580](https://doi.org/10.2307/1148580)
+
+Nye, J. S., Jr. (2009). *Soft power* [E-book]. PublicAffairs; Hachette Book Group. [https://www.hachettebookgroup.com/titles/joseph-s-nye-jr/soft-power/9780786738960/](https://www.hachettebookgroup.com/titles/joseph-s-nye-jr/soft-power/9780786738960/)
+
+Osaki, T. (2019, 5 Mei). South Korea''s booming ''webtoons'' put Japan''s print manga on notice. *The Japan Times*. [https://www.japantimes.co.jp/news/2019/05/05/business/tech/south-koreas-booming-webtoons-put-japans-print-manga-notice/](https://www.japantimes.co.jp/news/2019/05/05/business/tech/south-koreas-booming-webtoons-put-japans-print-manga-notice/)
+
+Pineda, R. A. (2021, 2 Juni). Fukuoka court hands guilty sentence to Mangamura piracy site administrator. *Anime News Network*. [https://www.animenewsnetwork.com/news/2021-06-02/fukuoka-court-hands-guilty-sentence-to-mangamura-piracy-site-administrator/.173502](https://www.animenewsnetwork.com/news/2021-06-02/fukuoka-court-hands-guilty-sentence-to-mangamura-piracy-site-administrator/.173502)
+
+Pokémon Company. (t.t.). *History*. The Pokémon Company. [https://corporate.pokemon.co.jp/en/aboutus/history/](https://corporate.pokemon.co.jp/en/aboutus/history/)
+
+Rastati, R. (2015). Dari soft power Jepang hingga hijab cosplay. *Jurnal Masyarakat dan Budaya, 17*(3), 371-388. [https://ejournal.brin.go.id/jmb/article/view/8760](https://ejournal.brin.go.id/jmb/article/view/8760)
+
+Schley, M. (2018, 11 Juli). *Akira: Looking back at the future*. The Japan Times. [https://features.japantimes.co.jp/akira-new/](https://features.japantimes.co.jp/akira-new/)
+
+Schley, M. (2024, 31 Oktober). Japanese anime industry generated record $22bn in 2023 with overseas surpassing local takings. *Screen*. [https://www.screendaily.com/news/japanese-anime-industry-generated-record-22bn-in-2023-with-overseas-surpassing-local-takings/5198698.article](https://www.screendaily.com/news/japanese-anime-industry-generated-record-22bn-in-2023-with-overseas-surpassing-local-takings/5198698.article)
+
+Sony Group Corporation. (2026, 8 Mei). *Sony Group corporate strategy 2026: Driving further growth by focusing on entertainment and expanding creativity through AI*. Sony Group Portal. [https://www.sony.com/en/SonyInfo/blog/2026/05/08/](https://www.sony.com/en/SonyInfo/blog/2026/05/08/)
+
+Sony Pictures Entertainment. (2021, 9 Agustus). *Sony''s Funimation Global Group completes acquisition of Crunchyroll from AT&T* [Siaran pers]. Sony Pictures Entertainment. [https://www.sonypictures.com/corp/press_releases/2021/0809/sonysfunimationglobalgroupcompletesacquisitionofcrunchyrollfromatt](https://www.sonypictures.com/corp/press_releases/2021/0809/sonysfunimationglobalgroupcompletesacquisitionofcrunchyrollfromatt)
+
+Steinberg, M. (2012). *Anime''s media mix: Franchising toys and characters in Japan*. University of Minnesota Press. [https://www.upress.umn.edu/9780816675500/animes-media-mix/](https://www.upress.umn.edu/9780816675500/animes-media-mix/)
+
+Terui, T. (2025, 18 November). Latest ''Demon Slayer'' movie earnings exceed 100 billion yen. *The Asahi Shimbun*. [https://www.asahi.com/ajw/articles/16165306](https://www.asahi.com/ajw/articles/16165306)
+
+Tezuka Productions. (t.t.-a). *1960s: History*. Tezuka Osamu Official. [https://tezukaosamu.net/en/about/1960.html](https://tezukaosamu.net/en/about/1960.html)
+
+Tezuka Productions. (t.t.-b). *Astro Boy: Animation*. Tezuka Osamu Official. [https://tezukaosamu.net/en/anime/30.html](https://tezukaosamu.net/en/anime/30.html)
+
+Toei Animation. (2022, 15 Juni). *Dragon Ball Super: Super Hero global theatrical release dates* [Siaran pers]. Toei Animation. [https://corp.toei-anim.co.jp/en/press/press-220615.html](https://corp.toei-anim.co.jp/en/press/press-220615.html)
+
+VIPO. (t.t.). *コンテンツ海外展開促進・基盤強化事業費補助金（J-LOD）*. 映像産業振興機構. [https://www.vipo.or.jp/project/j-lodr3/](https://www.vipo.or.jp/project/j-lodr3/)
+
+Walsh, J. (2018, 16 Juli). *30 years of Akira: Teenage kicks, anime-style*. BFI. [https://www.bfi.org.uk/features/30-years-akira-teenage-kicks-anime-style](https://www.bfi.org.uk/features/30-years-akira-teenage-kicks-anime-style)
+
+会計検査院. (2025, Mei). *官民ファンドにおける業務運営の状況に関する会計検査の結果について: 第2 検査の結果*. 会計検査院. [https://report.jbaudit.go.jp/org/r06/YOUSEI2/2024-r06-Y2019-0.htm](https://report.jbaudit.go.jp/org/r06/YOUSEI2/2024-r06-Y2019-0.htm)
+
+全国出版協会・出版科学研究所. (2026). *【速報】2025年コミック市場は1.7％減の6,925億円* [Siaran pers]. 出版科学研究所. [https://shuppankagaku.com/wp/wp-content/uploads/2026/02/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B92602.pdf](https://shuppankagaku.com/wp/wp-content/uploads/2026/02/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B92602.pdf)
+
+内閣府知的財産戦略推進事務局. (2025, 3 Oktober). *新たなクールジャパン戦略の推進* [Slide presentasi]. 内閣府. [https://www.cao.go.jp/cool_japan/platform/activity/000117043.pdf](https://www.cao.go.jp/cool_japan/platform/activity/000117043.pdf)
+
+読売新聞オンライン. (2026, 23 Juni). ゲームやアニメなどコンテンツ産業の海外展開支援、司令塔の法人設立へ…日本の「勝ち筋」に官民の叡智結集. *読売新聞*. [https://www.yomiuri.co.jp/politics/20260623-GYT1T00156/](https://www.yomiuri.co.jp/politics/20260623-GYT1T00156/)
+
+トラベルボイス. (2017, 26 Agustus). 訪れてみたい「アニメ聖地」を選出、「君の名は。」や「釣りキチ三平」などで全国88か所: アニメツーリズム協会. *トラベルボイス*. [https://www.travelvoice.jp/20170826-95799](https://www.travelvoice.jp/20170826-95799)',
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -68155,8 +68328,8 @@ Wallace, J. M., & Hobbs, P. V. (2006). [*Atmospheric Science: An Introductory Su
 World Meteorological Organization. (2017). [*International Cloud Atlas: Manual on the Observation of Clouds and Other Meteors*](https://www.wmocloudatlas.org/) (WMO-No. 407). World Meteorological Organization. https://www.wmocloudatlas.org/
 
 World Meteorological Organization. (2018). [*Guide to Instruments and Methods of Observation*](https://community.wmo.int/en/activity-areas/imop/cimo-guide) (WMO-No. 8). World Meteorological Organization. https://community.wmo.int/en/activity-areas/imop/cimo-guide',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -68908,8 +69081,8 @@ Sone, T., Nakaya, N., Ohmori, K., Shimazu, T., Higashiguchi, M., Kakizaki, M., K
 Steger, M. F., Frazier, P., Oishi, S., & Kaler, M. (2006). The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. *Journal of Counseling Psychology, 53*(1), 80–93. [https://doi.org/10.1037/0022-0167.53.1.80](https://doi.org/10.1037/0022-0167.53.1.80)
 
 Winn, M. (2014, May 14). What is your ikigai? *The View Inside Me*. [https://web.archive.org/web/20141207231700/http://theviewinside.me/what-is-your-ikigai/](https://web.archive.org/web/20141207231700/http://theviewinside.me/what-is-your-ikigai/)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -70151,8 +70324,8 @@ Masten, A. S. (2001). Ordinary magic: Resilience processes in development. *Amer
 
 Rutter, M. (1985). Resilience in the face of adversity: Protective factors and resistance to psychiatric disorder. *The British Journal of Psychiatry*, *147*(6), 598–611. [https://doi.org/10.1192/bjp.147.6.598](https://doi.org/10.1192/bjp.147.6.598)
 > Salah satu penelitian perintis yang meneliti faktor pelindung (*protective factors*) dan mekanisme individu dalam menangkal dampak negatif stresor ekstrem terhadap kesehatan jiwa.',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -70882,8 +71055,8 @@ Treacy, M., & Wiersema, F. (1993). Customer intimacy and other value disciplines
 Wikipedia. (t.t.). *Return on investment*. Wikipedia. [https://en.wikipedia.org/wiki/Return_on_investment](https://en.wikipedia.org/wiki/Return_on_investment)
 
 William Bridges Associates. (t.t.). *Bridges transition model*. William Bridges Associates. [https://wmbridges.com/about/what-is-transition](https://wmbridges.com/about/what-is-transition)',
-  '2026-12-04T10:06:40.314Z',
-  '2026-12-04T10:06:40.314Z'
+  '2026-12-04T11:19:09.544Z',
+  '2026-12-04T11:19:09.544Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
