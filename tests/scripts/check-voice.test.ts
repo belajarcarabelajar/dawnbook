@@ -507,7 +507,6 @@ describe("citation caps (GEMINI.md section 29, owner 2026-12-04): links only in 
 
   test("the grandfather set is the one measured on 2026-12-04", () => {
     expect([...(voiceModule.CITATION_GRANDFATHERED ?? [])].sort()).toEqual([
-      "etimologi-dan-derivasi-anthropos",
       "gegar-budaya",
       "human-capital-theory",
       "kenapa-kita-suka-menunda-nunda",
