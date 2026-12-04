@@ -1278,8 +1278,8 @@ Nurhikmah, N. (2024). Educational management functions: Planning, organizing, ac
 Robbins, S. P., & Coulter, M. (2021). *Management* (edisi ke-15). Pearson. [https://www.pearson.com/nl/en_NL/higher-education/subject-catalogue/business-and-management/Management-15e-Robbins-Coulter.html](https://www.pearson.com/nl/en_NL/higher-education/subject-catalogue/business-and-management/Management-15e-Robbins-Coulter.html)
 
 Terry, G. R. (1972). *Principles of management* (edisi ke-6). Richard D. Irwin. [https://openlibrary.org/books/OL13797349M](https://openlibrary.org/books/OL13797349M)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -2419,8 +2419,8 @@ Sudaryat, Y., & Kuswari, U. (2021). Dinamika Perubahan Nilai Rasa Bahasa: Analis
 Traugott, E. C., & Dasher, R. B. (2001). *Regularity in Semantic Change*. Cambridge University Press. [https://doi.org/10.1017/CBO9780511486500](https://doi.org/10.1017/CBO9780511486500)
 
 Ullmann, S. (1962). *Semantics: An Introduction to the Science of Meaning*. Basil Blackwell. [https://books.google.com/books/about/Semantics.html?id=VcWkO7XZ250C](https://books.google.com/books/about/Semantics.html?id=VcWkO7XZ250C)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -4012,8 +4012,8 @@ Daftar pustaka berikut memuat buku teks kanonikal, monograf ilmiah, laporan tekn
 - Jacobs, E. N., Ward, K. E., & Pinkerton, R. M. (1933). [The Characteristics of 78 Related Airfoil Sections from Tests in the Variable-Density Wind Tunnel](https://ntrs.nasa.gov/citations/19930091108) (NACA Report No. 460). National Advisory Committee for Aeronautics.
 - Theodorsen, T. (1932). [Theory of Wing Sections of Arbitrary Shape](https://ntrs.nasa.gov/citations/19930091485) (NACA Report No. 411). National Advisory Committee for Aeronautics.
 - Whitcomb, R. T. (1976). [A Design Approach and Selected Wind-Tunnel Results at High Subsonic Speeds for Wing-Tip Mounted Winglets](https://ntrs.nasa.gov/citations/19760019075) (NASA Technical Note No. D-8260). National Aeronautics and Space Administration.',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -4974,8 +4974,8 @@ Kraut, R. (2018). Aristotle''s ethics. Dalam E. N. Zalta (Ed.), *The Stanford En
 MacIntyre, A. (2007). *After virtue: A study in moral theory* (3rd ed.). University of Notre Dame Press. <https://undpress.nd.edu/9780268035044/after-virtue/>
 
 Nussbaum, M. C. (1988). Non-relative virtues: An Aristotelian approach. *Midwest Studies in Philosophy*, 13, 32-53. [https://doi.org/10.1111/j.1475-4975.1988.tb00111.x](https://doi.org/10.1111/j.1475-4975.1988.tb00111.x)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -5695,8 +5695,8 @@ Setiap entri di bawah ini tertaut ke DOI atau halaman penerbitnya, jadi kamu bis
 
 - Pychyl, T. A. (2013). [*Solving the procrastination puzzle: A concise guide to strategies for change*](https://www.penguinrandomhouse.com/books/315695/solving-the-procrastination-puzzle-by-timothy-a-pychyl/). Tarcher/Penguin.
 - Sirois, F. M., & Pychyl, T. A. (Eds.). (2016). [*Procrastination, health, and well-being*](https://shop.elsevier.com/books/procrastination-health-and-well-being/sirois/978-0-12-802862-9). Elsevier.',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -6964,8 +6964,8 @@ Berikut adalah daftar literatur ilmiah dan buku referensi yang menjadi landasan 
 * Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one''s own incompetence lead to inflated self-assessments. *Journal of Personality and Social Psychology*, 77(6), 1121–1134. [https://doi.org/10.1037/0022-3514.77.6.1121](https://doi.org/10.1037/0022-3514.77.6.1121)
 * Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. *Review of General Psychology*, 2(2), 175–220. [https://doi.org/10.1037/1089-2680.2.2.175](https://doi.org/10.1037/1089-2680.2.2.175)
 * Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science*, 185(4157), 1124–1131. [https://doi.org/10.1126/science.185.4157.1124](https://doi.org/10.1126/science.185.4157.1124)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -7911,8 +7911,8 @@ Kim, Y. (Ed.). (2013). *The Korean wave: Korean media go global*. Routledge. [ht
 Ryoo, W. (2009). Globalization, or transnationalization? A critical approach to the Korean wave. *Asian Journal of Communication*, 19(2), 137-151. [https://doi.org/10.1080/01292980902826427](https://doi.org/10.1080/01292980902826427)
 
 Shim, D. (2006). Hybridity and the rise of Korean popular culture in Asia. *Media, Culture & Society*, 28(1), 25-44. [https://doi.org/10.1177/0163443706059278](https://doi.org/10.1177/0163443706059278)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -8826,8 +8826,8 @@ Wineburg, S., & McGrew, S. (2019). Lateral reading and the nature of expertise: 
 Lewandowsky, S., Cook, J., Ecker, U. K. H., Albarracín, D., Amazeen, M. A., Kendeou, P., Lombardi, D., Newman, E. J., Pennycook, G., Porter, E., Rand, D. G., Rapp, D. N., Reifler, J., Roozenbeek, J., Schmid, P., Seifert, C. M., Sinatra, G. M., Swire-Thompson, B., van der Linden, S., ... Zaragoza, M. S. (2020). [*The debunking handbook 2020*](https://doi.org/10.17910/b7.1182). [https://doi.org/10.17910/b7.1182](https://doi.org/10.17910/b7.1182)
 
 Wardle, C., & Derakhshan, H. (2017). [*Information disorder: Toward an interdisciplinary framework for research and policy making*](https://www.coe.int/en/web/freedom-expression/information-disorder) (Report No. DGI(2017)09). Council of Europe.',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -10068,8 +10068,8 @@ Thoreau, H. D. (1849). *On the duty of civil disobedience*. Project Gutenberg. [
 Turgot, A. R. J. (1766). *Réflexions sur la formation et la distribution des richesses*. Éphémérides du citoyen. Ditulis pada 1766, lalu dimuat bersambung dalam Éphémérides du citoyen pada 1769 sampai 1770. [https://oll.libertyfund.org/titles/turgot-reflections-on-the-formation-and-distribution-of-riches](https://oll.libertyfund.org/titles/turgot-reflections-on-the-formation-and-distribution-of-riches)
 
 Viner, J. (1927). Adam Smith and laissez faire. *Journal of Political Economy*, 35(2), 198–232. [https://doi.org/10.1086/253837](https://doi.org/10.1086/253837)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -11148,8 +11148,8 @@ Webber, J. (2006). Sartre on character. *Philosophical Papers*, 35(1), 101-116. 
 Wong, P. T. P. (2010). Meaning therapy: An integrative and positive existential psychotherapy. *Journal of Contemporary Psychotherapy*, 40(2), 85-93. <https://doi.org/10.1007/s10879-009-9132-0>
 
 Yalom, I. D. (1980). *Existential psychotherapy*. Basic Books. <https://openlibrary.org/works/OL2680414W>',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -13023,8 +13023,8 @@ Blandy, J., Orendorff, J., & Tindall, L. F. S. (2021). *Programming Rust: Fast, 
 Jung, R., Jourdan, J.-H., Krebbers, R., & Dreyer, D. (2021). Safe systems programming in Rust. *Communications of the ACM*, *64*(4), 144-152. <https://doi.org/10.1145/3418295>
 
 Klabnik, S., & Nichols, C. (2023). *The Rust programming language* (2nd ed.). No Starch Press. <https://doc.rust-lang.org/book/>',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -14173,8 +14173,8 @@ Gardner, H., & Hatch, T. (1989). Educational implications of the theory of multi
 Gardner, H., & Moran, S. (2006). The science of multiple intelligences theory: A response to Lynn Waterhouse. *Educational Psychologist*, *41*(4), 227–232. https://doi.org/10.1207/s15326985ep4104_2
 
 Kornhaber, M. L. (2019). The theory of multiple intelligences. In R. J. Sternberg (Ed.), *The Cambridge handbook of intelligence* (2nd ed., pp. 659–678). Cambridge University Press. https://doi.org/10.1017/9781108770422.028',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -15240,8 +15240,8 @@ Berikut adalah daftar referensi akademis, regulasi hukum, standar industri, sert
 1. **Google Ads Documentation.** (2024). [*About Smart Bidding and Algorithmic Targeting*](https://support.google.com/google-ads/answer/6167120). Google Help Center.
 2. **Meta Ads Manager Documentation.** (2024). [*Core Audiences, Custom Audiences, and Lookalike Audiences Mechanics*](https://www.facebook.com/business/help/343784079040060). Meta Business Help Center.
 3. **TikTok for Business.** (2023). [*Recommendation Algorithm and Ad Delivery System Overview*](https://www.tiktok.com/business/). TikTok Engineering Insights.',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -15258,8 +15258,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -16541,8 +16541,8 @@ Berikut adalah daftar literatur ilmiah dan buku acuan akademis yang mendasari ma
 *   Seligman, M. E. P. (2011). *Flourish: A visionary new understanding of happiness and well-being*. Free Press. <https://lccn.loc.gov/2010033642>
 *   Seligman, M. E. P., & Csikszentmihalyi, M. (2000). Positive psychology: An introduction. *American Psychologist*, *55*(1), 5–14. <https://doi.org/10.1037/0003-066X.55.1.5>
 *   Steger, M. F., Frazier, P., Oishi, S., & Kaler, M. (2006). The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. *Journal of Counseling Psychology*, *53*(1), 80–93. <https://doi.org/10.1037/0022-0167.53.1.80>',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -17366,8 +17366,8 @@ Daftar ini mengumpulkan karya dan halaman yang dibahas di buku ini, dikelompokka
 - Theoi Project. *Styx*. [STYX - Greek River-Goddess & Underworld River of Hatred](https://www.theoi.com/Khthonios/PotamosStyx.html).
 - The Pulitzer Prizes. *Cormac McCarthy*. [The Pulitzer Prizes](https://www.pulitzer.org/winners/cormac-mccarthy).
 - Encyclopedia.com. *House-Tree-Person Test*. [House-Tree-Person Test](https://www.encyclopedia.com/medicine/encyclopedias-almanacs-transcripts-and-maps/house-tree-person-test).',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -18247,8 +18247,8 @@ Halaman Bantuan X tidak mencantumkan tanggal terbit. Semuanya dibaca pada 12 Okt
 ### Cakupan pemeriksaan
 
 Pemeriksaan untuk buku ini berupa pembacaan statis atas salinan pembaruan September 2025 dari twitter/the-algorithm (arsip dengan SHA-256 berawalan `92fa7db2`), ditambah repositori xai-org/x-algorithm dan halaman Bantuan X dalam kondisi 12 Oktober 2026. Konfigurasi produksi di luar nilai bawaan yang disalin ke `param.rs`, model yang sudah dilatih, data pengguna, dan eksperimen yang tidak dipublikasikan di repositori tidak tercakup. Tautan ke cabang `main` di GitHub bisa berubah isinya setelah tanggal itu, dan nama menu di aplikasi bisa berbeda menurut perangkat, wilayah, dan versi.',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -19935,8 +19935,8 @@ Rosen, R. (2013). *Linux kernel networking: Implementation and theory*. Apress. 
 Vahalia, U. (1996). *UNIX internals: The new frontiers*. Prentice Hall. [https://openlibrary.org/books/OL792642M](https://openlibrary.org/books/OL792642M)
 
 Wright, C., Cowan, C., Smalley, S., Morris, J., & Kroah-Hartman, G. (2002). Linux security modules: General security support for the Linux kernel. *Proceedings of the 11th USENIX Security Symposium*, 17-31. [https://www.usenix.org/conference/11th-usenix-security-symposium/linux-security-modules-general-security-support-linux](https://www.usenix.org/conference/11th-usenix-security-symposium/linux-security-modules-general-security-support-linux)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -21070,8 +21070,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Schraw, G., & Dennison, R. S. (1994). Assessing metacognitive awareness. *Contemporary Educational Psychology, 19*(4), 460-475. [https://doi.org/10.1006/ceps.1994.1033](https://doi.org/10.1006/ceps.1994.1033)
 - Schraw, G., & Moshman, D. (1995). Metacognitive theories. *Educational Psychology Review, 7*(4), 351-371. [https://doi.org/10.1007/BF02212307](https://doi.org/10.1007/BF02212307)
 - Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. *Theory Into Practice, 41*(2), 64-70. [https://doi.org/10.1207/s15430421tip4102_2](https://doi.org/10.1207/s15430421tip4102_2)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -22173,8 +22173,8 @@ Sebagai pasien atau orang tua yang sedang mempelajari tindakan ini, kamu bisa me
 9. Pynnonen, M., Brinkmeier, J. V., Thorne, M. C., Chong, L. Y., & Burton, M. J. (2017). Coblation versus other surgical techniques for tonsillectomy. *Cochrane Database of Systematic Reviews*, 2017(8), CD004619. [https://doi.org/10.1002/14651858.CD004619.pub3](https://doi.org/10.1002/14651858.CD004619.pub3)
 
 10. Seshamani, M., Vogtmann, E., Gatwood, J., Gibson, T. B., & Scanlon, D. (2014). Prevalence of complications from adult tonsillectomy and impact on health care expenditures. *Otolaryngology - Head and Neck Surgery*, 150(4), 574-581. [https://doi.org/10.1177/0194599813519972](https://doi.org/10.1177/0194599813519972)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -23138,8 +23138,8 @@ Bab ini merangkum **_referensi sistem peringatan dini_** yang kamu butuhkan untu
 - Untuk dokumen global, UNDRR dan WMO rutin memperbarui laporan *Global Status of MHEWS*; unduh versi terbaru lewat tautan yang sama.
 - Untuk sitasi jurnal, gunakan DOI sebagai URL permanen agar tautan tidak mati. Jika kamu butuh kutipan BibTeX, buka halaman DOI lalu pilih *Export citation*.
 - Saat menyusun *literature review*, mulai dari **Sendai Framework** sebagai payung kebijakan, turun ke **UU 24/2007** dan **UU 31/2009** sebagai konteks nasional, lalu dukung dengan bukti empiris dari **jurnal InaTEWS** di atas.',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -24319,8 +24319,8 @@ Thomas, D. C., & Inkson, K. (2017). *Cultural intelligence: Surviving and thrivi
 Triandis, H. C. (1995). *Individualism & collectivism*. Westview Press. [https://openlibrary.org/works/OL3525788W](https://openlibrary.org/works/OL3525788W)
 
 Ward, C., Bochner, S., & Furnham, A. (2001). *The psychology of culture shock* (2nd ed.). Routledge. [https://doi.org/10.4324/9780203992258](https://doi.org/10.4324/9780203992258)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -25510,8 +25510,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 ### Pedoman Kesehatan
 
 - World Health Organization. (2020). *WHO guidelines on physical activity and sedentary behaviour*. World Health Organization. [Pedoman WHO tentang aktivitas fisik](https://www.who.int/publications/i/item/9789240015128)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -26522,8 +26522,8 @@ Repko, A. F., & Szostak, R. (2020). *Interdisciplinary research: Process and the
 Spelt, E. J. H., Biemans, H. J. A., Tobi, H., Luning, P. A., & Mulder, M. (2009). Teaching and learning in interdisciplinary higher education: A systematic review. *Educational Psychology Review*, *21*(4), 365–378. [https://doi.org/10.1007/s10648-009-9113-z](https://doi.org/10.1007/s10648-009-9113-z)
 
 Trisdiono, H., Siswandari, S., Suryani, N., & Joyoatmojo, S. (2019). Multidisciplinary integrated project-based learning to improve critical thinking skills and collaboration. *International Journal of Learning, Teaching and Educational Research*, *18*(1), 16–30. [https://doi.org/10.26803/ijlter.18.1.2](https://doi.org/10.26803/ijlter.18.1.2)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -27709,8 +27709,8 @@ Berikut adalah daftar literatur ilmiah, buku teks utama, dan artikel jurnal bere
 * Oliver, R. M., Wehby, J. H., & Reschly, D. J. (2011). Teacher classroom management practices: Effects on disruptive or aggressive student behavior. *Campbell Systematic Reviews*, 7(1), 1–55. [https://doi.org/10.4073/csr.2011.4](https://doi.org/10.4073/csr.2011.4)
 * Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R. (2008). Learning styles: Concepts and evidence. *Psychological Science in the Public Interest*, 9(3), 105-119. [https://doi.org/10.1111/j.1539-6053.2009.01038.x](https://doi.org/10.1111/j.1539-6053.2009.01038.x)
 * Simonsen, B., Fairbanks, S., Briesch, A., Myers, D., & Sugai, G. (2008). Evidence-based practices in classroom management: Considerations for research to practice. *Education and Treatment of Children*, 31(3), 351–380. [https://doi.org/10.1353/etc.0.0007](https://doi.org/10.1353/etc.0.0007)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -28618,8 +28618,8 @@ Flynn, T. (2013). Jean-Paul Sartre. Dalam E. N. Zalta (Ed.), *[Stanford Encyclop
 McDonald, W. (2017). Søren Kierkegaard. Dalam E. N. Zalta (Ed.), *[Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/kierkegaard/)* (Edisi Musim Dingin 2017). Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/entries/kierkegaard/
 
 O''Connor, T., & Franklin, C. (2021). Free Will. Dalam E. N. Zalta (Ed.), *[Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/freewill/)* (Edisi Musim Panas 2021). Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/entries/freewill/',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -30171,8 +30171,8 @@ Berikut adalah daftar referensi dan karya ilmiah utama yang dapat kamu pelajari 
 13. **Selten, R.** (1965). [*Spieltheoretische Behandlung eines Oligopolmodells mit Nachfrageträgheit*](https://www.jstor.org/stable/40748834). *Zeitschrift für die gesamte Staatswissenschaft*, 121(2), 301-324.
 14. **Shapley, L. S.** (1953). [*A Value for N-Person Games*](https://doi.org/10.1515/9781400881970-018). In H. W. Kuhn & A. W. Tucker (Eds.), *Contributions to the Theory of Games* (Vol. 2, pp. 307-317). Princeton: Princeton University Press.
 15. **von Neumann, J., & Morgenstern, O.** (1944). [*Theory of Games and Economic Behavior*](https://press.princeton.edu/books/paperback/9780691130293/theory-of-games-and-economic-behavior). Princeton: Princeton University Press.',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -31319,8 +31319,8 @@ Daftar pustaka di bawah ini mencakup berbagai literatur ilmiah, buku akademik, d
 *   Robinson, O. C., Wright, G. R. T., & Smith, J. A. (2013). The Holistic Phase Model of Early Adult Crisis. *Journal of Adult Development*, *20*(1), 27–37. [https://doi.org/10.1007/s10804-013-9161-1](https://doi.org/10.1007/s10804-013-9161-1)
 *   Taleb, N. N. (2012). *Antifragile: Things that gain from disorder*. Random House. [https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/](https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/)
 *   Valentino, K., & Hendrawan, D. (2025). Tinjauan sistematis: Gambaran quarter-life crisis, dampak, serta faktor-faktor yang memengaruhinya. *Buletin Psikologi*, *33*(1). [https://doi.org/10.22146/buletinpsikologi.98848](https://doi.org/10.22146/buletinpsikologi.98848)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -32606,8 +32606,879 @@ Daftar ini menghimpun sumber resmi dan bacaan lanjutan seputar gagasan, aturan, 
 - Otoritas Jasa Keuangan. (2026). *OJK dan Bareskrim Polri sepakat perkuat kolaborasi penanganan pengaduan pada Indonesia Anti-Scam Centre* [Siaran pers]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-Bareskrim-Polri-Sepakat-Perkuat-Kolaborasi-Penanganan-Pengaduan-Pada-Indonesia-Anti-Scam-Centre.aspx)
 - Otoritas Jasa Keuangan. (2026). *Stabilitas sektor jasa keuangan terjaga di tengah meningkatnya tekanan perekonomian global* [Siaran pers RDK September 2026]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-September-2026.aspx)
 - Otoritas Jasa Keuangan, & Badan Pusat Statistik. (2025). *Indeks literasi dan inklusi keuangan masyarakat meningkat, OJK dan BPS umumkan hasil Survei Nasional Literasi dan Inklusi Keuangan (SNLIK) tahun 2025* [Siaran pers]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-BPS-Umumkan-Hasil-Survei-Nasional-Literasi-Dan-Inklusi-Keuangan-SNLIK-Tahun-2025.aspx)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
+)
+ON CONFLICT(slug) DO UPDATE SET
+  title = excluded.title,
+  status = excluded.status,
+  subject_label = excluded.subject_label,
+  content_md = excluded.content_md,
+  updated_at = excluded.updated_at;
+
+INSERT INTO books (id, slug, title, status, subject_label, content_md, created_at, updated_at)
+VALUES (
+  'etimologi-dan-derivasi-anthropos',
+  'etimologi-dan-derivasi-anthropos',
+  'Etimologi dan Derivasi Anthropos',
+  'published',
+  'Antropologi',
+  '<!-- Chapter: 01_akar-kata-anthropos -->
+
+## Akar Kata Anthropos
+
+Pernahkah kamu bertanya mengapa bahasa Yunani kuno memiliki dua kata yang sama-sama dekat dengan arti manusia, yaitu *anēr* dan *anthrōpos*?
+
+Buka kamus Yunani kuno, dan kamu akan menemukan keduanya. Kata pertama tertulis ἀνήρ (*anēr*), kata kedua ἄνθρωπος (*anthrōpos*). Kalau artinya sama, untuk apa orang Yunani memerlukan dua kata? Pertanyaan kecil itu layak kamu kejar, karena kata kedua itulah akar yang ditelusuri buku ini.
+
+### Laki-Laki, Manusia, dan Makhluk Fana
+
+Jawabannya mulai tampak di sumber yang lebih rinci. Wiktionary mencatat bahwa [*anēr*](https://en.wiktionary.org/wiki/%E1%BC%80%CE%BD%CE%AE%CF%81) berarti laki-laki dewasa atau suami, dan juga dipakai untuk manusia fana yang dibedakan dari para dewa. [*Anthrōpos*](https://en.wiktionary.org/wiki/%E1%BC%84%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82) punya lingkup yang lebih lebar. Kata ini menyebut manusia sebagai makhluk yang berbeda dari dewa dan dari binatang, sekaligus umat manusia secara keseluruhan. Dalam tata bahasanya, ia bisa berjenis maskulin maupun feminin.
+
+Jadi pembagian yang rapi, *anēr* untuk laki-laki dan *anthrōpos* untuk manusia, sebaiknya kamu pegang sebagai kecenderungan. Pembagian itu cocok dengan arti pertama *anēr* saja. Begitu *anēr* dipakai untuk menyebut manusia fana di hadapan dewa, garis pemisahnya menjadi kabur.
+
+Bahasa puisi Yunani masih menyimpan kata ketiga, βροτός ([*brotos*](https://en.wiktionary.org/wiki/%CE%B2%CF%81%CE%BF%CF%84%CF%8C%CF%82)), yang berarti fana dan ditelusuri ke sebuah akar yang bermakna mati atau fana. Tiga kata itu seperti tiga jendela yang menghadap ke makhluk yang sama. Lewat *anēr*, ia terlihat sebagai laki-laki. Lewat *anthrōpos*, ia terlihat sebagai sesama manusia. Lewat *brotos*, ia terlihat sebagai makhluk yang suatu hari akan mati.
+
+### Socrates Menebak Asal Nama
+
+Rasa penasaran semacam ini ternyata sudah tua. Dalam dialog *Cratylus* karya Plato, pada [bagian 399c](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0172:text=Crat.:section=399c), Socrates mencoba menjelaskan nama *anthrōpos*. Binatang lain, katanya, melihat sesuatu tanpa memeriksanya dan tanpa menengadah untuk menimbangnya. Manusia lain lagi. Setelah melihat, ia menengadah dan merenungkan apa yang telah dilihatnya. Socrates lalu merangkum gagasan itu dalam frasa *anathrei ha opōpe*, kira-kira "ia menimbang apa yang telah dilihatnya", dan menganggap nama *anthrōpos* terbentuk dari sana.
+
+Permainan katanya bertumpu pada dua unsur saja. Unsur pertama berarti menengadah dan menimbang, unsur kedua berarti telah melihat.
+
+Penjelasan itu menggoda untuk langsung kamu salin sebagai jawaban akhir. Tahan dulu. Ini etimologi jenaka yang Plato berikan kepada Socrates dalam sebuah dialog, sementara ilmu bahasa melacak asal kata dengan cara lain. Gambaran makhluk yang menengadah setelah melihat boleh kamu simpan sebagai renungan tentang manusia yang suka bertanya, asalkan tidak dicatat sebagai asal-usul kata.
+
+### Jejak yang Belum Terpecahkan
+
+Kamus modern menyebut asal *anthrōpos* belum pasti. Kata ini pertama kali tercatat dalam bahasa Yunani Mikenai, dengan bentuk *a-to-ro-qo*.
+
+Menurut ringkasan Wiktionary, gagasan yang lebih tua menggabungkan *anēr* dengan *ōps*, yang berarti wajah atau rupa, sehingga *anthrōpos* bermakna kurang lebih "yang tampak seperti laki-laki". Gagasan ini punya batu sandungan. Kalau kata itu memang turunan *anēr*, orang akan berharap menemukan bunyi δ di dalamnya, seperti pada bentuk genitif *andros*. Rosén (1986) membela gabungan tersebut. Beekes menilai *anthrōpos* kemungkinan besar kata Pra-Yunani. Garnier (2008) mengusulkan penurunan lain yang bermakna *earthly*, sesuatu yang bersifat bumi.
+
+Bila dipilah, keempat penjelasan tadi membentuk dua cabang, permainan kata di satu sisi dan usulan para ahli bahasa di sisi lain.
+
+```mermaid
+flowchart TD
+    accTitle: Penjelasan asal kata anthrōpos
+    accDescr: Asal anthrōpos belum pasti. Penjelasan Socrates dalam Cratylus adalah permainan kata, sedangkan usulan para ahli bahasa menurut ringkasan Wiktionary meliputi gabungan anēr dan ōps, kata Pra-Yunani menurut Beekes, dan makna earthly menurut Garnier.
+    A["Asal anthrōpos belum pasti"] --> J["Permainan kata"]
+    A --> U["Usulan para ahli bahasa"]
+    J --> P["Socrates dalam Cratylus, menengadah dan menimbang apa yang telah dilihat"]
+    U --> B["Gabungan anēr dan ōps, dibela Rosén (1986)"]
+    U --> C["Kata Pra-Yunani, menurut Beekes"]
+    U --> D["Bermakna earthly, menurut Garnier (2008)"]
+```
+
+Sampai di sini, kamu memegang beberapa jawaban yang saling bersaing. Ketidakpastian itu mungkin terasa mengganggu pada awalnya, tetapi ia jujur. Kata yang menjadi akar seluruh buku ini ternyata masih menyimpan asal-usul yang diperdebatkan.
+
+### Andro Datang dari Anēr
+
+Kata Inggris *androgyny*, androgini, membereskan sisa kebingungan soal dua kata tadi. Kata ini berasal dari ἀνδρόγυνος ([*androgynos*](https://en.wiktionary.org/wiki/%E1%BC%80%CE%BD%CE%B4%CF%81%CF%8C%CE%B3%CF%85%CE%BD%CE%BF%CF%82)), yang menggabungkan *anēr*, dengan bentuk dasar *andr-*, dan *gynē*, perempuan. Artinya, kata-kata berawalan andro- adalah keturunan *anēr*.
+
+Bekal ini sederhana dan berguna. Setiap kali kamu bertemu istilah yang memuat anthrop-, kamu sedang berhadapan dengan warisan *anthrōpos*, sang manusia dalam arti luas. Warisan itu akan kamu ikuti di sepanjang buku, dari antropologi sampai likantropi.
+
+### Intisari
+
+- *Anēr* cenderung menyebut laki-laki dewasa, sedangkan *anthrōpos* menyebut manusia dan umat manusia; pembagian ini hanya kecenderungan, karena *anēr* juga bisa menyebut manusia fana di hadapan dewa.
+- Penjelasan Socrates dalam *Cratylus*, tentang makhluk yang menengadah dan menimbang apa yang telah dilihatnya, adalah etimologi jenaka dalam sebuah dialog.
+- Asal *anthrōpos* belum pasti, dan usulan para ahli yang dicatat ringkasan Wiktionary belum bermuara pada satu jawaban; awalan andro- sendiri berasal dari *anēr*.
+
+Makhluk yang menengadah dan menimbang itu sudah lama menjadi bahan renungan. Ilmu apa yang akhirnya menjadikannya pokok kajian, dan nama apa yang ia sandang?
+
+
+<!-- Chapter: 02_antropologi-ragawi-dan-budaya -->
+
+## Antropologi Ragawi dan Budaya
+
+Antropologi adalah ilmu tentang manusia secara utuh, sebagai makhluk yang bertubuh, berbahasa, meninggalkan jejak benda, dan menjalani sejarah panjang.
+
+Judul bab ini memuat dua arah yang bisa ditempuh ilmu tersebut. Arah pertama menengok tubuh manusia, dengan tulang, otot, dan kulitnya. Arah kedua menengok kebiasaan yang dipelajari dan diwariskan dalam sebuah masyarakat. Kedua arah itu bisa bertemu pada satu kegiatan sehari-hari yang sama, dan seorang antropolog bisa bertanya dari keduanya.
+
+### Ilmu yang Memandang Manusia Utuh
+
+Nama antropologi berakar pada ἄνθρωπος (*anthrōpos*), kata yang asal-usulnya sudah kita telusuri di bab 1. [Wiktionary](https://en.wiktionary.org/wiki/anthropology) menyebut ilmu ini holistik, karena ia merangkai sisi etnografis, linguistik, arkeologis, dan evolusioner manusia dalam satu kajian. Kata Inggris *anthropology* sendiri berasal dari bahasa Latin Baru *anthropologia*, rangkaian *anthrōpos* dan *-logia*.
+
+Empat bidang menjadi pilar antropologi di Amerika Serikat menurut [American Anthropological Association](https://americananthro.org/practice-teach/what-is-anthropology) (AAA), yaitu biologi manusia, arkeologi, antropologi budaya, dan linguistik. Seorang antropolog biasanya mendalami satu atau dua di antaranya, sambil tetap mengenal keempatnya. Masing-masing bidang membawa pertanyaannya sendiri tentang manusia yang sama, dari tubuhnya sampai kata-kata yang ia ucapkan.
+
+### Dua Payung dari Modul Universitas Terbuka
+
+Mahasiswa di Indonesia bisa menjumpai peta yang lain. Modul [Ruang Lingkup Ilmu Antropologi](https://repository.ut.ac.id/4295/1/ISIP4210-M1.pdf) terbitan Universitas Terbuka, yang merujuk pada Koentjaraningrat, membagi ilmu ini ke dalam dua cabang besar. Cabang pertama adalah antropologi fisik, atau antropologi ragawi dalam padanan yang dipakai judul bab ini, dan di dalamnya ada paleoantropologi yang akan kita temui lagi di bab 7. Cabang kedua adalah antropologi budaya, dengan prasejarah, etnolinguistik, dan etnologi di bawahnya.
+
+Dua peta ini bisa kamu baca berdampingan. AAA menghitung empat bidang, sedangkan modul itu menghimpun kajiannya di bawah dua payung, tubuh di satu sisi dan budaya di sisi lain. Kedua payung itu bisa kamu lihat bekerja bersamaan.
+
+Sebagai contoh, bayangkan kamu diundang makan malam oleh tetangga di kota yang baru kamu tinggali. Nasi, sayur, dan ikan goreng terhidang di atas tikar, lalu tuan rumah mencelupkan jari ke mangkuk kecil berisi air dan menyuap dengan gerak yang luwes, sementara kamu masih menimbang apakah meminta sendok akan terdengar kurang sopan.
+
+Antropolog yang duduk di tikar yang sama barangkali tidak akan sibuk menilai siapa yang lebih pantas. Ia akan bertanya dengan sabar sejak umur berapa anak-anak di rumah itu belajar makan dengan tangan, siapa yang mengajari mereka, dan kapan sendok dikeluarkan untuk tamu. Ia juga bisa bertanya tentang tangan itu sebagai bagian tubuh, tentang tulang, otot, dan kulit yang membuat gerakan menyuap itu mungkin. Pertanyaan tentang kebiasaan bernaung di bawah payung budaya, pertanyaan tentang tangan di bawah payung ragawi.
+
+### Duduk Lama di Rumah Orang
+
+Antropologi menekankan konteks yang dalam, perbandingan, dan keterlibatan langsung yang berlangsung lama. Keterlibatan panjang itu dikenal sebagai etnografi. Bagi seorang peneliti, satu kali kunjungan jelas tidak cukup. Ia perlu datang lagi dan lagi, ikut terlibat dalam keseharian orang-orang yang ditelitinya, dan mendengarkan cerita mereka, sampai ia sanggup menceritakan sebuah kebiasaan dari sudut pandang mereka sendiri.
+
+Ada pula sikap yang dikenal sebagai relativisme budaya. Dalam rumusan sederhana, sebuah praktik dicoba dipahami di dalam konteks budayanya sendiri. Entri [Moral Relativism](https://plato.stanford.edu/entries/moral-relativism/) di Stanford Encyclopedia of Philosophy membahas latar antropologis gagasan semacam ini dan mencantumkan *Patterns of Culture* (1934) karya Ruth Benedict di antara rujukannya.
+
+Dalam keseharianmu, sikap itu bisa diwujudkan dengan satu langkah kecil. Saat berjumpa dengan kebiasaan yang terasa asing, kamu bisa bertanya kepada orang yang menjalaninya, lalu sungguh-sungguh mendengarkan jawabannya sebelum memutuskan sikapmu.
+
+### Pemakaman di Tengah Wabah Ebola
+
+Saat Ebola merebak di Liberia pada 2014, keluarga yang ditinggalkan memandikan dan menyentuh jenazah kerabatnya. Ritual pemakaman yang sangat mereka hargai itu ikut menyebarkan virus sebelum akhirnya dihentikan. Laporan [PBS NewsHour](https://pbs.org/newshour/world/bringing-safer-burial-rituals-ebola-countries) pada 14 Oktober 2014 menceritakan antropolog seperti Alain Epelboin yang membantu WHO merancang pemakaman yang lebih aman dan menghormati tradisi setempat.
+
+Pekerjaan semacam itu meminta dua jenis pengetahuan dalam satu waktu. Ada virus yang ikut menyebar lewat ritual itu, dan ada makna yang membuat sebuah keluarga ingin memandikan orang yang mereka cintai untuk terakhir kali. Pengetahuan tentang penularan dan pengetahuan tentang makna bertemu dalam satu peristiwa yang sama.
+
+Di Republik Demokratik Kongo, antropolog sosial Julienne Anoko mendorong pemakaman yang aman dan bermartabat bagi orang yang meninggal karena Ebola, seperti ditampilkan sebuah halaman [WHO Afrika](https://www.afro.who.int/countries/democratic-republic-of-congo/multimedia/encouraging-safe-and-dignified-burial-people-who-have-died-ebola).
+
+### Ringkasan
+
+- Antropologi memandang manusia secara utuh. AAA di Amerika Serikat menyebut empat bidang, sedangkan modul Universitas Terbuka yang merujuk Koentjaraningrat memakai dua cabang, antropologi fisik dan antropologi budaya.
+- Etnografi berarti keterlibatan yang lama dan konteks yang dalam, dan relativisme budaya mengajak kita memahami sebuah praktik dari dalam budayanya sendiri.
+- Pada wabah Ebola 2014 di Liberia, ritual pemakaman ikut menyebarkan virus, dan antropolog membantu merancang pemakaman yang lebih aman dan menghormati tradisi.
+
+Ada cara lain untuk mendekati sesama manusia, yang tidak dimulai dengan pertanyaan. Sebuah tangan terulur kepada orang yang sedang kesulitan, sebelum sempat menanyakan siapa dia.
+
+
+<!-- Chapter: 03_filantropi-sebagai-cinta-pada-sesama -->
+
+## Filantropi sebagai Cinta pada Sesama
+
+Pada baris kesebelas tragedi Yunani *Prometheus Bound*, kata sifat yang kelak menurunkan istilah filantropi diucapkan sebagai sebuah teguran tajam. Drama itu secara tradisional dinisbatkan kepada Aeschylus, dan kamu bisa membaca adegannya dalam [terjemahan Inggris karya Smyth](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0010:card=1). Yang berbicara adalah Kratos (Kekuasaan). Ia berkata bahwa Prometheus harus belajar berhenti dari kebiasaannya mencintai manusia, *philanthrōpou tropou*. Pada baris 28, Hephaestus mengulang ungkapan yang sama.
+
+Salah satu jejak tertulis awal dari kata ini, dengan begitu, berupa celaan. Mencintai manusia diperlakukan sebagai kebiasaan buruk yang harus ditinggalkan. Dalam bahasa kita hari ini, kata yang sama menyebut sebuah kebajikan.
+
+### Watak yang Menjadi Nama Kebajikan
+
+Kata sifat itu, φιλάνθρωπος (*philanthrōpos*), berarti mencintai umat manusia. Dari sana terbentuk kata benda φιλανθρωπία (*philanthrōpia*), seperti yang dicatat [Wiktionary](https://en.wiktionary.org/wiki/%CF%86%CE%B9%CE%BB%CE%B1%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%AF%CE%B1). Separuh belakangnya adalah *anthrōpos*, manusia.
+
+Kamus masa kini memberi makna yang lebar. Entri [*philanthropy*](https://en.wiktionary.org/wiki/philanthropy) mencakup niat baik kepada sesama manusia sekaligus kegiatan menyumbang untuk tujuan amal. Di kalangan pegiat, kamu akan sering mendengar pembedaan lain. Amal dipahami sebagai pertolongan untuk kebutuhan hari ini, sedangkan filantropi diarahkan pada akar masalah. Pembedaan itu berguna sebagai cara berpikir, walau kamus tidak mencatatnya sebagai definisi.
+
+Misalnya, di akhir bulan ada sedikit uang lebih di tanganmu. Uang itu bisa menjadi sumbangan untuk paket sembako yang dibagikan pekan ini, atau ikut membiayai kursus menjahit yang membuka jalan ke penghasilan baru bagi para pesertanya. Dalam kerangka para pegiat tadi, pilihan pertama disebut amal dan pilihan kedua lebih dekat ke filantropi. Keduanya berangkat dari rasa peduli yang sama.
+
+Lingkungan pengelolaan persembahan gereja dan dunia penggalangan dana juga akrab dengan ungkapan *time, talent, treasure*, yakni waktu, keahlian, dan harta. Ungkapan sederhana ini mengingatkan bahwa sebuah pemberian bisa berupa jam kerja dan keterampilan, selain uang.
+
+### Wakaf, Yayasan, dan Umur Panjang Sebuah Pemberian
+
+[Ringkasan sejarah filantropi dari Britannica](https://www.britannica.com/topic/philanthropy) membawa kita jauh ke belakang. Sebuah dana abadi menopang Akademi Plato, yang berdiri sekitar 387 SM, selama kira-kira 900 tahun. Coba renungkan sebuah sumbangan yang masih bekerja sembilan abad setelah diberikan.
+
+Wakaf dalam Islam sudah dikenal sejak abad ke-7 Masehi. Pada Abad Pertengahan, gereja mengelola dana perwalian untuk amal. Yayasan swasta berskala besar muncul menyusul kekayaan raksasa yang terkumpul pada akhir abad ke-19, dan [Rockefeller Foundation](https://rockefellerfoundation.org/about-us/our-history), misalnya, berdiri pada 1913.
+
+### Ketika Cara Kerja Bisnis Masuk ke Dunia Memberi
+
+Istilah [*philanthrocapitalism*](https://link.springer.com/article/10.1007/s12115-011-9456-1) diperkenalkan Matthew Bishop dari *The Economist* dalam sebuah artikel pada 2006. Istilah itu menamai orang-orang kaya yang memakai cara kerja bisnis untuk memberi. Dua tahun kemudian, Bishop dan Michael Green menulis buku [*Philanthrocapitalism*](https://openlibrary.org/books/OL12443734M) yang terbit di Bloomsbury Press pada 2008.
+
+[The Giving Pledge](https://givingpledge.org/wp-content/uploads/2026/07/The-Giving-Pledge_Fact-Sheet.pdf) didirikan oleh Warren Buffett, Melinda French Gates, dan Bill Gates, lalu diluncurkan pada 2010. Isinya janji orang-orang yang sangat kaya untuk menyerahkan sebagian besar kekayaan mereka bagi tujuan amal, semasa hidup atau lewat wasiat.
+
+Di Indonesia, wajah memberi yang lain tumbuh di internet. Alfatih Timur mendirikan [Kitabisa.com](https://indonesia.endeavor.org/profiles/alfatih-timur), platform urun dana berbasis donasi yang diluncurkan pada 2013. Sumbangan kecil dari banyak orang bisa terkumpul di sana untuk satu kebutuhan. Kata yang dulu terdengar sebagai teguran di panggung Yunani kini bisa kamu wujudkan lewat sebuah situs.
+
+### Memberi di Mata Survei dan Pemindai Otak
+
+Pada Oktober 1988, Allan Luks memperkenalkan istilah [*helper''s high*](https://religionlink.com/database/helpers-high-volunteering-makes-people-feel-good-physically-and-emotionally) lewat *Psychology Today*. Ia berangkat dari survei terhadap lebih dari 1.700 perempuan yang rutin menolong orang lain. Dalam survei itu, mereka melaporkan rasa tenang dan harga diri yang membaik.
+
+Dari ilmu ekonomi datang istilah lain. Model [*warm-glow giving*](https://doi.org/10.2307/2234133) dari Andreoni (1990) menggambarkan kesenangan yang datang dari tindakan memberi itu sendiri.
+
+Ilmu saraf mendekati tindakan memberi lewat pemindaian otak. Dalam penelitian [Moll dan rekan-rekannya](https://doi.org/10.1073/pnas.0604475103) pada 2006, keputusan menyumbang menggerakkan sistem imbalan mesolimbik, sebagaimana sistem itu bekerja ketika seseorang menerima imbalan uang. Setahun kemudian, [Harbaugh, Mayr, dan Burghart](https://doi.org/10.1126/science.1140738) memindai otak peserta dengan fMRI. Area imbalan mereka aktif ketika uang mengalir ke sebuah bank pangan, baik lewat pajak yang wajib maupun lewat sumbangan sukarela.
+
+Temuan-temuan ini sebatas menunjukkan bahwa memberi ikut menggerakkan sirkuit imbalan di otak. Kesimpulan yang lebih jauh dari itu belum bisa ditarik dari studi-studi tersebut.
+
+### Benang Merah
+
+- Kata sifat *philanthrōpos* tercatat awal sebagai teguran Kratos dalam *Prometheus Bound*, lalu berkembang menjadi nama bagi cinta pada sesama manusia.
+- Dana abadi Akademi Plato, wakaf, dana perwalian gereja, dan yayasan besar akhir abad ke-19 hadir jauh sebelum istilah *philanthrocapitalism*, Giving Pledge, dan Kitabisa.com.
+- Studi otak sejauh ini sebatas menunjukkan bahwa memberi ikut menggerakkan sirkuit imbalan.
+
+Cinta seperti ini bisa juga habis. Seseorang yang dulu rajin menolong suatu hari bisa merasa lelah dan kecewa pada manusia di sekitarnya. Ke mana perginya cinta itu ketika sumurnya mengering?
+
+
+<!-- Chapter: 04_ketika-misantropi-tumbuh-dari-kecewa -->
+
+## Ketika Misantropi Tumbuh dari Kecewa
+
+Di atas sebuah panggung komedi berdiri seorang lelaki terhormat yang tidak sanggup ikut memuji dan berbasa-basi seperti orang-orang di sekelilingnya. Namanya Alceste, tokoh utama [*Le Misanthrope*](https://www.britannica.com/topic/Le-Misanthrope) karya Molière, komedi lima babak yang dipentaskan pada 1666 dan diterbitkan pada 1667. Kejujurannya sampai pada taraf yang menyakitkan. Sanjungan kosong dan kemunafikan dalam pergaulan kalangan terhormat membuatnya muak, dan setiap senyum sopan terasa baginya seperti kebohongan kecil.
+
+Kamu boleh menertawakan Alceste. Pada hari yang lain, kamu mungkin diam-diam membenarkannya, terutama sesudah seharian mendengar pujian yang jelas tidak tulus.
+
+Dalam [naskah terbitan 1667](https://www.theatre-classique.fr/pages/pdf/MOLIERE_MISANTHROPE.pdf), Alceste bercerita tentang dorongan mendadak untuk lari ke padang sunyi. Menjelang akhir lakon, ia mengumumkan niat mencari sudut terpencil tempat orang bebas bersikap jujur. Lakon selesai pada niat itu, dan penonton tidak pernah melihatnya benar-benar berangkat.
+
+### Kebencian yang Menempel pada Kata Manusia
+
+Judul lakon itu memungut kata Yunani kuno. Bahasa Yunani punya μισάνθρωπος (*misanthrōpos*), gabungan μῖσος (*mîsos*) yang berarti kebencian dengan *anthrōpos*, akar yang sudah kita telusuri di bab 1. Kata kerja μισέω (*miseō*), membenci, tumbuh dari akar yang sama ([Wiktionary](https://en.wiktionary.org/wiki/%CE%BC%CE%B9%CF%83%CE%AC%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82)). Secara harfiah, seorang misantrop adalah pembenci manusia.
+
+Susunan itu sejajar dengan filantropi di bab 3. Unsur depannya berganti dari cinta menjadi benci, sementara sasarannya sama-sama manusia.
+
+Arti harfiah itu terasa terlalu keras untuk Alceste. Dalam lakon itu ia tidak tahan pada sanjungan kosong dan kemunafikan pergaulan. Kebenciannya barangkali lebih dekat pada kekecewaan seseorang yang menuntut kejujuran dan berulang kali tidak mendapatkannya.
+
+### Lentera Diogenes di Siang Bolong
+
+Kalau kamu mencari wajah misantropi di Yunani kuno, nama Diogenes dari Sinope mungkin terlintas lebih dulu. Penulis riwayat Diogenes Laertius, dalam [*Lives of Eminent Philosophers*](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0258:book=6:chapter=2), menceritakan bahwa Diogenes menyalakan lentera di siang bolong dan berkata bahwa ia sedang mencari seorang manusia. Rumahnya sebuah tong di Metroön, tempat yang ia pilih sendiri untuk tinggal.
+
+Kisah lentera itu gampang dibaca sebagai keputusasaan terhadap umat manusia. Menurut Laertius, orang Athena menyayangi Diogenes.
+
+Diogenes, yang wafat sekitar 320 SM, menjadi sosok khas kaum Sinis. Ia mengejek adat kebiasaan dan kemewahan, dan yang ia tertawakan adalah aturan buatan manusia. Mencapnya misantrop hanya karena lentera itu terlalu terburu-buru. Lentera di siang hari barangkali lebih tepat dibaca sebagai sindiran yang tajam.
+
+### Schopenhauer dan Hidup yang Bersahaja
+
+Schopenhauer menulis tentang kesendirian dari sudut lain. Dalam *The Wisdom of Life* ([terjemahan T. Bailey Saunders](https://www.gutenberg.org/cache/epub/10741/pg10741-images.html)), ia menggambarkan orang bijak sebagai seseorang yang mencari hidup tenang dan bersahaja dengan sedikit pertemuan. Setelah cukup mengenal sesamanya, orang seperti itu boleh memilih mundur dan menyendiri. Ukurannya ada di dalam diri. Makin kaya isi diri seseorang, makin sedikit yang ia butuhkan dari orang lain.
+
+Urutannya layak digarisbawahi. Dalam saran itu, kesendirian datang sesudah pengalaman bergaul dengan sesama.
+
+Schopenhauer sering dianggap pesimis tulen, meski ia juga menawarkan jalan keluar dari penderitaan, seperti dicatat [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/schopenhauer/). Orang yang masih memikirkan cara keluar dari penderitaan sulit dicap pembenci manusia begitu saja.
+
+### Pintu yang Ditutup Pelan-Pelan
+
+Contohnya, seorang tetangga tahun lalu ditinggal rekan usahanya, yang menghilang membawa uang bersama. Saudaranya meminjam tabungan dan tidak pernah mengembalikannya. Lalu ia mendengar gosip tentang dirinya dari orang yang sering ia tolong. Pelan-pelan ia berhenti datang ke arisan, jarang membalas salam, dan mulai berkata bahwa semua orang sama saja.
+
+Dari luar, tetangga itu tampak membenci orang. Dari dalam, ia mungkin hanya lelah dikecewakan. Pada saran Schopenhauer urutannya serupa, pengalaman dengan sesama datang lebih dulu dan keinginan menjauh menyusul sesudahnya. Dalam contoh ini, kecewa yang menumpuk pelan-pelan berubah menjadi sikap, lalu sikap itu mulai terasa seperti watak.
+
+### Garis antara Sikap dan Diagnosis
+
+Orang yang menjauh karena kecewa mungkin mulai disebut antisosial oleh lingkungannya. Dalam psikiatri, istilah itu punya arti yang jauh lebih berat. Gangguan kepribadian antisosial adalah diagnosis dalam DSM-5-TR yang ditandai pengabaian terhadap hak orang lain serta perilaku yang melanggar hukum dan impulsif, seperti dijelaskan [halaman tentang gangguan kepribadian di psychiatry.org](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders).
+
+Menjauh dari pergaulan tidak termasuk ciri yang disebut tadi, dan orang yang sekadar menjauh belum tentu merugikan siapa pun. Misantropi adalah sikap, cara seseorang memandang sesamanya, dan sikap seperti itu tidak tercantum sebagai diagnosis. Membedakan keduanya menjaga kamu agar tidak gampang menempelkan label berat pada orang yang sedang kecewa.
+
+### Poin Penting
+
+- *Misanthrōpos* menggabungkan *mîsos*, kebencian, dengan *anthrōpos*, sehingga arti harfiahnya pembenci manusia.
+- Alceste baru berniat menyepi saat lakon berakhir, Diogenes mengejek adat kebiasaan dan menurut Laertius disayangi orang Athena, sedangkan Schopenhauer membolehkan orang bijak memilih menyendiri sambil menawarkan jalan keluar dari penderitaan.
+- Misantropi adalah sikap terhadap sesama; gangguan kepribadian antisosial adalah diagnosis dengan ciri pengabaian hak orang lain.
+
+Kebiasaan yang berlawanan arah, saat kita memperlakukan hewan dan benda seolah mereka manusia, juga punya nama, dan namanya berakar pada *anthrōpos*.
+
+
+<!-- Chapter: 05_antropomorfisme-di-sekitar-kita -->
+
+## Antropomorfisme di Sekitar Kita
+
+Mungkin kamu pernah melihat wajah pada bagian depan sebuah mobil, pada lubang stopkontak di dinding, atau pada gumpalan awan yang lewat di atas kepala.
+
+Pada mobil, dua lampu depan terbaca sebagai mata dan kisi-kisi di antaranya sebagai mulut. Orang tahu benda itu hanya logam, kaca, dan karet, meski rasa sedang dipandangi bisa muncul sesaat.
+
+Momen sekecil itu punya nama yang panjang, dan nama itu dirakit dari dua kata Yunani.
+
+### Manusia dan Bentuk dalam Satu Istilah
+
+Kata Inggris [*anthropomorphism*](https://en.wiktionary.org/wiki/anthropomorphism) dibentuk sekitar pertengahan abad ke-18. Bahannya ἄνθρωπος (*anthrōpos*), manusia, dan [μορφή](https://en.wiktionary.org/wiki/%CE%BC%CE%BF%CF%81%CF%86%CE%AE) (*morphē*), yang berarti bentuk atau wujud dan asal-usulnya sendiri belum jelas. Dalam bahasa Indonesia kita menyebutnya antropomorfisme, yaitu kebiasaan memberikan sifat manusia kepada sesuatu selain manusia, entah hewan, benda, atau dewa-dewa.
+
+Wajah pada mobil adalah contoh yang sehari-hari. Jauh sebelum ada mobil, Xenophanes sudah mempersoalkan kebiasaan ini pada sasaran yang jauh lebih agung.
+
+### Dewa yang Berwajah Pemujanya
+
+Dalam fragmen B14 sampai B16, yang diulas [Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/xenophanes/), Xenophanes mengamati bahwa manusia membayangkan dewa-dewanya lahir, berpakaian, dan bertubuh seperti diri mereka sendiri. Orang Etiopia membuat dewa mereka berhidung pesek dan berkulit gelap. Orang Thrakia memberi dewa mereka mata biru dan rambut merah. Ia lalu membayangkan kuda dan sapi yang pandai menggambar, yang tentu akan melukis dewa berwujud kuda dan sapi. Bagian terakhir itu barangkali dimaksudkan sebagai sindiran.
+
+Kedua bangsa itu menggambar yang ilahi dengan wajah mereka sendiri. Orang yang membaca mata dan mulut pada muka sebuah mobil melakukan hal yang mirip, dengan taruhan yang jauh lebih kecil.
+
+### Kapan Kecenderungan Ini Menguat
+
+Antropomorfisme adalah hal yang umum, meski tidak muncul pada semua orang dalam segala keadaan, kata Epley, Waytz, dan Cacioppo dalam [tulisan mereka tahun 2007](https://eric.ed.gov/?id=EJ776711). Besar kecilnya dibentuk tiga faktor, yakni pengetahuan berpusat pada manusia yang mudah dipanggil, motivasi yang mereka namai *effectance*, dan motivasi sosial. Kecenderungan itu lebih mungkin muncul ketika seseorang kekurangan hubungan sosial.
+
+Ada dua istilah lain yang membantu kamu menamai pengalaman melihat wajah pada benda. Premack dan Woodruff ([1978](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/does-the-chimpanzee-have-a-theory-of-mind/1E96B02CD9850016B7C93BC6D2FEF1D0)) mendefinisikan teori pikiran (*theory of mind*) sebagai kemampuan menyematkan keadaan mental pada diri sendiri dan pada pihak lain, lalu bertanya apakah simpanse memilikinya. Merasa dipandangi oleh sebuah mobil berarti menyematkan keadaan mental semacam itu pada benda mati. Wajah yang tampak pada benda semacam itu termasuk pareidolia, yaitu menangkap gambar bermakna pada pola yang acak atau samar, seperti melihat seekor anjing pada gumpalan awan ([Merriam-Webster](https://www.merriam-webster.com/dictionary/pareidolia)).
+
+### Muka Mobil dan Rupa Robot
+
+Orang memberi sifat dan emosi pada bagian depan mobil, seperti ditemukan Windhager dan rekan-rekannya dalam [studi tahun 2008](https://link.springer.com/article/10.1007/s12110-008-9047-z). Ciri-ciri muka mobil itu berjalan seiring dengan penilaian tersebut, dengan pola yang menyerupai cara orang menilai wajah manusia.
+
+Lain ceritanya bila yang dibuat menyerupai manusia adalah sebuah robot. Dalam esai tahun 1970, [Masahiro Mori](https://spectrum.ieee.org/the-uncanny-valley) mengajukan gagasan lembah ganjil (*uncanny valley*). Rasa suka pada robot yang mirip manusia naik, lalu anjlok menjadi rasa jijik ketika rupanya mendekati makhluk hidup tanpa benar-benar sampai. Gagasan itu sebuah hipotesis, dan sebaiknya dibaca begitu.
+
+### Tatapan Anjing yang Kita Tafsirkan
+
+Di rumah, kebiasaan yang sama bisa mendarat pada hewan peliharaan.
+
+Ambil contoh, seekor anjing menunduk dengan mata memelas di samping sandal yang tergigit, dan pemiliknya langsung membaca rasa bersalah di sana. Tatapan itu tidak lebih sering muncul setelah anjing melanggar larangan dibanding setelah ia patuh, begitu yang didapati Horowitz ([2009](https://doi.org/10.1016/j.beproc.2009.03.014)) pada 14 anjing yang ia amati. Tatapan itu justru lebih sering muncul saat pemiliknya memarahi. Pada anjing-anjing itu, tatapan bersalah menanggapi isyarat pemilik, dan tidak menunjukkan bahwa si anjing sadar telah berbuat salah.
+
+Ikatan dengan hewan peliharaan sendiri punya catatan yang lebih hangat. Para pemilik hewan peliharaan yang diteliti McConnell dan rekan-rekannya ([2011](https://doi.org/10.1037/a0024506)) lebih baik pada beberapa ukuran kesejahteraan, dan hewan itu berperan sebagai dukungan sosial bagi mereka. Yang diukur di sana adalah kepemilikan hewan; penelitian itu tidak menguji apakah memanusiakan hewan ikut berperan.
+
+### Inti Pembahasan
+
+- Antropomorfisme, dari *anthrōpos* dan *morphē*, berarti memberikan sifat manusia kepada sesuatu selain manusia, dari dewa-dewa yang dibahas Xenophanes sampai muka sebuah mobil.
+- Kecenderungan ini umum dan tidak selalu muncul; menurut Epley dan rekan-rekannya, ia lebih mungkin muncul saat seseorang kekurangan hubungan sosial.
+- Pada 14 anjing yang diamati Horowitz, tatapan bersalah mengikuti isyarat pemilik, sementara lembah ganjil Mori tetap sebuah hipotesis tentang robot yang rupanya hampir menyerupai makhluk hidup.
+
+Melihat wajah sendiri pada benda di sekitar kita baru separuh jalan. Separuh lainnya adalah menaruh manusia di tengah, lalu menimbang hutan, sungai, dan hewan dari titik itu.
+
+
+<!-- Chapter: 06_antroposentrisme-dalam-etika-lingkungan -->
+
+## Antroposentrisme dalam Etika Lingkungan
+
+Arti pusat dalam antroposentrisme tampaknya bermula dari benda yang menusuk, karena *kentron* dalam bahasa Yunani juga berarti tongkat runcing dan sengat.
+
+Perjalanan arti itu terdengar ganjil untuk sebuah kata yang kini dipakai dalam perdebatan etika. Antroposentrisme adalah cara memandang yang menaruh manusia di tengah, lalu menakar segala hal lain dari titik itu.
+
+### Pusat yang Berawal dari Ujung Runcing
+
+Kata ini merangkai *anthrōpos* dengan κέντρον (*kentron*), dan jejak tusukan tadi masih terbaca di kamus. [Wiktionary](https://en.wiktionary.org/wiki/%CE%BA%CE%AD%CE%BD%CF%84%CF%81%CE%BF%CE%BD) mencatatnya sebagai ujung yang tajam, tongkat runcing penusuk, juga sengat. Kata yang sama dipakai untuk kaki jangka yang ditancapkan diam di atas kertas, dan dalam geometri untuk pusat lingkaran.
+
+Gerak tangan saat menggambar lingkaran dengan jangka memperlihatkan hubungan keduanya. Satu kaki menusuk dan tidak bergeser, kaki yang lain berputar mengelilinginya. Setiap titik pada garis lingkaran mendapat tempatnya dari jarak ke tusukan pertama itu. Gambar sederhana ini cocok untuk cara pandang yang sedang kita bicarakan, karena di dalamnya manusia menjadi kaki yang diam dan segala sesuatu diukur dari sana.
+
+Dalam bahasa Inggris, *anthropocentric* berarti menempatkan manusia di pusat dan mendahulukannya di atas pertimbangan lain apa pun. Kata bendanya, [*anthropocentrism*](https://en.wiktionary.org/wiki/anthropocentrism), baru tercatat sekitar tahun 1905 sampai 1910.
+
+### Manusia sebagai Ukuran
+
+Jauh sebelum istilah itu lahir, Protagoras membuka karyanya yang berjudul *Kebenaran* dengan sebuah kalimat yang kini dikenal sebagai fragmen 80B1 DK. Dalam parafrase bebas, kalimat itu menyebut manusia sebagai takaran bagi semua hal. Hal yang ada diukur olehnya sebagai ada, dan hal yang tidak ada diukur olehnya sebagai tidak ada.
+
+Kalimat sependek itu mudah dipinjam untuk keperluan apa saja. Entri [Stanford Encyclopedia of Philosophy tentang Protagoras](https://plato.stanford.edu/entries/protagoras/) mengingatkan bahwa maknanya masih diperdebatkan. Ia sering dibaca sebagai pijakan awal relativisme, dan pembacaan itu tidak menyangkut etika lingkungan. Jadi, kalau kalimat itu dikutip untuk membela kepentingan manusia atas alam, kutipan itu sudah berpindah rumah dari tempat asalnya.
+
+### Kuat dan Lemah menurut Norton
+
+Di dalam etika lingkungan modern, antroposentrisme punya lebih dari satu kadar. Pada 1984 Bryan Norton membedakan antroposentrisme kuat dan antroposentrisme lemah dalam [sebuah artikel di jurnal *Environmental Ethics*](https://pdcnet.org/enviroethics/content/enviroethics_1984_0006_0002_0131_0148). Ia berpendapat bahwa versi yang lemah pun bisa menopang sebuah etika lingkungan.
+
+Ensiklopedia yang sama, dalam [entri etika lingkungan](https://plato.stanford.edu/entries/ethics-environmental/), juga menggambarkan antroposentrisme prudensial, yaitu merawat alam karena kesejahteraan manusia bergantung padanya.
+
+Misalnya, kamu hadir dalam rapat di balai desa tentang rencana bendungan yang kelak menenggelamkan sebuah lembah. Warga bergantian bertanya tentang ganti rugi, tentang sawah yang akan teraliri, tentang jalan yang dijanjikan, dan tidak ada pertanyaan yang menyinggung raja udang yang sering hinggap di batu sungai, atau pohon-pohon tua yang akarnya menahan tebing. Semua timbangan di ruangan itu berporos pada manusia.
+
+Dengan nada prudensial, kamu cukup bertanya apa jadinya air sumur dan ikan tangkapan desa setelah lembah tergenang. Pusatnya masih manusia, dengan jarak pandang yang lebih jauh, karena pertanyaanmu ikut menghitung anak-anak yang kelak tumbuh di desa itu.
+
+### Lingkaran Pertimbangan yang Melebar
+
+Sebagian filsuf ingin menggeser kaki jangka itu. Biosentrisme, yang dirumuskan Paul Taylor pada 1981 dan 1986, memandang setiap makhluk hidup memiliki kebaikannya sendiri sehingga layak dihormati. Taylor merumuskan sikap itu sebagai kewajiban manusia terhadap makhluk hidup, dan ia tidak memakai bahasa hak. Dari sudut ini, sebatang pohon tua punya kebaikannya sendiri sebelum ada orang yang menghitung kayunya. Ekosentrisme melebarkan lingkaran lebih jauh lagi dengan bersandar pada gagasan Leopold tentang komunitas tanah (1949).
+
+Istilah *speciesism*, atau spesiesisme, diciptakan Richard Ryder pada 1970-an untuk prasangka yang berpusat pada manusia, sejajar dengan rasisme. Peter Singer kemudian membuat istilah itu dikenal luas, dan istilah tersebut kini dibahas dalam [kajian tentang status moral hewan](https://plato.stanford.edu/entries/moral-animal/). Dari kacamata ini, hewan ikut mendapat tempat dalam pertimbangan, walau ia tidak bisa angkat bicara.
+
+### Akar Krisis dan Ekologi Dalam
+
+Akar sejarah krisis ekologis menjadi pokok [esai Lynn White Jr. di jurnal *Science*](https://doi.org/10.1126/science.155.3767.1203) pada 1967. Ia berpendapat bahwa sejumlah untaian pemikiran Yahudi-Kristen mendorong eksploitasi alam dengan menegaskan keunggulan manusia. Gagasan itu menjadi tesis yang ramai dibahas. Statusnya masih sebuah tesis, dan ia belum terbukti sebagai penyebab.
+
+Pada 1973 Arne Naess [membedakan gerakan ekologi dangkal dan gerakan ekologi dalam](https://doi.org/10.1080/00201747308601682). Sepasang nama itu memberi kamu kata-kata untuk membedakan dua cara memandang alam. Dengan kata-kata itu, kamu bisa ikut menimbang kebutuhan manusia sambil bertanya tentang sungai dan hutan sendiri.
+
+### Yang Perlu Kamu Ingat
+
+- *Kentron* tampaknya bermula dari ujung yang menusuk sebelum menjadi pusat lingkaran, dan kata *anthropocentrism* baru tercatat sekitar 1905 sampai 1910.
+- Kalimat Protagoras tentang manusia sebagai takaran masih diperdebatkan maknanya dan biasanya dibaca sebagai soal relativisme.
+- Norton berpendapat antroposentrisme lemah pun bisa menopang etika lingkungan, sementara biosentrisme, ekosentrisme, kritik spesiesisme, tesis White, dan pembedaan Naess menggugat pusat itu dari arah masing-masing.
+
+Sesudah pandangan-pandangan itu disandingkan, menunjuk di mana pusatnya terasa jauh lebih sulit.
+
+
+<!-- Chapter: 07_antropoid-dan-kerabat-terdekat-manusia -->
+
+## Antropoid dan Kerabat Terdekat Manusia
+
+Ada rasa ganjil ketika kamu melihat gerakanmu sendiri muncul pada tubuh makhluk lain, seperti pada seekor orangutan di balik kaca kebun binatang.
+
+Untuk kemiripan itu ada sebuah kata Yunani.
+
+### Rupa yang Menyerupai Manusia
+
+Kata antropoid berasal dari ἀνθρωποειδής (*anthrōpoeidēs*), gabungan *anthrōpos* dengan akhiran *-eidēs* yang berarti serupa dalam bentuk. Dalam bahasa Inggris kata ini punya dua pemakaian menurut [Wiktionary](https://en.wiktionary.org/wiki/anthropoid), untuk sesuatu yang menyerupai manusia dan untuk seekor kera. Kedua arti itu bisa berlaku pada makhluk yang sama, karena orangutan yang tampak serupa manusia memang seekor kera.
+
+### Kera, Monyet, dan Tempat Manusia
+
+Dalam ilmu primata, antropoid adalah nama sebuah kelompok, dan kelompok ini punya dua nama. Anthropoidea dan Simiiformes menunjuk himpunan hewan yang sama, yang kini ditempatkan sebagai infraordo di dalam primata haplorhini. Skema yang lebih tua menjadikan Anthropoidea sebuah subordo yang berhadapan dengan prosimian. Nama mana yang lebih berhak didahulukan masih diperdebatkan para ahli, seperti dirangkum [artikel Wikipedia tentang simian](https://en.wikipedia.org/wiki/Simiiformes).
+
+Para simian terbagi menjadi dua cabang. Monyet Dunia Baru berada dalam Platyrrhini, sementara monyet Dunia Lama dan kera berkumpul dalam Catarrhini. Di antara kera, [owa atau gibon](https://en.wikipedia.org/wiki/Gibbon) tergolong kera kecil. Kera besar terdiri atas simpanse, gorila, orangutan, dan manusia. Orangutan dan kamu yang sedang membaca halaman ini sama-sama kera besar, sama-sama anggota Hominoidea, dan tidak ada anak tangga yang menaruh salah satunya di puncak.
+
+Tarsius ikut menggeser garis lama itu. Hewan ini ditempatkan bersama simian dalam Haplorhini, sehingga kata prosimian tidak lagi bisa dipakai sebagai lawan kata antropoid.
+
+### Angka di Balik Kemiripan Genetik
+
+Genom simpanse dibandingkan dengan genom manusia dalam [makalah urutan awal genom simpanse di Nature](https://www.nature.com/articles/nature04072) pada 2005. Perbedaan pada satu huruf DNA rata-rata sekitar 1,23 persen, dan yang sudah tetap pada tiap spesies 1,06 persen atau kurang. Potongan DNA yang tersisip atau hilang menambah sekitar 1,5 persen urutan yang khas bagi masing-masing garis keturunan.
+
+Simpanse adalah kerabat terdekat manusia yang masih hidup, sebut siaran berita [Broad Institute](https://broadinstitute.org/news/comparison-human-and-chimpanzee-genomes-reveals-striking-similarities-and-differences) pada tahun yang sama, yang meringkas hasil itu menjadi dua angka. Pada urutan yang bisa dibandingkan langsung, kedua genom hampir 99 persen identik. Bila sisipan dan potongan yang hilang ikut dihitung, angkanya turun menjadi sekitar 96 persen. Kedua garis keturunan berpisah kira-kira 6 juta tahun lalu. Dua angka persentase itu sama-sama sahih karena hasilnya bergantung pada cara menghitung. Jadi setiap kali kamu membaca klaim kemiripan genetik dalam persen, tanyakan dulu apa yang dihitung.
+
+Perbedaan lain terlihat pada kromosom. Manusia punya 23 pasang kromosom, sedangkan kera besar lainnya punya 24 pasang, dan owa memiliki jumlah yang berbeda lagi. Kromosom 2 manusia terbentuk dari penyatuan dua kromosom leluhur kera, sebagaimana dijelaskan dalam [analisis kromosom 2 dan 4 di genome.gov pada 2005](https://genome.gov/13514624/2005-release-scientists-analyze-chromosomes-2-and-4).
+
+### Kebiasaan yang Berbeda di Tiap Komunitas Simpanse
+
+Kemiripan juga bisa dicari dalam perilaku. Data tujuh penelitian jangka panjang tentang simpanse, dengan total 151 tahun pengamatan, digabungkan Whiten dan rekan-rekannya pada 1999. Di dalamnya mereka menemukan 39 pola perilaku yang lazim di sebagian komunitas dan tidak muncul di komunitas lain. Judul makalahnya, [Cultures in chimpanzees](https://www.nature.com/articles/21415), memakai kata budaya untuk kebiasaan semacam itu.
+
+Pengamatan yang lebih sunyi menyangkut sebuah kelompok yang merawat seekor simpanse betina tua yang sedang sekarat, seperti digambarkan Anderson, Gillies, dan Lock (2010) dalam [Pan thanatology](https://stir.ac.uk/research/hub/publication/812371). Anak perempuannya tetap tinggal sepanjang malam, dan sesudahnya kelompok itu menghindari tempat tersebut. Para penulisnya menegaskan bahwa mereka tidak melihat simbol atau upacara apa pun seputar kematian. Yang tercatat adalah perawatan, kehadiran, dan jarak yang dijaga sesudahnya, dan itu sudah cukup untuk membuat kamu berhenti sejenak.
+
+### Paleoantropologi Membaca Tulang dan Jejak
+
+Satu turunan lagi menarik *anthrōpos* ke masa yang jauh lebih tua. Paleoantropologi menggabungkan παλαιός (*palaios*), yang [berarti tua](https://en.wiktionary.org/wiki/%CF%80%CE%B1%CE%BB%CE%B1%CE%B9%CF%8C%CF%82), dengan *anthrōpos* dan *-logia*. Bidang ini adalah cabang paleontologi sekaligus antropologi yang merekonstruksi evolusi manusia dari fosil tulang, jejak kaki, alat batu, dan situs tempat semua itu ditemukan, menurut [artikel Wikipedia tentang paleoantropologi](https://en.wikipedia.org/wiki/Paleoanthropology).
+
+Bahan bakunya diam, maka ilmunya meminjam dari banyak arah. Paleoantropologi bersandar pada primatologi, antropologi biologis dan budaya, dan makin lama makin banyak pada genetika.
+
+### Kesimpulan Bab
+
+- Antropoid berasal dari *anthrōpoeidēs*, serupa manusia. Anthropoidea dan Simiiformes adalah dua nama untuk satu kelompok, nama mana yang didahulukan masih diperdebatkan, dan manusia termasuk kera besar.
+- Genom manusia dan simpanse hampir 99 persen atau sekitar 96 persen identik, tergantung cara menghitungnya, dan kromosom 2 manusia lahir dari penyatuan dua kromosom leluhur.
+- Komunitas simpanse dalam tujuh penelitian jangka panjang menunjukkan kebiasaan yang berbeda satu sama lain, dan satu kelompok yang diamati merawat betina tuanya yang sekarat tanpa simbol atau upacara kematian.
+
+Sebagian kecil tubuh kera dan tubuh manusia, kadang hanya sepotong tulang atau sebaris jejak kaki, akhirnya terkunci di dalam batuan. Jejak seperti apa yang sedang ditinggalkan manusia hari ini di lapisan bumi?
+
+
+<!-- Chapter: 08_antroposen-dan-jejak-manusia-di-bumi -->
+
+## Antroposen dan Jejak Manusia di Bumi
+
+Jika kelak seorang ahli geologi menggali bebatuan Bumi jauh di masa depan, apa yang akan dia temukan di lapisan batu yang sedang kita tinggalkan?
+
+Lapisan batuan bisa dibaca seperti halaman buku. Di lapisan bawah, mungkin hanya ada lumpur dan sisa tumbuhan. Di dekat puncak, barangkali muncul hal yang ganjil, seperti butiran plastik dan jejak plutonium. Sejak tahun 2000 hingga 2024, para ilmuwan memperdebatkan apakah lapisan semacam itu layak diberi nama sendiri, Antroposen.
+
+### Kala Baru yang Dinamai dari Manusia
+
+Antroposen dirakit dari dua bagian. Di depan berdiri *anthrōpos*, manusia. Di belakang ada akhiran *-sen* (dalam bahasa Inggris *-cene*) yang berasal dari καινός (*kainos*), artinya baru. Akhiran ini, seperti dicatat [Wiktionary](https://en.wiktionary.org/wiki/-cene), menandai pembagian Kenozoikum, dan Antroposen sengaja dibentuk mengikuti pola nama kala yang sudah ada, yaitu Holosen dan Pleistosen.
+
+Holosen adalah kala yang secara resmi masih kita tempati. Kala ini dimulai sekitar 11.700 tahun sebelum tahun 2000 Masehi, dan [batas awalnya](https://stratigraphy.org/gssps/files/holocene.pdf) ditetapkan pada inti es NGRIP dari Greenland. Dalam pembagian yang lebih halus, kita kini hidup di Zaman Meghalaya dari Holosen.
+
+Gagasan menambah satu kala lagi ditulis Paul Crutzen dan Eugene Stoermer dalam [The Anthropocene](https://mpic.de/3865097/the-anthropocene), terbit di Global Change Newsletter nomor 41 pada Mei 2000. Mereka menawarkan akhir abad ke-18 sebagai titik mula, mengacu pada catatan inti es tentang gas rumah kaca yang mulai naik, sambil mengakui bahwa pilihan itu agak arbitrer. Dua tahun kemudian Crutzen menegaskan lagi gagasannya di jurnal Nature lewat [Geology of mankind](https://doi.org/10.1038/415023a).
+
+### Mencari Garis Awal di Batuan
+
+Memberi nama ternyata baru langkah pertama. Usulan titik awalnya beragam, mulai dari munculnya pertanian, Revolusi Industri sekitar tahun 1780, sampai pertengahan abad ke-20. [Kelompok kerja Antroposen](https://quaternary.stratigraphy.org/working-groups/anthropocene) di bawah Subkomisi Stratigrafi Kuarter memilih yang terakhir, dengan plutonium dari uji coba nuklir sebagai penanda, dan laporan formalnya meletakkan dasar kala itu pada tahun 1952.
+
+Kelompok kerja itu juga memberi suara mengikat, dan hasilnya diumumkan pada 21 Mei 2019, dengan 29 suara setuju dan 4 menolak. Pada Juli 2023 kelompok itu menunjuk Danau Crawford di Ontario sebagai lokasi rujukan yang mereka usulkan.
+
+Usulan itu kandas. Pada Maret 2024 Subkomisi Stratigrafi Kuarter memungut suara dan menolak Antroposen sebagai kala formal, lalu IUGS dan ICS menyetujui hasil itu dalam [pernyataan bersama](https://stratigraphy.org/news/152). Ketua subkomisi sendiri mempersoalkan pemungutan suara tersebut. Hasilnya, di atas kertas kita tetap hidup di Holosen, sementara kata Antroposen terus dipakai untuk menyebut pengaruh manusia pada sistem Bumi.
+
+Perjalanan istilah itu terangkum dalam empat titik waktu berikut.
+
+```mermaid
+timeline
+    accTitle: Perjalanan istilah Antroposen
+    accDescr: Crutzen dan Stoermer mengusulkan istilah Antroposen pada 2000, kelompok kerja memutuskan lewat pemungutan suara 29 lawan 4 pada 2019, Danau Crawford diusulkan sebagai lokasi rujukan pada 2023, dan Subkomisi Stratigrafi Kuarter menolaknya sebagai kala formal pada 2024.
+    title Perjalanan Istilah Antroposen
+    2000 : Crutzen dan Stoermer mengusulkan istilah
+    2019 : Kelompok kerja memilih 29 lawan 4
+    2023 : Danau Crawford diusulkan sebagai lokasi rujukan
+    2024 : Subkomisi menolak sebagai kala formal
+```
+
+### Lapisan yang Sedang Kita Tulis
+
+Lepas dari soal status resmi, beberapa angka tentang Bumi hari ini bisa dibaca langsung. Rata-rata tahunan karbon dioksida di atmosfer global mencapai 422,8 ppm pada 2024, menurut data NOAA yang dirangkum [Climate.gov](https://climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide). Inti es menunjukkan kadarnya tidak pernah melewati 300 ppm selama 800.000 tahun terakhir dan berada di sekitar 280 ppm sebelum Revolusi Industri.
+
+Butiran plastik, yang mungkin kelak ikut terkunci di lapisan batu teratas, sampai ke tempat yang jauh dari pabrik. Kesebelas sampel salju yang diambil Napper dan rekan (2020) dari Gunung Everest mengandung mikroplastik, dengan kadar tertinggi di *base camp* dan sebagian di ketinggian 8.440 meter, seperti diliput [Science News](https://sciencenews.org/article/plastics-remote-places-microplastics-earth-mount-everest).
+
+### Spesies yang Hilang dan Batas Suhu
+
+Hilangnya spesies vertebrata selama satu abad terakhir mencapai hingga 100 kali laju latar yang dihitung secara konservatif, menurut perbandingan Ceballos dan rekan (2015) dalam [kajian mereka](https://mahb.stanford.edu/wp-content/uploads/2015/07/2015_Ceballos-Ehrlich-Barnosky-Accelerated-Mass-Extinction.pdf). Dari perbandingan itulah mereka menyimpulkan bahwa kepunahan massal keenam sedang berlangsung.
+
+Di meja perundingan, angka yang dikejar adalah suhu. [Persetujuan Paris](https://unfccc.int/process-and-meetings/the-paris-agreement), yang diadopsi pada 12 Desember 2015, menargetkan pemanasan global tetap jauh di bawah 2 °C di atas tingkat praindustri dan berupaya membatasinya pada 1,5 °C.
+
+### Ketika Perubahan Disebut Antropogenik
+
+Dari akar yang sama lahir kata sifat *antropogenik*. Kata ini, menurut [EarthWord dari USGS](https://www.usgs.gov/news/earthword-anthropogenic), menunjuk pada perubahan lingkungan yang disebabkan atau dipengaruhi manusia, baik secara langsung maupun tidak langsung. Bagian *anthropo-* menunjuk pada umat manusia, sedangkan *-genic* berkaitan dengan penciptaan. Contohnya antara lain spesies pendatang seperti ikan *snakehead* dan ular piton Burma.
+
+Dua kata ini saling melengkapi. Antroposen mencoba menamai sebuah rentang waktu, sedangkan antropogenik menamai asal sebuah perubahan, entah ikan yang dibawa ke perairan baru entah perubahan lain yang bermula dari tangan manusia.
+
+### Poin Kunci
+
+- Antroposen dibentuk dari *anthrōpos* dan akhiran *-sen* dari *kainos*, mengikuti pola Holosen dan Pleistosen, dan diusulkan Crutzen dan Stoermer pada 2000 dengan titik mula yang mereka akui agak arbitrer.
+- Kelompok kerja memilih pertengahan abad ke-20 sebagai awalnya, tetapi pada Maret 2024 Subkomisi Stratigrafi Kuarter menolaknya sebagai kala formal, keputusan yang dipersoalkan ketua subkomisi itu sendiri.
+- Beberapa temuan bisa dibaca langsung, seperti kadar karbon dioksida 422,8 ppm pada 2024 dan mikroplastik di kesebelas sampel salju dari Everest, sementara klaim kepunahan massal keenam bersandar pada perbandingan dengan laju latar.
+
+Dari skala sebuah planet, sorotan kita kini menyempit ke sesuatu yang bisa diukur dengan pita meteran, yaitu tubuh manusia itu sendiri.
+
+
+<!-- Chapter: 09_mengukur-tubuh-lewat-antropometri -->
+
+## Mengukur Tubuh lewat Antropometri
+
+Meja kerja yang tingginya diambil dari rata-rata semua karyawan bisa berakhir tidak nyaman bagi hampir setiap orang yang duduk di depannya.
+
+Meja seperti itu terlalu rendah bagi karyawan yang jangkung, yang lututnya membentur papan meja, dan terlalu tinggi bagi rekan yang lebih pendek, yang harus mengangkat bahu supaya sikunya sampai ke papan ketik. Angka rata-ratanya sendiri benar. Masalahnya, tidak ada satu pun pemakai meja itu yang tubuhnya persis seukuran angka tersebut. Soal sederhana ini membawa kamu ke sebuah ilmu yang namanya tersusun dari akar yang sudah kamu kenal.
+
+### Asal Nama Antropometri
+
+Kata *anthropometry* tercatat sejak 1839 dan masuk ke bahasa Inggris lewat bahasa Prancis *anthropométrie*, seperti dicatat [Wiktionary](https://en.wiktionary.org/wiki/anthropometry). Ia memadukan *anthrōpos* dengan μέτρον (*metron*), yang berarti ukuran, sehingga namanya sudah merangkum isinya sebagai ukuran manusia. Antropometri adalah pengukuran tubuh manusia untuk menemukan rentang dan rata-rata ukurannya, dan antropologi ragawi, epidemiologi, serta ergonomi sama-sama memakainya. Alatnya antara lain pita ukur, antropometer, dan pemindai tubuh tiga dimensi.
+
+Sejarah ilmu ini juga mencatat upaya mengaitkan ukuran tubuh dengan ras dan sifat kejiwaan, sebuah babak yang pantas diingat setiap kali angka tubuh dibaca.
+
+### Ukuran Statis dan Ukuran Dinamis
+
+Ukuran tubuh bisa dibagi ke dalam dua kelompok, seperti dalam catatan kuliah ergonomi dari [Cornell University](https://ergo.human.cornell.edu/DEA3250Flipbook/DEA3250notes/anthropometry.html). Ukuran statis, yang disebut juga struktural, adalah jarak antara pusat-pusat sendi pada tubuh yang sedang diam dan tanpa pakaian. Ukuran dinamis, atau fungsional, diambil ketika tubuh bergerak atau bekerja. Ke dalamnya masuk jangkauan, ruang bebas, dan volume. Contoh ruang bebas dalam catatan itu terasa akrab, yaitu lebar pintu yang cukup bagi dua orang yang berpapasan.
+
+Jarak dari sendi bahu ke sendi sikumu saat kamu duduk diam adalah ukuran statis. Seberapa jauh tanganmu bisa meraih map di ujung meja tanpa bangkit dari kursi adalah ukuran dinamis. Ukuran statis mirip sebuah potret, sedangkan ukuran dinamis lebih dekat ke rekaman video tentang tubuh yang sama. Orang bekerja sambil bergerak, jadi meja yang ramah memperhitungkan keduanya.
+
+### Lima Ukuran Bertillon
+
+Ukuran tubuh pernah pula dipakai untuk mengenali pelaku kejahatan. Alphonse Bertillon menerbitkan metode identifikasinya pada 1879. Ia mengandalkan lima ukuran, berupa panjang dan lebar kepala, jari tengah, kaki kiri, serta lengan bawah. Pada 1883 metode itu untuk pertama kalinya berhasil mengenali seorang penjahat.
+
+Cara ini tercatat sebagai metode ilmiah identifikasi kriminal pertama yang dipakai secara luas, menurut situs [History of Information](https://www.historyofinformation.com/detail.php?id=521). Bagi kamu yang terbiasa dengan kartu identitas berfoto, gagasan itu terasa ganjil sekaligus cerdik. Seseorang dikenali dari lima angka yang dibawa tubuhnya sendiri.
+
+### Quetelet dan Lahirnya Indeks Massa Tubuh
+
+Gagasan tentang rata-rata tubuh punya sejarah yang panjang. Dalam bukunya tahun 1835, Adolphe Quetelet melukiskan sosok "manusia rata-rata". Di sebuah catatan kaki ia membandingkan dua belas orang pendek dan dua belas orang tinggi dari tiap jenis kelamin, lalu mendapati berat badan kira-kira sebanding dengan kuadrat tinggi badan. Jejak gagasan ini ditelusuri Eknoyan dalam [Nephrology Dialysis Transplantation](https://doi.org/10.1093/ndt/gfm517).
+
+Perbandingan itu kelak dinamai indeks massa tubuh atau IMT, yaitu berat dalam kilogram dibagi kuadrat tinggi dalam meter. [CDC](https://www.cdc.gov/bmi/about/index.html) menyebut IMT sebagai alat penyaring yang cepat dan murah, dan mengingatkan bahwa IMT tidak mengukur lemak tubuh secara langsung. Satu angka sederhana dari catatan kaki abad kesembilan belas kini dipakai untuk menyaring, dan sifatnya sebagai penyaring itulah yang perlu kamu ingat saat membacanya.
+
+### Persentil dan Pakaian Antariksa NASA
+
+Satu jalan keluar dari jebakan rata-rata adalah merancang untuk sebuah rentang. NASA lama mensyaratkan perangkat kerasnya muat bagi orang yang ukurannya berada di antara persentil ke-5 dan ke-95, artinya lima persen ukuran terkecil dan lima persen ukuran terbesar dibiarkan di luar hitungan.
+
+Belakangan, banyak dimensi tubuh awak NASA didapati jatuh di luar rentang tersebut, sebagaimana tertulis dalam dokumen [Anthropometry IMEA 2024-b](https://ntrs.nasa.gov/api/citations/20240009834/downloads/Anthropometry%20IMEA%202024-b.pdf) di server laporan teknis NASA. Karena itu pakaian antariksa harus pas untuk populasi awak yang sesungguhnya. Meja yang tinggi dan rendahnya bisa diatur memberi tempat bagi pemakai yang jangkung maupun yang lebih pendek.
+
+### Tinggi Badan yang Dibaca dari Tulang
+
+Ukuran tubuh juga dibaca ketika tubuh tinggal kerangka. Ahli antropologi forensik membantu memperkirakan jenis kelamin, tinggi badan, usia, dan asal-usul leluhur seseorang dari tulang-tulangnya, seperti dirangkum artikel [Forensic anthropology](https://en.wikipedia.org/wiki/Forensic_anthropology) di Wikipedia. Tinggi badan, misalnya, dapat diperkirakan dari tulang-tulang panjang.
+
+Di ruang kerja seperti ini, angka tubuh berganti peran. Angka yang biasa dipakai untuk merancang benda kini menjadi petunjuk tentang siapa seseorang semasa hidupnya.
+
+### Recap
+
+Antropometri memadukan *anthrōpos* dan *metron*, tercatat sejak 1839, dan mengukur tubuh dalam keadaan diam maupun bergerak. Bertillon mengenali penjahat dengan lima ukuran, sedangkan perbandingan berat dan kuadrat tinggi dari Quetelet kelak menjadi IMT, alat penyaring yang tidak mengukur lemak tubuh secara langsung. NASA lama memakai rentang persentil ke-5 sampai ke-95 lalu mendapati banyak ukuran awaknya di luar rentang itu, dan tulang panjang membantu ahli forensik memperkirakan tinggi badan.
+
+Pita ukur bisa mencatat setiap sentimeter tubuhmu, tetapi ada satu hal tentang dirimu yang tak tertangkap angka mana pun. Hal itu adalah namamu. Dari mana sebuah nama datang, dan apa yang ia ceritakan tentang orang yang menyandangnya?
+
+
+<!-- Chapter: 10_antroponim-dan-kisah-di-balik-nama -->
+
+## Antroponim dan Kisah di Balik Nama
+
+Sebuah nama orang bisa menyimpan pekerjaan leluhur, julukan lama, tempat tinggal keluarga, nama sang ayah, atau arti yang jauh lebih tua dari pemakainya.
+
+Setiap hari kamu memanggil orang dan dipanggil dengan nama, jarang sambil bertanya dari mana nama itu datang. Kata *anthrōpos* ternyata juga bekerja di wilayah yang sedekat itu dengan keseharian, dan di sini ia membantu memberi nama pada ilmu yang menekuni nama orang.
+
+### Ilmu yang Menekuni Nama Orang
+
+Kajian tentang nama diri manusia disebut antroponimi. Kata ini dirangkai dari *anthrōpos* dan akhiran *-onymia*, yang berakar pada ὄνομα (*onoma*), "nama". Menurut [Wiktionary](https://en.wiktionary.org/wiki/anthroponymy), bentuk Inggris *anthroponym* baru tercatat pada 1955, sehingga istilahnya tergolong muda dibanding kebiasaan memberi nama yang ia pelajari.
+
+Pertanyaan pokoknya terdengar ringkas, yaitu apa yang tersimpan di balik sebuah nama, dan jawabannya bisa sangat panjang.
+
+### Empat Asal Nama Keluarga
+
+Nama keluarga belum lazim di Eropa sebelum Abad Pertengahan. [Panduan riset Library of Congress](https://guides.loc.gov/surnames) memetakan empat asal nama belakang, dan ilmu tentang sejarah dan asal-usul nama orang disebut onomastika.
+
+Sumber pertama adalah pekerjaan, seperti pada Miller, Smith, dan Tailor. Kata *smith* dalam bahasa Inggris berarti perajin logam, turunan dari bahasa Inggris Kuno *smiþ*. Baker menunjuk tukang roti, atau pemilik oven bersama.
+
+Julukan menjadi sumber berikutnya. Nama jenis ini mencerminkan ciri tubuh, seperti pada Little, Bigg, atau Redd, dan julukan itu bisa saja diberikan oleh kawan maupun lawan. Sebuah ejekan lama mungkin kini tercetak rapi di paspor seseorang.
+
+Ada pula nama yang lahir dari tempat tinggal. Woods, Lake, atau Meadows merekam lanskap di sekitar rumah leluhur, dan Atwood semula dipakai untuk orang yang tinggal di dekat hutan.
+
+Sumber keempat adalah pola penamaan yang memakai nama ayah. Johnson berarti "putra John", gabungan nama John dengan akhiran *-son*. Banyak negeri punya pola "putra dari" atau "putri dari" semacam ini, dan di sebagian tempat nama itu berganti pada setiap generasi.
+
+Coba ingat nama belakang teman, penulis, atau pemain bola berbahasa Inggris yang kamu kenal. Dengan empat golongan ini di kepala, kamu bisa mencoba menebak apakah leluhurnya membuat roti, tinggal dekat danau, atau pernah dijuluki karena tubuhnya yang mungil.
+
+### Islandia dan Nama yang Berganti Tiap Generasi
+
+Islandia menjaga pola terakhir itu tetap hidup. Seorang anak di sana menerima nama belakang dari nama ayahnya dalam bentuk genitif, ditambah *-son* untuk anak laki-laki atau *-dóttir* untuk anak perempuan. Dalam sebagian kasus nama ibu yang dipakai sebagai dasar. Aturannya dijelaskan oleh lembaga registri negeri itu, [Þjóðskrá](https://skra.is/english/people/names/namegiving). Karena nama orang tua menjadi dasarnya, nama belakang di sana bisa berbeda dari satu generasi ke generasi berikutnya.
+
+Masyarakat Minangkabau mengikuti logika lain yang juga berpusat pada keluarga. Mereka [menarik garis keturunan lewat ibu](https://en.wikipedia.org/wiki/Minangkabau_people), dan dari ibu pula seorang anak mewarisi klannya. Aturan ini mengatur garis keturunan dan keanggotaan klan, dan nama diri si anak tidak ikut diubah olehnya.
+
+### Ketika Orang Tua Dipanggil dengan Nama Anaknya
+
+Kebiasaan menyapa orang tua lewat nama anaknya disebut [teknonimi](https://en.wikipedia.org/wiki/Teknonymy). Istilahnya diperkenalkan Edward Burnett Tylor pada 1889, dari *téknon* (anak) dan *onoma* (nama).
+
+Contohnya, setelah seorang bayi lahir, tetangga barangkali mulai memanggil ibunya "Ibu" disusul nama si bayi, dan nama sang ibu sendiri pelan-pelan jarang terdengar. Di sini sebuah nama mendapat tugas baru tanpa diubah satu huruf pun, karena nama si anak kini ikut menandai siapa orang tuanya.
+
+### Doa dan Kemuliaan yang Tersimpan dalam Nama
+
+Sebagian nama membawa makna yang jauh lebih tua dari pemakainya. Nama Ibrani [Yohanan](https://en.wiktionary.org/wiki/%D7%99%D7%95%D7%97%D7%A0%D7%9F) berarti "Tuhan bermurah hati", sebuah syukur yang diucapkan setiap kali seseorang memanggilnya. [Robert](https://en.wiktionary.org/wiki/Robert) berasal dari nama Jermanik yang kurang lebih berarti "kemuliaan yang bersinar". Arti seperti itu memberi sebuah nama bobot yang melampaui bunyinya, meski pemakainya hari ini belum tentu memikirkannya.
+
+Coba cari arti namamu sendiri, atau nama orang-orang terdekatmu. Bisa jadi ada syukur atau pujian lama yang tersimpan di dalamnya.
+
+### Satu Nama di Tanah Air
+
+[Sulistyo Basuki dari UIN Syarif Hidayatullah Jakarta](https://uinjkt.ac.id/id/mungkinkah-negara-mengatur-penentuan-nama) mencatat bahwa Permendagri Nomor 73 Tahun 2022 meminta nama sekurang-kurangnya dua kata, sementara beberapa suku bangsa di Indonesia terbiasa memakai satu nama. Ia memberi contoh nama tunggal Jawa seperti Respati, Tumpak, dan Gludug untuk laki-laki, serta Bawon, Demirah, dan Desimah untuk perempuan.
+
+Bagi pemiliknya, satu kata itu sudah lengkap. Nama satu kata dan nama dua kata yang diminta aturan tadi sama-sama nama yang utuh, hanya lahir dari kebiasaan yang berbeda.
+
+### Gagasan Utama
+
+- Antroponimi, dari *anthrōpos* dan *onoma*, mengkaji nama diri manusia, dan istilah Inggrisnya baru tercatat pada 1955.
+- Library of Congress memetakan empat asal nama keluarga (pekerjaan, julukan, tempat tinggal, dan nama ayah), sedangkan Islandia masih menurunkan nama belakang dari nama ayah, dalam sebagian kasus ibu.
+- Teknonimi memanggil orang tua lewat nama anaknya, Yohanan dan Robert masih membawa arti lamanya, dan beberapa suku bangsa di Indonesia memakai satu nama walau aturan meminta dua kata.
+
+Lewat nama, bahasa menyapa manusia dengan ramah. Namun akar yang sama juga melekat pada kata yang jauh lebih kelam, kata tentang manusia yang menjadi santapan sesamanya.
+
+
+<!-- Chapter: 11_antropofagi-dalam-sejarah-dan-ilmu -->
+
+## Antropofagi dalam Sejarah dan Ilmu
+
+Antropofagi terdengar seperti istilah yang lahir di ruang laboratorium, padahal kata ini menamai perbuatan yang membuat hampir semua orang bergidik.
+
+Ucapkan dua kata ini pelan-pelan. Kanibal langsung memanggil bayangan yang gelap, sementara antropofagi terdengar seperti nama prosedur di rumah sakit. Jarak itulah yang membuatnya berguna. Kata yang tenang memberi kita cara membicarakan hal yang tabu tanpa terseret rasa ngeri, sehingga perhatian bisa tertuju pada sejarah, budaya, dan kesehatan yang tersimpan di baliknya.
+
+### Dua Akar Yunani dan Satu Nama dari Catatan Columbus
+
+Susunannya sederhana. Entri [anthropophagy di Wiktionary](https://en.wiktionary.org/wiki/anthropophagy) menguraikan kata itu sebagai gabungan *anthropo-* dan *-phagy*, dan bagian kedua itu berasal dari [φαγεῖν](https://en.wiktionary.org/wiki/%CF%86%CE%B1%CE%B3%CE%B5%E1%BF%96%CE%BD) (*phagein*), "makan". Hasilnya adalah nama untuk perbuatan memakan daging manusia. Separuh pertamanya sudah kamu kenal di bab 1, jadi yang baru di sini hanya separuh kata.
+
+Kata sehari-harinya menempuh jalan berbeda. [*Cannibal*](https://en.wiktionary.org/wiki/cannibal) datang lewat bahasa Spanyol dari kata Taíno *caniba*, nama yang dicatat Columbus untuk orang Karib yang ditakuti. Satu perbuatan akhirnya punya dua nama dengan riwayat yang sama sekali lain.
+
+### Dari Upacara Kematian sampai Medan Permusuhan
+
+Entri [Cannibalism di Encyclopedia.com](https://encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/customs-and-artifacts/cannibalism) mencatat bahwa para antropolog membedakan dua arah. Endokanibalisme adalah memakan anggota kelompok sosial sendiri, paling sering di dalam upacara pemakaman atau kematian. Eksokanibalisme adalah memakan anggota kelompok lain, kerap kali musuh, dan maknanya umumnya berkisar pada dominasi, balas dendam, atau penghancuran lawan.
+
+Pembedaan itu terbatas gunanya untuk menggambarkan bentuk-bentuk nyata yang rumit. Anggap saja keduanya peta kasar. Peta itu membantu kamu bertanya siapa yang dimakan dan dalam hubungan apa, sebelum buru-buru menilai.
+
+### Kuru di Dataran Tinggi Papua Nugini
+
+Orang Fore di dataran tinggi timur (Eastern Highlands) Papua Nugini mengenal penyakit otak mematikan bernama kuru. Dalam bahasa Fore, kata itu berarti gemetar karena dingin atau demam. Gajdusek dan Zigas pertama kali melaporkannya kepada dunia kedokteran Barat pada 1957. Sekitar 1.000 orang meninggal karena kuru antara 1957 dan 1961, penyakit ini menyebar lewat jamuan dalam upacara kematian, dan masa inkubasinya bisa lebih dari 50 tahun ([Liberski, 2013](https://doi.org/10.3390/pathogens2030472); [Alpers, 2008](https://doi.org/10.1098/rstb.2008.0071)). Angka terakhir itu layak kamu renungkan sejenak. Seseorang bisa tertular saat masih muda dan baru jatuh sakit ketika rambutnya sudah memutih.
+
+Kuru termasuk penyakit prion. Ia berkerabat dengan *bovine spongiform encephalopathy* pada sapi, meski keduanya tetap penyakit yang berbeda.
+
+Gajdusek berbagi [Hadiah Nobel Fisiologi atau Kedokteran 1976](https://www.nobelprize.org/prizes/medicine/1976/gajdusek/facts/) atas penemuan tentang asal-usul dan penyebaran penyakit infeksi. Pada 1997, [hadiah yang sama](https://nobelprize.org/prizes/medicine/1997/ceremony-speech) jatuh kepada Prusiner atas penemuan prion.
+
+### Herodotus dan Kaum Androphagi
+
+Manusia yang memakan sesamanya juga muncul dalam tulisan Herodotus. Dalam [Histories 4.106](https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0016.tlg001.perseus-eng2:4.106), Herodotus menggambarkan kaum *Androphagi*, "pemakan manusia", sebagai pengembara dengan bahasa sendiri yang tidak mengenal keadilan maupun hukum. Ia juga menyebut mereka satu-satunya bangsa di kawasan itu yang memakan manusia.
+
+Coba baca ulang uraian itu. Kebiasaan makan diletakkan bersebelahan dengan ketiadaan hukum, seakan keduanya tanda dari hal yang sama. Uraian semacam ini bisa kamu baca sebagai catatan tentang sebuah bangsa, sekaligus sebagai cermin cara seorang penulis memandang orang yang asing baginya.
+
+### Yang Bisa Diceritakan Sepotong Tulang
+
+Contohnya, seorang mahasiswa arkeologi menemukan tulang manusia dengan bekas yang mencurigakan, dan godaan pertamanya tentu menyusun cerita lengkap dari bekas itu. Tinjauan [Bello (2025)](https://doi.org/10.1007/s10816-024-09676-3) menahan godaan semacam ini. Jejak pada tulang saja belum cukup untuk memisahkan kanibalisme demi bertahan hidup dari kanibalisme ritual, sehingga peneliti perlu membaca konteks temuannya.
+
+Bagi mahasiswa itu, pekerjaan baru dimulai. Tulang itu hanya satu saksi, dan ia butuh saksi lain sebelum berani bercerita.
+
+### Dua Kisah Bertahan Hidup
+
+Catatan [National Park Service tentang rombongan Donner-Reed](https://www.nps.gov/cali/learn/historyculture/donner-reed-party.htm) dimulai pada 1846, ketika 87 orang memulai perjalanan. Empat puluh di antaranya meninggal pada musim dingin itu. Sebagian penyintas memakan jenazah mereka yang sudah tiada, dan semua yang masih hidup diselamatkan pada musim semi 1847.
+
+Kisah kedua terjadi di Pegunungan Andes. Pada 13 Oktober 1972, [penerbangan 571 Angkatan Udara Uruguay](https://web.archive.org/web/20180614165045/https:/www.britannica.com/event/Uruguayan-Air-Force-flight-571) jatuh dengan 45 orang di dalamnya, termasuk sebuah tim rugbi amatir. Enam belas orang selamat setelah lebih dari dua bulan, dan mereka bertahan dengan memakan jenazah korban.
+
+Dua peristiwa itu terjadi di tempat dan masa yang berbeda, dan keduanya sampai kepada kita lewat angka yang sama dinginnya. Berapa yang berangkat, berapa yang meninggal, berapa yang pulang. Membaca dua kisah ini, kamu mungkin merasakan iba lebih kuat daripada rasa ngeri. Di sini pun konteks ikut menentukan cara kita menimbang perbuatan yang sama.
+
+### Catatan Akhir Bab
+
+Antropofagi merangkai *anthrōpos* dan *phagein*, sementara *cannibal* datang lewat bahasa Spanyol dari kata Taíno *caniba*. Para antropolog membedakan endokanibalisme dan eksokanibalisme, meski pembedaan itu terbatas gunanya untuk bentuk nyata yang rumit. Kuru menyebar lewat jamuan upacara kematian orang Fore, dan sepotong tulang saja belum cukup untuk membedakan kanibalisme ritual dari kanibalisme bertahan hidup.
+
+Ketakutan pada manusia yang memakan sesamanya punya saudara dalam mitos, tempat manusia sendiri berubah wujud menjadi serigala.
+
+
+<!-- Chapter: 12_likantropi-dan-mitos-manusia-serigala -->
+
+## Likantropi dan Mitos Manusia Serigala
+
+Raja Arkadia bernama Lycaon menyajikan daging seorang sandera kepada Jupiter, lalu lari sambil melolong dengan tubuh yang berubah menjadi serigala.
+
+Jupiter sendiri yang menuturkan kisah itu dalam buku pertama [Metamorphoses karya Ovid, terjemahan Kline](https://ovid.lib.virginia.edu/trans/Metamorph.htm). Lycaon mengejek keilahian Jupiter. Diam-diam ia merencanakan pembunuhan, menunggu sang dewa terlelap agar bisa menghabisinya dalam tidur. Raja itu juga membunuh seorang sandera dan menghidangkan dagingnya. Jupiter membalas dengan menghantam rumahnya dengan api.
+
+Lycaon kabur sambil melolong. Pakaiannya berubah menjadi bulu yang kasar dan berdiri, lengannya menjadi kaki. Rambut kelabunya tidak berubah, begitu pula wajahnya yang garang. Ovid membiarkan kedua tanda itu tinggal, sehingga serigala yang berlari itu masih menyandang rupa sang raja. Kalau kamu membayangkan adegannya, yang muncul adalah seekor serigala beruban dengan wajah garang yang sama seperti ketika ia masih duduk di singgasana.
+
+### Serigala dan Manusia dalam Satu Kata
+
+Bahasa Yunani menyimpan pertemuan itu dalam satu kata, [λυκάνθρωπος](https://en.wiktionary.org/wiki/%CE%BB%CF%85%CE%BA%CE%AC%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82) (*lykanthrōpos*). Bagian depannya adalah λύκος (*lykos*), serigala. Bagian belakangnya adalah *anthrōpos*, kata manusia yang asal-usulnya sudah kita telusuri di bab 1. Dua kata benda dijahit menjadi satu makhluk, dan makhluk itu berdiri di perbatasan antara hutan dan rumah.
+
+Dari kata itu lahir likantropi, yang dalam [kamus Wiktionary](https://en.wiktionary.org/wiki/lycanthropy) memikul dua makna sekaligus. Makna pertama adalah keadaan manusia serigala dalam mitos. Makna kedua adalah delusi seseorang yang yakin dirinya serigala atau hewan lain. Satu kata menaungi dua wilayah, yaitu dongeng dan klinik, dan bab ini akan singgah di keduanya. Ucapkan pelan-pelan, li-kan-tro-pi, dan kamu bisa mendengar serigala di suku awalnya dan manusia di sisanya.
+
+Lycaon sendiri adalah [raja mitologis Arkadia](https://en.wiktionary.org/wiki/Lycaon) yang diubah Zeus menjadi serigala. Dalam puisi Ovid, dewa yang menjatuhkan hukuman itu bernama Jupiter.
+
+### Malam Terang di Antara Makam
+
+Kisah manusia serigala yang lain datang dari [Satyricon karya Petronius, bagian 62](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2007.01.0027%3Atext%3DSatyricon%3Asection%3D62). Penceritanya seorang tokoh bernama Niceros.
+
+Seorang prajurit berjalan pada malam hari, di bawah bulan yang bersinar terang. Jalan itu melintasi deretan makam. Di sana, di antara batu-batu nisan, prajurit itu menanggalkan pakaiannya, lalu berubah menjadi serigala. Keesokan harinya ia terbaring di ranjang, sementara seorang dokter merawat lehernya. Niceros pun tahu bahwa prajurit itu seorang manusia serigala.
+
+Bulan ada di cerita itu, dan perannya sederhana. Cahayanya menerangi jalan dan membuat makam-makam terlihat, sedangkan cerita Niceros tidak menjadikannya syarat perubahan. Setidaknya dalam penuturan Niceros, bulan hanya menjadi lampu yang kebetulan menyala malam itu.
+
+### Purnama dalam Film Manusia Serigala
+
+Sebagai contoh, kamu menonton film manusia serigala lama pada suatu malam, dan sosok di layar berubah setiap kali bulan purnama muncul di langit. Kamu mungkin mengira aturan itu sudah berumur ribuan tahun, setua kisah Lycaon. Kamu melirik ke jendela, melihat bulan bulat di atas atap, lalu menarik selimut sampai ke dagu. Lolongan di layar terdengar lebih panjang dari biasanya, dan setiap kali awan menutup bulan, kamu menahan napas. Aturan yang membuatmu ngeri itu tampaknya jauh lebih muda daripada yang kamu kira.
+
+Sajak dalam film [The Wolf Man (1941)](https://en.wikipedia.org/wiki/The_Wolf_Man_%281941_film%29) ditulis oleh penulis skenario Curt Siodmak, dan versi awalnya menyebut bulan musim gugur. Film-film sesudahnya menjadikan bulan purnama sebagai pemicu perubahan. Purnama yang kita kenal sekarang lebih tepat dibaca sebagai konvensi film modern, sementara dalam kisah Niceros tadi bulan hanya menerangi panggung. Lain kali kamu menonton adegan serupa, kamu boleh menduga bahwa jam weker sang manusia serigala dipasang oleh para pembuat film.
+
+### Ketika Seseorang Yakin Dirinya Berubah
+
+Makna kedua likantropi membawa kita keluar dari dongeng. Bagi penonton film, berubah menjadi serigala adalah tontonan yang selesai saat lampu bioskop menyala. Bagi sebagian kecil orang, perubahan itu terasa sedang terjadi pada tubuhnya sendiri.
+
+Likantropi klinis adalah delusi langka, yaitu keyakinan bahwa diri sedang berubah menjadi hewan. Tinjauan sistematis [Guessoum dan rekan-rekannya di Frontiers in Psychiatry (2021)](https://doi.org/10.3389/fpsyt.2021.718101) mengumpulkan 43 kasus, dengan hewan berupa serigala atau anjing. Kasus-kasus itu berkaitan dengan skizofrenia, depresi psikotik, gangguan bipolar, dan psikosis lain, dan obat antipsikotik mungkin membantu. Di titik ini likantropi berpindah dari cerita seram ke ruang periksa psikiater. Kalau suatu hari kamu menemukan istilah ini dalam tulisan kedokteran, makna kedua inilah yang dimaksud.
+
+### Key Takeaways
+
+- Likantropi berasal dari *lykos* (serigala) dan *anthrōpos* (manusia), dan maknanya mencakup manusia serigala dalam mitos sekaligus delusi menjadi hewan.
+- Dalam kisah Niceros pada Satyricon, bulan sekadar menerangi jalan, sedangkan purnama sebagai pemicu tampaknya konvensi film yang tumbuh sesudah The Wolf Man (1941).
+- Likantropi klinis adalah delusi langka yang dalam 43 kasus tinjauan 2021 berkaitan dengan psikosis, dan antipsikotik mungkin membantu.
+
+Serigala ini menutup barisan. Antropologi, filantropi, misantropi, antroposen, antropofagi, sampai likantropi membawa manusia yang sama di dalam namanya, dan sekarang seluruh keluarga kata itu bisa kamu jajarkan dalam satu pandangan.
+
+
+<!-- Chapter: 13_warisan-anthropos-dalam-kosakata-dunia -->
+
+## Warisan Anthropos dalam Kosakata Dunia
+
+Sebelas kata utama yang kamu temui di buku ini, dari antropologi sampai likantropi, tumbuh dari satu akar Yunani dan muat dicatat di satu halaman.
+
+Akar itu adalah ἄνθρωπος (*anthrōpos*), manusia. Dari akar itu tumbuh antropologi, filantropi, misantropi, antropomorfisme, antroposentrisme, antropoid, Antroposen, antropometri, antroponimi, antropofagi, dan likantropi. Setiap kata itu menggandeng satu unsur Yunani lain sebagai pasangan.
+
+Sekilas, sebelas kata itu mirip deretan hafalan menjelang ujian. Kalau dibaca pelan, ia lebih menyerupai peta. Kata yang sama muncul di ruang kuliah, di meja yayasan amal, di catatan para pengamat primata, di perdebatan para ahli lapisan batuan, dan di cerita seram tentang serigala. Bab penutup ini mengajak kamu membaca ulang deretan itu dengan bekal dua belas bab sebelumnya.
+
+### Ilmu, Sikap, dan Cara Memandang
+
+Sebagian pasangan itu menghasilkan nama ilmu. Antropologi merangkai *anthrōpos* dengan akhiran *-logia* lewat bahasa Latin Baru, dan di bab 2 kamu sudah melihat bagaimana ilmu ini memandang manusia secara utuh. Antropometri menggandeng μέτρον (*metron*), ukuran, untuk mengukur tubuh manusia seperti yang diurai di bab 9. Antroponimi meminjam ὄνομα (*onoma*), nama, dan menjadi kajian tentang nama diri manusia di bab 10.
+
+Kelompok kedua menamai sikap terhadap sesama. Filantropi berasal dari φιλανθρωπία (*philanthrōpia*), turunan kata sifat yang berarti mencintai umat manusia, dan kisahnya terbentang di bab 3. Misantropi memasangkan akar yang sama dengan μῖσος (*mîsos*), kebencian. Di bab 4 kata itu dibahas sebagai sikap terhadap sesama. Dua kata itu berbagi akar dan berdiri di kutub perasaan yang berseberangan.
+
+Kelompok ketiga menyangkut cara manusia memandang dunia. Antropomorfisme memakai μορφή (*morphē*), bentuk atau rupa, untuk kebiasaan memberi sifat manusia kepada benda, hewan, sampai dewa, seperti yang kamu temui di bab 5. Antroposentrisme memakai κέντρον (*kentron*), yang tampaknya mula-mula berarti ujung runcing lalu juga pusat lingkaran, untuk pandangan yang menaruh manusia di tengah. Di bab 6 pandangan itu diuji dalam etika lingkungan, dan di sana pula ucapan Protagoras tentang manusia sebagai takaran segala hal muncul dengan makna yang masih diperdebatkan.
+
+### Dari Kerabat Primata sampai Malam Serigala
+
+Dua kata lain membawa akar ini ke kerabat primata dan ke Bumi. Antropoid menempelkan akhiran *-eidēs*, serupa dalam rupa, sehingga artinya menyerupai manusia, dan kata yang sama juga dipakai untuk seekor kera. Di bab 7 kata itu dipakai untuk kelompok primata tempat manusia juga bernaung. Antroposen menyambungkan *anthrōpos* dengan καινός (*kainos*), baru, meniru pola nama Holosen. Di bab 8 nama itu tampil sebagai usulan untuk menandai jejak manusia pada Bumi, dan kini ia dipakai sebagai sebutan dampak manusia tanpa status kala resmi.
+
+Kelompok terakhir berasal dari sejarah dan mitos. Antropofagi memadukan *anthrōpos* dengan φαγεῖν (*phagein*), makan, untuk praktik memakan daging manusia yang ditelusuri di bab 11. Likantropi memadukannya dengan λύκος (*lykos*), serigala, dan di bab 12 kata itu menamai manusia serigala dalam mitos sekaligus delusi seseorang yang merasa berubah menjadi hewan.
+
+Contohnya, kamu menuliskan kesebelas kata itu di satu halaman buku catatan, dengan akar ἄνθρωπος besar-besar di pojok kiri atas dan coretan kecil berisi unsur pasangan di samping setiap kata. Kalau coretan itu disusun ulang menurut bidangnya, dengan arti unsur pasangan di ujung setiap cabang, halaman itu berubah menjadi bagan berikut.
+
+```mermaid
+flowchart LR
+    accTitle: Turunan anthrōpos menurut bidang dan pasangannya
+    accDescr: Akar anthrōpos bertemu unsur lain dan menghasilkan nama ilmu, sikap terhadap sesama, cara memandang dunia, istilah tentang kerabat primata dan Bumi, serta istilah dari sejarah dan mitos. Ujung setiap cabang memuat arti unsur pasangannya, dari -logia, ukuran, dan nama sampai makan dan serigala.
+    A["anthrōpos"] --> B["Nama ilmu"]
+    A --> C["Sikap terhadap sesama"]
+    A --> D["Cara memandang dunia"]
+    A --> E["Kerabat primata dan Bumi"]
+    A --> F["Sejarah dan mitos"]
+    B --> B1["-logia, ukuran, nama"]
+    C --> C1["cinta, kebencian"]
+    D --> D1["rupa, pusat"]
+    E --> E1["keserupaan, baru"]
+    F --> F1["makan, serigala"]
+```
+
+### Akar yang Selalu Butuh Teman
+
+Satu hal tampak jelas dari bagan itu. Di hampir setiap kata, *anthrōpos* hadir sebagai separuh nama, dan separuh lainnya yang menentukan ke mana kata itu pergi. Akar yang sama bisa berdiri di samping cinta dan di samping kebencian. Ia bisa menemani alat ukur, sebuah nama, sebuah zaman baru, dan seekor serigala. Warnanya datang dari pasangan.
+
+Arah pandangnya pun berganti-ganti. Dalam antropologi, antropometri, dan antroponimi, manusia menatap dirinya sendiri, entah lewat budaya, ukuran tubuh, atau nama. Dalam antropomorfisme, manusia meminjamkan rupanya kepada hal lain. Antropoid membalik arah itu, karena di sana makhluk lain yang dinilai serupa dengan manusia. Dua kata terakhir ini sama-sama memakai unsur yang berurusan dengan rupa, *morphē* dan *-eidēs*, dan perbedaan arahnya hanya terbaca kalau kamu tahu pasangan mana yang dipakai.
+
+Hati-hati juga ketika kamu menambah kata ke keluarga ini. Di bab 1 *anthrōpos* sudah dipisahkan dari *anēr*, sehingga kata berawalan andro- seperti androgini berasal dari akar lain dan tidak ikut dihitung di sini. Di bab 1 pula kamu membaca bahwa asal-usul *anthrōpos* sendiri belum pasti. Kata yang menamai begitu banyak bidang ternyata belum punya silsilah yang tuntas.
+
+Keluarga kata ini juga menyimpan pelajaran tentang cara membaca istilah asing. Ketika kamu bertemu kata baru yang diawali antropo- atau berakhiran -antropi, cari dulu pasangannya. Begitu pasangannya ditemukan, separuh maknanya biasanya sudah terbuka, dan sisanya bisa kamu periksa di kamus yang baik.
+
+### Penutup
+
+Sebelas kata itu masih muat dalam satu daftar pendek, dan sebagian besar pertanyaan tentang kata-kata itu kini sudah terjawab. Satu akar yang berarti manusia bergabung dengan *-logia*, cinta, kebencian, rupa, keserupaan, pusat, baru, ukuran, nama, makan, dan serigala, lalu menamai bidang yang sangat berbeda, dari ruang kuliah sampai mitos. Sebagian kisahnya masih menyisakan perdebatan, seperti makna ucapan Protagoras dan asal kata *anthrōpos* itu sendiri. Menyimpan keraguan semacam itu di samping jawabannya sama pentingnya dengan menulis jawaban itu sendiri.
+
+
+<!-- Chapter: 14_referensi -->
+
+## Referensi
+
+Sumber di bawah ini dikelompokkan menurut urutan bab, sehingga kamu bisa menelusuri asal fakta penting di setiap bagian buku ini.
+
+### Akar Kata Anthropos
+
+- [Plato, Cratylus, section 399c](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0172:text=Crat.:section=399c)
+- Wiktionary. [ἄνθρωπος](https://en.wiktionary.org/wiki/%E1%BC%84%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82)
+- Wiktionary. [ἀνήρ](https://en.wiktionary.org/wiki/%E1%BC%80%CE%BD%CE%AE%CF%81)
+- Wiktionary. [βροτός](https://en.wiktionary.org/wiki/%CE%B2%CF%81%CE%BF%CF%84%CF%8C%CF%82)
+- Wiktionary. [ἀνδρόγυνος](https://en.wiktionary.org/wiki/%E1%BC%80%CE%BD%CE%B4%CF%81%CF%8C%CE%B3%CF%85%CE%BD%CE%BF%CF%82)
+
+### Antropologi Ragawi dan Budaya
+
+- American Anthropological Association. [What is Anthropology?](https://americananthro.org/practice-teach/what-is-anthropology)
+- Universitas Terbuka. [Ruang Lingkup Ilmu Antropologi](https://repository.ut.ac.id/4295/1/ISIP4210-M1.pdf)
+- Stanford Encyclopedia of Philosophy. [Moral Relativism](https://plato.stanford.edu/entries/moral-relativism/)
+- PBS NewsHour (2014). [Bringing safer burial rituals to Ebola outbreak countries](https://pbs.org/newshour/world/bringing-safer-burial-rituals-ebola-countries)
+- WHO Afrika. [Encouraging safe and dignified burial of people who have died from Ebola](https://www.afro.who.int/countries/democratic-republic-of-congo/multimedia/encouraging-safe-and-dignified-burial-people-who-have-died-ebola)
+- Wiktionary. [anthropology](https://en.wiktionary.org/wiki/anthropology)
+
+### Filantropi sebagai Cinta pada Sesama
+
+- [Aeschylus, Prometheus Bound, line 1 (English, Smyth)](https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0010:card=1)
+- Britannica. [Philanthropy | Definition, History, & Facts](https://www.britannica.com/topic/philanthropy)
+- [The Giving Pledge: Fact Sheet](https://givingpledge.org/wp-content/uploads/2026/07/The-Giving-Pledge_Fact-Sheet.pdf)
+- ReligionLink. [Helper''s High: Volunteering Makes People Feel Good, Physically and Emotionally](https://religionlink.com/database/helpers-high-volunteering-makes-people-feel-good-physically-and-emotionally)
+- Andreoni (1990). [Impure Altruism and Donations to Public Goods: A Theory of Warm-Glow Giving](https://doi.org/10.2307/2234133)
+- Moll et al. (2006). [Human fronto-mesolimbic networks guide decisions about charitable donation](https://doi.org/10.1073/pnas.0604475103)
+- Harbaugh, Mayr, dan Burghart (2007). [Neural Responses to Taxation and Voluntary Giving Reveal Motives for Charitable Donations](https://doi.org/10.1126/science.1140738)
+- Wiktionary. [φιλανθρωπία](https://en.wiktionary.org/wiki/%CF%86%CE%B9%CE%BB%CE%B1%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%AF%CE%B1)
+- Rockefeller Foundation. [Our History](https://rockefellerfoundation.org/about-us/our-history)
+- Society. [Why Philanthro-Policymaking Matters](https://link.springer.com/article/10.1007/s12115-011-9456-1)
+- Bishop dan Green (2008). [Philanthrocapitalism](https://openlibrary.org/books/OL12443734M)
+- Endeavor Indonesia. [Alfatih Timur](https://indonesia.endeavor.org/profiles/alfatih-timur)
+
+### Ketika Misantropi Tumbuh dari Kecewa
+
+- Wiktionary. [μισάνθρωπος](https://en.wiktionary.org/wiki/%CE%BC%CE%B9%CF%83%CE%AC%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82)
+- [Diogenes Laertius, Lives of Eminent Philosophers, BOOK VI, Chapter 2. DIOGENES (404-323 B.C.)](http://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0258:book=6:chapter=2)
+- Arthur Schopenhauer. [The Essays of Arthur Schopenhauer: the Wisdom of Life](https://www.gutenberg.org/cache/epub/10741/pg10741-images.html)
+- Molière (1667). [Le Misanthrope ou l''Atrabilaire amoureux, comédie](https://www.theatre-classique.fr/pages/pdf/MOLIERE_MISANTHROPE.pdf)
+- Britannica. [Le Misanthrope | Comedy, French Theatre, Molière](https://www.britannica.com/topic/Le-Misanthrope)
+- [What are Personality Disorders?](https://www.psychiatry.org/patients-families/personality-disorders/what-are-personality-disorders)
+- Stanford Encyclopedia of Philosophy. [Arthur Schopenhauer](https://plato.stanford.edu/entries/schopenhauer/)
+
+### Antropomorfisme di Sekitar Kita
+
+- Wiktionary. [anthropomorphism](https://en.wiktionary.org/wiki/anthropomorphism)
+- Stanford Encyclopedia of Philosophy. [Xenophanes](https://plato.stanford.edu/entries/xenophanes/)
+- Epley, Waytz, dan Cacioppo (2007). [On Seeing Human: A Three-Factor Theory of Anthropomorphism](https://eric.ed.gov/?id=EJ776711)
+- Horowitz (2009). [Disambiguating the guilty look](https://doi.org/10.1016/j.beproc.2009.03.014)
+- McConnell et al. (2011). [Friends with benefits: On the positive consequences of pet ownership](https://doi.org/10.1037/a0024506)
+- Masahiro Mori (1970). [The Uncanny Valley: The Original Essay by Masahiro Mori](https://spectrum.ieee.org/the-uncanny-valley)
+- Windhager et al. (2008). [Face to Face](https://link.springer.com/article/10.1007/s12110-008-9047-z)
+- Wiktionary. [μορφή](https://en.wiktionary.org/wiki/%CE%BC%CE%BF%CF%81%CF%86%CE%AE)
+- Premack dan Woodruff (1978). [Does the chimpanzee have a theory of mind?](https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/does-the-chimpanzee-have-a-theory-of-mind/1E96B02CD9850016B7C93BC6D2FEF1D0)
+- Merriam-Webster. [Pareidolia](https://www.merriam-webster.com/dictionary/pareidolia)
+
+### Antroposentrisme dalam Etika Lingkungan
+
+- Stanford Encyclopedia of Philosophy. [Protagoras](https://plato.stanford.edu/entries/protagoras/)
+- Bryan Norton (1984). [Environmental Ethics and Weak Anthropocentrism - Volume 6, Issue 2, Summer 1984](https://pdcnet.org/enviroethics/content/enviroethics_1984_0006_0002_0131_0148)
+- Stanford Encyclopedia of Philosophy. [Environmental Ethics](https://plato.stanford.edu/entries/ethics-environmental/)
+- Stanford Encyclopedia of Philosophy. [The Moral Status of Animals](https://plato.stanford.edu/entries/moral-animal/)
+- Lynn White Jr. (1967). [The Historical Roots of Our Ecologic Crisis](https://doi.org/10.1126/science.155.3767.1203)
+- Arne Naess (1973). [The shallow and the deep, long-range ecology movement. A summary](https://doi.org/10.1080/00201747308601682)
+- Wiktionary. [κέντρον](https://en.wiktionary.org/wiki/%CE%BA%CE%AD%CE%BD%CF%84%CF%81%CE%BF%CE%BD)
+- Wiktionary. [anthropocentrism](https://en.wiktionary.org/wiki/anthropocentrism)
+
+### Antropoid dan Kerabat Terdekat Manusia
+
+- Wiktionary. [anthropoid](https://en.wiktionary.org/wiki/anthropoid)
+- [Initial sequence of the chimpanzee genome and comparison with the human genome](https://www.nature.com/articles/nature04072)
+- Broad Institute (2005). [Comparison of human and chimpanzee genomes reveals striking similarities and differences](https://broadinstitute.org/news/comparison-human-and-chimpanzee-genomes-reveals-striking-similarities-and-differences)
+- [Scientists Analyze Chromosomes 2 and 4](https://genome.gov/13514624/2005-release-scientists-analyze-chromosomes-2-and-4)
+- Whiten et al. (1999). [Cultures in chimpanzees](https://www.nature.com/articles/21415)
+- Anderson, Gillies, dan Lock (2010). [Pan thanatology](https://stir.ac.uk/research/hub/publication/812371)
+- Wikipedia. [Simian](https://en.wikipedia.org/wiki/Simiiformes)
+- Wikipedia. [Gibbon](https://en.wikipedia.org/wiki/Gibbon)
+- Wiktionary. [παλαιός](https://en.wiktionary.org/wiki/%CF%80%CE%B1%CE%BB%CE%B1%CE%B9%CF%8C%CF%82)
+- Wikipedia. [Paleoanthropology](https://en.wikipedia.org/wiki/Paleoanthropology)
+
+### Antroposen dan Jejak Manusia di Bumi
+
+- Crutzen dan Stoermer (2000). [The Anthropocene](https://mpic.de/3865097/the-anthropocene)
+- Crutzen (2002). [Geology of mankind](https://doi.org/10.1038/415023a)
+- Subcommission on Quaternary Stratigraphy. [Working Group on the ''Anthropocene''](https://quaternary.stratigraphy.org/working-groups/anthropocene)
+- IUGS dan ICS (2024). [Joint statement by the IUGS and ICS on the vote by the ICS Subcommission on Quaternary Stratigraphy](https://stratigraphy.org/news/152)
+- NOAA. [Climate change: atmospheric carbon dioxide](https://climate.gov/news-features/understanding-climate/climate-change-atmospheric-carbon-dioxide)
+- UNFCCC. [The Paris Agreement](https://unfccc.int/process-and-meetings/the-paris-agreement)
+- Ceballos et al. (2015). [Accelerated modern human-induced species losses: Entering the sixth mass extinction](https://mahb.stanford.edu/wp-content/uploads/2015/07/2015_Ceballos-Ehrlich-Barnosky-Accelerated-Mass-Extinction.pdf)
+- USGS. [EarthWord: Anthropogenic](https://www.usgs.gov/news/earthword-anthropogenic)
+- Wiktionary. [-cene](https://en.wiktionary.org/wiki/-cene)
+- [Formal definition and dating of the GSSP for the base of the Holocene using the Greenland NGRIP ice core, and selected auxiliary records](https://stratigraphy.org/gssps/files/holocene.pdf)
+- Science News. [Microplastics are showing up in places as remote as Mount Everest](https://sciencenews.org/article/plastics-remote-places-microplastics-earth-mount-everest)
+
+### Mengukur Tubuh lewat Antropometri
+
+- Wiktionary. [anthropometry](https://en.wiktionary.org/wiki/anthropometry)
+- [Alphone Bertillon Develops "Bertillonage," the First Extensively Used Scientific Method of Criminal Identification](https://www.historyofinformation.com/detail.php?id=521)
+- Eknoyan. [Adolphe Quetelet (1796-1874): the average man and indices of obesity](https://doi.org/10.1093/ndt/gfm517)
+- CDC. [About Body Mass Index (BMI)](https://www.cdc.gov/bmi/about/index.html)
+- NASA. [Anthropometry IMEA 2024-b](https://ntrs.nasa.gov/api/citations/20240009834/downloads/Anthropometry%20IMEA%202024-b.pdf)
+- [Cornell University Ergonomics Web, DEA 3250/6510 class notes, Anthropometry](https://ergo.human.cornell.edu/DEA3250Flipbook/DEA3250notes/anthropometry.html)
+- Wikipedia. [Forensic anthropology](https://en.wikipedia.org/wiki/Forensic_anthropology)
+
+### Antroponim dan Kisah di Balik Nama
+
+- Wiktionary. [anthroponymy](https://en.wiktionary.org/wiki/anthroponymy)
+- Library of Congress. [Research Guides: Surnames: Resources in Local History and Genealogy: Introduction](https://guides.loc.gov/surnames)
+- Þjóðskrá. [Namegiving](https://skra.is/english/people/names/namegiving)
+- Sulistyo Basuki. [Mungkinkah Negara Mengatur Penentuan Nama?](https://uinjkt.ac.id/id/mungkinkah-negara-mengatur-penentuan-nama)
+- Wikipedia. [Teknonymy](https://en.wikipedia.org/wiki/Teknonymy)
+- Wiktionary. [יוחנן](https://en.wiktionary.org/wiki/%D7%99%D7%95%D7%97%D7%A0%D7%9F)
+- Wikipedia. [Minangkabau people](https://en.wikipedia.org/wiki/Minangkabau_people)
+- Wiktionary. [Robert](https://en.wiktionary.org/wiki/Robert)
+
+### Antropofagi dalam Sejarah dan Ilmu
+
+- Wiktionary. [cannibal](https://en.wiktionary.org/wiki/cannibal)
+- Liberski (2013). [Kuru: A Journey Back in Time from Papua New Guinea to the Neanderthals'' Extinction](https://doi.org/10.3390/pathogens2030472)
+- Alpers (2008). [The epidemiology of kuru: monitoring the epidemic from its peak to its end](https://doi.org/10.1098/rstb.2008.0071)
+- [Herodotus, Histories 4.106 (tr. A. D. Godley)](https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0016.tlg001.perseus-eng2:4.106)
+- Bello (2025). [The Archaeology of Cannibalism: a Review of the Taphonomic Traits Associated with Survival and Ritualistic Cannibalism](https://doi.org/10.1007/s10816-024-09676-3)
+- U.S. National Park Service. [Donner and Reed Wagon Train Incident - California National Historic Trail](https://www.nps.gov/cali/learn/historyculture/donner-reed-party.htm)
+- Encyclopedia.com. [Cannibalism](https://encyclopedia.com/social-sciences-and-law/anthropology-and-archaeology/customs-and-artifacts/cannibalism)
+- Wiktionary. [anthropophagy](https://en.wiktionary.org/wiki/anthropophagy)
+- Wiktionary. [φαγεῖν](https://en.wiktionary.org/wiki/%CF%86%CE%B1%CE%B3%CE%B5%E1%BF%96%CE%BD)
+- NobelPrize.org. [Nobel Prize in Physiology or Medicine 1976](https://www.nobelprize.org/prizes/medicine/1976/gajdusek/facts/)
+- NobelPrize.org. [Nobel Prize in Physiology or Medicine 1997 (award ceremony speech)](https://nobelprize.org/prizes/medicine/1997/ceremony-speech)
+- Britannica (arsip web.archive.org, 2018). [Uruguayan Air Force flight 571](https://web.archive.org/web/20180614165045/https:/www.britannica.com/event/Uruguayan-Air-Force-flight-571)
+
+### Likantropi dan Mitos Manusia Serigala
+
+- Wiktionary. [λυκάνθρωπος](https://en.wiktionary.org/wiki/%CE%BB%CF%85%CE%BA%CE%AC%CE%BD%CE%B8%CF%81%CF%89%CF%80%CE%BF%CF%82)
+- Wiktionary. [Lycaon](https://en.wiktionary.org/wiki/Lycaon)
+- Ovid. [Metamorphoses (Kline) 1, the Ovid Collection, Univ. of Virginia E-Text Center](https://ovid.lib.virginia.edu/trans/Metamorph.htm)
+- [Petronius, Satyricon, section 62](http://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A2007.01.0027%3Atext%3DSatyricon%3Asection%3D62)
+- Guessoum et al. (2021). [Clinical Lycanthropy, Neurobiology, Culture: A Systematic Review](https://doi.org/10.3389/fpsyt.2021.718101)
+- Wikipedia. [The Wolf Man (1941 film)](https://en.wikipedia.org/wiki/The_Wolf_Man_%281941_film%29)
+- Wiktionary. [lycanthropy](https://en.wiktionary.org/wiki/lycanthropy)
+
+### Warisan Anthropos dalam Kosakata Dunia
+
+- Stanford Encyclopedia of Philosophy. [Protagoras](https://plato.stanford.edu/entries/protagoras/)
+- Wiktionary. [philanthropy](https://en.wiktionary.org/wiki/philanthropy)
+- Wiktionary. [misanthropy](https://en.wiktionary.org/wiki/misanthropy)',
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -33770,8 +34641,8 @@ Liu, C., Agrawal, P., Sarkar, N., & Chen, S. (2009). Dynamic difficulty adjustme
 ---
 
 *Semua tautan DOI diverifikasi aktif pada Juni 2026.*',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -34890,8 +35761,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Elkind, D. (1967). Egocentrism in adolescence. *Child Development, 38*(4), 1025-1034. [https://doi.org/10.2307/1127100](https://doi.org/10.2307/1127100)
 - Fischer, K. W. (1980). A theory of cognitive development: The control and construction of hierarchies of skills. *Psychological Review, 87*(6), 477-531. [https://doi.org/10.1037/0033-295X.87.6.477](https://doi.org/10.1037/0033-295X.87.6.477)
 - Pascual-Leone, J. (1970). A mathematical model for the transition rule in Piaget''s developmental stages. *Acta Psychologica, 32*, 301-345. [https://doi.org/10.1016/0001-6918(70)90108-3](https://doi.org/10.1016/0001-6918(70)90108-3)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -35894,8 +36765,8 @@ Berikut adalah daftar sumber pustaka dan referensi akademik yang dirujuk dalam k
 - Sinclair, J. M., & Coulthard, R. M. (1975). *Towards an analysis of discourse: The English used by teachers and pupils*. Oxford University Press. [https://catalog.hathitrust.org/Record/000032140](https://catalog.hathitrust.org/Record/000032140)
 - Stubbs, M. (1983). *Discourse analysis: The sociolinguistic analysis of natural language*. University of Chicago Press. [https://press.uchicago.edu/ucp/books/book/chicago/D/bo50778907.html](https://press.uchicago.edu/ucp/books/book/chicago/D/bo50778907.html)
 - van Lier, L. (1996). *Interaction in the language curriculum: Awareness, autonomy and authenticity*. Longman. [https://doi.org/10.4324/9781315843223](https://doi.org/10.4324/9781315843223)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -36841,8 +37712,8 @@ Halaman ini memuat semua sumber di balik fakta dalam 12 bab buku ini, dan setiap
 - [Attitudes towards the high achiever](https://doi.org/10.1080/00049538908260088). Feather, 1989, Australian Journal of Psychology 41(3), 239-267, rujukan tall poppy syndrome; definisinya dikutip lewat entri ensiklopedia Springer.
 - [Is actual similarity necessary for attraction?](https://doi.org/10.1177/0265407508096700). Montoya, Horton, dan Kirchner, 2008, Journal of Social and Personal Relationships 25(6), 889-922, kemiripan nyata dan kemiripan yang dirasakan.
 - [Machine learning uncovers the most robust self-report predictors of relationship quality](https://doi.org/10.1073/pnas.1917036117). Joel, Eastwick, dkk., 2020, PNAS 117(32), 19061-19071, peramal kualitas hubungan.',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -37489,8 +38360,8 @@ Seluruh gagasan, eksperimen, dan angka dalam buku ini bersandar pada sumber di b
 ### Catatan Integritas Riset
 
 Ada satu kejujuran yang perlu kamu tahu tentang cara buku ini disusun. Sumber dipilih dengan pedoman ketat bahwa setiap klaim harus bisa dilacak ke sumber primer yang masih berdiri sebagai ilmu yang valid. Studi yang terkenal tapi kemudian ditarik oleh penulisnya sendiri, seperti kasus satu studi klasik tentang tenggat waktu yang diretraksi pada 2026 setelah investigasi integritas data, tidak dipakai sebagai fondasi argumen mana pun di buku ini. Angka-angka besar juga diperiksa silang ke sumber sekundernya. Misalnya, estimasi koefisien loss aversion 2,25 dari Tversky dan Kahneman (1992) disertai catatan bahwa meta-analisis modern cenderung menemukan nilai sekitar 1,5, dan klaim promosi di luar publikasi ilmiah sengaja dikeluarkan dari seluruh bab.',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -38798,8 +39669,8 @@ Thomas, K. W., & Kilmann, R. H. (1976). Thomas-Kilmann Conflict Mode Instrument.
 Uhl-Bien, M. (2006). Relational leadership theory: Exploring the social processes of leadership and organizing. *The Leadership Quarterly*, *17*(6), 654–676. [https://doi.org/10.1016/j.leaqua.2006.10.007](https://doi.org/10.1016/j.leaqua.2006.10.007)
 
 Weger, H., Jr., Castle Bell, G., Minei, E. M., & Robinson, M. C. (2014). The relative effectiveness of active listening in initial interactions. *International Journal of Listening*, *28*(1), 13–31. [https://doi.org/10.1080/10904018.2013.813234](https://doi.org/10.1080/10904018.2013.813234)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -39756,8 +40627,8 @@ Ryckman, R. M. (2012). *Theories of personality* (10th ed.). Cengage Learning. <
 Schultz, D. P., & Schultz, S. E. (2017). *Theories of personality* (11th ed.). Cengage Learning. <https://www.cengage.com/c/theories-of-personality-11e-schultz-schultz/9781305652958/>
 
 Suryabrata, S. (2011). *Psikologi kepribadian*. Rajawali Pers. <https://opac.ikbis.ac.id/index.php?p=show_detail&id=2550>',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -40964,8 +41835,8 @@ Uchino, B. N. (2006). Social support and health: A review of physiological proce
 American Psychological Association. (2020). *Publication manual of the American Psychological Association* (7th ed.). [https://doi.org/10.1037/0000165-000](https://doi.org/10.1037/0000165-000)
 
 World Health Organization. (2020). *Doing what matters in times of stress: An illustrated guide*. World Health Organization. [https://apps.who.int/iris/handle/10665/331901](https://apps.who.int/iris/handle/10665/331901)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -42207,8 +43078,8 @@ Thaler, R. H., & Sunstein, C. R. (2003). Libertarian paternalism. *American Econ
 Thaler, R. H., & Sunstein, C. R. (2008). *Nudge: Improving decisions about health, wealth, and happiness*. Yale University Press. <https://lccn.loc.gov/2007047528>
 
 Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science*, *185*(4157), 1124-1131. <https://doi.org/10.1126/science.185.4157.1124>',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -43476,8 +44347,8 @@ Pugh, S. (1990). *Total design: Integrated methods for successful product engine
 Saaty, T. L. (1980). *The analytic hierarchy process: Planning, priority setting, resource allocation*. McGraw-Hill. [https://lccn.loc.gov/79041060](https://lccn.loc.gov/79041060)
 
 Triantaphyllou, E. (2000). *Multi-criteria decision making methods: A comparative study*. Kluwer Academic Publishers. [https://doi.org/10.1007/978-1-4757-3157-6](https://doi.org/10.1007/978-1-4757-3157-6)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -44106,8 +44977,8 @@ Sihombing, E. L. (2026). Analisis Novel “Satu Per Tiga” Karya Ryandi Rachman
 Supriyanto, A., Astuti, C. W., & Munifah, S. (2023). Analisis Struktural Novel Tempat Paling Sunyi Karya Arafat Nur. LEKSIS: Jurnal Pendidikan Bahasa Dan Sastra Indonesia, 3(1). [https://jurnal.stkippgriponorogo.ac.id/index.php/Leksis/article/view/240](https://jurnal.stkippgriponorogo.ac.id/index.php/Leksis/article/view/240)
 
 Thene, R. M., Robot, M., & Djokaho, M. P. E. (2025). Analisis Sturktur Alur dalam Novel “Sang Guru” Karya Gerson Poyk. Optimisme: Jurnal Bahasa, Sastra, Dan Budaya, 6(1). [https://ejurnal.undana.ac.id/index.php/optimisme/article/view/22275](https://ejurnal.undana.ac.id/index.php/optimisme/article/view/22275)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -45321,8 +46192,8 @@ Dalam pabrik kertas, sumber beta digunakan untuk mengukur ketebalan kertas secar
 7. Pauli, W. (1930). [Surat terbuka kepada peserta pertemuan fisika di Tübingen, Zürich, 4 Desember 1930 (terjemahan Inggris dikutip dalam bahan kuliah PHYS 5380, Southern Methodist University)](https://www.physics.smu.edu/ryszard/5380fa20/lecture-4.pdf).
 
 8. Wu, C. S., Ambler, E., Hayward, R. W., Hoppes, D. D., & Hudson, R. P. (1957). [Experimental Test of Parity Conservation in Beta Decay](https://doi.org/10.1103/PhysRev.105.1413). *Physical Review*, 105(4), 1413-1415. https://doi.org/10.1103/PhysRev.105.1413',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -46423,8 +47294,8 @@ Daftar pustaka berikut memuat buku, artikel jurnal akademik, dan satu esai Georg
 7. **Sbetti, N. (2020).** Was football fascist? The 1934 World Cup in the postwar memory. *Soccer & Society*, *21*(7), 819-833. [https://doi.org/10.1080/14660970.2020.1793624](https://doi.org/10.1080/14660970.2020.1793624)
 
 8. **Scharpf, A., Gläßel, C., & Edwards, P. (2023).** International sports events and repression in autocracies: Evidence from the 1978 FIFA World Cup. *American Political Science Review*, *117*(3), 909-926. [https://doi.org/10.1017/S0003055422000958](https://doi.org/10.1017/S0003055422000958)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -46441,8 +47312,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -47063,8 +47934,8 @@ Semua sumber yang menjadi fondasi buku ini tercantum di halaman berikut dan bisa
 - Clear, J. (2018). Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones. Avery. [https://jamesclear.com/atomic-habits](https://jamesclear.com/atomic-habits)
 - Duhigg, C. (2012). The Power of Habit: Why We Do What We Do in Life and Business. Random House. [https://www.penguinrandomhouse.com/books/302638/the-power-of-habit-by-charles-duhigg/](https://www.penguinrandomhouse.com/books/302638/the-power-of-habit-by-charles-duhigg/)
 - Maltz, M. (1960). Psycho-Cybernetics. Prentice-Hall. [https://jamesclear.com/new-habit](https://jamesclear.com/new-habit) (dokumentasi asal-usul mitos 21 hari)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -48352,8 +49223,8 @@ Sweezy, P. M. (1939). Demand under conditions of oligopoly. *Journal of Politica
 Tirole, J. (1988). *The theory of industrial organization*. MIT Press. [https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/](https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/)
 
 Varian, H. R. (2014). *Intermediate microeconomics: A modern approach* (9th ed.). W. W. Norton & Company. [https://lccn.loc.gov/2015414032](https://lccn.loc.gov/2015414032)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -49264,8 +50135,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Apple. (2007, 9 Januari). *Apple Reinvents the Phone with iPhone*. Apple Newsroom. [Siaran pers peluncuran iPhone](https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/)
 - Lewis, A. [blue_beetle]. (2010, 26 Agustus). Komentar pada utas *User-driven discontent*. MetaFilter. [Komentar blue_beetle di MetaFilter](https://www.metafilter.com/95152/Userdriven-discontent#3256046)
 - Robison, J. (2006, 8 Juni). *Too Many Interruptions at Work?* Wawancara dengan Gloria Mark. Gallup Business Journal. [Wawancara Gloria Mark di Gallup](https://news.gallup.com/businessjournal/23146/too-many-interruptions-work.aspx)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -50055,8 +50926,8 @@ Bagian literatur ini paling praktis untuk pembaca. Isinya menunjukkan pengalaman
 Untuk potret kebahagiaan lintas negara yang diperbarui setiap tahun, laporan berikut menjadi sumber data komparatif paling lengkap sekaligus pengingat bahwa kebahagiaan bukan semata soal PDB.
 
 - Helliwell, J. F., dkk. (2025). [World Happiness Report 2025](https://worldhappiness.report).',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -51153,8 +52024,8 @@ Berikut daftar referensi akademis, arkeologis, filologis, dan sejarah yang menja
 
 11. **Thittila, Sayadaw U. (1996).** [*What Kamma Is*](https://www.wisdomlib.org/buddhism/book/what-kamma-is/d/doc3398.html). Penang: Sukhi Hotu.
     Uraian ringkas tentang karma sebagai hukum sebab-akibat, memuat terjemahan Inggris syair benih dan buah dari *Samyutta Nikaya* (jilid I, hlm. 227) yang dikutip pada bab filosofi karma.',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -52630,8 +53501,8 @@ Schultz, T. W. (1961). Investment in human capital. *The American Economic Revie
 Schultz, T. W. (1971). *Investment in human capital: The role of education and of research*. Free Press. [https://lccn.loc.gov/77122273](https://lccn.loc.gov/77122273)
 
 Spence, M. (1973). Job market signaling. *The Quarterly Journal of Economics*, 87(3), 355-374. [https://doi.org/10.2307/1882010](https://doi.org/10.2307/1882010)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -54274,8 +55145,8 @@ Republik Indonesia. (2007). *Undang-Undang Republik Indonesia Nomor 24 Tahun 200
 Shatz, C. J. (1992). The developing brain. *Scientific American*, 267(3), 60-67. [https://doi.org/10.1038/scientificamerican0992-60](https://doi.org/10.1038/scientificamerican0992-60)
 
 World Health Organization, War Trauma Foundation, & World Vision International. (2011). *Psychological first aid: Guide for field workers*. World Health Organization. [https://iris.who.int/handle/10665/44615](https://iris.who.int/handle/10665/44615)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -55481,8 +56352,8 @@ Fraley, R. C., Waller, N. G., & Brennan, K. A. (2000). An item response theory a
 Hazan, C., & Shaver, P. R. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology, 52*(3), 511-524. [https://doi.org/10.1037/0022-3514.52.3.511](https://doi.org/10.1037/0022-3514.52.3.511)
 
 Mikulincer, M., Shaver, P. R., & Pereg, D. (2003). Attachment theory and affect regulation: The dynamics, development, and cognitive consequences of attachment-related strategies. *Motivation and Emotion, 27*(2), 77-102. [https://doi.org/10.1023/A:1024515519160](https://doi.org/10.1023/A:1024515519160)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -56536,8 +57407,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan kutipan yang dibahas di
 ### Ensiklopedia Filsafat
 
 - Durand, M., Shogry, S., & Baltzly, D. (2023). Stoicism. Dalam *The Stanford Encyclopedia of Philosophy*. Ulasan tentang Stoa Poikile, para tokoh dari Zeno sampai Marcus Aurelius, serta logika, fisika, dan etika Stoik. [Stoicism (Stanford Encyclopedia of Philosophy)](https://plato.stanford.edu/entries/stoicism/)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -57868,8 +58739,8 @@ Keysers, C., & Gazzola, V. (2014). Hebbian learning and predictive mirror neuron
 Mischel, W., Shoda, Y., & Rodriguez, M. I. (1989). Delay of gratification in children. *Science*, *244*(4907), 933–938. [https://doi.org/10.1126/science.2658056](https://doi.org/10.1126/science.2658056)
 
 Shatz, C. J. (1992). The developing brain. *Scientific American*, *267*(3), 60–67. [https://doi.org/10.1038/scientificamerican0992-60](https://doi.org/10.1038/scientificamerican0992-60)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -59204,8 +60075,8 @@ Berikut adalah daftar literatur ilmiah, buku teks utama, dan artikel jurnal bere
 ### Sumber Daring
 
 * Blanchard, K. (2022, 8 Maret). I''ve always said "Feedback is the Breakfast of Champions," a quote from my friend Rick Tate [Unggahan LinkedIn]. [https://www.linkedin.com/posts/kenblanchard1_ive-always-said-feedback-is-the-breakfast-activity-6907015178240577536-VIuJ](https://www.linkedin.com/posts/kenblanchard1_ive-always-said-feedback-is-the-breakfast-activity-6907015178240577536-VIuJ)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -59222,8 +60093,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -60018,8 +60889,8 @@ Landry, L. (2020, 14 Januari; diperbarui 2 Juni 2021). [How to delegate effectiv
 Buehler, R., Griffin, D., dan Ross, M. (1994). [Exploring the "planning fallacy": Why people underestimate their task completion times](https://doi.org/10.1037/0022-3514.67.3.366). *Journal of Personality and Social Psychology, 67*(3), 366-381.
 
 Arkes, H. R., dan Blumer, C. (1985). [The psychology of sunk cost](https://doi.org/10.1016/0749-5978(85)90049-4). *Organizational Behavior and Human Decision Processes, 35*(1), 124-140.',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -61260,8 +62131,8 @@ Daftar pustaka berikut memuat buku teks seminal, monograf ilmiah, dan artikel ju
 16. Lopez, C., & Blanke, O. (2011). [The thalamocortical vestibular system in animals and humans](https://doi.org/10.1016/j.brainresrev.2010.12.002). *Brain Research Reviews*, 67(1-2), 119–146. https://doi.org/10.1016/j.brainresrev.2010.12.002
 
 17. Straka, H., Vibert, N., Vidal, P. P., Moore, L. E., & Dutia, M. B. (2005). [Intrinsic membrane properties of vertebrate vestibular neurons: function, development and plasticity](https://doi.org/10.1016/j.pneurobio.2005.10.002). *Progress in Neurobiology*, 76(6), 349–392. https://doi.org/10.1016/j.pneurobio.2005.10.002',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -62479,8 +63350,8 @@ Berikut adalah daftar referensi ilmiah dan buku rujukan yang digunakan untuk men
 
 *   Vartiak, L., Jaseckova, G., & Konvit, M. (2023). Logic as a tool for developing critical thinking. *Rupkatha Journal on Interdisciplinary Studies in Humanities, 15*(2), 1-12. [https://doi.org/10.21659/rupkatha.v15n2.15](https://doi.org/10.21659/rupkatha.v15n2.15)
 *   Wechsler, S. M., Saiz, C., Rivas, S. F., Vendramini, C. M. M., Almeida, L. S., Mundim, M. C., & Franco, A. (2018). Creative and critical thinking: Independent or overlapping components? *Thinking Skills and Creativity, 27*, 114-122. [https://doi.org/10.1016/j.tsc.2017.12.003](https://doi.org/10.1016/j.tsc.2017.12.003)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -64460,8 +65331,8 @@ Undang-Undang Republik Indonesia Nomor 1 Tahun 2023 tentang Kitab Undang-Undang 
 Undang-Undang Republik Indonesia Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (KUHAP). Sekretariat Negara. [https://peraturan.bpk.go.id/Details/47229/uu-no-8-tahun-1981](https://peraturan.bpk.go.id/Details/47229/uu-no-8-tahun-1981)
 
 van Dijk, T. A. (n.d.). *Discourse studies*. Discourses.org. [https://www.discourses.org](https://www.discourses.org)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -65209,8 +66080,8 @@ Hughes, J. E., Knittel, C. R., & Sperling, D. (2008). Evidence of a shift in the
 Labandeira, X., Labeaga, J. M., & López-Otero, X. (2017). A meta-analysis on the price elasticity of energy demand. *Energy Policy*, 102, 549-568. [https://doi.org/10.1016/j.enpol.2017.01.002](https://doi.org/10.1016/j.enpol.2017.01.002)
 Urbanchuk, J. M. (1997). Price elasticity of supply for major agricultural commodities. *Journal of Agricultural and Applied Economics*, 29(1), 101-115. [https://doi.org/10.1017/S107407080000760X](https://doi.org/10.1017/S107407080000760X)
 Working, E. J. (1927). What do statistical "demand curves" show? *The Quarterly Journal of Economics*, 41(2), 212-235. [https://doi.org/10.2307/1884483](https://doi.org/10.2307/1884483)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -65939,8 +66810,8 @@ Halaman ini memuat 71 sumber yang menjadi dasar fakta, angka, dan tanggal di sel
 - [Ekspor konten Korea](https://www.koreaherald.com/article/10684195). Korea Herald, 27 Februari 2026, rekor 14,08 miliar dolar AS.
 - [Opt-in untuk Sora 2](https://www.japantimes.co.jp/business/2025/10/16/companies/japan-opt-in-model-sora2/). Japan Times, 16 Oktober 2025, permintaan pemerintah kepada OpenAI.
 - [Surat CODA ke OpenAI](https://coda-cj.jp/en/news/817/). CODA, 28 Oktober 2025, minta konten tak dipakai melatih AI.',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -67284,8 +68155,8 @@ Wallace, J. M., & Hobbs, P. V. (2006). [*Atmospheric Science: An Introductory Su
 World Meteorological Organization. (2017). [*International Cloud Atlas: Manual on the Observation of Clouds and Other Meteors*](https://www.wmocloudatlas.org/) (WMO-No. 407). World Meteorological Organization. https://www.wmocloudatlas.org/
 
 World Meteorological Organization. (2018). [*Guide to Instruments and Methods of Observation*](https://community.wmo.int/en/activity-areas/imop/cimo-guide) (WMO-No. 8). World Meteorological Organization. https://community.wmo.int/en/activity-areas/imop/cimo-guide',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -68037,8 +68908,8 @@ Sone, T., Nakaya, N., Ohmori, K., Shimazu, T., Higashiguchi, M., Kakizaki, M., K
 Steger, M. F., Frazier, P., Oishi, S., & Kaler, M. (2006). The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. *Journal of Counseling Psychology, 53*(1), 80–93. [https://doi.org/10.1037/0022-0167.53.1.80](https://doi.org/10.1037/0022-0167.53.1.80)
 
 Winn, M. (2014, May 14). What is your ikigai? *The View Inside Me*. [https://web.archive.org/web/20141207231700/http://theviewinside.me/what-is-your-ikigai/](https://web.archive.org/web/20141207231700/http://theviewinside.me/what-is-your-ikigai/)',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -69280,8 +70151,739 @@ Masten, A. S. (2001). Ordinary magic: Resilience processes in development. *Amer
 
 Rutter, M. (1985). Resilience in the face of adversity: Protective factors and resistance to psychiatric disorder. *The British Journal of Psychiatry*, *147*(6), 598–611. [https://doi.org/10.1192/bjp.147.6.598](https://doi.org/10.1192/bjp.147.6.598)
 > Salah satu penelitian perintis yang meneliti faktor pelindung (*protective factors*) dan mekanisme individu dalam menangkal dampak negatif stresor ekstrem terhadap kesehatan jiwa.',
-  '2026-11-05T09:56:01.569Z',
-  '2026-11-05T09:56:01.569Z'
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
+)
+ON CONFLICT(slug) DO UPDATE SET
+  title = excluded.title,
+  status = excluded.status,
+  subject_label = excluded.subject_label,
+  content_md = excluded.content_md,
+  updated_at = excluded.updated_at;
+
+INSERT INTO books (id, slug, title, status, subject_label, content_md, created_at, updated_at)
+VALUES (
+  'struktur-dan-desain-organisasi',
+  'struktur-dan-desain-organisasi',
+  'Struktur dan Desain Organisasi',
+  'published',
+  'Manajemen',
+  '<!-- Chapter: 01_struktur-organisasi-dan-desainnya -->
+
+## Struktur Organisasi dan Desainnya
+
+Di sebuah perusahaan dengan ribuan karyawan, bagaimana setiap orang tahu kepada siapa ia harus bertanya ketika pekerjaannya tersendat? Seorang staf gudang yang menemukan barang rusak, seorang analis yang butuh data dari divisi lain, atau seorang manajer baru yang ingin mengajukan anggaran, semuanya memerlukan jalur yang jelas. Kalau jalur itu tidak ada, setiap pertanyaan berubah menjadi tebak-tebakan, dan tebak-tebakan yang dikalikan ribuan orang setiap hari bisa menghabiskan banyak waktu.
+
+Jalur itu jarang terlihat oleh orang luar. Pelanggan melihat produk, iklan, dan layanan. Karyawan di dalamnya merasakan sesuatu yang lain, yaitu aturan, tertulis maupun tidak, tentang siapa mengerjakan apa dan siapa memutuskan apa. Buku ini membahas aturan itu, mulai dari bentuknya yang paling dasar.
+
+## Pembagian, Pengelompokan, dan Koordinasi Tugas
+
+Struktur organisasi (*organizational structure*) adalah cara tugas-tugas pekerjaan dibagi, dikelompokkan, dan dikoordinasikan secara formal. Tiga kata kerja dalam rumusan itu layak dibaca satu per satu.
+
+Membagi berarti memecah pekerjaan besar menjadi bagian yang bisa dipegang satu orang atau satu tim. Mengelompokkan berarti menaruh bagian-bagian yang berdekatan ke dalam satu wadah, misalnya satu departemen atau satu unit. Mengoordinasikan berarti memastikan wadah-wadah yang terpisah itu tetap bergerak ke arah yang sama. Kata "formal" juga penting. Struktur adalah susunan yang sengaja ditetapkan dan diumumkan, sehingga setiap orang bisa merujuknya ketika ragu.
+
+Ada pula rumusan yang lebih longgar, yang menggambarkan struktur sebagai sistem yang menghubungkan berbagai kegiatan organisasi. Kedua rumusan saling melengkapi. Yang pertama menekankan cara pekerjaan dipotong dan disusun, yang kedua menekankan sambungan di antara potongan-potongan itu.
+
+## Tiga Pertanyaan yang Dijawab Setiap Bagan
+
+Bagi seorang karyawan, struktur yang baik menjawab tiga pertanyaan sehari-hari. Pertama, apa yang menjadi tugasku? Kedua, kepada siapa aku melapor? Ketiga, dengan siapa aku perlu bekerja sama agar tugasku selesai?
+
+Pertanyaan pertama menyangkut pembagian tugas dan tanggung jawab. Pertanyaan kedua menyangkut garis wewenang yang naik dari satu posisi ke posisi di atasnya. Pertanyaan ketiga menyangkut alur komunikasi ke samping, antara orang-orang yang tidak saling membawahi tetapi pekerjaannya bersinggungan. Ketika ketiganya terjawab, seseorang bisa bekerja tanpa harus menanyakan hal yang sama berulang kali. Ketika salah satunya kabur, kebingungan itu bisa terasa lebih dulu di lapisan paling bawah, tempat pekerjaan benar-benar dikerjakan.
+
+## Desain sebagai Pekerjaan Merancang
+
+Kalau struktur adalah susunan yang sedang berlaku, desain organisasi adalah proses menyusunnya, yaitu membangun struktur yang sesuai dengan kebutuhan organisasi dan kerumitan tujuannya. Dalam buku ini desain juga dipahami sebagai upaya menyelaraskan struktur dengan strategi yang sedang dikejar perusahaan.
+
+Orang yang merancang organisasi bekerja agak mirip arsitek yang merancang gedung. Ia memutuskan berapa lapis jabatan yang diperlukan, sama seperti arsitek memutuskan jumlah lantai. Ia menentukan ke mana informasi mengalir, seperti arsitek menata pintu dan lorong. Ia juga mengatur pembagian ruang kerja ke dalam departemen agar orang-orang di dalamnya bisa bekerja dengan tenang dan tetap produktif. Bedanya, gedung jarang dibongkar, sedangkan struktur organisasi perlu ditinjau ulang setiap kali keadaan berubah.
+
+Gagasan bahwa struktur mengikuti strategi bermula dari Alfred D. Chandler Jr. dalam *Strategy and Structure* (1962), dan semboyan pendek yang sering dikutip orang adalah ringkasan belakangan atas tesisnya, yang dibahas lebih dalam di bab 8.
+
+## Ketika Susunan Tidak Lagi Pas
+
+Desain yang kurang cocok jarang meledak dalam satu hari. Gejalanya menumpuk pelan-pelan dan sering kali baru disadari setelah pekerjaan mulai tersendat. Tiga gejala berikut layak dikenali sejak awal.
+
+### Keputusan yang Menunggu Terlalu Lama
+
+Setiap struktur menentukan di mana sebuah keputusan diambil. Kalau hampir semua persetujuan harus naik ke kantor pusat, keputusan kecil ikut mengantre bersama keputusan besar. Tim di lapangan menunggu, peluang lewat, dan pimpinan kewalahan oleh urusan yang sebenarnya bisa diputuskan di bawah. Letak wewenang ini termasuk salah satu elemen desain yang diuraikan di bab 2.
+
+### Tugas yang Jatuh di Antara Dua Meja
+
+Pembagian yang kabur melahirkan dua masalah yang bertolak belakang. Ada pekerjaan yang dikerjakan dua tim sekaligus karena masing-masing merasa itu wilayahnya. Ada pula pekerjaan penting yang tidak disentuh siapa pun karena setiap orang mengira tim lain yang memegangnya. Keduanya menimbulkan rasa frustrasi dan bisa menggerus semangat kerja.
+
+### Sumber Daya yang Terpakai Dua Kali
+
+Cara paling sederhana menilai efisiensi adalah membandingkan hasil (*output*) dengan masukan (*input*) berupa waktu, biaya, dan tenaga. Fungsi yang sama yang dijalankan di dua tempat tanpa alasan menambah masukan tanpa menambah hasil. Desain yang rapi mencari duplikasi semacam itu dan memutuskan apakah duplikasi tersebut memang disengaja atau sekadar sisa dari pertumbuhan yang tidak direncanakan.
+
+## Membaca Bagan Organisasi dengan Lebih Jeli
+
+Alat paling praktis untuk melihat struktur adalah bagan organisasi (*org chart*). Kotak dan garis di dalamnya memperlihatkan siapa berada di atas siapa dan siapa berdiri sejajar dengan siapa. Saat membaca bagan, garis putus-putus juga patut diperhatikan, karena garis itu biasanya menandai hubungan koordinasi di luar jalur atasan dan bawahan.
+
+Bagan tetap hanya potret pada satu waktu. Untuk menilainya, tanyakan kepada dirimu sendiri apakah susunan ini membantu organisasi mencapai sasarannya tahun ini atau malah menambah lapisan birokrasi yang memperlambat. Jawaban jujur atas pertanyaan itu menjadi titik awal setiap upaya desain ulang.
+
+## Intisari
+
+- Struktur organisasi adalah cara tugas dibagi, dikelompokkan, dan dikoordinasikan secara formal, sekaligus sistem yang menghubungkan kegiatan organisasi.
+- Desain organisasi adalah proses menyusun struktur agar sesuai dengan kebutuhan dan tujuan organisasi, dan perlu ditinjau ulang ketika keadaan berubah.
+- Desain yang kurang cocok bisa terlihat dari keputusan yang lambat, tugas yang tumpang tindih atau terbengkalai, dan fungsi yang berjalan ganda.
+
+Lalu, dari bahan apa saja sebuah struktur sebenarnya dirakit, dan elemen mana yang bisa diatur oleh perancangnya?
+
+
+<!-- Chapter: 02_enam-elemen-desain-organisasi -->
+
+## Enam Elemen Desain Organisasi
+
+Menjelang tahun 1940-an, kebiasaan memecah satu pekerjaan menjadi tugas-tugas kecil yang dikerjakan orang berbeda sudah meluas di dunia manufaktur. Dua dekade kemudian, harga dari kebiasaan itu mulai terlihat. Pekerja yang seharian mengulang gerakan yang sama menjadi bosan dan tertekan, lebih sering absen, lalu memilih keluar. Kisah singkat itu menjadi pintu masuk yang baik, karena cara membagi kerja hanyalah satu dari beberapa pilihan yang membentuk sebuah organisasi.
+
+Struktur organisasi lazim diuraikan lewat enam elemen, yaitu spesialisasi kerja, departementalisasi, rantai komando, rentang kendali, sentralisasi dan desentralisasi, serta formalisasi. Masing-masing bisa kamu bayangkan sebagai tombol pengatur. Posisi keenam tombol itu bersama-sama memberi sebuah organisasi wataknya.
+
+## Memecah Pekerjaan Menjadi Bagian Kecil
+
+*Spesialisasi kerja* (*work specialization*) adalah sejauh mana tugas dalam organisasi dipisah menjadi pekerjaan tersendiri. Seseorang tidak lagi menyelesaikan seluruh proses dari awal sampai akhir. Ia memegang satu langkah, dan rekannya memegang langkah lain. Akar gagasan ini bisa dilacak ke pencarian Frederick Taylor akan satu cara kerja terbaik dan ke jalur perakitan Henry Ford.
+
+Keuntungannya mudah dipahami, karena orang yang mengulang satu tugas cenderung lebih cepat mahir. Ongkosnya lebih halus dan berwujud manusia. Ketika pembagian itu kebablasan, muncul kebosanan, kelelahan, stres, dan perputaran karyawan yang tinggi. Pada tahun 1960-an banyak perusahaan menjawabnya dengan memperluas cakupan pekerjaan, sehingga satu orang kembali memegang beberapa tugas yang saling terkait.
+
+## Mengelompokkan Tugas yang Serupa
+
+Setelah pekerjaan dipecah, potongan-potongannya perlu dikumpulkan lagi agar bisa dikoordinasikan. Proses ini disebut *departementalisasi*. Dasar pengelompokannya bisa berupa fungsi (pemasaran, keuangan, sumber daya manusia), produk, wilayah geografis, proses, atau jenis pelanggan.
+
+Pengelompokan menurut pelanggan, misalnya, terjadi ketika sebuah layanan menjual satu paket untuk perorangan dan paket lain untuk perusahaan. Perusahaan besar jarang memakai satu dasar saja. Mereka biasanya mencampur beberapa dasar pengelompokan sekaligus.
+
+## Garis Wewenang dari Puncak ke Lapisan Terbawah
+
+*Rantai komando* (*chain of command*) adalah garis wewenang yang tidak terputus dari puncak organisasi sampai lapisan paling bawah. Garis ini menjawab pertanyaan sederhana tentang siapa melapor kepada siapa. Di dalamnya ada wewenang, yaitu hak yang melekat pada jabatan manajerial untuk memberi perintah dan berharap perintah itu dijalankan. Ada pula prinsip kesatuan komando, yang menghendaki setiap bawahan hanya punya satu atasan agar ia tidak terjepit di antara perintah yang saling bertentangan.
+
+Gagasan-gagasan ini kerap dikaitkan dengan Henri Fayol. Bobotnya dalam organisasi masa kini lebih ringan daripada pada masa ketika gagasan itu dirumuskan, meski pertanyaan tentang siapa melapor kepada siapa tetap perlu punya jawaban.
+
+## Berapa Orang di Bawah Satu Manajer
+
+*Rentang kendali* (*span of control*) adalah jumlah bawahan yang dapat diarahkan seorang manajer dengan baik. Angka ini diam-diam menentukan berapa lapis manajemen yang dibutuhkan sebuah organisasi. Rentang yang sempit memungkinkan pengawasan yang ketat, tetapi menambah lapisan sehingga pesan harus menempuh jalan yang lebih panjang. Rentang yang lebar menghemat biaya karena manajer yang dibutuhkan lebih sedikit.
+
+Sebuah contoh hitungan membuat selisihnya terasa nyata. Dua perusahaan sama-sama mempekerjakan 4.096 pekerja. Yang memakai rentang empat orang per manajer membutuhkan 1.365 manajer, sedangkan yang memakai rentang delapan cukup dengan 585 manajer. Bila setiap manajer digaji USD 50.000 per tahun, selisih biaya gajinya sekitar USD 39 juta. Selama ini, arah umumnya memang menuju rentang kendali yang lebih lebar. Angka empat dan delapan di sini hanya ilustrasi dan tidak dimaksudkan sebagai patokan baku.
+
+## Di Mana Keputusan Diambil
+
+*Sentralisasi* adalah kadar pemusatan pengambilan keputusan pada satu titik dalam organisasi, biasanya di jajaran puncak. *Desentralisasi* menggeser kewenangan itu ke bawah, sehingga orang di lapisan bawah ikut memutuskan. Elemen ini mengukur hal yang berbeda dari rentang kendali. Rentang kendali bicara tentang jumlah orang di bawah seorang manajer, sedangkan sentralisasi bicara tentang letak keputusan.
+
+Sebagai contoh, bayangkan kamu bekerja di sebuah toko cabang dan seorang pelanggan meminta penukaran barang di luar ketentuan biasa. Di organisasi yang tersentralisasi, kamu harus menelepon kantor pusat dan menunggu jawaban sebelum melayaninya.
+
+Di organisasi yang terdesentralisasi, kamu atau kepala cabangmu boleh langsung memutuskan. Pelanggan itu mendapat jawaban saat itu juga, di tempat ia berdiri.
+
+## Seberapa Banyak Aturan Tertulis
+
+*Formalisasi* adalah sejauh mana pekerjaan dalam organisasi dibakukan. Di organisasi dengan formalisasi tinggi, uraian jabatan dibuat rinci, aturan berlimpah, dan prosedurnya jelas. Pekerja di jalur perakitan, misalnya, hampir tidak punya pilihan tentang cara mengerjakan tugasnya. Seorang tenaga penjual lapangan menikmati keleluasaan yang lebih besar untuk mengatur hari kerja dan cara mendekati calon pembeli.
+
+Di organisasi dengan formalisasi rendah, perilaku kerja tidak banyak diprogram. Orang di dalamnya lebih sering memakai pertimbangannya sendiri untuk menentukan langkah.
+
+## Ringkasan
+
+- Struktur organisasi lazim diuraikan lewat enam elemen, yaitu spesialisasi kerja, departementalisasi, rantai komando, rentang kendali, sentralisasi dan desentralisasi, serta formalisasi.
+- Spesialisasi yang kebablasan menimbulkan kebosanan, stres, dan perputaran karyawan.
+- Rentang kendali yang lebar menghemat lapisan manajer dan biaya, sedangkan rentang sempit memudahkan pengawasan.
+
+Keenam tombol itu juga bisa diputar ke dua arah yang berlawanan, serba ketat di satu sisi dan serba longgar di sisi lain.
+
+
+<!-- Chapter: 03_model-mekanistik-dan-organik -->
+
+## Model Mekanistik dan Organik
+
+Sebuah organisasi bisa bekerja seperti mesin yang setiap rodanya berputar di tempat yang sama, atau seperti makhluk hidup yang terus menyesuaikan diri. Mesin dihargai karena ia mengulang gerakan yang sama dengan tepat, hari demi hari. Organisme bertahan karena ia sanggup berubah ketika cuaca, makanan, atau ancaman di sekitarnya berganti. Dalam teori organisasi, dua gambaran ini punya nama dan sejarah, dan keduanya menentukan cara keputusan diambil serta cara orang berbicara satu sama lain di tempat kerja.
+
+## Berawal dari Perusahaan Elektronik
+
+Pasangan istilah ini berakar pada penelitian Tom Burns dan G. M. Stalker yang terbit sebagai buku *The Management of Innovation* (1961). Keduanya mengamati sejumlah perusahaan elektronik dan membandingkan dua sistem manajemen yang mereka sebut *mechanistic* dan *organic*. Kedua kutub itu kadang diberi nama lain, dan dalam bahasa Indonesia lazim disebut "mekanistik" dan "organik".
+
+Pelajaran utama dari penelitian itu terletak pada kecocokan. Bentuk mekanistik sesuai untuk perusahaan yang teknologi dan pasarnya stabil. Ketika keadaan terus berubah dan masalah baru muncul tanpa bisa diduga, bentuk organik yang lebih cocok. Jadi pertanyaan yang tepat bagi seorang perancang organisasi adalah bentuk mana yang sesuai dengan keadaan yang sedang ia hadapi. Dengan temuan itu, mesin dan organisme di awal bab ini berubah dari kiasan menjadi alat untuk menilai keadaan. Faktor-faktor keadaan itu dibahas lebih luas di bab 8.
+
+## Organisasi yang Berputar seperti Mesin
+
+Dalam sistem mekanistik, kendali dijalankan lewat hierarki. Komunikasi bergerak vertikal, dengan perintah yang turun dan laporan yang naik. Setiap orang memegang tugas yang batasnya dirumuskan dengan jelas, sehingga ia tahu persis pekerjaan mana yang menjadi bagiannya dan di titik mana tanggung jawabnya berhenti.
+
+Bentuk ini sering terdengar kaku, padahal ia punya tempat yang wajar. Organisasi yang mengutamakan keandalan, yang ingin hasil hari ini sama dengan hasil kemarin, cenderung perlu bergerak ke arah mekanistik. Di lingkungan seperti itu, kejelasan siapa memutuskan apa dan siapa melapor kepada siapa menjadi pegangan sehari-hari.
+
+Soal prosedur yang dibakukan, McDonald''s dikenal dengan cara kerjanya yang terstandar. McDonald bersaudara memperkenalkan *Speedee Service System* pada 1948. Kisah itu memperlihatkan bagaimana prosedur yang dibakukan bisa menjadi tulang punggung cara sebuah bisnis bekerja.
+
+## Organisasi yang Tumbuh seperti Organisme
+
+Sistem organik bekerja dengan logika lain. Di sana tugas dirumuskan ulang terus-menerus seiring pekerjaan berjalan dan persoalan baru muncul. Wewenang tersebar seperti jaringan, dan arus kerja tidak selalu melewati satu garis atasan. Orang lebih banyak berkonsultasi ke samping dengan rekan dari bagian lain daripada menunggu perintah dari atas.
+
+Organisasi yang hidupnya bergantung pada inovasi cenderung perlu bergerak ke arah organik. Organisasi yang sama bisa saja bergeser sedikit demi sedikit ketika tuntutan di sekitarnya berganti.
+
+## Rentang di Antara Dua Kutub
+
+Mesin dan organisme lebih mudah dipahami sebagai dua titik pada satu garis. Keduanya bisa ditempatkan sebagai dua ujung satu kontinum, diukur dari tingkat standardisasi, spesialisasi, sentralisasi, dan departementalisasi (elemen-elemen yang sudah kamu kenal di bab 2). Semakin tinggi keempatnya, semakin dekat organisasi ke ujung mekanistik, dan semakin rendah keempatnya, semakin dekat ia ke ujung organik.
+
+Cara pandang kontinum ini memberimu pertanyaan yang lebih berguna daripada sekadar memilih label. Kamu bisa bertanya seberapa jauh sebuah tim perlu digeser, dan elemen mana yang paling perlu dilonggarkan atau diperketat. Dengan begitu, perubahan bisa dilakukan setahap demi setahap tanpa harus membongkar seluruh susunan.
+
+## Menjalankan Dua Mode Sekaligus
+
+Perusahaan yang ingin tetap efisien sekaligus terus berinovasi menghadapi tarikan ke dua arah. Charles O''Reilly dan Michael Tushman menggambarkan jalan keluarnya dalam *The Ambidextrous Organization*, yang terbit di *Harvard Business Review* edisi April 2004. Organisasi *ambidextrous* menjalankan *exploitation*, yaitu memeras efisiensi dan kendali dari bisnis yang sudah ada, bersamaan dengan *exploration*, yaitu bereksperimen dengan keleluasaan untuk menemukan hal baru.
+
+Gagasan ini dibangun di atas pembedaan eksploitasi dan eksplorasi yang dirumuskan James March pada 1991. March melihat bahwa perusahaan cenderung hanyut ke arah eksploitasi karena hasilnya lebih pasti. Mesin yang sudah berjalan memberi imbalan yang terlihat, sementara eksplorasi menjanjikan sesuatu yang belum tentu datang.
+
+Orang kerap meringkas gagasan ini sebagai "operasi harian dibuat mekanistik, unit riset dibuat organik". Ringkasan itu memudahkan sebagai titik awal, walau tetap sebuah penyederhanaan. Pegang saja intinya, yaitu bahwa efisiensi dan eksperimen sama-sama perlu diberi ruang dalam satu organisasi.
+
+## Benang Merah
+
+- Burns dan Stalker menunjukkan bahwa bentuk mekanistik cocok untuk teknologi dan pasar yang stabil, sedangkan keadaan yang terus berubah memanggil bentuk organik.
+- Kedua bentuk adalah ujung satu kontinum, dan organisasi yang mengejar keandalan atau inovasi cenderung bergeser ke ujung yang berbeda.
+- Organisasi *ambidextrous* berusaha mengeksploitasi dan mengeksplorasi sekaligus, walau pemisahan rapi antara unit mekanistik dan unit organik hanyalah penyederhanaan.
+
+Bentuk struktur pertama yang konkret mengelompokkan orang menurut fungsi kerjanya, dan dari sanalah pembahasan berlanjut.
+
+
+<!-- Chapter: 04_struktur-fungsional -->
+
+## Struktur Fungsional
+
+Ketika Steve Jobs kembali ke Apple pada 1997, ia menyatukan seluruh perusahaan ke dalam satu organisasi fungsional dengan satu laporan laba rugi. Para manajer umum yang memimpin unit bisnis masing-masing dihapus, lalu unit-unit itu dilebur menurut bidang keahlian. Tim Cook kemudian mewarisi susunan yang sama. Langkah itu terdengar administratif, padahal ia menjawab pertanyaan paling dasar dalam desain organisasi, yaitu di mana orang ditempatkan dan kepada siapa mereka melapor.
+
+## Mengelompokkan Orang Menurut Keahliannya
+
+Struktur fungsional menyatukan orang yang menjalankan pekerjaan sejenis. Orang pemasaran duduk bersama orang pemasaran, akuntan bersama akuntan, insinyur produksi bersama sesamanya. Fungsi yang lazim dipakai sebagai dasar pengelompokan antara lain pemasaran, keuangan, sumber daya manusia (SDM), produksi, serta riset dan pengembangan (litbang).
+
+Setiap fungsi dipimpin seorang kepala yang menguasai bidangnya, dan para kepala fungsi itu melapor ke satu manajer puncak. Bagan berikut menggambarkan susunan tersebut dalam bentuk paling ringkas.
+
+```mermaid
+flowchart LR
+    accTitle: Bagan struktur fungsional
+    accDescr: Satu manajer puncak membawahi lima fungsi, yaitu pemasaran, keuangan, SDM, produksi, dan litbang.
+    M["Manajer puncak"] --> P["Pemasaran"]
+    M --> K["Keuangan"]
+    M --> S["SDM"]
+    M --> R["Produksi"]
+    M --> L["Litbang"]
+```
+
+Garis pelaporannya pendek dan mudah dibaca. Seorang analis keuangan tahu persis siapa atasannya, siapa rekan yang bisa ia tanyai, dan ke mana pekerjaannya bermuara.
+
+## Keuntungan dari Berkumpulnya Para Ahli
+
+Kekuatan pertama susunan ini ada pada kedalaman keahlian. Orang yang setiap hari bekerja di samping sesama spesialis cenderung terus mengasah bidang yang sama dan belajar dari rekan yang lebih berpengalaman di bidang itu. Pelaporan di dalam tiap departemen juga sederhana, karena semua orang di sana berbicara dalam bahasa profesi yang sama.
+
+Kekuatan kedua menyangkut biaya. Perusahaan cukup memiliki satu departemen keuangan untuk melayani seluruh kegiatannya, sehingga peralatan dan tenaga ahli tidak perlu digandakan di banyak tempat. Penghematan semacam ini dikenal sebagai skala ekonomi (*economies of scale*). Struktur fungsional juga relatif mudah diperbesar ketika organisasi bertumbuh, setidaknya selama pekerjaannya masih sejenis.
+
+## Tembok yang Tumbuh di Antara Departemen
+
+Kelemahan utama struktur fungsional dikenal dengan sebutan *silo*. Departemen yang dibentuk menurut keahlian bisa menutup diri dari departemen lain dan berubah menjadi wadah tertutup yang jarang bertukar isi dengan wadah di sebelahnya. Akibatnya terasa pada setiap urusan yang melintasi batas departemen. Keputusan yang menyangkut dua atau tiga fungsi berjalan lambat, koordinasi butuh waktu lebih lama, dan unit-unit mulai bersaing memperebutkan kekuasaan serta anggaran.
+
+Bagan yang rapi tidak memperlihatkan gejala ini. Garis-garisnya hanya menghubungkan tiap fungsi ke atas, sedangkan urusan yang perlu berpindah dari satu fungsi ke fungsi lain tidak punya garis sendiri. Karena itu kelemahan ini perlu dicari di lapangan, misalnya dengan menelusuri berapa lama sebuah keputusan lintas departemen berpindah tangan.
+
+## Apple dan Prinsip Ahli Memimpin Ahli
+
+Apple memakai struktur fungsional pada ukuran yang jauh melampaui perusahaan kecil tempat susunan ini biasa ditemukan. Joel Podolny dan Morten Hansen menguraikannya dalam *How Apple Is Organized for Innovation* (2020). Para wakil presiden senior (*senior vice president*) Apple masing-masing memimpin sebuah fungsi. Prinsip yang mereka sebut adalah "ahli memimpin ahli". Yang memimpin sebuah bidang adalah ahli di bidang itu sendiri.
+
+Di bawah susunan ini Apple tumbuh dari sekitar 8.000 karyawan dan pendapatan sekitar USD 7 miliar pada 1997 menjadi sekitar 137.000 karyawan dan pendapatan sekitar USD 260 miliar pada 2019. Angka itu terasa ganjil bila dibandingkan dengan teori organisasi yang lazim. Teori konvensional menyatakan bahwa perusahaan besar perlu beralih dari bentuk fungsional ke bentuk multidivisi, yang dibahas di bab 5. Apple tetap fungsional sambil terus membesar, dan hal itulah yang membuat kasusnya menonjol. Tetap saja, ini satu perusahaan dengan sejarah dan kepemimpinan yang khas. Ia menunjukkan bahwa jalan lain itu mungkin, tanpa membuktikan bahwa jalan itu cocok untuk semua perusahaan besar.
+
+## Kapan Susunan Ini Cocok
+
+Struktur fungsional umumnya sesuai untuk perusahaan kecil, perusahaan rintisan, dan organisasi yang hidup di lingkungan sederhana serta stabil. Susunan yang sama juga banyak dipakai lembaga pemerintah dan divisi-divisi di dalam perusahaan besar. Apple yang dibahas di atas bisa dipandang sebagai pengecualian besar dari kecenderungan ini.
+
+Saat kamu menilai sebuah organisasi, coba timbang dua hal dari bab ini sekaligus. Pertama, seberapa besar manfaat yang ia peroleh dari keahlian yang terkumpul. Kedua, seberapa sering pekerjaannya harus melintasi batas departemen, tempat silo biasa tumbuh.
+
+## Poin Penting
+
+- Struktur fungsional mengelompokkan orang menurut fungsi, misalnya pemasaran, keuangan, SDM, produksi, dan litbang, dengan para kepala fungsi melapor ke satu manajer puncak.
+- Keunggulannya ada pada keahlian yang mendalam, pelaporan yang sederhana, skala ekonomi, dan kemudahan memperbesar fungsi, sedangkan risikonya adalah silo yang memperlambat keputusan lintas departemen.
+- Susunan ini umumnya cocok untuk organisasi kecil atau lingkungan yang stabil, dan Apple menjadi pengecualian besar yang tetap fungsional sejak 1997.
+
+Satu laporan laba rugi mungkin cukup ketika sebuah perusahaan menjual satu jenis produk. Bagaimana jadinya ketika produknya bercabang ke banyak lini dan banyak pasar sekaligus?
+
+
+<!-- Chapter: 05_struktur-divisional -->
+
+## Struktur Divisional
+
+Sebuah perusahaan besar bisa memelihara unit-unit yang berebut anggaran, orang, dan perhatian dengan unit lain di bawah nama perusahaan yang sama. Kedengarannya seperti resep kekacauan. Mengapa kantor pusat membiarkan anak-anaknya bersaing sendiri? Jawabannya ada pada cara struktur divisional membagi pekerjaan. Struktur fungsional mengumpulkan orang menurut keahliannya, sedangkan struktur divisional mengumpulkan mereka menurut hasil yang dikirim ke pasar, entah itu satu lini produk, satu wilayah, atau satu kelompok pelanggan. Setiap unit lalu memegang fungsinya sendiri, dari penjualan sampai keuangan, dan dinilai dari kinerjanya sendiri. Sebagian dari persaingan internal itu adalah ongkos yang sengaja dibayar demi fokus.
+
+## Ketika Lini Produk Terus Bertambah
+
+Bentuk ini lahir dari pertumbuhan. Alfred Chandler, dalam *Strategy and Structure* (1962), menelusuri perjalanan beberapa perusahaan raksasa Amerika Serikat, yaitu Du Pont, General Motors, Standard Oil, dan Sears Roebuck. Ia menemukan pola yang sama. Begitu lini produk mereka makin banyak, susunan fungsional yang dulu rapi mulai kewalahan, dan perusahaan-perusahaan itu beralih ke bentuk multidivisi (*multidivisional form*). Chandler memberi pujian khusus pada desentralisasi yang dijalankan Alfred Sloan di General Motors pada dekade 1920-an.
+
+Apa yang dicari dari perubahan sebesar itu? Chandler melihat manfaat utama bentuk multidivisi pada pimpinan puncak yang terbebas dari urusan operasional harian sehingga punya waktu untuk perencanaan jangka panjang. Urusan sehari-hari pindah ke tangan para pemimpin divisi. Hubungan antara strategi dan struktur yang lebih luas dalam karya Chandler dibahas di bab 8.
+
+## Tiga Cara Memotong Organisasi
+
+Divisi bisa dibentuk menurut produk. Sebuah produsen elektronik, sebagai ilustrasi, dapat memisahkan unit ponsel, unit komputer, dan unit peralatan rumah tangga, masing-masing dengan tim pemasaran dan pengembangannya sendiri. Divisi juga bisa dibentuk menurut pelanggan. Sebuah bank dapat melayani nasabah perorangan lewat satu unit dan nasabah korporasi lewat unit lain, karena kebutuhan keduanya jauh berbeda. Kedua gambaran ini sekadar ilustrasi dan tidak menggambarkan struktur perusahaan tertentu.
+
+Dasar ketiga adalah wilayah, dan di sini ada contoh nyata yang bisa kamu periksa sendiri. The Coca-Cola Company membagi laporan kinerjanya menurut wilayah operasi, yaitu Amerika Utara, Amerika Latin, Eropa bersama Timur Tengah dan Afrika, serta Asia Pasifik, ditambah satu segmen *Bottling Investments* untuk bisnis pembotolan. Pada tahun fiskal 2025, Amerika Utara menyumbang sekitar 40 persen pendapatan bersih komparabel (*comparable net revenue*) perusahaan itu. Dengan potongan seperti ini, pimpinan dapat membaca kinerja setiap wilayah secara terpisah, lengkap dengan bobotnya masing-masing, meski laporan segmen belum tentu sama dengan bagan organisasinya.
+
+## Divisi sebagai Perusahaan Kecil
+
+Karena setiap divisi memegang fungsinya sendiri, pemimpinnya bekerja hampir seperti direktur sebuah perusahaan kecil. Kantor pusat lalu butuh cara untuk membandingkan unit-unit yang isinya sangat berlainan. Salah satu tolok ukur yang bisa dipakai adalah *return on investment* atau tingkat pengembalian investasi, yakni laba yang dihasilkan dibagi dengan investasi yang ditanamkan. Definisinya baku. Pemakaiannya untuk menimbang divisi satu terhadap divisi lain adalah satu pilihan di antara banyak cara menilai, dan angkanya tetap perlu dibaca bersama konteks pasar tiap divisi.
+
+Misalnya kamu dipercaya memimpin satu divisi produk. Rapormu adalah angka divisi itu, sehingga perhatianmu wajar tertuju pada pelanggan, biaya, dan peluncuran milik divisimu sendiri. Ketika anggaran tahunan dibagi, kamu akan memperjuangkan porsi yang lebih besar, dan pemimpin divisi lain akan melakukan hal yang sama.
+
+Dari situ paradoks di awal bab menjadi masuk akal. Pembagian yang membuat setiap pemimpin fokus dan mudah dimintai pertanggungjawaban juga mendorong mereka menatap ke dalam unitnya masing-masing.
+
+## Harga yang Dibayar untuk Fokus
+
+Fokus itu ada ongkosnya. Setiap divisi membawa tim pendukungnya sendiri, jadi pekerjaan yang di struktur fungsional ditangani satu bagian bersama kini dikerjakan beberapa kali di beberapa tempat. Divisi juga bisa terkurung dalam *silo*, tahu banyak tentang pasarnya sendiri tetapi sedikit tentang apa yang dikerjakan unit tetangga. Logika bentuk multidivisi ini bisa diringkas dengan sederhana. Perusahaan yang memilihnya bisa dibilang rela membayar lebih untuk pengulangan demi kedekatan dengan produk, wilayah, atau pelanggannya.
+
+Bentuk ini juga tidak kebal terhadap perubahan zaman. Bentuk multidivisi tidak lagi sepopuler dulu, sementara gagasan Chandler tentang strategi yang mendahului struktur masih terus diperdebatkan. Struktur divisional tetap menjadi alat yang berguna untuk dipahami, dengan catatan bahwa ia satu pilihan di antara beberapa susunan, dan setiap pilihan membawa ongkosnya sendiri.
+
+## Inti Pembahasan
+
+Struktur divisional mengelompokkan orang menurut produk, wilayah, atau pelanggan, dan setiap divisi memegang fungsinya sendiri. Chandler menelusuri peralihan Du Pont, General Motors, Standard Oil, dan Sears Roebuck ke bentuk ini seiring bertambahnya lini produk, dan ia melihat manfaat utamanya pada pimpinan puncak yang terbebas dari urusan harian. Fokus per divisi itu dibayar dengan pekerjaan yang terulang dan unit yang cenderung menatap ke dalam, sementara bentuk ini sendiri tidak lagi sepopuler dulu.
+
+Sebuah organisasi juga bisa memasang dua garis komando sekaligus, satu menurut keahlian dan satu menurut proyek.
+
+
+<!-- Chapter: 06_struktur-matriks-dan-pelaporan-ganda -->
+
+## Struktur Matriks dan Pelaporan Ganda
+
+Apa yang terjadi ketika dua manajer sama-sama meminta jam kerjamu yang sama, dan keduanya punya hak resmi untuk memintanya? Di banyak organisasi berlaku aturan lama yang sederhana, yaitu satu orang punya satu atasan. Struktur matriks sengaja melepas aturan itu. Ia memasang dua garis komando sekaligus dan meminta orang-orang di dalamnya belajar bekerja di persimpangan. Bab ini menelusuri dari mana bentuk itu berasal, bagaimana kuasa di dalamnya dibagi, dan apa yang ditanggung orang yang berdiri di tengahnya.
+
+## Dua Atasan yang Sama-Sama Sah
+
+Sebuah matriks punya dua rantai komando. Biasanya yang satu disusun menurut fungsi, sedangkan yang lain menurut proyek, produk, klien, atau wilayah. Hasilnya, orang yang berada di dalamnya benar-benar punya dua atasan, dan prinsip satu atasan untuk setiap orang dikesampingkan dengan sadar.
+
+Seorang anggota tim proyek tetap tercatat di departemen fungsionalnya. Pada saat yang sama, ia bekerja untuk manajer proyek yang memimpin timnya. Kedua hubungan itu berjalan bersamaan, dan keduanya sah. Gambar berikut memperlihatkan posisi satu anggota tim di antara dua garis tersebut.
+
+```mermaid
+flowchart LR
+    accTitle: Pelaporan ganda dalam struktur matriks
+    accDescr: Seorang anggota tim proyek melapor kepada manajer fungsional di departemennya dan juga kepada manajer proyek yang memimpin timnya.
+    M["Anggota tim proyek"] -->|"melapor"| F["Manajer fungsional"]
+    M -->|"melapor"| P["Manajer proyek"]
+```
+
+## Lahir dari Proyek Kedirgantaraan
+
+Bentuk ini tumbuh dari kerja proyek di industri kedirgantaraan Amerika Serikat. Davis dan Lawrence menceritakan bahwa namanya datang dari para insinyur di industri itu yang terlatih secara matematis. Kalau kamu menggambar dua rantai komando tadi di selembar kertas, dengan fungsi sebagai baris dan proyek sebagai kolom, hasilnya memang menyerupai tabel, dan setiap orang menempati satu sel di dalamnya.
+
+Sejak awal matriks dimaksudkan bersifat sementara. Ia hidup selama proyeknya berjalan, sedangkan fungsi bersifat permanen. Dengan kata lain, setiap orang di matriks punya rumah tetap di departemennya dan sebuah persinggahan di proyek. Persinggahan itulah yang kelak dibongkar.
+
+## Ke Mana Timbangan Kuasa Condong
+
+Matriks yang satu bisa sangat berbeda dari matriks yang lain, tergantung pada keseimbangan kuasa antara manajer proyek dan manajer fungsional. Pada matriks kuat, timbangan condong ke sisi proyek. Pada matriks lemah, timbangan condong ke sisi fungsi. Matriks seimbang, dengan kuasa yang terbagi rata, ideal di atas kertas tetapi jarang ditemukan dalam praktik.
+
+Tiga hal ikut menggeser timbangan itu. Yang pertama adalah hubungan pelaporan, yakni kepada siapa seseorang melapor secara resmi. Yang kedua adalah jarak fisik, seberapa dekat ia duduk dengan tim proyeknya. Yang ketiga adalah waktu, berapa banyak jam kerjanya habis untuk proyek. Pembagian kerjanya kadang diringkas pendek, "manajer proyek menentukan apa, manajer fungsional menentukan bagaimana". Ringkasan itu penyederhanaan, cukup berguna sebagai pegangan awal selama kamu ingat bahwa ketiga faktor tadi bisa menggesernya.
+
+Ketiga faktor itu juga bisa kamu pakai untuk membaca tempat kerjamu sendiri. Tanyakan siapa yang menandatangani penilaian kinerjamu, di meja mana kamu duduk sehari-hari, dan ke mana sebagian besar jam kerjamu pergi. Jawabannya memberi gambaran kasar ke arah mana timbangan di sekitarmu condong, sekalipun bagan organisasi resminya berkata lain.
+
+## Tekanan di Titik Persimpangan
+
+Harga sebuah matriks dibayar terutama oleh orang yang berdiri di persimpangan. Kelemahannya ada tiga, yaitu dua atasan, sistem yang rumit, dan stres akibat konflik. Karena itu organisasi yang memakai matriks cenderung memilih manajer yang tahan terhadap konflik. Bagi karyawan, konflik peran dapat memicu kecemasan dan menurunkan kepuasan kerja.
+
+Contohnya, kamu bekerja sebagai analis di departemen keuangan dan sedang ditempatkan di sebuah tim proyek. Atasan fungsionalmu meminta laporan bulanan selesai Kamis pagi, sementara manajer proyek menjadwalkan presentasi kepada klien pada jam yang sama. Kedua permintaan itu masuk akal, dan keduanya datang dari orang yang berwenang atas pekerjaanmu.
+
+Kamu pun terpaksa menjadi perunding di antara dua atasan. Kamu menimbang, mengirim pesan ke sana kemari, dan mencari jalan tengah, padahal keputusan semacam itu semestinya sudah diambil sebelum sampai ke mejamu. Kalau kejadian ini berulang setiap pekan, mudah dipahami mengapa konflik peran bisa berujung pada kecemasan.
+
+Tekanan itu tidak selalu tanda bahwa matriksnya gagal. Ia bagian dari harga yang memang melekat pada dua garis komando, dan organisasi yang memilih bentuk ini sebaiknya menghitungnya sejak awal, sebelum orang-orangnya kelelahan.
+
+## Membagi Peran dengan RACI
+
+Salah satu alat untuk menata kekusutan itu adalah RACI, singkatan dari *Responsible*, *Accountable*, *Consulted*, dan *Informed*. Peta ini dipakai untuk menetapkan siapa memegang peran apa dalam setiap pekerjaan. Ada pihak yang mengerjakan, ada yang bertanggung gugat atas hasilnya, ada yang dimintai pendapat, dan ada yang cukup diberi kabar.
+
+Peta seperti ini dapat meredam sebagian benturan di dalam matriks. Pertanyaan tentang siapa yang memutus sudah terjawab sebelum dua manajer memperebutkan jam yang sama. Alat itu tidak menghapus dua garis komando. Ia hanya membuat pertemuan kedua garis itu lebih mudah dibaca oleh semua orang.
+
+## Yang Perlu Kamu Ingat
+
+- Matriks memasang dua rantai komando, biasanya fungsi dan proyek, sehingga satu orang bisa punya dua atasan yang sama-sama sah.
+- Kuasa di dalamnya bisa condong ke proyek atau ke fungsi; matriks seimbang ideal secara teori tetapi jarang dalam praktik.
+- Konflik peran dapat memicu kecemasan, dan pembagian peran yang jelas seperti RACI bisa meredam sebagian benturannya.
+
+Lalu suatu hari proyeknya selesai, papan tugas dicopot, dan ruang rapat tim kembali kosong. Garis kedua menghilang, sementara garis pertama tetap di tempatnya.
+
+
+<!-- Chapter: 07_struktur-tim-dan-jaringan -->
+
+## Struktur Tim dan Jaringan
+
+Orkestra klasik memainkan partitur yang sama persis setiap malam, sedangkan band jazz menyusun lagunya sambil saling mendengarkan di atas panggung. Di orkestra, konduktor memegang tempo dan setiap pemain menunggu isyaratnya. Di band jazz, tiap musisi menguasai alatnya, mereka sepakat soal kunci dan pola dasar, lalu sisanya diputuskan saat itu juga oleh orang yang sedang bermain. Perbandingan ini hanya kiasan, tetapi ia menangkap pergeseran yang dibahas di sini. Sebagian organisasi mencoba memindahkan keputusan dari meja konduktor ke tangan para pemain, dan sebagian lagi bahkan melepas separuh pemainnya ke perusahaan lain.
+
+## Tim yang Memegang Keputusan
+
+Dalam struktur berbasis tim, satuan kerja utamanya adalah kelompok kecil yang diberi wewenang atas satu tugas inti. Anggotanya berasal dari keahlian berbeda, misalnya pemasaran, teknik, dan keuangan, sehingga satu produk atau satu proyek bisa dikerjakan tanpa dioper dari departemen ke departemen. Lapisan manajer di tengah menipis karena tim itu sendiri yang memutuskan banyak hal.
+
+Bentuk ini menjanjikan keputusan yang lebih cepat dan rasa memiliki yang lebih besar. Harganya juga nyata. Tim yang mengatur dirinya sendiri menanggung tekanan untuk berhasil, gesekan antarpribadi lebih mudah muncul ketika tidak ada atasan yang menengahi, dan anggotanya perlu belajar mengelola pekerjaan tanpa dituntun. Anggaplah gambaran ini sebagai pola umum, tanpa angka yang bisa kamu pegang.
+
+## Squad dan Tribe di Spotify
+
+Salah satu contoh yang banyak dibicarakan datang dari Spotify. Pada 2012, Henrik Kniberg dan Anders Ivarsson menggambarkan cara tim teknik di sana disusun. Tim dasarnya disebut *squad*. Beberapa squad dikelompokkan dalam satu *tribe* yang ukurannya dijaga tetap di bawah sekitar seratus orang. Orang dengan keahlian sejenis di seluruh tribe berkumpul dalam *chapter*, dan susunan itu masih dilengkapi satuan lain bernama *guild*.
+
+Kisah di baliknya lebih rumit daripada bagannya. Jeremiah Lee, yang bergabung dengan Spotify pada 2017, menulis pada 2020 bahwa model squad itu lebih merupakan cita-cita yang tidak pernah sepenuhnya dijalankan, dan bahwa Ivarsson sendiri mengingatkan agar model itu tidak disalin sebagai kerangka kerja. Jadi, bacalah squad dan tribe sebagai rancangan yang ingin dicapai Spotify sekitar 2012. Bagan yang indah di atas kertas belum tentu sama dengan cara orang bekerja setiap hari.
+
+## Inti Kecil dengan Banyak Mitra
+
+Struktur jaringan melangkah lebih jauh. Perusahaan menyimpan inti yang ramping, biasanya pekerjaan yang paling ia kuasai, lalu menyerahkan fungsi lain kepada mitra lewat *outsourcing* atau kerja sama. Bentuk yang berdekatan punya nama sendiri. Organisasi modular merakit komponen buatan pemasok luar, dan organisasi tanpa batas (*boundaryless*) sengaja mengaburkan garis antara orang dalam dan orang luar. Keuntungannya terletak pada aset tetap yang lebih kecil dan kebebasan berganti pemasok. Risikonya adalah kendali atas mutu ikut berpindah ke tangan orang lain.
+
+Gary Hamel melihat pergeseran ini sebagai kelanjutan sejarah. Ia berpendapat bahwa dorongan yang dulu melahirkan perusahaan berdivisi (di bab 5), yakni ukuran, kerumitan, dan komunikasi yang makin baik, kini mendorong organisasi ke arah bentuk federasi dan virtual.
+
+## Dreamliner yang Dirakit Banyak Tangan
+
+Boeing 787 memperlihatkan jaringan dalam skala besar. Boeing menyerahkan sekitar 70 persen produksi pesawat ini kepada mitra di Jepang, Korea, Italia, dan negara lain, dengan lebih dari 50 pemasok. Bagian kerja Jepang mencapai sekitar 35 persen dari seluruh pesawat. Lewat kesepakatan Boeing dengan Japan Aircraft Development Corporation, Mitsubishi Heavy Industries membuat kotak sayap komposit, Fuji membuat kotak sayap tengah, dan Kawasaki membuat sebagian badan pesawat depan.
+
+Bagan di bawah menggambar Boeing sebagai pusat dengan para mitra yang disebut di atas.
+
+```mermaid
+flowchart LR
+    accTitle: Boeing 787 sebagai inti jaringan
+    accDescr: Boeing berada di tengah, dihubungkan dengan Mitsubishi Heavy Industries untuk kotak sayap komposit, Fuji untuk kotak sayap tengah, Kawasaki untuk sebagian badan pesawat depan, serta mitra di Korea, Italia, dan negara lain.
+    B["Boeing"]
+    M["Mitsubishi Heavy Industries"]
+    F["Fuji"]
+    K["Kawasaki"]
+    L["Mitra di Korea, Italia, dan negara lain"]
+    B ---|"kotak sayap komposit"| M
+    B ---|"kotak sayap tengah"| F
+    B ---|"sebagian badan depan"| K
+    B ---|"bagian produksi lain"| L
+```
+
+Rencana sebesar itu tidak berjalan mulus. Pengiriman 787 mundur sekitar tiga tahun setelah tujuh kali penundaan, dan Boeing akhirnya mengambil alih pabrik milik seorang mitra di Charleston. Dalam kasus ini, inti yang ramping tampaknya tetap harus turun tangan sendiri.
+
+## Harga Setiap Jalur Percakapan
+
+Struktur yang lebih cair memindahkan beban dari bagan ke percakapan. Dalam tim berisi n orang yang semuanya saling berbicara, jumlah jalurnya adalah n dikali (n dikurangi satu), lalu dibagi dua. Lima orang punya 10 jalur. Sepuluh orang punya 45 jalur. Jumlah orang hanya naik dua kali lipat, sedangkan jalurnya naik lebih dari empat kali, karena jalur tumbuh mengikuti kuadrat ukuran tim.
+
+Pada 1975, Fred Brooks memakai hitungan ini untuk menjelaskan mengapa menambah orang ke proyek perangkat lunak yang sudah terlambat justru membuatnya makin terlambat. Setiap orang baru membawa jalur baru yang harus dirawat. Hitungan yang sama kemungkinan juga berlaku setiap kali tim bertambah anggota atau jaringan bertambah mitra, karena setiap sambungan baru memakan waktu seseorang.
+
+## Kesimpulan Bab
+
+- Struktur tim memindahkan keputusan ke kelompok kecil lintas keahlian, yang menjanjikan kecepatan sekaligus membebani anggotanya dengan tekanan.
+- Struktur jaringan menyimpan inti yang ramping dan menyerahkan sisanya kepada mitra, seperti Boeing pada 787, dengan kendali yang ikut tersebar.
+- Model squad Spotify paling tepat dibaca sebagai cita-cita sekitar 2012, dan jalur komunikasi yang tumbuh mengikuti kuadrat ukuran tim membuat kedua bentuk ini menuntut koordinasi yang serius.
+
+Partitur yang ketat dan improvisasi sama-sama bisa menghasilkan musik yang bagus. Pertanyaannya, panggung seperti apa yang membuat salah satunya lebih cocok untuk perusahaan tertentu?
+
+
+<!-- Chapter: 08_faktor-kontinjensi-dalam-desain-organisasi -->
+
+## Faktor Kontinjensi dalam Desain Organisasi
+
+Gagasan bahwa struktur sebuah organisasi mengikuti strateginya bisa kamu telusuri sampai ke satu buku yang terbit di MIT Press pada tahun 1962. Penulisnya Alfred D. Chandler Jr., judulnya *Strategy and Structure*. Semboyan pendek *structure follows strategy* baru muncul belakangan, sebagai ringkasan yang dibuat orang atas tesis di dalam buku itu. Kamu sudah bertemu Chandler di bab 5, saat perusahaan-perusahaan besar yang ia teliti beralih ke bentuk divisional. Kali ini gagasannya dipakai sebagai pintu masuk ke pertanyaan yang lebih lebar. Hal apa saja yang ikut menentukan bentuk sebuah organisasi, dan kapan sebuah bentuk bisa dibilang cocok?
+
+## Strategi Lebih Dulu, Struktur Menyusul
+
+Tesis Chandler sederhana. Perusahaan lebih dulu memutuskan ke mana ia akan tumbuh, lalu menata ulang bagian-bagiannya supaya arah itu bisa dijalankan. Urutan ini masih diperdebatkan sampai sekarang. Para pengkritiknya melihat strategi dan struktur saling menjalin, sehingga sulit menunjuk mana yang datang lebih dulu. Gary Hamel menanggapi perdebatan itu dengan pengamatan lain, yaitu bahwa tantangan baru melahirkan struktur baru.
+
+Bagi kamu yang sedang menata sebuah tim atau unit, perdebatan itu tetap membawa pelajaran yang bisa dipegang. Sebelum menggambar ulang bagan, tanyakan dulu apa yang sedang dikejar organisasimu. Jawaban atas pertanyaan itu memberi alasan bagi setiap kotak dan garis yang kamu ubah.
+
+## Tidak Ada Satu Bentuk yang Paling Baik
+
+Pertanyaan tentang kecocokan itulah yang menjadi inti cara pandang yang disebut teori kontinjensi (*contingency theory*). Intinya, tidak ada satu struktur yang terbaik untuk semua organisasi. Struktur yang baik adalah struktur yang cocok, atau, dalam istilah para penelitinya, memiliki *fit* dengan keadaan organisasi itu. Keadaan yang dimaksud mencakup teknologi yang dipakai, pasar yang dihadapi, dan seberapa bisa ditebak tugas-tugas yang dikerjakan setiap hari.
+
+Salah satu temuan awal aliran ini sudah kamu kenal dari Burns dan Stalker di bab 3, bahwa kondisi yang stabil cocok dengan pengelolaan mekanistik dan kondisi yang berubah-ubah cocok dengan pengelolaan organik. Tiga faktor berikut melengkapi gambaran itu.
+
+## Lingkungan yang Sulit Ditebak
+
+Paul Lawrence dan Jay Lorsch menulis *Organization and Environment*, terbit di Harvard Business School pada 1967. Mereka mempelajari sepuluh perusahaan di tiga industri, yaitu plastik, makanan, dan kemasan. Pada perusahaan-perusahaan itu, makin tinggi ketidakpastian lingkungannya, makin berbeda pula bagian-bagian di dalamnya satu sama lain. Seiring dengan itu, kebutuhan untuk menyatukan kerja bagian-bagian tersebut juga makin besar.
+
+Temuan ini menyimpan dua sisi yang muncul bersamaan. Para peneliti menyebut sisi pertama diferensiasi, yaitu makin beragamnya bagian-bagian organisasi. Sisi kedua mereka sebut integrasi, yaitu upaya menyatukan kembali kerja bagian-bagian itu. Pada perusahaan yang mereka teliti, keduanya naik bersama ketika lingkungan makin sulit ditebak. Hasil ini menggambarkan keterkaitan pada sepuluh perusahaan tersebut, sehingga paling aman dibaca sebagai petunjuk arah. Kalau unitmu bekerja di pasar yang sering berubah, wajar bila bagian-bagiannya makin berbeda, dan wajar pula bila kamu perlu meluangkan lebih banyak tenaga untuk merangkainya.
+
+## Cara Barang Dibuat
+
+Joan Woodward memimpin survei terhadap perusahaan-perusahaan di Essex bagian tenggara pada 1950-an. Hasilnya ia terbitkan dalam *Industrial Organisation: Theory and Practice* (1965). Woodward menyusun sebuah skala teknologi produksi. Di satu ujung ada produksi satuan dan kelompok kecil, di tengah ada produksi kelompok besar dan massal, dan di ujung lain ada produksi proses yang mengalir terus. Menurut temuannya, perbedaan teknologi itu menjelaskan banyak perbedaan dalam struktur perusahaan.
+
+Kata kuncinya adalah banyak, dan sisanya tetap terbuka. Meski begitu, pesannya cukup kuat untuk dibawa pulang. Cara sebuah organisasi mengubah bahan menjadi produk ikut membentuk cara orang-orangnya diatur.
+
+## Ketika Organisasi Membesar
+
+Faktor terakhir paling mudah kamu rasakan sendiri. Saat organisasi bertambah besar, pekerjaan cenderung dipecah menjadi tugas-tugas yang lebih sempit, dan aturan tertulis cenderung bertambah. Ini kecenderungan umum, dan tidak ada titik pasti kapan pergeseran itu terjadi. Tim berlima masih bisa sepakat lewat obrolan di satu meja, sedangkan unit beranggota ratusan orang perlu prosedur agar pekerjaan tetap konsisten.
+
+## Membaca Keadaan Organisasimu Sendiri
+
+Keempat hal tadi, yaitu strategi, lingkungan, teknologi, dan ukuran, paling berguna bila kamu jadikan pertanyaan. Apa yang sedang dikejar organisasimu? Seberapa sering pasar dan tugas sehari-harinya berubah? Bagaimana produk atau layanannya dibuat? Seberapa besar organisasi itu sekarang, dan ke mana ia akan tumbuh? Jawaban atas pertanyaan-pertanyaan ini jarang menunjuk ke satu bentuk yang sama, dan teori kontinjensi memang memberi kelonggaran untuk itu. Kamu boleh memilih bentuk yang berbeda dari organisasi lain, asalkan pilihan itu bisa kamu jelaskan dari keadaanmu sendiri.
+
+## Poin Kunci
+
+Gagasan bahwa struktur mengikuti strategi berakar pada buku Chandler tahun 1962, meski urutannya masih diperdebatkan. Teori kontinjensi menilai sebuah struktur dari kecocokannya dengan keadaan, termasuk teknologi, pasar, dan seberapa bisa ditebak tugasnya. Ketidakpastian lingkungan, teknologi produksi, dan ukuran organisasi masing-masing berkaitan dengan bentuk struktur.
+
+Semua faktor tadi membicarakan organisasi sebagai satu bentuk utuh. Padahal yang setiap hari hidup di dalam bentuk itu adalah orang-orang, dengan kebiasaan, harapan, dan cara kerja masing-masing, dan bagi merekalah sebuah struktur akhirnya terasa longgar atau sesak.
+
+
+<!-- Chapter: 09_dampak-struktur-pada-perilaku-karyawan -->
+
+## Dampak Struktur pada Perilaku Karyawan
+
+Saat kamu bekerja, seberapa banyak caramu bertindak lahir dari dirimu sendiri, dan seberapa banyak yang dibentuk oleh tempat kamu bekerja? Pertanyaan itu terdengar seperti renungan pribadi, padahal psikologi sudah lama memberinya rumus yang ringkas. Bab ini membaca struktur organisasi dari sisi orang yang hidup di dalamnya, yaitu karyawan yang setiap hari meminta izin, menunggu keputusan, atau mengambil keputusan itu sendiri.
+
+## Orang, Lingkungan, dan Rumus Lewin
+
+Kurt Lewin menulis perilaku sebagai B = f(P, E). Perilaku (*behavior*) merupakan fungsi dari pribadi (*person*) dan lingkungannya (*environment*), gagasan yang akarnya sampai ke karya Lewin tahun 1936. Rumusnya pendek, dan akibatnya panjang. Orang yang sama bisa tampak gesit di satu kantor dan lamban di kantor lain, padahal tak ada yang berubah pada dirinya. Bagi seorang manajer, rumus itu menunjuk dua tempat untuk mencari jawaban. Yang pertama ada pada orangnya, yang kedua pada aturan pelaporan, pembagian wewenang, dan alur keputusan yang ia rancang sendiri.
+
+Lingkungan kerja punya banyak lapisan, mulai dari rekan satu tim sampai tata ruangnya. Struktur organisasi kemungkinan termasuk lapisan yang paling menentukan, karena struktur menetapkan siapa memutuskan apa, kepada siapa kamu melapor, dan seberapa jauh kamu boleh keluar dari prosedur. Dari sana lahir satu kebiasaan yang berguna. Saat perilaku sekelompok orang terasa janggal, periksa juga struktur tempat mereka bekerja sebelum menyalahkan watak mereka.
+
+## Jejak Elemen Struktur dalam Hari Kerja
+
+Elemen desain yang dibahas di bab 2 masing-masing meninggalkan jejak pada cara orang bekerja. Spesialisasi punya catatan sejarah paling jelas, karena pembagian kerja yang terlalu sempit pernah dikaitkan dengan kebosanan dan tingginya perputaran karyawan, seperti diceritakan di bab 2.
+
+Elemen lain lebih sering dibicarakan sebagai kecenderungan. Rentang kendali yang sempit memungkinkan pengawasan dekat, dan pengawasan dekat sering dikaitkan dengan rasa diawasi berlebihan serta inisiatif yang menurun. Rentang yang lebar memberi ruang gerak, yang menyenangkan bagi sebagian orang dan membingungkan bagi orang yang masih butuh banyak arahan. Desentralisasi sering dikaitkan dengan rasa memiliki atas pekerjaan, sementara sentralisasi yang ketat bisa membuat orang di lapisan bawah merasa suaranya tak sampai ke atas. Formalisasi yang tinggi memberi kepastian, dan sekaligus mempersempit ruang untuk menentukan cara kerja sendiri. Semua ini kecenderungan yang lazim dibahas, tanpa angka yang bisa dipegang, jadi pakailah sebagai pertanyaan untuk organisasimu sendiri.
+
+Sebagai contoh, anggap kamu menemukan cara mengisi laporan yang lebih cepat dan sama lengkapnya. Prosedur tertulis mewajibkan format lama, dan usulan perubahan harus naik melewati beberapa lapis atasan sebelum ada yang berhak menyetujuinya. Usulanmu lama tak berjawab, lalu usulan berikutnya bernasib sama.
+
+Lama-lama kamu berhenti mengusulkan dan mengisi format lama seperti semua orang. Dari luar, sikap itu mudah dibaca sebagai kurang inisiatif. Rumus Lewin menawarkan penjelasan lain yang patut diuji, yaitu pribadimu tetap sama dan lingkunganlah yang pelan-pelan mengajarimu diam.
+
+## Kecocokan antara Orang dan Organisasi
+
+Kalau perilaku lahir dari pertemuan pribadi dan lingkungan, pertanyaan yang wajar menyusul adalah seberapa cocok keduanya. Amy Kristof (1996) menyusun definisi dan model yang menyeluruh tentang kecocokan orang dengan organisasi (*person-organization fit*). Bagi kamu, kecocokan itu berarti seberapa sejalan nilai dan kebutuhanmu dengan nilai dan cara kerja organisasi tempatmu bekerja.
+
+Sembilan tahun kemudian, Kristof-Brown, Zimmerman, dan Johnson (2005) menggabungkan banyak penelitian dalam satu meta-analisis tentang akibat kecocokan di tempat kerja. Mereka memilah empat jenis kecocokan, yakni dengan pekerjaan, dengan organisasi, dengan kelompok, dan dengan atasan. Pembagian itu berguna untuk membaca struktur, sebab struktur ikut menentukan pekerjaan macam apa yang kamu pegang, kelompok tempatmu ditaruh, dan atasan yang menerima laporanmu. Empat jenis itu dipakai di sini sebagai peta untuk bertanya.
+
+Beberapa sifat pribadi juga sering dikaitkan dengan bentuk struktur tertentu. Orang yang sangat membutuhkan otonomi biasanya digambarkan lebih betah di struktur yang terdesentralisasi. Orang yang sulit menerima ketidakjelasan sering disebut lebih tenang di struktur dengan aturan tertulis dan perintah yang terang, seperti model mekanistik di bab 3. Pasangan semacam ini tetap kecenderungan umum, dan satu orang bisa saja menyimpang darinya.
+
+Bagi perancang struktur, semua itu bermuara pada dua pertanyaan saat menimbang bagan baru. Perilaku apa yang ingin didorong oleh bagan ini? Lalu, orang seperti apa yang akan menjalaninya setiap hari? Pertanyaan pertama menyangkut desain dan pertanyaan kedua menyangkut manusia. Keduanya perlu dijawab bersama, karena rumus Lewin selalu punya dua masukan, dan bagan yang hanya memikirkan salah satunya bisa tersandung pada yang lain begitu orang mulai bekerja di dalamnya.
+
+## Recap
+
+- Perilaku kerja merupakan fungsi dari pribadi dan lingkungan, dan struktur kemungkinan termasuk lapisan lingkungan yang paling menentukan.
+- Spesialisasi, rentang kendali, sentralisasi, dan formalisasi meninggalkan jejak pada sikap kerja, sebagian besar berupa kecenderungan.
+- Kecocokan orang dengan pekerjaan, organisasi, kelompok, dan atasan memberi peta untuk menilai apakah sebuah struktur pas bagi orang yang menjalaninya.
+
+Struktur bisa saja tampak rapi di atas kertas dan terasa wajar bagi para penghuninya. Rasa wajar itu belum membuktikan bahwa ia bekerja, dan pembuktiannya membutuhkan ukuran.
+
+
+<!-- Chapter: 10_mengukur-efektivitas-struktur -->
+
+## Mengukur Efektivitas Struktur
+
+Bagilah total pendapatan perusahaan dengan jumlah karyawan penuh waktunya, dan kamu memegang satu angka untuk membaca produktivitas sebuah struktur. Angka itu bernama pendapatan per karyawan (*revenue per employee*). Ia mudah dihitung dari laporan keuangan dan cukup untuk membuka percakapan. Seluruh kisahnya jarang muat dalam satu angka. Bagan organisasi bisa tampak rapi di atas kertas sementara pekerjaan sehari-hari tersendat di sela kotak-kotaknya. Bab ini mengumpulkan beberapa cara untuk melihat apakah struktur yang kamu rancang benar-benar membantu orang menyelesaikan pekerjaannya.
+
+## Biaya dan Produktivitas dalam Angka
+
+Pendapatan per karyawan biasanya ditulis dalam bentuk berikut.
+
+<div>
+$$
+\text{Pendapatan per Karyawan} = \frac{\text{Total Pendapatan}}{\text{Jumlah Karyawan Penuh Waktu}}
+$$
+</div>
+
+Rumus ini sebuah definisi. Ia tidak punya penemu tertentu dan tidak membawa ambang "baik" yang berlaku untuk semua organisasi. Gunanya baru terasa ketika kamu membandingkan angkanya dengan angka organisasimu sendiri dari tahun ke tahun. Jika jumlah orang terus bertambah sementara pendapatan diam di tempat, wajar untuk bertanya ke mana tenaga tambahan itu terserap.
+
+Pasangan yang cocok untuknya adalah rasio biaya administrasi, yaitu biaya operasional di luar produksi dibagi total pendapatan. Ini juga definisi biasa, dan cara membacanya serupa. Rasio yang naik terus tanpa diiringi pertumbuhan pendapatan layak ditelusuri, karena kenaikan itu bisa berasal dari lapisan pendukung yang tumbuh lebih cepat daripada pekerjaan intinya. Rentang kendali yang dibahas di bab 2 dapat dibaca dengan cara yang sama, dengan membandingkan jumlah bawahan langsung tiap manajer terhadap rancangan awalnya.
+
+Ketiga ukuran ini sebaiknya dibaca bersama. Pendapatan per karyawan yang naik terlihat menggembirakan. Kabar itu berubah arti bila biaya administrasi ikut membengkak di periode yang sama. Sebaliknya, rasio biaya yang turun belum tentu kabar baik jika para manajer kini memegang bawahan jauh lebih banyak daripada yang sanggup mereka dampingi. Satu angka memberi petunjuk, dan beberapa angka yang saling dicocokkan memberi gambaran.
+
+## Waktu yang Habis untuk Memutuskan
+
+Struktur juga terasa dari lamanya sebuah keputusan berjalan. Dua ukuran sederhana membantu kamu melihatnya. Waktu siklus keputusan dihitung dari saat sebuah masalah dikenali sampai keputusan finalnya keluar. Jumlah lapisan persetujuan menghitung berapa tanda tangan yang dibutuhkan untuk satu jenis pengeluaran. Keduanya tidak memiliki batas aman yang baku, sehingga nilainya ada pada perubahan dari waktu ke waktu dan pada perbandingan antarbagian. Dalam struktur yang menaruh banyak wewenang di puncak, lebih banyak keputusan harus naik ke atas, jadi kedua ukuran ini layak dipantau lebih sering di sana.
+
+Misalnya, kamu mengajukan pembelian satu alat kerja untuk tim kecilmu. Formulirnya berpindah dari kepala tim ke manajer, lalu ke bagian keuangan, lalu ke direktur, dan setiap meja menahannya dua atau tiga hari. Alat itu baru tiba hampir dua minggu kemudian, padahal semua penanda tangan setuju sejak hari pertama.
+
+Catatan semacam itu, bila dikumpulkan dari banyak permintaan, memperlihatkan simpul yang paling sering menahan arus. Kadang simpulnya satu jabatan. Kadang simpulnya satu departemen yang wajib dilewati hampir semua urusan, seperti hukum atau keuangan.
+
+## Produk Baru sebagai Cermin Struktur
+
+Efisiensi hanya separuh gambaran. Struktur juga perlu memberi jalan bagi gagasan baru untuk sampai ke pasar, dan salah satu ukuran yang dikenal untuk itu lahir di 3M pada 1980-an. Namanya indeks vitalitas produk baru, yaitu bagian penjualan yang berasal dari produk yang diluncurkan dalam lima tahun sebelumnya.
+
+<div>
+$$
+\text{Indeks Vitalitas} = \frac{\text{Pendapatan dari Produk Lima Tahun Terakhir}}{\text{Total Pendapatan}} \times 100\%
+$$
+</div>
+
+Perusahaan lain, di antaranya Apple, Braskem, Dow, dan Natura, ikut memakai indeks ini. Sepanjang 2025, 3M sendiri membukukan 284 peluncuran produk dan kenaikan indeks sebesar 2 poin persentase.
+
+Indeks ini mengukur hasil akhir. Ia memberi tahu berapa besar penjualan yang ditopang produk muda, tanpa menjelaskan sebabnya. Ketika angkanya rendah, langkah berikutnya adalah menelusuri perjalanan sebuah ide di dalam organisasimu, mulai dari siapa yang harus menyetujuinya sampai berapa tim yang perlu diajak bicara sebelum ia diluncurkan.
+
+## Jalur yang Tidak Tergambar di Bagan
+
+Semua angka di atas diambil dari laporan. Sebagian persoalan struktur justru bersembunyi di jalur informal yang tidak pernah digambar. Rob Cross dan Andrew Parker, dalam *The Hidden Power of Social Networks*, memetakan jaringan informal di dalam organisasi, yakni siapa yang benar-benar dihubungi orang ketika pekerjaan harus selesai. Peta seperti itu bisa berbeda jauh dari garis pelaporan resmi, dan perbedaannya dapat menunjukkan di mana struktur formal disiasati orang.
+
+Dua langkah sederhana dapat melengkapinya. Tanyakan kepada karyawan prosedur mana yang paling memperlambat pekerjaan mereka, lalu periksa apakah ada dua unit yang mengerjakan hal yang hampir sama. Jawaban atas dua pertanyaan itu memberi bahan yang tidak bisa dibaca dari bagan saja.
+
+## Gagasan Utama
+
+Pendapatan per karyawan dan rasio biaya administrasi adalah definisi sederhana yang paling berguna saat dibandingkan dari waktu ke waktu. Waktu siklus keputusan dan jumlah lapisan persetujuan menunjukkan tempat keputusan tertahan. Indeks vitalitas dan peta jaringan informal melengkapinya dengan sisi yang tidak tampak dalam laporan biaya.
+
+Hasil ukur itu mirip catatan bengkel untuk kendaraan yang sedang kamu pakai, dan catatan bengkel paling berguna dibaca sebelum memilih kendaraan berikutnya.
+
+
+<!-- Chapter: 11_memilih-model-struktur-yang-tepat -->
+
+## Memilih Model Struktur yang Tepat
+
+Memilih struktur organisasi mirip memilih kendaraan untuk perjalanan, sebab muatan, medan, dan banyaknya tikungan menentukan pilihan yang masuk akal. Truk pengangkut sanggup membawa beban berat di jalan lurus dengan ritme yang teratur, tetapi ia kerepotan ketika jalan mendadak berkelok. Mobil kecil yang lincah mudah berbelok dan menyelinap, tetapi daya angkutnya terbatas dan pengemudinya harus terus waspada. Setiap kendaraan punya perjalanan yang cocok untuknya, lengkap dengan jalan dan pengemudi yang sesuai. Bab ini mengajakmu memilih struktur dengan urutan yang sama seperti orang memilih kendaraan, dimulai dari tujuan, lalu memeriksa kondisi kendaraan lama, dan baru kemudian membandingkan pilihan yang tersedia.
+
+## Tujuan Ditulis Sebelum Bagan Digambar
+
+Di bab 8 kamu sudah bertemu gagasan Chandler dalam *Strategy and Structure* bahwa strategi datang lebih dulu dan struktur menyusul. Bab ini berangkat dari sana. Sebelum membuka katalog model, tuliskan satu hal yang paling menentukan keberhasilan organisasimu dalam satu atau dua tahun ke depan. Mungkin itu biaya yang lebih rendah daripada pesaing, hubungan yang lebih erat dengan pelanggan tertentu, atau produk baru yang lebih cepat sampai ke pasar.
+
+Satu kalimat tujuan itu terdengar sepele, padahal ia menjadi patokan untuk semua langkah sesudahnya. Tanpa patokan, rapat tentang struktur mudah berubah menjadi perdebatan selera tentang kotak dan garis.
+
+## Memeriksa Kendaraan yang Sudah Kamu Punya
+
+Sebelum menimbang model baru, periksa dulu struktur yang sedang berjalan. Tiga langkah pemeriksaan berikut bisa kamu pakai sebagai alat bantu berpikir.
+
+### Jalur Kerja yang Tersendat
+
+Telusuri perjalanan satu pekerjaan dari awal sampai selesai, misalnya permintaan pelanggan atau usulan produk. Tandai titik tempat pekerjaan itu paling lama diam, yang biasa disebut hambatan (*bottleneck*). Berkas yang terus menumpuk di meja pimpinan puncak bisa menandakan wewenang yang terlalu terpusat, persoalan sentralisasi yang dibahas di bab 2. Bagian-bagian yang saling melempar kesalahan setiap kali ada masalah bisa menandakan koordinasi antarbagian yang lemah.
+
+### Tahap yang Paling Lama
+
+Catat berapa lama sebuah keputusan penting melewati tiap tahap, sejak masalah dikenali, dianalisis, disetujui, sampai dijalankan. Hitungan ini cukup dengan kalender dan catatan biasa, dan ukuran yang lebih rinci sudah dibahas di bab 10. Yang kamu cari adalah tahap yang paling rakus waktu. Jika sebagian besar waktu habis untuk menunggu tanda tangan, wajar untuk menduga lapisan persetujuannya terlalu banyak. Tolok ukurnya tetap tujuan yang tadi kamu tulis, yaitu seberapa cepat organisasimu perlu bergerak.
+
+Contohnya, kamu menelusuri satu usulan produk dan menemukan analisisnya lama tertahan karena menunggu data dari bagian lain, data yang tidak pernah diminta secara resmi. Temuan sesederhana itu sudah cukup untuk membuka percakapan jujur tentang cara bagian-bagian saling meminta bantuan.
+
+### Budaya yang Akan Menerima Struktur Baru
+
+Struktur baru dijalankan oleh orang-orang yang sudah membawa kebiasaan. Tim yang terbiasa dengan prosedur rapi dan pembagian tugas yang jelas biasanya lebih nyaman dalam susunan fungsional atau mekanistik. Tim yang terbiasa bereksperimen dan bekerja lintas keahlian cenderung lebih hidup dalam susunan organik seperti matriks atau tim. Cocokkan pemetaan ini dengan pengamatanmu sendiri sebelum memakainya.
+
+## Tiga Disiplin Nilai sebagai Kompas
+
+Setelah tahu tujuan dan kondisi kendaraan lama, kamu butuh cara untuk menghubungkan keduanya dengan model yang tersedia. Michael Treacy dan Fred Wiersema (1993) menamai tiga disiplin nilai, yaitu keunggulan operasional (*operational excellence*), keintiman dengan pelanggan (*customer intimacy*), dan kepemimpinan produk (*product leadership*). Tabel di bawah ini mencocokkan tiap disiplin itu dengan model dari bab-bab sebelumnya. Pencocokan ini tidak datang dari Treacy dan Wiersema sendiri, jadi anggaplah sebagai titik awal diskusi.
+
+| Disiplin nilai | Kebutuhan utama | Model yang layak dipertimbangkan |
+|---|---|---|
+| Keunggulan operasional | Standar kerja, kendali biaya, proses yang bisa diulang | Fungsional atau mekanistik |
+| Keintiman dengan pelanggan | Keputusan yang diambil dekat dengan pelanggan atau wilayah | Divisional per pelanggan atau per wilayah |
+| Kepemimpinan produk | Kolaborasi lintas keahlian dan ruang untuk bereksperimen | Organik, matriks, atau tim |
+
+Kalau tujuanmu menyentuh dua baris sekaligus, tabel ini membantumu melihat tarik-menarik di antara keduanya. Cocokkan juga pilihan itu dengan faktor kontinjensi di bab 8. Organisasi yang makin besar cenderung membutuhkan lebih banyak spesialisasi dan aturan tertulis, dan kondisi yang stabil lebih bersahabat dengan pengelolaan mekanistik, seperti yang sudah kamu lihat di bab 3.
+
+## Menguji Pilihan Sebelum Diresmikan
+
+Rancangan yang rapi di atas kertas masih perlu diuji pada orang yang akan menjalankannya. Untuk struktur matriks dengan pelaporan gandanya (bab 6), tanyakan apakah para manajermu siap berbagi wewenang atas orang yang sama. Untuk struktur tim, tanyakan apakah anggotanya sanggup mengambil keputusan tanpa menunggu atasan.
+
+Langkah yang lebih aman adalah mencoba susunan baru di satu unit atau satu lini produk lebih dulu (*pilot project*). Masalah yang muncul di sana bisa diperbaiki selagi taruhannya masih kecil, sebelum seluruh organisasi ikut berpindah. Sebelum meresmikan rancanganmu, ajukan beberapa pertanyaan berikut kepadanya.
+
+- Adakah pekerjaan yang dikerjakan dua kali oleh dua bagian tanpa alasan yang jelas?
+- Apakah setiap orang tahu kepada siapa ia melapor dan apa tanggung jawabnya?
+- Bisakah informasi mengalir ke samping, antarbagian, selain naik dan turun mengikuti jenjang?
+- Jika krisis datang besok pagi, siapa yang berwenang memutuskan, dan berapa lapis yang harus dilewati?
+
+## Catatan Akhir Bab
+
+- Pemilihan struktur dimulai dari tujuan strategis, sejalan dengan gagasan strategi lebih dulu yang dibahas di bab 8.
+- Pemeriksaan struktur lama menelusuri jalur kerja yang tersendat, tahap keputusan yang paling lama, dan budaya yang akan menerima struktur baru.
+- Tiga disiplin nilai dari Treacy dan Wiersema menjadi kompas untuk memilih model, dan percobaan di satu unit menguji pilihan itu sebelum seluruh organisasi berpindah.
+
+Kendaraan yang sudah terpilih masih harus diisi penumpangnya. Gambarannya mirip kantor yang sedang pindah, dengan separuh meja sudah berdiri di gedung baru, separuh lagi masih terbungkus kardus di gedung lama, dan orang-orang bolak-balik di lorong sambil bertanya di mana tempat duduk mereka sekarang.
+
+
+<!-- Chapter: 12_mengelola-transisi-antarstruktur -->
+
+## Mengelola Transisi Antarstruktur
+
+Pada 1947 Kurt Lewin menulis bahwa perubahan yang berhasil mencairkan keadaan sekarang bila perlu, bergerak ke tingkat baru, lalu membekukannya. Ketiga langkah itu kemudian lazim dinamai *unfreezing*, *changing* (kadang *moving*), dan *refreezing*, sedangkan Lewin sendiri menulis *unfreezing*, *moving*, dan *freezing*. Tiga kata pendek itu masih berguna ketika organisasimu hendak pindah dari satu bentuk struktur ke bentuk lain, karena bagan baru bisa disahkan dalam sehari, sedangkan kebiasaan orang yang bekerja di dalamnya bisa bergeser jauh lebih pelan.
+
+## Tiga Langkah dan Medan di Baliknya
+
+Model ini sering dicap terlalu sederhana. Burnes (2019), yang menelusuri asal-usulnya, menunjukkan bahwa tiga langkah itu berdiri di atas teori medan Lewin, gagasan yang sama dengan rumus perilaku sebagai fungsi orang dan lingkungan di bab 9. Kalau struktur ikut membentuk lingkungan kerja, mengganti struktur berarti menggeser medan tempat setiap orang menimbang tindakannya. Cara pandang ini membuat ketiga langkah terasa lebih masuk akal untuk urusan restrukturisasi.
+
+Mencairkan berarti membuat orang melihat sendiri bahwa susunan lama sudah tidak melayani pekerjaan. Data tentang keputusan yang tertahan berminggu-minggu di rantai komando yang panjang bisa lebih meyakinkan daripada pidato. Bergerak adalah masa ketika garis pelaporan baru mulai dijalankan dan orang belajar menghubungi atasan yang berbeda. Membekukan kembali berarti menyelaraskan penilaian kinerja, aturan, dan kebiasaan rapat dengan struktur baru, supaya orang tidak diam-diam kembali ke jalur lama.
+
+Urutan ketiganya, dari keadaan lama sampai struktur baru yang menetap, tergambar seperti ini.
+
+```mermaid
+stateDiagram-v2
+    accTitle: Tiga langkah perubahan menurut Lewin
+    accDescr: Keadaan lama dicairkan, organisasi bergerak ke tingkat baru, lalu keadaan baru dibekukan kembali supaya menetap.
+    [*] --> Unfreezing : keadaan lama
+    Unfreezing --> Moving : bergerak ke tingkat baru
+    Moving --> Freezing : struktur baru dijalankan
+    Freezing --> [*] : keadaan baru menetap
+```
+
+## Yang Ikut Hilang Ketika Bagan Berganti
+
+Garis di bagan organisasi menentukan siapa memegang anggaran, siapa boleh memutuskan, dan kepada siapa seseorang melapor. Karena itu restrukturisasi menyentuh lebih dari sekadar alur kerja. Manajer yang selama ini memegang kendali penuh bisa merasa kehilangan kedudukan ketika wewenang dibagi ke unit lain. Staf bisa bingung soal tanggung jawabnya yang baru, lalu memilih menunggu daripada bertindak. Tim yang sudah lama kompak bisa terpecah ke departemen berbeda, dan rasa kehilangan itu nyata walau tidak tercatat di laporan mana pun.
+
+Reaksi semacam ini wajar. Penolakan terhadap perubahan sudah diteliti sejak lama. Studi Lester Coch dan John French (1948) dipandang sebagai titik awal kajian tentang resistensi terhadap perubahan. Sikap praktis yang bisa kamu pegang adalah memperlakukan penolakan sebagai informasi tentang apa yang dirasa hilang, lalu menjawabnya.
+
+## Zona Netral dalam Model Bridges
+
+Masa perubahan bisa terasa kacau, dan William Bridges memberi nama yang pas untuk perasaan itu. Ia memisahkan perubahan, yaitu peristiwa di luar diri seperti bagan baru yang diumumkan, dari transisi, yaitu proses di dalam diri orang yang mengalaminya. Model transisinya punya tiga tahap, yakni akhir, zona netral (*neutral zone*), dan awal yang baru. Zona netral adalah masa ketika cara lama sudah ditinggalkan tetapi cara baru belum terasa milik sendiri.
+
+Gagasan ini melengkapi Lewin dari sisi batin. Struktur bisa resmi berlaku pada tanggal tertentu, sementara sebagian orang bisa saja masih berada di zona netral cukup lama. Pemimpin yang memahami jarak itu akan memberi ruang bertanya, mengulang penjelasan tentang alasan perubahan, dan tidak menganggap kebingungan sebagai pembangkangan.
+
+## Kemenangan Kecil yang Bisa Dilihat Semua Orang
+
+John Kotter (1995), berangkat dari pengamatan pada lebih dari 100 perusahaan, merumuskan delapan kesalahan yang menggagalkan upaya perubahan. Salah satunya adalah tidak merencanakan kemenangan jangka pendek (*short-term wins*). Menurut pengamatannya, orang ingin melihat bukti meyakinkan dalam 12 sampai 24 bulan bahwa usaha itu membuahkan hasil.
+
+Untuk transisi struktur, kemenangan semacam itu sebaiknya dirancang sejak awal. Kamu bisa memulai bentuk baru di satu lini atau satu unit lebih dulu, memilih proyek yang hasilnya mudah diukur, lalu membagikan hasilnya ke seluruh organisasi sebelum perubahan diperluas. Bukti dari dalam rumah sendiri lebih mudah diperiksa orang daripada janji di slide presentasi.
+
+Libatkan juga orang yang akan menjalani struktur itu. Kelompok kerja lintas departemen bisa ikut merancang alur kerja baru dan memetakan keterampilan yang kelak dibutuhkan, misalnya kemampuan bernegosiasi dengan mitra ketika organisasi beralih ke bentuk jaringan. Apakah partisipasi selalu meredam penolakan masih perlu dibuktikan di organisasimu sendiri. Yang jelas, orang yang ikut merancang tahu alasan di balik setiap garis.
+
+Setelah beberapa bulan, ajukan beberapa pertanyaan sederhana untuk menilai apakah struktur baru sudah membeku dengan baik.
+
+- Apakah jarak dari ide sampai eksekusi menjadi lebih pendek?
+- Apakah orang sudah tahu kepada siapa mereka melapor dan apa tanggung jawabnya?
+- Apakah masih ada yang diam-diam menempuh jalur birokrasi lama?
+
+## Penutup
+
+Pindah struktur adalah pekerjaan dua lapis. Lapis luarnya adalah bagan, aturan, dan garis pelaporan, yang bisa dirapikan dengan tiga langkah Lewin. Lapis dalamnya adalah orang-orang yang melewati zona netral dengan kecepatan masing-masing. Untuk lapis dalam itu, bab ini menawarkan kemenangan kecil yang terlihat, ruang untuk ikut merancang, dan kesabaran saat membekukan kebiasaan baru.
+
+
+<!-- Chapter: 13_referensi -->
+
+## Referensi
+
+Daftar ini memuat semua sumber yang dipakai buku ini, disusun menurut abjad nama penulis atau lembaga, agar kamu mudah menelusuri asal setiap fakta. Ringkasan pihak kedua, seperti ensiklopedia, blog, atau halaman ulasan, dicantumkan atas nama situsnya sendiri, dan singkatan t.t. berarti tanpa tahun.
+
+3M. (t.t.). *3M 2025 annual report*. 3M Investor Relations. [https://investors.3m.com/financials/sec-filings/content/0000066740-26-000155/0000066740-26-000155.pdf](https://investors.3m.com/financials/sec-filings/content/0000066740-26-000155/0000066740-26-000155.pdf)
+
+Boeing. (2005). *Boeing, Japan Aircraft Development Corporation finalize 787 agreements* [Siaran pers]. Boeing Media Room. [https://boeing.mediaroom.com/2005-05-26-Boeing-Japan-Aircraft-Development-Corporation-Finalize-787-Agreements](https://boeing.mediaroom.com/2005-05-26-Boeing-Japan-Aircraft-Development-Corporation-Finalize-787-Agreements)
+
+Burnes, B. (2019). *The origins of Kurt Lewin''s three step model of change* [Naskah penulis]. Repositori University of Stirling. [https://storre.stir.ac.uk/bitstream/1893/30461/1/A-Lewin%203-Step%20ModelV1%20Accepted%20Version.pdf](https://storre.stir.ac.uk/bitstream/1893/30461/1/A-Lewin%203-Step%20ModelV1%20Accepted%20Version.pdf)
+
+Chandler, A. D., Jr. (1962). *Strategy and structure*. MIT Press. [https://mitpress.mit.edu/9780262030045/strategy-and-structure/](https://mitpress.mit.edu/9780262030045/strategy-and-structure/)
+
+Change Management Review. (t.t.). *70 years of thought on resistance - Part 1*. Change Management Review. [https://changemanagementreview.com/70-years-of-resistance-part-1](https://changemanagementreview.com/70-years-of-resistance-part-1)
+
+Cross, R., & Parker, A. (2004). *The hidden power of social networks: Understanding how work really gets done in organizations*. Harvard Business School Press. [https://store.hbr.org/product/the-hidden-power-of-social-networks-understanding-how-work-really-gets-done-in-organizations/2705](https://store.hbr.org/product/the-hidden-power-of-social-networks-understanding-how-work-really-gets-done-in-organizations/2705)
+
+Design News. (t.t.). *The Dreamliner: It was too big to fail*. Design News. [https://designnews.com/assembly/the-dreamliner-it-was-too-big-to-fail](https://designnews.com/assembly/the-dreamliner-it-was-too-big-to-fail)
+
+Encyclopedia.com. (t.t.). *Contingency theory*. Encyclopedia.com. [https://encyclopedia.com/social-sciences/dictionaries-thesauruses-pictures-and-press-releases/contingency-theory](https://encyclopedia.com/social-sciences/dictionaries-thesauruses-pictures-and-press-releases/contingency-theory)
+
+Kotter, J. (1995). Leading change: Why transformation efforts fail. *Harvard Business Review*. [https://hbr.org/1995/03/leading-change-why-transformation-efforts-fail-2](https://hbr.org/1995/03/leading-change-why-transformation-efforts-fail-2)
+
+Kristof, A. L. (1996). Person-organization fit: An integrative review of its conceptualizations, measurement, and implications. *Personnel Psychology, 49*(1), 1-49. [https://psycnet.apa.org/record/1996-00248-001](https://psycnet.apa.org/record/1996-00248-001)
+
+Kristof-Brown, A. L., Zimmerman, R. D., & Johnson, E. C. (2005). Consequences of individual''s fit at work: A meta-analysis of person-job, person-organization, person-group, and person-supervisor fit. *Personnel Psychology, 58*(2), 281-342. [https://psycnet.apa.org/record/2005-05063-001](https://psycnet.apa.org/record/2005-05063-001)
+
+Lawrence, P., & Lorsch, J. (1967). *Organization and environment*. Harvard Business School. [https://www.hbs.edu/faculty/Pages/item.aspx?num=7917](https://www.hbs.edu/faculty/Pages/item.aspx?num=7917)
+
+Lee, J. (2020). *Spotify''s failed #SquadGoals*. jeremiahlee.com. [https://jeremiahlee.com/posts/failed-squad-goals](https://jeremiahlee.com/posts/failed-squad-goals)
+
+London Business School. (t.t.). *Strategy and structure redux*. London Business School Think. [https://www.london.edu/think/strategy-and-structure-redux](https://www.london.edu/think/strategy-and-structure-redux)
+
+Lumen Learning. (t.t.). *What is organizational structure?* Organizational Behavior and Human Relations. [https://courses.lumenlearning.com/wm-organizationalbehavior/chapter/what-is-organizational-structure](https://courses.lumenlearning.com/wm-organizationalbehavior/chapter/what-is-organizational-structure)
+
+McDonald''s. (t.t.). *McDonald''s history*. McDonald''s Corporation. [https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html](https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html)
+
+Mitsubishi Heavy Industries. (t.t.). *Boeing 787*. Mitsubishi Heavy Industries. [https://www.mhi.com/business/products-services/aviation/civil-aircraft/boeing-787](https://www.mhi.com/business/products-services/aviation/civil-aircraft/boeing-787)
+
+Only Dead Fish. (2014). *Scaling agile at Spotify*. Only Dead Fish. [https://onlydeadfish.co.uk/2014/01/31/scaling-agile-at-spotify/](https://onlydeadfish.co.uk/2014/01/31/scaling-agile-at-spotify/)
+
+OpenStax. (t.t.). *4.3 Organizational designs and structures*. Principles of Management. [https://openstax.org/books/principles-management/pages/4-3-organizational-designs-and-structures](https://openstax.org/books/principles-management/pages/4-3-organizational-designs-and-structures)
+
+OpenStax. (t.t.). *10.1 Organizational structures and design*. Principles of Management. [https://openstax.org/books/principles-management/pages/10-1-organizational-structures-and-design](https://openstax.org/books/principles-management/pages/10-1-organizational-structures-and-design)
+
+O''Reilly, C., & Tushman, M. (2004). The ambidextrous organization. *Harvard Business Review*. [https://hbr.org/2004/04/the-ambidextrous-organization](https://hbr.org/2004/04/the-ambidextrous-organization)
+
+O''Reilly, C., & Tushman, M. (2013). Organizational ambidexterity: Past, present and future. *Academy of Management Perspectives* [Naskah penulis di situs Harvard Business School]. [https://www.hbs.edu/ris/Publication%20Files/O%27Reilly%20and%20Tushman%20AMP%20Ms%20051413_c66b0c53-5fcd-46d5-aa16-943eab6aa4a1.pdf](https://www.hbs.edu/ris/Publication%20Files/O%27Reilly%20and%20Tushman%20AMP%20Ms%20051413_c66b0c53-5fcd-46d5-aa16-943eab6aa4a1.pdf)
+
+Oxford Reference. (t.t.). *Joan Woodward*. Oxford Reference. [https://www.oxfordreference.com/display/10.1093/oi/authority.20110803124656539](https://www.oxfordreference.com/display/10.1093/oi/authority.20110803124656539)
+
+PMPort. (t.t.). *Brooks''s law: Why adding people to a late project makes it later*. PMPort. [https://pmport.ca/resources/nine-women-one-month-brooks-law](https://pmport.ca/resources/nine-women-one-month-brooks-law)
+
+Podolny, J., & Hansen, M. (2020). How Apple is organized for innovation. *Harvard Business Review*. [https://hbr.org/2020/11/how-apple-is-organized-for-innovation](https://hbr.org/2020/11/how-apple-is-organized-for-innovation)
+
+Project Management Institute. (t.t.). *The matrix organization*. PMI Learning Library. [https://pmi.org/learning/library/2021/10/13/21/11/matrix-organization-structure-reason-evolution-1837](https://pmi.org/learning/library/2021/10/13/21/11/matrix-organization-structure-reason-evolution-1837)
+
+Project Management Institute. (t.t.). *Roles, responsibilities, and resources*. PMI Learning Library. [https://www.pmi.org/learning/library/best-practices-managing-people-quality-management-7012](https://www.pmi.org/learning/library/best-practices-managing-people-quality-management-7012)
+
+Revista Pesquisa FAPESP. (t.t.). *Intense renewal*. Revista Pesquisa FAPESP. [https://revistapesquisa.fapesp.br/en/intense-renewal](https://revistapesquisa.fapesp.br/en/intense-renewal)
+
+South China Morning Post. (t.t.). *787 grounding puts Boeing''s outsourcing in focus*. South China Morning Post. [https://scmp.com/business/companies/article/1130840/787-grounding-puts-boeings-outsourcing-focus](https://scmp.com/business/companies/article/1130840/787-grounding-puts-boeings-outsourcing-focus)
+
+The Coca-Cola Company. (t.t.). *Segments*. Coca-Cola Investor Relations. [https://investors.coca-colacompany.com/about/segments](https://investors.coca-colacompany.com/about/segments)
+
+Treacy, M., & Wiersema, F. (1993). Customer intimacy and other value disciplines. *Harvard Business Review*. [https://hbr.org/1993/01/customer-intimacy-and-other-value-disciplines](https://hbr.org/1993/01/customer-intimacy-and-other-value-disciplines)
+
+Wikipedia. (t.t.). *Return on investment*. Wikipedia. [https://en.wikipedia.org/wiki/Return_on_investment](https://en.wikipedia.org/wiki/Return_on_investment)
+
+William Bridges Associates. (t.t.). *Bridges transition model*. William Bridges Associates. [https://wmbridges.com/about/what-is-transition](https://wmbridges.com/about/what-is-transition)',
+  '2026-12-04T10:06:40.314Z',
+  '2026-12-04T10:06:40.314Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,

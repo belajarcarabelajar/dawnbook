@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { contentGateExemptSlugs } from "../functions/lib/premium";
+import { contentGateExemptSlugs, premiumSlugs } from "../functions/lib/premium";
 
 // Voice guard (GEMINI.md section 29): caps per chapter on the scaffolds that make a chapter read like a
 // report on its sources. A green run is necessary, not sufficient; reviewers still judge the voice.
@@ -24,6 +24,8 @@ export interface SourceWordCap {
 
 export interface VoiceOptions {
   sourceWord?: SourceWordCap;
+  // Set for the books in CITATION_GRANDFATHERED and for premium books; every other cap still applies.
+  skipCitationCaps?: boolean;
 }
 
 export interface VoiceResult {
@@ -79,6 +81,39 @@ export const CONTRAST_CAPS: VoiceCap[] = [
   { label: "trailing ', bukan'", pattern: /,\s+bukan\b(?!\s*\?)/gi, max: 0, except: [BLOCKQUOTE_LINE], proseOnly: true },
 ];
 
+// Owner, 2026-12-04: a chapter names a source once in its own words and keeps every link in the Referensi
+// chapter (REFERENCE_FILE), and it never narrates where a fact came from.
+export const CITATION_CAPS: VoiceCap[] = [
+  { label: "inline link", pattern: /\[[^\]\n]*\]\(\s*<?https?:\/\//giu, max: 0, proseOnly: true },
+  {
+    label: "narrated source",
+    pattern:
+      /(?<![\p{L}\p{N}])(bahan\s+ajar|buku\s+teks|menurut\s+(penulis|pembacaan|pandangan)|(pembacaan|pandangan|racikan|sintesis)\s+penulis|seperti\s+(dirangkum|dicatat|diulas|ditelusuri))(?![\p{L}\p{N}])/giu,
+    max: 0,
+  },
+];
+
+// Books that broke the citation caps when they were added (measured 2026-12-04). This set may only shrink
+// (owner rule 2026-12-04, GEMINI.md section 29): a book leaves it once it is rewritten, and no book joins it.
+export const CITATION_GRANDFATHERED: ReadonlySet<string> = new Set([
+  "etimologi-dan-derivasi-anthropos",
+  "gegar-budaya",
+  "human-capital-theory",
+  "kenapa-kita-suka-menunda-nunda",
+  "memahami-algoritma-x-untuk-pembaca",
+  "metakognisi",
+  "metodologi-microteaching",
+  "neurobiologi-motivasi-dopamin",
+  "pelajaran-hidup-dari-harvest-moon-back-to-nature",
+  "psikologi-positif",
+  "relief-karmawibhangga-dan-hukum-sebab-akibat",
+  "saat-dia-suka-tapi-kamu-tidak",
+  "simbolisme-alam-dalam-sastra",
+  "sistem-pengendalian-topik-dalam-wacana-pedagogi-di-sekolah-dasar",
+  "soft-power-jepang-lewat-manga-dan-anime",
+  "strategi-manajemen-kelas-proaktif",
+]);
+
 const FENCE = /^```[^\n]*\n[\s\S]*?^```[ \t]*$/gm;
 
 function capText(text: string, cap: VoiceCap): string {
@@ -93,13 +128,17 @@ export const BOOK_VOICE_CONFIG: Record<string, VoiceOptions> = {
 };
 
 const SKIPPED_FILE = /^\d+_(referensi|daftar-pustaka)/i;
+// The citation caps also skip a closing chapter that ends in the reference list
+// (15_kesimpulan-saran-dan-referensi-ilmiah.md); "pustaka" inside "perpustakaan" is not a match.
+const REFERENCE_FILE = /(^|[_-])(referensi|pustaka)(?=[-_.])/i;
 
 function escapeRegExp(s: string): string {
   return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 }
 
 function capsFor(file: string, options: VoiceOptions = {}): VoiceCap[] {
-  const base = [...VOICE_CAPS, ...CONTRAST_CAPS];
+  const citation = options.skipCitationCaps || REFERENCE_FILE.test(file) ? [] : CITATION_CAPS;
+  const base = [...VOICE_CAPS, ...CONTRAST_CAPS, ...citation];
   const sw = options.sourceWord;
   if (!sw) return base;
   const max = file.startsWith("01_") && sw.firstChapterMax !== undefined ? sw.firstChapterMax : sw.max;
@@ -107,8 +146,11 @@ function capsFor(file: string, options: VoiceOptions = {}): VoiceCap[] {
   return [...base, { label: sw.word, pattern, max }];
 }
 
-function optionsFor(slug: string): VoiceOptions | undefined {
-  return BOOK_VOICE_CONFIG[slug];
+// Premium books, revised editions included, link to tools and products readers are meant to click
+// (owner, 2026-12-04), so the citation caps skip every registry slug.
+export function optionsFor(slug: string): VoiceOptions | undefined {
+  if (!CITATION_GRANDFATHERED.has(slug) && !premiumSlugs().includes(slug)) return BOOK_VOICE_CONFIG[slug];
+  return { ...BOOK_VOICE_CONFIG[slug], skipCitationCaps: true };
 }
 
 // A line that quotes a source verbatim (a classroom transcript, a cited title) may keep a flagged
@@ -132,7 +174,8 @@ export function voiceViolations(file: string, md: string, options?: VoiceOptions
   });
 }
 
-export function checkVoice(bookDir: string, options?: VoiceOptions): VoiceResult {
+// Without options the book's own (its directory name as slug) apply, so a direct caller agrees with the gate.
+export function checkVoice(bookDir: string, options: VoiceOptions | undefined = optionsFor(path.basename(bookDir))): VoiceResult {
   const dir = path.join(bookDir, "src/content");
   const files = fs
     .readdirSync(dir)

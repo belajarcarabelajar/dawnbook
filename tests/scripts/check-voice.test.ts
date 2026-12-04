@@ -3,6 +3,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { loadPremiumRegistry, setPremiumRegistryForTest } from "../../functions/lib/premium";
+import * as voiceModule from "../../scripts/check-voice";
 import { BOOK_VOICE_CONFIG, VOICE_CAPS, checkVoice, runVoiceGate, voiceViolations } from "../../scripts/check-voice";
 
 const SCRIPT = path.resolve(import.meta.dir, "../../scripts/check-voice.ts");
@@ -26,6 +27,7 @@ afterEach(() => {
 
 const CLEAN = "Si petani berhenti sebentar dan mengusap kening. Kamu tahu artinya: sudah waktunya istirahat.";
 const PANDUAN = { word: "panduan", max: 2, firstChapterMax: 4 };
+const NO_CITATION = { skipCitationCaps: true };
 
 function runCli(args: string[]): { exitCode: number; stdout: string } {
   const r = Bun.spawnSync(["bun", "run", SCRIPT, ...args], { stdout: "pipe", stderr: "pipe" });
@@ -53,7 +55,7 @@ describe("voiceViolations generic caps", () => {
 
   test("an evidence label or a Rujukan: tag before a link is flagged, prose about evidence is not", () => {
     const label = "**Kekuatan bukti:** terbatas, satu studi kecil. Rujukan: [Studi](https://example.org/a).";
-    expect(voiceViolations("05_x.md", label)).toEqual(["evidence label x1 (max 0)", "Rujukan: tag x1 (max 0)"]);
+    expect(voiceViolations("05_x.md", label, NO_CITATION)).toEqual(["evidence label x1 (max 0)", "Rujukan: tag x1 (max 0)"]);
     expect(voiceViolations("05_x.md", "**Kekuatan bukti**: sedang.")).toEqual(["evidence label x1 (max 0)"]);
     expect(voiceViolations("05_x.md", "Kekuatan bukti dari studi itu masih tipis.")).toEqual([]);
     expect(voiceViolations("05_x.md", "- **Peta Rujukan:** kontak pos kesehatan.")).toEqual([]);
@@ -124,7 +126,7 @@ describe("crutch words and near-miss scaffolds", () => {
 
   test("words inside a link target are not counted", () => {
     const four = "Ia tetap datang. Kamu pun ikut. Bahkan hujan. Justru itu.";
-    expect(voiceViolations("05_x.md", four + " Lihat [aturan](https://x.example/Berpenghasilan-Tetap.html).")).toEqual([]);
+    expect(voiceViolations("05_x.md", four + " Lihat [aturan](https://x.example/Berpenghasilan-Tetap.html).", NO_CITATION)).toEqual([]);
     expect(voiceViolations("05_x.md", four + " Ia tetap pergi.")).toEqual(["crutch words x5 (max 4)"]);
   });
 
@@ -388,5 +390,150 @@ describe("contrast framing (GEMINI.md section 29 item 9), every checked book", (
     const free = runCli(["--books-dir", lib, "gratis"]);
     expect(free.exitCode).toBe(1);
     expect(free.stdout).toContain("gratis: 1 chapters, 1 problems");
+  });
+});
+
+describe("citation caps (GEMINI.md section 29, owner 2026-12-04): links only in Referensi, no narrated sources", () => {
+  const LINK = "Chandler menulis [Strategy and Structure](https://mitpress.mit.edu/9780262530095/) pada 1962.";
+  const PLAIN = "Chandler dalam *Strategy and Structure* (1962) menunjukkan bahwa struktur mengikuti strategi.";
+  const PHRASES = [
+    "bahan ajar",
+    "buku teks",
+    "menurut penulis",
+    "menurut pembacaan",
+    "menurut pandangan",
+    "pembacaan penulis",
+    "pandangan penulis",
+    "racikan penulis",
+    "sintesis penulis",
+    "seperti dirangkum",
+    "seperti dicatat",
+    "seperti diulas",
+    "seperti ditelusuri",
+  ];
+
+  test("an inline http(s) link in a prose chapter fails", () => {
+    expect(voiceViolations("05_x.md", LINK)).toEqual(["inline link x1 (max 0)"]);
+    expect(voiceViolations("05_x.md", "Lihat [A](http://a.example) dan [B](https://b.example/x).")).toEqual(["inline link x2 (max 0)"]);
+  });
+
+  test("a link in the Referensi or Daftar Pustaka chapter passes", () => {
+    expect(voiceViolations("12_referensi.md", LINK)).toEqual([]);
+    expect(voiceViolations("12_daftar-pustaka.md", LINK)).toEqual([]);
+    const book = makeDir({ "src/content/01_a.md": CLEAN, "src/content/02_referensi.md": LINK });
+    expect(checkVoice(book)).toEqual({ chapters: 1, problems: [] });
+  });
+
+  test("a closing chapter whose file name holds referensi or pustaka as a word may carry links", () => {
+    expect(voiceViolations("15_kesimpulan-saran-dan-referensi-ilmiah.md", LINK)).toEqual([]);
+    expect(voiceViolations("09_penutup-dan-daftar-pustaka.md", LINK)).toEqual([]);
+    expect(voiceViolations("03_filosofi-organisasi-analogi-perpustakaan-kota.md", LINK)).toEqual(["inline link x1 (max 0)"]);
+  });
+
+  test("a link inside a fenced code block passes", () => {
+    expect(voiceViolations("05_x.md", "Teks.\n\n```text\n[a](https://a.example)\n```\n")).toEqual([]);
+  });
+
+  test("a link to a page of the book itself is not an http(s) link", () => {
+    expect(voiceViolations("05_x.md", "Lihat [bab dua](02_b.md).")).toEqual([]);
+  });
+
+  for (const phrase of PHRASES) {
+    test(`"${phrase}" narrates a source and fails, case-insensitive`, () => {
+      expect(voiceViolations("05_x.md", `Itu ${phrase} yang kamu kenal.`)).toEqual(["narrated source x1 (max 0)"]);
+      expect(voiceViolations("05_x.md", `${phrase.toUpperCase()} itu.`)).toEqual(["narrated source x1 (max 0)"]);
+    });
+  }
+
+  test("narrated phrases match whole words only", () => {
+    expect(voiceViolations("05_x.md", "Ia membuku teksnya. Seperti dicatatkan di kas.")).toEqual([]);
+  });
+
+  test("a plain statement that names the source passes", () => {
+    expect(voiceViolations("05_x.md", PLAIN)).toEqual([]);
+  });
+
+  test("a voice-ok line passes", () => {
+    expect(voiceViolations("05_x.md", `${LINK} <!-- voice-ok: tautan resmi yang dikutip -->`)).toEqual([]);
+    expect(voiceViolations("05_x.md", "Judulnya Buku Teks Sejarah. <!-- voice-ok: judul karya -->")).toEqual([]);
+  });
+
+  test("a grandfathered slug skips only the citation caps", () => {
+    const grandfathered = voiceModule.CITATION_GRANDFATHERED;
+    expect(grandfathered?.has("gegar-budaya")).toBe(true);
+    const body = `${LINK}\n\nSeperti dicatat banyak orang.\n\nPerhatikan ini.`;
+    const lib = makeDir({ "gegar-budaya/src/content/01_a.md": body, "baru/src/content/01_a.md": body });
+    expect(runVoiceGate(lib)).toEqual({
+      ok: false,
+      problems: [
+        "baru/01_a.md: stock connector x1 (max 0)",
+        "baru/01_a.md: inline link x1 (max 0)",
+        "baru/01_a.md: narrated source x1 (max 0)",
+        "gegar-budaya/01_a.md: stock connector x1 (max 0)",
+      ],
+    });
+  });
+
+  test("a registered premium book, revised edition included, skips only the citation caps", () => {
+    setPremiumRegistryForTest({ revisi: { products: ["P-x"], productUrl: "https://example.com/p", edition: 2026 } });
+    const body = `${LINK}\n\nSeperti dicatat banyak orang.\n\nPerhatikan ini.`;
+    const lib = makeDir({ "revisi/src/content/01_a.md": body, "gratis/src/content/01_a.md": body });
+    expect(runVoiceGate(lib)).toEqual({
+      ok: false,
+      problems: [
+        "gratis/01_a.md: stock connector x1 (max 0)",
+        "gratis/01_a.md: inline link x1 (max 0)",
+        "gratis/01_a.md: narrated source x1 (max 0)",
+        "revisi/01_a.md: stock connector x1 (max 0)",
+      ],
+    });
+  });
+
+  test("checkVoice on a book directory applies that slug's options when none are passed", () => {
+    setPremiumRegistryForTest({ revisi: { products: ["P-x"], productUrl: "https://example.com/p", edition: 2026 } });
+    const body = `${LINK}\n\nPerhatikan ini.`;
+    const lib = makeDir({
+      "gegar-budaya/src/content/01_a.md": body,
+      "revisi/src/content/01_a.md": body,
+      "baru/src/content/01_a.md": body,
+    });
+    const skipped = { chapters: 1, problems: ["01_a.md: stock connector x1 (max 0)"] };
+    expect(checkVoice(path.join(lib, "gegar-budaya"))).toEqual(skipped);
+    expect(checkVoice(path.join(lib, "revisi"))).toEqual(skipped);
+    expect(checkVoice(path.join(lib, "baru")).problems).toEqual(["01_a.md: stock connector x1 (max 0)", "01_a.md: inline link x1 (max 0)"]);
+    expect(voiceModule.optionsFor?.("gegar-budaya")).toEqual({ skipCitationCaps: true });
+    expect(voiceModule.optionsFor?.("baru")).toBeUndefined();
+  });
+
+  test("the grandfather set is the one measured on 2026-12-04", () => {
+    expect([...(voiceModule.CITATION_GRANDFATHERED ?? [])].sort()).toEqual([
+      "etimologi-dan-derivasi-anthropos",
+      "gegar-budaya",
+      "human-capital-theory",
+      "kenapa-kita-suka-menunda-nunda",
+      "memahami-algoritma-x-untuk-pembaca",
+      "metakognisi",
+      "metodologi-microteaching",
+      "neurobiologi-motivasi-dopamin",
+      "pelajaran-hidup-dari-harvest-moon-back-to-nature",
+      "psikologi-positif",
+      "relief-karmawibhangga-dan-hukum-sebab-akibat",
+      "saat-dia-suka-tapi-kamu-tidak",
+      "simbolisme-alam-dalam-sastra",
+      "sistem-pengendalian-topik-dalam-wacana-pedagogi-di-sekolah-dasar",
+      "soft-power-jepang-lewat-manga-dan-anime",
+      "strategi-manajemen-kelas-proaktif",
+    ]);
+  });
+
+  test("every grandfathered book in the real library still has a citation hit, so the set only shrinks", () => {
+    const booksDir = path.resolve(import.meta.dir, "../../books");
+    const slugs = [...(voiceModule.CITATION_GRANDFATHERED ?? [])];
+    expect(slugs.length).toBeGreaterThan(0);
+    const clean = slugs.filter((slug) => {
+      const { problems } = checkVoice(path.join(booksDir, slug), { ...BOOK_VOICE_CONFIG[slug] });
+      return !problems.some((p) => /: (inline link|narrated source) x\d+/.test(p));
+    });
+    expect(clean).toEqual([]);
   });
 });
