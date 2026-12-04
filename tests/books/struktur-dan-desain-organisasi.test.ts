@@ -152,6 +152,19 @@ function phraseRe(phrase: string): RegExp {
   return new RegExp(`(?<![\\p{L}\\p{N}])${escapeRegExp(phrase)}(?![\\p{L}\\p{N}])`, "iu");
 }
 
+// Source narration the owner called robotic (2026-12-04): textbook and web-page attributions
+// and "author's reading" labels. Facts are stated plainly; thinkers are named once in prose.
+const NARRATED_SOURCE = [
+  "bahan ajar", "buku teks", "OpenStax", "Lumen", "PMI", "Design News", "London Business School",
+  "menurut penulis", "menurut pembacaan", "menurut pandangan", "pembacaan penulis", "pandangan penulis",
+  "racikan penulis", "sintesis penulis", "halaman", "liputan", "artikel", "esai", "laporan tahunan",
+  "seperti dirangkum", "seperti dicatat", "seperti diulas", "seperti ditelusuri", "mencatat",
+];
+
+function narratedSourceHits(md: string): string[] {
+  return NARRATED_SOURCE.filter((p) => phraseRe(p).test(md));
+}
+
 function bannedHits(md: string): string[] {
   const hits = BANNED_PHRASES.filter((p) => phraseRe(p).test(md));
   if (/(?<![\p{L}\p{N}])Anda(?![\p{L}\p{N}])/u.test(md)) hits.push("Anda");
@@ -251,6 +264,16 @@ describe(`book ${SLUG}`, () => {
     const files = contentFiles(BOOK);
     expect(files.length).toBe(CHAPTERS);
     const hits = files.flatMap((f) => bannedHits(readChapter(f)).map((phrase) => ({ f, phrase })));
+    expect(hits).toEqual([]);
+  });
+
+  test("prose chapters carry no inline links; sources live in Referensi", () => {
+    const hits = proseChapters().flatMap((f) => (readChapter(f).match(/\]\(https?:\/\/[^)]+\)/g) ?? []).map((l) => ({ f, l })));
+    expect(hits).toEqual([]);
+  });
+
+  test("prose chapters never narrate where a fact came from", () => {
+    const hits = proseChapters().flatMap((f) => narratedSourceHits(readChapter(f)).map((phrase) => ({ f, phrase })));
     expect(hits).toEqual([]);
   });
 
@@ -373,6 +396,11 @@ describe(`${SLUG} detectors`, () => {
     expect(bannedHits("Kalau anda ragu, tanyakan.")).toEqual([]);
     expect(bannedHits("Kalau Anda ragu, tanyakan.")).toEqual(["Anda"]);
     expect(bannedHits("Pertumbuhan Eksponensial itu nyata.")).toEqual(["eksponensial"]);
+  });
+
+  test("narrated-source check flags attributions and passes a plain statement", () => {
+    expect(narratedSourceHits("Seperti dirangkum dalam bahan ajar itu, OpenStax mencatat enam elemen.")).toEqual(["bahan ajar", "OpenStax", "seperti dirangkum", "mencatat"]);
+    expect(narratedSourceHits("Struktur organisasi biasanya diuraikan lewat enam elemen.")).toEqual([]);
   });
 
   test("fence check flags a non-mermaid fence and passes a mermaid block", () => {

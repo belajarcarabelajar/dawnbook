@@ -2,7 +2,7 @@
 
 Menjelang tahun 1940-an, kebiasaan memecah satu pekerjaan menjadi tugas-tugas kecil yang dikerjakan orang berbeda sudah meluas di dunia manufaktur. Dua dekade kemudian, harga dari kebiasaan itu mulai terlihat. Pekerja yang seharian mengulang gerakan yang sama menjadi bosan dan tertekan, lebih sering absen, lalu memilih keluar. Kisah singkat itu menjadi pintu masuk yang baik, karena cara membagi kerja hanyalah satu dari beberapa pilihan yang membentuk sebuah organisasi.
 
-Buku teks manajemen lazim menguraikan struktur organisasi lewat enam elemen, seperti yang dirangkum dalam bahan ajar [What is Organizational Structure?](https://courses.lumenlearning.com/wm-organizationalbehavior/chapter/what-is-organizational-structure). Keenamnya adalah spesialisasi kerja, departementalisasi, rantai komando, rentang kendali, sentralisasi dan desentralisasi, serta formalisasi. Masing-masing bisa kamu bayangkan sebagai tombol pengatur. Posisi keenam tombol itu bersama-sama memberi sebuah organisasi wataknya.
+Struktur organisasi lazim diuraikan lewat enam elemen, yaitu spesialisasi kerja, departementalisasi, rantai komando, rentang kendali, sentralisasi dan desentralisasi, serta formalisasi. Masing-masing bisa kamu bayangkan sebagai tombol pengatur. Posisi keenam tombol itu bersama-sama memberi sebuah organisasi wataknya.
 
 ## Memecah Pekerjaan Menjadi Bagian Kecil
 
@@ -26,7 +26,7 @@ Gagasan-gagasan ini kerap dikaitkan dengan Henri Fayol. Bobotnya dalam organisas
 
 *Rentang kendali* (*span of control*) adalah jumlah bawahan yang dapat diarahkan seorang manajer dengan baik. Angka ini diam-diam menentukan berapa lapis manajemen yang dibutuhkan sebuah organisasi. Rentang yang sempit memungkinkan pengawasan yang ketat, tetapi menambah lapisan sehingga pesan harus menempuh jalan yang lebih panjang. Rentang yang lebar menghemat biaya karena manajer yang dibutuhkan lebih sedikit.
 
-Contoh hitungan dalam bahan ajar yang sama membuat selisihnya terasa nyata. Dua perusahaan sama-sama mempekerjakan 4.096 pekerja. Yang memakai rentang empat orang per manajer membutuhkan 1.365 manajer, sedangkan yang memakai rentang delapan cukup dengan 585 manajer. Bila setiap manajer digaji USD 50.000 per tahun, selisih biaya gajinya sekitar USD 39 juta. Selama ini, arah umumnya memang menuju rentang kendali yang lebih lebar. Angka empat dan delapan di sini hanya ilustrasi dan tidak dimaksudkan sebagai patokan baku.
+Sebuah contoh hitungan membuat selisihnya terasa nyata. Dua perusahaan sama-sama mempekerjakan 4.096 pekerja. Yang memakai rentang empat orang per manajer membutuhkan 1.365 manajer, sedangkan yang memakai rentang delapan cukup dengan 585 manajer. Bila setiap manajer digaji USD 50.000 per tahun, selisih biaya gajinya sekitar USD 39 juta. Selama ini, arah umumnya memang menuju rentang kendali yang lebih lebar. Angka empat dan delapan di sini hanya ilustrasi dan tidak dimaksudkan sebagai patokan baku.
 
 ## Di Mana Keputusan Diambil
 

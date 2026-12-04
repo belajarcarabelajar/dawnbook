@@ -20,7 +20,7 @@ Ketiga ukuran ini sebaiknya dibaca bersama. Pendapatan per karyawan yang naik te
 
 ## Waktu yang Habis untuk Memutuskan
 
-Struktur juga terasa dari lamanya sebuah keputusan berjalan. Dua ukuran sederhana membantu kamu melihatnya, dan namanya adalah sebutan penulis untuk keperluan buku ini. Waktu siklus keputusan dihitung dari saat sebuah masalah dikenali sampai keputusan finalnya keluar. Jumlah lapisan persetujuan menghitung berapa tanda tangan yang dibutuhkan untuk satu jenis pengeluaran. Keduanya tidak memiliki batas aman yang baku, sehingga nilainya ada pada perubahan dari waktu ke waktu dan pada perbandingan antarbagian. Dalam struktur yang menaruh banyak wewenang di puncak, lebih banyak keputusan harus naik ke atas, jadi kedua ukuran ini layak dipantau lebih sering di sana.
+Struktur juga terasa dari lamanya sebuah keputusan berjalan. Dua ukuran sederhana membantu kamu melihatnya. Waktu siklus keputusan dihitung dari saat sebuah masalah dikenali sampai keputusan finalnya keluar. Jumlah lapisan persetujuan menghitung berapa tanda tangan yang dibutuhkan untuk satu jenis pengeluaran. Keduanya tidak memiliki batas aman yang baku, sehingga nilainya ada pada perubahan dari waktu ke waktu dan pada perbandingan antarbagian. Dalam struktur yang menaruh banyak wewenang di puncak, lebih banyak keputusan harus naik ke atas, jadi kedua ukuran ini layak dipantau lebih sering di sana.
 
 Misalnya, kamu mengajukan pembelian satu alat kerja untuk tim kecilmu. Formulirnya berpindah dari kepala tim ke manajer, lalu ke bagian keuangan, lalu ke direktur, dan setiap meja menahannya dua atau tiga hari. Alat itu baru tiba hampir dua minggu kemudian, padahal semua penanda tangan setuju sejak hari pertama.
 
@@ -36,15 +36,15 @@ $$
 $$
 </div>
 
-Liputan [*Intense Renewal*](https://revistapesquisa.fapesp.br/en/intense-renewal) mencatat bahwa perusahaan lain, di antaranya Apple, Braskem, Dow, dan Natura, ikut memakai indeks ini. Dalam [Laporan Tahunan 3M 2025](https://investors.3m.com/financials/sec-filings/content/0000066740-26-000155/0000066740-26-000155.pdf), 3M melaporkan 284 peluncuran produk sepanjang tahun itu dan kenaikan indeksnya sebesar 2 poin persentase.
+Perusahaan lain, di antaranya Apple, Braskem, Dow, dan Natura, ikut memakai indeks ini. Sepanjang 2025, 3M sendiri membukukan 284 peluncuran produk dan kenaikan indeks sebesar 2 poin persentase.
 
 Indeks ini mengukur hasil akhir. Ia memberi tahu berapa besar penjualan yang ditopang produk muda, tanpa menjelaskan sebabnya. Ketika angkanya rendah, langkah berikutnya adalah menelusuri perjalanan sebuah ide di dalam organisasimu, mulai dari siapa yang harus menyetujuinya sampai berapa tim yang perlu diajak bicara sebelum ia diluncurkan.
 
 ## Jalur yang Tidak Tergambar di Bagan
 
-Semua angka di atas diambil dari laporan. Sebagian persoalan struktur justru bersembunyi di jalur informal yang tidak pernah digambar. Rob Cross dan Andrew Parker, lewat buku [*The Hidden Power of Social Networks*](https://store.hbr.org/product/the-hidden-power-of-social-networks-understanding-how-work-really-gets-done-in-organizations/2705), memetakan jaringan informal di dalam organisasi, yakni siapa yang benar-benar dihubungi orang ketika pekerjaan harus selesai. Menurut penulis, peta seperti itu bisa berbeda jauh dari garis pelaporan resmi, dan perbedaannya dapat menunjukkan di mana struktur formal disiasati orang.
+Semua angka di atas diambil dari laporan. Sebagian persoalan struktur justru bersembunyi di jalur informal yang tidak pernah digambar. Rob Cross dan Andrew Parker, dalam *The Hidden Power of Social Networks*, memetakan jaringan informal di dalam organisasi, yakni siapa yang benar-benar dihubungi orang ketika pekerjaan harus selesai. Peta seperti itu bisa berbeda jauh dari garis pelaporan resmi, dan perbedaannya dapat menunjukkan di mana struktur formal disiasati orang.
 
-Dua langkah sederhana dapat melengkapinya, dan keduanya adalah saran penulis. Tanyakan kepada karyawan prosedur mana yang paling memperlambat pekerjaan mereka, lalu periksa apakah ada dua unit yang mengerjakan hal yang hampir sama. Jawaban atas dua pertanyaan itu memberi bahan yang tidak bisa dibaca dari bagan saja.
+Dua langkah sederhana dapat melengkapinya. Tanyakan kepada karyawan prosedur mana yang paling memperlambat pekerjaan mereka, lalu periksa apakah ada dua unit yang mengerjakan hal yang hampir sama. Jawaban atas dua pertanyaan itu memberi bahan yang tidak bisa dibaca dari bagan saja.
 
 ## Gagasan Utama
 

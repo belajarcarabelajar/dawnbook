@@ -4,13 +4,13 @@ Memilih struktur organisasi mirip memilih kendaraan untuk perjalanan, sebab muat
 
 ## Tujuan Ditulis Sebelum Bagan Digambar
 
-Di bab 8 kamu sudah bertemu gagasan dalam [*Strategy and Structure*](https://mitpress.mit.edu/9780262030045/strategy-and-structure/) karya Chandler bahwa strategi datang lebih dulu dan struktur menyusul. Bab ini berangkat dari sana. Sebelum membuka katalog model, tuliskan satu hal yang paling menentukan keberhasilan organisasimu dalam satu atau dua tahun ke depan. Mungkin itu biaya yang lebih rendah daripada pesaing, hubungan yang lebih erat dengan pelanggan tertentu, atau produk baru yang lebih cepat sampai ke pasar.
+Di bab 8 kamu sudah bertemu gagasan Chandler dalam *Strategy and Structure* bahwa strategi datang lebih dulu dan struktur menyusul. Bab ini berangkat dari sana. Sebelum membuka katalog model, tuliskan satu hal yang paling menentukan keberhasilan organisasimu dalam satu atau dua tahun ke depan. Mungkin itu biaya yang lebih rendah daripada pesaing, hubungan yang lebih erat dengan pelanggan tertentu, atau produk baru yang lebih cepat sampai ke pasar.
 
 Satu kalimat tujuan itu terdengar sepele, padahal ia menjadi patokan untuk semua langkah sesudahnya. Tanpa patokan, rapat tentang struktur mudah berubah menjadi perdebatan selera tentang kotak dan garis.
 
 ## Memeriksa Kendaraan yang Sudah Kamu Punya
 
-Sebelum menimbang model baru, periksa dulu struktur yang sedang berjalan. Tiga langkah pemeriksaan berikut racikan penulis buku ini dan tidak diambil dari sumber mana pun, jadi pakailah sebagai alat bantu berpikir.
+Sebelum menimbang model baru, periksa dulu struktur yang sedang berjalan. Tiga langkah pemeriksaan berikut bisa kamu pakai sebagai alat bantu berpikir.
 
 ### Jalur Kerja yang Tersendat
 
@@ -28,7 +28,7 @@ Struktur baru dijalankan oleh orang-orang yang sudah membawa kebiasaan. Tim yang
 
 ## Tiga Disiplin Nilai sebagai Kompas
 
-Setelah tahu tujuan dan kondisi kendaraan lama, kamu butuh cara untuk menghubungkan keduanya dengan model yang tersedia. [Michael Treacy dan Fred Wiersema (1993)](https://hbr.org/1993/01/customer-intimacy-and-other-value-disciplines) di *Harvard Business Review* menamai tiga disiplin nilai, yaitu keunggulan operasional (*operational excellence*), keintiman dengan pelanggan (*customer intimacy*), dan kepemimpinan produk (*product leadership*). Tabel di bawah ini adalah sintesis penulis yang mencocokkan tiap disiplin itu dengan model dari bab-bab sebelumnya, dan pencocokan tersebut tidak berasal dari tulisan Treacy dan Wiersema.
+Setelah tahu tujuan dan kondisi kendaraan lama, kamu butuh cara untuk menghubungkan keduanya dengan model yang tersedia. Michael Treacy dan Fred Wiersema (1993) menamai tiga disiplin nilai, yaitu keunggulan operasional (*operational excellence*), keintiman dengan pelanggan (*customer intimacy*), dan kepemimpinan produk (*product leadership*). Tabel di bawah ini mencocokkan tiap disiplin itu dengan model dari bab-bab sebelumnya. Pencocokan ini tidak datang dari Treacy dan Wiersema sendiri, jadi anggaplah sebagai titik awal diskusi.
 
 | Disiplin nilai | Kebutuhan utama | Model yang layak dipertimbangkan |
 |---|---|---|
