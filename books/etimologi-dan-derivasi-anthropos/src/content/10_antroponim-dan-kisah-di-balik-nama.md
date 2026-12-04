@@ -6,13 +6,13 @@ Setiap hari kamu memanggil orang dan dipanggil dengan nama, jarang sambil bertan
 
 ### Ilmu yang Menekuni Nama Orang
 
-Kajian tentang nama diri manusia disebut antroponimi. Kata ini dirangkai dari *anthrōpos* dan akhiran *-onymia*, yang berakar pada ὄνομα (*onoma*), "nama". Menurut [Wiktionary](https://en.wiktionary.org/wiki/anthroponymy), bentuk Inggris *anthroponym* baru tercatat pada 1955, sehingga istilahnya tergolong muda dibanding kebiasaan memberi nama yang ia pelajari.
+Kajian tentang nama diri manusia disebut antroponimi. Kata ini dirangkai dari *anthrōpos* dan akhiran *-onymia*, yang berakar pada ὄνομα (*onoma*), "nama". Bentuk Inggris *anthroponym* baru tercatat pada 1955, sehingga istilahnya tergolong muda dibanding kebiasaan memberi nama yang ia pelajari.
 
 Pertanyaan pokoknya terdengar ringkas, yaitu apa yang tersimpan di balik sebuah nama, dan jawabannya bisa sangat panjang.
 
 ### Empat Asal Nama Keluarga
 
-Nama keluarga belum lazim di Eropa sebelum Abad Pertengahan. [Panduan riset Library of Congress](https://guides.loc.gov/surnames) memetakan empat asal nama belakang, dan ilmu tentang sejarah dan asal-usul nama orang disebut onomastika.
+Nama keluarga belum lazim di Eropa sebelum Abad Pertengahan. Asal nama belakang bisa dipetakan ke dalam empat golongan, dan ilmu tentang sejarah dan asal-usul nama orang disebut onomastika.
 
 Sumber pertama adalah pekerjaan, seperti pada Miller, Smith, dan Tailor. Kata *smith* dalam bahasa Inggris berarti perajin logam, turunan dari bahasa Inggris Kuno *smiþ*. Baker menunjuk tukang roti, atau pemilik oven bersama.
 
@@ -26,32 +26,32 @@ Coba ingat nama belakang teman, penulis, atau pemain bola berbahasa Inggris yang
 
 ### Islandia dan Nama yang Berganti Tiap Generasi
 
-Islandia menjaga pola terakhir itu tetap hidup. Seorang anak di sana menerima nama belakang dari nama ayahnya dalam bentuk genitif, ditambah *-son* untuk anak laki-laki atau *-dóttir* untuk anak perempuan. Dalam sebagian kasus nama ibu yang dipakai sebagai dasar. Aturannya dijelaskan oleh lembaga registri negeri itu, [Þjóðskrá](https://skra.is/english/people/names/namegiving). Karena nama orang tua menjadi dasarnya, nama belakang di sana bisa berbeda dari satu generasi ke generasi berikutnya.
+Islandia menjaga pola terakhir itu tetap hidup. Seorang anak di sana menerima nama belakang dari nama ayahnya dalam bentuk genitif, ditambah *-son* untuk anak laki-laki atau *-dóttir* untuk anak perempuan. Dalam sebagian kasus nama ibu yang dipakai sebagai dasar. Karena nama orang tua menjadi dasarnya, nama belakang di sana bisa berbeda dari satu generasi ke generasi berikutnya.
 
-Masyarakat Minangkabau mengikuti logika lain yang juga berpusat pada keluarga. Mereka [menarik garis keturunan lewat ibu](https://en.wikipedia.org/wiki/Minangkabau_people), dan dari ibu pula seorang anak mewarisi klannya. Aturan ini mengatur garis keturunan dan keanggotaan klan, dan nama diri si anak tidak ikut diubah olehnya.
+Masyarakat Minangkabau mengikuti logika lain yang juga berpusat pada keluarga. Mereka menarik garis keturunan lewat ibu, dan dari ibu pula seorang anak mewarisi klannya. Aturan ini mengatur garis keturunan dan keanggotaan klan, dan nama diri si anak tidak ikut diubah olehnya.
 
 ### Ketika Orang Tua Dipanggil dengan Nama Anaknya
 
-Kebiasaan menyapa orang tua lewat nama anaknya disebut [teknonimi](https://en.wikipedia.org/wiki/Teknonymy). Istilahnya diperkenalkan Edward Burnett Tylor pada 1889, dari *téknon* (anak) dan *onoma* (nama).
+Kebiasaan menyapa orang tua lewat nama anaknya disebut teknonimi. Istilahnya diperkenalkan Edward Burnett Tylor pada 1889, dari *téknon* (anak) dan *onoma* (nama).
 
 Contohnya, setelah seorang bayi lahir, tetangga barangkali mulai memanggil ibunya "Ibu" disusul nama si bayi, dan nama sang ibu sendiri pelan-pelan jarang terdengar. Di sini sebuah nama mendapat tugas baru tanpa diubah satu huruf pun, karena nama si anak kini ikut menandai siapa orang tuanya.
 
 ### Doa dan Kemuliaan yang Tersimpan dalam Nama
 
-Sebagian nama membawa makna yang jauh lebih tua dari pemakainya. Nama Ibrani [Yohanan](https://en.wiktionary.org/wiki/%D7%99%D7%95%D7%97%D7%A0%D7%9F) berarti "Tuhan bermurah hati", sebuah syukur yang diucapkan setiap kali seseorang memanggilnya. [Robert](https://en.wiktionary.org/wiki/Robert) berasal dari nama Jermanik yang kurang lebih berarti "kemuliaan yang bersinar". Arti seperti itu memberi sebuah nama bobot yang melampaui bunyinya, meski pemakainya hari ini belum tentu memikirkannya.
+Sebagian nama membawa makna yang jauh lebih tua dari pemakainya. Nama Ibrani Yohanan berarti "Tuhan bermurah hati", sebuah syukur yang diucapkan setiap kali seseorang memanggilnya. Robert berasal dari nama Jermanik yang kurang lebih berarti "kemuliaan yang bersinar". Arti seperti itu memberi sebuah nama bobot yang melampaui bunyinya, meski pemakainya hari ini belum tentu memikirkannya.
 
 Coba cari arti namamu sendiri, atau nama orang-orang terdekatmu. Bisa jadi ada syukur atau pujian lama yang tersimpan di dalamnya.
 
 ### Satu Nama di Tanah Air
 
-[Sulistyo Basuki dari UIN Syarif Hidayatullah Jakarta](https://uinjkt.ac.id/id/mungkinkah-negara-mengatur-penentuan-nama) mencatat bahwa Permendagri Nomor 73 Tahun 2022 meminta nama sekurang-kurangnya dua kata, sementara beberapa suku bangsa di Indonesia terbiasa memakai satu nama. Ia memberi contoh nama tunggal Jawa seperti Respati, Tumpak, dan Gludug untuk laki-laki, serta Bawon, Demirah, dan Desimah untuk perempuan.
+Permendagri Nomor 73 Tahun 2022 meminta nama sekurang-kurangnya dua kata, sementara beberapa suku bangsa di Indonesia terbiasa memakai satu nama. Nama tunggal Jawa misalnya Respati, Tumpak, dan Gludug untuk laki-laki, serta Bawon, Demirah, dan Desimah untuk perempuan.
 
 Bagi pemiliknya, satu kata itu sudah lengkap. Nama satu kata dan nama dua kata yang diminta aturan tadi sama-sama nama yang utuh, hanya lahir dari kebiasaan yang berbeda.
 
 ### Gagasan Utama
 
 - Antroponimi, dari *anthrōpos* dan *onoma*, mengkaji nama diri manusia, dan istilah Inggrisnya baru tercatat pada 1955.
-- Library of Congress memetakan empat asal nama keluarga (pekerjaan, julukan, tempat tinggal, dan nama ayah), sedangkan Islandia masih menurunkan nama belakang dari nama ayah, dalam sebagian kasus ibu.
+- Asal nama keluarga bisa dipetakan ke dalam empat golongan (pekerjaan, julukan, tempat tinggal, dan nama ayah), sedangkan Islandia masih menurunkan nama belakang dari nama ayah, dalam sebagian kasus ibu.
 - Teknonimi memanggil orang tua lewat nama anaknya, Yohanan dan Robert masih membawa arti lamanya, dan beberapa suku bangsa di Indonesia memakai satu nama walau aturan meminta dua kata.
 
 Lewat nama, bahasa menyapa manusia dengan ramah. Namun akar yang sama juga melekat pada kata yang jauh lebih kelam, kata tentang manusia yang menjadi santapan sesamanya.

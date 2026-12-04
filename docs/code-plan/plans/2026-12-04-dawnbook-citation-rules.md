@@ -79,7 +79,7 @@ tasks:
 - [x] Design gate: owner approved "Approve as planned", 2026-12-04.
 - [x] Intent: owner, 2026-12-04, grilling round. Cite rule = "Links only in Referensi"; other books = "Fix worst 4-6 books" (batch = the 6 link-heavy books, a later plan); seed = "Commit in follow-up PR"; close plan = "Tick D1, close if READY"; PR split = "Rules PR first, then books"; Section 0 = "Yes, include it"; sample chapter before the book fan-out = yes.
 - [x] Premium decision: owner, 2026-12-04, "Exempt premium books" (the 3 revised premium books failed the new caps on tool and product links; private copies exist only in the main checkout).
-- [ ] T1-T4, V1, D1 (below).
+- [x] T1-T4, V1, D1 (below).
 
 ## 1. Intent and Scope
 
@@ -137,4 +137,10 @@ flowchart TD
 - [x] Step 1: run every command in `run[]`; each must exit 0. 2026-12-04 (fresh run): 14 test files incl. every direct checkVoice caller exit 0 (177 pass, 0 fail); `check:voice` worktree exit 0; new gate over the main checkout incl. the 3 premium copies exit 0 (66 books, 0 problems); typecheck exit 0.
 
 ### Task D1: deliver
-- [ ] Step 1: commit by explicit path, `pr-registry open`, ask the owner the merge question, then (separately) whether to deploy (rules only, so no deploy is needed).
+- [x] Step 1: commit by explicit path, `pr-registry open`, ask the owner the merge question, then (separately) whether to deploy (rules only, so no deploy is needed).
+
+## Closeout status
+
+- 2026-12-04: kept open. The owner's answer was "Tick D1, close if READY". The work merged as PR #304 (merge commit e95e5ff7), and D1 was ticked in the anthropos pilot PR. `bun ~/vivera/scripts/plan-closeout.mjs --readiness` reports NOT-READY (6 asserted): every task's `skip_if` is `false`, so the ticks carry no machine proof. Its gate evidence is in PR #304 (check-voice tests, check:voice, typecheck, each exit 0).
+- Reopens: when the owner answers a `Close plan` question for this plan (the evidence above is everything a READY verdict could add).
+

@@ -96,7 +96,6 @@ export const CITATION_CAPS: VoiceCap[] = [
 // Books that broke the citation caps when they were added (measured 2026-12-04). This set may only shrink
 // (owner rule 2026-12-04, GEMINI.md section 29): a book leaves it once it is rewritten, and no book joins it.
 export const CITATION_GRANDFATHERED: ReadonlySet<string> = new Set([
-  "etimologi-dan-derivasi-anthropos",
   "gegar-budaya",
   "human-capital-theory",
   "kenapa-kita-suka-menunda-nunda",

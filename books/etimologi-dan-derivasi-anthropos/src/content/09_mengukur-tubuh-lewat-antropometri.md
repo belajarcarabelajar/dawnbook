@@ -6,13 +6,13 @@ Meja seperti itu terlalu rendah bagi karyawan yang jangkung, yang lututnya membe
 
 ### Asal Nama Antropometri
 
-Kata *anthropometry* tercatat sejak 1839 dan masuk ke bahasa Inggris lewat bahasa Prancis *anthropométrie*, seperti dicatat [Wiktionary](https://en.wiktionary.org/wiki/anthropometry). Ia memadukan *anthrōpos* dengan μέτρον (*metron*), yang berarti ukuran, sehingga namanya sudah merangkum isinya sebagai ukuran manusia. Antropometri adalah pengukuran tubuh manusia untuk menemukan rentang dan rata-rata ukurannya, dan antropologi ragawi, epidemiologi, serta ergonomi sama-sama memakainya. Alatnya antara lain pita ukur, antropometer, dan pemindai tubuh tiga dimensi.
+Kata *anthropometry* tercatat sejak 1839 dan masuk ke bahasa Inggris lewat bahasa Prancis *anthropométrie*. Ia memadukan *anthrōpos* dengan μέτρον (*metron*), yang berarti ukuran, sehingga namanya sudah merangkum isinya sebagai ukuran manusia. Antropometri adalah pengukuran tubuh manusia untuk menemukan rentang dan rata-rata ukurannya, dan antropologi ragawi, epidemiologi, serta ergonomi sama-sama memakainya. Alatnya antara lain pita ukur, antropometer, dan pemindai tubuh tiga dimensi.
 
 Sejarah ilmu ini juga mencatat upaya mengaitkan ukuran tubuh dengan ras dan sifat kejiwaan, sebuah babak yang pantas diingat setiap kali angka tubuh dibaca.
 
 ### Ukuran Statis dan Ukuran Dinamis
 
-Ukuran tubuh bisa dibagi ke dalam dua kelompok, seperti dalam catatan kuliah ergonomi dari [Cornell University](https://ergo.human.cornell.edu/DEA3250Flipbook/DEA3250notes/anthropometry.html). Ukuran statis, yang disebut juga struktural, adalah jarak antara pusat-pusat sendi pada tubuh yang sedang diam dan tanpa pakaian. Ukuran dinamis, atau fungsional, diambil ketika tubuh bergerak atau bekerja. Ke dalamnya masuk jangkauan, ruang bebas, dan volume. Contoh ruang bebas dalam catatan itu terasa akrab, yaitu lebar pintu yang cukup bagi dua orang yang berpapasan.
+Ukuran tubuh bisa dibagi ke dalam dua kelompok. Ukuran statis, yang disebut juga struktural, adalah jarak antara pusat-pusat sendi pada tubuh yang sedang diam dan tanpa pakaian. Ukuran dinamis, atau fungsional, diambil ketika tubuh bergerak atau bekerja. Ke dalamnya masuk jangkauan, ruang bebas, dan volume. Contoh ruang bebas yang terasa akrab adalah lebar pintu yang cukup bagi dua orang yang berpapasan.
 
 Jarak dari sendi bahu ke sendi sikumu saat kamu duduk diam adalah ukuran statis. Seberapa jauh tanganmu bisa meraih map di ujung meja tanpa bangkit dari kursi adalah ukuran dinamis. Ukuran statis mirip sebuah potret, sedangkan ukuran dinamis lebih dekat ke rekaman video tentang tubuh yang sama. Orang bekerja sambil bergerak, jadi meja yang ramah memperhitungkan keduanya.
 
@@ -20,23 +20,23 @@ Jarak dari sendi bahu ke sendi sikumu saat kamu duduk diam adalah ukuran statis.
 
 Ukuran tubuh pernah pula dipakai untuk mengenali pelaku kejahatan. Alphonse Bertillon menerbitkan metode identifikasinya pada 1879. Ia mengandalkan lima ukuran, berupa panjang dan lebar kepala, jari tengah, kaki kiri, serta lengan bawah. Pada 1883 metode itu untuk pertama kalinya berhasil mengenali seorang penjahat.
 
-Cara ini tercatat sebagai metode ilmiah identifikasi kriminal pertama yang dipakai secara luas, menurut situs [History of Information](https://www.historyofinformation.com/detail.php?id=521). Bagi kamu yang terbiasa dengan kartu identitas berfoto, gagasan itu terasa ganjil sekaligus cerdik. Seseorang dikenali dari lima angka yang dibawa tubuhnya sendiri.
+Cara ini tercatat sebagai metode ilmiah identifikasi kriminal pertama yang dipakai secara luas. Bagi kamu yang terbiasa dengan kartu identitas berfoto, gagasan itu terasa ganjil sekaligus cerdik. Seseorang dikenali dari lima angka yang dibawa tubuhnya sendiri.
 
 ### Quetelet dan Lahirnya Indeks Massa Tubuh
 
-Gagasan tentang rata-rata tubuh punya sejarah yang panjang. Dalam bukunya tahun 1835, Adolphe Quetelet melukiskan sosok "manusia rata-rata". Di sebuah catatan kaki ia membandingkan dua belas orang pendek dan dua belas orang tinggi dari tiap jenis kelamin, lalu mendapati berat badan kira-kira sebanding dengan kuadrat tinggi badan. Jejak gagasan ini ditelusuri Eknoyan dalam [Nephrology Dialysis Transplantation](https://doi.org/10.1093/ndt/gfm517).
+Gagasan tentang rata-rata tubuh punya sejarah yang panjang. Dalam bukunya tahun 1835, Adolphe Quetelet melukiskan sosok "manusia rata-rata". Di sebuah catatan kaki ia membandingkan dua belas orang pendek dan dua belas orang tinggi dari tiap jenis kelamin, lalu mendapati berat badan kira-kira sebanding dengan kuadrat tinggi badan.
 
-Perbandingan itu kelak dinamai indeks massa tubuh atau IMT, yaitu berat dalam kilogram dibagi kuadrat tinggi dalam meter. [CDC](https://www.cdc.gov/bmi/about/index.html) menyebut IMT sebagai alat penyaring yang cepat dan murah, dan mengingatkan bahwa IMT tidak mengukur lemak tubuh secara langsung. Satu angka sederhana dari catatan kaki abad kesembilan belas kini dipakai untuk menyaring, dan sifatnya sebagai penyaring itulah yang perlu kamu ingat saat membacanya.
+Perbandingan itu kelak dinamai indeks massa tubuh atau IMT, yaitu berat dalam kilogram dibagi kuadrat tinggi dalam meter. IMT adalah alat penyaring yang cepat dan murah, dan tidak mengukur lemak tubuh secara langsung. Satu angka sederhana dari catatan kaki abad kesembilan belas kini dipakai untuk menyaring, dan sifatnya sebagai penyaring itulah yang perlu kamu ingat saat membacanya.
 
 ### Persentil dan Pakaian Antariksa NASA
 
 Satu jalan keluar dari jebakan rata-rata adalah merancang untuk sebuah rentang. NASA lama mensyaratkan perangkat kerasnya muat bagi orang yang ukurannya berada di antara persentil ke-5 dan ke-95, artinya lima persen ukuran terkecil dan lima persen ukuran terbesar dibiarkan di luar hitungan.
 
-Belakangan, banyak dimensi tubuh awak NASA didapati jatuh di luar rentang tersebut, sebagaimana tertulis dalam dokumen [Anthropometry IMEA 2024-b](https://ntrs.nasa.gov/api/citations/20240009834/downloads/Anthropometry%20IMEA%202024-b.pdf) di server laporan teknis NASA. Karena itu pakaian antariksa harus pas untuk populasi awak yang sesungguhnya. Meja yang tinggi dan rendahnya bisa diatur memberi tempat bagi pemakai yang jangkung maupun yang lebih pendek.
+Belakangan, banyak dimensi tubuh awak NASA didapati jatuh di luar rentang tersebut. Karena itu pakaian antariksa harus pas untuk populasi awak yang sesungguhnya. Meja yang tinggi dan rendahnya bisa diatur memberi tempat bagi pemakai yang jangkung maupun yang lebih pendek.
 
 ### Tinggi Badan yang Dibaca dari Tulang
 
-Ukuran tubuh juga dibaca ketika tubuh tinggal kerangka. Ahli antropologi forensik membantu memperkirakan jenis kelamin, tinggi badan, usia, dan asal-usul leluhur seseorang dari tulang-tulangnya, seperti dirangkum artikel [Forensic anthropology](https://en.wikipedia.org/wiki/Forensic_anthropology) di Wikipedia. Tinggi badan, misalnya, dapat diperkirakan dari tulang-tulang panjang.
+Ukuran tubuh juga dibaca ketika tubuh tinggal kerangka. Ahli antropologi forensik membantu memperkirakan jenis kelamin, tinggi badan, usia, dan asal-usul leluhur seseorang dari tulang-tulangnya. Tinggi badan, misalnya, dapat diperkirakan dari tulang-tulang panjang.
 
 Di ruang kerja seperti ini, angka tubuh berganti peran. Angka yang biasa dipakai untuk merancang benda kini menjadi petunjuk tentang siapa seseorang semasa hidupnya.
 
