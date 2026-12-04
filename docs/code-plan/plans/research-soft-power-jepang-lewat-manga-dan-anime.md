@@ -145,12 +145,12 @@ Rule for chapter authors: use only facts marked H or M, phrase M facts with attr
 | E6c | Asahi AJW 18 Nov 2025, Infinity Castle | https://www.asahi.com/ajw/articles/16165306 |
 | E7 | Leonard 2005, IJCS | https://doi.org/10.1177/1367877905055679 |
 | F1 | detikJogja 8 Jan 2026, Doraemon RCTI | https://www.detik.com/jogja/budaya/d-8297372/kapan-doraemon-rilis-ini-sejarahnya-hingga-berhenti-tayang-di-tv-indonesia |
-| F2a | Elex Media, about | https://www.elexmedia.id/about-us |
+| F2a | Elex Media, about (archived 2026-10-02; the live page serves a gambling site since 2026-12) | https://web.archive.org/web/20261002104935/https://elexmedia.id/about-us |
 | F2b | detikHot 26 Aug 2013, Candy Candy | https://hot.detik.com/art/d-2340596/candy-candy-pelopor-tren-manga-di-indonesia |
 | F3 | CNBC Indonesia 16 Dec 2025, Japanese learners | https://www.cnbcindonesia.com/lifestyle/20251216171114-33-694783/nomor-2-minat-warga-ri-ke-bahasa-jepang-terbesar-dunia |
 | F4 | Kompas Ohayo Jepang 16 May 2026, Comifuro 22 | https://ohayojepang.kompas.com/read/5994/event-budaya-pop-comic-frontier-kembali-digelar-hadirkan-lebih-dari-1500-circle-kreatif-dari-indonesia-hingga-jepang?page=all |
 | F5 | JNTO press release 21 Jan 2026 | https://www.jnto.go.jp/news/_files/20260121_1615.pdf |
-| F6 | Rastati, JMB 17(3) | https://doi.org/10.14203/jmb.v17i3.326 |
+| F6 | Rastati, JMB 17(3) (journal page; the DOI returns 404 since 2026-12) | https://ejournal.brin.go.id/jmb/article/view/8760 |
 | F7 | Animenomics 18 Jun 2025 | https://news.animenomics.com/p/southeast-asia-animates-the-future-of-anime |
 | G1 | nippon.com 30 Oct 2025, animator pay | https://www.nippon.com/en/in-depth/d01174/ |
 | G2 | Animehunch 28 Mar 2024, NAFCA survey | https://animehunch.com/nafcas-2024-survey-shows-anime-industry-staff-are-still-overworked-underpaid/ |

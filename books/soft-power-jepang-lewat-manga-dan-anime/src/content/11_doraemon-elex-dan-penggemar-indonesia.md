@@ -26,7 +26,7 @@ Ada pula yang memilih berangkat. JNTO mencatat 517.651 pengunjung dari Indonesia
 
 ### Aula Penuh Karya Penggemar
 
-Penggemar juga butuh tempat berkumpul. *Comic Frontier*, yang akrab disebut Comifuro, memperlihatkan seberapa jauh kebutuhan itu tumbuh. Comifuro pertama pada 2012 hanya diikuti sekitar 35 *circle*, kelompok kreator yang menjual karya sendiri. Comic Frontier 22 pada 16-17 Mei 2026 di ICE BSD City menghadirkan lebih dari 1.500 circle dari Indonesia, Asia Tenggara, dan Jepang, seperti dilaporkan Kompas Ohayo Jepang.
+Penggemar juga butuh tempat berkumpul. *Comic Frontier*, yang akrab disebut Comifuro, memperlihatkan seberapa jauh kebutuhan itu tumbuh. Comifuro pertama pada 2012 hanya diikuti sekitar 35 *circle*, kelompok kreator yang menjual karya sendiri. Menurut Kompas Ohayo Jepang, Comic Frontier 22 pada 16-17 Mei 2026 di ICE BSD City menghadirkan lebih dari 1.500 circle dari Indonesia, Asia Tenggara, dan Jepang.
 
 Di aula yang sama, circle Indonesia berdiri sejajar dengan kreator dari Jepang. Penggemar lokal mengolah budaya pop Jepang yang mereka terima menjadi karya baru.
 

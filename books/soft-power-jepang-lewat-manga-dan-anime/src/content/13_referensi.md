@@ -1,6 +1,6 @@
 ## Referensi
 
-Daftar ini memuat semua sumber yang dipakai buku ini, disusun menurut abjad nama penulis atau lembaga, agar kamu mudah menelusuri asal setiap fakta. Berita tanpa nama penulis dicantumkan atas nama medianya, nama lembaga dan judul berbahasa Jepang ditulis seperti di halamannya dan ditaruh di akhir daftar, singkatan t.t. berarti halamannya tidak mencantumkan tahun, dan dua siaran pers Kementerian Luar Negeri Jepang merujuk salinan arsip di web.archive.org.
+Daftar ini memuat semua sumber yang dipakai buku ini, disusun menurut abjad nama penulis atau lembaga, agar kamu mudah menelusuri asal setiap fakta. Berita tanpa nama penulis dicantumkan atas nama medianya, nama lembaga dan judul berbahasa Jepang ditulis seperti di halamannya dan ditaruh di akhir daftar, singkatan t.t. berarti halamannya tidak mencantumkan tahun, dan dua siaran pers Kementerian Luar Negeri Jepang serta halaman profil Elex Media merujuk salinan arsip di web.archive.org.
 
 Academy of Motion Picture Arts and Sciences. (t.t.-a). *The 75th Academy Awards: 2003*. Oscars.org. [https://www.oscars.org/oscars/ceremonies/2003](https://www.oscars.org/oscars/ceremonies/2003)
 
@@ -32,7 +32,7 @@ Cool Japan Fund. (t.t.). *What is Cool Japan Fund?* Cool Japan Fund Inc. [https:
 
 Deneroff, H. (1996). Fred Ladd: An interview. *Animation World Magazine*, Issue 1.5. Animation World Network. [https://www.awn.com/mag/issue1.5/articles/deneroffladd1.5.html](https://www.awn.com/mag/issue1.5/articles/deneroffladd1.5.html)
 
-Elex Media Komputindo. (t.t.). *About us*. Elex Media Komputindo. [https://www.elexmedia.id/about-us](https://www.elexmedia.id/about-us)
+Elex Media Komputindo. (t.t.). *About us*. Elex Media Komputindo; Internet Archive. [https://web.archive.org/web/20261002104935/https://elexmedia.id/about-us](https://web.archive.org/web/20261002104935/https://elexmedia.id/about-us)
 
 Ghibli Park. (t.t.). *Ghibli Park* [Situs resmi]. Ghibli Park. [https://ghibli-park.jp/en/](https://ghibli-park.jp/en/)
 
@@ -110,7 +110,7 @@ Pineda, R. A. (2021, 2 Juni). Fukuoka court hands guilty sentence to Mangamura p
 
 Pokémon Company. (t.t.). *History*. The Pokémon Company. [https://corporate.pokemon.co.jp/en/aboutus/history/](https://corporate.pokemon.co.jp/en/aboutus/history/)
 
-Rastati, R. (2015). Dari soft power Jepang hingga hijab cosplay. *Jurnal Masyarakat dan Budaya, 17*(3), 371-388. [https://doi.org/10.14203/jmb.v17i3.326](https://doi.org/10.14203/jmb.v17i3.326)
+Rastati, R. (2015). Dari soft power Jepang hingga hijab cosplay. *Jurnal Masyarakat dan Budaya, 17*(3), 371-388. [https://ejournal.brin.go.id/jmb/article/view/8760](https://ejournal.brin.go.id/jmb/article/view/8760)
 
 Schley, M. (2018, 11 Juli). *Akira: Looking back at the future*. The Japan Times. [https://features.japantimes.co.jp/akira-new/](https://features.japantimes.co.jp/akira-new/)
 
