@@ -1,10 +1,10 @@
 ## Mengelola Transisi Antarstruktur
 
-Pada 1947 Kurt Lewin menulis bahwa perubahan yang berhasil mencairkan keadaan sekarang bila perlu, bergerak ke tingkat baru, lalu membekukannya. Buku teks sesudahnya menamai ketiga langkah itu *unfreezing*, *changing* (kadang *moving*), dan *refreezing*, sedangkan Lewin sendiri menulis *unfreezing*, *moving*, dan *freezing*. Tiga kata pendek itu masih berguna ketika organisasimu hendak pindah dari satu bentuk struktur ke bentuk lain, karena bagan baru bisa disahkan dalam sehari, sedangkan kebiasaan orang yang bekerja di dalamnya bisa bergeser jauh lebih pelan.
+Pada 1947 Kurt Lewin menulis bahwa perubahan yang berhasil mencairkan keadaan sekarang bila perlu, bergerak ke tingkat baru, lalu membekukannya. Ketiga langkah itu kemudian lazim dinamai *unfreezing*, *changing* (kadang *moving*), dan *refreezing*, sedangkan Lewin sendiri menulis *unfreezing*, *moving*, dan *freezing*. Tiga kata pendek itu masih berguna ketika organisasimu hendak pindah dari satu bentuk struktur ke bentuk lain, karena bagan baru bisa disahkan dalam sehari, sedangkan kebiasaan orang yang bekerja di dalamnya bisa bergeser jauh lebih pelan.
 
 ## Tiga Langkah dan Medan di Baliknya
 
-Model ini sering dicap terlalu sederhana. Kajian [Burnes (2019)](https://storre.stir.ac.uk/bitstream/1893/30461/1/A-Lewin%203-Step%20ModelV1%20Accepted%20Version.pdf) menelusuri asal-usulnya dan menunjukkan bahwa tiga langkah itu berdiri di atas teori medan Lewin, gagasan yang sama dengan rumus perilaku sebagai fungsi orang dan lingkungan di bab 9. Kalau struktur ikut membentuk lingkungan kerja, mengganti struktur berarti menggeser medan tempat setiap orang menimbang tindakannya. Pembacaan ini membuat ketiga langkah terasa lebih masuk akal untuk urusan restrukturisasi.
+Model ini sering dicap terlalu sederhana. Burnes (2019), yang menelusuri asal-usulnya, menunjukkan bahwa tiga langkah itu berdiri di atas teori medan Lewin, gagasan yang sama dengan rumus perilaku sebagai fungsi orang dan lingkungan di bab 9. Kalau struktur ikut membentuk lingkungan kerja, mengganti struktur berarti menggeser medan tempat setiap orang menimbang tindakannya. Cara pandang ini membuat ketiga langkah terasa lebih masuk akal untuk urusan restrukturisasi.
 
 Mencairkan berarti membuat orang melihat sendiri bahwa susunan lama sudah tidak melayani pekerjaan. Data tentang keputusan yang tertahan berminggu-minggu di rantai komando yang panjang bisa lebih meyakinkan daripada pidato. Bergerak adalah masa ketika garis pelaporan baru mulai dijalankan dan orang belajar menghubungi atasan yang berbeda. Membekukan kembali berarti menyelaraskan penilaian kinerja, aturan, dan kebiasaan rapat dengan struktur baru, supaya orang tidak diam-diam kembali ke jalur lama.
 
@@ -24,17 +24,17 @@ stateDiagram-v2
 
 Garis di bagan organisasi menentukan siapa memegang anggaran, siapa boleh memutuskan, dan kepada siapa seseorang melapor. Karena itu restrukturisasi menyentuh lebih dari sekadar alur kerja. Manajer yang selama ini memegang kendali penuh bisa merasa kehilangan kedudukan ketika wewenang dibagi ke unit lain. Staf bisa bingung soal tanggung jawabnya yang baru, lalu memilih menunggu daripada bertindak. Tim yang sudah lama kompak bisa terpecah ke departemen berbeda, dan rasa kehilangan itu nyata walau tidak tercatat di laporan mana pun.
 
-Reaksi semacam ini wajar. Penolakan terhadap perubahan sudah diteliti sejak lama. Studi [Lester Coch dan John French (1948)](https://changemanagementreview.com/70-years-of-resistance-part-1), yang terbit di jurnal *Human Relations*, dipandang sebagai titik awal kajian tentang resistensi terhadap perubahan. Penulis menyarankan satu sikap praktis, yaitu memperlakukan penolakan sebagai informasi tentang apa yang dirasa hilang, lalu menjawabnya.
+Reaksi semacam ini wajar. Penolakan terhadap perubahan sudah diteliti sejak lama. Studi Lester Coch dan John French (1948) dipandang sebagai titik awal kajian tentang resistensi terhadap perubahan. Sikap praktis yang bisa kamu pegang adalah memperlakukan penolakan sebagai informasi tentang apa yang dirasa hilang, lalu menjawabnya.
 
 ## Zona Netral dalam Model Bridges
 
-Masa perubahan bisa terasa kacau, dan [William Bridges](https://wmbridges.com/about/what-is-transition) memberi nama yang pas untuk perasaan itu. Ia memisahkan perubahan, yaitu peristiwa di luar diri seperti bagan baru yang diumumkan, dari transisi, yaitu proses di dalam diri orang yang mengalaminya. Model transisinya punya tiga tahap, yakni akhir, zona netral (*neutral zone*), dan awal yang baru. Zona netral adalah masa ketika cara lama sudah ditinggalkan tetapi cara baru belum terasa milik sendiri.
+Masa perubahan bisa terasa kacau, dan William Bridges memberi nama yang pas untuk perasaan itu. Ia memisahkan perubahan, yaitu peristiwa di luar diri seperti bagan baru yang diumumkan, dari transisi, yaitu proses di dalam diri orang yang mengalaminya. Model transisinya punya tiga tahap, yakni akhir, zona netral (*neutral zone*), dan awal yang baru. Zona netral adalah masa ketika cara lama sudah ditinggalkan tetapi cara baru belum terasa milik sendiri.
 
 Gagasan ini melengkapi Lewin dari sisi batin. Struktur bisa resmi berlaku pada tanggal tertentu, sementara sebagian orang bisa saja masih berada di zona netral cukup lama. Pemimpin yang memahami jarak itu akan memberi ruang bertanya, mengulang penjelasan tentang alasan perubahan, dan tidak menganggap kebingungan sebagai pembangkangan.
 
 ## Kemenangan Kecil yang Bisa Dilihat Semua Orang
 
-[John Kotter (1995)](https://hbr.org/1995/03/leading-change-why-transformation-efforts-fail-2) menulis di *Harvard Business Review* berdasarkan pengamatan pada lebih dari 100 perusahaan, dan ia mencatat delapan kesalahan yang menggagalkan upaya perubahan. Salah satunya adalah tidak merencanakan kemenangan jangka pendek (*short-term wins*). Menurut pengamatannya, orang ingin melihat bukti meyakinkan dalam 12 sampai 24 bulan bahwa usaha itu membuahkan hasil.
+John Kotter (1995), berangkat dari pengamatan pada lebih dari 100 perusahaan, merumuskan delapan kesalahan yang menggagalkan upaya perubahan. Salah satunya adalah tidak merencanakan kemenangan jangka pendek (*short-term wins*). Menurut pengamatannya, orang ingin melihat bukti meyakinkan dalam 12 sampai 24 bulan bahwa usaha itu membuahkan hasil.
 
 Untuk transisi struktur, kemenangan semacam itu sebaiknya dirancang sejak awal. Kamu bisa memulai bentuk baru di satu lini atau satu unit lebih dulu, memilih proyek yang hasilnya mudah diukur, lalu membagikan hasilnya ke seluruh organisasi sebelum perubahan diperluas. Bukti dari dalam rumah sendiri lebih mudah diperiksa orang daripada janji di slide presentasi.
 

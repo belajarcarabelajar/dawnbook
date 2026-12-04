@@ -4,7 +4,7 @@ Ketika Steve Jobs kembali ke Apple pada 1997, ia menyatukan seluruh perusahaan k
 
 ## Mengelompokkan Orang Menurut Keahliannya
 
-Struktur fungsional menyatukan orang yang menjalankan pekerjaan sejenis. Orang pemasaran duduk bersama orang pemasaran, akuntan bersama akuntan, insinyur produksi bersama sesamanya. Buku teks manajemen [OpenStax (Principles of Management, 4.3)](https://openstax.org/books/principles-management/pages/4-3-organizational-designs-and-structures) menyebut fungsi yang lazim dipakai sebagai dasar pengelompokan, antara lain pemasaran, keuangan, sumber daya manusia (SDM), produksi, serta riset dan pengembangan (litbang).
+Struktur fungsional menyatukan orang yang menjalankan pekerjaan sejenis. Orang pemasaran duduk bersama orang pemasaran, akuntan bersama akuntan, insinyur produksi bersama sesamanya. Fungsi yang lazim dipakai sebagai dasar pengelompokan antara lain pemasaran, keuangan, sumber daya manusia (SDM), produksi, serta riset dan pengembangan (litbang).
 
 Setiap fungsi dipimpin seorang kepala yang menguasai bidangnya, dan para kepala fungsi itu melapor ke satu manajer puncak. Bagan berikut menggambarkan susunan tersebut dalam bentuk paling ringkas.
 
@@ -25,7 +25,7 @@ Garis pelaporannya pendek dan mudah dibaca. Seorang analis keuangan tahu persis 
 
 Kekuatan pertama susunan ini ada pada kedalaman keahlian. Orang yang setiap hari bekerja di samping sesama spesialis cenderung terus mengasah bidang yang sama dan belajar dari rekan yang lebih berpengalaman di bidang itu. Pelaporan di dalam tiap departemen juga sederhana, karena semua orang di sana berbicara dalam bahasa profesi yang sama.
 
-Kekuatan kedua menyangkut biaya. Perusahaan cukup memiliki satu departemen keuangan untuk melayani seluruh kegiatannya, sehingga peralatan dan tenaga ahli tidak perlu digandakan di banyak tempat. Penghematan semacam ini dikenal sebagai skala ekonomi (*economies of scale*). OpenStax juga mencatat bahwa struktur fungsional relatif mudah diperbesar ketika organisasi bertumbuh, setidaknya selama pekerjaannya masih sejenis.
+Kekuatan kedua menyangkut biaya. Perusahaan cukup memiliki satu departemen keuangan untuk melayani seluruh kegiatannya, sehingga peralatan dan tenaga ahli tidak perlu digandakan di banyak tempat. Penghematan semacam ini dikenal sebagai skala ekonomi (*economies of scale*). Struktur fungsional juga relatif mudah diperbesar ketika organisasi bertumbuh, setidaknya selama pekerjaannya masih sejenis.
 
 ## Tembok yang Tumbuh di Antara Departemen
 
@@ -35,13 +35,13 @@ Bagan yang rapi tidak memperlihatkan gejala ini. Garis-garisnya hanya menghubung
 
 ## Apple dan Prinsip Ahli Memimpin Ahli
 
-Apple memakai struktur fungsional pada ukuran yang jauh melampaui perusahaan kecil tempat susunan ini biasa ditemukan. [Joel Podolny dan Morten Hansen (2020)](https://hbr.org/2020/11/how-apple-is-organized-for-innovation) menguraikannya dalam tulisan mereka di Harvard Business Review. Para wakil presiden senior (*senior vice president*) Apple masing-masing memimpin sebuah fungsi. Prinsip yang mereka sebut adalah "ahli memimpin ahli". Yang memimpin sebuah bidang adalah ahli di bidang itu sendiri.
+Apple memakai struktur fungsional pada ukuran yang jauh melampaui perusahaan kecil tempat susunan ini biasa ditemukan. Joel Podolny dan Morten Hansen menguraikannya dalam *How Apple Is Organized for Innovation* (2020). Para wakil presiden senior (*senior vice president*) Apple masing-masing memimpin sebuah fungsi. Prinsip yang mereka sebut adalah "ahli memimpin ahli". Yang memimpin sebuah bidang adalah ahli di bidang itu sendiri.
 
 Di bawah susunan ini Apple tumbuh dari sekitar 8.000 karyawan dan pendapatan sekitar USD 7 miliar pada 1997 menjadi sekitar 137.000 karyawan dan pendapatan sekitar USD 260 miliar pada 2019. Angka itu terasa ganjil bila dibandingkan dengan teori organisasi yang lazim. Teori konvensional menyatakan bahwa perusahaan besar perlu beralih dari bentuk fungsional ke bentuk multidivisi, yang dibahas di bab 5. Apple tetap fungsional sambil terus membesar, dan hal itulah yang membuat kasusnya menonjol. Tetap saja, ini satu perusahaan dengan sejarah dan kepemimpinan yang khas. Ia menunjukkan bahwa jalan lain itu mungkin, tanpa membuktikan bahwa jalan itu cocok untuk semua perusahaan besar.
 
 ## Kapan Susunan Ini Cocok
 
-Menurut OpenStax, struktur fungsional umumnya sesuai untuk perusahaan kecil, perusahaan rintisan, dan organisasi yang hidup di lingkungan sederhana serta stabil. Susunan yang sama juga banyak dipakai lembaga pemerintah dan divisi-divisi di dalam perusahaan besar. Bagi penulis, Apple yang dibahas di atas adalah pengecualian besar dari kecenderungan ini.
+Struktur fungsional umumnya sesuai untuk perusahaan kecil, perusahaan rintisan, dan organisasi yang hidup di lingkungan sederhana serta stabil. Susunan yang sama juga banyak dipakai lembaga pemerintah dan divisi-divisi di dalam perusahaan besar. Apple yang dibahas di atas bisa dipandang sebagai pengecualian besar dari kecenderungan ini.
 
 Saat kamu menilai sebuah organisasi, coba timbang dua hal dari bab ini sekaligus. Pertama, seberapa besar manfaat yang ia peroleh dari keahlian yang terkumpul. Kedua, seberapa sering pekerjaannya harus melintasi batas departemen, tempat silo biasa tumbuh.
 

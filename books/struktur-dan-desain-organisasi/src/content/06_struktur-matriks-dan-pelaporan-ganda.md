@@ -18,7 +18,7 @@ flowchart LR
 
 ## Lahir dari Proyek Kedirgantaraan
 
-Bentuk ini tumbuh dari kerja proyek di industri kedirgantaraan Amerika Serikat. Davis dan Lawrence, seperti dirangkum dalam artikel [The Matrix Organization](https://pmi.org/learning/library/2021/10/13/21/11/matrix-organization-structure-reason-evolution-1837) dari PMI, menceritakan bahwa namanya datang dari para insinyur di industri itu yang terlatih secara matematis. Kalau kamu menggambar dua rantai komando tadi di selembar kertas, dengan fungsi sebagai baris dan proyek sebagai kolom, hasilnya memang menyerupai tabel, dan setiap orang menempati satu sel di dalamnya.
+Bentuk ini tumbuh dari kerja proyek di industri kedirgantaraan Amerika Serikat. Davis dan Lawrence menceritakan bahwa namanya datang dari para insinyur di industri itu yang terlatih secara matematis. Kalau kamu menggambar dua rantai komando tadi di selembar kertas, dengan fungsi sebagai baris dan proyek sebagai kolom, hasilnya memang menyerupai tabel, dan setiap orang menempati satu sel di dalamnya.
 
 Sejak awal matriks dimaksudkan bersifat sementara. Ia hidup selama proyeknya berjalan, sedangkan fungsi bersifat permanen. Dengan kata lain, setiap orang di matriks punya rumah tetap di departemennya dan sebuah persinggahan di proyek. Persinggahan itulah yang kelak dibongkar.
 
@@ -32,7 +32,7 @@ Ketiga faktor itu juga bisa kamu pakai untuk membaca tempat kerjamu sendiri. Tan
 
 ## Tekanan di Titik Persimpangan
 
-Harga sebuah matriks dibayar terutama oleh orang yang berdiri di persimpangan. Artikel PMI tadi mencatat tiga kelemahannya, yaitu dua atasan, sistem yang rumit, dan stres akibat konflik. Karena itu organisasi yang memakai matriks cenderung memilih manajer yang tahan terhadap konflik. Bagi karyawan, konflik peran dapat memicu kecemasan dan menurunkan kepuasan kerja.
+Harga sebuah matriks dibayar terutama oleh orang yang berdiri di persimpangan. Kelemahannya ada tiga, yaitu dua atasan, sistem yang rumit, dan stres akibat konflik. Karena itu organisasi yang memakai matriks cenderung memilih manajer yang tahan terhadap konflik. Bagi karyawan, konflik peran dapat memicu kecemasan dan menurunkan kepuasan kerja.
 
 Contohnya, kamu bekerja sebagai analis di departemen keuangan dan sedang ditempatkan di sebuah tim proyek. Atasan fungsionalmu meminta laporan bulanan selesai Kamis pagi, sementara manajer proyek menjadwalkan presentasi kepada klien pada jam yang sama. Kedua permintaan itu masuk akal, dan keduanya datang dari orang yang berwenang atas pekerjaanmu.
 
@@ -42,14 +42,14 @@ Tekanan itu tidak selalu tanda bahwa matriksnya gagal. Ia bagian dari harga yang
 
 ## Membagi Peran dengan RACI
 
-Salah satu alat untuk menata kekusutan itu adalah RACI, singkatan dari *Responsible*, *Accountable*, *Consulted*, dan *Informed*. Panduan PMI tentang [Roles, responsibilities, and resources](https://www.pmi.org/learning/library/best-practices-managing-people-quality-management-7012) memakainya untuk menetapkan siapa memegang peran apa dalam setiap pekerjaan. Ada pihak yang mengerjakan, ada yang bertanggung gugat atas hasilnya, ada yang dimintai pendapat, dan ada yang cukup diberi kabar.
+Salah satu alat untuk menata kekusutan itu adalah RACI, singkatan dari *Responsible*, *Accountable*, *Consulted*, dan *Informed*. Peta ini dipakai untuk menetapkan siapa memegang peran apa dalam setiap pekerjaan. Ada pihak yang mengerjakan, ada yang bertanggung gugat atas hasilnya, ada yang dimintai pendapat, dan ada yang cukup diberi kabar.
 
-Penulis memandang peta seperti ini dapat meredam sebagian benturan di dalam matriks. Pertanyaan tentang siapa yang memutus sudah terjawab sebelum dua manajer memperebutkan jam yang sama. Alat itu tidak menghapus dua garis komando. Ia hanya membuat pertemuan kedua garis itu lebih mudah dibaca oleh semua orang.
+Peta seperti ini dapat meredam sebagian benturan di dalam matriks. Pertanyaan tentang siapa yang memutus sudah terjawab sebelum dua manajer memperebutkan jam yang sama. Alat itu tidak menghapus dua garis komando. Ia hanya membuat pertemuan kedua garis itu lebih mudah dibaca oleh semua orang.
 
 ## Yang Perlu Kamu Ingat
 
 - Matriks memasang dua rantai komando, biasanya fungsi dan proyek, sehingga satu orang bisa punya dua atasan yang sama-sama sah.
 - Kuasa di dalamnya bisa condong ke proyek atau ke fungsi; matriks seimbang ideal secara teori tetapi jarang dalam praktik.
-- Konflik peran dapat memicu kecemasan, dan menurut pandangan penulis, pembagian peran yang jelas seperti RACI dapat meredam sebagian benturannya.
+- Konflik peran dapat memicu kecemasan, dan pembagian peran yang jelas seperti RACI bisa meredam sebagian benturannya.
 
 Lalu suatu hari proyeknya selesai, papan tugas dicopot, dan ruang rapat tim kembali kosong. Garis kedua menghilang, sementara garis pertama tetap di tempatnya.

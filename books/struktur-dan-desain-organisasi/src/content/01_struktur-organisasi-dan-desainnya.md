@@ -6,11 +6,11 @@ Jalur itu jarang terlihat oleh orang luar. Pelanggan melihat produk, iklan, dan 
 
 ## Pembagian, Pengelompokan, dan Koordinasi Tugas
 
-Bahan ajar perilaku organisasi dari Lumen Learning, [What is Organizational Structure?](https://courses.lumenlearning.com/wm-organizationalbehavior/chapter/what-is-organizational-structure), merumuskan struktur organisasi (*organizational structure*) sebagai cara tugas-tugas pekerjaan dibagi, dikelompokkan, dan dikoordinasikan secara formal. Tiga kata kerja dalam rumusan itu layak dibaca satu per satu.
+Struktur organisasi (*organizational structure*) adalah cara tugas-tugas pekerjaan dibagi, dikelompokkan, dan dikoordinasikan secara formal. Tiga kata kerja dalam rumusan itu layak dibaca satu per satu.
 
 Membagi berarti memecah pekerjaan besar menjadi bagian yang bisa dipegang satu orang atau satu tim. Mengelompokkan berarti menaruh bagian-bagian yang berdekatan ke dalam satu wadah, misalnya satu departemen atau satu unit. Mengoordinasikan berarti memastikan wadah-wadah yang terpisah itu tetap bergerak ke arah yang sama. Kata "formal" juga penting. Struktur adalah susunan yang sengaja ditetapkan dan diumumkan, sehingga setiap orang bisa merujuknya ketika ragu.
 
-Buku teks [Principles of Management dari OpenStax](https://openstax.org/books/principles-management/pages/10-1-organizational-structures-and-design) memakai rumusan yang lebih longgar. Di sana struktur digambarkan sebagai sistem yang menghubungkan berbagai kegiatan organisasi. Kedua rumusan saling melengkapi. Yang pertama menekankan cara pekerjaan dipotong dan disusun, yang kedua menekankan sambungan di antara potongan-potongan itu.
+Ada pula rumusan yang lebih longgar, yang menggambarkan struktur sebagai sistem yang menghubungkan berbagai kegiatan organisasi. Kedua rumusan saling melengkapi. Yang pertama menekankan cara pekerjaan dipotong dan disusun, yang kedua menekankan sambungan di antara potongan-potongan itu.
 
 ## Tiga Pertanyaan yang Dijawab Setiap Bagan
 
@@ -20,11 +20,11 @@ Pertanyaan pertama menyangkut pembagian tugas dan tanggung jawab. Pertanyaan ked
 
 ## Desain sebagai Pekerjaan Merancang
 
-Kalau struktur adalah susunan yang sedang berlaku, desain organisasi adalah proses menyusunnya. OpenStax menggambarkan desain organisasi sebagai proses membangun struktur yang sesuai dengan kebutuhan organisasi dan kerumitan tujuannya. Dalam buku ini desain juga dipahami sebagai upaya menyelaraskan struktur dengan strategi yang sedang dikejar perusahaan.
+Kalau struktur adalah susunan yang sedang berlaku, desain organisasi adalah proses menyusunnya, yaitu membangun struktur yang sesuai dengan kebutuhan organisasi dan kerumitan tujuannya. Dalam buku ini desain juga dipahami sebagai upaya menyelaraskan struktur dengan strategi yang sedang dikejar perusahaan.
 
 Orang yang merancang organisasi bekerja agak mirip arsitek yang merancang gedung. Ia memutuskan berapa lapis jabatan yang diperlukan, sama seperti arsitek memutuskan jumlah lantai. Ia menentukan ke mana informasi mengalir, seperti arsitek menata pintu dan lorong. Ia juga mengatur pembagian ruang kerja ke dalam departemen agar orang-orang di dalamnya bisa bekerja dengan tenang dan tetap produktif. Bedanya, gedung jarang dibongkar, sedangkan struktur organisasi perlu ditinjau ulang setiap kali keadaan berubah.
 
-Gagasan bahwa struktur mengikuti strategi bermula dari buku Alfred D. Chandler Jr., [Strategy and Structure](https://mitpress.mit.edu/9780262030045/strategy-and-structure/) (MIT Press, 1962), dan semboyan pendek yang sering dikutip orang adalah ringkasan belakangan atas tesisnya, yang dibahas lebih dalam di bab 8.
+Gagasan bahwa struktur mengikuti strategi bermula dari Alfred D. Chandler Jr. dalam *Strategy and Structure* (1962), dan semboyan pendek yang sering dikutip orang adalah ringkasan belakangan atas tesisnya, yang dibahas lebih dalam di bab 8.
 
 ## Ketika Susunan Tidak Lagi Pas
 
