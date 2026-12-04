@@ -4,7 +4,7 @@ import os from "node:os";
 import path from "node:path";
 import { checkBookStructure, extractLinkTargets, extractUrls } from "../../scripts/check-book-structure";
 import { escapeHtml, extractLeadText, formatSerpDescription } from "../../scripts/inject-gating";
-import { BOOK_VOICE_CONFIG, voiceViolations as sharedVoiceViolations } from "../../scripts/check-voice";
+import { optionsFor, voiceViolations as sharedVoiceViolations } from "../../scripts/check-voice";
 import { contentFiles, sourceTableSection, sourceTableUrls } from "../helpers/book-test";
 
 const ROOT = path.resolve(import.meta.dir, "../..");
@@ -32,7 +32,7 @@ function chapterMeta(md: string): string {
 // GEMINI.md section 29: the shared caps plus this book's "panduan" cap (scripts/check-voice.ts).
 const SLUG = "pelajaran-hidup-dari-harvest-moon-back-to-nature";
 function voiceViolations(file: string, md: string): string[] {
-  return sharedVoiceViolations(file, md, BOOK_VOICE_CONFIG[SLUG]);
+  return sharedVoiceViolations(file, md, optionsFor(SLUG));
 }
 
 function metaOutOfRange(meta: string): boolean {

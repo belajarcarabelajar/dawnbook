@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-12-04-dawnbook-sdo-citation-voice
-status: Approved
+status: Complete
 version: 1
 runner_contract: true
 skill: "vivera (vivera-rules, vivera-plan, vivera-tdd)"
@@ -93,7 +93,7 @@ tasks:
 ## Checklist
 
 - [x] Intent: owner, 2026-12-04, said the citations read robotic ("gak perlu bilang menurut buku ajar bla bla"). AskUserQuestion answer was Rewrite = "Yes, rewrite everything".
-- [ ] T0, W1-W4, V1, D1 (below).
+- [x] T0, W1-W4, V1, D1 (below).
 
 ## 1. Intent and Scope
 
@@ -143,4 +143,18 @@ flowchart TD
 - [x] Step 1: run every command in `run[]`; each must exit 0. 2026-12-04: book test exit 0 (27 pass, 0 fail); referensi-links + referensi-presence exit 0 (4 pass); check-book-structure exit 0; check:voice exit 0; check:headings exit 0; check:diagrams --book exit 0; typecheck exit 0 (HEAVY_LOCAL, branch not yet pushed).
 
 ### Task D1: deliver
-- [ ] Step 1: commit by explicit path, `pr-registry open`, then ask the owner the merge and deploy question.
+- [x] Step 1: commit by explicit path, `pr-registry open`, then ask the owner the merge and deploy question. 2026-12-04: PR #301 opened and merged by the owner (merge 8c351032); deploy `scripts/deploy-website.sh` exit 0 (announce: no new books); `migrate-to-d1.ts` exit 0; live chapter 1 shows the new Chandler sentence and no "bahan ajar".
+
+## Closeout
+
+- 2026-12-04: `bun scripts/plan-closeout.mjs --readiness <this plan>` exit 0, verdict `READY (7 asserted)`, issue sync CURRENT (#302). Owner answer at the Close plan gate: "Tick D1, close if READY".
+- Cost estimate (`bun scripts/plan-cost.mjs --plan 2026-12-04-dawnbook-sdo-citation-voice`):
+
+```text
+usd: 48.3401 (estimate)
+caveat: a session that continued the plan without running the registry claim is not counted
+caveat: other work done in a claiming session, before or after the claim, is also counted
+caveat: a claim behind an env prefix (VAR=x bun ...), inside bash -c or a subshell, or split by a backslash line continuation is not counted
+shared: 1 (matched transcripts that also claimed another plan)
+transcripts: 63a04c5b-92a1-482e-a4ab-eca45e5bf8ca.jsonl
+```
