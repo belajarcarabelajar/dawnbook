@@ -20,7 +20,7 @@ Ketiga ukuran ini sebaiknya dibaca bersama. Pendapatan per karyawan yang naik te
 
 ## Waktu yang Habis untuk Memutuskan
 
-Struktur juga terasa dari lamanya sebuah keputusan berjalan. Dua ukuran deskriptif membantu kamu melihatnya. Waktu siklus keputusan (*decision cycle time*) dihitung dari saat sebuah masalah dikenali sampai keputusan finalnya keluar. Jumlah lapisan persetujuan (*layers of approval*) menghitung berapa tanda tangan yang dibutuhkan untuk satu jenis pengeluaran. Keduanya tidak memiliki batas aman yang baku, sehingga nilainya ada pada perubahan dari waktu ke waktu dan pada perbandingan antarbagian. Dalam struktur yang menaruh banyak wewenang di puncak, lebih banyak keputusan harus naik ke atas, jadi kedua ukuran ini layak dipantau lebih sering di sana.
+Struktur juga terasa dari lamanya sebuah keputusan berjalan. Dua ukuran sederhana membantu kamu melihatnya, dan namanya adalah sebutan penulis untuk keperluan buku ini. Waktu siklus keputusan dihitung dari saat sebuah masalah dikenali sampai keputusan finalnya keluar. Jumlah lapisan persetujuan menghitung berapa tanda tangan yang dibutuhkan untuk satu jenis pengeluaran. Keduanya tidak memiliki batas aman yang baku, sehingga nilainya ada pada perubahan dari waktu ke waktu dan pada perbandingan antarbagian. Dalam struktur yang menaruh banyak wewenang di puncak, lebih banyak keputusan harus naik ke atas, jadi kedua ukuran ini layak dipantau lebih sering di sana.
 
 Misalnya, kamu mengajukan pembelian satu alat kerja untuk tim kecilmu. Formulirnya berpindah dari kepala tim ke manajer, lalu ke bagian keuangan, lalu ke direktur, dan setiap meja menahannya dua atau tiga hari. Alat itu baru tiba hampir dua minggu kemudian, padahal semua penanda tangan setuju sejak hari pertama.
 

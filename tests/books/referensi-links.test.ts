@@ -49,7 +49,9 @@ function offendingLinks(): string[] {
 describe("Referensi links", () => {
   test("archive.org/details links point only to public-domain works", () => {
     expect(offendingLinks()).toEqual([]);
-  });
+    // Reads every book's last chapter; on the USB-HDD worktrees this takes
+    // longer than bun's 5 s default (measured 8.5 s on 2026-12-04).
+  }, 30_000);
 
   test("every allowlist entry states why the work is public domain", () => {
     for (const [id, reason] of ALLOWLIST) {

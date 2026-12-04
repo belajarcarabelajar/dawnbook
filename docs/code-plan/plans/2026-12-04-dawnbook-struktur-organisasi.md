@@ -259,8 +259,8 @@ Source: a local Markdown export of 12 course modules from the owner's personal L
 - [x] Audit (V1): parent line-by-line read of every chapter plus scans. Evidence: parent read chapters 01-12 and Referensi in full (backups in ~/.cache/tmp/dawnbook-struktur-organisasi/pre-v1/); fixed two first-person lines ("pembacaan saya" ch05, "Menurut pandangan saya" ch06) to "penulis"; `diagrams:render --book <slug> --prune` exit 0 (1 orphan pruned, 4 cached); `check:voice` exit 0; book test with DAWNBOOK_SDO_SOURCE exit 0; `check-book-structure.ts <slug>` exit 0 (13 chapters, 0 problems); `check-heading-colons.ts` exit 0; `check-repeated-headings.ts` exit 0; `check:diagrams --book <slug>` exit 0; `check:covers --book <slug>` exit 0. Logs: ~/.cache/tmp/dawnbook-struktur-organisasi/v1/.
 - [x] Gates (V2): every run[] step exit 0, SEO validation passed in the NVMe build. Evidence (logs ~/.cache/tmp/dawnbook-struktur-organisasi/v1/): diagrams:render exit 0; five focused test files exit 0, 28 pass, 3 skip (shared-run cases without DAWNBOOK_SDO_SOURCE; with it, exit 0 in V1), 0 fail; check-book-structure exit 0; check:headings exit 0; check-repeated-headings exit 0; check:voice exit 0; check:diagrams (all books) exit 0; check:covers exit 0; typecheck exit 0; NVMe worktree at HEAD plus rsync of the book and release-dates.json, `DAWNBOOK_PREMIUM_DIR=~/Proyek/dawnbook-premium HEAVY_LOCAL=full-build-nvme bun run build` exit 0, "SEO Validation passed! All rules (R1-R7) satisfied.", indexing check passed, slug in output/manifest.json, 14 page metas uncut; built-stats.ts copied back (2 lines changed); build worktree removed exit 0.
 - [x] Review (V3): independent reviewers, findings resolved, report saved. Evidence: three staid reviewers (facts ch01-06, facts ch07-13, voice and rules); 0 blockers; every should item resolved or accepted with a reason in docs/code-plan/artifacts/2026-12-04-dawnbook-struktur-organisasi-review-report.md (Lewin terms corrected in ch12 and K12-1, MHI and SCMP sources added, hedges and author labels, section 21 and 29 reshapes by nappy and hoggy); after fixes: focused tests exit 0 (31 pass), check-book-structure, check:headings, check-repeated-headings, check:voice, check:diagrams, check:covers, typecheck exit 0, NVMe build exit 0 with SEO validation passed.
-- [ ] Deliver (D1): commit by explicit paths, PR opened through pr-registry with `Refs #<issue>`.
-- [ ] Sweep (S1): debt sweep, learning ledger, graphify sync, closeout decision.
+- [x] Deliver (D1): commit by explicit paths, PR opened through pr-registry with `Refs #<issue>`. Evidence: commits 98a9a459 and fcf21fb4 as Iwan Kurniawan (noreply), no trailer, staged by explicit path (main checkout GEMINI.md untouched); `bun ~/vivera/scripts/check-copy-rules.mjs --diff origin/main` exit 0 after the plan emoji was named (first run exit 1, 3 emoji in the plan); `pr-registry state verified` exit 0; push exit 0; `pr-registry open` exit 0, PR #300 with `Refs #299`.
+- [x] Sweep (S1): debt sweep, learning ledger, graphify sync, closeout decision. Evidence: see ## Closeout status (2 follow-ups done, keep-open decision, graphify sync deferred to the main checkout after merge).
 
 ## Active Project Profile
 
@@ -283,11 +283,11 @@ Snapshot taken 2026-12-04 at origin/main ce2c1d1d.
 - Improvements over the notes, applied in every chapter: "kamu" instead of "Anda" (133 in the notes); no emoji, em dash, colon heading or reveal colon; no "bukan X, tetapi Y" framing; no stock scaffolds ("Real-World Application", "Aplikasi Dunia Nyata", "Think about this", "Refleksi", "Pelajaran Penting", "Analogi" labels repeated per chapter); invented named cases ("Maju Jaya", "Ritel X", "Dompet Digital", "Tech-StartUp", "Pabrik Semen Nasional") become at most one unnamed, announced example per chapter (section 21); company claims (Google, Toyota, GoTo, Apple, McDonald's, IDEO, Spotify, Boeing 787) kept only where R0 verifies them, otherwise dropped; factual errors fixed silently.
 - Non-goals: no edits to any other book, template, CSS or script; no chapter on culture or remote work; no deploy, D1 seed or announcement without a separate owner decision after merge.
 - Acceptance criteria:
-  - [ ] AC-1: 13 entries in SUMMARY.md equal 13 files in src/content; each chapter's first heading equals its SUMMARY title. Check: `HEAVY_LOCAL=check-structure bun run scripts/check-book-structure.ts struktur-dan-desain-organisasi` exit 0.
-  - [ ] AC-2: 0 em dash, 0 emoji outside icon.txt, 0 "Anda", 0 colon headings, no heading repeated across chapters, every chapter meta 110 to 155 characters, 0 contrast-framing hits, 0 code fences other than mermaid; math only in chapter 10, as protected display blocks. Check: the book test, `check:headings`, `check:voice`.
-  - [ ] AC-3: no chapter, the research notes or this plan shares 16 or more consecutive words with the owner's notes, and no dropped or corrected claim reappears. Check: book test shared-run and banned-phrase cases (skipped with a warning when `DAWNBOOK_SDO_SOURCE` is unset).
-  - [ ] AC-4: every URL in the book appears in research notes section 9, every Referensi entry is a markdown link, no archive.org/details link. Check: book test allowlist case, `tests/books/referensi-links.test.ts`, `tests/books/referensi-presence.test.ts`.
-  - [ ] AC-5: cover passes `check:covers --book struktur-dan-desain-organisasi`; the NVMe `bun run build` exit 0 with SEO validation passed and the slug in output/manifest.json; `check:diagrams` exit 0.
+  - [x] AC-1: 13 entries in SUMMARY.md equal 13 files in src/content; each chapter's first heading equals its SUMMARY title. Check: `HEAVY_LOCAL=check-structure bun run scripts/check-book-structure.ts struktur-dan-desain-organisasi` exit 0. Evidence: `check-book-structure.ts struktur-dan-desain-organisasi` exit 0, 13 chapters, 0 problems (final text).
+  - [x] AC-2: 0 em dash, 0 emoji outside icon.txt, 0 "Anda", 0 colon headings, no heading repeated across chapters, every chapter meta 110 to 155 characters, 0 contrast-framing hits, 0 code fences other than mermaid; math only in chapter 10, as protected display blocks. Check: the book test, `check:headings`, `check:voice`. Evidence: book test exit 0 (31 pass in the focused set), `check:headings` exit 0, `check:voice` exit 0; built page metas 120 to 151 characters, none cut.
+  - [x] AC-3: no chapter, the research notes or this plan shares 16 or more consecutive words with the owner's notes, and no dropped or corrected claim reappears. Check: book test shared-run and banned-phrase cases (skipped with a warning when `DAWNBOOK_SDO_SOURCE` is unset). Evidence: book test with DAWNBOOK_SDO_SOURCE set exit 0 (shared-run and banned-phrase cases ran, 0 fail).
+  - [x] AC-4: every URL in the book appears in research notes section 9, every Referensi entry is a markdown link, no archive.org/details link. Check: book test allowlist case, `tests/books/referensi-links.test.ts`, `tests/books/referensi-presence.test.ts`. Evidence: book test allowlist case, `referensi-links.test.ts` and `referensi-presence.test.ts` exit 0 (with `--timeout 60000` on the HDD worktree); Referensi 33 linked entries, no archive.org.
+  - [x] AC-5: cover passes `check:covers --book struktur-dan-desain-organisasi`; the NVMe `bun run build` exit 0 with SEO validation passed and the slug in output/manifest.json; `check:diagrams` exit 0. Evidence: `check:covers --book <slug>` exit 0; NVMe `bun run build` exit 0, SEO validation passed, slug in output/manifest.json; `check:diagrams` exit 0.
 
 **Traceability:**
 
@@ -417,9 +417,9 @@ Three read-only researchers verify every factual claim in the owner's notes with
 
 chef writes tests/books/struktur-dan-desain-organisasi.test.ts before any chapter exists, modelled on tests/books/etimologi-dan-derivasi-anthropos.test.ts and reusing `checkBookStructure`, `extractUrls`, `extractLinkTargets`, `contentFiles`, `sourceTableSection`, `sourceTableUrls`, `extractLeadText`, `formatSerpDescription`. Cases: 13 chapters with Referensi last and no structural problems; byte budget per chapter (5.5 to 9 KB, Referensi 3 to 12 KB); chapter metas 110 to 155 characters computed as the build does, with a positive and a negative control; every URL in the book from the source table; banned scaffolds, the invented case names and the section 8 phrases in no chapter; no fence other than mermaid; `$` only in chapter 10, and every `$$` there inside a `<div>` block with no blank line; no 16-word run shared with the owner's notes in any chapter, the research notes or this plan (path only from `DAWNBOOK_SDO_SOURCE`, skipped with a printed warning when unset), with a 16-word positive and a 15-word negative control; at most 2 headings per book starting with a scaffold label. The file stays ASCII (em dash built with `String.fromCharCode`).
 Seams (vivera-tdd): `checkBookStructure(bookDir)` catches SUMMARY/disk/title drift but not voice; `extractLeadText` + `formatSerpDescription` catch meta length as the build computes it but not meaning; `sourceTableUrls` catches links outside the verified table but not a wrong fact behind an allowed link; the test's own shared-run detector catches copied runs of 16+ words but not close paraphrase (V1 and V3 read for that).
-- [ ] Step 1: write the test (chef).
-- [ ] Step 2: `HEAVY_LOCAL=book-test-red timeout 120 bun test tests/books/struktur-dan-desain-organisasi.test.ts` exit 1 because the book is absent; book-independent cases pass.
-- [ ] Step 3: `HEAVY_LOCAL=typecheck bun run typecheck` exit 0.
+- [x] Step 1: write the test (chef).
+- [x] Step 2: `HEAVY_LOCAL=book-test-red timeout 120 bun test tests/books/struktur-dan-desain-organisasi.test.ts` exit 1 because the book is absent; book-independent cases pass.
+- [x] Step 3: `HEAVY_LOCAL=typecheck bun run typecheck` exit 0.
 
 ### Task C1
 
@@ -519,3 +519,18 @@ Session-close debt sweep (vivera-sweep): debts found during the session, learnin
 ## Follow-up Backlog
 
 - Deploy, D1 seed (`bun run scripts/migrate-to-d1.ts`), Telegram announcement and GSC resubmission run after merge, each only when the owner asks (GEMINI.md sections 19, 28, 11).
+
+
+## Closeout status
+
+- 2026-12-04, `bun ~/vivera/scripts/plan-closeout.mjs --readiness <plan>`: NEEDS-HUMAN. All task step boxes are ticked, but every task's skip_if is the `false` sentinel or empty. Issue #299 is CURRENT.
+- Owner decision (Close plan gate): keep it open.
+- What remains: the merge of PR #300, the production deploy (`scripts/deploy-website.sh`, then `scripts/migrate-to-d1.ts`), and the Telegram announcement from the deploy script.
+- Reopen trigger: after the deploy, check the live page `/books/struktur-dan-desain-organisasi/`, then ask Close plan again.
+- `plan-close-loop.mjs --keep-open` could not record this yet. It reads the main checkout, which does not have this plan until the merge, so run it after the merge.
+- Graphify: the graph lives in the main checkout (`graphify-out/` is gitignored, and this worktree has none). Run `graphify update .` and then `bun ~/vivera/scripts/graphify-sync.mjs --root "$(pwd)"` in the main checkout after the merge.
+- Follow-ups selected in the sweep, both done on this branch:
+  - The archive.org case in `tests/books/referensi-links.test.ts` now has a 30 s timeout. It measured 8.5 s and failed at the 5 s default on the HDD worktree.
+  - Remaining nits polished: one figure cut from the 787 paragraph in chapter 7, and chapter 10's measure names labelled as the author's terms.
+  - Checks after the follow-ups: `referensi-links.test.ts` exit 0 (2 pass), the book test exit 0, check-voice exit 0, check-book-structure exit 0, typecheck exit 0.
+- Learning: memory `hdd-worktree-tool-hangs` records that Edit and Write calls hang on wt/, that a python replace script followed by a re-read works, that tests need `--timeout`, and that PIPESTATUS is passed through literally in a REPL `$` template.
