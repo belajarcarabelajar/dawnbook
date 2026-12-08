@@ -1,3 +1,7 @@
+---
+status: Complete
+---
+
 # Audit blok kode di buku Dawnbook (2026-10-21)
 
 Pemicu: owner melihat blok Python `def cek_volume(...)` tampil mentah di `piaget/06_tahap-praoperasional-dunia-simbol-dan-imajinasi` (bagian "4. Representasi Logika Praoperasional (Analogi Teknis)"). Bagi pembaca awam itu tampak seperti eror. Permintaan: audit semua buku, pertahankan kode hanya bila materinya memang tentang pemrograman, ubah sisanya ke bentuk yang membawa pesan yang sama.
