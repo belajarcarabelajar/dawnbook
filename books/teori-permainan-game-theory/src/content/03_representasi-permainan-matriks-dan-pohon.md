@@ -49,7 +49,7 @@ Bentuk ini memungkinkan kita memodelkan konsep waktu dan informasi:
 
 ### Analogi Pohon Keputusan
 
-> Bayangkan kamu sedang mendaki gunung yang memiliki banyak persimpangan jalan. Setiap papan penunjuk jalan adalah "Simpul Keputusan", dan setiap jalan yang kamu ambil adalah "Cabang". Di puncak gunung, ada harta karun dengan nilai berbeda-beda, itulah "Payoff".
+> Bayangkan kamu sedang mendaki gunung yang memiliki banyak persimpangan jalan. Setiap papan penunjuk jalan adalah "Simpul Keputusan", dan setiap jalan yang kamu ambil adalah "Cabang". Di setiap ujung jalan, ada harta karun dengan nilai berbeda-beda, itulah "Payoff".
 
 ## 3. Kapan Menggunakan Matriks vs. Pohon?
 
