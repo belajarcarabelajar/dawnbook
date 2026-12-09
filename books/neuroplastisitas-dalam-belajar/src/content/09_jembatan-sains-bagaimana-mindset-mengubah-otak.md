@@ -22,7 +22,7 @@ Ketika kamu membuat kesalahan, misalnya salah menjawab soal matematika atau sala
 
 Struktur otak yang berperan penting dalam cara mindset mengubah otak adalah **Anterior Cingulate Cortex (ACC)**. ACC bertindak seperti menara pengawas yang memantau konflik dan mengatur emosi.
 
-Dalam konteks Growth Mindset, ACC terhubung lebih kuat dengan **Prefrontal Cortex (PFC)**, bagian otak yang bertanggung jawab atas logika dan perencanaan.
+Dalam konteks Growth Mindset, ACC diduga berkoordinasi lebih baik dengan **Prefrontal Cortex (PFC)**, bagian otak yang bertanggung jawab atas logika dan perencanaan.
 
 **Analogi Pilot dan Menara Pengawas:** Bayangkan otak kamu adalah sebuah pesawat.
 
@@ -33,7 +33,7 @@ Dalam konteks Growth Mindset, ACC terhubung lebih kuat dengan **Prefrontal Corte
 
 Mindset diduga juga mengubah cara otak memproses **Dopamin**, neurotransmiter yang sering diasosiasikan dengan hadiah (*reward*).
 
-- Pada **Fixed Mindset**, dopamin hanya dilepaskan saat mencapai hasil akhir (mendapat nilai A, menang lomba). Jika gagal, sistem dopamin "anjlok", menyebabkan demotivasi.
+- Pada **Fixed Mindset**, dopamin cenderung dilepaskan terutama saat mencapai hasil akhir (mendapat nilai A, menang lomba). Jika gagal, sistem dopamin "anjlok", menyebabkan demotivasi.
 - Pada **Growth Mindset**, otak mulai melepaskan dopamin selama **proses berjuang**. Otak belajar untuk menikmati sensasi "sulit" karena ia mengasosiasikan kesulitan dengan pertumbuhan saraf.
 
 Sebagai ilustrasi sederhana, kita bisa menggambarkan hubungan antara usaha ($u$), keyakinan ($k$), dan pertumbuhan sinapsis ($\Delta S$): $\Delta S \propto k \times u$. Jika keyakinan ($k$) kamu mendekati nol (Fixed Mindset yang berbunyi "Saya tidak bisa berubah"), maka sebesar apa pun usaha ($u$) yang kamu lakukan, pertumbuhan sinapsis ($\Delta S$) akan minimal karena otak tidak dalam keadaan "siap" untuk plastisitas.
@@ -44,7 +44,7 @@ Bagaimana pengetahuan ini diterapkan dalam kehidupan sehari-hari? Skenario berik
 
 **Mempelajari Bahasa Pemrograman Baru** Seorang pemula mencoba menulis kode dan terus-menerus mendapatkan pesan *error*.
 
-- **Respons Otak Fixed Mindset:** Amigdala (pusat rasa takut) aktif. Muncul pikiran "Saya bukan orang IT". Sinyal Pe rendah. Ia menutup laptop. Tidak ada perubahan saraf yang terjadi.
+- **Respons Otak Fixed Mindset:** Amigdala (pusat rasa takut) aktif. Muncul pikiran "Saya bukan orang IT". Sinyal Pe rendah. Ia menutup laptop.
 - **Respons Otak Growth Mindset:** ACC mendeteksi kesalahan, tetapi karena si pemula yakin otaknya bisa berkembang, PFC terpicu untuk menganalisis kode tersebut. Sinyal Pe tinggi. Saat ia menemukan letak titik koma yang kurang, otak melepaskan dopamin. Jalur saraf untuk logika pemrograman pun menguat.
 
 Kedua respons itu berangkat dari pesan error yang sama, lalu bercabang seperti yang kamu lihat di sini.

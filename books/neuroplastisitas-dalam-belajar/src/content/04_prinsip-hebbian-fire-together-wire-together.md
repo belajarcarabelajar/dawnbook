@@ -12,7 +12,7 @@ Ia menulis sebuah postulat yang kini dikenal sebagai **Hukum Hebb**:
 
 > "Ketika akson dari sel A cukup dekat untuk merangsang sel B dan secara berulang atau terus-menerus ikut serta dalam memicu sel B, maka terjadi suatu proses pertumbuhan atau perubahan metabolisme pada satu atau kedua sel tersebut, sehingga efisiensi sel A dalam memicu sel B meningkat."
 
-Dalam bahasa yang lebih populer dan mudah diingat, ahli neurosains Carla Shatz merangkumnya menjadi kalimat **"Neurons that fire together, wire together."** (Neuron yang menyala bersama akan terhubung bersama).
+Dalam bahasa yang lebih populer dan mudah diingat, ahli neurosains Carla Shatz merangkumnya menjadi kalimat **"Cells that fire together wire together."** (Sel yang menyala bersama akan terhubung bersama).
 
 ## 2\. Jalan Setapak di Hutan Belantara
 

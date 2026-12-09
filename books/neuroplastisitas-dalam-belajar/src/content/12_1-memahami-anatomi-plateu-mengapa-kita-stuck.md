@@ -34,7 +34,7 @@ Untuk keluar dari plateau, kita harus memaksa otak keluar dari mode otomatisasi.
 
 ### A. Prinsip "Desirable Difficulty" (Kesulitan yang Diinginkan)
 
-Jangan membuat belajar terlalu mudah. Kamu harus berada di tepi kemampuan kamu. Jika keberhasilan kamu dalam latihan adalah 100%, kamu tidak sedang belajar. Targetkan tingkat keberhasilan sekitar **85%**.
+Jangan membuat belajar terlalu mudah. Kamu harus berada di tepi kemampuan kamu. Jika keberhasilan kamu dalam latihan selalu 100%, kamu mungkin belajar lebih lambat dari yang seharusnya. Targetkan tingkat keberhasilan sekitar **85%**.
 
 ### B. Memperkenalkan Variabilitas (Interleaving)
 
@@ -75,7 +75,7 @@ Bayangkan seorang pengembang perangkat lunak yang merasa kemampuan *debugging*-n
 
 1. **Ganti Alat:** Paksa diri menggunakan *Debugger Tools* profesional atau melakukan *Rubber Ducking*.
 2. **Analisis Error Secara Mendalam:** Saat menemukan *bug*, jangan langsung memperbaikinya. Tanyakan dulu, *"Mengapa asumsi saya salah?"*
-3. **Time Pressure:** Beri batasan waktu yang ketat untuk menemukan masalah. Tekanan ini melepaskan neurokimia yang meningkatkan plastisitas.
+3. **Time Pressure:** Beri batasan waktu yang ketat untuk menemukan masalah. Tekanan waktu yang moderat diduga dapat memicu neurokimia yang mendukung plastisitas.
 4. **Tambah Batasan Baru:** Tulis ulang program yang sudah biasa kamu buat dengan batasan (*constraint*) baru. Misalnya, program penghitung huruf vokal yang biasanya memakai percabangan `if` dan perulangan `for` ditulis ulang tanpa keduanya.
 
 ## 6\. Solusi untuk Tiap Masalah Plateau
