@@ -50,9 +50,11 @@ Respons otomatis yang paling sering kamu rasakan menunjukkan cara sistem sarafmu
 
 Teori kelekatan mengenal konsep **Model Kerja Internal** (Internal Working Model). Secara sederhana, konsep ini bisa digambarkan sebagai hubungan antara **Citra Diri** dan **Citra Orang Lain**, dua variabel utamanya.
 
+<div>
 $$
-\\text{Gaya Kelekatan} = f(\\text{Citra Diri}, \\text{Citra Orang Lain})
+\text{Gaya Kelekatan} = f(\text{Citra Diri}, \text{Citra Orang Lain})
 $$
+</div>
 
 * **Citra Diri Positif + Citra Orang Lain Positif** = **Aman (Secure)**
   * *Keyakinan dasar:* "Aku berharga dan layak dicintai, dan orang lain juga dapat diandalkan."

@@ -58,9 +58,11 @@ Orang dewasa dengan *Secure Attachment* biasanya menunjukkan ciri:
 
 Dalam sudut pandang psikologis, kita bisa menggambarkan keamanan emosional sebagai keseimbangan antara Kedekatan ($K$) dan Kemandirian ($M$).
 
+<div>
 $$
-\\text{Keamanan Emosional} = K \\approx M
+\text{Keamanan Emosional} = K \approx M
 $$
+</div>
 
 Dalam hal ini, $K$ (kebutuhan akan orang lain) tidak mendominasi $M$ (kebutuhan akan otonomi), dan sebaliknya. Jika $K > M$ secara ekstrem, kita menuju kelekatan cemas. Jika $M > K$ secara ekstrem, kita menuju kelekatan menghindar.
 

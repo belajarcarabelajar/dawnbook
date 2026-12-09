@@ -68,9 +68,11 @@ Siska mulai menghindari rapat, membalas email dengan singkat dan dingin, atau ba
 
 Pada individu dengan gaya ini, bagian otak yang disebut **amigdala** (pusat deteksi ancaman) cenderung sangat aktif. Saat menghadapi konflik emosional, otak mereka sering kali masuk ke mode *Freeze* (terpaku).
 
+<div>
 $$
-\\text{Tingkat Stres} = \\frac{\\text{Keinginan Kedekatan}}{\\text{Rasa Percaya}}
+\text{Tingkat Stres} = \frac{\text{Keinginan Kedekatan}}{\text{Rasa Percaya}}
 $$
+</div>
 
 Jika angka **Rasa Percaya** mendekati nol, maka **Tingkat Stres** menjadi tidak terhingga, memicu reaksi emosional yang eksplosif atau penarikan diri total.
 

@@ -52,9 +52,11 @@ Terapis bertindak sebagai pangkalan aman (*secure base*) sementara. Melalui ruan
 
 Kabar baiknya secara ilmiah adalah otak manusia bersifat plastis. Melalui proses mencapai *Earned Security*, kita secara aktif membangun jalur saraf baru di dalam otak.
 
+<div>
 $$
-\\text{Kesadaran} + \\text{Pengalaman Baru yang Konsisten} = \\text{Perubahan Jalur Saraf}
+\text{Kesadaran} + \text{Pengalaman Baru yang Konsisten} = \text{Perubahan Jalur Saraf}
 $$
+</div>
 
 Jika selama puluhan tahun jalur ketakutan akan penolakan sudah terbentuk seperti jalan tol yang lebar, latihan konsisten dan hubungan yang sehat akan membantu kita merintis jalan setapak baru menuju rasa aman. Semakin sering dilewati, jalan setapak ini lama-kelamaan akan menjadi jalan utama yang baru.
 
