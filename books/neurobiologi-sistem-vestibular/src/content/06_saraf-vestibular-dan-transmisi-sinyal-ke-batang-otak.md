@@ -47,8 +47,8 @@ Bahkan saat kepala berada dalam posisi diam tegak tanpa akselerasi, serat saraf 
 
 Saat kepala mengalami pergerakan atau akselerasi, frekuensi tembakan dasar akan mengalami modulasi dwiarah:
 
-- **Eksitasi (Defleksi stereosilia mendekati kinosilium):** Frekuensi meningkat ($> 100\text{ Hz}$).
-- **Inhibisi (Defleksi stereosilia menjauhi kinosilium):** Frekuensi menurun ($< 70\text{ Hz}$).
+- **Eksitasi (Defleksi stereosilia mendekati kinosilium):** Frekuensi meningkat di atas laju istirahat (dapat mencapai $> 100\text{ Hz}$).
+- **Inhibisi (Defleksi stereosilia menjauhi kinosilium):** Frekuensi menurun di bawah laju istirahat (dapat turun hingga $< 70\text{ Hz}$).
 
 > **Refleksi Konseptual:** Mengapa sistem vestibular memerlukan sinyal tonik konstan saat kepala diam? Adanya frekuensi dasar memungkinkan sistem saraf mendeteksi perubahan dinamis ke dua arah secara simetris, baik peningkatan frekuensi (eksitasi) maupun penurunan frekuensi (inhibisi). Mekanisme ini memberikan resolusi temporal dan sensitivitas yang jauh lebih tinggi dibandingkan sistem ambang yang hanya aktif saat timbul stimulus.
 
