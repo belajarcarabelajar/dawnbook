@@ -1,6 +1,6 @@
 ## Prinsip Hebbian
 
-Setelah berulang kali berlatih alat musik atau menghafal kosa kata asing, jari-jari atau pikiran kamu seolah-olah bergerak secara otomatis. Pernahkah kamu bertanya-tanya mengapa hal itu terjadi? Fenomena ini adalah manifestasi fisik dari salah satu prinsip dasar neurosains yang disebut **Prinsip Hebbian**.
+Setelah berulang kali berlatih alat musik atau menghafal kosakata asing, jari-jari atau pikiran kamu seolah-olah bergerak secara otomatis. Pernahkah kamu bertanya-tanya mengapa hal itu terjadi? Fenomena ini adalah manifestasi fisik dari salah satu prinsip dasar neurosains yang disebut **Prinsip Hebbian**.
 
 Dalam bagian ini, kita akan menjelajahi bagaimana aktivitas sinkron antara sel-sel saraf mengubah arsitektur otak kita dan menjadi fondasi utama bagi pembentukan memori jangka panjang.
 

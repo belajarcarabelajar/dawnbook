@@ -20,7 +20,7 @@ Di otak manusia dewasa, neurogenesis terutama terjadi di dua lokasi utama, tetap
 
 **Perpustakaan yang Terus Bertumbuh** Bayangkan Hipokampus sebagai sebuah gudang logistik atau pusat sortir di sebuah perpustakaan besar. Tugasnya adalah menerima buku-buku baru (informasi), mengategorikannya, dan mengirimkannya ke rak yang tepat (memori jangka panjang di korteks).
 
-- **Tanpa Neurogenesis:** Gudang tersebut akan penuh sesak, petugasnya kelelahan, dan buku-buku baru akan berserakan tanpa teratur.
+- **Tanpa Neurogenesis:** Gudang tersebut akan penuh sesak, petugasnya kelelahan, dan buku-buku baru akan berserakan tidak teratur.
 - **Dengan Neurogenesis:** Otak terus mendatangkan "karyawan baru" (neuron baru) untuk membantu memproses arus informasi yang terus masuk.
 
 ### Peran Neurogenesis dalam Fungsi Kognitif
@@ -96,4 +96,4 @@ Meskipun mekanisme mendalam akan dibahas di bagian selanjutnya, kamu bisa mulai 
 
 > Neurogenesis adalah bukti fisik bahwa tidak ada kata terlambat untuk belajar. Otak kamu secara biologis dirancang untuk memperbarui dirinya sendiri selama kamu memberinya tantangan dan lingkungan yang tepat.
 
-*Refleksi: Jika hari ini kamu mempelajari satu konsep sulit yang belum pernah kamu ketahui sebelumnya, bayangkan sel-sel saraf baru di otak kamu sedang tumbuh dan menjalin koneksi. Apa satu hal baru yang akan kamu pelajari besok untuk tetap menjaga "taman" otak kamu tetap hijau?*
+*Refleksi: Jika hari ini kamu mempelajari satu konsep sulit yang belum pernah kamu ketahui sebelumnya, bayangkan sel-sel saraf baru di otak kamu sedang tumbuh dan menjalin koneksi. Apa satu hal baru yang akan kamu pelajari besok untuk menjaga "taman" otak kamu tetap hijau?*

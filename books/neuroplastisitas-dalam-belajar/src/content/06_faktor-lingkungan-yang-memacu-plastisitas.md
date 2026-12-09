@@ -44,7 +44,9 @@ Manusia adalah makhluk sosial. Interaksi dengan orang lain adalah salah satu tug
 
 Setiap kali kamu mempelajari keterampilan baru atau berada di lingkungan asing, otak kamu melakukan "remodeling". Mari kita lihat satu skenario nyata.
 
-**Belajar di Luar Negeri vs. Rutinitas di Rumah** Seorang mahasiswa yang melakukan pertukaran pelajar ke negara dengan bahasa berbeda akan mengalami percepatan plastisitas dibandingkan jika ia tetap di rumah. Mengapa?
+**Belajar di Luar Negeri vs. Rutinitas di Rumah**
+
+Seorang mahasiswa yang melakukan pertukaran pelajar ke negara dengan bahasa berbeda akan mengalami percepatan plastisitas dibandingkan jika ia tetap di rumah. Mengapa?
 
 1. **Sensorik:** Suara bahasa baru, aroma makanan berbeda, dan pemandangan arsitektur asing membanjiri sistem sensorik.
 2. **Kognitif:** Otak harus bekerja keras untuk memetakan navigasi transportasi umum dan memahami norma sosial.
