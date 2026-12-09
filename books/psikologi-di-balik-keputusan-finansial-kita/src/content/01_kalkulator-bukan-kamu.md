@@ -1,6 +1,6 @@
 ## Kalkulator Bukan Kamu
 
-Di kasir, harga yang diberi coret besar sering mengalahkan harga termurah, dan begitulah cara otak manusia bekerja.
+Di kasir, harga yang diberi coret besar sering mengalahkan harga yang sama tanpa coretan, dan begitulah cara otak manusia bekerja.
 
 Coba kenang momen seperti ini. Kamu berdiri di rak minuman, menimbang dua pilihan. Yang pertama bertuliskan harga biasa. Yang kedua harga sama persis, hanya saja di sampingnya ada stiker besar bertuliskan diskon, dengan harga lama yang dicoret tebal. Kamu tahu, secara aritmetika, keduanya sama. Tapi tanganmu memilih yang kedua, dan kepalamu menenangkan diri dengan kalimat "yang ini lebih untung." Kalau kamu pernah mengalami hal serupa, dan hampir semua orang pernah, kamu sudah menyaksikan langsung bahwa keputusan uang jarang dibuat oleh kalkulator yang dingin. Ia dibuat oleh manusia, dengan semua keterbatasannya.
 

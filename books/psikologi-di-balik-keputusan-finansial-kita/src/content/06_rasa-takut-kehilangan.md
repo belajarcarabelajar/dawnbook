@@ -8,7 +8,7 @@ Ketimpangan seperti ini dialami banyak orang, dan tidak menandakan kamu pelit at
 
 ### Fungsi nilai yang miring
 
-Tahun 1979, Daniel Kahneman dan Amos Tversky menerbitkan "Prospect Theory: An Analysis of Decision under Risk" di jurnal Econometrica. Makalah ini adalah kritik terbuka terhadap teori utilitas harapan, kerangka klasik yang menggambarkan manusia sebagai penimbang yang tenang. Peluang dikalikan nilai hasil, semua opsi dijumlahkan, lalu yang tertimbang paling berat dipilih.
+Tahun 1979, Daniel Kahneman dan Amos Tversky menerbitkan "Prospect Theory: An Analysis of Decision under Risk" di jurnal Econometrica. Makalah ini adalah kritik terbuka terhadap teori utilitas harapan, kerangka klasik yang menggambarkan manusia sebagai penimbang yang tenang. Peluang dikalikan nilai hasil, hasil-hasil dalam tiap opsi dijumlahkan, lalu opsi yang tertimbang paling berat dipilih.
 
 Kahneman dan Tversky menunjukkan bahwa manusia sungguhan tidak menimbang seperti itu. Dari serangkaian eksperimen pilihan berisiko, mereka menyusun gambar pengganti bernama fungsi nilai, sebuah garis yang menggambarkan seberapa besar kenikmatan dan kesakitan yang lahir dari perubahan kekayaan. Garis itu naik untuk keuntungan dan turun untuk kerugian, sesuatu yang tidak mengejutkan. Bentuknyalah yang mengejutkan. Sisi yang turun terbukti secara umum jauh lebih curam daripada sisi yang naik.
 
@@ -38,7 +38,7 @@ Seberapa curam lereng kerugian itu? Tahun 1992, Tversky dan Kahneman menerbitkan
 
 Artinya, kerugian harus diganjar keuntungan kira-kira dua kali lipat besarnya agar rasa sakitnya bisa dilunasi oleh rasa senang. Rugi Rp500.000 tidak bisa ditutup oleh untung Rp500.000 di atas kertas perasaan; butuh sekitar dua kali lipatnya supaya neraca emosimu kembali nol.
 
-Di sini perlu kejujuran ilmiah. Riset modern yang mengulang pengukuran dan merangkum banyak studi cenderung menemukan angka yang lebih rendah, sekitar 1,5. Mungkin kita tidak sepeka dua kali lipat yang dulu dihitung, mungkin hanya sepeka satu setengah kali. Tetapi perbedaan besarnya tidak menyentuh arah kesimpulannya. Lereng kerugian selalu lebih curam, dan kerugian selalu terasa lebih berat daripada keuntungan yang setara.
+Di sini perlu kejujuran ilmiah. Riset modern yang mengulang pengukuran dan merangkum banyak studi cenderung menemukan angka yang lebih rendah, sekitar 1,5. Mungkin kita tidak sepeka dua kali lipat yang dulu dihitung, mungkin hanya sepeka satu setengah kali. Tetapi perbedaan besarnya tidak menyentuh arah kesimpulannya. Lereng kerugian umumnya lebih curam, dan kerugian umumnya terasa lebih berat daripada keuntungan yang setara.
 
 ### Langkah menghadapi rasa takut rugi
 
