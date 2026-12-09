@@ -28,7 +28,7 @@ $$
 $$
 </div>
 
-Dalam rumus ini, $n$ adalah jumlah pengulangan dalam waktu $t$. Semakin besar $n$, semakin otomatis kebajikan tersebut mengalir dalam diri kamu.
+Dalam rumus ini, $t$ menandai tindakan ke-$t$, dan $n$ adalah jumlah total pengulangan tindakan. Semakin besar $n$, semakin otomatis kebajikan tersebut mengalir dalam diri kamu.
 
 #### Cara Melatihnya
 

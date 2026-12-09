@@ -59,7 +59,7 @@ Bagaimana kita menerapkan konsep Arete dalam kehidupan sehari-hari? Mari kita li
 Seorang pengembang yang memiliki Arete akan menunjukkan dua jenis keunggulan:
 
 1. **Keunggulan Intelektual (Techne):** Ia menulis kode yang bersih, efisien, bebas bug, dan mampu memecahkan masalah logika yang rumit. Ia terus belajar teknologi terbaru.
-2. **Keunggulan Moral (Karakter):** Ia jujur ketika membuat kesalahan dalam kode, ia berani menyuarakan kekhawatiran tentang privasi data pengguna meskipun ditekan oleh atasan (Keberanian), dan ia membantu rekan tim yang kesulitan (Kemurahan Hati).
+2. **Keunggulan Moral (Karakter):** Ia jujur ketika membuat kesalahan dalam kode, ia berani menyuarakan kekhawatiran tentang privasi data pengguna meskipun ditekan oleh atasan (Keberanian), dan ia membantu rekan tim yang kesulitan.
 
 **Pesan Kunci:** Menurut perspektif Arete, seseorang yang hanya mahir coding (intelektual) tapi manipulatif (moral) tidak unggul secara utuh sebagai manusia.
 
