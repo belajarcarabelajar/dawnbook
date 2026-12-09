@@ -49,7 +49,7 @@ Individu yang optimis cenderung memiliki kadar hormon stres atau kortisol ($\tex
 
 - **Sistem Imun:** Respons antibodi terhadap infeksi menjadi lebih aktif.
 - **Kesehatan Jantung:** Menekan risiko gangguan kardiovaskular.
-- **Harapan Hidup:** Riset menunjukkan bahwa individu dengan tingkat kesejahteraan subjektif tinggi berpotensi hidup 7 hingga 10 tahun lebih lama.
+- **Harapan Hidup:** Riset menunjukkan bahwa individu dengan tingkat kesejahteraan subjektif tinggi berpotensi hidup sekitar 4 hingga 10 tahun lebih lama.
 
 ### Praktik Kesehatan Berbasis Psikologi Positif
 

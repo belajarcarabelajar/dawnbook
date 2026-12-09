@@ -87,7 +87,7 @@ Jika kamu harus memilih tiga kata saja dari daftar di atas untuk menggambarkan d
 
 ## 4. Cara Menggunakan Kekuatan untuk Hidup Bermakna
 
-Mengetahui kekuatan saja tidak cukup. Kunci dari kesejahteraan adalah penerapan nyata. Dalam psikologi positif, kita mengenal rumus sederhana untuk kepuasan hidup:
+Mengetahui kekuatan saja tidak cukup. Kunci dari kesejahteraan adalah penerapan nyata. Gagasan ini bisa digambarkan dengan rumus sederhana berikut sebagai ilustrasi:
 
 $$
 \text{Kepuasan} \approx \sum (\text{Kekuatan} \times \text{Penggunaan dalam Pelayanan})
