@@ -37,9 +37,11 @@ Misalnya, jika Kriteria A memiliki bobot $0.5$ dan Kriteria B memiliki bobot $0.
 
 **Secara matematis:** Jika $w_i$ adalah bobot untuk kriteria ke-$i$, maka persamaannya ditulis sebagai:
 
+<div>
 $$
-\sum_{i=1}^{n} w_i = 1 \text{ atau } 100 \text{\%}
+\sum_{i=1}^{n} w_i = 1 \text{ atau } 100 \%
 $$
+</div>
 
 ### 4. Skor Penilaian (*Rating*)
 
@@ -53,15 +55,19 @@ Bagian ini merupakan inti analisis dari matriks keputusan. Untuk mendapatkan has
 
 **Rumus Dasar:**
 
+<div>
 $$
 \text{Total Score} = (\text{Skor} \times \text{Bobot}_1) + (\text{Skor} \times \text{Bobot}_2) + \dots + (\text{Skor} \times \text{Bobot}_n)
 $$
+</div>
 
 Formula ini juga dapat dinyatakan dalam notasi sigma sebagai berikut:
 
+<div>
 $$
 S_j = \sum_{i=1}^{n} (w_i \cdot r_{ij})
 $$
+</div>
 
 Keterangan:
 

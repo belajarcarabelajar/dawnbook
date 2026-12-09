@@ -28,9 +28,11 @@ Bayangkan kamu menduduki posisi sebagai Manajer Operasional di perusahaan *e-com
 
 Kita menggunakan rumus berikut:
 
+<div>
 $$
 \text{Total Skor} = \sum (\text{Skor} \times \text{Bobot})
 $$
+</div>
 
 - **Vendor A:**
 

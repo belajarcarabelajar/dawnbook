@@ -12,9 +12,11 @@ Bayangkan sebuah tabel sederhana. Di satu sisi, kamu memiliki daftar pilihan yan
 
 Secara matematis, prinsip dasar matriks keputusan (terutama yang berbobot) dapat direpresentasikan sebagai:
 
+<div>
 $$
 \text{Total Skor} = \sum_{i=1}^{n} (\text{Bobot}_i \times \text{Penilaian}_i)
 $$
+</div>
 
 Keterangan:
 
