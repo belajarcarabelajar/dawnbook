@@ -244,4 +244,5 @@ Show 15 before and after pairs with their sources; ask the Manual check gate; op
 
 ## Closeout status
 
-Open.
+Kept open by the owner, 2026-12-09. Readiness at the PR #317 head: NOT-READY (exit 1). T2 and T5 now prove their merge (`merge-base --is-ancestor 1aff409c origin/main`, exit 0; control on the unmerged PR B head exit 1). T1 is OPEN because its anchor check reads main, where the logic edits already consumed their anchors; T3 and T7 will turn OPEN the same way once PR #317 merges. T4, T6 and T8 rest on the review, the Manual checks and the PRs (UNPROVEN).
+Reopen trigger: after PR #317 merges, rewrite the T1, T3 and T7 skip_if checks into post-merge proofs (ask the owner first), then re-run readiness.
