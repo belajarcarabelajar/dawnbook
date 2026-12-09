@@ -10,7 +10,7 @@ Dalam novel otobiografis *9 Summers 10 Autumns*, kekuatan narasi banyak dipengar
 2. **Bapak (Abdul Hasim)**
    Bapak adalah sosok kepala keluarga yang gigih, mandiri, dan pekerja keras. Beliau bekerja bertahun-tahun sebagai sopir angkot dengan impian memiliki mobil sendiri demi menaikkan derajat ekonomi keluarga:
    
-   Setelah beberapa tahun menyopir, Bapak membeli mobil bekas seharga sekitar dua juta pada 1980 dari tabungan berpuluh-puluh tahun (Hlm. 26). Bagi keluarga, itu sukses yang cukup besar pada masa itu dan membanggakan, sebab Bapak tak perlu lagi menyetor sebagian penghasilannya kepada juragan.
+   Setelah beberapa tahun menyopir, Bapak membeli mobil bekas seharga sekitar dua juta pada 1980 dari tabungan bertahun-tahun (Hlm. 26). Bagi keluarga, itu sukses yang cukup besar pada masa itu dan membanggakan, sebab Bapak tak perlu lagi menyetor sebagian penghasilannya kepada juragan.
 
 3. **Ibu (Ngatinah)**
    Ibu adalah cermin ketegaran, kelembutan, dan kebijaksanaan. Dengan penuh kesabaran, Ibu mampu mengelola keuangan keluarga yang sangat terbatas dan menyatukan seluruh anggota keluarga di bawah atap rumah yang mungil:

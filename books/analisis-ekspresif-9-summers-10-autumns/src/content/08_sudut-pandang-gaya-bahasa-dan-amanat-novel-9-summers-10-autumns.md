@@ -16,7 +16,7 @@ Amanat adalah pesan dari pengarang yang disampaikan melalui cerita. Amanat dapat
 
 ### Membedah Personifikasi dan Metafora
 
-Analisis stilistika dalam novel ini menunjukkan penggunaan majas personifikasi dan metafora secara dominan untuk menggambarkan kerinduan. Pengarang menuliskan, *'Ibuku, hatinya putih, ia adalah puisi hidupku'* (Hlm. 35) sebagai metafora ketulusan, serta *'keringatnya menetes di atas atap rumah mungilku'* (Hlm. 51) yang secara kiasan melambangkan pengorbanan saudara perempuannya. Pilihan majas puitis ini secara langsung mengomunikasikan rasa sentimental dan keintiman emosional kepada pembaca.
+Analisis stilistika dalam novel ini menunjukkan penggunaan majas personifikasi dan metafora untuk menggambarkan ketulusan dan pengorbanan keluarga. Pengarang menuliskan, *'Ibuku, hatinya putih, ia adalah puisi hidupku'* (Hlm. 35) sebagai metafora ketulusan, serta *'keringatnya menetes di atas atap rumah mungilku'* (Hlm. 51) yang secara kiasan melambangkan pengorbanan saudara perempuannya. Pilihan majas puitis ini secara langsung mengomunikasikan rasa sentimental dan keintiman emosional kepada pembaca.
 
 ### Keintiman Sudut Pandang Persona Pertama
 
