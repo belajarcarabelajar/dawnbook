@@ -28,9 +28,11 @@ Secara matematis, kita bisa melihatnya sebagai rasio: $\text{Efisiensi} = \frac{
 
 Efektivitas menitikberatkan pada pencapaian tujuan. Fokusnya adalah **Hasil Akhir**. Apakah tujuan awal tercapai?
 
+<div>
 $$
 \text{Efektivitas} = \frac{\text{Hasil Aktual}}{\text{Target yang Ditetapkan}}
 $$
+</div>
 
 *Contoh:* Jika target perusahaan adalah menjual 1.000 unit dan berhasil tercapai, maka tindakan tersebut efektif.
 
