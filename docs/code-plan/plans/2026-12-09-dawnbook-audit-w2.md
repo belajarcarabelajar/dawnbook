@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-12-09-dawnbook-audit-w2
-status: Approved
+status: Complete
 version: 1
 runner_contract: true
 author: "Iwan Kurniawan <iwan@belajarcarabelajar.com>"
@@ -20,7 +20,7 @@ tasks:
     impacts: ["the 504 wave-2 findings every later task reads, each anchored once in current main - python3 -I $HOME/Proyek/batch-kredit-20261209/anchor_w2.py $HOME/Proyek/batch-kredit-20261209 $HOME/Proyek/dawnbook"]
     files: { create: ["/home/belajarcarabelajar/Proyek/batch-kredit-20261209/anchor_w2.py"], modify: [], test: [] }
     idempotency_key: "T1:wave2-anchors"
-    skip_if: "python3 -I $HOME/Proyek/batch-kredit-20261209/anchor_w2.py $HOME/Proyek/batch-kredit-20261209 $HOME/Proyek/dawnbook"
+    skip_if: "HEAVY_LOCAL=tes-satu-berkas bun test tests/books/audit-fixes-2026-12-09-w2.test.ts"
     verify_exit: 0
     run:
       - cmd: "python3 -I $HOME/Proyek/batch-kredit-20261209/anchor_w2.py $HOME/Proyek/batch-kredit-20261209 $HOME/Proyek/dawnbook"
@@ -42,7 +42,7 @@ tasks:
     impacts: ["the 228 fact decisions with their evidence (soften, or an opened source with a quoted passage) - python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-fakta"]
     files: { create: [], modify: ["/home/belajarcarabelajar/Proyek/batch-kredit-20261209/validate_triage.py"], test: [] }
     idempotency_key: "T3:fact-triage"
-    skip_if: "python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-fakta"
+    skip_if: "HEAVY_LOCAL=tes-satu-berkas bun test tests/books/audit-fixes-2026-12-09-w2.test.ts"
     verify_exit: 0
     run:
       - cmd: "python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-fakta"
@@ -74,13 +74,13 @@ tasks:
     impacts: ["pull request A on GitHub after the owner sample check - gh pr view 2026-12-09-dawnbook-audit-w2/w2-logika --json state"]
     files: { create: [], modify: [], test: [] }
     idempotency_key: "T6:logic-pr"
-    skip_if: "false"
+    skip_if: "[ \"$(gh pr view 316 --repo belajarcarabelajar/dawnbook --json state --jq .state)\" = MERGED ]"
   - id: T7
     depends_on: [T6]
     impacts: ["fact edits in the chapters of the w2-fakta worktree, regression data, commits per book, gates and the quiz answer-key re-check - python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w2-fakta"]
     files: { create: [], modify: [tests/books/audit-fixes-2026-12-09-w2.data.json, docs/audits/2026-12-09-batch-audit/ledger.jsonl, docs/audits/2026-12-09-batch-audit/LEDGER.md], test: [tests/books/audit-fixes-2026-12-09-w2.test.ts] }
     idempotency_key: "T7:fact-apply"
-    skip_if: "python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w2-fakta"
+    skip_if: "HEAVY_LOCAL=tes-satu-berkas bun test tests/books/audit-fixes-2026-12-09-w2.test.ts"
     verify_exit: 0
     run:
       - cmd: "python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w2-fakta"
@@ -95,7 +95,7 @@ tasks:
     impacts: ["pull request B on GitHub after the owner sample check - gh pr view 2026-12-09-dawnbook-audit-w2/w2-fakta --json state"]
     files: { create: [], modify: [], test: [] }
     idempotency_key: "T8:fact-pr"
-    skip_if: "false"
+    skip_if: "[ \"$(gh pr view 316 --repo belajarcarabelajar/dawnbook --json state --jq .state)\" = MERGED ] && [ \"$(gh pr view 317 --repo belajarcarabelajar/dawnbook --json state --jq .state)\" = MERGED ]"
 ---
 # Dawnbook audit fixes, wave 2 (batch audit 2026-12-09)
 
@@ -216,6 +216,7 @@ A one-book pilot measures tool calls per finding; then about ten subagents, each
 
 ### Task T4: Independent review
 A reviewer agent reads every adapt and every structural logic decision as old and new pairs in context, and re-opens at least 20% of the cited fact sources (all `tinggi` and `sedang` confidence corrections first). P1 and P2 are fixed in overrides.jsonl or turned into reject or backlog; both validators rerun.
+- [x] Step 1: Evidence: logic review files `triase-w2-logika/review/set-1..5.md` (5 reviewers, 153 flagged decisions: 0 P1 in sets 1-4, 3 P1 and 1 P2 in set 5, 18 overrides); fact review files `triase-w2-fakta/review/src-1..4.md` and `soft-1..2.md` (56 of 91 sources reopened (62%), all 119 soften edits read, 32 overrides); both validators exit 0.
 
 ### Task T5: Apply the logic track
 Implementer subagents (disjoint book groups, Edit tool only) apply the logic edits in the w2-logika worktree; regression data RED on the base first; `verify_applied.py` exit 0; one commit per book; ledger; push; ma-run gates (structure, voice, headings, audit tests); mdBook render of structural edits; quiz quote re-check.
@@ -246,3 +247,16 @@ Show 15 before and after pairs with their sources; ask the Manual check gate; op
 
 Kept open by the owner, 2026-12-09. Readiness at the PR #317 head: NOT-READY (exit 1). T2 and T5 now prove their merge (`merge-base --is-ancestor 1aff409c origin/main`, exit 0; control on the unmerged PR B head exit 1). T1 is OPEN because its anchor check reads main, where the logic edits already consumed their anchors; T3 and T7 will turn OPEN the same way once PR #317 merges. T4, T6 and T8 rest on the review, the Manual checks and the PRs (UNPROVEN).
 Reopen trigger: after PR #317 merges, rewrite the T1, T3 and T7 skip_if checks into post-merge proofs (ask the owner first), then re-run readiness.
+
+2026-12-09: skip_if checks rewritten to post-merge proofs (owner approved); readiness re-measured on main 0dce4f94.
+
+Complete (owner, Close plan gate, 2026-12-09): `bun scripts/plan-closeout.mjs --readiness` exit 0, READY (1 asserted), measured on origin/main 0dce4f94 after the skip_if rewrite; issue sync CURRENT.
+
+Plan cost (`bun scripts/plan-cost.mjs --plan 2026-12-09-dawnbook-audit-w2`):
+
+```text
+caveat: other work done in a claiming session, before or after the claim, is also counted
+caveat: a claim behind an env prefix (VAR=x bun ...), inside bash -c or a subshell, or split by a backslash line continuation is not counted
+shared: 1 (matched transcripts that also claimed another plan)
+transcripts: d0a8aad4-9ddb-4dd7-ac04-40ac1dbf50a6.jsonl
+```
