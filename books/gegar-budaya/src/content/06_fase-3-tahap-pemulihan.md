@@ -6,7 +6,7 @@ Tahap ini adalah proses transisi dari rasa frustrasi menuju pemahaman, dan kamu 
 
 ## 1. Memahami Tahap Pemulihan
 
-Pada tahap ini, individu mulai mengembangkan rutinitas dan merasa lebih mampu menangani situasi sehari-hari. Secara psikologis, ini adalah fase **reintegrasi**. Perbedaan budaya yang dulu terasa mengancam kini tampak seperti teka-teki yang mulai bisa kamu susun potongannya.
+Pada tahap ini, individu mulai mengembangkan rutinitas dan merasa lebih mampu menangani situasi sehari-hari. Secara psikologis, ini adalah fase ketika kamu mulai menyesuaikan diri secara aktif. Perbedaan budaya yang dulu terasa mengancam kini tampak seperti teka-teki yang mulai bisa kamu susun potongannya.
 
 **Karakteristik Utama Fase Pemulihan:**
 

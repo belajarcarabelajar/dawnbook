@@ -6,7 +6,7 @@ Strategi koping adalah kumpulan teknik dan mekanisme yang kita gunakan untuk men
 
 ### 1. Memahami Persamaan Stres Budaya
 
-Secara psikologis, tingkat stres yang kamu rasakan selama proses adaptasi dapat digambarkan dengan formula sederhana:
+Sebagai gambaran sederhana, tingkat stres yang kamu rasakan selama proses adaptasi bisa diilustrasikan seperti ini:
 
 $$
 S = \frac{P \times D}{R + S_p}
