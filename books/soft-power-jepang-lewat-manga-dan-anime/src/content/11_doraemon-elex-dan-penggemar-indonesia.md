@@ -14,7 +14,7 @@ Barangkali soft power memang bekerja pelan, berulang, dan nyaris tak terasa. Kam
 
 Kalau televisi membuka pintu, toko bukulah yang menahannya agar tidak tertutup lagi. Elex Media Komputindo lahir pada 15 Januari 1985 sebagai penerbit buku komputer, walau kini ia menyebut dirinya pelopor komik Jepang di Indonesia.
 
-Ceritanya datang dari Ratna Sari, editor Elex, yang berbincang dengan detikHot pada 2013. Elex membeli lisensi *Candy Candy* pada 1991, lalu menyusul *Kungfu Boy*, Doraemon, dan *Dragon Ball*. Jadi Elex lebih tepat disebut salah satu pelopor manga berlisensi. Gelar penerbit manga pertama di negeri ini tidak jatuh padanya, karena Rajawali Grafitti Press sudah menerbitkan sejumlah judul manga pada 1980-an, kemungkinan besar tanpa lisensi.
+Ceritanya datang dari Ratna Sari, editor Elex, yang berbincang dengan detikHot pada 2013. Elex membeli lisensi *Candy Candy* pada 1991, lalu menyusul *Kungfu Boy*, Doraemon, dan *Dragon Ball*. Jadi Elex lebih tepat disebut salah satu pelopor manga berlisensi. Gelar penerbit manga pertama di negeri ini tidak jatuh padanya, karena Rajawali Grafiti sudah menerbitkan sejumlah judul manga pada 1980-an, kemungkinan besar tanpa lisensi.
 
 Kata "berlisensi" itu punya akibat nyata. Dengan lisensi, sebagian uang dari komik yang kamu beli mengalir kembali ke pemegang hak di Jepang.
 
