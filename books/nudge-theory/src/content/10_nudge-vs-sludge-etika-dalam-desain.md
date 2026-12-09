@@ -54,7 +54,7 @@ Gambaran *Roach Motel* yang lebih lengkap adalah proses menghapus akun yang seng
 3. Pengguna dialihkan ke halaman survei.
 4. Email verifikasi baru dikirim setelah jeda 24 jam.
 
-Langkah ketiga dan keempat sebenarnya tidak perlu. Keduanya hanya ditambahkan agar proses penghapusan berjalan lambat.
+Langkah ketiga dan jeda 24 jam pada langkah keempat sebenarnya tidak perlu. Keduanya hanya ditambahkan agar proses penghapusan berjalan lambat.
 
 ## 4\. Tanggung Jawab Etis Choice Architect
 
