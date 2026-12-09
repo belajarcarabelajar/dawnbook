@@ -14,7 +14,7 @@ Bagi Sartre, manusia adalah apa yang ia kehendaki setelah ia ada. Bayangan tenta
 
 ### 2. Konsepsi *Mauvaise Foi* (Iktikad Buruk)
 
-Kebalikan dari otentisitas adalah iktikad buruk (*mauvaise foi* / *bad faith*), yakni kondisi penipuan diri (*self-deception*) ketika kesadaran berpura-pura tidak memiliki pilihan demi menghindari beban kecemasan (*Angst*) yang inheren dalam kebebasan.
+Kebalikan dari otentisitas adalah iktikad buruk (*mauvaise foi* / *bad faith*), yakni kondisi penipuan diri (*self-deception*) ketika kesadaran berpura-pura tidak memiliki pilihan demi menghindari beban kecemasan (*angoisse*) yang inheren dalam kebebasan.
 
 Ketiadaan fondasi metafisik absolut kerap memicu disorientasi eksistensial. Sebagai mekanisme pertahanan psikologis, individu kerap mengadopsi narasi bahwa tindakannya sepenuhnya didikte oleh determinisme situasi atau keharusan peran sosial.
 
