@@ -229,9 +229,9 @@ Show 15 before and after pairs; ask the Manual check gate; open PR A with `pr-re
 
 ### Task T7: Apply the fact track
 After PR A merges: claim `w2-fakta`, re-anchor the fact decisions on the new main, then the same steps as T5, plus the quiz answer-key re-judge for every question whose chapter sentence a fact edit changed.
-- [ ] Step 1: Re-anchor; regression data RED
-- [ ] Step 2: Apply; `verify_applied.py` exit 0; test exit 0
-- [ ] Step 3: Commit per book; ledger (0 wave2 rows); push; gates exit 0; quiz re-check
+- [x] Step 1: Re-anchor; regression data RED (`validate_triage.py` on main `1aff409c` exit 1 only on a1209-0522, its second edit dropped because logic fix a1209-0523 changed that sentence, then exit 0; `make_regression_data.py` exit 0, 212 entries in 55 books; w2 test exit 1, 7 pass, 55 fail; committed `e09da964`)
+- [x] Step 2: Apply; `verify_applied.py` exit 0; test exit 0 (8 implementers, Edit tool only, 203 decisions, 0 skipped; a1209-0414 needed one extra Edit to restore a line break the deletion took; `verify_applied.py` exit 0: 171 files predicted, 0 mismatching, 0 unexpected; w2 and w1 audit tests exit 0, 99 pass)
+- [x] Step 3: Commit per book; ledger (0 wave2 rows); push; gates exit 0; quiz re-check (`commit_per_book.py` exit 0, 55 book commits, 11 by Kania Salsabila; `build_ledger.py --check` exit 0, 843 ids, no wave2 rows; at `28d36ca1` via ma-run: `check:structure`, `check:voice`, `check:headings`, three audit tests all exit 0; mdBook render of analisis-wacana-kritis (heading rename a1209-0060) exit 0, no internal link to the old anchor; quiz data lives outside the repository and is re-judged there)
 
 ### Task T8: Fact PR
 Show 15 before and after pairs with their sources; ask the Manual check gate; open PR B. Merge and deploy are asked separately.
