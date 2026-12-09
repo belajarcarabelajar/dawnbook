@@ -12,7 +12,7 @@ $$
 $$
 </div>
 
-Rumus ini sebuah definisi. Ia tidak punya penemu tertentu dan tidak membawa ambang "baik" yang berlaku untuk semua organisasi. Gunanya baru terasa ketika kamu membandingkan angkanya dengan angka organisasimu sendiri dari tahun ke tahun. Jika jumlah orang terus bertambah sementara pendapatan diam di tempat, wajar untuk bertanya ke mana tenaga tambahan itu terserap.
+Rumus ini sebuah definisi. Ia tidak punya penemu tertentu dan tidak membawa ambang "baik" yang berlaku untuk semua organisasi. Gunanya baru terasa ketika kamu membandingkan angka organisasimu sendiri dari tahun ke tahun. Jika jumlah orang terus bertambah sementara pendapatan diam di tempat, wajar untuk bertanya ke mana tenaga tambahan itu terserap.
 
 Pasangan yang cocok untuknya adalah rasio biaya administrasi, yaitu biaya operasional di luar produksi dibagi total pendapatan. Ini juga definisi biasa, dan cara membacanya serupa. Rasio yang naik terus tanpa diiringi pertumbuhan pendapatan layak ditelusuri, karena kenaikan itu bisa berasal dari lapisan pendukung yang tumbuh lebih cepat daripada pekerjaan intinya. Rentang kendali yang dibahas di bab 2 dapat dibaca dengan cara yang sama, dengan membandingkan jumlah bawahan langsung tiap manajer terhadap rancangan awalnya.
 
