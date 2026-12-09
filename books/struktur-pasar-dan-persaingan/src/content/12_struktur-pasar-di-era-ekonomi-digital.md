@@ -26,9 +26,11 @@ Terjadi ketika nilai produk meningkat seiring bertambahnya pengguna dalam katego
 
 Secara matematis, fenomena ini digambarkan dengan **Hukum Metcalfe**:
 
+<div>
 $$
 V \propto n^2
 $$
+</div>
 
 Dalam rumus tersebut, $V$ adalah nilai jaringan dan $n$ adalah jumlah pengguna. Jika jumlah pengguna berlipat ganda, nilai jaringan naik empat kali lipat karena pertumbuhannya kuadratik.
 
@@ -43,9 +45,11 @@ Dalam manufaktur tradisional, memproduksi mobil ke-1.000.000 membutuhkan biaya y
 - **Biaya Tetap Tinggi (High Fixed Costs):** Membangun perangkat lunak atau infrastruktur server pertama kali sangat mahal.
 - **Biaya Marginal Rendah (Low/Zero Marginal Cost):** Menduplikasi perangkat lunak tersebut untuk pengguna kesejuta hampir tidak memakan biaya tambahan $\text{MC} \to 0$.
 
+<div>
 $$
 \text{TC} = \text{FC} + \text{MC} \cdot Q
 $$
+</div>
 
 Karena biaya tetap yang besar terbagi ke semakin banyak pengguna sementara $\text{MC} \approx 0$, maka $\frac{\text{TC}}{Q}$ (Biaya Rata-rata) akan terus turun seiring meningkatnya jumlah pengguna $Q$. Inilah yang memicu skala ekonomi yang besar (*economies of scale*).
 

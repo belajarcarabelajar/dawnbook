@@ -22,9 +22,11 @@ Kenaikan harga secara tidak langsung mengurangi "daya beli" atau pendapatan riil
 ## Logika Matematis Sederhana
 Mekanisme ini bekerja berdasarkan rasio persentase. Secara matematis, kita melihat hubungan antara perubahan jumlah barang $Q$ dan perubahan harga $P$:
 
+<div>
 $$
-E_d = \frac{\text{\%} \Delta Q_d}{\text{\%} \Delta P}
+E_d = \frac{\% \Delta Q_d}{\% \Delta P}
 $$
+</div>
 
 - Jika nilai mutlak hasil hitungnya **lebih besar dari 1**, artinya konsumen sangat sensitif (Elastis).
 - Jika nilai mutlak hasil hitungnya **lebih kecil dari 1**, artinya konsumen kurang sensitif (Inelastis).

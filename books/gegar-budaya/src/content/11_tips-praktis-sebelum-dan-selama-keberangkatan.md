@@ -12,9 +12,11 @@ Persiapan mental adalah hal penting yang bisa kamu lakukan. Gegar budaya sering 
 
 Bayangkan kesuksesan adaptasimu sebagai sebuah persamaan sederhana:
 
+<div>
 $$
 A = (P + R) \times F
 $$
+</div>
 
 Keterangan:
 

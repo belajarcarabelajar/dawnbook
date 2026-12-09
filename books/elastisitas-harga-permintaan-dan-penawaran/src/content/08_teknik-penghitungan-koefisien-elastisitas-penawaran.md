@@ -5,9 +5,11 @@ Dalam ekonomi, kita tidak cukup hanya mengatakan bahwa penawaran "naik sedikit" 
 Metode ini adalah cara paling sederhana untuk melihat hubungan antara perubahan harga dan perubahan jumlah barang yang ditawarkan. Secara matematis, koefisien elastisitas penawaran ($\text{E}_s$) dihitung dengan membagi persentase perubahan jumlah barang yang ditawarkan dengan persentase perubahan harga.
 ### Rumus Umum
 
+<div>
 $$
-\text{E}_s = \frac{\text{\%} \Delta \text{Q}_s}{\text{\%} \Delta \text{P}}
+\text{E}_s = \frac{\% \Delta \text{Q}_s}{\% \Delta \text{P}}
 $$
+</div>
 
 Keterangan:
 - $\text{\%} \Delta \text{Q}_s$: Persentase perubahan jumlah barang yang ditawarkan.
@@ -22,9 +24,11 @@ Bayangkan kamu seorang analis data. Jika kamu menghitung elastisitas dari harga 
 Metode ini menghitung perubahan relatif terhadap **rata-rata** dari nilai awal dan nilai akhir.
 ### Rumus Midpoint
 
+<div>
 $$
 \text{E}_s = \frac{(\text{Q}_2 - \text{Q}_1) / [(\text{Q}_2 + \text{Q}_1) / 2]}{(\text{P}_2 - \text{P}_1) / [(\text{P}_2 + \text{P}_1) / 2]}
 $$
+</div>
 
 Penggunaan rata-rata ini penting karena dalam bisnis, kita sering kali membutuhkan angka yang stabil terlepas dari apakah kita sedang merencanakan kenaikan harga atau mengantisipasi penurunan harga.
 ## 3. Koki dan Pesanan Mendadak

@@ -75,9 +75,11 @@ Mari kita praktikkan manajemen waktu dengan pendekatan matematis sederhana untuk
 
 Misalkan $T$ adalah total waktu yang tersedia (24 jam). Misalkan $W_w$ adalah waktu wajib (tidur, makan, transportasi). Misalkan $W_k$ adalah waktu kerja/tugas. Misalkan $W_i$ adalah waktu istirahat/hobi.
 
+<div>
 $$
 T - (W_w + W_k) \geq W_i
 $$
+</div>
 
 Jika pertidaksamaan di atas tidak terpenuhi, berarti kamu sedang mengalami **defisit waktu** yang akan berujung pada stres kronis.
 

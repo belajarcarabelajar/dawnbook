@@ -8,9 +8,11 @@ Gaya hambat merupakan komponen gaya aerodinamika total yang bekerja sejajar dan 
 
 Sama halnya dengan gaya angkat, besarnya gaya hambat dipengaruhi oleh densitas fluida, kuadrat kecepatan aliran relatif, luas permukaan referensi, serta geometri dan orientasi benda terhadap aliran. Secara matematis, gaya hambat ($D$) dirumuskan sebagai:
 
+<div>
 $$
 D = \frac{1}{2} \rho v^2 S C_D
 $$
+</div>
 
 Keterangan parameter:
 
@@ -50,9 +52,11 @@ Interaksi antara kedua komponen hambat terhadap perubahan kecepatan jelajah memi
 
 Penjumlahan kedua komponen menghasilkan kurva gaya hambat total (*Total Drag Curve*) yang membentuk kurva karakteristik berbentuk huruf U. Formulasi koefisien hambat total dinyatakan melalui polar hambat parabola (*parabolic drag polar*):
 
+<div>
 $$
 C_{D,\text{total}} = C_{D,0} + \frac{C_L^2}{\pi \cdot e \cdot \text{AR}}
 $$
+</div>
 
 Keterangan parameter:
 

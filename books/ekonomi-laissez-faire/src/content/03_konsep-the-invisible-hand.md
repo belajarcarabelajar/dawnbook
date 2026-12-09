@@ -57,9 +57,11 @@ Secara teknis, *The Invisible Hand* bekerja untuk mencapai titik keseimbangan, y
 
 Persamaan matematika ekonomi sederhana:
 
+<div>
 $$
 Q_d = Q_s
 $$
+</div>
 
 Kondisi penyesuaian harga di pasar ditunjukkan pada tabel berikut:
 

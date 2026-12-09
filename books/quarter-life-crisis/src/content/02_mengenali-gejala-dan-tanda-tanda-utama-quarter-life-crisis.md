@@ -18,9 +18,11 @@ Bayangkan kamu sedang mengendarai mobil di jalan tol yang panjang. Kamu sudah be
 
 Kecemasan dalam QLC adalah kecemasan eksistensial tentang masa depan, dan rasanya jauh lebih dalam daripada gugup sebelum presentasi. Secara sederhana, kecemasan ini dapat digambarkan dengan ilustrasi berikut:
 
+<div>
 $$
 \text{Kecemasan} \approx \frac{\text{Ketidakpastian} \times \text{Harapan}}{\text{Kesiapan Mental}}
 $$
+</div>
 
 Jika ketidakpastian tentang masa depan tinggi dan harapan (dari diri sendiri atau orang lain) sangat besar, sementara kesiapan mental belum stabil, maka skor kecemasan akan tinggi.
 

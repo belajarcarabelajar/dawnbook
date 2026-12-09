@@ -8,9 +8,11 @@ Mengelola stres adalah gaya hidup yang dijalani terus-menerus. Ibarat merawat se
 
 Untuk memastikan stres tidak menumpuk menjadi beban kronis, kamu memerlukan sebuah protokol pribadi yang adaptif. Kita bisa merumuskannya dalam sebuah persamaan sederhana:
 
+<div>
 $$
 \text{Ketahanan (Resilience)} = \frac{\text{Sumber Daya Internal} + \text{Dukungan Eksternal}}{\text{Beban Stresor}}
 $$
+</div>
 
 Jika beban stresor meningkat, sumber daya dan dukungan kamu harus ditingkatkan agar sistem tidak runtuh.
 

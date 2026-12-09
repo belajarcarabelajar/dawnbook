@@ -24,9 +24,11 @@ Tidak ada titik "diam" di sini. Setiap kali satu pemain menetapkan satu pilihan 
 
 > **Definisi Formal:** Jika seorang pemain memiliki strategi murni $S_1, S_2, \dots, S_n$, maka strategi campuran adalah vektor probabilitas $P = (p_1, p_2, \dots, p_n)$ sedemikian sehingga:
 >
+> <div>
 > $$
 > \sum_{i=1}^{n} p_i = 1 \quad \text{dan} \quad p_i \geq 0
 > $$
+> </div>
 
 Dalam Batu-Gunting-Kertas, Ekuilibrium Nash tercapai ketika setiap pemain memilih masing-masing pilihan dengan probabilitas tepat $1/3$. Jika kamu melakukan ini, lawan kamu tidak bisa mendapatkan keuntungan lebih, apa pun strategi yang mereka gunakan.
 
@@ -54,29 +56,39 @@ Dua pemain, A dan B, masing-masing menaruh koin di meja secara sembunyi-sembunyi
 
 1. Hitung ekspektasi hasil (*Expected Payoff*) Pemain B jika dia memilih Angka:
 
+   <div>
    $$
    E_B(\text{Angka}) = p(-1) + (1-p)(1) = 1 - 2p
    $$
+   </div>
 
 2. Hitung ekspektasi hasil Pemain B jika dia memilih Gambar:
 
+   <div>
    $$
    E_B(\text{Gambar}) = p(1) + (1-p)(-1) = 2p - 1
    $$
+   </div>
 
 3. Buat Pemain B tidak peduli (*indifferent*) dengan menyamakan keduanya:
 
+   <div>
    $$
    1 - 2p = 2p - 1
    $$
+   </div>
 
+   <div>
    $$
    2 = 4p
    $$
+   </div>
 
+   <div>
    $$
    p = 0{,}5
    $$
+   </div>
 
 Artinya, Pemain A harus memilih Angka 50% dari waktu dan Gambar 50% dari waktu agar Pemain B tidak bisa memprediksi dan memenangkan permainan.
 

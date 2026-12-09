@@ -42,15 +42,19 @@ Dalam pasar persaingan monopolistik, iklan adalah **alat bersaing yang utama**.
 
 **Matematika Sederhana Profitabilitas:** Dalam jangka pendek, perusahaan dapat mencapai keuntungan maksimal saat Pendapatan Marginal $\text{MR}$ sama dengan Biaya Marginal $\text{MC}$:
 
+<div>
 $$
 \text{MR} = \text{MC}
 $$
+</div>
 
 Jika Harga $P$ lebih besar dari Biaya Total Rata-rata $\text{ATC}$, maka:
 
+<div>
 $$
 \text{Laba} = (P - \text{ATC}) \times Q
 $$
+</div>
 
 Namun, karena hambatan masuk yang rendah, keuntungan ini akan mengundang pemain baru. Akibatnya, dalam **jangka panjang**, perusahaan di pasar ini cenderung hanya mendapatkan **laba normal** (break-even), karena permintaan akan terbagi ke lebih banyak pesaing.
 

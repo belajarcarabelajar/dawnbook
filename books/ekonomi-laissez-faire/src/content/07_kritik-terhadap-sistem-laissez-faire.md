@@ -61,9 +61,11 @@ Sebagai gambaran, sebuah pabrik mungkin memproduksi barang dengan harga murah da
 
 Secara matematis, kegagalan pasar ini terjadi karena harga pasar $P$ tidak mencerminkan biaya sosial yang sebenarnya:
 
+<div>
 $$
 \text{MSC} > \text{MPC}
 $$
+</div>
 
 Dalam sistem Laissez-faire murni, perusahaan tidak memiliki insentif finansial untuk mengurangi polusi karena hal itu akan menambah biaya produksi dan mengurangi keuntungan mereka.
 

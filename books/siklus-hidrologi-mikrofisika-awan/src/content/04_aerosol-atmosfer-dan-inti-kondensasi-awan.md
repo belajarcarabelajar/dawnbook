@@ -54,9 +54,11 @@ Kemampuan partikel untuk mengaktifkan kondensasi dijelaskan melalui dua efek yan
 1. **Efek Kelengkungan (Kelvin Effect):** Semakin kecil ukuran tetesan, semakin mudah air menguap darinya. Efek ini menghambat pertumbuhan tetesan.
 2. **Efek Larutan (Raoult's Law):** Adanya zat terlarut (dari $\text{CCN}$) menurunkan tekanan uap jenuh di atas permukaan tetesan, sehingga memudahkan uap air untuk mengembun.
 
+<div>
 $$
 P_{\text{solusi}} < P_{\text{murni}}
 $$
+</div>
 
 **Catatan:** Partikel $\text{CCN}$ yang berukuran besar dan mudah larut (seperti garam laut) mengatasi hambatan kelengkungan lebih cepat dibandingkan partikel kecil yang tidak larut.
 

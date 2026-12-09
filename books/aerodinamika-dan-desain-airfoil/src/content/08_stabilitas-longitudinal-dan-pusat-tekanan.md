@@ -10,9 +10,11 @@ Bayangkan ketika memegang selembar papan tipis di luar jendela mobil yang sedang
 
 **Definisi:** Pusat Tekanan (*Center of Pressure*) adalah titik pada garis kord (*chord line*) profil airfoil tempat resultan total distribusi gaya aerodinamika (gaya angkat dan gaya hambat) bekerja. Pada titik $\text{CP}$, jumlah momen resultan aerodinamika bernilai nol:
 
+<div>
 $$
 M_{\text{CP}} = 0
 $$
+</div>
 
 #### Karakteristik Utama $\text{CP}$
 
@@ -27,17 +29,21 @@ Karena posisi $\text{CP}$ terus berpindah seiring perubahan sudut serang, peranc
 
 **Definisi:** Pusat Aerodinamika (*Aerodynamic Center*) adalah titik lokasi pada profil airfoil tempat koefisien momen angguk (*pitching moment coefficient*, $C_{m,\text{ac}}$) bernilai konstan terhadap perubahan sudut serang pada rentang aliran linear:
 
+<div>
 $$
 \frac{d C_m}{d \alpha} = 0 \quad \text{atau} \quad \frac{d M_{\text{ac}}}{d \alpha} = 0
 $$
+</div>
 
 #### Karakteristik dan Lokasi $\text{AC}$
 
 Berdasarkan teori airfoil tipis (*thin airfoil theory*) untuk aliran subsonik inkompresibel, posisi $\text{AC}$ terletak pada jarak sekitar $25\text{\%}$ panjang kord (*quarter-chord point*) diukur dari tepi depan (*leading edge*):
 
+<div>
 $$
 x_{\text{ac}} \approx 0{,}25c
 $$
+</div>
 
 Dengan menetapkan $\text{AC}$ sebagai titik acuan, analisis aerodinamika sayap disederhanakan menjadi dua komponen terpisah:
 
@@ -70,9 +76,11 @@ Permukaan ekor horizontal dirancang menghasilkan **gaya dorong ke bawah (*tail d
 - **Pusat Massa ($\text{CG}$):** Titik tangkap gaya berat ($W$) mengarah ke bawah di depan $\text{AC}$.
 - **Ekor Horizontal:** Menghasilkan gaya angkat negatif ke bawah untuk menyeimbangkan momen angguk dan menjaga kesetimbangan rotasi:
 
+<div>
 $$
 M_{\text{CG}} = L \cdot (x_{\text{cg}} - x_{\text{ac}}) + M_{\text{ac}} + L_{\text{tail}} \cdot l_t = 0
 $$
+</div>
 
 Keterangan variabel:
 

@@ -40,9 +40,11 @@ Sebaliknya, LTD adalah proses pelemahan koneksi saraf. Jika sebuah jalur saraf j
 
 Dalam matematika biologi, kekuatan sinapsis ($W$) dapat digambarkan secara sederhana sebagai fungsi dari frekuensi penggunaan ($f$):
 
+<div>
 $$
 \Delta W \propto f(A, B)
 $$
+</div>
 
 Artinya, perubahan kekuatan ($\Delta W$) berbanding lurus dengan aktivitas sinkron antara neuron $A$ dan neuron $B$.
 

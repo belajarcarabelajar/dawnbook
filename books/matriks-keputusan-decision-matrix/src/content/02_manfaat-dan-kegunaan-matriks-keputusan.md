@@ -30,9 +30,11 @@ Banyak orang merasa kesal ketika keputusan penting diambil secara mendadak tanpa
 
 Daya tarik utama dari matriks keputusan adalah kemampuannya melakukan analisis terhadap banyak variabel secara bersamaan. Secara matematis, proses ini bertujuan mengoptimalkan fungsi dari beberapa variabel sekaligus:
 
+<div>
 $$
 \text{Total Skor} = \sum_{i=1}^{n} (W_i \times S_i)
 $$
+</div>
 
 Keterangan:
 

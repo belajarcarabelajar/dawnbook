@@ -65,15 +65,19 @@ Mari kita lihat perbedaan antara kebijakan harga tunggal dengan diskriminasi har
 **Persamaan Profit Maksimal pada Diskriminasi Harga Tingkat Ketiga:**  
 Perusahaan akan mengalokasikan output sehingga Pendapatan Marginal $\text{MR}$ di setiap pasar sama dengan Biaya Marginal $\text{MC}$ keseluruhan:
 
+<div>
 $$
 \text{MR}_1 = \text{MR}_2 = \text{MC}
 $$
+</div>
 
 Pasar dengan elastisitas $\epsilon$ lebih rendah akan dikenakan harga lebih tinggi sesuai aturan *Inverse Elasticity Rule*:
 
+<div>
 $$
 \frac{P - \text{MC}}{P} = \frac{1}{|\epsilon|}
 $$
+</div>
 
 ## 5. Penerapan di Dunia Nyata
 

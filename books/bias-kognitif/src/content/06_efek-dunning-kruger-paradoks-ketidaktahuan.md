@@ -25,9 +25,11 @@ Orang yang tidak kompeten sering kali kekurangan dua hal sekaligus:
 
 Untuk memahami Dunning-Kruger Effect, bayangkan sebuah grafik dengan **Kepercayaan Diri** (Confidence) di sumbu $y$ dan **Kompetensi** (Knowledge/Experience) di sumbu $x$.
 
+<div>
 $$
 \text{Kepercayaan Diri} = f(\text{Kompetensi})
 $$
+</div>
 
 Dalam gambaran populer, perjalanan ini sering digambarkan dalam empat tahap:
 

@@ -89,9 +89,11 @@ Jika kamu harus memilih tiga kata saja dari daftar di atas untuk menggambarkan d
 
 Mengetahui kekuatan saja tidak cukup. Kunci dari kesejahteraan adalah penerapan nyata. Gagasan ini bisa digambarkan dengan rumus sederhana berikut sebagai ilustrasi:
 
+<div>
 $$
 \text{Kepuasan} \approx \sum (\text{Kekuatan} \times \text{Penggunaan dalam Pelayanan})
 $$
+</div>
 
 Artinya, kebahagiaan muncul ketika kita menggunakan kekuatan kita untuk melayani sesuatu yang lebih besar dari diri kita sendiri.
 

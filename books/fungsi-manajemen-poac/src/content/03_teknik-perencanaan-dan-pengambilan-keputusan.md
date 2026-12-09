@@ -43,7 +43,12 @@ Mengambil keputusan adalah tugas inti seorang manajer. Keputusan yang baik didas
 1. **Identifikasi Masalah:** Menemukan akar permasalahan yang sebenarnya di balik gejala yang tampak di permukaan.
 2. **Menentukan Kriteria Keputusan:** Menetapkan faktor-faktor penting yang memengaruhi hasil, seperti biaya, standar kualitas, serta waktu pengerjaan.
 3. **Pembobotan Kriteria:** Menilai tingkat kepentingan masing-masing faktor karena tidak semua hal memiliki prioritas yang setara. Di sini, manajer dapat menggunakan rumus matematis:
-   $$\text{Total Skor} = \sum_{i=1}^{n} (\text{Bobot}_i \times \text{Nilai}_i)$$
+
+   <div>
+   $$
+   \text{Total Skor} = \sum_{i=1}^{n} (\text{Bobot}_i \times \text{Nilai}_i)
+   $$
+   </div>
 
 4. **Menyusun Alternatif Pilihan:** Merumuskan berbagai opsi solusi yang layak dicoba.
 5. **Menganalisis Pilihan:** Menguji dan menilai setiap alternatif secara objektif menggunakan kriteria yang sudah disepakati.
@@ -73,7 +78,12 @@ Dunia nyata jauh lebih kompleks daripada model matematika. Manajer sering kali h
 - **Bounded Rationality (Rasionalitas Terbatas):** Gagasan dari Herbert Simon yang menjelaskan bahwa keterbatasan waktu dan kemampuan berpikir membuat manusia cenderung memilih opsi yang dirasa cukup memuaskan (*satisficing*) dan jarang menghasilkan keputusan yang benar-benar optimal.
 - **Intuisi yang Terdidik:** Kemampuan ini melampaui tebakan biasa karena bersumber dari pengenalan pola bawah sadar yang terbentuk lewat pengalaman bertahun-tahun di lapangan.
 - **Analisis Probabilitas:** Pemanfaatan data statistik untuk mengukur dan memperkirakan risiko. Salah satu caranya adalah menghitung nilai harapan atau $\text{EV}$ (*Expected Value*) dengan rumus:
-   $$\text{EV} = \sum (\text{Probabilitas} \times \text{Hasil})$$
+
+   <div>
+   $$
+   \text{EV} = \sum (\text{Probabilitas} \times \text{Hasil})
+   $$
+   </div>
 
 Sebagai contoh, keputusan cepat yang diambil di bawah tekanan waktu dengan data terbatas menunjukkan penerapan rasionalitas terbatas ini dalam situasi nyata.
 

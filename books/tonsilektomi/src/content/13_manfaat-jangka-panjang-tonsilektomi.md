@@ -34,9 +34,11 @@ Pada anak-anak, tidur yang lebih tenang membawa dampak yang sangat terasa:
 
 Kualitas hidup adalah parameter luas yang mencakup kesejahteraan fisik, emosional, dan sosial. Secara sederhana, kita bisa menggambarkannya sebagai ilustrasi berikut:
 
+<div>
 $$
 \text{QoL} (\text{Quality of Life}) = \sum (\text{Kesehatan Fisik} + \text{Kesehatan Mental} + \text{Fungsi Sosial})
 $$
+</div>
 
 Pemulihan pernapasan dan infeksi ini pada akhirnya mendongkrak kesejahteraan hidup secara menyeluruh. Perubahannya dapat dirasakan langsung pada beberapa aspek berikut:
 - **Nafsu Makan Kembali:** Amandel yang membengkak sering menimbulkan sulit menelan (disfagia) pada anak-anak. Ketika hambatan ini hilang, mereka bisa makan dengan lebih nyaman, membantu berat badan tumbuh ke angka ideal.

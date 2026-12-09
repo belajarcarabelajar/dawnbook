@@ -14,9 +14,11 @@ Sesuai namanya, Tahap Bulan Madu adalah periode awal setelah seseorang tiba di l
 
 Secara psikologis, otak kita sedang melepaskan lebih banyak dopamin, zat kimia otak yang berkaitan dengan rasa senang, karena banyaknya rangsangan baru (*novelty*). Dalam matematika sederhana, kita bisa menggambarkan kondisi mental pada fase ini sebagai berikut:
 
+<div>
 $$
 \text{Tingkat Kepuasan} = \frac{\text{Ekspektasi Tinggi} + \text{Stimulasi Baru}}{\text{Kesadaran Realitas}}
 $$
+</div>
 
 Selama pembaginya (kesadaran akan realitas sehari-hari) masih rendah, maka tingkat kepuasan akan tetap tinggi.
 

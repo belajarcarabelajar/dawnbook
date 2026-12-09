@@ -27,9 +27,11 @@ Dua fungsi ini sering disebut sebagai "si kembar" dalam manajemen. Hubungan erat
 
 Secara matematis, efektivitas manajemen ($E$) dapat digambarkan sebagai fungsi dari keselarasan antara target ($T$) dan realisasi ($R$):
 
+<div>
 $$
-E = \frac{R}{T} \times 100 \text{\%}
+E = \frac{R}{T} \times 100 \%
 $$
+</div>
 
 Dalam hal ini, $T$ berasal dari *Planning* dan $R$ didapatkan melalui *Controlling*.
 

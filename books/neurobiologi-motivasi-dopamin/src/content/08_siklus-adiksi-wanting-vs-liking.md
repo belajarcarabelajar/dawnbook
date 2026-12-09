@@ -48,9 +48,11 @@ Di sisi lain, karena otak terpapar terus-menerus, ia melakukan proteksi diri den
 
 **Sebagai ilustrasi sederhana, hubungan ini bisa diibaratkan seperti berikut:**
 
+<div>
 $$
 \text{Kepuasan} = \text{Liking} - \text{Wanting}
 $$
+</div>
 
 Jika nilai *Wanting* jauh melampaui *Liking*, yang tersisa hanyalah **dorongan obsesif tanpa kepuasan**.
 

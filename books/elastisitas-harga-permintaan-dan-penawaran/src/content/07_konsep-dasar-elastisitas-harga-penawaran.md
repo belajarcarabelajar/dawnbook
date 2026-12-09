@@ -22,9 +22,11 @@ Ini adalah faktor utama dalam elastisitas penawaran.
 ## Logika Matematika Sederhana
 Meskipun detail perhitungan akan dibahas di bagian selanjutnya, secara konsep, koefisien elastisitas penawaran ($E_s$) dirumuskan sebagai:
 
+<div>
 $$
-E_s = \frac{\text{\%} \text{ Perubahan Jumlah Barang yang Ditawarkan}}{\text{\%} \text{ Perubahan Harga}}
+E_s = \frac{\% \text{ Perubahan Jumlah Barang yang Ditawarkan}}{\% \text{ Perubahan Harga}}
 $$
+</div>
 
 Karena arah perubahan harga dan jumlah barang yang ditawarkan searah (keduanya naik atau keduanya turun), maka nilai $E_s$ akan selalu **positif**.
 - Jika $E_s > 1$: Penawaran sangat responsif (Elastis).

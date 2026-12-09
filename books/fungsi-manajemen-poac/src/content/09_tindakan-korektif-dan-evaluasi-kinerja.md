@@ -12,9 +12,11 @@ Evaluasi kinerja adalah proses sistematis untuk menilai sejauh mana hasil kerja 
 
 Dalam proses evaluasi, kita menggunakan konsep varians. Secara matematis, varians dirumuskan sebagai:
 
+<div>
 $$
 V = A - S
 $$
+</div>
 
 Dalam rumus tersebut, $V$ melambangkan varians atau penyimpangan, $A$ merupakan *actual result* (hasil aktual), dan $S$ adalah *standard* (target atau rencana).
 

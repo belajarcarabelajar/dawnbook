@@ -56,9 +56,11 @@ Perpindahan dari media tradisional (seperti baliho atau TV) ke digital didorong 
 
 Secara sederhana, efisiensi iklan dapat dihitung dengan rumus:
 
+<div>
 $$
-\text{ROI} = \frac{\text{Laba Bersih dari Iklan}}{\text{Biaya Iklan}} \times 100\text{\%}
+\text{ROI} = \frac{\text{Laba Bersih dari Iklan}}{\text{Biaya Iklan}} \times 100\%
 $$
+</div>
 
 Dalam iklan tradisional, variabel "Laba Bersih dari Iklan" sering kali menjadi tebak-tebakan. Namun, dalam iklan digital, setiap sen yang dihabiskan dapat dilacak jejaknya.
 

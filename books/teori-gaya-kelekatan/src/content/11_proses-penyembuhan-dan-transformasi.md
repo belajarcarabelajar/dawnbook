@@ -33,9 +33,11 @@ Sebagai contoh, seseorang dengan gaya cemas kerap membatin: *"Jika aku tidak ter
 
 Gunakan pendekatan berbasis bukti untuk menantang pikiran-pikiran ini. Kamu bisa membayangkannya sebagai sebuah persamaan logika sederhana:
 
+<div>
 $$
 \text{Pikiran Otomatis} + \text{Kesadaran Diri} = \text{Narasi Baru}
 $$
+</div>
 
 Contoh penerapannya dalam kehidupan sehari-hari:
 

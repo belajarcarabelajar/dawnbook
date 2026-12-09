@@ -14,9 +14,11 @@ Bayangkan sebuah kue di atas meja. Apakah kita hanya bisa memperebutkan potongan
 - **Jumlah Tetap:** Jika kita menjumlahkan semua *payoff* (hasil) dari para pemain, hasilnya akan selalu nol (atau konstanta tertentu).
 - **Matematika Zero-Sum:** Jika ada dua pemain, $P_1$ dan $P_2$, dengan hasil masing-masing $x$ dan $y$, persamaannya adalah:
 
+  <div>
   $$
   x + y = 0
   $$
+  </div>
 
   Artinya, jika Pemain 1 menang 10 poin ($x = 10$), Pemain 2 harus kalah 10 poin ($y = -10$).
 
@@ -39,9 +41,11 @@ Bayangkan sebuah kue ulang tahun. Jika kamu mengambil potongan yang lebih besar,
 - **Interdependensi:** Hasil yang diperoleh pihak lain tidak selalu berarti kamu kehilangan sesuatu. Terkadang, langkah yang menguntungkan satu pihak juga bisa menguntungkan kamu.
 - **Matematika Non-Zero-Sum:**
 
+  <div>
   $$
   x + y \neq 0
   $$
+  </div>
 
 ### Jenis-Jenis Non-Zero-Sum
 

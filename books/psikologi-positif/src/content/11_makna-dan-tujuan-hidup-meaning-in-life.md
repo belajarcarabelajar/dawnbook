@@ -36,9 +36,11 @@ Para psikolog umumnya membagi makna hidup ke dalam tiga komponen utama yang dapa
 
 Secara konseptual, kita bisa merumuskannya dalam bentuk persamaan berikut:
 
+<div>
 $$
 \text{Meaning} = (\text{Coherence} \times \text{Purpose}) + \text{Significance}
 $$
+</div>
 
 ### 3. Menemukan Tujuan yang Lebih Besar dari Diri Sendiri (Self-Transcendence)
 

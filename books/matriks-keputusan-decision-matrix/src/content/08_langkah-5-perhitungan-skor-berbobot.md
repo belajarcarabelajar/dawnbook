@@ -16,9 +16,11 @@ Kalkulasi ini menggunakan operasi perkalian dasar dan penjumlahan sederhana.
 
 Untuk satu kriteria pada satu alternatif:
 
+<div>
 $$
 \text{WS} = S \times W
 $$
+</div>
 
 Keterangan:
 - $\text{WS}$ mewakili *Weighted Score* (Skor Berbobot).
@@ -27,9 +29,11 @@ Keterangan:
 
 Untuk mendapatkan **Total Skor** dari sebuah alternatif, jumlahkan seluruh skor berbobot dari setiap kriteria yang ada:
 
+<div>
 $$
 \text{Total Score} = \sum_{i=1}^{n} (S_i \times W_i)
 $$
+</div>
 
 ### 3. Panduan Langkah Demi Langkah Kalkulasi
 

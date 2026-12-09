@@ -8,9 +8,11 @@ Perbedaan tersebut mencerminkan salah satu parameter penting dalam desain aerodi
 
 Secara fundamental, *Aspect Ratio* ($\text{AR}$) merupakan perbandingan antara bentang sayap (*wingspan*) dengan lebar rata-rata kord sayap. Karena sayap pesawat pada umumnya meruncing (*tapered*) serta menyapu ke belakang (*swept*), perumusan standar $\text{AR}$ didefinisikan sebagai:
 
+<div>
 $$
 \text{AR} = \frac{b^2}{S}
 $$
+</div>
 
 Keterangan parameter:
 
@@ -29,9 +31,11 @@ Dalam analisis efisiensi bahan bakar, parameter hambatan yang menjadi perhatian 
 
 Hubungan matematis antara $\text{AR}$ dan koefisien gaya hambat induksi dinyatakan melalui persamaan:
 
+<div>
 $$
 C_{D,i} = \frac{C_L^2}{\pi \cdot \text{AR} \cdot e}
 $$
+</div>
 
 Keterangan parameter:
 
@@ -84,16 +88,28 @@ Sebaliknya, pesawat tempur dirancang dengan $\text{AR}$ rendah (berkisar antara 
 Bandingkan dua konfigurasi sayap dengan luas referensi yang identik ($S = 100\text{ m}^2$):
 
 1. **Konfigurasi A (Bentang Pendek / Kord Lebar):** Bentang sayap $b = 20\text{ m}$.
-   $$\text{AR}_A = \frac{20^2}{100} = 4$$
+
+   <div>
+   $$
+   \text{AR}_A = \frac{20^2}{100} = 4
+   $$
+   </div>
 
 2. **Konfigurasi B (Bentang Panjang / Ramping):** Bentang sayap $b = 40\text{ m}$.
-   $$\text{AR}_B = \frac{40^2}{100} = 16$$
+
+   <div>
+   $$
+   \text{AR}_B = \frac{40^2}{100} = 16
+   $$
+   </div>
 
 Dengan asumsi kedua pesawat beroperasi pada koefisien gaya angkat yang sama ($C_L$) dan faktor efisiensi Oswald identik ($e$), rasio koefisien *induced drag* adalah:
 
+<div>
 $$
 \frac{C_{D,i,B}}{C_{D,i,A}} = \frac{\text{AR}_A}{\text{AR}_B} = \frac{4}{16} = \frac{1}{4} = 0{,}25
 $$
+</div>
 
 Konfigurasi B menghasilkan gaya hambat induksi empat kali lebih kecil (pengurangan sebesar $75\text{\%}$) dibandingkan Konfigurasi A. Hal ini menjelaskan arah evolusi desain pesawat modern yang terus mendorong peningkatan nilai *Aspect Ratio*.
 

@@ -58,9 +58,11 @@ Secara matematis, algoritma menghitung kemungkinan seorang pengguna melakukan ko
 
 Misalkan $P(C|B)$ adalah probabilitas konversi ($C$) mengingat perilaku pengguna tertentu ($B$). Algoritma bekerja untuk memaksimalkan nilai ini:
 
+<div>
 $$
 P(C|B) = \frac{P(B|C) \cdot P(C)}{P(B)}
 $$
+</div>
 
 Keterangan:
 

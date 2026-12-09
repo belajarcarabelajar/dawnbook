@@ -66,9 +66,11 @@ flowchart TD
 
 Dalam kondisi ideal, kecepatan gerakan mata harus persis sama dengan kecepatan gerakan kepala, tetapi dalam arah yang berlawanan. Rasio ini disebut sebagai **Gain**.
 
+<div>
 $$
 \text{Gain} = \frac{\text{Kecepatan Gerakan Mata}}{\text{Kecepatan Gerakan Kepala}}
 $$
+</div>
 
 - $\text{Gain}$ yang sempurna bernilai $-1$ (atau $1$ dalam nilai mutlak).
 - Jika nilai mutlak $\text{Gain} < 1$, mata tertinggal dari gerakan kepala, dan kita akan mengalami pandangan buram dan dunia yang tampak bergoyang (*oscillopsia*).

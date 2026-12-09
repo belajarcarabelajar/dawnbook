@@ -47,9 +47,11 @@ Ketiga hal itu membuat penawaran chip dalam jangka pendek sangat **inelastis**, 
 ### Contoh Penghitungan Sederhana
 Meskipun fokus kita pada faktor penentu, mari kita lihat bagaimana ini terlihat dalam angka. Misalkan harga sebuah produk naik dari Rp10.000 menjadi Rp12.000 ($\Delta P = 20 \text{\%}$), dan karena produsen memiliki stok di gudang yang banyak, mereka meningkatkan jumlah penawaran dari 1.000 unit menjadi 1.500 unit ($\Delta Q_s = 50 \text{\%}$).
 
+<div>
 $$
-\text{E}_s = \frac{\text{\%} \Delta Q_s}{\text{\%} \Delta P} = \frac{50 \text{\%}}{20 \text{\%}} = 2{,}5
+\text{E}_s = \frac{\% \Delta Q_s}{\% \Delta P} = \frac{50 \%}{20 \%} = 2{,}5
 $$
+</div>
 
 Karena $\text{E}_s > 1$, maka penawaran barang tersebut dikategorikan sebagai **Elastis**, kemungkinan besar karena didukung oleh faktor stok barang atau kapasitas yang masih longgar.
 **Catatan Penting:** Memahami faktor-faktor ini membantu manajer perusahaan untuk merencanakan strategi produksi dan membantu pemerintah dalam memprediksi bagaimana pasar akan bereaksi terhadap kebijakan tertentu, seperti pajak atau subsidi. Jika penawaran suatu barang inelastis, pemberian subsidi mungkin hanya akan menguntungkan produsen secara finansial tanpa banyak menambah jumlah barang di pasar.

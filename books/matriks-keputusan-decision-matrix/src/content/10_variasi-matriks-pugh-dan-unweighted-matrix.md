@@ -14,9 +14,11 @@ Bayangkan kamu sedang memilih menu makan siang kantor untuk tim. Kriteria yang d
 
 **Rumus Matematisnya:**
 
+<div>
 $$
 \text{Total Skor} = \sum_{i=1}^{n} \text{Skor}_{i}
 $$
+</div>
 
 *Dengan $n$ adalah jumlah kriteria.*
 

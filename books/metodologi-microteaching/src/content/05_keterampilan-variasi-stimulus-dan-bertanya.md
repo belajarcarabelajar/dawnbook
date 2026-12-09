@@ -52,9 +52,11 @@ Josef Albers menulis dalam *Interaction of Color* (1963) bahwa mengajar yang bai
 
 Gunakan taksonomi Bloom revisi untuk memicu berpikir kritis. Mulailah dari level ingatan (C1), lalu naikkan ke level analisis (C4), evaluasi (C5), hingga mencipta (C6).
 
+<div>
 $$
 \text{Kualitas Pembelajaran} \approx \sum_{n=1}^{i} \frac{\text{Kualitas Pertanyaan}}{\text{Jumlah Jawaban Ya/Tidak}}
 $$
+</div>
 
 ### Teknik Bertanya Dasar
 

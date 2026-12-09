@@ -7,9 +7,11 @@ Dalam ekonomi, **Elastisitas** adalah ukuran derajat kepekaan (respons) suatu va
 > **Inti Konsep:** Elastisitas menjawab pertanyaan "Seberapa sensitif konsumen atau produsen terhadap perubahan harga atau faktor lainnya di pasar?"
 Secara matematis, kita melihatnya sebagai perbandingan perubahan persentase:
 
+<div>
 $$
-\text{Elastisitas} = \frac{\text{\%} \text{ Perubahan Variabel Terikat (Respons)}}{\text{\%} \text{ Perubahan Variabel Bebas (Stimulus)}}
+\text{Elastisitas} = \frac{\% \text{ Perubahan Variabel Terikat (Respons)}}{\% \text{ Perubahan Variabel Bebas (Stimulus)}}
 $$
+</div>
 
 ### Mengapa Menggunakan Persentase?
 Ukurannya memakai persentase agar hal yang berbeda bisa dibandingkan. Misalnya, kita bisa membandingkan bagaimana kenaikan harga mobil sebesar 10% (jutaan rupiah) memengaruhi permintaan dibandingkan dengan kenaikan harga permen sebesar 10% (ratusan rupiah).

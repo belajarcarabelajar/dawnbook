@@ -14,9 +14,11 @@ Dalam upaya mengejar laba, perusahaan dipaksa untuk menekan biaya produksi seren
 
 Secara matematis, perusahaan berusaha memaksimalkan fungsi keuntungan:
 
+<div>
 $$
 \pi = \text{TR} - \text{TC}
 $$
+</div>
 
 Dengan:
 
@@ -62,9 +64,11 @@ Dalam pasar bebas, harga bertindak sebagai sinyal:
 
 Secara teoretis, dalam kondisi persaingan sempurna, efisiensi alokatif tercapai ketika:
 
+<div>
 $$
 P = \text{MC}
 $$
+</div>
 
 Artinya, **Harga ($P$)** yang dibayar konsumen sama dengan **Biaya Marjinal ($\text{MC}$)** untuk memproduksi unit terakhir barang tersebut. Ini adalah titik tempat kesejahteraan sosial maksimal tercapai secara alami.
 

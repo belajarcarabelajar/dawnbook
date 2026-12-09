@@ -31,9 +31,11 @@ Pada titik ini, individu biasanya menunjukkan perubahan perilaku dan mental yang
 
 Secara psikologis, adaptasi dapat digambarkan dengan model efisiensi energi. Pada awal kedatangan, input energi mental yang kamu keluarkan sangat besar tetapi output fungsionalnya kecil. Di tahap ini, rumusnya berbalik:
 
+<div>
 $$
 \text{E}_{\text{fisiensi}} = \frac{\text{Output (Fungsi Sosial)}}{\text{Input (Usaha Mental)}}
 $$
+</div>
 
 Pada Fase Adaptasi, nilai $\text{Input}$ menjadi sangat kecil karena tindakan sosial telah menjadi **otomatisasi psikologis**, sehingga $\text{E}_{\text{fisiensi}}$ mencapai titik tertingginya.
 

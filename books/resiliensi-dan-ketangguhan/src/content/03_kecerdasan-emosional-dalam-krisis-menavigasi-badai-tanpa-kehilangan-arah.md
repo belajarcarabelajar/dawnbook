@@ -14,9 +14,11 @@ Dalam situasi krisis, amigdala sering kali mengambil alih kendali sebelum bagian
 
 Sebagai ilustrasi sederhana, hubungan antara intensitas emosi dan kapasitas berpikir rasional bisa digambarkan sebagai berikut:
 
+<div>
 $$
 \text{Kapasitas Rasional} \approx \frac{1}{\text{Intensitas Emosi}}
 $$
+</div>
 
 Artinya, semakin tinggi emosimu (marah, takut, panik), semakin kecil ruang yang tersisa untuk logika.
 

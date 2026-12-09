@@ -38,9 +38,11 @@ flowchart LR
 
 Jika kita melihatnya secara matematis, beban emosional kita ($E$) merupakan hasil dari persepsi kita terhadap beban ($P$) dibagi dengan sumber daya yang kita yakini kita miliki ($S$):
 
+<div>
 $$
 E = \frac{P}{S}
 $$
+</div>
 
 Dalam kondisi stres, distorsi kognitif membuat $P$ (persepsi beban) terlihat sangat besar, sementara $S$ (sumber daya) terlihat sangat kecil. Restrukturisasi kognitif membantu kita menyeimbangkan persamaan ini dengan data yang nyata.
 
@@ -115,9 +117,11 @@ Gunakan format tabel *thought records* berikut untuk berlatih secara mandiri saa
 
 1. **Analisis Probabilitas:** Menggunakan logika untuk menilai situasi. Jika total kejadian adalah $n$ dan kegagalan adalah $f$, maka rasio kegagalan terhadap total kejadian adalah:
 
+<div>
 $$
 \lim_{n \to \infty} \frac{f}{n} \approx 0
 $$
+</div>
 
 *Artinya, satu kesalahan dari ribuan baris kode yang benar tidak menentukan profesionalisme kamu secara keseluruhan.*
 

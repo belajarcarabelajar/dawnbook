@@ -5,9 +5,11 @@ Dalam bagian ini, kita akan membahas dua metode utama untuk menghitung elastisit
 Sebelum masuk ke rumus teknis, kita perlu memahami apa yang sedang kita cari. Hasil dari penghitungan elastisitas disebut sebagai **Koefisien Elastisitas ($E_d$)**. Angka ini memberi tahu kita seberapa besar persentase perubahan jumlah permintaan jika harga berubah sebesar 1\%.
 Secara umum, rumusnya adalah:
 
+<div>
 $$
-E_d = \frac{\text{\%} \Delta Q_d}{\text{\%} \Delta P}
+E_d = \frac{\% \Delta Q_d}{\% \Delta P}
 $$
+</div>
 
 **Keterangan:**
 - $\text{\%} \Delta Q_d$: Persentase perubahan jumlah barang yang diminta.
@@ -17,9 +19,11 @@ $$
 Metode ini digunakan untuk menghitung elastisitas pada satu titik tertentu pada kurva permintaan. Metode ini berguna jika perubahan harga yang terjadi relatif kecil atau jika kita memiliki data harga awal dan jumlah awal yang spesifik.
 ### Rumus Elastisitas Titik
 
+<div>
 $$
 E_d = \frac{\Delta Q}{\Delta P} \times \frac{P}{Q}
 $$
+</div>
 
 Keterangan:
 - $\Delta Q = Q_2 - Q_1$ (Perubahan jumlah permintaan)
@@ -44,9 +48,11 @@ Keterangan:
   $$
   </div>
 
+   <div>
    $$
    E_d = \frac{-20}{2.000} \times \frac{20.000}{100} = -0{,}01 \times 200 = -2
    $$
+   </div>
 
 Nilai mutlak $E_d = 2$.
 ## 3. Metode Nilai Tengah (Midpoint Method)
@@ -55,17 +61,23 @@ Metode elastisitas titik punya satu masalah utama. Hasilnya bisa berbeda tergant
 Untuk menghindari kebingungan ini, para ekonom menggunakan **Metode Nilai Tengah**. Metode ini menghitung persentase perubahan berdasarkan rata-rata (nilai tengah) dari titik awal dan akhir.
 ### Rumus Nilai Tengah
 
+<div>
 $$
-\text{\%} \Delta Q = \frac{Q_2 - Q_1}{(Q_1 + Q_2) / 2} \times 100 \text{\%}
+\% \Delta Q = \frac{Q_2 - Q_1}{(Q_1 + Q_2) / 2} \times 100 \%
 $$
+</div>
 
+<div>
 $$
-\text{\%} \Delta P = \frac{P_2 - P_1}{(P_1 + P_2) / 2} \times 100 \text{\%}
+\% \Delta P = \frac{P_2 - P_1}{(P_1 + P_2) / 2} \times 100 \%
 $$
+</div>
 
+<div>
 $$
 E_d = \frac{\frac{Q_2 - Q_1}{(Q_1 + Q_2) / 2}}{\frac{P_2 - P_1}{(P_1 + P_2) / 2}}
 $$
+</div>
 
 ### Langkah-langkah Penghitungan Nilai Tengah
 1. **Hitung perubahan jumlah ($Q_2 - Q_1$)** dan bagi dengan **rata-rata jumlah** [$(Q_1 + Q_2) / 2$].
@@ -75,17 +87,23 @@ $$
 - **Rata-rata $Q$:** $(100 + 80) / 2 = 90$
 - **Rata-rata $P$:** $(20.000 + 22.000) / 2 = 21.000$
 
+<div>
 $$
-\text{\%} \Delta Q = \frac{80 - 100}{90} = \frac{-20}{90} \approx -0{,}222
+\% \Delta Q = \frac{80 - 100}{90} = \frac{-20}{90} \approx -0{,}222
 $$
+</div>
 
+<div>
 $$
-\text{\%} \Delta P = \frac{22.000 - 20.000}{21.000} = \frac{2.000}{21.000} \approx 0{,}095
+\% \Delta P = \frac{22.000 - 20.000}{21.000} = \frac{2.000}{21.000} \approx 0{,}095
 $$
+</div>
 
+<div>
 $$
 E_d = \frac{-0{,}222}{0{,}095} \approx -2{,}33
 $$
+</div>
 
 Nilai mutlak $E_d = 2{,}33$.
 ## Strategi Penetapan Harga

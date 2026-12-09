@@ -22,9 +22,11 @@ Prinsip Bernoulli untuk aliran fluida tak termampatkan (*incompressible*) dan ta
 
 Secara matematis, hubungan kekekalan energi mekanik aliran dinyatakan dalam Persamaan Bernoulli:
 
+<div>
 $$
 P + \frac{1}{2} \rho v^2 = \text{konstan}
 $$
+</div>
 
 Keterangan parameter:
 
@@ -44,9 +46,11 @@ Hukum Ketiga Newton menyatakan bahwa setiap aksi gaya menghasilkan reaksi gaya y
 
 Untuk menguantifikasi besaran gaya angkat yang dihasilkan oleh suatu sistem aerodinamika, perancang menggunakan persamaan aerodinamika standar:
 
+<div>
 $$
 L = \frac{1}{2} \rho v^2 S C_L
 $$
+</div>
 
 Keterangan variabel:
 

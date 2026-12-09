@@ -8,9 +8,11 @@ Perilaku fluida pada kecepatan tinggi dapat dianalogikan dengan interaksi mekani
 
 Parameter fundamental dalam analisis aliran kecepatan tinggi adalah **Angka Mach** ($M$), yaitu rasio tanpa dimensi antara kecepatan gerak relatif fluida ($v$) terhadap kecepatan suara lokal ($a$) pada medium tersebut:
 
+<div>
 $$
 M = \frac{v}{a}
 $$
+</div>
 
 Kecepatan suara lokal di atmosfer sangat bergantung pada temperatur termodinamika absolut ($T$), yang dirumuskan melalui hubungan gas ideal $a = \sqrt{\gamma R T}$, dengan $\gamma$ adalah rasio kalor jenis ($\gamma = 1{,}4$ untuk udara) dan $R$ adalah konstanta gas spesifik. Oleh karena temperatur atmosfer menurun seiring bertambahnya ketinggian pada lapisan troposfer, kecepatan suara lokal juga menurun pada elevasi jelajah yang lebih tinggi.
 
@@ -47,9 +49,11 @@ Pada awal era pengembangan pesawat jet tempur dan komersial, peningkatan hambata
 
 Koefisien gaya hambat total pada rezim transonik dirumuskan sebagai:
 
+<div>
 $$
 C_d = C_{d,0} + C_{d,i} + \Delta C_{d,\text{wave}}
 $$
+</div>
 
 Dengan:
 - $C_{d,0}$ adalah koefisien hambat parasitik (gesekan permukaan dan bentuk).
@@ -84,15 +88,19 @@ Prinsip fisika di balik sayap sapu didasarkan pada konsep bahwa respons aerodina
 
 Dengan memberikan sudut sapuan $\Lambda$, angka Mach efektif ($M_{\text{eff}}$) yang dirasakan langsung oleh profil sayap berkurang menjadi:
 
+<div>
 $$
 M_{\text{eff}} = M_\infty \cos(\Lambda)
 $$
+</div>
 
 Sebagai ilustrasi kuantitatif, tinjau pesawat jet yang terbang pada kecepatan jelajah $M_\infty = 0{,}80$ dengan sudut sapuan sayap $\Lambda = 30^\circ$:
 
+<div>
 $$
 M_{\text{eff}} = 0{,}80 \cdot \cos(30^\circ) \approx 0{,}80 \cdot 0{,}8660 = 0{,}6928
 $$
+</div>
 
 Meskipun pesawat secara keseluruhan melaju pada $M_\infty = 0{,}80$ (sudah berada di dalam rezim transonik), penampang sayap secara aerodinamis hanya merasakan aliran udara efektif sebesar $M_{\text{eff}} \approx 0{,}69$, yang berada di dalam domain subsonik dan kemungkinan besar di bawah $M_{\text{crit}}$. Strategi ini menjadi fondasi rekayasa bagi hampir seluruh pesawat angkut jet komersial dan militer modern.
 

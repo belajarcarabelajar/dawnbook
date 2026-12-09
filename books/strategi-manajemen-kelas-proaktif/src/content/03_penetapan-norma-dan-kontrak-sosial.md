@@ -35,9 +35,11 @@ Kumpulkan semua ide dan kelompokkan ke dalam tema besar. Biasanya, ide-ide siswa
 
 Nilai "Saling Menghormati" terlalu abstrak bagi beberapa siswa. Kita perlu menurunkannya menjadi perilaku yang bisa diamati. Gunakan rumus sederhana ini:
 
+<div>
 $$
 \text{Nilai} + \text{Tindakan} = \text{Norma}
 $$
+</div>
 
 **Contoh:**
 

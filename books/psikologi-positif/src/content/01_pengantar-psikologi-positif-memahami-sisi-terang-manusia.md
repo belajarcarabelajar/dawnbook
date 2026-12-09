@@ -38,9 +38,11 @@ Momentum perubahan terjadi ketika **Martin Seligman** menjabat sebagai Presiden 
 
 Dalam psikologi positif, kesehatan mental didefinisikan secara lebih dinamis daripada sekadar kondisi bebas dari gangguan mental. Kita bisa menggunakan skala numerik untuk memahaminya:
 
+<div>
 $$
 \text{Skala}: [-10] \dots \dots [-5] \dots \dots [0] \dots \dots [+5] \dots \dots [+10]
 $$
+</div>
 
 - **Penderitaan:** Berada di area negatif, tempat seseorang merasa hampa atau terjebak.
 - **Kondisi Netral ($0$):** Kondisi ketika seseorang tidak mengalami depresi medis, tetapi juga tidak merasakan semangat hidup, gairah, atau tujuan yang jelas.
@@ -78,9 +80,11 @@ Sebaliknya, dengan **pendekatan psikologi positif**, manajer memang tetap meninj
 
 Mempelajari psikologi positif adalah langkah awal untuk mengambil kendali atas kesejahteraanmu sendiri. Dengan memahami bahwa kebahagiaan dan ketangguhan bisa dilatih (seperti otot), kamu tidak lagi menjadi tawanan dari keadaan luar atau genetika semata.
 
+<div>
 $$
 \text{Kebahagiaan} \approx \text{Genetika} + \text{Lingkungan} + \text{Aktivitas Disengaja}
 $$
+</div>
 
 Meskipun kita tidak bisa mengubah faktor genetika dan terkadang sulit memengaruhi lingkungan sekitar, kita memiliki kendali atas **aktivitas yang disengaja** (cara berpikir dan bertindak) yang akan kita pelajari di bagian-bagian selanjutnya.
 

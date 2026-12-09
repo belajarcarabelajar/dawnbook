@@ -17,9 +17,11 @@ Saat kita berinteraksi secara positif dengan orang lain, otak kita melepaskan ho
 
 Studi ilmiah menunjukkan dampak nyata dari hubungan sosial terhadap angka harapan hidup:
 
+<div>
 $$
-\text{Peluang Kelangsungan Hidup} = +50\text{\%}
+\text{Peluang Kelangsungan Hidup} = +50\%
 $$
+</div>
 
 > **Insight Penting:** Hubungan sosial yang kuat meningkatkan peluang bertahan hidup hingga $50\text{\%}$. Efek kesehatan dari isolasi sosial secara medis diperkirakan setara dengan merokok $15$ batang sehari.
 

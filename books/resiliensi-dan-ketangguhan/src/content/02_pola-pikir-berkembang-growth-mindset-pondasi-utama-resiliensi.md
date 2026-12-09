@@ -42,9 +42,11 @@ Mengapa kita yakin otak bisa berubah? Jawabannya adalah **Neuroplastisitas**. Ot
 
 Ilustrasi berikut sederhana saja dan tidak mengikuti model ilmiah yang baku. Pertumbuhan kemampuan kita tidak selalu berjalan lurus (linear). Jika kita konsisten, ia bisa melonjak secara eksponensial. Jika $\text{P}$ adalah potensi dan $\text{t}$ adalah waktu dengan usaha yang tepat, maka:
 
+<div>
 $$
 \text{P}(\text{t}) = \text{P}_0 \cdot e^{\text{k}\text{t}}
 $$
+</div>
 
 Keterangan:
 

@@ -57,9 +57,11 @@ Ekuilibrasi berperan jadi wasit penengah asimilasi dan akomodasi.
 
 Ekuilibrasi menjaga keduanya tetap seimbang:
 
+<div>
 $$
 \text{Ekuilibrasi} \approx \frac{\text{Asimilasi}}{\text{Akomodasi}} \rightarrow \text{Keseimbangan Mental}
 $$
+</div>
 
 *Coba pikir, pernah ketemu orang yang keras kepala (kebanyakan asimilasi)? Atau orang yang plin-plan nggak punya prinsip (kebanyakan akomodasi)? Menurut kacamata Piaget, ekuilibrasi mereka sedang macet.*
 

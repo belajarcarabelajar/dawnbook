@@ -8,9 +8,11 @@ Konflik perancangan ini dijembatani oleh **perangkat penambah gaya angkat (*high
 
 Gaya angkat aerodinamika total ($L$) yang menopang bobot pesawat didefinisikan oleh persamaan:
 
+<div>
 $$
 L = \frac{1}{2} \rho v^2 S C_L
 $$
+</div>
 
 Keterangan parameter:
 - $\rho$ menyatakan densitas udara sekitar ($\text{kg/m}^3$).
@@ -20,9 +22,11 @@ Keterangan parameter:
 
 Dalam kondisi kesetimbangan terbang mendatar, gaya angkat harus menyeimbangkan berat total pesawat ($L = W$). Kecepatan minimum sebelum pesawat mengalami kehilangan gaya angkat mendadak (*stall speed*, $v_{\text{stall}}$) diturunkan secara langsung dari koefisien gaya angkat maksimum ($C_{L,\max}$):
 
+<div>
 $$
 v_{\text{stall}} = \sqrt{\frac{2W}{\rho S C_{L,\max}}}
 $$
+</div>
 
 Dari persamaan di atas terlihat jelas bahwa untuk memperkecil kecepatan pendaratan ($v_{\text{stall}}$ lebih rendah) tanpa mengubah berat pesawat ($W$), perancang harus memperbesar penyebut, yaitu meningkatkan koefisien gaya angkat maksimum ($C_{L,\max}$) dan/atau memperluas area permukaan efektif sayap ($S$).
 

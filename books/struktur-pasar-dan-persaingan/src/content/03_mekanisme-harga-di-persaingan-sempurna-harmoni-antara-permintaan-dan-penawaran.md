@@ -18,17 +18,23 @@ Harga keseimbangan $P_e$ terjadi ketika jumlah barang yang diminta oleh konsumen
 
 Secara matematis:
 
+<div>
 $$
 Q_d = a - b P
 $$
+</div>
 
+<div>
 $$
 Q_s = c + d P
 $$
+</div>
 
+<div>
 $$
 \text{Keseimbangan: } Q_d = Q_s
 $$
+</div>
 
 > **Intisari:** Di pasar ini, perusahaan adalah **Price Taker** (Penerima Harga). Mereka tidak punya kekuatan untuk mengubah harga pasar. Jika mereka menaikkan harga sedikit saja, konsumen akan lari ke ribuan penjual lain yang menjual produk identik.
 
@@ -46,9 +52,11 @@ Bagi perusahaan individu di PPS:
 
 Dalam PPS, berlaku persamaan:
 
+<div>
 $$
 P = \text{AR} = \text{MR}
 $$
+</div>
 
 Mengapa $\text{MR}$ sama dengan $P$? Karena jika harga pasar adalah Rp10.000, setiap kali kamu menjual satu unit tambahan, pendapatan tambahan yang kamu terima akan selalu sebesar Rp10.000, tidak kurang dan tidak lebih.
 
@@ -58,9 +66,11 @@ Meskipun perusahaan tidak bisa menentukan harga, mereka tetap bisa menentukan **
 
 Aturan utama maksimisasi laba adalah:
 
+<div>
 $$
 \text{Keuntungan Maksimum tercapai saat } \text{MR} = \text{MC}
 $$
+</div>
 
 ## 4. Kondisi Laba Nol (*The Zero Profit Condition*)
 
@@ -100,9 +110,11 @@ flowchart TD
 
 > **Pesan Utama:** Dalam jangka panjang, keseimbangan di PPS terjadi pada titik terendah Kurva Biaya Rata-rata $\text{AC}_{\text{min}}$. Ini berarti perusahaan beroperasi pada tingkat yang paling efisien secara biaya.
 
+<div>
 $$
 P = \text{MC} = \text{AC}_{\text{min}}
 $$
+</div>
 
 ## 5. Efisiensi pada Pasar Persaingan Sempurna
 
@@ -128,15 +140,19 @@ Sebuah perusahaan dalam pasar persaingan sempurna menghadapi harga pasar $P = 10
 
 1. Cari $\text{MC}$ (*Marginal Cost*) dari turunan $\text{TC}$:
 
+   <div>
    $$
    \text{MC} = \frac{d\text{TC}}{dQ} = 10Q + 20
    $$
+   </div>
 
 2. Gunakan syarat $P = \text{MC}$ (karena dalam PPS, $P = \text{MR}$):
 
+   <div>
    $$
    100 = 10Q + 20 \implies 10Q = 80 \implies Q = 8
    $$
+   </div>
 
 **Kesimpulan:** Perusahaan harus memproduksi **8 unit** untuk memaksimalkan laba pada tingkat harga tersebut.
 

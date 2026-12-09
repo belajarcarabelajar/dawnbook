@@ -5,9 +5,11 @@ Sebagai produsen atau pemilik bisnis, keputusan untuk menaikkan atau menurunkan 
 Sebelum masuk ke hubungan dengan elastisitas, kita harus menyamakan persepsi tentang apa itu **Total Penerimaan (Total Revenue/$\text{TR}$)**.
 Secara sederhana, Total Penerimaan adalah seluruh uang yang diterima oleh perusahaan dari hasil penjualan barang atau jasa. Rumusnya sederhana:
 
+<div>
 $$
 \text{TR} = P \times Q
 $$
+</div>
 
 Keterangan:
 - $\text{TR}$ = Total Revenue (Total Penerimaan)
@@ -42,9 +44,11 @@ Jika kita memplot hubungan ini dalam sebuah grafik, kurva Total Revenue biasanya
 2. **Titik Puncak (Elastis Uniter):** Total Revenue mencapai titik **maksimum** tepat ketika elastisitas permintaan sama dengan satu ($E_d = 1$).
 3. **Harga Rendah (Inelastis):** Setelah melewati titik puncak, jika harga terus diturunkan, permintaan masuk ke wilayah inelastis. Menurunkan harga lebih lanjut justru akan mengurangi $\text{TR}$.
 
+   <div>
    $$
    \text{Pendapatan Maksimum terjadi ketika } \frac{d(\text{TR})}{dQ} = 0 \text{ atau } E_d = 1
    $$
+   </div>
 
 Urutan wilayah kurva itu saat harga terus diturunkan bisa kamu lihat pada diagram berikut.
 

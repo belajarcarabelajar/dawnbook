@@ -28,9 +28,11 @@ Salah satu pilar utama aerodinamika adalah prinsip yang dirumuskan oleh Daniel B
 
 Secara matematis, untuk aliran tunak (*steady flow*), persamaannya dirumuskan sebagai berikut:
 
+<div>
 $$
 P + \frac{1}{2}\rho v^2 + \rho gh = \text{konstan}
 $$
+</div>
 
 Keterangan variabel:
 
@@ -42,9 +44,11 @@ Keterangan variabel:
 
 Dalam konteks sayap pesawat, persamaan ini dapat disederhanakan karena perbedaan ketinggian ($h$) antara sisi atas dan bawah profil sayap sangat kecil:
 
+<div>
 $$
 P_{\text{atas}} + \frac{1}{2}\rho v_{\text{atas}}^2 = P_{\text{bawah}} + \frac{1}{2}\rho v_{\text{bawah}}^2
 $$
+</div>
 
 ### Analogi Jendela Kereta
 
@@ -107,13 +111,17 @@ Konsep dasar aerodinamika ini juga diaplikasikan pada berbagai inovasi teknologi
 
 Sebuah drone berbobot $20 \text{ N}$ dirancang dengan luas efektif sayap sebesar $0{,}5 \text{ m}^2$. Perhitungan perbedaan tekanan minimum yang dibutuhkan untuk menopang beban drone adalah:
 
+<div>
 $$
 F = \Delta P \times A
 $$
+</div>
 
+<div>
 $$
 \Delta P = \frac{F}{A} = \frac{20 \text{ N}}{0{,}5 \text{ m}^2} = 40 \text{ Pa}
 $$
+</div>
 
 Dengan demikian, sistem aerodinamika harus mampu menghasilkan perbedaan tekanan rata-rata minimal $40 \text{ Pa}$ antara permukaan bawah dan permukaan atas sayap agar drone dapat melayang seimbang.
 

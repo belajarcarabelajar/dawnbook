@@ -6,9 +6,11 @@ Gegar budaya terasa berbeda pada setiap orang. Intensitas atau berat-ringannya g
 
 Secara matematis, kita bisa menggambarkan intensitas gegar budaya ($I$) sebagai fungsi dari berbagai variabel:
 
+<div>
 $$
 I = f(D, P, E, S)
 $$
+</div>
 
 Keterangan:
 

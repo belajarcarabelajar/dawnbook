@@ -21,9 +21,11 @@ Dalam matematika teori permainan, kita menggunakan simbol $\delta$ (delta) untuk
 
 Nilai sekarang ($\text{PV}$) dari serangkaian keuntungan dapat dirumuskan sebagai:
 
+<div>
 $$
 \text{PV} = \pi_0 + \delta \pi_1 + \delta^2 \pi_2 + \dots = \sum_{t=0}^{\infty} \delta^t \pi_t
 $$
+</div>
 
 ## 2. Permainan Berulang Terbatas vs. Tak Terbatas
 

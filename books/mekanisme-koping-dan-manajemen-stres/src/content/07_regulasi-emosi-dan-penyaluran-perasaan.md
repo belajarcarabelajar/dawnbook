@@ -38,9 +38,11 @@ Menulis jurnal (*journaling*) merupakan salah satu mekanisme koping (*coping mec
 
 **Penerapan Konsep dalam Alur Kerja:**
 
+<div>
 $$
 \text{Emosi Mentah} \rightarrow \text{Proses Menulis} \rightarrow \text{Kejelasan Kognitif}
 $$
+</div>
 
 ### 3. Ekspresi Kreatif
 

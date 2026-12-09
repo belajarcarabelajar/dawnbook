@@ -65,9 +65,11 @@ Salah satu contoh pelanggaran etika data adalah kasus **Cambridge Analytica**.
 
 Secara teoretis, kita bisa melihat hubungan antara personalisasi dan privasi sebagai sebuah fungsi optimasi. Misalkan $U$ adalah kegunaan (utility) bagi pengguna, $P$ adalah tingkat personalisasi, dan $V$ adalah tingkat privasi:
 
+<div>
 $$
 U = f(P, V)
 $$
+</div>
 
 Sering kali terdapat *trade-off* berupa $\uparrow P\implies\downarrow V$
 

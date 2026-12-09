@@ -34,9 +34,11 @@ Lihat apa yang dilakukan pihak lain atau kompetitor dalam situasi serupa. Jika i
 
 Identifikasi batas-batas yang tidak bisa dilanggar. Jika anggaranmu maksimal Rp10 juta, maka opsi seharga Rp20 juta keluar dari daftar alternatif dan tinggal menjadi angan-angan.
 
+<div>
 $$
 \text{Anggaran} \leq \text{Rp10.000.000}
 $$
+</div>
 
 ### Teknik Penyaringan (*Filtering*)
 

@@ -14,17 +14,21 @@ Lapisan batas (*boundary layer*) adalah lapisan fluida tipis tepat di atas permu
 
 Molekul udara yang bersentuhan langsung dengan permukaan sayap memiliki kecepatan nol relatif terhadap dinding karena gaya adhesi antarmolekul. Kondisi fisik ini dikenal sebagai kondisi tanpa slip (*no-slip condition*):
 
+<div>
 $$
 u(y=0) = 0
 $$
+</div>
 
 Semakin jauh jarak vertikal ($y$) dari permukaan, kecepatan lokal $u(y)$ meningkat secara gradual hingga mendekati kecepatan aliran bebas (*freestream velocity*, $U_{\infty}$).
 
 Ketebalan lapisan batas, yang dilambangkan dengan $\delta$, didefinisikan secara konvensional sebagai jarak tegak lurus dari dinding tempat kecepatan lokal mencapai 99% dari kecepatan aliran bebas:
 
+<div>
 $$
 u(\delta) = 0{,}99 U_{\infty}
 $$
+</div>
 
 ### 2. Aliran Laminar versus Aliran Turbulen
 
@@ -49,9 +53,11 @@ Setelah menempuh jarak tertentu di sepanjang permukaan, aliran laminar mengalami
 
 Transisi dari rezim laminar ke turbulen ditentukan oleh parameter tak berdimensi yang disebut Bilangan Reynolds ($\text{Re}$), yaitu rasio antara gaya inersia dan gaya viskos:
 
+<div>
 $$
 \text{Re} = \frac{\rho v L}{\mu}
 $$
+</div>
 
 Keterangan parameter:
 
@@ -105,9 +111,11 @@ Sebagai analogi mekanika, fluida yang bergerak melawan kenaikan tekanan menyerup
 
 Gaya angkat dinyatakan melalui persamaan:
 
+<div>
 $$
 L = \frac{1}{2} \rho v^2 S C_L
 $$
+</div>
 
 Saat kondisi *stall* tercapai, nilai $C_L$ telah mencapai titik puncaknya ($C_{L,\text{max}}$) sebelum mengalami penurunan mendadak.
 
