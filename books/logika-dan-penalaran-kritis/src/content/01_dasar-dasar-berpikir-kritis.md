@@ -6,7 +6,7 @@ Langkah pertama untuk mengasah ketajaman pikiran kamu adalah memahami apa sebena
 
 Sering kali, orang salah mengira bahwa "berpikir kritis" berarti "suka mengkritik" atau mencari kesalahan orang lain. Padahal, maknanya berbeda.
 
-Berpikir kritis adalah proses intelektual yang aktif dan disiplin untuk mengonsep, menerapkan, menganalisis, menyintesis, serta mengevaluasi informasi. Informasi ini bisa diperoleh dari pengamatan, pengalaman, refleksi, penalaran, atau komunikasi, yang kemudian menjadi panduan untuk menentukan keyakinan dan tindakan.
+Berpikir kritis adalah proses intelektual yang aktif dan disiplin untuk mengonseptualisasikan, menerapkan, menganalisis, menyintesis, serta mengevaluasi informasi. Informasi ini bisa diperoleh dari pengamatan, pengalaman, refleksi, penalaran, atau komunikasi, yang kemudian menjadi panduan untuk menentukan keyakinan dan tindakan.
 
 > **Esensi:** Berpikir kritis adalah kegiatan "berpikir tentang cara kita berpikir" (*metakognisi*). Tujuannya adalah memperbaiki kualitas pemikiran agar lebih jernih, akurat, dan berlandaskan bukti.
 
