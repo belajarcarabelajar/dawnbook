@@ -139,13 +139,13 @@ flowchart LR
 **Reasoning Lenses:** investigative (each finding is a claim; 289 of 504 are low confidence), critical (the second opinion was model-only; fact fixes need an opened source), verification (validator, exact-diff guard, RED-first regression test, full check-voice per chapter after all edits, mdBook render for structural edits, quiz re-check).
 
 **Acceptance Criteria:**
-- [ ] AC-1: all 504 findings anchor exactly once in current main, or are recorded stale.
-- [ ] AC-2: every logic decision passes the validator (wave-1 rules plus voice caps).
-- [ ] AC-3: every fact decision passes the validator, including the evidence contract.
-- [ ] AC-4: the reviewer has judged every flagged logic decision and re-opened at least 20% of the cited sources; each P1 or P2 is fixed or becomes reject or backlog.
-- [ ] AC-5: for each track, the regression test fails on its base and passes after the edits; `verify_applied.py` exits 0; one commit per book with the book.toml author.
-- [ ] AC-6: for each track, `check:structure`, `check:voice`, `check:headings` and the audit tests exit 0 via ma-run; mdBook render of structural edits as intended; quiz quotes re-checked and every question whose chapter sentence changed by a fact edit re-judged.
-- [ ] AC-7: the ledger records one outcome for each of the 843 findings and no wave2 row remains after T7.
+- [x] AC-1: all 504 findings anchor exactly once in current main, or are recorded stale. (`anchor_w2.py` exit 0, 504 ok; 0522 re-anchored after PR #316)
+- [x] AC-2: every logic decision passes the validator (wave-1 rules plus voice caps). (`validate_triage.py ... triase-w2-logika` exit 0, 276 decisions)
+- [x] AC-3: every fact decision passes the validator, including the evidence contract. (`validate_triage.py ... triase-w2-fakta` exit 0 on main `1aff409c`, 228 decisions; four red fixtures exit 1)
+- [x] AC-4: the reviewer has judged every flagged logic decision and re-opened at least 20% of the cited sources; each P1 or P2 is fixed or becomes reject or backlog. (logic: 153 flagged decisions judged, 18 overrides; fact: 56 of 91 sources reopened (62%), all 119 soften edits read, 32 overrides)
+- [x] AC-5: for each track, the regression test fails on its base and passes after the edits; `verify_applied.py` exits 0; one commit per book with the book.toml author. (logic: RED 59 fail, verify 193 files 0 mismatching, 59 commits; fact: RED 55 fail, verify 171 files 0 mismatching, 55 commits)
+- [x] AC-6: for each track, `check:structure`, `check:voice`, `check:headings` and the audit tests exit 0 via ma-run; mdBook render of structural edits as intended; quiz quotes re-checked and every question whose chapter sentence changed by a fact edit re-judged. (gates exit 0 at `9bc238de` and `28d36ca1`; renders of gegar-budaya and analisis-wacana-kritis exit 0; quiz data outside the repository: logic 31 and fact 31 questions re-judged by two subagents, `kuis_cek.py` exit 0 with 4,044 of 4,044 quotes matching)
+- [x] AC-7: the ledger records one outcome for each of the 843 findings and no wave2 row remains after T7. (`build_ledger.py --check` exit 0 at `28d36ca1`: 843 ids, apply 170, adapt 342, reject 88, backlog 243, no wave2 key)
 - [ ] AC-8: two pull requests are open in the registry after the owner sample checks.
 
 **Traceability:**
@@ -191,8 +191,8 @@ flowchart LR
 - [x] T3: fact triage valid. Evidence: `validate_triage.py ... triase-w2-fakta` exit 0 after review overrides (228 decisions: 15 apply, 188 adapt, 8 reject, 17 backlog); first run exit 1 on 5 evidence problems, all resolved in `overrides.jsonl` (27 lines from the T4 fact review).
 - [x] T4: review done. Evidence: logic: 5 reviewers, 153 flagged decisions (all adapts, math/code, validator problems): 0 P1 in sets 1-4, 3 P1 and 1 P2 in set 5, 18 overrides; fact: 4 source reviewers reopened 56 of 91 sources (62%), 2 reviewers read all 119 soften edits, 32 overrides (e.g. a1209-0624 turned to reject: the chapter date was right). Review files: `triase-w2-logika/review/set-1..5.md`, `triase-w2-fakta/review/src-1..4.md`, `soft-1..2.md`; both validators exit 0.
 - [x] T5: logic applied, gates green. Evidence: see Task T5 steps; quiz quotes: 4,013 of 4,044 still match, the 31 moved by logic edits are re-judged outside the repository (quiz data is not in this repo).
-- [ ] T6: logic PR open. Evidence:
-- [ ] T7: fact applied, gates green. Evidence:
+- [x] T6: logic PR open. Evidence: PR #316 opened after Manual check A, merged as `1aff409c` on owner answer "Merge the PR".
+- [x] T7: fact applied, gates green. Evidence: see Task T7 steps.
 - [ ] T8: fact PR open. Evidence:
 
 ## Tasks
