@@ -6,8 +6,8 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 
 | Outcome | Findings |
 |---|---|
-| apply | 83 |
-| adapt | 14 |
+| apply | 82 |
+| adapt | 15 |
 | reject | 62 |
 | stale | 0 |
 | backlog | 180 |
@@ -19,7 +19,7 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | fakta | 0 | 0 | 21 | 0 | 70 | 228 | 319 |
 | logika | 0 | 0 | 17 | 0 | 38 | 276 | 331 |
 | format | 52 | 7 | 19 | 0 | 65 | 0 | 143 |
-| tata_bahasa | 17 | 7 | 0 | 0 | 0 | 0 | 24 |
+| tata_bahasa | 16 | 8 | 0 | 0 | 0 | 0 | 24 |
 | salah_ketik | 14 | 0 | 5 | 0 | 7 | 0 | 26 |
 
 ## Backlog for the owner
