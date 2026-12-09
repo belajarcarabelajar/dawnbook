@@ -70,7 +70,7 @@ Isu lingkungan sering kali dirasa terlalu besar untuk ditangani sendiri. Arsitek
 Kamu mungkin pernah melihat kartu petunjuk di kamar hotel yang meminta tamu untuk menggunakan kembali handuk mereka.
 
 - **Pesan Tradisional:** Imbauan standar seperti "Bantu kami menyelamatkan lingkungan" terbukti kurang efektif karena terlalu umum.
-- **Nudge berbasis Bukti Sosial (Social Proof):** Kalimat diubah menjadi "75% tamu yang menginap di kamar ini menggunakan kembali handuk mereka." Perubahan sederhana ini menyentuh sisi psikologis manusia yang ingin menyesuaikan diri dengan norma kelompok.
+- **Nudge berbasis Bukti Sosial (Social Proof):** Kalimat diubah menjadi "Hampir 75% tamu yang diminta ikut program penghematan sumber daya ini membantu dengan memakai handuk lebih dari sekali." Perubahan sederhana ini menyentuh sisi psikologis manusia yang ingin menyesuaikan diri dengan norma kelompok.
 
 Manusia secara alami cenderung mengikuti apa yang dianggap wajar oleh kelompok sosialnya. Berdasarkan penelitian, pesan yang menyoroti norma sosial ini berhasil meningkatkan penggunaan kembali handuk sebesar **26%** dibandingkan dengan imbauan lingkungan yang standar.
 

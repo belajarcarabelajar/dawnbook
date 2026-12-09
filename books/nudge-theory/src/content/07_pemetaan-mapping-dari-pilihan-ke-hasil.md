@@ -33,7 +33,7 @@ Alih-alih menyajikan data mentah, sajikan data dalam unit yang dipahami oleh "Si
 
 Manusia belajar memproses informasi lewat perbandingan. Menampilkan angka tunggal yang terisolasi sering kali membuat otak kesulitan memahami nilainya secara riil.
 
-Sebagai analogi, bayangkan kamu melihat label nutrisi bertuliskan "300 Kalori". Bagi kebanyakan orang, angka ini sangat abstrak. Namun, jika label tersebut diganti dengan kalimat **"300 Kalori = 45 Menit Jalan Cepat"**, hubungan antara makanan tersebut dan usaha fisik yang harus dikeluarkan langsung terasa nyata.
+Sebagai analogi, bayangkan kamu melihat label nutrisi bertuliskan "300 Kalori". Bagi kebanyakan orang, angka ini sangat abstrak. Namun, jika label tersebut diganti dengan kalimat seperti **"300 Kalori = 45 Menit Jalan Cepat"** (angkanya sekadar ilustrasi), hubungan antara makanan tersebut dan usaha fisik yang harus dikeluarkan langsung terasa nyata.
 
 #### 3. Membuat Simulasi Masa Depan (Visualisasi)
 
