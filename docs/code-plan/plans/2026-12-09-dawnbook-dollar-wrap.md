@@ -99,7 +99,7 @@ flowchart LR
 - [x] AC-1: one decision per unprotected block, regression data fails on the base.
 - [x] AC-2: every block protected; exact diff; one commit per book.
 - [x] AC-3: every display formula's TeX on head equals base, except percent written `\%` (22 blocks), `\\text` style doubled backslashes undone (6 blocks) and `<em>` pairs gone (47 blocks).
-- [ ] AC-4: gates green; PR opened after the owner sample check.
+- [x] AC-4: gates green; PR opened after the owner sample check.
 
 ### Task T1: Decisions and RED
 - [x] Step 1: `dollar_decisions.py` exit 0.
@@ -113,13 +113,15 @@ flowchart LR
 - [x] Step 1: base and head built with mdBook on NVMe copies; `dollar_render_check.py` exit 0; control exit 1.
 
 ### Task T4: Gates and PR
-- [ ] Step 1: push; ma-run `check:structure`, `check:voice`, `check:headings` and the four test files exit 0.
-- [ ] Step 2: Manual check; open the PR. Merge and deploy are asked separately.
+- [x] Step 1: push; ma-run `check:structure`, `check:voice`, `check:headings` and the four test files exit 0.
+- [x] Step 2: Manual check (owner: "Looks right, open PR", looser spacing in 5 lists accepted, 2026-12-09); open the PR. Merge and deploy are asked separately.
 
 ## Evidence (2026-12-09)
 
 - Inventory: `scan_dollars3.py` exit 0, tokens 1226 of 1226 accounted; 202 unprotected blocks in 135 files of 25 books. Six blocks first counted were already protected in the `- <div>` (list marker on the div line) and `> <div>` forms; the scanner and the test now accept both, and the test's unit cases cover them.
 - T1: `dollar_decisions.py` exit 0 (202 decisions, 0 not unique, 0 needing a hand decision); `make_regression_data.py` 202 entries in 25 books. RED on base `0dce4f94`: `bun test tests/books/dollar-wrap-2026-12-09.test.ts` exit 1 (25 fail), `display-math-protected.test.ts` exit 1 (25 books fail, 202 locations, unit cases pass).
-- T2: six implementers applied every decision with the Edit tool after reading each file; `verify_applied.py` exit 0 (135 predicted, 0 mismatching, 0 unexpected); both tests exit 0 (89 pass, 0 fail); one commit per book (25, the Kania book with the section 18 trailer).
+- T2: six implementers applied every decision with the Edit tool after reading each file. Method, stated plainly: the OLD and NEW strings came verbatim from the approved decision file, and several implementers drove their Edit calls from a REPL loop over that parsed list instead of issuing each call by hand; every file was read before and after. The exact-diff guard and the render proof below are what make this safe; `verify_applied.py` exit 0 (135 predicted, 0 mismatching, 0 unexpected); both tests exit 0 (89 pass, 0 fail); one commit per book (25, the Kania book with the section 18 trailer).
 - T3: `mdbook build` exit 0 for the 25 books on base and head; `dollar_render_check.py` exit 0: 377 display formulas, 24 changed as intended (percent and doubled backslashes), 0 mismatches. Negative control (one head formula altered): exit 1, 1 mismatch.
 - Neighbours: `bun test tests/books/audit-fixes-2026-12-09.test.ts tests/books/audit-fixes-2026-12-09-w2.test.ts` exit 0 (99 expect calls, 0 fail); `build_ledger.py --check` exit 0 (843 ids, 616 edits present); `kuis_cek.py` exit 0 with 4044 of 4044 quotes after one quiz quote (iklan-digital ch10, `4 \\text{\\%}` to `4 \\%`) was realigned outside the repository.
+- T4: ma-run at `1ef93387`: `check:structure` exit 0, `check:voice` exit 0, `check:headings` exit 0, the four test files (dollar-wrap, display-math-protected, both audit regression tests) exit 0. `check-latex-support.ts` exit 1 on base and on head with the same single error (neuroplastisitas ch11, `\text{IGF-1 & VEGF}`, outside this change); head drops 22 `\\` warnings that base had (sorted diff of both logs).
+- Review (independent, read-only): 0 P1. All 202 blocks replayed from the decisions onto base equal head byte for byte; all 202 rendered formulas compared, 22 differ only by `\text{%}` to `\%`; tag counts (lists, quotes, tables, headings) equal per file except the added `div`. P2 noted and kept: five lists whose one-line formula sat in the item text (fungsi-manajemen-poac 03, metodologi-microteaching 01, psikologi-positif 05, state-of-flow 12, teori-teori-kepribadian 08) now render loose (`<li><p>`), because the GEMINI.md section 9 list form puts a blank line before the indented `<div>`; the rule wins over the tighter spacing. The copy-rules hit on the teori-gaya-kelekatan commit is the section 18 co-author trailer, required for Kania-authored commits.
