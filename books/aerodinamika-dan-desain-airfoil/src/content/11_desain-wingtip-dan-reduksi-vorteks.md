@@ -35,9 +35,11 @@ Secara fisis, winglet berfungsi ganda. Selain bertindak sebagai penghalang fisik
 
 Di area wingtip, medan kecepatan aliran udara memiliki komponen kecepatan lateral (*crossflow*) ke arah dalam akibat sirkulasi vorteks. Ketika aliran *crossflow* ini melewati winglet yang memiliki sudut pasang (*toe angle*) dan lengkungan (*camber*) tertentu, winglet menghasilkan gaya angkat aerodinamis lokal ($L_{\text{winglet}}$) yang mengarah ke dalam. Karena orientasi sudut kemiringan winglet, vektor gaya angkat ini memiliki komponen horizontal yang mengarah ke depan (*thrust component*):
 
+<div>
 $$
 F_{\text{thrust}} \approx L_{\text{winglet}} \cdot \sin(\theta)
 $$
+</div>
 
 *Sebagai ilustrasi intuitif, jika pusaran vorteks diibaratkan angin samping yang berputar, winglet berfungsi seperti layar kapal yang memanfaatkan energi putaran angin tersebut untuk menghasilkan gaya dorong bersih ke arah depan.*
 
@@ -52,9 +54,11 @@ $$
 
 Pemasangan perangkat wingtip secara langsung meningkatkan nilai **Faktor Efisiensi Oswald ($e$)** dan rasio aspek efektif ($\text{AR}_{\text{eff}}$). Hubungan matematis ini terlihat pada persamaan koefisien hambatan induksi:
 
+<div>
 $$
 C_{D,i} = \frac{C_L^2}{\pi \cdot \text{AR} \cdot e}
 $$
+</div>
 
 Keterangan variabel:
 

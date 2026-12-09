@@ -32,9 +32,11 @@ Performa aerodinamika sayap dikendalikan oleh parameter geometris terukur yang d
 
 Ketebalan airfoil ($t$) diukur sebagai jarak antara permukaan atas dan permukaan bawah tegak lurus terhadap garis kord pada setiap stasiun $x/c$. Parameter kunci dalam perancangan adalah ketebalan relatif maksimum (*maximum relative thickness*):
 
+<div>
 $$
-\text{Relative Thickness} = \frac{t_{\max}}{c} \times 100\text{\%}
+\text{Relative Thickness} = \frac{t_{\max}}{c} \times 100\%
 $$
+</div>
 
 Kategori ketebalan relatif dan karakteristik penggunaannya:
 
