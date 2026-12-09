@@ -2,21 +2,21 @@
 
 One outcome for each of the 843 findings (see `ledger.jsonl`, one line per finding; id `a1209-NNNN` is the finding's index in the batch result). Outcomes: apply (the audit suggestion kept), adapt (the problem was real, the fix was changed), reject (the audit was wrong, only taste, or the second opinion found it not valid), stale (the text had already changed), backlog (needs a source, a record, a formula or code change, or a decision from the owner), wave2 (a fact or logic finding in prose that the second opinion found valid, left for wave 2).
 
-Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referensi. Wave 2 triaged the fact and logic findings in prose (logic from the chapter text alone; facts against an opened source, or softened). Decisions from: triase-w1, triase-w2-logika.
+Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referensi. Wave 2 triaged the fact and logic findings in prose (logic from the chapter text alone; facts against an opened source, or softened). Decisions from: triase-w1, triase-w2-logika, triase-w2-fakta.
 
 | Outcome | Findings |
 |---|---|
-| apply | 155 |
-| adapt | 154 |
-| reject | 80 |
+| apply | 170 |
+| adapt | 342 |
+| reject | 88 |
 | stale | 0 |
-| backlog | 226 |
-| wave2 | 228 |
+| backlog | 243 |
+| wave2 | 0 |
 | total | 843 |
 
 | Category | apply | adapt | reject | stale | backlog | wave2 | total |
 |---|---|---|---|---|---|---|---|
-| fakta | 0 | 0 | 21 | 0 | 70 | 228 | 319 |
+| fakta | 15 | 188 | 29 | 0 | 87 | 0 | 319 |
 | logika | 73 | 139 | 35 | 0 | 84 | 0 | 331 |
 | format | 52 | 7 | 19 | 0 | 65 | 0 | 143 |
 | tata_bahasa | 16 | 8 | 0 | 0 | 0 | 0 | 24 |
@@ -24,7 +24,7 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 
 ## Backlog for the owner
 
-226 findings need a source, a record, a formula or code change, or a decision.
+243 findings need a source, a record, a formula or code change, or a decision.
 
 | Finding | File | Category | Problem |
 |---|---|---|---|
@@ -59,6 +59,7 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0075 | books/arsitektur-kernel-linux/src/content/06_penanganan-interupsi-dan-exception.md | fakta | Konvensi kernel Linux adalah mengembalikan kode error negatif yang bermakna, biasanya nilai kembalian dari request_irq() seperti -EBUSY atau -EINVAL. Angka -1 mentah sama dengan -EPERM dan ... |
 | a1209-0076 | books/arsitektur-kernel-linux/src/content/06_penanganan-interupsi-dan-exception.md | fakta | Handler didaftarkan dengan IRQF_SHARED. Pada jalur IRQ bersama, handler seharusnya memeriksa dulu apakah perangkatnya yang memicu interupsi dan mengembalikan IRQ_NONE jika bukan. Mengembalikan ... |
 | a1209-0077 | books/arsitektur-kernel-linux/src/content/07_virtual-file-system-vfs.md | fakta | Pada kernel Linux versi terbaru (sekitar 6.5/6.6 ke atas), anggota `iterate` sudah dihapus dari `struct file_operations`. Yang tersisa hanya `iterate_shared`. Cuplikan ini mencerminkan versi kernel ... |
+| a1209-0079 | books/arsitektur-kernel-linux/src/content/09_networking-stack-di-dalam-kernel.md | fakta | Urutannya terbalik. Pada NAPI, handler interupsi perangkat keras memanggil napi_schedule() yang memicu NET_RX_SOFTIRQ. Fungsi poll driver kemudian berjalan dalam konteks softirq itu, dan di sanalah ... |
 | a1209-0086 | books/arsitektur-kernel-linux/src/content/12_proses-booting-dan-inisialisasi-sistem.md | fakta | Pesan panic di kode sumber kernel berbunyi "No working init found. Try passing init= option to kernel. ...", bukan "init= bootarg". |
 | a1209-0087 | books/arsitektur-kernel-linux/src/content/12_proses-booting-dan-inisialisasi-sistem.md | fakta | Class 0x060400 adalah PCI-to-PCI bridge yang memakai header type 01, jadi contoh log ini tidak konsisten. |
 | a1209-0089 | books/arsitektur-kernel-linux/src/content/13_referensi.md | logika | Entri ini adalah buku, bukan artikel jurnal, tetapi ditempatkan di bagian "Artikel Jurnal Ilmiah". Hal serupa berlaku untuk Rosen (2013) dan Vahalia (1996), yang juga buku terbitan Apress dan ... |
@@ -110,6 +111,8 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0239 | books/human-capital-theory/src/content/07_modal-manusia-dan-pertumbuhan-ekonomi.md | fakta | Persamaan ini disebut sebagai model Lucas (1988), padahal bentuknya adalah fungsi produksi Cobb-Douglas yang disederhanakan. Fungsi Lucas yang asli memuat proporsi waktu kerja u, yaitu (u·h·N)^(1−β), ... |
 | a1209-0245 | books/human-capital-theory/src/content/12_referensi.md | fakta | DOI untuk bab Card (1999) di Handbook of Labor Economics Vol. 3 tampaknya keliru. Bab-bab di volume ini memakai awalan ISSN S1573-4463, bukan S0169-7218. DOI resmi bab ini adalah ... |
 | a1209-0246 | books/human-capital-theory/src/content/12_referensi.md | fakta | Edisi asli tahun 2012 diterbitkan oleh Crown Business (Crown Publishers). Nama imprint "Crown Currency" baru dipakai beberapa tahun belakangan, jadi tidak cocok dengan tahun terbit 2012. |
+| a1209-0247 | books/iklan-digital-dan-penargetan-algoritma/src/content/01_pengantar-era-periklanan-digital.md | fakta | Iklan yang muncul berdasarkan kata kunci yang dicari pengguna di mesin pencari disebut search advertising (iklan pencarian/berbasis kata kunci), bukan contextual advertising. Iklan kontekstual adalah ... |
+| a1209-0248 | books/iklan-digital-dan-penargetan-algoritma/src/content/05_teknologi-pelacakan-dan-jejak-digital.md | fakta | Angka 33 bit adalah jumlah entropi yang secara teoretis dibutuhkan untuk membedakan satu orang dari sekitar 8 miliar penduduk dunia (2^33 ≈ 8,6 miliar). Angka itu bukan peluang terukur bahwa dua ... |
 | a1209-0253 | books/iklan-digital-dan-penargetan-algoritma/src/content/11_referensi.md | fakta | Tidak ditemukan publikasi FTC tahun 2020 dengan judul ini. Tautannya pun hanya menuju halaman topik umum, bukan dokumen spesifik. Rujukan ini kemungkinan tidak ada atau judulnya keliru. |
 | a1209-0254 | books/iklan-digital-dan-penargetan-algoritma/src/content/11_referensi.md | fakta | Laporan World Privacy Forum dengan judul ini tidak dapat dipastikan keberadaannya. Tautannya hanya menuju beranda situs, bukan dokumen spesifik. |
 | a1209-0255 | books/iklan-digital-dan-penargetan-algoritma/src/content/11_referensi.md | fakta | Tahun 2021 tidak sesuai dengan kedua versi yang disebut. OpenRTB 2.5 dirilis tahun 2016 dan OpenRTB 3.0 tahun 2018. |
@@ -140,6 +143,8 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0371 | books/multiple-intelligences/src/content/03_kecerdasan-logis-matematis.md | format | Garis bawah di dalam notasi matematika di-escape (\_). Di dalam blok $...$, escape ini bisa membuat garis bawah tampil sebagai karakter biasa, sehingga subskrip x dan y tidak muncul. |
 | a1209-0374 | books/multiple-intelligences/src/content/07_kecerdasan-interpersonal.md | format | Kata "gesture" ditulis sebagai notasi matematika LaTeX. Ini tampak seperti sisa konversi, bukan rumus, dan akan dirender aneh tanpa tanda kurung. |
 | a1209-0375 | books/multiple-intelligences/src/content/08_kecerdasan-intrapersonal.md | logika | Judul menjanjikan perbandingan GPS dengan kompas manual, tetapi isinya tidak membahas kompas manual sama sekali. Analogi di bagian ini justru menyamakan kecerdasan intrapersonal dengan algoritma GPS, ... |
+| a1209-0380 | books/multiple-intelligences/src/content/12_kritik-evaluasi-masa-depan.md | fakta | Gardner tidak pernah secara resmi memasukkan kecerdasan eksistensial ke dalam daftar kecerdasannya. Ia hanya menyebutnya kandidat ("setengah kecerdasan") karena belum memenuhi semua kriteria, ... |
+| a1209-0382 | books/multiple-intelligences/src/content/14_strategi-mengembangkan.md | fakta | Kecerdasan eksistensial disejajarkan sebagai kecerdasan kesembilan yang setara dengan delapan lainnya. Gardner sendiri tidak pernah resmi menambahkannya ke daftar. Ia menyebutnya sebagai kandidat ... |
 | a1209-0384 | books/multiple-intelligences/src/content/15_referensi.md | format | Urutan entri karya Gardner (penulis tunggal) tidak kronologis: entri 2024 diletakkan sebelum entri 2011. Dalam gaya APA, karya penulis yang sama diurutkan menurut tahun terbit, dari yang paling lama. |
 | a1209-0385 | books/multiple-intelligences/src/content/15_referensi.md | fakta | Edisi Frames of Mind terbitan 2011 dikenal sebagai edisi ketiga (3rd ed.), bukan edisi ulang tahun ke-30. Lagi pula, 2011 baru 28 tahun sejak terbitan pertama 1983. |
 | a1209-0386 | books/multiple-intelligences/src/content/15_referensi.md | fakta | Edisi kedua The Cambridge Handbook of Intelligence (ed. Sternberg) umumnya dicatat terbit tahun 2020. |
@@ -158,6 +163,7 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0450 | books/pejorasi-dan-ameliorasi/src/content/02_konsep-dasar-ameliorasi.md | logika | Contoh ini mengganti kata *pelayan* dengan kata lain. Menurut tabel perbandingan di bab ini, itu adalah "pemilihan kata pengganti", yaitu eufemisme, bukan naiknya nilai rasa sebuah leksem. Contoh ... |
 | a1209-0454 | books/pejorasi-dan-ameliorasi/src/content/08_hubungan-dengan-eufemisme-dan-disfemisme.md | logika | Ameliorasi adalah naiknya nilai rasa sebuah kata dari nilai semula yang lebih rendah. *Tunanetra* sejak awal diciptakan sebagai bentuk halus, jadi nilainya tidak pernah naik. Yang terjadi justru ... |
 | a1209-0455 | books/pejorasi-dan-ameliorasi/src/content/08_hubungan-dengan-eufemisme-dan-disfemisme.md | logika | Dalam wacana berita, *oknum* justru dipakai sebagai penghalus untuk melindungi citra institusi dengan menimpakan kesalahan pada perorangan. Fungsinya eufemistis, bukan disfemistis. Menyebutnya ... |
+| a1209-0456 | books/pejorasi-dan-ameliorasi/src/content/10_analisis-diakronis.md | fakta | Pemadanan "canggih" dengan *sophisticated* umumnya dikaitkan dengan upaya pembakuan istilah sekitar dekade 1970-an hingga 1980-an, yaitu paruh akhir abad ke-20, bukan pertengahan abad ke-20. ... |
 | a1209-0459 | books/pejorasi-dan-ameliorasi/src/content/12_kesimpulan.md | format | Garis bawah di dalam ekspresi matematika di-escape (\_). Di KaTeX/LaTeX, \_ menghasilkan karakter garis bawah literal, bukan subskrip. Penulisan ini juga tidak konsisten dengan blok rumus di atasnya ... |
 | a1209-0460 | books/pejorasi-dan-ameliorasi/src/content/13_referensi.md | fakta | Keberadaan artikel ini tidak dapat dipastikan. Kombinasi judul, penulis, volume, halaman, dan DOI ini tidak dikenal sebagai terbitan *Widyaparwa*, sehingga rujukan ini mungkin tidak akurat atau ... |
 | a1209-0461 | books/pelajaran-hidup-dari-harvest-moon-back-to-nature/src/content/04_benih-yang-sesuai-dengan-musimnya.md | logika | Musim semi diperlakukan berbeda dari musim panas dan gugur tanpa alasan. Padahal bab ini menyebut aturan matinya tanaman sama di setiap pergantian musim, dan diagram alirnya menggambarkan pembersihan ... |
@@ -166,6 +172,7 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0469 | books/pelajaran-hidup-dari-harvest-moon-back-to-nature/src/content/14_referensi.md | fakta | Tanggal 28 Maret tidak cocok dengan tautan artikel, yang memuat tanggal 2018/03/06. Rilis KU News ini terbit pada 6 Maret 2018. |
 | a1209-0470 | books/pelajaran-hidup-dari-harvest-moon-back-to-nature/src/content/14_referensi.md | fakta | Tahun 2026 bertentangan dengan tautan, yang menunjukkan artikel Open Vault ini terbit pada Januari 2020 (/open-vault/2020/january/). Nama penulis juga perlu dicek ulang. |
 | a1209-0472 | books/peluruhan-beta/src/content/02_struktur-atom-dan-ketidakstabilan-inti.md | fakta | Persamaan peluruhan beta di tabel (dan label diagram) tidak menyertakan antineutrino (β⁻) maupun neutrino (β⁺). Untuk buku yang khusus membahas peluruhan beta, ini tidak lengkap secara fisika: tanpa ... |
+| a1209-0482 | books/peluruhan-beta/src/content/09_cahaya-biru-yang-misterius.md | fakta | Rumus Frank-Tamm menyatakan bahwa energi per satuan jarak per satuan frekuensi (d²W/dxdω) sebanding dengan ω. Total dW/dx sendiri bukan fungsi frekuensi, jadi penulisan dW/dx ∝ ω tidak tepat. |
 | a1209-0484 | books/peluruhan-beta/src/content/10_laju-peluruhan-dan-waktu-paruh.md | format | Pemisah desimal tidak konsisten. Di bagian ini dan di bagian lain (2.718, 3.7, 0.693) dipakai titik, padahal bagian 6 memakai koma (0,000121; 0,693; 250,07) dan titik sebagai pemisah ribuan (5.730; ... |
 | a1209-0486 | books/peluruhan-beta/src/content/11_aplikasi-dan-manfaat-peluruhan-beta.md | format | Heading bagian bernomor ini memakai level ### padahal bagian pertama memakai ##, sehingga hierarki judul tidak konsisten. |
 | a1209-0490 | books/pembelajaran-multidisiplin/src/content/03_manfaat-dan-keunggulan-pembelajaran-multidisiplin.md | fakta | Nama program studi "Desain Media Digital" di ITB patut diragukan. Program lintas FSRD–STEI yang dikenal di ITB adalah Magister Media Digital dan Game, bukan "Desain Media Digital". Klaim ini perlu ... |
@@ -174,6 +181,7 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0525 | books/psikologi-bencana-dan-manajemen-panik/src/content/03_spektrum-respons-manusia-dalam-keadaan-darurat.md | logika | Tabel memuat empat tipe respons, padahal proporsi tiga kelompok lainnya (80% + 10% + 10%) sudah berjumlah 100%. Posisi kelompok "membeku" dalam distribusi jadi tidak jelas. Di sisi lain, bab ini ... |
 | a1209-0526 | books/psikologi-bencana-dan-manajemen-panik/src/content/03_spektrum-respons-manusia-dalam-keadaan-darurat.md | format | Satu persamaan dipecah menjadi dua blok matematika terpisah. Blok kedua diawali tanda "+" yang menggantung, sehingga tampilannya tidak menyatu. |
 | a1209-0527 | books/psikologi-bencana-dan-manajemen-panik/src/content/06_pengambilan-keputusan-di-bawah-tekanan-tinggi.md | logika | Rumus ini disajikan seolah-olah model matematis yang mapan, padahal tidak ada dasarnya. Pangkat dua pada kecepatan bertindak juga arbitrer. Kalimat sesudahnya lalu menyatakan rumus ini "menegaskan" ... |
+| a1209-0534 | books/psikologi-bencana-dan-manajemen-panik/src/content/10_dampak-psikologis-jangka-panjang-dan-ptsd.md | fakta | Dalam model Zunin & Myers (yang dipakai SAMHSA), fase kekecewaan biasanya digambarkan mulai sekitar bulan ke-2 dan berlangsung hingga 1–2 tahun. Fase bulan madu sendiri bisa berlangsung dari sekitar ... |
 | a1209-0535 | books/psikologi-bencana-dan-manajemen-panik/src/content/11_resiliensi-komunitas-dan-mitigasi-mental.md | logika | Diagram menyebut simulasi evakuasi berkala pada jam malam. Teks fase kesiapsiagaan justru hanya menyebut simulasi pengambilan keputusan (*tabletop exercise*) dalam pertemuan bulanan, yaitu latihan ... |
 | a1209-0536 | books/psikologi-bencana-dan-manajemen-panik/src/content/12_simulasi-dan-pelatihan-kesiapsiagaan-mental.md | logika | Rumus bertentangan dengan penjelasan di bawahnya. Karena S > 1, menaikkan n (jam latihan) justru membuat S^n makin besar sehingga R_efektif makin kecil. Sebaliknya, saat n mendekati nol, S^n ... |
 | a1209-0537 | books/psikologi-bencana-dan-manajemen-panik/src/content/12_simulasi-dan-pelatihan-kesiapsiagaan-mental.md | logika | Menurut rumus yang diberikan, n → 0 membuat S^n → 1 sehingga stres tidak lagi berpengaruh. Kesimpulan ini tidak mengikuti dari rumus. |
@@ -182,6 +190,7 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0547 | books/psikologi-di-balik-keputusan-finansial-kita/src/content/05_bias-masa-kini-masa-depan-selalu-kalah.md | fakta | Kalibrasi yang umum dikaitkan dengan Laibson (1997) adalah beta sekitar 0,7 dan delta sekitar 0,957 per tahun. Penyajian angka 0,6/0,99 sebagai "contoh yang ia pakai" dengan satuan mingguan perlu ... |
 | a1209-0553 | books/psikologi-di-balik-keputusan-finansial-kita/src/content/08_angka-pertama-yang-membelenggu.md | fakta | Klaim ini meragukan. Penurunan pembayaran bulanan sekecil 2 persen hampir tidak mungkin melipatgandakan total bunga hingga empat kali, dan angka ini tidak tampak sebagai temuan utama Stewart (2009). ... |
 | a1209-0557 | books/psikologi-di-balik-keputusan-finansial-kita/src/content/11_jebakan-status-quo-dan-kekuatan-default.md | logika | Kalimat ini mengantar ke pembahasan berikutnya tentang mengikat diri (komitmen). Namun paragraf penutup justru menyatakan bahwa yang tersisa hanyalah merakit semua alat yang sudah dibahas menjadi ... |
+| a1209-0558 | books/psikologi-di-balik-keputusan-finansial-kita/src/content/11_jebakan-status-quo-dan-kekuatan-default.md | fakta | Dalam Madrian dan Shea (2001), angka partisipasi kohort lama (OLD) dengan masa kerja serupa yang umum dikutip sekitar 37 persen. Angka sekitar 49 persen tampaknya milik kohort lain (WINDOW). |
 | a1209-0559 | books/psikologi-di-balik-keputusan-finansial-kita/src/content/13_referensi.md | fakta | Rentang halaman artikel Laibson (1997) "Golden Eggs and Hyperbolic Discounting" tercatat 443–477, bukan 443–478. |
 | a1209-0560 | books/psikologi-di-balik-keputusan-finansial-kita/src/content/13_referensi.md | fakta | Klaim ini sulit diverifikasi. Studinya tidak disebut secara spesifik, dan tahun 2026 meragukan, bisa jadi salah ketik. Kasus retraksi terkenal akibat investigasi integritas data adalah studi Shu dkk. ... |
 | a1209-0562 | books/psikologi-positif/src/content/03_emosi-positif-dan-teori-broaden-and-build.md | format | Garis bawah di dalam notasi matematika di-escape (`\_`), sehingga KaTeX/MathJax kemungkinan menampilkan garis bawah literal (E_pos) dan bukan subskrip. Penulisannya juga tidak konsisten dengan ... |
@@ -196,6 +205,7 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0599 | books/relief-karmawibhangga-dan-hukum-sebab-akibat/src/content/05_metode-pembacaan-dan-struktur-visual-relief.md | logika | Klaim baku 'kiri = sebab, kanan = akibat' bertentangan dengan arah pradaksina yang dijelaskan di bagian 1. Jika candi selalu di sisi kanan pembaca, saat menghadap dinding pembaca bergerak ke arah ... |
 | a1209-0601 | books/relief-karmawibhangga-dan-hukum-sebab-akibat/src/content/08_kebajikan-dan-buah-manis-tindakan-mulia.md | fakta | Istilah *vipaka* berarti 'hasil' atau 'pematangan' karma, baik yang menyenangkan maupun yang tidak. Menyamakannya dengan 'kebahagiaan/happiness' kurang tepat. |
 | a1209-0602 | books/relief-karmawibhangga-dan-hukum-sebab-akibat/src/content/08_kebajikan-dan-buah-manis-tindakan-mulia.md | fakta | Pembangunan Borobudur umumnya diperkirakan berlangsung sekitar akhir abad ke-8 hingga awal abad ke-9 (±780–830 M). Menyebut abad ke-8 saja kurang tepat. |
+| a1209-0605 | books/relief-karmawibhangga-dan-hukum-sebab-akibat/src/content/12_dokumentasi-kassian-cephas.md | fakta | Klaim ini meragukan. Publikasi Groneman yang memuat foto Cephas umumnya terkait Prambanan (1893) atau Borobudur secara umum. Foto-foto relief kaki tersembunyi Borobudur baru dipublikasikan secara ... |
 | a1209-0614 | books/resiliensi-dan-ketangguhan/src/content/06_self-compassion-belas-kasih-pada-diri-sendiri.md | logika | Notasi $\text{SC}$ diperkenalkan, tetapi rumus di bawahnya tidak memakainya. Rumus justru menulis "Self-Compassion" dan "Self-Criticism" secara lengkap, jadi simbolnya tidak konsisten dan ... |
 | a1209-0621 | books/saat-dia-suka-tapi-kamu-tidak/src/content/04_pujian-yang-membuat-canggung.md | fakta | Jumlah eksperimen kemungkinan keliru. Sepengetahuan saya, artikel Zhao dan Epley (2021, Journal of Personality and Social Psychology) memuat sekitar enam eksperimen, bukan sembilan. |
 | a1209-0623 | books/saat-dia-suka-tapi-kamu-tidak/src/content/13_referensi.md | fakta | Kode tanggal di URL ScienceDaily (141121141234) menunjukkan rilis berita ini terbit 21 November 2014, bukan 25 November 2014. |
@@ -207,6 +217,7 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0640 | books/sejarah-evolusi-drama-korea/src/content/12_referensi.md | format | Buku ini disunting oleh dua orang. Menurut APA edisi ke-7, singkatan untuk lebih dari satu penyunting adalah "(Eds.)", bukan "(Ed.)". |
 | a1209-0641 | books/sejarah-evolusi-drama-korea/src/content/12_referensi.md | fakta | Buku Hyejung Ju ini tampaknya terbit tahun 2018 di Lexington Books, bukan 2019. |
 | a1209-0643 | books/siklus-hidrologi-mikrofisika-awan/src/content/01_pengantar-siklus-hidrologi-global.md | format | Garis bawah di dalam ekspresi matematika ditulis dengan backslash (\_). Pada banyak renderer KaTeX/MathJax, penulisan ini tidak menghasilkan subskrip dan bisa muncul sebagai garis bawah literal. |
+| a1209-0654 | books/siklus-hidrologi-mikrofisika-awan/src/content/10_mekanisme-pembentukan-hujan-es-dan-salju.md | fakta | Klaim ini terlalu menyamaratakan semua suhu di bawah -10°C. Pengamatan menunjukkan ada puncak agregasi kedua di sekitar -12 hingga -17°C. Pada rentang itu kristal dendrit bercabang mudah saling ... |
 | a1209-0661 | books/simbolisme-alam-dalam-sastra/src/content/14_referensi.md | fakta | Salah satu penulis artikel Atamian dkk. (2016) di Science tampaknya tercatat dengan inisial yang salah. Setahu saya, penulis ketiganya adalah Evan A. Brown. |
 | a1209-0662 | books/simbolisme-alam-dalam-sastra/src/content/14_referensi.md | fakta | Esai "Hamlet and His Problems" memang terbit pertama kali pada 1919 di majalah The Athenaeum. Namun, kumpulan esai The Sacred Wood baru terbit pada 1920. Jadi, tahun 1919 tidak cocok untuk entri yang ... |
 | a1209-0665 | books/sistem-modul-rust/src/content/01_pengenalan-sistem-modul-rust.md | logika | Contoh kode memuat `fn main()` yang diberi komentar "Entry point aplikasi". Di `src/lib.rs` (library crate), fungsi `main` bukan entry point, sehingga komentar ini menyesatkan. |
@@ -221,6 +232,8 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0677 | books/sistem-pengendalian-topik-dalam-wacana-pedagogi-di-sekolah-dasar/src/content/02_pendahuluan-dan-latar-belakang-penelitian.md | fakta | Tahun rujukan Coulthard & Brazil meragukan. Karya mereka yang dikenal dalam kajian wacana kelas adalah "Exchange Structure", terbit dalam Coulthard & Montgomery (ed.), *Studies in Discourse Analysis* ... |
 | a1209-0681 | books/sistem-pengendalian-topik-dalam-wacana-pedagogi-di-sekolah-dasar/src/content/08_kata-penanda-dan-pemarkah-transisi-wacana.md | logika | Ujaran guru pada gerakan 033 berupa kalimat pernyataan, bukan pertanyaan. Teks di bawah tabel juga menyebutnya sebagai "satu kalimat jawaban" yang kemudian diubah siswa menjadi kalimat tanya, ... |
 | a1209-0685 | books/sistem-pengendalian-topik-dalam-wacana-pedagogi-di-sekolah-dasar/src/content/12_referensi-dan-daftar-pustaka-akademik.md | fakta | Buku suntingan Coulthard & Montgomery, *Studies in Discourse Analysis*, terbit tahun 1981 (Routledge & Kegan Paul). Bab "Exchange structure" pada hlm. 82–106 berasal dari edisi tersebut, jadi tahun ... |
+| a1209-0698 | books/sistem-peringatan-dini-early-warning-system/src/content/08_sistem-peringatan-dini-hidrometeorologi.md | fakta | Jika I dinyatakan dalam mm/jam dan A dalam km², rumus rasional memerlukan faktor konversi 0,278 (Q = 0,278 C I A) agar Q keluar dalam m³/detik. Satuan A juga tidak disebutkan, sehingga rumus yang ... |
+| a1209-0704 | books/sistem-peringatan-dini-early-warning-system/src/content/11_peran-komunitas-dan-kesiapsiagaan-masyarakat.md | fakta | Istilah "Kelurahan Madani Pasti (KMP)" tidak dikenal sebagai program kesiapsiagaan bencana di Indonesia. Padanan perkotaan Destana yang lazim dirujuk BNPB/BPBD adalah Kelurahan Tangguh Bencana ... |
 | a1209-0705 | books/sistem-peringatan-dini-early-warning-system/src/content/11_peran-komunitas-dan-kesiapsiagaan-masyarakat.md | logika | Dalam tradisi Jawa, "titir" justru berarti pukulan kentongan yang cepat dan bertalu-talu. Akibatnya, kedua pola yang dibedakan dalam kalimat ini sebenarnya sama. |
 | a1209-0707 | books/sistem-peringatan-dini-early-warning-system/src/content/13_referensi.md | fakta | Dokumen UN/ISDR dari Third International Conference on Early Warning (Bonn, 2006) berjudul "Developing Early Warning Systems: A Checklist". Kata "key" tidak ada dalam judul resminya. |
 | a1209-0708 | books/sistem-peringatan-dini-early-warning-system/src/content/13_referensi.md | logika | Daftar regulasi memuat Perka BNPB yang ditautkan ke jdih.bnpb.go.id, tetapi panduan hanya menyebut jdih.bmkg.go.id. Pembaca jadi tidak diarahkan ke sumber yang dipakai untuk regulasi BNPB. |
@@ -243,6 +256,8 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0755 | books/strategi-manajemen-kelas-proaktif/src/content/12_referensi.md | format | Rentang halaman memakai tanda hubung (-), sedangkan entri lain di daftar pustaka memakai tanda pisah en (–). |
 | a1209-0761 | books/struktur-dan-desain-organisasi/src/content/13_referensi.md | fakta | Judul artikel Kristof-Brown, Zimmerman, & Johnson (2005) memakai bentuk jamak posesif "individuals'", bukan "individual's". |
 | a1209-0762 | books/struktur-dan-desain-organisasi/src/content/13_referensi.md | fakta | Judul artikel Burnes yang terbit di Journal of Applied Behavioral Science (2020) adalah "The origins of Lewin's three-step model of change". Judulnya tidak memuat nama depan "Kurt" dan memakai tanda ... |
+| a1209-0763 | books/struktur-pasar-dan-persaingan/src/content/01_pengantar-dan-klasifikasi-struktur-pasar.md | fakta | Rumus ini keliru secara konsep. Harga (P) tidak bisa disamakan dengan permintaan (D) dan penawaran (S). Keseimbangan pasar terjadi saat jumlah yang diminta sama dengan jumlah yang ditawarkan (Qd = ... |
+| a1209-0766 | books/struktur-pasar-dan-persaingan/src/content/04_pasar-monopoli-kekuatan-tunggal.md | fakta | Ciri utama perusahaan price taker adalah harga sama dengan pendapatan marginal (P = MR). Kondisi P = MC baru berlaku di titik maksimalisasi laba. Rumusan ini juga kurang pas sebagai pembanding ... |
 | a1209-0774 | books/teori-gaya-kelekatan/src/content/01_pengantar-teori-kelekatan.md | logika | Analoginya tidak runtut. Rantai jangkar justru menahan kapal di tempatnya, jadi kapal yang terikat rantai jangkar tidak bisa menjelajah jauh. Selain itu, rantai jangkar menghubungkan kapal dengan ... |
 | a1209-0782 | books/teori-gaya-kelekatan/src/content/09_neurobiologi-kelekatan.md | format | Garis bawah di dalam ekspresi LaTeX ditulis dengan escape (\_). Di dalam mode matematika, \_ akan tampil sebagai garis bawah literal, bukan subskrip, sehingga rumus kimia oksitosin tidak tampil ... |
 | a1209-0784 | books/teori-gaya-kelekatan/src/content/11_proses-penyembuhan-dan-transformasi.md | logika | Komponen tengah persamaan disebut "Kesadaran Diri", tetapi contoh penerapannya langsung di bawah memakai label "Bukti Penantang". Padahal paragraf pengantarnya menekankan "pendekatan berbasis bukti". ... |
@@ -250,69 +265,11 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0795 | books/teori-teori-kepribadian/src/content/01_pendahuluan-memahami-kepribadian.md | logika | Urutan kronologisnya janggal. Kretschmer (1921) dan Sheldon (1940-an) ditempatkan di era pra-ilmiah sebelum kemunculan psikologi kepribadian formal pada akhir abad ke-19 dan karya Freud tahun 1900. ... |
 | a1209-0798 | books/teori-teori-kepribadian/src/content/03_pendekatan-humanistik-aktualisasi-diri-dan-pertumbuhan.md | format | Label lapisan teratas pada diagram memakai bahasa Indonesia, sedangkan empat lapisan lain dan daftar di teks memakai istilah Inggris ("Self-Actualization Needs"). Penamaannya jadi tidak konsisten. |
 | a1209-0809 | books/teori-teori-kepribadian/src/content/12_referensi.md | fakta | Buku *Introduction to Theories of Personality* (Wiley, 1985) sepertinya ditulis oleh empat orang: Calvin S. Hall, Gardner Lindzey, John C. Loehlin, dan Martin Manosevitz. Daftar penulis di sini ... |
+| a1209-0823 | books/tonsilektomi/src/content/12_tanda-bahaya-dan-kapan-menghubungi-dokter.md | fakta | Target 30–50 ml per jam tergolong sangat rendah. Selama 16 jam terjaga, jumlah itu hanya sekitar 0,5–0,8 liter per hari, jauh di bawah kebutuhan cairan harian orang dewasa maupun kebanyakan anak. ... |
 | a1209-0824 | books/tonsilektomi/src/content/12_tanda-bahaya-dan-kapan-menghubungi-dokter.md | format | Bilangan desimal memakai titik, padahal ejaan bahasa Indonesia memakai koma sebagai pemisah desimal. Hal yang sama muncul pada "38.5" di daftar demam dan di tabel. |
 | a1209-0831 | books/tonsilektomi/src/content/14_referensi.md | fakta | Daftar penulis pedoman AAO-HNS 2011 ini tampaknya keliru. Sejauh yang tercatat, penulisnya adalah Baugh RF, Archer SM, Mitchell RB, Rosenfeld RM, Amin R, Burns JJ, Darrow DH, Giordano T, Litman RS, ... |
 | a1209-0832 | books/tonsilektomi/src/content/14_referensi.md | fakta | Nama rekan penulis dan rentang halaman artikel ini perlu dicek. Artikel Inuzuka dkk. (2020) di LIO tercatat dengan rekan penulis lain (mis. Mizutari K.) dan halaman yang berbeda. |
+| a1209-0838 | books/virtue-ethics-aristoteles/src/content/07_phronesis-sang-navigasi-dalam-labirin-kehidupan.md | fakta | Bagi Aristoteles, *Sophia* menyangkut hal-hal yang niscaya dan abadi (matematika, prinsip pertama, hal-hal ilahi). Menyebut "hukum alam empiris" sebagai contoh kurang sesuai dengan pengertian itu. ... |
 | a1209-0841 | books/virtue-ethics-aristoteles/src/content/09_konteks-sosial-kebajikan-dalam-komunitas-polis.md | format | Garis bawah di dalam notasi matematika di-escape (`\_`), sedangkan rumus blok di bawahnya memakai `_` biasa. Di KaTeX, `\_` kemungkinan tampil sebagai garis bawah literal ("E_i"), bukan subskrip. ... |
 
 ## Wave 2
-
-228 fact and logic findings in prose, by book.
-
-| Book | Findings |
-|---|---|
-| aerodinamika-dan-desain-airfoil | 9 |
-| analisis-ekspresif-9-summers-10-autumns | 1 |
-| analisis-wacana-kritis-awk-dalam-kriminologi | 5 |
-| arsitektur-kernel-linux | 8 |
-| bias-kognitif | 3 |
-| digital-minimalisme | 2 |
-| ekonomi-laissez-faire | 2 |
-| eksistensialisme-dan-kehendak-bebas | 4 |
-| eksistensialisme-dan-makna-hidup | 2 |
-| elastisitas-harga-permintaan-dan-penawaran | 2 |
-| etimologi-dan-derivasi-anthropos | 3 |
-| filosofi-stoikisme | 3 |
-| gegar-budaya | 2 |
-| geopolitik-dalam-sejarah-piala-dunia | 3 |
-| human-capital-theory | 2 |
-| iklan-digital-dan-penargetan-algoritma | 3 |
-| kecerdasan-interpersonal | 3 |
-| kenapa-kebiasaan-susah-diubah | 3 |
-| kenapa-kita-gampang-percaya-hoax | 3 |
-| literasi-keuangan | 1 |
-| logika-dan-penalaran-kritis | 3 |
-| mekanisme-koping-dan-manajemen-stres | 3 |
-| metakognisi | 2 |
-| metodologi-microteaching | 1 |
-| multiple-intelligences | 4 |
-| neurobiologi-motivasi-dopamin | 8 |
-| neurobiologi-sistem-vestibular | 5 |
-| neuroplastisitas-dalam-belajar | 14 |
-| nudge-theory | 3 |
-| pejorasi-dan-ameliorasi | 3 |
-| pelajaran-hidup-dari-harvest-moon-back-to-nature | 5 |
-| peluruhan-beta | 11 |
-| pembelajaran-multidisiplin | 3 |
-| pengaruh-uang-terhadap-kebahagiaan | 2 |
-| piaget | 2 |
-| psikologi-bencana-dan-manajemen-panik | 5 |
-| psikologi-di-balik-keputusan-finansial-kita | 6 |
-| psikologi-positif | 5 |
-| relief-karmawibhangga-dan-hukum-sebab-akibat | 4 |
-| resiliensi-dan-ketangguhan | 3 |
-| sejarah-evolusi-drama-korea | 9 |
-| siklus-hidrologi-mikrofisika-awan | 8 |
-| simbolisme-alam-dalam-sastra | 1 |
-| sistem-pengendalian-topik-dalam-wacana-pedagogi-di-sekolah-dasar | 1 |
-| sistem-peringatan-dini-early-warning-system | 13 |
-| soft-power-jepang-lewat-manga-dan-anime | 4 |
-| state-of-flow | 3 |
-| strategi-manajemen-kelas-proaktif | 1 |
-| struktur-dan-desain-organisasi | 4 |
-| struktur-pasar-dan-persaingan | 4 |
-| teori-gaya-kelekatan | 4 |
-| teori-permainan-game-theory | 1 |
-| teori-teori-kepribadian | 10 |
-| tonsilektomi | 5 |
-| virtue-ethics-aristoteles | 4 |
