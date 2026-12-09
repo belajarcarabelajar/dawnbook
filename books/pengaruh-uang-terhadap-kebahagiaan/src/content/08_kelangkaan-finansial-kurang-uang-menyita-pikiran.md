@@ -10,7 +10,7 @@ Pada 2013, empat peneliti bernama Anandi Mani, Sendhil Mullainathan, Eldar Shafi
 
 Di beberapa daerah penghasil tebu di India, petani dibayar sekali setahun, tepat setelah panen. Artinya, orang yang sama melewati dua kondisi keuangan yang sangat berbeda dalam satu tahun. Sebelum panen, uang tipis, banyak yang berutang demi bertahan. Setelah panen, uang masuk dan hidup sementara longgar. Orangnya sama, kecerdasannya sama, pekerjaan dan lahan sama. Yang berubah hanya seberapa ketat uang mereka.
 
-Hasil tes kognitif standar di kedua momen itu konsisten. Performa petani sebelum panen jauh lebih rendah dibanding sesudahnya. Orang yang sama tampak lebih lambat bernalar dan lebih mudah salah saat kekurangan. Besar efeknya kira-kira setara dengan kehilangan satu malam tidur penuh, atau penurunan poin IQ yang cukup berarti.
+Hasil tes kognitif standar di kedua momen itu konsisten. Performa petani sebelum panen jauh lebih rendah dibanding sesudahnya. Orang yang sama tampak lebih lambat bernalar dan lebih mudah salah saat kekurangan. Besar efeknya kira-kira setara dengan penurunan poin IQ yang cukup berarti.
 
 Para petani ini tidak sedang kelaparan, karena kebutuhan makan mereka terpenuhi. Yang membedakan kedua masa itu adalah beban "uang harus diatur dengan hati-hati" yang menumpuk di kepala.
 
@@ -64,6 +64,6 @@ Langkah-langkah ini tidak dirancang untuk menyelesaikan persoalan struktural yan
 
 ## Recap
 
-- Studi Mani, Mullainathan, Shafir, dan Zhao (2013) di jurnal Science menunjukkan petani tebu India berperforma jauh lebih rendah pada tes kognitif sebelum panen dibanding setelahnya, dengan efek kira-kira setara kehilangan satu malam tidur penuh, meski kebutuhan makan terpenuhi.
+- Studi Mani, Mullainathan, Shafir, dan Zhao (2013) di jurnal Science menunjukkan petani tebu India berperforma jauh lebih rendah pada tes kognitif sebelum panen dibanding setelahnya, dengan efek yang cukup berarti, meski kebutuhan makan terpenuhi.
 - Kekurangan uang menangkap perhatian dan memakan bandwidth mental, sehingga keputusan, kesabaran, fokus kerja, dan pengasuhan ikut menyusut. Ini pajak kognitif dari kekurangan dan tidak ada kaitannya dengan karakter.
 - Scarcity mindset mempersempit cakrawala dan mendorong fokus jangka pendek, sehingga keputusan jangka panjang mudah tertunda; lingkaran itu bisa berputar sendiri.
