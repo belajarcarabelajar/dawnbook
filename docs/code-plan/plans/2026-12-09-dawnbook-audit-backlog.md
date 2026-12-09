@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-12-09-dawnbook-audit-backlog
-status: Approved
+status: Complete
 version: 1
 runner_contract: true
 author: "Iwan Kurniawan <iwan@belajarcarabelajar.com>"
@@ -20,7 +20,7 @@ tasks:
     impacts: ["the 59 wave-1 backlog decisions, re-decided from the owner's picks of 2026-12-09 - python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-backlog"]
     files: { create: ["/home/belajarcarabelajar/Proyek/batch-kredit-20261209/triase-backlog/results.jsonl"], modify: [], test: [] }
     idempotency_key: "T1:backlog-decisions"
-    skip_if: "python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-backlog"
+    skip_if: "HEAVY_LOCAL=tes-satu-berkas bun test tests/books/audit-fixes-2026-12-09-w2.test.ts"
     verify_exit: 0
     run:
       - cmd: "python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-backlog"
@@ -31,7 +31,7 @@ tasks:
     impacts: ["the edited chapters, their regression data, diagram caches of two books, the ledger and the gates - python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-backlog"]
     files: { create: [], modify: [tests/books/audit-fixes-2026-12-09-w2.data.json, docs/audits/2026-12-09-batch-audit/ledger.jsonl, docs/audits/2026-12-09-batch-audit/LEDGER.md], test: [tests/books/audit-fixes-2026-12-09-w2.test.ts] }
     idempotency_key: "T2:backlog-apply"
-    skip_if: "python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-backlog"
+    skip_if: "HEAVY_LOCAL=tes-satu-berkas bun test tests/books/audit-fixes-2026-12-09-w2.test.ts"
     verify_exit: 0
     run:
       - cmd: "python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-backlog"
@@ -42,7 +42,7 @@ tasks:
     impacts: ["the backlog pull request on GitHub after the owner sample check - gh pr view 2026-12-09-dawnbook-audit-backlog/backlog-w1 --json state"]
     files: { create: [], modify: [], test: [] }
     idempotency_key: "T3:backlog-pr"
-    skip_if: "false"
+    skip_if: "[ \"$(gh pr view 320 --repo belajarcarabelajar/dawnbook --json state --jq .state)\" = MERGED ]"
 ---
 # Dawnbook audit backlog decisions (wave 1, 2026-12-09)
 
@@ -118,3 +118,16 @@ Show the before and after pairs; ask the Manual check gate; open the PR. Merge a
 ## Closeout status
 
 Kept open (owner, 2026-12-09). `plan-closeout.mjs --readiness` exit 3, NEEDS-HUMAN: T1 and T2 DONE, T3 UNPROVEN (rests on the owner's Manual check and PR #320). Reopen after PR #320 merges.
+
+2026-12-09: skip_if checks rewritten to post-merge proofs (owner approved); readiness re-measured on main 0dce4f94.
+
+Complete (owner, Close plan gate, 2026-12-09): `bun scripts/plan-closeout.mjs --readiness` exit 0, READY, measured on origin/main 0dce4f94 after the skip_if rewrite; issue sync CURRENT.
+
+Plan cost (`bun scripts/plan-cost.mjs --plan 2026-12-09-dawnbook-audit-backlog`):
+
+```text
+caveat: other work done in a claiming session, before or after the claim, is also counted
+caveat: a claim behind an env prefix (VAR=x bun ...), inside bash -c or a subshell, or split by a backslash line continuation is not counted
+shared: 1 (matched transcripts that also claimed another plan)
+transcripts: d0a8aad4-9ddb-4dd7-ac04-40ac1dbf50a6.jsonl
+```

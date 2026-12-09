@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-12-09-dawnbook-audit-w1
-status: Approved
+status: Complete
 version: 1
 runner_contract: true
 author: "Iwan Kurniawan <iwan@belajarcarabelajar.com>"
@@ -20,7 +20,7 @@ tasks:
     impacts: ["the 180 wave-1 decision lines that every later task reads - python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w1"]
     files: { create: [], modify: [], test: [] }
     idempotency_key: "T1:wave1-decisions-valid"
-    skip_if: "python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w1"
+    skip_if: "HEAVY_LOCAL=tes-satu-berkas bun test tests/books/audit-fixes-2026-12-09.test.ts"
     verify_exit: 0
     run:
       - cmd: "python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w1"
@@ -42,7 +42,7 @@ tasks:
     impacts: ["a new data-driven book test that later content edits must keep green - HEAVY_LOCAL=tes-satu-berkas bun test tests/books/audit-fixes-2026-12-09.test.ts"]
     files: { create: [tests/books/audit-fixes-2026-12-09.test.ts, tests/books/audit-fixes-2026-12-09.data.json, "/home/belajarcarabelajar/Proyek/batch-kredit-20261209/make_regression_data.py"], modify: [], test: [] }
     idempotency_key: "T3:regression-test-red"
-    skip_if: "! git diff --quiet origin/main -- books"
+    skip_if: "git merge-base --is-ancestor ce649efda59e8b415b05d490918272325938b641 origin/main"
     verify_exit: 0
     run:
       - cmd: "HEAVY_LOCAL=tes-satu-berkas bun test tests/books/audit-fixes-2026-12-09.test.ts"
@@ -53,7 +53,7 @@ tasks:
     impacts: ["the chapter files of 37 books in the session worktree - python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w1"]
     files: { create: ["/home/belajarcarabelajar/Proyek/batch-kredit-20261209/verify_applied.py"], modify: [], test: [tests/books/audit-fixes-2026-12-09.test.ts] }
     idempotency_key: "T4:apply-and-exact-diff"
-    skip_if: "python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w1"
+    skip_if: "HEAVY_LOCAL=tes-satu-berkas bun test tests/books/audit-fixes-2026-12-09.test.ts"
     verify_exit: 0
     run:
       - cmd: "python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w1"
@@ -68,7 +68,7 @@ tasks:
     impacts: ["the branch history: one commit per book with the author from its book.toml - git log --format=%an origin/main..HEAD"]
     files: { create: [], modify: [], test: [] }
     idempotency_key: "T5:commit-per-book"
-    skip_if: "git diff --quiet HEAD -- books tests && ! git diff --quiet origin/main HEAD -- books"
+    skip_if: "git merge-base --is-ancestor ce649efda59e8b415b05d490918272325938b641 origin/main"
     verify_exit: 0
     run:
       - cmd: "git diff --quiet HEAD -- books tests"
@@ -112,7 +112,7 @@ tasks:
     impacts: ["one pull request on GitHub for the session branch - gh pr view 2026-12-09-dawnbook-audit-w1/audit-w1 --json state"]
     files: { create: [], modify: [], test: [] }
     idempotency_key: "T8:pull-request"
-    skip_if: "false"
+    skip_if: "[ \"$(gh pr view 313 --repo belajarcarabelajar/dawnbook --json state --jq .state)\" = MERGED ]"
 ---
 # Dawnbook audit fixes, wave 1 (batch audit 2026-12-09)
 
@@ -215,6 +215,7 @@ Already run once on 2026-12-09: `validate_triage.py` exit 0, 180 decisions; a pl
 A reviewer agent (not the triage model) reads every adapt decision, every edit that touches math or code, every list-indentation fix and every heading edit as an old and new pair in its chapter context, and writes `triase-w1/review.md` with P1 (wrong or breaks a rule), P2 (worse than needed) and P3 (taste) per id. The parent fixes each P1 and P2 in `decisions.jsonl` (edit the line, or turn it into reject or backlog) and reruns the validator.
 - [x] Step 1: Dispatch the reviewer with the flagged ids and chapter paths; read the report
 - [x] Step 2: Patch the decisions; run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w1` | expect: exit 0 | retry: 0 | on_fail: fix and rerun
+- [x] Step 3: Evidence: reviewer report `triase-w1/review.md` (47 flagged: 43 OK, 0 P1, 1 P2, 3 P3); a1209-0486 (P2) and a1209-0196 (P3) turned into backlog via `overrides.jsonl`; `validate_triage.py` exit 0.
 
 ### Task T3: Regression test, RED
 `make_regression_data.py` writes `tests/books/audit-fixes-2026-12-09.data.json` from the reviewed apply and adapt edits, in the 2026-10-24 format (`o`: removed text that must not return, when `old` is not inside `new`; `n`: fixed text that must be present otherwise). The test file copies the shape of `tests/books/audit-fixes-2026-10-24.test.ts`.
@@ -242,6 +243,7 @@ Author from each book's `book.toml`; message `content(books): apply the 2026-12-
 
 ### Task T7: Owner sample check
 Show 15 before and after pairs (all categories, including the flagged math or code ones) and the gate exit codes in chat, then ask the `Manual check` gate. A note that something is wrong loops back to T4 for that book.
+- [x] Step 1: Evidence: 15 before/after pairs (`triase-w1/sampel-T7.md`) shown in chat; the owner answered "Looks right, open PR" via AskUserQuestion (Manual check gate) on 2026-12-09.
 
 ### Task T8: Pull request
 `bun ~/vivera/scripts/pr-registry.mjs open audit-w1 --title "content(books): apply the 2026-12-09 audit fixes, wave 1" --body-file <body>`; the body lists counts, the gate exit codes and the wave-2 backlog. Merge, deploy and seed are asked separately.
@@ -258,3 +260,16 @@ Manual check gate, 2026-12-09: owner approved the 15-pair sample ("Looks right, 
 ## Closeout status
 
 Kept open (owner, Close plan gate, 2026-12-09). Readiness: `bun scripts/plan-closeout.mjs --readiness` exit 3, NEEDS-HUMAN: T2, T7, T8 have `skip_if: false` (reviewer report, Manual check answer, PR); 0 open boxes. Sweep follow-ups done on this branch: validator voice-cap check (planted a1209-0163 "tetap" fixture exit 1, real run exit 0), five test anchors widened to 15+ chars (`5df7c3ef`), 11 one-line display formulas in 6 files wrapped as protected blocks (`ba09e271`..`b497e099`); at `b497e099` via ma-run voice, structure, headings, audit tests each exit 0. Remaining: merge of PR #313 (asked separately). Reopen the question after PR #313 merges.
+
+2026-12-09: skip_if checks rewritten to post-merge proofs (owner approved); readiness re-measured on main 0dce4f94.
+
+Complete (owner, Close plan gate, 2026-12-09): `bun scripts/plan-closeout.mjs --readiness` exit 0, READY (2 asserted), measured on origin/main 0dce4f94 after the skip_if rewrite; issue sync CURRENT.
+
+Plan cost (`bun scripts/plan-cost.mjs --plan 2026-12-09-dawnbook-audit-w1`):
+
+```text
+caveat: other work done in a claiming session, before or after the claim, is also counted
+caveat: a claim behind an env prefix (VAR=x bun ...), inside bash -c or a subshell, or split by a backslash line continuation is not counted
+shared: 1 (matched transcripts that also claimed another plan)
+transcripts: d0a8aad4-9ddb-4dd7-ac04-40ac1dbf50a6.jsonl
+```
