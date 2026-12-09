@@ -96,7 +96,7 @@ Bayangkan tim IT yang harus melindungi peladen (*server*) dari serangan. Jika me
 
 Dalam tenis, jika seorang pemain selalu melakukan servis *wide* (melebar) saat poin kritis, lawan akan bersiap di posisi tersebut.
 
-- **Fakta Menarik:** Penelitian terhadap data servis tenis profesional menunjukkan bahwa pemain papan atas dunia memiliki distribusi servis yang mendekati Ekuilibrium Nash strategi campuran, sehingga servis mereka hampir tidak mungkin diprediksi secara statistik.
+- **Fakta Menarik:** Penelitian terhadap data servis tenis profesional menunjukkan bahwa pemain papan atas dunia memiliki distribusi servis yang mendekati Ekuilibrium Nash strategi campuran, sehingga servis mereka sulit diprediksi secara statistik.
 
 #### C. Penegakan Hukum
 
