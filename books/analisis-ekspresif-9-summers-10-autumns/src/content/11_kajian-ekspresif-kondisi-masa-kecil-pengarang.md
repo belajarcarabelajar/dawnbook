@@ -16,7 +16,7 @@ Kenangan masa kecil ini terekspresikan sebagai fondasi ketangguhan mental Iwan d
 
 ### Keterbatasan Fasilitas yang Memicu Tekad
 
-Melalui telaah biografis terhadap bab masa kecil Iwan, kita melihat bagaimana keterbatasan fasilitas belajar fisik (seperti belajar di bawah redupnya lampu minyak petromaks di Batu) dimanfaatkan oleh pengarang untuk memvalidasi dorongan psikologisnya. Keterbatasan ruang tidur dan mainan secara ekspresif didefinisikan kembali oleh penulis sebagai 'bahan bakar' yang memicu tekad kuat untuk mengeluarkan keluarganya dari kemiskinan. Dalam novel, keterbatasan itu tidak tampil sebagai trauma yang melumpuhkan.
+Melalui telaah biografis terhadap bab masa kecil Iwan, kita melihat bagaimana keterbatasan fasilitas belajar fisik (seperti belajar di bawah lampu minyak di Batu) dimanfaatkan oleh pengarang untuk memvalidasi dorongan psikologisnya. Keterbatasan ruang tidur dan mainan secara ekspresif didefinisikan kembali oleh penulis sebagai 'bahan bakar' yang memicu tekad kuat untuk mengeluarkan keluarganya dari kemiskinan. Dalam novel, keterbatasan itu tidak tampil sebagai trauma yang melumpuhkan.
 
 ### Dari Masa Kecil ke Teladan Orang Tua
 
