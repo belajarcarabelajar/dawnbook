@@ -47,7 +47,7 @@ Terjadi ketika $\text{Tantangan} \approx \text{Keterampilan}$, dan keduanya cuku
 
 ## 3\. Delapan Spektrum Pengalaman (The Experience Fluctuation Model)
 
-Seiring berkembangnya riset, Csikszentmihalyi memperhalus model ini menjadi 8 kondisi emosional yang lebih spesifik:
+Seiring berkembangnya riset, model ini diperhalus menjadi 8 kondisi emosional yang lebih spesifik:
 
 | Kondisi | Tantangan | Keterampilan | Deskripsi |
 | --- | --- | --- | --- |

@@ -46,7 +46,7 @@ Mihaly secara resmi menggunakan istilah ini untuk menggambarkan kondisi mental k
 
 Dari sejarah risetnya, Mihaly merumuskan bahwa *Flow* adalah **Pengalaman Optimal**. Pengalaman ini menuntut keterlibatan aktif, dan karena itu berbeda dari relaksasi seperti menonton TV atau berjemur di pantai.
 
-Dalam catatan risetnya, ia sering menggambarkan hubungan antara tantangan dan keterampilan. Meskipun grafik formalnya akan dibahas di bagian lain, sejarah mencatat bahwa Mihaly menemukan "titik manis" ini melalui observasi terhadap berbagai kelompok, mulai dari seniman hingga atlet:
+Dalam catatan risetnya, ia sering menggambarkan hubungan antara tantangan dan keterampilan. Meskipun grafik formalnya akan dibahas di bagian lain, Mihaly menemukan "titik manis" ini melalui observasi terhadap berbagai kelompok, mulai dari seniman hingga atlet. Rumus berikut hanyalah ilustrasi sederhana:
 
 <div>
 $$
