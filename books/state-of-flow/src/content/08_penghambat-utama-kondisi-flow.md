@@ -12,7 +12,7 @@ Otak secara insting akan mengalihkan perhatian ke stimulus baru tersebut. Waktu 
 
 > **Pesan Penting:** Dalam wawancara dengan Gallup pada 2006, peneliti Gloria Mark menyebut pekerjaan yang terputus rata-rata baru dilanjutkan **23 menit 15 detik** kemudian, biasanya setelah sekitar dua tugas lain dikerjakan lebih dulu.
 
-Jika kita asumsikan $T$ adalah waktu yang dibutuhkan untuk mencapai *flow* dan $d$ adalah frekuensi gangguan, maka probabilitas masuk ke kondisi *flow* ($\text{P}\_f$) dapat digambarkan secara konseptual sebagai:
+Jika kita asumsikan $d$ adalah frekuensi gangguan, maka probabilitas masuk ke kondisi *flow* ($\text{P}\_f$) dapat digambarkan secara konseptual sebagai:
 
 <div>
 $$

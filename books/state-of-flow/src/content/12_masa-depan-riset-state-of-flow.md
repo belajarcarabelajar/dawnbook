@@ -32,7 +32,7 @@ Industri game adalah pelopor dalam penerapan teori *flow*. Namun, masa depannya 
 
 Pernahkah kamu merasa sebuah game tiba-tiba menjadi terlalu sulit atau justru terlalu membosankan? Riset masa depan berfokus pada algoritma **Dynamic Difficulty Adjustment (DDA)** yang didukung oleh AI.
 
-- **Skenario:** Jika AI mendeteksi kamu mulai sering melakukan kesalahan (indikasi *Anxiety*), ia akan mengubah tata letak level secara *procedural* agar sesuai dengan gaya bermain kamu.
+- **Skenario:** Jika AI mendeteksi kamu mulai sering melakukan kesalahan (indikasi *Anxiety*), ia akan mengubah tata letak level secara *procedural* agar tantangan kembali seimbang dengan keterampilan kamu.
 - **Real-world Application:** Game seperti *Left 4 Dead* telah menggunakan "AI Director", tetapi masa depan akan melibatkan pengenalan emosi melalui kamera wajah atau sensor detak jantung pemain untuk memastikan pemain tetap berada dalam keseimbangan matematis:
    $$\frac{\text{Tantangan}}{\text{Keterampilan}} \approx 1$$
 
