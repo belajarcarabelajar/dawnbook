@@ -93,7 +93,7 @@ Efektivitas pelatihan kesiapsiagaan bergantung pada tingkat kemiripan (*fidelity
 | :--- | :--- | :--- | :--- |
 | **Low-Fidelity (Latihan Meja / TTX)** | Diskusi berbasis peta dan skenario di atas meja (*Tabletop Exercise*). | Rendah: Tanpa tekanan fisik, fokus pada nalar logis. | Evaluasi rantai komando, alur komunikasi, dan koordinasi regulasi. |
 | **Medium-Fidelity (Drill Fungsional)** | Simulasi fungsional parsial (misal: evakuasi lantai tertentu dengan alarm). | Sedang: Menggunakan sinyal visual dan audio dasar. | Kecepatan evakuasi rute primer dan verifikasi titik kumpul (*assembly point*). |
-| **High-Fidelity (Simulasi Lapangan Penuh)** | Rekayasa skenario skala penuh dengan asap buatan, pemadaman listrik, distorsi suara, dan korban buatan (*moulage*). | Tinggi: Melibatkan saturasi sensorik dan disorientasi spasial. | Pengujian memori prosedural, ketahanan emosional, dan fleksibilitas improvisasi tim. |
+| **High-Fidelity (Simulasi Lapangan Penuh)** | Rekayasa skenario skala penuh dengan asap buatan, pemadaman listrik, distorsi suara, dan korban simulasi dengan riasan luka (*moulage*). | Tinggi: Melibatkan saturasi sensorik dan disorientasi spasial. | Pengujian memori prosedural, ketahanan emosional, dan fleksibilitas improvisasi tim. |
 
 Komponen penting dalam simulasi berfidelitas tinggi mencakup:
 - **Realisme Sensorik (*Sensory Fidelity*):** Rangsangan auditori (deru sirene), visual (pencahayaan darurat minim), dan taktil membantu sistem saraf mengenali pola bahaya sesungguhnya.
@@ -132,7 +132,7 @@ Keberhasilan ini berakar pada pelatihan berbasis simulator, pemahaman mendalam a
 
 Penguatan kesiapsiagaan mental bisa dilakukan tanpa fasilitas simulator yang mahal. Teknik latihan mental (*Mental Rehearsal* / *Motor Imagery*) yang dipadukan dengan *In Vivo Exposure* terbukti efektif memperkuat memori prosedural:
 
-1. **Pemetaan Skenario Spesifik:** Tetapkan skenario bahaya yang relevan secara geografis (misalnya gempa bumi saat berada di tempat tidur pada malam hari).
+1. **Pemetaan Skenario Spesifik:** Tetapkan skenario bahaya yang relevan secara geografis (misalnya gempa bumi saat kamu berada di dalam ruangan pada malam hari).
 2. **Keterlibatan Multi-Sensorik:** Visualisasikan secara detail bunyi getaran dinding, padamnya instalasi penerangan, penurunan suhu ruangan, serta bau debu reruntuhan.
 3. **Latihan Fisik Kering (*Dry Run*):** Gerakkan tubuh secara nyata mengikuti urutan perlindungan (merunduk, melindungi kepala di bawah kolong meja, dan berpegangan erat pada kaki meja).
 4. **Pengulangan Hingga Titik Habituasi:** Lakukan pengondisian ini secara berkala hingga rasa cemas mereda dan respons motorik berubah menjadi tindakan wajar yang otomatis. Habituasi mental menandakan bahwa sistem saraf telah mereklasifikasi skenario darurat dari ancaman yang asing menjadi rangkaian tugas yang dapat dikelola.
