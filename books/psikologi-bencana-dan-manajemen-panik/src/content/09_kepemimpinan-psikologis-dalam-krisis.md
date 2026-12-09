@@ -36,7 +36,7 @@ Seorang pemimpin krisis berfungsi sebagai **regulator eksternal** bagi sistem sa
 | Aspek Regulasi | Respons Disfungsional | Pendekatan Regulasi Efektif |
 | :--- | :--- | :--- |
 | **Validasi Emosi** | Menyangkal bahaya (*"Jangan takut, ini bukan apa-apa!"*) | Mengakui realitas (*"Situasi ini memang darurat, namun kita bergerak teratur sekarang."*) |
-| **Penyampaian Data** | Membanjiri informasi tidak pasti | Menyampaikan instruksi operasional yang dapat segera ditindaklanjuti |
+| **Penyampaian Data** | Membanjiri massa dengan informasi yang tidak pasti | Menyampaikan instruksi operasional yang dapat segera ditindaklanjuti |
 | **Respons Fisiologis** | Napas pendek dan hiperventilasi | Penerapan *tactical breathing* untuk menormalkan ritme somatik |
 
 #### Strategi Jangkar Psikologis (*Psychological Anchoring*)
@@ -134,7 +134,7 @@ Untuk mencegah kelumpuhan analisis di tengah ancaman, pembatasan kognitif ditera
 
 * **Otoritas Berakar pada Ketenangan:** Pengendalian terhadap situasi krisis bermula dari kemampuan mengendalikan respons somatik dan fisiologis diri sendiri.
 * **Proyeksi Multimodal:** Kombinasi bahasa tubuh yang terbuka serta suara berbasis diafragma menjadi penanda visual dan auditori kepemimpinan yang dapat diandalkan.
-* **Aktivasi Agensi Melalui Tugas Mikro:** Pembagian tugas konkret secara cepat memecahkan kelumpuhan kognitif dan memulihkan fungsi rasional korban bencana.
+* **Aktivasi Agensi Melalui Tugas Mikro:** Pembagian tugas konkret secara cepat mengatasi kelumpuhan kognitif dan memulihkan fungsi rasional korban bencana.
 * **Peran Mercusuar:** Pemimpin psikologis bertindak sebagai pemandu arah dan pemberi kepastian tindakan. Ia tidak menyebarkan histeria atau janji tanpa dasar.
 
 > **Refleksi Filosofis:** Kepemimpinan psikologis pada dasarnya melayani keselamatan bersama. Ego dan hierarki kekuasaan tidak menjadi pendorongnya. Kepemimpinan ini terlihat saat kehadiran seseorang membuat kelompok berani bertahan hidup dan saling melindungi.
