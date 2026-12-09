@@ -56,7 +56,8 @@ Untuk membangun fondasi yang kuat, kita perlu memahami elemen-elemen yang memben
 - **Regulasi Emosi:** Kemampuan untuk tetap tenang di bawah tekanan (akan dibahas lebih dalam di bagian *Kecerdasan Emosional*).
 - **Optimisme Realistis:** Percaya bahwa hal baik akan terjadi, sambil sadar akan tantangan yang ada.
 - **Efikasi Diri:** Keyakinan pada kemampuan diri sendiri untuk memecahkan masalah.
-   $$\text{Resiliensi} \approx (\text{Kekuatan Internal} + \text{Dukungan Eksternal}) \times \text{Adaptabilitas}$$
+
+$$\text{Resiliensi} \approx (\text{Kekuatan Internal} + \text{Dukungan Eksternal}) \times \text{Adaptabilitas}$$
 
 ## 5\. Kegagalan Proyek Peluncuran Produk
 
