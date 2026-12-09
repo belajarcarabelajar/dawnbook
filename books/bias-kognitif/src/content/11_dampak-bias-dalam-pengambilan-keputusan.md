@@ -64,7 +64,7 @@ Pernahkah kamu mendengar kalimat, *"Harusnya dari awal sudah jelas, jangan lewat
 
 ### Fundamental Attribution Error
 
-Kita cenderung menilai kesalahan diri sendiri berdasarkan **situasi**, tetapi menilai kesalahan orang lain berdasarkan **karakter** mereka.
+Kita cenderung menilai kesalahan orang lain berdasarkan **karakter** mereka. Saat menilai diri sendiri, kita lebih condong ke **situasi**, dan selisih kedua cara menilai ini disebut *actor-observer bias*.
 
 - **Diri sendiri:** "Aku telat karena jalanan macet parah." (Situasi)
 - **Orang lain:** "Dia telat karena memang orangnya tidak disiplin." (Karakter)
