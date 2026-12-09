@@ -49,7 +49,9 @@ Bagaimana seorang perempuan (atau individu mana pun yang terbelenggu konstruksi 
 
 Mari kita lihat bagaimana teori ini bekerja dalam praktik sehari-hari.
 
-**Pilihan Karier vs. Ekspektasi Keluarga** Sinta adalah seorang insinyur mesin yang berbakat (Transendensi). Namun, keluarganya terus menekankan bahwa ia harus segera menikah dan berhenti bekerja lembur karena "perempuan seharusnya di rumah menjaga keharmonisan" (Imanensi).
+**Pilihan Karier vs. Ekspektasi Keluarga**
+
+Sinta adalah seorang insinyur mesin yang berbakat (Transendensi). Namun, keluarganya terus menekankan bahwa ia harus segera menikah dan berhenti bekerja lembur karena "perempuan seharusnya di rumah menjaga keharmonisan" (Imanensi).
 
 Dalam sudut pandang Beauvoir, andai Sinta menyerah pada tekanan keluarga hanya demi mematuhi apa yang ia yakini sebagai "kodrat perempuan," ia sesungguhnya sedang terjebak dalam *Bad Faith* atau keyakinan buruk.
 
