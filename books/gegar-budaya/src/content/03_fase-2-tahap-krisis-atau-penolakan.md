@@ -79,7 +79,7 @@ Beberapa bentuk penolakan dalam fase ini:
 Jika kamu atau rekanmu sedang mengalami hal ini, langkah pertama adalah **kesadaran (awareness)**.
 
 - **Validasi Perasaan:** Sadarilah bahwa merasa marah atau sedih adalah bagian normal dari proses "pendewasaan" budaya. Perasaan itu tanda bahwa kamu sedang bertumbuh.
-- **Identifikasi Pemicu:** Apakah kamu marah karena orangnya, atau karena kamu lelah bahasa? Sering kali, kelelahan linguistik ($\text{Linguistic Fatigue}$) disalahartikan sebagai kebencian terhadap budaya.
+- **Identifikasi Pemicu:** Apakah kamu marah karena orangnya, atau karena kamu lelah bahasa? Sering kali, kelelahan linguistik (*linguistic fatigue*) disalahartikan sebagai kebencian terhadap budaya.
 - **Kurangi Perbandingan:** Berhenti menggunakan kata "harusnya". Lihat budaya baru sebagai sesuatu yang "berbeda".
 
 **Penting:** Jangan mengambil keputusan besar di fase ini. Banyak orang memutuskan untuk berhenti kuliah atau berhenti bekerja dan pulang ke negara asal saat berada di puncak fase krisis. Ingatlah bahwa ini adalah kondisi emosional yang bersifat sementara.
