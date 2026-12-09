@@ -59,7 +59,7 @@ Memento Mori berfungsi sebagai **filter keputusan**. Saat kamu dihadapkan pada s
 
 ### Email Atasan yang Agak Kasar
 
-Ukuran sederhana lain untuk filter ini adalah bertanya apakah kejadian ini merusak karakter atau kebajikan kamu. Kalau tidak, abaikan, karena waktu terlalu berharga. Kalau kejadian itu menyangkut prinsip atau kasih sayang, berikan perhatian penuh. Email atasan yang agak kasar, misalnya, tidak merusak kebajikan kamu, jadi kamu bisa mengabaikannya.
+Ukuran sederhana lain untuk filter ini adalah bertanya apakah kejadian ini menyangkut karakter atau kebajikan kamu. Kalau tidak, abaikan, karena waktu terlalu berharga. Kalau kejadian itu menyangkut prinsip atau kasih sayang, berikan perhatian penuh. Email atasan yang agak kasar, misalnya, tidak menyangkut kebajikan kamu, jadi kamu bisa mengabaikannya.
 
 ## 5\. Latihan Meditasi Memento Mori
 

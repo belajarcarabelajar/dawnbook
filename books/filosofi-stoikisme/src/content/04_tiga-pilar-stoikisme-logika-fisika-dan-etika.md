@@ -77,7 +77,7 @@ Mari kita lihat bagaimana ketiga pilar ini bekerja dalam skenario nyata ketika k
 2. **Gunakan Fisika:**
 	- *Pemahaman:* Sadari bahwa ada faktor eksternal (ekonomi, keputusan klien, waktu) yang merupakan bagian dari hukum sebab-akibat di alam semesta. Kamu adalah bagian dari sistem yang kompleks, dan kegagalan adalah bagian alami dari proses pertumbuhan.
 3. **Gunakan Etika:**
-	- *Tindakan:* Apa yang bisa dilakukan sekarang? Bertindak dengan integritas. Akui kesalahan, pelajari apa yang bisa diperbaiki, dan tetap bekerja dengan tekun. Fokus pada karakter kamu (kebajikan), dan biarkan bonus yang hilang itu berlalu.
+	- *Tindakan:* Apa yang bisa dilakukan sekarang? Bertindak dengan integritas. Akui kesalahan, pelajari apa yang bisa diperbaiki, dan tetap bekerja dengan tekun. Fokus pada karakter kamu (kebajikan), dan biarkan hasil yang di luar kendali kamu itu berlalu.
 
 ## Ringkasan Struktur Stoik
 

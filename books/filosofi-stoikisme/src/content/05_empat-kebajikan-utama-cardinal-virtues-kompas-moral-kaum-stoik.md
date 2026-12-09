@@ -63,7 +63,7 @@ Mari kita lihat bagaimana keempat kebajikan ini bekerja dalam satu situasi prakt
 
 **Skenario:** Atasan kamu meminta kamu untuk memalsukan laporan keuangan agar terlihat lebih menguntungkan bagi investor.
 
-1. **Kebijaksanaan (Wisdom):** Kamu menyadari bahwa memalsukan laporan adalah tindakan yang salah secara logika dan akan membawa risiko jangka panjang yang besar bagi perusahaan dan reputasi kamu. Kamu membedakan antara keuntungan jangka pendek (kendali atasan) dan integritas jangka panjang (kendali kamu).
+1. **Kebijaksanaan (Wisdom):** Kamu menyadari bahwa memalsukan laporan adalah tindakan yang salah secara logika dan akan membawa risiko jangka panjang yang besar bagi perusahaan dan reputasi kamu. Kamu membedakan antara hal di luar kendali kamu (permintaan atasan) dan hal yang ada dalam kendali kamu (keputusan dan integritas kamu).
 2. **Keadilan (Justice):** Kamu memikirkan para investor yang telah memercayakan uang mereka. Kamu tahu bahwa mereka berhak mendapatkan informasi yang jujur. Membohongi mereka adalah pelanggaran terhadap kewajiban sosial kamu.
 3. **Keberanian (Courage):** Kamu merasa takut akan dipecat atau dimarahi. Namun, kamu memutuskan untuk tetap menolak permintaan tersebut karena memegang prinsip moral lebih penting daripada rasa aman sementara.
 4. **Menahan Diri (Temperance):** Kamu tidak bereaksi dengan amarah atau kebencian kepada atasan tersebut. Kamu tetap tenang, tidak terbawa emosi, dan menyampaikan penolakan kamu dengan cara yang profesional dan terkendali.
