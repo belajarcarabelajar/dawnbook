@@ -28,7 +28,7 @@ Ketika pikiran stres, tubuh akan mengirimkan sinyal peringatan. Gejala fisik ini
 
 ### Gangguan Tidur (Insomnia atau Hipersomnia)
 
-Gegar budaya mengganggu ritme sirkadian kita lewat dua jalan sekaligus, yaitu perbedaan zona waktu (jet lag) dan beban pikiran.
+Ritme sirkadian kita bisa terganggu oleh perbedaan zona waktu (jet lag), lalu diperparah oleh beban pikiran akibat gegar budaya.
 
 - **Insomnia:** Kesulitan tidur karena otak terus berputar memikirkan interaksi sosial di siang hari.
 - **Hipersomnia:** Keinginan untuk tidur sepanjang waktu sebagai bentuk pelarian dari realitas yang melelahkan.

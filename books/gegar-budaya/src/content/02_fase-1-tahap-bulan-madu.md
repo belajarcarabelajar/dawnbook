@@ -37,7 +37,8 @@ Secara evolusioner dan psikologis, fase bulan madu berfungsi sebagai "bantalan" 
 
 1. **Mekanisme Pertahanan Diri:** Antusiasme yang tinggi membantu kita mengatasi kelelahan dan gangguan jam biologis akibat perbedaan zona waktu (*jet lag*) dan proses birokrasi yang melelahkan saat pindah.
 2. **Pemrosesan Informasi Selektif:** Otak kita secara tidak sadar menyaring informasi negatif dan lebih fokus pada hal-hal yang memvalidasi keputusan kita untuk pindah. Kita ingin membuktikan pada diri sendiri bahwa "keputusanku pindah ke sini adalah keputusan terbaik!"
-3. **Durasi Periode Bulan Madu:** Biasanya berlangsung antara **2 minggu hingga 6 bulan**, tergantung pada seberapa besar perbedaan budaya dan tingkat persiapan individu tersebut.
+
+**Durasi Periode Bulan Madu:** Biasanya berlangsung antara **2 minggu hingga 6 bulan**, tergantung pada seberapa besar perbedaan budaya dan tingkat persiapan individu tersebut.
 
 ## 4. Kisah Aris di Tokyo
 
