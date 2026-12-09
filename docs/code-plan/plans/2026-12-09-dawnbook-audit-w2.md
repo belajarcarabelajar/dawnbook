@@ -1,0 +1,245 @@
+---
+schema: ultra-plan/v1
+plan_id: 2026-12-09-dawnbook-audit-w2
+status: Draft
+version: 1
+runner_contract: true
+author: "Iwan Kurniawan <iwan@belajarcarabelajar.com>"
+defaults:
+  retry_transient_max: 1
+  step_timeout_s: 300
+  on_precondition_fail: stop-task-continue-independent
+  allow_loose_skip_if: []
+  require_impacts: true
+  allow_no_impacts: []
+  require_traceability: true
+  retry_if: any
+tasks:
+  - id: T1
+    depends_on: []
+    impacts: ["the 504 wave-2 findings every later task reads, each anchored once in current main - python3 -I $HOME/Proyek/batch-kredit-20261209/anchor_w2.py $HOME/Proyek/batch-kredit-20261209 $HOME/Proyek/dawnbook"]
+    files: { create: ["/home/belajarcarabelajar/Proyek/batch-kredit-20261209/anchor_w2.py"], modify: [], test: [] }
+    idempotency_key: "T1:wave2-anchors"
+    skip_if: "python3 -I $HOME/Proyek/batch-kredit-20261209/anchor_w2.py $HOME/Proyek/batch-kredit-20261209 $HOME/Proyek/dawnbook"
+    verify_exit: 0
+    run:
+      - cmd: "python3 -I $HOME/Proyek/batch-kredit-20261209/anchor_w2.py $HOME/Proyek/batch-kredit-20261209 $HOME/Proyek/dawnbook"
+        expect_exit: 0
+        retry: 0
+  - id: T2
+    depends_on: [T1]
+    impacts: ["the 276 logic decisions of the batch triage - python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"]
+    files: { create: ["/home/belajarcarabelajar/Proyek/batch-kredit-20261209/build_triage_w2.py"], modify: [], test: [] }
+    idempotency_key: "T2:logic-triage"
+    skip_if: "python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"
+    verify_exit: 0
+    run:
+      - cmd: "python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"
+        expect_exit: 0
+        retry: 0
+  - id: T3
+    depends_on: [T1]
+    impacts: ["the 228 fact decisions with their evidence (soften, or an opened source with a quoted passage) - python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-fakta"]
+    files: { create: [], modify: ["/home/belajarcarabelajar/Proyek/batch-kredit-20261209/validate_triage.py"], test: [] }
+    idempotency_key: "T3:fact-triage"
+    skip_if: "python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-fakta"
+    verify_exit: 0
+    run:
+      - cmd: "python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-fakta"
+        expect_exit: 0
+        retry: 0
+  - id: T4
+    depends_on: [T2, T3]
+    impacts: ["flagged logic decisions and a sample of fact sources a reviewer may turn into reject or backlog - python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-fakta"]
+    files: { create: ["/home/belajarcarabelajar/Proyek/batch-kredit-20261209/triase-w2-logika/review.md", "/home/belajarcarabelajar/Proyek/batch-kredit-20261209/triase-w2-fakta/review.md"], modify: [], test: [] }
+    idempotency_key: "T4:independent-review"
+    skip_if: "false"
+  - id: T5
+    depends_on: [T4]
+    impacts: ["logic edits in the chapters of the w2-logika worktree, their regression test, commits per book and gates - python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"]
+    files: { create: [tests/books/audit-fixes-2026-12-09-w2.test.ts, tests/books/audit-fixes-2026-12-09-w2.data.json], modify: [docs/audits/2026-12-09-batch-audit/ledger.jsonl, docs/audits/2026-12-09-batch-audit/LEDGER.md], test: [tests/books/audit-fixes-2026-12-09-w2.test.ts] }
+    idempotency_key: "T5:logic-apply"
+    skip_if: "python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"
+    verify_exit: 0
+    run:
+      - cmd: "python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"
+        expect_exit: 0
+        retry: 0
+      - cmd: "ma-run -C /mnt/belajarcarabelajar/wt/dawnbook-wt/w2-logika -- bun run check:voice"
+        expect_exit: 0
+        retry: 1
+        timeout_s: 1800
+  - id: T6
+    depends_on: [T5]
+    impacts: ["pull request A on GitHub after the owner sample check - gh pr view 2026-12-09-dawnbook-audit-w2/w2-logika --json state"]
+    files: { create: [], modify: [], test: [] }
+    idempotency_key: "T6:logic-pr"
+    skip_if: "false"
+  - id: T7
+    depends_on: [T6]
+    impacts: ["fact edits in the chapters of the w2-fakta worktree, regression data, commits per book, gates and the quiz answer-key re-check - python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w2-fakta"]
+    files: { create: [], modify: [tests/books/audit-fixes-2026-12-09-w2.data.json, docs/audits/2026-12-09-batch-audit/ledger.jsonl, docs/audits/2026-12-09-batch-audit/LEDGER.md], test: [tests/books/audit-fixes-2026-12-09-w2.test.ts] }
+    idempotency_key: "T7:fact-apply"
+    skip_if: "python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w2-fakta"
+    verify_exit: 0
+    run:
+      - cmd: "python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w2-fakta"
+        expect_exit: 0
+        retry: 0
+      - cmd: "ma-run -C /mnt/belajarcarabelajar/wt/dawnbook-wt/w2-fakta -- bun run check:voice"
+        expect_exit: 0
+        retry: 1
+        timeout_s: 1800
+  - id: T8
+    depends_on: [T7]
+    impacts: ["pull request B on GitHub after the owner sample check - gh pr view 2026-12-09-dawnbook-audit-w2/w2-fakta --json state"]
+    files: { create: [], modify: [], test: [] }
+    idempotency_key: "T8:fact-pr"
+    skip_if: "false"
+---
+# Dawnbook audit fixes, wave 2 (batch audit 2026-12-09)
+
+> For agentic workers: REQUIRED EXECUTION METHOD: Batch API for T2, delegated subagents for T3, T4, T5 and T7 apply, inline for the rest. Steps use checkbox syntax.
+
+**Goal:** settle every one of the 504 wave-2 findings (276 logika, 228 fakta, prose, second opinion valid) with one recorded outcome and apply the trustworthy fixes in two pull requests.
+**Architecture:** the wave-1 pipeline (plan `2026-12-09-dawnbook-audit-w1`: triage, validator, independent review, Edit-tool apply, exact-diff guard, regression test, ledger) with two triage tracks. Logic findings are decided from the chapter text alone, so they run on the Batch API (owner approved ~$4-8 on 2026-12-09). Fact findings run in web-capable subagents, one owner per book, under the evidence contract below.
+**Tech Stack:** Markdown chapters (mdBook), Bun tests, Python 3 tools in `~/Proyek/batch-kredit-20261209/` (not scratch), TinyFish search and fetch for sources.
+**Active Project Profile:** repository `~/Proyek/dawnbook`, base `origin/main` = `ef591d02` (after PR #313 and #314, deployed 2026-12-09). Session A `w2-logika` (worktree `/mnt/belajarcarabelajar/wt/dawnbook-wt/w2-logika`), session B `w2-fakta` claimed after PR A merges. Gates: `check:structure`, `check:voice`, `check:headings`, book tests under `tests/books/`.
+**Project Commands:** heavy commands through `ma-run -C <worktree> -- <cmd>` after a push (A47); one test file locally with `HEAVY_LOCAL=tes-satu-berkas bun test <file>`.
+**Protected Boundaries:** GEMINI.md section 16 (Edit tool only on book content), section 18 (commit author from `book.toml`, Kania Salsabila trailer), section 29, `voice-ok` markers, `<div>` display-math blocks.
+**Spec:** `docs/code-plan/specs/2026-10-25-dawnbook-audit-fixes-design.md`, plus owner decisions of 2026-12-09: unverified fact corrections are softened when softening alone fixes them, otherwise backlog; two PRs by track; logic triage on the Batch API.
+**Scope:** the 504 wave-2 findings; their ledger rows; the quiz evidence quotes and answer keys of edited chapters.
+**Non-Goals:** the 59 wave-1 backlog decisions and a1209-0486 (owner decisions after this plan), the 145 findings in Referensi, math or code, new citations in Referensi, deploy.
+
+## Evidence contract (fact track)
+
+- `evidence.type = soften`: the edit only weakens the claim (hedge, narrower scope, drops "hanya", "membuktikan", "selalu"); no new fact, number, name or date.
+- `evidence.type = source`: the edit states a different fact; it carries `url` and `passage` (a sentence copied from a page the agent opened). Without both, the decision is soften or backlog.
+- The validator refuses an apply or adapt fact decision that breaks this contract; the reviewer re-opens at least 20% of the cited sources.
+
+## Visual map
+
+```mermaid
+flowchart LR
+    accTitle: Wave-2 audit fix plan
+    accDescr: The findings are re-anchored, triaged in two tracks (logic on the Batch API, facts by web-capable subagents), reviewed, then applied and delivered as two pull requests, logic first, each after an owner sample check.
+    T1["T1 re-anchor 504"] --> T2["T2 logic triage (batch)"]
+    T1 --> T3["T3 fact triage (web)"]
+    T2 --> T4["T4 independent review"]
+    T3 --> T4
+    T4 --> T5["T5 logic apply + gates"]
+    T5 --> T6["T6 logic PR"]
+    T6 --> T7["T7 fact apply + gates"]
+    T7 --> T8["T8 fact PR"]
+    T6 -.- G1{{"Manual check A"}}
+    T8 -.- G2{{"Manual check B"}}
+    T8 --> V(["Verify: both PRs open, ledger 843"])
+```
+
+**Reasoning Lenses:** investigative (each finding is a claim; 289 of 504 are low confidence), critical (the second opinion was model-only; fact fixes need an opened source), verification (validator, exact-diff guard, RED-first regression test, full check-voice per chapter after all edits, mdBook render for structural edits, quiz re-check).
+
+**Acceptance Criteria:**
+- [ ] AC-1: all 504 findings anchor exactly once in current main, or are recorded stale.
+- [ ] AC-2: every logic decision passes the validator (wave-1 rules plus voice caps).
+- [ ] AC-3: every fact decision passes the validator, including the evidence contract.
+- [ ] AC-4: the reviewer has judged every flagged logic decision and re-opened at least 20% of the cited sources; each P1 or P2 is fixed or becomes reject or backlog.
+- [ ] AC-5: for each track, the regression test fails on its base and passes after the edits; `verify_applied.py` exits 0; one commit per book with the book.toml author.
+- [ ] AC-6: for each track, `check:structure`, `check:voice`, `check:headings` and the audit tests exit 0 via ma-run; mdBook render of structural edits as intended; quiz quotes re-checked and every question whose chapter sentence changed by a fact edit re-judged.
+- [ ] AC-7: the ledger records one outcome for each of the 843 findings and no wave2 row remains after T7.
+- [ ] AC-8: two pull requests are open in the registry after the owner sample checks.
+
+**Traceability:**
+
+| AC | Task | Check | Evidence |
+|---|---|---|---|
+| AC-1 | T1 | `anchor_w2.py` | exit 0 |
+| AC-2 | T2 | `validate_triage.py ... triase-w2-logika` | exit 0 |
+| AC-3 | T3 | `validate_triage.py ... triase-w2-fakta` | exit 0 |
+| AC-4 | T4 | review.md per track | verdicts, then validator exit 0 |
+| AC-5 | T5, T7 | test RED/GREEN, `verify_applied.py` | exit codes |
+| AC-6 | T5, T7 | ma-run gates, render, quiz check | exit 0 each |
+| AC-7 | T7 | `build_ledger.py --check` | exit 0, 0 wave2 |
+| AC-8 | T6, T8 | `gh pr view` | PR numbers |
+
+**Assumptions & Open Questions:** a fact and a logic finding may hit the same sentence; the second track re-anchors its `old` text against main after PR A merges and re-triages any finding whose quote changed.
+**Dependencies & Impact:** quiz data (`~/Proyek/batch-kredit-20261209/hasil/dawnbook-kuis`) quotes chapter sentences; `db/seed.sql` and D1 stay on the old text until a deploy (asked separately).
+**Risks & Rollback:** a wrong fact in a public book; mitigations are the evidence contract, the source re-check and the owner sample. Branches can be deleted; nothing merges without the owner.
+**Security & Compatibility:** the ledger stores ids, outcomes, short reasons and source URLs; no credentials.
+**Operations & Rollout:** none until the owner merges; deploy and reseed are asked separately.
+**CI/Review Gate:** no repository CI; local gates via ma-run and the reviewer agent in T4.
+**Documentation:** LEDGER.md; this plan.
+**Definition of Done:** AC-1 to AC-8 with exit codes recorded in the checklist.
+**Plan Status & Version:** Draft, version 1.
+**Reproducibility:** batch inputs and outputs in `triase-w2-logika/`; subagent decisions in `triase-w2-fakta/`.
+**Test Reliability:** the regression test reads files only.
+**Privacy & Data Governance:** no personal data.
+**Dependencies & Supply Chain:** no new packages.
+**UX States:** N/A (content fixes).
+**Persistent State & Artifact Storage:** N/A.
+**Entity & Sourcing Verification:** the evidence contract above.
+**Verification:** the run[] commands above, each exit code written into the checklist.
+
+## Global Constraints
+
+- Edits use the Edit tool only; reader is "kamu"; no em dash; no emoji; no "namun", "melainkan", "bukan X, tapi Y".
+- Logic fixes add no outside knowledge; fact fixes follow the evidence contract.
+
+## Checklist
+
+- [ ] T1: anchors. Evidence:
+- [ ] T2: logic triage valid. Evidence:
+- [ ] T3: fact triage valid. Evidence:
+- [ ] T4: review done. Evidence:
+- [ ] T5: logic applied, gates green. Evidence:
+- [ ] T6: logic PR open. Evidence:
+- [ ] T7: fact applied, gates green. Evidence:
+- [ ] T8: fact PR open. Evidence:
+
+## Tasks
+
+### Task T1: Re-anchor the 504 findings against current main
+Run 2026-12-09 on `ef591d02`: 504 of 504 quotes occur exactly once (0 stale, 0 ambiguous), 62 books.
+- [ ] Step 1: Run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/anchor_w2.py $HOME/Proyek/batch-kredit-20261209 $HOME/Proyek/dawnbook` | expect: exit 0 | retry: 0 | on_fail: record stale or ambiguous rows, rerun
+
+### Task T2: Logic triage on the Batch API
+`build_triage_w2.py` writes one request per chapter (237) with the chapter text and its logic findings; the system prompt allows only softening, internal cross-reference fixes and alignment with the chapter itself. Pilot 3 chapters, then the rest.
+- [ ] Step 1: Pilot of 3 chapters; read the decisions
+- [ ] Step 2: Full run of 234 chapters
+- [ ] Step 3: Run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-logika` | expect: exit 0 | retry: 0 | on_fail: fix decision lines through overrides.jsonl, rerun
+
+### Task T3: Fact triage by web-capable subagents
+A one-book pilot measures tool calls per finding; then about ten subagents, each owning whole books, decide each fact finding under the evidence contract and return decision JSON; the parent writes it into the job directory. The validator gains the evidence-contract check (RED with a planted source-less correction first).
+- [ ] Step 1: One-book pilot; size the waves
+- [ ] Step 2: Validator evidence check, RED then GREEN
+- [ ] Step 3: Dispatch the book groups; gather decisions
+- [ ] Step 4: Run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-fakta` | expect: exit 0 | retry: 0 | on_fail: fix through overrides.jsonl, rerun
+
+### Task T4: Independent review
+A reviewer agent reads every adapt and every structural logic decision as old and new pairs in context, and re-opens at least 20% of the cited fact sources (all `tinggi` and `sedang` confidence corrections first). P1 and P2 are fixed in overrides.jsonl or turned into reject or backlog; both validators rerun.
+
+### Task T5: Apply the logic track
+Implementer subagents (disjoint book groups, Edit tool only) apply the logic edits in the w2-logika worktree; regression data RED on the base first; `verify_applied.py` exit 0; one commit per book; ledger; push; ma-run gates (structure, voice, headings, audit tests); mdBook render of structural edits; quiz quote re-check.
+- [ ] Step 1: Regression test RED on the base
+- [ ] Step 2: Apply; `verify_applied.py` exit 0; test exit 0
+- [ ] Step 3: Commit per book; ledger; push; gates exit 0
+
+### Task T6: Logic PR
+Show 15 before and after pairs; ask the Manual check gate; open PR A with `pr-registry open w2-logika`. Merge and deploy are asked separately.
+
+### Task T7: Apply the fact track
+After PR A merges: claim `w2-fakta`, re-anchor the fact decisions on the new main, then the same steps as T5, plus the quiz answer-key re-judge for every question whose chapter sentence a fact edit changed.
+- [ ] Step 1: Re-anchor; regression data RED
+- [ ] Step 2: Apply; `verify_applied.py` exit 0; test exit 0
+- [ ] Step 3: Commit per book; ledger (0 wave2 rows); push; gates exit 0; quiz re-check
+
+### Task T8: Fact PR
+Show 15 before and after pairs with their sources; ask the Manual check gate; open PR B. Merge and deploy are asked separately.
+
+## Backlog (LATER)
+
+- 59 wave-1 backlog decisions and a1209-0486, for the owner after this plan.
+- Wave-2 backlog decisions, listed in LEDGER.md.
+
+## Closeout status
+
+Open.
