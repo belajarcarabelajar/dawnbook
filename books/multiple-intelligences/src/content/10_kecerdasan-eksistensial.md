@@ -30,7 +30,7 @@ Pertanyaan seputar konektivitas lintas waktu juga sering mengemuka, misalnya sej
 
 ## Batas-Batas dengan Kecerdasan Lain
 
-Kecerdasan eksistensial sering tertukar dengan kecerdasan intrapersonal maupun spiritual. Ketiganya sering beririsan, tetapi memiliki perbedaan fokus dalam membedah sebuah masalah.
+Kecerdasan eksistensial sering tertukar dengan kecerdasan intrapersonal maupun spiritual. Ketiganya sering beririsan, tetapi memiliki perbedaan fokus dalam membedah sebuah masalah. Tabel berikut membandingkan dua di antaranya, yaitu intrapersonal dan eksistensial.
 
 | Aspek | Intrapersonal | Eksistensial |
 | --- | --- | --- |

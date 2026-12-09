@@ -84,7 +84,7 @@ Pendekatan taktis ini menjaga perannya sebagai pemrogram andal sekaligus perlaha
 
 ## Menjadi Pribadi yang Polimatis
 
-Kamu cukup fokus pada dua arah utama, tanpa harus menjadi master di semua kecerdasan tersebut.
+Polimatis di sini berarti cukup fokus pada dua arah utama, tanpa harus menjadi master di semua kecerdasan tersebut.
 
 Pertama, asah terus kekuatan utamamu. Maksimalkan kecerdasan dominan yang kamu miliki agar menjadi keunggulan kompetitif. Kedua, tambal titik lemah yang menghambat. Kembangkan secukupnya kecerdasan yang selama ini menjadi batu sandungan utama dalam keseharian atau kariermu.
 
