@@ -187,9 +187,9 @@ flowchart LR
 ## Checklist
 
 - [x] T1: anchors. Evidence: `anchor_w2.py` exit 0 on `ef591d02`: 504 of 504 quotes occur once (0 stale, 0 ambiguous), 62 books.
-- [ ] T2: logic triage valid. Evidence:
-- [ ] T3: fact triage valid. Evidence:
-- [ ] T4: review done. Evidence:
+- [x] T2: logic triage valid. Evidence: `validate_triage.py ... triase-w2-logika` exit 0 after review (276 decisions: 73 apply, 139 adapt, 18 reject, 46 backlog; 18 math/code flagged); first run exit 1 on 4 problems (crutch cap, unflagged math, two growth flags), resolved by reviewer overrides and a per-decision growth check (planted growth control exit 1).
+- [x] T3: fact triage valid. Evidence: `validate_triage.py ... triase-w2-fakta` exit 0 after review overrides (228 decisions: 15 apply, 188 adapt, 8 reject, 17 backlog); first run exit 1 on 5 evidence problems, all resolved in `overrides.jsonl` (27 lines from the T4 fact review).
+- [x] T4: review done. Evidence: logic: 5 reviewers, 153 flagged decisions (all adapts, math/code, validator problems): 0 P1 in sets 1-4, 3 P1 and 1 P2 in set 5, 18 overrides; fact: 4 source reviewers reopened 56 of 91 sources (62%), 2 reviewers read all 119 soften edits, 32 overrides (e.g. a1209-0624 turned to reject: the chapter date was right). Review files: `triase-w2-logika/review/set-1..5.md`, `triase-w2-fakta/review/src-1..4.md`, `soft-1..2.md`; both validators exit 0.
 - [ ] T5: logic applied, gates green. Evidence:
 - [ ] T6: logic PR open. Evidence:
 - [ ] T7: fact applied, gates green. Evidence:
@@ -204,15 +204,15 @@ Run 2026-12-09 on `ef591d02`: 504 of 504 quotes occur exactly once (0 stale, 0 a
 ### Task T2: Logic triage on the Batch API
 `build_triage_w2.py` writes one request per chapter (237) with the chapter text and its logic findings; the system prompt allows only softening, internal cross-reference fixes and alignment with the chapter itself. Pilot 3 chapters, then the rest.
 - [x] Step 1: Pilot of 3 chapters; read the decisions (4 decisions, validator exit 0, ~USD 0.06)
-- [ ] Step 2: Full run of 234 chapters
-- [ ] Step 3: Run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-logika` | expect: exit 0 | retry: 0 | on_fail: fix decision lines through overrides.jsonl, rerun
+- [x] Step 2: Full run of 237 chapters (`batchkit.py run triase-w2-logika` exit 0: 237/237 succeeded, ~USD 3.92)
+- [x] Step 3: Run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-logika` | expect: exit 0 | retry: 0 | on_fail: fix decision lines through overrides.jsonl, rerun
 
 ### Task T3: Fact triage by web-capable subagents
 A one-book pilot measures tool calls per finding; then about ten subagents, each owning whole books, decide each fact finding under the evidence contract and return decision JSON; the parent writes it into the job directory. The validator gains the evidence-contract check (RED with a planted source-less correction first).
 - [x] Step 1: One-book pilot; size the waves (neurobiologi-sistem-vestibular: 5 decisions, 2 soften, 3 source, ~34 tool calls)
-- [ ] Step 2: Validator evidence check, RED then GREEN
-- [ ] Step 3: Dispatch the book groups; gather decisions
-- [ ] Step 4: Run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-fakta` | expect: exit 0 | retry: 0 | on_fail: fix through overrides.jsonl, rerun
+- [x] Step 2: Validator evidence check, RED then GREEN (fixtures fx-red-url, fx-red-soften, fx-red-none, fx-red-noun exit 1; fx-green exit 0; words already in the base chapter are not new tokens)
+- [x] Step 3: Dispatch the book groups; gather decisions (14 subagents plus the pilot: 228 decisions, `fakta_to_results.py` exit 0)
+- [x] Step 4: Run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-fakta` | expect: exit 0 | retry: 0 | on_fail: fix through overrides.jsonl, rerun
 
 ### Task T4: Independent review
 A reviewer agent reads every adapt and every structural logic decision as old and new pairs in context, and re-opens at least 20% of the cited fact sources (all `tinggi` and `sedang` confidence corrections first). P1 and P2 are fixed in overrides.jsonl or turned into reject or backlog; both validators rerun.
