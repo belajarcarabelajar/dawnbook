@@ -76,7 +76,7 @@ Hidup autentik adalah hasil akhir dari transformasi ini. Ini adalah kondisi keti
 
 ## Apakah Kamu Sedang Bertransformasi?
 
-Berikan tanda cek pada poin yang sudah atau sedang kamu rasakan:
+Tandai poin yang sudah atau sedang kamu rasakan:
 
 - Saya mulai merasa nyaman dengan ketidakpastian.
 - Saya tidak lagi terlalu peduli dengan apa yang dipikirkan teman SMA saya di LinkedIn.

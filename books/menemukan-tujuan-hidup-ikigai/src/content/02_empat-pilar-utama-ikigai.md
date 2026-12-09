@@ -2,7 +2,7 @@
 
 Apa sebenarnya yang menopang Ikigai, dan bagaimana kita bisa masuk lebih dalam ke inti filosofi yang selama ini baru kita kenal garis besarnya? Setelah memahami konsep dasar Ikigai sebagai tujuan hidup dan alasan kita bangun di pagi hari, kini saatnya kita membongkar fondasinya, yakni keempat pilar utama yang membentuk dan menuntun kita dalam perjalanan menemukan Ikigai. Keempat pilar ini adalah 'Apa yang Kamu Cintai', 'Apa yang Kamu Kuasai', 'Apa yang Dibutuhkan Dunia', dan 'Apa yang Dapat Menghasilkan Uang'. Memahami setiap pilar secara mendalam adalah langkah penting sebelum kita menggabungkannya.
 
-## 1\. Apa yang Kamu Cintai
+### 1\. Apa yang Kamu Cintai
 
 Pilar pertama ini adalah tentang hal-hal yang membangkitkan gairah, kegembiraan, dan rasa puas dalam dirimu. Ini adalah aktivitas yang kamu lakukan murni karena kesenangan, tanpa merasa terbebani, bahkan jika kamu tidak dibayar untuk itu.
 
@@ -14,7 +14,7 @@ Aktivitas yang kamu cintai biasanya memiliki beberapa tanda. Kamu melakukannya m
 **Contoh:**
 Sebagai contoh, seseorang yang mencintai musik bisa menghabiskan berjam-jam bermain gitar, menulis lagu, atau mendengarkan berbagai genre tanpa merasa bosan. Musik adalah sumber kegembiraan dan ekspresi diri baginya. Bagi pecinta alam, ketenangan mungkin ditemukan saat mendaki gunung, berkebun, atau sekadar menghabiskan waktu di taman. Sementara itu, seorang penulis amatir mungkin senang menulis cerita pendek, puisi, atau jurnal pribadi, meskipun tulisannya tidak pernah diterbitkan atau dibaca orang lain. Proses menulis itu sendiri sudah menjadi kebahagiaan baginya.
 
-## 2\. Apa yang Kamu Kuasai
+### 2\. Apa yang Kamu Kuasai
 
 Pilar kedua berpusat pada bakat, keterampilan, dan kemampuan yang kamu miliki. Pilar ini menyoroti kompetensi dan penguasaanmu. Ini mencakup hal-hal yang dapat kamu kerjakan dengan baik, sekaligus membuatmu senang melakukannya dan selalu ingin meningkatkannya. Pilar ini beririsan dengan 'Apa yang Kamu Cintai', tetapi lebih menonjolkan aspek penguasaan keterampilan.
 
@@ -32,7 +32,7 @@ Misalnya, seorang *programmer* yang mahir menyukai logika dan pemecahan masalah,
 > [!IMPORTANT]
 > Menguasai sesuatu berarti memiliki tingkat kompetensi yang membuatmu percaya diri dan mampu memberikan nilai bagi orang lain. Kamu tidak harus menjadi yang terbaik di dunia.
 
-## 3\. Apa yang Dibutuhkan Dunia
+### 3\. Apa yang Dibutuhkan Dunia
 
 Pilar ketiga ini mengalihkan fokus dari dirimu ke lingkungan sekitar. Tujuannya adalah mengidentifikasi masalah, kebutuhan, atau tantangan di masyarakat yang memanggilmu untuk turun tangan. Pilar ini mendorong kita untuk memikirkan bagaimana kita bisa berkontribusi dan menciptakan perubahan positif.
 
@@ -45,7 +45,7 @@ Sebagai gambaran, seorang aktivis lingkungan yang menyadari ancaman perubahan ik
 
 Inti pilar ini sederhana. Sering kali kamu justru menemukan dirimu saat sibuk melayani orang lain.
 
-## 4\. Apa yang Dapat Menghasilkan Uang
+### 4\. Apa yang Dapat Menghasilkan Uang
 
 Pilar keempat ini merupakan aspek praktis dari Ikigai yang berfokus pada keberlanjutan hidup. Ini membahas cara mengubah minat, keterampilan, dan kontribusimu menjadi sebuah nilai ekonomi, sehingga kamu dapat memenuhi kebutuhan finansial.
 

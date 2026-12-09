@@ -50,7 +50,7 @@ R_{\text{total}} = \int_{t_0}^{t_n} E_{\text{pos}}(t) \ dt
 $$
 </div>
 
-Dalam persamaan ini, $R$ melambangkan total sumber daya pribadi yang terbangun, sedangkan $E\_{\text{pos}}$ melambangkan intensitas serta frekuensi emosi positif sepanjang rentang waktu tertentu.
+Dalam persamaan ini, $R\_{\text{total}}$ melambangkan total sumber daya pribadi yang terbangun, sedangkan $E\_{\text{pos}}$ melambangkan intensitas serta frekuensi emosi positif sepanjang rentang waktu tertentu.
 
 ## 4. Efek Spiral ke Atas (The Upward Spiral)
 

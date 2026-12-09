@@ -105,14 +105,14 @@ Konsep dasar aerodinamika ini juga diaplikasikan pada berbagai inovasi teknologi
 
 ### Contoh Perhitungan Sederhana
 
-Sebuah drone berbobot $20 \text{ N}$ dirancang dengan luas efektif sayap sebesar $0.5 \text{ m}^2$. Perhitungan perbedaan tekanan minimum yang dibutuhkan untuk menopang beban drone adalah:
+Sebuah drone berbobot $20 \text{ N}$ dirancang dengan luas efektif sayap sebesar $0{,}5 \text{ m}^2$. Perhitungan perbedaan tekanan minimum yang dibutuhkan untuk menopang beban drone adalah:
 
 $$
 F = \Delta P \times A
 $$
 
 $$
-\Delta P = \frac{F}{A} = \frac{20 \text{ N}}{0.5 \text{ m}^2} = 40 \text{ Pa}
+\Delta P = \frac{F}{A} = \frac{20 \text{ N}}{0{,}5 \text{ m}^2} = 40 \text{ Pa}
 $$
 
 Dengan demikian, sistem aerodinamika harus mampu menghasilkan perbedaan tekanan rata-rata minimal $40 \text{ Pa}$ antara permukaan bawah dan permukaan atas sayap agar drone dapat melayang seimbang.
