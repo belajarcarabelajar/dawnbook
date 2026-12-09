@@ -8,9 +8,11 @@ Dalam proses integrasi budaya, kata-kata hanyalah puncak dari gunung es. Di bawa
 
 Statistik yang sering dikutip dalam studi komunikasi menunjukkan bahwa saat kita menyampaikan perasaan atau sikap, sebagian besar pesan kita tidak berasal dari mulut kita. Secara matematis, pembagian porsi pesan dapat dirumuskan secara sederhana sebagai berikut:
 
+<div>
 $$
-\text{Total Pesan} = 7 \text{\%} \text{ (Verbal)} + 38 \text{\%} \text{ (Vokal/Nada)} + 55 \text{\%} \text{ (Visual/Bahasa Tubuh)}
+\text{Total Pesan} = 7 \% \text{ (Verbal)} + 38 \% \text{ (Vokal/Nada)} + 55 \% \text{ (Visual/Bahasa Tubuh)}
 $$
+</div>
 
 > **Insight Penting:** Saat kamu berada di fase awal adaptasi budaya, kemampuan bahasa verbal kamu mungkin masih terbatas. Pada saat itu, komunikasi nonverbal menjadi cara sementara untuk membangun koneksi sebelum kamu mahir berbicara bahasa lokal.
 

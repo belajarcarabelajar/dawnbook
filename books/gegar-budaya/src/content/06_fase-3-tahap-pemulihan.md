@@ -28,9 +28,11 @@ Bayangkan kamu sedang belajar mengendarai mobil manual:
 
 Secara matematis, jika kita melihat tingkat kenyamanan ($C$) terhadap waktu ($t$), Fase Pemulihan sering kali direpresentasikan sebagai kemiringan positif setelah titik terendah (nadir) dalam kurva-U gegar budaya:
 
+<div>
 $$
 \frac{dC}{dt} > 0
 $$
+</div>
 
 Artinya, perubahan kenyamanan terhadap waktu menjadi positif, yang menandakan pertumbuhan kemampuan adaptasi.
 

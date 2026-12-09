@@ -8,9 +8,11 @@ Strategi koping adalah kumpulan teknik dan mekanisme yang kita gunakan untuk men
 
 Sebagai gambaran sederhana, tingkat stres yang kamu rasakan selama proses adaptasi bisa diilustrasikan seperti ini:
 
+<div>
 $$
 S = \frac{P \times D}{R + S_p}
 $$
+</div>
 
 Keterangan:
 

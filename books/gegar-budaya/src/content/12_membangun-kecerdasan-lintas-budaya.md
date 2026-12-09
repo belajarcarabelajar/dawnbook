@@ -52,9 +52,11 @@ Kemampuan untuk mengubah perilaku verbal dan nonverbal.
 
 Gegar budaya sering kali terasa menyakitkan karena ada benturan antara ekspektasi dan kenyataan. Namun, dalam psikologi pertumbuhan, kita dapat merumuskannya secara sederhana:
 
+<div>
 $$
 \text{Pertumbuhan} (G) = \text{Tantangan} (C) + \text{Refleksi} (R)
 $$
+</div>
 
 Tanpa **Tantangan**, kamu tidak akan berkembang. Tanpa **Refleksi**, tantangan hanya akan menjadi stres yang sia-sia.
 

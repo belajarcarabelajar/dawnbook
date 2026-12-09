@@ -19,9 +19,11 @@ Selama kamu berada di luar negeri, dua hal terjadi secara simultan:
 
 Secara ilustratif, tingkat kesulitan adaptasi kembali dapat dibayangkan sebagai fungsi dari waktu dan intensitas integrasi di luar negeri:
 
+<div>
 $$
 D_{r} = \int_{t_0}^{t_1} (I \times \Delta C) dt
 $$
+</div>
 
 Keterangan:
 

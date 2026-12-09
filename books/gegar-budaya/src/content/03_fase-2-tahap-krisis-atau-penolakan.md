@@ -41,9 +41,11 @@ Muncul keinginan kuat untuk pulang atau kembali ke zona nyaman. Di fase ini, kam
 
 Secara konseptual, beratnya krisis yang dirasakan dapat diilustrasikan dengan pemikiran matematis sederhana:
 
+<div>
 $$
 T = \frac{D \times C}{S}
 $$
+</div>
 
 Dengan:
 

@@ -44,9 +44,11 @@ Mengapa kita merasa tertekan? Secara ilmiah, ini berkaitan dengan tingkat ketida
 
 Dalam komunikasi lintas budaya, hubungan antara ketidakpastian dan kebutuhan akan informasi dapat digambarkan secara sederhana:
 
+<div>
 $$
 \Delta U \propto \frac{1}{I}
 $$
+</div>
 
 Dalam hal ini, $U$ adalah ketidakpastian dan $I$ adalah jumlah informasi atau isyarat budaya yang dipahami.
 
