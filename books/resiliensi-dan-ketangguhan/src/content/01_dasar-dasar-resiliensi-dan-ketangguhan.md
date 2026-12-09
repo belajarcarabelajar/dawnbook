@@ -57,7 +57,11 @@ Untuk membangun fondasi yang kuat, kita perlu memahami elemen-elemen yang memben
 - **Optimisme Realistis:** Percaya bahwa hal baik akan terjadi, sambil sadar akan tantangan yang ada.
 - **Efikasi Diri:** Keyakinan pada kemampuan diri sendiri untuk memecahkan masalah.
 
-$$\text{Resiliensi} \approx (\text{Kekuatan Internal} + \text{Dukungan Eksternal}) \times \text{Adaptabilitas}$$
+<div>
+$$
+\text{Resiliensi} \approx (\text{Kekuatan Internal} + \text{Dukungan Eksternal}) \times \text{Adaptabilitas}
+$$
+</div>
 
 ## 5\. Kegagalan Proyek Peluncuran Produk
 
