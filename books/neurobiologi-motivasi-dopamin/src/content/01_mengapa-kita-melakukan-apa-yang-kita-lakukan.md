@@ -38,9 +38,11 @@ Proses dorongan bertindak ini biasanya mengikuti alur tiga tahap:
 
 Meskipun terlihat abstrak, otak kita sebenarnya melakukan perhitungan kuantitatif dalam setiap pengambilan keputusan. Secara sederhana, dorongan untuk bertindak dapat dirumuskan sebagai berikut:
 
+<div>
 $$
 V = \frac{R \times p}{1 + k \times D} - C
 $$
+</div>
 
 Keterangan variabel dalam rumus motivasi biologis:
 

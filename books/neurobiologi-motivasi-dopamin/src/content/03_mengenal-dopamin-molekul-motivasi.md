@@ -32,9 +32,11 @@ Dalam buku *The Molecule of More*, Dr. Daniel Z. Lieberman dan Michael E. Long m
 
 Dalam sirkuit otak, dopamin bekerja mirip kalkulator nilai intuitif yang menimbang kelayakan suatu tindakan:
 
+<div>
 $$
 \text{Value} = \frac{\text{Reward yang Diharapkan}}{\text{Usaha} \times \text{Waktu}}
 $$
+</div>
 
 Jika otak memprediksi bahwa suatu tindakan (misalnya belajar tekun untuk ujian minggu depan) akan menghasilkan imbalan yang bernilai tinggi, dopamin akan dilepaskan untuk membekali kamu dengan energi serta fokus yang dibutuhkan.
 

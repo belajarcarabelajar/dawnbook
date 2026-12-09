@@ -14,9 +14,11 @@ Dopamin tidak muncul begitu saja dari udara. Ia adalah produk dari proses kimiaw
 
 Bahan baku utama dopamin adalah asam amino yang disebut **L-Tirosin**. Urutan produksinya dalam tubuh terlihat seperti ini:
 
+<div>
 $$
 \text{L-Fenilalanin} \rightarrow \text{L-Tirosin} \rightarrow \text{L-DOPA} \rightarrow \text{Dopamin}
 $$
+</div>
 
 Jika kadar tirosin rendah, maka produksi dopamin akan terhambat, yang sering kali bermanifestasi sebagai kabut otak (*brain fog*), kelesuan, dan hilangnya minat pada tugas-tugas yang biasanya kamu sukai.
 

@@ -42,9 +42,11 @@ Untuk memahami perbedaan ini, bayangkan sebuah samudra:
 
 Secara matematis, kita bisa membayangkan motivasi total ($M$) sebagai fungsi dari baseline ($B$) ditambah rangsangan eksternal ($S$):
 
+<div>
 $$
 M = B + S
 $$
+</div>
 
 Jika $B$ (Tonik) kamu sangat rendah, bahkan $S$ (fasik/stimulus) yang besar pun tidak akan menghasilkan motivasi ($M$) yang kuat.
 
@@ -74,21 +76,29 @@ Ketika kamu mengalami lonjakan dopamin fasik yang sangat tinggi (misalnya memena
 
 #### Visualisasi Proses Downregulation
 
+<div>
 $$
-\text{Baseline Normal} = 100\text{\%}
+\text{Baseline Normal} = 100\%
 $$
+</div>
 
+<div>
 $$
-\text{Lonjakan Fasik (Stimulasi)} \rightarrow 250\text{\%}
+\text{Lonjakan Fasik (Stimulasi)} \rightarrow 250\%
 $$
+</div>
 
+<div>
 $$
 \text{Kompensasi Homeostasis} \rightarrow \text{Downregulation Reseptor}
 $$
+</div>
 
+<div>
 $$
-\text{Baseline Post-Crash} \rightarrow 70\text{\%}
+\text{Baseline Post-Crash} \rightarrow 70\%
 $$
+</div>
 
 Setelah siklus ini terjadi, kamu merasa hampa dan sedih karena baseline baru yang berada di bawah level normal.
 

@@ -23,9 +23,11 @@ Mengapa otak kita cenderung memilih hal yang buruk bagi kita dalam jangka panjan
 
 Secara matematis, nilai subjektif dari sebuah hadiah ($V$) dapat dirumuskan sebagai berikut:
 
+<div>
 $$
 V = \frac{A}{1 + kD}
 $$
+</div>
 
 Keterangan:
 

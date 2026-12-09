@@ -12,9 +12,11 @@ Secara sederhana, otak kita adalah sebuah mesin prediksi. Otak terus-menerus mem
 
 Dalam dunia neurosains, hubungan ini dirumuskan secara matematis sebagai berikut:
 
+<div>
 $$
 \text{RPE} = \text{Imbalan Aktual} - \text{Imbalan yang Diharapkan}
 $$
+</div>
 
 Otak menggunakan selisih ini sebagai sinyal pembelajaran utama untuk memperbarui peta dunia di dalam kepala kita.
 
@@ -76,9 +78,11 @@ Mengapa seseorang yang sangat sukses terkadang tetap merasa hampa?
 
 Ketika kamu terbiasa memperoleh pencapaian besar, ambang batas **Ekspektasi** dirimu secara otomatis naik ($\text{Ekspektasi} \uparrow$). Demi mendapatkan sinyal **RPE** yang positif, kamu membutuhkan **Imbalan Aktual** yang jauh lebih besar lagi ($\text{Aktual} \uparrow\uparrow$).
 
+<div>
 $$
 0 = 100 \ (\text{Aktual}) - 100 \ (\text{Ekspektasi})
 $$
+</div>
 
 Secara matematis, kendati kamu memperoleh imbalan angka 100 (yang di mata orang lain sudah besar), apabila ekspektasimu sudah terpatri di angka 100, perasaan yang muncul hanyalah netral (*Zero RPE*). Inilah yang menjelaskan mengapa kita terus mengejar hal yang lebih besar tanpa pernah merasa benar-benar puas.
 

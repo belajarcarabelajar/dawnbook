@@ -29,9 +29,11 @@ Dopamin bekerja seperti kunci, sedangkan **reseptor dopamin (terutama jenis $\te
 
 Secara matematis, kita dapat menggambarkan efektivitas sinyal dopamin ($S$) sebagai hasil kali antara jumlah dopamin ($D$) dan jumlah reseptor yang tersedia ($R$):
 
+<div>
 $$
 S = D \times R
 $$
+</div>
 
 Jika $D$ (dopamin) melonjak terlalu tinggi secara kronis, otak secara otomatis mengecilkan $R$ (reseptor) untuk menjaga agar efektivitas sinyal $S$ tetap berada dalam batas garis basal normal.
 

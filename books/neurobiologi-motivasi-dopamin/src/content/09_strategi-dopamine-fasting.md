@@ -28,9 +28,11 @@ Secara neurobiologis, ketika otak terus menerima lonjakan dopamin fasik (seperti
 
 Secara matematis, jika kita merepresentasikan tingkat stimulasi sebagai $S$ dan sensitivitas reseptor sebagai $R$, maka kepuasan yang dirasakan ($K$) dapat dirumuskan secara sederhana sebagai:
 
+<div>
 $$
 K = S \times R
 $$
+</div>
 
 Jika $S$ (stimulasi) terus meningkat secara ekstrem, otak akan menurunkan $R$ (sensitivitas) untuk menjaga keseimbangan (homeostasis). Akibatnya, saat kamu kembali ke aktivitas normal yang memiliki $S$ rendah (seperti membaca buku atau bekerja), nilai $K$ menjadi sangat kecil sehingga kamu merasa bosan dan tidak termotivasi.
 
