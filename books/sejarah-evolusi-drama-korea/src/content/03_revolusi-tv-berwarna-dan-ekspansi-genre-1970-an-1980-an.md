@@ -41,7 +41,7 @@ Latar dan konflik cerita K-Drama mulai bergeser dari wilayah pedesaan atau lingk
 
 ## 4. Persaingan Ketat KBS vs MBC
 
-Tahun 1980 juga ditandai dengan reorganisasi media secara besar-besaran oleh pemerintah. Langkah ini menciptakan lanskap persaingan baru yang memicu kreativitas di stasiun televisi:
+Tahun 1980 juga ditandai dengan reorganisasi media secara besar-besaran oleh pemerintah. Perkembangan di stasiun televisi pada era itu antara lain:
 
 | Aspek | Perkembangan di Era 1980-an |
 | --- | --- |

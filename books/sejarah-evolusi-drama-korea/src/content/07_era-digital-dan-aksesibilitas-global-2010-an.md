@@ -6,7 +6,7 @@ Bayangkan K-Drama pada awal tahun 2000-an bagaikan butik eksklusif yang hanya bi
 
 ## 1. Platform Streaming dan Penonton di Luar Asia
 
-Sebelum tahun 2010, penggemar K-Drama di luar Asia harus bergantung pada DVD fisik yang mahal atau situs bajakan dengan kualitas video rendah serta terjemahan yang membingungkan.
+Sebelum tahun 2010, banyak penggemar K-Drama di luar Asia bergantung pada DVD fisik yang mahal atau situs bajakan dengan kualitas video rendah serta terjemahan yang membingungkan.
 
 ### Munculnya Platform Legal Viki dan DramaFever
 
@@ -66,7 +66,7 @@ Dampak pariwisata terasa ketika lokasi syuting seperti Pantai Navagio di Pulau Z
 
 | Fitur | Awal 2000-an (Hallyu 1.0) | 2010-an (Digital/Hallyu 2.0) |
 | :--- | :--- | :--- |
-| **Media Utama** | TV kabel, DVD | Layanan *streaming* (OTT), media sosial |
+| **Media Utama** | TV, DVD | Layanan *streaming* (OTT), media sosial |
 | **Pasar Utama** | Regional Asia (Jepang, China, Asia Tenggara) | Global (Amerika Serikat, Amerika Latin, Eropa) |
 | **Model Syuting** | *Live-shooting* (kejar tayang) | Mulai beralih ke sistem *pre-production* |
 | **Interaksi** | Terfragmentasi per negara | Komunitas global yang saling terkoneksi |

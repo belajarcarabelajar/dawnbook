@@ -1,6 +1,6 @@
 ## Gelombang Hallyu Pertama (Awal 2000-an)
 
-Pada awal tahun 2000-an, drama televisi Korea Selatan mulai ditonton luas di berbagai negara Asia, dari Jepang sampai Asia Tenggara. Fenomena inilah yang kita kenal sebagai **Hallyu** (Korean Wave).
+Pada awal tahun 2000-an, drama televisi Korea Selatan makin luas ditonton di berbagai negara Asia, dari Jepang sampai Asia Tenggara. Fenomena inilah yang kita kenal sebagai **Hallyu** (Korean Wave).
 
 Pada bagian ini, kita akan membedah bagaimana dua "pilar" utama, yaitu *Winter Sonata* dan *Jewel in the Palace*, tumbuh dari tontonan populer menjadi instrumen diplomatik dan ekonomi yang mengubah citra Korea Selatan di mata dunia.
 

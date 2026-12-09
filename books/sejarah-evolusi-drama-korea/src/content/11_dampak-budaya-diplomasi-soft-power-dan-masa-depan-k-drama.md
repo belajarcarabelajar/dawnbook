@@ -28,7 +28,7 @@ Keberhasilan sebuah serial drama secara berantai memicu peningkatan ekspor produ
 
 ### Lokasi Syuting sebagai Destinasi Utama
 
-Beberapa lokasi syuting kini bertransformasi menjadi destinasi wisata utama. Pulau Nami, misalnya, menjadi populer secara global berkat drama *Winter Sonata*. Demikian pula dengan Pohang yang kini dipadati turis berkat keindahan lanskapnya dalam *Hometown Cha-Cha-Cha*, serta Desa Budaya Gamcheon di Busan yang menjadi ikon pariwisata internasional setelah sering menghiasi layar kaca.
+Beberapa lokasi syuting kini bertransformasi menjadi destinasi wisata utama. Pulau Nami, misalnya, menjadi populer secara global berkat drama *Winter Sonata*. Demikian pula dengan Pohang yang kini dipadati turis berkat keindahan lanskapnya dalam *Hometown Cha-Cha-Cha*.
 
 Saat kamu menonton sebuah serial dan mendadak ingin memesan ramyun atau membeli pakaian yang dikenakan karakter utamanya, kamu sebenarnya sedang menjadi bagian dari ekosistem ekonomi Hallyu.
 
