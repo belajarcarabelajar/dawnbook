@@ -32,7 +32,12 @@ Misalkan $C$ adalah *Challenge* (Tantangan) dan $S$ adalah *Skill* (Keterampilan
 - Jika $C > S$: Muncul rasa **Anxiety** (Kecemasan). Tantangan terasa terlalu berat untuk tingkat keterampilanmu.
 - Jika $S > C$: Muncul rasa **Relaxation** (Relaksasi), yang dalam sebagian kajian juga disebut *boredom* (kebosanan). Kamu merasa terlalu terampil untuk tugas yang terlampau mudah.
 - **Kondisi Flow:** Terbentuk saat $C \approx S$ berada pada level yang cukup tinggi.
-   $$\text{Flow} \approx \frac{\text{Challenge (High)}}{\text{Skill (High)}}$$
+
+   <div>
+   $$
+   \text{Flow} \approx \frac{\text{Challenge (High)}}{\text{Skill (High)}}
+   $$
+   </div>
 
 #### Kondisi Mental Berdasarkan Kombinasi Tantangan dan Keterampilan
 

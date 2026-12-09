@@ -41,9 +41,11 @@ Pertumbuhan setelah trauma terjadi melalui **cara individu memproses dan memakna
 
 Secara matematis, pertumbuhan psikologis dapat digambarkan secara sederhana sebagai interaksi antara tantangan dan refleksi:
 
+<div>
 $$
 \text{PTG} = \text{Tantangan Berat} \times \text{Pemrosesan Kognitif Deliberat}
 $$
+</div>
 
 - **Tantangan Berat** mewakili peristiwa luar biasa yang merobohkan asumsi dasar kita tentang dunia.
 - **Pemrosesan Kognitif Deliberat** merupakan upaya sadar untuk memikirkan makna kejadian tersebut. Ini berbeda dengan *rumination* (perenungan berulang) yang buntu dan tanpa solusi.

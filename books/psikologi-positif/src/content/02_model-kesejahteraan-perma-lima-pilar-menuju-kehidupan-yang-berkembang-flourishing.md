@@ -68,9 +68,11 @@ Pencapaian dalam konteks ini didorong oleh *intrinsic motivation* (motivasi intr
 
 Seligman menekankan bahwa dalam meraih hal-hal berharga, konsistensi usaha memiliki peran yang jauh lebih besar dibandingkan bakat bawaan sejak lahir.
 
+<div>
 $$
 \text{Pencapaian} = \text{Keterampilan} \times \text{Upaya}
 $$
+</div>
 
 ## Mengaplikasikan PERMA di Tempat Kerja
 
