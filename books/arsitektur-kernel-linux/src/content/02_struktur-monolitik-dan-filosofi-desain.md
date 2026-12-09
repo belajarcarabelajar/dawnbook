@@ -47,7 +47,7 @@ LKM merupakan potongan kode yang dapat dimasukkan ke dalam kernel secara dinamis
 
 **Contoh Skenario:** Saat kamu menghubungkan flashdisk USB, kernel akan mendeteksi perangkat tersebut dan secara otomatis memuat modul `usb-storage`. Begitu flashdisk dicabut dan tidak digunakan lagi, modul tersebut dapat dilepas dari memori untuk menghemat RAM.
 
-Jika Linux benar-benar menggunakan desain monolitik murni tanpa dukungan modul, ukuran file kernelmu akan membengkak berkali-kali lipat karena harus menyertakan semua driver yang pernah dibuat!
+Jika Linux benar-benar menggunakan desain monolitik murni tanpa dukungan modul, ukuran file kernelmu akan membengkak berkali-kali lipat karena harus menyertakan semua driver yang mungkin dibutuhkan!
 
 ## 4. Struktur Dasar Modul Kernel
 
