@@ -6,7 +6,7 @@ Gejala seperti ini disebut **bias kognitif**. Jika *logical fallacies* (sesat pi
 
 ### Apa Itu Bias Kognitif?
 
-**Bias kognitif** adalah kecenderungan psikologis yang menyebabkan penyimpangan dalam pertimbangan dan pengambilan keputusan. Ini adalah jalan pintas mental (*heuristik*) yang digunakan otak untuk memproses informasi dengan cepat.
+**Bias kognitif** adalah kecenderungan psikologis yang menyebabkan penyimpangan dalam pertimbangan dan pengambilan keputusan. Bias ini bisa muncul dari jalan pintas mental (*heuristik*) yang digunakan otak untuk memproses informasi dengan cepat.
 
 > **Ilusi Optik Mental** Bayangkan bias kognitif seperti ilusi optik. Meskipun matamu melihat dua garis memiliki panjang yang berbeda, penggaris membuktikan keduanya sama. Bias kognitif bekerja dengan cara yang sama. Meskipun logika berkata A, "perasaan" atau insting kita bersikeras memilih B.
 
