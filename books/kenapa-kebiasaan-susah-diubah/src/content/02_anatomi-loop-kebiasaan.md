@@ -12,7 +12,7 @@ Jadi pengetahuanmu sudah cukup. Masalahnya ada pada mesin lain yang bekerja di b
 
 Untuk melihat mesin itu bekerja, kita perlu kasus yang menyingkirkan satu variabel besar, yaitu ingatan sadar. Charles Duhigg, dalam bab pembuka The Power of Habit (2012), menuturkan kisah Eugene Pauly, pria dengan amnesia berat yang kehilangan kemampuan mengingat kejadian baru. Nama orang baru, atau peristiwa lima menit lalu, tidak sanggup ia simpan dalam ingatan.
 
-Kejutannya datang dari hal sepele seperti kue kering di dapur. Meski tidak bisa mengingat apa pun tentang pagi harinya, Eugene tetap menemukan jalannya ke dapur dan menemukan kue itu, berulang-ulang. Ketika ditanya, ia tidak bisa menjelaskan kenapa ia ke sana, bahkan tidak ingat pernah makan. Kebiasaannya terus berjalan, meski pengalamannya hilang.
+Kejutannya datang dari hal sepele seperti stoples kacang di dapur. Meski tidak bisa mengingat apa pun tentang pagi harinya, Eugene tetap menemukan jalannya ke dapur dan menemukan stoples itu, berulang-ulang. Ketika ditanya, ia tidak bisa menjelaskan kenapa ia ke sana, bahkan tidak ingat pernah makan. Kebiasaannya terus berjalan, meski pengalamannya hilang.
 
 > Ibarat sebuah gedung yang hampir seluruhnya hangus, tapi lorong menuju kantin masih bisa dilalui petugas keamanan secara otomatis. Lorong itu tidak butuh denah di kepala, karena tubuh petugas itu sudah hafal lantainya.
 
@@ -24,7 +24,7 @@ Duhigg merangkum pola Eugene, dan pola kebiasaan pada umumnya, menjadi tiga unsu
 
 Cue adalah pemicu, hal yang menyalakan kebiasaan. Bisa berupa waktu, tempat, keadaan emosi, kehadiran orang tertentu, atau aksi yang barusan terjadi. Routine adalah aksinya sendiri, bagian paling terlihat dari kebiasaan. Reward adalah hasil yang membuat otak menganggap siklus ini layak diulang.
 
-Pada kasus Eugene, kebiasaan menemukan kue kering mengikuti pola yang sama dengan kebiasaan siapa pun yang tidak bisa berhenti menggulir ponsel. Cue muncul dari konteks yang khas, routine berjalan hampir sama tiap kali, dan reward selalu hadir di ujungnya. Begitu tiga unsur ini menyatu berulang-ulang, mereka melekat menjadi satu kesatuan yang memicu dirinya sendiri. Begitu cue muncul, sisanya menyusul tanpa banyak bicara.
+Pada kasus Eugene, kebiasaan menemukan stoples kacang mengikuti pola yang sama dengan kebiasaan siapa pun yang tidak bisa berhenti menggulir ponsel. Cue muncul dari konteks yang khas, routine berjalan hampir sama tiap kali, dan reward selalu hadir di ujungnya. Begitu tiga unsur ini menyatu berulang-ulang, mereka melekat menjadi satu kesatuan yang memicu dirinya sendiri. Begitu cue muncul, sisanya menyusul tanpa banyak bicara.
 
 > Coba bedah kebiasaan ponselmu pakai cetakan ini. Cue-nya mungkin suasana hening sesaat di antara dua pekerjaan, routine-nya menggulir layar, reward-nya hiburan singkat plus rasa tidak ketinggalan. Niatmu berdiri di luar loop ini, berteriak dari kejauhan, sementara loop sudah selesai berputar sebelum kamu sempat bersuara.
 
