@@ -42,7 +42,7 @@ Dengan:
 
 - $N(t)$ = Jumlah inti yang tersisa pada waktu $t$.
 - $N_0$ = Jumlah inti mula-mula (saat $t = 0$).
-- $e$ = Bilangan Euler ($\approx 2.718$).
+- $e$ = Bilangan Euler ($\approx 2{,}718$).
 
 > **Wawasan Penting:** Karena persamaannya bersifat eksponensial, secara teoretis jumlah zat radioaktif terus mendekati nol. Angka nol (habis total) tidak akan pernah benar-benar tercapai.
 
@@ -56,11 +56,11 @@ $\frac{1}{2} N_0 = N_0 e^{-\lambda T_{1/2}} \implies \frac{1}{2} = e^{-\lambda T
 
 Dengan menggunakan logaritma natural ($\ln$), kita mendapatkan:
 
-$\ln(2) = \lambda T_{1/2} \implies 0.693 = \lambda T_{1/2}$
+$\ln(2) = \lambda T_{1/2} \implies 0{,}693 = \lambda T_{1/2}$
 
 Sehingga, rumus untuk mencari Waktu Paruh adalah:
 
-$T_{1/2} = \frac{0.693}{\lambda}$
+$T_{1/2} = \frac{0{,}693}{\lambda}$
 
 *Klarifikasi Konsep Waktu Paruh: Apabila sebuah isotop beta memiliki waktu paruh 10 menit dengan sampel awal 1 kg, setelah 10 menit tersisa 500 g. Setelah 20 menit, sampel itu belum habis. Yang tersisa 250 g, setengah dari 500 g.*
 
@@ -89,7 +89,7 @@ $$
 Satuan Aktivitas:
 
 1. **Becquerel (Bq)**: 1 peluruhan per detik (Satuan SI).
-2. **Curie (Ci)**: $3.7 \times 10^{10} \text{ Bq}$ (Berdasarkan aktivitas 1 gram Radium-226).
+2. **Curie (Ci)**: $3{,}7 \times 10^{10} \text{ Bq}$ (Berdasarkan aktivitas 1 gram Radium-226).
 
 ### 5. Simulasi Perhitungan (Contoh Kasus)
 

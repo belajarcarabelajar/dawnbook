@@ -54,11 +54,11 @@ Bayangkan sorotan senter di balik selembar kertas. Jika kertasnya tipis, cahaya 
 - **Partikel Alfa** terlalu lemah; mereka akan terhenti bahkan oleh kertas yang paling tipis.
 - **Sinar Gamma** terlalu kuat; mereka akan menembus semuanya tanpa mengalami perubahan jumlah yang signifikan, sehingga tidak sensitif terhadap perubahan ketebalan yang kecil.
 
-### 3. Bidang Arkeologi
+## 3. Bidang Arkeologi
 
 Salah satu aplikasi peluruhan beta yang paling terkenal adalah **Penanggalan Radiokarbon** (*Radiocarbon Dating*). Teknik ini memungkinkan ilmuwan menentukan usia fosil atau artefak kayu yang berumur hingga 50.000 tahun.
 
-#### Siklus Karbon-14
+### Siklus Karbon-14
 
 Di atmosfer bumi, sinar kosmik mengubah nitrogen menjadi isotop radioaktif **Karbon-14** (${}^{14}\text{C}$). Isotop ini tidak stabil dan akan kembali menjadi nitrogen melalui peluruhan beta minus:
 
@@ -85,17 +85,17 @@ flowchart TD
     E -->|"peluruhan beta minus perlahan"| N["Kembali menjadi nitrogen"]
 ```
 
-#### Analogi Jam Pasir
+### Analogi Jam Pasir
 
 Bayangkan ${}^{14}\text{C}$ sebagai butiran pasir di bagian atas jam pasir. Begitu sebuah pohon mati, jam pasir tersebut dibalik. Dengan menghitung sisa pasir (${}^{14}\text{C}$) yang ada dibandingkan dengan jumlah awalnya, arkeolog dapat menghitung sudah berapa lama pasir tersebut mengalir, atau dengan kata lain, kapan organisme tersebut mati.
 
 *Studi Kasus Penanggalan Radiokarbon: Apabila ditemukan fosil kayu dengan konsentrasi ${}^{14}\text{C}$ sebesar seperempat dari jumlah normal organisme hidup, berapakah estimasi usia fosil tersebut? (Petunjuk: Satu periode waktu paruh mengurangi konsentrasi menjadi separuhnya).*
 
-### Detektor Ionisasi dan Kromatografi Gas
+## Detektor Ionisasi dan Kromatografi Gas
 
 Beberapa jenis sensor asap (smoke detector) menggunakan prinsip ionisasi yang mirip dengan aplikasi beta, meskipun lebih sering menggunakan partikel alfa. Namun, dalam aplikasi industri khusus, peluruhan beta digunakan dalam **kromatografi gas** untuk mendeteksi polutan di udara atau residu pestisida pada makanan. Elektron dari peluruhan beta menabrak molekul gas di dalam detektor dan menciptakan arus listrik; jika ada molekul polutan yang lewat dan menangkap elektron, arus tersebut menurun dan tercatat sebagai sinyal.
 
-### Isotop dan Fungsinya per Bidang
+## Isotop dan Fungsinya per Bidang
 
 | Bidang | Isotop Utama | Fungsi Utama | Prinsip Fisika |
 | --- | --- | --- | --- |
