@@ -20,7 +20,7 @@ George Kelly (1905–1967) adalah seorang psikolog Amerika yang merumuskan Perso
 - **Corollaries (Konsep Tambahan):** Kelly merinci tahapan perakitan, penataan, dan perombakan *personal constructs* lewat berbagai *corollaries*. Beberapa butir sentralnya meliputi:
   - **Construction Corollary:** Munculnya urutan kejadian yang mirip pada masa lalu memberikan peluang bagi kita untuk mengantisipasi kejadian serupa di waktu mendatang.
   - **Individuality Corollary:** Setiap orang punya lensa kacamata yang spesifik saat menyerap rentetan peristiwa.
-  - **Organization Corollary:** Tingkatan dan posisi tiap konstruksi diatur mengikuti hierarki yang berlandaskan persepsi kemiripan atau pertentangan antarkonstruksi.
+  - **Organization Corollary:** Setiap orang menyusun sistem konstruksi yang memuat hubungan berjenjang (ordinal) antarkonstruksi demi memudahkan antisipasi peristiwa.
   - **Experience Corollary:** Umur pakai dari sebuah konstruksi selalu dites secara berulang lewat paparan rutinitas.
 
 **Pemanfaatan Praktis:**
@@ -33,7 +33,7 @@ Walter Mischel (1930–2018) bersama Yuichi Shoda memperkenalkan konsep Cognitiv
 
 **Latar Belakang dan Premis:**
 
-Mischel sempat melayangkan kritik pada gagasan *trait theory* (teori sifat) klasik yang menganggap kepribadian sekadar himpunan ciri yang kaku. Ia menunjukkan banyak temuan klinis yang memperlihatkan kecenderungan perilaku berubah-ubah tergantung konteks sekitarnya. CAPS disusun untuk menelusuri akar logika mengapa inkonsistensi perilaku itu ternyata masih membentuk suatu pola yang bisa diamati.
+Mischel sempat melayangkan kritik pada gagasan *trait theory* (teori sifat) klasik yang menganggap kepribadian sekadar himpunan ciri yang kaku. Ia menunjukkan banyak temuan penelitian yang memperlihatkan kecenderungan perilaku berubah-ubah tergantung konteks sekitarnya. CAPS disusun untuk menelusuri akar logika mengapa inkonsistensi perilaku itu ternyata masih membentuk suatu pola yang bisa diamati.
 
 **Konsep Utama:**
 

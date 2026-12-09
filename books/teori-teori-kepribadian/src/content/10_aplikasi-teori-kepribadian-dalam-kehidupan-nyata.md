@@ -13,7 +13,7 @@ Tokoh seperti Sigmund Freud, Carl Jung, dan Alfred Adler menekankan peran alam b
 Berfokus pada aktualisasi diri dan pengalaman subjektif. Carl Rogers mengembangkan *person-centered therapy* yang menonjolkan empati dan penerimaan tanpa syarat dari terapis. Pendekatan ini menciptakan ruang aman bagi klien untuk menyelaraskan *ideal self* dengan *self-image*. Seseorang yang merasa rendah diri dapat dibantu untuk lebih menerima dirinya sendiri melalui terapi ini.
 
 **Pendekatan Kognitif**  
-George Kelly dan Albert Ellis menyoroti peran proses berpikir dan skema kognitif. *Rational Emotive Behavior Therapy* (REBT) atau *Cognitive Behavioral Therapy* (CBT) digunakan untuk mengidentifikasi pola pikir irasional yang memicu masalah emosional. Klien yang sering mengalami serangan panik, misalnya, diajari untuk menyadari pikiran-pikiran katastrofik lalu menggantinya dengan pola pikir adaptif.
+George Kelly dan Albert Ellis menyoroti peran proses berpikir dan skema kognitif. Terapi kognitif seperti *Rational Emotive Behavior Therapy* (REBT) atau *Cognitive Behavioral Therapy* (CBT) digunakan untuk mengidentifikasi pola pikir irasional yang memicu masalah emosional. Klien yang sering mengalami serangan panik, misalnya, diajari untuk menyadari pikiran-pikiran katastrofik lalu menggantinya dengan pola pikir adaptif.
 
 **Pendekatan Trait**  
 Memahami sifat stabil klien melalui model *Big Five* membantu terapis menyesuaikan gaya komunikasi mereka. Jika hasil tes menunjukkan klien memiliki tingkat *neuroticism* tinggi atau cenderung mengarah pada *introversion*, konselor dapat merancang strategi *coping* yang lebih personal untuk meredam hambatan dalam situasi sosial.

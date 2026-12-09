@@ -58,7 +58,7 @@ Pada zaman kuno (sebelum Masehi), bangsa Romawi telah menggunakan konsep *person
 
 Memasuki era pra-ilmiah hingga semi-ilmiah, upaya memahami kepribadian sering kali bersandar pada metode yang kurang empiris, seperti astrologi (zodiak), *chirology* (ramalan garis tangan), atau frenologi (bentuk tengkorak). Tokoh seperti Kretschmer dan Sheldon mulai mencoba mengaitkan bentuk fisik dengan kepribadian melalui tipe tubuh (somatotipe), meskipun metode mereka belum sepenuhnya menggunakan pendekatan ilmiah yang ketat.
 
-Psikologi kepribadian akhirnya muncul sebagai disiplin ilmu formal pada akhir abad ke-19 dan berkembang pesat pada awal abad ke-20. Sigmund Freud dengan karyanya, *The Interpretation of Dreams* (1900), dianggap sebagai salah satu pelopor yang membentuk wajah psikologi kepribadian modern. Melalui psikoanalisis, ia menekankan pentingnya kebutuhan dan dorongan tak sadar sebagai landasan perilaku.
+Akar psikologi kepribadian sebagai disiplin ilmu muncul pada akhir abad ke-19, dan bidang ini berkembang pesat pada awal abad ke-20. Sigmund Freud dengan karyanya, *The Interpretation of Dreams* (1900), dianggap sebagai salah satu pelopor yang membentuk wajah psikologi kepribadian modern. Melalui psikoanalisis, ia menekankan pentingnya kebutuhan dan dorongan tak sadar sebagai landasan perilaku.
 
 Seiring berjalannya waktu, berbagai pendekatan modern lahir, mulai dari teori humanistik, behavioristik, kognitif, *trait*, hingga biologis. Masing-masing menawarkan perspektif tersendiri tentang bagaimana kepribadian terbentuk dan memengaruhi kehidupan seseorang.
 
