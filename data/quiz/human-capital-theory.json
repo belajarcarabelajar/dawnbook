@@ -1,0 +1,873 @@
+{
+  "book": "human-capital-theory",
+  "chapters": {
+    "content/01_pengantar-teori-modal-manusia.html": [
+      {
+        "question": "Dalam analogi perangkat keras dan perangkat lunak, peran apa yang dijalankan Human Capital di sebuah perusahaan?",
+        "options": [
+          "Menentukan efisiensi kerja aset fisik seperti mesin dan gedung",
+          "Menggantikan seluruh fungsi mesin dan peralatan fisik perusahaan",
+          "Menambah jumlah gedung dan instrumen fisik milik perusahaan",
+          "Menjadi cadangan aset finansial yang disimpan perusahaan di bank"
+        ],
+        "answer_index": 0,
+        "explanation": "Human Capital diibaratkan software yang membuat hardware bisa bekerja efisien. Jadi kualitas manusia menentukan seberapa baik aset fisik dimanfaatkan.",
+        "evidence_quote": "Human Capital berfungsi sebagai *software*, yaitu sistem operasi dan aplikasi yang menentukan efisiensi kinerja *hardware* tersebut.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Temuan Theodore Schultz tentang petani di negara berkembang mendukung gagasan apa?",
+        "options": [
+          "Teknologi pertanian baru hanya cocok dipakai di negara-negara maju",
+          "Petani berpengalaman tidak memerlukan pendidikan formal sama sekali",
+          "Pendidikan membuat petani lebih cepat beradaptasi dan lebih produktif",
+          "Hasil panen terutama ditentukan oleh luas lahan yang dimiliki petani"
+        ],
+        "answer_index": 2,
+        "explanation": "Schultz melihat petani berpendidikan lebih cepat menyerap teknologi baru dan hasil panennya lebih optimal. Ini jadi bukti bahwa pendidikan adalah investasi produktif.",
+        "evidence_quote": "ia menemukan bahwa petani yang mengenyam pendidikan formal mampu beradaptasi lebih cepat terhadap teknologi pertanian baru, memilih pupuk secara efektif, dan mengoptimalkan hasil panen dibanding petani tanpa pendidikan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Menurut kerangka Gary Becker, bagaimana seharusnya kamu memutuskan apakah akan mengambil kursus profesional?",
+        "options": [
+          "Memilih kursus yang paling memberi kepuasan akademis bagi dirimu",
+          "Mengikuti pilihan kursus yang paling banyak diambil teman-temanmu",
+          "Mengambil kursus termurah agar pengeluaran pribadi tetap rendah",
+          "Membandingkan biaya yang dikeluarkan dengan imbal hasil yang diharapkan"
+        ],
+        "answer_index": 3,
+        "explanation": "Becker memandang keputusan pendidikan seperti perusahaan membeli peralatan baru. Kamu menimbang secara rasional biaya investasi terhadap return yang bakal didapat.",
+        "evidence_quote": "keputusan individu untuk menempuh pendidikan tinggi atau mengikuti kursus profesional beroperasi serupa dengan keputusan perusahaan membeli peralatan baru, yaitu melalui perbandingan rasional antara biaya investasi dan imbal hasil (*return*).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam skenario karier di bab ini, gaji Rp3.000.000 per bulan yang tidak kamu terima selama 4 tahun kuliah diperlakukan sebagai apa dalam perhitungan NPV?",
+        "options": [
+          "Ekspektasi pendapatan setelah lulus dari pendidikan tinggi",
+          "Biaya langsung pendidikan yang dimasukkan ke dalam C total",
+          "Opportunity cost yang tercakup dalam pendapatan tanpa pendidikan",
+          "Tingkat diskonto yang dipakai untuk menghitung nilai sekarang"
+        ],
+        "answer_index": 2,
+        "explanation": "R0 adalah pendapatan tanpa tambahan pendidikan dan sudah mencakup opportunity cost selama studi. Gaji yang kamu lepas selama kuliah termasuk di sini, terpisah dari biaya langsung C.",
+        "evidence_quote": "$R\\_{0,t}$ adalah pendapatan tanpa tambahan pendidikan (termasuk *opportunity cost* selama studi).",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Jika hasil perhitungan NPV untuk melanjutkan kuliah ternyata bernilai positif, kesimpulan apa yang paling tepat?",
+        "options": [
+          "Menunda pendapatan demi kuliah adalah investasi yang rasional secara ekonomis",
+          "Tingkat diskonto yang dipakai dalam perhitungan pasti bernilai nol",
+          "Kamu sebaiknya langsung bekerja karena biaya kuliah terlalu besar",
+          "Pendapatan setelah lulus pasti lebih rendah dari pendapatan awal"
+        ],
+        "answer_index": 0,
+        "explanation": "NPV positif berarti nilai sekarang dari tambahan pendapatan melebihi biayanya. Jadi menunda pendapatan untuk menambah modal manusia layak secara ekonomi.",
+        "evidence_quote": "Jika nilai $\\text{NPV} > 0$, keputusan menunda pendapatan saat ini demi mengakumulasi modal manusia merupakan langkah investasi yang rasional secara ekonomis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menurut pandangan modern berbasis aset, bagaimana nilai seorang pekerja berubah seiring waktu?",
+        "options": [
+          "Nilainya menyusut terus seiring bertambahnya usia fisik pekerja",
+          "Nilainya meningkat lewat akumulasi pengalaman kerja yang dijalani",
+          "Nilainya tetap sama karena pekerja mudah digantikan orang lain",
+          "Nilainya hanya bergantung pada jumlah sumber daya alam negaranya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pandangan modern melihat pekerja sebagai aset yang nilainya naik lewat learning by doing. Penyusutan karena usia adalah ciri pandangan tradisional berbasis biaya.",
+        "evidence_quote": "Mengalami apresiasi melalui akumulasi pengalaman (*learning by doing*).",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_komponen-utama-investasi-modal-manusia.html": [
+      {
+        "question": "Andi punya stok modal kesehatan 100 dengan laju depresiasi 10% per periode, dan ia hanya menambah investasi kesehatan sebesar 5. Menurut persamaan di bab ini, berapa stok modal kesehatannya pada periode berikutnya?",
+        "options": [
+          "95",
+          "115",
+          "90",
+          "105"
+        ],
+        "answer_index": 0,
+        "explanation": "Pakai rumus H(t+1) = H(t)(1 - δ) + I, jadi 100 × 0,9 + 5 = 95. Investasi kamu belum cukup untuk menutup penyusutan alamiahnya.",
+        "evidence_quote": "Laju depresiasi atau penuaan alamiah (*Depreciation Rate*)",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang software engineer berkeahlian tinggi tinggal di daerah tanpa internet memadai dan tanpa industri teknologi. Apa yang terjadi pada modal manusianya menurut bab ini?",
+        "options": [
+          "Modalnya terperangkap dan dihargai di bawah potensi sebenarnya",
+          "Modalnya naik karena saingan kerja di daerah itu sedikit",
+          "Modalnya otomatis menyusut karena keahliannya jadi usang",
+          "Modalnya tetap dihargai penuh karena keahlian bersifat universal"
+        ],
+        "answer_index": 0,
+        "explanation": "Lokasi memengaruhi imbal hasil keterampilan. Tanpa pasar dan infrastruktur yang cocok, keahlian tinggi pun tidak dibayar sesuai nilainya.",
+        "evidence_quote": "akan mendapati modal manusianya terperangkap dan dihargai di bawah potensi sebenarnya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Total selisih upah terdiskonto dari pindah kota adalah Rp50 juta. Biaya langsungnya Rp20 juta, dan beban psikologis berpisah dari keluarga setara Rp35 juta. Bagaimana menilai keputusan migrasi ini?",
+        "options": [
+          "Rasional karena biaya psikologis tidak masuk perhitungan",
+          "Rasional karena selisih upah lebih besar dari biaya langsung",
+          "Netral karena manfaat dan biayanya persis seimbang",
+          "Kurang rasional secara ekonomis karena Net Gain bernilai negatif"
+        ],
+        "answer_index": 3,
+        "explanation": "Biaya migrasi mencakup biaya langsung dan psikologis, jadi totalnya Rp55 juta. Hasilnya Rp50 juta dikurangi Rp55 juta, yaitu negatif, sehingga syarat Net Gain > 0 tidak terpenuhi.",
+        "evidence_quote": "Apabila nilai $\\text{Net Gain} > 0$, keputusan migrasi secara ekonomis merupakan investasi modal manusia yang rasional.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu ikut kursus seharga Rp12.000.000 yang diproyeksikan menaikkan gajimu Rp1.500.000 per bulan. Berapa Break-Even Point investasi ini?",
+        "options": [
+          "10 bulan",
+          "12 bulan",
+          "8 bulan",
+          "6 bulan"
+        ],
+        "answer_index": 2,
+        "explanation": "BEP adalah biaya pelatihan dibagi kenaikan gaji per bulan, jadi Rp12.000.000 ÷ Rp1.500.000 = 8 bulan.",
+        "evidence_quote": "*Break-Even Point* (BEP) menunjukkan berapa bulan kenaikan gaji dibutuhkan untuk menutup biaya pelatihan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lulusan teknik mesin paham teori termodinamika, tapi tetap perlu dilatih untuk mengoperasikan mesin CNC tertentu di pabrik. Peran apa yang dijalankan pelatihan di tempat kerja dalam kasus ini?",
+        "options": [
+          "Memberi sinyal disiplin kepada pasar kerja lewat gelar akademik",
+          "Mengganti pendidikan formal yang dianggap tidak lagi relevan",
+          "Memperpanjang masa hidup produktif dengan menekan tingkat absensi",
+          "Mengisi celah antara pengetahuan akademis dan tuntutan kerja praktis"
+        ],
+        "answer_index": 3,
+        "explanation": "Pelatihan kerja mengubah teori umum dari kampus menjadi keahlian praktis yang spesifik, seperti mengoperasikan mesin tertentu.",
+        "evidence_quote": "Celah praktis inilah yang diisi oleh pelatihan di tempat kerja.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Menurut catatan sintesis bab ini, bagaimana investasi kesehatan berhubungan dengan investasi pendidikan?",
+        "options": [
+          "Fisik yang bugar memperpanjang periode imbal hasil pendidikan",
+          "Keduanya berdiri sendiri dan tidak saling memengaruhi hasilnya",
+          "Pendidikan tinggi otomatis menurunkan laju depresiasi kesehatan",
+          "Kesehatan dapat menggantikan kebutuhan akan pendidikan formal"
+        ],
+        "answer_index": 0,
+        "explanation": "Investasi modal manusia saling melengkapi. Kalau tubuhmu sehat, kamu bisa bekerja lebih lama sehingga hasil dari pendidikanmu juga bisa dinikmati lebih lama.",
+        "evidence_quote": "fisik yang bugar memperpanjang periode imbal hasil investasi pendidikan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_analisis-biaya-dan-manfaat-pendidikan.html": [
+      {
+        "question": "Rina bisa langsung bekerja dengan gaji Rp5.000.000 per bulan, tapi ia memilih kuliah 4 tahun. Menurut analisis biaya pendidikan, apa saja yang termasuk biaya kuliahnya?",
+        "options": [
+          "Hanya uang SPP dan buku karena itu yang benar-benar keluar dari dompet",
+          "Hanya gaji yang hilang karena SPP akan tertutup oleh gaji setelah lulus",
+          "Uang SPP ditambah biaya liburan yang ia tunda selama masa kuliah",
+          "Uang SPP ditambah gaji Rp5.000.000 per bulan yang tidak ia terima selama kuliah"
+        ],
+        "answer_index": 3,
+        "explanation": "Total biaya pendidikan mencakup biaya langsung seperti SPP dan juga biaya peluang, yaitu pendapatan yang hilang karena kamu tidak bekerja. Jadi gaji yang tidak masuk rekening Rina selama 4 tahun ikut dihitung.",
+        "evidence_quote": "Jika kamu memilih Jalan A, biayamu mencakup uang SPP kuliah ditambah Rp5.000.000 setiap bulan yang tidak pernah masuk ke rekening bankmu selama 4 tahun tersebut.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Apa dampak lonjakan tingkat suku bunga (r) terhadap keputusan melanjutkan pendidikan menurut model NPV?",
+        "options": [
+          "Suku bunga tidak berpengaruh karena hanya manfaat non-moneter yang didiskon",
+          "Nilai sekarang pendapatan masa depan membesar sehingga kuliah makin menguntungkan",
+          "Biaya langsung kuliah otomatis turun sehingga NPV pendidikan ikut naik",
+          "Nilai sekarang pendapatan masa depan menyusut sehingga insentif kuliah bisa berkurang"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam rumus NPV, pendapatan masa depan dibagi dengan (1+r)^t, jadi makin tinggi r, makin kecil nilai sekarangnya. Akibatnya uang hari ini terasa lebih berharga dan dorongan untuk kuliah melemah.",
+        "evidence_quote": "Jika tingkat suku bunga ($r$) melonjak tinggi, nilai sekarang dari pendapatan masa depan akan menyusut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam simulasi Andi dan Budi, berapa lama Budi perlu bekerja setelah lulus agar selisih gajinya menutup total investasi pendidikannya?",
+        "options": [
+          "4 tahun, karena biaya langsung kuliahnya Rp80 juta saja",
+          "8 tahun, karena Rp240 juta dibagi selisih Rp30 juta per tahun",
+          "3 tahun, karena gaji Budi Rp70 juta per tahun menutup Rp240 juta",
+          "6 tahun, karena biaya peluangnya Rp160 juta dibagi Rp30 juta"
+        ],
+        "answer_index": 1,
+        "explanation": "Total investasi Budi Rp240 juta (biaya langsung Rp80 juta plus biaya peluang Rp160 juta). Dengan tambahan Rp30 juta per tahun dibanding Andi, modal itu kembali dalam 8 tahun.",
+        "evidence_quote": "Selisih gaji sebesar Rp30 Juta per tahun ($70 - 40$) akan menutup total investasi sebesar Rp240 Juta dalam waktu 8 tahun kerja.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Mengapa investasi perguruan tinggi lebih umum dilakukan di usia muda?",
+        "options": [
+          "Orang muda tidak punya biaya peluang karena belum bisa bekerja sama sekali",
+          "Suku bunga yang berlaku untuk orang muda selalu lebih rendah",
+          "Biaya kuliah untuk mahasiswa muda selalu lebih murah daripada mahasiswa tua",
+          "Sisa usia kerja lebih panjang untuk menikmati gaji tinggi hasil pendidikan"
+        ],
+        "answer_index": 3,
+        "explanation": "Makin muda kamu kuliah, makin panjang horizon waktu (T) untuk memanen selisih pendapatan. Jadi total manfaat yang terkumpul lebih besar dan pengembaliannya lebih tinggi.",
+        "evidence_quote": "Semakin muda seseorang saat menempuh pendidikan, semakin panjang sisa usia kerjanya untuk menikmati gaji tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana analisis biaya-manfaat menjelaskan dokter dan insinyur yang pindah ke negara maju meski biaya migrasinya tinggi?",
+        "options": [
+          "Selisih manfaat moneter yang besar di negara maju membuat NPV migrasi tetap positif",
+          "Biaya migrasi ke negara maju selalu lebih rendah daripada biaya kuliah di dalam negeri",
+          "Pendidikan mereka dianggap konsumsi sehingga tidak perlu menghasilkan pengembalian",
+          "Mereka mengejar manfaat non-moneter saja tanpa memperhitungkan pendapatan"
+        ],
+        "answer_index": 0,
+        "explanation": "Setelah investasi besar di modal manusia, orang cenderung mencari pasar kerja dengan pengembalian tertinggi. Gaji yang jauh lebih tinggi di negara maju bisa menutup biaya migrasi sehingga NPV-nya tetap positif.",
+        "evidence_quote": "Meskipun biaya migrasi awal cukup tinggi, perbedaan manfaat moneter ($\\text{B}\\_t$) yang besar di negara maju dapat membuat kalkulasi $\\text{NPV}$ tetap bernilai positif.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_pelatihan-di-tempat-kerja.html": [
+      {
+        "question": "Sebuah perusahaan membiayai kursus sertifikasi CPA untuk akuntannya lalu tetap membayar gaji lama setelah kursus selesai. Menurut bab ini, apa yang kemungkinan besar terjadi?",
+        "options": [
+          "Akuntan akan bertahan karena merasa berutang budi pada perusahaan",
+          "Akuntan akan menerima tawaran pesaing yang membayar sesuai produktivitas barunya",
+          "Nilai sertifikasi akan turun karena hanya berlaku di perusahaan itu",
+          "Perusahaan memperoleh keuntungan besar dari selisih upah dan produktivitas"
+        ],
+        "answer_index": 1,
+        "explanation": "Sertifikasi CPA termasuk pelatihan umum yang berguna di mana saja, jadi pesaing siap membayar upah setara produktivitas baru si pekerja. Kalau gajinya tidak naik, pekerja itu tinggal pindah.",
+        "evidence_quote": "Jika perusahaan membiayai pelatihan umum dan tetap membayar gaji lama, pekerja akan segera menerima tawaran dari perusahaan pesaing yang bersedia membayar upah setara nilai produktivitas barunya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam pelatihan umum, bagaimana pekerja biasanya menanggung biaya pelatihannya?",
+        "options": [
+          "Membayar biaya kursus secara tunai di muka kepada perusahaan",
+          "Menerima upah yang lebih rendah selama masa pelatihan berlangsung",
+          "Menandatangani kontrak kerja jangka panjang tanpa kenaikan gaji",
+          "Membagi biaya langsung secara merata dengan perusahaan pesaing"
+        ],
+        "answer_index": 1,
+        "explanation": "Pekerja membayar secara tidak langsung, yaitu dengan menerima gaji yang lebih kecil selama pelatihan. Setelah pelatihan selesai, upahnya naik mengikuti produktivitas barunya.",
+        "evidence_quote": "Pekerja menanggung biaya pelatihan, biasanya secara tidak langsung melalui penerimaan upah yang lebih rendah selama masa pelatihan berlangsung.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah pelatihan spesifik selesai, di mana posisi upah pekerja menurut model investasi bersama?",
+        "options": [
+          "Di bawah tawaran pasar luar agar perusahaan cepat balik modal",
+          "Sama persis dengan nilai produktivitas penuhnya di perusahaan",
+          "Sama dengan tawaran pasar luar karena keterampilannya setara",
+          "Di atas tawaran pasar luar, tetapi di bawah produktivitas penuhnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Upah di atas tawaran luar membuat pekerja enggan pindah. Upah di bawah produktivitas penuh memberi perusahaan ruang untuk mendapat imbal hasil dari investasinya.",
+        "evidence_quote": "Setelah pelatihan, upah pekerja berada di atas nilai tawaran pasar luar (sehingga mencegah *turnover*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Manakah contoh berikut yang termasuk pelatihan spesifik?",
+        "options": [
+          "Pelatihan memakai sistem perangkat lunak kustom milik perusahaan",
+          "Persiapan tes IELTS untuk staf yang akan bertugas ke luar negeri",
+          "Kursus SQL dan Python tingkat lanjut untuk analis data",
+          "Program sertifikasi PMP untuk para manajer proyek"
+        ],
+        "answer_index": 0,
+        "explanation": "Software kustom internal hanya dipakai di perusahaan itu, jadi keterampilannya hampir tidak bernilai di tempat lain. Tiga pilihan lainnya berguna di banyak pemberi kerja.",
+        "evidence_quote": "Pelatihan penggunaan sistem perangkat lunak internal kustom yang dikembangkan khusus untuk operasional Perusahaan X.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Mengapa perusahaan enggan memecat pekerja yang sudah menerima pelatihan spesifik?",
+        "options": [
+          "Upah pekerja tersebut selalu lebih rendah dari tawaran pasar luar",
+          "Pekerja tersebut pasti akan direkrut oleh pesaing dengan gaji lebih tinggi",
+          "Melatih pengganti dari nol membutuhkan biaya yang sangat tinggi",
+          "Hukum melarang perusahaan memecat pekerja yang sudah dilatih"
+        ],
+        "answer_index": 2,
+        "explanation": "Perusahaan sudah menanam investasi pada keterampilan khusus pekerja itu. Kalau ia dipecat, perusahaan harus melatih orang baru dari awal dengan biaya besar.",
+        "evidence_quote": "Sebaliknya, perusahaan juga tidak bisa sembarangan memotong gaji atau memecat pekerja, karena biaya melatih pengganti dari nol sangat tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa program Management Trainee yang condong ke pelatihan spesifik bisa meningkatkan retensi karyawan?",
+        "options": [
+          "Keahlian khusus karyawan tidak bisa dibawa utuh, sehingga pindah kerja jadi mahal",
+          "Gaji karyawan dipotong besar-besaran jika mereka mengundurkan diri",
+          "Karyawan mendapat sertifikasi internasional yang diakui di seluruh industri",
+          "Perusahaan melarang karyawan melamar ke pesaing selama masa kontrak"
+        ],
+        "answer_index": 0,
+        "explanation": "Budaya, jejaring internal, dan metode kerja khusus tidak laku di tempat lain. Karena itu karyawan menghadapi switching cost besar kalau mau pindah ke pesaing.",
+        "evidence_quote": "Karyawan merasa efektif dan dihargai di dalam organisasi tersebut, tetapi menghadapi *switching cost* yang besar jika memilih pindah ke pesaing karena keahlian khusus mereka tidak dapat dipindahkan secara utuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin tetap punya nilai di pasar kerja meskipun kantormu tutup. Menurut bab ini, jenis pelatihan apa yang paling mendukung tujuan itu?",
+        "options": [
+          "Pelatihan umum, karena nilainya tidak bergantung pada satu perusahaan",
+          "Pelatihan spesifik, karena membuat perusahaan enggan melepas kamu",
+          "Pelatihan umum, karena perusahaan wajib menanggung seluruh biayanya",
+          "Pelatihan spesifik, karena memberi keamanan kerja di kantor saat ini"
+        ],
+        "answer_index": 0,
+        "explanation": "Pelatihan umum memberi keamanan karier karena keterampilannya tetap bernilai di banyak tempat. Pelatihan spesifik hanya melindungi posisimu selama perusahaan itu masih ada.",
+        "evidence_quote": "Sebaliknya, pelatihan umum memberikan **keamanan karier (*career security*)** karena keterampilan kamu tidak bergantung pada keberlangsungan satu perusahaan tertentu untuk mempertahankan nilai ekonomis di pasar kerja.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/05_fungsi-upah-mincer.html": [
+      {
+        "question": "Kenapa Fungsi Upah Mincer memakai logaritma natural dari upah, ln(w), sebagai variabel dependen?",
+        "options": [
+          "Supaya koefisien bisa dibaca sebagai persentase perubahan upah",
+          "Supaya pengaruh bakat bawaan bisa dihapus dari perhitungan",
+          "Supaya upah pekerja selalu bernilai positif di dalam data",
+          "Supaya pengalaman kerja tidak perlu dikuadratkan lagi"
+        ],
+        "answer_index": 0,
+        "explanation": "Dengan skala logaritmik, koefisien seperti β1 bisa kamu artikan langsung sebagai persentase kenaikan upah. Itu sebabnya β1 = 0,10 dibaca sebagai kenaikan upah sekitar 10%.",
+        "evidence_quote": "Penggunaan skala logaritmik memungkinkan koefisien diinterpretasikan sebagai persentase perubahan upah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam model Mincer, β2 bernilai positif dan β3 (koefisien E²) bernilai negatif. Bentuk kurva pendapatan terhadap pengalaman kerja seperti apa yang dihasilkan?",
+        "options": [
+          "Garis lurus yang terus naik dengan kemiringan tetap",
+          "Kurva yang turun di awal karier lalu naik tajam di usia tua",
+          "Garis datar karena efek kedua koefisien saling meniadakan",
+          "Parabola cekung yang naik cepat lalu memuncak dan melandai"
+        ],
+        "answer_index": 3,
+        "explanation": "β2 positif membuat upah naik cepat di awal karier, sedangkan β3 negatif membuat pertumbuhannya melambat. Hasilnya parabola terbalik yang memuncak di usia paruh baya.",
+        "evidence_quote": "Pendapatan naik cepat pada usia muda, mencapai titik puncak (*peak earnings*) pada usia paruh baya, lalu mendatar atau menurun perlahan saat mendekati masa pensiun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hasil regresi menunjukkan β1 = 0,10. Kalau kamu menambah kuliah magister selama 2 tahun, berapa kira-kira perkiraan kenaikan upah rata-ratamu menurut model ini?",
+        "options": [
+          "Sekitar 20%, yaitu 10% untuk tiap tahun tambahan",
+          "Sekitar 100%, karena gelar magister menggandakan upah",
+          "Sekitar 10%, karena gelar dihitung sekali saja",
+          "Sekitar 5%, karena efeknya dibagi dua tahun"
+        ],
+        "answer_index": 0,
+        "explanation": "Setiap tambahan satu tahun pendidikan dikaitkan dengan kenaikan upah sekitar 10%, jadi dua tahun magister memberi estimasi kenaikan sekitar 20%. Angka ini lalu kamu bandingkan dengan pendapatan yang hilang selama studi.",
+        "evidence_quote": "setiap tambahan satu tahun pendidikan formal diasosiasikan dengan kenaikan upah rata-rata sebesar",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Apa yang dimaksud dengan bias kemampuan (ability bias) pada estimasi β1 dalam model Mincer?",
+        "options": [
+          "Orang berpendidikan tinggi mungkin memang lebih berbakat sejak awal",
+          "Kualitas sekolah yang berbeda membuat jumlah tahun sekolah tidak akurat",
+          "Pekerja berbakat cenderung punya pengalaman kerja yang lebih sedikit",
+          "Upah orang berpendidikan tinggi dipotong karena diskriminasi pasar"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalau orang yang sekolah lebih lama juga punya bakat atau motivasi alami yang lebih tinggi, sebagian kenaikan upah bisa berasal dari bakat itu. Akibatnya β1 bisa terlihat lebih besar daripada efek sekolah yang sebenarnya.",
+        "evidence_quote": "dapat terdistorsi jika individu berpendidikan tinggi juga memiliki bakat atau motivasi alami yang lebih tinggi sejak awal",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua orang sama-sama sekolah 16 tahun, satu di kampus ternama dan satu di kampus berfasilitas minim. Bagaimana model dasar Mincer memperlakukan pendidikan mereka?",
+        "options": [
+          "Pendidikan keduanya dihitung sama karena tahun sekolahnya sama",
+          "Perbedaan kampus dimasukkan ke dalam variabel pengalaman E",
+          "Lulusan kampus minim dikeluarkan dari sampel regresi",
+          "Lulusan kampus ternama otomatis diberi nilai S yang lebih tinggi"
+        ],
+        "answer_index": 0,
+        "explanation": "Model dasar Mincer hanya melihat durasi tahun sekolah, jadi perbedaan kualitas institusi diabaikan. Ini salah satu keterbatasan yang disebut di bab ini.",
+        "evidence_quote": "Satu tahun pendidikan di institusi terkemuka dihitung sama dengan satu tahun di sekolah berfasilitas minim pada model dasar.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/06_tingkat-pengembalian-investasi-rate-of-return.html": [
+      {
+        "question": "Rina memperkirakan tingkat pengembalian (r) dari kuliah pascasarjana adalah 10% per tahun, sementara suku bunga bank hanya 6%. Menurut konsep Rate of Return, bagaimana sebaiknya keputusan ini dinilai?",
+        "options": [
+          "Merugikan, karena kuliah selalu punya biaya peluang yang besar",
+          "Impas, karena selisih 4% masih tergolong terlalu kecil",
+          "Menguntungkan, karena r melebihi biaya modal sebesar suku bunga bank",
+          "Tidak bisa dinilai, karena manfaat pendidikan tak punya angka"
+        ],
+        "answer_index": 2,
+        "explanation": "Kalau tingkat pengembalian pendidikan lebih tinggi dari suku bunga bank, investasinya menghasilkan nilai tambah di atas biaya modal. Jadi secara ekonomis pilihan itu menguntungkan buat kamu.",
+        "evidence_quote": "Sebagai contoh pertimbangan finansial, jika tingkat pengembalian $r$ dari pendidikan tinggi mencapai 12% per tahun sementara suku bunga simpanan atau pinjaman bank berada di tingkat 8%, maka investasi pada pendidikan tersebut secara ekonomis menguntungkan karena menghasilkan nilai tambah di atas biaya modal (*cost of capital*).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dodi lulus SMA dan memilih kuliah 4 tahun daripada langsung bekerja penuh waktu. Komponen biaya mana yang biasanya menjadi beban terbesarnya?",
+        "options": [
+          "Uang kuliah yang dibayar setiap semester",
+          "Biaya membeli buku dan peralatan kuliah",
+          "Biaya kursus tambahan di luar kampus",
+          "Gaji yang seharusnya ia terima jika langsung bekerja"
+        ],
+        "answer_index": 3,
+        "explanation": "Biaya peluang, yaitu gaji yang hilang karena kamu memilih kuliah, disebut sebagai komponen biaya terbesar dalam modal manusia.",
+        "evidence_quote": "Komponen biaya terbesar dalam modal manusia.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Andi bergaji Rp4.000.000 per bulan, lalu berhenti kerja selama 5 bulan untuk ikut pelatihan seharga Rp10.000.000. Setelah itu ia bergaji Rp10.000.000 per bulan. Dengan cara hitung seperti kasus Siska, kapan Andi mencapai titik impas?",
+        "options": [
+          "Sekitar 6 bulan kerja",
+          "Sekitar 1,7 bulan kerja",
+          "Sekitar 5 bulan kerja",
+          "Sekitar 3 bulan kerja"
+        ],
+        "answer_index": 2,
+        "explanation": "Total biayanya Rp10 juta ditambah biaya peluang 5 x Rp4 juta, jadi Rp30 juta. Kenaikan gajinya Rp6 juta per bulan, sehingga impas setelah sekitar 5 bulan.",
+        "evidence_quote": "Biaya peluang (gaji terlepas 6 bulan x Rp5.000.000) = Rp30.000.000",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Mengapa nilai pengembalian sosial dari pendidikan sering berbeda dengan pengembalian pribadinya?",
+        "options": [
+          "Karena ada eksternalitas positif yang dirasakan orang lain",
+          "Karena masyarakat tidak ikut menanggung biaya pendidikan",
+          "Karena pajak penghasilan selalu menghapus manfaat pribadi",
+          "Karena gaji lulusan pendidikan tinggi cenderung stagnan"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang yang terdidik ikut menciptakan efek tumpahan bagi lingkungannya, misalnya inovasi dan berkurangnya beban sosial. Manfaat ekstra inilah yang membuat pengembalian sosial berbeda.",
+        "evidence_quote": "Nilai pengembalian sosial sering kali berbeda dari pengembalian pribadi karena hadirnya **eksternalitas positif** (*positive externalities*).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menurut bab ini, mengapa investasi pada pendidikan dasar memiliki pengembalian sosial yang luas?",
+        "options": [
+          "Karena pendidikan dasar tidak memerlukan subsidi pemerintah",
+          "Karena memberantas buta huruf berdampak besar bagi stabilitas nasional",
+          "Karena biaya peluang anak usia sekolah dasar sangat besar",
+          "Karena gaji lulusan SD dan SMP naik paling tinggi"
+        ],
+        "answer_index": 1,
+        "explanation": "Pendidikan dasar membantu memberantas buta huruf, dan dampaknya terasa luas bagi stabilitas negara. Karena itu manfaat sosialnya besar.",
+        "evidence_quote": "Sebaliknya, investasi pada pendidikan dasar memiliki pengembalian sosial yang luas karena memberantas buta huruf berdampak besar terhadap stabilitas nasional.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebagai pembuat kebijakan, bagaimana sebaiknya pemerintah menyikapi program gelar MBA profesional yang memberikan insentif finansial kuat bagi lulusannya?",
+        "options": [
+          "Menggratiskannya agar semua warga bisa ikut",
+          "Memberi subsidi terbatas karena individu mau membiayainya sendiri",
+          "Mengalihkan seluruh anggaran PAUD ke program tersebut",
+          "Melarangnya karena tidak menghasilkan manfaat sosial"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalau manfaat pribadinya sudah besar, orang umumnya rela menanggung biayanya sendiri. Jadi negara cukup memberi subsidi terbatas dan bisa memakai anggarannya untuk pendidikan yang manfaat sosialnya tinggi.",
+        "evidence_quote": "Apabila manfaat pribadi sudah besar dan memberikan insentif finansial yang kuat bagi individu (seperti gelar MBA profesional atau spesialisasi tertentu), individu umumnya bersedia menanggung biayanya sendiri tanpa memerlukan subsidi besar dari negara.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_modal-manusia-dan-pertumbuhan-ekonomi.html": [
+      {
+        "question": "Menurut model Solow, apa yang terjadi kalau sebuah negara terus menambah mesin tanpa diimbangi inovasi atau peningkatan kapasitas?",
+        "options": [
+          "Pertumbuhan tetap stabil selama jumlah tenaga kerja juga ikut naik",
+          "Output naik makin cepat karena mesin saling melengkapi satu sama lain",
+          "Tambahan output dari tiap mesin makin kecil sampai pertumbuhan berhenti",
+          "Teknologi otomatis berkembang dari dalam sistem perekonomian"
+        ],
+        "answer_index": 2,
+        "explanation": "Model Solow terbentur hukum diminishing returns, jadi tiap mesin tambahan memberi output yang makin kecil sampai ekonomi mentok di steady state.",
+        "evidence_quote": "Jika kamu terus menambah unit mesin tanpa diimbangi peningkatan kapasitas atau inovasi, setiap unit mesin tambahan akan memberikan tambahan output yang semakin kecil hingga akhirnya pertumbuhan terhenti (berada pada kondisi *steady state*).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Mengapa teori pertumbuhan endogen menganggap pengetahuan bisa menghasilkan increasing returns?",
+        "options": [
+          "Karena ide baru bisa dipakai berulang kali tanpa mengalami depresiasi fisik",
+          "Karena jumlah tenaga kerja selalu bertambah seiring naiknya pendidikan",
+          "Karena pengetahuan datang dari luar sistem ekonomi tanpa biaya apa pun",
+          "Karena pengetahuan hanya bisa dimiliki oleh satu perusahaan dalam satu waktu"
+        ],
+        "answer_index": 0,
+        "explanation": "Ide tidak aus seperti mesin, jadi bisa dimanfaatkan terus-menerus dan hasilnya malah makin besar.",
+        "evidence_quote": "Akumulasi pengetahuan justru menciptakan **hasil yang semakin meningkat (increasing returns)** karena ide baru dapat dimanfaatkan secara berulang tanpa depresiasi fisik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang insinyur menemukan rumus penghematan energi, lalu ratusan pabrik lain memakai rumus yang sama tanpa mengurangi kegunaannya bagi si insinyur. Sifat pengetahuan apa yang paling tepat menggambarkan situasi ini?",
+        "options": [
+          "Diminishing returns, karena manfaatnya menurun setiap kali dipakai pabrik baru",
+          "Eksogen, karena rumus tersebut muncul tanpa penjelasan dari dalam sistem",
+          "Non-rivalrous, karena pemakaian satu pihak tidak mengurangi kesempatan pihak lain",
+          "Labor intensity, karena hasilnya bergantung pada tambahan jam kerja fisik"
+        ],
+        "answer_index": 2,
+        "explanation": "Pengetahuan bersifat non-rivalrous, jadi banyak pihak bisa memakainya bersamaan tanpa saling mengurangi, dan inilah yang memicu efek limpahan.",
+        "evidence_quote": "Pengetahuan memiliki sifat **non-rivalrous**, artinya pemanfaatan suatu ide atau rumus matematika oleh satu pihak tidak mengurangi kesempatan pihak lain untuk menggunakannya secara bersamaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam model Lucas, faktor apa yang sangat menentukan tingkat pertumbuhan ekonomi jangka panjang?",
+        "options": [
+          "Porsi waktu masyarakat yang dipakai untuk menambah human capital lewat pendidikan dan pelatihan",
+          "Banyaknya mesin dan pabrik baru yang dibangun setiap tahunnya",
+          "Jumlah cadangan sumber daya alam yang dimiliki sebuah negara",
+          "Besarnya ekspor bahan mentah ke pasar internasional"
+        ],
+        "answer_index": 0,
+        "explanation": "Lucas menekankan bahwa makin besar waktu yang dialokasikan untuk belajar dan berlatih, makin kuat dorongan pertumbuhan jangka panjang.",
+        "evidence_quote": "Lucas menekankan bahwa tingkat pertumbuhan ekonomi jangka panjang sangat bergantung pada proporsi waktu yang dialokasikan masyarakat untuk mengumpulkan **Human Capital** melalui pendidikan dan pelatihan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa pelajaran dari perbandingan Korea Selatan dan Ghana sejak 1960-an?",
+        "options": [
+          "Ekspor bahan mentah adalah strategi paling stabil untuk menghadapi fluktuasi global",
+          "Kekayaan sumber daya alam menjamin pertumbuhan yang lebih cepat dalam jangka panjang",
+          "Negara yang lambat membangun human capital cenderung tumbuh pelan dan rentan pada harga komoditas",
+          "PDB awal yang setara pasti menghasilkan struktur ekonomi yang sama di masa depan"
+        ],
+        "answer_index": 2,
+        "explanation": "Ghana yang kaya sumber daya alam tapi terlambat mengumpulkan human capital malah tumbuh lebih lambat dan gampang terguncang harga komoditas.",
+        "evidence_quote": "Sebaliknya, Ghana yang terlambat mengumpulkan **Human Capital** mengalami pertumbuhan yang lebih lambat dan rentan terhadap fluktuasi harga komoditas dunia.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah negara membiayai banyak beasiswa pendidikan tinggi, tapi lapangan kerja yang cocok untuk lulusannya sangat sedikit. Risiko apa yang paling mungkin muncul?",
+        "options": [
+          "Steady state, karena mesin baru tidak lagi menambah output",
+          "Solow residual, karena teknologi muncul tanpa penjelasan internal",
+          "Brain drain, yaitu tenaga terampil pindah bekerja ke luar negeri",
+          "Knowledge obsolescence, karena lulusan terlalu cepat menguasai AI"
+        ],
+        "answer_index": 2,
+        "explanation": "Kalau pendidikan tinggi tidak diimbangi lapangan kerja yang relevan, tenaga terampil cenderung mencari kerja ke luar negeri.",
+        "evidence_quote": "Ketika sebuah negara mendanai pendidikan tinggi bagi warganya, tetapi gagal menyediakan lapangan kerja yang relevan, risiko terjadinya *Brain Drain* (migrasi tenaga terampil ke luar negeri) akan meningkat.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pekerja punya keahlian yang hebat sepuluh tahun lalu, tapi tidak pernah memperbaruinya. Tantangan human capital apa yang sedang dia hadapi?",
+        "options": [
+          "Depresiasi pengetahuan, karena keterampilan lama kehilangan nilai akibat otomasi dan AI",
+          "Modal kesehatan, karena produktivitasnya turun akibat penyakit kronis",
+          "Increasing returns, karena keahliannya makin berharga seiring waktu",
+          "Efek limpahan, karena idenya dipakai oleh seluruh industri"
+        ],
+        "answer_index": 0,
+        "explanation": "Keterampilan yang tidak di-update akan usang karena laju otomasi dan AI, dan ini disebut knowledge obsolescence.",
+        "evidence_quote": "Keterampilan yang tidak diperbarui secara berkala akan kehilangan nilainya akibat laju otomasi dan kecerdasan buatan (AI).",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_teori-sinyal-dan-penyaringan.html": [
+      {
+        "question": "Menurut Teori Sinyal dari Michael Spence, apa fungsi utama pendidikan bagi pemberi kerja?",
+        "options": [
+          "Menjamin pelamar menguasai seluruh materi kurikulum secara mendalam",
+          "Menambah kapasitas produktif pelamar sedikit demi sedikit tiap tahunnya",
+          "Melatih keterampilan teknis baru yang langsung dibutuhkan di kantor",
+          "Memberi informasi tentang kemampuan yang sudah dimiliki pelamar sejak awal"
+        ],
+        "answer_index": 3,
+        "explanation": "Teori Sinyal memandang pendidikan sebagai saringan yang menunjukkan kemampuan bawaan seseorang. Kemampuan intrinsiknya sendiri belum tentu bertambah.",
+        "evidence_quote": "Dalam pandangan ini, pendidikan memberikan informasi kepada pemberi kerja tentang kemampuan yang *sudah dimiliki* individu tersebut sebelum mereka masuk sekolah.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kenapa ijazah bisa jadi sinyal yang dipercaya dan pelamar berkemampuan rendah tidak gampang memalsukan sinyal itu?",
+        "options": [
+          "Karena pemerintah mewajibkan perusahaan hanya menerima lulusan perguruan tinggi",
+          "Karena uang kuliah selalu lebih mahal bagi kelompok yang berkemampuan rendah",
+          "Karena kampus selalu menguji keterampilan kerja yang sama dengan perusahaan",
+          "Karena biaya usaha, waktu, dan psikis untuk lulus lebih berat bagi yang kurang berbakat"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam model Spence, biaya meraih pendidikan (termasuk usaha dan waktu) lebih tinggi bagi kelompok produktivitas rendah. Jadi cuma kelompok produktivitas tinggi yang rasional menyelesaikannya.",
+        "evidence_quote": "Bagi seseorang yang kurang berbakat, bergadang untuk belajar kalkulus jauh lebih berat dan mahal secara peluang dibandingkan bagi seseorang yang berbakat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rina kuliah 3,9 tahun lalu berhenti, sedangkan Dodi kuliah 4 tahun dan lulus. Upah Dodi ternyata jauh lebih tinggi. Fenomena ini paling mendukung teori apa?",
+        "options": [
+          "Teori Modal Manusia, karena upah naik proporsional dengan tambahan ilmu",
+          "Teori Modal Manusia, karena Dodi belajar sedikit lebih lama dari Rina",
+          "Teori Penyaringan, karena Rina gagal lolos tes individual perusahaan",
+          "Teori Sinyal, lewat lonjakan upah di titik kelulusan (Sheepskin Effect)"
+        ],
+        "answer_index": 3,
+        "explanation": "Selisih belajar mereka cuma sedikit, tapi upahnya melonjak tajam begitu ijazah didapat. Lonjakan di titik kelulusan inilah bukti Sheepskin Effect yang mendukung Teori Sinyal.",
+        "evidence_quote": "Lonjakan premi upah pada titik kelulusan inilah yang memperlihatkan keberadaan *Sheepskin Effect*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan menetapkan syarat lulusan kampus ternama supaya tidak perlu menguji ratusan pelamar satu per satu. Tindakan ini termasuk contoh apa?",
+        "options": [
+          "Human capital, karena kurikulum kampus ternama membentuk keterampilan riil",
+          "Signaling, karena pelamar sedang memamerkan kualitas dirinya ke pasar",
+          "Screening, karena perusahaan memakai kriteria pendidikan untuk menyaring pelamar",
+          "Credential inflation, karena pelamar terdorong mengambil gelar magister"
+        ],
+        "answer_index": 2,
+        "explanation": "Screening berfokus pada tindakan perusahaan yang memakai kriteria pendidikan sebagai alat saring. Tujuannya menghindari tes individual yang mahal.",
+        "evidence_quote": "Perusahaan menggunakan kriteria pendidikan sebagai alat untuk menyaring dan mengelompokkan pelamar ke dalam kategori produktivitas tanpa harus melakukan tes individual yang mahal.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam konteks credential inflation, kenapa makin banyak orang terdorong mengambil gelar S2?",
+        "options": [
+          "Karena subsidi publik untuk S2 jauh lebih besar dibandingkan untuk S1",
+          "Karena posisi administrasi dasar kini butuh keterampilan analisis tingkat lanjut",
+          "Karena kurikulum S1 dianggap tidak lagi mengajarkan materi yang relevan",
+          "Karena nilai sinyal gelar S1 turun ketika makin banyak orang memilikinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Saat gelar S1 sudah umum, gelar itu kurang bisa membedakan pelamar. Akibatnya orang mengejar S2 supaya tetap menonjol di pasar kerja.",
+        "evidence_quote": "Ketika semakin banyak populasi memiliki gelar S1, nilai sinyal dari gelar tersebut menurun.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_kesenjangan-modal-manusia-dan-ketimpangan-ekonomi.html": [
+      {
+        "question": "Menurut bab ini, bagaimana lingkaran setan dalam kesenjangan modal manusia bekerja?",
+        "options": [
+          "Investasi modal fisik yang rendah membuat harga komoditas jatuh dan upah ikut turun",
+          "Produktivitas rendah memaksa pemerintah menambah sekolah sehingga pendapatan otomatis naik",
+          "Pendapatan tinggi membuat orang malas belajar sehingga produktivitasnya turun dari waktu ke waktu",
+          "Investasi modal manusia rendah membuat produktivitas dan pendapatan rendah, lalu membatasi investasi berikutnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Lingkaran ini berputar dari investasi rendah ke produktivitas rendah, lalu pendapatan rendah, yang akhirnya membuat kamu makin sulit berinvestasi lagi pada modal manusia.",
+        "evidence_quote": "Rendahnya investasi pada modal manusia menyebabkan produktivitas rendah, yang berujung pada pendapatan rendah, yang pada akhirnya membatasi kemampuan untuk berinvestasi pada modal manusia di masa depan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua kelompok sama-sama bersekolah selama 12 tahun, tapi kualitas pendidikan kelompok mampu jauh lebih tinggi. Menurut model dalam bab ini, apa yang terjadi pada pendapatan mereka?",
+        "options": [
+          "Pendapatan keduanya bisa berbeda sangat jauh karena modal manusianya berbeda secara eksponensial",
+          "Perbedaan pendapatan hanya muncul kalau modal fisik mereka juga berbeda",
+          "Pendapatan keduanya relatif sama karena lama sekolahnya setara",
+          "Pendapatan kelompok kurang mampu lebih tinggi karena lebih tahan banting"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam rumus H = e^φ(s, q), kualitas pendidikan ikut menentukan modal manusia. Lama sekolah yang sama tetap bisa menghasilkan modal manusia yang berbeda secara eksponensial, sehingga pendapatannya bisa berbeda sangat jauh.",
+        "evidence_quote": "Jika kelompok mampu memiliki $q$ yang jauh lebih besar daripada kelompok kurang mampu, maka meskipun nilai $s$ (tahun sekolah) mereka sama, modal manusia $H$ mereka akan berbeda secara eksponensial, sehingga pendapatan $Y$ mereka pun dapat berbeda sangat jauh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa akses layanan kesehatan yang buruk bisa memperdalam ketimpangan bagi masyarakat kurang mampu?",
+        "options": [
+          "Karena rumah sakit hanya menerima pasien dengan pendidikan tinggi",
+          "Karena satu kali sakit parah bisa menghabiskan seluruh aset mereka",
+          "Karena biaya kesehatan menurunkan harga komoditas di daerah mereka",
+          "Karena mereka jadi lebih sering pindah ke kota besar untuk berobat"
+        ],
+        "answer_index": 1,
+        "explanation": "Bab ini menyebut satu episode sakit parah bisa menguras semua aset keluarga kurang mampu (dekapitalisasi), sehingga jarak mereka dengan kelompok mampu makin lebar.",
+        "evidence_quote": "Sebaliknya, bagi masyarakat kurang mampu, satu episode sakit parah dapat menghabiskan seluruh aset mereka (dekapitalisasi), yang memperdalam ketimpangan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah desa kehilangan banyak pemuda terbaiknya yang pindah ke kota untuk kuliah dan bekerja. Dampak apa yang paling mungkin dialami desa itu menurut bab ini?",
+        "options": [
+          "Perusahaan makin tertarik berinvestasi karena upah di desa jadi lebih murah",
+          "Perusahaan kurang terdorong berinvestasi di desa karena talenta di sana berkurang",
+          "Kesenjangan PDB antara desa dan kota justru makin menyempit",
+          "Desa menjadi lebih fleksibel menghadapi jatuhnya harga komoditas"
+        ],
+        "answer_index": 1,
+        "explanation": "Brain drain internal membuat desa kehilangan tenaga paling produktif, jadi perusahaan punya alasan lebih sedikit untuk menanam modal di sana.",
+        "evidence_quote": "Menurunnya insentif bagi perusahaan untuk berinvestasi di daerah tersebut karena kurangnya talenta.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selain faktor uang, apa yang membuat anak dari keluarga profesional cenderung ikut menjadi profesional?",
+        "options": [
+          "Mereka tinggal di wilayah komoditas yang menyediakan banyak lowongan kerja",
+          "Sejak kecil mereka terpapar kosakata kompleks, cara berpikir kritis, dan jaringan sosial",
+          "Mereka memiliki kapasitas otak bawaan yang pasti lebih tinggi dari anak lain",
+          "Mereka selalu mendapat beasiswa pemerintah tanpa perlu seleksi apa pun"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang tua bermodal manusia tinggi juga mewariskan modal budaya, yaitu kebiasaan berbahasa, berpikir kritis, dan koneksi sosial yang membantu anak bersaing.",
+        "evidence_quote": "Selain faktor finansial, anak-anak itu sejak dini terpapar kosakata kompleks, cara berpikir kritis, dan jaringan sosial (*social network*).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Mengapa wilayah yang hanya bergantung pada komoditas mentah mudah jatuh miskin saat harga komoditas anjlok?",
+        "options": [
+          "Karena pemerintah melarang industri baru masuk ke wilayah penghasil komoditas",
+          "Karena sekolah vokasi di sana terlalu terikat pada pabrik teknologi tinggi",
+          "Karena modal manusia penduduknya tidak cukup fleksibel untuk pindah ke industri lain",
+          "Karena penduduknya enggan bekerja di sektor selain pertanian dan tambang"
+        ],
+        "answer_index": 2,
+        "explanation": "Tanpa investasi pada pendidikan teknik, penduduk hanya punya keterampilan kasar, jadi saat komoditas jatuh mereka tidak bisa beralih ke pekerjaan lain.",
+        "evidence_quote": "Ketika harga komoditas jatuh, wilayah ini jatuh ke dalam kemiskinan karena modal manusia mereka tidak cukup fleksibel untuk berpindah ke industri lain.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/10_peran-kebijakan-publik-dalam-pengembangan-talenta.html": [
+      {
+        "question": "Menurut logika eksternalitas positif, kenapa investasi pendidikan yang dilakukan individu secara mandiri cenderung terlalu rendah?",
+        "options": [
+          "Biaya pendidikan selalu lebih besar daripada kenaikan gaji yang diterima individu",
+          "Manfaat sosial total dari keterampilan lebih besar daripada manfaat pribadi yang diterima individu",
+          "Pemerintah melarang individu berinvestasi pada pendidikan tanpa izin resmi",
+          "Perusahaan menolak merekrut lulusan yang membiayai pendidikannya sendiri"
+        ],
+        "answer_index": 1,
+        "explanation": "Sebagian manfaat keterampilan dinikmati masyarakat luas, jadi individu hanya memperhitungkan keuntungan pribadinya dan akhirnya berinvestasi di bawah tingkat ideal.",
+        "evidence_quote": "Ketika peningkatan keterampilan menghasilkan nilai tambah publik yang melebihi keuntungan finansial pribadi, investasi individu secara mandiri akan cenderung terlalu rendah jika dibandingkan dengan tingkat investasi ideal suatu negara.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa berbakat dari keluarga kurang mampu ditolak bank saat mengajukan pinjaman kuliah. Apa penyebab utamanya menurut konsep kendala pasar kredit?",
+        "options": [
+          "Suku bunga pinjaman pendidikan selalu ditetapkan oleh pemerintah",
+          "Bank hanya memberi pinjaman kepada lulusan perguruan tinggi negeri",
+          "Keahlian dan modal intelektual tidak bisa dijadikan jaminan fisik di bank",
+          "Siswa tersebut belum memiliki pengalaman kerja yang cukup lama"
+        ],
+        "answer_index": 2,
+        "explanation": "Lembaga keuangan swasta butuh agunan fisik, sedangkan keahlian yang akan dibangun lewat kuliah tidak bisa dijaminkan, jadi pinjamannya sulit cair.",
+        "evidence_quote": "Berbeda dengan pembelian aset fisik seperti properti atau kendaraan, kamu tidak dapat menjadikan modal intelektual atau keahlian sebagai jaminan (kolateral) fisik di bank.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah perusahaan ragu mendanai pelatihan karyawannya karena takut karyawan yang sudah terlatih direkrut pesaing. Instrumen kebijakan mana yang dirancang untuk mengatasi masalah ini?",
+        "options": [
+          "Super Tax Deduction bagi perusahaan yang menyelenggarakan pelatihan kerja",
+          "Beasiswa LPDP untuk studi magister dan doktoral",
+          "Pendirian universitas negeri melalui penyediaan langsung",
+          "Bantuan Operasional Sekolah untuk jenjang wajib belajar"
+        ],
+        "answer_index": 0,
+        "explanation": "Super Tax Deduction memberi pengurangan penghasilan bruto di atas 100% sehingga perusahaan tetap terdorong melatih karyawan walaupun ada risiko pembajakan tenaga kerja.",
+        "evidence_quote": "Untuk mengatasi keraguan perusahaan dalam mendanai pelatihan karyawan akibat risiko pembajakan tenaga kerja oleh kompetitor",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peserta pelatihan bersubsidi Rp1.000.000 mengalami kenaikan pendapatan dari Rp4.000.000 menjadi Rp4.800.000. Bagaimana penilaian efisiensi kebijakannya menurut SROI?",
+        "options": [
+          "SROI 0,8 sehingga kebijakan perlu dievaluasi karena belum menutupi biaya",
+          "SROI 0,2 sehingga kebijakan langsung dihentikan",
+          "SROI 1,25 sehingga kebijakan tergolong efisien",
+          "SROI 4,8 sehingga kebijakan sangat efisien"
+        ],
+        "answer_index": 0,
+        "explanation": "Kenaikan pendapatannya Rp800.000 dibagi biaya Rp1.000.000 menghasilkan 0,8. Karena nilainya di bawah 1, nilai tambah ekonominya belum menutupi biaya.",
+        "evidence_quote": "Bila nilainya 1 atau kurang, nilai tambah ekonomi belum melebihi biaya dan kebijakan perlu dievaluasi.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam Program Kartu Prakerja, fitur pemeringkatan, ulasan transparan, dan sertifikasi terverifikasi berfungsi untuk mengatasi masalah apa?",
+        "options": [
+          "Biaya operasional tinggi pada sekolah publik",
+          "Kendala kredit karena peserta kekurangan dana",
+          "Asimetri informasi tentang kualitas pelatihan",
+          "Eksternalitas positif dari inovasi perusahaan"
+        ],
+        "answer_index": 2,
+        "explanation": "Peringkat dan ulasan membantu peserta tahu pelatihan mana yang berkualitas, jadi kesenjangan informasi antara peserta dan penyedia berkurang.",
+        "evidence_quote": "Pemerintah mengintegrasikan pasar pelatihan digital dengan sistem pemeringkatan, transparansi ulasan, dan sertifikasi terverifikasi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Apa risiko utama dari instrumen Super Tax Deduction menurut matriks evaluasi kebijakan?",
+        "options": [
+          "Terjadi deadweight loss karena sasaran siswa kurang tepat",
+          "Kualitas penyedia pelatihannya sangat bervariasi",
+          "Biaya operasional sekolah negeri menjadi sangat tinggi",
+          "Manfaatnya cenderung lebih banyak dinikmati perusahaan besar"
+        ],
+        "answer_index": 3,
+        "explanation": "Perusahaan besar lebih mampu menyelenggarakan pelatihan dan memanfaatkan potongan pajak, jadi manfaatnya kurang merata ke usaha kecil.",
+        "evidence_quote": "Manfaat cenderung lebih banyak dinikmati perusahaan besar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang kasir berusia 40 tahun yang pekerjaannya terancam otomatisasi lalu belajar menjadi analis data. Aktivitas ini termasuk kategori apa?",
+        "options": [
+          "Upskilling, karena ia meningkatkan keahlian kasir yang sudah ada",
+          "Reskilling, karena ia mempelajari keahlian yang sama sekali baru",
+          "Skill mismatch, karena ia pindah ke bidang yang tidak relevan",
+          "Direct provision, karena ia belajar di lembaga milik negara"
+        ],
+        "answer_index": 1,
+        "explanation": "Berpindah dari kasir ke analis data berarti mempelajari keahlian baru, dan itulah definisi reskilling dalam bab ini.",
+        "evidence_quote": "Negara harus memfasilitasi pekerja dewasa untuk melakukan **Reskilling** (mempelajari keahlian baru) dan **Upskilling** (meningkatkan keahlian yang ada) secara cepat, terjangkau, dan selaras dengan pergeseran industri.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/11_modal-manusia-di-era-ekonomi-digital-dan-ai.html": [
+      {
+        "question": "Menurut konsep Skill-Biased Technological Change (SBTC), apa dampak kemajuan teknologi terhadap pasar kerja?",
+        "options": [
+          "Kesenjangan upah menyempit karena teknologi membantu pekerja tidak terampil mengejar ketertinggalan",
+          "Kesenjangan upah melebar karena pekerja terampil mendapat dorongan produktivitas lebih besar",
+          "Upah semua pekerja naik setara karena teknologi meningkatkan produktivitas secara merata",
+          "Pekerja terampil tergantikan lebih dulu karena tugas mereka paling mudah diotomasi"
+        ],
+        "answer_index": 1,
+        "explanation": "SBTC bilang teknologi lebih banyak menaikkan produktivitas pekerja terampil dibanding yang tidak terampil. Akibatnya jarak upah di antara keduanya jadi makin lebar.",
+        "evidence_quote": "Konsep ekonomi ini menjelaskan bahwa kemajuan teknologi meningkatkan produktivitas pekerja terampil secara lebih besar dibandingkan pekerja tidak terampil, yang pada akhirnya memperlebar kesenjangan upah (*wage gap*).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang guru matematika belajar pemrograman supaya bisa pindah kerja menjadi pengembang aplikasi. Strategi ini termasuk apa?",
+        "options": [
+          "Substitusi, karena posisinya sebagai guru sepenuhnya digantikan oleh mesin",
+          "Reskilling, karena ia mempelajari keterampilan baru untuk pindah ke peran berbeda",
+          "Upskilling, karena ia memperdalam keterampilan mengajar yang sudah dimilikinya",
+          "Augmentasi, karena AI membantu ia mengajar matematika dengan lebih cepat"
+        ],
+        "answer_index": 1,
+        "explanation": "Guru itu mempelajari kumpulan keterampilan yang benar-benar baru dengan tujuan berganti profesi. Itu definisi reskilling, sedangkan upskilling hanya memperbarui keterampilan di peran yang sama.",
+        "evidence_quote": "Mempelajari himpunan keterampilan baru untuk berpindah ke peran kerja yang berbeda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam rumus P = A · f(K, L, H) · S_adapt, apa yang terjadi pada seseorang bergelar tinggi yang menolak semua inovasi teknologi sehingga S_adapt mendekati nol?",
+        "options": [
+          "Produktivitasnya naik karena ia fokus penuh pada keahlian formal yang sudah dimiliki",
+          "Produktivitasnya menurun walaupun modal manusia formalnya relatif tinggi",
+          "Produktivitasnya tetap tinggi karena nilai H yang besar sudah cukup menopangnya",
+          "Produktivitasnya hanya bergantung pada modal fisik K dan jam kerja L"
+        ],
+        "answer_index": 1,
+        "explanation": "S_adapt dikalikan langsung dengan komponen lain, jadi kalau nilainya hampir nol, total produktivitas ikut jatuh. Pendidikan tinggi (H) tidak bisa menutupi rendahnya kemampuan beradaptasi.",
+        "evidence_quote": "maka total produktivitas individu akan menurun meskipun nilai modal manusia formal $H$ yang dimiliki relatif tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kalau waktu paruh keterampilan secara umum sekitar 5 tahun, apa artinya bagi keterampilan yang kamu pelajari hari ini?",
+        "options": [
+          "Keterampilan itu baru bisa dipakai secara efektif setelah 5 tahun latihan",
+          "Keterampilan itu nilainya akan berlipat dua dalam 5 tahun mendatang",
+          "Keterampilan itu mungkin hanya relevan setengahnya dalam 5 tahun",
+          "Keterampilan itu akan sepenuhnya usang dan tidak berguna dalam 5 tahun"
+        ],
+        "answer_index": 2,
+        "explanation": "Waktu paruh artinya relevansinya tinggal separuh setelah periode itu, belum hilang total. Untuk keterampilan teknis bahkan bisa lebih cepat, jadi kamu perlu terus belajar.",
+        "evidence_quote": "Artinya, apa yang kamu pelajari hari ini mungkin hanya relevan setengahnya dalam lima tahun mendatang, atau lebih cepat untuk keterampilan teknis.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah desainer grafis memakai Generative AI untuk draf visual awal, modal manusia apa yang paling menentukan nilainya?",
+        "options": [
+          "Kecepatan teknis menggambar ilustrasi secara manual dari nol",
+          "Visi estetika dan kemampuan mengarahkan proses kreatif",
+          "Kemampuan menghafal teknik menggambar sebanyak mungkin",
+          "Jumlah jam kerja yang dihabiskan untuk satu ilustrasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Eksekusi gambar dasar sekarang banyak dibantu AI, jadi yang membedakan desainer adalah selera estetika dan arahan kreatifnya. Kecepatan menggambar manual jadi kurang menentukan.",
+        "evidence_quote": "Modal manusia desainer berpindah dari kecepatan teknis mengeksekusi gambar menuju visi estetika dan pengarahan kreatif.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_referensi.html": []
+  }
+}

@@ -1,0 +1,837 @@
+{
+  "book": "relief-karmawibhangga-dan-hukum-sebab-akibat",
+  "chapters": {
+    "content/01_pengantar-relief-karmawibhangga.html": [
+      {
+        "question": "Kalau kamu menjelaskan arti nama Karmawibhangga ke temanmu, penjelasan mana yang paling tepat?",
+        "options": [
+          "Uraian tentang perbuatan manusia beserta akibat yang akan diterimanya",
+          "Kumpulan doa dalam bahasa Sanskerta untuk para peziarah candi",
+          "Catatan sejarah para raja Wangsa Shailendra yang membangun candi",
+          "Gambaran perjalanan Buddha menuju puncak pencerahan sempurna"
+        ],
+        "answer_index": 0,
+        "explanation": "Karma berarti perbuatan dan wibhangga berarti penguraian, jadi relief ini menguraikan jenis-jenis perbuatan manusia dan buahnya di masa depan.",
+        "evidence_quote": "Relief ini berfungsi sebagai panduan visual yang menguraikan berbagai jenis perbuatan manusia dan konsekuensi (buah) yang akan diterima di masa depan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Mengapa relief Karmawibhangga cocok ditempatkan di tingkat Kamadhatu, bagian paling bawah Borobudur?",
+        "options": [
+          "Karena Kamadhatu melambangkan dunia tempat manusia masih terikat nafsu",
+          "Karena Kamadhatu adalah tempat manusia sudah bebas dari keinginan",
+          "Karena tingkat itu khusus disediakan untuk kisah para dewa di surga",
+          "Karena tingkat itu paling mudah dijangkau oleh para pekerja pemahat"
+        ],
+        "answer_index": 0,
+        "explanation": "Kamadhatu itu Dunia Keinginan, tempat manusia masih dikuasai nafsu dan amarah, jadi pas untuk menampilkan perbuatan dan akibatnya sebagai landasan sebelum naik ke tingkat lebih tinggi.",
+        "evidence_quote": "Ini adalah level tempat manusia masih terikat oleh nafsu, keinginan rendah, kemarahan, dan keterikatan duniawi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang petani abad ke-9 yang tidak bisa membaca ingin belajar etika. Bagaimana relief Karmawibhangga membantunya?",
+        "options": [
+          "Ia bisa memahami pesan moral cukup dengan melihat gambar pahatan",
+          "Ia bisa menghafal teks Sanskerta yang dipahat di setiap panel",
+          "Ia bisa meminta raja menjelaskan isi relief secara langsung kepadanya",
+          "Ia bisa mengikuti kelas khusus yang diadakan para arsitek candi"
+        ],
+        "answer_index": 0,
+        "explanation": "Relief ini berfungsi sebagai kitab visual, jadi orang yang tidak bisa membaca tetap bisa belajar etika dari gambarnya.",
+        "evidence_quote": "Rakyat jelata dapat belajar tentang etika hanya dengan melihat gambar tanpa perlu membaca teks Sanskerta yang rumit.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Menurut ajaran yang digambarkan relief ini, dari mana datangnya akibat sebuah perbuatan?",
+        "options": [
+          "Dari hukuman yang dijatuhkan oleh dewa tertentu kepada pelaku",
+          "Dari hukum sebab-akibat yang bekerja secara universal dan mekanis",
+          "Dari keberuntungan acak yang tidak bisa diperkirakan manusia",
+          "Dari keputusan raja yang menilai baik buruknya rakyatnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Bab ini menjelaskan bahwa hubungan perbuatan dan akibat berjalan seperti hukum alam semesta, jadi akibatnya muncul dengan sendirinya tanpa perlu ada yang menghukum.",
+        "evidence_quote": "Hubungan ini bersifat universal dan mekanis karena bekerja sebagai hukum alam semesta.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_misteri-kaki-tersembunyi-borobudur.html": [
+      {
+        "question": "Menurut perspektif teknis, mengapa para arsitek Jawa Kuno menambahkan kaki tambahan yang lebar di dasar Borobudur?",
+        "options": [
+          "Untuk memperluas alas agar tekanan beban candi pada tanah berkurang",
+          "Untuk menambah berat bagian bawah supaya candi tidak tertiup angin",
+          "Untuk memberi ruang baru bagi relief yang belum selesai dipahat",
+          "Untuk mengurangi berat stupa utama yang ada di puncak candi"
+        ],
+        "answer_index": 0,
+        "explanation": "Dari rumus P = F/A, kalau luas alas (A) diperbesar, tekanan (P) jadi lebih kecil. Jadi beban candi tersebar lebih merata dan tanah tidak amblas.",
+        "evidence_quote": "Untuk mengurangi tekanan ($P$) agar tanah tidak amblas atau struktur tidak pecah, para arsitek Jawa Kuno memutuskan untuk memperluas area alas ($A$).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah relief Karmawibhangga difoto pada 1890-1891, mengapa batu-batu struktur tambahan disusun kembali menutupinya?",
+        "options": [
+          "Karena para ahli sepakat relief itu melambangkan dosa yang harus disembunyikan",
+          "Karena pemerintah ingin merahasiakan isi relief dari masyarakat umum",
+          "Karena reliefnya sudah rusak parah sehingga tidak layak dipamerkan",
+          "Karena membongkarnya secara permanen bisa membuat candi terancam runtuh"
+        ],
+        "answer_index": 3,
+        "explanation": "Struktur tambahan itu berfungsi menopang candi. Kalau dibiarkan terbongkar terus, stabilitas Borobudur bisa terancam, jadi ditutup lagi setelah didokumentasikan.",
+        "evidence_quote": "jika struktur tambahan dibongkar secara permanen, Candi Borobudur terancam runtuh",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dari sisi filosofis, apa makna penutupan relief di bagian dasar Borobudur menurut sebagian ahli?",
+        "options": [
+          "Lambang penghormatan kepada para pemahat yang membangun candi",
+          "Lambang kemenangan kerajaan atas musuh-musuh yang pernah menyerang",
+          "Lambang dunia para dewa yang tidak boleh dilihat oleh manusia biasa",
+          "Lambang pengekangan nafsu duniawi agar fokus menuju pencerahan"
+        ],
+        "answer_index": 3,
+        "explanation": "Bagian dasar melambangkan Kamadhatu, dunia keinginan dan nafsu. Menutupnya dimaknai sebagai mengekang nafsu supaya bisa naik ke tingkat yang lebih tinggi.",
+        "evidence_quote": "Beberapa ahli berpendapat bahwa penutupan ini melambangkan pengekangan nafsu duniawi agar seseorang dapat fokus menuju pencerahan di tingkat yang lebih tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa foto-foto karya Kassian Cephas dianggap sangat berharga sampai sekarang?",
+        "options": [
+          "Karena foto itu dipakai untuk menghitung beban fondasi candi",
+          "Karena foto itu menggantikan seluruh 4 panel yang kini terbuka",
+          "Karena foto itu satu-satunya catatan visual lengkap dari 160 panel",
+          "Karena foto itu menjadi bukti pertama bahwa Borobudur dibangun di atas bukit"
+        ],
+        "answer_index": 2,
+        "explanation": "Relief sudah ditutup lagi sampai sekarang, jadi foto Cephas adalah satu-satunya cara kamu bisa melihat seluruh 160 panel secara lengkap.",
+        "evidence_quote": "Inilah satu-satunya catatan visual lengkap yang kita miliki saat ini.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/03_filosofi-karma-dalam-buddhisme.html": [
+      {
+        "question": "Saat berjalan di taman, Rani tidak sengaja menginjak seekor semut tanpa ada niat membunuh sama sekali. Menurut filosofi Karma dalam Buddhisme, bagaimana peristiwa ini dipandang?",
+        "options": [
+          "Terhitung sebagai Karma buruk karena seekor makhluk hidup mati",
+          "Terhitung sebagai Karma netral yang akan matang di kehidupan nanti",
+          "Tidak terhitung sebagai Karma karena tidak ada niat di baliknya",
+          "Terhitung sebagai Karma buruk ringan karena Rani kurang berhati-hati"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam Buddhisme, sebuah tindakan baru disebut Karma kalau ada niat atau kehendak (Cetana) di baliknya. Karena Rani tidak berniat membunuh, peristiwa itu tidak menciptakan benih Karma.",
+        "evidence_quote": "Sesuatu disebut sebagai \"Karma\" jika dan hanya jika terdapat **Cetana** atau niat/kehendak di baliknya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Mengapa bab ini memakai analogi gravitasi untuk menjelaskan cara kerja Karma?",
+        "options": [
+          "Karma bekerja otomatis tanpa ada pihak luar yang membagi hadiah atau hukuman",
+          "Karma bisa dihindari kalau seseorang cukup berhati-hati dalam bertindak",
+          "Karma hanya berlaku untuk benda fisik yang jatuh dan rusak di dunia ini",
+          "Karma adalah hukuman yang diberikan saat seseorang membuat kesalahan besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Seperti gravitasi yang tidak sedang marah saat gelasmu pecah, Karma adalah hukum sebab-akibat yang impersonal. Tidak ada kekuatan eksternal yang sengaja menghukum atau memberi hadiah.",
+        "evidence_quote": "Karma adalah hukum alam yang bekerja secara otomatis, seperti hukum gravitasi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam rumus Sebab (Hetu) + Kondisi (Paccaya) → Akibat (Phala), unsur apa yang diwakili oleh tanah, air, dan cahaya pada analogi petani?",
+        "options": [
+          "Kondisi, yaitu lingkungan, waktu, dan faktor pendukung lainnya",
+          "Akibat, yaitu hasil perbuatan yang kamu tuai di masa depan",
+          "Niat, yaitu kehendak batin yang mendasari setiap perbuatan",
+          "Sebab, yaitu tindakan yang kamu lakukan pada saat ini juga"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada analogi petani, benih adalah sebab dan buah adalah akibat. Tanah, air, dan cahaya adalah kondisi yang mendukung benih itu tumbuh sampai berbuah.",
+        "evidence_quote": "**Tanah, Air, Cahaya (Kondisi):** Lingkungan, waktu, dan faktor pendukung lainnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Budi memfitnah rekan kerjanya karena merasa marah dan dendam. Akar racun batin mana yang paling tepat mendasari perbuatan Budi?",
+        "options": [
+          "Moha, yaitu ketidaktahuan batin",
+          "Dosa, yaitu kebencian atau amarah",
+          "Adosa, yaitu cinta kasih",
+          "Lobha, yaitu keserakahan"
+        ],
+        "answer_index": 1,
+        "explanation": "Perbuatan Budi didorong oleh rasa marah dan dendam, dan itu sesuai dengan Dosa. Dosa adalah salah satu dari tiga racun batin yang melahirkan Akusala Kamma.",
+        "evidence_quote": "**Dosa** (Kebencian/Amarah)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang rajin berbuat baik seumur hidupnya, tetapi hasilnya baru muncul di kehidupan yang sangat jauh ketika kondisinya memungkinkan. Jenis pematangan Karma ini disebut apa?",
+        "options": [
+          "Akusala Kamma",
+          "Upapajja-vedaniya Kamma",
+          "Ditthadhamma-vedaniya Kamma",
+          "Aparapariya-vedaniya Kamma"
+        ],
+        "answer_index": 3,
+        "explanation": "Aparapariya-vedaniya Kamma adalah Karma yang matang di kehidupan-kehidupan jauh di masa depan saat kondisinya mendukung. Ini juga menjelaskan kenapa hasil perbuatan sering tidak langsung terlihat.",
+        "evidence_quote": "**Aparapariya-vedaniya Kamma:** Matang di kehidupan-kehidupan yang jauh di masa depan ketika kondisinya memungkinkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam contoh pebisnis sukses yang kasar kepada karyawannya, bagaimana kekayaan dan kekasarannya dipahami menurut filosofi Karma?",
+        "options": [
+          "Kekayaannya bukti bahwa kekasarannya tidak menghasilkan karma apa pun",
+          "Kekayaannya buah karma lama, kekasarannya benih karma buruk baru",
+          "Kekayaannya hasil langsung dari sikap kasarnya kepada para karyawan",
+          "Kekayaannya akan menghapus akibat buruk dari kekasarannya saat ini"
+        ],
+        "answer_index": 1,
+        "explanation": "Kelimpahan finansialnya adalah buah dari karma masa lalu. Sikap kasarnya sekarang justru sedang menanam benih kesepian atau permusuhan yang akan matang nanti.",
+        "evidence_quote": "Secara finansial (buah karma masa lalu), dia berlimpah.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/04_naskah-mahakarmawibhangga.html": [
+      {
+        "question": "Berdasarkan asal katanya, apa arti harfiah dari nama Mahakarmawibhangga?",
+        "options": [
+          "Penguraian Besar tentang Perbuatan",
+          "Kumpulan Besar Kisah Para Raja",
+          "Kitab Agung tentang Kelahiran Kembali",
+          "Panduan Luas tentang Ziarah Suci"
+        ],
+        "answer_index": 0,
+        "explanation": "Maha berarti besar, karma berarti perbuatan, dan wibhangga berarti penguraian. Jadi kalau digabung, artinya penguraian besar tentang perbuatan.",
+        "evidence_quote": "Jadi, **Mahakarmawibhangga** secara harfiah berarti *\"Penguraian Besar tentang Perbuatan\"*.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kalau kamu membaca naskah Mahakarmawibhangga, bentuk penyajian seperti apa yang paling mungkin kamu temukan?",
+        "options": [
+          "Puisi pujian kepada para dewa tanpa urutan tertentu",
+          "Silsilah raja-raja pembangun candi secara berurutan",
+          "Pernyataan jika-maka yang menghubungkan perbuatan dengan akibatnya",
+          "Alur cerita panjang dengan tokoh utama seperti novel"
+        ],
+        "answer_index": 2,
+        "explanation": "Naskah ini disusun dengan logika sebab-akibat, mirip struktur \"jika-maka\" pada kode komputer. Setiap perbuatan langsung dikaitkan dengan hasilnya.",
+        "evidence_quote": "Jika naskah ini adalah sebuah kode komputer, ia akan terbaca seperti struktur \"jika-maka\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temuan apa yang menguatkan bahwa relief di kaki Borobudur bersumber dari naskah Mahakarmawibhangga?",
+        "options": [
+          "Catatan perjalanan biksu Tiongkok yang mengunjungi Borobudur",
+          "Gambar arsitek yang memegang naskah pada salah satu stupa",
+          "Prasasti batu besar yang menyebut nama naskah di pintu masuk candi",
+          "Coretan instruksi singkat di atas panel yang berisi kata kunci dari teks itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Di atas beberapa panel yang belum selesai ada inskripsi pendek seperti virupa, dan kata-kata itu ternyata diambil langsung dari teks Mahakarmawibhangga.",
+        "evidence_quote": "Kata-kata ini ternyata adalah kata kunci yang diambil langsung dari teks Mahakarmawibhangga.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada relief, bagaimana para pemahat menunjukkan bahwa akibat suatu perbuatan terjadi di kehidupan mendatang?",
+        "options": [
+          "Dengan memakai batu berwarna berbeda untuk setiap kehidupan",
+          "Dengan membagi panel sehingga perbuatan dan hasilnya di alam lain tampil terpisah",
+          "Dengan memahat tokoh yang sama dalam ukuran makin kecil",
+          "Dengan menulis tahun kejadian di sudut setiap panel"
+        ],
+        "answer_index": 1,
+        "explanation": "Konsep waktu divisualkan lewat pembagian panel. Satu panel atau bagian panel menampilkan perbuatan, lalu bagian berikutnya menampilkan hasilnya di alam lain.",
+        "evidence_quote": "Digambarkan melalui pembagian panel, sering kali satu panel menunjukkan perbuatan dan panel berikutnya (atau bagian panel yang sama) menunjukkan hasilnya di alam lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengunjung melihat relief dengan latar awan di satu sisi dan api di sisi lain. Apa yang sedang digambarkan oleh perbedaan latar itu?",
+        "options": [
+          "Perbedaan alam keberadaan, yaitu surga dan neraka",
+          "Perbedaan musim saat relief dipahat",
+          "Perbedaan wilayah kerajaan di Jawa Kuno",
+          "Perbedaan status sosial antara bangsawan dan petani"
+        ],
+        "answer_index": 0,
+        "explanation": "Alam keberadaan ditunjukkan lewat latar yang berbeda. Awan menandakan surga, sedangkan api atau penyiksaan menandakan neraka.",
+        "evidence_quote": "Digambarkan dengan latar belakang yang berbeda: awan untuk surga, api atau penyiksaan untuk neraka.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kenapa hukum karma dari naskah ini dipahat di bagian kaki Borobudur, sebelum relief di bagian atas?",
+        "options": [
+          "Karena bagian kaki adalah satu-satunya tempat yang cukup luas untuk 160 panel",
+          "Karena hukum karma adalah fondasi etika bagi masyarakat awam sebelum belajar tingkatan spiritual lebih tinggi",
+          "Karena para pemahat senior hanya mau bekerja di tingkat atas candi",
+          "Karena naskah ini dianggap kurang penting dibanding ajaran di bagian atas"
+        ],
+        "answer_index": 1,
+        "explanation": "Borobudur dirancang sebagai sarana ziarah edukatif. Hukum karma jadi pelajaran dasar dulu sebelum peziarah naik ke ajaran yang lebih tinggi.",
+        "evidence_quote": "Hukum karma adalah fondasi dasar etika Buddhis bagi masyarakat awam sebelum mereka mempelajari tingkatan spiritual yang lebih tinggi di relief bagian atas.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam analogi Detailed Engineering Design (DED), apa fungsi utama Mahakarmawibhangga bagi para pemahat?",
+        "options": [
+          "Menentukan jenis batu dan ukuran setiap panel relief",
+          "Menjaga agar pesan dari banyak pemahat tetap konsisten dengan ajaran agama",
+          "Mengatur jadwal kerja dan upah para pemahat",
+          "Memberi kebebasan pemahat untuk menciptakan cerita sendiri"
+        ],
+        "answer_index": 1,
+        "explanation": "Naskah ini berperan sebagai \"spesifikasi teknis moral\" supaya pesan yang dipahat oleh banyak orang berbeda tetap seragam dan sesuai ajaran.",
+        "evidence_quote": "Mahakarmawibhangga adalah \"spesifikasi teknis moral\" agar pesan yang disampaikan oleh banyak pemahat berbeda tetap konsisten dan tidak melenceng dari ajaran agama.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/05_metode-pembacaan-dan-struktur-visual-relief.html": [
+      {
+        "question": "Kamu mau membaca relief Karmawibhangga dengan cara Pradaksina. Bagaimana urutan langkah yang tepat?",
+        "options": [
+          "Mulai dari sisi Utara, lalu ke Barat, Selatan, Timur, dan kembali ke Utara",
+          "Mulai dari sisi Timur, lalu ke Utara, Barat, Selatan, dan kembali ke Timur",
+          "Mulai dari sisi Timur, lalu ke Selatan, Barat, Utara, dan kembali ke Timur",
+          "Mulai dari sisi Barat, lalu ke Selatan, Timur, Utara, dan kembali ke Barat"
+        ],
+        "answer_index": 2,
+        "explanation": "Pradaksina berjalan searah jarum jam dengan candi di sisi kananmu, jadi kamu mulai dari pintu Timur lalu bergerak ke Selatan, Barat, Utara, dan kembali ke Timur.",
+        "evidence_quote": "Dimulai dari pintu sisi Timur, lalu bergerak menuju Selatan, Barat, Utara, dan kembali lagi ke Timur.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di sisi kiri sebuah panel ada adegan orang sedang berburu. Apa yang paling mungkin kamu temukan di sisi kanan panel yang sama?",
+        "options": [
+          "Orang itu sedang membagikan hasil buruannya kepada tetangga",
+          "Orang itu sedang berdoa dengan tenang di depan sebuah stupa",
+          "Orang itu duduk di balai-balai tinggi sebagai seorang raja",
+          "Orang itu digambarkan menderita sakit atau berada di neraka"
+        ],
+        "answer_index": 3,
+        "explanation": "Sisi kiri panel menunjukkan sebab dan sisi kanan menunjukkan akibatnya. Berburu termasuk perbuatan buruk, jadi akibatnya digambarkan sebagai penderitaan atau neraka.",
+        "evidence_quote": "Jika di kiri ia berburu, di kanan ia digambarkan menderita sakit atau berada di alam neraka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam satu panel tidak ada garis pembatas yang kaku. Petunjuk visual apa yang bisa kamu pakai untuk tahu bahwa satu adegan sudah berganti ke adegan lain?",
+        "options": [
+          "Pohon, pilar bangunan, atau sosok yang berdiri membelakangi adegan sebelumnya",
+          "Bingkai batu tebal yang memotong panel menjadi kotak-kotak",
+          "Perubahan warna batu dan ukuran huruf prasasti di bawah panel",
+          "Deretan stupa kecil yang dipahat di bagian atas setiap adegan"
+        ],
+        "answer_index": 0,
+        "explanation": "Pemahat memisahkan adegan dalam satu panel memakai elemen seperti pohon, pilar, atau tokoh yang membelakangi adegan sebelumnya, jadi elemen itulah tanda pergantian adegan.",
+        "evidence_quote": "Untuk memisahkan satu adegan dengan adegan lainnya dalam satu panel, pemahat sering menggunakan pohon, pilar bangunan, atau sosok orang yang berdiri membelakangi adegan sebelumnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu melihat dua tokoh dalam satu panel: satu tampak aktif bergerak, satu lagi duduk diam sambil merenung dan tampak menderita. Bagaimana kamu menafsirkannya?",
+        "options": [
+          "Kedua tokoh sama-sama sedang melakukan perbuatan penyebab karma",
+          "Tokoh yang aktif melakukan sebab, tokoh yang diam menerima akibat",
+          "Tokoh yang diam adalah orang penting karena tidak perlu bekerja",
+          "Tokoh yang aktif adalah penerima akibat dari perbuatan masa lalunya"
+        ],
+        "answer_index": 1,
+        "explanation": "Relief membedakan peran lewat posisi tubuh: pelaku sebab digambarkan aktif, sedangkan penerima akibat tampak pasif, merenung, atau menderita.",
+        "evidence_quote": "Tokoh yang sedang melakukan \"sebab\" biasanya digambarkan aktif bergerak, sedangkan tokoh yang menerima \"akibat\" sering kali digambarkan dalam posisi pasif, merenung, atau menderita.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/06_gambaran-kehidupan-sosial-jawa-kuno.html": [
+      {
+        "question": "Dalam relief Karmawibhangga, lumbung padi digambarkan punya pembatas bulat di bagian atas tiangnya. Apa fungsi pembatas itu?",
+        "options": [
+          "Mencegah tikus naik ke dalam lumbung",
+          "Menjadi hiasan penanda status pemilik",
+          "Menahan air hujan agar tidak masuk",
+          "Memperkuat tiang agar tahan gempa"
+        ],
+        "answer_index": 0,
+        "explanation": "Pembatas bulat di atas tiang dipasang supaya tikus tidak bisa memanjat masuk dan merusak padi yang disimpan.",
+        "evidence_quote": "Sering muncul dalam relief sebagai bangunan kecil terpisah dengan empat tiang dan pembatas bulat di bagian atas tiang (untuk mencegah tikus naik).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang petani Jawa Kuno tinggal di rumah panggung. Menurut bab ini, untuk apa ia kemungkinan besar memakai kolong rumahnya?",
+        "options": [
+          "Tempat tidur bagi para pelayan",
+          "Tempat menggelar pertunjukan tari",
+          "Ruang ibadah keluarga sehari-hari",
+          "Menyimpan ternak atau alat pertanian"
+        ],
+        "answer_index": 3,
+        "explanation": "Bab ini menyebut kolong rumah panggung sering dipakai untuk menyimpan ternak atau alat pertanian.",
+        "evidence_quote": "Ruang di bawah rumah (kolong) sering digunakan untuk menyimpan ternak atau alat pertanian.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Panel yang menggambarkan timbangan, kantong uang, dan tawar-menawar menunjukkan hal apa tentang masyarakat Jawa Kuno?",
+        "options": [
+          "Ekonominya sudah mengenal alat tukar dan pasar teratur",
+          "Perdagangan dikuasai sepenuhnya oleh bangsawan",
+          "Pasar hanya dibuka saat upacara keagamaan",
+          "Mereka hanya mengenal sistem barter sederhana"
+        ],
+        "answer_index": 0,
+        "explanation": "Adanya timbangan dan kantong uang jadi bukti kalau masyarakat waktu itu sudah memakai alat tukar dan punya sistem pasar yang tertata.",
+        "evidence_quote": "Ini menunjukkan bahwa ekonomi Jawa masa itu sudah mengenal alat tukar dan memiliki sistem pasar yang teratur.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Detail perhiasan seperti kelat bahu, gelang, anting, dan kalung yang rumit dalam relief menjadi bukti adanya kemampuan apa pada abad ke-8?",
+        "options": [
+          "Keahlian menenun kain sutra halus",
+          "Teknologi gerabah tanah liat yang luas",
+          "Kemampuan memahat batu candi berukuran besar",
+          "Keahlian metalurgi atau pengolahan logam yang maju"
+        ],
+        "answer_index": 3,
+        "explanation": "Perhiasan serumit itu hanya bisa dibuat kalau orang sudah mahir mengolah logam, jadi relief ini menunjukkan metalurgi yang maju.",
+        "evidence_quote": "Kekayaan detail ini menunjukkan bahwa pada abad ke-8, masyarakat Jawa sudah memiliki keahlian metalurgi (pengolahan logam) yang maju untuk menciptakan perhiasan yang rumit dan estetis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu adalah desainer kostum untuk film kolosal berlatar Jawa abad ke-8. Mengapa relief Karmawibhangga berguna untuk pekerjaanmu?",
+        "options": [
+          "Relief membantu kostummu akurat secara historis",
+          "Relief memuat pola jahitan yang bisa ditiru langsung",
+          "Relief menjelaskan harga kain pada masa itu",
+          "Relief berisi catatan tertulis tentang nama busana"
+        ],
+        "answer_index": 0,
+        "explanation": "Relief merekam cara orang Jawa Kuno berpakaian, jadi desainer memakainya sebagai referensi supaya kostum sesuai dengan sejarah.",
+        "evidence_quote": "Desainer kostum film kolosal atau penata tari tradisional menggunakan relief Karmawibhangga sebagai referensi utama agar karya mereka akurat secara historis (*historical accuracy*).",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/07_perilaku-buruk-dan-konsekuensi-penderitaan.html": [
+      {
+        "question": "Menurut relief Karmawibhangga, dari mana asal penderitaan yang dialami pelaku perbuatan buruk?",
+        "options": [
+          "Hasil otomatis dari benih perbuatan yang ditanam sendiri",
+          "Hukuman yang dijatuhkan oleh dewa atau entitas luar",
+          "Takdir acak yang tidak berkaitan dengan perbuatan",
+          "Kutukan dari korban yang dirugikan oleh pelaku"
+        ],
+        "answer_index": 0,
+        "explanation": "Para pemahat menggambarkan penderitaan sebagai akibat langsung dari perbuatan si pelaku sendiri. Jadi tidak ada pihak luar yang berperan sebagai penghukum.",
+        "evidence_quote": "Para pemahat ingin menunjukkan bahwa penderitaan adalah hasil otomatis dari benih yang ditanam sendiri.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua orang sama-sama mencuri. Orang A merencanakan pencurian dengan matang dan mencuri dari gurunya yang sangat berjasa, sedangkan orang B mencuri secara spontan dari orang asing. Menurut bab ini, mengapa penderitaan A lebih berat?",
+        "options": [
+          "Karena barang yang dicuri A pasti lebih mahal harganya",
+          "Karena A lebih lama tidak ketahuan oleh orang sekitar",
+          "Karena niat A lebih kuat dan korbannya orang yang berjasa",
+          "Karena A melakukan pencurian di tempat yang lebih ramai"
+        ],
+        "answer_index": 2,
+        "explanation": "Berat penderitaan ditentukan oleh intensitas niat, misalnya apakah direncanakan, dan oleh siapa korbannya. Perbuatan A direncanakan dan korbannya orang yang sangat berjasa, jadi akibatnya lebih berat.",
+        "evidence_quote": "Dalam Buddhisme, beratnya penderitaan ($P$) ditentukan oleh intensitas $N$ (apakah direncanakan?) dan objek dari $K$ (apakah korbannya adalah orang yang sangat berjasa?).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada panel fitnah dan kata-kata kasar, pelakunya digambarkan terlahir dengan cacat pada mulut. Apa makna simbolis dari gambaran itu?",
+        "options": [
+          "Pelaku akan kehilangan kemampuan untuk makan dengan wajar",
+          "Pelaku dihukum agar tidak bisa berbicara selamanya",
+          "Pelaku harus bertapa dalam diam sebagai bentuk penebusan",
+          "Kata-kata pelaku kehilangan kekuatan karena tidak lagi dipercaya"
+        ],
+        "answer_index": 3,
+        "explanation": "Cacat pada mulut itu melambangkan hilangnya kekuatan kata-kata si pelaku. Orang yang suka memfitnah akhirnya tidak dipercaya lagi oleh siapa pun.",
+        "evidence_quote": "Secara simbolis, ini melambangkan hilangnya kekuatan kata-kata mereka; tidak ada lagi yang percaya pada mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pegawai memanipulasi data laporan keuangan perusahaan demi keuntungan pribadi. Menurut bab ini, perbuatan itu setara dengan adegan apa di relief Karmawibhangga?",
+        "options": [
+          "Penipuan dengan timbangan yang tidak jujur dalam perdagangan",
+          "Dua orang yang berbisik-bisik untuk memfitnah orang lain",
+          "Seorang pria yang menyembelih hewan sambil berpesta",
+          "Seseorang yang berteriak marah kepada orang lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Bab ini menyamakan penipuan timbangan di masa lalu dengan korupsi atau manipulasi data sekarang. Keduanya sama-sama bentuk ketidakjujuran dalam urusan ekonomi.",
+        "evidence_quote": "Menipu dalam timbangan di masa lalu sama dengan korupsi atau manipulasi data di masa kini.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/08_kebajikan-dan-buah-manis-tindakan-mulia.html": [
+      {
+        "question": "Menurut relief Karmawibhangga, apa buah manis yang dihasilkan dari sikap sabar (Khanti)?",
+        "options": [
+          "Penampilan rupawan, aura memikat, dan kesehatan prima",
+          "Jaringan pertemanan luas dan stabilitas komunitas",
+          "Kelahiran di keluarga terhormat dan kedudukan tinggi",
+          "Kekayaan materi dan kecukupan hidup di masa mendatang"
+        ],
+        "answer_index": 0,
+        "explanation": "Relief menggambarkan bahwa ketenangan hati saat ini dipantulkan sebagai kecantikan, aura memikat, dan kesehatan di masa depan. Pilihan lain adalah buah dari Dana atau Apacayana.",
+        "evidence_quote": "Penampilan fisik yang rupawan, aura yang memikat, dan kesehatan yang prima.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Saat kamu mengamati panel kebajikan yang memakai teknik Komposisi Sinkronis, bagaimana sebab dan akibat ditampilkan?",
+        "options": [
+          "Sebab dan akibat dibaur tanpa pembatas apa pun di panel",
+          "Sebab dan akibat ada dalam satu bingkai, dipisah pembatas tipis",
+          "Akibat selalu dipahat lebih dulu di panel sebelah kiri",
+          "Sebab dan akibat dipahat di dua tingkat candi yang berbeda"
+        ],
+        "answer_index": 1,
+        "explanation": "Komposisi Sinkronis menaruh sebab dan akibat dalam satu bingkai panel, dengan pembatas tipis seperti pohon atau bangunan. Sebab di kiri, akibat di kanan.",
+        "evidence_quote": "dengan sebab dan akibat diletakkan dalam satu bingkai panel tetapi dipisahkan oleh elemen pembatas tipis (seperti pohon atau bangunan)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa pelajaran utama dari kisah Dharma yang memberikan kendi airnya kepada musafir?",
+        "options": [
+          "Petani sebaiknya menyimpan air untuk menghadapi musim kemarau",
+          "Karma juga berbuah di masa kini lewat lingkungan yang suportif",
+          "Memberi harus dilakukan agar mendapat imbalan dari orang lain",
+          "Karma hanya berbuah pada kehidupan berikutnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebaikan Dharma membuat penduduk membantunya saat kemarau, jadi karma ikut bekerja di kehidupan sekarang. Perbuatan baik menciptakan lingkungan yang mendukung dirinya.",
+        "evidence_quote": "Kisah ini mengilustrasikan bahwa karma menyangkut \"kehidupan nanti\" dan juga masa kini, ketika perbuatan baik kita menciptakan lingkungan yang suportif bagi diri kita sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang menyumbang jumlah yang sama, satu dengan sombong dan satu dengan rendah hati. Menurut bab ini, bagaimana hasilnya?",
+        "options": [
+          "Orang yang sombong mendapat hasil lebih besar karena lebih terlihat",
+          "Keduanya tidak mendapat hasil karena sumbangannya terlalu kecil",
+          "Hasilnya sama karena jumlah sumbangannya sama",
+          "Hasilnya berbeda karena kualitas niat menentukan buah karma"
+        ],
+        "answer_index": 3,
+        "explanation": "Bab ini menekankan bahwa niat ikut menentukan manisnya buah karma, sesuai rumus Tindakan ditambah Niat menghasilkan Hasil. Jadi cara memberi yang berbeda menghasilkan buah yang berbeda.",
+        "evidence_quote": "Memberi dengan sombong memiliki hasil yang berbeda dengan memberi dengan rendah hati.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam konteks modern, sikap mana yang paling sesuai dengan pilar Apacayana (Hormat)?",
+        "options": [
+          "Menjadi mentor dan berbagi ilmu kepada junior",
+          "Rutin berdonasi untuk kegiatan sosial di komunitas",
+          "Menghargai privasi rekan kerja dan beretika kepada senior",
+          "Tidak membalas komentar negatif di media sosial"
+        ],
+        "answer_index": 2,
+        "explanation": "Tabel di bab ini menerjemahkan Apacayana sebagai menghargai privasi rekan kerja atau etika terhadap senior. Menahan emosi termasuk Khanti, sedangkan berbagi ilmu dan donasi termasuk Dana.",
+        "evidence_quote": "Menghargai privasi rekan kerja atau etika terhadap senior.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/09_visualisasi-alam-surga-dan-neraka.html": [
+      {
+        "question": "Relief Karmawibhangga berfokus pada Kāmadhātu. Apa ciri utama makhluk yang hidup di alam ini?",
+        "options": [
+          "Mereka masih terikat oleh keinginan indrawi",
+          "Mereka hanya hidup di alam neraka yang paling dalam",
+          "Mereka tidak lagi mengalami kelahiran kembali",
+          "Mereka sudah bebas dari semua bentuk hasrat"
+        ],
+        "answer_index": 0,
+        "explanation": "Kāmadhātu disebut Alam Hasrat karena makhluk di dalamnya masih terikat keinginan indrawi, dan alam ini mencakup neraka sampai surga.",
+        "evidence_quote": "Relief Karmawibhangga berfokus pada **Kāmadhātu** (Alam Hasrat), tempat makhluk-makhluk di dalamnya masih terikat oleh keinginan indrawi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu melihat panel berisi tokoh berperhiasan lengkap yang duduk santai dalam komposisi yang teratur. Alam apa yang paling mungkin digambarkan?",
+        "options": [
+          "Alam surga atau Dewaloka",
+          "Alam Preta yang penuh kelaparan",
+          "Dunia manusia yang sedang kacau",
+          "Kawah neraka tempat manusia direbus"
+        ],
+        "answer_index": 0,
+        "explanation": "Posisi duduk rileks (lalitasana), perhiasan lengkap, dan komposisi teratur adalah kode visual untuk alam surga.",
+        "evidence_quote": "Tokoh-tokoh di alam surga digambarkan dalam posisi duduk yang rileks (*lalitasana*), menunjukkan ketiadaan kecemasan dan tekanan hidup.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa tujuan memahat adegan neraka yang mengerikan menurut penjelasan tentang Samvega?",
+        "options": [
+          "Menunjukkan kemampuan teknis para pemahat Shailendra",
+          "Menggantikan naskah Sanskerta yang sulit dibaca",
+          "Membuat peziarah takut mendekati kaki Candi Borobudur",
+          "Menimbulkan rasa gentar sehat yang mendorong orang segera berbuat baik"
+        ],
+        "answer_index": 3,
+        "explanation": "Visual neraka dibuat untuk memunculkan Samvega, yaitu rasa gentar yang sehat sehingga kamu terdorong untuk cepat berbuat baik.",
+        "evidence_quote": "Melihat visualisasi neraka bertujuan untuk menciptakan *Samvega*, yaitu perasaan gentar yang sehat yang mendorong seseorang untuk segera berbuat baik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Panel orang pelit yang lahir kembali di alam Preta dengan perut buncit dan kerongkongan sekecil lubang jarum menyampaikan pesan apa?",
+        "options": [
+          "Kekayaan selalu membawa seseorang ke alam surga",
+          "Rasa lapar adalah hukuman bagi para petani",
+          "Makan berlebihan menyebabkan kelahiran sebagai hewan",
+          "Keserakahan menciptakan penjara bagi diri sendiri"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang pelit akhirnya tidak bisa makan sendiri, jadi pesannya adalah keserakahan mengurung pelakunya dalam penderitaan.",
+        "evidence_quote": "Tanpa satu kata pun terucap, pesan moralnya tersampaikan bahwa **keserakahan menciptakan penjara bagi diri sendiri.**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menurut filosofi Karmawibhangga, bagaimana status seseorang yang sedang berada di alam rendah?",
+        "options": [
+          "Ia akan tinggal di sana selamanya tanpa perubahan",
+          "Ia bisa naik ke alam tinggi setelah utang karmanya lunas",
+          "Ia hanya bisa keluar jika diselamatkan penjaga neraka",
+          "Ia otomatis pindah ke surga setelah satu kehidupan"
+        ],
+        "answer_index": 1,
+        "explanation": "Surga dan neraka tidak kekal, jadi keadaan di alam rendah bersifat transisi dan bisa berubah setelah karmanya lunas.",
+        "evidence_quote": "Seseorang yang berada di alam rendah bisa naik ke alam tinggi setelah utang karmanya lunas, demikian pula sebaliknya.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/10_simbolisme-flora-dan-fauna.html": [
+      {
+        "question": "Kamu melihat panel relief yang menampilkan pohon Kalpataru berhias perhiasan dan dikelilingi pundi-pundi uang di dekat seorang tokoh. Apa yang paling mungkin ingin disampaikan pemahatnya?",
+        "options": [
+          "Tokoh itu sedang menikmati pahala dari kebajikan yang dulu ia lakukan",
+          "Tokoh itu sedang bekerja keras sebagai petani di pedesaan",
+          "Tokoh itu sedang dihukum karena terlalu serakah mengumpulkan harta",
+          "Tokoh itu sedang bertapa di hutan untuk mencari ketenangan batin"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalpataru melambangkan kemurahan hati dan pahala dari karma baik, jadi kehadirannya menunjukkan tokoh sedang memetik buah kebajikannya.",
+        "evidence_quote": "Kehadirannya menunjukkan bahwa tokoh dalam relief tersebut sedang menikmati buah dari kebajikannya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Mengapa teratai dipakai sebagai simbol kesucian dalam relief Karmawibhangga?",
+        "options": [
+          "Karena teratai hanya bisa tumbuh di kolam istana yang suci",
+          "Karena teratai selalu muncul di adegan hukuman neraka",
+          "Karena teratai dipercaya bisa mengabulkan semua keinginan",
+          "Karena bunganya tetap bersih walau tumbuh dari lumpur"
+        ],
+        "answer_index": 3,
+        "explanation": "Teratai tumbuh di lumpur tapi bunganya tetap bersih, jadi ia menggambarkan orang yang tetap suci di dunia yang penuh dosa.",
+        "evidence_quote": "Ini melambangkan seseorang yang mampu tetap suci di tengah dunia yang penuh dosa dan penderitaan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Hamsa (angsa) dalam relief dianggap sebagai simbol kebijaksanaan. Apa alasannya?",
+        "options": [
+          "Karena angsa bisa terbang paling tinggi di antara burung lain",
+          "Karena angsa dipercaya mampu memisahkan susu dari air",
+          "Karena angsa selalu hinggap tenang di dekat para pertapa",
+          "Karena angsa hanya hidup di lingkungan istana bangsawan"
+        ],
+        "answer_index": 1,
+        "explanation": "Kemampuan Hamsa memisahkan susu dari air diibaratkan sebagai kemampuan membedakan yang baik dari yang buruk, dan itulah inti kebijaksanaan.",
+        "evidence_quote": "Khususnya *Hamsa* (angsa), sering dianggap sebagai simbol kebijaksanaan karena kemampuannya memisahkan susu dari air (membedakan baik dari buruk).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah panel menggambarkan seorang tokoh yang berperilaku kasar. Berdasarkan gagasan alam sebagai cermin, bagaimana hewan di sekitarnya kemungkinan dipahat?",
+        "options": [
+          "Hewan sama sekali tidak dipahat di panel tersebut",
+          "Hewan digambarkan sedang memberi hadiah kepada tokoh",
+          "Hewan digambarkan hinggap dengan tenang dan damai",
+          "Hewan digambarkan gelisah atau tampak ganas"
+        ],
+        "answer_index": 3,
+        "explanation": "Alam dalam relief bereaksi terhadap kualitas moral tokoh, jadi tokoh yang kasar dikelilingi hewan yang gelisah atau ganas.",
+        "evidence_quote": "Jika sebuah panel relief menunjukkan seseorang yang kasar, maka hewan di sekitarnya mungkin digambarkan gelisah atau ganas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kalau kamu melihat gajah dan kuda di sekitar seorang tokoh dalam relief, pesan karma apa yang paling tepat dibaca darinya?",
+        "options": [
+          "Tokoh itu memetik buah karma berupa kekuasaan atau status bangsawan",
+          "Tokoh itu sedang diuji oleh bahaya di tempat terpencil",
+          "Tokoh itu memiliki pikiran yang gelisah dan sulit dikendalikan",
+          "Tokoh itu terlahir kembali di alam binatang karena karma buruk"
+        ],
+        "answer_index": 0,
+        "explanation": "Gajah dan kuda adalah simbol kekuatan dan status tinggi, jadi kehadirannya menandakan tokoh sedang menerima hasil karma berupa kekuasaan.",
+        "evidence_quote": "Kehadirannya menunjukkan bahwa seseorang sedang memetik buah karma berupa kekuasaan atau kelahiran di keluarga bangsawan.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/11_teknik-pemahatan-dan-gaya-seni-shailendra.html": [
+      {
+        "question": "Seorang tokoh di panel Karmawibhangga digambarkan dengan kepala, badan, dan kaki yang miring ke arah berbeda. Pose ini menandakan apa?",
+        "options": [
+          "Pose hukuman yang muncul di panel-panel neraka",
+          "Pose Tribhanga untuk tokoh berkarma baik atau berkedudukan tinggi",
+          "Pose asimetris untuk rakyat jelata yang sedang menderita",
+          "Pose meditasi khas tokoh suci yang sedang diam"
+        ],
+        "answer_index": 1,
+        "explanation": "Tiga tekukan itu adalah pose Tribhanga. Pose ini dipakai untuk tokoh berkarma baik atau berkedudukan tinggi supaya mereka terlihat anggun dan dinamis.",
+        "evidence_quote": "Pose \"tiga tekukan\" (kepala, badan, dan kaki miring ke arah berbeda) yang memberikan kesan anggun dan dinamis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kenapa ekspresi wajah pada relief Karmawibhangga dibuat mudah dibaca?",
+        "options": [
+          "Karena relief itu hanya boleh dilihat oleh para biksu",
+          "Karena reliefnya awalnya direncanakan untuk dilihat masyarakat umum",
+          "Karena pemahatnya meniru langsung gaya Gupta dari India",
+          "Karena batu andesit hanya bisa dipahat dengan bentuk sederhana"
+        ],
+        "answer_index": 1,
+        "explanation": "Relief ini ada di bagian kaki candi yang awalnya ditujukan untuk masyarakat umum. Karena itu ekspresinya dibuat jelas supaya pesannya gampang kamu tangkap.",
+        "evidence_quote": "Karena relief ini berada di bagian kaki yang awalnya direncanakan untuk dilihat oleh masyarakat umum, ekspresi wajahnya dibuat mudah dibaca.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Bagaimana urutan kerja pemahat Borobudur dalam menyiapkan bidang relief?",
+        "options": [
+          "Setiap batu dipahat satu per satu, baru kemudian disusun",
+          "Batu dihaluskan dengan pasir sebelum sketsa dibuat",
+          "Batu disusun dulu menjadi dinding, baru kemudian dipahat",
+          "Sketsa dibuat di atas kertas lalu dicetak ke batu"
+        ],
+        "answer_index": 2,
+        "explanation": "Batu-batunya disusun dengan sistem interlocking lebih dulu. Setelah itu seniman memahat langsung di dinding yang sudah jadi.",
+        "evidence_quote": "Artinya, seniman memahat di atas dinding yang batu-batunya sudah tersusun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa efek utama dari penggunaan teknik high relief oleh pemahat Shailendra?",
+        "options": [
+          "Bekas pahatan kasar hilang tanpa perlu proses penghalusan",
+          "Permukaan batu jadi rata sehingga relief lebih tahan terhadap hujan",
+          "Muncul bayangan kuat di bawah sinar matahari yang memberi kesan tiga dimensi",
+          "Figur jadi lebih kecil sehingga satu panel bisa memuat lebih banyak tokoh"
+        ],
+        "answer_index": 2,
+        "explanation": "Figurnya dipahat menonjol cukup jauh dari latar. Akibatnya terbentuk bayangan yang kuat saat terkena matahari, sehingga reliefnya terlihat tiga dimensi.",
+        "evidence_quote": "Hal ini menciptakan bayangan yang kuat saat terkena sinar matahari, memberikan efek tiga dimensi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Bagaimana pemahat menciptakan kesan kedalaman ruang dalam satu panel relief?",
+        "options": [
+          "Tokoh utama diberi warna lebih gelap dibanding latar belakang",
+          "Latar belakang dipahat paling tebal agar tokoh utama tampak jauh",
+          "Semua figur dipahat dengan ketebalan yang sama persis",
+          "Tokoh utama dipahat lebih menonjol, sementara latar seperti pohon dipahat lebih tipis"
+        ],
+        "answer_index": 3,
+        "explanation": "Kedalaman ruang muncul dari lapisan-lapisan bidang. Tokoh utama dibuat menonjol ke depan dan latarnya dibuat tipis di belakang, jadi kamu bisa melihat perspektifnya.",
+        "evidence_quote": "Tokoh utama dipahat lebih menonjol ke depan, sementara latar belakang seperti pohon, rumah, atau awan dipahat lebih tipis di belakang.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_dokumentasi-kassian-cephas.html": [
+      {
+        "question": "Mengapa kaki asli Borobudur yang berisi relief Karmawibhangga akhirnya ditutup kembali setelah ditemukan?",
+        "options": [
+          "Karena pahatan relief sudah rusak parah dan tidak bisa dipotret lagi",
+          "Karena relief tersebut dianggap tidak memiliki nilai sejarah yang penting",
+          "Karena pemerintah kolonial ingin menyembunyikan isi relief dari masyarakat",
+          "Karena membiarkannya terbuka bisa membahayakan stabilitas struktur seluruh candi"
+        ],
+        "answer_index": 3,
+        "explanation": "Kaki candi yang terbuka berisiko membuat candi longsor atau runtuh, jadi kaki itu harus ditutup lagi setelah didokumentasikan.",
+        "evidence_quote": "Membiarkan kaki itu terbuka akan membahayakan stabilitas struktur seluruh candi (risiko longsor atau runtuh).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang mahasiswa ingin meneliti panel Karmawibhangga tentang pencurian hasil bumi. Apa langkah paling masuk akal yang bisa ia lakukan?",
+        "options": [
+          "Mencari sketsa J.W. IJzerman yang menggambar ulang seluruh panel relief",
+          "Membuka arsip foto Kassian Cephas karena sebagian besar panel kini tertutup",
+          "Datang ke sudut tenggara Borobudur karena semua panel bisa dilihat di sana",
+          "Meminta izin membongkar kaki tambahan candi untuk melihat panel aslinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Hanya 4 panel yang masih terbuka, jadi untuk melihat panel lain kamu perlu mengandalkan foto-foto Cephas.",
+        "evidence_quote": "Dokumentasi Cephas adalah satu-satunya alasan mengapa kita bisa mempelajari visual lengkap relief Karmawibhangga saat ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jika setiap panel berukuran sekitar 2 meter × 0,6 meter dan ada 160 panel, berapa total luas area yang didokumentasikan Cephas?",
+        "options": [
+          "Sekitar 192 meter persegi",
+          "Sekitar 320 meter persegi",
+          "Sekitar 120 meter persegi",
+          "Sekitar 96 meter persegi"
+        ],
+        "answer_index": 0,
+        "explanation": "Luas satu panel adalah 2 × 0,6 = 1,2 m², lalu dikali 160 panel hasilnya 192 m².",
+        "evidence_quote": "Setiap panel memiliki dimensi sekitar $2 \\text{ meter} \\times 0.6 \\text{ meter}$.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa peran foto-foto Cephas dalam restorasi Borobudur oleh van Erp dan UNESCO?",
+        "options": [
+          "Menjadi sumber dana utama untuk membiayai seluruh proyek restorasi",
+          "Menjadi referensi visual akurat tentang kondisi asli kaki candi",
+          "Menjadi bukti hukum bahwa candi milik Kesultanan Yogyakarta",
+          "Menjadi panduan memilih jenis batu baru untuk kaki tambahan candi"
+        ],
+        "answer_index": 1,
+        "explanation": "Foto Cephas merekam kondisi asli kaki candi sebelum ditutup, jadi para pemugar punya acuan visual yang akurat.",
+        "evidence_quote": "Tanpa foto Cephas, upaya restorasi Borobudur oleh Theodoor van Erp (1907-1911) dan restorasi besar UNESCO (1973-1983) tidak akan memiliki referensi visual yang akurat mengenai kondisi asli kaki candi sebelum ditutup kembali dengan susunan batu kaki tambahan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pelajaran konservasi digital apa yang bisa kamu ambil dari kisah dokumentasi Cephas?",
+        "options": [
+          "Foto lebih berharga daripada objek aslinya sehingga objek boleh dibuang",
+          "Objek bersejarah sebaiknya selalu dibiarkan terbuka agar mudah difoto",
+          "Dokumentasi hanya perlu dibuat setelah objek benar-benar sudah hancur",
+          "Dokumentasi menjadi bentuk penyelamatan kedua bila fisik objek hilang"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalau fisik objek hancur atau tertutup, data visualnya tetap tersimpan, jadi dokumentasi berfungsi sebagai penyelamatan kedua.",
+        "evidence_quote": "Di era modern, kita belajar bahwa dokumentasi adalah bentuk penyelamatan kedua setelah fisik objeknya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Mengapa Cephas harus menunggu sudut cahaya matahari tertentu saat memotret relief?",
+        "options": [
+          "Agar para pekerja bisa membuka kaki candi dengan lebih aman",
+          "Agar pelat kaca tidak pecah terkena panas matahari yang terlalu terik",
+          "Agar tekstur pahatan relief terlihat jelas di ruang yang sempit",
+          "Agar warna asli cat relief bisa terekam pada negatif pelat kaca"
+        ],
+        "answer_index": 2,
+        "explanation": "Relief ada di bagian bawah dengan ruang sempit, jadi cahaya dengan sudut tepat dibutuhkan supaya detail pahatannya tampak jelas.",
+        "evidence_quote": "Cephas harus menunggu sudut cahaya matahari yang tepat agar tekstur pahatan terlihat jelas.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/13_referensi.html": [
+      {
+        "question": "Menurut referensi tentang prasasti zaman Śailendra, apa fungsi prasasti singkat yang terpahat di atas panel Karmawibhangga?",
+        "options": [
+          "Sebagai doa bagi peziarah yang berkeliling",
+          "Sebagai catatan nama raja pendiri candi",
+          "Sebagai penanda urutan pemugaran candi",
+          "Sebagai petunjuk bagi para pemahat relief"
+        ],
+        "answer_index": 3,
+        "explanation": "Prasasti pendek itu dipahat di atas panel untuk memberi arahan kepada pemahat tentang adegan yang harus dibuat. Jadi fungsinya teknis, untuk membantu proses pemahatan.",
+        "evidence_quote": "Analisis epigrafis mengenai paleografi prasasti singkat yang terpahat di atas panel Karmawibhangga sebagai petunjuk bagi para pemahat relief.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Teks apa yang menjadi dasar rujukan tekstual utama untuk membaca urutan relief Karmawibhangga di Borobudur?",
+        "options": [
+          "Syair benih dan buah Samyutta Nikaya",
+          "Prajñāpāramitā-sūtra Mahayana",
+          "Teks Sanskerta Mahakarmavibhanga",
+          "Kamus bahasa Jawa Kuno"
+        ],
+        "answer_index": 2,
+        "explanation": "Teks Sanskerta Mahakarmavibhanga disebut sebagai rujukan tekstual utama untuk membaca urutan relief. Sumber lain dipakai untuk hal berbeda, misalnya kamus untuk verifikasi istilah.",
+        "evidence_quote": "Transkripsi dan terjemahan kritis teks Sanskerta *Mahakarmavibhanga*, yang menjadi dasar rujukan tekstual utama pembacaan urutan relief Karmawibhangga di Borobudur.",
+        "difficulty": "mudah"
+      }
+    ]
+  }
+}
