@@ -2,6 +2,7 @@ import { readdir, readFile, writeFile, stat } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { ogImagePath } from "./og/paths";
+import { injectQuizBlock, loadQuizData, quizBlockHtml, type QuizData } from "./quiz/inject-quiz";
 
 export function escapeHtml(unsafe: string): string {
   return unsafe.replace(/[&<>"']/g, (m) => {
@@ -441,7 +442,9 @@ async function processDirectory(
   baseSlug: string = "",
   manifestData: any = null,
   missingCards: string[] = [],
+  quizData: Map<string, QuizData> | null = null,
 ) {
+  if (!quizData) quizData = loadQuizData(join(process.cwd(), "data/quiz"));
   if (!manifestData) {
     const manifestRaw = await readFile(
       join(process.cwd(), "output/manifest.json"),
@@ -456,7 +459,7 @@ async function processDirectory(
     const entryStat = await stat(fullPath);
     if (entryStat.isDirectory()) {
       const slug = baseSlug || entry;
-      await processDirectory(fullPath, slug, manifestData, missingCards);
+      await processDirectory(fullPath, slug, manifestData, missingCards, quizData);
     } else if (fullPath.endsWith(".html")) {
       const content = await readFile(fullPath, "utf-8");
 
@@ -486,6 +489,7 @@ async function processDirectory(
       let canonicalUrl: string | undefined;
       let isFirstChapter = false;
       let noindex = false;
+      let quizBlock: string | undefined;
       const bookMatch = relativePath.match(
         /^\/books\/([a-zA-Z0-9_-]+)\/(.*)?$/,
       );
@@ -528,6 +532,17 @@ async function processDirectory(
           isFirstChapter = true;
         }
 
+        // The root repeats chapter 1, so it carries chapter 1's quiz under chapter 1's key.
+        if (!NO_CARD_PAGES.has(page)) {
+          const bookPrefix = `/books/${slug}/`;
+          const firstPath = manifestFirst ? decodeURIComponent(manifestFirst) : undefined;
+          const quizKey = isBookRoot
+            ? firstPath?.startsWith(bookPrefix) ? firstPath.slice(bookPrefix.length) : undefined
+            : page;
+          const questions = quizKey ? quizData.get(slug)?.chapters[quizKey] : undefined;
+          if (quizKey && questions && questions.length > 0) quizBlock = quizBlockHtml(slug, quizKey, questions);
+        }
+
         if (
           page !== "" &&
           page !== "index.html" &&
@@ -550,7 +565,7 @@ async function processDirectory(
         }
       }
 
-      const updatedContent = injectSeoAndGating(content, {
+      let updatedContent = injectSeoAndGating(content, {
         pageTitle,
         url,
         isGatedClientSide,
@@ -564,6 +579,8 @@ async function processDirectory(
         isFirstChapter,
         noindex,
       });
+      // After the SEO pass, so the meta description never reads quiz text; it lands before the card.
+      if (quizBlock) updatedContent = injectQuizBlock(updatedContent, quizBlock);
 
       await writeFile(fullPath, updatedContent, "utf-8");
     }
