@@ -38,7 +38,7 @@ Monopoli tipe ini tercipta karena perlindungan hukum atau penguasaan atas sumber
 1. **Hak Paten dan Hak Cipta:** Pemerintah memberikan hak eksklusif kepada inovator untuk memproduksi temuannya selama periode tertentu (misalnya 20 tahun) sebagai bentuk insentif atas investasi riset.
 2. **Lisensi dan Regulasi Pemerintah:** Pemerintah menetapkan izin tunggal kepada satu entitas untuk mengoperasikan layanan publik tertentu, seperti jaringan transportasi kereta api.
 3. **Penguasaan Sumber Daya Langka:** Satu perusahaan mengontrol pasokan bahan baku utama yang tidak dimiliki pihak lain.
-   - *Contoh Historis:* Perusahaan De Beers yang pernah menguasai mayoritas tambang berlian mentah dunia.
+   - *Contoh Historis:* Perusahaan De Beers yang pernah menguasai mayoritas distribusi berlian mentah dunia.
 
 ## 3. Perusahaan sebagai *Price Maker*
 
@@ -84,7 +84,7 @@ Laba tertinggi, yaitu 1.500, muncul pada harga 60. Harga tertinggi 100 hanya men
 
 ### PT PLN (Persero) di Indonesia
 
-Di Indonesia, transmisi dan distribusi listrik dikelola oleh PLN. Ini merupakan bentuk **Monopoli Negara** yang berlandaskan Pasal 33 UUD 1945, mengingat listrik merupakan komoditas vital yang menguasai hajat hidup masyarakat banyak.
+Di Indonesia, transmisi dan distribusi listrik dikelola oleh PLN. Ini merupakan bentuk **Monopoli Negara** yang berlandaskan Pasal 33 UUD 1945, mengingat listrik merupakan komoditas vital yang menguasai hajat hidup orang banyak.
 
 - **Tujuan Utama:** Menjamin keterjangkauan harga dan pemerataan pasokan hingga ke pelosok daerah yang secara komersial kurang menguntungkan bagi swasta.
 
