@@ -70,7 +70,7 @@ Usulan Pauli membawa tiga akibat.
 
 Dalam dunia nyata, pemahaman tentang spektrum kontinu ini penting dalam **Dosimetri Radiasi** dan **Identifikasi Isotop**.
 
-**Brakiterapi Medis** Dalam pengobatan kanker menggunakan sumber beta seperti Strontium-90 (${}^{90}\text{Sr}$), energi maksimum saja belum cukup bagi dokter. Karena spektrumnya kontinu, dosis radiasi yang diterima jaringan tidak seragam di seluruh kedalaman.
+**Brakiterapi Medis:** Dalam pengobatan kanker menggunakan sumber beta seperti Strontium-90 (${}^{90}\text{Sr}$), energi maksimum saja belum cukup bagi dokter. Karena spektrumnya kontinu, dosis radiasi yang diterima jaringan tidak seragam di seluruh kedalaman.
 
 - Partikel beta dengan energi rendah akan berhenti di permukaan kulit (dosis permukaan tinggi).
 - Partikel beta dengan energi tinggi akan menembus lebih dalam ke tumor. Dengan memahami kurva spektrum energi, fisikawan medis dapat menghitung **Energi Rata-rata** ($\bar{E}$), yang biasanya bernilai sekitar sepertiga dari $E_{\text{max}}$ ($E_{\text{avg}} \approx \frac{1}{3} E_{\text{max}}$).

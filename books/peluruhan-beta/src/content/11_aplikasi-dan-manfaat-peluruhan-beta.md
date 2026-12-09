@@ -34,11 +34,11 @@ Alat pemindai dapat melacak distribusi isotop tersebut melalui sinar gamma yang 
 
 > **Penting:** Sifat jarak pendek partikel beta adalah kunci keamanan dalam brakiterapi. Hal ini memastikan bahwa dosis radiasi yang mematikan bagi sel kanker tidak menyebar ke seluruh tubuh pasien.
 
-### 2. Bidang Industri
+## 2. Bidang Industri
 
 Pernahkah muncul pertanyaan bagaimana pabrik kertas atau plastik memastikan ketebalan produk mereka konsisten hingga skala mikrometer di sepanjang ribuan meter gulungan? Jawabannya adalah **Thickness Gauging** (Pengukuran Ketebalan) menggunakan partikel beta.
 
-#### Mekanisme Pengukuran Ketebalan
+### Mekanisme Pengukuran Ketebalan
 
 Bayangkan sorotan senter di balik selembar kertas. Jika kertasnya tipis, cahaya yang menembus akan terang. Jika kertasnya tebal, cahaya akan meredup. Partikel beta bekerja dengan prinsip yang sama.
 
