@@ -44,9 +44,11 @@ Bias kelompok adalah pendorong utama **polarisasi**. Ketika kita hanya berintera
 
 Dalam matematika sosial, kekuatan bias ini bisa digambarkan secara konseptual (meskipun tidak kaku) sebagai fungsi dari identitas:
 
+<div>
 $$
 \text{Loyalitas} = \frac{\text{Identitas Kelompok}}{\text{Interaksi Antar-Kelompok}}
 $$
+</div>
 
 Semakin sedikit interaksi kita dengan "orang luar", semakin kuat bias kita terhadap mereka. Hal ini memicu:
 
