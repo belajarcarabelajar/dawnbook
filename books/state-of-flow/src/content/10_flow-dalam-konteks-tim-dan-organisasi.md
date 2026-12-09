@@ -31,7 +31,11 @@ Organisasi yang ingin menciptakan kondisi ini perlu membangun 10 pemicu utama da
 
 Di tingkat organisasi, struktur dapat mendukung atau justru menghambat *Group Flow*. Berikut adalah formula sederhana untuk melihat potensi sinergi tim:
 
-$$\text{Sinergi} = \sum (\text{Keahlian} \times \text{Komunikasi}) - \text{Gesekan (Friction)}$$
+<div>
+$$
+\text{Sinergi} = \sum (\text{Keahlian} \times \text{Komunikasi}) - \text{Gesekan (Friction)}
+$$
+</div>
 
 Keterangan: **Gesekan** mencakup birokrasi, politik kantor, dan alat yang tidak memadai.
 
