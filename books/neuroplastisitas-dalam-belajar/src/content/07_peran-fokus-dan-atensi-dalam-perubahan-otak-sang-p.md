@@ -2,7 +2,7 @@
 
 ## Peran Fokus dan Atensi dalam Perubahan Otak
 
-Pernahkah kamu mencoba belajar sambil mendengarkan musik, membalas pesan teks, dan sesekali melirik televisi? Kamu mungkin merasa bisa melakukan semuanya, tetapi secara biologis, perhatian kamu sedang terpecah. Dalam dunia neuroplastisitas, **fokus adalah syarat mutlak terjadinya perubahan fisik pada otak.**
+Pernahkah kamu mencoba belajar sambil mendengarkan musik, membalas pesan teks, dan sesekali melirik televisi? Kamu mungkin merasa bisa melakukan semuanya, tetapi secara biologis, perhatian kamu sedang terpecah. Dalam dunia neuroplastisitas, **fokus adalah syarat utama terjadinya perubahan fisik pada otak, terutama pada orang dewasa.**
 
 Tanpa atensi atau perhatian yang terpusat, otak kita menganggap informasi yang masuk sebagai "kebisingan" (noise) yang tidak perlu disimpan. Mari kita bedah bagaimana mekanisme biologis mengubah fokus menjadi struktur saraf baru.
 
