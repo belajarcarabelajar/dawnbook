@@ -146,7 +146,7 @@ flowchart LR
 - [x] AC-5: for each track, the regression test fails on its base and passes after the edits; `verify_applied.py` exits 0; one commit per book with the book.toml author. (logic: RED 59 fail, verify 193 files 0 mismatching, 59 commits; fact: RED 55 fail, verify 171 files 0 mismatching, 55 commits)
 - [x] AC-6: for each track, `check:structure`, `check:voice`, `check:headings` and the audit tests exit 0 via ma-run; mdBook render of structural edits as intended; quiz quotes re-checked and every question whose chapter sentence changed by a fact edit re-judged. (gates exit 0 at `9bc238de` and `28d36ca1`; renders of gegar-budaya and analisis-wacana-kritis exit 0; quiz data outside the repository: logic 31 and fact 31 questions re-judged by two subagents, `kuis_cek.py` exit 0 with 4,044 of 4,044 quotes matching)
 - [x] AC-7: the ledger records one outcome for each of the 843 findings and no wave2 row remains after T7. (`build_ledger.py --check` exit 0 at `28d36ca1`: 843 ids, apply 170, adapt 342, reject 88, backlog 243, no wave2 key)
-- [ ] AC-8: two pull requests are open in the registry after the owner sample checks.
+- [x] AC-8: two pull requests are open in the registry after the owner sample checks. (PR #316 after Manual check A, merged `1aff409c`; PR #317 after Manual check B)
 
 **Traceability:**
 
@@ -193,7 +193,7 @@ flowchart LR
 - [x] T5: logic applied, gates green. Evidence: see Task T5 steps; quiz quotes: 4,013 of 4,044 still match, the 31 moved by logic edits are re-judged outside the repository (quiz data is not in this repo).
 - [x] T6: logic PR open. Evidence: PR #316 opened after Manual check A, merged as `1aff409c` on owner answer "Merge the PR".
 - [x] T7: fact applied, gates green. Evidence: see Task T7 steps.
-- [ ] T8: fact PR open. Evidence:
+- [x] T8: fact PR open. Evidence: PR #317 recorded for w2-fakta after Manual check B.
 
 ## Tasks
 
