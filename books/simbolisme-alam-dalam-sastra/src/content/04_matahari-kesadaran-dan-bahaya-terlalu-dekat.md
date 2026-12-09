@@ -23,7 +23,7 @@ Tabel berikut merangkum pasangan tafsir yang lazim. Setiap barisnya adalah kemun
 | Cara tokoh memahami dunia | Nalar dan kejelasan | Intuisi, mimpi, misteri |
 | Hubungan dengan waktu | Saat ini yang tampak jelas | Ingatan dan siklus yang berulang |
 
-Banyak tradisi juga memasangkan matahari dengan sifat maskulin dan bulan dengan sifat feminin. Pasangan itu lahir dari tradisi tertentu, jadi perlakukan ia sebagai satu kemungkinan bacaan di antara yang lain. Sebagian pembaca menambahkan tafsir yang lebih muram. Makin terang cahaya kesadaran seorang tokoh, makin tegas pula bayangan yang ia tinggalkan, yaitu sisi diri yang ia sembunyikan, kadang dari dirinya sendiri.
+Banyak tradisi juga memasangkan matahari dengan sifat maskulin dan bulan dengan sifat feminin. Pasangan itu lahir dari tradisi tertentu, jadi perlakukan pasangan itu sebagai satu kemungkinan bacaan di antara yang lain. Sebagian pembaca menambahkan tafsir yang lebih muram. Makin terang cahaya kesadaran seorang tokoh, makin tegas pula bayangan yang ia tinggalkan, yaitu sisi diri yang ia sembunyikan, kadang dari dirinya sendiri.
 
 ### Sayap Lilin di Antara Laut dan Langit
 

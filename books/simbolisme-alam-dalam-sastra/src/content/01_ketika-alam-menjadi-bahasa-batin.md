@@ -38,7 +38,7 @@ Tidak setiap pohon dalam cerita adalah simbol. Kadang pohon memang hanya pohon. 
 
 Pertanyaan pertama menyangkut penekanan. Apakah penulis memberi benda itu perhatian khusus, dengan deskripsi yang rinci atau tak biasa? Pertanyaan kedua menyangkut pengulangan. Apakah benda itu muncul lagi dan lagi pada saat-saat genting dalam cerita? Pertanyaan ketiga menyangkut konteks. Apakah kemunculannya bertepatan dengan perubahan emosi atau perkembangan tokoh?
 
-Coba bandingkan dua cara menulis tentang hutan. Pada cara pertama, seorang tokoh menyusuri hutan supaya sampai ke desa, dan hutan itu sekadar ruang yang harus dilewati. Pada cara kedua, hutan seakan menelan cahaya matahari, dan dahan-dahannya yang merambat seperti berusaha menahan langkah sang tokoh tepat ketika keraguan mulai berakar di hatinya. Hutan kedua mendapat penekanan dan jatuh pada momen batin, sehingga wajar dibaca sebagai lambang kebimbangan atau rintangan dalam diri tokoh. Kabut di dermaga Laras lolos dari uji yang sama. Ia dilukiskan dengan saksama dan hadir pada hari hidupnya berubah.
+Coba bandingkan dua cara menulis tentang hutan. Pada cara pertama, seorang tokoh menyusuri hutan supaya sampai ke desa, dan hutan itu sekadar ruang yang harus dilewati. Pada cara kedua, hutan seakan menelan cahaya matahari, dan dahan-dahannya yang merambat seperti berusaha menahan langkah sang tokoh tepat ketika keraguan mulai berakar di hatinya. Hutan kedua mendapat penekanan dan jatuh pada momen batin, sehingga wajar dibaca sebagai lambang kebimbangan atau rintangan dalam diri tokoh. Kabut di dermaga Laras lolos uji yang sama. Ia dilukiskan dengan saksama dan hadir pada hari hidupnya berubah.
 
 ### Makrokosmos dan Mikrokosmos
 

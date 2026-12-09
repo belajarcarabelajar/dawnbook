@@ -16,7 +16,7 @@ Banyak pembaca melihat badai tersebut sebagai gambaran kewarasan Lear yang mulai
 
 Petir membawa dua kemungkinan makna. Ia bisa menjadi amarah yang tajam, cepat, dan merusak, semacam kata-kata yang terlontar sebelum sempat ditimbang. Ia juga bisa menjadi terang yang datang tiba-tiba. Selama sekejap kilat menyinari ruangan yang gelap, dan tokoh melihat sesuatu yang selama ini luput dari matanya, sering kali kebenaran yang menyakitkan.
 
-Jika badai adalah suasana hati yang mendung berhari-hari, petir lebih mirip satu tindakan atau satu kalimat yang memecahkan suasana itu. Kilat di jendela Dimas bekerja dengan dua cara sekaligus. Cahayanya membuka kesalahan yang ia buat, dan gunturnya terdengar seperti dakwaan. Wuthering Heights karya Emily Brontë juga menyimpan satu malam badai petir yang akan kita baca lebih dekat di bab 12.
+Jika badai adalah suasana hati yang mendung berhari-hari, petir lebih mirip satu tindakan atau satu kalimat yang memecahkan suasana itu. Kilat di jendela Dimas bekerja dengan dua cara sekaligus. Cahayanya membuka kesalahan yang ia buat, dan gunturnya terdengar seperti dakwaan. *Wuthering Heights* karya Emily Brontë juga menyimpan satu malam badai petir yang akan kita baca lebih dekat di bab 12.
 
 Kalau kamu pernah merasa pengakuan dosa atau rahasia besar dalam cerita kerap jatuh tepat ketika petir menyambar, coba tanyakan untuk apa penulis menaruhnya di sana. Mungkin ia ingin menakut-nakuti pembaca, mungkin juga ia ingin menunjukkan bahwa kebenaran itu sendiri sanggup meruntuhkan seseorang.
 
