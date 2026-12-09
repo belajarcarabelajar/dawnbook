@@ -64,7 +64,7 @@ Susunan ini memastikan bahwa gerakan apa pun akan merangsang beberapa sel rambut
 Pernahkah timbul sensasi seolah-olah berat badan bertambah saat lift tiba-tiba bergerak naik?
 
 - **Proses:** Saat lift melesat ke atas, inersia menyebabkan otoconia di **sakulus** menekan membran otolitik ke bawah lebih kuat.
-- **Hasil:** Sel rambut membengkok secara maksimal, mengirimkan sinyal "beban berat/akselerasi ke atas" ke otak. Sebaliknya, saat lift turun dengan cepat, timbul sensasi seolah-olah "melayang" karena tekanan otoconia pada sel rambut berkurang.
+- **Hasil:** Sel rambut membengkok lebih kuat dari biasanya, mengirimkan sinyal "beban berat/akselerasi ke atas" ke otak. Sebaliknya, saat lift turun dengan cepat, timbul sensasi seolah-olah "melayang" karena tekanan otoconia pada sel rambut berkurang.
 
 #### Perpindahan Otoconia (BPPV)
 

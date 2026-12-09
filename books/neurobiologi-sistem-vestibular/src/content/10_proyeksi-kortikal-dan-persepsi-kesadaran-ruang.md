@@ -8,7 +8,7 @@ Kesadaran spasial ini merupakan hasil kerja integratif **proyeksi kortikal** sis
 
 Sebelum informasi dari telinga dalam mencapai kesadaran di korteks serebri, sinyal saraf harus melewati stasiun relai utama otak, yaitu **Talamus**.
 
-Informasi yang berasal dari nukleus vestibularis di batang otak lebih dulu berjalan naik melalui jalur *lemniscus medialis* menuju kompleks nukleus di talamus, terutama:
+Informasi yang berasal dari nukleus vestibularis di batang otak lebih dulu berjalan naik melalui jalur vestibulotalamik asendens menuju kompleks nukleus di talamus, terutama:
 
 - **Ventral Postero-Lateral (VPL) Nucleus:** Mengintegrasikan sinyal vestibular dengan informasi somatosensorik (sentuhan dan posisi sendi).
 - **Ventral Postero-Inferior (VPI) Nucleus:** Berperan sebagai pusat relai utama khusus untuk meneruskan sinyal vestibular menuju area korteks.
@@ -73,7 +73,7 @@ Sinyal vestibular memberikan input kinematik kontinu untuk mekanisme integrasi j
 
 #### Disorientasi Spasial pada Penerbangan
 
-Dalam kondisi visibilitas nol (seperti penerbangan instrumen di dalam kabut atau awan tebal), penerbang rentan mengalami ilusi vestibular yang membahayakan (*spatial disorientation*). Tanpa rujukan visual eksternal, gaya inersia manuver pesawat dapat menipu reseptor otolit dan kanalis semisirkularis. Salah satu contoh fatal adalah ilusi putaran kuburan (*The Graveyard Spin*), yaitu penerbang merasa pesawat sedang terbang lurus padahal badan pesawat sedang berputar menukik tajam ke arah bumi. Fenomena ini menunjukkan bahwa persepsi kortikal memerlukan verifikasi visual yang konsisten untuk menginterpretasikan medan gravitasi secara akurat.
+Dalam kondisi visibilitas nol (seperti penerbangan instrumen di dalam kabut atau awan tebal), penerbang rentan mengalami ilusi vestibular yang membahayakan (*spatial disorientation*). Tanpa rujukan visual eksternal, gaya inersia manuver pesawat dapat menipu reseptor otolit dan kanalis semisirkularis. Salah satu contoh fatal adalah ilusi spiral kuburan (*The Graveyard Spiral*), yaitu penerbang merasa pesawat sedang terbang lurus padahal badan pesawat sedang berputar menukik tajam ke arah bumi. Fenomena ini menunjukkan bahwa persepsi kortikal memerlukan verifikasi visual yang konsisten untuk menginterpretasikan medan gravitasi secara akurat.
 
 #### Virtual Reality (VR) Sickness
 

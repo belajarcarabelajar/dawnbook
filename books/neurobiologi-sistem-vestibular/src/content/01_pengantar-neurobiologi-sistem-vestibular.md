@@ -26,7 +26,7 @@ Fungsi yang paling jelas adalah mencegah tubuh terjatuh. Otak menerima sinyal ko
 
 Sistem vestibular adalah satu-satunya indra yang secara khusus dirancang untuk mendeteksi gaya gravitasi bumi ($g \approx 9.8 \text{ m/s}^2$). Hal ini memungkinkan kita untuk memiliki persepsi "atas" dan "bawah" yang absolut, meski tanpa bantuan visual.
 
-> **Insight Penting:** Tanpa sistem vestibular, manusia akan merasa melayang tanpa arah saat menutup mata, kehilangan kemampuan untuk menentukan orientasi tubuh terhadap permukaan bumi.
+> **Insight Penting:** Tanpa sistem vestibular, manusia cenderung kesulitan menentukan orientasi tubuh terhadap permukaan bumi saat menutup mata.
 
 #### C. Stabilisasi Pandangan (*Gaze Stabilization*)
 
