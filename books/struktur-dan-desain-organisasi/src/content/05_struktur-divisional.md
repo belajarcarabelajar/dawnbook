@@ -4,7 +4,7 @@ Sebuah perusahaan besar bisa memelihara unit-unit yang berebut anggaran, orang, 
 
 ## Ketika Lini Produk Terus Bertambah
 
-Bentuk ini lahir dari pertumbuhan. Alfred Chandler, dalam *Strategy and Structure* (1962), menelusuri perjalanan beberapa perusahaan raksasa Amerika Serikat, yaitu Du Pont, General Motors, Standard Oil, dan Sears Roebuck. Ia menemukan pola yang sama. Begitu lini produk mereka makin banyak, susunan fungsional yang dulu rapi mulai kewalahan, dan perusahaan-perusahaan itu beralih ke bentuk multidivisi (*multidivisional form*). Chandler memberi pujian khusus pada desentralisasi yang dijalankan Alfred Sloan di General Motors pada dekade 1920-an.
+Bentuk ini lahir dari pertumbuhan. Alfred Chandler, dalam *Strategy and Structure* (1962), menelusuri perjalanan beberapa perusahaan raksasa Amerika Serikat, yaitu Du Pont, General Motors, Standard Oil, dan Sears Roebuck. Ia menemukan pola yang sama. Begitu usaha mereka makin luas, misalnya lewat lini produk yang makin banyak, susunan fungsional yang dulu rapi mulai kewalahan, dan perusahaan-perusahaan itu beralih ke bentuk multidivisi (*multidivisional form*). Chandler memberi pujian khusus pada desentralisasi yang dijalankan Alfred Sloan di General Motors pada dekade 1920-an.
 
 Apa yang dicari dari perubahan sebesar itu? Chandler melihat manfaat utama bentuk multidivisi pada pimpinan puncak yang terbebas dari urusan operasional harian sehingga punya waktu untuk perencanaan jangka panjang. Urusan sehari-hari pindah ke tangan para pemimpin divisi. Hubungan antara strategi dan struktur yang lebih luas dalam karya Chandler dibahas di bab 8.
 
@@ -12,7 +12,7 @@ Apa yang dicari dari perubahan sebesar itu? Chandler melihat manfaat utama bentu
 
 Divisi bisa dibentuk menurut produk. Sebuah produsen elektronik, sebagai ilustrasi, dapat memisahkan unit ponsel, unit komputer, dan unit peralatan rumah tangga, masing-masing dengan tim pemasaran dan pengembangannya sendiri. Divisi juga bisa dibentuk menurut pelanggan. Sebuah bank dapat melayani nasabah perorangan lewat satu unit dan nasabah korporasi lewat unit lain, karena kebutuhan keduanya jauh berbeda. Kedua gambaran ini sekadar ilustrasi dan tidak menggambarkan struktur perusahaan tertentu.
 
-Dasar ketiga adalah wilayah, dan di sini ada contoh nyata yang bisa kamu periksa sendiri. The Coca-Cola Company membagi laporan kinerjanya menurut wilayah operasi, yaitu Amerika Utara, Amerika Latin, Eropa bersama Timur Tengah dan Afrika, serta Asia Pasifik, ditambah satu segmen *Bottling Investments* untuk bisnis pembotolan. Pada tahun fiskal 2025, Amerika Utara menyumbang sekitar 40 persen pendapatan bersih komparabel (*comparable net revenue*) perusahaan itu. Dengan potongan seperti ini, pimpinan dapat membaca kinerja setiap wilayah secara terpisah, lengkap dengan bobotnya masing-masing, meski laporan segmen belum tentu sama dengan bagan organisasinya.
+Dasar ketiga adalah wilayah, dan di sini ada contoh nyata yang bisa kamu periksa sendiri. The Coca-Cola Company membagi laporan kinerjanya menurut wilayah operasi, yaitu Amerika Utara, Amerika Latin, Eropa bersama Timur Tengah dan Afrika, serta Asia Pasifik, ditambah segmen lain, misalnya *Bottling Investments* untuk bisnis pembotolan. Pada tahun fiskal 2025, Amerika Utara menyumbang sekitar 40 persen pendapatan bersih komparabel (*comparable net revenue*) perusahaan itu. Dengan potongan seperti ini, pimpinan dapat membaca kinerja setiap wilayah secara terpisah, lengkap dengan bobotnya masing-masing, meski laporan segmen belum tentu sama dengan bagan organisasinya.
 
 ## Divisi sebagai Perusahaan Kecil
 
@@ -30,6 +30,6 @@ Bentuk ini juga tidak kebal terhadap perubahan zaman. Bentuk multidivisi tidak l
 
 ## Inti Pembahasan
 
-Struktur divisional mengelompokkan orang menurut produk, wilayah, atau pelanggan, dan setiap divisi memegang fungsinya sendiri. Chandler menelusuri peralihan Du Pont, General Motors, Standard Oil, dan Sears Roebuck ke bentuk ini seiring bertambahnya lini produk, dan ia melihat manfaat utamanya pada pimpinan puncak yang terbebas dari urusan harian. Fokus per divisi itu dibayar dengan pekerjaan yang terulang dan unit yang cenderung menatap ke dalam, sementara bentuk ini sendiri tidak lagi sepopuler dulu.
+Struktur divisional mengelompokkan orang menurut produk, wilayah, atau pelanggan, dan setiap divisi memegang fungsinya sendiri. Chandler menelusuri peralihan Du Pont, General Motors, Standard Oil, dan Sears Roebuck ke bentuk ini seiring makin luasnya usaha mereka, dan ia melihat manfaat utamanya pada pimpinan puncak yang terbebas dari urusan harian. Fokus per divisi itu dibayar dengan pekerjaan yang terulang dan unit yang cenderung menatap ke dalam, sementara bentuk ini sendiri tidak lagi sepopuler dulu.
 
 Sebuah organisasi juga bisa memasang dua garis komando sekaligus, satu menurut keahlian dan satu menurut proyek.

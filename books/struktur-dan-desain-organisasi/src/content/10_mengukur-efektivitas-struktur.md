@@ -36,7 +36,7 @@ $$
 $$
 </div>
 
-Perusahaan lain, di antaranya Apple, Braskem, Dow, dan Natura, ikut memakai indeks ini. Sepanjang 2025, 3M sendiri membukukan 284 peluncuran produk dan kenaikan indeks sebesar 2 poin persentase.
+Perusahaan lain, di antaranya Braskem, Dow, dan Natura, ikut memakai indeks ini. Sepanjang 2025, 3M sendiri membukukan 284 peluncuran produk dan kenaikan indeks sebesar 2 poin persentase.
 
 Indeks ini mengukur hasil akhir. Ia memberi tahu berapa besar penjualan yang ditopang produk muda, tanpa menjelaskan sebabnya. Ketika angkanya rendah, langkah berikutnya adalah menelusuri perjalanan sebuah ide di dalam organisasimu, mulai dari siapa yang harus menyetujuinya sampai berapa tim yang perlu diajak bicara sebelum ia diluncurkan.
 
