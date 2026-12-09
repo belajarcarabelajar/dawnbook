@@ -61,7 +61,7 @@ Dalam fungsi ini, $A$ (Teknologi) dan $K$ (Modal) meningkat drastis akibat akumu
 
 ## 4. Simulasi Pertumbuhan
 
-Dalam analisis ekonomi sejarah, kita melihat bagaimana ketiadaan pajak (pilar utama Laissez-faire) mempercepat akumulasi modal.
+Dalam analisis ekonomi sejarah, kita melihat bagaimana pajak yang rendah (salah satu ciri Laissez-faire) mempercepat akumulasi modal.
 
 Cermati sebuah ilustrasi hipotetis dengan angka rekaan berupa modal awal 100 dan laba 20% per tahun, dihitung selama 10 tahun. Dalam sistem Laissez-faire, seluruh laba diinvestasikan kembali tanpa dipajaki. Dalam sistem intervensionis, laba dipotong pajak 35% sebelum sisanya diinvestasikan kembali. Modal setelah $t$ tahun ($M_t$) dihitung dari modal awal ($M_0$) dan tingkat laba tahunan ($g$), dengan $g$ dan pajak ditulis sebagai pecahan (misalnya 0,35 untuk 35%):
 
