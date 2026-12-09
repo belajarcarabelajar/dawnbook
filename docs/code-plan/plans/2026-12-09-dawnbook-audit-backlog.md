@@ -105,6 +105,10 @@ Show the before and after pairs; ask the Manual check gate; open the PR. Merge a
 - T1: `validate_triage.py ~/Proyek/dawnbook triase-backlog` exit 0 (59 decisions: 42 reject, 17 adapt). a1209-0798 was applied, then undone: `check:diagrams --book teori-teori-kepribadian` exit 1 (split-word on "Self-Actualization"); after the undo and `--prune`, exit 0.
 - T2: regression test exit 1 on base (14 fail), exit 0 after the edits (62 pass); `verify_applied.py` exit 0 (17 predicted, 0 mismatching, 0 unexpected); on `374b12e0` via ma-run `check:voice`, `check:structure`, `check:headings`, `check:diagrams` and the test file each exit 0; `build_ledger.py --check` exit 0 with 0 wave-1 backlog rows left; independent reviewer verdict correct, 0 P1, six `mdbook build` runs exit 0 with the math and headings rendered as intended; quiz data realigned, `kuis_cek.py` exit 0 (4044 of 4044).
 
+## Manual check
+
+- 2026-12-09, owner (AskUserQuestion "Manual check"): 15 before/after samples "Looks right, open PR". Owner also approved `[sic]` on the second "Tahajut" quote in analisis-ekspresif ch10 (commit after `731664d0`).
+
 ## Closeout status
 
 Open.
