@@ -196,11 +196,11 @@ flowchart LR
 
 ## Checklist
 
-- [ ] T1: decisions valid. Evidence:
-- [ ] T2: review done, P1 and P2 resolved. Evidence:
-- [ ] T3: regression test RED on the base tree. Evidence:
-- [ ] T4: edits applied, exact-diff guard and test green. Evidence:
-- [ ] T5: one commit per book. Evidence:
+- [x] T1: decisions valid. Evidence: `validate_triage.py` exit 0, 180 decisions; control with a planted unflagged math change exit 1.
+- [x] T2: review done, P1 and P2 resolved. Evidence: reviewer report `triase-w1/review.md` (47 flagged: 43 OK, 0 P1, 1 P2, 3 P3); a1209-0486 (P2, heading re-parenting) and a1209-0196 (P3, inside a mermaid fence) turned into backlog via `overrides.jsonl`; `validate_triage.py` exit 0 (83 apply, 14 adapt, 24 reject, 59 backlog).
+- [x] T3: regression test RED on the base tree. Evidence: `make_regression_data.py` exit 0 (145 entries, 37 books, 0 skipped); `bun test tests/books/audit-fixes-2026-12-09.test.ts` exit 1 (0 pass, 37 fail) before the edits; committed `be124962`.
+- [x] T4: edits applied, exact-diff guard and test green. Evidence: 8 implementer subagents (disjoint book groups, Edit tool only); `verify_applied.py` exit 0 (78 files predicted, 0 mismatching, 0 unexpected); `bun test tests/books/audit-fixes-2026-12-09.test.ts` exit 0 (37 pass, 0 fail).
+- [x] T5: one commit per book. Evidence: `commit_per_book.py` exit 0, 37 book commits (30 Iwan Kurniawan, 7 Kania Salsabila with the section 18 trailer); `git diff --quiet HEAD -- books tests` exit 0.
 - [ ] T6: ledger and gates. Evidence:
 - [ ] T7: owner sample check. Evidence:
 - [ ] T8: pull request open. Evidence:
