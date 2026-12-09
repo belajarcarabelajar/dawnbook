@@ -56,9 +56,11 @@ Proses pemicuan kristal es oleh $\text{IN}$ diklasifikasikan ke dalam empat mode
 
 1. **Nukleasi Deposisi (Deposition Nucleation):** Uap air mengendap langsung menjadi kristal es padat pada permukaan $\text{IN}$ tanpa melalui fase cair sementara.
 
+<div>
 $$
 \text{Uap Air} \rightarrow \text{Kristal Es}
 $$
+</div>
 
 2. **Nukleasi Kondensasi-Pembekuan (Condensation-Freezing Nucleation):** Partikel $\text{IN}$ bertindak terlebih dahulu sebagai inti kondensasi yang mengembunkan uap air menjadi tetesan cair, lalu seketika memicu pembekuan tetesan tersebut pada suhu dingin.
 3. **Nukleasi Imersi (Immersion Nucleation):** Partikel $\text{IN}$ telah berada (*immersed*) di dalam tetesan air superdingin. Begitu suhu atmosfer mengalami penurunan hingga menyentuh suhu aktivasi khas partikel $\text{IN}$ tersebut, tetesan membeku dari bagian dalam ke luar.
