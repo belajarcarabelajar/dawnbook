@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-12-09-dawnbook-audit-w2
-status: Draft
+status: Approved
 version: 1
 runner_contract: true
 author: "Iwan Kurniawan <iwan@belajarcarabelajar.com>"
@@ -169,7 +169,7 @@ flowchart LR
 **CI/Review Gate:** no repository CI; local gates via ma-run and the reviewer agent in T4.
 **Documentation:** LEDGER.md; this plan.
 **Definition of Done:** AC-1 to AC-8 with exit codes recorded in the checklist.
-**Plan Status & Version:** Draft, version 1.
+**Plan Status & Version:** Approved (Plan gate: Approve and execute, 2026-12-09), version 1.
 **Reproducibility:** batch inputs and outputs in `triase-w2-logika/`; subagent decisions in `triase-w2-fakta/`.
 **Test Reliability:** the regression test reads files only.
 **Privacy & Data Governance:** no personal data.
@@ -186,7 +186,7 @@ flowchart LR
 
 ## Checklist
 
-- [ ] T1: anchors. Evidence:
+- [x] T1: anchors. Evidence: `anchor_w2.py` exit 0 on `ef591d02`: 504 of 504 quotes occur once (0 stale, 0 ambiguous), 62 books.
 - [ ] T2: logic triage valid. Evidence:
 - [ ] T3: fact triage valid. Evidence:
 - [ ] T4: review done. Evidence:
@@ -199,17 +199,17 @@ flowchart LR
 
 ### Task T1: Re-anchor the 504 findings against current main
 Run 2026-12-09 on `ef591d02`: 504 of 504 quotes occur exactly once (0 stale, 0 ambiguous), 62 books.
-- [ ] Step 1: Run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/anchor_w2.py $HOME/Proyek/batch-kredit-20261209 $HOME/Proyek/dawnbook` | expect: exit 0 | retry: 0 | on_fail: record stale or ambiguous rows, rerun
+- [x] Step 1: Run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/anchor_w2.py $HOME/Proyek/batch-kredit-20261209 $HOME/Proyek/dawnbook` | expect: exit 0 | retry: 0 | on_fail: record stale or ambiguous rows, rerun
 
 ### Task T2: Logic triage on the Batch API
 `build_triage_w2.py` writes one request per chapter (237) with the chapter text and its logic findings; the system prompt allows only softening, internal cross-reference fixes and alignment with the chapter itself. Pilot 3 chapters, then the rest.
-- [ ] Step 1: Pilot of 3 chapters; read the decisions
+- [x] Step 1: Pilot of 3 chapters; read the decisions (4 decisions, validator exit 0, ~USD 0.06)
 - [ ] Step 2: Full run of 234 chapters
 - [ ] Step 3: Run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-logika` | expect: exit 0 | retry: 0 | on_fail: fix decision lines through overrides.jsonl, rerun
 
 ### Task T3: Fact triage by web-capable subagents
 A one-book pilot measures tool calls per finding; then about ten subagents, each owning whole books, decide each fact finding under the evidence contract and return decision JSON; the parent writes it into the job directory. The validator gains the evidence-contract check (RED with a planted source-less correction first).
-- [ ] Step 1: One-book pilot; size the waves
+- [x] Step 1: One-book pilot; size the waves (neurobiologi-sistem-vestibular: 5 decisions, 2 soften, 3 source, ~34 tool calls)
 - [ ] Step 2: Validator evidence check, RED then GREEN
 - [ ] Step 3: Dispatch the book groups; gather decisions
 - [ ] Step 4: Run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-fakta` | expect: exit 0 | retry: 0 | on_fail: fix through overrides.jsonl, rerun
