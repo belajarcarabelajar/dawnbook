@@ -12,7 +12,7 @@ Bayangkan sebuah panggung teater yang tiba-tiba gelap gulita di tengah pertunjuk
 
 ## 2. Mengapa Piala Dunia 1950 Digelar di Brasil?
 
-FIFA berada dalam krisis. Tidak ada negara Eropa yang sanggup (secara finansial maupun infrastruktur) untuk menjadi tuan rumah. Brasil muncul sebagai penyelamat dengan syarat yang sangat politis. Mereka bersedia menjadi tuan rumah asalkan turnamen diundur ke tahun 1950 agar mereka punya waktu membangun stadion **Maracanã** yang megah.
+FIFA berada dalam krisis. Tidak ada negara Eropa yang sanggup (secara finansial maupun infrastruktur) untuk menjadi tuan rumah. Brasil muncul sebagai penyelamat dengan satu syarat. Mereka bersedia menjadi tuan rumah asalkan turnamen diundur ke tahun 1950 agar mereka punya waktu membangun stadion **Maracanã** yang megah.
 
 > **Analogi:** Jika dunia adalah sebuah rumah yang baru saja terbakar, Brasil adalah tetangga yang menawarkan halaman belakangnya untuk mengadakan pesta rekonsiliasi, sementara pemilik rumah aslinya masih sibuk memperbaiki atap yang runtuh.
 
@@ -45,7 +45,7 @@ Selain pengucilan negara Poros, Piala Dunia 1950 juga diwarnai dengan ketegangan
 Pola pengucilan Jerman dan Jepang pada 1950 menjadi cetak biru bagi penggunaan **sanksi olahraga** di masa depan. Hingga hari ini, kita melihat mekanisme yang sama:
 
 - **Contoh Modern:** Pengucilan Rusia dari kualifikasi Piala Dunia 2022 akibat invasi ke Ukraina menjadi cerminan langsung dari apa yang dialami Jerman pada 1950.
-- **Fungsi:** Langkah pengucilan semacam ini menghukum para atlet secara sepihak sekaligus menyampaikan pesan diplomatik yang kuat. Sebuah negara tidak dapat menikmati keistimewaan di panggung global selama mereka melanggar norma perdamaian internasional.
+- **Fungsi:** Langkah pengucilan semacam ini ikut menghukum para atlet sekaligus menyampaikan pesan diplomatik yang kuat. Sebuah negara tidak dapat menikmati keistimewaan di panggung global selama mereka melanggar norma perdamaian internasional.
 
 ## Peta Partisipasi Piala Dunia 1950
 
