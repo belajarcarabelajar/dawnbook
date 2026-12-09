@@ -511,9 +511,13 @@ document.addEventListener('DOMContentLoaded', function() {
         section.appendChild(actions);
         var result = el('p', 'dawnbook-kuis-hasil');
         result.setAttribute('aria-live', 'polite');
+        // Focus lands here after checking, because the disabled button drops it.
+        result.setAttribute('tabindex', '-1');
         section.appendChild(result);
         var note = el('p', 'dawnbook-kuis-catatan');
         section.appendChild(note);
+        // Set once a save answers, so the slower load GET cannot paint an older score over it.
+        var saveAnswered = false;
 
         function showSaved(latest, best, total) {
             saved.textContent = 'Skor terakhir ' + latest + '/' + total + ', terbaik ' + best + '/' + total;
@@ -533,6 +537,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 credentials: 'same-origin',
                 body: JSON.stringify({ bookSlug: book, chapterPath: chapterPath, score: score, total: total })
             }).then(function(res) {
+                saveAnswered = true;
                 if (res.status === 401) { showSignInNote(); return null; }
                 if (!res.ok) return null;
                 return res.json();
@@ -545,9 +550,11 @@ document.addEventListener('DOMContentLoaded', function() {
 
         checkButton.addEventListener('click', function() {
             var correct = 0;
+            var answered = 0;
             items.forEach(function(item) {
                 var picked = -1;
                 item.inputs.forEach(function(input, j) { if (input.checked) picked = j; });
+                if (picked !== -1) answered++;
                 var right = picked === item.q.answer_index;
                 if (right) correct++;
                 item.fieldset.classList.remove('is-benar', 'is-salah');
@@ -562,7 +569,8 @@ document.addEventListener('DOMContentLoaded', function() {
             result.textContent = correct + ' dari ' + items.length + ' benar';
             // One save per attempt; Ulangi starts the next attempt.
             checkButton.disabled = true;
-            saveScore(correct, items.length);
+            result.focus();
+            if (answered > 0) saveScore(correct, items.length);
         });
 
         resetButton.addEventListener('click', function() {
@@ -581,6 +589,7 @@ document.addEventListener('DOMContentLoaded', function() {
         fetch('/api/quiz?bookSlug=' + encodeURIComponent(book), { credentials: 'same-origin' })
             .then(function(res) { return res.ok ? res.json() : null; })
             .then(function(body) {
+                if (saveAnswered) return;
                 var rows = body && Array.isArray(body.scores) ? body.scores : [];
                 for (var i = 0; i < rows.length; i++) {
                     if (rows[i].chapter_path === chapterPath) {

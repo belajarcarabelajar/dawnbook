@@ -87,6 +87,10 @@ class FakeNode {
     (this.listeners[type] ||= []).push(fn);
   }
   removeEventListener() {}
+  focus() {
+    const doc = (global as any).document;
+    if (doc) doc.activeElement = this;
+  }
   click() {
     if (this.disabled) return;
     const e = { type: "click", target: this, preventDefault() {} };
@@ -172,7 +176,7 @@ describe("Shared script chapter quiz", () => {
     delete (global as any).sessionStorage;
   });
 
-  function setup(opts: { withBlock?: boolean; get?: Route; post?: Route } = {}) {
+  function setup(opts: { withBlock?: boolean; get?: Route; post?: Route; getGate?: Promise<void> } = {}) {
     const withBlock = opts.withBlock ?? true;
     const body = new FakeNode("body");
     const main = body.appendChild(new FakeNode("main"));
@@ -198,7 +202,9 @@ describe("Shared script chapter quiz", () => {
       const url = String(input);
       calls.push({ url, init });
       if (url.startsWith("/api/quiz")) {
-        const route = init?.method === "POST" ? postRoute : getRoute;
+        const isPost = init?.method === "POST";
+        const route = isPost ? postRoute : getRoute;
+        if (!isPost && opts.getGate) await opts.getGate;
         return new Response(JSON.stringify(route.body), {
           status: route.status,
           headers: { "Content-Type": "application/json" },
@@ -213,6 +219,7 @@ describe("Shared script chapter quiz", () => {
     const storage = new Map<string, string>();
     const mockDoc: any = {
       readyState: "complete",
+      activeElement: null,
       referrer: "",
       head,
       body,
@@ -403,6 +410,49 @@ describe("Shared script chapter quiz", () => {
     }
     expect(section!.querySelector(".dawnbook-kuis-hasil")!.textContent).toBe("");
     expect(button(section!, "Periksa jawaban").disabled).toBe(false);
+  });
+
+  test("checking with no answer selected still grades but does not POST /api/quiz", async () => {
+    const { section, calls } = await run({
+      get: { status: 200, body: { scores: [] } },
+      post: { status: 200, body: { latest_score: 0, best_score: 3, total: 3 } },
+    });
+    button(section!, "Periksa jawaban").click();
+    await flush();
+    expect(section!.querySelector(".dawnbook-kuis-hasil")!.textContent).toBe("0 dari 3 benar");
+    expect(quizCalls(calls).filter((c) => c.init?.method === "POST").length).toBe(0);
+  });
+
+  test("checking moves keyboard focus to the result paragraph", async () => {
+    const { section } = await run();
+    choose(section!, 0, 1);
+    button(section!, "Periksa jawaban").click();
+    await flush();
+    const result = section!.querySelector(".dawnbook-kuis-hasil")!;
+    expect(result.getAttribute("tabindex")).toBe("-1");
+    expect((global as any).document.activeElement).toBe(result);
+  });
+
+  test("a load GET that answers after the save POST does not overwrite the saved line", async () => {
+    let releaseGet!: () => void;
+    const getGate = new Promise<void>((r) => { releaseGet = r; });
+    const { section } = await run({
+      getGate,
+      get: {
+        status: 200,
+        body: { scores: [{ book_slug: BOOK, chapter_path: CHAPTER_PATH, latest_score: 1, best_score: 1, total: 3, updated_at: "2026-12-09 10:00:00" }] },
+      },
+      post: { status: 200, body: { latest_score: 2, best_score: 2, total: 3 } },
+    });
+    choose(section!, 0, 1);
+    choose(section!, 1, 2);
+    button(section!, "Periksa jawaban").click();
+    await flush();
+    const saved = section!.querySelector(".dawnbook-kuis-tersimpan")!;
+    expect(saved.textContent).toBe("Skor terakhir 2/3, terbaik 2/3");
+    releaseGet();
+    await flush();
+    expect(saved.textContent).toBe("Skor terakhir 2/3, terbaik 2/3");
   });
 
   test("a page without a quiz block renders nothing and never calls /api/quiz", async () => {
