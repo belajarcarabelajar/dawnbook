@@ -40,11 +40,11 @@ Mischel sempat melayangkan kritik pada gagasan *trait theory* (teori sifat) klas
 1. **Sistem Stabil Unit Kognitif-Afektif:** Tubuh kepribadian diibaratkan sebagai jaringan hidup dari gabungan aneka unit kognitif-afektif. Aspek-aspek fisiologis yang membaur dengan dimensi psikologis ini memungkinkan terjadinya relasi yang ajek antara manusia dengan lingkungannya.
 2. **Konteks Spesifik:** Reaksi yang gonta-ganti pada berbagai ruang situasi punya keteraturan. Gerakan bervariasi itu merujuk pada rentetan pola reaksi tetap milik masing-masing orang.
 3. **Cognitive-Affective Units (CAU):** Proses manusia dalam mengolah informasi dari dunia luar ditata oleh lima cabang CAU berikut:
-  - **Encoding Strategies:** Format dan filter kognitif sewaktu menjabarkan citra diri, figur lain, beserta pemicu eksternal yang lalu lalang.
-  - **Competencies and Self-Regulatory Strategies:** Melibatkan volume kapasitas intelijensi, skema citra personal, parameter pencapaian personal, dan rancangan sistem mitigasi atas perbuatannya sendiri.
-  - **Expectancies and Beliefs:** Kalkulasi mengenai besaran peluang imbalan atau hukuman setelah dilakukannya suatu tindakan sosial.
-  - **Goals and Values:** Rumpun nilai utama dan garis akhir dari sasaran hidup yang mengikat keputusan-keputusan kecil agar tidak tercerai-berai.
-  - **Affective Responses:** Reaksi jasmani yang menyertai perasaan atau emosi. Elemen afeksi ini bekerja saling tindih bersama target sasaran maupun nilai-nilai pedoman untuk mengeksekusi suatu perilaku.
+   - **Encoding Strategies:** Format dan filter kognitif sewaktu menjabarkan citra diri, figur lain, beserta pemicu eksternal yang lalu lalang.
+   - **Competencies and Self-Regulatory Strategies:** Melibatkan volume kapasitas intelijensi, skema citra personal, parameter pencapaian personal, dan rancangan sistem mitigasi atas perbuatannya sendiri.
+   - **Expectancies and Beliefs:** Kalkulasi mengenai besaran peluang imbalan atau hukuman setelah dilakukannya suatu tindakan sosial.
+   - **Goals and Values:** Rumpun nilai utama dan garis akhir dari sasaran hidup yang mengikat keputusan-keputusan kecil agar tidak tercerai-berai.
+   - **Affective Responses:** Reaksi jasmani yang menyertai perasaan atau emosi. Elemen afeksi ini bekerja saling tindih bersama target sasaran maupun nilai-nilai pedoman untuk mengeksekusi suatu perilaku.
 
 **"If...Then..." Signatures of Personality:**
 
