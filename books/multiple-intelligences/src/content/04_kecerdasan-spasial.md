@@ -70,4 +70,4 @@ Bayangkan seorang peneliti terjebak di hutan lebat tanpa bantuan sistem navigasi
 
 ## 7\. Mengasah Kapasitas Spasial
 
-Kecerdasan Spasial menunjukkan bahwa kemampuan kognitif memiliki dimensi bentuk dan ruang. Kemampuan ini bisa diubah dan lebih mirip dengan otot. Semakin sering kamu membayangkan objek dari berbagai sudut, merotasi susunan furnitur kamar di dalam bayangan, atau menumpahkan ide ke dalam sketsa, semakin terlatih pula kapasitas spasialmu.
+Kecerdasan Spasial menunjukkan bahwa kemampuan kognitif memiliki dimensi bentuk dan ruang. Kemampuan ini bisa diubah dan mirip dengan otot yang dapat dilatih. Semakin sering kamu membayangkan objek dari berbagai sudut, merotasi susunan furnitur kamar di dalam bayangan, atau menumpahkan ide ke dalam sketsa, semakin terlatih pula kapasitas spasialmu.

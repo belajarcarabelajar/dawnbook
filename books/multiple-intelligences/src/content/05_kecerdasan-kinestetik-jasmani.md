@@ -52,7 +52,7 @@ Di ranah seni pertunjukan, aktor fisik dan pemain pantomim mengeksploitasi kontr
 
 Meningkatkan kecerdasan fisik bisa dilakukan lewat latihan pembongkaran pola gerakan atau teknik *mirroring*.
 
-Mulai dari observasi sederhana, misalnya saat kamu memperhatikan cara tuangan susu seorang barista saat membuat pola *latte art*. Setelah itu, cobalah memvisualisasikan bagaimana otot-otot lengan dan pergelangan tangan kamu bergerak mengikuti lintasan tuangan tersebut. 
+Mulai dari observasi sederhana, misalnya saat kamu memperhatikan cara seorang barista menuang susu saat membuat pola *latte art*. Setelah itu, cobalah memvisualisasikan bagaimana otot-otot lengan dan pergelangan tangan kamu bergerak mengikuti lintasan tuangan tersebut. 
 
 Sebagai langkah awal, eksekusi gerakan imajiner itu dengan sangat lambat (sekitar 10% dari kecepatan normal) sambil memastikan transisi sendi terasa mulus. Kecepatan ini bisa dinaikkan sedikit demi sedikit seiring terbangunnya ingatan otot di tangan kamu.
 
