@@ -79,7 +79,7 @@ $$
 T - (W_w + W_k) \geq W_i
 $$
 
-Jika hasilnya negatif, berarti kamu sedang mengalami **defisit waktu** yang akan berujung pada stres kronis.
+Jika pertidaksamaan di atas tidak terpenuhi, berarti kamu sedang mengalami **defisit waktu** yang akan berujung pada stres kronis.
 
 **Tugas Kamu:**
 
