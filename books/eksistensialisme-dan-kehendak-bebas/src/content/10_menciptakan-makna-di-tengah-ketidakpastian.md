@@ -17,7 +17,7 @@ Keberadaan manusia dapat dianalogikan dengan mendirikan struktur di tepi pantai 
 Penciptaan makna adalah praksis keterlibatan aktif (*engagement*). Formulasi pembentukan proyek eksistensial bertumpu pada tiga tahapan konseptual:
 
 #### a. Audit Nilai Otentik
-Mendekonstruksi tujuan-tujuan palsu (*mauvaise foi*) yang diadopsi dari konformitas sosial, ekspektasi keluarga, atau hegemoni budaya populer.
+Mendekonstruksi tujuan-tujuan yang diadopsi dari konformitas sosial, ekspektasi keluarga, atau hegemoni budaya populer, yang kerap menjadi bentuk iktikad buruk (*mauvaise foi*).
 
 #### b. Pemodelan Logika Pembentukan Makna
 Secara teoretis, artikulasi kebermaknaan hidup merupakan fungsi dari integrasi nilai otonom dan realisasi praksis yang dipadukan dengan penerimaan atas kontingensi realitas:

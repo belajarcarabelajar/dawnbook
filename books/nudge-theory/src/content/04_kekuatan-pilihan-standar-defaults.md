@@ -69,7 +69,7 @@ Kotak yang tercentang sejak awal mengubah "biaya kognitif" pengguna. Untuk menol
 
 Penerapan pilihan standar ini banyak dijumpai dalam berbagai skenario praktis:
 
-- **Keuangan (Tabungan Pensiun):** Banyak perusahaan menerapkan sistem pendaftaran otomatis (*automatic enrollment*). Karyawan langsung menyisihkan $3\text{\%}$ gaji ke dana pensiun, kecuali jika mereka menyatakan keberatan secara aktif. Hasilnya, akumulasi dana pensiun pekerja meningkat pesat.
+- **Keuangan (Tabungan Pensiun):** Banyak perusahaan menerapkan sistem pendaftaran otomatis (*automatic enrollment*). Karyawan langsung menyisihkan $3\text{\%}$ gaji ke dana pensiun, kecuali jika mereka menyatakan keberatan secara aktif. Hasilnya, tingkat partisipasi karyawan dalam program pensiun jauh lebih tinggi.
 - **Pelestarian Lingkungan (Cetak Dua Sisi):** Sebuah universitas mengubah pengaturan bawaan printer kampusnya dari cetak satu sisi menjadi cetak bolak-balik (*duplex*). Tanpa melarang pencetakan satu sisi, langkah sederhana ini berhasil menghemat penggunaan kertas hingga jutaan lembar per tahun.
 - **E-commerce (Metode Pembayaran):** Menyimpan kartu kredit yang terakhir digunakan sebagai pilihan utama saat pembayaran (*checkout*) terbukti mempercepat proses transaksi sekaligus mendongkrak angka konversi penjualan.
 

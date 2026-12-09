@@ -61,7 +61,7 @@ Mekanisme ini bekerja ketika tubuh mengalami gangguan eksternal yang tidak terdu
 Mekanisme ini bekerja saat tubuh hendak menginisiasi suatu gerakan volunter terencana.
 
 - *Contoh:* Seseorang bersiap mengangkat beban berat di depannya.
-- *Proses:* Sistem saraf pusat telah menginstruksikan jalur vestibulo-spinal untuk meningkatkan tonus otot betis dan punggung *sebelum* tangan mulai mengangkat beban, sehingga titik berat tubuh tidak terlempar ke depan.
+- *Proses:* Sistem saraf pusat telah menginstruksikan jalur retikulospinal untuk meningkatkan tonus otot betis dan punggung *sebelum* tangan mulai mengangkat beban, sehingga titik berat tubuh tidak terlempar ke depan.
 
 ### 5. Aplikasi Dunia Nyata dan Skenario Klinis
 

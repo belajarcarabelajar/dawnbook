@@ -49,7 +49,7 @@ Di bagian paling depan tempurung kepala manusia terdapat **Prefrontal Cortex (PF
 
 ### Bagaimana Komunikasi Antarstruktur Terjadi?
 
-Komunikasi antarstruktur saraf ini berlangsung melalui sinapsis (titik pertemuan antarsel saraf) dengan memanfaatkan neurotransmiter dopamin. Secara konseptual, dinamika motivasi dapat digambarkan melalui persamaan berikut:
+Komunikasi antarstruktur saraf ini berlangsung melalui sinapsis (titik pertemuan antarsel saraf) dengan memanfaatkan neurotransmiter, salah satunya dopamin. Secara konseptual, dinamika motivasi dapat digambarkan melalui persamaan berikut:
 
 <div>
 $$

@@ -42,7 +42,7 @@ Dunia telah banyak berubah sejak 1983. Teori Kecerdasan Majemuk memiliki peran d
 
 ### A. Neurodiversity (Keanekaragaman Saraf)
 
-Teori MI menjadi fondasi bagi gerakan inklusi. Fokusnya beralih pada bagaimana otak yang berbeda, termasuk individu dengan autisme atau ADHD, memiliki profil kecerdasan unik yang dapat berkontribusi pada masyarakat.
+Teori MI sejalan dengan semangat gerakan inklusi. Fokusnya beralih pada bagaimana otak yang berbeda, termasuk individu dengan autisme atau ADHD, memiliki profil kecerdasan unik yang dapat berkontribusi pada masyarakat.
 
 ### B. Kecerdasan Majemuk dan Kecerdasan Buatan (AI)
 

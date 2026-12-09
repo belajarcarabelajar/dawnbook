@@ -19,7 +19,7 @@ Dalam artikelnya tahun 2001, Fredrickson menyimpulkan bahwa emosi positif layak 
 
 ## 2. Meluaskan (Broaden)
 
-Bayangkan pikiranmu seperti sebuah **senter**. Saat stres melanda (emosi negatif), sorot lampu senter tersebut menyempit dan hanya menyoroti satu masalah secara tajam. Namun, begitu kamu merasakan emosi positif, sorot lampu itu melebar menjadi **lampu taman (floodlight)** yang menerangi area sekeliling dengan lebih luas.
+Bayangkan pikiranmu seperti sebuah **senter**. Saat stres melanda (emosi negatif), sorot lampu senter tersebut menyempit dan hanya menyoroti satu masalah secara tajam. Namun, begitu kamu merasakan emosi positif, sorot lampu itu melebar menjadi **lampu sorot lebar (floodlight)** yang menerangi area sekeliling dengan lebih luas.
 
 ### Bagaimana Emosi Positif Meluaskan Kesadaran?
 

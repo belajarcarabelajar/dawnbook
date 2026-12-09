@@ -97,7 +97,7 @@ Penerapan prinsip-prinsip di atas diintegrasikan dalam simulasi komando evakuasi
 
 ### 7. Model Matematis Kejelasan Informasi Krisis
 
-Efektivitas transmisi instruksi dalam situasi darurat dapat diformulasikan ke dalam model matematis kejelasan informasi (*Clarity Index*):
+Efektivitas transmisi instruksi dalam situasi darurat dapat diilustrasikan secara konseptual lewat model sederhana kejelasan informasi (*Clarity Index*):
 
 <div>
 $$

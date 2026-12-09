@@ -74,7 +74,7 @@ Hal ini sejalan dengan cara relief Karmawibhangga bercerita, yaitu satu panel se
 
 Hukum Karma adalah bahan bakar dari roda **Samsara** (siklus kelahiran dan kematian yang berulang). Selama seseorang masih memiliki niat yang didasari oleh ego atau keinginan, benih Karma akan terus tercipta, yang menyebabkan ia terus terlahir kembali di berbagai alam kehidupan.
 
-Sang Buddha merangkum hukum ini dengan perumpamaan benih dalam *Samyutta Nikaya* (jilid I, hlm. 227), yang dikutip Sayadaw U Thittila dalam *What Kamma Is* (1996):
+Hukum ini diperumpamakan dengan benih dalam *Samyutta Nikaya* (jilid I, hlm. 227):
 
 > "Sesuai dengan benih yang ditabur, demikianlah buah yang kamu tuai darinya. Pelaku kebaikan menuai kebaikan, pelaku kejahatan menuai kejahatan. Benih telah ditabur, dan kamu akan merasakan buahnya."
 

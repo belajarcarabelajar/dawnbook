@@ -18,7 +18,7 @@ Kurva itu juga melengkung, artinya dua perubahan yang besarnya sama tidak selalu
 
 ### Efek kepastian
 
-Temuan kedua dari makalah 1979 itu diberi nama **certainty effect**, efek kepastian. Intinya bisa dirangkum dalam satu kalimat. Manusia memberi bobot terlalu kecil pada hasil yang kejadiannya hanya mungkin, dibandingkan pada hasil yang diperoleh dengan pasti. Hasil berpeluang 90 persen dihargai kurang dari sembilan puluh persen nilainya, sementara kepastian 100 persen terasa jauh lebih berharga daripada nilai sebenarnya.
+Temuan kedua dari makalah 1979 itu diberi nama **certainty effect**, efek kepastian. Intinya bisa dirangkum dalam satu kalimat. Manusia memberi bobot terlalu kecil pada hasil yang kejadiannya hanya mungkin, dibandingkan pada hasil yang diperoleh dengan pasti. Hasil berpeluang 90 persen dihargai kurang dari sembilan puluh persen nilainya, sementara hasil yang pasti terasa jauh lebih berharga daripada hasil yang hanya mungkin terjadi.
 
 Efek kepastian mendorong dua kebiasaan yang tampak bertolak belakang padahal berakar pada satu pohon. Ketika hasilnya keuntungan, kita menjadi penghindar risiko. Kamu lebih memilih mengambil Rp800.000 yang pasti daripada peluang 50 persen membawa pulang Rp2 juta, meskipun hitungan peluang menyodorkan harapan yang lebih besar. Kepastian bekerja seperti magnet yang menyeret keputusanmu ke arahnya tanpa banyak bertanya.
 
@@ -38,7 +38,7 @@ Seberapa curam lereng kerugian itu? Tahun 1992, Tversky dan Kahneman menerbitkan
 
 Artinya, kerugian harus diganjar keuntungan kira-kira dua kali lipat besarnya agar rasa sakitnya bisa dilunasi oleh rasa senang. Rugi Rp500.000 tidak bisa ditutup oleh untung Rp500.000 di atas kertas perasaan; butuh sekitar dua kali lipatnya supaya neraca emosimu kembali nol.
 
-Di sini perlu kejujuran ilmiah. Riset modern yang mengulang pengukuran dan merangkum banyak studi cenderung menemukan angka yang lebih rendah, sekitar 1,5. Mungkin kita tidak sepeka dua kali lipat yang dulu dihitung, mungkin hanya sepeka satu setengah kali. Tetapi perbedaan besarnya tidak menyentuh arah kesimpulannya. Lereng kerugian umumnya lebih curam, dan kerugian umumnya terasa lebih berat daripada keuntungan yang setara.
+Di sini perlu kejujuran ilmiah. Riset modern yang mengulang pengukuran dan merangkum banyak studi menemukan rata-rata sekitar 1,96, mendekati dua kali lipat yang dulu dihitung. Arah kesimpulannya tidak berubah. Lereng kerugian umumnya lebih curam, dan kerugian umumnya terasa lebih berat daripada keuntungan yang setara.
 
 ### Langkah menghadapi rasa takut rugi
 
@@ -46,7 +46,7 @@ Pengetahuan bahwa kepalamu memakai timbangan yang miring bisa kamu pakai sebagai
 
 ## Kesimpulan Bab
 
-- Fungsi nilai Kahneman dan Tversky (1979) lebih curam di sisi kerugian daripada di sisi keuntungan; Tversky dan Kahneman (1992) mengestimasi koefisiennya 2,25, riset modern cenderung menemukan sekitar 1,5, dan arahnya sama.
+- Fungsi nilai Kahneman dan Tversky (1979) lebih curam di sisi kerugian daripada di sisi keuntungan; Tversky dan Kahneman (1992) mengestimasi koefisiennya 2,25, riset modern menemukan rata-rata sekitar 1,96, dan arahnya sama.
 - Kepastian bekerja sebagai magnet. Orang berhati-hati di wilayah untung dan berani berjudi di wilayah rugi, meskipun angkanya identik.
 - Saat kata "rugi" muncul, perlambat diri, jaga kedua sisi magnet kepastian, dan timbang keputusan dalam gambaran kekayaan total.
 

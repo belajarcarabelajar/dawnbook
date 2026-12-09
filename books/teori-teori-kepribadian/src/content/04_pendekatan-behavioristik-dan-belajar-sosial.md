@@ -4,7 +4,7 @@ Pendekatan behavioristik dan belajar sosial menawarkan perspektif tentang bagaim
 
 ### 1. *Classical Behaviorism*
 
-Behaviorisme berpendapat bahwa perilaku dapat dipahami sepenuhnya melalui studi tentang hubungan antara stimulus dan respons, tanpa perlu merujuk pada proses mental internal. Dua tokoh utama dalam aliran ini adalah Ivan Pavlov dan B.F. Skinner.
+Behaviorisme berpendapat bahwa perilaku dapat dipahami sepenuhnya melalui studi tentang hubungan antara stimulus dan respons, tanpa perlu merujuk pada proses mental internal. Aliran ini didirikan oleh John B. Watson, dan dua tokoh penting lainnya yang sering dikaitkan dengannya adalah Ivan Pavlov dan B.F. Skinner.
 
 #### 1.1. *Classical Conditioning* (Ivan Pavlov)
 
@@ -43,7 +43,7 @@ Bagi Skinner, kepribadian adalah kumpulan pola perilaku yang telah diperkuat dar
 
 Albert Bandura memperluas behaviorisme dengan memperkenalkan dimensi kognitif dan sosial. *Social Learning Theory* (yang kemudian disebut *Social Cognitive Theory*) menekankan bahwa pembelajaran terjadi melalui pengondisian langsung, pengamatan terhadap orang lain, serta proses berpikir internal.
 
-> "Pembelajaran akan menjadi sangat melelahkan, belum lagi berbahaya, jika orang harus mengandalkan tindakan mereka sendiri untuk menginformasikan mereka tentang apa yang harus dilakukan." - Albert Bandura
+> "Pembelajaran akan menjadi sangat melelahkan, belum lagi berbahaya, jika orang harus semata-mata mengandalkan akibat dari tindakan mereka sendiri untuk mengetahui apa yang harus dilakukan." - Albert Bandura
 
 #### 2.1. *Observational Learning* (*Modeling*)
 
@@ -55,7 +55,7 @@ Terdapat empat tahapan dalam *observational learning*:
 3. ***Reproduction*:** Kita membutuhkan keterampilan fisik dan kemampuan untuk meniru perilaku tersebut.
 4. ***Motivation*:** Kita harus memiliki keinginan untuk melakukan perilaku, yang bisa didorong oleh melihat orang lain diberi penghargaan (*vicarious reinforcement*) atau mendapat kepuasan secara internal.
 
-Dalam eksperimen "Bobo Doll", anak-anak yang melihat orang dewasa memukul boneka secara agresif cenderung meniru perilaku tersebut saat dibiarkan bermain sendiri. Sebaliknya, anak-anak yang melihat model yang bersikap baik tidak menunjukkan perilaku kekerasan. Hal ini menegaskan kuatnya peran model dalam membentuk tindakan kita.
+Dalam eksperimen "Bobo Doll", anak-anak yang melihat orang dewasa memukul boneka secara agresif cenderung meniru perilaku tersebut saat dibiarkan bermain sendiri. Sebaliknya, anak-anak yang melihat model yang bersikap baik cenderung menunjukkan lebih sedikit perilaku kekerasan. Hal ini menegaskan kuatnya peran model dalam membentuk tindakan kita.
 
 #### 2.2. *Self-Efficacy*
 

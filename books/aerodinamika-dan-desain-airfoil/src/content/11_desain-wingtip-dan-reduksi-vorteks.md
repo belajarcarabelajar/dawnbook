@@ -68,7 +68,7 @@ Melalui penambahan winglet, nilai penyebut $\pi \cdot \text{AR} \cdot e$ meningk
 **Manfaat Kuantitatif pada Pesawat Terbang:**
 
 - Penurunan total gaya hambat (*total drag*) jelajah berkisar antara $3\text{\%}$ hingga $5\text{\%}$.
-- Penghematan konsumsi bahan bakar hingga ratusan ribu liter per armada per tahun.
+- Penghematan konsumsi bahan bakar yang dapat mencapai ratusan ribu liter per tahun.
 - Peningkatan gradien tanjak (*climb gradient*) dan perluasan jangkauan jelajah (*payload-range capability*).
 
 ### 4. Kompromi Rekayasa Struktural dan Aerodinamika

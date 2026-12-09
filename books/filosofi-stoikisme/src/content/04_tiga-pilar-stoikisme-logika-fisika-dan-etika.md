@@ -35,7 +35,7 @@ Ini adalah kemampuan rasional manusia untuk mengevaluasi kesan. Kita belajar mem
 
 ## 2\. Fisika
 
-Bagi Stoik, **Fisika** adalah studi tentang *Physis* (Alam), dan gravitasi atau atom hanya sebagian darinya. Ini adalah upaya untuk memahami struktur alam semesta dan posisi manusia di dalamnya.
+Bagi Stoik, **Fisika** adalah studi tentang *Physis* (Alam), dan gravitasi hanya sebagian darinya. Ini adalah upaya untuk memahami struktur alam semesta dan posisi manusia di dalamnya.
 
 ### Logos
 

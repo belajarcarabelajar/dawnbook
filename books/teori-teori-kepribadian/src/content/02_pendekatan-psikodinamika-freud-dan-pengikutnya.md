@@ -72,7 +72,7 @@ Berangkat dari kelompok awal Freud, Alfred Adler (1870-1937) juga mengambil arah
 
 **Style of Life & Social Interest:** Rutinitas dan cara kita mengamankan tujuan tersebut akan membentuk gaya hidup. Namun, ambisi ini juga diseimbangkan dengan *Social interest* (*Gemeinschaftsgefühl*). Semakin kuat minat seseorang untuk hidup terhubung dan memikirkan kemaslahatan bersama, semakin sehat mental orang tersebut.
 
-**Birth Order:** Posisi kelahiran anak sering disoroti oleh Adler. Anak sulung cenderung mengambil beban tanggung jawab tinggi tapi gampang merasa tersingkir, anak tengah sering terjebak dalam rasa kompetisi karena terhimpit di tengah, anak bungsu terbiasa menjadi pusat perhatian dan bebas berkreasi, sementara anak tunggal lekat dengan perfeksionisme.
+**Birth Order:** Posisi kelahiran anak sering disoroti oleh Adler. Anak sulung cenderung mengambil beban tanggung jawab tinggi tapi gampang merasa tersingkir, anak tengah sering terjebak dalam rasa kompetisi karena terhimpit di tengah, anak bungsu terbiasa menjadi pusat perhatian dan bebas berkreasi, sementara anak tunggal cenderung dimanja karena menerima seluruh perhatian orang tua.
 
 ### Teori Psikososial Erik Erikson
 

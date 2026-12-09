@@ -29,7 +29,7 @@ Ketika seorang bayi menangis karena lapar, takut, atau sekadar ingin dipeluk, or
 2. **Menafsirkan (Interpret):** Memahami apakah tangisan itu berarti lapar, popok basah, atau rasa bosan.
 3. **Merespons (Respond):** Memberikan bantuan dengan tepat waktu dan penuh kasih sayang.
 
-**Penting:** Orang tua yang membangun kelekatan aman tidak harus "sempurna" setiap saat. Penelitian menunjukkan bahwa pengasuh hanya perlu selaras (attuned) sekitar 30-40% dari seluruh waktu interaksi, asalkan mereka mampu melakukan reparasi (perbaikan hubungan) saat terjadi miskomunikasi.
+**Penting:** Orang tua yang membangun kelekatan aman tidak harus "sempurna" setiap saat. Penelitian menunjukkan bahwa pengasuh tidak perlu selaras (attuned) sepanjang waktu interaksi, asalkan mereka mampu melakukan reparasi (perbaikan hubungan) saat terjadi miskomunikasi.
 
 Mungkin kamu ingat momen di masa kecil ketika kamu merasa didengar dan dimengerti oleh orang tua saat sedang sedih. Momen hangat seperti itulah yang menyusun fondasi kelekatan aman.
 

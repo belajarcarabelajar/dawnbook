@@ -32,7 +32,7 @@ Ada dua fungsi di sini, *monitoring* kontinu dan *forecasting* prediktif. Monito
 
 Karakteristik layanan yang kuat:
 
-* **Akurasi dan kecepatan**. BMKG menargetkan peringatan gempa kurang dari 5 menit. Keterlambatan 10 menit bisa menghapus waktu evakuasi di dekat pantai.
+* **Akurasi dan kecepatan**. BMKG menargetkan informasi gempa dan peringatan dini tsunami terbit kurang dari 5 menit setelah gempa. Keterlambatan 10 menit bisa menghapus waktu evakuasi di dekat pantai.
 * **Ambang kuantitatif**. Status *waspada* ke *siaga* harus berdasar angka jelas, misalnya curah hujan \\( 100 \text{ mm} \\) dalam 3 jam atau kenaikan muka air \\( 50 \text{ cm} \\) per jam.
 * **Redundansi**. Satu sensor mati tidak boleh membuat sistem buta.
 * **Validasi silang** untuk menekan *false alarm*.
@@ -50,7 +50,7 @@ Elemen kunci:
 * **Bahasa dan format lokal**. Gunakan bahasa daerah dan simbol visual untuk wilayah literasi terbatas.
 * **Kepercayaan sumber**. Warga lebih patuh pada kepala desa atau relawan yang dikenal.
 
-Di Filipina, peringatan siklon dari PAGASA disederhanakan menjadi kode warna per dusun dan disebar via radio. Model serupa ada di lereng Merapi, tempat HT dan kentongan menjadi cadangan saat listrik padam. Ukur keberhasilan dari *waktu tiba pesan* dan *persentase warga yang tahu tindakan yang harus dilakukan*. Jumlah SMS terkirim belum menunjukkan hal itu.
+Di Filipina, peringatan siklon dari PAGASA disederhanakan menjadi sinyal angin bernomor yang umumnya berlaku per provinsi dan disebar via radio. Model serupa ada di lereng Merapi, tempat HT dan kentongan menjadi cadangan saat listrik padam. Ukur keberhasilan dari *waktu tiba pesan* dan *persentase warga yang tahu tindakan yang harus dilakukan*. Jumlah SMS terkirim belum menunjukkan hal itu.
 
 ### 4. Kapasitas Respons (*Response Capability*)
 

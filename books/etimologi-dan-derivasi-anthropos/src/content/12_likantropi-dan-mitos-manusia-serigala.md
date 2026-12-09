@@ -32,7 +32,7 @@ Sajak dalam film *The Wolf Man* (1941) ditulis oleh penulis skenario Curt Siodma
 
 Makna kedua likantropi membawa kita keluar dari dongeng. Bagi penonton film, berubah menjadi serigala adalah tontonan yang selesai saat lampu bioskop menyala. Bagi sebagian kecil orang, perubahan itu terasa sedang terjadi pada tubuhnya sendiri.
 
-Likantropi klinis adalah delusi langka, yaitu keyakinan bahwa diri sedang berubah menjadi hewan. Tinjauan sistematis Guessoum dan rekan-rekannya (2021) mengumpulkan 43 kasus, dengan hewan berupa serigala atau anjing. Kasus-kasus itu berkaitan dengan skizofrenia, depresi psikotik, gangguan bipolar, dan psikosis lain, dan obat antipsikotik mungkin membantu. Di titik ini likantropi berpindah dari cerita seram ke ruang periksa psikiater. Kalau suatu hari kamu menemukan istilah ini dalam tulisan kedokteran, makna kedua inilah yang dimaksud.
+Likantropi klinis adalah delusi langka, yaitu keyakinan bahwa diri sedang berubah menjadi hewan. Tinjauan sistematis Guessoum dan rekan-rekannya (2021) mengumpulkan 43 kasus, dengan hewan antara lain serigala atau anjing. Kasus-kasus itu berkaitan dengan skizofrenia, depresi psikotik, gangguan bipolar, dan psikosis lain, dan obat antipsikotik mungkin membantu. Di titik ini likantropi berpindah dari cerita seram ke ruang periksa psikiater. Kalau suatu hari kamu menemukan istilah ini dalam tulisan kedokteran, makna kedua inilah yang dimaksud.
 
 ### Key Takeaways
 

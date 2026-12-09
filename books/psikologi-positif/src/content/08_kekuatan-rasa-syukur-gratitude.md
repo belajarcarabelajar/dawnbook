@@ -32,7 +32,7 @@ Saat kita mempraktikkan rasa syukur, otak melepaskan dua neurotransmiter utama:
 
 Dalam dunia neurosains, ada prinsip terkenal yang berbunyi *“Neurons that fire together, wire together”* (neuron yang aktif bersamaan akan saling terhubung). Ketika kita membiasakan otak mencari hal-hal yang patut dihargai, jalur saraf yang berkaitan dengan emosi positif ini akan semakin kuat.
 
-Secara matematis, hubungan antara frekuensi syukur $G$ dan tingkat kesejahteraan $W$ dapat digambarkan melalui fungsi akumulatif berikut:
+Sebagai ilustrasi sederhana, hubungan antara frekuensi syukur $G$ dan tingkat kesejahteraan $W$ dapat digambarkan melalui fungsi akumulatif berikut:
 
 <div>
 $$
@@ -40,7 +40,7 @@ W = \int_{t_0}^{t_1} f(G) \ dt
 $$
 </div>
 
-Persamaan ini menunjukkan bahwa semakin konsisten frekuensi syukur yang dipraktikkan dalam suatu rentang waktu, semakin tinggi pula akumulasi kebahagiaan mental yang dirasakan.
+Persamaan ini menggambarkan gagasan bahwa semakin konsisten frekuensi syukur yang dipraktikkan dalam suatu rentang waktu, semakin tinggi pula akumulasi kebahagiaan mental yang dirasakan.
 
 ### 3. Manfaat Ilmiah Rasa Syukur
 

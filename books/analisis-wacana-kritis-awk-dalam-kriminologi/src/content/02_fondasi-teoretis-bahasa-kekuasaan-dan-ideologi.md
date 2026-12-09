@@ -44,7 +44,7 @@ Pihak yang memiliki otoritas untuk mendefinisikan istilah-istilah ini memegang k
 
 ### 3. Hegemoni Antonio Gramsci sebagai Kekuasaan melalui Persetujuan
 
-Jika Foucault menekankan penyebaran kekuasaan melalui wacana dan pengetahuan, Antonio Gramsci memperkenalkan konsep **Hegemoni**. Hegemoni adalah cara kelas penguasa mempertahankan dominasi dan kontrol sosial melalui **persetujuan spontan** (*spontaneous consent*) dari masyarakat yang dikuasai, di samping alat pemaksa fisik (seperti polisi atau militer).
+Jika Foucault menekankan penyebaran kekuasaan melalui wacana dan pengetahuan, Antonio Gramsci mengembangkan konsep **Hegemoni**. Hegemoni adalah cara kelas penguasa mempertahankan dominasi dan kontrol sosial melalui **persetujuan spontan** (*spontaneous consent*) dari masyarakat yang dikuasai, di samping alat pemaksa fisik (seperti polisi atau militer).
 
 #### Mekanisme Hegemoni dalam Kriminologi
 

@@ -42,7 +42,7 @@ Bagaimana bagian-bagian wacana disusun. Struktur ini biasanya mengikuti alur **P
 
 Di sinilah detail bahasa berperan. Ini mencakup:
 
-1. **Semantik:** Pilihan kata yang memiliki muatan tertentu (misalnya menggunakan kata "hama" untuk menggambarkan pelaku kriminal kecil).
+1. **Stilistik:** Pilihan kata yang memiliki muatan tertentu (misalnya menggunakan kata "hama" untuk menggambarkan pelaku kriminal kecil).
 2. **Sintaksis:** Penggunaan kalimat aktif/pasif untuk menyembunyikan atau menonjolkan aktor.
 3. **Retoris:** Penggunaan metafora atau hiperbola (misalnya "Perang melawan kejahatan").
 

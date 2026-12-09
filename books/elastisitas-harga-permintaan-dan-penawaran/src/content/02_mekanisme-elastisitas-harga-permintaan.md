@@ -28,7 +28,7 @@ $$
 
 - Jika nilai mutlak hasil hitungnya **lebih besar dari 1**, artinya konsumen sangat sensitif (Elastis).
 - Jika nilai mutlak hasil hitungnya **lebih kecil dari 1**, artinya konsumen kurang sensitif (Inelastis).
-Sebagai gambaran, perusahaan teknologi seperti Apple dapat menaikkan harga iPhone setiap tahun tanpa kehilangan mayoritas pembelinya karena persepsi merek yang kuat membuat permintaannya cenderung inelastis.
+Sebagai gambaran, perusahaan teknologi seperti Apple dapat menaikkan harga iPhone tanpa kehilangan mayoritas pembelinya karena persepsi merek yang kuat membuat permintaannya cenderung inelastis.
 ## Kenaikan Harga BBM
 Mari kita lihat bagaimana mekanisme ini bekerja dalam praktik nyata melalui skenario berikut:
 **Konteks:** Pemerintah mengumumkan kenaikan harga BBM (Bensin) sebesar 30%.

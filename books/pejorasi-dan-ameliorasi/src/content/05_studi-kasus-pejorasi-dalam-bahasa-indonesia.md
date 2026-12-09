@@ -35,7 +35,7 @@ Kata **"gerombolan"** memperlihatkan bagaimana peristiwa sejarah politik dapat m
 
 #### Asal-Usul dan Makna Asli
 
-Akar kata leksikon ini adalah *gerombol*, yang bermakna berkumpul atau berkelompok. Dalam struktur semantik aslinya, *gerombolan* adalah bentuk nominal yang menyatakan sekumpulan makhluk hidup yang berada dalam satu tempat.
+Akar kata leksikon ini adalah *gerombol*, yang berkaitan dengan makna berkumpul atau berkelompok. Dalam struktur semantik aslinya, *gerombolan* adalah bentuk nominal yang menyatakan sekumpulan makhluk hidup yang berada dalam satu tempat.
 
 * *Penggunaan klasik:* "Gerombolan pemuda itu sedang asyik bermain bola di lapangan." (Netral)
 

@@ -2,7 +2,7 @@
 
 Kutipan-kutipan bijak Stoik mudah ditemukan di Instagram, tetapi kutipan saja tidak cukup untuk memahami dari mana filsafat ini berasal. Kita harus kembali ke titik nol, ke sebuah kapal yang karam, seorang pedagang yang kehilangan segalanya, dan sebuah teras umum di jantung kota Athena.
 
-Stoikisme lahir di jalanan, jauh dari menara gading yang terisolasi. Ia diuji oleh kesulitan hidup yang nyata dan berevolusi selama lebih dari lima abad hingga menjadi kompas moral bagi budak maupun kaisar.
+Stoikisme lahir di jalanan, jauh dari menara gading yang terisolasi. Ia diuji oleh kesulitan hidup yang nyata dan berevolusi selama hampir lima abad hingga menjadi kompas moral bagi budak maupun kaisar.
 
 ## 1\. Zeno dari Citium
 

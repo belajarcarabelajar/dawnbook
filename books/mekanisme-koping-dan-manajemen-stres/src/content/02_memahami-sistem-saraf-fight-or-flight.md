@@ -1,6 +1,6 @@
 ## Memahami Sistem Saraf Fight or Flight
 
-Pernahkah kamu merasa jantung berdegup kencang, napas memburu, dan telapak tangan berkeringat saat harus berbicara di depan umum? Atau ketika hampir mengalami kecelakaan di jalan raya? Di balik rasa gugup itu bekerja sebuah mekanisme biologis yang telah menjaga nenek moyang kita tetap selamat selama ribuan tahun.
+Pernahkah kamu merasa jantung berdegup kencang, napas memburu, dan telapak tangan berkeringat saat harus berbicara di depan umum? Atau ketika hampir mengalami kecelakaan di jalan raya? Di balik rasa gugup itu bekerja sebuah mekanisme biologis yang telah menjaga nenek moyang kita tetap selamat selama waktu yang sangat panjang.
 
 Reaksi itu diatur oleh **Sistem Saraf Otonom**, pusat kendali otomatis tubuh kamu.
 

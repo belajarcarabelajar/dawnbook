@@ -12,7 +12,7 @@ Pertanyaan pokoknya terdengar ringkas, yaitu apa yang tersimpan di balik sebuah 
 
 ### Empat Asal Nama Keluarga
 
-Nama keluarga belum lazim di Eropa sebelum Abad Pertengahan. Asal nama belakang bisa dipetakan ke dalam empat golongan, dan ilmu tentang sejarah dan asal-usul nama orang disebut onomastika.
+Nama keluarga belum lazim di Eropa sebelum Abad Pertengahan. Asal nama belakang bisa dipetakan ke dalam empat golongan, dan ilmu tentang sejarah dan asal-usul nama diri, termasuk nama orang, disebut onomastika.
 
 Sumber pertama adalah pekerjaan, seperti pada Miller, Smith, dan Taylor. Kata *smith* dalam bahasa Inggris berarti perajin logam, turunan dari bahasa Inggris Kuno *smiþ*. Baker menunjuk tukang roti, atau pemilik oven bersama.
 

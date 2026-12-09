@@ -86,7 +86,7 @@ Meskipun siklus hidrologi berlangsung terus-menerus, keberadaan air tidak terdis
 
 | Reservoir Air | Persentase dari Total Air Bumi |
 | --- | --- |
-| Samudra (Air Asin) | $97{,}5\text{\%}$ |
+| Air Asin (terutama samudra) | $97{,}5\text{\%}$ |
 | Gletser & Lapisan Es | $1{,}7\text{\%}$ |
 | Air Tanah | $0{,}7\text{\%}$ |
 | Sungai, Danau, & Atmosfer | $< 0{,}1\text{\%}$ |

@@ -28,7 +28,7 @@ Dalam statistik, kita sering melihat nilai signifikansi $p < 0.05$ untuk menentu
 
 ## 2. Kredibilitas Sumber dan Metode CRAAP
 
-Bagaimana kita tahu sebuah sumber bisa dipercaya? Salah satu kerangka kerja untuk menilainya adalah **CRAAP method** (dikembangkan oleh California State University).
+Bagaimana kita tahu sebuah sumber bisa dipercaya? Salah satu kerangka kerja untuk menilainya adalah **CRAAP method** (dikembangkan oleh pustakawan California State University, Chico).
 
 ### C - Currency
 

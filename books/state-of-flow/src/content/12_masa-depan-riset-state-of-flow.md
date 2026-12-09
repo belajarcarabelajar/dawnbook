@@ -22,7 +22,7 @@ Penggunaan **tDCS (transcranial Direct Current Stimulation)** atau **tACS (trans
 
 ### C. Wearables dan Biometrik Terintegrasi
 
-Di masa depan, jam tangan pintar atau cincin pintar akan memantau **Heart Rate Variability (HRV)** selain menghitung langkah kaki.
+Jam tangan pintar kini sudah memantau **Heart Rate Variability (HRV)** selain menghitung langkah kaki.
 
 - **Aplikasi:** Saat HRV kamu menunjukkan tingkat stres tertentu yang menghalangi *flow*, lampu ruangan atau musik di sekitar kamu akan berubah secara otomatis untuk menurunkan tingkat kecemasan (anxiety) dan membawa kamu kembali ke *Flow Channel*.
 

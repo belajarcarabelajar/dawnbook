@@ -59,7 +59,7 @@ Ketika molekul uap air mengembun menjadi cair di permukaan tetesan, energi panas
 2. **Penurunan Gradien Tekanan:** Kenaikan $e\_s$ memperkecil selisih tekanan uap ($e - e\_s$) antara udara sekitar dan permukaan tetesan.
 3. **Penyebab Pelambatan:** Akibat penurunan gradien tekanan tersebut, laju difusi molekul uap air melambat.
 
-*Apabila tetesan air tidak dapat membuang panas latennya ke udara sekitar dengan cepat, pertumbuhan tetesan akan terhenti karena suhunya menjadi terlalu hangat untuk menerima penambahan uap air.*
+*Apabila tetesan air tidak dapat membuang panas latennya ke udara sekitar dengan cepat, pertumbuhan tetesan akan melambat karena suhunya naik.*
 
 ---
 

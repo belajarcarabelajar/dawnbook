@@ -1,6 +1,6 @@
 ## Enam Elemen Desain Organisasi
 
-Menjelang tahun 1940-an, kebiasaan memecah satu pekerjaan menjadi tugas-tugas kecil yang dikerjakan orang berbeda sudah meluas di dunia manufaktur. Dua dekade kemudian, harga dari kebiasaan itu mulai terlihat. Pekerja yang seharian mengulang gerakan yang sama menjadi bosan dan tertekan, lebih sering absen, lalu memilih keluar. Kisah singkat itu menjadi pintu masuk yang baik, karena cara membagi kerja hanyalah satu dari beberapa pilihan yang membentuk sebuah organisasi.
+Pada tahun 1940-an, kebiasaan memecah satu pekerjaan menjadi tugas-tugas kecil yang dikerjakan orang berbeda sudah meluas di dunia manufaktur. Dua dekade kemudian, harga dari kebiasaan itu mulai terlihat. Pekerja yang seharian mengulang gerakan yang sama menjadi bosan dan tertekan, lebih sering absen, lalu memilih keluar. Kisah singkat itu menjadi pintu masuk yang baik, karena cara membagi kerja hanyalah satu dari beberapa pilihan yang membentuk sebuah organisasi.
 
 Struktur organisasi lazim diuraikan lewat enam elemen, yaitu spesialisasi kerja, departementalisasi, rantai komando, rentang kendali, sentralisasi dan desentralisasi, serta formalisasi. Masing-masing bisa kamu bayangkan sebagai tombol pengatur. Posisi keenam tombol itu bersama-sama memberi sebuah organisasi wataknya.
 

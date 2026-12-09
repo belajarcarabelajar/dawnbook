@@ -82,4 +82,4 @@ Beberapa latihan yang bisa kamu coba:
 
 > **Pesan Memorable:** Atensi adalah alat bedah bagi otak kamu. Semakin tajam atensinya, semakin presisi perubahan saraf yang dihasilkan.
 
-*Refleksi: Kapan terakhir kali kamu merasakan "flow", yaitu saat waktu seakan berhenti karena kamu fokus penuh? Itulah saat neuroplastisitas bekerja pada kecepatan maksimalnya.*
+*Refleksi: Kapan terakhir kali kamu merasakan "flow", yaitu saat waktu seakan berhenti karena kamu fokus penuh? Itulah saat neuroplastisitas diduga bekerja dengan sangat aktif.*

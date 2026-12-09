@@ -21,7 +21,7 @@ Bayangkan kamu masuk ke sebuah restoran.
 
 **General Data Protection Regulation (GDPR)** adalah peraturan privasi paling ketat di dunia yang diterapkan oleh Uni Eropa sejak Mei 2018. Meskipun ini aturan Eropa, dampaknya bersifat global karena berlaku bagi perusahaan mana pun yang melayani orang di Uni Eropa.
 
-### Prinsip Utama GDPR dalam Periklanan
+### Prinsip dan Hak Utama GDPR dalam Periklanan
 
 1. **Lawfulness, Fairness, and Transparency:** Pengolahan data harus memiliki dasar hukum yang jelas dan transparan kepada pengguna.
 2. **Purpose Limitation:** Jika data dikumpulkan untuk pengiriman barang, data tersebut tidak boleh tiba-tiba dijual ke broker iklan tanpa izin baru.

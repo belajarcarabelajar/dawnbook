@@ -20,7 +20,7 @@ Pikiran kita bekerja dengan cara yang sama. Ketika kita diberi sebuah angka (jan
 
 Dua tokoh pionir psikologi kognitif, **Amos Tversky** dan **Daniel Kahneman**, mendemonstrasikan fenomena ini dalam sebuah eksperimen yang terkenal.
 
-1. Mereka memutar sebuah "Roda Keberuntungan" (seperti roda *roulette*) yang diberi angka 1 hingga 100 di depan partisipan.
+1. Mereka memutar sebuah "Roda Keberuntungan" (seperti roda *roulette*) yang diberi angka 0 hingga 100 di depan partisipan.
 2. Namun, roda tersebut telah dimanipulasi agar berhenti hanya di angka **10** atau **65**.
 3. Setelah roda berhenti, partisipan ditanya, "Berapakah persentase negara-negara Afrika di PBB?"
 

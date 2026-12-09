@@ -36,7 +36,7 @@ Meskipun Inti Kondensasi Awan ($\text{CCN}$) melimpah di troposfer, partikel Int
 #### Perbandingan Kelimpahan Aerosol Atmosfer
 
 - Dalam $1\text{ liter}$ volume udara, terdapat jutaan partikel $\text{CCN}$ yang aktif mengembunkan air.
-- Sebaliknya, pada suhu $-10^\circ\text{C}$, hanya terdapat sekitar **satu** partikel $\text{IN}$ yang aktif dalam volume udara yang sama.
+- Sebaliknya, pada suhu $-10^\circ\text{C}$, jauh lebih sedikit partikel $\text{IN}$ yang aktif dalam volume udara yang sama.
 
 #### Syarat Fisis Partikel Inti Es yang Efektif
 
@@ -47,7 +47,7 @@ Meskipun Inti Kondensasi Awan ($\text{CCN}$) melimpah di troposfer, partikel Int
 #### Klasifikasi Sumber Partikel Inti Es
 
 - **Mineral Debu Gurun:** Mineral seperti *kaolinite* dan *illite* yang terangkat dari area gurun merupakan penyumbang $\text{IN}$ alami terbesar di atmosfer global.
-- **Aerosol Biologis (Bio-INP):** Bakteri tanah tertentu (seperti *Pseudomonas syringae*), spora jamur, dan fragmen sel hayati memiliki protein permukaan yang meniru kisi es. Aerosol ini mampu memicu pembekuan pada suhu hangat mendekati $-2^\circ\text{C}$.
+- **Aerosol Biologis (Bio-INP):** Bakteri tertentu (seperti *Pseudomonas syringae*), spora jamur, dan fragmen sel hayati memiliki protein permukaan yang meniru kisi es. Aerosol ini mampu memicu pembekuan pada suhu hangat mendekati $-2^\circ\text{C}$.
 - **Partikel Jelaga (Soot):** Berasal dari emisi pembakaran biomassa dan aktivitas industri.
 
 ### 4. Empat Mode Utama Nukleasi Heterogen

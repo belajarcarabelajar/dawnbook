@@ -40,11 +40,11 @@ Kata Inggris *lunatic* sampai lewat bahasa Anglo-Prancis dari bahasa Latin akhir
 
 Manusia serigala yang berubah wujud setiap purnama ikut memperkuat kaitan itu dalam benak banyak orang. Aturan purnama yang tetap itu sebagian besar lahir dari film abad ke-20, dan legenda yang lebih tua hanya sesekali menyebut bulan. Jadi, ketika kamu memakai purnama untuk menandai tokoh yang lepas kendali, kamu sedang meminjam citra populer modern.
 
-### Jendela Victor dan Kamar Harker
+### Jendela Victor dan Ruangan Harker
 
 Dua adegan Gotik berikut memakai bulan untuk suasana yang ganjil, akrab sekaligus mengerikan. Dalam Frankenstein karya Mary Shelley (1818), Victor sedang bekerja di laboratoriumnya ketika bulan terbit di atas laut. Ia mendongak dan, dalam terang bulan, melihat makhluk ciptaannya di jendela. Bagi banyak pembaca, cahaya yang menemani kerjanya kini memperlihatkan akibat kerja itu sendiri.
 
-Dracula karya Bram Stoker (1897) punya adegan sejenis. Dalam jurnalnya pada pertengahan Mei, Jonathan Harker mencatat tiga perempuan yang ia lihat dalam cahaya bulan di kamarnya di kastel. Bulan di situ dapat dibaca sebagai terang yang cukup untuk membuat sesuatu yang mustahil terlihat nyata.
+Dracula karya Bram Stoker (1897) punya adegan sejenis. Dalam jurnalnya pada pertengahan Mei, Jonathan Harker mencatat tiga perempuan yang ia lihat dalam cahaya bulan di sebuah ruangan kastel tempat ia memilih tidur. Bulan di situ dapat dibaca sebagai terang yang cukup untuk membuat sesuatu yang mustahil terlihat nyata.
 
 Puisi Romantik pun mengenal bulan yang lebih sunyi, misalnya bulan yang terus mendaki langit ketika sang pelaut tertinggal sendirian di antara awak yang telah mati dalam *The Rime of the Ancient Mariner* karya Coleridge, yang dibahas lebih jauh di bab 13.
 

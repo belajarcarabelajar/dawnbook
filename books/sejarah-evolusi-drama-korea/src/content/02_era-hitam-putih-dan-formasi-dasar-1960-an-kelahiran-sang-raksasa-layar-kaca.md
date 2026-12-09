@@ -20,7 +20,7 @@ Pasca-Perang Korea, pemerintah menyadari potensi televisi sebagai medium komunik
 
 ## 2. Drama Mingguan Pertama "I Will Become a Human" (1962)
 
-Tonggak sejarah besar tercapai pada 1962 saat KBS merilis drama mingguan pertama berjudul *I Will Become a Human* (*Naneun Ingani Doeryeonda*). Momen ini menandai awal mula masyarakat Korea mengenal format drama serial.
+Tonggak sejarah besar tercapai pada 1962 saat KBS merilis drama mingguan pertama berjudul *I Will Become a Human* (*Nado Ingani Doeryeonda*). Momen ini menandai awal mula masyarakat Korea mengenal format drama serial.
 
 ### Mengapa Format Mingguan?
 

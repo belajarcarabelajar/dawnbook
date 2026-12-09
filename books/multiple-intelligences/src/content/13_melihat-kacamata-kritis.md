@@ -26,7 +26,7 @@ Banyak kritikus berpendapat bahwa Gardner gagal menjelaskan mengapa faktor $g$ i
 
 ## 2. Kecerdasan atau Sekadar Bakat?
 
-Perdebatan mengenai istilah juga menjadi sorotan. Banyak ahli psikologi kognitif, termasuk George Miller, berpendapat bahwa Gardner sebenarnya menempelkan label "kecerdasan" (*intelligence*) pada apa yang selama ini kita sebut "bakat" (*talent*) atau "kepribadian" (*personality*).
+Perdebatan mengenai istilah juga menjadi sorotan. Sebagian ahli psikologi kognitif berpendapat bahwa Gardner sebenarnya menempelkan label "kecerdasan" (*intelligence*) pada apa yang selama ini kita sebut "bakat" (*talent*) atau "kepribadian" (*personality*).
 
 Jika seseorang mahir menari, masyarakat biasanya menyebutnya punya bakat kinestetik. Saat Gardner menyebutnya "Cerdas Kinestetik", para pengkritik mempertanyakan letak perbedaan antara kecerdasan dan keterampilan fisik. Ada kekhawatiran soal inflasi istilah. Ketika segalanya disebut sebagai kecerdasan, makna asli kata tersebut yang berkaitan dengan pemrosesan kognitif dan pemecahan masalah abstrak bisa memudar.
 

@@ -47,7 +47,7 @@ Setiap kali kamu menarik napas atau menelan makanan, kuman seperti bakteri dan v
 
 ### 2. Produksi Sel Darah Putih
 
-Di dalam amandel, terdapat konsentrasi sel darah putih (**limfosit**) yang sangat tinggi. Ketika kuman terjebak di dalam kripta, amandel langsung merespons dengan memproduksi antibodi khusus yang disesuaikan untuk melumpuhkan ancaman tersebut secara spesifik.
+Di dalam amandel, terdapat konsentrasi sel darah putih (**limfosit**) yang sangat tinggi. Ketika kuman terjebak di dalam kripta, amandel merespons dengan memproduksi antibodi khusus yang disesuaikan untuk melumpuhkan ancaman tersebut secara spesifik.
 
 ### 3. Melatih Sistem Imun Tubuh
 

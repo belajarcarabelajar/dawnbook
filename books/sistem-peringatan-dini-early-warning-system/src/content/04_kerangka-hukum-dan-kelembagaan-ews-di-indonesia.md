@@ -37,7 +37,7 @@ Indonesia Tsunami Early Warning System (InaTEWS) adalah contoh paling matang dar
 Alur InaTEWS dapat kamu pahami sebagai rantai komando empat tahap:
 
 1. **Deteksi:** Jaringan seismometer BMKG merekam gempa, dan lokasi sumbernya dapat ditentukan dalam 3 menit pertama.
-2. **Analisis:** Decision Support System BMKG memadukan data seismik, GPS, buoy, dan tide gauge untuk menentukan potensi tsunami dan status ancaman, sehingga peringatan pertama terbit paling lambat 5 menit setelah gempa.
+2. **Analisis:** Decision Support System BMKG mencocokkan parameter gempa dengan skenario tsunami untuk menentukan potensi tsunami dan status ancaman, sehingga peringatan pertama terbit paling lambat 5 menit setelah gempa. Data tide gauge dan buoy menyusul untuk memperbarui peringatan.
 3. **Diseminasi:** Peringatan diteruskan ke BNPB, BPBD, media, dan operator telekomunikasi untuk SMS blast dan TV overlay.
 4. **Respons:** Kepala daerah dan komunitas memutuskan evakuasi berdasarkan SOP lokal.
 

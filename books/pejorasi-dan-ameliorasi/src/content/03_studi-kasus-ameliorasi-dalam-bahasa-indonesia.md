@@ -10,7 +10,7 @@ Salah satu contoh klasik ameliorasi dalam bahasa Indonesia tampak pada penggunaa
 
 **Latar Belakang Sejarah:** Secara etimologis, kata *wanita* diserap dari bahasa Sanskerta *vanita*, yang bermakna "yang diinginkan" atau "dicintai". Sementara itu, kata *perempuan* berakar dari kata dasar *empu*, yang bermakna "tuan", "orang yang pandai", "kepala", atau "pemilik".
 
-Kendati secara etimologis kata *perempuan* memiliki landasan makna yang kuat (seperti pada bentuk *puan* atau *mampu*), dinamika sosiopolitik pada masa Orde Baru melahirkan pergeseran nilai rasa:
+Kendati secara etimologis kata *perempuan* memiliki landasan makna yang kuat (seperti pada bentuk *puan*), dinamika sosiopolitik pada masa Orde Baru melahirkan pergeseran nilai rasa:
 
 - **Perempuan** pada masa itu kerap diasosiasikan dengan gerakan politik tertentu dan dipersepsikan terlalu menitikberatkan aspek biologis.
 - **Wanita** diangkat sebagai kosakata resmi yang dinilai lebih halus, anggun, dan berkelas, sehingga diprioritaskan dalam tata persuratan formal, organisasi kemasyarakatan, dan forum kenegaraan.

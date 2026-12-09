@@ -44,7 +44,7 @@ Tidak semua aerosol dapat menjadi $\text{CCN}$. Hanya sebagian partikel yang mem
 
 Kunci utama sebuah aerosol menjadi $\text{CCN}$ adalah sifat **higroskopis** (kemampuan menyerap air).
 
-- **Partikel Higroskopis:** Contohnya garam ($\text{NaCl}$) dan asam sulfat ($\text{H}_2\text{SO}_4$). Partikel ini menyerap air dengan cepat dan memulai kondensasi begitu udara mencapai kejenuhan sedikit di atas 100%.
+- **Partikel Higroskopis:** Contohnya garam ($\text{NaCl}$) dan asam sulfat ($\text{H}_2\text{SO}_4$). Partikel ini sudah menyerap air sebelum udara jenuh (NaCl mulai larut pada kelembapan sekitar 75%) dan teraktivasi menjadi tetesan awan pada kejenuhan sedikit di atas 100%.
 - **Partikel Hidrofobik:** Contohnya minyak atau jelaga. Partikel ini menolak air dan sulit menjadi $\text{CCN}$ kecuali jika dilapisi oleh senyawa kimia lain di atmosfer.
 
 #### Hubungan Ukuran dan Kelarutan

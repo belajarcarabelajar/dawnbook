@@ -45,7 +45,7 @@ Metode IBR efektif di lingkungan profesional karena secara tegas memisahkan hubu
 4. **Mendengar aktif sebelum merespons.** Gunakan empati untuk menangkap alasan mendasar di balik argumen mereka sebelum kamu mulai menjelaskan sudut pandangmu sendiri.
 5. **Menemukan opsi *win-win*.** Cari alternatif ketiga yang memuaskan kebutuhan bersama tanpa ada pihak yang merasa dirugikan.
 
-Kelima langkah IBR tadi bisa kamu ringkas menjadi satu alur kerja.
+Kelima langkah tadi merupakan versi sederhana dari pendekatan IBR, dan bisa kamu ringkas menjadi satu alur kerja.
 
 ```mermaid
 flowchart TD

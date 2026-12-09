@@ -1,6 +1,6 @@
 ## Adaptasi Neurobiologis
 
-Pernahkah kamu bertanya-tanya mengapa potongan pizza pertama terasa nikmat, tetapi potongan kelima terasa biasa saja? Atau mengapa sebuah video game yang dulu membuat kamu terjaga semalaman, kini hanya membuat kamu merasa lelah dan bosan?
+Pernahkah kamu bertanya-tanya mengapa sebuah video game yang dulu membuat kamu terjaga semalaman, kini hanya membuat kamu merasa lelah dan bosan?
 
 Penjelasannya ada pada **Adaptasi Neurobiologis**, salah satu mekanisme pertahanan otakmu. Di bagian ini, kita akan membedah bagaimana otak melakukan penyesuaian diri terhadap lonjakan dopamin dan mengapa hal ini menjadi alasan utama di balik hilangnya minat kita pada hal-hal yang dulunya sangat kita sukai.
 
@@ -89,6 +89,6 @@ Kabar baiknya, otak manusia memiliki sifat **neuroplastisitas**. Reseptor dopami
 | **Aktivitas Dopamin Rendah** | Membiasakan diri dengan kegiatan bernilai dopamin alami secara perlahan (misalnya berjalan kaki atau bermeditasi). |
 | **Penerimaan Kebosanan** | Memahami bahwa periode kebosanan ekstrem adalah fase transisi sebelum sensitivitas reseptor pulih total. |
 
-> **Insight Utama:** Kebosanan adalah penanda biologis bahwa otakmu sedang memulihkan sensitivitas reseptornya, jadi jangan melarikan diri darinya dengan beralih ke stimulasi instan.
+> **Insight Utama:** Kebosanan bisa jadi tanda bahwa otakmu sedang menyesuaikan diri kembali, jadi jangan buru-buru melarikan diri darinya dengan beralih ke stimulasi instan.
 
 *Pertanyaan Refleksi: Coba identifikasi satu aktivitas dalam hidupmu yang dulunya sangat menyenangkan tetapi kini terasa membebani atau membosankan. Mungkinkah kamu telah membangun toleransi tinggi terhadap aktivitas tersebut?*

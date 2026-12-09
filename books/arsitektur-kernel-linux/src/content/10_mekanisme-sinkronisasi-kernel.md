@@ -40,7 +40,7 @@ Untuk mencegah hal ini, kita membutuhkan **mutual exclusion**, yaitu cara memast
 
 - **Busy Waiting:** CPU tetap aktif bekerja (berputar) saat menunggu kunci.
 - **Sangat Cepat:** Cocok untuk penguncian durasi singkat karena tidak ada overhead *context switching*.
-- **Konteks Interupsi:** Berbeda dengan mutex, spinlock aman digunakan di dalam interrupt handler karena tidak membuat proses tidur.
+- **Konteks Interupsi:** Berbeda dengan mutex, spinlock boleh digunakan di dalam interrupt handler karena tidak membuat proses tidur. Bila data yang sama juga diakses dari konteks proses, sisi itu perlu varian seperti `spin_lock_irqsave()` agar interupsi lokal dinonaktifkan.
 
 **Kapan menggunakan Spinlock?**
 

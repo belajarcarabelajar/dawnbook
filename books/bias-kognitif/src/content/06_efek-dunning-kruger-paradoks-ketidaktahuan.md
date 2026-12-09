@@ -29,7 +29,7 @@ $$
 \text{Kepercayaan Diri} = f(\text{Kompetensi})
 $$
 
-Perjalanan ini sering digambarkan dalam empat tahap:
+Dalam gambaran populer, perjalanan ini sering digambarkan dalam empat tahap:
 
 1. **Puncak "Gunung Kebodohan" (The Peak of Mt. Stupid):** Seseorang tahu sedikit sekali, tapi kepercayaan dirinya berada di titik maksimal. Mereka tidak tahu betapa luasnya bidang tersebut.
 2. **Lembah Keputusasaan (Valley of Despair):** Saat mereka belajar lebih banyak, mereka mulai menyadari betapa rumitnya bidang tersebut. Kepercayaan diri merosot tajam.

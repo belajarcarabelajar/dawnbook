@@ -15,14 +15,14 @@ Selama lebih dari seabad, sistem pendidikan global mengadopsi model industrial. 
 Pendidikan masa depan akan beralih dari penguasaan materi statis menuju pengembangan **kapasitas saraf**. Fokusnya adalah:
 
 1. **Fleksibilitas Kognitif:** Melatih otak untuk beralih antarkonsep dengan cepat.
-2. **Regulasi Emosi:** Memahami bahwa sistem limbik (emosi) yang tenang adalah syarat mutlak bagi prefrontal cortex (logika) untuk bekerja.
+2. **Regulasi Emosi:** Memahami bahwa sistem limbik (emosi) yang tenang sangat membantu prefrontal cortex (logika) bekerja optimal.
 3. **Metakognisi:** Mengajarkan siswa untuk memahami bagaimana otak mereka belajar, sehingga mereka bisa menjadi arsitek bagi pertumbuhan saraf mereka sendiri.
 
 ## 2\. Personalisasi Pembelajaran Melalui Kecerdasan Buatan (AI)
 
 Salah satu aplikasi paling nyata dari neuroplastisitas di masa depan adalah **Adaptive Learning Systems**. Sistem ini menggunakan algoritma untuk memantau kecepatan pemrosesan informasi seorang siswa dan menyesuaikan tingkat kesulitan secara *real-time*.
 
-Dalam konteks teknis, kita bisa melihat ini sebagai fungsi optimasi untuk menjaga siswa tetap dalam **Zone of Proximal Development** (ZPD), yaitu kondisi ketika tantangan cukup sulit untuk memicu plastisitas, tetapi tidak terlalu sulit hingga menyebabkan stres kronis yang menghambat sinapsis.
+Dalam konteks teknis, kita bisa melihat ini sebagai fungsi optimasi untuk menjaga siswa tetap dalam **Zone of Proximal Development** (ZPD), yaitu konsep Vygotsky tentang jarak antara apa yang bisa dicapai siswa sendiri dan apa yang bisa ia capai dengan bantuan orang yang lebih berpengalaman. Dalam tafsiran neurosains, zona ini dianggap sebagai tantangan yang cukup sulit untuk memicu plastisitas, tetapi tidak terlalu sulit hingga menyebabkan stres kronis yang menghambat sinapsis.
 
 ### Cara Sistem Adaptif Mengatur Beban Belajar
 
@@ -38,7 +38,7 @@ Bayangkan sistem masa depan menilai dua hal pada seorang siswa, yaitu skor perfo
 
 Di masa depan, peran guru akan bertransformasi menjadi **Neuro-Architect**, dan teknologi tidak akan menggantikannya. Mereka akan menggunakan data saraf untuk merancang interaksi sosial yang memperkuat belajar.
 
-- **Pemanfaatan Mirror Neurons:** Guru akan fokus pada pemodelan perilaku dan empati, memanfaatkan sistem sel saraf cermin siswa untuk mempercepat pembelajaran keterampilan sosial dan motorik.
+- **Pemanfaatan Mirror Neurons:** Guru akan fokus pada pemodelan perilaku dan empati, yang menurut sebagian peneliti memanfaatkan sistem sel saraf cermin siswa untuk mempercepat pembelajaran keterampilan sosial dan motorik.
 - **Optimalisasi Neurotransmiter:** Guru akan merancang aktivitas yang memicu pelepasan **Dopamin** (melalui rasa ingin tahu dan *reward*) dan **Norepinefrin** (melalui tantangan yang sehat) untuk memastikan otak dalam kondisi paling plastis.
 
 *Pertimbangan Praktik Pedagogis: Memahami bahwa setiap dorongan positif mampu memperkuat jalur saraf resiliensi di otak siswa akan memberikan kesadaran baru tentang pentingnya cara berkomunikasi di dalam kelas.*

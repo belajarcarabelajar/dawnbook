@@ -46,7 +46,7 @@ Keterangan parameter:
 
 Efisiensi jelajah pesawat udara berbanding lurus dengan rasio gaya angkat terhadap gaya hambat (*Lift-to-Drag Ratio*, $L/D$). Semakin tinggi nilai $L/D$, semakin kecil gaya dorong (*thrust*) yang diperlukan mesin untuk mempertahankan terbang jelajah.
 
-1. **Peredaman Intensitas Vortex:** Pada sayap yang memiliki bentang panjang dan ramping ($\text{AR}$ tinggi), ujung sayap terletak semakin jauh dari garis tengah badan pesawat, sehingga proporsi luas permukaan sayap yang terpapar gangguan *downwash* menjadi jauh lebih kecil dibandingkan luas sayap total.
+1. **Peredaman Intensitas Vortex:** Pada sayap yang memiliki bentang panjang dan ramping ($\text{AR}$ tinggi), ujung sayap terletak semakin jauh dari garis tengah badan pesawat, sehingga pengaruh pusaran ujung sayap terhadap bagian utama sayap menjadi relatif lebih kecil.
 2. **Kontribusi Signifikan pada Fase Jelajah:** Pada fase terbang jelajah (*cruise*), *induced drag* menyumbang sekitar $30\text{\%}$ hingga $40\text{\%}$ dari total gaya hambat aerodinamika pesawat. Peningkatan $\text{AR}$ secara langsung memangkas porsi hambatan ini.
 3. **Penurunan Konsumsi Bahan Bakar Spesifik:** Berkurangnya total gaya hambat memungkinkan mesin beroperasi pada tingkat dorongan lebih rendah, menurunkan konsumsi bahan bakar secara berkelanjutan.
 
@@ -65,7 +65,7 @@ Sayap dengan bentang yang semakin panjang menghasilkan momen lentur (*bending mo
 
 #### Batasan Operasional dan Aeroelastisitas
 
-- **Standar Dimensi Bandara:** Sayap yang terlampau panjang dibatasi oleh klasifikasi *gate* bandara menurut regulasi ICAO dan FAA (misalnya batasan bentang $65\text{ m}$ pada kategori *Code E*). Solusi seperti mekanisme ujung sayap lipat (*folding wingtips*) pada Boeing 777X diterapkan untuk mengatasi batasan ini.
+- **Standar Dimensi Bandara:** Sayap yang terlampau panjang dibatasi oleh klasifikasi *gate* bandara menurut regulasi ICAO (misalnya batasan bentang $65\text{ m}$ pada kategori *Code E*). Solusi seperti mekanisme ujung sayap lipat (*folding wingtips*) pada Boeing 777X diterapkan untuk mengatasi batasan ini.
 - **Karakteristik Aeroelastis:** Sayap berbentang panjang memiliki fleksibilitas tinggi yang rentan terhadap fenomena getaran aeroelastis (*flutter*), sehingga memerlukan analisis kekakuan dinamis yang mendalam.
 
 ### 5. Komparasi Karakteristik Desain pada Berbagai Kategori Pesawat
@@ -74,7 +74,7 @@ Sayap dengan bentang yang semakin panjang menghasilkan momen lentur (*bending mo
 *Glider* dirancang dengan $\text{AR}$ sangat tinggi, berkisar antara $20$ hingga lebih dari $30$. Ketiadaan mesin pendorong menuntut efisiensi rasio $L/D$ maksimum agar pesawat dapat melayang sejauh mungkin dengan memanfaatkan kolom udara panas (*thermal*).
 
 #### B. Pesawat Angkut Komersial Modern
-Pesawat generasi modern seperti Boeing 787 dan Airbus A350 mengaplikasikan material komposit polimer berpenguat serat karbon (*CFRP*). Material berkekuatan spesifik tinggi ini memungkinkan perancangan sayap berkontur ramping dan melengkung dengan $\text{AR}$ berkisar antara $9$ hingga $11$, menghasilkan efisiensi bahan bakar hingga $20\text{\%}$ lebih tinggi dibandingkan generasi pesawat sebelumnya.
+Pesawat generasi modern seperti Boeing 787 dan Airbus A350 mengaplikasikan material komposit polimer berpenguat serat karbon (*CFRP*). Material berkekuatan spesifik tinggi ini memungkinkan perancangan sayap berkontur ramping dan melengkung dengan $\text{AR}$ berkisar antara $9$ hingga $11$, sehingga turut berperan dalam efisiensi bahan bakar hingga $20\text{\%}$ lebih tinggi dibandingkan generasi pesawat sebelumnya.
 
 #### C. Pesawat Tempur Supersonik
 Sebaliknya, pesawat tempur dirancang dengan $\text{AR}$ rendah (berkisar antara $2$ hingga $4$). Prioritas utama jet tempur adalah laju guling (*roll rate*) yang tinggi, integritas struktur terhadap beban manuver ekstrem (hingga $9\text{G}$), serta minimalisasi gaya hambat gelombang (*wave drag*) saat menembus kecepatan transonik dan supersonik.

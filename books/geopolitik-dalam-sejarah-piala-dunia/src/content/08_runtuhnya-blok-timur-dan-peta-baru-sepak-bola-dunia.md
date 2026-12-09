@@ -64,7 +64,7 @@ Sebelum tahun 1990, UEFA hanya memiliki sekitar 33 anggota. Namun setelah tahun 
 
 ### Pergeseran Kualitas
 
-Fragmentasi ini membawa dampak ganda. Di satu sisi, negara-negara kecil seperti Slovenia, Slovakia (pasca-pecahnya Cekoslovakia), dan Latvia akhirnya memiliki kesempatan untuk mengibarkan bendera mereka sendiri di kualifikasi Piala Dunia. Di sisi lain, peningkatan jumlah peserta membuat FIFA harus menambah grup kualifikasi. Untuk mengakomodasi gelombang negara baru ini, FIFA akhirnya memperluas jumlah peserta putaran final Piala Dunia dari 24 tim menjadi 32 tim mulai edisi 1998.
+Fragmentasi ini membawa dampak ganda. Di satu sisi, negara-negara kecil seperti Slovenia, Slovakia (pasca-pecahnya Cekoslovakia), dan Latvia akhirnya memiliki kesempatan untuk mengibarkan bendera mereka sendiri di kualifikasi Piala Dunia. Di sisi lain, peningkatan jumlah peserta membuat FIFA harus menambah grup kualifikasi. Di tengah gelombang negara baru ini, FIFA akhirnya memperluas jumlah peserta putaran final Piala Dunia dari 24 tim menjadi 32 tim mulai edisi 1998.
 
 ## Kroasia dan Jerman
 

@@ -54,7 +54,7 @@ Selain itu, guru bertugas mengobservasi tingkat pemahaman siswa secara intens. T
 Mari kita lihat perbedaan strategi mengajar untuk satu topik yang sama, yaitu siklus air.
 
 - **Praoperasional:** Anak-anak mewarnai gambar awan. Bisa juga dengan membiarkan mereka mengamati genangan air yang pelan-pelan mengering di bawah terik matahari.
-- **Operasional Konkret:** Praktik langsung membuat miniatur siklus air. Siswa memasukkan air ke dalam botol tertutup, menjemurnya, lalu mengamati uap air yang menempel di dinding botol.
+- **Operasional Konkret:** Praktik langsung membuat miniatur siklus air. Siswa memasukkan air ke dalam botol tertutup, menjemurnya, lalu mengamati titik-titik air hasil kondensasi uap air yang menempel di dinding botol.
 - **Operasional Formal:** Siswa diminta menganalisis data perubahan iklim global. Mereka mendiskusikan prediksi dampaknya terhadap siklus air dan ekosistem di masa depan.
 
 ### Merancang Momen Aha

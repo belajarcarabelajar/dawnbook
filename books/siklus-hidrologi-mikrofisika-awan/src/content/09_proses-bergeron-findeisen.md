@@ -90,7 +90,7 @@ Dibandingkan dengan proses pembentukan hujan pada awan hangat (*warm cloud*) yan
 
 Setelah kristal es bertambah besar melalui deposisi uap hingga mencapai kecepatan jatuh efektif, kristal mulai mengalami pembesaran sekunder:
 
-1. **Riming (Pelapisan Es):** Kristal es menabrak dan membekukan tetesan air superdingin secara langsung saat meluncur turun, membentuk *graupel* atau pelet es.
+1. **Riming (Pelapisan Es):** Kristal es menabrak dan membekukan tetesan air superdingin secara langsung saat meluncur turun, membentuk *graupel*.
 2. **Agregasi (*Aggregation*):** Kristal-kristal es saling bertabrakan dan melekat satu sama lain membentuk jalinan kepingan salju (*snowflake*).
 
 Ketika kepingan salju atau graupel jatuh melewati tingkat pembekuan (*freezing level*) ($T > 0^\circ\text{C}$) pada atmosfer bagian bawah, partikel padat tersebut mencair sepenuhnya dan berubah menjadi presipitasi berbentuk **hujan cair**.

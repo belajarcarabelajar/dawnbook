@@ -31,9 +31,9 @@ Transisi dari suara ke gambar tidak terjadi dalam semalam. Ini adalah proses tek
 
 ### Pionir HLKZ-TV yang Terlupakan
 
-Pada **12 Mei 1956**, stasiun televisi pertama di Korea, **HLKZ-TV** (Daehan Broadcasting Network), mulai mengudara.
+Pada **12 Mei 1956**, stasiun televisi pertama di Korea, **HLKZ-TV**, mulai mengudara.
 
-Siaran perdana stasiun ini menampilkan drama televisi pertama Korea berjudul *The Gate of Heaven* (Cheonguk-ui Mun). Karena teknologi perekam video (*video tape recorder* atau VTR) belum tersedia, seluruh produksi harus disiarkan secara langsung (*live*). Sistem siaran langsung tanpa jeda ini menuntut konsentrasi penuh. Jika aktor lupa dialog atau salah mengucapkan kalimat, kesalahan itu langsung tersiar ke para penonton tanpa ada kesempatan untuk diedit. Begitu pula saat properti panggung jatuh atau rusak di tengah adegan; pertunjukan harus terus berjalan apa adanya.
+Stasiun ini menayangkan drama televisi pertama Korea berjudul *The Gate of Heaven* (Cheonguk-ui Mun). Karena teknologi perekam video (*video tape recorder* atau VTR) belum tersedia, seluruh produksi harus disiarkan secara langsung (*live*). Sistem siaran langsung tanpa jeda ini menuntut konsentrasi penuh. Jika aktor lupa dialog atau salah mengucapkan kalimat, kesalahan itu langsung tersiar ke para penonton tanpa ada kesempatan untuk diedit. Begitu pula saat properti panggung jatuh atau rusak di tengah adegan; pertunjukan harus terus berjalan apa adanya.
 
 ### Tantangan Ekonomi
 

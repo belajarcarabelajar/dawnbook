@@ -31,7 +31,7 @@ tasks:
     impacts: ["the 276 logic decisions of the batch triage - python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"]
     files: { create: ["/home/belajarcarabelajar/Proyek/batch-kredit-20261209/build_triage_w2.py"], modify: [], test: [] }
     idempotency_key: "T2:logic-triage"
-    skip_if: "python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"
+    skip_if: "git -C $HOME/Proyek/dawnbook merge-base --is-ancestor 1aff409c86da516a2a88b04bdeb78435e15751d5 origin/main"
     verify_exit: 0
     run:
       - cmd: "python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"
@@ -59,7 +59,7 @@ tasks:
     impacts: ["logic edits in the chapters of the w2-logika worktree, their regression test, commits per book and gates - python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"]
     files: { create: [tests/books/audit-fixes-2026-12-09-w2.test.ts, tests/books/audit-fixes-2026-12-09-w2.data.json], modify: [docs/audits/2026-12-09-batch-audit/ledger.jsonl, docs/audits/2026-12-09-batch-audit/LEDGER.md], test: [tests/books/audit-fixes-2026-12-09-w2.test.ts] }
     idempotency_key: "T5:logic-apply"
-    skip_if: "python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"
+    skip_if: "git -C $HOME/Proyek/dawnbook merge-base --is-ancestor 1aff409c86da516a2a88b04bdeb78435e15751d5 origin/main"
     verify_exit: 0
     run:
       - cmd: "python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"
@@ -139,14 +139,14 @@ flowchart LR
 **Reasoning Lenses:** investigative (each finding is a claim; 289 of 504 are low confidence), critical (the second opinion was model-only; fact fixes need an opened source), verification (validator, exact-diff guard, RED-first regression test, full check-voice per chapter after all edits, mdBook render for structural edits, quiz re-check).
 
 **Acceptance Criteria:**
-- [ ] AC-1: all 504 findings anchor exactly once in current main, or are recorded stale.
-- [ ] AC-2: every logic decision passes the validator (wave-1 rules plus voice caps).
-- [ ] AC-3: every fact decision passes the validator, including the evidence contract.
-- [ ] AC-4: the reviewer has judged every flagged logic decision and re-opened at least 20% of the cited sources; each P1 or P2 is fixed or becomes reject or backlog.
-- [ ] AC-5: for each track, the regression test fails on its base and passes after the edits; `verify_applied.py` exits 0; one commit per book with the book.toml author.
-- [ ] AC-6: for each track, `check:structure`, `check:voice`, `check:headings` and the audit tests exit 0 via ma-run; mdBook render of structural edits as intended; quiz quotes re-checked and every question whose chapter sentence changed by a fact edit re-judged.
-- [ ] AC-7: the ledger records one outcome for each of the 843 findings and no wave2 row remains after T7.
-- [ ] AC-8: two pull requests are open in the registry after the owner sample checks.
+- [x] AC-1: all 504 findings anchor exactly once in current main, or are recorded stale. (`anchor_w2.py` exit 0, 504 ok; 0522 re-anchored after PR #316)
+- [x] AC-2: every logic decision passes the validator (wave-1 rules plus voice caps). (`validate_triage.py ... triase-w2-logika` exit 0, 276 decisions)
+- [x] AC-3: every fact decision passes the validator, including the evidence contract. (`validate_triage.py ... triase-w2-fakta` exit 0 on main `1aff409c`, 228 decisions; four red fixtures exit 1)
+- [x] AC-4: the reviewer has judged every flagged logic decision and re-opened at least 20% of the cited sources; each P1 or P2 is fixed or becomes reject or backlog. (logic: 153 flagged decisions judged, 18 overrides; fact: 56 of 91 sources reopened (62%), all 119 soften edits read, 32 overrides)
+- [x] AC-5: for each track, the regression test fails on its base and passes after the edits; `verify_applied.py` exits 0; one commit per book with the book.toml author. (logic: RED 59 fail, verify 193 files 0 mismatching, 59 commits; fact: RED 55 fail, verify 171 files 0 mismatching, 55 commits)
+- [x] AC-6: for each track, `check:structure`, `check:voice`, `check:headings` and the audit tests exit 0 via ma-run; mdBook render of structural edits as intended; quiz quotes re-checked and every question whose chapter sentence changed by a fact edit re-judged. (gates exit 0 at `9bc238de` and `28d36ca1`; renders of gegar-budaya and analisis-wacana-kritis exit 0; quiz data outside the repository: logic 31 and fact 31 questions re-judged by two subagents, `kuis_cek.py` exit 0 with 4,044 of 4,044 quotes matching)
+- [x] AC-7: the ledger records one outcome for each of the 843 findings and no wave2 row remains after T7. (`build_ledger.py --check` exit 0 at `28d36ca1`: 843 ids, apply 170, adapt 342, reject 88, backlog 243, no wave2 key)
+- [x] AC-8: two pull requests are open in the registry after the owner sample checks. (PR #316 after Manual check A, merged `1aff409c`; PR #317 after Manual check B)
 
 **Traceability:**
 
@@ -191,9 +191,9 @@ flowchart LR
 - [x] T3: fact triage valid. Evidence: `validate_triage.py ... triase-w2-fakta` exit 0 after review overrides (228 decisions: 15 apply, 188 adapt, 8 reject, 17 backlog); first run exit 1 on 5 evidence problems, all resolved in `overrides.jsonl` (27 lines from the T4 fact review).
 - [x] T4: review done. Evidence: logic: 5 reviewers, 153 flagged decisions (all adapts, math/code, validator problems): 0 P1 in sets 1-4, 3 P1 and 1 P2 in set 5, 18 overrides; fact: 4 source reviewers reopened 56 of 91 sources (62%), 2 reviewers read all 119 soften edits, 32 overrides (e.g. a1209-0624 turned to reject: the chapter date was right). Review files: `triase-w2-logika/review/set-1..5.md`, `triase-w2-fakta/review/src-1..4.md`, `soft-1..2.md`; both validators exit 0.
 - [x] T5: logic applied, gates green. Evidence: see Task T5 steps; quiz quotes: 4,013 of 4,044 still match, the 31 moved by logic edits are re-judged outside the repository (quiz data is not in this repo).
-- [ ] T6: logic PR open. Evidence:
-- [ ] T7: fact applied, gates green. Evidence:
-- [ ] T8: fact PR open. Evidence:
+- [x] T6: logic PR open. Evidence: PR #316 opened after Manual check A, merged as `1aff409c` on owner answer "Merge the PR".
+- [x] T7: fact applied, gates green. Evidence: see Task T7 steps.
+- [x] T8: fact PR open. Evidence: PR #317 recorded for w2-fakta after Manual check B.
 
 ## Tasks
 
@@ -229,11 +229,12 @@ Show 15 before and after pairs; ask the Manual check gate; open PR A with `pr-re
 
 ### Task T7: Apply the fact track
 After PR A merges: claim `w2-fakta`, re-anchor the fact decisions on the new main, then the same steps as T5, plus the quiz answer-key re-judge for every question whose chapter sentence a fact edit changed.
-- [ ] Step 1: Re-anchor; regression data RED
-- [ ] Step 2: Apply; `verify_applied.py` exit 0; test exit 0
-- [ ] Step 3: Commit per book; ledger (0 wave2 rows); push; gates exit 0; quiz re-check
+- [x] Step 1: Re-anchor; regression data RED (`validate_triage.py` on main `1aff409c` exit 1 only on a1209-0522, its second edit dropped because logic fix a1209-0523 changed that sentence, then exit 0; `make_regression_data.py` exit 0, 212 entries in 55 books; w2 test exit 1, 7 pass, 55 fail; committed `e09da964`)
+- [x] Step 2: Apply; `verify_applied.py` exit 0; test exit 0 (8 implementers, Edit tool only, 203 decisions, 0 skipped; a1209-0414 needed one extra Edit to restore a line break the deletion took; `verify_applied.py` exit 0: 171 files predicted, 0 mismatching, 0 unexpected; w2 and w1 audit tests exit 0, 99 pass)
+- [x] Step 3: Commit per book; ledger (0 wave2 rows); push; gates exit 0; quiz re-check (`commit_per_book.py` exit 0, 55 book commits, 11 by Kania Salsabila; `build_ledger.py --check` exit 0, 843 ids, no wave2 rows; at `28d36ca1` via ma-run: `check:structure`, `check:voice`, `check:headings`, three audit tests all exit 0; mdBook render of analisis-wacana-kritis (heading rename a1209-0060) exit 0, no internal link to the old anchor; quiz data lives outside the repository and is re-judged there)
 
 ### Task T8: Fact PR
+Manual check B, 2026-12-09: owner approved the 15-pair sample ("Looks right, open PR").
 Show 15 before and after pairs with their sources; ask the Manual check gate; open PR B. Merge and deploy are asked separately.
 
 ## Backlog (LATER)
@@ -243,4 +244,5 @@ Show 15 before and after pairs with their sources; ask the Manual check gate; op
 
 ## Closeout status
 
-Open.
+Kept open by the owner, 2026-12-09. Readiness at the PR #317 head: NOT-READY (exit 1). T2 and T5 now prove their merge (`merge-base --is-ancestor 1aff409c origin/main`, exit 0; control on the unmerged PR B head exit 1). T1 is OPEN because its anchor check reads main, where the logic edits already consumed their anchors; T3 and T7 will turn OPEN the same way once PR #317 merges. T4, T6 and T8 rest on the review, the Manual checks and the PRs (UNPROVEN).
+Reopen trigger: after PR #317 merges, rewrite the T1, T3 and T7 skip_if checks into post-merge proofs (ask the owner first), then re-run readiness.

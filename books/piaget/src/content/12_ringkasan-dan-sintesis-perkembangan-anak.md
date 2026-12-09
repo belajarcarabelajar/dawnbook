@@ -40,7 +40,7 @@ Perkembangan kognitif bersifat **invariant**, artinya setiap anak melewati uruta
 
 Penting untuk memahami apa yang dimaksud Piaget dengan "Operasi". Operasi adalah tindakan mental yang dapat dibalik (**reversible**).
 
-1. **Awalnya (Sensorimotor):** Anak "berpikir" dengan tangan dan mulutnya. Jika mereka tidak menyentuh benda itu, benda itu seolah tidak ada.
+1. **Awalnya (Sensorimotor):** Anak "berpikir" dengan tangan dan mulutnya. Jika benda itu tidak terlihat, benda itu seolah tidak ada.
 2. **Transisi (Praoperasional):** Anak mulai bisa membayangkan benda di kepala mereka (simbol), tapi logika mereka masih "satu arah". Mereka belum bisa memutar balik proses mental secara konsisten.
 3. **Kematangan (Operasional):** Pada tahap konkret, mereka bisa membalikkan keadaan di dalam kepala (misalnya, $5 + 2 = 7$, maka $7 - 2 = 5$). Pada tahap formal, mereka bisa melakukan operasi mental pada ide-ide abstrak tanpa bantuan benda fisik.
 

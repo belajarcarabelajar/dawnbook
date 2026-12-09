@@ -54,7 +54,7 @@ Dalam gambaran yang disederhanakan, setiap pengulangan memperkuat sinapsis, dan 
 
 Memahami biologi ini memberi kita strategi nyata untuk belajar lebih efektif:
 
-- **Deep Work (Fokus Tinggi):** Fokus yang tajam memicu pelepasan neurokimia yang berfungsi seperti "lem" untuk sinapsis baru. Tanpa fokus, *growth cones* kesulitan menemukan targetnya.
+- **Deep Work (Fokus Tinggi):** Fokus yang tajam memicu pelepasan neurokimia yang berfungsi seperti "lem" untuk sinapsis baru.
 - **Repetisi Berjarak (Spaced Repetition):** Pengulangan berkala memberikan sinyal kepada otak bahwa jalur ini "penting", sehingga memicu proses Mielinisasi yang lebih tebal.
 - **Tidur yang Cukup:** Proses fisik pembentukan protein sinapsis dan pembersihan jalur saraf yang tidak perlu (pruning) terjadi secara maksimal saat kita tidur nyenyak.
 

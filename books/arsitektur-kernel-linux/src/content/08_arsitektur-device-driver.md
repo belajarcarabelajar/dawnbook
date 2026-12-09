@@ -83,7 +83,7 @@ Sebagai gambaran, jika kamu ingin membuat driver untuk sensor lampu kustom, kamu
 Bagaimana kernel mengetahui bahwa ketika aplikasi membuka `/dev/tty0`, yang harus dipanggil adalah driver konsol? Jawabannya terletak pada **Major** dan **Minor Numbers**.
 
 1. **Major Number:** Mengidentifikasi driver mana yang bertanggung jawab atas perangkat tersebut (misalnya, semua hard disk mungkin berbagi Major Number 8).
-2. **Minor Number:** Digunakan oleh driver tersebut untuk membedakan unit perangkat fisik yang spesifik (misalnya, disk A adalah Minor 0, disk B adalah Minor 1).
+2. **Minor Number:** Digunakan oleh driver tersebut untuk membedakan unit perangkat fisik yang spesifik (misalnya, disk-disk yang berbeda dibedakan lewat nomor minor yang berbeda).
 
    <div>
    $$

@@ -72,7 +72,7 @@ Pengetahuan tentang peluruhan $\beta^+$ ternyata terpakai di dunia medis, tepatn
 
 **Skenario Penggunaan:**
 
-1. Pasien disuntik dengan cairan radioaktif (tracer) yang mengalami peluruhan $\beta^+$, biasanya Fluorin-18 (${}^{18}\text{F}$).
+1. Pasien disuntik dengan cairan radioaktif (tracer) yang mengalami peluruhan $\beta^+$, biasanya fluorodeoksiglukosa (FDG), yaitu molekul mirip glukosa yang ditandai dengan Fluorin-18 (${}^{18}\text{F}$).
 2. Tracer ini lebih banyak diserap oleh sel-sel kanker yang sangat aktif mengonsumsi glukosa.
 3. Di dalam tubuh, ${}^{18}\text{F}$ meluruh dan memancarkan **positron**.
 4. Positron bertemu elektron dalam tubuh, terjadi **anihilasi**, dan memancarkan sinar gamma.

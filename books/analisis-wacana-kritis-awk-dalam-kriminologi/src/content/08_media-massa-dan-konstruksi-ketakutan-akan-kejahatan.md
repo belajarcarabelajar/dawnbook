@@ -6,9 +6,9 @@ Dalam bab ini, kita akan membedah bagaimana wacana media massa mengonstruksi ket
 
 ---
 
-### 1. Media sebagai Cermin Cembung Realitas Kriminal
+### 1. Media sebagai Cermin Distorsi Realitas Kriminal
 
-Bayangkan media massa sebagai sebuah **cermin cembung**. Bayangan yang dipantulkannya tidak apa adanya, karena proporsinya terdistorsi. Kejahatan kekerasan yang langka sering kali diperbesar porsinya di layar kaca, sementara kejahatan kerah putih (*white-collar crime*) yang berdampak sistemik sering kali tampak kecil atau bahkan tidak terlihat.
+Bayangkan media massa sebagai sebuah **cermin distorsi**. Bayangan yang dipantulkannya tidak apa adanya, karena proporsinya terdistorsi. Kejahatan kekerasan yang langka sering kali diperbesar porsinya di layar kaca, sementara kejahatan kerah putih (*white-collar crime*) yang berdampak sistemik sering kali tampak kecil atau bahkan tidak terlihat.
 
 #### Mengapa Distorsi Ini Terjadi?
 

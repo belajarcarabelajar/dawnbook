@@ -44,7 +44,7 @@ $$
 
 ### 3. Ekspresi Kreatif
 
-Ketika kata-kata belum mampu mewakili sesaknya perasaan, ekspresi kreatif hadir sebagai media penyaluran nonverbal (*catharsis*).
+Ketika kata-kata belum mampu mewakili sesaknya perasaan, ekspresi kreatif hadir sebagai media penyaluran nonverbal.
 
 - **Seni Visual (Gambar & Warna):** Kamu tidak perlu menjadi seniman profesional. Menggunakan goresan warna gelap saat marah atau membuat garis tegas saat cemas merupakan bentuk pelepasan energi emosional.
 - **Musik dan Suara:** Mendengarkan musik yang selaras dengan suasana hati (lalu perlahan bertransisi ke tempo yang lebih tenang) membantu menyelaraskan detak jantung dan kestabilan emosi.

@@ -14,7 +14,7 @@ Bahasa puisi Yunani masih menyimpan kata ketiga, βροτός (*brotos*), yang b
 
 ### Socrates Menebak Asal Nama
 
-Rasa penasaran semacam ini ternyata sudah tua. Dalam dialog *Cratylus* karya Plato, pada bagian 399c, Socrates mencoba menjelaskan nama *anthrōpos*. Binatang lain, katanya, melihat sesuatu tanpa memeriksanya dan tanpa menengadah untuk menimbangnya. Manusia lain lagi. Setelah melihat, ia menengadah dan merenungkan apa yang telah dilihatnya. Socrates lalu merangkum gagasan itu dalam frasa *anathrei ha opōpe*, kira-kira "ia menimbang apa yang telah dilihatnya", dan menganggap nama *anthrōpos* terbentuk dari sana.
+Rasa penasaran semacam ini ternyata sudah tua. Dalam dialog *Cratylus* karya Plato, pada bagian 399c, Socrates mencoba menjelaskan nama *anthrōpos*. Binatang lain, katanya, melihat sesuatu tanpa memeriksanya dan tanpa menengadah untuk menimbangnya. Manusia lain lagi. Setelah melihat, ia menengadah dan merenungkan apa yang telah dilihatnya. Socrates lalu merangkum gagasan itu dalam frasa *anathrōn ha opōpe*, kira-kira "ia menimbang apa yang telah dilihatnya", dan menganggap nama *anthrōpos* terbentuk dari sana.
 
 Permainan katanya bertumpu pada dua unsur saja. Unsur pertama berarti menengadah dan menimbang, unsur kedua berarti telah melihat.
 

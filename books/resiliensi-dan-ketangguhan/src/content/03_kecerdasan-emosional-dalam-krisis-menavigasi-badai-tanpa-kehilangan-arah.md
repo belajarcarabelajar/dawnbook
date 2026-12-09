@@ -12,7 +12,7 @@ Dalam situasi krisis, amigdala sering kali mengambil alih kendali sebelum bagian
 
 > **Analogi Dashboard Mobil:** Bayangkan emosi negatif seperti lampu indikator menyala merah di dashboard mobilmu. Jika kamu panik dan langsung membanting setir, kamu mungkin akan kecelakaan. Namun, jika kamu mengabaikannya, mesin bisa rusak. EQ mengajarkanmu untuk melihat lampu itu, memahami apa artinya (misalnya mesin panas), dan mengambil tindakan perbaikan yang tepat tanpa kehilangan kendali atas kemudi.
 
-Secara matematis, kita bisa melihat hubungan antara intensitas emosi dan kapasitas berpikir rasional sebagai berikut:
+Sebagai ilustrasi sederhana, hubungan antara intensitas emosi dan kapasitas berpikir rasional bisa digambarkan sebagai berikut:
 
 $$
 \text{Kapasitas Rasional} \approx \frac{1}{\text{Intensitas Emosi}}

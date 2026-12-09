@@ -6,7 +6,7 @@ Reaksi individu saat krisis bergerak dinamis pada sebuah kontinum kognitif dan m
 
 ### 1. Teori Distribusi 10-80-10 John Leach
 
-Salah satu landasan teoretis paling berpengaruh dalam psikologi kelangsungan hidup (*survival psychology*) dirumuskan oleh Dr. John Leach melalui observasi bencana maritim, kecelakaan penerbangan, dan kebakaran massal. Leach menemukan bahwa saat dihadapkan pada ancaman mematikan yang datang mendadak, populasi cenderung terdistribusi ke dalam tiga kategori utama:
+Salah satu landasan teoretis paling berpengaruh dalam psikologi kelangsungan hidup (*survival psychology*) banyak dikaitkan dengan Dr. John Leach, yang mengamati bencana maritim, kecelakaan penerbangan, dan kebakaran massal. Saat dihadapkan pada ancaman mematikan yang datang mendadak, populasi cenderung terdistribusi ke dalam tiga kategori utama (proporsinya hanya perkiraan kasar):
 
 <div>
 $$

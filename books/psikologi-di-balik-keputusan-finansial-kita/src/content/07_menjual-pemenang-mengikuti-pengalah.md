@@ -24,7 +24,7 @@ Cara mengukurnya sederhana. Setiap akun hampir selalu memegang beberapa saham se
 
 Untuk satu tahun penuh, rasio PGR terhadap PLR sedikit di atas 1,5. Artinya, peluang saham yang sedang naik nilai untuk dijual lebih dari 50 persen lebih besar daripada peluang saham yang sedang turun. Pola sebesar itu sulit dijelaskan tanpa mengakui bahwa warna posisi hari ini ikut menentukan keputusan, sehingga yang hijau dilepas dan yang merah ditahan. Investor dalam data itu memang enggan mengakui kerugian, persis seperti Danu.
 
-Bagian yang paling merugikan ada di perpajakan. Kerugian yang direalisasikan biasanya bisa dipakai menekan tagihan pajak atas keuntungan, sehingga strategi yang optimal secara pajak justru kebalikan dari yang dilakukan investor. Realisasi kerugian itu berguna, sedangkan menahan yang merah bertahun-tahun tidak memberi apa pun selain penundaan. Odean menemukan investor dalam datanya sebagian besar mengabaikan konsekuensi pajak, dan tax-loss selling yang optimal dilanggar dengan rapi. Yang mereka pertahankan adalah rasa tidak pernah mengaku salah.
+Bagian yang paling merugikan ada di perpajakan. Kerugian yang direalisasikan biasanya bisa dipakai menekan tagihan pajak atas keuntungan, sehingga strategi yang optimal secara pajak justru kebalikan dari yang dilakukan investor. Realisasi kerugian itu berguna, sedangkan menahan yang merah bertahun-tahun tidak memberi apa pun selain penundaan. Odean menemukan investor dalam datanya cenderung kurang memperhatikan konsekuensi pajak, dan tax-loss selling yang optimal tidak banyak dijalankan. Yang mereka pertahankan adalah rasa tidak pernah mengaku salah.
 
 ### Terlalu sering memeriksa portofolio
 

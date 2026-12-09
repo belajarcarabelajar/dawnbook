@@ -30,7 +30,7 @@ Lewat kutipan itu, Sartre ingin menunjukkan beberapa realitas hubungan kita deng
 
 ## 3. Pencarian Pengakuan
 
-Mengapa kita begitu peduli dengan apa yang dipikirkan orang lain? Eksistensialisme melihat ini sebagai **Pencarian Pengakuan** (*Struggle for Recognition*).
+Mengapa kita begitu peduli dengan apa yang dipikirkan orang lain? Eksistensialisme melihat ini sebagai **Perjuangan untuk Pengakuan** (*Struggle for Recognition*), gagasan yang berakar pada Hegel dan memengaruhi Sartre.
 
 Secara simbolis, hubungan antarmanusia dapat digambarkan dengan ketegangan matematis berikut:
 

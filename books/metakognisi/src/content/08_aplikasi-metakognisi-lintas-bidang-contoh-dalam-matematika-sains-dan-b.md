@@ -38,7 +38,7 @@ Di bidang sains, metakognisi membantu kita berpikir lebih terstruktur saat meran
 	- Sambil mencatat hasil, cermati apakah datanya sejalan dengan tebakan awalmu atau justru berantakan.
 		- "Apakah angka-angka ini masuk akal?" atau "Pola apa yang kelihatan dari tabel ini?".
 		- *Coba pikirkan:* Bisakah temuan ini digabungkan dengan materi yang sudah pernah dipelajari sebelumnya?
-		- **Contoh di Fisika:** Waktu menghitung percepatan gravitasi ($g$), kamu terus melihat hasil pengukuran tiap pantulan benda. Kalau ada satu angka $g$ yang melenceng jauh dari rata-rata, kamu pasti langsung curiga ada pengukur waktu yang salah tekan atau alatnya kurang pas.
+		- **Contoh di Fisika:** Waktu menghitung percepatan gravitasi ($g$), kamu terus melihat hasil pengukuran tiap percobaan. Kalau ada satu angka $g$ yang melenceng jauh dari rata-rata, kamu pasti langsung curiga ada pengukur waktu yang salah tekan atau alatnya kurang pas.
 3. **Mencari Bug saat Koding:**
 	- Kalau program error atau jalan tidak sesuai harapan, coba tanya, "Pesan error-nya bilang apa?" atau "Fungsi mana yang kelihatannya bermasalah?".
 		- Kamu bisa pakai pendekatan terstruktur untuk mengeceknya:

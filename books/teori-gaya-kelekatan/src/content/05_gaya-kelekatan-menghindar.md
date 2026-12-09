@@ -46,7 +46,7 @@ Ketika merasa seseorang mulai terlalu dekat, mereka menggunakan strategi penonak
 
 Secara lahiriah, seorang *Dismissive-Avoidant* tampak sangat percaya diri dan tidak butuh siapa-siapa. Namun, penelitian neurobiologi menunjukkan hal yang berbeda.
 
-Dalam eksperimen *Strange Situation*, saat bayi dengan gaya menghindar ditinggalkan oleh ibunya, mereka tampak tidak peduli. Namun, sensor fisiologis menunjukkan bahwa **detak jantung mereka meningkat tajam dan kadar kortisol (hormon stres) mereka melonjak tinggi**.
+Dalam eksperimen *Strange Situation*, saat bayi dengan gaya menghindar ditinggalkan oleh ibunya, mereka tampak tidak peduli. Meski begitu, sensor fisiologis menunjukkan bahwa **detak jantung mereka cenderung meningkat dan kadar kortisol (hormon stres) mereka bisa ikut naik**.
 
 Mereka sebenarnya merasakan stres akibat perpisahan, hanya saja mereka telah belajar untuk "mematikan" ekspresi luar dari stres tersebut agar tidak terlihat rentan.
 

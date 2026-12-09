@@ -39,7 +39,7 @@ $$
 $$
 
 Pemulihan pernapasan dan infeksi ini pada akhirnya mendongkrak kesejahteraan hidup secara menyeluruh. Perubahannya dapat dirasakan langsung pada beberapa aspek berikut:
-- **Nafsu Makan Kembali:** Amandel yang membengkak sering menimbulkan nyeri telan (odinofagia) pada anak-anak. Ketika hambatan ini hilang, mereka bisa makan dengan lebih nyaman, membantu berat badan tumbuh ke angka ideal.
+- **Nafsu Makan Kembali:** Amandel yang membengkak sering menimbulkan sulit menelan (disfagia) pada anak-anak. Ketika hambatan ini hilang, mereka bisa makan dengan lebih nyaman, membantu berat badan tumbuh ke angka ideal.
 - Tubuh tidak lagi membuang energi untuk terus-menerus melawan peradangan laten. Energi yang tersisa kini bisa dialihkan untuk mendukung aktivitas harianmu yang lebih produktif.
 - **Rasa Percaya Diri Sosial:** Operasi ini menuntaskan masalah batu amandel (tonsilolit) penyebab bau mulut kronis. Dengan hilangnya sumber bau tersebut secara permanen, interaksi sosial terasa jauh lebih nyaman.
 

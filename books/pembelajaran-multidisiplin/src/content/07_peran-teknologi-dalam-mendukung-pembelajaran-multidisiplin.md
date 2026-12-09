@@ -60,7 +60,7 @@ Sebagai contoh, seorang insinyur, perencana kota, dan sosiolog dapat duduk bersa
 Sumber daya digital lintas disiplin merujuk pada koleksi materi pembelajaran, data, dan informasi yang tersedia secara daring dan relevan untuk berbagai bidang studi. Kemudahan akses ini mempermudah kamu untuk menarik informasi dari berbagai domain pengetahuan.
 
 Kamu dapat memanfaatkan berbagai jenis sumber daya digital, seperti:
-- **MOOCs (*Massive Open Online Courses*):** Kursus daring dari universitas global seperti Coursera atau edX.
+- **MOOCs (*Massive Open Online Courses*):** Kursus daring dari universitas global, misalnya lewat Coursera atau edX.
 - **Jurnal Ilmiah & Basis Data Penelitian:** Google Scholar, Scopus, dan JSTOR.
 - **Digital Library (Perpustakaan Digital):** Koleksi buku dan arsip digital dari berbagai institusi.
 - **OER (*Open Educational Resources*):** Materi pembelajaran gratis seperti Khan Academy atau MIT OpenCourseWare.

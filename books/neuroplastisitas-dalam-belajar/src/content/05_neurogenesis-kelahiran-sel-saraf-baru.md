@@ -39,12 +39,10 @@ Setiap neuron baru menambah kapasitas "bandwidth" otak untuk menyerap informasi 
 
 ### Neurogenesis dan Regulasi Emosi
 
-Neurogenesis juga ikut menjaga kesehatan mental kita. Hipokampus memiliki hubungan erat dengan sistem limbik, jaringan yang berperan penting dalam emosi.
+Neurogenesis juga ikut menjaga kesehatan mental kita. Hipokampus merupakan bagian dari sistem limbik, jaringan yang berperan penting dalam emosi.
 
 - **Resiliensi terhadap Stres:** Penelitian menunjukkan bahwa tingkat neurogenesis yang tinggi berkorelasi dengan kemampuan seseorang untuk pulih dari stres psikologis.
-- **Kaitan dengan Depresi:** Banyak ilmuwan menemukan bahwa penderita depresi klinis sering kali mengalami penyusutan volume hipokampus. Obat-obatan antidepresan dan aktivitas fisik bekerja (sebagian) dengan cara memicu kembali kelahiran neuron baru di area ini.
-
-*Indikator Regenerasi Otak: Sensasi pikiran yang terasa lebih jernih serta suasana hati yang membaik setelah mempelajari hal baru atau berolahraga mungkin menandakan bahwa jaringan otak sedang melakukan regenerasi.*
+- **Kaitan dengan Depresi:** Banyak ilmuwan menemukan bahwa penderita depresi klinis sering kali mengalami penyusutan volume hipokampus. Obat-obatan antidepresan dan aktivitas fisik diduga bekerja (sebagian) dengan cara memicu kembali kelahiran neuron baru di area ini.
 
 ### Dari Sel Punca ke Neuron Fungsional
 

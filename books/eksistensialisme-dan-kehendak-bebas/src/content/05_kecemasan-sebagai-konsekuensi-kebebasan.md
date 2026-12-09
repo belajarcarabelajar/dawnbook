@@ -13,7 +13,7 @@ Dalam tradisi filsafat eksistensial, khususnya melalui pemikiran Søren Kierkega
 
 #### Pusing di Tepi Jurang
 
-Kierkegaard mengilustrasikan kecemasan melalui pengalaman seseorang yang berdiri di bibir jurang curam. Dalam pembacaan eksistensialis, sensasi pusing yang dialami lahir dari kesadaran eksistensial bahwa tidak ada rintangan fisik apa pun yang mencegah dirinya untuk melompat selain keputusan kehendaknya sendiri. Ketakutan objektif akan tergelincir karena gravitasi hanya sebagian dari rasa itu.
+Kierkegaard mengilustrasikan kecemasan melalui pengalaman seseorang yang berdiri di bibir jurang curam. Dalam pembacaan Sartre di *L'Être et le néant*, sensasi pusing yang dialami lahir dari kesadaran eksistensial bahwa tidak ada rintangan fisik apa pun yang mencegah dirinya untuk melompat selain keputusan kehendaknya sendiri. Ketakutan objektif akan tergelincir karena gravitasi hanya sebagian dari rasa itu.
 
 ### 2. Tanggung Jawab Radikal sebagai Sumber Kecemasan
 

@@ -36,9 +36,9 @@ Jika naskah ini adalah sebuah kode komputer, ia akan terbaca seperti struktur "j
 
 ## 3. Penemuan Hubungan Teks dan Relief
 
-Selama berabad-abad, identitas naskah yang menjadi sumber relief di kaki tersembunyi Borobudur tidak diketahui. Barulah seorang orientalis Prancis bernama **Sylvain Lévi** berhasil mengidentifikasinya.
+Untuk waktu yang lama, identitas naskah yang menjadi sumber relief di kaki tersembunyi Borobudur tidak diketahui. Barulah seorang orientalis Prancis bernama **Sylvain Lévi** berhasil mengidentifikasinya.
 
-Lévi menemukan sebuah naskah Sanskerta di Nepal yang isinya identik dengan apa yang terpahat di relief Borobudur. Penemuan ini penting karena:
+Lévi menemukan sebuah naskah Sanskerta di Nepal yang isinya sangat sesuai dengan apa yang terpahat di relief Borobudur. Penemuan ini penting karena:
 
 - **Inskripsi Pendek**: Di atas beberapa panel relief yang belum selesai, ditemukan coretan instruksi singkat dalam aksara Kawi/Jawa Kuno (misalnya *virupa* yang berarti "wajah buruk"). Kata-kata ini ternyata adalah kata kunci yang diambil langsung dari teks Mahakarmawibhangga.
 - **Urutan Panel**: Urutan 160 panel di kaki Borobudur ternyata mengikuti sistematika bab demi bab yang ada dalam naskah tersebut.

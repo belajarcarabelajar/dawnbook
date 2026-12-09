@@ -1,6 +1,6 @@
 ## Pelatihan Umum dan Spesifik di Tempat Kerja
 
-Dalam kerangka Teori Modal Manusia (*Human Capital Theory*), pengembangan keterampilan tidak berhenti setelah seseorang menyelesaikan pendidikan formal. Sebagian besar akumulasi modal manusia justru terjadi saat seseorang melangkah ke dunia kerja melalui **Pelatihan di Tempat Kerja (On-the-Job Training/OJT)**.
+Dalam kerangka Teori Modal Manusia (*Human Capital Theory*), pengembangan keterampilan tidak berhenti setelah seseorang menyelesaikan pendidikan formal. Porsi yang signifikan dari akumulasi modal manusia justru terjadi saat seseorang melangkah ke dunia kerja melalui **Pelatihan di Tempat Kerja (On-the-Job Training/OJT)**.
 
 Jika pendidikan formal meletakkan fondasi pengetahuan dasar, maka pelatihan di tempat kerja adalah mekanisme yang mengasah keterampilan teoretis menjadi produktivitas nyata. Namun, tidak semua bentuk pelatihan memiliki sifat dan konsekuensi ekonomi yang sama. Mengapa perusahaan bersedia mendanai pelatihan sistem internalnya, tetapi enggan membiayai kursus bahasa Inggris, sekolah pilot, atau gelar akademik lanjut? Mengapa jenis keterampilan tertentu membuat gaji kamu naik di mana saja, sementara keterampilan lain hanya dihargai di kantor kamu saat ini?
 

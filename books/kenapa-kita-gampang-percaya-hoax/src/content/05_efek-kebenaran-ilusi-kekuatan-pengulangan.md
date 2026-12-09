@@ -63,7 +63,7 @@ Taktiknya sederhana. Sebut sesuatu berulang-ulang sampai ia terasa seperti keben
 
 ### Seberapa besar efeknya
 
-Efek ini **tidak** mengubah orang dalam sekejap dari yakin salah menjadi yakin benar. Dirangkum dari puluhan studi, efeknya tergolong kecil sampai sedang untuk sekali putaran. Tapi jangan tertipu kata "kecil". Bahayanya terletak pada **konsistensinya**, karena efek ini muncul berulang lintas puluhan penelitian, lintas topik, lintas jenis orang. Efek kecil yang bekerja terus-menerus, dikalikan jutaan paparan di lini masa media sosial, menjadi pengaruh yang besar. Kalau besar dorongan itu $d$ per paparan dan paparan terjadi $n$ kali, total dorongannya bergerak seiring $n$. Angka pastinya tidak penting di sini. Yang kecil, kalau diulang cukup sering, menjadi besar.
+Efek ini **tidak** mengubah orang dalam sekejap dari yakin salah menjadi yakin benar. Dirangkum dari puluhan studi, efeknya tergolong kecil sampai sedang untuk sekali putaran. Tapi jangan tertipu kata "kecil". Bahayanya terletak pada **konsistensinya**, karena efek ini muncul berulang lintas puluhan penelitian, lintas topik, lintas jenis orang. Efek kecil yang bekerja terus-menerus, dikalikan jutaan paparan di lini masa media sosial, menjadi pengaruh yang besar. Kalau besar dorongan itu $d$ per paparan dan paparan terjadi $n$ kali, total dorongannya cenderung bertambah seiring $n$, walau tambahan tiap paparan belum tentu sama besar. Angka pastinya tidak penting di sini. Yang kecil, kalau diulang cukup sering, menjadi besar.
 
 ### Dua cara menekan efek ini
 

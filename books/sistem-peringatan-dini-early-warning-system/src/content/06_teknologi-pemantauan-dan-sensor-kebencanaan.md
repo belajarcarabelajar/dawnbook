@@ -35,7 +35,7 @@ Tsunami dipantau melalui tide gauge di pantai dan buoy DART di laut dalam. Tide 
 
 ### 3. Radar, Satelit, dan Sensor Hidrometeorologi
 
-Untuk banjir dan cuaca ekstrem, BMKG mengoperasikan radar Doppler C-Band yang memindai awan hujan setiap 10 menit. Data radar dikombinasikan dengan satelit Himawari-8 yang memberi citra awan setiap 10 menit dengan resolusi 500 meter.
+Untuk banjir dan cuaca ekstrem, BMKG mengoperasikan radar Doppler C-Band yang memindai awan hujan setiap 10 menit. Data radar dikombinasikan dengan satelit Himawari-9 (pengganti Himawari-8) yang memberi citra awan setiap 10 menit dengan resolusi hingga 500 meter.
 
 Laju hujan dari radar diturunkan melalui hubungan empiris
 

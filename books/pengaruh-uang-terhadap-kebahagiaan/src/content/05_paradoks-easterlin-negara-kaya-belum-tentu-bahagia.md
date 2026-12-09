@@ -2,7 +2,7 @@
 
 Sebuah negara tumbuh hampir tanpa henti selama beberapa dekade, dengan pabrik bermunculan, jalan raya memanjang, dan pendapatan rata-ratanya naik tajam. Kalau kamu diminta menebak nasib rasa bahagia warganya, tebakan paling wajar tentu ikut naik, kan?
 
-Sekarang bagian yang membingungkan. Pada 1974, ekonom Richard Easterlin dari Universitas Pennsylvania menjodohkan catatan pertumbuhan ekonomi dengan hasil survei kebahagiaan, dua jenis data yang jarang dipertemukan. Dari Amerika Serikat, Jepang, hingga beberapa negara Eropa, ia menemukan bahwa pendapatan rata-rata naik terus, tetapi rata-rata rasa bahagia warga tidak ikut naik sebesar yang diduga. Ekonomi berlari kencang, kebahagiaan berjalan santai.
+Sekarang bagian yang membingungkan. Pada 1974, ekonom Richard Easterlin dari Universitas Pennsylvania menjodohkan catatan pertumbuhan ekonomi dengan hasil survei kebahagiaan, dua jenis data yang jarang dipertemukan. Dari survei di Amerika Serikat selama sekitar 25 tahun, ia menemukan bahwa pendapatan rata-rata naik terus, tetapi rata-rata rasa bahagia warga tidak ikut naik sebesar yang diduga. Ekonomi berlari kencang, kebahagiaan berjalan santai.
 
 Di bab sebelumnya kita melihat kontroversi serupa pada level individu. Kini pertanyaannya naik satu tingkat. Apakah hal yang sama juga berlaku untuk satu negara utuh? Jarak antara "seharusnya" dan "kenyataan" inilah yang melahirkan salah satu perdebatan terpanjang dalam ilmu ekonomi kebahagiaan.
 

@@ -6,7 +6,7 @@ Ketangguhan adalah kemampuan untuk mengenali kapan "daya"-mu menipis dan tahu pe
 
 ### 1. Biologi Stres
 
-Stres sering kali dianggap sebagai musuh, padahal secara biologis, stres adalah mekanisme pertahanan hidup. Saat menghadapi tantangan, tubuh kita mengaktifkan *Sympathetic Nervous System* (sistem saraf simpatik) yang melepaskan hormon **kortisol** dan **adrenalin**.
+Stres sering kali dianggap sebagai musuh, padahal secara biologis, stres adalah mekanisme pertahanan hidup. Saat menghadapi tantangan, tubuh kita mengaktifkan *Sympathetic Nervous System* (sistem saraf simpatik) yang memicu pelepasan **adrenalin**, disusul aksis HPA yang melepaskan **kortisol**.
 
 Dalam dosis kecil, ini disebut sebagai **Eustress** (stres positif) yang membantu kita tetap fokus dan waspada. Namun, jika terjadi terus-menerus, ia berubah menjadi **Distress** yang merusak sel tubuh dan menurunkan fungsi kognitif.
 
