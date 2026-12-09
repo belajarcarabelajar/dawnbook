@@ -28,7 +28,7 @@ Gangguan digital adalah "biaya tersembunyi" dalam pekerjaan. Setiap kali kamu be
 
 ### Strategi Praktis Mengurangi Gangguan
 
-Untuk meminimalkan gangguan, mulailah dengan mengatur jadwal otomatis pada sistem operasi atau aplikasi kerja agar masuk ke mode *Do Not Disturb* pada jam-jam sibuk. Tetapkan juga jendela waktu tertentu, misalnya pagi, siang, dan sore, khusus untuk memproses email dan obrolan. Di luar urusan komunikasi, pastikan juga desktop kamu bersih dari tab peramban yang berserakan. Lingkungan digital yang berantakan sama melelahkannya dengan meja fisik yang penuh tumpukan kertas.
+Untuk meminimalkan gangguan, mulailah dengan mengatur jadwal otomatis pada sistem operasi atau aplikasi kerja agar masuk ke mode *Do Not Disturb* pada jam-jam sibuk. Tetapkan juga jendela waktu tertentu, misalnya satu sesi singkat di sore hari, khusus untuk memproses email dan obrolan. Di luar urusan komunikasi, pastikan juga desktop kamu bersih dari tab peramban yang berserakan. Lingkungan digital yang berantakan sama melelahkannya dengan meja fisik yang penuh tumpukan kertas.
 
 *Audit Ruang Kerja Digital: Berapa banyak tab peramban web yang terbuka di layar perangkat saat ini? Berapa banyak di antaranya yang benar-benar relevan dengan tugas yang sedang dikerjakan?*
 
@@ -41,7 +41,7 @@ Digital minimalis memanfaatkan alat bantu digital untuk mempercepat tugas-tugas 
 Jika kamu mendapati dirimu melakukan hal yang sama berulang kali (misalnya, memindahkan data dari email ke spreadsheet), sudah saatnya beralih ke alat otomatisasi.
 
 **Folder Unduhan yang Merapikan Diri Sendiri**
-Seorang profesional kreatif mungkin menghabiskan 15 menit sehari hanya untuk merapikan folder unduhan. Dengan alat otomatisasi sederhana, tugas ini bisa dihilangkan selamanya. Alat itu cukup memindahkan file PDF dan gambar di folder unduhan ke folder tujuannya, sementara file jenis lain dibiarkan di tempatnya:
+Seorang profesional kreatif mungkin menghabiskan 15 menit sehari hanya untuk merapikan folder unduhan. Dengan alat otomatisasi sederhana, sebagian besar tugas ini bisa diotomatiskan. Alat itu cukup memindahkan file PDF dan gambar di folder unduhan ke folder tujuannya, sementara file jenis lain dibiarkan di tempatnya:
 
 | Jenis file | Dipindahkan ke |
 | --- | --- |

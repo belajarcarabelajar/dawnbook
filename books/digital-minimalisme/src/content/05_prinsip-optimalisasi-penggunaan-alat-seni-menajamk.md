@@ -51,7 +51,7 @@ $$
 - $V$ = Value (Nilai yang mendukung tujuan hidup kamu)
 - $D$ = Distraction (Waktu yang terbuang akibat gangguan atau notifikasi)
 
-**Fokus utama kita adalah memaksimalkan $V$ dan menekan $D$ hingga menyentuh angka nol.**
+**Fokus utama kita adalah memaksimalkan $V$ dan menekan $D$ serendah mungkin (mendekati nol).**
 
 ### 4. Kasus Penggunaan Dunia Nyata
 

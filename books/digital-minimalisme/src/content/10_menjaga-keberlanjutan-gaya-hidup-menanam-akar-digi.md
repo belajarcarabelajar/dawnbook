@@ -8,7 +8,7 @@ Digital minimalisme adalah praktik yang terus berjalan. Bayangkan kebun yang bar
 
 Sama seperti pemeriksaan kesehatan yang berguna mendeteksi penyakit sedini mungkin, ekosistem digital juga butuh **Audit Rutin**. Tanpa pemantauan ini, aplikasi-aplikasi yang tidak perlu dan kebiasaan lama akan diam-diam kembali, sebuah proses yang dikenal sebagai *digital creep*.
 
-Luangkan waktu setiap tiga bulan untuk mengevaluasi isi perangkat kamu. Tanyakan pada diri sendiri apakah sebuah aplikasi masih relevan dengan nilai-nilai yang kamu anut. Cermati pula apakah kehadirannya lebih banyak memberi manfaat atau justru menyedot perhatian. Jika memang masih dibutuhkan, cari format akses yang paling efisien, misalnya membiasakan diri membuka layanan tersebut hanya lewat komputer dan menghapusnya dari ponsel.
+Luangkan waktu setiap bulan untuk mengevaluasi isi perangkat kamu. Tanyakan pada diri sendiri apakah sebuah aplikasi masih relevan dengan nilai-nilai yang kamu anut. Cermati pula apakah kehadirannya lebih banyak memberi manfaat atau justru menyedot perhatian. Jika memang masih dibutuhkan, cari format akses yang paling efisien, misalnya membiasakan diri membuka layanan tersebut hanya lewat komputer dan menghapusnya dari ponsel.
 
 > **Penting:** Aplikasi yang tidak pernah disentuh dalam 30 hari terakhir layak langsung dihapus. Menahan aplikasi dengan dalih "siapa tahu nanti butuh" hanya menumpuk kekacauan. Kamu selalu bisa mengunduhnya lagi ketika situasinya benar-benar mendesak.
 
