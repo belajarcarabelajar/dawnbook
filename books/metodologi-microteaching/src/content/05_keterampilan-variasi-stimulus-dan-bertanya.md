@@ -38,7 +38,7 @@ Manusia memproses informasi melalui indra yang berbeda. Gunakan variasi:
 
 Selain pola satu arah ($\text{Guru} \rightarrow \text{Siswa}$), ciptakan juga pola berikut:
 
-- **Guru - Siswa:** Tanya jawab klasikal.
+- **Guru - Siswa (dua arah):** Tanya jawab klasikal.
 - **Siswa - Guru:** Siswa berinisiatif mengajukan pertanyaan.
 - **Siswa - Siswa:** Diskusi kelompok atau kerja berpasangan.
 

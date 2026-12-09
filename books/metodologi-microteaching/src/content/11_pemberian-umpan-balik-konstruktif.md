@@ -66,7 +66,7 @@ Menerima kritik sering kali memicu reaksi *fight-or-flight* di otak kita. Sebaga
 
 **Contoh Umpan Balik yang BURUK:** *"Andi, kamu tadi kelihatannya grogi banget ya? Suaranya nggak kedengeran sampai belakang. Terus tadi tujuannya juga nggak disebutin. Lain kali lebih berani ya."* (Dampaknya, Andi merasa diadili dan malu.)
 
-**Contoh Umpan Balik KONSTRUKTIF (Model SBI + Sandwich):** *"Andi, saya sangat suka cara kamu memberikan senyuman di awal kelas, itu membuat suasana jadi ramah (Positif). Namun, saat masuk ke materi inti, volume suara kamu agak menurun sehingga saya yang duduk di belakang sulit mendengar instruksimu (Situation & Behavior). Hal ini membuat saya sedikit bingung apa yang harus dikerjakan (Impact). Untuk sesi re-teaching nanti, mungkin kamu bisa mencoba mengambil napas dalam sebelum mulai dan menuliskan poin tujuan pembelajaran di papan tulis agar tidak terlewat (Saran/Solusi)."*
+**Contoh Umpan Balik KONSTRUKTIF (Model SBI + Sandwich):** *"Andi, saya sangat suka cara kamu memberikan senyuman di awal kelas, itu membuat suasana jadi ramah (Positif). Namun, saat melanjutkan kegiatan pembuka, volume suara kamu agak menurun sehingga saya yang duduk di belakang sulit mendengar instruksimu (Situation & Behavior). Hal ini membuat saya sedikit bingung apa yang harus dikerjakan (Impact). Saya juga belum mendengar tujuan pembelajaran disampaikan (Situation & Behavior). Untuk sesi re-teaching nanti, mungkin kamu bisa mencoba mengambil napas dalam sebelum mulai dan menuliskan poin tujuan pembelajaran di papan tulis agar tidak terlewat (Saran/Solusi)."*
 
 ### 6. Checklist Evaluasi Diri Pasca-Feedback
 
