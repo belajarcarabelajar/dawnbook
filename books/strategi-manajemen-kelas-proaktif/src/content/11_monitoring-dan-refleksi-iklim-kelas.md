@@ -41,8 +41,8 @@ Siswa adalah "konsumen" utama dari manajemen kelas kamu. Mereka merasakan langsu
 - **Exit Tickets (Tiket Keluar):** Sebelum pulang, siswa menuliskan satu hal yang mereka sukai dari cara kelas berjalan hari itu dan satu hal yang ingin mereka ubah.
 - **Metode "Stop, Start, Continue":**
 	- **Stop:** Apa yang harus guru berhenti lakukan karena menghambat belajar?
-		- **Start:** Apa yang harus guru mulai lakukan untuk membantu kelas lebih tertib?
-		- **Continue:** Apa yang sudah bagus dan harus dipertahankan?
+	- **Start:** Apa yang harus guru mulai lakukan untuk membantu kelas lebih tertib?
+	- **Continue:** Apa yang sudah bagus dan harus dipertahankan?
 
 *Jika kamu takut mendengar jawaban siswa, itu mungkin tanda bahwa kamu perlu mendengarnya.*
 

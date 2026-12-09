@@ -50,7 +50,9 @@ Tubuh kamu berkomunikasi lebih keras daripada suara kamu. Kehadiran guru (*Teach
 2. **Ekspresi Wajah:** Gunakan ekspresi yang konsisten dengan situasi. Senyuman hangat untuk menyapa, dan tatapan serius tetapi tenang untuk mengoreksi perilaku.
 3. **Isyarat Tangan:** Gunakan tangan untuk mengarahkan fokus (misalnya, menunjuk buku atau papan tulis) untuk memperkuat instruksi verbal.
 
-**Matematika Kehadiran Guru:** $K = W + (M \times B)$ Keterangan:
+**Matematika Kehadiran Guru:** $K = W + (M \times B)$
+
+Keterangan:
 
 - $K$: Efektivitas Kendali Kelas
 - $W$: *Withitness* (Kewaspadaan)

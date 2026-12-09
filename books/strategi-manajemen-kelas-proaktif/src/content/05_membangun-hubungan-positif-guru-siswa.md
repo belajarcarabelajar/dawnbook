@@ -15,8 +15,8 @@ Jangan hanya mengandalkan ingatan. Gunakan pendekatan sistematis untuk memetakan
 - **The 2x10 Strategy**: Luangkan waktu 2 menit selama 10 hari berturut-turut untuk berbicara dengan siswa yang paling menantang tentang topik **di luar sekolah**.
 - **Survei Non-Akademik**: Berikan kuesioner singkat di awal semester.
 	- *Apa hobi yang bisa kamu lakukan berjam-jam tanpa merasa lelah?*
-		- *Apa satu hal tentang caramu belajar yang kamu ingin Bapak/Ibu Guru ketahui?*
-		- *Siapa pahlawanmu di dunia nyata?*
+	- *Apa satu hal tentang caramu belajar yang kamu ingin Bapak/Ibu Guru ketahui?*
+	- *Siapa pahlawanmu di dunia nyata?*
 
 > **Rekening Bank Emosional** Bayangkan setiap interaksi positif adalah sebuah **setoran (deposit)** dan setiap teguran atau konflik adalah sebuah **penarikan (withdrawal)**. Jika kamu terus-menerus menarik saldo tanpa pernah menabung, hubungan akan "bangkrut", yang bermanifestasi dalam bentuk perlawanan atau sikap apatis siswa.
 
@@ -26,7 +26,7 @@ Kepercayaan (*Trust*) dibangun melalui konsistensi dan empati. Siswa perlu meras
 
 ### Komponen Utama Kepercayaan
 
-1. **Konsistensi**: Bersikaplah dapat diprediksi. Jika kamu berkata akan membantu mereka di jam istirahat, hadirilah.
+1. **Konsistensi**: Bersikaplah dapat diprediksi. Jika kamu berkata akan membantu mereka di jam istirahat, hadirlah.
 2. **Kerentanan Terukur**: Jangan takut mengakui kesalahan. Jika kamu salah menulis rumus di papan tulis, akui dengan santai. Ini menunjukkan bahwa belajar adalah proses yang boleh diwarnai kesalahan.
 3. **Mendengarkan Aktif**: Saat siswa berbicara, berikan perhatian penuh. Gunakan teknik *mirroring* (mengulang kembali inti pembicaraan mereka) untuk menunjukkan pemahaman.
 
@@ -74,9 +74,9 @@ Hubungan positif adalah "pelumas" bagi disiplin kelas. Saat hubungan sudah kuat,
 - **Pendekatan Reaktif (Tanpa Hubungan)**: "Budi, duduk tegak dan kerjakan tugasmu atau nilaimu Ibu kurangi!" Akibatnya, Budi semakin defensif atau membangkang.
 - **Pendekatan Proaktif (Berbasis Hubungan)**:
 	1. Dekati Budi dengan suara rendah (privasi).
-		2. Gunakan sentuhan ringan di bahu (jika sesuai budaya).
-		3. Tanyakan, *"Budi, kamu tidak seperti biasanya hari ini. Ada yang bisa Ibu bantu supaya kamu merasa lebih siap belajar?"*
-		4. Berikan pilihan, misalnya *"Mau istirahat 2 menit dulu atau kita kerjakan satu soal pertama bersama-sama?"*
+	2. Gunakan sentuhan ringan di bahu (jika sesuai budaya).
+	3. Tanyakan, *"Budi, kamu tidak seperti biasanya hari ini. Ada yang bisa Ibu bantu supaya kamu merasa lebih siap belajar?"*
+	4. Berikan pilihan, misalnya *"Mau istirahat 2 menit dulu atau kita kerjakan satu soal pertama bersama-sama?"*
 
 ## Lembar Profil Interaksi
 
