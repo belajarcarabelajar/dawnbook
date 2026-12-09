@@ -67,7 +67,12 @@ Di dalam "laboratorium" ini, berlaku siklus eksperimen:
 2. **Teach (Praktik):** Melakukan simulasi yang diamati oleh pembimbing dan rekan.
 3. **Feedback (Umpan Balik):** Melihat kembali performa melalui diskusi dan rekaman video.
 4. **Re-plan & Re-teach (Revisi & Praktik Ulang):** Memperbaiki apa yang kurang.
-   $$\text{Kualitas Guru} = \sum (\text{Latihan} + \text{Refleksi})^n$$
+
+   <div>
+   $$
+   \text{Kualitas Guru} = \sum (\text{Latihan} + \text{Refleksi})^n
+   $$
+   </div>
 
 Jika keempat langkah itu dijajarkan, urutannya tampak seperti ini.
 

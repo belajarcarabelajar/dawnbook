@@ -14,9 +14,11 @@ Analogi yang tepat adalah seorang atlet lari. Evaluasi akhirnya melihat kecepata
 
 Keberhasilan dalam fase ini diukur menggunakan formula sederhana berikut:
 
+<div>
 $$
 \text{Kompetensi} = (\text{Pengetahuan} \times \text{Keterampilan}) + \text{Refleksi}
 $$
+</div>
 
 Tanpa refleksi, pengalaman hanya akan menjadi rutinitas tanpa makna. Evaluasi akhir memastikan bahwa setiap detail kecil (mulai dari cara kamu bertanya hingga cara kamu mengelola kelas) telah dianalisis secara kritis.
 

@@ -73,9 +73,11 @@ Mari kita lihat bagaimana karakteristik ini diterapkan dalam sebuah skenario nya
 
 Secara kognitif, otak manusia memiliki batasan dalam memproses informasi baru yang terlalu kompleks (*Cognitive Load Theory*).
 
+<div>
 $$
 \text{Beban Kerja} = \frac{\text{Kompleksitas Variabel}}{\text{Kapasitas Fokus}}
 $$
+</div>
 
 Jika $\text{Kompleksitas Variabel}$ terlalu tinggi (30 siswa, 90 menit, semua keterampilan), maka $\text{Kapasitas Fokus}$ kita akan pecah. Dengan mengecilkan pembilang (penyederhanaan), kita meningkatkan kualitas fokus pada setiap detail kecil yang sering terabaikan.
 
