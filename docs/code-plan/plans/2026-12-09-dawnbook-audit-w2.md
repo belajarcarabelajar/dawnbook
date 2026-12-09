@@ -234,6 +234,7 @@ After PR A merges: claim `w2-fakta`, re-anchor the fact decisions on the new mai
 - [x] Step 3: Commit per book; ledger (0 wave2 rows); push; gates exit 0; quiz re-check (`commit_per_book.py` exit 0, 55 book commits, 11 by Kania Salsabila; `build_ledger.py --check` exit 0, 843 ids, no wave2 rows; at `28d36ca1` via ma-run: `check:structure`, `check:voice`, `check:headings`, three audit tests all exit 0; mdBook render of analisis-wacana-kritis (heading rename a1209-0060) exit 0, no internal link to the old anchor; quiz data lives outside the repository and is re-judged there)
 
 ### Task T8: Fact PR
+Manual check B, 2026-12-09: owner approved the 15-pair sample ("Looks right, open PR").
 Show 15 before and after pairs with their sources; ask the Manual check gate; open PR B. Merge and deploy are asked separately.
 
 ## Backlog (LATER)
