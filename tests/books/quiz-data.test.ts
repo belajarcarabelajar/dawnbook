@@ -54,6 +54,10 @@ describe("pilot quiz data", () => {
           problems.push(`${key}: not a quiz key`);
           continue;
         }
+        if (questions.length === 0) {
+          problems.push(`${key}: no questions`);
+          continue;
+        }
         const source = join(ROOT, "books", slug, "src/content", `${match[1]}.md`);
         if (!existsSync(source)) {
           problems.push(`${key}: chapter file missing`);
