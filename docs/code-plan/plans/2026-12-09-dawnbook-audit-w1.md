@@ -148,14 +148,14 @@ flowchart LR
 **Reasoning Lenses:** investigative (each decision is a claim until the validator and reviewer pass it), critical (a third same-model pass is not review: the reviewer is a separate agent on old and new pairs, plus the owner sample), verification (exact-diff guard, RED-first regression test, gate exit codes).
 
 **Acceptance Criteria:**
-- [ ] AC-1: every wave-1 decision passes the validator (old text unique, no em dash, no "Anda", no emoji, no new namun/melainkan, URLs and HTML comments unchanged, math and code unchanged unless flagged).
-- [ ] AC-2: every flagged decision (adapt, math or code, list indentation, heading) has a reviewer verdict, and each P1 or P2 problem is fixed or the decision becomes reject or backlog.
-- [ ] AC-3: the regression test fails on the base tree and passes after the edits.
-- [ ] AC-4: the worktree equals the prediction (base plus the approved edits) and no other file changed.
-- [ ] AC-5: one commit per book, author from book.toml.
-- [ ] AC-6: the ledger has one line per finding (843) and LEDGER.md lists counts and the backlog; structure, voice, headings and both audit tests exit 0 via ma-run.
-- [ ] AC-7: the owner has seen 15 before and after pairs and answered the Manual check gate.
-- [ ] AC-8: one pull request is open and recorded in the PR registry.
+- [x] AC-1: every wave-1 decision passes the validator (old text unique, no em dash, no "Anda", no emoji, no new namun/melainkan, URLs and HTML comments unchanged, math and code unchanged unless flagged). Evidence: `validate_triage.py` exit 0 (final run after the a1209-0606 override).
+- [x] AC-2: every flagged decision (adapt, math or code, list indentation, heading) has a reviewer verdict, and each P1 or P2 problem is fixed or the decision becomes reject or backlog. Evidence: `triase-w1/review.md` 0 P1; the P2 a1209-0486 moved to backlog.
+- [x] AC-3: the regression test fails on the base tree and passes after the edits. Evidence: test exit 1 on base (37 fail), exit 0 after edits; at `99cc5bc8` via ma-run exit 0.
+- [x] AC-4: the worktree equals the prediction (base plus the approved edits) and no other file changed. Evidence: `verify_applied.py` exit 0 (78 predicted, 0 mismatching, 0 unexpected).
+- [x] AC-5: one commit per book, author from book.toml. Evidence: 37 book commits from `commit_per_book.py` (exit 0) plus two follow-up commits (elastisitas `e43bbc6e`, resiliensi `c249705c`), authors per book.toml; Kania commits carry the section 18 trailer.
+- [x] AC-6: the ledger has one line per finding (843) and LEDGER.md lists counts and the backlog; structure, voice, headings and both audit tests exit 0 via ma-run. Evidence: `build_ledger.py --check` exit 0 (843 ids); at `99cc5bc8` via ma-run voice, structure, headings, audit tests each exit 0.
+- [x] AC-7: the owner has seen 15 before and after pairs and answered the Manual check gate. Evidence: Manual check gate answered "Looks right, open PR" (2026-12-09).
+- [x] AC-8: one pull request is open and recorded in the PR registry. Evidence: PR #313, registry state open.
 
 **Traceability:**
 
@@ -209,36 +209,36 @@ flowchart LR
 
 ### Task T1: Validate the wave-1 decisions
 Already run once on 2026-12-09: `validate_triage.py` exit 0, 180 decisions; a planted unflagged math change made it exit 1 (control). Re-run before T2.
-- [ ] Step 1: Run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w1` | expect: exit 0 | retry: 0 | on_fail: fix the decision lines, rerun
+- [x] Step 1: Run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w1` | expect: exit 0 | retry: 0 | on_fail: fix the decision lines, rerun
 
 ### Task T2: Independent review of flagged decisions
 A reviewer agent (not the triage model) reads every adapt decision, every edit that touches math or code, every list-indentation fix and every heading edit as an old and new pair in its chapter context, and writes `triase-w1/review.md` with P1 (wrong or breaks a rule), P2 (worse than needed) and P3 (taste) per id. The parent fixes each P1 and P2 in `decisions.jsonl` (edit the line, or turn it into reject or backlog) and reruns the validator.
-- [ ] Step 1: Dispatch the reviewer with the flagged ids and chapter paths; read the report
-- [ ] Step 2: Patch the decisions; run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w1` | expect: exit 0 | retry: 0 | on_fail: fix and rerun
+- [x] Step 1: Dispatch the reviewer with the flagged ids and chapter paths; read the report
+- [x] Step 2: Patch the decisions; run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w1` | expect: exit 0 | retry: 0 | on_fail: fix and rerun
 
 ### Task T3: Regression test, RED
 `make_regression_data.py` writes `tests/books/audit-fixes-2026-12-09.data.json` from the reviewed apply and adapt edits, in the 2026-10-24 format (`o`: removed text that must not return, when `old` is not inside `new`; `n`: fixed text that must be present otherwise). The test file copies the shape of `tests/books/audit-fixes-2026-10-24.test.ts`.
-- [ ] Step 1: Write the data generator and the test
-- [ ] Step 2: Run | cmd: `HEAVY_LOCAL=tes-satu-berkas bun test tests/books/audit-fixes-2026-12-09.test.ts` | expect: exit 1 (one failure per touched book) | retry: 0 | on_fail: a pass here means the data is wrong; fix it
-- [ ] Step 3: Parent commits the test and data by path
+- [x] Step 1: Write the data generator and the test
+- [x] Step 2: Run | cmd: `HEAVY_LOCAL=tes-satu-berkas bun test tests/books/audit-fixes-2026-12-09.test.ts` | expect: exit 1 (one failure per touched book) | retry: 0 | on_fail: a pass here means the data is wrong; fix it
+- [x] Step 3: Parent commits the test and data by path
 
 ### Task T4: Apply with the Edit tool, then the exact-diff guard
 Fan-out: four implementer subagents, each owning a disjoint set of about nine books, apply that set's apply and adapt edits with the Edit tool in the session worktree, in file order, and nothing else; no git writes. `verify_applied.py` rebuilds the prediction (base file plus edits) for every touched chapter, compares it byte for byte with the worktree, and lists any other changed file under `books/`.
-- [ ] Step 1: Write `verify_applied.py`; run it before the edits | expect: exit 1 (mismatch in every touched file)
-- [ ] Step 2: Dispatch the four implementers; gather their reports
-- [ ] Step 3: Run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w1` | expect: exit 0 | retry: 0 | on_fail: fix the deviating file with the Edit tool, rerun
-- [ ] Step 4: Run | cmd: `HEAVY_LOCAL=tes-satu-berkas bun test tests/books/audit-fixes-2026-12-09.test.ts` | expect: exit 0 | retry: 0 | on_fail: back to Step 3
+- [x] Step 1: Write `verify_applied.py`; run it before the edits | expect: exit 1 (mismatch in every touched file)
+- [x] Step 2: Dispatch the four implementers; gather their reports
+- [x] Step 3: Run | cmd: `python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w1` | expect: exit 0 | retry: 0 | on_fail: fix the deviating file with the Edit tool, rerun
+- [x] Step 4: Run | cmd: `HEAVY_LOCAL=tes-satu-berkas bun test tests/books/audit-fixes-2026-12-09.test.ts` | expect: exit 0 | retry: 0 | on_fail: back to Step 3
 
 ### Task T5: One commit per book
 Author from each book's `book.toml`; message `content(books): apply the 2026-12-09 audit fixes to <slug>`. Stage `books/<slug>/src` by path; check `git show --name-only HEAD` after each commit (A34).
-- [ ] Step 1: Commit per book
-- [ ] Step 2: Run | cmd: `git diff --quiet HEAD -- books tests` | expect: exit 0 | retry: 0 | on_fail: commit what is left
+- [x] Step 1: Commit per book
+- [x] Step 2: Run | cmd: `git diff --quiet HEAD -- books tests` | expect: exit 0 | retry: 0 | on_fail: commit what is left
 
 ### Task T6: Ledger and gates
 `build_ledger.py` writes `docs/audits/2026-12-09-batch-audit/ledger.jsonl` (843 lines: wave-1 outcome from the decisions; `wave2` for the 504 fakta and logika findings in prose; `backlog` for Referensi, math and code outside the word-only rule, and `ragu`; `reject` for the 38 the second opinion found invalid) and `LEDGER.md` (counts, backlog list). `--check` verifies 843 unique ids and that every applied edit's `new` text is in its chapter. Push the branch, then run the gates through ma-run.
-- [ ] Step 1: Write the ledger tool; run `--check` | expect: exit 0
-- [ ] Step 2: Push the session branch with an explicit refspec
-- [ ] Step 3: Run the four ma-run gates in parallel | expect: exit 0 each | retry: 1 | on_fail: fix the cause in the affected chapter or test, recommit, rerun
+- [x] Step 1: Write the ledger tool; run `--check` | expect: exit 0
+- [x] Step 2: Push the session branch with an explicit refspec
+- [x] Step 3: Run the four ma-run gates in parallel | expect: exit 0 each | retry: 1 | on_fail: fix the cause in the affected chapter or test, recommit, rerun
 
 ### Task T7: Owner sample check
 Show 15 before and after pairs (all categories, including the flagged math or code ones) and the gate exit codes in chat, then ask the `Manual check` gate. A note that something is wrong loops back to T4 for that book.
