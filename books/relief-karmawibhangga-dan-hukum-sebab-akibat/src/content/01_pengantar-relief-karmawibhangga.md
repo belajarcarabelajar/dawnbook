@@ -34,7 +34,7 @@ Mengapa para arsitek masa lalu (pada masa Wangsa Shailendra) bersusah payah mema
 
 ### A. Sebagai Alat Didaktik (Pendidikan Moral)
 
-Pada abad ke-8 dan ke-9, tingkat literasi masyarakat tentu berbeda dengan sekarang. Relief ini berfungsi sebagai **"Kitab Visual"**. Rakyat jelata dapat belajar tentang etika hanya dengan melihat gambar tanpa perlu membaca teks Sanskerta yang rumit.
+Pada abad ke-8 dan ke-9, tingkat literasi masyarakat tentu berbeda dengan sekarang. Relief ini berfungsi sebagai **"Kitab Visual"**. Secara gagasan, rakyat jelata dapat belajar tentang etika hanya dengan melihat gambar tanpa perlu membaca teks Sanskerta yang rumit.
 
 ### B. Visualisasi Hukum Sebab-Akibat
 
