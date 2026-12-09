@@ -48,6 +48,14 @@
    {
     "f": "books/aerodinamika-dan-desain-airfoil/src/content/11_desain-wingtip-dan-reduksi-vorteks.md",
     "o": "Penghematan konsumsi bahan bakar hingga ratusan ribu liter per armada per tahun."
+   },
+   {
+    "f": "books/aerodinamika-dan-desain-airfoil/src/content/01_pengantar-aerodinamika-pesawat-terbang.md",
+    "o": "sayap sebesar $0.5 \\text{ m}^2$"
+   },
+   {
+    "f": "books/aerodinamika-dan-desain-airfoil/src/content/01_pengantar-aerodinamika-pesawat-terbang.md",
+    "o": "{0.5 \\text{ m}^2}"
    }
   ],
   "analisis-ekspresif-9-summers-10-autumns": [
@@ -86,6 +94,18 @@
    {
     "f": "books/analisis-ekspresif-9-summers-10-autumns/src/content/11_kajian-ekspresif-kondisi-masa-kecil-pengarang.md",
     "o": "belajar di bawah redupnya lampu minyak petromaks di Batu"
+   },
+   {
+    "f": "books/analisis-ekspresif-9-summers-10-autumns/src/content/07_latar-tempat-latar-waktu-dan-latar-sosial-dalam-novel-9-summers-10-autumns.md",
+    "o": "### Pilihan Kata yang Membedakan Kedua Latar\n\n"
+   },
+   {
+    "f": "books/analisis-ekspresif-9-summers-10-autumns/src/content/01_latar-belakang-kritik-sastra-ekspresif.md",
+    "o": "agen utama pencipta makna:\n\n> \"Pendekatan ekspresif menitikberatkan analisis pada hubungan genetik-kausalitas antara karya sastra dengan latar belakang psikologis dan sosiologis pengarangnya.\""
+   },
+   {
+    "f": "books/analisis-ekspresif-9-summers-10-autumns/src/content/10_kajian-ekspresif-nilai-religi-dan-ketaatan-pada-tuhan.md",
+    "o": "salat Tahajut.”"
    }
   ],
   "analisis-wacana-kritis-awk-dalam-kriminologi": [
@@ -374,6 +394,30 @@
    {
     "f": "books/elastisitas-harga-permintaan-dan-penawaran/src/content/05_determinan-yang-mempengaruhi-elastisitas-permintaan.md",
     "o": "Starbucks atau Point Cafe?"
+   },
+   {
+    "f": "books/elastisitas-harga-permintaan-dan-penawaran/src/content/04_klasifikasi-dan-derajat-elastisitas-permintaan.md",
+    "o": "Nilai Koefisien ($|\\text{E}_d|$)"
+   },
+   {
+    "f": "books/elastisitas-harga-permintaan-dan-penawaran/src/content/04_klasifikasi-dan-derajat-elastisitas-permintaan.md",
+    "o": "| **Elastis** | $|\\text{E}_d| > 1$"
+   },
+   {
+    "f": "books/elastisitas-harga-permintaan-dan-penawaran/src/content/04_klasifikasi-dan-derajat-elastisitas-permintaan.md",
+    "o": "$|\\text{E}_d| < 1$"
+   },
+   {
+    "f": "books/elastisitas-harga-permintaan-dan-penawaran/src/content/04_klasifikasi-dan-derajat-elastisitas-permintaan.md",
+    "o": "$|\\text{E}_d| = 1$"
+   },
+   {
+    "f": "books/elastisitas-harga-permintaan-dan-penawaran/src/content/04_klasifikasi-dan-derajat-elastisitas-permintaan.md",
+    "o": "$|\\text{E}_d| = 0$"
+   },
+   {
+    "f": "books/elastisitas-harga-permintaan-dan-penawaran/src/content/04_klasifikasi-dan-derajat-elastisitas-permintaan.md",
+    "o": "$|\\text{E}_d| = \\infty$"
    }
   ],
   "etimologi-dan-derivasi-anthropos": [
@@ -422,6 +466,14 @@
    {
     "f": "books/filosofi-stoikisme/src/content/04_tiga-pilar-stoikisme-logika-fisika-dan-etika.md",
     "o": "dan gravitasi atau atom hanya sebagian darinya"
+   },
+   {
+    "f": "books/filosofi-stoikisme/src/content/07_memahami-pathe-ketika-emosi-menjadi-penyakit-jiwa.md",
+    "o": "Kesan sebagai data mentah dari panca indra menuju"
+   },
+   {
+    "f": "books/filosofi-stoikisme/src/content/07_memahami-pathe-ketika-emosi-menjadi-penyakit-jiwa.md",
+    "o": "data mentah dari panca indra\"]"
    }
   ],
   "fungsi-manajemen-poac": [
@@ -458,6 +510,10 @@
    {
     "f": "books/gegar-budaya/src/content/08_strategi-koping-dan-manajemen-stres-budaya.md",
     "o": "Secara psikologis, tingkat stres yang kamu rasakan selama proses adaptasi dapat digambarkan dengan formula sederhana:"
+   },
+   {
+    "f": "books/gegar-budaya/src/content/03_fase-2-tahap-krisis-atau-penolakan.md",
+    "o": "kelelahan linguistik ($\\text{Linguistic Fatigue}$)"
    }
   ],
   "geopolitik-dalam-sejarah-piala-dunia": [
@@ -686,6 +742,10 @@
    {
     "f": "books/matriks-keputusan-decision-matrix/src/content/05_langkah-2-menentukan-kriteria-penilaian.md",
     "o": "Berikut adalah contoh identifikasi kriteria penilaian yang bisa kamu buat:"
+   },
+   {
+    "f": "books/matriks-keputusan-decision-matrix/src/content/03_anatomi-dan-komponen-utama-membedah-struktur-matriks-keputusan.md",
+    "o": "Jika $w$ adalah bobot"
    }
   ],
   "mekanisme-koping-dan-manajemen-stres": [
@@ -732,6 +792,22 @@
    {
     "f": "books/menemukan-tujuan-hidup-ikigai/src/content/07_menciptakan-nilai.md",
     "o": "Perlu diingat bahwa tujuan utamanya adalah mencapai kemandirian finansial."
+   },
+   {
+    "f": "books/menemukan-tujuan-hidup-ikigai/src/content/02_empat-pilar-utama-ikigai.md",
+    "o": "\n## 1\\. Apa yang Kamu Cintai\n"
+   },
+   {
+    "f": "books/menemukan-tujuan-hidup-ikigai/src/content/02_empat-pilar-utama-ikigai.md",
+    "o": "\n## 2\\. Apa yang Kamu Kuasai\n"
+   },
+   {
+    "f": "books/menemukan-tujuan-hidup-ikigai/src/content/02_empat-pilar-utama-ikigai.md",
+    "o": "\n## 3\\. Apa yang Dibutuhkan Dunia\n"
+   },
+   {
+    "f": "books/menemukan-tujuan-hidup-ikigai/src/content/02_empat-pilar-utama-ikigai.md",
+    "o": "\n## 4\\. Apa yang Dapat Menghasilkan Uang\n"
    }
   ],
   "metakognisi": [
@@ -798,6 +874,10 @@
    {
     "f": "books/multiple-intelligences/src/content/13_melihat-kacamata-kritis.md",
     "o": "Banyak ahli psikologi kognitif, termasuk George Miller, berpendapat"
+   },
+   {
+    "f": "books/multiple-intelligences/src/content/07_kecerdasan-interpersonal.md",
+    "o": "gerak tubuh $\\text{gesture}$."
    }
   ],
   "neurobiologi-motivasi-dopamin": [
@@ -1044,6 +1124,42 @@
    {
     "f": "books/peluruhan-beta/src/content/12_keamanan-dan-proteksi-radiasi-beta.md",
     "o": "hingga beberapa milimeter atau sentimeter, tergantung energinya"
+   },
+   {
+    "f": "books/peluruhan-beta/src/content/10_laju-peluruhan-dan-waktu-paruh.md",
+    "o": "($\\approx 2.718$)"
+   },
+   {
+    "f": "books/peluruhan-beta/src/content/10_laju-peluruhan-dan-waktu-paruh.md",
+    "o": "\\implies 0.693 = \\lambda T_{1/2}$"
+   },
+   {
+    "f": "books/peluruhan-beta/src/content/10_laju-peluruhan-dan-waktu-paruh.md",
+    "o": "\\frac{0.693}{\\lambda}"
+   },
+   {
+    "f": "books/peluruhan-beta/src/content/10_laju-peluruhan-dan-waktu-paruh.md",
+    "o": "$3.7 \\times 10^{10} \\text{ Bq}$"
+   },
+   {
+    "f": "books/peluruhan-beta/src/content/11_aplikasi-dan-manfaat-peluruhan-beta.md",
+    "o": "\n### 3. Bidang Arkeologi\n"
+   },
+   {
+    "f": "books/peluruhan-beta/src/content/11_aplikasi-dan-manfaat-peluruhan-beta.md",
+    "o": "\n### Detektor Ionisasi dan Kromatografi Gas\n"
+   },
+   {
+    "f": "books/peluruhan-beta/src/content/11_aplikasi-dan-manfaat-peluruhan-beta.md",
+    "o": "\n### Isotop dan Fungsinya per Bidang\n"
+   },
+   {
+    "f": "books/peluruhan-beta/src/content/11_aplikasi-dan-manfaat-peluruhan-beta.md",
+    "o": "\n#### Siklus Karbon-14\n"
+   },
+   {
+    "f": "books/peluruhan-beta/src/content/11_aplikasi-dan-manfaat-peluruhan-beta.md",
+    "o": "\n#### Analogi Jam Pasir\n"
    }
   ],
   "pembelajaran-multidisiplin": [
@@ -1280,6 +1396,10 @@
    {
     "f": "books/psikologi-positif/src/content/12_penerapan-psikologi-positif-dalam-kehidupan-sehari-hari.md",
     "o": "berpotensi hidup 7 hingga 10 tahun lebih lama"
+   },
+   {
+    "f": "books/psikologi-positif/src/content/03_emosi-positif-dan-teori-broaden-and-build.md",
+    "o": "Dalam persamaan ini, $R$ melambangkan"
    }
   ],
   "quarter-life-crisis": [
@@ -1310,6 +1430,14 @@
    {
     "f": "books/quarter-life-crisis/src/content/03_penyebab-utama-di-balik-krisis-usia-20-an.md",
     "o": "**Transisi Kerja:** Budi kaget karena kerja kerasnya di kantor tidak langsung membuahkan pujian seperti saat di kampus."
+   },
+   {
+    "f": "books/quarter-life-crisis/src/content/01_memahami-quarter-life-crisis.md",
+    "o": "tidak seindah di film-film. $\\text{Krisis} = \\text{Ekspektasi} - \\text{Realitas}$\n"
+   },
+   {
+    "f": "books/quarter-life-crisis/src/content/12_mengubah-krisis-menjadi-transformasi-positif-menemukan-versi-terbaik-dirimu.md",
+    "o": "Berikan tanda cek pada poin yang sudah atau sedang kamu rasakan:"
    }
   ],
   "relief-karmawibhangga-dan-hukum-sebab-akibat": [
@@ -1588,6 +1716,10 @@
    {
     "f": "books/soft-power-jepang-lewat-manga-dan-anime/src/content/04_akira-pokemon-dan-gelombang-pertama-ke-barat.md",
     "o": "dan 172 juta dolar AS di seluruh dunia"
+   },
+   {
+    "f": "books/soft-power-jepang-lewat-manga-dan-anime/src/content/11_doraemon-elex-dan-penggemar-indonesia.md",
+    "o": "Rajawali Grafitti Press"
    }
   ],
   "state-of-flow": [
@@ -1828,6 +1960,18 @@
    {
     "f": "books/tonsilektomi/src/content/13_manfaat-jangka-panjang-tonsilektomi.md",
     "o": "sering menimbulkan nyeri telan (odinofagia) pada anak-anak"
+   },
+   {
+    "f": "books/tonsilektomi/src/content/12_tanda-bahaya-dan-kapan-menghubungi-dokter.md",
+    "o": "$37.5^\\circ\\text{C} - 38^\\circ\\text{C}$"
+   },
+   {
+    "f": "books/tonsilektomi/src/content/12_tanda-bahaya-dan-kapan-menghubungi-dokter.md",
+    "o": "mencapai lebih dari $38.5^\\circ\\text{C}$"
+   },
+   {
+    "f": "books/tonsilektomi/src/content/12_tanda-bahaya-dan-kapan-menghubungi-dokter.md",
+    "o": "| Demam tinggi lebih dari $38.5^\\circ\\text{C}$ |"
    }
   ],
   "virtue-ethics-aristoteles": [
