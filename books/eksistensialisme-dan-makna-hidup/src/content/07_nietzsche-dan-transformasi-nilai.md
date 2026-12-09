@@ -60,7 +60,7 @@ Bayangkan seseorang bernama Budi. Selama 10 tahun, Budi bekerja sebagai akuntan 
 
 - **Kesehatan Mental:** Berhenti membandingkan diri dengan standar "sukses" di media sosial dan mulai mendefinisikan apa itu "hidup yang baik" menurut versi pribadimu.
 - **Kreativitas:** Berani mendobrak aturan genre dalam seni atau musik untuk menciptakan gaya yang benar-benar autentik.
-- **Kepemimpinan:** Menjadi pemimpin yang menjalankan prosedur lama sambil berani mengambil risiko untuk menciptakan budaya kerja yang memberdayakan potensi individu.
+- **Kepemimpinan:** Menjadi pemimpin yang tidak berhenti pada prosedur lama dan berani mengambil risiko untuk menciptakan budaya kerja yang memberdayakan potensi individu.
 
 ## Ringkasan Konsep
 

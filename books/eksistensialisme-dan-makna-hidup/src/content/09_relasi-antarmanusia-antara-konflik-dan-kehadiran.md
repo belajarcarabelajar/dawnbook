@@ -26,7 +26,7 @@ Kutipan Sartre yang paling terkenal, *"L'enfer, c'est les autres"* (Neraka adala
 
 Lewat kutipan itu, Sartre ingin menunjukkan beberapa realitas hubungan kita dengan sesama, tanpa menyatakan bahwa hubungan sosial selalu buruk. Pertama, ada penghakiman yang tidak bisa kita hindari dari penilaian orang lain. Kedua, kita terjebak dalam ketergantungan identitas; kita membutuhkan mereka untuk memahami diri sendiri, meskipun pandangan mereka sering kali menyempitkan atau keliru. Akhirnya, orang lain berfungsi sebagai cermin yang memaksa kita menghadapi bagian-bagian diri yang selama ini ingin kita sangkal.
 
-> **Sudut Pandang Utama:** Istilah "neraka" di sini menggambarkan kondisi ketika kita membiarkan diri menjadi **tawanan** dari persepsi orang lain. Saat hubungan sosial memburuk, pandangan mereka otomatis membatasi cara kita memandang diri sendiri.
+> **Sudut Pandang Utama:** Istilah "neraka" di sini menggambarkan kondisi ketika kita membiarkan diri menjadi **tawanan** dari persepsi orang lain. Saat hubungan sosial memburuk dan kita menyerahkan definisi diri kepada mereka, pandangan mereka mulai membatasi cara kita memandang diri sendiri.
 
 ## 3. Pencarian Pengakuan
 
