@@ -14,9 +14,7 @@ Novel *9 Summers 10 Autumns* karya Iwan Setyawan adalah representasi nyata dari 
 
 ### Landasan Pendekatan Ekspresif dalam Kritik Sastra
 
-Pendekatan ekspresif dalam kritik sastra memandang karya sastra sebagai produk luapan emosi, pemikiran, imajinasi, dan kepribadian pengarangnya (Abrams dalam Fitri dkk., 2024). Pendekatan ini menempatkan pengarang sebagai agen utama pencipta makna:
-
-> "Pendekatan ekspresif menitikberatkan analisis pada hubungan genetik-kausalitas antara karya sastra dengan latar belakang psikologis dan sosiologis pengarangnya."
+Pendekatan ekspresif dalam kritik sastra memandang karya sastra sebagai produk luapan emosi, pemikiran, imajinasi, dan kepribadian pengarangnya (Abrams dalam Fitri dkk., 2024). Pendekatan ini menempatkan pengarang sebagai agen utama pencipta makna. Analisisnya bertumpu pada hubungan genetik-kausalitas antara karya sastra dan latar belakang psikologis serta sosiologis pengarangnya.
 
 Melalui lensa ekspresif, novel *9 Summers 10 Autumns* berfungsi sebagai media katarsis emosional bagi Iwan Setyawan untuk mengekspresikan:
 - **Nostalgia Masa Kecil**: Memori tentang kesederhanaan hidup di kaki Gunung Panderman.

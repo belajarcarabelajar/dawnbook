@@ -4,7 +4,7 @@
 
 Nilai religi dalam kisah ini terekspresikan melalui perilaku keagamaan tokoh utama saat menghadapi tekanan batin di perantauan. Hubungan spiritual dengan Tuhan menjadi penopang utama bagi Iwan Setyawan saat dilanda kerinduan dan kesepian di New York:
 
-> “Di tengah kerinduan yang dalam, aku menemukan kedamaian yang luas dalam salat lima waktu, ada yang tersembuhkan dalam salat Tahajut.” (Hlm. 109-110)
+> “Di tengah kerinduan yang dalam, aku menemukan kedamaian yang luas dalam salat lima waktu, ada yang tersembuhkan dalam salat Tahajut [sic].” (Hlm. 109-110)
 
 Ekspresi spiritual ini menegaskan bahwa ketaatan kepada Tuhan merupakan bagian mendasar dalam struktur kejiwaan pengarang, membantunya mengatasi rasa keterasingan budaya (*cultural isolation*) dan memulihkan kekuatan batinnya.
 

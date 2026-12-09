@@ -54,6 +54,4 @@ Kontras ini menjadi sumber utama konflik batin tokoh Iwan. Keberadaannya di New 
 
 *Bagaimana latar sosial kemiskinan di Kota Batu pada dekade 1970-an hingga 1990-an membentuk cara pandang Iwan terhadap nilai sebuah materi atau uang ketika ia sudah hidup berkecukupan di New York? Apakah kemakmuran finansial melunturkan nilai-nilai moral kesederhanaan yang diajarkan oleh ibunya?*
 
-### Pilihan Kata yang Membedakan Kedua Latar
-
 Latar tempat dan suasana yang kontras tersebut diekspresikan secara estetis lewat pilihan kata yang khas.
