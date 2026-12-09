@@ -114,5 +114,14 @@
   "dmca.counter.title": "4. Prosedur Sanggahan (Counter-Notification)",
   "dmca.counter.body": "Jika konten Anda diturunkan atau dinonaktifkan sebagai akibat dari pemberitahuan DMCA dan Anda meyakini bahwa hal tersebut terjadi karena kekeliruan atau salah identifikasi, Anda dapat mengirimkan sanggahan tertulis sesuai 17 U.S.C. § 512(g)(3) yang memuat detail kontak Anda, identifikasi materi yang dihapus, persetujuan yurisdiksi, dan pernyataan di bawah sumpah.",
   "dmca.repeat.title": "5. Kebijakan Pelanggaran Berulang",
-  "dmca.repeat.body": "Sesuai dengan DMCA dan peraturan perundang-undangan yang berlaku, Dawnbook menerapkan kebijakan penonaktifan hak kontributor atau akses akun bagi pengguna yang terbukti melakukan pelanggaran hak cipta berulang kali."
+  "dmca.repeat.body": "Sesuai dengan DMCA dan peraturan perundang-undangan yang berlaku, Dawnbook menerapkan kebijakan penonaktifan hak kontributor atau akses akun bagi pengguna yang terbukti melakukan pelanggaran hak cipta berulang kali.",
+  "hub.kuis": "Kuis",
+  "kuis.title": "Skor Kuis",
+  "kuis.subtitle": "Skor terakhir dan terbaik dari setiap kuis bab yang sudah kamu kerjakan.",
+  "kuis.loading": "Memuat skor...",
+  "kuis.empty": "Kamu belum mengerjakan kuis.",
+  "kuis.signin": "Masuk untuk melihat skor kuismu",
+  "kuis.error": "Skor kuis belum bisa dimuat. Coba lagi nanti.",
+  "kuis.latest": "Terakhir",
+  "kuis.best": "Terbaik"
 }
