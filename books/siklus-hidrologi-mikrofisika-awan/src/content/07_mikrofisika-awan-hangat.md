@@ -12,11 +12,19 @@ Pertumbuhan tetesan air melalui kondensasi uap mengikuti hukum penambahan hasil 
 
 Secara matematis, laju pertumbuhan massa melalui difusi dirumuskan sebagai berikut:
 
-$$ \frac{\text{d}m}{\text{d}t} \propto r $$
+<div>
+$$
+\frac{\text{d}m}{\text{d}t} \propto r
+$$
+</div>
 
 Karena massa tetesan berbanding lurus dengan pangkat tiga radiusnya ($m \propto r^3$), maka laju pertumbuhan radiusnya adalah:
 
-$$ \frac{\text{d}r}{\text{d}t} \propto \frac{1}{r} $$
+<div>
+$$
+\frac{\text{d}r}{\text{d}t} \propto \frac{1}{r}
+$$
+</div>
 
 Artinya, saat $r$ membesar, nilai $\frac{\text{d}r}{\text{d}t}$ semakin mengecil. Untuk mencapai ukuran tetes hujan hanya dengan mengandalkan difusi, diperlukan waktu berhari-hari, padahal awan kumulus mampu menghasilkan hujan hanya dalam waktu 20–30 menit.
 
@@ -26,7 +34,11 @@ Inti dari proses *collision-coalescence* adalah perbedaan **kecepatan terminal**
 
 Untuk tetesan sangat kecil (radius $r < 40\ \mu\text{m}$), berlaku **Hukum Stokes**:
 
-$$ V_{\text{t}} = \frac{2 r^2 g (\rho_{\text{l}} - \rho_{\text{a}})}{9 \eta} $$
+<div>
+$$
+V_{\text{t}} = \frac{2 r^2 g (\rho_{\text{l}} - \rho_{\text{a}})}{9 \eta}
+$$
+</div>
 
 Keterangan variabel:
 
@@ -46,7 +58,11 @@ Saat tetesan pengumpul yang besar jatuh melewati kumpulan tetesan yang lebih kec
 
 **Efisiensi Tabrakan ($E_{\text{coll}}$):** Didefinisikan sebagai rasio antara jumlah tabrakan aktual dengan jumlah tabrakan teoretis berdasarkan geometri lintasan.
 
-$$ E_{\text{coll}} = \frac{\text{Jumlah tabrakan aktual}}{\text{Jumlah tabrakan teoretis secara geometris}} $$
+<div>
+$$
+E_{\text{coll}} = \frac{\text{Jumlah tabrakan aktual}}{\text{Jumlah tabrakan teoretis secara geometris}}
+$$
+</div>
 
 ### 4. Mekanisme Penyatuan (Coalescence)
 
@@ -62,7 +78,11 @@ Faktor-faktor yang memengaruhi penyatuan meliputi:
 
 > **Catatan Penting:** Efisiensi Koleksi ($E_{\text{c}}$) total merupakan hasil kali dari efisiensi tabrakan dan efisiensi penyatuan:
 
-$$ E_{\text{c}} = E_{\text{coll}} \times \epsilon $$
+<div>
+$$
+E_{\text{c}} = E_{\text{coll}} \times \epsilon
+$$
+</div>
 
 ### 5. Menghitung Selisih Kecepatan Jatuh
 
