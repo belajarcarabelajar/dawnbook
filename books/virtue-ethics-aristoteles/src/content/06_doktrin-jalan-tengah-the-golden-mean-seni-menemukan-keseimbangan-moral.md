@@ -44,7 +44,7 @@ Jika $0$ adalah "tidak makan sama sekali" dan $10$ adalah "makan sampai muntah",
 
 <div>
 $$
-\text{Jalan Tengah} \neq \frac{\text{Defisiensi} + \text{Eksesi}}{2}
+\text{Jalan Tengah} \neq \frac{\text{Defisiensi} + \text{Ekses}}{2}
 $$
 </div>
 
