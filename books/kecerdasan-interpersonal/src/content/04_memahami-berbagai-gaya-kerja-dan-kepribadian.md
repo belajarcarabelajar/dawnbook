@@ -6,7 +6,7 @@ Perbedaan ini murni bersumber dari **gaya kerja dan kepribadian** yang berbeda. 
 
 ## Mengapa Kita Perlu Memahami Gaya Kerja?
 
-Bayangkan sebuah tim layaknya sebuah orkestra. Jika seluruh pemusik memukul drum sekeras-kerasnya, yang terdengar hanyalah kebisingan yang mengganggu. Sebaliknya, bila pemain biola tidak memahami kapan pemain perkusi akan masuk, ritme lagu akan berantakan.
+Bayangkan sebuah tim layaknya sebuah orkestra. Jika seluruh pemusik memukul drum sekeras-kerasnya, yang terdengar hanyalah kebisingan yang mengganggu. Selain itu, bila pemain biola tidak memahami kapan pemain perkusi akan masuk, ritme lagu akan berantakan.
 
 Memahami gaya kerja mempermudah kolaborasi dalam beberapa aspek:
 
@@ -66,7 +66,7 @@ Keterangan variabel:
 
 - $C$ (*Content*): Kualitas ide atau hasil pekerjaan teknis yang kamu hasilkan.
 - $A$ (*Adaptability*): Fleksibilitas dalam menyesuaikan cara berbicara dengan lawan bicara.
-- Jika $A = 0$ (kamu tidak melakukan penyesuaian gaya komunikasi sama sekali), maka tingkat keberhasilan penyampaian gagasan akan tetap rendah meskipun kualitas gagasan $C$ sangat unggul.
+- Jika $A = 0$ (kamu tidak melakukan penyesuaian gaya komunikasi sama sekali), maka menurut ilustrasi ini nilai $E$ menjadi nol meskipun kualitas gagasan $C$ sangat unggul.
 
 ## Pemetaan Gaya Komunikasi untuk Peran Teknis
 

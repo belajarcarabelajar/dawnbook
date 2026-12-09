@@ -73,7 +73,7 @@ Di dalam lingkungan organisasi, kecerdasan interpersonal menjadi fondasi karena 
 **Penerapan Kecerdasan Interpersonal:** Dibanding langsung menolak dengan istilah teknis yang rumit dan memicu konflik, Andi memilih untuk:
 
 - **Berhenti sejenak dan menggali informasi:** Ia bertanya, "Apa tujuan bisnis utama dari fitur ini untuk pengguna kita?" demi memahami motivasi tim PM.
-- **Menerjemahkan kendala teknis:** Alih-alih berkata "Server kita akan *crash*", Andi menjelaskan, "Jika kita menerapkan ini sekarang, kecepatan akses pengguna akan melambat sekitar 5 detik. Apakah itu bisa diterima oleh klien?"
+- **Menerjemahkan kendala teknis:** Alih-alih berkata "Server kita akan *crash*", Andi menjelaskan, "Jika kita menerapkan ini sekarang, waktu akses pengguna akan bertambah sekitar 5 detik. Apakah itu bisa diterima oleh klien?"
 
 **Hasilnya:** Garis horizontal Andi berfungsi dengan baik. Rekan-rekannya kini memandangnya sebagai mitra strategis lintas fungsi. Inilah esensi dari profesional *T-shaped*.
 

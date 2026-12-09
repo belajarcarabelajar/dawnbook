@@ -127,7 +127,7 @@ Sebelum memulai pertemuan teknis atau koordinasi digital, kamu bisa membagikan k
 > - **Waktu:** 10.00 - 11.00 WIB
 >
 > 1. **Tujuan rapat**
->    - Menyetujui arsitektur database untuk modul pembayaran.
+>    - Mengumpulkan opsi solusi integrasi API pihak ketiga.
 >    - Menentukan prioritas fitur untuk Sprint 4.
 > 2. **Agenda diskusi**
 >    - 10 menit: *review* progres Sprint 3 (PIC: Sarah).

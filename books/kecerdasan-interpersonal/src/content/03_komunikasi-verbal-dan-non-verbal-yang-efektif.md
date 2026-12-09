@@ -63,7 +63,7 @@ I = V_{\text{jelas}} + P_{\text{tepat}} + B_{\text{sinkron}}
 $$
 </div>
 
-Jika salah satu bernilai negatif (misalnya bahasa tubuh yang defensif), maka nilai $I$ akan turun drastis meskipun $V$ sangat kuat.
+Jika salah satu bernilai negatif (misalnya bahasa tubuh yang defensif), maka nilai $I$ akan berkurang meskipun $V$ sangat kuat.
 
 ## 6. Skenario Profesional
 
