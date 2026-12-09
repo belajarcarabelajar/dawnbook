@@ -142,7 +142,7 @@ flowchart TD
 - [x] AC-3
 - [x] AC-4
 - [x] AC-5
-- [ ] AC-6
+- [x] AC-6
 - [ ] AC-7
 
 ### Task T1: Quiz data and quote test
@@ -166,8 +166,8 @@ flowchart TD
 - [x] Step 2: page in `generateSitePages` (noindex), `hub-scripts/quiz-scores.js` in the copy loop, side-nav link, i18n strings; run, exit 0.
 
 ### Task T6: Integrate, gates, PR
-- [ ] Step 1: merge the four slices; typecheck and all quiz test files exit 0 (ma-run).
-- [ ] Step 2: build the pilot books and the hub, run the injection on that output, show a built chapter's block and the `/kuis` page HTML; Manual check; open the PR.
+- [x] Step 1: merge the four slices; typecheck and all quiz test files exit 0 (ma-run).
+- [x] Step 2: build the pilot books and the hub, run the injection on that output, show a built chapter's block and the `/kuis` page HTML; Manual check; open the PR.
 
 ### Task T7: Deploy (terminal)
 - [ ] Step 1: after the merge and its own Deploy question: `deploy-website.sh` (applies migration 0008), `migrate-to-d1.ts`, seed PR if `db/seed.sql` changed; check the live API and one live pilot chapter.
@@ -177,3 +177,10 @@ flowchart TD
 | ID | Item | Class |
 |---|---|---|
 | B1 | roll the quiz out to more free books (data-only, quote test) | LATER |
+
+## Manual check and review (2026-12-09)
+
+- Build `bun run build` at `7e3a9eef` exit 0: each pilot chapter with questions and each pilot book root carries one quiz block, toc and non-pilot books none, the preferred-source card stays last, no `evidence_quote` in the HTML; `kuis.html` has `noindex`. The three Referensi chapters have no questions in the data, so no block.
+- Independent review (staid): verdict correct, 0 P1, 0 P2, four P3.
+- Owner Manual check: "Looks right, open PR".
+- Owner follow-ups on this branch: no save on an empty check and focus moves to the result; a late initial score request no longer overwrites a fresher save; spec notes how a changed question count is handled.

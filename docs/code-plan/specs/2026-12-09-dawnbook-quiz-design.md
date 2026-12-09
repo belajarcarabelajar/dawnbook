@@ -29,7 +29,7 @@ Show a short multiple-choice quiz at the end of each chapter of four pilot books
 - **Storage:** migration `db/migrations/0008_quiz_scores.sql`, table `quiz_scores` (`user_id`, `book_slug`, `chapter_path`, `latest_score`, `best_score`, `total`, `updated_at`, primary key `user_id, book_slug, chapter_path`), `CREATE TABLE IF NOT EXISTS`. `chapter_path` is the full path with `.html` (`/books/<slug>/content/NN_<name>.html`), the convention of `reading_progress` (GEMINI.md section 5).
 - **API:** `functions/api/quiz.ts`, the pattern of `functions/api/progress.ts`: session from `verifySession` or 401; rate limit through `enforceRateLimit`; JSON only (415); `Cache-Control: no-store`.
   - `GET /api/quiz[?bookSlug=]` returns `{ "scores": [ { book_slug, chapter_path, latest_score, best_score, total, updated_at } ] }` for the session user.
-  - `POST /api/quiz` with `{ bookSlug, chapterPath, score, total }` upserts: `latest_score = score`, `best_score = max(best_score, score)`, `total`, `updated_at`. Validation (400): slug `^[a-z0-9-]{1,100}$`, `chapterPath` a string of at most 1000 characters inside the book and ending in `.html`, `total` an integer from 1 to 50, `score` an integer from 0 to `total`.
+  - `POST /api/quiz` with `{ bookSlug, chapterPath, score, total }` upserts: `latest_score = score`, `best_score = max(best_score, score)`, `total`, `updated_at`. Validation (400): slug `^[a-z0-9-]{1,100}$`, `chapterPath` a string of at most 1000 characters naming one file directly under `/books/<slug>/content/` and ending in `.html` (no sub-folder, no `..`), `total` an integer from 1 to 50, `score` an integer from 0 to `total`.
 - **Hub page:** `/kuis`, `noindex` (per-user content), built by `generateSitePages` with `scripts/builder/hub-scripts/quiz-scores.js` (GEMINI.md section 32: no inline script). It lists the user's scores grouped by book: book title, chapter, latest and best as "x/N". Signed out (401) it shows a sign-in link; no scores shows a short empty state. A "Kuis" link joins the hub side navigation; strings in `i18n/id.json` and `i18n/en.json`.
 
 ## Testing Decisions
@@ -53,6 +53,10 @@ Premium books, the other 59 free books, server-side grading, leaderboards or sha
 ## Further Notes
 
 The deploy that ships this applies migration `0008` (`scripts/deploy-website.sh` step 3); it is asked as its own question at the end. Rollout to more books later is a data-only change plus the quote test.
+
+A saved row keeps `best_score` across attempts while `total` takes the latest attempt's value. If the number of questions of a chapter that already has saved scores changes, `best_score / total` can stop matching: such a change also runs `DELETE FROM quiz_scores WHERE chapter_path = '/books/<slug>/content/<file>.html'` on `dawnbook-db` in the same deploy, so every reader starts that chapter fresh.
+
+The chapter UI saves nothing when "Periksa jawaban" is pressed with no answer picked, and ignores the initial score request once a save has answered (owner follow-ups, 2026-12-09).
 
 ## Visual Map
 
