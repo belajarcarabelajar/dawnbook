@@ -83,22 +83,27 @@ flowchart LR
 
 ## Acceptance
 
-- [ ] AC-1: each of the 59 ids has one validated decision (validator exit 0).
-- [ ] AC-2: regression data fails on the base and passes after the edits; `verify_applied.py` exits 0; one commit per book.
-- [ ] AC-3: gates exit 0 via ma-run; mdBook render shows the decimal commas, 0166 bars, 0575 display block and heading outlines as intended; diagram caches re-rendered for 0196 and 0798 and `check:diagrams` exits 0.
-- [ ] AC-4: the ledger has no wave-1 backlog row left.
+- [x] AC-1: each of the 59 ids has one validated decision (validator exit 0).
+- [x] AC-2: regression data fails on the base and passes after the edits; `verify_applied.py` exits 0; one commit per book.
+- [x] AC-3: gates exit 0 via ma-run; mdBook render shows the decimal commas, 0166 bars, 0575 display block and heading outlines as intended; diagram caches re-rendered for 0196 and 0798 and `check:diagrams` exits 0.
+- [x] AC-4: the ledger has no wave-1 backlog row left.
 
 ### Task T1: Decisions
-- [ ] Step 1: Three drafting subagents write exact edits for the 20 items with edits; parent adds the 38 rule rejects and 0048, 0265.
-- [ ] Step 2: `validate_triage.py` exit 0.
+- [x] Step 1: Three drafting subagents write exact edits for the 20 items with edits; parent adds the 38 rule rejects and 0048, 0265.
+- [x] Step 2: `validate_triage.py` exit 0.
 
 ### Task T2: Apply and gates
-- [ ] Step 1: Regression data RED.
-- [ ] Step 2: Apply with the Edit tool; `verify_applied.py` exit 0; diagram caches rendered.
-- [ ] Step 3: Commit per book; ledger; push; gates exit 0; render check.
+- [x] Step 1: Regression data RED.
+- [x] Step 2: Apply with the Edit tool; `verify_applied.py` exit 0; diagram caches rendered.
+- [x] Step 3: Commit per book; ledger; push; gates exit 0; render check.
 
 ### Task T3: Backlog PR
 Show the before and after pairs; ask the Manual check gate; open the PR. Merge and deploy are asked separately.
+
+## Evidence (2026-12-09)
+
+- T1: `validate_triage.py ~/Proyek/dawnbook triase-backlog` exit 0 (59 decisions: 42 reject, 17 adapt). a1209-0798 was applied, then undone: `check:diagrams --book teori-teori-kepribadian` exit 1 (split-word on "Self-Actualization"); after the undo and `--prune`, exit 0.
+- T2: regression test exit 1 on base (14 fail), exit 0 after the edits (62 pass); `verify_applied.py` exit 0 (17 predicted, 0 mismatching, 0 unexpected); on `374b12e0` via ma-run `check:voice`, `check:structure`, `check:headings`, `check:diagrams` and the test file each exit 0; `build_ledger.py --check` exit 0 with 0 wave-1 backlog rows left; independent reviewer verdict correct, 0 P1, six `mdbook build` runs exit 0 with the math and headings rendered as intended; quiz data realigned, `kuis_cek.py` exit 0 (4044 of 4044).
 
 ## Closeout status
 
