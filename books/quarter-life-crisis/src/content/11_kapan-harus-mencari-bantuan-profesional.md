@@ -28,9 +28,11 @@ Penting untuk memahami bahwa *Quarter-Life Crisis* (QLC) adalah fase perkembanga
 
 Untuk menentukan apakah kamu memerlukan bantuan profesional, gunakan rumus sederhana ini untuk mengevaluasi kondisimu:
 
+<div>
 $$
-\\text{Status} = D(\\text{Durasi}) + I(\\text{Intensitas}) + F(\\text{Fungsi})
+\text{Status} = D(\text{Durasi}) + I(\text{Intensitas}) + F(\text{Fungsi})
 $$
+</div>
 
 ### A. Durasi (Duration)
 

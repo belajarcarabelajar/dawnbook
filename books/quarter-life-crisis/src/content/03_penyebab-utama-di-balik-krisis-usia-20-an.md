@@ -12,9 +12,11 @@ Banyak dari kita tumbuh dengan sebuah "skrip kehidupan" yang tidak tertulis teta
 
 Secara matematis, krisis ini sering muncul dari kesenjangan yang lebar antara realitas dan ekspektasi. Kita bisa merumuskannya sebagai berikut:
 
+<div>
 $$
 \text{Krisis} = \text{Ekspektasi}(\text{Ideal}) - \text{Realitas}(\text{Aktual})
 $$
+</div>
 
 Semakin besar nilai $\text{Ekspektasi}$ yang dibebankan oleh masyarakat (orang tua, tetangga, norma sosial) tanpa diiringi oleh $\text{Realitas}$ yang mendukung, maka intensitas $\text{Krisis}$ akan semakin tinggi.
 

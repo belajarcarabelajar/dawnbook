@@ -10,9 +10,11 @@ Resiliensi adalah kemampuan untuk beradaptasi dan pulih setelah mengalami kegaga
 
 Resiliensi merupakan "otot mental" yang perlu dibangun lewat perpaduan pola pikir, regulasi emosi, dan tindakan konsisten. Sebagai ilustrasi, resiliensi dapat digambarkan melalui persamaan sederhana:
 
+<div>
 $$
 \text{Resiliensi} = \frac{\text{Pola Pikir Adaptif} + \text{Dukungan Sosial}}{\text{Tingkat Tekanan}}
 $$
+</div>
 
 Meskipun kita tidak selalu bisa mengendalikan "Tingkat Tekanan", kita punya ruang yang cukup besar untuk memperkuat pembilang (Pola Pikir dan Dukungan) agar resiliensi terjaga.
 
