@@ -44,7 +44,7 @@ Rampung pada tahun 2003, proyek ini menghasilkan data dalam jumlah besar yang me
 
 Upaya memerangi kanker menuntut kerja sama multidisiplin yang luas, yang memadukan keahlian onkologi, biologi molekuler, imunologi, patologi, farmakologi, ilmu perilaku, radiologi, hingga epidemiologi. Jaringan kerja sama global seperti *The Cancer Genome Atlas* (TCGA) dan *International Cancer Genome Consortium* (ICGC) menjadi wadah bertemunya para ilmuwan dari berbagai institusi di penjuru dunia.
 
-Integrasi keilmuan ini mempercepat inovasi dalam penanganan kanker. Hasilnya terlihat jelas pada metode diagnosis yang lebih dini dan akurat, perancangan terapi yang spesifik bagi tiap pasien, serta peningkatan angka harapan hidup pasien secara nyata.
+Integrasi keilmuan ini mempercepat inovasi dalam penanganan kanker. Hasilnya terlihat jelas pada metode diagnosis yang lebih dini dan akurat, perancangan terapi yang spesifik bagi tiap pasien, serta perbaikan hasil terapi bagi pasien secara nyata.
 
 ### 3. Pengembangan Produk Industri
 
