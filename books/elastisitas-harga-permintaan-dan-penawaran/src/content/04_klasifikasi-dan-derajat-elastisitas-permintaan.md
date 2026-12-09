@@ -34,13 +34,13 @@ Kondisi ekstrem lainnya ketika pada tingkat harga tertentu, konsumen bersedia me
 - **Representasi Grafis:** Kurva berbentuk **garis horizontal mendatar**.
 - **Contoh:** Barang dalam pasar persaingan sempurna, seperti hasil pertanian (gandum atau beras) di pasar induk yang standar mutunya sama persis. Jika satu petani menaikkan harga sendiri, pembeli akan langsung beralih ke ribuan petani lainnya yang harganya normal.
 ### Lima Derajat Elastisitas Permintaan
-| Jenis Elastisitas | Nilai Koefisien ($|\text{E}_d|$) | Deskripsi | Bentuk Kurva |
+| Jenis Elastisitas | Nilai Koefisien ($\lvert \text{E}_d \rvert$) | Deskripsi | Bentuk Kurva |
 | :--- | :--- | :--- | :--- |
-| **Elastis** | $|\text{E}_d| > 1$ | Responsif terhadap harga | Landai |
-| **Inelastis** | $|\text{E}_d| < 1$ | Kurang responsif | Curam |
-| **Unitary** | $|\text{E}_d| = 1$ | Perubahan proporsional | Melengkung (*Hyperbola*) |
-| **Inelastis Sempurna** | $|\text{E}_d| = 0$ | Tidak ada respons | Vertikal |
-| **Elastis Sempurna** | $|\text{E}_d| = \infty$ | Respons tak terhingga | Horizontal |
+| **Elastis** | $\lvert \text{E}_d \rvert > 1$ | Responsif terhadap harga | Landai |
+| **Inelastis** | $\lvert \text{E}_d \rvert < 1$ | Kurang responsif | Curam |
+| **Unitary** | $\lvert \text{E}_d \rvert = 1$ | Perubahan proporsional | Melengkung (*Hyperbola*) |
+| **Inelastis Sempurna** | $\lvert \text{E}_d \rvert = 0$ | Tidak ada respons | Vertikal |
+| **Elastis Sempurna** | $\lvert \text{E}_d \rvert = \infty$ | Respons tak terhingga | Horizontal |
 
 Dari nilai koefisien yang kamu hitung, diagram berikut menunjukkan ke kelas mana sebuah barang masuk.
 
