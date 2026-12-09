@@ -51,7 +51,7 @@ Jangan menaruh semua "telur" resiliensimu pada satu bidang. Miliki diversifikasi
 
 ## 3\. Mengintegrasikan Resiliensi dalam Gaya Hidup Berkelanjutan
 
-Agar resiliensi tidak menjadi beban mental, ia harus diintegrasikan ke dalam rutinitas tanpa disadari. Ini disebut sebagai **Sistem Operasi Resiliensi (Resilience Operating System/ROS)**.
+Agar resiliensi tidak menjadi beban mental, ia harus diintegrasikan ke dalam rutinitas tanpa disadari. Kita bisa menyebutnya **Sistem Operasi Resiliensi (Resilience Operating System/ROS)**.
 
 ### Ritual Pembaruan Energi
 
