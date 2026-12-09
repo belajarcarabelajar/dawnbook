@@ -56,7 +56,7 @@ Kemampuan partikel untuk mengaktifkan kondensasi dijelaskan melalui dua efek yan
 
 <div>
 $$
-P_{\text{solusi}} < P_{\text{murni}}
+P_{\text{solusi}} \lt P_{\text{murni}}
 $$
 </div>
 
