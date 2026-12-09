@@ -22,9 +22,11 @@ Ini adalah keunggulan biaya yang dinikmati perusahaan besar karena memproduksi d
 
 Secara matematis, biaya rata-rata dirumuskan sebagai:
 
+<div>
 $$
 \text{AC} = \frac{\text{TC}}{Q}
 $$
+</div>
 
 Dalam rumus ini, $\text{TC}$ adalah total biaya (*Total Cost*) dan $Q$ adalah jumlah output. Perusahaan baru dengan tingkat produksi $Q$ yang kecil memikul $\text{AC}$ jauh lebih tinggi dibandingkan pemain lama, sehingga sulit bersaing dari segi harga.
 

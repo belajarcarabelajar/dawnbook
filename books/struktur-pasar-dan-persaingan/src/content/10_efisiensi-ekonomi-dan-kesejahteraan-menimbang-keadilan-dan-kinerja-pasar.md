@@ -61,9 +61,11 @@ Efisiensi sering kali terdistorsi dalam pasar tidak sempurna. Jika pada persaing
 
 Besarnya kerugian kesejahteraan masyarakat (*Deadweight Loss*) dapat dihitung dengan luas segitiga antara kurva permintaan dan biaya marjinal:
 
+<div>
 $$
 \text{DWL} = \frac{1}{2} \times (P_m - \text{MC}) \times (Q_{\text{pc}} - Q_m)
 $$
+</div>
 
 > **Pertimbangan Kebijakan:** Apakah harga tinggi selalu merugikan masyarakat? Dalam industri farmasi, misalnya, margin keuntungan yang tinggi kerap dimanfaatkan perusahaan untuk membiayai riset dan pengembangan obat baru yang menyelamatkan banyak nyawa.
 
