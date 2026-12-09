@@ -68,7 +68,7 @@ Salah satu kondisi yang dapat terjadi adalah dysgeusia, yaitu munculnya rasa pah
 | --- | --- | --- | --- |
 | **Mual/Muntah** | Hari 0-1 | Ringan - Sedang | Obat anti-mual |
 | **Nyeri Hebat** | Sekitar hari 1-10, puncaknya berbeda menurut usia (lihat bab Manajemen Nyeri dan Pengobatan; Lavy, 1997; Mitchell dkk., 2019; Bedfordshire Hospitals NHS Foundation Trust, 2025) | Sedang - Berat | Manajemen obat nyeri rutin |
-| **Perdarahan** | Hari 0-1 (primer) dan hari 5-10 (sekunder) | Potensial Darurat | Kompres es, segera ke IGD jika masif |
+| **Perdarahan** | Hari 0-1 (primer) dan hari 5-10 (sekunder) | Potensial Darurat | Kompres es, segera cari bantuan medis jika muncul darah merah segar |
 | **Dehidrasi** | Kapan saja | Sedang | Minum sedikit-sedikit tapi sering |
 
 ## Belajar dari Pengalaman Budi

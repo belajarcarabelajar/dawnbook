@@ -44,7 +44,7 @@ Dokter akan menghentikan perdarahan segera setelah amandel terangkat. Ada bebera
 
 ## 6. Penyelesaian dan Pemulihan Awal
 
-Setelah kedua amandel diangkat dan area bedah dipastikan kering, dokter bedah melakukan langkah penutup berikut:
+Setelah kedua amandel diangkat dan area bedah dipastikan kering, tim medis melakukan langkah penutup berikut:
 
 - **Pembersihan:** Sisa cairan atau darah dari tenggorokan dibersihkan secara menyeluruh menggunakan alat hisap khusus.
 - **Pelepasan Alat:** Pembuka mulut dilepaskan secara perlahan dan hati-hati.

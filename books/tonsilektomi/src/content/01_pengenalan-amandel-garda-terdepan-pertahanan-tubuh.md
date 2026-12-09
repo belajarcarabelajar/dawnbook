@@ -76,4 +76,4 @@ Pernahkah kamu bertanya mengapa amandel membengkak saat kita sakit? Itu sebenarn
 
 > **Penting:** Pembengkakan yang normal akan mereda setelah infeksi hilang. Namun, jika amandel terus-menerus membengkak atau sering mengalami infeksi hebat, fungsinya sebagai pelindung bisa berubah menjadi sumber masalah kesehatan.
 
-Setelah memahami anatomi dan fungsi penting amandel, satu pertanyaan masih menggantung. Jika organ ini sangat berguna, mengapa ada orang yang harus menjalani operasi pengangkatannya? Bagian berikutnya, **Apa itu Tonsilektomi?**, mengupas tuntas jawabannya.
+Setelah memahami anatomi dan fungsi penting amandel, satu pertanyaan masih menggantung. Jika organ ini sangat berguna, mengapa ada orang yang harus menjalani operasi pengangkatannya? Bagian berikutnya, **Apa itu Tonsilektomi?**, mulai membahas jawabannya.

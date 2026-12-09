@@ -20,7 +20,7 @@ Selama periode ini, kamu sebaiknya tetap berada di dalam rumah dan menghindari g
 
 ### 3. Transisi (Hari ke-8 - ke-14)
 
-Rasa nyeri biasanya mulai mereda, meskipun terkadang muncul sensasi nyeri yang menjalar ke telinga. Kamu boleh mulai bergerak lebih aktif di dalam rumah, tetapi hindari olahraga berat. Makanan yang sedikit lebih padat juga sudah bisa dicoba secara bertahap.
+Rasa nyeri biasanya mulai mereda, meskipun terkadang muncul sensasi nyeri yang menjalar ke telinga. Kamu boleh mulai bergerak lebih aktif di dalam rumah, tetapi hindari olahraga berat. Ingat, keropeng masih bisa mengelupas sampai sekitar hari ke-10, jadi risiko perdarahan belum sepenuhnya hilang di awal fase ini. Makanan yang sedikit lebih padat juga sudah bisa dicoba secara bertahap.
 
 Ketiga fase itu dirangkum menurut urutan harinya di bawah ini.
 
