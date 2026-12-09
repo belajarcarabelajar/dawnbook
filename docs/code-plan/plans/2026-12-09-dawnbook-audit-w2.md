@@ -224,6 +224,7 @@ Implementer subagents (disjoint book groups, Edit tool only) apply the logic edi
 - [x] Step 3: Commit per book; ledger; push; gates exit 0 (`commit_per_book.py` exit 0, 59 book commits, 10 by Kania Salsabila with the section 18 trailer; `build_ledger.py --check --jobs triase-w1,triase-w2-logika` exit 0; at `9bc238de` via ma-run: `check:structure` exit 0, `check:voice` exit 0, `check:headings` exit 0, three audit tests exit 0; mdBook render of gegar-budaya (a1209-0207 list change) exit 0, list closes cleanly)
 
 ### Task T6: Logic PR
+Manual check A, 2026-12-09: owner approved the 15-pair sample ("Looks right, open PR").
 Show 15 before and after pairs; ask the Manual check gate; open PR A with `pr-registry open w2-logika`. Merge and deploy are asked separately.
 
 ### Task T7: Apply the fact track
