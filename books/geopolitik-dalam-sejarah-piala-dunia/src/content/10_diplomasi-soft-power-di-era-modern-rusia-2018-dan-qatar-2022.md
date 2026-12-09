@@ -65,7 +65,7 @@ Pemerintah Qatar menjawab segala kritik tersebut dengan menunjukkan tata kelola 
 Pertanyaan besarnya, *apakah investasi sebesar ini benar-benar mampu membalikkan sudut pandang publik?*
 
 - **Dampak Positif**: Terjadi lompatan besar dalam nilai merek (brand value) negara penyelenggara. Pengunjung yang datang langsung biasanya membawa pulang kesan yang jauh lebih baik dibandingkan mereka yang hanya memantau dari kejauhan lewat media.
-- **Efek Bumerang (The Streisand Effect)**: Sering kali, upaya menutupi masalah dalam negeri justru membuat sorotan publik makin tajam. Sebagai contoh, masalah hak pekerja di Qatar baru mendapat perhatian global yang besar justru setelah negara itu menjadi tuan rumah Piala Dunia.
+- **Efek Bumerang (The Streisand Effect)**: Sering kali, upaya menutupi masalah dalam negeri justru membuat sorotan publik makin tajam. Sebagai contoh, masalah hak pekerja di Qatar makin mendapat perhatian global yang besar seiring negara itu menjadi tuan rumah Piala Dunia.
 
 Jika Qatar tidak pernah menjadi tuan rumah Piala Dunia, apakah kamu akan pernah mendengar atau menaruh perhatian pada isu sistem 'Kafala' di Timur Tengah?
 

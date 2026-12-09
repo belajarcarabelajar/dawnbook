@@ -6,7 +6,7 @@ Bagaimana mungkin sebuah negara yang secara geografis terletak di Asia harus ber
 
 ## 1. Israel sebagai Pendiri AFC
 
-Pada awalnya, hubungan Israel dengan sepak bola Asia harmonis. Israel merupakan salah satu dari 12 negara pendiri **Asian Football Confederation (AFC)** pada tahun 1954. Pada masa itu, Israel adalah kekuatan besar di sepak bola Asia, memenangkan Piala Asia 1964 dan secara rutin menjadi penantang utama di kawasan tersebut.
+Pada awalnya, hubungan Israel dengan sepak bola Asia harmonis. Israel merupakan salah satu negara pendiri **Asian Football Confederation (AFC)** pada tahun 1954. Pada masa itu, Israel adalah kekuatan besar di sepak bola Asia, memenangkan Piala Asia 1964 dan secara rutin menjadi penantang utama di kawasan tersebut.
 
 Namun, ketegangan politik dengan negara-negara Arab, yang berakar dari konflik Arab-Israel tahun 1948, mulai merembet ke lapangan hijau. Sepak bola menjadi alat bagi negara-negara tetangga Israel untuk menunjukkan solidaritas mereka terhadap Palestina melalui kebijakan **boikot**.
 
