@@ -58,7 +58,7 @@ Perbedaan pemilihan kata membawa implikasi langsung terhadap suasana relasi sosi
 
 #### Forum Musyawarah dan Diskusi Kerja
 
-- **Penggunaan Kurang Tepat (Pejorasi tak disadari):** *"Kita perlu mewaspadai antek-antek yang berupaya menghambat perubahan ini."*
+- **Penggunaan Kurang Tepat (Kata bernilai rasa pejoratif):** *"Kita perlu mewaspadai antek-antek yang berupaya menghambat perubahan ini."*
   - **Dampak:** Kata *antek* memiliki konotasi sangat rendah sebagai kaki tangan kejahatan, sehingga berpotensi memicu permusuhan antaranggota kelompok.
 - **Penggunaan Tepat (Konstruktif):** *"Kita perlu merangkul rekan-rekan yang masih memiliki pertimbangan mendalam terhadap rancangan perubahan ini."*
   - **Dampak:** Membuka ruang dialog yang santun dan menjunjung kebersamaan.
