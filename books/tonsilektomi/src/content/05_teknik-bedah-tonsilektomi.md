@@ -47,7 +47,7 @@ Keunggulan dari pisau ultrasonik ini adalah tingkat presisi pemotongan yang ting
 
 Berbeda dengan metode diseksi total, teknik *microdebrider* biasanya ditujukan untuk tonsilotomi (pengangkatan sebagian amandel saja). Prosedur ini menggunakan instrumen *powered rotary shaver* yang dilengkapi saluran hisap terintegrasi.
 
-Dokter bedah akan mencukur jaringan tonsil yang menyumbat jalan napas, tetapi sengaja menyisakan lapisan tipis kapsul tonsil untuk melindungi otot tenggorokan di bawahnya. Pendekatan ini sangat ideal bagi anak-anak dengan hipertrofi amandel yang memicu *sleep apnea*. Karena otot tenggorokan tidak terpapar langsung, pemulihan menjadi jauh lebih cepat dengan rasa nyeri minimal.
+Dokter bedah akan mencukur jaringan tonsil yang menyumbat jalan napas, tetapi sengaja membiarkan kapsul tonsil tetap utuh untuk melindungi otot tenggorokan di bawahnya. Pendekatan ini sangat ideal bagi anak-anak dengan hipertrofi amandel yang memicu *sleep apnea*. Karena otot tenggorokan tidak terpapar langsung, pemulihan menjadi jauh lebih cepat dengan rasa nyeri minimal.
 
 ## 7. Laser Tonsilektomi
 

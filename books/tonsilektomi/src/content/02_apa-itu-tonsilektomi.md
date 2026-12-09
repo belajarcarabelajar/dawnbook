@@ -24,7 +24,7 @@ Pada masa kuno tersebut, amandel dipisahkan dari jaringan sekitarnya menggunakan
 
 ### 2. Era Abad Pertengahan hingga Abad ke-19
 
-Muncul alat yang disebut *Tonsillotome* atau *Guillotine* amandel. Alat ini bekerja mirip alat pemotong cerutu yang menjepit dan memotong amandel dalam waktu singkat. Walaupun durasi tindakan menjadi lebih cepat, risiko perdarahan pascaoperasi tetap saja tinggi.
+Pada abad ke-19, muncul alat yang disebut *Tonsillotome* atau *Guillotine* amandel. Alat ini bekerja mirip alat pemotong cerutu yang menjepit dan memotong amandel dalam waktu singkat. Walaupun durasi tindakan menjadi lebih cepat, risiko perdarahan pascaoperasi tetap saja tinggi.
 
 ### 3. Era Modern
 
