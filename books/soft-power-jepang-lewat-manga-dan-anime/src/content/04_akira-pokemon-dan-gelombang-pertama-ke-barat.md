@@ -1,6 +1,6 @@
 ## Akira, Pokémon, dan Gelombang Pertama ke Barat
 
-Pada November 1999, sebuah film kartun Jepang dibuka di peringkat pertama bioskop Amerika Utara, dan judulnya adalah *Pokémon: The First Movie*. Data Box Office Mojo yang dikutip luas mencatat peringkat itu beserta pendapatannya, 85,7 juta dolar AS di Amerika Utara dan 172 juta dolar AS di seluruh dunia. Untuk animasi dari negara yang bahasanya tidak dipahami sebagian besar penontonnya, hasil itu patut dicatat.
+Pada November 1999, sebuah film kartun Jepang dibuka di peringkat pertama bioskop Amerika Utara, dan judulnya adalah *Pokémon: The First Movie*. Data Box Office Mojo yang dikutip luas mencatat peringkat itu beserta pendapatannya, 85,7 juta dolar AS di Amerika Utara dan 163,6 juta dolar AS di seluruh dunia. Untuk animasi dari negara yang bahasanya tidak dipahami sebagian besar penontonnya, hasil itu patut dicatat.
 
 Anime sebenarnya sudah lama hadir di sana, karena Astro Boy tayang di stasiun TV Amerika sejak 1963. Namun inilah gelombang pertama yang menembus arus utama. Dari kira-kira 1988 sampai 2000-an, anime dan manga bergeser dari tontonan segelintir penggemar menjadi bagian dari budaya populer Barat, dan pergeseran itu tidak datang lewat satu jalan. Ada jalur film seni, jalur waralaba anak, dan jalur komik *shonen* (manga untuk pembaca remaja laki-laki). Masing-masing menjangkau penonton yang berbeda.
 

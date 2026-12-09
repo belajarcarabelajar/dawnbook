@@ -8,7 +8,7 @@ Logika sederhana itu tumbuh menjadi mesin besar bernama *media mix*. Di belakang
 
 Stiker seperti itu pernah ada sungguhan. Di bab 2 kamu sudah bertemu stiker Astro Boy yang dibagikan bersama cokelat Meiji Seika. Marc Steinberg membedah contoh ini dalam *Anime's Media Mix: Franchising Toys and Characters in Japan* (University of Minnesota Press, 2012), dan ia melihat arah hubungannya berubah. Acara televisi tidak lagi berdiri sendiri lalu ditopang iklan. Kini tokohnya berdiri di tengah, sementara tayangan, camilan, dan barang lain saling menjual satu sama lain.
 
-Steinberg juga menyamakan *media mix* dengan apa yang di Barat dinamai konvergensi media (*convergence*). Menurutnya, keduanya sama-sama berawal dari Astro Boy pada awal 1963, dan garis itu terus berlanjut ke waralaba yang datang belakangan.
+Steinberg juga menyamakan *media mix* dengan apa yang di Barat dinamai konvergensi media (*convergence*). Menurutnya, media mix anime berawal dari Astro Boy pada awal 1963, dan garis itu terus berlanjut ke waralaba yang datang belakangan.
 
 ### Satu Tokoh di Banyak Medium
 

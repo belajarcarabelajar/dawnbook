@@ -26,7 +26,7 @@ Ekspor tidak menunggu lama. Pada 1963, tahun yang sama dengan penayangan perdana
 
 Fred Ladd, yang menangani versi bahasa Inggrisnya, dalam dua tahun berikutnya menyiapkan 104 episode berbahasa Inggris. Namun Atom tidak tampil di jaringan nasional NBC. Serial itu dipasarkan NBC Enterprises secara sindikasi ke stasiun TV AS mulai September 1963. Artinya, stasiun lokal membeli hak tayang satu per satu, dan Atom muncul di sekitar 50 stasiun di banyak kota tanpa harus bergantung pada satu jaringan nasional.
 
-Di luar Amerika, serial ini juga tayang di Tiongkok dan Eropa. Sejak awal, anime televisi dibuat untuk penonton Jepang tetapi dijual juga ke luar negeri.
+Di luar Amerika, serial ini juga tayang di sejumlah negara lain. Sejak awal, anime televisi dibuat untuk penonton Jepang tetapi dijual juga ke luar negeri.
 
 ### Robot Ramah dalam Pidato Diplomasi
 
