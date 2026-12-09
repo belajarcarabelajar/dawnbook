@@ -20,7 +20,7 @@ Jay Van Bavel dan Andrea Pereira (2018) merangkum pola ini dalam **model keperca
 
 ### Dinamika "Kita" Melawan "Mereka"
 
-Kenapa kelompok berpengaruh besar pada pikiran? Henri Tajfel dan John Turner, penggagas teori identitas sosial, menunjukkan lewat eksperimen bahwa manusia bisa loyal pada kelompok bahkan ketika kelompok itu dibentuk acak. Begitu garis "kita" (ingroup) dan "mereka" (outgroup) tergambar, muncul dorongan membela pihak sendiri dan mencurigai pihak lain.
+Kenapa kelompok berpengaruh besar pada pikiran? Lewat eksperimen kelompok minimal, Henri Tajfel menunjukkan bahwa manusia bisa loyal pada kelompok bahkan ketika kelompok itu dibentuk acak. Bersama John Turner, ia kemudian merumuskan teori identitas sosial. Begitu garis "kita" (ingroup) dan "mereka" (outgroup) tergambar, muncul dorongan membela pihak sendiri dan mencurigai pihak lain.
 
 Hoaks memanfaatkan dinamika ini lewat dua resep:
 
