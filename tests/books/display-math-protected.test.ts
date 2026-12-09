@@ -40,6 +40,21 @@ export function unprotectedBlocks(text: string): number[] {
   return bad;
 }
 
+// Inside a protected block the formula is raw HTML, so a "<" that does not start a tag is an HTML
+// parse error (mdBook warns "html parse error"); write it as \lt (measured 2026-12-09, siklus ch04).
+export function bareLessThan(text: string): number[] {
+  const lines = text.split("\n");
+  const bad: number[] = [];
+  let inBlock = false;
+  for (let i = 0; i < lines.length; i++) {
+    const c = core(lines[i]);
+    if (/^(?:[-*+]|\d+\.)?\s*<div>$/.test(c)) { inBlock = true; continue; }
+    if (c === "</div>") { inBlock = false; continue; }
+    if (inBlock && /<(?![a-zA-Z/!])/.test(c)) bad.push(i + 1);
+  }
+  return bad;
+}
+
 describe("display formulas are protected", () => {
   test("the checker flags an unwrapped block and passes a wrapped one", () => {
     expect(unprotectedBlocks("Teks.\n\n$$\nx_1 + x_2\n$$\n\nLanjut.")).toEqual([3]);
@@ -50,12 +65,19 @@ describe("display formulas are protected", () => {
     expect(unprotectedBlocks("- <div>\n  $$\n  a\n  $$\n  </div>")).toEqual([]);
     expect(unprotectedBlocks("<div>\n$$\na\n\nb\n$$\n</div>")).toEqual([2]);
   });
+  test("the checker flags a bare < inside a protected block and passes \\lt", () => {
+    expect(bareLessThan("<div>\n$$\na < b\n$$\n</div>")).toEqual([3]);
+    expect(bareLessThan("<div>\n$$\na \\lt b\n$$\n</div>")).toEqual([]);
+    expect(bareLessThan("Teks a < b di luar blok.")).toEqual([]);
+  });
   for (const book of books) {
     test(`${book}: every $$ block is in a <div> with no blank line inside`, () => {
       const dir = path.join(ROOT, "books", book, "src/content");
       const problems: string[] = [];
       for (const f of readdirSync(dir).filter((n) => n.endsWith(".md")).sort()) {
-        for (const line of unprotectedBlocks(readFileSync(path.join(dir, f), "utf8"))) problems.push(`${f}:${line}`);
+        const text = readFileSync(path.join(dir, f), "utf8");
+        for (const line of unprotectedBlocks(text)) problems.push(`${f}:${line}`);
+        for (const line of bareLessThan(text)) problems.push(`${f}:${line} bare <`);
       }
       expect(problems).toEqual([]);
     });
