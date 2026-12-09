@@ -8,7 +8,7 @@ Meskipun kita tidak bisa mengubah apa yang terjadi pada masa kecil, kita bisa me
 
 **Earned Security** adalah kondisi ketika seseorang yang tumbuh dengan pengasuhan tidak konsisten, mengabaikan, atau bahkan traumatis, berhasil mengembangkan pola hubungan yang sehat dan aman di masa dewasa.
 
-**Insight Penting:** Yang membedakan individu "Aman Berkelanjutan" (Continuous Secure) dari "Aman yang Diperoleh" (Earned Secure) adalah cara mereka memahami dan memaknai sejarah masa lalu mereka. Sejarah itu sendiri tidak menjadi pembedanya.
+**Insight Penting:** Kesamaan individu "Aman Berkelanjutan" (Continuous Secure) dan "Aman yang Diperoleh" (Earned Secure) terletak pada cara mereka memahami dan memaknai sejarah masa lalu mereka. Sejarah itu sendiri tidak menjadi penentunya.
 
 ### Seni Kintsugi
 
