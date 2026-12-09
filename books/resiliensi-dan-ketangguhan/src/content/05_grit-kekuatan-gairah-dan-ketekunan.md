@@ -68,7 +68,7 @@ Bayangkan hidup sebagai sebuah lintasan.
 - **Bakat** adalah kecepatan maksimal yang bisa kamu capai dalam lari sprint 100 meter. Mengesankan, tetapi cepat berakhir.
 - **Grit** adalah stamina seorang pelari maraton. Ia mungkin tidak berlari paling cepat, tetapi ia mengatur napasnya, menjaga ritme kakinya, dan tidak berhenti meski ototnya mulai terasa terbakar.
 
-Di dunia nyata, kehidupan lebih mirip maraton daripada sprint. Pemenangnya adalah orang yang masih berlari di kilometer ke-40, siapa pun yang tercepat di kilometer pertama.
+Di dunia nyata, kehidupan lebih mirip maraton daripada sprint. Pemenangnya adalah orang yang masih berlari di kilometer ke-40, tidak peduli siapa yang tercepat di kilometer pertama.
 
 ## Aplikasi Nyata dan Skenario
 
