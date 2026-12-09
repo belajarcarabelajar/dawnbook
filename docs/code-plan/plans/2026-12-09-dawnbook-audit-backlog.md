@@ -109,6 +109,12 @@ Show the before and after pairs; ask the Manual check gate; open the PR. Merge a
 
 - 2026-12-09, owner (AskUserQuestion "Manual check"): 15 before/after samples "Looks right, open PR". Owner also approved `[sic]` on the second "Tahajut" quote in analisis-ekspresif ch10 (commit after `731664d0`).
 
+## Follow-ups (debt sweep, owner 2026-12-09)
+
+- [x] Detektor section moved under "2. Bidang Industri" (extra edits of a1209-0486); `check-book-structure.ts peluruhan-beta` exit 0.
+- [x] elastisitas ch04 line 61 uses `\lvert ... \rvert` (extra edit of a1209-0166); test exit 0.
+- [ ] defer: 204 unprotected `$` blocks in 25 books, own plan and PR (owner decision 2026-12-09); scan: `~/.cache/tmp/batch-kredit-20261209/scan_dollars.py`.
+
 ## Closeout status
 
-Open.
+Kept open (owner, 2026-12-09). `plan-closeout.mjs --readiness` exit 3, NEEDS-HUMAN: T1 and T2 DONE, T3 UNPROVEN (rests on the owner's Manual check and PR #320). Reopen after PR #320 merges.
