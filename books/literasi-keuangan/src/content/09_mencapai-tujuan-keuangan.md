@@ -106,6 +106,6 @@ Berikut beberapa contoh nyata cara merancang target SMART.
 "Saya ingin menyiapkan Rp200.000.000 untuk uang pangkal kuliah anak 15 tahun lagi. Saya akan investasi rutin Rp1.000.000 per bulan di instrumen berpotensi imbal hasil 8%."
 
 **3. Liburan ke Luar Negeri**
-"Saya butuh Rp25.000.000 untuk liburan ke Jepang pada Oktober 2027. Saya akan menabung Rp1.000.000 tiap bulan mulai dari sekarang selama 25 bulan."
+"Saya butuh Rp25.000.000 untuk liburan ke Jepang pada Oktober 2027. Saya akan menabung Rp1.000.000 tiap bulan selama 25 bulan."
 
 Memulai kebiasaan menabung memang tidak mudah. Lewat perencanaan detail ini, kamu punya rencana yang jelas untuk sampai ke tujuan.

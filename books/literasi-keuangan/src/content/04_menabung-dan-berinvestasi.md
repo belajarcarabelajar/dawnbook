@@ -10,7 +10,7 @@ Meski sering dianggap sama, menabung dan berinvestasi memiliki cara kerja, tingk
 Ini adalah tindakan menyisihkan uang ke tempat yang aman dan mudah diakses seperti rekening bank. Fokus utamanya mengamankan dana untuk kebutuhan mendesak atau jangka pendek. Risikonya rendah. Kelemahannya, imbal hasilnya juga kecil sehingga uang tabungan sering kali kalah oleh laju inflasi.
 
 **Berinvestasi (Investing)**
-Menempatkan uang pada aset tertentu dengan harapan nilainya bertambah di masa depan. Berbeda dari tabungan, investasi selalu membawa risiko fluktuasi nilai aset. Namun, potensi keuntungannya lebih besar dan mampu mengungguli inflasi.
+Menempatkan uang pada aset tertentu dengan harapan nilainya bertambah di masa depan. Berbeda dari tabungan, investasi umumnya membawa risiko fluktuasi nilai aset. Namun, potensi keuntungannya lebih besar dan mampu mengungguli inflasi.
 
 | Fitur | Menabung | Berinvestasi |
 | --- | --- | --- |
