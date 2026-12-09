@@ -22,7 +22,7 @@ Sebelum kita masuk ke teknik, kita harus memahami perbedaan mendasar antara pend
 
 Salah satu alat utama dalam manajemen konflik adalah serangkaian pertanyaan terbuka yang mengajak siswa merefleksikan diri tanpa sibuk membela diri.
 
-**Untuk Pelaku (lima pertanyaan):**
+**Untuk Pelaku (versi ringkas, lima pertanyaan):**
 
 1. Apa yang terjadi? (Fokus pada kronologi, tanpa menggali alasan.)
 2. Apa yang kamu pikirkan saat kejadian itu?
