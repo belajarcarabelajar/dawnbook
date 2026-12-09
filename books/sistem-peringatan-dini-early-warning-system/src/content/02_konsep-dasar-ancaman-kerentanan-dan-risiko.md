@@ -4,7 +4,7 @@ Memahami *ancaman, kerentanan, dan risiko bencana* sebagai satu kesatuan membant
 
 ### Mengapa Empat Pilar Ini Penting
 
-Kerangka risiko modern bertumpu pada empat komponen, yaitu *ancaman*, *keterpaparan*, *kerentanan*, dan *kapasitas*. Risiko hanya muncul ketika keempatnya bertemu dalam ruang dan waktu yang sama. Jika ancaman, keterpaparan, atau kerentanan nol, risiko ikut nol.
+Kerangka risiko modern bertumpu pada empat komponen, yaitu *ancaman*, *keterpaparan*, *kerentanan*, dan *kapasitas*. Risiko muncul ketika ancaman, keterpaparan, dan kerentanan bertemu dalam ruang dan waktu yang sama, sementara kapasitas menentukan seberapa besar risiko itu dapat ditekan. Jika ancaman, keterpaparan, atau kerentanan nol, risiko ikut nol.
 
 > **Definisi UNDRR:** *Ancaman* adalah proses, fenomena, atau aktivitas manusia yang dapat menyebabkan hilangnya nyawa, cedera, kerusakan properti, gangguan sosial ekonomi, atau degradasi lingkungan. *Kerentanan* adalah kondisi yang ditentukan oleh faktor fisik, sosial, ekonomi, dan lingkungan yang meningkatkan kepekaan terhadap dampak ancaman. *Keterpaparan* adalah keberadaan orang, aset, dan sistem di lokasi yang berpotensi terkena ancaman. *Kapasitas* adalah kombinasi kekuatan dan sumber daya yang tersedia untuk mengelola risiko.
 

@@ -93,8 +93,8 @@ Tren selanjutnya adalah **impact-based forecasting**. Pesan *“hujan 100 mm”*
 | Periode | Tonggak Utama | Ciri Teknologi | Capaian untuk Peringatan |
 | :--- | :--- | :--- | :--- |
 | 1940-1959 | Sirene perang, radar awal, WMO 1950 | Mekanik, analog | Peringatan bunyi, standardisasi cuaca |
-| 1960-1979 | TIROS-1 1960, jaringan seismograf global | Satelit optik, telemetri kabel | Deteksi siklon dari angkasa, monitoring gempa menit-an |
-| 1980-1999 | Telemetri sungai otomatis, Pacific Tsunami Warning Center diperkuat | Sensor elektronik, radio VHF | Peringatan banjir jam-an, koordinasi regional |
+| 1960-1979 | TIROS-1 1960, telemetri sungai otomatis | Satelit optik, telemetri kabel | Deteksi siklon dari angkasa, peringatan banjir jam-an |
+| 1980-1999 | Jaringan seismograf global, Pacific Tsunami Warning Center diperkuat | Sensor elektronik, radio VHF | Monitoring gempa menit-an, koordinasi regional |
 | 2000-2005 | Tsunami Aceh 2004 | Seismometer broadband | Kesadaran global, komitmen HFA 2005 |
 | 2005-2015 | Hyogo Framework, InaTEWS 2008, sirene nasional | Buoy, tide gauge, DSS | Peringatan pertama paling lambat 5 menit untuk tsunami, SOP nasional |
 | 2015-2024 | Sendai Framework 2015-2030, cell broadcast | Satelit GPM, InSAR, IoT, AI | Multi-hazard EWS, impact-based forecasting |

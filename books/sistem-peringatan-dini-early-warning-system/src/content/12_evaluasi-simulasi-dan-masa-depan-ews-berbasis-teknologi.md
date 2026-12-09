@@ -30,7 +30,7 @@ dengan \\( \text{Hit} \\) adalah kejadian yang berhasil diperingatkan, \\( \text
 | --- | --- | --- | --- |
 | POD gempa magnitudo >5 | >0,95 | 0,98 | Jaringan seismik padat |
 | FAR tsunami | <0,3 | 0,35 | Masih tinggi karena skenario konservatif |
-| Waktu terbit peringatan tsunami pertama | 3 sampai 5 menit | 5 menit (sejak proyek IDRIP teruji maksimum 3 menit) | Menurut BMKG (2025), sudah dalam rentang patokan |
+| Waktu terbit peringatan tsunami pertama | 3 sampai 5 menit | teruji maksimum 3 menit sejak proyek IDRIP (sebelumnya 5 menit) | Menurut BMKG (2025), sudah dalam rentang patokan |
 | POD banjir | >0,8 | 0,72 | Keterbatasan radar di timur |
 
 Kolom Target kinerja berisi patokan ilustratif untuk melatih kamu membaca metrik dan tidak berasal dari target resmi Kerangka Sendai. Tujuh target global Sendai (A sampai G) berbicara tentang korban jiwa, warga terdampak, kerugian, kerusakan infrastruktur, strategi, kerja sama, dan akses peringatan dini, tanpa ambang POD, FAR, atau batas menit. Angka POD dan FAR pada kolom Ilustrasi kondisi Indonesia beserta catatannya juga ilustratif, karena tidak ditemukan laporan BMKG atau kajian terbitan yang memuat nilai tersebut. Hanya angka waktu terbit yang bersumber, yaitu dari BMKG. Sebelumnya BMKG memberikan peringatan dini dalam 5 menit dan sejak proyek IDRIP menyatakan peringatan teruji maksimum 3 menit.
