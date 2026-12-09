@@ -91,7 +91,7 @@ Salah satu contoh sejarah paling nyata dari kritik terhadap Laissez-faire adalah
 | **Monopoli** | Konsolidasi kekuatan pasar pada satu entitas. | Harga mahal, pilihan terbatas. |
 | **Ketimpangan** | Akumulasi kekayaan di puncak piramida ekonomi. | Ketegangan sosial, rendahnya mobilitas vertikal. |
 | **Eksternalitas** | Dampak buruk pada pihak ketiga (misal: polusi). | Kerusakan lingkungan, krisis kesehatan publik. |
-| **Barang Publik** | Pasar tidak tertarik memproduksi barang yang tidak bisa dijual secara individu. | Infrastruktur publik yang terbengkalai. |
+| **Eksploitasi Tenaga Kerja** | Hubungan pemberi kerja dan pekerja yang tidak seimbang tanpa undang-undang ketenagakerjaan. | Jam kerja tidak manusiawi, lingkungan kerja berbahaya, pekerja anak. |
 
 > **Catatan Penting:** Kritik terhadap Laissez-faire menekankan bahwa **pasar memerlukan koridor hukum dan etika** agar manfaatnya sampai ke orang banyak dan tidak berhenti pada segelintir pemenang. Pasar itu sendiri tidak dianggap buruk.
 
