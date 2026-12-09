@@ -808,7 +808,7 @@ Dalam dunia rekayasa perangkat lunak, *Controlling* sering dilakukan melalui das
 - **Pengukuran:** Menggunakan alat pemantau seperti Prometheus atau Grafana untuk melacak status server.
 - **Perbandingan:** Sistem pemantau mengirimkan notifikasi peringatan (Alert) jika uptime turun di bawah standar, lalu mencatat kejadian itu sebagai insiden. Selama uptime masih memenuhi standar, sistem cukup terus memantau.
 
-**Penting:** Ingatlah bahwa tujuan akhir dari pengawasan adalah belajar. Hasil dari tahap perbandingan ini akan menjadi masukan (feedback) berharga untuk siklus manajemen berikutnya. Jika target tidak tercapai, apakah standarnya yang terlalu tinggi? Ataukah pelaksanaannya yang perlu diperbaiki?
+**Penting:** Ingatlah bahwa pengawasan juga bertujuan untuk belajar. Hasil dari tahap perbandingan ini akan menjadi masukan (feedback) berharga untuk siklus manajemen berikutnya. Jika target tidak tercapai, apakah standarnya yang terlalu tinggi? Ataukah pelaksanaannya yang perlu diperbaiki?
 
 
 <!-- Chapter: 09_tindakan-korektif-dan-evaluasi-kinerja -->
@@ -1278,8 +1278,8 @@ Nurhikmah, N. (2024). Educational management functions: Planning, organizing, ac
 Robbins, S. P., & Coulter, M. (2021). *Management* (edisi ke-15). Pearson. [https://www.pearson.com/nl/en_NL/higher-education/subject-catalogue/business-and-management/Management-15e-Robbins-Coulter.html](https://www.pearson.com/nl/en_NL/higher-education/subject-catalogue/business-and-management/Management-15e-Robbins-Coulter.html)
 
 Terry, G. R. (1972). *Principles of management* (edisi ke-6). Richard D. Irwin. [https://openlibrary.org/books/OL13797349M](https://openlibrary.org/books/OL13797349M)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -1345,7 +1345,7 @@ Transformasi makna kosakata dipicu oleh interaksi berbagai faktor:
 
 1. **Perubahan Norma Sosial dan Budaya:** Pergeseran pandangan kolektif dapat mengubah kata yang mulanya biasa menjadi tabu, atau sebaliknya menjadikan istilah tertentu lebih dihargai.
 2. **Kebutuhan Eufemisme dan Penghalusan Bahasa:** Dorongan untuk menghindari ungkapan yang dinilai vulgar, menyakitkan, atau tabu melahirkan kosakata pengganti yang lebih santun.
-3. **Perkembangan Ilmu Pengetahuan dan Teknologi:** Kehadiran inovasi baru menuntut penamaan baru, sering kali dengan meminjam kata lama lalu memperluas cakupan maknanya (seperti penggunaan kata "tetikus" untuk peranti penunjuk komputer).
+3. **Perkembangan Ilmu Pengetahuan dan Teknologi:** Kehadiran inovasi baru menuntut penamaan baru, sering kali dengan meminjam kata lama atau membentuk istilah baru (seperti penggunaan kata "tetikus" untuk peranti penunjuk komputer).
 4. **Kontak Bahasa dan Serapan Budaya:** Persentuhan dengan bahasa daerah maupun bahasa asing memperkaya variasi asosiasi dan mengubah persepsi penutur terhadap kata tertentu.
 
 ### Dinamika Historis dalam Bahasa Indonesia
@@ -1478,7 +1478,7 @@ Salah satu contoh klasik ameliorasi dalam bahasa Indonesia tampak pada penggunaa
 
 **Latar Belakang Sejarah:** Secara etimologis, kata *wanita* diserap dari bahasa Sanskerta *vanita*, yang bermakna "yang diinginkan" atau "dicintai". Sementara itu, kata *perempuan* berakar dari kata dasar *empu*, yang bermakna "tuan", "orang yang pandai", "kepala", atau "pemilik".
 
-Kendati secara etimologis kata *perempuan* memiliki landasan makna yang kuat (seperti pada bentuk *puan* atau *mampu*), dinamika sosiopolitik pada masa Orde Baru melahirkan pergeseran nilai rasa:
+Kendati secara etimologis kata *perempuan* memiliki landasan makna yang kuat (seperti pada bentuk *puan*), dinamika sosiopolitik pada masa Orde Baru melahirkan pergeseran nilai rasa:
 
 - **Perempuan** pada masa itu kerap diasosiasikan dengan gerakan politik tertentu dan dipersepsikan terlalu menitikberatkan aspek biologis.
 - **Wanita** diangkat sebagai kosakata resmi yang dinilai lebih halus, anggun, dan berkelas, sehingga diprioritaskan dalam tata persuratan formal, organisasi kemasyarakatan, dan forum kenegaraan.
@@ -1663,7 +1663,7 @@ Kata **"gerombolan"** memperlihatkan bagaimana peristiwa sejarah politik dapat m
 
 #### Asal-Usul dan Makna Asli
 
-Akar kata leksikon ini adalah *gerombol*, yang bermakna berkumpul atau berkelompok. Dalam struktur semantik aslinya, *gerombolan* adalah bentuk nominal yang menyatakan sekumpulan makhluk hidup yang berada dalam satu tempat.
+Akar kata leksikon ini adalah *gerombol*, yang berkaitan dengan makna berkumpul atau berkelompok. Dalam struktur semantik aslinya, *gerombolan* adalah bentuk nominal yang menyatakan sekumpulan makhluk hidup yang berada dalam satu tempat.
 
 * *Penggunaan klasik:* "Gerombolan pemuda itu sedang asyik bermain bola di lapangan." (Netral)
 
@@ -1786,7 +1786,7 @@ Bandingkan dampak psikologis dan sosial dari dua rumusan pengumuman internal per
   Diksi *memecat* dan *pembantu* memicu stigma negatif serta menurunkan moral kerja.
 * **Pendekatan Santun (Eufemistis):**  
   *"Perusahaan melakukan penyesuaian alokasi terhadap staf pendukung operasional gudang."*  
-  Diksi *penyesuaian alokasi* dan *staf pendukung* menyampaikan informasi manajerial secara objektif tanpa merendahkan martabat personel terkait.
+  Diksi *penyesuaian alokasi* dan *staf pendukung* menyampaikan informasi manajerial secara lebih halus tanpa merendahkan martabat personel terkait.
 
 #### Model Relasi Faktor dalam Pergeseran Makna
 
@@ -2271,7 +2271,7 @@ Perbedaan pemilihan kata membawa implikasi langsung terhadap suasana relasi sosi
 
 #### Forum Musyawarah dan Diskusi Kerja
 
-- **Penggunaan Kurang Tepat (Pejorasi tak disadari):** *"Kita perlu mewaspadai antek-antek yang berupaya menghambat perubahan ini."*
+- **Penggunaan Kurang Tepat (Kata bernilai rasa pejoratif):** *"Kita perlu mewaspadai antek-antek yang berupaya menghambat perubahan ini."*
   - **Dampak:** Kata *antek* memiliki konotasi sangat rendah sebagai kaki tangan kejahatan, sehingga berpotensi memicu permusuhan antaranggota kelompok.
 - **Penggunaan Tepat (Konstruktif):** *"Kita perlu merangkul rekan-rekan yang masih memiliki pertimbangan mendalam terhadap rancangan perubahan ini."*
   - **Dampak:** Membuka ruang dialog yang santun dan menjunjung kebersamaan.
@@ -2419,8 +2419,8 @@ Sudaryat, Y., & Kuswari, U. (2021). Dinamika Perubahan Nilai Rasa Bahasa: Analis
 Traugott, E. C., & Dasher, R. B. (2001). *Regularity in Semantic Change*. Cambridge University Press. [https://doi.org/10.1017/CBO9780511486500](https://doi.org/10.1017/CBO9780511486500)
 
 Ullmann, S. (1962). *Semantics: An Introduction to the Science of Meaning*. Basil Blackwell. [https://books.google.com/books/about/Semantics.html?id=VcWkO7XZ250C](https://books.google.com/books/about/Semantics.html?id=VcWkO7XZ250C)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -2625,7 +2625,7 @@ $$
 
 Kategori ketebalan relatif dan karakteristik penggunaannya:
 
-- **Airfoil Tipis ($6\text{\%} - 9\text{\%}$):** Diterapkan pada pesawat tempur supersonik atau wahana berkecepatan tinggi untuk menekan hambatan gelombang (*wave drag*) saat mendekati dan melintasi kecepatan suara.
+- **Airfoil Tipis ($6\text{\%} - 9\text{\%}$):** Diterapkan pada sebagian wahana berkecepatan tinggi untuk menekan hambatan gelombang (*wave drag*) saat mendekati dan melintasi kecepatan suara.
 - **Airfoil Sedang ($10\text{\%} - 14\text{\%}$):** Menjadi standar untuk pesawat komersial subsonik, pesawat angkut, dan pesawat penerbangan umum (*general aviation*) karena menawarkan rasio gaya angkat terhadap hambatan ($L/D$) yang efisien.
 - **Airfoil Tebal ($15\text{\%} - 18\text{\%}$):** Dipilih untuk pesawat kargo berat, pesawat latih mula, atau pangkal sayap (*wing root*) karena memberikan volume internal yang besar untuk tangki bahan bakar dan mekanisme aktuator, serta memiliki karakteristik *stall* yang lembut (*gentle stall behavior*).
 
@@ -2789,7 +2789,7 @@ Eksperimen sederhana dapat dilakukan menggunakan selembar kertas tipis:
 2. Berikan embusan napas mendatar yang kuat tepat di atas permukaan cembung kertas.
 3. Lembaran kertas akan teramati terangkat naik secara seketika.
 
-**Penjelasan Fisis:** Aliran udara berkecepatan tinggi tepat di atas kertas menciptakan zona tekanan statis rendah, sedangkan udara diam di bawah permukaan kertas mempertahankan tekanan atmosfer standar yang lebih tinggi. Gradien tekanan positif ke arah atas ini mendorong lembaran kertas terangkat, merefleksikan prinsip dasar yang menopang penerbangan pesawat berbadan lebar.
+**Penjelasan Fisis:** Aliran udara tepat di atas kertas mengikuti lengkungan kertas, dan kelengkungan garis arus itu menurunkan tekanan statis di atas kertas, sedangkan udara diam di bawah permukaan kertas mempertahankan tekanan atmosfer standar yang lebih tinggi. Gradien tekanan positif ke arah atas ini mendorong lembaran kertas terangkat, merefleksikan prinsip dasar yang menopang penerbangan pesawat berbadan lebar.
 
 
 <!-- Chapter: 04_komponen-dan-analisis-gaya-hambat-drag -->
@@ -3113,8 +3113,8 @@ Keterangan parameter:
 
 Efisiensi jelajah pesawat udara berbanding lurus dengan rasio gaya angkat terhadap gaya hambat (*Lift-to-Drag Ratio*, $L/D$). Semakin tinggi nilai $L/D$, semakin kecil gaya dorong (*thrust*) yang diperlukan mesin untuk mempertahankan terbang jelajah.
 
-1. **Peredaman Intensitas Vortex:** Pada sayap yang memiliki bentang panjang dan ramping ($\text{AR}$ tinggi), ujung sayap terletak semakin jauh dari garis tengah badan pesawat, sehingga proporsi luas permukaan sayap yang terpapar gangguan *downwash* menjadi jauh lebih kecil dibandingkan luas sayap total.
-2. **Dominasi pada Fase Jelajah:** Pada fase terbang jelajah (*cruise*), *induced drag* menyumbang sekitar $30\text{\%}$ hingga $40\text{\%}$ dari total gaya hambat aerodinamika pesawat. Peningkatan $\text{AR}$ secara langsung memangkas porsi hambatan ini.
+1. **Peredaman Intensitas Vortex:** Pada sayap yang memiliki bentang panjang dan ramping ($\text{AR}$ tinggi), ujung sayap terletak semakin jauh dari garis tengah badan pesawat, sehingga pengaruh pusaran ujung sayap terhadap bagian utama sayap menjadi relatif lebih kecil.
+2. **Kontribusi Signifikan pada Fase Jelajah:** Pada fase terbang jelajah (*cruise*), *induced drag* menyumbang sekitar $30\text{\%}$ hingga $40\text{\%}$ dari total gaya hambat aerodinamika pesawat. Peningkatan $\text{AR}$ secara langsung memangkas porsi hambatan ini.
 3. **Penurunan Konsumsi Bahan Bakar Spesifik:** Berkurangnya total gaya hambat memungkinkan mesin beroperasi pada tingkat dorongan lebih rendah, menurunkan konsumsi bahan bakar secara berkelanjutan.
 
 *Sebagai gambaran, peningkatan efisiensi aerodinamika sebesar $1\text{\%}$ melalui optimasi $\text{AR}$ berpotensi menghemat jutaan liter bahan bakar per tahun untuk operasional maskapai penerbangan komersial.*
@@ -3132,7 +3132,7 @@ Sayap dengan bentang yang semakin panjang menghasilkan momen lentur (*bending mo
 
 #### Batasan Operasional dan Aeroelastisitas
 
-- **Standar Dimensi Bandara:** Sayap yang terlampau panjang dibatasi oleh klasifikasi *gate* bandara menurut regulasi ICAO dan FAA (misalnya batasan bentang $65\text{ m}$ pada kategori *Code E*). Solusi seperti mekanisme ujung sayap lipat (*folding wingtips*) pada Boeing 777X diterapkan untuk mengatasi batasan ini.
+- **Standar Dimensi Bandara:** Sayap yang terlampau panjang dibatasi oleh klasifikasi *gate* bandara menurut regulasi ICAO (misalnya batasan bentang $65\text{ m}$ pada kategori *Code E*). Solusi seperti mekanisme ujung sayap lipat (*folding wingtips*) pada Boeing 777X diterapkan untuk mengatasi batasan ini.
 - **Karakteristik Aeroelastis:** Sayap berbentang panjang memiliki fleksibilitas tinggi yang rentan terhadap fenomena getaran aeroelastis (*flutter*), sehingga memerlukan analisis kekakuan dinamis yang mendalam.
 
 ### 5. Komparasi Karakteristik Desain pada Berbagai Kategori Pesawat
@@ -3141,7 +3141,7 @@ Sayap dengan bentang yang semakin panjang menghasilkan momen lentur (*bending mo
 *Glider* dirancang dengan $\text{AR}$ sangat tinggi, berkisar antara $20$ hingga lebih dari $30$. Ketiadaan mesin pendorong menuntut efisiensi rasio $L/D$ maksimum agar pesawat dapat melayang sejauh mungkin dengan memanfaatkan kolom udara panas (*thermal*).
 
 #### B. Pesawat Angkut Komersial Modern
-Pesawat generasi modern seperti Boeing 787 dan Airbus A350 mengaplikasikan material komposit polimer berpenguat serat karbon (*CFRP*). Material berkekuatan spesifik tinggi ini memungkinkan perancangan sayap berkontur ramping dan melengkung dengan $\text{AR}$ berkisar antara $9$ hingga $11$, menghasilkan efisiensi bahan bakar hingga $20\text{\%}$ lebih tinggi dibandingkan generasi pesawat sebelumnya.
+Pesawat generasi modern seperti Boeing 787 dan Airbus A350 mengaplikasikan material komposit polimer berpenguat serat karbon (*CFRP*). Material berkekuatan spesifik tinggi ini memungkinkan perancangan sayap berkontur ramping dan melengkung dengan $\text{AR}$ berkisar antara $9$ hingga $11$, sehingga turut berperan dalam efisiensi bahan bakar hingga $20\text{\%}$ lebih tinggi dibandingkan generasi pesawat sebelumnya.
 
 #### C. Pesawat Tempur Supersonik
 Sebaliknya, pesawat tempur dirancang dengan $\text{AR}$ rendah (berkisar antara $2$ hingga $4$). Prioritas utama jet tempur adalah laju guling (*roll rate*) yang tinggi, integritas struktur terhadap beban manuver ekstrem (hingga $9\text{G}$), serta minimalisasi gaya hambat gelombang (*wave drag*) saat menembus kecepatan transonik dan supersonik.
@@ -3205,7 +3205,7 @@ Ketika pesawat terbang pada kecepatan subsonik rendah, gelombang tekanan akustik
 
 #### Mekanisme Pembentukan Gelombang Kejut Lokal
 
-Meskipun badan pesawat terbang pada kecepatan jelajah subsonik bebas (misalnya $M_\infty = 0{,}80$), aliran udara yang melintasi kelengkungan permukaan atas (*extrados*) airfoil akan berakselerasi melebihi kecepatan aliran bebas. Kecepatan aliran bebas terendah yang membuat kecepatan lokal pada titik tertentu di permukaan sayap tepat mencapai $M = 1{,}0$ didefinisikan sebagai **Angka Mach Kritis** ($M_{\text{crit}}$).
+Meskipun badan pesawat terbang pada kecepatan jelajah aliran bebas di bawah kecepatan suara (misalnya $M_\infty = 0{,}80$), aliran udara yang melintasi kelengkungan permukaan atas (*extrados*) airfoil akan berakselerasi melebihi kecepatan aliran bebas. Kecepatan aliran bebas terendah yang membuat kecepatan lokal pada titik tertentu di permukaan sayap tepat mencapai $M = 1{,}0$ didefinisikan sebagai **Angka Mach Kritis** ($M_{\text{crit}}$).
 
 Setelah kecepatan jelajah melampaui $M_{\text{crit}}$, kantung supersonik lokal ($M > 1{,}0$) terbentuk di atas permukaan sayap. Aliran supersonik lokal ini pada akhirnya harus melambat kembali ke kecepatan subsonik saat mendekati tepi belakang (*trailing edge*). Transisi perlambatan mendadak dari rezim supersonik ke subsonik ini dimediasi oleh gelombang kejut normal (*normal shock wave*).
 
@@ -3240,7 +3240,7 @@ Untuk mempertahankan efisiensi aerodinamika pesawat jet komersial modern yang be
 
 #### Karakteristik Geometri Airfoil Superkritis
 
-Dibandingkan dengan profil airfoil konvensional (seperti seri NACA 6-digit), airfoil superkritis memiliki tiga ciri geometris yang sangat distingtif:
+Dibandingkan dengan profil airfoil konvensional (seperti seri NACA 6 (6-series)), airfoil superkritis memiliki tiga ciri geometris yang sangat distingtif:
 
 1. **Permukaan Atas yang Relatif Datar (*Flattened Upper Surface*):** Mengurangi kelengkungan kurvatur di bagian atas untuk membatasi percepatan aliran udara berlebih, sehingga memperlemah intensitas gelombang kejut.
 2. **Radius Tepi Depan yang Lebih Besar (*Blunt Leading Edge*):** Menghasilkan distribusi gradien tekanan yang lebih seragam dan meminimalkan puncak isap (*suction peak*) tajam di dekat tepi depan.
@@ -3248,7 +3248,7 @@ Dibandingkan dengan profil airfoil konvensional (seperti seri NACA 6-digit), air
 
 #### Keunggulan Aerodinamika
 
-- **Peningkatan Nilai $M_{\text{dd}}$:** Menunda kemunculan gelombang kejut ke angka Mach penerbangan yang lebih tinggi, memungkinkan pesawat terbang lebih cepat dengan konsumsi bahan bakar yang tetap ekonomis.
+- **Peningkatan Nilai $M_{\text{dd}}$:** Menunda divergensi hambatan ke angka Mach penerbangan yang lebih tinggi, memungkinkan pesawat terbang lebih cepat dengan konsumsi bahan bakar yang tetap ekonomis.
 - **Pelemahan Kekuatan Gelombang Kejut:** Mengubah gelombang kejut yang semula kuat dan tegak menjadi sistem gelombang yang jauh lebih lemah dengan lonjakan entropi minimal, mereduksi $\Delta C_{d,\text{wave}}$ secara signifikan.
 - **Kapasitas Ketebalan Sayap Lebih Besar:** Geometri superkritis memungkinkan penggunaan penampang sayap yang lebih tebal pada angka Mach yang sama. Ketebalan sayap tambahan ini memberikan ruang internal yang lebih besar untuk volume tangki bahan bakar serta memperkuat integritas struktural sayap dengan bobot yang lebih ringan.
 
@@ -3270,7 +3270,7 @@ $$
 M_{\text{eff}} = 0{,}80 \cdot \cos(30^\circ) \approx 0{,}80 \cdot 0{,}8660 = 0{,}6928
 $$
 
-Meskipun pesawat secara keseluruhan melaju pada $M_\infty = 0{,}80$ (sudah berada di dalam rezim transonik), penampang sayap secara aerodinamis hanya merasakan aliran udara efektif sebesar $M_{\text{eff}} \approx 0{,}69$, yang berada sepenuhnya di dalam domain subsonik aman di bawah $M_{\text{crit}}$. Strategi ini menjadi fondasi rekayasa bagi hampir seluruh pesawat angkut jet komersial dan militer modern.
+Meskipun pesawat secara keseluruhan melaju pada $M_\infty = 0{,}80$ (sudah berada di dalam rezim transonik), penampang sayap secara aerodinamis hanya merasakan aliran udara efektif sebesar $M_{\text{eff}} \approx 0{,}69$, yang berada di dalam domain subsonik dan kemungkinan besar di bawah $M_{\text{crit}}$. Strategi ini menjadi fondasi rekayasa bagi hampir seluruh pesawat angkut jet komersial dan militer modern.
 
 ### Ringkasan Konsep Kunci
 
@@ -3384,7 +3384,7 @@ Pada armada kargo berbadan lebar seperti Boeing 747-8F, pengaturan penempatan pa
 
 #### Pesawat Tempur Manuver Tinggi
 
-Pesawat tempur modern generasi ke-4 dan ke-5 (seperti F-16 Fighting Falcon atau F-22 Raptor) sengaja dirancang dengan konfigurasi stabilitas statis santai (*Relaxed Static Stability* - RSS), yaitu menempatkan posisi $\text{CG}$ di belakang $\text{AC}$. Konfigurasi ini secara alamiah tidak stabil, tetapi dikendalikan secara terus-menerus oleh komputer kendali terbang digital (*Fly-by-Wire*). Rancangan ini dipilih karena ketidakstabilan statis memberikan laju respons rotasi (*pitch rate*) yang sangat cepat untuk manuver tempur ekstrem.
+Pesawat tempur modern generasi ke-4 dan ke-5 (seperti F-16 Fighting Falcon atau F-22 Raptor) sengaja dirancang dengan konfigurasi stabilitas statis santai (*Relaxed Static Stability* - RSS), yaitu menempatkan posisi $\text{CG}$ di belakang titik netral pesawat. Konfigurasi ini secara alamiah tidak stabil, tetapi dikendalikan secara terus-menerus oleh komputer kendali terbang digital (*Fly-by-Wire*). Rancangan ini dipilih karena ketidakstabilan statis memberikan laju respons rotasi (*pitch rate*) yang sangat cepat untuk manuver tempur ekstrem.
 
 ### Perbandingan Tiga Titik Referensi
 
@@ -3723,7 +3723,7 @@ Melalui penambahan winglet, nilai penyebut $\pi \cdot \text{AR} \cdot e$ meningk
 **Manfaat Kuantitatif pada Pesawat Terbang:**
 
 - Penurunan total gaya hambat (*total drag*) jelajah berkisar antara $3\text{\%}$ hingga $5\text{\%}$.
-- Penghematan konsumsi bahan bakar hingga ratusan ribu liter per armada per tahun.
+- Penghematan konsumsi bahan bakar yang dapat mencapai ratusan ribu liter per tahun.
 - Peningkatan gradien tanjak (*climb gradient*) dan perluasan jangkauan jelajah (*payload-range capability*).
 
 ### 4. Kompromi Rekayasa Struktural dan Aerodinamika
@@ -4012,8 +4012,8 @@ Daftar pustaka berikut memuat buku teks kanonikal, monograf ilmiah, laporan tekn
 - Jacobs, E. N., Ward, K. E., & Pinkerton, R. M. (1933). [The Characteristics of 78 Related Airfoil Sections from Tests in the Variable-Density Wind Tunnel](https://ntrs.nasa.gov/citations/19930091108) (NACA Report No. 460). National Advisory Committee for Aeronautics.
 - Theodorsen, T. (1932). [Theory of Wing Sections of Arbitrary Shape](https://ntrs.nasa.gov/citations/19930091485) (NACA Report No. 411). National Advisory Committee for Aeronautics.
 - Whitcomb, R. T. (1976). [A Design Approach and Selected Wind-Tunnel Results at High Subsonic Speeds for Wing-Tip Mounted Winglets](https://ntrs.nasa.gov/citations/19760019075) (NASA Technical Note No. D-8260). National Aeronautics and Space Administration.',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -4246,7 +4246,7 @@ Bagi para penelaah Etika Kebajikan, akumulasi aset atau kebugaran otot hanyalah 
 
 Sebagai bahan renungan di ranah profesional, bayangkan sosok arsitek perangkat lunak yang mengeruk untung besar dengan membangun sistem algoritma untuk aplikasi penipuan digital. Kekayaan mengelilinginya, namun rutinitasnya membuat nuraninya makin hampa. Jika ia memutuskan beralih merancang sistem peringatan dini bencana alam (kendati dengan kompensasi yang lebih kecil), ia mulai mendekati Eudaimonia. Kapasitas intelektualnya (Akal Budi) digunakan untuk memastikan hadirnya manfaat konkret bagi masyarakat (Kebajikan).
 
-Dalam kerangka hubungan interpersonal, dorongan mencari pertemanan tak jarang kandas di tahap pelarian akhir pekan semata. Filosofi eudaimonik mendorong standar yang lebih matang. Kita merawat lingkaran sahabat berlandaskan penghargaan mendalam atas integritas intelektual, yaitu setiap individu bersedia mengambil peran aktif menolong satu sama lain bangkit dari keterpurukan.
+Dalam kerangka hubungan interpersonal, dorongan mencari pertemanan tak jarang kandas di tahap pelarian akhir pekan semata. Filosofi eudaimonik mendorong standar yang lebih matang. Kita merawat lingkaran sahabat berlandaskan penghargaan mendalam atas karakter dan kebajikan satu sama lain, yaitu setiap individu bersedia mengambil peran aktif menolong satu sama lain bangkit dari keterpurukan.
 
 ## 7. Kesejahteraan yang Terus Tumbuh
 
@@ -4320,7 +4320,7 @@ Bagaimana kita menerapkan konsep Arete dalam kehidupan sehari-hari? Mari kita li
 Seorang pengembang yang memiliki Arete akan menunjukkan dua jenis keunggulan:
 
 1. **Keunggulan Intelektual (Techne):** Ia menulis kode yang bersih, efisien, bebas bug, dan mampu memecahkan masalah logika yang rumit. Ia terus belajar teknologi terbaru.
-2. **Keunggulan Moral (Karakter):** Ia jujur ketika membuat kesalahan dalam kode, ia berani menyuarakan kekhawatiran tentang privasi data pengguna meskipun ditekan oleh atasan (Keberanian), dan ia membantu rekan tim yang kesulitan (Kemurahan Hati).
+2. **Keunggulan Moral (Karakter):** Ia jujur ketika membuat kesalahan dalam kode, ia berani menyuarakan kekhawatiran tentang privasi data pengguna meskipun ditekan oleh atasan (Keberanian), dan ia membantu rekan tim yang kesulitan.
 
 **Pesan Kunci:** Menurut perspektif Arete, seseorang yang hanya mahir coding (intelektual) tapi manipulatif (moral) tidak unggul secara utuh sebagai manusia.
 
@@ -4385,7 +4385,7 @@ Aristoteles menyamakan pembentukan karakter dengan proses menguasai keahlian tek
 | Keahlian | Cara Mempelajarinya |
 | --- | --- |
 | **Membangun Rumah** | Membangun struktur secara nyata di lapangan. |
-| **Bermain Harpa** | Memainkan instrumen tersebut terus-menerus. |
+| **Bermain Lira** | Memainkan instrumen tersebut terus-menerus. |
 | **Menjadi Adil** | Melakukan tindakan-tindakan adil kepada orang lain. |
 | **Menjadi Berani** | Membiasakan diri menghadapi hal-hal yang menakutkan. |
 
@@ -4486,7 +4486,7 @@ Mencari jalan tengah membutuhkan penggunaan akal sehat dan pemahaman konteks. De
 
 Apakah semua tindakan memiliki jalan tengah? **Tidak.**
 
-Aristoteles menegaskan bahwa ada beberapa tindakan yang pada dasarnya sudah buruk secara intrinsik, sehingga tidak ada cara untuk melakukannya dengan takaran yang pas. Contohnya adalah pembunuhan, perzinaan, pencurian, dan iri hati.
+Aristoteles menegaskan bahwa ada beberapa tindakan yang pada dasarnya sudah buruk secara intrinsik, sehingga tidak ada cara untuk melakukannya dengan takaran yang pas. Contohnya adalah tindakan seperti pembunuhan, perzinaan, dan pencurian, serta perasaan seperti iri hati.
 
 Tidak ada konsep mencuri dalam jumlah yang pas atau membunuh dengan takaran yang bijak. Tindakan-tindakan semacam ini sejak awal sudah merupakan sebuah ekstrem yang salah.
 
@@ -4585,7 +4585,7 @@ Mari lihat bagaimana konsep ini diterapkan di dunia nyata. Bayangkan seorang man
 
 Jika bertindak tanpa *Phronesis*, manajer itu akan langsung menerbitkan SP layaknya mesin birokrasi kaku. Namun dengan *Phronesis*, ia mengukur tujuan jangka panjang, yaitu mempertahankan talenta yang sudah terbukti kualitasnya dan membangun loyalitas tim. Sang manajer mungkin akan memilih memberikan cuti pendek atau akses konseling, sembari tetap menyepakati target pemulihan di bulan berikutnya. Langkah ini menyeimbangkan keadilan bagi jalannya perusahaan dengan belas kasih terhadap individu.
 
-Contoh lain bisa kita temukan di ranah pengembangan produk. Seorang *engineer* menemukan celah keamanan minor pada perangkat lunak bernilai jutaan dolar yang dijadwalkan rilis keesokan harinya. Tanpa *Phronesis*, ia mungkin akan tutup mata karena menganggapnya sepele, atau sebaliknya, panik dan meminta pembatalan sepihak tanpa rencana mitigasi.
+Contoh lain bisa kita temukan di ranah pengembangan produk. Seorang *engineer* menemukan celah keamanan yang tampak minor pada perangkat lunak bernilai jutaan dolar yang dijadwalkan rilis keesokan harinya. Tanpa *Phronesis*, ia mungkin akan tutup mata karena menganggapnya sepele, atau sebaliknya, panik dan meminta pembatalan sepihak tanpa rencana mitigasi.
 
 Sebaliknya, *engineer* yang mempraktikkan *Phronesis* akan menelaah risiko secara teknis maupun etis. Ia menimbang-nimbang apakah celah ini dapat membahayakan data pengguna secara fatal. Jika jawabannya ya, ia akan tegas meminta penundaan rilis. Namun jika risikonya minimal dan terisolasi, ia mungkin menyetujui peluncuran sambil menyiapkan *patch* keamanan susulan, didampingi komunikasi yang transparan ke para pemangku kepentingan.
 
@@ -4639,7 +4639,7 @@ Jika kita kembali ke analogi orkestra, maka **Phronesis** (Kebijaksanaan Praktis
 
 Seseorang yang memiliki integritas tinggi selalu melibatkan *Phronesis* untuk menjaga keseimbangan antarkebajikan. Integritas memastikan tidak ada kebocoran moral di satu sisi saat kita mencoba menjadi baik di sisi yang lain.
 
-Karena itu, sebuah tindakan baru layak disebut berintegritas bila kebijaksanaan, keberanian, dan keadilan sama-sama terpenuhi dan saling menguatkan pada saat yang sama. Bila satu saja absen, tindakan itu menjadi tidak seimbang.
+Karena itu, sebuah tindakan layak disebut berintegritas bila kebijaksanaan menimbang kebajikan-kebajikan yang relevan dengan situasi sehingga semuanya saling menguatkan. Bila satu kebajikan dikorbankan demi yang lain, tindakan itu menjadi tidak seimbang.
 
 > "Seseorang yang memiliki integritas tidak memiliki ''wajah'' yang berbeda-beda untuk situasi yang berbeda. Mereka adalah pribadi yang sama di ruang rapat, di meja makan keluarga, maupun saat sendirian."
 
@@ -4903,7 +4903,7 @@ $$
 $$
 </div>
 
-Dalam rumus ini, $n$ adalah jumlah pengulangan dalam waktu $t$. Semakin besar $n$, semakin otomatis kebajikan tersebut mengalir dalam diri kamu.
+Dalam rumus ini, $t$ menandai tindakan ke-$t$, dan $n$ adalah jumlah total pengulangan tindakan. Semakin besar $n$, semakin otomatis kebajikan tersebut mengalir dalam diri kamu.
 
 #### Cara Melatihnya
 
@@ -4974,8 +4974,8 @@ Kraut, R. (2018). Aristotle''s ethics. Dalam E. N. Zalta (Ed.), *The Stanford En
 MacIntyre, A. (2007). *After virtue: A study in moral theory* (3rd ed.). University of Notre Dame Press. <https://undpress.nd.edu/9780268035044/after-virtue/>
 
 Nussbaum, M. C. (1988). Non-relative virtues: An Aristotelian approach. *Midwest Studies in Philosophy*, 13, 32-53. [https://doi.org/10.1111/j.1475-4975.1988.tb00111.x](https://doi.org/10.1111/j.1475-4975.1988.tb00111.x)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -5032,7 +5032,7 @@ Kalau kamu merasa sendirian dalam hal ini, angkanya berkata lain. Rozental dan C
 
 Banyak orang menanggapi masalah ini dengan membeli *planner* baru atau mengunduh aplikasi pengatur waktu. Para peneliti memakai kerangka yang berbeda. Sirois dan Pychyl (2016), dalam buku suntingan tentang penundaan, kesehatan, dan kesejahteraan, memandang penundaan sebagai kegagalan regulasi diri, terutama regulasi keadaan emosi. Judul makalah Steel (2007) sendiri memakai istilah serupa, *quintessential self-regulatory failure*.
 
-Alasannya masuk akal kalau kita lihat apa yang ditemukan Steel. Prediktor yang kuat dan konsisten dalam meta-analisisnya antara lain *task aversiveness* (betapa tidak enaknya sebuah tugas), *self-efficacy* (keyakinan bahwa kamu sanggup), *impulsiveness*, serta *conscientiousness* beserta fasetnya seperti kontrol diri dan kemampuan mengorganisasi. Sebaliknya, *neuroticism* hanya berkaitan lemah. Semua itu temuan korelasional, sehingga belum membuktikan sebab-akibat. Sebagai pola, daftar itu penuh soal perasaan terhadap tugas dan kemampuan mengendalikan diri, sedangkan jadwal tidak tampak di dalamnya. Misalnya, *planner* yang tersusun rapi tidak banyak menolong ketika kamu duduk di depan tugas, rasanya tidak enak, dan godaan yang lebih ringan sedang menunggu di ponsel.
+Alasannya masuk akal kalau kita lihat apa yang ditemukan Steel. Prediktor yang kuat dan konsisten dalam meta-analisisnya antara lain *task aversiveness* (betapa tidak enaknya sebuah tugas), *self-efficacy* (keyakinan bahwa kamu sanggup), *impulsiveness*, serta *conscientiousness* beserta fasetnya seperti kontrol diri dan kemampuan mengorganisasi. Sebaliknya, *neuroticism* hanya berkaitan lemah. Semua itu temuan korelasional, sehingga belum membuktikan sebab-akibat. Sebagai pola, daftar itu penuh soal perasaan terhadap tugas dan kemampuan mengendalikan diri, sedangkan alat penjadwalan tidak tampak di dalamnya. Misalnya, *planner* yang tersusun rapi tidak banyak menolong ketika kamu duduk di depan tugas, rasanya tidak enak, dan godaan yang lebih ringan sedang menunggu di ponsel.
 
 Perlu dicatat juga bahwa hasil Steel konsisten dengan **temporal motivation theory**, perpaduan teori ekspektansi dan diskonto hiperbolik, yang akan menjadi tulang punggung pembahasan sesudah ini.
 
@@ -5218,7 +5218,7 @@ Sekarang pindahkan ke Minggu malam milikmu. Laporan itu baru harus dikirim Kamis
 
 Eksperimen Pronin dan rekan-rekannya (2008) terdiri atas empat percobaan. Selain cairan menjijikkan, tugasnya mencakup mengajar teman saat pekan ujian, menerima email amal, dan menunda hadiah undian demi hadiah yang lebih besar. Secara keseluruhan, keputusan untuk diri masa depan menyerupai keputusan untuk orang lain, dan berbeda dari keputusan untuk diri sekarang. Efek itu muncul pada skenario di atas kertas dan juga pada keputusan nyata.
 
-Kalau pola itu berlaku dalam hidup sehari-hari, penundaan jadi lebih masuk akal. Menyerahkan pekerjaan berat kepada "orang lain" terasa murah hati, bahkan menyenangkan. Kita sering memperlakukan diri kita di hari Rabu seperti rekan kerja yang pasti mau membantu. Hanya saja, saat Rabu tiba, kitalah orang yang menanggung semuanya.
+Kalau pola itu berlaku dalam hidup sehari-hari, penundaan jadi lebih masuk akal. Menyerahkan pekerjaan berat kepada "orang lain" terasa ringan, bahkan menyenangkan. Kita sering memperlakukan diri kita di hari Rabu seperti rekan kerja yang pasti mau membantu. Hanya saja, saat Rabu tiba, kitalah orang yang menanggung semuanya.
 
 Tentu perlu hati-hati. Tugas dalam eksperimen itu spesifik dan tidak satu pun berupa menunda laporan kuliah. Temuannya memberi petunjuk tentang cara kita menimbang masa depan. Hubungannya dengan penundaan masih sebatas dugaan.
 
@@ -5695,8 +5695,8 @@ Setiap entri di bawah ini tertaut ke DOI atau halaman penerbitnya, jadi kamu bis
 
 - Pychyl, T. A. (2013). [*Solving the procrastination puzzle: A concise guide to strategies for change*](https://www.penguinrandomhouse.com/books/315695/solving-the-procrastination-puzzle-by-timothy-a-pychyl/). Tarcher/Penguin.
 - Sirois, F. M., & Pychyl, T. A. (Eds.). (2016). [*Procrastination, health, and well-being*](https://shop.elsevier.com/books/procrastination-health-and-well-being/sirois/978-0-12-802862-9). Elsevier.',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -5998,7 +5998,7 @@ Pikiran kita bekerja dengan cara yang sama. Ketika kita diberi sebuah angka (jan
 
 Dua tokoh pionir psikologi kognitif, **Amos Tversky** dan **Daniel Kahneman**, mendemonstrasikan fenomena ini dalam sebuah eksperimen yang terkenal.
 
-1. Mereka memutar sebuah "Roda Keberuntungan" (seperti roda *roulette*) yang diberi angka 1 hingga 100 di depan partisipan.
+1. Mereka memutar sebuah "Roda Keberuntungan" (seperti roda *roulette*) yang diberi angka 0 hingga 100 di depan partisipan.
 2. Namun, roda tersebut telah dimanipulasi agar berhenti hanya di angka **10** atau **65**.
 3. Setelah roda berhenti, partisipan ditanya, "Berapakah persentase negara-negara Afrika di PBB?"
 
@@ -6158,7 +6158,7 @@ Seorang dokter yang baru saja mendiagnosis tiga pasien berturut-turut dengan pen
 
 ### Dalam Keuangan & Investasi
 
-Ketika pasar saham sedang naik (*bull market*) dan media penuh dengan cerita "orang kaya mendadak dari kripto", orang-orang berbondong-bondong membeli karena informasi tersebut sangat tersedia di pikiran mereka, sering kali mengabaikan risiko kerugian.
+Ketika pasar kripto sedang naik (*bull market*) dan media penuh dengan cerita "orang kaya mendadak dari kripto", orang-orang berbondong-bondong membeli karena informasi tersebut sangat tersedia di pikiran mereka, sering kali mengabaikan risiko kerugian.
 
 ## 6\. Cara Mengidentifikasi Bias Ketersediaan
 
@@ -6206,7 +6206,7 @@ $$
 \text{Kepercayaan Diri} = f(\text{Kompetensi})
 $$
 
-Perjalanan ini sering digambarkan dalam empat tahap:
+Dalam gambaran populer, perjalanan ini sering digambarkan dalam empat tahap:
 
 1. **Puncak "Gunung Kebodohan" (The Peak of Mt. Stupid):** Seseorang tahu sedikit sekali, tapi kepercayaan dirinya berada di titik maksimal. Mereka tidak tahu betapa luasnya bidang tersebut.
 2. **Lembah Keputusasaan (Valley of Despair):** Saat mereka belajar lebih banyak, mereka mulai menyadari betapa rumitnya bidang tersebut. Kepercayaan diri merosot tajam.
@@ -6243,7 +6243,7 @@ Dalam dunia teknis, bias ini sering muncul saat seseorang mempelajari bahasa pem
 Bayangkan sebuah tugas untuk mengoptimalkan kode pengolah data.
 
 - **Junior (Peak of Mt. Stupid):** *"Oh, ini gampang! Cukup pakai nested loop dan selesai dalam 5 menit. Saya paling jago di tim ini!"*
-- **Senior (Valley of Despair/Slope of Enlightenment):** *"Hm, ini kompleks. Kita harus mempertimbangkan kompleksitas waktu $O(n^2)$, penggunaan memori, dan potensi kebocoran data. Saya harus meriset algoritma yang lebih efisien dulu."*
+- **Senior (Slope of Enlightenment/Plateau of Sustainability):** *"Hm, ini kompleks. Kita harus mempertimbangkan kompleksitas waktu $O(n^2)$, penggunaan memori, dan potensi kebocoran data. Saya harus meriset algoritma yang lebih efisien dulu."*
 
 Ambil contoh tugas mencari data yang muncul ganda. Si junior membandingkan setiap data dengan semua data sesudahnya satu per satu dan yakin itulah solusi terbaik, padahal cara itu memang cepat ditulis tetapi tidak efisien untuk data berskala besar. Si senior cukup menelusuri data sekali sambil mencatat data yang sudah pernah muncul, dengan sadar bahwa catatan itu memakai memori tambahan demi kecepatan.
 
@@ -6697,7 +6697,7 @@ Efek bias dalam hukum bisa menentukan nasib seseorang antara kebebasan dan penja
 Dalam sebuah eksperimen psikologi hukum, hakim-hakim berpengalaman diberikan kasus yang sama. Sebelum menetapkan vonis, mereka diminta melempar dadu yang sudah diatur untuk memunculkan angka tinggi atau rendah.
 
 - Hakim yang mendapatkan angka dadu tinggi cenderung memberikan hukuman yang lebih lama dibandingkan hakim yang mendapatkan angka rendah.
-- **Secara Matematis:** Jika jaksa menuntut angka hukuman $X$, maka vonis hakim cenderung berpusat di sekitar $X$ ($V \approx X \pm \Delta$), terlepas dari apakah tuntutan $X$ tersebut masuk akal secara objektif.
+- **Secara Matematis:** Jika angka jangkar (misalnya hasil dadu tadi atau tuntutan jaksa) adalah $X$, maka vonis hakim cenderung berpusat di sekitar $X$ ($V \approx X \pm \Delta$), terlepas dari apakah angka $X$ tersebut masuk akal secara objektif.
 
   <div>
   $$
@@ -6711,13 +6711,13 @@ Dalam kehidupan sehari-hari, bias kognitif sering mengganggu komunikasi kita den
 
 ### Hindsight Bias dalam Pertengkaran
 
-Pernahkah kamu mendengar kalimat, *"Sudah kubilang kan, harusnya jangan lewat jalan ini!"* setelah kamu terjebak macet? Ini adalah dampak dari **Hindsight Bias**. Setelah suatu peristiwa terjadi, kita merasa seolah-olah peristiwa itu sangat mudah diprediksi sejak awal.
+Pernahkah kamu mendengar kalimat, *"Harusnya dari awal sudah jelas, jangan lewat jalan ini!"* setelah kamu terjebak macet? Ini adalah dampak dari **Hindsight Bias**. Setelah suatu peristiwa terjadi, kita merasa seolah-olah peristiwa itu sangat mudah diprediksi sejak awal.
 
 - **Dampaknya:** Menimbulkan ketegangan yang tidak perlu dan membuat kita menyalahkan orang lain atas ketidakpastian yang sebenarnya tidak bisa dihindari.
 
 ### Fundamental Attribution Error
 
-Kita cenderung menilai kesalahan diri sendiri berdasarkan **situasi**, tetapi menilai kesalahan orang lain berdasarkan **karakter** mereka.
+Kita cenderung menilai kesalahan orang lain berdasarkan **karakter** mereka. Saat menilai diri sendiri, kita lebih condong ke **situasi**, dan selisih kedua cara menilai ini disebut *actor-observer bias*.
 
 - **Diri sendiri:** "Aku telat karena jalanan macet parah." (Situasi)
 - **Orang lain:** "Dia telat karena memang orangnya tidak disiplin." (Karakter)
@@ -6801,7 +6801,7 @@ Terkadang, kemauan saja tidak cukup. Kita butuh "pagar" dalam sistem kerja kita.
 
 ### A. Penggunaan Checklist (Daftar Periksa)
 
-Dalam dunia medis dan penerbangan, checklist berfungsi sebagai alat pengingat sekaligus alat mitigasi bias. Checklist memaksa kita melewati langkah-langkah yang mungkin ingin dilewati oleh System 1 yang terburu-buru.
+Dalam dunia medis dan penerbangan, checklist berfungsi sebagai alat pengingat sekaligus alat mitigasi bias. Checklist memaksa kita menjalani langkah-langkah yang mungkin ingin dilompati oleh System 1 yang terburu-buru.
 
 ### B. Red Teaming (Tim Merah)
 
@@ -6932,9 +6932,9 @@ $$
 $$
 </div>
 
-Pandangan hanya diperbarui bila bobot bukti lebih dari 0,5 (ambang ini angka ilustrasi). Bila bobotnya 0,5 atau kurang, keyakinan lama dipertahankan, tetapi bukti itu dipertimbangkan sebagai anomali.
+Menurut rumus ini, bukti berbobot kecil juga memperbarui keyakinan dengan pergeseran yang kecil. Bukti berbobot besar menggesernya lebih jauh.
 
-Ambil contoh dengan angka ilustrasi. Kamu sangat yakin pada sebuah opini (0,9), lalu muncul bukti baru yang menunjukkan hal sebaliknya (0,1). Bukti ini sangat valid dan saintifik, sehingga bobotnya 0,8, di atas ambang 0,5.
+Ambil contoh dengan angka ilustrasi. Kamu sangat yakin pada sebuah opini (0,9), lalu muncul bukti baru yang menunjukkan hal sebaliknya (0,1). Bukti ini sangat valid dan saintifik, sehingga bobotnya 0,8.
 
 | Langkah | Hitungan | Hasil |
 | --- | --- | --- |
@@ -6952,7 +6952,7 @@ Membangun objektivitas berarti menjadi manusia yang lebih bijaksana, yang mampu 
 
 **Langkah Terakhir Kamu:** Mulai hari ini, sadari setiap kali kamu merasa "paling benar". Jadikan perasaan itu sebagai alarm untuk berhenti sejenak, menarik napas, dan bertanya pada diri sendiri, *"Apa yang mungkin saya lewatkan?"*
 
-> **Pesan Penutup:** Perjalanan mengenal cognitive bias adalah perjalanan seumur hidup. Teruslah membaca, teruslah bertanya, dan yang terpenting, teruslah meragukan kepastian-kepastian semu dalam pikiran kamu sendiri. Hanya dengan cara itulah, kamu bisa melihat dunia sebagaimana adanya, tanpa diwarnai keinginanmu sendiri.
+> **Pesan Penutup:** Perjalanan mengenal cognitive bias adalah perjalanan seumur hidup. Teruslah membaca, teruslah bertanya, dan yang terpenting, teruslah meragukan kepastian-kepastian semu dalam pikiran kamu sendiri. Hanya dengan cara itulah, kamu bisa melihat dunia dengan lebih jernih, dengan semakin sedikit diwarnai keinginanmu sendiri.
 
 
 <!-- Chapter: 14_referensi -->
@@ -6966,8 +6966,8 @@ Berikut adalah daftar literatur ilmiah dan buku referensi yang menjadi landasan 
 * Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one''s own incompetence lead to inflated self-assessments. *Journal of Personality and Social Psychology*, 77(6), 1121–1134. [https://doi.org/10.1037/0022-3514.77.6.1121](https://doi.org/10.1037/0022-3514.77.6.1121)
 * Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. *Review of General Psychology*, 2(2), 175–220. [https://doi.org/10.1037/1089-2680.2.2.175](https://doi.org/10.1037/1089-2680.2.2.175)
 * Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science*, 185(4157), 1124–1131. [https://doi.org/10.1126/science.185.4157.1124](https://doi.org/10.1126/science.185.4157.1124)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -7018,9 +7018,9 @@ Transisi dari suara ke gambar tidak terjadi dalam semalam. Ini adalah proses tek
 
 ### Pionir HLKZ-TV yang Terlupakan
 
-Pada **12 Mei 1956**, stasiun televisi pertama di Korea, **HLKZ-TV** (Daehan Broadcasting Network), mulai mengudara.
+Pada **12 Mei 1956**, stasiun televisi pertama di Korea, **HLKZ-TV**, mulai mengudara.
 
-Siaran perdana stasiun ini menampilkan drama televisi pertama Korea berjudul *The Gate of Heaven* (Cheonguk-ui Mun). Karena teknologi perekam video (*video tape recorder* atau VTR) belum tersedia, seluruh produksi harus disiarkan secara langsung (*live*). Sistem siaran langsung tanpa jeda ini menuntut konsentrasi penuh. Jika aktor lupa dialog atau salah mengucapkan kalimat, kesalahan itu langsung tersiar ke para penonton tanpa ada kesempatan untuk diedit. Begitu pula saat properti panggung jatuh atau rusak di tengah adegan; pertunjukan harus terus berjalan apa adanya.
+Stasiun ini menayangkan drama televisi pertama Korea berjudul *The Gate of Heaven* (Cheonguk-ui Mun). Karena teknologi perekam video (*video tape recorder* atau VTR) belum tersedia, seluruh produksi harus disiarkan secara langsung (*live*). Sistem siaran langsung tanpa jeda ini menuntut konsentrasi penuh. Jika aktor lupa dialog atau salah mengucapkan kalimat, kesalahan itu langsung tersiar ke para penonton tanpa ada kesempatan untuk diedit. Begitu pula saat properti panggung jatuh atau rusak di tengah adegan; pertunjukan harus terus berjalan apa adanya.
 
 ### Tantangan Ekonomi
 
@@ -7094,7 +7094,7 @@ Pasca-Perang Korea, pemerintah menyadari potensi televisi sebagai medium komunik
 
 ## 2. Drama Mingguan Pertama "I Will Become a Human" (1962)
 
-Tonggak sejarah besar tercapai pada 1962 saat KBS merilis drama mingguan pertama berjudul *I Will Become a Human* (*Naneun Ingani Doeryeonda*). Momen ini menandai awal mula masyarakat Korea mengenal format drama serial.
+Tonggak sejarah besar tercapai pada 1962 saat KBS merilis drama mingguan pertama berjudul *I Will Become a Human* (*Nado Ingani Doeryeonda*). Momen ini menandai awal mula masyarakat Korea mengenal format drama serial.
 
 ### Mengapa Format Mingguan?
 
@@ -7206,7 +7206,7 @@ Latar dan konflik cerita K-Drama mulai bergeser dari wilayah pedesaan atau lingk
 
 ## 4. Persaingan Ketat KBS vs MBC
 
-Tahun 1980 juga ditandai dengan reorganisasi media secara besar-besaran oleh pemerintah. Langkah ini menciptakan lanskap persaingan baru yang memicu kreativitas di stasiun televisi:
+Tahun 1980 juga ditandai dengan reorganisasi media secara besar-besaran oleh pemerintah. Perkembangan di stasiun televisi pada era itu antara lain:
 
 | Aspek | Perkembangan di Era 1980-an |
 | --- | --- |
@@ -7272,7 +7272,7 @@ Fenomena saat seluruh negeri seolah berhenti beraktivitas demi menyaksikan drama
 Selain drama sejarah yang berat, 1990-an juga melahirkan tren **"Urban Trendy Drama"**. Drama-drama ini fokus pada kehidupan anak muda di kota besar, karier, dan cinta segitiga yang rumit.
 
 - **Jealousy (1992)** dinilai sebagai pelopor *trendy drama*. Serial ini memotret gaya hidup kelas menengah baru di Seoul lewat busana modis dan musik pop yang ramah di telinga.
-- **Eyes of Dawn (1991):** Epik sejarah yang membentang dari masa penjajahan Jepang hingga Perang Korea. Riset mendalam di dalamnya menetapkan standar baru bagi melodrama kolosal.
+- **Eyes of Dawn (1991):** Sebagai pembanding dari jalur drama sejarah, serial ini adalah epik yang membentang dari masa penjajahan Jepang hingga Perang Korea. Riset mendalam di dalamnya menetapkan standar baru bagi melodrama kolosal.
 - **Star in My Heart (1997)** berhasil mengangkat popularitas Ahn Jae-wook sekaligus memicu penyebaran drama Korea di mancanegara, seperti Tiongkok, jauh sebelum istilah *Hallyu* populer pada dekade berikutnya.
 
 ### 4. Perubahan Teknis dan Estetika
@@ -7306,7 +7306,7 @@ Memahami era 1990-an membantu kita menghargai standar tinggi K-Drama saat ini. T
 
 ## Gelombang Hallyu Pertama (Awal 2000-an)
 
-Pada awal tahun 2000-an, drama televisi Korea Selatan mulai ditonton luas di berbagai negara Asia, dari Jepang sampai Asia Tenggara. Fenomena inilah yang kita kenal sebagai **Hallyu** (Korean Wave).
+Pada awal tahun 2000-an, drama televisi Korea Selatan makin luas ditonton di berbagai negara Asia, dari Jepang sampai Asia Tenggara. Fenomena inilah yang kita kenal sebagai **Hallyu** (Korean Wave).
 
 Pada bagian ini, kita akan membedah bagaimana dua "pilar" utama, yaitu *Winter Sonata* dan *Jewel in the Palace*, tumbuh dari tontonan populer menjadi instrumen diplomatik dan ekonomi yang mengubah citra Korea Selatan di mata dunia.
 
@@ -7486,7 +7486,7 @@ Bayangkan K-Drama pada awal tahun 2000-an bagaikan butik eksklusif yang hanya bi
 
 ## 1. Platform Streaming dan Penonton di Luar Asia
 
-Sebelum tahun 2010, penggemar K-Drama di luar Asia harus bergantung pada DVD fisik yang mahal atau situs bajakan dengan kualitas video rendah serta terjemahan yang membingungkan.
+Sebelum tahun 2010, banyak penggemar K-Drama di luar Asia bergantung pada DVD fisik yang mahal atau situs bajakan dengan kualitas video rendah serta terjemahan yang membingungkan.
 
 ### Munculnya Platform Legal Viki dan DramaFever
 
@@ -7546,7 +7546,7 @@ Dampak pariwisata terasa ketika lokasi syuting seperti Pantai Navagio di Pulau Z
 
 | Fitur | Awal 2000-an (Hallyu 1.0) | 2010-an (Digital/Hallyu 2.0) |
 | :--- | :--- | :--- |
-| **Media Utama** | TV kabel, DVD | Layanan *streaming* (OTT), media sosial |
+| **Media Utama** | TV, DVD | Layanan *streaming* (OTT), media sosial |
 | **Pasar Utama** | Regional Asia (Jepang, China, Asia Tenggara) | Global (Amerika Serikat, Amerika Latin, Eropa) |
 | **Model Syuting** | *Live-shooting* (kejar tayang) | Mulai beralih ke sistem *pre-production* |
 | **Interaksi** | Terfragmentasi per negara | Komunitas global yang saling terkoneksi |
@@ -7589,7 +7589,7 @@ Aturan ketat di stasiun TV konvensional sering kali menyensor gambar tajam seper
 
 Dengan masuknya modal asing, anggaran produksi K-Drama melonjak ke angka yang sebelumnya hanya mungkin ditemukan di film layar lebar.
 
-**Persamaan Kesuksesan Produksi OTT:** Dalam dunia ekonomi konten, kita bisa melihat formulanya sebagai berikut:
+**Persamaan Kualitas Sinematik OTT:** Sebagai ilustrasi konseptual saja, kita bisa melihat formulanya sebagai berikut:
 
 <div>
 $$
@@ -7855,7 +7855,7 @@ Keberhasilan sebuah serial drama secara berantai memicu peningkatan ekspor produ
 
 ### Lokasi Syuting sebagai Destinasi Utama
 
-Beberapa lokasi syuting kini bertransformasi menjadi destinasi wisata utama. Pulau Nami, misalnya, menjadi populer secara global berkat drama *Winter Sonata*. Demikian pula dengan Pohang yang kini dipadati turis berkat keindahan lanskapnya dalam *Hometown Cha-Cha-Cha*, serta Desa Budaya Gamcheon di Busan yang menjadi ikon pariwisata internasional setelah sering menghiasi layar kaca.
+Beberapa lokasi syuting kini bertransformasi menjadi destinasi wisata utama. Pulau Nami, misalnya, menjadi populer secara global berkat drama *Winter Sonata*. Demikian pula dengan Pohang yang kini dipadati turis berkat keindahan lanskapnya dalam *Hometown Cha-Cha-Cha*.
 
 Saat kamu menonton sebuah serial dan mendadak ingin memesan ramyun atau membeli pakaian yang dikenakan karakter utamanya, kamu sebenarnya sedang menjadi bagian dari ekosistem ekonomi Hallyu.
 
@@ -7913,8 +7913,8 @@ Kim, Y. (Ed.). (2013). *The Korean wave: Korean media go global*. Routledge. [ht
 Ryoo, W. (2009). Globalization, or transnationalization? A critical approach to the Korean wave. *Asian Journal of Communication*, 19(2), 137-151. [https://doi.org/10.1080/01292980902826427](https://doi.org/10.1080/01292980902826427)
 
 Shim, D. (2006). Hybridity and the rise of Korean popular culture in Asia. *Media, Culture & Society*, 28(1), 25-44. [https://doi.org/10.1177/0163443706059278](https://doi.org/10.1177/0163443706059278)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -8064,7 +8064,7 @@ flowchart TD
     D --> E["Normalisasi: klaim terasa sudah umum diketahui"]
 ```
 
-Mutasi membuat pengecekan makin sulit. Kamu bisa saja menemukan bahwa versi asli sudah dibantah, padahal versi yang tersebar sudah berubah bentuk. Karena itu memeriksa sumber pertama lebih berguna daripada menilai potongan yang sampai ke kamu. Membedakan tiga jenis, mengenali enam bentuk, dan memahami lima tahap ini memberi kamu peta untuk bertanya di mana posisi sebuah pesan sebelum ikut menyebarkannya.
+Mutasi membuat pengecekan makin sulit. Kamu bisa saja menemukan bahwa versi asli sudah dibantah, padahal versi yang tersebar sudah berubah bentuk. Karena itu menelusuri balik ke sumber pertama, lalu melihat bagian mana yang ditambahkan atau dibelokkan, lebih berguna daripada hanya menilai potongan yang sampai ke kamu. Membedakan tiga jenis, mengenali enam bentuk, dan memahami lima tahap ini memberi kamu peta untuk bertanya di mana posisi sebuah pesan sebelum ikut menyebarkannya.
 
 ## Inti Pembahasan
 
@@ -8320,7 +8320,7 @@ Taktiknya sederhana. Sebut sesuatu berulang-ulang sampai ia terasa seperti keben
 
 ### Seberapa besar efeknya
 
-Efek ini **tidak** mengubah orang dalam sekejap dari yakin salah menjadi yakin benar. Dirangkum dari puluhan studi, efeknya tergolong kecil sampai sedang untuk sekali putaran. Tapi jangan tertipu kata "kecil". Bahayanya terletak pada **konsistensinya**, karena efek ini muncul berulang lintas puluhan penelitian, lintas topik, lintas jenis orang. Efek kecil yang bekerja terus-menerus, dikalikan jutaan paparan di lini masa media sosial, menjadi pengaruh yang besar. Kalau besar dorongan itu $d$ per paparan dan paparan terjadi $n$ kali, total dorongannya bergerak seiring $n$. Angka pastinya tidak penting di sini. Yang kecil, kalau diulang cukup sering, menjadi besar.
+Efek ini **tidak** mengubah orang dalam sekejap dari yakin salah menjadi yakin benar. Dirangkum dari puluhan studi, efeknya tergolong kecil sampai sedang untuk sekali putaran. Tapi jangan tertipu kata "kecil". Bahayanya terletak pada **konsistensinya**, karena efek ini muncul berulang lintas puluhan penelitian, lintas topik, lintas jenis orang. Efek kecil yang bekerja terus-menerus, dikalikan jutaan paparan di lini masa media sosial, menjadi pengaruh yang besar. Kalau besar dorongan itu $d$ per paparan dan paparan terjadi $n$ kali, total dorongannya cenderung bertambah seiring $n$, walau tambahan tiap paparan belum tentu sama besar. Angka pastinya tidak penting di sini. Yang kecil, kalau diulang cukup sering, menjadi besar.
 
 ### Dua cara menekan efek ini
 
@@ -8417,7 +8417,7 @@ Jay Van Bavel dan Andrea Pereira (2018) merangkum pola ini dalam **model keperca
 
 ### Dinamika "Kita" Melawan "Mereka"
 
-Kenapa kelompok berpengaruh besar pada pikiran? Henri Tajfel dan John Turner, penggagas teori identitas sosial, menunjukkan lewat eksperimen bahwa manusia bisa loyal pada kelompok bahkan ketika kelompok itu dibentuk acak. Begitu garis "kita" (ingroup) dan "mereka" (outgroup) tergambar, muncul dorongan membela pihak sendiri dan mencurigai pihak lain.
+Kenapa kelompok berpengaruh besar pada pikiran? Lewat eksperimen kelompok minimal, Henri Tajfel menunjukkan bahwa manusia bisa loyal pada kelompok bahkan ketika kelompok itu dibentuk acak. Bersama John Turner, ia kemudian merumuskan teori identitas sosial. Begitu garis "kita" (ingroup) dan "mereka" (outgroup) tergambar, muncul dorongan membela pihak sendiri dan mencurigai pihak lain.
 
 Hoaks memanfaatkan dinamika ini lewat dua resep:
 
@@ -8619,7 +8619,7 @@ Kabar baiknya, cara kerja bawaan bisa dilatih ulang. Bab ini adalah bab pertahan
 
 ### Berpikir Kritis Itu Kebiasaan
 
-Ingat dua sistem berpikir dari Bab 3. System 1 itu otomatis, cepat, dan malas. System 2 itu lambat, teliti, dan mahal energi. Hoax dirancang, sengaja atau tidak, untuk memuaskan System 1 lewat judul yang bikin kaget, gambar yang bikin emosi, dan klaim yang langsung cocok dengan apa yang sudah kamu percaya.
+Ingat dua sistem berpikir dari Bab 3. System 1 itu otomatis dan cepat. System 2 itu lambat, teliti, dan mahal energi. Hoax dirancang, sengaja atau tidak, untuk memuaskan System 1 lewat judul yang bikin kaget, gambar yang bikin emosi, dan klaim yang langsung cocok dengan apa yang sudah kamu percaya.
 
 Berpikir kritis pada dasarnya adalah **memanggil System 2 dengan sengaja**. Kamu berhenti sebentar, lalu bertanya. Empat pertanyaan ini cukup jadi bekal harian:
 
@@ -8828,8 +8828,8 @@ Wineburg, S., & McGrew, S. (2019). Lateral reading and the nature of expertise: 
 Lewandowsky, S., Cook, J., Ecker, U. K. H., Albarracín, D., Amazeen, M. A., Kendeou, P., Lombardi, D., Newman, E. J., Pennycook, G., Porter, E., Rand, D. G., Rapp, D. N., Reifler, J., Roozenbeek, J., Schmid, P., Seifert, C. M., Sinatra, G. M., Swire-Thompson, B., van der Linden, S., ... Zaragoza, M. S. (2020). [*The debunking handbook 2020*](https://doi.org/10.17910/b7.1182). [https://doi.org/10.17910/b7.1182](https://doi.org/10.17910/b7.1182)
 
 Wardle, C., & Derakhshan, H. (2017). [*Information disorder: Toward an interdisciplinary framework for research and policy making*](https://www.coe.int/en/web/freedom-expression/information-disorder) (Report No. DGI(2017)09). Council of Europe.',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -8875,7 +8875,7 @@ Secara teknis, **Laissez-faire** adalah doktrin ekonomi yang menyatakan bahwa si
 
 - **Tanpa Intervensi:** Tidak ada kontrol harga, upah minimum yang dipaksakan, atau kuota produksi.
 - **Perdagangan Bebas:** Menolak tarif impor atau hambatan perdagangan antarnegara.
-- **Mekanisme Pasar:** Harga barang dan jasa ditentukan murni oleh hukum permintaan dan penawaran ($\text{Supply}$ dan $\text{Demand}$).
+- **Mekanisme Pasar:** Harga barang dan jasa ditentukan murni oleh hukum penawaran dan permintaan ($\text{Supply}$ dan $\text{Demand}$).
 
 > **Penting:** Dalam sistem ini, pasar dianggap sebagai organisme yang memiliki kemampuan untuk menyembuhkan dan mengatur dirinya sendiri (*self-regulating*).
 
@@ -8971,7 +8971,7 @@ Smith setuju dengan Fisiokrat mengenai kebebasan pasar, tetapi ia memiliki panda
 Berbeda dengan Fisiokrat yang mengagungkan tanah, Smith berpendapat bahwa **tenaga kerja (labor)** adalah sumber sejati kekayaan bangsa. Ia memperkenalkan dua konsep:
 
 1. **Pembagian Kerja (Division of Labor)**: Dengan membagi tugas-tugas besar menjadi tugas-tugas kecil yang spesifik, produktivitas meningkat pesat.
-   - *Contoh:* Produksi jarum pentul. Satu orang mungkin hanya bisa membuat 20 jarum sehari. Namun, dengan 10 orang yang berbagi tugas (memotong kawat, meruncingkan, memasang kepala), mereka bisa memproduksi ribuan jarum.
+   - *Contoh:* Produksi jarum pentul. Satu orang yang tidak terlatih nyaris tidak bisa membuat satu jarum sehari, dan pasti tidak sampai 20. Namun, dengan 10 orang yang berbagi tugas (memotong kawat, meruncingkan, memasang kepala), mereka bisa memproduksi ribuan jarum.
 2. **Kepentingan Pribadi (Self-Interest)**: Smith berargumen bahwa ketika individu mengejar keuntungan mereka sendiri, mereka secara tidak sengaja membantu masyarakat secara keseluruhan.
 
 > "Bukan dari kemurahan hati tukang daging, pembuat bir, atau tukang roti kita mengharapkan makan malam kita, tetapi dari perhatian mereka terhadap kepentingan mereka sendiri." - Adam Smith
@@ -9067,7 +9067,7 @@ flowchart TD
 
 #### B. Distribusi Sumber Daya secara Otomatis
 
-Tanpa instruksi pemerintah, modal dan tenaga kerja mengalir secara alami ke sektor-sektor yang paling dibutuhkan masyarakat.
+Tanpa instruksi pemerintah, modal dan tenaga kerja cenderung mengalir secara alami ke sektor-sektor yang paling dibutuhkan masyarakat.
 
 Mengapa saat ini banyak perusahaan beralih memproduksi kendaraan listrik? Perintah pemerintah hanya menjelaskan sebagian. Sinyal pasar memberi tahu mereka bahwa konsumen menginginkannya dan di sanalah peluang keuntungan masa depan berada.
 
@@ -9327,7 +9327,7 @@ Dengan:
 - $\text{TR}$ (*Total Revenue*) adalah Total Pendapatan ($\text{Harga} \times \text{Jumlah}$)
 - $\text{TC}$ (*Total Cost*) adalah Total Biaya
 
-Karena dalam pasar persaingan sempurna produsen tidak bisa menentukan harga sesuka hati (mereka adalah *price takers*), satu-satunya cara untuk meningkatkan $\pi$ adalah dengan meminimalkan $\text{TC}$. Hal ini mendorong pemanfaatan sumber daya (bahan baku, tenaga kerja, waktu) secara optimal, sehingga tidak ada yang terbuang percuma.
+Karena dalam pasar persaingan sempurna produsen tidak bisa menentukan harga sesuka hati (mereka adalah *price takers*), cara utama untuk meningkatkan $\pi$ adalah dengan meminimalkan $\text{TC}$. Hal ini mendorong pemanfaatan sumber daya (bahan baku, tenaga kerja, waktu) secara optimal, sehingga tidak ada yang terbuang percuma.
 
 ### 2. Inovasi Teknologi
 
@@ -9492,7 +9492,7 @@ Salah satu contoh sejarah paling nyata dari kritik terhadap Laissez-faire adalah
 | **Monopoli** | Konsolidasi kekuatan pasar pada satu entitas. | Harga mahal, pilihan terbatas. |
 | **Ketimpangan** | Akumulasi kekayaan di puncak piramida ekonomi. | Ketegangan sosial, rendahnya mobilitas vertikal. |
 | **Eksternalitas** | Dampak buruk pada pihak ketiga (misal: polusi). | Kerusakan lingkungan, krisis kesehatan publik. |
-| **Barang Publik** | Pasar tidak tertarik memproduksi barang yang tidak bisa dijual secara individu. | Infrastruktur publik yang terbengkalai. |
+| **Eksploitasi Tenaga Kerja** | Hubungan pemberi kerja dan pekerja yang tidak seimbang tanpa undang-undang ketenagakerjaan. | Jam kerja tidak manusiawi, lingkungan kerja berbahaya, pekerja anak. |
 
 > **Catatan Penting:** Kritik terhadap Laissez-faire menekankan bahwa **pasar memerlukan koridor hukum dan etika** agar manfaatnya sampai ke orang banyak dan tidak berhenti pada segelintir pemenang. Pasar itu sendiri tidak dianggap buruk.
 
@@ -9801,7 +9801,7 @@ Dalam fungsi ini, $A$ (Teknologi) dan $K$ (Modal) meningkat drastis akibat akumu
 
 ## 4. Simulasi Pertumbuhan
 
-Dalam analisis ekonomi sejarah, kita melihat bagaimana ketiadaan pajak (pilar utama Laissez-faire) mempercepat akumulasi modal.
+Dalam analisis ekonomi sejarah, kita melihat bagaimana pajak yang rendah (salah satu ciri Laissez-faire) mempercepat akumulasi modal.
 
 Cermati sebuah ilustrasi hipotetis dengan angka rekaan berupa modal awal 100 dan laba 20% per tahun, dihitung selama 10 tahun. Dalam sistem Laissez-faire, seluruh laba diinvestasikan kembali tanpa dipajaki. Dalam sistem intervensionis, laba dipotong pajak 35% sebelum sisanya diinvestasikan kembali. Modal setelah $t$ tahun ($M_t$) dihitung dari modal awal ($M_0$) dan tingkat laba tahunan ($g$), dengan $g$ dan pajak ditulis sebagai pecahan (misalnya 0,35 untuk 35%):
 
@@ -10070,8 +10070,8 @@ Thoreau, H. D. (1849). *On the duty of civil disobedience*. Project Gutenberg. [
 Turgot, A. R. J. (1766). *Réflexions sur la formation et la distribution des richesses*. Éphémérides du citoyen. Ditulis pada 1766, lalu dimuat bersambung dalam Éphémérides du citoyen pada 1769 sampai 1770. [https://oll.libertyfund.org/titles/turgot-reflections-on-the-formation-and-distribution-of-riches](https://oll.libertyfund.org/titles/turgot-reflections-on-the-formation-and-distribution-of-riches)
 
 Viner, J. (1927). Adam Smith and laissez faire. *Journal of Political Economy*, 35(2), 198–232. [https://doi.org/10.1086/253837](https://doi.org/10.1086/253837)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -10377,7 +10377,7 @@ Camus menutup esainya, *The Myth of Sisyphus*, dengan kalimat yang terkenal:
 
 > "Perjuangan itu sendiri menuju puncak sudah cukup untuk mengisi hati manusia. Kita harus membayangkan Sisyphus bahagia."
 
-Sisyphus bahagia karena ia sadar bahwa batu itu adalah miliknya, nasibnya adalah keputusannya, dan ia lebih kuat daripada batu tersebut selama ia tidak menyerah pada keputusasaan. Kebahagiaannya tidak datang dari rasa suka mendorong batu.
+Sisyphus bahagia karena ia sadar bahwa batu itu adalah miliknya, nasibnya adalah miliknya, dan ia lebih kuat daripada batu tersebut selama ia tidak menyerah pada keputusasaan. Kebahagiaannya tidak datang dari rasa suka mendorong batu.
 
 ### Empat Konsep Absurditas Camus
 
@@ -10467,7 +10467,7 @@ Memahami kebebasan radikal bisa membantu seseorang keluar dari mentalitas korban
 
 Untuk membantumu mengingat, berikut adalah poin-poin kunci dari kebebasan radikal:
 
-- **Kebebasan adalah Esensi Diri:** Kamu adalah kebebasan itu sendiri.
+- **Kebebasan adalah Kondisi Dasar Manusia:** Kamu adalah kebebasan itu sendiri.
 - **Ketiadaan Determinisme:** Takdir, faktor biologis, atau pengaruh lingkungan tidak bisa sepenuhnya mendikte pilihanmu.
 - **Konsekuensi Moral:** Setiap pilihan individu memproyeksikan nilai yang dianggap berharga bagi seluruh umat manusia.
 - **Angst (Kecemasan):** Kecemasan eksistensial ini muncul saat menyadari sepenuhnya bahwa masa depan berada di tanganmu sendiri.
@@ -10701,7 +10701,7 @@ Bayangkan seseorang bernama Budi. Selama 10 tahun, Budi bekerja sebagai akuntan 
 
 - **Kesehatan Mental:** Berhenti membandingkan diri dengan standar "sukses" di media sosial dan mulai mendefinisikan apa itu "hidup yang baik" menurut versi pribadimu.
 - **Kreativitas:** Berani mendobrak aturan genre dalam seni atau musik untuk menciptakan gaya yang benar-benar autentik.
-- **Kepemimpinan:** Menjadi pemimpin yang menjalankan prosedur lama sambil berani mengambil risiko untuk menciptakan budaya kerja yang memberdayakan potensi individu.
+- **Kepemimpinan:** Menjadi pemimpin yang tidak berhenti pada prosedur lama dan berani mengambil risiko untuk menciptakan budaya kerja yang memberdayakan potensi individu.
 
 ## Ringkasan Konsep
 
@@ -10812,7 +10812,7 @@ Untuk merasakan konsep ini secara praktis, cobalah latihan berikut:
 2. **Ubah Sudut Pandang:** Tanyakan pada diri sendiri, "Kualitas karakter apa yang bisa kukembangkan melalui situasi ini?" atau "Siapa yang bisa kubantu dengan pengalaman yang kudapatkan dari kesulitan ini?"
 3. **Aksi Bermakna:** Lakukan satu tindakan kecil hari ini demi orang lain atau suatu nilai yang kamu yakini, di luar kepentingan dirimu sendiri.
 
-> **Insight Penutup:** Hilangnya makna dan tujuan lebih sering membuat hidup benar-benar tidak tertahankan daripada keadaan yang keras. Logoterapi mengingatkan bahwa manusia tidak perlu pasif di hadapan nasib. Kita sendiri yang menentukan bagaimana kisah kita berakhir.
+> **Insight Penutup:** Hilangnya makna dan tujuan lebih sering membuat hidup benar-benar tidak tertahankan daripada keadaan yang keras. Logoterapi mengingatkan bahwa manusia tidak perlu pasif di hadapan nasib. Kita sendiri yang menentukan sikap kita terhadap apa pun yang terjadi dalam kisah hidup kita.
 
 
 <!-- Chapter: 09_relasi-antarmanusia-antara-konflik-dan-kehadiran -->
@@ -10845,11 +10845,11 @@ Kutipan Sartre yang paling terkenal, *"L''enfer, c''est les autres"* (Neraka ada
 
 Lewat kutipan itu, Sartre ingin menunjukkan beberapa realitas hubungan kita dengan sesama, tanpa menyatakan bahwa hubungan sosial selalu buruk. Pertama, ada penghakiman yang tidak bisa kita hindari dari penilaian orang lain. Kedua, kita terjebak dalam ketergantungan identitas; kita membutuhkan mereka untuk memahami diri sendiri, meskipun pandangan mereka sering kali menyempitkan atau keliru. Akhirnya, orang lain berfungsi sebagai cermin yang memaksa kita menghadapi bagian-bagian diri yang selama ini ingin kita sangkal.
 
-> **Sudut Pandang Utama:** Istilah "neraka" di sini menggambarkan kondisi ketika kita membiarkan diri menjadi **tawanan** dari persepsi orang lain. Saat hubungan sosial memburuk, pandangan mereka otomatis membatasi cara kita memandang diri sendiri.
+> **Sudut Pandang Utama:** Istilah "neraka" di sini menggambarkan kondisi ketika kita membiarkan diri menjadi **tawanan** dari persepsi orang lain. Saat hubungan sosial memburuk dan kita menyerahkan definisi diri kepada mereka, pandangan mereka mulai membatasi cara kita memandang diri sendiri.
 
 ## 3. Pencarian Pengakuan
 
-Mengapa kita begitu peduli dengan apa yang dipikirkan orang lain? Eksistensialisme melihat ini sebagai **Pencarian Pengakuan** (*Struggle for Recognition*).
+Mengapa kita begitu peduli dengan apa yang dipikirkan orang lain? Eksistensialisme melihat ini sebagai **Perjuangan untuk Pengakuan** (*Struggle for Recognition*), gagasan yang berakar pada Hegel dan memengaruhi Sartre.
 
 Secara simbolis, hubungan antarmanusia dapat digambarkan dengan ketegangan matematis berikut:
 
@@ -11152,8 +11152,8 @@ Webber, J. (2006). Sartre on character. *Philosophical Papers*, 35(1), 101-116. 
 Wong, P. T. P. (2010). Meaning therapy: An integrative and positive existential psychotherapy. *Journal of Contemporary Psychotherapy*, 40(2), 85-93. <https://doi.org/10.1007/s10879-009-9132-0>
 
 Yalom, I. D. (1980). *Existential psychotherapy*. Basic Books. <https://openlibrary.org/works/OL2680414W>',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -11184,7 +11184,7 @@ Bayangkan kamu bekerja di perpustakaan besar tanpa rak, tanpa kategori, dan tanp
 Kondisi serupa terjadi dalam pemrograman. Seiring bertambahnya fitur aplikasi, codebase akan menghadapi beberapa tantangan utama:
 
 - **Namespace Pollution dan Naming Collisions**
-  Ketika proyek membesar, bentrokan nama fungsi sangat mungkin terjadi. Misalnya, fungsi `tambah()` pada module kalkulator akan bertabrakan dengan fungsi `tambah()` untuk operasi database jika keduanya dideklarasikan di ruang lingkup global yang sama.
+  Ketika proyek membesar, bentrokan nama fungsi sangat mungkin terjadi. Misalnya, fungsi `tambah()` untuk kalkulator akan bertabrakan dengan fungsi `tambah()` untuk operasi database jika keduanya dideklarasikan di ruang lingkup global yang sama tanpa module.
 - **Readability**
   Membaca dan melacak alur logika di dalam satu file berisi ribuan baris melelahkan dan membuang waktu.
 - **Privacy dan Encapsulation**
@@ -11276,7 +11276,7 @@ Melalui pembagian ini, jika tim keamanan perlu memperbarui algoritma enkripsi *c
 
 ## Ringkasan Konsep
 
-Tabel berikut mempermudah pemahaman mengenai hubungan antarkonsep di atas:
+Tabel berikut mempermudah pemahaman mengenai hubungan antarkonsep di atas, ditambah satu konsep baru, yaitu Path:
 
 | Konsep | Analogi | Fungsi Utama |
 | --- | --- | --- |
@@ -12925,7 +12925,7 @@ src/
     └── hash.rs
 ```
 
-Apakah modul kamu disusun berdasarkan fitur (misalnya semua tentang ''User'' berada di satu folder) atau berdasarkan tipe (seperti semua ''Structs'' dikelompokkan di satu folder)? Untuk proyek besar, pengelompokan berbasis fitur biasanya jauh lebih mudah dikelola.
+Apakah modul kamu disusun berdasarkan fitur (misalnya semua tentang ''User'' berada di satu folder) atau berdasarkan tipe (seperti semua ''Structs'' dikelompokkan di satu folder)? Contoh di atas masih memakai pengelompokan berbasis lapisan, tetapi untuk proyek besar, pengelompokan berbasis fitur biasanya jauh lebih mudah dikelola.
 
 ## 3. Prinsip "Small Files, Clear Responsibility"
 
@@ -13027,8 +13027,8 @@ Blandy, J., Orendorff, J., & Tindall, L. F. S. (2021). *Programming Rust: Fast, 
 Jung, R., Jourdan, J.-H., Krebbers, R., & Dreyer, D. (2021). Safe systems programming in Rust. *Communications of the ACM*, *64*(4), 144-152. <https://doi.org/10.1145/3418295>
 
 Klabnik, S., & Nichols, C. (2023). *The Rust programming language* (2nd ed.). No Starch Press. <https://doc.rust-lang.org/book/>',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -13716,7 +13716,7 @@ Ada pula rasa empati alami atau ketertarikan mendalam terhadap berbagai makhluk 
 
 Mengapa kecerdasan ini berperan besar? Secara historis, kecerdasan naturalis menjadi penentu kelangsungan hidup spesies manusia.
 
-Para leluhur kita menggunakan kemampuan ini untuk membedakan mana tumbuhan yang aman dimakan dan mana yang beracun. Mereka perlu mengenali tanda-tanda reaksi kimia alamiah secara visual, seperti fotosintesis, untuk membedakan tanaman yang sehat dan yang sakit:
+Para leluhur kita menggunakan kemampuan ini untuk membedakan mana tumbuhan yang aman dimakan dan mana yang beracun. Mereka perlu mengenali secara visual tanda-tanda dari proses alamiah yang kini kita kenal sebagai reaksi kimia fotosintesis, untuk membedakan tanaman yang sehat dan yang sakit:
 
 <div>
 $$
@@ -13791,7 +13791,7 @@ Pertanyaan seputar konektivitas lintas waktu juga sering mengemuka, misalnya sej
 
 ## Batas-Batas dengan Kecerdasan Lain
 
-Kecerdasan eksistensial sering tertukar dengan kecerdasan intrapersonal maupun spiritual. Ketiganya sering beririsan, tetapi memiliki perbedaan fokus dalam membedah sebuah masalah.
+Kecerdasan eksistensial sering tertukar dengan kecerdasan intrapersonal maupun spiritual. Ketiganya sering beririsan, tetapi memiliki perbedaan fokus dalam membedah sebuah masalah. Tabel berikut membandingkan dua di antaranya, yaitu intrapersonal dan eksistensial.
 
 | Aspek | Intrapersonal | Eksistensial |
 | --- | --- | --- |
@@ -13892,7 +13892,7 @@ Rubrik penilaian yang terukur sangat diperlukan agar standar kompetensi tetap te
 
 ## 4. Unit Pelajaran Siklus Air
 
-Sebagai ilustrasi, Teori MI dapat diterapkan secara menyeluruh dalam satu unit pelajaran mengenai Siklus Air (*Water Cycle*). 
+Sebagai ilustrasi, Teori MI dapat diterapkan melalui beberapa jalur kecerdasan dalam satu unit pelajaran mengenai Siklus Air (*Water Cycle*). 
 
 - **Siswa Linguistik:** Menulis cerita pendek tentang perjalanan "Tetes Air" dari samudra ke awan.
 - **Siswa Logis:** Membuat grafik hubungan suhu dengan laju penguapan dan menghitung volume presipitasi. Rumus sederhana pemanasan yang dapat dieksplorasi adalah $Q = m \cdot c \cdot \Delta T$.
@@ -13976,7 +13976,7 @@ Dunia telah banyak berubah sejak 1983. Teori Kecerdasan Majemuk memiliki peran d
 
 ### A. Neurodiversity (Keanekaragaman Saraf)
 
-Teori MI menjadi fondasi bagi gerakan inklusi. Fokusnya beralih pada bagaimana otak yang berbeda, termasuk individu dengan autisme atau ADHD, memiliki profil kecerdasan unik yang dapat berkontribusi pada masyarakat.
+Teori MI sejalan dengan semangat gerakan inklusi. Fokusnya beralih pada bagaimana otak yang berbeda, termasuk individu dengan autisme atau ADHD, memiliki profil kecerdasan unik yang dapat berkontribusi pada masyarakat.
 
 ### B. Kecerdasan Majemuk dan Kecerdasan Buatan (AI)
 
@@ -14033,7 +14033,7 @@ Banyak kritikus berpendapat bahwa Gardner gagal menjelaskan mengapa faktor $g$ i
 
 ## 2. Kecerdasan atau Sekadar Bakat?
 
-Perdebatan mengenai istilah juga menjadi sorotan. Banyak ahli psikologi kognitif, termasuk George Miller, berpendapat bahwa Gardner sebenarnya menempelkan label "kecerdasan" (*intelligence*) pada apa yang selama ini kita sebut "bakat" (*talent*) atau "kepribadian" (*personality*).
+Perdebatan mengenai istilah juga menjadi sorotan. Sebagian ahli psikologi kognitif berpendapat bahwa Gardner sebenarnya menempelkan label "kecerdasan" (*intelligence*) pada apa yang selama ini kita sebut "bakat" (*talent*) atau "kepribadian" (*personality*).
 
 Jika seseorang mahir menari, masyarakat biasanya menyebutnya punya bakat kinestetik. Saat Gardner menyebutnya "Cerdas Kinestetik", para pengkritik mempertanyakan letak perbedaan antara kecerdasan dan keterampilan fisik. Ada kekhawatiran soal inflasi istilah. Ketika segalanya disebut sebagai kecerdasan, makna asli kata tersebut yang berkaitan dengan pemrosesan kognitif dan pemecahan masalah abstrak bisa memudar.
 
@@ -14149,7 +14149,7 @@ Pendekatan taktis ini menjaga perannya sebagai pemrogram andal sekaligus perlaha
 
 ## Menjadi Pribadi yang Polimatis
 
-Kamu cukup fokus pada dua arah utama, tanpa harus menjadi master di semua kecerdasan tersebut.
+Polimatis di sini berarti cukup fokus pada dua arah utama, tanpa harus menjadi master di semua kecerdasan tersebut.
 
 Pertama, asah terus kekuatan utamamu. Maksimalkan kecerdasan dominan yang kamu miliki agar menjadi keunggulan kompetitif. Kedua, tambal titik lemah yang menghambat. Kembangkan secukupnya kecerdasan yang selama ini menjadi batu sandungan utama dalam keseharian atau kariermu.
 
@@ -14177,8 +14177,8 @@ Gardner, H., & Hatch, T. (1989). Educational implications of the theory of multi
 Gardner, H., & Moran, S. (2006). The science of multiple intelligences theory: A response to Lynn Waterhouse. *Educational Psychologist*, *41*(4), 227–232. https://doi.org/10.1207/s15326985ep4104_2
 
 Kornhaber, M. L. (2019). The theory of multiple intelligences. In R. J. Sternberg (Ed.), *The Cambridge handbook of intelligence* (2nd ed., pp. 659–678). Cambridge University Press. https://doi.org/10.1017/9781108770422.028',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -14781,7 +14781,7 @@ Untuk benar-benar memahami ini, cobalah eksperimen kecil:
 
 1. Buka satu situs belanja dan masukkan satu produk (misalnya, peralatan dapur yang mahal) ke keranjang tanpa membayar.
 2. Amati bagaimana iklan di media sosial kamu berubah dalam 24 jam ke depan.
-3. Identifikasi bias kognitif mana yang sedang mereka coba picu pada kamu. Apakah itu **Kelangkaan**, **Validasi Sosial**, atau **Paparan Semata**?
+3. Identifikasi bias kognitif atau pemicu emosional mana yang sedang mereka coba picu pada kamu. Apakah itu **Kelangkaan**, **Validasi Sosial**, atau **Paparan Semata**?
 
 Dengan memahami mekanisme psikologis di balik layar, kita bisa menjadi pemasar yang lebih cerdas sekaligus konsumen yang lebih sadar akan keputusan kita sendiri.
 
@@ -15133,7 +15133,7 @@ Bayangkan kamu masuk ke sebuah restoran.
 
 **General Data Protection Regulation (GDPR)** adalah peraturan privasi paling ketat di dunia yang diterapkan oleh Uni Eropa sejak Mei 2018. Meskipun ini aturan Eropa, dampaknya bersifat global karena berlaku bagi perusahaan mana pun yang melayani orang di Uni Eropa.
 
-### Prinsip Utama GDPR dalam Periklanan
+### Prinsip dan Hak Utama GDPR dalam Periklanan
 
 1. **Lawfulness, Fairness, and Transparency:** Pengolahan data harus memiliki dasar hukum yang jelas dan transparan kepada pengguna.
 2. **Purpose Limitation:** Jika data dikumpulkan untuk pengiriman barang, data tersebut tidak boleh tiba-tiba dijual ke broker iklan tanpa izin baru.
@@ -15244,8 +15244,8 @@ Berikut adalah daftar referensi akademis, regulasi hukum, standar industri, sert
 1. **Google Ads Documentation.** (2024). [*About Smart Bidding and Algorithmic Targeting*](https://support.google.com/google-ads/answer/6167120). Google Help Center.
 2. **Meta Ads Manager Documentation.** (2024). [*Core Audiences, Custom Audiences, and Lookalike Audiences Mechanics*](https://www.facebook.com/business/help/343784079040060). Meta Business Help Center.
 3. **TikTok for Business.** (2023). [*Recommendation Algorithm and Ad Delivery System Overview*](https://www.tiktok.com/business/). TikTok Engineering Insights.',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -15262,8 +15262,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -15325,7 +15325,7 @@ $$
 \text{Skala}: [-10] \dots \dots [-5] \dots \dots [0] \dots \dots [+5] \dots \dots [+10]
 $$
 
-- **Penderitaan (Languishing):** Berada di area negatif, tempat seseorang merasa hampa atau terjebak.
+- **Penderitaan:** Berada di area negatif, tempat seseorang merasa hampa atau terjebak.
 - **Kondisi Netral ($0$):** Kondisi ketika seseorang tidak mengalami depresi medis, tetapi juga tidak merasakan semangat hidup, gairah, atau tujuan yang jelas.
 - **Berkembang (Flourishing):** Berada di area positif. Pada tahap ini, seseorang aktif membangun hubungan yang sehat, menemukan makna hidup, dan mengoptimalkan potensi terbaik mereka.
 
@@ -15505,7 +15505,7 @@ Dalam artikelnya tahun 2001, Fredrickson menyimpulkan bahwa emosi positif layak 
 
 ## 2. Meluaskan (Broaden)
 
-Bayangkan pikiranmu seperti sebuah **senter**. Saat stres melanda (emosi negatif), sorot lampu senter tersebut menyempit dan hanya menyoroti satu masalah secara tajam. Namun, begitu kamu merasakan emosi positif, sorot lampu itu melebar menjadi **lampu taman (floodlight)** yang menerangi area sekeliling dengan lebih luas.
+Bayangkan pikiranmu seperti sebuah **senter**. Saat stres melanda (emosi negatif), sorot lampu senter tersebut menyempit dan hanya menyoroti satu masalah secara tajam. Namun, begitu kamu merasakan emosi positif, sorot lampu itu melebar menjadi **lampu sorot lebar (floodlight)** yang menerangi area sekeliling dengan lebih luas.
 
 ### Bagaimana Emosi Positif Meluaskan Kesadaran?
 
@@ -15690,7 +15690,7 @@ Jika kamu harus memilih tiga kata saja dari daftar di atas untuk menggambarkan d
 
 ## 4. Cara Menggunakan Kekuatan untuk Hidup Bermakna
 
-Mengetahui kekuatan saja tidak cukup. Kunci dari kesejahteraan adalah penerapan nyata. Dalam psikologi positif, kita mengenal rumus sederhana untuk kepuasan hidup:
+Mengetahui kekuatan saja tidak cukup. Kunci dari kesejahteraan adalah penerapan nyata. Gagasan ini bisa digambarkan dengan rumus sederhana berikut sebagai ilustrasi:
 
 $$
 \text{Kepuasan} \approx \sum (\text{Kekuatan} \times \text{Penggunaan dalam Pelayanan})
@@ -15825,7 +15825,7 @@ Kondisi lingkungan dan psikologis untuk mencapai *flow* dapat kita persiapkan se
 
 Di industri rekayasa perangkat lunak, kondisi *flow* sering kali diidentikkan dengan istilah *deep work* atau *in the zone*. Para profesional di bidang teknologi kerap merancang pola kerja mereka secara khusus demi masuk ke zona ini.
 
-Sebagai gambaran, bayangkan seorang *backend engineer* ditantang untuk merancang algoritma enkripsi data yang rumit. Ia memakai pengujian otomatis (*automated testing*) yang memeriksa dua syarat sekaligus. Hasil enkripsinya harus aman, dan prosesnya harus selesai dalam waktu singkat, misalnya kurang dari 10 milidetik (angka ilustrasi). Begitu salah satu syarat tidak terpenuhi, ia langsung tahu letak kesalahannya. Umpan balik instan inilah yang menjaganya tetap berada di saluran *flow* tanpa terdistraksi oleh waktu tunggu yang lama.
+Sebagai gambaran, bayangkan seorang *backend engineer* ditantang untuk merancang algoritma enkripsi data yang rumit. Ia memakai pengujian otomatis (*automated testing*) yang memeriksa dua syarat sekaligus. Hasil enkripsinya harus aman, dan prosesnya harus selesai dalam waktu singkat, misalnya kurang dari 10 milidetik (angka ilustrasi). Begitu salah satu syarat tidak terpenuhi, ia langsung tahu syarat mana yang gagal. Umpan balik instan inilah yang menjaganya tetap berada di saluran *flow* tanpa terdistraksi oleh waktu tunggu yang lama.
 
 **Pola Kerja Pendukung di Tempat Kerja:**
 
@@ -15888,7 +15888,7 @@ Sebaliknya, individu dengan *growth mindset* percaya bahwa kemampuan dasar selal
 
 Mengapa *growth mindset* secara ilmiah masuk akal? Jawabannya ada pada neuroplastisitas. Otak kita merupakan jaringan yang dinamis dan adaptif.
 
-Setiap kali kita mempelajari hal baru atau memaksakan diri keluar dari zona nyaman, neuron-neuron di otak kita membentuk koneksi baru. Secara matematis, kita bisa menggambarkan pertumbuhan kapasitas ini sebagai fungsi dari usaha dan strategi:
+Setiap kali kita mempelajari hal baru atau memaksakan diri keluar dari zona nyaman, neuron-neuron di otak kita membentuk koneksi baru. Secara matematis, kita bisa menggambarkan pertumbuhan kapasitas ini sebagai fungsi dari usaha, strategi, dan konsistensi:
 
 $$
 \text{Kapasitas Intelektual} = f(\text{Usaha} \times \text{Strategi} \times \text{Konsistensi})
@@ -16062,7 +16062,7 @@ Saat kita mempraktikkan rasa syukur, otak melepaskan dua neurotransmiter utama:
 
 Dalam dunia neurosains, ada prinsip terkenal yang berbunyi *“Neurons that fire together, wire together”* (neuron yang aktif bersamaan akan saling terhubung). Ketika kita membiasakan otak mencari hal-hal yang patut dihargai, jalur saraf yang berkaitan dengan emosi positif ini akan semakin kuat.
 
-Secara matematis, hubungan antara frekuensi syukur $G$ dan tingkat kesejahteraan $W$ dapat digambarkan melalui fungsi akumulatif berikut:
+Sebagai ilustrasi sederhana, hubungan antara frekuensi syukur $G$ dan tingkat kesejahteraan $W$ dapat digambarkan melalui fungsi akumulatif berikut:
 
 <div>
 $$
@@ -16070,7 +16070,7 @@ W = \int_{t_0}^{t_1} f(G) \ dt
 $$
 </div>
 
-Persamaan ini menunjukkan bahwa semakin konsisten frekuensi syukur yang dipraktikkan dalam suatu rentang waktu, semakin tinggi pula akumulasi kebahagiaan mental yang dirasakan.
+Persamaan ini menggambarkan gagasan bahwa semakin konsisten frekuensi syukur yang dipraktikkan dalam suatu rentang waktu, semakin tinggi pula akumulasi kebahagiaan mental yang dirasakan.
 
 ### 3. Manfaat Ilmiah Rasa Syukur
 
@@ -16473,7 +16473,7 @@ Individu yang optimis cenderung memiliki kadar hormon stres atau kortisol ($\tex
 
 - **Sistem Imun:** Respons antibodi terhadap infeksi menjadi lebih aktif.
 - **Kesehatan Jantung:** Menekan risiko gangguan kardiovaskular.
-- **Harapan Hidup:** Riset menunjukkan bahwa individu dengan tingkat kesejahteraan subjektif tinggi berpotensi hidup 7 hingga 10 tahun lebih lama.
+- **Harapan Hidup:** Riset menunjukkan bahwa individu dengan tingkat kesejahteraan subjektif tinggi berpotensi hidup sekitar 4 hingga 10 tahun lebih lama.
 
 ### Praktik Kesehatan Berbasis Psikologi Positif
 
@@ -16511,7 +16511,7 @@ Praktikkan teknik ini saat merasa cemas atau tertekan untuk mengaktifkan sistem 
 
 Di masa krisis kesehatan global, sebuah rumah sakit merintis program **"Positivity Portals"**. Mereka meluncurkan platform digital khusus agar tenaga medis dapat membagikan momen keberhasilan kecil atau pesan apresiasi dari para pasien yang sembuh.
 
-**Dampaknya:** Meskipun beban kerja fisik sangat berat, tingkat kejenuhan kerja (*burnout*) menurun drastis. Langkah ini membuktikan bahwa meskipun situasi luar tidak bisa diubah seketika, penguatan *internal resources* atau sumber daya batin tim lewat emosi positif dan pemaknaan kerja (*Meaning*) mampu menjaga ketahanan mental mereka.
+**Dampaknya:** Meskipun beban kerja fisik sangat berat, tingkat kejenuhan kerja (*burnout*) menurun drastis. Langkah ini menunjukkan bahwa meskipun situasi luar tidak bisa diubah seketika, penguatan *internal resources* atau sumber daya batin tim lewat emosi positif dan pemaknaan kerja (*Meaning*) mampu menjaga ketahanan mental mereka.
 
 ## Kebahagiaan sebagai Keterampilan
 
@@ -16545,8 +16545,8 @@ Berikut adalah daftar literatur ilmiah dan buku acuan akademis yang mendasari ma
 *   Seligman, M. E. P. (2011). *Flourish: A visionary new understanding of happiness and well-being*. Free Press. <https://lccn.loc.gov/2010033642>
 *   Seligman, M. E. P., & Csikszentmihalyi, M. (2000). Positive psychology: An introduction. *American Psychologist*, *55*(1), 5–14. <https://doi.org/10.1037/0003-066X.55.1.5>
 *   Steger, M. F., Frazier, P., Oishi, S., & Kaler, M. (2006). The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. *Journal of Counseling Psychology*, *53*(1), 80–93. <https://doi.org/10.1037/0022-0167.53.1.80>',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -16663,7 +16663,7 @@ Film animasi *The Lion King* (1994) menyimpan hujannya untuk bagian akhir. Petir
 
 ### Menjaga Langit Tetap Jujur
 
-Bila kamu ingin mencoba teknik ini, mulailah dari perasaan tokoh, lalu cari bagian alam yang sanggup memikulnya. Bayangkan Sekar, yang baru pindah ke kota asing dan merasa sendirian. Kamu bisa menulis bahwa ada pohon randu di pematang. Kamu juga bisa menulis bahwa randu itu berdiri sendirian, seolah menunggu daun-daun yang tak kunjung kembali. Kalimat kedua memberi pohon itu perasaan, dan perasaan itu milik Sekar.
+Bila kamu ingin mencoba teknik ini, mulailah dari perasaan tokoh, lalu cari bagian alam yang sanggup memikulnya. Bayangkan Sekar, yang baru pindah ke tempat asing dan merasa sendirian. Kamu bisa menulis bahwa ada pohon randu di pematang. Kamu juga bisa menulis bahwa randu itu berdiri sendirian, seolah menunggu daun-daun yang tak kunjung kembali. Kalimat kedua memberi pohon itu perasaan, dan perasaan itu milik Sekar.
 
 Takarannya perlu dijaga. Jika setiap tokoh yang bersedih disambut hujan, pembaca akan cepat mencium klise. Sesekali coba arah sebaliknya. Seandainya Sekar mendapat kabar yang sangat membahagiakan dalam hidupnya, apa yang akan dilakukan bunga-bunga di halaman rumahnya, selain sekadar mekar?
 
@@ -16817,11 +16817,11 @@ Kata Inggris *lunatic* sampai lewat bahasa Anglo-Prancis dari bahasa Latin akhir
 
 Manusia serigala yang berubah wujud setiap purnama ikut memperkuat kaitan itu dalam benak banyak orang. Aturan purnama yang tetap itu sebagian besar lahir dari film abad ke-20, dan legenda yang lebih tua hanya sesekali menyebut bulan. Jadi, ketika kamu memakai purnama untuk menandai tokoh yang lepas kendali, kamu sedang meminjam citra populer modern.
 
-### Jendela Victor dan Kamar Harker
+### Jendela Victor dan Ruangan Harker
 
 Dua adegan Gotik berikut memakai bulan untuk suasana yang ganjil, akrab sekaligus mengerikan. Dalam Frankenstein karya Mary Shelley (1818), Victor sedang bekerja di laboratoriumnya ketika bulan terbit di atas laut. Ia mendongak dan, dalam terang bulan, melihat makhluk ciptaannya di jendela. Bagi banyak pembaca, cahaya yang menemani kerjanya kini memperlihatkan akibat kerja itu sendiri.
 
-Dracula karya Bram Stoker (1897) punya adegan sejenis. Dalam jurnalnya pada pertengahan Mei, Jonathan Harker mencatat tiga perempuan yang ia lihat dalam cahaya bulan di kamarnya di kastel. Bulan di situ dapat dibaca sebagai terang yang cukup untuk membuat sesuatu yang mustahil terlihat nyata.
+Dracula karya Bram Stoker (1897) punya adegan sejenis. Dalam jurnalnya pada pertengahan Mei, Jonathan Harker mencatat tiga perempuan yang ia lihat dalam cahaya bulan di sebuah ruangan kastel tempat ia memilih tidur. Bulan di situ dapat dibaca sebagai terang yang cukup untuk membuat sesuatu yang mustahil terlihat nyata.
 
 Puisi Romantik pun mengenal bulan yang lebih sunyi, misalnya bulan yang terus mendaki langit ketika sang pelaut tertinggal sendirian di antara awak yang telah mati dalam *The Rime of the Ancient Mariner* karya Coleridge, yang dibahas lebih jauh di bab 13.
 
@@ -17407,8 +17407,8 @@ Tolkien, J. R. R. (2020). *The two towers*. Clarion Books. [https://www.harperst
 Watson, C. (t.t.). *The lotus flower: Sacred symbol of transcendence*. Rubin Museum of Himalayan Art. [https://rubinmuseum.org/the-lotus-flower-sacred-symbol-of-transcendence/](https://rubinmuseum.org/the-lotus-flower-sacred-symbol-of-transcendence/)
 
 Wordsworth, W. (t.t.). *Lines composed a few miles above Tintern Abbey, on revisiting the banks of the Wye during a tour. July 13, 1798*. Poetry Foundation. [https://www.poetryfoundation.org/poems/45527/lines-composed-a-few-miles-above-tintern-abbey-on-revisiting-the-banks-of-the-wye-during-a-tour-july-13-1798](https://www.poetryfoundation.org/poems/45527/lines-composed-a-few-miles-above-tintern-abbey-on-revisiting-the-banks-of-the-wye-during-a-tour-july-13-1798)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -17758,7 +17758,7 @@ Jadi, selain topiknya, amati juga siapa yang kamu baca berulang kali. Sebuah aku
 
 ### Yang Berubah di Repositori Baru
 
-Repositori xai-org/x-algorithm memakai pendekatan lain untuk mencari kandidat. Tahap retrieval bernama [Phoenix](https://github.com/xai-org/x-algorithm/blob/main/phoenix/README.md) mencari post dengan pencarian embedding dua menara (two-tower), dan kamu direpresentasikan oleh apa yang pernah kamu interaksikan, tanpa embedding khusus untuk ID pengguna. Dengan kata lain, sistem mengenalmu dari jejakmu tanpa perlu nomor anggotamu. SimClusters pun belum pensiun. Sejak Agustus 2026, ia masih dipakai sebagai sumber tambahan untuk post dari luar jaringan follow-mu.
+Repositori xai-org/x-algorithm memakai pendekatan lain untuk mencari kandidat. Tahap retrieval bernama [Phoenix](https://github.com/xai-org/x-algorithm/blob/main/phoenix/README.md) mencari post dengan pencarian embedding dua menara (two-tower), dan kamu direpresentasikan oleh apa yang pernah kamu interaksikan, tanpa embedding khusus untuk ID pengguna. Dengan kata lain, sistem mengenalmu dari jejakmu tanpa perlu nomor anggotamu. SimClusters pun belum pensiun. Per Agustus 2026, ia masih dipakai sebagai sumber tambahan untuk post dari luar jaringan follow-mu.
 
 ## Inti Pembahasan
 
@@ -18148,7 +18148,7 @@ Aliran rekomendasi terus berlanjut, jadi menunggu feed kehabisan hal menarik tid
 2. Sumber utama sudah kamu periksa.
 3. Batas waktu yang kamu tetapkan sudah tercapai.
 
-Begitu salah satunya terpenuhi, tutup aplikasinya. Sisa post yang belum terbaca tidak hilang, hanya belum kamu butuhkan hari ini. Tulis tanda yang kamu pilih di baris batas sesi pada lembar rencana, supaya keputusan berhenti sudah dibuat sebelum godaan menggulir datang.
+Begitu salah satunya terpenuhi, tutup aplikasinya. Sisa post yang belum terbaca tidak hilang, hanya belum kamu butuhkan hari ini. Tulis kondisi berhenti dan batas waktumu di baris batas sesi pada lembar rencana, supaya keputusan berhenti sudah dibuat sebelum godaan menggulir datang.
 
 ### Sumber yang Menguji Pandanganmu
 
@@ -18288,8 +18288,8 @@ Halaman Bantuan X tidak mencantumkan tanggal terbit. Semuanya dibaca pada 12 Okt
 ### Cakupan pemeriksaan
 
 Pemeriksaan untuk buku ini berupa pembacaan statis atas salinan pembaruan September 2025 dari twitter/the-algorithm (arsip dengan SHA-256 berawalan `92fa7db2`), ditambah repositori xai-org/x-algorithm dan halaman Bantuan X dalam kondisi 12 Oktober 2026. Konfigurasi produksi di luar nilai bawaan yang disalin ke `param.rs`, model yang sudah dilatih, data pengguna, dan eksperimen yang tidak dipublikasikan di repositori tidak tercakup. Tautan ke cabang `main` di GitHub bisa berubah isinya setelah tanggal itu, dan nama menu di aplikasi bisa berbeda menurut perangkat, wilayah, dan versi.',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -18454,7 +18454,7 @@ LKM merupakan potongan kode yang dapat dimasukkan ke dalam kernel secara dinamis
 
 **Contoh Skenario:** Saat kamu menghubungkan flashdisk USB, kernel akan mendeteksi perangkat tersebut dan secara otomatis memuat modul `usb-storage`. Begitu flashdisk dicabut dan tidak digunakan lagi, modul tersebut dapat dilepas dari memori untuk menghemat RAM.
 
-Jika Linux benar-benar menggunakan desain monolitik murni tanpa dukungan modul, ukuran file kernelmu akan membengkak berkali-kali lipat karena harus menyertakan semua driver yang pernah dibuat!
+Jika Linux benar-benar menggunakan desain monolitik murni tanpa dukungan modul, ukuran file kernelmu akan membengkak berkali-kali lipat karena harus menyertakan semua driver yang mungkin dibutuhkan!
 
 ## 4. Struktur Dasar Modul Kernel
 
@@ -18601,7 +18601,7 @@ Misalkan kamu menjalankan server database yang sangat berat dan web server yang 
 - **Masalah**: Database memakan semua sumber daya CPU, membuat web server terasa lambat.
 - **Solusi**: Mengatur **nice value**.
 	- Kamu memberikan nice value +10 pada proses database (merendahkan prioritas).
-	- Web server tetap pada nilai 0 atau -5 (meningkatkan prioritas).
+	- Web server tetap pada nilai 0, atau diberi nilai -5 untuk meningkatkan prioritasnya.
 
 ```bash
 # Menjalankan proses database dengan prioritas rendah (nice 10)
@@ -19313,7 +19313,7 @@ Sebagai gambaran, jika kamu ingin membuat driver untuk sensor lampu kustom, kamu
 Bagaimana kernel mengetahui bahwa ketika aplikasi membuka `/dev/tty0`, yang harus dipanggil adalah driver konsol? Jawabannya terletak pada **Major** dan **Minor Numbers**.
 
 1. **Major Number:** Mengidentifikasi driver mana yang bertanggung jawab atas perangkat tersebut (misalnya, semua hard disk mungkin berbagi Major Number 8).
-2. **Minor Number:** Digunakan oleh driver tersebut untuk membedakan unit perangkat fisik yang spesifik (misalnya, disk A adalah Minor 0, disk B adalah Minor 1).
+2. **Minor Number:** Digunakan oleh driver tersebut untuk membedakan unit perangkat fisik yang spesifik (misalnya, disk-disk yang berbeda dibedakan lewat nomor minor yang berbeda).
 
    <div>
    $$
@@ -19417,7 +19417,7 @@ Saat bit-bit listrik atau cahaya tiba di kartu jaringan (NIC):
 
 Paket kemudian diserahkan ke fungsi `ip_rcv()`:
 
-1. **Integrity Check**: Kernel memvalidasi *checksum* untuk memastikan paket data yang diterima tidak mengalami kerusakan atau korupsi selama transmisi.
+1. **Integrity Check**: Kernel memvalidasi *checksum* header IP untuk memastikan header paket yang diterima tidak mengalami kerusakan selama transmisi.
 2. **Netfilter (Prerouting)**: Titik evaluasi awal tempat aturan penyaringan seperti `iptables` atau `nftables` mulai bekerja memeriksa paket.
 3. **Routing Decision**: Kernel akan menentukan tujuan paket dengan mengevaluasi alamat IP penerima.
    - Jika paket ditujukan untuk mesin lain, aliran data dialihkan ke jalur pemrosesan *forwarding*.
@@ -19462,7 +19462,7 @@ Proses ini adalah kebalikan dari Ingress:
 3. **Transport Layer**: Penambahan header protokol TCP atau UDP dilakukan pada tahap ini untuk memastikan kontrol pengiriman.
 4. **Network Layer**: Kernel menyisipkan header IP dan membuat keputusan perutean (*routing decision*) untuk menentukan antarmuka (*interface*) fisik mana yang akan dilewati paket untuk keluar.
 5. **QDisc (Queuing Discipline)**: Sebelum diteruskan ke driver kartu jaringan, paket ditempatkan dalam antrean penjadwalan. Di sinilah kernel melakukan manajemen lalu lintas (*traffic control*), seperti memprioritaskan paket VoIP yang sensitif terhadap latensi dibandingkan transfer berkas berukuran besar.
-6. **Driver & NIC**: Data dipindahkan ke *ring buffer* pada kartu jaringan sebelum akhirnya ditransmisikan secara fisik ke media kabel atau nirkabel.
+6. **Driver & NIC**: Data dipindahkan ke *ring buffer* di RAM yang dibaca kartu jaringan melalui DMA sebelum akhirnya ditransmisikan secara fisik ke media kabel atau nirkabel.
 
 ## 6. Mengintip Statistik Stack
 
@@ -19545,7 +19545,7 @@ Untuk mencegah hal ini, kita membutuhkan **mutual exclusion**, yaitu cara memast
 
 - **Busy Waiting:** CPU tetap aktif bekerja (berputar) saat menunggu kunci.
 - **Sangat Cepat:** Cocok untuk penguncian durasi singkat karena tidak ada overhead *context switching*.
-- **Konteks Interupsi:** Berbeda dengan mutex, spinlock aman digunakan di dalam interrupt handler karena tidak membuat proses tidur.
+- **Konteks Interupsi:** Berbeda dengan mutex, spinlock boleh digunakan di dalam interrupt handler karena tidak membuat proses tidur. Bila data yang sama juga diakses dari konteks proses, sisi itu perlu varian seperti `spin_lock_irqsave()` agar interupsi lokal dinonaktifkan.
 
 **Kapan menggunakan Spinlock?**
 
@@ -19640,7 +19640,7 @@ Bayangkan kamu sedang menulis driver untuk sensor suhu yang datanya dibaca oleh 
 
 *Mengapa kita tidak boleh membiarkan sebuah proses tidur (menggunakan mutex) saat sedang menangani interupsi perangkat keras?*
 
-> **Wawasan Penting:** Kernel Linux memperlakukan interupsi dengan prioritas tertinggi. Jika interrupt handler tidur, ia tidak bisa dibangunkan oleh scheduler biasa, dan sistem bisa mengalami deadlock atau macet total karena interupsi lain tidak bisa masuk. Itulah sebabnya di dalam interrupt handler, kita wajib menggunakan **spinlock** jika memerlukan sinkronisasi.
+> **Wawasan Penting:** Kernel Linux memperlakukan interupsi dengan prioritas tertinggi. Jika interrupt handler tidur, ia tidak bisa dibangunkan oleh scheduler biasa, dan sistem bisa mengalami deadlock atau macet total karena interupsi lain tidak bisa masuk. Itulah sebabnya di dalam interrupt handler, kita harus memakai mekanisme yang tidak tidur, seperti **spinlock**, jika memerlukan sinkronisasi.
 
 
 <!-- Chapter: 11_keamanan-kernel-namespaces-dan-cgroups -->
@@ -19678,9 +19678,9 @@ Mengisolasi networking stack, termasuk network interface, IP address, routing ta
 
 ### C. Mount Namespace (MNT)
 
-Mengisolasi mount point dari file system. Proses hanya bisa melihat struktur direktori yang diberikan kepadanya.
+Mengisolasi mount point dari file system. Setiap namespace punya daftar mount sendiri.
 
-- **Analogi:** Seperti memberikan kacamata kuda pada proses; ia hanya melihat jalan di depannya (direktori `/`) dan tidak tahu ada direktori lain di luarnya.
+- **Analogi:** Seperti memberikan salinan peta mount kepada proses; isinya awalnya sama dengan milik induknya, dan perubahan mount di dalamnya tidak terlihat oleh namespace lain.
 
 ### D. User Namespace (USER)
 
@@ -19805,7 +19805,7 @@ File kernel `vmlinuz` biasanya disimpan dalam keadaan terkompresi untuk menghema
 
 - **Tahap Low-level**: Menyiapkan lingkungan eksekusi awal menggunakan kode assembly (seperti `head.S`).
 - **Dekompresi**: Rutin dekompresi mengekstrak image kernel yang sebenarnya ke dalam memori.
-- Pesan `Uncompressing Linux... Ok, booting the kernel` menandakan bahwa proses ekstraksi ini sedang berlangsung.
+- Pesan seperti `Uncompressing Linux...` muncul pada tahap dekompresi ini.
 
 ## 3. Fungsi start_kernel()
 
@@ -19814,7 +19814,7 @@ Setelah kernel selesai diekstrak, eksekusi beralih ke fungsi `start_kernel()` pa
 Beberapa langkah utama di dalam `start_kernel()` meliputi:
 
 1. **Setup Arsitektur (`setup_arch`)**: Mengidentifikasi arsitektur CPU dan mendeteksi fitur spesifik perangkat keras yang digunakan.
-2. **Memory Management (`mm_init`)**: Langkah ini membangun *page table* serta menginisialisasi *memory allocator* seperti Buddy System dan SLAB.
+2. **Memory Management (`mm_init`)**: Langkah ini menginisialisasi *memory allocator* seperti Buddy System dan SLAB.
 3. **Interrupt Handling (`trap_init` & `init_IRQ`)**: Menyiapkan mekanisme bagi perangkat keras untuk mengirimkan sinyal interupsi ke kernel.
 4. **Scheduler (`sched_init`)**: Menginisialisasi *scheduler* utama agar sistem dapat mendukung multitasking.
 5. Fungsi `time_init()` akan mengalibrasi *system clock* untuk menjaga sinkronisasi waktu internal.
@@ -19976,8 +19976,8 @@ Rosen, R. (2013). *Linux kernel networking: Implementation and theory*. Apress. 
 Vahalia, U. (1996). *UNIX internals: The new frontiers*. Prentice Hall. [https://openlibrary.org/books/OL792642M](https://openlibrary.org/books/OL792642M)
 
 Wright, C., Cowan, C., Smalley, S., Morris, J., & Kroah-Hartman, G. (2002). Linux security modules: General security support for the Linux kernel. *Proceedings of the 11th USENIX Security Symposium*, 17-31. [https://www.usenix.org/conference/11th-usenix-security-symposium/linux-security-modules-general-security-support-linux](https://www.usenix.org/conference/11th-usenix-security-symposium/linux-security-modules-general-security-support-linux)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -20233,7 +20233,7 @@ Sekarang kita bisa melihat cara kerja siklus metakognitif lewat skenario praktis
 3. **Evaluasi:**
 	- Pada minggu kedua, kamu mencoba membuat skrip pengubah nama *file* massal. Programnya berjalan sukses, meski menghabiskan waktu lebih panjang dari ekspektasi dan harus bolak-balik mencari referensi *online* untuk menangani kesalahan.
 		- **Efektivitas Strategi:** "Kursus *Coursera* memberikan dasar yang baik, tetapi soal latihannya tidak cukup menantang. Buku itu terlalu padat. Mencari tutorial video terbukti membantu."
-		- **Hasil Belajar:** "Saya bisa menulis skrip dasar, jadi tujuan tercapai sebagian. Namun, saya masih perlu meningkatkan pemahaman tentang penanganan kesalahan dan struktur data yang lebih kompleks."
+		- **Hasil Belajar:** "Saya bisa menulis skrip dasar, tetapi masih lambat dan sering bergantung pada referensi, jadi tujuan tercapai sebagian. Namun, saya masih perlu meningkatkan pemahaman tentang penanganan kesalahan dan struktur data yang lebih kompleks."
 		- **Analisis Kesalahan:** "Kesulitan saya datang dari kurangnya latihan langsung dengan masalah yang lebih kompleks dan kurangnya waktu untuk benar-benar menginternalisasi konsep dasar sebelum beralih ke topik berikutnya."
 		- **Pembelajaran untuk Masa Depan:** "Lain kali, saya akan memprioritaskan latihan soal yang lebih bervariasi dan meluangkan lebih banyak waktu untuk membangun proyek-proyek kecil untuk setiap konsep baru yang saya pelajari. Saya juga akan mencari mentor atau bergabung dengan forum belajar."
 
@@ -20736,7 +20736,7 @@ Di bidang sains, metakognisi membantu kita berpikir lebih terstruktur saat meran
 	- Sambil mencatat hasil, cermati apakah datanya sejalan dengan tebakan awalmu atau justru berantakan.
 		- "Apakah angka-angka ini masuk akal?" atau "Pola apa yang kelihatan dari tabel ini?".
 		- *Coba pikirkan:* Bisakah temuan ini digabungkan dengan materi yang sudah pernah dipelajari sebelumnya?
-		- **Contoh di Fisika:** Waktu menghitung percepatan gravitasi ($g$), kamu terus melihat hasil pengukuran tiap pantulan benda. Kalau ada satu angka $g$ yang melenceng jauh dari rata-rata, kamu pasti langsung curiga ada pengukur waktu yang salah tekan atau alatnya kurang pas.
+		- **Contoh di Fisika:** Waktu menghitung percepatan gravitasi ($g$), kamu terus melihat hasil pengukuran tiap percobaan. Kalau ada satu angka $g$ yang melenceng jauh dari rata-rata, kamu pasti langsung curiga ada pengukur waktu yang salah tekan atau alatnya kurang pas.
 3. **Mencari Bug saat Koding:**
 	- Kalau program error atau jalan tidak sesuai harapan, coba tanya, "Pesan error-nya bilang apa?" atau "Fungsi mana yang kelihatannya bermasalah?".
 		- Kamu bisa pakai pendekatan terstruktur untuk mengeceknya:
@@ -20928,7 +20928,7 @@ Proses belajar ibarat perjalanan panjang, dan kemampuanmu mengendalikan arahnya 
 
 Melalui pembelajaran regulasi diri, seseorang secara aktif menetapkan target belajarnya sendiri. Mereka kemudian memantau serta mengatur cara berpikir, tingkat motivasi, dan perilaku yang disesuaikan dengan kondisi lingkungan sekitarnya. Orang yang mampu meregulasi dirinya pada dasarnya sedang membangun sistem belajarnya sendiri secara mandiri.
 
-Karena itu, pembelajaran regulasi diri pada dasarnya adalah pola pikir untuk menghadapi berbagai macam tantangan intelektual.
+Selain itu, pembelajaran regulasi diri juga bisa dipandang sebagai pola pikir untuk menghadapi berbagai macam tantangan intelektual.
 
 ## Metakognisi Mendasari Regulasi Diri
 
@@ -21020,7 +21020,7 @@ Mari kita lihat beberapa contoh praktis saat pola pikir ini diterapkan dalam ber
 	- Selesai mengerjakan soal latihan, Ardi akan membedah di mana letak kesalahannya. Setelah mencocokkan jawaban, ia mencari tahu *kenapa* logikanya bisa keliru.
 	- Kebiasaan ini membantunya menyesuaikan strategi untuk materi statistika yang lebih rumit pada minggu berikutnya.
 
-**Hasil dan Pembelajaran:** Cara belajar Ardi tidak lagi membabi buta. Nilai ujiannya mulai merangkak naik dan stabil. Ia hafal rumus statistika dan menemukan ritme belajar yang cocok untuk dirinya. Rasa cemas saat ujian pun turun karena ia tahu betul sejauh mana persiapan yang sudah dilakukan.
+**Hasil dan Pembelajaran:** Cara belajar Ardi tidak lagi membabi buta. Nilai ujiannya mulai merangkak naik dan stabil. Ia lebih paham konsep statistika dan menemukan ritme belajar yang cocok untuk dirinya. Rasa cemas saat ujian pun turun karena ia tahu betul sejauh mana persiapan yang sudah dilakukan.
 
 ## 2. Merumuskan Keputusan di Lingkungan Kerja
 
@@ -21111,8 +21111,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Schraw, G., & Dennison, R. S. (1994). Assessing metacognitive awareness. *Contemporary Educational Psychology, 19*(4), 460-475. [https://doi.org/10.1006/ceps.1994.1033](https://doi.org/10.1006/ceps.1994.1033)
 - Schraw, G., & Moshman, D. (1995). Metacognitive theories. *Educational Psychology Review, 7*(4), 351-371. [https://doi.org/10.1007/BF02212307](https://doi.org/10.1007/BF02212307)
 - Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. *Theory Into Practice, 41*(2), 64-70. [https://doi.org/10.1207/s15430421tip4102_2](https://doi.org/10.1207/s15430421tip4102_2)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -21179,7 +21179,7 @@ Setiap kali kamu menarik napas atau menelan makanan, kuman seperti bakteri dan v
 
 ### 2. Produksi Sel Darah Putih
 
-Di dalam amandel, terdapat konsentrasi sel darah putih (**limfosit**) yang sangat tinggi. Ketika kuman terjebak di dalam kripta, amandel langsung merespons dengan memproduksi antibodi khusus yang disesuaikan untuk melumpuhkan ancaman tersebut secara spesifik.
+Di dalam amandel, terdapat konsentrasi sel darah putih (**limfosit**) yang sangat tinggi. Ketika kuman terjebak di dalam kripta, amandel merespons dengan memproduksi antibodi khusus yang disesuaikan untuk melumpuhkan ancaman tersebut secara spesifik.
 
 ### 3. Melatih Sistem Imun Tubuh
 
@@ -21208,7 +21208,7 @@ Pernahkah kamu bertanya mengapa amandel membengkak saat kita sakit? Itu sebenarn
 
 > **Penting:** Pembengkakan yang normal akan mereda setelah infeksi hilang. Namun, jika amandel terus-menerus membengkak atau sering mengalami infeksi hebat, fungsinya sebagai pelindung bisa berubah menjadi sumber masalah kesehatan.
 
-Setelah memahami anatomi dan fungsi penting amandel, satu pertanyaan masih menggantung. Jika organ ini sangat berguna, mengapa ada orang yang harus menjalani operasi pengangkatannya? Bagian berikutnya, **Apa itu Tonsilektomi?**, mengupas tuntas jawabannya.
+Setelah memahami anatomi dan fungsi penting amandel, satu pertanyaan masih menggantung. Jika organ ini sangat berguna, mengapa ada orang yang harus menjalani operasi pengangkatannya? Bagian berikutnya, **Apa itu Tonsilektomi?**, mulai membahas jawabannya.
 
 
 <!-- Chapter: 02_apa-itu-tonsilektomi -->
@@ -21239,7 +21239,7 @@ Pada masa kuno tersebut, amandel dipisahkan dari jaringan sekitarnya menggunakan
 
 ### 2. Era Abad Pertengahan hingga Abad ke-19
 
-Muncul alat yang disebut *Tonsillotome* atau *Guillotine* amandel. Alat ini bekerja mirip alat pemotong cerutu yang menjepit dan memotong amandel dalam waktu singkat. Walaupun durasi tindakan menjadi lebih cepat, risiko perdarahan pascaoperasi tetap saja tinggi.
+Pada abad ke-19, muncul alat yang disebut *Tonsillotome* atau *Guillotine* amandel. Alat ini bekerja mirip alat pemotong cerutu yang menjepit dan memotong amandel dalam waktu singkat. Walaupun durasi tindakan menjadi lebih cepat, risiko perdarahan pascaoperasi tetap saja tinggi.
 
 ### 3. Era Modern
 
@@ -21453,7 +21453,7 @@ Budi adalah seorang pria berusia 28 tahun yang akan menjalani tonsilektomi karen
 | --- | --- | --- |
 | **08:00 (H-1)** | Mengonfirmasi hasil lab $\text{PT/APTT}$ | Hasil normal, siap berangkat. |
 | **18:00 (H-1)** | Makan malam terakhir (sehat & ringan) | Menghindari makanan yang terlalu pedas/asam. |
-| **22:00 (H-1)** | Mulai Puasa Total | Tidak ada camilan tengah malam! |
+| **22:00 (H-1)** | Mulai Puasa Makanan Padat | Tidak ada camilan tengah malam! |
 | **06:00 (Hari H)** | Mandi dengan sabun antiseptik | Mengurangi risiko infeksi bakteri di kulit. |
 | **07:30 (Hari H)** | Datang ke Rumah Sakit | Membawa identitas dan dokumen medis. |
 
@@ -21523,7 +21523,7 @@ Keunggulan dari pisau ultrasonik ini adalah tingkat presisi pemotongan yang ting
 
 Berbeda dengan metode diseksi total, teknik *microdebrider* biasanya ditujukan untuk tonsilotomi (pengangkatan sebagian amandel saja). Prosedur ini menggunakan instrumen *powered rotary shaver* yang dilengkapi saluran hisap terintegrasi.
 
-Dokter bedah akan mencukur jaringan tonsil yang menyumbat jalan napas, tetapi sengaja menyisakan lapisan tipis kapsul tonsil untuk melindungi otot tenggorokan di bawahnya. Pendekatan ini sangat ideal bagi anak-anak dengan hipertrofi amandel yang memicu *sleep apnea*. Karena otot tenggorokan tidak terpapar langsung, pemulihan menjadi jauh lebih cepat dengan rasa nyeri minimal.
+Dokter bedah akan mencukur jaringan tonsil yang menyumbat jalan napas, tetapi sengaja membiarkan kapsul tonsil tetap utuh untuk melindungi otot tenggorokan di bawahnya. Pendekatan ini sangat ideal bagi anak-anak dengan hipertrofi amandel yang memicu *sleep apnea*. Karena otot tenggorokan tidak terpapar langsung, pemulihan menjadi jauh lebih cepat dengan rasa nyeri minimal.
 
 ## 7. Laser Tonsilektomi
 
@@ -21601,7 +21601,7 @@ Dokter akan menghentikan perdarahan segera setelah amandel terangkat. Ada bebera
 
 ## 6. Penyelesaian dan Pemulihan Awal
 
-Setelah kedua amandel diangkat dan area bedah dipastikan kering, dokter bedah melakukan langkah penutup berikut:
+Setelah kedua amandel diangkat dan area bedah dipastikan kering, tim medis melakukan langkah penutup berikut:
 
 - **Pembersihan:** Sisa cairan atau darah dari tenggorokan dibersihkan secara menyeluruh menggunakan alat hisap khusus.
 - **Pelepasan Alat:** Pembuka mulut dilepaskan secara perlahan dan hati-hati.
@@ -21686,7 +21686,7 @@ Selain skor Aldrete yang memadai, pemindahan dari PACU juga mensyaratkan beberap
 
 *   **Menit 0–15**: Budi dipindahkan ke PACU dengan masker oksigen dalam kondisi tertidur lelap. Perawat memantau nadinya setiap 5 menit sekali.
 *   **Menit 15–45**: Saat pengaruh bius mulai berkurang, Budi tampak gelisah dan mencoba menarik masker oksigennya. Perawat dengan sigap membantu memiringkan posisi tubuhnya ke arah lateral untuk mengamankan jalan napas sekaligus memeriksa rembesan darah di sekitar mulut.
-*   **Menit 45–60**: Budi mulai membuka mata dan merespons kehadiran ibunya. Ia sempat mengeluhkan rasa tidak nyaman di tenggorokan, lalu perawat menyesuaikan tetesan infus untuk menjaga hidrasinya.
+*   **Menit 45–60**: Budi mulai membuka mata dan merespons kehadiran ibunya. Ia sempat mengeluhkan rasa tidak nyaman di tenggorokan. Sementara itu, perawat menyesuaikan tetesan infus untuk menjaga hidrasinya.
 *   **Menit 90**: Kesadaran Budi telah pulih sepenuhnya. Setelah berhasil mencoba minum beberapa teguk air tanpa tersedak dan mencapai skor Aldrete 9, ia dinyatakan siap dipindahkan ke kamar rawat inap.
 
 ## Tips untuk Pendamping Pasien
@@ -21885,7 +21885,7 @@ Selama periode ini, kamu sebaiknya tetap berada di dalam rumah dan menghindari g
 
 ### 3. Transisi (Hari ke-8 - ke-14)
 
-Rasa nyeri biasanya mulai mereda, meskipun terkadang muncul sensasi nyeri yang menjalar ke telinga. Kamu boleh mulai bergerak lebih aktif di dalam rumah, tetapi hindari olahraga berat. Makanan yang sedikit lebih padat juga sudah bisa dicoba secara bertahap.
+Rasa nyeri biasanya mulai mereda, meskipun terkadang muncul sensasi nyeri yang menjalar ke telinga. Kamu boleh mulai bergerak lebih aktif di dalam rumah, tetapi hindari olahraga berat. Ingat, keropeng masih bisa mengelupas sampai sekitar hari ke-10, jadi risiko perdarahan belum sepenuhnya hilang di awal fase ini. Makanan yang sedikit lebih padat juga sudah bisa dicoba secara bertahap.
 
 Ketiga fase itu dirangkum menurut urutan harinya di bawah ini.
 
@@ -22024,7 +22024,7 @@ Salah satu kondisi yang dapat terjadi adalah dysgeusia, yaitu munculnya rasa pah
 | --- | --- | --- | --- |
 | **Mual/Muntah** | Hari 0-1 | Ringan - Sedang | Obat anti-mual |
 | **Nyeri Hebat** | Sekitar hari 1-10, puncaknya berbeda menurut usia (lihat bab Manajemen Nyeri dan Pengobatan; Lavy, 1997; Mitchell dkk., 2019; Bedfordshire Hospitals NHS Foundation Trust, 2025) | Sedang - Berat | Manajemen obat nyeri rutin |
-| **Perdarahan** | Hari 0-1 (primer) dan hari 5-10 (sekunder) | Potensial Darurat | Kompres es, segera ke IGD jika masif |
+| **Perdarahan** | Hari 0-1 (primer) dan hari 5-10 (sekunder) | Potensial Darurat | Kompres es, segera cari bantuan medis jika muncul darah merah segar |
 | **Dehidrasi** | Kapan saja | Sedang | Minum sedikit-sedikit tapi sering |
 
 ## Belajar dari Pengalaman Budi
@@ -22154,14 +22154,14 @@ Pada anak-anak, tidur yang lebih tenang membawa dampak yang sangat terasa:
 
 ## 3\. Peningkatan Kualitas Hidup Secara Menyeluruh
 
-Kualitas hidup adalah parameter luas yang mencakup kesejahteraan fisik, emosional, dan sosial. Secara matematis, kita bisa memahaminya sebagai:
+Kualitas hidup adalah parameter luas yang mencakup kesejahteraan fisik, emosional, dan sosial. Secara sederhana, kita bisa menggambarkannya sebagai ilustrasi berikut:
 
 $$
 \text{QoL} (\text{Quality of Life}) = \sum (\text{Kesehatan Fisik} + \text{Kesehatan Mental} + \text{Fungsi Sosial})
 $$
 
 Pemulihan pernapasan dan infeksi ini pada akhirnya mendongkrak kesejahteraan hidup secara menyeluruh. Perubahannya dapat dirasakan langsung pada beberapa aspek berikut:
-- **Nafsu Makan Kembali:** Amandel yang membengkak sering menimbulkan nyeri telan (odinofagia) pada anak-anak. Ketika hambatan ini hilang, mereka bisa makan dengan lebih nyaman, membantu berat badan tumbuh ke angka ideal.
+- **Nafsu Makan Kembali:** Amandel yang membengkak sering menimbulkan sulit menelan (disfagia) pada anak-anak. Ketika hambatan ini hilang, mereka bisa makan dengan lebih nyaman, membantu berat badan tumbuh ke angka ideal.
 - Tubuh tidak lagi membuang energi untuk terus-menerus melawan peradangan laten. Energi yang tersisa kini bisa dialihkan untuk mendukung aktivitas harianmu yang lebih produktif.
 - **Rasa Percaya Diri Sosial:** Operasi ini menuntaskan masalah batu amandel (tonsilolit) penyebab bau mulut kronis. Dengan hilangnya sumber bau tersebut secara permanen, interaksi sosial terasa jauh lebih nyaman.
 
@@ -22214,8 +22214,8 @@ Sebagai pasien atau orang tua yang sedang mempelajari tindakan ini, kamu bisa me
 9. Pynnonen, M., Brinkmeier, J. V., Thorne, M. C., Chong, L. Y., & Burton, M. J. (2017). Coblation versus other surgical techniques for tonsillectomy. *Cochrane Database of Systematic Reviews*, 2017(8), CD004619. [https://doi.org/10.1002/14651858.CD004619.pub3](https://doi.org/10.1002/14651858.CD004619.pub3)
 
 10. Seshamani, M., Vogtmann, E., Gatwood, J., Gibson, T. B., & Scanlon, D. (2014). Prevalence of complications from adult tonsillectomy and impact on health care expenditures. *Otolaryngology - Head and Neck Surgery*, 150(4), 574-581. [https://doi.org/10.1177/0194599813519972](https://doi.org/10.1177/0194599813519972)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -22247,7 +22247,7 @@ Buku ini membantu kamu melihat gambaran besar tersebut tanpa jargon berlebih, mu
 
 *United Nations Office for Disaster Risk Reduction* (UNDRR) mendefinisikan sistem peringatan dini sebagai sistem terpadu untuk *pemantauan ancaman, penilaian risiko, diseminasi informasi, dan aktivasi respons*. Sensor saja tidak cukup. Tanpa jalur komunikasi yang jelas dan latihan respons, data secanggih apa pun tidak menyelamatkan siapa pun.
 
-Kamu dapat membayangkan sistem peringatan dini sebagai rantai dengan empat mata rantai:
+Kamu dapat membayangkan sistem peringatan dini secara sederhana sebagai rantai dengan empat mata rantai:
 
 * **Pemantauan dan deteksi.** Sensor seismik, radar cuaca, satelit, dan laporan warga menangkap sinyal awal. Jaringan harus saling mencadangkan, jadi satu sensor mati tidak melumpuhkan sistem.
 * **Analisis dan pemodelan.** Data mentah diolah menjadi info ancaman, seperti estimasi tinggi gelombang atau peta rendaman banjir, lalu diuji dengan data historis.
@@ -22258,11 +22258,11 @@ Jika satu mata rantai putus, seluruh rantai gagal. Evaluasi sistem peringatan di
 
 #### Perbedaan Istilah yang Sering Tertukar
 
-Banyak orang menyamakan *advisory*, *watch*, dan *warning*. Padahal tingkatannya beda. *Advisory* memberi tahu potensi, *watch* meminta kamu bersiap, *warning* menuntut tindakan segera. Pemahaman ini membantu kamu menafsirkan pesan resmi tanpa menunda.
+Banyak orang menyamakan *advisory*, *watch*, dan *warning*. Padahal tingkatannya beda. *Watch* memberi tahu potensi dan meminta kamu bersiap, *warning* menuntut tindakan segera, sedangkan *advisory* menandai kondisi yang lebih ringan tetapi tetap mengganggu. Pemahaman ini membantu kamu menafsirkan pesan resmi tanpa menunda.
 
 ### Mengapa Indonesia Membutuhkan Sistem Peringatan Dini yang Kuat
 
-Indonesia duduk di *Ring of Fire*, pertemuan Lempeng Indo-Australia, Eurasia, dan Pasifik, dengan 127 gunung api aktif dan zona megathrust di selatan Jawa dan Sumatera. Curah hujan tropis menambah risiko hidrometeorologi. Pesisir barat Sumatera rawan tsunami, lereng Merapi rawan aliran piroklastik, Jakarta dan Semarang rawan banjir rob.
+Indonesia duduk di *Ring of Fire*, pertemuan Lempeng Indo-Australia, Eurasia, dan Pasifik, dengan 127 gunung api aktif dan zona megathrust di barat daya Sumatera dan selatan Jawa. Curah hujan tropis menambah risiko hidrometeorologi. Pesisir barat Sumatera rawan tsunami, lereng Merapi rawan aliran piroklastik, Jakarta dan Semarang rawan banjir rob.
 
 Data Badan Nasional Penanggulangan Bencana (BNPB) menegaskan urgensi. Sepanjang 2023, BNPB mencatat lebih dari 5.400 kejadian bencana, didominasi banjir dan longsor. Tahun 2021 dan 2022 menunjukkan pola serupa. Tren sepuluh tahun terakhir memperlihatkan frekuensi hidrometeorologi naik. Jeda antarkejadian memendek, jadi tanpa sistem peringatan dini yang andal, korban dan kerugian akan terus bertambah.
 
@@ -22340,7 +22340,7 @@ Memahami *ancaman, kerentanan, dan risiko bencana* sebagai satu kesatuan membant
 
 ### Mengapa Empat Pilar Ini Penting
 
-Kerangka risiko modern bertumpu pada empat komponen, yaitu *ancaman*, *keterpaparan*, *kerentanan*, dan *kapasitas*. Risiko hanya muncul ketika keempatnya bertemu dalam ruang dan waktu yang sama. Jika ancaman, keterpaparan, atau kerentanan nol, risiko ikut nol.
+Kerangka risiko modern bertumpu pada empat komponen, yaitu *ancaman*, *keterpaparan*, *kerentanan*, dan *kapasitas*. Risiko muncul ketika ancaman, keterpaparan, dan kerentanan bertemu dalam ruang dan waktu yang sama, sementara kapasitas menentukan seberapa besar risiko itu dapat ditekan. Jika ancaman, keterpaparan, atau kerentanan nol, risiko ikut nol.
 
 > **Definisi UNDRR:** *Ancaman* adalah proses, fenomena, atau aktivitas manusia yang dapat menyebabkan hilangnya nyawa, cedera, kerusakan properti, gangguan sosial ekonomi, atau degradasi lingkungan. *Kerentanan* adalah kondisi yang ditentukan oleh faktor fisik, sosial, ekonomi, dan lingkungan yang meningkatkan kepekaan terhadap dampak ancaman. *Keterpaparan* adalah keberadaan orang, aset, dan sistem di lokasi yang berpotensi terkena ancaman. *Kapasitas* adalah kombinasi kekuatan dan sumber daya yang tersedia untuk mengelola risiko.
 
@@ -22537,8 +22537,8 @@ Tren selanjutnya adalah **impact-based forecasting**. Pesan *“hujan 100 mm”*
 | Periode | Tonggak Utama | Ciri Teknologi | Capaian untuk Peringatan |
 | :--- | :--- | :--- | :--- |
 | 1940-1959 | Sirene perang, radar awal, WMO 1950 | Mekanik, analog | Peringatan bunyi, standardisasi cuaca |
-| 1960-1979 | TIROS-1 1960, jaringan seismograf global | Satelit optik, telemetri kabel | Deteksi siklon dari angkasa, monitoring gempa menit-an |
-| 1980-1999 | Telemetri sungai otomatis, Pacific Tsunami Warning Center diperkuat | Sensor elektronik, radio VHF | Peringatan banjir jam-an, koordinasi regional |
+| 1960-1979 | TIROS-1 1960, telemetri sungai otomatis | Satelit optik, telemetri kabel | Deteksi siklon dari angkasa, peringatan banjir jam-an |
+| 1980-1999 | Jaringan seismograf global, Pacific Tsunami Warning Center diperkuat | Sensor elektronik, radio VHF | Monitoring gempa menit-an, koordinasi regional |
 | 2000-2005 | Tsunami Aceh 2004 | Seismometer broadband | Kesadaran global, komitmen HFA 2005 |
 | 2005-2015 | Hyogo Framework, InaTEWS 2008, sirene nasional | Buoy, tide gauge, DSS | Peringatan pertama paling lambat 5 menit untuk tsunami, SOP nasional |
 | 2015-2024 | Sendai Framework 2015-2030, cell broadcast | Satelit GPM, InSAR, IoT, AI | Multi-hazard EWS, impact-based forecasting |
@@ -22589,7 +22589,7 @@ Indonesia Tsunami Early Warning System (InaTEWS) adalah contoh paling matang dar
 Alur InaTEWS dapat kamu pahami sebagai rantai komando empat tahap:
 
 1. **Deteksi:** Jaringan seismometer BMKG merekam gempa, dan lokasi sumbernya dapat ditentukan dalam 3 menit pertama.
-2. **Analisis:** Decision Support System BMKG memadukan data seismik, GPS, buoy, dan tide gauge untuk menentukan potensi tsunami dan status ancaman, sehingga peringatan pertama terbit paling lambat 5 menit setelah gempa.
+2. **Analisis:** Decision Support System BMKG mencocokkan parameter gempa dengan skenario tsunami untuk menentukan potensi tsunami dan status ancaman, sehingga peringatan pertama terbit paling lambat 5 menit setelah gempa. Data tide gauge dan buoy menyusul untuk memperbarui peringatan.
 3. **Diseminasi:** Peringatan diteruskan ke BNPB, BPBD, media, dan operator telekomunikasi untuk SMS blast dan TV overlay.
 4. **Respons:** Kepala daerah dan komunitas memutuskan evakuasi berdasarkan SOP lokal.
 
@@ -22654,7 +22654,7 @@ Ada dua fungsi di sini, *monitoring* kontinu dan *forecasting* prediktif. Monito
 
 Karakteristik layanan yang kuat:
 
-* **Akurasi dan kecepatan**. BMKG menargetkan peringatan gempa kurang dari 5 menit. Keterlambatan 10 menit bisa menghapus waktu evakuasi di dekat pantai.
+* **Akurasi dan kecepatan**. BMKG menargetkan informasi gempa dan peringatan dini tsunami terbit kurang dari 5 menit setelah gempa. Keterlambatan 10 menit bisa menghapus waktu evakuasi di dekat pantai.
 * **Ambang kuantitatif**. Status *waspada* ke *siaga* harus berdasar angka jelas, misalnya curah hujan \\( 100 \text{ mm} \\) dalam 3 jam atau kenaikan muka air \\( 50 \text{ cm} \\) per jam.
 * **Redundansi**. Satu sensor mati tidak boleh membuat sistem buta.
 * **Validasi silang** untuk menekan *false alarm*.
@@ -22672,7 +22672,7 @@ Elemen kunci:
 * **Bahasa dan format lokal**. Gunakan bahasa daerah dan simbol visual untuk wilayah literasi terbatas.
 * **Kepercayaan sumber**. Warga lebih patuh pada kepala desa atau relawan yang dikenal.
 
-Di Filipina, peringatan siklon dari PAGASA disederhanakan menjadi kode warna per dusun dan disebar via radio. Model serupa ada di lereng Merapi, tempat HT dan kentongan menjadi cadangan saat listrik padam. Ukur keberhasilan dari *waktu tiba pesan* dan *persentase warga yang tahu tindakan yang harus dilakukan*. Jumlah SMS terkirim belum menunjukkan hal itu.
+Di Filipina, peringatan siklon dari PAGASA disederhanakan menjadi sinyal angin bernomor yang umumnya berlaku per provinsi dan disebar via radio. Model serupa ada di lereng Merapi, tempat HT dan kentongan menjadi cadangan saat listrik padam. Ukur keberhasilan dari *waktu tiba pesan* dan *persentase warga yang tahu tindakan yang harus dilakukan*. Jumlah SMS terkirim belum menunjukkan hal itu.
 
 ### 4. Kapasitas Respons (*Response Capability*)
 
@@ -22763,7 +22763,7 @@ Tsunami dipantau melalui tide gauge di pantai dan buoy DART di laut dalam. Tide 
 
 ### 3. Radar, Satelit, dan Sensor Hidrometeorologi
 
-Untuk banjir dan cuaca ekstrem, BMKG mengoperasikan radar Doppler C-Band yang memindai awan hujan setiap 10 menit. Data radar dikombinasikan dengan satelit Himawari-8 yang memberi citra awan setiap 10 menit dengan resolusi 500 meter.
+Untuk banjir dan cuaca ekstrem, BMKG mengoperasikan radar Doppler C-Band yang memindai awan hujan setiap 10 menit. Data radar dikombinasikan dengan satelit Himawari-9 (pengganti Himawari-8) yang memberi citra awan setiap 10 menit dengan resolusi hingga 500 meter.
 
 Laju hujan dari radar diturunkan melalui hubungan empiris
 
@@ -22818,7 +22818,7 @@ Gempa Lombok 5 Agustus 2018 menunjukkan tantangan rangkaian gempa beruntun. Gemp
 
 Gempa Palu 28 September 2018 memberi pelajaran tentang keterbatasan untuk sumber dekat. Gempa magnitudo 7,4 di darat dekat Teluk Palu memicu tsunami lokal yang tiba dalam sekitar 3 sampai 6 menit dengan tinggi beberapa meter di dalam teluk sempit. BMKG menerbitkan peringatan berbasis parameter awal, tetapi gelombang tiba hampir bersamaan dengan proses diseminasi. Karakter teluk sempit dan kemungkinan longsoran bawah laut membuat skenario berbasis subduksi kurang menangkap amplifikasi lokal. Beberapa tide gauge dan sirene di sekitar Palu tidak berfungsi optimal sehingga penyebaran lokal terhambat. Kasus ini menegaskan bahwa untuk sumber sangat dekat, peringatan formal tidak dapat menjadi satu-satunya andalan. Guncangan kuat harus langsung diikuti evakuasi mandiri.
 
-Prosedur operasi standar BMKG mengutamakan kecepatan sambil menjaga verifikasi. Dalam rancangan InaTEWS, lokasi sumber gempa dapat ditentukan dalam tiga menit pertama, lalu Decision Support System menentukan potensi tsunami sehingga produk informasi awal terbit paling lambat lima menit sejak origin time. Produk awal berisi parameter gempa, status potensi tsunami, daftar wilayah dengan tingkat Awas, Siaga, dan Waspada beserta perkiraan waktu tiba. Pemantauan muka laut dilakukan intensif, dan pembaruan diterbitkan jika magnitudo direvisi atau tide gauge menunjukkan anomali. Peringatan diakhiri resmi setelah evaluasi menunjukkan tidak ada kenaikan signifikan, paling lama dua jam setelah perkiraan waktu tiba gelombang pertama. Selama peringatan aktif BMKG menjadi sumber tunggal informasi resmi.
+Prosedur operasi standar BMKG mengutamakan kecepatan sambil menjaga verifikasi. Dalam rancangan InaTEWS, lokasi sumber gempa dapat ditentukan dalam tiga menit pertama, lalu Decision Support System menentukan potensi tsunami sehingga produk informasi awal terbit paling lambat lima menit sejak origin time. Produk awal berisi parameter gempa, status potensi tsunami, daftar wilayah dengan tingkat Awas, Siaga, dan Waspada beserta perkiraan waktu tiba. Pemantauan muka laut dilakukan intensif, dan pembaruan diterbitkan jika magnitudo direvisi atau tide gauge menunjukkan anomali. Peringatan diakhiri resmi setelah evaluasi menunjukkan tidak ada kenaikan signifikan, paling cepat dua jam setelah peringatan awal diterbitkan. Selama peringatan aktif BMKG menjadi sumber tunggal informasi resmi.
 
 Alur end to end InaTEWS adalah perpindahan informasi dari sensor hingga tindakan tanpa terputus. Tahap pertama adalah deteksi oleh jaringan seismometer dan pengiriman data real time ke pusat pengolahan. Tahap kedua adalah pengolahan otomatis dengan SeisComP dan verifikasi operator untuk menghasilkan parameter gempa andal. Tahap ketiga adalah analisis Decision Support System yang mencocokkan parameter dengan skenario dan menetapkan tingkat peringatan per wilayah. Tahap keempat adalah diseminasi melalui Warning Receiver System dan saluran publik ke pemerintah daerah, lembaga terkait, media, dan masyarakat. Tahap kelima adalah penerusan di daerah melalui sirene dan pengeras suara disertai keputusan evakuasi oleh bupati dan wali kota. Tahap keenam adalah pemantauan berkelanjutan dengan tide gauge, buoy, dan laporan lapangan untuk pembaruan, pengakhiran, dan evaluasi. Keberhasilan diukur dari apakah penduduk pesisir menerima pesan yang jelas dan bergerak ke tempat aman sebelum gelombang tiba.
 
@@ -22848,13 +22848,13 @@ Multi Hazard Early Warning System atau MEWS memperluas FEWS dengan menggabungkan
 
 Radar cuaca memberi keunggulan waktu untuk prakiraan sangat pendek. Konsep radar cuaca berbasis Doppler mendeteksi reflektivitas hujan dan struktur sel konvektif dengan resolusi sekitar satu kilometer dan pembaruan setiap enam hingga sepuluh menit. Produk radar memungkinkan nowcasting dua sampai tiga jam ke depan, penting untuk hujan lokal yang tumbuh cepat dan sering luput dari model kasar. BMKG mengoperasikan lebih dari tiga puluh unit radar di Sumatera, Jawa, Kalimantan, Sulawesi, dan Papua untuk layanan radar cuaca operasional.
 
-Model Weather Research and Forecasting atau WRF mengubah kondisi awal atmosfer menjadi proyeksi beberapa hari ke depan. WRF yang dijalankan BMKG mengasimilasi data satelit Himawari, radiosonde, dan stasiun permukaan untuk menghasilkan prakiraan akumulasi hujan, tekanan permukaan, profil angin, dan indeks ketidakstabilan terkait pembentukan cumulonimbus. Resolusi beberapa kilometer memungkinkan WRF menangkap pengaruh orografi dan konvergensi angin di wilayah kepulauan. Keluaran WRF dipakai sebagai panduan probabilistik. Untuk satu titik tertentu, angkanya belum tentu tepat.
+Model Weather Research and Forecasting atau WRF mengubah kondisi awal atmosfer menjadi proyeksi beberapa hari ke depan. WRF yang dijalankan BMKG mengasimilasi data satelit Himawari, radiosonde, dan stasiun permukaan untuk menghasilkan prakiraan akumulasi hujan, tekanan permukaan, profil angin, dan indeks ketidakstabilan terkait pembentukan cumulonimbus. Resolusi beberapa kilometer memungkinkan WRF menangkap pengaruh orografi dan konvergensi angin di wilayah kepulauan. Keluaran WRF dipakai sebagai panduan. Untuk satu titik tertentu, angkanya belum tentu tepat.
 
 Skala banjir diperlukan agar peringatan memiliki bahasa seragam antara petugas dan warga. Konsep skala banjir pada pos duga air mengacu pada tinggi muka air yang dikaitkan dengan status siaga. Siaga empat menandakan kondisi normal tanpa potensi luapan. Siaga tiga menunjukkan kenaikan yang perlu diwaspadai dengan debit yang mulai memenuhi bantaran. Siaga dua menandakan potensi banjir yang memerlukan kesiapan evakuasi bagi permukiman rendah. Siaga satu berarti banjir dipastikan terjadi dan memerlukan evakuasi segera.
 
-Untuk daerah aliran sungai kecil hingga menengah yang belum memiliki model hidrologi rinci, metode rasional masih dipakai sebagai pendekatan awal untuk memperkirakan debit puncak. Formula ditulis sebagai \\[ Q = C \times I \times A \\] dengan \\( I \\) adalah intensitas hujan dalam milimeter per jam, C adalah koefisien limpasan yang mencerminkan tutupan lahan, dan A adalah luas daerah aliran sungai. Metode ini membantu menilai apakah hujan jam-jaman yang teramati akan melampaui kapasitas saluran.
+Untuk daerah aliran sungai kecil yang belum memiliki model hidrologi rinci, metode rasional masih dipakai sebagai pendekatan awal untuk memperkirakan debit puncak. Formula ditulis sebagai \\[ Q = C \times I \times A \\] dengan \\( I \\) adalah intensitas hujan dalam milimeter per jam, C adalah koefisien limpasan yang mencerminkan tutupan lahan, dan A adalah luas daerah aliran sungai. Metode ini membantu menilai apakah hujan jam-jaman yang teramati akan melampaui kapasitas saluran.
 
-Peringatan dini longsor menggunakan logika berbeda karena dipengaruhi kondisi bawah permukaan. Konsep susceptibility atau kerentanan longsor memetakan wilayah yang secara bawaan lebih mudah bergerak berdasarkan kemiringan lereng, jenis batuan, struktur geologi, tutupan vegetasi, dan riwayat kejadian. Pusat Vulkanologi dan Mitigasi Bencana Geologi menerbitkan peta kerentanan gerakan tanah dengan klasifikasi sangat rendah, rendah, menengah, dan tinggi. Peta ini dihubungkan dengan prakiraan hujan akumulasi untuk menentukan wilayah yang masuk daftar peringatan. Zona kerentanan tinggi yang menerima hujan di atas ambang hujan yang disepakati masuk kategori waspada.
+Peringatan dini longsor menggunakan logika berbeda karena dipengaruhi kondisi bawah permukaan. Konsep susceptibility atau kerentanan longsor memetakan wilayah yang secara bawaan lebih mudah bergerak berdasarkan kemiringan lereng, jenis batuan, struktur geologi, tutupan vegetasi, dan riwayat kejadian. Pusat Vulkanologi dan Mitigasi Bencana Geologi menerbitkan peta kerentanan gerakan tanah dengan klasifikasi sangat rendah, rendah, menengah, dan tinggi. Peta ini dihubungkan dengan prakiraan hujan akumulasi untuk menentukan wilayah yang masuk daftar peringatan. Zona kerentanan tinggi yang menerima hujan di atas ambang hujan yang disepakati masuk kategori waspada atau lebih tinggi sesuai besaran hujan.
 
 Layanan cuaca ekstrem tiga harian BMKG merupakan hulu resmi rantai peringatan hidrometeorologi. Setiap hari BMKG merilis peta dan narasi yang mengidentifikasi provinsi yang berpotensi mengalami hujan lebat di atas lima puluh milimeter per hari, hujan sangat lebat di atas seratus milimeter per hari, angin kencang, dan gelombang tinggi untuk tujuh puluh dua jam ke depan. Layanan ini memberi waktu bagi pemerintah daerah untuk membersihkan drainase, memeriksa pompa, dan menyiapkan tempat pengungsian.
 
@@ -22890,7 +22890,7 @@ Kekeringan berkembang lambat dan dampaknya kumulatif sehingga memerlukan indikat
 
 Konsep multi hazard early warning menyatukan peringatan gunung api, kekeringan, dan hidrometeorologi. Satu musim dapat memicu rangkaian risiko yang saling terkait. Musim kering panjang meningkatkan kekeringan dan membuat endapan abu yang belum terkonsolidasi mudah tererosi saat hujan pertama sehingga risiko lahar meningkat. Sistem multiancaman menyelaraskan ambang, kalender musim, dan protokol evakuasi. PVMBG, BMKG, dan Badan Nasional Penanggulangan Bencana berbagi data melalui platform bersama sehingga pemerintah daerah menerima narasi yang konsisten.
 
-Erupsi Merapi 2010 menjadi rujukan efektivitas peringatan bertingkat. Sejak September 2010 deformasi terukur beberapa sentimeter, gempa vulkanik meningkat tajam, dan emisi gas naik. PVMBG menaikkan status dari Waspada menjadi Siaga, lalu menjadi Awas pada 25 Oktober 2010 dengan zona bahaya sepuluh kilometer dari puncak, yang kemudian diperluas hingga dua puluh kilometer pada 5 November. Letusan eksplosif terjadi 26 Oktober dan berlanjut dengan awan panas besar pada awal November yang mencapai lebih dari lima belas kilometer di alur Kali Gendol. Peringatan berjenjang memberi waktu evakuasi puluhan ribu warga. Evaluasi memperkuat prosedur perluasan zona dinamis berbasis arah bukaan kawah dan pemodelan awan panas.
+Erupsi Merapi 2010 menjadi rujukan efektivitas peringatan bertingkat. Sejak September 2010 deformasi terukur beberapa sentimeter, gempa vulkanik meningkat tajam, dan emisi gas naik. PVMBG menaikkan status dari Waspada menjadi Siaga, lalu menjadi Awas pada 25 Oktober 2010 dengan zona bahaya sepuluh kilometer dari puncak, yang kemudian diperluas hingga dua puluh kilometer pada 5 November. Letusan eksplosif terjadi 26 Oktober dan berlanjut dengan awan panas besar pada awal November yang mencapai lebih dari lima belas kilometer di alur Kali Gendol. Peringatan berjenjang memberi waktu evakuasi ratusan ribu warga. Evaluasi memperkuat prosedur perluasan zona dinamis berbasis arah bukaan kawah dan pemodelan awan panas.
 
 Sinabung di Karo Sumatera Utara memberi pelajaran tentang gunung api yang kembali aktif setelah sekitar empat ratus tahun istirahat. Meletus pada 2010 dan kembali memasuki fase panjang sejak 2013, Sinabung sering berada pada status Siaga dan Awas dalam durasi bulan hingga tahun dengan pertumbuhan kubah lava, awan panas guguran, dan lahar hujan. PVMBG menyesuaikan zona bahaya dengan arah guguran kubah dan sebaran abu. Tantangan utama adalah kejenuhan informasi pada warga yang lama di pengungsian dan keraguan untuk kembali. Kasus Sinabung menunjukkan bahwa peringatan dini harus dilengkapi komunikasi risiko tentang arti durasi status serta dukungan penghidupan selama pengungsian.
 
@@ -23077,7 +23077,7 @@ dengan \\( \text{Hit} \\) adalah kejadian yang berhasil diperingatkan, \\( \text
 | --- | --- | --- | --- |
 | POD gempa magnitudo >5 | >0,95 | 0,98 | Jaringan seismik padat |
 | FAR tsunami | <0,3 | 0,35 | Masih tinggi karena skenario konservatif |
-| Waktu terbit peringatan tsunami pertama | 3 sampai 5 menit | 5 menit (sejak proyek IDRIP teruji maksimum 3 menit) | Menurut BMKG (2025), sudah dalam rentang patokan |
+| Waktu terbit peringatan tsunami pertama | 3 sampai 5 menit | teruji maksimum 3 menit sejak proyek IDRIP (sebelumnya 5 menit) | Menurut BMKG (2025), sudah dalam rentang patokan |
 | POD banjir | >0,8 | 0,72 | Keterbatasan radar di timur |
 
 Kolom Target kinerja berisi patokan ilustratif untuk melatih kamu membaca metrik dan tidak berasal dari target resmi Kerangka Sendai. Tujuh target global Sendai (A sampai G) berbicara tentang korban jiwa, warga terdampak, kerugian, kerusakan infrastruktur, strategi, kerja sama, dan akses peringatan dini, tanpa ambang POD, FAR, atau batas menit. Angka POD dan FAR pada kolom Ilustrasi kondisi Indonesia beserta catatannya juga ilustratif, karena tidak ditemukan laporan BMKG atau kajian terbitan yang memuat nilai tersebut. Hanya angka waktu terbit yang bersumber, yaitu dari BMKG. Sebelumnya BMKG memberikan peringatan dini dalam 5 menit dan sejak proyek IDRIP menyatakan peringatan teruji maksimum 3 menit.
@@ -23179,8 +23179,8 @@ Bab ini merangkum **_referensi sistem peringatan dini_** yang kamu butuhkan untu
 - Untuk dokumen global, UNDRR dan WMO rutin memperbarui laporan *Global Status of MHEWS*; unduh versi terbaru lewat tautan yang sama.
 - Untuk sitasi jurnal, gunakan DOI sebagai URL permanen agar tautan tidak mati. Jika kamu butuh kutipan BibTeX, buka halaman DOI lalu pilih *Export citation*.
 - Saat menyusun *literature review*, mulai dari **Sendai Framework** sebagai payung kebijakan, turun ke **UU 24/2007** dan **UU 31/2009** sebagai konteks nasional, lalu dukung dengan bukti empiris dari **jurnal InaTEWS** di atas.',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -23318,7 +23318,8 @@ Secara evolusioner dan psikologis, fase bulan madu berfungsi sebagai "bantalan" 
 
 1. **Mekanisme Pertahanan Diri:** Antusiasme yang tinggi membantu kita mengatasi kelelahan dan gangguan jam biologis akibat perbedaan zona waktu (*jet lag*) dan proses birokrasi yang melelahkan saat pindah.
 2. **Pemrosesan Informasi Selektif:** Otak kita secara tidak sadar menyaring informasi negatif dan lebih fokus pada hal-hal yang memvalidasi keputusan kita untuk pindah. Kita ingin membuktikan pada diri sendiri bahwa "keputusanku pindah ke sini adalah keputusan terbaik!"
-3. **Durasi Periode Bulan Madu:** Biasanya berlangsung antara **2 minggu hingga 6 bulan**, tergantung pada seberapa besar perbedaan budaya dan tingkat persiapan individu tersebut.
+
+**Durasi Periode Bulan Madu:** Biasanya berlangsung antara **2 minggu hingga 6 bulan**, tergantung pada seberapa besar perbedaan budaya dan tingkat persiapan individu tersebut.
 
 ## 4. Kisah Aris di Tokyo
 
@@ -23482,7 +23483,7 @@ Ketika pikiran stres, tubuh akan mengirimkan sinyal peringatan. Gejala fisik ini
 
 ### Gangguan Tidur (Insomnia atau Hipersomnia)
 
-Gegar budaya mengganggu ritme sirkadian kita lewat dua jalan sekaligus, yaitu perbedaan zona waktu (jet lag) dan beban pikiran.
+Ritme sirkadian kita bisa terganggu oleh perbedaan zona waktu (jet lag), lalu diperparah oleh beban pikiran akibat gegar budaya.
 
 - **Insomnia:** Kesulitan tidur karena otak terus berputar memikirkan interaksi sosial di siang hari.
 - **Hipersomnia:** Keinginan untuk tidur sepanjang waktu sebagai bentuk pelarian dari realitas yang melelahkan.
@@ -23674,7 +23675,7 @@ Tahap ini adalah proses transisi dari rasa frustrasi menuju pemahaman, dan kamu 
 
 ## 1. Memahami Tahap Pemulihan
 
-Pada tahap ini, individu mulai mengembangkan rutinitas dan merasa lebih mampu menangani situasi sehari-hari. Secara psikologis, ini adalah fase **reintegrasi**. Perbedaan budaya yang dulu terasa mengancam kini tampak seperti teka-teki yang mulai bisa kamu susun potongannya.
+Pada tahap ini, individu mulai mengembangkan rutinitas dan merasa lebih mampu menangani situasi sehari-hari. Secara psikologis, ini adalah fase ketika kamu mulai menyesuaikan diri secara aktif. Perbedaan budaya yang dulu terasa mengancam kini tampak seperti teka-teki yang mulai bisa kamu susun potongannya.
 
 **Karakteristik Utama Fase Pemulihan:**
 
@@ -23800,7 +23801,7 @@ Maya adalah seorang profesional dari Indonesia yang pindah ke Berlin.
 
 - **Tahun Pertama (Krisis):** Maya sering menangis karena merasa orang Jerman terlalu dingin dan "to the point" hingga terasa kasar.
 - **Bulan ke-18 (Pemulihan):** Dia mulai memahami bahwa kejujuran langsung adalah bentuk rasa hormat terhadap waktu orang lain. Dia mulai belajar bahasa Jerman dengan serius.
-- **Tahun Kedua (Adaptasi):** Maya kini merasa nyaman. Saat seorang rekan kerja memberikan kritik tajam di rapat, Maya tidak lagi merasa tersinggung secara personal. Dia membalasnya dengan argumen logis, lalu setelah rapat selesai, mereka minum kopi bersama tanpa rasa canggung. Maya telah mengadopsi gaya komunikasi lokal yang efisien tanpa kehilangan identitas keramahan Indonesianya.
+- **Akhir Tahun Kedua (Adaptasi):** Maya kini merasa nyaman. Saat seorang rekan kerja memberikan kritik tajam di rapat, Maya tidak lagi merasa tersinggung secara personal. Dia membalasnya dengan argumen logis, lalu setelah rapat selesai, mereka minum kopi bersama tanpa rasa canggung. Maya telah mengadopsi gaya komunikasi lokal yang efisien tanpa kehilangan identitas keramahan Indonesianya.
 
 ## Strategi Mempertahankan Fase Adaptasi
 
@@ -23845,7 +23846,7 @@ Strategi koping adalah kumpulan teknik dan mekanisme yang kita gunakan untuk men
 
 ### 1. Memahami Persamaan Stres Budaya
 
-Secara psikologis, tingkat stres yang kamu rasakan selama proses adaptasi dapat digambarkan dengan formula sederhana:
+Sebagai gambaran sederhana, tingkat stres yang kamu rasakan selama proses adaptasi bisa diilustrasikan seperti ini:
 
 $$
 S = \frac{P \times D}{R + S_p}
@@ -24035,7 +24036,7 @@ Keterangan:
 - $D_{r}$: Derajat Gegar Budaya Balik (*Difficulty of Re-entry*)
 - $I$: Intensitas integrasi dengan budaya asing.
 - $\Delta C$: Perbedaan budaya antara negara asal dan negara tujuan.
-- $t$: Durasi waktu tinggal di luar negeri.
+- $t$: Waktu selama tinggal di luar negeri, dari $t\_0$ (saat tiba) hingga $t\_1$ (saat pulang).
 
 ## Model Kurva-W
 
@@ -24208,7 +24209,7 @@ Transisi yang mulus dimulai saat kamu mendarat. Kelelahan fisik dan gangguan jam
 
 - **Sebelum Berangkat:** Selain belajar bahasa Jerman, Andi meriset cara memilah sampah yang ketat di Jerman. Dia menonton video YouTube tentang "10 hal yang mengejutkan orang Indonesia di Jerman".
 - **Strategi Barang:** Andi membawa satu botol kecil kecap manis kegemarannya dan foto wisuda keluarga.
-- **Saat Tiba:** Alih-alih langsung tidur karena lelah, Andi pergi ke supermarket terdekat untuk melihat-lihat jenis roti yang tersedia. Hal kecil ini membuatnya merasa "menang" di hari pertama karena berhasil melakukan transaksi mandiri.
+- **Saat Tiba:** Alih-alih langsung tidur karena lelah, Andi pergi ke supermarket terdekat untuk melihat-lihat jenis roti yang tersedia, lalu membeli salah satunya. Hal kecil ini membuatnya merasa "menang" di hari pertama karena berhasil melakukan transaksi mandiri.
 
 ## Satu Pertanyaan Sebelum Berangkat
 
@@ -24364,8 +24365,8 @@ Thomas, D. C., & Inkson, K. (2017). *Cultural intelligence: Surviving and thrivi
 Triandis, H. C. (1995). *Individualism & collectivism*. Westview Press. [https://openlibrary.org/works/OL3525788W](https://openlibrary.org/works/OL3525788W)
 
 Ward, C., Bochner, S., & Furnham, A. (2001). *The psychology of culture shock* (2nd ed.). Routledge. [https://doi.org/10.4324/9780203992258](https://doi.org/10.4324/9780203992258)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -24616,7 +24617,7 @@ Dalam gambaran yang disederhanakan, setiap pengulangan memperkuat sinapsis, dan 
 
 Memahami biologi ini memberi kita strategi nyata untuk belajar lebih efektif:
 
-- **Deep Work (Fokus Tinggi):** Fokus yang tajam memicu pelepasan neurokimia yang berfungsi seperti "lem" untuk sinapsis baru. Tanpa fokus, *growth cones* kesulitan menemukan targetnya.
+- **Deep Work (Fokus Tinggi):** Fokus yang tajam memicu pelepasan neurokimia yang berfungsi seperti "lem" untuk sinapsis baru.
 - **Repetisi Berjarak (Spaced Repetition):** Pengulangan berkala memberikan sinyal kepada otak bahwa jalur ini "penting", sehingga memicu proses Mielinisasi yang lebih tebal.
 - **Tidur yang Cukup:** Proses fisik pembentukan protein sinapsis dan pembersihan jalur saraf yang tidak perlu (pruning) terjadi secara maksimal saat kita tidur nyenyak.
 
@@ -24640,7 +24641,7 @@ Ia menulis sebuah postulat yang kini dikenal sebagai **Hukum Hebb**:
 
 > "Ketika akson dari sel A cukup dekat untuk merangsang sel B dan secara berulang atau terus-menerus ikut serta dalam memicu sel B, maka terjadi suatu proses pertumbuhan atau perubahan metabolisme pada satu atau kedua sel tersebut, sehingga efisiensi sel A dalam memicu sel B meningkat."
 
-Dalam bahasa yang lebih populer dan mudah diingat, ahli neurosains Carla Shatz merangkumnya menjadi kalimat **"Neurons that fire together, wire together."** (Neuron yang menyala bersama akan terhubung bersama).
+Dalam bahasa yang lebih populer dan mudah diingat, ahli neurosains Carla Shatz merangkumnya menjadi kalimat **"Cells that fire together wire together."** (Sel yang menyala bersama akan terhubung bersama).
 
 ## 2\. Jalan Setapak di Hutan Belantara
 
@@ -24742,7 +24743,7 @@ Meskipun terjadi secara terbatas di otak dewasa dibandingkan saat masa perkemban
 
 ### Lokasi Neurogenesis di Otak
 
-Di otak manusia dewasa, neurogenesis terutama terjadi di dua lokasi utama, tetapi yang paling relevan dengan proses belajar dan memori adalah **Hipokampus**, tepatnya di area yang disebut *Gyrus Dentatus*.
+Di otak manusia dewasa, neurogenesis terutama terjadi di beberapa lokasi, tetapi yang paling relevan dengan proses belajar dan memori adalah **Hipokampus**, tepatnya di area yang disebut *Gyrus Dentatus*.
 
 **Perpustakaan yang Terus Bertumbuh** Bayangkan Hipokampus sebagai sebuah gudang logistik atau pusat sortir di sebuah perpustakaan besar. Tugasnya adalah menerima buku-buku baru (informasi), mengategorikannya, dan mengirimkannya ke rak yang tepat (memori jangka panjang di korteks).
 
@@ -24765,12 +24766,10 @@ Setiap neuron baru menambah kapasitas "bandwidth" otak untuk menyerap informasi 
 
 ### Neurogenesis dan Regulasi Emosi
 
-Neurogenesis juga ikut menjaga kesehatan mental kita. Hipokampus memiliki hubungan erat dengan sistem limbik, jaringan yang berperan penting dalam emosi.
+Neurogenesis juga ikut menjaga kesehatan mental kita. Hipokampus merupakan bagian dari sistem limbik, jaringan yang berperan penting dalam emosi.
 
 - **Resiliensi terhadap Stres:** Penelitian menunjukkan bahwa tingkat neurogenesis yang tinggi berkorelasi dengan kemampuan seseorang untuk pulih dari stres psikologis.
-- **Kaitan dengan Depresi:** Banyak ilmuwan menemukan bahwa penderita depresi klinis sering kali mengalami penyusutan volume hipokampus. Obat-obatan antidepresan dan aktivitas fisik bekerja (sebagian) dengan cara memicu kembali kelahiran neuron baru di area ini.
-
-*Indikator Regenerasi Otak: Sensasi pikiran yang terasa lebih jernih serta suasana hati yang membaik setelah mempelajari hal baru atau berolahraga mungkin menandakan bahwa jaringan otak sedang melakukan regenerasi.*
+- **Kaitan dengan Depresi:** Banyak ilmuwan menemukan bahwa penderita depresi klinis sering kali mengalami penyusutan volume hipokampus. Obat-obatan antidepresan dan aktivitas fisik diduga bekerja (sebagian) dengan cara memicu kembali kelahiran neuron baru di area ini.
 
 ### Dari Sel Punca ke Neuron Fungsional
 
@@ -24913,7 +24912,7 @@ Perbandingan sederhananya begini. Di lingkungan yang statis dan penuh rutinitas,
 
 ## Peran Fokus dan Atensi dalam Perubahan Otak
 
-Pernahkah kamu mencoba belajar sambil mendengarkan musik, membalas pesan teks, dan sesekali melirik televisi? Kamu mungkin merasa bisa melakukan semuanya, tetapi secara biologis, perhatian kamu sedang terpecah. Dalam dunia neuroplastisitas, **fokus adalah syarat mutlak terjadinya perubahan fisik pada otak.**
+Pernahkah kamu mencoba belajar sambil mendengarkan musik, membalas pesan teks, dan sesekali melirik televisi? Kamu mungkin merasa bisa melakukan semuanya, tetapi secara biologis, perhatian kamu sedang terpecah. Dalam dunia neuroplastisitas, **fokus adalah syarat utama terjadinya perubahan fisik pada otak, terutama pada orang dewasa.**
 
 Tanpa atensi atau perhatian yang terpusat, otak kita menganggap informasi yang masuk sebagai "kebisingan" (noise) yang tidak perlu disimpan. Mari kita bedah bagaimana mekanisme biologis mengubah fokus menjadi struktur saraf baru.
 
@@ -24993,7 +24992,7 @@ Beberapa latihan yang bisa kamu coba:
 
 > **Pesan Memorable:** Atensi adalah alat bedah bagi otak kamu. Semakin tajam atensinya, semakin presisi perubahan saraf yang dihasilkan.
 
-*Refleksi: Kapan terakhir kali kamu merasakan "flow", yaitu saat waktu seakan berhenti karena kamu fokus penuh? Itulah saat neuroplastisitas bekerja pada kecepatan maksimalnya.*
+*Refleksi: Kapan terakhir kali kamu merasakan "flow", yaitu saat waktu seakan berhenti karena kamu fokus penuh? Itulah saat neuroplastisitas diduga bekerja dengan sangat aktif.*
 
 <!-- Chapter: 08_psikologi-belajar-growth-mindset-vs-fixed-mindset -->
 
@@ -25109,7 +25108,7 @@ Ketika kamu membuat kesalahan, misalnya salah menjawab soal matematika atau sala
 
 Struktur otak yang berperan penting dalam cara mindset mengubah otak adalah **Anterior Cingulate Cortex (ACC)**. ACC bertindak seperti menara pengawas yang memantau konflik dan mengatur emosi.
 
-Dalam konteks Growth Mindset, ACC terhubung lebih kuat dengan **Prefrontal Cortex (PFC)**, bagian otak yang bertanggung jawab atas logika dan perencanaan.
+Dalam konteks Growth Mindset, ACC diduga berkoordinasi lebih baik dengan **Prefrontal Cortex (PFC)**, bagian otak yang bertanggung jawab atas logika dan perencanaan.
 
 **Analogi Pilot dan Menara Pengawas:** Bayangkan otak kamu adalah sebuah pesawat.
 
@@ -25120,10 +25119,10 @@ Dalam konteks Growth Mindset, ACC terhubung lebih kuat dengan **Prefrontal Corte
 
 Mindset diduga juga mengubah cara otak memproses **Dopamin**, neurotransmiter yang sering diasosiasikan dengan hadiah (*reward*).
 
-- Pada **Fixed Mindset**, dopamin hanya dilepaskan saat mencapai hasil akhir (mendapat nilai A, menang lomba). Jika gagal, sistem dopamin "anjlok", menyebabkan demotivasi.
+- Pada **Fixed Mindset**, dopamin cenderung dilepaskan terutama saat mencapai hasil akhir (mendapat nilai A, menang lomba). Jika gagal, sistem dopamin "anjlok", menyebabkan demotivasi.
 - Pada **Growth Mindset**, otak mulai melepaskan dopamin selama **proses berjuang**. Otak belajar untuk menikmati sensasi "sulit" karena ia mengasosiasikan kesulitan dengan pertumbuhan saraf.
 
-Secara matematis, kita bisa melihat hubungan antara usaha ($u$), keyakinan ($k$), dan pertumbuhan sinapsis ($\Delta S$): $\Delta S \propto k \times u$. Jika keyakinan ($k$) kamu adalah nol (Fixed Mindset yang berbunyi "Saya tidak bisa berubah"), maka sebesar apa pun usaha ($u$) yang kamu lakukan, pertumbuhan sinapsis ($\Delta S$) akan minimal karena otak tidak dalam keadaan "siap" untuk plastisitas.
+Sebagai ilustrasi sederhana, kita bisa menggambarkan hubungan antara usaha ($u$), keyakinan ($k$), dan pertumbuhan sinapsis ($\Delta S$): $\Delta S \propto k \times u$. Jika keyakinan ($k$) kamu mendekati nol (Fixed Mindset yang berbunyi "Saya tidak bisa berubah"), maka sebesar apa pun usaha ($u$) yang kamu lakukan, pertumbuhan sinapsis ($\Delta S$) akan minimal karena otak tidak dalam keadaan "siap" untuk plastisitas.
 
 ### 4\. Dua Respons Otak terhadap Error
 
@@ -25131,7 +25130,7 @@ Bagaimana pengetahuan ini diterapkan dalam kehidupan sehari-hari? Skenario berik
 
 **Mempelajari Bahasa Pemrograman Baru** Seorang pemula mencoba menulis kode dan terus-menerus mendapatkan pesan *error*.
 
-- **Respons Otak Fixed Mindset:** Amigdala (pusat rasa takut) aktif. Muncul pikiran "Saya bukan orang IT". Sinyal Pe rendah. Ia menutup laptop. Tidak ada perubahan saraf yang terjadi.
+- **Respons Otak Fixed Mindset:** Amigdala (pusat rasa takut) aktif. Muncul pikiran "Saya bukan orang IT". Sinyal Pe rendah. Ia menutup laptop.
 - **Respons Otak Growth Mindset:** ACC mendeteksi kesalahan, tetapi karena si pemula yakin otaknya bisa berkembang, PFC terpicu untuk menganalisis kode tersebut. Sinyal Pe tinggi. Saat ia menemukan letak titik koma yang kurang, otak melepaskan dopamin. Jalur saraf untuk logika pemrograman pun menguat.
 
 Kedua respons itu berangkat dari pesan error yang sama, lalu bercabang seperti yang kamu lihat di sini.
@@ -25387,7 +25386,7 @@ Untuk keluar dari plateau, kita harus memaksa otak keluar dari mode otomatisasi.
 
 ### A. Prinsip "Desirable Difficulty" (Kesulitan yang Diinginkan)
 
-Jangan membuat belajar terlalu mudah. Kamu harus berada di tepi kemampuan kamu. Jika keberhasilan kamu dalam latihan adalah 100%, kamu tidak sedang belajar. Targetkan tingkat keberhasilan sekitar **85%**.
+Jangan membuat belajar terlalu mudah. Kamu harus berada di tepi kemampuan kamu. Jika keberhasilan kamu dalam latihan selalu 100%, kamu mungkin belajar lebih lambat dari yang seharusnya. Targetkan tingkat keberhasilan sekitar **85%**.
 
 ### B. Memperkenalkan Variabilitas (Interleaving)
 
@@ -25428,7 +25427,7 @@ Bayangkan seorang pengembang perangkat lunak yang merasa kemampuan *debugging*-n
 
 1. **Ganti Alat:** Paksa diri menggunakan *Debugger Tools* profesional atau melakukan *Rubber Ducking*.
 2. **Analisis Error Secara Mendalam:** Saat menemukan *bug*, jangan langsung memperbaikinya. Tanyakan dulu, *"Mengapa asumsi saya salah?"*
-3. **Time Pressure:** Beri batasan waktu yang ketat untuk menemukan masalah. Tekanan ini melepaskan neurokimia yang meningkatkan plastisitas.
+3. **Time Pressure:** Beri batasan waktu yang ketat untuk menemukan masalah. Tekanan waktu yang moderat diduga dapat memicu neurokimia yang mendukung plastisitas.
 4. **Tambah Batasan Baru:** Tulis ulang program yang sudah biasa kamu buat dengan batasan (*constraint*) baru. Misalnya, program penghitung huruf vokal yang biasanya memakai percabangan `if` dan perulangan `for` ditulis ulang tanpa keduanya.
 
 ## 6\. Solusi untuk Tiap Masalah Plateau
@@ -25463,14 +25462,14 @@ Selama lebih dari seabad, sistem pendidikan global mengadopsi model industrial. 
 Pendidikan masa depan akan beralih dari penguasaan materi statis menuju pengembangan **kapasitas saraf**. Fokusnya adalah:
 
 1. **Fleksibilitas Kognitif:** Melatih otak untuk beralih antarkonsep dengan cepat.
-2. **Regulasi Emosi:** Memahami bahwa sistem limbik (emosi) yang tenang adalah syarat mutlak bagi prefrontal cortex (logika) untuk bekerja.
+2. **Regulasi Emosi:** Memahami bahwa sistem limbik (emosi) yang tenang sangat membantu prefrontal cortex (logika) bekerja optimal.
 3. **Metakognisi:** Mengajarkan siswa untuk memahami bagaimana otak mereka belajar, sehingga mereka bisa menjadi arsitek bagi pertumbuhan saraf mereka sendiri.
 
 ## 2\. Personalisasi Pembelajaran Melalui Kecerdasan Buatan (AI)
 
 Salah satu aplikasi paling nyata dari neuroplastisitas di masa depan adalah **Adaptive Learning Systems**. Sistem ini menggunakan algoritma untuk memantau kecepatan pemrosesan informasi seorang siswa dan menyesuaikan tingkat kesulitan secara *real-time*.
 
-Dalam konteks teknis, kita bisa melihat ini sebagai fungsi optimasi untuk menjaga siswa tetap dalam **Zone of Proximal Development** (ZPD), yaitu kondisi ketika tantangan cukup sulit untuk memicu plastisitas, tetapi tidak terlalu sulit hingga menyebabkan stres kronis yang menghambat sinapsis.
+Dalam konteks teknis, kita bisa melihat ini sebagai fungsi optimasi untuk menjaga siswa tetap dalam **Zone of Proximal Development** (ZPD), yaitu konsep Vygotsky tentang jarak antara apa yang bisa dicapai siswa sendiri dan apa yang bisa ia capai dengan bantuan orang yang lebih berpengalaman. Dalam tafsiran neurosains, zona ini dianggap sebagai tantangan yang cukup sulit untuk memicu plastisitas, tetapi tidak terlalu sulit hingga menyebabkan stres kronis yang menghambat sinapsis.
 
 ### Cara Sistem Adaptif Mengatur Beban Belajar
 
@@ -25486,7 +25485,7 @@ Bayangkan sistem masa depan menilai dua hal pada seorang siswa, yaitu skor perfo
 
 Di masa depan, peran guru akan bertransformasi menjadi **Neuro-Architect**, dan teknologi tidak akan menggantikannya. Mereka akan menggunakan data saraf untuk merancang interaksi sosial yang memperkuat belajar.
 
-- **Pemanfaatan Mirror Neurons:** Guru akan fokus pada pemodelan perilaku dan empati, memanfaatkan sistem sel saraf cermin siswa untuk mempercepat pembelajaran keterampilan sosial dan motorik.
+- **Pemanfaatan Mirror Neurons:** Guru akan fokus pada pemodelan perilaku dan empati, yang menurut sebagian peneliti memanfaatkan sistem sel saraf cermin siswa untuk mempercepat pembelajaran keterampilan sosial dan motorik.
 - **Optimalisasi Neurotransmiter:** Guru akan merancang aktivitas yang memicu pelepasan **Dopamin** (melalui rasa ingin tahu dan *reward*) dan **Norepinefrin** (melalui tantangan yang sehat) untuk memastikan otak dalam kondisi paling plastis.
 
 *Pertimbangan Praktik Pedagogis: Memahami bahwa setiap dorongan positif mampu memperkuat jalur saraf resiliensi di otak siswa akan memberikan kesadaran baru tentang pentingnya cara berkomunikasi di dalam kelas.*
@@ -25557,8 +25556,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 ### Pedoman Kesehatan
 
 - World Health Organization. (2020). *WHO guidelines on physical activity and sedentary behaviour*. World Health Organization. [Pedoman WHO tentang aktivitas fisik](https://www.who.int/publications/i/item/9789240015128)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -25623,8 +25622,8 @@ timeline
 Di abad ke-21, yang ditandai dengan perkembangan ilmu pengetahuan dan teknologi yang pesat, kehidupan menjadi semakin kompleks. Tantangan global seperti perubahan iklim, krisis kesehatan, ketimpangan sosial, dan inovasi teknologi memerlukan solusi yang tidak bisa ditangani oleh satu disiplin ilmu saja. Inilah mengapa pembelajaran multidisiplin menjadi semakin relevan dan penting:
 
 1. **Menangani Masalah Kompleks Global:** Permasalahan di dunia nyata jarang bersifat monodisiplin. Perubahan iklim, misalnya, memerlukan pemahaman dari klimatologi, ekonomi, sosiologi, dan politik. Pendekatan multidisiplin memberikan kerangka yang efektif untuk menghadapi kompleksitas tantangan global dengan melibatkan berbagai bidang.
-2. **Membangun Pemahaman Holistik dan Mendalam:** Dengan melihat fenomena atau masalah dari berbagai sudut pandang, peserta didik dapat mengembangkan pemahaman yang lebih menyeluruh, holistik, serta mengintegrasikan pengetahuan dari berbagai sumber. Ini memungkinkan mereka untuk melihat hubungan antara berbagai bidang studi dan bagaimana mereka saling berinteraksi di dunia nyata.
-3. **Mendorong Inovasi dan Kreativitas:** Menggabungkan ide-ide dan pendekatan dari berbagai disiplin ilmu dapat menciptakan solusi yang baru dan lebih baik. Integrasi berbagai bidang keilmuan sering menghasilkan solusi yang lebih kreatif dan inovatif yang mungkin tidak muncul jika hanya menggunakan pendekatan tunggal.
+2. **Membangun Pemahaman Holistik dan Mendalam:** Dengan melihat fenomena atau masalah dari berbagai sudut pandang, peserta didik dapat mengembangkan pemahaman yang lebih menyeluruh, holistik, serta menggabungkan pengetahuan dari berbagai sumber. Ini memungkinkan mereka untuk melihat hubungan antara berbagai bidang studi dan bagaimana mereka saling berinteraksi di dunia nyata.
+3. **Mendorong Inovasi dan Kreativitas:** Menggabungkan ide-ide dan pendekatan dari berbagai disiplin ilmu dapat menciptakan solusi yang baru dan lebih baik. Penggabungan berbagai bidang keilmuan sering menghasilkan solusi yang lebih kreatif dan inovatif yang mungkin tidak muncul jika hanya menggunakan pendekatan tunggal.
 4. **Mengembangkan Keterampilan Abad ke-21:** Pembelajaran multidisiplin memfasilitasi pengembangan keterampilan berpikir kritis, analitis, dan kreatif pada peserta didik. Ini juga membantu mereka mengidentifikasi masalah, mengumpulkan data, merumuskan solusi, dan mempertimbangkan hasil secara multidisiplin.
 5. **Meningkatkan Adaptabilitas:** Perkembangan teknologi dan tren industri yang cepat menuntut kemampuan adaptasi. Pendidikan multidisiplin membantu individu mengembangkan kemampuan untuk belajar dan beradaptasi dengan hal-hal baru, karena mereka memiliki berbagai perspektif dan alat yang dapat diterapkan di banyak situasi.
 6. **Mempersiapkan untuk Dunia Kerja Modern:** Dunia kerja modern semakin dinamis dan kompleks, membutuhkan kompetensi yang melampaui satu disiplin ilmu. Kemampuan untuk berpikir lintas disiplin, beradaptasi dengan cepat, dan bekerja sama dalam tim yang beragam adalah aset berharga.
@@ -26081,7 +26080,7 @@ Sebagai contoh, seorang insinyur, perencana kota, dan sosiolog dapat duduk bersa
 Sumber daya digital lintas disiplin merujuk pada koleksi materi pembelajaran, data, dan informasi yang tersedia secara daring dan relevan untuk berbagai bidang studi. Kemudahan akses ini mempermudah kamu untuk menarik informasi dari berbagai domain pengetahuan.
 
 Kamu dapat memanfaatkan berbagai jenis sumber daya digital, seperti:
-- **MOOCs (*Massive Open Online Courses*):** Kursus daring dari universitas global seperti Coursera atau edX.
+- **MOOCs (*Massive Open Online Courses*):** Kursus daring dari universitas global, misalnya lewat Coursera atau edX.
 - **Jurnal Ilmiah & Basis Data Penelitian:** Google Scholar, Scopus, dan JSTOR.
 - **Digital Library (Perpustakaan Digital):** Koleksi buku dan arsip digital dari berbagai institusi.
 - **OER (*Open Educational Resources*):** Materi pembelajaran gratis seperti Khan Academy atau MIT OpenCourseWare.
@@ -26398,7 +26397,7 @@ Rampung pada tahun 2003, proyek ini menghasilkan data dalam jumlah besar yang me
 
 Upaya memerangi kanker menuntut kerja sama multidisiplin yang luas, yang memadukan keahlian onkologi, biologi molekuler, imunologi, patologi, farmakologi, ilmu perilaku, radiologi, hingga epidemiologi. Jaringan kerja sama global seperti *The Cancer Genome Atlas* (TCGA) dan *International Cancer Genome Consortium* (ICGC) menjadi wadah bertemunya para ilmuwan dari berbagai institusi di penjuru dunia.
 
-Integrasi keilmuan ini mempercepat inovasi dalam penanganan kanker. Hasilnya terlihat jelas pada metode diagnosis yang lebih dini dan akurat, perancangan terapi yang spesifik bagi tiap pasien, serta peningkatan angka harapan hidup pasien secara nyata.
+Integrasi keilmuan ini mempercepat inovasi dalam penanganan kanker. Hasilnya terlihat jelas pada metode diagnosis yang lebih dini dan akurat, perancangan terapi yang spesifik bagi tiap pasien, serta perbaikan hasil terapi bagi pasien secara nyata.
 
 ### 3. Pengembangan Produk Industri
 
@@ -26518,7 +26517,7 @@ Perubahan teknologi dan digitalisasi mengubah cara kita bekerja, berinteraksi, d
 
 #### 3.2 Keterampilan Multidisiplin sebagai Keunggulan Kompetitif
 
-Program belajar yang kontekstual dan terhubung dengan industri berperan penting dalam mencetak lulusan yang siap bersaing. Dunia kerja masa kini membutuhkan profesional yang memiliki satu keahlian mendalam (*T-shaped skills*), tetapi juga memahami bidang-bidang lain di sekitarnya.
+Program belajar yang kontekstual dan terhubung dengan industri berperan penting dalam mencetak lulusan yang siap bersaing. Dunia kerja masa kini membutuhkan profesional yang memiliki satu keahlian mendalam sekaligus memahami bidang-bidang lain di sekitarnya (*T-shaped skills*).
 
 > **Contoh Nyata:** Sebagai contoh, seorang praktisi IT yang paham dasar-dasar bisnis akan lebih tajam dalam merancang sistem yang laku di pasar. Begitu juga seorang insinyur sipil yang melek ekologi akan lebih piawai merancang infrastruktur ramah lingkungan.
 
@@ -26570,8 +26569,8 @@ Repko, A. F., & Szostak, R. (2020). *Interdisciplinary research: Process and the
 Spelt, E. J. H., Biemans, H. J. A., Tobi, H., Luning, P. A., & Mulder, M. (2009). Teaching and learning in interdisciplinary higher education: A systematic review. *Educational Psychology Review*, *21*(4), 365–378. [https://doi.org/10.1007/s10648-009-9113-z](https://doi.org/10.1007/s10648-009-9113-z)
 
 Trisdiono, H., Siswandari, S., Suryani, N., & Joyoatmojo, S. (2019). Multidisciplinary integrated project-based learning to improve critical thinking skills and collaboration. *International Journal of Learning, Teaching and Educational Research*, *18*(1), 16–30. [https://doi.org/10.26803/ijlter.18.1.2](https://doi.org/10.26803/ijlter.18.1.2)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -27434,7 +27433,7 @@ Sebelum kita masuk ke teknik, kita harus memahami perbedaan mendasar antara pend
 
 Salah satu alat utama dalam manajemen konflik adalah serangkaian pertanyaan terbuka yang mengajak siswa merefleksikan diri tanpa sibuk membela diri.
 
-**Untuk Pelaku (lima pertanyaan):**
+**Untuk Pelaku (versi ringkas, lima pertanyaan):**
 
 1. Apa yang terjadi? (Fokus pada kronologi, tanpa menggali alasan.)
 2. Apa yang kamu pikirkan saat kejadian itu?
@@ -27637,7 +27636,7 @@ Dalam manajemen kelas proaktif, **Monitoring dan Refleksi** adalah instrumen nav
 
 ## 1. Memahami "Iklim Kelas"
 
-Iklim kelas adalah kualitas sosial, emosional, dan fisik dari kehidupan di dalam kelas. Ukurannya adalah apakah siswa merasa aman, dihargai, dan tertantang untuk belajar, di samping apakah mereka "tenang".
+Iklim kelas adalah kualitas sosial, emosional, dan fisik dari kehidupan di dalam kelas. Ukurannya adalah apakah siswa merasa aman, dihargai, dan tertantang untuk belajar, tidak berhenti pada apakah mereka "tenang".
 
 > **Wawasan:** Iklim kelas yang positif bersifat "menular". Ketika sistem monitoring menunjukkan adanya retakan kecil dalam iklim tersebut, intervensi dini dapat mencegah "badai" perilaku di masa depan.
 
@@ -27652,7 +27651,7 @@ Kamu dapat menggunakan skala 1-5 ($1 = \text{Sangat Jarang}$, $5 = \text{Sangat 
 1. **Rasio Interaksi Positif:** Apakah saya memberikan setidaknya 4 pujian untuk setiap 1 koreksi perilaku?
 2. **Kepatuhan Prosedur:** Apakah saya memulai dan mengakhiri pelajaran tepat waktu sesuai rutinitas yang disepakati?
 3. **Withitness (Kewaspadaan):** Seberapa sering saya menyadari gangguan kecil sebelum menjadi besar?
-4. **Respons Emosional:** Apakah saya tetap tenang saat menghadapi tantangan perilaku hari ini?
+4. **Respons Emosional:** Apakah saya tetap tenang saat menghadapi tantangan perilaku minggu ini?
 
 **Tabel Sederhana Refleksi Mingguan:**
 
@@ -27759,8 +27758,8 @@ Berikut adalah daftar literatur ilmiah, buku teks utama, dan artikel jurnal bere
 * Oliver, R. M., Wehby, J. H., & Reschly, D. J. (2011). Teacher classroom management practices: Effects on disruptive or aggressive student behavior. *Campbell Systematic Reviews*, 7(1), 1–55. [https://doi.org/10.4073/csr.2011.4](https://doi.org/10.4073/csr.2011.4)
 * Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R. (2008). Learning styles: Concepts and evidence. *Psychological Science in the Public Interest*, 9(3), 105-119. [https://doi.org/10.1111/j.1539-6053.2009.01038.x](https://doi.org/10.1111/j.1539-6053.2009.01038.x)
 * Simonsen, B., Fairbanks, S., Briesch, A., Myers, D., & Sugai, G. (2008). Evidence-based practices in classroom management: Considerations for research to practice. *Education and Treatment of Children*, 31(3), 351–380. [https://doi.org/10.1353/etc.0.0007](https://doi.org/10.1353/etc.0.0007)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -27923,7 +27922,7 @@ Doktrin eksistensi mendahului esensi menempatkan manusia sebagai arsitek tunggal
 
 ## Hakikat Kehendak Bebas
 
-Kehendak bebas dalam eksistensialisme merupakan kapasitas radikal subjek untuk menentukan tindakan di tengah ketidakpastian realitas. Subjek melakukannya tanpa paksaan determinisme. Kehendak bebas adalah kondisi eksistensial niscaya yang menempatkan manusia sebagai agen otonom yang memegang kendali penuh atas trayektori kehidupannya.
+Kehendak bebas dalam eksistensialisme merupakan kapasitas radikal subjek untuk menentukan tindakan di tengah ketidakpastian realitas. Subjek melakukannya tanpa paksaan determinisme. Kehendak bebas adalah kondisi eksistensial niscaya yang menempatkan manusia sebagai agen otonom yang memegang kendali atas cara ia merespons situasinya.
 
 ### 1. Kehendak Bebas Menghadapi Tiga Determinisme
 
@@ -28083,7 +28082,7 @@ Dalam tradisi filsafat eksistensial, khususnya melalui pemikiran Søren Kierkega
 
 #### Pusing di Tepi Jurang
 
-Kierkegaard mengilustrasikan kecemasan melalui pengalaman seseorang yang berdiri di bibir jurang curam. Dalam pembacaan eksistensialis, sensasi pusing yang dialami lahir dari kesadaran eksistensial bahwa tidak ada rintangan fisik apa pun yang mencegah dirinya untuk melompat selain keputusan kehendaknya sendiri. Ketakutan objektif akan tergelincir karena gravitasi hanya sebagian dari rasa itu.
+Kierkegaard mengilustrasikan kecemasan melalui pengalaman seseorang yang berdiri di bibir jurang curam. Dalam pembacaan Sartre di *L''Être et le néant*, sensasi pusing yang dialami lahir dari kesadaran eksistensial bahwa tidak ada rintangan fisik apa pun yang mencegah dirinya untuk melompat selain keputusan kehendaknya sendiri. Ketakutan objektif akan tergelincir karena gravitasi hanya sebagian dari rasa itu.
 
 ### 2. Tanggung Jawab Radikal sebagai Sumber Kecemasan
 
@@ -28167,7 +28166,7 @@ Bagi Sartre, manusia adalah apa yang ia kehendaki setelah ia ada. Bayangan tenta
 
 ### 2. Konsepsi *Mauvaise Foi* (Iktikad Buruk)
 
-Kebalikan dari otentisitas adalah iktikad buruk (*mauvaise foi* / *bad faith*), yakni kondisi penipuan diri (*self-deception*) ketika kesadaran berpura-pura tidak memiliki pilihan demi menghindari beban kecemasan (*Angst*) yang inheren dalam kebebasan.
+Kebalikan dari otentisitas adalah iktikad buruk (*mauvaise foi* / *bad faith*), yakni kondisi penipuan diri (*self-deception*) ketika kesadaran berpura-pura tidak memiliki pilihan demi menghindari beban kecemasan (*angoisse*) yang inheren dalam kebebasan.
 
 Ketiadaan fondasi metafisik absolut kerap memicu disorientasi eksistensial. Sebagai mekanisme pertahanan psikologis, individu kerap mengadopsi narasi bahwa tindakannya sepenuhnya didikte oleh determinisme situasi atau keharusan peran sosial.
 
@@ -28446,7 +28445,7 @@ Keberadaan manusia dapat dianalogikan dengan mendirikan struktur di tepi pantai 
 Penciptaan makna adalah praksis keterlibatan aktif (*engagement*). Formulasi pembentukan proyek eksistensial bertumpu pada tiga tahapan konseptual:
 
 #### a. Audit Nilai Otentik
-Mendekonstruksi tujuan-tujuan palsu (*mauvaise foi*) yang diadopsi dari konformitas sosial, ekspektasi keluarga, atau hegemoni budaya populer.
+Mendekonstruksi tujuan-tujuan yang diadopsi dari konformitas sosial, ekspektasi keluarga, atau hegemoni budaya populer, yang kerap menjadi bentuk iktikad buruk (*mauvaise foi*).
 
 #### b. Pemodelan Logika Pembentukan Makna
 Secara teoretis, artikulasi kebermaknaan hidup merupakan fungsi dari integrasi nilai otonom dan realisasi praksis yang dipadukan dengan penerimaan atas kontingensi realitas:
@@ -28549,7 +28548,7 @@ Eksistensialisme hadir sebagai filsafat pembebasan yang mengonversi disorientasi
 
 - **Eksistensi Mendahului Esensi (*Jean-Paul Sartre*):** Manusia tidak dibekali cetak biru kodrati bawaan; identitas dan makna hidup dibentuk secara berkelanjutan melalui kumulasi tindakan nyata.
 - **Pemberontakan terhadap Absurditas (*Albert Camus*):** Ketiadaan makna objektif dari alam semesta direspons dengan afirmasi hidup dan perlawanan sadar, tanpa menyerah pada keputusasaan bunuh diri.
-- **Penaklukan Diri dan Transvaluasi Nilai (*Friedrich Nietzsche*):** Keberanian untuk membongkar moralitas konvensional yang melemahkan daya hidup menuju penciptaan nilai-nilai baru yang mengafirmasi eksistensi (*Amor Fati*).
+- **Penaklukan Diri dan Transvaluasi Nilai (*Friedrich Nietzsche*):** Keberanian untuk membongkar moralitas konvensional yang melemahkan daya hidup menuju penciptaan nilai-nilai baru yang mengafirmasi eksistensi.
 - **Kecemasan sebagai Kompas Kebebasan (*Søren Kierkegaard*):** Pengakuan bahwa kecemasan eksistensial (*Angst*) adalah bukti ontologis atas luasnya ruang kemungkinan yang terbuka bagi kehendak bebas.
 
 ### 2. Empat Gagasan dan Tokohnya
@@ -28668,8 +28667,8 @@ Flynn, T. (2013). Jean-Paul Sartre. Dalam E. N. Zalta (Ed.), *[Stanford Encyclop
 McDonald, W. (2017). Søren Kierkegaard. Dalam E. N. Zalta (Ed.), *[Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/kierkegaard/)* (Edisi Musim Dingin 2017). Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/entries/kierkegaard/
 
 O''Connor, T., & Franklin, C. (2021). Free Will. Dalam E. N. Zalta (Ed.), *[Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/freewill/)* (Edisi Musim Panas 2021). Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/entries/freewill/',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -28911,7 +28910,7 @@ Bentuk ini memungkinkan kita memodelkan konsep waktu dan informasi:
 
 ### Analogi Pohon Keputusan
 
-> Bayangkan kamu sedang mendaki gunung yang memiliki banyak persimpangan jalan. Setiap papan penunjuk jalan adalah "Simpul Keputusan", dan setiap jalan yang kamu ambil adalah "Cabang". Di puncak gunung, ada harta karun dengan nilai berbeda-beda, itulah "Payoff".
+> Bayangkan kamu sedang mendaki gunung yang memiliki banyak persimpangan jalan. Setiap papan penunjuk jalan adalah "Simpul Keputusan", dan setiap jalan yang kamu ambil adalah "Cabang". Di setiap ujung jalan, ada harta karun dengan nilai berbeda-beda, itulah "Payoff".
 
 ## 3. Kapan Menggunakan Matriks vs. Pohon?
 
@@ -28996,7 +28995,7 @@ $$
 u_i(s_i^*, s_{-i}) \geq u_i(s_i, s_{-i})
 $$
 
-*Contoh berikut tidak termasuk dominasi lemah. Dalam dunia investasi, jika ada instrumen yang memberikan bunga 5% dengan risiko nol, dan instrumen lain memberikan bunga 5% tapi dengan risiko tinggi, mana yang akan kamu pilih? Kedua instrumen memberi hasil yang sama, jadi tidak ada yang lebih baik dari yang lain.*
+*Contoh berikut termasuk dominasi lemah. Dalam dunia investasi, jika ada instrumen yang memberikan bunga 5% dengan risiko nol, dan instrumen lain memberikan bunga 5% tapi dengan risiko tinggi, mana yang akan kamu pilih? Instrumen bebas risiko memberi bunga yang sama dengan risiko yang lebih kecil, jadi ia mendominasi secara lemah instrumen berisiko.*
 
 ### 3. Strategi yang Didominasi (Dominated Strategies)
 
@@ -29462,7 +29461,7 @@ Bayangkan tim IT yang harus melindungi peladen (*server*) dari serangan. Jika me
 
 Dalam tenis, jika seorang pemain selalu melakukan servis *wide* (melebar) saat poin kritis, lawan akan bersiap di posisi tersebut.
 
-- **Fakta Menarik:** Penelitian terhadap data servis tenis profesional menunjukkan bahwa pemain papan atas dunia memiliki distribusi servis yang mendekati Ekuilibrium Nash strategi campuran, sehingga servis mereka hampir tidak mungkin diprediksi secara statistik.
+- **Fakta Menarik:** Penelitian terhadap data servis tenis profesional menunjukkan bahwa pemain papan atas dunia memiliki distribusi servis yang mendekati Ekuilibrium Nash strategi campuran, sehingga servis mereka sulit diprediksi secara statistik.
 
 #### C. Penegakan Hukum
 
@@ -30225,8 +30224,8 @@ Berikut adalah daftar referensi dan karya ilmiah utama yang dapat kamu pelajari 
 13. **Selten, R.** (1965). [*Spieltheoretische Behandlung eines Oligopolmodells mit Nachfrageträgheit*](https://www.jstor.org/stable/40748834). *Zeitschrift für die gesamte Staatswissenschaft*, 121(2), 301-324.
 14. **Shapley, L. S.** (1953). [*A Value for N-Person Games*](https://doi.org/10.1515/9781400881970-018). In H. W. Kuhn & A. W. Tucker (Eds.), *Contributions to the Theory of Games* (Vol. 2, pp. 307-317). Princeton: Princeton University Press.
 15. **von Neumann, J., & Morgenstern, O.** (1944). [*Theory of Games and Economic Behavior*](https://press.princeton.edu/books/paperback/9780691130293/theory-of-games-and-economic-behavior). Princeton: Princeton University Press.',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -30372,7 +30371,7 @@ Salah satu paradoks QLC adalah merasa kesepian di tengah dunia yang serba terhub
 
 ### Maya Sang Akuntan yang Merasa Tertinggal
 
-**Kisah Maya (26 tahun):** Maya adalah seorang akuntan di perusahaan ternama. Secara objektif, hidupnya sukses. Namun, setiap hari Minggu sore, Maya merasakan sesak di dada (kecemasan). Ia merasa terjebak dalam angka-angka yang menurutnya tidak membantu siapa pun (hilangnya motivasi).
+**Kisah Maya (26 tahun):** Maya adalah seorang akuntan di perusahaan ternama. Secara objektif, hidupnya sukses. Namun, setiap hari Minggu sore, Maya merasakan sesak di dada (kecemasan). Ia merasa terjebak (perasaan terjebak) dalam angka-angka yang menurutnya tidak membantu siapa pun (hilangnya motivasi).
 
 Lama-kelamaan, Maya mulai mematikan notifikasi WhatsApp dan jarang berkumpul dengan teman-teman SMA-nya karena ia merasa "tertinggal" dibandingkan temannya yang sudah memulai bisnis sendiri (isolasi sosial). Semua itu gejala klasik *Quarter-Life Crisis*. Maya tidak malas.
 
@@ -30456,7 +30455,7 @@ Pertanyaan "Kapan nikah?" kini telah bergeser dari basa-basi biasa menjadi beban
 **Analisis Penyebab:**
 
 - **Ekspektasi Sosial:** Budi merasa harus selalu "terbaik" karena label lulusan terbaik.
-- **Transisi Kerja:** Budi kaget karena kerja kerasnya di kantor tidak langsung membuahkan pujian seperti saat di kampus.
+- **Transisi Kerja:** Budi merasa pekerjaannya tidak bermakna setelah kehilangan struktur yang jelas seperti saat di kampus.
 - **Hubungan:** Budi merasa terisolasi karena kehilangan struktur dukungan sosial dari lingkungan kampusnya.
 
 ## Refleksi Diri
@@ -30554,7 +30553,7 @@ Kamu memiliki tiga tawaran pekerjaan atau pilihan hidup, dan kamu merasa lumpuh 
 
 ### Memutuskan Saat Emosi Sedang Tinggi
 
-Coba bayangkan cara otakmu menimbang pilihan sebagai sebuah percabangan. Selama PFC belum matang sepenuhnya, yaitu sampai sekitar pertengahan 20-an, amygdala sedang mendominasi dan emosi terasa sangat tinggi. Dalam kondisi ini, gunakan bantuan dari luar, seperti berdiskusi dengan mentor atau menulis jurnal (*journaling*), sebelum memutuskan. Kalau PFC sudah lebih matang, analisis logis tentang dampak jangka panjang dari tiap pilihan bisa berjalan lebih stabil. Jadi, jangan membuat keputusan permanen saat kendali PFC-mu sedang lemah atau emosimu sedang tinggi.
+Coba bayangkan cara otakmu menimbang pilihan sebagai sebuah percabangan. Selama PFC belum matang sepenuhnya, yaitu sampai sekitar pertengahan 20-an, amygdala lebih mudah mendominasi dan emosi bisa terasa sangat tinggi. Saat emosimu sedang tinggi seperti itu, gunakan bantuan dari luar, seperti berdiskusi dengan mentor atau menulis jurnal (*journaling*), sebelum memutuskan. Kalau PFC sudah lebih matang, analisis logis tentang dampak jangka panjang dari tiap pilihan bisa berjalan lebih stabil. Jadi, jangan membuat keputusan permanen saat kendali PFC-mu sedang lemah atau emosimu sedang tinggi.
 
 Kedua jalan menuju keputusan itu tampak seperti ini.
 
@@ -30812,7 +30811,7 @@ Tidak semua utang itu buruk, namun dalam *Quarter-Life Crisis*, banyak yang terj
 - **Paylater & Pinjol (Pinjaman Online):** Kemudahan akses membuat banyak individu terjebak dalam bunga majemuk yang memberatkan.
 	- *Rumus Bunga Majemuk:* $A = P(1 + r)^n$
 		- Artinya, jika kamu menunda pembayaran, utangmu tumbuh secara eksponensial.
-- **Studi Kasus Singkat:** Rina (24 tahun) menggunakan fitur *Paylater* untuk membeli ponsel baru seharga Rp10.000.000 dengan bunga 3% per bulan. Jika ia hanya membayar minimum, dalam satu tahun ia bisa membayar hampir 1,5 kali lipat dari harga asli. Tekanan untuk melunasi ini sering kali memicu kecemasan setiap kali notifikasi jatuh tempo muncul.
+- **Studi Kasus Singkat:** Rina (24 tahun) menggunakan fitur *Paylater* untuk membeli ponsel baru seharga Rp10.000.000 dengan bunga 3% per bulan. Jika ia terus menunda pelunasan, dalam satu tahun utangnya bisa membengkak hingga hampir 1,5 kali lipat dari harga asli. Tekanan untuk melunasi ini sering kali memicu kecemasan setiap kali notifikasi jatuh tempo muncul.
 
 ## 3. "Money Anxiety" dan Ketidakpastian Global
 
@@ -30908,7 +30907,7 @@ Krisis identitas terjadi ketika ada jarak yang lebar antara **Identitas Proyeksi
 
 Secara matematis sederhana, kita bisa melihat ketegangan ini dalam rumus $\text{Kepuasan Hidup} = \frac{\text{Aksi Nyata}}{\text{Ekspektasi Sosial}}$
 
-Jika pembaginya (ekspektasi sosial) terlalu besar, maka nilai kepuasan hidupmu akan mendekati nol, seberapa besar pun aksi nyata yang kamu lakukan.
+Jika pembaginya (ekspektasi sosial) terlalu besar, maka nilai kepuasan hidupmu akan mengecil dan bisa mendekati nol, kecuali aksi nyatamu sama besarnya.
 
 #### Komponen Pembentuk Identitas
 
@@ -31083,7 +31082,7 @@ Pernahkah kamu memperhatikan sebuah bola tenis dan sebuah telur yang dijatuhkan 
 
 Dalam menghadapi **Quarter-Life Crisis**, kita sering kali merasa seperti telur, rapuh dan mudah retak di bawah tekanan ekspektasi dan ketidakpastian. Namun, kapasitas mental manusia sebenarnya dirancang untuk menjadi seperti bola tenis. Inilah yang kita sebut sebagai **Resiliensi**.
 
-Resiliensi adalah kemampuan untuk beradaptasi, pulih, dan tumbuh lebih kuat setelah mengalami kegagalan, kesulitan, atau stres yang berat. Cakupannya lebih luas daripada sikap "tahan banting" atau menahan beban tanpa mengeluh.
+Resiliensi adalah kemampuan untuk beradaptasi dan pulih setelah mengalami kegagalan, kesulitan, atau stres yang berat. Cakupannya lebih luas daripada sikap "tahan banting" atau menahan beban tanpa mengeluh.
 
 ### 1. Apa yang Membentuk Resiliensi
 
@@ -31093,7 +31092,7 @@ $$
 \text{Resiliensi} = \frac{\text{Pola Pikir Adaptif} + \text{Dukungan Sosial}}{\text{Tingkat Tekanan}}
 $$
 
-Meskipun kita tidak selalu bisa mengendalikan "Tingkat Tekanan", kita punya kendali penuh untuk memperkuat pembilang (Pola Pikir dan Dukungan) agar resiliensi terjaga.
+Meskipun kita tidak selalu bisa mengendalikan "Tingkat Tekanan", kita punya ruang yang cukup besar untuk memperkuat pembilang (Pola Pikir dan Dukungan) agar resiliensi terjaga.
 
 #### Tiga Jenis Resiliensi
 
@@ -31375,8 +31374,8 @@ Daftar pustaka di bawah ini mencakup berbagai literatur ilmiah, buku akademik, d
 *   Robinson, O. C., Wright, G. R. T., & Smith, J. A. (2013). The Holistic Phase Model of Early Adult Crisis. *Journal of Adult Development*, *20*(1), 27–37. [https://doi.org/10.1007/s10804-013-9161-1](https://doi.org/10.1007/s10804-013-9161-1)
 *   Taleb, N. N. (2012). *Antifragile: Things that gain from disorder*. Random House. [https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/](https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/)
 *   Valentino, K., & Hendrawan, D. (2025). Tinjauan sistematis: Gambaran quarter-life crisis, dampak, serta faktor-faktor yang memengaruhinya. *Buletin Psikologi*, *33*(1). [https://doi.org/10.22146/buletinpsikologi.98848](https://doi.org/10.22146/buletinpsikologi.98848)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -31711,7 +31710,7 @@ Meski sering dianggap sama, menabung dan berinvestasi memiliki cara kerja, tingk
 Ini adalah tindakan menyisihkan uang ke tempat yang aman dan mudah diakses seperti rekening bank. Fokus utamanya mengamankan dana untuk kebutuhan mendesak atau jangka pendek. Risikonya rendah. Kelemahannya, imbal hasilnya juga kecil sehingga uang tabungan sering kali kalah oleh laju inflasi.
 
 **Berinvestasi (Investing)**
-Menempatkan uang pada aset tertentu dengan harapan nilainya bertambah di masa depan. Berbeda dari tabungan, investasi selalu membawa risiko fluktuasi nilai aset. Namun, potensi keuntungannya lebih besar dan mampu mengungguli inflasi.
+Menempatkan uang pada aset tertentu dengan harapan nilainya bertambah di masa depan. Berbeda dari tabungan, investasi umumnya membawa risiko fluktuasi nilai aset. Namun, potensi keuntungannya lebih besar dan mampu mengungguli inflasi.
 
 | Fitur | Menabung | Berinvestasi |
 | --- | --- | --- |
@@ -32006,7 +32005,7 @@ Sebaliknya, kalau riwayat kamu ada di kategori buruk:
 
 ## Penentu Tinggi Rendahnya Skor
 
-SLIK sendiri hanya mencatat status kolektibilitas. Model penilaian skor yang umum dipakai biasanya menimbang beberapa elemen berikut:
+SLIK sendiri mencatat status kolektibilitas. Model penilaian skor yang umum dipakai biasanya menimbang beberapa elemen berikut:
 - **Catatan Pembayaran:** Selalu bayar tepat waktu menunjukkan karakter yang bertanggung jawab. Telat bayar akan langsung memangkas poin.
 - **Rasio Pemakaian:** Seberapa banyak saldo yang dipakai dibanding total plafon yang ada. Sering memakai limit sampai mentok bisa dinilai sebagai kebiasaan terlalu mengandalkan utang.
 - **Umur Riwayat:** Makin lama kamu punya akun kredit yang aktif dan sehat, makin gampang bank membaca konsistensi pembayaranmu.
@@ -32429,7 +32428,7 @@ Berikut beberapa contoh nyata cara merancang target SMART.
 "Saya ingin menyiapkan Rp200.000.000 untuk uang pangkal kuliah anak 15 tahun lagi. Saya akan investasi rutin Rp1.000.000 per bulan di instrumen berpotensi imbal hasil 8%."
 
 **3. Liburan ke Luar Negeri**
-"Saya butuh Rp25.000.000 untuk liburan ke Jepang pada Oktober 2027. Saya akan menabung Rp1.000.000 tiap bulan mulai dari sekarang selama 25 bulan."
+"Saya butuh Rp25.000.000 untuk liburan ke Jepang pada Oktober 2027. Saya akan menabung Rp1.000.000 tiap bulan selama 25 bulan."
 
 Memulai kebiasaan menabung memang tidak mudah. Lewat perencanaan detail ini, kamu punya rencana yang jelas untuk sampai ke tujuan.
 
@@ -32662,8 +32661,8 @@ Daftar ini menghimpun sumber resmi dan bacaan lanjutan seputar gagasan, aturan, 
 - Otoritas Jasa Keuangan. (2026). *OJK dan Bareskrim Polri sepakat perkuat kolaborasi penanganan pengaduan pada Indonesia Anti-Scam Centre* [Siaran pers]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-Bareskrim-Polri-Sepakat-Perkuat-Kolaborasi-Penanganan-Pengaduan-Pada-Indonesia-Anti-Scam-Centre.aspx)
 - Otoritas Jasa Keuangan. (2026). *Stabilitas sektor jasa keuangan terjaga di tengah meningkatnya tekanan perekonomian global* [Siaran pers RDK September 2026]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-September-2026.aspx)
 - Otoritas Jasa Keuangan, & Badan Pusat Statistik. (2025). *Indeks literasi dan inklusi keuangan masyarakat meningkat, OJK dan BPS umumkan hasil Survei Nasional Literasi dan Inklusi Keuangan (SNLIK) tahun 2025* [Siaran pers]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-BPS-Umumkan-Hasil-Survei-Nasional-Literasi-Dan-Inklusi-Keuangan-SNLIK-Tahun-2025.aspx)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -32697,7 +32696,7 @@ Bahasa puisi Yunani masih menyimpan kata ketiga, βροτός (*brotos*), yang b
 
 ### Socrates Menebak Asal Nama
 
-Rasa penasaran semacam ini ternyata sudah tua. Dalam dialog *Cratylus* karya Plato, pada bagian 399c, Socrates mencoba menjelaskan nama *anthrōpos*. Binatang lain, katanya, melihat sesuatu tanpa memeriksanya dan tanpa menengadah untuk menimbangnya. Manusia lain lagi. Setelah melihat, ia menengadah dan merenungkan apa yang telah dilihatnya. Socrates lalu merangkum gagasan itu dalam frasa *anathrei ha opōpe*, kira-kira "ia menimbang apa yang telah dilihatnya", dan menganggap nama *anthrōpos* terbentuk dari sana.
+Rasa penasaran semacam ini ternyata sudah tua. Dalam dialog *Cratylus* karya Plato, pada bagian 399c, Socrates mencoba menjelaskan nama *anthrōpos*. Binatang lain, katanya, melihat sesuatu tanpa memeriksanya dan tanpa menengadah untuk menimbangnya. Manusia lain lagi. Setelah melihat, ia menengadah dan merenungkan apa yang telah dilihatnya. Socrates lalu merangkum gagasan itu dalam frasa *anathrōn ha opōpe*, kira-kira "ia menimbang apa yang telah dilihatnya", dan menganggap nama *anthrōpos* terbentuk dari sana.
 
 Permainan katanya bertumpu pada dua unsur saja. Unsur pertama berarti menengadah dan menimbang, unsur kedua berarti telah melihat.
 
@@ -33179,7 +33178,7 @@ Pertanyaan pokoknya terdengar ringkas, yaitu apa yang tersimpan di balik sebuah 
 
 ### Empat Asal Nama Keluarga
 
-Nama keluarga belum lazim di Eropa sebelum Abad Pertengahan. Asal nama belakang bisa dipetakan ke dalam empat golongan, dan ilmu tentang sejarah dan asal-usul nama orang disebut onomastika.
+Nama keluarga belum lazim di Eropa sebelum Abad Pertengahan. Asal nama belakang bisa dipetakan ke dalam empat golongan, dan ilmu tentang sejarah dan asal-usul nama diri, termasuk nama orang, disebut onomastika.
 
 Sumber pertama adalah pekerjaan, seperti pada Miller, Smith, dan Taylor. Kata *smith* dalam bahasa Inggris berarti perajin logam, turunan dari bahasa Inggris Kuno *smiþ*. Baker menunjuk tukang roti, atau pemilik oven bersama.
 
@@ -33315,7 +33314,7 @@ Sajak dalam film *The Wolf Man* (1941) ditulis oleh penulis skenario Curt Siodma
 
 Makna kedua likantropi membawa kita keluar dari dongeng. Bagi penonton film, berubah menjadi serigala adalah tontonan yang selesai saat lampu bioskop menyala. Bagi sebagian kecil orang, perubahan itu terasa sedang terjadi pada tubuhnya sendiri.
 
-Likantropi klinis adalah delusi langka, yaitu keyakinan bahwa diri sedang berubah menjadi hewan. Tinjauan sistematis Guessoum dan rekan-rekannya (2021) mengumpulkan 43 kasus, dengan hewan berupa serigala atau anjing. Kasus-kasus itu berkaitan dengan skizofrenia, depresi psikotik, gangguan bipolar, dan psikosis lain, dan obat antipsikotik mungkin membantu. Di titik ini likantropi berpindah dari cerita seram ke ruang periksa psikiater. Kalau suatu hari kamu menemukan istilah ini dalam tulisan kedokteran, makna kedua inilah yang dimaksud.
+Likantropi klinis adalah delusi langka, yaitu keyakinan bahwa diri sedang berubah menjadi hewan. Tinjauan sistematis Guessoum dan rekan-rekannya (2021) mengumpulkan 43 kasus, dengan hewan antara lain serigala atau anjing. Kasus-kasus itu berkaitan dengan skizofrenia, depresi psikotik, gangguan bipolar, dan psikosis lain, dan obat antipsikotik mungkin membantu. Di titik ini likantropi berpindah dari cerita seram ke ruang periksa psikiater. Kalau suatu hari kamu menemukan istilah ini dalam tulisan kedokteran, makna kedua inilah yang dimaksud.
 
 ### Key Takeaways
 
@@ -33598,8 +33597,8 @@ Wilke, C. (2020). *Microplastics are showing up in places as remote as Mount Eve
 Windhager, S., Slice, D. E., Schaefer, K., Oberzaucher, E., Thorstensen, T., & Grammer, K. (2008). Face to face: The perception of automotive designs. *Human Nature, 19*(4), 331-346. [https://link.springer.com/article/10.1007/s12110-008-9047-z](https://link.springer.com/article/10.1007/s12110-008-9047-z)
 
 World Health Organization Regional Office for Africa. (t.t.). *Encouraging safe and dignified burial of people who have died from Ebola*. World Health Organization. [https://www.afro.who.int/countries/democratic-republic-of-congo/multimedia/encouraging-safe-and-dignified-burial-people-who-have-died-ebola](https://www.afro.who.int/countries/democratic-republic-of-congo/multimedia/encouraging-safe-and-dignified-burial-people-who-have-died-ebola)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -33738,7 +33737,7 @@ Mihaly secara resmi menggunakan istilah ini untuk menggambarkan kondisi mental k
 
 Dari sejarah risetnya, Mihaly merumuskan bahwa *Flow* adalah **Pengalaman Optimal**. Pengalaman ini menuntut keterlibatan aktif, dan karena itu berbeda dari relaksasi seperti menonton TV atau berjemur di pantai.
 
-Dalam catatan risetnya, ia sering menggambarkan hubungan antara tantangan dan keterampilan. Meskipun grafik formalnya akan dibahas di bagian lain, sejarah mencatat bahwa Mihaly menemukan "titik manis" ini melalui observasi terhadap berbagai kelompok, mulai dari seniman hingga atlet:
+Dalam catatan risetnya, ia sering menggambarkan hubungan antara tantangan dan keterampilan. Meskipun grafik formalnya akan dibahas di bagian lain, Mihaly menemukan "titik manis" ini melalui observasi terhadap berbagai kelompok, mulai dari seniman hingga atlet. Rumus berikut hanyalah ilustrasi sederhana:
 
 <div>
 $$
@@ -33898,7 +33897,7 @@ Dampaknya ada tiga.
 
 ## 2\. Lima Neurotransmiter Utama
 
-Menurut Steven Kotler, seorang pakar flow, kondisi flow ditandai oleh pelepasan lima bahan kimia "pembangkit gairah" secara bersamaan. Ia menyebutnya sebagai **The Performance Cocktail**.
+Menurut Steven Kotler, seorang pakar flow, kondisi flow ditandai oleh pelepasan lima bahan kimia "pembangkit gairah". Ia menyebutnya sebagai **The Performance Cocktail**.
 
 | Neurotransmiter | Peran dalam Flow | Efek yang Dirasakan |
 | --- | --- | --- |
@@ -34041,7 +34040,7 @@ Mari kita lihat bagaimana seorang Software Engineer menggunakan pemicu ini untuk
 
 - **Risiko Tinggi:** Setiap menit bug ada, perusahaan kehilangan uang (Memicu adrenalin/fokus).
 - **Tujuan Jelas:** "Temukan fungsi yang gagal dan perbaiki logika validasi datanya."
-- **Umpan Balik Segera:** Insinyur tersebut menulis *unit test*. Setiap kali dia mengubah kode, dia menjalankan tes dan melihat hasil "Merah" (Gagal) atau "Hijau" (Berhasil). Misalnya, aturan validasinya menolak pembayaran bernilai nol atau negatif, dan tesnya memeriksa dua kasus, yaitu pembayaran bernilai positif harus diterima dan pembayaran bernilai negatif harus ditolak.
+- **Umpan Balik Segera:** Insinyur tersebut menulis *unit test*. Setiap kali dia mengubah kode, dia menjalankan tes dan melihat hasil "Merah" (Gagal) atau "Hijau" (Berhasil). Misalnya, aturan validasinya menolak pembayaran bernilai nol atau negatif, dan tesnya memeriksa tiga kasus, yaitu pembayaran bernilai positif harus diterima, sedangkan pembayaran bernilai nol dan negatif harus ditolak.
 
 ## Membuat "Ritual Pemicu"
 
@@ -34102,11 +34101,11 @@ Terjadi ketika $\text{Keterampilan} > \text{Tantangan}$. Bayangkan seorang ahli 
 
 ### C. Saluran Alir (Flow Channel)
 
-Terjadi ketika $\text{Tantangan} \approx \text{Keterampilan}$. Tugas tersebut cukup sulit untuk membuat kamu tetap waspada dan fokus, tetapi cukup bisa dilakukan sehingga kamu merasa memiliki kendali.
+Terjadi ketika $\text{Tantangan} \approx \text{Keterampilan}$, dan keduanya cukup tinggi. Tugas tersebut cukup sulit untuk membuat kamu tetap waspada dan fokus, tetapi cukup bisa dilakukan sehingga kamu merasa memiliki kendali.
 
 ## 3\. Delapan Spektrum Pengalaman (The Experience Fluctuation Model)
 
-Seiring berkembangnya riset, Csikszentmihalyi memperhalus model ini menjadi 8 kondisi emosional yang lebih spesifik:
+Seiring berkembangnya riset, model ini diperhalus menjadi 8 kondisi emosional yang lebih spesifik:
 
 | Kondisi | Tantangan | Keterampilan | Deskripsi |
 | --- | --- | --- | --- |
@@ -34279,7 +34278,7 @@ Otak secara insting akan mengalihkan perhatian ke stimulus baru tersebut. Waktu 
 
 > **Pesan Penting:** Dalam wawancara dengan Gallup pada 2006, peneliti Gloria Mark menyebut pekerjaan yang terputus rata-rata baru dilanjutkan **23 menit 15 detik** kemudian, biasanya setelah sekitar dua tugas lain dikerjakan lebih dulu.
 
-Jika kita asumsikan $T$ adalah waktu yang dibutuhkan untuk mencapai *flow* dan $d$ adalah frekuensi gangguan, maka probabilitas masuk ke kondisi *flow* ($\text{P}\_f$) dapat digambarkan secara konseptual sebagai:
+Jika kita asumsikan $d$ adalah frekuensi gangguan, maka probabilitas masuk ke kondisi *flow* ($\text{P}\_f$) dapat digambarkan secara konseptual sebagai:
 
 <div>
 $$
@@ -34636,7 +34635,7 @@ Penggunaan **tDCS (transcranial Direct Current Stimulation)** atau **tACS (trans
 
 ### C. Wearables dan Biometrik Terintegrasi
 
-Di masa depan, jam tangan pintar atau cincin pintar akan memantau **Heart Rate Variability (HRV)** selain menghitung langkah kaki.
+Jam tangan pintar kini sudah memantau **Heart Rate Variability (HRV)** selain menghitung langkah kaki.
 
 - **Aplikasi:** Saat HRV kamu menunjukkan tingkat stres tertentu yang menghalangi *flow*, lampu ruangan atau musik di sekitar kamu akan berubah secara otomatis untuk menurunkan tingkat kecemasan (anxiety) dan membawa kamu kembali ke *Flow Channel*.
 
@@ -34646,7 +34645,7 @@ Industri game adalah pelopor dalam penerapan teori *flow*. Namun, masa depannya 
 
 Pernahkah kamu merasa sebuah game tiba-tiba menjadi terlalu sulit atau justru terlalu membosankan? Riset masa depan berfokus pada algoritma **Dynamic Difficulty Adjustment (DDA)** yang didukung oleh AI.
 
-- **Skenario:** Jika AI mendeteksi kamu mulai sering melakukan kesalahan (indikasi *Anxiety*), ia akan mengubah tata letak level secara *procedural* agar sesuai dengan gaya bermain kamu.
+- **Skenario:** Jika AI mendeteksi kamu mulai sering melakukan kesalahan (indikasi *Anxiety*), ia akan mengubah tata letak level secara *procedural* agar tantangan kembali seimbang dengan keterampilan kamu.
 - **Real-world Application:** Game seperti *Left 4 Dead* telah menggunakan "AI Director", tetapi masa depan akan melibatkan pengenalan emosi melalui kamera wajah atau sensor detak jantung pemain untuk memastikan pemain tetap berada dalam keseimbangan matematis:
    $$\frac{\text{Tantangan}}{\text{Keterampilan}} \approx 1$$
 
@@ -34774,8 +34773,8 @@ Liu, C., Agrawal, P., Sarkar, N., & Chen, S. (2009). Dynamic difficulty adjustme
 ---
 
 *Semua tautan DOI diverifikasi aktif pada Juni 2026.*',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -34969,7 +34968,7 @@ Seorang balita memiliki skema tentang "burung" sebagai "sesuatu yang kecil, puny
 
 #### Memahat Patung
 
-Jika asimilasi seperti mengisi air ke dalam gelas, maka akomodasi seperti memahat ulang tanah liat. Jika tanah liat yang kamu bentuk sebagai "kucing" ternyata terlalu besar dan punya belalai, kamu harus merombak bentuknya untuk menciptakan kategori baru bernama "gajah".
+Jika asimilasi seperti mengisi air ke dalam gelas, maka akomodasi seperti memahat ulang tanah liat. Jika hewan yang kamu tiru dengan tanah liat sebagai "kucing" ternyata terlalu besar dan punya belalai, kamu harus merombak bentuknya untuk menciptakan kategori baru bernama "gajah".
 
 #### Burung Unta di Kebun Binatang
 
@@ -35114,7 +35113,7 @@ Pada tahap **Sensorimotor**, bayi memahami dunia lewat koordinasi pengalaman sen
 
 ## 1\. Belajar Melalui Aksi
 
-Istilah "Sensorimotor" berasal dari kata **Sensori** (indra) dan **Motorik** (gerakan). Di dua tahun pertama kehidupan, kecerdasan anak murni berbentuk tindakan praktis.
+Istilah "Sensorimotor" berasal dari kata **Sensori** (indra) dan **Motorik** (gerakan). Di dua tahun pertama kehidupan, kecerdasan anak terutama berbentuk tindakan praktis, sampai simbol mental mulai muncul di akhir tahap ini.
 
 > **Insight:** Bagi bayi, "memahami" bola berarti tahu benda itu bisa digenggam, diputar, dan membal kalau dijatuhkan. Kata "bola" belum ikut di dalamnya.
 
@@ -35301,9 +35300,9 @@ Sering geregetan melihat anak yang tidak logis? Pahami batasan umur ini supaya k
 
 **Analisis Piaget:**
 
-- Budi menunjukkan **kurangnya konservasi jumlah**. Baginya, dua potong lebih banyak daripada satu potong, meskipun total massa rotinya sama.
+- Budi menunjukkan **kurangnya konservasi massa**. Baginya, dua potong lebih banyak daripada satu potong, meskipun total massa rotinya sama.
 - Budi mengalami **Centration**, ketika ia hanya fokus pada jumlah potongan dan mengabaikan ukuran total roti.
-- Ibunya tidak perlu berdebat logis dengan Budi. Mengapa? Karena secara struktur kognitif, otak Budi memang belum mampu memahami konservasi jumlah.
+- Ibunya tidak perlu berdebat logis dengan Budi. Mengapa? Karena secara struktur kognitif, otak Budi memang belum mampu memahami konservasi massa.
 
 Jadi, kalau melihat anak umur 4 tahun menyuapkan biskuit ke gambar kucing di buku cerita, tidak perlu heran. Itu sangat wajar. Kombinasi animisme dan fungsi simbolik memang sering memunculkan adegan imajinatif sekaligus kocak seperti itu.
 
@@ -35496,7 +35495,7 @@ Dalam dunia teknis, operasional formal sangat penting untuk *debugging* atau mer
 Seorang teknisi remaja memakai logika deduktif saat internet rumah mati:
 1. **Hipotesis 1:** Masalah ada di router. (Tesnya dengan melihat lampu indikator).
 2. **Hipotesis 2:** Masalah ada di kabel pusat ISP. (Tesnya dengan mengecek koneksi rumah tetangga).
-3. **Analisis:** Kalau router menyala hijau tapi internet tetap mati, masalahnya mungkin dari ISP.
+3. **Analisis:** Kalau router menyala hijau tapi internet tetap mati, cek koneksi tetangga untuk memastikan apakah masalahnya dari ISP atau dari perangkat di rumah.
 4. **Tindakan:** Kalau lampu router tidak menyala hijau, router perlu di-restart atau diganti. Kalau router hijau dan internet tetangga ikut mati, saatnya menghubungi ISP. Kalau router hijau dan internet tetangga lancar, yang perlu diperiksa adalah perangkat di rumah sendiri.
 
 Remaja operasional formal bisa menelusuri percabangan ini di kepala mereka sebelum mulai bertindak:
@@ -35521,7 +35520,7 @@ Uniknya, perkembangan cara berpikir ini juga memunculkan egosentrisme jenis baru
 
 ## Refleksi & Latihan
 
-*Coba ingat-ingat lagi saat kamu berumur 12-15 tahun.* Pernahkah kamu berdebat dengan orang tua karena menangkap ada lubang logika di aturan mereka? Keinginan memberontak saja tidak menjelaskan perdebatan itu. Kalau iya, itu bukti nyata otak kamu sedang bertransisi ke tahap Operasional Formal!
+*Coba ingat-ingat lagi saat kamu berumur 12-15 tahun.* Pernahkah kamu berdebat dengan orang tua karena menangkap ada lubang logika di aturan mereka? Kalau iya, itu bukti nyata otak kamu sedang bertransisi ke tahap Operasional Formal! Keinginan memberontak saja tidak menjelaskan perdebatan itu.
 
 **Latihan Cepat:** Coba pikirkan, *"Apa yang terjadi kalau semua mata uang di dunia tiba-tiba hilang besok pagi?"*
 
@@ -35629,7 +35628,7 @@ Tanpa material bangunan yang memadai dan bervariasi, tukang bangunan tidak akan 
 - Interaksi fisik memicu **disekuilibrium**, yang merupakan motor penggerak belajar.
 - Pengetahuan tentang dunia dimulai dari **ujung jari** anak sebelum sampai ke **logika** mereka.
 
-> **Catatan Akhir:** Pendidik dan orang tua cukup menyediakan lingkungan tempat objek-objek tersebut tersedia untuk dijelajahi dan dieksplorasi secara bebas oleh anak, tanpa harus "mengajarkan" objek itu.
+> **Catatan Akhir:** Pendidik dan orang tua terutama perlu menyediakan lingkungan tempat objek-objek yang sesuai tahap perkembangan anak tersedia untuk dijelajahi dan dieksplorasi, tanpa harus "mengajarkan" objek itu.
 
 <!-- Chapter: 10_implikasi-teori-piaget-dalam-strategi-pembelajaran -->
 
@@ -35689,7 +35688,7 @@ Selain itu, guru bertugas mengobservasi tingkat pemahaman siswa secara intens. T
 Mari kita lihat perbedaan strategi mengajar untuk satu topik yang sama, yaitu siklus air.
 
 - **Praoperasional:** Anak-anak mewarnai gambar awan. Bisa juga dengan membiarkan mereka mengamati genangan air yang pelan-pelan mengering di bawah terik matahari.
-- **Operasional Konkret:** Praktik langsung membuat miniatur siklus air. Siswa memasukkan air ke dalam botol tertutup, menjemurnya, lalu mengamati uap air yang menempel di dinding botol.
+- **Operasional Konkret:** Praktik langsung membuat miniatur siklus air. Siswa memasukkan air ke dalam botol tertutup, menjemurnya, lalu mengamati titik-titik air hasil kondensasi uap air yang menempel di dinding botol.
 - **Operasional Formal:** Siswa diminta menganalisis data perubahan iklim global. Mereka mendiskusikan prediksi dampaknya terhadap siklus air dan ekosistem di masa depan.
 
 ### Merancang Momen Aha
@@ -35840,7 +35839,7 @@ Perkembangan kognitif bersifat **invariant**, artinya setiap anak melewati uruta
 
 Penting untuk memahami apa yang dimaksud Piaget dengan "Operasi". Operasi adalah tindakan mental yang dapat dibalik (**reversible**).
 
-1. **Awalnya (Sensorimotor):** Anak "berpikir" dengan tangan dan mulutnya. Jika mereka tidak menyentuh benda itu, benda itu seolah tidak ada.
+1. **Awalnya (Sensorimotor):** Anak "berpikir" dengan tangan dan mulutnya. Jika benda itu tidak terlihat, benda itu seolah tidak ada.
 2. **Transisi (Praoperasional):** Anak mulai bisa membayangkan benda di kepala mereka (simbol), tapi logika mereka masih "satu arah". Mereka belum bisa memutar balik proses mental secara konsisten.
 3. **Kematangan (Operasional):** Pada tahap konkret, mereka bisa membalikkan keadaan di dalam kepala (misalnya, $5 + 2 = 7$, maka $7 - 2 = 5$). Pada tahap formal, mereka bisa melakukan operasi mental pada ide-ide abstrak tanpa bantuan benda fisik.
 
@@ -35894,8 +35893,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Elkind, D. (1967). Egocentrism in adolescence. *Child Development, 38*(4), 1025-1034. [https://doi.org/10.2307/1127100](https://doi.org/10.2307/1127100)
 - Fischer, K. W. (1980). A theory of cognitive development: The control and construction of hierarchies of skills. *Psychological Review, 87*(6), 477-531. [https://doi.org/10.1037/0033-295X.87.6.477](https://doi.org/10.1037/0033-295X.87.6.477)
 - Pascual-Leone, J. (1970). A mathematical model for the transition rule in Piaget''s developmental stages. *Acta Psychologica, 32*, 301-345. [https://doi.org/10.1016/0001-6918(70)90108-3](https://doi.org/10.1016/0001-6918(70)90108-3)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -36344,7 +36343,7 @@ Sebagai gambaran, amati potongan wacana pada kegiatan menulis (Teks 7) di bawah 
 
 *(Dikutip dan diolah dari Kutipan Teks 7, Menanam Ubi Kayu, dalam Marliana, 2017)*
 
-Pada interaksi tersebut, pertanyaan S14 sama sekali tidak dijawab. Guru justru meninggalkan kelas selama lima belas menit dan saat kembali langsung memerintahkan pengumpulan tugas tanpa membahas pertanyaan siswa. 
+Pada interaksi tersebut, pertanyaan S14 sama sekali tidak dijawab. Guru justru diam, dan lima belas menit kemudian langsung memerintahkan pengumpulan tugas tanpa membahas pertanyaan siswa. 
 
 Marliana mencatat beberapa sebab guru mengabaikan inisiatif pembukaan topik dari siswa, antara lain:
 * **Faktor Pendengaran dan Jarak**: Guru tidak mendengar panggilan siswa di tengah kebisingan kelas.
@@ -36450,7 +36449,7 @@ Berikut contoh ilustrasi pertukaran dialogik yang menggambarkan transisi dari sa
 | :--- | :--- | :--- | :--- |
 | **01** | Pemulai | Guru | Sekarang kita beralih ke masalah lingkungan sekolah kita. Menurut kalian, masalah apa yang paling sering kita temui di halaman? |
 | **02** | Respons | Doni | Sampah plastik jajanan, Pak! |
-| **03** | Umpan Balik | Guru | Tepat. Sampah plastik. Sekarang **Doni**, coba kamu susun kalimat saran untuk mengatasi sampah itu. |
+| **03** | Umpan Balik + Pemulai | Guru | Tepat. Sampah plastik. Sekarang **Doni**, coba kamu susun kalimat saran untuk mengatasi sampah itu. |
 | **04** | Respons | Doni | Siswa harus membawa tempat makan sendiri dari rumah, Pak. |
 | **05** | Umpan Balik | Guru | Bagus sekali sarannya. Nah, anak-anak sekalian, mari kita catat ide Doni ini di papan tulis. |
 
@@ -36601,7 +36600,7 @@ Pemahaman terhadap pemarkah wacana memberikan wawasan penting bagi kamu yang ing
    Pemarkah seperti *eh...* atau *baik* memberi jeda dalam interaksi, memungkinkan siswa memproses informasi sebelum menerima perintah berikutnya.
 
 3. **Dominasi dan Kontrol Kognitif Guru**  
-   Hampir seluruh pemarkah wacana transisi dikuasai oleh guru. Hal ini menunjukkan bahwa guru memegang kendali penuh atas kapan topik harus berganti dan ke mana arah pembicaraan dikembangkan.
+   Hampir seluruh pemarkah wacana transisi dikuasai oleh guru. Hal ini menunjukkan bahwa guru memegang kendali dominan atas kapan topik harus berganti dan ke mana arah pembicaraan dikembangkan.
 
 ---
 
@@ -36661,7 +36660,7 @@ Untuk memahami bagaimana pengabaian respons berlangsung secara nyata di ruang ke
 
 Jika kamu memperhatikan deretan gerakan di atas, khususnya pada gerakan [151], [153], dan [160], terlihat jelas bagaimana guru bertindak sebagai pengendali topik yang dominan. Jawaban siswa pada gerakan [150] ("Di sawaaah") tidak mendapatkan penegasan apakah ubi kayu memang ditanam di sawah atau di ladang. Guru langsung meloncat menanyakan hal lain pada gerakan [151].
 
-Demikian pula ketika siswa menjawab "Setengah meter" pada gerakan [161], interaksi berlanjut sekadar untuk menuntaskan daftar pertanyaan yang ada di pikiran guru. Tidak ada diskusi tentang mengapa jarak setengah meter itu penting.
+Demikian pula jawaban "Setengah meter" pada gerakan [161] hanya menjadi jawaban singkat atas pertanyaan teknis guru, seolah sekadar untuk menuntaskan daftar pertanyaan yang ada di pikiran guru. Dalam kutipan ini, tidak ada diskusi tentang mengapa jarak setengah meter itu penting.
 
 ---
 
@@ -36736,7 +36735,7 @@ Dalam wacana pedagogi sekolah dasar yang diteliti Marliana (2017), perlakuan dan
 Pemberian umpan balik oleh guru mencerminkan bentuk otoritas dan dominasi guru dalam percakapan kelas. Guru memiliki wewenang penuh untuk memilih bentuk respons yang akan diberikan, apakah akan memuji, mengulang jawaban, atau justru mengabaikannya.
 
 #### 1. Pujian sebagai Penanda Penutup Topik
-Meski frekuensi pemberian pujian dalam interaksi kelas terkadang tergolong sedikit (sekitar 2% dari total alur percakapan menurut Marliana, 2017), kehadiran pujian memiliki bobot pedagogis yang besar. Sinclair dan Coulthard (1975) menegaskan bahwa komentar guru sebagai tindak lanjut (*follow-up*) sangat dibutuhkan agar siswa merasa dihargai. Ketika guru mengucapkan kata *"Bagus"* atau *"Pintar"*, tindakan ini memvalidasi siswa. Kata itu juga menjadi sinyal bahwa bahasan pada poin tersebut telah tuntas.
+Meski frekuensi pemberian pujian dalam interaksi kelas terkadang tergolong sedikit (sekitar 2% dari total alur percakapan menurut Marliana, 2017), kehadiran pujian memiliki bobot pedagogis yang besar. Sinclair dan Coulthard (1975) menempatkan komentar guru sebagai tindak lanjut (*follow-up*) dalam struktur interaksi kelas, dan komentar semacam itu dapat membuat siswa merasa dihargai. Ketika guru mengucapkan kata *"Bagus"* atau *"Pintar"*, tindakan ini memvalidasi siswa. Kata itu juga menjadi sinyal bahwa bahasan pada poin tersebut telah tuntas.
 
 #### 2. Pengulangan Jawaban sebagai Penjelas dan Pembatas
 Guru sering kali mengulang jawaban siswa (sekitar 6% dalam temuan Marliana, 2017) sebelum melangkah ke pertanyaan berikutnya. Repetisi ini memiliki fungsi ganda:
@@ -36898,8 +36897,8 @@ Berikut adalah daftar sumber pustaka dan referensi akademik yang dirujuk dalam k
 - Sinclair, J. M., & Coulthard, R. M. (1975). *Towards an analysis of discourse: The English used by teachers and pupils*. Oxford University Press. [https://catalog.hathitrust.org/Record/000032140](https://catalog.hathitrust.org/Record/000032140)
 - Stubbs, M. (1983). *Discourse analysis: The sociolinguistic analysis of natural language*. University of Chicago Press. [https://press.uchicago.edu/ucp/books/book/chicago/D/bo50778907.html](https://press.uchicago.edu/ucp/books/book/chicago/D/bo50778907.html)
 - van Lier, L. (1996). *Interaction in the language curriculum: Awareness, autonomy and authenticity*. Longman. [https://doi.org/10.4324/9781315843223](https://doi.org/10.4324/9781315843223)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -37879,8 +37878,8 @@ Williams, K. D. (2009). Ostracism. *Advances in Experimental Social Psychology, 
 Williams, K. D., & Nida, S. A. (2011). Ostracism: Consequences and coping. *Current Directions in Psychological Science, 20*(2), 71-75. [https://doi.org/10.1177/0963721411402480](https://doi.org/10.1177/0963721411402480)
 
 Zhao, X., & Epley, N. (2021). Insufficiently complimentary?: Underestimating the positive impact of compliments creates a barrier to expressing them. *Journal of Personality and Social Psychology, 121*(2), 239-256. [https://doi.org/10.1037/pspa0000277](https://doi.org/10.1037/pspa0000277)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -37900,7 +37899,7 @@ VALUES (
 
 ## Kalkulator Bukan Kamu
 
-Di kasir, harga yang diberi coret besar sering mengalahkan harga termurah, dan begitulah cara otak manusia bekerja.
+Di kasir, harga yang diberi coret besar sering mengalahkan harga yang sama tanpa coretan, dan begitulah cara otak manusia bekerja.
 
 Coba kenang momen seperti ini. Kamu berdiri di rak minuman, menimbang dua pilihan. Yang pertama bertuliskan harga biasa. Yang kedua harga sama persis, hanya saja di sampingnya ada stiker besar bertuliskan diskon, dengan harga lama yang dicoret tebal. Kamu tahu, secara aritmetika, keduanya sama. Tapi tanganmu memilih yang kedua, dan kepalamu menenangkan diri dengan kalimat "yang ini lebih untung." Kalau kamu pernah mengalami hal serupa, dan hampir semua orang pernah, kamu sudah menyaksikan langsung bahwa keputusan uang jarang dibuat oleh kalkulator yang dingin. Ia dibuat oleh manusia, dengan semua keterbatasannya.
 
@@ -37924,7 +37923,7 @@ Pesannya berlaku untuk catur sekaligus untuk uang. Pemain cukup mencari langkah 
 
 Dua dekade setelah Simon, Amos Tversky dan Daniel Kahneman menerbitkan Judgment under Uncertainty: Heuristics and Biases di jurnal Science tahun 1974, artikel yang menjadi salah satu pintu masuk psikologi ke dunia pengambilan keputusan. Intinya, dalam menghadapi ketidakpastian orang mengandalkan sejumlah kecil prinsip penyederhanaan yang disebut heuristik. Jalan pintas ini sering berguna, tapi juga bisa menyimpang secara sistematis. Kesalahannya berpola, sehingga bisa dipelajari dan diprediksi.
 
-Salah satu eksperimen paling terkenal di paper itu terlihat hampir lucu. Partisipan diminta menebak jumlah negara Afrika di Perserikatan Bangsa-Bangsa. Sebelum menebak, mereka memutar roda keberuntungan di depan mereka, roda yang hasilnya jelas-jelas acak. Ternyata angka acak itu tetap menjadi jangkar. Kelompok yang melihat roda berhenti di angka 10 memberi perkiraan median 25, sementara kelompok yang melihat angka 65 memberi perkiraan median 45. Selisihnya hampir dua kali lipat, hanya karena angka acak yang dilihat dulu. Janji hadiah bagi tebakan paling akurat tidak mengurangi efek jangkar itu.
+Salah satu eksperimen paling terkenal di paper itu terlihat hampir lucu. Partisipan diminta menebak persentase negara Afrika di Perserikatan Bangsa-Bangsa. Sebelum menebak, mereka memutar roda keberuntungan di depan mereka, roda yang hasilnya jelas-jelas acak. Ternyata angka acak itu tetap menjadi jangkar. Kelompok yang melihat roda berhenti di angka 10 memberi perkiraan median 25, sementara kelompok yang melihat angka 65 memberi perkiraan median 45. Selisihnya hampir dua kali lipat, hanya karena angka acak yang dilihat dulu. Janji hadiah bagi tebakan paling akurat tidak mengurangi efek jangkar itu.
 
 > Sebuah angka yang kamu tahu tak ada hubungannya dengan pertanyaan, tetap berhasil menarik jawabanmu. Begitulah kuatnya jalan pintas berpikir. Ia langsung memakai informasi yang tersedia tanpa menanyakan apakah informasi itu relevan.
 
@@ -37949,7 +37948,7 @@ Kalkulator bukan kamu. Lalu siapa sebenarnya yang mengambil keputusan di dalam k
 
 Sebuah pemukul dan sebuah bola dijual seharga Rp1.100, dan pemukulnya Rp1.000 lebih mahal daripada bolanya, jadi berapa harga bolanya? Jawaban pertamamu hampir pasti salah, dan kesalahan itu menunjukkan cara otakmu bekerja.
 
-Kalau kamu sempat menjawab "seratus rupiah", kamu bergabung dengan banyak orang, termasuk mahasiswa universitas ternama yang mengikuti eksperimen ini. Tapi hitung ulang pelan-pelan. Kalau bolanya seratus rupiah dan pemukul harus Rp1.000 lebih mahal, pemukulnya Rp1.100, dan totalnya jadi Rp1.200, padahal soalnya menyebut Rp1.100. Jawaban yang benar adalah lima puluh rupiah. Soal ini terlihat seperti teka-teki pembagian kue di pesta ulang tahun, tapi Daniel Kahneman membahasnya dalam bukunya yang terkenal, Thinking, Fast and Slow, dan pesannya berlaku untuk banyak keputusan, termasuk keputusan uang. Jawaban yang paling cepat datang tidak selalu jawaban yang benar, dan kekeliruan itu lahir dari kerja dua sistem yang berbeda di dalam kepala kita.
+Kalau kamu sempat menjawab "seratus rupiah", kamu bergabung dengan banyak orang, termasuk mahasiswa universitas ternama yang mengikuti eksperimen ini. Tapi hitung ulang pelan-pelan. Kalau bolanya seratus rupiah dan pemukul harus Rp1.000 lebih mahal, pemukulnya Rp1.100, dan totalnya jadi Rp1.200, padahal soalnya menyebut Rp1.100. Jawaban yang benar adalah lima puluh rupiah. Soal ini terlihat seperti teka-teki hitungan anak sekolah, tapi Daniel Kahneman membahasnya dalam bukunya yang terkenal, Thinking, Fast and Slow, dan pesannya berlaku untuk banyak keputusan, termasuk keputusan uang. Jawaban yang paling cepat datang tidak selalu jawaban yang benar, dan kekeliruan itu lahir dari kerja dua sistem yang berbeda di dalam kepala kita.
 
 ### Jawaban yang terasa benar tapi salah
 
@@ -37961,7 +37960,7 @@ Yang membuat soal ini penting untuk topik uang adalah bentuk kesalahannya. Kesal
 
 Untuk menjelaskan semuanya, Kahneman memakai dua tokoh fiktif yang ia sebut Sistem 1 dan Sistem 2. Ia mendefinisikan Sistem 1 sebagai sistem yang beroperasi otomatis dan cepat, dengan sedikit atau tanpa usaha, dan tanpa rasa kendali sadar. Sistem ini yang mengenali wajah teman di tengah keramaian, menyelesaikan kalimat yang terpotong, dan menjawab dua kali tiga sebelum kamu sempat menghitung. Ia selalu aktif, selalu menawarkan jawaban, dan tidak pernah melelahkanmu.
 
-Sistem 2 berbeda total. Kahneman mendefinisikannya sebagai sistem yang mengalokasikan perhatian untuk aktivitas mental yang berat dan menuntut perhatian itu, termasuk perhitungan yang kompleks. Sistem ini yang kamu pakai saat mengisi formulir pajak, membandingkan dua paket cicilan dengan bunga berbeda, atau mencari kata yang hilang di tengah percakapan. Ia mampu menghitung, memeriksa, dan menahan impuls, tapi sayangnya ia malas. Menjalankan Sistem 2 terasa seperti naik tangga, dan otak, sebagai organ yang hemat energi, tidak akan menaiki tangga itu kalau tidak dipaksa.
+Sistem 2 berbeda total. Kahneman mendefinisikannya sebagai sistem yang mengalokasikan perhatian untuk aktivitas mental yang berat dan menuntut perhatian itu, termasuk perhitungan yang kompleks. Sistem ini yang kamu pakai saat mengisi formulir pajak atau membandingkan dua paket cicilan dengan bunga berbeda. Ia mampu menghitung, memeriksa, dan menahan impuls, tapi sayangnya ia malas. Menjalankan Sistem 2 terasa seperti naik tangga, dan otak, sebagai organ yang hemat energi, tidak akan menaiki tangga itu kalau tidak dipaksa.
 
 > Bayangkan dua karyawan, seorang magang tanpa lelah yang menjawab semua telepon sebelum dering kedua dan seorang pakar keuangan yang pintar tapi benci gangguan. Pakar itu hanya bangun kalau magangnya kewalahan, dan sering kali magang itu sudah mengucapkan sesuatu yang keliru kepada pelanggan sebelum pakar sempat bangkit dari kursinya.
 
@@ -38061,7 +38060,7 @@ Kalau rasa sakit membayar itu nyata, maka pertanyaan berikutnya logis. Apa yang 
 
 Richard Thaler (1999), dalam papernya tentang akuntansi mental, menyebut kartu kredit mungkin perangkat decoupling terbaik yang ada, dan menjadi bukti kenapa toko-toko rela menyisihkan beberapa persen pendapatannya hanya untuk berurusan dengan perusahaan kartu. Kalau kartu tidak mengubah perilaku belanja, tidak ada pedagang yang mau membayar harga sebesar itu hanya demi menerima pembayaranmu.
 
-Bukti eksperimen paling awal datang dari Richard Feinberg (1986) dalam penelitiannya yang berjudul Credit Cards as Spending Facilitating Stimuli. Lewat empat eksperimen dan satu studi lapangan, ia menemukan bahwa kehadiran isyarat kartu kredit membuat probabilitas, kecepatan, dan besaran belanja meningkat. Menurut telaah ulang Prelec dan Simester (2001), isyarat kartu di lingkungan eksperimen Feinberg bisa mendongkrak kesediaan membayar hipotetis sekitar 50 hingga 200% dibanding kelompok kontrol. Dalam studi donasi nyata untuk United Way, rata-rata donasi tunai hanya 11 sen, sementara kondisi kartu mencapai 33 sen.
+Bukti eksperimen paling awal datang dari Richard Feinberg (1986) dalam penelitiannya yang berjudul Credit Cards as Spending Facilitating Stimuli. Lewat empat eksperimen dan satu studi lapangan, ia menemukan bahwa kehadiran isyarat kartu kredit membuat probabilitas, kecepatan, dan besaran belanja meningkat. Menurut telaah ulang Prelec dan Simester (2001), isyarat kartu di lingkungan eksperimen Feinberg bisa mendongkrak kesediaan membayar hipotetis sekitar 50 hingga 200% dibanding kelompok kontrol. Dalam studi donasi nyata untuk United Way, peserta yang terpapar isyarat kartu kredit lebih mungkin menyumbang dan menyumbang lebih banyak.
 
 Penelitian Feinberg juga punya bantahan, dan ini perlu kamu pegang. Replikasi oleh Hunt dkk. (1990) tidak menemukan efek utama. Jadi angka-angka di atas sebaiknya dibaca sebagai arah temuan dari studi-studi awal yang kontroversial, dan belum layak dianggap hukum alam. Meski begitu, temuan yang lebih modern dan datanya lebih besar bergerak ke arah yang sama.
 
@@ -38141,7 +38140,7 @@ Ketimpangan seperti ini dialami banyak orang, dan tidak menandakan kamu pelit at
 
 ### Fungsi nilai yang miring
 
-Tahun 1979, Daniel Kahneman dan Amos Tversky menerbitkan "Prospect Theory: An Analysis of Decision under Risk" di jurnal Econometrica. Makalah ini adalah kritik terbuka terhadap teori utilitas harapan, kerangka klasik yang menggambarkan manusia sebagai penimbang yang tenang. Peluang dikalikan nilai hasil, semua opsi dijumlahkan, lalu yang tertimbang paling berat dipilih.
+Tahun 1979, Daniel Kahneman dan Amos Tversky menerbitkan "Prospect Theory: An Analysis of Decision under Risk" di jurnal Econometrica. Makalah ini adalah kritik terbuka terhadap teori utilitas harapan, kerangka klasik yang menggambarkan manusia sebagai penimbang yang tenang. Peluang dikalikan nilai hasil, hasil-hasil dalam tiap opsi dijumlahkan, lalu opsi yang tertimbang paling berat dipilih.
 
 Kahneman dan Tversky menunjukkan bahwa manusia sungguhan tidak menimbang seperti itu. Dari serangkaian eksperimen pilihan berisiko, mereka menyusun gambar pengganti bernama fungsi nilai, sebuah garis yang menggambarkan seberapa besar kenikmatan dan kesakitan yang lahir dari perubahan kekayaan. Garis itu naik untuk keuntungan dan turun untuk kerugian, sesuatu yang tidak mengejutkan. Bentuknyalah yang mengejutkan. Sisi yang turun terbukti secara umum jauh lebih curam daripada sisi yang naik.
 
@@ -38151,7 +38150,7 @@ Kurva itu juga melengkung, artinya dua perubahan yang besarnya sama tidak selalu
 
 ### Efek kepastian
 
-Temuan kedua dari makalah 1979 itu diberi nama **certainty effect**, efek kepastian. Intinya bisa dirangkum dalam satu kalimat. Manusia memberi bobot terlalu kecil pada hasil yang kejadiannya hanya mungkin, dibandingkan pada hasil yang diperoleh dengan pasti. Hasil berpeluang 90 persen dihargai kurang dari sembilan puluh persen nilainya, sementara kepastian 100 persen terasa jauh lebih berharga daripada nilai sebenarnya.
+Temuan kedua dari makalah 1979 itu diberi nama **certainty effect**, efek kepastian. Intinya bisa dirangkum dalam satu kalimat. Manusia memberi bobot terlalu kecil pada hasil yang kejadiannya hanya mungkin, dibandingkan pada hasil yang diperoleh dengan pasti. Hasil berpeluang 90 persen dihargai kurang dari sembilan puluh persen nilainya, sementara hasil yang pasti terasa jauh lebih berharga daripada hasil yang hanya mungkin terjadi.
 
 Efek kepastian mendorong dua kebiasaan yang tampak bertolak belakang padahal berakar pada satu pohon. Ketika hasilnya keuntungan, kita menjadi penghindar risiko. Kamu lebih memilih mengambil Rp800.000 yang pasti daripada peluang 50 persen membawa pulang Rp2 juta, meskipun hitungan peluang menyodorkan harapan yang lebih besar. Kepastian bekerja seperti magnet yang menyeret keputusanmu ke arahnya tanpa banyak bertanya.
 
@@ -38171,7 +38170,7 @@ Seberapa curam lereng kerugian itu? Tahun 1992, Tversky dan Kahneman menerbitkan
 
 Artinya, kerugian harus diganjar keuntungan kira-kira dua kali lipat besarnya agar rasa sakitnya bisa dilunasi oleh rasa senang. Rugi Rp500.000 tidak bisa ditutup oleh untung Rp500.000 di atas kertas perasaan; butuh sekitar dua kali lipatnya supaya neraca emosimu kembali nol.
 
-Di sini perlu kejujuran ilmiah. Riset modern yang mengulang pengukuran dan merangkum banyak studi cenderung menemukan angka yang lebih rendah, sekitar 1,5. Mungkin kita tidak sepeka dua kali lipat yang dulu dihitung, mungkin hanya sepeka satu setengah kali. Tetapi perbedaan besarnya tidak menyentuh arah kesimpulannya. Lereng kerugian selalu lebih curam, dan kerugian selalu terasa lebih berat daripada keuntungan yang setara.
+Di sini perlu kejujuran ilmiah. Riset modern yang mengulang pengukuran dan merangkum banyak studi menemukan rata-rata sekitar 1,96, mendekati dua kali lipat yang dulu dihitung. Arah kesimpulannya tidak berubah. Lereng kerugian umumnya lebih curam, dan kerugian umumnya terasa lebih berat daripada keuntungan yang setara.
 
 ### Langkah menghadapi rasa takut rugi
 
@@ -38179,7 +38178,7 @@ Pengetahuan bahwa kepalamu memakai timbangan yang miring bisa kamu pakai sebagai
 
 ## Kesimpulan Bab
 
-- Fungsi nilai Kahneman dan Tversky (1979) lebih curam di sisi kerugian daripada di sisi keuntungan; Tversky dan Kahneman (1992) mengestimasi koefisiennya 2,25, riset modern cenderung menemukan sekitar 1,5, dan arahnya sama.
+- Fungsi nilai Kahneman dan Tversky (1979) lebih curam di sisi kerugian daripada di sisi keuntungan; Tversky dan Kahneman (1992) mengestimasi koefisiennya 2,25, riset modern menemukan rata-rata sekitar 1,96, dan arahnya sama.
 - Kepastian bekerja sebagai magnet. Orang berhati-hati di wilayah untung dan berani berjudi di wilayah rugi, meskipun angkanya identik.
 - Saat kata "rugi" muncul, perlambat diri, jaga kedua sisi magnet kepastian, dan timbang keputusan dalam gambaran kekayaan total.
 
@@ -38214,7 +38213,7 @@ Cara mengukurnya sederhana. Setiap akun hampir selalu memegang beberapa saham se
 
 Untuk satu tahun penuh, rasio PGR terhadap PLR sedikit di atas 1,5. Artinya, peluang saham yang sedang naik nilai untuk dijual lebih dari 50 persen lebih besar daripada peluang saham yang sedang turun. Pola sebesar itu sulit dijelaskan tanpa mengakui bahwa warna posisi hari ini ikut menentukan keputusan, sehingga yang hijau dilepas dan yang merah ditahan. Investor dalam data itu memang enggan mengakui kerugian, persis seperti Danu.
 
-Bagian yang paling merugikan ada di perpajakan. Kerugian yang direalisasikan biasanya bisa dipakai menekan tagihan pajak atas keuntungan, sehingga strategi yang optimal secara pajak justru kebalikan dari yang dilakukan investor. Realisasi kerugian itu berguna, sedangkan menahan yang merah bertahun-tahun tidak memberi apa pun selain penundaan. Odean menemukan investor dalam datanya sebagian besar mengabaikan konsekuensi pajak, dan tax-loss selling yang optimal dilanggar dengan rapi. Yang mereka pertahankan adalah rasa tidak pernah mengaku salah.
+Bagian yang paling merugikan ada di perpajakan. Kerugian yang direalisasikan biasanya bisa dipakai menekan tagihan pajak atas keuntungan, sehingga strategi yang optimal secara pajak justru kebalikan dari yang dilakukan investor. Realisasi kerugian itu berguna, sedangkan menahan yang merah bertahun-tahun tidak memberi apa pun selain penundaan. Odean menemukan investor dalam datanya cenderung kurang memperhatikan konsekuensi pajak, dan tax-loss selling yang optimal tidak banyak dijalankan. Yang mereka pertahankan adalah rasa tidak pernah mengaku salah.
 
 ### Terlalu sering memeriksa portofolio
 
@@ -38337,7 +38336,7 @@ Bayangkan pemandangan yang mungkin pernah kamu alami. Grafik di layar merayap na
 
 ### Bagaimana kerumunan terbentuk
 
-Coba kita bongkar dengan skenario sederhana. Sebuah gerai minuman baru buka di lobi kantor kamu, berdampingan dengan gerai lama yang biasa kamu beli. Hari itu kamu melihat satu orang mengantre di gerai baru, sedangkan gerai lama kosong. Apa kesimpulanmu? Mungkin orang itu sudah mencoba dan tahu enak. Kamu ikut mengantre. Orang ketiga datang, melihat dua orang mengantre, dan mengambil kesimpulan yang sama. Orang kelima sudah tidak berpikir lagi; empat orang di depannya sudah cukup sebagai bukti. Hasilnya, mulai dari titik tertentu, tidak ada orang dalam antrean yang benar-benar tahu rasanya minuman itu. Mereka semua bertindak atas dasar tindakan orang di depannya.
+Coba kita bongkar dengan skenario sederhana. Sebuah gerai minuman baru buka di lobi kantor kamu, berdampingan dengan gerai lama yang biasa kamu beli. Hari itu kamu melihat satu orang mengantre di gerai baru, sedangkan gerai lama kosong. Apa kesimpulanmu? Mungkin orang itu sudah mencoba dan tahu enak. Kamu ikut mengantre. Orang ketiga datang, melihat dua orang mengantre, dan mengambil kesimpulan yang sama. Orang kelima tidak perlu menimbang lagi; empat orang di depannya sudah cukup sebagai bukti. Hasilnya, mulai dari titik tertentu, tidak ada orang dalam antrean yang benar-benar tahu rasanya minuman itu. Mereka semua bertindak atas dasar tindakan orang di depannya.
 
 Ekonom Bikhchandani, Hirshleifer, dan Welch (1992) menamai fenomena ini **informational cascade**, air terjun informasi, dalam artikel mereka di Journal of Political Economy tentang fads, fashion, custom, dan perubahan budaya. Definisi mereka berbunyi, cascade terjadi ketika, setelah mengamati tindakan orang-orang di depannya, menjadi hal yang optimal bagi seseorang untuk mengikuti perilaku individu sebelumnya tanpa menghiraukan informasi miliknya sendiri.
 
@@ -38527,8 +38526,8 @@ Seluruh gagasan, eksperimen, dan angka dalam buku ini bersandar pada sumber di b
 ### Catatan Integritas Riset
 
 Ada satu kejujuran yang perlu kamu tahu tentang cara buku ini disusun. Sumber dipilih dengan pedoman ketat bahwa setiap klaim harus bisa dilacak ke sumber primer yang masih berdiri sebagai ilmu yang valid. Studi yang terkenal tapi kemudian ditarik oleh penulisnya sendiri, seperti kasus satu studi klasik tentang tenggat waktu yang diretraksi pada 2026 setelah investigasi integritas data, tidak dipakai sebagai fondasi argumen mana pun di buku ini. Angka-angka besar juga diperiksa silang ke sumber sekundernya. Misalnya, estimasi koefisien loss aversion 2,25 dari Tversky dan Kahneman (1992) disertai catatan bahwa meta-analisis modern cenderung menemukan nilai sekitar 1,5, dan klaim promosi di luar publikasi ilmiah sengaja dikeluarkan dari seluruh bab.',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -38621,7 +38620,7 @@ Di dalam lingkungan organisasi, kecerdasan interpersonal menjadi fondasi karena 
 **Penerapan Kecerdasan Interpersonal:** Dibanding langsung menolak dengan istilah teknis yang rumit dan memicu konflik, Andi memilih untuk:
 
 - **Berhenti sejenak dan menggali informasi:** Ia bertanya, "Apa tujuan bisnis utama dari fitur ini untuk pengguna kita?" demi memahami motivasi tim PM.
-- **Menerjemahkan kendala teknis:** Alih-alih berkata "Server kita akan *crash*", Andi menjelaskan, "Jika kita menerapkan ini sekarang, kecepatan akses pengguna akan melambat sekitar 5 detik. Apakah itu bisa diterima oleh klien?"
+- **Menerjemahkan kendala teknis:** Alih-alih berkata "Server kita akan *crash*", Andi menjelaskan, "Jika kita menerapkan ini sekarang, waktu akses pengguna akan bertambah sekitar 5 detik. Apakah itu bisa diterima oleh klien?"
 
 **Hasilnya:** Garis horizontal Andi berfungsi dengan baik. Rekan-rekannya kini memandangnya sebagai mitra strategis lintas fungsi. Inilah esensi dari profesional *T-shaped*.
 
@@ -38648,7 +38647,7 @@ Sering kali kita terjebak dalam fenomena *autobiographical listening*, saat kita
 
 > **Intisari:** Mendengar aktif berarti berkomitmen memahami sudut pandang lawan bicara secara utuh sebelum memberikan tanggapan. Setuju atau tidak dengan perkataannya bisa kamu tentukan sesudah itu.
 
-Secara matematis, efektivitas komunikasi $E$ dapat dirumuskan secara sederhana sebagai berikut:
+Sebagai ilustrasi sederhana, efektivitas komunikasi $E$ bisa digambarkan seperti ini:
 
 <div>
 $$
@@ -38790,7 +38789,7 @@ I = V_{\text{jelas}} + P_{\text{tepat}} + B_{\text{sinkron}}
 $$
 </div>
 
-Jika salah satu bernilai negatif (misalnya bahasa tubuh yang defensif), maka nilai $I$ akan turun drastis meskipun $V$ sangat kuat.
+Jika salah satu bernilai negatif (misalnya bahasa tubuh yang defensif), maka nilai $I$ akan berkurang meskipun $V$ sangat kuat.
 
 ## 6. Skenario Profesional
 
@@ -38829,7 +38828,7 @@ Perbedaan ini murni bersumber dari **gaya kerja dan kepribadian** yang berbeda. 
 
 ## Mengapa Kita Perlu Memahami Gaya Kerja?
 
-Bayangkan sebuah tim layaknya sebuah orkestra. Jika seluruh pemusik memukul drum sekeras-kerasnya, yang terdengar hanyalah kebisingan yang mengganggu. Sebaliknya, bila pemain biola tidak memahami kapan pemain perkusi akan masuk, ritme lagu akan berantakan.
+Bayangkan sebuah tim layaknya sebuah orkestra. Jika seluruh pemusik memukul drum sekeras-kerasnya, yang terdengar hanyalah kebisingan yang mengganggu. Selain itu, bila pemain biola tidak memahami kapan pemain perkusi akan masuk, ritme lagu akan berantakan.
 
 Memahami gaya kerja mempermudah kolaborasi dalam beberapa aspek:
 
@@ -38889,7 +38888,7 @@ Keterangan variabel:
 
 - $C$ (*Content*): Kualitas ide atau hasil pekerjaan teknis yang kamu hasilkan.
 - $A$ (*Adaptability*): Fleksibilitas dalam menyesuaikan cara berbicara dengan lawan bicara.
-- Jika $A = 0$ (kamu tidak melakukan penyesuaian gaya komunikasi sama sekali), maka tingkat keberhasilan penyampaian gagasan akan tetap rendah meskipun kualitas gagasan $C$ sangat unggul.
+- Jika $A = 0$ (kamu tidak melakukan penyesuaian gaya komunikasi sama sekali), maka menurut ilustrasi ini nilai $E$ menjadi nol meskipun kualitas gagasan $C$ sangat unggul.
 
 ## Pemetaan Gaya Komunikasi untuk Peran Teknis
 
@@ -39089,7 +39088,7 @@ Metode IBR efektif di lingkungan profesional karena secara tegas memisahkan hubu
 4. **Mendengar aktif sebelum merespons.** Gunakan empati untuk menangkap alasan mendasar di balik argumen mereka sebelum kamu mulai menjelaskan sudut pandangmu sendiri.
 5. **Menemukan opsi *win-win*.** Cari alternatif ketiga yang memuaskan kebutuhan bersama tanpa ada pihak yang merasa dirugikan.
 
-Kelima langkah IBR tadi bisa kamu ringkas menjadi satu alur kerja.
+Kelima langkah tadi merupakan versi sederhana dari pendekatan IBR, dan bisa kamu ringkas menjadi satu alur kerja.
 
 ```mermaid
 flowchart TD
@@ -39452,7 +39451,7 @@ Sebelum memulai pertemuan teknis atau koordinasi digital, kamu bisa membagikan k
 > - **Waktu:** 10.00 - 11.00 WIB
 >
 > 1. **Tujuan rapat**
->    - Menyetujui arsitektur database untuk modul pembayaran.
+>    - Mengumpulkan opsi solusi integrasi API pihak ketiga.
 >    - Menentukan prioritas fitur untuk Sprint 4.
 > 2. **Agenda diskusi**
 >    - 10 menit: *review* progres Sprint 3 (PIC: Sarah).
@@ -39574,7 +39573,7 @@ Untuk memetakan kondisi tim saat ini, kamu bisa menggunakan beberapa pertanyaan 
 
 1.  Saat kamu berbuat salah di dalam tim, apakah hal tersebut kerap dipakai untuk menyudutkanmu?
 2.  Apakah anggota tim merasa bebas untuk membicarakan isu-isu sensitif atau masalah yang sulit diselesaikan?
-3.  Apakah ada kecenderungan anggota tim menolak orang lain hanya karena perbedaan sudut pandang?
+3.  Apakah ada kecenderungan anggota tim menolak orang lain hanya karena mereka berbeda?
 4.  Seberapa aman bagi anggota tim untuk mengambil risiko kerja?
 5.  Apakah ada rasa enggan ketika seseorang harus meminta bantuan kepada rekan tim yang lain?
 
@@ -39836,8 +39835,8 @@ Thomas, K. W., & Kilmann, R. H. (1976). Thomas-Kilmann Conflict Mode Instrument.
 Uhl-Bien, M. (2006). Relational leadership theory: Exploring the social processes of leadership and organizing. *The Leadership Quarterly*, *17*(6), 654–676. [https://doi.org/10.1016/j.leaqua.2006.10.007](https://doi.org/10.1016/j.leaqua.2006.10.007)
 
 Weger, H., Jr., Castle Bell, G., Minei, E. M., & Robinson, M. C. (2014). The relative effectiveness of active listening in initial interactions. *International Journal of Listening*, *28*(1), 13–31. [https://doi.org/10.1080/10904018.2013.813234](https://doi.org/10.1080/10904018.2013.813234)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -39915,7 +39914,7 @@ Pada zaman kuno (sebelum Masehi), bangsa Romawi telah menggunakan konsep *person
 
 Memasuki era pra-ilmiah hingga semi-ilmiah, upaya memahami kepribadian sering kali bersandar pada metode yang kurang empiris, seperti astrologi (zodiak), *chirology* (ramalan garis tangan), atau frenologi (bentuk tengkorak). Tokoh seperti Kretschmer dan Sheldon mulai mencoba mengaitkan bentuk fisik dengan kepribadian melalui tipe tubuh (somatotipe), meskipun metode mereka belum sepenuhnya menggunakan pendekatan ilmiah yang ketat.
 
-Psikologi kepribadian akhirnya muncul sebagai disiplin ilmu formal pada akhir abad ke-19 dan berkembang pesat pada awal abad ke-20. Sigmund Freud dengan karyanya, *The Interpretation of Dreams* (1900), dianggap sebagai salah satu pelopor yang membentuk wajah psikologi kepribadian modern. Melalui psikoanalisis, ia menekankan pentingnya kebutuhan dan dorongan tak sadar sebagai landasan perilaku.
+Akar psikologi kepribadian sebagai disiplin ilmu muncul pada akhir abad ke-19, dan bidang ini berkembang pesat pada awal abad ke-20. Sigmund Freud dengan karyanya, *The Interpretation of Dreams* (1900), dianggap sebagai salah satu pelopor yang membentuk wajah psikologi kepribadian modern. Melalui psikoanalisis, ia menekankan pentingnya kebutuhan dan dorongan tak sadar sebagai landasan perilaku.
 
 Seiring berjalannya waktu, berbagai pendekatan modern lahir, mulai dari teori humanistik, behavioristik, kognitif, *trait*, hingga biologis. Masing-masing menawarkan perspektif tersendiri tentang bagaimana kepribadian terbentuk dan memengaruhi kehidupan seseorang.
 
@@ -39999,7 +39998,7 @@ Berangkat dari kelompok awal Freud, Alfred Adler (1870-1937) juga mengambil arah
 
 **Style of Life & Social Interest:** Rutinitas dan cara kita mengamankan tujuan tersebut akan membentuk gaya hidup. Namun, ambisi ini juga diseimbangkan dengan *Social interest* (*Gemeinschaftsgefühl*). Semakin kuat minat seseorang untuk hidup terhubung dan memikirkan kemaslahatan bersama, semakin sehat mental orang tersebut.
 
-**Birth Order:** Posisi kelahiran anak sering disoroti oleh Adler. Anak sulung cenderung mengambil beban tanggung jawab tinggi tapi gampang merasa tersingkir, anak tengah sering terjebak dalam rasa kompetisi karena terhimpit di tengah, anak bungsu terbiasa menjadi pusat perhatian dan bebas berkreasi, sementara anak tunggal lekat dengan perfeksionisme.
+**Birth Order:** Posisi kelahiran anak sering disoroti oleh Adler. Anak sulung cenderung mengambil beban tanggung jawab tinggi tapi gampang merasa tersingkir, anak tengah sering terjebak dalam rasa kompetisi karena terhimpit di tengah, anak bungsu terbiasa menjadi pusat perhatian dan bebas berkreasi, sementara anak tunggal cenderung dimanja karena menerima seluruh perhatian orang tua.
 
 ### Teori Psikososial Erik Erikson
 
@@ -40140,7 +40139,7 @@ Pendekatan behavioristik dan belajar sosial menawarkan perspektif tentang bagaim
 
 ### 1. *Classical Behaviorism*
 
-Behaviorisme berpendapat bahwa perilaku dapat dipahami sepenuhnya melalui studi tentang hubungan antara stimulus dan respons, tanpa perlu merujuk pada proses mental internal. Dua tokoh utama dalam aliran ini adalah Ivan Pavlov dan B.F. Skinner.
+Behaviorisme berpendapat bahwa perilaku dapat dipahami sepenuhnya melalui studi tentang hubungan antara stimulus dan respons, tanpa perlu merujuk pada proses mental internal. Aliran ini didirikan oleh John B. Watson, dan dua tokoh penting lainnya yang sering dikaitkan dengannya adalah Ivan Pavlov dan B.F. Skinner.
 
 #### 1.1. *Classical Conditioning* (Ivan Pavlov)
 
@@ -40179,7 +40178,7 @@ Bagi Skinner, kepribadian adalah kumpulan pola perilaku yang telah diperkuat dar
 
 Albert Bandura memperluas behaviorisme dengan memperkenalkan dimensi kognitif dan sosial. *Social Learning Theory* (yang kemudian disebut *Social Cognitive Theory*) menekankan bahwa pembelajaran terjadi melalui pengondisian langsung, pengamatan terhadap orang lain, serta proses berpikir internal.
 
-> "Pembelajaran akan menjadi sangat melelahkan, belum lagi berbahaya, jika orang harus mengandalkan tindakan mereka sendiri untuk menginformasikan mereka tentang apa yang harus dilakukan." - Albert Bandura
+> "Pembelajaran akan menjadi sangat melelahkan, belum lagi berbahaya, jika orang harus semata-mata mengandalkan akibat dari tindakan mereka sendiri untuk mengetahui apa yang harus dilakukan." - Albert Bandura
 
 #### 2.1. *Observational Learning* (*Modeling*)
 
@@ -40191,7 +40190,7 @@ Terdapat empat tahapan dalam *observational learning*:
 3. ***Reproduction*:** Kita membutuhkan keterampilan fisik dan kemampuan untuk meniru perilaku tersebut.
 4. ***Motivation*:** Kita harus memiliki keinginan untuk melakukan perilaku, yang bisa didorong oleh melihat orang lain diberi penghargaan (*vicarious reinforcement*) atau mendapat kepuasan secara internal.
 
-Dalam eksperimen "Bobo Doll", anak-anak yang melihat orang dewasa memukul boneka secara agresif cenderung meniru perilaku tersebut saat dibiarkan bermain sendiri. Sebaliknya, anak-anak yang melihat model yang bersikap baik tidak menunjukkan perilaku kekerasan. Hal ini menegaskan kuatnya peran model dalam membentuk tindakan kita.
+Dalam eksperimen "Bobo Doll", anak-anak yang melihat orang dewasa memukul boneka secara agresif cenderung meniru perilaku tersebut saat dibiarkan bermain sendiri. Sebaliknya, anak-anak yang melihat model yang bersikap baik cenderung menunjukkan lebih sedikit perilaku kekerasan. Hal ini menegaskan kuatnya peran model dalam membentuk tindakan kita.
 
 #### 2.2. *Self-Efficacy*
 
@@ -40326,7 +40325,7 @@ George Kelly (1905–1967) adalah seorang psikolog Amerika yang merumuskan Perso
 - **Corollaries (Konsep Tambahan):** Kelly merinci tahapan perakitan, penataan, dan perombakan *personal constructs* lewat berbagai *corollaries*. Beberapa butir sentralnya meliputi:
   - **Construction Corollary:** Munculnya urutan kejadian yang mirip pada masa lalu memberikan peluang bagi kita untuk mengantisipasi kejadian serupa di waktu mendatang.
   - **Individuality Corollary:** Setiap orang punya lensa kacamata yang spesifik saat menyerap rentetan peristiwa.
-  - **Organization Corollary:** Tingkatan dan posisi tiap konstruksi diatur mengikuti hierarki yang berlandaskan persepsi kemiripan atau pertentangan antarkonstruksi.
+  - **Organization Corollary:** Setiap orang menyusun sistem konstruksi yang memuat hubungan berjenjang (ordinal) antarkonstruksi demi memudahkan antisipasi peristiwa.
   - **Experience Corollary:** Umur pakai dari sebuah konstruksi selalu dites secara berulang lewat paparan rutinitas.
 
 **Pemanfaatan Praktis:**
@@ -40339,7 +40338,7 @@ Walter Mischel (1930–2018) bersama Yuichi Shoda memperkenalkan konsep Cognitiv
 
 **Latar Belakang dan Premis:**
 
-Mischel sempat melayangkan kritik pada gagasan *trait theory* (teori sifat) klasik yang menganggap kepribadian sekadar himpunan ciri yang kaku. Ia menunjukkan banyak temuan klinis yang memperlihatkan kecenderungan perilaku berubah-ubah tergantung konteks sekitarnya. CAPS disusun untuk menelusuri akar logika mengapa inkonsistensi perilaku itu ternyata masih membentuk suatu pola yang bisa diamati.
+Mischel sempat melayangkan kritik pada gagasan *trait theory* (teori sifat) klasik yang menganggap kepribadian sekadar himpunan ciri yang kaku. Ia menunjukkan banyak temuan penelitian yang memperlihatkan kecenderungan perilaku berubah-ubah tergantung konteks sekitarnya. CAPS disusun untuk menelusuri akar logika mengapa inkonsistensi perilaku itu ternyata masih membentuk suatu pola yang bisa diamati.
 
 **Konsep Utama:**
 
@@ -40409,7 +40408,7 @@ Korteks prefrontal mengelola fungsi tingkat tinggi seperti kendali impuls, penga
 
 Bersama hipokampus dan hipotalamus, amigdala menyusun sistem limbik untuk mengarahkan emosi dan memori. Sementara itu, keinginan mengejar kenikmatan bergerak dari *reward circuit* yang mencakup *nucleus accumbens* serta *ventral tegmental area* (VTA). Area ini melepaskan dopamin setiap kali terjadi hal yang menggembirakan, dan siklus ini beroperasi jauh lebih intens pada individu dengan tingkat *extraversion* tinggi.
 
-Zat kimia otak ikut mewarnai keseharian. Sensitivitas dopamin yang berlebih merangsang tingkah impulsif dan gairah mengeksplorasi pengalaman baru. Serotonin bertugas menjaga keseimbangan suasana hati; defisit zat ini dikaitkan dengan kemurungan dan kecemasan kronis. Norepinefrin lebih terfokus pada pengerahan energi fisik dan level agresi ketika seseorang berada di bawah ancaman.
+Zat kimia otak ikut mewarnai keseharian. Perbedaan dalam sistem dopamin dikaitkan dengan tingkah impulsif dan gairah mengeksplorasi pengalaman baru. Serotonin bertugas menjaga keseimbangan suasana hati; defisit zat ini dikaitkan dengan kemurungan dan kecemasan kronis. Norepinefrin lebih terfokus pada pengerahan energi fisik dan level agresi ketika seseorang berada di bawah ancaman.
 
 **Teori Neurobiologis Kepribadian**
 Hans Eysenck lewat teori aktivasi kortikal berpendapat bahwa individu ekstravert pada dasarnya memiliki tingkat *arousal* otak yang rendah. Mereka lantas mengompensasinya dengan berburu stimulasi di luar. Orang-orang introvert, sebaliknya, sudah membawa tingkat *arousal* yang tinggi, membuat mereka memilih menarik diri dari keriuhan.
@@ -40560,7 +40559,7 @@ Pendekatan Psikodinamika (seperti pemikiran Freud, Jung, Adler, hingga Erikson) 
 
 Pendekatan Humanistik dari Rogers dan Maslow berdiri pada sudut yang lebih terang dengan menyoroti potensi manusia untuk tumbuh, aktualisasi diri, dan pencarian makna. Pandangannya memengaruhi dunia konseling untuk lebih menghargai pengalaman subjektif. Kendati demikian, konsep "aktualisasi diri" tetap sukar diukur secara objektif. Teori ini juga kerap dikritik karena dinilai terlalu optimis dan mengabaikan batasan biologis maupun lingkungan yang nyata-nyata mengikat manusia.
 
-Di ranah yang sepenuhnya terukur, Behavioristik dan Belajar Sosial (Pavlov, Skinner, Bandura) membaca kepribadian murni sebagai pola perilaku yang dipelajari lewat interaksi. Konsep pengondisian dan *self-efficacy* kokoh dalam uji empiris. Sayangnya, behaviorisme klasik yang memandang manusia sebagai mesin yang merespons rangsangan lingkungan sering terasa reduksionis, karena proses mental dan emosional diabaikan begitu saja.
+Di ranah yang sepenuhnya terukur, Behavioristik dan Belajar Sosial (Pavlov, Skinner, Bandura) membaca kepribadian terutama sebagai pola perilaku yang dipelajari lewat interaksi. Konsep pengondisian dan *self-efficacy* kokoh dalam uji empiris. Sayangnya, behaviorisme klasik yang memandang manusia sebagai mesin yang merespons rangsangan lingkungan sering terasa reduksionis, karena proses mental dan emosional diabaikan begitu saja.
 
 Pendekatan Trait (Allport, Cattell, Eysenck, hingga *Big Five*) memetakan sifat-sifat dasar yang menetap. Berkat tumpuan data kuantitatif, model ini bisa diandalkan untuk urusan praktis seperti seleksi karyawan. Celahnya, pendekatan ini lebih banyak mendeskripsikan sifat-sifat kepribadian tanpa sungguh-sungguh menjelaskan penyebab kemunculan sifat tersebut. Ia juga kerap luput menyadari bahwa seseorang bisa bersikap sangat berbeda di dua situasi yang berlainan.
 
@@ -40609,7 +40608,7 @@ Tokoh seperti Sigmund Freud, Carl Jung, dan Alfred Adler menekankan peran alam b
 Berfokus pada aktualisasi diri dan pengalaman subjektif. Carl Rogers mengembangkan *person-centered therapy* yang menonjolkan empati dan penerimaan tanpa syarat dari terapis. Pendekatan ini menciptakan ruang aman bagi klien untuk menyelaraskan *ideal self* dengan *self-image*. Seseorang yang merasa rendah diri dapat dibantu untuk lebih menerima dirinya sendiri melalui terapi ini.
 
 **Pendekatan Kognitif**  
-George Kelly dan Albert Ellis menyoroti peran proses berpikir dan skema kognitif. *Rational Emotive Behavior Therapy* (REBT) atau *Cognitive Behavioral Therapy* (CBT) digunakan untuk mengidentifikasi pola pikir irasional yang memicu masalah emosional. Klien yang sering mengalami serangan panik, misalnya, diajari untuk menyadari pikiran-pikiran katastrofik lalu menggantinya dengan pola pikir adaptif.
+George Kelly dan Albert Ellis menyoroti peran proses berpikir dan skema kognitif. Terapi kognitif seperti *Rational Emotive Behavior Therapy* (REBT) atau *Cognitive Behavioral Therapy* (CBT) digunakan untuk mengidentifikasi pola pikir irasional yang memicu masalah emosional. Klien yang sering mengalami serangan panik, misalnya, diajari untuk menyadari pikiran-pikiran katastrofik lalu menggantinya dengan pola pikir adaptif.
 
 **Pendekatan Trait**  
 Memahami sifat stabil klien melalui model *Big Five* membantu terapis menyesuaikan gaya komunikasi mereka. Jika hasil tes menunjukkan klien memiliki tingkat *neuroticism* tinggi atau cenderung mengarah pada *introversion*, konselor dapat merancang strategi *coping* yang lebih personal untuk meredam hambatan dalam situasi sosial.
@@ -40679,7 +40678,7 @@ Tes proyektif meminta individu merespons stimulus ambigu dengan interpretasi beb
 
 #### 2. Contoh Tes Proyektif
 
-- **Rorschach Inkblot Test**: Dikembangkan oleh psikolog Hermann Rorschach pada 1921, tes ini menyajikan 10 bercak tinta simetris (hitam-putih, berwarna, abu-abu). Individu diminta menyampaikan apa yang mereka lihat atau apa yang direpresentasikan oleh bercak tersebut. Respons dianalisis berdasarkan lokasi, determinan (bentuk, warna, bayangan), dan konten. Tes ini sering digunakan untuk mendeteksi masalah psikologis seperti gangguan pikiran saat pasien enggan terbuka.
+- **Rorschach Inkblot Test**: Dikembangkan oleh psikiater Hermann Rorschach pada 1921, tes ini menyajikan 10 bercak tinta simetris (hitam-putih, berwarna, abu-abu). Individu diminta menyampaikan apa yang mereka lihat atau apa yang direpresentasikan oleh bercak tersebut. Respons dianalisis berdasarkan lokasi, determinan (bentuk, warna, bayangan), dan konten. Tes ini sering digunakan untuk mendeteksi masalah psikologis seperti gangguan pikiran saat pasien enggan terbuka.
 - **Thematic Apperception Test (TAT)**: Dikembangkan oleh Henry Murray dan Christiana Morgan pada 1930-an. Tes ini memakai serangkaian kartu bergambar adegan sosial yang ambigu. Individu diinstruksikan menyusun cerita tentang gambar tersebut, termasuk apa yang terjadi sebelumnya, saat ini, pikiran karakter, dan hasilnya. Cerita tersebut dianalisis guna mengungkap tema berulang, *needs* (kebutuhan), konflik, serta persepsi interpersonal.
 - **Draw-a-Person Test (DAP)** dan **Kinetic Family Drawing (KFD)**: Menggunakan media menggambar manusia atau keluarga untuk memetakan kondisi mental. Analisis terfokus pada detail gambar, proporsi, lokasi, ekspresi wajah, serta aspek simbolis. Hal ini memberikan wawasan mengenai *body image* (citra tubuh), emosionalitas, kecemasan, atau tingkat agresi.
 - **Sentence Completion Test**: Individu melengkapi awalan kalimat yang rumpang (misalnya "Hal yang paling saya takuti adalah..."). Respons ini membantu menyingkap sikap, emosi, dan konflik pribadi.
@@ -40794,8 +40793,8 @@ Ryckman, R. M. (2012). *Theories of personality* (10th ed.). Cengage Learning. <
 Schultz, D. P., & Schultz, S. E. (2017). *Theories of personality* (11th ed.). Cengage Learning. <https://www.cengage.com/c/theories-of-personality-11e-schultz-schultz/9781305652958/>
 
 Suryabrata, S. (2011). *Psikologi kepribadian*. Rajawali Pers. <https://opac.ikbis.ac.id/index.php?p=show_detail&id=2550>',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -40900,7 +40899,7 @@ Dalam bagian selanjutnya, kita akan menggali lebih dalam **sistem saraf kamu**, 
 
 ## Memahami Sistem Saraf Fight or Flight
 
-Pernahkah kamu merasa jantung berdegup kencang, napas memburu, dan telapak tangan berkeringat saat harus berbicara di depan umum? Atau ketika hampir mengalami kecelakaan di jalan raya? Di balik rasa gugup itu bekerja sebuah mekanisme biologis yang telah menjaga nenek moyang kita tetap selamat selama ribuan tahun.
+Pernahkah kamu merasa jantung berdegup kencang, napas memburu, dan telapak tangan berkeringat saat harus berbicara di depan umum? Atau ketika hampir mengalami kecelakaan di jalan raya? Di balik rasa gugup itu bekerja sebuah mekanisme biologis yang telah menjaga nenek moyang kita tetap selamat selama waktu yang sangat panjang.
 
 Reaksi itu diatur oleh **Sistem Saraf Otonom**, pusat kendali otomatis tubuh kamu.
 
@@ -41166,7 +41165,7 @@ Cobalah rasakan perbedaan suhu udara yang terasa sejuk saat masuk melalui hidung
 Bayangkan pikiranmu adalah sebuah komputer yang memiliki terlalu banyak aplikasi terbuka secara bersamaan, menyebabkan sistem menjadi panas dan lambat (*lag*).
 
 - **Menarik napas (4):** Proses mengidentifikasi aplikasi yang tidak perlu.
-- **Menahan napas (7):** Momen ketika kamu menekan tombol *Shut Down*.
+- **Menahan napas (7):** Momen ketika kamu menutup aplikasi-aplikasi yang tidak perlu.
 - **Mengembuskan napas (8):** Proses membersihkan memori dan mendinginkan mesin.
 
 Setelah melakukan teknik ini, tubuh dan pikiranmu kembali bekerja dengan lebih segar, seperti komputer yang beban prosesornya sudah berkurang.
@@ -41187,7 +41186,7 @@ Meskipun kamu bisa merasakan manfaatnya segera, teknik 4-7-8 bekerja paling baik
 1. **Konsistensi:** Lakukan setidaknya dua kali sehari. Otot yang kuat tidak terbentuk hanya dengan pergi ke tempat fitnes sekali; hal yang sama berlaku untuk sistem sarafmu.
 2. **Jangan Terburu-buru:** Jika kamu tidak bisa menahan napas selama 7 hitungan di awal, jangan dipaksakan. Yang terpenting adalah menjaga rasio 4:7:8. Kamu bisa menghitung lebih cepat asalkan rasionya tetap konsisten.
 3. **Batasan Awal:** Jangan melakukan lebih dari 4 siklus per sesi selama bulan pertama latihan. Setelah terbiasa, kamu bisa meningkatkannya hingga maksimal 8 siklus.
-4. **Peringatan Keamanan:** Karena teknik ini bisa menyebabkan sedikit pusing pada awalnya (akibat penyesuaian kadar oksigen), **jangan pernah** melakukannya saat sedang menyetir atau mengoperasikan mesin berat sampai kamu tahu pasti bagaimana tubuhmu bereaksi.
+4. **Peringatan Keamanan:** Karena teknik ini bisa menyebabkan sedikit pusing pada awalnya (akibat penyesuaian pola napas), **jangan pernah** melakukannya saat sedang menyetir atau mengoperasikan mesin berat sampai kamu tahu pasti bagaimana tubuhmu bereaksi.
 
 ## Tabel Latihan Mandiri
 
@@ -41420,7 +41419,7 @@ Gunakan format tabel *thought records* berikut untuk berlatih secara mandiri saa
 
 **Penerapan Restrukturisasi Kognitif:**
 
-1. **Analisis Probabilitas:** Menggunakan logika untuk menilai situasi. Jika total kejadian adalah $n$ dan kegagalan adalah $f$, maka probabilitas kegagalan tunggal menentukan kompetensi seseorang secara keseluruhan adalah:
+1. **Analisis Probabilitas:** Menggunakan logika untuk menilai situasi. Jika total kejadian adalah $n$ dan kegagalan adalah $f$, maka rasio kegagalan terhadap total kejadian adalah:
 
 $$
 \lim_{n \to \infty} \frac{f}{n} \approx 0
@@ -41489,7 +41488,7 @@ $$
 
 ### 3. Ekspresi Kreatif
 
-Ketika kata-kata belum mampu mewakili sesaknya perasaan, ekspresi kreatif hadir sebagai media penyaluran nonverbal (*catharsis*).
+Ketika kata-kata belum mampu mewakili sesaknya perasaan, ekspresi kreatif hadir sebagai media penyaluran nonverbal.
 
 - **Seni Visual (Gambar & Warna):** Kamu tidak perlu menjadi seniman profesional. Menggunakan goresan warna gelap saat marah atau membuat garis tegas saat cemas merupakan bentuk pelepasan energi emosional.
 - **Musik dan Suara:** Mendengarkan musik yang selaras dengan suasana hati (lalu perlahan bertransisi ke tempo yang lebih tenang) membantu menyelaraskan detak jantung dan kestabilan emosi.
@@ -41704,7 +41703,7 @@ $$
 T - (W_w + W_k) \geq W_i
 $$
 
-Jika hasilnya negatif, berarti kamu sedang mengalami **defisit waktu** yang akan berujung pada stres kronis.
+Jika pertidaksamaan di atas tidak terpenuhi, berarti kamu sedang mengalami **defisit waktu** yang akan berujung pada stres kronis.
 
 **Tugas Kamu:**
 
@@ -42002,8 +42001,8 @@ Uchino, B. N. (2006). Social support and health: A review of physiological proce
 American Psychological Association. (2020). *Publication manual of the American Psychological Association* (7th ed.). [https://doi.org/10.1037/0000165-000](https://doi.org/10.1037/0000165-000)
 
 World Health Organization. (2020). *Doing what matters in times of stress: An illustrated guide*. World Health Organization. [https://apps.who.int/iris/handle/10665/331901](https://apps.who.int/iris/handle/10665/331901)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -42403,7 +42402,7 @@ Kotak yang tercentang sejak awal mengubah "biaya kognitif" pengguna. Untuk menol
 
 Penerapan pilihan standar ini banyak dijumpai dalam berbagai skenario praktis:
 
-- **Keuangan (Tabungan Pensiun):** Banyak perusahaan menerapkan sistem pendaftaran otomatis (*automatic enrollment*). Karyawan langsung menyisihkan $3\text{\%}$ gaji ke dana pensiun, kecuali jika mereka menyatakan keberatan secara aktif. Hasilnya, akumulasi dana pensiun pekerja meningkat pesat.
+- **Keuangan (Tabungan Pensiun):** Banyak perusahaan menerapkan sistem pendaftaran otomatis (*automatic enrollment*). Karyawan langsung menyisihkan $3\text{\%}$ gaji ke dana pensiun, kecuali jika mereka menyatakan keberatan secara aktif. Hasilnya, tingkat partisipasi karyawan dalam program pensiun jauh lebih tinggi.
 - **Pelestarian Lingkungan (Cetak Dua Sisi):** Sebuah universitas mengubah pengaturan bawaan printer kampusnya dari cetak satu sisi menjadi cetak bolak-balik (*duplex*). Tanpa melarang pencetakan satu sisi, langkah sederhana ini berhasil menghemat penggunaan kertas hingga jutaan lembar per tahun.
 - **E-commerce (Metode Pembayaran):** Menyimpan kartu kredit yang terakhir digunakan sebagai pilihan utama saat pembayaran (*checkout*) terbukti mempercepat proses transaksi sekaligus mendongkrak angka konversi penjualan.
 
@@ -42653,7 +42652,7 @@ Alih-alih menyajikan data mentah, sajikan data dalam unit yang dipahami oleh "Si
 
 Manusia belajar memproses informasi lewat perbandingan. Menampilkan angka tunggal yang terisolasi sering kali membuat otak kesulitan memahami nilainya secara riil.
 
-Sebagai analogi, bayangkan kamu melihat label nutrisi bertuliskan "300 Kalori". Bagi kebanyakan orang, angka ini sangat abstrak. Namun, jika label tersebut diganti dengan kalimat **"300 Kalori = 45 Menit Jalan Cepat"**, hubungan antara makanan tersebut dan usaha fisik yang harus dikeluarkan langsung terasa nyata.
+Sebagai analogi, bayangkan kamu melihat label nutrisi bertuliskan "300 Kalori". Bagi kebanyakan orang, angka ini sangat abstrak. Namun, jika label tersebut diganti dengan kalimat seperti **"300 Kalori = 45 Menit Jalan Cepat"** (angkanya sekadar ilustrasi), hubungan antara makanan tersebut dan usaha fisik yang harus dikeluarkan langsung terasa nyata.
 
 #### 3. Membuat Simulasi Masa Depan (Visualisasi)
 
@@ -42970,7 +42969,7 @@ Gambaran *Roach Motel* yang lebih lengkap adalah proses menghapus akun yang seng
 3. Pengguna dialihkan ke halaman survei.
 4. Email verifikasi baru dikirim setelah jeda 24 jam.
 
-Langkah ketiga dan keempat sebenarnya tidak perlu. Keduanya hanya ditambahkan agar proses penghapusan berjalan lambat.
+Langkah ketiga dan jeda 24 jam pada langkah keempat sebenarnya tidak perlu. Keduanya hanya ditambahkan agar proses penghapusan berjalan lambat.
 
 ## 4\. Tanggung Jawab Etis Choice Architect
 
@@ -43083,7 +43082,7 @@ Isu lingkungan sering kali dirasa terlalu besar untuk ditangani sendiri. Arsitek
 Kamu mungkin pernah melihat kartu petunjuk di kamar hotel yang meminta tamu untuk menggunakan kembali handuk mereka.
 
 - **Pesan Tradisional:** Imbauan standar seperti "Bantu kami menyelamatkan lingkungan" terbukti kurang efektif karena terlalu umum.
-- **Nudge berbasis Bukti Sosial (Social Proof):** Kalimat diubah menjadi "75% tamu yang menginap di kamar ini menggunakan kembali handuk mereka." Perubahan sederhana ini menyentuh sisi psikologis manusia yang ingin menyesuaikan diri dengan norma kelompok.
+- **Nudge berbasis Bukti Sosial (Social Proof):** Kalimat diubah menjadi "Hampir 75% tamu yang diminta ikut program penghematan sumber daya ini membantu dengan memakai handuk lebih dari sekali." Perubahan sederhana ini menyentuh sisi psikologis manusia yang ingin menyesuaikan diri dengan norma kelompok.
 
 Manusia secara alami cenderung mengikuti apa yang dianggap wajar oleh kelompok sosialnya. Berdasarkan penelitian, pesan yang menyoroti norma sosial ini berhasil meningkatkan penggunaan kembali handuk sebesar **26%** dibandingkan dengan imbauan lingkungan yang standar.
 
@@ -43245,8 +43244,8 @@ Thaler, R. H., & Sunstein, C. R. (2003). Libertarian paternalism. *American Econ
 Thaler, R. H., & Sunstein, C. R. (2008). *Nudge: Improving decisions about health, wealth, and happiness*. Yale University Press. <https://lccn.loc.gov/2007047528>
 
 Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science*, *185*(4157), 1124-1131. <https://doi.org/10.1126/science.185.4157.1124>',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -43717,7 +43716,7 @@ Untuk melihat bagaimana kriteria penilaian diterapkan dalam situasi nyata, mari 
 
 Bayangkan kamu dan pasangan sedang berencana membeli rumah pertama. Saat ini, ada 3 kandidat rumah yang menjadi alternatif pilihan. Sebelum mulai melakukan survei fisik, kamu harus menentukan kriteria penilaian terlebih dahulu agar tidak mudah terpikat oleh aspek sekunder seperti "taman yang asri", padahal lokasinya sangat jauh dari tempat kerja.
 
-Berikut adalah contoh identifikasi kriteria penilaian yang bisa kamu buat:
+Berikut adalah sebagian contoh identifikasi kriteria penilaian yang bisa kamu buat:
 
 1. **Jarak ke Kantor:** $D \le 15$ km (Kriteria Independen).
 2. **Harga Rumah:** $P \le 1$ miliar rupiah (Kriteria Terukur).
@@ -44123,7 +44122,7 @@ Hasil awal matriks menunjukkan **Lokasi A** unggul tipis karena kriteria "Waktu 
 Untuk menguji keputusan ini, manajer melakukan analisis sensitivitas:
 
 *   **Skenario:** Harga bahan bakar melonjak sehingga biaya logistik dari Lokasi B membengkak.
-*   **Langkah Pengujian:** Naikkan bobot kriteria "Biaya Operasional" dari semula 20% menjadi 40%.
+*   **Langkah Pengujian:** Turunkan skor Lokasi B pada kriteria "Biaya Operasional" sesuai lonjakan biayanya, lalu naikkan bobot kriteria tersebut dari semula 20% menjadi 40%.
 *   **Dampak Akhir:** Skor total Lokasi B merosot jauh di bawah Lokasi A. Ini menunjukkan bahwa dalam skenario ini Lokasi A merupakan keputusan yang tangguh menghadapi risiko fluktuasi biaya operasional.
 
 ### 6. Menggeser Bobot dari Seimbang ke Dominan
@@ -44302,7 +44301,7 @@ $$
 $$
 </div>
 
-*Catatan: Rumus di atas tidak valid jika Skala A berbeda dengan Skala B.*
+*Catatan: Jika Skala A berbeda dengan Skala B, penjumlahan langsung di atas tidak menghasilkan total skor yang benar.*
 
 ## 3. Strategi Melawan Bias
 
@@ -44514,8 +44513,8 @@ Pugh, S. (1990). *Total design: Integrated methods for successful product engine
 Saaty, T. L. (1980). *The analytic hierarchy process: Planning, priority setting, resource allocation*. McGraw-Hill. [https://lccn.loc.gov/79041060](https://lccn.loc.gov/79041060)
 
 Triantaphyllou, E. (2000). *Multi-criteria decision making methods: A comparative study*. Kluwer Academic Publishers. [https://doi.org/10.1007/978-1-4757-3157-6](https://doi.org/10.1007/978-1-4757-3157-6)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -44562,7 +44561,7 @@ Melalui lensa ekspresif, novel *9 Summers 10 Autumns* berfungsi sebagai media ka
 
 ### Membandingkan Biografi dan Fiksi
 
-Jika kita membandingkan data biografi asli Iwan Setyawan dengan representasi fiksi dalam bab-bab awal novel, kita dapat mengidentifikasi bagaimana penulis memproyeksikan memori masa kecilnya di Batu secara langsung ke dalam teks. Batu yang dingin dan agraris juga dikonstruksikan sebagai metafora bagi kehangatan batin keluarga yang melindungi mereka dari kemiskinan ekonomi. Kontras biografis ini terlihat jelas ketika kita membandingkannya dengan novel otobiografis lain seperti *Laskar Pelangi* karya Andrea Hirata, tempat kemiskinan Belitung digambarkan lewat perjuangan kolektif di sekolah dasar yang reyot, sedangkan dalam *9 Summers 10 Autumns*, perjuangan Iwan lebih difokuskan pada dinamika domestik rumah mungilnya.
+Jika kita membandingkan data biografi asli Iwan Setyawan dengan representasi fiksi dalam bab-bab awal novel, kita dapat mengidentifikasi bagaimana penulis memproyeksikan memori masa kecilnya di Batu secara langsung ke dalam teks. Batu yang dingin dan agraris juga dikonstruksikan sebagai metafora bagi kehangatan batin keluarga yang melindungi mereka dari beratnya himpitan kemiskinan. Kontras biografis ini terlihat jelas ketika kita membandingkannya dengan novel otobiografis lain seperti *Laskar Pelangi* karya Andrea Hirata, tempat kemiskinan Belitung digambarkan lewat perjuangan kolektif di sekolah dasar yang reyot, sedangkan dalam *9 Summers 10 Autumns*, perjuangan Iwan lebih difokuskan pada dinamika domestik rumah mungilnya.
 
 ### Batas Antara Penulis dan Karya
 
@@ -44721,7 +44720,7 @@ Dalam novel otobiografis *9 Summers 10 Autumns*, kekuatan narasi banyak dipengar
 2. **Bapak (Abdul Hasim)**
    Bapak adalah sosok kepala keluarga yang gigih, mandiri, dan pekerja keras. Beliau bekerja bertahun-tahun sebagai sopir angkot dengan impian memiliki mobil sendiri demi menaikkan derajat ekonomi keluarga:
    
-   Setelah beberapa tahun menyopir, Bapak membeli mobil bekas seharga sekitar dua juta pada 1980 dari tabungan berpuluh-puluh tahun (Hlm. 26). Bagi keluarga, itu sukses yang cukup besar pada masa itu dan membanggakan, sebab Bapak tak perlu lagi menyetor sebagian penghasilannya kepada juragan.
+   Setelah beberapa tahun menyopir, Bapak membeli mobil bekas seharga sekitar dua juta pada 1980 dari tabungan bertahun-tahun (Hlm. 26). Bagi keluarga, itu sukses yang cukup besar pada masa itu dan membanggakan, sebab Bapak tak perlu lagi menyetor sebagian penghasilannya kepada juragan.
 
 3. **Ibu (Ngatinah)**
    Ibu adalah cermin ketegaran, kelembutan, dan kebijaksanaan. Dengan penuh kesabaran, Ibu mampu mengelola keuangan keluarga yang sangat terbatas dan menyatukan seluruh anggota keluarga di bawah atap rumah yang mungil:
@@ -44778,7 +44777,7 @@ Selain tokoh utama, kehadiran tokoh pendukung dalam novel *9 Summers 10 Autumns*
 4. **Mira (Denok)**
    Adik bungsu Iwan yang berhati lembut, penuh kasih sayang, sensitif, namun gigih beradaptasi dengan dunia profesional berkat bimbingan mentornya:
    
-   Hati Mira begitu lunak dan mudah tersentuh; dalam sedih maupun bahagia, “air mata adalah bahasanya” (Hlm. 55). Ia jujur tanpa retak, meski kadang retak karena menggenggam masa lalu terlalu kuat. Ia juga tak pernah meminta apa pun kepada orang tua, dan ia sungguh memahami keterbatasan keluarganya.
+   Hati Mira begitu lunak dan mudah tersentuh; dalam sedih maupun bahagia, “air mata adalah bahasanya” (Hlm. 55). Kejujurannya tanpa retak, meski dirinya kadang retak karena menggenggam masa lalu terlalu kuat. Ia juga tak pernah meminta apa pun kepada orang tua, dan ia sungguh memahami keterbatasan keluarganya.
 
    Semasa kuliah, Mira yang hangat mengenal Bu Tata, perempuan berpandangan luas berlatar pendidikan luar negeri yang menjadi jendela baru baginya. Lewat beberapa proyek bersama Bu Tata, Mira mulai bermain-main dengan internet dan bahasa Inggris serta mengenal etika profesional. Berkat Bu Tata pula Mira bisa bekerja di Komisi Flu Burung Indonesia di Jakarta (Hlm. 57–58).
 
@@ -44848,11 +44847,11 @@ Untuk memahami kontras spasial ini secara lebih terstruktur, berikut perbandinga
 | **Status Ekonomi** | Kemiskinan kelas pekerja (anak sopir angkot). | Kemapanan kelas atas (direktur riset korporat). |
 | **Efek Psikologis** | Rasa memiliki (*belonging*) meskipun serba terbatas. | Kesepian eksistensial (*alienation*) di tengah kemewahan. |
 
-Kontras ini menjadi sumber utama konflik batin tokoh Iwan. Keberadaannya di New York memicu kerinduan mendalam (*nostalgia*) terhadap Kota Batu, membuktikan bahwa identitas sejatinya ditentukan oleh nilai-nilai kesederhanaan yang ia pelajari di kaki Gunung Panderman.
+Kontras ini menjadi sumber utama konflik batin tokoh Iwan. Keberadaannya di New York memicu kerinduan mendalam (*nostalgia*) terhadap Kota Batu, menunjukkan bahwa identitas sejatinya berakar pada nilai-nilai kesederhanaan yang ia pelajari di kaki Gunung Panderman.
 
 ### Nilai Sosial Kemiskinan dan Kemakmuran
 
-*Bagaimana latar sosial kemiskinan di Kota Batu pada tahun 1970-an membentuk cara pandang Iwan terhadap nilai sebuah materi atau uang ketika ia sudah hidup berkecukupan di New York? Apakah kemakmuran finansial melunturkan nilai-nilai moral kesederhanaan yang diajarkan oleh ibunya?*
+*Bagaimana latar sosial kemiskinan di Kota Batu pada dekade 1970-an hingga 1990-an membentuk cara pandang Iwan terhadap nilai sebuah materi atau uang ketika ia sudah hidup berkecukupan di New York? Apakah kemakmuran finansial melunturkan nilai-nilai moral kesederhanaan yang diajarkan oleh ibunya?*
 
 ### Pilihan Kata yang Membedakan Kedua Latar
 
@@ -44879,7 +44878,7 @@ Amanat adalah pesan dari pengarang yang disampaikan melalui cerita. Amanat dapat
 
 ### Membedah Personifikasi dan Metafora
 
-Analisis stilistika dalam novel ini menunjukkan penggunaan majas personifikasi dan metafora secara dominan untuk menggambarkan kerinduan. Pengarang menuliskan, *''Ibuku, hatinya putih, ia adalah puisi hidupku''* (Hlm. 35) sebagai metafora ketulusan, serta *''keringatnya menetes di atas atap rumah mungilku''* (Hlm. 51) yang secara kiasan melambangkan pengorbanan saudara perempuannya. Pilihan majas puitis ini secara langsung mengomunikasikan rasa sentimental dan keintiman emosional kepada pembaca.
+Analisis stilistika dalam novel ini menunjukkan penggunaan majas personifikasi dan metafora untuk menggambarkan ketulusan dan pengorbanan keluarga. Pengarang menuliskan, *''Ibuku, hatinya putih, ia adalah puisi hidupku''* (Hlm. 35) sebagai metafora ketulusan, serta *''keringatnya menetes di atas atap rumah mungilku''* (Hlm. 51) yang secara kiasan melambangkan pengorbanan saudara perempuannya. Pilihan majas puitis ini secara langsung mengomunikasikan rasa sentimental dan keintiman emosional kepada pembaca.
 
 ### Keintiman Sudut Pandang Persona Pertama
 
@@ -44931,7 +44930,7 @@ Ekspresi spiritual ini menegaskan bahwa ketaatan kepada Tuhan merupakan bagian m
 
 ### Mekanisme Pertahanan Mental Tokoh Utama
 
-Analisis terhadap dimensi religi menunjukkan bahwa aktivitas spiritual seperti salat tahajud dan tadarus Al-Qur''an melampaui kewajiban ritual formal. Praktik keagamaan ini berfungsi sebagai mekanisme pertahanan batin (*coping mechanism*) tokoh utama. Ketika tertekan oleh kesepian di New York, Iwan mengingat kembali doa-doa yang diajarkan ibunya di masa kecil: *''aku menemukan kedamaian yang luas dalam salat... ada yang tersembuhkan dalam salat Tahajut''* (Hlm. 109-110). Nilai religi ini menjadi pegangan psikologis yang menjaga ketenangan dan keteguhan jiwanya di tengah lingkungan sekuler perantauan.
+Analisis terhadap dimensi religi menunjukkan bahwa aktivitas spiritual seperti salat tahajud dan tadarus Al-Qur''an melampaui kewajiban ritual formal. Praktik keagamaan ini berfungsi sebagai mekanisme pertahanan batin (*coping mechanism*) tokoh utama. Ketika tertekan oleh kesepian di New York, Iwan menemukan ketenangan dalam salat: *''aku menemukan kedamaian yang luas dalam salat... ada yang tersembuhkan dalam salat Tahajut''* (Hlm. 109-110). Nilai religi ini menjadi pegangan psikologis yang menjaga ketenangan dan keteguhan jiwanya di tengah lingkungan sekuler perantauan.
 
 ### Iman di Lingkungan Megapolitan yang Sekuler
 
@@ -44962,7 +44961,7 @@ Kenangan masa kecil ini terekspresikan sebagai fondasi ketangguhan mental Iwan d
 
 ### Keterbatasan Fasilitas yang Memicu Tekad
 
-Melalui telaah biografis terhadap bab masa kecil Iwan, kita melihat bagaimana keterbatasan fasilitas belajar fisik (seperti belajar di bawah redupnya lampu minyak petromaks di Batu) dimanfaatkan oleh pengarang untuk memvalidasi dorongan psikologisnya. Keterbatasan ruang tidur dan mainan secara ekspresif didefinisikan kembali oleh penulis sebagai ''bahan bakar'' yang memicu tekad kuat untuk mengeluarkan keluarganya dari kemiskinan. Dalam novel, keterbatasan itu tidak tampil sebagai trauma yang melumpuhkan.
+Melalui telaah biografis terhadap bab masa kecil Iwan, kita melihat bagaimana keterbatasan fasilitas belajar fisik (seperti belajar di bawah lampu minyak di Batu) dimanfaatkan oleh pengarang untuk memvalidasi dorongan psikologisnya. Keterbatasan ruang tidur dan mainan secara ekspresif didefinisikan kembali oleh penulis sebagai ''bahan bakar'' yang memicu tekad kuat untuk mengeluarkan keluarganya dari kemiskinan. Dalam novel, keterbatasan itu tidak tampil sebagai trauma yang melumpuhkan.
 
 ### Dari Masa Kecil ke Teladan Orang Tua
 
@@ -45025,7 +45024,7 @@ Mbak Isa juga merelakan cita-cita kuliahnya demi masa depan adik-adiknya, serta 
 
 Sementara Mbak Inan menanamkan *sentimental sensitivity* (kepekaan emosional) terhadap keindahan seni sastra dan puisi dalam kehidupan mereka. Dialah yang mengajari adik-adiknya membaca puisi, dari intonasi sampai penghayatan, hingga menurut Iwan “rasa sentimental memasuki darah kami” (Hlm. 44).
 
-Ketekunan dan keterampilan Rini Agustina serta kelembutan hati (*soft-heartedness*) Mira (Denok) semakin melengkapi representasi kehangatan keluarga Iwan Setyawan. Rini bekerja dengan tekun di antara alat dapur, buku pasien, sapu, dan kain pel, dan ketegarannya mencari uang melelehkan hati seluruh keluarga (Hlm. 51). Mira berhati lunak dan mudah tersentuh, jujur tanpa retak, meski kadang retak karena menggenggam masa lalu terlalu kuat (Hlm. 55).
+Ketekunan dan keterampilan Rini Agustina serta kelembutan hati (*soft-heartedness*) Mira (Denok) semakin melengkapi representasi kehangatan keluarga Iwan Setyawan. Rini bekerja dengan tekun di antara alat dapur, buku pasien, sapu, dan kain pel, dan ketegarannya mencari uang melelehkan hati seluruh keluarga (Hlm. 51). Mira berhati lunak dan mudah tersentuh, jujur tanpa retak, meski hatinya kadang retak karena menggenggam masa lalu terlalu kuat (Hlm. 55).
 
 ### Rantai Motivasi dan Tanggung Jawab Moral
 
@@ -45144,8 +45143,8 @@ Sihombing, E. L. (2026). Analisis Novel “Satu Per Tiga” Karya Ryandi Rachman
 Supriyanto, A., Astuti, C. W., & Munifah, S. (2023). Analisis Struktural Novel Tempat Paling Sunyi Karya Arafat Nur. LEKSIS: Jurnal Pendidikan Bahasa Dan Sastra Indonesia, 3(1). [https://jurnal.stkippgriponorogo.ac.id/index.php/Leksis/article/view/240](https://jurnal.stkippgriponorogo.ac.id/index.php/Leksis/article/view/240)
 
 Thene, R. M., Robot, M., & Djokaho, M. P. E. (2025). Analisis Sturktur Alur dalam Novel “Sang Guru” Karya Gerson Poyk. Optimisme: Jurnal Bahasa, Sastra, Dan Budaya, 6(1). [https://ejurnal.undana.ac.id/index.php/optimisme/article/view/22275](https://ejurnal.undana.ac.id/index.php/optimisme/article/view/22275)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -45207,7 +45206,7 @@ $$
 
 ## Melepas Kelebihan Energi Inti
 
-Inti atom dijaga oleh gaya nuklir kuat. Namun, gaya ini hanya bekerja efektif jika jumlah proton dan neutron berada dalam rasio yang tepat.
+Inti atom dijaga oleh gaya nuklir kuat. Inti cenderung lebih stabil jika jumlah proton dan neutron berada dalam rasio yang tepat.
 
 - **Ketidakstabilan Energi:** Inti yang tidak stabil memiliki kelebihan energi internal.
 - **Pencapaian Level Energi Rendah:** Alam semesta selalu cenderung menuju keadaan energi yang paling rendah (paling malas). Peluruhan beta adalah cara inti atom melepaskan energi berlebih tersebut agar bisa beristirahat dalam keadaan stabil.
@@ -45496,7 +45495,7 @@ Pengetahuan tentang peluruhan $\beta^+$ ternyata terpakai di dunia medis, tepatn
 
 **Skenario Penggunaan:**
 
-1. Pasien disuntik dengan cairan radioaktif (tracer) yang mengalami peluruhan $\beta^+$, biasanya Fluorin-18 (${}^{18}\text{F}$).
+1. Pasien disuntik dengan cairan radioaktif (tracer) yang mengalami peluruhan $\beta^+$, biasanya fluorodeoksiglukosa (FDG), yaitu molekul mirip glukosa yang ditandai dengan Fluorin-18 (${}^{18}\text{F}$).
 2. Tracer ini lebih banyak diserap oleh sel-sel kanker yang sangat aktif mengonsumsi glukosa.
 3. Di dalam tubuh, ${}^{18}\text{F}$ meluruh dan memancarkan **positron**.
 4. Positron bertemu elektron dalam tubuh, terjadi **anihilasi**, dan memancarkan sinar gamma.
@@ -45580,7 +45579,7 @@ Ada faktor **Energi Ambang (Threshold Energy)**:
 1. **Peluruhan Beta Plus ($\beta^+$):** Membutuhkan energi cadangan setidaknya $1.022 \text{ MeV}$. Jika perbedaan massa antara inti induk dan anak kurang dari ini, peluruhan $\beta^+$ **mustahil** terjadi secara spontan.
 2. **Penangkapan Elektron (EC):** Tidak memerlukan ambang energi sebesar itu. Oleh karena itu, bagi isotop yang miskin energi tapi ingin menjadi stabil, penangkapan elektron adalah satu-satunya jalan keluar.
 
-*Hipotesis Fisika Nuklir: Tanpa mekanisme penangkapan elektron, sejumlah isotop radioaktif akan terperangkap dalam status tidak stabil secara permanen karena energi peluruhannya tidak mencapai ambang yang diperlukan untuk peluruhan beta plus.*
+*Catatan Fisika Nuklir: Tanpa mekanisme penangkapan elektron, sejumlah isotop radioaktif akan terperangkap dalam status tidak stabil secara permanen karena energi peluruhannya tidak mencapai ambang yang diperlukan untuk peluruhan beta plus.*
 
 ### Sinar-X Karakteristik dan Elektron Auger
 
@@ -45693,7 +45692,7 @@ Ketika antineutrino menabrak proton dalam tangki air besar, ia menghasilkan neut
 Meskipun terdengar seperti fiksi ilmiah, neutrino memiliki kegunaan nyata:
 
 1. **Tomografi Bumi:** Ilmuwan menggunakan neutrino yang dihasilkan di atmosfer untuk memetakan kepadatan inti bumi.
-2. **Pemantauan Reaktor Nuklir:** Karena reaktor menghasilkan antineutrino dalam jumlah besar, badan pengawas internasional dapat mendeteksi apakah sebuah negara sedang memproduksi plutonium untuk senjata nuklir hanya dengan menempatkan detektor neutrino di luar gedung reaktor tanpa harus masuk ke dalam.
+2. **Pemantauan Reaktor Nuklir:** Karena reaktor menghasilkan antineutrino dalam jumlah besar, badan pengawas internasional berpotensi mendeteksi apakah sebuah negara sedang memproduksi plutonium untuk senjata nuklir dengan menempatkan detektor neutrino di luar gedung reaktor tanpa harus masuk ke dalam.
 3. **Astronomi Neutrino:** Tidak seperti cahaya yang bisa terhalang debu angkasa, neutrino dari ledakan bintang (Supernova) sampai ke bumi tanpa hambatan, memberikan informasi langsung tentang apa yang terjadi di bagian dalam bintang.
 
 ### Sifat Neutrino dan Antineutrino
@@ -45711,7 +45710,7 @@ Meskipun terdengar seperti fiksi ilmiah, neutrino memiliki kegunaan nyata:
 
 ## Spektrum Energi Kontinu
 
-Bayangkan sebuah petasan yang selalu meledak menjadi tepat dua bagian. Setiap kali meledak, kedua bagian itu akan terlempar dengan kecepatan yang selalu identik. Inilah yang terjadi pada **Peluruhan Alfa**. Namun, dalam **Peluruhan Beta**, ceritanya sangat berbeda. Ibarat petasan yang pecah, potongannya bisa terlempar dengan kecepatan yang berubah-ubah setiap saat, seolah-olah ada pencuri yang mengambil sebagian energinya.
+Bayangkan sebuah petasan yang selalu meledak menjadi tepat dua bagian. Setiap kali meledak, setiap bagian akan terlempar dengan kecepatan yang sama dari satu ledakan ke ledakan berikutnya. Inilah yang terjadi pada **Peluruhan Alfa**. Namun, dalam **Peluruhan Beta**, ceritanya sangat berbeda. Ibarat petasan yang pecah, potongannya bisa terlempar dengan kecepatan yang berubah-ubah setiap saat, seolah-olah ada pencuri yang mengambil sebagian energinya.
 
 Fenomena inilah yang kita sebut sebagai **Spektrum Energi Kontinu**.
 
@@ -45883,7 +45882,7 @@ $$
 
 Hukum kekekalan ini punya kegunaan nyata, salah satunya dalam **Pemantauan Reaktor Nuklir**.
 
-Reaktor nuklir menghasilkan aliran antineutrino yang sangat besar sebagai hasil sampingan dari peluruhan beta di dalam bahan bakar uranium. Karena hukum kekekalan bilangan lepton mewajibkan produksi antineutrino setiap kali elektron (partikel beta) tercipta, para ilmuwan bisa menghitung jumlah antineutrino yang keluar untuk:
+Reaktor nuklir menghasilkan aliran antineutrino yang sangat besar sebagai hasil sampingan dari peluruhan beta di dalam bahan bakar reaktor. Karena hukum kekekalan bilangan lepton mewajibkan produksi antineutrino setiap kali elektron (partikel beta) tercipta, para ilmuwan bisa menghitung jumlah antineutrino yang keluar untuk:
 
 1. Mengetahui berapa banyak daya yang dihasilkan reaktor tanpa harus masuk ke dalam gedung.
 2. Memastikan tidak ada material nuklir yang dicuri atau disalahgunakan untuk senjata (non-proliferasi), karena tanda tangan antineutrino akan berubah jika komposisi bahan bakar berubah.
@@ -45920,7 +45919,7 @@ $$
 
 Pernahkah terlihat foto kolam pendingin reaktor nuklir yang memancarkan pendaran cahaya biru neon yang cantik tetapi terkesan berbahaya? Cahaya itu berasal dari sebuah fenomena fisika yang disebut **Radiasi Cherenkov**.
 
-Dalam bagian ini, kita akan mempelajari bagaimana elektron berkecepatan tinggi yang terutama dihasilkan dari **peluruhan beta** menimbulkan pendaran biru ini saat mereka melintasi medium seperti air.
+Dalam bagian ini, kita akan mempelajari bagaimana elektron berkecepatan tinggi, misalnya dari **peluruhan beta**, menimbulkan pendaran biru ini saat mereka melintasi medium seperti air.
 
 ### 1. Batas Kecepatan dalam Medium
 
@@ -45983,13 +45982,13 @@ Semakin pendek panjang gelombangnya (semakin tinggi frekuensinya), semakin banya
 
 Di balik keindahannya, radiasi Cherenkov berguna dalam sains dan keamanan:
 
-- **Pemantauan Reaktor Nuklir:** Pendaran biru di kolam bahan bakar bekas adalah indikator visual langsung bahwa material tersebut masih sangat radioaktif (mengalami peluruhan beta aktif). Jika cahaya biru meredup, itu menandakan aktivitas radioaktif telah menurun.
+- **Pemantauan Reaktor Nuklir:** Pendaran biru di kolam bahan bakar bekas adalah indikator visual bahwa material tersebut masih sangat radioaktif. Jika cahaya biru meredup, itu menandakan aktivitas radioaktif telah menurun.
 - **Detektor Neutrino (Super-Kamiokande):** Di Jepang, terdapat tangki air raksasa di bawah tanah untuk mendeteksi neutrino. Ketika neutrino menabrak molekul air, ia menghasilkan elektron atau muon berkecepatan tinggi yang memicu radiasi Cherenkov. Sensor cahaya (photomultiplier tube atau PMT) menangkap pendaran ini untuk mempelajari neutrino tersebut.
 - **Terapi Radiasi:** Dalam bidang medis, radiasi Cherenkov dapat digunakan untuk memverifikasi apakah dosis radiasi yang ditembakkan ke tubuh pasien sudah tepat mengenai target tumor dengan memantau cahaya yang dihasilkan di dalam jaringan tubuh.
 
 **Pikirkan tentang ini:** *Jika seseorang berada di ruang hampa udara, mungkinkah terlihat radiasi Cherenkov? Ingat kembali bahwa fenomena ini mensyaratkan adanya medium tempat cahaya bisa dilampaui.*
 
-> **Kesimpulan Singkat:** Radiasi Cherenkov adalah tanda utama peluruhan beta yang bisa dilihat. Elektron yang berlari lebih cepat dari cahaya di dalam air menciptakan gelombang kejut optik, menghasilkan pendaran biru yang membuat proses nuklir yang biasanya tak kasat mata bisa terlihat.
+> **Kesimpulan Singkat:** Radiasi Cherenkov adalah salah satu tanda peluruhan beta yang bisa dilihat. Elektron yang berlari lebih cepat dari cahaya di dalam air menciptakan gelombang kejut optik, menghasilkan pendaran biru yang membuat proses nuklir yang biasanya tak kasat mata bisa terlihat.
 
 <!-- Chapter: 10_laju-peluruhan-dan-waktu-paruh -->
 
@@ -46256,7 +46255,7 @@ Partikel beta (baik elektron $\beta^-$ maupun positron $\beta^+$) adalah partike
 Sebagai perbandingan sederhana:
 
 - **Partikel Alfa:** Dihentikan oleh selembar kertas atau lapisan luar kulit mati manusia.
-- **Partikel Beta:** Dapat menembus kertas dan masuk ke dalam jaringan kulit hingga beberapa milimeter atau sentimeter, tergantung energinya.
+- **Partikel Beta:** Dapat menembus kertas dan masuk ke dalam jaringan kulit hingga beberapa milimeter, tergantung energinya.
 - **Sinar Gamma/Sinar-X:** Memerlukan timbal tebal atau beton untuk dihentikan.
 
 > **Analogi Sederhana:** Bayangkan partikel alfa sebagai sebuah bola bowling yang besar tetapi lambat (mudah dihentikan oleh rintangan kecil), sedangkan partikel beta adalah peluru senapan angin yang kecil dan cepat. Peluru ini bisa menembus papan kayu tipis, tetapi akan terhenti jika mengenai dinding plastik yang cukup tebal.
@@ -46359,8 +46358,8 @@ Dalam pabrik kertas, sumber beta digunakan untuk mengukur ketebalan kertas secar
 7. Pauli, W. (1930). [Surat terbuka kepada peserta pertemuan fisika di Tübingen, Zürich, 4 Desember 1930 (terjemahan Inggris dikutip dalam bahan kuliah PHYS 5380, Southern Methodist University)](https://www.physics.smu.edu/ryszard/5380fa20/lecture-4.pdf).
 
 8. Wu, C. S., Ambler, E., Hayward, R. W., Hoppes, D. D., & Hudson, R. P. (1957). [Experimental Test of Parity Conservation in Beta Decay](https://doi.org/10.1103/PhysRev.105.1413). *Physical Review*, 105(4), 1413-1415. https://doi.org/10.1103/PhysRev.105.1413',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -46569,7 +46568,7 @@ Bayangkan sebuah panggung teater yang tiba-tiba gelap gulita di tengah pertunjuk
 
 ## 2. Mengapa Piala Dunia 1950 Digelar di Brasil?
 
-FIFA berada dalam krisis. Tidak ada negara Eropa yang sanggup (secara finansial maupun infrastruktur) untuk menjadi tuan rumah. Brasil muncul sebagai penyelamat dengan syarat yang sangat politis. Mereka bersedia menjadi tuan rumah asalkan turnamen diundur ke tahun 1950 agar mereka punya waktu membangun stadion **Maracanã** yang megah.
+FIFA berada dalam krisis. Tidak ada negara Eropa yang sanggup (secara finansial maupun infrastruktur) untuk menjadi tuan rumah. Brasil muncul sebagai penyelamat dengan satu syarat. Mereka bersedia menjadi tuan rumah asalkan turnamen diundur ke tahun 1950 agar mereka punya waktu membangun stadion **Maracanã** yang megah.
 
 > **Analogi:** Jika dunia adalah sebuah rumah yang baru saja terbakar, Brasil adalah tetangga yang menawarkan halaman belakangnya untuk mengadakan pesta rekonsiliasi, sementara pemilik rumah aslinya masih sibuk memperbaiki atap yang runtuh.
 
@@ -46602,7 +46601,7 @@ Selain pengucilan negara Poros, Piala Dunia 1950 juga diwarnai dengan ketegangan
 Pola pengucilan Jerman dan Jepang pada 1950 menjadi cetak biru bagi penggunaan **sanksi olahraga** di masa depan. Hingga hari ini, kita melihat mekanisme yang sama:
 
 - **Contoh Modern:** Pengucilan Rusia dari kualifikasi Piala Dunia 2022 akibat invasi ke Ukraina menjadi cerminan langsung dari apa yang dialami Jerman pada 1950.
-- **Fungsi:** Langkah pengucilan semacam ini menghukum para atlet secara sepihak sekaligus menyampaikan pesan diplomatik yang kuat. Sebuah negara tidak dapat menikmati keistimewaan di panggung global selama mereka melanggar norma perdamaian internasional.
+- **Fungsi:** Langkah pengucilan semacam ini ikut menghukum para atlet sekaligus menyampaikan pesan diplomatik yang kuat. Sebuah negara tidak dapat menikmati keistimewaan di panggung global selama mereka melanggar norma perdamaian internasional.
 
 ## Peta Partisipasi Piala Dunia 1950
 
@@ -47059,7 +47058,7 @@ Sebelum tahun 1990, UEFA hanya memiliki sekitar 33 anggota. Namun setelah tahun 
 
 ### Pergeseran Kualitas
 
-Fragmentasi ini membawa dampak ganda. Di satu sisi, negara-negara kecil seperti Slovenia, Slovakia (pasca-pecahnya Cekoslovakia), dan Latvia akhirnya memiliki kesempatan untuk mengibarkan bendera mereka sendiri di kualifikasi Piala Dunia. Di sisi lain, peningkatan jumlah peserta membuat FIFA harus menambah grup kualifikasi. Untuk mengakomodasi gelombang negara baru ini, FIFA akhirnya memperluas jumlah peserta putaran final Piala Dunia dari 24 tim menjadi 32 tim mulai edisi 1998.
+Fragmentasi ini membawa dampak ganda. Di satu sisi, negara-negara kecil seperti Slovenia, Slovakia (pasca-pecahnya Cekoslovakia), dan Latvia akhirnya memiliki kesempatan untuk mengibarkan bendera mereka sendiri di kualifikasi Piala Dunia. Di sisi lain, peningkatan jumlah peserta membuat FIFA harus menambah grup kualifikasi. Di tengah gelombang negara baru ini, FIFA akhirnya memperluas jumlah peserta putaran final Piala Dunia dari 24 tim menjadi 32 tim mulai edisi 1998.
 
 ## Kroasia dan Jerman
 
@@ -47088,7 +47087,7 @@ Bagaimana mungkin sebuah negara yang secara geografis terletak di Asia harus ber
 
 ## 1. Israel sebagai Pendiri AFC
 
-Pada awalnya, hubungan Israel dengan sepak bola Asia harmonis. Israel merupakan salah satu dari 12 negara pendiri **Asian Football Confederation (AFC)** pada tahun 1954. Pada masa itu, Israel adalah kekuatan besar di sepak bola Asia, memenangkan Piala Asia 1964 dan secara rutin menjadi penantang utama di kawasan tersebut.
+Pada awalnya, hubungan Israel dengan sepak bola Asia harmonis. Israel merupakan salah satu negara pendiri **Asian Football Confederation (AFC)** pada tahun 1954. Pada masa itu, Israel adalah kekuatan besar di sepak bola Asia, memenangkan Piala Asia 1964 dan secara rutin menjadi penantang utama di kawasan tersebut.
 
 Namun, ketegangan politik dengan negara-negara Arab, yang berakar dari konflik Arab-Israel tahun 1948, mulai merembet ke lapangan hijau. Sepak bola menjadi alat bagi negara-negara tetangga Israel untuk menunjukkan solidaritas mereka terhadap Palestina melalui kebijakan **boikot**.
 
@@ -47229,7 +47228,7 @@ Pemerintah Qatar menjawab segala kritik tersebut dengan menunjukkan tata kelola 
 Pertanyaan besarnya, *apakah investasi sebesar ini benar-benar mampu membalikkan sudut pandang publik?*
 
 - **Dampak Positif**: Terjadi lompatan besar dalam nilai merek (brand value) negara penyelenggara. Pengunjung yang datang langsung biasanya membawa pulang kesan yang jauh lebih baik dibandingkan mereka yang hanya memantau dari kejauhan lewat media.
-- **Efek Bumerang (The Streisand Effect)**: Sering kali, upaya menutupi masalah dalam negeri justru membuat sorotan publik makin tajam. Sebagai contoh, masalah hak pekerja di Qatar baru mendapat perhatian global yang besar justru setelah negara itu menjadi tuan rumah Piala Dunia.
+- **Efek Bumerang (The Streisand Effect)**: Sering kali, upaya menutupi masalah dalam negeri justru membuat sorotan publik makin tajam. Sebagai contoh, masalah hak pekerja di Qatar makin mendapat perhatian global yang besar seiring negara itu menjadi tuan rumah Piala Dunia.
 
 Jika Qatar tidak pernah menjadi tuan rumah Piala Dunia, apakah kamu akan pernah mendengar atau menaruh perhatian pada isu sistem ''Kafala'' di Timur Tengah?
 
@@ -47283,7 +47282,7 @@ Selain soal keadilan di lapangan, ekspansi ini bertujuan membuka akses pasar bar
 
 ## 2. Tren Tuan Rumah Bersama
 
-Piala Dunia 2026 (AS, Kanada, Meksiko) dan rencana ambisius untuk 2030 (Spanyol, Portugal, Maroko, dengan pertandingan pembuka di Uruguay, Argentina, dan Paraguay) menandai berakhirnya era "Satu Negara, Satu Tuan Rumah".
+Piala Dunia 2026 (AS, Kanada, Meksiko) dan rencana ambisius untuk 2030 (Spanyol, Portugal, Maroko, dengan pertandingan pembuka di Uruguay, Argentina, dan Paraguay) menandai menguatnya tren tuan rumah bersama, meski format satu negara tuan rumah belum sepenuhnya hilang (seperti Arab Saudi 2034).
 
 ### Mengapa Tren Ini Muncul?
 
@@ -47461,8 +47460,8 @@ Daftar pustaka berikut memuat buku, artikel jurnal akademik, dan satu esai Georg
 7. **Sbetti, N. (2020).** Was football fascist? The 1934 World Cup in the postwar memory. *Soccer & Society*, *21*(7), 819-833. [https://doi.org/10.1080/14660970.2020.1793624](https://doi.org/10.1080/14660970.2020.1793624)
 
 8. **Scharpf, A., Gläßel, C., & Edwards, P. (2023).** International sports events and repression in autocracies: Evidence from the 1978 FIFA World Cup. *American Political Science Review*, *117*(3), 909-926. [https://doi.org/10.1017/S0003055422000958](https://doi.org/10.1017/S0003055422000958)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -47479,8 +47478,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -47530,7 +47529,7 @@ Refleks pertama kebanyakan orang adalah menganggap kebiasaan buruk sebagai musuh
 
 Riset yang dirangkum Wood dan Rünger (2016) menunjukkan sebaliknya. Asosiasi antara konteks dan respons yang sudah tertanam tidak lenyap begitu kita berjanji. Ada cara yang lebih cerdas. Kelola konteks agar pemicu jarang muncul, atur imbalannya, dan susun rencana sebelum momen pemicu datang. Lewat desain seperti itu, kamu mengambil alih kemudi tanpa harus melawan mesin dengan tenaga.
 
-Perbedaan dua sikap ini akan menentukan hasil hampir semua usaha perubahanmu. Orang yang berharap niat mengalahkan mesin akan berulang kali kecewa walaupun dia tidak lemah, karena dia membawa alat yang salah ke pekerjaan yang salah. Orang yang memahami cara mesin bekerja mendapat keuntungan ganda. Kebiasaan buruk bisa dikelola sampai kehilangan cengkeramannya, dan kebiasaan baik bisa dipasang agar mesin yang sama bekerja untukmu.
+Perbedaan dua sikap ini akan menentukan hasil hampir semua usaha perubahanmu. Orang yang berharap niat mengalahkan mesin akan berulang kali kecewa walaupun dia tidak lemah, karena dia membawa alat yang salah untuk pekerjaan itu. Orang yang memahami cara mesin bekerja mendapat keuntungan ganda. Kebiasaan buruk bisa dikelola sampai kehilangan cengkeramannya, dan kebiasaan baik bisa dipasang agar mesin yang sama bekerja untukmu.
 
 Buku ini menempuh perjalanan itu langkah demi langkah. Kita mulai dengan membongkar anatomi mesin, sebuah siklus sederhana yang menghubungkan pemicu, rutinitas, dan imbalan. Dari sana kita melirik ke dalam otak untuk melihat di mana mesin itu benar-benar beroperasi, menguji kenapa niat sekuat apa pun kerap gugur di tengah jalan, dan mencari tahu berapa lama sesungguhnya waktu yang dibutuhkan kebiasaan baru untuk menempel. Paruh berikutnya lebih praktis, mulai dari memilih momen perubahan yang paling menguntungkan, menyusun rencana berbentuk jika-maka, mengganti rutinitas tanpa membongkar seluruh mesin, sampai membongkar mitos populer yang selama ini hanya membuat usahamu gagal sebelum mulai. Benang merah sepanjang buku ini sederhana. Kamu cukup menjadi arsitek yang paham mesinnya, tanpa harus menjadi orang yang jauh lebih kuat.
 
@@ -47557,7 +47556,7 @@ Jadi pengetahuanmu sudah cukup. Masalahnya ada pada mesin lain yang bekerja di b
 
 Untuk melihat mesin itu bekerja, kita perlu kasus yang menyingkirkan satu variabel besar, yaitu ingatan sadar. Charles Duhigg, dalam bab pembuka The Power of Habit (2012), menuturkan kisah Eugene Pauly, pria dengan amnesia berat yang kehilangan kemampuan mengingat kejadian baru. Nama orang baru, atau peristiwa lima menit lalu, tidak sanggup ia simpan dalam ingatan.
 
-Kejutannya datang dari hal sepele seperti kue kering di dapur. Meski tidak bisa mengingat apa pun tentang pagi harinya, Eugene tetap menemukan jalannya ke dapur dan menemukan kue itu, berulang-ulang. Ketika ditanya, ia tidak bisa menjelaskan kenapa ia ke sana, bahkan tidak ingat pernah makan. Kebiasaannya terus berjalan, meski pengalamannya hilang.
+Kejutannya datang dari hal sepele seperti stoples kacang di dapur. Meski tidak bisa mengingat apa pun tentang pagi harinya, Eugene tetap menemukan jalannya ke dapur dan menemukan stoples itu, berulang-ulang. Ketika ditanya, ia tidak bisa menjelaskan kenapa ia ke sana, bahkan tidak ingat pernah makan. Kebiasaannya terus berjalan, meski pengalamannya hilang.
 
 > Ibarat sebuah gedung yang hampir seluruhnya hangus, tapi lorong menuju kantin masih bisa dilalui petugas keamanan secara otomatis. Lorong itu tidak butuh denah di kepala, karena tubuh petugas itu sudah hafal lantainya.
 
@@ -47569,7 +47568,7 @@ Duhigg merangkum pola Eugene, dan pola kebiasaan pada umumnya, menjadi tiga unsu
 
 Cue adalah pemicu, hal yang menyalakan kebiasaan. Bisa berupa waktu, tempat, keadaan emosi, kehadiran orang tertentu, atau aksi yang barusan terjadi. Routine adalah aksinya sendiri, bagian paling terlihat dari kebiasaan. Reward adalah hasil yang membuat otak menganggap siklus ini layak diulang.
 
-Pada kasus Eugene, kebiasaan menemukan kue kering mengikuti pola yang sama dengan kebiasaan siapa pun yang tidak bisa berhenti menggulir ponsel. Cue muncul dari konteks yang khas, routine berjalan hampir sama tiap kali, dan reward selalu hadir di ujungnya. Begitu tiga unsur ini menyatu berulang-ulang, mereka melekat menjadi satu kesatuan yang memicu dirinya sendiri. Begitu cue muncul, sisanya menyusul tanpa banyak bicara.
+Pada kasus Eugene, kebiasaan menemukan stoples kacang mengikuti pola yang sama dengan kebiasaan siapa pun yang tidak bisa berhenti menggulir ponsel. Cue muncul dari konteks yang khas, routine berjalan hampir sama tiap kali, dan reward selalu hadir di ujungnya. Begitu tiga unsur ini menyatu berulang-ulang, mereka melekat menjadi satu kesatuan yang memicu dirinya sendiri. Begitu cue muncul, sisanya menyusul tanpa banyak bicara.
 
 > Coba bedah kebiasaan ponselmu pakai cetakan ini. Cue-nya mungkin suasana hening sesaat di antara dua pekerjaan, routine-nya menggulir layar, reward-nya hiburan singkat plus rasa tidak ketinggalan. Niatmu berdiri di luar loop ini, berteriak dari kejauhan, sementara loop sudah selesai berputar sebelum kamu sempat bersuara.
 
@@ -47675,7 +47674,7 @@ Pertanyaan "apakah menaikkan niat mengubah perilaku" sebenarnya bisa diuji di la
 
 Webb dan Sheeran mengumpulkan 47 eksperimen semacam itu ke dalam satu meta-analisis yang terbit di Psychological Bulletin pada 2006. Mereka mengukur secara terpisah seberapa besar intervensi berhasil menaikkan niat dan seberapa besar intervensi yang sama berhasil mengubah perilaku. Hasilnya tegas. Intervensi memang berhasil menaikkan niat dengan efek berukuran sedang-besar, d = 0,66. Tapi perubahan perilaku yang mengikutinya hanya berukuran kecil-sedang, d = 0,36.
 
-Apa artinya itu dalam bahasa sehari-hari? Artinya, meski kamu berhasil menaikkan semangat seseorang sampai dia benar-benar bulat tekadnya, hampir separuh tenaga itu hilang di perjalanan sebelum menjadi tindakan. Niat memang berpengaruh, dan jangan pernah meremehkannya. Tapi pengaruh itu jauh dari cukup. Ada sesuatu yang bekerja di antara niat dan tindakan, sesuatu yang menyerap sebagian besar daya dorong itu dan tetap memilih jalan lama. Namanya kebiasaan.
+Apa artinya itu dalam bahasa sehari-hari? Artinya, meski kamu berhasil menaikkan semangat seseorang sampai dia benar-benar bulat tekadnya, hampir separuh tenaga itu hilang di perjalanan sebelum menjadi tindakan. Niat memang berpengaruh, dan jangan pernah meremehkannya. Tapi pengaruh itu jauh dari cukup. Ada sesuatu yang bekerja di antara niat dan tindakan, sesuatu yang menyerap sebagian daya dorong itu dan tetap memilih jalan lama. Namanya kebiasaan.
 
 ### Dua jalur di dalam kepalamu
 
@@ -47783,7 +47782,7 @@ Ambil contoh berikut, sebuah ilustrasi yang tidak diambil dari data riset. Menah
 
 Kalau jejaknya tidak bisa dihapus, lalu apa yang terjadi pada kebiasaan yang sudah lama tidak dijalankan? Kebiasaan itu tidur.
 
-Bukti bahwa jejak itu hanya terkubur datang dari studi Wood, Tam, dan Guerrero Witt (2005). Mereka mengikuti mahasiswa yang pindah ke universitas baru. Di lingkungan yang berubah, daya dorong kebiasaan lama merosot, dan niatlah yang mengarahkan perilaku mereka. Selama pindah kampus, kebiasaan lama itu kehilangan panggilannya karena konteks yang biasa memanggilnya tidak ada lagi.
+Petunjuk bahwa kebiasaan bergantung pada konteksnya datang dari studi Wood, Tam, dan Guerrero Witt (2005). Mereka mengikuti mahasiswa yang pindah ke universitas baru. Di lingkungan yang berubah, daya dorong kebiasaan lama merosot, dan niatlah yang mengarahkan perilaku mereka. Selama pindah kampus, kebiasaan lama itu kehilangan panggilannya karena konteks yang biasa memanggilnya tidak ada lagi.
 
 Dan panggilan itu bisa datang lagi. Gambaran berikut sering muncul dalam kisah nyata berhenti merokok, dan ia sekadar ilustrasi tanpa data riset di belakangnya. Seseorang sudah setahun bersih dari rokok, niatnya kuat, identitas barunya sudah terasa asli. Lalu di suatu sore ia berkumpul dengan teman lama di tempat yang sama seperti zaman dulu, dan tanpa rencana apa pun, satu tarikan terjadi. Penyebabnya pemicu lama yang muncul lagi dalam bentuk utuhnya, sehingga jejak yang tidur setahun itu bangun secepat jalur tanah yang kembali diinjak.
 
@@ -47822,7 +47821,7 @@ Inilah alasan kenapa tekad sekeras apa pun sering kalah. Kamu sedang melawan sek
 
 ### Pindah kampus, putus rantai
 
-Psikolog Wendy Wood bersama koleganya, Lee Tam dan Melissa Guerrero Witt, menguji ide ini pada tahun 2005 lewat studi terhadap mahasiswa yang pindah universitas. Logikanya sederhana. Kalau kebiasaan benar-benar digerakkan oleh konteks, mengganti konteks harus melemahkan kebiasaan lama. Dan persis itulah yang mereka temukan. Mahasiswa yang pindah ke lingkungan baru kehilangan daya dorong kebiasaan lamanya, dan pada mereka niatlah yang mengarahkan perilaku harian. Ketika rangkaian pemicu di sekitar seseorang terputus, kebiasaan lama kehilangan bahan bakarnya, dan suara niat yang selama ini tertelan akhirnya terdengar lagi.
+Psikolog Wendy Wood bersama koleganya, Leona Tam dan Melissa Guerrero Witt, menguji ide ini pada tahun 2005 lewat studi terhadap mahasiswa yang pindah universitas. Logikanya sederhana. Kalau kebiasaan benar-benar digerakkan oleh konteks, mengganti konteks harus melemahkan kebiasaan lama. Dan persis itulah yang mereka temukan. Mahasiswa yang pindah ke lingkungan baru kehilangan daya dorong kebiasaan lamanya, dan pada mereka niatlah yang mengarahkan perilaku harian. Ketika rangkaian pemicu di sekitar seseorang terputus, kebiasaan lama kehilangan bahan bakarnya, dan suara niat yang selama ini tertelan akhirnya terdengar lagi.
 
 Temuan ini sejalan dengan tinjauan besar dari Judith Ouellette dan Wendy Wood pada 1998, yang menyimpulkan bahwa perilaku lampau paling kuat memprediksi perilaku masa depan ketika konteks hidup seseorang stabil. Sebaliknya, saat konteks tidak stabil, yang kembali dominan justru niat dan pertimbangan sadar. Dengan kata lain, konteks yang tetap sama adalah bahan bakar kebiasaan, dan pergantian konteks memutus pasokannya.
 
@@ -47920,7 +47919,7 @@ Untuk melucuti kebiasaan buruk, inversi yang paling ampuh biasanya adalah make i
 
 Inversi kedua adalah make it difficult, menambah langkah. Ini versi aktif dari cerita charger tadi. Log out dari akun yang biasa menghabiskan waktumu, simpan kata sandinya di aplikasi terpisah, atau taruh alat kebiasaan buruk di tempat yang butuh usaha ekstra. Setiap langkah tambahan menaikkan biaya jalur impulsif, dan karena impuls tak mau membayar pajak, ia menyerah lebih dulu. Sisi cerminnya justru resep kebiasaan baik. Kalau menyusahkan itu efektif melucuti kebiasaan buruk, mempermudah adalah inti hukum make it easy.
 
-Dua inversi sisanya melengkapi paketnya. Make it unattractive berarti mengubah cara kamu membingkai kebiasaan buruk sehingga daya tariknya turun, misalnya dengan menuliskan secara jujur biaya tersembunyi yang selama ini kamu hindari untuk dipikirkan. Make it unsatisfying bekerja di sisi akibat, memastikan kebiasaan buruk tidak lagi berakhir tanpa konsekuensi yang terasa, misalnya lewat komitmen yang terlihat orang lain. Inversi terakhir ini paling sulit dijalankan sendirian, dan alternatifnya adalah mengganti rutinitas.
+Dua inversi sisanya melengkapi paketnya. Make it unattractive berarti mengubah cara kamu membingkai kebiasaan buruk sehingga daya tariknya turun, misalnya dengan menuliskan secara jujur biaya tersembunyi yang selama ini kamu hindari untuk dipikirkan. Make it unsatisfying bekerja di sisi akibat, memastikan kebiasaan buruk tidak lagi berakhir tanpa konsekuensi yang terasa, misalnya lewat komitmen yang terlihat orang lain. Inversi terakhir ini paling sulit dijalankan sendirian, karena itu biasanya butuh keterlibatan orang lain.
 
 ### Kalimat kecil yang mengikat pemicu ke respons
 
@@ -47995,7 +47994,7 @@ Di langkah kedua, pilih routine pengganti yang memberi reward serupa dan murah. 
 
 Langkah ketiga meminta kamu menuliskan implementation intention, kalimat rencana berformat "Jika cue Y, maka saya lakukan Z". Peter Gollwitzer dan Paschal Sheeran (2006) menghimpun 94 tes independen dan menemukan bahwa rencana sederhana ini berdampak medium-besar pada pencapaian tujuan, d = 0,65. Mekanismenya cocok persis dengan yang kita butuhkan, karena kalimat itu membuat pemicu lebih mudah terdeteksi dan mengotomatisasi respons yang dituju. Kamu tidak lagi mengandalkan keputusan di detik kritis, karena keputusannya sudah dibuat sebelumnya.
 
-Terakhir, latih respons kompetitif sampai cepat. Seperti klien Azrin dan Nunn, praktikkan gerakan penggantimu secara sengaja, berulang, sampai ia keluar secepat kebiasaan lama. Respons kompetitif yang belum terlatih kalah lomba dari routine lama yang sudah puluhan kali dilintasi.
+Terakhir, latih respons kompetitif sampai cepat. Seperti klien Azrin dan Nunn, praktikkan gerakan penggantimu secara sengaja, berulang, sampai ia keluar secepat kebiasaan lama. Respons kompetitif yang belum terlatih kalah lomba dari routine lama yang sudah berulang kali dilintasi.
 
 Urutan keempatnya, dari memetakan loop sampai melatih gerakan pengganti, terangkum seperti ini.
 
@@ -48059,7 +48058,7 @@ Sebelum menutup buku, ada satu hal yang harus kamu bawa pulang sebagai bekal, ka
 
 Lally dan timnya menemukan rentang waktu pembentukan kebiasaan dari 18 sampai 254 hari, dengan median 66 hari. Rentang sebesar itu seharusnya melegakan. Kalau kebiasaanmu belum otomatis di hari ke-60 sementara temanmu sudah lancar di hari ke-20, tidak ada yang salah denganmu. Orang yang lebih cepat itu sedang membentuk kebiasaan yang berbeda, di konteks yang berbeda, dengan tingkat kerumitan yang berbeda. Membandingkan kecepatanmu dengan orang lain di urusan ini sama sekali tidak berguna, karena kalian bahkan tidak sedang berlari di lintasan yang sama.
 
-Dan kalau ada hari kamu gagal sama sekali, ingat temuan yang sama, bahwa melewatkan satu kesempatan tidak berpengaruh material pada proses pembentukan kebiasaan. Kurvanya naik pelan-pelan menuju titik jenuh, dan satu titik data yang hilang tidak menghapus jejak semua titik sebelumnya. Gagal satu hari tidak mengembalikanmu ke nol. Bahaya sebenarnya ada pada cerita buruk yang kamu tulis tentang dirimu sendiri setelah hari kosong itu. Kini kamu tahu buktinya, jadi kamu boleh menolak cerita itu.
+Dan kalau ada hari kamu gagal sama sekali, ingat temuan yang sama, bahwa melewatkan satu kesempatan tidak berpengaruh material pada proses pembentukan kebiasaan. Kurvanya naik menuju titik jenuh, dan satu titik data yang hilang tidak menghapus jejak semua titik sebelumnya. Gagal satu hari tidak mengembalikanmu ke nol. Bahaya sebenarnya ada pada cerita buruk yang kamu tulis tentang dirimu sendiri setelah hari kosong itu. Kini kamu tahu buktinya, jadi kamu boleh menolak cerita itu.
 
 Satu lagi. Momen perubahan hidup akan datang lagi di hidupmu, entah pindah kota, pekerjaan baru, atau babak kehidupan yang tidak kamu rencanakan. Verplanken dan Roy menemukan bukti bahwa intervensi perubahan perilaku cenderung lebih efektif di momen-momen seperti itu, saat kebiasaan lama kehilangan pijakannya. Kali ini, saat momen itu datang, kamu tidak akan melewatkannya dengan polos. Kamu tahu namanya, kamu tahu kenapa dia bekerja, dan kamu tahu cara memakainya sebelum jendelanya menutup lagi.
 
@@ -48101,8 +48100,8 @@ Semua sumber yang menjadi fondasi buku ini tercantum di halaman berikut dan bisa
 - Clear, J. (2018). Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones. Avery. [https://jamesclear.com/atomic-habits](https://jamesclear.com/atomic-habits)
 - Duhigg, C. (2012). The Power of Habit: Why We Do What We Do in Life and Business. Random House. [https://www.penguinrandomhouse.com/books/302638/the-power-of-habit-by-charles-duhigg/](https://www.penguinrandomhouse.com/books/302638/the-power-of-habit-by-charles-duhigg/)
 - Maltz, M. (1960). Psycho-Cybernetics. Prentice-Hall. [https://jamesclear.com/new-habit](https://jamesclear.com/new-habit) (dokumentasi asal-usul mitos 21 hari)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -48486,7 +48485,7 @@ Monopoli tipe ini tercipta karena perlindungan hukum atau penguasaan atas sumber
 1. **Hak Paten dan Hak Cipta:** Pemerintah memberikan hak eksklusif kepada inovator untuk memproduksi temuannya selama periode tertentu (misalnya 20 tahun) sebagai bentuk insentif atas investasi riset.
 2. **Lisensi dan Regulasi Pemerintah:** Pemerintah menetapkan izin tunggal kepada satu entitas untuk mengoperasikan layanan publik tertentu, seperti jaringan transportasi kereta api.
 3. **Penguasaan Sumber Daya Langka:** Satu perusahaan mengontrol pasokan bahan baku utama yang tidak dimiliki pihak lain.
-   - *Contoh Historis:* Perusahaan De Beers yang pernah menguasai mayoritas tambang berlian mentah dunia.
+   - *Contoh Historis:* Perusahaan De Beers yang pernah menguasai mayoritas distribusi berlian mentah dunia.
 
 ## 3. Perusahaan sebagai *Price Maker*
 
@@ -48532,7 +48531,7 @@ Laba tertinggi, yaitu 1.500, muncul pada harga 60. Harga tertinggi 100 hanya men
 
 ### PT PLN (Persero) di Indonesia
 
-Di Indonesia, transmisi dan distribusi listrik dikelola oleh PLN. Ini merupakan bentuk **Monopoli Negara** yang berlandaskan Pasal 33 UUD 1945, mengingat listrik merupakan komoditas vital yang menguasai hajat hidup masyarakat banyak.
+Di Indonesia, transmisi dan distribusi listrik dikelola oleh PLN. Ini merupakan bentuk **Monopoli Negara** yang berlandaskan Pasal 33 UUD 1945, mengingat listrik merupakan komoditas vital yang menguasai hajat hidup orang banyak.
 
 - **Tujuan Utama:** Menjamin keterjangkauan harga dan pemerataan pasokan hingga ke pelosok daerah yang secara komersial kurang menguntungkan bagi swasta.
 
@@ -48620,7 +48619,7 @@ Mari kita lihat perbedaan antara kebijakan harga tunggal dengan diskriminasi har
 | Skenario | Strategi | Hasil bagi Perusahaan |
 | --- | --- | --- |
 | **Harga Tunggal** | Menetapkan satu harga untuk semua (misal: $P = 100$). | Kehilangan pembeli yang hanya mampu bayar $80$ dan kehilangan potensi margin dari yang mampu bayar $150$. |
-| **Diskriminasi** | Menagih $150$ ke kelompok berdaya beli tinggi, $100$ ke kelas menengah, dan $80$ ke pelajar. | Mengambil sebagian surplus dari ketiga kelompok tersebut. Profit meningkat. |
+| **Diskriminasi** | Menagih $150$ ke kelompok berdaya beli tinggi, $100$ ke kelas menengah, dan $80$ ke pelajar. | Mengambil sebagian surplus dari kelompok berdaya beli tinggi dan menjangkau pelajar yang sebelumnya tidak membeli. Profit meningkat. |
 
 **Persamaan Profit Maksimal pada Diskriminasi Harga Tingkat Ketiga:**  
 Perusahaan akan mengalokasikan output sehingga Pendapatan Marginal $\text{MR}$ di setiap pasar sama dengan Biaya Marginal $\text{MC}$ keseluruhan:
@@ -48703,7 +48702,7 @@ Dalam pasar persaingan monopolistik, iklan adalah **alat bersaing yang utama**.
 
 1. **Informasi:** Memberi tahu konsumen tentang keberadaan fitur baru atau produk baru.
 2. **Membangun Loyalitas:** Menciptakan persepsi bahwa produk A jauh lebih baik daripada produk B, meskipun secara teknis perbedaannya tipis.
-3. **Menggeser Kurva Permintaan:** Iklan bertujuan membuat kurva permintaan menjadi lebih **inelastis**. Artinya, ketika perusahaan menaikkan harga, konsumen yang sudah loyal tidak akan langsung kabur.
+3. **Mengubah Kurva Permintaan:** Iklan bertujuan membuat kurva permintaan menjadi lebih **inelastis**. Artinya, ketika perusahaan menaikkan harga, konsumen yang sudah loyal tidak akan langsung kabur.
 
 **Matematika Sederhana Profitabilitas:** Dalam jangka pendek, perusahaan dapat mencapai keuntungan maksimal saat Pendapatan Marginal $\text{MR}$ sama dengan Biaya Marginal $\text{MC}$:
 
@@ -49117,7 +49116,7 @@ $$
 
 **Air Minum dari Pemerintah ke Swasta**
 
-Di sebuah kota, layanan air minum awalnya dikelola oleh pemerintah dengan harga terjangkau mendekati $P = \text{MC}$ untuk memaksimalkan efisiensi alokatif. Namun, akibat ketiadaan kompetisi, biaya operasional membengkak sehingga timbul inefisiensi produktif.
+Di sebuah kota, layanan air minum awalnya dikelola oleh pemerintah dengan harga terjangkau mendekati $P = \text{MC}$ untuk memaksimalkan efisiensi alokatif. Di sisi lain, biaya operasional membengkak sehingga timbul inefisiensi produktif.
 
 Pemerintah kemudian melakukan privatisasi dan memberikan hak monopoli kepada perusahaan swasta, dengan tiga akibat berikut.
 
@@ -49204,7 +49203,7 @@ $$
 **Ketentuan Umum:**
 
 - **HHI < 1.500:** Pasar kompetitif (tidak perlu intervensi).
-- **1.500 < HHI < 2.500:** Pasar terkonsentrasi moderat.
+- **1.500 ≤ HHI ≤ 2.500:** Pasar terkonsentrasi moderat.
 - **HHI > 2.500:** Pasar sangat terkonsentrasi (pemerintah akan sangat waspada terhadap aksi merger/akuisisi di sini).
 
 *Contoh Perhitungan: Jika ada 4 perusahaan di sebuah pasar dengan pangsa masing-masing 25%, berapa nilai HHI-nya? Apakah pasar tersebut tergolong sehat menurut kriteria di atas?*
@@ -49288,7 +49287,7 @@ $$
 \text{TC} = \text{FC} + \text{MC} \cdot Q
 $$
 
-Karena $\text{MC} \approx 0$, maka $\frac{\text{TC}}{Q}$ (Biaya Rata-rata) akan terus turun seiring meningkatnya jumlah pengguna $Q$. Inilah yang memicu skala ekonomi yang besar (*economies of scale*).
+Karena biaya tetap yang besar terbagi ke semakin banyak pengguna sementara $\text{MC} \approx 0$, maka $\frac{\text{TC}}{Q}$ (Biaya Rata-rata) akan terus turun seiring meningkatnya jumlah pengguna $Q$. Inilah yang memicu skala ekonomi yang besar (*economies of scale*).
 
 ## 4. Dinamika "Winner-Takes-Most"
 
@@ -49391,8 +49390,8 @@ Sweezy, P. M. (1939). Demand under conditions of oligopoly. *Journal of Politica
 Tirole, J. (1988). *The theory of industrial organization*. MIT Press. [https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/](https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/)
 
 Varian, H. R. (2014). *Intermediate microeconomics: A modern approach* (9th ed.). W. W. Norton & Company. [https://lccn.loc.gov/2015414032](https://lccn.loc.gov/2015414032)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -49470,7 +49469,7 @@ Ambil waktu sejenak untuk menjawab pertanyaan-pertanyaan ini secara jujur:
 - Berapa porsi aktivitas digital saya yang didorong oleh *Fear of Missing Out* (FOMO)?
 - Kapan terakhir kali saya merasa benar-benar bosan tanpa mencoba meraih ponsel untuk membunuh waktu?
 
-Digital minimalisme memakai teknologi terkini secara sengaja untuk mendukung kehidupan yang tenang. Di bagian selanjutnya, kita akan membedah cara industri teknologi memanipulasi psikologi manusia.
+Digital minimalisme memakai teknologi secara selektif dan sengaja untuk mendukung kehidupan yang tenang. Di bagian selanjutnya, kita akan membedah cara industri teknologi memanipulasi psikologi manusia.
 
 
 <!-- Chapter: 02_psikologi-di-balik-ekonomi-perhatian-mengapa-layar -->
@@ -49505,7 +49504,7 @@ $$
 
 Dalam media sosial, variabel ekspektasi ini dimanipulasi secara konstan. Ketika kamu melihat ikon merah notifikasi, otakmu melepaskan dopamin yang membisikkan, *"Siapa yang menyukai foto saya? Pesan apa ini?"*. Rasa ingin tahu ini menciptakan tekanan psikologis yang hanya bisa diredakan dengan membuka aplikasi tersebut.
 
-*Coba Amati Respons Diri: Pernahkah muncul rasa cemas saat ponsel berada di ruangan lain? Hal tersebut merupakan manifestasi fisik dari sinyal dopamin yang memicu dorongan pemeriksaan perangkat.*
+*Coba Amati Respons Diri: Pernahkah muncul rasa cemas saat ponsel berada di ruangan lain? Hal tersebut mungkin berkaitan dengan sinyal dopamin yang memicu dorongan pemeriksaan perangkat.*
 
 ## 3\. Efek Slot Machine
 
@@ -49738,7 +49737,7 @@ Siapkan beberapa alternatif pengisi waktu:
 
 ## Contoh Kasus "Andi"
 
-Andi, seorang desainer grafis, mengeluh energi kreatifnya ludes karena terlalu lama *scrolling* di Pinterest dan Twitter. 
+Andi, seorang desainer grafis, mengeluh energi kreatifnya ludes karena terlalu lama *scrolling* di Instagram dan Twitter. 
 
 Awalnya ia membuat aturan ketat dengan menghapus Twitter, Instagram, dan Netflix. Ia hanya menyisakan Slack untuk kantor dan WhatsApp khusus keluarga. Memasuki minggu pertama puasanya, ia merasa tertinggal tren desain terkini. Namun di minggu ketiga, kebiasaan lamanya menggambar di buku sketsa justru muncul kembali. 
 
@@ -49800,7 +49799,7 @@ $$
 - $V$ = Value (Nilai yang mendukung tujuan hidup kamu)
 - $D$ = Distraction (Waktu yang terbuang akibat gangguan atau notifikasi)
 
-**Fokus utama kita adalah memaksimalkan $V$ dan menekan $D$ hingga menyentuh angka nol.**
+**Fokus utama kita adalah memaksimalkan $V$ dan menekan $D$ serendah mungkin (mendekati nol).**
 
 ### 4. Kasus Penggunaan Dunia Nyata
 
@@ -49979,7 +49978,7 @@ Banyak orang menganggap setiap notifikasi penting. Faktanya, sebagian besar peri
 
 > **Wawasan Penting:** Notifikasi adalah interupsi terjadwal oleh pihak lain terhadap waktumu.
 
-Dalam wawancara dengan Gallup pada 2006, Gloria Mark menceritakan bahwa dalam penelitiannya, pekerjaan yang terputus rata-rata baru dilanjutkan sekitar 23 menit kemudian, biasanya setelah ada sekitar dua tugas lain yang dikerjakan lebih dulu. Pengaruh gangguan bisa dilihat pada rumus efektivitas kerja ($E$):
+Dalam wawancara dengan Gallup pada 2006, Gloria Mark menceritakan bahwa dalam penelitiannya, pekerjaan yang terputus rata-rata baru dilanjutkan sekitar 23 menit kemudian, biasanya setelah ada sekitar dua tugas lain yang dikerjakan lebih dulu. Sebagai ilustrasi sederhana, pengaruh gangguan bisa dilihat pada rumus efektivitas kerja ($E$):
 
 <div>
 $$
@@ -50025,7 +50024,7 @@ Mari kita amati kasus Andi, seorang desainer grafis. Pekerjaannya sering tertund
 
 Andi mengatasi masalah tersebut dengan membisukan grup kerjanya dan hanya memeriksanya secara manual tiap dua jam. Ia menambahkan status profil yang menyebutkan jam aktif membalas pesan, sambil menyarankan panggilan telepon untuk urusan mendesak. Saat jam kerja intensif, ponsel ia sembunyikan di dalam laci.
 
-Pendekatan ini menunjukkan bahwa sebagian besar notifikasi yang terasa mendesak sebenarnya bisa ditunda, dan Andi berhasil menuntaskan karyanya jauh lebih cepat.
+Kasus ini menggambarkan bahwa banyak notifikasi yang terasa mendesak sebenarnya bisa ditunda, dan Andi berhasil menuntaskan karyanya jauh lebih cepat.
 
 ### 6\. Menyaring Notifikasi Secara Otomatis
 
@@ -50076,7 +50075,7 @@ Gangguan digital adalah "biaya tersembunyi" dalam pekerjaan. Setiap kali kamu be
 
 ### Strategi Praktis Mengurangi Gangguan
 
-Untuk meminimalkan gangguan, mulailah dengan mengatur jadwal otomatis pada sistem operasi atau aplikasi kerja agar masuk ke mode *Do Not Disturb* pada jam-jam sibuk. Tetapkan juga jendela waktu tertentu, misalnya pagi, siang, dan sore, khusus untuk memproses email dan obrolan. Di luar urusan komunikasi, pastikan juga desktop kamu bersih dari tab peramban yang berserakan. Lingkungan digital yang berantakan sama melelahkannya dengan meja fisik yang penuh tumpukan kertas.
+Untuk meminimalkan gangguan, mulailah dengan mengatur jadwal otomatis pada sistem operasi atau aplikasi kerja agar masuk ke mode *Do Not Disturb* pada jam-jam sibuk. Tetapkan juga jendela waktu tertentu, misalnya satu sesi singkat di sore hari, khusus untuk memproses email dan obrolan. Di luar urusan komunikasi, pastikan juga desktop kamu bersih dari tab peramban yang berserakan. Lingkungan digital yang berantakan sama melelahkannya dengan meja fisik yang penuh tumpukan kertas.
 
 *Audit Ruang Kerja Digital: Berapa banyak tab peramban web yang terbuka di layar perangkat saat ini? Berapa banyak di antaranya yang benar-benar relevan dengan tugas yang sedang dikerjakan?*
 
@@ -50089,7 +50088,7 @@ Digital minimalis memanfaatkan alat bantu digital untuk mempercepat tugas-tugas 
 Jika kamu mendapati dirimu melakukan hal yang sama berulang kali (misalnya, memindahkan data dari email ke spreadsheet), sudah saatnya beralih ke alat otomatisasi.
 
 **Folder Unduhan yang Merapikan Diri Sendiri**
-Seorang profesional kreatif mungkin menghabiskan 15 menit sehari hanya untuk merapikan folder unduhan. Dengan alat otomatisasi sederhana, tugas ini bisa dihilangkan selamanya. Alat itu cukup memindahkan file PDF dan gambar di folder unduhan ke folder tujuannya, sementara file jenis lain dibiarkan di tempatnya:
+Seorang profesional kreatif mungkin menghabiskan 15 menit sehari hanya untuk merapikan folder unduhan. Dengan alat otomatisasi sederhana, sebagian besar tugas ini bisa diotomatiskan. Alat itu cukup memindahkan file PDF dan gambar di folder unduhan ke folder tujuannya, sementara file jenis lain dibiarkan di tempatnya:
 
 | Jenis file | Dipindahkan ke |
 | --- | --- |
@@ -50129,7 +50128,7 @@ Digital minimalisme adalah praktik yang terus berjalan. Bayangkan kebun yang bar
 
 Sama seperti pemeriksaan kesehatan yang berguna mendeteksi penyakit sedini mungkin, ekosistem digital juga butuh **Audit Rutin**. Tanpa pemantauan ini, aplikasi-aplikasi yang tidak perlu dan kebiasaan lama akan diam-diam kembali, sebuah proses yang dikenal sebagai *digital creep*.
 
-Luangkan waktu setiap tiga bulan untuk mengevaluasi isi perangkat kamu. Tanyakan pada diri sendiri apakah sebuah aplikasi masih relevan dengan nilai-nilai yang kamu anut. Cermati pula apakah kehadirannya lebih banyak memberi manfaat atau justru menyedot perhatian. Jika memang masih dibutuhkan, cari format akses yang paling efisien, misalnya membiasakan diri membuka layanan tersebut hanya lewat komputer dan menghapusnya dari ponsel.
+Luangkan waktu setiap bulan untuk mengevaluasi isi perangkat kamu. Tanyakan pada diri sendiri apakah sebuah aplikasi masih relevan dengan nilai-nilai yang kamu anut. Cermati pula apakah kehadirannya lebih banyak memberi manfaat atau justru menyedot perhatian. Jika memang masih dibutuhkan, cari format akses yang paling efisien, misalnya membiasakan diri membuka layanan tersebut hanya lewat komputer dan menghapusnya dari ponsel.
 
 > **Penting:** Aplikasi yang tidak pernah disentuh dalam 30 hari terakhir layak langsung dihapus. Menahan aplikasi dengan dalih "siapa tahu nanti butuh" hanya menumpuk kekacauan. Kamu selalu bisa mengunduhnya lagi ketika situasinya benar-benar mendesak.
 
@@ -50255,7 +50254,7 @@ Kamu bisa memanfaatkan otomatisasi dasar untuk memastikan sistem berjalan lancar
 Misalnya kamu ingin akhir pekan menjadi waktu khusus untuk diri sendiri dan keluarga tanpa interupsi obrolan grup kantor. Gunakan fitur iOS Shortcuts atau Android Tasker agar setiap hari Sabtu dan Minggu ponselmu otomatis:
 
 1. menyalakan mode fokus bernama "Deep Life";
-2. memblokir Instagram, LinkedIn, Gmail, dan Twitter;
+2. memblokir WhatsApp, Instagram, LinkedIn, Gmail, dan Twitter;
 3. menampilkan pesan "Kembalilah ke dunia nyata. Hobimu menantimu!"
 
 Pada hari-hari lainnya, aplikasi bisa diakses sesuai jadwal.
@@ -50303,8 +50302,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Apple. (2007, 9 Januari). *Apple Reinvents the Phone with iPhone*. Apple Newsroom. [Siaran pers peluncuran iPhone](https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/)
 - Lewis, A. [blue_beetle]. (2010, 26 Agustus). Komentar pada utas *User-driven discontent*. MetaFilter. [Komentar blue_beetle di MetaFilter](https://www.metafilter.com/95152/Userdriven-discontent#3256046)
 - Robison, J. (2006, 8 Juni). *Too Many Interruptions at Work?* Wawancara dengan Gloria Mark. Gallup Business Journal. [Wawancara Gloria Mark di Gallup](https://news.gallup.com/businessjournal/23146/too-many-interruptions-work.aspx)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -50336,7 +50335,7 @@ Angkat topik ini di meja makan atau warung kopi, dan jawaban yang muncul biasany
 
 Masalahnya, dua kutub ini sama-sama terlalu rapi untuk pertanyaan yang sebenarnya berantakan.
 
-Kalimat "uang tidak bisa membeli kebahagiaan" paling sering diucapkan orang yang tidak pernah benar-benar kekurangan. Ia jarang keluar dari mulut ibu yang menghitung sisa uang di tanggal dua puluh, atau bapak yang menunda berobat karena ongkosnya. Bagi mereka, uang jelas berhubungan dengan kesejahteraan, bahkan dengan tidur yang nyenyak di malam hari. Sebaliknya, sindiran "yang bilang begitu cuma orang kaya" juga tidak bertahan lama di hadapan data. Peneliti Philip Brickman bersama koleganya pada 1978 mempelajari para pemenang lotere bernilai besar dan menemukan bahwa beberapa lama setelah kemenangan, tingkat kebahagiaan mereka kembali mendekati titik semula. Angka di rekening melonjak, tapi lantai kebahagiaannya tidak serta-merta naik mengikuti.
+Kalimat "uang tidak bisa membeli kebahagiaan" paling sering diucapkan orang yang tidak pernah benar-benar kekurangan. Ia jarang keluar dari mulut ibu yang menghitung sisa uang di tanggal dua puluh, atau bapak yang menunda berobat karena ongkosnya. Bagi mereka, uang jelas berhubungan dengan kesejahteraan, bahkan dengan tidur yang nyenyak di malam hari. Sebaliknya, keyakinan bahwa satu miliar pasti membuat kita bahagia juga tidak bertahan lama di hadapan data. Peneliti Philip Brickman bersama koleganya pada 1978 mempelajari para pemenang lotere bernilai besar dan menemukan bahwa beberapa lama setelah kemenangan, tingkat kebahagiaan mereka kembali mendekati titik semula. Angka di rekening melonjak, tapi lantai kebahagiaannya tidak serta-merta naik mengikuti.
 
 Jadi kalau kedua jawaban populer itu sama-sama goyah, jawaban yang sebenarnya apa?
 
@@ -50400,7 +50399,7 @@ Kerangka yang paling banyak dipakai datang dari psikolog Ed Diener. Menurutnya, 
 
 Komponen kedua, yang bersifat afektif, adalah **keseimbangan emosi positif dan negatif** dalam kehidupan sehari-hari. Yang ditimbang di sini adalah frekuensinya. Seberapa sering kamu merasa senang dan penuh energi, seberapa sering pula merasa cemas, stres, atau sedih dalam hari-hari biasa. Orang bisa saja menilai hidupnya cukup baik secara keseluruhan, tapi tetap lesu setiap Senin pagi. Dua fakta itu hidup berdampingan tanpa saling meniadakan.
 
-> Anggap saja kamu menilai sebuah film. Setelah selesai menonton, kamu memberi nilai 8 dari 10 karena ceritanya kuat. Itu penilaian kognitif, reflektif, yang melihat keseluruhan. Tapi kalau kamu mencatat perasaanmu setiap lima menit selama menonton, mungkin banyak adegan terasa membosankan dan hanya segelintir yang benar-benar menghibur. Itu pengalaman afektif, detik per detik. Dua catatan itu sama-sama jujur, dan tetap saja tidak identik.
+> Anggap saja kamu menilai sebuah film. Setelah selesai menonton, kamu memberi nilai 8 dari 10 karena ceritanya kuat. Itu penilaian kognitif, reflektif, yang melihat keseluruhan. Tapi kalau kamu mencatat perasaanmu setiap lima menit selama menonton, mungkin banyak adegan terasa membosankan dan hanya segelintir yang benar-benar menghibur. Itu pengalaman afektif, momen per momen. Dua catatan itu sama-sama jujur, dan tetap saja tidak identik.
 
 ### Tiga alat ukur yang paling sering dipakai
 
@@ -50473,7 +50472,7 @@ $$
 
 Cara membacanya dengan bahasa awam begini. K adalah tingkat kesejahteraan seseorang, sedangkan P adalah pendapatannya. Huruf a adalah titik tolak, semacam kesejahteraan dasar sebelum uang bekerja. Huruf b bernilai positif, tanda garisnya selalu menanjak, sehingga pendapatan yang lebih tinggi tidak pernah berarti kesejahteraan yang lebih rendah. Sementara ln adalah logaritma, cara matematika menangkap pola bahwa yang dihitung adalah kelipatan pendapatan. Berkat kelengkungan logaritma itulah langkah kenaikan makin kecil di level pendapatan tinggi, tapi tidak pernah benar-benar berhenti.
 
-Justru dari kerangka sederhana ini temuan Killingsworth terasa mengejutkan. Kurvanya naik terus, bahkan jauh di atas 75.000 dolar per tahun, dan dalam datanya tidak terlihat plafon. Kesejahteraan terus merayap naik bersama pendapatan, sehalus apa pun kemiringannya.
+Temuan Killingsworth cocok dengan kerangka sederhana ini, dan justru mengejutkan bila dibandingkan dengan anggapan lama soal ''batas kebahagiaan''. Kurvanya naik terus, bahkan jauh di atas 75.000 dolar per tahun, dan dalam datanya tidak terlihat plafon. Kesejahteraan terus merayap naik bersama pendapatan, sehalus apa pun kemiringannya.
 
 ### Apa Artinya bagi Hidupmu
 
@@ -50550,7 +50549,7 @@ timeline
          : Minoritas paling tidak bahagia, sekitar 15 sampai 20 persen, melandai di sekitar 100 ribu dolar
 ```
 
-Pelajaran terpentingnya ada di luar angka-angka. Uang tidak bisa memperbaiki kesedihan yang akarnya bukan uang, seperti kehilangan orang tersayang, depresi klinis, atau kesepian yang dalam. Untuk luka-luka seperti ini tambahan gaji tidak punya khasiat, karena solusinya memang tidak bisa dibeli.
+Pelajaran terpentingnya ada di luar angka-angka. Uang tidak bisa memperbaiki kesedihan yang akarnya bukan uang, seperti kehilangan orang tersayang, depresi klinis, atau kesepian yang dalam. Untuk luka-luka seperti ini tambahan gaji tidak punya khasiat menyembuhkan, karena solusinya memang tidak bisa dibeli.
 
 ### Kenapa dua studi bisa berpisah sejauh itu
 
@@ -50579,7 +50578,7 @@ Kalau di dalam satu negara uang tetap menambah kesejahteraan pribadi, apakah neg
 
 Sebuah negara tumbuh hampir tanpa henti selama beberapa dekade, dengan pabrik bermunculan, jalan raya memanjang, dan pendapatan rata-ratanya naik tajam. Kalau kamu diminta menebak nasib rasa bahagia warganya, tebakan paling wajar tentu ikut naik, kan?
 
-Sekarang bagian yang membingungkan. Pada 1974, ekonom Richard Easterlin dari Universitas Pennsylvania menjodohkan catatan pertumbuhan ekonomi dengan hasil survei kebahagiaan, dua jenis data yang jarang dipertemukan. Dari Amerika Serikat, Jepang, hingga beberapa negara Eropa, ia menemukan bahwa pendapatan rata-rata naik terus, tetapi rata-rata rasa bahagia warga tidak ikut naik sebesar yang diduga. Ekonomi berlari kencang, kebahagiaan berjalan santai.
+Sekarang bagian yang membingungkan. Pada 1974, ekonom Richard Easterlin dari Universitas Pennsylvania menjodohkan catatan pertumbuhan ekonomi dengan hasil survei kebahagiaan, dua jenis data yang jarang dipertemukan. Dari survei di Amerika Serikat selama sekitar 25 tahun, ia menemukan bahwa pendapatan rata-rata naik terus, tetapi rata-rata rasa bahagia warga tidak ikut naik sebesar yang diduga. Ekonomi berlari kencang, kebahagiaan berjalan santai.
 
 Di bab sebelumnya kita melihat kontroversi serupa pada level individu. Kini pertanyaannya naik satu tingkat. Apakah hal yang sama juga berlaku untuk satu negara utuh? Jarak antara "seharusnya" dan "kenyataan" inilah yang melahirkan salah satu perdebatan terpanjang dalam ilmu ekonomi kebahagiaan.
 
@@ -50671,7 +50670,7 @@ Dengan data skala besar di Amerika Serikat, Luttmer menemukan pola yang konsiste
 
 Temuannya yang paling menggigit menyangkut besarnya efek. Kenaikan penghasilan tetangga sekitar 10 persen diperkirakan merugikan kesejahteraanmu kira-kira sebesar penurunan penghasilanmu sendiri dengan tingkat yang serupa. Uangmu tidak berkurang, tapi efeknya pada kepalamu sama buruknya dengan kalau uangmu benar-benar berkurang. Tetangga yang naik gaji ikut masuk ke dalam matematika kebahagiaanmu, tanpa pernah diminta.
 
-> Otak menilai angka seperti lidah menilai suhu air. Air 30 derajat terasa hangat saat kamar ber-AC, tapi terasa dingin saat kamu baru keluar dari bak mandi panas. Suhunya sama, rasanya beda. Gajimu bekerja dengan cara yang sama. Ia selalu dibaca bersama angka orang-orang di sekelilingmu.
+> Otak menilai angka seperti kulit menilai suhu air. Air 30 derajat terasa hangat saat kamar ber-AC, tapi terasa dingin saat kamu baru keluar dari bak mandi panas. Suhunya sama, rasanya beda. Gajimu bekerja dengan cara yang sama. Ia selalu dibaca bersama angka orang-orang di sekelilingmu.
 
 ### Mesin perbandingan bawaan otak
 
@@ -50780,7 +50779,7 @@ Semua itu soal uang yang bertambah. Saat uang terlalu sedikit, yang tersita adal
 
 - Studi klasik Brickman, Coates, dan Janoff-Bulman (1978) menemukan pemenang lotere Illinois tidak lebih bahagia dari kelompok kontrol dan malah lebih sedikit menikmati hal-hal kecil sehari-hari, bukti bahwa sensasi besar menenggelamkan sensasi harian.
 - Focusing illusion membuat prediksi kebahagiaan kita meleset, karena saat membayangkan hidup lebih kaya, pikiran mengunci perhatian pada hal yang berubah dan mengabaikan jam-jam rutin yang tidak berubah.
-- Adaptasi tidak berarti kembali ke titik nol, sehingga anggapan itu perlu dikoreksi. Ia kuat tapi tidak total, sebagian peristiwa meninggalkan jejak permanen, dan korelasi pendapatan dengan kesejahteraan masih ada.
+- Anggapan bahwa adaptasi selalu kembali ke titik nol perlu dikoreksi. Adaptasi kuat tapi tidak total, sebagian peristiwa meninggalkan jejak permanen, dan korelasi pendapatan dengan kesejahteraan masih ada.
 
 
 <!-- Chapter: 08_kelangkaan-finansial-kurang-uang-menyita-pikiran -->
@@ -50797,7 +50796,7 @@ Pada 2013, empat peneliti bernama Anandi Mani, Sendhil Mullainathan, Eldar Shafi
 
 Di beberapa daerah penghasil tebu di India, petani dibayar sekali setahun, tepat setelah panen. Artinya, orang yang sama melewati dua kondisi keuangan yang sangat berbeda dalam satu tahun. Sebelum panen, uang tipis, banyak yang berutang demi bertahan. Setelah panen, uang masuk dan hidup sementara longgar. Orangnya sama, kecerdasannya sama, pekerjaan dan lahan sama. Yang berubah hanya seberapa ketat uang mereka.
 
-Hasil tes kognitif standar di kedua momen itu konsisten. Performa petani sebelum panen jauh lebih rendah dibanding sesudahnya. Orang yang sama tampak lebih lambat bernalar dan lebih mudah salah saat kekurangan. Besar efeknya kira-kira setara dengan kehilangan satu malam tidur penuh, atau penurunan poin IQ yang cukup berarti.
+Hasil tes kognitif standar di kedua momen itu konsisten. Performa petani sebelum panen jauh lebih rendah dibanding sesudahnya. Orang yang sama tampak lebih lambat bernalar dan lebih mudah salah saat kekurangan. Besar efeknya kira-kira setara dengan penurunan poin IQ yang cukup berarti.
 
 Para petani ini tidak sedang kelaparan, karena kebutuhan makan mereka terpenuhi. Yang membedakan kedua masa itu adalah beban "uang harus diatur dengan hati-hati" yang menumpuk di kepala.
 
@@ -50851,7 +50850,7 @@ Langkah-langkah ini tidak dirancang untuk menyelesaikan persoalan struktural yan
 
 ## Recap
 
-- Studi Mani, Mullainathan, Shafir, dan Zhao (2013) di jurnal Science menunjukkan petani tebu India berperforma jauh lebih rendah pada tes kognitif sebelum panen dibanding setelahnya, dengan efek kira-kira setara kehilangan satu malam tidur penuh, meski kebutuhan makan terpenuhi.
+- Studi Mani, Mullainathan, Shafir, dan Zhao (2013) di jurnal Science menunjukkan petani tebu India berperforma jauh lebih rendah pada tes kognitif sebelum panen dibanding setelahnya, dengan efek yang cukup berarti, meski kebutuhan makan terpenuhi.
 - Kekurangan uang menangkap perhatian dan memakan bandwidth mental, sehingga keputusan, kesabaran, fokus kerja, dan pengasuhan ikut menyusut. Ini pajak kognitif dari kekurangan dan tidak ada kaitannya dengan karakter.
 - Scarcity mindset mempersempit cakrawala dan mendorong fokus jangka pendek, sehingga keputusan jangka panjang mudah tertunda; lingkaran itu bisa berputar sendiri.
 
@@ -50896,7 +50895,7 @@ Karena itu pengalaman mudah masuk obrolan. Ceritanya lengkap dengan awal mula, k
 
 ### Pengalaman hidup bersama orang lain
 
-Contoh di dua bagian tadi hampir semuanya melibatkan orang lain. Konser bersama ribuan orang, makan malam bersama keluarga, kelas bersama teman baru. Pengalaman sering bersifat sosial, dan hubungan yang hangat adalah salah satu sumber kebahagiaan paling awet.
+Contoh pembelian pengalaman di awal bab hampir semuanya melibatkan orang lain. Konser bersama ribuan orang, makan malam bersama keluarga, kelas bersama teman baru. Pengalaman sering bersifat sosial, dan hubungan yang hangat adalah salah satu sumber kebahagiaan paling awet.
 
 Pengalaman juga jarang diadu samping ke samping. Liburanmu tidak bisa ditaruh di samping liburan tetangga lalu dibandingkan spesifikasinya. Barang lain ceritanya. Spesifikasi ponsel bisa diadu dalam hitungan detik, dan perbandingan seperti itulah yang di bab tentang tetangga dan status sudah kita bahas sebagai pemicu rasa kurang.
 
@@ -50998,7 +50997,7 @@ Hasilnya konsisten. Orang yang menjadikan kesuksesan finansial sebagai aspirasi 
 
 Yang diukur studi itu adalah aspirasi, dan saldo rekening tidak masuk hitungan. Kasser dan Ryan tidak menemukan bahwa orang kaya pasti sengsara atau orang sederhana pasti damai. Seseorang bisa berpenghasilan besar tanpa menjadi materialistik, dan bisa pula berpenghasilan kecil tapi menjadikan uang ukuran mutlak harga dirinya. Masalahnya terletak pada pertanyaan yang diam-diam dijawab dengan angka. Berapa nilaiku?
 
-> Mengukur harga diri dengan harta itu seperti mengukur tinggi badan dengan penggaris karet. Setiap kali kamu berdiri lebih tegak, penggarisnya ikut melar. Angkanya terus berubah walau tinggimu sama saja, karena alat ukurnya tidak pernah diam.
+> Mengukur harga diri dengan harta itu seperti mengukur tinggi badan dengan penggaris karet. Setiap kali kamu berdiri lebih tegak, penggarisnya ikut melar. Angkanya tidak pernah naik walau kamu makin tegak, karena alat ukurnya tidak pernah diam.
 
 ### Keinginan yang selalu kurang dan yang cukup
 
@@ -51096,8 +51095,8 @@ Bagian literatur ini paling praktis untuk pembaca. Isinya menunjukkan pengalaman
 Untuk potret kebahagiaan lintas negara yang diperbarui setiap tahun, laporan berikut menjadi sumber data komparatif paling lengkap sekaligus pengingat bahwa kebahagiaan bukan semata soal PDB.
 
 - Helliwell, J. F., dkk. (2025). [World Happiness Report 2025](https://worldhappiness.report).',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -51151,7 +51150,7 @@ Mengapa para arsitek masa lalu (pada masa Wangsa Shailendra) bersusah payah mema
 
 ### A. Sebagai Alat Didaktik (Pendidikan Moral)
 
-Pada abad ke-8 dan ke-9, tingkat literasi masyarakat tentu berbeda dengan sekarang. Relief ini berfungsi sebagai **"Kitab Visual"**. Rakyat jelata dapat belajar tentang etika hanya dengan melihat gambar tanpa perlu membaca teks Sanskerta yang rumit.
+Pada abad ke-8 dan ke-9, tingkat literasi masyarakat tentu berbeda dengan sekarang. Relief ini berfungsi sebagai **"Kitab Visual"**. Secara gagasan, rakyat jelata dapat belajar tentang etika hanya dengan melihat gambar tanpa perlu membaca teks Sanskerta yang rumit.
 
 ### B. Visualisasi Hukum Sebab-Akibat
 
@@ -51345,13 +51344,13 @@ Salah satu alasan mengapa banyak orang meragukan hukum karma adalah karena hasil
 2. **Upapajja-vedaniya Kamma:** Matang pada kehidupan berikutnya segera setelah meninggal.
 3. **Aparapariya-vedaniya Kamma:** Matang di kehidupan-kehidupan yang jauh di masa depan ketika kondisinya memungkinkan.
 
-Hal ini dapat menjelaskan mengapa pada relief Karmawibhangga, satu panel sering kali dibagi menjadi dua bagian. **Sisi kiri** menunjukkan perbuatan manusia, sedangkan **sisi kanan** menunjukkan hasil yang mereka terima (baik di dunia ini maupun di alam lain).
+Hal ini sejalan dengan cara relief Karmawibhangga bercerita, yaitu satu panel sering kali dibagi menjadi dua bagian. **Sisi kiri** menunjukkan perbuatan manusia, sedangkan **sisi kanan** menunjukkan hasil yang mereka terima (baik di dunia ini maupun di alam lain).
 
 ## 5. Hubungan Karma dengan Samsara
 
 Hukum Karma adalah bahan bakar dari roda **Samsara** (siklus kelahiran dan kematian yang berulang). Selama seseorang masih memiliki niat yang didasari oleh ego atau keinginan, benih Karma akan terus tercipta, yang menyebabkan ia terus terlahir kembali di berbagai alam kehidupan.
 
-Sang Buddha merangkum hukum ini dengan perumpamaan benih dalam *Samyutta Nikaya* (jilid I, hlm. 227), yang dikutip Sayadaw U Thittila dalam *What Kamma Is* (1996):
+Hukum ini diperumpamakan dengan benih dalam *Samyutta Nikaya* (jilid I, hlm. 227):
 
 > "Sesuai dengan benih yang ditabur, demikianlah buah yang kamu tuai darinya. Pelaku kebaikan menuai kebaikan, pelaku kejahatan menuai kejahatan. Benih telah ditabur, dan kamu akan merasakan buahnya."
 
@@ -51408,9 +51407,9 @@ Jika naskah ini adalah sebuah kode komputer, ia akan terbaca seperti struktur "j
 
 ## 3. Penemuan Hubungan Teks dan Relief
 
-Selama berabad-abad, identitas naskah yang menjadi sumber relief di kaki tersembunyi Borobudur tidak diketahui. Barulah seorang orientalis Prancis bernama **Sylvain Lévi** berhasil mengidentifikasinya.
+Untuk waktu yang lama, identitas naskah yang menjadi sumber relief di kaki tersembunyi Borobudur tidak diketahui. Barulah seorang orientalis Prancis bernama **Sylvain Lévi** berhasil mengidentifikasinya.
 
-Lévi menemukan sebuah naskah Sanskerta di Nepal yang isinya identik dengan apa yang terpahat di relief Borobudur. Penemuan ini penting karena:
+Lévi menemukan sebuah naskah Sanskerta di Nepal yang isinya sangat sesuai dengan apa yang terpahat di relief Borobudur. Penemuan ini penting karena:
 
 - **Inskripsi Pendek**: Di atas beberapa panel relief yang belum selesai, ditemukan coretan instruksi singkat dalam aksara Kawi/Jawa Kuno (misalnya *virupa* yang berarti "wajah buruk"). Kata-kata ini ternyata adalah kata kunci yang diambil langsung dari teks Mahakarmawibhangga.
 - **Urutan Panel**: Urutan 160 panel di kaki Borobudur ternyata mengikuti sistematika bab demi bab yang ada dalam naskah tersebut.
@@ -51704,7 +51703,7 @@ Dalam Buddhisme, beratnya penderitaan ($P$) ditentukan oleh intensitas $N$ (apak
 
 Seperti yang kita tahu, 160 panel ini tertutup oleh struktur tambahan (kaki tambahan). Secara filosofis, beberapa ahli berpendapat bahwa penggambaran penderitaan yang gamblang, seperti orang yang digergaji, direbus, atau disiksa hewan buas, dianggap terlalu "keras" untuk peziarah yang belum siap secara spiritual.
 
-Namun, secara teknis, panel-panel ini berfungsi sebagai **fondasi moral**. Sebelum seseorang naik ke tingkat Borobudur yang lebih tinggi (alam pencerahan), mereka harus "tuntas" terlebih dahulu dengan urusan etika dasar di kaki candi.
+Namun, secara simbolis, panel-panel ini berfungsi sebagai **fondasi moral**. Sebelum seseorang naik ke tingkat Borobudur yang lebih tinggi (alam pencerahan), mereka harus "tuntas" terlebih dahulu dengan urusan etika dasar di kaki candi.
 
 ## Penerapan dalam Kehidupan Modern
 
@@ -51890,7 +51889,7 @@ Mengapa leluhur kita repot-repot memahat hal-hal yang mengerikan maupun yang ind
 
 ### Panel Orang Pelit bagi Peziarah Abad ke-9
 
-Bayangkan seorang peziarah di abad ke-9 berjalan mengelilingi kaki Borobudur. Dia melihat panel yang menggambarkan seseorang yang pelit di dunia manusia, lalu tepat di sebelahnya, dia melihat orang tersebut lahir kembali di alam *Preta*, tempat dia tidak bisa makan karena perutnya buncit tapi kerongkongannya sekecil lubang jarum. Tanpa satu kata pun terucap, pesan moralnya tersampaikan bahwa **keserakahan menciptakan penjara bagi diri sendiri.**
+Bayangkan seorang peziarah di abad ke-9 berjalan mengelilingi kaki Borobudur. Dia melihat panel yang menggambarkan seseorang yang pelit di dunia manusia, lalu tepat di sebelahnya, dia melihat orang tersebut lahir kembali di alam *Preta*, tempat perutnya buncit tapi dia tidak bisa makan karena kerongkongannya sekecil lubang jarum. Tanpa satu kata pun terucap, pesan moralnya tersampaikan bahwa **keserakahan menciptakan penjara bagi diri sendiri.**
 
 ## 6. Transisi Alam
 
@@ -51940,7 +51939,7 @@ Hewan dalam relief Karmawibhangga memiliki peran ganda. Pertama, sebagai bagian 
 Hewan-hewan ini sering muncul dalam adegan yang menggambarkan perilaku rendah atau hukuman.
 
 - **Makna:** Sering dikaitkan dengan ketamakan, kotoran, atau kehidupan yang hanya mengejar pemuasan nafsu dasar tanpa moralitas.
-- Mengapa hewan yang dianggap setia seperti anjing justru sering muncul dalam konteks hukuman di relief kuno? Ini mungkin berkaitan dengan pandangan budaya masa itu terhadap hewan liar di pinggiran permukiman.
+- Mengapa hewan yang dianggap setia seperti anjing justru sering muncul dalam konteks hukuman di relief kuno? Ini mungkin berkaitan dengan pandangan budaya masa itu terhadap anjing yang hidup liar di pinggiran permukiman.
 
 ### B. Gajah dan Kuda
 
@@ -52194,8 +52193,8 @@ Berikut daftar referensi akademis, arkeologis, filologis, dan sejarah yang menja
 
 11. **Thittila, Sayadaw U. (1996).** [*What Kamma Is*](https://www.wisdomlib.org/buddhism/book/what-kamma-is/d/doc3398.html). Penang: Sukhi Hotu.
     Uraian ringkas tentang karma sebagai hukum sebab-akibat, memuat terjemahan Inggris syair benih dan buah dari *Samyutta Nikaya* (jilid I, hlm. 227) yang dikutip pada bab filosofi karma.',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -52316,7 +52315,7 @@ Lalu, seberapa besar imbal hasil pendidikan (*return to education*) yang bisa ka
 
 Pembahasan inti **Teori Modal Manusia** (*Human Capital Theory*) bermuara pada soal praktis tentang investasi apa saja yang bisa menaikkan nilai diri seseorang. Bab sebelumnya memperlihatkan manusia sebagai "aset" ekonomi yang bernilai, dan sekarang kita akan membedah jenis-jenis investasi yang dapat ditanamkan ke dalam diri agar nilai aset tersebut meningkat.
 
-Bayangkan diri kamu sebagai sebuah perangkat lunak (*software*). Pendidikan formal adalah sistem operasi dasarnya, pelatihan teknis adalah fitur-fitur khusus yang kamu tambahkan, dan kesehatan adalah perangkat keras (*hardware*) yang memastikan seluruh sistem berjalan lancar. Tanpa investasi yang tepat, potensi ekonomi seseorang akan tetap menjadi kapasitas yang tidak terpakai.
+Bayangkan diri kamu sebagai sebuah komputer. Pendidikan formal adalah sistem operasi dasarnya, pelatihan teknis adalah fitur-fitur khusus yang kamu tambahkan, dan kesehatan adalah perangkat keras (*hardware*) yang memastikan seluruh sistem berjalan lancar. Tanpa investasi yang tepat, potensi ekonomi seseorang akan tetap menjadi kapasitas yang tidak terpakai.
 
 ---
 
@@ -52624,7 +52623,7 @@ Meskipun biaya migrasi awal cukup tinggi, perbedaan manfaat moneter ($\text{B}\_
 
 ## Pelatihan Umum dan Spesifik di Tempat Kerja
 
-Dalam kerangka Teori Modal Manusia (*Human Capital Theory*), pengembangan keterampilan tidak berhenti setelah seseorang menyelesaikan pendidikan formal. Sebagian besar akumulasi modal manusia justru terjadi saat seseorang melangkah ke dunia kerja melalui **Pelatihan di Tempat Kerja (On-the-Job Training/OJT)**.
+Dalam kerangka Teori Modal Manusia (*Human Capital Theory*), pengembangan keterampilan tidak berhenti setelah seseorang menyelesaikan pendidikan formal. Porsi yang signifikan dari akumulasi modal manusia justru terjadi saat seseorang melangkah ke dunia kerja melalui **Pelatihan di Tempat Kerja (On-the-Job Training/OJT)**.
 
 Jika pendidikan formal meletakkan fondasi pengetahuan dasar, maka pelatihan di tempat kerja adalah mekanisme yang mengasah keterampilan teoretis menjadi produktivitas nyata. Namun, tidak semua bentuk pelatihan memiliki sifat dan konsekuensi ekonomi yang sama. Mengapa perusahaan bersedia mendanai pelatihan sistem internalnya, tetapi enggan membiayai kursus bahasa Inggris, sekolah pilot, atau gelar akademik lanjut? Mengapa jenis keterampilan tertentu membuat gaji kamu naik di mana saja, sementara keterampilan lain hanya dihargai di kantor kamu saat ini?
 
@@ -53243,7 +53242,7 @@ Perusahaan papan atas seperti McKinsey & Company atau Boston Consulting Group (B
 
 Lowongan pekerjaan untuk posisi administrasi dasar yang mensyaratkan gelar Sarjana (S1) merupakan bentuk **Credential Inflation**. Ketika semakin banyak populasi memiliki gelar S1, nilai sinyal dari gelar tersebut menurun. Akibatnya, individu terdorong mengambil gelar Magister (S2) agar tetap menonjol di tengah persaingan pasar kerja, di samping mencari ilmu baru.
 
-> **Dampak Sosial:** Jika pendidikan hanya berfungsi sebagai sinyal tanpa meningkatkan produktivitas riil, subsidi publik yang besar untuk pendidikan tinggi dapat memicu inefisiensi alokasi sumber daya secara sosial (*credential treadmill*).
+> **Dampak Sosial:** Jika pendidikan hanya berfungsi sebagai sinyal tanpa meningkatkan produktivitas riil, subsidi publik yang besar untuk pendidikan tinggi dapat memicu inefisiensi alokasi sumber daya secara sosial, karena individu terus berlomba mengejar gelar yang lebih tinggi (*credential treadmill*).
 
 ### 7. Peran Pendidikan dalam Modal Manusia vs. Sinyal dan Penyaringan
 
@@ -53316,7 +53315,7 @@ H = e^{\phi(s, q)}
 $$
 </div>
 
-Jika kelompok mampu memiliki $q$ yang jauh lebih besar daripada kelompok kurang mampu, maka meskipun nilai $s$ (tahun sekolah) mereka sama, pendapatan $Y$ mereka akan menunjukkan perbedaan yang eksponensial.
+Jika kelompok mampu memiliki $q$ yang jauh lebih besar daripada kelompok kurang mampu, maka meskipun nilai $s$ (tahun sekolah) mereka sama, modal manusia $H$ mereka akan berbeda secara eksponensial, sehingga pendapatan $Y$ mereka pun dapat berbeda sangat jauh.
 
 ## 3. Kesehatan Menopang Produktivitas
 
@@ -53484,7 +53483,7 @@ $$
 $$
 </div>
 
-Kebijakan dinilai efisien bila nilai SROI lebih besar dari 1, artinya peningkatan pendapatan melebihi investasi publik. Bila nilainya 1 atau kurang, nilai tambah ekonomi belum menutupi biaya dan kebijakan perlu dievaluasi. Sebagai ilustrasi dampak ekonomi pada satu peserta, berikut perhitungan dengan angka rekaan:
+Kebijakan dinilai efisien bila nilai SROI lebih besar dari 1, artinya peningkatan pendapatan melebihi investasi publik. Bila nilainya 1 atau kurang, nilai tambah ekonomi belum melebihi biaya dan kebijakan perlu dievaluasi. Sebagai ilustrasi dampak ekonomi pada satu peserta, berikut perhitungan dengan angka rekaan:
 
 | Komponen | Perhitungan | Hasil |
 | :--- | :--- | :--- |
@@ -53519,7 +53518,7 @@ Pilihan terbaik bergantung pada struktur ekonomi nasional, tingkat kesenjangan k
 
 - **Alasan Intervensi:** Kebijakan publik diperlukan karena adanya kegagalan pasar bebas, yaitu **Eksternalitas Positif**, **Kendala Pasar Kredit**, dan **Asimetri Informasi**.
 - **Pilihan Instrumen:** Pemerintah mengombinasikan **Direct Provision** (sekolah publik), **Subsidi & Beasiswa** (BOS, LPDP), serta **Insentif Pajak & Voucher** (Super Tax Deduction, Kartu Prakerja).
-- **Indikator Keberhasilan:** Efektivitas kebijakan publik terlihat dari besarnya dana yang tersalurkan, dan lebih jauh lagi dari besarnya **Social Return on Investment (SROI)** dan penurunan tingkat ketidakcocokan keahlian (*skill mismatch*) di pasar kerja.
+- **Indikator Keberhasilan:** Efektivitas kebijakan publik terlihat dari besarnya **Social Return on Investment (SROI)** dan penurunan tingkat ketidakcocokan keahlian (*skill mismatch*) di pasar kerja.
 
 
 <!-- Chapter: 11_modal-manusia-di-era-ekonomi-digital-dan-ai -->
@@ -53561,7 +53560,7 @@ Ketika banyak informasi dapat diakses secara instan melalui kecerdasan buatan, k
 
 Dalam teori modal manusia klasik, investasi pendidikan terkonsentrasi pada periode awal kehidupan. Di era digital, muncul fenomena **Waktu Paruh Keterampilan (Half-life of Skills)**.
 
-> **Prinsip Utama:** Laporan industri memperkirakan waktu paruh keterampilan teknis saat ini sekitar 4 sampai 5 tahun. Artinya, apa yang kamu pelajari hari ini mungkin hanya relevan setengahnya dalam empat sampai lima tahun mendatang.
+> **Prinsip Utama:** Laporan industri memperkirakan waktu paruh keterampilan secara umum sekitar 5 tahun, dan untuk keterampilan teknis bisa hanya sekitar 2,5 tahun. Artinya, apa yang kamu pelajari hari ini mungkin hanya relevan setengahnya dalam lima tahun mendatang, atau lebih cepat untuk keterampilan teknis.
 
 Oleh karena itu, **Lifelong Learning** bertindak sebagai strategi penyesuaian modal manusia agar tetap relevan. Investasi modal manusia bertransformasi menjadi proses yang berkesinambungan:
 
@@ -53671,8 +53670,8 @@ Schultz, T. W. (1961). Investment in human capital. *The American Economic Revie
 Schultz, T. W. (1971). *Investment in human capital: The role of education and of research*. Free Press. [https://lccn.loc.gov/77122273](https://lccn.loc.gov/77122273)
 
 Spence, M. (1973). Job market signaling. *The Quarterly Journal of Economics*, 87(3), 355-374. [https://doi.org/10.2307/1882010](https://doi.org/10.2307/1882010)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -53706,7 +53705,7 @@ Sejarah penanganan bencana dan riset empiris menunjukkan bahwa dalam banyak kasu
 
 #### Perangkat Keras dan Sistem Operasi Kognitif
 
-Tubuh manusia serta infrastruktur fisik perkotaan dapat diibaratkan sebagai **perangkat keras (*hardware*)**. Sehebat dan sekuat apa pun perangkat keras tersebut, seluruh pergerakannya dikendalikan oleh **sistem operasi (*software*)**, yaitu fungsi kognitif, emosi, dan mekanisme saraf pusat. 
+Tubuh manusia dapat diibaratkan sebagai **perangkat keras (*hardware*)**. Sehebat dan sekuat apa pun perangkat keras tersebut, seluruh pergerakannya dikendalikan oleh **sistem operasi (*software*)**, yaitu fungsi kognitif, emosi, dan mekanisme saraf pusat. 
 
 Jika sistem operasi mengalami kegagalan kognitif (*crash* atau *freezing*) akibat kelebihan beban informasi dan kepanikan akut, maka perangkat keras yang paling prima sekalipun tidak akan mampu menjalankan tindakan penyelamatan diri secara optimal.
 
@@ -53924,7 +53923,7 @@ Reaksi individu saat krisis bergerak dinamis pada sebuah kontinum kognitif dan m
 
 ### 1. Teori Distribusi 10-80-10 John Leach
 
-Salah satu landasan teoretis paling berpengaruh dalam psikologi kelangsungan hidup (*survival psychology*) dirumuskan oleh Dr. John Leach melalui observasi bencana maritim, kecelakaan penerbangan, dan kebakaran massal. Leach menemukan bahwa saat dihadapkan pada ancaman mematikan yang datang mendadak, populasi cenderung terdistribusi ke dalam tiga kategori utama:
+Salah satu landasan teoretis paling berpengaruh dalam psikologi kelangsungan hidup (*survival psychology*) banyak dikaitkan dengan Dr. John Leach, yang mengamati bencana maritim, kecelakaan penerbangan, dan kebakaran massal. Saat dihadapkan pada ancaman mematikan yang datang mendadak, populasi cenderung terdistribusi ke dalam tiga kategori utama (proporsinya hanya perkiraan kasar):
 
 <div>
 $$
@@ -53958,7 +53957,7 @@ pie showData
     "Disfungsional/Histeris" : 10
 ```
 
-> **Wawasan Kritis:** Fakta bahwa $80 \text{\%}$ populasi berada dalam kondisi tertegun menegaskan mengapa kehadiran instruksi yang jelas dan tegas dari figur pemimpin krisis sangat krusial. Tanpa arahan vokal yang terstruktur, kelompok mayoritas ini rentan terjebak dalam inersia mematikan atau meniru perilaku kelompok disfungsional.
+> **Wawasan Kritis:** Temuan bahwa sekitar $80 \text{\%}$ populasi berada dalam kondisi tertegun menegaskan mengapa kehadiran instruksi yang jelas dan tegas dari figur pemimpin krisis sangat krusial. Tanpa arahan vokal yang terstruktur, kelompok mayoritas ini rentan terjebak dalam inersia mematikan atau meniru perilaku kelompok disfungsional.
 
 ### 2. Dinamika Pembekuan Kognitif (*Cognitive Freezing*)
 
@@ -54021,7 +54020,7 @@ Penerapan konsep spektrum respons dapat diamati secara jelas melalui simulasi ke
 | :--- | :--- | :--- |
 | **Kognitif Membeku (*Freeze*)** | Berdiri terpaku di depan etalase, menggenggam barang belanjaan, menatap api tanpa reaksi menghindar. | Berisiko tinggi mengalami keracunan asap akibat keterlambatan mobilisasi. |
 | **Kelompok Tertegun ($80 \text{\%}$)** | Menatap kerumunan dengan bingung, mengikuti arah lari orang lain tanpa memeriksa rambu jalur evakuasi resmi. | Rentan mengalami penumpukan massa pada koridor buntu atau pintu darurat yang terkunci. |
-| **Respons Heroik & Adaptif ($10 \text{\%}$)** | Menarik alat pemadam api ringan (APAR), membuka pintu darurat, memberi instruksi jalur keluar kepada massa. | Meningkatkan laju evakuasi dan menurunkan angka fatalitas kelompok di sekitarnya. |
+| **Respons Adaptif ($10 \text{\%}$)** | Menarik alat pemadam api ringan (APAR), membuka pintu darurat, memberi instruksi jalur keluar kepada massa. | Meningkatkan laju evakuasi dan menurunkan angka fatalitas kelompok di sekitarnya. |
 | **Disfungsional ($10 \text{\%}$)** | Menjerit histeris secara konstan, meronta tanpa arah, menyebarkan desas-desus palsu di tengah kerumunan. | Mempercepat kenaikan ketegangan psikologis massa di sekitarnya. |
 
 ### Respons Darurat Bukan Ukuran Moral
@@ -54529,7 +54528,7 @@ Penerapan prinsip-prinsip di atas diintegrasikan dalam simulasi komando evakuasi
 
 ### 7. Model Matematis Kejelasan Informasi Krisis
 
-Efektivitas transmisi instruksi dalam situasi darurat dapat diformulasikan ke dalam model matematis kejelasan informasi (*Clarity Index*):
+Efektivitas transmisi instruksi dalam situasi darurat dapat diilustrasikan secara konseptual lewat model sederhana kejelasan informasi (*Clarity Index*):
 
 <div>
 $$
@@ -54544,7 +54543,7 @@ Variabel dalam persamaan di atas merepresentasikan dimensi komunikasi sebagai be
 - $S$ = Indeks Kesederhanaan Kosakata (*Simplicity Index*)
 - $N$ = Tingkat Kebisingan Lingkungan dan Histeria Massa (*Noise Level*)
 
-Karakteristik kuadratik pada penyebut ($N^2$) menunjukkan bahwa peningkatan kecil pada kebisingan atau kepanikan massa akan menurunkan tingkat kejelasan instruksi secara kuadratik. Menaikkan volume suara komunikator ($V$) hanya memberikan dampak linier, yang sering kali kalah melawan kenaikan kuadratik tingkat kebisingan ($N^2$).
+Karakteristik kuadratik pada penyebut ($N^2$) menunjukkan bahwa peningkatan kecil pada kebisingan atau kepanikan massa akan menurunkan tingkat kejelasan instruksi berbanding terbalik dengan kuadrat tingkat kebisingan. Menaikkan volume suara komunikator ($V$) hanya memberikan dampak linier, yang sering kali kalah melawan kenaikan kuadratik tingkat kebisingan ($N^2$).
 
 Oleh karena itu, prioritas taktis pertama seorang komunikator darurat adalah menekan variabel $N$ terlebih dahulu melalui interupsi pola (meminta perhatian dan keheningan massal) sebelum meluncurkan butir instruksi keselamatan.
 
@@ -54556,7 +54555,7 @@ Sebagai sintesis pemahaman komunikasi darurat, bayangkan skenario evakuasi banji
 
 > **"NAIK KE LANTAI TIGA SEKARANG!"**
 
-Formulasi lima kata ini secara langsung memenuhi kriteria ketat komunikasi bencana:
+Formulasi lima kata ini memenuhi kriteria ketat komunikasi bencana, dengan komponen Alasan dari model ADR dilepas karena jendela waktu yang sangat sempit:
 1. **Aksi:** Bergerak naik.
 2. **Arah Presisi:** Lantai tiga.
 3. **Urgensi:** Seketika (*sekarang*).
@@ -54704,7 +54703,7 @@ Seorang relawan bertugas di tenda pengungsian darurat beberapa jam pascakebakara
 | **Kehadiran dan Sikap** | Menjadi pendengar aktif yang sabar, hadir secara utuh, dan menjaga kontak mata wajar. | Memotong pembicaraan, memeriksa ponsel saat penyintas bicara, atau tampak tergesa-gesa. |
 | **Kepastian Informasi** | Menyampaikan fakta yang sudah terverifikasi secara jujur dan transparan. | Memberikan janji palsu yang tidak realistis (misalnya: *"Semua pasti akan baik-baik saja besok"*). |
 | **Penghormatan Narasi** | Membiarkan penyintas bercerita sesuai kesiapan emosionalnya masing-masing. | Memaksa penyintas menceritakan ulang detik-detik trauma secara mendalam dan kronologis. |
-| **Validasi Emosi** | Memvalidasi bahwa tangisan, kemarahan, dan ketakutan adalah respons yang wajar. | Menghakimi atau menggurui (misalnya: *"Ibu seharusnya bersyukur kios tetangga ludes semua"*). |
+| **Validasi Emosi** | Memvalidasi bahwa tangisan, kemarahan, dan ketakutan adalah respons yang wajar. | Menghakimi atau menggurui (misalnya: *"Ibu seharusnya bersyukur masih selamat, kios tetangga juga ludes semua"*). |
 | **Kemandirian** | Mengajak penyintas mengambil keputusan kecil secara mandiri (misalnya memilih jenis makanan). | Mengambil alih seluruh keputusan hidup penyintas sehingga memicu perasaan tidak berdaya. |
 
 ---
@@ -55217,7 +55216,7 @@ Efektivitas pelatihan kesiapsiagaan bergantung pada tingkat kemiripan (*fidelity
 | :--- | :--- | :--- | :--- |
 | **Low-Fidelity (Latihan Meja / TTX)** | Diskusi berbasis peta dan skenario di atas meja (*Tabletop Exercise*). | Rendah: Tanpa tekanan fisik, fokus pada nalar logis. | Evaluasi rantai komando, alur komunikasi, dan koordinasi regulasi. |
 | **Medium-Fidelity (Drill Fungsional)** | Simulasi fungsional parsial (misal: evakuasi lantai tertentu dengan alarm). | Sedang: Menggunakan sinyal visual dan audio dasar. | Kecepatan evakuasi rute primer dan verifikasi titik kumpul (*assembly point*). |
-| **High-Fidelity (Simulasi Lapangan Penuh)** | Rekayasa skenario skala penuh dengan asap buatan, pemadaman listrik, distorsi suara, dan korban buatan (*moulage*). | Tinggi: Melibatkan saturasi sensorik dan disorientasi spasial. | Pengujian memori prosedural, ketahanan emosional, dan fleksibilitas improvisasi tim. |
+| **High-Fidelity (Simulasi Lapangan Penuh)** | Rekayasa skenario skala penuh dengan asap buatan, pemadaman listrik, distorsi suara, dan korban simulasi dengan riasan luka (*moulage*). | Tinggi: Melibatkan saturasi sensorik dan disorientasi spasial. | Pengujian memori prosedural, ketahanan emosional, dan fleksibilitas improvisasi tim. |
 
 Komponen penting dalam simulasi berfidelitas tinggi mencakup:
 - **Realisme Sensorik (*Sensory Fidelity*):** Rangsangan auditori (deru sirene), visual (pencahayaan darurat minim), dan taktil membantu sistem saraf mengenali pola bahaya sesungguhnya.
@@ -55256,7 +55255,7 @@ Keberhasilan ini berakar pada pelatihan berbasis simulator, pemahaman mendalam a
 
 Penguatan kesiapsiagaan mental bisa dilakukan tanpa fasilitas simulator yang mahal. Teknik latihan mental (*Mental Rehearsal* / *Motor Imagery*) yang dipadukan dengan *In Vivo Exposure* terbukti efektif memperkuat memori prosedural:
 
-1. **Pemetaan Skenario Spesifik:** Tetapkan skenario bahaya yang relevan secara geografis (misalnya gempa bumi saat berada di tempat tidur pada malam hari).
+1. **Pemetaan Skenario Spesifik:** Tetapkan skenario bahaya yang relevan secara geografis (misalnya gempa bumi saat kamu berada di dalam ruangan pada malam hari).
 2. **Keterlibatan Multi-Sensorik:** Visualisasikan secara detail bunyi getaran dinding, padamnya instalasi penerangan, penurunan suhu ruangan, serta bau debu reruntuhan.
 3. **Latihan Fisik Kering (*Dry Run*):** Gerakkan tubuh secara nyata mengikuti urutan perlindungan (merunduk, melindungi kepala di bawah kolong meja, dan berpegangan erat pada kaki meja).
 4. **Pengulangan Hingga Titik Habituasi:** Lakukan pengondisian ini secara berkala hingga rasa cemas mereda dan respons motorik berubah menjadi tindakan wajar yang otomatis. Habituasi mental menandakan bahwa sistem saraf telah mereklasifikasi skenario darurat dari ancaman yang asing menjadi rangkaian tugas yang dapat dikelola.
@@ -55315,8 +55314,8 @@ Republik Indonesia. (2007). *Undang-Undang Republik Indonesia Nomor 24 Tahun 200
 Shatz, C. J. (1992). The developing brain. *Scientific American*, 267(3), 60-67. [https://doi.org/10.1038/scientificamerican0992-60](https://doi.org/10.1038/scientificamerican0992-60)
 
 World Health Organization, War Trauma Foundation, & World Vision International. (2011). *Psychological first aid: Guide for field workers*. World Health Organization. [https://iris.who.int/handle/10665/44615](https://iris.who.int/handle/10665/44615)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -55498,7 +55497,7 @@ Sebelum penelitian ini dipublikasikan, dunia pengasuhan meyakini bahwa terlalu s
 
 ## Pola Basis Aman dalam Keseharian
 
-Dalam tulisan bersamanya dengan Mary Ainsworth (1991), Bowlby berpendapat bahwa apa yang tidak bisa dikomunikasikan kepada ibu juga tidak bisa dikomunikasikan kepada diri sendiri.
+Bowlby sering dikutip berpendapat bahwa apa yang tidak bisa dikomunikasikan kepada ibu juga tidak bisa dikomunikasikan kepada diri sendiri.
 
 Jika kita mengamati interaksi anak dan orang tua di sekitar kita, pola *base camp* ini sering kali terlihat jelas dalam keseharian. Kita bisa melihat bagaimana seorang balita berlari menjauh untuk mengambil mainan, lalu sesekali menoleh ke belakang untuk memastikan orang tuanya masih ada di sana.
 
@@ -55538,7 +55537,7 @@ Ketika seorang bayi menangis karena lapar, takut, atau sekadar ingin dipeluk, or
 2. **Menafsirkan (Interpret):** Memahami apakah tangisan itu berarti lapar, popok basah, atau rasa bosan.
 3. **Merespons (Respond):** Memberikan bantuan dengan tepat waktu dan penuh kasih sayang.
 
-**Penting:** Orang tua yang membangun kelekatan aman tidak harus "sempurna" setiap saat. Penelitian menunjukkan bahwa pengasuh hanya perlu selaras (attuned) sekitar 30-40% dari seluruh waktu interaksi, asalkan mereka mampu melakukan reparasi (perbaikan hubungan) saat terjadi miskomunikasi.
+**Penting:** Orang tua yang membangun kelekatan aman tidak harus "sempurna" setiap saat. Penelitian menunjukkan bahwa pengasuh tidak perlu selaras (attuned) sepanjang waktu interaksi, asalkan mereka mampu melakukan reparasi (perbaikan hubungan) saat terjadi miskomunikasi.
 
 Mungkin kamu ingat momen di masa kecil ketika kamu merasa didengar dan dimengerti oleh orang tua saat sedang sedih. Momen hangat seperti itulah yang menyusun fondasi kelekatan aman.
 
@@ -55747,7 +55746,7 @@ Ketika merasa seseorang mulai terlalu dekat, mereka menggunakan strategi penonak
 
 Secara lahiriah, seorang *Dismissive-Avoidant* tampak sangat percaya diri dan tidak butuh siapa-siapa. Namun, penelitian neurobiologi menunjukkan hal yang berbeda.
 
-Dalam eksperimen *Strange Situation*, saat bayi dengan gaya menghindar ditinggalkan oleh ibunya, mereka tampak tidak peduli. Namun, sensor fisiologis menunjukkan bahwa **detak jantung mereka meningkat tajam dan kadar kortisol (hormon stres) mereka melonjak tinggi**.
+Dalam eksperimen *Strange Situation*, saat bayi dengan gaya menghindar ditinggalkan oleh ibunya, mereka tampak tidak peduli. Meski begitu, sensor fisiologis menunjukkan bahwa **detak jantung mereka cenderung meningkat dan kadar kortisol (hormon stres) mereka bisa ikut naik**.
 
 Mereka sebenarnya merasakan stres akibat perpisahan, hanya saja mereka telah belajar untuk "mematikan" ekspresi luar dari stres tersebut agar tidak terlihat rentan.
 
@@ -55901,7 +55900,7 @@ Dinamika yang paling umum dan merusak dalam hubungan romantis adalah siklus **Pe
 ### Bagaimana Siklus Ini Terjadi?
 
 1. **Pemicu awal:** Konflik kecil muncul, atau ada kebutuhan emosional yang tidak terpenuhi secara mendadak.
-2. **Reaksi Si Cemas (Aktivasi):** Ancaman kecil ini memicu kepanikan dalam diri Si Cemas. Sistem sarafnya beralih ke mode bertahan (*fight*), yang membuatnya mulai mengejar, melayangkan kritik, atau menelepon pasangan berulang kali.
+2. **Reaksi Si Cemas (Aktivasi):** Ancaman kecil ini memicu kepanikan dalam diri Si Cemas. Sistem sarafnya beralih ke mode melawan (*fight*), yang membuatnya mulai mengejar, melayangkan kritik, atau menelepon pasangan berulang kali.
 3. **Reaksi Si Menghindar (Deaktivasi):** Menghadapi desakan tersebut, Si Menghindar merasa sangat tertekan. Demi melindungi diri, ia mengaktifkan mode *flight* atau *freeze* dengan cara diam, meninggalkan ruangan, atau mematikan ponsel.
 4. **Eskalasi konflik:** Ketika Si Menghindar menarik diri, kepanikan Si Cemas justru berlipat ganda. Akibatnya, ia mengejar lebih keras, yang kemudian membuat Si Menghindar merasa harus bersembunyi lebih jauh lagi.
 
@@ -55923,7 +55922,7 @@ $$
 $$
 </div>
 
-Jika nilai ketakutan salah satu pihak meningkat, intensitas pengejaran pihak lain biasanya akan meningkat untuk menyeimbangkannya.
+Jika kebutuhan kedekatan satu pihak atau ketakutan pihak lain meningkat, konflik biasanya akan ikut membesar.
 
 ## 3. Kisah Sinta dan Budi
 
@@ -56390,7 +56389,7 @@ Meskipun kita tidak bisa mengubah apa yang terjadi pada masa kecil, kita bisa me
 
 **Earned Security** adalah kondisi ketika seseorang yang tumbuh dengan pengasuhan tidak konsisten, mengabaikan, atau bahkan traumatis, berhasil mengembangkan pola hubungan yang sehat dan aman di masa dewasa.
 
-**Insight Penting:** Yang membedakan individu "Aman Berkelanjutan" (Continuous Secure) dari "Aman yang Diperoleh" (Earned Secure) adalah cara mereka memahami dan memaknai sejarah masa lalu mereka. Sejarah itu sendiri tidak menjadi pembedanya.
+**Insight Penting:** Kesamaan individu "Aman Berkelanjutan" (Continuous Secure) dan "Aman yang Diperoleh" (Earned Secure) terletak pada cara mereka memahami dan memaknai sejarah masa lalu mereka. Sejarah itu sendiri tidak menjadi penentunya.
 
 ### Seni Kintsugi
 
@@ -56522,8 +56521,8 @@ Fraley, R. C., Waller, N. G., & Brennan, K. A. (2000). An item response theory a
 Hazan, C., & Shaver, P. R. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology, 52*(3), 511-524. [https://doi.org/10.1037/0022-3514.52.3.511](https://doi.org/10.1037/0022-3514.52.3.511)
 
 Mikulincer, M., Shaver, P. R., & Pereg, D. (2003). Attachment theory and affect regulation: The dynamics, development, and cognitive consequences of attachment-related strategies. *Motivation and Emotion, 27*(2), 77-102. [https://doi.org/10.1023/A:1024515519160](https://doi.org/10.1023/A:1024515519160)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -56570,7 +56569,7 @@ Bayangkan jiwa kita sedang "sakit" karena terus-menerus merasa cemas, marah, dan
 
 ## Mencapai Ketenangan Batin
 
-Dua konsep utama yang menjadi tujuan akhir dari perjalanan seorang Stoik adalah **Eudaimonia** dan **Ataraxia**.
+Dua konsep utama yang sering dibahas dalam perjalanan seorang Stoik adalah **Eudaimonia** dan **Ataraxia**, meski kaum Stoik klasik sendiri lebih memilih istilah *apatheia* untuk ketenangan batin ini.
 
 ### 1\. Eudaimonia (Kemakmuran Jiwa)
 
@@ -56629,7 +56628,7 @@ Dalam bagian selanjutnya, kita akan menelusuri bagaimana pemikiran ini lahir dan
 
 Kutipan-kutipan bijak Stoik mudah ditemukan di Instagram, tetapi kutipan saja tidak cukup untuk memahami dari mana filsafat ini berasal. Kita harus kembali ke titik nol, ke sebuah kapal yang karam, seorang pedagang yang kehilangan segalanya, dan sebuah teras umum di jantung kota Athena.
 
-Stoikisme lahir di jalanan, jauh dari menara gading yang terisolasi. Ia diuji oleh kesulitan hidup yang nyata dan berevolusi selama lebih dari lima abad hingga menjadi kompas moral bagi budak maupun kaisar.
+Stoikisme lahir di jalanan, jauh dari menara gading yang terisolasi. Ia diuji oleh kesulitan hidup yang nyata dan berevolusi selama hampir lima abad hingga menjadi kompas moral bagi budak maupun kaisar.
 
 ## 1\. Zeno dari Citium
 
@@ -56844,7 +56843,7 @@ Ini adalah kemampuan rasional manusia untuk mengevaluasi kesan. Kita belajar mem
 
 ## 2\. Fisika
 
-Bagi Stoik, **Fisika** adalah studi tentang *Physis* (Alam), dan gravitasi atau atom hanya sebagian darinya. Ini adalah upaya untuk memahami struktur alam semesta dan posisi manusia di dalamnya.
+Bagi Stoik, **Fisika** adalah studi tentang *Physis* (Alam), dan gravitasi hanya sebagian darinya. Ini adalah upaya untuk memahami struktur alam semesta dan posisi manusia di dalamnya.
 
 ### Logos
 
@@ -56886,7 +56885,7 @@ Mari kita lihat bagaimana ketiga pilar ini bekerja dalam skenario nyata ketika k
 2. **Gunakan Fisika:**
 	- *Pemahaman:* Sadari bahwa ada faktor eksternal (ekonomi, keputusan klien, waktu) yang merupakan bagian dari hukum sebab-akibat di alam semesta. Kamu adalah bagian dari sistem yang kompleks, dan kegagalan adalah bagian alami dari proses pertumbuhan.
 3. **Gunakan Etika:**
-	- *Tindakan:* Apa yang bisa dilakukan sekarang? Bertindak dengan integritas. Akui kesalahan, pelajari apa yang bisa diperbaiki, dan tetap bekerja dengan tekun. Fokus pada karakter kamu (kebajikan), dan biarkan bonus yang hilang itu berlalu.
+	- *Tindakan:* Apa yang bisa dilakukan sekarang? Bertindak dengan integritas. Akui kesalahan, pelajari apa yang bisa diperbaiki, dan tetap bekerja dengan tekun. Fokus pada karakter kamu (kebajikan), dan biarkan hasil yang di luar kendali kamu itu berlalu.
 
 ## Ringkasan Struktur Stoik
 
@@ -56967,7 +56966,7 @@ Mari kita lihat bagaimana keempat kebajikan ini bekerja dalam satu situasi prakt
 
 **Skenario:** Atasan kamu meminta kamu untuk memalsukan laporan keuangan agar terlihat lebih menguntungkan bagi investor.
 
-1. **Kebijaksanaan (Wisdom):** Kamu menyadari bahwa memalsukan laporan adalah tindakan yang salah secara logika dan akan membawa risiko jangka panjang yang besar bagi perusahaan dan reputasi kamu. Kamu membedakan antara keuntungan jangka pendek (kendali atasan) dan integritas jangka panjang (kendali kamu).
+1. **Kebijaksanaan (Wisdom):** Kamu menyadari bahwa memalsukan laporan adalah tindakan yang salah secara logika dan akan membawa risiko jangka panjang yang besar bagi perusahaan dan reputasi kamu. Kamu membedakan antara hal di luar kendali kamu (permintaan atasan) dan hal yang ada dalam kendali kamu (keputusan dan integritas kamu).
 2. **Keadilan (Justice):** Kamu memikirkan para investor yang telah memercayakan uang mereka. Kamu tahu bahwa mereka berhak mendapatkan informasi yang jujur. Membohongi mereka adalah pelanggaran terhadap kewajiban sosial kamu.
 3. **Keberanian (Courage):** Kamu merasa takut akan dipecat atau dimarahi. Namun, kamu memutuskan untuk tetap menolak permintaan tersebut karena memegang prinsip moral lebih penting daripada rasa aman sementara.
 4. **Menahan Diri (Temperance):** Kamu tidak bereaksi dengan amarah atau kebencian kepada atasan tersebut. Kamu tetap tenang, tidak terbawa emosi, dan menyampaikan penolakan kamu dengan cara yang profesional dan terkendali.
@@ -57022,7 +57021,7 @@ Setiap makhluk memiliki "desain" spesifik. Sapi didesain untuk merumput, singa u
 - **Makhluk Rasional:** Kita memiliki kemampuan untuk berpikir kritis dan tidak hanya bertindak berdasarkan insting.
 - **Makhluk Sosial:** Kita didesain untuk hidup bersama dan saling membantu demi kebaikan bersama (*Cosmopolitanism*).
 
-**Jadi, hidup selaras dengan alam berarti menggunakan nalar kita untuk memahami dan menerima hukum alam semesta.**
+**Jadi, hidup selaras dengan alam berarti menggunakan nalar kita untuk memahami dan menerima hukum alam semesta, serta bertindak demi kebaikan bersama sebagai makhluk sosial.**
 
 ## 3\. Analogi Anjing di Belakang Gerobak
 
@@ -57455,7 +57454,7 @@ Memento Mori berfungsi sebagai **filter keputusan**. Saat kamu dihadapkan pada s
 
 ### Email Atasan yang Agak Kasar
 
-Ukuran sederhana lain untuk filter ini adalah bertanya apakah kejadian ini merusak karakter atau kebajikan kamu. Kalau tidak, abaikan, karena waktu terlalu berharga. Kalau kejadian itu menyangkut prinsip atau kasih sayang, berikan perhatian penuh. Email atasan yang agak kasar, misalnya, tidak merusak kebajikan kamu, jadi kamu bisa mengabaikannya.
+Ukuran sederhana lain untuk filter ini adalah bertanya apakah kejadian ini menyangkut karakter atau kebajikan kamu. Kalau tidak, abaikan, karena waktu terlalu berharga. Kalau kejadian itu menyangkut prinsip atau kasih sayang, berikan perhatian penuh. Email atasan yang agak kasar, misalnya, tidak menyangkut kebajikan kamu, jadi kamu bisa mengabaikannya.
 
 ## 5\. Latihan Meditasi Memento Mori
 
@@ -57579,8 +57578,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan kutipan yang dibahas di
 ### Ensiklopedia Filsafat
 
 - Durand, M., Shogry, S., & Baltzly, D. (2023). Stoicism. Dalam *The Stanford Encyclopedia of Philosophy*. Ulasan tentang Stoa Poikile, para tokoh dari Zeno sampai Marcus Aurelius, serta logika, fisika, dan etika Stoik. [Stoicism (Stanford Encyclopedia of Philosophy)](https://plato.stanford.edu/entries/stoicism/)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -57667,7 +57666,7 @@ Memahami mekanisme di balik motivasi akan mengubah cara kamu memandang diri send
 
 ## Mengelola Inersia Mental
 
-Dalam dunia fisika dan teknik, kita mengenal konsep **inersia**, yaitu kecenderungan benda diam untuk tetap diam. Menggerakkan benda yang diam biasanya terasa lebih berat daripada mempertahankan gerakannya. Hal yang sama berlaku pada otak manusia.
+Dalam dunia fisika dan teknik, kita mengenal konsep **inersia**, yaitu kecenderungan benda untuk tetap diam atau tetap bergerak dengan kecepatan konstan. Menggerakkan benda yang diam biasanya terasa lebih berat daripada mempertahankan gerakannya. Hal yang sama berlaku pada otak manusia.
 
 ### Aturan 2 Menit
 
@@ -57682,7 +57681,7 @@ Bayangkan kamu menghadapi tugas berat seperti menulis esai atau laporan. Otak ka
 ## Ringkasan Bab Ini
 
 - **Motivasi adalah proses biologis** yang berjalan lewat mekanisme saraf, dan keteguhan mental hanya salah satu bagiannya.
-- **Otak berfungsi sebagai mesin prediksi** yang terus-menerus menghitung kelayakan suatu tindakan berdasarkan nisbah imbalan dan usaha.
+- **Otak berfungsi sebagai mesin prediksi** yang terus-menerus menghitung kelayakan suatu tindakan berdasarkan pertimbangan imbalan dan usaha.
 - **Dopamin** adalah molekul utama yang mendorong tindakan.
 - Memahami formulasi motivasi biologis membantu kamu mengubah kebiasaan sendiri untuk mengatasi penundaan pekerjaan.
 
@@ -57742,7 +57741,7 @@ Di bagian paling depan tempurung kepala manusia terdapat **Prefrontal Cortex (PF
 
 ### Bagaimana Komunikasi Antarstruktur Terjadi?
 
-Komunikasi antarstruktur saraf ini berlangsung melalui sinapsis (titik pertemuan antarsel saraf) dengan memanfaatkan neurotransmiter dopamin. Secara konseptual, dinamika motivasi dapat digambarkan melalui persamaan berikut:
+Komunikasi antarstruktur saraf ini berlangsung melalui sinapsis (titik pertemuan antarsel saraf) dengan memanfaatkan neurotransmiter, salah satunya dopamin. Secara konseptual, dinamika motivasi dapat digambarkan melalui persamaan berikut:
 
 <div>
 $$
@@ -57782,7 +57781,7 @@ Mengapa kita sering kali sulit berhenti menggulir media sosial meskipun menyadar
 
 | Komponen Otak | Analogi Kendaraan | Fungsi Utama |
 | :--- | :--- | :--- |
-| **VTA** | Mesin / Pabrik Bensin | Memproduksi dan menyalurkan dopamin ke jalur mesolimbik. |
+| **VTA** | Pabrik Bahan Bakar | Memproduksi dan menyalurkan dopamin ke jalur mesolimbik. |
 | **Nucleus Accumbens (NAc)** | Pedal Gas | Mengubah dorongan dopaminergik menjadi tindakan fisik konkret. |
 | **Prefrontal Cortex (PFC)** | CEO / Rem / Kemudi | Menganalisis konsekuensi, mengatur impuls, dan menentukan arah jangka panjang. |
 
@@ -57884,7 +57883,7 @@ Oleh karena itu, dopamin dirancang untuk **tidak pernah terpuaskan secara perman
 - **Puncak Dopamin Ada pada Antisipasi:** Pelepasan dopamin tertinggi terjadi tepat *sebelum* imbalan diperoleh.
 - **Hindari Stimulasi Tanpa Pengejaran:** Mengincar kenikmatan instan tanpa usaha pengejaran (seperti perjudian atau stimulasi digital berlebih) dapat merusak kepekaan sirkuit motivasi alamiah kamu.
 
-> Rasa senang bisa muncul di sepanjang usaha untuk mencapai tujuan, sama seperti saat tujuan itu tercapai.
+> Semangat dan dorongan bisa muncul di sepanjang usaha untuk mencapai tujuan, sedangkan rasa senang muncul saat tujuan itu tercapai.
 
 ---
 
@@ -58007,7 +58006,7 @@ Bagaimana pengetahuan ini bisa membantu produktivitas kamu?
 
 #### Ketergantungan Kafein
 
-Kopi dapat meningkatkan sinyal dopamin. Jika dikonsumsi berlebihan, otak akan menurunkan baseline tonik kamu agar tidak "terlalu bersemangat". Akibatnya, kamu butuh kopi hanya untuk merasa "normal" (kembali ke baseline lama). 
+Kopi dapat meningkatkan sinyal dopamin. Jika dikonsumsi berlebihan, otak diduga ikut menurunkan baseline tonik kamu agar tidak "terlalu bersemangat". Akibatnya, kamu butuh kopi hanya untuk merasa "normal" (kembali ke baseline lama). 
 
 - **Strategi:** Gunakan *caffeine cycling* (istirahat konsumsi kopi secara periodik) untuk memulihkan baseline tonik.
 
@@ -58234,7 +58233,7 @@ Untuk menghindari jebakan ini, kita perlu melakukan "rekayasa lingkungan":
 
 ## Adaptasi Neurobiologis
 
-Pernahkah kamu bertanya-tanya mengapa potongan pizza pertama terasa nikmat, tetapi potongan kelima terasa biasa saja? Atau mengapa sebuah video game yang dulu membuat kamu terjaga semalaman, kini hanya membuat kamu merasa lelah dan bosan?
+Pernahkah kamu bertanya-tanya mengapa sebuah video game yang dulu membuat kamu terjaga semalaman, kini hanya membuat kamu merasa lelah dan bosan?
 
 Penjelasannya ada pada **Adaptasi Neurobiologis**, salah satu mekanisme pertahanan otakmu. Di bagian ini, kita akan membedah bagaimana otak melakukan penyesuaian diri terhadap lonjakan dopamin dan mengapa hal ini menjadi alasan utama di balik hilangnya minat kita pada hal-hal yang dulunya sangat kita sukai.
 
@@ -58323,7 +58322,7 @@ Kabar baiknya, otak manusia memiliki sifat **neuroplastisitas**. Reseptor dopami
 | **Aktivitas Dopamin Rendah** | Membiasakan diri dengan kegiatan bernilai dopamin alami secara perlahan (misalnya berjalan kaki atau bermeditasi). |
 | **Penerimaan Kebosanan** | Memahami bahwa periode kebosanan ekstrem adalah fase transisi sebelum sensitivitas reseptor pulih total. |
 
-> **Insight Utama:** Kebosanan adalah penanda biologis bahwa otakmu sedang memulihkan sensitivitas reseptornya, jadi jangan melarikan diri darinya dengan beralih ke stimulasi instan.
+> **Insight Utama:** Kebosanan bisa jadi tanda bahwa otakmu sedang menyesuaikan diri kembali, jadi jangan buru-buru melarikan diri darinya dengan beralih ke stimulasi instan.
 
 *Pertanyaan Refleksi: Coba identifikasi satu aktivitas dalam hidupmu yang dulunya sangat menyenangkan tetapi kini terasa membebani atau membosankan. Mungkinkah kamu telah membangun toleransi tinggi terhadap aktivitas tersebut?*
 
@@ -58378,7 +58377,7 @@ Setiap kali otak terpapar stimulus yang memicu dopamin secara masif, sirkuit *wa
 #### Desensitisasi *Liking* (Toleransi)
 Di sisi lain, karena otak terpapar terus-menerus, ia melakukan proteksi diri dengan mengurangi jumlah dan sensitivitas reseptor. Ini disebut ***downregulation***. Akibatnya, kamu membutuhkan dosis yang lebih tinggi hanya untuk merasakan tingkat kenikmatan yang sama dengan sebelumnya.
 
-**Hubungan matematis ini dapat digambarkan sebagai:**
+**Sebagai ilustrasi sederhana, hubungan ini bisa diibaratkan seperti berikut:**
 
 $$
 \text{Kepuasan} = \text{Liking} - \text{Wanting}
@@ -58682,7 +58681,7 @@ Jika nutrisi adalah tentang "bahan bakar", maka tidur adalah tentang "pemelihara
 
 ### Masalah Reseptor $D_2$
 
-Saat kamu kurang tidur, **sensitivitas reseptor** ikut menjadi masalah utama, di samping jumlah dopamin yang kamu miliki. Penelitian menunjukkan bahwa satu malam saja kurang tidur dapat menyebabkan penurunan drastis pada ketersediaan reseptor dopamin tipe $D_2$ di otak.
+Saat kamu kurang tidur, **sensitivitas reseptor** ikut menjadi masalah utama, di samping jumlah dopamin yang kamu miliki. Penelitian menunjukkan bahwa satu malam tanpa tidur dapat menurunkan ketersediaan reseptor dopamin tipe $D_2$ di otak.
 
 > **Analogi:** Bayangkan dopamin adalah sinyal Wi-Fi dan reseptor adalah antena di ponsel kamu. Kurang tidur ibarat mematahkan antena ponsel kamu, walau router Wi-Fi-nya belum tentu mati. Sinyalnya ada, hanya saja otak kamu tidak bisa menangkapnya.
 
@@ -58779,7 +58778,7 @@ Sebaliknya, LTD adalah proses pelemahan koneksi saraf. Jika sebuah jalur saraf j
 | Mekanisme | Definisi Utama | Dampak pada Sirkuit Saraf | Analogi Sederhana |
 | :--- | :--- | :--- | :--- |
 | **LTP** (*Long-Term Potentiation*) | Penguatan koneksi sinapsis akibat stimulasi berulang. | Transmisi sinyal antarneuron menjadi lebih efisien. | Jalan setapak yang sering dilalui menjadi jalan tol. |
-| **LTD** (*Long-Term Depression*) | Pelemahan koneksi sinapsis akibat hilangnya aktivitas. | Jalur saraf menyusut dan dipangkas (*pruning*). | Jalan setapak yang ditinggalkan ditumbuhi semak kembali. |
+| **LTD** (*Long-Term Depression*) | Pelemahan koneksi sinapsis yang biasanya dipicu stimulasi berfrekuensi rendah. | Jalur saraf menyusut dan dipangkas (*pruning*). | Jalan setapak yang ditinggalkan ditumbuhi semak kembali. |
 
 Dalam matematika biologi, kekuatan sinapsis ($W$) dapat digambarkan secara sederhana sebagai fungsi dari frekuensi penggunaan ($f$):
 
@@ -58911,8 +58910,8 @@ Keysers, C., & Gazzola, V. (2014). Hebbian learning and predictive mirror neuron
 Mischel, W., Shoda, Y., & Rodriguez, M. I. (1989). Delay of gratification in children. *Science*, *244*(4907), 933–938. [https://doi.org/10.1126/science.2658056](https://doi.org/10.1126/science.2658056)
 
 Shatz, C. J. (1992). The developing brain. *Scientific American*, *267*(3), 60–67. [https://doi.org/10.1038/scientificamerican0992-60](https://doi.org/10.1038/scientificamerican0992-60)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -59060,7 +59059,7 @@ Jika jam pelajaran sekolah biasanya berlangsung 40-90 menit, pembelajaran mikro 
 
 #### C. Fokus pada Satu Keterampilan Spesifik
 
-Ini adalah karakteristik yang paling penting. Dalam mengajar normal, kamu melakukan puluhan keterampilan secara bersamaan (membuka, menjelaskan, bertanya, mengelola kelas, menutup). Di kelas mikro, kamu hanya fokus pada **satu atau dua keterampilan spesifik**.
+Ini adalah karakteristik yang paling penting. Dalam mengajar normal, kamu melakukan puluhan keterampilan secara bersamaan (membuka, menjelaskan, bertanya, mengelola kelas, menutup). Di kelas mikro, kamu hanya fokus pada **satu keterampilan spesifik**.
 
 - **Contoh:** Jika hari ini jadwal kamu melatih "Keterampilan Bertanya", maka fokus penilaian dan perhatian kamu hanya pada teknik bertanya, meskipun kamu tetap menyampaikan materi pelajaran.
 - **Tujuan:** Mencapai penguasaan (*mastery*) pada setiap komponen mengajar secara bertahap dan mendalam.
@@ -59411,7 +59410,7 @@ Manusia memproses informasi melalui indra yang berbeda. Gunakan variasi:
 
 Selain pola satu arah ($\text{Guru} \rightarrow \text{Siswa}$), ciptakan juga pola berikut:
 
-- **Guru - Siswa:** Tanya jawab klasikal.
+- **Guru - Siswa (dua arah):** Tanya jawab klasikal.
 - **Siswa - Guru:** Siswa berinisiatif mengajukan pertanyaan.
 - **Siswa - Siswa:** Diskusi kelompok atau kerja berpasangan.
 
@@ -59799,7 +59798,7 @@ Format paling sederhana. Pengamat cukup menandai "Ya" atau "Tidak" (atau "Muncul
 
 Menggunakan angka (misalnya 1-5) untuk menunjukkan kualitas atau frekuensi.
 
-- **Skala Likert:** 1 (Sangat Kurang) hingga 5 (Sangat Baik).
+- **Skala bergaya Likert:** 1 (Sangat Kurang) hingga 5 (Sangat Baik).
 - **Contoh:** Sejauh mana guru menggunakan media pembelajaran secara efektif?
 
 ### C. Catatan Anekdot (Narrative/Anecdotal Records)
@@ -60014,7 +60013,7 @@ Menerima kritik sering kali memicu reaksi *fight-or-flight* di otak kita. Sebaga
 
 **Contoh Umpan Balik yang BURUK:** *"Andi, kamu tadi kelihatannya grogi banget ya? Suaranya nggak kedengeran sampai belakang. Terus tadi tujuannya juga nggak disebutin. Lain kali lebih berani ya."* (Dampaknya, Andi merasa diadili dan malu.)
 
-**Contoh Umpan Balik KONSTRUKTIF (Model SBI + Sandwich):** *"Andi, saya sangat suka cara kamu memberikan senyuman di awal kelas, itu membuat suasana jadi ramah (Positif). Namun, saat masuk ke materi inti, volume suara kamu agak menurun sehingga saya yang duduk di belakang sulit mendengar instruksimu (Situation & Behavior). Hal ini membuat saya sedikit bingung apa yang harus dikerjakan (Impact). Untuk sesi re-teaching nanti, mungkin kamu bisa mencoba mengambil napas dalam sebelum mulai dan menuliskan poin tujuan pembelajaran di papan tulis agar tidak terlewat (Saran/Solusi)."*
+**Contoh Umpan Balik KONSTRUKTIF (Model SBI + Sandwich):** *"Andi, saya sangat suka cara kamu memberikan senyuman di awal kelas, itu membuat suasana jadi ramah (Positif). Namun, saat melanjutkan kegiatan pembuka, volume suara kamu agak menurun sehingga saya yang duduk di belakang sulit mendengar instruksimu (Situation & Behavior). Hal ini membuat saya sedikit bingung apa yang harus dikerjakan (Impact). Saya juga belum mendengar tujuan pembelajaran disampaikan (Situation & Behavior). Untuk sesi re-teaching nanti, mungkin kamu bisa mencoba mengambil napas dalam sebelum mulai dan menuliskan poin tujuan pembelajaran di papan tulis agar tidak terlewat (Saran/Solusi)."*
 
 ### 6. Checklist Evaluasi Diri Pasca-Feedback
 
@@ -60247,8 +60246,8 @@ Berikut adalah daftar literatur ilmiah, buku teks utama, dan artikel jurnal bere
 ### Sumber Daring
 
 * Blanchard, K. (2022, 8 Maret). I''ve always said "Feedback is the Breakfast of Champions," a quote from my friend Rick Tate [Unggahan LinkedIn]. [https://www.linkedin.com/posts/kenblanchard1_ive-always-said-feedback-is-the-breakfast-activity-6907015178240577536-VIuJ](https://www.linkedin.com/posts/kenblanchard1_ive-always-said-feedback-is-the-breakfast-activity-6907015178240577536-VIuJ)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -60265,8 +60264,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -60547,7 +60546,7 @@ Rezeki kecil punya tugas lain. Ia menjaga si petani tetap bergerak selama panen 
 
 Hidup di luar gim juga berjalan dari panen ke panen, entah gaji bulanan, honor proyek, atau hasil usaha yang baru cair di akhir. Masalahnya, pengeluaran tak terduga tidak pernah menunggu tanggal gajian. Di Mother''s Hill, tanaman liar tumbuh kembali di tempat yang sama, jadi si petani tahu ke mana harus melangkah besok pagi. Di luar gim, kepastian semacam itu jarang ada, sehingga bantalan paling baik dikumpulkan ketika keadaan masih tenang, jauh sebelum tagihan datang.
 
-Federal Reserve bertanya kepada orang dewasa di Amerika Serikat bagaimana mereka akan menutup pengeluaran darurat sebesar 400 dolar AS yang muncul tiba-tiba. Dalam rilis hasil SHED 2025, 63 persen menjawab dengan uang tunai atau yang setara, sama seperti tahun sebelumnya. Itu jawaban atas situasi andaian di negara lain, jadi angkanya tidak bisa dipindahkan begitu saja ke sini. Lebih dari sepertiga responden tidak memilih jawaban itu, dan bagian inilah yang terasa dekat.
+Federal Reserve bertanya kepada orang dewasa di Amerika Serikat bagaimana mereka akan menutup pengeluaran darurat sebesar 400 dolar AS yang muncul tiba-tiba. Dalam laporan SHED yang dirilis tahun 2025 (survei tahun 2024), 63 persen menjawab dengan uang tunai atau yang setara, sama seperti tahun sebelumnya. Itu jawaban atas situasi andaian di negara lain, jadi angkanya tidak bisa dipindahkan begitu saja ke sini. Lebih dari sepertiga responden tidak memilih jawaban itu, dan bagian inilah yang terasa dekat.
 
 Seberapa tebal bantalan yang wajar? Sebuah artikel KPKNL Lahat di situs DJKN Kemenkeu menyarankan orang dengan penghasilan tetap menyiapkan dana darurat paling sedikit tiga bulan pengeluaran, ditambah asuransi dasar, sebelum mulai berinvestasi. Tiga bulan itu baru batas bawahnya.
 
@@ -60557,7 +60556,7 @@ Cara mengumpulkannya bisa meniru pagi di Mother''s Hill, sedikit demi sedikit da
 
 - Tanaman liar di bukit tumbuh lagi setiap pagi, dan dermaga menunggu dengan jorannya. Nilainya kecil, tetapi bisa diambil lagi besok.
 - Uang besar datang dari ladang; rezeki kecil hanya membuatmu terus bergerak selama menunggu.
-- Dalam survei Federal Reserve 2025, 63 persen orang dewasa di AS akan menutup pengeluaran darurat 400 dolar AS dengan uang tunai atau yang setara. Artikel DJKN menyarankan dana darurat paling sedikit tiga bulan pengeluaran sebagai batas bawah sebelum berinvestasi.
+- Dalam laporan Federal Reserve yang dirilis 2025 (survei 2024), 63 persen orang dewasa di AS akan menutup pengeluaran darurat 400 dolar AS dengan uang tunai atau yang setara. Artikel DJKN menyarankan dana darurat paling sedikit tiga bulan pengeluaran sebagai batas bawah sebelum berinvestasi.
 
 Koin-koin kecil dari bukit dan dermaga lama-lama menumpuk, sementara bengkel Saibara menunggu dengan tawaran alat yang lebih baik.
 
@@ -61051,8 +61050,8 @@ Whillans, A. V., Dunn, E. W., Smeets, P., Bekkers, R., & Norton, M. I. (2017). B
 Wikipedia. (t.t.). *Harvest Moon: Back to Nature*. Wikipedia. [https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature](https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature)
 
 World Health Organization. (2021, 17 Mei). *Long working hours increasing deaths from heart disease and stroke: WHO, ILO* [Siaran pers]. [https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo](https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -61098,7 +61097,7 @@ Fungsi yang paling jelas adalah mencegah tubuh terjatuh. Otak menerima sinyal ko
 
 Sistem vestibular adalah satu-satunya indra yang secara khusus dirancang untuk mendeteksi gaya gravitasi bumi ($g \approx 9.8 \text{ m/s}^2$). Hal ini memungkinkan kita untuk memiliki persepsi "atas" dan "bawah" yang absolut, meski tanpa bantuan visual.
 
-> **Insight Penting:** Tanpa sistem vestibular, manusia akan merasa melayang tanpa arah saat menutup mata, kehilangan kemampuan untuk menentukan orientasi tubuh terhadap permukaan bumi.
+> **Insight Penting:** Tanpa sistem vestibular, manusia cenderung kesulitan menentukan orientasi tubuh terhadap permukaan bumi saat menutup mata.
 
 #### C. Stabilisasi Pandangan (*Gaze Stabilization*)
 
@@ -61421,7 +61420,7 @@ Susunan ini memastikan bahwa gerakan apa pun akan merangsang beberapa sel rambut
 Pernahkah timbul sensasi seolah-olah berat badan bertambah saat lift tiba-tiba bergerak naik?
 
 - **Proses:** Saat lift melesat ke atas, inersia menyebabkan otoconia di **sakulus** menekan membran otolitik ke bawah lebih kuat.
-- **Hasil:** Sel rambut membengkok secara maksimal, mengirimkan sinyal "beban berat/akselerasi ke atas" ke otak. Sebaliknya, saat lift turun dengan cepat, timbul sensasi seolah-olah "melayang" karena tekanan otoconia pada sel rambut berkurang.
+- **Hasil:** Sel rambut membengkok lebih kuat dari biasanya, mengirimkan sinyal "beban berat/akselerasi ke atas" ke otak. Sebaliknya, saat lift turun dengan cepat, timbul sensasi seolah-olah "melayang" karena tekanan otoconia pada sel rambut berkurang.
 
 #### Perpindahan Otoconia (BPPV)
 
@@ -61587,8 +61586,8 @@ Bahkan saat kepala berada dalam posisi diam tegak tanpa akselerasi, serat saraf 
 
 Saat kepala mengalami pergerakan atau akselerasi, frekuensi tembakan dasar akan mengalami modulasi dwiarah:
 
-- **Eksitasi (Defleksi stereosilia mendekati kinosilium):** Frekuensi meningkat ($> 100\text{ Hz}$).
-- **Inhibisi (Defleksi stereosilia menjauhi kinosilium):** Frekuensi menurun ($< 70\text{ Hz}$).
+- **Eksitasi (Defleksi stereosilia mendekati kinosilium):** Frekuensi meningkat di atas laju istirahat (dapat mencapai $> 100\text{ Hz}$).
+- **Inhibisi (Defleksi stereosilia menjauhi kinosilium):** Frekuensi menurun di bawah laju istirahat (dapat turun hingga $< 70\text{ Hz}$).
 
 > **Refleksi Konseptual:** Mengapa sistem vestibular memerlukan sinyal tonik konstan saat kepala diam? Adanya frekuensi dasar memungkinkan sistem saraf mendeteksi perubahan dinamis ke dua arah secara simetris, baik peningkatan frekuensi (eksitasi) maupun penurunan frekuensi (inhibisi). Mekanisme ini memberikan resolusi temporal dan sensitivitas yang jauh lebih tinggi dibandingkan sistem ambang yang hanya aktif saat timbul stimulus.
 
@@ -61815,7 +61814,7 @@ $$
 $$
 
 - $\text{Gain}$ yang sempurna bernilai $-1$ (atau $1$ dalam nilai mutlak).
-- Jika $\text{Gain} < 1$, mata tertinggal dari gerakan kepala, dan kita akan mengalami pandangan buram dan dunia yang tampak bergoyang (*oscillopsia*).
+- Jika nilai mutlak $\text{Gain} < 1$, mata tertinggal dari gerakan kepala, dan kita akan mengalami pandangan buram dan dunia yang tampak bergoyang (*oscillopsia*).
 
 ### 2. Fase (Phase)
 
@@ -61925,7 +61924,7 @@ Mekanisme ini bekerja ketika tubuh mengalami gangguan eksternal yang tidak terdu
 Mekanisme ini bekerja saat tubuh hendak menginisiasi suatu gerakan volunter terencana.
 
 - *Contoh:* Seseorang bersiap mengangkat beban berat di depannya.
-- *Proses:* Sistem saraf pusat telah menginstruksikan jalur vestibulo-spinal untuk meningkatkan tonus otot betis dan punggung *sebelum* tangan mulai mengangkat beban, sehingga titik berat tubuh tidak terlempar ke depan.
+- *Proses:* Sistem saraf pusat telah menginstruksikan jalur retikulospinal untuk meningkatkan tonus otot betis dan punggung *sebelum* tangan mulai mengangkat beban, sehingga titik berat tubuh tidak terlempar ke depan.
 
 ### 5. Aplikasi Dunia Nyata dan Skenario Klinis
 
@@ -61966,7 +61965,7 @@ Kesadaran spasial ini merupakan hasil kerja integratif **proyeksi kortikal** sis
 
 Sebelum informasi dari telinga dalam mencapai kesadaran di korteks serebri, sinyal saraf harus melewati stasiun relai utama otak, yaitu **Talamus**.
 
-Informasi yang berasal dari nukleus vestibularis di batang otak lebih dulu berjalan naik melalui jalur *lemniscus medialis* menuju kompleks nukleus di talamus, terutama:
+Informasi yang berasal dari nukleus vestibularis di batang otak lebih dulu berjalan naik melalui jalur vestibulotalamik asendens menuju kompleks nukleus di talamus, terutama:
 
 - **Ventral Postero-Lateral (VPL) Nucleus:** Mengintegrasikan sinyal vestibular dengan informasi somatosensorik (sentuhan dan posisi sendi).
 - **Ventral Postero-Inferior (VPI) Nucleus:** Berperan sebagai pusat relai utama khusus untuk meneruskan sinyal vestibular menuju area korteks.
@@ -62031,7 +62030,7 @@ Sinyal vestibular memberikan input kinematik kontinu untuk mekanisme integrasi j
 
 #### Disorientasi Spasial pada Penerbangan
 
-Dalam kondisi visibilitas nol (seperti penerbangan instrumen di dalam kabut atau awan tebal), penerbang rentan mengalami ilusi vestibular yang membahayakan (*spatial disorientation*). Tanpa rujukan visual eksternal, gaya inersia manuver pesawat dapat menipu reseptor otolit dan kanalis semisirkularis. Salah satu contoh fatal adalah ilusi putaran kuburan (*The Graveyard Spin*), yaitu penerbang merasa pesawat sedang terbang lurus padahal badan pesawat sedang berputar menukik tajam ke arah bumi. Fenomena ini menunjukkan bahwa persepsi kortikal memerlukan verifikasi visual yang konsisten untuk menginterpretasikan medan gravitasi secara akurat.
+Dalam kondisi visibilitas nol (seperti penerbangan instrumen di dalam kabut atau awan tebal), penerbang rentan mengalami ilusi vestibular yang membahayakan (*spatial disorientation*). Tanpa rujukan visual eksternal, gaya inersia manuver pesawat dapat menipu reseptor otolit dan kanalis semisirkularis. Salah satu contoh fatal adalah ilusi spiral kuburan (*The Graveyard Spiral*), yaitu penerbang merasa pesawat sedang terbang lurus padahal badan pesawat sedang berputar menukik tajam ke arah bumi. Fenomena ini menunjukkan bahwa persepsi kortikal memerlukan verifikasi visual yang konsisten untuk menginterpretasikan medan gravitasi secara akurat.
 
 #### Virtual Reality (VR) Sickness
 
@@ -62293,8 +62292,8 @@ Daftar pustaka berikut memuat buku teks seminal, monograf ilmiah, dan artikel ju
 16. Lopez, C., & Blanke, O. (2011). [The thalamocortical vestibular system in animals and humans](https://doi.org/10.1016/j.brainresrev.2010.12.002). *Brain Research Reviews*, 67(1-2), 119–146. https://doi.org/10.1016/j.brainresrev.2010.12.002
 
 17. Straka, H., Vibert, N., Vidal, P. P., Moore, L. E., & Dutia, M. B. (2005). [Intrinsic membrane properties of vertebrate vestibular neurons: function, development and plasticity](https://doi.org/10.1016/j.pneurobio.2005.10.002). *Progress in Neurobiology*, 76(6), 349–392. https://doi.org/10.1016/j.pneurobio.2005.10.002',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -62397,7 +62396,7 @@ Keyakinan mana yang selama ini kamu pegang tanpa pernah kamu uji dengan bukti?
 
 ## Logika Deduktif vs Induktif
 
-Sherlock Holmes sering berkata, setelah kamu menyingkirkan hal-hal yang mustahil, apa pun yang tersisa, betapapun tidak mungkinnya, pastilah kebenaran. Kalimat ini adalah intisari dari penalaran logika. Namun, dalam kehidupan sehari-hari, kita tidak selalu berurusan dengan kepastian mutlak; sering kali kita berhadapan dengan kemungkinan.
+Sherlock Holmes sering berkata, setelah kamu menyingkirkan hal-hal yang mustahil, apa pun yang tersisa, betapapun kecil kemungkinannya, pastilah kebenaran. Kalimat ini adalah intisari dari penalaran logika. Namun, dalam kehidupan sehari-hari, kita tidak selalu berurusan dengan kepastian mutlak; sering kali kita berhadapan dengan kemungkinan.
 
 Di sinilah peran penting memahami perbedaan antara **Logika Deduktif** dan **Logika Induktif**. Memahami keduanya membantu kamu membangun argumen yang kokoh dan membuat keputusan yang tepat.
 
@@ -62742,7 +62741,7 @@ Gejala seperti ini disebut **bias kognitif**. Jika *logical fallacies* (sesat pi
 
 ### Apa Itu Bias Kognitif?
 
-**Bias kognitif** adalah kecenderungan psikologis yang menyebabkan penyimpangan dalam pertimbangan dan pengambilan keputusan. Ini adalah jalan pintas mental (*heuristik*) yang digunakan otak untuk memproses informasi dengan cepat.
+**Bias kognitif** adalah kecenderungan psikologis yang menyebabkan penyimpangan dalam pertimbangan dan pengambilan keputusan. Bias ini bisa muncul dari jalan pintas mental (*heuristik*) yang digunakan otak untuk memproses informasi dengan cepat.
 
 > **Ilusi Optik Mental** Bayangkan bias kognitif seperti ilusi optik. Meskipun matamu melihat dua garis memiliki panjang yang berbeda, penggaris membuktikan keduanya sama. Bias kognitif bekerja dengan cara yang sama. Meskipun logika berkata A, "perasaan" atau insting kita bersikeras memilih B.
 
@@ -62792,7 +62791,7 @@ $$
 $$
 </div>
 
-Jika $\text{Harga Jangkar}$ sangat tinggi, maka $\text{Nilai yang Dirasakan}$ akan menjadi positif secara psikologis, terlepas dari nilai intrinsik barang tersebut.
+Jika $\text{Harga Jangkar}$ sangat tinggi, maka $\text{Nilai yang Dirasakan}$ akan menjadi besar secara psikologis, terlepas dari nilai intrinsik barang tersebut.
 
 ### Jenis Bias Kognitif Lainnya yang Sering Ditemui
 
@@ -62988,7 +62987,7 @@ Dalam statistik, kita sering melihat nilai signifikansi $p < 0.05$ untuk menentu
 
 ## 2. Kredibilitas Sumber dan Metode CRAAP
 
-Bagaimana kita tahu sebuah sumber bisa dipercaya? Salah satu kerangka kerja untuk menilainya adalah **CRAAP method** (dikembangkan oleh California State University).
+Bagaimana kita tahu sebuah sumber bisa dipercaya? Salah satu kerangka kerja untuk menilainya adalah **CRAAP method** (dikembangkan oleh pustakawan California State University, Chico).
 
 ### C - Currency
 
@@ -63398,7 +63397,7 @@ Sering kali, saat menghadapi masalah moral, kita terjebak dalam kesalahan logika
 
 ### Yang Perlu Kamu Ingat
 
-Tujuan penalaran etis adalah menjadi **paling sadar**. Dengan menggabungkan logika dan pertimbangan nilai, kita bisa mengambil keputusan yang cerdas secara strategis sekaligus bertanggung jawab secara moral.
+Tujuan penalaran etis adalah menjadi **lebih sadar** saat mengambil keputusan. Dengan menggabungkan logika dan pertimbangan nilai, kita bisa mengambil keputusan yang cerdas secara strategis sekaligus bertanggung jawab secara moral.
 
 
 <!-- Chapter: 11_memahami-medan-perang-misinformasi-vs-disinformasi -->
@@ -63456,14 +63455,14 @@ Sebagai analogi sederhana, kita percaya pada sebuah restoran karena ulasan jujur
 
 ## 5. Menghitung Probabilitas Kebenaran
 
-Dalam logika digital, jarang sekali sesuatu bersifat $100\text{\%}$ benar atau $0\text{\%}$ salah. Kita bisa menggunakan pendekatan probabilistik sederhana dengan dua pengandaian berikut.
+Dalam logika digital, jarang sekali sesuatu bersifat $100\text{\%}$ benar atau $0\text{\%}$ benar. Kita bisa menggunakan pendekatan probabilistik sederhana dengan dua pengandaian berikut.
 
 - $P(H)$ adalah peluang bahwa sebuah informasi merupakan hoaks.
 - Jika informasi tersebut mengandung kata-kata bombastis (misalnya, "SEBARKAN SEBELUM DIHAPUS!!!"), maka nilai $P(H)$ meningkat.
 
 Secara matematis, kita bisa melihat kredibilitas sumber ($K$) sebagai fungsi dari rekam jejak ($R$) dan transparansi ($T$) dengan rumus $K \approx \frac{R + T}{2}$.
 
-Jika rekam jejaknya sering menyebarkan berita palsu, maka meskipun tampilannya transparan, kredibilitasnya tetap rendah.
+Jika rekam jejaknya sering menyebarkan berita palsu, maka meskipun tampilannya transparan, kredibilitasnya ikut turun.
 
 ## 6. Mendeteksi Deepfake dan Manipulasi Media
 
@@ -63512,8 +63511,8 @@ Berikut adalah daftar referensi ilmiah dan buku rujukan yang digunakan untuk men
 
 *   Vartiak, L., Jaseckova, G., & Konvit, M. (2023). Logic as a tool for developing critical thinking. *Rupkatha Journal on Interdisciplinary Studies in Humanities, 15*(2), 1-12. [https://doi.org/10.21659/rupkatha.v15n2.15](https://doi.org/10.21659/rupkatha.v15n2.15)
 *   Wechsler, S. M., Saiz, C., Rivas, S. F., Vendramini, C. M. M., Almeida, L. S., Mundim, M. C., & Franco, A. (2018). Creative and critical thinking: Independent or overlapping components? *Thinking Skills and Creativity, 27*, 114-122. [https://doi.org/10.1016/j.tsc.2017.12.003](https://doi.org/10.1016/j.tsc.2017.12.003)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -63614,7 +63613,7 @@ $$
 $$
 </div>
 
-Persamaan di atas menunjukkan bahwa setiap teks dipengaruhi oleh orientasi nilai dan kepentingan ideologis pembuatnya.
+Persamaan di atas menunjukkan bahwa pilihan bahasa yang dipengaruhi orientasi nilai dan kepentingan ideologis pembuatnya turut membentuk persepsi publik.
 
 ## Kapital Linguistik dan Akses Keadilan
 
@@ -63727,7 +63726,7 @@ Pihak yang memiliki otoritas untuk mendefinisikan istilah-istilah ini memegang k
 
 ### 3. Hegemoni Antonio Gramsci sebagai Kekuasaan melalui Persetujuan
 
-Jika Foucault menekankan penyebaran kekuasaan melalui wacana dan pengetahuan, Antonio Gramsci memperkenalkan konsep **Hegemoni**. Hegemoni adalah cara kelas penguasa mempertahankan dominasi dan kontrol sosial melalui **persetujuan spontan** (*spontaneous consent*) dari masyarakat yang dikuasai, di samping alat pemaksa fisik (seperti polisi atau militer).
+Jika Foucault menekankan penyebaran kekuasaan melalui wacana dan pengetahuan, Antonio Gramsci mengembangkan konsep **Hegemoni**. Hegemoni adalah cara kelas penguasa mempertahankan dominasi dan kontrol sosial melalui **persetujuan spontan** (*spontaneous consent*) dari masyarakat yang dikuasai, di samping alat pemaksa fisik (seperti polisi atau militer).
 
 #### Mekanisme Hegemoni dalam Kriminologi
 
@@ -63844,7 +63843,7 @@ Begitu pula dengan kejahatan.
 
 Dalam pandangan AWK, sebuah tindakan (seperti mengonsumsi zat tertentu atau mengambil milik orang lain) hanya menjadi "kejahatan" ketika narasi dominan dalam masyarakat, melalui hukum dan diskursus publik, melabelinya demikian.
 
-- **Dinamika Definisi:** Definisi kejahatan selalu berubah. Sebagai contoh, lihat pergeseran status hukum merokok di ruang publik atau penggunaan ganja untuk medis di berbagai belahan dunia. Apa yang kemarin dianggap "kriminal" bisa menjadi "legal" hari ini, tergantung pada siapa yang memegang kendali atas narasi tersebut.
+- **Dinamika Definisi:** Definisi kejahatan selalu berubah. Sebagai contoh, lihat pergeseran status hukum merokok di ruang publik atau penggunaan ganja untuk medis di berbagai belahan dunia. Apa yang kemarin dianggap "kriminal" bisa menjadi "legal" hari ini, atau sebaliknya, tergantung pada siapa yang memegang kendali atas narasi tersebut.
 
 ### 2. Membedah Konstruksi Identitas "Sang Penjahat"
 
@@ -64130,7 +64129,7 @@ Dalam kasus hukum, perdebatan sering terjadi mengenai apakah suatu kalimat tergo
 **Analisis Struktur:** Pernyataan A berfokus pada pengalaman subjektif terhadap kualitas layanan (opini/evaluasi), sedangkan Pernyataan B memuat tuduhan faktual atas perbuatan pidana ("penipu", "mencuri") tanpa pembuktian hukum, sehingga secara linguistik dan legal berpotensi kuat memenuhi unsur pencemaran nama baik.
 
 ### 4. Hubungan dengan Profiling Kriminal
-Apabila sebuah surat tuntutan tebusan menggunakan istilah medis yang spesifik, tetapi disusun dengan tata bahasa yang tidak teratur, profil kriminologi dapat menyimpulkan bahwa tersangka kemungkinan memiliki latar belakang pekerjaan di bidang kesehatan atau pendidikan teknis tertentu, tetapi berada dalam kondisi tekanan psikologis tinggi saat menyusun teks tersebut.
+Apabila sebuah surat tuntutan tebusan menggunakan istilah medis yang spesifik, tetapi disusun dengan tata bahasa yang tidak teratur, profil kriminologi dapat menyimpulkan bahwa tersangka kemungkinan memiliki latar belakang pekerjaan di bidang kesehatan atau pendidikan teknis tertentu, tetapi mungkin berada dalam kondisi tekanan psikologis tinggi saat menyusun teks tersebut.
 
 *Linguistik forensik menelaah apa yang dikatakan, bagaimana hal itu dikatakan, dan apa yang tersirat di balik struktur tersebut.*
 
@@ -64181,7 +64180,7 @@ Bagaimana bagian-bagian wacana disusun. Struktur ini biasanya mengikuti alur **P
 
 Di sinilah detail bahasa berperan. Ini mencakup:
 
-1. **Semantik:** Pilihan kata yang memiliki muatan tertentu (misalnya menggunakan kata "hama" untuk menggambarkan pelaku kriminal kecil).
+1. **Stilistik:** Pilihan kata yang memiliki muatan tertentu (misalnya menggunakan kata "hama" untuk menggambarkan pelaku kriminal kecil).
 2. **Sintaksis:** Penggunaan kalimat aktif/pasif untuk menyembunyikan atau menonjolkan aktor.
 3. **Retoris:** Penggunaan metafora atau hiperbola (misalnya "Perang melawan kejahatan").
 
@@ -64500,7 +64499,7 @@ Eufemisme digunakan untuk memperhalus tindakan negara yang bersifat koersif (mem
 Presuposisi adalah teknik memasukkan asumsi seolah-olah itu adalah fakta yang sudah disepakati semua orang.
 
 - **Contoh Teks:** *"Untuk mengatasi ancaman radikalisme yang kian meningkat, negara perlu memperluas kewenangan penyadapan."*
-- **Analisis AWK:** Kalimat ini mempresuposisikan bahwa *"ancaman radikalisme meningkat"* tanpa memberikan data empiris terlebih dahulu dalam teks tersebut, sehingga memaksa pembaca menerima kesimpulan bahwa *"penyadapan"* adalah satu-satunya solusi.
+- **Analisis AWK:** Kalimat ini mempresuposisikan bahwa *"ancaman radikalisme meningkat"* tanpa memberikan data empiris terlebih dahulu dalam teks tersebut, sehingga memaksa pembaca menerima kesimpulan bahwa *"penyadapan"* adalah solusi yang perlu.
 
 ---
 
@@ -64571,9 +64570,9 @@ Dalam bab ini, kita akan membedah bagaimana wacana media massa mengonstruksi ket
 
 ---
 
-### 1. Media sebagai Cermin Cembung Realitas Kriminal
+### 1. Media sebagai Cermin Distorsi Realitas Kriminal
 
-Bayangkan media massa sebagai sebuah **cermin cembung**. Bayangan yang dipantulkannya tidak apa adanya, karena proporsinya terdistorsi. Kejahatan kekerasan yang langka sering kali diperbesar porsinya di layar kaca, sementara kejahatan kerah putih (*white-collar crime*) yang berdampak sistemik sering kali tampak kecil atau bahkan tidak terlihat.
+Bayangkan media massa sebagai sebuah **cermin distorsi**. Bayangan yang dipantulkannya tidak apa adanya, karena proporsinya terdistorsi. Kejahatan kekerasan yang langka sering kali diperbesar porsinya di layar kaca, sementara kejahatan kerah putih (*white-collar crime*) yang berdampak sistemik sering kali tampak kecil atau bahkan tidak terlihat.
 
 #### Mengapa Distorsi Ini Terjadi?
 
@@ -64831,7 +64830,7 @@ Dalam praktik investigasi kriminologi, ahli linguistik forensik menganalisis ber
 
 ### Inti Pembahasan Wacana Institusional
 
-Wacana institusional dan linguistik forensik dalam kriminologi membuktikan bahwa bahasa adalah tempat kekuasaan diperebutkan, alat bukti ilmiah, sekaligus cermin dari relasi otoritas negara terhadap masyarakat. Melalui Analisis Wacana Kritis, ketidakadilan yang terselubung di balik bahasa formal birokrasi dapat diurai dan dikritik secara objektif.
+Wacana institusional dan linguistik forensik dalam kriminologi membuktikan bahwa bahasa adalah tempat kekuasaan diperebutkan, alat bukti ilmiah, sekaligus cermin dari relasi otoritas negara terhadap masyarakat. Melalui Analisis Wacana Kritis, ketidakadilan yang terselubung di balik bahasa formal birokrasi dapat diurai dan dikritik secara sistematis.
 
 > **Insight:** "Kekuasaan yang paling efektif adalah kekuasaan yang membuat masyarakat tidak sadar bahwa mereka sedang dikendalikan, semata-mata karena bahasa yang digunakan telah dianggap wajar dan memang sudah seharusnya demikian."
 
@@ -64911,8 +64910,8 @@ Berikut adalah analisis terhadap bagaimana istilah "Anak Jalanan" sering kali di
 
 **Bedah AWK:**
 
-- **"Penertiban":** Kata kerja ini mengasumsikan bahwa subjek (anak jalanan) adalah entitas yang "tidak tertib" atau "kacau". Ini menjustifikasi penggunaan paksaan.
-- **"PMKS":** Akronim birokratis yang mengubah manusia menjadi kategori administratif. Ini menjauhkan empati publik, karena "anak-anak" itu kini terbaca sebagai "masalah".
+- **"Penertiban":** Kata ini mengasumsikan bahwa subjek (anak jalanan) adalah entitas yang "tidak tertib" atau "kacau". Ini menjustifikasi penggunaan paksaan.
+- **"PMKS":** Istilah birokratis yang mengubah manusia menjadi kategori administratif. Ini menjauhkan empati publik, karena "anak-anak" itu kini terbaca sebagai "masalah".
 - **"Estetika":** Menempatkan keindahan kota di atas hak asasi manusia. Anak jalanan dianggap sebagai "noda visual".
 
 Akibatnya, masyarakat memandang mereka sebagai gangguan keamanan yang sah untuk disingkirkan, dan kenyataan bahwa mereka korban kemiskinan hilang dari pandangan. Inilah titik tempat **marginalisasi** terjadi secara sistematis melalui bahasa.
@@ -64936,7 +64935,7 @@ Seorang petugas probasi yang menggunakan bahasa inklusif ("Mari kita susun renca
 Untuk memahami dampak stigmatisasi ini, langkah-langkah berikut dapat diterapkan:
 
 1. **Cari Berita:** Ambil satu berita kriminal dari media massa atau media online hari ini.
-2. **Identifikasi Kata Sifat:** Tandai semua kata sifat yang digunakan untuk mendeskripsikan pelaku (misalnya "sadis", "bejat", "pengangguran").
+2. **Identifikasi Kata Sifat:** Tandai semua kata sifat dan label yang digunakan untuk mendeskripsikan pelaku (misalnya "sadis", "bejat", "pengangguran").
 3. **Uji Empati:** Jika kata-kata tersebut diganti dengan terminologi medis atau sosiologis yang netral, amati bagaimana persepsi terhadap pelaku tersebut berubah.
 4. **Analisis Kritis:** Evaluasi penggunaan kata "oknum" untuk aparat dibandingkan "penjahat" untuk warga sipil guna melihat apakah terdapat standar ganda dalam penegakan hukum dan representasi media.
 
@@ -65151,7 +65150,7 @@ Peneliti AWK memiliki komitmen etis untuk **emansipasi**, yaitu upaya membebaska
 | **Tujuan Akhir** | Deskripsi dan eksplanasi fenomena | Transformasi sosial dan praksis penegakan hukum |
 
 > **Analogi Hutan dan Jalan Setapak**
-> Bayangkan sebuah hutan (sistem hukum) tempat jalan setapak hanya dibuat untuk kendaraan besar (penguasa), sementara pejalan kaki (kaum marginal) harus bersusah payah di semak belukar. Peneliti tradisional mungkin hanya memetakan jalan tersebut. Peneliti AWK akan bertanya: *"Siapa yang membuat jalan ini? Mengapa pejalan kaki diabaikan? Dan di mana trotoar harus dibangun?"*
+> Bayangkan sebuah hutan (sistem hukum) tempat jalan hanya dibuat untuk kendaraan besar (penguasa), sementara pejalan kaki (kaum marginal) harus bersusah payah di semak belukar. Peneliti tradisional mungkin hanya memetakan jalan tersebut. Peneliti AWK akan bertanya: *"Siapa yang membuat jalan ini? Mengapa pejalan kaki diabaikan? Dan di mana trotoar harus dibangun?"*
 
 #### Komitmen terhadap Subjek Penelitian
 
@@ -65497,8 +65496,8 @@ Undang-Undang Republik Indonesia Nomor 1 Tahun 2023 tentang Kitab Undang-Undang 
 Undang-Undang Republik Indonesia Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (KUHAP). Sekretariat Negara. [https://peraturan.bpk.go.id/Details/47229/uu-no-8-tahun-1981](https://peraturan.bpk.go.id/Details/47229/uu-no-8-tahun-1981)
 
 van Dijk, T. A. (n.d.). *Discourse studies*. Discourses.org. [https://www.discourses.org](https://www.discourses.org)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -65593,7 +65592,7 @@ $$
 
 - Jika nilai mutlak hasil hitungnya **lebih besar dari 1**, artinya konsumen sangat sensitif (Elastis).
 - Jika nilai mutlak hasil hitungnya **lebih kecil dari 1**, artinya konsumen kurang sensitif (Inelastis).
-Sebagai gambaran, perusahaan teknologi seperti Apple dapat menaikkan harga iPhone setiap tahun tanpa kehilangan mayoritas pembelinya karena persepsi merek yang kuat membuat permintaannya cenderung inelastis.
+Sebagai gambaran, perusahaan teknologi seperti Apple dapat menaikkan harga iPhone tanpa kehilangan mayoritas pembelinya karena persepsi merek yang kuat membuat permintaannya cenderung inelastis.
 ## Kenaikan Harga BBM
 Mari kita lihat bagaimana mekanisme ini bekerja dalam praktik nyata melalui skenario berikut:
 **Konteks:** Pemerintah mengumumkan kenaikan harga BBM (Bensin) sebesar 30%.
@@ -65824,7 +65823,7 @@ Semakin spesifik definisi sebuah barang, maka akan semakin elastis permintaannya
 | **Definisi Pasar** | Luas (misal: Pakaian) | Spesifik (misal: Jaket Denim Levi''s) |
 ## Strategi Bisnis Kedai Kopi Lokal
 **Perusahaan Kopi Lokal:** Bayangkan kamu memiliki kedai kopi "Kopi Kenangan Senja". Kamu ingin menaikkan harga sebesar Rp5.000 per *cup*. Sebelum melakukannya, kamu harus menganalisis determinannya:
-1. **Substitusi:** Apakah di sebelah kedai kamu ada Starbucks atau Point Cafe? Jika ada, permintaan kamu **elastis**. Hati-hati menaikkan harga!
+1. **Substitusi:** Apakah di sebelah kedai kamu ada Starbucks atau Point Coffee? Jika ada, permintaan kamu **elastis**. Hati-hati menaikkan harga!
 2. **Loyalitas Merek:** Jika pelanggan kamu merasa kopi kamu punya rasa unik yang tidak ada di tempat lain (mengurangi substitusi di mata mereka), permintaan menjadi lebih **inelastis**. Kamu punya ruang lebih besar untuk menaikkan harga.
 3. **Waktu:** Mungkin di minggu pertama kenaikan harga, pelanggan tetap datang (jangka pendek). Namun jika setelah sebulan mereka merasa terlalu mahal, mereka akan mulai membawa kopi sachet dari rumah (jangka panjang).
 > **Penting:** Memahami determinan elastisitas membantu manajer pemasaran menentukan apakah strategi "Diskon Gede-Gedean" (cocok untuk barang elastis) atau "Premium Pricing" (cocok untuk barang inelastis) yang lebih efektif untuk meningkatkan profit.
@@ -65873,9 +65872,9 @@ Tabel strategi di bawah ini memudahkan pengambilan keputusan:
 Sebagai contoh, jika seseorang menjadi manajer pemasaran produk garam dapur, menyarankan diskon besar-besaran untuk meningkatkan total pendapatan bukanlah langkah yang tepat, karena konsumen tidak akan memasak lebih asin hanya karena harga garam turun.
 ### 4. Kurva Total Revenue
 Jika kita memplot hubungan ini dalam sebuah grafik, kurva Total Revenue biasanya berbentuk seperti huruf "U" terbalik (parabola).
-1. **Bagian Atas (Elastis):** Saat harga masih tinggi, permintaan berada di wilayah elastis. Menurunkan harga akan meningkatkan $\text{TR}$.
+1. **Harga Tinggi (Elastis):** Saat harga masih tinggi, permintaan berada di wilayah elastis. Menurunkan harga akan meningkatkan $\text{TR}$.
 2. **Titik Puncak (Elastis Uniter):** Total Revenue mencapai titik **maksimum** tepat ketika elastisitas permintaan sama dengan satu ($E_d = 1$).
-3. **Bagian Bawah (Inelastis):** Setelah melewati titik puncak, jika harga terus diturunkan, permintaan masuk ke wilayah inelastis. Menurunkan harga lebih lanjut justru akan mengurangi $\text{TR}$.
+3. **Harga Rendah (Inelastis):** Setelah melewati titik puncak, jika harga terus diturunkan, permintaan masuk ke wilayah inelastis. Menurunkan harga lebih lanjut justru akan mengurangi $\text{TR}$.
 
    $$
    \text{Pendapatan Maksimum terjadi ketika } \frac{d(\text{TR})}{dQ} = 0 \text{ atau } E_d = 1
@@ -66222,7 +66221,7 @@ Banyak negara kini menerapkan "Sugar Tax" atau pajak pada minuman berpemanis dal
 | **Kontrol Harga** | Dampak kelangkaan/surplus cenderung kecil. | Dampak kelangkaan/surplus besar. |
 ### Memajaki Garam atau Tiket Konser
 Cobalah bayangkan kamu adalah seorang menteri keuangan yang harus menutup defisit anggaran sebesar 10 triliun rupiah. Kamu bisa memajaki garam dapur atau memajaki tiket konser musik internasional. Berdasarkan konsep elastisitas, tentukan mana yang akan memberikan pendapatan lebih stabil dan jelaskan alasanmu.
-**Analogi Terakhir:** Bayangkan elastisitas sebagai sebuah karet gelang. Jika pemerintah menarik satu ujung (memberi beban pajak), ujung mana yang paling sakit? Pihak yang "karetnya" paling kaku (inelastis) tidak bisa menghindar, sehingga mereka yang menanggung tarikan paling kuat. Pihak yang "karetnya" lentur (elastis) bisa dengan mudah melompat atau menghindar ke produk lain, sehingga mereka terhindar dari beban tersebut.
+**Analogi Terakhir:** Bayangkan elastisitas sebagai sebuah karet gelang. Jika pemerintah menarik satu ujung (memberi beban pajak), ujung mana yang paling sakit? Pihak yang "karetnya" paling kaku (inelastis) tidak bisa menghindar, sehingga mereka yang menanggung tarikan paling kuat. Pihak yang "karetnya" lentur (elastis) bisa dengan mudah melompat atau menghindar ke produk lain, sehingga mereka menanggung bagian beban yang lebih kecil.
 
 
 <!-- Chapter: 12_referensi -->
@@ -66246,8 +66245,8 @@ Hughes, J. E., Knittel, C. R., & Sperling, D. (2008). Evidence of a shift in the
 Labandeira, X., Labeaga, J. M., & López-Otero, X. (2017). A meta-analysis on the price elasticity of energy demand. *Energy Policy*, 102, 549-568. [https://doi.org/10.1016/j.enpol.2017.01.002](https://doi.org/10.1016/j.enpol.2017.01.002)
 Urbanchuk, J. M. (1997). Price elasticity of supply for major agricultural commodities. *Journal of Agricultural and Applied Economics*, 29(1), 101-115. [https://doi.org/10.1017/S107407080000760X](https://doi.org/10.1017/S107407080000760X)
 Working, E. J. (1927). What do statistical "demand curves" show? *The Quarterly Journal of Economics*, 41(2), 212-235. [https://doi.org/10.2307/1884483](https://doi.org/10.2307/1884483)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -66344,7 +66343,7 @@ Ekspor tidak menunggu lama. Pada 1963, tahun yang sama dengan penayangan perdana
 
 Fred Ladd, yang menangani versi bahasa Inggrisnya, dalam dua tahun berikutnya menyiapkan 104 episode berbahasa Inggris. Namun Atom tidak tampil di jaringan nasional NBC. Serial itu dipasarkan NBC Enterprises secara sindikasi ke stasiun TV AS mulai September 1963. Artinya, stasiun lokal membeli hak tayang satu per satu, dan Atom muncul di sekitar 50 stasiun di banyak kota tanpa harus bergantung pada satu jaringan nasional.
 
-Di luar Amerika, serial ini juga tayang di Tiongkok dan Eropa. Sejak awal, anime televisi dibuat untuk penonton Jepang tetapi dijual juga ke luar negeri.
+Di luar Amerika, serial ini juga tayang di sejumlah negara lain. Sejak awal, anime televisi dibuat untuk penonton Jepang tetapi dijual juga ke luar negeri.
 
 ### Robot Ramah dalam Pidato Diplomasi
 
@@ -66376,7 +66375,7 @@ Logika sederhana itu tumbuh menjadi mesin besar bernama *media mix*. Di belakang
 
 Stiker seperti itu pernah ada sungguhan. Di bab 2 kamu sudah bertemu stiker Astro Boy yang dibagikan bersama cokelat Meiji Seika. Marc Steinberg membedah contoh ini dalam *Anime''s Media Mix: Franchising Toys and Characters in Japan* (University of Minnesota Press, 2012), dan ia melihat arah hubungannya berubah. Acara televisi tidak lagi berdiri sendiri lalu ditopang iklan. Kini tokohnya berdiri di tengah, sementara tayangan, camilan, dan barang lain saling menjual satu sama lain.
 
-Steinberg juga menyamakan *media mix* dengan apa yang di Barat dinamai konvergensi media (*convergence*). Menurutnya, keduanya sama-sama berawal dari Astro Boy pada awal 1963, dan garis itu terus berlanjut ke waralaba yang datang belakangan.
+Steinberg juga menyamakan *media mix* dengan apa yang di Barat dinamai konvergensi media (*convergence*). Menurutnya, media mix anime berawal dari Astro Boy pada awal 1963, dan garis itu terus berlanjut ke waralaba yang datang belakangan.
 
 ### Satu Tokoh di Banyak Medium
 
@@ -66417,7 +66416,7 @@ Mesinnya sudah terpasang. Sekarang kita lihat apa yang terjadi ketika judul-judu
 
 ## Akira, Pokémon, dan Gelombang Pertama ke Barat
 
-Pada November 1999, sebuah film kartun Jepang dibuka di peringkat pertama bioskop Amerika Utara, dan judulnya adalah *Pokémon: The First Movie*. Data Box Office Mojo yang dikutip luas mencatat peringkat itu beserta pendapatannya, 85,7 juta dolar AS di Amerika Utara dan 172 juta dolar AS di seluruh dunia. Untuk animasi dari negara yang bahasanya tidak dipahami sebagian besar penontonnya, hasil itu patut dicatat.
+Pada November 1999, sebuah film kartun Jepang dibuka di peringkat pertama bioskop Amerika Utara, dan judulnya adalah *Pokémon: The First Movie*. Data Box Office Mojo yang dikutip luas mencatat peringkat itu beserta pendapatannya, 85,7 juta dolar AS di Amerika Utara dan 163,6 juta dolar AS di seluruh dunia. Untuk animasi dari negara yang bahasanya tidak dipahami sebagian besar penontonnya, hasil itu patut dicatat.
 
 Anime sebenarnya sudah lama hadir di sana, karena Astro Boy tayang di stasiun TV Amerika sejak 1963. Namun inilah gelombang pertama yang menembus arus utama. Dari kira-kira 1988 sampai 2000-an, anime dan manga bergeser dari tontonan segelintir penggemar menjadi bagian dari budaya populer Barat, dan pergeseran itu tidak datang lewat satu jalan. Ada jalur film seni, jalur waralaba anak, dan jalur komik *shonen* (manga untuk pembaca remaja laki-laki). Masing-masing menjangkau penonton yang berbeda.
 
@@ -66470,7 +66469,7 @@ Sean Leonard memetakan jalur sunyi itu dalam artikel "Progress against the law" 
 
 Ruang kosong itu diisi penggemar. Mereka bekerja seperti orang yang sedang menyebarkan keyakinan. Menonton sendiri tidak cukup; mereka mengajak, membujuk, dan memperkenalkan judul demi judul kepada orang yang belum pernah mendengarnya. Menurut Leonard, semangat menularkan kegemaran itulah yang menyalakan gerakan anime di Amerika Serikat.
 
-Leonard lalu menarik argumennya ke pertanyaan yang lebih luas, yaitu bagaimana sebuah budaya menjadi global. Kamu tidak perlu menguasai teorinya untuk menangkap intinya. Budaya Jepang dikirim dari Tokyo, dan orang-orang di negeri lain ikut menjemputnya dari bawah.
+Leonard lalu menarik argumennya ke pertanyaan yang lebih luas, yaitu bagaimana sebuah budaya menjadi global. Kamu tidak perlu menguasai teorinya untuk menangkap intinya. Sebagian budaya Jepang dikirim dari Tokyo, sebagian lagi dijemput dari bawah oleh orang-orang di negeri lain.
 
 ### Subtitle Buatan Para Penggemar
 
@@ -67023,8 +67022,8 @@ Walsh, J. (2018, 16 Juli). *30 years of Akira: Teenage kicks, anime-style*. BFI.
 読売新聞オンライン. (2026, 23 Juni). ゲームやアニメなどコンテンツ産業の海外展開支援、司令塔の法人設立へ…日本の「勝ち筋」に官民の叡智結集. *読売新聞*. [https://www.yomiuri.co.jp/politics/20260623-GYT1T00156/](https://www.yomiuri.co.jp/politics/20260623-GYT1T00156/)
 
 トラベルボイス. (2017, 26 Agustus). 訪れてみたい「アニメ聖地」を選出、「君の名は。」や「釣りキチ三平」などで全国88か所: アニメツーリズム協会. *トラベルボイス*. [https://www.travelvoice.jp/20170826-95799](https://www.travelvoice.jp/20170826-95799)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -67130,7 +67129,7 @@ Meskipun siklus hidrologi berlangsung terus-menerus, keberadaan air tidak terdis
 
 | Reservoir Air | Persentase dari Total Air Bumi |
 | --- | --- |
-| Samudra (Air Asin) | $97{,}5\text{\%}$ |
+| Air Asin (terutama samudra) | $97{,}5\text{\%}$ |
 | Gletser & Lapisan Es | $1{,}7\text{\%}$ |
 | Air Tanah | $0{,}7\text{\%}$ |
 | Sungai, Danau, & Atmosfer | $< 0{,}1\text{\%}$ |
@@ -67464,7 +67463,7 @@ Tidak semua aerosol dapat menjadi $\text{CCN}$. Hanya sebagian partikel yang mem
 
 Kunci utama sebuah aerosol menjadi $\text{CCN}$ adalah sifat **higroskopis** (kemampuan menyerap air).
 
-- **Partikel Higroskopis:** Contohnya garam ($\text{NaCl}$) dan asam sulfat ($\text{H}_2\text{SO}_4$). Partikel ini menyerap air dengan cepat dan memulai kondensasi begitu udara mencapai kejenuhan sedikit di atas 100%.
+- **Partikel Higroskopis:** Contohnya garam ($\text{NaCl}$) dan asam sulfat ($\text{H}_2\text{SO}_4$). Partikel ini sudah menyerap air sebelum udara jenuh (NaCl mulai larut pada kelembapan sekitar 75%) dan teraktivasi menjadi tetesan awan pada kejenuhan sedikit di atas 100%.
 - **Partikel Hidrofobik:** Contohnya minyak atau jelaga. Partikel ini menolak air dan sulit menjadi $\text{CCN}$ kecuali jika dilapisi oleh senyawa kimia lain di atmosfer.
 
 #### Hubungan Ukuran dan Kelarutan
@@ -67645,7 +67644,7 @@ Prinsip nukleasi heterogen dimanfaatkan secara langsung dalam teknologi pembenih
 | **Medium Pertumbuhan** | Molekul air murni tanpa partikel lain | Permukaan aerosol atau $\text{CCN}$ |
 | **Tingkat Kemudahan** | Sangat sulit | Sangat mudah |
 | **Tingkat Lewat Jenuh ($\text{RH}$)** | Sangat tinggi ($>400\text{\%}$) | Sangat rendah ($\text{RH} \approx 101\text{\%}$) |
-| **Lokasi Kejadian** | Kondisi laboratorium / atmosfer atas | Awan di seluruh wilayah Bumi |
+| **Lokasi Kejadian** | Hampir hanya kondisi laboratorium | Awan di seluruh wilayah Bumi |
 | **Peran Tegangan Permukaan** | Penghambat utama yang dominan | Diminimalkan oleh ukuran partikel inti |
 
 ### Tahap Awal Terbentuknya Tetesan Awan
@@ -67716,7 +67715,7 @@ Ketika molekul uap air mengembun menjadi cair di permukaan tetesan, energi panas
 2. **Penurunan Gradien Tekanan:** Kenaikan $e\_s$ memperkecil selisih tekanan uap ($e - e\_s$) antara udara sekitar dan permukaan tetesan.
 3. **Penyebab Pelambatan:** Akibat penurunan gradien tekanan tersebut, laju difusi molekul uap air melambat.
 
-*Apabila tetesan air tidak dapat membuang panas latennya ke udara sekitar dengan cepat, pertumbuhan tetesan akan terhenti karena suhunya menjadi terlalu hangat untuk menerima penambahan uap air.*
+*Apabila tetesan air tidak dapat membuang panas latennya ke udara sekitar dengan cepat, pertumbuhan tetesan akan melambat karena suhunya naik.*
 
 ---
 
@@ -67854,7 +67853,7 @@ Peristiwa tabrakan tidak selalu berakhir dengan penyatuan. Setelah bertabrakan, 
 Faktor-faktor yang memengaruhi penyatuan meliputi:
 
 1. **Lapisan Film Udara:** Saat dua tetesan mendekat, terdapat lapisan tipis udara di antara keduanya yang harus dikeluarkan sebelum permukaan air dapat bersentuhan.
-2. **Tegangan Permukaan:** Jika energi benturan cukup besar untuk mengatasi tegangan permukaan, kedua tetesan akan menyatu.
+2. **Tidak Selalu Menyatu:** Tabrakan belum tentu membuat kedua tetesan menyatu, sebab keduanya juga bisa memantul.
 3. **Muatan Listrik:** Adanya medan listrik di awan sering kali meningkatkan efisiensi penyatuan dengan cara menarik tetesan secara elektrostatik.
 
 **Efisiensi Penyatuan ($\epsilon$):** Adalah probabilitas bahwa tetesan yang telah menabrak akan benar-benar menyatu.
@@ -67957,7 +67956,7 @@ Meskipun Inti Kondensasi Awan ($\text{CCN}$) melimpah di troposfer, partikel Int
 #### Perbandingan Kelimpahan Aerosol Atmosfer
 
 - Dalam $1\text{ liter}$ volume udara, terdapat jutaan partikel $\text{CCN}$ yang aktif mengembunkan air.
-- Sebaliknya, pada suhu $-10^\circ\text{C}$, hanya terdapat sekitar **satu** partikel $\text{IN}$ yang aktif dalam volume udara yang sama.
+- Sebaliknya, pada suhu $-10^\circ\text{C}$, jauh lebih sedikit partikel $\text{IN}$ yang aktif dalam volume udara yang sama.
 
 #### Syarat Fisis Partikel Inti Es yang Efektif
 
@@ -67968,7 +67967,7 @@ Meskipun Inti Kondensasi Awan ($\text{CCN}$) melimpah di troposfer, partikel Int
 #### Klasifikasi Sumber Partikel Inti Es
 
 - **Mineral Debu Gurun:** Mineral seperti *kaolinite* dan *illite* yang terangkat dari area gurun merupakan penyumbang $\text{IN}$ alami terbesar di atmosfer global.
-- **Aerosol Biologis (Bio-INP):** Bakteri tanah tertentu (seperti *Pseudomonas syringae*), spora jamur, dan fragmen sel hayati memiliki protein permukaan yang meniru kisi es. Aerosol ini mampu memicu pembekuan pada suhu hangat mendekati $-2^\circ\text{C}$.
+- **Aerosol Biologis (Bio-INP):** Bakteri tertentu (seperti *Pseudomonas syringae*), spora jamur, dan fragmen sel hayati memiliki protein permukaan yang meniru kisi es. Aerosol ini mampu memicu pembekuan pada suhu hangat mendekati $-2^\circ\text{C}$.
 - **Partikel Jelaga (Soot):** Berasal dari emisi pembakaran biomassa dan aktivitas industri.
 
 ### 4. Empat Mode Utama Nukleasi Heterogen
@@ -68107,7 +68106,7 @@ Dibandingkan dengan proses pembentukan hujan pada awan hangat (*warm cloud*) yan
 
 Setelah kristal es bertambah besar melalui deposisi uap hingga mencapai kecepatan jatuh efektif, kristal mulai mengalami pembesaran sekunder:
 
-1. **Riming (Pelapisan Es):** Kristal es menabrak dan membekukan tetesan air superdingin secara langsung saat meluncur turun, membentuk *graupel* atau pelet es.
+1. **Riming (Pelapisan Es):** Kristal es menabrak dan membekukan tetesan air superdingin secara langsung saat meluncur turun, membentuk *graupel*.
 2. **Agregasi (*Aggregation*):** Kristal-kristal es saling bertabrakan dan melekat satu sama lain membentuk jalinan kepingan salju (*snowflake*).
 
 Ketika kepingan salju atau graupel jatuh melewati tingkat pembekuan (*freezing level*) ($T > 0^\circ\text{C}$) pada atmosfer bagian bawah, partikel padat tersebut mencair sepenuhnya dan berubah menjadi presipitasi berbentuk **hujan cair**.
@@ -68131,7 +68130,7 @@ Pada kondisi kekeringan atau kebutuhan presipitasi tambahan, lapisan awan dingin
 
 | Tahapan | Tetesan Air Superdingin | Kristal Es Padat | Kondisi Kejenuhan Atmosfer | Hasil Akhir Mikrofisika |
 | :--- | :--- | :--- | :--- | :--- |
-| **Inisiasi (Awal)** | Konsentrasi tinggi, fase cair superdingin | Konsentrasi sangat rendah | Jenuh terhadap air cair ($RH\_{\text{air}} = 100\text{\%}$) | Kesetimbangan uap belum terganggu |
+| **Inisiasi (Awal)** | Konsentrasi tinggi, fase cair superdingin | Konsentrasi sangat rendah | Jenuh terhadap air cair ($RH\_{\text{air}} = 100\text{\%}$) | Kesetimbangan uap terhadap air cair belum terganggu |
 | **Transformasi (Proses)** | Mengalami evaporasi mendadak | Mengalami deposisi uap pesat | Lewat-jenuh terhadap es ($RH\_{\text{es}} > 100\text{\%}$) | Transfer massa uap dari cair ke padat |
 | **Akhir (Terminasi)** | Menyusut hingga habis menguap | Tumbuh membesar dan semakin berat | Kesetimbangan uap bergeser | Partikel es mulai jatuh (presipitasi) |
 
@@ -68388,8 +68387,8 @@ Wallace, J. M., & Hobbs, P. V. (2006). [*Atmospheric Science: An Introductory Su
 World Meteorological Organization. (2017). [*International Cloud Atlas: Manual on the Observation of Clouds and Other Meteors*](https://www.wmocloudatlas.org/) (WMO-No. 407). World Meteorological Organization. https://www.wmocloudatlas.org/
 
 World Meteorological Organization. (2018). [*Guide to Instruments and Methods of Observation*](https://community.wmo.int/en/activity-areas/imop/cimo-guide) (WMO-No. 8). World Meteorological Organization. https://community.wmo.int/en/activity-areas/imop/cimo-guide',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -68509,7 +68508,7 @@ Sama halnya dengan pelatih kebugaran pribadi (*personal trainer*) yang menggabun
 
 Contoh lainnya adalah *software engineer* yang menikmati memecahkan masalah lewat kode, punya keahlian tinggi, dan melihat kebutuhan perusahaan akan perangkat lunak khusus. Ia kemudian bekerja dan mendapatkan penghasilan dari proyek-proyeknya.
 
-Memahami keempat pilar ini secara terpisah adalah langkah pertama yang kuat. Setiap pilar mewakili satu sisi penting hidup kita, mulai dari hasrat internal, kemampuan eksternal, dan dampak sosial sampai keberlanjutan finansial. Pada bagian selanjutnya, kita akan melihat bagaimana keempat pilar ini berinteraksi dan bersinggungan membentuk area-area kunci yang menuntun kita pada Ikigai.
+Memahami keempat pilar ini secara terpisah adalah langkah pertama yang kuat. Setiap pilar mewakili satu sisi penting hidup kita, mulai dari hasrat internal, kemampuan diri, dampak sosial, sampai keberlanjutan finansial. Pada bagian selanjutnya, kita akan melihat bagaimana keempat pilar ini berinteraksi dan bersinggungan membentuk area-area kunci yang menuntun kita pada Ikigai.
 
 <!-- Chapter: 03_zona-persimpangan-mengurai-makna-ikigai -->
 
@@ -68838,7 +68837,7 @@ Pendapatanmu sebaiknya datang dari kegiatan yang memang dinikmati. Hal ini mence
 
 Ketika uang yang kamu hasilkan berasal dari penyelesaian masalah nyata di dunia, dampak kerjamu akan terasa lebih mendalam. Ini juga cenderung melahirkan bisnis atau karier yang lebih stabil karena ada permintaan yang nyata di masyarakat.
 
-> **Penting:** Perlu diingat bahwa tujuan utamanya adalah mencapai kemandirian finansial. Dengan kemandirian finansial, kamu punya ruang bergerak yang lebih leluasa untuk terus menghidupi Ikigai tanpa terhambat masalah ekonomi.
+> **Penting:** Perlu diingat bahwa tujuan utama elemen penghasilan ini adalah mencapai kemandirian finansial. Dengan kemandirian finansial, kamu punya ruang bergerak yang lebih leluasa untuk terus menghidupi Ikigai tanpa terhambat masalah ekonomi.
 
 Menciptakan nilai ekonomi dari Ikigai adalah sebuah perjalanan berkelanjutan. Proses ini akan membutuhkan banyak eksperimen, pembelajaran, dan adaptasi. Namun, ketika kamu berhasil menyelaraskan apa yang kamu cintai, kuasai, dan yang dibutuhkan dunia dengan kemampuan menghasilkan pendapatan, kamu akan menemukan stabilitas sekaligus kepuasan.
 
@@ -69141,8 +69140,8 @@ Sone, T., Nakaya, N., Ohmori, K., Shimazu, T., Higashiguchi, M., Kakizaki, M., K
 Steger, M. F., Frazier, P., Oishi, S., & Kaler, M. (2006). The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. *Journal of Counseling Psychology, 53*(1), 80–93. [https://doi.org/10.1037/0022-0167.53.1.80](https://doi.org/10.1037/0022-0167.53.1.80)
 
 Winn, M. (2014, May 14). What is your ikigai? *The View Inside Me*. [https://web.archive.org/web/20141207231700/http://theviewinside.me/what-is-your-ikigai/](https://web.archive.org/web/20141207231700/http://theviewinside.me/what-is-your-ikigai/)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -69312,7 +69311,7 @@ Mengubah pola pikir tidak terjadi semalam. Ini adalah proses "re-wiring" otakmu.
 1. **Kenali Suara "Fixed Mindset":** Saat kamu gagal dan mendengar suara internal berkata, *"Sudah kubilang kan kamu tidak berbakat,"* segera sadari bahwa itu adalah jebakan pola pikir tetap.
 2. **Balas dengan Suara "Growth Mindset":** Jawab suara tersebut dengan, *"Mungkin saya memang belum mahir sekarang, tapi saya bisa belajar dari kesalahan ini."*
 3. **Hargai Prosesnya Juga:** Alih-alih memuji diri sendiri karena "pintar", pujilah diri sendiri karena "strategi yang tepat" atau "usaha yang gigih".
-4. **Cari Tantangan yang Tepat:** Keluar dari zona nyaman secara bertahap. Jika terlalu mudah, kamu tidak belajar; jika terlalu sulit, kamu bisa frustrasi. Cari "Sweet Spot" tempat kamu merasa sedikit kesulitan tetapi masih tertantang.
+4. **Cari Tantangan yang Tepat:** Keluar dari zona nyaman secara bertahap. Jika terlalu mudah, kamu tidak belajar; jika terlalu sulit, kamu bisa frustrasi. Cari "Sweet Spot" tempat kamu merasa tertantang tetapi masih mampu mengatasinya.
 
 ### 6. Penerapan Nyata & Skenario
 
@@ -69360,7 +69359,7 @@ Dalam situasi krisis, amigdala sering kali mengambil alih kendali sebelum bagian
 
 > **Analogi Dashboard Mobil:** Bayangkan emosi negatif seperti lampu indikator menyala merah di dashboard mobilmu. Jika kamu panik dan langsung membanting setir, kamu mungkin akan kecelakaan. Namun, jika kamu mengabaikannya, mesin bisa rusak. EQ mengajarkanmu untuk melihat lampu itu, memahami apa artinya (misalnya mesin panas), dan mengambil tindakan perbaikan yang tepat tanpa kehilangan kendali atas kemudi.
 
-Secara matematis, kita bisa melihat hubungan antara intensitas emosi dan kapasitas berpikir rasional sebagai berikut:
+Sebagai ilustrasi sederhana, hubungan antara intensitas emosi dan kapasitas berpikir rasional bisa digambarkan sebagai berikut:
 
 $$
 \text{Kapasitas Rasional} \approx \frac{1}{\text{Intensitas Emosi}}
@@ -69411,8 +69410,8 @@ Kamu baru saja mempresentasikan ide besar di depan direksi, tetapi seorang atasa
 
 1. **S (Stop):** "Oke, saya merasa terhina dan sangat marah. Jantung saya berdetak cepat."
 2. **T (Take a breath):** Tarik napas dalam-dalam. Ingat bahwa ini adalah *amygdala hijack*. Jangan bicara dulu.
-3. **O (Observe):** Sadari bahwa membalas dengan emosi akan merusak profesionalismemu. Katakan, "Terima kasih atas masukannya, Pak. Saya butuh waktu untuk menelaah poin-poin tersebut agar bisa memberikan revisi yang lebih baik."
-4. **P (Proceed):** Setelah pertemuan selesai dan emosi mereda, kamu menganalisis kritik tersebut. Kamu menemukan bahwa 20% kritiknya valid dan bisa memperbaiki proyekmu, sementara 80% sisanya mungkin hanya gaya komunikasinya yang kurang baik.
+3. **O (Observe):** Sadari bahwa membalas dengan emosi akan merusak profesionalismemu.
+4. **P (Proceed):** Katakan, "Terima kasih atas masukannya, Pak. Saya butuh waktu untuk menelaah poin-poin tersebut agar bisa memberikan revisi yang lebih baik." Setelah pertemuan selesai dan emosi mereda, kamu menganalisis kritik tersebut. Kamu menemukan bahwa 20% kritiknya valid dan bisa memperbaiki proyekmu, sementara 80% sisanya mungkin hanya gaya komunikasinya yang kurang baik.
 
 ### Latihan Kecerdasan Emosional
 
@@ -69593,7 +69592,7 @@ Bayangkan hidup sebagai sebuah lintasan.
 - **Bakat** adalah kecepatan maksimal yang bisa kamu capai dalam lari sprint 100 meter. Mengesankan, tetapi cepat berakhir.
 - **Grit** adalah stamina seorang pelari maraton. Ia mungkin tidak berlari paling cepat, tetapi ia mengatur napasnya, menjaga ritme kakinya, dan tidak berhenti meski ototnya mulai terasa terbakar.
 
-Di dunia nyata, kehidupan lebih mirip maraton daripada sprint. Pemenangnya adalah orang yang masih berlari di kilometer ke-40, siapa pun yang tercepat di kilometer pertama.
+Di dunia nyata, kehidupan lebih mirip maraton daripada sprint. Pemenangnya adalah orang yang masih berlari di kilometer ke-40, tidak peduli siapa yang tercepat di kilometer pertama.
 
 ## Aplikasi Nyata dan Skenario
 
@@ -69941,7 +69940,7 @@ Ketangguhan adalah kemampuan untuk mengenali kapan "daya"-mu menipis dan tahu pe
 
 ### 1. Biologi Stres
 
-Stres sering kali dianggap sebagai musuh, padahal secara biologis, stres adalah mekanisme pertahanan hidup. Saat menghadapi tantangan, tubuh kita mengaktifkan *Sympathetic Nervous System* (sistem saraf simpatik) yang melepaskan hormon **kortisol** dan **adrenalin**.
+Stres sering kali dianggap sebagai musuh, padahal secara biologis, stres adalah mekanisme pertahanan hidup. Saat menghadapi tantangan, tubuh kita mengaktifkan *Sympathetic Nervous System* (sistem saraf simpatik) yang memicu pelepasan **adrenalin**, disusul aksis HPA yang melepaskan **kortisol**.
 
 Dalam dosis kecil, ini disebut sebagai **Eustress** (stres positif) yang membantu kita tetap fokus dan waspada. Namun, jika terjadi terus-menerus, ia berubah menjadi **Distress** yang merusak sel tubuh dan menurunkan fungsi kognitif.
 
@@ -70296,7 +70295,7 @@ Jangan menaruh semua "telur" resiliensimu pada satu bidang. Miliki diversifikasi
 
 ## 3\. Mengintegrasikan Resiliensi dalam Gaya Hidup Berkelanjutan
 
-Agar resiliensi tidak menjadi beban mental, ia harus diintegrasikan ke dalam rutinitas tanpa disadari. Ini disebut sebagai **Sistem Operasi Resiliensi (Resilience Operating System/ROS)**.
+Agar resiliensi tidak menjadi beban mental, ia harus diintegrasikan ke dalam rutinitas tanpa disadari. Kita bisa menyebutnya **Sistem Operasi Resiliensi (Resilience Operating System/ROS)**.
 
 ### Ritual Pembaruan Energi
 
@@ -70393,8 +70392,8 @@ Masten, A. S. (2001). Ordinary magic: Resilience processes in development. *Amer
 
 Rutter, M. (1985). Resilience in the face of adversity: Protective factors and resistance to psychiatric disorder. *The British Journal of Psychiatry*, *147*(6), 598–611. [https://doi.org/10.1192/bjp.147.6.598](https://doi.org/10.1192/bjp.147.6.598)
 > Salah satu penelitian perintis yang meneliti faktor pelindung (*protective factors*) dan mekanisme individu dalam menangkal dampak negatif stresor ekstrem terhadap kesehatan jiwa.',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -70475,7 +70474,7 @@ Lalu, dari bahan apa saja sebuah struktur sebenarnya dirakit, dan elemen mana ya
 
 ## Enam Elemen Desain Organisasi
 
-Menjelang tahun 1940-an, kebiasaan memecah satu pekerjaan menjadi tugas-tugas kecil yang dikerjakan orang berbeda sudah meluas di dunia manufaktur. Dua dekade kemudian, harga dari kebiasaan itu mulai terlihat. Pekerja yang seharian mengulang gerakan yang sama menjadi bosan dan tertekan, lebih sering absen, lalu memilih keluar. Kisah singkat itu menjadi pintu masuk yang baik, karena cara membagi kerja hanyalah satu dari beberapa pilihan yang membentuk sebuah organisasi.
+Pada tahun 1940-an, kebiasaan memecah satu pekerjaan menjadi tugas-tugas kecil yang dikerjakan orang berbeda sudah meluas di dunia manufaktur. Dua dekade kemudian, harga dari kebiasaan itu mulai terlihat. Pekerja yang seharian mengulang gerakan yang sama menjadi bosan dan tertekan, lebih sering absen, lalu memilih keluar. Kisah singkat itu menjadi pintu masuk yang baik, karena cara membagi kerja hanyalah satu dari beberapa pilihan yang membentuk sebuah organisasi.
 
 Struktur organisasi lazim diuraikan lewat enam elemen, yaitu spesialisasi kerja, departementalisasi, rantai komando, rentang kendali, sentralisasi dan desentralisasi, serta formalisasi. Masing-masing bisa kamu bayangkan sebagai tombol pengatur. Posisi keenam tombol itu bersama-sama memberi sebuah organisasi wataknya.
 
@@ -70641,7 +70640,7 @@ Sebuah perusahaan besar bisa memelihara unit-unit yang berebut anggaran, orang, 
 
 ## Ketika Lini Produk Terus Bertambah
 
-Bentuk ini lahir dari pertumbuhan. Alfred Chandler, dalam *Strategy and Structure* (1962), menelusuri perjalanan beberapa perusahaan raksasa Amerika Serikat, yaitu Du Pont, General Motors, Standard Oil, dan Sears Roebuck. Ia menemukan pola yang sama. Begitu lini produk mereka makin banyak, susunan fungsional yang dulu rapi mulai kewalahan, dan perusahaan-perusahaan itu beralih ke bentuk multidivisi (*multidivisional form*). Chandler memberi pujian khusus pada desentralisasi yang dijalankan Alfred Sloan di General Motors pada dekade 1920-an.
+Bentuk ini lahir dari pertumbuhan. Alfred Chandler, dalam *Strategy and Structure* (1962), menelusuri perjalanan beberapa perusahaan raksasa Amerika Serikat, yaitu Du Pont, General Motors, Standard Oil, dan Sears Roebuck. Ia menemukan pola yang sama. Begitu usaha mereka makin luas, misalnya lewat lini produk yang makin banyak, susunan fungsional yang dulu rapi mulai kewalahan, dan perusahaan-perusahaan itu beralih ke bentuk multidivisi (*multidivisional form*). Chandler memberi pujian khusus pada desentralisasi yang dijalankan Alfred Sloan di General Motors pada dekade 1920-an.
 
 Apa yang dicari dari perubahan sebesar itu? Chandler melihat manfaat utama bentuk multidivisi pada pimpinan puncak yang terbebas dari urusan operasional harian sehingga punya waktu untuk perencanaan jangka panjang. Urusan sehari-hari pindah ke tangan para pemimpin divisi. Hubungan antara strategi dan struktur yang lebih luas dalam karya Chandler dibahas di bab 8.
 
@@ -70649,7 +70648,7 @@ Apa yang dicari dari perubahan sebesar itu? Chandler melihat manfaat utama bentu
 
 Divisi bisa dibentuk menurut produk. Sebuah produsen elektronik, sebagai ilustrasi, dapat memisahkan unit ponsel, unit komputer, dan unit peralatan rumah tangga, masing-masing dengan tim pemasaran dan pengembangannya sendiri. Divisi juga bisa dibentuk menurut pelanggan. Sebuah bank dapat melayani nasabah perorangan lewat satu unit dan nasabah korporasi lewat unit lain, karena kebutuhan keduanya jauh berbeda. Kedua gambaran ini sekadar ilustrasi dan tidak menggambarkan struktur perusahaan tertentu.
 
-Dasar ketiga adalah wilayah, dan di sini ada contoh nyata yang bisa kamu periksa sendiri. The Coca-Cola Company membagi laporan kinerjanya menurut wilayah operasi, yaitu Amerika Utara, Amerika Latin, Eropa bersama Timur Tengah dan Afrika, serta Asia Pasifik, ditambah satu segmen *Bottling Investments* untuk bisnis pembotolan. Pada tahun fiskal 2025, Amerika Utara menyumbang sekitar 40 persen pendapatan bersih komparabel (*comparable net revenue*) perusahaan itu. Dengan potongan seperti ini, pimpinan dapat membaca kinerja setiap wilayah secara terpisah, lengkap dengan bobotnya masing-masing, meski laporan segmen belum tentu sama dengan bagan organisasinya.
+Dasar ketiga adalah wilayah, dan di sini ada contoh nyata yang bisa kamu periksa sendiri. The Coca-Cola Company membagi laporan kinerjanya menurut wilayah operasi, yaitu Amerika Utara, Amerika Latin, Eropa bersama Timur Tengah dan Afrika, serta Asia Pasifik, ditambah segmen lain, misalnya *Bottling Investments* untuk bisnis pembotolan. Pada tahun fiskal 2025, Amerika Utara menyumbang sekitar 40 persen pendapatan bersih komparabel (*comparable net revenue*) perusahaan itu. Dengan potongan seperti ini, pimpinan dapat membaca kinerja setiap wilayah secara terpisah, lengkap dengan bobotnya masing-masing, meski laporan segmen belum tentu sama dengan bagan organisasinya.
 
 ## Divisi sebagai Perusahaan Kecil
 
@@ -70667,7 +70666,7 @@ Bentuk ini juga tidak kebal terhadap perubahan zaman. Bentuk multidivisi tidak l
 
 ## Inti Pembahasan
 
-Struktur divisional mengelompokkan orang menurut produk, wilayah, atau pelanggan, dan setiap divisi memegang fungsinya sendiri. Chandler menelusuri peralihan Du Pont, General Motors, Standard Oil, dan Sears Roebuck ke bentuk ini seiring bertambahnya lini produk, dan ia melihat manfaat utamanya pada pimpinan puncak yang terbebas dari urusan harian. Fokus per divisi itu dibayar dengan pekerjaan yang terulang dan unit yang cenderung menatap ke dalam, sementara bentuk ini sendiri tidak lagi sepopuler dulu.
+Struktur divisional mengelompokkan orang menurut produk, wilayah, atau pelanggan, dan setiap divisi memegang fungsinya sendiri. Chandler menelusuri peralihan Du Pont, General Motors, Standard Oil, dan Sears Roebuck ke bentuk ini seiring makin luasnya usaha mereka, dan ia melihat manfaat utamanya pada pimpinan puncak yang terbebas dari urusan harian. Fokus per divisi itu dibayar dengan pekerjaan yang terulang dan unit yang cenderung menatap ke dalam, sementara bentuk ini sendiri tidak lagi sepopuler dulu.
 
 Sebuah organisasi juga bisa memasang dua garis komando sekaligus, satu menurut keahlian dan satu menurut proyek.
 
@@ -70895,7 +70894,7 @@ $$
 $$
 </div>
 
-Rumus ini sebuah definisi. Ia tidak punya penemu tertentu dan tidak membawa ambang "baik" yang berlaku untuk semua organisasi. Gunanya baru terasa ketika kamu membandingkan angkanya dengan angka organisasimu sendiri dari tahun ke tahun. Jika jumlah orang terus bertambah sementara pendapatan diam di tempat, wajar untuk bertanya ke mana tenaga tambahan itu terserap.
+Rumus ini sebuah definisi. Ia tidak punya penemu tertentu dan tidak membawa ambang "baik" yang berlaku untuk semua organisasi. Gunanya baru terasa ketika kamu membandingkan angka organisasimu sendiri dari tahun ke tahun. Jika jumlah orang terus bertambah sementara pendapatan diam di tempat, wajar untuk bertanya ke mana tenaga tambahan itu terserap.
 
 Pasangan yang cocok untuknya adalah rasio biaya administrasi, yaitu biaya operasional di luar produksi dibagi total pendapatan. Ini juga definisi biasa, dan cara membacanya serupa. Rasio yang naik terus tanpa diiringi pertumbuhan pendapatan layak ditelusuri, karena kenaikan itu bisa berasal dari lapisan pendukung yang tumbuh lebih cepat daripada pekerjaan intinya. Rentang kendali yang dibahas di bab 2 dapat dibaca dengan cara yang sama, dengan membandingkan jumlah bawahan langsung tiap manajer terhadap rancangan awalnya.
 
@@ -70919,7 +70918,7 @@ $$
 $$
 </div>
 
-Perusahaan lain, di antaranya Apple, Braskem, Dow, dan Natura, ikut memakai indeks ini. Sepanjang 2025, 3M sendiri membukukan 284 peluncuran produk dan kenaikan indeks sebesar 2 poin persentase.
+Perusahaan lain, di antaranya Braskem, Dow, dan Natura, ikut memakai indeks ini. Sepanjang 2025, 3M sendiri membukukan 284 peluncuran produk dan kenaikan indeks sebesar 2 poin persentase.
 
 Indeks ini mengukur hasil akhir. Ia memberi tahu berapa besar penjualan yang ditopang produk muda, tanpa menjelaskan sebabnya. Ketika angkanya rendah, langkah berikutnya adalah menelusuri perjalanan sebuah ide di dalam organisasimu, mulai dari siapa yang harus menyetujuinya sampai berapa tim yang perlu diajak bicara sebelum ia diluncurkan.
 
@@ -71124,8 +71123,8 @@ Treacy, M., & Wiersema, F. (1993). Customer intimacy and other value disciplines
 Wikipedia. (t.t.). *Return on investment*. Wikipedia. [https://en.wikipedia.org/wiki/Return_on_investment](https://en.wikipedia.org/wiki/Return_on_investment)
 
 William Bridges Associates. (t.t.). *Bridges transition model*. William Bridges Associates. [https://wmbridges.com/about/what-is-transition](https://wmbridges.com/about/what-is-transition)',
-  '2026-12-09T08:36:47.704Z',
-  '2026-12-09T08:36:47.704Z'
+  '2026-12-09T09:35:42.987Z',
+  '2026-12-09T09:35:42.987Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
