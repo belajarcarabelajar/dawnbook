@@ -46,7 +46,7 @@ Di langkah kedua, pilih routine pengganti yang memberi reward serupa dan murah. 
 
 Langkah ketiga meminta kamu menuliskan implementation intention, kalimat rencana berformat "Jika cue Y, maka saya lakukan Z". Peter Gollwitzer dan Paschal Sheeran (2006) menghimpun 94 tes independen dan menemukan bahwa rencana sederhana ini berdampak medium-besar pada pencapaian tujuan, d = 0,65. Mekanismenya cocok persis dengan yang kita butuhkan, karena kalimat itu membuat pemicu lebih mudah terdeteksi dan mengotomatisasi respons yang dituju. Kamu tidak lagi mengandalkan keputusan di detik kritis, karena keputusannya sudah dibuat sebelumnya.
 
-Terakhir, latih respons kompetitif sampai cepat. Seperti klien Azrin dan Nunn, praktikkan gerakan penggantimu secara sengaja, berulang, sampai ia keluar secepat kebiasaan lama. Respons kompetitif yang belum terlatih kalah lomba dari routine lama yang sudah puluhan kali dilintasi.
+Terakhir, latih respons kompetitif sampai cepat. Seperti klien Azrin dan Nunn, praktikkan gerakan penggantimu secara sengaja, berulang, sampai ia keluar secepat kebiasaan lama. Respons kompetitif yang belum terlatih kalah lomba dari routine lama yang sudah berulang kali dilintasi.
 
 Urutan keempatnya, dari memetakan loop sampai melatih gerakan pengganti, terangkum seperti ini.
 

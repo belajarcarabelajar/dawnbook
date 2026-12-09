@@ -28,7 +28,7 @@ Ambil contoh berikut, sebuah ilustrasi yang tidak diambil dari data riset. Menah
 
 Kalau jejaknya tidak bisa dihapus, lalu apa yang terjadi pada kebiasaan yang sudah lama tidak dijalankan? Kebiasaan itu tidur.
 
-Bukti bahwa jejak itu hanya terkubur datang dari studi Wood, Tam, dan Guerrero Witt (2005). Mereka mengikuti mahasiswa yang pindah ke universitas baru. Di lingkungan yang berubah, daya dorong kebiasaan lama merosot, dan niatlah yang mengarahkan perilaku mereka. Selama pindah kampus, kebiasaan lama itu kehilangan panggilannya karena konteks yang biasa memanggilnya tidak ada lagi.
+Petunjuk bahwa kebiasaan bergantung pada konteksnya datang dari studi Wood, Tam, dan Guerrero Witt (2005). Mereka mengikuti mahasiswa yang pindah ke universitas baru. Di lingkungan yang berubah, daya dorong kebiasaan lama merosot, dan niatlah yang mengarahkan perilaku mereka. Selama pindah kampus, kebiasaan lama itu kehilangan panggilannya karena konteks yang biasa memanggilnya tidak ada lagi.
 
 Dan panggilan itu bisa datang lagi. Gambaran berikut sering muncul dalam kisah nyata berhenti merokok, dan ia sekadar ilustrasi tanpa data riset di belakangnya. Seseorang sudah setahun bersih dari rokok, niatnya kuat, identitas barunya sudah terasa asli. Lalu di suatu sore ia berkumpul dengan teman lama di tempat yang sama seperti zaman dulu, dan tanpa rencana apa pun, satu tarikan terjadi. Penyebabnya pemicu lama yang muncul lagi dalam bentuk utuhnya, sehingga jejak yang tidur setahun itu bangun secepat jalur tanah yang kembali diinjak.
 

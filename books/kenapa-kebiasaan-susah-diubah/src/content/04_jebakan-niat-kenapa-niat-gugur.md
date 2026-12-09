@@ -10,7 +10,7 @@ Pertanyaan "apakah menaikkan niat mengubah perilaku" sebenarnya bisa diuji di la
 
 Webb dan Sheeran mengumpulkan 47 eksperimen semacam itu ke dalam satu meta-analisis yang terbit di Psychological Bulletin pada 2006. Mereka mengukur secara terpisah seberapa besar intervensi berhasil menaikkan niat dan seberapa besar intervensi yang sama berhasil mengubah perilaku. Hasilnya tegas. Intervensi memang berhasil menaikkan niat dengan efek berukuran sedang-besar, d = 0,66. Tapi perubahan perilaku yang mengikutinya hanya berukuran kecil-sedang, d = 0,36.
 
-Apa artinya itu dalam bahasa sehari-hari? Artinya, meski kamu berhasil menaikkan semangat seseorang sampai dia benar-benar bulat tekadnya, hampir separuh tenaga itu hilang di perjalanan sebelum menjadi tindakan. Niat memang berpengaruh, dan jangan pernah meremehkannya. Tapi pengaruh itu jauh dari cukup. Ada sesuatu yang bekerja di antara niat dan tindakan, sesuatu yang menyerap sebagian besar daya dorong itu dan tetap memilih jalan lama. Namanya kebiasaan.
+Apa artinya itu dalam bahasa sehari-hari? Artinya, meski kamu berhasil menaikkan semangat seseorang sampai dia benar-benar bulat tekadnya, hampir separuh tenaga itu hilang di perjalanan sebelum menjadi tindakan. Niat memang berpengaruh, dan jangan pernah meremehkannya. Tapi pengaruh itu jauh dari cukup. Ada sesuatu yang bekerja di antara niat dan tindakan, sesuatu yang menyerap sebagian daya dorong itu dan tetap memilih jalan lama. Namanya kebiasaan.
 
 ### Dua jalur di dalam kepalamu
 

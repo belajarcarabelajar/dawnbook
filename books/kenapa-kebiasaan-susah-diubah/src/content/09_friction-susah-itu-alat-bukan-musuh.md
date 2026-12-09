@@ -20,7 +20,7 @@ Untuk melucuti kebiasaan buruk, inversi yang paling ampuh biasanya adalah make i
 
 Inversi kedua adalah make it difficult, menambah langkah. Ini versi aktif dari cerita charger tadi. Log out dari akun yang biasa menghabiskan waktumu, simpan kata sandinya di aplikasi terpisah, atau taruh alat kebiasaan buruk di tempat yang butuh usaha ekstra. Setiap langkah tambahan menaikkan biaya jalur impulsif, dan karena impuls tak mau membayar pajak, ia menyerah lebih dulu. Sisi cerminnya justru resep kebiasaan baik. Kalau menyusahkan itu efektif melucuti kebiasaan buruk, mempermudah adalah inti hukum make it easy.
 
-Dua inversi sisanya melengkapi paketnya. Make it unattractive berarti mengubah cara kamu membingkai kebiasaan buruk sehingga daya tariknya turun, misalnya dengan menuliskan secara jujur biaya tersembunyi yang selama ini kamu hindari untuk dipikirkan. Make it unsatisfying bekerja di sisi akibat, memastikan kebiasaan buruk tidak lagi berakhir tanpa konsekuensi yang terasa, misalnya lewat komitmen yang terlihat orang lain. Inversi terakhir ini paling sulit dijalankan sendirian, dan alternatifnya adalah mengganti rutinitas.
+Dua inversi sisanya melengkapi paketnya. Make it unattractive berarti mengubah cara kamu membingkai kebiasaan buruk sehingga daya tariknya turun, misalnya dengan menuliskan secara jujur biaya tersembunyi yang selama ini kamu hindari untuk dipikirkan. Make it unsatisfying bekerja di sisi akibat, memastikan kebiasaan buruk tidak lagi berakhir tanpa konsekuensi yang terasa, misalnya lewat komitmen yang terlihat orang lain. Inversi terakhir ini paling sulit dijalankan sendirian, karena itu biasanya butuh keterlibatan orang lain.
 
 ### Kalimat kecil yang mengikat pemicu ke respons
 
