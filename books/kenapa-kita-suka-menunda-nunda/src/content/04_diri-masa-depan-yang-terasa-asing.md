@@ -8,7 +8,7 @@ Sekarang pindahkan ke Minggu malam milikmu. Laporan itu baru harus dikirim Kamis
 
 Eksperimen Pronin dan rekan-rekannya (2008) terdiri atas empat percobaan. Selain cairan menjijikkan, tugasnya mencakup mengajar teman saat pekan ujian, menerima email amal, dan menunda hadiah undian demi hadiah yang lebih besar. Secara keseluruhan, keputusan untuk diri masa depan menyerupai keputusan untuk orang lain, dan berbeda dari keputusan untuk diri sekarang. Efek itu muncul pada skenario di atas kertas dan juga pada keputusan nyata.
 
-Kalau pola itu berlaku dalam hidup sehari-hari, penundaan jadi lebih masuk akal. Menyerahkan pekerjaan berat kepada "orang lain" terasa murah hati, bahkan menyenangkan. Kita sering memperlakukan diri kita di hari Rabu seperti rekan kerja yang pasti mau membantu. Hanya saja, saat Rabu tiba, kitalah orang yang menanggung semuanya.
+Kalau pola itu berlaku dalam hidup sehari-hari, penundaan jadi lebih masuk akal. Menyerahkan pekerjaan berat kepada "orang lain" terasa ringan, bahkan menyenangkan. Kita sering memperlakukan diri kita di hari Rabu seperti rekan kerja yang pasti mau membantu. Hanya saja, saat Rabu tiba, kitalah orang yang menanggung semuanya.
 
 Tentu perlu hati-hati. Tugas dalam eksperimen itu spesifik dan tidak satu pun berupa menunda laporan kuliah. Temuannya memberi petunjuk tentang cara kita menimbang masa depan. Hubungannya dengan penundaan masih sebatas dugaan.
 
