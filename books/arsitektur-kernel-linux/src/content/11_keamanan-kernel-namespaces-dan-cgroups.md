@@ -31,9 +31,9 @@ Mengisolasi networking stack, termasuk network interface, IP address, routing ta
 
 ### C. Mount Namespace (MNT)
 
-Mengisolasi mount point dari file system. Proses hanya bisa melihat struktur direktori yang diberikan kepadanya.
+Mengisolasi mount point dari file system. Setiap namespace punya daftar mount sendiri.
 
-- **Analogi:** Seperti memberikan kacamata kuda pada proses; ia hanya melihat jalan di depannya (direktori `/`) dan tidak tahu ada direktori lain di luarnya.
+- **Analogi:** Seperti memberikan salinan peta mount kepada proses; isinya awalnya sama dengan milik induknya, dan perubahan mount di dalamnya tidak terlihat oleh namespace lain.
 
 ### D. User Namespace (USER)
 

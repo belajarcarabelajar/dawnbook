@@ -18,7 +18,7 @@ File kernel `vmlinuz` biasanya disimpan dalam keadaan terkompresi untuk menghema
 
 - **Tahap Low-level**: Menyiapkan lingkungan eksekusi awal menggunakan kode assembly (seperti `head.S`).
 - **Dekompresi**: Rutin dekompresi mengekstrak image kernel yang sebenarnya ke dalam memori.
-- Pesan `Uncompressing Linux... Ok, booting the kernel` menandakan bahwa proses ekstraksi ini sedang berlangsung.
+- Pesan seperti `Uncompressing Linux...` muncul pada tahap dekompresi ini.
 
 ## 3. Fungsi start_kernel()
 
@@ -27,7 +27,7 @@ Setelah kernel selesai diekstrak, eksekusi beralih ke fungsi `start_kernel()` pa
 Beberapa langkah utama di dalam `start_kernel()` meliputi:
 
 1. **Setup Arsitektur (`setup_arch`)**: Mengidentifikasi arsitektur CPU dan mendeteksi fitur spesifik perangkat keras yang digunakan.
-2. **Memory Management (`mm_init`)**: Langkah ini membangun *page table* serta menginisialisasi *memory allocator* seperti Buddy System dan SLAB.
+2. **Memory Management (`mm_init`)**: Langkah ini menginisialisasi *memory allocator* seperti Buddy System dan SLAB.
 3. **Interrupt Handling (`trap_init` & `init_IRQ`)**: Menyiapkan mekanisme bagi perangkat keras untuk mengirimkan sinyal interupsi ke kernel.
 4. **Scheduler (`sched_init`)**: Menginisialisasi *scheduler* utama agar sistem dapat mendukung multitasking.
 5. Fungsi `time_init()` akan mengalibrasi *system clock* untuk menjaga sinkronisasi waktu internal.

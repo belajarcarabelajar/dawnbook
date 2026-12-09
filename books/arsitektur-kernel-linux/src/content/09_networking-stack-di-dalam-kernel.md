@@ -39,7 +39,7 @@ Saat bit-bit listrik atau cahaya tiba di kartu jaringan (NIC):
 
 Paket kemudian diserahkan ke fungsi `ip_rcv()`:
 
-1. **Integrity Check**: Kernel memvalidasi *checksum* untuk memastikan paket data yang diterima tidak mengalami kerusakan atau korupsi selama transmisi.
+1. **Integrity Check**: Kernel memvalidasi *checksum* header IP untuk memastikan header paket yang diterima tidak mengalami kerusakan selama transmisi.
 2. **Netfilter (Prerouting)**: Titik evaluasi awal tempat aturan penyaringan seperti `iptables` atau `nftables` mulai bekerja memeriksa paket.
 3. **Routing Decision**: Kernel akan menentukan tujuan paket dengan mengevaluasi alamat IP penerima.
    - Jika paket ditujukan untuk mesin lain, aliran data dialihkan ke jalur pemrosesan *forwarding*.
