@@ -71,7 +71,7 @@ Peristiwa tabrakan tidak selalu berakhir dengan penyatuan. Setelah bertabrakan, 
 Faktor-faktor yang memengaruhi penyatuan meliputi:
 
 1. **Lapisan Film Udara:** Saat dua tetesan mendekat, terdapat lapisan tipis udara di antara keduanya yang harus dikeluarkan sebelum permukaan air dapat bersentuhan.
-2. **Tegangan Permukaan:** Jika energi benturan cukup besar untuk mengatasi tegangan permukaan, kedua tetesan akan menyatu.
+2. **Tidak Selalu Menyatu:** Tabrakan belum tentu membuat kedua tetesan menyatu, sebab keduanya juga bisa memantul.
 3. **Muatan Listrik:** Adanya medan listrik di awan sering kali meningkatkan efisiensi penyatuan dengan cara menarik tetesan secara elektrostatik.
 
 **Efisiensi Penyatuan ($\epsilon$):** Adalah probabilitas bahwa tetesan yang telah menabrak akan benar-benar menyatu.
