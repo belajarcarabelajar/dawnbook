@@ -15,7 +15,7 @@ const INDEXABLE_HUB: Record<string, string> = {
   "statistics.html": "/statistics",
   "dmca.html": "/dmca",
 };
-const NOINDEX_HUB = ["sign-in.html", "sign-up.html", "offline.html"];
+const NOINDEX_HUB = ["sign-in.html", "sign-up.html", "offline.html", "kuis.html"];
 const NOINDEX_META = /<meta\s+name="robots"\s+content="noindex"/i;
 // A chapter link that still ends in .html; print, toc and 404 keep their extension by design.
 const TOC_HTML_LINK = /href="(?:\.\.\/)*content\/[^"]+\.html(?:#[^"]*)?"/;

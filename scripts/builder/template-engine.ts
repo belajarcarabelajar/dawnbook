@@ -83,7 +83,7 @@ export async function generateSitePages(
     "i18n.js": `window.I18N_CATALOGS = {\n  en: ${enCatalog},\n  id: ${idCatalog}\n};\n${minifyJs(runtimeScript)}\n`,
     "hub-actions.js": await readFile(join(hubScriptSources, "hub-actions.js"), "utf8"),
   };
-  for (const name of ["donate", "appreciation", "sign-in", "statistics"]) {
+  for (const name of ["donate", "appreciation", "sign-in", "statistics", "quiz-scores"]) {
     const source = await readFile(join(hubScriptSources, `${name}.js`), "utf8");
     hubScripts[`${name}.js`] = `${minifyJs(source)}\n`;
   }
@@ -180,6 +180,7 @@ ${
                 <a href="/" class="${isHome ? "active" : ""}" ${isHome ? 'aria-current="page"' : ""} data-i18n="hub.home">Home</a>
                 <a href="/about" class="${title === "About" ? "active" : ""}" ${title === "About" ? 'aria-current="page"' : ""} data-i18n="hub.about">About</a>
                 <a href="/statistics" class="${title === "Statistics" ? "active" : ""}" ${title === "Statistics" ? 'aria-current="page"' : ""} data-i18n="hub.statistics">Statistics</a>
+                <a href="/kuis" class="${title === "Skor Kuis" ? "active" : ""}" ${title === "Skor Kuis" ? 'aria-current="page"' : ""} data-i18n="hub.kuis">Kuis</a>
                 <a href="/contribute" class="${title === "Contribute" ? "active" : ""}" ${title === "Contribute" ? 'aria-current="page"' : ""} data-i18n="hub.contribute">Contribute</a>
                 <a href="/donate" class="${title === "Donate" ? "active" : ""}" ${title === "Donate" ? 'aria-current="page"' : ""} data-i18n="hub.donate">Donate</a>
                 <a href="/dmca" class="${title === "DMCA Notice" ? "active" : ""}" ${title === "DMCA Notice" ? 'aria-current="page"' : ""} data-i18n="hub.dmca">DMCA</a>
@@ -536,6 +537,25 @@ ${turnstileWidget}        <a id="google-signin-btn" data-google-auth href="#" st
     <script src="/hub-scripts/statistics.js"></script>
   `;
 
+  // Titles come from the build, like the home page cards; premium books stay
+  // unlisted (GEMINI.md section 30). "<" is escaped so a title cannot close the block.
+  const quizBookTitles = JSON.stringify(
+    Object.fromEntries(
+      builtBooks.filter((b) => !premium.has(b.slug)).map((b) => [b.slug, b.title]),
+    ),
+  ).replace(/</g, "\\u003c");
+  const kuisContent = `
+    <div class="content-panel" style="max-width: 720px;">
+        <h2 style="color: var(--color-primary); margin-bottom: var(--spacing-sm)" data-i18n="kuis.title">Skor Kuis</h2>
+        <p style="color: var(--color-text-muted); margin-bottom: var(--spacing-lg); line-height: 1.7;" data-i18n="kuis.subtitle">Skor terakhir dan terbaik dari setiap kuis bab yang sudah kamu kerjakan.</p>
+        <div id="kuis-list" class="kuis-list" aria-live="polite">
+            <p style="color: var(--color-text-muted);" data-i18n="kuis.loading">Memuat skor...</p>
+        </div>
+    </div>
+    <script type="application/json" id="kuis-book-titles">${quizBookTitles}</script>
+    <script src="/hub-scripts/quiz-scores.js"></script>
+  `;
+
   await writeFile(
     join(outputDir, "index.html"),
     generatePage(
@@ -603,6 +623,15 @@ ${turnstileWidget}        <a id="google-signin-btn" data-google-auth href="#" st
       path: "/sign-up",
       description:
         "Create a free Dawnbook account by signing in with Google to read the full book content.",
+      noindex: true,
+    }),
+  );
+  await writeFile(
+    join(outputDir, "kuis.html"),
+    generatePage("Skor Kuis", kuisContent, {
+      path: "/kuis",
+      description:
+        "Skor kuis bab milikmu di Dawnbook, skor terakhir dan terbaik per bab, dikelompokkan per buku.",
       noindex: true,
     }),
   );

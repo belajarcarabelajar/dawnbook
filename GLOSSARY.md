@@ -24,3 +24,6 @@ Terms used in Dawnbook plans, specs, rules and tests. Meanings only; decisions l
 - **Store hand-off:** signing in to Dawnbook through a belajarcarabelajar.com session, carried by a short-lived signed token.
 - **Hand-off token:** the signed, single-use, two-minute token that names one verified email.
 - **AI crawler:** a bot that collects pages for AI models or AI answers, identified by its user agent, as opposed to a search-engine crawler.
+- **Quiz block:** the section and JSON data added at the end of a chapter page that holds that chapter's quiz questions without their source quotes.
+- **Quiz key:** the chapter's output path inside its book (`content/NN_<name>.html`), which names one chapter quiz in the data and on the page.
+- **Pilot quiz book:** one of the four free books whose chapters carry a quiz in the first release.

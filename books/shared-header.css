@@ -161,3 +161,28 @@ html {
 .content a.dawnbook-sumber-google-tombol { display: inline-flex; align-items: center; min-height: 44px; padding: 0.5em 1.2em; border: 2px solid var(--links); border-radius: 999px; background: var(--bg); color: var(--fg); font-weight: 700; text-decoration: none; }
 .content a.dawnbook-sumber-google-tombol:hover { background: var(--quote-bg); }
 .content a.dawnbook-sumber-google-tombol:focus-visible { outline: 2px solid var(--links); outline-offset: 2px; }
+
+/* Chapter quiz, rendered by the quiz IIFE in books/shared-script.js into the block that scripts/quiz/inject-quiz.ts adds (plan 2026-12-09-dawnbook-quiz).
+   Only theme variables, so every mdBook theme keeps its own contrast; right and wrong also differ in border style and in the verdict text, never in colour alone. */
+.dawnbook-kuis { margin: 2.5rem 0 0.5rem; padding: 1.2em 1.4em; background: var(--quote-bg); border: 1px solid var(--quote-border); border-radius: 12px; color: var(--fg); }
+.dawnbook-kuis-judul { margin: 0 0 0.6em; font-size: 1.3em; line-height: 1.35; }
+.dawnbook-kuis-tersimpan:empty, .dawnbook-kuis-hasil:empty, .dawnbook-kuis-catatan:empty { display: none; }
+.dawnbook-kuis-tersimpan, .dawnbook-kuis-catatan { margin: 0 0 1em; line-height: 1.6; }
+.dawnbook-kuis-soal { margin: 0 0 1em; padding: 0.8em 1em; border: 2px solid var(--quote-border); border-radius: 10px; background: var(--bg); min-width: 0; }
+.dawnbook-kuis-soal legend { padding: 0 0.3em; font-weight: 700; line-height: 1.45; }
+.dawnbook-kuis-pilihan { display: flex; align-items: flex-start; gap: 0.6em; min-height: 44px; padding: 0.35em 0.2em; line-height: 1.5; cursor: pointer; }
+.dawnbook-kuis-pilihan input { flex: none; margin: 0.35em 0 0; width: 1.1em; height: 1.1em; accent-color: var(--links); }
+.dawnbook-kuis-pilihan input:focus-visible { outline: 2px solid var(--links); outline-offset: 2px; }
+.dawnbook-kuis-soal.is-benar { border-style: solid; border-color: var(--links); }
+.dawnbook-kuis-soal.is-salah { border-style: dashed; border-color: var(--fg); }
+.dawnbook-kuis-status { margin: 0.6em 0 0.2em; font-weight: 700; }
+.dawnbook-kuis-penjelasan { margin: 0.2em 0 0; line-height: 1.6; }
+.dawnbook-kuis-aksi { display: flex; flex-wrap: wrap; gap: 0.6em; margin: 0.4em 0 0.8em; }
+.dawnbook-kuis-tombol { display: inline-flex; align-items: center; min-height: 44px; padding: 0.5em 1.2em; border: 2px solid var(--links); border-radius: 999px; background: var(--bg); color: var(--fg); font: inherit; font-weight: 700; cursor: pointer; }
+.dawnbook-kuis-tombol:hover { background: var(--quote-bg); }
+.dawnbook-kuis-tombol:focus-visible { outline: 2px solid var(--links); outline-offset: 2px; }
+.dawnbook-kuis-tombol:disabled { opacity: 0.55; cursor: default; }
+.dawnbook-kuis-hasil { margin: 0 0 0.6em; font-weight: 700; font-size: 1.1em; }
+.dawnbook-kuis-hasil:focus-visible { outline: 2px solid var(--links); outline-offset: 2px; }
+.dawnbook-kuis-hasil:focus:not(:focus-visible) { outline: none; }
+.dawnbook-kuis-catatan a { color: var(--links); font-weight: 700; }

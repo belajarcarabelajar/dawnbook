@@ -114,5 +114,14 @@
   "dmca.counter.title": "4. Counter-Notification Procedure",
   "dmca.counter.body": "If your content was removed or disabled as a result of a DMCA notice and you believe this was due to mistake or misidentification, you may send a written counter-notification pursuant to 17 U.S.C. § 512(g)(3) containing your contact details, identification of the removed material, consent to jurisdiction, and statement under penalty of perjury.",
   "dmca.repeat.title": "5. Repeat Infringer Policy",
-  "dmca.repeat.body": "In accordance with the DMCA and other applicable laws, Dawnbook maintains a policy of terminating, in appropriate circumstances, contributor privileges or account access for users who are deemed to be repeat infringers."
+  "dmca.repeat.body": "In accordance with the DMCA and other applicable laws, Dawnbook maintains a policy of terminating, in appropriate circumstances, contributor privileges or account access for users who are deemed to be repeat infringers.",
+  "hub.kuis": "Quizzes",
+  "kuis.title": "Quiz Scores",
+  "kuis.subtitle": "Your latest and best score for every chapter quiz you have taken.",
+  "kuis.loading": "Loading scores...",
+  "kuis.empty": "You have not taken a quiz yet.",
+  "kuis.signin": "Sign in to see your quiz scores",
+  "kuis.error": "Quiz scores could not be loaded. Please try again later.",
+  "kuis.latest": "Latest",
+  "kuis.best": "Best"
 }

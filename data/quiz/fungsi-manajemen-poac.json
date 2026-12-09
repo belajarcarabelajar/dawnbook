@@ -1,0 +1,861 @@
+{
+  "book": "fungsi-manajemen-poac",
+  "chapters": {
+    "content/01_pendahuluan-memahami-esensi-manajemen-dan-poac.html": [
+      {
+        "question": "Sebuah usaha membuat kaos dengan biaya produksi sangat rendah, tapi stoknya menumpuk karena tidak ada yang membeli. Kondisi ini paling tepat digolongkan sebagai apa?",
+        "options": [
+          "Efisien tapi tidak efektif",
+          "Tidak efektif dan tidak efisien",
+          "Efektif sekaligus efisien",
+          "Efektif tapi tidak efisien"
+        ],
+        "answer_index": 0,
+        "explanation": "Biayanya hemat, jadi sumber daya dipakai secara efisien. Tujuan penjualan tidak tercapai, jadi usahanya tidak efektif.",
+        "evidence_quote": "Kamu membuat produk dengan biaya sangat murah, tapi tidak ada yang mau membelinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan menargetkan penjualan 1.000 unit dan ternyata hanya terjual 800 unit. Berdasarkan rumus efektivitas di bab ini, berapa tingkat efektivitasnya?",
+        "options": [
+          "20%",
+          "100%",
+          "80%",
+          "125%"
+        ],
+        "answer_index": 2,
+        "explanation": "Efektivitas adalah hasil aktual dibagi target yang ditetapkan. Jadi 800 dibagi 1.000 hasilnya 80%.",
+        "evidence_quote": "Efektivitas menitikberatkan pada pencapaian tujuan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam kerangka POAC, tahap mana yang berfokus menjawab pertanyaan \"Siapa mengerjakan apa?\" dan menghasilkan struktur organisasi?",
+        "options": [
+          "Planning",
+          "Actuating",
+          "Controlling",
+          "Organizing"
+        ],
+        "answer_index": 3,
+        "explanation": "Organizing adalah tahap mengatur orang dan sumber daya. Hasilnya berupa struktur organisasi, deskripsi pekerjaan, dan alokasi sumber daya.",
+        "evidence_quote": "Pertanyaan utamanya adalah \"Siapa mengerjakan apa?\" dan \"Bagaimana pembagian tanggung jawabnya?\".",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Budi memberi bonus kepada karyawan kalau target harian tercapai. Tindakan ini termasuk fungsi manajemen yang mana?",
+        "options": [
+          "Controlling, karena mengecek catatan keuangan",
+          "Planning, karena menetapkan target penjualan",
+          "Organizing, karena membagi tugas karyawan",
+          "Actuating, karena menggerakkan dan memotivasi tim"
+        ],
+        "answer_index": 3,
+        "explanation": "Memberi bonus adalah cara memotivasi tim supaya bekerja penuh semangat. Itu inti dari tahap Actuating.",
+        "evidence_quote": "Ia memberikan bonus jika target harian tercapai untuk memotivasi karyawan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di akhir bulan Budi tahu penjualannya cuma 30 cangkir per hari dari target 50, lalu ia mencari penyebabnya dan memperbaiki rencana. Apa yang ditunjukkan langkah ini tentang tahap Controlling?",
+        "options": [
+          "Controlling bertugas merekrut karyawan baru untuk kedai",
+          "Controlling hanya berupa mencatat angka penjualan harian",
+          "Controlling dilakukan sebelum rencana dan target disusun",
+          "Controlling menghasilkan evaluasi dan perbaikan saat ada penyimpangan"
+        ],
+        "answer_index": 3,
+        "explanation": "Controlling memastikan kegiatan sesuai rencana. Kalau ada penyimpangan, hasilnya berupa evaluasi kinerja dan langkah perbaikan, persis seperti yang Budi lakukan.",
+        "evidence_quote": "Pengawasan ini menghasilkan laporan evaluasi kinerja, standar kualitas, serta langkah perbaikan jika terjadi penyimpangan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer mengawasi setiap detail kerja timnya dengan sangat ketat. Menurut pesan penting di bab ini, risiko apa yang paling mungkin muncul?",
+        "options": [
+          "Kreativitas tim bisa mati",
+          "Rencana kerja jadi kacau",
+          "Biaya produksi otomatis turun",
+          "Target penjualan pasti tercapai"
+        ],
+        "answer_index": 0,
+        "explanation": "Bab ini menekankan keseimbangan. Kontrol yang berlebihan bisa mematikan kreativitas, sedangkan kekacauan muncul dari perencanaan yang terlalu sedikit.",
+        "evidence_quote": "Terlalu banyak kontrol bisa mematikan kreativitas, sementara terlalu sedikit perencanaan bisa menyebabkan kekacauan.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/02_planning-menentukan-arah-dan-tujuan-organisasi.html": [
+      {
+        "question": "Sebuah organisasi menulis pernyataan: \"Menjadi kampus vokasi terbaik di Indonesia pada tahun 2035.\" Pernyataan ini paling tepat digolongkan sebagai apa?",
+        "options": [
+          "Visi, karena menggambarkan masa depan ideal jangka panjang",
+          "Premis perencanaan, karena berisi asumsi tentang masa depan",
+          "Misi, karena menjelaskan bisnis inti dan target pasar",
+          "Rencana operasional, karena berisi target yang teknis"
+        ],
+        "answer_index": 0,
+        "explanation": "Pernyataan itu menjawab pertanyaan ingin jadi seperti apa organisasi di masa depan, jadi termasuk visi. Misi justru menjelaskan apa yang dilakukan hari ini untuk mewujudkannya.",
+        "evidence_quote": "Visi adalah gambaran masa depan yang ideal.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Divisi SDM sebuah perusahaan menargetkan pelatihan untuk semua karyawan cabang baru dalam waktu 2 tahun. Target ini termasuk jenis tujuan apa?",
+        "options": [
+          "Tujuan jangka menengah yang fokus pada divisi tertentu",
+          "Tujuan jangka pendek yang bersifat mingguan",
+          "Visi perusahaan yang bersifat inspiratif",
+          "Tujuan jangka panjang yang ditetapkan oleh direksi"
+        ],
+        "answer_index": 0,
+        "explanation": "Rentang waktu 1 hingga 3 tahun dan fokus pada satu divisi adalah ciri tujuan taktis atau jangka menengah.",
+        "evidence_quote": "Rencana taktis ini umumnya berjalan selama 1 hingga 3 tahun untuk menjembatani rencana besar ke tingkat operasional.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang supervisor gudang menyusun prosedur rutin pengecekan stok setiap pagi. Jenis rencana apa yang sedang ia buat?",
+        "options": [
+          "Rencana operasional untuk aktivitas harian",
+          "Rencana strategis untuk persaingan global",
+          "Rencana taktis untuk unit kerja kecil",
+          "Rencana jangka panjang untuk pertumbuhan bisnis"
+        ],
+        "answer_index": 0,
+        "explanation": "Rencana operasional disusun manajemen lini pertama dan berisi aktivitas harian serta prosedur rutin, persis seperti pengecekan stok tiap pagi.",
+        "evidence_quote": "Aktivitas harian, prosedur rutin, dan standar kerja teknis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer memperkirakan bahwa minat konsumen pada produk ramah lingkungan akan naik tahun depan, lalu menjadikannya dasar rencana. Langkah perencanaan apa yang sedang ia lakukan?",
+        "options": [
+          "Menganalisis kekuatan dan kelemahan internal",
+          "Mengembangkan premis perencanaan",
+          "Mengevaluasi dan memilih alternatif terbaik",
+          "Mengimplementasikan rencana di lapangan"
+        ],
+        "answer_index": 1,
+        "explanation": "Membuat asumsi logis tentang kondisi masa depan, seperti tren pasar, adalah inti dari langkah mengembangkan premis perencanaan.",
+        "evidence_quote": "Manajer membuat asumsi logis mengenai masa depan, misalnya prediksi pergeseran tren pasar atau kondisi ekonomi pada tahun mendatang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menurut contoh Eco-Ride, apa risiko utama jika perusahaan berjalan tanpa perencanaan?",
+        "options": [
+          "Perusahaan akan terlalu cepat berekspansi ke banyak kota",
+          "Perusahaan merekrut pengemudi tanpa menyiapkan stasiun baterai",
+          "Pelanggan berhenti memakai aplikasi karena tampilannya rumit",
+          "Biaya produksi motor listrik akan naik drastis"
+        ],
+        "answer_index": 1,
+        "explanation": "Tanpa planning, Eco-Ride bisa merekrut pengemudi tanpa memikirkan stasiun penukaran baterai sehingga operasional terhenti dan bisnis terancam.",
+        "evidence_quote": "Tanpa *Planning* di atas, Eco-Ride mungkin hanya akan merekrut pengemudi tanpa memikirkan stasiun penukaran baterai.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di tengah tahun, kondisi pasar berubah drastis. Sikap mana yang paling sesuai dengan prinsip perencanaan yang baik?",
+        "options": [
+          "Menyesuaikan rencana sambil tetap mengarah pada visi utama",
+          "Menghentikan semua aktivitas sampai pasar kembali stabil",
+          "Tetap menjalankan rencana awal tanpa perubahan apa pun",
+          "Membuang visi lama dan menyusun visi baru setiap bulan"
+        ],
+        "answer_index": 0,
+        "explanation": "Rencana yang baik harus lentur mengikuti dinamika lapangan, tapi tetap berpegang pada visi utama organisasi.",
+        "evidence_quote": "Perencanaan yang baik harus cukup lentur untuk beradaptasi dengan dinamika di lapangan sambil tetap terarah pada pencapaian visi utama.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/03_teknik-perencanaan-dan-pengambilan-keputusan.html": [
+      {
+        "question": "Seorang manajer menetapkan target kenaikan penjualan 1000% dalam dua bulan. Komponen SMART mana yang paling jelas dilanggar oleh target ini?",
+        "options": [
+          "Time-bound, karena target tidak punya batas waktu",
+          "Specific, karena target tidak menyebut produknya",
+          "Relevant, karena target tidak terkait misi organisasi",
+          "Achievable, karena target tidak realistis untuk dicapai"
+        ],
+        "answer_index": 3,
+        "explanation": "Target yang terlalu tinggi dalam waktu singkat dianggap mustahil, jadi melanggar prinsip Achievable. Target seperti ini malah bisa bikin semangat tim kamu turun.",
+        "evidence_quote": "Target pertumbuhan penjualan hingga 1000% dalam waktu singkat justru berisiko mematahkan semangat tim karena dinilai mustahil terwujud.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah perusahaan rintisan kekurangan modal kerja dan belum punya staf ahli di bidang data. Dalam analisis SWOT, kondisi ini masuk ke kategori apa?",
+        "options": [
+          "Threats, karena berasal dari tekanan pasar luar",
+          "Opportunities, karena bisa jadi alasan untuk berkembang",
+          "Weaknesses, karena merupakan hambatan internal",
+          "Strengths, karena memaksa tim bekerja lebih efisien"
+        ],
+        "answer_index": 2,
+        "explanation": "Keterbatasan modal dan minimnya staf ahli adalah hambatan dari dalam organisasi sendiri, jadi masuk ke Weaknesses. Ancaman (Threats) selalu datang dari luar.",
+        "evidence_quote": "Hambatan internal yang membatasi performa, contohnya adalah keterbatasan modal kerja atau minimnya staf ahli di bidang tertentu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam kasus Kopi Nusantara, mengapa Mal B dipilih walaupun harga sewanya lebih mahal daripada Mal A?",
+        "options": [
+          "Karena manajer memakai intuisi tanpa menghitung skor",
+          "Karena harga sewa diberi bobot lebih besar dari kepadatan",
+          "Karena Mal A tidak memenuhi kriteria kepadatan minimum",
+          "Karena kepadatan berbobot 60% membuat skor totalnya 7,0"
+        ],
+        "answer_index": 3,
+        "explanation": "Kepadatan pengunjung punya bobot 60%, dan Mal B dapat nilai 9 di situ, sehingga skor totalnya 7,0 dan sedikit mengalahkan Mal A yang 6,8.",
+        "evidence_quote": "Mal B dipilih karena menghasilkan skor total tertinggi, meskipun biaya sewanya lebih mahal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menurut konsep Bounded Rationality dari Herbert Simon, apa yang cenderung dilakukan manusia saat waktu dan kemampuan berpikirnya terbatas?",
+        "options": [
+          "Selalu menghitung nilai harapan untuk setiap alternatif",
+          "Menyerahkan keputusan sepenuhnya pada model matematika",
+          "Memilih opsi yang dirasa cukup memuaskan (satisficing)",
+          "Menunda keputusan sampai semua data benar-benar lengkap"
+        ],
+        "answer_index": 2,
+        "explanation": "Karena keterbatasan waktu dan kapasitas berpikir, orang cenderung memilih opsi yang cukup memuaskan. Hasilnya jarang benar-benar optimal.",
+        "evidence_quote": "keterbatasan waktu dan kemampuan berpikir membuat manusia cenderung memilih opsi yang dirasa cukup memuaskan (*satisficing*) dan jarang menghasilkan keputusan yang benar-benar optimal",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Penjualan sebuah toko turun, lalu manajernya langsung memberi diskon besar tanpa mencari tahu penyebabnya. Langkah model pengambilan keputusan rasional mana yang ia lewatkan?",
+        "options": [
+          "Identifikasi masalah untuk menemukan akar penyebabnya",
+          "Pembobotan kriteria sesuai tingkat kepentingannya",
+          "Eksekusi dan evaluasi hasil keputusan secara berkala",
+          "Menyusun berbagai alternatif solusi yang layak dicoba"
+        ],
+        "answer_index": 0,
+        "explanation": "Penjualan turun hanyalah gejala, dan langkah pertama model rasional adalah mencari akar masalah di baliknya. Tanpa itu, solusi seperti diskon bisa saja salah sasaran.",
+        "evidence_quote": "Menemukan akar permasalahan yang sebenarnya di balik gejala yang tampak di permukaan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_organizing-membangun-struktur-dan-pembagian-kerja.html": [
+      {
+        "question": "Sebuah perusahaan percetakan membentuk unit kerja terpisah untuk melayani instansi pemerintah, perusahaan besar, dan pembeli eceran. Dasar departementalisasi apa yang dipakai?",
+        "options": [
+          "Departementalisasi berdasarkan geografis",
+          "Departementalisasi berdasarkan produk",
+          "Departementalisasi berdasarkan proses",
+          "Departementalisasi berdasarkan pelanggan"
+        ],
+        "answer_index": 3,
+        "explanation": "Unit-unitnya dibedakan menurut jenis konsumen yang dilayani, jadi dasarnya adalah pelanggan. Proses akan mengikuti tahapan produksi, sedangkan geografis mengikuti wilayah.",
+        "evidence_quote": "Disesuaikan dengan jenis konsumen yang dilayani, seperti pelanggan pemerintah, korporat, atau ritel.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Rina sering bingung karena manajer pemasaran dan manajer keuangan sama-sama memberinya perintah yang saling bertentangan. Prinsip organizing mana yang paling jelas dilanggar?",
+        "options": [
+          "Prinsip rentang kendali luas",
+          "Prinsip pembagian kerja",
+          "Prinsip kesatuan komando",
+          "Prinsip departementalisasi fungsional"
+        ],
+        "answer_index": 2,
+        "explanation": "Kesatuan komando meminta tiap karyawan melapor ke satu atasan langsung supaya instruksinya tidak tumpang tindih. Rina punya dua atasan yang perintahnya bentrok, jadi prinsip ini yang dilanggar.",
+        "evidence_quote": "menegaskan bahwa setiap karyawan idealnya hanya melapor kepada satu atasan langsung agar instruksi tidak tumpang tindih.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa risiko utama yang muncul saat organisasi memakai rentang kendali luas (flat structure)?",
+        "options": [
+          "Koordinasi menjadi terlalu ketat dan kaku",
+          "Alur birokrasi menjadi jauh lebih panjang",
+          "Muncul duplikasi sumber daya antardivisi",
+          "Manajer kelelahan karena terlalu banyak bawahan yang diawasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Di struktur flat, satu manajer memimpin banyak bawahan langsung, jadi beban pengawasannya besar dan dia rentan kelelahan. Birokrasi panjang justru ciri rentang sempit.",
+        "evidence_quote": "Hubungan kerja menjadi lebih fleksibel dan responsif, tetapi manajer berisiko mengalami kelelahan kerja akibat beban pengawasan yang terlalu besar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan menggabungkan struktur fungsional dengan tim proyek sehingga karyawan bekerja lintas fungsi. Kekurangan apa yang paling mungkin muncul?",
+        "options": [
+          "Setiap divisi menduplikasi sumber daya dan biaya",
+          "Karyawan punya dua bos sehingga berpotensi konflik",
+          "Kolaborasi lintas fungsi menjadi sangat lemah",
+          "Muncul sekat kuat antardepartemen atau silo"
+        ],
+        "answer_index": 1,
+        "explanation": "Itu struktur matriks, yang kelebihannya kolaborasi lintas fungsi. Kekurangannya, karyawan punya dua atasan sehingga gampang terjadi konflik.",
+        "evidence_quote": "Memiliki \"dua bos\", potensi konflik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam kasus TechSolve, langkah apa yang membuat CEO tidak lagi harus menangani semua karyawan secara langsung?",
+        "options": [
+          "Menunjuk kepala departemen sebagai atasan langsung staf",
+          "Meminta karyawan memilih atasan mereka sendiri",
+          "Menghapus semua departemen agar struktur tetap flat",
+          "Menambah jumlah karyawan yang melapor ke CEO"
+        ],
+        "answer_index": 0,
+        "explanation": "Dengan adanya kepala departemen, staf melapor ke kepala masing-masing dan hanya kepala departemen yang melapor ke CEO. Jadi beban CEO berkurang dan dia punya waktu untuk strategi.",
+        "evidence_quote": "Dengan demikian, staf melapor kepada kepala departemen masing-masing, dan kepala departemen langsung melapor kepada CEO.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/05_delegasi-wewenang-dan-alokasi-sumber-daya.html": [
+      {
+        "question": "Seorang karyawan yang sangat kreatif ditempatkan di bagian kepatuhan (compliance) yang kaku dan akhirnya merasa tertekan. Aspek keselarasan apa yang terabaikan dalam penempatan ini?",
+        "options": [
+          "Alokasi anggaran berdasarkan nilai ROI terbesar",
+          "Pertanggungjawaban hasil kerja kepada atasan",
+          "Kecocokan budaya dan karakter (soft skills)",
+          "Kemampuan teknis seperti sertifikasi (hard skills)"
+        ],
+        "answer_index": 2,
+        "explanation": "Contoh pekerja kreatif di bagian kepatuhan dipakai bab ini untuk menggambarkan ketidakcocokan karakter dan nilai pribadi dengan tempat kerjanya. Itu masuk ke aspek soft skills.",
+        "evidence_quote": "Sebagai contoh, seorang pekerja yang sangat kreatif mungkin akan merasa tertekan jika ditempatkan di bagian kepatuhan (*compliance*) yang kaku.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang staf diminta bertanggung jawab penuh atas proyek, tapi ia tidak diberi hak untuk mencairkan anggaran. Apa akibat yang paling mungkin terjadi?",
+        "options": [
+          "Tim jadi lebih cepat mengambil keputusan",
+          "Terjadi frustrasi dan inefisiensi",
+          "Muncul risiko penyalahgunaan kekuasaan",
+          "Aset perusahaan menjadi menganggur"
+        ],
+        "answer_index": 1,
+        "explanation": "Kasus ini berarti wewenangnya lebih kecil daripada tanggung jawabnya. Menurut bab ini, kondisi seperti itu memicu frustrasi dan inefisiensi.",
+        "evidence_quote": "Jika $\\text{Wewenang} < \\text{Tanggung Jawab}$, akan terjadi frustrasi dan inefisiensi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anggota tim sudah menerima tugas dan wewenang, tapi tidak pernah melaporkan hasil akhirnya kepada atasan. Elemen delegasi mana yang hilang?",
+        "options": [
+          "Responsibility (tanggung jawab)",
+          "Time allocation (alokasi waktu)",
+          "Accountability (pertanggungjawaban)",
+          "Authority (wewenang)"
+        ],
+        "answer_index": 2,
+        "explanation": "Accountability adalah kewajiban melaporkan hasil kerja kepada atasan. Kalau laporan itu tidak ada, elemen inilah yang hilang.",
+        "evidence_quote": "Kewajiban untuk melaporkan hasil akhir dari pekerjaan yang diamanatkan kepada atasan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah perusahaan meminta setiap departemen menyusun dan mengajukan usulan kebutuhan anggarannya sendiri. Pendekatan alokasi anggaran apa yang sedang dipakai?",
+        "options": [
+          "Idle assets",
+          "Micromanagement",
+          "Bottom-Up",
+          "Top-Down"
+        ],
+        "answer_index": 2,
+        "explanation": "Kalau usulan anggaran datang dari tiap departemen, itu namanya pendekatan Bottom-Up. Pada Top-Down, atasan yang langsung menentukan angkanya.",
+        "evidence_quote": "atau *Bottom-Up* (tiap departemen mengajukan usulan kebutuhan)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang manajer selalu ingin menangani semuanya sendiri karena merasa hasil orang lain tidak akan memuaskan. Menurut bab ini, kebiasaan tersebut sering berujung pada apa?",
+        "options": [
+          "Pertumbuhan organisasi melampaui kapasitas pribadi",
+          "Pengawasan berlebih atau micromanagement",
+          "Pemanfaatan aset fisik yang lebih optimal",
+          "Pembagian beban kerja yang lebih merata"
+        ],
+        "answer_index": 1,
+        "explanation": "Bab ini menyebut tantangan kepercayaan sebagai hambatan delegasi. Manajer yang merasa harus mengerjakan semuanya sendiri cenderung jatuh ke micromanagement.",
+        "evidence_quote": "Beberapa manajer merasa mereka harus menangani segala hal sendiri agar hasilnya memuaskan, yang sering kali berujung pada pengawasan berlebih (*micromanagement*).",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_actuating-menggerakkan-roda-organisasi.html": [
+      {
+        "question": "Seorang manajer mengamati langsung tim produksi saat mereka sedang bekerja. Apa tujuan utama supervisi semacam ini dalam fungsi Actuating?",
+        "options": [
+          "Membagi ulang struktur jabatan di dalam tim",
+          "Memastikan proses berjalan sesuai prosedur sejak awal",
+          "Mencari kesalahan setelah pekerjaan selesai dikerjakan",
+          "Menyusun target dan tujuan jangka panjang tim"
+        ],
+        "answer_index": 1,
+        "explanation": "Supervisi dilakukan saat pekerjaan berlangsung supaya prosesnya sesuai prosedur dari awal. Urusan mencari kesalahan masuk ke fungsi Controlling.",
+        "evidence_quote": "Tujuannya adalah memastikan bahwa proses berjalan sesuai prosedur sejak awal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Semua anggota tim sudah paham tugas masing-masing, tapi mereka tidak tahu kapan harus mulai dan kepada siapa harus bertanya. Situasi ini menunjukkan masalah pada fungsi apa?",
+        "options": [
+          "Organizing, karena pembagian tugas belum ada",
+          "Controlling, karena hasil kerja belum dievaluasi",
+          "Actuating, karena tim belum benar-benar digerakkan",
+          "Planning, karena tujuan belum ditetapkan"
+        ],
+        "answer_index": 2,
+        "explanation": "Tugasnya sudah jelas, jadi pembagian kerja sudah beres. Yang gagal adalah penggerakannya, yaitu memulai aksi dan memberi arahan, dan itu wilayah Actuating.",
+        "evidence_quote": "Sebagai contoh, ketika seluruh anggota tim memahami tugas masing-masing, tetapi tidak mengetahui kapan harus memulai atau kepada siapa harus bertanya, situasi tersebut menandakan adanya kegagalan dalam fungsi actuating.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rina sering bingung karena menerima perintah yang berbeda dari dua manajer sekaligus. Prinsip Actuating mana yang dilanggar di sini?",
+        "options": [
+          "Harmonisasi tujuan individu dan organisasi",
+          "Komunikasi dua arah antara atasan dan staf",
+          "Prinsip mengarah pada tujuan organisasi",
+          "Kesatuan perintah (Unity of Command)"
+        ],
+        "answer_index": 3,
+        "explanation": "Kesatuan perintah berarti karyawan idealnya hanya menerima arahan dari satu atasan langsung. Kalau ada dua atasan yang memberi perintah, kamu jadi bingung harus ikut yang mana.",
+        "evidence_quote": "yaitu karyawan idealnya hanya menerima arahan dari satu atasan langsung.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di TechNova, manajer menyelaraskan jadwal supaya tim pemasaran tahu kapan tim pengembang selesai, sehingga iklan tayang tepat saat peluncuran. Fungsi Actuating apa yang paling tergambar dari tindakan ini?",
+        "options": [
+          "Melakukan supervisi terhadap progres pengodean",
+          "Memberikan bimbingan teknis kepada tim desain",
+          "Mengintegrasikan upaya antardepartemen",
+          "Memberikan instruksi tegas kepada tim pengembang"
+        ],
+        "answer_index": 2,
+        "explanation": "Manajer menyelaraskan kerja dua departemen, pemasaran dan pengembang, supaya keduanya bergerak searah. Itu inti dari mengintegrasikan upaya.",
+        "evidence_quote": "Upaya antardepartemen diselaraskan agar tidak bekerja berlawanan arah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menurut bab ini, kenapa banyak ahli menganggap Actuating sebagai fungsi manajemen yang paling penting?",
+        "options": [
+          "Karena Actuating berhubungan langsung dengan manusia",
+          "Karena Actuating paling mudah diukur dengan angka",
+          "Karena Actuating menentukan anggaran organisasi",
+          "Karena Actuating dilakukan sebelum Planning dimulai"
+        ],
+        "answer_index": 0,
+        "explanation": "Actuating berurusan dengan manusia yang punya perasaan, ambisi, dan dinamika kompleks. Beda dengan mesin yang bisa diprogram atau anggaran yang bisa dihitung.",
+        "evidence_quote": "Banyak ahli menyebut Actuating sebagai fungsi yang paling penting karena berhubungan langsung dengan",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/07_kepemimpinan-dan-motivasi-dalam-pelaksanaan.html": [
+      {
+        "question": "Sebuah kapal diterjang badai besar dan kru harus segera bertindak. Gaya kepemimpinan apa yang paling tepat dipakai kapten dalam situasi ini?",
+        "options": [
+          "Gaya demokratis, karena semua kru perlu diajak berdiskusi",
+          "Gaya otoriter, karena keputusan cepat diambil satu orang",
+          "Gaya transformasional, karena fokus pada visi jangka panjang",
+          "Gaya laissez-faire, karena kru dibebaskan memilih tindakan"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam krisis yang butuh tindakan cepat, gaya otoriter paling berguna karena manajer langsung mengambil keputusan tanpa menunggu diskusi.",
+        "evidence_quote": "Pendekatan ini sangat berguna dalam situasi krisis yang membutuhkan tindakan cepat",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu memimpin tim berisi para profesional senior yang mandiri dan sangat disiplin. Gaya kepemimpinan mana yang paling efektif untuk tim seperti ini?",
+        "options": [
+          "Gaya otoriter dengan pengawasan ketat setiap hari",
+          "Gaya delegatif dengan kebebasan penuh bagi anggota tim",
+          "Gaya demokratis yang selalu menunggu persetujuan atasan",
+          "Gaya otoriter yang dipadukan dengan bimbingan intensif"
+        ],
+        "answer_index": 1,
+        "explanation": "Gaya delegatif (laissez-faire) cocok untuk orang-orang mandiri yang disiplin, karena mereka mampu membuat keputusan dan menyelesaikan pekerjaannya sendiri.",
+        "evidence_quote": "Gaya delegatif sangat efektif jika tim diisi oleh para profesional mandiri dengan disiplin diri yang tinggi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Menurut teori dua faktor Herzberg, faktor mana yang benar-benar mendorong karyawan untuk berkinerja lebih baik?",
+        "options": [
+          "Gaji yang memadai dan kebijakan organisasi yang jelas",
+          "Jaminan kesehatan dan kepastian lingkungan kerja aman",
+          "Kenyamanan ruang kerja dan fasilitas kantor yang lengkap",
+          "Kesempatan berprestasi, pengakuan, dan pengembangan diri"
+        ],
+        "answer_index": 3,
+        "explanation": "Herzberg menyebut motivator factors seperti prestasi, pengakuan, tanggung jawab, dan pengembangan diri sebagai pemicu dorongan internal. Gaji dan kenyamanan hanya mencegah rasa tidak puas.",
+        "evidence_quote": "Faktor-faktor inilah yang benar-benar memicu dorongan internal untuk berkinerja lebih baik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan yakin kerja kerasnya akan menghasilkan kinerja bagus dan yakin kinerjanya akan diberi imbalan. Tapi imbalan itu sama sekali tidak berarti baginya. Menurut teori Vroom, bagaimana motivasinya?",
+        "options": [
+          "Sedang karena hasilnya rata-rata dari ketiga variabel",
+          "Tetap tinggi karena dua dari tiga variabel sudah terpenuhi",
+          "Menjadi nol karena nilai valence-nya nol",
+          "Tinggi karena expectancy lebih penting dari valence"
+        ],
+        "answer_index": 2,
+        "explanation": "Rumus Vroom memakai perkalian M = E × I × V, jadi kalau valence bernilai nol, seluruh motivasinya ikut jadi nol.",
+        "evidence_quote": "Apabila salah satu dari ketiga variabel di atas bernilai nol, maka motivasi secara keseluruhan juga akan menjadi nol.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Saat menerapkan mendengarkan aktif, apa yang sebaiknya kamu lakukan setelah lawan bicara selesai menyampaikan pendapatnya?",
+        "options": [
+          "Mengonfirmasi kembali poin utamanya untuk menyamakan persepsi",
+          "Mengganti topik agar diskusi berjalan lebih cepat",
+          "Mencatatnya lalu membahasnya di rapat bulan depan",
+          "Langsung menyampaikan pendapatmu sendiri tanpa jeda"
+        ],
+        "answer_index": 0,
+        "explanation": "Mendengarkan aktif berarti memberi perhatian penuh dan memastikan kamu benar-benar paham, salah satunya dengan mengonfirmasi poin utama lawan bicara.",
+        "evidence_quote": "konfirmasikan kembali poin utama dari lawan bicara untuk menyamakan persepsi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anggota tim membuat kesalahan dalam laporannya. Menurut tips hubungan manusiawi di bab ini, bagaimana sebaiknya manajer menyampaikan koreksinya?",
+        "options": [
+          "Menegurnya di depan seluruh tim agar jadi pelajaran",
+          "Mengabaikan kesalahan itu supaya suasana tetap nyaman",
+          "Menyampaikan masukan kritis secara pribadi di ruang tertutup",
+          "Mengirim teguran tertulis ke semua anggota divisi"
+        ],
+        "answer_index": 2,
+        "explanation": "Koreksi sebaiknya dilakukan secara tertutup supaya harga diri karyawan tetap terjaga, sementara pujian diberikan di depan umum.",
+        "evidence_quote": "Berikan pujian di depan umum untuk membangun moral, tetapi lakukan teguran atau masukan kritis di ruang pribadi guna menjaga harga diri karyawan.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/08_controlling-memastikan-kesesuaian-dengan-rencana.html": [
+      {
+        "question": "Sebuah toko menetapkan target penjualan 200 unit per minggu, dan ternyata minggu ini hanya terjual 180 unit. Berapa variansinya menurut rumus di bab ini?",
+        "options": [
+          "180 unit, karena itu hasil aktual yang dicapai",
+          "-20 unit, karena hasil aktual dikurangi standar",
+          "0,9 unit, karena hasil aktual dibagi standar",
+          "+20 unit, karena standar dikurangi hasil aktual"
+        ],
+        "answer_index": 1,
+        "explanation": "Variansi dihitung dari hasil aktual dikurangi standar rencana, jadi 180 - 200 = -20 unit. Tanda negatif menunjukkan kinerja kamu masih di bawah standar.",
+        "evidence_quote": "Variansi adalah perbedaan antara kinerja aktual dan standar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menurut prinsip pengecualian (Management by Exception), situasi mana yang paling perlu segera ditangani manajer?",
+        "options": [
+          "Penjualan 99 unit dari target 100 unit",
+          "Penjualan 100 unit tepat sesuai target",
+          "Penjualan 101 unit dari target 100 unit",
+          "Penjualan 50 unit dari target 100 unit"
+        ],
+        "answer_index": 3,
+        "explanation": "Prinsip pengecualian meminta manajer fokus pada penyimpangan yang besar. Selisih 50 unit jauh lebih serius dibanding selisih satu unit.",
+        "evidence_quote": "Manajer cukup memusatkan perhatian pada penyimpangan yang bernilai besar.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Manajer HR ingin mengawasi loyalitas karyawan di perusahaannya. Standar seperti ini termasuk jenis apa?",
+        "options": [
+          "Standar statistik karena memakai grafik",
+          "Standar intangible karena bersifat kualitatif",
+          "Standar fleksibel karena mudah diubah",
+          "Standar tangible karena bisa dihitung per unit"
+        ],
+        "answer_index": 1,
+        "explanation": "Loyalitas karyawan berkaitan dengan sikap yang sulit diukur dengan angka fisik, jadi masuk standar intangible.",
+        "evidence_quote": "Contohnya meliputi tingkat kepuasan pelanggan serta loyalitas karyawan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dari mana seharusnya standar kinerja dalam proses pengawasan berasal?",
+        "options": [
+          "Dari sasaran yang ditetapkan pada tahap Planning",
+          "Dari hasil kinerja aktual bulan sebelumnya",
+          "Dari laporan tertulis yang disusun secara berkala",
+          "Dari keinginan pribadi masing-masing karyawan"
+        ],
+        "answer_index": 0,
+        "explanation": "Standar adalah tolok ukur yang diturunkan langsung dari sasaran perencanaan, sehingga pengawasan selalu terhubung dengan rencana awal.",
+        "evidence_quote": "Standar ini harus diturunkan langsung dari sasaran yang dibuat pada tahap *Planning*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Laporan penurunan kualitas produk baru sampai ke meja manajer tiga bulan kemudian, saat keluhan pelanggan sudah menumpuk. Karakteristik pengawasan efektif mana yang tidak terpenuhi?",
+        "options": [
+          "Fleksibel",
+          "Objektif",
+          "Akurat",
+          "Tepat Waktu"
+        ],
+        "answer_index": 3,
+        "explanation": "Sistem pengawasan yang efektif harus mengantarkan informasi ke manajer sebelum masalah membesar. Laporan yang telat membuat masalah keburu meluas.",
+        "evidence_quote": "Informasi penting harus sampai ke tangan manajer sebelum masalah telanjur membesar.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_tindakan-korektif-dan-evaluasi-kinerja.html": [
+      {
+        "question": "Tim penjualan kamu menargetkan 500 unit, ternyata berhasil menjual 560 unit. Menurut bab ini, apa langkah yang paling tepat setelah melihat hasil tersebut?",
+        "options": [
+          "Menganggap hasil itu kebetulan dan tidak perlu dibahas dalam evaluasi",
+          "Langsung menaikkan target bulan depan dua kali lipat tanpa analisis tambahan",
+          "Mengevaluasi apakah target terlalu rendah atau ada metode efektif yang bisa ditiru bagian lain",
+          "Melakukan tindakan korektif segera untuk menekan hasil agar sesuai target"
+        ],
+        "answer_index": 2,
+        "explanation": "Hasil 560 melebihi target 500, jadi ini varians positif. Bab ini bilang kondisi itu jadi kesempatan untuk mengecek target awal atau menyebarkan metode kerja yang efektif.",
+        "evidence_quote": "Kondisi ini menjadi kesempatan untuk mengevaluasi apakah target awal terlalu rendah, atau ada metode kerja baru yang sangat efektif yang perlu disebarluaskan ke bagian lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam contoh teknik \"5 Whys\" tentang penurunan kecepatan produksi, apa yang ditetapkan sebagai akar masalahnya?",
+        "options": [
+          "Tim pemeliharaan kekurangan personel untuk pengawasan",
+          "Anggaran pemeliharaan dipangkas tahun sebelumnya",
+          "Mesin produksi sering berhenti secara mendadak",
+          "Beberapa suku cadang mesin mengalami aus parah"
+        ],
+        "answer_index": 1,
+        "explanation": "Teknik 5 Whys terus bertanya \"mengapa\" sampai ketemu penyebab paling dasar. Di contoh ini, jawaban terakhirnya adalah pemangkasan anggaran pemeliharaan.",
+        "evidence_quote": "Anggaran pemeliharaan dipangkas pada tahun anggaran sebelumnya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pada kasus lonjakan pengembalian barang e-commerce, tindakan mana yang termasuk tindakan korektif dasar (basic corrective action)?",
+        "options": [
+          "Menghitung selisih antara tingkat pengembalian aktual dan standar",
+          "Mengganti bahan pengemas untuk semua pesanan yang diproses hari itu",
+          "Mengembalikan dana pelanggan yang menerima barang rusak hari ini",
+          "Menetapkan standar minimum ketebalan kemasan dan meninjau kontrak pemasok"
+        ],
+        "answer_index": 3,
+        "explanation": "Tindakan korektif dasar menyelesaikan sumber masalah supaya tidak terulang. Meninjau kontrak pemasok dan menetapkan standar ketebalan kemasan adalah langkah jangka panjang seperti itu.",
+        "evidence_quote": "Adapun untuk tindakan jangka panjang, manajemen meninjau ulang kontrak kerja sama dengan pemasok serta menetapkan standar minimum ketebalan bahan pengemas yang tidak bisa ditawar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim terus gagal mencapai target, padahal kinerjanya stabil. Analisis menunjukkan target itu mustahil dicapai karena kondisi pasar berubah. Apa yang sebaiknya dilakukan?",
+        "options": [
+          "Menghentikan evaluasi kinerja sampai pasar kembali normal",
+          "Menyesuaikan standar atau rencana agar tetap relevan",
+          "Memberikan sanksi kepada anggota tim agar lebih termotivasi",
+          "Mempertahankan target lama demi menjaga konsistensi rencana"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalau sumber penyimpangannya ada pada standar yang tidak realistis akibat perubahan pasar, yang perlu diubah adalah standarnya. Kinerja tim di sini tidak menurun.",
+        "evidence_quote": "Jika analisis menunjukkan bahwa standar tersebut mustahil dicapai akibat perubahan kondisi pasar, maka standar atau rencana $S$ perlu disesuaikan agar tetap relevan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam siklus PDCA, apa yang dilakukan pada tahap Do?",
+        "options": [
+          "Merumuskan rencana perbaikan berdasarkan akar masalah",
+          "Menguji coba solusi dalam skala kecil terlebih dahulu",
+          "Menerapkan solusi ke seluruh organisasi secara langsung",
+          "Mengamati dan mengevaluasi hasil dari uji coba"
+        ],
+        "answer_index": 1,
+        "explanation": "Tahap Do adalah uji coba solusi dalam skala kecil supaya risikonya kecil. Penerapan menyeluruh baru dilakukan di tahap Act kalau terbukti berhasil.",
+        "evidence_quote": "Menguji coba solusi yang direncanakan tersebut dalam skala kecil terlebih dahulu untuk meminimalkan risiko.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dengan target produksi 1.000 unit dan toleransi 5%, hasil hari ini 970 unit. Status dan tindakan apa yang sesuai menurut tabel di bab ini?",
+        "options": [
+          "Penyimpangan kecil, pantau lebih ketat",
+          "Kinerja baik, pertahankan atau berikan reward",
+          "Penyimpangan kecil, langsung ganti standar produksi",
+          "Tindakan korektif diperlukan, lakukan root cause analysis"
+        ],
+        "answer_index": 0,
+        "explanation": "970 dari 1.000 berarti varians relatif -3%, masih di bawah target tapi tidak lebih dari 5%. Jadi statusnya penyimpangan kecil dan cukup dipantau lebih ketat.",
+        "evidence_quote": "Di bawah target, paling jauh 5%",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/10_siklus-manajemen-keterkaitan-antar-fungsi-poac.html": [
+      {
+        "question": "Mengapa Planning dan Controlling disebut saling bergantung seperti \"si kembar\"?",
+        "options": [
+          "Planning mengatur struktur tugas yang kemudian diawasi oleh Controlling",
+          "Controlling harus selesai lebih dulu sebelum Planning bisa dimulai",
+          "Keduanya selalu dikerjakan oleh orang yang sama dalam organisasi",
+          "Target dari Planning menjadi standar yang dipakai Controlling untuk mengukur keberhasilan"
+        ],
+        "answer_index": 3,
+        "explanation": "Rencana memberi target yang jadi acuan pengawasan. Tanpa rencana, kamu tidak punya standar untuk menilai apakah hasilnya berhasil atau tidak.",
+        "evidence_quote": "Tanpa adanya perencanaan, kamu tidak memiliki standar untuk mengukur keberhasilan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "EcoDrive menargetkan 10.000 pengguna, lalu data pengawasan menunjukkan baru ada 2.000 pengguna. Dengan rumus efektivitas di bab ini, berapa nilai efektivitasnya?",
+        "options": [
+          "500%",
+          "20%",
+          "50%",
+          "80%"
+        ],
+        "answer_index": 1,
+        "explanation": "Rumusnya E = R/T × 100%. Realisasi 2.000 dibagi target 10.000 hasilnya 0,2, jadi efektivitasnya 20%.",
+        "evidence_quote": "Dalam hal ini, $T$ berasal dari *Planning* dan $R$ didapatkan melalui *Controlling*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim punya semangat kerja tinggi, tapi tugas antaranggotanya tumpang tindih. Menurut bab ini, apa yang paling mungkin terjadi?",
+        "options": [
+          "Produktivitas naik karena motivasi tinggi menutupi kekurangan struktur",
+          "Tim langsung beralih ke fungsi Controlling untuk memperbaiki motivasi",
+          "Produktivitas organisasi tetap rendah karena wadah kerjanya berantakan",
+          "Rencana otomatis direvisi tanpa perlu proses pengawasan"
+        ],
+        "answer_index": 2,
+        "explanation": "Organizing menyediakan wadah berupa pembagian tugas, dan Actuating mengisinya dengan energi. Kalau wadahnya kacau, motivasi setinggi apa pun tidak cukup untuk membuat tim produktif.",
+        "evidence_quote": "Sehebat apa pun motivasi tim, jika pembagian kerja berantakan dan saling tumpang tindih, produktivitas organisasi akan tetap rendah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam lingkaran umpan balik, apa yang dilakukan ketika hasil aktual menyimpang dari rencana melebihi ambang batas?",
+        "options": [
+          "Pengawasan dihentikan sampai periode berikutnya dimulai",
+          "Rencana tetap dilanjutkan sambil menambah anggaran promosi",
+          "Struktur organisasi langsung dibubarkan dan disusun ulang",
+          "Rencana dievaluasi dan diperbaiki dengan kembali ke tahap Planning"
+        ],
+        "answer_index": 3,
+        "explanation": "Penyimpangan yang melewati batas jadi sinyal untuk memperbaiki rencana. Kalau penyimpangannya masih wajar, rencana boleh dilanjutkan.",
+        "evidence_quote": "Jika penyimpangannya melewati ambang batas, rencana dievaluasi dan diperbaiki (kembali ke tahap *Planning*); jika tidak, rencana dilanjutkan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah organisasi terus mengalami masalah yang sama setiap tahun tanpa ada perbaikan. Fungsi mana yang paling mungkin lemah?",
+        "options": [
+          "Actuating, karena rencana tidak pernah dijalankan",
+          "Controlling, karena organisasi tidak belajar dari kesalahan",
+          "Organizing, karena pembagian peran memicu konflik",
+          "Planning, karena arah organisasi menjadi tidak jelas"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalau Controlling lemah, tidak ada evaluasi yang mengalirkan pelajaran kembali ke rencana. Akibatnya kesalahan yang sama terus terulang.",
+        "evidence_quote": "Organisasi terus mengulangi kesalahan yang sama tanpa pernah belajar",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_poac-di-era-digital-dan-manajemen-modern.html": [
+      {
+        "question": "Manajemen di era digital diibaratkan seperti mengemudikan mobil dengan panduan GPS. Apa makna utama dari analogi ini?",
+        "options": [
+          "Tujuan tetap jelas, sementara jalurnya bisa diubah sesuai kondisi pasar",
+          "Manajer cukup mengikuti teknologi tanpa perlu menetapkan tujuan",
+          "Rencana dibuat matang sekali di awal lalu tidak boleh diubah lagi",
+          "Tujuan organisasi boleh berganti setiap kali pasar sedang bergejolak"
+        ],
+        "answer_index": 0,
+        "explanation": "Seperti GPS, arah tujuannya sudah pasti, tapi rutenya fleksibel. Kamu bisa ganti jalur untuk menghindari 'kemacetan pasar' atau merespons kompetitor.",
+        "evidence_quote": "Tujuannya jelas, sementara jalurnya bisa berubah kapan saja demi menghindari kemacetan pasar atau merespons pergerakan kompetitor.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah perusahaan ingin menerapkan fungsi Organizing ala era digital, termasuk untuk mengelola karyawan yang bekerja remote. Langkah mana yang paling sesuai?",
+        "options": [
+          "Memisahkan tiap departemen agar fokus pada tugasnya sendiri",
+          "Mewajibkan semua karyawan kembali bekerja penuh di kantor",
+          "Menambah lapisan jabatan supaya setiap perintah lebih terkontrol",
+          "Membentuk struktur lebih datar dengan tim lintas fungsi"
+        ],
+        "answer_index": 3,
+        "explanation": "Di era digital, struktur bergeser ke model datar dengan tim lintas fungsi. Model ini memudahkan koordinasi, termasuk untuk tim jarak jauh.",
+        "evidence_quote": "Struktur organisasi bergeser dari hierarki vertikal yang kaku menuju struktur yang lebih datar (*flat*) dengan tim lintas fungsi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Target penjualan harian sebuah toko adalah 2.000 USD dan penjualan saat ini 1.600 USD. Menurut sistem pengawasan otomatis di bab ini, apa yang ditampilkan dashboard?",
+        "options": [
+          "Pencapaian 60%, kurang 400 USD, laporan menunggu rapat mingguan",
+          "Pencapaian 80%, target tercapai, tidak perlu ada tindakan",
+          "Pencapaian 80%, kurang 400 USD, muncul peringatan tindakan korektif",
+          "Pencapaian 125%, kelebihan 400 USD, tim diberi pujian"
+        ],
+        "answer_index": 2,
+        "explanation": "Pencapaiannya 1.600 dibagi 2.000 dikali 100% yaitu 80%, jadi masih kurang 400 USD. Karena belum mencapai target, sistem langsung mengirim peringatan supaya tim segera bertindak.",
+        "evidence_quote": "Jika belum, sistem menghitung kekurangannya dan langsung mengirim peringatan agar tim segera mengambil tindakan korektif.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sistem machine learning yang memprediksi kapan mesin perlu dirawat sebelum rusak termasuk bentuk pengawasan apa?",
+        "options": [
+          "Pengawasan preventif yang mencegah masalah",
+          "Pengawasan manual melalui laporan bulanan",
+          "Pengawasan korektif setelah masalah terjadi",
+          "Pengawasan audit di akhir sebuah proyek"
+        ],
+        "answer_index": 0,
+        "explanation": "Predictive maintenance bekerja sebelum kerusakan terjadi, jadi sifatnya mencegah. Bab ini menyebutnya pengawasan preventif yang lebih cerdas.",
+        "evidence_quote": "Langkah ini merupakan bentuk pengawasan preventif yang jauh lebih cerdas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menurut bab ini, bagaimana peran manajer bergeser di era digital?",
+        "options": [
+          "Menjadi penyelaras yang menyatukan teknologi dan potensi manusia",
+          "Menjadi pengawas yang lebih ketat lewat dashboard real-time",
+          "Menjadi operator teknologi yang menggantikan peran karyawan",
+          "Menjadi analis data yang tidak lagi mengurus orang"
+        ],
+        "answer_index": 0,
+        "explanation": "Teknologi hanya alat bantu, intinya tetap manusia. Karena itu manajer berperan menyelaraskan teknologi dan potensi manusia demi tujuan bersama.",
+        "evidence_quote": "Di era digital, peran manajer bergeser dari pengawas kaku yang suka memerintah menjadi penyelaras yang menyatukan teknologi dan potensi manusia demi mencapai tujuan bersama.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/12_studi-kasus-penerapan-poac.html": [
+      {
+        "question": "Apple tidak memakai struktur divisional berbasis produk. Prinsip apa yang paling menggambarkan cara Apple mengorganisasi pemimpinnya?",
+        "options": [
+          "Pemimpin divisi dirotasi tiap tahun antarbidang",
+          "Pemimpin divisi harus ahli teknis di bidangnya sendiri",
+          "Pemimpin divisi dipilih dari lama masa kerjanya",
+          "Setiap lini produk dipimpin manajer umum terpisah"
+        ],
+        "answer_index": 1,
+        "explanation": "Apple memakai struktur fungsional yang mengutamakan keahlian, jadi kepala tiap bidang harus yang paling jago di bidang itu. Contohnya, kepala desain harus desainer terbaik.",
+        "evidence_quote": "Sebagai contoh, kepala desain harus merupakan desainer terbaik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko punya target penjualan 500 unit dan baru terjual 380 unit. Memakai aturan tiga tingkat pada bab ini, tindakan apa yang tepat?",
+        "options": [
+          "Melakukan dorongan pemasaran kecil saja",
+          "Menaikkan target bulan depan menjadi 600",
+          "Memberikan bonus kepada tim penjualan",
+          "Segera mengevaluasi strategi pemasaran"
+        ],
+        "answer_index": 3,
+        "explanation": "380 dibagi 500 lalu dikali 100% hasilnya 76%, yaitu di bawah 80%. Karena itu statusnya perlu tindakan korektif dan strategi pemasaran harus segera dievaluasi.",
+        "evidence_quote": "Di bawah 80% | Perlu tindakan korektif | Evaluasi strategi pemasaran segera",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di toko \"Roti Mantap\", pemilik mengecek sisa bahan baku tiap sore dan mencocokkan roti terjual dengan uang di kasir. Kegiatan ini termasuk fungsi apa?",
+        "options": [
+          "Planning",
+          "Organizing",
+          "Controlling",
+          "Actuating"
+        ],
+        "answer_index": 2,
+        "explanation": "Mengecek stok dan mencocokkan penjualan dengan uang kasir adalah bentuk pengawasan. Tujuannya memastikan hasil sesuai harapan, jadi termasuk Controlling.",
+        "evidence_quote": "Setiap sore, pemilik mengecek sisa stok bahan baku dan mencocokkan jumlah roti yang terjual dengan uang di kasir.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah perusahaan punya rencana bisnis yang bagus, tetapi pembagian tugas dan sumber dayanya berantakan. Menurut bab ini, apa akibat yang paling mungkin terjadi?",
+        "options": [
+          "Pengawasan menjadi tidak dibutuhkan lagi",
+          "Sumber daya akan terbuang percuma",
+          "Visi perusahaan otomatis berubah total",
+          "Karyawan langsung lebih termotivasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Fungsi POAC saling bergantung, jadi rencana sebagus apa pun gagal kalau pengorganisasiannya buruk. Akibatnya sumber daya terbuang sia-sia.",
+        "evidence_quote": "Jika rencana bagus (*Planning*) tapi pengorganisasian buruk (*Organizing*), maka sumber daya akan terbuang percuma.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gojek mengirim peringatan otomatis sampai menangguhkan akun mitra yang terus mendapat rating buruk. Langkah ini mencerminkan fungsi apa dan dengan pendekatan apa?",
+        "options": [
+          "Actuating lewat budaya eksperimen cepat",
+          "Planning lewat pemecahan masalah lapangan",
+          "Organizing lewat struktur Tribes dan Squads",
+          "Controlling lewat pengawasan berbasis data"
+        ],
+        "answer_index": 3,
+        "explanation": "Evaluasi otomatis berdasarkan rating adalah cara Gojek mengawasi standar layanan memakai data dan algoritma. Itu masuk fungsi Controlling.",
+        "evidence_quote": "Mitra pengemudi yang terus-menerus menerima rating buruk akan mendapatkan peringatan sistem secara otomatis hingga penangguhan akun demi menjaga standar layanan.",
+        "difficulty": "mudah"
+      }
+    ]
+  }
+}

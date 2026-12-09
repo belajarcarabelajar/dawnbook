@@ -88,6 +88,7 @@ describe("hub pages run under a script-src without 'unsafe-inline'", () => {
         "dmca.html",
         "donate.html",
         "index.html",
+        "kuis.html",
         "public/offline.html",
         "scripts/public/offline.html",
         "sign-in.html",
