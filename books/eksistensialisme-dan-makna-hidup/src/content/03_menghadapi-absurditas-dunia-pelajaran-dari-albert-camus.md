@@ -93,7 +93,7 @@ Camus menutup esainya, *The Myth of Sisyphus*, dengan kalimat yang terkenal:
 
 > "Perjuangan itu sendiri menuju puncak sudah cukup untuk mengisi hati manusia. Kita harus membayangkan Sisyphus bahagia."
 
-Sisyphus bahagia karena ia sadar bahwa batu itu adalah miliknya, nasibnya adalah keputusannya, dan ia lebih kuat daripada batu tersebut selama ia tidak menyerah pada keputusasaan. Kebahagiaannya tidak datang dari rasa suka mendorong batu.
+Sisyphus bahagia karena ia sadar bahwa batu itu adalah miliknya, nasibnya adalah miliknya, dan ia lebih kuat daripada batu tersebut selama ia tidak menyerah pada keputusasaan. Kebahagiaannya tidak datang dari rasa suka mendorong batu.
 
 ### Empat Konsep Absurditas Camus
 
