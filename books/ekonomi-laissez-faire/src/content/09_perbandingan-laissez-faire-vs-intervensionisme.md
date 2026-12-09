@@ -29,7 +29,11 @@ Salah satu bentuk intervensionisme yang paling berpengaruh adalah **Keynesianism
 
 **Rumus Permintaan Agregat:** Dalam model Keynesian, output ekonomi ($Y$) ditentukan oleh formula berikut:
 
-   $$Y = C + I + G + (X - M)$$
+   <div>
+   $$
+   Y = C + I + G + (X - M)
+   $$
+   </div>
 
 Dengan:
 

@@ -41,9 +41,11 @@ Ini adalah sekumpulan resep kebijakan ekonomi yang dipromosikan oleh IMF, Bank D
 
 Dalam perspektif neoliberal, efisiensi sering diukur melalui pertumbuhan Produk Domestik Bruto (PDB). Namun, para pengkritik sering mengevaluasinya melalui **Koefisien Gini ($G$)**, yang mengukur tingkat ketimpangan pendapatan.
 
+<div>
 $$
 G = \frac{A}{A + B}
 $$
+</div>
 
 Dalam rumus ini, $A$ adalah area antara garis kesetaraan sempurna dan kurva Lorenz, sedangkan $B$ adalah area di bawah kurva Lorenz. Dalam banyak ekonomi neoliberal, meskipun PDB naik secara total, nilai $G$ sering kali meningkat (mendekati 1), yang menunjukkan bahwa kekayaan terkonsentrasi di tangan segelintir orang.
 
@@ -75,7 +77,11 @@ Saat ini, dominasi neoliberalisme mulai dipertanyakan kembali akibat beberapa fe
 - **Pandemi COVID-19:** Membuktikan bahwa dalam situasi darurat, peran negara yang kuat sangat vital untuk menyediakan vaksin dan bantuan sosial.
 - **Perubahan Iklim:** Mekanisme pasar sering gagal menangani eksternalitas negatif seperti polusi. Emisi $\text{CO}_2$ tidak akan turun hanya mengandalkan "tangan tak terlihat" tanpa regulasi karbon yang tegas.
 
-   $$\text{Eksternalitas Negatif} = \text{Biaya Sosial} > \text{Biaya Privat}$$
+   <div>
+   $$
+   \text{Eksternalitas Negatif} = \text{Biaya Sosial} > \text{Biaya Privat}
+   $$
+   </div>
 
 ## 7. Transformasi Ekonomi Indonesia
 
