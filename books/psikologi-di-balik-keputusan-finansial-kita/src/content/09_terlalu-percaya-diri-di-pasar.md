@@ -34,12 +34,12 @@ xychart
 
 Sisi tidak nyamannya, kelebihan percaya diri hampir tidak terasa dari dalam. Ia terasa seperti kompetensi. Karena itu, perilakunya lebih berguna untuk dipantau daripada perasaannya. Ada beberapa sinyal perilaku yang dekat dengan temuan riset. Kamu memindahkan posisi jauh lebih sering daripada rencana awalmu, kamu membuka aplikasi investasi setiap jam sementara strategimu semestinya jangka panjang, dan setiap keuntungan kamu atribusikan pada kemampuan sementara setiap kerugian kamu atribusikan pada sial atau pasar yang gila. Pola terakhir ini paling sulit dikenali, karena ia memelihara kepercayaan berlebih di tengah bukti yang bertolak belakang.
 
-Jawaban dari temuan Barber dan Odean memang membosankan, dan itu justru kekuatannya. Kurangi frekuensi. Setiap keputusan dagang harus melewati senggang satu malam dan satu pertanyaan sederhana, "kalau saya belum memegang posisi ini, apakah saya akan membelinya hari ini dengan harga ini?" Kalau jawabannya ragu, biaya terbesar yang kamu hemat adalah biaya dari keputusan yang tidak perlu. Bagi kebanyakan orang yang bukan profesional, pasivitas yang disiplin ternyata strategi yang lebih jujur daripada aktivitas yang merasa pintar.
+Jawaban dari temuan Barber dan Odean memang membosankan, dan itu justru kekuatannya. Kurangi frekuensi. Setiap keputusan dagang harus melewati jeda satu malam dan satu pertanyaan sederhana, "kalau saya belum memegang posisi ini, apakah saya akan membelinya hari ini dengan harga ini?" Kalau jawabannya ragu, biaya terbesar yang kamu hemat adalah biaya dari keputusan yang tidak perlu. Bagi kebanyakan orang yang bukan profesional, pasivitas yang disiplin ternyata strategi yang lebih jujur daripada aktivitas yang merasa pintar.
 
 ## Poin Penting
 
 - Rumah tangga yang paling aktif berdagang memperoleh pengembalian bersih sekitar 11,4 persen setahun, jauh di bawah pasar yang menghasilkan 17,9 persen, dan angka itu sudah dipotong biaya transaksi (Barber dan Odean, 2000).
 - Penjelasan yang paling konsisten dengan data adalah kelebihan percaya diri, dan pria, yang berdagang 45 persen lebih banyak daripada wanita, kehilangan lebih banyak pengembalian bersih karenanya (Barber dan Odean, 2001).
-- Pantau perilakumu, lalu beri setiap keputusan dagang senggang satu malam dan tanyakan apakah kamu akan membelinya hari ini dengan harga ini.
+- Pantau perilakumu, lalu beri setiap keputusan dagang jeda satu malam dan tanyakan apakah kamu akan membelinya hari ini dengan harga ini.
 
 Kepercayaan berlebih pada diri sendiri meninggalkan jejak di rekeningmu. Kepercayaan pada kerumunan bekerja lebih diam-diam, karena ia tidak merasa perlu dianalisis. Semua orang sudah membeli, lalu apa ragunya?

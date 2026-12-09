@@ -44,7 +44,9 @@ Seorang programmer yakin bahwa *bug* di aplikasinya disebabkan oleh masalah jari
 2. Dia mengabaikan pesan error di log *database* yang sebenarnya menunjukkan kesalahan sintaks.
 3. Dia menyimpulkan bahwa "jaringan memang sedang tidak stabil hari ini" meskipun datanya berkata lain.
 
-**Filter Rekomendasi yang Ikut Bias:** Sering kali, algoritma yang kita buat secara tidak sengaja mereplikasi bias kita sendiri.
+### Filter Rekomendasi yang Ikut Bias
+
+Sering kali, algoritma yang kita buat secara tidak sengaja mereplikasi bias kita sendiri.
 
 Misalnya, seorang pengguna yakin bahwa Teknologi A lebih baik dari Teknologi B. Algoritma rekomendasi yang bias hanya menampilkan apa yang disukai pengguna itu, yaitu berita tentang Teknologi A yang bernada positif:
 

@@ -71,9 +71,9 @@ Bayangkan ini adalah hari keempat pemulihanmu. Berikut adalah contoh menu aman y
 ## Tips Tambahan untuk Keberhasilan Diet
 
 1. **Gunakan Sendok Kecil:** Mengambil suapan dalam porsi kecil membantu kamu mengontrol jumlah makanan yang melewati tenggorokan.
-2. Hindari penggunaan sedotan karena tekanan negatif saat menyedot berpotensi merusak luka operasi dan memicu perdarahan. Sebaiknya minum langsung dari gelas.
+2. **Hindari Sedotan:** Hindari penggunaan sedotan karena tekanan negatif saat menyedot berpotensi merusak luka operasi dan memicu perdarahan. Sebaiknya minum langsung dari gelas.
 3. **Makan Setelah Minum Obat Nyeri:** Waktu paling ideal untuk makan adalah 30 hingga 60 menit setelah mengonsumsi obat pereda nyeri dari dokter, saat efek obatnya bekerja optimal.
-4. Jaga kebersihan mulut dengan membilasnya perlahan memakai air putih setelah makan untuk menyingkirkan sisa makanan.
+4. **Jaga Kebersihan Mulut:** Jaga kebersihan mulut dengan membilasnya perlahan memakai air putih setelah makan untuk menyingkirkan sisa makanan.
 
 **Penting:** Jika kamu merasa sangat kesakitan saat menelan hingga sama sekali tidak bisa minum cairan selama lebih dari beberapa jam, segera hubungi dokter. Dehidrasi dapat terjadi dengan cepat, terutama pada anak-anak.
 

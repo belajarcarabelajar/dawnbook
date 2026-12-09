@@ -36,7 +36,7 @@ Meskipun aktivitasnya berbeda, deskripsi mereka tentang pengalaman tersebut seca
 
 ## 4\. Mengapa Dinamakan "Flow"?
 
-Nama "Flow" (Alir) berasal dari metafora yang digunakan oleh para subjek penelitian itu sendiri. Dalam bukunya *Flow* (1990), Csikszentmihalyi menjelaskan bahwa banyak orang yang ia wawancarai memakai kata itu untuk melukiskan rasanya berada dalam performa terbaik:
+Nama "Flow" (Aliran) berasal dari metafora yang digunakan oleh para subjek penelitian itu sendiri. Dalam bukunya *Flow* (1990), Csikszentmihalyi menjelaskan bahwa banyak orang yang ia wawancarai memakai kata itu untuk melukiskan rasanya berada dalam performa terbaik:
 
 > "Rasanya seperti melayang," "Saya terbawa oleh aliran."
 

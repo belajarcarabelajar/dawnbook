@@ -36,7 +36,7 @@ Banyak orang menyalahartikan keberanian sebagai ketiadaan rasa takut atau sekada
 
 - **Bentuk Keberanian:**
 	1. **Keberanian Fisik:** Menghadapi ancaman tubuh.
-		2. **Keberanian Moral:** Berani mengatakan "tidak" pada hal yang salah, tetap teguh pada prinsip meski dikucilkan, dan berani menghadapi kebenaran yang pahit tentang diri sendiri.
+	2. **Keberanian Moral:** Berani mengatakan "tidak" pada hal yang salah, tetap teguh pada prinsip meski dikucilkan, dan berani menghadapi kebenaran yang pahit tentang diri sendiri.
 - **Pentingnya Keberanian:** Tanpa keberanian, kebajikan lainnya akan runtuh saat menghadapi tekanan. Kamu mungkin tahu apa yang benar (Kebijaksanaan), tetapi tanpa Keberanian, kamu tidak akan melakukannya.
 
 ## 4\. Menahan Diri (Temperance / Moderation - Sophrosyne)

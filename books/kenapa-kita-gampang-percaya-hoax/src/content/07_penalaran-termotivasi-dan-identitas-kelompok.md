@@ -10,7 +10,7 @@ Psikolog Ziva Kunda (1990) memperkenalkan istilah **penalaran termotivasi** (mot
 
 ### Ketika Fakta Mengancam Citra Kelompok
 
-Dan Kahan mengembangkan gagasan ini lewat konsep **kognisi pelindung-identitas** (identity-protective cognition). Banyak keyakinan sebenarnya soal keanggotaan. Menyalahi klaim kelompokmu bisa terasa seperti mengkhianati orang yang kamu hormati, jadi otak diam-diam harus memilih antara akurat atau loyal. Loyalitas sering menang, karena menolak fakta yang mengancam kelompok jarang merugikan pribadi, sedangkan mengakuinya bisa membuatmu terasing.
+Dan Kahan mengembangkan gagasan ini lewat konsep **kognisi pelindung-identitas** (identity-protective cognition). Banyak keyakinan sebenarnya soal keanggotaan. Menyalahi klaim kelompokmu bisa terasa seperti mengkhianati orang yang kamu hormati, jadi otak diam-diam harus memilih antara akurat dan loyal. Loyalitas sering menang, karena menolak fakta yang mengancam kelompok jarang merugikan pribadi, sedangkan mengakuinya bisa membuatmu terasing.
 
 Bayangkan suporter fanatik sebuah klub bola. Saat ada rekaman idolanya melakukan pelanggaran keras, ia mencari pembenaran. Mungkin sudut kameranya menipu, atau wasitnya berat sebelah. Mengakui idolanya bersalah terasa seperti mengkhianati identitasnya.
 

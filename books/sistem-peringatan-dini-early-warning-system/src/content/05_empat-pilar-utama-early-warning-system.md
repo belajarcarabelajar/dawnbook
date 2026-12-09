@@ -13,7 +13,7 @@ Jika \\( P_{\text{diseminasi}} \\) mendekati nol, maka \\( P_{\text{sukses}} \\)
 
 ### 1. Pengetahuan Risiko (*Risk Knowledge*)
 
-Pilar pertama adalah fondasi. Pengetahuan risiko menggabung *bahaya*, *kerentanan*, dan *kapasitas*. Bahaya menjelaskan karakter ancaman seperti sumber gempa atau zona banjir kala ulang 25 tahun. Kerentanan menjelaskan siapa paling terdampak, termasuk kepadatan penduduk dan kualitas bangunan. Kapasitas menjelaskan sumber daya lokal yang bisa dimobilisasi.
+Pilar pertama adalah fondasi. Pengetahuan risiko menggabungkan *bahaya*, *kerentanan*, dan *kapasitas*. Bahaya menjelaskan karakter ancaman seperti sumber gempa atau zona banjir kala ulang 25 tahun. Kerentanan menjelaskan siapa paling terdampak, termasuk kepadatan penduduk dan kualitas bangunan. Kapasitas menjelaskan sumber daya lokal yang bisa dimobilisasi.
 
 Langkah praktis:
 

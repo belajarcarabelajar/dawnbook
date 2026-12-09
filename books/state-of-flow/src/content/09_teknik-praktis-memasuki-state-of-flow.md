@@ -32,12 +32,12 @@ Sama seperti atlet profesional yang melakukan pemanasan sebelum bertanding, kamu
 1. **Menit 1-3 (Hidrasi & Nutrisi):** Minum segelas air putih.
 2. **Menit 4-6 (Klarifikasi Micro-Goal):** Tuliskan satu hasil akhir yang sangat spesifik untuk sesi ini.
 	- *Buruk:* "Mengerjakan laporan."
-		- *Baik:* "Menyelesaikan 3 paragraf bagian analisis data."
+	- *Baik:* "Menyelesaikan 3 paragraf bagian analisis data."
 3. **Menit 7-10 (Pernapasan Kotak):** Lakukan teknik *Box Breathing* untuk menenangkan sistem saraf simpatik.
 	- Tarik napas (4 detik)
-		- Tahan (4 detik)
-		- Buang napas (4 detik)
-		- Tahan (4 detik)
+	- Tahan (4 detik)
+	- Buang napas (4 detik)
+	- Tahan (4 detik)
 
 ## 3\. Teknik "Pemicu Cepat" (Rapid Triggers)
 

@@ -31,7 +31,7 @@ Smith setuju dengan Fisiokrat mengenai kebebasan pasar, tetapi ia memiliki panda
 Berbeda dengan Fisiokrat yang mengagungkan tanah, Smith berpendapat bahwa **tenaga kerja (labor)** adalah sumber sejati kekayaan bangsa. Ia memperkenalkan dua konsep:
 
 1. **Pembagian Kerja (Division of Labor)**: Dengan membagi tugas-tugas besar menjadi tugas-tugas kecil yang spesifik, produktivitas meningkat pesat.
-   - *Contoh:* Produksi jarum bentul. Satu orang mungkin hanya bisa membuat 20 jarum sehari. Namun, dengan 10 orang yang berbagi tugas (memotong kawat, meruncingkan, memasang kepala), mereka bisa memproduksi ribuan jarum.
+   - *Contoh:* Produksi jarum pentul. Satu orang mungkin hanya bisa membuat 20 jarum sehari. Namun, dengan 10 orang yang berbagi tugas (memotong kawat, meruncingkan, memasang kepala), mereka bisa memproduksi ribuan jarum.
 2. **Kepentingan Pribadi (Self-Interest)**: Smith berargumen bahwa ketika individu mengejar keuntungan mereka sendiri, mereka secara tidak sengaja membantu masyarakat secara keseluruhan.
 
 > "Bukan dari kemurahan hati tukang daging, pembuat bir, atau tukang roti kita mengharapkan makan malam kita, tetapi dari perhatian mereka terhadap kepentingan mereka sendiri." - Adam Smith

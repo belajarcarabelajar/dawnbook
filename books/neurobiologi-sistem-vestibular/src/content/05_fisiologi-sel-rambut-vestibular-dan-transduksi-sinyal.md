@@ -90,4 +90,4 @@ flowchart TD
     F --> G["7. Impuls saraf menuju sistem saraf pusat melalui Nervus VIII"]
 ```
 
-> **Poin Penting:** Hilangnya sel rambut vestibular pada mamalia dewasa bersifat permanen karena keterbatasan kapasitas regenerasi spontan. Kerusakan struktural akibat infeksi labirin, obat-obatan ototoksik (seperti aminoglikosida), atau degenerasi terkait usia (presbistasis) dapat mengakibatkan disfungsi keseimbangan kronis.
+> **Poin Penting:** Hilangnya sel rambut vestibular pada mamalia dewasa bersifat permanen karena keterbatasan kapasitas regenerasi spontan. Kerusakan struktural akibat infeksi labirin, obat-obatan ototoksik (seperti aminoglikosida), atau degenerasi terkait usia (presbiastasis) dapat mengakibatkan disfungsi keseimbangan kronis.

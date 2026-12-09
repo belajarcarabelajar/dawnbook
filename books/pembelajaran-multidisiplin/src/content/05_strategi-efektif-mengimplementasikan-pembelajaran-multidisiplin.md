@@ -90,6 +90,7 @@ Keberhasilan implementasi ini perlu diukur secara berkala. Beberapa metode evalu
 - **Umpan Balik Peserta Didik:** Melalui jajak pendapat berkala untuk memahami pengalaman mereka dalam pembelajaran multidisiplin.
 - **Penilaian Karya Nyata:** Mengukur kualitas proyek kelompok dan sejauh mana integrasi teori dari berbagai bidang berhasil diterapkan.
 - **Pemantauan Kinerja Akademik:** Menganalisis pencapaian nilai peserta didik pada program-program terintegrasi.
-- Selain itu, penyusunan rubrik khusus penting untuk menilai soft skills seperti kemampuan berkolaborasi, bernalar kritis, dan berkomunikasi efektif.
+
+Selain itu, penyusunan rubrik khusus penting untuk menilai soft skills seperti kemampuan berkolaborasi, bernalar kritis, dan berkomunikasi efektif.
 
 Melalui penerapan langkah-langkah tersebut secara konsisten, lembaga pendidikan dapat menciptakan lingkungan belajar yang mendukung kolaborasi multidisiplin. Pada akhirnya, hal ini mempersiapkan peserta didik menghadapi kompleksitas zaman dengan cara pandang yang luas serta daya adaptasi yang kuat.

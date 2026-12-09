@@ -8,7 +8,7 @@ Dalam analisis kritik sastra, tokoh pendukung memainkan peran penting dalam meng
 
 Selain tokoh utama, kehadiran tokoh pendukung dalam novel *9 Summers 10 Autumns* penting dalam membentuk kepribadian Iwan Setyawan dan mendorongnya mencapai impian. Berikut adalah analisis watak tokoh pendukung:
 
-1. **Mbak Isa (Siti Aisyah - Peran Lanjutan)**
+1. **Mbak Isa (Siti Aisyah)**
    Mbak Isa rela menunda impian akademiknya demi memberikan kesempatan kuliah bagi adik-adiknya, serta bekerja keras sebagai pengajar privat:
    
    Sambil mencari kerja, Mbak Isa mengambil beberapa kursus di Malang. Berbekal reputasi sebagai anak yang lumayan pintar, kakak yang pendiam ini lalu memberi les privat untuk anak SD dan SMP, dan tak lama kemudian ia dikenal sebagai guru les andal yang muridnya cepat bertambah (Hlm. 40).
@@ -20,7 +20,7 @@ Selain tokoh utama, kehadiran tokoh pendukung dalam novel *9 Summers 10 Autumns*
 
    Iwan dan saudara-saudaranya sering bertanya-tanya “dari mana darah seni ini mengalir?” (Hlm. 44). Mbak Inan yang mengajari adik-adiknya membaca puisi, dari intonasi sampai cara menghayati dan memasuki sebuah karya. Dari situ mereka tersentuh dan belajar menghargai keindahan lewat puisi, dan rasa sentimental pun meresap ke dalam diri mereka.
 
-   Soal kebersihan, Mbak Inan selalu bangun lebih pagi untuk menyapu halaman, menyiram tanaman, lalu menyapu dan mengepel lantai. Ia pula yang membagi tugas bersih-bersih kepada adik-adiknya, dan ia juga menciptakan teknik sendiri agar lantai semen rumah tampak lebih mengkilap (Hlm. 45).
+   Soal kebersihan, Mbak Inan selalu bangun lebih pagi untuk menyapu halaman, menyiram tanaman, lalu menyapu dan mengepel lantai. Ia pula yang membagi tugas bersih-bersih kepada adik-adiknya, dan ia juga menciptakan teknik sendiri agar lantai semen rumah tampak lebih mengilap (Hlm. 45).
 
 3. **Rini Agustina**
    Adik perempuan Iwan yang sangat terampil, rajin, dan tekun dalam membantu pekerjaan rumah tangga serta mencari nafkah:

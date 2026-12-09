@@ -27,8 +27,8 @@ Begitu masalahnya jelas, sekarang waktunya menyusun rencana.
 - **Brainstorming solusi potensial:** Pikirkan berbagai cara untuk menyelesaikan masalah. Jangan buru-buru menghakimi ide pada tahap ini.
 - **Mengevaluasi strategi:** Timbang pro dan kontra dari setiap rencana.
 	- Apakah strategi ini masuk akal?
-		- Apakah saya punya sumber daya yang dibutuhkan (seperti waktu, wawasan, atau alat bantu)?
-		- Kira-kira hambatan apa yang akan muncul?
+	- Apakah saya punya sumber daya yang dibutuhkan (seperti waktu, wawasan, atau alat bantu)?
+	- Kira-kira hambatan apa yang akan muncul?
 - **Memilih strategi terbaik:** Dari evaluasi tadi, pilih cara yang paling menjanjikan.
 - **Menetapkan tujuan yang jelas:** Indikator keberhasilannya apa? Bagaimana caranya tahu kalau solusi yang dipakai memang manjur?
 
@@ -37,9 +37,9 @@ Begitu masalahnya jelas, sekarang waktunya menyusun rencana.
 1. **Identifikasi Masalah:** Aplikasi mendadak mati (*crash*) saat pengguna menekan tombol "Simpan".
 2. **Strategi Potensial:**
 	- Mengecek *log error* pada aplikasi.
-		- Mengulang langkah yang bikin *crash* tadi, lalu memakai *debugger*.
-		- Membongkar ulang kode yang mengurus tombol "Simpan".
-		- Mencari solusi di forum internet.
+	- Mengulang langkah yang bikin *crash* tadi, lalu memakai *debugger*.
+	- Membongkar ulang kode yang mengurus tombol "Simpan".
+	- Mencari solusi di forum internet.
 3. **Memilih Strategi:** Mengecek *log error* dan menggunakan *debugger* sepertinya menjadi langkah paling cepat untuk menemukan akar penyebabnya.
 
 ## 2\. Pemantauan Proses Berpikir
@@ -52,9 +52,9 @@ Ketika sedang menerapkan suatu strategi, selalu cermati bagaimana caramu mengeks
 
 - **Tanya pada diri sendiri:**
 	- "Apakah saya paham bagian ini?"
-		- "Apakah cara ini berjalan sesuai harapan?"
-		- "Sepertinya saya sudah dekat dengan jalan keluarnya?"
-		- "Habis ini saya harus ngapain?"
+	- "Apakah cara ini berjalan sesuai harapan?"
+	- "Sepertinya saya sudah dekat dengan jalan keluarnya?"
+	- "Habis ini saya harus ngapain?"
 - **Melacak langkah-langkah:** Bisa lewat catatan di kepala atau di kertas tentang apa saja yang sudah kamu coba serta bagaimana hasilnya.
 - **Identifikasi kesulitan:** Di bagian mana kamu merasa mentok? Apa yang bikin bingung?
 
@@ -101,9 +101,9 @@ Tahap ini menguji proses berpikir tingkat tinggi.
 1. **Evaluasi Solusi:** Mereka membedah deretan data dari klik sampai angka transaksi. Pertanyaannya, apakah kampanye ini mencapai target *ROI*?
 2. **Refleksi Proses:**
 	- "Langkah kita bereksperimen dengan metode *A/B testing* di penulisan *headline* ternyata membuahkan hasil memuaskan." (Berhasil)
-		- "Sayangnya, waktu kita terbuang banyak buat ngurusin *visual* yang ternyata kurang menarik minat pasar. Harusnya riset audiens dikuatkan dari awal." (Area perbaikan)
-		- "Kita baru sadar kalau menargetkan pasar yang punya minat *X* ternyata jauh lebih ampuh ketimbang *Y*." (Pengetahuan yang diperoleh)
-		- "Buat ke depannya, porsi riset pasar bakal kita perbanyak, pangkas waktu desain grafis di awal, dan pakai pendekatan *A/B testing* lebih intens." (Transfer pengetahuan)
+	- "Sayangnya, waktu kita terbuang banyak buat ngurusin *visual* yang ternyata kurang menarik minat pasar. Harusnya riset audiens dikuatkan dari awal." (Area perbaikan)
+	- "Kita baru sadar kalau menargetkan pasar yang punya minat *X* ternyata jauh lebih ampuh ketimbang *Y*." (Pengetahuan yang diperoleh)
+	- "Buat ke depannya, porsi riset pasar bakal kita perbanyak, pangkas waktu desain grafis di awal, dan pakai pendekatan *A/B testing* lebih intens." (Transfer pengetahuan)
 
 > **Catatan Penting:** Siklus perencanaan, pemantauan, dan evaluasi ini bentuknya tidak selalu garis lurus. Kadang kamu harus mundur ke tahap rencana walau sedang di tengah pemantauan, atau malah menemukan masalah baru saat mengevaluasi solusi. Fleksibilitas inilah yang menjadi kekuatan utamanya.
 

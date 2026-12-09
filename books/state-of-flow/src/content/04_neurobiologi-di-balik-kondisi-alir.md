@@ -52,7 +52,11 @@ Dalam flow, otak bergerak dari:
 
 Kondisi flow terjadi di perbatasan antara $\text{Alpha}$ dan $\text{Theta}$.
 
-$$\text{Kondisi Ideal} = \text{Alpha-Theta Border}$$
+<div>
+$$
+\text{Kondisi Ideal} = \text{Alpha-Theta Border}
+$$
+</div>
 
 ## 4\. Mekanisme Neurobiologis pada Programmer dan Atlet
 

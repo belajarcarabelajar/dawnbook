@@ -41,7 +41,7 @@ Setelah mengetahui kelemahannya, saatnya melakukan "bedah" pada RPP Mikro kamu. 
 Sebelum tampil di depan audiens sebenarnya, lakukan *run-through* secara mandiri.
 
 - Praktikkan transisi antarlangkah pembelajaran yang telah direvisi.
-- *Evaluasi Adaptasi Perilaku: Apakah modifikasi teknik mengajar yang baru direvisi terasa lebih natural atau membutuhkan penyesuaian ritme tambahan?*
+- **Evaluasi Adaptasi Perilaku:** Apakah modifikasi teknik mengajar yang baru direvisi terasa lebih natural atau membutuhkan penyesuaian ritme tambahan?
 
 ### 4. Pelaksanaan Re-teaching
 

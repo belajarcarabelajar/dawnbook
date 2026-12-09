@@ -21,7 +21,7 @@ Pernahkah kamu memperhatikan bahwa taman umum sering kali lebih cepat rusak atau
 
    $$\text{Motivasi} \propto \text{Hasil Produk} - \text{Pajak/Penyitaan}$$
 
-Dalam Laissez-faire, karena intervensi pemerintah seperti pajak atau regulasi sangat minimal, sisa nilai yang diterima individu menjadi maksimal.
+   Dalam Laissez-faire, karena intervensi pemerintah seperti pajak atau regulasi sangat minimal, sisa nilai yang diterima individu menjadi maksimal.
 
 2. **Akumulasi Modal:** Tanpa hak milik, tidak ada alasan untuk menabung atau berinvestasi. Investasi adalah fondasi pertumbuhan ekonomi jangka panjang.
 3. **Tanggung Jawab:** Hak milik memaksa individu menanggung risiko. Jika kamu merusak alat produksi milikmu sendiri, kamu sendiri yang rugi. Hal ini menciptakan efisiensi secara alami.

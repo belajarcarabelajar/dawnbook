@@ -66,7 +66,7 @@ Otak adalah organ yang paling lapar energi, menghabiskan sekitar 20% dari total 
 	- DHA membantu menjaga fleksibilitas membran sinapsis sehingga neurotransmiter dapat diterima dengan lebih efisien.
 2. **Polifenol (Antioksidan):**
 	- Ditemukan dalam blueberry, cokelat hitam, dan teh hijau.
-		- Membantu melindungi neuron dari stres oksidatif dan diduga meningkatkan level BDNF.
+	- Membantu melindungi neuron dari stres oksidatif dan diduga meningkatkan level BDNF.
 3. **Indeks Glikemik Rendah:**
 	- Otak membutuhkan suplai glukosa yang stabil. Lonjakan gula darah yang drastis (dari makanan manis) diikuti dengan penurunan tajam dapat menyebabkan kabut otak (*brain fog*) dan mengganggu fokus.
 

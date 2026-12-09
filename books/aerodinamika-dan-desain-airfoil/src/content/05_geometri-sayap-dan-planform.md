@@ -52,7 +52,7 @@ Setiap variasi geometri planform menawarkan perpaduan kompromi antara efisiensi 
 
 Planform persegi panjang memiliki kord konstan dari pangkal hingga ujung ($\lambda = 1.0$). Desain ini lazim diterapkan pada pesawat latih dasar seperti Piper PA-28 Cherokee.
 
-- **Keunggulan:** Proses pabrikasi sangat sederhana dan berbiaya rendah karena semua rusuk sayap (*ribs*) memiliki dimensi identik. Dari perspektif keselamatan, separasi aliran awal (*stall*) cenderung bermula di pangkal sayap (*root*), sehingga permukaan kendali *aileron* di dekat ujung sayap tetap efektif mempertahankan kontrol guling.
+- **Keunggulan:** Proses fabrikasi sangat sederhana dan berbiaya rendah karena semua rusuk sayap (*ribs*) memiliki dimensi identik. Dari perspektif keselamatan, separasi aliran awal (*stall*) cenderung bermula di pangkal sayap (*root*), sehingga permukaan kendali *aileron* di dekat ujung sayap tetap efektif mempertahankan kontrol guling.
 - **Kekurangan:** Menghasilkan konsentrasi sirkulasi berlebih di ujung sayap yang memicu *induced drag* relatif besar, sehingga kurang efisien untuk penerbangan jelajah jarak jauh.
 
 #### B. Elliptical Planform (Sayap Elips)

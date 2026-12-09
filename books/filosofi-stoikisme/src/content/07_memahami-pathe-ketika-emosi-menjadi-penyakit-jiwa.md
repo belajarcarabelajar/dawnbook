@@ -92,8 +92,8 @@ flowchart TD
 - **Reaksi Impulsif (Pathe):** Merasa dipermalukan (Distress), lalu muncul keinginan untuk membalas atau mengundurkan diri secara impulsif (Lust for revenge/escape).
 - **Penerapan Stoik:**
 	1. **Identifikasi:** "Saya merasa panas di dada. Ini adalah kesan bahwa saya dihina."
-		2. **Uji Persetujuan:** "Apakah kata-katanya merusak karakter saya? Tidak, kecuali saya membalas dengan kata-kata kasar juga. Apakah saya bisa mengendalikan mulutnya? Tidak."
-		3. **Transformasi:** Ubah fokus dari "Saya dihina" menjadi "Ada informasi tentang pekerjaan saya yang bisa diperbaiki, meskipun cara penyampaiannya tidak ideal."
+	2. **Uji Persetujuan:** "Apakah kata-katanya merusak karakter saya? Tidak, kecuali saya membalas dengan kata-kata kasar juga. Apakah saya bisa mengendalikan mulutnya? Tidak."
+	3. **Transformasi:** Ubah fokus dari "Saya dihina" menjadi "Ada informasi tentang pekerjaan saya yang bisa diperbaiki, meskipun cara penyampaiannya tidak ideal."
 
 ## Mendidik Perasaan
 

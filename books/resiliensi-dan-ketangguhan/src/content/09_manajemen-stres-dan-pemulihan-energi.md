@@ -63,7 +63,7 @@ Mindfulness adalah **kesadaran penuh tanpa penghakiman.** Kamu tidak perlu duduk
 
 ### 5. Deadline Proyek Besar
 
-***Deadline* Proyek Besar di Kantor** Seorang manajer proyek menghadapi *deadline* dalam 48 jam ke depan. Tingkat stresnya berada pada puncaknya.
+Seorang manajer proyek menghadapi *deadline* dalam 48 jam ke depan. Tingkat stresnya berada pada puncaknya.
 
 - **Pendekatan Kurang Tepat:** Bekerja 18 jam nonstop, mengonsumsi 5 cangkir kopi, dan tidur hanya 3 jam. Akibatnya, terjadi kesalahan fatal di jam-jam terakhir karena kelelahan kognitif.
 - **Pendekatan Resilien (Strategi Pemulihan Energi):**

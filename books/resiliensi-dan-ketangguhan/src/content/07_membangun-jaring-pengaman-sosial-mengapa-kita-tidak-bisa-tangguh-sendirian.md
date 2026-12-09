@@ -22,7 +22,9 @@ Dalam konteks resiliensi, komunitas merupakan sistem pendukung yang memberikan r
 
 Ada kekuatan unik yang muncul ketika kita berbicara dengan seseorang yang pernah "berada di posisi kita." Inilah inti dari dukungan teman sebaya.
 
-**Kekuatan "Aku Juga Begitu"** Ketika kamu menghadapi krisis, mendengar kata-kata "Aku mengerti apa yang kamu rasakan karena aku pernah mengalaminya" memiliki efek penyembuhan yang lebih besar daripada sekadar nasihat teoretis. Ini disebut dengan **Validasi Pengalaman**.
+**Kekuatan "Aku Juga Begitu"**
+
+Ketika kamu menghadapi krisis, mendengar kata-kata "Aku mengerti apa yang kamu rasakan karena aku pernah mengalaminya" memiliki efek penyembuhan yang lebih besar daripada sekadar nasihat teoretis. Ini disebut dengan **Validasi Pengalaman**.
 
 - **Menghilangkan Stigma:** Melihat teman sebaya berhasil melewati tantangan yang sama mengurangi rasa malu atau merasa "cacat."
 - **Transfer Strategi Koping:** Teman sebaya dapat memberikan tips praktis yang sudah teruji di lapangan (real-world hacks) untuk bertahan hidup.
@@ -60,7 +62,9 @@ Keterangan:
 
 Jaring pengaman perlu dirajut saat kamu masih berdiri tegak di atas tali. Begitu kamu terjatuh, sudah terlambat untuk membuatnya.
 
-**Krisis Karier** Budi kehilangan pekerjaannya secara tiba-tiba karena perampingan perusahaan.
+**Krisis Karier**
+
+Budi kehilangan pekerjaannya secara tiba-tiba karena perampingan perusahaan.
 
 - **Tanpa Jaring Pengaman:** Budi mengisolasi diri, merasa malu, dan depresi karena merasa sendirian menghadapi masalah finansial.
 - **Dengan Jaring Pengaman:** Budi menghubungi grup alumni (komunitas), berbicara dengan sahabat yang juga pernah di-PHK (dukungan sebaya), dan mendapatkan dukungan emosional dari keluarga (hubungan sehat). Dia mendapatkan info lowongan kerja dalam seminggu dan dukungan mental untuk tetap percaya diri.

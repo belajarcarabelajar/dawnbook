@@ -36,7 +36,7 @@ Dalam persidangan kasus pencurian kecil, Jaksa Penuntut Umum secara konsisten me
 
 ### 4. Eufemisme dan Kontrol Total di Penjara
 
-Di balik lembaga pemasyarakatan, bahasa berfungsi mendisiplinkan dan menormalisasi pembatasan kebebasan. Di Indonesia, terdapat transisi linguistik dalam penggunaan istilah yang mencerminkan pergeseran wacana ideologis.
+Di dalam lembaga pemasyarakatan, bahasa berfungsi mendisiplinkan dan menormalisasi pembatasan kebebasan. Di Indonesia, terdapat transisi linguistik dalam penggunaan istilah yang mencerminkan pergeseran wacana ideologis.
 
 #### Transformasi Wacana dari "Penjara" ke "Lembaga Pemasyarakatan"
 

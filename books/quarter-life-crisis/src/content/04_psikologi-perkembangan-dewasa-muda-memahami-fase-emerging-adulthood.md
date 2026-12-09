@@ -77,7 +77,7 @@ Kamu memiliki tiga tawaran pekerjaan atau pilihan hidup, dan kamu merasa lumpuh 
 1. **Sadarilah Keterbatasan PFC**: Terima bahwa otakmu memang sedang didesain untuk merasa waspada terhadap risiko. Jangan membenci diri sendiri karena merasa cemas.
 2. **Gunakan Teknik 'Micro-Decisions'**: Karena otak sulit memproses ketidakpastian jangka panjang, pecahlah keputusan besar menjadi langkah-langkah kecil 24 jam.
 	- *Hari ini: Hanya riset tentang perusahaan A.*
-		- *Besok: Hanya berbicara dengan satu teman yang bekerja di sana.*
+	- *Besok: Hanya berbicara dengan satu teman yang bekerja di sana.*
 3. **Self-Compassion**: Gunakan dialog internal yang mendukung. Mengatakan "Saya sedang berproses" cenderung lebih menenangkan dibandingkan mengatakan "Saya payah karena tidak tahu harus berbuat apa."
 
 ### Memutuskan Saat Emosi Sedang Tinggi

@@ -25,7 +25,7 @@ Di lapangan hijau, geopolitik sepak bola bekerja dengan cara serupa:
 - Stadion mewakili wilayah kedaulatan tempat perebutan pengaruh terjadi.
 - Bola menjadi analogi bagi pengaruh atau opini publik yang diperebutkan.
 - Para pemain di lapangan bertindak layaknya utusan diplomatik negara.
-- **Kemenangan** melambangkan superioritas sistem suatu negara dalam mencetak prestasi terbaik, jauh melampaui gengsi fisik dari trofi juara itu sendiri.
+- Kemenangan melambangkan superioritas sistem suatu negara dalam mencetak prestasi terbaik, jauh melampaui gengsi fisik dari trofi juara itu sendiri.
 
 Ketika sebuah negara berhasil terpilih sebagai tuan rumah, status itu membuka pintu masuk bagi investasi asing, pariwisata, dan pengakuan politik di tingkat global, di samping stadion-stadion baru yang ia dirikan.
 

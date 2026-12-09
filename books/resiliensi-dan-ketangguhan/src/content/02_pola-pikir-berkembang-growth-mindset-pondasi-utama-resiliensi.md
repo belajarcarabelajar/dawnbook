@@ -8,7 +8,7 @@ Dalam perjalanan membangun resiliensi, **Pola Pikir Berkembang (Growth Mindset)*
 
 Konsep ini dipopulerkan oleh psikolog Stanford, **Carol Dweck**. Secara sederhana, *Growth Mindset* adalah keyakinan bahwa kemampuan dasarmu dapat dikembangkan melalui dedikasi, kerja keras, dan strategi yang tepat.
 
-**Otot vs. Patung Batu** Bayangkan kemampuanmu sebagai sebuah **otot**. Semakin sering dilatih dengan beban yang tepat, ia akan semakin kuat dan besar. Sebaliknya, orang dengan *Fixed Mindset* (Pola Pikir Tetap) melihat kemampuan mereka seperti **patung batu**. Sekali dipahat, bentuknya tidak akan pernah berubah. Jika patung itu retak (gagal), maka ia dianggap rusak selamanya.
+**Otot vs. Patung Batu:** Bayangkan kemampuanmu sebagai sebuah **otot**. Semakin sering dilatih dengan beban yang tepat, ia akan semakin kuat dan besar. Sebaliknya, orang dengan *Fixed Mindset* (Pola Pikir Tetap) melihat kemampuan mereka seperti **patung batu**. Sekali dipahat, bentuknya tidak akan pernah berubah. Jika patung itu retak (gagal), maka ia dianggap rusak selamanya.
 
 > **Intisari:** Dalam pola pikir berkembang, tantangan mengundang kita untuk terus bertumbuh. Identitas diri kita tidak ikut dipertaruhkan di sana.
 
@@ -90,4 +90,4 @@ Cobalah isi latihan singkat ini untuk melatih otot *Growth Mindset* kamu:
 3. Apa satu kualitas karakter yang terasah karena kejadian tersebut?
 4. Jika kejadian itu terulang kembali, strategi berbeda apa yang akan kamu terapkan?
 
-> **Pesan Penting:** Pola pikir berkembang menekankan bahwa kita tidak pernah tahu seberapa jauh seseorang bisa melangkah jika mereka tekun dan terus belajar. Itu belum menjamin semua orang bisa menjadi Einstein atau Mozart. Perlakukan kegagalan sebagai data berharga yang mengarahkan kita ke jalan yang lebih baik.
+> **Pesan Penting:** Pola pikir berkembang menekankan bahwa kita tidak pernah tahu seberapa jauh seseorang bisa melangkah jika mereka tekun dan terus belajar. Itu tidak berarti semua orang pasti bisa menjadi Einstein atau Mozart. Perlakukan kegagalan sebagai data berharga yang mengarahkan kita ke jalan yang lebih baik.

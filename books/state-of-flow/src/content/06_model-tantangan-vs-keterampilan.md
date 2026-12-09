@@ -17,7 +17,11 @@ Di sepanjang garis diagonal tempat tantangan dan keterampilan seimbang, terdapat
 
 Secara matematis, kondisi *Flow* dapat digambarkan sebagai fungsi ketika tantangan selaras dengan kemampuan:
 
-$$\text{Flow} \approx \text{Tantangan} = \text{Keterampilan}$$
+<div>
+$$
+\text{Flow} \approx \text{Tantangan} = \text{Keterampilan}
+$$
+</div>
 
 > **Insight Utama:** *Flow* berubah seiring kemampuanmu. Jika keterampilan kamu meningkat, tantangan yang sama akan menjadi membosankan. Agar bertahan dalam *Flow*, kamu harus mencari tantangan yang lebih tinggi. Ini adalah mekanisme alami pertumbuhan manusia.
 

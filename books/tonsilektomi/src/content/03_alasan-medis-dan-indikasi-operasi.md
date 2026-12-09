@@ -14,9 +14,9 @@ Alasan paling umum untuk tindakan tonsilektomi adalah infeksi yang terjadi terus
 
 Dunia medis menggunakan standar bernama **Kriteria Paradise** untuk menentukan kelayakan operasi berdasarkan frekuensi infeksi. Pembedahan biasanya dipertimbangkan jika pasien mengalami kondisi berikut:
 
-- Terjadi minimal $\ge 7$ episode infeksi dalam kurun waktu satu tahun terakhir.
-- Setidaknya $\ge 5$ episode per tahun selama dua tahun berturut-turut.
-- Minimal $\ge 3$ episode per tahun selama tiga tahun berturut-turut.
+- Terjadi $\ge 7$ episode infeksi dalam kurun waktu satu tahun terakhir.
+- $\ge 5$ episode per tahun selama dua tahun berturut-turut.
+- $\ge 3$ episode per tahun selama tiga tahun berturut-turut.
 
 **Catatan Klinis:** Setiap episode infeksi di atas harus disertai dengan minimal salah satu gejala klinis berikut:
 
@@ -34,10 +34,10 @@ Sebagai pertimbangan praktis, jika anak terpaksa absen sekolah hingga 20 hari da
 Dokter biasanya menilai ukuran pembesaran ini menggunakan standar **Skala Brodsky** mulai dari $0$ hingga $+4$:
 
 - **Grade 0:** Posisi amandel sepenuhnya tersembunyi di dalam kantung atau fossa tonsil.
-- **Grade +1:** Pembesaran amandel yang mengisi kurang dari $<25\text{\%}$ ruang tenggorokan.
+- **Grade +1:** Pembesaran amandel yang mengisi $<25\text{\%}$ ruang tenggorokan.
 - **Grade +2:** Amandel membengkak dan menempati sekitar $25\text{\%}$ hingga $50\text{\%}$ rongga tenggorokan.
 - **Grade +3:** Ukuran amandel menutupi sebagian besar jalan napas, berkisar antara $50\text{\%}$ sampai $75\text{\%}$.
-- **Grade +4:** Penyumbatan parah dengan amandel mengisi lebih dari $>75\text{\%}$ ruang tenggorokan. Kondisi ini sering dijuluki *"Kissing Tonsils"* karena amandel kiri dan kanan saling menempel.
+- **Grade +4:** Penyumbatan parah dengan amandel mengisi $>75\text{\%}$ ruang tenggorokan. Kondisi ini sering dijuluki *"Kissing Tonsils"* karena amandel kiri dan kanan saling menempel.
 
 ### Dampak Hipertrofi
 

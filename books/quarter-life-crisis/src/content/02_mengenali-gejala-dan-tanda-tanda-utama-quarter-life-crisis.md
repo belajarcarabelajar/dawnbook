@@ -50,7 +50,7 @@ Salah satu paradoks QLC adalah merasa kesepian di tengah dunia yang serba terhub
 
 ### Maya Sang Akuntan yang Merasa Tertinggal
 
-**Kisah Maya (26 tahun)** Maya adalah seorang akuntan di perusahaan ternama. Secara objektif, hidupnya sukses. Namun, setiap hari Minggu sore, Maya merasakan sesak di dada (kecemasan). Ia merasa terjebak dalam angka-angka yang menurutnya tidak membantu siapa pun (hilangnya motivasi).
+**Kisah Maya (26 tahun):** Maya adalah seorang akuntan di perusahaan ternama. Secara objektif, hidupnya sukses. Namun, setiap hari Minggu sore, Maya merasakan sesak di dada (kecemasan). Ia merasa terjebak dalam angka-angka yang menurutnya tidak membantu siapa pun (hilangnya motivasi).
 
 Lama-kelamaan, Maya mulai mematikan notifikasi WhatsApp dan jarang berkumpul dengan teman-teman SMA-nya karena ia merasa "tertinggal" dibandingkan temannya yang sudah memulai bisnis sendiri (isolasi sosial). Semua itu gejala klasik *Quarter-Life Crisis*. Maya tidak malas.
 

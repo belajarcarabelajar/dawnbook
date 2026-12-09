@@ -75,7 +75,7 @@ Kita cenderung menilai kesalahan diri sendiri berdasarkan **situasi**, tetapi me
 | --- | --- | --- |
 | **Investasi** | *Sunk Cost Fallacy* | Terus menahan saham yang anjlok karena merasa "sudah rugi banyak". |
 | **Kesehatan** | *Availability Heuristic* | Takut berlebihan pada penyakit langka yang viral, tetapi mengabaikan risiko penyakit jantung yang jauh lebih umum. |
-| **Teknologi** | *Overconfidence Bias* | Gagal meluncurkan produk karena merasa paling tahu kebutuhan pengguna tanpa riset. |
+| **Teknologi** | *Overconfidence Bias* | Meluncurkan produk yang gagal di pasar karena merasa paling tahu kebutuhan pengguna tanpa riset. |
 
 ## Rapat Direksi yang Bias
 

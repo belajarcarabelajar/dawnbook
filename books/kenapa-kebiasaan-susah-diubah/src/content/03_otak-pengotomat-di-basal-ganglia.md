@@ -12,7 +12,7 @@ Kata "terkompilasi" mungkin terdengar asing, tapi idenya sederhana. Bayangkan ka
 
 > Ibarat otak itu seorang programmer yang rajin menyimpan macro. Semua urutan tombol yang kamu ketik berulang-ulang ia rekam, lalu ia gantungkan pada satu tombol pintas. Setelah itu, cukup satu tekan, dan seluruh rangkaian berjalan sendiri. Kamu sudah tidak perlu ingat isi urutannya, yang kamu perlukan hanya tombol pintasnya.
 
-Begitu pula dengan kebiasaanmu, seperti menyeduh kopi pagi, menyambung sabuk pengaman, atau membuka aplikasi pesan begitu ponsel menyala. Semua itu adalah chunk, paket aksi yang sudah jadi dan tersimpan di gudang basal ganglia, menunggu momen yang tepat untuk dipanggil.
+Begitu pula dengan kebiasaanmu, seperti menyeduh kopi pagi, memasang sabuk pengaman, atau membuka aplikasi pesan begitu ponsel menyala. Semua itu adalah chunk, paket aksi yang sudah jadi dan tersimpan di gudang basal ganglia, menunggu momen yang tepat untuk dipanggil.
 
 ### Kebiasaan berjalan tanpa menunggu sistem sadar
 

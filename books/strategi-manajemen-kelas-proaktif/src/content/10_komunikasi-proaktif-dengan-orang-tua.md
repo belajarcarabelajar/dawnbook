@@ -50,7 +50,7 @@ Salah satu tantangan manajemen kelas adalah ketika siswa memiliki "dua kepribadi
 Pilihlah media yang paling aksesibel bagi wali murid, tetapi tetap menjaga batasan profesional guru.
 
 - **Pesan Instan (WhatsApp/Telegram):** Efektif untuk informasi cepat, namun berisiko mengganggu waktu pribadi. Gunakan fitur *broadcast* atau grup satu arah untuk pengumuman umum.
-- **Aplikasi Manajemen Kelas (ClassDojo, Google Classroom):** Visual (melalui foto/video kegiatan).
+- **Aplikasi Manajemen Kelas (ClassDojo, Google Classroom):** Bersifat visual (melalui foto/video kegiatan).
 - **Panggilan Telepon "Sapaan Hangat":** Luangkan waktu 5 menit setiap sore untuk menelepon dua orang tua siswa (secara bergiliran) hanya untuk menanyakan kabar dan memuji satu hal positif dari anak mereka.
 
 *Jika kamu memiliki 30 siswa, dan kamu menelepon 2 orang tua setiap hari, dalam 15 hari semua orang tua telah mendapatkan sapaan positif dari kamu. Apa dampaknya bagi iklim kelas kamu?*
@@ -88,4 +88,4 @@ Bagaimana cara memulai sistem ini tanpa merasa kewalahan? Berikut adalah langkah
 
 Setiap laporan dalam komunikasi proaktif ikut membangun **kemitraan strategis** dengan orang tua. Ketika orang tua merasa dihargai dan dilibatkan dalam aspek-aspek positif, mereka akan menjadi pendukung kamu dalam menegakkan disiplin dan motivasi belajar siswa.
 
-> *Ingatlah, tugas guru berlanjut setelah mengajar siswa dan menjangkau orang-orang di sekitarnya, terutama orang tuanya.*
+> *Ingatlah, tugas guru berlanjut setelah mengajar siswa, yaitu dengan menjangkau orang-orang di sekitarnya, terutama orang tuanya.*

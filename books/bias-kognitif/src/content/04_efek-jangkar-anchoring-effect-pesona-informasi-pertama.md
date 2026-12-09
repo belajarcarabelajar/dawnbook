@@ -56,7 +56,7 @@ Secara matematis, hasil keduanya sama, yaitu $40.320$. Namun, karena waktu terba
 - **Kelompok A** (dimulai dengan angka kecil) memberikan estimasi median **512**.
 - **Kelompok B** (dimulai dengan angka besar) memberikan estimasi median **2.250**.
 
-*\*Bagaimana urutan informasi yang kamu terima di pagi hari (misalnya berita buruk vs berita baik) dapat menjangkarkan suasana hati kamu sepanjang sisa hari tersebut?\**
+*Bagaimana urutan informasi yang kamu terima di pagi hari (misalnya berita buruk vs berita baik) dapat menjangkarkan suasana hati kamu sepanjang sisa hari tersebut?*
 
 ## Jangkar di Menu Restoran, Negosiasi Gaji, dan Toko Grosir
 
@@ -93,6 +93,6 @@ Meskipun sulit untuk sepenuhnya menghilangkan bias ini (karena terjadi di bawah 
 - **Lakukan Riset Independen:** Sebelum masuk ke dalam situasi negosiasi atau pembelian, kumpulkan data dari berbagai sumber agar kamu memiliki jangkar internal yang kuat berdasarkan fakta.
 - **Tetapkan Angka Ideal dan Batas Berhenti:** Tentukan angka yang kamu inginkan *sebelum* mendengar penawaran dari pihak lain.
 - **Gunakan Strategi "Counter-Anchoring":** Jika pihak lawan memberikan angka yang ekstrem, jangan merespons dengan angka yang dekat dengan itu. Alihkan pembicaraan atau minta mereka menjustifikasi angka tersebut sebelum kamu memberikan tawaran balik yang didasarkan pada riset kamu.
-- **Berpikir dalam Rentang:** Alih-alih satu angka pasti, pikirkan dalam rentang nilai (misalnya "Gaji untuk posisi ini biasanya antara $X$ sampai $Y$ ").
+- **Berpikir dalam Rentang:** Alih-alih satu angka pasti, pikirkan dalam rentang nilai (misalnya "Gaji untuk posisi ini biasanya antara $X$ sampai $Y$").
 
 **Pesan Penting:** Kesadaran adalah langkah pertama. Saat kamu melihat sebuah angka di label harga atau dalam diskusi, tanyakan pada diri sendiri, *"Apakah saya menyukai angka ini karena memang bernilai demikian, atau hanya karena ini adalah angka pertama yang saya lihat?"*

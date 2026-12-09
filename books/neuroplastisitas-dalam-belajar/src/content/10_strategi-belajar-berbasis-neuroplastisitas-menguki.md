@@ -26,10 +26,10 @@ Ada tiga cara sederhana untuk melakukannya.
 **Spaced Repetition** (Pengulangan Berjarak) adalah teknik mendistribusikan sesi belajar dalam interval waktu yang meningkat.
 
 - **Mekanisme Neuroplastisitas:** Otak kita secara biologis dirancang untuk melupakan informasi yang tidak dianggap vital. Dengan meninjau kembali materi tepat saat kamu hampir melupakannya, kamu memaksa otak untuk melakukan konsolidasi ulang memori secara lebih mendalam; salah satu mekanisme yang diduga terlibat adalah **Long-Term Potentiation (LTP)**.
-- **Rumus Matematika Kurva Melupakan:** Salah satu model eksponensial untuk kurva melupakan adalah $R = e^{-\frac{t}{S}}$ Dengan:
+- **Rumus Matematika Kurva Melupakan:** Salah satu model eksponensial untuk kurva melupakan adalah $R = e^{-\frac{t}{S}}$, dengan:
 	- $R$ adalah retensi (seberapa banyak kita ingat).
-		- $S$ adalah kekuatan memori (stabilitas).
-		- $t$ adalah waktu yang telah berlalu.
+	- $S$ adalah kekuatan memori (stabilitas).
+	- $t$ adalah waktu yang telah berlalu.
 
 **Contoh Jadwal Pengulangan:**
 

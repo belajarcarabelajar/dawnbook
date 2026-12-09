@@ -31,8 +31,8 @@ Media pembelajaran dalam *microteaching* harus dipilih berdasarkan prinsip **efi
 2. **Keterbacaan:** Jika menggunakan media visual, pastikan teks dapat dibaca dari sudut paling belakang ruangan.
 3. **Multisensori:** Gunakan kombinasi media untuk mengakomodasi gaya belajar:
 	- **Visual:** Slide, poster, atau gambar.
-		- **Auditori:** Rekaman suara atau penjelasan lisan yang jelas.
-		- **Kinestetik:** Alat peraga yang bisa disentuh atau dipindahkan oleh siswa.
+	- **Auditori:** Rekaman suara atau penjelasan lisan yang jelas.
+	- **Kinestetik:** Alat peraga yang bisa disentuh atau dipindahkan oleh siswa.
 
 #### Contoh Penggunaan Media
 

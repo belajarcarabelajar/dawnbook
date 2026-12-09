@@ -21,7 +21,9 @@ Hubungan uang dan kebahagiaan kira-kira berbentuk logaritmik. Artinya, tiap rupi
 Kalau kamu suka bahasa matematika, seluruh cerita di atas bisa dipadatkan menjadi satu baris:
 
 <div>
-$$ K = a + b \ln(P) $$
+$$
+K = a + b \ln(P)
+$$
 </div>
 
 Cara membacanya dengan bahasa awam begini. K adalah tingkat kesejahteraan seseorang, sedangkan P adalah pendapatannya. Huruf a adalah titik tolak, semacam kesejahteraan dasar sebelum uang bekerja. Huruf b bernilai positif, tanda garisnya selalu menanjak, sehingga pendapatan yang lebih tinggi tidak pernah berarti kesejahteraan yang lebih rendah. Sementara ln adalah logaritma, cara matematika menangkap pola bahwa yang dihitung adalah kelipatan pendapatan. Berkat kelengkungan logaritma itulah langkah kenaikan makin kecil di level pendapatan tinggi, tapi tidak pernah benar-benar berhenti.

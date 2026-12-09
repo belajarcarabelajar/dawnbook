@@ -19,7 +19,7 @@ Sisihkan waktu mingguan atau bulanan untuk mendokumentasikan pengalaman kamu. Ka
 Evaluasi secara teratur apakah kamu masih melakukan aktivitas yang dicintai. Periksa juga apakah keahlian yang kamu miliki sudah berkembang. Tinjau kembali lingkungan sekitar untuk melihat apakah ada kebutuhan baru dari masyarakat, dan pastikan aktivitas yang menghasilkan uang masih relevan dengan pilar Ikigai lainnya.
 
 **Lingkaran Umpan Balik**
-Berbicaralah dengan orang-orang terdekat atau mentor yang bisa dipercaya. Mintalah masukan mengenai bagaimana mereka melihat pertumbuhan atau perubahan dalam diri kamu. Perspektif dari luar sering kali memperkaya pemahaman yang sulit dilihat dari sudut pandang sendiri.
+Berbicaralah dengan orang-orang terdekat atau mentor yang bisa dipercaya. Mintalah masukan mengenai bagaimana mereka melihat pertumbuhan atau perubahan dalam diri kamu. Perspektif dari luar sering kali memperkaya pemahaman tentang hal-hal yang sulit dilihat dari sudut pandang sendiri.
 
 **Praktik Mindfulness**
 Terapkan mindfulness untuk menjaga pikiran dan perasaan agar tetap terhubung dengan momen saat ini. Meditasi dapat membantumu melihat arah kehidupan dengan lebih jelas.
