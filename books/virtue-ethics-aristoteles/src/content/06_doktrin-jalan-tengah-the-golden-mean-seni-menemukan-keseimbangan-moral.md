@@ -58,7 +58,7 @@ Mencari jalan tengah membutuhkan penggunaan akal sehat dan pemahaman konteks. De
 
 Apakah semua tindakan memiliki jalan tengah? **Tidak.**
 
-Aristoteles menegaskan bahwa ada beberapa tindakan yang pada dasarnya sudah buruk secara intrinsik, sehingga tidak ada cara untuk melakukannya dengan takaran yang pas. Contohnya adalah pembunuhan, perzinaan, pencurian, dan iri hati.
+Aristoteles menegaskan bahwa ada beberapa tindakan yang pada dasarnya sudah buruk secara intrinsik, sehingga tidak ada cara untuk melakukannya dengan takaran yang pas. Contohnya adalah tindakan seperti pembunuhan, perzinaan, dan pencurian, serta perasaan seperti iri hati.
 
 Tidak ada konsep mencuri dalam jumlah yang pas atau membunuh dengan takaran yang bijak. Tindakan-tindakan semacam ini sejak awal sudah merupakan sebuah ekstrem yang salah.
 

@@ -45,7 +45,7 @@ Aristoteles menyamakan pembentukan karakter dengan proses menguasai keahlian tek
 | Keahlian | Cara Mempelajarinya |
 | --- | --- |
 | **Membangun Rumah** | Membangun struktur secara nyata di lapangan. |
-| **Bermain Harpa** | Memainkan instrumen tersebut terus-menerus. |
+| **Bermain Lira** | Memainkan instrumen tersebut terus-menerus. |
 | **Menjadi Adil** | Melakukan tindakan-tindakan adil kepada orang lain. |
 | **Menjadi Berani** | Membiasakan diri menghadapi hal-hal yang menakutkan. |
 
