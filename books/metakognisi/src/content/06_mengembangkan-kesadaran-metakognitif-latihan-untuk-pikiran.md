@@ -20,20 +20,20 @@ Jurnal belajar adalah alat sederhana untuk melacak progres belajar dan emosi kam
 
 - **Sebelum Belajar:**
 	- Apa targetku untuk sesi belajar ini?
-		- Strategi apa yang mau aku pakai? Kenapa pilih strategi ini?
-		- Apa yang udah aku tahu soal topik ini? Apa yang aku harap bisa aku pelajari?
-		- Gimana perasaanku menghadapi tugas ini? Ada rasa cemas atau malah semangat?
+	- Strategi apa yang mau aku pakai? Kenapa pilih strategi ini?
+	- Apa yang udah aku tahu soal topik ini? Apa yang aku harap bisa aku pelajari?
+	- Gimana perasaanku menghadapi tugas ini? Ada rasa cemas atau malah semangat?
 - **Selama Belajar (opsional, kalau kamu merasa perlu):**
 	- Apa strategi ini berhasil? Kalau nggak, kenapa ya?
-		- Ada kesulitan tertentu? Gimana cara aku mengatasinya tadi?
-		- Perlukah aku ganti pendekatan sekarang juga?
+	- Ada kesulitan tertentu? Gimana cara aku mengatasinya tadi?
+	- Perlukah aku ganti pendekatan sekarang juga?
 - **Setelah Belajar:**
 	- Hari ini aku belajar apa saja? Targetku tercapai nggak?
-		- Strategi mana yang paling efektif (atau yang malah bikin repot)? Kenapa?
-		- Bagian mana yang masih bikin bingung atau belum terlalu aku pahami?
-		- Gimana perasaanku sehabis sesi belajar ini?
-		- Besok-besok aku harus ngapain biar lebih baik?
-		- Gimana aku bisa pakai pengetahuan ini nantinya?
+	- Strategi mana yang paling efektif (atau yang malah bikin repot)? Kenapa?
+	- Bagian mana yang masih bikin bingung atau belum terlalu aku pahami?
+	- Gimana perasaanku sehabis sesi belajar ini?
+	- Besok-besok aku harus ngapain biar lebih baik?
+	- Gimana aku bisa pakai pengetahuan ini nantinya?
 
 **Manfaat Jurnal Belajar:**
 
@@ -52,19 +52,19 @@ Refleksi pasca-tugas itu intinya mengevaluasi lagi apa yang baru saja kamu pelaj
 1. **Deskripsikan Tugas dan Hasilnya:** Tuliskan singkat tugas yang baru saja selesai dan apa hasilnya (misalnya nilai ujian, atau sekadar berhasil paham materi).
 2. **Analisis Proses:**
 	- Cara apa yang kamu pakai buat menyelesaikan tugas ini?
-		- Mana yang berjalan lancar? Kenapa?
-		- Mana yang macet? Kenapa?
-		- Gimana kamu mengatur waktu dan tenaga?
-		- Ada hambatan? Gimana kamu menyelesaikannya?
-		- Emosi atau suasana hati kamu saat itu ngaruh nggak ke hasilnya?
+	- Mana yang berjalan lancar? Kenapa?
+	- Mana yang macet? Kenapa?
+	- Gimana kamu mengatur waktu dan tenaga?
+	- Ada hambatan? Gimana kamu menyelesaikannya?
+	- Emosi atau suasana hati kamu saat itu ngaruh nggak ke hasilnya?
 3. **Identifikasi Pembelajaran:**
 	- Dari segi materi, apa yang didapat?
-		- Terus, apa yang kamu pelajari soal cara belajarmu sendiri?
-		- Ada trik baru yang kepikiran, atau mungkin cara lama yang ternyata harus diperbaiki?
+	- Terus, apa yang kamu pelajari soal cara belajarmu sendiri?
+	- Ada trik baru yang kepikiran, atau mungkin cara lama yang ternyata harus diperbaiki?
 4. **Rencanakan Perbaikan:**
 	- Kalau nanti dapat tugas yang mirip, apa yang bakal kamu lakukan dengan cara beda?
-		- Strategi apa yang bakal kamu pertahankan?
-		- Tindakan nyata apa yang bakal kamu ambil setelah melakukan refleksi ini?
+	- Strategi apa yang bakal kamu pertahankan?
+	- Tindakan nyata apa yang bakal kamu ambil setelah melakukan refleksi ini?
 
 > **Penting:** Refleksi setelah belajar itu bakal ningkatin metakognisi kamu. Kamu jadi tahu apakah strategi yang dipakai efektif atau butuh penyesuaian buat sesi berikutnya.
 
@@ -85,11 +85,11 @@ Mind map itu sifatnya visual dan ngebantu kalau kamu mau menata informasi yang b
 1. **Tentukan Tujuan Utama:** Tulis target belajar atau masalah yang mau diselesaikan di bagian tengah mind map. Misalnya, "Paham Konsep X" atau "Beresin Proyek Y".
 2. **Cabang Utama (Aspek Metakognitif):** Bikin cabang-cabang yang isinya bagian penting dari rencanamu, misalnya seperti berikut.
 	- **Tujuan Belajar:** Aku mau capai apa?
-		- **Pengetahuan Awal:** Aku udah tahu apa aja soal ini? (Pengetahuan deklaratif)
-		- **Strategi:** Nanti aku mau belajar atau ngerjainnya pakai cara apa? (Pengetahuan prosedural)
-		- **Sumber Daya:** Aku butuh referensi atau bantuan siapa aja?
-		- **Potensi Hambatan:** Kira-kira nanti bakal mentok di mana?
-		- **Evaluasi:** Dari mana aku tahu kalau aku udah paham?
+	- **Pengetahuan Awal:** Aku udah tahu apa aja soal ini? (Pengetahuan deklaratif)
+	- **Strategi:** Nanti aku mau belajar atau ngerjainnya pakai cara apa? (Pengetahuan prosedural)
+	- **Sumber Daya:** Aku butuh referensi atau bantuan siapa aja?
+	- **Potensi Hambatan:** Kira-kira nanti bakal mentok di mana?
+	- **Evaluasi:** Dari mana aku tahu kalau aku udah paham?
 3. **Cabang Sekunder (Detail Strategi):** Di tiap cabang utama tadi, tambahin cabang sekunder buat hal-hal yang lebih detail.
 	- **Strategi:**
 		- Baca buku bab X (metode)

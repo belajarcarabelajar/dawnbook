@@ -55,13 +55,13 @@ Waktu belajar bahasa baru atau membaca teks panjang, metakognisi membuatmu lebih
 
 1. **Mencerna Isi Bacaan:**
 	- **Sebelum mulai:** Tanya ke diri sendiri soal tujuanmu ("Kenapa aku butuh membaca artikel ini?"), dan coba ingat-ingat lagi hal yang sudah kamu tahu tentang topiknya.
-		- **Sambil membaca:** Cek pemahamanmu perlahan. "Aku ngerti nggak sih maksud paragraf tadi?" atau "Ini ada kata yang baru pertama kali kulihat". Kalau bingung, jangan ragu untuk mengulang beberapa kalimat sebelumnya atau menandai kata yang asing.
+	- **Sambil membaca:** Cek pemahamanmu perlahan. "Aku ngerti nggak sih maksud paragraf tadi?" atau "Ini ada kata yang baru pertama kali kulihat". Kalau bingung, jangan ragu untuk mengulang beberapa kalimat sebelumnya atau menandai kata yang asing.
 		- *Tips:* Tarik napas sebentar dan coba ceritakan ulang inti bacaannya di dalam hati.
 		- **Contoh:** Waktu baca buku cerita, kamu mungkin sambil mikir, "Kenapa ya karakter ini berbuat begitu?". Kalau ceritanya tiba-tiba melompat, kamu bisa balik lagi baca dialog sebelumnya biar jalan ceritanya nyambung.
 2. **Membuat Tulisan yang Enak Dibaca:**
 	- **Persiapan:** Jangan langsung ngetik. Bikin coret-coretan kasar dulu soal poin-poin yang mau dibahas. Tanya ke dirimu siapa sih yang bakal baca tulisan ini.
-		- **Waktu nulis:** Cek alurnya. "Ini dari paragraf atas ke bawah nyambung nggak ya?" atau "Kalimat ini terlalu bertele-tele deh."
-		- **Pascanulis:** Tinggalkan tulisanmu sebentar. Nanti baca lagi saat kepalamu sudah fresh.
+	- **Waktu nulis:** Cek alurnya. "Ini dari paragraf atas ke bawah nyambung nggak ya?" atau "Kalimat ini terlalu bertele-tele deh."
+	- **Pascanulis:** Tinggalkan tulisanmu sebentar. Nanti baca lagi saat kepalamu sudah fresh.
 		- Coba rasakan alurnya sambil bertanya, "Apakah tujuan teks ini sudah tersampaikan dengan baik?" atau "Masih ada kalimat yang terasa janggal?". Kadang kamu juga perlu memoles tata bahasanya supaya lebih nyaman dibaca orang lain.
 		- **Contoh praktis:** Setelah bikin draf artikel, kamu merasa ada bagian yang agak membosankan. Kamu lalu mengubah susunan kalimatnya dan merapikan paragraf supaya lebih enak diikuti dari awal sampai akhir.
 3. **Memperkaya Kosakata:**

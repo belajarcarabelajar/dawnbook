@@ -95,8 +95,8 @@ Sekarang kita bisa melihat cara kerja siklus metakognitif lewat skenario praktis
 
 1. **Perencanaan:**
 	- **Tujuan:** "Saya ingin dapat menulis skrip Python dasar untuk mengotomatiskan tugas *file* sederhana dalam dua minggu."
-		- **Strategi:** "Saya akan menyelesaikan modul pengantar di *Coursera*, membaca buku 'Python Crash Course', dan mengerjakan 5 soal latihan setiap hari di *platform* *online*."
-		- **Sumber Daya:** "Saya akan mengalokasikan 1 jam setiap malam setelah makan malam. Saya akan menggunakan laptop saya dan koneksi internet."
+	- **Strategi:** "Saya akan menyelesaikan modul pengantar di *Coursera*, membaca buku 'Python Crash Course', dan mengerjakan 5 soal latihan setiap hari di *platform* *online*."
+	- **Sumber Daya:** "Saya akan mengalokasikan 1 jam setiap malam setelah makan malam. Saya akan menggunakan laptop saya dan koneksi internet."
 2. **Pemantauan:**
 	- Setelah satu minggu mengerjakan soal, kamu menyadari bahwa membedakan *loop* `for` dan `while` masih cukup menantang. Kamu juga sering merasa mentok setiap kali mencoba merakit kode dengan fungsi baru.
 		- **Pemeriksaan Pemahaman:** Kamu mulai bertanya pada diri sendiri, "Apakah saya betul-betul paham perbedaan *list* dan *tuple*?" atau "Kenapa program selalu menampilkan *syntax error* di baris ini?"
