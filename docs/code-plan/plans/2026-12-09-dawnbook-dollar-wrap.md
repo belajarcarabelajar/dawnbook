@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-12-09-dawnbook-dollar-wrap
-status: Approved
+status: Complete
 version: 1
 runner_contract: true
 author: "Iwan Kurniawan <iwan@belajarcarabelajar.com>"
@@ -125,3 +125,16 @@ flowchart LR
 - Neighbours: `bun test tests/books/audit-fixes-2026-12-09.test.ts tests/books/audit-fixes-2026-12-09-w2.test.ts` exit 0 (99 expect calls, 0 fail); `build_ledger.py --check` exit 0 (843 ids, 616 edits present); `kuis_cek.py` exit 0 with 4044 of 4044 quotes after one quiz quote (iklan-digital ch10, `4 \\text{\\%}` to `4 \\%`) was realigned outside the repository.
 - T4: ma-run at `1ef93387`: `check:structure` exit 0, `check:voice` exit 0, `check:headings` exit 0, the four test files (dollar-wrap, display-math-protected, both audit regression tests) exit 0. `check-latex-support.ts` exit 1 on base and on head with the same single error (neuroplastisitas ch11, `\text{IGF-1 & VEGF}`, outside this change); head drops 22 `\\` warnings that base had (sorted diff of both logs).
 - Review (independent, read-only): 0 P1. All 202 blocks replayed from the decisions onto base equal head byte for byte; all 202 rendered formulas compared, 22 differ only by `\text{%}` to `\%`; tag counts (lists, quotes, tables, headings) equal per file except the added `div`. P2 noted and kept: five lists whose one-line formula sat in the item text (fungsi-manajemen-poac 03, metodologi-microteaching 01, psikologi-positif 05, state-of-flow 12, teori-teori-kepribadian 08) now render loose (`<li><p>`), because the GEMINI.md section 9 list form puts a blank line before the indented `<div>`; the rule wins over the tighter spacing. The copy-rules hit on the teori-gaya-kelekatan commit is the section 18 co-author trailer, required for Kania-authored commits.
+
+Complete (owner, Close plan gate, 2026-12-09): `bun scripts/plan-closeout.mjs --readiness` exit 0, READY (2 asserted), issue sync CURRENT (#324).
+
+Plan cost (`bun scripts/plan-cost.mjs --plan 2026-12-09-dawnbook-dollar-wrap`):
+
+```text
+usd: 123.7271 (estimate)
+caveat: a session that continued the plan without running the registry claim is not counted
+caveat: other work done in a claiming session, before or after the claim, is also counted
+caveat: a claim behind an env prefix (VAR=x bun ...), inside bash -c or a subshell, or split by a backslash line continuation is not counted
+shared: 1 (matched transcripts that also claimed another plan)
+transcripts: d0a8aad4-9ddb-4dd7-ac04-40ac1dbf50a6.jsonl
+```
