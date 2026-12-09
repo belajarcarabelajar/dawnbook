@@ -190,7 +190,7 @@ flowchart LR
 - [x] T2: logic triage valid. Evidence: `validate_triage.py ... triase-w2-logika` exit 0 after review (276 decisions: 73 apply, 139 adapt, 18 reject, 46 backlog; 18 math/code flagged); first run exit 1 on 4 problems (crutch cap, unflagged math, two growth flags), resolved by reviewer overrides and a per-decision growth check (planted growth control exit 1).
 - [x] T3: fact triage valid. Evidence: `validate_triage.py ... triase-w2-fakta` exit 0 after review overrides (228 decisions: 15 apply, 188 adapt, 8 reject, 17 backlog); first run exit 1 on 5 evidence problems, all resolved in `overrides.jsonl` (27 lines from the T4 fact review).
 - [x] T4: review done. Evidence: logic: 5 reviewers, 153 flagged decisions (all adapts, math/code, validator problems): 0 P1 in sets 1-4, 3 P1 and 1 P2 in set 5, 18 overrides; fact: 4 source reviewers reopened 56 of 91 sources (62%), 2 reviewers read all 119 soften edits, 32 overrides (e.g. a1209-0624 turned to reject: the chapter date was right). Review files: `triase-w2-logika/review/set-1..5.md`, `triase-w2-fakta/review/src-1..4.md`, `soft-1..2.md`; both validators exit 0.
-- [ ] T5: logic applied, gates green. Evidence:
+- [x] T5: logic applied, gates green. Evidence: see Task T5 steps; quiz quotes: 4,013 of 4,044 still match, the 31 moved by logic edits are re-judged outside the repository (quiz data is not in this repo).
 - [ ] T6: logic PR open. Evidence:
 - [ ] T7: fact applied, gates green. Evidence:
 - [ ] T8: fact PR open. Evidence:
@@ -219,9 +219,9 @@ A reviewer agent reads every adapt and every structural logic decision as old an
 
 ### Task T5: Apply the logic track
 Implementer subagents (disjoint book groups, Edit tool only) apply the logic edits in the w2-logika worktree; regression data RED on the base first; `verify_applied.py` exit 0; one commit per book; ledger; push; ma-run gates (structure, voice, headings, audit tests); mdBook render of structural edits; quiz quote re-check.
-- [ ] Step 1: Regression test RED on the base
-- [ ] Step 2: Apply; `verify_applied.py` exit 0; test exit 0
-- [ ] Step 3: Commit per book; ledger; push; gates exit 0
+- [x] Step 1: Regression test RED on the base (`make_regression_data.py` exit 0: 222 entries, 59 books; `bun test tests/books/audit-fixes-2026-12-09-w2.test.ts` exit 1, 0 pass, 59 fail; committed `7a2712b3`)
+- [x] Step 2: Apply; `verify_applied.py` exit 0; test exit 0 (8 implementers, Edit tool only, 222 edits, 0 skipped; `verify_applied.py` exit 0: 193 files predicted, 0 mismatching, 0 unexpected; w2 and w1 audit tests exit 0, 96 pass)
+- [x] Step 3: Commit per book; ledger; push; gates exit 0 (`commit_per_book.py` exit 0, 59 book commits, 10 by Kania Salsabila with the section 18 trailer; `build_ledger.py --check --jobs triase-w1,triase-w2-logika` exit 0; at `9bc238de` via ma-run: `check:structure` exit 0, `check:voice` exit 0, `check:headings` exit 0, three audit tests exit 0; mdBook render of gegar-budaya (a1209-0207 list change) exit 0, list closes cleanly)
 
 ### Task T6: Logic PR
 Show 15 before and after pairs; ask the Manual check gate; open PR A with `pr-registry open w2-logika`. Merge and deploy are asked separately.
