@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-12-04-dawnbook-citation-anthropos
-status: Approved
+status: Complete
 version: 1
 runner_contract: true
 skill: "vivera (vivera-rules, vivera-plan, vivera-tdd)"
@@ -172,4 +172,4 @@ flowchart TD
 
 - 2026-12-04: kept open (owner, "Keep it open"). Merged as #306 (667e7874), deployed with `deploy-website.sh` exit 0 and `migrate-to-d1.ts` exit 0; the live chapter 1 shows 0 citation links (5 before) and chapter 3 is still gated (401). Readiness is NOT-READY only because every tick is asserted (`skip_if: false`).
 - Reopens: the owner answers a `Close plan` question for this plan.
-
+- 2026-12-09: closed on the owner's word (GitHub issue audit session, AskUserQuestion "Close plans"). PR #306 merged and deployed (see above).

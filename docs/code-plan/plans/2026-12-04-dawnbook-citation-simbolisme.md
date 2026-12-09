@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-12-04-dawnbook-citation-simbolisme
-status: Approved
+status: Complete
 version: 1
 runner_contract: true
 skill: "vivera (vivera-rules, vivera-plan, vivera-tdd)"
@@ -168,7 +168,7 @@ tasks:
 
 - [x] Design gate (owner): "Approve as planned", one wave, one PR, 2026-12-04.
 - [x] Intent: owner, 2026-12-04. Series = the link-heavy books minus memahami-algoritma-x-untuk-pembaca; the Anthropos pilot (#306) set the pattern. Next book = Simbolisme Alam; the owner then asked to speed up with one parallel wave, so this plan takes all four remaining books in one PR.
-- [ ] T0, writers, V1, D1 (below).
+- [x] T0, writers, V1, D1 (below).
 
 ## 1. Intent and Scope
 
@@ -263,7 +263,7 @@ flowchart TD
 - [x] Step 1: `additions.py` and the URL-set check per book, then every command in `run[]`; each must exit 0.
 
 ### Task D1: deliver
-- [ ] Step 1: commit by explicit path, `pr-registry open`, ask the merge question, then the deploy question. Carry the close-out of plans `2026-12-04-dawnbook-citation-anthropos` (tick D1, owner kept it open) and `2026-12-04-dawnbook-citation-rules` (Close plan question) into this PR.
+- [x] Step 1: commit by explicit path, `pr-registry open`, ask the merge question, then the deploy question. Carry the close-out of plans `2026-12-04-dawnbook-citation-anthropos` (tick D1, owner kept it open) and `2026-12-04-dawnbook-citation-rules` (Close plan question) into this PR.
 
 ## 8. Backlog (LATER)
 
@@ -274,4 +274,4 @@ flowchart TD
 - 2026-12-04: kept open (owner, "Keep them open"). Delivered as PR #308; V1 gates each exit 0 (see the PR). Readiness is NOT-READY because every tick is asserted (`skip_if: false`), and D1 waits for the merge and deploy.
 - Open items carried from the writers: the Rastati DOI returns 404 (the working journal page is not in the owner's source table), `elexmedia.id/about-us` serves spam to curl, and three outlet attributions remain in Soft Power.
 - Reopens: the owner answers a `Close plan` question for this plan.
-
+- 2026-12-09: closed on the owner's word (GitHub issue audit session, AskUserQuestion "Close plans"). PR #308 and #309 merged; D1 ticked. Live proof (curl, 2026-12-09): chapter 1 of all four books (the only public chapter; later chapters answer 401) carries every added line of #308 (3/3, 3/3, 1/1, 3/3) and none of the removed inline citation URLs (0 of 10). The carried writer items stay open as notes, not as plan work.

@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-12-04-dawnbook-struktur-organisasi
-status: Approved
+status: Complete
 version: 1
 runner_contract: true
 skill: "vivera (loaded through the Skill tool, then vivera-rules, vivera-brainstorm and vivera-plan)"
@@ -237,7 +237,7 @@ tasks:
 
 # Plan: Dawnbook book Struktur dan Desain Organisasi by Iwan Kurniawan
 
-Status: Approved
+Status: Complete
 Session: dawnbook-struktur-organisasi
 Branch: 2026-12-04-dawnbook-struktur-organisasi/dawnbook-struktur-organisasi
 Worktree: /mnt/belajarcarabelajar/wt/dawnbook-wt/dawnbook-struktur-organisasi
@@ -534,3 +534,4 @@ Session-close debt sweep (vivera-sweep): debts found during the session, learnin
   - Remaining nits polished: one figure cut from the 787 paragraph in chapter 7, and chapter 10's measure names labelled as the author's terms.
   - Checks after the follow-ups: `referensi-links.test.ts` exit 0 (2 pass), the book test exit 0, check-voice exit 0, check-book-structure exit 0, typecheck exit 0.
 - Learning: memory `hdd-worktree-tool-hangs` records that Edit and Write calls hang on wt/, that a python replace script followed by a re-read works, that tests need `--timeout`, and that PIPESTATUS is passed through literally in a REPL `$` template.
+- 2026-12-09: closed on the owner's word (GitHub issue audit session, AskUserQuestion "Close plans"). PR #300 merged; live `/books/struktur-dan-desain-organisasi/` answers 200 with the title "Struktur Organisasi dan Desainnya - Struktur dan Desain Organisasi" (curl, 2026-12-09).

@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-12-04-dawnbook-citation-rules
-status: Approved
+status: Complete
 version: 1
 runner_contract: true
 skill: "vivera (vivera-rules, vivera-plan, vivera-tdd)"
@@ -143,4 +143,4 @@ flowchart TD
 
 - 2026-12-04: kept open. The owner's answer was "Tick D1, close if READY". The work merged as PR #304 (merge commit e95e5ff7), and D1 was ticked in the anthropos pilot PR. `bun ~/vivera/scripts/plan-closeout.mjs --readiness` reports NOT-READY (6 asserted): every task's `skip_if` is `false`, so the ticks carry no machine proof. Its gate evidence is in PR #304 (check-voice tests, check:voice, typecheck, each exit 0).
 - Reopens: when the owner answers a `Close plan` question for this plan (the evidence above is everything a READY verdict could add).
-
+- 2026-12-09: closed on the owner's word (GitHub issue audit session, AskUserQuestion "Close plans"). PR #304 merged (e95e5ff7); rules only, no deploy needed.
