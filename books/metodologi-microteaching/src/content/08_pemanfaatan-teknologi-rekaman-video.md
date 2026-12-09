@@ -45,10 +45,10 @@ Ada dua pendekatan utama dalam meletakkan kamera saat simulasi:
 
 1. **Kamera Statis (Fixed):** Kamera diletakkan di atas tripod di bagian belakang kelas.
 	- *Kelebihan:* Tidak mengganggu fokus, memberikan gambaran utuh suasana kelas.
-		- *Kekurangan:* Sulit menangkap detail tulisan di papan tulis atau ekspresi kecil.
+	- *Kekurangan:* Sulit menangkap detail tulisan di papan tulis atau ekspresi kecil.
 2. **Kamera Dinamis (Mobile):** Ada satu orang (rekan sejawat) yang bertugas memegang kamera/HP dan mengikuti pergerakan guru.
 	- *Kelebihan:* Bisa melakukan *zoom-in* pada momen penting seperti saat guru membimbing siswa secara individu.
-		- *Kekurangan:* Berisiko gambar goyang (*shaky*) jika tidak menggunakan *gimbal*.
+	- *Kekurangan:* Berisiko gambar goyang (*shaky*) jika tidak menggunakan *gimbal*.
 
 ## 4. Alur Kerja Dokumentasi Digital
 

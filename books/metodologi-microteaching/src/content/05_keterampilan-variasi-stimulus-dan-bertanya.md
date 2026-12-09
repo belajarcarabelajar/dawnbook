@@ -69,8 +69,8 @@ $$
 
 - **Pelacakan (Probing):** Jika jawaban siswa kurang tepat atau kurang lengkap, jangan langsung disalahkan. Gunakan teknik pelacakan:
 	- *Klarifikasi:* "Bisa kamu jelaskan lagi apa yang dimaksud dengan...?"
-		- *Meminta Alasan:* "Mengapa kamu berpendapat demikian?"
-		- *Perluasan:* "Bagaimana jika variabel $x$ kita ubah menjadi $y$?"
+	- *Meminta Alasan:* "Mengapa kamu berpendapat demikian?"
+	- *Perluasan:* "Bagaimana jika variabel $x$ kita ubah menjadi $y$?"
 - **Meningkatkan Tuntutan Kognitif:** Mengubah pertanyaan dari "Apa" menjadi "Bagaimana jika" atau "Apa hubungan antara A dan B".
 
 ## Guru Biologi Menjelaskan Ekosistem
