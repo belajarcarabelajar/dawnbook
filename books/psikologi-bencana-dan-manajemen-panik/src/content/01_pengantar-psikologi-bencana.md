@@ -14,7 +14,7 @@ Sejarah penanganan bencana dan riset empiris menunjukkan bahwa dalam banyak kasu
 
 #### Perangkat Keras dan Sistem Operasi Kognitif
 
-Tubuh manusia serta infrastruktur fisik perkotaan dapat diibaratkan sebagai **perangkat keras (*hardware*)**. Sehebat dan sekuat apa pun perangkat keras tersebut, seluruh pergerakannya dikendalikan oleh **sistem operasi (*software*)**, yaitu fungsi kognitif, emosi, dan mekanisme saraf pusat. 
+Tubuh manusia dapat diibaratkan sebagai **perangkat keras (*hardware*)**. Sehebat dan sekuat apa pun perangkat keras tersebut, seluruh pergerakannya dikendalikan oleh **sistem operasi (*software*)**, yaitu fungsi kognitif, emosi, dan mekanisme saraf pusat. 
 
 Jika sistem operasi mengalami kegagalan kognitif (*crash* atau *freezing*) akibat kelebihan beban informasi dan kepanikan akut, maka perangkat keras yang paling prima sekalipun tidak akan mampu menjalankan tindakan penyelamatan diri secara optimal.
 

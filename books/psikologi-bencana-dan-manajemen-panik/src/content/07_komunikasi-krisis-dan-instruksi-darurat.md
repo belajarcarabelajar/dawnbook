@@ -112,7 +112,7 @@ Variabel dalam persamaan di atas merepresentasikan dimensi komunikasi sebagai be
 - $S$ = Indeks Kesederhanaan Kosakata (*Simplicity Index*)
 - $N$ = Tingkat Kebisingan Lingkungan dan Histeria Massa (*Noise Level*)
 
-Karakteristik kuadratik pada penyebut ($N^2$) menunjukkan bahwa peningkatan kecil pada kebisingan atau kepanikan massa akan menurunkan tingkat kejelasan instruksi secara kuadratik. Menaikkan volume suara komunikator ($V$) hanya memberikan dampak linier, yang sering kali kalah melawan kenaikan kuadratik tingkat kebisingan ($N^2$).
+Karakteristik kuadratik pada penyebut ($N^2$) menunjukkan bahwa peningkatan kecil pada kebisingan atau kepanikan massa akan menurunkan tingkat kejelasan instruksi berbanding terbalik dengan kuadrat tingkat kebisingan. Menaikkan volume suara komunikator ($V$) hanya memberikan dampak linier, yang sering kali kalah melawan kenaikan kuadratik tingkat kebisingan ($N^2$).
 
 Oleh karena itu, prioritas taktis pertama seorang komunikator darurat adalah menekan variabel $N$ terlebih dahulu melalui interupsi pola (meminta perhatian dan keheningan massal) sebelum meluncurkan butir instruksi keselamatan.
 
@@ -124,7 +124,7 @@ Sebagai sintesis pemahaman komunikasi darurat, bayangkan skenario evakuasi banji
 
 > **"NAIK KE LANTAI TIGA SEKARANG!"**
 
-Formulasi lima kata ini secara langsung memenuhi kriteria ketat komunikasi bencana:
+Formulasi lima kata ini memenuhi kriteria ketat komunikasi bencana, dengan komponen Alasan dari model ADR dilepas karena jendela waktu yang sangat sempit:
 1. **Aksi:** Bergerak naik.
 2. **Arah Presisi:** Lantai tiga.
 3. **Urgensi:** Seketika (*sekarang*).

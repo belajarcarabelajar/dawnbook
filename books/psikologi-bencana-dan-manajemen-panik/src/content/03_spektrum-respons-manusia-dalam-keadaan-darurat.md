@@ -40,7 +40,7 @@ pie showData
     "Disfungsional/Histeris" : 10
 ```
 
-> **Wawasan Kritis:** Fakta bahwa $80 \text{\%}$ populasi berada dalam kondisi tertegun menegaskan mengapa kehadiran instruksi yang jelas dan tegas dari figur pemimpin krisis sangat krusial. Tanpa arahan vokal yang terstruktur, kelompok mayoritas ini rentan terjebak dalam inersia mematikan atau meniru perilaku kelompok disfungsional.
+> **Wawasan Kritis:** Temuan bahwa sekitar $80 \text{\%}$ populasi berada dalam kondisi tertegun menegaskan mengapa kehadiran instruksi yang jelas dan tegas dari figur pemimpin krisis sangat krusial. Tanpa arahan vokal yang terstruktur, kelompok mayoritas ini rentan terjebak dalam inersia mematikan atau meniru perilaku kelompok disfungsional.
 
 ### 2. Dinamika Pembekuan Kognitif (*Cognitive Freezing*)
 
@@ -103,7 +103,7 @@ Penerapan konsep spektrum respons dapat diamati secara jelas melalui simulasi ke
 | :--- | :--- | :--- |
 | **Kognitif Membeku (*Freeze*)** | Berdiri terpaku di depan etalase, menggenggam barang belanjaan, menatap api tanpa reaksi menghindar. | Berisiko tinggi mengalami keracunan asap akibat keterlambatan mobilisasi. |
 | **Kelompok Tertegun ($80 \text{\%}$)** | Menatap kerumunan dengan bingung, mengikuti arah lari orang lain tanpa memeriksa rambu jalur evakuasi resmi. | Rentan mengalami penumpukan massa pada koridor buntu atau pintu darurat yang terkunci. |
-| **Respons Heroik & Adaptif ($10 \text{\%}$)** | Menarik alat pemadam api ringan (APAR), membuka pintu darurat, memberi instruksi jalur keluar kepada massa. | Meningkatkan laju evakuasi dan menurunkan angka fatalitas kelompok di sekitarnya. |
+| **Respons Adaptif ($10 \text{\%}$)** | Menarik alat pemadam api ringan (APAR), membuka pintu darurat, memberi instruksi jalur keluar kepada massa. | Meningkatkan laju evakuasi dan menurunkan angka fatalitas kelompok di sekitarnya. |
 | **Disfungsional ($10 \text{\%}$)** | Menjerit histeris secara konstan, meronta tanpa arah, menyebarkan desas-desus palsu di tengah kerumunan. | Mempercepat kenaikan ketegangan psikologis massa di sekitarnya. |
 
 ### Respons Darurat Bukan Ukuran Moral
