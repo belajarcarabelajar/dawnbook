@@ -98,4 +98,4 @@ Tanpa material bangunan yang memadai dan bervariasi, tukang bangunan tidak akan 
 - Interaksi fisik memicu **disekuilibrium**, yang merupakan motor penggerak belajar.
 - Pengetahuan tentang dunia dimulai dari **ujung jari** anak sebelum sampai ke **logika** mereka.
 
-> **Catatan Akhir:** Pendidik dan orang tua cukup menyediakan lingkungan tempat objek-objek tersebut tersedia untuk dijelajahi dan dieksplorasi secara bebas oleh anak, tanpa harus "mengajarkan" objek itu.
+> **Catatan Akhir:** Pendidik dan orang tua terutama perlu menyediakan lingkungan tempat objek-objek yang sesuai tahap perkembangan anak tersedia untuk dijelajahi dan dieksplorasi, tanpa harus "mengajarkan" objek itu.
