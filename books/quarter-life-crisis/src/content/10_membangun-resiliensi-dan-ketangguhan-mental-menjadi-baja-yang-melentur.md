@@ -4,7 +4,7 @@ Pernahkah kamu memperhatikan sebuah bola tenis dan sebuah telur yang dijatuhkan 
 
 Dalam menghadapi **Quarter-Life Crisis**, kita sering kali merasa seperti telur, rapuh dan mudah retak di bawah tekanan ekspektasi dan ketidakpastian. Namun, kapasitas mental manusia sebenarnya dirancang untuk menjadi seperti bola tenis. Inilah yang kita sebut sebagai **Resiliensi**.
 
-Resiliensi adalah kemampuan untuk beradaptasi, pulih, dan tumbuh lebih kuat setelah mengalami kegagalan, kesulitan, atau stres yang berat. Cakupannya lebih luas daripada sikap "tahan banting" atau menahan beban tanpa mengeluh.
+Resiliensi adalah kemampuan untuk beradaptasi dan pulih setelah mengalami kegagalan, kesulitan, atau stres yang berat. Cakupannya lebih luas daripada sikap "tahan banting" atau menahan beban tanpa mengeluh.
 
 ### 1. Apa yang Membentuk Resiliensi
 
@@ -14,7 +14,7 @@ $$
 \text{Resiliensi} = \frac{\text{Pola Pikir Adaptif} + \text{Dukungan Sosial}}{\text{Tingkat Tekanan}}
 $$
 
-Meskipun kita tidak selalu bisa mengendalikan "Tingkat Tekanan", kita punya kendali penuh untuk memperkuat pembilang (Pola Pikir dan Dukungan) agar resiliensi terjaga.
+Meskipun kita tidak selalu bisa mengendalikan "Tingkat Tekanan", kita punya ruang yang cukup besar untuk memperkuat pembilang (Pola Pikir dan Dukungan) agar resiliensi terjaga.
 
 #### Tiga Jenis Resiliensi
 

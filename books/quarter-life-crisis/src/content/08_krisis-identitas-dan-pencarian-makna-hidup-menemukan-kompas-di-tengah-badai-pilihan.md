@@ -20,7 +20,7 @@ Krisis identitas terjadi ketika ada jarak yang lebar antara **Identitas Proyeksi
 
 Secara matematis sederhana, kita bisa melihat ketegangan ini dalam rumus $\text{Kepuasan Hidup} = \frac{\text{Aksi Nyata}}{\text{Ekspektasi Sosial}}$
 
-Jika pembaginya (ekspektasi sosial) terlalu besar, maka nilai kepuasan hidupmu akan mendekati nol, seberapa besar pun aksi nyata yang kamu lakukan.
+Jika pembaginya (ekspektasi sosial) terlalu besar, maka nilai kepuasan hidupmu akan mengecil dan bisa mendekati nol, kecuali aksi nyatamu sama besarnya.
 
 #### Komponen Pembentuk Identitas
 

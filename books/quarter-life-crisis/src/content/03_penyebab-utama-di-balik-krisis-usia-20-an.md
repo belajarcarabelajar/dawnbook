@@ -61,7 +61,7 @@ Pertanyaan "Kapan nikah?" kini telah bergeser dari basa-basi biasa menjadi beban
 **Analisis Penyebab:**
 
 - **Ekspektasi Sosial:** Budi merasa harus selalu "terbaik" karena label lulusan terbaik.
-- **Transisi Kerja:** Budi kaget karena kerja kerasnya di kantor tidak langsung membuahkan pujian seperti saat di kampus.
+- **Transisi Kerja:** Budi merasa pekerjaannya tidak bermakna setelah kehilangan struktur yang jelas seperti saat di kampus.
 - **Hubungan:** Budi merasa terisolasi karena kehilangan struktur dukungan sosial dari lingkungan kampusnya.
 
 ## Refleksi Diri

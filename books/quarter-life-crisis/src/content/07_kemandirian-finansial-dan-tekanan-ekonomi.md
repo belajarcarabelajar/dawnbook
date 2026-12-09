@@ -39,7 +39,7 @@ Tidak semua utang itu buruk, namun dalam *Quarter-Life Crisis*, banyak yang terj
 - **Paylater & Pinjol (Pinjaman Online):** Kemudahan akses membuat banyak individu terjebak dalam bunga majemuk yang memberatkan.
 	- *Rumus Bunga Majemuk:* $A = P(1 + r)^n$
 		- Artinya, jika kamu menunda pembayaran, utangmu tumbuh secara eksponensial.
-- **Studi Kasus Singkat:** Rina (24 tahun) menggunakan fitur *Paylater* untuk membeli ponsel baru seharga Rp10.000.000 dengan bunga 3% per bulan. Jika ia hanya membayar minimum, dalam satu tahun ia bisa membayar hampir 1,5 kali lipat dari harga asli. Tekanan untuk melunasi ini sering kali memicu kecemasan setiap kali notifikasi jatuh tempo muncul.
+- **Studi Kasus Singkat:** Rina (24 tahun) menggunakan fitur *Paylater* untuk membeli ponsel baru seharga Rp10.000.000 dengan bunga 3% per bulan. Jika ia terus menunda pelunasan, dalam satu tahun utangnya bisa membengkak hingga hampir 1,5 kali lipat dari harga asli. Tekanan untuk melunasi ini sering kali memicu kecemasan setiap kali notifikasi jatuh tempo muncul.
 
 ## 3. "Money Anxiety" dan Ketidakpastian Global
 
