@@ -71,8 +71,8 @@ Berikut adalah analisis terhadap bagaimana istilah "Anak Jalanan" sering kali di
 
 **Bedah AWK:**
 
-- **"Penertiban":** Kata kerja ini mengasumsikan bahwa subjek (anak jalanan) adalah entitas yang "tidak tertib" atau "kacau". Ini menjustifikasi penggunaan paksaan.
-- **"PMKS":** Akronim birokratis yang mengubah manusia menjadi kategori administratif. Ini menjauhkan empati publik, karena "anak-anak" itu kini terbaca sebagai "masalah".
+- **"Penertiban":** Kata ini mengasumsikan bahwa subjek (anak jalanan) adalah entitas yang "tidak tertib" atau "kacau". Ini menjustifikasi penggunaan paksaan.
+- **"PMKS":** Istilah birokratis yang mengubah manusia menjadi kategori administratif. Ini menjauhkan empati publik, karena "anak-anak" itu kini terbaca sebagai "masalah".
 - **"Estetika":** Menempatkan keindahan kota di atas hak asasi manusia. Anak jalanan dianggap sebagai "noda visual".
 
 Akibatnya, masyarakat memandang mereka sebagai gangguan keamanan yang sah untuk disingkirkan, dan kenyataan bahwa mereka korban kemiskinan hilang dari pandangan. Inilah titik tempat **marginalisasi** terjadi secara sistematis melalui bahasa.
