@@ -11,7 +11,7 @@ Bayangkan kamu bekerja di perpustakaan besar tanpa rak, tanpa kategori, dan tanp
 Kondisi serupa terjadi dalam pemrograman. Seiring bertambahnya fitur aplikasi, codebase akan menghadapi beberapa tantangan utama:
 
 - **Namespace Pollution dan Naming Collisions**
-  Ketika proyek membesar, bentrokan nama fungsi sangat mungkin terjadi. Misalnya, fungsi `tambah()` pada module kalkulator akan bertabrakan dengan fungsi `tambah()` untuk operasi database jika keduanya dideklarasikan di ruang lingkup global yang sama.
+  Ketika proyek membesar, bentrokan nama fungsi sangat mungkin terjadi. Misalnya, fungsi `tambah()` untuk kalkulator akan bertabrakan dengan fungsi `tambah()` untuk operasi database jika keduanya dideklarasikan di ruang lingkup global yang sama tanpa module.
 - **Readability**
   Membaca dan melacak alur logika di dalam satu file berisi ribuan baris melelahkan dan membuang waktu.
 - **Privacy dan Encapsulation**
@@ -103,7 +103,7 @@ Melalui pembagian ini, jika tim keamanan perlu memperbarui algoritma enkripsi *c
 
 ## Ringkasan Konsep
 
-Tabel berikut mempermudah pemahaman mengenai hubungan antarkonsep di atas:
+Tabel berikut mempermudah pemahaman mengenai hubungan antarkonsep di atas, ditambah satu konsep baru, yaitu Path:
 
 | Konsep | Analogi | Fungsi Utama |
 | --- | --- | --- |
