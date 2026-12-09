@@ -100,7 +100,7 @@ Untuk memetakan kondisi tim saat ini, kamu bisa menggunakan beberapa pertanyaan 
 
 1.  Saat kamu berbuat salah di dalam tim, apakah hal tersebut kerap dipakai untuk menyudutkanmu?
 2.  Apakah anggota tim merasa bebas untuk membicarakan isu-isu sensitif atau masalah yang sulit diselesaikan?
-3.  Apakah ada kecenderungan anggota tim menolak orang lain hanya karena perbedaan sudut pandang?
+3.  Apakah ada kecenderungan anggota tim menolak orang lain hanya karena mereka berbeda?
 4.  Seberapa aman bagi anggota tim untuk mengambil risiko kerja?
 5.  Apakah ada rasa enggan ketika seseorang harus meminta bantuan kepada rekan tim yang lain?
 

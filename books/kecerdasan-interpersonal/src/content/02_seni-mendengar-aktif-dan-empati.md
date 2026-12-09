@@ -10,7 +10,7 @@ Sering kali kita terjebak dalam fenomena *autobiographical listening*, saat kita
 
 > **Intisari:** Mendengar aktif berarti berkomitmen memahami sudut pandang lawan bicara secara utuh sebelum memberikan tanggapan. Setuju atau tidak dengan perkataannya bisa kamu tentukan sesudah itu.
 
-Secara matematis, efektivitas komunikasi $E$ dapat dirumuskan secara sederhana sebagai berikut:
+Sebagai ilustrasi sederhana, efektivitas komunikasi $E$ bisa digambarkan seperti ini:
 
 <div>
 $$
