@@ -120,4 +120,4 @@ Eksperimen sederhana dapat dilakukan menggunakan selembar kertas tipis:
 2. Berikan embusan napas mendatar yang kuat tepat di atas permukaan cembung kertas.
 3. Lembaran kertas akan teramati terangkat naik secara seketika.
 
-**Penjelasan Fisis:** Aliran udara berkecepatan tinggi tepat di atas kertas menciptakan zona tekanan statis rendah, sedangkan udara diam di bawah permukaan kertas mempertahankan tekanan atmosfer standar yang lebih tinggi. Gradien tekanan positif ke arah atas ini mendorong lembaran kertas terangkat, merefleksikan prinsip dasar yang menopang penerbangan pesawat berbadan lebar.
+**Penjelasan Fisis:** Aliran udara tepat di atas kertas mengikuti lengkungan kertas, dan kelengkungan garis arus itu menurunkan tekanan statis di atas kertas, sedangkan udara diam di bawah permukaan kertas mempertahankan tekanan atmosfer standar yang lebih tinggi. Gradien tekanan positif ke arah atas ini mendorong lembaran kertas terangkat, merefleksikan prinsip dasar yang menopang penerbangan pesawat berbadan lebar.

@@ -64,7 +64,7 @@ Untuk mempertahankan efisiensi aerodinamika pesawat jet komersial modern yang be
 
 #### Karakteristik Geometri Airfoil Superkritis
 
-Dibandingkan dengan profil airfoil konvensional (seperti seri NACA 6-digit), airfoil superkritis memiliki tiga ciri geometris yang sangat distingtif:
+Dibandingkan dengan profil airfoil konvensional (seperti seri NACA 6 (6-series)), airfoil superkritis memiliki tiga ciri geometris yang sangat distingtif:
 
 1. **Permukaan Atas yang Relatif Datar (*Flattened Upper Surface*):** Mengurangi kelengkungan kurvatur di bagian atas untuk membatasi percepatan aliran udara berlebih, sehingga memperlemah intensitas gelombang kejut.
 2. **Radius Tepi Depan yang Lebih Besar (*Blunt Leading Edge*):** Menghasilkan distribusi gradien tekanan yang lebih seragam dan meminimalkan puncak isap (*suction peak*) tajam di dekat tepi depan.
@@ -72,7 +72,7 @@ Dibandingkan dengan profil airfoil konvensional (seperti seri NACA 6-digit), air
 
 #### Keunggulan Aerodinamika
 
-- **Peningkatan Nilai $M_{\text{dd}}$:** Menunda kemunculan gelombang kejut ke angka Mach penerbangan yang lebih tinggi, memungkinkan pesawat terbang lebih cepat dengan konsumsi bahan bakar yang tetap ekonomis.
+- **Peningkatan Nilai $M_{\text{dd}}$:** Menunda divergensi hambatan ke angka Mach penerbangan yang lebih tinggi, memungkinkan pesawat terbang lebih cepat dengan konsumsi bahan bakar yang tetap ekonomis.
 - **Pelemahan Kekuatan Gelombang Kejut:** Mengubah gelombang kejut yang semula kuat dan tegak menjadi sistem gelombang yang jauh lebih lemah dengan lonjakan entropi minimal, mereduksi $\Delta C_{d,\text{wave}}$ secara signifikan.
 - **Kapasitas Ketebalan Sayap Lebih Besar:** Geometri superkritis memungkinkan penggunaan penampang sayap yang lebih tebal pada angka Mach yang sama. Ketebalan sayap tambahan ini memberikan ruang internal yang lebih besar untuk volume tangki bahan bakar serta memperkuat integritas struktural sayap dengan bobot yang lebih ringan.
 
