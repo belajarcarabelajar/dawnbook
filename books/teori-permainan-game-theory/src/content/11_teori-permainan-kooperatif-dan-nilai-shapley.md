@@ -19,7 +19,9 @@ Dalam permainan kooperatif, setiap kelompok (koalisi) memiliki nilai tertentu ya
 > 
 > - Andi punya tepung.
 > - Budi punya telur.
-> - Caca punya oven. Secara individu, mereka tidak bisa membuat kue. Namun, jika mereka membentuk koalisi besar, mereka bisa membuat kue seharga Rp100.000. Lalu, **siapa yang berhak mendapatkan berapa bagian dari Rp100.000 tersebut?**
+> - Caca punya oven.
+>
+> Secara individu, mereka tidak bisa membuat kue. Namun, jika mereka membentuk koalisi besar, mereka bisa membuat kue seharga Rp100.000. Lalu, **siapa yang berhak mendapatkan berapa bagian dari Rp100.000 tersebut?**
 
 ## 2. Nilai Shapley sebagai Definisi Keadilan
 
@@ -63,7 +65,9 @@ Mari kita lihat skenario dunia nyata yang sering kita alami.
 
 - Ongkos taksi ke rumah A adalah Rp10.000 (jika naik sendiri).
 - Ongkos taksi ke rumah B adalah Rp20.000.
-- Ongkos taksi ke rumah C adalah Rp30.000. Taksi tersebut melewati jalur yang sama, sehingga total biaya untuk mengantar ketiganya adalah Rp30.000. Bagaimana mereka harus membagi biayanya?
+- Ongkos taksi ke rumah C adalah Rp30.000.
+
+Taksi tersebut melewati jalur yang sama, sehingga total biaya untuk mengantar ketiganya adalah Rp30.000. Bagaimana mereka harus membagi biayanya?
 
 **Langkah-langkah Nilai Shapley:**
 
