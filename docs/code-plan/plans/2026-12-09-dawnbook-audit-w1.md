@@ -201,7 +201,7 @@ flowchart LR
 - [x] T3: regression test RED on the base tree. Evidence: `make_regression_data.py` exit 0 (145 entries, 37 books, 0 skipped); `bun test tests/books/audit-fixes-2026-12-09.test.ts` exit 1 (0 pass, 37 fail) before the edits; committed `be124962`.
 - [x] T4: edits applied, exact-diff guard and test green. Evidence: 8 implementer subagents (disjoint book groups, Edit tool only); `verify_applied.py` exit 0 (78 files predicted, 0 mismatching, 0 unexpected); `bun test tests/books/audit-fixes-2026-12-09.test.ts` exit 0 (37 pass, 0 fail).
 - [x] T5: one commit per book. Evidence: `commit_per_book.py` exit 0, 37 book commits (30 Iwan Kurniawan, 7 Kania Salsabila with the section 18 trailer); `git diff --quiet HEAD -- books tests` exit 0.
-- [ ] T6: ledger and gates. Evidence:
+- [x] T6: ledger and gates. Evidence: `build_ledger.py --check` exit 0 (843 ids, 145 edits present); at `5a7fdcfd` via ma-run: `check:structure` exit 0, `check:voice` exit 0, `check:headings` exit 0, the two audit tests exit 0. The first `check:voice` run (at `68a94be4`) exited 1 on one chapter (a1209-0163 added "tetap" past the crutch-word cap); fixed by adapting the edit to "masih" (`e43bbc6e`).
 - [ ] T7: owner sample check. Evidence:
 - [ ] T8: pull request open. Evidence:
 
