@@ -82,7 +82,7 @@ Meskipun kamu bisa merasakan manfaatnya segera, teknik 4-7-8 bekerja paling baik
 1. **Konsistensi:** Lakukan setidaknya dua kali sehari. Otot yang kuat tidak terbentuk hanya dengan pergi ke tempat fitnes sekali; hal yang sama berlaku untuk sistem sarafmu.
 2. **Jangan Terburu-buru:** Jika kamu tidak bisa menahan napas selama 7 hitungan di awal, jangan dipaksakan. Yang terpenting adalah menjaga rasio 4:7:8. Kamu bisa menghitung lebih cepat asalkan rasionya tetap konsisten.
 3. **Batasan Awal:** Jangan melakukan lebih dari 4 siklus per sesi selama bulan pertama latihan. Setelah terbiasa, kamu bisa meningkatkannya hingga maksimal 8 siklus.
-4. **Peringatan Keamanan:** Karena teknik ini bisa menyebabkan sedikit pusing pada awalnya (akibat penyesuaian kadar oksigen), **jangan pernah** melakukannya saat sedang menyetir atau mengoperasikan mesin berat sampai kamu tahu pasti bagaimana tubuhmu bereaksi.
+4. **Peringatan Keamanan:** Karena teknik ini bisa menyebabkan sedikit pusing pada awalnya (akibat penyesuaian pola napas), **jangan pernah** melakukannya saat sedang menyetir atau mengoperasikan mesin berat sampai kamu tahu pasti bagaimana tubuhmu bereaksi.
 
 ## Tabel Latihan Mandiri
 
