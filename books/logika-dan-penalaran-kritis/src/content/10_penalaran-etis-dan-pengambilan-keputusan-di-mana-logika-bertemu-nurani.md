@@ -92,4 +92,4 @@ Sering kali, saat menghadapi masalah moral, kita terjebak dalam kesalahan logika
 
 ### Yang Perlu Kamu Ingat
 
-Tujuan penalaran etis adalah menjadi **paling sadar**. Dengan menggabungkan logika dan pertimbangan nilai, kita bisa mengambil keputusan yang cerdas secara strategis sekaligus bertanggung jawab secara moral.
+Tujuan penalaran etis adalah menjadi **lebih sadar** saat mengambil keputusan. Dengan menggabungkan logika dan pertimbangan nilai, kita bisa mengambil keputusan yang cerdas secara strategis sekaligus bertanggung jawab secara moral.
