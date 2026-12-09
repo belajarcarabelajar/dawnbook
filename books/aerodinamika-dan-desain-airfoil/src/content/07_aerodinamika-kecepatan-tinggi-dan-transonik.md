@@ -29,7 +29,7 @@ Ketika pesawat terbang pada kecepatan subsonik rendah, gelombang tekanan akustik
 
 #### Mekanisme Pembentukan Gelombang Kejut Lokal
 
-Meskipun badan pesawat terbang pada kecepatan jelajah subsonik bebas (misalnya $M_\infty = 0{,}80$), aliran udara yang melintasi kelengkungan permukaan atas (*extrados*) airfoil akan berakselerasi melebihi kecepatan aliran bebas. Kecepatan aliran bebas terendah yang membuat kecepatan lokal pada titik tertentu di permukaan sayap tepat mencapai $M = 1{,}0$ didefinisikan sebagai **Angka Mach Kritis** ($M_{\text{crit}}$).
+Meskipun badan pesawat terbang pada kecepatan jelajah aliran bebas di bawah kecepatan suara (misalnya $M_\infty = 0{,}80$), aliran udara yang melintasi kelengkungan permukaan atas (*extrados*) airfoil akan berakselerasi melebihi kecepatan aliran bebas. Kecepatan aliran bebas terendah yang membuat kecepatan lokal pada titik tertentu di permukaan sayap tepat mencapai $M = 1{,}0$ didefinisikan sebagai **Angka Mach Kritis** ($M_{\text{crit}}$).
 
 Setelah kecepatan jelajah melampaui $M_{\text{crit}}$, kantung supersonik lokal ($M > 1{,}0$) terbentuk di atas permukaan sayap. Aliran supersonik lokal ini pada akhirnya harus melambat kembali ke kecepatan subsonik saat mendekati tepi belakang (*trailing edge*). Transisi perlambatan mendadak dari rezim supersonik ke subsonik ini dimediasi oleh gelombang kejut normal (*normal shock wave*).
 
@@ -94,7 +94,7 @@ $$
 M_{\text{eff}} = 0{,}80 \cdot \cos(30^\circ) \approx 0{,}80 \cdot 0{,}8660 = 0{,}6928
 $$
 
-Meskipun pesawat secara keseluruhan melaju pada $M_\infty = 0{,}80$ (sudah berada di dalam rezim transonik), penampang sayap secara aerodinamis hanya merasakan aliran udara efektif sebesar $M_{\text{eff}} \approx 0{,}69$, yang berada sepenuhnya di dalam domain subsonik aman di bawah $M_{\text{crit}}$. Strategi ini menjadi fondasi rekayasa bagi hampir seluruh pesawat angkut jet komersial dan militer modern.
+Meskipun pesawat secara keseluruhan melaju pada $M_\infty = 0{,}80$ (sudah berada di dalam rezim transonik), penampang sayap secara aerodinamis hanya merasakan aliran udara efektif sebesar $M_{\text{eff}} \approx 0{,}69$, yang berada di dalam domain subsonik dan kemungkinan besar di bawah $M_{\text{crit}}$. Strategi ini menjadi fondasi rekayasa bagi hampir seluruh pesawat angkut jet komersial dan militer modern.
 
 ### Ringkasan Konsep Kunci
 
