@@ -66,7 +66,7 @@ Dalam dunia teknis, bias ini sering muncul saat seseorang mempelajari bahasa pem
 Bayangkan sebuah tugas untuk mengoptimalkan kode pengolah data.
 
 - **Junior (Peak of Mt. Stupid):** *"Oh, ini gampang! Cukup pakai nested loop dan selesai dalam 5 menit. Saya paling jago di tim ini!"*
-- **Senior (Valley of Despair/Slope of Enlightenment):** *"Hm, ini kompleks. Kita harus mempertimbangkan kompleksitas waktu $O(n^2)$, penggunaan memori, dan potensi kebocoran data. Saya harus meriset algoritma yang lebih efisien dulu."*
+- **Senior (Slope of Enlightenment/Plateau of Sustainability):** *"Hm, ini kompleks. Kita harus mempertimbangkan kompleksitas waktu $O(n^2)$, penggunaan memori, dan potensi kebocoran data. Saya harus meriset algoritma yang lebih efisien dulu."*
 
 Ambil contoh tugas mencari data yang muncul ganda. Si junior membandingkan setiap data dengan semua data sesudahnya satu per satu dan yakin itulah solusi terbaik, padahal cara itu memang cepat ditulis tetapi tidak efisien untuk data berskala besar. Si senior cukup menelusuri data sekali sambil mencatat data yang sudah pernah muncul, dengan sadar bahwa catatan itu memakai memori tambahan demi kecepatan.
 

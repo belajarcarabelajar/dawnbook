@@ -68,9 +68,9 @@ $$
 $$
 </div>
 
-Pandangan hanya diperbarui bila bobot bukti lebih dari 0,5 (ambang ini angka ilustrasi). Bila bobotnya 0,5 atau kurang, keyakinan lama dipertahankan, tetapi bukti itu dipertimbangkan sebagai anomali.
+Menurut rumus ini, bukti berbobot kecil juga memperbarui keyakinan dengan pergeseran yang kecil. Bukti berbobot besar menggesernya lebih jauh.
 
-Ambil contoh dengan angka ilustrasi. Kamu sangat yakin pada sebuah opini (0,9), lalu muncul bukti baru yang menunjukkan hal sebaliknya (0,1). Bukti ini sangat valid dan saintifik, sehingga bobotnya 0,8, di atas ambang 0,5.
+Ambil contoh dengan angka ilustrasi. Kamu sangat yakin pada sebuah opini (0,9), lalu muncul bukti baru yang menunjukkan hal sebaliknya (0,1). Bukti ini sangat valid dan saintifik, sehingga bobotnya 0,8.
 
 | Langkah | Hitungan | Hasil |
 | --- | --- | --- |
@@ -88,4 +88,4 @@ Membangun objektivitas berarti menjadi manusia yang lebih bijaksana, yang mampu 
 
 **Langkah Terakhir Kamu:** Mulai hari ini, sadari setiap kali kamu merasa "paling benar". Jadikan perasaan itu sebagai alarm untuk berhenti sejenak, menarik napas, dan bertanya pada diri sendiri, *"Apa yang mungkin saya lewatkan?"*
 
-> **Pesan Penutup:** Perjalanan mengenal cognitive bias adalah perjalanan seumur hidup. Teruslah membaca, teruslah bertanya, dan yang terpenting, teruslah meragukan kepastian-kepastian semu dalam pikiran kamu sendiri. Hanya dengan cara itulah, kamu bisa melihat dunia sebagaimana adanya, tanpa diwarnai keinginanmu sendiri.
+> **Pesan Penutup:** Perjalanan mengenal cognitive bias adalah perjalanan seumur hidup. Teruslah membaca, teruslah bertanya, dan yang terpenting, teruslah meragukan kepastian-kepastian semu dalam pikiran kamu sendiri. Hanya dengan cara itulah, kamu bisa melihat dunia dengan lebih jernih, dengan semakin sedikit diwarnai keinginanmu sendiri.
