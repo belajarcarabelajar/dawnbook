@@ -30,7 +30,7 @@ Rezeki kecil punya tugas lain. Ia menjaga si petani tetap bergerak selama panen 
 
 Hidup di luar gim juga berjalan dari panen ke panen, entah gaji bulanan, honor proyek, atau hasil usaha yang baru cair di akhir. Masalahnya, pengeluaran tak terduga tidak pernah menunggu tanggal gajian. Di Mother's Hill, tanaman liar tumbuh kembali di tempat yang sama, jadi si petani tahu ke mana harus melangkah besok pagi. Di luar gim, kepastian semacam itu jarang ada, sehingga bantalan paling baik dikumpulkan ketika keadaan masih tenang, jauh sebelum tagihan datang.
 
-Federal Reserve bertanya kepada orang dewasa di Amerika Serikat bagaimana mereka akan menutup pengeluaran darurat sebesar 400 dolar AS yang muncul tiba-tiba. Dalam rilis hasil SHED 2025, 63 persen menjawab dengan uang tunai atau yang setara, sama seperti tahun sebelumnya. Itu jawaban atas situasi andaian di negara lain, jadi angkanya tidak bisa dipindahkan begitu saja ke sini. Lebih dari sepertiga responden tidak memilih jawaban itu, dan bagian inilah yang terasa dekat.
+Federal Reserve bertanya kepada orang dewasa di Amerika Serikat bagaimana mereka akan menutup pengeluaran darurat sebesar 400 dolar AS yang muncul tiba-tiba. Dalam laporan SHED yang dirilis tahun 2025 (survei tahun 2024), 63 persen menjawab dengan uang tunai atau yang setara, sama seperti tahun sebelumnya. Itu jawaban atas situasi andaian di negara lain, jadi angkanya tidak bisa dipindahkan begitu saja ke sini. Lebih dari sepertiga responden tidak memilih jawaban itu, dan bagian inilah yang terasa dekat.
 
 Seberapa tebal bantalan yang wajar? Sebuah artikel KPKNL Lahat di situs DJKN Kemenkeu menyarankan orang dengan penghasilan tetap menyiapkan dana darurat paling sedikit tiga bulan pengeluaran, ditambah asuransi dasar, sebelum mulai berinvestasi. Tiga bulan itu baru batas bawahnya.
 
@@ -40,6 +40,6 @@ Cara mengumpulkannya bisa meniru pagi di Mother's Hill, sedikit demi sedikit dan
 
 - Tanaman liar di bukit tumbuh lagi setiap pagi, dan dermaga menunggu dengan jorannya. Nilainya kecil, tetapi bisa diambil lagi besok.
 - Uang besar datang dari ladang; rezeki kecil hanya membuatmu terus bergerak selama menunggu.
-- Dalam survei Federal Reserve 2025, 63 persen orang dewasa di AS akan menutup pengeluaran darurat 400 dolar AS dengan uang tunai atau yang setara. Artikel DJKN menyarankan dana darurat paling sedikit tiga bulan pengeluaran sebagai batas bawah sebelum berinvestasi.
+- Dalam laporan Federal Reserve yang dirilis 2025 (survei 2024), 63 persen orang dewasa di AS akan menutup pengeluaran darurat 400 dolar AS dengan uang tunai atau yang setara. Artikel DJKN menyarankan dana darurat paling sedikit tiga bulan pengeluaran sebagai batas bawah sebelum berinvestasi.
 
 Koin-koin kecil dari bukit dan dermaga lama-lama menumpuk, sementara bengkel Saibara menunggu dengan tawaran alat yang lebih baik.
