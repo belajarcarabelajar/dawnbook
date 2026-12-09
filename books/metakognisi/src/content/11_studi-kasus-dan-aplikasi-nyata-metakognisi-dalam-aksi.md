@@ -21,7 +21,7 @@ Mari kita lihat beberapa contoh praktis saat pola pikir ini diterapkan dalam ber
 	- Selesai mengerjakan soal latihan, Ardi akan membedah di mana letak kesalahannya. Setelah mencocokkan jawaban, ia mencari tahu *kenapa* logikanya bisa keliru.
 	- Kebiasaan ini membantunya menyesuaikan strategi untuk materi statistika yang lebih rumit pada minggu berikutnya.
 
-**Hasil dan Pembelajaran:** Cara belajar Ardi tidak lagi membabi buta. Nilai ujiannya mulai merangkak naik dan stabil. Ia hafal rumus statistika dan menemukan ritme belajar yang cocok untuk dirinya. Rasa cemas saat ujian pun turun karena ia tahu betul sejauh mana persiapan yang sudah dilakukan.
+**Hasil dan Pembelajaran:** Cara belajar Ardi tidak lagi membabi buta. Nilai ujiannya mulai merangkak naik dan stabil. Ia lebih paham konsep statistika dan menemukan ritme belajar yang cocok untuk dirinya. Rasa cemas saat ujian pun turun karena ia tahu betul sejauh mana persiapan yang sudah dilakukan.
 
 ## 2. Merumuskan Keputusan di Lingkungan Kerja
 
