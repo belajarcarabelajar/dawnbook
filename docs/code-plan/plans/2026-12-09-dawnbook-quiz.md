@@ -138,10 +138,10 @@ flowchart TD
 | AC-7 | T7 | live `/api/quiz` answers 401 signed out; a live pilot chapter carries the block |
 
 - [x] AC-1
-- [ ] AC-2
-- [ ] AC-3
-- [ ] AC-4
-- [ ] AC-5
+- [x] AC-2
+- [x] AC-3
+- [x] AC-4
+- [x] AC-5
 - [ ] AC-6
 - [ ] AC-7
 
@@ -150,20 +150,20 @@ flowchart TD
 - [x] Step 2: `tests/books/quiz-data.test.ts`: keys exist as chapters, 4 options, valid `answer_index`, each `evidence_quote` found in its chapter (whitespace and Markdown emphasis normalised as in `kuis_cek.py`); run, exit 0; plant one wrong quote in a scratch copy, exit 1.
 
 ### Task T2: D1 table and /api/quiz
-- [ ] Step 1: write `tests/functions/api/quiz.test.ts` (pattern of `progress.test.ts`) and a `0008` case in `tests/db/migrations.test.ts`; run, exit 1.
-- [ ] Step 2: `db/migrations/0008_quiz_scores.sql` and `functions/api/quiz.ts`; run, exit 0.
+- [x] Step 1: write `tests/functions/api/quiz.test.ts` (pattern of `progress.test.ts`) and a `0008` case in `tests/db/migrations.test.ts`; run, exit 1.
+- [x] Step 2: `db/migrations/0008_quiz_scores.sql` and `functions/api/quiz.ts`; run, exit 0. `chapterPath` is limited to one file directly under `content/` (no sub-folder, no `..`).
 
 ### Task T3: Inject the quiz block
-- [ ] Step 1: write `tests/scripts/inject-quiz.test.ts` against `scripts/quiz/inject-quiz.ts` exports; run, exit 1.
-- [ ] Step 2: implement `inject-quiz.ts` and call it from `processDirectory` in `inject-gating.ts`; run, exit 0, plus `tests/scripts/inject-gating-preferred-source.test.ts` exit 0.
+- [x] Step 1: write `tests/scripts/inject-quiz.test.ts` against `scripts/quiz/inject-quiz.ts` exports; run, exit 1.
+- [x] Step 2: implement `inject-quiz.ts` and call it from `processDirectory` in `inject-gating.ts`; run, exit 0, plus `tests/scripts/inject-gating-preferred-source.test.ts` exit 0.
 
 ### Task T4: Chapter UI
-- [ ] Step 1: write `tests/books/shared-script-quiz.test.ts` (harness of `shared-script.test.ts`); run, exit 1.
-- [ ] Step 2: IIFE in `books/shared-script.js`, styles in `books/shared-header.css` (theme variables); run both shared-script tests, exit 0.
+- [x] Step 1: write `tests/books/shared-script-quiz.test.ts` (harness of `shared-script.test.ts`); run, exit 1.
+- [x] Step 2: IIFE in `books/shared-script.js`, styles in `books/shared-header.css` (theme variables); run both shared-script tests, exit 0.
 
 ### Task T5: Hub /kuis page
-- [ ] Step 1: write `tests/scripts/hub-quiz-page.test.ts` and add `/kuis` to `hub-inline-scripts.test.ts`; run, exit 1.
-- [ ] Step 2: page in `generateSitePages` (noindex), `hub-scripts/quiz-scores.js` in the copy loop, side-nav link, i18n strings; run, exit 0.
+- [x] Step 1: write `tests/scripts/hub-quiz-page.test.ts` and add `/kuis` to `hub-inline-scripts.test.ts`; run, exit 1.
+- [x] Step 2: page in `generateSitePages` (noindex), `hub-scripts/quiz-scores.js` in the copy loop, side-nav link, i18n strings; run, exit 0.
 
 ### Task T6: Integrate, gates, PR
 - [ ] Step 1: merge the four slices; typecheck and all quiz test files exit 0 (ma-run).
