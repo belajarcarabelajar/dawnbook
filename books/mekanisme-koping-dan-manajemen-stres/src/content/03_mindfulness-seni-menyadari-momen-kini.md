@@ -23,9 +23,11 @@ Di samping sisi spiritualnya, mindfulness memiliki dasar biologis yang kuat. Saa
 
 Melalui praktik mindfulness yang konsisten, kita melatih **korteks prefrontal** (*prefrontal cortex*, pusat logika dan kendali diri) untuk mengambil alih kendali. Secara matematis, tingkat stres $S$ dapat dianggap berbanding terbalik dengan tingkat kesadaran saat ini $C$ dan penerimaan $A$:
 
+<div>
 $$
 S \approx \frac{1}{C \times A}
 $$
+</div>
 
 Artinya, semakin tinggi kesadaran kita akan momen kini ($C$) dan semakin besar penerimaan kita tanpa menghakimi ($A$), maka persepsi stres ($S$) akan menurun.
 

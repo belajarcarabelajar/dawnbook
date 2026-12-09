@@ -38,9 +38,11 @@ Ada pepatah yang mengatakan, *"Kamu adalah apa yang kamu makan."* Dalam konteks 
 
 Saat kita stres, kita sering menginginkan makanan manis (*comfort food*). Namun, lonjakan gula menyebabkan lonjakan insulin, yang kemudian diikuti oleh penurunan kadar gula darah secara drastis. Penurunan drastis ini dianggap sebagai keadaan darurat oleh tubuh, sehingga memicu pelepasan **kortisol tambahan**.
 
+<div>
 $$
 \text{Gula Tinggi} \rightarrow \uparrow \text{Insulin} \rightarrow \downarrow \text{Gula Darah Drastis} \rightarrow \uparrow \text{Kortisol}
 $$
+</div>
 
 #### Nutrisi Penunjang Ketahanan Stres
 

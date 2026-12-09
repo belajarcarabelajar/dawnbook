@@ -14,9 +14,11 @@ Dalam istilah psikologis, stres sering dilihat sebagai ketidakseimbangan antara 
 
 Untuk memahaminya lebih dalam, kita bisa melihat stres melalui persamaan sederhana berikut:
 
+<div>
 $$
 \text{Stres} = \frac{\text{Tuntutan (Stresor)}}{\text{Sumber Daya (Koping)}}
 $$
+</div>
 
 Jika **Tuntutan** lebih besar daripada **Sumber Daya** yang kamu miliki, maka tingkat stres akan meningkat. Sebaliknya, dengan memperkuat sumber daya (mekanisme koping), beban stres akan terasa lebih ringan.
 
