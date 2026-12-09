@@ -82,7 +82,7 @@ Bayangkan kamu menghadapi tugas berat seperti menulis esai atau laporan. Otak ka
 ## Ringkasan Bab Ini
 
 - **Motivasi adalah proses biologis** yang berjalan lewat mekanisme saraf, dan keteguhan mental hanya salah satu bagiannya.
-- **Otak berfungsi sebagai mesin prediksi** yang terus-menerus menghitung kelayakan suatu tindakan berdasarkan nisbah imbalan dan usaha.
+- **Otak berfungsi sebagai mesin prediksi** yang terus-menerus menghitung kelayakan suatu tindakan berdasarkan pertimbangan imbalan dan usaha.
 - **Dopamin** adalah molekul utama yang mendorong tindakan.
 - Memahami formulasi motivasi biologis membantu kamu mengubah kebiasaan sendiri untuk mengatasi penundaan pekerjaan.
 

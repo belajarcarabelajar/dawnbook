@@ -89,7 +89,7 @@ Mengapa kita sering kali sulit berhenti menggulir media sosial meskipun menyadar
 
 | Komponen Otak | Analogi Kendaraan | Fungsi Utama |
 | :--- | :--- | :--- |
-| **VTA** | Mesin / Pabrik Bensin | Memproduksi dan menyalurkan dopamin ke jalur mesolimbik. |
+| **VTA** | Pabrik Bahan Bakar | Memproduksi dan menyalurkan dopamin ke jalur mesolimbik. |
 | **Nucleus Accumbens (NAc)** | Pedal Gas | Mengubah dorongan dopaminergik menjadi tindakan fisik konkret. |
 | **Prefrontal Cortex (PFC)** | CEO / Rem / Kemudi | Menganalisis konsekuensi, mengatur impuls, dan menentukan arah jangka panjang. |
 
