@@ -37,9 +37,11 @@ Secara matematis, kita bisa melihatnya sebagai rasio: $\text{Efisiensi} = \frac{
 
 Efektivitas menitikberatkan pada pencapaian tujuan. Fokusnya adalah **Hasil Akhir**. Apakah tujuan awal tercapai?
 
+<div>
 $$
 \text{Efektivitas} = \frac{\text{Hasil Aktual}}{\text{Target yang Ditetapkan}}
 $$
+</div>
 
 *Contoh:* Jika target perusahaan adalah menjual 1.000 unit dan berhasil tercapai, maka tindakan tersebut efektif.
 
@@ -244,7 +246,12 @@ Mengambil keputusan adalah tugas inti seorang manajer. Keputusan yang baik didas
 1. **Identifikasi Masalah:** Menemukan akar permasalahan yang sebenarnya di balik gejala yang tampak di permukaan.
 2. **Menentukan Kriteria Keputusan:** Menetapkan faktor-faktor penting yang memengaruhi hasil, seperti biaya, standar kualitas, serta waktu pengerjaan.
 3. **Pembobotan Kriteria:** Menilai tingkat kepentingan masing-masing faktor karena tidak semua hal memiliki prioritas yang setara. Di sini, manajer dapat menggunakan rumus matematis:
-   $$\text{Total Skor} = \sum_{i=1}^{n} (\text{Bobot}_i \times \text{Nilai}_i)$$
+
+   <div>
+   $$
+   \text{Total Skor} = \sum_{i=1}^{n} (\text{Bobot}_i \times \text{Nilai}_i)
+   $$
+   </div>
 
 4. **Menyusun Alternatif Pilihan:** Merumuskan berbagai opsi solusi yang layak dicoba.
 5. **Menganalisis Pilihan:** Menguji dan menilai setiap alternatif secara objektif menggunakan kriteria yang sudah disepakati.
@@ -274,7 +281,12 @@ Dunia nyata jauh lebih kompleks daripada model matematika. Manajer sering kali h
 - **Bounded Rationality (Rasionalitas Terbatas):** Gagasan dari Herbert Simon yang menjelaskan bahwa keterbatasan waktu dan kemampuan berpikir membuat manusia cenderung memilih opsi yang dirasa cukup memuaskan (*satisficing*) dan jarang menghasilkan keputusan yang benar-benar optimal.
 - **Intuisi yang Terdidik:** Kemampuan ini melampaui tebakan biasa karena bersumber dari pengenalan pola bawah sadar yang terbentuk lewat pengalaman bertahun-tahun di lapangan.
 - **Analisis Probabilitas:** Pemanfaatan data statistik untuk mengukur dan memperkirakan risiko. Salah satu caranya adalah menghitung nilai harapan atau $\text{EV}$ (*Expected Value*) dengan rumus:
-   $$\text{EV} = \sum (\text{Probabilitas} \times \text{Hasil})$$
+
+   <div>
+   $$
+   \text{EV} = \sum (\text{Probabilitas} \times \text{Hasil})
+   $$
+   </div>
 
 Sebagai contoh, keputusan cepat yang diambil di bawah tekanan waktu dengan data terbatas menunjukkan penerapan rasionalitas terbatas ini dalam situasi nyata.
 
@@ -510,9 +522,11 @@ Dalam literatur manajemen, Actuating sering juga disebut sebagai *Directing* (Pe
 
 Secara matematis, keberhasilan Actuating dapat dilihat sebagai fungsi dari:
 
+<div>
 $$
 E = f(K, M, S)
 $$
+</div>
 
 di mana:
 - $E$ = *Execution* (eksekusi/hasil)
@@ -827,9 +841,11 @@ Evaluasi kinerja adalah proses sistematis untuk menilai sejauh mana hasil kerja 
 
 Dalam proses evaluasi, kita menggunakan konsep varians. Secara matematis, varians dirumuskan sebagai:
 
+<div>
 $$
 V = A - S
 $$
+</div>
 
 Dalam rumus tersebut, $V$ melambangkan varians atau penyimpangan, $A$ merupakan *actual result* (hasil aktual), dan $S$ adalah *standard* (target atau rencana).
 
@@ -961,9 +977,11 @@ Dua fungsi ini sering disebut sebagai "si kembar" dalam manajemen. Hubungan erat
 
 Secara matematis, efektivitas manajemen ($E$) dapat digambarkan sebagai fungsi dari keselarasan antara target ($T$) dan realisasi ($R$):
 
+<div>
 $$
-E = \frac{R}{T} \times 100 \text{\%}
+E = \frac{R}{T} \times 100 \%
 $$
+</div>
 
 Dalam hal ini, $T$ berasal dari *Planning* dan $R$ didapatkan melalui *Controlling*.
 
@@ -1078,9 +1096,11 @@ Manajer modern menggunakan metrik spesifik yang terukur secara digital untuk mem
 
 Jika ingin menghitung efisiensi produksi dalam sistem digital, kita bisa menggunakan rumus dasar efisiensi berikut:
 
+<div>
 $$
-\text{Efisiensi} = \left( \frac{\text{Output Aktual}}{\text{Input Aktual}} \right) \times 100 \text{\%}
+\text{Efisiensi} = \left( \frac{\text{Output Aktual}}{\text{Input Aktual}} \right) \times 100 \%
 $$
+</div>
 
 Namun, dengan pembelajaran mesin (*machine learning*), sistem bahkan bisa memprediksi kapan mesin membutuhkan perawatan (*predictive maintenance*) sebelum terjadi kerusakan. Langkah ini merupakan bentuk pengawasan preventif yang jauh lebih cerdas.
 
@@ -1278,8 +1298,8 @@ Nurhikmah, N. (2024). Educational management functions: Planning, organizing, ac
 Robbins, S. P., & Coulter, M. (2021). *Management* (edisi ke-15). Pearson. [https://www.pearson.com/nl/en_NL/higher-education/subject-catalogue/business-and-management/Management-15e-Robbins-Coulter.html](https://www.pearson.com/nl/en_NL/higher-education/subject-catalogue/business-and-management/Management-15e-Robbins-Coulter.html)
 
 Terry, G. R. (1972). *Principles of management* (edisi ke-6). Richard D. Irwin. [https://openlibrary.org/books/OL13797349M](https://openlibrary.org/books/OL13797349M)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -2419,8 +2439,8 @@ Sudaryat, Y., & Kuswari, U. (2021). Dinamika Perubahan Nilai Rasa Bahasa: Analis
 Traugott, E. C., & Dasher, R. B. (2001). *Regularity in Semantic Change*. Cambridge University Press. [https://doi.org/10.1017/CBO9780511486500](https://doi.org/10.1017/CBO9780511486500)
 
 Ullmann, S. (1962). *Semantics: An Introduction to the Science of Meaning*. Basil Blackwell. [https://books.google.com/books/about/Semantics.html?id=VcWkO7XZ250C](https://books.google.com/books/about/Semantics.html?id=VcWkO7XZ250C)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -2468,9 +2488,11 @@ Salah satu pilar utama aerodinamika adalah prinsip yang dirumuskan oleh Daniel B
 
 Secara matematis, untuk aliran tunak (*steady flow*), persamaannya dirumuskan sebagai berikut:
 
+<div>
 $$
 P + \frac{1}{2}\rho v^2 + \rho gh = \text{konstan}
 $$
+</div>
 
 Keterangan variabel:
 
@@ -2482,9 +2504,11 @@ Keterangan variabel:
 
 Dalam konteks sayap pesawat, persamaan ini dapat disederhanakan karena perbedaan ketinggian ($h$) antara sisi atas dan bawah profil sayap sangat kecil:
 
+<div>
 $$
 P_{\text{atas}} + \frac{1}{2}\rho v_{\text{atas}}^2 = P_{\text{bawah}} + \frac{1}{2}\rho v_{\text{bawah}}^2
 $$
+</div>
 
 ### Analogi Jendela Kereta
 
@@ -2547,13 +2571,17 @@ Konsep dasar aerodinamika ini juga diaplikasikan pada berbagai inovasi teknologi
 
 Sebuah drone berbobot $20 \text{ N}$ dirancang dengan luas efektif sayap sebesar $0{,}5 \text{ m}^2$. Perhitungan perbedaan tekanan minimum yang dibutuhkan untuk menopang beban drone adalah:
 
+<div>
 $$
 F = \Delta P \times A
 $$
+</div>
 
+<div>
 $$
 \Delta P = \frac{F}{A} = \frac{20 \text{ N}}{0{,}5 \text{ m}^2} = 40 \text{ Pa}
 $$
+</div>
 
 Dengan demikian, sistem aerodinamika harus mampu menghasilkan perbedaan tekanan rata-rata minimal $40 \text{ Pa}$ antara permukaan bawah dan permukaan atas sayap agar drone dapat melayang seimbang.
 
@@ -2619,9 +2647,11 @@ Performa aerodinamika sayap dikendalikan oleh parameter geometris terukur yang d
 
 Ketebalan airfoil ($t$) diukur sebagai jarak antara permukaan atas dan permukaan bawah tegak lurus terhadap garis kord pada setiap stasiun $x/c$. Parameter kunci dalam perancangan adalah ketebalan relatif maksimum (*maximum relative thickness*):
 
+<div>
 $$
-\text{Relative Thickness} = \frac{t_{\max}}{c} \times 100\text{\%}
+\text{Relative Thickness} = \frac{t_{\max}}{c} \times 100\%
 $$
+</div>
 
 Kategori ketebalan relatif dan karakteristik penggunaannya:
 
@@ -2691,9 +2721,11 @@ Prinsip Bernoulli untuk aliran fluida tak termampatkan (*incompressible*) dan ta
 
 Secara matematis, hubungan kekekalan energi mekanik aliran dinyatakan dalam Persamaan Bernoulli:
 
+<div>
 $$
 P + \frac{1}{2} \rho v^2 = \text{konstan}
 $$
+</div>
 
 Keterangan parameter:
 
@@ -2713,9 +2745,11 @@ Hukum Ketiga Newton menyatakan bahwa setiap aksi gaya menghasilkan reaksi gaya y
 
 Untuk menguantifikasi besaran gaya angkat yang dihasilkan oleh suatu sistem aerodinamika, perancang menggunakan persamaan aerodinamika standar:
 
+<div>
 $$
 L = \frac{1}{2} \rho v^2 S C_L
 $$
+</div>
 
 Keterangan variabel:
 
@@ -2804,9 +2838,11 @@ Gaya hambat merupakan komponen gaya aerodinamika total yang bekerja sejajar dan 
 
 Sama halnya dengan gaya angkat, besarnya gaya hambat dipengaruhi oleh densitas fluida, kuadrat kecepatan aliran relatif, luas permukaan referensi, serta geometri dan orientasi benda terhadap aliran. Secara matematis, gaya hambat ($D$) dirumuskan sebagai:
 
+<div>
 $$
 D = \frac{1}{2} \rho v^2 S C_D
 $$
+</div>
 
 Keterangan parameter:
 
@@ -2846,9 +2882,11 @@ Interaksi antara kedua komponen hambat terhadap perubahan kecepatan jelajah memi
 
 Penjumlahan kedua komponen menghasilkan kurva gaya hambat total (*Total Drag Curve*) yang membentuk kurva karakteristik berbentuk huruf U. Formulasi koefisien hambat total dinyatakan melalui polar hambat parabola (*parabolic drag polar*):
 
+<div>
 $$
 C_{D,\text{total}} = C_{D,0} + \frac{C_L^2}{\pi \cdot e \cdot \text{AR}}
 $$
+</div>
 
 Keterangan parameter:
 
@@ -3075,9 +3113,11 @@ Perbedaan tersebut mencerminkan salah satu parameter penting dalam desain aerodi
 
 Secara fundamental, *Aspect Ratio* ($\text{AR}$) merupakan perbandingan antara bentang sayap (*wingspan*) dengan lebar rata-rata kord sayap. Karena sayap pesawat pada umumnya meruncing (*tapered*) serta menyapu ke belakang (*swept*), perumusan standar $\text{AR}$ didefinisikan sebagai:
 
+<div>
 $$
 \text{AR} = \frac{b^2}{S}
 $$
+</div>
 
 Keterangan parameter:
 
@@ -3096,9 +3136,11 @@ Dalam analisis efisiensi bahan bakar, parameter hambatan yang menjadi perhatian 
 
 Hubungan matematis antara $\text{AR}$ dan koefisien gaya hambat induksi dinyatakan melalui persamaan:
 
+<div>
 $$
 C_{D,i} = \frac{C_L^2}{\pi \cdot \text{AR} \cdot e}
 $$
+</div>
 
 Keterangan parameter:
 
@@ -3151,16 +3193,28 @@ Sebaliknya, pesawat tempur dirancang dengan $\text{AR}$ rendah (berkisar antara 
 Bandingkan dua konfigurasi sayap dengan luas referensi yang identik ($S = 100\text{ m}^2$):
 
 1. **Konfigurasi A (Bentang Pendek / Kord Lebar):** Bentang sayap $b = 20\text{ m}$.
-   $$\text{AR}_A = \frac{20^2}{100} = 4$$
+
+   <div>
+   $$
+   \text{AR}_A = \frac{20^2}{100} = 4
+   $$
+   </div>
 
 2. **Konfigurasi B (Bentang Panjang / Ramping):** Bentang sayap $b = 40\text{ m}$.
-   $$\text{AR}_B = \frac{40^2}{100} = 16$$
+
+   <div>
+   $$
+   \text{AR}_B = \frac{40^2}{100} = 16
+   $$
+   </div>
 
 Dengan asumsi kedua pesawat beroperasi pada koefisien gaya angkat yang sama ($C_L$) dan faktor efisiensi Oswald identik ($e$), rasio koefisien *induced drag* adalah:
 
+<div>
 $$
 \frac{C_{D,i,B}}{C_{D,i,A}} = \frac{\text{AR}_A}{\text{AR}_B} = \frac{4}{16} = \frac{1}{4} = 0{,}25
 $$
+</div>
 
 Konfigurasi B menghasilkan gaya hambat induksi empat kali lebih kecil (pengurangan sebesar $75\text{\%}$) dibandingkan Konfigurasi A. Hal ini menjelaskan arah evolusi desain pesawat modern yang terus mendorong peningkatan nilai *Aspect Ratio*.
 
@@ -3184,9 +3238,11 @@ Perilaku fluida pada kecepatan tinggi dapat dianalogikan dengan interaksi mekani
 
 Parameter fundamental dalam analisis aliran kecepatan tinggi adalah **Angka Mach** ($M$), yaitu rasio tanpa dimensi antara kecepatan gerak relatif fluida ($v$) terhadap kecepatan suara lokal ($a$) pada medium tersebut:
 
+<div>
 $$
 M = \frac{v}{a}
 $$
+</div>
 
 Kecepatan suara lokal di atmosfer sangat bergantung pada temperatur termodinamika absolut ($T$), yang dirumuskan melalui hubungan gas ideal $a = \sqrt{\gamma R T}$, dengan $\gamma$ adalah rasio kalor jenis ($\gamma = 1{,}4$ untuk udara) dan $R$ adalah konstanta gas spesifik. Oleh karena temperatur atmosfer menurun seiring bertambahnya ketinggian pada lapisan troposfer, kecepatan suara lokal juga menurun pada elevasi jelajah yang lebih tinggi.
 
@@ -3223,9 +3279,11 @@ Pada awal era pengembangan pesawat jet tempur dan komersial, peningkatan hambata
 
 Koefisien gaya hambat total pada rezim transonik dirumuskan sebagai:
 
+<div>
 $$
 C_d = C_{d,0} + C_{d,i} + \Delta C_{d,\text{wave}}
 $$
+</div>
 
 Dengan:
 - $C_{d,0}$ adalah koefisien hambat parasitik (gesekan permukaan dan bentuk).
@@ -3260,15 +3318,19 @@ Prinsip fisika di balik sayap sapu didasarkan pada konsep bahwa respons aerodina
 
 Dengan memberikan sudut sapuan $\Lambda$, angka Mach efektif ($M_{\text{eff}}$) yang dirasakan langsung oleh profil sayap berkurang menjadi:
 
+<div>
 $$
 M_{\text{eff}} = M_\infty \cos(\Lambda)
 $$
+</div>
 
 Sebagai ilustrasi kuantitatif, tinjau pesawat jet yang terbang pada kecepatan jelajah $M_\infty = 0{,}80$ dengan sudut sapuan sayap $\Lambda = 30^\circ$:
 
+<div>
 $$
 M_{\text{eff}} = 0{,}80 \cdot \cos(30^\circ) \approx 0{,}80 \cdot 0{,}8660 = 0{,}6928
 $$
+</div>
 
 Meskipun pesawat secara keseluruhan melaju pada $M_\infty = 0{,}80$ (sudah berada di dalam rezim transonik), penampang sayap secara aerodinamis hanya merasakan aliran udara efektif sebesar $M_{\text{eff}} \approx 0{,}69$, yang berada di dalam domain subsonik dan kemungkinan besar di bawah $M_{\text{crit}}$. Strategi ini menjadi fondasi rekayasa bagi hampir seluruh pesawat angkut jet komersial dan militer modern.
 
@@ -3299,9 +3361,11 @@ Bayangkan ketika memegang selembar papan tipis di luar jendela mobil yang sedang
 
 **Definisi:** Pusat Tekanan (*Center of Pressure*) adalah titik pada garis kord (*chord line*) profil airfoil tempat resultan total distribusi gaya aerodinamika (gaya angkat dan gaya hambat) bekerja. Pada titik $\text{CP}$, jumlah momen resultan aerodinamika bernilai nol:
 
+<div>
 $$
 M_{\text{CP}} = 0
 $$
+</div>
 
 #### Karakteristik Utama $\text{CP}$
 
@@ -3316,17 +3380,21 @@ Karena posisi $\text{CP}$ terus berpindah seiring perubahan sudut serang, peranc
 
 **Definisi:** Pusat Aerodinamika (*Aerodynamic Center*) adalah titik lokasi pada profil airfoil tempat koefisien momen angguk (*pitching moment coefficient*, $C_{m,\text{ac}}$) bernilai konstan terhadap perubahan sudut serang pada rentang aliran linear:
 
+<div>
 $$
 \frac{d C_m}{d \alpha} = 0 \quad \text{atau} \quad \frac{d M_{\text{ac}}}{d \alpha} = 0
 $$
+</div>
 
 #### Karakteristik dan Lokasi $\text{AC}$
 
 Berdasarkan teori airfoil tipis (*thin airfoil theory*) untuk aliran subsonik inkompresibel, posisi $\text{AC}$ terletak pada jarak sekitar $25\text{\%}$ panjang kord (*quarter-chord point*) diukur dari tepi depan (*leading edge*):
 
+<div>
 $$
 x_{\text{ac}} \approx 0{,}25c
 $$
+</div>
 
 Dengan menetapkan $\text{AC}$ sebagai titik acuan, analisis aerodinamika sayap disederhanakan menjadi dua komponen terpisah:
 
@@ -3359,9 +3427,11 @@ Permukaan ekor horizontal dirancang menghasilkan **gaya dorong ke bawah (*tail d
 - **Pusat Massa ($\text{CG}$):** Titik tangkap gaya berat ($W$) mengarah ke bawah di depan $\text{AC}$.
 - **Ekor Horizontal:** Menghasilkan gaya angkat negatif ke bawah untuk menyeimbangkan momen angguk dan menjaga kesetimbangan rotasi:
 
+<div>
 $$
 M_{\text{CG}} = L \cdot (x_{\text{cg}} - x_{\text{ac}}) + M_{\text{ac}} + L_{\text{tail}} \cdot l_t = 0
 $$
+</div>
 
 Keterangan variabel:
 
@@ -3417,17 +3487,21 @@ Lapisan batas (*boundary layer*) adalah lapisan fluida tipis tepat di atas permu
 
 Molekul udara yang bersentuhan langsung dengan permukaan sayap memiliki kecepatan nol relatif terhadap dinding karena gaya adhesi antarmolekul. Kondisi fisik ini dikenal sebagai kondisi tanpa slip (*no-slip condition*):
 
+<div>
 $$
 u(y=0) = 0
 $$
+</div>
 
 Semakin jauh jarak vertikal ($y$) dari permukaan, kecepatan lokal $u(y)$ meningkat secara gradual hingga mendekati kecepatan aliran bebas (*freestream velocity*, $U_{\infty}$).
 
 Ketebalan lapisan batas, yang dilambangkan dengan $\delta$, didefinisikan secara konvensional sebagai jarak tegak lurus dari dinding tempat kecepatan lokal mencapai 99% dari kecepatan aliran bebas:
 
+<div>
 $$
 u(\delta) = 0{,}99 U_{\infty}
 $$
+</div>
 
 ### 2. Aliran Laminar versus Aliran Turbulen
 
@@ -3452,9 +3526,11 @@ Setelah menempuh jarak tertentu di sepanjang permukaan, aliran laminar mengalami
 
 Transisi dari rezim laminar ke turbulen ditentukan oleh parameter tak berdimensi yang disebut Bilangan Reynolds ($\text{Re}$), yaitu rasio antara gaya inersia dan gaya viskos:
 
+<div>
 $$
 \text{Re} = \frac{\rho v L}{\mu}
 $$
+</div>
 
 Keterangan parameter:
 
@@ -3508,9 +3584,11 @@ Sebagai analogi mekanika, fluida yang bergerak melawan kenaikan tekanan menyerup
 
 Gaya angkat dinyatakan melalui persamaan:
 
+<div>
 $$
 L = \frac{1}{2} \rho v^2 S C_L
 $$
+</div>
 
 Saat kondisi *stall* tercapai, nilai $C_L$ telah mencapai titik puncaknya ($C_{L,\text{max}}$) sebelum mengalami penurunan mendadak.
 
@@ -3563,9 +3641,11 @@ Konflik perancangan ini dijembatani oleh **perangkat penambah gaya angkat (*high
 
 Gaya angkat aerodinamika total ($L$) yang menopang bobot pesawat didefinisikan oleh persamaan:
 
+<div>
 $$
 L = \frac{1}{2} \rho v^2 S C_L
 $$
+</div>
 
 Keterangan parameter:
 - $\rho$ menyatakan densitas udara sekitar ($\text{kg/m}^3$).
@@ -3575,9 +3655,11 @@ Keterangan parameter:
 
 Dalam kondisi kesetimbangan terbang mendatar, gaya angkat harus menyeimbangkan berat total pesawat ($L = W$). Kecepatan minimum sebelum pesawat mengalami kehilangan gaya angkat mendadak (*stall speed*, $v_{\text{stall}}$) diturunkan secara langsung dari koefisien gaya angkat maksimum ($C_{L,\max}$):
 
+<div>
 $$
 v_{\text{stall}} = \sqrt{\frac{2W}{\rho S C_{L,\max}}}
 $$
+</div>
 
 Dari persamaan di atas terlihat jelas bahwa untuk memperkecil kecepatan pendaratan ($v_{\text{stall}}$ lebih rendah) tanpa mengubah berat pesawat ($W$), perancang harus memperbesar penyebut, yaitu meningkatkan koefisien gaya angkat maksimum ($C_{L,\max}$) dan/atau memperluas area permukaan efektif sayap ($S$).
 
@@ -3690,9 +3772,11 @@ Secara fisis, winglet berfungsi ganda. Selain bertindak sebagai penghalang fisik
 
 Di area wingtip, medan kecepatan aliran udara memiliki komponen kecepatan lateral (*crossflow*) ke arah dalam akibat sirkulasi vorteks. Ketika aliran *crossflow* ini melewati winglet yang memiliki sudut pasang (*toe angle*) dan lengkungan (*camber*) tertentu, winglet menghasilkan gaya angkat aerodinamis lokal ($L_{\text{winglet}}$) yang mengarah ke dalam. Karena orientasi sudut kemiringan winglet, vektor gaya angkat ini memiliki komponen horizontal yang mengarah ke depan (*thrust component*):
 
+<div>
 $$
 F_{\text{thrust}} \approx L_{\text{winglet}} \cdot \sin(\theta)
 $$
+</div>
 
 *Sebagai ilustrasi intuitif, jika pusaran vorteks diibaratkan angin samping yang berputar, winglet berfungsi seperti layar kapal yang memanfaatkan energi putaran angin tersebut untuk menghasilkan gaya dorong bersih ke arah depan.*
 
@@ -3707,9 +3791,11 @@ $$
 
 Pemasangan perangkat wingtip secara langsung meningkatkan nilai **Faktor Efisiensi Oswald ($e$)** dan rasio aspek efektif ($\text{AR}_{\text{eff}}$). Hubungan matematis ini terlihat pada persamaan koefisien hambatan induksi:
 
+<div>
 $$
 C_{D,i} = \frac{C_L^2}{\pi \cdot \text{AR} \cdot e}
 $$
+</div>
 
 Keterangan variabel:
 
@@ -4012,8 +4098,8 @@ Daftar pustaka berikut memuat buku teks kanonikal, monograf ilmiah, laporan tekn
 - Jacobs, E. N., Ward, K. E., & Pinkerton, R. M. (1933). [The Characteristics of 78 Related Airfoil Sections from Tests in the Variable-Density Wind Tunnel](https://ntrs.nasa.gov/citations/19930091108) (NACA Report No. 460). National Advisory Committee for Aeronautics.
 - Theodorsen, T. (1932). [Theory of Wing Sections of Arbitrary Shape](https://ntrs.nasa.gov/citations/19930091485) (NACA Report No. 411). National Advisory Committee for Aeronautics.
 - Whitcomb, R. T. (1976). [A Design Approach and Selected Wind-Tunnel Results at High Subsonic Speeds for Wing-Tip Mounted Winglets](https://ntrs.nasa.gov/citations/19760019075) (NASA Technical Note No. D-8260). National Aeronautics and Space Administration.',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -4974,8 +5060,8 @@ Kraut, R. (2018). Aristotle''s ethics. Dalam E. N. Zalta (Ed.), *The Stanford En
 MacIntyre, A. (2007). *After virtue: A study in moral theory* (3rd ed.). University of Notre Dame Press. <https://undpress.nd.edu/9780268035044/after-virtue/>
 
 Nussbaum, M. C. (1988). Non-relative virtues: An Aristotelian approach. *Midwest Studies in Philosophy*, 13, 32-53. [https://doi.org/10.1111/j.1475-4975.1988.tb00111.x](https://doi.org/10.1111/j.1475-4975.1988.tb00111.x)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -5695,8 +5781,8 @@ Setiap entri di bawah ini tertaut ke DOI atau halaman penerbitnya, jadi kamu bis
 
 - Pychyl, T. A. (2013). [*Solving the procrastination puzzle: A concise guide to strategies for change*](https://www.penguinrandomhouse.com/books/315695/solving-the-procrastination-puzzle-by-timothy-a-pychyl/). Tarcher/Penguin.
 - Sirois, F. M., & Pychyl, T. A. (Eds.). (2016). [*Procrastination, health, and well-being*](https://shop.elsevier.com/books/procrastination-health-and-well-being/sirois/978-0-12-802862-9). Elsevier.',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -6202,9 +6288,11 @@ Orang yang tidak kompeten sering kali kekurangan dua hal sekaligus:
 
 Untuk memahami Dunning-Kruger Effect, bayangkan sebuah grafik dengan **Kepercayaan Diri** (Confidence) di sumbu $y$ dan **Kompetensi** (Knowledge/Experience) di sumbu $x$.
 
+<div>
 $$
 \text{Kepercayaan Diri} = f(\text{Kompetensi})
 $$
+</div>
 
 Dalam gambaran populer, perjalanan ini sering digambarkan dalam empat tahap:
 
@@ -6529,9 +6617,11 @@ Bias kelompok adalah pendorong utama **polarisasi**. Ketika kita hanya berintera
 
 Dalam matematika sosial, kekuatan bias ini bisa digambarkan secara konseptual (meskipun tidak kaku) sebagai fungsi dari identitas:
 
+<div>
 $$
 \text{Loyalitas} = \frac{\text{Identitas Kelompok}}{\text{Interaksi Antar-Kelompok}}
 $$
+</div>
 
 Semakin sedikit interaksi kita dengan "orang luar", semakin kuat bias kita terhadap mereka. Hal ini memicu:
 
@@ -6966,8 +7056,8 @@ Berikut adalah daftar literatur ilmiah dan buku referensi yang menjadi landasan 
 * Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one''s own incompetence lead to inflated self-assessments. *Journal of Personality and Social Psychology*, 77(6), 1121–1134. [https://doi.org/10.1037/0022-3514.77.6.1121](https://doi.org/10.1037/0022-3514.77.6.1121)
 * Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. *Review of General Psychology*, 2(2), 175–220. [https://doi.org/10.1037/1089-2680.2.2.175](https://doi.org/10.1037/1089-2680.2.2.175)
 * Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science*, 185(4157), 1124–1131. [https://doi.org/10.1126/science.185.4157.1124](https://doi.org/10.1126/science.185.4157.1124)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -7913,8 +8003,8 @@ Kim, Y. (Ed.). (2013). *The Korean wave: Korean media go global*. Routledge. [ht
 Ryoo, W. (2009). Globalization, or transnationalization? A critical approach to the Korean wave. *Asian Journal of Communication*, 19(2), 137-151. [https://doi.org/10.1080/01292980902826427](https://doi.org/10.1080/01292980902826427)
 
 Shim, D. (2006). Hybridity and the rise of Korean popular culture in Asia. *Media, Culture & Society*, 28(1), 25-44. [https://doi.org/10.1177/0163443706059278](https://doi.org/10.1177/0163443706059278)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -8828,8 +8918,8 @@ Wineburg, S., & McGrew, S. (2019). Lateral reading and the nature of expertise: 
 Lewandowsky, S., Cook, J., Ecker, U. K. H., Albarracín, D., Amazeen, M. A., Kendeou, P., Lombardi, D., Newman, E. J., Pennycook, G., Porter, E., Rand, D. G., Rapp, D. N., Reifler, J., Roozenbeek, J., Schmid, P., Seifert, C. M., Sinatra, G. M., Swire-Thompson, B., van der Linden, S., ... Zaragoza, M. S. (2020). [*The debunking handbook 2020*](https://doi.org/10.17910/b7.1182). [https://doi.org/10.17910/b7.1182](https://doi.org/10.17910/b7.1182)
 
 Wardle, C., & Derakhshan, H. (2017). [*Information disorder: Toward an interdisciplinary framework for research and policy making*](https://www.coe.int/en/web/freedom-expression/information-disorder) (Report No. DGI(2017)09). Council of Europe.',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -9077,9 +9167,11 @@ Secara teknis, *The Invisible Hand* bekerja untuk mencapai titik keseimbangan, y
 
 Persamaan matematika ekonomi sederhana:
 
+<div>
 $$
 Q_d = Q_s
 $$
+</div>
 
 Kondisi penyesuaian harga di pasar ditunjukkan pada tabel berikut:
 
@@ -9146,7 +9238,11 @@ Pernahkah kamu memperhatikan bahwa taman umum sering kali lebih cepat rusak atau
 
 1. **Insentif:** Ketika kamu memiliki hasil kerja sepenuhnya, kamu akan bekerja lebih keras. Motivasi seseorang sebanding dengan potensi keuntungan yang bisa mereka simpan:
 
-   $$\text{Motivasi} \propto \text{Hasil Produk} - \text{Pajak/Penyitaan}$$
+   <div>
+   $$
+   \text{Motivasi} \propto \text{Hasil Produk} - \text{Pajak/Penyitaan}
+   $$
+   </div>
 
    Dalam Laissez-faire, karena intervensi pemerintah seperti pajak atau regulasi sangat minimal, sisa nilai yang diterima individu menjadi maksimal.
 
@@ -9168,13 +9264,17 @@ Dalam pandangan Laissez-faire, sebuah transaksi hanya terjadi jika **kedua belah
 
 Secara formal, hubungan ini bisa dirumuskan melalui fungsi utilitas $U$:
 
+<div>
 $$
 U_{\text{pembeli}}(\text{Barang}) > U_{\text{pembeli}}(\text{Uang})
 $$
+</div>
 
+<div>
 $$
 U_{\text{penjual}}(\text{Uang}) > U_{\text{penjual}}(\text{Barang})
 $$
+</div>
 
 #### Komponen Utama Kebebasan Berkontrak
 
@@ -9250,7 +9350,11 @@ Pemerintah harus melindungi setiap anggota masyarakat dari ketidakadilan atau pe
 - **Penegakan Kontrak:** Jika dua pihak berjanji dalam bisnis, pemerintah melalui pengadilan memastikan janji tersebut ditepati.
 - **Formulasi Hubungan Kepercayaan:** Dalam ekonomi pasar, Kepercayaan ($K$) adalah fungsi dari Penegakan Hukum ($H$):
 
-   $$K = f(H)$$
+   <div>
+   $$
+   K = f(H)
+   $$
+   </div>
 
 Tanpa penegakan hukum ($H \to 0$), maka kepercayaan pasar akan runtuh ($K \to 0$).
 
@@ -9317,9 +9421,11 @@ Dalam upaya mengejar laba, perusahaan dipaksa untuk menekan biaya produksi seren
 
 Secara matematis, perusahaan berusaha memaksimalkan fungsi keuntungan:
 
+<div>
 $$
 \pi = \text{TR} - \text{TC}
 $$
+</div>
 
 Dengan:
 
@@ -9365,9 +9471,11 @@ Dalam pasar bebas, harga bertindak sebagai sinyal:
 
 Secara teoretis, dalam kondisi persaingan sempurna, efisiensi alokatif tercapai ketika:
 
+<div>
 $$
 P = \text{MC}
 $$
+</div>
 
 Artinya, **Harga ($P$)** yang dibayar konsumen sama dengan **Biaya Marjinal ($\text{MC}$)** untuk memproduksi unit terakhir barang tersebut. Ini adalah titik tempat kesejahteraan sosial maksimal tercapai secara alami.
 
@@ -9462,9 +9570,11 @@ Sebagai gambaran, sebuah pabrik mungkin memproduksi barang dengan harga murah da
 
 Secara matematis, kegagalan pasar ini terjadi karena harga pasar $P$ tidak mencerminkan biaya sosial yang sebenarnya:
 
+<div>
 $$
 \text{MSC} > \text{MPC}
 $$
+</div>
 
 Dalam sistem Laissez-faire murni, perusahaan tidak memiliki insentif finansial untuk mengurangi polusi karena hal itu akan menambah biaya produksi dan mengurangi keuntungan mereka.
 
@@ -9513,9 +9623,11 @@ Kegagalan pasar terjadi ketika mekanisme harga gagal mengalokasikan sumber daya 
 
 Secara matematis, efisiensi alokatif tercapai ketika **Biaya Marginal Sosial (Social Marginal Cost)** sama dengan **Manfaat Marginal Sosial (Social Marginal Benefit)**:
 
+<div>
 $$
 \text{SMC} = \text{SMB}
 $$
+</div>
 
 Jika $\text{SMC} \neq \text{SMB}$, maka terjadilah kegagalan pasar. Mari kita bedah penyebab utama fenomena ini.
 
@@ -9528,7 +9640,11 @@ Jika $\text{SMC} \neq \text{SMB}$, maka terjadilah kegagalan pasar. Mari kita be
   - **Dampak:** Produksi berlebih (*overproduction*) dari barang yang merusak lingkungan.
   - **Persamaan:**
 
-   $$\text{Social Cost} = \text{Private Cost} + \text{External Cost}$$
+   <div>
+   $$
+   \text{Social Cost} = \text{Private Cost} + \text{External Cost}
+   $$
+   </div>
 
 - **Eksternalitas Positif:** Seseorang yang menerima vaksinasi. Dia melindungi dirinya sendiri sekaligus mencegah penyebaran penyakit ke orang lain.
   - **Masalah:** Manfaat individu (*Private Benefit*) lebih rendah dari manfaat total masyarakat (*Social Benefit*).
@@ -9565,9 +9681,11 @@ Dalam sistem Laissez-faire, persaingan adalah pilar utama. Namun tanpa regulasi,
 
 Ketika perusahaan memegang kekuatan pasar, mereka dapat menetapkan harga (*price maker*) di atas biaya marginal:
 
+<div>
 $$
 P > \text{MC}
 $$
+</div>
 
 Kondisi ini menimbulkan **Deadweight Loss**, yaitu hilangnya kesejahteraan masyarakat karena jumlah produksi ditahan lebih sedikit dan harga dipatok lebih mahal daripada pasar persaingan sempurna.
 
@@ -9652,7 +9770,11 @@ Salah satu bentuk intervensionisme yang paling berpengaruh adalah **Keynesianism
 
 **Rumus Permintaan Agregat:** Dalam model Keynesian, output ekonomi ($Y$) ditentukan oleh formula berikut:
 
-   $$Y = C + I + G + (X - M)$$
+   <div>
+   $$
+   Y = C + I + G + (X - M)
+   $$
+   </div>
 
 Dengan:
 
@@ -9793,9 +9915,11 @@ Penerapan Laissez-faire selama Revolusi Industri bak pedang bermata dua. Berikut
 
 Jika kita mengamati pertumbuhan output melalui fungsi produksi Cobb-Douglas sederhana:
 
+<div>
 $$
 Y = A \cdot K^\alpha \cdot L^{1-\alpha}
 $$
+</div>
 
 Dalam fungsi ini, $A$ (Teknologi) dan $K$ (Modal) meningkat drastis akibat akumulasi laba yang tidak dipajaki.
 
@@ -9875,9 +9999,11 @@ Ini adalah sekumpulan resep kebijakan ekonomi yang dipromosikan oleh IMF, Bank D
 
 Dalam perspektif neoliberal, efisiensi sering diukur melalui pertumbuhan Produk Domestik Bruto (PDB). Namun, para pengkritik sering mengevaluasinya melalui **Koefisien Gini ($G$)**, yang mengukur tingkat ketimpangan pendapatan.
 
+<div>
 $$
 G = \frac{A}{A + B}
 $$
+</div>
 
 Dalam rumus ini, $A$ adalah area antara garis kesetaraan sempurna dan kurva Lorenz, sedangkan $B$ adalah area di bawah kurva Lorenz. Dalam banyak ekonomi neoliberal, meskipun PDB naik secara total, nilai $G$ sering kali meningkat (mendekati 1), yang menunjukkan bahwa kekayaan terkonsentrasi di tangan segelintir orang.
 
@@ -9909,7 +10035,11 @@ Saat ini, dominasi neoliberalisme mulai dipertanyakan kembali akibat beberapa fe
 - **Pandemi COVID-19:** Membuktikan bahwa dalam situasi darurat, peran negara yang kuat sangat vital untuk menyediakan vaksin dan bantuan sosial.
 - **Perubahan Iklim:** Mekanisme pasar sering gagal menangani eksternalitas negatif seperti polusi. Emisi $\text{CO}_2$ tidak akan turun hanya mengandalkan "tangan tak terlihat" tanpa regulasi karbon yang tegas.
 
-   $$\text{Eksternalitas Negatif} = \text{Biaya Sosial} > \text{Biaya Privat}$$
+   <div>
+   $$
+   \text{Eksternalitas Negatif} = \text{Biaya Sosial} > \text{Biaya Privat}
+   $$
+   </div>
 
 ## 7. Transformasi Ekonomi Indonesia
 
@@ -9947,7 +10077,11 @@ Laissez-faire telah memengaruhi struktur masyarakat modern. Di luar angka pertum
 - **Pemberdayaan Individu:** Filosofi ini menggeser fokus dari kekuatan negara ke kedaulatan konsumen. Keputusan ekonomi kamu hari ini (apa yang kamu beli, di mana kamu bekerja) adalah bentuk nyata dari warisan Laissez-faire.
 - **Efisiensi sebagai Standar:** Konsep bahwa persaingan mendorong efisiensi telah menjadi doktrin yang diterima luas. Perusahaan yang gagal berinovasi akan tersingkir, memastikan bahwa sumber daya $S$ dialokasikan ke tempat yang paling produktif secara matematis:
 
-   $$E = \frac{\text{Output}}{\text{Input}} \rightarrow \text{Maksimal}$$
+   <div>
+   $$
+   E = \frac{\text{Output}}{\text{Input}} \rightarrow \text{Maksimal}
+   $$
+   </div>
 
 - **Kesejahteraan Global:** Perdagangan bebas yang kita nikmati hari ini adalah turunan langsung dari penolakan Laissez-faire terhadap merkantilisme dan proteksionisme.
 
@@ -10070,8 +10204,8 @@ Thoreau, H. D. (1849). *On the duty of civil disobedience*. Project Gutenberg. [
 Turgot, A. R. J. (1766). *Réflexions sur la formation et la distribution des richesses*. Éphémérides du citoyen. Ditulis pada 1766, lalu dimuat bersambung dalam Éphémérides du citoyen pada 1769 sampai 1770. [https://oll.libertyfund.org/titles/turgot-reflections-on-the-formation-and-distribution-of-riches](https://oll.libertyfund.org/titles/turgot-reflections-on-the-formation-and-distribution-of-riches)
 
 Viner, J. (1927). Adam Smith and laissez faire. *Journal of Political Economy*, 35(2), 198–232. [https://doi.org/10.1086/253837](https://doi.org/10.1086/253837)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -11152,8 +11286,8 @@ Webber, J. (2006). Sartre on character. *Philosophical Papers*, 35(1), 101-116. 
 Wong, P. T. P. (2010). Meaning therapy: An integrative and positive existential psychotherapy. *Journal of Contemporary Psychotherapy*, 40(2), 85-93. <https://doi.org/10.1007/s10879-009-9132-0>
 
 Yalom, I. D. (1980). *Existential psychotherapy*. Basic Books. <https://openlibrary.org/works/OL2680414W>',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -13027,8 +13161,8 @@ Blandy, J., Orendorff, J., & Tindall, L. F. S. (2021). *Programming Rust: Fast, 
 Jung, R., Jourdan, J.-H., Krebbers, R., & Dreyer, D. (2021). Safe systems programming in Rust. *Communications of the ACM*, *64*(4), 144-152. <https://doi.org/10.1145/3418295>
 
 Klabnik, S., & Nichols, C. (2023). *The Rust programming language* (2nd ed.). No Starch Press. <https://doc.rust-lang.org/book/>',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -14177,8 +14311,8 @@ Gardner, H., & Hatch, T. (1989). Educational implications of the theory of multi
 Gardner, H., & Moran, S. (2006). The science of multiple intelligences theory: A response to Lynn Waterhouse. *Educational Psychologist*, *41*(4), 227–232. https://doi.org/10.1207/s15326985ep4104_2
 
 Kornhaber, M. L. (2019). The theory of multiple intelligences. In R. J. Sternberg (Ed.), *The Cambridge handbook of intelligence* (2nd ed., pp. 659–678). Cambridge University Press. https://doi.org/10.1017/9781108770422.028',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -14254,9 +14388,11 @@ Perpindahan dari media tradisional (seperti baliho atau TV) ke digital didorong 
 
 Secara sederhana, efisiensi iklan dapat dihitung dengan rumus:
 
+<div>
 $$
-\text{ROI} = \frac{\text{Laba Bersih dari Iklan}}{\text{Biaya Iklan}} \times 100\text{\%}
+\text{ROI} = \frac{\text{Laba Bersih dari Iklan}}{\text{Biaya Iklan}} \times 100\%
 $$
+</div>
 
 Dalam iklan tradisional, variabel "Laba Bersih dari Iklan" sering kali menjadi tebak-tebakan. Namun, dalam iklan digital, setiap sen yang dihabiskan dapat dilacak jejaknya.
 
@@ -14461,9 +14597,11 @@ Secara teknis, profil kamu berupa deretan label dan angka dalam sebuah basis dat
 
 Dalam matematika statistik, probabilitas kamu akan mengklik iklan tertentu ($P$) dapat dirumuskan secara sederhana sebagai fungsi dari data profil seperti itu, ditambah satu unsur lagi, yaitu konteks:
 
+<div>
 $$
 P(\text{Click}) = f(\text{Demografi}, \text{Minat}, \text{Perilaku}, \text{Konteks})
 $$
+</div>
 
 ### 5. Iklan yang Seolah Mendengarkan Pembicaraan
 
@@ -14501,9 +14639,11 @@ Setiap tindakan yang kamu lakukan (durasi menonton video, tombol yang diklik, hi
 
 Secara matematis, profil kamu bisa direpresentasikan sebagai vektor $n$-dimensi:
 
+<div>
 $$
 \vec{U} = [f_1, f_2, f_3, \dots, f_n]
 $$
+</div>
 
 Di sini, $f$ merepresentasikan fitur seperti (usia, lokasi, minat\_otomotif, riwayat\_belanja).
 
@@ -14746,9 +14886,11 @@ Secara matematis, algoritma menghitung kemungkinan seorang pengguna melakukan ko
 
 Misalkan $P(C|B)$ adalah probabilitas konversi ($C$) mengingat perilaku pengguna tertentu ($B$). Algoritma bekerja untuk memaksimalkan nilai ini:
 
+<div>
 $$
 P(C|B) = \frac{P(B|C) \cdot P(C)}{P(B)}
 $$
+</div>
 
 Keterangan:
 
@@ -14864,9 +15006,11 @@ Misalkan untuk satu slot iklan (CPM, *Cost Per Mille*):
 
 Dalam bentuk rumus sederhana, aturannya menjadi seperti ini.
 
+<div>
 $$
 \text{Harga Pemenang} = \text{Penawaran Tertinggi Ke-2} + \epsilon
 $$
+</div>
 
 dengan $\epsilon$ adalah unit terkecil mata uang (misalnya USD 0,01).
 
@@ -15089,9 +15233,11 @@ Salah satu contoh pelanggaran etika data adalah kasus **Cambridge Analytica**.
 
 Secara teoretis, kita bisa melihat hubungan antara personalisasi dan privasi sebagai sebuah fungsi optimasi. Misalkan $U$ adalah kegunaan (utility) bagi pengguna, $P$ adalah tingkat personalisasi, dan $V$ adalah tingkat privasi:
 
+<div>
 $$
 U = f(P, V)
 $$
+</div>
 
 Sering kali terdapat *trade-off* berupa $\uparrow P\implies\downarrow V$
 
@@ -15143,9 +15289,11 @@ Bayangkan kamu masuk ke sebuah restoran.
 
 **Konsekuensi Pelanggaran:** Denda bisa mencapai:
 
+<div>
 $$
-\max(20 \text{ Juta Euro}, 4 \text{\%} \text{ dari total pendapatan global tahunan})
+\max(20 \text{ Juta Euro}, 4 \% \text{ dari total pendapatan global tahunan})
 $$
+</div>
 
 Angka ini cukup untuk membuat raksasa teknologi berpikir dua kali sebelum menyalahgunakan data.
 
@@ -15244,8 +15392,8 @@ Berikut adalah daftar referensi akademis, regulasi hukum, standar industri, sert
 1. **Google Ads Documentation.** (2024). [*About Smart Bidding and Algorithmic Targeting*](https://support.google.com/google-ads/answer/6167120). Google Help Center.
 2. **Meta Ads Manager Documentation.** (2024). [*Core Audiences, Custom Audiences, and Lookalike Audiences Mechanics*](https://www.facebook.com/business/help/343784079040060). Meta Business Help Center.
 3. **TikTok for Business.** (2023). [*Recommendation Algorithm and Ad Delivery System Overview*](https://www.tiktok.com/business/). TikTok Engineering Insights.',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -15262,8 +15410,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -15321,9 +15469,11 @@ Momentum perubahan terjadi ketika **Martin Seligman** menjabat sebagai Presiden 
 
 Dalam psikologi positif, kesehatan mental didefinisikan secara lebih dinamis daripada sekadar kondisi bebas dari gangguan mental. Kita bisa menggunakan skala numerik untuk memahaminya:
 
+<div>
 $$
 \text{Skala}: [-10] \dots \dots [-5] \dots \dots [0] \dots \dots [+5] \dots \dots [+10]
 $$
+</div>
 
 - **Penderitaan:** Berada di area negatif, tempat seseorang merasa hampa atau terjebak.
 - **Kondisi Netral ($0$):** Kondisi ketika seseorang tidak mengalami depresi medis, tetapi juga tidak merasakan semangat hidup, gairah, atau tujuan yang jelas.
@@ -15361,9 +15511,11 @@ Sebaliknya, dengan **pendekatan psikologi positif**, manajer memang tetap meninj
 
 Mempelajari psikologi positif adalah langkah awal untuk mengambil kendali atas kesejahteraanmu sendiri. Dengan memahami bahwa kebahagiaan dan ketangguhan bisa dilatih (seperti otot), kamu tidak lagi menjadi tawanan dari keadaan luar atau genetika semata.
 
+<div>
 $$
 \text{Kebahagiaan} \approx \text{Genetika} + \text{Lingkungan} + \text{Aktivitas Disengaja}
 $$
+</div>
 
 Meskipun kita tidak bisa mengubah faktor genetika dan terkadang sulit memengaruhi lingkungan sekitar, kita memiliki kendali atas **aktivitas yang disengaja** (cara berpikir dan bertindak) yang akan kita pelajari di bagian-bagian selanjutnya.
 
@@ -15447,9 +15599,11 @@ Pencapaian dalam konteks ini didorong oleh *intrinsic motivation* (motivasi intr
 
 Seligman menekankan bahwa dalam meraih hal-hal berharga, konsistensi usaha memiliki peran yang jauh lebih besar dibandingkan bakat bawaan sejak lahir.
 
+<div>
 $$
 \text{Pencapaian} = \text{Keterampilan} \times \text{Upaya}
 $$
+</div>
 
 ## Mengaplikasikan PERMA di Tempat Kerja
 
@@ -15692,9 +15846,11 @@ Jika kamu harus memilih tiga kata saja dari daftar di atas untuk menggambarkan d
 
 Mengetahui kekuatan saja tidak cukup. Kunci dari kesejahteraan adalah penerapan nyata. Gagasan ini bisa digambarkan dengan rumus sederhana berikut sebagai ilustrasi:
 
+<div>
 $$
 \text{Kepuasan} \approx \sum (\text{Kekuatan} \times \text{Penggunaan dalam Pelayanan})
 $$
+</div>
 
 Artinya, kebahagiaan muncul ketika kita menggunakan kekuatan kita untuk melayani sesuatu yang lebih besar dari diri kita sendiri.
 
@@ -15775,7 +15931,12 @@ Misalkan $C$ adalah *Challenge* (Tantangan) dan $S$ adalah *Skill* (Keterampilan
 - Jika $C > S$: Muncul rasa **Anxiety** (Kecemasan). Tantangan terasa terlalu berat untuk tingkat keterampilanmu.
 - Jika $S > C$: Muncul rasa **Relaxation** (Relaksasi), yang dalam sebagian kajian juga disebut *boredom* (kebosanan). Kamu merasa terlalu terampil untuk tugas yang terlampau mudah.
 - **Kondisi Flow:** Terbentuk saat $C \approx S$ berada pada level yang cukup tinggi.
-   $$\text{Flow} \approx \frac{\text{Challenge (High)}}{\text{Skill (High)}}$$
+
+   <div>
+   $$
+   \text{Flow} \approx \frac{\text{Challenge (High)}}{\text{Skill (High)}}
+   $$
+   </div>
 
 #### Kondisi Mental Berdasarkan Kombinasi Tantangan dan Keterampilan
 
@@ -15890,9 +16051,11 @@ Mengapa *growth mindset* secara ilmiah masuk akal? Jawabannya ada pada neuroplas
 
 Setiap kali kita mempelajari hal baru atau memaksakan diri keluar dari zona nyaman, neuron-neuron di otak kita membentuk koneksi baru. Secara matematis, kita bisa menggambarkan pertumbuhan kapasitas ini sebagai fungsi dari usaha, strategi, dan konsistensi:
 
+<div>
 $$
 \text{Kapasitas Intelektual} = f(\text{Usaha} \times \text{Strategi} \times \text{Konsistensi})
 $$
+</div>
 
 Ketika kamu berlatih, "jembatan" antarneuron (sinapsis) menjadi lebih kuat dan lebih cepat.
 
@@ -15982,9 +16145,11 @@ Pertumbuhan setelah trauma terjadi melalui **cara individu memproses dan memakna
 
 Secara matematis, pertumbuhan psikologis dapat digambarkan secara sederhana sebagai interaksi antara tantangan dan refleksi:
 
+<div>
 $$
 \text{PTG} = \text{Tantangan Berat} \times \text{Pemrosesan Kognitif Deliberat}
 $$
+</div>
 
 - **Tantangan Berat** mewakili peristiwa luar biasa yang merobohkan asumsi dasar kita tentang dunia.
 - **Pemrosesan Kognitif Deliberat** merupakan upaya sadar untuk memikirkan makna kejadian tersebut. Ini berbeda dengan *rumination* (perenungan berulang) yang buntu dan tanpa solusi.
@@ -16363,9 +16528,11 @@ Para psikolog umumnya membagi makna hidup ke dalam tiga komponen utama yang dapa
 
 Secara konseptual, kita bisa merumuskannya dalam bentuk persamaan berikut:
 
+<div>
 $$
 \text{Meaning} = (\text{Coherence} \times \text{Purpose}) + \text{Significance}
 $$
+</div>
 
 ### 3. Menemukan Tujuan yang Lebih Besar dari Diri Sendiri (Self-Transcendence)
 
@@ -16545,8 +16712,8 @@ Berikut adalah daftar literatur ilmiah dan buku acuan akademis yang mendasari ma
 *   Seligman, M. E. P. (2011). *Flourish: A visionary new understanding of happiness and well-being*. Free Press. <https://lccn.loc.gov/2010033642>
 *   Seligman, M. E. P., & Csikszentmihalyi, M. (2000). Positive psychology: An introduction. *American Psychologist*, *55*(1), 5–14. <https://doi.org/10.1037/0003-066X.55.1.5>
 *   Steger, M. F., Frazier, P., Oishi, S., & Kaler, M. (2006). The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. *Journal of Counseling Psychology*, *53*(1), 80–93. <https://doi.org/10.1037/0022-0167.53.1.80>',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -17407,8 +17574,8 @@ Tolkien, J. R. R. (2020). *The two towers*. Clarion Books. [https://www.harperst
 Watson, C. (t.t.). *The lotus flower: Sacred symbol of transcendence*. Rubin Museum of Himalayan Art. [https://rubinmuseum.org/the-lotus-flower-sacred-symbol-of-transcendence/](https://rubinmuseum.org/the-lotus-flower-sacred-symbol-of-transcendence/)
 
 Wordsworth, W. (t.t.). *Lines composed a few miles above Tintern Abbey, on revisiting the banks of the Wye during a tour. July 13, 1798*. Poetry Foundation. [https://www.poetryfoundation.org/poems/45527/lines-composed-a-few-miles-above-tintern-abbey-on-revisiting-the-banks-of-the-wye-during-a-tour-july-13-1798](https://www.poetryfoundation.org/poems/45527/lines-composed-a-few-miles-above-tintern-abbey-on-revisiting-the-banks-of-the-wye-during-a-tour-july-13-1798)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -18288,8 +18455,8 @@ Halaman Bantuan X tidak mencantumkan tanggal terbit. Semuanya dibaca pada 12 Okt
 ### Cakupan pemeriksaan
 
 Pemeriksaan untuk buku ini berupa pembacaan statis atas salinan pembaruan September 2025 dari twitter/the-algorithm (arsip dengan SHA-256 berawalan `92fa7db2`), ditambah repositori xai-org/x-algorithm dan halaman Bantuan X dalam kondisi 12 Oktober 2026. Konfigurasi produksi di luar nilai bawaan yang disalin ke `param.rs`, model yang sudah dilatih, data pengguna, dan eksperimen yang tidak dipublikasikan di repositori tidak tercakup. Tautan ke cabang `main` di GitHub bisa berubah isinya setelah tanggal itu, dan nama menu di aplikasi bisa berbeda menurut perangkat, wilayah, dan versi.',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -19976,8 +20143,8 @@ Rosen, R. (2013). *Linux kernel networking: Implementation and theory*. Apress. 
 Vahalia, U. (1996). *UNIX internals: The new frontiers*. Prentice Hall. [https://openlibrary.org/books/OL792642M](https://openlibrary.org/books/OL792642M)
 
 Wright, C., Cowan, C., Smalley, S., Morris, J., & Kroah-Hartman, G. (2002). Linux security modules: General security support for the Linux kernel. *Proceedings of the 11th USENIX Security Symposium*, 17-31. [https://www.usenix.org/conference/11th-usenix-security-symposium/linux-security-modules-general-security-support-linux](https://www.usenix.org/conference/11th-usenix-security-symposium/linux-security-modules-general-security-support-linux)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -21111,8 +21278,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Schraw, G., & Dennison, R. S. (1994). Assessing metacognitive awareness. *Contemporary Educational Psychology, 19*(4), 460-475. [https://doi.org/10.1006/ceps.1994.1033](https://doi.org/10.1006/ceps.1994.1033)
 - Schraw, G., & Moshman, D. (1995). Metacognitive theories. *Educational Psychology Review, 7*(4), 351-371. [https://doi.org/10.1007/BF02212307](https://doi.org/10.1007/BF02212307)
 - Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. *Theory Into Practice, 41*(2), 64-70. [https://doi.org/10.1207/s15430421tip4102_2](https://doi.org/10.1207/s15430421tip4102_2)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -22156,9 +22323,11 @@ Pada anak-anak, tidur yang lebih tenang membawa dampak yang sangat terasa:
 
 Kualitas hidup adalah parameter luas yang mencakup kesejahteraan fisik, emosional, dan sosial. Secara sederhana, kita bisa menggambarkannya sebagai ilustrasi berikut:
 
+<div>
 $$
 \text{QoL} (\text{Quality of Life}) = \sum (\text{Kesehatan Fisik} + \text{Kesehatan Mental} + \text{Fungsi Sosial})
 $$
+</div>
 
 Pemulihan pernapasan dan infeksi ini pada akhirnya mendongkrak kesejahteraan hidup secara menyeluruh. Perubahannya dapat dirasakan langsung pada beberapa aspek berikut:
 - **Nafsu Makan Kembali:** Amandel yang membengkak sering menimbulkan sulit menelan (disfagia) pada anak-anak. Ketika hambatan ini hilang, mereka bisa makan dengan lebih nyaman, membantu berat badan tumbuh ke angka ideal.
@@ -22214,8 +22383,8 @@ Sebagai pasien atau orang tua yang sedang mempelajari tindakan ini, kamu bisa me
 9. Pynnonen, M., Brinkmeier, J. V., Thorne, M. C., Chong, L. Y., & Burton, M. J. (2017). Coblation versus other surgical techniques for tonsillectomy. *Cochrane Database of Systematic Reviews*, 2017(8), CD004619. [https://doi.org/10.1002/14651858.CD004619.pub3](https://doi.org/10.1002/14651858.CD004619.pub3)
 
 10. Seshamani, M., Vogtmann, E., Gatwood, J., Gibson, T. B., & Scanlon, D. (2014). Prevalence of complications from adult tonsillectomy and impact on health care expenditures. *Otolaryngology - Head and Neck Surgery*, 150(4), 574-581. [https://doi.org/10.1177/0194599813519972](https://doi.org/10.1177/0194599813519972)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -23179,8 +23348,8 @@ Bab ini merangkum **_referensi sistem peringatan dini_** yang kamu butuhkan untu
 - Untuk dokumen global, UNDRR dan WMO rutin memperbarui laporan *Global Status of MHEWS*; unduh versi terbaru lewat tautan yang sama.
 - Untuk sitasi jurnal, gunakan DOI sebagai URL permanen agar tautan tidak mati. Jika kamu butuh kutipan BibTeX, buka halaman DOI lalu pilih *Export citation*.
 - Saat menyusun *literature review*, mulai dari **Sendai Framework** sebagai payung kebijakan, turun ke **UU 24/2007** dan **UU 31/2009** sebagai konteks nasional, lalu dukung dengan bukti empiris dari **jurnal InaTEWS** di atas.',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -23244,9 +23413,11 @@ Mengapa kita merasa tertekan? Secara ilmiah, ini berkaitan dengan tingkat ketida
 
 Dalam komunikasi lintas budaya, hubungan antara ketidakpastian dan kebutuhan akan informasi dapat digambarkan secara sederhana:
 
+<div>
 $$
 \Delta U \propto \frac{1}{I}
 $$
+</div>
 
 Dalam hal ini, $U$ adalah ketidakpastian dan $I$ adalah jumlah informasi atau isyarat budaya yang dipahami.
 
@@ -23295,9 +23466,11 @@ Sesuai namanya, Tahap Bulan Madu adalah periode awal setelah seseorang tiba di l
 
 Secara psikologis, otak kita sedang melepaskan lebih banyak dopamin, zat kimia otak yang berkaitan dengan rasa senang, karena banyaknya rangsangan baru (*novelty*). Dalam matematika sederhana, kita bisa menggambarkan kondisi mental pada fase ini sebagai berikut:
 
+<div>
 $$
 \text{Tingkat Kepuasan} = \frac{\text{Ekspektasi Tinggi} + \text{Stimulasi Baru}}{\text{Kesadaran Realitas}}
 $$
+</div>
 
 Selama pembaginya (kesadaran akan realitas sehari-hari) masih rendah, maka tingkat kepuasan akan tetap tinggi.
 
@@ -23403,9 +23576,11 @@ Muncul keinginan kuat untuk pulang atau kembali ke zona nyaman. Di fase ini, kam
 
 Secara konseptual, beratnya krisis yang dirasakan dapat diilustrasikan dengan pemikiran matematis sederhana:
 
+<div>
 $$
 T = \frac{D \times C}{S}
 $$
+</div>
 
 Dengan:
 
@@ -23578,9 +23753,11 @@ Gegar budaya terasa berbeda pada setiap orang. Intensitas atau berat-ringannya g
 
 Secara matematis, kita bisa menggambarkan intensitas gegar budaya ($I$) sebagai fungsi dari berbagai variabel:
 
+<div>
 $$
 I = f(D, P, E, S)
 $$
+</div>
 
 Keterangan:
 
@@ -23697,9 +23874,11 @@ Bayangkan kamu sedang belajar mengendarai mobil manual:
 
 Secara matematis, jika kita melihat tingkat kenyamanan ($C$) terhadap waktu ($t$), Fase Pemulihan sering kali direpresentasikan sebagai kemiringan positif setelah titik terendah (nadir) dalam kurva-U gegar budaya:
 
+<div>
 $$
 \frac{dC}{dt} > 0
 $$
+</div>
 
 Artinya, perubahan kenyamanan terhadap waktu menjadi positif, yang menandakan pertumbuhan kemampuan adaptasi.
 
@@ -23787,9 +23966,11 @@ Pada titik ini, individu biasanya menunjukkan perubahan perilaku dan mental yang
 
 Secara psikologis, adaptasi dapat digambarkan dengan model efisiensi energi. Pada awal kedatangan, input energi mental yang kamu keluarkan sangat besar tetapi output fungsionalnya kecil. Di tahap ini, rumusnya berbalik:
 
+<div>
 $$
 \text{E}_{\text{fisiensi}} = \frac{\text{Output (Fungsi Sosial)}}{\text{Input (Usaha Mental)}}
 $$
+</div>
 
 Pada Fase Adaptasi, nilai $\text{Input}$ menjadi sangat kecil karena tindakan sosial telah menjadi **otomatisasi psikologis**, sehingga $\text{E}_{\text{fisiensi}}$ mencapai titik tertingginya.
 
@@ -23848,9 +24029,11 @@ Strategi koping adalah kumpulan teknik dan mekanisme yang kita gunakan untuk men
 
 Sebagai gambaran sederhana, tingkat stres yang kamu rasakan selama proses adaptasi bisa diilustrasikan seperti ini:
 
+<div>
 $$
 S = \frac{P \times D}{R + S_p}
 $$
+</div>
 
 Keterangan:
 
@@ -23951,9 +24134,11 @@ Dalam proses integrasi budaya, kata-kata hanyalah puncak dari gunung es. Di bawa
 
 Statistik yang sering dikutip dalam studi komunikasi menunjukkan bahwa saat kita menyampaikan perasaan atau sikap, sebagian besar pesan kita tidak berasal dari mulut kita. Secara matematis, pembagian porsi pesan dapat dirumuskan secara sederhana sebagai berikut:
 
+<div>
 $$
-\text{Total Pesan} = 7 \text{\%} \text{ (Verbal)} + 38 \text{\%} \text{ (Vokal/Nada)} + 55 \text{\%} \text{ (Visual/Bahasa Tubuh)}
+\text{Total Pesan} = 7 \% \text{ (Verbal)} + 38 \% \text{ (Vokal/Nada)} + 55 \% \text{ (Visual/Bahasa Tubuh)}
 $$
+</div>
 
 > **Insight Penting:** Saat kamu berada di fase awal adaptasi budaya, kemampuan bahasa verbal kamu mungkin masih terbatas. Pada saat itu, komunikasi nonverbal menjadi cara sementara untuk membangun koneksi sebelum kamu mahir berbicara bahasa lokal.
 
@@ -24027,9 +24212,11 @@ Selama kamu berada di luar negeri, dua hal terjadi secara simultan:
 
 Secara ilustratif, tingkat kesulitan adaptasi kembali dapat dibayangkan sebagai fungsi dari waktu dan intensitas integrasi di luar negeri:
 
+<div>
 $$
 D_{r} = \int_{t_0}^{t_1} (I \times \Delta C) dt
 $$
+</div>
 
 Keterangan:
 
@@ -24135,9 +24322,11 @@ Persiapan mental adalah hal penting yang bisa kamu lakukan. Gegar budaya sering 
 
 Bayangkan kesuksesan adaptasimu sebagai sebuah persamaan sederhana:
 
+<div>
 $$
 A = (P + R) \times F
 $$
+</div>
 
 Keterangan:
 
@@ -24276,9 +24465,11 @@ Kemampuan untuk mengubah perilaku verbal dan nonverbal.
 
 Gegar budaya sering kali terasa menyakitkan karena ada benturan antara ekspektasi dan kenyataan. Namun, dalam psikologi pertumbuhan, kita dapat merumuskannya secara sederhana:
 
+<div>
 $$
 \text{Pertumbuhan} (G) = \text{Tantangan} (C) + \text{Refleksi} (R)
 $$
+</div>
 
 Tanpa **Tantangan**, kamu tidak akan berkembang. Tanpa **Refleksi**, tantangan hanya akan menjadi stres yang sia-sia.
 
@@ -24365,8 +24556,8 @@ Thomas, D. C., & Inkson, K. (2017). *Cultural intelligence: Surviving and thrivi
 Triandis, H. C. (1995). *Individualism & collectivism*. Westview Press. [https://openlibrary.org/works/OL3525788W](https://openlibrary.org/works/OL3525788W)
 
 Ward, C., Bochner, S., & Furnham, A. (2001). *The psychology of culture shock* (2nd ed.). Routledge. [https://doi.org/10.4324/9780203992258](https://doi.org/10.4324/9780203992258)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -25556,8 +25747,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 ### Pedoman Kesehatan
 
 - World Health Organization. (2020). *WHO guidelines on physical activity and sedentary behaviour*. World Health Organization. [Pedoman WHO tentang aktivitas fisik](https://www.who.int/publications/i/item/9789240015128)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -26569,8 +26760,8 @@ Repko, A. F., & Szostak, R. (2020). *Interdisciplinary research: Process and the
 Spelt, E. J. H., Biemans, H. J. A., Tobi, H., Luning, P. A., & Mulder, M. (2009). Teaching and learning in interdisciplinary higher education: A systematic review. *Educational Psychology Review*, *21*(4), 365–378. [https://doi.org/10.1007/s10648-009-9113-z](https://doi.org/10.1007/s10648-009-9113-z)
 
 Trisdiono, H., Siswandari, S., Suryani, N., & Joyoatmojo, S. (2019). Multidisciplinary integrated project-based learning to improve critical thinking skills and collaboration. *International Journal of Learning, Teaching and Educational Research*, *18*(1), 16–30. [https://doi.org/10.26803/ijlter.18.1.2](https://doi.org/10.26803/ijlter.18.1.2)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -26809,9 +27000,11 @@ Kumpulkan semua ide dan kelompokkan ke dalam tema besar. Biasanya, ide-ide siswa
 
 Nilai "Saling Menghormati" terlalu abstrak bagi beberapa siswa. Kita perlu menurunkannya menjadi perilaku yang bisa diamati. Gunakan rumus sederhana ini:
 
+<div>
 $$
 \text{Nilai} + \text{Tindakan} = \text{Norma}
 $$
+</div>
 
 **Contoh:**
 
@@ -27758,8 +27951,8 @@ Berikut adalah daftar literatur ilmiah, buku teks utama, dan artikel jurnal bere
 * Oliver, R. M., Wehby, J. H., & Reschly, D. J. (2011). Teacher classroom management practices: Effects on disruptive or aggressive student behavior. *Campbell Systematic Reviews*, 7(1), 1–55. [https://doi.org/10.4073/csr.2011.4](https://doi.org/10.4073/csr.2011.4)
 * Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R. (2008). Learning styles: Concepts and evidence. *Psychological Science in the Public Interest*, 9(3), 105-119. [https://doi.org/10.1111/j.1539-6053.2009.01038.x](https://doi.org/10.1111/j.1539-6053.2009.01038.x)
 * Simonsen, B., Fairbanks, S., Briesch, A., Myers, D., & Sugai, G. (2008). Evidence-based practices in classroom management: Considerations for research to practice. *Education and Treatment of Children*, 31(3), 351–380. [https://doi.org/10.1353/etc.0.0007](https://doi.org/10.1353/etc.0.0007)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -28667,8 +28860,8 @@ Flynn, T. (2013). Jean-Paul Sartre. Dalam E. N. Zalta (Ed.), *[Stanford Encyclop
 McDonald, W. (2017). Søren Kierkegaard. Dalam E. N. Zalta (Ed.), *[Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/kierkegaard/)* (Edisi Musim Dingin 2017). Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/entries/kierkegaard/
 
 O''Connor, T., & Franklin, C. (2021). Free Will. Dalam E. N. Zalta (Ed.), *[Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/freewill/)* (Edisi Musim Panas 2021). Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/entries/freewill/',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -28746,11 +28939,19 @@ Penting untuk membedakan antara **Teori Keputusan** dan **Teori Permainan**.
 
 1. **Teori Keputusan:** Kamu bermain melawan "alam". Misalnya, memutuskan membawa payung atau tidak. Keputusan kamu didasarkan pada probabilitas hujan. Awan tidak "berusaha" menjatuhkan hujan hanya untuk membuat kamu basah.
 
-   $$\text{Hasil} = f(\text{Pilihan Kamu}, \text{Keadaan Alam})$$
+   <div>
+   $$
+   \text{Hasil} = f(\text{Pilihan Kamu}, \text{Keadaan Alam})
+   $$
+   </div>
 
 2. **Teori Permainan:** Kamu bermain melawan agen aktif yang juga ingin menang. Jika kamu membawa payung, "lawan" kamu mungkin akan mencoba menyalakan kipas raksasa agar hujan tetap mengenai kamu.
 
-   $$\text{Hasil} = f(\text{Pilihan Kamu}, \text{Pilihan Lawan})$$
+   <div>
+   $$
+   \text{Hasil} = f(\text{Pilihan Kamu}, \text{Pilihan Lawan})
+   $$
+   </div>
 
 > **Poin Utama:** Dalam teori permainan, "lawan" kamu adalah agen yang cerdas, memiliki tujuan, dan juga sedang menganalisis kamu.
 
@@ -28971,9 +29172,11 @@ Secara matematis, misalkan $u_i(s_i, s_{-i})$ adalah fungsi utilitas (hasil) unt
 
 Strategi $s_i^*$ dikatakan **dominan secara ketat (strictly dominant)** jika:
 
+<div>
 $$
 u_i(s_i^*, s_{-i}) > u_i(s_i, s_{-i})
 $$
+</div>
 
 untuk semua strategi alternatif $s_i$ dan semua kemungkinan strategi lawan $s_{-i}$.
 
@@ -28991,9 +29194,11 @@ Strategi ini **selalu memberikan hasil yang lebih besar** daripada strategi lain
 
 Strategi $s_i^*$ dikatakan dominan lemah jika ia memberikan hasil yang **setidaknya sama baiknya** dengan strategi lain, dan dalam setidaknya satu situasi, ia memberikan hasil yang **lebih baik**. Secara matematis:
 
+<div>
 $$
 u_i(s_i^*, s_{-i}) \geq u_i(s_i, s_{-i})
 $$
+</div>
 
 *Contoh berikut termasuk dominasi lemah. Dalam dunia investasi, jika ada instrumen yang memberikan bunga 5% dengan risiko nol, dan instrumen lain memberikan bunga 5% tapi dengan risiko tinggi, mana yang akan kamu pilih? Instrumen bebas risiko memberi bunga yang sama dengan risiko yang lebih kecil, jadi ia mendominasi secara lemah instrumen berisiko.*
 
@@ -29210,9 +29415,11 @@ Agar menjadi Dilema Tahanan, urutan preferensinya harus $T < R < P < S$ *(karena
 
 Selain itu, untuk permainan berulang, terdapat syarat tambahan:
 
+<div>
 $$
 \frac{T + S}{2} > R
 $$
+</div>
 
 Artinya, bergiliran berkhianat tidak boleh lebih menguntungkan daripada kerja sama yang konsisten.
 
@@ -29263,9 +29470,11 @@ Bayangkan sebuah kue di atas meja. Apakah kita hanya bisa memperebutkan potongan
 - **Jumlah Tetap:** Jika kita menjumlahkan semua *payoff* (hasil) dari para pemain, hasilnya akan selalu nol (atau konstanta tertentu).
 - **Matematika Zero-Sum:** Jika ada dua pemain, $P_1$ dan $P_2$, dengan hasil masing-masing $x$ dan $y$, persamaannya adalah:
 
+  <div>
   $$
   x + y = 0
   $$
+  </div>
 
   Artinya, jika Pemain 1 menang 10 poin ($x = 10$), Pemain 2 harus kalah 10 poin ($y = -10$).
 
@@ -29288,9 +29497,11 @@ Bayangkan sebuah kue ulang tahun. Jika kamu mengambil potongan yang lebih besar,
 - **Interdependensi:** Hasil yang diperoleh pihak lain tidak selalu berarti kamu kehilangan sesuatu. Terkadang, langkah yang menguntungkan satu pihak juga bisa menguntungkan kamu.
 - **Matematika Non-Zero-Sum:**
 
+  <div>
   $$
   x + y \neq 0
   $$
+  </div>
 
 ### Jenis-Jenis Non-Zero-Sum
 
@@ -29389,9 +29600,11 @@ Tidak ada titik "diam" di sini. Setiap kali satu pemain menetapkan satu pilihan 
 
 > **Definisi Formal:** Jika seorang pemain memiliki strategi murni $S_1, S_2, \dots, S_n$, maka strategi campuran adalah vektor probabilitas $P = (p_1, p_2, \dots, p_n)$ sedemikian sehingga:
 >
+> <div>
 > $$
 > \sum_{i=1}^{n} p_i = 1 \quad \text{dan} \quad p_i \geq 0
 > $$
+> </div>
 
 Dalam Batu-Gunting-Kertas, Ekuilibrium Nash tercapai ketika setiap pemain memilih masing-masing pilihan dengan probabilitas tepat $1/3$. Jika kamu melakukan ini, lawan kamu tidak bisa mendapatkan keuntungan lebih, apa pun strategi yang mereka gunakan.
 
@@ -29419,29 +29632,39 @@ Dua pemain, A dan B, masing-masing menaruh koin di meja secara sembunyi-sembunyi
 
 1. Hitung ekspektasi hasil (*Expected Payoff*) Pemain B jika dia memilih Angka:
 
+   <div>
    $$
    E_B(\text{Angka}) = p(-1) + (1-p)(1) = 1 - 2p
    $$
+   </div>
 
 2. Hitung ekspektasi hasil Pemain B jika dia memilih Gambar:
 
+   <div>
    $$
    E_B(\text{Gambar}) = p(1) + (1-p)(-1) = 2p - 1
    $$
+   </div>
 
 3. Buat Pemain B tidak peduli (*indifferent*) dengan menyamakan keduanya:
 
+   <div>
    $$
    1 - 2p = 2p - 1
    $$
+   </div>
 
+   <div>
    $$
    2 = 4p
    $$
+   </div>
 
+   <div>
    $$
    p = 0{,}5
    $$
+   </div>
 
 Artinya, Pemain A harus memilih Angka 50% dari waktu dan Gambar 50% dari waktu agar Pemain B tidak bisa memprediksi dan memenangkan permainan.
 
@@ -29628,9 +29851,11 @@ Dalam matematika teori permainan, kita menggunakan simbol $\delta$ (delta) untuk
 
 Nilai sekarang ($\text{PV}$) dari serangkaian keuntungan dapat dirumuskan sebagai:
 
+<div>
 $$
 \text{PV} = \pi_0 + \delta \pi_1 + \delta^2 \pi_2 + \dots = \sum_{t=0}^{\infty} \delta^t \pi_t
 $$
+</div>
 
 ## 2. Permainan Berulang Terbatas vs. Tak Terbatas
 
@@ -29896,9 +30121,11 @@ Bayangkan dua produsen minyak, A dan B. Dalam model ini, mereka bersaing dengan 
 - **Hasil:** Keduanya akan mencapai titik keseimbangan tempat masing-masing perusahaan memilih jumlah produksi optimal dengan asumsi jumlah produksi lawan tetap.
 - **Matematika Sederhana:** Jika total kuantitas adalah $Q = q_1 + q_2$, maka harga $P$ adalah fungsi dari $Q$, yaitu $P(Q)$. Profit masing-masing perusahaan adalah:
 
+  <div>
   $$
   \pi_i = P(q_1 + q_2) \cdot q_i - C(q_i)
   $$
+  </div>
 
 ### B. Model Bertrand (Persaingan Harga)
 
@@ -30024,9 +30251,11 @@ EGT juga mempelajari bagaimana proporsi strategi berubah seiring waktu. Ini dise
 
 Jika $x_i$ adalah proporsi individu yang menggunakan strategi $i$ dalam populasi, maka perubahan proporsi tersebut dapat dirumuskan sebagai:
 
+<div>
 $$
 \dot{x}_i = x_i [f_i(x) - \phi(x)]
 $$
+</div>
 
 Keterangan:
 
@@ -30133,9 +30362,11 @@ Salah satu konsep terpenting dalam AGT adalah **Price of Anarchy (PoA)**. Ini ad
 
 Secara matematis, $\text{PoA}$ didefinisikan sebagai:
 
+<div>
 $$
 \text{PoA} = \frac{\text{Kesejahteraan Sosial Optimal (Ideal)}}{\text{Kesejahteraan Sosial pada Ekuilibrium Terburuk}}
 $$
+</div>
 
 Jika $\text{PoA}$ mendekati 1, maka perilaku individualistis pemain tidak merusak sistem. Jika $\text{PoA}$ besar, maka kita butuh intervensi atau desain mekanisme yang lebih baik.
 
@@ -30224,8 +30455,8 @@ Berikut adalah daftar referensi dan karya ilmiah utama yang dapat kamu pelajari 
 13. **Selten, R.** (1965). [*Spieltheoretische Behandlung eines Oligopolmodells mit Nachfrageträgheit*](https://www.jstor.org/stable/40748834). *Zeitschrift für die gesamte Staatswissenschaft*, 121(2), 301-324.
 14. **Shapley, L. S.** (1953). [*A Value for N-Person Games*](https://doi.org/10.1515/9781400881970-018). In H. W. Kuhn & A. W. Tucker (Eds.), *Contributions to the Theory of Games* (Vol. 2, pp. 307-317). Princeton: Princeton University Press.
 15. **von Neumann, J., & Morgenstern, O.** (1944). [*Theory of Games and Economic Behavior*](https://press.princeton.edu/books/paperback/9780691130293/theory-of-games-and-economic-behavior). Princeton: Princeton University Press.',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -30345,9 +30576,11 @@ Bayangkan kamu sedang mengendarai mobil di jalan tol yang panjang. Kamu sudah be
 
 Kecemasan dalam QLC adalah kecemasan eksistensial tentang masa depan, dan rasanya jauh lebih dalam daripada gugup sebelum presentasi. Secara sederhana, kecemasan ini dapat digambarkan dengan ilustrasi berikut:
 
+<div>
 $$
 \text{Kecemasan} \approx \frac{\text{Ketidakpastian} \times \text{Harapan}}{\text{Kesiapan Mental}}
 $$
+</div>
 
 Jika ketidakpastian tentang masa depan tinggi dan harapan (dari diri sendiri atau orang lain) sangat besar, sementara kesiapan mental belum stabil, maka skor kecemasan akan tinggi.
 
@@ -30412,9 +30645,11 @@ Banyak dari kita tumbuh dengan sebuah "skrip kehidupan" yang tidak tertulis teta
 
 Secara matematis, krisis ini sering muncul dari kesenjangan yang lebar antara realitas dan ekspektasi. Kita bisa merumuskannya sebagai berikut:
 
+<div>
 $$
 \text{Krisis} = \text{Ekspektasi}(\text{Ideal}) - \text{Realitas}(\text{Aktual})
 $$
+</div>
 
 Semakin besar nilai $\text{Ekspektasi}$ yang dibebankan oleh masyarakat (orang tua, tetangga, norma sosial) tanpa diiringi oleh $\text{Realitas}$ yang mendukung, maka intensitas $\text{Krisis}$ akan semakin tinggi.
 
@@ -30632,9 +30867,11 @@ Dalam ekonomi digital saat ini, ambisi sering kali menjadi beban. Kita ingin suk
 
 Secara matematis, tingkat kecemasan karier dapat digambarkan sebagai berikut:
 
+<div>
 $$
-\\text{Kecemasan} = \\frac{\\text{Ekspektasi} \\times \\text{Perbandingan Sosial}}{\\text{Realitas Saat Ini}}
+\text{Kecemasan} = \frac{\text{Ekspektasi} \times \text{Perbandingan Sosial}}{\text{Realitas Saat Ini}}
 $$
+</div>
 
 Semakin tinggi ekspektasimu dan semakin sering kamu membandingkan diri dengan pencapaian orang lain di LinkedIn atau Instagram, semakin besar beban kecemasan yang kamu pikul.
 
@@ -30997,9 +31234,11 @@ Sebelum mengelola stres, kita perlu memahami apa yang terjadi di dalam diri. Sec
 
 Dalam konteks QLC, rumusnya sering kali terlihat seperti ini:
 
+<div>
 $$
 \text{Stres} = \frac{\text{Tekanan} \ (\text{Ekspektasi} + \text{Perbandingan})}{\text{Sumber Daya} \ (\text{Coping} + \text{Dukungan})}
 $$
+</div>
 
 Jika pembilang (tekanan) jauh lebih besar daripada penyebut (sumber daya), krisis pun terjadi. Coping Strategy bertujuan untuk memperbesar angka penyebut tersebut.
 
@@ -31094,9 +31333,11 @@ Resiliensi adalah kemampuan untuk beradaptasi dan pulih setelah mengalami kegaga
 
 Resiliensi merupakan "otot mental" yang perlu dibangun lewat perpaduan pola pikir, regulasi emosi, dan tindakan konsisten. Sebagai ilustrasi, resiliensi dapat digambarkan melalui persamaan sederhana:
 
+<div>
 $$
 \text{Resiliensi} = \frac{\text{Pola Pikir Adaptif} + \text{Dukungan Sosial}}{\text{Tingkat Tekanan}}
 $$
+</div>
 
 Meskipun kita tidak selalu bisa mengendalikan "Tingkat Tekanan", kita punya ruang yang cukup besar untuk memperkuat pembilang (Pola Pikir dan Dukungan) agar resiliensi terjaga.
 
@@ -31196,9 +31437,11 @@ Penting untuk memahami bahwa *Quarter-Life Crisis* (QLC) adalah fase perkembanga
 
 Untuk menentukan apakah kamu memerlukan bantuan profesional, gunakan rumus sederhana ini untuk mengevaluasi kondisimu:
 
+<div>
 $$
-\\text{Status} = D(\\text{Durasi}) + I(\\text{Intensitas}) + F(\\text{Fungsi})
+\text{Status} = D(\text{Durasi}) + I(\text{Intensitas}) + F(\text{Fungsi})
 $$
+</div>
 
 ### A. Durasi (Duration)
 
@@ -31380,8 +31623,8 @@ Daftar pustaka di bawah ini mencakup berbagai literatur ilmiah, buku akademik, d
 *   Robinson, O. C., Wright, G. R. T., & Smith, J. A. (2013). The Holistic Phase Model of Early Adult Crisis. *Journal of Adult Development*, *20*(1), 27–37. [https://doi.org/10.1007/s10804-013-9161-1](https://doi.org/10.1007/s10804-013-9161-1)
 *   Taleb, N. N. (2012). *Antifragile: Things that gain from disorder*. Random House. [https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/](https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/)
 *   Valentino, K., & Hendrawan, D. (2025). Tinjauan sistematis: Gambaran quarter-life crisis, dampak, serta faktor-faktor yang memengaruhinya. *Buletin Psikologi*, *33*(1). [https://doi.org/10.22146/buletinpsikologi.98848](https://doi.org/10.22146/buletinpsikologi.98848)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -31537,9 +31780,11 @@ Kekayaan bersih menunjukkan nilai riil dari kondisi finansialmu saat ini. Angka 
 
 Rumus perhitungannya cukup sederhana:
 
+<div>
 $$
 \text{Kekayaan Bersih} = \text{Total Aset} - \text{Total Liabilitas}
 $$
+</div>
 
 Melacak kekayaan bersih setiap tahun membantumu melihat apakah progres finansial sedang naik atau malah turun. Melihat grafik yang terus tumbuh juga bisa memacu semangat agar tidak kendur menabung dan berinvestasi.
 
@@ -31557,9 +31802,11 @@ Arus kas menelusuri pergerakan uang masuk dan keluar dari rekeningmu. Catatan in
 
 Menghitung arus kas bisa menggunakan rumus berikut:
 
+<div>
 $$
 \text{Arus Kas} = \text{Total Pendapatan} - \text{Total Pengeluaran}
 $$
+</div>
 
 ### Membaca Kondisi Arus Kas
 
@@ -32667,8 +32914,8 @@ Daftar ini menghimpun sumber resmi dan bacaan lanjutan seputar gagasan, aturan, 
 - Otoritas Jasa Keuangan. (2026). *OJK dan Bareskrim Polri sepakat perkuat kolaborasi penanganan pengaduan pada Indonesia Anti-Scam Centre* [Siaran pers]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-Bareskrim-Polri-Sepakat-Perkuat-Kolaborasi-Penanganan-Pengaduan-Pada-Indonesia-Anti-Scam-Centre.aspx)
 - Otoritas Jasa Keuangan. (2026). *Stabilitas sektor jasa keuangan terjaga di tengah meningkatnya tekanan perekonomian global* [Siaran pers RDK September 2026]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-September-2026.aspx)
 - Otoritas Jasa Keuangan, & Badan Pusat Statistik. (2025). *Indeks literasi dan inklusi keuangan masyarakat meningkat, OJK dan BPS umumkan hasil Survei Nasional Literasi dan Inklusi Keuangan (SNLIK) tahun 2025* [Siaran pers]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-BPS-Umumkan-Hasil-Survei-Nasional-Literasi-Dan-Inklusi-Keuangan-SNLIK-Tahun-2025.aspx)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -33603,8 +33850,8 @@ Wilke, C. (2020). *Microplastics are showing up in places as remote as Mount Eve
 Windhager, S., Slice, D. E., Schaefer, K., Oberzaucher, E., Thorstensen, T., & Grammer, K. (2008). Face to face: The perception of automotive designs. *Human Nature, 19*(4), 331-346. [https://link.springer.com/article/10.1007/s12110-008-9047-z](https://link.springer.com/article/10.1007/s12110-008-9047-z)
 
 World Health Organization Regional Office for Africa. (t.t.). *Encouraging safe and dignified burial of people who have died from Ebola*. World Health Organization. [https://www.afro.who.int/countries/democratic-republic-of-congo/multimedia/encouraging-safe-and-dignified-burial-people-who-have-died-ebola](https://www.afro.who.int/countries/democratic-republic-of-congo/multimedia/encouraging-safe-and-dignified-burial-people-who-have-died-ebola)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -34653,7 +34900,12 @@ Pernahkah kamu merasa sebuah game tiba-tiba menjadi terlalu sulit atau justru te
 
 - **Skenario:** Jika AI mendeteksi kamu mulai sering melakukan kesalahan (indikasi *Anxiety*), ia akan mengubah tata letak level secara *procedural* agar tantangan kembali seimbang dengan keterampilan kamu.
 - **Real-world Application:** Game seperti *Left 4 Dead* telah menggunakan "AI Director", tetapi masa depan akan melibatkan pengenalan emosi melalui kamera wajah atau sensor detak jantung pemain untuk memastikan pemain tetap berada dalam keseimbangan matematis:
-   $$\frac{\text{Tantangan}}{\text{Keterampilan}} \approx 1$$
+
+   <div>
+   $$
+   \frac{\text{Tantangan}}{\text{Keterampilan}} \approx 1
+   $$
+   </div>
 
 Jika rasio ini menjauh dari angka 1, pengalaman *flow* akan hilang. AI masa depan bertugas menjaga rasio ini tetap stabil secara dinamis setiap detiknya.
 
@@ -34779,8 +35031,8 @@ Liu, C., Agrawal, P., Sarkar, N., & Chen, S. (2009). Dynamic difficulty adjustme
 ---
 
 *Semua tautan DOI diverifikasi aktif pada Juni 2026.*',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -35077,9 +35329,11 @@ Ekuilibrasi berperan jadi wasit penengah asimilasi dan akomodasi.
 
 Ekuilibrasi menjaga keduanya tetap seimbang:
 
+<div>
 $$
 \text{Ekuilibrasi} \approx \frac{\text{Asimilasi}}{\text{Akomodasi}} \rightarrow \text{Keseimbangan Mental}
 $$
+</div>
 
 *Coba pikir, pernah ketemu orang yang keras kepala (kebanyakan asimilasi)? Atau orang yang plin-plan nggak punya prinsip (kebanyakan akomodasi)? Menurut kacamata Piaget, ekuilibrasi mereka sedang macet.*
 
@@ -35899,8 +36153,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Elkind, D. (1967). Egocentrism in adolescence. *Child Development, 38*(4), 1025-1034. [https://doi.org/10.2307/1127100](https://doi.org/10.2307/1127100)
 - Fischer, K. W. (1980). A theory of cognitive development: The control and construction of hierarchies of skills. *Psychological Review, 87*(6), 477-531. [https://doi.org/10.1037/0033-295X.87.6.477](https://doi.org/10.1037/0033-295X.87.6.477)
 - Pascual-Leone, J. (1970). A mathematical model for the transition rule in Piaget''s developmental stages. *Acta Psychologica, 32*, 301-345. [https://doi.org/10.1016/0001-6918(70)90108-3](https://doi.org/10.1016/0001-6918(70)90108-3)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -36903,8 +37157,8 @@ Berikut adalah daftar sumber pustaka dan referensi akademik yang dirujuk dalam k
 - Sinclair, J. M., & Coulthard, R. M. (1975). *Towards an analysis of discourse: The English used by teachers and pupils*. Oxford University Press. [https://catalog.hathitrust.org/Record/000032140](https://catalog.hathitrust.org/Record/000032140)
 - Stubbs, M. (1983). *Discourse analysis: The sociolinguistic analysis of natural language*. University of Chicago Press. [https://press.uchicago.edu/ucp/books/book/chicago/D/bo50778907.html](https://press.uchicago.edu/ucp/books/book/chicago/D/bo50778907.html)
 - van Lier, L. (1996). *Interaction in the language curriculum: Awareness, autonomy and authenticity*. Longman. [https://doi.org/10.4324/9781315843223](https://doi.org/10.4324/9781315843223)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -37884,8 +38138,8 @@ Williams, K. D. (2009). Ostracism. *Advances in Experimental Social Psychology, 
 Williams, K. D., & Nida, S. A. (2011). Ostracism: Consequences and coping. *Current Directions in Psychological Science, 20*(2), 71-75. [https://doi.org/10.1177/0963721411402480](https://doi.org/10.1177/0963721411402480)
 
 Zhao, X., & Epley, N. (2021). Insufficiently complimentary?: Underestimating the positive impact of compliments creates a barrier to expressing them. *Journal of Personality and Social Psychology, 121*(2), 239-256. [https://doi.org/10.1037/pspa0000277](https://doi.org/10.1037/pspa0000277)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -38532,8 +38786,8 @@ Seluruh gagasan, eksperimen, dan angka dalam buku ini bersandar pada sumber di b
 ### Catatan Integritas Riset
 
 Ada satu kejujuran yang perlu kamu tahu tentang cara buku ini disusun. Sumber dipilih dengan pedoman ketat bahwa setiap klaim harus bisa dilacak ke sumber primer yang masih berdiri sebagai ilmu yang valid. Studi yang terkenal tapi kemudian ditarik oleh penulisnya sendiri, seperti kasus satu studi klasik tentang tenggat waktu yang diretraksi pada 2026 setelah investigasi integritas data, tidak dipakai sebagai fondasi argumen mana pun di buku ini. Angka-angka besar juga diperiksa silang ke sumber sekundernya. Misalnya, estimasi koefisien loss aversion 2,25 dari Tversky dan Kahneman (1992) disertai catatan bahwa meta-analisis modern cenderung menemukan nilai sekitar 1,5, dan klaim promosi di luar publikasi ilmiah sengaja dikeluarkan dari seluruh bab.',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -39841,8 +40095,8 @@ Thomas, K. W., & Kilmann, R. H. (1976). Thomas-Kilmann Conflict Mode Instrument.
 Uhl-Bien, M. (2006). Relational leadership theory: Exploring the social processes of leadership and organizing. *The Leadership Quarterly*, *17*(6), 654–676. [https://doi.org/10.1016/j.leaqua.2006.10.007](https://doi.org/10.1016/j.leaqua.2006.10.007)
 
 Weger, H., Jr., Castle Bell, G., Minei, E. M., & Robinson, M. C. (2014). The relative effectiveness of active listening in initial interactions. *International Journal of Listening*, *28*(1), 13–31. [https://doi.org/10.1080/10904018.2013.813234](https://doi.org/10.1080/10904018.2013.813234)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -40533,7 +40787,12 @@ Konsep reliabilitas diperiksa melalui pendekatan:
 - ***Parallel Forms Reliability*:** Ketepatan dua lembar tes berisi versi pertanyaan berbeda namun memiliki nilai ekuivalen.
 - ***Split-Half Reliability*:** Kemampuan dua kubu aitem di dalam tes (seperti kubu genap melawan kubu ganjil) untuk mencetak skor simetris.
 - ***Internal Consistency*:** Sejauh mana seluruh pertanyaan di dalam tes mengukur hal yang sama. Hal ini lumrah diukur melalui hitungan matematis *Cronbach''s Alpha* ($\alpha$).
-   $$\alpha = \frac{k}{k-1} \left(1 - \frac{\sum_{i=1}^k \sigma_{Y_i}^2}{\sigma_X^2}\right)$$
+
+   <div>
+   $$
+   \alpha = \frac{k}{k-1} \left(1 - \frac{\sum_{i=1}^k \sigma_{Y_i}^2}{\sigma_X^2}\right)
+   $$
+   </div>
 
 Dalam persamaan di atas, $\alpha$ melambangkan koefisien konsistensi, $k$ menjadi jumlah aitem tes, $\sigma_{Y_i}^2$ memuat varians spesifik untuk pertanyaan urutan ke-$i$, dan $\sigma_X^2$ berlaku sebagai total varians akumulatif dalam tes tersebut.
 
@@ -40799,8 +41058,8 @@ Ryckman, R. M. (2012). *Theories of personality* (10th ed.). Cengage Learning. <
 Schultz, D. P., & Schultz, S. E. (2017). *Theories of personality* (11th ed.). Cengage Learning. <https://www.cengage.com/c/theories-of-personality-11e-schultz-schultz/9781305652958/>
 
 Suryabrata, S. (2011). *Psikologi kepribadian*. Rajawali Pers. <https://opac.ikbis.ac.id/index.php?p=show_detail&id=2550>',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -40834,9 +41093,11 @@ Dalam istilah psikologis, stres sering dilihat sebagai ketidakseimbangan antara 
 
 Untuk memahaminya lebih dalam, kita bisa melihat stres melalui persamaan sederhana berikut:
 
+<div>
 $$
 \text{Stres} = \frac{\text{Tuntutan (Stresor)}}{\text{Sumber Daya (Koping)}}
 $$
+</div>
 
 Jika **Tuntutan** lebih besar daripada **Sumber Daya** yang kamu miliki, maka tingkat stres akan meningkat. Sebaliknya, dengan memperkuat sumber daya (mekanisme koping), beban stres akan terasa lebih ringan.
 
@@ -41028,9 +41289,11 @@ Di samping sisi spiritualnya, mindfulness memiliki dasar biologis yang kuat. Saa
 
 Melalui praktik mindfulness yang konsisten, kita melatih **korteks prefrontal** (*prefrontal cortex*, pusat logika dan kendali diri) untuk mengambil alih kendali. Secara matematis, tingkat stres $S$ dapat dianggap berbanding terbalik dengan tingkat kesadaran saat ini $C$ dan penerimaan $A$:
 
+<div>
 $$
 S \approx \frac{1}{C \times A}
 $$
+</div>
 
 Artinya, semakin tinggi kesadaran kita akan momen kini ($C$) dan semakin besar penerimaan kita tanpa menghakimi ($A$), maka persepsi stres ($S$) akan menurun.
 
@@ -41350,9 +41613,11 @@ flowchart LR
 
 Jika kita melihatnya secara matematis, beban emosional kita ($E$) merupakan hasil dari persepsi kita terhadap beban ($P$) dibagi dengan sumber daya yang kita yakini kita miliki ($S$):
 
+<div>
 $$
 E = \frac{P}{S}
 $$
+</div>
 
 Dalam kondisi stres, distorsi kognitif membuat $P$ (persepsi beban) terlihat sangat besar, sementara $S$ (sumber daya) terlihat sangat kecil. Restrukturisasi kognitif membantu kita menyeimbangkan persamaan ini dengan data yang nyata.
 
@@ -41427,9 +41692,11 @@ Gunakan format tabel *thought records* berikut untuk berlatih secara mandiri saa
 
 1. **Analisis Probabilitas:** Menggunakan logika untuk menilai situasi. Jika total kejadian adalah $n$ dan kegagalan adalah $f$, maka rasio kegagalan terhadap total kejadian adalah:
 
+<div>
 $$
 \lim_{n \to \infty} \frac{f}{n} \approx 0
 $$
+</div>
 
 *Artinya, satu kesalahan dari ribuan baris kode yang benar tidak menentukan profesionalisme kamu secara keseluruhan.*
 
@@ -41488,9 +41755,11 @@ Menulis jurnal (*journaling*) merupakan salah satu mekanisme koping (*coping mec
 
 **Penerapan Konsep dalam Alur Kerja:**
 
+<div>
 $$
 \text{Emosi Mentah} \rightarrow \text{Proses Menulis} \rightarrow \text{Kejelasan Kognitif}
 $$
+</div>
 
 ### 3. Ekspresi Kreatif
 
@@ -41574,9 +41843,11 @@ Ada pepatah yang mengatakan, *"Kamu adalah apa yang kamu makan."* Dalam konteks 
 
 Saat kita stres, kita sering menginginkan makanan manis (*comfort food*). Namun, lonjakan gula menyebabkan lonjakan insulin, yang kemudian diikuti oleh penurunan kadar gula darah secara drastis. Penurunan drastis ini dianggap sebagai keadaan darurat oleh tubuh, sehingga memicu pelepasan **kortisol tambahan**.
 
+<div>
 $$
 \text{Gula Tinggi} \rightarrow \uparrow \text{Insulin} \rightarrow \downarrow \text{Gula Darah Drastis} \rightarrow \uparrow \text{Kortisol}
 $$
+</div>
 
 #### Nutrisi Penunjang Ketahanan Stres
 
@@ -41705,9 +41976,11 @@ Mari kita praktikkan manajemen waktu dengan pendekatan matematis sederhana untuk
 
 Misalkan $T$ adalah total waktu yang tersedia (24 jam). Misalkan $W_w$ adalah waktu wajib (tidur, makan, transportasi). Misalkan $W_k$ adalah waktu kerja/tugas. Misalkan $W_i$ adalah waktu istirahat/hobi.
 
+<div>
 $$
 T - (W_w + W_k) \geq W_i
 $$
+</div>
 
 Jika pertidaksamaan di atas tidak terpenuhi, berarti kamu sedang mengalami **defisit waktu** yang akan berujung pada stres kronis.
 
@@ -41742,9 +42015,11 @@ Saat kita berinteraksi secara positif dengan orang lain, otak kita melepaskan ho
 
 Studi ilmiah menunjukkan dampak nyata dari hubungan sosial terhadap angka harapan hidup:
 
+<div>
 $$
-\text{Peluang Kelangsungan Hidup} = +50\text{\%}
+\text{Peluang Kelangsungan Hidup} = +50\%
 $$
+</div>
 
 > **Insight Penting:** Hubungan sosial yang kuat meningkatkan peluang bertahan hidup hingga $50\text{\%}$. Efek kesehatan dari isolasi sosial secara medis diperkirakan setara dengan merokok $15$ batang sehari.
 
@@ -41832,9 +42107,11 @@ Mengelola stres adalah gaya hidup yang dijalani terus-menerus. Ibarat merawat se
 
 Untuk memastikan stres tidak menumpuk menjadi beban kronis, kamu memerlukan sebuah protokol pribadi yang adaptif. Kita bisa merumuskannya dalam sebuah persamaan sederhana:
 
+<div>
 $$
 \text{Ketahanan (Resilience)} = \frac{\text{Sumber Daya Internal} + \text{Dukungan Eksternal}}{\text{Beban Stresor}}
 $$
+</div>
 
 Jika beban stresor meningkat, sumber daya dan dukungan kamu harus ditingkatkan agar sistem tidak runtuh.
 
@@ -42007,8 +42284,8 @@ Uchino, B. N. (2006). Social support and health: A review of physiological proce
 American Psychological Association. (2020). *Publication manual of the American Psychological Association* (7th ed.). [https://doi.org/10.1037/0000165-000](https://doi.org/10.1037/0000165-000)
 
 World Health Organization. (2020). *Doing what matters in times of stress: An illustrated guide*. World Health Organization. [https://apps.who.int/iris/handle/10665/331901](https://apps.who.int/iris/handle/10665/331901)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -43250,8 +43527,8 @@ Thaler, R. H., & Sunstein, C. R. (2003). Libertarian paternalism. *American Econ
 Thaler, R. H., & Sunstein, C. R. (2008). *Nudge: Improving decisions about health, wealth, and happiness*. Yale University Press. <https://lccn.loc.gov/2007047528>
 
 Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science*, *185*(4157), 1124-1131. <https://doi.org/10.1126/science.185.4157.1124>',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -43283,9 +43560,11 @@ Bayangkan sebuah tabel sederhana. Di satu sisi, kamu memiliki daftar pilihan yan
 
 Secara matematis, prinsip dasar matriks keputusan (terutama yang berbobot) dapat direpresentasikan sebagai:
 
+<div>
 $$
 \text{Total Skor} = \sum_{i=1}^{n} (\text{Bobot}_i \times \text{Penilaian}_i)
 $$
+</div>
 
 Keterangan:
 
@@ -43388,9 +43667,11 @@ Banyak orang merasa kesal ketika keputusan penting diambil secara mendadak tanpa
 
 Daya tarik utama dari matriks keputusan adalah kemampuannya melakukan analisis terhadap banyak variabel secara bersamaan. Secara matematis, proses ini bertujuan mengoptimalkan fungsi dari beberapa variabel sekaligus:
 
+<div>
 $$
 \text{Total Skor} = \sum_{i=1}^{n} (W_i \times S_i)
 $$
+</div>
 
 Keterangan:
 
@@ -43479,9 +43760,11 @@ Misalnya, jika Kriteria A memiliki bobot $0.5$ dan Kriteria B memiliki bobot $0.
 
 **Secara matematis:** Jika $w_i$ adalah bobot untuk kriteria ke-$i$, maka persamaannya ditulis sebagai:
 
+<div>
 $$
-\sum_{i=1}^{n} w_i = 1 \text{ atau } 100 \text{\%}
+\sum_{i=1}^{n} w_i = 1 \text{ atau } 100 \%
 $$
+</div>
 
 ### 4. Skor Penilaian (*Rating*)
 
@@ -43495,15 +43778,19 @@ Bagian ini merupakan inti analisis dari matriks keputusan. Untuk mendapatkan has
 
 **Rumus Dasar:**
 
+<div>
 $$
 \text{Total Score} = (\text{Skor} \times \text{Bobot}_1) + (\text{Skor} \times \text{Bobot}_2) + \dots + (\text{Skor} \times \text{Bobot}_n)
 $$
+</div>
 
 Formula ini juga dapat dinyatakan dalam notasi sigma sebagai berikut:
 
+<div>
 $$
 S_j = \sum_{i=1}^{n} (w_i \cdot r_{ij})
 $$
+</div>
 
 Keterangan:
 
@@ -43596,9 +43883,11 @@ Lihat apa yang dilakukan pihak lain atau kompetitor dalam situasi serupa. Jika i
 
 Identifikasi batas-batas yang tidak bisa dilanggar. Jika anggaranmu maksimal Rp10 juta, maka opsi seharga Rp20 juta keluar dari daftar alternatif dan tinggal menjadi angan-angan.
 
+<div>
 $$
 \text{Anggaran} \leq \text{Rp10.000.000}
 $$
+</div>
 
 ### Teknik Penyaringan (*Filtering*)
 
@@ -43964,9 +44253,11 @@ Kalkulasi ini menggunakan operasi perkalian dasar dan penjumlahan sederhana.
 
 Untuk satu kriteria pada satu alternatif:
 
+<div>
 $$
 \text{WS} = S \times W
 $$
+</div>
 
 Keterangan:
 - $\text{WS}$ mewakili *Weighted Score* (Skor Berbobot).
@@ -43975,9 +44266,11 @@ Keterangan:
 
 Untuk mendapatkan **Total Skor** dari sebuah alternatif, jumlahkan seluruh skor berbobot dari setiap kriteria yang ada:
 
+<div>
 $$
 \text{Total Score} = \sum_{i=1}^{n} (S_i \times W_i)
 $$
+</div>
 
 ### 3. Panduan Langkah Demi Langkah Kalkulasi
 
@@ -44095,9 +44388,11 @@ Ini adalah metode yang paling umum digunakan. Cobalah untuk menaikkan atau menur
 
 Misalkan kamu memiliki total skor berbobot $S$ untuk Alternatif $i$:
 
+<div>
 $$
 S_i = \sum_{j=1}^{n} w_j \cdot s_{ij}
 $$
+</div>
 
 Dengan $w_j$ adalah bobot kriteria $j$ dan $s_{ij}$ adalah skor penilaian.
 
@@ -44167,9 +44462,11 @@ Bayangkan kamu sedang memilih menu makan siang kantor untuk tim. Kriteria yang d
 
 **Rumus Matematisnya:**
 
+<div>
 $$
 \text{Total Skor} = \sum_{i=1}^{n} \text{Skor}_{i}
 $$
+</div>
 
 *Dengan $n$ adalah jumlah kriteria.*
 
@@ -44392,9 +44689,11 @@ Bayangkan kamu menduduki posisi sebagai Manajer Operasional di perusahaan *e-com
 
 Kita menggunakan rumus berikut:
 
+<div>
 $$
 \text{Total Skor} = \sum (\text{Skor} \times \text{Bobot})
 $$
+</div>
 
 - **Vendor A:**
 
@@ -44519,8 +44818,8 @@ Pugh, S. (1990). *Total design: Integrated methods for successful product engine
 Saaty, T. L. (1980). *The analytic hierarchy process: Planning, priority setting, resource allocation*. McGraw-Hill. [https://lccn.loc.gov/79041060](https://lccn.loc.gov/79041060)
 
 Triantaphyllou, E. (2000). *Multi-criteria decision making methods: A comparative study*. Kluwer Academic Publishers. [https://doi.org/10.1007/978-1-4757-3157-6](https://doi.org/10.1007/978-1-4757-3157-6)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -45145,8 +45444,8 @@ Sihombing, E. L. (2026). Analisis Novel “Satu Per Tiga” Karya Ryandi Rachman
 Supriyanto, A., Astuti, C. W., & Munifah, S. (2023). Analisis Struktural Novel Tempat Paling Sunyi Karya Arafat Nur. LEKSIS: Jurnal Pendidikan Bahasa Dan Sastra Indonesia, 3(1). [https://jurnal.stkippgriponorogo.ac.id/index.php/Leksis/article/view/240](https://jurnal.stkippgriponorogo.ac.id/index.php/Leksis/article/view/240)
 
 Thene, R. M., Robot, M., & Djokaho, M. P. E. (2025). Analisis Sturktur Alur dalam Novel “Sang Guru” Karya Gerson Poyk. Optimisme: Jurnal Bahasa, Sastra, Dan Budaya, 6(1). [https://ejurnal.undana.ac.id/index.php/optimisme/article/view/22275](https://ejurnal.undana.ac.id/index.php/optimisme/article/view/22275)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -46360,8 +46659,8 @@ Dalam pabrik kertas, sumber beta digunakan untuk mengukur ketebalan kertas secar
 7. Pauli, W. (1930). [Surat terbuka kepada peserta pertemuan fisika di Tübingen, Zürich, 4 Desember 1930 (terjemahan Inggris dikutip dalam bahan kuliah PHYS 5380, Southern Methodist University)](https://www.physics.smu.edu/ryszard/5380fa20/lecture-4.pdf).
 
 8. Wu, C. S., Ambler, E., Hayward, R. W., Hoppes, D. D., & Hudson, R. P. (1957). [Experimental Test of Parity Conservation in Beta Decay](https://doi.org/10.1103/PhysRev.105.1413). *Physical Review*, 105(4), 1413-1415. https://doi.org/10.1103/PhysRev.105.1413',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -47462,8 +47761,8 @@ Daftar pustaka berikut memuat buku, artikel jurnal akademik, dan satu esai Georg
 7. **Sbetti, N. (2020).** Was football fascist? The 1934 World Cup in the postwar memory. *Soccer & Society*, *21*(7), 819-833. [https://doi.org/10.1080/14660970.2020.1793624](https://doi.org/10.1080/14660970.2020.1793624)
 
 8. **Scharpf, A., Gläßel, C., & Edwards, P. (2023).** International sports events and repression in autocracies: Evidence from the 1978 FIFA World Cup. *American Political Science Review*, *117*(3), 909-926. [https://doi.org/10.1017/S0003055422000958](https://doi.org/10.1017/S0003055422000958)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -47480,8 +47779,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -48102,8 +48401,8 @@ Semua sumber yang menjadi fondasi buku ini tercantum di halaman berikut dan bisa
 - Clear, J. (2018). Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones. Avery. [https://jamesclear.com/atomic-habits](https://jamesclear.com/atomic-habits)
 - Duhigg, C. (2012). The Power of Habit: Why We Do What We Do in Life and Business. Random House. [https://www.penguinrandomhouse.com/books/302638/the-power-of-habit-by-charles-duhigg/](https://www.penguinrandomhouse.com/books/302638/the-power-of-habit-by-charles-duhigg/)
 - Maltz, M. (1960). Psycho-Cybernetics. Prentice-Hall. [https://jamesclear.com/new-habit](https://jamesclear.com/new-habit) (dokumentasi asal-usul mitos 21 hari)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -48252,9 +48551,11 @@ Dalam pasar persaingan sempurna, kurva permintaan yang dihadapi oleh **satu peru
 
 Secara matematis, hubungan antara Harga $P$, Pendapatan Rata-rata $\text{AR}$, dan Pendapatan Marjinal $\text{MR}$ adalah sebagai berikut:
 
+<div>
 $$
 P = \text{AR} = \text{MR}
 $$
+</div>
 
 **Mengapa demikian?**
 
@@ -48321,17 +48622,23 @@ Harga keseimbangan $P_e$ terjadi ketika jumlah barang yang diminta oleh konsumen
 
 Secara matematis:
 
+<div>
 $$
 Q_d = a - b P
 $$
+</div>
 
+<div>
 $$
 Q_s = c + d P
 $$
+</div>
 
+<div>
 $$
 \text{Keseimbangan: } Q_d = Q_s
 $$
+</div>
 
 > **Intisari:** Di pasar ini, perusahaan adalah **Price Taker** (Penerima Harga). Mereka tidak punya kekuatan untuk mengubah harga pasar. Jika mereka menaikkan harga sedikit saja, konsumen akan lari ke ribuan penjual lain yang menjual produk identik.
 
@@ -48349,9 +48656,11 @@ Bagi perusahaan individu di PPS:
 
 Dalam PPS, berlaku persamaan:
 
+<div>
 $$
 P = \text{AR} = \text{MR}
 $$
+</div>
 
 Mengapa $\text{MR}$ sama dengan $P$? Karena jika harga pasar adalah Rp10.000, setiap kali kamu menjual satu unit tambahan, pendapatan tambahan yang kamu terima akan selalu sebesar Rp10.000, tidak kurang dan tidak lebih.
 
@@ -48361,9 +48670,11 @@ Meskipun perusahaan tidak bisa menentukan harga, mereka tetap bisa menentukan **
 
 Aturan utama maksimisasi laba adalah:
 
+<div>
 $$
 \text{Keuntungan Maksimum tercapai saat } \text{MR} = \text{MC}
 $$
+</div>
 
 ## 4. Kondisi Laba Nol (*The Zero Profit Condition*)
 
@@ -48403,9 +48714,11 @@ flowchart TD
 
 > **Pesan Utama:** Dalam jangka panjang, keseimbangan di PPS terjadi pada titik terendah Kurva Biaya Rata-rata $\text{AC}_{\text{min}}$. Ini berarti perusahaan beroperasi pada tingkat yang paling efisien secara biaya.
 
+<div>
 $$
 P = \text{MC} = \text{AC}_{\text{min}}
 $$
+</div>
 
 ## 5. Efisiensi pada Pasar Persaingan Sempurna
 
@@ -48431,15 +48744,19 @@ Sebuah perusahaan dalam pasar persaingan sempurna menghadapi harga pasar $P = 10
 
 1. Cari $\text{MC}$ (*Marginal Cost*) dari turunan $\text{TC}$:
 
+   <div>
    $$
    \text{MC} = \frac{d\text{TC}}{dQ} = 10Q + 20
    $$
+   </div>
 
 2. Gunakan syarat $P = \text{MC}$ (karena dalam PPS, $P = \text{MR}$):
 
+   <div>
    $$
    100 = 10Q + 20 \implies 10Q = 80 \implies Q = 8
    $$
+   </div>
 
 **Kesimpulan:** Perusahaan harus memproduksi **8 unit** untuk memaksimalkan laba pada tingkat harga tersebut.
 
@@ -48474,9 +48791,11 @@ Kondisi ini terjadi ketika satu perusahaan mampu melayani seluruh pasar dengan b
 
 **Konsep Ekonomi:** Pada monopoli alami, kurva Biaya Total Rata-rata $\text{ATC}$ terus menurun seiring bertambahnya skala produksi. Fenomena ini dikenal sebagai **Skala Ekonomis (*Economies of Scale*)**.
 
+<div>
 $$
 \text{ATC} = \frac{\text{Total Cost}}{\text{Quantity}}
 $$
+</div>
 
 > **Analogi:** Membangun jaringan pipa air bersih ke seluruh kota memerlukan investasi triliunan rupiah. Jika dua perusahaan bersaing, keduanya harus menggali jalan dan memasang dua jalur pipa sejajar. Langkah ini sangat boros sumber daya. Secara ekonomi, jauh lebih efisien jika satu perusahaan mengelola seluruh jaringan pipa distribusi.
 
@@ -48500,9 +48819,11 @@ Berbeda dengan perusahaan pada pasar persaingan sempurna yang hanya menerima har
 
 Perusahaan monopoli menetapkan volume produksi $Q$ pada titik keseimbangan berikut:
 
+<div>
 $$
 \text{MR} = \text{MC}
 $$
+</div>
 
 Setelah menemukan jumlah produksi optimal $Q$, produsen akan melihat kurva permintaan pasar untuk menentukan harga maksimum yang bersedia dibayar oleh konsumen.
 
@@ -48626,15 +48947,19 @@ Mari kita lihat perbedaan antara kebijakan harga tunggal dengan diskriminasi har
 **Persamaan Profit Maksimal pada Diskriminasi Harga Tingkat Ketiga:**  
 Perusahaan akan mengalokasikan output sehingga Pendapatan Marginal $\text{MR}$ di setiap pasar sama dengan Biaya Marginal $\text{MC}$ keseluruhan:
 
+<div>
 $$
 \text{MR}_1 = \text{MR}_2 = \text{MC}
 $$
+</div>
 
 Pasar dengan elastisitas $\epsilon$ lebih rendah akan dikenakan harga lebih tinggi sesuai aturan *Inverse Elasticity Rule*:
 
+<div>
 $$
 \frac{P - \text{MC}}{P} = \frac{1}{|\epsilon|}
 $$
+</div>
 
 ## 5. Penerapan di Dunia Nyata
 
@@ -48708,15 +49033,19 @@ Dalam pasar persaingan monopolistik, iklan adalah **alat bersaing yang utama**.
 
 **Matematika Sederhana Profitabilitas:** Dalam jangka pendek, perusahaan dapat mencapai keuntungan maksimal saat Pendapatan Marginal $\text{MR}$ sama dengan Biaya Marginal $\text{MC}$:
 
+<div>
 $$
 \text{MR} = \text{MC}
 $$
+</div>
 
 Jika Harga $P$ lebih besar dari Biaya Total Rata-rata $\text{ATC}$, maka:
 
+<div>
 $$
 \text{Laba} = (P - \text{ATC}) \times Q
 $$
+</div>
 
 Namun, karena hambatan masuk yang rendah, keuntungan ini akan mengundang pemain baru. Akibatnya, dalam **jangka panjang**, perusahaan di pasar ini cenderung hanya mendapatkan **laba normal** (break-even), karena permintaan akan terbagi ke lebih banyak pesaing.
 
@@ -48975,9 +49304,11 @@ Ini adalah keunggulan biaya yang dinikmati perusahaan besar karena memproduksi d
 
 Secara matematis, biaya rata-rata dirumuskan sebagai:
 
+<div>
 $$
 \text{AC} = \frac{\text{TC}}{Q}
 $$
+</div>
 
 Dalam rumus ini, $\text{TC}$ adalah total biaya (*Total Cost*) dan $Q$ adalah jumlah output. Perusahaan baru dengan tingkat produksi $Q$ yang kecil memikul $\text{AC}$ jauh lebih tinggi dibandingkan pemain lama, sehingga sulit bersaing dari segi harga.
 
@@ -49108,9 +49439,11 @@ Efisiensi sering kali terdistorsi dalam pasar tidak sempurna. Jika pada persaing
 
 Besarnya kerugian kesejahteraan masyarakat (*Deadweight Loss*) dapat dihitung dengan luas segitiga antara kurva permintaan dan biaya marjinal:
 
+<div>
 $$
 \text{DWL} = \frac{1}{2} \times (P_m - \text{MC}) \times (Q_{\text{pc}} - Q_m)
 $$
+</div>
 
 > **Pertimbangan Kebijakan:** Apakah harga tinggi selalu merugikan masyarakat? Dalam industri farmasi, misalnya, margin keuntungan yang tinggi kerap dimanfaatkan perusahaan untuk membiayai riset dan pengembangan obat baru yang menyelamatkan banyak nyawa.
 
@@ -49198,9 +49531,11 @@ Pemerintah menggunakan perangkat matematis untuk menentukan apakah sebuah pasar 
 
 Rumus HHI dihitung dari jumlah kuadrat pangsa pasar $s$ setiap perusahaan dalam industri tersebut:
 
+<div>
 $$
 \text{HHI} = s_1^2 + s_2^2 + s_3^2 + \dots + s_n^2
 $$
+</div>
 
 **Ketentuan Umum:**
 
@@ -49268,9 +49603,11 @@ Terjadi ketika nilai produk meningkat seiring bertambahnya pengguna dalam katego
 
 Secara matematis, fenomena ini digambarkan dengan **Hukum Metcalfe**:
 
+<div>
 $$
 V \propto n^2
 $$
+</div>
 
 Dalam rumus tersebut, $V$ adalah nilai jaringan dan $n$ adalah jumlah pengguna. Jika jumlah pengguna berlipat ganda, nilai jaringan naik empat kali lipat karena pertumbuhannya kuadratik.
 
@@ -49285,9 +49622,11 @@ Dalam manufaktur tradisional, memproduksi mobil ke-1.000.000 membutuhkan biaya y
 - **Biaya Tetap Tinggi (High Fixed Costs):** Membangun perangkat lunak atau infrastruktur server pertama kali sangat mahal.
 - **Biaya Marginal Rendah (Low/Zero Marginal Cost):** Menduplikasi perangkat lunak tersebut untuk pengguna kesejuta hampir tidak memakan biaya tambahan $\text{MC} \to 0$.
 
+<div>
 $$
 \text{TC} = \text{FC} + \text{MC} \cdot Q
 $$
+</div>
 
 Karena biaya tetap yang besar terbagi ke semakin banyak pengguna sementara $\text{MC} \approx 0$, maka $\frac{\text{TC}}{Q}$ (Biaya Rata-rata) akan terus turun seiring meningkatnya jumlah pengguna $Q$. Inilah yang memicu skala ekonomi yang besar (*economies of scale*).
 
@@ -49392,8 +49731,8 @@ Sweezy, P. M. (1939). Demand under conditions of oligopoly. *Journal of Politica
 Tirole, J. (1988). *The theory of industrial organization*. MIT Press. [https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/](https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/)
 
 Varian, H. R. (2014). *Intermediate microeconomics: A modern approach* (9th ed.). W. W. Norton & Company. [https://lccn.loc.gov/2015414032](https://lccn.loc.gov/2015414032)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -50304,8 +50643,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Apple. (2007, 9 Januari). *Apple Reinvents the Phone with iPhone*. Apple Newsroom. [Siaran pers peluncuran iPhone](https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/)
 - Lewis, A. [blue_beetle]. (2010, 26 Agustus). Komentar pada utas *User-driven discontent*. MetaFilter. [Komentar blue_beetle di MetaFilter](https://www.metafilter.com/95152/Userdriven-discontent#3256046)
 - Robison, J. (2006, 8 Juni). *Too Many Interruptions at Work?* Wawancara dengan Gloria Mark. Gallup Business Journal. [Wawancara Gloria Mark di Gallup](https://news.gallup.com/businessjournal/23146/too-many-interruptions-work.aspx)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -51097,8 +51436,8 @@ Bagian literatur ini paling praktis untuk pembaca. Isinya menunjukkan pengalaman
 Untuk potret kebahagiaan lintas negara yang diperbarui setiap tahun, laporan berikut menjadi sumber data komparatif paling lengkap sekaligus pengingat bahwa kebahagiaan bukan semata soal PDB.
 
 - Helliwell, J. F., dkk. (2025). [World Happiness Report 2025](https://worldhappiness.report).',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -52195,8 +52534,8 @@ Berikut daftar referensi akademis, arkeologis, filologis, dan sejarah yang menja
 
 11. **Thittila, Sayadaw U. (1996).** [*What Kamma Is*](https://www.wisdomlib.org/buddhism/book/what-kamma-is/d/doc3398.html). Penang: Sukhi Hotu.
     Uraian ringkas tentang karma sebagai hukum sebab-akibat, memuat terjemahan Inggris syair benih dan buah dari *Samyutta Nikaya* (jilid I, hlm. 227) yang dikutip pada bab filosofi karma.',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -53672,8 +54011,8 @@ Schultz, T. W. (1961). Investment in human capital. *The American Economic Revie
 Schultz, T. W. (1971). *Investment in human capital: The role of education and of research*. Free Press. [https://lccn.loc.gov/77122273](https://lccn.loc.gov/77122273)
 
 Spence, M. (1973). Job market signaling. *The Quarterly Journal of Economics*, 87(3), 355-374. [https://doi.org/10.2307/1882010](https://doi.org/10.2307/1882010)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -55316,8 +55655,8 @@ Republik Indonesia. (2007). *Undang-Undang Republik Indonesia Nomor 24 Tahun 200
 Shatz, C. J. (1992). The developing brain. *Scientific American*, 267(3), 60-67. [https://doi.org/10.1038/scientificamerican0992-60](https://doi.org/10.1038/scientificamerican0992-60)
 
 World Health Organization, War Trauma Foundation, & World Vision International. (2011). *Psychological first aid: Guide for field workers*. World Health Organization. [https://iris.who.int/handle/10665/44615](https://iris.who.int/handle/10665/44615)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -55568,9 +55907,11 @@ Orang dewasa dengan *Secure Attachment* biasanya menunjukkan ciri:
 
 Dalam sudut pandang psikologis, kita bisa menggambarkan keamanan emosional sebagai keseimbangan antara Kedekatan ($K$) dan Kemandirian ($M$).
 
+<div>
 $$
-\\text{Keamanan Emosional} = K \\approx M
+\text{Keamanan Emosional} = K \approx M
 $$
+</div>
 
 Dalam hal ini, $K$ (kebutuhan akan orang lain) tidak mendominasi $M$ (kebutuhan akan otonomi), dan sebaliknya. Jika $K > M$ secara ekstrem, kita menuju kelekatan cemas. Jika $M > K$ secara ekstrem, kita menuju kelekatan menghindar.
 
@@ -55855,9 +56196,11 @@ Siska mulai menghindari rapat, membalas email dengan singkat dan dingin, atau ba
 
 Pada individu dengan gaya ini, bagian otak yang disebut **amigdala** (pusat deteksi ancaman) cenderung sangat aktif. Saat menghadapi konflik emosional, otak mereka sering kali masuk ke mode *Freeze* (terpaku).
 
+<div>
 $$
-\\text{Tingkat Stres} = \\frac{\\text{Keinginan Kedekatan}}{\\text{Rasa Percaya}}
+\text{Tingkat Stres} = \frac{\text{Keinginan Kedekatan}}{\text{Rasa Percaya}}
 $$
+</div>
 
 Jika angka **Rasa Percaya** mendekati nol, maka **Tingkat Stres** menjadi tidak terhingga, memicu reaksi emosional yang eksplosif atau penarikan diri total.
 
@@ -56219,9 +56562,11 @@ Respons otomatis yang paling sering kamu rasakan menunjukkan cara sistem sarafmu
 
 Teori kelekatan mengenal konsep **Model Kerja Internal** (Internal Working Model). Secara sederhana, konsep ini bisa digambarkan sebagai hubungan antara **Citra Diri** dan **Citra Orang Lain**, dua variabel utamanya.
 
+<div>
 $$
-\\text{Gaya Kelekatan} = f(\\text{Citra Diri}, \\text{Citra Orang Lain})
+\text{Gaya Kelekatan} = f(\text{Citra Diri}, \text{Citra Orang Lain})
 $$
+</div>
 
 * **Citra Diri Positif + Citra Orang Lain Positif** = **Aman (Secure)**
   * *Keyakinan dasar:* "Aku berharga dan layak dicintai, dan orang lain juga dapat diandalkan."
@@ -56309,9 +56654,11 @@ Sebagai contoh, seseorang dengan gaya cemas kerap membatin: *"Jika aku tidak ter
 
 Gunakan pendekatan berbasis bukti untuk menantang pikiran-pikiran ini. Kamu bisa membayangkannya sebagai sebuah persamaan logika sederhana:
 
+<div>
 $$
 \text{Pikiran Otomatis} + \text{Kesadaran Diri} = \text{Narasi Baru}
 $$
+</div>
 
 Contoh penerapannya dalam kehidupan sehari-hari:
 
@@ -56435,9 +56782,11 @@ Terapis bertindak sebagai pangkalan aman (*secure base*) sementara. Melalui ruan
 
 Kabar baiknya secara ilmiah adalah otak manusia bersifat plastis. Melalui proses mencapai *Earned Security*, kita secara aktif membangun jalur saraf baru di dalam otak.
 
+<div>
 $$
-\\text{Kesadaran} + \\text{Pengalaman Baru yang Konsisten} = \\text{Perubahan Jalur Saraf}
+\text{Kesadaran} + \text{Pengalaman Baru yang Konsisten} = \text{Perubahan Jalur Saraf}
 $$
+</div>
 
 Jika selama puluhan tahun jalur ketakutan akan penolakan sudah terbentuk seperti jalan tol yang lebar, latihan konsisten dan hubungan yang sehat akan membantu kita merintis jalan setapak baru menuju rasa aman. Semakin sering dilewati, jalan setapak ini lama-kelamaan akan menjadi jalan utama yang baru.
 
@@ -56523,8 +56872,8 @@ Fraley, R. C., Waller, N. G., & Brennan, K. A. (2000). An item response theory a
 Hazan, C., & Shaver, P. R. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology, 52*(3), 511-524. [https://doi.org/10.1037/0022-3514.52.3.511](https://doi.org/10.1037/0022-3514.52.3.511)
 
 Mikulincer, M., Shaver, P. R., & Pereg, D. (2003). Attachment theory and affect regulation: The dynamics, development, and cognitive consequences of attachment-related strategies. *Motivation and Emotion, 27*(2), 77-102. [https://doi.org/10.1023/A:1024515519160](https://doi.org/10.1023/A:1024515519160)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -57580,8 +57929,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan kutipan yang dibahas di
 ### Ensiklopedia Filsafat
 
 - Durand, M., Shogry, S., & Baltzly, D. (2023). Stoicism. Dalam *The Stanford Encyclopedia of Philosophy*. Ulasan tentang Stoa Poikile, para tokoh dari Zeno sampai Marcus Aurelius, serta logika, fisika, dan etika Stoik. [Stoicism (Stanford Encyclopedia of Philosophy)](https://plato.stanford.edu/entries/stoicism/)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -57639,9 +57988,11 @@ Proses dorongan bertindak ini biasanya mengikuti alur tiga tahap:
 
 Meskipun terlihat abstrak, otak kita sebenarnya melakukan perhitungan kuantitatif dalam setiap pengambilan keputusan. Secara sederhana, dorongan untuk bertindak dapat dirumuskan sebagai berikut:
 
+<div>
 $$
 V = \frac{R \times p}{1 + k \times D} - C
 $$
+</div>
 
 Keterangan variabel dalam rumus motivasi biologis:
 
@@ -57828,9 +58179,11 @@ Dalam buku *The Molecule of More*, Dr. Daniel Z. Lieberman dan Michael E. Long m
 
 Dalam sirkuit otak, dopamin bekerja mirip kalkulator nilai intuitif yang menimbang kelayakan suatu tindakan:
 
+<div>
 $$
 \text{Value} = \frac{\text{Reward yang Diharapkan}}{\text{Usaha} \times \text{Waktu}}
 $$
+</div>
 
 Jika otak memprediksi bahwa suatu tindakan (misalnya belajar tekun untuk ujian minggu depan) akan menghasilkan imbalan yang bernilai tinggi, dopamin akan dilepaskan untuk membekali kamu dengan energi serta fokus yang dibutuhkan.
 
@@ -57938,9 +58291,11 @@ Untuk memahami perbedaan ini, bayangkan sebuah samudra:
 
 Secara matematis, kita bisa membayangkan motivasi total ($M$) sebagai fungsi dari baseline ($B$) ditambah rangsangan eksternal ($S$):
 
+<div>
 $$
 M = B + S
 $$
+</div>
 
 Jika $B$ (Tonik) kamu sangat rendah, bahkan $S$ (fasik/stimulus) yang besar pun tidak akan menghasilkan motivasi ($M$) yang kuat.
 
@@ -57970,21 +58325,29 @@ Ketika kamu mengalami lonjakan dopamin fasik yang sangat tinggi (misalnya memena
 
 #### Visualisasi Proses Downregulation
 
+<div>
 $$
-\text{Baseline Normal} = 100\text{\%}
+\text{Baseline Normal} = 100\%
 $$
+</div>
 
+<div>
 $$
-\text{Lonjakan Fasik (Stimulasi)} \rightarrow 250\text{\%}
+\text{Lonjakan Fasik (Stimulasi)} \rightarrow 250\%
 $$
+</div>
 
+<div>
 $$
 \text{Kompensasi Homeostasis} \rightarrow \text{Downregulation Reseptor}
 $$
+</div>
 
+<div>
 $$
-\text{Baseline Post-Crash} \rightarrow 70\text{\%}
+\text{Baseline Post-Crash} \rightarrow 70\%
 $$
+</div>
 
 Setelah siklus ini terjadi, kamu merasa hampa dan sedih karena baseline baru yang berada di bawah level normal.
 
@@ -58048,9 +58411,11 @@ Secara sederhana, otak kita adalah sebuah mesin prediksi. Otak terus-menerus mem
 
 Dalam dunia neurosains, hubungan ini dirumuskan secara matematis sebagai berikut:
 
+<div>
 $$
 \text{RPE} = \text{Imbalan Aktual} - \text{Imbalan yang Diharapkan}
 $$
+</div>
 
 Otak menggunakan selisih ini sebagai sinyal pembelajaran utama untuk memperbarui peta dunia di dalam kepala kita.
 
@@ -58112,9 +58477,11 @@ Mengapa seseorang yang sangat sukses terkadang tetap merasa hampa?
 
 Ketika kamu terbiasa memperoleh pencapaian besar, ambang batas **Ekspektasi** dirimu secara otomatis naik ($\text{Ekspektasi} \uparrow$). Demi mendapatkan sinyal **RPE** yang positif, kamu membutuhkan **Imbalan Aktual** yang jauh lebih besar lagi ($\text{Aktual} \uparrow\uparrow$).
 
+<div>
 $$
 0 = 100 \ (\text{Aktual}) - 100 \ (\text{Ekspektasi})
 $$
+</div>
 
 Secara matematis, kendati kamu memperoleh imbalan angka 100 (yang di mata orang lain sudah besar), apabila ekspektasimu sudah terpatri di angka 100, perasaan yang muncul hanyalah netral (*Zero RPE*). Inilah yang menjelaskan mengapa kita terus mengejar hal yang lebih besar tanpa pernah merasa benar-benar puas.
 
@@ -58264,9 +58631,11 @@ Dopamin bekerja seperti kunci, sedangkan **reseptor dopamin (terutama jenis $\te
 
 Secara matematis, kita dapat menggambarkan efektivitas sinyal dopamin ($S$) sebagai hasil kali antara jumlah dopamin ($D$) dan jumlah reseptor yang tersedia ($R$):
 
+<div>
 $$
 S = D \times R
 $$
+</div>
 
 Jika $D$ (dopamin) melonjak terlalu tinggi secara kronis, otak secara otomatis mengecilkan $R$ (reseptor) untuk menjaga agar efektivitas sinyal $S$ tetap berada dalam batas garis basal normal.
 
@@ -58381,9 +58750,11 @@ Di sisi lain, karena otak terpapar terus-menerus, ia melakukan proteksi diri den
 
 **Sebagai ilustrasi sederhana, hubungan ini bisa diibaratkan seperti berikut:**
 
+<div>
 $$
 \text{Kepuasan} = \text{Liking} - \text{Wanting}
 $$
+</div>
 
 Jika nilai *Wanting* jauh melampaui *Liking*, yang tersisa hanyalah **dorongan obsesif tanpa kepuasan**.
 
@@ -58463,9 +58834,11 @@ Secara neurobiologis, ketika otak terus menerima lonjakan dopamin fasik (seperti
 
 Secara matematis, jika kita merepresentasikan tingkat stimulasi sebagai $S$ dan sensitivitas reseptor sebagai $R$, maka kepuasan yang dirasakan ($K$) dapat dirumuskan secara sederhana sebagai:
 
+<div>
 $$
 K = S \times R
 $$
+</div>
 
 Jika $S$ (stimulasi) terus meningkat secara ekstrem, otak akan menurunkan $R$ (sensitivitas) untuk menjaga keseimbangan (homeostasis). Akibatnya, saat kamu kembali ke aktivitas normal yang memiliki $S$ rendah (seperti membaca buku atau bekerja), nilai $K$ menjadi sangat kecil sehingga kamu merasa bosan dan tidak termotivasi.
 
@@ -58575,9 +58948,11 @@ Mengapa otak kita cenderung memilih hal yang buruk bagi kita dalam jangka panjan
 
 Secara matematis, nilai subjektif dari sebuah hadiah ($V$) dapat dirumuskan sebagai berikut:
 
+<div>
 $$
 V = \frac{A}{1 + kD}
 $$
+</div>
 
 Keterangan:
 
@@ -58659,9 +59034,11 @@ Dopamin tidak muncul begitu saja dari udara. Ia adalah produk dari proses kimiaw
 
 Bahan baku utama dopamin adalah asam amino yang disebut **L-Tirosin**. Urutan produksinya dalam tubuh terlihat seperti ini:
 
+<div>
 $$
 \text{L-Fenilalanin} \rightarrow \text{L-Tirosin} \rightarrow \text{L-DOPA} \rightarrow \text{Dopamin}
 $$
+</div>
 
 Jika kadar tirosin rendah, maka produksi dopamin akan terhambat, yang sering kali bermanifestasi sebagai kabut otak (*brain fog*), kelesuan, dan hilangnya minat pada tugas-tugas yang biasanya kamu sukai.
 
@@ -58784,9 +59161,11 @@ Sebaliknya, LTD adalah proses pelemahan koneksi saraf. Jika sebuah jalur saraf j
 
 Dalam matematika biologi, kekuatan sinapsis ($W$) dapat digambarkan secara sederhana sebagai fungsi dari frekuensi penggunaan ($f$):
 
+<div>
 $$
 \Delta W \propto f(A, B)
 $$
+</div>
 
 Artinya, perubahan kekuatan ($\Delta W$) berbanding lurus dengan aktivitas sinkron antara neuron $A$ dan neuron $B$.
 
@@ -58912,8 +59291,8 @@ Keysers, C., & Gazzola, V. (2014). Hebbian learning and predictive mirror neuron
 Mischel, W., Shoda, Y., & Rodriguez, M. I. (1989). Delay of gratification in children. *Science*, *244*(4907), 933–938. [https://doi.org/10.1126/science.2658056](https://doi.org/10.1126/science.2658056)
 
 Shatz, C. J. (1992). The developing brain. *Scientific American*, *267*(3), 60–67. [https://doi.org/10.1038/scientificamerican0992-60](https://doi.org/10.1038/scientificamerican0992-60)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -59000,7 +59379,12 @@ Di dalam "laboratorium" ini, berlaku siklus eksperimen:
 2. **Teach (Praktik):** Melakukan simulasi yang diamati oleh pembimbing dan rekan.
 3. **Feedback (Umpan Balik):** Melihat kembali performa melalui diskusi dan rekaman video.
 4. **Re-plan & Re-teach (Revisi & Praktik Ulang):** Memperbaiki apa yang kurang.
-   $$\text{Kualitas Guru} = \sum (\text{Latihan} + \text{Refleksi})^n$$
+
+   <div>
+   $$
+   \text{Kualitas Guru} = \sum (\text{Latihan} + \text{Refleksi})^n
+   $$
+   </div>
 
 Jika keempat langkah itu dijajarkan, urutannya tampak seperti ini.
 
@@ -59108,9 +59492,11 @@ Mari kita lihat bagaimana karakteristik ini diterapkan dalam sebuah skenario nya
 
 Secara kognitif, otak manusia memiliki batasan dalam memproses informasi baru yang terlalu kompleks (*Cognitive Load Theory*).
 
+<div>
 $$
 \text{Beban Kerja} = \frac{\text{Kompleksitas Variabel}}{\text{Kapasitas Fokus}}
 $$
+</div>
 
 Jika $\text{Kompleksitas Variabel}$ terlalu tinggi (30 siswa, 90 menit, semua keterampilan), maka $\text{Kapasitas Fokus}$ kita akan pecah. Dengan mengecilkan pembilang (penyederhanaan), kita meningkatkan kualitas fokus pada setiap detail kecil yang sering terabaikan.
 
@@ -59426,9 +59812,11 @@ Josef Albers menulis dalam *Interaction of Color* (1963) bahwa mengajar yang bai
 
 Gunakan taksonomi Bloom revisi untuk memicu berpikir kritis. Mulailah dari level ingatan (C1), lalu naikkan ke level analisis (C4), evaluasi (C5), hingga mencipta (C6).
 
+<div>
 $$
 \text{Kualitas Pembelajaran} \approx \sum_{n=1}^{i} \frac{\text{Kualitas Pertanyaan}}{\text{Jumlah Jawaban Ya/Tidak}}
 $$
+</div>
 
 ### Teknik Bertanya Dasar
 
@@ -59824,9 +60212,11 @@ Berupa deskripsi kualitatif tentang peristiwa spesifik yang terjadi selama menga
 
 Untuk memberikan gambaran menyeluruh, hasil observasi sering kali dikuantifikasi. Misalkan terdapat 5 indikator dengan skor maksimal 4 per indikator.
 
+<div>
 $$
 \text{Nilai Akhir} = \left( \frac{\sum \text{Skor yang Diperoleh}}{\sum \text{Skor Maksimal}} \right) \times 100
 $$
+</div>
 
 Jika seorang calon guru mendapatkan total skor 15 dari maksimal 20, hitungannya menjadi $\text{Nilai} = \frac{15}{20} \times 100 = 75$
 
@@ -60141,9 +60531,11 @@ Analogi yang tepat adalah seorang atlet lari. Evaluasi akhirnya melihat kecepata
 
 Keberhasilan dalam fase ini diukur menggunakan formula sederhana berikut:
 
+<div>
 $$
 \text{Kompetensi} = (\text{Pengetahuan} \times \text{Keterampilan}) + \text{Refleksi}
 $$
+</div>
 
 Tanpa refleksi, pengalaman hanya akan menjadi rutinitas tanpa makna. Evaluasi akhir memastikan bahwa setiap detail kecil (mulai dari cara kamu bertanya hingga cara kamu mengelola kelas) telah dianalisis secara kritis.
 
@@ -60248,8 +60640,8 @@ Berikut adalah daftar literatur ilmiah, buku teks utama, dan artikel jurnal bere
 ### Sumber Daring
 
 * Blanchard, K. (2022, 8 Maret). I''ve always said "Feedback is the Breakfast of Champions," a quote from my friend Rick Tate [Unggahan LinkedIn]. [https://www.linkedin.com/posts/kenblanchard1_ive-always-said-feedback-is-the-breakfast-activity-6907015178240577536-VIuJ](https://www.linkedin.com/posts/kenblanchard1_ive-always-said-feedback-is-the-breakfast-activity-6907015178240577536-VIuJ)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -60266,8 +60658,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -61052,8 +61444,8 @@ Whillans, A. V., Dunn, E. W., Smeets, P., Bekkers, R., & Norton, M. I. (2017). B
 Wikipedia. (t.t.). *Harvest Moon: Back to Nature*. Wikipedia. [https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature](https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature)
 
 World Health Organization. (2021, 17 Mei). *Long working hours increasing deaths from heart disease and stroke: WHO, ILO* [Siaran pers]. [https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo](https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -61811,9 +62203,11 @@ flowchart TD
 
 Dalam kondisi ideal, kecepatan gerakan mata harus persis sama dengan kecepatan gerakan kepala, tetapi dalam arah yang berlawanan. Rasio ini disebut sebagai **Gain**.
 
+<div>
 $$
 \text{Gain} = \frac{\text{Kecepatan Gerakan Mata}}{\text{Kecepatan Gerakan Kepala}}
 $$
+</div>
 
 - $\text{Gain}$ yang sempurna bernilai $-1$ (atau $1$ dalam nilai mutlak).
 - Jika nilai mutlak $\text{Gain} < 1$, mata tertinggal dari gerakan kepala, dan kita akan mengalami pandangan buram dan dunia yang tampak bergoyang (*oscillopsia*).
@@ -62294,8 +62688,8 @@ Daftar pustaka berikut memuat buku teks seminal, monograf ilmiah, dan artikel ju
 16. Lopez, C., & Blanke, O. (2011). [The thalamocortical vestibular system in animals and humans](https://doi.org/10.1016/j.brainresrev.2010.12.002). *Brain Research Reviews*, 67(1-2), 119–146. https://doi.org/10.1016/j.brainresrev.2010.12.002
 
 17. Straka, H., Vibert, N., Vidal, P. P., Moore, L. E., & Dutia, M. B. (2005). [Intrinsic membrane properties of vertebrate vestibular neurons: function, development and plasticity](https://doi.org/10.1016/j.pneurobio.2005.10.002). *Progress in Neurobiology*, 76(6), 349–392. https://doi.org/10.1016/j.pneurobio.2005.10.002',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -63513,8 +63907,8 @@ Berikut adalah daftar referensi ilmiah dan buku rujukan yang digunakan untuk men
 
 *   Vartiak, L., Jaseckova, G., & Konvit, M. (2023). Logic as a tool for developing critical thinking. *Rupkatha Journal on Interdisciplinary Studies in Humanities, 15*(2), 1-12. [https://doi.org/10.21659/rupkatha.v15n2.15](https://doi.org/10.21659/rupkatha.v15n2.15)
 *   Wechsler, S. M., Saiz, C., Rivas, S. F., Vendramini, C. M. M., Almeida, L. S., Mundim, M. C., & Franco, A. (2018). Creative and critical thinking: Independent or overlapping components? *Thinking Skills and Creativity, 27*, 114-122. [https://doi.org/10.1016/j.tsc.2017.12.003](https://doi.org/10.1016/j.tsc.2017.12.003)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -65498,8 +65892,8 @@ Undang-Undang Republik Indonesia Nomor 1 Tahun 2023 tentang Kitab Undang-Undang 
 Undang-Undang Republik Indonesia Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (KUHAP). Sekretariat Negara. [https://peraturan.bpk.go.id/Details/47229/uu-no-8-tahun-1981](https://peraturan.bpk.go.id/Details/47229/uu-no-8-tahun-1981)
 
 van Dijk, T. A. (n.d.). *Discourse studies*. Discourses.org. [https://www.discourses.org](https://www.discourses.org)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -65526,9 +65920,11 @@ Dalam ekonomi, **Elastisitas** adalah ukuran derajat kepekaan (respons) suatu va
 > **Inti Konsep:** Elastisitas menjawab pertanyaan "Seberapa sensitif konsumen atau produsen terhadap perubahan harga atau faktor lainnya di pasar?"
 Secara matematis, kita melihatnya sebagai perbandingan perubahan persentase:
 
+<div>
 $$
-\text{Elastisitas} = \frac{\text{\%} \text{ Perubahan Variabel Terikat (Respons)}}{\text{\%} \text{ Perubahan Variabel Bebas (Stimulus)}}
+\text{Elastisitas} = \frac{\% \text{ Perubahan Variabel Terikat (Respons)}}{\% \text{ Perubahan Variabel Bebas (Stimulus)}}
 $$
+</div>
 
 ### Mengapa Menggunakan Persentase?
 Ukurannya memakai persentase agar hal yang berbeda bisa dibandingkan. Misalnya, kita bisa membandingkan bagaimana kenaikan harga mobil sebesar 10% (jutaan rupiah) memengaruhi permintaan dibandingkan dengan kenaikan harga permen sebesar 10% (ratusan rupiah).
@@ -65588,9 +65984,11 @@ Kenaikan harga secara tidak langsung mengurangi "daya beli" atau pendapatan riil
 ## Logika Matematis Sederhana
 Mekanisme ini bekerja berdasarkan rasio persentase. Secara matematis, kita melihat hubungan antara perubahan jumlah barang $Q$ dan perubahan harga $P$:
 
+<div>
 $$
-E_d = \frac{\text{\%} \Delta Q_d}{\text{\%} \Delta P}
+E_d = \frac{\% \Delta Q_d}{\% \Delta P}
 $$
+</div>
 
 - Jika nilai mutlak hasil hitungnya **lebih besar dari 1**, artinya konsumen sangat sensitif (Elastis).
 - Jika nilai mutlak hasil hitungnya **lebih kecil dari 1**, artinya konsumen kurang sensitif (Inelastis).
@@ -65617,9 +66015,11 @@ Dalam bagian ini, kita akan membahas dua metode utama untuk menghitung elastisit
 Sebelum masuk ke rumus teknis, kita perlu memahami apa yang sedang kita cari. Hasil dari penghitungan elastisitas disebut sebagai **Koefisien Elastisitas ($E_d$)**. Angka ini memberi tahu kita seberapa besar persentase perubahan jumlah permintaan jika harga berubah sebesar 1\%.
 Secara umum, rumusnya adalah:
 
+<div>
 $$
-E_d = \frac{\text{\%} \Delta Q_d}{\text{\%} \Delta P}
+E_d = \frac{\% \Delta Q_d}{\% \Delta P}
 $$
+</div>
 
 **Keterangan:**
 - $\text{\%} \Delta Q_d$: Persentase perubahan jumlah barang yang diminta.
@@ -65629,9 +66029,11 @@ $$
 Metode ini digunakan untuk menghitung elastisitas pada satu titik tertentu pada kurva permintaan. Metode ini berguna jika perubahan harga yang terjadi relatif kecil atau jika kita memiliki data harga awal dan jumlah awal yang spesifik.
 ### Rumus Elastisitas Titik
 
+<div>
 $$
 E_d = \frac{\Delta Q}{\Delta P} \times \frac{P}{Q}
 $$
+</div>
 
 Keterangan:
 - $\Delta Q = Q_2 - Q_1$ (Perubahan jumlah permintaan)
@@ -65656,9 +66058,11 @@ Keterangan:
   $$
   </div>
 
+   <div>
    $$
    E_d = \frac{-20}{2.000} \times \frac{20.000}{100} = -0{,}01 \times 200 = -2
    $$
+   </div>
 
 Nilai mutlak $E_d = 2$.
 ## 3. Metode Nilai Tengah (Midpoint Method)
@@ -65667,17 +66071,23 @@ Metode elastisitas titik punya satu masalah utama. Hasilnya bisa berbeda tergant
 Untuk menghindari kebingungan ini, para ekonom menggunakan **Metode Nilai Tengah**. Metode ini menghitung persentase perubahan berdasarkan rata-rata (nilai tengah) dari titik awal dan akhir.
 ### Rumus Nilai Tengah
 
+<div>
 $$
-\text{\%} \Delta Q = \frac{Q_2 - Q_1}{(Q_1 + Q_2) / 2} \times 100 \text{\%}
+\% \Delta Q = \frac{Q_2 - Q_1}{(Q_1 + Q_2) / 2} \times 100 \%
 $$
+</div>
 
+<div>
 $$
-\text{\%} \Delta P = \frac{P_2 - P_1}{(P_1 + P_2) / 2} \times 100 \text{\%}
+\% \Delta P = \frac{P_2 - P_1}{(P_1 + P_2) / 2} \times 100 \%
 $$
+</div>
 
+<div>
 $$
 E_d = \frac{\frac{Q_2 - Q_1}{(Q_1 + Q_2) / 2}}{\frac{P_2 - P_1}{(P_1 + P_2) / 2}}
 $$
+</div>
 
 ### Langkah-langkah Penghitungan Nilai Tengah
 1. **Hitung perubahan jumlah ($Q_2 - Q_1$)** dan bagi dengan **rata-rata jumlah** [$(Q_1 + Q_2) / 2$].
@@ -65687,17 +66097,23 @@ $$
 - **Rata-rata $Q$:** $(100 + 80) / 2 = 90$
 - **Rata-rata $P$:** $(20.000 + 22.000) / 2 = 21.000$
 
+<div>
 $$
-\text{\%} \Delta Q = \frac{80 - 100}{90} = \frac{-20}{90} \approx -0{,}222
+\% \Delta Q = \frac{80 - 100}{90} = \frac{-20}{90} \approx -0{,}222
 $$
+</div>
 
+<div>
 $$
-\text{\%} \Delta P = \frac{22.000 - 20.000}{21.000} = \frac{2.000}{21.000} \approx 0{,}095
+\% \Delta P = \frac{22.000 - 20.000}{21.000} = \frac{2.000}{21.000} \approx 0{,}095
 $$
+</div>
 
+<div>
 $$
 E_d = \frac{-0{,}222}{0{,}095} \approx -2{,}33
 $$
+</div>
 
 Nilai mutlak $E_d = 2{,}33$.
 ## Strategi Penetapan Harga
@@ -65802,9 +66218,11 @@ Besarnya anggaran yang kamu keluarkan untuk sebuah barang dibandingkan dengan to
 - **Porsi Besar (Elastis):** Sebaliknya, pertimbangkan harga mobil atau cicilan rumah. Kenaikan 5% saja pada harga rumah akan memakan porsi pendapatan yang besar, sehingga calon pembeli akan berpikir dua kali atau mencari alternatif lain.
 **Hubungan Matematis Sederhana:** Jika pengeluaran untuk barang $X$ adalah $P \times Q$, maka:
 
+<div>
 $$
 \text{Rasio Anggaran} = \frac{P \times Q}{\text{Total Pendapatan}}
 $$
+</div>
 
 Semakin besar rasio ini, semakin tinggi kecenderungan elastisitasnya.
 ## 4. Jangka Waktu Analisis
@@ -65841,9 +66259,11 @@ Sebagai produsen atau pemilik bisnis, keputusan untuk menaikkan atau menurunkan 
 Sebelum masuk ke hubungan dengan elastisitas, kita harus menyamakan persepsi tentang apa itu **Total Penerimaan (Total Revenue/$\text{TR}$)**.
 Secara sederhana, Total Penerimaan adalah seluruh uang yang diterima oleh perusahaan dari hasil penjualan barang atau jasa. Rumusnya sederhana:
 
+<div>
 $$
 \text{TR} = P \times Q
 $$
+</div>
 
 Keterangan:
 - $\text{TR}$ = Total Revenue (Total Penerimaan)
@@ -65878,9 +66298,11 @@ Jika kita memplot hubungan ini dalam sebuah grafik, kurva Total Revenue biasanya
 2. **Titik Puncak (Elastis Uniter):** Total Revenue mencapai titik **maksimum** tepat ketika elastisitas permintaan sama dengan satu ($E_d = 1$).
 3. **Harga Rendah (Inelastis):** Setelah melewati titik puncak, jika harga terus diturunkan, permintaan masuk ke wilayah inelastis. Menurunkan harga lebih lanjut justru akan mengurangi $\text{TR}$.
 
+   <div>
    $$
    \text{Pendapatan Maksimum terjadi ketika } \frac{d(\text{TR})}{dQ} = 0 \text{ atau } E_d = 1
    $$
+   </div>
 
 Urutan wilayah kurva itu saat harga terus diturunkan bisa kamu lihat pada diagram berikut.
 
@@ -65933,9 +66355,11 @@ Ini adalah faktor utama dalam elastisitas penawaran.
 ## Logika Matematika Sederhana
 Meskipun detail perhitungan akan dibahas di bagian selanjutnya, secara konsep, koefisien elastisitas penawaran ($E_s$) dirumuskan sebagai:
 
+<div>
 $$
-E_s = \frac{\text{\%} \text{ Perubahan Jumlah Barang yang Ditawarkan}}{\text{\%} \text{ Perubahan Harga}}
+E_s = \frac{\% \text{ Perubahan Jumlah Barang yang Ditawarkan}}{\% \text{ Perubahan Harga}}
 $$
+</div>
 
 Karena arah perubahan harga dan jumlah barang yang ditawarkan searah (keduanya naik atau keduanya turun), maka nilai $E_s$ akan selalu **positif**.
 - Jika $E_s > 1$: Penawaran sangat responsif (Elastis).
@@ -65965,9 +66389,11 @@ Dalam ekonomi, kita tidak cukup hanya mengatakan bahwa penawaran "naik sedikit" 
 Metode ini adalah cara paling sederhana untuk melihat hubungan antara perubahan harga dan perubahan jumlah barang yang ditawarkan. Secara matematis, koefisien elastisitas penawaran ($\text{E}_s$) dihitung dengan membagi persentase perubahan jumlah barang yang ditawarkan dengan persentase perubahan harga.
 ### Rumus Umum
 
+<div>
 $$
-\text{E}_s = \frac{\text{\%} \Delta \text{Q}_s}{\text{\%} \Delta \text{P}}
+\text{E}_s = \frac{\% \Delta \text{Q}_s}{\% \Delta \text{P}}
 $$
+</div>
 
 Keterangan:
 - $\text{\%} \Delta \text{Q}_s$: Persentase perubahan jumlah barang yang ditawarkan.
@@ -65982,9 +66408,11 @@ Bayangkan kamu seorang analis data. Jika kamu menghitung elastisitas dari harga 
 Metode ini menghitung perubahan relatif terhadap **rata-rata** dari nilai awal dan nilai akhir.
 ### Rumus Midpoint
 
+<div>
 $$
 \text{E}_s = \frac{(\text{Q}_2 - \text{Q}_1) / [(\text{Q}_2 + \text{Q}_1) / 2]}{(\text{P}_2 - \text{P}_1) / [(\text{P}_2 + \text{P}_1) / 2]}
 $$
+</div>
 
 Penggunaan rata-rata ini penting karena dalam bisnis, kita sering kali membutuhkan angka yang stabil terlepas dari apakah kita sedang merencanakan kenaikan harga atau mengantisipasi penurunan harga.
 ## 3. Koki dan Pesanan Mendadak
@@ -66100,9 +66528,11 @@ Sebuah perusahaan manufaktur sepatu melihat harga pasar naik dari Rp500.000 menj
 
 **Penghitungan Cepat:**
 
+<div>
 $$
-E_s = \frac{50 \text{\%}}{20 \text{\%}} = 2{,}5
+E_s = \frac{50 \%}{20 \%} = 2{,}5
 $$
+</div>
 
 Karena $2{,}5 > 1$, maka penawaran sepatu tersebut termasuk kategori **Elastis**.
 ## Mengapa Memahami Variasi Ini Penting?
@@ -66161,9 +66591,11 @@ Ketiga hal itu membuat penawaran chip dalam jangka pendek sangat **inelastis**, 
 ### Contoh Penghitungan Sederhana
 Meskipun fokus kita pada faktor penentu, mari kita lihat bagaimana ini terlihat dalam angka. Misalkan harga sebuah produk naik dari Rp10.000 menjadi Rp12.000 ($\Delta P = 20 \text{\%}$), dan karena produsen memiliki stok di gudang yang banyak, mereka meningkatkan jumlah penawaran dari 1.000 unit menjadi 1.500 unit ($\Delta Q_s = 50 \text{\%}$).
 
+<div>
 $$
-\text{E}_s = \frac{\text{\%} \Delta Q_s}{\text{\%} \Delta P} = \frac{50 \text{\%}}{20 \text{\%}} = 2{,}5
+\text{E}_s = \frac{\% \Delta Q_s}{\% \Delta P} = \frac{50 \%}{20 \%} = 2{,}5
 $$
+</div>
 
 Karena $\text{E}_s > 1$, maka penawaran barang tersebut dikategorikan sebagai **Elastis**, kemungkinan besar karena didukung oleh faktor stok barang atau kapasitas yang masih longgar.
 **Catatan Penting:** Memahami faktor-faktor ini membantu manajer perusahaan untuk merencanakan strategi produksi dan membantu pemerintah dalam memprediksi bagaimana pasar akan bereaksi terhadap kebijakan tertentu, seperti pajak atau subsidi. Jika penawaran suatu barang inelastis, pemberian subsidi mungkin hanya akan menguntungkan produsen secara finansial tanpa banyak menambah jumlah barang di pasar.
@@ -66189,9 +66621,11 @@ Jika permintaan elastis (konsumen sensitif terhadap harga dan punya banyak pilih
 - **Hasilnya:** Penjual terpaksa "menelan" sebagian besar beban pajak tersebut agar barangnya tetap laku.
 **Formula Sederhana Beban Pajak:**
 
+<div>
 $$
 \frac{\text{Beban Pembeli}}{\text{Beban Penjual}} = \frac{\text{E}_s}{\text{E}_d}
 $$
+</div>
 
 *Dengan $\text{E}_s$ sebagai elastisitas penawaran dan $\text{E}_d$ sebagai elastisitas permintaan.*
 ## 2. Elastisitas dan Kebijakan Subsidi
@@ -66247,8 +66681,8 @@ Hughes, J. E., Knittel, C. R., & Sperling, D. (2008). Evidence of a shift in the
 Labandeira, X., Labeaga, J. M., & López-Otero, X. (2017). A meta-analysis on the price elasticity of energy demand. *Energy Policy*, 102, 549-568. [https://doi.org/10.1016/j.enpol.2017.01.002](https://doi.org/10.1016/j.enpol.2017.01.002)
 Urbanchuk, J. M. (1997). Price elasticity of supply for major agricultural commodities. *Journal of Agricultural and Applied Economics*, 29(1), 101-115. [https://doi.org/10.1017/S107407080000760X](https://doi.org/10.1017/S107407080000760X)
 Working, E. J. (1927). What do statistical "demand curves" show? *The Quarterly Journal of Economics*, 41(2), 212-235. [https://doi.org/10.2307/1884483](https://doi.org/10.2307/1884483)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -67024,8 +67458,8 @@ Walsh, J. (2018, 16 Juli). *30 years of Akira: Teenage kicks, anime-style*. BFI.
 読売新聞オンライン. (2026, 23 Juni). ゲームやアニメなどコンテンツ産業の海外展開支援、司令塔の法人設立へ…日本の「勝ち筋」に官民の叡智結集. *読売新聞*. [https://www.yomiuri.co.jp/politics/20260623-GYT1T00156/](https://www.yomiuri.co.jp/politics/20260623-GYT1T00156/)
 
 トラベルボイス. (2017, 26 Agustus). 訪れてみたい「アニメ聖地」を選出、「君の名は。」や「釣りキチ三平」などで全国88か所: アニメツーリズム協会. *トラベルボイス*. [https://www.travelvoice.jp/20170826-95799](https://www.travelvoice.jp/20170826-95799)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -67475,9 +67909,11 @@ Kemampuan partikel untuk mengaktifkan kondensasi dijelaskan melalui dua efek yan
 1. **Efek Kelengkungan (Kelvin Effect):** Semakin kecil ukuran tetesan, semakin mudah air menguap darinya. Efek ini menghambat pertumbuhan tetesan.
 2. **Efek Larutan (Raoult''s Law):** Adanya zat terlarut (dari $\text{CCN}$) menurunkan tekanan uap jenuh di atas permukaan tetesan, sehingga memudahkan uap air untuk mengembun.
 
+<div>
 $$
 P_{\text{solusi}} < P_{\text{murni}}
 $$
+</div>
 
 **Catatan:** Partikel $\text{CCN}$ yang berukuran besar dan mudah larut (seperti garam laut) mengatasi hambatan kelengkungan lebih cepat dibandingkan partikel kecil yang tidak larut.
 
@@ -67978,9 +68414,11 @@ Proses pemicuan kristal es oleh $\text{IN}$ diklasifikasikan ke dalam empat mode
 
 1. **Nukleasi Deposisi (Deposition Nucleation):** Uap air mengendap langsung menjadi kristal es padat pada permukaan $\text{IN}$ tanpa melalui fase cair sementara.
 
+<div>
 $$
 \text{Uap Air} \rightarrow \text{Kristal Es}
 $$
+</div>
 
 2. **Nukleasi Kondensasi-Pembekuan (Condensation-Freezing Nucleation):** Partikel $\text{IN}$ bertindak terlebih dahulu sebagai inti kondensasi yang mengembunkan uap air menjadi tetesan cair, lalu seketika memicu pembekuan tetesan tersebut pada suhu dingin.
 3. **Nukleasi Imersi (Immersion Nucleation):** Partikel $\text{IN}$ telah berada (*immersed*) di dalam tetesan air superdingin. Begitu suhu atmosfer mengalami penurunan hingga menyentuh suhu aktivasi khas partikel $\text{IN}$ tersebut, tetesan membeku dari bagian dalam ke luar.
@@ -68389,8 +68827,8 @@ Wallace, J. M., & Hobbs, P. V. (2006). [*Atmospheric Science: An Introductory Su
 World Meteorological Organization. (2017). [*International Cloud Atlas: Manual on the Observation of Clouds and Other Meteors*](https://www.wmocloudatlas.org/) (WMO-No. 407). World Meteorological Organization. https://www.wmocloudatlas.org/
 
 World Meteorological Organization. (2018). [*Guide to Instruments and Methods of Observation*](https://community.wmo.int/en/activity-areas/imop/cimo-guide) (WMO-No. 8). World Meteorological Organization. https://community.wmo.int/en/activity-areas/imop/cimo-guide',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -69142,8 +69580,8 @@ Sone, T., Nakaya, N., Ohmori, K., Shimazu, T., Higashiguchi, M., Kakizaki, M., K
 Steger, M. F., Frazier, P., Oishi, S., & Kaler, M. (2006). The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. *Journal of Counseling Psychology, 53*(1), 80–93. [https://doi.org/10.1037/0022-0167.53.1.80](https://doi.org/10.1037/0022-0167.53.1.80)
 
 Winn, M. (2014, May 14). What is your ikigai? *The View Inside Me*. [https://web.archive.org/web/20141207231700/http://theviewinside.me/what-is-your-ikigai/](https://web.archive.org/web/20141207231700/http://theviewinside.me/what-is-your-ikigai/)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -69294,9 +69732,11 @@ Mengapa kita yakin otak bisa berubah? Jawabannya adalah **Neuroplastisitas**. Ot
 
 Ilustrasi berikut sederhana saja dan tidak mengikuti model ilmiah yang baku. Pertumbuhan kemampuan kita tidak selalu berjalan lurus (linear). Jika kita konsisten, ia bisa melonjak secara eksponensial. Jika $\text{P}$ adalah potensi dan $\text{t}$ adalah waktu dengan usaha yang tepat, maka:
 
+<div>
 $$
 \text{P}(\text{t}) = \text{P}_0 \cdot e^{\text{k}\text{t}}
 $$
+</div>
 
 Keterangan:
 
@@ -69363,9 +69803,11 @@ Dalam situasi krisis, amigdala sering kali mengambil alih kendali sebelum bagian
 
 Sebagai ilustrasi sederhana, hubungan antara intensitas emosi dan kapasitas berpikir rasional bisa digambarkan sebagai berikut:
 
+<div>
 $$
 \text{Kapasitas Rasional} \approx \frac{1}{\text{Intensitas Emosi}}
 $$
+</div>
 
 Artinya, semakin tinggi emosimu (marah, takut, panik), semakin kecil ruang yang tersisa untuk logika.
 
@@ -70086,9 +70528,11 @@ Viktor Frankl, seorang psikiater dan penyintas kamp konsentrasi Nazi, dalam buku
 
 Ia menggunakan konsep matematika sederhana untuk menjelaskan keputusasaan:
 
+<div>
 $$
 \text{D} = \text{S} - \text{M}
 $$
+</div>
 
 Keterangan:
 
@@ -70394,8 +70838,8 @@ Masten, A. S. (2001). Ordinary magic: Resilience processes in development. *Amer
 
 Rutter, M. (1985). Resilience in the face of adversity: Protective factors and resistance to psychiatric disorder. *The British Journal of Psychiatry*, *147*(6), 598–611. [https://doi.org/10.1192/bjp.147.6.598](https://doi.org/10.1192/bjp.147.6.598)
 > Salah satu penelitian perintis yang meneliti faktor pelindung (*protective factors*) dan mekanisme individu dalam menangkal dampak negatif stresor ekstrem terhadap kesehatan jiwa.',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -71125,8 +71569,8 @@ Treacy, M., & Wiersema, F. (1993). Customer intimacy and other value disciplines
 Wikipedia. (t.t.). *Return on investment*. Wikipedia. [https://en.wikipedia.org/wiki/Return_on_investment](https://en.wikipedia.org/wiki/Return_on_investment)
 
 William Bridges Associates. (t.t.). *Bridges transition model*. William Bridges Associates. [https://wmbridges.com/about/what-is-transition](https://wmbridges.com/about/what-is-transition)',
-  '2026-12-09T09:56:52.937Z',
-  '2026-12-09T09:56:52.937Z'
+  '2026-12-09T11:29:26.290Z',
+  '2026-12-09T11:29:26.290Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
