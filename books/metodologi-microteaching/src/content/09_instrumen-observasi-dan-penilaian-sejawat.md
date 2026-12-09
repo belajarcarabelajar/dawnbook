@@ -41,7 +41,7 @@ Format paling sederhana. Pengamat cukup menandai "Ya" atau "Tidak" (atau "Muncul
 
 Menggunakan angka (misalnya 1-5) untuk menunjukkan kualitas atau frekuensi.
 
-- **Skala Likert:** 1 (Sangat Kurang) hingga 5 (Sangat Baik).
+- **Skala bergaya Likert:** 1 (Sangat Kurang) hingga 5 (Sangat Baik).
 - **Contoh:** Sejauh mana guru menggunakan media pembelajaran secara efektif?
 
 ### C. Catatan Anekdot (Narrative/Anecdotal Records)
