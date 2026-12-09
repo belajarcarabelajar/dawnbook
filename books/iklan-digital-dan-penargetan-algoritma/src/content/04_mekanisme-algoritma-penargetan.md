@@ -14,9 +14,11 @@ Setiap tindakan yang kamu lakukan (durasi menonton video, tombol yang diklik, hi
 
 Secara matematis, profil kamu bisa direpresentasikan sebagai vektor $n$-dimensi:
 
+<div>
 $$
 \vec{U} = [f_1, f_2, f_3, \dots, f_n]
 $$
+</div>
 
 Di sini, $f$ merepresentasikan fitur seperti (usia, lokasi, minat\_otomotif, riwayat\_belanja).
 

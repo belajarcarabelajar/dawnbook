@@ -81,9 +81,11 @@ Secara teknis, profil kamu berupa deretan label dan angka dalam sebuah basis dat
 
 Dalam matematika statistik, probabilitas kamu akan mengklik iklan tertentu ($P$) dapat dirumuskan secara sederhana sebagai fungsi dari data profil seperti itu, ditambah satu unsur lagi, yaitu konteks:
 
+<div>
 $$
 P(\text{Click}) = f(\text{Demografi}, \text{Minat}, \text{Perilaku}, \text{Konteks})
 $$
+</div>
 
 ### 5. Iklan yang Seolah Mendengarkan Pembicaraan
 

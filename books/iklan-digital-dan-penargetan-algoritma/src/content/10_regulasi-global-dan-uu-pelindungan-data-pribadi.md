@@ -31,9 +31,11 @@ Bayangkan kamu masuk ke sebuah restoran.
 
 **Konsekuensi Pelanggaran:** Denda bisa mencapai:
 
+<div>
 $$
-\max(20 \text{ Juta Euro}, 4 \text{\%} \text{ dari total pendapatan global tahunan})
+\max(20 \text{ Juta Euro}, 4 \% \text{ dari total pendapatan global tahunan})
 $$
+</div>
 
 Angka ini cukup untuk membuat raksasa teknologi berpikir dua kali sebelum menyalahgunakan data.
 

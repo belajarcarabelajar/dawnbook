@@ -74,9 +74,11 @@ Misalkan untuk satu slot iklan (CPM, *Cost Per Mille*):
 
 Dalam bentuk rumus sederhana, aturannya menjadi seperti ini.
 
+<div>
 $$
 \text{Harga Pemenang} = \text{Penawaran Tertinggi Ke-2} + \epsilon
 $$
+</div>
 
 dengan $\epsilon$ adalah unit terkecil mata uang (misalnya USD 0,01).
 
