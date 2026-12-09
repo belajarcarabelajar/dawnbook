@@ -12,7 +12,7 @@ Sean Leonard memetakan jalur sunyi itu dalam artikel "Progress against the law" 
 
 Ruang kosong itu diisi penggemar. Mereka bekerja seperti orang yang sedang menyebarkan keyakinan. Menonton sendiri tidak cukup; mereka mengajak, membujuk, dan memperkenalkan judul demi judul kepada orang yang belum pernah mendengarnya. Menurut Leonard, semangat menularkan kegemaran itulah yang menyalakan gerakan anime di Amerika Serikat.
 
-Leonard lalu menarik argumennya ke pertanyaan yang lebih luas, yaitu bagaimana sebuah budaya menjadi global. Kamu tidak perlu menguasai teorinya untuk menangkap intinya. Budaya Jepang dikirim dari Tokyo, dan orang-orang di negeri lain ikut menjemputnya dari bawah.
+Leonard lalu menarik argumennya ke pertanyaan yang lebih luas, yaitu bagaimana sebuah budaya menjadi global. Kamu tidak perlu menguasai teorinya untuk menangkap intinya. Sebagian budaya Jepang dikirim dari Tokyo, sebagian lagi dijemput dari bawah oleh orang-orang di negeri lain.
 
 ### Subtitle Buatan Para Penggemar
 
