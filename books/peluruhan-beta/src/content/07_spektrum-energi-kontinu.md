@@ -1,6 +1,6 @@
 ## Spektrum Energi Kontinu
 
-Bayangkan sebuah petasan yang selalu meledak menjadi tepat dua bagian. Setiap kali meledak, kedua bagian itu akan terlempar dengan kecepatan yang selalu identik. Inilah yang terjadi pada **Peluruhan Alfa**. Namun, dalam **Peluruhan Beta**, ceritanya sangat berbeda. Ibarat petasan yang pecah, potongannya bisa terlempar dengan kecepatan yang berubah-ubah setiap saat, seolah-olah ada pencuri yang mengambil sebagian energinya.
+Bayangkan sebuah petasan yang selalu meledak menjadi tepat dua bagian. Setiap kali meledak, setiap bagian akan terlempar dengan kecepatan yang sama dari satu ledakan ke ledakan berikutnya. Inilah yang terjadi pada **Peluruhan Alfa**. Namun, dalam **Peluruhan Beta**, ceritanya sangat berbeda. Ibarat petasan yang pecah, potongannya bisa terlempar dengan kecepatan yang berubah-ubah setiap saat, seolah-olah ada pencuri yang mengambil sebagian energinya.
 
 Fenomena inilah yang kita sebut sebagai **Spektrum Energi Kontinu**.
 

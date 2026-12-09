@@ -70,7 +70,7 @@ Ketika antineutrino menabrak proton dalam tangki air besar, ia menghasilkan neut
 Meskipun terdengar seperti fiksi ilmiah, neutrino memiliki kegunaan nyata:
 
 1. **Tomografi Bumi:** Ilmuwan menggunakan neutrino yang dihasilkan di atmosfer untuk memetakan kepadatan inti bumi.
-2. **Pemantauan Reaktor Nuklir:** Karena reaktor menghasilkan antineutrino dalam jumlah besar, badan pengawas internasional dapat mendeteksi apakah sebuah negara sedang memproduksi plutonium untuk senjata nuklir hanya dengan menempatkan detektor neutrino di luar gedung reaktor tanpa harus masuk ke dalam.
+2. **Pemantauan Reaktor Nuklir:** Karena reaktor menghasilkan antineutrino dalam jumlah besar, badan pengawas internasional berpotensi mendeteksi apakah sebuah negara sedang memproduksi plutonium untuk senjata nuklir dengan menempatkan detektor neutrino di luar gedung reaktor tanpa harus masuk ke dalam.
 3. **Astronomi Neutrino:** Tidak seperti cahaya yang bisa terhalang debu angkasa, neutrino dari ledakan bintang (Supernova) sampai ke bumi tanpa hambatan, memberikan informasi langsung tentang apa yang terjadi di bagian dalam bintang.
 
 ### Sifat Neutrino dan Antineutrino

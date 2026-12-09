@@ -11,7 +11,7 @@ Partikel beta (baik elektron $\beta^-$ maupun positron $\beta^+$) adalah partike
 Sebagai perbandingan sederhana:
 
 - **Partikel Alfa:** Dihentikan oleh selembar kertas atau lapisan luar kulit mati manusia.
-- **Partikel Beta:** Dapat menembus kertas dan masuk ke dalam jaringan kulit hingga beberapa milimeter atau sentimeter, tergantung energinya.
+- **Partikel Beta:** Dapat menembus kertas dan masuk ke dalam jaringan kulit hingga beberapa milimeter, tergantung energinya.
 - **Sinar Gamma/Sinar-X:** Memerlukan timbal tebal atau beton untuk dihentikan.
 
 > **Analogi Sederhana:** Bayangkan partikel alfa sebagai sebuah bola bowling yang besar tetapi lambat (mudah dihentikan oleh rintangan kecil), sedangkan partikel beta adalah peluru senapan angin yang kecil dan cepat. Peluru ini bisa menembus papan kayu tipis, tetapi akan terhenti jika mengenai dinding plastik yang cukup tebal.

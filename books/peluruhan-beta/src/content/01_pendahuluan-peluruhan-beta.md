@@ -42,7 +42,7 @@ $$
 
 ## Melepas Kelebihan Energi Inti
 
-Inti atom dijaga oleh gaya nuklir kuat. Namun, gaya ini hanya bekerja efektif jika jumlah proton dan neutron berada dalam rasio yang tepat.
+Inti atom dijaga oleh gaya nuklir kuat. Inti cenderung lebih stabil jika jumlah proton dan neutron berada dalam rasio yang tepat.
 
 - **Ketidakstabilan Energi:** Inti yang tidak stabil memiliki kelebihan energi internal.
 - **Pencapaian Level Energi Rendah:** Alam semesta selalu cenderung menuju keadaan energi yang paling rendah (paling malas). Peluruhan beta adalah cara inti atom melepaskan energi berlebih tersebut agar bisa beristirahat dalam keadaan stabil.

@@ -87,7 +87,7 @@ $$
 
 Hukum kekekalan ini punya kegunaan nyata, salah satunya dalam **Pemantauan Reaktor Nuklir**.
 
-Reaktor nuklir menghasilkan aliran antineutrino yang sangat besar sebagai hasil sampingan dari peluruhan beta di dalam bahan bakar uranium. Karena hukum kekekalan bilangan lepton mewajibkan produksi antineutrino setiap kali elektron (partikel beta) tercipta, para ilmuwan bisa menghitung jumlah antineutrino yang keluar untuk:
+Reaktor nuklir menghasilkan aliran antineutrino yang sangat besar sebagai hasil sampingan dari peluruhan beta di dalam bahan bakar reaktor. Karena hukum kekekalan bilangan lepton mewajibkan produksi antineutrino setiap kali elektron (partikel beta) tercipta, para ilmuwan bisa menghitung jumlah antineutrino yang keluar untuk:
 
 1. Mengetahui berapa banyak daya yang dihasilkan reaktor tanpa harus masuk ke dalam gedung.
 2. Memastikan tidak ada material nuklir yang dicuri atau disalahgunakan untuk senjata (non-proliferasi), karena tanda tangan antineutrino akan berubah jika komposisi bahan bakar berubah.
