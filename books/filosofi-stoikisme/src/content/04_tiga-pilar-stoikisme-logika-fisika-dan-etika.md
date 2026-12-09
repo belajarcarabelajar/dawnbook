@@ -73,7 +73,7 @@ Mari kita lihat bagaimana ketiga pilar ini bekerja dalam skenario nyata ketika k
 
 1. **Gunakan Logika:**
 	- *Kesan:* "Aku payah, karierku hancur."
-		- *Analisis:* Apakah ini benar? Tidak. Faktanya hanyalah "Proyek X tidak mencapai target Y." Logika membantu kamu menolak penilaian emosional yang berlebihan.
+	- *Analisis:* Apakah ini benar? Tidak. Faktanya hanyalah "Proyek X tidak mencapai target Y." Logika membantu kamu menolak penilaian emosional yang berlebihan.
 2. **Gunakan Fisika:**
 	- *Pemahaman:* Sadari bahwa ada faktor eksternal (ekonomi, keputusan klien, waktu) yang merupakan bagian dari hukum sebab-akibat di alam semesta. Kamu adalah bagian dari sistem yang kompleks, dan kegagalan adalah bagian alami dari proses pertumbuhan.
 3. **Gunakan Etika:**

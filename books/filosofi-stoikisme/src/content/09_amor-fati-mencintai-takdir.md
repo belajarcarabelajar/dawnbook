@@ -51,8 +51,8 @@ Bagaimana cara menerapkan Amor Fati dalam keseharian? Gunakan teknik **"Reverse 
 - **Pikiran Awal:** "Saya sudah bekerja keras, tapi bos malah memilih orang lain. Ini tidak adil!"
 - **Penerapan Amor Fati:**
 	1. **Validasi Realitas:** "Kenyataannya adalah saya tidak mendapatkan promosi tersebut. Ini sudah terjadi dan tidak bisa diubah."
-		2. **Mencari Kegunaan:** "Mungkin ini adalah kesempatan bagi saya untuk mengevaluasi kekurangan saya atau mencari peluang di tempat yang lebih menghargai saya."
-		3. **Mencintai Takdir:** "Saya bersyukur tidak mendapatkan promosi ini sekarang, karena ini memaksa saya untuk menjadi lebih tangguh dan kreatif. Ini adalah ujian yang saya perlukan."
+	2. **Mencari Kegunaan:** "Mungkin ini adalah kesempatan bagi saya untuk mengevaluasi kekurangan saya atau mencari peluang di tempat yang lebih menghargai saya."
+	3. **Mencintai Takdir:** "Saya bersyukur tidak mendapatkan promosi ini sekarang, karena ini memaksa saya untuk menjadi lebih tangguh dan kreatif. Ini adalah ujian yang saya perlukan."
 
 ### Kamera Pecah di Tengah Perjalanan
 
