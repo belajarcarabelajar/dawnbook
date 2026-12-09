@@ -143,7 +143,7 @@ flowchart TD
 - [x] AC-4
 - [x] AC-5
 - [x] AC-6
-- [ ] AC-7
+- [x] AC-7
 
 ### Task T1: Quiz data and quote test
 - [x] Step 1: convert the four batch files into `data/quiz/<slug>.json` (parent; source path to quiz key, no question text changed).
@@ -170,7 +170,7 @@ flowchart TD
 - [x] Step 2: build the pilot books and the hub, run the injection on that output, show a built chapter's block and the `/kuis` page HTML; Manual check; open the PR.
 
 ### Task T7: Deploy (terminal)
-- [ ] Step 1: after the merge and its own Deploy question: `deploy-website.sh` (applies migration 0008), `migrate-to-d1.ts`, seed PR if `db/seed.sql` changed; check the live API and one live pilot chapter.
+- [x] Step 1: after the merge and its own Deploy question: `deploy-website.sh` (applies migration 0008), `migrate-to-d1.ts`, seed PR if `db/seed.sql` changed; check the live API and one live pilot chapter.
 
 ## Backlog
 
@@ -184,3 +184,8 @@ flowchart TD
 - Independent review (staid): verdict correct, 0 P1, 0 P2, four P3.
 - Owner Manual check: "Looks right, open PR".
 - Owner follow-ups on this branch: no save on an empty check and focus moves to the result; a late initial score request no longer overwrites a fresher save; spec notes how a changed question count is handled.
+
+## Deploy evidence (2026-12-09)
+
+- PR #326 merged (`3494c0b8`); `deploy-website.sh` exit 0, it applied D1 migration `0008_quiz_scores.sql`; `migrate-to-d1.ts` exit 0; seed refresh PR #327 merged (`09fb3931`).
+- Live: `/api/quiz` signed out answers 401; `/books/human-capital-theory/` answers 200 with one quiz block; `/kuis` answers 200.
