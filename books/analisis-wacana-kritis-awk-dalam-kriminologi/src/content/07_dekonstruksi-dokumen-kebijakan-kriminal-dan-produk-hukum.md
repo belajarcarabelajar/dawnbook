@@ -46,7 +46,7 @@ Eufemisme digunakan untuk memperhalus tindakan negara yang bersifat koersif (mem
 Presuposisi adalah teknik memasukkan asumsi seolah-olah itu adalah fakta yang sudah disepakati semua orang.
 
 - **Contoh Teks:** *"Untuk mengatasi ancaman radikalisme yang kian meningkat, negara perlu memperluas kewenangan penyadapan."*
-- **Analisis AWK:** Kalimat ini mempresuposisikan bahwa *"ancaman radikalisme meningkat"* tanpa memberikan data empiris terlebih dahulu dalam teks tersebut, sehingga memaksa pembaca menerima kesimpulan bahwa *"penyadapan"* adalah satu-satunya solusi.
+- **Analisis AWK:** Kalimat ini mempresuposisikan bahwa *"ancaman radikalisme meningkat"* tanpa memberikan data empiris terlebih dahulu dalam teks tersebut, sehingga memaksa pembaca menerima kesimpulan bahwa *"penyadapan"* adalah solusi yang perlu.
 
 ---
 

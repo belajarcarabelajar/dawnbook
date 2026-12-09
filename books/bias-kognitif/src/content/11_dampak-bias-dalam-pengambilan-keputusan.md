@@ -44,7 +44,7 @@ Efek bias dalam hukum bisa menentukan nasib seseorang antara kebebasan dan penja
 Dalam sebuah eksperimen psikologi hukum, hakim-hakim berpengalaman diberikan kasus yang sama. Sebelum menetapkan vonis, mereka diminta melempar dadu yang sudah diatur untuk memunculkan angka tinggi atau rendah.
 
 - Hakim yang mendapatkan angka dadu tinggi cenderung memberikan hukuman yang lebih lama dibandingkan hakim yang mendapatkan angka rendah.
-- **Secara Matematis:** Jika jaksa menuntut angka hukuman $X$, maka vonis hakim cenderung berpusat di sekitar $X$ ($V \approx X \pm \Delta$), terlepas dari apakah tuntutan $X$ tersebut masuk akal secara objektif.
+- **Secara Matematis:** Jika angka jangkar (misalnya hasil dadu tadi atau tuntutan jaksa) adalah $X$, maka vonis hakim cenderung berpusat di sekitar $X$ ($V \approx X \pm \Delta$), terlepas dari apakah angka $X$ tersebut masuk akal secara objektif.
 
   <div>
   $$
@@ -58,7 +58,7 @@ Dalam kehidupan sehari-hari, bias kognitif sering mengganggu komunikasi kita den
 
 ### Hindsight Bias dalam Pertengkaran
 
-Pernahkah kamu mendengar kalimat, *"Sudah kubilang kan, harusnya jangan lewat jalan ini!"* setelah kamu terjebak macet? Ini adalah dampak dari **Hindsight Bias**. Setelah suatu peristiwa terjadi, kita merasa seolah-olah peristiwa itu sangat mudah diprediksi sejak awal.
+Pernahkah kamu mendengar kalimat, *"Harusnya dari awal sudah jelas, jangan lewat jalan ini!"* setelah kamu terjebak macet? Ini adalah dampak dari **Hindsight Bias**. Setelah suatu peristiwa terjadi, kita merasa seolah-olah peristiwa itu sangat mudah diprediksi sejak awal.
 
 - **Dampaknya:** Menimbulkan ketegangan yang tidak perlu dan membuat kita menyalahkan orang lain atas ketidakpastian yang sebenarnya tidak bisa dihindari.
 

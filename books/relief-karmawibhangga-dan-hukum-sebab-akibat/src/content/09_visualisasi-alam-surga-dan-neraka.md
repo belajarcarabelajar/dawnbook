@@ -70,7 +70,7 @@ Mengapa leluhur kita repot-repot memahat hal-hal yang mengerikan maupun yang ind
 
 ### Panel Orang Pelit bagi Peziarah Abad ke-9
 
-Bayangkan seorang peziarah di abad ke-9 berjalan mengelilingi kaki Borobudur. Dia melihat panel yang menggambarkan seseorang yang pelit di dunia manusia, lalu tepat di sebelahnya, dia melihat orang tersebut lahir kembali di alam *Preta*, tempat dia tidak bisa makan karena perutnya buncit tapi kerongkongannya sekecil lubang jarum. Tanpa satu kata pun terucap, pesan moralnya tersampaikan bahwa **keserakahan menciptakan penjara bagi diri sendiri.**
+Bayangkan seorang peziarah di abad ke-9 berjalan mengelilingi kaki Borobudur. Dia melihat panel yang menggambarkan seseorang yang pelit di dunia manusia, lalu tepat di sebelahnya, dia melihat orang tersebut lahir kembali di alam *Preta*, tempat perutnya buncit tapi dia tidak bisa makan karena kerongkongannya sekecil lubang jarum. Tanpa satu kata pun terucap, pesan moralnya tersampaikan bahwa **keserakahan menciptakan penjara bagi diri sendiri.**
 
 ## 6. Transisi Alam
 

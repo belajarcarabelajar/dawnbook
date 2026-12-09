@@ -78,7 +78,7 @@ Seorang dokter yang baru saja mendiagnosis tiga pasien berturut-turut dengan pen
 
 ### Dalam Keuangan & Investasi
 
-Ketika pasar saham sedang naik (*bull market*) dan media penuh dengan cerita "orang kaya mendadak dari kripto", orang-orang berbondong-bondong membeli karena informasi tersebut sangat tersedia di pikiran mereka, sering kali mengabaikan risiko kerugian.
+Ketika pasar kripto sedang naik (*bull market*) dan media penuh dengan cerita "orang kaya mendadak dari kripto", orang-orang berbondong-bondong membeli karena informasi tersebut sangat tersedia di pikiran mereka, sering kali mengabaikan risiko kerugian.
 
 ## 6\. Cara Mengidentifikasi Bias Ketersediaan
 

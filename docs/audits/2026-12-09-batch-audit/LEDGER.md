@@ -1,30 +1,30 @@
-# Ledger of the 2026-12-09 batch audit, wave 1
+# Ledger of the 2026-12-09 batch audit
 
 One outcome for each of the 843 findings (see `ledger.jsonl`, one line per finding; id `a1209-NNNN` is the finding's index in the batch result). Outcomes: apply (the audit suggestion kept), adapt (the problem was real, the fix was changed), reject (the audit was wrong, only taste, or the second opinion found it not valid), stale (the text had already changed), backlog (needs a source, a record, a formula or code change, or a decision from the owner), wave2 (a fact or logic finding in prose that the second opinion found valid, left for wave 2).
 
-Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referensi.
+Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referensi. Wave 2 triaged the fact and logic findings in prose (logic from the chapter text alone; facts against an opened source, or softened). Decisions from: triase-w1, triase-w2-logika.
 
 | Outcome | Findings |
 |---|---|
-| apply | 82 |
-| adapt | 15 |
-| reject | 62 |
+| apply | 155 |
+| adapt | 154 |
+| reject | 80 |
 | stale | 0 |
-| backlog | 180 |
-| wave2 | 504 |
+| backlog | 226 |
+| wave2 | 228 |
 | total | 843 |
 
 | Category | apply | adapt | reject | stale | backlog | wave2 | total |
 |---|---|---|---|---|---|---|---|
 | fakta | 0 | 0 | 21 | 0 | 70 | 228 | 319 |
-| logika | 0 | 0 | 17 | 0 | 38 | 276 | 331 |
+| logika | 73 | 139 | 35 | 0 | 84 | 0 | 331 |
 | format | 52 | 7 | 19 | 0 | 65 | 0 | 143 |
 | tata_bahasa | 16 | 8 | 0 | 0 | 0 | 0 | 24 |
 | salah_ketik | 14 | 0 | 5 | 0 | 7 | 0 | 26 |
 
 ## Backlog for the owner
 
-180 findings need a source, a record, a formula or code change, or a decision.
+226 findings need a source, a record, a formula or code change, or a decision.
 
 | Finding | File | Category | Problem |
 |---|---|---|---|
@@ -39,14 +39,20 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0031 | books/analisis-ekspresif-9-summers-10-autumns/src/content/07_latar-tempat-latar-waktu-dan-latar-sosial-dalam-novel-9-summers-10-autumns.md | format | Subbagian "Pilihan Kata yang Membedakan Kedua Latar" berhenti setelah satu kalimat pengantar tanpa isi analisis, sehingga bab terkesan terpotong. |
 | a1209-0033 | books/analisis-ekspresif-9-summers-10-autumns/src/content/09_kajian-ekspresif-ekspresi-pribadi-pengarang.md | fakta | Iwan Setyawan tinggal di New York sekitar sepuluh tahun (kira-kira 2000–2010). Judul *9 Summers 10 Autumns* pun merujuk pada rentang sekitar sepuluh tahun itu: sembilan musim panas dan sepuluh musim ... |
 | a1209-0035 | books/analisis-ekspresif-9-summers-10-autumns/src/content/10_kajian-ekspresif-nilai-religi-dan-ketaatan-pada-tuhan.md | salah_ketik | Ejaan baku adalah "Tahajud", dan bab ini sendiri memakai "tahajud" di bagian lain, sehingga penulisannya tidak konsisten. Jika "Tahajut" memang ejaan asli novel, sebaiknya hal itu ditandai. |
+| a1209-0037 | books/analisis-ekspresif-9-summers-10-autumns/src/content/12_kajian-ekspresif-sosok-bapak-dan-ibu-sebagai-inspirasi-terbesar.md | logika | Bapak baru menjadi sopir pada 1969, jadi sampai 1980 ia menabung paling lama sekitar sebelas tahun. Sebutan "berpuluh-puluh tahun" tidak cocok dengan garis waktu bab ini sendiri. Frasa yang sama ... |
 | a1209-0040 | books/analisis-ekspresif-9-summers-10-autumns/src/content/12_kajian-ekspresif-sosok-bapak-dan-ibu-sebagai-inspirasi-terbesar.md | logika | Urusan mobil rusak dan rumah bocor adalah tanggungan keluarga yang biasanya diingatkan kepada Bapak sebagai pengelola nafkah, bukan kepada anak-anak. Kemungkinan ada salah parafrase dari novel. |
+| a1209-0042 | books/analisis-ekspresif-9-summers-10-autumns/src/content/14_kajian-ekspresif-pengaruh-latar-akademik-terhadap-gaya-penulisan.md | logika | Kutipan Hlm. 8 menyebut 6 x 7 meter sebagai ukuran rumah, tetapi bagian ini menyebutnya luas tanah. Pembaca jadi bingung apakah angka itu ukuran bangunan atau ukuran tanah. |
 | a1209-0043 | books/analisis-ekspresif-9-summers-10-autumns/src/content/15_kesimpulan-saran-dan-referensi-ilmiah.md | format | Nomor terbitan dalam rujukan, yaitu 1(2), tidak cocok dengan DOI yang menunjukkan volume 1 nomor 4 (v1i4). |
 | a1209-0044 | books/analisis-ekspresif-9-summers-10-autumns/src/content/15_kesimpulan-saran-dan-referensi-ilmiah.md | salah_ketik | Ada salah ketik: "Analisi" seharusnya "Analisis". |
 | a1209-0045 | books/analisis-ekspresif-9-summers-10-autumns/src/content/15_kesimpulan-saran-dan-referensi-ilmiah.md | salah_ketik | Ada salah ketik: "Sturktur" seharusnya "Struktur". |
 | a1209-0046 | books/analisis-ekspresif-9-summers-10-autumns/src/content/15_kesimpulan-saran-dan-referensi-ilmiah.md | salah_ketik | Judul novel tertulis "9 Summer", padahal judul yang benar adalah "9 Summers 10 Autumns". |
 | a1209-0048 | books/analisis-wacana-kritis-awk-dalam-kriminologi/src/content/01_pengantar-analisis-wacana-kritis-dalam-kriminologi.md | format | Bagian "Linguistik Forensik" dengan empat subbagiannya muncul setelah "Rangkuman Bab" dan "Latihan Refleksi Pembaca". Rangkuman tidak mencakup materi ini, sehingga struktur bab terlihat terputus, ... |
 | a1209-0051 | books/analisis-wacana-kritis-awk-dalam-kriminologi/src/content/02_fondasi-teoretis-bahasa-kekuasaan-dan-ideologi.md | logika | Contoh ini menggambarkan kekuasaan terpusat dari atas (pejabat memakai otoritas jabatannya), padahal bab ini sendiri menyebut Foucault memandang kekuasaan sebagai jaringan yang menyebar, bukan semata ... |
+| a1209-0052 | books/analisis-wacana-kritis-awk-dalam-kriminologi/src/content/02_fondasi-teoretis-bahasa-kekuasaan-dan-ideologi.md | logika | Bab ini sudah ditutup dengan rangkuman dan "Pesan Utama" di bagian 6. Setelah itu muncul bagian 7–8 tentang linguistik forensik yang tidak berkaitan dengan judul bab (bahasa, kekuasaan, ideologi). ... |
 | a1209-0054 | books/analisis-wacana-kritis-awk-dalam-kriminologi/src/content/04_kerangka-metodologis-model-tiga-dimensi-norman-fairclough.md | format | Satu persamaan dipecah ke dalam dua blok <div>/$$ yang terpisah. Akibatnya baris kedua tampil sebagai persamaan berdiri sendiri yang diawali tanda "+", bukan lanjutan dari rumus di atasnya. |
+| a1209-0058 | books/analisis-wacana-kritis-awk-dalam-kriminologi/src/content/05_kognisi-sosial-dan-struktur-wacana-pendekatan-teun-van-dijk.md | logika | Bagian linguistik forensik (idiolek, atribusi kepenulisan) bukan bagian dari pendekatan Teun van Dijk. Bagian ini tidak dikaitkan dengan kognisi sosial maupun struktur wacana, padahal bab ini secara ... |
+| a1209-0061 | books/analisis-wacana-kritis-awk-dalam-kriminologi/src/content/08_media-massa-dan-konstruksi-ketakutan-akan-kejahatan.md | logika | Rumus K = I×V/R menempatkan realitas statistik sebagai pembagi. Artinya, semakin tinggi angka kejahatan riil, semakin rendah ketakutan publik. Hal ini tidak masuk akal jika R dimaknai sebagai tingkat ... |
+| a1209-0062 | books/analisis-wacana-kritis-awk-dalam-kriminologi/src/content/09_wacana-institusional-polisi-pengadilan-dan-penjara.md | logika | "Sidak" hanyalah singkatan dari "inspeksi mendadak", bukan eufemisme yang memperhalus kenyataan. Contoh ini tidak mendukung kesimpulan bahwa istilah tersebut "memperhalus realitas keras". |
 | a1209-0069 | books/analisis-wacana-kritis-awk-dalam-kriminologi/src/content/13_masa-depan-awk-dalam-kriminologi-digital.md | format | Notasi inline memakai garis bawah yang di-escape (`w\_i`), sedangkan rumus blok di atasnya memakai `w_i`. Penulisannya tidak konsisten. Jika mesin render matematika tidak menghapus backslash, notasi ... |
 | a1209-0073 | books/arsitektur-kernel-linux/src/content/04_sistem-manajemen-memori.md | fakta | Penjelasannya kurang tepat. GFP_KERNEL bukan untuk "menunda alokasi". Flag ini mengizinkan pemanggil tidur (*sleep*/*block*) selama kernel berusaha mengosongkan memori (reclaim, swap, writeback) agar ... |
 | a1209-0074 | books/arsitektur-kernel-linux/src/content/05_system-calls-antarmuka-user-kernel.md | logika | Panjang string "Memanggil kernel secara langsung!\n" adalah 34 byte, bukan 35. Dengan nilai 35, karakter null terminator ('\0') ikut tertulis ke stdout. |
@@ -60,9 +66,11 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0091 | books/bias-kognitif/src/content/03_bias-konfirmasi-confirmation-bias.md | format | Bagian "Mengapa Otak Kita Melakukannya?" hanya berisi satu pertanyaan, lalu langsung berpindah ke judul berikutnya. Isi penjelasannya tampaknya hilang atau terpotong, sehingga pertanyaan itu tidak ... |
 | a1209-0096 | books/bias-kognitif/src/content/05_bias-ketersediaan-availability-heuristic.md | fakta | Penyebut "Total Peluang" keliru secara konsep. Peluang adalah hasil pembagian itu sendiri, bukan penyebutnya. Dalam definisi frekuensi, penyebutnya adalah jumlah seluruh kemungkinan atau seluruh ... |
 | a1209-0100 | books/bias-kognitif/src/content/08_efek-halo-dan-efek-tanduk-ketika-satu-kesan-mengubah-segalanya.md | format | Garis bawah di dalam rumus matematika di-escape (`\_`). Jika rumus diproses oleh KaTeX/MathJax, `\_` akan tampil sebagai karakter garis bawah biasa, bukan subskrip, sehingga hasilnya menjadi ... |
+| a1209-0102 | books/bias-kognitif/src/content/10_bias-retrospeksi-hindsight-bias-fenomena-aku-sudah-tahu-itu-bakal-terjadi.md | logika | Judul bagian menyebut Probabilitas Bayes, padahal isinya tidak membahas teorema Bayes. Bagian ini hanya menggambarkan distorsi ingatan atas probabilitas subjektif awal. Pembaruan Bayes yang sah ... |
 | a1209-0114 | books/digital-minimalisme/src/content/06_pentingnya-kesendirian-dan-refleksi-menemukan-kemb.md | format | Di dalam ekspresi matematika, `\_` dirender sebagai garis bawah literal, bukan subskrip. Hasilnya bisa tampil sebagai "Input_Eksternal" dan tidak konsisten dengan blok rumus di atasnya yang memakai ... |
 | a1209-0122 | books/digital-minimalisme/src/content/10_menjaga-keberlanjutan-gaya-hidup-menanam-akar-digi.md | format | Rumus terpecah menjadi dua blok matematika terpisah yang dibungkus tag HTML <div>. Baris kedua berdiri sendiri dan diawali tanda minus, sehingga rumus tidak tampil sebagai satu persamaan utuh. |
 | a1209-0133 | books/ekonomi-laissez-faire/src/content/11_neoliberalisme-dan-relevansi-modern.md | logika | Rumus ini mencampur tanda '=' dan '>' dalam satu ekspresi. Akibatnya, eksternalitas negatif seolah-olah sama dengan sebuah pertidaksamaan. Secara konsep, eksternalitas negatif adalah selisih antara ... |
+| a1209-0135 | books/ekonomi-laissez-faire/src/content/12_masa-depan-dan-kesimpulan.md | logika | Simbol $S$ dipakai untuk "sumber daya", padahal di bagian DeFi simbol yang sama dipakai untuk "penawaran" (*supply*). Notasinya jadi tidak konsisten dan membingungkan. |
 | a1209-0136 | books/ekonomi-laissez-faire/src/content/13_referensi.md | fakta | Esai Thoreau tahun 1849 terbit dengan judul "Resistance to Civil Government" dalam *Aesthetic Papers* (Elizabeth Peabody). Judul "Civil Disobedience" baru dipakai pada edisi anumerta tahun 1866. ... |
 | a1209-0137 | books/eksistensialisme-dan-kehendak-bebas/src/content/03_hakikat-kehendak-bebas-kemudi-di-tengah-samudra-eksistensi.md | format | Garis bawah di-escape (`\_`) di dalam mode matematika. Pada banyak renderer LaTeX/KaTeX, ini tampil sebagai karakter garis bawah literal, bukan subskrip, sehingga tidak konsisten dengan rumus di ... |
 | a1209-0141 | books/eksistensialisme-dan-kehendak-bebas/src/content/07_filosofi-raja-bajak-laut-kebebasan-tanpa-batas.md | format | Di dalam notasi matematika inline, garis bawah diberi escape (`\_`), padahal rumus display di atasnya memakai `_` biasa. Pada banyak renderer (KaTeX/MathJax), `\_` akan tampil sebagai garis bawah ... |
@@ -73,9 +81,13 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0148 | books/eksistensialisme-dan-kehendak-bebas/src/content/13_referensi.md | fakta | Karya Jon Stewart tahun 2011 dalam seri Kierkegaard Research yang relevan berjudul "Kierkegaard and Existentialism", dan Stewart berperan sebagai editor. Judul dan peran penulis di sini kemungkinan ... |
 | a1209-0150 | books/eksistensialisme-dan-makna-hidup/src/content/03_menghadapi-absurditas-dunia-pelajaran-dari-albert-camus.md | format | Satu persamaan dipecah ke dua blok matematika terpisah, masing-masing dibungkus <div> dan $$ sendiri. Akibatnya, baris kedua tampil sebagai ekspresi berdiri sendiri yang diawali tanda "+". |
 | a1209-0156 | books/eksistensialisme-dan-makna-hidup/src/content/08_logoterapi-menemukan-makna-dalam-penderitaan.md | fakta | Rumus Frankl tertukar. Frankl merumuskan keputusasaan sama dengan penderitaan tanpa makna, yaitu D = S − M (Despair = Suffering − Meaning), bukan M = S − D. Rumus yang ditulis juga tidak sesuai ... |
+| a1209-0157 | books/eksistensialisme-dan-makna-hidup/src/content/08_logoterapi-menemukan-makna-dalam-penderitaan.md | logika | Penjelasan ini tidak cocok dengan rumus M = S − D. Menurut rumus itu, makna berkurang ketika keputusasaan bertambah, padahal penjelasannya menyatakan keputusasaan muncul karena makna tidak ada (D = S ... |
 | a1209-0162 | books/eksistensialisme-dan-makna-hidup/src/content/13_referensi.md | format | Urutan entri tidak konsisten. Daftar disusun alfabetis dengan gaya APA, dan entri dari penulis yang sama seharusnya diurutkan menurut tahun terbit dari yang paling lama. Di sini entri Sartre (1992) ... |
 | a1209-0165 | books/elastisitas-harga-permintaan-dan-penawaran/src/content/03_metode-penghitungan-dan-rumus-elastisitas-permintaan.md | logika | Rumus sebelumnya mendefinisikan %ΔQ dengan pengali ×100%, tetapi contoh menuliskan hasil %ΔQ sebagai desimal -0,222 tanpa ×100%. Hal yang sama terjadi pada %ΔP ≈ 0,095. Penulisannya jadi tidak ... |
 | a1209-0166 | books/elastisitas-harga-permintaan-dan-penawaran/src/content/04_klasifikasi-dan-derajat-elastisitas-permintaan.md | format | Tanda pipa "\|" di dalam notasi matematika $\|\text{E}_d\|$ berada di dalam sel tabel Markdown. Banyak renderer (misalnya GFM) membaca tanda ini sebagai pemisah kolom, sehingga jumlah kolom kacau dan ... |
+| a1209-0169 | books/elastisitas-harga-permintaan-dan-penawaran/src/content/07_konsep-dasar-elastisitas-harga-penawaran.md | logika | Klasifikasi hanya mencakup E_s > 1 dan E_s < 1. Kasus E_s = 1 (elastis uniter) tidak disebut. Kategori 'Inelastis Sempurna' (E_s = 0) muncul di tabel tanpa pernah didefinisikan, sehingga kerangka ... |
+| a1209-0170 | books/elastisitas-harga-permintaan-dan-penawaran/src/content/09_variasi-derajat-elastisitas-penawaran.md | logika | Contoh ini tidak cocok dengan definisi di atasnya. Definisi penawaran elastis sempurna menyebut bahwa penawaran jatuh ke nol jika harga turun sedikit saja. Contohnya justru membahas harga yang ... |
+| a1209-0171 | books/elastisitas-harga-permintaan-dan-penawaran/src/content/10_faktor-faktor-penentu-elastisitas-penawaran.md | logika | Notasinya tidak konsisten. ΔP adalah perubahan harga absolut (Rp2.000), bukan persentase. Rumus di bawahnya sendiri memakai %ΔP. Hal yang sama berlaku untuk "$\Delta Q_s = 50 \text{\%}$". |
 | a1209-0173 | books/elastisitas-harga-permintaan-dan-penawaran/src/content/12_referensi.md | fakta | Artikel ini tidak dapat dikenali sebagai publikasi yang ada. Judul, penulis, volume, halaman, dan DOI-nya tampak tidak cocok dengan terbitan Journal of Agricultural and Applied Economics, sehingga ... |
 | a1209-0174 | books/elastisitas-harga-permintaan-dan-penawaran/src/content/12_referensi.md | format | Antarentri referensi hanya dipisahkan satu baris baru tanpa baris kosong atau penanda daftar. Dalam Markdown, semua entri akan tergabung menjadi satu paragraf panjang. |
 | a1209-0180 | books/etimologi-dan-derivasi-anthropos/src/content/14_referensi.md | fakta | Volume 23 nomor 1 jurnal Nephrology Dialysis Transplantation terbit Januari 2008. Tahun 2007 hanyalah tanggal terbit daring lebih awal, jadi tahun dan volume dalam entri ini tidak sejalan. |
@@ -83,10 +95,14 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0188 | books/filosofi-stoikisme/src/content/04_tiga-pilar-stoikisme-logika-fisika-dan-etika.md | format | Garis bawah di dalam notasi matematika di-escape (\_), sehingga LaTeX bisa gagal dirender atau backslash ikut tampil. |
 | a1209-0192 | books/filosofi-stoikisme/src/content/06_hidup-selaras-dengan-alam-living-in-accordance-with-nature.md | logika | Tanda pada rumus terbalik. Penderitaan muncul ketika ekspektasi melebihi realitas, jadi rumus ini justru memberi nilai negatif tepat di situasi yang seharusnya menyakitkan. Akibatnya rumus tidak ... |
 | a1209-0196 | books/filosofi-stoikisme/src/content/07_memahami-pathe-ketika-emosi-menjadi-penyakit-jiwa.md | salah_ketik | Ejaan baku menurut KBBI adalah "pancaindra" (ditulis serangkai). Teks utama sudah memakai "pancaindra", sedangkan diagram menulis "panca indra", sehingga tidak konsisten. |
+| a1209-0199 | books/filosofi-stoikisme/src/content/11_tiga-tokoh-besar-stoikisme-romawi-dari-budak-hingga-kaisar.md | logika | Analogi perjamuan (Enchiridion 15) disebut berasal dari Epictetus, tetapi diletakkan di bagian Seneca dan dipakai untuk menggambarkan sikap Seneca. Pembaca bisa bingung ajaran siapa yang sedang ... |
+| a1209-0201 | books/fungsi-manajemen-poac/src/content/05_delegasi-wewenang-dan-alokasi-sumber-daya.md | logika | Dalam kerangka POAC, delegasi wewenang dan alokasi sumber daya umumnya termasuk dalam fungsi Organizing, bukan tahap sesudahnya. Kalimat ini menyiratkan keduanya tahap terpisah setelah Organizing, ... |
+| a1209-0202 | books/fungsi-manajemen-poac/src/content/08_controlling-memastikan-kesesuaian-dengan-rencana.md | logika | Definisi di awal bab menyebut controlling mencakup "memperbaiki penyimpangan yang berarti". Namun, tiga langkah yang diuraikan (standar, pengukuran, perbandingan) tidak memuat tindakan korektif. ... |
 | a1209-0205 | books/fungsi-manajemen-poac/src/content/13_referensi.md | format | Menurut APA Style Edisi Ketujuh, yang diklaim dipakai di pengantar bab, keterangan tahun terbit karya asli diletakkan di akhir entri, setelah URL/DOI. Di sini keterangan itu muncul sebelum tautan. |
 | a1209-0206 | books/gegar-budaya/src/content/01_pengantar-gegar-budaya.md | logika | Rumus memakai ΔU (perubahan ketidakpastian), tetapi penjelasan sesudahnya hanya mendefinisikan dan membahas U (tingkat ketidakpastian). Rumus dan teks penjelasnya jadi tidak sejalan. |
 | a1209-0208 | books/gegar-budaya/src/content/03_fase-2-tahap-krisis-atau-penolakan.md | format | Istilah biasa ditulis dalam notasi matematika LaTeX ($\text{...}$), padahal ini bukan rumus. Notasi ini bisa tampil aneh atau tidak terrender di sebagian penampil. |
 | a1209-0210 | books/gegar-budaya/src/content/04_gejala-fisik-dan-psikologis-gegar-budaya.md | format | Garis bawah yang di-escape (\_) di dalam notasi matematika bisa membuat subskrip tidak ter-render dan muncul sebagai garis bawah literal. Penulisan ini juga tidak konsisten dengan rumus lain di bab ... |
+| a1209-0213 | books/gegar-budaya/src/content/05_mengapa-pengalaman-setiap-orang-berbeda.md | logika | Bagian ini tidak pernah menjelaskan tipe kepribadian mana yang lebih rentan. Namun, tabel profil Andi dan bagian Insight memakai istilah "keterbukaan terhadap pengalaman" dan "toleransi ambiguitas" ... |
 | a1209-0219 | books/gegar-budaya/src/content/09_pentingnya-komunikasi-non-verbal-dalam-integrasi.md | fakta | Angka 7-38-55 berasal dari eksperimen Albert Mehrabian (1967). Eksperimen itu hanya menguji penyampaian perasaan atau sikap (suka/tidak suka) ketika kata-kata dan nada atau ekspresi saling ... |
 | a1209-0223 | books/gegar-budaya/src/content/12_membangun-kecerdasan-lintas-budaya.md | logika | Rumus memakai penjumlahan, padahal kalimat sesudahnya menyatakan bahwa tanpa salah satu unsur tidak ada pertumbuhan. Dengan penjumlahan, hilangnya Tantangan atau Refleksi tetap menyisakan nilai ... |
 | a1209-0232 | books/geopolitik-dalam-sejarah-piala-dunia/src/content/11_masa-depan-geopolitik-piala-dunia-ekspansi-dan-multipolarisme.md | logika | Variabel E dijelaskan sebagai investasi infrastruktur, padahal variabel I juga didefinisikan sebagai *Infrastructure*. Akibatnya, infrastruktur terhitung dua kali dalam rumus yang sama sehingga kedua ... |
@@ -101,15 +117,20 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0268 | books/kecerdasan-interpersonal/src/content/13_referensi.md | fakta | Edisi Basic Books tahun 2011 dari *Frames of Mind* umumnya tercatat sebagai edisi ketiga (3rd ed.). Edisi pertama terbit tahun 1983, jadi tahun 2011 belum genap 30 tahun. |
 | a1209-0287 | books/kenapa-kita-suka-menunda-nunda/src/content/07_takut-gagal-dan-jebakan-perfeksionisme.md | fakta | Makalah Ferrari dan Tice (2000) di Journal of Research in Personality setahu saya hanya melaporkan satu studi laboratorium, bukan dua. Rincian lain seperti jeda 15 menit dan jenis tugasnya juga perlu ... |
 | a1209-0291 | books/literasi-keuangan/src/content/08_perencanaan-pensiun.md | fakta | Angka inflasi tahunan September 2026 sebesar 3,28% tidak dapat dipastikan dan tampak tidak bersumber. Data ini perlu dicek ke rilis resmi BPS atau BI. Data terdekat yang diketahui, misalnya September ... |
+| a1209-0293 | books/literasi-keuangan/src/content/09_mencapai-tujuan-keuangan.md | logika | Contoh ini memakai penghasilan Rp5.000.000 per bulan, sehingga tabungan Rp3.125.000 setara 62,5% penghasilan. Porsi sebesar itu sulit disebut 'rasional' tanpa mengganggu kebutuhan pokok. Akibatnya, ... |
 | a1209-0294 | books/literasi-keuangan/src/content/10_mengenali-dan-menghindari-penipuan-keuangan.md | fakta | Tanggal 30 September 2026 janggal. Data lain di paragraf yang sama berhenti di 28 Desember 2025, jadi kemungkinan besar ini salah ketik tahun. Selain itu, angka 702.342 laporan perlu dicek ulang. ... |
 | a1209-0300 | books/logika-dan-penalaran-kritis/src/content/06_analisis-hubungan-sebab-akibat-mengurai-benang-kusut-peristiwa.md | logika | Teks menyebut lingkar umpan balik, yaitu B berbalik memperkuat A. Namun, rumus hanya menampilkan rantai lurus yang berhenti di "Rendahnya Produktivitas" tanpa kembali ke "Kurangnya Investasi". ... |
 | a1209-0306 | books/matriks-keputusan-decision-matrix/src/content/03_anatomi-dan-komponen-utama-membedah-struktur-matriks-keputusan.md | format | Notasi tidak konsisten. Teks menyebut $w$ sebagai bobot kriteria ke-$i$, padahal rumus di bawahnya memakai $w_i$. |
 | a1209-0307 | books/matriks-keputusan-decision-matrix/src/content/03_anatomi-dan-komponen-utama-membedah-struktur-matriks-keputusan.md | logika | Bobot diberi indeks, tetapi skor tidak, sehingga rumus terbaca seolah-olah skor yang sama dikalikan dengan setiap bobot. Padahal skor berbeda untuk tiap kriteria. |
 | a1209-0309 | books/matriks-keputusan-decision-matrix/src/content/04_langkah-1-identifikasi-alternatif-pilihan.md | logika | Rumus tidak menyatakan batasan yang dimaksud teks. Kalimat sebelumnya menjelaskan bahwa opsi yang harganya melebihi anggaran harus keluar dari daftar. Yang perlu dibatasi adalah harga tiap opsi, ... |
+| a1209-0310 | books/matriks-keputusan-decision-matrix/src/content/05_langkah-2-menentukan-kriteria-penilaian.md | logika | Bagian ini menjelaskan prinsip MECE (Mutually Exclusive, Collectively Exhaustive), tetapi subbagian keduanya membahas "Terukur (Measurable)". Terukur bukan bagian dari MECE. Unsur "Collectively ... |
 | a1209-0312 | books/matriks-keputusan-decision-matrix/src/content/05_langkah-2-menentukan-kriteria-penilaian.md | logika | Pelabelan kriteria tidak konsisten. Jarak ke kantor diberi label "Independen", sedangkan kriteria lain diberi label "Terukur". Padahal jarak juga jelas terukur, dan semua kriteria seharusnya ... |
 | a1209-0314 | books/matriks-keputusan-decision-matrix/src/content/11_menghindari-bias-dan-kesalahan-umum.md | format | Garis bawah di dalam rumus LaTeX ditulis dengan escape (\_). Di dalam mode matematika, ini bisa membuat subskrip gagal dirender atau tampil sebagai garis bawah literal. Penulisannya juga tidak ... |
+| a1209-0316 | books/matriks-keputusan-decision-matrix/src/content/12_studi-kasus-implementasi-dalam-dunia-nyata.md | logika | Bab ini menjanjikan tiga kasus penerapan matriks keputusan, tetapi kasus apartemen hanya mencantumkan kriteria dan bobot. Tidak ada tabel skor alternatif, perhitungan, maupun kesimpulan, sehingga ... |
 | a1209-0318 | books/mekanisme-koping-dan-manajemen-stres/src/content/02_memahami-sistem-saraf-fight-or-flight.md | format | Garis bawah di dalam rumus LaTeX di-escape (\_), sisa konversi Markdown. Di renderer matematika, \_ ditampilkan sebagai garis bawah literal, bukan subskrip, sehingga rumus kimia rusak. |
+| a1209-0322 | books/mekanisme-koping-dan-manajemen-stres/src/content/06_restrukturisasi-kognitif-dan-manajemen-pikiran.md | logika | Kedua persentase dimaksudkan sebagai pasangan yang saling melengkapi, tetapi 0,01% + 99,9% tidak sama dengan 100%. Angkanya tidak konsisten. |
 | a1209-0332 | books/menemukan-tujuan-hidup-ikigai/src/content/02_empat-pilar-utama-ikigai.md | format | Subbagian keempat pilar memakai tingkat judul yang sama (##) dengan judul bab 'Empat Pilar Utama Ikigai', sehingga hierarki dokumen tidak tepat. |
+| a1209-0333 | books/menemukan-tujuan-hidup-ikigai/src/content/03_zona-persimpangan-mengurai-makna-ikigai.md | logika | Empat pilar menghasilkan empat kombinasi tiga pilar, tetapi bab ini (termasuk deskripsi diagram) hanya membahas tiga. Kombinasi 'cintai, kuasai, menghasilkan uang' (tanpa kebutuhan dunia) tidak ... |
 | a1209-0338 | books/menemukan-tujuan-hidup-ikigai/src/content/12_referensi.md | fakta | Edisi *Awakening your ikigai* terbitan The Experiment terbit tahun 2018, sesuai URL katalognya (spring-2018). Edisi 2017 adalah terbitan Quercus dengan judul *The Little Book of Ikigai*. Tahun dan ... |
 | a1209-0351 | books/metakognisi/src/content/09_mengatasi-hambatan-dalam-latihan-metakognisi.md | format | Garis miring terbalik sebelum garis bawah (\_) di dalam mode matematika LaTeX berisiko tidak dirender sebagai subskrip. Hasilnya bisa tampil sebagai C_6H_12O_6 mentah, bukan rumus glukosa. |
 | a1209-0355 | books/metakognisi/src/content/12_referensi.md | fakta | Bab Flavell (1976) di buku suntingan Resnick biasanya dikutip pada halaman 231-235, bukan 231-236. |
@@ -118,19 +139,28 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0361 | books/metodologi-microteaching/src/content/05_keterampilan-variasi-stimulus-dan-bertanya.md | fakta | Kutipan 'Good teaching is more a giving of right questions than a giving of right answers' memang lazim diatribusikan kepada Josef Albers. Namun sumbernya di buku Interaction of Color (1963) ... |
 | a1209-0371 | books/multiple-intelligences/src/content/03_kecerdasan-logis-matematis.md | format | Garis bawah di dalam notasi matematika di-escape (\_). Di dalam blok $...$, escape ini bisa membuat garis bawah tampil sebagai karakter biasa, sehingga subskrip x dan y tidak muncul. |
 | a1209-0374 | books/multiple-intelligences/src/content/07_kecerdasan-interpersonal.md | format | Kata "gesture" ditulis sebagai notasi matematika LaTeX. Ini tampak seperti sisa konversi, bukan rumus, dan akan dirender aneh tanpa tanda kurung. |
+| a1209-0375 | books/multiple-intelligences/src/content/08_kecerdasan-intrapersonal.md | logika | Judul menjanjikan perbandingan GPS dengan kompas manual, tetapi isinya tidak membahas kompas manual sama sekali. Analogi di bagian ini justru menyamakan kecerdasan intrapersonal dengan algoritma GPS, ... |
 | a1209-0384 | books/multiple-intelligences/src/content/15_referensi.md | format | Urutan entri karya Gardner (penulis tunggal) tidak kronologis: entri 2024 diletakkan sebelum entri 2011. Dalam gaya APA, karya penulis yang sama diurutkan menurut tahun terbit, dari yang paling lama. |
 | a1209-0385 | books/multiple-intelligences/src/content/15_referensi.md | fakta | Edisi Frames of Mind terbitan 2011 dikenal sebagai edisi ketiga (3rd ed.), bukan edisi ulang tahun ke-30. Lagi pula, 2011 baru 28 tahun sejak terbitan pertama 1983. |
 | a1209-0386 | books/multiple-intelligences/src/content/15_referensi.md | fakta | Edisi kedua The Cambridge Handbook of Intelligence (ed. Sternberg) umumnya dicatat terbit tahun 2020. |
+| a1209-0391 | books/neurobiologi-motivasi-dopamin/src/content/02_anatomi-sistem-reward-otak.md | logika | Persamaan hanya mendefinisikan "Motivasi" secara umum, tetapi kesimpulannya tiba-tiba berbicara tentang "motivasi untuk tindakan impulsif". Konsekuensinya juga janggal: persamaan ini menyiratkan ... |
 | a1209-0394 | books/neurobiologi-motivasi-dopamin/src/content/04_dopamin-tonik-vs-fasik.md | logika | Model penjumlahan ini bertentangan dengan kesimpulan di kalimat berikutnya. Kalau M = B + S, nilai S yang besar tetap menghasilkan M yang besar walaupun B rendah. Jadi klaim bahwa 'S yang besar pun ... |
+| a1209-0401 | books/neurobiologi-motivasi-dopamin/src/content/12_neuroplastisitas-merancang-ulang-otak.md | logika | Simbol $f$ didefinisikan sebagai frekuensi penggunaan, tetapi di rumus dipakai sebagai fungsi $f(A, B)$. Penjelasan sesudahnya juga menyebut aktivitas sinkron A dan B, bukan frekuensi. Selain itu, ... |
 | a1209-0403 | books/neurobiologi-motivasi-dopamin/src/content/13_referensi.md | fakta | Judul artikel Schultz (2016) di Nature Reviews Neuroscience 17(3), 183–195 tidak sesuai dengan aslinya. Judul aslinya adalah "Dopamine reward prediction-error signalling: A two-component response". |
 | a1209-0404 | books/neurobiologi-motivasi-dopamin/src/content/13_referensi.md | fakta | Judul artikel LinkedIn Cameron Sepah tampaknya tidak sesuai dengan aslinya, yaitu "The Definitive Guide to Dopamine Fasting 2.0: The Hot Silicon Valley Trend". Frasa "Spending Time Abstain" juga ... |
 | a1209-0413 | books/neuroplastisitas-dalam-belajar/src/content/02_anatomi-pembelajaran-neuron-dan-sinapsis.md | format | Garis bawah di dalam rumus matematika di-escape (\_). Akibatnya subskrip kemungkinan tidak tampil dan malah muncul sebagai garis bawah literal. Rumus lain di bab yang sama ... |
 | a1209-0415 | books/neuroplastisitas-dalam-belajar/src/content/04_prinsip-hebbian-fire-together-wire-together.md | format | Garis bawah di dalam notasi matematika inline di-escape (\_), tidak konsisten dengan blok rumus di atasnya ($w_{ij}$). Ini kemungkinan sisa konversi dan bisa membuat subskrip tampil sebagai garis ... |
 | a1209-0442 | books/nudge-theory/src/content/09_struktur-insentif-dan-salience-membuat-yang-penting-menjadi-terlihat.md | format | Garis bawah di dalam notasi matematika di-escape (\_), padahal di rumus display ditulis $u_t$. Di renderer LaTeX/MathJax, ini bisa tampil sebagai backslash atau garis bawah literal, bukan subskrip. |
 | a1209-0444 | books/nudge-theory/src/content/11_studi-kasus-kesehatan-keuangan-dan-lingkungan.md | format | Di dalam mode matematika, garis bawah diberi escape (\_). Akibatnya, KaTeX/MathJax menampilkan garis bawah literal "G_t", bukan subskrip. Penulisan ini juga tidak konsisten dengan rumus di atasnya ... |
+| a1209-0446 | books/nudge-theory/src/content/11_studi-kasus-kesehatan-keuangan-dan-lingkungan.md | logika | Thaler dan Sunstein justru menggolongkan pengingat (reminder) dan pemberian informasi sebagai bentuk nudge. Menyebut stiker pengingat "bukan nudge" bertentangan dengan definisi nudge yang lazim. ... |
 | a1209-0447 | books/nudge-theory/src/content/12_metodologi-merancang-nudge-basic-framework.md | format | Garis bawah di dalam rumus diberi escape (`\_`). Jika renderer memproses matematika sebelum Markdown (misalnya remark-math dengan KaTeX), `\_` akan tampil sebagai karakter garis bawah biasa, bukan ... |
+| a1209-0449 | books/pejorasi-dan-ameliorasi/src/content/02_konsep-dasar-ameliorasi.md | logika | Bab ini mendefinisikan ameliorasi sebagai naiknya nilai rasa pada leksem yang sama (lihat rumus $x \notin S$ menjadi $x \in S$ dan tabel: "kenaikan derajat nilai rasa secara diakronis pada leksem"). ... |
+| a1209-0450 | books/pejorasi-dan-ameliorasi/src/content/02_konsep-dasar-ameliorasi.md | logika | Contoh ini mengganti kata *pelayan* dengan kata lain. Menurut tabel perbandingan di bab ini, itu adalah "pemilihan kata pengganti", yaitu eufemisme, bukan naiknya nilai rasa sebuah leksem. Contoh ... |
+| a1209-0454 | books/pejorasi-dan-ameliorasi/src/content/08_hubungan-dengan-eufemisme-dan-disfemisme.md | logika | Ameliorasi adalah naiknya nilai rasa sebuah kata dari nilai semula yang lebih rendah. *Tunanetra* sejak awal diciptakan sebagai bentuk halus, jadi nilainya tidak pernah naik. Yang terjadi justru ... |
+| a1209-0455 | books/pejorasi-dan-ameliorasi/src/content/08_hubungan-dengan-eufemisme-dan-disfemisme.md | logika | Dalam wacana berita, *oknum* justru dipakai sebagai penghalus untuk melindungi citra institusi dengan menimpakan kesalahan pada perorangan. Fungsinya eufemistis, bukan disfemistis. Menyebutnya ... |
 | a1209-0459 | books/pejorasi-dan-ameliorasi/src/content/12_kesimpulan.md | format | Garis bawah di dalam ekspresi matematika di-escape (\_). Di KaTeX/LaTeX, \_ menghasilkan karakter garis bawah literal, bukan subskrip. Penulisan ini juga tidak konsisten dengan blok rumus di atasnya ... |
 | a1209-0460 | books/pejorasi-dan-ameliorasi/src/content/13_referensi.md | fakta | Keberadaan artikel ini tidak dapat dipastikan. Kombinasi judul, penulis, volume, halaman, dan DOI ini tidak dikenal sebagai terbitan *Widyaparwa*, sehingga rujukan ini mungkin tidak akurat atau ... |
+| a1209-0461 | books/pelajaran-hidup-dari-harvest-moon-back-to-nature/src/content/04_benih-yang-sesuai-dengan-musimnya.md | logika | Musim semi diperlakukan berbeda dari musim panas dan gugur tanpa alasan. Padahal bab ini menyebut aturan matinya tanaman sama di setiap pergantian musim, dan diagram alirnya menggambarkan pembersihan ... |
 | a1209-0467 | books/pelajaran-hidup-dari-harvest-moon-back-to-nature/src/content/12_menyerahkan-pekerjaan-kepada-harvest-sprites.md | fakta | Di Harvest Moon: Back to Nature, desa tempat gereja dan rumah para Harvest Sprites berada bernama Mineral Town, bukan Mineral Village. |
 | a1209-0468 | books/pelajaran-hidup-dari-harvest-moon-back-to-nature/src/content/12_menyerahkan-pekerjaan-kepada-harvest-sprites.md | fakta | Nama desanya keliru. Di Back to Nature, desa ini bernama Mineral Town. |
 | a1209-0469 | books/pelajaran-hidup-dari-harvest-moon-back-to-nature/src/content/14_referensi.md | fakta | Tanggal 28 Maret tidak cocok dengan tautan artikel, yang memuat tanggal 2018/03/06. Rilis KU News ini terbit pada 6 Maret 2018. |
@@ -141,14 +171,17 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0490 | books/pembelajaran-multidisiplin/src/content/03_manfaat-dan-keunggulan-pembelajaran-multidisiplin.md | fakta | Nama program studi "Desain Media Digital" di ITB patut diragukan. Program lintas FSRD–STEI yang dikenal di ITB adalah Magister Media Digital dan Game, bukan "Desain Media Digital". Klaim ini perlu ... |
 | a1209-0509 | books/piaget/src/content/01_pengantar-jean-piaget-dan-genetika-epistemologi.md | fakta | Rumus ini bukan formulasi Piaget. Tampilannya membuatnya seolah-olah rumus resmi dari teori Piaget, padahal Piaget tidak merumuskan pengetahuan sebagai perkalian aksi dan objek. |
 | a1209-0521 | books/psikologi-bencana-dan-manajemen-panik/src/content/02_neurobiologi-ketakutan-dan-respons-panik.md | fakta | Bagian ini mengutip Joseph LeDoux, tetapi dalam modelnya jalur lambat (high road) berjalan dari talamus ke korteks sensorik, lalu langsung ke amigdala. Korteks prefrontal bukan bagian dari lintasan ... |
+| a1209-0525 | books/psikologi-bencana-dan-manajemen-panik/src/content/03_spektrum-respons-manusia-dalam-keadaan-darurat.md | logika | Tabel memuat empat tipe respons, padahal proporsi tiga kelompok lainnya (80% + 10% + 10%) sudah berjumlah 100%. Posisi kelompok "membeku" dalam distribusi jadi tidak jelas. Di sisi lain, bab ini ... |
 | a1209-0526 | books/psikologi-bencana-dan-manajemen-panik/src/content/03_spektrum-respons-manusia-dalam-keadaan-darurat.md | format | Satu persamaan dipecah menjadi dua blok matematika terpisah. Blok kedua diawali tanda "+" yang menggantung, sehingga tampilannya tidak menyatu. |
 | a1209-0527 | books/psikologi-bencana-dan-manajemen-panik/src/content/06_pengambilan-keputusan-di-bawah-tekanan-tinggi.md | logika | Rumus ini disajikan seolah-olah model matematis yang mapan, padahal tidak ada dasarnya. Pangkat dua pada kecepatan bertindak juga arbitrer. Kalimat sesudahnya lalu menyatakan rumus ini "menegaskan" ... |
 | a1209-0535 | books/psikologi-bencana-dan-manajemen-panik/src/content/11_resiliensi-komunitas-dan-mitigasi-mental.md | logika | Diagram menyebut simulasi evakuasi berkala pada jam malam. Teks fase kesiapsiagaan justru hanya menyebut simulasi pengambilan keputusan (*tabletop exercise*) dalam pertemuan bulanan, yaitu latihan ... |
 | a1209-0536 | books/psikologi-bencana-dan-manajemen-panik/src/content/12_simulasi-dan-pelatihan-kesiapsiagaan-mental.md | logika | Rumus bertentangan dengan penjelasan di bawahnya. Karena S > 1, menaikkan n (jam latihan) justru membuat S^n makin besar sehingga R_efektif makin kecil. Sebaliknya, saat n mendekati nol, S^n ... |
+| a1209-0537 | books/psikologi-bencana-dan-manajemen-panik/src/content/12_simulasi-dan-pelatihan-kesiapsiagaan-mental.md | logika | Menurut rumus yang diberikan, n → 0 membuat S^n → 1 sehingga stres tidak lagi berpengaruh. Kesimpulan ini tidak mengikuti dari rumus. |
 | a1209-0540 | books/psikologi-bencana-dan-manajemen-panik/src/content/13_referensi.md | fakta | Rujukan menyebut edisi ke-3 (2007) dengan editor Lehrer, Woolfolk, & Sime. Namun ISBN 9781462545087 pada tautan tampaknya milik edisi ke-4 (2021), yang editornya hanya Lehrer & Woolfolk. Tautan dan ... |
 | a1209-0545 | books/psikologi-di-balik-keputusan-finansial-kita/src/content/04_rasa-sakit-membayar.md | fakta | Temuan bahwa sekadar isyarat atau logo kartu kredit meningkatkan belanja biasanya dikaitkan dengan Feinberg (1986). Studi Raghubir dan Srivastava (2008) membandingkan bentuk pembayaran (tunai, kartu, ... |
 | a1209-0547 | books/psikologi-di-balik-keputusan-finansial-kita/src/content/05_bias-masa-kini-masa-depan-selalu-kalah.md | fakta | Kalibrasi yang umum dikaitkan dengan Laibson (1997) adalah beta sekitar 0,7 dan delta sekitar 0,957 per tahun. Penyajian angka 0,6/0,99 sebagai "contoh yang ia pakai" dengan satuan mingguan perlu ... |
 | a1209-0553 | books/psikologi-di-balik-keputusan-finansial-kita/src/content/08_angka-pertama-yang-membelenggu.md | fakta | Klaim ini meragukan. Penurunan pembayaran bulanan sekecil 2 persen hampir tidak mungkin melipatgandakan total bunga hingga empat kali, dan angka ini tidak tampak sebagai temuan utama Stewart (2009). ... |
+| a1209-0557 | books/psikologi-di-balik-keputusan-finansial-kita/src/content/11_jebakan-status-quo-dan-kekuatan-default.md | logika | Kalimat ini mengantar ke pembahasan berikutnya tentang mengikat diri (komitmen). Namun paragraf penutup justru menyatakan bahwa yang tersisa hanyalah merakit semua alat yang sudah dibahas menjadi ... |
 | a1209-0559 | books/psikologi-di-balik-keputusan-finansial-kita/src/content/13_referensi.md | fakta | Rentang halaman artikel Laibson (1997) "Golden Eggs and Hyperbolic Discounting" tercatat 443–477, bukan 443–478. |
 | a1209-0560 | books/psikologi-di-balik-keputusan-finansial-kita/src/content/13_referensi.md | fakta | Klaim ini sulit diverifikasi. Studinya tidak disebut secara spesifik, dan tahun 2026 meragukan, bisa jadi salah ketik. Kasus retraksi terkenal akibat investigasi integritas data adalah studi Shu dkk. ... |
 | a1209-0562 | books/psikologi-positif/src/content/03_emosi-positif-dan-teori-broaden-and-build.md | format | Garis bawah di dalam notasi matematika di-escape (`\_`), sehingga KaTeX/MathJax kemungkinan menampilkan garis bawah literal (E_pos) dan bukan subskrip. Penulisannya juga tidak konsisten dengan ... |
@@ -158,9 +191,12 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0573 | books/psikologi-positif/src/content/12_penerapan-psikologi-positif-dalam-kehidupan-sehari-hari.md | format | Di dalam blok matematika LaTeX, `\_` menghasilkan garis bawah literal, bukan subskrip. Akibatnya rumus bisa tampil sebagai "C_21H_30O_5". |
 | a1209-0575 | books/quarter-life-crisis/src/content/01_memahami-quarter-life-crisis.md | format | Rumus LaTeX ditempel langsung di akhir paragraf. Kalau renderer tidak mendukung LaTeX, yang tampil adalah kode mentah. Penempatannya yang menyatu dengan kalimat sebelumnya juga terlihat seperti sisa ... |
 | a1209-0580 | books/quarter-life-crisis/src/content/04_psikologi-perkembangan-dewasa-muda-memahami-fase-emerging-adulthood.md | format | Di dalam ekspresi matematika, garis bawah di-escape menjadi \_. Di LaTeX/MathJax, \_ menghasilkan garis bawah literal, bukan subskrip, sehingga tampilannya tidak konsisten dengan rumus utama yang ... |
+| a1209-0585 | books/quarter-life-crisis/src/content/07_kemandirian-finansial-dan-tekanan-ekonomi.md | logika | Judul menyebut 'versi modifikasi', tetapi pembagian yang dipaparkan (50% kebutuhan, 30% keinginan, 20% tabungan/utang) persis sama dengan aturan 50/30/20 standar. Tidak ada modifikasi yang dijelaskan. |
 | a1209-0592 | books/quarter-life-crisis/src/content/12_mengubah-krisis-menjadi-transformasi-positif-menemukan-versi-terbaik-dirimu.md | format | Pembaca diminta memberi tanda cek, tetapi daftar di bawahnya hanya berupa bullet biasa tanpa kotak centang, sehingga instruksi tidak cocok dengan formatnya. |
+| a1209-0599 | books/relief-karmawibhangga-dan-hukum-sebab-akibat/src/content/05_metode-pembacaan-dan-struktur-visual-relief.md | logika | Klaim baku 'kiri = sebab, kanan = akibat' bertentangan dengan arah pradaksina yang dijelaskan di bagian 1. Jika candi selalu di sisi kanan pembaca, saat menghadap dinding pembaca bergerak ke arah ... |
 | a1209-0601 | books/relief-karmawibhangga-dan-hukum-sebab-akibat/src/content/08_kebajikan-dan-buah-manis-tindakan-mulia.md | fakta | Istilah *vipaka* berarti 'hasil' atau 'pematangan' karma, baik yang menyenangkan maupun yang tidak. Menyamakannya dengan 'kebahagiaan/happiness' kurang tepat. |
 | a1209-0602 | books/relief-karmawibhangga-dan-hukum-sebab-akibat/src/content/08_kebajikan-dan-buah-manis-tindakan-mulia.md | fakta | Pembangunan Borobudur umumnya diperkirakan berlangsung sekitar akhir abad ke-8 hingga awal abad ke-9 (±780–830 M). Menyebut abad ke-8 saja kurang tepat. |
+| a1209-0614 | books/resiliensi-dan-ketangguhan/src/content/06_self-compassion-belas-kasih-pada-diri-sendiri.md | logika | Notasi $\text{SC}$ diperkenalkan, tetapi rumus di bawahnya tidak memakainya. Rumus justru menulis "Self-Compassion" dan "Self-Criticism" secara lengkap, jadi simbolnya tidak konsisten dan ... |
 | a1209-0621 | books/saat-dia-suka-tapi-kamu-tidak/src/content/04_pujian-yang-membuat-canggung.md | fakta | Jumlah eksperimen kemungkinan keliru. Sepengetahuan saya, artikel Zhao dan Epley (2021, Journal of Personality and Social Psychology) memuat sekitar enam eksperimen, bukan sembilan. |
 | a1209-0623 | books/saat-dia-suka-tapi-kamu-tidak/src/content/13_referensi.md | fakta | Kode tanggal di URL ScienceDaily (141121141234) menunjukkan rilis berita ini terbit 21 November 2014, bukan 25 November 2014. |
 | a1209-0625 | books/sejarah-evolusi-drama-korea/src/content/01_akar-awal-era-drama-radio-dan-kelahiran-televisi.md | fakta | Garis waktu mengulang tahun yang keliru untuk Cheongsilhongsil, yang seharusnya 1954. |
@@ -174,8 +210,10 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0661 | books/simbolisme-alam-dalam-sastra/src/content/14_referensi.md | fakta | Salah satu penulis artikel Atamian dkk. (2016) di Science tampaknya tercatat dengan inisial yang salah. Setahu saya, penulis ketiganya adalah Evan A. Brown. |
 | a1209-0662 | books/simbolisme-alam-dalam-sastra/src/content/14_referensi.md | fakta | Esai "Hamlet and His Problems" memang terbit pertama kali pada 1919 di majalah The Athenaeum. Namun, kumpulan esai The Sacred Wood baru terbit pada 1920. Jadi, tahun 1919 tidak cocok untuk entri yang ... |
 | a1209-0665 | books/sistem-modul-rust/src/content/01_pengenalan-sistem-modul-rust.md | logika | Contoh kode memuat `fn main()` yang diberi komentar "Entry point aplikasi". Di `src/lib.rs` (library crate), fungsi `main` bukan entry point, sehingga komentar ini menyesatkan. |
+| a1209-0666 | books/sistem-modul-rust/src/content/02_deklarasi-modul-dengan-kata-kunci-mod.md | logika | Contoh pembanding kurang tepat. `fungsi_login` juga nama yang deskriptif dan menyebut kegunaannya, jadi tidak menggambarkan nama yang buruk sesuai tips "Gunakan nama deskriptif". |
 | a1209-0668 | books/sistem-modul-rust/src/content/05_mengelola-kompleksitas-hierarki-modul-dengan-folder.md | logika | Struktur contoh game engine bertentangan dengan pola File-dan-Folder yang baru dijelaskan. Folder `engine/`, `graphics/`, `physics/`, dan `input/` tidak disertai file deklarasi `engine.rs`, ... |
 | a1209-0669 | books/sistem-modul-rust/src/content/07_penyederhanaan-scope-dengan-kata-kunci-use.md | format | Di dalam ekspresi matematika ada garis bawah yang di-escape (`\_`). Ini tampaknya sisa escape Markdown. Di dalam mode math (KaTeX/MathJax), `\_` bisa tampil sebagai garis bawah literal atau memicu ... |
+| a1209-0671 | books/sistem-modul-rust/src/content/10_perbandingan-struktur-mod-rs-vs-pola-modern.md | logika | Simbol irisan himpunan (∩) dipakai untuk menyatakan bahwa dua kondisi sama-sama terpenuhi. Yang dimaksud adalah konjungsi logika ("dan"), bukan irisan dua himpunan. Akibatnya notasinya rancu. |
 | a1209-0672 | books/sistem-modul-rust/src/content/11_filosofi-organisasi-analogi-perpustakaan-kota.md | logika | Contoh ini disebut sebagai cara "pengguna luar" mengimpor, padahal jalur `crate::` hanya berlaku di dalam crate itu sendiri. Pengguna eksternal library harus memakai nama crate sebagai awalan jalur. ... |
 | a1209-0673 | books/sistem-modul-rust/src/content/11_filosofi-organisasi-analogi-perpustakaan-kota.md | logika | Komentar ini bertentangan dengan penjelasan sebelumnya bahwa `lib.rs` berisi deklarasi modul dan API publik. Re-export dengan `pub use` di `lib.rs` justru mengekspos API publik, bukan API internal. |
 | a1209-0674 | books/sistem-modul-rust/src/content/12_filosofi-organisasi-kode-di-rust.md | logika | Komentar menyebut `PaymentProvider`, padahal kode tidak mendefinisikan tipe atau trait dengan nama itu. Trait yang didefinisikan bernama `Payment`, sedangkan tipe yang diekspor adalah ... |
@@ -183,6 +221,7 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0677 | books/sistem-pengendalian-topik-dalam-wacana-pedagogi-di-sekolah-dasar/src/content/02_pendahuluan-dan-latar-belakang-penelitian.md | fakta | Tahun rujukan Coulthard & Brazil meragukan. Karya mereka yang dikenal dalam kajian wacana kelas adalah "Exchange Structure", terbit dalam Coulthard & Montgomery (ed.), *Studies in Discourse Analysis* ... |
 | a1209-0681 | books/sistem-pengendalian-topik-dalam-wacana-pedagogi-di-sekolah-dasar/src/content/08_kata-penanda-dan-pemarkah-transisi-wacana.md | logika | Ujaran guru pada gerakan 033 berupa kalimat pernyataan, bukan pertanyaan. Teks di bawah tabel juga menyebutnya sebagai "satu kalimat jawaban" yang kemudian diubah siswa menjadi kalimat tanya, ... |
 | a1209-0685 | books/sistem-pengendalian-topik-dalam-wacana-pedagogi-di-sekolah-dasar/src/content/12_referensi-dan-daftar-pustaka-akademik.md | fakta | Buku suntingan Coulthard & Montgomery, *Studies in Discourse Analysis*, terbit tahun 1981 (Routledge & Kegan Paul). Bab "Exchange structure" pada hlm. 82–106 berasal dari edisi tersebut, jadi tahun ... |
+| a1209-0705 | books/sistem-peringatan-dini-early-warning-system/src/content/11_peran-komunitas-dan-kesiapsiagaan-masyarakat.md | logika | Dalam tradisi Jawa, "titir" justru berarti pukulan kentongan yang cepat dan bertalu-talu. Akibatnya, kedua pola yang dibedakan dalam kalimat ini sebenarnya sama. |
 | a1209-0707 | books/sistem-peringatan-dini-early-warning-system/src/content/13_referensi.md | fakta | Dokumen UN/ISDR dari Third International Conference on Early Warning (Bonn, 2006) berjudul "Developing Early Warning Systems: A Checklist". Kata "key" tidak ada dalam judul resminya. |
 | a1209-0708 | books/sistem-peringatan-dini-early-warning-system/src/content/13_referensi.md | logika | Daftar regulasi memuat Perka BNPB yang ditautkan ke jdih.bnpb.go.id, tetapi panduan hanya menyebut jdih.bmkg.go.id. Pembaca jadi tidak diarahkan ke sumber yang dipakai untuk regulasi BNPB. |
 | a1209-0709 | books/sistem-peringatan-dini-early-warning-system/src/content/13_referensi.md | format | Domain tautan tidak konsisten. Tautan ini memakai gitews.org, sedangkan dokumen GITEWS berikutnya memakai gitews.de, domain resmi Tsunami Kit GITEWS. Tautan .org berisiko tidak aktif. |
@@ -192,16 +231,23 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 | a1209-0718 | books/soft-power-jepang-lewat-manga-dan-anime/src/content/13_referensi.md | fakta | Tanggal di entri (15 September 2024) tidak cocok dengan tanggal di URL artikel (2024-09-14). |
 | a1209-0720 | books/state-of-flow/src/content/02_mihaly-csikszentmihalyi-dan-sejarah-flow.md | format | Di dalam mode matematika, '\_' akan dirender sebagai garis bawah literal, bukan subskrip. Hasilnya 'E_o' tidak tampil sebagai E dengan subskrip o. Ini sisa artefak konversi. |
 | a1209-0727 | books/state-of-flow/src/content/07_flow-dan-peningkatan-produktivitas.md | format | Di dalam blok matematika, garis bawah diberi backslash (\_). Akibatnya LaTeX/KaTeX menampilkan garis bawah literal, bukan subskrip, sehingga rumus tampil rusak. |
+| a1209-0728 | books/state-of-flow/src/content/07_flow-dan-peningkatan-produktivitas.md | logika | Notasinya tidak konsisten. Variabel diperkenalkan sebagai $P$, tetapi rumusnya memakai $P_{\text{normal}}$. |
 | a1209-0731 | books/state-of-flow/src/content/08_penghambat-utama-kondisi-flow.md | format | Di dalam mode math, `\_` bisa dirender sebagai garis bawah literal ("P_f"), bukan subskrip. Penulisannya juga tidak konsisten dengan blok rumus di bawahnya yang memakai `_`. |
 | a1209-0738 | books/state-of-flow/src/content/13_referensi.md | logika | Pengantar menyebut semua sumber adalah artikel jurnal peer-reviewed atau buku akademik. Namun daftar ini juga memuat wawancara di Gallup Business Journal (Robison, 2006), yang bukan jurnal ... |
 | a1209-0739 | books/strategi-manajemen-kelas-proaktif/src/content/01_pengantar-manajemen-kelas-proaktif.md | format | Garis bawah di dalam ekspresi matematika di-escape (\_). Di LaTeX, ini bisa tampil sebagai garis bawah literal "K_p", bukan subskrip, sehingga tidak konsisten dengan rumus $K_p$ di atasnya. |
+| a1209-0740 | books/strategi-manajemen-kelas-proaktif/src/content/01_pengantar-manajemen-kelas-proaktif.md | logika | Judul subbagian menyebut "Inspektur Bangunan", padahal isinya membandingkan pendekatan reaktif dan proaktif dalam membangun gedung. Bagian sebelumnya juga memakai metafora "Arsitek", bukan inspektur, ... |
+| a1209-0741 | books/strategi-manajemen-kelas-proaktif/src/content/02_perancangan-lingkungan-fisik-kelas.md | logika | Bagian 2 tidak menyebut satu pun jenis tata letak meja, padahal pertanyaan reflektif ini meminta pembaca memilih "tata letak mana". Studi kasus Ibu Sari juga merujuk bentuk "Stadium" yang tidak ... |
+| a1209-0742 | books/strategi-manajemen-kelas-proaktif/src/content/02_perancangan-lingkungan-fisik-kelas.md | logika | Meletakkan titik pengumpulan di tengah jalur utama bertentangan dengan prinsip yang dijelaskan sebelumnya, yaitu menghindari titik macet dan menjauhkan area berkepadatan tinggi. Kalimat ini juga ... |
+| a1209-0743 | books/strategi-manajemen-kelas-proaktif/src/content/02_perancangan-lingkungan-fisik-kelas.md | logika | Istilah "Logika Supermarket" diperkenalkan tetapi tidak pernah dijelaskan. Bagian setelahnya langsung membahas rumus efisiensi tanpa mengaitkannya dengan konsep ini. |
 | a1209-0747 | books/strategi-manajemen-kelas-proaktif/src/content/06_strategi-keterlibatan-siswa-aktif.md | logika | Rumus ini disebut probabilitas, tetapi bisa bernilai lebih dari 1 jika E × K kurang dari 1, dan tak terdefinisi jika salah satunya nol. Rumus ini juga disajikan seolah model baku tanpa keterangan ... |
 | a1209-0755 | books/strategi-manajemen-kelas-proaktif/src/content/12_referensi.md | format | Rentang halaman memakai tanda hubung (-), sedangkan entri lain di daftar pustaka memakai tanda pisah en (–). |
 | a1209-0761 | books/struktur-dan-desain-organisasi/src/content/13_referensi.md | fakta | Judul artikel Kristof-Brown, Zimmerman, & Johnson (2005) memakai bentuk jamak posesif "individuals'", bukan "individual's". |
 | a1209-0762 | books/struktur-dan-desain-organisasi/src/content/13_referensi.md | fakta | Judul artikel Burnes yang terbit di Journal of Applied Behavioral Science (2020) adalah "The origins of Lewin's three-step model of change". Judulnya tidak memuat nama depan "Kurt" dan memakai tanda ... |
+| a1209-0774 | books/teori-gaya-kelekatan/src/content/01_pengantar-teori-kelekatan.md | logika | Analoginya tidak runtut. Rantai jangkar justru menahan kapal di tempatnya, jadi kapal yang terikat rantai jangkar tidak bisa menjelajah jauh. Selain itu, rantai jangkar menghubungkan kapal dengan ... |
 | a1209-0782 | books/teori-gaya-kelekatan/src/content/09_neurobiologi-kelekatan.md | format | Garis bawah di dalam ekspresi LaTeX ditulis dengan escape (\_). Di dalam mode matematika, \_ akan tampil sebagai garis bawah literal, bukan subskrip, sehingga rumus kimia oksitosin tidak tampil ... |
 | a1209-0784 | books/teori-gaya-kelekatan/src/content/11_proses-penyembuhan-dan-transformasi.md | logika | Komponen tengah persamaan disebut "Kesadaran Diri", tetapi contoh penerapannya langsung di bawah memakai label "Bukti Penantang". Padahal paragraf pengantarnya menekankan "pendekatan berbasis bukti". ... |
 | a1209-0789 | books/teori-permainan-game-theory/src/content/07_permainan-zero-sum-vs-non-zero-sum.md | logika | Rumus ini menyiratkan bahwa dalam permainan non-zero-sum jumlah payoff tidak pernah nol. Hal itu bertentangan dengan matriks contoh bab ini sendiri: sel (-2, 2), (2, -2), dan (0, 0) berjumlah nol. ... |
+| a1209-0795 | books/teori-teori-kepribadian/src/content/01_pendahuluan-memahami-kepribadian.md | logika | Urutan kronologisnya janggal. Kretschmer (1921) dan Sheldon (1940-an) ditempatkan di era pra-ilmiah sebelum kemunculan psikologi kepribadian formal pada akhir abad ke-19 dan karya Freud tahun 1900. ... |
 | a1209-0798 | books/teori-teori-kepribadian/src/content/03_pendekatan-humanistik-aktualisasi-diri-dan-pertumbuhan.md | format | Label lapisan teratas pada diagram memakai bahasa Indonesia, sedangkan empat lapisan lain dan daftar di teks memakai istilah Inggris ("Self-Actualization Needs"). Penamaannya jadi tidak konsisten. |
 | a1209-0809 | books/teori-teori-kepribadian/src/content/12_referensi.md | fakta | Buku *Introduction to Theories of Personality* (Wiley, 1985) sepertinya ditulis oleh empat orang: Calvin S. Hall, Gardner Lindzey, John C. Loehlin, dan Martin Manosevitz. Daftar penulis di sini ... |
 | a1209-0824 | books/tonsilektomi/src/content/12_tanda-bahaya-dan-kapan-menghubungi-dokter.md | format | Bilangan desimal memakai titik, padahal ejaan bahasa Indonesia memakai koma sebagai pemisah desimal. Hal yang sama muncul pada "38.5" di daftar demam dan di tabel. |
@@ -211,69 +257,62 @@ Wave 1 triaged the format, tata_bahasa and salah_ketik findings outside Referens
 
 ## Wave 2
 
-504 fact and logic findings in prose, by book.
+228 fact and logic findings in prose, by book.
 
 | Book | Findings |
 |---|---|
-| aerodinamika-dan-desain-airfoil | 13 |
-| analisis-ekspresif-9-summers-10-autumns | 11 |
-| analisis-wacana-kritis-awk-dalam-kriminologi | 17 |
-| arsitektur-kernel-linux | 12 |
-| bias-kognitif | 11 |
-| digital-minimalisme | 11 |
-| ekonomi-laissez-faire | 8 |
-| eksistensialisme-dan-kehendak-bebas | 5 |
-| eksistensialisme-dan-makna-hidup | 8 |
-| elastisitas-harga-permintaan-dan-penawaran | 7 |
+| aerodinamika-dan-desain-airfoil | 9 |
+| analisis-ekspresif-9-summers-10-autumns | 1 |
+| analisis-wacana-kritis-awk-dalam-kriminologi | 5 |
+| arsitektur-kernel-linux | 8 |
+| bias-kognitif | 3 |
+| digital-minimalisme | 2 |
+| ekonomi-laissez-faire | 2 |
+| eksistensialisme-dan-kehendak-bebas | 4 |
+| eksistensialisme-dan-makna-hidup | 2 |
+| elastisitas-harga-permintaan-dan-penawaran | 2 |
 | etimologi-dan-derivasi-anthropos | 3 |
-| filosofi-stoikisme | 9 |
-| fungsi-manajemen-poac | 3 |
-| gegar-budaya | 9 |
-| geopolitik-dalam-sejarah-piala-dunia | 6 |
-| human-capital-theory | 7 |
-| iklan-digital-dan-penargetan-algoritma | 4 |
-| kecerdasan-interpersonal | 8 |
-| kenapa-kebiasaan-susah-diubah | 8 |
-| kenapa-kita-gampang-percaya-hoax | 4 |
-| kenapa-kita-suka-menunda-nunda | 2 |
-| literasi-keuangan | 4 |
-| logika-dan-penalaran-kritis | 8 |
-| matriks-keputusan-decision-matrix | 6 |
-| mekanisme-koping-dan-manajemen-stres | 7 |
-| memahami-algoritma-x-untuk-pembaca | 2 |
-| menemukan-tujuan-hidup-ikigai | 3 |
-| metakognisi | 5 |
-| metodologi-microteaching | 6 |
-| multiple-intelligences | 10 |
-| neurobiologi-motivasi-dopamin | 13 |
-| neurobiologi-sistem-vestibular | 7 |
-| neuroplastisitas-dalam-belajar | 17 |
-| nudge-theory | 5 |
-| pejorasi-dan-ameliorasi | 11 |
-| pelajaran-hidup-dari-harvest-moon-back-to-nature | 6 |
+| filosofi-stoikisme | 3 |
+| gegar-budaya | 2 |
+| geopolitik-dalam-sejarah-piala-dunia | 3 |
+| human-capital-theory | 2 |
+| iklan-digital-dan-penargetan-algoritma | 3 |
+| kecerdasan-interpersonal | 3 |
+| kenapa-kebiasaan-susah-diubah | 3 |
+| kenapa-kita-gampang-percaya-hoax | 3 |
+| literasi-keuangan | 1 |
+| logika-dan-penalaran-kritis | 3 |
+| mekanisme-koping-dan-manajemen-stres | 3 |
+| metakognisi | 2 |
+| metodologi-microteaching | 1 |
+| multiple-intelligences | 4 |
+| neurobiologi-motivasi-dopamin | 8 |
+| neurobiologi-sistem-vestibular | 5 |
+| neuroplastisitas-dalam-belajar | 14 |
+| nudge-theory | 3 |
+| pejorasi-dan-ameliorasi | 3 |
+| pelajaran-hidup-dari-harvest-moon-back-to-nature | 5 |
 | peluruhan-beta | 11 |
-| pembelajaran-multidisiplin | 4 |
-| pengaruh-uang-terhadap-kebahagiaan | 10 |
-| piaget | 10 |
-| psikologi-bencana-dan-manajemen-panik | 13 |
-| psikologi-di-balik-keputusan-finansial-kita | 13 |
-| psikologi-positif | 8 |
-| quarter-life-crisis | 8 |
-| relief-karmawibhangga-dan-hukum-sebab-akibat | 10 |
-| resiliensi-dan-ketangguhan | 8 |
-| sejarah-evolusi-drama-korea | 11 |
-| siklus-hidrologi-mikrofisika-awan | 10 |
-| simbolisme-alam-dalam-sastra | 2 |
-| sistem-modul-rust | 6 |
-| sistem-pengendalian-topik-dalam-wacana-pedagogi-di-sekolah-dasar | 5 |
-| sistem-peringatan-dini-early-warning-system | 19 |
-| soft-power-jepang-lewat-manga-dan-anime | 5 |
-| state-of-flow | 12 |
-| strategi-manajemen-kelas-proaktif | 7 |
-| struktur-dan-desain-organisasi | 5 |
-| struktur-pasar-dan-persaingan | 9 |
-| teori-gaya-kelekatan | 7 |
-| teori-permainan-game-theory | 3 |
-| teori-teori-kepribadian | 12 |
-| tonsilektomi | 12 |
-| virtue-ethics-aristoteles | 8 |
+| pembelajaran-multidisiplin | 3 |
+| pengaruh-uang-terhadap-kebahagiaan | 2 |
+| piaget | 2 |
+| psikologi-bencana-dan-manajemen-panik | 5 |
+| psikologi-di-balik-keputusan-finansial-kita | 6 |
+| psikologi-positif | 5 |
+| relief-karmawibhangga-dan-hukum-sebab-akibat | 4 |
+| resiliensi-dan-ketangguhan | 3 |
+| sejarah-evolusi-drama-korea | 9 |
+| siklus-hidrologi-mikrofisika-awan | 8 |
+| simbolisme-alam-dalam-sastra | 1 |
+| sistem-pengendalian-topik-dalam-wacana-pedagogi-di-sekolah-dasar | 1 |
+| sistem-peringatan-dini-early-warning-system | 13 |
+| soft-power-jepang-lewat-manga-dan-anime | 4 |
+| state-of-flow | 3 |
+| strategi-manajemen-kelas-proaktif | 1 |
+| struktur-dan-desain-organisasi | 4 |
+| struktur-pasar-dan-persaingan | 4 |
+| teori-gaya-kelekatan | 4 |
+| teori-permainan-game-theory | 1 |
+| teori-teori-kepribadian | 10 |
+| tonsilektomi | 5 |
+| virtue-ethics-aristoteles | 4 |

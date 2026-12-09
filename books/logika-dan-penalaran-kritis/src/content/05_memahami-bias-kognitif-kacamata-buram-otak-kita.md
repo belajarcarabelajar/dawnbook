@@ -56,7 +56,7 @@ $$
 $$
 </div>
 
-Jika $\text{Harga Jangkar}$ sangat tinggi, maka $\text{Nilai yang Dirasakan}$ akan menjadi positif secara psikologis, terlepas dari nilai intrinsik barang tersebut.
+Jika $\text{Harga Jangkar}$ sangat tinggi, maka $\text{Nilai yang Dirasakan}$ akan menjadi besar secara psikologis, terlepas dari nilai intrinsik barang tersebut.
 
 ### Jenis Bias Kognitif Lainnya yang Sering Ditemui
 

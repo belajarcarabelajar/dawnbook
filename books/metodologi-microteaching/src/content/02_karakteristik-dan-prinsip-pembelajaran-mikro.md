@@ -26,7 +26,7 @@ Jika jam pelajaran sekolah biasanya berlangsung 40-90 menit, pembelajaran mikro 
 
 #### C. Fokus pada Satu Keterampilan Spesifik
 
-Ini adalah karakteristik yang paling penting. Dalam mengajar normal, kamu melakukan puluhan keterampilan secara bersamaan (membuka, menjelaskan, bertanya, mengelola kelas, menutup). Di kelas mikro, kamu hanya fokus pada **satu atau dua keterampilan spesifik**.
+Ini adalah karakteristik yang paling penting. Dalam mengajar normal, kamu melakukan puluhan keterampilan secara bersamaan (membuka, menjelaskan, bertanya, mengelola kelas, menutup). Di kelas mikro, kamu hanya fokus pada **satu keterampilan spesifik**.
 
 - **Contoh:** Jika hari ini jadwal kamu melatih "Keterampilan Bertanya", maka fokus penilaian dan perhatian kamu hanya pada teknik bertanya, meskipun kamu tetap menyampaikan materi pelajaran.
 - **Tujuan:** Mencapai penguasaan (*mastery*) pada setiap komponen mengajar secara bertahap dan mendalam.

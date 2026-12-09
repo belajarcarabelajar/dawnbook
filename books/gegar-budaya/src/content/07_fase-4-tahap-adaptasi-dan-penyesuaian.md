@@ -45,7 +45,7 @@ Maya adalah seorang profesional dari Indonesia yang pindah ke Berlin.
 
 - **Tahun Pertama (Krisis):** Maya sering menangis karena merasa orang Jerman terlalu dingin dan "to the point" hingga terasa kasar.
 - **Bulan ke-18 (Pemulihan):** Dia mulai memahami bahwa kejujuran langsung adalah bentuk rasa hormat terhadap waktu orang lain. Dia mulai belajar bahasa Jerman dengan serius.
-- **Tahun Kedua (Adaptasi):** Maya kini merasa nyaman. Saat seorang rekan kerja memberikan kritik tajam di rapat, Maya tidak lagi merasa tersinggung secara personal. Dia membalasnya dengan argumen logis, lalu setelah rapat selesai, mereka minum kopi bersama tanpa rasa canggung. Maya telah mengadopsi gaya komunikasi lokal yang efisien tanpa kehilangan identitas keramahan Indonesianya.
+- **Akhir Tahun Kedua (Adaptasi):** Maya kini merasa nyaman. Saat seorang rekan kerja memberikan kritik tajam di rapat, Maya tidak lagi merasa tersinggung secara personal. Dia membalasnya dengan argumen logis, lalu setelah rapat selesai, mereka minum kopi bersama tanpa rasa canggung. Maya telah mengadopsi gaya komunikasi lokal yang efisien tanpa kehilangan identitas keramahan Indonesianya.
 
 ## Strategi Mempertahankan Fase Adaptasi
 

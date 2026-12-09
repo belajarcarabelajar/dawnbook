@@ -28,7 +28,7 @@ $$
 
 Cara membacanya dengan bahasa awam begini. K adalah tingkat kesejahteraan seseorang, sedangkan P adalah pendapatannya. Huruf a adalah titik tolak, semacam kesejahteraan dasar sebelum uang bekerja. Huruf b bernilai positif, tanda garisnya selalu menanjak, sehingga pendapatan yang lebih tinggi tidak pernah berarti kesejahteraan yang lebih rendah. Sementara ln adalah logaritma, cara matematika menangkap pola bahwa yang dihitung adalah kelipatan pendapatan. Berkat kelengkungan logaritma itulah langkah kenaikan makin kecil di level pendapatan tinggi, tapi tidak pernah benar-benar berhenti.
 
-Justru dari kerangka sederhana ini temuan Killingsworth terasa mengejutkan. Kurvanya naik terus, bahkan jauh di atas 75.000 dolar per tahun, dan dalam datanya tidak terlihat plafon. Kesejahteraan terus merayap naik bersama pendapatan, sehalus apa pun kemiringannya.
+Temuan Killingsworth cocok dengan kerangka sederhana ini, dan justru mengejutkan bila dibandingkan dengan anggapan lama soal 'batas kebahagiaan'. Kurvanya naik terus, bahkan jauh di atas 75.000 dolar per tahun, dan dalam datanya tidak terlihat plafon. Kesejahteraan terus merayap naik bersama pendapatan, sehalus apa pun kemiringannya.
 
 ### Apa Artinya bagi Hidupmu
 

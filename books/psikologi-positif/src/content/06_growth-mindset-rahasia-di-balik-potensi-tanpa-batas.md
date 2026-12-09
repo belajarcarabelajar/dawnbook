@@ -32,7 +32,7 @@ Sebaliknya, individu dengan *growth mindset* percaya bahwa kemampuan dasar selal
 
 Mengapa *growth mindset* secara ilmiah masuk akal? Jawabannya ada pada neuroplastisitas. Otak kita merupakan jaringan yang dinamis dan adaptif.
 
-Setiap kali kita mempelajari hal baru atau memaksakan diri keluar dari zona nyaman, neuron-neuron di otak kita membentuk koneksi baru. Secara matematis, kita bisa menggambarkan pertumbuhan kapasitas ini sebagai fungsi dari usaha dan strategi:
+Setiap kali kita mempelajari hal baru atau memaksakan diri keluar dari zona nyaman, neuron-neuron di otak kita membentuk koneksi baru. Secara matematis, kita bisa menggambarkan pertumbuhan kapasitas ini sebagai fungsi dari usaha, strategi, dan konsistensi:
 
 $$
 \text{Kapasitas Intelektual} = f(\text{Usaha} \times \text{Strategi} \times \text{Konsistensi})

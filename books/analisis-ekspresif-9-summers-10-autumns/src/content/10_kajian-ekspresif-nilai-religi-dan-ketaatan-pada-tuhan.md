@@ -10,7 +10,7 @@ Ekspresi spiritual ini menegaskan bahwa ketaatan kepada Tuhan merupakan bagian m
 
 ### Mekanisme Pertahanan Mental Tokoh Utama
 
-Analisis terhadap dimensi religi menunjukkan bahwa aktivitas spiritual seperti salat tahajud dan tadarus Al-Qur'an melampaui kewajiban ritual formal. Praktik keagamaan ini berfungsi sebagai mekanisme pertahanan batin (*coping mechanism*) tokoh utama. Ketika tertekan oleh kesepian di New York, Iwan mengingat kembali doa-doa yang diajarkan ibunya di masa kecil: *'aku menemukan kedamaian yang luas dalam salat... ada yang tersembuhkan dalam salat Tahajut'* (Hlm. 109-110). Nilai religi ini menjadi pegangan psikologis yang menjaga ketenangan dan keteguhan jiwanya di tengah lingkungan sekuler perantauan.
+Analisis terhadap dimensi religi menunjukkan bahwa aktivitas spiritual seperti salat tahajud dan tadarus Al-Qur'an melampaui kewajiban ritual formal. Praktik keagamaan ini berfungsi sebagai mekanisme pertahanan batin (*coping mechanism*) tokoh utama. Ketika tertekan oleh kesepian di New York, Iwan menemukan ketenangan dalam salat: *'aku menemukan kedamaian yang luas dalam salat... ada yang tersembuhkan dalam salat Tahajut'* (Hlm. 109-110). Nilai religi ini menjadi pegangan psikologis yang menjaga ketenangan dan keteguhan jiwanya di tengah lingkungan sekuler perantauan.
 
 ### Iman di Lingkungan Megapolitan yang Sekuler
 

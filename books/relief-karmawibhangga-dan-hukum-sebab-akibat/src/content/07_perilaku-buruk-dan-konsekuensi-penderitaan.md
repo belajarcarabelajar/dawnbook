@@ -64,7 +64,7 @@ Dalam Buddhisme, beratnya penderitaan ($P$) ditentukan oleh intensitas $N$ (apak
 
 Seperti yang kita tahu, 160 panel ini tertutup oleh struktur tambahan (kaki tambahan). Secara filosofis, beberapa ahli berpendapat bahwa penggambaran penderitaan yang gamblang, seperti orang yang digergaji, direbus, atau disiksa hewan buas, dianggap terlalu "keras" untuk peziarah yang belum siap secara spiritual.
 
-Namun, secara teknis, panel-panel ini berfungsi sebagai **fondasi moral**. Sebelum seseorang naik ke tingkat Borobudur yang lebih tinggi (alam pencerahan), mereka harus "tuntas" terlebih dahulu dengan urusan etika dasar di kaki candi.
+Namun, secara simbolis, panel-panel ini berfungsi sebagai **fondasi moral**. Sebelum seseorang naik ke tingkat Borobudur yang lebih tinggi (alam pencerahan), mereka harus "tuntas" terlebih dahulu dengan urusan etika dasar di kaki candi.
 
 ## Penerapan dalam Kehidupan Modern
 

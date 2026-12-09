@@ -58,4 +58,4 @@ Ambil waktu sejenak untuk menjawab pertanyaan-pertanyaan ini secara jujur:
 - Berapa porsi aktivitas digital saya yang didorong oleh *Fear of Missing Out* (FOMO)?
 - Kapan terakhir kali saya merasa benar-benar bosan tanpa mencoba meraih ponsel untuk membunuh waktu?
 
-Digital minimalisme memakai teknologi terkini secara sengaja untuk mendukung kehidupan yang tenang. Di bagian selanjutnya, kita akan membedah cara industri teknologi memanipulasi psikologi manusia.
+Digital minimalisme memakai teknologi secara selektif dan sengaja untuk mendukung kehidupan yang tenang. Di bagian selanjutnya, kita akan membedah cara industri teknologi memanipulasi psikologi manusia.

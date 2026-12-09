@@ -83,7 +83,7 @@ Misalkan kamu menjalankan server database yang sangat berat dan web server yang 
 - **Masalah**: Database memakan semua sumber daya CPU, membuat web server terasa lambat.
 - **Solusi**: Mengatur **nice value**.
 	- Kamu memberikan nice value +10 pada proses database (merendahkan prioritas).
-	- Web server tetap pada nilai 0 atau -5 (meningkatkan prioritas).
+	- Web server tetap pada nilai 0, atau diberi nilai -5 untuk meningkatkan prioritasnya.
 
 ```bash
 # Menjalankan proses database dengan prioritas rendah (nice 10)

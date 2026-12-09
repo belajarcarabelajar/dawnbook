@@ -86,7 +86,7 @@ Transisi yang mulus dimulai saat kamu mendarat. Kelelahan fisik dan gangguan jam
 
 - **Sebelum Berangkat:** Selain belajar bahasa Jerman, Andi meriset cara memilah sampah yang ketat di Jerman. Dia menonton video YouTube tentang "10 hal yang mengejutkan orang Indonesia di Jerman".
 - **Strategi Barang:** Andi membawa satu botol kecil kecap manis kegemarannya dan foto wisuda keluarga.
-- **Saat Tiba:** Alih-alih langsung tidur karena lelah, Andi pergi ke supermarket terdekat untuk melihat-lihat jenis roti yang tersedia. Hal kecil ini membuatnya merasa "menang" di hari pertama karena berhasil melakukan transaksi mandiri.
+- **Saat Tiba:** Alih-alih langsung tidur karena lelah, Andi pergi ke supermarket terdekat untuk melihat-lihat jenis roti yang tersedia, lalu membeli salah satunya. Hal kecil ini membuatnya merasa "menang" di hari pertama karena berhasil melakukan transaksi mandiri.
 
 ## Satu Pertanyaan Sebelum Berangkat
 

@@ -24,7 +24,7 @@ Ada pula rasa empati alami atau ketertarikan mendalam terhadap berbagai makhluk 
 
 Mengapa kecerdasan ini berperan besar? Secara historis, kecerdasan naturalis menjadi penentu kelangsungan hidup spesies manusia.
 
-Para leluhur kita menggunakan kemampuan ini untuk membedakan mana tumbuhan yang aman dimakan dan mana yang beracun. Mereka perlu mengenali tanda-tanda reaksi kimia alamiah secara visual, seperti fotosintesis, untuk membedakan tanaman yang sehat dan yang sakit:
+Para leluhur kita menggunakan kemampuan ini untuk membedakan mana tumbuhan yang aman dimakan dan mana yang beracun. Mereka perlu mengenali secara visual tanda-tanda dari proses alamiah yang kini kita kenal sebagai reaksi kimia fotosintesis, untuk membedakan tanaman yang sehat dan yang sakit:
 
 <div>
 $$

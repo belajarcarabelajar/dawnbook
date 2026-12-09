@@ -60,7 +60,7 @@ Mari kita lihat perbedaan antara kebijakan harga tunggal dengan diskriminasi har
 | Skenario | Strategi | Hasil bagi Perusahaan |
 | --- | --- | --- |
 | **Harga Tunggal** | Menetapkan satu harga untuk semua (misal: $P = 100$). | Kehilangan pembeli yang hanya mampu bayar $80$ dan kehilangan potensi margin dari yang mampu bayar $150$. |
-| **Diskriminasi** | Menagih $150$ ke kelompok berdaya beli tinggi, $100$ ke kelas menengah, dan $80$ ke pelajar. | Mengambil sebagian surplus dari ketiga kelompok tersebut. Profit meningkat. |
+| **Diskriminasi** | Menagih $150$ ke kelompok berdaya beli tinggi, $100$ ke kelas menengah, dan $80$ ke pelajar. | Mengambil sebagian surplus dari kelompok berdaya beli tinggi dan menjangkau pelajar yang sebelumnya tidak membeli. Profit meningkat. |
 
 **Persamaan Profit Maksimal pada Diskriminasi Harga Tingkat Ketiga:**  
 Perusahaan akan mengalokasikan output sehingga Pendapatan Marginal $\text{MR}$ di setiap pasar sama dengan Biaya Marginal $\text{MC}$ keseluruhan:

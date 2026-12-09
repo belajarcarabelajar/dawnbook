@@ -84,7 +84,7 @@ Proses ini adalah kebalikan dari Ingress:
 3. **Transport Layer**: Penambahan header protokol TCP atau UDP dilakukan pada tahap ini untuk memastikan kontrol pengiriman.
 4. **Network Layer**: Kernel menyisipkan header IP dan membuat keputusan perutean (*routing decision*) untuk menentukan antarmuka (*interface*) fisik mana yang akan dilewati paket untuk keluar.
 5. **QDisc (Queuing Discipline)**: Sebelum diteruskan ke driver kartu jaringan, paket ditempatkan dalam antrean penjadwalan. Di sinilah kernel melakukan manajemen lalu lintas (*traffic control*), seperti memprioritaskan paket VoIP yang sensitif terhadap latensi dibandingkan transfer berkas berukuran besar.
-6. **Driver & NIC**: Data dipindahkan ke *ring buffer* pada kartu jaringan sebelum akhirnya ditransmisikan secara fisik ke media kabel atau nirkabel.
+6. **Driver & NIC**: Data dipindahkan ke *ring buffer* di RAM yang dibaca kartu jaringan melalui DMA sebelum akhirnya ditransmisikan secara fisik ke media kabel atau nirkabel.
 
 ## 6. Mengintip Statistik Stack
 

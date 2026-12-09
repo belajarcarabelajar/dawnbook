@@ -59,7 +59,7 @@ flowchart TD
     D --> E["Normalisasi: klaim terasa sudah umum diketahui"]
 ```
 
-Mutasi membuat pengecekan makin sulit. Kamu bisa saja menemukan bahwa versi asli sudah dibantah, padahal versi yang tersebar sudah berubah bentuk. Karena itu memeriksa sumber pertama lebih berguna daripada menilai potongan yang sampai ke kamu. Membedakan tiga jenis, mengenali enam bentuk, dan memahami lima tahap ini memberi kamu peta untuk bertanya di mana posisi sebuah pesan sebelum ikut menyebarkannya.
+Mutasi membuat pengecekan makin sulit. Kamu bisa saja menemukan bahwa versi asli sudah dibantah, padahal versi yang tersebar sudah berubah bentuk. Karena itu menelusuri balik ke sumber pertama, lalu melihat bagian mana yang ditambahkan atau dibelokkan, lebih berguna daripada hanya menilai potongan yang sampai ke kamu. Membedakan tiga jenis, mengenali enam bentuk, dan memahami lima tahap ini memberi kamu peta untuk bertanya di mana posisi sebuah pesan sebelum ikut menyebarkannya.
 
 ## Inti Pembahasan
 

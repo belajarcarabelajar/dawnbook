@@ -56,7 +56,7 @@ Rubrik penilaian yang terukur sangat diperlukan agar standar kompetensi tetap te
 
 ## 4. Unit Pelajaran Siklus Air
 
-Sebagai ilustrasi, Teori MI dapat diterapkan secara menyeluruh dalam satu unit pelajaran mengenai Siklus Air (*Water Cycle*). 
+Sebagai ilustrasi, Teori MI dapat diterapkan melalui beberapa jalur kecerdasan dalam satu unit pelajaran mengenai Siklus Air (*Water Cycle*). 
 
 - **Siswa Linguistik:** Menulis cerita pendek tentang perjalanan "Tetes Air" dari samudra ke awan.
 - **Siswa Logis:** Membuat grafik hubungan suhu dengan laju penguapan dan menghitung volume presipitasi. Rumus sederhana pemanasan yang dapat dieksplorasi adalah $Q = m \cdot c \cdot \Delta T$.

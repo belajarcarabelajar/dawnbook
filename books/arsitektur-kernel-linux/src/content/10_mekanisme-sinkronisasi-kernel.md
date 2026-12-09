@@ -135,4 +135,4 @@ Bayangkan kamu sedang menulis driver untuk sensor suhu yang datanya dibaca oleh 
 
 *Mengapa kita tidak boleh membiarkan sebuah proses tidur (menggunakan mutex) saat sedang menangani interupsi perangkat keras?*
 
-> **Wawasan Penting:** Kernel Linux memperlakukan interupsi dengan prioritas tertinggi. Jika interrupt handler tidur, ia tidak bisa dibangunkan oleh scheduler biasa, dan sistem bisa mengalami deadlock atau macet total karena interupsi lain tidak bisa masuk. Itulah sebabnya di dalam interrupt handler, kita wajib menggunakan **spinlock** jika memerlukan sinkronisasi.
+> **Wawasan Penting:** Kernel Linux memperlakukan interupsi dengan prioritas tertinggi. Jika interrupt handler tidur, ia tidak bisa dibangunkan oleh scheduler biasa, dan sistem bisa mengalami deadlock atau macet total karena interupsi lain tidak bisa masuk. Itulah sebabnya di dalam interrupt handler, kita harus memakai mekanisme yang tidak tidur, seperti **spinlock**, jika memerlukan sinkronisasi.

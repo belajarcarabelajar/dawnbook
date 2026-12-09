@@ -49,7 +49,7 @@ Selain skor Aldrete yang memadai, pemindahan dari PACU juga mensyaratkan beberap
 
 *   **Menit 0–15**: Budi dipindahkan ke PACU dengan masker oksigen dalam kondisi tertidur lelap. Perawat memantau nadinya setiap 5 menit sekali.
 *   **Menit 15–45**: Saat pengaruh bius mulai berkurang, Budi tampak gelisah dan mencoba menarik masker oksigennya. Perawat dengan sigap membantu memiringkan posisi tubuhnya ke arah lateral untuk mengamankan jalan napas sekaligus memeriksa rembesan darah di sekitar mulut.
-*   **Menit 45–60**: Budi mulai membuka mata dan merespons kehadiran ibunya. Ia sempat mengeluhkan rasa tidak nyaman di tenggorokan, lalu perawat menyesuaikan tetesan infus untuk menjaga hidrasinya.
+*   **Menit 45–60**: Budi mulai membuka mata dan merespons kehadiran ibunya. Ia sempat mengeluhkan rasa tidak nyaman di tenggorokan. Sementara itu, perawat menyesuaikan tetesan infus untuk menjaga hidrasinya.
 *   **Menit 90**: Kesadaran Budi telah pulih sepenuhnya. Setelah berhasil mencoba minum beberapa teguk air tanpa tersedak dan mencapai skor Aldrete 9, ia dinyatakan siap dipindahkan ke kamar rawat inap.
 
 ## Tips untuk Pendamping Pasien

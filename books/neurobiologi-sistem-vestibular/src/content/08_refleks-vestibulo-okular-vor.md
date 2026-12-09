@@ -71,7 +71,7 @@ $$
 $$
 
 - $\text{Gain}$ yang sempurna bernilai $-1$ (atau $1$ dalam nilai mutlak).
-- Jika $\text{Gain} < 1$, mata tertinggal dari gerakan kepala, dan kita akan mengalami pandangan buram dan dunia yang tampak bergoyang (*oscillopsia*).
+- Jika nilai mutlak $\text{Gain} < 1$, mata tertinggal dari gerakan kepala, dan kita akan mengalami pandangan buram dan dunia yang tampak bergoyang (*oscillopsia*).
 
 ### 2. Fase (Phase)
 

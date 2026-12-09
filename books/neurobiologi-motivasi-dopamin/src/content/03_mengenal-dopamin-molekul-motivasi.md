@@ -89,7 +89,7 @@ Oleh karena itu, dopamin dirancang untuk **tidak pernah terpuaskan secara perman
 - **Puncak Dopamin Ada pada Antisipasi:** Pelepasan dopamin tertinggi terjadi tepat *sebelum* imbalan diperoleh.
 - **Hindari Stimulasi Tanpa Pengejaran:** Mengincar kenikmatan instan tanpa usaha pengejaran (seperti perjudian atau stimulasi digital berlebih) dapat merusak kepekaan sirkuit motivasi alamiah kamu.
 
-> Rasa senang bisa muncul di sepanjang usaha untuk mencapai tujuan, sama seperti saat tujuan itu tercapai.
+> Semangat dan dorongan bisa muncul di sepanjang usaha untuk mencapai tujuan, sedangkan rasa senang muncul saat tujuan itu tercapai.
 
 ---
 

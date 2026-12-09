@@ -24,7 +24,7 @@ Dengan:
 - $\text{TR}$ (*Total Revenue*) adalah Total Pendapatan ($\text{Harga} \times \text{Jumlah}$)
 - $\text{TC}$ (*Total Cost*) adalah Total Biaya
 
-Karena dalam pasar persaingan sempurna produsen tidak bisa menentukan harga sesuka hati (mereka adalah *price takers*), satu-satunya cara untuk meningkatkan $\pi$ adalah dengan meminimalkan $\text{TC}$. Hal ini mendorong pemanfaatan sumber daya (bahan baku, tenaga kerja, waktu) secara optimal, sehingga tidak ada yang terbuang percuma.
+Karena dalam pasar persaingan sempurna produsen tidak bisa menentukan harga sesuka hati (mereka adalah *price takers*), cara utama untuk meningkatkan $\pi$ adalah dengan meminimalkan $\text{TC}$. Hal ini mendorong pemanfaatan sumber daya (bahan baku, tenaga kerja, waktu) secara optimal, sehingga tidak ada yang terbuang percuma.
 
 ### 2. Inovasi Teknologi
 

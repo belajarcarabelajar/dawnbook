@@ -38,7 +38,7 @@ Dalam pasar persaingan monopolistik, iklan adalah **alat bersaing yang utama**.
 
 1. **Informasi:** Memberi tahu konsumen tentang keberadaan fitur baru atau produk baru.
 2. **Membangun Loyalitas:** Menciptakan persepsi bahwa produk A jauh lebih baik daripada produk B, meskipun secara teknis perbedaannya tipis.
-3. **Menggeser Kurva Permintaan:** Iklan bertujuan membuat kurva permintaan menjadi lebih **inelastis**. Artinya, ketika perusahaan menaikkan harga, konsumen yang sudah loyal tidak akan langsung kabur.
+3. **Mengubah Kurva Permintaan:** Iklan bertujuan membuat kurva permintaan menjadi lebih **inelastis**. Artinya, ketika perusahaan menaikkan harga, konsumen yang sudah loyal tidak akan langsung kabur.
 
 **Matematika Sederhana Profitabilitas:** Dalam jangka pendek, perusahaan dapat mencapai keuntungan maksimal saat Pendapatan Marginal $\text{MR}$ sama dengan Biaya Marginal $\text{MC}$:
 

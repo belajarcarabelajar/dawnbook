@@ -35,7 +35,7 @@ Setiap makhluk memiliki "desain" spesifik. Sapi didesain untuk merumput, singa u
 - **Makhluk Rasional:** Kita memiliki kemampuan untuk berpikir kritis dan tidak hanya bertindak berdasarkan insting.
 - **Makhluk Sosial:** Kita didesain untuk hidup bersama dan saling membantu demi kebaikan bersama (*Cosmopolitanism*).
 
-**Jadi, hidup selaras dengan alam berarti menggunakan nalar kita untuk memahami dan menerima hukum alam semesta.**
+**Jadi, hidup selaras dengan alam berarti menggunakan nalar kita untuk memahami dan menerima hukum alam semesta, serta bertindak demi kebaikan bersama sebagai makhluk sosial.**
 
 ## 3\. Analogi Anjing di Belakang Gerobak
 

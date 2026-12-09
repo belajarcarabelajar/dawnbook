@@ -31,7 +31,7 @@ Fenomena saat seluruh negeri seolah berhenti beraktivitas demi menyaksikan drama
 Selain drama sejarah yang berat, 1990-an juga melahirkan tren **"Urban Trendy Drama"**. Drama-drama ini fokus pada kehidupan anak muda di kota besar, karier, dan cinta segitiga yang rumit.
 
 - **Jealousy (1992)** dinilai sebagai pelopor *trendy drama*. Serial ini memotret gaya hidup kelas menengah baru di Seoul lewat busana modis dan musik pop yang ramah di telinga.
-- **Eyes of Dawn (1991):** Epik sejarah yang membentang dari masa penjajahan Jepang hingga Perang Korea. Riset mendalam di dalamnya menetapkan standar baru bagi melodrama kolosal.
+- **Eyes of Dawn (1991):** Sebagai pembanding dari jalur drama sejarah, serial ini adalah epik yang membentang dari masa penjajahan Jepang hingga Perang Korea. Riset mendalam di dalamnya menetapkan standar baru bagi melodrama kolosal.
 - **Star in My Heart (1997)** berhasil mengangkat popularitas Ahn Jae-wook sekaligus memicu penyebaran drama Korea di mancanegara, seperti Tiongkok, jauh sebelum istilah *Hallyu* populer pada dekade berikutnya.
 
 ### 4. Perubahan Teknis dan Estetika

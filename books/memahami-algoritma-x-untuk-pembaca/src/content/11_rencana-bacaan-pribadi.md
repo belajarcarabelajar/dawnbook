@@ -16,7 +16,7 @@ Aliran rekomendasi terus berlanjut, jadi menunggu feed kehabisan hal menarik tid
 2. Sumber utama sudah kamu periksa.
 3. Batas waktu yang kamu tetapkan sudah tercapai.
 
-Begitu salah satunya terpenuhi, tutup aplikasinya. Sisa post yang belum terbaca tidak hilang, hanya belum kamu butuhkan hari ini. Tulis tanda yang kamu pilih di baris batas sesi pada lembar rencana, supaya keputusan berhenti sudah dibuat sebelum godaan menggulir datang.
+Begitu salah satunya terpenuhi, tutup aplikasinya. Sisa post yang belum terbaca tidak hilang, hanya belum kamu butuhkan hari ini. Tulis kondisi berhenti dan batas waktumu di baris batas sesi pada lembar rencana, supaya keputusan berhenti sudah dibuat sebelum godaan menggulir datang.
 
 ### Sumber yang Menguji Pandanganmu
 

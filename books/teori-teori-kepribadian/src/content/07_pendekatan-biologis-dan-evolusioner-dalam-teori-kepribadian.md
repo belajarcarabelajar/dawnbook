@@ -25,7 +25,7 @@ Korteks prefrontal mengelola fungsi tingkat tinggi seperti kendali impuls, penga
 
 Bersama hipokampus dan hipotalamus, amigdala menyusun sistem limbik untuk mengarahkan emosi dan memori. Sementara itu, keinginan mengejar kenikmatan bergerak dari *reward circuit* yang mencakup *nucleus accumbens* serta *ventral tegmental area* (VTA). Area ini melepaskan dopamin setiap kali terjadi hal yang menggembirakan, dan siklus ini beroperasi jauh lebih intens pada individu dengan tingkat *extraversion* tinggi.
 
-Zat kimia otak ikut mewarnai keseharian. Sensitivitas dopamin yang berlebih merangsang tingkah impulsif dan gairah mengeksplorasi pengalaman baru. Serotonin bertugas menjaga keseimbangan suasana hati; defisit zat ini dikaitkan dengan kemurungan dan kecemasan kronis. Norepinefrin lebih terfokus pada pengerahan energi fisik dan level agresi ketika seseorang berada di bawah ancaman.
+Zat kimia otak ikut mewarnai keseharian. Perbedaan dalam sistem dopamin dikaitkan dengan tingkah impulsif dan gairah mengeksplorasi pengalaman baru. Serotonin bertugas menjaga keseimbangan suasana hati; defisit zat ini dikaitkan dengan kemurungan dan kecemasan kronis. Norepinefrin lebih terfokus pada pengerahan energi fisik dan level agresi ketika seseorang berada di bawah ancaman.
 
 **Teori Neurobiologis Kepribadian**
 Hans Eysenck lewat teori aktivasi kortikal berpendapat bahwa individu ekstravert pada dasarnya memiliki tingkat *arousal* otak yang rendah. Mereka lantas mengompensasinya dengan berburu stimulasi di luar. Orang-orang introvert, sebaliknya, sudah membawa tingkat *arousal* yang tinggi, membuat mereka memilih menarik diri dari keriuhan.

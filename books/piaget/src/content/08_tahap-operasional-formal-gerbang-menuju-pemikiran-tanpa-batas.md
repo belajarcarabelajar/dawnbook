@@ -82,7 +82,7 @@ Dalam dunia teknis, operasional formal sangat penting untuk *debugging* atau mer
 Seorang teknisi remaja memakai logika deduktif saat internet rumah mati:
 1. **Hipotesis 1:** Masalah ada di router. (Tesnya dengan melihat lampu indikator).
 2. **Hipotesis 2:** Masalah ada di kabel pusat ISP. (Tesnya dengan mengecek koneksi rumah tetangga).
-3. **Analisis:** Kalau router menyala hijau tapi internet tetap mati, masalahnya mungkin dari ISP.
+3. **Analisis:** Kalau router menyala hijau tapi internet tetap mati, cek koneksi tetangga untuk memastikan apakah masalahnya dari ISP atau dari perangkat di rumah.
 4. **Tindakan:** Kalau lampu router tidak menyala hijau, router perlu di-restart atau diganti. Kalau router hijau dan internet tetangga ikut mati, saatnya menghubungi ISP. Kalau router hijau dan internet tetangga lancar, yang perlu diperiksa adalah perangkat di rumah sendiri.
 
 Remaja operasional formal bisa menelusuri percabangan ini di kepala mereka sebelum mulai bertindak:
@@ -107,7 +107,7 @@ Uniknya, perkembangan cara berpikir ini juga memunculkan egosentrisme jenis baru
 
 ## Refleksi & Latihan
 
-*Coba ingat-ingat lagi saat kamu berumur 12-15 tahun.* Pernahkah kamu berdebat dengan orang tua karena menangkap ada lubang logika di aturan mereka? Keinginan memberontak saja tidak menjelaskan perdebatan itu. Kalau iya, itu bukti nyata otak kamu sedang bertransisi ke tahap Operasional Formal!
+*Coba ingat-ingat lagi saat kamu berumur 12-15 tahun.* Pernahkah kamu berdebat dengan orang tua karena menangkap ada lubang logika di aturan mereka? Kalau iya, itu bukti nyata otak kamu sedang bertransisi ke tahap Operasional Formal! Keinginan memberontak saja tidak menjelaskan perdebatan itu.
 
 **Latihan Cepat:** Coba pikirkan, *"Apa yang terjadi kalau semua mata uang di dunia tiba-tiba hilang besok pagi?"*
 

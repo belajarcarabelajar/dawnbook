@@ -52,7 +52,7 @@ Jadi, selain topiknya, amati juga siapa yang kamu baca berulang kali. Sebuah aku
 
 ### Yang Berubah di Repositori Baru
 
-Repositori xai-org/x-algorithm memakai pendekatan lain untuk mencari kandidat. Tahap retrieval bernama [Phoenix](https://github.com/xai-org/x-algorithm/blob/main/phoenix/README.md) mencari post dengan pencarian embedding dua menara (two-tower), dan kamu direpresentasikan oleh apa yang pernah kamu interaksikan, tanpa embedding khusus untuk ID pengguna. Dengan kata lain, sistem mengenalmu dari jejakmu tanpa perlu nomor anggotamu. SimClusters pun belum pensiun. Sejak Agustus 2026, ia masih dipakai sebagai sumber tambahan untuk post dari luar jaringan follow-mu.
+Repositori xai-org/x-algorithm memakai pendekatan lain untuk mencari kandidat. Tahap retrieval bernama [Phoenix](https://github.com/xai-org/x-algorithm/blob/main/phoenix/README.md) mencari post dengan pencarian embedding dua menara (two-tower), dan kamu direpresentasikan oleh apa yang pernah kamu interaksikan, tanpa embedding khusus untuk ID pengguna. Dengan kata lain, sistem mengenalmu dari jejakmu tanpa perlu nomor anggotamu. SimClusters pun belum pensiun. Per Agustus 2026, ia masih dipakai sebagai sumber tambahan untuk post dari luar jaringan follow-mu.
 
 ## Inti Pembahasan
 

@@ -14,7 +14,7 @@ Dengan data skala besar di Amerika Serikat, Luttmer menemukan pola yang konsiste
 
 Temuannya yang paling menggigit menyangkut besarnya efek. Kenaikan penghasilan tetangga sekitar 10 persen diperkirakan merugikan kesejahteraanmu kira-kira sebesar penurunan penghasilanmu sendiri dengan tingkat yang serupa. Uangmu tidak berkurang, tapi efeknya pada kepalamu sama buruknya dengan kalau uangmu benar-benar berkurang. Tetangga yang naik gaji ikut masuk ke dalam matematika kebahagiaanmu, tanpa pernah diminta.
 
-> Otak menilai angka seperti lidah menilai suhu air. Air 30 derajat terasa hangat saat kamar ber-AC, tapi terasa dingin saat kamu baru keluar dari bak mandi panas. Suhunya sama, rasanya beda. Gajimu bekerja dengan cara yang sama. Ia selalu dibaca bersama angka orang-orang di sekelilingmu.
+> Otak menilai angka seperti kulit menilai suhu air. Air 30 derajat terasa hangat saat kamar ber-AC, tapi terasa dingin saat kamu baru keluar dari bak mandi panas. Suhunya sama, rasanya beda. Gajimu bekerja dengan cara yang sama. Ia selalu dibaca bersama angka orang-orang di sekelilingmu.
 
 ### Mesin perbandingan bawaan otak
 

@@ -113,7 +113,7 @@ Gunakan format tabel *thought records* berikut untuk berlatih secara mandiri saa
 
 **Penerapan Restrukturisasi Kognitif:**
 
-1. **Analisis Probabilitas:** Menggunakan logika untuk menilai situasi. Jika total kejadian adalah $n$ dan kegagalan adalah $f$, maka probabilitas kegagalan tunggal menentukan kompetensi seseorang secara keseluruhan adalah:
+1. **Analisis Probabilitas:** Menggunakan logika untuk menilai situasi. Jika total kejadian adalah $n$ dan kegagalan adalah $f$, maka rasio kegagalan terhadap total kejadian adalah:
 
 $$
 \lim_{n \to \infty} \frac{f}{n} \approx 0

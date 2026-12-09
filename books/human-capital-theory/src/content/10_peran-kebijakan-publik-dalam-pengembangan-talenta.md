@@ -101,7 +101,7 @@ $$
 $$
 </div>
 
-Kebijakan dinilai efisien bila nilai SROI lebih besar dari 1, artinya peningkatan pendapatan melebihi investasi publik. Bila nilainya 1 atau kurang, nilai tambah ekonomi belum menutupi biaya dan kebijakan perlu dievaluasi. Sebagai ilustrasi dampak ekonomi pada satu peserta, berikut perhitungan dengan angka rekaan:
+Kebijakan dinilai efisien bila nilai SROI lebih besar dari 1, artinya peningkatan pendapatan melebihi investasi publik. Bila nilainya 1 atau kurang, nilai tambah ekonomi belum melebihi biaya dan kebijakan perlu dievaluasi. Sebagai ilustrasi dampak ekonomi pada satu peserta, berikut perhitungan dengan angka rekaan:
 
 | Komponen | Perhitungan | Hasil |
 | :--- | :--- | :--- |
@@ -136,4 +136,4 @@ Pilihan terbaik bergantung pada struktur ekonomi nasional, tingkat kesenjangan k
 
 - **Alasan Intervensi:** Kebijakan publik diperlukan karena adanya kegagalan pasar bebas, yaitu **Eksternalitas Positif**, **Kendala Pasar Kredit**, dan **Asimetri Informasi**.
 - **Pilihan Instrumen:** Pemerintah mengombinasikan **Direct Provision** (sekolah publik), **Subsidi & Beasiswa** (BOS, LPDP), serta **Insentif Pajak & Voucher** (Super Tax Deduction, Kartu Prakerja).
-- **Indikator Keberhasilan:** Efektivitas kebijakan publik terlihat dari besarnya dana yang tersalurkan, dan lebih jauh lagi dari besarnya **Social Return on Investment (SROI)** dan penurunan tingkat ketidakcocokan keahlian (*skill mismatch*) di pasar kerja.
+- **Indikator Keberhasilan:** Efektivitas kebijakan publik terlihat dari besarnya **Social Return on Investment (SROI)** dan penurunan tingkat ketidakcocokan keahlian (*skill mismatch*) di pasar kerja.

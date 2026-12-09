@@ -117,7 +117,7 @@ Prinsip nukleasi heterogen dimanfaatkan secara langsung dalam teknologi pembenih
 | **Medium Pertumbuhan** | Molekul air murni tanpa partikel lain | Permukaan aerosol atau $\text{CCN}$ |
 | **Tingkat Kemudahan** | Sangat sulit | Sangat mudah |
 | **Tingkat Lewat Jenuh ($\text{RH}$)** | Sangat tinggi ($>400\text{\%}$) | Sangat rendah ($\text{RH} \approx 101\text{\%}$) |
-| **Lokasi Kejadian** | Kondisi laboratorium / atmosfer atas | Awan di seluruh wilayah Bumi |
+| **Lokasi Kejadian** | Hampir hanya kondisi laboratorium | Awan di seluruh wilayah Bumi |
 | **Peran Tegangan Permukaan** | Penghambat utama yang dominan | Diminimalkan oleh ukuran partikel inti |
 
 ### Tahap Awal Terbentuknya Tetesan Awan

@@ -51,7 +51,7 @@ src/
     └── hash.rs
 ```
 
-Apakah modul kamu disusun berdasarkan fitur (misalnya semua tentang 'User' berada di satu folder) atau berdasarkan tipe (seperti semua 'Structs' dikelompokkan di satu folder)? Untuk proyek besar, pengelompokan berbasis fitur biasanya jauh lebih mudah dikelola.
+Apakah modul kamu disusun berdasarkan fitur (misalnya semua tentang 'User' berada di satu folder) atau berdasarkan tipe (seperti semua 'Structs' dikelompokkan di satu folder)? Contoh di atas masih memakai pengelompokan berbasis lapisan, tetapi untuk proyek besar, pengelompokan berbasis fitur biasanya jauh lebih mudah dikelola.
 
 ## 3. Prinsip "Small Files, Clear Responsibility"
 

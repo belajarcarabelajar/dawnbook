@@ -6,7 +6,7 @@ Dalam manajemen kelas proaktif, **Monitoring dan Refleksi** adalah instrumen nav
 
 ## 1. Memahami "Iklim Kelas"
 
-Iklim kelas adalah kualitas sosial, emosional, dan fisik dari kehidupan di dalam kelas. Ukurannya adalah apakah siswa merasa aman, dihargai, dan tertantang untuk belajar, di samping apakah mereka "tenang".
+Iklim kelas adalah kualitas sosial, emosional, dan fisik dari kehidupan di dalam kelas. Ukurannya adalah apakah siswa merasa aman, dihargai, dan tertantang untuk belajar, tidak berhenti pada apakah mereka "tenang".
 
 > **Wawasan:** Iklim kelas yang positif bersifat "menular". Ketika sistem monitoring menunjukkan adanya retakan kecil dalam iklim tersebut, intervensi dini dapat mencegah "badai" perilaku di masa depan.
 
@@ -21,7 +21,7 @@ Kamu dapat menggunakan skala 1-5 ($1 = \text{Sangat Jarang}$, $5 = \text{Sangat 
 1. **Rasio Interaksi Positif:** Apakah saya memberikan setidaknya 4 pujian untuk setiap 1 koreksi perilaku?
 2. **Kepatuhan Prosedur:** Apakah saya memulai dan mengakhiri pelajaran tepat waktu sesuai rutinitas yang disepakati?
 3. **Withitness (Kewaspadaan):** Seberapa sering saya menyadari gangguan kecil sebelum menjadi besar?
-4. **Respons Emosional:** Apakah saya tetap tenang saat menghadapi tantangan perilaku hari ini?
+4. **Respons Emosional:** Apakah saya tetap tenang saat menghadapi tantangan perilaku minggu ini?
 
 **Tabel Sederhana Refleksi Mingguan:**
 

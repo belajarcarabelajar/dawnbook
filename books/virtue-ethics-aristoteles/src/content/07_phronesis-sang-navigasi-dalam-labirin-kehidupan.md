@@ -72,7 +72,7 @@ Mari lihat bagaimana konsep ini diterapkan di dunia nyata. Bayangkan seorang man
 
 Jika bertindak tanpa *Phronesis*, manajer itu akan langsung menerbitkan SP layaknya mesin birokrasi kaku. Namun dengan *Phronesis*, ia mengukur tujuan jangka panjang, yaitu mempertahankan talenta yang sudah terbukti kualitasnya dan membangun loyalitas tim. Sang manajer mungkin akan memilih memberikan cuti pendek atau akses konseling, sembari tetap menyepakati target pemulihan di bulan berikutnya. Langkah ini menyeimbangkan keadilan bagi jalannya perusahaan dengan belas kasih terhadap individu.
 
-Contoh lain bisa kita temukan di ranah pengembangan produk. Seorang *engineer* menemukan celah keamanan minor pada perangkat lunak bernilai jutaan dolar yang dijadwalkan rilis keesokan harinya. Tanpa *Phronesis*, ia mungkin akan tutup mata karena menganggapnya sepele, atau sebaliknya, panik dan meminta pembatalan sepihak tanpa rencana mitigasi.
+Contoh lain bisa kita temukan di ranah pengembangan produk. Seorang *engineer* menemukan celah keamanan yang tampak minor pada perangkat lunak bernilai jutaan dolar yang dijadwalkan rilis keesokan harinya. Tanpa *Phronesis*, ia mungkin akan tutup mata karena menganggapnya sepele, atau sebaliknya, panik dan meminta pembatalan sepihak tanpa rencana mitigasi.
 
 Sebaliknya, *engineer* yang mempraktikkan *Phronesis* akan menelaah risiko secara teknis maupun etis. Ia menimbang-nimbang apakah celah ini dapat membahayakan data pengguna secara fatal. Jika jawabannya ya, ia akan tegas meminta penundaan rilis. Namun jika risikonya minimal dan terisolasi, ia mungkin menyetujui peluncuran sambil menyiapkan *patch* keamanan susulan, didampingi komunikasi yang transparan ke para pemangku kepentingan.
 

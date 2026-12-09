@@ -47,7 +47,7 @@ Keterangan parameter:
 Efisiensi jelajah pesawat udara berbanding lurus dengan rasio gaya angkat terhadap gaya hambat (*Lift-to-Drag Ratio*, $L/D$). Semakin tinggi nilai $L/D$, semakin kecil gaya dorong (*thrust*) yang diperlukan mesin untuk mempertahankan terbang jelajah.
 
 1. **Peredaman Intensitas Vortex:** Pada sayap yang memiliki bentang panjang dan ramping ($\text{AR}$ tinggi), ujung sayap terletak semakin jauh dari garis tengah badan pesawat, sehingga proporsi luas permukaan sayap yang terpapar gangguan *downwash* menjadi jauh lebih kecil dibandingkan luas sayap total.
-2. **Dominasi pada Fase Jelajah:** Pada fase terbang jelajah (*cruise*), *induced drag* menyumbang sekitar $30\text{\%}$ hingga $40\text{\%}$ dari total gaya hambat aerodinamika pesawat. Peningkatan $\text{AR}$ secara langsung memangkas porsi hambatan ini.
+2. **Kontribusi Signifikan pada Fase Jelajah:** Pada fase terbang jelajah (*cruise*), *induced drag* menyumbang sekitar $30\text{\%}$ hingga $40\text{\%}$ dari total gaya hambat aerodinamika pesawat. Peningkatan $\text{AR}$ secara langsung memangkas porsi hambatan ini.
 3. **Penurunan Konsumsi Bahan Bakar Spesifik:** Berkurangnya total gaya hambat memungkinkan mesin beroperasi pada tingkat dorongan lebih rendah, menurunkan konsumsi bahan bakar secara berkelanjutan.
 
 *Sebagai gambaran, peningkatan efisiensi aerodinamika sebesar $1\text{\%}$ melalui optimasi $\text{AR}$ berpotensi menghemat jutaan liter bahan bakar per tahun untuk operasional maskapai penerbangan komersial.*

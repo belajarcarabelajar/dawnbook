@@ -113,4 +113,4 @@ Dalam dunia rekayasa perangkat lunak, *Controlling* sering dilakukan melalui das
 - **Pengukuran:** Menggunakan alat pemantau seperti Prometheus atau Grafana untuk melacak status server.
 - **Perbandingan:** Sistem pemantau mengirimkan notifikasi peringatan (Alert) jika uptime turun di bawah standar, lalu mencatat kejadian itu sebagai insiden. Selama uptime masih memenuhi standar, sistem cukup terus memantau.
 
-**Penting:** Ingatlah bahwa tujuan akhir dari pengawasan adalah belajar. Hasil dari tahap perbandingan ini akan menjadi masukan (feedback) berharga untuk siklus manajemen berikutnya. Jika target tidak tercapai, apakah standarnya yang terlalu tinggi? Ataukah pelaksanaannya yang perlu diperbaiki?
+**Penting:** Ingatlah bahwa pengawasan juga bertujuan untuk belajar. Hasil dari tahap perbandingan ini akan menjadi masukan (feedback) berharga untuk siklus manajemen berikutnya. Jika target tidak tercapai, apakah standarnya yang terlalu tinggi? Ataukah pelaksanaannya yang perlu diperbaiki?

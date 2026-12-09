@@ -135,7 +135,7 @@ Seorang relawan bertugas di tenda pengungsian darurat beberapa jam pascakebakara
 | **Kehadiran dan Sikap** | Menjadi pendengar aktif yang sabar, hadir secara utuh, dan menjaga kontak mata wajar. | Memotong pembicaraan, memeriksa ponsel saat penyintas bicara, atau tampak tergesa-gesa. |
 | **Kepastian Informasi** | Menyampaikan fakta yang sudah terverifikasi secara jujur dan transparan. | Memberikan janji palsu yang tidak realistis (misalnya: *"Semua pasti akan baik-baik saja besok"*). |
 | **Penghormatan Narasi** | Membiarkan penyintas bercerita sesuai kesiapan emosionalnya masing-masing. | Memaksa penyintas menceritakan ulang detik-detik trauma secara mendalam dan kronologis. |
-| **Validasi Emosi** | Memvalidasi bahwa tangisan, kemarahan, dan ketakutan adalah respons yang wajar. | Menghakimi atau menggurui (misalnya: *"Ibu seharusnya bersyukur kios tetangga ludes semua"*). |
+| **Validasi Emosi** | Memvalidasi bahwa tangisan, kemarahan, dan ketakutan adalah respons yang wajar. | Menghakimi atau menggurui (misalnya: *"Ibu seharusnya bersyukur masih selamat, kios tetangga juga ludes semua"*). |
 | **Kemandirian** | Mengajak penyintas mengambil keputusan kecil secara mandiri (misalnya memilih jenis makanan). | Mengambil alih seluruh keputusan hidup penyintas sehingga memicu perasaan tidak berdaya. |
 
 ---

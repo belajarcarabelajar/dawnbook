@@ -87,7 +87,7 @@ Praktikkan teknik ini saat merasa cemas atau tertekan untuk mengaktifkan sistem 
 
 Di masa krisis kesehatan global, sebuah rumah sakit merintis program **"Positivity Portals"**. Mereka meluncurkan platform digital khusus agar tenaga medis dapat membagikan momen keberhasilan kecil atau pesan apresiasi dari para pasien yang sembuh.
 
-**Dampaknya:** Meskipun beban kerja fisik sangat berat, tingkat kejenuhan kerja (*burnout*) menurun drastis. Langkah ini membuktikan bahwa meskipun situasi luar tidak bisa diubah seketika, penguatan *internal resources* atau sumber daya batin tim lewat emosi positif dan pemaknaan kerja (*Meaning*) mampu menjaga ketahanan mental mereka.
+**Dampaknya:** Meskipun beban kerja fisik sangat berat, tingkat kejenuhan kerja (*burnout*) menurun drastis. Langkah ini menunjukkan bahwa meskipun situasi luar tidak bisa diubah seketika, penguatan *internal resources* atau sumber daya batin tim lewat emosi positif dan pemaknaan kerja (*Meaning*) mampu menjaga ketahanan mental mereka.
 
 ## Kebahagiaan sebagai Keterampilan
 

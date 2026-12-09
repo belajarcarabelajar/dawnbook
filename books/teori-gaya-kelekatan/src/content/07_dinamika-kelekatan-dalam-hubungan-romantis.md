@@ -46,7 +46,7 @@ $$
 $$
 </div>
 
-Jika nilai ketakutan salah satu pihak meningkat, intensitas pengejaran pihak lain biasanya akan meningkat untuk menyeimbangkannya.
+Jika kebutuhan kedekatan satu pihak atau ketakutan pihak lain meningkat, konflik biasanya akan ikut membesar.
 
 ## 3. Kisah Sinta dan Budi
 

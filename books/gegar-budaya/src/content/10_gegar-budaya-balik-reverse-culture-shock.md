@@ -28,7 +28,7 @@ Keterangan:
 - $D_{r}$: Derajat Gegar Budaya Balik (*Difficulty of Re-entry*)
 - $I$: Intensitas integrasi dengan budaya asing.
 - $\Delta C$: Perbedaan budaya antara negara asal dan negara tujuan.
-- $t$: Durasi waktu tinggal di luar negeri.
+- $t$: Waktu selama tinggal di luar negeri, dari $t\_0$ (saat tiba) hingga $t\_1$ (saat pulang).
 
 ## Model Kurva-W
 

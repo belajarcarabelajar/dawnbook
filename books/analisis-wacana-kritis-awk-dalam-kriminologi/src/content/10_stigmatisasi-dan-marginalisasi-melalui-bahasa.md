@@ -96,7 +96,7 @@ Seorang petugas probasi yang menggunakan bahasa inklusif ("Mari kita susun renca
 Untuk memahami dampak stigmatisasi ini, langkah-langkah berikut dapat diterapkan:
 
 1. **Cari Berita:** Ambil satu berita kriminal dari media massa atau media online hari ini.
-2. **Identifikasi Kata Sifat:** Tandai semua kata sifat yang digunakan untuk mendeskripsikan pelaku (misalnya "sadis", "bejat", "pengangguran").
+2. **Identifikasi Kata Sifat:** Tandai semua kata sifat dan label yang digunakan untuk mendeskripsikan pelaku (misalnya "sadis", "bejat", "pengangguran").
 3. **Uji Empati:** Jika kata-kata tersebut diganti dengan terminologi medis atau sosiologis yang netral, amati bagaimana persepsi terhadap pelaku tersebut berubah.
 4. **Analisis Kritis:** Evaluasi penggunaan kata "oknum" untuk aparat dibandingkan "penjahat" untuk warga sipil guna melihat apakah terdapat standar ganda dalam penegakan hukum dan representasi media.
 

@@ -31,7 +31,7 @@ Aturan ketat di stasiun TV konvensional sering kali menyensor gambar tajam seper
 
 Dengan masuknya modal asing, anggaran produksi K-Drama melonjak ke angka yang sebelumnya hanya mungkin ditemukan di film layar lebar.
 
-**Persamaan Kesuksesan Produksi OTT:** Dalam dunia ekonomi konten, kita bisa melihat formulanya sebagai berikut:
+**Persamaan Kualitas Sinematik OTT:** Sebagai ilustrasi konseptual saja, kita bisa melihat formulanya sebagai berikut:
 
 <div>
 $$

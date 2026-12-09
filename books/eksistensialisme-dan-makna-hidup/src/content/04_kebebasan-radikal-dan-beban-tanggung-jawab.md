@@ -72,7 +72,7 @@ Memahami kebebasan radikal bisa membantu seseorang keluar dari mentalitas korban
 
 Untuk membantumu mengingat, berikut adalah poin-poin kunci dari kebebasan radikal:
 
-- **Kebebasan adalah Esensi Diri:** Kamu adalah kebebasan itu sendiri.
+- **Kebebasan adalah Kondisi Dasar Manusia:** Kamu adalah kebebasan itu sendiri.
 - **Ketiadaan Determinisme:** Takdir, faktor biologis, atau pengaruh lingkungan tidak bisa sepenuhnya mendikte pilihanmu.
 - **Konsekuensi Moral:** Setiap pilihan individu memproyeksikan nilai yang dianggap berharga bagi seluruh umat manusia.
 - **Angst (Kecemasan):** Kecemasan eksistensial ini muncul saat menyadari sepenuhnya bahwa masa depan berada di tanganmu sendiri.

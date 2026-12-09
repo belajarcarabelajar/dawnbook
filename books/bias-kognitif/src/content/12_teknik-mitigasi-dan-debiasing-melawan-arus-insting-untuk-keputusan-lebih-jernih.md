@@ -45,7 +45,7 @@ Terkadang, kemauan saja tidak cukup. Kita butuh "pagar" dalam sistem kerja kita.
 
 ### A. Penggunaan Checklist (Daftar Periksa)
 
-Dalam dunia medis dan penerbangan, checklist berfungsi sebagai alat pengingat sekaligus alat mitigasi bias. Checklist memaksa kita melewati langkah-langkah yang mungkin ingin dilewati oleh System 1 yang terburu-buru.
+Dalam dunia medis dan penerbangan, checklist berfungsi sebagai alat pengingat sekaligus alat mitigasi bias. Checklist memaksa kita menjalani langkah-langkah yang mungkin ingin dilompati oleh System 1 yang terburu-buru.
 
 ### B. Red Teaming (Tim Merah)
 

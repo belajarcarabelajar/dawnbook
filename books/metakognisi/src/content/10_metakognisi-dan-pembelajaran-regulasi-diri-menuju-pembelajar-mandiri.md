@@ -6,7 +6,7 @@ Proses belajar ibarat perjalanan panjang, dan kemampuanmu mengendalikan arahnya 
 
 Melalui pembelajaran regulasi diri, seseorang secara aktif menetapkan target belajarnya sendiri. Mereka kemudian memantau serta mengatur cara berpikir, tingkat motivasi, dan perilaku yang disesuaikan dengan kondisi lingkungan sekitarnya. Orang yang mampu meregulasi dirinya pada dasarnya sedang membangun sistem belajarnya sendiri secara mandiri.
 
-Karena itu, pembelajaran regulasi diri pada dasarnya adalah pola pikir untuk menghadapi berbagai macam tantangan intelektual.
+Selain itu, pembelajaran regulasi diri juga bisa dipandang sebagai pola pikir untuk menghadapi berbagai macam tantangan intelektual.
 
 ## Metakognisi Mendasari Regulasi Diri
 

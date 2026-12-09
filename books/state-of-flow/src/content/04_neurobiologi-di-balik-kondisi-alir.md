@@ -28,7 +28,7 @@ Dampaknya ada tiga.
 
 ## 2\. Lima Neurotransmiter Utama
 
-Menurut Steven Kotler, seorang pakar flow, kondisi flow ditandai oleh pelepasan lima bahan kimia "pembangkit gairah" secara bersamaan. Ia menyebutnya sebagai **The Performance Cocktail**.
+Menurut Steven Kotler, seorang pakar flow, kondisi flow ditandai oleh pelepasan lima bahan kimia "pembangkit gairah". Ia menyebutnya sebagai **The Performance Cocktail**.
 
 | Neurotransmiter | Peran dalam Flow | Efek yang Dirasakan |
 | --- | --- | --- |

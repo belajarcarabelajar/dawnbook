@@ -82,7 +82,7 @@ Siapkan beberapa alternatif pengisi waktu:
 
 ## Contoh Kasus "Andi"
 
-Andi, seorang desainer grafis, mengeluh energi kreatifnya ludes karena terlalu lama *scrolling* di Pinterest dan Twitter. 
+Andi, seorang desainer grafis, mengeluh energi kreatifnya ludes karena terlalu lama *scrolling* di Instagram dan Twitter. 
 
 Awalnya ia membuat aturan ketat dengan menghapus Twitter, Instagram, dan Netflix. Ia hanya menyisakan Slack untuk kantor dan WhatsApp khusus keluarga. Memasuki minggu pertama puasanya, ia merasa tertinggal tren desain terkini. Namun di minggu ketiga, kebiasaan lamanya menggambar di buku sketsa justru muncul kembali. 
 

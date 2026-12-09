@@ -38,9 +38,9 @@ Tabel strategi di bawah ini memudahkan pengambilan keputusan:
 Sebagai contoh, jika seseorang menjadi manajer pemasaran produk garam dapur, menyarankan diskon besar-besaran untuk meningkatkan total pendapatan bukanlah langkah yang tepat, karena konsumen tidak akan memasak lebih asin hanya karena harga garam turun.
 ### 4. Kurva Total Revenue
 Jika kita memplot hubungan ini dalam sebuah grafik, kurva Total Revenue biasanya berbentuk seperti huruf "U" terbalik (parabola).
-1. **Bagian Atas (Elastis):** Saat harga masih tinggi, permintaan berada di wilayah elastis. Menurunkan harga akan meningkatkan $\text{TR}$.
+1. **Harga Tinggi (Elastis):** Saat harga masih tinggi, permintaan berada di wilayah elastis. Menurunkan harga akan meningkatkan $\text{TR}$.
 2. **Titik Puncak (Elastis Uniter):** Total Revenue mencapai titik **maksimum** tepat ketika elastisitas permintaan sama dengan satu ($E_d = 1$).
-3. **Bagian Bawah (Inelastis):** Setelah melewati titik puncak, jika harga terus diturunkan, permintaan masuk ke wilayah inelastis. Menurunkan harga lebih lanjut justru akan mengurangi $\text{TR}$.
+3. **Harga Rendah (Inelastis):** Setelah melewati titik puncak, jika harga terus diturunkan, permintaan masuk ke wilayah inelastis. Menurunkan harga lebih lanjut justru akan mengurangi $\text{TR}$.
 
    $$
    \text{Pendapatan Maksimum terjadi ketika } \frac{d(\text{TR})}{dQ} = 0 \text{ atau } E_d = 1

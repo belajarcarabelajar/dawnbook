@@ -71,7 +71,7 @@ Bandingkan dampak psikologis dan sosial dari dua rumusan pengumuman internal per
   Diksi *memecat* dan *pembantu* memicu stigma negatif serta menurunkan moral kerja.
 * **Pendekatan Santun (Eufemistis):**  
   *"Perusahaan melakukan penyesuaian alokasi terhadap staf pendukung operasional gudang."*  
-  Diksi *penyesuaian alokasi* dan *staf pendukung* menyampaikan informasi manajerial secara objektif tanpa merendahkan martabat personel terkait.
+  Diksi *penyesuaian alokasi* dan *staf pendukung* menyampaikan informasi manajerial secara lebih halus tanpa merendahkan martabat personel terkait.
 
 #### Model Relasi Faktor dalam Pergeseran Makna
 

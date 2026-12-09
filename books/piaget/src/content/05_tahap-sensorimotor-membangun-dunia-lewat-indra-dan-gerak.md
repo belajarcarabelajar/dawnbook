@@ -6,7 +6,7 @@ Pada tahap **Sensorimotor**, bayi memahami dunia lewat koordinasi pengalaman sen
 
 ## 1\. Belajar Melalui Aksi
 
-Istilah "Sensorimotor" berasal dari kata **Sensori** (indra) dan **Motorik** (gerakan). Di dua tahun pertama kehidupan, kecerdasan anak murni berbentuk tindakan praktis.
+Istilah "Sensorimotor" berasal dari kata **Sensori** (indra) dan **Motorik** (gerakan). Di dua tahun pertama kehidupan, kecerdasan anak terutama berbentuk tindakan praktis, sampai simbol mental mulai muncul di akhir tahap ini.
 
 > **Insight:** Bagi bayi, "memahami" bola berarti tahu benda itu bisa digenggam, diputar, dan membal kalau dijatuhkan. Kata "bola" belum ikut di dalamnya.
 

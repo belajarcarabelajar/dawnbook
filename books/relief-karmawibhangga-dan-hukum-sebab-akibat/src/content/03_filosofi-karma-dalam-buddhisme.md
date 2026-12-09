@@ -68,7 +68,7 @@ Salah satu alasan mengapa banyak orang meragukan hukum karma adalah karena hasil
 2. **Upapajja-vedaniya Kamma:** Matang pada kehidupan berikutnya segera setelah meninggal.
 3. **Aparapariya-vedaniya Kamma:** Matang di kehidupan-kehidupan yang jauh di masa depan ketika kondisinya memungkinkan.
 
-Hal ini dapat menjelaskan mengapa pada relief Karmawibhangga, satu panel sering kali dibagi menjadi dua bagian. **Sisi kiri** menunjukkan perbuatan manusia, sedangkan **sisi kanan** menunjukkan hasil yang mereka terima (baik di dunia ini maupun di alam lain).
+Hal ini sejalan dengan cara relief Karmawibhangga bercerita, yaitu satu panel sering kali dibagi menjadi dua bagian. **Sisi kiri** menunjukkan perbuatan manusia, sedangkan **sisi kanan** menunjukkan hasil yang mereka terima (baik di dunia ini maupun di alam lain).
 
 ## 5. Hubungan Karma dengan Samsara
 

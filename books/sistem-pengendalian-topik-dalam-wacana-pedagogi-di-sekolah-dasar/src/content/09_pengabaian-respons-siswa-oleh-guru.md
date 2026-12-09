@@ -43,7 +43,7 @@ Untuk memahami bagaimana pengabaian respons berlangsung secara nyata di ruang ke
 
 Jika kamu memperhatikan deretan gerakan di atas, khususnya pada gerakan [151], [153], dan [160], terlihat jelas bagaimana guru bertindak sebagai pengendali topik yang dominan. Jawaban siswa pada gerakan [150] ("Di sawaaah") tidak mendapatkan penegasan apakah ubi kayu memang ditanam di sawah atau di ladang. Guru langsung meloncat menanyakan hal lain pada gerakan [151].
 
-Demikian pula ketika siswa menjawab "Setengah meter" pada gerakan [161], interaksi berlanjut sekadar untuk menuntaskan daftar pertanyaan yang ada di pikiran guru. Tidak ada diskusi tentang mengapa jarak setengah meter itu penting.
+Demikian pula jawaban "Setengah meter" pada gerakan [161] hanya menjadi jawaban singkat atas pertanyaan teknis guru, seolah sekadar untuk menuntaskan daftar pertanyaan yang ada di pikiran guru. Dalam kutipan ini, tidak ada diskusi tentang mengapa jarak setengah meter itu penting.
 
 ---
 

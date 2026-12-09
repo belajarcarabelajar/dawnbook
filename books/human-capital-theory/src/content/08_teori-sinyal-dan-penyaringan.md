@@ -65,7 +65,7 @@ Perusahaan papan atas seperti McKinsey & Company atau Boston Consulting Group (B
 
 Lowongan pekerjaan untuk posisi administrasi dasar yang mensyaratkan gelar Sarjana (S1) merupakan bentuk **Credential Inflation**. Ketika semakin banyak populasi memiliki gelar S1, nilai sinyal dari gelar tersebut menurun. Akibatnya, individu terdorong mengambil gelar Magister (S2) agar tetap menonjol di tengah persaingan pasar kerja, di samping mencari ilmu baru.
 
-> **Dampak Sosial:** Jika pendidikan hanya berfungsi sebagai sinyal tanpa meningkatkan produktivitas riil, subsidi publik yang besar untuk pendidikan tinggi dapat memicu inefisiensi alokasi sumber daya secara sosial (*credential treadmill*).
+> **Dampak Sosial:** Jika pendidikan hanya berfungsi sebagai sinyal tanpa meningkatkan produktivitas riil, subsidi publik yang besar untuk pendidikan tinggi dapat memicu inefisiensi alokasi sumber daya secara sosial, karena individu terus berlomba mengejar gelar yang lebih tinggi (*credential treadmill*).
 
 ### 7. Peran Pendidikan dalam Modal Manusia vs. Sinyal dan Penyaringan
 

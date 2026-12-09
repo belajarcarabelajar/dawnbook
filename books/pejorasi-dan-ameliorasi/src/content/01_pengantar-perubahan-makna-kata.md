@@ -46,7 +46,7 @@ Transformasi makna kosakata dipicu oleh interaksi berbagai faktor:
 
 1. **Perubahan Norma Sosial dan Budaya:** Pergeseran pandangan kolektif dapat mengubah kata yang mulanya biasa menjadi tabu, atau sebaliknya menjadikan istilah tertentu lebih dihargai.
 2. **Kebutuhan Eufemisme dan Penghalusan Bahasa:** Dorongan untuk menghindari ungkapan yang dinilai vulgar, menyakitkan, atau tabu melahirkan kosakata pengganti yang lebih santun.
-3. **Perkembangan Ilmu Pengetahuan dan Teknologi:** Kehadiran inovasi baru menuntut penamaan baru, sering kali dengan meminjam kata lama lalu memperluas cakupan maknanya (seperti penggunaan kata "tetikus" untuk peranti penunjuk komputer).
+3. **Perkembangan Ilmu Pengetahuan dan Teknologi:** Kehadiran inovasi baru menuntut penamaan baru, sering kali dengan meminjam kata lama atau membentuk istilah baru (seperti penggunaan kata "tetikus" untuk peranti penunjuk komputer).
 4. **Kontak Bahasa dan Serapan Budaya:** Persentuhan dengan bahasa daerah maupun bahasa asing memperkaya variasi asosiasi dan mengubah persepsi penutur terhadap kata tertentu.
 
 ### Dinamika Historis dalam Bahasa Indonesia

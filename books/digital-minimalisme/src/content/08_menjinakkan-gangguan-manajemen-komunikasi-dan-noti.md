@@ -56,7 +56,7 @@ Mari kita amati kasus Andi, seorang desainer grafis. Pekerjaannya sering tertund
 
 Andi mengatasi masalah tersebut dengan membisukan grup kerjanya dan hanya memeriksanya secara manual tiap dua jam. Ia menambahkan status profil yang menyebutkan jam aktif membalas pesan, sambil menyarankan panggilan telepon untuk urusan mendesak. Saat jam kerja intensif, ponsel ia sembunyikan di dalam laci.
 
-Pendekatan ini menunjukkan bahwa sebagian besar notifikasi yang terasa mendesak sebenarnya bisa ditunda, dan Andi berhasil menuntaskan karyanya jauh lebih cepat.
+Kasus ini menggambarkan bahwa banyak notifikasi yang terasa mendesak sebenarnya bisa ditunda, dan Andi berhasil menuntaskan karyanya jauh lebih cepat.
 
 ### 6\. Menyaring Notifikasi Secara Otomatis
 

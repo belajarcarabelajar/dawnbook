@@ -61,7 +61,7 @@ Cobalah rasakan perbedaan suhu udara yang terasa sejuk saat masuk melalui hidung
 Bayangkan pikiranmu adalah sebuah komputer yang memiliki terlalu banyak aplikasi terbuka secara bersamaan, menyebabkan sistem menjadi panas dan lambat (*lag*).
 
 - **Menarik napas (4):** Proses mengidentifikasi aplikasi yang tidak perlu.
-- **Menahan napas (7):** Momen ketika kamu menekan tombol *Shut Down*.
+- **Menahan napas (7):** Momen ketika kamu menutup aplikasi-aplikasi yang tidak perlu.
 - **Mengembuskan napas (8):** Proses membersihkan memori dan mendinginkan mesin.
 
 Setelah melakukan teknik ini, tubuh dan pikiranmu kembali bekerja dengan lebih segar, seperti komputer yang beban prosesornya sudah berkurang.

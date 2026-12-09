@@ -35,7 +35,7 @@ Seorang balita memiliki skema tentang "burung" sebagai "sesuatu yang kecil, puny
 
 #### Memahat Patung
 
-Jika asimilasi seperti mengisi air ke dalam gelas, maka akomodasi seperti memahat ulang tanah liat. Jika tanah liat yang kamu bentuk sebagai "kucing" ternyata terlalu besar dan punya belalai, kamu harus merombak bentuknya untuk menciptakan kategori baru bernama "gajah".
+Jika asimilasi seperti mengisi air ke dalam gelas, maka akomodasi seperti memahat ulang tanah liat. Jika hewan yang kamu tiru dengan tanah liat sebagai "kucing" ternyata terlalu besar dan punya belalai, kamu harus merombak bentuknya untuk menciptakan kategori baru bernama "gajah".
 
 #### Burung Unta di Kebun Binatang
 

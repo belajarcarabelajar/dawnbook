@@ -37,7 +37,7 @@ Jika kita kembali ke analogi orkestra, maka **Phronesis** (Kebijaksanaan Praktis
 
 Seseorang yang memiliki integritas tinggi selalu melibatkan *Phronesis* untuk menjaga keseimbangan antarkebajikan. Integritas memastikan tidak ada kebocoran moral di satu sisi saat kita mencoba menjadi baik di sisi yang lain.
 
-Karena itu, sebuah tindakan baru layak disebut berintegritas bila kebijaksanaan, keberanian, dan keadilan sama-sama terpenuhi dan saling menguatkan pada saat yang sama. Bila satu saja absen, tindakan itu menjadi tidak seimbang.
+Karena itu, sebuah tindakan layak disebut berintegritas bila kebijaksanaan menimbang kebajikan-kebajikan yang relevan dengan situasi sehingga semuanya saling menguatkan. Bila satu kebajikan dikorbankan demi yang lain, tindakan itu menjadi tidak seimbang.
 
 > "Seseorang yang memiliki integritas tidak memiliki 'wajah' yang berbeda-beda untuk situasi yang berbeda. Mereka adalah pribadi yang sama di ruang rapat, di meja makan keluarga, maupun saat sendirian."
 

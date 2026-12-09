@@ -93,4 +93,4 @@ Untuk merasakan konsep ini secara praktis, cobalah latihan berikut:
 2. **Ubah Sudut Pandang:** Tanyakan pada diri sendiri, "Kualitas karakter apa yang bisa kukembangkan melalui situasi ini?" atau "Siapa yang bisa kubantu dengan pengalaman yang kudapatkan dari kesulitan ini?"
 3. **Aksi Bermakna:** Lakukan satu tindakan kecil hari ini demi orang lain atau suatu nilai yang kamu yakini, di luar kepentingan dirimu sendiri.
 
-> **Insight Penutup:** Hilangnya makna dan tujuan lebih sering membuat hidup benar-benar tidak tertahankan daripada keadaan yang keras. Logoterapi mengingatkan bahwa manusia tidak perlu pasif di hadapan nasib. Kita sendiri yang menentukan bagaimana kisah kita berakhir.
+> **Insight Penutup:** Hilangnya makna dan tujuan lebih sering membuat hidup benar-benar tidak tertahankan daripada keadaan yang keras. Logoterapi mengingatkan bahwa manusia tidak perlu pasif di hadapan nasib. Kita sendiri yang menentukan sikap kita terhadap apa pun yang terjadi dalam kisah hidup kita.

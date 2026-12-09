@@ -38,7 +38,7 @@ Film animasi *The Lion King* (1994) menyimpan hujannya untuk bagian akhir. Petir
 
 ### Menjaga Langit Tetap Jujur
 
-Bila kamu ingin mencoba teknik ini, mulailah dari perasaan tokoh, lalu cari bagian alam yang sanggup memikulnya. Bayangkan Sekar, yang baru pindah ke kota asing dan merasa sendirian. Kamu bisa menulis bahwa ada pohon randu di pematang. Kamu juga bisa menulis bahwa randu itu berdiri sendirian, seolah menunggu daun-daun yang tak kunjung kembali. Kalimat kedua memberi pohon itu perasaan, dan perasaan itu milik Sekar.
+Bila kamu ingin mencoba teknik ini, mulailah dari perasaan tokoh, lalu cari bagian alam yang sanggup memikulnya. Bayangkan Sekar, yang baru pindah ke tempat asing dan merasa sendirian. Kamu bisa menulis bahwa ada pohon randu di pematang. Kamu juga bisa menulis bahwa randu itu berdiri sendirian, seolah menunggu daun-daun yang tak kunjung kembali. Kalimat kedua memberi pohon itu perasaan, dan perasaan itu milik Sekar.
 
 Takarannya perlu dijaga. Jika setiap tokoh yang bersedih disambut hujan, pembaca akan cepat mencium klise. Sesekali coba arah sebaliknya. Seandainya Sekar mendapat kabar yang sangat membahagiakan dalam hidupnya, apa yang akan dilakukan bunga-bunga di halaman rumahnya, selain sekadar mekar?
 

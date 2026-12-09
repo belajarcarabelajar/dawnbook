@@ -16,7 +16,7 @@ Meskipun terjadi secara terbatas di otak dewasa dibandingkan saat masa perkemban
 
 ### Lokasi Neurogenesis di Otak
 
-Di otak manusia dewasa, neurogenesis terutama terjadi di dua lokasi utama, tetapi yang paling relevan dengan proses belajar dan memori adalah **Hipokampus**, tepatnya di area yang disebut *Gyrus Dentatus*.
+Di otak manusia dewasa, neurogenesis terutama terjadi di beberapa lokasi, tetapi yang paling relevan dengan proses belajar dan memori adalah **Hipokampus**, tepatnya di area yang disebut *Gyrus Dentatus*.
 
 **Perpustakaan yang Terus Bertumbuh** Bayangkan Hipokampus sebagai sebuah gudang logistik atau pusat sortir di sebuah perpustakaan besar. Tugasnya adalah menerima buku-buku baru (informasi), mengategorikannya, dan mengirimkannya ke rak yang tepat (memori jangka panjang di korteks).
 

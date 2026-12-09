@@ -47,7 +47,7 @@ flowchart TD
 
 #### B. Distribusi Sumber Daya secara Otomatis
 
-Tanpa instruksi pemerintah, modal dan tenaga kerja mengalir secara alami ke sektor-sektor yang paling dibutuhkan masyarakat.
+Tanpa instruksi pemerintah, modal dan tenaga kerja cenderung mengalir secara alami ke sektor-sektor yang paling dibutuhkan masyarakat.
 
 Mengapa saat ini banyak perusahaan beralih memproduksi kendaraan listrik? Perintah pemerintah hanya menjelaskan sebagian. Sinyal pasar memberi tahu mereka bahwa konsumen menginginkannya dan di sanalah peluang keuntungan masa depan berada.
 

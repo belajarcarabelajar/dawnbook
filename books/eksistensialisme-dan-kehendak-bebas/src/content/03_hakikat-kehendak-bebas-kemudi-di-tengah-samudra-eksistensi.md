@@ -1,6 +1,6 @@
 ## Hakikat Kehendak Bebas
 
-Kehendak bebas dalam eksistensialisme merupakan kapasitas radikal subjek untuk menentukan tindakan di tengah ketidakpastian realitas. Subjek melakukannya tanpa paksaan determinisme. Kehendak bebas adalah kondisi eksistensial niscaya yang menempatkan manusia sebagai agen otonom yang memegang kendali penuh atas trayektori kehidupannya.
+Kehendak bebas dalam eksistensialisme merupakan kapasitas radikal subjek untuk menentukan tindakan di tengah ketidakpastian realitas. Subjek melakukannya tanpa paksaan determinisme. Kehendak bebas adalah kondisi eksistensial niscaya yang menempatkan manusia sebagai agen otonom yang memegang kendali atas cara ia merespons situasinya.
 
 ### 1. Kehendak Bebas Menghadapi Tiga Determinisme
 

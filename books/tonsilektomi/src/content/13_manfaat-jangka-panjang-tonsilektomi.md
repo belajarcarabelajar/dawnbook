@@ -32,7 +32,7 @@ Pada anak-anak, tidur yang lebih tenang membawa dampak yang sangat terasa:
 
 ## 3\. Peningkatan Kualitas Hidup Secara Menyeluruh
 
-Kualitas hidup adalah parameter luas yang mencakup kesejahteraan fisik, emosional, dan sosial. Secara matematis, kita bisa memahaminya sebagai:
+Kualitas hidup adalah parameter luas yang mencakup kesejahteraan fisik, emosional, dan sosial. Secara sederhana, kita bisa menggambarkannya sebagai ilustrasi berikut:
 
 $$
 \text{QoL} (\text{Quality of Life}) = \sum (\text{Kesehatan Fisik} + \text{Kesehatan Mental} + \text{Fungsi Sosial})

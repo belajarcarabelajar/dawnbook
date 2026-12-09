@@ -105,7 +105,7 @@ Sekarang kita bisa melihat cara kerja siklus metakognitif lewat skenario praktis
 3. **Evaluasi:**
 	- Pada minggu kedua, kamu mencoba membuat skrip pengubah nama *file* massal. Programnya berjalan sukses, meski menghabiskan waktu lebih panjang dari ekspektasi dan harus bolak-balik mencari referensi *online* untuk menangani kesalahan.
 		- **Efektivitas Strategi:** "Kursus *Coursera* memberikan dasar yang baik, tetapi soal latihannya tidak cukup menantang. Buku itu terlalu padat. Mencari tutorial video terbukti membantu."
-		- **Hasil Belajar:** "Saya bisa menulis skrip dasar, jadi tujuan tercapai sebagian. Namun, saya masih perlu meningkatkan pemahaman tentang penanganan kesalahan dan struktur data yang lebih kompleks."
+		- **Hasil Belajar:** "Saya bisa menulis skrip dasar, tetapi masih lambat dan sering bergantung pada referensi, jadi tujuan tercapai sebagian. Namun, saya masih perlu meningkatkan pemahaman tentang penanganan kesalahan dan struktur data yang lebih kompleks."
 		- **Analisis Kesalahan:** "Kesulitan saya datang dari kurangnya latihan langsung dengan masalah yang lebih kompleks dan kurangnya waktu untuk benar-benar menginternalisasi konsep dasar sebelum beralih ke topik berikutnya."
 		- **Pembelajaran untuk Masa Depan:** "Lain kali, saya akan memprioritaskan latihan soal yang lebih bervariasi dan meluangkan lebih banyak waktu untuk membangun proyek-proyek kecil untuk setiap konsep baru yang saya pelajari. Saya juga akan mencari mentor atau bergabung dengan forum belajar."
 

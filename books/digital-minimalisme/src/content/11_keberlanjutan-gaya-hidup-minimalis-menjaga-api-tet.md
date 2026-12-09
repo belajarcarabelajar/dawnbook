@@ -58,7 +58,7 @@ Kamu bisa memanfaatkan otomatisasi dasar untuk memastikan sistem berjalan lancar
 Misalnya kamu ingin akhir pekan menjadi waktu khusus untuk diri sendiri dan keluarga tanpa interupsi obrolan grup kantor. Gunakan fitur iOS Shortcuts atau Android Tasker agar setiap hari Sabtu dan Minggu ponselmu otomatis:
 
 1. menyalakan mode fokus bernama "Deep Life";
-2. memblokir Instagram, LinkedIn, Gmail, dan Twitter;
+2. memblokir WhatsApp, Instagram, LinkedIn, Gmail, dan Twitter;
 3. menampilkan pesan "Kembalilah ke dunia nyata. Hobimu menantimu!"
 
 Pada hari-hari lainnya, aplikasi bisa diakses sesuai jadwal.

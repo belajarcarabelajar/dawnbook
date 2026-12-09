@@ -71,7 +71,7 @@ Budi adalah seorang pria berusia 28 tahun yang akan menjalani tonsilektomi karen
 | --- | --- | --- |
 | **08:00 (H-1)** | Mengonfirmasi hasil lab $\text{PT/APTT}$ | Hasil normal, siap berangkat. |
 | **18:00 (H-1)** | Makan malam terakhir (sehat & ringan) | Menghindari makanan yang terlalu pedas/asam. |
-| **22:00 (H-1)** | Mulai Puasa Total | Tidak ada camilan tengah malam! |
+| **22:00 (H-1)** | Mulai Puasa Makanan Padat | Tidak ada camilan tengah malam! |
 | **06:00 (Hari H)** | Mandi dengan sabun antiseptik | Mengurangi risiko infeksi bakteri di kulit. |
 | **07:30 (Hari H)** | Datang ke Rumah Sakit | Membawa identitas dan dokumen medis. |
 

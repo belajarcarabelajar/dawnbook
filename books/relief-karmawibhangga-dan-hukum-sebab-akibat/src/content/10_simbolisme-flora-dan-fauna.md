@@ -37,7 +37,7 @@ Hewan dalam relief Karmawibhangga memiliki peran ganda. Pertama, sebagai bagian 
 Hewan-hewan ini sering muncul dalam adegan yang menggambarkan perilaku rendah atau hukuman.
 
 - **Makna:** Sering dikaitkan dengan ketamakan, kotoran, atau kehidupan yang hanya mengejar pemuasan nafsu dasar tanpa moralitas.
-- Mengapa hewan yang dianggap setia seperti anjing justru sering muncul dalam konteks hukuman di relief kuno? Ini mungkin berkaitan dengan pandangan budaya masa itu terhadap hewan liar di pinggiran permukiman.
+- Mengapa hewan yang dianggap setia seperti anjing justru sering muncul dalam konteks hukuman di relief kuno? Ini mungkin berkaitan dengan pandangan budaya masa itu terhadap anjing yang hidup liar di pinggiran permukiman.
 
 ### B. Gajah dan Kuda
 

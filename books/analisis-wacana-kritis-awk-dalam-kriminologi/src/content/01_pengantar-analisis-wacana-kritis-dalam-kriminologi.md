@@ -81,7 +81,7 @@ $$
 $$
 </div>
 
-Persamaan di atas menunjukkan bahwa setiap teks dipengaruhi oleh orientasi nilai dan kepentingan ideologis pembuatnya.
+Persamaan di atas menunjukkan bahwa pilihan bahasa yang dipengaruhi orientasi nilai dan kepentingan ideologis pembuatnya turut membentuk persepsi publik.
 
 ## Kapital Linguistik dan Akses Keadilan
 

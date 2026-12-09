@@ -24,7 +24,7 @@ Selain soal keadilan di lapangan, ekspansi ini bertujuan membuka akses pasar bar
 
 ## 2. Tren Tuan Rumah Bersama
 
-Piala Dunia 2026 (AS, Kanada, Meksiko) dan rencana ambisius untuk 2030 (Spanyol, Portugal, Maroko, dengan pertandingan pembuka di Uruguay, Argentina, dan Paraguay) menandai berakhirnya era "Satu Negara, Satu Tuan Rumah".
+Piala Dunia 2026 (AS, Kanada, Meksiko) dan rencana ambisius untuk 2030 (Spanyol, Portugal, Maroko, dengan pertandingan pembuka di Uruguay, Argentina, dan Paraguay) menandai menguatnya tren tuan rumah bersama, meski format satu negara tuan rumah belum sepenuhnya hilang (seperti Arab Saudi 2034).
 
 ### Mengapa Tren Ini Muncul?
 

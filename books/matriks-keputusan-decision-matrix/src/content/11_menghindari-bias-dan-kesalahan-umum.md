@@ -56,7 +56,7 @@ $$
 $$
 </div>
 
-*Catatan: Rumus di atas tidak valid jika Skala A berbeda dengan Skala B.*
+*Catatan: Jika Skala A berbeda dengan Skala B, penjumlahan langsung di atas tidak menghasilkan total skor yang benar.*
 
 ## 3. Strategi Melawan Bias
 

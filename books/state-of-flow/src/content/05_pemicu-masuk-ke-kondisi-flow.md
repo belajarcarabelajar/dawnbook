@@ -73,7 +73,7 @@ Mari kita lihat bagaimana seorang Software Engineer menggunakan pemicu ini untuk
 
 - **Risiko Tinggi:** Setiap menit bug ada, perusahaan kehilangan uang (Memicu adrenalin/fokus).
 - **Tujuan Jelas:** "Temukan fungsi yang gagal dan perbaiki logika validasi datanya."
-- **Umpan Balik Segera:** Insinyur tersebut menulis *unit test*. Setiap kali dia mengubah kode, dia menjalankan tes dan melihat hasil "Merah" (Gagal) atau "Hijau" (Berhasil). Misalnya, aturan validasinya menolak pembayaran bernilai nol atau negatif, dan tesnya memeriksa dua kasus, yaitu pembayaran bernilai positif harus diterima dan pembayaran bernilai negatif harus ditolak.
+- **Umpan Balik Segera:** Insinyur tersebut menulis *unit test*. Setiap kali dia mengubah kode, dia menjalankan tes dan melihat hasil "Merah" (Gagal) atau "Hijau" (Berhasil). Misalnya, aturan validasinya menolak pembayaran bernilai nol atau negatif, dan tesnya memeriksa tiga kasus, yaitu pembayaran bernilai positif harus diterima, sedangkan pembayaran bernilai nol dan negatif harus ditolak.
 
 ## Membuat "Ritual Pemicu"
 

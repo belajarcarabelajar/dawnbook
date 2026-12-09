@@ -14,7 +14,7 @@ Begitu pula dengan kejahatan.
 
 Dalam pandangan AWK, sebuah tindakan (seperti mengonsumsi zat tertentu atau mengambil milik orang lain) hanya menjadi "kejahatan" ketika narasi dominan dalam masyarakat, melalui hukum dan diskursus publik, melabelinya demikian.
 
-- **Dinamika Definisi:** Definisi kejahatan selalu berubah. Sebagai contoh, lihat pergeseran status hukum merokok di ruang publik atau penggunaan ganja untuk medis di berbagai belahan dunia. Apa yang kemarin dianggap "kriminal" bisa menjadi "legal" hari ini, tergantung pada siapa yang memegang kendali atas narasi tersebut.
+- **Dinamika Definisi:** Definisi kejahatan selalu berubah. Sebagai contoh, lihat pergeseran status hukum merokok di ruang publik atau penggunaan ganja untuk medis di berbagai belahan dunia. Apa yang kemarin dianggap "kriminal" bisa menjadi "legal" hari ini, atau sebaliknya, tergantung pada siapa yang memegang kendali atas narasi tersebut.
 
 ### 2. Membedah Konstruksi Identitas "Sang Penjahat"
 

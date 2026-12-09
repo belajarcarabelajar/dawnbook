@@ -51,14 +51,14 @@ Sebagai analogi sederhana, kita percaya pada sebuah restoran karena ulasan jujur
 
 ## 5. Menghitung Probabilitas Kebenaran
 
-Dalam logika digital, jarang sekali sesuatu bersifat $100\text{\%}$ benar atau $0\text{\%}$ salah. Kita bisa menggunakan pendekatan probabilistik sederhana dengan dua pengandaian berikut.
+Dalam logika digital, jarang sekali sesuatu bersifat $100\text{\%}$ benar atau $0\text{\%}$ benar. Kita bisa menggunakan pendekatan probabilistik sederhana dengan dua pengandaian berikut.
 
 - $P(H)$ adalah peluang bahwa sebuah informasi merupakan hoaks.
 - Jika informasi tersebut mengandung kata-kata bombastis (misalnya, "SEBARKAN SEBELUM DIHAPUS!!!"), maka nilai $P(H)$ meningkat.
 
 Secara matematis, kita bisa melihat kredibilitas sumber ($K$) sebagai fungsi dari rekam jejak ($R$) dan transparansi ($T$) dengan rumus $K \approx \frac{R + T}{2}$.
 
-Jika rekam jejaknya sering menyebarkan berita palsu, maka meskipun tampilannya transparan, kredibilitasnya tetap rendah.
+Jika rekam jejaknya sering menyebarkan berita palsu, maka meskipun tampilannya transparan, kredibilitasnya ikut turun.
 
 ## 6. Mendeteksi Deepfake dan Manipulasi Media
 
