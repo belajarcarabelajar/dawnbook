@@ -56,9 +56,11 @@ EGT juga mempelajari bagaimana proporsi strategi berubah seiring waktu. Ini dise
 
 Jika $x_i$ adalah proporsi individu yang menggunakan strategi $i$ dalam populasi, maka perubahan proporsi tersebut dapat dirumuskan sebagai:
 
+<div>
 $$
 \dot{x}_i = x_i [f_i(x) - \phi(x)]
 $$
+</div>
 
 Keterangan:
 

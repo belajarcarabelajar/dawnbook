@@ -58,11 +58,19 @@ Penting untuk membedakan antara **Teori Keputusan** dan **Teori Permainan**.
 
 1. **Teori Keputusan:** Kamu bermain melawan "alam". Misalnya, memutuskan membawa payung atau tidak. Keputusan kamu didasarkan pada probabilitas hujan. Awan tidak "berusaha" menjatuhkan hujan hanya untuk membuat kamu basah.
 
-   $$\text{Hasil} = f(\text{Pilihan Kamu}, \text{Keadaan Alam})$$
+   <div>
+   $$
+   \text{Hasil} = f(\text{Pilihan Kamu}, \text{Keadaan Alam})
+   $$
+   </div>
 
 2. **Teori Permainan:** Kamu bermain melawan agen aktif yang juga ingin menang. Jika kamu membawa payung, "lawan" kamu mungkin akan mencoba menyalakan kipas raksasa agar hujan tetap mengenai kamu.
 
-   $$\text{Hasil} = f(\text{Pilihan Kamu}, \text{Pilihan Lawan})$$
+   <div>
+   $$
+   \text{Hasil} = f(\text{Pilihan Kamu}, \text{Pilihan Lawan})
+   $$
+   </div>
 
 > **Poin Utama:** Dalam teori permainan, "lawan" kamu adalah agen yang cerdas, memiliki tujuan, dan juga sedang menganalisis kamu.
 

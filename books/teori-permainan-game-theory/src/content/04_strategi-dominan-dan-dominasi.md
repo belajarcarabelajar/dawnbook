@@ -21,9 +21,11 @@ Secara matematis, misalkan $u_i(s_i, s_{-i})$ adalah fungsi utilitas (hasil) unt
 
 Strategi $s_i^*$ dikatakan **dominan secara ketat (strictly dominant)** jika:
 
+<div>
 $$
 u_i(s_i^*, s_{-i}) > u_i(s_i, s_{-i})
 $$
+</div>
 
 untuk semua strategi alternatif $s_i$ dan semua kemungkinan strategi lawan $s_{-i}$.
 
@@ -41,9 +43,11 @@ Strategi ini **selalu memberikan hasil yang lebih besar** daripada strategi lain
 
 Strategi $s_i^*$ dikatakan dominan lemah jika ia memberikan hasil yang **setidaknya sama baiknya** dengan strategi lain, dan dalam setidaknya satu situasi, ia memberikan hasil yang **lebih baik**. Secara matematis:
 
+<div>
 $$
 u_i(s_i^*, s_{-i}) \geq u_i(s_i, s_{-i})
 $$
+</div>
 
 *Contoh berikut termasuk dominasi lemah. Dalam dunia investasi, jika ada instrumen yang memberikan bunga 5% dengan risiko nol, dan instrumen lain memberikan bunga 5% tapi dengan risiko tinggi, mana yang akan kamu pilih? Instrumen bebas risiko memberi bunga yang sama dengan risiko yang lebih kecil, jadi ia mendominasi secara lemah instrumen berisiko.*
 

@@ -47,9 +47,11 @@ Agar menjadi Dilema Tahanan, urutan preferensinya harus $T < R < P < S$ *(karena
 
 Selain itu, untuk permainan berulang, terdapat syarat tambahan:
 
+<div>
 $$
 \frac{T + S}{2} > R
 $$
+</div>
 
 Artinya, bergiliran berkhianat tidak boleh lebih menguntungkan daripada kerja sama yang konsisten.
 

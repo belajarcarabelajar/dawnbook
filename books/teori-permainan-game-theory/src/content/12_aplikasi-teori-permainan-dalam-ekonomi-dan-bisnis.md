@@ -18,9 +18,11 @@ Bayangkan dua produsen minyak, A dan B. Dalam model ini, mereka bersaing dengan 
 - **Hasil:** Keduanya akan mencapai titik keseimbangan tempat masing-masing perusahaan memilih jumlah produksi optimal dengan asumsi jumlah produksi lawan tetap.
 - **Matematika Sederhana:** Jika total kuantitas adalah $Q = q_1 + q_2$, maka harga $P$ adalah fungsi dari $Q$, yaitu $P(Q)$. Profit masing-masing perusahaan adalah:
 
+  <div>
   $$
   \pi_i = P(q_1 + q_2) \cdot q_i - C(q_i)
   $$
+  </div>
 
 ### B. Model Bertrand (Persaingan Harga)
 
