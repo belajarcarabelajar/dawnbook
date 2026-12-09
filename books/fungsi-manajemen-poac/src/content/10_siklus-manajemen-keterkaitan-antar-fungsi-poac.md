@@ -35,7 +35,7 @@ Dalam hal ini, $T$ berasal dari *Planning* dan $R$ didapatkan melalui *Controlli
 
 ### B. Hubungan Organizing dan Actuating
 
-Sementara itu, *Organizing* menyediakan wadah berupa struktur tugas dan wewenang, sedangkan *Actuating* mengisi wadah tersebut dengan energi lewat motivasi dan kepemimpinan. Sehebat apa pun motivasi tim, jika pembagian kerja berantakan dan saling tumpang tindih, produktivitas organisasi akan tetap rendah.
+*Organizing* menyediakan wadah berupa struktur tugas dan wewenang, sedangkan *Actuating* mengisi wadah tersebut dengan energi lewat motivasi dan kepemimpinan. Sehebat apa pun motivasi tim, jika pembagian kerja berantakan dan saling tumpang tindih, produktivitas organisasi akan tetap rendah.
 
 ## 3. Lingkaran Umpan Balik (Feedback Loop)
 
