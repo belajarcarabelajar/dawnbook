@@ -257,4 +257,4 @@ Manual check gate, 2026-12-09: owner approved the 15-pair sample ("Looks right, 
 
 ## Closeout status
 
-Open.
+Kept open (owner, Close plan gate, 2026-12-09). Readiness: `bun scripts/plan-closeout.mjs --readiness` exit 3, NEEDS-HUMAN: T2, T7, T8 have `skip_if: false` (reviewer report, Manual check answer, PR); 0 open boxes. Sweep follow-ups done on this branch: validator voice-cap check (planted a1209-0163 "tetap" fixture exit 1, real run exit 0), five test anchors widened to 15+ chars (`5df7c3ef`), 11 one-line display formulas in 6 files wrapped as protected blocks (`ba09e271`..`b497e099`); at `b497e099` via ma-run voice, structure, headings, audit tests each exit 0. Remaining: merge of PR #313 (asked separately). Reopen the question after PR #313 merges.
