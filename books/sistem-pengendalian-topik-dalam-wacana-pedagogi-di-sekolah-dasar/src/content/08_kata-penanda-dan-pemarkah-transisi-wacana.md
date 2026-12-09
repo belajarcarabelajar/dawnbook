@@ -119,7 +119,7 @@ Pemahaman terhadap pemarkah wacana memberikan wawasan penting bagi kamu yang ing
    Pemarkah seperti *eh...* atau *baik* memberi jeda dalam interaksi, memungkinkan siswa memproses informasi sebelum menerima perintah berikutnya.
 
 3. **Dominasi dan Kontrol Kognitif Guru**  
-   Hampir seluruh pemarkah wacana transisi dikuasai oleh guru. Hal ini menunjukkan bahwa guru memegang kendali penuh atas kapan topik harus berganti dan ke mana arah pembicaraan dikembangkan.
+   Hampir seluruh pemarkah wacana transisi dikuasai oleh guru. Hal ini menunjukkan bahwa guru memegang kendali dominan atas kapan topik harus berganti dan ke mana arah pembicaraan dikembangkan.
 
 ---
 

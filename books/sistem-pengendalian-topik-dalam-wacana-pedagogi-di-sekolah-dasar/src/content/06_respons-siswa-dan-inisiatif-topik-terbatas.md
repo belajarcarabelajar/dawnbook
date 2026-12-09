@@ -47,7 +47,7 @@ Sebagai gambaran, amati potongan wacana pada kegiatan menulis (Teks 7) di bawah 
 
 *(Dikutip dan diolah dari Kutipan Teks 7, Menanam Ubi Kayu, dalam Marliana, 2017)*
 
-Pada interaksi tersebut, pertanyaan S14 sama sekali tidak dijawab. Guru justru meninggalkan kelas selama lima belas menit dan saat kembali langsung memerintahkan pengumpulan tugas tanpa membahas pertanyaan siswa. 
+Pada interaksi tersebut, pertanyaan S14 sama sekali tidak dijawab. Guru justru diam, dan lima belas menit kemudian langsung memerintahkan pengumpulan tugas tanpa membahas pertanyaan siswa. 
 
 Marliana mencatat beberapa sebab guru mengabaikan inisiatif pembukaan topik dari siswa, antara lain:
 * **Faktor Pendengaran dan Jarak**: Guru tidak mendengar panggilan siswa di tengah kebisingan kelas.

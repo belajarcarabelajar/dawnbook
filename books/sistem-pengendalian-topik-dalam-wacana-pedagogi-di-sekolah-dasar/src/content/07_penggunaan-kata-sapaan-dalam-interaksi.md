@@ -68,7 +68,7 @@ Berikut contoh ilustrasi pertukaran dialogik yang menggambarkan transisi dari sa
 | :--- | :--- | :--- | :--- |
 | **01** | Pemulai | Guru | Sekarang kita beralih ke masalah lingkungan sekolah kita. Menurut kalian, masalah apa yang paling sering kita temui di halaman? |
 | **02** | Respons | Doni | Sampah plastik jajanan, Pak! |
-| **03** | Umpan Balik | Guru | Tepat. Sampah plastik. Sekarang **Doni**, coba kamu susun kalimat saran untuk mengatasi sampah itu. |
+| **03** | Umpan Balik + Pemulai | Guru | Tepat. Sampah plastik. Sekarang **Doni**, coba kamu susun kalimat saran untuk mengatasi sampah itu. |
 | **04** | Respons | Doni | Siswa harus membawa tempat makan sendiri dari rumah, Pak. |
 | **05** | Umpan Balik | Guru | Bagus sekali sarannya. Nah, anak-anak sekalian, mari kita catat ide Doni ini di papan tulis. |
 
