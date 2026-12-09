@@ -214,6 +214,13 @@ readiness: READY (1 asserted)
 Plan cost (`bun scripts/plan-cost.mjs --plan 2026-12-09-dawnbook-quiz`):
 
 ```text
-plan-cost: Unknown option '--repo'
-usage: bun scripts/plan-cost.mjs --plan <plan-id> [--projects-root <dir>] [--json]
+plan: 2026-12-09-dawnbook-quiz
+main transcripts: 1
+subagent runs: 94
+usd: 141.5414 (estimate)
+caveat: a session that continued the plan without running the registry claim is not counted
+caveat: other work done in a claiming session, before or after the claim, is also counted
+caveat: a claim behind an env prefix (VAR=x bun ...), inside bash -c or a subshell, or split by a backslash line continuation is not counted
+shared: 1 (matched transcripts that also claimed another plan)
+transcripts: d0a8aad4-9ddb-4dd7-ac04-40ac1dbf50a6.jsonl
 ```
