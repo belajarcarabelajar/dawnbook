@@ -115,6 +115,6 @@ Dalam praktik investigasi kriminologi, ahli linguistik forensik menganalisis ber
 
 ### Inti Pembahasan Wacana Institusional
 
-Wacana institusional dan linguistik forensik dalam kriminologi membuktikan bahwa bahasa adalah tempat kekuasaan diperebutkan, alat bukti ilmiah, sekaligus cermin dari relasi otoritas negara terhadap masyarakat. Melalui Analisis Wacana Kritis, ketidakadilan yang terselubung di balik bahasa formal birokrasi dapat diurai dan dikritik secara objektif.
+Wacana institusional dan linguistik forensik dalam kriminologi membuktikan bahwa bahasa adalah tempat kekuasaan diperebutkan, alat bukti ilmiah, sekaligus cermin dari relasi otoritas negara terhadap masyarakat. Melalui Analisis Wacana Kritis, ketidakadilan yang terselubung di balik bahasa formal birokrasi dapat diurai dan dikritik secara sistematis.
 
 > **Insight:** "Kekuasaan yang paling efektif adalah kekuasaan yang membuat masyarakat tidak sadar bahwa mereka sedang dikendalikan, semata-mata karena bahasa yang digunakan telah dianggap wajar dan memang sudah seharusnya demikian."

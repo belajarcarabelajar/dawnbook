@@ -181,6 +181,6 @@ Dalam kasus hukum, perdebatan sering terjadi mengenai apakah suatu kalimat tergo
 **Analisis Struktur:** Pernyataan A berfokus pada pengalaman subjektif terhadap kualitas layanan (opini/evaluasi), sedangkan Pernyataan B memuat tuduhan faktual atas perbuatan pidana ("penipu", "mencuri") tanpa pembuktian hukum, sehingga secara linguistik dan legal berpotensi kuat memenuhi unsur pencemaran nama baik.
 
 ### 4. Hubungan dengan Profiling Kriminal
-Apabila sebuah surat tuntutan tebusan menggunakan istilah medis yang spesifik, tetapi disusun dengan tata bahasa yang tidak teratur, profil kriminologi dapat menyimpulkan bahwa tersangka kemungkinan memiliki latar belakang pekerjaan di bidang kesehatan atau pendidikan teknis tertentu, tetapi berada dalam kondisi tekanan psikologis tinggi saat menyusun teks tersebut.
+Apabila sebuah surat tuntutan tebusan menggunakan istilah medis yang spesifik, tetapi disusun dengan tata bahasa yang tidak teratur, profil kriminologi dapat menyimpulkan bahwa tersangka kemungkinan memiliki latar belakang pekerjaan di bidang kesehatan atau pendidikan teknis tertentu, tetapi mungkin berada dalam kondisi tekanan psikologis tinggi saat menyusun teks tersebut.
 
 *Linguistik forensik menelaah apa yang dikatakan, bagaimana hal itu dikatakan, dan apa yang tersirat di balik struktur tersebut.*
