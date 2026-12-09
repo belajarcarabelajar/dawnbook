@@ -46,7 +46,7 @@ Setiap kali otak terpapar stimulus yang memicu dopamin secara masif, sirkuit *wa
 #### Desensitisasi *Liking* (Toleransi)
 Di sisi lain, karena otak terpapar terus-menerus, ia melakukan proteksi diri dengan mengurangi jumlah dan sensitivitas reseptor. Ini disebut ***downregulation***. Akibatnya, kamu membutuhkan dosis yang lebih tinggi hanya untuk merasakan tingkat kenikmatan yang sama dengan sebelumnya.
 
-**Hubungan matematis ini dapat digambarkan sebagai:**
+**Sebagai ilustrasi sederhana, hubungan ini bisa diibaratkan seperti berikut:**
 
 $$
 \text{Kepuasan} = \text{Liking} - \text{Wanting}

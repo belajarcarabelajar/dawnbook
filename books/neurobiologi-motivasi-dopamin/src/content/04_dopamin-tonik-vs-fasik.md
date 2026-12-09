@@ -112,7 +112,7 @@ Bagaimana pengetahuan ini bisa membantu produktivitas kamu?
 
 #### Ketergantungan Kafein
 
-Kopi dapat meningkatkan sinyal dopamin. Jika dikonsumsi berlebihan, otak akan menurunkan baseline tonik kamu agar tidak "terlalu bersemangat". Akibatnya, kamu butuh kopi hanya untuk merasa "normal" (kembali ke baseline lama). 
+Kopi dapat meningkatkan sinyal dopamin. Jika dikonsumsi berlebihan, otak diduga ikut menurunkan baseline tonik kamu agar tidak "terlalu bersemangat". Akibatnya, kamu butuh kopi hanya untuk merasa "normal" (kembali ke baseline lama). 
 
 - **Strategi:** Gunakan *caffeine cycling* (istirahat konsumsi kopi secara periodik) untuk memulihkan baseline tonik.
 

@@ -67,7 +67,7 @@ Memahami mekanisme di balik motivasi akan mengubah cara kamu memandang diri send
 
 ## Mengelola Inersia Mental
 
-Dalam dunia fisika dan teknik, kita mengenal konsep **inersia**, yaitu kecenderungan benda diam untuk tetap diam. Menggerakkan benda yang diam biasanya terasa lebih berat daripada mempertahankan gerakannya. Hal yang sama berlaku pada otak manusia.
+Dalam dunia fisika dan teknik, kita mengenal konsep **inersia**, yaitu kecenderungan benda untuk tetap diam atau tetap bergerak dengan kecepatan konstan. Menggerakkan benda yang diam biasanya terasa lebih berat daripada mempertahankan gerakannya. Hal yang sama berlaku pada otak manusia.
 
 ### Aturan 2 Menit
 

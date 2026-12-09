@@ -38,7 +38,7 @@ Jika nutrisi adalah tentang "bahan bakar", maka tidur adalah tentang "pemelihara
 
 ### Masalah Reseptor $D_2$
 
-Saat kamu kurang tidur, **sensitivitas reseptor** ikut menjadi masalah utama, di samping jumlah dopamin yang kamu miliki. Penelitian menunjukkan bahwa satu malam saja kurang tidur dapat menyebabkan penurunan drastis pada ketersediaan reseptor dopamin tipe $D_2$ di otak.
+Saat kamu kurang tidur, **sensitivitas reseptor** ikut menjadi masalah utama, di samping jumlah dopamin yang kamu miliki. Penelitian menunjukkan bahwa satu malam tanpa tidur dapat menurunkan ketersediaan reseptor dopamin tipe $D_2$ di otak.
 
 > **Analogi:** Bayangkan dopamin adalah sinyal Wi-Fi dan reseptor adalah antena di ponsel kamu. Kurang tidur ibarat mematahkan antena ponsel kamu, walau router Wi-Fi-nya belum tentu mati. Sinyalnya ada, hanya saja otak kamu tidak bisa menangkapnya.
 

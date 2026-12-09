@@ -36,7 +36,7 @@ Sebaliknya, LTD adalah proses pelemahan koneksi saraf. Jika sebuah jalur saraf j
 | Mekanisme | Definisi Utama | Dampak pada Sirkuit Saraf | Analogi Sederhana |
 | :--- | :--- | :--- | :--- |
 | **LTP** (*Long-Term Potentiation*) | Penguatan koneksi sinapsis akibat stimulasi berulang. | Transmisi sinyal antarneuron menjadi lebih efisien. | Jalan setapak yang sering dilalui menjadi jalan tol. |
-| **LTD** (*Long-Term Depression*) | Pelemahan koneksi sinapsis akibat hilangnya aktivitas. | Jalur saraf menyusut dan dipangkas (*pruning*). | Jalan setapak yang ditinggalkan ditumbuhi semak kembali. |
+| **LTD** (*Long-Term Depression*) | Pelemahan koneksi sinapsis yang biasanya dipicu stimulasi berfrekuensi rendah. | Jalur saraf menyusut dan dipangkas (*pruning*). | Jalan setapak yang ditinggalkan ditumbuhi semak kembali. |
 
 Dalam matematika biologi, kekuatan sinapsis ($W$) dapat digambarkan secara sederhana sebagai fungsi dari frekuensi penggunaan ($f$):
 
