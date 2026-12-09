@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-12-09-dawnbook-quiz
-status: Approved
+status: Complete
 version: 1
 runner_contract: true
 author: "Iwan Kurniawan <iwan@belajarcarabelajar.com>"
@@ -143,7 +143,7 @@ flowchart TD
 - [x] AC-4
 - [x] AC-5
 - [x] AC-6
-- [ ] AC-7
+- [x] AC-7
 
 ### Task T1: Quiz data and quote test
 - [x] Step 1: convert the four batch files into `data/quiz/<slug>.json` (parent; source path to quiz key, no question text changed).
@@ -170,7 +170,7 @@ flowchart TD
 - [x] Step 2: build the pilot books and the hub, run the injection on that output, show a built chapter's block and the `/kuis` page HTML; Manual check; open the PR.
 
 ### Task T7: Deploy (terminal)
-- [ ] Step 1: after the merge and its own Deploy question: `deploy-website.sh` (applies migration 0008), `migrate-to-d1.ts`, seed PR if `db/seed.sql` changed; check the live API and one live pilot chapter.
+- [x] Step 1: after the merge and its own Deploy question: `deploy-website.sh` (applies migration 0008), `migrate-to-d1.ts`, seed PR if `db/seed.sql` changed; check the live API and one live pilot chapter.
 
 ## Backlog
 
@@ -184,3 +184,43 @@ flowchart TD
 - Independent review (staid): verdict correct, 0 P1, 0 P2, four P3.
 - Owner Manual check: "Looks right, open PR".
 - Owner follow-ups on this branch: no save on an empty check and focus moves to the result; a late initial score request no longer overwrites a fresher save; spec notes how a changed question count is handled.
+
+## Deploy evidence (2026-12-09)
+
+- PR #326 merged (`3494c0b8`); `deploy-website.sh` exit 0, it applied D1 migration `0008_quiz_scores.sql`; `migrate-to-d1.ts` exit 0; seed refresh PR #327 merged (`09fb3931`).
+- Live: `/api/quiz` signed out answers 401; `/books/human-capital-theory/` answers 200 with one quiz block; `/kuis` answers 200.
+
+## Closeout status
+
+Owner answered `Close plan` with "Mark Complete" on 2026-12-09.
+
+`bun scripts/plan-closeout.mjs --readiness docs/code-plan/plans/2026-12-09-dawnbook-quiz.md` exit 0, 2026-12-09:
+
+```text
+T1	DONE	HEAVY_LOCAL=tes-satu-berkas bun test tests/books/quiz-data.test.ts
+T2	DONE	HEAVY_LOCAL=tes-satu-berkas bun test tests/functions/api/quiz.test.ts tests/db/migrations.test.ts
+T3	DONE	HEAVY_LOCAL=tes-satu-berkas bun test tests/scripts/inject-quiz.test.ts
+T4	DONE	HEAVY_LOCAL=tes-satu-berkas bun test tests/books/shared-script-quiz.test.ts tests/books/shared-script.test.ts
+T5	DONE	HEAVY_LOCAL=tes-satu-berkas bun test tests/scripts/hub-inline-scripts.test.ts tests/scripts/hub-quiz-page.test.ts
+T6	DONE-ASSERTED	false
+T7	DONE	[ "$(curl -s -o /dev/null -w '%{http_code}' https://dawnbook.belajarcarabelajar.com/api/quiz)" = 401 ]
+open NOW follow-ups: 0
+open step boxes: 0
+other open boxes: 0 (outside task sections; tick by hand with evidence, not counted)
+issue sync: CURRENT (issue #325 matches the plan)
+readiness: READY (1 asserted)
+```
+
+Plan cost (`bun scripts/plan-cost.mjs --plan 2026-12-09-dawnbook-quiz`):
+
+```text
+plan: 2026-12-09-dawnbook-quiz
+main transcripts: 1
+subagent runs: 94
+usd: 141.5414 (estimate)
+caveat: a session that continued the plan without running the registry claim is not counted
+caveat: other work done in a claiming session, before or after the claim, is also counted
+caveat: a claim behind an env prefix (VAR=x bun ...), inside bash -c or a subshell, or split by a backslash line continuation is not counted
+shared: 1 (matched transcripts that also claimed another plan)
+transcripts: d0a8aad4-9ddb-4dd7-ac04-40ac1dbf50a6.jsonl
+```
