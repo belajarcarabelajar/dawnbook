@@ -422,6 +422,10 @@
    {
     "f": "books/elastisitas-harga-permintaan-dan-penawaran/src/content/04_klasifikasi-dan-derajat-elastisitas-permintaan.md",
     "o": "$|\\text{E}_d| = \\infty$"
+   },
+   {
+    "f": "books/elastisitas-harga-permintaan-dan-penawaran/src/content/04_klasifikasi-dan-derajat-elastisitas-permintaan.md",
+    "o": "melonjak drastis ($|\\text{E}_d| > 1$)"
    }
   ],
   "etimologi-dan-derivasi-anthropos": [
@@ -1147,15 +1151,11 @@
    },
    {
     "f": "books/peluruhan-beta/src/content/11_aplikasi-dan-manfaat-peluruhan-beta.md",
-    "o": "\n### 3. Bidang Arkeologi\n"
+    "o": "sensitif terhadap perubahan ketebalan yang kecil.\n\n### 3. Bidang Arkeologi"
    },
    {
     "f": "books/peluruhan-beta/src/content/11_aplikasi-dan-manfaat-peluruhan-beta.md",
-    "o": "\n### Detektor Ionisasi dan Kromatografi Gas\n"
-   },
-   {
-    "f": "books/peluruhan-beta/src/content/11_aplikasi-dan-manfaat-peluruhan-beta.md",
-    "o": "\n### Isotop dan Fungsinya per Bidang\n"
+    "o": "### Detektor Ionisasi dan Kromatografi Gas\n\nBeberapa jenis sensor asap (smoke detector) menggunakan prinsip ionisasi yang mirip dengan aplikasi beta, meskipun lebih sering menggunakan partikel alfa. Namun, dalam aplikasi industri khusus, peluruhan beta digunakan dalam **kromatografi gas** untuk mendeteksi polutan di udara atau residu pestisida pada makanan. Elektron dari peluruhan beta menabrak molekul gas di dalam detektor dan menciptakan arus listrik; jika ada molekul polutan yang lewat dan menangkap elektron, arus tersebut menurun dan tercatat sebagai sinyal.\n\n### Isotop dan Fungsinya per Bidang"
    },
    {
     "f": "books/peluruhan-beta/src/content/11_aplikasi-dan-manfaat-peluruhan-beta.md",
