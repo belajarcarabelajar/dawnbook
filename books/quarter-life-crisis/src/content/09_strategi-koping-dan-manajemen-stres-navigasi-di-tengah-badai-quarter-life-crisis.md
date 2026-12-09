@@ -37,7 +37,9 @@ Ini adalah teknik yang digunakan oleh atlet dan pasukan khusus untuk menenangkan
 1. Tarik napas (4 detik)
 2. Tahan napas (4 detik)
 3. Embuskan napas (4 detik)
-4. Tahan kosong (4 detik) *Ulangi 4 kali.*
+4. Tahan kosong (4 detik)
+
+*Ulangi 4 kali.*
 
 > **Insight:** Melalui mindfulness, kita melatih diri untuk mengamati pikiran buruk dengan tenang tanpa harus tenggelam di dalamnya. Pikiran itu tidak perlu dilenyapkan.
 

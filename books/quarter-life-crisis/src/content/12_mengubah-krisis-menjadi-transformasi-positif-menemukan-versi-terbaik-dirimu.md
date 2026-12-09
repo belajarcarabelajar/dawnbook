@@ -60,7 +60,7 @@ Transformasi yang berkelanjutan sering kali dimulai dari **eksperimen mikro**, t
 > 1. **Acceptance (Penerimaan Diri):** Maya berhenti menyalahkan dirinya sendiri dan mengakui bahwa karier ini tidak sejalan dengan dirinya.
 > 2. **Value Audit (Audit Nilai):** Ia menyadari nilai utamanya adalah *kreativitas* dan *kontribusi sosial*. *Prestise finansial* tidak ada dalam daftar itu.
 > 3. **Langkah Kecil:** Sambil tetap bekerja, ia mulai menjadi relawan pengajar di akhir pekan dan menulis blog tentang pendidikan.
-> 4. **Hasil:** Setahun kemudian, Maya beralih karier ke sebuah NGO pendidikan. Gajinya mungkin sedikit berkurang, tetapi tingkat kepuasan hidup dan energi mentalnya meningkat pesat. Ia tidak lagi mengalami "Sunday Scaries" (kecemasan di hari Minggu malam).
+> 4. **Hasil:** Setahun kemudian, Maya beralih karier ke sebuah NGO pendidikan. Gajinya mungkin sedikit berkurang, tetapi tingkat kepuasan hidup dan energi mentalnya meningkat pesat. Ia tidak lagi mengalami "Sunday Scaries" (kecemasan pada Minggu malam).
 
 ## 4. Membangun Hidup yang Autentik
 
