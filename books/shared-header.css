@@ -183,4 +183,6 @@ html {
 .dawnbook-kuis-tombol:focus-visible { outline: 2px solid var(--links); outline-offset: 2px; }
 .dawnbook-kuis-tombol:disabled { opacity: 0.55; cursor: default; }
 .dawnbook-kuis-hasil { margin: 0 0 0.6em; font-weight: 700; font-size: 1.1em; }
+.dawnbook-kuis-hasil:focus-visible { outline: 2px solid var(--links); outline-offset: 2px; }
+.dawnbook-kuis-hasil:focus:not(:focus-visible) { outline: none; }
 .dawnbook-kuis-catatan a { color: var(--links); font-weight: 700; }
