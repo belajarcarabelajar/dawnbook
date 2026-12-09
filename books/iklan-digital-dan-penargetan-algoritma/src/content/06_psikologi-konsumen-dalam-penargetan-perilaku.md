@@ -93,6 +93,6 @@ Untuk benar-benar memahami ini, cobalah eksperimen kecil:
 
 1. Buka satu situs belanja dan masukkan satu produk (misalnya, peralatan dapur yang mahal) ke keranjang tanpa membayar.
 2. Amati bagaimana iklan di media sosial kamu berubah dalam 24 jam ke depan.
-3. Identifikasi bias kognitif mana yang sedang mereka coba picu pada kamu. Apakah itu **Kelangkaan**, **Validasi Sosial**, atau **Paparan Semata**?
+3. Identifikasi bias kognitif atau pemicu emosional mana yang sedang mereka coba picu pada kamu. Apakah itu **Kelangkaan**, **Validasi Sosial**, atau **Paparan Semata**?
 
 Dengan memahami mekanisme psikologis di balik layar, kita bisa menjadi pemasar yang lebih cerdas sekaligus konsumen yang lebih sadar akan keputusan kita sendiri.
