@@ -12,7 +12,7 @@ Buku ini membantu kamu melihat gambaran besar tersebut tanpa jargon berlebih, mu
 
 *United Nations Office for Disaster Risk Reduction* (UNDRR) mendefinisikan sistem peringatan dini sebagai sistem terpadu untuk *pemantauan ancaman, penilaian risiko, diseminasi informasi, dan aktivasi respons*. Sensor saja tidak cukup. Tanpa jalur komunikasi yang jelas dan latihan respons, data secanggih apa pun tidak menyelamatkan siapa pun.
 
-Kamu dapat membayangkan sistem peringatan dini sebagai rantai dengan empat mata rantai:
+Kamu dapat membayangkan sistem peringatan dini secara sederhana sebagai rantai dengan empat mata rantai:
 
 * **Pemantauan dan deteksi.** Sensor seismik, radar cuaca, satelit, dan laporan warga menangkap sinyal awal. Jaringan harus saling mencadangkan, jadi satu sensor mati tidak melumpuhkan sistem.
 * **Analisis dan pemodelan.** Data mentah diolah menjadi info ancaman, seperti estimasi tinggi gelombang atau peta rendaman banjir, lalu diuji dengan data historis.
@@ -23,11 +23,11 @@ Jika satu mata rantai putus, seluruh rantai gagal. Evaluasi sistem peringatan di
 
 #### Perbedaan Istilah yang Sering Tertukar
 
-Banyak orang menyamakan *advisory*, *watch*, dan *warning*. Padahal tingkatannya beda. *Advisory* memberi tahu potensi, *watch* meminta kamu bersiap, *warning* menuntut tindakan segera. Pemahaman ini membantu kamu menafsirkan pesan resmi tanpa menunda.
+Banyak orang menyamakan *advisory*, *watch*, dan *warning*. Padahal tingkatannya beda. *Watch* memberi tahu potensi dan meminta kamu bersiap, *warning* menuntut tindakan segera, sedangkan *advisory* menandai kondisi yang lebih ringan tetapi tetap mengganggu. Pemahaman ini membantu kamu menafsirkan pesan resmi tanpa menunda.
 
 ### Mengapa Indonesia Membutuhkan Sistem Peringatan Dini yang Kuat
 
-Indonesia duduk di *Ring of Fire*, pertemuan Lempeng Indo-Australia, Eurasia, dan Pasifik, dengan 127 gunung api aktif dan zona megathrust di selatan Jawa dan Sumatera. Curah hujan tropis menambah risiko hidrometeorologi. Pesisir barat Sumatera rawan tsunami, lereng Merapi rawan aliran piroklastik, Jakarta dan Semarang rawan banjir rob.
+Indonesia duduk di *Ring of Fire*, pertemuan Lempeng Indo-Australia, Eurasia, dan Pasifik, dengan 127 gunung api aktif dan zona megathrust di barat daya Sumatera dan selatan Jawa. Curah hujan tropis menambah risiko hidrometeorologi. Pesisir barat Sumatera rawan tsunami, lereng Merapi rawan aliran piroklastik, Jakarta dan Semarang rawan banjir rob.
 
 Data Badan Nasional Penanggulangan Bencana (BNPB) menegaskan urgensi. Sepanjang 2023, BNPB mencatat lebih dari 5.400 kejadian bencana, didominasi banjir dan longsor. Tahun 2021 dan 2022 menunjukkan pola serupa. Tren sepuluh tahun terakhir memperlihatkan frekuensi hidrometeorologi naik. Jeda antarkejadian memendek, jadi tanpa sistem peringatan dini yang andal, korban dan kerugian akan terus bertambah.
 
