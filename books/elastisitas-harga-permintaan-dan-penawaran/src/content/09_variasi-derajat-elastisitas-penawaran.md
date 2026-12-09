@@ -41,9 +41,11 @@ Sebuah perusahaan manufaktur sepatu melihat harga pasar naik dari Rp500.000 menj
 
 **Penghitungan Cepat:**
 
+<div>
 $$
-E_s = \frac{50 \text{\%}}{20 \text{\%}} = 2{,}5
+E_s = \frac{50 \%}{20 \%} = 2{,}5
 $$
+</div>
 
 Karena $2{,}5 > 1$, maka penawaran sepatu tersebut termasuk kategori **Elastis**.
 ## Mengapa Memahami Variasi Ini Penting?

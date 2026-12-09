@@ -16,9 +16,11 @@ Jika permintaan elastis (konsumen sensitif terhadap harga dan punya banyak pilih
 - **Hasilnya:** Penjual terpaksa "menelan" sebagian besar beban pajak tersebut agar barangnya tetap laku.
 **Formula Sederhana Beban Pajak:**
 
+<div>
 $$
 \frac{\text{Beban Pembeli}}{\text{Beban Penjual}} = \frac{\text{E}_s}{\text{E}_d}
 $$
+</div>
 
 *Dengan $\text{E}_s$ sebagai elastisitas penawaran dan $\text{E}_d$ sebagai elastisitas permintaan.*
 ## 2. Elastisitas dan Kebijakan Subsidi
