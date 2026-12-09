@@ -14,7 +14,7 @@ Pertanyaan pokoknya terdengar ringkas, yaitu apa yang tersimpan di balik sebuah 
 
 Nama keluarga belum lazim di Eropa sebelum Abad Pertengahan. Asal nama belakang bisa dipetakan ke dalam empat golongan, dan ilmu tentang sejarah dan asal-usul nama orang disebut onomastika.
 
-Sumber pertama adalah pekerjaan, seperti pada Miller, Smith, dan Tailor. Kata *smith* dalam bahasa Inggris berarti perajin logam, turunan dari bahasa Inggris Kuno *smiþ*. Baker menunjuk tukang roti, atau pemilik oven bersama.
+Sumber pertama adalah pekerjaan, seperti pada Miller, Smith, dan Taylor. Kata *smith* dalam bahasa Inggris berarti perajin logam, turunan dari bahasa Inggris Kuno *smiþ*. Baker menunjuk tukang roti, atau pemilik oven bersama.
 
 Julukan menjadi sumber berikutnya. Nama jenis ini mencerminkan ciri tubuh, seperti pada Little, Bigg, atau Redd, dan julukan itu bisa saja diberikan oleh kawan maupun lawan. Sebuah ejekan lama mungkin kini tercetak rapi di paspor seseorang.
 
