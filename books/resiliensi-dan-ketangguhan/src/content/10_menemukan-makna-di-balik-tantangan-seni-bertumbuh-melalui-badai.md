@@ -54,9 +54,11 @@ Viktor Frankl, seorang psikiater dan penyintas kamp konsentrasi Nazi, dalam buku
 
 Ia menggunakan konsep matematika sederhana untuk menjelaskan keputusasaan:
 
+<div>
 $$
 \text{D} = \text{S} - \text{M}
 $$
+</div>
 
 Keterangan:
 
