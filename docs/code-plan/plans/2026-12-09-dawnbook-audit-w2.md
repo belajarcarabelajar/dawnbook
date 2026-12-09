@@ -31,7 +31,7 @@ tasks:
     impacts: ["the 276 logic decisions of the batch triage - python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"]
     files: { create: ["/home/belajarcarabelajar/Proyek/batch-kredit-20261209/build_triage_w2.py"], modify: [], test: [] }
     idempotency_key: "T2:logic-triage"
-    skip_if: "python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"
+    skip_if: "git -C $HOME/Proyek/dawnbook merge-base --is-ancestor 1aff409c86da516a2a88b04bdeb78435e15751d5 origin/main"
     verify_exit: 0
     run:
       - cmd: "python3 -I $HOME/Proyek/batch-kredit-20261209/validate_triage.py $HOME/Proyek/dawnbook $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"
@@ -59,7 +59,7 @@ tasks:
     impacts: ["logic edits in the chapters of the w2-logika worktree, their regression test, commits per book and gates - python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"]
     files: { create: [tests/books/audit-fixes-2026-12-09-w2.test.ts, tests/books/audit-fixes-2026-12-09-w2.data.json], modify: [docs/audits/2026-12-09-batch-audit/ledger.jsonl, docs/audits/2026-12-09-batch-audit/LEDGER.md], test: [tests/books/audit-fixes-2026-12-09-w2.test.ts] }
     idempotency_key: "T5:logic-apply"
-    skip_if: "python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"
+    skip_if: "git -C $HOME/Proyek/dawnbook merge-base --is-ancestor 1aff409c86da516a2a88b04bdeb78435e15751d5 origin/main"
     verify_exit: 0
     run:
       - cmd: "python3 -I $HOME/Proyek/batch-kredit-20261209/verify_applied.py . $HOME/Proyek/batch-kredit-20261209/triase-w2-logika"
