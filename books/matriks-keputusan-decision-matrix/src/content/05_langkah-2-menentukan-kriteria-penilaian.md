@@ -63,7 +63,7 @@ Untuk melihat bagaimana kriteria penilaian diterapkan dalam situasi nyata, mari 
 
 Bayangkan kamu dan pasangan sedang berencana membeli rumah pertama. Saat ini, ada 3 kandidat rumah yang menjadi alternatif pilihan. Sebelum mulai melakukan survei fisik, kamu harus menentukan kriteria penilaian terlebih dahulu agar tidak mudah terpikat oleh aspek sekunder seperti "taman yang asri", padahal lokasinya sangat jauh dari tempat kerja.
 
-Berikut adalah contoh identifikasi kriteria penilaian yang bisa kamu buat:
+Berikut adalah sebagian contoh identifikasi kriteria penilaian yang bisa kamu buat:
 
 1. **Jarak ke Kantor:** $D \le 15$ km (Kriteria Independen).
 2. **Harga Rumah:** $P \le 1$ miliar rupiah (Kriteria Terukur).

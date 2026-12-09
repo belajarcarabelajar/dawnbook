@@ -65,7 +65,7 @@ Hasil awal matriks menunjukkan **Lokasi A** unggul tipis karena kriteria "Waktu 
 Untuk menguji keputusan ini, manajer melakukan analisis sensitivitas:
 
 *   **Skenario:** Harga bahan bakar melonjak sehingga biaya logistik dari Lokasi B membengkak.
-*   **Langkah Pengujian:** Naikkan bobot kriteria "Biaya Operasional" dari semula 20% menjadi 40%.
+*   **Langkah Pengujian:** Turunkan skor Lokasi B pada kriteria "Biaya Operasional" sesuai lonjakan biayanya, lalu naikkan bobot kriteria tersebut dari semula 20% menjadi 40%.
 *   **Dampak Akhir:** Skor total Lokasi B merosot jauh di bawah Lokasi A. Ini menunjukkan bahwa dalam skenario ini Lokasi A merupakan keputusan yang tangguh menghadapi risiko fluktuasi biaya operasional.
 
 ### 6. Menggeser Bobot dari Seimbang ke Dominan
