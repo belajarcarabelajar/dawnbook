@@ -63,7 +63,7 @@ $$
 **Ketentuan Umum:**
 
 - **HHI < 1.500:** Pasar kompetitif (tidak perlu intervensi).
-- **1.500 < HHI < 2.500:** Pasar terkonsentrasi moderat.
+- **1.500 ≤ HHI ≤ 2.500:** Pasar terkonsentrasi moderat.
 - **HHI > 2.500:** Pasar sangat terkonsentrasi (pemerintah akan sangat waspada terhadap aksi merger/akuisisi di sini).
 
 *Contoh Perhitungan: Jika ada 4 perusahaan di sebuah pasar dengan pangsa masing-masing 25%, berapa nilai HHI-nya? Apakah pasar tersebut tergolong sehat menurut kriteria di atas?*

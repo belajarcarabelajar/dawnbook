@@ -71,7 +71,7 @@ $$
 
 **Air Minum dari Pemerintah ke Swasta**
 
-Di sebuah kota, layanan air minum awalnya dikelola oleh pemerintah dengan harga terjangkau mendekati $P = \text{MC}$ untuk memaksimalkan efisiensi alokatif. Namun, akibat ketiadaan kompetisi, biaya operasional membengkak sehingga timbul inefisiensi produktif.
+Di sebuah kota, layanan air minum awalnya dikelola oleh pemerintah dengan harga terjangkau mendekati $P = \text{MC}$ untuk memaksimalkan efisiensi alokatif. Di sisi lain, biaya operasional membengkak sehingga timbul inefisiensi produktif.
 
 Pemerintah kemudian melakukan privatisasi dan memberikan hak monopoli kepada perusahaan swasta, dengan tiga akibat berikut.
 

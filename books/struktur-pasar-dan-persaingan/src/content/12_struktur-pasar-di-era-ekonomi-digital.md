@@ -47,7 +47,7 @@ $$
 \text{TC} = \text{FC} + \text{MC} \cdot Q
 $$
 
-Karena $\text{MC} \approx 0$, maka $\frac{\text{TC}}{Q}$ (Biaya Rata-rata) akan terus turun seiring meningkatnya jumlah pengguna $Q$. Inilah yang memicu skala ekonomi yang besar (*economies of scale*).
+Karena biaya tetap yang besar terbagi ke semakin banyak pengguna sementara $\text{MC} \approx 0$, maka $\frac{\text{TC}}{Q}$ (Biaya Rata-rata) akan terus turun seiring meningkatnya jumlah pengguna $Q$. Inilah yang memicu skala ekonomi yang besar (*economies of scale*).
 
 ## 4. Dinamika "Winner-Takes-Most"
 
