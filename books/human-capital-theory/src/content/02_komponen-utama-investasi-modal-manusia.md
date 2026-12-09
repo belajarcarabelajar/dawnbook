@@ -2,7 +2,7 @@
 
 Pembahasan inti **Teori Modal Manusia** (*Human Capital Theory*) bermuara pada soal praktis tentang investasi apa saja yang bisa menaikkan nilai diri seseorang. Bab sebelumnya memperlihatkan manusia sebagai "aset" ekonomi yang bernilai, dan sekarang kita akan membedah jenis-jenis investasi yang dapat ditanamkan ke dalam diri agar nilai aset tersebut meningkat.
 
-Bayangkan diri kamu sebagai sebuah perangkat lunak (*software*). Pendidikan formal adalah sistem operasi dasarnya, pelatihan teknis adalah fitur-fitur khusus yang kamu tambahkan, dan kesehatan adalah perangkat keras (*hardware*) yang memastikan seluruh sistem berjalan lancar. Tanpa investasi yang tepat, potensi ekonomi seseorang akan tetap menjadi kapasitas yang tidak terpakai.
+Bayangkan diri kamu sebagai sebuah komputer. Pendidikan formal adalah sistem operasi dasarnya, pelatihan teknis adalah fitur-fitur khusus yang kamu tambahkan, dan kesehatan adalah perangkat keras (*hardware*) yang memastikan seluruh sistem berjalan lancar. Tanpa investasi yang tepat, potensi ekonomi seseorang akan tetap menjadi kapasitas yang tidak terpakai.
 
 ---
 

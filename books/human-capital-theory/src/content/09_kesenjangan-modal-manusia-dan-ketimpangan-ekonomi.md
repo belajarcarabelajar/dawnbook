@@ -50,7 +50,7 @@ H = e^{\phi(s, q)}
 $$
 </div>
 
-Jika kelompok mampu memiliki $q$ yang jauh lebih besar daripada kelompok kurang mampu, maka meskipun nilai $s$ (tahun sekolah) mereka sama, pendapatan $Y$ mereka akan menunjukkan perbedaan yang eksponensial.
+Jika kelompok mampu memiliki $q$ yang jauh lebih besar daripada kelompok kurang mampu, maka meskipun nilai $s$ (tahun sekolah) mereka sama, modal manusia $H$ mereka akan berbeda secara eksponensial, sehingga pendapatan $Y$ mereka pun dapat berbeda sangat jauh.
 
 ## 3. Kesehatan Menopang Produktivitas
 
