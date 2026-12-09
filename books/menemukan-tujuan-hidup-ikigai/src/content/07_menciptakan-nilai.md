@@ -54,6 +54,6 @@ Pendapatanmu sebaiknya datang dari kegiatan yang memang dinikmati. Hal ini mence
 
 Ketika uang yang kamu hasilkan berasal dari penyelesaian masalah nyata di dunia, dampak kerjamu akan terasa lebih mendalam. Ini juga cenderung melahirkan bisnis atau karier yang lebih stabil karena ada permintaan yang nyata di masyarakat.
 
-> **Penting:** Perlu diingat bahwa tujuan utamanya adalah mencapai kemandirian finansial. Dengan kemandirian finansial, kamu punya ruang bergerak yang lebih leluasa untuk terus menghidupi Ikigai tanpa terhambat masalah ekonomi.
+> **Penting:** Perlu diingat bahwa tujuan utama elemen penghasilan ini adalah mencapai kemandirian finansial. Dengan kemandirian finansial, kamu punya ruang bergerak yang lebih leluasa untuk terus menghidupi Ikigai tanpa terhambat masalah ekonomi.
 
 Menciptakan nilai ekonomi dari Ikigai adalah sebuah perjalanan berkelanjutan. Proses ini akan membutuhkan banyak eksperimen, pembelajaran, dan adaptasi. Namun, ketika kamu berhasil menyelaraskan apa yang kamu cintai, kuasai, dan yang dibutuhkan dunia dengan kemampuan menghasilkan pendapatan, kamu akan menemukan stabilitas sekaligus kepuasan.

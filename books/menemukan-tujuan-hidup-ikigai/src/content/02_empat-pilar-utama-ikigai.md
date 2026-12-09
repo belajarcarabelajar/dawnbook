@@ -64,4 +64,4 @@ Sama halnya dengan pelatih kebugaran pribadi (*personal trainer*) yang menggabun
 
 Contoh lainnya adalah *software engineer* yang menikmati memecahkan masalah lewat kode, punya keahlian tinggi, dan melihat kebutuhan perusahaan akan perangkat lunak khusus. Ia kemudian bekerja dan mendapatkan penghasilan dari proyek-proyeknya.
 
-Memahami keempat pilar ini secara terpisah adalah langkah pertama yang kuat. Setiap pilar mewakili satu sisi penting hidup kita, mulai dari hasrat internal, kemampuan eksternal, dan dampak sosial sampai keberlanjutan finansial. Pada bagian selanjutnya, kita akan melihat bagaimana keempat pilar ini berinteraksi dan bersinggungan membentuk area-area kunci yang menuntun kita pada Ikigai.
+Memahami keempat pilar ini secara terpisah adalah langkah pertama yang kuat. Setiap pilar mewakili satu sisi penting hidup kita, mulai dari hasrat internal, kemampuan diri, dampak sosial, sampai keberlanjutan finansial. Pada bagian selanjutnya, kita akan melihat bagaimana keempat pilar ini berinteraksi dan bersinggungan membentuk area-area kunci yang menuntun kita pada Ikigai.
