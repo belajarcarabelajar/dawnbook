@@ -28,7 +28,9 @@ Michel Foucault, pemikir asal Prancis, mengubah cara memandang kekuasaan. Baginy
 Foucault berargumen bahwa kekuasaan menciptakan pengetahuan, dan sebaliknya pengetahuan memperkuat kekuasaan. Hubungan timbal balik ini dapat dirumuskan dalam hubungan diskursif:
 
 <div>
-$$ \text{Power} \iff \text{Knowledge} $$
+$$
+\text{Power} \iff \text{Knowledge}
+$$
 </div>
 
 Dalam kriminologi, hal ini terlihat pada bagaimana "kebenaran" tentang kejahatan diproduksi oleh lembaga-lembaga otoritatif:
@@ -64,7 +66,9 @@ Ideologi adalah sekumpulan gagasan, nilai, dan keyakinan terselubung yang memben
 Formulasi hubungan antara wacana, kepentingan kekuasaan, legitimasi, dan pembentukan ideologi dapat digambarkan sebagai berikut:
 
 <div>
-$$ I = (W \times K) + L $$
+$$
+I = (W \times K) + L
+$$
 </div>
 
 Keterangan variabel:
