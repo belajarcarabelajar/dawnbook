@@ -36,7 +36,7 @@ Karena itu pengalaman mudah masuk obrolan. Ceritanya lengkap dengan awal mula, k
 
 ### Pengalaman hidup bersama orang lain
 
-Contoh di dua bagian tadi hampir semuanya melibatkan orang lain. Konser bersama ribuan orang, makan malam bersama keluarga, kelas bersama teman baru. Pengalaman sering bersifat sosial, dan hubungan yang hangat adalah salah satu sumber kebahagiaan paling awet.
+Contoh pembelian pengalaman di awal bab hampir semuanya melibatkan orang lain. Konser bersama ribuan orang, makan malam bersama keluarga, kelas bersama teman baru. Pengalaman sering bersifat sosial, dan hubungan yang hangat adalah salah satu sumber kebahagiaan paling awet.
 
 Pengalaman juga jarang diadu samping ke samping. Liburanmu tidak bisa ditaruh di samping liburan tetangga lalu dibandingkan spesifikasinya. Barang lain ceritanya. Spesifikasi ponsel bisa diadu dalam hitungan detik, dan perbandingan seperti itulah yang di bab tentang tetangga dan status sudah kita bahas sebagai pemicu rasa kurang.
 

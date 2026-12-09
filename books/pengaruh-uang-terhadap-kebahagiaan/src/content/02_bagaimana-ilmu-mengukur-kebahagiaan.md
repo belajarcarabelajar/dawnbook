@@ -12,7 +12,7 @@ Kerangka yang paling banyak dipakai datang dari psikolog Ed Diener. Menurutnya, 
 
 Komponen kedua, yang bersifat afektif, adalah **keseimbangan emosi positif dan negatif** dalam kehidupan sehari-hari. Yang ditimbang di sini adalah frekuensinya. Seberapa sering kamu merasa senang dan penuh energi, seberapa sering pula merasa cemas, stres, atau sedih dalam hari-hari biasa. Orang bisa saja menilai hidupnya cukup baik secara keseluruhan, tapi tetap lesu setiap Senin pagi. Dua fakta itu hidup berdampingan tanpa saling meniadakan.
 
-> Anggap saja kamu menilai sebuah film. Setelah selesai menonton, kamu memberi nilai 8 dari 10 karena ceritanya kuat. Itu penilaian kognitif, reflektif, yang melihat keseluruhan. Tapi kalau kamu mencatat perasaanmu setiap lima menit selama menonton, mungkin banyak adegan terasa membosankan dan hanya segelintir yang benar-benar menghibur. Itu pengalaman afektif, detik per detik. Dua catatan itu sama-sama jujur, dan tetap saja tidak identik.
+> Anggap saja kamu menilai sebuah film. Setelah selesai menonton, kamu memberi nilai 8 dari 10 karena ceritanya kuat. Itu penilaian kognitif, reflektif, yang melihat keseluruhan. Tapi kalau kamu mencatat perasaanmu setiap lima menit selama menonton, mungkin banyak adegan terasa membosankan dan hanya segelintir yang benar-benar menghibur. Itu pengalaman afektif, momen per momen. Dua catatan itu sama-sama jujur, dan tetap saja tidak identik.
 
 ### Tiga alat ukur yang paling sering dipakai
 

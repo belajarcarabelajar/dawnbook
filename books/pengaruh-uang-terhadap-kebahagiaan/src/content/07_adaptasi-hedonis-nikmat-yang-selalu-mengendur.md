@@ -52,4 +52,4 @@ Semua itu soal uang yang bertambah. Saat uang terlalu sedikit, yang tersita adal
 
 - Studi klasik Brickman, Coates, dan Janoff-Bulman (1978) menemukan pemenang lotere Illinois tidak lebih bahagia dari kelompok kontrol dan malah lebih sedikit menikmati hal-hal kecil sehari-hari, bukti bahwa sensasi besar menenggelamkan sensasi harian.
 - Focusing illusion membuat prediksi kebahagiaan kita meleset, karena saat membayangkan hidup lebih kaya, pikiran mengunci perhatian pada hal yang berubah dan mengabaikan jam-jam rutin yang tidak berubah.
-- Adaptasi tidak berarti kembali ke titik nol, sehingga anggapan itu perlu dikoreksi. Ia kuat tapi tidak total, sebagian peristiwa meninggalkan jejak permanen, dan korelasi pendapatan dengan kesejahteraan masih ada.
+- Anggapan bahwa adaptasi selalu kembali ke titik nol perlu dikoreksi. Adaptasi kuat tapi tidak total, sebagian peristiwa meninggalkan jejak permanen, dan korelasi pendapatan dengan kesejahteraan masih ada.

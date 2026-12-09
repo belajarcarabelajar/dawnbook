@@ -56,7 +56,7 @@ timeline
          : Minoritas paling tidak bahagia, sekitar 15 sampai 20 persen, melandai di sekitar 100 ribu dolar
 ```
 
-Pelajaran terpentingnya ada di luar angka-angka. Uang tidak bisa memperbaiki kesedihan yang akarnya bukan uang, seperti kehilangan orang tersayang, depresi klinis, atau kesepian yang dalam. Untuk luka-luka seperti ini tambahan gaji tidak punya khasiat, karena solusinya memang tidak bisa dibeli.
+Pelajaran terpentingnya ada di luar angka-angka. Uang tidak bisa memperbaiki kesedihan yang akarnya bukan uang, seperti kehilangan orang tersayang, depresi klinis, atau kesepian yang dalam. Untuk luka-luka seperti ini tambahan gaji tidak punya khasiat menyembuhkan, karena solusinya memang tidak bisa dibeli.
 
 ### Kenapa dua studi bisa berpisah sejauh itu
 

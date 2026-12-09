@@ -12,7 +12,7 @@ Hasilnya konsisten. Orang yang menjadikan kesuksesan finansial sebagai aspirasi 
 
 Yang diukur studi itu adalah aspirasi, dan saldo rekening tidak masuk hitungan. Kasser dan Ryan tidak menemukan bahwa orang kaya pasti sengsara atau orang sederhana pasti damai. Seseorang bisa berpenghasilan besar tanpa menjadi materialistik, dan bisa pula berpenghasilan kecil tapi menjadikan uang ukuran mutlak harga dirinya. Masalahnya terletak pada pertanyaan yang diam-diam dijawab dengan angka. Berapa nilaiku?
 
-> Mengukur harga diri dengan harta itu seperti mengukur tinggi badan dengan penggaris karet. Setiap kali kamu berdiri lebih tegak, penggarisnya ikut melar. Angkanya terus berubah walau tinggimu sama saja, karena alat ukurnya tidak pernah diam.
+> Mengukur harga diri dengan harta itu seperti mengukur tinggi badan dengan penggaris karet. Setiap kali kamu berdiri lebih tegak, penggarisnya ikut melar. Angkanya tidak pernah naik walau kamu makin tegak, karena alat ukurnya tidak pernah diam.
 
 ### Keinginan yang selalu kurang dan yang cukup
 
