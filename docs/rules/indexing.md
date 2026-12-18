@@ -16,3 +16,16 @@ Moved verbatim from `GEMINI.md` on 2026-11-15, when the always-loaded instructio
 - **Check:** `bun run build` runs `checkIndexingOutput` after `check-seo.ts` and exits 1 on any problem; alone, `bun run scripts/check-indexing-output.ts [outputDir]` exits 1 and names each problem in a finished build (missing `404.html` or `_redirects`, hub canonicals and noindex, `.html` hub or sidebar links, chapter 1 canonical, meta and sitemap entry, a sitemap with one `lastmod` for every page).
 - **After a deploy that changes these rules:** resubmit the sitemap with the owner's write-scope OAuth token (`GSC_OAUTH_REFRESH_TOKEN_TULIS` in `~/cloudflare/.env`), and the owner starts "Validate fix" in Search Console for the affected reasons.
 - **Revert:** delete `public/404.html` and `public/_redirects`; revert the pull request of plan `2026-11-07-gsc-coverage-fixes` for the code changes and this section.
+
+## Moved from section 31 on 2026-12-18 (rules as written before the summary)
+
+Moved verbatim from `GEMINI.md` when it was cut to a summary per section; "this section" and "this file" mean that `GEMINI.md` section.
+
+- **Root `404.html`:** never delete `public/404.html`; without it Pages answers every unknown URL with the home page and status 200 (soft 404s).
+- **Moved chapter URLs:** when a chapter file with search impressions is renamed or removed, add `<old extensionless path> <new extensionless path> 301` to `public/_redirects` (Cloudflare allows 2,000 static rules; signed-out visitors to a gated old path still get the middleware's 401 first, verified search bots get the 301).
+- **Hub pages:** each indexable hub page (`/`, `/about`, `/contribute`, `/donate`, `/appreciation`, `/statistics`, `/dmca`) carries one absolute self canonical and its own meta description; `sign-in`, `sign-up` and `offline` carry `noindex`; hub links are extensionless (`/about`, never `/about.html`: Pages answers every `.html` URL with a 308).
+- **Book `404.html` and `/api/*` stay out of the index (2026-11-28):** each book's mdBook `404.html` carries `<meta name="robots" content="noindex">` and no canonical, hreflang or `og:url` (`noindex` option of `injectSeoAndGating`; `checkIndexingOutput` fails a build without it), and every `/api/` response carries `X-Robots-Tag: noindex` (`applySecurityHeaders` in `functions/_middleware.ts`). Never `Disallow` `/api/` in `robots.txt`: the hub fetches `/api/books` and `/api/stats` while Google renders it.
+- **Chapter 1 and the book root are duplicates:** chapter 1's `rel="canonical"`, `og:url` and `hreflang` point at the book root, the sitemap leaves it out, and it stays public in the client gate (`<meta name="dawnbook-free-chapter" content="1">`). Book pages carry `hreflang="id"` and `hreflang="x-default"`, never `hreflang="en"`.
+- **Sitemap `lastmod`** comes from git history (`gitLastmods`), so build from a checkout with full history; a shallow clone fails `check-seo.ts` (R3). No `changefreq` or `priority`.
+- **Sidebar links:** `normalizeTocLinks` rewrites the `toc-*.js` links extensionless; stored progress paths keep `.html` (section 5).
+- **Check:** `bun run build` runs `checkIndexingOutput`; alone `bun run scripts/check-indexing-output.ts [outputDir]`. After a deploy that changes these rules, resubmit the sitemap with `GSC_OAUTH_REFRESH_TOKEN_TULIS` and the owner starts "Validate fix" in Search Console.
