@@ -17,7 +17,7 @@ Moved verbatim from `GEMINI.md` on 2026-11-15, when the always-loaded instructio
 
 ## Moved from section 9 on 2026-12-18 (LaTeX rules, protected block, checklist)
 
-Moved verbatim from `GEMINI.md` when it was cut to a summary per section; "this section" and "this file" mean that `GEMINI.md` section.
+Moved verbatim (one em dash replaced for the copy rules) from `GEMINI.md` when it was cut to a summary per section; "this section" and "this file" mean that `GEMINI.md` section.
 
 - **Read the formulas yourself:** every LaTeX audit and fix is done by reading the file line by line and checking each formula against its paragraph. `check-latex-support.ts` is an optional post-flight check and not a build gate; a clean run never replaces that reading.
 - **Order of work:** read the whole file and find every formula in it first, then fix them with targeted edits, then read the edited lines again.
@@ -64,7 +64,7 @@ Moved verbatim from `GEMINI.md` when it was cut to a summary per section; "this 
 
 ## Moved from section 10 on 2026-12-18 (MathJax loading and bfcache)
 
-Moved verbatim from `GEMINI.md` when it was cut to a summary per section; "this section" and "this file" mean that `GEMINI.md` section.
+Moved verbatim (three em dashes replaced for the copy rules) from `GEMINI.md` when it was cut to a summary per section; "this section" and "this file" mean that `GEMINI.md` section.
 
 - **`defer` Not `async` (mandatory):** The MathJax `<script>` in `books/_template/theme/head.hbs` MUST use `defer`, NEVER `async`. With `async`, the browser executes MathJax immediately when its file is served from cache (nearly 0ms). If this happens before the HTML body is fully parsed, MathJax scans an incomplete DOM and misses all formulas that appear later. With `defer`, MathJax is guaranteed to run ONLY after the full HTML is parsed.
   - ✅ CORRECT: `<script data-cfasync="false" defer src="...MathJax.js..."></script>`
