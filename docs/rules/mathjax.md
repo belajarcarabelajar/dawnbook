@@ -57,7 +57,7 @@ Moved verbatim from `GEMINI.md` when it was cut to a summary per section; "this 
   5. **Percentage Signs `%` in Math (CRITICAL):** The `%` character is a TeX comment delimiter. Inside ANY math block (`$ ... $` or `$$ ... $$`), a raw `%` or `\%` will cause MathJax/KaTeX to silently discard everything from that point to end-of-line, making the entire formula invisible. **MANDATORY RULE:** Every percentage sign in ordinary Markdown math (inline `$ ... $`, or a `$$` block that is not protected) MUST be written as `\text{\%}`. Inside a protected display block, write `\%` instead (see "Protected display block" above). Examples:
      - ✅ CORRECT: `$ 50 \text{\%} $` (inline)
      - ✅ CORRECT: `E_d = \frac{\% \Delta Q}{\% \Delta P}` as the formula line of a protected block
-     - ❌ WRONG: `$ 50\% $` (escaped `\%` — mdBook strips backslash, becomes raw `%`)
+     - ❌ WRONG: `$ 50\% $` (escaped `\%`: mdBook strips backslash, becomes raw `%`)
      - ❌ WRONG: `\text{\%}` inside a protected block (prints a literal "\%")
   6. **Formula Context:** Verify every formula matches the surrounding paragraph context and economic/mathematical meaning.
 - **Double-Nesting Forbidden:** Batch find-replace scripts that target `\text{\%}` WILL produce `\text{\text{\%}}` if the pattern already exists. NEVER run a second pass of `\%` → `\text{\%}` replacement. In ordinary Markdown math the correct form is `\text{\%}`, single nesting only; in a protected block it is `\%`.
@@ -66,11 +66,11 @@ Moved verbatim from `GEMINI.md` when it was cut to a summary per section; "this 
 
 Moved verbatim from `GEMINI.md` when it was cut to a summary per section; "this section" and "this file" mean that `GEMINI.md` section.
 
-- **`defer` Not `async` — MANDATORY:** The MathJax `<script>` in `books/_template/theme/head.hbs` MUST use `defer`, NEVER `async`. With `async`, the browser executes MathJax immediately when its file is served from cache (nearly 0ms). If this happens before the HTML body is fully parsed, MathJax scans an incomplete DOM and misses all formulas that appear later. With `defer`, MathJax is guaranteed to run ONLY after the full HTML is parsed.
+- **`defer` Not `async` (mandatory):** The MathJax `<script>` in `books/_template/theme/head.hbs` MUST use `defer`, NEVER `async`. With `async`, the browser executes MathJax immediately when its file is served from cache (nearly 0ms). If this happens before the HTML body is fully parsed, MathJax scans an incomplete DOM and misses all formulas that appear later. With `defer`, MathJax is guaranteed to run ONLY after the full HTML is parsed.
   - ✅ CORRECT: `<script data-cfasync="false" defer src="...MathJax.js..."></script>`
   - ❌ WRONG: `<script data-cfasync="false" async src="...MathJax.js..."></script>`
 - **sync-template.ts propagates head.hbs:** After editing `books/_template/theme/head.hbs`, ALWAYS run `bun run scripts/sync-template.ts` to propagate the change to all 37+ books. Never manually edit individual books' `head.hbs`.
-- **`pageshow` + bfcache Safety Net — MANDATORY in `shared-script.js`:** `books/shared-script.js` MUST contain a `pageshow` event listener with `e.persisted` check to call `MathJax.Hub.Queue(['Typeset', MathJax.Hub])`. This fixes iOS Safari swipe-gesture navigation (back-forward cache) where scripts do NOT re-execute and MathJax never re-renders the restored DOM.
+- **`pageshow` + bfcache Safety Net (mandatory in `shared-script.js`):** `books/shared-script.js` MUST contain a `pageshow` event listener with `e.persisted` check to call `MathJax.Hub.Queue(['Typeset', MathJax.Hub])`. This fixes iOS Safari swipe-gesture navigation (back-forward cache) where scripts do NOT re-execute and MathJax never re-renders the restored DOM.
   ```javascript
   window.addEventListener('pageshow', function(e) {
       if (e.persisted && window.MathJax && window.MathJax.Hub) {
