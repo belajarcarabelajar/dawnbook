@@ -378,7 +378,7 @@ describe("audit-full-gsc-index script", () => {
         );
       }) as unknown as typeof global.fetch;
 
-      expect(
+      await expect(
         getAccessTokenFromRefreshToken(
           "client-id-123",
           "client-secret-456",

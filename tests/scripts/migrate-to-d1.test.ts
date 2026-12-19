@@ -145,7 +145,7 @@ describe("scripts/migrate-to-d1.ts unit tests", () => {
       await writeFile(join(validBookDir, "src", "01.md"), "# Chapter 1");
 
       let callCount = 0;
-      expect(
+      await expect(
         runMigration({
           rootDir: tempDir,
           booksDir: tempDir,
@@ -172,7 +172,7 @@ describe("scripts/migrate-to-d1.ts unit tests", () => {
       await mkdir(join(validBookDir, "src"));
       await writeFile(join(validBookDir, "src", "01.md"), "# Chapter 1");
 
-      expect(
+      await expect(
         runMigration({
           rootDir: tempDir,
           booksDir: tempDir,

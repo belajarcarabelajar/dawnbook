@@ -353,7 +353,7 @@ function library(books: Record<string, Record<string, string>>): string {
 
 const SCRIPT = path.resolve(import.meta.dir, "../../scripts/check-book-structure.ts");
 
-function runCli(args: string[]): { exitCode: number; stdout: string } {
+function runCli(args: string[]): { exitCode: number | null; stdout: string } {
   const r = Bun.spawnSync(["bun", "run", SCRIPT, ...args], { stdout: "pipe", stderr: "pipe" });
   return { exitCode: r.exitCode, stdout: r.stdout.toString() };
 }

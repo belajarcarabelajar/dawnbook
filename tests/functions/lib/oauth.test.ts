@@ -26,7 +26,7 @@ describe("functions/lib/oauth.ts unit tests", () => {
   test("exchangeCode throws Error on non-2xx HTTP response from Google token endpoint", async () => {
     global.fetch = (async () => new Response("invalid_grant", { status: 400 })) as unknown as typeof fetch;
 
-    expect(
+    await expect(
       exchangeCode({
         code: "invalid_code",
         clientId: "client_id",
@@ -55,14 +55,14 @@ describe("functions/lib/oauth.ts unit tests", () => {
   test("fetchUserInfo throws Error on non-2xx HTTP response from Google userinfo endpoint", async () => {
     global.fetch = (async () => new Response("Unauthorized", { status: 401 })) as unknown as typeof fetch;
 
-    expect(fetchUserInfo("bad_token")).rejects.toThrow("Google userinfo failed: 401 Unauthorized");
+    await expect(fetchUserInfo("bad_token")).rejects.toThrow("Google userinfo failed: 401 Unauthorized");
   });
 
   test("fetchUserInfo throws Error when mandatory fields (sub, email) are missing", async () => {
     global.fetch = (async () =>
       new Response(JSON.stringify({ name: "User Without Sub Or Email" }), { status: 200 })) as unknown as typeof fetch;
 
-    expect(fetchUserInfo("token")).rejects.toThrow("Google userinfo missing required fields (sub, email)");
+    await expect(fetchUserInfo("token")).rejects.toThrow("Google userinfo missing required fields (sub, email)");
   });
 
   test("constantTimeEqual compares strings in constant time", () => {

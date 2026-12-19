@@ -29,7 +29,7 @@ const CLEAN = "Si petani berhenti sebentar dan mengusap kening. Kamu tahu artiny
 const PANDUAN = { word: "panduan", max: 2, firstChapterMax: 4 };
 const NO_CITATION = { skipCitationCaps: true };
 
-function runCli(args: string[]): { exitCode: number; stdout: string } {
+function runCli(args: string[]): { exitCode: number | null; stdout: string } {
   const r = Bun.spawnSync(["bun", "run", SCRIPT, ...args], { stdout: "pipe", stderr: "pipe" });
   return { exitCode: r.exitCode, stdout: r.stdout.toString() };
 }

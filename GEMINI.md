@@ -8,7 +8,7 @@ Rules for any AI agent working on Dawnbook. `AGENTS.md` and `CLAUDE.md` are syml
 
 ## 0. Commands
 
-Toolchain: Bun 1.4.5, mdBook v0.5.4 at `~/.cargo/bin/mdbook`, TypeScript run directly by Bun. Heavy jobs follow global A47; section 19 names the ones that stay local.
+Toolchain: Bun 1.5.0, mdBook v0.5.4 at `~/.cargo/bin/mdbook`, TypeScript run directly by Bun. Heavy jobs follow global A47; section 19 names the ones that stay local.
 
 | Task | Command |
 |---|---|

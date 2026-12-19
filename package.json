@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Platform open-source untuk kolaborasi dan publikasi buku edukasi berbasis Markdown dan mdBook.",
   "license": "MIT",
+  "packageManager": "bun@1.5.0",
   "scripts": {
     "build": "bun run scripts/build.ts",
     "typecheck": "tsc -p tsconfig.json && tsc -p functions/tsconfig.json",
@@ -27,13 +28,13 @@
     "@fontsource/syne": "5.3.0",
     "@mermaid-js/mermaid-cli": "12.2.0",
     "@resvg/resvg-js": "2.6.2",
-    "@types/bun": "1.4.5",
+    "@types/bun": "1.5.0",
     "katex": "0.17.0",
     "lighthouse": "13.6.0",
     "miniflare": "4.20260730.0",
     "opentype.js": "1.3.4",
     "satori": "0.63.2",
-    "typescript": "5.9.3"
+    "typescript": "7.1.2"
   },
   "workspaces": [
     "apps/*"
