@@ -34,7 +34,7 @@ function makeFixture(f: Fixture): { textFile: string; bookDir: string; root: str
   return { textFile, bookDir, root };
 }
 
-function runCli(args: string[]): { exitCode: number; stdout: string; stderr: string } {
+function runCli(args: string[]): { exitCode: number | null; stdout: string; stderr: string } {
   const r = Bun.spawnSync(["bun", "run", SCRIPT, ...args], { stdout: "pipe", stderr: "pipe" });
   return { exitCode: r.exitCode, stdout: r.stdout.toString(), stderr: r.stderr.toString() };
 }

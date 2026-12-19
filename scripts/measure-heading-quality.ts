@@ -129,7 +129,7 @@ export function formatMeasurement(m: Measurement, slug = ""): string {
   return out.join("\n") + "\n";
 }
 
-function git(root: string, args: string[]): { code: number; out: string; err: string } {
+function git(root: string, args: string[]): { code: number | null; out: string; err: string } {
   const r = Bun.spawnSync(["git", ...args], { cwd: root, stdout: "pipe", stderr: "pipe" });
   return { code: r.exitCode, out: r.stdout.toString(), err: r.stderr.toString() };
 }

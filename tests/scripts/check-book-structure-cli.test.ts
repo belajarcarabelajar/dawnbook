@@ -37,7 +37,7 @@ function library(books: Record<string, Record<string, string>>): string {
   return lib;
 }
 
-function runCli(args: string[]): { exitCode: number; stdout: string } {
+function runCli(args: string[]): { exitCode: number | null; stdout: string } {
   const r = Bun.spawnSync(["bun", "run", "scripts/check-book-structure.ts", ...args], { cwd: ROOT, stdout: "pipe", stderr: "pipe" });
   return { exitCode: r.exitCode, stdout: r.stdout.toString() };
 }
