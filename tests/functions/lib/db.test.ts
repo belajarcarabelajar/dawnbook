@@ -85,7 +85,7 @@ describe("functions/lib/db.ts unit tests", () => {
       } as any;
     };
 
-    expect(
+    await expect(
       upsertGoogleUser(env.DB, {
         id: "u1",
         google_sub: "g1",
@@ -140,7 +140,7 @@ describe("functions/lib/db.ts unit tests", () => {
       } as any;
     };
 
-    expect(
+    await expect(
       createSession(env.DB, {
         id: "s1",
         user_id: "u1",
