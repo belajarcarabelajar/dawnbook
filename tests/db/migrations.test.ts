@@ -57,7 +57,7 @@ describe("Database Migrations", () => {
     db.close();
   });
 
-  test("public book listing reads idx_books_status_created_at in order, without a temp sort", async () => {
+  test("public book listing reads idx_books_status_created_at_slug in order, without a temp sort", async () => {
     const sqlite = migratedDb();
     const seen: string[] = [];
     const prepare = (sql: string) => {
@@ -79,7 +79,33 @@ describe("Database Migrations", () => {
     expect(seen).toEqual([PUBLIC_LISTING_SQL]);
 
     const plan = (sqlite.query("EXPLAIN QUERY PLAN " + seen[0]).all() as { detail: string }[]).map((r) => r.detail);
-    expect(plan).toEqual(["SEARCH books USING INDEX idx_books_status_created_at (status=?)"]);
+    expect(plan).toEqual(["SEARCH books USING INDEX idx_books_status_created_at_slug (status=?)"]);
+    sqlite.close();
+  });
+
+  // /api/stats queries as D1 Insights recorded them on 2026-12-20. With slug in
+  // the index they never read the books row, so they skip the content_md pages.
+  test("0010: /api/stats release-range and monthly queries are answered from the covering index", () => {
+    const sqlite = migratedDb();
+    const plan = (sql: string) =>
+      (sqlite.query("EXPLAIN QUERY PLAN " + sql).all() as { detail: string }[]).map((r) => r.detail);
+    expect(
+      plan("SELECT MIN(created_at) AS first_release, MAX(created_at) AS last_release FROM books WHERE status = ?1 AND slug NOT IN (?2, ?3, ?4)"),
+    ).toEqual(["SEARCH books USING COVERING INDEX idx_books_status_created_at_slug (status=?)"]);
+    expect(
+      plan("SELECT strftime('%Y-%m', created_at) AS month, COUNT(*) AS count FROM books WHERE status = ?1 AND created_at >= ?2 AND slug NOT IN (?3, ?4, ?5) GROUP BY month ORDER BY month ASC"),
+    ).toEqual([
+      "SEARCH books USING COVERING INDEX idx_books_status_created_at_slug (status=? AND created_at>?)",
+      "USE TEMP B-TREE FOR GROUP BY",
+    ]);
+    sqlite.close();
+  });
+
+  test("0010 drops the two indexes the new one makes redundant, and can run twice", () => {
+    const sqlite = migratedDb();
+    sqlite.exec(readFileSync(join(MIGRATIONS_DIR, "0010_books_covering_index.sql"), "utf-8"));
+    const names = (sqlite.query("SELECT name FROM sqlite_master WHERE type = 'index' AND tbl_name = 'books' AND sql IS NOT NULL ORDER BY name").all() as { name: string }[]).map((r) => r.name);
+    expect(names).toEqual(["idx_books_status_created_at_slug", "idx_books_subject_label", "idx_books_view_count"]);
     sqlite.close();
   });
 });
