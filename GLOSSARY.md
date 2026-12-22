@@ -27,3 +27,8 @@ Terms used in Dawnbook plans, specs, rules and tests. Meanings only; decisions l
 - **Quiz block:** the section and JSON data added at the end of a chapter page that holds that chapter's quiz questions without their source quotes.
 - **Quiz key:** the chapter's output path inside its book (`content/NN_<name>.html`), which names one chapter quiz in the data and on the page.
 - **Pilot quiz book:** one of the four free books whose chapters carry a quiz in the first release.
+- **Front cover:** the portrait cover of a book, with its title, subtitle and author.
+- **Cover art:** the square illustration without text (`cover.svg`), used on share cards.
+- **Cover brief:** the per-book record of cover type, subtitle, concept, colours, fonts and motif sources, approved before drawing.
+- **Cover type:** one of the eight visual approaches a front cover can take.
+- **Text slot:** a text element in a front cover marked as title, subtitle or author.
