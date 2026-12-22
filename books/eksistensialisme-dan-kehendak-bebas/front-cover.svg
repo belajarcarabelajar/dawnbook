@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<linearGradient id="fold" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#2a0815"/>
+<stop offset="0.38" stop-color="#8c2440"/>
+<stop offset="0.62" stop-color="#6a1832"/>
+<stop offset="1" stop-color="#2a0815"/>
+</linearGradient>
+<linearGradient id="fall" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1c070f" stop-opacity="0.75"/>
+<stop offset="0.35" stop-color="#1c070f" stop-opacity="0.15"/>
+<stop offset="0.8" stop-color="#1c070f" stop-opacity="0"/>
+<stop offset="1" stop-color="#1c070f" stop-opacity="0.45"/>
+</linearGradient>
+<radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="500" cy="1030" r="560">
+<stop offset="0.3" stop-color="#8c2440" stop-opacity="0.55"/>
+<stop offset="1" stop-color="#8c2440" stop-opacity="0"/>
+</radialGradient>
+<filter id="grain" x="0" y="0" width="1" height="1">
+<feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="5"/>
+<feColorMatrix values="0 0 0 0 0.11  0 0 0 0 0.03  0 0 0 0 0.06  0 0 0 0.8 -0.34"/>
+</filter>
+<filter id="soft" x="-0.3" y="-0.3" width="1.6" height="1.6">
+<feGaussianBlur stdDeviation="7"/>
+</filter>
+<clipPath id="spot">
+<path d="M210 1052 A290 290 0 0 1 790 1052 A290 158 0 0 1 210 1052Z"/>
+</clipPath>
+<clipPath id="floor">
+<rect x="0" y="1052" width="1000" height="206"/>
+</clipPath>
+</defs>
+<rect width="1000" height="1500" fill="#1c070f"/>
+<rect y="1052" width="1000" height="206" fill="#35101f"/>
+<rect y="500" width="1000" height="758" fill="url(#glow)"/>
+<g clip-path="url(#spot)">
+<rect x="200" y="700" width="600" height="560" fill="#f2d08a"/>
+<rect x="200" y="1052" width="600" height="220" fill="#fff4dc"/>
+</g>
+<path d="M-236 1052L-972 1258M-190 1052L-880 1258M-144 1052L-788 1258M-98 1052L-696 1258M-52 1052L-604 1258M-6 1052L-512 1258M40 1052L-420 1258M86 1052L-328 1258M132 1052L-236 1258M178 1052L-144 1258M224 1052L-52 1258M270 1052L40 1258M316 1052L132 1258M362 1052L224 1258M408 1052L316 1258M454 1052L408 1258M500 1052L500 1258M546 1052L592 1258M592 1052L684 1258M638 1052L776 1258M684 1052L868 1258M730 1052L960 1258M776 1052L1052 1258M822 1052L1144 1258M868 1052L1236 1258M914 1052L1328 1258M960 1052L1420 1258M1006 1052L1512 1258M1052 1052L1604 1258M1098 1052L1696 1258M1144 1052L1788 1258M1190 1052L1880 1258M1236 1052L1972 1258" fill="none" stroke="#1c070f" stroke-width="3" opacity="0.42"/>
+<g clip-path="url(#spot)" fill="#b97a45">
+<path d="M412 1164 L464 1164 L606 1052 L532 1052Z" fill="#dcb890"/>
+<g transform="translate(568 1055) scale(1.32)">
+<ellipse cx="3" cy="-186" rx="14" ry="17" transform="rotate(10 3 -186)"/>
+<path d="M-5 -174 L9 -174 L9 -164 C20 -160 29 -156 32 -144 L42 -114 C44 -108 43 -104 39 -100 L25 -88 L25 -80 L22 -78 L23 -10 L35 -4 C38 -2 37 1 33 1 L13 1 C11 1 10 -1 10 -4 L3 -74 L0 -74 L-5 -4 C-5 0 -7 1 -10 1 L-22 1 C-26 1 -26 -3 -23 -5 L-17 -10 L-20 -80 L-23 -82 L-22 -122 L-26 -100 L-27 -76 C-28 -69 -36 -69 -36 -76 L-36 -104 L-31 -144 C-29 -156 -19 -160 -5 -164Z M24 -126 L23 -101 L32 -110Z"/>
+</g>
+</g>
+<g transform="translate(436 1166) scale(1.02)" fill="#1c070f">
+<ellipse cx="3" cy="-186" rx="14" ry="17" transform="rotate(10 3 -186)"/>
+<path d="M-5 -174 L9 -174 L9 -164 C20 -160 29 -156 32 -144 L42 -114 C44 -108 43 -104 39 -100 L25 -88 L25 -80 L22 -78 L23 -10 L35 -4 C38 -2 37 1 33 1 L13 1 C11 1 10 -1 10 -4 L3 -74 L0 -74 L-5 -4 C-5 0 -7 1 -10 1 L-22 1 C-26 1 -26 -3 -23 -5 L-17 -10 L-20 -80 L-23 -82 L-22 -122 L-26 -100 L-27 -76 C-28 -69 -36 -69 -36 -76 L-36 -104 L-31 -144 C-29 -156 -19 -160 -5 -164Z M24 -126 L23 -101 L32 -110Z"/>
+</g>
+<path d="M0 0 L74 0 L50 30 L-24 30Z" transform="translate(241 1185) rotate(-8)" fill="#1c070f" opacity="0.55"/>
+<path d="M0 0 L74 0 L50 30 L-24 30Z" transform="translate(238 1180) rotate(-8)" fill="#fff4dc"/>
+<path d="M0 0 L74 0 L68 28 L-6 28Z" transform="translate(523 1224) rotate(4)" fill="#1c070f" opacity="0.55"/>
+<path d="M0 0 L74 0 L68 28 L-6 28Z" transform="translate(520 1219) rotate(4)" fill="#fff4dc"/>
+<path d="M0 0 L78 0 L104 32 L26 32Z" transform="translate(693 1201) rotate(-5)" fill="#1c070f" opacity="0.55"/>
+<path d="M0 0 L78 0 L104 32 L26 32Z" transform="translate(690 1196) rotate(-5)" fill="#fff4dc"/>
+<rect y="1258" width="1000" height="10" fill="#6a1832"/>
+<rect y="1268" width="1000" height="260" fill="#1c070f"/>
+<path d="M-14 -20C-14 330 -14 720 -14 1290Q6 1312 26 1290C9.6 720 15.2 330 19.2 -20Z" fill="url(#fold)"/>
+<path d="M19.2 -20C15.2 330 9.6 720 26 1290Q46 1312 66 1290C33.2 720 44.4 330 52.4 -20Z" fill="url(#fold)"/>
+<path d="M52.4 -20C44.4 330 33.2 720 66 1290Q86 1312 106 1290C56.8 720 73.6 330 85.6 -20Z" fill="url(#fold)"/>
+<path d="M85.6 -20C73.6 330 56.8 720 106 1290Q126 1312 146 1290C80.4 720 102.8 330 118.8 -20Z" fill="url(#fold)"/>
+<path d="M118.8 -20C102.8 330 80.4 720 146 1290Q166 1312 186 1290C104 720 132 330 152 -20Z" fill="url(#fold)"/>
+<path d="M1014 -20C1014 330 1014 720 1014 1290Q994 1312 974 1290C990.4 720 984.8 330 980.8 -20Z" fill="url(#fold)"/>
+<path d="M980.8 -20C984.8 330 990.4 720 974 1290Q954 1312 934 1290C966.8 720 955.6 330 947.6 -20Z" fill="url(#fold)"/>
+<path d="M947.6 -20C955.6 330 966.8 720 934 1290Q914 1312 894 1290C943.2 720 926.4 330 914.4 -20Z" fill="url(#fold)"/>
+<path d="M914.4 -20C926.4 330 943.2 720 894 1290Q874 1312 854 1290C919.6 720 897.2 330 881.2 -20Z" fill="url(#fold)"/>
+<path d="M881.2 -20C897.2 330 919.6 720 854 1290Q834 1312 814 1290C896 720 868 330 848 -20Z" fill="url(#fold)"/>
+<path d="M0 -20 L152 -20 C132 330 104 720 186 1290 Q168 1300 150 1300 L0 1300Z" fill="url(#fall)"/>
+<path d="M1000 -20 L848 -20 C868 330 896 720 814 1290 Q832 1300 850 1300 L1000 1300Z" fill="url(#fall)"/>
+<rect width="1000" height="1500" filter="url(#grain)"/>
+<text data-slot="title" data-font="dm-serif-display-400" x="500" y="150" font-size="90.4" fill="#f2d08a" text-anchor="middle">Eksistensialisme</text>
+<text data-slot="title" data-font="dm-serif-display-400" x="500" y="218" font-size="58" fill="#f2d08a" text-anchor="middle">dan</text>
+<text data-slot="title" data-font="dm-serif-display-400" x="500" y="350" font-size="147.8" fill="#f2d08a" text-anchor="middle">Kehendak</text>
+<text data-slot="title" data-font="dm-serif-display-400" x="500" y="566" font-size="254.4" fill="#f2d08a" text-anchor="middle">Bebas</text>
+<text data-slot="subtitle" data-font="dm-sans-500" x="500" y="1352" font-size="38" fill="#fff4dc" text-anchor="middle">Hidup tanpa naskah</text>
+<text data-slot="subtitle" data-font="dm-sans-500" x="500" y="1400" font-size="38" fill="#fff4dc" text-anchor="middle">dan beratnya memilih sendiri</text>
+<text data-slot="author" data-font="dm-sans-500" x="500" y="1460" font-size="36" fill="#f2d08a" text-anchor="middle">Iwan Kurniawan</text>
+</svg>

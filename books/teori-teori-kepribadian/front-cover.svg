@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<clipPath id="f"><path d="M96 432 C92 700 104 930 190 1130 C262 1292 384 1424 500 1424 C616 1424 738 1292 810 1130 C896 930 908 700 904 432Z"/></clipPath>
+<clipPath id="t0"><rect x="0" y="432" width="500" height="356"/></clipPath>
+<clipPath id="t1"><rect x="500" y="432" width="500" height="356"/></clipPath>
+<clipPath id="t2"><rect x="0" y="788" width="500" height="356"/></clipPath>
+<clipPath id="t3"><rect x="500" y="788" width="500" height="356"/></clipPath>
+<clipPath id="t4"><rect x="0" y="1144" width="500" height="356"/></clipPath>
+<clipPath id="t5"><rect x="500" y="1144" width="500" height="356"/></clipPath>
+</defs>
+<rect width="1000" height="1500" fill="#6b3fc9"/>
+<rect x="0" y="432" width="500" height="356" fill="#2fc7a6"/>
+<g clip-path="url(#t0)">
+<path d="M96 432 C92 700 104 930 190 1130 C262 1292 384 1424 500 1424 C616 1424 738 1292 810 1130 C896 930 908 700 904 432Z" fill="#fff3df"/>
+<g clip-path="url(#f)">
+<circle cx="296" cy="610" r="236" fill="#ffb52e"/>
+<circle cx="296" cy="610" r="192" fill="#fff3df"/>
+<circle cx="296" cy="610" r="148" fill="#ffb52e"/>
+<circle cx="296" cy="610" r="104" fill="#1a1230"/>
+<circle cx="296" cy="610" r="42" fill="#fff3df"/>
+</g>
+</g>
+<rect x="500" y="432" width="500" height="356" fill="#1a1230"/>
+<g clip-path="url(#t1)">
+<path d="M96 432 C92 700 104 930 190 1130 C262 1292 384 1424 500 1424 C616 1424 738 1292 810 1130 C896 930 908 700 904 432Z" fill="#ff6a4d"/>
+<g clip-path="url(#f)">
+<path d="M704 462L862 736H546Z" fill="#1a1230"/>
+<path d="M704 562L780 692H628Z" fill="#fff3df"/>
+</g>
+</g>
+<rect x="0" y="788" width="500" height="356" fill="#1a1230"/>
+<g clip-path="url(#t2)">
+<path d="M96 432 C92 700 104 930 190 1130 C262 1292 384 1424 500 1424 C616 1424 738 1292 810 1130 C896 930 908 700 904 432Z" fill="#1a1230"/>
+<g clip-path="url(#f)">
+<rect x="58" y="788" width="26" height="356" fill="#2fc7a6"/>
+<rect x="110" y="788" width="26" height="356" fill="#2fc7a6"/>
+<rect x="162" y="788" width="26" height="356" fill="#2fc7a6"/>
+<rect x="214" y="788" width="26" height="356" fill="#2fc7a6"/>
+<rect x="266" y="788" width="26" height="356" fill="#2fc7a6"/>
+<rect x="318" y="788" width="26" height="356" fill="#2fc7a6"/>
+<rect x="370" y="788" width="26" height="356" fill="#2fc7a6"/>
+<rect x="422" y="788" width="26" height="356" fill="#2fc7a6"/>
+<rect x="474" y="788" width="26" height="356" fill="#2fc7a6"/>
+<path d="M500 700C486 830 452 930 408 1012Q398 1040 430 1040H500Z" fill="#1a1230" stroke="#1a1230" stroke-width="44"/>
+<path d="M500 700C486 830 452 930 408 1012Q398 1040 430 1040H500Z" fill="#2fc7a6"/>
+</g>
+</g>
+<rect x="500" y="788" width="500" height="356" fill="#ff6a4d"/>
+<g clip-path="url(#t3)">
+<path d="M96 432 C92 700 104 930 190 1130 C262 1292 384 1424 500 1424 C616 1424 738 1292 810 1130 C896 930 908 700 904 432Z" fill="#fff3df"/>
+<g clip-path="url(#f)">
+<path d="M530 1050V1144" stroke="#ff6a4d" stroke-width="8"/>
+<path d="M590 788V1144" stroke="#ff6a4d" stroke-width="8"/>
+<path d="M650 788V1144" stroke="#ff6a4d" stroke-width="8"/>
+<path d="M710 788V1144" stroke="#ff6a4d" stroke-width="8"/>
+<path d="M770 788V1144" stroke="#ff6a4d" stroke-width="8"/>
+<path d="M830 788V1144" stroke="#ff6a4d" stroke-width="8"/>
+<path d="M500 818H1000" stroke="#ff6a4d" stroke-width="8"/>
+<path d="M500 878H1000" stroke="#ff6a4d" stroke-width="8"/>
+<path d="M500 938H1000" stroke="#ff6a4d" stroke-width="8"/>
+<path d="M500 998H1000" stroke="#ff6a4d" stroke-width="8"/>
+<path d="M500 1058H1000" stroke="#ff6a4d" stroke-width="8"/>
+<path d="M500 1118H1000" stroke="#ff6a4d" stroke-width="8"/>
+<path d="M500 700C514 830 548 930 592 1012Q602 1040 570 1040H500Z" fill="#fff3df" stroke="#fff3df" stroke-width="44"/>
+<path d="M500 700C514 830 548 930 592 1012Q602 1040 570 1040H500Z" fill="#ff6a4d"/>
+</g>
+</g>
+<rect x="0" y="1144" width="500" height="356" fill="#ffb52e"/>
+<g clip-path="url(#t4)">
+<path d="M96 432 C92 700 104 930 190 1130 C262 1292 384 1424 500 1424 C616 1424 738 1292 810 1130 C896 930 908 700 904 432Z" fill="#fff3df"/>
+<g clip-path="url(#f)">
+<path d="M500 1210Q390 1206 300 1168Q314 1352 500 1360Z" fill="#1a1230"/>
+<path d="M500 1282H462L424 1250M462 1282L424 1316M424 1250L384 1230M424 1250L384 1268M384 1230L346 1212M424 1316L390 1316M384 1268L354 1262" fill="none" stroke="#ffb52e" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="462" cy="1282" r="11" fill="#ffb52e"/>
+<circle cx="424" cy="1250" r="11" fill="#ffb52e"/>
+<circle cx="424" cy="1316" r="11" fill="#ffb52e"/>
+<circle cx="384" cy="1230" r="11" fill="#ffb52e"/>
+<circle cx="384" cy="1268" r="11" fill="#ffb52e"/>
+</g>
+</g>
+<rect x="500" y="1144" width="500" height="356" fill="#2fc7a6"/>
+<g clip-path="url(#t5)">
+<path d="M96 432 C92 700 104 930 190 1130 C262 1292 384 1424 500 1424 C616 1424 738 1292 810 1130 C896 930 908 700 904 432Z" fill="#6b3fc9"/>
+<g clip-path="url(#f)">
+<path d="M500 1210Q610 1206 700 1168Q686 1352 500 1360Z" fill="#fff3df"/>
+<clipPath id="m"><path d="M500 1210Q610 1206 700 1168Q686 1352 500 1360Z"/></clipPath>
+<g clip-path="url(#m)">
+<path d="M492 1256q26 -36 52 0t52 0t52 0t52 0" fill="none" stroke="#6b3fc9" stroke-width="16"/>
+<path d="M492 1300q26 -36 52 0t52 0t52 0t52 0" fill="none" stroke="#6b3fc9" stroke-width="16"/>
+</g>
+</g>
+</g>
+<text data-slot="title" data-font="archivo-black-400" x="58" y="166" font-size="136" fill="#fff3df">Teori-teori</text>
+<text data-slot="title" data-font="archivo-black-400" x="58" y="296" font-size="136" fill="#fff3df">Kepribadian</text>
+<text data-slot="subtitle" data-font="archivo-600" x="64" y="384" font-size="37" fill="#fff3df">Enam sudut pandang tentang mengapa kita berbeda</text>
+<text data-slot="author" data-font="archivo-600" x="60" y="1450" font-size="38" fill="#1a1230">Iwan Kurniawan</text>
+</svg>

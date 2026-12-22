@@ -1,7 +1,7 @@
 {
   "type": "diagram",
   "subtitle": "Kenapa sayap bisa mengangkat pesawat ratusan ton",
-  "concept": "One wing cross-section in signal red sits low on the cover, tilted slightly nose up, while eight to ten navy smoke lines from a wind tunnel run edge to edge, crowd together over its curved top and bend downward behind it. The title sits in the calm air above, its left edge lined up with the start of the lines. Pale clear blue is thin high air, navy keeps every line sharp, red marks the one test piece everyone looks at. No aircraft and no labels.",
+  "concept": "One wing cross-section in signal red fills the width of the cover, nose slightly up, with the word \"Airfoil\" set in white inside it, so the last word of the title is the test piece. Twelve navy smoke lines from a wind tunnel run edge to edge on white, computed from the real flow around this shape: they crowd together and thin out over the curved top and bend downward behind the tail. The rest of the title sits in the calm pale blue air above. No aircraft and no labels.",
   "palette": [
     "#cdeaf7",
     "#12355b",

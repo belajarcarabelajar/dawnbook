@@ -1,13 +1,14 @@
 {
   "type": "scene",
   "subtitle": "Hidup tanpa naskah dan beratnya memilih sendiri",
-  "concept": "Seen from the back row, a tiny figure stands alone on a huge bare stage inside one pool of warm light. The curtain is open and three blank script pages lie on the boards. The title hangs in the dark space above the stage, \"Kehendak Bebas\" largest, so the actor looks up at it. Deep wine is the theatre curtain, straw yellow the lamp, near black the empty wings. The figure is a plain silhouette with no face.",
+  "concept": "Seen from the back row, a small figure stands alone on a bare stage inside one pool of warm light, and the lamp throws a shadow larger than the actor onto the back wall: the weight of choosing alone. The curtain is open and three blank script pages lie on the boards. The title hangs in the dark opening between the curtains, \"Bebas\" largest. Deep wine is the theatre curtain, straw yellow the lamp, near black the empty wings. The figure is a plain silhouette with no face.",
   "palette": [
     "#4a1026",
     "#f2d08a",
     "#1c070f",
     "#8c2440",
-    "#fff4dc"
+    "#fff4dc",
+    "#b97a45"
   ],
   "fonts": [
     "dm-serif-display-400",
