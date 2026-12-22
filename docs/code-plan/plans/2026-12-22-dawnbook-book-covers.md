@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-12-22-dawnbook-book-covers
-status: InProgress
+status: Complete
 version: 1
 runner_contract: true
 defaults:
@@ -451,3 +451,13 @@ All acceptance criteria hold with commands and exit codes recorded here, the rev
 | `Batch 2` | Approve, with the new Hydrology cloud | 2026-12-22 |
 | `Batch 3` | Approve, with a new runner on Pengaruh Uang terhadap Kebahagiaan | 2026-12-22 |
 | `Batch 4` | Approve, with a new hand on Psikologi di Balik Keputusan Finansial Kita | 2026-12-22 |
+
+## Follow-up backlog
+
+| Item | Class | Note |
+|---|---|---|
+| Translate the search box, subject filter and sort menu of the homepage (`scripts/builder/template-engine.ts`) | LATER | `defer: labels only, when the homepage texts are next edited` |
+
+## Closeout status
+
+Closed by the owner on 2026-12-22. `plan-closeout.mjs --readiness`: READY, 0 open steps, 0 open follow-ups; T1 to T11 proven by their commands, T12 and T13 by the evidence written above. The path rule of the middleware shipped first, in pull request #337.
