@@ -32,6 +32,10 @@ document.addEventListener('DOMContentLoaded', function() {
           el.textContent = catalog[key];
         }
       });
+      document.querySelectorAll('[data-i18n-placeholder]').forEach(function(el) {
+        var text = catalog[el.getAttribute('data-i18n-placeholder')];
+        if (text) el.setAttribute('placeholder', text);
+      });
     }
   }
 
