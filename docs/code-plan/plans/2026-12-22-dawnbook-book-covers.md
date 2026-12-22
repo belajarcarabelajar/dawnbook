@@ -421,7 +421,7 @@ The chosen spike covers are the starting point for seven of these books.
 - [x] Step 5: Independent reviewer audits the diff against the acceptance criteria; fix findings.
 - [ ] Step 6: Push, open the PR with `Refs #<plan issue>`, and sync the plan. Merge and deploy wait for the owner.
 
-**Evidence (2026-12-22):** typecheck exit 0; 35 targeted test files: exit 0, 652 pass, 0 fail; full build from an internal-disk checkout with premium books present: exit 0. Local Pages server: covers carry a one-year `Cache-Control`, `/`, `/books/`, `/api/` and `/manifest.json` stay `no-store`. Browser at 360, 820 and 1440 px in both themes: 2, 4 and 5 columns, no sideways scroll, search, subject filter, sort, pin (also after a reload), Tab order and Enter all work. 15 sampled chapter cards are byte-identical to the live ones. A reviewer read the diff and reported 7 findings; all fixed in `c83c381`.
+**Evidence (2026-12-22):** typecheck exit 0; 35 targeted test files: exit 0, 652 pass, 0 fail; full build from an internal-disk checkout with premium books present: exit 0. Local Pages server: covers carry a one-year `Cache-Control`, `/`, `/books/`, `/api/` and `/manifest.json` stay `no-store`. Browser at 360, 820 and 1440 px in both themes: 2, 4 and 5 columns, no sideways scroll, search, subject filter, sort, pin (also after a reload), Tab order and Enter all work. 15 sampled chapter cards are byte-identical to the live ones. A reviewer read the diff and reported 7 findings, fixed in `c83c381`; the second round answered "correct" with two small points, fixed in `e887d32` and `999624c`. Windows of 1351 to 1700 px show 5 columns, 1280 px shows 4, so that author names stay on one line.
 
 ## Assumptions and open questions
 
