@@ -78,7 +78,8 @@ describe("hub (scripts/builder/template-engine.ts)", () => {
   async function renderHub(): Promise<{ index: string; manifest: Record<string, unknown> }> {
     premiumOnly("buku-premium");
     const out = await tempDir();
-    await generateSitePages(ROOT, out, [book("buku-premium"), book("buku-gratis")], {});
+    const covers = { "buku-gratis": { small: "/covers/buku-gratis-320.webp", large: "/covers/buku-gratis-640.webp" } };
+    await generateSitePages(ROOT, out, [book("buku-premium"), book("buku-gratis")], covers, {});
     return {
       index: await readFile(join(out, "index.html"), "utf8"),
       manifest: JSON.parse(await readFile(join(out, "manifest.json"), "utf8")),
@@ -98,13 +99,13 @@ describe("hub (scripts/builder/template-engine.ts)", () => {
     expect((manifest.chapters as Record<string, string[]>)["buku-gratis"]).toEqual(chaptersOf("buku-gratis"));
   });
 
-  test("a premium book is hidden from the hub and a free card keeps the FREE label", async () => {
+  test("a premium book is hidden from the hub and a free card stays listed", async () => {
     const { index } = await renderHub();
     expect(index).not.toContain(`data-slug="buku-premium"`);
     expect(index).not.toContain("/books/buku-premium/");
     expect(index).not.toContain("data-premium");
     expect(card(index, "buku-gratis")).not.toContain("Premium");
-    expect(card(index, "buku-gratis")).toContain("FREE");
+    expect(card(index, "buku-gratis")).toContain("Judul buku-gratis");
   });
 });
 

@@ -84,7 +84,7 @@ describe("Build Script & Modular Builder (scripts/build.ts)", () => {
     const gen = async (env: Record<string, string | undefined>) => {
       const dir = mkdtempSync(join(tmpdir(), "dawnbook-f106-"));
       try {
-        await generateSitePages(rootDir, dir, builtBooks as any, env);
+        await generateSitePages(rootDir, dir, builtBooks as any, { "test-book": { small: "/covers/test-book-320.webp", large: "/covers/test-book-640.webp" } }, env);
         return dir;
       } catch (err) {
         rmSync(dir, { recursive: true, force: true });

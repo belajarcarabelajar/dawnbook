@@ -32,7 +32,8 @@ const pages: Record<string, string> = {};
 beforeAll(async () => {
   mkdirSync(SCRATCH, { recursive: true });
   outDir = mkdtempSync(join(SCRATCH, "run-"));
-  await generateSitePages(ROOT, outDir, BOOKS as any, {});
+  const covers = Object.fromEntries(BOOKS.map((b) => [b.slug, { small: `/covers/${b.slug}-320.webp`, large: `/covers/${b.slug}-640.webp` }]));
+  await generateSitePages(ROOT, outDir, BOOKS as any, covers, {});
   for (const name of readdirSync(outDir)) {
     if (name.endsWith(".html")) pages[name] = readFileSync(join(outDir, name), "utf8");
   }

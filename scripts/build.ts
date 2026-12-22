@@ -11,6 +11,7 @@ import { runVoiceGate } from "./check-voice";
 import { runStructureGate } from "./check-book-structure";
 import { checkIndexingOutput } from "./check-indexing-output";
 import { renderOgCards } from "./render-og-cards";
+import { writeCoverImages } from "./covers/images";
 import { normalizeTocLinks } from "./builder/normalize-toc-links";
 import { syncPremiumBooksForRepo } from "./premium-sync";
 import { PREMIUM_MEDIA_DIR, stagePremiumMedia } from "./premium/move-media";
@@ -75,9 +76,14 @@ async function build() {
     `  → ${builtStats.totalChapters} chapters, ${builtStats.contributors.total} contributors`,
   );
 
+  console.log("Writing cover images...");
+  const premium = new Set(premiumSlugs());
+  const listedSlugs = builtBooks.map((b) => b.slug).filter((slug) => !premium.has(slug));
+  const covers = await writeCoverImages(rootDir, outputDir, listedSlugs);
+
   console.log("Generating premium hub site...");
 
-  await generateSitePages(rootDir, outputDir, builtBooks);
+  await generateSitePages(rootDir, outputDir, builtBooks, covers);
 
   await copyAssets(rootDir, outputDir);
 

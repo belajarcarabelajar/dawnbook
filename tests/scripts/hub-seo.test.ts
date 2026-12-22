@@ -39,7 +39,7 @@ const pages: Record<string, string> = {};
 beforeAll(async () => {
   outDir = mkdtempSync(join(tmpdir(), "dawnbook-hub-seo-"));
   try {
-    await generateSitePages(ROOT, outDir, builtBooks, {});
+    await generateSitePages(ROOT, outDir, builtBooks, { "seo-fixture": { small: "/covers/seo-fixture-320.webp", large: "/covers/seo-fixture-640.webp" } }, {});
     for (const name of ALL) pages[name] = readFileSync(join(outDir, name), "utf8");
   } finally {
     rmSync(outDir, { recursive: true, force: true });

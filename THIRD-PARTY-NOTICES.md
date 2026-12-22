@@ -87,6 +87,28 @@ https://raw.githubusercontent.com/google/fonts/main/ofl/syne/OFL.txt and
 https://raw.githubusercontent.com/google/fonts/main/ofl/epilogue/OFL.txt; the
 installed `@fontsource` packages declare `OFL-1.1` in their `package.json`.
 
+## Lucide icons
+
+- Location: the eye and pin outlines in `scripts/builder/book-grid.ts`, inlined
+  into the book cards on the homepage.
+- Upstream: https://github.com/lucide-icons/lucide
+- Licence: ISC License. Copyright (c) 2026 Lucide Icons and Contributors.
+
+  Permission to use, copy, modify, and/or distribute this software for any
+  purpose with or without fee is hereby granted, provided that the above
+  copyright notice and this permission notice appear in all copies.
+
+  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+Licence checked 2026-12-22 at
+https://raw.githubusercontent.com/lucide-icons/lucide/main/LICENSE.
+
 ## Book cover fonts
 
 - Location: not stored in this repository. At build time `scripts/covers/` reads

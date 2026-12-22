@@ -94,7 +94,6 @@ function setPinned(arr: string[]): void {
 }
 
 function togglePin(e: MouseEvent, slug: string): void {
-  e.preventDefault();
   e.stopPropagation();
   let pinned = getPinned();
   if (pinned.includes(slug)) {
@@ -142,13 +141,13 @@ function reorderBooks(): void {
     const bData = bookDataMap.get(slug);
     const cardSubject = bData && bData.subject_label ? bData.subject_label : "";
     const titleEl = card.querySelector("h3");
-    const titleText = titleEl ? titleEl.innerText.toLowerCase() : "";
+    const titleText = titleEl ? titleEl.textContent.toLowerCase() : "";
 
     let visible = true;
     if (filterVal && cardSubject !== filterVal) visible = false;
     if (searchVal && !titleText.includes(searchVal)) visible = false;
 
-    card.style.display = visible ? "flex" : "none";
+    card.hidden = !visible;
   });
 
   cards.sort((a, b) => {
@@ -185,25 +184,10 @@ function reorderBooks(): void {
 
   cards.forEach((card) => {
     const slug = card.getAttribute("data-slug") || "";
-    const btn = card.querySelector(".pin-toggle-btn") as HTMLElement | null;
-    if (pinnedSet.has(slug)) {
-      card.style.borderColor = "var(--color-primary)";
-      card.style.background =
-        "var(--color-surface-hover, rgba(255,255,255,0.02))";
-      if (btn) {
-        btn.style.filter = "grayscale(0)";
-        btn.style.opacity = "1";
-        btn.style.transform = "scale(1.2)";
-      }
-    } else {
-      card.style.borderColor = "";
-      card.style.background = "";
-      if (btn) {
-        btn.style.filter = "grayscale(1)";
-        btn.style.opacity = "0.3";
-        btn.style.transform = "scale(1)";
-      }
-    }
+    const isPinned = pinnedSet.has(slug);
+    card.classList.toggle("is-pinned", isPinned);
+    const btn = card.querySelector(".pin-toggle-btn");
+    if (btn) btn.setAttribute("aria-pressed", String(isPinned));
     container.appendChild(card);
   });
 }
@@ -224,23 +208,18 @@ function loadBookMetadata(): void {
             const viewBadge = card.querySelector(
               ".view-count-badge",
             ) as HTMLElement | null;
-            const subjectWrapper = card.querySelector(
-              ".subject-label-wrapper",
-            ) as HTMLElement | null;
+            const viewCount = card.querySelector(".view-count");
             const subjectChip = card.querySelector(
               ".subject-label-chip",
             ) as HTMLElement | null;
-            if (viewBadge) {
-              viewBadge.innerText = "👁 " + (b.view_count || 0);
-              viewBadge.style.display = "inline-block";
+            if (viewBadge && viewCount) {
+              viewCount.textContent = String(b.view_count || 0);
+              viewBadge.hidden = false;
             }
-            if (subjectWrapper && subjectChip && b.subject_label) {
-              subjectChip.innerText = b.subject_label;
-              subjectWrapper.style.display = "inline-block";
-              subjectWrapper.style.cursor = "pointer";
-              subjectWrapper.onclick = (e) => {
-                e.preventDefault();
-                e.stopPropagation();
+            if (subjectChip && b.subject_label) {
+              subjectChip.textContent = b.subject_label;
+              subjectChip.hidden = false;
+              subjectChip.onclick = () => {
                 const filter = document.getElementById(
                   "subject-filter",
                 ) as HTMLSelectElement | null;

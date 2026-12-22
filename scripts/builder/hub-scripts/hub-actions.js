@@ -11,9 +11,8 @@
     },
   };
 
-  // Capture phase on the document, so a pin click is stopped before the card
-  // link and the document-level menu closer in hub-runtime see it, as the old
-  // inline handler on the button did.
+  // Capture phase on the document, so a pin click is stopped before the
+  // document-level menu closer in hub-runtime sees it.
   document.addEventListener(
     "click",
     function (event) {
@@ -21,7 +20,6 @@
       if (!target || typeof target.closest !== "function") return;
       var pin = target.closest("[data-pin]");
       if (pin) {
-        event.preventDefault();
         window.togglePin(event, pin.getAttribute("data-pin"));
         return;
       }
