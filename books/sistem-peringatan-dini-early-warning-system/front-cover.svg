@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<filter id="st" x="0" y="0" width="1000" height="1500" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="4"/>
+<feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  9 0 0 0 -4.4" result="n"/>
+<feComposite in="SourceGraphic" in2="n" operator="in"/>
+</filter>
+<radialGradient id="g560" gradientUnits="userSpaceOnUse" cx="80" cy="1420" r="560">
+<stop offset="0.8" stop-color="#e08a1c" stop-opacity="0.95"/>
+<stop offset="0.94" stop-color="#e08a1c" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="g418" gradientUnits="userSpaceOnUse" cx="80" cy="1420" r="418">
+<stop offset="0.789" stop-color="#d9621a" stop-opacity="0.95"/>
+<stop offset="0.94" stop-color="#d9621a" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="g300" gradientUnits="userSpaceOnUse" cx="80" cy="1420" r="300">
+<stop offset="0.773" stop-color="#cf3a1c" stop-opacity="0.95"/>
+<stop offset="0.93" stop-color="#cf3a1c" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="g202" gradientUnits="userSpaceOnUse" cx="80" cy="1420" r="202">
+<stop offset="0.752" stop-color="#b81f24" stop-opacity="0.95"/>
+<stop offset="0.93" stop-color="#b81f24" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="g84" gradientUnits="userSpaceOnUse" cx="80" cy="1420" r="84">
+<stop offset="0" stop-color="#a3152a" stop-opacity="0.95"/>
+<stop offset="0.7" stop-color="#a3152a" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="ld" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0b2342" stop-opacity="0"/>
+<stop offset="1" stop-color="#0b2342" stop-opacity="0.95"/>
+</linearGradient>
+<linearGradient id="rf" gradientUnits="userSpaceOnUse" x1="660" y1="800" x2="800" y2="880">
+<stop offset="0" stop-color="#8fa9c2" stop-opacity="0"/>
+<stop offset="1" stop-color="#8fa9c2" stop-opacity="0.9"/>
+</linearGradient>
+<linearGradient id="wl" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#5f7d9c" stop-opacity="0.9"/>
+<stop offset="1" stop-color="#5f7d9c" stop-opacity="0"/>
+</linearGradient>
+</defs>
+<rect width="1000" height="1500" fill="#0b2342"/>
+<path d="M476 1024 H1000 V1500 H634.3 A560 560 0 0 0 476 1024Z" fill="#1d4d7c"/>
+<circle cx="80" cy="1420" r="504" fill="none" stroke="#ffe48a" stroke-width="112"/>
+<circle cx="80" cy="1420" r="374" fill="none" stroke="#ffc233" stroke-width="88"/>
+<circle cx="80" cy="1420" r="266" fill="none" stroke="#ff8f2a" stroke-width="68"/>
+<circle cx="80" cy="1420" r="177" fill="none" stroke="#f8602f" stroke-width="50"/>
+<circle cx="80" cy="1420" r="84" fill="#ef3e36"/>
+<path d="M476 1024 v-180 h316 v180Z" fill="#c9d6e2"/>
+<path d="M424 860 L564 706 H704 L844 860Z" fill="#f3f6f8"/>
+<g filter="url(#st)">
+<circle cx="80" cy="1420" r="504" fill="none" stroke="url(#g560)" stroke-width="112"/>
+<circle cx="80" cy="1420" r="374" fill="none" stroke="url(#g418)" stroke-width="88"/>
+<circle cx="80" cy="1420" r="266" fill="none" stroke="url(#g300)" stroke-width="68"/>
+<circle cx="80" cy="1420" r="177" fill="none" stroke="url(#g202)" stroke-width="50"/>
+<circle cx="80" cy="1420" r="42" fill="none" stroke="url(#g84)" stroke-width="84"/>
+<path d="M476 1024 H1000 V1500 H634.3 A560 560 0 0 0 476 1024Z" fill="url(#ld)"/>
+<path d="M704 706 L844 860 H536Z" fill="url(#rf)"/>
+<path d="M476 860 h316 v40 h-316Z" fill="url(#wl)"/>
+</g>
+<path d="M538 1024 v-124 h78 v124Z" fill="#ffd84d"/>
+<path d="M660 904 h84 v56 h-84Z" fill="#0b2342"/>
+<text data-slot="title" data-font="ibm-plex-sans-condensed-700" x="56" y="194" font-size="190" fill="#f3f6f8">Sistem</text>
+<text data-slot="title" data-font="ibm-plex-sans-condensed-700" x="56" y="360" font-size="190" fill="#f3f6f8">Peringatan</text>
+<text data-slot="title" data-font="ibm-plex-sans-condensed-700" x="56" y="526" font-size="190" fill="#f3f6f8">Dini</text>
+<text data-slot="title" data-font="ibm-plex-sans-condensed-700" x="424" y="460" font-size="66" fill="#ffd84d">(Early Warning</text>
+<text data-slot="title" data-font="ibm-plex-sans-condensed-700" x="424" y="526" font-size="66" fill="#ffd84d">System)</text>
+<text data-slot="subtitle" data-font="ibm-plex-sans-condensed-500" x="63" y="604" font-size="35" fill="#f3f6f8">Agar kabar bahaya sampai selagi masih sempat menghindar</text>
+<text data-slot="author" data-font="ibm-plex-sans-condensed-500" x="934" y="1432" font-size="38" fill="#f3f6f8" text-anchor="end">Iwan Kurniawan</text>
+</svg>

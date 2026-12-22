@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<filter id="ch" x="0" y="0" width="1000" height="1500" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="3" seed="7" result="w"/>
+<feDisplacementMap in="SourceGraphic" in2="w" scale="9" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.05 0.32" numOctaves="4" seed="3"/>
+<feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -6 0 0 0 4.3" result="g"/>
+<feComposite in="d" in2="g" operator="in"/>
+</filter>
+<filter id="sp" x="0" y="0" width="1000" height="1500" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.05 0.32" numOctaves="4" seed="9"/>
+<feColorMatrix values="0 0 0 0 0.122  0 0 0 0 0.325  0 0 0 0 0.251  7 0 0 0 -4.65"/>
+</filter>
+<filter id="sm" x="0" y="0" width="1000" height="1500" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feGaussianBlur stdDeviation="16"/>
+</filter>
+</defs>
+<rect width="1000" height="1500" fill="#1f5340"/>
+<g filter="url(#sm)" fill="none" stroke="#f5f1e4" stroke-width="120" opacity="0.075" stroke-linecap="round">
+<path d="M-60 760 C260 560 620 600 1060 420"/>
+<path d="M-60 1120 C300 900 700 980 1060 760"/>
+<path d="M200 1480 C480 1290 760 1330 1060 1130"/>
+</g>
+<g filter="url(#ch)">
+<g transform="translate(300 204) rotate(-5)">
+<rect x="-120" y="-84" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<rect x="4" y="-84" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<rect x="-120" y="4" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<rect x="4" y="4" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<path transform="translate(-131 -44) rotate(90)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(-131 44) rotate(90)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(131 -44) rotate(-90)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(131 44) rotate(-90)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(690 200) rotate(5)">
+<rect x="-120" y="-84" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<rect x="4" y="-84" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<rect x="-120" y="4" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<rect x="4" y="4" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<path transform="translate(-131 -44) rotate(90)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(-131 44) rotate(90)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(131 -44) rotate(-90)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(131 44) rotate(-90)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(690 482) rotate(-4)">
+<rect x="-120" y="-84" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<rect x="4" y="-84" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<rect x="-120" y="4" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<rect x="4" y="4" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<path transform="translate(-131 -44) rotate(90)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(-131 44) rotate(90)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(131 -44) rotate(-90)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(131 44) rotate(-90)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(300 766) rotate(4)">
+<rect x="-120" y="-84" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<rect x="4" y="-84" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<rect x="-120" y="4" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<rect x="4" y="4" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<path transform="translate(-131 -44) rotate(90)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(-131 44) rotate(90)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(131 -44) rotate(-90)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(131 44) rotate(-90)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g transform="translate(700 764) rotate(-5)">
+<rect x="-180" y="-62" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<rect x="-58" y="-62" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<rect x="64" y="-62" width="116" height="80" rx="7" fill="#f5f1e4"/>
+<path transform="translate(-122 28) rotate(0)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(0 28) rotate(0)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path transform="translate(122 28) rotate(0)" d="M-22 4 h44 v26 h-44Z M-29 44 h58" fill="#f5f1e4" stroke="#f5f1e4" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="450.3" cy="511.8" r="15" fill="#f5f1e4"/>
+<circle cx="392.9" cy="563.3" r="15" fill="#f5f1e4"/>
+<circle cx="300" cy="583" r="15" fill="#f5f1e4"/>
+<circle cx="207.1" cy="563.3" r="15" fill="#f5f1e4"/>
+<circle cx="149.7" cy="511.8" r="15" fill="#f5f1e4"/>
+<circle cx="149.7" cy="448.2" r="15" fill="#f5f1e4"/>
+<circle cx="207.1" cy="396.7" r="15" fill="#f5f1e4"/>
+<circle cx="300" cy="377" r="15" fill="#f5f1e4"/>
+<circle cx="392.9" cy="396.7" r="15" fill="#f5f1e4"/>
+<circle cx="450.3" cy="448.2" r="15" fill="#f5f1e4"/>
+<ellipse cx="300" cy="480" rx="126" ry="76" fill="#f29a9a"/>
+<ellipse cx="300" cy="480" rx="98" ry="49" fill="none" stroke="#1f5340" stroke-width="8"/>
+<path d="M66 916 C300 904 640 908 850 912 C925 910 942 850 942 770 C942 680 940 630 830 624 C600 616 330 632 180 622 C80 614 58 560 60 480 C62 400 72 350 190 344 C420 336 640 348 830 338 C930 332 944 280 942 200 C940 100 920 66 820 62 C640 56 400 72 112 62" fill="none" stroke="#ffd65c" stroke-width="18" stroke-dasharray="50 32" stroke-linecap="round"/>
+</g>
+<text data-slot="title" data-font="shantell-sans-800" x="60" y="1030" font-size="92" fill="#f5f1e4">Strategi</text>
+<text data-slot="title" data-font="shantell-sans-800" x="56" y="1152" font-size="137" fill="#f5f1e4">Manajemen</text>
+<text data-slot="title" data-font="shantell-sans-800" x="60" y="1266" font-size="113" fill="#f5f1e4">Kelas Proaktif</text>
+<rect width="1000" height="1500" filter="url(#sp)"/>
+<text data-slot="subtitle" data-font="shantell-sans-600" x="62" y="1340" font-size="39" fill="#f5f1e4">Mencegah keributan</text>
+<text data-slot="subtitle" data-font="shantell-sans-600" x="62" y="1387" font-size="39" fill="#f5f1e4">sebelum guru perlu menegur</text>
+<text data-slot="author" data-font="shantell-sans-600" x="62" y="1448" font-size="38" fill="#ffd65c">Iwan Kurniawan</text>
+</svg>
