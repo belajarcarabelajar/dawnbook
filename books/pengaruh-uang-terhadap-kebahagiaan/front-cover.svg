@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<rect x="0" y="0" width="1000" height="1500" fill="#5d46a8"/>
+<rect x="0" y="720" width="1000" height="780" fill="#251a4d"/>
+<path d="M500 720L969.21875 1500H30.78125Z" fill="#e9785a"/>
+<path d="M500 720L323.73515625000005 1500h10Z" fill="#f4ecff" opacity="0.55"/>
+<path d="M500 720L666.26484375 1500h10Z" fill="#f4ecff" opacity="0.55"/>
+<rect x="295.95" y="1054.43" width="408.1" height="9.540000000000001" fill="#f4ecff" opacity="0.8"/>
+<rect x="215.10000000000002" y="1186.9399999999998" width="569.8" height="13.32" fill="#f4ecff" opacity="0.6"/>
+<rect x="115" y="1351" width="770" height="18" fill="#f4ecff" opacity="0.45"/>
+<path d="M352 956.8V659H648V956.8h-12.6V673.8H364.6V956.8Z" fill="#ffcf4d" opacity="1"/>
+<path d="M356 806Q500 826 644 806V838Q500 858 356 838Z" fill="#ffcf4d"/>
+<path d="M288 1059.2V632.5H712V1059.2h-18V653.8H306V1059.2Z" fill="#7461b8" opacity="1"/>
+<path d="M204 1193.6V597.9H796V1193.6h-25.2V627.5H229.2V1193.6Z" fill="#8a79c8" opacity="1"/>
+<path d="M70 1360V524H930V1360h-34V598H104V1360Z" fill="#a79adb" opacity="1"/>
+<ellipse cx="486" cy="1268" rx="88" ry="13" fill="#b9503c"/>
+<g transform="translate(496 1264) rotate(3) scale(1.24)">
+<path d="M-30 -130L-31 -72L-35 -8H-18L-9 -70L-5 -130Z" fill="#5b2f2a"/>
+<path d="M5 -130L16 -76L32 -38L50 -44L39 -84L30 -130Z" fill="#5b2f2a"/>
+<path d="M-40 -226L-80 -176L-46 -150" fill="none" stroke="#5b2f2a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44 -230L84 -190L58 -246" fill="none" stroke="#5b2f2a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M4 -240V-262" fill="none" stroke="#5b2f2a" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-28 -244Q2 -254 34 -248Q52 -244 60 -232L78 -210L60 -194L42 -210L34 -150H-31L-38 -204L-56 -186L-74 -200L-56 -226Q-46 -240 -28 -244Z" fill="#f4ecff"/>
+<path d="M-31 -158H33L40 -100L8 -98L0 -118L-4 -94L-36 -96Z" fill="#251a4d"/>
+<circle cx="6" cy="-280" r="23" fill="#251a4d"/>
+<path d="M-31 -3H-20" fill="none" stroke="#f4ecff" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M41 -42L46 -22" fill="none" stroke="#f4ecff" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M43 -38L46 -24" fill="none" stroke="#a79adb" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text data-slot="title" data-font="dm-serif-display-400" x="66" y="140" font-size="92" fill="#f4ecff">Pengaruh</text>
+<text data-slot="title" data-font="dm-serif-display-400" x="66" y="276" font-size="170" fill="#ffcf4d">Uang</text>
+<text data-slot="title" data-font="dm-serif-display-400" x="480" y="276" font-size="92" fill="#f4ecff">terhadap</text>
+<text data-slot="title" data-font="dm-serif-display-400" x="62" y="432" font-size="150" fill="#f4ecff">Kebahagiaan</text>
+<text data-slot="subtitle" data-font="dm-sans-600" x="500" y="573" font-size="36" fill="#251a4d" text-anchor="middle">Apa kata riset soal gaji, belanja, dan rasa cukup</text>
+<text data-slot="author" data-font="dm-sans-600" x="500" y="1440" font-size="36" fill="#251a4d" text-anchor="middle">Iwan Kurniawan</text>
+</svg>

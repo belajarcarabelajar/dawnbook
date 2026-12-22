@@ -1,7 +1,7 @@
 {
   "type": "comic",
   "subtitle": "Berlatih di kelas kecil sebelum mengajar sungguhan",
-  "concept": "One big comic panel: a trainee teacher sits in a flight simulator, gripping the yoke, but the windscreen is a green chalkboard with chalk clouds and the passengers are five pupils at tiny desks behind the seat. A small inset panel shows a camera on a tripod recording it all. The title fills a slanted caption box at the top. Clear sky blue with halftone dots is the air the trainee practises in; chalkboard green, a yellow caption box and one red accent do the rest.",
+  "concept": "The flight simulator for teachers as a playground ride: a chalkboard-green aeroplane on a coil spring, with a teacher in pilot goggles at the front and a class of only five pupils behind. The clouds stand on sticks and a camera on a tripod films it all, so the flight is plainly a rehearsal. The yellow stage under the ride carries the title. Clear sky blue with halftone dots, chalkboard green, yellow and one red accent keep the thick-lined comic look.",
   "palette": [
     "#8ccbf2",
     "#1f6b4f",
@@ -11,7 +11,7 @@
     "#e4452f"
   ],
   "fonts": [
-    "dela-gothic-one-400",
+    "gabarito-900",
     "shantell-sans-700"
   ],
   "motifs": [
