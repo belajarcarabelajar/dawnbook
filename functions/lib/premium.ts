@@ -49,6 +49,20 @@ export function contentGateExemptSlugs(): string[] {
     .map(([slug]) => slug);
 }
 
+const MARKER = "dawnbook-premium:";
+/** The build puts the marker right after the doctype, or first in a script. */
+export const MARKER_WINDOW = 512;
+
+/** The text scripts/premium/mark-pages.ts writes at the start of each paid file. */
+export function premiumMarker(slug: string): string {
+  return MARKER + slug + ";";
+}
+
+/** The slug a file is marked with, or null. `start` is the first part of the file. */
+export function markedPremiumSlug(start: string): string | null {
+  return /dawnbook-premium:([a-z0-9-]+);/.exec(start)?.[1] ?? null;
+}
+
 const BOOK_PATH = /^\/books\/([^/]+)(?:\/(.*))?$/;
 
 function tryDecode(pathname: string): string | null {
