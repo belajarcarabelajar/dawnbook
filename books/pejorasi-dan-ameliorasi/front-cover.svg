@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<filter id="worn" x="0" y="0" width="1" height="1"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="4" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="34" xChannelSelector="R" yChannelSelector="G"/></filter>
+<filter id="flake" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.022 0.03" numOctaves="5" seed="4"/><feColorMatrix values="1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 0 1" result="n"/><feComposite in="n" in2="SourceGraphic" operator="arithmetic" k1="0" k2="1" k3="0.24" k4="0"/><feColorMatrix values="0 0 0 0 0.902  0 0 0 0 0.812  0 0 0 0 0.816  22 0 0 0 -15.4"/></filter>
+<filter id="flake2" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.022 0.03" numOctaves="5" seed="4"/><feColorMatrix values="1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 0 1" result="n"/><feComposite in="n" in2="SourceGraphic" operator="arithmetic" k1="0" k2="1" k3="0.24" k4="-0.025"/><feColorMatrix values="0 0 0 0 0.902  0 0 0 0 0.812  0 0 0 0 0.816  22 0 0 0 -15.4"/></filter>
+<filter id="dark" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="5" seed="15"/><feColorMatrix values="0 0 0 0 0.45  0 0 0 0 0.22  0 0 0 0 0.18  5 0 0 0 -2.6"/></filter>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0.5"><stop offset="0.25" stop-color="#000000"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+
+<clipPath id="up"><path d="M0 0 H1000 V520 L0 156Z"/></clipPath>
+<clipPath id="wd"><path d="M0 156 L1000 520 V760 L0 396Z"/></clipPath>
+<linearGradient id="g2" x1="0" y1="0" x2="1" y2="0.5"><stop offset="0" stop-color="#000000"/><stop offset="1" stop-color="#606060"/></linearGradient>
+</defs>
+<rect width="1000" height="1500" fill="#e6cfd0"/>
+<path filter="url(#worn)" d="M-40 -40 H1040 V520 L-40 127Z" fill="#9b5b4b"/>
+<clipPath id="ru"><path d="M0 0 H1000 V480 L0 116Z"/></clipPath>
+<g clip-path="url(#ru)"><rect width="1000" height="600" filter="url(#dark)" opacity="0.6"/></g>
+<text data-slot="title" data-font="fraunces-700" x="66" y="324" font-size="186" fill="#9b5b4b" transform="rotate(20 66 324)">Pejorasi</text>
+<g clip-path="url(#up)"><rect width="1000" height="800" fill="url(#g)" filter="url(#flake)"/></g>
+<g clip-path="url(#wd)"><rect width="1000" height="800" fill="url(#g2)" filter="url(#flake2)"/></g>
+<path d="M0 660H1000" stroke="#b99aa8" stroke-width="2.5"/>
+<path d="M0 780H1000" stroke="#b99aa8" stroke-width="2.5"/>
+<path d="M0 900H1000" stroke="#b99aa8" stroke-width="2.5"/>
+<path d="M0 1020H1000" stroke="#b99aa8" stroke-width="2.5"/>
+<path d="M0 1140H1000" stroke="#b99aa8" stroke-width="2.5"/>
+<path d="M0 1260H1000" stroke="#b99aa8" stroke-width="2.5"/>
+<path d="M0 1272 L1000 908 V1500 H0Z" fill="#47183f"/>
+<text data-slot="title" data-font="fraunces-600i" x="770" y="744" font-size="106" fill="#47183f">dan</text>
+<text data-slot="title" data-font="fraunces-700" x="96" y="1222" font-size="162" fill="#47183f" transform="rotate(-20 96 1222)">Ameliorasi</text>
+<text data-slot="subtitle" data-font="fraunces-600" x="66" y="708" font-size="44" fill="#47183f">Kata yang naik derajat</text>
+<text data-slot="subtitle" data-font="fraunces-600" x="66" y="762" font-size="44" fill="#47183f">dan kata yang jadi kasar</text>
+<text data-slot="author" data-font="fraunces-600" x="936" y="1430" font-size="42" fill="#e6cfd0" text-anchor="end">Kania Salsabila</text>
+</svg>

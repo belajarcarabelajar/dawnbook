@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4b3bb"/><stop offset="1" stop-color="#ffd9a0"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0.45" stop-color="#fff1c9" stop-opacity="0.95"/><stop offset="1" stop-color="#fff1c9" stop-opacity="0"/></radialGradient>
+<linearGradient id="pil" x1="0" y1="0" x2="0" y2="1"><stop offset="0.3" stop-color="#a48fce" stop-opacity="0"/><stop offset="1" stop-color="#a48fce" stop-opacity="0.6"/></linearGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc93c"/><stop offset="1" stop-color="#ff9a2e"/></linearGradient>
+<linearGradient id="lin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3a3ad"/><stop offset="1" stop-color="#d96f86"/></linearGradient>
+<radialGradient id="puff" cx="0.42" cy="0.36" r="0.7"><stop offset="0" stop-color="#a63c60"/><stop offset="1" stop-color="#7c2745"/></radialGradient>
+<filter id="b" x="-0.2" y="-0.5" width="1.4" height="2"><feGaussianBlur stdDeviation="16"/></filter>
+<pattern id="quilt" width="150" height="150" patternUnits="userSpaceOnUse" patternTransform="translate(500 900) rotate(45)"><rect width="150" height="150" fill="url(#puff)"/><path d="M0 0H150M0 0V150" stroke="#64203a" stroke-width="7"/></pattern>
+</defs>
+<rect width="1000" height="1500" fill="url(#sky)"/>
+<g transform="rotate(-2.5 500 600)">
+<path d="M70 820 C104 680 100 500 70 366 C60 320 78 294 124 306 C220 332 300 318 400 334 C460 344 540 344 600 334 C700 318 780 332 876 306 C922 294 940 320 930 366 C900 500 896 680 930 820Z" transform="translate(0 10)" fill="#b9566c" opacity="0.35" filter="url(#b)"/>
+<clipPath id="pc"><path d="M70 820 C104 680 100 500 70 366 C60 320 78 294 124 306 C220 332 300 318 400 334 C460 344 540 344 600 334 C700 318 780 332 876 306 C922 294 940 320 930 366 C900 500 896 680 930 820Z"/></clipPath>
+<g clip-path="url(#pc)">
+<rect x="40" y="280" width="920" height="560" fill="#fff1e6"/>
+<path d="M91 280 C57 430 77 640 81 820" fill="none" stroke="#b3a3dc" stroke-width="12"/>
+<path d="M109 280 C75 430 95 640 99 820" fill="none" stroke="#b3a3dc" stroke-width="4"/>
+<path d="M191 280 C165.5 430 180.5 640 183.5 820" fill="none" stroke="#b3a3dc" stroke-width="12"/>
+<path d="M209 280 C183.5 430 198.5 640 201.5 820" fill="none" stroke="#b3a3dc" stroke-width="4"/>
+<path d="M291 280 C274 430 284 640 286 820" fill="none" stroke="#b3a3dc" stroke-width="12"/>
+<path d="M309 280 C292 430 302 640 304 820" fill="none" stroke="#b3a3dc" stroke-width="4"/>
+<path d="M391 280 C382.5 430 387.5 640 388.5 820" fill="none" stroke="#b3a3dc" stroke-width="12"/>
+<path d="M409 280 C400.5 430 405.5 640 406.5 820" fill="none" stroke="#b3a3dc" stroke-width="4"/>
+<path d="M491 280 C491 430 491 640 491 820" fill="none" stroke="#b3a3dc" stroke-width="12"/>
+<path d="M509 280 C509 430 509 640 509 820" fill="none" stroke="#b3a3dc" stroke-width="4"/>
+<path d="M591 280 C599.5 430 594.5 640 593.5 820" fill="none" stroke="#b3a3dc" stroke-width="12"/>
+<path d="M609 280 C617.5 430 612.5 640 611.5 820" fill="none" stroke="#b3a3dc" stroke-width="4"/>
+<path d="M691 280 C708 430 698 640 696 820" fill="none" stroke="#b3a3dc" stroke-width="12"/>
+<path d="M709 280 C726 430 716 640 714 820" fill="none" stroke="#b3a3dc" stroke-width="4"/>
+<path d="M791 280 C816.5 430 801.5 640 798.5 820" fill="none" stroke="#b3a3dc" stroke-width="12"/>
+<path d="M809 280 C834.5 430 819.5 640 816.5 820" fill="none" stroke="#b3a3dc" stroke-width="4"/>
+<path d="M891 280 C925 430 905 640 901 820" fill="none" stroke="#b3a3dc" stroke-width="12"/>
+<path d="M909 280 C943 430 923 640 919 820" fill="none" stroke="#b3a3dc" stroke-width="4"/>
+<rect x="40" y="280" width="920" height="560" fill="url(#pil)"/>
+<path d="M100 330 C150 372 210 400 290 414 C214 412 146 388 100 330Z M900 330 C850 372 790 400 710 414 C786 412 854 388 900 330Z M170 610 C200 580 236 566 280 566 C240 576 204 590 170 610Z M830 610 C800 580 764 566 720 566 C760 576 796 590 830 610Z M392 336 C398 372 392 404 372 436 C404 408 412 372 392 336Z M608 336 C602 372 608 404 628 436 C596 408 588 372 608 336Z" fill="#8f7cc0" fill-opacity="0.7"/>
+<circle cx="500" cy="668" r="222" fill="#5d3b7a" opacity="0.5" filter="url(#b)"/>
+</g>
+</g>
+<circle cx="500" cy="640" r="208" fill="url(#sun)"/>
+<path d="M-20 660 C110 620 220 650 320 704 C420 756 540 770 650 734 C760 696 880 650 1020 664 V1540 H-20Z" fill="url(#quilt)"/>
+<path d="M1020 880 C880 812 760 824 650 852 C540 878 420 862 320 820 C220 778 110 752 -20 774 V816 C110 796 220 822 320 864 C420 906 540 922 650 896 C760 868 880 856 1020 924Z" fill="#3a1226" opacity="0.6" filter="url(#b)"/>
+<path d="M-20 660 C110 620 220 650 320 704 C420 756 540 770 650 734 C760 696 880 650 1020 664 L1020 880 C880 812 760 824 650 852 C540 878 420 862 320 820 C220 778 110 752 -20 774Z" fill="url(#lin)"/>
+<path d="M1020 880 C880 812 760 824 650 852 C540 878 420 862 320 820 C220 778 110 752 -20 774" fill="none" stroke="#fff1e6" stroke-width="12"/>
+<text data-slot="title" data-font="young-serif-400" x="500" y="1030" font-size="128" fill="#fff1e6" text-anchor="middle">Menemukan</text>
+<text data-slot="title" data-font="young-serif-400" x="500" y="1155" font-size="124" fill="#fff1e6" text-anchor="middle">Tujuan Hidup</text>
+<text data-slot="title" data-font="young-serif-400" x="500" y="1259" font-size="74" fill="#ffd27a" text-anchor="middle">(Ikigai)</text>
+<text data-slot="subtitle" data-font="dm-sans-500" x="500" y="1332" font-size="38" fill="#fff1e6" text-anchor="middle">Mencari alasan yang membuatmu</text>
+<text data-slot="subtitle" data-font="dm-sans-500" x="500" y="1378" font-size="38" fill="#fff1e6" text-anchor="middle">bangun di pagi hari</text>
+<text data-slot="author" data-font="dm-sans-500" x="500" y="1452" font-size="38" fill="#ffd27a" text-anchor="middle">Iwan Kurniawan</text>
+</svg>

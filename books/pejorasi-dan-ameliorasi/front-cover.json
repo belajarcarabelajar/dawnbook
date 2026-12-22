@@ -1,16 +1,18 @@
 {
   "type": "typographic",
   "subtitle": "Kata yang naik derajat dan kata yang jadi kasar",
-  "concept": "The two long title words behave like two exchange-rate lines: \"Pejorasi\" slopes down from the upper left in a rusted, worn brown, and \"Ameliorasi\" climbs from the lower left in deep, clear plum, with the small \"dan\" where the two lines meet at the right. Thin chart rules run behind them and there is no other picture. Faded rose paper, like an old dictionary page, lets the worn word and the strong word show their change in worth.",
+  "concept": "The two long title words behave like two exchange-rate lines. \"Pejorasi\" slides down from the upper left under a heavy mass of rust that flakes away more and more as it falls, and the letters flake with it; \"Ameliorasi\" climbs from the lower left on a solid, clean slope of deep plum. The small \"dan\" stands at the right, where the two lines come closest, and thin chart rules run behind. Faded rose paper, like an old dictionary page, lets the worn word and the strong word show their change in worth.",
   "palette": [
     "#e6cfd0",
     "#47183f",
     "#9b5b4b",
-    "#b99aa8"
+    "#b99aa8",
+    "#7d3f34"
   ],
   "fonts": [
     "fraunces-700",
-    "fraunces-600i"
+    "fraunces-600i",
+    "fraunces-600"
   ],
   "motifs": [
     {
