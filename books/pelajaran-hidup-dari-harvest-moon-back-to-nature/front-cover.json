@@ -1,13 +1,14 @@
 {
   "type": "scene",
   "subtitle": "Dari ladang penuh batu sampai tetangga yang jadi teman",
-  "concept": "A field seen from straight above, covered in weeds, stones, branches and stumps, with one small tidy square near the foot: eight turnips around an empty middle, the only part that has been worked so far. The title lies over the rough upper field in large warm letters, and brown earth fills the cover; the farm is a general one, painted in flat shapes with nothing taken from the look of the game.",
+  "concept": "A field seen from above, overgrown with weeds and strewn with stones, branches and a stump, with one small tidy square of brown earth near the foot: eight turnips around an empty middle, the only part that has been worked so far. The title lies over the rough upper field in large warm letters; the farm is a general one, painted in flat shapes with nothing taken from the look of the game.",
   "palette": [
-    "#8a4a2a",
+    "#507a2b",
     "#fff1d6",
-    "#6f9a3c",
+    "#93c94c",
+    "#a35c38",
     "#b9b2a3",
-    "#f3c3d0",
+    "#dc6f95",
     "#4a2413"
   ],
   "fonts": [

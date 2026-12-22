@@ -1,12 +1,12 @@
 {
   "type": "texture",
   "subtitle": "Tetap tenang saat keadaan di luar kendalimu",
-  "concept": "A close view of woven cloth fills the whole cover, dyed imperial purple from the top and fading along a wavy waterline into plain raw wool near the foot: the shipwrecked merchant's cargo and the emperor's robe seen for what it is, sheep's wool and dye. The title is set in calm roman capitals across the purple, and the author name rests on the undyed wool.",
+  "concept": "A close view of woven cloth fills the whole cover, dyed imperial purple from the top and fading in bands into plain raw wool at the foot: the emperor's robe seen for what it is, sheep's wool and dye. The edge of the dye is also a sea, rough on the left and calm on the right, and a small golden merchant ship, woven into the cloth, tilts down the last wave. The title is set in calm roman capitals across the purple, and the author name rests on the undyed wool.",
   "palette": [
-    "#4a1a5e",
-    "#6f3180",
-    "#e9dcc3",
-    "#c79a55",
+    "#5a2070",
+    "#7f3f91",
+    "#efe3cb",
+    "#e0ad5c",
     "#2a0f36"
   ],
   "fonts": [

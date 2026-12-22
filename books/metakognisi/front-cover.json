@@ -1,12 +1,11 @@
 {
   "type": "typographic",
   "subtitle": "Sadar kapan kamu paham dan kapan cuma merasa paham",
-  "concept": "The cover is a page being read: rows of plain bars stand for lines of text, and the one-word title is the line where the reader stops. A violet pencil stroke loops around the word and swings back up to the first line, the moment of noticing that it did not sink in and starting over; the yellow-green of a highlighter pen fills the background.",
+  "concept": "The cover is a page being read, on exercise-book blue: rows of plain bars stand for lines of text and blur more with every line, until the one-word title is sharp again, marked with a yellow-green highlighter, the line where the reader stops. A violet pencil stroke loops around the word and swings back up the margin to the first line, the moment of noticing that it did not sink in and starting over.",
   "palette": [
-    "#d3e24a",
-    "#1b2110",
-    "#a9ba2e",
-    "#fbfde9",
+    "#b4c3e0",
+    "#1b2140",
+    "#d9ea3f",
     "#5b2bd6"
   ],
   "fonts": [

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<rect width="1000" height="1500" fill="#1226aa"/>
+<circle cx="538" cy="479.5" r="288" fill="#4fe3ff" fill-opacity="0.115" stroke="#4fe3ff" stroke-opacity="0.45" stroke-width="4"/>
+<circle cx="598" cy="418.3" r="240" fill="#4fe3ff" fill-opacity="0.115" stroke="#4fe3ff" stroke-opacity="0.5" stroke-width="4"/>
+<circle cx="658" cy="357" r="192" fill="#4fe3ff" fill-opacity="0.115" stroke="#4fe3ff" stroke-opacity="0.6" stroke-width="4"/>
+<circle cx="718" cy="295.8" r="144" fill="#4fe3ff" fill-opacity="0.115" stroke="#4fe3ff" stroke-opacity="0.7" stroke-width="4"/>
+<circle cx="778" cy="234.5" r="96" fill="#4fe3ff" fill-opacity="0.115" stroke="#4fe3ff" stroke-opacity="0.8" stroke-width="4"/>
+<circle cx="838" cy="173.3" r="48" fill="#4fe3ff" fill-opacity="0.115" stroke="#4fe3ff" stroke-opacity="0.9" stroke-width="4"/>
+<path d="M898 112 L893.6 90.4 L274.3 239.4Z" fill="#4fe3ff"/>
+<path d="M898 112 L919.6 116 L783.5 738.2Z" fill="#4fe3ff"/>
+<path d="M579.6 437 L898 112" stroke="#ffffff" stroke-width="7"/>
+<circle cx="173.6" cy="470.3" r="75" fill="#c9d6ff"/>
+<circle cx="281.3" cy="360.3" r="75" fill="#ff5a4d"/>
+<circle cx="215" cy="618.7" r="75" fill="#ff5a4d"/>
+<circle cx="322.7" cy="508.7" r="75" fill="#c9d6ff"/>
+<circle cx="430.5" cy="398.7" r="75" fill="#c9d6ff"/>
+<circle cx="256.4" cy="767" r="75" fill="#c9d6ff"/>
+<circle cx="364.1" cy="657" r="75" fill="#c9d6ff"/>
+<circle cx="471.9" cy="547" r="75" fill="#ff5a4d"/>
+<circle cx="579.6" cy="437" r="75" fill="#c9d6ff"/>
+<circle cx="405.5" cy="805.3" r="75" fill="#ff5a4d"/>
+<circle cx="513.3" cy="695.3" r="75" fill="#c9d6ff"/>
+<circle cx="621" cy="585.3" r="75" fill="#ff5a4d"/>
+<circle cx="554.7" cy="843.7" r="75" fill="#ff5a4d"/>
+<circle cx="662.4" cy="733.7" r="75" fill="#c9d6ff"/>
+<clipPath id="d"><circle cx="579.6" cy="437" r="75"/></clipPath>
+<g clip-path="url(#d)">
+<path transform="translate(579.6 437) rotate(38)" d="M-90 95 L-90 14 C-62 34 -44 30 -22 4 C0 -22 24 -28 44 -8 C58 6 74 4 90 -6 L90 95Z" fill="#ff5a4d"/>
+</g>
+<circle cx="898" cy="112" r="34" fill="#ffffff"/>
+<text data-slot="title" data-font="gabarito-800" x="60" y="1158" font-size="194" fill="#ffffff">Peluruhan</text>
+<text data-slot="title" data-font="gabarito-800" x="60" y="1320" font-size="194" fill="#ffffff">Beta</text>
+<text data-slot="title" data-font="gabarito-600" x="480" y="1320" font-size="72" fill="#4fe3ff">(Beta Decay)</text>
+<text data-slot="subtitle" data-font="gabarito-600" x="66" y="1391" font-size="42" fill="#ffffff">Saat inti atom berubah menjadi unsur lain</text>
+<text data-slot="author" data-font="gabarito-600" x="66" y="1449" font-size="38" fill="#4fe3ff">Kania Salsabila</text>
+</svg>

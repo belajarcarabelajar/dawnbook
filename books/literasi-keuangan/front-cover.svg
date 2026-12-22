@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<rect width="1000" height="1500" fill="#7a1f35"/>
+<g transform="rotate(-11.4 500 1720) translate(500 328)">
+<path d="M-190 2 L-24 -156 Q0 -176 24 -156 L190 2Z" fill="#8a5526"/>
+<path d="M-190 0 L190 0 L190 200 L-190 200Z" fill="#5f3716"/>
+<rect x="-158" y="-196" width="300" height="366" rx="5" fill="#f28c7a"/>
+<rect x="-148" y="-168" width="300" height="338" rx="5" fill="#fff3df"/>
+<rect x="-160" y="-140" width="300" height="310" rx="5" fill="#f28c7a"/>
+<rect x="-150" y="-112" width="300" height="282" rx="5" fill="#fff3df"/>
+<rect x="-132" y="-94" width="264" height="242" rx="4" fill="none" stroke="#f28c7a" stroke-width="6"/>
+<circle cx="0" cy="-20" r="40" fill="#f28c7a"/>
+<path d="M-190 0 L0 128 L190 0 L190 640 L-190 640Z" fill="#b97f43"/>
+<path d="M-190 0 L0 128 L190 0" fill="none" stroke="#8a5526" stroke-width="5"/>
+</g>
+<g transform="rotate(-3.8 500 1720) translate(500 328)">
+<path d="M-190 2 L-24 -156 Q0 -176 24 -156 L190 2Z" fill="#a86e35"/>
+<path d="M-190 0 L190 0 L190 200 L-190 200Z" fill="#74451c"/>
+<rect x="-156" y="-112" width="300" height="282" rx="5" fill="#f28c7a"/>
+<rect x="-146" y="-84" width="300" height="254" rx="5" fill="#fff3df"/>
+<rect x="-128" y="-66" width="264" height="214" rx="4" fill="none" stroke="#f28c7a" stroke-width="6"/>
+<circle cx="4" cy="8" r="40" fill="#f28c7a"/>
+<path d="M-190 0 L0 128 L190 0 L190 640 L-190 640Z" fill="#d9a566"/>
+<path d="M-190 0 L0 128 L190 0" fill="none" stroke="#a86e35" stroke-width="5"/>
+</g>
+<g transform="rotate(3.8 500 1720) translate(500 328)">
+<path d="M-190 2 L-24 -156 Q0 -176 24 -156 L190 2Z" fill="#8a5526"/>
+<path d="M-190 0 L190 0 L190 200 L-190 200Z" fill="#5f3716"/>
+<rect x="-150" y="-34" width="300" height="204" rx="5" fill="#fff3df"/>
+<rect x="-132" y="-16" width="264" height="164" rx="4" fill="none" stroke="#f28c7a" stroke-width="6"/>
+<circle cx="0" cy="58" r="40" fill="#f28c7a"/>
+<path d="M-190 0 L0 128 L190 0 L190 640 L-190 640Z" fill="#b97f43"/>
+<path d="M-190 0 L0 128 L190 0" fill="none" stroke="#8a5526" stroke-width="5"/>
+</g>
+<g transform="rotate(11.4 500 1720) translate(500 328)">
+<path d="M-190 2 L-24 -156 Q0 -176 24 -156 L190 2Z" fill="#a86e35"/>
+<path d="M-190 0 L190 0 L190 200 L-190 200Z" fill="#74451c"/>
+<path d="M-190 0 L0 128 L190 0 L190 640 L-190 640Z" fill="#d9a566"/>
+<path d="M-190 0 L0 128 L190 0" fill="none" stroke="#a86e35" stroke-width="5"/>
+</g>
+<rect x="65" y="604" width="870" height="776" rx="18" fill="#4a0f1f" opacity=".45" transform="translate(0 14)"/>
+<rect x="65" y="604" width="870" height="776" rx="18" fill="#fff3df"/>
+<path d="M66 618 Q68 604 83 604 L917 604 Q932 604 934 618 L536 836 Q500 854 464 836Z" fill="#f0d7ad"/>
+<path d="M66 620 L464 838 Q500 856 536 838 L934 620" fill="none" stroke="#d9a566" stroke-width="7"/>
+<circle cx="500" cy="816" r="70" fill="#c4473f"/>
+<circle cx="500" cy="816" r="47" fill="none" stroke="#f28c7a" stroke-width="7"/>
+<text data-slot="title" data-font="dm-sans-800" x="500" y="1050" font-size="160" fill="#7a1f35" text-anchor="middle">Literasi</text>
+<text data-slot="title" data-font="dm-sans-800" x="500" y="1198" font-size="166" fill="#7a1f35" text-anchor="middle">Keuangan</text>
+<text data-slot="subtitle" data-font="dm-sans-500" x="500" y="1289" font-size="39" fill="#7a1f35" text-anchor="middle">Mengatur gaji, utang, dan tabungan</text>
+<text data-slot="subtitle" data-font="dm-sans-500" x="500" y="1337" font-size="39" fill="#7a1f35" text-anchor="middle">sampai hari tua</text>
+<text data-slot="author" data-font="dm-sans-500" x="500" y="1450" font-size="40" fill="#fff3df" text-anchor="middle">Iwan Kurniawan</text>
+</svg>

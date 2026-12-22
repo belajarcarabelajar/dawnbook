@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<clipPath id="base">
+<rect x="0" y="380" width="511" height="688"/>
+</clipPath>
+<clipPath id="br">
+<rect x="489" y="380" width="511" height="688"/>
+</clipPath>
+<clipPath id="bi">
+<rect x="511" y="424" width="489" height="622"/>
+</clipPath>
+<clipPath id="al">
+<path d="M510 402 L112 402 C48 402 16 428 32 456 C54 496 140 512 204 548 C232 566 244 600 240 640 L510 700Z"/>
+</clipPath>
+</defs>
+<rect width="1000" height="1500" fill="#f7b267"/>
+<circle cx="292" cy="1300" r="180" fill="#ee5f35"/>
+<g clip-path="url(#base)">
+<path d="M510 402 L112 402 C48 402 16 428 32 456 C54 496 140 512 204 548 C232 566 244 600 240 640 L510 700Z" fill="#ffffff"/>
+<path d="M16 446 C120 474 262 466 312 540 C336 580 330 640 250 660 L180 580 L20 520Z" fill="#bccae8" clip-path="url(#al)"/>
+<path d="M250 640H511V1080H170L140 900L200 760Z" fill="#ffffff"/>
+<circle cx="366" cy="632" r="114" fill="#ffffff"/>
+<path d="M382.3 519.2A114 114 0 1 1 330.3 740.3A114 114 0 0 0 382.3 519.2Z" fill="#bccae8"/>
+<circle cx="282" cy="644" r="94" fill="#ffffff"/>
+<path d="M295.5 551A94 94 0 1 1 252.6 733.3A94 94 0 0 0 295.5 551Z" fill="#bccae8"/>
+<circle cx="346" cy="800" r="132" fill="#ffffff"/>
+<path d="M364.9 669.4A132 132 0 1 1 304.7 925.4A132 132 0 0 0 364.9 669.4Z" fill="#bccae8"/>
+<circle cx="206" cy="770" r="112" fill="#ffffff"/>
+<path d="M222 659.2A112 112 0 1 1 170.9 876.4A112 112 0 0 0 222 659.2Z" fill="#bccae8"/>
+<circle cx="338" cy="968" r="144" fill="#ffffff"/>
+<path d="M358.6 825.5A144 144 0 1 1 292.9 1104.8A144 144 0 0 0 358.6 825.5Z" fill="#bccae8"/>
+<circle cx="150" cy="898" r="92" fill="#ffffff"/>
+<path d="M163.2 806.9A92 92 0 1 1 121.2 985.4A92 92 0 0 0 163.2 806.9Z" fill="#bccae8"/>
+<circle cx="216" cy="988" r="114" fill="#ffffff"/>
+<path d="M232.3 875.2A114 114 0 1 1 180.3 1096.3A114 114 0 0 0 232.3 875.2Z" fill="#bccae8"/>
+</g>
+<g clip-path="url(#br)">
+<path d="M490 413 L890 413 C950 413 972 434 956 456 C932 492 858 504 800 540 C774 558 762 590 766 640 L490 700Z" fill="#ffffff" stroke="#ffffff" stroke-width="22" stroke-linejoin="round"/>
+<path d="M489 600H760L800 760L850 900L830 1080H489Z" fill="#ffffff"/>
+<circle cx="722" cy="648" r="94" fill="#ffffff"/>
+<circle cx="794" cy="772" r="110" fill="#ffffff"/>
+<circle cx="848" cy="894" r="90" fill="#ffffff"/>
+<circle cx="784" cy="986" r="112" fill="#ffffff"/>
+</g>
+<g clip-path="url(#bi)">
+<path d="M490 413 L890 413 C950 413 972 434 956 456 C932 492 858 504 800 540 C774 558 762 590 766 640 L490 700Z" fill="#23305c" stroke="#ffffff" stroke-width="22"/>
+<path d="M500 600H730L790 770L840 895L800 1080H500Z" fill="#23305c"/>
+<circle cx="722" cy="648" r="72" fill="#23305c"/>
+<circle cx="794" cy="772" r="88" fill="#23305c"/>
+<circle cx="848" cy="894" r="68" fill="#23305c"/>
+<circle cx="784" cy="986" r="90" fill="#23305c"/>
+</g>
+<path d="M622 536L701.7 582M655.5 555.3L682.6 539.7M655.5 555.3L655.5 586.6M679.4 569.1L698.5 558.1M679.4 569.1L679.4 591.2M622 536L622 628M622 574.6L649.1 590.3M622 574.6L594.9 590.3M622 602.2L641.1 613.3M622 602.2L602.9 613.3M622 536L542.3 582M588.5 555.3L588.5 586.6M588.5 555.3L561.4 539.7M564.6 569.1L564.6 591.2M564.6 569.1L545.5 558.1M622 536L542.3 490M588.5 516.7L561.4 532.3M588.5 516.7L588.5 485.4M564.6 502.9L545.5 513.9M564.6 502.9L564.6 480.8M622 536L622 444M622 497.4L594.9 481.7M622 497.4L649.1 481.7M622 469.8L602.9 458.7M622 469.8L641.1 458.7M622 536L701.7 490M655.5 516.7L655.5 485.4M655.5 516.7L682.6 532.3M679.4 502.9L679.4 480.8M679.4 502.9L698.5 513.9" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+<path d="M778 474L815.4 480.6M793.7 476.8L802 466.9M793.7 476.8L798.1 488.9M804.9 478.8L810.8 471.8M804.9 478.8L808.1 487.3M778 474L791 509.7M783.5 489L796.2 491.2M783.5 489L775.2 498.9M787.4 499.7L796.3 501.3M787.4 499.7L781.5 506.7M778 474L753.6 503.1M767.7 486.2L772.2 498.4M767.7 486.2L755 484M760.4 495L763.5 503.5M760.4 495L751.4 493.4M778 474L740.6 467.4M762.3 471.2L754 481.1M762.3 471.2L757.9 459.1M751.1 469.2L745.2 476.2M751.1 469.2L747.9 460.7M778 474L765 438.3M772.5 459L759.8 456.8M772.5 459L780.8 449.1M768.6 448.3L759.7 446.7M768.6 448.3L774.5 441.3M778 474L802.4 444.9M788.3 461.8L783.8 449.6M788.3 461.8L801 464M795.6 453L792.5 444.5M795.6 453L804.6 454.6" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<path d="M714 668L758.6 679.1M732.7 672.7L743.6 661.4M732.7 672.7L737.1 687.7M746.1 676L753.8 668.1M746.1 676L749.2 686.6M714 668L726.7 712.2M719.3 686.6L734.5 690.4M719.3 686.6L708.5 697.8M723.1 699.8L733.8 702.5M723.1 699.8L715.5 707.8M714 668L682 701.1M700.6 681.9L704.9 696.9M700.6 681.9L685.4 678.1M691 691.8L694 702.4M691 691.8L680.3 689.2M714 668L669.4 656.9M695.3 663.3L684.4 674.6M695.3 663.3L690.9 648.3M681.9 660L674.2 667.9M681.9 660L678.8 649.4M714 668L701.3 623.8M708.7 649.4L693.5 645.6M708.7 649.4L719.5 638.2M704.9 636.2L694.2 633.5M704.9 636.2L712.5 628.2M714 668L746 634.9M727.4 654.1L723.1 639.1M727.4 654.1L742.6 657.9M737 644.2L734 633.6M737 644.2L747.7 646.8" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round"/>
+<path d="M570 692L593 711.3M579.7 700.1L589.2 696.6M579.7 700.1L577.9 710.1M586.5 705.9L593.3 703.4M586.5 705.9L585.3 713M570 692L564.8 721.5M567.8 704.4L575.6 711M567.8 704.4L558.2 707.9M566.2 713.3L571.8 717.9M566.2 713.3L559.5 715.7M570 692L541.8 702.3M558.2 696.3L556.4 706.4M558.2 696.3L550.3 689.8M549.7 699.4L548.5 706.5M549.7 699.4L544.2 694.8M570 692L547 672.7M560.3 683.9L550.8 687.4M560.3 683.9L562.1 673.9M553.5 678.1L546.7 680.6M553.5 678.1L554.7 671M570 692L575.2 662.5M572.2 679.6L564.4 673M572.2 679.6L581.8 676.1M573.8 670.7L568.2 666.1M573.8 670.7L580.5 668.3M570 692L598.2 681.7M581.8 687.7L583.6 677.6M581.8 687.7L589.7 694.2M590.3 684.6L591.5 677.5M590.3 684.6L595.8 689.2" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+<circle cx="562" cy="784" r="11" fill="#ffffff"/>
+<circle cx="640" cy="770" r="12" fill="#ffffff"/>
+<circle cx="714" cy="786" r="12" fill="#ffffff"/>
+<circle cx="794" cy="776" r="11" fill="#ffffff"/>
+<circle cx="578" cy="852" r="17" fill="#ffffff"/>
+<circle cx="662" cy="846" r="18" fill="#ffffff"/>
+<circle cx="746" cy="860" r="18" fill="#ffffff"/>
+<circle cx="826" cy="850" r="14" fill="#ffffff"/>
+<circle cx="566" cy="928" r="22" fill="#ffffff"/>
+<circle cx="656" cy="930" r="25" fill="#ffffff"/>
+<circle cx="748" cy="938" r="24" fill="#ffffff"/>
+<circle cx="838" cy="926" r="18" fill="#ffffff"/>
+<circle cx="588" cy="1006" r="28" fill="#ffffff"/>
+<circle cx="688" cy="1010" r="30" fill="#ffffff"/>
+<circle cx="786" cy="1010" r="27" fill="#ffffff"/>
+<path d="M548 1106V1176M548 1216V1310M600 1130V1240M652 1106V1160M652 1200V1310M704 1126V1226M756 1106V1170M756 1210V1310M808 1130V1236" stroke="#23305c" stroke-width="20" stroke-linecap="round" fill="none"/>
+<path d="M212 1312 c-34 -44 34 -66 0 -102 c-30 -32 26 -56 4 -92M292 1312 c-34 -44 34 -66 0 -102 c-30 -32 26 -56 4 -92M372 1312 c-34 -44 34 -66 0 -102 c-30 -32 26 -56 4 -92" stroke="#ffffff" stroke-width="20" stroke-linecap="round" fill="none"/>
+<path d="M-50 1292q25 -22 50 0t50 0q25 -22 50 0t50 0q25 -22 50 0t50 0q25 -22 50 0t50 0q25 -22 50 0t50 0q25 -22 50 0t50 0q25 -22 50 0t50 0q25 -22 50 0t50 0q25 -22 50 0t50 0q25 -22 50 0t50 0q25 -22 50 0t50 0V1500H-50Z" fill="#1f7f86"/>
+<path d="M-50 1326q25 -18 50 0t50 0q25 -18 50 0t50 0q25 -18 50 0t50 0q25 -18 50 0t50 0q25 -18 50 0t50 0q25 -18 50 0t50 0q25 -18 50 0t50 0q25 -18 50 0t50 0q25 -18 50 0t50 0q25 -18 50 0t50 0q25 -18 50 0t50 0" fill="none" stroke="#176a72" stroke-width="7"/>
+<text data-slot="title" data-font="ibm-plex-sans-condensed-700" x="500" y="176" font-size="133" fill="#23305c" text-anchor="middle">Siklus Hidrologi</text>
+<text data-slot="title" data-font="ibm-plex-sans-condensed-700" x="500" y="308" font-size="108.5" fill="#23305c" text-anchor="middle">&amp; Mikrofisika Awan</text>
+<text data-slot="subtitle" data-font="ibm-plex-sans-condensed-500" x="500" y="1392" font-size="38.8" fill="#ffffff" text-anchor="middle">Perjalanan air dari laut sampai turun lagi sebagai hujan</text>
+<text data-slot="author" data-font="ibm-plex-sans-condensed-700" x="500" y="1450" font-size="38" fill="#ffffff" text-anchor="middle">Iwan Kurniawan</text>
+</svg>
