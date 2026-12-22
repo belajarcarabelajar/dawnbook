@@ -189,15 +189,15 @@ flowchart TD
 
 ## Acceptance criteria
 
-- [ ] AC-1: every listed book has a brief and a front cover that pass all checks, with or without premium folders present.
-- [ ] AC-2: each check has a fixture that makes it fail.
-- [ ] AC-3: the homepage shows 2, 4 and 5 columns at 360, 820 and 1440 px with no sideways scrolling, in both themes.
-- [ ] AC-4: search, subject filter, sort and pin work, a search with one result keeps the normal cover size, and the link and pin button are separate focus stops.
-- [ ] AC-5: `/covers/` files are cacheable for a year and are served without a session lookup; every other path keeps its current headers.
-- [ ] AC-6: a book's main page share card shows its front cover; chapter cards are byte-identical to before.
-- [ ] AC-7: the build stops when a listed book lacks a valid front cover.
-- [ ] AC-8: the owner approved the subtitle list and all four batches.
-- [ ] AC-9: the rules tell an author of a new book how to brief, draw, check and present a cover.
+- [x] AC-1: every listed book has a brief and a front cover that pass all checks, with or without premium folders present.
+- [x] AC-2: each check has a fixture that makes it fail.
+- [x] AC-3: the homepage shows 2, 4 and 5 columns at 360, 820 and 1440 px with no sideways scrolling, in both themes.
+- [x] AC-4: search, subject filter, sort and pin work, a search with one result keeps the normal cover size, and the link and pin button are separate focus stops.
+- [x] AC-5: `/covers/` files are cacheable for a year and are served without a session lookup; every other path keeps its current headers.
+- [x] AC-6: a book's main page share card shows its front cover; chapter cards are byte-identical to before.
+- [x] AC-7: the build stops when a listed book lacks a valid front cover.
+- [x] AC-8: the owner approved the subtitle list and all four batches.
+- [x] AC-9: the rules tell an author of a new book how to brief, draw, check and present a cover.
 
 ## Traceability
 
@@ -389,9 +389,11 @@ The chosen spike covers are the starting point for seven of these books.
 - [x] Step 1: Extend `build.test.ts`: the front cover check runs beside the square art check, and cover images are written before the hub pages.
 - [x] Step 2: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/build.test.ts` | expect: exit 1 | retry: 0 | on_fail: n/a.
 - [x] Step 3: Wire the check and `writeCoverImages` into `build.ts`.
-- [ ] Step 4: Measure all 63 distances and record the final similarity limit with its evidence.
-- [ ] Step 5: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/build.test.ts && bun run check:front-covers` | expect: exit 0 | retry: 0 | on_fail: fix in this task.
-- [ ] Step 6: Move one cover away, confirm the check exits 1, and restore it. Parent commits by explicit path.
+- [x] Step 4: Measure all 63 distances and record the final similarity limit with its evidence.
+- [x] Step 5: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/build.test.ts && bun run check:front-covers` | expect: exit 0 | retry: 0 | on_fail: fix in this task.
+- [x] Step 6: Move one cover away, confirm the check exits 1, and restore it. Parent commits by explicit path.
+
+**Evidence (2026-12-22):** the thumbnails are now averaged from a 320 px drawing, because fine patterns vanished at 16 px; on the full set the closest pair is Relief Karmawibhangga and Simbolisme Alam at 20.3, then 22.8 and 23.0, so the limit is 18. `check:front-covers` on all 63 covers: exit 0, 0 violations; with one cover moved away: exit 1 and `missing-cover`; the file was put back. `bun test build.test.ts`: exit 0.
 
 ### Task T12: Rules and docs
 
@@ -412,12 +414,14 @@ The chosen spike covers are the starting point for seven of these books.
 
 **Files:** none.
 
-- [ ] Step 1: Run typecheck and the targeted tests, then a full build from an internal-disk checkout with premium folders present.
-- [ ] Step 2: Serve the output with a local Pages server and check with curl that `/covers/` is cacheable and `/books/` is not.
-- [ ] Step 3: Browser at 360, 820 and 1440 px in both themes: columns, overflow, search, filter, sort, pin, keyboard focus.
-- [ ] Step 4: Open the real homepage screenshots in Gwenview for the owner.
-- [ ] Step 5: Independent reviewer audits the diff against the acceptance criteria; fix findings.
+- [x] Step 1: Run typecheck and the targeted tests, then a full build from an internal-disk checkout with premium folders present.
+- [x] Step 2: Serve the output with a local Pages server and check with curl that `/covers/` is cacheable and `/books/` is not.
+- [x] Step 3: Browser at 360, 820 and 1440 px in both themes: columns, overflow, search, filter, sort, pin, keyboard focus.
+- [x] Step 4: Open the real homepage screenshots in Gwenview for the owner.
+- [x] Step 5: Independent reviewer audits the diff against the acceptance criteria; fix findings.
 - [ ] Step 6: Push, open the PR with `Refs #<plan issue>`, and sync the plan. Merge and deploy wait for the owner.
+
+**Evidence (2026-12-22):** typecheck exit 0; 35 targeted test files: exit 0, 652 pass, 0 fail; full build from an internal-disk checkout with premium books present: exit 0. Local Pages server: covers carry a one-year `Cache-Control`, `/`, `/books/`, `/api/` and `/manifest.json` stay `no-store`. Browser at 360, 820 and 1440 px in both themes: 2, 4 and 5 columns, no sideways scroll, search, subject filter, sort, pin (also after a reload), Tab order and Enter all work. 15 sampled chapter cards are byte-identical to the live ones. A reviewer read the diff and reported 7 findings; all fixed in `c83c381`.
 
 ## Assumptions and open questions
 
