@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<filter id="vaf" x="-0.1" y="-0.1" width="1.2" height="1.2">
+<feTurbulence type="fractalNoise" baseFrequency="0.024 0.03" numOctaves="3" seed="5" result="w"/>
+<feDisplacementMap in="SourceGraphic" in2="w" scale="34" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.02 0.045" numOctaves="3" seed="8" result="n"/>
+<feDiffuseLighting in="n" lighting-color="#ffffff" surfaceScale="5" diffuseConstant="1.25" result="l">
+<feDistantLight azimuth="250" elevation="56"/>
+</feDiffuseLighting>
+<feComposite in="d" in2="l" operator="arithmetic" k1="0.6" k2="0.42" k3="0" k4="0" result="m"/>
+<feComposite in="m" in2="d" operator="in"/>
+</filter>
+<filter id="raf" x="-0.1" y="-0.1" width="1.2" height="1.2">
+<feTurbulence type="fractalNoise" baseFrequency="0.024 0.03" numOctaves="3" seed="12" result="w"/>
+<feDisplacementMap in="SourceGraphic" in2="w" scale="38" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.02 0.045" numOctaves="3" seed="15" result="n"/>
+<feDiffuseLighting in="n" lighting-color="#ffffff" surfaceScale="5" diffuseConstant="1.25" result="l">
+<feDistantLight azimuth="250" elevation="56"/>
+</feDiffuseLighting>
+<feComposite in="d" in2="l" operator="arithmetic" k1="0.6" k2="0.42" k3="0" k4="0" result="m"/>
+<feComposite in="m" in2="d" operator="in"/>
+</filter>
+<filter id="mif" x="-0.1" y="-0.1" width="1.2" height="1.2">
+<feTurbulence type="fractalNoise" baseFrequency="0.024 0.03" numOctaves="3" seed="23" result="w"/>
+<feDisplacementMap in="SourceGraphic" in2="w" scale="34" xChannelSelector="R" yChannelSelector="G" result="d"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.02 0.045" numOctaves="3" seed="26" result="n"/>
+<feDiffuseLighting in="n" lighting-color="#ffffff" surfaceScale="5" diffuseConstant="1.25" result="l">
+<feDistantLight azimuth="250" elevation="56"/>
+</feDiffuseLighting>
+<feComposite in="d" in2="l" operator="arithmetic" k1="0.6" k2="0.42" k3="0" k4="0" result="m"/>
+<feComposite in="m" in2="d" operator="in"/>
+</filter>
+<filter id="soft" x="-0.3" y="-1" width="1.6" height="3">
+<feGaussianBlur stdDeviation="10"/>
+</filter>
+<radialGradient id="va" gradientUnits="userSpaceOnUse" cx="477" cy="698" r="217">
+<stop offset="0" stop-color="#fffbea"/>
+<stop offset="0.45" stop-color="#f8e2ae"/>
+<stop offset="1" stop-color="#cf9a55"/>
+</radialGradient>
+<radialGradient id="ra" gradientUnits="userSpaceOnUse" cx="294" cy="761" r="263">
+<stop offset="0" stop-color="#ffa9bd"/>
+<stop offset="0.45" stop-color="#e85a83"/>
+<stop offset="1" stop-color="#9c2653"/>
+</radialGradient>
+<radialGradient id="mi" gradientUnits="userSpaceOnUse" cx="633" cy="812" r="196">
+<stop offset="0" stop-color="#e6f8e6"/>
+<stop offset="0.45" stop-color="#a5dcbc"/>
+<stop offset="1" stop-color="#4f967d"/>
+</radialGradient>
+<clipPath id="vanilla">
+<path d="M402 768 A118 108 0 0 1 638 768 L630 950 H440Z"/>
+</clipPath>
+<clipPath id="mouth">
+<path d="M84 1500 V850 C84 580 240 440 384 440 C442 440 466 464 466 500 C466 526 450 540 450 566 C450 592 472 608 500 608 C528 608 550 592 550 566 C550 540 534 526 534 500 C534 464 558 440 616 440 C760 440 916 580 916 850 V1500Z"/>
+</clipPath>
+<clipPath id="bowl">
+<path d="M170 918 C182 1080 326 1144 470 1152 H530 C674 1144 818 1080 830 918 C830 946 670 964 500 964 C330 964 170 946 170 918Z"/>
+</clipPath>
+</defs>
+<rect width="1000" height="1500" fill="#d6ecf2"/>
+<path d="M84 1500 V850 C84 580 240 440 384 440 C442 440 466 464 466 500 C466 526 450 540 450 566 C450 592 472 608 500 608 C528 608 550 592 550 566 C550 540 534 526 534 500 C534 464 558 440 616 440 C760 440 916 580 916 850 V1500Z" fill="#7d2b58"/>
+<g clip-path="url(#mouth)">
+<path d="M150 1500 V930 C150 690 290 560 500 560 C710 560 850 690 850 930 V1500Z" fill="#3a1838"/>
+<path d="M0 1500 V1350 C180 1230 360 1192 500 1192 C640 1192 820 1230 1000 1350 V1500Z" fill="#f4a3b5"/>
+<ellipse cx="516" cy="1290" rx="170" ry="16" fill="#a62a58" opacity="0.6" filter="url(#soft)"/>
+</g>
+<path d="M470 1126 C476 1190 472 1226 450 1246 C420 1264 352 1264 352 1280 C352 1298 430 1306 500 1306 C570 1306 648 1298 648 1280 C648 1264 580 1264 550 1246 C528 1226 524 1190 530 1126Z" fill="#e2f0f4"/>
+<path d="M505 1126 C506 1204 510 1236 530 1254 C556 1268 606 1270 618 1280 C592 1296 540 1300 480 1305 C570 1308 648 1298 648 1280 C648 1264 580 1264 550 1246 C528 1226 524 1190 530 1126Z" fill="#b5d5df"/>
+<ellipse cx="500" cy="920" rx="330" ry="48" fill="#7fa9b8"/>
+<path d="M708 930 L766 640 C772 606 790 592 808 596 C828 600 836 620 828 650 L732 934Z" fill="#fffaf0"/>
+<path d="M732 934 L828 650 C836 620 828 600 808 596 C820 608 820 626 814 646 L720 932Z" fill="#c9b9a6"/>
+<g filter="url(#vaf)" fill="url(#va)">
+<ellipse cx="520" cy="762" rx="126" ry="118" transform="rotate(-8 520 762)"/>
+<path d="M442 892a90 62 0 1 1 180 0a90 62 0 1 1 -180 0ZM384 828a40 30 0 1 1 80 0a40 30 0 1 1 -80 0ZM444 846a46 34 0 1 1 92 0a46 34 0 1 1 -92 0ZM524 842a40 38 0 1 1 80 0a40 38 0 1 1 -80 0ZM584 820a36 28 0 1 1 72 0a36 28 0 1 1 -72 0Z"/>
+</g>
+<g clip-path="url(#vanilla)" fill="#a5622f" opacity="0.5">
+<ellipse cx="362" cy="838" rx="158" ry="150" filter="url(#soft)"/>
+<ellipse cx="655" cy="884" rx="112" ry="104" filter="url(#soft)"/>
+</g>
+<g filter="url(#raf)" fill="url(#ra)">
+<ellipse cx="346" cy="830" rx="150" ry="140" transform="rotate(10 346 830)"/>
+<path d="M166 896a34 30 0 1 1 68 0a34 30 0 1 1 -68 0ZM206 922a44 36 0 1 1 88 0a44 36 0 1 1 -88 0ZM264 936a52 40 0 1 1 104 0a52 40 0 1 1 -104 0ZM352 926a38 46 0 1 1 76 0a38 46 0 1 1 -76 0ZM402 918a48 32 0 1 1 96 0a48 32 0 1 1 -96 0ZM468 892a28 26 0 1 1 56 0a28 26 0 1 1 -56 0Z"/>
+</g>
+<g filter="url(#mif)" fill="url(#mi)">
+<ellipse cx="672" cy="860" rx="114" ry="104" transform="rotate(-12 672 860)"/>
+<path d="M550 912a30 26 0 1 1 60 0a30 26 0 1 1 -60 0ZM586 932a40 28 0 1 1 80 0a40 28 0 1 1 -80 0ZM650 938a36 38 0 1 1 72 0a36 38 0 1 1 -72 0ZM700 926a42 28 0 1 1 84 0a42 28 0 1 1 -84 0ZM760 906a30 24 0 1 1 60 0a30 24 0 1 1 -60 0Z"/>
+</g>
+<g clip-path="url(#bowl)">
+<rect x="160" y="900" width="680" height="270" fill="#e2f0f4"/>
+<path d="M790 900 C780 1050 640 1124 400 1146 L520 1172 L860 1162 V900Z" fill="#b5d5df"/>
+<path d="M150 936 C330 998 670 998 850 936 V890 H150Z" fill="#b5d5df"/>
+</g>
+<path d="M226 1012 C250 1056 302 1090 364 1106" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round"/>
+<g filter="url(#raf)" fill="url(#ra)">
+<path d="M214 926 C250 902 440 906 474 930 C478 956 452 966 436 954 C424 984 386 1000 366 972 C346 992 306 990 298 964 C276 976 236 966 214 926Z"/>
+</g>
+<g filter="url(#mif)" fill="url(#mi)">
+<path d="M600 936 C640 910 740 906 786 924 C784 952 758 958 746 948 C734 986 700 980 692 958 C668 972 618 972 600 936Z"/>
+</g>
+<text data-slot="title" data-font="dm-serif-display-400" x="500" y="196" font-size="148" fill="#3a1838" text-anchor="middle">Tonsilektomi</text>
+<text data-slot="subtitle" data-font="dm-sans-500" x="500" y="286" font-size="41" fill="#3a1838" text-anchor="middle">Operasi amandel, dari alasan dokter</text>
+<text data-slot="subtitle" data-font="dm-sans-500" x="500" y="340" font-size="41" fill="#3a1838" text-anchor="middle">sampai pulih di rumah</text>
+<text data-slot="author" data-font="dm-sans-500" x="500" y="1424" font-size="42" fill="#3a1838" text-anchor="middle">Iwan Kurniawan</text>
+</svg>
