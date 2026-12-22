@@ -1,13 +1,14 @@
 {
   "type": "comic",
   "subtitle": "Yang pintar berhitung pun bisa keliru soal uang",
-  "concept": "Two identical bottles stand on a shop shelf; the right one wears a huge jagged sticker and a price tag with its old price (plain bars, no digits) struck out, and a cartoon hand has already grabbed it while the left bottle stands ignored. The title fills the top half in thick outlined letters like a shop banner, with the hand reaching up from the lower edge. Loud yellow and hot red are the colours of a discount sticker, the thing that pulls the hand in the first chapter; turquoise bottles stay the same on both sides because the price is the same.",
+  "concept": "Two identical bottles stand on a shop shelf; the right one wears a huge jagged discount sticker, and a cartoon hand has already closed around it while the left bottle stands ignored. The last title word, Kita?, is printed on that sticker, so the question lands on the reader. The shelf labels show the same price bars twice, only the right one with an old price struck out in red. Loud yellow and hot red are the colours of a discount sticker; the turquoise bottles stay the same because the price is the same.",
   "palette": [
     "#ffd02e",
     "#e8322b",
     "#17161c",
     "#12a5a0",
-    "#ffffff"
+    "#ffffff",
+    "#e0a071"
   ],
   "fonts": [
     "bricolage-grotesque-800",
