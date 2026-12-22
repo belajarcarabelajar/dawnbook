@@ -317,8 +317,10 @@ flowchart TD
 - [x] Step 1: Dispatch 4 subagents with about 16 books each; each reads the book before writing its brief.
 - [x] Step 2: Parent balances types and palettes across the set and checks each subtitle against the book: natural Indonesian, no claim the book does not make, no colon.
 - [x] Step 3: Run: `bun run check:front-covers --briefs-only` | expect: exit 0 | retry: 0 | on_fail: return the named brief to its author.
-- [ ] Step 4: Show the full subtitle table in chat and ask the owner (header `Subtitles`); apply the changes.
-- [ ] Step 5: Parent commits by explicit path.
+- [x] Step 4: Show the full subtitle table in chat and ask the owner (header `Subtitles`); apply the changes.
+- [x] Step 5: Parent commits by explicit path.
+
+**Evidence (2026-12-22):** `check:front-covers --briefs-only` exit 0; the owner approved all 63 subtitles.
 
 ### Task T7: Covers batch 1 (16 books)
 
@@ -328,9 +330,9 @@ flowchart TD
 
 The chosen spike covers are the starting point for seven of these books.
 
-- [ ] Step 1: Dispatch 4 drawing subagents with 4 covers or fewer each and the cover contract; each one renders its covers, looks at them at 1000 px and 154 px, and revises before reporting.
-- [ ] Step 2: Run: `bun run check:front-covers --books-file docs/code-plan/artifacts/2026-12-22-book-covers/batch-1.txt` | expect: exit 0 | retry: 0 | on_fail: return the named cover to its author.
-- [ ] Step 3: Parent looks at every cover at both sizes: topic fit, letters drawn as shapes, crowding, likeness to neighbours.
+- [x] Step 1: Dispatch 4 drawing subagents with 4 covers or fewer each and the cover contract; each one renders its covers, looks at them at 1000 px and 154 px, and revises before reporting.
+- [x] Step 2: Run: `bun run check:front-covers --books-file docs/code-plan/artifacts/2026-12-22-book-covers/batch-1.txt` | expect: exit 0 | retry: 0 | on_fail: return the named cover to its author.
+- [x] Step 3: Parent looks at every cover at both sizes: topic fit, letters drawn as shapes, crowding, likeness to neighbours.
 - [ ] Step 4: Open the batch sheet and a homepage grid in Gwenview and ask the owner (header `Batch 1`); redraw what the owner rejects and show it again.
 - [ ] Step 5: Parent commits the batch by explicit path.
 
@@ -376,9 +378,9 @@ The chosen spike covers are the starting point for seven of these books.
 
 **Files:** see frontmatter.
 
-- [ ] Step 1: Extend `build.test.ts`: the front cover check runs beside the square art check, and cover images are written before the hub pages.
-- [ ] Step 2: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/build.test.ts` | expect: exit 1 | retry: 0 | on_fail: n/a.
-- [ ] Step 3: Wire the check and `writeCoverImages` into `build.ts`.
+- [x] Step 1: Extend `build.test.ts`: the front cover check runs beside the square art check, and cover images are written before the hub pages.
+- [x] Step 2: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/build.test.ts` | expect: exit 1 | retry: 0 | on_fail: n/a.
+- [x] Step 3: Wire the check and `writeCoverImages` into `build.ts`.
 - [ ] Step 4: Measure all 63 distances and record the final similarity limit with its evidence.
 - [ ] Step 5: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/build.test.ts && bun run check:front-covers` | expect: exit 0 | retry: 0 | on_fail: fix in this task.
 - [ ] Step 6: Move one cover away, confirm the check exits 1, and restore it. Parent commits by explicit path.
@@ -389,8 +391,8 @@ The chosen spike covers are the starting point for seven of these books.
 
 **Files:** see frontmatter.
 
-- [ ] Step 1: Update GEMINI.md sections 3, 13, 14 and 27 as short summaries, and put the full rule, type catalogue, dispatch paragraph and revert in `docs/rules/covers.md`.
-- [ ] Step 2: Add the front cover step and success gate to Phase B, and a line in CONTRIBUTING.
+- [x] Step 1: Update GEMINI.md sections 3, 13, 14 and 27 as short summaries, and put the full rule, type catalogue, dispatch paragraph and revert in `docs/rules/covers.md`.
+- [x] Step 2: Add the front cover step and success gate to Phase B, and a line in CONTRIBUTING.
 - [ ] Step 3: A reviewer subagent follows the text for one invented book and reports every gap; fix the gaps.
 - [ ] Step 4: Parent commits by explicit path.
 
@@ -430,5 +432,6 @@ All acceptance criteria hold with commands and exit codes recorded here, the rev
 |---|---|---|
 | `Spec` | Approve | 2026-12-22 |
 | `Plan` | Approve | 2026-12-22 |
-| `Subtitles` | Pending | |
-| `Batch 1` to `Batch 4` | Pending | |
+| `Subtitles` | Approve all | 2026-12-22 |
+| `Batch 1` | Approve, with a new cloud on Siklus Hidrologi | 2026-12-22 |
+| `Batch 2` to `Batch 4` | Pending | |
