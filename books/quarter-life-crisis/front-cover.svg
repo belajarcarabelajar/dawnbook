@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0.3" stop-color="#000000"/>
+<stop offset="0.72" stop-color="#ffffff"/>
+</linearGradient>
+<mask id="m">
+<rect width="1000" height="1500" fill="url(#f)"/>
+</mask>
+</defs>
+<rect width="1000" height="1500" fill="#2447e6"/>
+<g mask="url(#m)" stroke="#4364f5" fill="none">
+<path d="M-20 1010 L1020 940" stroke-width="14"/>
+<path d="M-20 830 L1020 760" stroke-width="10"/>
+<path d="M-20 640 L1020 570" stroke-width="14"/>
+<path d="M118 300 L139 1215" stroke-width="10"/>
+<path d="M436 300 L510 1520" stroke-width="14"/>
+<path d="M-20 760 L486 1194" stroke-width="12"/>
+</g>
+<path d="M-60 1215 H100 A165 165 0 0 0 265 1050 V880" fill="none" stroke="#ffffff" stroke-width="76"/>
+<circle cx="268" cy="694" r="21" fill="#ffffff"/>
+<circle cx="290" cy="644" r="20" fill="#ffffff"/>
+<circle cx="290" cy="590" r="19" fill="#ffffff"/>
+<circle cx="262" cy="543" r="18" fill="#ffffff"/>
+<circle cx="218" cy="508" r="17" fill="#ffffff"/>
+<circle cx="170" cy="480" r="15.5" fill="#ffffff"/>
+<circle cx="122" cy="452" r="14" fill="#ffffff"/>
+<circle cx="84" cy="410" r="12.5" fill="#ffffff"/>
+<circle cx="92" cy="356" r="11" fill="#ffffff"/>
+<circle cx="62" cy="304" r="9" fill="#ffffff"/>
+<circle cx="166" cy="318" r="9" fill="#ffffff"/>
+<circle cx="128" cy="806" r="21" fill="#ffffff"/>
+<circle cx="78" cy="782" r="20" fill="#ffffff"/>
+<circle cx="24" cy="772" r="19" fill="#ffffff"/>
+<circle cx="362" cy="748" r="21" fill="#ffffff"/>
+<circle cx="402" cy="710" r="19" fill="#ffffff"/>
+<circle cx="422" cy="660" r="17" fill="#ffffff"/>
+<circle cx="418" cy="606" r="14.5" fill="#ffffff"/>
+<circle cx="400" cy="552" r="12" fill="#ffffff"/>
+<circle cx="424" cy="494" r="9" fill="#ffffff"/>
+<circle cx="322" cy="428" r="10" fill="#ffffff"/>
+<circle cx="252" cy="352" r="7" fill="#ffffff"/>
+<circle cx="398" cy="372" r="7" fill="#ffffff"/>
+<circle cx="326" cy="300" r="6" fill="#ffffff"/>
+<circle cx="265" cy="850" r="112" fill="#ff6f59" fill-opacity="0.38"/>
+<circle cx="265" cy="850" r="78" fill="#ffffff"/>
+<circle cx="265" cy="850" r="62" fill="#ff6f59"/>
+<path transform="translate(265 850) rotate(-38)" d="M0 -40 L29 32 L0 17 L-29 32Z" fill="#ffffff"/>
+<text data-slot="title" data-font="anton-400" x="55.3" y="215" font-size="179" fill="#ffffff" data-case="upper">Quarter-Life</text>
+<text data-slot="title" data-font="anton-400" x="492" y="246" font-size="517" fill="#ffffff" data-case="upper" transform="rotate(90 492 246)">Crisis</text>
+<text data-slot="subtitle" data-font="archivo-600" x="58" y="1330" font-size="36" fill="#ffffff">Saat usia 20-an terasa</text>
+<text data-slot="subtitle" data-font="archivo-600" x="58" y="1374" font-size="36" fill="#ffffff">seperti kehilangan arah</text>
+<text data-slot="author" data-font="archivo-600" x="58" y="1438" font-size="36" fill="#ffffff">Iwan Kurniawan</text>
+</svg>
