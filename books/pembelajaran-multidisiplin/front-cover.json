@@ -1,12 +1,14 @@
 {
   "type": "handwritten",
   "subtitle": "Melihat satu masalah lewat beberapa bidang ilmu",
-  "concept": "One rainy hillside village sketched across a window with four panes, and each pane is drawn by a different hand with a different pen: wind arrows and clouds in blue, trees and roots in green, coins and a falling line in red, people talking at their doors in black. The hill line runs on through all four. The title is brushed above the window. Brown packing paper is the shared sheet that lets four inks lie side by side.",
+  "concept": "One house in the rain, seen through a window with four panes, and each pane is drawn by a different hand in its own ink: the storm in blue, leaves and trees in green, coins and a falling line in red, people talking at the door in black. The house runs on through all four, so only together do the panes show the whole problem. The title is brushed below and climbs onto the window frame. Brown packing paper is the shared sheet that lets four inks lie side by side.",
   "palette": [
     "#d8b98a",
+    "#ead2a4",
     "#1f4f8f",
     "#2e6b3c",
     "#b5372c",
+    "#7a1a10",
     "#211a14",
     "#fbf3e2"
   ],

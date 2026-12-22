@@ -1,12 +1,13 @@
 {
   "type": "object-metaphor",
   "subtitle": "Kenapa kita terus mengejar yang tak lagi kita nikmati",
-  "concept": "A pizza box stands barely open at the bottom of the page. The pizza stays hidden, but a thick ribbon of aroma curls out of the gap, climbs the whole cover and winds behind the title. The pull comes before the first bite, which is exactly where the book places dopamine. Hot crimson carries the craving; the cream ribbon and the golden glow in the gap are the only light.",
+  "concept": "A pizza box stands barely open at the bottom of the page. The pizza stays hidden, but a thick ribbon of aroma curls out of the glowing gap, climbs the whole cover and bends around the words of the title. The pull comes before the first bite, which is exactly where the book places dopamine. Hot crimson carries the craving; the cream ribbon and the golden glow in the gap are the only light.",
   "palette": [
     "#c8202f",
     "#fff0d9",
     "#ffb52e",
-    "#4d0b16"
+    "#4d0b16",
+    "#e6c898"
   ],
   "fonts": [
     "fraunces-900",

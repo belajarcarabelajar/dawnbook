@@ -1,11 +1,12 @@
 {
   "type": "geometric",
   "subtitle": "Banyak cara menjadi cerdas, beserta kritiknya",
-  "concept": "A three by three quilt of equal tiles fills the lower two thirds, each with one bold shape: woven threads, stepped squares, a cube, a swinging arc, sound rings, two overlapping circles, a compass needle, a leaf and a star field. The star tile is only outlined, because the ninth intelligence is still a candidate. The title runs across the top. The warm off-white ground stays neutral so that several equally strong colours can share the page and no tile ranks first.",
+  "concept": "A quilt of nine equal tiles covers the whole page, and the title is sewn in as a band of its own between the first row and the other two. Each tile holds one bold shape: woven threads, blocks split into ever smaller groups, a cube, a dancer, split sound rings, two overlapping circles, a compass needle, a leaf and a star. The star is only a dashed outline on bare ground, like a patch not yet sewn on, because the ninth intelligence is still a candidate. The warm off-white ground lets several equally strong colours share the page, so no tile ranks first.",
   "palette": [
     "#f5ecdc",
     "#1d1b26",
     "#e2492f",
+    "#c23419",
     "#2464c9",
     "#f0a81c",
     "#2f8f5b"
@@ -20,7 +21,7 @@
       "chapter": "content/02_kecerdasan-linguistik.md"
     },
     {
-      "what": "information sorted into a logical hierarchy, as stepped squares",
+      "what": "information sorted into a logical hierarchy, as blocks that divide into smaller blocks",
       "chapter": "content/03_kecerdasan-logis-matematis.md"
     },
     {
@@ -28,7 +29,7 @@
       "chapter": "content/04_kecerdasan-spasial.md"
     },
     {
-      "what": "a dancer's movement, as a swinging arc",
+      "what": "a dancer's movement, as a simple figure with swinging arms",
       "chapter": "content/05_kecerdasan-kinestetik-jasmani.md"
     },
     {
