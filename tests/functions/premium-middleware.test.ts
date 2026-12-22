@@ -436,7 +436,16 @@ describe("premium images from R2 in functions/_middleware.ts", () => {
     "/x/..%252Fbooks%252Fbuku-a%252Fcontent%252F02_x.html",
     "/covers/..%2Fbooks%2Fbuku-a%2Fcontent%2F02_x.html",
     "/books/buku-gratis/..%2Fbuku-a%2Fcontent%2F02_x.html",
+    "/books/buku-gratis/%FF/..%2F..%2Fbuku-a%2Fcontent%2F02_x.html",
   ];
+  test("a buyer of one book cannot climb from it into another", async () => {
+    setPremiumRegistryForTest({ "buku-a": { products: ["P-A"], productUrl: PRODUCT_URL }, "buku-b": { products: ["P-B"], productUrl: PRODUCT_URL } });
+    const { context, next } = makeContext(`${BOOK}/%FF/..%2F..%2Fbuku-b%2F02`, makeEnv({ email: "beli@x.com", lms: "row" }), { session: true });
+    expect((await onRequest(context as any)).status).toBe(400);
+    expect(next).not.toHaveBeenCalled();
+    setPremiumRegistryForTest({ "buku-a": { products: ["P-A"], productUrl: PRODUCT_URL } });
+  });
+
   for (const path of climbing) {
     test(`the path ${path} is refused for a reader who did not buy the book`, async () => {
       for (const session of [false, true]) {

@@ -178,9 +178,6 @@ function wantsHtml(request: Request): boolean {
   return accept.includes("text/html");
 }
 
-/**
- * Returns a 401 JSON error for API/fetch clients.
- */
 function badPathJson(): Response {
   return new Response(
     JSON.stringify({
@@ -200,6 +197,9 @@ function badPathJson(): Response {
 /** A file from writeCoverImages(): public, and named after its content. */
 const COVER_FILE = /^\/covers\/[a-z0-9-]+\.webp$/;
 
+/**
+ * Returns a 401 JSON error for API/fetch clients.
+ */
 function unauthorizedJson(): Response {
   return new Response(
     JSON.stringify({

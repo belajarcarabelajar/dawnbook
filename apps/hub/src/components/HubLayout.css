@@ -250,7 +250,7 @@ h1, h2, h3, .logo {
 /* Book cover grid */
 .book-masonry {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(clamp(138px, 17vw, 164px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(clamp(138px, 11vw, 190px), 1fr));
   gap: 28px clamp(12px, 2vw, 28px);
   align-items: start;
 }
