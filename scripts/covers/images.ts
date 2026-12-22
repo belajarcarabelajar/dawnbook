@@ -1,6 +1,6 @@
 /** Turns front covers into the WebP files the homepage shows (docs/rules/covers.md). */
 import { createHash } from "node:crypto";
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { Resvg } from "@resvg/resvg-js";
 import { outlineSlots } from "./slots";
@@ -30,10 +30,11 @@ const toWebp = (png: Uint8Array, width: number): Promise<Uint8Array> => new Bun.
 export const renderFrontCover = (svg: string, width: number): Promise<Uint8Array> => toWebp(frontCoverPng(svg, RASTER_WIDTH), width);
 
 /**
- * Writes both sizes of every cover to output/covers/. The names carry a hash
+ * Writes both sizes of every cover to output/covers/, which is emptied first. The names carry a hash
  * of the image bytes, because browsers keep this folder for a year.
  */
 export async function writeCoverImages(rootDir: string, outputDir: string, slugs: string[]): Promise<CoverManifest> {
+  await rm(path.join(outputDir, "covers"), { recursive: true, force: true });
   await mkdir(path.join(outputDir, "covers"), { recursive: true });
   const manifest: CoverManifest = {};
   for (const slug of slugs) {

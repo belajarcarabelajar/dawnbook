@@ -72,8 +72,10 @@ class El {
   }
   /** Moving a node drops its focus, as in a browser. */
   static focused: El | null = null;
-  focus() {
+  static focusOptions: { preventScroll?: boolean } | undefined;
+  focus(options?: { preventScroll?: boolean }) {
     El.focused = this;
+    El.focusOptions = options;
   }
   appendChild(child: El) {
     if (child === El.focused || child.all.includes(El.focused as El)) El.focused = null;
@@ -198,7 +200,7 @@ async function runHub(serverBooks: Record<string, unknown>[], storage: Record<st
     search: (text: string) => set("search-input", text, "input"),
     filter: (subject: string) => set("subject-filter", subject, "change"),
     sort: (order: string) => set("sort-select", order, "change"),
-    togglePin: (slug: string) => window.togglePin({ preventDefault() {}, stopPropagation() {} }, slug),
+    togglePin: (slug: string, detail = 0) => window.togglePin({ detail, preventDefault() {}, stopPropagation() {} }, slug),
     visible: () => slugs(doc).filter((slug) => !cardOf(doc, slug).hidden),
   };
 }
@@ -223,6 +225,9 @@ describe("homepage cover grid", () => {
     expect(link.get("img").attrs.alt).toBe("Sampul buku " + BOOKS.find((b) => b.slug === "buku-7")!.title);
     expect(clean(link.textContent)).toBe("Judul 7");
     expect(link.get("h3").classes).toEqual(["sr-only"]);
+    // The link is named by the title alone, not by the cover alt and the title.
+    expect(link.attrs["aria-labelledby"]).toBe(link.get("h3").attrs.id);
+    expect(link.get("h3").attrs.id).toBe("judul-buku-7");
     expect(link.querySelectorAll("button")).toEqual([]);
     expect(card.attrs["data-created-at"]).toBe(String(7 * DAY));
   });
@@ -376,6 +381,17 @@ describe("hub runtime on the cover grid", () => {
     hub.togglePin("buku-2");
     expect(slugs(hub.doc)[0]).toBe("buku-2");
     expect(El.focused === pin).toBe(true);
+  });
+
+  test("a pointer click on a pin leaves the page where it is, a key press follows the card", async () => {
+    const hub = await runHub(SERVER_BOOKS);
+    const pin = cardOf(hub.doc, "buku-2").get(".pin-toggle-btn");
+    const scrollKept = [1, 0].map((detail) => {
+      pin.focus();
+      hub.togglePin("buku-2", detail);
+      return El.focusOptions?.preventScroll;
+    });
+    expect(scrollKept).toEqual([true, false]);
   });
 
   test("a stored pin is applied when the page opens", async () => {

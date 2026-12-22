@@ -39,6 +39,8 @@ export interface OutlinedSlot extends Slot {
   box: Box;
   /** The slot's own SVG path element, without its shadow. */
   path: string;
+  /** The shadow's path element, or "" without a shadow. */
+  shadowPath: string;
 }
 
 const ATTRIBUTES = new Set([
@@ -172,7 +174,7 @@ function outline(slot: Slot): OutlinedSlot {
   const grown = { left: box.left - half, top: box.top - half, right: box.right + half, bottom: box.bottom + half };
   const turn = slot.rotate ? ' transform="rotate(' + [slot.rotate.angle, slot.rotate.cx, slot.rotate.cy].join(" ") + ')"' : "";
   const edge = slot.stroke ? ' stroke="' + slot.stroke + '" stroke-width="' + slot.strokeWidth + '" stroke-linejoin="round" paint-order="stroke"' : "";
-  return { ...slot, box: rotated(grown, slot.rotate), path: '<path d="' + data + '" fill="' + slot.fill + '"' + edge + turn + "/>" };
+  return { ...slot, box: rotated(grown, slot.rotate), shadowPath: "", path: '<path d="' + data + '" fill="' + slot.fill + '"' + edge + turn + "/>" };
 }
 
 /** The cover with every slot drawn as a path; throws on a slot that would not draw as written. */
@@ -184,6 +186,13 @@ export function outlineSlots(svg: string): { svg: string; slots: OutlinedSlot[] 
     if (!slot.shadow) return done.path;
     const { dx, dy, fill } = slot.shadow;
     const below = outline({ ...slot, x: slot.x + dx, y: slot.y + dy, fill, stroke: null, strokeWidth: 0 });
+    done.shadowPath = below.path;
+    done.box = {
+      left: Math.min(done.box.left, below.box.left),
+      top: Math.min(done.box.top, below.box.top),
+      right: Math.max(done.box.right, below.box.right),
+      bottom: Math.max(done.box.bottom, below.box.bottom),
+    };
     return below.path + done.path;
   });
   return { svg: drawn, slots };

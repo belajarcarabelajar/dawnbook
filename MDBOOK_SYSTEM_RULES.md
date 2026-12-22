@@ -796,7 +796,7 @@ OrchestratorAgent **must** deploy subagents in 1:1 ratio with chapter files. Eac
   - **Consistent Headings**: Ensure H3 (`### `) and H4 (`#### `) are used consistently to represent subsections without skipping levels, and NEVER use raw plain-text lines as fake headings.
   - **Math**: write it by `GEMINI.md` section 9 (`$...$` inline, protected `<div>`/`$$` blocks for display).
   - **Mermaid Diagrams**: Optional, for a process, cycle, decision, dated chronology, or numbers the chapter already states, and for converting ASCII-art diagrams into a fenced `mermaid` block. Follow `GEMINI.md` section 25 "Mermaid Diagrams (Build-Time SVG)": allowed types only, mandatory `accTitle`/`accDescr`, no new facts or numbers, at most 3 per chapter; render with `bun run diagrams:render`, then confirm `bun run check:diagrams` exits 0.
-- **Rule 7.7.9 — Strict Zero-Emoji Rule:** All chapter markdown content files (`src/content/*.md`) and `SUMMARY.md` MUST be 100% clean and free of emoji characters. The ONLY file permitted to contain an emoji is `icon.txt` (the book's icon, not shown on the homepage). Subagents MUST actively inspect for, strip, and completely remove any emoji characters found in source input or chapter content during processing.
+- **Rule 7.7.9: Strict Zero-Emoji Rule:** All chapter markdown content files (`src/content/*.md`) and `SUMMARY.md` MUST be 100% clean and free of emoji characters. The ONLY file permitted to contain an emoji is `icon.txt` (the book's icon, not shown on the homepage). Subagents MUST actively inspect for, strip, and completely remove any emoji characters found in source input or chapter content during processing.
 
 
 

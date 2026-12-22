@@ -105,6 +105,26 @@ export function hasEncodedEscape(decoded: string): boolean {
 }
 
 /**
+ * True when a path climbs with "." or ".." once every escape is decoded.
+ * The static layer resolves such a path to another file than the one the rules
+ * here see. A browser resolves plain dot segments before it sends a request.
+ */
+export function hasDotSegment(pathname: string): boolean {
+  let path = pathname;
+  for (;;) {
+    if (canonicalPath(path).split("/").some((segment) => segment === "." || segment === "..")) return true;
+    let decoded: string;
+    try {
+      decoded = decodeURIComponent(path);
+    } catch {
+      return false;
+    }
+    if (decoded === path) return false;
+    path = decoded;
+  }
+}
+
+/**
  * Determines whether a pathname is public (no auth required at edge).
  *
  * All content pages, book chapters, static assets, and public routes are public at the edge

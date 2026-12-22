@@ -29,8 +29,10 @@ const MIN_CARRYING_STROKE = 8;
 const MAX_COVERED_SHARE = 0.1;
 /** Lab distance up to which a pixel still counts as the slot's fill, so faint grain over the text is fine. */
 const MAX_FILL_SHIFT = 10;
-export const MIN_COVER_DISTANCE = 22;
+export const MIN_COVER_DISTANCE = 18;
 const THUMBNAIL_WIDTH = 16;
+/** Fine patterns vanish in a tiny drawing, so a thumbnail is averaged from a larger one. */
+const THUMBNAIL_RENDER_WIDTH = 320;
 const MAX_TYPE_SHARE = 0.25;
 const MIN_BOOKS_FOR_VARIETY = 8;
 
@@ -161,7 +163,7 @@ function pixelFindings(svg: string, slots: OutlinedSlot[]): Finding[] {
   const full = rasterize(svg, WIDTH);
   if (full.height !== HEIGHT) return [["bad-viewbox", "the file draws at " + WIDTH + "x" + full.height + "; its width and height must match the canvas, " + WIDTH + " and " + HEIGHT]];
   const shown = full.pixels;
-  const artwork = rasterize(slots.reduce((rest, slot) => rest.replace(slot.path, ""), svg), WIDTH).pixels;
+  const artwork = rasterize(slots.reduce((rest, slot) => rest.replace(slot.path, "").replace(slot.shadowPath, ""), svg), WIDTH).pixels;
 
   // A see-through canvas shows the page behind it, whose colour depends on the theme.
   let clear = 0;
@@ -221,8 +223,16 @@ function checkCover(svg: string, bookDir: string, brief: CoverBrief | null): Fin
 function thumbnail(svg: string): number[][] | null {
   if (safetyFindings(svg).length > 0) return null;
   try {
-    const { pixels } = rasterize(outlineSlots(svg).svg, THUMBNAIL_WIDTH);
-    return Array.from({ length: pixels.length / 4 }, (_, i) => lab(rgbAt(pixels, i * 4)));
+    const { pixels } = rasterize(outlineSlots(svg).svg, THUMBNAIL_RENDER_WIDTH);
+    const block = THUMBNAIL_RENDER_WIDTH / THUMBNAIL_WIDTH;
+    const sums = Array.from({ length: pixels.length / 4 / block ** 2 }, () => [0, 0, 0]);
+    for (let i = 0; i < pixels.length; i += 4) {
+      const x = (i / 4) % THUMBNAIL_RENDER_WIDTH;
+      const y = Math.floor(i / 4 / THUMBNAIL_RENDER_WIDTH);
+      const sum = sums[Math.floor(y / block) * THUMBNAIL_WIDTH + Math.floor(x / block)];
+      rgbAt(pixels, i).forEach((channel, c) => (sum[c] += channel));
+    }
+    return sums.map((sum) => lab(sum.map((total) => total / block ** 2) as Rgb));
   } catch {
     return null;
   }

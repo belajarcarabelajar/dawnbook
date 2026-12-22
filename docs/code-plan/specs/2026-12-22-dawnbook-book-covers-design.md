@@ -43,7 +43,7 @@ Every listed book gets a portrait cover whose type, colours, lettering and motif
 - **Renderer:** the same resvg and opentype.js libraries as the share cards. WebP files at 320 and 640 px come from Bun's built-in image encoder, so no encoder dependency is added. The new dependencies are font packages, all under the SIL Open Font License, listed in the third-party notices.
 - **Homepage card:** a container with one link around the cover and a separate pin button. The title is real text, hidden visually. The caption shows author, release time, chapter count, views, subject and pin. The eye and pin emoji become SVG icons; the book emoji and the FREE label leave the homepage. Cards are built newest first, so the browser does not fetch covers that are about to be sorted away.
 - **Grid:** column width follows the viewport and never stretches, so a search with one result shows a normal-sized cover. Covers below the first rows load lazily, with reserved space to prevent layout shift.
-- **Caching exception (owner, 2026-12-22):** only the covers folder may be stored by browsers. File names carry a content hash, so a changed cover has a new address. The folder also skips Pages Functions, because the documentation says requests that match a Function count against the plan and excluded static files do not. Everything else keeps the no-caching rule.
+- **Caching exception (owner, 2026-12-22):** only the covers folder may be stored by browsers. File names carry a content hash, so a changed cover has a new address. Cover requests pass through the middleware like every other path (changed after review: an excluded folder would let requests go around the access gate), so each cover file counts as one Function request the first time a browser loads it. Everything else keeps the no-caching rule.
 - **Share cards:** the card for a book's main page shows the front cover. Chapter cards do not change.
 - **Checks:** they run in the first build step, beside the current cover check.
 
@@ -54,7 +54,7 @@ Every listed book gets a portrait cover whose type, colours, lettering and motif
 | Size | the largest title slot is under 90 units (13.9 px in a 154 px cover) or any other title slot is under 44 |
 | Bounds | a slot leaves the 30-unit margin |
 | Contrast | measured on rendered pixels, a title is under 3:1 or a subtitle or author under 4.5:1 |
-| Similarity | the thumbnail distance to another book is under 22 (provisional, confirmed on the full set) |
+| Similarity | the thumbnail distance to another book is under 18 (set on the full set of 63 covers; the closest pair is at 20.3) |
 | Variety | one type is used by more than 25% of the listed books |
 | Grounding | the brief names no existing chapter of the book |
 | Safety | scripts, external references, embedded images, emoji, or a font outside the list |

@@ -429,6 +429,25 @@ describe("premium images from R2 in functions/_middleware.ts", () => {
     });
   }
 
+  const climbing = [
+    "/x/..%2Fbooks%2Fbuku-a%2Fcontent%2F02_x.html",
+    "/x/%2e%2e%2fbooks/buku-a/content/02_x.html",
+    "/x/..%5Cbooks%5Cbuku-a%5Ccontent%5C02_x.html",
+    "/x/..%252Fbooks%252Fbuku-a%252Fcontent%252F02_x.html",
+    "/covers/..%2Fbooks%2Fbuku-a%2Fcontent%2F02_x.html",
+    "/books/buku-gratis/..%2Fbuku-a%2Fcontent%2F02_x.html",
+  ];
+  for (const path of climbing) {
+    test(`the path ${path} is refused for a reader who did not buy the book`, async () => {
+      for (const session of [false, true]) {
+        const { context, next } = makeContext("https://example.com" + path, makeEnv(session ? { email: "pembaca@x.com" } : {}), { session });
+        const res = await onRequest(context as any);
+        expect(res.status).toBe(400);
+        expect(next).not.toHaveBeenCalled();
+      }
+    });
+  }
+
   test("a free book image still comes from Pages and never reads the bucket", async () => {
     const media = fakeBucket({ "books/buku-gratis/images/x.png": { body: "x" } });
     const { context, next } = makeContext("https://example.com/books/buku-gratis/images/x.png", mediaEnv({ media }), { html: false });

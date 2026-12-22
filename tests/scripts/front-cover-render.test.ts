@@ -1,5 +1,5 @@
 import { afterAll, beforeAll, describe, expect, test } from "bun:test";
-import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import { mkdir, mkdtemp, readFile, rm, writeFile, readdir } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { COVER_FONTS, loadCoverFont } from "../../scripts/covers/fonts";
@@ -131,7 +131,9 @@ describe("cover images", () => {
       expect(before.small).toMatch(/^\/covers\/uji-[0-9a-f]{10}-320\.webp$/);
       expect(before.large).toMatch(/^\/covers\/uji-[0-9a-f]{10}-640\.webp$/);
       expect(after.small).not.toBe(before.small);
-      expect(await webpWidth(await readFile(join(root, "out", before.large)))).toEqual([640, 960]);
+      expect(await webpWidth(await readFile(join(root, "out", after.large)))).toEqual([640, 960]);
+      // Covers of an earlier run are gone, so a book taken off the homepage leaves no file behind.
+      expect((await readdir(join(root, "out", "covers"))).length).toBe(2);
     });
 
     test("a book without a front cover stops the run by name", async () => {

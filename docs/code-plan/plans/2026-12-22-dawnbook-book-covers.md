@@ -193,7 +193,7 @@ flowchart TD
 - [ ] AC-2: each check has a fixture that makes it fail.
 - [ ] AC-3: the homepage shows 2, 4 and 5 columns at 360, 820 and 1440 px with no sideways scrolling, in both themes.
 - [ ] AC-4: search, subject filter, sort and pin work, a search with one result keeps the normal cover size, and the link and pin button are separate focus stops.
-- [ ] AC-5: `/covers/` files are cacheable for a year and skip Functions; every other path keeps its current headers.
+- [ ] AC-5: `/covers/` files are cacheable for a year and are served without a session lookup; every other path keeps its current headers.
 - [ ] AC-6: a book's main page share card shows its front cover; chapter cards are byte-identical to before.
 - [ ] AC-7: the build stops when a listed book lacks a valid front cover.
 - [ ] AC-8: the owner approved the subtitle list and all four batches.
@@ -286,7 +286,7 @@ flowchart TD
 
 **Files:** see frontmatter.
 
-- [x] Step 1: Write `cover-caching.test.ts` on the generated `_headers` (the covers rule removes and replaces `Cache-Control`) and `_routes.json` (include all, exclude `/covers/*`).
+- [x] Step 1: Write `cover-caching.test.ts` on the generated `_headers` (the covers rule removes and replaces `Cache-Control`) and `_routes.json` (include all, exclude `/covers/*`; the exclusion was removed after review, so the access gate sees every path).
 - [x] Step 2: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/cover-caching.test.ts` | expect: exit 1 | retry: 0 | on_fail: n/a.
 - [x] Step 3: Generate both files.
 - [x] Step 4: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/cover-caching.test.ts` | expect: exit 0 | retry: 0 | on_fail: fix in this task.
@@ -333,8 +333,10 @@ The chosen spike covers are the starting point for seven of these books.
 - [x] Step 1: Dispatch 4 drawing subagents with 4 covers or fewer each and the cover contract; each one renders its covers, looks at them at 1000 px and 154 px, and revises before reporting.
 - [x] Step 2: Run: `bun run check:front-covers --books-file docs/code-plan/artifacts/2026-12-22-book-covers/batch-1.txt` | expect: exit 0 | retry: 0 | on_fail: return the named cover to its author.
 - [x] Step 3: Parent looks at every cover at both sizes: topic fit, letters drawn as shapes, crowding, likeness to neighbours.
-- [ ] Step 4: Open the batch sheet and a homepage grid in Gwenview and ask the owner (header `Batch 1`); redraw what the owner rejects and show it again.
-- [ ] Step 5: Parent commits the batch by explicit path.
+- [x] Step 4: Open the batch sheet and a homepage grid in Gwenview and ask the owner (header `Batch 1`); redraw what the owner rejects and show it again.
+- [x] Step 5: Parent commits the batch by explicit path.
+
+**Evidence (2026-12-22):** the owner approved batch 1 with a new Hydrology cloud; the redrawn cloud was approved together with batch 2. All 16 covers committed.
 
 ### Task T8: Covers batch 2 (16 books)
 
@@ -342,11 +344,13 @@ The chosen spike covers are the starting point for seven of these books.
 
 **Files:** the books in `docs/code-plan/artifacts/2026-12-22-book-covers/batch-2.txt`.
 
-- [ ] Step 1: Dispatch 4 drawing subagents with 4 covers or fewer each and the cover contract; each one renders its covers, looks at them at 1000 px and 154 px, and revises before reporting.
-- [ ] Step 2: Run: `bun run check:front-covers --books-file docs/code-plan/artifacts/2026-12-22-book-covers/batch-2.txt` | expect: exit 0 | retry: 0 | on_fail: return the named cover to its author.
-- [ ] Step 3: Parent looks at every cover at both sizes: topic fit, letters drawn as shapes, crowding, likeness to neighbours.
-- [ ] Step 4: Open the batch sheet and a homepage grid in Gwenview and ask the owner (header `Batch 2`); redraw what the owner rejects and show it again.
-- [ ] Step 5: Parent commits the batch by explicit path.
+- [x] Step 1: Dispatch 4 drawing subagents with 4 covers or fewer each and the cover contract; each one renders its covers, looks at them at 1000 px and 154 px, and revises before reporting.
+- [x] Step 2: Run: `bun run check:front-covers --books-file docs/code-plan/artifacts/2026-12-22-book-covers/batch-2.txt` | expect: exit 0 | retry: 0 | on_fail: return the named cover to its author.
+- [x] Step 3: Parent looks at every cover at both sizes: topic fit, letters drawn as shapes, crowding, likeness to neighbours.
+- [x] Step 4: Open the batch sheet and a homepage grid in Gwenview and ask the owner (header `Batch 2`); redraw what the owner rejects and show it again.
+- [x] Step 5: Parent commits the batch by explicit path.
+
+**Evidence (2026-12-22):** drawn by groups of at most four covers, viewed by the parent; one returned (title order on Ekonomi Laissez-faire). The full check over 63 covers: exit 0, 0 violations. Shown in Gwenview with the homepage grid; the owner approved.
 
 ### Task T9: Covers batch 3 (16 books)
 
@@ -354,11 +358,13 @@ The chosen spike covers are the starting point for seven of these books.
 
 **Files:** the books in `docs/code-plan/artifacts/2026-12-22-book-covers/batch-3.txt`.
 
-- [ ] Step 1: Dispatch 4 drawing subagents with 4 covers or fewer each and the cover contract; each one renders its covers, looks at them at 1000 px and 154 px, and revises before reporting.
-- [ ] Step 2: Run: `bun run check:front-covers --books-file docs/code-plan/artifacts/2026-12-22-book-covers/batch-3.txt` | expect: exit 0 | retry: 0 | on_fail: return the named cover to its author.
-- [ ] Step 3: Parent looks at every cover at both sizes: topic fit, letters drawn as shapes, crowding, likeness to neighbours.
-- [ ] Step 4: Open the batch sheet and a homepage grid in Gwenview and ask the owner (header `Batch 3`); redraw what the owner rejects and show it again.
-- [ ] Step 5: Parent commits the batch by explicit path.
+- [x] Step 1: Dispatch 4 drawing subagents with 4 covers or fewer each and the cover contract; each one renders its covers, looks at them at 1000 px and 154 px, and revises before reporting.
+- [x] Step 2: Run: `bun run check:front-covers --books-file docs/code-plan/artifacts/2026-12-22-book-covers/batch-3.txt` | expect: exit 0 | retry: 0 | on_fail: return the named cover to its author.
+- [x] Step 3: Parent looks at every cover at both sizes: topic fit, letters drawn as shapes, crowding, likeness to neighbours.
+- [x] Step 4: Open the batch sheet and a homepage grid in Gwenview and ask the owner (header `Batch 3`); redraw what the owner rejects and show it again.
+- [x] Step 5: Parent commits the batch by explicit path.
+
+**Evidence (2026-12-22):** drawn by groups of at most four covers and viewed by the parent; the full check over 63 covers: exit 0, 0 violations. The owner approved batch 3 and asked for a new runner on one cover, which was redrawn, viewed and committed.
 
 ### Task T10: Covers batch 4 (15 books)
 
@@ -366,11 +372,13 @@ The chosen spike covers are the starting point for seven of these books.
 
 **Files:** the books in `docs/code-plan/artifacts/2026-12-22-book-covers/batch-4.txt`.
 
-- [ ] Step 1: Dispatch 4 drawing subagents with 4 covers or fewer each and the cover contract; each one renders its covers, looks at them at 1000 px and 154 px, and revises before reporting.
-- [ ] Step 2: Run: `bun run check:front-covers --books-file docs/code-plan/artifacts/2026-12-22-book-covers/batch-4.txt` | expect: exit 0 | retry: 0 | on_fail: return the named cover to its author.
-- [ ] Step 3: Parent looks at every cover at both sizes: topic fit, letters drawn as shapes, crowding, likeness to neighbours.
-- [ ] Step 4: Open the batch sheet and a homepage grid in Gwenview and ask the owner (header `Batch 4`); redraw what the owner rejects and show it again.
-- [ ] Step 5: Parent commits the batch by explicit path.
+- [x] Step 1: Dispatch 4 drawing subagents with 4 covers or fewer each and the cover contract; each one renders its covers, looks at them at 1000 px and 154 px, and revises before reporting.
+- [x] Step 2: Run: `bun run check:front-covers --books-file docs/code-plan/artifacts/2026-12-22-book-covers/batch-4.txt` | expect: exit 0 | retry: 0 | on_fail: return the named cover to its author.
+- [x] Step 3: Parent looks at every cover at both sizes: topic fit, letters drawn as shapes, crowding, likeness to neighbours.
+- [x] Step 4: Open the batch sheet and a homepage grid in Gwenview and ask the owner (header `Batch 4`); redraw what the owner rejects and show it again.
+- [x] Step 5: Parent commits the batch by explicit path.
+
+**Evidence (2026-12-22):** drawn by groups of at most four covers and viewed by the parent; the full check over 63 covers: exit 0, 0 violations. The owner approved batch 4 and asked for a new hand on one cover, which was redrawn, viewed and committed.
 
 ### Task T11: Build wiring
 
@@ -393,8 +401,10 @@ The chosen spike covers are the starting point for seven of these books.
 
 - [x] Step 1: Update GEMINI.md sections 3, 13, 14 and 27 as short summaries, and put the full rule, type catalogue, dispatch paragraph and revert in `docs/rules/covers.md`.
 - [x] Step 2: Add the front cover step and success gate to Phase B, and a line in CONTRIBUTING.
-- [ ] Step 3: A reviewer subagent follows the text for one invented book and reports every gap; fix the gaps.
-- [ ] Step 4: Parent commits by explicit path.
+- [x] Step 3: A reviewer subagent follows the text for one invented book and reports every gap; fix the gaps.
+- [x] Step 4: Parent commits by explicit path.
+
+**Evidence (2026-12-22):** a reviewer followed the text for one invented book and reported 15 gaps in the text and the check; all fixed, commit 06b8aa3. `bun test` over the four affected files: exit 0, 109 pass, 0 fail; typecheck exit 0.
 
 ### Task T13: Verify, browser check and PR
 
@@ -411,7 +421,7 @@ The chosen spike covers are the starting point for seven of these books.
 
 ## Assumptions and open questions
 
-- The similarity limit of 22 comes from 19 sample covers; T11 confirms or changes it with the full set.
+- The similarity limit started at 22 from 19 sample covers. On the full set the thumbnails turned out to be measured wrongly for covers with fine patterns; they are now averaged from a larger drawing, and the limit is 18 (closest pair 20.3).
 - A new book's cover is shown to the owner before that book ships, like the batches here.
 - `icon.txt` stays, because other checks and the premium folders use it.
 
@@ -434,4 +444,6 @@ All acceptance criteria hold with commands and exit codes recorded here, the rev
 | `Plan` | Approve | 2026-12-22 |
 | `Subtitles` | Approve all | 2026-12-22 |
 | `Batch 1` | Approve, with a new cloud on Siklus Hidrologi | 2026-12-22 |
-| `Batch 2` to `Batch 4` | Pending | |
+| `Batch 2` | Approve, with the new Hydrology cloud | 2026-12-22 |
+| `Batch 3` | Approve, with a new runner on Pengaruh Uang terhadap Kebahagiaan | 2026-12-22 |
+| `Batch 4` | Approve, with a new hand on Psikologi di Balik Keputusan Finansial Kita | 2026-12-22 |

@@ -77,11 +77,11 @@ No type may cover more than 25% of the books.
 
 ### What the check covers
 
-`check:front-covers` [`--book <slug>`] [`--books-file <file>`] [`--briefs-only`] [`--root <dir>`]. Without `--book` and `--books-file` it reads all listed books. Rules: `missing-brief`, `brief`, `motif-chapter`, `missing-cover`, `title`, `subtitle`, `author`, `brief-fonts`, `slot`, `title-size`, `bounds`, `contrast` (3:1 for the title, 4.5:1 for subtitle and author, measured on the drawn pixels), `covered` (artwork over the text), `background` (a see-through spot), `similar` (thumbnail distance to another cover below 22), `variety`, and the safety rules of the square illustration. It cannot judge whether a cover is good or true to the book; step 5 and the owner do.
+`check:front-covers` [`--book <slug>`] [`--books-file <file>`] [`--briefs-only`] [`--root <dir>`]. Without `--book` and `--books-file` it reads all listed books. Rules: `missing-brief`, `brief`, `motif-chapter`, `missing-cover`, `title`, `subtitle`, `author`, `brief-fonts`, `slot`, `title-size`, `bounds`, `contrast` (3:1 for the title, 4.5:1 for subtitle and author, measured on the drawn pixels), `covered` (artwork over the text), `background` (a see-through spot), `similar` (average colour distance between two 16x24 thumbnails below 18; the closest approved pair is at 20.3), `variety`, and the safety rules of the square illustration. It cannot judge whether a cover is good or true to the book; step 5 and the owner do.
 
 ### How the build uses it
 
-- `scripts/covers/images.ts` writes each cover as WebP, 320 and 640 px wide, to `output/covers/<slug>-<hash>-<width>.webp`. The hash comes from the content, so browsers may keep these files for a year; everything else stays uncached (`GEMINI.md` section 3).
+- `scripts/covers/images.ts` writes each cover as WebP, 320 and 640 px wide, to `output/covers/<slug>-<hash>-<width>.webp`. The hash comes from the content, so browsers may keep these files for a year; everything else stays uncached (`GEMINI.md` section 3). The folder is emptied before each build. Covers go through `functions/_middleware.ts` like every other path: never add a `_routes.json` that excludes a folder, because the gate must see every path as the static server will read it.
 - `scripts/builder/book-grid.ts` builds the homepage grid and fails when a listed book has no cover image. `scripts/render-og-cards.ts` puts the cover on the main page's share card.
 
 ### Dispatch paragraph

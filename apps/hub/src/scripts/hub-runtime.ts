@@ -105,7 +105,8 @@ function togglePin(e: MouseEvent, slug: string): void {
   // Moving the card in the page drops the focus of the button inside it.
   const focused = document.activeElement as HTMLElement | null;
   reorderBooks();
-  if (focused) focused.focus();
+  // A pointer click (detail > 0) leaves the page where it is; the keyboard follows the card.
+  if (focused) focused.focus({ preventScroll: e.detail > 0 });
 }
 
 let serverBooksData: ServerBook[] = [];

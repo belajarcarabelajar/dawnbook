@@ -110,6 +110,8 @@ describe("each rule", () => {
     ["a title half on dark artwork", "contrast", under('<rect x="0" y="0" width="150" height="320" fill="#222222"/>'), /"Bias"/],
     ["a stroke too thin to carry the text", "contrast", redrawn((s) => s.replace('font-size="200" fill="#111111"', 'font-size="200" fill="#ffffff" stroke="#111111" stroke-width="6"')), /"Bias"/],
     ["text on an unpainted canvas", "background", redrawn((s) => s.replace(/<rect [^>]*>/, '<rect y="600" width="1000" height="900" fill="#ffffff"/><rect y="310" width="1000" height="290" fill="#ffffff"/>')), /opaque background/],
+    ["a title that only its shadow separates from the paper", "contrast", redrawn((s) => s.replace('font-size="200" fill="#111111"', 'font-size="200" fill="#ffffff" data-shadow="2 2 #000000"')), /"Bias"/],
+    ["a shadow that leaves the canvas", "bounds", redrawn((s) => s.replace('font-size="200" fill="#111111"', 'font-size="200" fill="#111111" data-shadow="-90 0 #c0392b"')), /"Bias"/],
     ["artwork over the text", "covered", over('<rect x="0" y="0" width="120" height="320" fill="#c0392b"/>'), /"Bias"/],
     ["plain text", "forbidden-element", over("<text>Halo</text>"), /<text>.*data-slot/],
     ["an embedded image", "forbidden-element", over('<image width="5" height="5"/>'), /<image>/],
@@ -151,8 +153,16 @@ describe("similar covers", () => {
   test("two covers that look alike name each other and the distance", () => {
     const violations = checkFrontCovers(twins());
     expect(violations.map((v) => v.book + " " + v.rule)).toEqual(["alfa similar", "gama similar"]);
-    expect(violations[0].message).toMatch(/gama.*\d+\.\d.*22/);
+    expect(violations[0].message).toMatch(/gama.*\d+\.\d.*18/);
     expect(violations[1].message).toMatch(/alfa/);
+  });
+
+  test("a finely woven paper does not hide that two covers look alike", () => {
+    const woven = drawing(LIGHT).replace(
+      /<rect [^>]*>/,
+      '<pattern id="weave" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#ffffff"/></pattern><rect width="1000" height="1500" fill="url(#weave)"/>',
+    );
+    expect(found(library({ alfa: book(LIGHT), gama: book(LIGHT, { "front-cover.svg": woven }) }))).toEqual(["alfa similar", "gama similar"]);
   });
 
   test("a named book is compared with covers outside the list", () => {

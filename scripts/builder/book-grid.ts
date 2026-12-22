@@ -30,9 +30,9 @@ function bookCard(book: BuiltBook, cover: CoverImage, index: number): string {
   const [small, large] = COVER_WIDTHS;
   return `
         <div class="book-card" data-slug="${slug}" data-created-at="${book.mtimeMs}">
-            <a class="book-link" href="/books/${slug}/">
+            <a class="book-link" href="/books/${slug}/" aria-labelledby="judul-${slug}">
                 <img class="book-cover" src="${escapeHTML(cover.small)}" srcset="${escapeHTML(cover.small)} ${small}w, ${escapeHTML(cover.large)} ${large}w" sizes="${COVER_SIZES}" width="${small}" height="${small * 1.5}" alt="Sampul buku ${title}" decoding="async"${index < EAGER_COVERS ? "" : ' loading="lazy"'}>
-                <h3 class="sr-only">${title}</h3>
+                <h3 class="sr-only" id="judul-${slug}">${title}</h3>
             </a>
             <div class="book-caption">
                 <div class="book-caption-top">

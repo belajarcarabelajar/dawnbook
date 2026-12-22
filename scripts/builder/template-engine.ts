@@ -681,8 +681,6 @@ export async function buildHeaders(outputDir: string): Promise<void> {
 `;
 
     await writeFile(join(outputDir, "_headers"), headersContent.trim());
-    // Cover files are public and content-hashed, so they need no middleware.
-    await writeFile(join(outputDir, "_routes.json"), JSON.stringify({ version: 1, include: ["/*"], exclude: ["/covers/*"] }));
     console.log("Security headers generated successfully.");
   } catch (error) {
     console.error("Failed to generate security headers", error);

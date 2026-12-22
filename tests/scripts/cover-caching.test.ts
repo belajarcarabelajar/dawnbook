@@ -1,8 +1,10 @@
-import { afterAll, beforeAll, describe, expect, test } from "bun:test";
-import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { afterAll, beforeAll, describe, expect, mock, test } from "bun:test";
+import { existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { onRequest } from "../../functions/_middleware";
 import { buildHeaders } from "../../scripts/builder/template-engine";
+import { mockRequest } from "../helpers/mocks";
 
 let out = "";
 /** Path pattern to its lines, as Pages reads _headers. */
@@ -30,7 +32,15 @@ describe("caching of /covers/", () => {
     expect(rules["/books/*"].some((line) => line.includes("Cache-Control"))).toBe(false);
   });
 
-  test("only covers skip Pages Functions", () => {
-    expect(JSON.parse(readFileSync(join(out, "_routes.json"), "utf8"))).toEqual({ version: 1, include: ["/*"], exclude: ["/covers/*"] });
+  test("no path skips the middleware, because an encoded ../ under an excluded folder would skip the gate", () => {
+    expect(existsSync(join(out, "_routes.json"))).toBe(false);
   });
+});
+
+test("a cover file is served without a session lookup and without a cookie", async () => {
+  const next = mock(async () => new Response("webp"));
+  const ask = (path: string) => onRequest({ request: mockRequest("https://example.com" + path), env: {}, next } as any);
+  const res = await ask("/covers/bias-kognitif-0123456789-320.webp");
+  expect([res.status, res.headers.get("Set-Cookie"), res.headers.get("X-Content-Type-Options")]).toEqual([200, null, "nosniff"]);
+  expect(next).toHaveBeenCalledTimes(1);
 });
