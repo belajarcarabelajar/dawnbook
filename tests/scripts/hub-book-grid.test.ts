@@ -219,7 +219,8 @@ describe("homepage cover grid", () => {
     const card = cardOf(page, "buku-7");
     const link = card.get("a");
     expect(link.attrs.href).toBe("/books/buku-7/");
-    expect(link.get("img").attrs.alt).toBe("");
+    // check-seo.ts (rule R7) refuses an empty alt.
+    expect(link.get("img").attrs.alt).toBe("Sampul buku " + BOOKS.find((b) => b.slug === "buku-7")!.title);
     expect(clean(link.textContent)).toBe("Judul 7");
     expect(link.get("h3").classes).toEqual(["sr-only"]);
     expect(link.querySelectorAll("button")).toEqual([]);

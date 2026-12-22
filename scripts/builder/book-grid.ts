@@ -31,7 +31,7 @@ function bookCard(book: BuiltBook, cover: CoverImage, index: number): string {
   return `
         <div class="book-card" data-slug="${slug}" data-created-at="${book.mtimeMs}">
             <a class="book-link" href="/books/${slug}/">
-                <img class="book-cover" src="${escapeHTML(cover.small)}" srcset="${escapeHTML(cover.small)} ${small}w, ${escapeHTML(cover.large)} ${large}w" sizes="${COVER_SIZES}" width="${small}" height="${small * 1.5}" alt="" decoding="async"${index < EAGER_COVERS ? "" : ' loading="lazy"'}>
+                <img class="book-cover" src="${escapeHTML(cover.small)}" srcset="${escapeHTML(cover.small)} ${small}w, ${escapeHTML(cover.large)} ${large}w" sizes="${COVER_SIZES}" width="${small}" height="${small * 1.5}" alt="Sampul buku ${title}" decoding="async"${index < EAGER_COVERS ? "" : ' loading="lazy"'}>
                 <h3 class="sr-only">${title}</h3>
             </a>
             <div class="book-caption">
