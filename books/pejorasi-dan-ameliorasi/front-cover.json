@@ -1,16 +1,16 @@
 {
   "type": "typographic",
   "subtitle": "Kata yang naik derajat dan kata yang jadi kasar",
-  "concept": "The two long title words behave like two exchange-rate lines: \"Pejorasi\" slopes down from the upper left in a rusted, fading coral, and \"Ameliorasi\" climbs from the lower left in clear pale gold, with the small \"dan\" where the two lines meet at the right. Thin chart rules run behind them and there is no other picture. Dark plum, an old formal colour, lets the dull word and the bright word show their change in worth.",
+  "concept": "The two long title words behave like two exchange-rate lines: \"Pejorasi\" slopes down from the upper left in a rusted, worn brown, and \"Ameliorasi\" climbs from the lower left in deep, clear plum, with the small \"dan\" where the two lines meet at the right. Thin chart rules run behind them and there is no other picture. Faded rose paper, like an old dictionary page, lets the worn word and the strong word show their change in worth.",
   "palette": [
+    "#e6cfd0",
     "#47183f",
-    "#f6d98b",
-    "#d9705c",
-    "#8a4f7d"
+    "#9b5b4b",
+    "#b99aa8"
   ],
   "fonts": [
-    "newsreader-800",
-    "newsreader-600i"
+    "fraunces-700",
+    "fraunces-600i"
   ],
   "motifs": [
     {
