@@ -1,13 +1,14 @@
 {
   "type": "object-metaphor",
   "subtitle": "Dorongan kecil yang mengubah pilihan tanpa memaksa",
-  "concept": "A station staircase painted as piano keys climbs diagonally from the lower left to the upper right, and a plain grey escalator runs beside it, still available but dull. One bright pair of shoes is already on the third key. The title sits in the open wall above the stairs. The pale aqua recalls station wall tiles, so the black and white keys and the red shoes do the inviting.",
+  "concept": "Station stairs painted as piano keys, seen from the front, run from the bottom of the page up to the title, which stands on the landing as if it were the place to reach. A plain grey escalator climbs beside them, still available but dull. A bright pair of red sneakers is already on the way up, one on the second key and one on the third, and the subtitle is printed on the white keys ahead of them. The pale aqua recalls station wall tiles, so the black and white keys and the red shoes do the inviting.",
   "palette": [
-    "#9fdccf",
+    "#8fd6c9",
     "#ffffff",
     "#15181c",
     "#e6402e",
-    "#8b9a9b"
+    "#758384",
+    "#4fa598"
   ],
   "fonts": [
     "archivo-black-400",

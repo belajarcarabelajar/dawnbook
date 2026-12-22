@@ -1,13 +1,15 @@
 {
   "type": "handwritten",
   "subtitle": "Cara anak memahami dunia, dari bayi sampai remaja",
-  "concept": "Two glasses in a child's crayon drawing: a short wide one and a tall thin one, holding the same blue water. A wobbly star and a proud scribbled arrow point at the tall glass, the one a young child takes to hold more. The title is written in crayon above them, slightly uneven, with \"Piaget\" largest. The ground is bright orange drawing paper, warm like a kindergarten wall, with waxy blue, red and green on top.",
+  "concept": "Two glasses in a child's crayon drawing: a short wide one and a tall thin one, holding the same amount of blue water. A yellow star and a proud, looping red arrow single out the tall glass, the one a young child takes to hold more. The title is written in crayon, slightly uneven, beside the tall glass, and \"Piaget\" floats in cream inside the water of the wide one. The ground is bright orange drawing paper, warm like a kindergarten wall.",
   "palette": [
     "#ff9a3c",
-    "#1f5fbf",
+    "#2363c2",
     "#d93a2b",
     "#3c8c4a",
-    "#2a2440"
+    "#2a2440",
+    "#ffe45c",
+    "#fff4dc"
   ],
   "fonts": [
     "shantell-sans-800",
