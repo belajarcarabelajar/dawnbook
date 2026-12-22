@@ -5,12 +5,14 @@
  *
  *   bun run og:preview <slug> [--out <dir>]   # render one book's cards to look at them
  */
+import { existsSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { cardPages, renderArt, renderCard } from "./og/cards";
+import { FRONT_COVER_WIDTH, cardPages, renderArt, renderCard } from "./og/cards";
 import { ogImagePath } from "./og/paths";
 import { COVER_FILE } from "./check-covers";
+import { FRONT_COVER_FILE, frontCoverPng } from "./covers/images";
 import { parseBookMetadata } from "./builder/metadata";
 
 export interface CardBook {
@@ -28,12 +30,16 @@ export async function renderBookCards(
 ): Promise<string[]> {
   const bookDir = path.join(rootDir, "books", book.slug);
   const art = renderArt(await readFile(path.join(bookDir, COVER_FILE), "utf8"));
+  const frontCoverFile = path.join(bookDir, FRONT_COVER_FILE);
+  // Premium books have no front cover, so their main card keeps the square art.
+  const frontCover = existsSync(frontCoverFile) ? frontCoverPng(await readFile(frontCoverFile, "utf8"), FRONT_COVER_WIDTH) : null;
   const summary = await readFile(path.join(bookDir, "src", "SUMMARY.md"), "utf8");
   const written: string[] = [];
   for (const { page, text } of cardPages(book, summary)) {
     const file = fileFor(page);
     await mkdir(path.dirname(file), { recursive: true });
-    await writeFile(file, await renderCard(text, art));
+    const card = page === "index" && frontCover ? await renderCard(text, frontCover, FRONT_COVER_WIDTH) : await renderCard(text, art);
+    await writeFile(file, card);
     written.push(file);
   }
   return written;

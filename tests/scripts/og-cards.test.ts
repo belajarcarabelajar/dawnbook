@@ -3,6 +3,7 @@ import { mkdtemp, rm, writeFile, mkdir, readFile } from "node:fs/promises";
 import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
+import { Resvg } from "@resvg/resvg-js";
 import {
   CARD_HEIGHT,
   CARD_WIDTH,
@@ -21,6 +22,20 @@ import { ogImagePath } from "../../scripts/og/paths";
 const ART_SVG =
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 630" width="630" height="630">' +
   '<rect width="630" height="630" fill="#203040"/><circle cx="315" cy="315" r="160" fill="#e0a040"/></svg>';
+
+const FRONT_COVER_SVG =
+  '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">' +
+  '<rect width="1000" height="1500" fill="#c03040"/>' +
+  '<text data-slot="title" data-font="bricolage-grotesque-800" x="80" y="260" font-size="150" fill="#ffffff">Buku Uji</text>' +
+  '<text data-slot="author" data-font="bricolage-grotesque-600" x="80" y="1400" font-size="50" fill="#ffffff">Iwan Kurniawan</text></svg>';
+
+/** Reads the pixel colour at x, y of a card PNG as #rrggbb. */
+function pixelReader(png: Buffer): (x: number, y: number) => string {
+  const { width, height } = pngSize(png);
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}"><image width="${width}" height="${height}" href="data:image/png;base64,${png.toString("base64")}"/></svg>`;
+  const pixels = new Resvg(svg, { font: { loadSystemFonts: false } }).render().pixels;
+  return (x, y) => "#" + pixels.subarray((y * width + x) * 4, (y * width + x) * 4 + 3).toString("hex");
+}
 
 function pngSize(png: Buffer): { width: number; height: number } {
   expect(png.subarray(1, 4).toString("ascii")).toBe("PNG");
@@ -119,6 +134,15 @@ describe("titleSize", () => {
   });
 });
 
+describe("titleSize on the wider book panel", () => {
+  test("the longest real title gets a larger size than on the chapter panel and wraps into four lines", () => {
+    const title = "Analisis Ekspresif Novel 9 Summers 10 Autumns Karya Iwan Setyawan";
+    const size = titleSize(title, measureTitle, 676); // 1200 - 420 - 56 - 48
+    expect(size).toBeGreaterThan(titleSize(title));
+    expect(size).toBeGreaterThan(30); // 30 is also the fallback for a title that does not fit
+  });
+});
+
 describe("missingGlyphs", () => {
   test("the title font draws Greek beta and the minus sign, the body font does not draw beta", () => {
     expect(missingGlyphs("Peluruhan Beta Minus (β−)", "title")).toEqual([]);
@@ -166,6 +190,60 @@ describe("renderBookCards", () => {
     } finally {
       await rm(root, { recursive: true, force: true });
     }
+  });
+});
+
+describe("front cover on the book card", () => {
+  const TITLE = "Analisis Ekspresif Novel 9 Summers 10 Autumns Karya Iwan Setyawan";
+  const PANEL = "#0b0b0b";
+
+  async function renderBook(frontCover: string | null): Promise<{ main: Buffer; chapter: Buffer }> {
+    const root = await mkdtemp(join(tmpdir(), "og-cards-front-"));
+    try {
+      const bookDir = join(root, "books", "buku-uji");
+      await mkdir(join(bookDir, "src"), { recursive: true });
+      await writeFile(join(bookDir, "cover.svg"), ART_SVG);
+      if (frontCover) await writeFile(join(bookDir, "front-cover.svg"), frontCover);
+      await writeFile(join(bookDir, "src", "SUMMARY.md"), "- [Bab Satu](content/01_satu.md)\n");
+      const book = { slug: "buku-uji", title: TITLE, author: "Iwan Kurniawan", chapterCount: 1 };
+      const [main, chapter] = await renderBookCards(root, book, (page) => join(root, "out", `${page}.png`));
+      return { main: await readFile(main), chapter: await readFile(chapter) };
+    } finally {
+      await rm(root, { recursive: true, force: true });
+    }
+  }
+
+  test("the main card shows the 420 x 630 front cover at the right edge", async () => {
+    const { main } = await renderBook(FRONT_COVER_SVG);
+    expect(pngSize(main)).toEqual({ width: CARD_WIDTH, height: CARD_HEIGHT });
+    const at = pixelReader(main);
+    for (const y of [2, 315, 627]) {
+      expect(at(777, y)).toBe(PANEL);
+      expect(at(782, y)).toBe("#c03040");
+      expect(at(1197, y)).toBe("#c03040");
+    }
+  });
+
+  test("the main card's title uses the wider panel and stays inside its padding", async () => {
+    const at = pixelReader((await renderBook(FRONT_COVER_SVG)).main);
+    let right = 0;
+    for (let y = 0; y < CARD_HEIGHT; y++) for (let x = 0; x < 778; x++) if (at(x, y) === "#ffffff") right = Math.max(right, x);
+    expect(right).toBeGreaterThan(570);
+    expect(right).toBeLessThanOrEqual(732);
+  });
+
+  test("without a front cover the main card keeps the square art", async () => {
+    const { main } = await renderBook(null);
+    const text = { context: "1 bab", title: TITLE, author: "Iwan Kurniawan" };
+    expect(main.equals(await renderCard(text, renderArt(ART_SVG)))).toBe(true);
+    expect(pixelReader(main)(573, 5)).toBe("#203040");
+  });
+
+  test("a chapter card has the same bytes with and without a front cover", async () => {
+    const withCover = await renderBook(FRONT_COVER_SVG);
+    const without = await renderBook(null);
+    expect(withCover.chapter.equals(without.chapter)).toBe(true);
+    expect(withCover.main.equals(without.main)).toBe(false);
   });
 });
 

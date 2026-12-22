@@ -3,8 +3,9 @@
  *
  * Each card is 1200x630: a black text panel in the hub's monochrome style on
  * the left, and the book's own illustration (`books/<slug>/cover.svg`, 630x630)
- * on the right. Rendered with satori (layout to SVG) and resvg (SVG to PNG),
- * so CI needs no browser. The same inputs always give the same PNG bytes.
+ * on the right. The card of the book's main page shows the front cover
+ * (420x630) instead when the book has one. Rendered with satori (layout to
+ * SVG) and resvg (SVG to PNG), so CI needs no browser. The same inputs always give the same PNG bytes.
  */
 import { readFileSync } from "node:fs";
 import path from "node:path";
@@ -16,6 +17,7 @@ import { parseSummaryEntries } from "../check-heading-colons";
 export const CARD_WIDTH = 1200;
 export const CARD_HEIGHT = 630;
 export const ART_SIZE = 630;
+export const FRONT_COVER_WIDTH = 420;
 
 export interface CardText {
   /** Muted line above the title: the book title on a chapter card. */
@@ -79,7 +81,8 @@ const fontFile = (pkg: string, subset: string, weight: number) =>
   path.join(FONT_DIR, pkg, "files", `${pkg}-${subset}-${weight}-normal.woff`);
 
 const PANEL_PAD = { top: 56, right: 48, bottom: 48, left: 56 };
-export const TITLE_WIDTH = CARD_WIDTH - ART_SIZE - PANEL_PAD.left - PANEL_PAD.right;
+const textWidth = (artWidth: number) => CARD_WIDTH - artWidth - PANEL_PAD.left - PANEL_PAD.right;
+export const TITLE_WIDTH = textWidth(ART_SIZE);
 const TITLE_SIZES = [58, 54, 50, 46, 42, 38, 34, 30];
 const TITLE_MAX_LINES = 4;
 // Syne subsets in fallback order; β lives only in the greek file.
@@ -128,9 +131,13 @@ export function measureTitle(text: string, size: number): number {
  * title wraps into at most four lines. Syne is wide, so long Indonesian words
  * ("Perkembangan", "Neuroplastisitas") decide the size more often than length.
  */
-export function titleSize(text: string, measure: (text: string, size: number) => number = measureTitle): number {
+export function titleSize(
+  text: string,
+  measure: (text: string, size: number) => number = measureTitle,
+  panelWidth = TITLE_WIDTH,
+): number {
   const words = text.split(/\s+/).filter(Boolean);
-  const limit = TITLE_WIDTH * 0.96;
+  const limit = panelWidth * 0.96;
   for (const size of TITLE_SIZES) {
     const space = measure(" ", size);
     let fits = true;
@@ -189,7 +196,7 @@ const h = (type: string, style: Record<string, unknown>, children?: unknown, ext
   props: { style, children, ...extra },
 });
 
-function cardTree(text: CardText, artPng: Buffer) {
+function cardTree(text: CardText, artPng: Buffer, artWidth: number) {
   const muted = "#a3a3a3";
   const panelPad = PANEL_PAD;
   return h("div", { display: "flex", width: CARD_WIDTH, height: CARD_HEIGHT, background: "#0b0b0b" }, [
@@ -200,7 +207,7 @@ function cardTree(text: CardText, artPng: Buffer) {
         flexDirection: "column",
         justifyContent: "space-between",
         // satori sizes the content box, so the padding is subtracted here.
-        width: CARD_WIDTH - ART_SIZE - panelPad.left - panelPad.right,
+        width: textWidth(artWidth),
         height: CARD_HEIGHT - panelPad.top - panelPad.bottom,
         padding: `${panelPad.top}px ${panelPad.right}px ${panelPad.bottom}px ${panelPad.left}px`,
       },
@@ -208,20 +215,21 @@ function cardTree(text: CardText, artPng: Buffer) {
         h("div", { display: "flex", fontFamily: "Syne", fontWeight: 700, fontSize: 22, letterSpacing: 6, color: muted, flexShrink: 0 }, "DAWNBOOK"),
         h("div", { display: "flex", flexDirection: "column" }, [
           h("div", { display: "block", fontFamily: "Epilogue", fontWeight: 600, fontSize: 24, color: muted, marginBottom: 18, lineClamp: 2 }, text.context),
-          h("div", { display: "block", fontFamily: "Syne", fontWeight: 700, fontSize: titleSize(text.title), lineHeight: 1.1, color: "#ffffff", lineClamp: 4 }, text.title),
+          h("div", { display: "block", fontFamily: "Syne", fontWeight: 700, fontSize: titleSize(text.title, measureTitle, textWidth(artWidth)), lineHeight: 1.1, color: "#ffffff", lineClamp: 4 }, text.title),
         ]),
         h("div", { display: "block", fontFamily: "Epilogue", fontWeight: 400, fontSize: 22, color: muted, flexShrink: 0, lineClamp: 1 }, `oleh ${text.author}`),
       ],
     ),
-    h("img", { width: ART_SIZE, height: ART_SIZE }, undefined, {
+    h("img", { width: artWidth, height: CARD_HEIGHT }, undefined, {
       src: `data:image/png;base64,${artPng.toString("base64")}`,
-      width: ART_SIZE,
-      height: ART_SIZE,
+      width: artWidth,
+      height: CARD_HEIGHT,
     }),
   ]);
 }
 
-export async function renderCard(text: CardText, artPng: Buffer): Promise<Buffer> {
-  const svg = await satori(cardTree(text, artPng) as any, { width: CARD_WIDTH, height: CARD_HEIGHT, fonts: fonts() });
+/** `artPng` fills the card height and is `artWidth` px wide; the text panel takes the rest. */
+export async function renderCard(text: CardText, artPng: Buffer, artWidth = ART_SIZE): Promise<Buffer> {
+  const svg = await satori(cardTree(text, artPng, artWidth) as any, { width: CARD_WIDTH, height: CARD_HEIGHT, fonts: fonts() });
   return Buffer.from(new Resvg(svg, { fitTo: { mode: "width", value: CARD_WIDTH }, font: RESVG_FONTS }).render().asPng());
 }
