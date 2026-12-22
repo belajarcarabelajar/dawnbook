@@ -24,6 +24,8 @@ export interface Slot {
   rotate: { angle: number; cx: number; cy: number } | null;
   stroke: string | null;
   strokeWidth: number;
+  /** A copy of the letters drawn below them, for carved or printed lettering. */
+  shadow: { dx: number; dy: number; fill: string } | null;
 }
 
 export interface Box {
@@ -35,16 +37,17 @@ export interface Box {
 
 export interface OutlinedSlot extends Slot {
   box: Box;
-  /** The slot's own SVG path element. */
+  /** The slot's own SVG path element, without its shadow. */
   path: string;
 }
 
 const ATTRIBUTES = new Set([
-  "data-slot", "data-font", "data-case", "x", "y", "font-size", "fill", "text-anchor", "letter-spacing", "transform", "stroke", "stroke-width",
+  "data-slot", "data-font", "data-case", "x", "y", "font-size", "fill", "text-anchor", "letter-spacing", "transform", "stroke", "stroke-width", "data-shadow",
 ]);
 const HEX = /^#[0-9a-f]{6}$/i;
 const NUM = "(-?\\d+(?:\\.\\d+)?)";
 const ROTATE = new RegExp("^rotate\\(" + NUM + "(?:[ ,]+" + NUM + "[ ,]+" + NUM + ")?\\)$");
+const SHADOW = new RegExp("^" + NUM + " " + NUM + " (#[0-9a-f]{6})$", "i");
 const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", "#39": "'" };
 
 const decode = (s: string) => s.replace(/&(amp|lt|gt|quot|apos|#39);/g, (_, name: string) => ENTITIES[name]);
@@ -74,6 +77,9 @@ function parseSlot(attributes: string, content: string): Slot {
   const turn = at.transform === undefined ? null : ROTATE.exec(at.transform.trim());
   if (at.transform !== undefined && !turn) fail('transform "' + at.transform + '" must be rotate(angle) or rotate(angle x y)');
 
+  const shadow = at["data-shadow"] === undefined ? null : SHADOW.exec(at["data-shadow"].trim());
+  if (at["data-shadow"] !== undefined && !shadow) fail('data-shadow must be "dx dy #rrggbb"');
+
   return {
     role: at["data-slot"] as SlotRole,
     font: at["data-font"] ?? fail("needs data-font"),
@@ -88,6 +94,7 @@ function parseSlot(attributes: string, content: string): Slot {
     rotate: turn ? { angle: Number(turn[1]), cx: Number(turn[2] ?? 0), cy: Number(turn[3] ?? 0) } : null,
     stroke: at.stroke ?? null,
     strokeWidth: at.stroke === undefined ? 0 : number("stroke-width", 1),
+    shadow: shadow ? { dx: Number(shadow[1]), dy: Number(shadow[2]), fill: shadow[3] } : null,
   };
 }
 
@@ -174,7 +181,10 @@ export function outlineSlots(svg: string): { svg: string; slots: OutlinedSlot[] 
   const drawn = replaceSlots(svg, (slot) => {
     const done = outline(slot);
     slots.push(done);
-    return done.path;
+    if (!slot.shadow) return done.path;
+    const { dx, dy, fill } = slot.shadow;
+    const below = outline({ ...slot, x: slot.x + dx, y: slot.y + dy, fill, stroke: null, strokeWidth: 0 });
+    return below.path + done.path;
   });
   return { svg: drawn, slots };
 }

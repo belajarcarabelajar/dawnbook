@@ -82,7 +82,16 @@ describe("text slots", () => {
     expect(upper.box).toEqual(typed.box);
   });
 
+  test("data-shadow draws a second, shifted copy below the letters and counts once as text", () => {
+    const { svg, slots } = outlineSlots(cover(slot("title", "Bias", 300, ' data-shadow="4 5 #e4dcc6"')));
+    const paths = [...svg.matchAll(/<path [^>]*fill="(#[0-9a-f]{6})"/g)].map((m) => m[1]);
+    expect(paths).toEqual(["#e4dcc6", "#ffffff"]);
+    expect(slots.length).toBe(1);
+    expect(slots[0].path).not.toContain("#e4dcc6");
+  });
+
   test.each([
+    ["a shadow without a colour", slot("title", "Bias", 300, ' data-shadow="4 5"'), /data-shadow/],
     ["a character the font cannot draw", slot("title", "語", 300), /語/],
     ["a role that does not exist", slot("heading", "Bias", 300), /heading/],
     ["an attribute the renderer would ignore", slot("title", "Bias", 300, ' font-family="Arial"'), /font-family/],
