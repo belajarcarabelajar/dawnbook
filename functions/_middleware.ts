@@ -17,7 +17,7 @@
 
 import type { PagesFunction } from "./lib/pages-function";
 import { verifySession, type Env as AuthEnv } from "./lib/auth";
-import { isAiCrawler, isPublicPath } from "./lib/gating";
+import { hasDotSegment, isAiCrawler, isPublicPath } from "./lib/gating";
 import { isVerifiedBotRequest } from "./lib/bot-verify";
 import { resolveLocale, COOKIE_NAME } from "./lib/i18n";
 import {
@@ -178,6 +178,22 @@ function wantsHtml(request: Request): boolean {
   return accept.includes("text/html");
 }
 
+function badPathJson(): Response {
+  return new Response(
+    JSON.stringify({
+      error: "Bad Request",
+      message: "Malformed URI component.",
+    }),
+    {
+      status: 400,
+      headers: {
+        "Content-Type": "application/json",
+        "Cache-Control": "private, no-store",
+      },
+    },
+  );
+}
+
 /**
  * Returns a 401 JSON error for API/fetch clients.
  */
@@ -256,6 +272,9 @@ const gatingMiddleware: PagesFunction<Env> = async (context) => {
   // decode once and collapse repeated slashes; decoding here as well would
   // turn %25 into a URIError and %252F into a real slash.
   const pathname = url.pathname;
+
+  // Before every other rule: they would judge another file than the one served.
+  if (hasDotSegment(pathname)) return applySecurityHeaders(badPathJson(), pathname);
 
   // --- Locale detection and cookie logic ---
     const cookieHeader = request.headers.get("Cookie") ?? "";
@@ -384,19 +403,7 @@ export const onRequest: PagesFunction<Env> = async (context) => {
 
     if (err instanceof URIError) {
       return applySecurityHeaders(
-        new Response(
-          JSON.stringify({
-            error: "Bad Request",
-            message: "Malformed URI component.",
-          }),
-          {
-            status: 400,
-            headers: {
-              "Content-Type": "application/json",
-              "Cache-Control": "private, no-store",
-            },
-          },
-        ),
+        badPathJson(),
       );
     }
 
