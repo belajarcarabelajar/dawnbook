@@ -548,6 +548,13 @@ describe("the last check on what is sent, in functions/_middleware.ts", () => {
     expect(asked.url).toBe(FREE_GATED);
   });
 
+  test("a page that only mentions the marker further on is an ordinary page", async () => {
+    const text = "<!DOCTYPE HTML><html><body>" + "x".repeat(600) + premiumMarker("buku-a") + "</body></html>";
+    const res = await served(FREE_GATED, text, { session: true }).run();
+    expect(res.status).toBe(200);
+    expect(await res.text()).toBe(text);
+  });
+
   test("an ordinary page is sent unchanged, however long", async () => {
     const long = "<!DOCTYPE HTML><html><body>" + "isi bab gratis ".repeat(20000) + "</body></html>";
     const res = await served(FREE_GATED, long, { session: true }).run();

@@ -232,7 +232,7 @@ async function nextChecked(
   // Not awaited: it settles only when the other half is read or cancelled too.
   void reader.cancel();
 
-  const slug = markedPremiumSlug(text);
+  const slug = markedPremiumSlug(text.slice(0, MARKER_WINDOW));
   if (slug === null || slug === bought) return new Response(whole, response);
   void whole.cancel();
   console.error(`premium: a page of ${slug} was withheld from a reader without access`);
