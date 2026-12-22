@@ -29,6 +29,8 @@ import {
   checkPremiumAccess,
   isPremiumPublicPage,
   loadPremiumRegistry,
+  markedPremiumSlug,
+  MARKER_WINDOW,
   premiumMediaKey,
   premiumSlugOf,
   type PremiumEntry,
@@ -198,6 +200,49 @@ function badPathJson(): Response {
 const COVER_FILE = /^\/covers\/[a-z0-9-]+\.webp$/;
 
 /**
+ * The file for this request, checked once more before it is sent: a paid page
+ * carries a marker (scripts/premium/mark-pages.ts), so it is recognised even
+ * when the rules judged its address wrongly. `bought` is the premium book this
+ * reader may open, if any.
+ */
+async function nextChecked(
+  { request, next }: Pick<Parameters<PagesFunction<Env>>[0], "request" | "next">,
+  bought: string | null,
+): Promise<Response> {
+  let response: Response;
+  if (request.headers.has("Range")) {
+    // A part of the file could start after the marker.
+    const headers = new Headers(request.headers);
+    headers.delete("Range");
+    response = await next(new Request(request, { headers }));
+  } else {
+    response = await next();
+  }
+  if (!response.body || !/html|javascript/i.test(response.headers.get("Content-Type") ?? "")) return response;
+
+  const [start, whole] = response.body.tee();
+  const reader = start.getReader();
+  const decoder = new TextDecoder();
+  let text = "";
+  while (text.length < MARKER_WINDOW) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    text += decoder.decode(value, { stream: true });
+  }
+  // Not awaited: it settles only when the other half is read or cancelled too.
+  void reader.cancel();
+
+  const slug = markedPremiumSlug(text.slice(0, MARKER_WINDOW));
+  if (slug === null || slug === bought) return new Response(whole, response);
+  void whole.cancel();
+  console.error(`premium: a page of ${slug} was withheld from a reader without access`);
+  return new Response(JSON.stringify({ error: "Forbidden", message: "This page is part of a paid book." }), {
+    status: 403,
+    headers: { "Content-Type": "application/json", "Cache-Control": "private, no-store" },
+  });
+}
+
+/**
  * Returns a 401 JSON error for API/fetch clients.
  */
 function unauthorizedJson(): Response {
@@ -297,8 +342,8 @@ const gatingMiddleware: PagesFunction<Env> = async (context) => {
     const locale = resolveLocale({ cookieValue, country });
     const needsCookie = !cookieValue;
 
-    async function nextWithLocale(): Promise<Response> {
-      const response = await next();
+    async function nextWithLocale(bought: string | null = null): Promise<Response> {
+      const response = await nextChecked(context, bought);
       if (!needsCookie) return response;
       const newResponse = new Response(response.body, response);
       newResponse.headers.append(
@@ -342,7 +387,7 @@ const gatingMiddleware: PagesFunction<Env> = async (context) => {
         if (mediaKey !== null) {
           return applySecurityHeaders(await premiumMedia(request, env.PREMIUM_MEDIA, mediaKey, true), pathname);
         }
-        const response = await nextWithLocale();
+        const response = await nextWithLocale(premiumSlug);
         return applySecurityHeaders(applyGatedCacheHeaders(response), pathname);
       }
       if (access === "refused") {

@@ -2,7 +2,7 @@ import { expect, test, describe, mock, afterEach, beforeAll, afterAll } from "bu
 import { onRequest } from "../../functions/_middleware";
 import { createMockEnv, mockRequest, setQueryHandler } from "../helpers/mocks";
 import { __setDnsFetcherForTests, clearBotCache } from "../../functions/lib/bot-verify";
-import { setPremiumRegistryForTest } from "../../functions/lib/premium";
+import { premiumMarker, setPremiumRegistryForTest } from "../../functions/lib/premium";
 
 // Sessions go through the real verifySession on the D1 mock and bots through
 // the real bot-verify with a fake DNS fetcher, as middleware.test.ts does, so
@@ -464,5 +464,102 @@ describe("premium images from R2 in functions/_middleware.ts", () => {
     expect(res.status).toBe(200);
     expect(next).toHaveBeenCalledTimes(1);
     expect(media.reads).toEqual([]);
+  });
+});
+
+describe("the last check on what is sent, in functions/_middleware.ts", () => {
+  const FREE_GATED = "https://example.com/books/buku-gratis/content/02_x.html";
+  const page = (slug: string, text = "Isi berbayar") => "<!DOCTYPE HTML><!--" + premiumMarker(slug) + "--><html><body>" + text + "</body></html>";
+
+  beforeAll(() => {
+    setPremiumRegistryForTest({
+      "buku-a": { products: ["P-A"], productUrl: PRODUCT_URL },
+      "buku-b": { products: ["P-B"], productUrl: PRODUCT_URL },
+    });
+  });
+  afterAll(() => {
+    setPremiumRegistryForTest(null);
+  });
+  afterEach(() => {
+    __setDnsFetcherForTests(null);
+    clearBotCache();
+  });
+
+  function served(url: string, body: BodyInit, opts: { env?: any; session?: boolean; bot?: boolean; type?: string; headers?: Record<string, string> } = {}) {
+    const { context } = makeContext(url, opts.env ?? makeEnv({ email: "pembaca@x.com" }), opts);
+    if (opts.headers) for (const [k, v] of Object.entries(opts.headers)) context.request.headers.set(k, v);
+    const next = mock(async (_input?: Request | string) => new Response(body, { status: 200, headers: { "Content-Type": opts.type ?? "text/html; charset=utf-8", ETag: '"abc"' } }));
+    return { run: () => onRequest({ ...context, next } as any), next };
+  }
+
+  async function expectWithheld(res: Response) {
+    expect(res.status).toBe(403);
+    expect(res.headers.get("Cache-Control")).toBe("private, no-store");
+    expect(await res.text()).not.toContain("Isi berbayar");
+  }
+
+  test("a paid chapter that arrives under a free gated address is withheld from a reader who did not buy it", async () => {
+    await expectWithheld(await served(FREE_GATED, page("buku-a"), { session: true }).run());
+  });
+
+  test("a paid chapter that arrives under a public address is withheld from everyone", async () => {
+    await expectWithheld(await served("https://example.com/about", page("buku-a")).run());
+  });
+
+  test("a paid chapter that arrives under a public page of its own book is withheld", async () => {
+    await expectWithheld(await served(BOOK + "/content/01_intro.html", page("buku-a")).run());
+  });
+
+  test("a verified search engine does not get a paid chapter either", async () => {
+    verifyGooglebot();
+    await expectWithheld(await served(FREE_GATED, page("buku-a"), { bot: true }).run());
+  });
+
+  test("a buyer of one book gets that book and not another one", async () => {
+    const env = () => makeEnv({ email: "beli@x.com", lms: "row" });
+    const own = await served(GATED, page("buku-a"), { env: env(), session: true }).run();
+    expect(own.status).toBe(200);
+    expect(await own.text()).toBe(page("buku-a"));
+    await expectWithheld(await served(GATED, page("buku-b"), { env: env(), session: true }).run());
+  });
+
+  test("a marker split over two chunks is still seen", async () => {
+    const text = page("buku-a");
+    const cut = text.indexOf("premium:") + 3;
+    const body = new ReadableStream({
+      start(c) {
+        for (const part of [text.slice(0, cut), text.slice(cut)]) c.enqueue(new TextEncoder().encode(part));
+        c.close();
+      },
+    });
+    await expectWithheld(await served(FREE_GATED, body, { session: true }).run());
+  });
+
+  test("the search index of a paid book is withheld", async () => {
+    const js = "/*" + premiumMarker("buku-a") + "*/window.search='Isi berbayar'";
+    await expectWithheld(await served("https://example.com/about.js", js, { type: "application/javascript", session: true }).run());
+  });
+
+  test("a request for a part of a file asks for the whole file, so the marker cannot be skipped", async () => {
+    const { run, next } = served(FREE_GATED, page("buku-a"), { session: true, headers: { Range: "bytes=200-" } });
+    await expectWithheld(await run());
+    const asked = next.mock.calls[0]![0] as Request;
+    expect(asked.headers.has("Range")).toBe(false);
+    expect(asked.url).toBe(FREE_GATED);
+  });
+
+  test("a page that only mentions the marker further on is an ordinary page", async () => {
+    const text = "<!DOCTYPE HTML><html><body>" + "x".repeat(600) + premiumMarker("buku-a") + "</body></html>";
+    const res = await served(FREE_GATED, text, { session: true }).run();
+    expect(res.status).toBe(200);
+    expect(await res.text()).toBe(text);
+  });
+
+  test("an ordinary page is sent unchanged, however long", async () => {
+    const long = "<!DOCTYPE HTML><html><body>" + "isi bab gratis ".repeat(20000) + "</body></html>";
+    const res = await served(FREE_GATED, long, { session: true }).run();
+    expect(res.status).toBe(200);
+    expect(res.headers.get("ETag")).toBe('"abc"');
+    expect(await res.text()).toBe(long);
   });
 });

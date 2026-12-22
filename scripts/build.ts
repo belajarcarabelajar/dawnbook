@@ -15,6 +15,7 @@ import { renderOgCards } from "./render-og-cards";
 import { writeCoverImages } from "./covers/images";
 import { normalizeTocLinks } from "./builder/normalize-toc-links";
 import { syncPremiumBooksForRepo } from "./premium-sync";
+import { markPremiumPages, unmarkedPremiumPages } from "./premium/mark-pages";
 import { PREMIUM_MEDIA_DIR, stagePremiumMedia } from "./premium/move-media";
 import { premiumSlugs } from "../functions/lib/premium";
 
@@ -105,6 +106,15 @@ async function build() {
     console.error(
       "No toc-*.js file found under output/books although books were built: the mdBook sidebar layout changed, so its .html links would not be normalized.",
     );
+    process.exit(1);
+  }
+
+  console.log("Marking paid pages...");
+  console.log(`  → ${markPremiumPages(outputDir, premiumSlugs())} premium files marked`);
+  const unmarked = unmarkedPremiumPages(outputDir, premiumSlugs());
+  if (unmarked.length > 0) {
+    console.error("These paid files carry no marker, so the edge could not recognise them (GEMINI.md section 30):");
+    for (const path of unmarked) console.error(`  ${path}`);
     process.exit(1);
   }
 
