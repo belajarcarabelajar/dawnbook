@@ -102,7 +102,10 @@ function togglePin(e: MouseEvent, slug: string): void {
     pinned.push(slug);
   }
   setPinned(pinned);
+  // Moving the card in the page drops the focus of the button inside it.
+  const focused = document.activeElement as HTMLElement | null;
   reorderBooks();
+  if (focused) focused.focus();
 }
 
 let serverBooksData: ServerBook[] = [];

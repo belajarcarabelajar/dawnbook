@@ -70,7 +70,13 @@ class El {
   set textContent(text: string) {
     this.children = [text];
   }
+  /** Moving a node drops its focus, as in a browser. */
+  static focused: El | null = null;
+  focus() {
+    El.focused = this;
+  }
   appendChild(child: El) {
+    if (child === El.focused || child.all.includes(El.focused as El)) El.focused = null;
     if (child.tag === "#fragment") for (const c of child.children) this.appendChild(c as El);
     else {
       if (child.parent) child.parent.children = child.parent.children.filter((c) => c !== child);
@@ -168,6 +174,7 @@ async function runHub(serverBooks: Record<string, unknown>[], storage: Record<st
     createElement: create,
     createDocumentFragment: () => create("#fragment"),
   });
+  Object.defineProperty(document, "activeElement", { get: () => El.focused });
   const window = { addEventListener() {} } as unknown as { togglePin: (e: unknown, slug: string) => void };
   const localStorage = {
     getItem: (key: string) => storage[key] ?? null,
@@ -359,6 +366,15 @@ describe("hub runtime on the cover grid", () => {
     hub.togglePin("buku-2");
     expect(slugs(hub.doc)).toEqual(NEWEST);
     expect([card.classes.includes("is-pinned"), pin.attrs["aria-pressed"]]).toEqual([false, "false"]);
+  });
+
+  test("the pin button keeps keyboard focus after its card moves", async () => {
+    const hub = await runHub(SERVER_BOOKS);
+    const pin = cardOf(hub.doc, "buku-2").get(".pin-toggle-btn");
+    pin.focus();
+    hub.togglePin("buku-2");
+    expect(slugs(hub.doc)[0]).toBe("buku-2");
+    expect(El.focused === pin).toBe(true);
   });
 
   test("a stored pin is applied when the page opens", async () => {
