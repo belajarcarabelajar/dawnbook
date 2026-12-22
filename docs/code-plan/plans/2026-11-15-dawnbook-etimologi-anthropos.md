@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-11-15-dawnbook-etimologi-anthropos
-status: Approved
+status: Complete
 version: 1
 runner_contract: true
 skill: "super-ultra-code-plan (first file in the fallback chain: ~/vivera/Super Ultra Code Plan Implementation.md; loaded through the Skill tool from ~/.claude/skills/super-ultra-code-plan/SKILL.md)"
@@ -545,5 +545,7 @@ Selected by the owner in the debt sweep on 2026-11-15 (one question call), execu
 Re-pass: no new debt found in the touched surfaces. Remaining non-blocking item, kept as a decision: chapter 13's eleven "di bab N" pointers stay, since the closing chapter is a map of the book.
 
 ## Closeout status
+
+- 2026-12-23: Iwan answered Mark Complete and accepted the checklist evidence for the prose tasks. PR #286 is merged and the book is listed on the live site (`/books/etimologi-dan-derivasi-anthropos/`). Readiness is NEEDS-HUMAN only because those tasks have no machine check.
 
 Kept open by the owner's choice on 2026-11-15. Readiness: `bun ~/vivera/scripts/plan-closeout.mjs --readiness <plan>` verdict NEEDS-HUMAN (exit 3): 0 open steps, 0 open NOW follow-ups; tasks R0, C1-C15, V1, V3, D1, S1 are UNPROVEN because they carry the `false` sentinel (prose work, evidence in the checklist). Reopen trigger: the owner accepts the checklist evidence for those prose tasks, or PR #286 is merged.
