@@ -1,0 +1,36 @@
+{
+  "type": "scene",
+  "subtitle": "Perjalanan air dari laut sampai turun lagi sebagai hujan",
+  "concept": "One towering storm cloud with a spreading anvil top stands over the sea, drawn in a single outline. Its right side is opened like a drawing in section, along an edge that follows the billows: six-sided ice crystals in the high cold part, round drops that grow toward the base below. Under the same cloud the loop closes, as vapour curls up past a low sun on the left and a broad shaft of rain falls back into the water on the right. The title spans the apricot sky above the anvil, because the heat of the sun is what lifts the water in the first place.",
+  "palette": [
+    "#f7b267",
+    "#23305c",
+    "#ffffff",
+    "#bccae8",
+    "#1f7f86",
+    "#ee5f35",
+    "#5c6f9e"
+  ],
+  "fonts": [
+    "ibm-plex-sans-condensed-700",
+    "ibm-plex-sans-condensed-500"
+  ],
+  "motifs": [
+    {
+      "what": "A towering cumulonimbus with a flat, spreading top",
+      "chapter": "content/11_klasifikasi-dan-morfologi-awan.md"
+    },
+    {
+      "what": "Sea, sun and rain as one loop",
+      "chapter": "content/01_pengantar-siklus-hidrologi-global.md"
+    },
+    {
+      "what": "Round drops in the warm part of the cloud",
+      "chapter": "content/07_mikrofisika-awan-hangat.md"
+    },
+    {
+      "what": "Six-sided ice crystals in the cold part",
+      "chapter": "content/08_mikrofisika-awan-dingin-dan-inti-es.md"
+    }
+  ]
+}

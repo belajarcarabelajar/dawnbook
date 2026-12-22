@@ -1,0 +1,33 @@
+{
+  "type": "geometric",
+  "subtitle": "Simpan aplikasi yang berguna, lepaskan sisanya",
+  "concept": "The cover is packed edge to edge with squares, half circles and triangles, tight as a cluttered room. A tall rounded rectangle with the shape of a phone, set off centre with a dark edge, has been cleared out of it, and it holds only the title at the top and one dark teal circle at the bottom, where a home button would sit. The emptiness is the picture. Clay tones keep the clutter dull, the cleared space is chalk white like a fresh wall, and the teal circle is what was worth keeping.",
+  "palette": [
+    "#cfa390",
+    "#8f5f4e",
+    "#b28370",
+    "#ead3c5",
+    "#5a382e",
+    "#f6efe6",
+    "#1f5a5a",
+    "#2e211d"
+  ],
+  "fonts": [
+    "dm-sans-700",
+    "dm-sans-500"
+  ],
+  "motifs": [
+    {
+      "what": "crowded shapes for the cluttered room, and the cleared space inside it",
+      "chapter": "content/01_pendahuluan-digital-minimalisme-mengambil-kendali-.md"
+    },
+    {
+      "what": "the room emptied before a few things are let back in",
+      "chapter": "content/04_metode-digital-declutter-pembersihan-total.md"
+    },
+    {
+      "what": "the nearly empty phone home screen",
+      "chapter": "content/05_prinsip-optimalisasi-penggunaan-alat-seni-menajamk.md"
+    }
+  ]
+}

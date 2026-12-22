@@ -1,0 +1,35 @@
+{
+  "type": "geometric",
+  "subtitle": "Enam sudut pandang tentang mengapa kita berbeda",
+  "concept": "One theatre mask fills the cover below a violet title band and is cut into six tiles, two across and three down. Each tile rebuilds its part of the face with a different geometry: nested circles for one eye, a rising triangle for the other, a row of repeated bars and a measured grid for the cheeks, a branching line and a double wave for the two halves of the mouth. Eyes, nose and mouth still line up across the seams, so six theories describe the same person. The mask is the origin of the word persona; violet holds the set together and each theory gets its own accent.",
+  "palette": [
+    "#6b3fc9",
+    "#fff3df",
+    "#ffb52e",
+    "#ff6a4d",
+    "#2fc7a6",
+    "#1a1230"
+  ],
+  "fonts": [
+    "archivo-black-400",
+    "archivo-600"
+  ],
+  "motifs": [
+    {
+      "what": "actor's mask behind the word persona",
+      "chapter": "content/01_pendahuluan-memahami-kepribadian.md"
+    },
+    {
+      "what": "different lenses on the same person",
+      "chapter": "content/09_integrasi-dan-perbandingan-teori-kepribadian.md"
+    },
+    {
+      "what": "repeated bars for stimulus and response",
+      "chapter": "content/04_pendekatan-behavioristik-dan-belajar-sosial.md"
+    },
+    {
+      "what": "wave pair for inherited traits",
+      "chapter": "content/07_pendekatan-biologis-dan-evolusioner-dalam-teori-kepribadian.md"
+    }
+  ]
+}

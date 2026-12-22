@@ -1,0 +1,25 @@
+{
+  "type": "handwritten",
+  "subtitle": "Nyambung dengan rekan kerja, atasan, dan klien",
+  "concept": "Drawn with one fat marker. A plug with two round pins hangs from a looping cable, a dark socket with three flat slots waits below, and between them floats a lumpy little adapter that fits both. The socket is the whole dark base of the cover and carries the subtitle and author. The hand-lettered title fills the top. Lilac paper with dark plum marker feels like a note between colleagues, and only the adapter is tomato red.",
+  "palette": [
+    "#cdb9f2",
+    "#33173f",
+    "#f0492e",
+    "#fffaf0"
+  ],
+  "fonts": [
+    "shantell-sans-800",
+    "shantell-sans-600"
+  ],
+  "motifs": [
+    {
+      "what": "universal adapter between a plug and a foreign socket",
+      "chapter": "content/01_fondasi-kecerdasan-interpersonal.md"
+    },
+    {
+      "what": "plug and socket that do not match",
+      "chapter": "content/01_fondasi-kecerdasan-interpersonal.md"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "type": "object-metaphor",
+  "subtitle": "Operasi amandel, dari alasan dokter sampai pulih di rumah",
+  "concept": "Three uneven scoops of ice cream, a large raspberry, a vanilla behind it and a smaller mint, are heaped in a pale footed bowl with a spoon standing at one side. The bowl stands on a tongue-pink mound inside a plum arch shaped like the open throat, with the uvula hanging above, so the comfort food of the recovery days sits where the operation took place. The title runs in one line across the top, and an icy pale blue keeps the cover cool, clean and free of blood.",
+  "palette": [
+    "#d6ecf2",
+    "#3a1838",
+    "#7d2b58",
+    "#e85a83",
+    "#f8e2ae",
+    "#a5dcbc",
+    "#f4a3b5"
+  ],
+  "fonts": [
+    "dm-serif-display-400",
+    "dm-sans-500"
+  ],
+  "motifs": [
+    {
+      "what": "Three scoops of plain soft ice cream and a spoon: soft, cold food after the operation",
+      "chapter": "content/09_panduan-nutrisi-dan-diet-pasca-operasi.md"
+    },
+    {
+      "what": "The open throat, where the tonsils sit",
+      "chapter": "content/01_pengenalan-amandel-garda-terdepan-pertahanan-tubuh.md"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "type": "object-metaphor",
+  "subtitle": "Menata kode agar rapi dan mudah ditelusuri",
+  "concept": "A front view of a workshop cabinet with drawers in different sizes. The small drawers are shut and show only a keyhole; one teal drawer has a handle and stands wide open with a wrench rising out of it. That is the book's rule in one object: everything in a module is private until it is marked public. The three title words sit on the widest drawer fronts and step down like nested levels, with small drawers filling the steps. The cabinet has the mottled orange-brown of oxidised iron, a plain reading of the word rust; no language logo or mascot.",
+  "palette": [
+    "#b23f16",
+    "#fbf0dc",
+    "#2a1c18",
+    "#1fa39a",
+    "#e58a4e"
+  ],
+  "fonts": [
+    "ibm-plex-mono-700",
+    "ibm-plex-mono-500"
+  ],
+  "motifs": [
+    {
+      "what": "tools moved from one full box into tidy drawers",
+      "chapter": "content/04_memisahkan-modul-ke-dalam-file-terpisah.md"
+    },
+    {
+      "what": "closed by default, one opened on purpose",
+      "chapter": "content/03_kontrol-akses-dan-visibilitas-dengan-pub.md"
+    },
+    {
+      "what": "nested compartments grouping related items",
+      "chapter": "content/02_deklarasi-modul-dengan-kata-kunci-mod.md"
+    }
+  ]
+}

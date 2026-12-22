@@ -17,7 +17,8 @@ Toolchain: Bun 1.5.0, mdBook v0.5.4 at `~/.cargo/bin/mdbook`, TypeScript run dir
 | One test file / one test | `HEAVY_LOCAL=tests bun test tests/<path>.test.ts`, add `-t '<name>'` |
 | Whole suite (ask the owner first) | `bun run test:audit` |
 | Content gates, one book | `bun run scripts/check-book-structure.ts <slug>`, `check:covers --book <slug>`, `check:diagrams --book <slug>` |
-| Content gates, all books | `check:structure`, `check:voice`, `check:headings`, `check:covers`, `check:diagrams` |
+| Content gates, all books | `check:structure`, `check:voice`, `check:headings`, `check:covers`, `check:front-covers`, `check:diagrams` |
+| Front cover, one book (section 27) | `HEAVY_LOCAL=one-cover bun run check:front-covers --book <slug>`, `bun run covers:preview <slug>` |
 | Diagrams and share cards | `diagrams:render [--book <slug>]` (section 25), `og:preview <slug>` (section 27) |
 | Local Pages + Functions + D1 | `npx wrangler pages dev output` after `npx wrangler d1 migrations apply dawnbook-db --local` |
 | Deploy (owner asks only) | `scripts/deploy-website.sh` with creds sourced (section 19), then `scripts/migrate-to-d1.ts` |
@@ -31,7 +32,7 @@ Bindings (`wrangler.toml`): `DB` = D1 `dawnbook-db` (migrations `db/migrations/`
 Fonts: Syne (display) and Epilogue (body) from `apps/hub/src/styles/typography.css`. Never add `tokens.css` to the mdBook templates: it belongs to the hub and admin dashboard, and inside a book it forces black and white over mdBook's themes (Light, Rust, Coal, Ayu, Navy). The `.menu-bar` header is never transparent; it takes the theme's `var(--bg)`.
 
 ## 3. Caching disabled
-The platform needs real-time updates, so `_headers` sends `no-store, no-cache, must-revalidate, proxy-revalidate, max-age=0`. Do not version shared asset names (keep `shared-header.css` and `shared-script.js`), and any service worker is network-first, never cache-first.
+The platform needs real-time updates, so `_headers` sends `no-store, no-cache, must-revalidate, proxy-revalidate, max-age=0`. Do not version shared asset names (keep `shared-header.css` and `shared-script.js`), and any service worker is network-first, never cache-first. One exception (owner, 2026-12-22): `/covers/*` is cached for a year, because each cover's file name carries a hash of its content.
 
 ## 4. Spacing
 The gap between the floating header and a chapter's first title is 1cm (`margin-top: 0.8cm`, `padding-top: 0.2cm`); change it only with the owner's consent.
@@ -70,11 +71,11 @@ Every `book.toml` has a `[book]` `description` of 100 to 160 characters, used on
 ## 12. Release timestamps
 Hub cards show the release time as `D MMMM YYYY, HH.mm WIB` (PUEBI, for example `18 Juni 2026, 14.55 WIB`). It comes from `pinnedMs` in `release-dates.json` (survives shallow clones), else the first git commit of `books/<slug>/src`, else the birth or modification time of `book.toml`. Scripts that rewrite `book.toml` or `head.hbs` across books (such as `sync-template.ts`) restore atime and mtime with `utimes()`.
 
-## 13. Hub card author line
-The author name is `1.0rem`, a third larger than the `0.75rem` date and chapter line, underlined with `text-underline-offset: 4px`; the card footer uses `gap: 6px; margin-top: 2px`.
+## 13. Homepage book grid
+The homepage shows book covers (section 27) with a short caption, built by `scripts/builder/book-grid.ts`: 2 columns on a phone, 4 on a tablet, 3 or more on a desktop (5 at 1366 and 1440 px), depending on the window. The title is on the cover and in a heading for screen readers. In the caption the author name is `1rem`, a third larger than the `0.75rem` lines below it, underlined with `text-underline-offset: 4px`. The grid keeps its own look out of the covers: no branding, overlay or filter on them.
 
 ## 14. No emoji in content
-Chapter files and `SUMMARY.md` hold no emoji; strip any that come in with source material. The only emoji is the book's `icon.txt`, and (owner rule 2026-11-15) no other book uses it and it is never a stock pick (books, notebooks, brain, target, chart, light bulb, graduation cap, scales, compass): choose a specific object from the book's own subject. `tests/books/icon-unique.test.ts` and `check:structure` enforce this. Verbatim premium books are exempt (section 30).
+Chapter files and `SUMMARY.md` hold no emoji; strip any that come in with source material. The only emoji is the book's `icon.txt` (not shown on the homepage since 2026-12-22), and (owner rule 2026-11-15) no other book uses it and it is never a stock pick (books, notebooks, brain, target, chart, light bulb, graduation cap, scales, compass): choose a specific object from the book's own subject. `tests/books/icon-unique.test.ts` and `check:structure` enforce this. Verbatim premium books are exempt (section 30).
 
 ## 15. References
 Every entry in a book's Referensi chapter is a real, relevant work verified by web search and linked as a markdown deep link to its landing page or as `https://doi.org/...`. Never guess titles, authors or DOIs, never link a bare homepage (`https://jstor.org/`), and never write a plain-text citation. `tests/books/referensi-presence.test.ts` checks the links.
@@ -123,7 +124,8 @@ Give an authoring subagent a hard size ceiling in the first dispatch (house leng
 - Still deferred: the paywall hide and reveal scripts and mdBook's sidebar scripts. Mark a dependent group together or not at all. Check first paint on the live page or a replay with the real `rocket-loader.min.js`, judged by the resolved `--bg` colour, never only on `output/`. Revert: `markThemeScriptsCfAsync` and its call in `injectSeoAndGating`.
 
 ## 27. Covers and share cards (detail and dispatch paragraph: `docs/rules/covers.md`)
-- Each book has `books/<slug>/cover.svg` (630x630, hand-written, no text). The build renders a 1200x630 share card per page into `output/og/` and points `og:image` at it. `check:covers` is the first build step, so a book without a valid cover cannot deploy.
+- **Front cover (owner, 2026-12-22):** each listed book has `books/<slug>/front-cover.svg` (1000x1500, with title, subtitle, author) and its brief `front-cover.json`. The homepage and the main page's share card show it. Colour, typeface and drawing follow the book's title and content, never the website's branding, and no two covers look alike. `check:front-covers` runs in the build, so a listed book without a valid front cover cannot deploy. Before a new book ships, the owner sees its subtitle and cover (`bun run covers:preview <slug>`).
+- Each book also has `books/<slug>/cover.svg` (630x630, hand-written, no text) for its chapter share cards. The build renders a 1200x630 share card per page into `output/og/` and points `og:image` at it. `check:covers` is the first build step, so a book without a valid cover cannot deploy.
 - A new book is done only when its cover passes the gate and you have looked at `HEAVY_LOCAL=read-preview bun run og:preview <slug>` (`index.png` and the longest-title chapter card). Write the cover after the chapters and `SUMMARY.md` are final. Every dispatch that creates a book or its cover carries the contract paragraph from `docs/rules/covers.md`.
 
 ## 28. Telegram announcement of new books (detail: `docs/rules/telegram-announcements.md`)

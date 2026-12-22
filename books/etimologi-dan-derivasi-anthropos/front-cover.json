@@ -1,0 +1,29 @@
+{
+  "type": "typographic",
+  "subtitle": "Satu akar kata, dari antropologi sampai manusia serigala",
+  "concept": "\"Anthropos\" runs across the lower third in large inscription-style letters, and eleven stems grow straight out of them to different heights, one for each word the book follows. Ten stems end in a plain round bud held by two sepals; the tallest opens into a wolf head looking up. The root word and the wolf share the same pale cream, so the oldest form and the strangest descendant answer each other, and \"Etimologi dan Derivasi\" crosses the top. Black ground with fired-clay orange borrows the colours of old Greek pots, since the root word is Greek.",
+  "palette": [
+    "#17120f",
+    "#dc7a45",
+    "#f5e6cf",
+    "#8a3f22"
+  ],
+  "fonts": [
+    "marcellus-400",
+    "newsreader-600"
+  ],
+  "motifs": [
+    {
+      "what": "eleven stems for the eleven words that grow from one root",
+      "chapter": "content/13_warisan-anthropos-dalam-kosakata-dunia.md"
+    },
+    {
+      "what": "wolf head for lycanthropy",
+      "chapter": "content/12_likantropi-dan-mitos-manusia-serigala.md"
+    },
+    {
+      "what": "the root word standing at the base",
+      "chapter": "content/01_akar-kata-anthropos.md"
+    }
+  ]
+}

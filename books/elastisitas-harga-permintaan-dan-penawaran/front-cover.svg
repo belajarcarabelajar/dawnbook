@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<rect width="1000" height="1500" fill="#f8f0b2"/>
+<g transform="translate(244 1240)">
+<circle cx="0" cy="34" r="30" fill="none" stroke="#e2d68c" stroke-width="15"/>
+<path d="M-58 58 H58 Q66 58 69 66 L106 206 Q110 222 94 222 H-94 Q-110 222 -106 206 L-69 66 Q-66 58 -58 58Z" fill="#e2d68c"/>
+</g>
+<g transform="translate(706 234)">
+<circle cx="0" cy="34" r="30" fill="none" stroke="#e2d68c" stroke-width="15"/>
+<path d="M-58 58 H58 Q66 58 69 66 L106 206 Q110 222 94 222 H-94 Q-110 222 -106 206 L-69 66 Q-66 58 -58 58Z" fill="#e2d68c"/>
+</g>
+<path d="M195 66 L119 206 Q112 220 112 236 V1112 Q112 1128 120 1140 L209 1262 A23 23 0 0 0 247 1262 L336 1140 Q344 1128 344 1112 V236 Q344 220 337 206 L261 66 A37.5 37.5 0 0 0 195 66Z" fill="none" stroke="#e2d68c" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" transform="translate(16 18)"/>
+<path d="M657 81 L677 262 A13 13 0 0 0 703 262 L723 81 A33 33 0 0 0 657 81Z" fill="none" stroke="#e2d68c" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" transform="translate(16 18)"/>
+<g transform="translate(228 1222)">
+<circle cx="0" cy="34" r="30" fill="none" stroke="#4b5560" stroke-width="15"/>
+<path d="M-58 58 H58 Q66 58 69 66 L106 206 Q110 222 94 222 H-94 Q-110 222 -106 206 L-69 66 Q-66 58 -58 58Z" fill="#4b5560"/>
+<path d="M-58 58 H-30 L-62 222 H-94 Q-110 222 -106 206 L-69 66 Q-66 58 -58 58Z" fill="#74818d"/>
+<path d="M58 58 H44 L78 222 H94 Q110 222 106 206 L69 66 Q66 58 58 58Z" fill="#36404a"/>
+</g>
+<g transform="translate(690 216)">
+<circle cx="0" cy="34" r="30" fill="none" stroke="#4b5560" stroke-width="15"/>
+<path d="M-58 58 H58 Q66 58 69 66 L106 206 Q110 222 94 222 H-94 Q-110 222 -106 206 L-69 66 Q-66 58 -58 58Z" fill="#4b5560"/>
+<path d="M-58 58 H-30 L-62 222 H-94 Q-110 222 -106 206 L-69 66 Q-66 58 -58 58Z" fill="#74818d"/>
+<path d="M58 58 H44 L78 222 H94 Q110 222 106 206 L69 66 Q66 58 58 58Z" fill="#36404a"/>
+</g>
+<path d="M657 81 L677 262 A13 13 0 0 0 703 262 L723 81 A33 33 0 0 0 657 81Z" fill="none" stroke="#36404a" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M657 81 L677 262 A13 13 0 0 0 703 262 L723 81 A33 33 0 0 0 657 81Z" fill="none" stroke="#8b97a3" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M195 66 L119 206 Q112 220 112 236 V1112 Q112 1128 120 1140 L209 1262 A23 23 0 0 0 247 1262 L336 1140 Q344 1128 344 1112 V236 Q344 220 337 206 L261 66 A37.5 37.5 0 0 0 195 66Z" fill="none" stroke="#9c1420" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M195 66 L119 206 Q112 220 112 236 V1112 Q112 1128 120 1140 L209 1262 A23 23 0 0 0 247 1262 L336 1140 Q344 1128 344 1112 V236 Q344 220 337 206 L261 66 A37.5 37.5 0 0 0 195 66Z" fill="none" stroke="#cf2330" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M195 66 L119 206 Q112 220 112 236 V1112 Q112 1128 120 1140 L209 1262 A23 23 0 0 0 247 1262 L336 1140 Q344 1128 344 1112 V236 Q344 220 337 206 L261 66 A37.5 37.5 0 0 0 195 66Z" fill="none" stroke="#f0686a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" transform="translate(-4 -3)"/>
+<circle cx="228" cy="84" r="26" fill="#2a1519"/>
+<circle cx="221" cy="76" r="8" fill="#8d6f6f"/>
+<circle cx="690" cy="84" r="26" fill="#2a1519"/>
+<circle cx="683" cy="76" r="8" fill="#8d6f6f"/>
+<text data-slot="title" data-font="dm-sans-800" x="297" y="1130" font-size="188" fill="#2a1519" transform="rotate(-90 297 1130)">Elastisitas</text>
+<text data-slot="title" data-font="dm-sans-800" x="430" y="880" font-size="90" fill="#2a1519">Harga</text>
+<text data-slot="title" data-font="dm-sans-800" x="430" y="978" font-size="90" fill="#2a1519">Permintaan</text>
+<text data-slot="title" data-font="dm-sans-800" x="431" y="1064" font-size="67.6" fill="#2a1519">dan Penawaran</text>
+<text data-slot="subtitle" data-font="dm-sans-600" x="434" y="1188" font-size="39" fill="#b91c2a">Kenapa bensin tetap dibeli</text>
+<text data-slot="subtitle" data-font="dm-sans-600" x="434" y="1238" font-size="39" fill="#b91c2a">walau harganya naik</text>
+<text data-slot="author" data-font="dm-sans-600" x="434" y="1443" font-size="38" fill="#2a1519">Iwan Kurniawan</text>
+</svg>

@@ -1,0 +1,31 @@
+{
+  "type": "comic",
+  "subtitle": "Berlatih di kelas kecil sebelum mengajar sungguhan",
+  "concept": "The flight simulator for teachers as a playground ride: a chalkboard-green aeroplane on a coil spring, with a teacher in pilot goggles at the front and a class of only five pupils behind. The clouds stand on sticks and a camera on a tripod films it all, so the flight is plainly a rehearsal. The yellow stage under the ride carries the title. Clear sky blue with halftone dots, chalkboard green, yellow and one red accent keep the thick-lined comic look.",
+  "palette": [
+    "#8ccbf2",
+    "#1f6b4f",
+    "#17171c",
+    "#ffffff",
+    "#ffd23f",
+    "#e4452f"
+  ],
+  "fonts": [
+    "gabarito-900",
+    "shantell-sans-700"
+  ],
+  "motifs": [
+    {
+      "what": "flight simulator for teachers",
+      "chapter": "content/01_pengantar-dan-filosofi-microteaching.md"
+    },
+    {
+      "what": "small group of 5 to 10 pupils",
+      "chapter": "content/02_karakteristik-dan-prinsip-pembelajaran-mikro.md"
+    },
+    {
+      "what": "camera that records the practice lesson",
+      "chapter": "content/08_pemanfaatan-teknologi-rekaman-video.md"
+    }
+  ]
+}

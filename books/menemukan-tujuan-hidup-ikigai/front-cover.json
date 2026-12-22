@@ -1,0 +1,27 @@
+{
+  "type": "object-metaphor",
+  "subtitle": "Mencari alasan yang membuatmu bangun di pagi hari",
+  "concept": "A bed is also the horizon: a warm sun comes up from the hollow of a turned-back quilt, with its head on a dented striped pillow, as if the sun itself were the one getting up. The title lies on the quilt in cream letters and the open dawn sky stays empty above the bed. Dawn pink fades into apricot, the sun is yellow, the pillow striped in lavender and the quilt deep berry, so nothing reads as a flag or as the usual four-circle diagram.",
+  "palette": [
+    "#f4b3bb",
+    "#ffc93c",
+    "#8c2f4f",
+    "#fff1e6",
+    "#b3a3dc",
+    "#d96f86"
+  ],
+  "fonts": [
+    "young-serif-400",
+    "dm-sans-500"
+  ],
+  "motifs": [
+    {
+      "what": "a reason to get up in the morning",
+      "chapter": "content/01_pendahuluan-memahami-konsep-ikigai.md"
+    },
+    {
+      "what": "a perfect day described from the moment the eyes open",
+      "chapter": "content/04_eksplorasi-diri.md"
+    }
+  ]
+}

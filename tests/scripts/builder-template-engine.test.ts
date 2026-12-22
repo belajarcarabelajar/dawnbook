@@ -78,7 +78,7 @@ describe("scripts/builder/template-engine.ts", () => {
       const tmpDir = mkdtempSync(join(tmpdir(), "dawnbook-dmca-test-"));
 
       try {
-        await generateSitePages(rootDir, tmpDir, [], {});
+        await generateSitePages(rootDir, tmpDir, [], {}, {});
         const dmcaHtml = readFileSync(join(tmpDir, "dmca.html"), "utf-8");
         const indexHtml = readFileSync(join(tmpDir, "index.html"), "utf-8");
 
@@ -103,7 +103,7 @@ describe("scripts/builder/template-engine.ts", () => {
       const tmpDir = mkdtempSync(join(tmpdir(), "dawnbook-favicon-test-"));
 
       try {
-        await generateSitePages(rootDir, tmpDir, [], {});
+        await generateSitePages(rootDir, tmpDir, [], {}, {});
         const indexHtml = readFileSync(join(tmpDir, "index.html"), "utf-8");
 
         expect(indexHtml).toContain('rel="icon" href="/favicon.ico"');
@@ -120,7 +120,7 @@ describe("scripts/builder/template-engine.ts", () => {
   });
 
   describe("generateSitePages - hub book card", () => {
-    test("escapes the book emoji in the card", async () => {
+    test("escapes the book title in the card", async () => {
       const { generateSitePages } = await import("../../scripts/builder/template-engine");
       const { mkdirSync, mkdtempSync, rmSync, readFileSync } = await import("fs");
       const { homedir } = await import("os");
@@ -138,15 +138,16 @@ describe("scripts/builder/template-engine.ts", () => {
           [
             {
               slug: "card-escape",
-              title: "Card Escape",
+              title: '<img src=x onerror="alert(1)">',
               author: "Tester",
               chapterCount: 1,
-              emoji: '<img src=x onerror="alert(1)">',
+              emoji: "x",
               chapters: ["content/01_x.md"],
               mtimeMs: 0,
               formattedDate: "",
             },
           ],
+          { "card-escape": { small: "/covers/card-escape-320.webp", large: "/covers/card-escape-640.webp" } },
           {},
         );
         const indexHtml = readFileSync(join(tmpDir, "index.html"), "utf-8");

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<filter id="wax" x="0" y="0" width="1000" height="1500" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="3" result="wob"/>
+<feDisplacementMap in="SourceGraphic" in2="wob" scale="13" xChannelSelector="R" yChannelSelector="G" result="line"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.3 0.42" numOctaves="3" seed="14" result="tooth"/>
+<feColorMatrix in="tooth" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 0 0 0 5.9" result="holes"/>
+<feComposite in="line" in2="holes" operator="in"/>
+</filter>
+<filter id="chipo" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.3 0.42" numOctaves="3" seed="31"/>
+<feColorMatrix values="0 0 0 0 1 0 0 0 0 0.61 0 0 0 0 0.25 0 0 0 9 -5.95"/>
+</filter>
+<filter id="chipb" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.3 0.42" numOctaves="3" seed="31"/>
+<feColorMatrix values="0 0 0 0 0.14 0 0 0 0 0.4 0 0 0 0 0.77 0 0 0 9 -5.95"/>
+</filter>
+<filter id="wash" x="0" y="0" width="1000" height="1500" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="3" result="wob"/>
+<feDisplacementMap in="SourceGraphic" in2="wob" scale="13" xChannelSelector="R" yChannelSelector="G" result="line"/>
+<feTurbulence type="fractalNoise" baseFrequency="0.3 0.42" numOctaves="3" seed="14" result="tooth"/>
+<feColorMatrix in="tooth" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -9 0 0 0 6.7" result="holes"/>
+<feComposite in="line" in2="holes" operator="in"/>
+</filter>
+<filter id="paper" x="0" y="0" width="1000" height="1500" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.61 0.53" numOctaves="3" seed="5"/>
+<feDiffuseLighting surfaceScale="0.8" diffuseConstant="1.17" lighting-color="#ff9f45"><feDistantLight azimuth="225" elevation="60"/></feDiffuseLighting>
+</filter>
+</defs>
+<rect width="1000" height="1500" fill="#ff9a3c"/>
+<rect width="1000" height="1500" filter="url(#paper)"/>
+<g filter="url(#wax)">
+<path d="M37 1188L972 1188L969 1197L29 1210L34 1219L963 1215L969 1223L26 1231" fill="none" stroke="#3c8c4a" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g filter="url(#wash)">
+<path d="M76 906Q206 892 340 908T604 903L598 1162L82 1164Z" fill="#2363c2"/>
+<path d="M83 963L594 930L589 968L94 1009L85 1041L589 1012L590 1051L90 1078L84 1114L589 1087L587 1123L94 1153" fill="none" stroke="#17468f" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M78 908Q206 892 340 908T602 904" fill="none" stroke="#9fd0ff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M716 482Q762 468 812 484T908 479L902 1162L722 1164Z" fill="#2363c2"/>
+<path d="M732 562L899 496L890 534L733 596L728 635L896 573L900 604L733 677L726 715L894 647L897 687L735 752L729 792L900 718L890 758L725 826L728 860L890 796L896 838L725 902L735 939L893 875L894 910L730 980L730 1013L898 945L899 990L730 1054L729 1088L889 1021L896 1062L734 1132L737 1173L888 1103" fill="none" stroke="#17468f" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M718 484Q762 468 812 484T906 480" fill="none" stroke="#9fd0ff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g filter="url(#wax)">
+<path d="M58 796C64 945 68 1094 76 1168C286 1177 447 1165 606 1170C614 1056 616 908 622 792" fill="none" stroke="#2a2440" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M698 312C704 654 708 997 716 1168C792 1177 852 1165 910 1170C918 911 920 569 926 308" fill="none" stroke="#2a2440" stroke-width="19" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M809 57L836 115L901 123L853 163L862 224L812 192L761 222L773 164L726 119L787 115Z" fill="#ffe45c"/>
+<path d="M809 57L836 115L901 123L853 163L862 224L812 192L761 222L773 164L726 119L787 115Z" fill="none" stroke="#2a2440" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M352 800C352 700 420 640 476 664C526 688 500 756 456 738C404 716 470 600 652 604" fill="none" stroke="#d93a2b" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M588 540L660 604L590 664" fill="none" stroke="#d93a2b" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text data-slot="title" data-font="shantell-sans-800" x="60" y="206" font-size="150" fill="#2a2440" transform="rotate(-2 60 206)">Teori</text>
+<text data-slot="title" data-font="shantell-sans-800" x="60" y="306" font-size="74" fill="#2a2440" transform="rotate(0.6 60 306)">Perkembangan</text>
+<text data-slot="title" data-font="shantell-sans-800" x="56" y="474" font-size="141" fill="#2a2440" transform="rotate(-1.5 56 474)">Kognitif</text>
+<text data-slot="title" data-font="shantell-sans-800" x="340" y="1086" font-size="142" fill="#fff4dc" text-anchor="middle" transform="rotate(-1.5 340 1086)">Piaget</text>
+<text data-slot="subtitle" data-font="shantell-sans-600" x="62" y="1310" font-size="42" fill="#2a2440">Cara anak memahami dunia,</text>
+<text data-slot="subtitle" data-font="shantell-sans-600" x="62" y="1362" font-size="42" fill="#2a2440">dari bayi sampai remaja</text>
+<text data-slot="author" data-font="shantell-sans-600" x="62" y="1444" font-size="40" fill="#2a2440">Iwan Kurniawan</text>
+<rect x="40" y="60" width="640" height="470" filter="url(#chipo)"/>
+<rect x="96" y="960" width="488" height="180" filter="url(#chipb)"/>
+</svg>

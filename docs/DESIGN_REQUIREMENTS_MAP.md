@@ -54,5 +54,5 @@ This document maps each of the six source requirements to the specific file path
   * **Effect Animation (Hub)**: `@keyframes fadeSlideRight` generating a staggered horizontal entry for the main titles, and `@keyframes fadeSlideUp` for the `.book-card` elements.
   * **Micro-interaction 1 (Link Hover)**: `.nav-links a:hover { transform: translateX(10px); }`
   * **Micro-interaction 2 (Button Press)**: `.btn-primary:active { transform: scale(0.92); }`
-  * **Micro-interaction 3 (Card Hover)**: `.book-card:hover { transform: translateY(-8px) scale(1.02); box-shadow: 0 15px 30px rgba(0,0,0,0.4); border-color: var(--color-primary); }`
+  * **Micro-interaction 3 (Card Hover)**: removed on 2026-12-22 with the text cards, because the homepage shows book covers without effects (`GEMINI.md` section 13). Before: `.book-card:hover { transform: translateY(-8px) scale(1.02); box-shadow: 0 15px 30px rgba(0,0,0,0.4); border-color: var(--color-primary); }`
   * **Accessibility**: Both Admin and Hub systems respect users with a dedicated `@media (prefers-reduced-motion: reduce)` block nullifying all animations/transitions.

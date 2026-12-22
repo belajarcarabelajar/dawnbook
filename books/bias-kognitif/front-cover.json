@@ -1,0 +1,25 @@
+{
+  "type": "geometric",
+  "subtitle": "Kesalahan berpikir yang berulang dan bisa ditebak",
+  "concept": "Straight dark lines run across the lower two thirds of the cover and pass through one large round lens, where they come out bent and wavy: the facts stay straight, the view of them does not. The title sits large above the lines, on a loud red-orange that feels like a warning rather than the usual calm blue of psychology books.",
+  "palette": [
+    "#ff5436",
+    "#25103a",
+    "#ffe3cf",
+    "#fff0e4"
+  ],
+  "fonts": [
+    "bricolage-grotesque-800",
+    "bricolage-grotesque-600"
+  ],
+  "motifs": [
+    {
+      "what": "A round camera lens that distorts the picture it takes in",
+      "chapter": "content/01_pengantar-bias-kognitif.md"
+    },
+    {
+      "what": "The bend itself, the same every time: a lens that has to be cleaned and calibrated again and again",
+      "chapter": "content/13_membangun-objektivitas-berkelanjutan-seni-melihat-dunia-tanpa-filter.md"
+    }
+  ]
+}

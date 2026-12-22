@@ -1,15 +1,118 @@
-# Book covers and share cards: renderer, gate and revert
+# Book covers and share cards
+
+Two files per book, with different jobs:
+
+| File | What it is | Where readers see it |
+|---|---|---|
+| `books/<slug>/front-cover.svg` | The book cover: 1000x1500, with title, subtitle and author | Homepage grid, and the share card of the book's main page |
+| `books/<slug>/cover.svg` | A 630x630 illustration without text | Share cards of the chapters |
+
+## Front covers (added 2026-12-22)
+
+Every listed book has one. Premium books (section 30 of `GEMINI.md`) are not listed and have none. The owner's rule: a cover follows the title and content of its own book, never the look of the website, and no two books look alike.
+
+### Steps for one book
+
+Start when the chapters and `SUMMARY.md` are final.
+
+1. **Read the book:** `book.toml`, `SUMMARY.md`, chapter 1 and the chapters that hold its strongest image or comparison.
+2. **Write the brief,** `books/<slug>/front-cover.json` (fields below). Compare it with the other books, so that type, background colour and first font are not all the same as in one of them:
+   ```bash
+   jq -r '[input_filename, .type, .palette[0], .fonts[0]] | @tsv' books/*/front-cover.json
+   ```
+3. **Check it:** `HEAVY_LOCAL=one-cover bun run check:front-covers --book <slug> --briefs-only`.
+4. **Draw** `books/<slug>/front-cover.svg` (format and design rules below).
+5. **Look at it:** `bun run covers:preview <slug> --out <dir>` writes `<slug>.png` (1000 px wide) and `shelf.png` (as small as on a phone). Open both, name the weakest part, fix it, and look again; at least two rounds. Then pass two or three other slugs too: `sheet.png` and `shelf.png` show the covers side by side.
+6. **Check it:** `HEAVY_LOCAL=one-cover bun run check:front-covers --book <slug>` exits 0, and so does the run without `--book`, which also counts how often each type is used.
+7. **Show the owner** the subtitle and the cover (on this PC: `gwenview <dir>/<slug>.png`) and wait for approval before the book ships.
+
+### The brief
+
+```json
+{
+  "type": "object-metaphor",
+  "subtitle": "Kenapa bensin tetap dibeli walau harganya naik",
+  "concept": "What the cover shows, why it fits this book, and why these colours.",
+  "palette": ["#f8f0b2", "#cf2330", "#2a1519"],
+  "fonts": ["dm-sans-800", "dm-sans-600"],
+  "motifs": [{ "what": "rubber band pulled out of shape", "chapter": "content/01_example.md" }]
+}
+```
+
+- `palette` starts with the background colour. `fonts` lists exactly the fonts the text slots use, the main title font first (ids in `scripts/covers/fonts.ts`).
+- `motifs` names the chapter each drawn thing comes from, relative to `src/`. A motif the book does not mention does not belong on the cover.
+- **Subtitle:** one everyday Indonesian phrase of about 32 to 60 characters that says what the reader gets. It claims nothing the chapters do not say. No colon, em dash, hyperbole or literal translation of an English term, and a sentence shape that other subtitles have not worn out. The check refuses a colon and an em dash; the rest is judged by eye, like the order of the fonts and whether the palette matches the drawing.
+
+| Type | The cover is carried by | Suits |
+|---|---|---|
+| `scene` | a place with one small figure or event | stories, history, feelings |
+| `object-metaphor` | one object that stands for the idea | economics, habits, technology |
+| `typographic` | the title words, arranged so that they show the idea | language, logic, crises |
+| `geometric` | shapes, optical patterns, tiles | theory, perception, systems |
+| `texture` | a material that fills the page (stone, clay, paper, canvas) | philosophy, culture, resilience |
+| `comic` | panels, balloons, halftone dots, thick outlines | pop culture, everyday traps |
+| `diagram` | a drawing that explains, without labels | methods, processes, organisations |
+| `handwritten` | marker, brush or crayon lettering with loose drawings | personal advice, learning, children |
+
+No type may cover more than 25% of the books.
+
+### File format
+
+- `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">`, at most 100 KB, with an opaque background up to every edge. The same elements are allowed as in `cover.svg` below; filters, gradients, masks and patterns work.
+- Text is written only as slots, directly under `<svg>` and never inside a group. The renderer turns them into outlines, so no font is needed where the cover is shown:
+  ```xml
+  <text data-slot="title" data-font="dm-sans-800" x="60" y="220" font-size="150" fill="#2a1519">Elastisitas</text>
+  ```
+- Required: `data-slot` (`title`, `subtitle` or `author`), `data-font`, `x`, `y`, `font-size` and `fill` (`#rrggbb`), with the values in double quotes. The fonts hold Latin letters only. Optional: `text-anchor`, `letter-spacing`, `transform="rotate(angle x y)"`, `stroke` with `stroke-width`, `data-case="upper"`, `data-shadow="dx dy #rrggbb"`. Any other attribute fails.
+- The title slots, joined with a space in document order, equal the `book.toml` title; the subtitle slots equal the brief's subtitle; one author slot equals the author (several authors are joined with a comma and a space). With `data-case="upper"` the text is still typed as in `book.toml`. Break lines between words, never inside one.
+- Largest title slot at least 90 units (better 120 or more), other title slots at least 44. Text stays 30 units inside the edge, better 55 to 70.
+
+### Design rules
+
+- One idea with one focal point that reads at 154 px wide. Big silhouettes, few parts, clear light and dark.
+- Title and artwork share the composition (aligned edges, overlap, a shape that makes room for the words). A picture under a text panel is the thing to avoid.
+- Colour, typeface and mood come from the subject: strict or loose, formal or playful, as the book is.
+- Objects have believable proportions; simplify a clumsy shape until it looks deliberate. People are simple figures without facial likeness.
+- Never: letters or digits drawn as shapes, logos, national flags, brand marks, known characters, recognizable people, a copy of an existing cover, gore, gradients as filler, stock ornaments, a frame around the cover.
+
+### What the check covers
+
+`check:front-covers` [`--book <slug>`] [`--books-file <file>`] [`--briefs-only`] [`--root <dir>`]. Without `--book` and `--books-file` it reads all listed books. Rules: `missing-brief`, `brief`, `motif-chapter`, `missing-cover`, `title`, `subtitle`, `author`, `brief-fonts`, `slot`, `title-size`, `bounds`, `contrast` (3:1 for the title, 4.5:1 for subtitle and author, measured on the drawn pixels), `covered` (artwork over the text), `background` (a see-through spot), `similar` (average colour distance between two 16x24 thumbnails below 18; the closest approved pair is at 20.3), `variety`, and the safety rules of the square illustration. It cannot judge whether a cover is good or true to the book; step 5 and the owner do.
+
+### How the build uses it
+
+- `scripts/covers/images.ts` writes each cover as WebP, 320 and 640 px wide, to `output/covers/<slug>-<hash>-<width>.webp`. The hash comes from the content, so browsers may keep these files for a year; everything else stays uncached (`GEMINI.md` section 3). The folder is emptied before each build. Covers go through `functions/_middleware.ts` like every other path: never add a `_routes.json` that excludes a folder, because the gate must see every path as the static server will read it.
+- `scripts/builder/book-grid.ts` builds the homepage grid and fails when a listed book has no cover image. `scripts/render-og-cards.ts` puts the cover on the main page's share card.
+
+### Dispatch paragraph
+
+Every dispatch that creates a front cover carries this text:
+
+```text
+Front cover (Dawnbook docs/rules/covers.md, "Front covers"; read that part first). Write books/<slug>/front-cover.json and books/<slug>/front-cover.svg, and touch nothing else.
+The cover follows this book's title and content, not the website, and looks like no other cover: read SUMMARY.md, chapter 1 and the chapters with the strongest image, then compare type, main colour and first font with the other front-cover.json files.
+One idea, one focal point, readable at 154 px wide. Title and artwork share the composition. Text only as data-slot text directly under svg; title and author exactly as in book.toml.
+No letters drawn as shapes, logos, flags, brand marks, known characters, recognizable people or existing covers.
+After each drawing run bun run covers:preview <slug> --out <scratch dir>, Read <slug>.png and shelf.png, name the weakest part and fix it; at least two rounds. Finish with HEAVY_LOCAL=one-cover bun run check:front-covers --book <slug> at exit 0.
+Report the subtitle, one line on what the cover shows, its weakest part, and the path of the preview. The parent shows subtitle and cover to the owner before the book ships.
+```
+
+### Revert
+
+Revert the pull request of plan `2026-12-22-dawnbook-book-covers`. The homepage returns to text cards and the main page's share card to the square illustration; no database or square art changes.
+
+## Square illustration and share cards
 
 Moved verbatim from `GEMINI.md` on 2026-11-15, when the always-loaded instruction files were compacted under the 150k-character limit. `GEMINI.md` keeps the binding summary of each rule and points here; each heading below names the `GEMINI.md` section the text belongs to. Read this file before the work its pointer in `GEMINI.md` names. In the moved text, "this section" and "this file" mean the `GEMINI.md` section named in the heading.
 
-## From section 27 (Book Covers and Share Cards (Added 2026-10-21))
+### From section 27 (Book Covers and Share Cards (Added 2026-10-21))
 
 - **Renderer:** `scripts/og/cards.ts` and `scripts/render-og-cards.ts`, run inside `bun run build` with satori and `@resvg/resvg-js` (pinned devDependencies, fonts from `@fontsource`), so CI needs no browser and the same inputs give the same bytes. The title size is the largest of 58 to 30 px at which every word fits the 466 px panel and the title wraps into at most 4 lines (widths measured with `opentype.js`, with a line break allowed after a hyphen as satori does): Syne is wide, and at weight 800 the word "Perkembangan" alone was 721 px at 58 px. Every `new Resvg(...)` MUST pass `font: { loadSystemFonts: false }`: the SVGs hold no text (satori outlines it), and the default system-font scan made each card about 90 ms slower. Measured 2026-10-21 on this laptop: 809 cards for 59 books in 46 s of a 53 s `bun run build` (107 s for the cards before the fix), 93 MB under `output/og/`.
 - **Gate:** `HEAVY_LOCAL=check-covers bun run check:covers [--book <slug>]`, also the first step of `bun run build`, so a book without a valid cover fails the build and therefore the deploy. Rule ids: `missing-cover`, `no-svg-root`, `bad-viewbox` (must be `0 0 630 630`), `too-large` (40 KB), `forbidden-element` (`text`, `tspan`, `textPath`, `style`, `script`, `foreignObject`, `image`, `a`, `iframe`, `video`, `audio`), `external-ref` (only `#id` references), `event-attr`, `emoji`, `render-error`, and `missing-glyph` (a title or author character the card fonts cannot draw; satori would drop it silently. Syne covers latin, latin-ext and greek; Epilogue, used for the book title above a chapter title and for the author, has no greek).
 - **Telegram caches link previews per URL.** A link shared before its card existed keeps the old preview; Telegram's `@WebpageBot` refreshes it when sent the URL (from Telegram's documentation, not tested here).
 - **Revert:** remove this section and Phase B step 9 in `MDBOOK_SYSTEM_RULES.md`; delete `scripts/og/`, `scripts/check-covers.ts`, `scripts/render-og-cards.ts`, their tests, the cover check and the render step in `scripts/build.ts`, the `ogImage`/`ogImageAlt` options, `shareCardUrl` and the missing-card check in `scripts/inject-gating.ts`, the `check:covers` and `og:preview` scripts and the five devDependencies (`satori`, `@resvg/resvg-js`, `@fontsource/syne`, `@fontsource/epilogue`, `opentype.js`) in `package.json`, and run `bun install` to update `bun.lock`; the `cover.svg` files can stay.
 
-## Moved from section 27 on 2026-12-18 (what it is, preview, workflow and the dispatch contract paragraph)
+### Moved from section 27 on 2026-12-18 (what it is, preview, workflow and the dispatch contract paragraph)
 
 Moved verbatim from `GEMINI.md` when it was cut to a summary per section; "this section" and "this file" mean that `GEMINI.md` section.
 

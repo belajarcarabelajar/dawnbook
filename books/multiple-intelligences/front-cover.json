@@ -1,0 +1,56 @@
+{
+  "type": "geometric",
+  "subtitle": "Banyak cara menjadi cerdas, beserta kritiknya",
+  "concept": "A quilt of nine equal tiles covers the whole page, and the title is sewn in as a band of its own between the first row and the other two. Each tile holds one bold shape: woven threads, blocks split into ever smaller groups, a cube, a dancer, split sound rings, two overlapping circles, a compass needle, a leaf and a star. The star is only a dashed outline on bare ground, like a patch not yet sewn on, because the ninth intelligence is still a candidate. The warm off-white ground lets several equally strong colours share the page, so no tile ranks first.",
+  "palette": [
+    "#f5ecdc",
+    "#1d1b26",
+    "#e2492f",
+    "#c23419",
+    "#2464c9",
+    "#f0a81c",
+    "#2f8f5b"
+  ],
+  "fonts": [
+    "dm-sans-800",
+    "dm-sans-600"
+  ],
+  "motifs": [
+    {
+      "what": "weaving workshop where loose threads become a pattern",
+      "chapter": "content/02_kecerdasan-linguistik.md"
+    },
+    {
+      "what": "information sorted into a logical hierarchy, as blocks that divide into smaller blocks",
+      "chapter": "content/03_kecerdasan-logis-matematis.md"
+    },
+    {
+      "what": "mental rotation of a three-dimensional object",
+      "chapter": "content/04_kecerdasan-spasial.md"
+    },
+    {
+      "what": "a dancer's movement, as a simple figure with swinging arms",
+      "chapter": "content/05_kecerdasan-kinestetik-jasmani.md"
+    },
+    {
+      "what": "sound, rhythm and pitch",
+      "chapter": "content/06_kecerdasan-musikal.md"
+    },
+    {
+      "what": "understanding between people, as two overlapping circles",
+      "chapter": "content/07_kecerdasan-interpersonal.md"
+    },
+    {
+      "what": "inner compass",
+      "chapter": "content/08_kecerdasan-intrapersonal.md"
+    },
+    {
+      "what": "plants sorted by a naturalist",
+      "chapter": "content/09_kecerdasan-naturalis.md"
+    },
+    {
+      "what": "starry night sky, the candidate ninth intelligence",
+      "chapter": "content/10_kecerdasan-eksistensial.md"
+    }
+  ]
+}

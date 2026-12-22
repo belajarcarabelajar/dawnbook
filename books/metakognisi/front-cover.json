@@ -1,0 +1,29 @@
+{
+  "type": "typographic",
+  "subtitle": "Sadar kapan kamu paham dan kapan cuma merasa paham",
+  "concept": "The cover is a page being read, on exercise-book blue: rows of plain bars stand for lines of text and blur more with every line, until the one-word title is sharp again, marked with a yellow-green highlighter, the line where the reader stops. A violet pencil stroke loops around the word and swings back up the margin to the first line, the moment of noticing that it did not sink in and starting over.",
+  "palette": [
+    "#b4c3e0",
+    "#1b2140",
+    "#d9ea3f",
+    "#5b2bd6"
+  ],
+  "fonts": [
+    "newsreader-800",
+    "newsreader-500"
+  ],
+  "motifs": [
+    {
+      "what": "Stopping in the middle of a text to ask whether it was understood",
+      "chapter": "content/01_pengantar-metakognisi-mengenal-konsep-belajar-cara-belajar.md"
+    },
+    {
+      "what": "The stroke that returns to the start: planning, monitoring and evaluating as a repeating cycle",
+      "chapter": "content/03_proses-metakognitif-inti-siklus-perencanaan-pemantauan-dan-evaluasi.md"
+    },
+    {
+      "what": "Marked words and lines read a second time",
+      "chapter": "content/08_aplikasi-metakognisi-lintas-bidang-contoh-dalam-matematika-sains-dan-b.md"
+    }
+  ]
+}

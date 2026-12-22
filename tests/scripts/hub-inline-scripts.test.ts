@@ -34,7 +34,7 @@ beforeAll(async () => {
   mkdirSync(SCRATCH, { recursive: true });
   outDir = mkdtempSync(join(SCRATCH, "run-"));
   // Both env values set, so the GA bootstrap and the Turnstile widget are rendered too.
-  await generateSitePages(ROOT, outDir, BOOKS as any, {
+  await generateSitePages(ROOT, outDir, BOOKS as any, { "test-book": { small: "/covers/test-book-320.webp", large: "/covers/test-book-640.webp" } }, {
     GA_MEASUREMENT_ID: "G-TEST123",
     TURNSTILE_SITE_KEY: "0x4TESTKEY",
   });

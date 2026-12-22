@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<filter id="soft" x="-200" y="300" width="1400" height="1400" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="5"/></filter>
+<linearGradient id="floor" x1="0" y1="486" x2="0" y2="1500" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#c9ffdc"/><stop offset="0.3" stop-color="#7df0a8"/><stop offset="1" stop-color="#5fdc90"/></linearGradient>
+<linearGradient id="leaf" x1="500" y1="0" x2="628" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#123c28"/><stop offset="1" stop-color="#2a8a5a"/></linearGradient>
+</defs>
+<rect width="1000" height="1500" fill="#0b100e"/>
+<path d="M614 486V78H898V486Z" fill="#1f6b45"/>
+<path d="M628 486H884L1060 960V1540H-60V1031Z" fill="url(#floor)" filter="url(#soft)"/>
+<rect x="628" y="92" width="256" height="396" fill="#e9fff1"/>
+<path d="M628 92L520 58V530L628 486Z" fill="url(#leaf)"/>
+<circle cx="543" cy="318" r="9" fill="#7df0a8"/>
+<text data-slot="title" data-font="anton-400" data-case="upper" x="886" y="636" font-size="92" fill="#0b100e" text-anchor="end">Psikologi</text>
+<text data-slot="title" data-font="anton-400" data-case="upper" x="903" y="768" font-size="128" fill="#0b100e" text-anchor="end">Bencana</text>
+<text data-slot="title" data-font="anton-400" data-case="upper" x="920" y="890" font-size="106" fill="#0b100e" text-anchor="end">dan Manajemen</text>
+<text data-slot="title" data-font="anton-400" data-case="upper" x="938" y="1306" font-size="412" fill="#0b100e" text-anchor="end">Panik</text>
+<text data-slot="subtitle" data-font="archivo-700" x="64" y="122" font-size="42" fill="#e9fff1">Tetap berpikir</text>
+<text data-slot="subtitle" data-font="archivo-700" x="64" y="174" font-size="42" fill="#e9fff1">jernih saat keadaan</text>
+<text data-slot="subtitle" data-font="archivo-700" x="64" y="226" font-size="42" fill="#e9fff1">darurat datang</text>
+<text data-slot="author" data-font="archivo-700" x="936" y="1432" font-size="42" fill="#0b100e" text-anchor="end">Iwan Kurniawan</text>
+</svg>

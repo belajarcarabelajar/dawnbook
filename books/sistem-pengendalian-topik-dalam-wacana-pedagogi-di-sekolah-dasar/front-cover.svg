@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<filter id="gr" x="0" y="0" width="1" height="1">
+<feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="4"/>
+<feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.9 0 0 0 -0.33"/>
+</filter>
+</defs>
+<rect x="0" y="0" width="1000" height="1500" fill="#0f6b6b" />
+<g transform="translate(60 905)">
+<path d="M12 0 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H40 L18 74 L22 58 H12 a12 12 0 0 1 -12 -12 V12 a12 12 0 0 1 12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(210 905)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(360 905)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(510 905)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(660 905)">
+<path d="M12 0 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H40 L18 74 L22 58 H12 a12 12 0 0 1 -12 -12 V12 a12 12 0 0 1 12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(810 905)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(60 989)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(210 989)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(360 989)">
+<path d="M12 0 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H40 L18 74 L22 58 H12 a12 12 0 0 1 -12 -12 V12 a12 12 0 0 1 12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(510 989)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(660 989)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(810 989)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(60 1073)">
+<path d="M12 0 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H40 L18 74 L22 58 H12 a12 12 0 0 1 -12 -12 V12 a12 12 0 0 1 12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(210 1073)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(360 1073)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(510 1073)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(660 1073)">
+<path d="M12 0 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H40 L18 74 L22 58 H12 a12 12 0 0 1 -12 -12 V12 a12 12 0 0 1 12 -12Z" fill="#ffb627" />
+</g>
+<g transform="translate(810 1073)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(60 1157)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(210 1157)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(360 1157)">
+<path d="M12 0 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H40 L18 74 L22 58 H12 a12 12 0 0 1 -12 -12 V12 a12 12 0 0 1 12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(510 1157)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(660 1157)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(810 1157)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(60 1241)">
+<path d="M12 0 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H40 L18 74 L22 58 H12 a12 12 0 0 1 -12 -12 V12 a12 12 0 0 1 12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(210 1241)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(360 1241)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(510 1241)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(660 1241)">
+<path d="M12 0 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H40 L18 74 L22 58 H12 a12 12 0 0 1 -12 -12 V12 a12 12 0 0 1 12 -12Z" fill="#d8f0e6" />
+</g>
+<g transform="translate(810 1241)">
+<path d="M0 12 a12 12 0 0 1 12 -12 H118 a12 12 0 0 1 12 12 V46 a12 12 0 0 1 -12 12 H108 L112 74 L88 58 H12 a12 12 0 0 1 -12 -12Z" fill="#d8f0e6" />
+</g>
+<text data-slot="title" data-font="archivo-800" x="60" y="190" font-size="148.0" fill="#ffffff">Sistem</text>
+<text data-slot="title" data-font="archivo-800" x="60" y="328" font-size="127.9" fill="#ffffff">Pengendalian</text>
+<text data-slot="title" data-font="archivo-800" x="60" y="466" font-size="148.0" fill="#ffffff">Topik</text>
+<text data-slot="title" data-font="archivo-600" x="62" y="570" font-size="76.0" fill="#ffb627">dalam Wacana Pedagogi</text>
+<text data-slot="title" data-font="archivo-600" x="62" y="654" font-size="76.0" fill="#ffb627">di Sekolah Dasar</text>
+<text data-slot="subtitle" data-font="archivo-600" x="62" y="760" font-size="42" fill="#d8f0e6">Siapa yang menentukan arah</text>
+<text data-slot="subtitle" data-font="archivo-600" x="62" y="812" font-size="42" fill="#d8f0e6">percakapan guru dan murid</text>
+<text data-slot="author" data-font="archivo-600" x="62" y="1440" font-size="42.0" fill="#ffffff">Kania Salsabila</text>
+</svg>

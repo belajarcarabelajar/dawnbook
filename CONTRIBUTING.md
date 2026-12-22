@@ -24,8 +24,9 @@ Thank you for your interest in contributing! This platform is an open-source hub
 
 1. **Copy Template**: Copy the `books/_template` directory to `books/<your-new-book-slug>`.
 2. **Configure**: Edit `book.toml` in your new directory to set the title and authors.
-3. **Write Content**: Replace the `SUMMARY.md` and placeholder content in `src/` with your actual book structure and content.
-4. **Open a PR**: Submit a PR to add the new book.
+3. **Write Content**: Replace the `SUMMARY.md` and placeholder content in `src/` with your actual book structure and content. The full checklist is Phase B in `MDBOOK_SYSTEM_RULES.md`.
+4. **Covers**: When the chapters are final, add a front cover and a share card illustration (`docs/rules/covers.md`).
+5. **Open a PR**: Submit a PR to add the new book.
 
 ## License and Originality
 

@@ -1,0 +1,30 @@
+{
+  "type": "geometric",
+  "subtitle": "Dari membuat rencana sampai memeriksa hasilnya",
+  "concept": "An orchestra seen from straight above, reduced to geometry. Four broad half rings, each in its own colour and cut into even seat blocks, fan out around one cream podium where the conductor raises the baton. Each ring holds one instrument, violins, cellos, trumpets, then kettledrums, so the four rings are four different jobs held together by the person in the middle. The title stands where the audience would sit, and its brackets echo the curve of the rings. Honey brown is the wooden concert stage.",
+  "palette": [
+    "#dc9f55",
+    "#143a46",
+    "#fbf0da",
+    "#b8402c",
+    "#5f8f8b"
+  ],
+  "fonts": [
+    "archivo-800",
+    "archivo-500"
+  ],
+  "motifs": [
+    {
+      "what": "orchestra players and their conductor",
+      "chapter": "content/01_pendahuluan-memahami-esensi-manajemen-dan-poac.md"
+    },
+    {
+      "what": "four functions that play as one",
+      "chapter": "content/10_siklus-manajemen-keterkaitan-antar-fungsi-poac.md"
+    },
+    {
+      "what": "the conductor's cue that sets four different groups playing together",
+      "chapter": "content/12_studi-kasus-penerapan-poac.md"
+    }
+  ]
+}

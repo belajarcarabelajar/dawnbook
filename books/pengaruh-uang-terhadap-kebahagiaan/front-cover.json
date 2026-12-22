@@ -1,0 +1,30 @@
+{
+  "type": "scene",
+  "subtitle": "Apa kata riset soal gaji, belanja, dan rasa cukup",
+  "concept": "A running track narrows towards the horizon under a violet evening sky. A lone runner has already passed one finish gate after another, each with its chalk line on the track, and the golden gate with the tape still hangs further on. The nearest gate carries the subtitle on its beam, and the title hangs in the sky above. Violet is the late hour of one more overtime shift, coral is the track, and gold belongs to the tape and to the word for money.",
+  "palette": [
+    "#5d46a8",
+    "#e9785a",
+    "#ffcf4d",
+    "#251a4d",
+    "#f4ecff"
+  ],
+  "fonts": [
+    "dm-serif-display-400",
+    "dm-sans-600"
+  ],
+  "motifs": [
+    {
+      "what": "finish line that moves back ten metres each time the runner gets close",
+      "chapter": "content/01_uang-dan-pertanyaan-tua-tentang-kebahagiaan.md"
+    },
+    {
+      "what": "the finish line of \"enough\" quietly shifted again",
+      "chapter": "content/05_paradoks-easterlin-negara-kaya-belum-tentu-bahagia.md"
+    },
+    {
+      "what": "satisfaction that keeps retreating like the finish line",
+      "chapter": "content/11_materialisme-harga-dari-mengejar-harta.md"
+    }
+  ]
+}

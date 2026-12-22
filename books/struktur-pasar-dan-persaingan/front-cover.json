@@ -1,0 +1,30 @@
+{
+  "type": "comic",
+  "subtitle": "Siapa yang menentukan harga barang yang kamu beli",
+  "concept": "Many sellers above, one seller below. The upper part is packed with identical market stalls, each with the same heap of chillies, the same red and white awning and a small empty speech bubble. Below lies an open sand yellow desert with a single well, its cheerful owner sitting on the rim under a red roof, and a queue with empty buckets bending away to the horizon. The title sits in one huge speech burst that covers the crowd and points to the owner, because he is the only one whose voice sets the price.",
+  "palette": [
+    "#d92a22",
+    "#ffe3a3",
+    "#1b1420",
+    "#2f8f5b",
+    "#ffffff"
+  ],
+  "fonts": [
+    "gabarito-900",
+    "archivo-700"
+  ],
+  "motifs": [
+    {
+      "what": "dozens of traders selling nearly the same chillies",
+      "chapter": "content/01_pengantar-dan-klasifikasi-struktur-pasar.md"
+    },
+    {
+      "what": "the only well in a desert town",
+      "chapter": "content/04_pasar-monopoli-kekuatan-tunggal.md"
+    },
+    {
+      "what": "one step to the next seller for the same goods",
+      "chapter": "content/02_pasar-persaingan-sempurna-standar-ideal-dunia-ekonomi.md"
+    }
+  ]
+}

@@ -7,6 +7,8 @@ import {
   CONTENT_SECURITY_POLICY,
 } from "../../functions/lib/security-headers.ts";
 import { premiumSlugs } from "../../functions/lib/premium.ts";
+import type { CoverManifest } from "../covers/images";
+import { renderBookGrid } from "./book-grid";
 
 export function escapeHtml(unsafe: string): string {
   return unsafe
@@ -60,6 +62,7 @@ export async function generateSitePages(
   rootDir: string,
   outputDir: string,
   builtBooks: BuiltBook[],
+  covers: CoverManifest,
   // Injectable for tests so the generator never reads mutated globals; the
   // build pipeline (scripts/build.ts) omits this and uses real process.env.
   buildEnv: Record<string, string | undefined> = process.env,
@@ -215,39 +218,7 @@ ${
         </select>
     </div>
 
-    <div class="book-masonry" style="opacity: 0; transition: opacity 0.5s ease-in-out;">
-      ${builtBooks
-        // Premium books stay reachable by direct link but are not listed on the hub.
-        .filter((b) => !premium.has(b.slug))
-        .map(
-          (b) => `
-        <a href="/books/${escapeHtml(b.slug)}/" class="book-card" data-slug="${escapeHtml(b.slug)}" data-created-at="${b.mtimeMs}" style="display: flex; flex-direction: column; padding: 20px; position: relative; transition: all 0.3s ease; height: 100%;">
-            <div style="flex: 1; display: flex; flex-direction: column;">
-                <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px;">
-                    <span style="font-size: 48px; line-height: 1; display: inline-block; min-height: 48px; min-width: 48px;">${escapeHtml(b.emoji)}</span>
-                    <div class="top-right-cluster">
-                        <span class="subject-label-wrapper" style="display: none;"><span class="subject-label-chip"></span></span>
-                        <span class="view-count-badge" style="display: none;">👁 0</span>
-                        <button class="pin-toggle-btn" data-pin="${escapeHtml(b.slug)}" title="Pin Book">📌</button>
-                    </div>
-                </div>
-                <h3 style="margin: 0 0 8px 0; font-size: 1.15rem; line-height: 1.4; color: var(--color-text); font-weight: 500;">${escapeHtml(b.title)}</h3>
-            </div>
-            <div style="margin-top: auto; padding-top: 16px; display: flex; justify-content: space-between; align-items: flex-end; color: var(--color-secondary);">
-                <div style="display: flex; flex-direction: column; gap: 6px;">
-                    <span style="font-size: 1rem; font-weight: 500; color: var(--color-text); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(150, 150, 150, 0.4);">${escapeHtml(b.author)}</span>
-                    <span style="font-size: 0.75rem; opacity: 0.85; color: var(--color-secondary); margin-top: 2px;">${b.formattedDate ? `${escapeHtml(b.formattedDate)} • ` : ""}${b.chapterCount} chapter</span>
-                </div>
-                <div style="display: flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 600; padding: 2px 6px; border: 1px solid var(--color-secondary); border-radius: 4px; opacity: 0.8; flex-shrink: 0;">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
-                    FREE
-                </div>
-            </div>
-        </a>
-      `,
-        )
-        .join("")}
-    </div>
+    ${renderBookGrid(builtBooks, covers)}
   `;
 
   const aboutContent = `
@@ -703,6 +674,10 @@ export async function buildHeaders(outputDir: string): Promise<void> {
 /books/*
   ! Content-Security-Policy
   Content-Security-Policy: ${BOOK_CONTENT_SECURITY_POLICY}
+
+/covers/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
 `;
 
     await writeFile(join(outputDir, "_headers"), headersContent.trim());

@@ -26,10 +26,26 @@ export interface CoverViolation {
 
 export const FORBIDDEN_ELEMENTS = ["script", "style", "foreignObject", "image", "text", "tspan", "textPath", "a", "iframe", "video", "audio"];
 
+export interface SvgLimits {
+  viewBox: string;
+  maxBytes: number;
+  /** What to do instead of a forbidden element. */
+  drawHint: string;
+}
+
 export function coverRules(svg: string): [rule: string, message: string][] {
+  return svgSafetyRules(svg, {
+    viewBox: VIEWBOX,
+    maxBytes: MAX_COVER_BYTES,
+    drawHint: "draw with shapes and paths only (the card adds all text)",
+  });
+}
+
+/** The safety rules shared by the square art and the front cover (check-front-covers.ts). */
+export function svgSafetyRules(svg: string, { viewBox: canvas, maxBytes, drawHint }: SvgLimits): [rule: string, message: string][] {
   const out: [string, string][] = [];
   const bytes = Buffer.byteLength(svg, "utf8");
-  if (bytes > MAX_COVER_BYTES) out.push(["too-large", `${bytes} bytes; keep the cover under ${MAX_COVER_BYTES} bytes`]);
+  if (bytes > maxBytes) out.push(["too-large", `${bytes} bytes; keep the cover under ${maxBytes} bytes`]);
 
   const root = svg.match(/<svg\b[^>]*>/);
   if (!root) {
@@ -37,13 +53,13 @@ export function coverRules(svg: string): [rule: string, message: string][] {
     return out;
   }
   const viewBox = root[0].match(/\bviewBox\s*=\s*["']([^"']*)["']/);
-  if (!viewBox || viewBox[1].trim().replace(/[\s,]+/g, " ") !== VIEWBOX) {
-    out.push(["bad-viewbox", `the root <svg> needs viewBox="${VIEWBOX}"`]);
+  if (!viewBox || viewBox[1].trim().replace(/[\s,]+/g, " ") !== canvas) {
+    out.push(["bad-viewbox", `the root <svg> needs viewBox="${canvas}"`]);
   }
 
   for (const name of FORBIDDEN_ELEMENTS) {
     if (new RegExp(`<${name}[\\s/>]`, "i").test(svg)) {
-      out.push(["forbidden-element", `<${name}> is not allowed; draw with shapes and paths only (the card adds all text)`]);
+      out.push(["forbidden-element", `<${name}> is not allowed; ${drawHint}`]);
     }
   }
   for (const m of svg.matchAll(/(?:xlink:)?href\s*=\s*["']([^"']*)["']/g)) {
@@ -93,7 +109,7 @@ export function checkCovers(root: string, opts: { book?: string } = {}): CoverVi
     }
     const file = path.join(root, "books", book, COVER_FILE);
     if (!fs.existsSync(file)) {
-      violations.push({ book, rule: "missing-cover", message: `no ${COVER_FILE}; write one by the cover contract in GEMINI.md section 27` });
+      violations.push({ book, rule: "missing-cover", message: `no ${COVER_FILE}; write one by the cover contract in docs/rules/covers.md` });
       continue;
     }
     for (const [rule, message] of coverRules(fs.readFileSync(file, "utf8"))) violations.push({ book, rule, message });

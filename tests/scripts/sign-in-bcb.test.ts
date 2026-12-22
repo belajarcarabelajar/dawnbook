@@ -19,7 +19,7 @@ let js = "";
 beforeAll(async () => {
   mkdirSync(SCRATCH, { recursive: true });
   outDir = mkdtempSync(join(SCRATCH, "run-"));
-  await generateSitePages(ROOT, outDir, [], {});
+  await generateSitePages(ROOT, outDir, [], {}, {});
   html = readFileSync(join(outDir, "sign-in.html"), "utf8");
   js = readFileSync(join(outDir, "hub-scripts/sign-in.js"), "utf8");
 });

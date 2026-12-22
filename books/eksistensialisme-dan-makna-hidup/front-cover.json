@@ -1,0 +1,26 @@
+{
+  "type": "texture",
+  "subtitle": "Mencari arah saat hari-hari terasa hampa",
+  "concept": "The whole cover is raw, unpainted canvas with a visible weave, and one broad ultramarine brush stroke enters from the left edge, loaded with paint, and runs dry on the right. It is the first mark on an empty picture that nobody else will paint. \"Makna Hidup\" stands inside the stroke in the colour of bare canvas, so meaning appears only where someone has painted; \"Eksistensialisme dan\" waits above in dark ink. Undyed linen leaves everything open, so the single blue carries the choice.",
+  "palette": [
+    "#e9dfc8",
+    "#2438a8",
+    "#26221c",
+    "#cdbf9f",
+    "#f3ebd8"
+  ],
+  "fonts": [
+    "cormorant-garamond-700",
+    "cormorant-garamond-600"
+  ],
+  "motifs": [
+    {
+      "what": "blank canvas that each person has to paint",
+      "chapter": "content/01_pengantar-eksistensialisme-menemukan-diri-di-dunia-yang-tak-bertuan.md"
+    },
+    {
+      "what": "a painter putting something on the canvas",
+      "chapter": "content/08_logoterapi-menemukan-makna-dalam-penderitaan.md"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "comic",
+  "subtitle": "Cara betah di tempat baru saat semuanya terasa asing",
+  "concept": "One full-page comic panel, cut at the waterline. A round orange fish has just been swept in by the current from the left, eyes wide, and hangs under choppy waves while a jellyfish and a spiky stranger stare at it from the edges. Halftone dots thicken with the depth. The title climbs with the crests, each line tilted a little differently, and the subtitle sits in a caption box. Deep sea blue is the salt water, orange makes the newcomer impossible to miss, thick ink outlines hold it together.",
+  "palette": [
+    "#0a8fa8",
+    "#ff8a3a",
+    "#e6f7f2",
+    "#0c1f28",
+    "#ffd84a",
+    "#0b5468"
+  ],
+  "fonts": [
+    "gabarito-900",
+    "gabarito-700"
+  ],
+  "motifs": [
+    {
+      "what": "freshwater fish swept into a salty, choppy sea",
+      "chapter": "content/01_pengantar-gegar-budaya.md"
+    },
+    {
+      "what": "strange sea creatures around it",
+      "chapter": "content/01_pengantar-gegar-budaya.md"
+    }
+  ]
+}

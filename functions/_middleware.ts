@@ -194,6 +194,9 @@ function badPathJson(): Response {
   );
 }
 
+/** A file from writeCoverImages(): public, and named after its content. */
+const COVER_FILE = /^\/covers\/[a-z0-9-]+\.webp$/;
+
 /**
  * Returns a 401 JSON error for API/fetch clients.
  */
@@ -275,6 +278,9 @@ const gatingMiddleware: PagesFunction<Env> = async (context) => {
 
   // Before every other rule: they would judge another file than the one served.
   if (hasDotSegment(pathname)) return applySecurityHeaders(badPathJson(), pathname);
+
+  // Browsers keep covers for a year, so they get no cookie and need no session.
+  if (COVER_FILE.test(pathname)) return applySecurityHeaders(await next(), pathname);
 
   // --- Locale detection and cookie logic ---
     const cookieHeader = request.headers.get("Cookie") ?? "";

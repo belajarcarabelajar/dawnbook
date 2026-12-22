@@ -1,0 +1,26 @@
+{
+  "type": "diagram",
+  "subtitle": "Memilih dengan tabel skor saat semua opsi menarik",
+  "concept": "The worked table of chapter 1 drawn as areas on squared exercise paper: two rows of coloured-in squares, each with a part 5 squares wide and a part 3 squares wide (the weights), 4 and 2 squares high in the first row, 3 and 5 squares high in the second (the scores). The first row fills 26 squares in loose pencil hatching, the second 30 squares in solid vermilion marker, so the winner is visible without a single digit. The empty corners of the table hold the English term and the subtitle, and vermilion marks only the winner.",
+  "palette": [
+    "#f1f4f6",
+    "#18202e",
+    "#e8432d",
+    "#7d8a99",
+    "#d6dee5"
+  ],
+  "fonts": [
+    "archivo-900",
+    "archivo-600"
+  ],
+  "motifs": [
+    {
+      "what": "two options scored on two criteria with weights 5 and 3, totals 26 and 30",
+      "chapter": "content/01_matriks-keputusan-decision-matrix.md"
+    },
+    {
+      "what": "score multiplied by weight, shown as an area",
+      "chapter": "content/08_langkah-5-perhitungan-skor-berbobot.md"
+    }
+  ]
+}

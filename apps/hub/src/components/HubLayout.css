@@ -247,40 +247,128 @@ h1, h2, h3, .logo {
 .btn-primary:active {
 }
 
-/* Book Grid (Dynamic Responsive Layout) */
+/* Book cover grid */
 .book-masonry {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: var(--spacing-lg);
+  grid-template-columns: repeat(auto-fill, minmax(clamp(138px, max(min(42vw, 154px), 11vw), 190px), 1fr));
+  gap: 28px clamp(12px, 2vw, 28px);
+  align-items: start;
+}
+
+.book-masonry [hidden] {
+  display: none;
 }
 
 .book-card {
-  box-sizing: border-box;
-  background-color: var(--color-surface);
-  padding: var(--spacing-lg);
-  border-radius: var(--spacing-md);
-  text-decoration: none;
-  color: var(--color-text);
-  border: 1px solid var(--color-secondary);
+  position: relative;
+  min-width: 0;
+}
+
+.book-link {
+  display: block;
+  border-radius: 4px;
+}
+
+.book-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: 4px;
+  /* Keeps the edge of a white cover on white and a black cover on black. */
+  outline: 1px solid color-mix(in srgb, var(--color-text) 18%, transparent);
+  outline-offset: -1px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.28);
+}
+
+.book-caption {
+  display: grid;
+  gap: 3px;
+  padding-top: 8px;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: var(--color-text-muted);
+}
+
+.book-caption-top {
   display: flex;
-  flex-direction: column;
-  height: 100%;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin: 4px 0 2px;
+}
+
+.book-author {
+  min-width: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: rgba(150, 150, 150, 0.4);
+}
+
+.book-counts,
+.view-count-badge {
+  display: inline-flex;
+  align-items: center;
+}
+
+.book-counts {
+  gap: 10px;
+}
+
+.view-count-badge {
+  gap: 4px;
+}
+
+.pin-toggle-btn {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  /* Takes the height of one author line, so the 44px box does not spread the caption. */
+  margin: -10px -12px -10px 0;
+  padding: 0;
+  background: none;
+  border: none;
+  color: var(--color-text);
+  opacity: 0.6;
+  cursor: pointer;
+}
+
+.pin-toggle-btn:hover,
+.is-pinned .pin-toggle-btn {
   opacity: 1;
 }
 
-.book-card:hover {
-  box-shadow: 0 15px 30px rgba(0,0,0,0.4);
-  border-color: var(--color-primary);
+.is-pinned .pin-toggle-btn svg {
+  fill: currentColor;
 }
 
-.book-card h3 {
-  color: var(--color-primary);
-  margin-bottom: var(--spacing-sm);
-  font-size: 1.5rem;
+.subject-label-chip {
+  justify-self: start;
+  margin: -4px 0;
+  padding: 4px 0;
+  background: none;
+  border: none;
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  color: var(--color-text);
+  cursor: pointer;
 }
 
-.book-card p {
-  color: var(--color-text-muted);
+.book-link:focus-visible,
+.pin-toggle-btn:focus-visible,
+.subject-label-chip:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
+}
+
+/* Inside the button, whose 44px box reaches into the next column. */
+.pin-toggle-btn:focus-visible {
+  outline-offset: -4px;
 }
 
 .content-panel {
@@ -375,57 +463,14 @@ h1, h2, h3, .logo {
   }
 }
 
-/* Card Badge/Label Controls - Right Aligned */
-.top-right-cluster {
-  display: flex;
-  align-items: center;
-  gap: var(--spacing-xs, 8px);
-  position: relative;
-  z-index: 10;
-  margin-left: auto;
-  justify-content: flex-end;
-}
-
-.subject-label-wrapper {
-  max-width: 150px;
-  text-align: right;
-  vertical-align: middle;
-  display: inline-block;
-  line-height: 1.6;
-}
-
-.subject-label-chip {
-  font-size: 0.75rem;
-  background-color: var(--color-primary);
-  color: var(--color-background);
-  padding: 3px 6px;
-  border-radius: 4px;
-  font-weight: 700;
-  white-space: normal;
-  word-break: break-word;
-  display: inline;
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
-}
-
-.view-count-badge {
-  font-size: 0.75rem;
-  background-color: var(--color-surface);
-  padding: 2px 6px;
-  border-radius: 4px;
-  color: var(--color-text-muted);
-  display: inline-block;
-}
-
-.pin-toggle-btn {
-  background: none;
-  border: none;
-  font-size: 20px;
-  cursor: pointer;
-  padding: 0;
-  filter: grayscale(1);
-  opacity: 0.3;
-  transition: all 0.2s;
+/* Text for screen readers only */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 /* Contributors Section on Contribute Page */

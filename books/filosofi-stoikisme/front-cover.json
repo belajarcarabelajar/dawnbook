@@ -1,0 +1,25 @@
+{
+  "type": "texture",
+  "subtitle": "Tetap tenang saat keadaan di luar kendalimu",
+  "concept": "A close view of woven cloth fills the whole cover, dyed imperial purple from the top and fading in bands into plain raw wool at the foot: the emperor's robe seen for what it is, sheep's wool and dye. The edge of the dye is also a sea, rough on the left and calm on the right, and a small golden merchant ship, woven into the cloth, tilts down the last wave. The title is set in calm roman capitals across the purple, and the author name rests on the undyed wool.",
+  "palette": [
+    "#5a2070",
+    "#7f3f91",
+    "#efe3cb",
+    "#e0ad5c",
+    "#2a0f36"
+  ],
+  "fonts": [
+    "marcellus-400"
+  ],
+  "motifs": [
+    {
+      "what": "Purple cloth, a waterline and a lost cargo: the merchant whose ship went down",
+      "chapter": "content/02_sejarah-dan-evolusi-stoikisme-dari-teras-athena-ke-istana-romawi.md"
+    },
+    {
+      "what": "The emperor's purple robe as sheep's wool dipped in shellfish dye",
+      "chapter": "content/07_memahami-pathe-ketika-emosi-menjadi-penyakit-jiwa.md"
+    }
+  ]
+}

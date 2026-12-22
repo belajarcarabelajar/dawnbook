@@ -1,0 +1,29 @@
+{
+  "type": "diagram",
+  "subtitle": "Kenapa sayap bisa mengangkat pesawat ratusan ton",
+  "concept": "One wing cross-section in signal red fills the width of the cover, nose slightly up, with the word \"Airfoil\" set in white inside it, so the last word of the title is the test piece. Twelve navy smoke lines from a wind tunnel run edge to edge on white, computed from the real flow around this shape: they crowd together and thin out over the curved top and bend downward behind the tail. The rest of the title sits in the calm pale blue air above. No aircraft and no labels.",
+  "palette": [
+    "#cdeaf7",
+    "#12355b",
+    "#e0402b",
+    "#ffffff"
+  ],
+  "fonts": [
+    "ibm-plex-sans-condensed-700",
+    "ibm-plex-sans-condensed-500"
+  ],
+  "motifs": [
+    {
+      "what": "cambered wing section with a rounded nose and a sharp tail",
+      "chapter": "content/02_nomenklatur-dan-geometri-airfoil.md"
+    },
+    {
+      "what": "streamlines bending over the top and down behind the wing",
+      "chapter": "content/01_pengantar-aerodinamika-pesawat-terbang.md"
+    },
+    {
+      "what": "smoke lines in a wind tunnel",
+      "chapter": "content/12_metode-pengujian-dan-simulasi-cfd.md"
+    }
+  ]
+}

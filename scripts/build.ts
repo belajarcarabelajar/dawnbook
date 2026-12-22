@@ -7,10 +7,12 @@ import { writeBuiltStats } from "./builder/stats-aggregator";
 import { generateSitePages, copyAssets, buildHeaders } from "./builder/template-engine";
 import { runHeadingGate } from "./heading-gate";
 import { checkCovers, COVER_FILE } from "./check-covers";
+import { checkFrontCovers, violationFile } from "./check-front-covers";
 import { runVoiceGate } from "./check-voice";
 import { runStructureGate } from "./check-book-structure";
 import { checkIndexingOutput } from "./check-indexing-output";
 import { renderOgCards } from "./render-og-cards";
+import { writeCoverImages } from "./covers/images";
 import { normalizeTocLinks } from "./builder/normalize-toc-links";
 import { syncPremiumBooksForRepo } from "./premium-sync";
 import { PREMIUM_MEDIA_DIR, stagePremiumMedia } from "./premium/move-media";
@@ -33,11 +35,14 @@ async function build() {
     process.exit(1);
   }
 
-  // Fails before the slow mdBook builds: every book needs a cover (GEMINI.md section 27).
+  // Fails before the slow mdBook builds: every book needs its covers (GEMINI.md section 27).
   console.log("Checking book covers...");
-  const coverViolations = checkCovers(rootDir);
-  if (coverViolations.length > 0) {
-    for (const v of coverViolations) console.error(`books/${v.book}/${COVER_FILE} [${v.rule}] ${v.message}`);
+  const coverProblems = [
+    ...checkCovers(rootDir).map((v) => ({ ...v, file: `books/${v.book}/${COVER_FILE}` })),
+    ...checkFrontCovers(rootDir).map((v) => ({ ...v, file: violationFile(v) })),
+  ];
+  if (coverProblems.length > 0) {
+    for (const p of coverProblems) console.error(`${p.file} [${p.rule}] ${p.message}`);
     process.exit(1);
   }
 
@@ -75,9 +80,14 @@ async function build() {
     `  → ${builtStats.totalChapters} chapters, ${builtStats.contributors.total} contributors`,
   );
 
+  console.log("Writing cover images...");
+  const premium = new Set(premiumSlugs());
+  const listedSlugs = builtBooks.map((b) => b.slug).filter((slug) => !premium.has(slug));
+  const covers = await writeCoverImages(rootDir, outputDir, listedSlugs);
+
   console.log("Generating premium hub site...");
 
-  await generateSitePages(rootDir, outputDir, builtBooks);
+  await generateSitePages(rootDir, outputDir, builtBooks, covers);
 
   await copyAssets(rootDir, outputDir);
 

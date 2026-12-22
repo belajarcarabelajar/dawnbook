@@ -1,0 +1,29 @@
+{
+  "type": "texture",
+  "subtitle": "Ketika kamu larut dalam kegiatan sampai lupa waktu",
+  "concept": "The top quarter is a scatter of short, crossed strokes pointing every way. Towards the left edge they line up, join into long parallel lines and turn round one wide bend into a broad current that leaves the cover on the right. The large italic title stands in the calm inside the bend, with the subtitle and author below it. Bright turquoise with dark teal lines is the strong but quiet river of the first chapter. One coral stroke lies lost in the scatter and one coral line runs with the current, the same person before and during flow.",
+  "palette": [
+    "#4fd6c8",
+    "#063c42",
+    "#eafaf5",
+    "#ff7f5c"
+  ],
+  "fonts": [
+    "fraunces-900i",
+    "fraunces-600"
+  ],
+  "motifs": [
+    {
+      "what": "strong but calm river following the ground",
+      "chapter": "content/01_pengantar-state-of-flow.md"
+    },
+    {
+      "what": "broken lines as notifications and interruptions",
+      "chapter": "content/08_penghambat-utama-kondisi-flow.md"
+    },
+    {
+      "what": "narrow channel between challenge and skill",
+      "chapter": "content/06_model-tantangan-vs-keterampilan.md"
+    }
+  ]
+}

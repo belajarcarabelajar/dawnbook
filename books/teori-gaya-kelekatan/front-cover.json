@@ -1,0 +1,31 @@
+{
+  "type": "scene",
+  "subtitle": "Jejak masa kecil dalam caramu mencintai",
+  "concept": "A playground lawn seen straight from above in low late-afternoon light, so the long shadows show what the view from above hides: a child cheering at the top of a tall slide, and a caregiver sitting calmly on a checked blanket at the lower left. One big loop of small footprints leaves the blanket, climbs to the ladder, continues from the end of the slide and returns to the blanket. The title lies on the open grass inside the loop. Sage green warming to gold with a tomato-red slide feels safe rather than romantic, since the book starts with a child who dares to climb because someone stays.",
+  "palette": [
+    "#b4c66c",
+    "#e6cb68",
+    "#1e3f34",
+    "#e0533d",
+    "#fff4dc",
+    "#6f8c40"
+  ],
+  "fonts": [
+    "gabarito-800",
+    "gabarito-600"
+  ],
+  "motifs": [
+    {
+      "what": "child as explorer climbing the tall slide",
+      "chapter": "content/01_pengantar-teori-kelekatan.md"
+    },
+    {
+      "what": "caregiver on the blanket as the safe base",
+      "chapter": "content/01_pengantar-teori-kelekatan.md"
+    },
+    {
+      "what": "going out and coming back to a dependable camp",
+      "chapter": "content/02_sejarah-dan-tokoh-kunci.md"
+    }
+  ]
+}

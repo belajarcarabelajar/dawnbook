@@ -1,0 +1,31 @@
+{
+  "type": "handwritten",
+  "subtitle": "Merawat hal baik yang sudah ada dalam dirimu",
+  "concept": "A garden painted with a loose brush: one tall, slightly crooked red flower is being watered from a dented can that enters from the right edge, while two pulled weeds lie limp with bare roots on the dark soil at the lower left. The brush-lettered title fills the open space above and the flower head leans into the gap after its last word. The brushed petal-pink ground stays warm without the usual smiley yellow; deep leaf green carries the letters, stem and soil.",
+  "palette": [
+    "#f7a9c4",
+    "#1f4a34",
+    "#fff6e9",
+    "#e2492f",
+    "#5f9e57",
+    "#a7b35a"
+  ],
+  "fonts": [
+    "caveat-brush-400",
+    "shantell-sans-600"
+  ],
+  "motifs": [
+    {
+      "what": "garden with pulled weeds and planted flowers",
+      "chapter": "content/01_pengantar-psikologi-positif-memahami-sisi-terang-manusia.md"
+    },
+    {
+      "what": "watering the flower",
+      "chapter": "content/01_pengantar-psikologi-positif-memahami-sisi-terang-manusia.md"
+    },
+    {
+      "what": "stem and branches as character strengths",
+      "chapter": "content/04_kekuatan-karakter-dan-kebajikan-via-strengths.md"
+    }
+  ]
+}

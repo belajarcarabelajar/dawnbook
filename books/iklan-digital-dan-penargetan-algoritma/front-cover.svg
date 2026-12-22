@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<clipPath id="s"><rect x="782" y="1114" width="152" height="318" rx="22"/></clipPath>
+</defs>
+<rect width="1000" height="1500" fill="#9a12c4"/>
+<path d="M0 250H117.1L800.3 1100H782Z" fill="#aed91a"/>
+<path d="M0 0H117.1V250H0Z" fill="#d3ff3f"/>
+<path d="M147.1 250H264.3L822.6 1100H804.3Z" fill="#dcc6ea"/>
+<path d="M147.1 0H264.3V250H147.1Z" fill="#ffffff"/>
+<path d="M294.3 250H411.4L844.9 1100H826.6Z" fill="#ee8f0c"/>
+<path d="M294.3 0H411.4V250H294.3Z" fill="#ffb02e"/>
+<path d="M441.4 250H558.6L867.1 1100H848.9Z" fill="#aed91a"/>
+<path d="M441.4 0H558.6V250H441.4Z" fill="#d3ff3f"/>
+<path d="M588.6 250H705.7L889.4 1100H871.1Z" fill="#dcc6ea"/>
+<path d="M588.6 0H705.7V250H588.6Z" fill="#ffffff"/>
+<path d="M735.7 250H852.9L911.7 1100H893.4Z" fill="#ee8f0c"/>
+<path d="M735.7 0H852.9V250H735.7Z" fill="#ffb02e"/>
+<path d="M882.9 250H1000L934 1100H915.7Z" fill="#aed91a"/>
+<path d="M882.9 0H1000V250H882.9Z" fill="#d3ff3f"/>
+<rect x="764" y="1096" width="188" height="354" rx="40" fill="#2b0438"/>
+<g clip-path="url(#s)">
+<rect x="782" y="1100" width="22.2" height="340" fill="#d3ff3f"/>
+<rect x="803.7" y="1100" width="22.2" height="340" fill="#ffffff"/>
+<rect x="825.4" y="1100" width="22.2" height="340" fill="#ffb02e"/>
+<rect x="847.1" y="1100" width="22.2" height="340" fill="#d3ff3f"/>
+<rect x="868.9" y="1100" width="22.2" height="340" fill="#ffffff"/>
+<rect x="890.6" y="1100" width="22.2" height="340" fill="#ffb02e"/>
+<rect x="912.3" y="1100" width="22.2" height="340" fill="#d3ff3f"/>
+</g>
+<rect x="830" y="1128" width="56" height="17" rx="8.5" fill="#2b0438"/>
+<text data-slot="title" data-font="bricolage-grotesque-800" x="55" y="768" font-size="128" fill="#ffffff">Iklan</text>
+<text data-slot="title" data-font="bricolage-grotesque-800" x="55" y="888" font-size="128" fill="#ffffff">Digital</text>
+<text data-slot="title" data-font="bricolage-grotesque-800" x="58" y="960" font-size="62" fill="#d3ff3f">dan</text>
+<text data-slot="title" data-font="bricolage-grotesque-800" x="55" y="1062" font-size="105" fill="#ffffff">Penargetan</text>
+<text data-slot="title" data-font="bricolage-grotesque-800" x="55" y="1180" font-size="128" fill="#ffffff">Algoritma</text>
+<text data-slot="subtitle" data-font="bricolage-grotesque-600" x="60" y="1266" font-size="40" fill="#ffffff">Kenapa barang yang kamu cari</text>
+<text data-slot="subtitle" data-font="bricolage-grotesque-600" x="60" y="1316" font-size="40" fill="#ffffff">terus muncul di layarmu</text>
+<text data-slot="author" data-font="bricolage-grotesque-600" x="60" y="1434" font-size="40" fill="#d3ff3f">Iwan Kurniawan</text>
+</svg>

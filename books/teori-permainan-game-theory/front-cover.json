@@ -1,0 +1,26 @@
+{
+  "type": "typographic",
+  "subtitle": "Mengapa pilihan terbaikmu bergantung pada pilihan orang lain",
+  "concept": "The cover is a payoff table with no numbers: a wide lime column is one player's choice, a wide sky-blue row is the other's, and in the off-white cell where they cross stand the two players as pawns, lime and blue, whose dark overlap is the outcome neither could pick alone. The title is set in heavy monospaced type, one line under another over the pink ground and the lime column; the pink is playful and keeps it from looking like an economics textbook.",
+  "palette": [
+    "#ff8ac2",
+    "#1b1230",
+    "#c9f24b",
+    "#8fd3ff",
+    "#fffdf5"
+  ],
+  "fonts": [
+    "ibm-plex-mono-700",
+    "ibm-plex-mono-500"
+  ],
+  "motifs": [
+    {
+      "what": "A table whose rows belong to one player and columns to the other",
+      "chapter": "content/03_representasi-permainan-matriks-dan-pohon.md"
+    },
+    {
+      "what": "A two by two table in which the outcome depends on both choices",
+      "chapter": "content/06_dilema-tahanan.md"
+    }
+  ]
+}

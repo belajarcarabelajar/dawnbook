@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<clipPath id="a">
+<path d="M557 572 V548 C557 520 577 512 591 488 C619 440 633 392 639 340 A84 84 0 1 1 711 340 C717 392 731 440 759 488 C773 512 793 520 793 548 V572Z"/>
+</clipPath>
+</defs>
+<rect width="1000" height="1500" fill="#ff8ac2"/>
+<rect x="530" y="0" width="410" height="1500" fill="#c9f24b"/>
+<rect x="0" y="130" width="1000" height="490" fill="#8fd3ff"/>
+<rect x="530" y="130" width="410" height="490" fill="#fffdf5"/>
+<path d="M557 572 V548 C557 520 577 512 591 488 C619 440 633 392 639 340 A84 84 0 1 1 711 340 C717 392 731 440 759 488 C773 512 793 520 793 548 V572Z" fill="#c9f24b"/>
+<path d="M677 572 V548 C677 520 697 512 711 488 C739 440 753 392 759 340 A84 84 0 1 1 831 340 C837 392 851 440 879 488 C893 512 913 520 913 548 V572Z" fill="#8fd3ff"/>
+<path d="M677 572 V548 C677 520 697 512 711 488 C739 440 753 392 759 340 A84 84 0 1 1 831 340 C837 392 851 440 879 488 C893 512 913 520 913 548 V572Z" fill="#1b1230" clip-path="url(#a)"/>
+<path d="M557 572 V548 C557 520 577 512 591 488 C619 440 633 392 639 340 A84 84 0 1 1 711 340 C717 392 731 440 759 488 C773 512 793 520 793 548 V572Z" fill="none" stroke="#1b1230" stroke-width="10" stroke-linejoin="round"/>
+<path d="M677 572 V548 C677 520 697 512 711 488 C739 440 753 392 759 340 A84 84 0 1 1 831 340 C837 392 851 440 879 488 C893 512 913 520 913 548 V572Z" fill="none" stroke="#1b1230" stroke-width="10" stroke-linejoin="round"/>
+<text data-slot="title" data-font="ibm-plex-mono-700" x="58" y="900" font-size="294" fill="#1b1230">Teori</text>
+<text data-slot="title" data-font="ibm-plex-mono-700" x="56" y="1070" font-size="163" fill="#1b1230">Permainan</text>
+<text data-slot="title" data-font="ibm-plex-mono-700" x="46" y="1206" font-size="115" fill="#1b1230">(Game Theory)</text>
+<text data-slot="subtitle" data-font="ibm-plex-mono-500" x="64" y="300" font-size="40" fill="#1b1230">Mengapa pilihan</text>
+<text data-slot="subtitle" data-font="ibm-plex-mono-500" x="64" y="358" font-size="40" fill="#1b1230">terbaikmu</text>
+<text data-slot="subtitle" data-font="ibm-plex-mono-500" x="64" y="416" font-size="40" fill="#1b1230">bergantung pada</text>
+<text data-slot="subtitle" data-font="ibm-plex-mono-500" x="64" y="474" font-size="40" fill="#1b1230">pilihan orang lain</text>
+<text data-slot="author" data-font="ibm-plex-mono-500" x="66" y="1428" font-size="40" fill="#1b1230">Iwan Kurniawan</text>
+</svg>

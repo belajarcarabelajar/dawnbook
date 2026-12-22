@@ -1,0 +1,26 @@
+{
+  "type": "object-metaphor",
+  "subtitle": "Niat kuat sering kalah, jadi atur pemicunya",
+  "concept": "A mown campus lawn seen from above. A paved walk makes a neat right angle along two edges, and a bare dirt track worn by feet cuts diagonally across the grass, ignoring it. A small fence stands across the old line, and the footprints simply swing around it and carry on. The title sits on the grass in the large corner above the track. Lawn green covers almost everything so the brown scar shows at once, with pale paving for the route people were supposed to take.",
+  "palette": [
+    "#2a6c34",
+    "#a8733f",
+    "#fff3d6",
+    "#d9d2c0",
+    "#1d4a26"
+  ],
+  "fonts": [
+    "young-serif-400",
+    "dm-sans-600"
+  ],
+  "motifs": [
+    {
+      "what": "dirt track worn across the campus grass",
+      "chapter": "content/06_kebiasaan-lama-tidak-bisa-dihapus.md"
+    },
+    {
+      "what": "small fence that does not erase the track",
+      "chapter": "content/06_kebiasaan-lama-tidak-bisa-dihapus.md"
+    }
+  ]
+}

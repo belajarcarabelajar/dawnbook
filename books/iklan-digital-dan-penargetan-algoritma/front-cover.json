@@ -1,0 +1,30 @@
+{
+  "type": "geometric",
+  "subtitle": "Kenapa barang yang kamu cari terus muncul di layarmu",
+  "concept": "Seven broad stripes in lime, white and amber fill the full width at the top, loud like a megaphone in a stadium, then bend at one hard angle and squeeze together until all of them land on a single small phone near the bottom. That phone is the one screen the message was meant for, and the whole pattern shows up on it again. The title steps down the open purple area left of the narrowing stripes. Electric purple and lime are colours of light from a screen.",
+  "palette": [
+    "#9a12c4",
+    "#d3ff3f",
+    "#ffffff",
+    "#ffb02e",
+    "#2b0438"
+  ],
+  "fonts": [
+    "bricolage-grotesque-800",
+    "bricolage-grotesque-600"
+  ],
+  "motifs": [
+    {
+      "what": "wide message shouted at a whole stadium",
+      "chapter": "content/02_evolusi-dari-penyiaran-massal-ke-personalisasi.md"
+    },
+    {
+      "what": "narrowing from a huge crowd to a few people",
+      "chapter": "content/08_mikro-penargetan-di-platform-media-sosial.md"
+    },
+    {
+      "what": "the ad arriving on one screen",
+      "chapter": "content/04_mekanisme-algoritma-penargetan.md"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "type": "geometric",
+  "subtitle": "Agar kabar bahaya sampai selagi masih sempat menghindar",
+  "concept": "Four broad arcs travel from a red circle in the lower left corner, each one wider than the last, and the outermost just touches the wall of a white village house that stands alone on a block of land. Each arc is one pillar of the system, coloured from red near the danger to pale yellow at the house, whose door is lit in the same yellow, so the message is seen arriving. The large title sits flush left in the dark field above. Deep navy stands for the sea where the sensors work, and the arcs use the yellow-to-red range of warning levels.",
+  "palette": [
+    "#0b2342",
+    "#1d4d7c",
+    "#ffe48a",
+    "#ff8f2a",
+    "#ef3e36",
+    "#f3f6f8"
+  ],
+  "fonts": [
+    "ibm-plex-sans-condensed-700",
+    "ibm-plex-sans-condensed-500"
+  ],
+  "motifs": [
+    {
+      "what": "four linked parts from sensor to resident",
+      "chapter": "content/05_empat-pilar-utama-early-warning-system.md"
+    },
+    {
+      "what": "signal starting at sea with buoys and sensors",
+      "chapter": "content/06_teknologi-pemantauan-dan-sensor-kebencanaan.md"
+    },
+    {
+      "what": "last person in the village who receives the message",
+      "chapter": "content/01_pengantar-sistem-peringatan-dini.md"
+    },
+    {
+      "what": "graded warning levels",
+      "chapter": "content/09_sistem-peringatan-dini-gunung-api-dan-kekeringan.md"
+    }
+  ]
+}

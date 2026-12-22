@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<filter id="chalk" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="1500">
+<feTurbulence type="fractalNoise" baseFrequency="0.12" numOctaves="3" seed="8" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="8" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+<radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="800" cy="250" r="620"><stop offset="0" stop-color="#f0b93a" stop-opacity="0.55"/><stop offset="1" stop-color="#f0b93a" stop-opacity="0"/></radialGradient>
+<radialGradient id="warm" gradientUnits="userSpaceOnUse" cx="800" cy="260" r="620"><stop offset="0" stop-color="#f0b93a" stop-opacity="0.42"/><stop offset="1" stop-color="#f0b93a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1000" height="1500" fill="#232a5c"/>
+<rect width="1000" height="1500" fill="url(#glow)"/>
+<g filter="url(#chalk)">
+<g transform="translate(205 190) rotate(-6) scale(1.4)">
+<path d="M-136 130 V-70 H-122 L-112 -92 H-64 L-54 -70 H86 V130Z" fill="#232a5c" stroke="#8f9ae0" stroke-width="7" stroke-linejoin="round"/>
+<path d="M-110 130 V-34 H-34 L-24 -56 H24 L34 -34 H112 V130Z" fill="#232a5c" stroke="#8f9ae0" stroke-width="7" stroke-linejoin="round"/>
+<path d="M-84 130 V2 H54 L64 -20 H112 L122 2 H138 V130Z" fill="#232a5c" stroke="#8f9ae0" stroke-width="7" stroke-linejoin="round"/>
+</g>
+<g transform="translate(545 185) rotate(0) scale(1.2)">
+<circle cx="0" cy="0" r="92" fill="#232a5c" stroke="#8f9ae0" stroke-width="8"/>
+<path d="M0 0 V-58 M0 0 L-36 -21" fill="none" stroke="#fbf3dd" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 -78 V-74 M78 0 H74 M0 78 V74 M-78 0 H-74" fill="none" stroke="#8f9ae0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="rotate(-3 500 740)">
+<rect x="86" y="328" width="860" height="890" fill="#171b3d" opacity="0.55"/>
+<rect x="70" y="308" width="860" height="890" fill="#fbf3dd"/>
+<rect x="70" y="308" width="860" height="890" fill="url(#warm)"/>
+<path d="M126 706 H874 M126 796 H874 M126 886 H874 M126 976 H874 M126 1066 H874 M126 1156 H874" fill="none" stroke="#d3cbd0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g filter="url(#chalk)">
+<path d="M1040 400 L985 130 L880 60" fill="none" stroke="#f0b93a" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M900 10 L700 150 C720 230 790 280 850 270 L950 80Z" fill="#f0b93a"/>
+<path d="M700 150 C720 230 790 280 850 270 C840 200 780 150 700 150Z" fill="#fff0b8"/>
+<circle cx="985" cy="130" r="20" fill="#f0b93a"/>
+<g transform="translate(172 1450) rotate(0) scale(1.15)">
+<path d="M-130 30 C-110 46 -80 55 -56 55 H56 C80 55 110 46 130 30Z" fill="#232a5c" stroke="#8f9ae0" stroke-width="7" stroke-linejoin="round"/>
+<path d="M-122 1 C-102 17 -72 26 -48 26 H64 C88 26 118 17 138 1Z" fill="#232a5c" stroke="#8f9ae0" stroke-width="7" stroke-linejoin="round"/>
+<path d="M-136 -28 C-116 -12 -86 -3 -62 -3 H50 C74 -3 104 -12 124 -28Z" fill="#232a5c" stroke="#8f9ae0" stroke-width="7" stroke-linejoin="round"/>
+<path d="M-125 -57 C-105 -41 -75 -32 -51 -32 H61 C85 -32 115 -41 135 -57Z" fill="#232a5c" stroke="#8f9ae0" stroke-width="7" stroke-linejoin="round"/>
+<path d="M-140 -86 C-120 -70 -90 -61 -66 -61 H46 C70 -61 100 -70 120 -86Z" fill="#232a5c" stroke="#8f9ae0" stroke-width="7" stroke-linejoin="round"/>
+<path d="M-127 -115 C-107 -99 -77 -90 -53 -90 H59 C83 -90 113 -99 133 -115Z" fill="#232a5c" stroke="#8f9ae0" stroke-width="7" stroke-linejoin="round"/>
+<path d="M-137 -144 C-117 -128 -87 -119 -63 -119 H49 C73 -119 103 -128 123 -144Z" fill="#232a5c" stroke="#8f9ae0" stroke-width="7" stroke-linejoin="round"/>
+<path d="M-122 -173 C-102 -157 -72 -148 -48 -148 H64 C88 -148 118 -157 138 -173Z" fill="#232a5c" stroke="#8f9ae0" stroke-width="7" stroke-linejoin="round"/>
+<path d="M-130 -202 C-110 -186 -80 -177 -56 -177 H56 C80 -177 110 -186 130 -202Z" fill="#232a5c" stroke="#8f9ae0" stroke-width="7" stroke-linejoin="round"/>
+<ellipse cx="0" cy="-202" rx="130" ry="22" fill="#232a5c" stroke="#8f9ae0" stroke-width="7"/>
+<ellipse cx="0" cy="-200" rx="74" ry="10" fill="none" stroke="#8f9ae0" stroke-width="6"/>
+</g>
+<g transform="translate(485 1368) rotate(-10) scale(1.05)">
+<rect x="-120" y="-72" width="240" height="144" rx="22" fill="#171b3d" stroke="#8f9ae0" stroke-width="8"/>
+<path d="M-24 -36 L40 0 L-24 36Z" fill="#f0b93a"/>
+<path d="M-90 50 H90" fill="none" stroke="#8f9ae0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(800 1340) rotate(5) scale(1.08)">
+<rect x="-140" y="-90" width="280" height="150" fill="#171b3d" stroke="#8f9ae0" stroke-width="8"/>
+<path d="M-50 -90 V60 M50 -90 V60 M-50 -15 H50" fill="none" stroke="#8f9ae0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-150 60 H150 V120 H-150Z" fill="#232a5c" stroke="#8f9ae0" stroke-width="8" stroke-linejoin="round"/>
+<path d="M-28 90 H28" fill="none" stroke="#f0b93a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-120 -60 V30 M-96 -60 V30 M-72 -60 V30" fill="none" stroke="#fbf3dd" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M75 -50 H120 M75 -20 H120 M75 10 H120" fill="none" stroke="#8f9ae0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<text data-slot="title" data-font="caveat-brush-400" x="126" y="476" font-size="121" fill="#232a5c" transform="rotate(-3 500 740)">Kenapa Kita Suka</text>
+<text data-slot="title" data-font="caveat-brush-400" x="122" y="602" font-size="120" fill="#232a5c" transform="rotate(-3 500 740)">Menunda-nunda?</text>
+<text data-slot="subtitle" data-font="shantell-sans-600" x="126" y="688" font-size="41" fill="#232a5c" transform="rotate(-3 500 740)">Niatnya ada, mulainya yang berat</text>
+<text data-slot="author" data-font="shantell-sans-600" x="872" y="1050" font-size="38" fill="#232a5c" text-anchor="end" transform="rotate(-3 500 740)">Iwan Kurniawan</text>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "type": "object-metaphor",
+  "subtitle": "Kenapa bensin tetap dibeli walau harganya naik",
+  "concept": "Two equal steel weights hang from two nails. On the left a fat red rubber band is pulled down the whole height of the cover, with the word \"Elastisitas\" running up inside it and pushing the loop open. On the right an iron wire carries the same weight and has barely moved. The rest of the title stands below the wire, in the space the band has already crossed. Rubber red on pale lemon, a price sticker faded by the sun, gives the stretch its warmth, and cold steel grey marks the goods that do not give.",
+  "palette": [
+    "#f8f0b2",
+    "#cf2330",
+    "#4b5560",
+    "#2a1519"
+  ],
+  "fonts": [
+    "dm-sans-800",
+    "dm-sans-600"
+  ],
+  "motifs": [
+    {
+      "what": "rubber band that stretches a lot when pulled",
+      "chapter": "content/01_pengantar-konsep-elastisitas-dalam-ekonomi.md"
+    },
+    {
+      "what": "iron wire that hardly changes shape",
+      "chapter": "content/01_pengantar-konsep-elastisitas-dalam-ekonomi.md"
+    },
+    {
+      "what": "the band pulled from one end",
+      "chapter": "content/11_aplikasi-elastisitas-dalam-kebijakan-pemerintah-dan-pasar.md"
+    }
+  ]
+}

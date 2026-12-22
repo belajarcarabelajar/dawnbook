@@ -1,0 +1,30 @@
+{
+  "type": "object-metaphor",
+  "subtitle": "Mengatur gaji, utang, dan tabungan sampai hari tua",
+  "concept": "Four brown envelopes stand fanned across the top of the cover, each open and holding less money than the one before, down to the last, which is empty. In front of them stands one large cream envelope, closed with a red seal: the money that is put away before the rest is spent. The title is written on that sealed envelope; wine red with brown paper feels like a household drawer and stays away from the green and gold of money books.",
+  "palette": [
+    "#7a1f35",
+    "#d9a566",
+    "#fff3df",
+    "#b97f43",
+    "#f28c7a"
+  ],
+  "fonts": [
+    "dm-sans-800",
+    "dm-sans-500"
+  ],
+  "motifs": [
+    {
+      "what": "One paper envelope for each kind of spending",
+      "chapter": "content/03_anggaran-dan-perencanaan-keuangan.md"
+    },
+    {
+      "what": "The sealed envelope: money kept for later",
+      "chapter": "content/04_menabung-dan-berinvestasi.md"
+    },
+    {
+      "what": "The long view, saving for old age",
+      "chapter": "content/08_perencanaan-pensiun.md"
+    }
+  ]
+}

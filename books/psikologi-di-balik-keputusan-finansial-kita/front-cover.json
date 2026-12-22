@@ -1,0 +1,31 @@
+{
+  "type": "comic",
+  "subtitle": "Yang pintar berhitung pun bisa keliru soal uang",
+  "concept": "Two identical bottles stand on a shop shelf; the right one wears a huge jagged discount sticker, and a cartoon hand has already closed around it while the left bottle stands ignored. The last title word, Kita?, is printed on that sticker, so the question lands on the reader. The shelf labels show the same price bars twice, only the right one with an old price struck out in red. Loud yellow and hot red are the colours of a discount sticker; the turquoise bottles stay the same because the price is the same.",
+  "palette": [
+    "#ffd02e",
+    "#e8322b",
+    "#17161c",
+    "#12a5a0",
+    "#ffffff",
+    "#e0a071"
+  ],
+  "fonts": [
+    "bricolage-grotesque-800",
+    "bricolage-grotesque-600"
+  ],
+  "motifs": [
+    {
+      "what": "two drinks at the same price, one with a discount sticker and a struck-out old price",
+      "chapter": "content/01_kalkulator-bukan-kamu.md"
+    },
+    {
+      "what": "struck-out price tag acting as an anchor",
+      "chapter": "content/08_angka-pertama-yang-membelenggu.md"
+    },
+    {
+      "what": "hand moving before the head has counted",
+      "chapter": "content/02_dua-sistem-di-balik-keputusan-uang.md"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<rect width="1000" height="1500" fill="#1f3d7a"/>
+<path d="M50 0V1500M100 0V1500M150 0V1500M200 0V1500M250 0V1500M300 0V1500M350 0V1500M400 0V1500M450 0V1500M500 0V1500M550 0V1500M600 0V1500M650 0V1500M700 0V1500M750 0V1500M800 0V1500M850 0V1500M900 0V1500M950 0V1500M0 50H1000M0 100H1000M0 150H1000M0 200H1000M0 250H1000M0 300H1000M0 350H1000M0 400H1000M0 450H1000M0 500H1000M0 550H1000M0 600H1000M0 650H1000M0 700H1000M0 750H1000M0 800H1000M0 850H1000M0 900H1000M0 950H1000M0 1000H1000M0 1050H1000M0 1100H1000M0 1150H1000M0 1200H1000M0 1250H1000M0 1300H1000M0 1350H1000M0 1400H1000M0 1450H1000" stroke="#2b4b8c" stroke-width="2.5"/>
+<path d="M500 630V715M231 780V715H769V780" fill="none" stroke="#f4f1e8" stroke-width="11" stroke-linejoin="miter"/>
+<path d="M231 930V1035M769 930V1035M231 1175V1285M769 1175V1285" fill="none" stroke="#f4f1e8" stroke-width="11" stroke-linejoin="miter"/>
+<path d="M404 855H596" stroke="#8fa6d3" stroke-width="11" stroke-dasharray="32 24"/>
+<rect x="50" y="50" width="900" height="590" fill="#f4f1e8"/>
+<rect x="55.5" y="780" width="349" height="150" fill="#1f3d7a" stroke="#f4f1e8" stroke-width="11"/>
+<rect x="595.5" y="780" width="349" height="150" fill="#1f3d7a" stroke="#f4f1e8" stroke-width="11"/>
+<rect x="-50" y="1035" width="340" height="145" fill="#1f3d7a" stroke="#f4f1e8" stroke-width="11"/>
+<rect x="710" y="1035" width="340" height="145" fill="#1f3d7a" stroke="#f4f1e8" stroke-width="11"/>
+<rect x="-50" y="1285" width="340" height="145" fill="#1f3d7a" stroke="#f4f1e8" stroke-width="11"/>
+<rect x="710" y="1285" width="340" height="145" fill="#1f3d7a" stroke="#f4f1e8" stroke-width="11"/>
+<path transform="translate(515 1180) rotate(21) scale(1.04)" d="M-118 -160 C-70 -190 10 -128 118 -166 C132 -60 104 40 122 104 L62 172 C-10 150 -60 196 -122 166 C-104 60 -132 -50 -118 -160Z" fill="#142a58"/>
+<g transform="translate(500 1160) rotate(21) scale(1.04)">
+<path d="M-118 -160 C-70 -190 10 -128 118 -166 C132 -60 104 40 122 104 L62 172 C-10 150 -60 196 -122 166 C-104 60 -132 -50 -118 -160Z" fill="#ff5a36"/>
+<path d="M118 -166 C132 -60 104 40 122 104 C112 112 100 112 88 111 C74 40 98 -60 82 -156 C94 -158 106 -161 118 -166Z" fill="#e2431f"/>
+<path d="M122 104 L62 172 C66 146 64 128 54 104 C80 112 100 112 122 104Z" fill="#b93417"/>
+<rect x="-84" y="-110" width="34" height="34" fill="none" stroke="#f4f1e8" stroke-width="8" transform="rotate(4 -66 -96)"/>
+<path d="M-24 -92 C2 -87 24 -90 72 -100" fill="none" stroke="#f4f1e8" stroke-width="13"/>
+<rect x="-84" y="-44" width="34" height="34" fill="none" stroke="#f4f1e8" stroke-width="8" transform="rotate(4 -66 -30)"/>
+<path d="M-24 -26 C2 -21 24 -24 50 -34" fill="none" stroke="#f4f1e8" stroke-width="13"/>
+<rect x="-84" y="22" width="34" height="34" fill="none" stroke="#f4f1e8" stroke-width="8" transform="rotate(4 -66 36)"/>
+<path d="M-24 40 C2 45 24 42 64 32" fill="none" stroke="#f4f1e8" stroke-width="13"/>
+</g>
+<text data-slot="title" data-font="dm-sans-800" x="87" y="243" font-size="199.5" fill="#1f3d7a">Struktur</text>
+<text data-slot="title" data-font="dm-sans-800" x="91" y="410" font-size="100" fill="#1f3d7a">dan</text>
+<text data-slot="title" data-font="dm-sans-800" x="325" y="410" font-size="178" fill="#1f3d7a">Desain</text>
+<text data-slot="title" data-font="dm-sans-800" x="90" y="566" font-size="158.7" fill="#1f3d7a">Organisasi</text>
+<text data-slot="subtitle" data-font="dm-sans-500" x="230" y="842" font-size="38" fill="#f4f1e8" text-anchor="middle">Siapa</text>
+<text data-slot="subtitle" data-font="dm-sans-500" x="230" y="890" font-size="38" fill="#f4f1e8" text-anchor="middle">mengerjakan apa</text>
+<text data-slot="subtitle" data-font="dm-sans-500" x="770" y="842" font-size="38" fill="#f4f1e8" text-anchor="middle">dan melapor</text>
+<text data-slot="subtitle" data-font="dm-sans-500" x="770" y="890" font-size="38" fill="#f4f1e8" text-anchor="middle">kepada siapa</text>
+<text data-slot="author" data-font="dm-sans-500" x="500" y="1442" font-size="38" fill="#f4f1e8" text-anchor="middle">Iwan Kurniawan</text>
+</svg>

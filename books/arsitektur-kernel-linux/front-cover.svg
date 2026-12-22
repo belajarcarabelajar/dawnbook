@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<filter id="gr" x="0" y="0" width="1" height="1">
+<feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="4"/>
+<feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.9 0 0 0 -0.33"/>
+</filter>
+</defs>
+<rect x="0" y="0" width="1000" height="1500" fill="#a9dcc6" />
+<path d="M500 935 L890 1130 L500 1325 L110 1130Z" fill="#1d4236" />
+<path d="M110 1130 L500 1325 L500 1385 L110 1190Z" fill="#10231c" />
+<path d="M890 1130 L500 1325 L500 1385 L890 1190Z" fill="#173329" />
+<path d="M200 1130 l110 -55 l60 30" fill="none" stroke="#5fae90" stroke-width="7"/>
+<path d="M262 1161 l110 -55 l60 30" fill="none" stroke="#5fae90" stroke-width="7"/>
+<path d="M324 1192 l110 -55 l60 30" fill="none" stroke="#5fae90" stroke-width="7"/>
+<path d="M386 1223 l110 -55 l60 30" fill="none" stroke="#5fae90" stroke-width="7"/>
+<path d="M448 1254 l110 -55 l60 30" fill="none" stroke="#5fae90" stroke-width="7"/>
+<path d="M500 810 L800 960 L500 1110 L200 960Z" fill="#ff7a45" />
+<path d="M200 960 L500 1110 L500 1260 L200 1110Z" fill="#d9430f" />
+<path d="M800 960 L500 1110 L500 1260 L800 1110Z" fill="#f25a1f" />
+<path d="M320 1010 L460 1080 M320 1050 L460 1120" stroke="#ffb08c" stroke-width="7"/>
+<path d="M500 670 L800 820 L500 970 L200 820Z" fill="#fff6e6" />
+<path d="M200 820 L500 970 L500 996 L200 846Z" fill="#d8cdb4" />
+<path d="M800 820 L500 970 L500 996 L800 846Z" fill="#ebe1ca" />
+<path d="M430 768 l44 22 l-44 22 l-44 -22Z" fill="#10231c" />
+<path d="M500 803 l44 22 l-44 22 l-44 -22Z" fill="#10231c" />
+<path d="M570 838 l44 22 l-44 22 l-44 -22Z" fill="#10231c" />
+<path d="M360 803 l44 22 l-44 22 l-44 -22Z" fill="#10231c" />
+<path d="M430 838 l44 22 l-44 22 l-44 -22Z" fill="#10231c" />
+<path d="M500 873 l44 22 l-44 22 l-44 -22Z" fill="#10231c" />
+<path d="M500 611 L558 640 L500 669 L442 640Z" fill="#10231c" />
+<path d="M442 640 L500 669 L500 725 L442 696Z" fill="#0a1713" />
+<path d="M558 640 L500 669 L500 725 L558 696Z" fill="#0d1d17" />
+<path d="M380 671 L438 700 L380 729 L322 700Z" fill="#fff6e6" />
+<path d="M322 700 L380 729 L380 785 L322 756Z" fill="#d8cdb4" />
+<path d="M438 700 L380 729 L380 785 L438 756Z" fill="#ebe1ca" />
+<path d="M620 671 L678 700 L620 729 L562 700Z" fill="#ff7a45" />
+<path d="M562 700 L620 729 L620 785 L562 756Z" fill="#d9430f" />
+<path d="M678 700 L620 729 L620 785 L678 756Z" fill="#f25a1f" />
+<path d="M500 731 L558 760 L500 789 L442 760Z" fill="#5fae90" />
+<path d="M442 760 L500 789 L500 845 L442 816Z" fill="#3d8068" />
+<path d="M558 760 L500 789 L500 845 L558 816Z" fill="#4c977c" />
+<text data-slot="title" data-font="archivo-800" x="66" y="190" font-size="150.0" fill="#10231c">Arsitektur</text>
+<text data-slot="title" data-font="archivo-800" x="66" y="332" font-size="138.6" fill="#10231c">Kernel Linux</text>
+<text data-slot="subtitle" data-font="archivo-500" x="70" y="415" font-size="33.4" fill="#10231c">Cara kerja inti sistem operasi, dari proses sampai jaringan</text>
+<text data-slot="author" data-font="archivo-500" x="70" y="1430" font-size="38.0" fill="#10231c">Iwan Kurniawan</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<filter id="b1" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="950">
+<feGaussianBlur stdDeviation="0.9"/>
+</filter>
+<filter id="b2" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="950">
+<feGaussianBlur stdDeviation="2.4"/>
+</filter>
+<filter id="b3" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="950">
+<feGaussianBlur stdDeviation="4.3"/>
+</filter>
+<filter id="b4" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="950">
+<feGaussianBlur stdDeviation="6.4"/>
+</filter>
+<filter id="b5" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="950">
+<feGaussianBlur stdDeviation="8.8"/>
+</filter>
+<filter id="b6" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="950">
+<feGaussianBlur stdDeviation="11.4"/>
+</filter>
+<filter id="b7" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="950">
+<feGaussianBlur stdDeviation="14.1"/>
+</filter>
+<filter id="b8" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="950">
+<feGaussianBlur stdDeviation="17"/>
+</filter>
+<filter id="pencil" filterUnits="userSpaceOnUse" x="0" y="0" width="1000" height="1500">
+<feTurbulence type="fractalNoise" baseFrequency="0.22" numOctaves="3" seed="5" result="n"/>
+<feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+</defs>
+<rect width="1000" height="1500" fill="#b4c3e0"/>
+<path d="M177 105H239M301 105H368.5M430.5 105H509.2M571.2 105H608.5M670.5 105H803.7M865.7 105H909.6" stroke="#1b2140" stroke-width="34" stroke-linecap="round" fill="none"/>
+<path d="M177 191H310.7M372.7 191H414.2M476.2 191H534.3M596.3 191H740.4M802.4 191H898.6" stroke="#1b2140" stroke-width="34" stroke-linecap="round" fill="none" filter="url(#b1)" opacity="0.95"/>
+<path d="M177 277H256.3M318.3 277H422M484 277H606.3M668.3 277H753.2M815.2 277H886.3" stroke="#1b2140" stroke-width="34" stroke-linecap="round" fill="none" filter="url(#b2)" opacity="0.90"/>
+<path d="M177 363H262.9M324.9 363H369.9M431.9 363H567.8M629.8 363H771.8M833.8 363H900.8" stroke="#1b2140" stroke-width="34" stroke-linecap="round" fill="none" filter="url(#b3)" opacity="0.85"/>
+<path d="M177 449H221.8M283.8 449H396.2M458.2 449H491.7M553.7 449H634M696 449H880.7" stroke="#1b2140" stroke-width="34" stroke-linecap="round" fill="none" filter="url(#b4)" opacity="0.80"/>
+<path d="M177 535H312.3M374.3 535H545.4M607.4 535H640.4M702.4 535H782.8M844.8 535H911.7" stroke="#1b2140" stroke-width="34" stroke-linecap="round" fill="none" filter="url(#b5)" opacity="0.75"/>
+<path d="M177 621H235.2M297.2 621H452.1M514.1 621H566.6M628.6 621H697M759 621H883" stroke="#1b2140" stroke-width="34" stroke-linecap="round" fill="none" filter="url(#b6)" opacity="0.70"/>
+<path d="M177 707H343.7M405.7 707H540.5M602.5 707H651.7M713.7 707H809M871 707H890.2" stroke="#1b2140" stroke-width="34" stroke-linecap="round" fill="none" filter="url(#b7)" opacity="0.65"/>
+<path d="M177 793H264.9M326.9 793H391M453 793H571.6M633.6 793H727.9M789.9 793H823M885 793H907.5" stroke="#1b2140" stroke-width="34" stroke-linecap="round" fill="none" filter="url(#b8)" opacity="0.60"/>
+<g filter="url(#pencil)">
+<path d="M136 908 L926 896 L932 966 L128 974Z" fill="#d9ea3f"/>
+<path d="M144 962 L938 952 L930 1020 L138 1026Z" fill="#d9ea3f"/>
+<path d="M144 962 L932 952 L932 966 L143 974Z" fill="#c2d62c"/>
+</g>
+<path d="M150 872 C330 815 700 812 860 862 C985 902 985 1010 860 1056 C690 1100 330 1100 180 1050 C60 1008 52 900 52 740 L52 300 C52 170 70 112 138 106" fill="none" stroke="#5b2bd6" stroke-width="14" stroke-linecap="round" filter="url(#pencil)"/>
+<path d="M104 66 L142 106 L104 146" fill="none" stroke="#5b2bd6" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" filter="url(#pencil)"/>
+<text data-slot="title" data-font="newsreader-800" x="159" y="1002" font-size="124" fill="#1b2140">Metakognisi</text>
+<text data-slot="subtitle" data-font="newsreader-500" x="160" y="1210" font-size="46" fill="#1b2140">Sadar kapan kamu paham</text>
+<text data-slot="subtitle" data-font="newsreader-500" x="160" y="1268" font-size="46" fill="#1b2140">dan kapan cuma merasa paham</text>
+<text data-slot="author" data-font="newsreader-500" x="160" y="1430" font-size="42" fill="#1b2140">Iwan Kurniawan</text>
+</svg>

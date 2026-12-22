@@ -1,0 +1,25 @@
+{
+  "type": "comic",
+  "subtitle": "Dari Astro Boy sampai Cool Japan",
+  "concept": "The whole cover is one comic page of slanted panels, and the title is its dialogue: each panel holds a few of its words, set large. Black ink on white with halftone dots and speed lines, as on a printed manga page, is hit by three loud colours, and one panel carries a round play button for the step from page to screen; no character appears.",
+  "palette": [
+    "#ffffff",
+    "#0d0d12",
+    "#ffe600",
+    "#ff2e63",
+    "#2b46ff"
+  ],
+  "fonts": [
+    "dela-gothic-one-400"
+  ],
+  "motifs": [
+    {
+      "what": "A black and white comic page divided into panels",
+      "chapter": "content/08_saat-pasar-luar-negeri-melampaui-domestik.md"
+    },
+    {
+      "what": "A play button: the comic that became a weekly television series",
+      "chapter": "content/02_astro-boy-dan-lahirnya-anime-televisi.md"
+    }
+  ]
+}

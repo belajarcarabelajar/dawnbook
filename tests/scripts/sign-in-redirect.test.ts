@@ -15,7 +15,7 @@ const pages: Record<string, string> = {};
 beforeAll(async () => {
   mkdirSync(SCRATCH, { recursive: true });
   outDir = mkdtempSync(join(SCRATCH, "run-"));
-  await generateSitePages(ROOT, outDir, [], {});
+  await generateSitePages(ROOT, outDir, [], {}, {});
   for (const name of PAGES) pages[name] = readFileSync(join(outDir, name), "utf8");
 });
 

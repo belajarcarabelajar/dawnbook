@@ -1,0 +1,30 @@
+{
+  "type": "handwritten",
+  "subtitle": "Niatnya ada, mulainya yang berat",
+  "concept": "A big cream page lies on a dark desk at ten in the evening, and the hand-lettered title is all that got written on it: the ruled lines below stay empty. Around and over the page, in loose chalky doodles, is everything that got done instead: a tall stack of clean plates, a tidied drawer, neat folders, a phone playing a video, and a clock at ten. Indigo is the late hour, cream the blank page, and one mustard lamp warms the corner.",
+  "palette": [
+    "#232a5c",
+    "#fbf3dd",
+    "#f0b93a",
+    "#8f9ae0",
+    "#171b3d"
+  ],
+  "fonts": [
+    "caveat-brush-400",
+    "shantell-sans-600"
+  ],
+  "motifs": [
+    {
+      "what": "document that is blank apart from its title line, at ten at night",
+      "chapter": "content/01_menunda-itu-bukan-malas.md"
+    },
+    {
+      "what": "tidied folders and a video watched instead of working",
+      "chapter": "content/01_menunda-itu-bukan-malas.md"
+    },
+    {
+      "what": "tidied drawer and washed plates",
+      "chapter": "content/02_rumus-penundaan-motivasi-harapan-dan-waktu.md"
+    }
+  ]
+}

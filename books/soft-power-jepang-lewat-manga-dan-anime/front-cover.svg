@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<filter id="gr" x="0" y="0" width="1" height="1">
+<feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="4"/>
+<feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.9 0 0 0 -0.33"/>
+</filter>
+<pattern id="d3" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<circle cx="9" cy="9" r="5" fill="#0d0d12"/>
+</pattern>
+<pattern id="d4" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+<circle cx="12" cy="12" r="8" fill="#2b46ff"/>
+</pattern>
+<clipPath id="p2">
+<path d="M40 500 L960 420 L960 860 L40 960Z"/>
+</clipPath>
+</defs>
+<rect x="0" y="0" width="1000" height="1500" fill="#fff" />
+<path d="M40 40 H960 V390 L40 470Z" fill="#ffe600" />
+<path d="M560 40 H960 V390 L480 432Z" fill="url(#d3)" opacity="0.35"/>
+<g clip-path="url(#p2)">
+<rect x="0" y="400" width="1000" height="600" fill="#fff" />
+<path d="M850 700 L1940 684 L1940 716Z" fill="#0d0d12" />
+<path d="M902 718 L1936 802 L1931 853Z" fill="#0d0d12" />
+<path d="M862 731 L1922 918 L1907 989Z" fill="#0d0d12" />
+<path d="M907 757 L1889 1060 L1879 1095Z" fill="#0d0d12" />
+<path d="M864 765 L1852 1171 L1830 1224Z" fill="#0d0d12" />
+<path d="M900 797 L1804 1278 L1768 1347Z" fill="#0d0d12" />
+<path d="M855 800 L1732 1405 L1709 1439Z" fill="#0d0d12" />
+<path d="M811 798 L1664 1500 L1625 1549Z" fill="#0d0d12" />
+<path d="M834 836 L1588 1589 L1529 1648Z" fill="#0d0d12" />
+<path d="M790 828 L1483 1690 L1446 1720Z" fill="#0d0d12" />
+<path d="M801 869 L1390 1762 L1334 1799Z" fill="#0d0d12" />
+<path d="M759 856 L1267 1839 L1239 1854Z" fill="#0d0d12" />
+<path d="M723 840 L1161 1891 L1113 1911Z" fill="#0d0d12" />
+<path d="M718 880 L1052 1933 L982 1954Z" fill="#0d0d12" />
+<path d="M685 859 L911 1971 L876 1978Z" fill="#0d0d12" />
+<path d="M668 899 L796 1991 L739 1996Z" fill="#0d0d12" />
+<path d="M640 874 L679 1999 L601 1999Z" fill="#0d0d12" />
+<path d="M619 847 L533 1996 L492 1992Z" fill="#0d0d12" />
+<path d="M588 881 L417 1981 L356 1969Z" fill="#0d0d12" />
+<path d="M574 852 L303 1955 L223 1931Z" fill="#0d0d12" />
+<path d="M533 881 L164 1910 L121 1892Z" fill="#0d0d12" />
+<path d="M525 850 L57 1862 L-2 1830Z" fill="#0d0d12" />
+<path d="M476 872 L-69 1789 L-95 1772Z" fill="#0d0d12" />
+<path d="M476 840 L-164 1721 L-205 1688Z" fill="#0d0d12" />
+<path d="M483 810 L-253 1645 L-305 1593Z" fill="#0d0d12" />
+<path d="M427 822 L-353 1539 L-376 1511Z" fill="#0d0d12" />
+<path d="M442 793 L-425 1446 L-457 1398Z" fill="#0d0d12" />
+<path d="M383 796 L-488 1347 L-524 1278Z" fill="#0d0d12" />
+<path d="M405 768 L-553 1217 L-569 1178Z" fill="#0d0d12" />
+<path d="M432 744 L-595 1107 L-613 1047Z" fill="#0d0d12" />
+<path d="M375 737 L-626 994 L-642 913Z" fill="#0d0d12" />
+<path d="M408 716 L-651 851 L-656 804Z" fill="#0d0d12" />
+<path d="M354 700 L-660 734 L-660 666Z" fill="#0d0d12" />
+<path d="M392 683 L-655 588 L-652 557Z" fill="#0d0d12" />
+<path d="M432 671 L-640 472 L-630 421Z" fill="#0d0d12" />
+<path d="M386 646 L-614 358 L-593 288Z" fill="#0d0d12" />
+<path d="M429 639 L-568 219 L-554 186Z" fill="#0d0d12" />
+<path d="M392 607 L-520 113 L-493 62Z" fill="#0d0d12" />
+<path d="M437 605 L-462 11 L-419 -54Z" fill="#0d0d12" />
+<path d="M410 568 L-378 -109 L-352 -141Z" fill="#0d0d12" />
+<path d="M456 571 L-301 -197 L-257 -241Z" fill="#0d0d12" />
+<path d="M499 579 L-216 -278 L-152 -331Z" fill="#0d0d12" />
+<path d="M487 539 L-102 -368 L-63 -394Z" fill="#0d0d12" />
+<path d="M527 552 L-2 -430 L57 -462Z" fill="#0d0d12" />
+<path d="M528 511 L128 -495 L157 -507Z" fill="#0d0d12" />
+<path d="M566 529 L238 -536 L288 -551Z" fill="#0d0d12" />
+<path d="M597 550 L351 -567 L422 -582Z" fill="#0d0d12" />
+<path d="M613 511 L494 -592 L531 -595Z" fill="#0d0d12" />
+<path d="M640 536 L611 -600 L669 -600Z" fill="#0d0d12" />
+<path d="M668 500 L729 -597 L806 -589Z" fill="#0d0d12" />
+<path d="M689 528 L873 -579 L914 -571Z" fill="#0d0d12" />
+<path d="M702 557 L987 -553 L1047 -535Z" fill="#0d0d12" />
+<path d="M742 528 L1099 -516 L1176 -485Z" fill="#0d0d12" />
+<path d="M748 559 L1232 -457 L1273 -435Z" fill="#0d0d12" />
+<path d="M797 536 L1334 -399 L1390 -362Z" fill="#0d0d12" />
+<path d="M795 567 L1453 -315 L1477 -295Z" fill="#0d0d12" />
+<path d="M851 552 L1541 -237 L1577 -201Z" fill="#0d0d12" />
+<path d="M842 584 L1621 -153 L1668 -96Z" fill="#0d0d12" />
+<path d="M826 613 L1711 -37 L1731 -7Z" fill="#0d0d12" />
+<path d="M884 609 L1773 62 L1800 113Z" fill="#0d0d12" />
+<path d="M862 636 L1826 167 L1855 239Z" fill="#0d0d12" />
+<path d="M920 640 L1878 303 L1890 343Z" fill="#0d0d12" />
+<path d="M891 665 L1909 416 L1921 477Z" fill="#0d0d12" />
+<path d="M858 685 L1929 531 L1937 614Z" fill="#0d0d12" />
+</g>
+<path d="M40 990 L560 934 L510 1300 H40Z" fill="#2b46ff" />
+<path d="M590 930 L960 890 V1300 H540Z" fill="#fff" />
+<path d="M590 930 L960 890 V1300 H540Z" fill="url(#d4)" />
+<g fill="none" stroke="#0d0d12" stroke-width="12" stroke-linejoin="round">
+<path d="M40 40 H960 V390 L40 470Z"/>
+<path d="M40 500 L960 420 L960 860 L40 960Z"/>
+<path d="M40 990 L560 934 L510 1300 H40Z"/>
+<path d="M590 930 L960 890 V1300 H540Z"/>
+</g>
+<text data-slot="title" data-font="dela-gothic-one-400" x="80" y="350" font-size="280.0" fill="#0d0d12">Soft</text>
+<text data-slot="title" data-font="dela-gothic-one-400" x="500" y="785" font-size="215.2" fill="#ff2e63" text-anchor="middle" stroke="#ffffff" stroke-width="34">Power</text>
+<text data-slot="title" data-font="dela-gothic-one-400" x="78" y="1100" font-size="88.4" fill="#ffffff">Jepang</text>
+<text data-slot="title" data-font="dela-gothic-one-400" x="80" y="1185" font-size="51.2" fill="#ffe600">Lewat Manga</text>
+<text data-slot="title" data-font="dela-gothic-one-400" x="80" y="1251" font-size="52.0" fill="#ffe600">dan Anime</text>
+<circle cx="760" cy="1100" r="120" fill="#ffe600" stroke="#0d0d12" stroke-width="12"/>
+<path d="M715 1040 L835 1100 L715 1160Z" fill="#0d0d12" />
+<text data-slot="subtitle" data-font="dela-gothic-one-400" x="42" y="1375" font-size="40.0" fill="#0d0d12">Dari Astro Boy sampai Cool Japan</text>
+<text data-slot="author" data-font="dela-gothic-one-400" x="42" y="1440" font-size="38.0" fill="#2b46ff">Iwan Kurniawan</text>
+</svg>

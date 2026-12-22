@@ -1,0 +1,21 @@
+{
+  "type": "texture",
+  "subtitle": "Yang bisa kamu lakukan saat tekanan datang",
+  "concept": "Seven layers of torn, grainy paper repeat one line: jagged coral peaks at the back, then the same peaks lower and rounder in every layer until the last tear runs almost flat. The title rests in the calm lower half, so the eye travels from tension to rest. Sage that deepens downwards into pine replaces alarm red, because the book treats stress as something to steady, and coral belongs to the highest peaks alone.",
+  "palette": [
+    "#b9c6a3",
+    "#eef1e4",
+    "#6f8a6a",
+    "#22382c",
+    "#e8795f"
+  ],
+  "fonts": [
+    "fraunces-600",
+    "dm-sans-500"
+  ],
+  "motifs": [
+    {
+      "what": "calm waves in place of steep mountain peaks (the cortisol curve)",
+      "chapter": "content/08_pilar-gaya-hidup-untuk-ketahanan-stres.md"
+    }  ]
+}

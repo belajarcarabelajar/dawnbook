@@ -1,0 +1,25 @@
+{
+  "type": "texture",
+  "subtitle": "Bagaimana latihan yang berulang mengubah otakmu",
+  "concept": "A close view of soft clay covers the whole page, grainy and matte, lit from the upper left. Fingers have been drawn through it again and again along the same curve: the strokes at the edges are short, faint scratches, and towards the middle they merge into one deep, smooth channel with a dark wall and a pale, lit side. The title sits on the untouched clay below the curve, dark with a light edge as if pressed in. Terracotta is the clay itself, because the book calls the brain clay that each repetition shapes.",
+  "palette": [
+    "#c9704b",
+    "#2b120a",
+    "#f3d3b3",
+    "#8f4128"
+  ],
+  "fonts": [
+    "archivo-800",
+    "archivo-600"
+  ],
+  "motifs": [
+    {
+      "what": "the brain as clay that is being shaped",
+      "chapter": "content/01_pengantar-neuroplastisitas-keajaiban-otak-yang-ter.md"
+    },
+    {
+      "what": "a route that hardens and deepens with every repetition",
+      "chapter": "content/04_prinsip-hebbian-fire-together-wire-together.md"
+    }
+  ]
+}

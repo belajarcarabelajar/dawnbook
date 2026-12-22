@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<clipPath id="ou"><path d="M500 968 C650 968 752 986 818 1062 C892 1148 912 1262 890 1384 C878 1446 856 1484 826 1530 L174 1530 C144 1484 122 1446 110 1384 C88 1262 108 1148 182 1062 C248 986 350 968 500 968Z"/></clipPath>
+<clipPath id="inn"><path d="M500 1010 C634 1010 726 1026 784 1092 C846 1164 864 1264 846 1370 C836 1424 818 1462 790 1530 L210 1530 C182 1462 164 1424 154 1370 C136 1264 154 1164 216 1092 C274 1026 366 1010 500 1010Z"/></clipPath>
+<clipPath id="ar"><path d="M330 1075 C240 1010 128 900 136 780 C144 664 246 640 246 540 C246 490 222 458 186 440 C250 424 314 466 314 548 C314 660 220 700 216 790 C212 880 312 950 400 1010Z"/></clipPath>
+<filter id="gr" x="0" y="0" width="1000" height="1500" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="3" seed="5"/>
+<feColorMatrix values="0 0 0 0 0.1  0 0 0 0 0.1  0 0 0 0 0.03  0.9 0 0 0 -0.36"/>
+</filter>
+</defs>
+<rect width="1000" height="1500" fill="#50552a"/>
+<path d="M330 1075 C240 1010 128 900 136 780 C144 664 246 640 246 540 C246 490 222 458 186 440 C250 424 314 466 314 548 C314 660 220 700 216 790 C212 880 312 950 400 1010Z" fill="#f3e8cd"/>
+<path d="M400 1010 C312 950 212 880 216 790 C220 700 314 660 314 548 C314 466 250 424 186 440 L230 446 C270 460 288 500 288 552 C288 650 190 690 186 790 C182 900 290 990 360 1060Z" fill="#d3bf93" clip-path="url(#ar)"/>
+<g transform="translate(1000 0) scale(-1 1)">
+<path d="M330 1075 C240 1010 128 900 136 780 C144 664 246 640 246 540 C246 490 222 458 186 440 C250 424 314 466 314 548 C314 660 220 700 216 790 C212 880 312 950 400 1010Z" fill="#d3bf93"/>
+<path d="M400 1010 C312 950 212 880 216 790 C220 700 314 660 314 548 C314 466 250 424 186 440 L230 446 C270 460 288 500 288 552 C288 650 190 690 186 790 C182 900 290 990 360 1060Z" fill="#f3e8cd" clip-path="url(#ar)"/>
+</g>
+<path d="M500 968 C650 968 752 986 818 1062 C892 1148 912 1262 890 1384 C878 1446 856 1484 826 1530 L174 1530 C144 1484 122 1446 110 1384 C88 1262 108 1148 182 1062 C248 986 350 968 500 968Z" fill="#6f321b"/>
+<path d="M274.8 1410 L49.7 1510" stroke="#4a2010" stroke-width="7" clip-path="url(#ou)"/>
+<path d="M248.9 1352.1 L-2.3 1403.9" stroke="#4a2010" stroke-width="7" clip-path="url(#ou)"/>
+<path d="M240 1290 L-20 1290" stroke="#4a2010" stroke-width="7" clip-path="url(#ou)"/>
+<path d="M248.9 1227.9 L-2.3 1176.1" stroke="#4a2010" stroke-width="7" clip-path="url(#ou)"/>
+<path d="M274.8 1170 L49.7 1070" stroke="#4a2010" stroke-width="7" clip-path="url(#ou)"/>
+<path d="M316.2 1120.3 L132.3 978.9" stroke="#4a2010" stroke-width="7" clip-path="url(#ou)"/>
+<path d="M370 1082.2 L240 908.9" stroke="#4a2010" stroke-width="7" clip-path="url(#ou)"/>
+<path d="M432.7 1058.2 L365.4 865" stroke="#4a2010" stroke-width="7" clip-path="url(#ou)"/>
+<path d="M500 1050 L500 850" stroke="#4a2010" stroke-width="7" clip-path="url(#ou)"/>
+<path d="M567.3 1058.2 L634.6 865" stroke="#4a2010" stroke-width="7" clip-path="url(#ou)"/>
+<path d="M630 1082.2 L760 908.9" stroke="#4a2010" stroke-width="7" clip-path="url(#ou)"/>
+<path d="M683.8 1120.3 L867.7 978.9" stroke="#4a2010" stroke-width="7" clip-path="url(#ou)"/>
+<path d="M725.2 1170 L950.3 1070" stroke="#4a2010" stroke-width="7" clip-path="url(#ou)"/>
+<path d="M751.1 1227.9 L1002.3 1176.1" stroke="#4a2010" stroke-width="7" clip-path="url(#ou)"/>
+<path d="M760 1290 L1020 1290" stroke="#4a2010" stroke-width="7" clip-path="url(#ou)"/>
+<path d="M751.1 1352.1 L1002.3 1403.9" stroke="#4a2010" stroke-width="7" clip-path="url(#ou)"/>
+<path d="M725.2 1410 L950.3 1510" stroke="#4a2010" stroke-width="7" clip-path="url(#ou)"/>
+<path d="M500 1010 C634 1010 726 1026 784 1092 C846 1164 864 1264 846 1370 C836 1424 818 1462 790 1530 L210 1530 C182 1462 164 1424 154 1370 C136 1264 154 1164 216 1092 C274 1026 366 1010 500 1010Z" fill="#a5512f"/>
+<path d="M690 1010 C790 1110 812 1330 716 1530 H900 V1000Z" fill="#934527" clip-path="url(#inn)"/>
+<rect x="170" y="552" width="660" height="38" rx="19" fill="#272912"/>
+<path d="M388 571 C300 660 318 770 372 868 C414 946 440 1010 430 1104" fill="none" stroke="#f3e8cd" stroke-width="10" stroke-linecap="round"/>
+<path d="M612 573 C616 650 604 706 646 736 C688 762 716 720 690 700 C668 684 646 706 660 724" fill="none" stroke="#f3e8cd" stroke-width="10" stroke-linecap="round"/>
+<path d="M570 1104 C566 1020 556 950 592 908 C624 872 668 902 646 934 C630 954 606 938 618 920" fill="none" stroke="#f3e8cd" stroke-width="10" stroke-linecap="round"/>
+<rect x="492" y="322" width="16" height="788" fill="#e9b53a"/>
+<rect x="365" y="543" width="46" height="56" rx="11" fill="#f3e8cd"/>
+<rect x="477" y="543" width="46" height="56" rx="11" fill="#e9b53a"/>
+<rect x="589" y="543" width="46" height="56" rx="11" fill="#f3e8cd"/>
+<path d="M392 1098 h216 l24 46 h-264Z" fill="#272912"/>
+<rect width="1000" height="1500" filter="url(#gr)" opacity="0.42"/>
+<text data-slot="title" data-font="marcellus-400" x="504" y="186" font-size="150" fill="#f3e8cd" text-anchor="middle">Virtue Ethics</text>
+<text data-slot="title" data-font="marcellus-400" x="496" y="326" font-size="142" fill="#f3e8cd" text-anchor="middle" data-case="upper">Aristoteles</text>
+<text data-slot="subtitle" data-font="newsreader-600" x="500" y="1236" font-size="43" fill="#f3e8cd" text-anchor="middle">Belajar menjadi orang baik</text>
+<text data-slot="subtitle" data-font="newsreader-600" x="500" y="1290" font-size="43" fill="#f3e8cd" text-anchor="middle">lewat kebiasaan sehari-hari</text>
+<text data-slot="author" data-font="newsreader-600" x="500" y="1424" font-size="40" fill="#f3e8cd" text-anchor="middle">Iwan Kurniawan</text>
+</svg>

@@ -13,6 +13,15 @@ describe("Build Script & Modular Builder (scripts/build.ts)", () => {
     expect(pkg.scripts["check:voice"]).toBe("bun run scripts/check-voice.ts --all");
   });
 
+  test("build stops on an invalid front cover before the mdBook builds, and writes cover images before the pages that show them", () => {
+    const build = readFileSync(join(import.meta.dir, "../../scripts/build.ts"), "utf-8");
+    const check = build.indexOf("checkFrontCovers(rootDir)");
+    expect(check).toBeGreaterThan(-1);
+    expect(check).toBeLessThan(build.indexOf("buildAllBooks(booksDir"));
+    expect(build.slice(check, build.indexOf("runVoiceGate(booksDir)"))).toContain("process.exit(1)");
+    expect(build.indexOf("writeCoverImages(rootDir")).toBeLessThan(build.indexOf("generateSitePages(rootDir"));
+  });
+
   test("build runs the structure gate before the mdBook builds, and package.json exposes check:structure", () => {
     const build = readFileSync(join(import.meta.dir, "../../scripts/build.ts"), "utf-8");
     const pkg = JSON.parse(readFileSync(join(import.meta.dir, "../../package.json"), "utf-8"));
@@ -84,7 +93,7 @@ describe("Build Script & Modular Builder (scripts/build.ts)", () => {
     const gen = async (env: Record<string, string | undefined>) => {
       const dir = mkdtempSync(join(tmpdir(), "dawnbook-f106-"));
       try {
-        await generateSitePages(rootDir, dir, builtBooks as any, env);
+        await generateSitePages(rootDir, dir, builtBooks as any, { "test-book": { small: "/covers/test-book-320.webp", large: "/covers/test-book-640.webp" } }, env);
         return dir;
       } catch (err) {
         rmSync(dir, { recursive: true, force: true });

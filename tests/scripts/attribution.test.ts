@@ -66,7 +66,7 @@ describe("third-party attribution", () => {
   test("generated About page shows the credit and links Twemoji and the licence", async () => {
     const out = mkdtempSync(join(tmpdir(), "dawnbook-attribution-test-"));
     try {
-      await generateSitePages(ROOT, out, [], {});
+      await generateSitePages(ROOT, out, [], {}, {});
       const html = readFileSync(join(out, "about.html"), "utf8");
       expect(html).toContain(`data-i18n="${CREDIT_KEY}"`);
       expect(html).toContain(`href="${TWEMOJI_REPO}"`);
@@ -97,7 +97,7 @@ describe("AI-assistance notice", () => {
   test("generated About page shows the notice", async () => {
     const out = mkdtempSync(join(tmpdir(), "dawnbook-ai-notice-test-"));
     try {
-      await generateSitePages(ROOT, out, [], {});
+      await generateSitePages(ROOT, out, [], {}, {});
       expect(readFileSync(join(out, "about.html"), "utf8")).toContain(`data-i18n="${AI_NOTICE_KEY}"`);
     } finally {
       rmSync(out, { recursive: true, force: true });

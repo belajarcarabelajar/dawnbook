@@ -1,0 +1,299 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<rect width="1000" height="1500" fill="#8f5f4e"/>
+<rect x="0" y="0" width="50" height="50" fill="#b28370"/>
+<path transform="translate(0 0) rotate(90 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#cfa390"/>
+<path transform="translate(25 0) rotate(180 12.5 12.5)" d="M0 0H25L0 25Z" fill="#cfa390"/>
+<path transform="translate(0 25) rotate(180 12.5 12.5)" d="M0 0H25L0 25Z" fill="#cfa390"/>
+<path transform="translate(25 25) rotate(90 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#ead3c5"/>
+<rect x="50" y="0" width="50" height="50" fill="#ead3c5"/>
+<path transform="translate(50 0) rotate(180 25 25)" d="M0 25A25 25 0 0 1 50 25ZM0 50A25 25 0 0 1 50 50Z" fill="#b28370"/>
+<rect x="100" y="0" width="200" height="200" fill="#8f5f4e"/>
+<path transform="translate(100 0) rotate(90 100 100)" d="M0 100A100 100 0 0 1 200 100ZM0 200A100 100 0 0 1 200 200Z" fill="#5a382e"/>
+<rect x="300" y="0" width="50" height="50" fill="#8f5f4e"/>
+<path transform="translate(300 0) rotate(0 12.5 12.5)" d="M0 0H25L0 25Z" fill="#ead3c5"/>
+<path transform="translate(325 0) rotate(180 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#b28370"/>
+<path transform="translate(300 25) rotate(180 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#ead3c5"/>
+<path transform="translate(325 25) rotate(90 12.5 12.5)" d="M0 0H25L0 25Z" fill="#b28370"/>
+<rect x="350" y="0" width="100" height="100" fill="#b28370"/>
+<path transform="translate(350 0) rotate(180 50 50)" d="M25 25H75V75H25Z" fill="#ead3c5"/>
+<rect x="450" y="0" width="100" height="100" fill="#ead3c5"/>
+<path transform="translate(450 0) rotate(270 50 50)" d="M25 25H75V75H25Z" fill="#b28370"/>
+<rect x="550" y="0" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(550 0) rotate(0 25 25)" d="M0 0H50L0 50Z" fill="#ead3c5"/>
+<rect x="600" y="0" width="100" height="100" fill="#8f5f4e"/>
+<path transform="translate(600 0) rotate(90 50 50)" d="M0 50A50 50 0 0 1 100 50Z" fill="#b28370"/>
+<rect x="700" y="0" width="50" height="50" fill="#8f5f4e"/>
+<path transform="translate(700 0) rotate(270 25 25)" d="M0 25A25 25 0 0 1 50 25Z" fill="#ead3c5"/>
+<rect x="750" y="0" width="50" height="50" fill="#ead3c5"/>
+<path transform="translate(750 0) rotate(0 25 25)" d="M0 0H50A50 50 0 0 1 0 50Z" fill="#cfa390"/>
+<rect x="800" y="0" width="50" height="50" fill="#ead3c5"/>
+<path transform="translate(800 0) rotate(270 25 25)" d="M12.5 12.5H37.5V37.5H12.5Z" fill="#5a382e"/>
+<rect x="850" y="0" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(850 0) rotate(270 25 25)" d="M0 0H50L25 25ZM0 50H50L25 25Z" fill="#8f5f4e"/>
+<rect x="900" y="0" width="100" height="100" fill="#cfa390"/>
+<path transform="translate(900 0) rotate(90 50 50)" d="M0 0H100L50 50ZM0 100H100L50 50Z" fill="#ead3c5"/>
+<rect x="0" y="50" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(0 50) rotate(270 12.5 12.5)" d="M0 12.5A12.5 12.5 0 0 1 25 12.5Z" fill="#cfa390"/>
+<path transform="translate(25 50) rotate(0 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#cfa390"/>
+<path transform="translate(0 75) rotate(180 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#8f5f4e"/>
+<path transform="translate(25 75) rotate(0 12.5 12.5)" d="M0 0H25L0 25Z" fill="#cfa390"/>
+<rect x="50" y="50" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(50 50) rotate(0 25 25)" d="M0 25A25 25 0 0 1 50 25ZM0 50A25 25 0 0 1 50 50Z" fill="#ead3c5"/>
+<rect x="300" y="50" width="50" height="50" fill="#ead3c5"/>
+<path transform="translate(300 50) rotate(90 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#b28370"/>
+<path transform="translate(325 50) rotate(270 12.5 12.5)" d="M0 0H25L0 25Z" fill="#5a382e"/>
+<path transform="translate(300 75) rotate(90 12.5 12.5)" d="M0 12.5A12.5 12.5 0 0 1 25 12.5Z" fill="#cfa390"/>
+<path transform="translate(325 75) rotate(90 12.5 12.5)" d="M0 12.5A12.5 12.5 0 0 1 25 12.5Z" fill="#b28370"/>
+<rect x="550" y="50" width="50" height="50" fill="#b28370"/>
+<path transform="translate(550 50) rotate(90 12.5 12.5)" d="M0 12.5A12.5 12.5 0 0 1 25 12.5Z" fill="#ead3c5"/>
+<path transform="translate(575 50) rotate(0 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#8f5f4e"/>
+<path transform="translate(550 75) rotate(0 12.5 12.5)" d="M0 0H25L0 25Z" fill="#cfa390"/>
+<path transform="translate(575 75) rotate(270 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#5a382e"/>
+<rect x="700" y="50" width="100" height="100" fill="#8f5f4e"/>
+<path transform="translate(700 50) rotate(90 50 50)" d="M0 0H100L0 100Z" fill="#cfa390"/>
+<rect x="800" y="50" width="100" height="100" fill="#b28370"/>
+<path transform="translate(800 50) rotate(270 50 50)" d="M25 25H75V75H25Z" fill="#8f5f4e"/>
+<rect x="0" y="100" width="50" height="50" fill="#8f5f4e"/>
+<path transform="translate(0 100) rotate(0 25 25)" d="M0 0H50L0 50Z" fill="#ead3c5"/>
+<rect x="50" y="100" width="50" height="50" fill="#8f5f4e"/>
+<path transform="translate(50 100) rotate(180 25 25)" d="M0 0H50L0 50Z" fill="#b28370"/>
+<rect x="300" y="100" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(300 100) rotate(0 12.5 12.5)" d="M0 0H25L0 25Z" fill="#8f5f4e"/>
+<path transform="translate(325 100) rotate(270 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#b28370"/>
+<path transform="translate(300 125) rotate(270 12.5 12.5)" d="M0 12.5A12.5 12.5 0 0 1 25 12.5Z" fill="#b28370"/>
+<path transform="translate(325 125) rotate(270 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#ead3c5"/>
+<rect x="350" y="100" width="50" height="50" fill="#b28370"/>
+<path transform="translate(350 100) rotate(0 25 25)" d="M0 0H50L25 25ZM0 50H50L25 25Z" fill="#5a382e"/>
+<rect x="400" y="100" width="150" height="150" fill="#8f5f4e"/>
+<path transform="translate(400 100) rotate(0 75 75)" d="M37.5 37.5H112.5V112.5H37.5Z" fill="#ead3c5"/>
+<rect x="550" y="100" width="50" height="50" fill="#8f5f4e"/>
+<path transform="translate(550 100) rotate(90 25 25)" d="M0 25A25 25 0 0 1 50 25ZM0 50A25 25 0 0 1 50 50Z" fill="#5a382e"/>
+<rect x="600" y="100" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(600 100) rotate(270 25 25)" d="M0 0H50A50 50 0 0 1 0 50Z" fill="#b28370"/>
+<rect x="650" y="100" width="50" height="50" fill="#8f5f4e"/>
+<path transform="translate(650 100) rotate(180 25 25)" d="M0 0H50A50 50 0 0 1 0 50Z" fill="#ead3c5"/>
+<rect x="900" y="100" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(900 100) rotate(0 25 25)" d="M0 25A25 25 0 0 1 50 25Z" fill="#8f5f4e"/>
+<rect x="950" y="100" width="50" height="50" fill="#ead3c5"/>
+<path transform="translate(950 100) rotate(180 25 25)" d="M0 25A25 25 0 0 1 50 25Z" fill="#5a382e"/>
+<rect x="0" y="150" width="100" height="100" fill="#8f5f4e"/>
+<path transform="translate(0 150) rotate(270 50 50)" d="M0 0H100L50 50ZM0 100H100L50 50Z" fill="#b28370"/>
+<rect x="900" y="150" width="50" height="50" fill="#cfa390"/>
+<path transform="translate(900 150) rotate(180 25 25)" d="M0 0H50L25 25ZM0 50H50L25 25Z" fill="#8f5f4e"/>
+<rect x="950" y="150" width="50" height="50" fill="#cfa390"/>
+<path transform="translate(950 150) rotate(180 25 25)" d="M0 25A25 25 0 0 1 50 25ZM0 50A25 25 0 0 1 50 50Z" fill="#5a382e"/>
+<rect x="100" y="200" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(100 200) rotate(180 25 25)" d="M0 0H50A50 50 0 0 1 0 50Z" fill="#cfa390"/>
+<rect x="150" y="200" width="200" height="200" fill="#b28370"/>
+<path transform="translate(150 200) rotate(0 100 100)" d="M0 100A100 100 0 0 1 200 100ZM0 200A100 100 0 0 1 200 200Z" fill="#5a382e"/>
+<rect x="900" y="200" width="100" height="100" fill="#ead3c5"/>
+<path transform="translate(900 200) rotate(180 50 50)" d="M0 0H100A100 100 0 0 1 0 100Z" fill="#8f5f4e"/>
+<rect x="0" y="250" width="100" height="100" fill="#cfa390"/>
+<path transform="translate(0 250) rotate(90 50 50)" d="M0 0H100L0 100Z" fill="#8f5f4e"/>
+<rect x="100" y="250" width="50" height="50" fill="#8f5f4e"/>
+<path transform="translate(100 250) rotate(180 25 25)" d="M0 0H50A50 50 0 0 1 0 50Z" fill="#ead3c5"/>
+<rect x="100" y="300" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(100 300) rotate(270 25 25)" d="M0 0H50A50 50 0 0 1 0 50Z" fill="#ead3c5"/>
+<rect x="900" y="300" width="100" height="100" fill="#ead3c5"/>
+<path transform="translate(900 300) rotate(90 50 50)" d="M0 0H100L50 50ZM0 100H100L50 50Z" fill="#b28370"/>
+<rect x="0" y="350" width="100" height="100" fill="#8f5f4e"/>
+<path transform="translate(0 350) rotate(180 50 50)" d="M0 50A50 50 0 0 1 100 50ZM0 100A50 50 0 0 1 100 100Z" fill="#b28370"/>
+<rect x="100" y="350" width="50" height="50" fill="#cfa390"/>
+<path transform="translate(100 350) rotate(90 25 25)" d="M0 25A25 25 0 0 1 50 25Z" fill="#ead3c5"/>
+<rect x="100" y="400" width="150" height="150" fill="#8f5f4e"/>
+<path transform="translate(100 400) rotate(90 75 75)" d="M0 0H150L0 150Z" fill="#ead3c5"/>
+<rect x="900" y="400" width="100" height="100" fill="#cfa390"/>
+<path transform="translate(900 400) rotate(0 50 50)" d="M0 50A50 50 0 0 1 100 50ZM0 100A50 50 0 0 1 100 100Z" fill="#b28370"/>
+<rect x="0" y="450" width="100" height="100" fill="#ead3c5"/>
+<path transform="translate(0 450) rotate(90 50 50)" d="M0 50A50 50 0 0 1 100 50Z" fill="#8f5f4e"/>
+<rect x="850" y="500" width="150" height="150" fill="#8f5f4e"/>
+<path transform="translate(850 500) rotate(0 75 75)" d="M0 0H150L75 75ZM0 150H150L75 75Z" fill="#ead3c5"/>
+<rect x="0" y="550" width="100" height="100" fill="#cfa390"/>
+<path transform="translate(0 550) rotate(0 50 50)" d="M0 50A50 50 0 0 1 100 50ZM0 100A50 50 0 0 1 100 100Z" fill="#b28370"/>
+<rect x="100" y="550" width="50" height="50" fill="#ead3c5"/>
+<path transform="translate(100 550) rotate(270 12.5 12.5)" d="M0 0H25L0 25Z" fill="#cfa390"/>
+<path transform="translate(125 550) rotate(270 12.5 12.5)" d="M0 0H25L0 25Z" fill="#8f5f4e"/>
+<path transform="translate(100 575) rotate(90 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#5a382e"/>
+<path transform="translate(125 575) rotate(270 12.5 12.5)" d="M0 0H25L0 25Z" fill="#cfa390"/>
+<rect x="150" y="550" width="50" height="50" fill="#ead3c5"/>
+<path transform="translate(150 550) rotate(90 25 25)" d="M0 25A25 25 0 0 1 50 25ZM0 50A25 25 0 0 1 50 50Z" fill="#b28370"/>
+<rect x="200" y="550" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(200 550) rotate(0 25 25)" d="M0 0H50L0 50Z" fill="#b28370"/>
+<rect x="100" y="600" width="50" height="50" fill="#b28370"/>
+<path transform="translate(100 600) rotate(270 25 25)" d="M0 25A25 25 0 0 1 50 25Z" fill="#ead3c5"/>
+<rect x="150" y="600" width="100" height="100" fill="#ead3c5"/>
+<path transform="translate(150 600) rotate(270 50 50)" d="M0 0H100L50 50ZM0 100H100L50 50Z" fill="#cfa390"/>
+<rect x="0" y="650" width="100" height="100" fill="#5a382e"/>
+<path transform="translate(0 650) rotate(90 50 50)" d="M0 0H100L0 100Z" fill="#8f5f4e"/>
+<rect x="100" y="650" width="50" height="50" fill="#b28370"/>
+<path transform="translate(100 650) rotate(0 12.5 12.5)" d="M0 12.5A12.5 12.5 0 0 1 25 12.5Z" fill="#cfa390"/>
+<path transform="translate(125 650) rotate(180 12.5 12.5)" d="M0 12.5A12.5 12.5 0 0 1 25 12.5Z" fill="#ead3c5"/>
+<path transform="translate(100 675) rotate(0 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#ead3c5"/>
+<path transform="translate(125 675) rotate(90 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#cfa390"/>
+<rect x="750" y="650" width="200" height="200" fill="#b28370"/>
+<path transform="translate(750 650) rotate(270 100 100)" d="M50 50H150V150H50Z" fill="#cfa390"/>
+<rect x="950" y="650" width="50" height="50" fill="#b28370"/>
+<path transform="translate(950 650) rotate(0 25 25)" d="M0 0H50A50 50 0 0 1 0 50Z" fill="#8f5f4e"/>
+<rect x="100" y="700" width="150" height="150" fill="#ead3c5"/>
+<path transform="translate(100 700) rotate(0 75 75)" d="M37.5 37.5H112.5V112.5H37.5Z" fill="#5a382e"/>
+<rect x="950" y="700" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(950 700) rotate(0 25 25)" d="M0 0H50A50 50 0 0 1 0 50Z" fill="#b28370"/>
+<rect x="0" y="750" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(0 750) rotate(180 25 25)" d="M0 0H50A50 50 0 0 1 0 50Z" fill="#8f5f4e"/>
+<rect x="50" y="750" width="50" height="50" fill="#b28370"/>
+<path transform="translate(50 750) rotate(270 12.5 12.5)" d="M0 0H25L0 25Z" fill="#cfa390"/>
+<path transform="translate(75 750) rotate(90 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#8f5f4e"/>
+<path transform="translate(50 775) rotate(270 12.5 12.5)" d="M0 0H25L0 25Z" fill="#5a382e"/>
+<path transform="translate(75 775) rotate(0 12.5 12.5)" d="M0 12.5A12.5 12.5 0 0 1 25 12.5Z" fill="#cfa390"/>
+<rect x="950" y="750" width="50" height="50" fill="#ead3c5"/>
+<path transform="translate(950 750) rotate(90 25 25)" d="M0 0H50A50 50 0 0 1 0 50Z" fill="#8f5f4e"/>
+<rect x="0" y="800" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(0 800) rotate(180 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#8f5f4e"/>
+<path transform="translate(25 800) rotate(180 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#ead3c5"/>
+<path transform="translate(0 825) rotate(180 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#8f5f4e"/>
+<path transform="translate(25 825) rotate(270 12.5 12.5)" d="M0 12.5A12.5 12.5 0 0 1 25 12.5Z" fill="#ead3c5"/>
+<rect x="50" y="800" width="50" height="50" fill="#ead3c5"/>
+<path transform="translate(50 800) rotate(90 25 25)" d="M0 0H50A50 50 0 0 1 0 50Z" fill="#cfa390"/>
+<rect x="950" y="800" width="50" height="50" fill="#b28370"/>
+<path transform="translate(950 800) rotate(90 25 25)" d="M12.5 12.5H37.5V37.5H12.5Z" fill="#cfa390"/>
+<rect x="0" y="850" width="100" height="100" fill="#cfa390"/>
+<path transform="translate(0 850) rotate(180 50 50)" d="M0 0H100L0 100Z" fill="#b28370"/>
+<rect x="100" y="850" width="150" height="150" fill="#ead3c5"/>
+<path transform="translate(100 850) rotate(270 75 75)" d="M0 75A75 75 0 0 1 150 75ZM0 150A75 75 0 0 1 150 150Z" fill="#cfa390"/>
+<rect x="800" y="850" width="150" height="150" fill="#ead3c5"/>
+<path transform="translate(800 850) rotate(270 75 75)" d="M0 0H150A150 150 0 0 1 0 150Z" fill="#5a382e"/>
+<rect x="950" y="850" width="50" height="50" fill="#b28370"/>
+<path transform="translate(950 850) rotate(180 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#5a382e"/>
+<path transform="translate(975 850) rotate(180 12.5 12.5)" d="M0 12.5A12.5 12.5 0 0 1 25 12.5Z" fill="#ead3c5"/>
+<path transform="translate(950 875) rotate(0 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#ead3c5"/>
+<path transform="translate(975 875) rotate(0 12.5 12.5)" d="M0 12.5A12.5 12.5 0 0 1 25 12.5Z" fill="#ead3c5"/>
+<rect x="950" y="900" width="50" height="50" fill="#cfa390"/>
+<path transform="translate(950 900) rotate(270 25 25)" d="M0 0H50A50 50 0 0 1 0 50Z" fill="#5a382e"/>
+<rect x="0" y="950" width="50" height="50" fill="#cfa390"/>
+<path transform="translate(0 950) rotate(180 25 25)" d="M0 25A25 25 0 0 1 50 25Z" fill="#b28370"/>
+<rect x="50" y="950" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(50 950) rotate(180 25 25)" d="M0 0H50L0 50Z" fill="#b28370"/>
+<rect x="950" y="950" width="50" height="50" fill="#8f5f4e"/>
+<path transform="translate(950 950) rotate(180 12.5 12.5)" d="M0 12.5A12.5 12.5 0 0 1 25 12.5Z" fill="#ead3c5"/>
+<path transform="translate(975 950) rotate(90 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#ead3c5"/>
+<path transform="translate(950 975) rotate(180 12.5 12.5)" d="M0 0H25L0 25Z" fill="#ead3c5"/>
+<path transform="translate(975 975) rotate(270 12.5 12.5)" d="M0 12.5A12.5 12.5 0 0 1 25 12.5Z" fill="#b28370"/>
+<rect x="0" y="1000" width="150" height="150" fill="#b28370"/>
+<path transform="translate(0 1000) rotate(180 75 75)" d="M0 0H150L0 150Z" fill="#8f5f4e"/>
+<rect x="150" y="1000" width="200" height="200" fill="#8f5f4e"/>
+<path transform="translate(150 1000) rotate(0 100 100)" d="M0 0H200A200 200 0 0 1 0 200Z" fill="#cfa390"/>
+<rect x="850" y="1000" width="100" height="100" fill="#ead3c5"/>
+<path transform="translate(850 1000) rotate(0 50 50)" d="M0 0H100L50 50ZM0 100H100L50 50Z" fill="#8f5f4e"/>
+<rect x="950" y="1000" width="50" height="50" fill="#8f5f4e"/>
+<path transform="translate(950 1000) rotate(270 25 25)" d="M0 25A25 25 0 0 1 50 25Z" fill="#b28370"/>
+<rect x="950" y="1050" width="50" height="50" fill="#b28370"/>
+<path transform="translate(950 1050) rotate(90 25 25)" d="M0 25A25 25 0 0 1 50 25ZM0 50A25 25 0 0 1 50 50Z" fill="#cfa390"/>
+<rect x="900" y="1100" width="50" height="50" fill="#8f5f4e"/>
+<path transform="translate(900 1100) rotate(270 25 25)" d="M12.5 12.5H37.5V37.5H12.5Z" fill="#cfa390"/>
+<rect x="950" y="1100" width="50" height="50" fill="#cfa390"/>
+<path transform="translate(950 1100) rotate(90 25 25)" d="M0 25A25 25 0 0 1 50 25ZM0 50A25 25 0 0 1 50 50Z" fill="#5a382e"/>
+<rect x="0" y="1150" width="100" height="100" fill="#ead3c5"/>
+<path transform="translate(0 1150) rotate(0 50 50)" d="M0 0H100A100 100 0 0 1 0 100Z" fill="#8f5f4e"/>
+<rect x="100" y="1150" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(100 1150) rotate(180 25 25)" d="M0 0H50L0 50Z" fill="#ead3c5"/>
+<rect x="850" y="1150" width="150" height="150" fill="#8f5f4e"/>
+<path transform="translate(850 1150) rotate(270 75 75)" d="M0 0H150L0 150Z" fill="#ead3c5"/>
+<rect x="100" y="1200" width="150" height="150" fill="#b28370"/>
+<path transform="translate(100 1200) rotate(0 75 75)" d="M0 0H150A150 150 0 0 1 0 150Z" fill="#8f5f4e"/>
+<rect x="0" y="1250" width="50" height="50" fill="#8f5f4e"/>
+<path transform="translate(0 1250) rotate(180 25 25)" d="M0 0H50L0 50Z" fill="#b28370"/>
+<rect x="50" y="1250" width="50" height="50" fill="#b28370"/>
+<path transform="translate(50 1250) rotate(90 25 25)" d="M0 25A25 25 0 0 1 50 25ZM0 50A25 25 0 0 1 50 50Z" fill="#cfa390"/>
+<rect x="0" y="1300" width="100" height="100" fill="#5a382e"/>
+<path transform="translate(0 1300) rotate(90 50 50)" d="M0 50A50 50 0 0 1 100 50ZM0 100A50 50 0 0 1 100 100Z" fill="#ead3c5"/>
+<rect x="350" y="1300" width="150" height="150" fill="#8f5f4e"/>
+<path transform="translate(350 1300) rotate(270 75 75)" d="M0 75A75 75 0 0 1 150 75ZM0 150A75 75 0 0 1 150 150Z" fill="#b28370"/>
+<rect x="650" y="1300" width="100" height="100" fill="#cfa390"/>
+<path transform="translate(650 1300) rotate(270 50 50)" d="M0 50A50 50 0 0 1 100 50ZM0 100A50 50 0 0 1 100 100Z" fill="#b28370"/>
+<rect x="900" y="1300" width="100" height="100" fill="#8f5f4e"/>
+<path transform="translate(900 1300) rotate(270 50 50)" d="M0 0H100L50 50ZM0 100H100L50 50Z" fill="#ead3c5"/>
+<rect x="100" y="1350" width="50" height="50" fill="#ead3c5"/>
+<path transform="translate(100 1350) rotate(270 25 25)" d="M0 25A25 25 0 0 1 50 25Z" fill="#cfa390"/>
+<rect x="150" y="1350" width="150" height="150" fill="#cfa390"/>
+<path transform="translate(150 1350) rotate(90 75 75)" d="M0 75A75 75 0 0 1 150 75ZM0 150A75 75 0 0 1 150 150Z" fill="#5a382e"/>
+<rect x="300" y="1350" width="50" height="50" fill="#b28370"/>
+<path transform="translate(300 1350) rotate(90 25 25)" d="M12.5 12.5H37.5V37.5H12.5Z" fill="#8f5f4e"/>
+<rect x="500" y="1350" width="50" height="50" fill="#8f5f4e"/>
+<path transform="translate(500 1350) rotate(180 25 25)" d="M0 0H50A50 50 0 0 1 0 50Z" fill="#5a382e"/>
+<rect x="550" y="1350" width="100" height="100" fill="#5a382e"/>
+<path transform="translate(550 1350) rotate(90 50 50)" d="M0 0H100A100 100 0 0 1 0 100Z" fill="#8f5f4e"/>
+<rect x="750" y="1350" width="100" height="100" fill="#cfa390"/>
+<path transform="translate(750 1350) rotate(0 50 50)" d="M0 0H100A100 100 0 0 1 0 100Z" fill="#8f5f4e"/>
+<rect x="850" y="1350" width="50" height="50" fill="#cfa390"/>
+<path transform="translate(850 1350) rotate(270 25 25)" d="M0 0H50L25 25ZM0 50H50L25 25Z" fill="#ead3c5"/>
+<rect x="0" y="1400" width="50" height="50" fill="#8f5f4e"/>
+<path transform="translate(0 1400) rotate(0 25 25)" d="M0 0H50L25 25ZM0 50H50L25 25Z" fill="#ead3c5"/>
+<rect x="50" y="1400" width="100" height="100" fill="#cfa390"/>
+<path transform="translate(50 1400) rotate(0 50 50)" d="M0 50A50 50 0 0 1 100 50Z" fill="#5a382e"/>
+<rect x="300" y="1400" width="50" height="50" fill="#cfa390"/>
+<path transform="translate(300 1400) rotate(0 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#b28370"/>
+<path transform="translate(325 1400) rotate(90 12.5 12.5)" d="M0 12.5A12.5 12.5 0 0 1 25 12.5Z" fill="#b28370"/>
+<path transform="translate(300 1425) rotate(90 12.5 12.5)" d="M0 0H25L0 25Z" fill="#b28370"/>
+<path transform="translate(325 1425) rotate(90 12.5 12.5)" d="M0 0H25L0 25Z" fill="#8f5f4e"/>
+<rect x="500" y="1400" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(500 1400) rotate(0 25 25)" d="M0 0H50A50 50 0 0 1 0 50Z" fill="#b28370"/>
+<rect x="650" y="1400" width="100" height="100" fill="#b28370"/>
+<path transform="translate(650 1400) rotate(0 50 50)" d="M0 0H100L50 50ZM0 100H100L50 50Z" fill="#cfa390"/>
+<rect x="850" y="1400" width="50" height="50" fill="#b28370"/>
+<path transform="translate(850 1400) rotate(90 25 25)" d="M0 25A25 25 0 0 1 50 25ZM0 50A25 25 0 0 1 50 50Z" fill="#8f5f4e"/>
+<rect x="900" y="1400" width="50" height="50" fill="#cfa390"/>
+<path transform="translate(900 1400) rotate(180 25 25)" d="M12.5 12.5H37.5V37.5H12.5Z" fill="#8f5f4e"/>
+<rect x="950" y="1400" width="50" height="50" fill="#b28370"/>
+<path transform="translate(950 1400) rotate(0 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#8f5f4e"/>
+<path transform="translate(975 1400) rotate(270 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#cfa390"/>
+<path transform="translate(950 1425) rotate(90 12.5 12.5)" d="M0 12.5A12.5 12.5 0 0 1 25 12.5Z" fill="#cfa390"/>
+<path transform="translate(975 1425) rotate(180 12.5 12.5)" d="M0 0H25L0 25Z" fill="#ead3c5"/>
+<rect x="0" y="1450" width="50" height="50" fill="#cfa390"/>
+<path transform="translate(0 1450) rotate(270 25 25)" d="M12.5 12.5H37.5V37.5H12.5Z" fill="#ead3c5"/>
+<rect x="300" y="1450" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(300 1450) rotate(90 25 25)" d="M0 25A25 25 0 0 1 50 25Z" fill="#b28370"/>
+<rect x="350" y="1450" width="50" height="50" fill="#8f5f4e"/>
+<path transform="translate(350 1450) rotate(270 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#ead3c5"/>
+<path transform="translate(375 1450) rotate(0 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#b28370"/>
+<path transform="translate(350 1475) rotate(270 12.5 12.5)" d="M0 0H25L0 25Z" fill="#cfa390"/>
+<path transform="translate(375 1475) rotate(0 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#cfa390"/>
+<rect x="400" y="1450" width="50" height="50" fill="#8f5f4e"/>
+<path transform="translate(400 1450) rotate(0 25 25)" d="M0 0H50A50 50 0 0 1 0 50Z" fill="#cfa390"/>
+<rect x="450" y="1450" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(450 1450) rotate(270 25 25)" d="M0 25A25 25 0 0 1 50 25Z" fill="#b28370"/>
+<rect x="500" y="1450" width="50" height="50" fill="#8f5f4e"/>
+<path transform="translate(500 1450) rotate(180 25 25)" d="M0 0H50A50 50 0 0 1 0 50Z" fill="#b28370"/>
+<rect x="550" y="1450" width="50" height="50" fill="#b28370"/>
+<path transform="translate(550 1450) rotate(90 12.5 12.5)" d="M0 12.5A12.5 12.5 0 0 1 25 12.5Z" fill="#5a382e"/>
+<path transform="translate(575 1450) rotate(180 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#cfa390"/>
+<path transform="translate(550 1475) rotate(90 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#ead3c5"/>
+<path transform="translate(575 1475) rotate(180 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#ead3c5"/>
+<rect x="600" y="1450" width="50" height="50" fill="#8f5f4e"/>
+<path transform="translate(600 1450) rotate(90 25 25)" d="M0 0H50L25 25ZM0 50H50L25 25Z" fill="#cfa390"/>
+<rect x="750" y="1450" width="50" height="50" fill="#b28370"/>
+<path transform="translate(750 1450) rotate(90 25 25)" d="M0 25A25 25 0 0 1 50 25ZM0 50A25 25 0 0 1 50 50Z" fill="#cfa390"/>
+<rect x="800" y="1450" width="50" height="50" fill="#ead3c5"/>
+<path transform="translate(800 1450) rotate(270 25 25)" d="M0 25A25 25 0 0 1 50 25Z" fill="#5a382e"/>
+<rect x="850" y="1450" width="50" height="50" fill="#b28370"/>
+<path transform="translate(850 1450) rotate(90 25 25)" d="M12.5 12.5H37.5V37.5H12.5Z" fill="#5a382e"/>
+<rect x="900" y="1450" width="50" height="50" fill="#cfa390"/>
+<path transform="translate(900 1450) rotate(180 12.5 12.5)" d="M0 0H25L0 25Z" fill="#5a382e"/>
+<path transform="translate(925 1450) rotate(90 12.5 12.5)" d="M0 0H25L0 25Z" fill="#5a382e"/>
+<path transform="translate(900 1475) rotate(180 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#5a382e"/>
+<path transform="translate(925 1475) rotate(270 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#8f5f4e"/>
+<rect x="950" y="1450" width="50" height="50" fill="#5a382e"/>
+<path transform="translate(950 1450) rotate(0 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#ead3c5"/>
+<path transform="translate(975 1450) rotate(270 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#ead3c5"/>
+<path transform="translate(950 1475) rotate(180 12.5 12.5)" d="M0 0H25A25 25 0 0 1 0 25Z" fill="#b28370"/>
+<path transform="translate(975 1475) rotate(0 12.5 12.5)" d="M0 0H25L0 25Z" fill="#b28370"/>
+<rect x="250" y="100" width="690" height="1300" rx="88" fill="#f6efe6"/>
+<clipPath id="p"><rect x="250" y="100" width="690" height="1300" rx="88"/></clipPath>
+<rect clip-path="url(#p)" x="210" y="60" width="800" height="1400" fill="#2e211d"/>
+<rect clip-path="url(#p)" x="268" y="122" width="690" height="1300" rx="88" fill="#f6efe6"/>
+<circle cx="789" cy="1235" r="95" fill="#1f5a5a"/>
+<text data-slot="title" data-font="dm-sans-700" x="302.9" y="323.2" font-size="189.2" fill="#2e211d">Digital</text>
+<text data-slot="title" data-font="dm-sans-700" x="309.6" y="452.9" font-size="93.4" fill="#2e211d">Minimalisme</text>
+<text data-slot="subtitle" data-font="dm-sans-500" x="316" y="540.9" font-size="38" fill="#2e211d">Simpan aplikasi yang berguna,</text>
+<text data-slot="subtitle" data-font="dm-sans-500" x="316" y="590.9" font-size="38" fill="#2e211d">lepaskan sisanya</text>
+<text data-slot="author" data-font="dm-sans-500" x="316" y="1322" font-size="37" fill="#2e211d">Iwan Kurniawan</text>
+</svg>
