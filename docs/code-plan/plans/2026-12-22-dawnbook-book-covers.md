@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-12-22-dawnbook-book-covers
-status: Draft
+status: InProgress
 version: 1
 runner_contract: true
 defaults:
@@ -419,6 +419,6 @@ All acceptance criteria hold with commands and exit codes recorded here, the rev
 | Gate | Answer | Date |
 |---|---|---|
 | `Spec` | Approve | 2026-12-22 |
-| `Plan` | Pending | |
+| `Plan` | Approve | 2026-12-22 |
 | `Subtitles` | Pending | |
 | `Batch 1` to `Batch 4` | Pending | |
