@@ -1,13 +1,14 @@
 {
   "type": "comic",
   "subtitle": "Cara betah di tempat baru saat semuanya terasa asing",
-  "concept": "One full-page comic panel, seen from under water. A round orange fish has just been swept in by the current from the upper left, eyes wide, and hangs in the middle of choppy water while a jellyfish and a spiky stranger stare back from the edges. Halftone dots thicken with the depth. The title rides on the crest of the wave at the top, each line tilted a little differently. Deep sea blue is the salt water, orange makes the newcomer impossible to miss, thick ink outlines hold it together.",
+  "concept": "One full-page comic panel, cut at the waterline. A round orange fish has just been swept in by the current from the left, eyes wide, and hangs under choppy waves while a jellyfish and a spiky stranger stare at it from the edges. Halftone dots thicken with the depth. The title climbs with the crests, each line tilted a little differently, and the subtitle sits in a caption box. Deep sea blue is the salt water, orange makes the newcomer impossible to miss, thick ink outlines hold it together.",
   "palette": [
     "#0a8fa8",
     "#ff8a3a",
     "#e6f7f2",
     "#0c1f28",
-    "#ffd84a"
+    "#ffd84a",
+    "#0b5468"
   ],
   "fonts": [
     "gabarito-900",

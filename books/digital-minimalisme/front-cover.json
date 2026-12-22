@@ -1,12 +1,14 @@
 {
   "type": "geometric",
   "subtitle": "Simpan aplikasi yang berguna, lepaskan sisanya",
-  "concept": "All four edges of the cover are packed with small squares, half circles and triangles, tight as a cluttered room. In the middle a tall empty rectangle with the proportions of a phone has been cleared, and inside it sit only the title at the top and one small dark teal circle far below. The emptiness is the picture. Dusty clay tones keep the clutter dull, like things nobody has touched for years, the cleared space is chalk white like a fresh wall, and the teal circle is what was worth keeping.",
+  "concept": "The cover is packed edge to edge with squares, half circles and triangles, tight as a cluttered room. A tall rounded rectangle with the shape of a phone, set off centre with a dark edge, has been cleared out of it, and it holds only the title at the top and one dark teal circle at the bottom, where a home button would sit. The emptiness is the picture. Clay tones keep the clutter dull, the cleared space is chalk white like a fresh wall, and the teal circle is what was worth keeping.",
   "palette": [
-    "#c9aea2",
+    "#cfa390",
+    "#8f5f4e",
+    "#b28370",
+    "#ead3c5",
+    "#5a382e",
     "#f6efe6",
-    "#8a6d63",
-    "#a98d82",
     "#1f5a5a",
     "#2e211d"
   ],
