@@ -150,6 +150,8 @@ describe("cover brief", () => {
     ["type", "poster"],
     ["type", undefined],
     ["subtitle", " "],
+    ["subtitle", "Bias: sebab dan akibat"],
+    ["subtitle", "Bias \u2014 sebab dan akibat"],
     ["concept", ""],
     ["palette", ["blue"]],
     ["palette", []],

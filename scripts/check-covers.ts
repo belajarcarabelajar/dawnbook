@@ -109,7 +109,7 @@ export function checkCovers(root: string, opts: { book?: string } = {}): CoverVi
     }
     const file = path.join(root, "books", book, COVER_FILE);
     if (!fs.existsSync(file)) {
-      violations.push({ book, rule: "missing-cover", message: `no ${COVER_FILE}; write one by the cover contract in GEMINI.md section 27` });
+      violations.push({ book, rule: "missing-cover", message: `no ${COVER_FILE}; write one by the cover contract in docs/rules/covers.md` });
       continue;
     }
     for (const [rule, message] of coverRules(fs.readFileSync(file, "utf8"))) violations.push({ book, rule, message });

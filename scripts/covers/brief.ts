@@ -24,7 +24,7 @@ const listOf = (v: unknown, ok: (item: unknown) => boolean) => Array.isArray(v) 
 
 const FIELDS: Record<keyof CoverBrief, [expected: string, ok: (v: unknown) => boolean]> = {
   type: ["one of " + COVER_TYPES.join(", "), (v) => COVER_TYPES.includes(v as CoverType)],
-  subtitle: ["a sentence", filled],
+  subtitle: ["one phrase without a colon or an em dash", (v) => filled(v) && !/[:\u2014]/.test(v)],
   concept: ["a sentence", filled],
   palette: ["a list of #rrggbb colours", (v) => listOf(v, (c) => typeof c === "string" && /^#[0-9a-f]{6}$/i.test(c))],
   fonts: ["a list of ids from scripts/covers/fonts.ts", (v) => listOf(v, (f) => COVER_FONTS.includes(f as string))],

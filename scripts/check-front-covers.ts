@@ -141,10 +141,18 @@ function textFindings(slots: OutlinedSlot[], bookDir: string, brief: CoverBrief 
 
 /** Byte offsets of the pixels that the slot, drawn alone, fills completely with its fill colour. */
 function glyphPixels(slot: OutlinedSlot, fill: Rgb): number[] {
-  const alone = rasterize('<svg xmlns="http://www.w3.org/2000/svg" viewBox="' + VIEWBOX + '">' + slot.path + "</svg>", WIDTH).pixels;
+  // Only the text's own box is drawn; on whole units its pixels line up with the full canvas.
+  const left = Math.max(0, Math.floor(slot.box.left));
+  const top = Math.max(0, Math.floor(slot.box.top));
+  const width = Math.min(WIDTH, Math.ceil(slot.box.right)) - left;
+  const height = Math.min(HEIGHT, Math.ceil(slot.box.bottom)) - top;
+  if (width <= 0 || height <= 0) return [];
+  const alone = rasterize('<svg xmlns="http://www.w3.org/2000/svg" viewBox="' + [left, top, width, height].join(" ") + '" width="' + width + '" height="' + height + '">' + slot.path + "</svg>", width).pixels;
   const offsets: number[] = [];
   for (let i = 0; i < alone.length; i += 4) {
-    if (alone[i + 3] === 255 && alone[i] === fill[0] && alone[i + 1] === fill[1] && alone[i + 2] === fill[2]) offsets.push(i);
+    if (alone[i + 3] !== 255 || alone[i] !== fill[0] || alone[i + 1] !== fill[1] || alone[i + 2] !== fill[2]) continue;
+    const pixel = i / 4;
+    offsets.push(((top + Math.floor(pixel / width)) * WIDTH + left + (pixel % width)) * 4);
   }
   return offsets;
 }
@@ -154,6 +162,11 @@ function pixelFindings(svg: string, slots: OutlinedSlot[]): Finding[] {
   if (full.height !== HEIGHT) return [["bad-viewbox", "the file draws at " + WIDTH + "x" + full.height + "; its width and height must match the canvas, " + WIDTH + " and " + HEIGHT]];
   const shown = full.pixels;
   const artwork = rasterize(slots.reduce((rest, slot) => rest.replace(slot.path, ""), svg), WIDTH).pixels;
+
+  // A see-through canvas shows the page behind it, whose colour depends on the theme.
+  let clear = 0;
+  for (let i = 3; i < artwork.length; i += 4) if (artwork[i] < 255) clear++;
+  if (clear > 0) return [["background", clear + " pixels are see-through; fill the whole canvas with an opaque background"]];
 
   const findings: Finding[] = [];
   for (const slot of slots) {
@@ -165,8 +178,7 @@ function pixelFindings(svg: string, slots: OutlinedSlot[]): Finding[] {
       continue;
     }
 
-    // A see-through canvas shows the page behind it, whose colour depends on the theme.
-    const behind = Float64Array.from(glyphs, (i) => (artwork[i + 3] < 255 ? 1 : contrast(fill, rgbAt(artwork, i)))).sort();
+    const behind = Float64Array.from(glyphs, (i) => contrast(fill, rgbAt(artwork, i))).sort();
     const measured = behind[Math.floor(behind.length / 10)];
     const edge = slot.stroke && slot.strokeWidth >= MIN_CARRYING_STROKE ? contrast(fill, hexRgb(slot.stroke)) : 0;
     const ratio = Math.max(measured, edge);
@@ -233,6 +245,9 @@ function selectBooks(root: string, listed: string[], named: string[]): string[] 
   if (unknown.length > 0) throw new Error("no listed book named " + unknown.map(quoted).join(", ") + " under " + path.join(root, "books"));
   return listed.filter((slug) => named.includes(slug));
 }
+
+/** The file a violation asks to change, from the repository root. */
+export const violationFile = (v: CoverViolation) => "books/" + v.book + "/" + (BRIEF_RULES.has(v.rule) ? BRIEF_FILE : FRONT_COVER_FILE);
 
 /** Violations sorted by book; a rule about the whole set has the book "*". */
 export function checkFrontCovers(root: string, opts: { books?: string[]; briefsOnly?: boolean } = {}): CoverViolation[] {
@@ -304,7 +319,7 @@ if (import.meta.main) {
     process.exit(2);
   }
   const violations = checkFrontCovers(options.root, options);
-  for (const v of violations) console.log("books/" + v.book + "/" + (BRIEF_RULES.has(v.rule) ? BRIEF_FILE : FRONT_COVER_FILE) + " [" + v.rule + "] " + v.message);
+  for (const v of violations) console.log(violationFile(v) + " [" + v.rule + "] " + v.message);
   console.log("TOTAL: " + violations.length + " front cover violations");
   process.exit(violations.length === 0 ? 0 : 1);
 }

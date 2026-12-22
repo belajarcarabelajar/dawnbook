@@ -16,11 +16,14 @@ Every listed book has one. Premium books (section 30 of `GEMINI.md`) are not lis
 Start when the chapters and `SUMMARY.md` are final.
 
 1. **Read the book:** `book.toml`, `SUMMARY.md`, chapter 1 and the chapters that hold its strongest image or comparison.
-2. **Write the brief,** `books/<slug>/front-cover.json` (fields below). Compare it with the briefs of the other books, so that type, main colour and first font are not all the same as in one of them.
+2. **Write the brief,** `books/<slug>/front-cover.json` (fields below). Compare it with the other books, so that type, background colour and first font are not all the same as in one of them:
+   ```bash
+   jq -r '[input_filename, .type, .palette[0], .fonts[0]] | @tsv' books/*/front-cover.json
+   ```
 3. **Check it:** `HEAVY_LOCAL=one-cover bun run check:front-covers --book <slug> --briefs-only`.
 4. **Draw** `books/<slug>/front-cover.svg` (format and design rules below).
-5. **Look at it:** `bun run covers:preview <slug> --out <dir>` writes `<slug>.png` (1000 px wide) and `shelf.png` (as small as on a phone). Open both, name the weakest part, fix it, and look again; at least two rounds.
-6. **Check it:** `HEAVY_LOCAL=one-cover bun run check:front-covers --book <slug>` exits 0.
+5. **Look at it:** `bun run covers:preview <slug> --out <dir>` writes `<slug>.png` (1000 px wide) and `shelf.png` (as small as on a phone). Open both, name the weakest part, fix it, and look again; at least two rounds. Then pass two or three other slugs too: `sheet.png` and `shelf.png` show the covers side by side.
+6. **Check it:** `HEAVY_LOCAL=one-cover bun run check:front-covers --book <slug>` exits 0, and so does the run without `--book`, which also counts how often each type is used.
 7. **Show the owner** the subtitle and the cover (on this PC: `gwenview <dir>/<slug>.png`) and wait for approval before the book ships.
 
 ### The brief
@@ -38,7 +41,7 @@ Start when the chapters and `SUMMARY.md` are final.
 
 - `palette` starts with the background colour. `fonts` lists exactly the fonts the text slots use, the main title font first (ids in `scripts/covers/fonts.ts`).
 - `motifs` names the chapter each drawn thing comes from, relative to `src/`. A motif the book does not mention does not belong on the cover.
-- **Subtitle:** one everyday Indonesian phrase of about 32 to 60 characters that says what the reader gets. It claims nothing the chapters do not say. No colon, em dash, hyperbole or literal translation of an English term, and a sentence shape that other subtitles have not worn out.
+- **Subtitle:** one everyday Indonesian phrase of about 32 to 60 characters that says what the reader gets. It claims nothing the chapters do not say. No colon, em dash, hyperbole or literal translation of an English term, and a sentence shape that other subtitles have not worn out. The check refuses a colon and an em dash; the rest is judged by eye, like the order of the fonts and whether the palette matches the drawing.
 
 | Type | The cover is carried by | Suits |
 |---|---|---|
@@ -55,13 +58,13 @@ No type may cover more than 25% of the books.
 
 ### File format
 
-- `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">`, at most 100 KB, with an opaque background. The same elements are allowed as in `cover.svg` below; filters, gradients, masks and patterns work.
+- `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">`, at most 100 KB, with an opaque background up to every edge. The same elements are allowed as in `cover.svg` below; filters, gradients, masks and patterns work.
 - Text is written only as slots, directly under `<svg>` and never inside a group. The renderer turns them into outlines, so no font is needed where the cover is shown:
   ```xml
   <text data-slot="title" data-font="dm-sans-800" x="60" y="220" font-size="150" fill="#2a1519">Elastisitas</text>
   ```
-- `data-slot` is `title`, `subtitle` or `author`. Optional: `text-anchor`, `letter-spacing`, `transform="rotate(angle x y)"`, `stroke` with `stroke-width`, `data-case="upper"`, `data-shadow="dx dy #rrggbb"`. Any other attribute fails.
-- The title slots, joined with a space in document order, equal the `book.toml` title; the subtitle slots equal the brief's subtitle; one author slot equals the author. Break lines between words, never inside one.
+- Required: `data-slot` (`title`, `subtitle` or `author`), `data-font`, `x`, `y`, `font-size` and `fill` (`#rrggbb`), with the values in double quotes. The fonts hold Latin letters only. Optional: `text-anchor`, `letter-spacing`, `transform="rotate(angle x y)"`, `stroke` with `stroke-width`, `data-case="upper"`, `data-shadow="dx dy #rrggbb"`. Any other attribute fails.
+- The title slots, joined with a space in document order, equal the `book.toml` title; the subtitle slots equal the brief's subtitle; one author slot equals the author (several authors are joined with a comma and a space). With `data-case="upper"` the text is still typed as in `book.toml`. Break lines between words, never inside one.
 - Largest title slot at least 90 units (better 120 or more), other title slots at least 44. Text stays 30 units inside the edge, better 55 to 70.
 
 ### Design rules
@@ -74,7 +77,7 @@ No type may cover more than 25% of the books.
 
 ### What the check covers
 
-`check:front-covers` [`--book <slug>`] [`--books-file <file>`] [`--briefs-only`]. Without `--book` it reads all listed books. Rules: `missing-brief`, `brief`, `motif-chapter`, `missing-cover`, `title`, `subtitle`, `author`, `brief-fonts`, `slot`, `title-size`, `bounds`, `contrast` (3:1 for the title, 4.5:1 for subtitle and author, measured on the drawn pixels), `covered` (artwork over the text), `similar` (thumbnail distance to another cover below 22), `variety`, and the safety rules of the square illustration. It cannot judge whether a cover is good or true to the book; step 5 and the owner do.
+`check:front-covers` [`--book <slug>`] [`--books-file <file>`] [`--briefs-only`] [`--root <dir>`]. Without `--book` and `--books-file` it reads all listed books. Rules: `missing-brief`, `brief`, `motif-chapter`, `missing-cover`, `title`, `subtitle`, `author`, `brief-fonts`, `slot`, `title-size`, `bounds`, `contrast` (3:1 for the title, 4.5:1 for subtitle and author, measured on the drawn pixels), `covered` (artwork over the text), `background` (a see-through spot), `similar` (thumbnail distance to another cover below 22), `variety`, and the safety rules of the square illustration. It cannot judge whether a cover is good or true to the book; step 5 and the owner do.
 
 ### How the build uses it
 

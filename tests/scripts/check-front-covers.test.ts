@@ -2,7 +2,7 @@ import { afterAll, describe, expect, test } from "bun:test";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { checkFrontCovers } from "../../scripts/check-front-covers";
+import { checkFrontCovers, violationFile } from "../../scripts/check-front-covers";
 
 const ROOT = path.resolve(import.meta.dir, "../..");
 const SCRATCH = fs.mkdtempSync(path.join(os.tmpdir(), "check-front-covers-"));
@@ -67,6 +67,16 @@ function library(books: Record<string, Files>): string {
 const pair = (changed: Files = {}) => library({ alfa: book(LIGHT, changed), beta: book(DARK) });
 const found = (root: string, opts?: Parameters<typeof checkFrontCovers>[1]) => checkFrontCovers(root, opts).map((v) => v.book + " " + v.rule);
 
+test("a canvas with a see-through edge is refused, because the page would show through", () => {
+  const narrow = redrawn((svg) => svg.replace('<rect width="1000"', '<rect x="20" width="960"'));
+  expect(found(pair(narrow))).toEqual(["alfa background"]);
+});
+
+test("a violation names the file to change", () => {
+  const named = (rule: string) => violationFile({ book: "alfa", rule, message: "" });
+  expect([named("brief"), named("title")]).toEqual(["books/alfa/front-cover.json", "books/alfa/front-cover.svg"]);
+});
+
 describe("a valid pair", () => {
   test("two finished books have no violations", () => {
     expect(checkFrontCovers(pair())).toEqual([]);
@@ -99,7 +109,7 @@ describe("each rule", () => {
     ["an author under 4.5:1", "contrast", redrawn((s) => s.replace('y="1400" font-size="60" fill="#111111"', 'y="1400" font-size="60" fill="#777777"')), /"Iwan Kurniawan"/],
     ["a title half on dark artwork", "contrast", under('<rect x="0" y="0" width="150" height="320" fill="#222222"/>'), /"Bias"/],
     ["a stroke too thin to carry the text", "contrast", redrawn((s) => s.replace('font-size="200" fill="#111111"', 'font-size="200" fill="#ffffff" stroke="#111111" stroke-width="6"')), /"Bias"/],
-    ["text on an unpainted canvas", "contrast", redrawn((s) => s.replace(/<rect [^>]*>/, '<rect y="600" width="1000" height="900" fill="#ffffff"/><rect y="310" width="1000" height="290" fill="#ffffff"/>')), /"Bias"/],
+    ["text on an unpainted canvas", "background", redrawn((s) => s.replace(/<rect [^>]*>/, '<rect y="600" width="1000" height="900" fill="#ffffff"/><rect y="310" width="1000" height="290" fill="#ffffff"/>')), /opaque background/],
     ["artwork over the text", "covered", over('<rect x="0" y="0" width="120" height="320" fill="#c0392b"/>'), /"Bias"/],
     ["plain text", "forbidden-element", over("<text>Halo</text>"), /<text>.*data-slot/],
     ["an embedded image", "forbidden-element", over('<image width="5" height="5"/>'), /<image>/],
