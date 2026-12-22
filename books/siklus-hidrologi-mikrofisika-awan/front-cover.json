@@ -1,14 +1,15 @@
 {
   "type": "scene",
   "subtitle": "Perjalanan air dari laut sampai turun lagi sebagai hujan",
-  "concept": "One towering storm cloud stands over the sea, split down the middle: the left half is the white cloud seen from outside, the right half is cut open like a drawing in section, with six-sided ice crystals under the flat spreading top and round drops that grow toward the base. Below it the loop closes: on the left vapour rises past a low sun, on the right rain falls back into the water. The title spans the apricot sky as wide as the cloud top beneath it, because the heat of the sun is what lifts the water in the first place.",
+  "concept": "One towering storm cloud with a spreading anvil top stands over the sea, drawn in a single outline. Its right side is opened like a drawing in section, along an edge that follows the billows: six-sided ice crystals in the high cold part, round drops that grow toward the base below. Under the same cloud the loop closes, as vapour curls up past a low sun on the left and a broad shaft of rain falls back into the water on the right. The title spans the apricot sky above the anvil, because the heat of the sun is what lifts the water in the first place.",
   "palette": [
     "#f7b267",
     "#23305c",
     "#ffffff",
     "#bccae8",
     "#1f7f86",
-    "#ee5f35"
+    "#ee5f35",
+    "#5c6f9e"
   ],
   "fonts": [
     "ibm-plex-sans-condensed-700",
