@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<filter id="gr" x="0" y="0" width="1" height="1">
+<feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="4"/>
+<feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0.9 0 0 0 -0.33"/>
+</filter>
+</defs>
+<rect x="0" y="0" width="1000" height="1500" fill="#12372a" />
+<text data-slot="title" data-font="young-serif-400" x="70" y="140" font-size="48.0" fill="#f3ddb0">Analisis Ekspresif Novel</text>
+<text data-slot="title" data-font="young-serif-400" x="64" y="310" font-size="149.0" fill="#ffc53d">9 Summers</text>
+<circle cx="116" cy="430" r="38" fill="#ffc53d" />
+<circle cx="212" cy="430" r="38" fill="#ffc53d" />
+<circle cx="308" cy="430" r="38" fill="#ffc53d" />
+<circle cx="404" cy="430" r="38" fill="#ffc53d" />
+<circle cx="500" cy="430" r="38" fill="#ffc53d" />
+<circle cx="596" cy="430" r="38" fill="#ffc53d" />
+<circle cx="692" cy="430" r="38" fill="#ffc53d" />
+<circle cx="788" cy="430" r="38" fill="#ffc53d" />
+<circle cx="884" cy="430" r="38" fill="#ffc53d" />
+<text data-slot="title" data-font="young-serif-400" x="64" y="760" font-size="146.3" fill="#e8683a">10 Autumns</text>
+<g transform="translate(110 900) rotate(-24)">
+<path d="M0 -62 C44 -30 44 26 0 62 C-44 26 -44 -30 0 -62Z" fill="#e8683a" />
+<path d="M0 -40 L0 86" stroke="#12372a" stroke-width="6"/>
+</g>
+<g transform="translate(305 900) rotate(18)">
+<path d="M0 -62 C44 -30 44 26 0 62 C-44 26 -44 -30 0 -62Z" fill="#c9482b" />
+<path d="M0 -40 L0 86" stroke="#12372a" stroke-width="6"/>
+</g>
+<g transform="translate(500 900) rotate(40)">
+<path d="M0 -62 C44 -30 44 26 0 62 C-44 26 -44 -30 0 -62Z" fill="#f08a4b" />
+<path d="M0 -40 L0 86" stroke="#12372a" stroke-width="6"/>
+</g>
+<g transform="translate(695 900) rotate(-12)">
+<path d="M0 -62 C44 -30 44 26 0 62 C-44 26 -44 -30 0 -62Z" fill="#e8683a" />
+<path d="M0 -40 L0 86" stroke="#12372a" stroke-width="6"/>
+</g>
+<g transform="translate(890 900) rotate(30)">
+<path d="M0 -62 C44 -30 44 26 0 62 C-44 26 -44 -30 0 -62Z" fill="#c9482b" />
+<path d="M0 -40 L0 86" stroke="#12372a" stroke-width="6"/>
+</g>
+<g transform="translate(110 1070) rotate(12)">
+<path d="M0 -62 C44 -30 44 26 0 62 C-44 26 -44 -30 0 -62Z" fill="#f08a4b" />
+<path d="M0 -40 L0 86" stroke="#12372a" stroke-width="6"/>
+</g>
+<g transform="translate(305 1070) rotate(-38)">
+<path d="M0 -62 C44 -30 44 26 0 62 C-44 26 -44 -30 0 -62Z" fill="#e8683a" />
+<path d="M0 -40 L0 86" stroke="#12372a" stroke-width="6"/>
+</g>
+<g transform="translate(500 1070) rotate(22)">
+<path d="M0 -62 C44 -30 44 26 0 62 C-44 26 -44 -30 0 -62Z" fill="#c9482b" />
+<path d="M0 -40 L0 86" stroke="#12372a" stroke-width="6"/>
+</g>
+<g transform="translate(695 1070) rotate(-18)">
+<path d="M0 -62 C44 -30 44 26 0 62 C-44 26 -44 -30 0 -62Z" fill="#f08a4b" />
+<path d="M0 -40 L0 86" stroke="#12372a" stroke-width="6"/>
+</g>
+<g transform="translate(890 1070) rotate(46)">
+<path d="M0 -62 C44 -30 44 26 0 62 C-44 26 -44 -30 0 -62Z" fill="#e8683a" />
+<path d="M0 -40 L0 86" stroke="#12372a" stroke-width="6"/>
+</g>
+<text data-slot="title" data-font="young-serif-400" x="70" y="1225" font-size="48.0" fill="#f3ddb0">Karya Iwan Setyawan</text>
+<text data-slot="subtitle" data-font="young-serif-400" x="70" y="1300" font-size="36.9" fill="#f3ddb0">Membaca jejak hidup pengarang di balik cerita</text>
+<text data-slot="author" data-font="young-serif-400" x="70" y="1420" font-size="40.0" fill="#ffc53d">Kania Salsabila</text>
+</svg>
