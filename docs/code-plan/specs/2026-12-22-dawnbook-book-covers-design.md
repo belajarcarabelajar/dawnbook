@@ -1,6 +1,6 @@
 # Spec: book covers for every listed Dawnbook
 
-- **Status:** Draft
+- **Status:** Approved (`Spec` gate, 2026-12-22)
 - **Date:** 2026-12-22
 - **Path:** Architectural (a new cover pipeline, a new homepage card, a caching exception and changed repository rules)
 - **Related:** [spike report](../spikes/2026-12-22-book-covers/report.md)
@@ -140,4 +140,4 @@ flowchart LR
 | `Section` (homepage) | Approve | 2026-12-22 |
 | `System` | Approve | 2026-12-22 |
 | `Caching` | Yes, only the covers folder | 2026-12-22 |
-| `Spec` | Pending | |
+| `Spec` | Approve | 2026-12-22 |
