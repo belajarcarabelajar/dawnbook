@@ -1,0 +1,25 @@
+{
+  "type": "object-metaphor",
+  "subtitle": "Kalau pasar dibiarkan mengatur dirinya sendiri",
+  "concept": "One oversized black referee whistle hangs unused on a red cord that drops from the top edge and loops once around the title. The book compares the state to a referee who only blows for a foul, so a silent whistle is the whole argument. The title is stacked in tall letters in the upper half and the whistle fills the lower half. The ground is left plain white because nobody steps in, black is the referee kit, and red and a small touch of yellow on the cord clip are the two cards.",
+  "palette": [
+    "#fafaf4",
+    "#15130f",
+    "#d3291f",
+    "#f6c51b"
+  ],
+  "fonts": [
+    "anton-400",
+    "archivo-600"
+  ],
+  "motifs": [
+    {
+      "what": "referee whistle that is blown only for a foul",
+      "chapter": "content/05_peran-terbatas-pemerintah.md"
+    },
+    {
+      "what": "the state as a referee, never the coach",
+      "chapter": "content/01_pengantar-ekonomi-laissez-faire.md"
+    }
+  ]
+}

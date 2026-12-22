@@ -1,0 +1,29 @@
+{
+  "type": "typographic",
+  "subtitle": "Kata yang naik derajat dan kata yang jadi kasar",
+  "concept": "The two long title words behave like two exchange-rate lines: \"Pejorasi\" slopes down from the upper left in a rusted, fading coral, and \"Ameliorasi\" climbs from the lower left in clear pale gold, with the small \"dan\" where the two lines meet at the right. Thin chart rules run behind them and there is no other picture. Dark plum, an old formal colour, lets the dull word and the bright word show their change in worth.",
+  "palette": [
+    "#47183f",
+    "#f6d98b",
+    "#d9705c",
+    "#8a4f7d"
+  ],
+  "fonts": [
+    "newsreader-800",
+    "newsreader-600i"
+  ],
+  "motifs": [
+    {
+      "what": "the worth of a word rising or falling like a currency",
+      "chapter": "content/01_pengantar-perubahan-makna-kata.md"
+    },
+    {
+      "what": "a word raised to a higher rank",
+      "chapter": "content/02_konsep-dasar-ameliorasi.md"
+    },
+    {
+      "what": "a word that loses its former standing",
+      "chapter": "content/04_konsep-dasar-pejorasi.md"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "type": "scene",
+  "subtitle": "Dari sandiwara radio sampai layar ponsel",
+  "concept": "Night in a small Korean village yard, drawn entirely in greys: the backs of neighbours of all ages crowd around one old wooden television set under a tiled eave. Only the light from the screen has colour, spilling coral, yellow and blue over the nearest shoulders and the snow. The title sits large in the dark sky above the roof line. Charcoal grey with one burst of colour tells the book's story in a single picture, from black-and-white broadcasts to the colour switch of 1980.",
+  "palette": [
+    "#2b2d33",
+    "#ff6b5e",
+    "#ffd166",
+    "#4fb3d9",
+    "#8d919b",
+    "#f4f1ea"
+  ],
+  "fonts": [
+    "dm-serif-display-400",
+    "dm-sans-600"
+  ],
+  "motifs": [
+    {
+      "what": "whole village gathered in the one house with a television",
+      "chapter": "content/02_era-hitam-putih-dan-formasi-dasar-1960-an-kelahiran-sang-raksasa-layar-kaca.md"
+    },
+    {
+      "what": "people crowding around the only radio in the village",
+      "chapter": "content/01_akar-awal-era-drama-radio-dan-kelahiran-televisi.md"
+    },
+    {
+      "what": "colour arriving in a grey world",
+      "chapter": "content/03_revolusi-tv-berwarna-dan-ekspansi-genre-1970-an-1980-an.md"
+    },
+    {
+      "what": "snowy winter setting",
+      "chapter": "content/05_gelombang-hallyu-pertama-ledakan-di-asia-awal-2000-an.md"
+    }
+  ]
+}

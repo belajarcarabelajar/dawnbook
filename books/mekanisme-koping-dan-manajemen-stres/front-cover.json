@@ -1,0 +1,26 @@
+{
+  "type": "texture",
+  "subtitle": "Yang bisa kamu lakukan saat tekanan datang",
+  "concept": "Layers of torn, grainy paper cover the whole page: sharp mountain peaks at the top grow lower and rounder layer by layer until the bottom is a slow, flat swell. The title rests in the calm lower half, so the eye travels from tension to rest. A muted sage that deepens downwards into pine replaces alarm red, because the book treats stress as something to steady, and one thin coral edge marks the highest peak.",
+  "palette": [
+    "#b9c6a3",
+    "#eef1e4",
+    "#6f8a6a",
+    "#22382c",
+    "#e8795f"
+  ],
+  "fonts": [
+    "marcellus-400",
+    "dm-sans-500"
+  ],
+  "motifs": [
+    {
+      "what": "calm waves in place of steep mountain peaks (the cortisol curve)",
+      "chapter": "content/08_pilar-gaya-hidup-untuk-ketahanan-stres.md"
+    },
+    {
+      "what": "high waves around a small boat in a storm of panic",
+      "chapter": "content/05_grounding-teknik-membumi-saat-panik.md"
+    }
+  ]
+}

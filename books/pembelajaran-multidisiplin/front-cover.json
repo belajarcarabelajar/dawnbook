@@ -1,0 +1,31 @@
+{
+  "type": "handwritten",
+  "subtitle": "Melihat satu masalah lewat beberapa bidang ilmu",
+  "concept": "One rainy hillside village sketched across a window with four panes, and each pane is drawn by a different hand with a different pen: wind arrows and clouds in blue, trees and roots in green, coins and a falling line in red, people talking at their doors in black. The hill line runs on through all four. The title is brushed above the window. Brown packing paper is the shared sheet that lets four inks lie side by side.",
+  "palette": [
+    "#d8b98a",
+    "#1f4f8f",
+    "#2e6b3c",
+    "#b5372c",
+    "#211a14",
+    "#fbf3e2"
+  ],
+  "fonts": [
+    "caveat-brush-400",
+    "shantell-sans-600"
+  ],
+  "motifs": [
+    {
+      "what": "one problem seen through the windows of different sciences",
+      "chapter": "content/02_membedakan-multidisiplin-interdisiplin-dan-transdisiplin.md"
+    },
+    {
+      "what": "weather, ecosystem, money and people in a climate study",
+      "chapter": "content/02_membedakan-multidisiplin-interdisiplin-dan-transdisiplin.md"
+    },
+    {
+      "what": "climate change studied by four kinds of experts",
+      "chapter": "content/01_pengantar-pembelajaran-multidisiplin.md"
+    }
+  ]
+}

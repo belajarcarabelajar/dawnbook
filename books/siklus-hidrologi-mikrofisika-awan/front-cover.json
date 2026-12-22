@@ -1,0 +1,34 @@
+{
+  "type": "scene",
+  "subtitle": "Perjalanan air dari laut sampai turun lagi sebagai hujan",
+  "concept": "One towering storm cloud rises from the sea and is cut open like a drawing in section: round drops in its lower half, six-sided ice crystals under its flat spreading top, and rain falling back into the water at the foot. The title sits in the open sky at the top above the cloud, on the apricot of low sunlight, because the heat of the sun is what lifts the water in the first place.",
+  "palette": [
+    "#f7b267",
+    "#23305c",
+    "#ffffff",
+    "#5c6f9e",
+    "#1f7f86"
+  ],
+  "fonts": [
+    "ibm-plex-sans-condensed-700",
+    "ibm-plex-sans-condensed-500"
+  ],
+  "motifs": [
+    {
+      "what": "A towering cumulonimbus with a flat, spreading top",
+      "chapter": "content/11_klasifikasi-dan-morfologi-awan.md"
+    },
+    {
+      "what": "Sea, sun and rain as one loop",
+      "chapter": "content/01_pengantar-siklus-hidrologi-global.md"
+    },
+    {
+      "what": "Round drops in the warm part of the cloud",
+      "chapter": "content/07_mikrofisika-awan-hangat.md"
+    },
+    {
+      "what": "Six-sided ice crystals in the cold part",
+      "chapter": "content/08_mikrofisika-awan-dingin-dan-inti-es.md"
+    }
+  ]
+}

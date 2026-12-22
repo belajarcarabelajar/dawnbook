@@ -1,0 +1,26 @@
+{
+  "type": "diagram",
+  "subtitle": "Memilih dengan tabel skor saat semua opsi menarik",
+  "concept": "The worked table of chapter 1 drawn as areas: two rows on a square grid, each with a block 5 cells wide and a block 3 cells wide (the weights), 4 and 2 cells high in the first row, 3 and 5 cells high in the second (the scores). The first row fills 26 cells in grey, the second 30 cells in vermilion, so the winner is visible without a single digit. Title on top, subtitle under the grid. The pale ground is squared exercise paper, the most ordinary place to draw a table, and vermilion marks only the winner.",
+  "palette": [
+    "#f1f4f6",
+    "#18202e",
+    "#e8432d",
+    "#98a5b3",
+    "#cfd8e0"
+  ],
+  "fonts": [
+    "ibm-plex-mono-700",
+    "ibm-plex-mono-500"
+  ],
+  "motifs": [
+    {
+      "what": "two options scored on two criteria with weights 5 and 3, totals 26 and 30",
+      "chapter": "content/01_matriks-keputusan-decision-matrix.md"
+    },
+    {
+      "what": "score multiplied by weight, shown as an area",
+      "chapter": "content/08_langkah-5-perhitungan-skor-berbobot.md"
+    }
+  ]
+}

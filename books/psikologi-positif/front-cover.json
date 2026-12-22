@@ -1,0 +1,30 @@
+{
+  "type": "handwritten",
+  "subtitle": "Merawat hal baik yang sudah ada dalam dirimu",
+  "concept": "A garden bed painted with a loose brush: a few pulled weeds lie limp at the lower left, and beside them one tall, slightly crooked flower is being watered from a dented can that enters from the right edge. The brush-lettered title sits in the open space above, with the flower head leaning into the gap after the last word. Petal pink comes from the flowers of the book's garden comparison and stays warm without the usual smiley yellow; deep leaf green carries the letters and stems.",
+  "palette": [
+    "#f7a9c4",
+    "#1f4a34",
+    "#fff6e9",
+    "#e2492f",
+    "#5f9e57"
+  ],
+  "fonts": [
+    "caveat-brush-400",
+    "shantell-sans-600"
+  ],
+  "motifs": [
+    {
+      "what": "garden with pulled weeds and planted flowers",
+      "chapter": "content/01_pengantar-psikologi-positif-memahami-sisi-terang-manusia.md"
+    },
+    {
+      "what": "watering the flower",
+      "chapter": "content/01_pengantar-psikologi-positif-memahami-sisi-terang-manusia.md"
+    },
+    {
+      "what": "stem and branches as character strengths",
+      "chapter": "content/04_kekuatan-karakter-dan-kebajikan-via-strengths.md"
+    }
+  ]
+}

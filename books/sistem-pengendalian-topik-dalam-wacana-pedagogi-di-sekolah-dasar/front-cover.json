@@ -1,0 +1,25 @@
+{
+  "type": "diagram",
+  "subtitle": "Siapa yang menentukan arah percakapan guru dan murid",
+  "concept": "A classroom transcript without words: rows of blank speech bubbles fill the lower part of the cover, most of them mint for the teacher, with only a few amber ones for the pupils, so the imbalance is visible before a word is read. The long title is stacked at the top left on a chalkboard-like teal, with its key phrase in the pupils' amber.",
+  "palette": [
+    "#0f6b6b",
+    "#ffb627",
+    "#d8f0e6",
+    "#ffffff"
+  ],
+  "fonts": [
+    "archivo-800",
+    "archivo-600"
+  ],
+  "motifs": [
+    {
+      "what": "Turns that follow one another in a fixed order: opening, response, comment",
+      "chapter": "content/04_hirarki-dan-pengorganisasian-struktur-wacana.md"
+    },
+    {
+      "what": "Many teacher bubbles against few pupil bubbles: who holds the topic",
+      "chapter": "content/11_implikasi-pedagogis-dan-dominasi-wacana-kelas.md"
+    }
+  ]
+}

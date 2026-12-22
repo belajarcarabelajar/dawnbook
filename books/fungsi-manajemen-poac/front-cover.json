@@ -1,0 +1,30 @@
+{
+  "type": "geometric",
+  "subtitle": "Dari membuat rencana sampai memeriksa hasilnya",
+  "concept": "An orchestra seen from straight above, reduced to geometry. Four broad half rings of seats, each in its own colour and cut into even blocks, curve around one small cream circle where the conductor stands. The rings are the four functions, held together by the person in the middle. The rings fill the lower two thirds and open upward toward the title. Honey brown is the wooden concert stage, petrol blue the players in dark clothes, cream the scores, brick red the ring in motion.",
+  "palette": [
+    "#dc9f55",
+    "#143a46",
+    "#fbf0da",
+    "#b8402c",
+    "#5f8f8b"
+  ],
+  "fonts": [
+    "archivo-800",
+    "archivo-500"
+  ],
+  "motifs": [
+    {
+      "what": "orchestra players and their conductor",
+      "chapter": "content/01_pendahuluan-memahami-esensi-manajemen-dan-poac.md"
+    },
+    {
+      "what": "four functions that play as one",
+      "chapter": "content/10_siklus-manajemen-keterkaitan-antar-fungsi-poac.md"
+    },
+    {
+      "what": "score, instruments, cue and listening ear for the four functions",
+      "chapter": "content/12_studi-kasus-penerapan-poac.md"
+    }
+  ]
+}

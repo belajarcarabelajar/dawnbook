@@ -1,0 +1,29 @@
+{
+  "type": "texture",
+  "subtitle": "Ketika kamu larut dalam kegiatan sampai lupa waktu",
+  "concept": "The full cover is a field of long parallel lines like a river seen from above. In the top quarter the lines are short, crossed and nervous; they then straighten into one broad, smooth current that sweeps down and around the three words of the title as water passes stones. The large italic title sits in the calm part, and the subtitle follows the lower bend. Turquoise with darker teal lines is the deep but quiet river of the first chapter, and one thin coral line shows a single person carried by it.",
+  "palette": [
+    "#35c4ba",
+    "#063c42",
+    "#eafaf5",
+    "#ff7f5c"
+  ],
+  "fonts": [
+    "fraunces-900i",
+    "fraunces-600"
+  ],
+  "motifs": [
+    {
+      "what": "strong but calm river following the ground",
+      "chapter": "content/01_pengantar-state-of-flow.md"
+    },
+    {
+      "what": "broken lines as notifications and interruptions",
+      "chapter": "content/08_penghambat-utama-kondisi-flow.md"
+    },
+    {
+      "what": "narrow channel between challenge and skill",
+      "chapter": "content/06_model-tantangan-vs-keterampilan.md"
+    }
+  ]
+}

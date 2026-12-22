@@ -1,0 +1,26 @@
+{
+  "type": "object-metaphor",
+  "subtitle": "Mencari alasan yang membuatmu bangun di pagi hari",
+  "concept": "A turned-back blanket is also the horizon: its folded edge forms a soft hill across the lower half, and a warm sun comes up from the hollow where the sleeper lay, beside one dented pillow. The title stands in the open sky above. Dawn pink fades into apricot, the sun is yellow and the quilt deep berry, so nothing reads as a flag or as the usual four-circle diagram.",
+  "palette": [
+    "#f4b3bb",
+    "#ffd27a",
+    "#8c2f4f",
+    "#fff1e6",
+    "#4a1a30"
+  ],
+  "fonts": [
+    "young-serif-400",
+    "dm-sans-500"
+  ],
+  "motifs": [
+    {
+      "what": "a reason to get up in the morning",
+      "chapter": "content/01_pendahuluan-memahami-konsep-ikigai.md"
+    },
+    {
+      "what": "a perfect day described from the moment the eyes open",
+      "chapter": "content/04_eksplorasi-diri.md"
+    }
+  ]
+}

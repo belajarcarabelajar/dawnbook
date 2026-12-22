@@ -1,0 +1,26 @@
+{
+  "type": "scene",
+  "subtitle": "Boikot, propaganda, dan perebutan pengaruh di lapangan hijau",
+  "concept": "A football pitch at night under floodlights, with empty stands and nobody defending: a single ball rolls toward an open goal, as in the 1973 match whose opponent refused to come. The title is stacked in tall narrow letters in the dark sky above the stands, and the charcoal night with one strip of lit grass makes the empty stadium feel political before it feels like sport.",
+  "palette": [
+    "#14141c",
+    "#fff1c9",
+    "#2f8f4e",
+    "#e2382d",
+    "#3a3b4a"
+  ],
+  "fonts": [
+    "anton-400",
+    "archivo-600"
+  ],
+  "motifs": [
+    {
+      "what": "The match without an opponent: an open goal and a ball rolling in",
+      "chapter": "content/07_ketegangan-perang-dingin-blok-barat-vs-blok-timur-di-lapangan-hijau.md"
+    },
+    {
+      "what": "A stadium used as a stage for power",
+      "chapter": "content/06_piala-dunia-1978-sepak-bola-di-bawah-bayang-bayang-junta-militer.md"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "type": "geometric",
+  "subtitle": "Menguji argumen, bukti, dan kabar yang kamu terima",
+  "concept": "A gold panner's sieve seen straight from above: one huge circle with a square mesh fills the lower two thirds, dull circles of mud drop through the holes and out past the bottom edge, and four faceted gold polygons stay on the mesh. The title sits in sand letters above the rim. River-mud brown is the ground because most of what reaches us is mud; gold appears only on what survives the sieve.",
+  "palette": [
+    "#33211a",
+    "#f2b632",
+    "#e8d7b9",
+    "#7a4f38"
+  ],
+  "fonts": [
+    "ibm-plex-sans-condensed-700",
+    "ibm-plex-sans-condensed-500"
+  ],
+  "motifs": [
+    {
+      "what": "gold panner's sieve that lets mud through and keeps the gold",
+      "chapter": "content/01_dasar-dasar-berpikir-kritis.md"
+    }
+  ]
+}

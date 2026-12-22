@@ -1,0 +1,25 @@
+{
+  "type": "typographic",
+  "subtitle": "Membaca jejak hidup pengarang di balik cerita",
+  "concept": "The words of the title carry the cover: beside \"9 Summers\" hang exactly nine yellow suns, beside \"10 Autumns\" exactly ten falling leaves, because the book shows an author trained in statistics who remembers his life in exact numbers. A deep, quiet green holds the warm sun and leaf colours, and the subtitle and author sit small at the foot.",
+  "palette": [
+    "#12372a",
+    "#ffc53d",
+    "#e8683a",
+    "#f3ddb0",
+    "#c9482b"
+  ],
+  "fonts": [
+    "young-serif-400"
+  ],
+  "motifs": [
+    {
+      "what": "Suns and leaves: summer and autumn as images for the turns of a life",
+      "chapter": "content/08_sudut-pandang-gaya-bahasa-dan-amanat-novel-9-summers-10-autumns.md"
+    },
+    {
+      "what": "Counted rows, nine and ten: an author who writes with exact numbers",
+      "chapter": "content/14_kajian-ekspresif-pengaruh-latar-akademik-terhadap-gaya-penulisan.md"
+    }
+  ]
+}

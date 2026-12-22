@@ -1,0 +1,30 @@
+{
+  "type": "texture",
+  "subtitle": "Kisah perbuatan dan buahnya di kaki tersembunyi Borobudur",
+  "concept": "The cover is one block of rough, pitted andesite with a lotus rosette carved into it in low relief, lit from one side so the shadows do the drawing. The title is set above the rosette like an inscription, and a dark band closes the foot of the cover the way later stones closed off the reliefs; the stone grey comes straight from the temple.",
+  "palette": [
+    "#a9a290",
+    "#2b261d",
+    "#e4dcc6",
+    "#1d1a14",
+    "#d9b86a"
+  ],
+  "fonts": [
+    "cormorant-garamond-700",
+    "cormorant-garamond-600"
+  ],
+  "motifs": [
+    {
+      "what": "A lotus (padma), the reliefs' sign of purity",
+      "chapter": "content/10_simbolisme-flora-dan-fauna.md"
+    },
+    {
+      "what": "Hard, coarse-pored andesite cut by hand",
+      "chapter": "content/11_teknik-pemahatan-dan-gaya-seni-shailendra.md"
+    },
+    {
+      "what": "The dark band at the foot: the part of the temple that was covered up",
+      "chapter": "content/02_misteri-kaki-tersembunyi-borobudur.md"
+    }
+  ]
+}

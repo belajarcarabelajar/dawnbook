@@ -1,0 +1,29 @@
+{
+  "type": "typographic",
+  "subtitle": "Tetap berpikir jernih saat keadaan darurat datang",
+  "concept": "A black page with a single lit doorway, and the light falls towards the reader as a widening beam on the floor. The title is set inside that light and grows with it: the first words small in the doorway, \"Manajemen\" wider on the floor, \"Panik\" huge and steady at the reader's feet. There is no other picture and no sign, only one clear place to go. Black is the power cut, and the pale green is the emergency light that shows the way out.",
+  "palette": [
+    "#0b100e",
+    "#7df0a8",
+    "#e9fff1",
+    "#1f6b45"
+  ],
+  "fonts": [
+    "anton-400",
+    "archivo-700"
+  ],
+  "motifs": [
+    {
+      "what": "lights going out in a crowded building",
+      "chapter": "content/01_pengantar-psikologi-bencana.md"
+    },
+    {
+      "what": "calm instruction to follow the green emergency light",
+      "chapter": "content/07_komunikasi-krisis-dan-instruksi-darurat.md"
+    },
+    {
+      "what": "crowd piling up at a single exit door",
+      "chapter": "content/04_dinamika-panik-massal-dan-perilaku-kerumunan.md"
+    }
+  ]
+}

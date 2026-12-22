@@ -1,0 +1,26 @@
+{
+  "type": "scene",
+  "subtitle": "Untung rugi biaya sekolah, pelatihan, dan kesehatan",
+  "concept": "Early morning in a front yard. A person waters a knee-high fruit sapling, and the low sun throws a long shadow across the grass, but the shadow is that of a full-grown tree heavy with fruit. Today it costs water and time, later it feeds the one who planted it. The title stands in the open sky above and the shadow runs toward the lower right corner. Apricot is the early light, leaf green the living thing, aubergine the promised shadow.",
+  "palette": [
+    "#f7bd8c",
+    "#2f6b45",
+    "#4a2545",
+    "#fff1dc",
+    "#d9482f"
+  ],
+  "fonts": [
+    "fraunces-700",
+    "fraunces-600"
+  ],
+  "motifs": [
+    {
+      "what": "fruit tree that the owner waters and later harvests",
+      "chapter": "content/06_tingkat-pengembalian-investasi-rate-of-return.md"
+    },
+    {
+      "what": "schooling as a seed that raises the harvest",
+      "chapter": "content/05_fungsi-upah-mincer.md"
+    }
+  ]
+}

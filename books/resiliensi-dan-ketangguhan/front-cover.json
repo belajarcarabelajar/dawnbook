@@ -1,0 +1,26 @@
+{
+  "type": "texture",
+  "subtitle": "Latihan untuk pulih dan bangkit setelah masa sulit",
+  "concept": "The whole cover is the glazed surface of one broken and repaired bowl seen very close: dark red lacquer-like glaze with fine crackle and a few bold gold seams that run off every edge. The seams divide the surface into large pieces, and the title sits inside the biggest piece, with the subtitle in a smaller one below. Oxblood and gold come from the lacquer mixed with gold powder that the book describes, and the irregular seams are the only bright thing on a dark, quiet surface.",
+  "palette": [
+    "#5a1418",
+    "#d9a441",
+    "#f6e6cf",
+    "#37090d",
+    "#8a2a28"
+  ],
+  "fonts": [
+    "young-serif-400",
+    "newsreader-600"
+  ],
+  "motifs": [
+    {
+      "what": "broken ceramic joined with lacquer and gold powder",
+      "chapter": "content/10_menemukan-makna-di-balik-tantangan-seni-bertumbuh-melalui-badai.md"
+    },
+    {
+      "what": "gold lines that mark the history of the piece",
+      "chapter": "content/10_menemukan-makna-di-balik-tantangan-seni-bertumbuh-melalui-badai.md"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "scene",
+  "subtitle": "Cara telinga dalam menjaga tubuhmu tetap tegak",
+  "concept": "A small ship climbs a swell, and the horizon, the waves and the whole deck lean about 15 degrees to the right. One small figure in a yellow raincoat stands perfectly upright on that deck, in line with the straight title above. Everything tilts except the person and the words. Dark petrol sea and a paler storm sky keep the scene quiet, so the yellow coat is the first thing seen at thumbnail size.",
+  "palette": [
+    "#0e4f57",
+    "#8fc1b9",
+    "#f7c62f",
+    "#062a30",
+    "#f3efe2"
+  ],
+  "fonts": [
+    "bricolage-grotesque-700",
+    "bricolage-grotesque-600"
+  ],
+  "motifs": [
+    {
+      "what": "walking on a ship's deck that tilts to the right while the body stays upright",
+      "chapter": "content/09_jalur-vestibulo-spinal-dan-kontrol-postur-otomatis.md"
+    },
+    {
+      "what": "still feeling the sway after a day on a ship",
+      "chapter": "content/01_pengantar-neurobiologi-sistem-vestibular.md"
+    }
+  ]
+}

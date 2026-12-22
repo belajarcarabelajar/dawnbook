@@ -1,0 +1,30 @@
+{
+  "type": "geometric",
+  "subtitle": "Saat inti atom berubah menjadi unsur lain",
+  "concept": "A tight cluster of fourteen flat discs, red and pale blue, sits in the lower half of the cover; one disc is caught halfway through being repainted from blue to red while a tiny dot shoots off toward the top corner and leaves a sharp V-shaped wake. The title stands large at the top left, clear of the wake, on the deep glowing blue of reactor water.",
+  "palette": [
+    "#1226aa",
+    "#4fe3ff",
+    "#ff5a4d",
+    "#c9d6ff",
+    "#ffffff"
+  ],
+  "fonts": [
+    "gabarito-800",
+    "gabarito-600"
+  ],
+  "motifs": [
+    {
+      "what": "Fourteen balls, red and blue, with one blue ball being painted red",
+      "chapter": "content/08_hukum-kekekalan-dalam-proses-nuklir.md"
+    },
+    {
+      "what": "A small particle thrown out of the nucleus",
+      "chapter": "content/03_mekanisme-peluruhan-beta-minus.md"
+    },
+    {
+      "what": "The V-shaped wake of a fast boat and the blue glow in reactor water",
+      "chapter": "content/09_cahaya-biru-yang-misterius.md"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "type": "comic",
+  "subtitle": "Berlatih di kelas kecil sebelum mengajar sungguhan",
+  "concept": "One big comic panel: a trainee teacher sits in a flight simulator, gripping the yoke, but the windscreen is a green chalkboard with chalk clouds and the passengers are five pupils at tiny desks behind the seat. A small inset panel shows a camera on a tripod recording it all. The title fills a slanted caption box at the top. Clear sky blue with halftone dots is the air the trainee practises in; chalkboard green, a yellow caption box and one red accent do the rest.",
+  "palette": [
+    "#8ccbf2",
+    "#1f6b4f",
+    "#17171c",
+    "#ffffff",
+    "#ffd23f",
+    "#e4452f"
+  ],
+  "fonts": [
+    "dela-gothic-one-400",
+    "shantell-sans-700"
+  ],
+  "motifs": [
+    {
+      "what": "flight simulator for teachers",
+      "chapter": "content/01_pengantar-dan-filosofi-microteaching.md"
+    },
+    {
+      "what": "small group of 5 to 10 pupils",
+      "chapter": "content/02_karakteristik-dan-prinsip-pembelajaran-mikro.md"
+    },
+    {
+      "what": "camera that records the practice lesson",
+      "chapter": "content/08_pemanfaatan-teknologi-rekaman-video.md"
+    }
+  ]
+}

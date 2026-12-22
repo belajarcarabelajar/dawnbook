@@ -1,0 +1,26 @@
+{
+  "type": "comic",
+  "subtitle": "Orang pintar juga bisa tertipu, ini sebabnya",
+  "concept": "A huge spiky speech balloon has grown legs and sprints across the cover, mouth open, with speed lines and dust behind it. Far back and very small, a tidy round balloon walks along, bent over a map. The lie runs shouting and the truth checks its way. The title is set in black inside the running balloon, so the shouting shape is what you read first. Acid lime with halftone dots glares like a warning sticker, white and black give the punch of cheap print, red marks the shouting mouth, and the small walker is calm blue.",
+  "palette": [
+    "#c4ee2d",
+    "#ffffff",
+    "#141210",
+    "#1f5fbf",
+    "#ff4b2b"
+  ],
+  "fonts": [
+    "archivo-black-400",
+    "archivo-700"
+  ],
+  "motifs": [
+    {
+      "what": "the lie running and shouting while the truth walks with a map",
+      "chapter": "content/01_pengantar-fenomena-hoaks-di-era-digital.md"
+    },
+    {
+      "what": "message passed from hand to hand, shown as the balloon on legs",
+      "chapter": "content/04_heuristik-dan-bias-kognitif-pemicu-percaya-hoaks.md"
+    }
+  ]
+}

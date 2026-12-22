@@ -1,0 +1,30 @@
+{
+  "type": "object-metaphor",
+  "subtitle": "Belajar menjadi orang baik lewat kebiasaan sehari-hari",
+  "concept": "A simple Greek lyre stands upright and fills the lower two thirds with only three strings: the left one hangs slack in a lazy curve, the right one has snapped and curls away, and the middle one is straight and gold. The straight string runs on above the crossbar as a thin gold line and ends under the centred title, so the title hangs from the string that has the right tension. Muted olive comes from the Greek landscape of the subject, with clay and bone for the instrument; gold is kept for the middle string alone, the book's middle way.",
+  "palette": [
+    "#50552a",
+    "#f3e8cd",
+    "#e9b53a",
+    "#a5512f",
+    "#272912"
+  ],
+  "fonts": [
+    "marcellus-400",
+    "newsreader-600"
+  ],
+  "motifs": [
+    {
+      "what": "string too slack, too tight or just right",
+      "chapter": "content/06_doktrin-jalan-tengah-the-golden-mean-seni-menemukan-keseimbangan-moral.md"
+    },
+    {
+      "what": "lyre learned by playing it again and again",
+      "chapter": "content/05_habituasi-membentuk-karakter-melalui-kebiasaan.md"
+    },
+    {
+      "what": "character as an instrument that needs tuning",
+      "chapter": "content/12_panduan-praktis.md"
+    }
+  ]
+}

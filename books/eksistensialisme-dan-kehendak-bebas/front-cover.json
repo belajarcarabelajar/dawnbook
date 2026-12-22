@@ -1,0 +1,26 @@
+{
+  "type": "scene",
+  "subtitle": "Hidup tanpa naskah dan beratnya memilih sendiri",
+  "concept": "Seen from the back row, a tiny figure stands alone on a huge bare stage inside one pool of warm light. The curtain is open and three blank script pages lie on the boards. The title hangs in the dark space above the stage, \"Kehendak Bebas\" largest, so the actor looks up at it. Deep wine is the theatre curtain, straw yellow the lamp, near black the empty wings. The figure is a plain silhouette with no face.",
+  "palette": [
+    "#4a1026",
+    "#f2d08a",
+    "#1c070f",
+    "#8c2440",
+    "#fff4dc"
+  ],
+  "fonts": [
+    "dm-serif-display-400",
+    "dm-sans-500"
+  ],
+  "motifs": [
+    {
+      "what": "actor walking on stage without a script or a director",
+      "chapter": "content/01_dasar-dasar-eksistensialisme.md"
+    },
+    {
+      "what": "blank pages for the script a person writes alone",
+      "chapter": "content/06_otentisitas-vs-iktikad-buruk-menjadi-sutradara-atas-hidup-sendiri.md"
+    }
+  ]
+}

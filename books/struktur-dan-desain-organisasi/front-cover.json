@@ -1,0 +1,29 @@
+{
+  "type": "diagram",
+  "subtitle": "Siapa mengerjakan apa dan melapor kepada siapa",
+  "concept": "A clean organisation chart fills the cover: the title sits inside the large top box, and lines drop from it to two rows of smaller plain boxes. Between two neighbouring boxes in the lower row a single sheet of paper falls through the gap, and no line reaches it. One dashed line links two boxes sideways. The pale paper colour keeps the chart like a real office drawing, ink blue draws the formal lines, and the falling sheet is the only vermilion shape, so the eye goes to the task nobody holds.",
+  "palette": [
+    "#efe9dc",
+    "#1f2a44",
+    "#e4472b",
+    "#a9b6c9"
+  ],
+  "fonts": [
+    "dm-sans-800",
+    "dm-sans-500"
+  ],
+  "motifs": [
+    {
+      "what": "chart of boxes and lines",
+      "chapter": "content/01_struktur-organisasi-dan-desainnya.md"
+    },
+    {
+      "what": "task that falls between two desks",
+      "chapter": "content/01_struktur-organisasi-dan-desainnya.md"
+    },
+    {
+      "what": "dashed line for coordination outside the hierarchy",
+      "chapter": "content/01_struktur-organisasi-dan-desainnya.md"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "type": "diagram",
+  "subtitle": "Kenapa isi berandamu seperti itu dan cara menatanya",
+  "concept": "A post travels like an order through a busy kitchen: a line of some forty blank cards enters at the top, winds past five plain counters and thins out at each one, until three cards land on a white dinner plate at the bottom. The title sits top left beside the crowded start and the subtitle beside the plate. Fresh-herb lime keeps the scene in a kitchen and far from a dark phone screen, with outlined white cards and deep green counters. No platform logo and no bird.",
+  "palette": [
+    "#c9e64b",
+    "#ffffff",
+    "#17301f",
+    "#f0532d",
+    "#7fa52a"
+  ],
+  "fonts": [
+    "gabarito-800",
+    "gabarito-600"
+  ],
+  "motifs": [
+    {
+      "what": "kitchen counters an order passes before it is served on a plate",
+      "chapter": "content/03_perjalanan-post-menuju-for-you.md"
+    },
+    {
+      "what": "five stages from candidate posts to the finished screen",
+      "chapter": "content/03_perjalanan-post-menuju-for-you.md"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "typographic",
+  "subtitle": "Saat pilihan kata ikut menentukan siapa disebut penjahat",
+  "concept": "The cover is one page of a police record in which every line is a thick black bar, as a passive sentence hides who did the act. The title words are the only readable words, standing in gaps between the bars at the left margin, with \"Wacana Kritis\" the largest. One bar has slipped out of line and is red, the one the reader is meant to question. Dull grey is the cheap paper of an office file, black the ink, red the marking pencil.",
+  "palette": [
+    "#c6c5bd",
+    "#161412",
+    "#a81c26",
+    "#f4f2ea"
+  ],
+  "fonts": [
+    "newsreader-800",
+    "ibm-plex-mono-500"
+  ],
+  "motifs": [
+    {
+      "what": "black bars standing for the doer that a passive sentence hides",
+      "chapter": "content/01_pengantar-analisis-wacana-kritis-dalam-kriminologi.md"
+    },
+    {
+      "what": "lines of a police interview record",
+      "chapter": "content/09_wacana-institusional-polisi-pengadilan-dan-penjara.md"
+    },
+    {
+      "what": "the missing doer in official documents, shown as the bar out of line",
+      "chapter": "content/07_dekonstruksi-dokumen-kebijakan-kriminal-dan-produk-hukum.md"
+    }
+  ]
+}

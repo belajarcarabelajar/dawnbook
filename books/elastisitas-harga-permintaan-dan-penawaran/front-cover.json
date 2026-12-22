@@ -1,0 +1,29 @@
+{
+  "type": "object-metaphor",
+  "subtitle": "Kenapa bensin tetap dibeli walau harganya naik",
+  "concept": "A fat red rubber band is hooked on two steel pins and pulled far out of shape across the middle of the cover. Right below it a grey iron wire hangs between two pins under the same pull and has barely moved. The word \"Elastisitas\" sits inside the stretched loop as if it were pushing the band open, and the rest of the title stands below the wire. Rubber red on pale lemon, a price sticker faded by the sun, gives the stretch its warmth, and cold steel grey marks the goods that do not give.",
+  "palette": [
+    "#f8f0b2",
+    "#cf2330",
+    "#4b5560",
+    "#2a1519"
+  ],
+  "fonts": [
+    "dm-sans-800",
+    "dm-sans-600"
+  ],
+  "motifs": [
+    {
+      "what": "rubber band that stretches a lot when pulled",
+      "chapter": "content/01_pengantar-konsep-elastisitas-dalam-ekonomi.md"
+    },
+    {
+      "what": "iron wire that hardly changes shape",
+      "chapter": "content/01_pengantar-konsep-elastisitas-dalam-ekonomi.md"
+    },
+    {
+      "what": "the band pulled from one end",
+      "chapter": "content/11_aplikasi-elastisitas-dalam-kebijakan-pemerintah-dan-pasar.md"
+    }
+  ]
+}

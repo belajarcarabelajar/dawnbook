@@ -1,0 +1,30 @@
+{
+  "type": "object-metaphor",
+  "subtitle": "Cara kerja inti sistem operasi, dari proses sampai jaringan",
+  "concept": "An exploded isometric stack in the lower part of the cover shows the three layers the book keeps returning to: a dark hardware slab, one solid orange kernel block, and a cream plate of applications whose slots are the only way down. The title sits large at the top on a cool mint, the colour of an old circuit drawing, so that the hot orange kernel is the first thing the eye finds.",
+  "palette": [
+    "#a9dcc6",
+    "#10231c",
+    "#f25a1f",
+    "#fff6e6",
+    "#5fae90"
+  ],
+  "fonts": [
+    "archivo-800",
+    "archivo-500"
+  ],
+  "motifs": [
+    {
+      "what": "Three stacked layers: applications, kernel, hardware",
+      "chapter": "content/01_pengantar-arsitektur-kernel-linux.md"
+    },
+    {
+      "what": "The kernel drawn as one undivided block",
+      "chapter": "content/02_struktur-monolitik-dan-filosofi-desain.md"
+    },
+    {
+      "what": "Slots in the application plate, the controlled passage from user space to kernel space",
+      "chapter": "content/05_system-calls-antarmuka-user-kernel.md"
+    }
+  ]
+}

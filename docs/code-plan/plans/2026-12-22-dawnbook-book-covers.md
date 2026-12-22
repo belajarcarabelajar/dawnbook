@@ -242,12 +242,14 @@ flowchart TD
 
 **Files:** see frontmatter.
 
-- [ ] Step 1: Replace the worktree `node_modules` link with its own `bun install`, then add the font packages (exact versions, OFL-1.1 checked in each package).
-- [ ] Step 2: Write `front-cover-render.test.ts`: slots parsed in order, outlined SVG holds no text element, unknown font and missing glyph throw, WebP has the asked width, two runs give equal bytes, a changed SVG changes the file name.
-- [ ] Step 3: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/front-cover-render.test.ts` | expect: exit 1 | retry: 0 | on_fail: n/a.
-- [ ] Step 4: Implement the four modules by lifting the spike logic; list the fonts in the third-party notices.
-- [ ] Step 5: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/front-cover-render.test.ts` | expect: exit 0 | retry: 0 | on_fail: fix in this task.
-- [ ] Step 6: Parent commits by explicit path.
+- [x] Step 1: Replace the worktree `node_modules` link with its own `bun install`, then add the font packages (exact versions, OFL-1.1 checked in each package).
+- [x] Step 2: Write `front-cover-render.test.ts`: slots parsed in order, outlined SVG holds no text element, unknown font and missing glyph throw, WebP has the asked width, two runs give equal bytes, a changed SVG changes the file name.
+- [x] Step 3: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/front-cover-render.test.ts` | expect: exit 1 | retry: 0 | on_fail: n/a.
+- [x] Step 4: Implement the four modules by lifting the spike logic; list the fonts in the third-party notices.
+- [x] Step 5: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/front-cover-render.test.ts` | expect: exit 0 | retry: 0 | on_fail: fix in this task.
+- [x] Step 6: Parent commits by explicit path.
+
+**Evidence (2026-12-22):** `bun test front-cover-render.test.ts` exit 0, 32 pass; `bun run typecheck` exit 0. Commits `06c2e841` and `cbd1f163` (adds `data-shadow` for carved and comic lettering).
 
 ### Task T2: Cover checks
 
@@ -255,12 +257,14 @@ flowchart TD
 
 **Files:** see frontmatter.
 
-- [ ] Step 1: Write one failing fixture per rule of the spec table, plus a valid pair, plus a premium slug that is ignored.
-- [ ] Step 2: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/check-front-covers.test.ts` | expect: exit 1 | retry: 0 | on_fail: n/a.
-- [ ] Step 3: Implement the rules. Contrast compares each slot colour with the rendered pixels under its box, drawn without text.
-- [ ] Step 4: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/check-front-covers.test.ts` | expect: exit 0 | retry: 0 | on_fail: fix in this task.
-- [ ] Step 5: Prove the similarity rule on the spike covers: a duplicated cover fails, two different books pass.
-- [ ] Step 6: Parent commits by explicit path.
+- [x] Step 1: Write one failing fixture per rule of the spec table, plus a valid pair, plus a premium slug that is ignored.
+- [x] Step 2: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/check-front-covers.test.ts` | expect: exit 1 | retry: 0 | on_fail: n/a.
+- [x] Step 3: Implement the rules. Contrast compares each slot colour with the rendered pixels under its box, drawn without text.
+- [x] Step 4: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/check-front-covers.test.ts` | expect: exit 0 | retry: 0 | on_fail: fix in this task.
+- [x] Step 5: Prove the similarity rule on the spike covers: a duplicated cover fails, two different books pass.
+- [x] Step 6: Parent commits by explicit path.
+
+**Evidence (2026-12-22):** `bun test check-front-covers.test.ts check-covers.test.ts` exit 0, 60 pass; red run on a stub exit 1, 44 fail. A copied sample cover is reported at distance 0.0. Commit `ef1a0e62`.
 
 ### Task T3: Homepage grid
 
@@ -268,11 +272,13 @@ flowchart TD
 
 **Files:** see frontmatter.
 
-- [ ] Step 1: Write `hub-book-grid.test.ts`: cover image with size and `srcset`, hidden title, caption fields, separate link and pin button, newest first, lazy loading after the first rows, no premium book, no emoji.
-- [ ] Step 2: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/hub-book-grid.test.ts tests/scripts/hub-inline-scripts.test.ts tests/scripts/premium-surfaces.test.ts tests/scripts/hub-seo.test.ts` | expect: exit 1 | retry: 0 | on_fail: n/a.
-- [ ] Step 3: Move the card markup out of `template-engine.ts` (714 lines) into `scripts/builder/book-grid.ts` and change it there with the CSS; move pinned styling to a class; make the runtime read the title with `textContent` and write only the view number.
-- [ ] Step 4: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/hub-book-grid.test.ts tests/scripts/hub-inline-scripts.test.ts tests/scripts/premium-surfaces.test.ts tests/scripts/hub-seo.test.ts` | expect: exit 0 | retry: 0 | on_fail: fix in this task.
-- [ ] Step 5: Parent commits by explicit path.
+- [x] Step 1: Write `hub-book-grid.test.ts`: cover image with size and `srcset`, hidden title, caption fields, separate link and pin button, newest first, lazy loading after the first rows, no premium book, no emoji.
+- [x] Step 2: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/hub-book-grid.test.ts tests/scripts/hub-inline-scripts.test.ts tests/scripts/premium-surfaces.test.ts tests/scripts/hub-seo.test.ts` | expect: exit 1 | retry: 0 | on_fail: n/a.
+- [x] Step 3: Move the card markup out of `template-engine.ts` (714 lines) into `scripts/builder/book-grid.ts` and change it there with the CSS; move pinned styling to a class; make the runtime read the title with `textContent` and write only the view number.
+- [x] Step 4: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/hub-book-grid.test.ts tests/scripts/hub-inline-scripts.test.ts tests/scripts/premium-surfaces.test.ts tests/scripts/hub-seo.test.ts` | expect: exit 0 | retry: 0 | on_fail: fix in this task.
+- [x] Step 5: Parent commits by explicit path.
+
+**Evidence (2026-12-22):** 11 test files exit 0, 179 pass; screenshots at 360, 820 and 1440 px in both themes looked at. `build.ts` already passes the cover images on. Commits `7abef56b` and `9f5e878` (keyboard focus stays on the pin).
 
 ### Task T4: Caching of /covers/
 
@@ -280,11 +286,13 @@ flowchart TD
 
 **Files:** see frontmatter.
 
-- [ ] Step 1: Write `cover-caching.test.ts` on the generated `_headers` (the covers rule removes and replaces `Cache-Control`) and `_routes.json` (include all, exclude `/covers/*`).
-- [ ] Step 2: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/cover-caching.test.ts` | expect: exit 1 | retry: 0 | on_fail: n/a.
-- [ ] Step 3: Generate both files.
-- [ ] Step 4: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/cover-caching.test.ts` | expect: exit 0 | retry: 0 | on_fail: fix in this task.
-- [ ] Step 5: Parent commits by explicit path.
+- [x] Step 1: Write `cover-caching.test.ts` on the generated `_headers` (the covers rule removes and replaces `Cache-Control`) and `_routes.json` (include all, exclude `/covers/*`).
+- [x] Step 2: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/cover-caching.test.ts` | expect: exit 1 | retry: 0 | on_fail: n/a.
+- [x] Step 3: Generate both files.
+- [x] Step 4: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/cover-caching.test.ts` | expect: exit 0 | retry: 0 | on_fail: fix in this task.
+- [x] Step 5: Parent commits by explicit path.
+
+**Evidence (2026-12-22):** `bun test cover-caching.test.ts` and three neighbouring files exit 0, 79 pass; red run exit 1. Commit `a592a3d`.
 
 ### Task T5: Main page share card
 
@@ -292,11 +300,13 @@ flowchart TD
 
 **Files:** see frontmatter.
 
-- [ ] Step 1: Record the current bytes of one chapter card, then write tests: the main card uses the front cover when one exists, falls back to the square art without one (premium), and the chapter card bytes stay equal.
-- [ ] Step 2: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/og-cards.test.ts tests/scripts/inject-gating-og-image.test.ts` | expect: exit 1 | retry: 0 | on_fail: n/a.
-- [ ] Step 3: Implement the main card layout: text panel beside the 420 x 630 cover.
-- [ ] Step 4: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/og-cards.test.ts tests/scripts/inject-gating-og-image.test.ts` | expect: exit 0 | retry: 0 | on_fail: fix in this task.
-- [ ] Step 5: Parent looks at two main cards and commits by explicit path.
+- [x] Step 1: Record the current bytes of one chapter card, then write tests: the main card uses the front cover when one exists, falls back to the square art without one (premium), and the chapter card bytes stay equal.
+- [x] Step 2: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/og-cards.test.ts tests/scripts/inject-gating-og-image.test.ts` | expect: exit 1 | retry: 0 | on_fail: n/a.
+- [x] Step 3: Implement the main card layout: text panel beside the 420 x 630 cover.
+- [x] Step 4: Run: `HEAVY_LOCAL=one-file bun test tests/scripts/og-cards.test.ts tests/scripts/inject-gating-og-image.test.ts` | expect: exit 0 | retry: 0 | on_fail: fix in this task.
+- [x] Step 5: Parent looks at two main cards and commits by explicit path.
+
+**Evidence (2026-12-22):** `bun test og-cards.test.ts inject-gating-og-image.test.ts` exit 0, 29 pass; chapter card hashes unchanged; three main cards looked at. Commit `09e138a1`.
 
 ### Task T6: Briefs and subtitles
 
@@ -304,9 +314,9 @@ flowchart TD
 
 **Files:** one brief per listed book.
 
-- [ ] Step 1: Dispatch 4 subagents with about 16 books each; each reads the book before writing its brief.
-- [ ] Step 2: Parent balances types and palettes across the set and checks each subtitle against the book: natural Indonesian, no claim the book does not make, no colon.
-- [ ] Step 3: Run: `bun run check:front-covers --briefs-only` | expect: exit 0 | retry: 0 | on_fail: return the named brief to its author.
+- [x] Step 1: Dispatch 4 subagents with about 16 books each; each reads the book before writing its brief.
+- [x] Step 2: Parent balances types and palettes across the set and checks each subtitle against the book: natural Indonesian, no claim the book does not make, no colon.
+- [x] Step 3: Run: `bun run check:front-covers --briefs-only` | expect: exit 0 | retry: 0 | on_fail: return the named brief to its author.
 - [ ] Step 4: Show the full subtitle table in chat and ask the owner (header `Subtitles`); apply the changes.
 - [ ] Step 5: Parent commits by explicit path.
 

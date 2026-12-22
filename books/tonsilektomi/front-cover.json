@@ -1,0 +1,26 @@
+{
+  "type": "object-metaphor",
+  "subtitle": "Operasi amandel, dari alasan dokter sampai pulih di rumah",
+  "concept": "Two round scoops of raspberry ice cream sit side by side in a glass bowl under a soft arch, so that the comfort food of the recovery days also reads as the pair of tonsils at the back of the throat. The title runs in one line across the top above the arch, and an icy pale blue keeps the cover cool, clean and free of blood.",
+  "palette": [
+    "#d6ecf2",
+    "#3a1838",
+    "#d9466f",
+    "#f4a3b5",
+    "#fffaf0"
+  ],
+  "fonts": [
+    "dm-serif-display-400",
+    "dm-sans-500"
+  ],
+  "motifs": [
+    {
+      "what": "Two scoops of ice cream and a small spoon: soft, cold food after the operation",
+      "chapter": "content/09_panduan-nutrisi-dan-diet-pasca-operasi.md"
+    },
+    {
+      "what": "A pair of rounded shapes left and right at the back of the throat",
+      "chapter": "content/01_pengenalan-amandel-garda-terdepan-pertahanan-tubuh.md"
+    }
+  ]
+}

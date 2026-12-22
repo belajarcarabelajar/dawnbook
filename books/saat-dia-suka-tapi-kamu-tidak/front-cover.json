@@ -1,0 +1,27 @@
+{
+  "type": "handwritten",
+  "subtitle": "Cara menolak dengan jelas dan tetap hangat",
+  "concept": "Two potted tulips stand side by side at the foot of the cover: a pink one in a red pot leans toward a white one in a blue pot, and the white one stays upright without turning away. The hand-lettered title fills the space above them like a note to a friend, on a sunny yellow that keeps the refusal kind.",
+  "palette": [
+    "#ffdf80",
+    "#1f4a37",
+    "#f0527a",
+    "#fff8ea",
+    "#d7402b",
+    "#28508f"
+  ],
+  "fonts": [
+    "shantell-sans-800",
+    "shantell-sans-500"
+  ],
+  "motifs": [
+    {
+      "what": "One flower leaning toward the other: a feeling that is not returned (the tulips are the cover's own metaphor)",
+      "chapter": "content/01_perasaan-yang-tidak-berbalas-itu-umum.md"
+    },
+    {
+      "what": "The upright flower that stays close and does not lean back: a refusal that is clear and still warm",
+      "chapter": "content/07_menolak-dengan-jelas-dan-tetap-hangat.md"
+    }
+  ]
+}

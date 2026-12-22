@@ -1,0 +1,30 @@
+{
+  "type": "comic",
+  "subtitle": "Siapa yang menentukan harga barang yang kamu beli",
+  "concept": "Two comic panels split by a jagged diagonal. In the upper one a row of identical market stalls, each with the same heap of chillies, squeezes together and every seller shouts an empty speech bubble. In the lower one a single well stands in a wide desert with a grinning cartoon owner on its rim and a long queue bending to the horizon. The title sits in a big burst across the diagonal. Chilli red dominates and sand yellow fills the desert, so the two extremes of the book, many sellers and only one, are told by crowd against emptiness.",
+  "palette": [
+    "#d92a22",
+    "#ffe3a3",
+    "#1b1420",
+    "#2f8f5b",
+    "#ffffff"
+  ],
+  "fonts": [
+    "dela-gothic-one-400",
+    "archivo-700"
+  ],
+  "motifs": [
+    {
+      "what": "dozens of traders selling nearly the same chillies",
+      "chapter": "content/01_pengantar-dan-klasifikasi-struktur-pasar.md"
+    },
+    {
+      "what": "the only well in a desert town",
+      "chapter": "content/04_pasar-monopoli-kekuatan-tunggal.md"
+    },
+    {
+      "what": "one step to the next seller for the same goods",
+      "chapter": "content/02_pasar-persaingan-sempurna-standar-ideal-dunia-ekonomi.md"
+    }
+  ]
+}
