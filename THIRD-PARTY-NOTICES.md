@@ -86,3 +86,34 @@ Licence checked 2026-10-24 at
 https://raw.githubusercontent.com/google/fonts/main/ofl/syne/OFL.txt and
 https://raw.githubusercontent.com/google/fonts/main/ofl/epilogue/OFL.txt; the
 installed `@fontsource` packages declare `OFL-1.1` in their `package.json`.
+
+## Book cover fonts
+
+- Location: not stored in this repository. At build time `scripts/covers/` reads
+  them from the `@fontsource` packages pinned in `package.json` and draws the
+  title, subtitle and author of each book cover as outlines into the WebP files
+  under `covers/` and the main page share cards.
+- Licence: SIL Open Font License 1.1 (all).
+
+| Font | Package | Copyright |
+|---|---|---|
+| Anton | `@fontsource/anton` | Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git) |
+| Archivo | `@fontsource/archivo` | Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo) |
+| Archivo Black | `@fontsource/archivo-black` | Copyright 2017 The Archivo Black Project Authors (https://github.com/Omnibus-Type/ArchivoBlack) |
+| Bricolage Grotesque | `@fontsource/bricolage-grotesque` | Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage) |
+| Caveat Brush | `@fontsource/caveat-brush` | Copyright 2015 Google Inc. |
+| Cormorant Garamond | `@fontsource/cormorant-garamond` | Copyright 2015 The Cormorant Project Authors (https://github.com/CatharsisFonts/Cormorant) |
+| Dela Gothic One | `@fontsource/dela-gothic-one` | Copyright 2020 The Dela Gothic Project Authors (https://github.com/syakuzen/DelaGothic) |
+| DM Sans | `@fontsource/dm-sans` | Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts) |
+| DM Serif Display | `@fontsource/dm-serif-display` | Copyright 2014 - 2017 Adobe Systems Incorporated (http://www.adobe.com/), with Reserved Font Name 'Source'; Copyright 2019 Google LLC |
+| Fraunces | `@fontsource/fraunces` | Copyright 2020 The Fraunces Project Authors (https://github.com/undercasetype/Fraunces) |
+| Gabarito | `@fontsource/gabarito` | Copyright 2023 The Gabarito Project Authors (https://github.com/naipefoundry/gabarito) |
+| IBM Plex Mono | `@fontsource/ibm-plex-mono` | Copyright 2017 IBM Corp. |
+| IBM Plex Sans Condensed | `@fontsource/ibm-plex-sans-condensed` | Copyright 2019 IBM Corp. |
+| Marcellus | `@fontsource/marcellus` | Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI), with Reserved Font Name "Marcellus" |
+| Newsreader | `@fontsource/newsreader` | Copyright 2020 The Newsreader Project Authors (https://github.com/productiontype/Newsreader) |
+| Shantell Sans | `@fontsource/shantell-sans` | Copyright 2022 The Shantell Sans Project Authors (https://github.com/arrowtype/shantell-sans) |
+| Young Serif | `@fontsource/young-serif` | Copyright 2023 The Young Serif Project Authors (https://github.com/noirblancrouge/YoungSerif) |
+
+Licence checked 2026-12-22 in the `LICENSE` file and the `package.json`
+(`OFL-1.1`) of each installed package.
