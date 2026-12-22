@@ -237,7 +237,7 @@ describe("homepage cover grid", () => {
     expect(img.src).toBe("/covers/buku-7-s.webp");
     expect(img.srcset).toBe("/covers/buku-7-s.webp 320w, /covers/buku-7-l.webp 640w");
     expect([img.width, img.height]).toEqual(["320", "480"]);
-    expect(img.sizes).toBe("(max-width: 327px) calc(100vw - 40px), (max-width: 477px) calc(50vw - 26px), 190px");
+    expect(img.sizes).toBe("(max-width: 327px) calc(100vw - 40px), (max-width: 525px) calc(50vw - 26px), 190px");
     expect(img.decoding).toBe("async");
   });
 

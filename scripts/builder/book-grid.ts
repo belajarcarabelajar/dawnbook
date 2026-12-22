@@ -6,8 +6,8 @@ import type { BuiltBook } from "./metadata";
 const { escapeHTML } = Bun;
 
 const EAGER_COVERS = 10;
-// One column up to 327 px, two up to 477 px; above that a column of .book-masonry is 138 to 232 px wide.
-const COVER_SIZES = "(max-width: 327px) calc(100vw - 40px), (max-width: 477px) calc(50vw - 26px), 190px";
+// One column up to 327 px, two up to 525 px; above that a column of .book-masonry is 154 to 232 px wide.
+const COVER_SIZES = "(max-width: 327px) calc(100vw - 40px), (max-width: 525px) calc(50vw - 26px), 190px";
 
 /** Lucide outlines (THIRD-PARTY-NOTICES.md). */
 const icon = (size: number, shapes: string) =>

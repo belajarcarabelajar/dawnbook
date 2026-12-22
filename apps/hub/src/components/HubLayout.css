@@ -250,7 +250,7 @@ h1, h2, h3, .logo {
 /* Book cover grid */
 .book-masonry {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(clamp(138px, 11vw, 190px), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(clamp(138px, max(min(42vw, 154px), 11vw), 190px), 1fr));
   gap: 28px clamp(12px, 2vw, 28px);
   align-items: start;
 }
@@ -290,12 +290,11 @@ h1, h2, h3, .logo {
   color: var(--color-text-muted);
 }
 
-/* The negative margins keep the 44px pin button from spreading the caption lines. */
 .book-caption-top {
   display: flex;
   justify-content: space-between;
-  align-items: center;
-  margin: -6px 0 -8px;
+  align-items: flex-start;
+  margin: 4px 0 2px;
 }
 
 .book-author {
@@ -328,7 +327,8 @@ h1, h2, h3, .logo {
   flex-shrink: 0;
   width: 44px;
   height: 44px;
-  margin-right: -12px;
+  /* Takes the height of one author line, so the 44px box does not spread the caption. */
+  margin: -10px -12px -10px 0;
   padding: 0;
   background: none;
   border: none;
