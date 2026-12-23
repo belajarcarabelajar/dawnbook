@@ -234,4 +234,4 @@ flowchart TD
 
 ## Closeout status
 
-Kept open. T1 to T5 are done with evidence in the pull request. T6 (deploy, then the sitemap resubmit) waits for the order of the owner; the resubmit also needs a fresh Search Console sign-in. Compare the Google Images data 4 to 6 weeks after the deploy.
+Complete on 2026-12-23. PR #343 is merged and deployed. The live check found the cover block on 63 of 63 listed book pages, 63 cover images in the sitemap and the new homepage share image, and the sitemap was resubmitted to Search Console. `plan-closeout.mjs --readiness` reported T1 to T6 as DONE. The Google Images comparison is scheduled for 2027-01-27.
