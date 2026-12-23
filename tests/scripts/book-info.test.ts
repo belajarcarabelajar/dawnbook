@@ -44,6 +44,7 @@ const MARKUP = [
     '<tr><th scope="row">Terbit</th><td>18 Jun 2026</td><th scope="row">Akses</th><td>Gratis, pakai akun</td></tr>' +
     "</tbody></table>",
   "</div>",
+  '<div class="dawnbook-buku-lanjut"><div><p><span class="dawnbook-buku-lanjut-teks">Mulai dari bab 1,</span> <strong>Pembuka</strong></p><p class="dawnbook-buku-lanjut-ket">3 menit, bisa dibaca tanpa akun</p></div><a class="dawnbook-buku-tombol" href="/books/buku-uji/content/01_pembuka">Mulai baca</a></div>',
   '<div class="dawnbook-buku-bab"><p class="dawnbook-buku-bab-judul">Daftar bab</p><div class="dawnbook-buku-bab-kolom">' +
     '<ol><li><span class="dawnbook-buku-no">1</span><a href="/books/buku-uji/content/01_pembuka">Pembuka</a><span class="dawnbook-buku-menit">3 mnt</span></li>' +
     '<li><span class="dawnbook-buku-no">2</span><a href="/books/buku-uji/content/02_isi">Isi</a><span class="dawnbook-buku-menit">5 mnt</span></li></ol>' +
