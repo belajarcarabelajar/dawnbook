@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', function() {
-  var DEFAULT_LOCALE = "en";
+  var DEFAULT_LOCALE = "id";
   var COOKIE_NAME = "dawnbook_lang";
   
   function getCookie(name) {

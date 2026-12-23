@@ -36,6 +36,16 @@ describe("Cloudflare Pages Edge Middleware (functions/_middleware.ts)", () => {
     expect(setCookie).toContain("SameSite=Lax");
   });
 
+  test("a search bot gets no language cookie, so it renders the Indonesian default", async () => {
+    const languageCookie = async (userAgent: string) => {
+      const request = mockRequest("https://example.com/", { headers: { "User-Agent": userAgent } }, "US");
+      const next = async () => new Response("<html>Home</html>", { headers: { "Content-Type": "text/html" } });
+      return (await onRequest({ request, env: createMockEnv(), next } as any)).headers.get("Set-Cookie");
+    };
+    expect(await languageCookie("Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)")).toBeNull();
+    expect(await languageCookie("Mozilla/5.0 (X11; Linux x86_64) Firefox/130.0")).toContain("dawnbook_lang=en");
+  });
+
   test("verified bot requesting gated path passes through and sets Vary: User-Agent", async () => {
     const env = createMockEnv();
 
