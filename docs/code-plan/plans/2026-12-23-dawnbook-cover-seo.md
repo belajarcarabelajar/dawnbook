@@ -124,15 +124,15 @@ flowchart TD
 
 ## Acceptance Criteria
 
-- [ ] AC-1: the main page of every listed book shows one cover `img` with alt text "Sampul buku <title> karya <author>", width, height and `srcset`, plus title, subtitle, author, description and the data table.
-- [ ] AC-2: that page links every chapter in its HTML with extensionless URLs; the chapter 1 file, premium books, `toc`, `404` and `print` pages carry no block.
-- [ ] AC-3: on all 63 books, at a content column of 740 px or more the table ends within 2 px of the bottom of the cover, and no cell overflows at column widths of 290, 335, 375, 445, 645 and 750 px. Checked in the light and navy themes.
-- [ ] AC-4: each page has one robots meta: `max-image-preview:large` on indexable book and hub pages, `noindex` alone on the pages that carry it today.
-- [ ] AC-5: the JSON-LD Article `image` lists the 1200x630 share card, and on a book main page also the 640 px cover.
-- [ ] AC-6: the homepage has the approved title and description and a 1200x630 `og:image`.
-- [ ] AC-7: the sitemap has one `image:loc` for each listed book main page and none for a premium book.
-- [ ] AC-8: the meta description of each book main page is unchanged, and the gap below the header is still 1 cm.
-- [ ] AC-9: the full build and the typecheck exit 0.
+- [x] AC-1: the main page of every listed book shows one cover `img` with alt text "Sampul buku <title> karya <author>", width, height and `srcset`, plus title, subtitle, author, description and the data table.
+- [x] AC-2: that page links every chapter in its HTML with extensionless URLs; the chapter 1 file, premium books, `toc`, `404` and `print` pages carry no block.
+- [x] AC-3: on all 63 books, at a content column of 740 px or more the table ends within 2 px of the bottom of the cover, and no cell overflows at column widths of 290, 335, 375, 445, 645 and 750 px. Checked in the light and navy themes.
+- [x] AC-4: each page has one robots meta: `max-image-preview:large` on indexable book and hub pages, `noindex` alone on the pages that carry it today.
+- [x] AC-5: the JSON-LD Article `image` lists the 1200x630 share card, and on a book main page also the 640 px cover.
+- [x] AC-6: the homepage has the approved title and description and a 1200x630 `og:image`.
+- [x] AC-7: the sitemap has one `image:loc` for each listed book main page and none for a premium book.
+- [x] AC-8: the meta description of each book main page is unchanged, and the gap below the header is still 1 cm.
+- [x] AC-9: the full build and the typecheck exit 0.
 
 **Traceability:**
 
@@ -177,51 +177,51 @@ flowchart TD
 
 **Blocked by:** none. **Delivers:** the cover, book data and chapter links on 63 main pages.
 
-- [ ] Step 1: Write `book-info.test.ts`: block on the root of a listed book, extensionless links to all chapters, none on chapter 1 or a premium book, unchanged meta description, missing rows.
-- [ ] Step 2: Run it and see it fail (exit 1).
-- [ ] Step 3: Write `injectBookInfo(rootDir, outputDir, books, covers)` and `renderBookInfo(info)` in `scripts/builder/book-info.ts`, call it in `build.ts` after inject-gating, and add the CSS from `mockup.py` under a `dawnbook-buku-` prefix.
-- [ ] Step 4: Run it and see it pass (exit 0).
-- [ ] Step 5: Parent commits the named files.
+- [x] Step 1: Write `book-info.test.ts`: block on the root of a listed book, extensionless links to all chapters, none on chapter 1 or a premium book, unchanged meta description, missing rows.
+- [x] Step 2: Run it and see it fail (exit 1).
+- [x] Step 3: Write `injectBookInfo(rootDir, outputDir, books, covers)` and `renderBookInfo(info)` in `scripts/builder/book-info.ts`, call it in `build.ts` after inject-gating, and add the CSS from `mockup.py` under a `dawnbook-buku-` prefix.
+- [x] Step 4: Run it and see it pass (exit 0).
+- [x] Step 5: Parent commits the named files.
 
 ### Task T2: Robots and JSON-LD image
 
 **Blocked by:** none. **Delivers:** permission for large previews and a named image on every book page.
 
-- [ ] Step 1: Write `inject-gating-image-preview.test.ts` and update `book-404-noindex.test.ts`.
-- [ ] Step 2: Run them and see them fail (exit 1).
-- [ ] Step 3: Build one robots meta in `injectSeoAndGating` and add `image` to the Article.
-- [ ] Step 4: Run them and see them pass (exit 0).
-- [ ] Step 5: Parent commits the named files.
+- [x] Step 1: Write `inject-gating-image-preview.test.ts` and update `book-404-noindex.test.ts`.
+- [x] Step 2: Run them and see them fail (exit 1).
+- [x] Step 3: Build one robots meta in `injectSeoAndGating` and add `image` to the Article.
+- [x] Step 4: Run them and see them pass (exit 0).
+- [x] Step 5: Parent commits the named files.
 
 ### Task T3: Homepage metadata and share card
 
 **Blocked by:** none. **Delivers:** a homepage link that shows covers and says what the site is.
 
-- [ ] Step 1: Extend `hub-seo.test.ts` and `og-cards.test.ts`.
-- [ ] Step 2: Run them and see them fail (exit 1).
-- [ ] Step 3: Add title, description, robots and Open Graph tags in `template-engine.ts` and the homepage card in `render-og-cards.ts`.
-- [ ] Step 4: Run them and see them pass (exit 0).
-- [ ] Step 5: Parent commits the named files.
+- [x] Step 1: Extend `hub-seo.test.ts` and `og-cards.test.ts`.
+- [x] Step 2: Run them and see them fail (exit 1).
+- [x] Step 3: Add title, description, robots and Open Graph tags in `template-engine.ts` and the homepage card in `render-og-cards.ts`.
+- [x] Step 4: Run them and see them pass (exit 0).
+- [x] Step 5: Parent commits the named files.
 
 ### Task T4: Sitemap images
 
 **Blocked by:** none. **Delivers:** cover URLs in the sitemap.
 
-- [ ] Step 1: Extend `generate-sitemap.test.ts` with a covers folder and a premium slug.
-- [ ] Step 2: Run it and see it fail (exit 1).
-- [ ] Step 3: Read `output/covers/` and write the image namespace and `image:loc`.
-- [ ] Step 4: Run it and see it pass (exit 0).
-- [ ] Step 5: Parent commits the named files.
+- [x] Step 1: Extend `generate-sitemap.test.ts` with a covers folder and a premium slug.
+- [x] Step 2: Run it and see it fail (exit 1).
+- [x] Step 3: Read `output/covers/` and write the image namespace and `image:loc`.
+- [x] Step 4: Run it and see it pass (exit 0).
+- [x] Step 5: Parent commits the named files.
 
 ### Task T5: Build, measure, docs
 
 **Blocked by:** T1, T2, T3, T4. **Delivers:** one measured build, ready for the owner.
 
-- [ ] Step 1: Update the docs.
-- [ ] Step 2: Run the full build from an internal-disk checkout (exit 0).
-- [ ] Step 3: Run the indexing check, SEO check and typecheck (exit 0).
-- [ ] Step 4: Measure 63 built pages at the AC-3 widths in two themes and look at the homepage card.
-- [ ] Step 5: Independent review of the diff, then push and open the PR.
+- [x] Step 1: Update the docs.
+- [x] Step 2: Run the full build from an internal-disk checkout (exit 0).
+- [x] Step 3: Run the indexing check, SEO check and typecheck (exit 0).
+- [x] Step 4: Measure 63 built pages at the AC-3 widths in two themes and look at the homepage card.
+- [x] Step 5: Independent review of the diff, then push and open the PR.
 
 ### Task T6: Deploy (terminal)
 
@@ -230,3 +230,7 @@ flowchart TD
 - [ ] Step 1: Deploy with `scripts/deploy-website.sh` after the owner orders it.
 - [ ] Step 2: Check three live book pages, the homepage and the sitemap.
 - [ ] Step 3: Resubmit the sitemap once the owner has signed in again.
+
+## Closeout status
+
+Kept open. T1 to T5 are done with evidence in the pull request. T6 (deploy, then the sitemap resubmit) waits for the order of the owner; the resubmit also needs a fresh Search Console sign-in. Compare the Google Images data 4 to 6 weeks after the deploy.
