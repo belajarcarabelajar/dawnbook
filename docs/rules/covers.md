@@ -105,6 +105,7 @@ The owner chose this layout from mockups (`docs/code-plan/artifacts/2026-12-23-d
 | Akses | "Gratis, pakai akun", because chapter 2 and later need a sign-in |
 
   A cell without data is left out, and Bahasa goes with it when the pairs would become uneven.
+- **Start and resume button (owner, 2026-12-23):** the main page never opens a chapter by itself. The strip under the cover starts as "Mulai baca" (chapter 1). For a signed-in reader with saved progress, `showReadingPlace` in `books/shared-script.js` turns it into "Lanjut baca": the last chapter read, or the next one when that chapter is finished. It also shows how many chapters are finished and marks them in the list. The main page holds the text of chapter 1, so scrolling to its end counts as finishing chapter 1 and never moves the saved place. Premium books have no cover block and still open the last chapter read. Test: `tests/books/shared-script-book-page.test.ts`.
 - **CSS:** `.dawnbook-buku-*` in `books/shared-header.css`. The layout follows the width of the text column through container queries: side by side from 740 px, stacked below that, and label over value in the table up to 479 px. The block keeps the 1 cm gap of `GEMINI.md` section 4.
 - **Check:** `scripts/check-indexing-output.ts` fails the build when a book with a cover has no block on its main page, or when the homepage share image is missing.
 

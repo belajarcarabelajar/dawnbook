@@ -119,6 +119,13 @@ function chapterLists(chapters: BookInfo["chapters"]): string {
   return `<ol>${items.slice(0, half).join("")}</ol>` + (second && `<ol start="${half + 1}">${second}</ol>`);
 }
 
+/** The start button. For a signed-in reader books/shared-script.js turns it into the resume button. */
+function startStrip([first]: BookInfo["chapters"]): string {
+  if (!first) return "";
+  return `<div class="dawnbook-buku-lanjut"><div><p><span class="dawnbook-buku-lanjut-teks">Mulai dari bab 1,</span> <strong>${escapeHTML(first.title)}</strong></p><p class="dawnbook-buku-lanjut-ket">${first.minutes} menit, bisa dibaca tanpa akun</p></div><a class="dawnbook-buku-tombol" href="${escapeHTML(first.href)}">Mulai baca</a></div>
+`;
+}
+
 export function renderBookInfo(info: BookInfo): string {
   const title = escapeHTML(info.title);
   const author = escapeHTML(info.author);
@@ -132,7 +139,7 @@ export function renderBookInfo(info: BookInfo): string {
 <p class="dawnbook-buku-deskripsi">${escapeHTML(info.description)}</p>
 ${dataTable(info)}
 </div>
-<div class="dawnbook-buku-bab"><p class="dawnbook-buku-bab-judul">Daftar bab</p><div class="dawnbook-buku-bab-kolom">${chapterLists(info.chapters)}</div></div>
+${startStrip(info.chapters)}<div class="dawnbook-buku-bab"><p class="dawnbook-buku-bab-judul">Daftar bab</p><div class="dawnbook-buku-bab-kolom">${chapterLists(info.chapters)}</div></div>
 </section>`;
 }
 

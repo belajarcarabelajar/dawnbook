@@ -133,12 +133,22 @@ window.MathJax = {
         var hasRedirected = new URLSearchParams(window.location.search).get('redirected');
         var isInternalNavigation = document.referrer && document.referrer.indexOf('/books/' + bookSlug + '/') !== -1;
 
+        var bookInfo = isRoot ? document.querySelector('.dawnbook-buku') : null;
+        var savedPath = null;
+
+        function withHtml(p) {
+            return !p.endsWith('.html') && p.indexOf('/content/') !== -1 ? p + '.html' : p;
+        }
+
         window.saveProgress = function(isCompleted) {
-            var cleanPath = currentPath;
-            if (!cleanPath.endsWith('.html') && cleanPath.indexOf('/content/') !== -1) {
-                cleanPath += '.html';
+            var cleanPath = withHtml(currentPath);
+            if (isRoot) {
+                // The main page shows the text of chapter 1, so finishing it counts as chapter 1.
+                var firstChapter = document.querySelector('.sidebar a');
+                if (!firstChapter || !firstChapter.pathname) return;
+                cleanPath = withHtml(firstChapter.pathname);
             }
-            var payload = { bookSlug: bookSlug, path: cleanPath };
+            var payload = { bookSlug: bookSlug, path: savedPath || cleanPath };
             if (isCompleted) {
                 payload.completed_path = cleanPath;
             }
@@ -158,6 +168,55 @@ window.MathJax = {
             }).catch(function(e) { console.error('Save progress network error', e); });
         };
 
+        // Turn the start button of the cover block (scripts/builder/book-info.ts) into a resume button.
+        function showReadingPlace(completedPaths) {
+            var done = completedPaths.map(withHtml);
+            var rows = Array.from(bookInfo.querySelectorAll('.dawnbook-buku-bab li'));
+            var paths = rows.map(function(row) { return withHtml(row.querySelector('a').pathname); });
+            var isDone = function(p) { return done.indexOf(p) !== -1; };
+            var last = paths.indexOf(savedPath);
+            var place = last !== -1 && isDone(savedPath) && last + 1 < rows.length ? last + 1 : last;
+
+            rows.forEach(function(row, i) {
+                row.classList.toggle('dawnbook-buku-kini', i === place);
+                if (isDone(paths[i])) {
+                    row.querySelector('.dawnbook-buku-menit').innerHTML = '<svg role="img" aria-label="Selesai" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>';
+                }
+            });
+            if (place === -1) return;
+
+            var link = rows[place].querySelector('a');
+            var button = bookInfo.querySelector('.dawnbook-buku-tombol');
+            bookInfo.querySelector('.dawnbook-buku-lanjut-teks').textContent = (place === last ? 'Terakhir kamu baca bab ' : 'Berikutnya bab ') + (place + 1) + ',';
+            bookInfo.querySelector('.dawnbook-buku-lanjut strong').textContent = link.textContent;
+            bookInfo.querySelector('.dawnbook-buku-lanjut-ket').textContent = paths.filter(isDone).length + ' dari ' + rows.length + ' bab selesai';
+            button.textContent = 'Lanjut baca';
+            button.href = link.pathname;
+        }
+
+        function loadReadingPlace() {
+            fetch('/api/progress?bookSlug=' + encodeURIComponent(bookSlug), {
+                credentials: 'same-origin'
+            })
+            .then(function(res) { return res.ok ? res.json() : null; })
+            .then(function(data) {
+                // Signed out or an error: checkpointHandled stays false, so this page never overwrites a saved place it could not read.
+                if (!data) return;
+                var completedPaths = data.completed_paths || [];
+                if (window.updateBookProgress) window.updateBookProgress(completedPaths);
+                savedPath = data.path && data.path.indexOf('/content/') !== -1 ? withHtml(data.path) : null;
+                if (bookInfo) {
+                    showReadingPlace(completedPaths);
+                } else if (savedPath && !isInternalNavigation) {
+                    // Premium books have no cover block, so they open the last chapter read.
+                    window.location.replace(savedPath + '?redirected=true');
+                    return;
+                }
+                window.checkpointHandled = true;
+            })
+            .catch(function(e) { console.error('Failed to load progress', e); });
+        }
+
         window.checkpointHandled = false;
         
         // If we are on the root page (table of contents) and we haven't been redirected here
@@ -169,34 +228,10 @@ window.MathJax = {
                 }
             } catch(e) { console.error('sessionStorage setItem error', e); }
             
-            // Only try to redirect if we aren't coming from internal navigation (e.g. clicking 'Back to Hub')
-            if (!isInternalNavigation) {
-                fetch('/api/progress?bookSlug=' + encodeURIComponent(bookSlug), {
-                    credentials: 'same-origin'
-                })
-                .then(function(res) { return res.json(); })
-                .then(function(data) {
-                    if (data.completed_paths && window.updateBookProgress) {
-                        window.updateBookProgress(data.completed_paths);
-                    }
-                    if (data.path && data.path !== currentPath && !data.path.endsWith('/books/' + bookSlug + '/')) {
-                        // Redirect to the saved chapter path with canonical .html extension!
-                        var targetPath = data.path;
-                        if (!targetPath.endsWith('.html') && targetPath.indexOf('/content/') !== -1) {
-                            targetPath += '.html';
-                        }
-                        window.location.replace(targetPath + '?redirected=true');
-                    } else {
-                        window.checkpointHandled = true;
-                    }
-                })
-                .catch(function(e) { 
-                    console.error('Failed to load progress', e);
-                    window.checkpointHandled = true;
-                });
-            } else {
-                window.checkpointHandled = true;
-            }
+            loadReadingPlace();
+            window.addEventListener('pageshow', function(e) {
+                if (e.persisted) loadReadingPlace();
+            });
         } else {
             // If we are NOT on the root page (i.e. we are on a Chapter page), OR we've been redirected here...
             window.checkpointHandled = true;

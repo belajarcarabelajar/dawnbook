@@ -40,6 +40,7 @@ The gap between the floating header and a chapter's first title is 1cm (`margin-
 ## 5. Progress tracking
 - The D1 `reading_progress` table and `/api/progress` know nothing about book slugs or chapter counts; never hardcode them.
 - `books/shared-script.js` reads the chapter list from the sidebar (`.sidebar-scrollbox .chapter li > a`); never inject chapter maps into books.
+- A book's main page never redirects a reader to the saved chapter; its cover block offers a "Lanjut baca" button instead (`docs/rules/covers.md`). Premium books have no block and keep the redirect.
 - Cloudflare Pages strips `.html` from URLs, so `shared-script.js` and the hub append `.html` before comparing `location.pathname` with stored `completed_paths`. The hub's progress bars read `manifest.json`, built from the `SUMMARY.md` files.
 
 ## 6. No stray files in `src/`
