@@ -9,8 +9,8 @@ import { existsSync } from "node:fs";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { FRONT_COVER_WIDTH, cardPages, renderArt, renderCard } from "./og/cards";
-import { ogImagePath } from "./og/paths";
+import { FRONT_COVER_WIDTH, HOME_COVER_WIDTH, cardPages, renderArt, renderCard, renderHomeCard } from "./og/cards";
+import { HOME_CARD_PATH, ogImagePath } from "./og/paths";
 import { COVER_FILE } from "./check-covers";
 import { FRONT_COVER_FILE, frontCoverPng } from "./covers/images";
 import { parseBookMetadata } from "./builder/metadata";
@@ -54,6 +54,24 @@ export async function renderOgCards(rootDir: string, outputDir: string, books: C
   }
   console.log(`  → ${count} share cards for ${books.length} books in ${((performance.now() - started) / 1000).toFixed(1)} s`);
   return count;
+}
+
+export const HOME_COVER_SLUGS = ["bias-kognitif", "filosofi-stoikisme", "literasi-keuangan", "state-of-flow", "arsitektur-kernel-linux"];
+
+/** Writes the homepage's share card and returns its file; a chosen book without a usable front cover stops the build. */
+export async function renderHomeCardFile(rootDir: string, outputDir: string): Promise<string> {
+  const covers: Buffer[] = [];
+  for (const slug of HOME_COVER_SLUGS) {
+    try {
+      covers.push(frontCoverPng(await readFile(path.join(rootDir, "books", slug, FRONT_COVER_FILE), "utf8"), HOME_COVER_WIDTH));
+    } catch (e) {
+      throw new Error(`books/${slug}/${FRONT_COVER_FILE}: ${(e as Error).message}`);
+    }
+  }
+  const file = path.join(outputDir, HOME_CARD_PATH);
+  await mkdir(path.dirname(file), { recursive: true });
+  await writeFile(file, await renderHomeCard(covers));
+  return file;
 }
 
 if (import.meta.main) {

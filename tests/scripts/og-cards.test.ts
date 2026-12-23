@@ -14,10 +14,11 @@ import {
   summaryPages,
   renderArt,
   renderCard,
+  renderHomeCard,
   titleSize,
 } from "../../scripts/og/cards";
-import { renderBookCards, renderOgCards } from "../../scripts/render-og-cards";
-import { ogImagePath } from "../../scripts/og/paths";
+import { HOME_COVER_SLUGS, renderBookCards, renderHomeCardFile, renderOgCards } from "../../scripts/render-og-cards";
+import { HOME_CARD_PATH, ogImagePath } from "../../scripts/og/paths";
 
 const ART_SVG =
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 630" width="630" height="630">' +
@@ -244,6 +245,85 @@ describe("front cover on the book card", () => {
     const without = await renderBook(null);
     expect(withCover.chapter.equals(without.chapter)).toBe(true);
     expect(withCover.main.equals(without.main)).toBe(false);
+  });
+});
+
+describe("homepage share card", () => {
+  const PANEL = "#0b0b0b";
+  const COLOURS = ["#c03040", "#30a050", "#3050c0", "#d0b030", "#9040b0"];
+  const COVER_LEFTS = [56, 278, 500, 722, 944];
+  const coverSvg = (colour: string) => FRONT_COVER_SVG.replace("#c03040", colour);
+  const solidCover = (colour: string) =>
+    Buffer.from(new Resvg(`<svg xmlns="http://www.w3.org/2000/svg" width="200" height="300"><rect width="200" height="300" fill="${colour}"/></svg>`, { font: { loadSystemFonts: false } }).render().asPng());
+
+  function expectCoversInOrder(card: Buffer) {
+    const at = pixelReader(card);
+    COVER_LEFTS.forEach((left, i) => {
+      for (const y of [280, 424, 568]) {
+        expect(at(left - 3, y)).toBe(PANEL);
+        expect(at(left + 3, y)).toBe(COLOURS[i]);
+        expect(at(left + 196, y)).toBe(COLOURS[i]);
+        expect(at(left + 202, y)).toBe(PANEL);
+      }
+      expect(at(left + 100, 271)).toBe(PANEL);
+      expect(at(left + 100, 577)).toBe(PANEL);
+    });
+  }
+
+  async function withCovers(slugs: string[], run: (root: string) => Promise<void>) {
+    const root = await mkdtemp(join(tmpdir(), "og-home-"));
+    try {
+      for (const slug of slugs) {
+        await mkdir(join(root, "books", slug), { recursive: true });
+        await writeFile(join(root, "books", slug, "front-cover.svg"), coverSvg(COLOURS[HOME_COVER_SLUGS.indexOf(slug)]));
+      }
+      await run(root);
+    } finally {
+      await rm(root, { recursive: true, force: true });
+    }
+  }
+
+  test("is a 1200x630 PNG with the five covers in order, equal gaps and equal margins", async () => {
+    const card = await renderHomeCard(COLOURS.map(solidCover));
+    expect(pngSize(card)).toEqual({ width: 1200, height: 630 });
+    expectCoversInOrder(card);
+  });
+
+  test("the headline stays inside the margins and above the covers", async () => {
+    const at = pixelReader(await renderHomeCard(COLOURS.map(solidCover)));
+    const xs: number[] = [];
+    const ys: number[] = [];
+    for (let y = 0; y < 630; y++) for (let x = 0; x < 1200; x++) if (at(x, y) === "#ffffff") xs.push(x), ys.push(y);
+    expect(xs.length).toBeGreaterThan(1000);
+    expect(xs.reduce((a, b) => Math.min(a, b))).toBeGreaterThanOrEqual(56);
+    expect(xs.reduce((a, b) => Math.max(a, b))).toBeLessThanOrEqual(1144);
+    expect(ys.reduce((a, b) => Math.max(a, b))).toBeLessThan(254);
+  });
+
+  test("gives the same bytes for the same covers", async () => {
+    const covers = COLOURS.map(solidCover);
+    expect((await renderHomeCard(covers)).equals(await renderHomeCard(covers))).toBe(true);
+  });
+
+  test("renderHomeCardFile writes the front covers of the five books to og/home.png", async () => {
+    await withCovers(HOME_COVER_SLUGS, async (root) => {
+      const file = await renderHomeCardFile(root, join(root, "output"));
+      expect(file).toBe(join(root, "output", HOME_CARD_PATH));
+      expectCoversInOrder(await readFile(file));
+    });
+  });
+
+  test("a missing front cover fails with the slug", async () => {
+    const present = HOME_COVER_SLUGS.filter((slug) => slug !== "state-of-flow");
+    await withCovers(present, async (root) => {
+      await expect(renderHomeCardFile(root, join(root, "output"))).rejects.toThrow(/^books\/state-of-flow\/front-cover\.svg/);
+      expect(existsSync(join(root, "output", HOME_CARD_PATH))).toBe(false);
+    });
+  });
+
+  test("the five chosen books have a front cover", () => {
+    expect(HOME_COVER_SLUGS).toHaveLength(5);
+    for (const slug of HOME_COVER_SLUGS) expect(existsSync(join(import.meta.dir, "../../books", slug, "front-cover.svg"))).toBe(true);
   });
 });
 
