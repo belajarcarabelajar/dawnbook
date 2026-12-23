@@ -127,7 +127,7 @@ export function renderBookInfo(info: BookInfo): string {
   const size = info.title.length <= 22 ? "pendek" : info.title.length <= 44 ? "sedang" : "panjang";
   return `<section class="dawnbook-buku" aria-label="Tentang buku ini">
 <div class="dawnbook-buku-atas dawnbook-buku-${size}">
-<img src="${large}" srcset="${small} ${COVER_WIDTHS[0]}w, ${large} ${COVER_WIDTHS[1]}w" sizes="260px" width="640" height="960" alt="Sampul buku ${title} karya ${author}" fetchpriority="high" decoding="async">
+<img src="${large}" srcset="${small} ${COVER_WIDTHS[0]}w, ${large} ${COVER_WIDTHS[1]}w" sizes="(max-width: 520px) 112px, (max-width: 780px) 128px, 260px" width="640" height="960" alt="Sampul buku ${title} karya ${author}" fetchpriority="high" decoding="async">
 <div class="dawnbook-buku-kepala"><p class="dawnbook-buku-judul">${title}</p><p class="dawnbook-buku-subjudul">${escapeHTML(info.subtitle)}</p><p class="dawnbook-buku-penulis">oleh ${author}</p></div>
 <p class="dawnbook-buku-deskripsi">${escapeHTML(info.description)}</p>
 ${dataTable(info)}

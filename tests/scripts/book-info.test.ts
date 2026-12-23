@@ -34,7 +34,7 @@ const INFO: BookInfo = {
 const MARKUP = [
   '<section class="dawnbook-buku" aria-label="Tentang buku ini">',
   '<div class="dawnbook-buku-atas dawnbook-buku-pendek">',
-  '<img src="/covers/buku-uji-abc-640.webp" srcset="/covers/buku-uji-abc-320.webp 320w, /covers/buku-uji-abc-640.webp 640w" sizes="260px" width="640" height="960" alt="Sampul buku Buku Uji karya Iwan Kurniawan" fetchpriority="high" decoding="async">',
+  '<img src="/covers/buku-uji-abc-640.webp" srcset="/covers/buku-uji-abc-320.webp 320w, /covers/buku-uji-abc-640.webp 640w" sizes="(max-width: 520px) 112px, (max-width: 780px) 128px, 260px" width="640" height="960" alt="Sampul buku Buku Uji karya Iwan Kurniawan" fetchpriority="high" decoding="async">',
   '<div class="dawnbook-buku-kepala"><p class="dawnbook-buku-judul">Buku Uji</p><p class="dawnbook-buku-subjudul">Belajar dari contoh</p><p class="dawnbook-buku-penulis">oleh Iwan Kurniawan</p></div>',
   '<p class="dawnbook-buku-deskripsi">Deskripsi buku uji.</p>',
   '<table class="dawnbook-buku-data"><tbody>' +

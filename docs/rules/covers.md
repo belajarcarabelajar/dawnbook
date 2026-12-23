@@ -106,6 +106,7 @@ The owner chose this layout from mockups (`docs/code-plan/artifacts/2026-12-23-d
 
   A cell without data is left out, and Bahasa goes with it when the pairs would become uneven.
 - **CSS:** `.dawnbook-buku-*` in `books/shared-header.css`. The layout follows the width of the text column through container queries: side by side from 740 px, stacked below that, and label over value in the table up to 479 px. The block keeps the 1 cm gap of `GEMINI.md` section 4.
+- **Check:** `scripts/check-indexing-output.ts` fails the build when a book with a cover has no block on its main page, or when the homepage share image is missing.
 
 ### Dispatch paragraph
 
