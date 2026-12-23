@@ -29,7 +29,7 @@ Bindings (`wrangler.toml`): `DB` = D1 `dawnbook-db` (migrations `db/migrations/`
 `books/_template/book.toml` is the only `book.toml` you edit; `scripts/sync-template.ts` copies its settings (`additional-css`, `additional-js`, `mathjax-support`) into every book during the build. Never edit a single book's `book.toml` (the one-time title exception of 2026-10-11 is in `docs/rules/headings.md`).
 
 ## 2. Typography and theme
-Fonts: Syne (display) and Epilogue (body) from `apps/hub/src/styles/typography.css`. Never add `tokens.css` to the mdBook templates: it belongs to the hub and admin dashboard, and inside a book it forces black and white over mdBook's themes (Light, Rust, Coal, Ayu, Navy). The `.menu-bar` header is never transparent; it takes the theme's `var(--bg)`.
+Fonts: Syne (display) and Epilogue (body) from `apps/hub/src/styles/typography.css`; books load them in `books/_template/theme/head.hbs`. Never add `tokens.css` to the mdBook templates: it belongs to the hub and admin dashboard, and inside a book it forces black and white over mdBook's themes (Light, Rust, Coal, Ayu, Navy). The `.menu-bar` header is never transparent; it takes the theme's `var(--bg)`.
 
 ## 3. Caching disabled
 The platform needs real-time updates, so `_headers` sends `no-store, no-cache, must-revalidate, proxy-revalidate, max-age=0`. Do not version shared asset names (keep `shared-header.css` and `shared-script.js`), and any service worker is network-first, never cache-first. One exception (owner, 2026-12-22): `/covers/*` is cached for a year, because each cover's file name carries a hash of its content.
