@@ -153,6 +153,62 @@ html {
 /* Revised premium books (edition 2026) only: scripts/builder/decorate-premium.ts adds this class at build time, so the chapter Markdown never holds it. */
 .daftar-pustaka p { padding-left: 1.27cm; text-indent: -1.27cm; text-align: left; margin: 0 0 0.6em 0; }
 
+/* Cover, book data and chapter list on a book's main page (scripts/builder/book-info.ts, docs/rules/covers.md).
+   Beside the cover, the table ends level with it; the layout follows the text column, not the window. */
+.content .dawnbook-buku { container: dawnbook-buku / inline-size; margin-top: 0.8cm; padding-top: 0.2cm; --buku-garis: color-mix(in srgb, var(--fg) 22%, transparent); }
+.content .dawnbook-buku p { margin: 0; }
+.content .dawnbook-buku-atas { display: grid; grid-template-columns: 260px minmax(0, 1fr); grid-template-rows: auto 1fr auto; column-gap: 32px; }
+.content .dawnbook-buku-atas > img { grid-row: 1 / 4; width: 260px; max-width: none; height: auto; margin: 0; border-radius: 4px; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25), 0 10px 24px rgba(0, 0, 0, 0.18); }
+.content .dawnbook-buku .dawnbook-buku-judul, .content .dawnbook-buku .dawnbook-buku-bab-judul { font-family: var(--font-family-display), "Open Sans", sans-serif !important; font-weight: 700; line-height: 1.15; }
+.content .dawnbook-buku .dawnbook-buku-judul { margin-top: -0.1em; text-wrap: balance; overflow-wrap: break-word; }
+.dawnbook-buku-pendek .dawnbook-buku-judul { font-size: 2.3em; }
+.dawnbook-buku-sedang .dawnbook-buku-judul { font-size: 1.7em; }
+.dawnbook-buku-panjang .dawnbook-buku-judul { font-size: 1.3em; }
+.content .dawnbook-buku .dawnbook-buku-subjudul { margin-top: 0.45em; font-size: 1.1em; line-height: 1.4; }
+.content .dawnbook-buku .dawnbook-buku-penulis { margin-top: 0.3em; opacity: 0.8; }
+.content .dawnbook-buku .dawnbook-buku-deskripsi { align-self: center; padding: 10px 0; line-height: 1.5; }
+.content .dawnbook-buku-data { align-self: end; width: 100%; margin: 0; border-collapse: collapse; font-size: 0.92em; }
+.content .dawnbook-buku-data tr { background: none; border: 0; }
+.content .dawnbook-buku-data :is(th, td) { padding: 7px 10px; border: 1px solid var(--buku-garis); line-height: 1.3; text-align: start; white-space: nowrap; }
+.content .dawnbook-buku-data th { width: 1%; background: color-mix(in srgb, var(--fg) 5%, transparent); font-weight: 400; }
+.content .dawnbook-buku-data td { font-weight: 600; }
+.content .dawnbook-buku-bab { margin-top: 28px; }
+.content .dawnbook-buku .dawnbook-buku-bab-judul { margin-bottom: 10px; font-size: 1.15em; }
+.content .dawnbook-buku-bab-kolom { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); column-gap: 28px; align-items: start; }
+.content .dawnbook-buku-bab ol { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--buku-garis); font-size: 0.92em; }
+.content .dawnbook-buku-bab li { display: grid; grid-template-columns: 1.6em minmax(0, 1fr) auto; column-gap: 6px; margin: 0; padding: 8px 4px; border-bottom: 1px solid var(--buku-garis); line-height: 1.35; }
+.content .dawnbook-buku-bab a { overflow-wrap: break-word; }
+.dawnbook-buku-no, .dawnbook-buku-menit { opacity: 0.8; white-space: nowrap; }
+@container dawnbook-buku (max-width: 739px) {
+  .content .dawnbook-buku-atas { grid-template-columns: 128px minmax(0, 1fr); grid-template-rows: auto; column-gap: 18px; }
+  .content .dawnbook-buku-atas > img { grid-row: 1; width: 128px; }
+  .content .dawnbook-buku-kepala { align-self: center; }
+  .content .dawnbook-buku-atas > :is(.dawnbook-buku-deskripsi, .dawnbook-buku-data) { grid-column: 1 / 3; }
+  .content .dawnbook-buku .dawnbook-buku-deskripsi { padding: 18px 0 14px; }
+  .dawnbook-buku-pendek .dawnbook-buku-judul { font-size: 1.5em; }
+  .dawnbook-buku-sedang .dawnbook-buku-judul { font-size: 1.25em; }
+  .dawnbook-buku-panjang .dawnbook-buku-judul { font-size: 1.1em; }
+  .content .dawnbook-buku .dawnbook-buku-subjudul { font-size: 0.95em; }
+  .content .dawnbook-buku-bab-kolom { display: block; }
+  .content .dawnbook-buku-bab ol + ol { border-top: 0; }
+}
+@container dawnbook-buku (max-width: 479px) {
+  .content .dawnbook-buku-atas { grid-template-columns: 112px minmax(0, 1fr); column-gap: 14px; }
+  .content .dawnbook-buku-atas > img { width: 112px; }
+  .dawnbook-buku-pendek .dawnbook-buku-judul { font-size: 1.3em; }
+  .dawnbook-buku-sedang .dawnbook-buku-judul { font-size: 1.1em; }
+  .dawnbook-buku-panjang .dawnbook-buku-judul { font-size: 0.95em; }
+  .content .dawnbook-buku .dawnbook-buku-subjudul { font-size: 0.88em; line-height: 1.3; }
+  .content .dawnbook-buku .dawnbook-buku-penulis { font-size: 0.88em; }
+  .content .dawnbook-buku-data, .content .dawnbook-buku-data tbody { display: block; }
+  .content .dawnbook-buku-data tr { display: grid; grid-template: auto auto / 1fr 1fr; grid-auto-flow: column; border: 1px solid var(--buku-garis); border-top: 0; }
+  .content .dawnbook-buku-data tr:first-child { border-top: 1px solid var(--buku-garis); }
+  .content .dawnbook-buku-data :is(th, td) { width: auto; border: 0; padding: 0 10px; white-space: normal; }
+  .content .dawnbook-buku-data th { padding-top: 7px; background: none; font-size: 0.88em; opacity: 0.8; }
+  .content .dawnbook-buku-data td { padding-bottom: 7px; }
+  .content .dawnbook-buku-data :is(th, td):nth-child(n + 3) { border-inline-start: 1px solid var(--buku-garis); }
+}
+
 /* Google "preferred source" card at the end of every chapter, inserted by scripts/inject-gating.ts (owner 2026-11-02).
    Text pairs are the theme's own: --fg on --quote-bg (as blockquotes) and --fg on --bg for the button; --links only colours its outline. */
 .dawnbook-sumber-google { margin: 2.5rem 0 0.5rem; padding: 1.2em 1.4em; background: var(--quote-bg); border: 1px solid var(--quote-border); border-radius: 12px; text-align: center; color: var(--fg); }

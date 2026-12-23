@@ -4,7 +4,8 @@
  * Each card is 1200x630: a black text panel in the hub's monochrome style on
  * the left, and the book's own illustration (`books/<slug>/cover.svg`, 630x630)
  * on the right. The card of the book's main page shows the front cover
- * (420x630) instead when the book has one. Rendered with satori (layout to
+ * (420x630) instead when the book has one. The homepage card shows a row of
+ * front covers under a headline. Rendered with satori (layout to
  * SVG) and resvg (SVG to PNG), so CI needs no browser. The same inputs always give the same PNG bytes.
  */
 import { readFileSync } from "node:fs";
@@ -196,10 +197,15 @@ const h = (type: string, style: Record<string, unknown>, children?: unknown, ext
   props: { style, children, ...extra },
 });
 
+const CARD_BACKGROUND = "#0b0b0b";
+const MUTED = "#a3a3a3";
+
+const brandLine = () =>
+  h("div", { display: "flex", fontFamily: "Syne", fontWeight: 700, fontSize: 22, letterSpacing: 6, color: MUTED, flexShrink: 0 }, "DAWNBOOK");
+
 function cardTree(text: CardText, artPng: Buffer, artWidth: number) {
-  const muted = "#a3a3a3";
   const panelPad = PANEL_PAD;
-  return h("div", { display: "flex", width: CARD_WIDTH, height: CARD_HEIGHT, background: "#0b0b0b" }, [
+  return h("div", { display: "flex", width: CARD_WIDTH, height: CARD_HEIGHT, background: CARD_BACKGROUND }, [
     h(
       "div",
       {
@@ -212,12 +218,12 @@ function cardTree(text: CardText, artPng: Buffer, artWidth: number) {
         padding: `${panelPad.top}px ${panelPad.right}px ${panelPad.bottom}px ${panelPad.left}px`,
       },
       [
-        h("div", { display: "flex", fontFamily: "Syne", fontWeight: 700, fontSize: 22, letterSpacing: 6, color: muted, flexShrink: 0 }, "DAWNBOOK"),
+        brandLine(),
         h("div", { display: "flex", flexDirection: "column" }, [
-          h("div", { display: "block", fontFamily: "Epilogue", fontWeight: 600, fontSize: 24, color: muted, marginBottom: 18, lineClamp: 2 }, text.context),
+          h("div", { display: "block", fontFamily: "Epilogue", fontWeight: 600, fontSize: 24, color: MUTED, marginBottom: 18, lineClamp: 2 }, text.context),
           h("div", { display: "block", fontFamily: "Syne", fontWeight: 700, fontSize: titleSize(text.title, measureTitle, textWidth(artWidth)), lineHeight: 1.1, color: "#ffffff", lineClamp: 4 }, text.title),
         ]),
-        h("div", { display: "block", fontFamily: "Epilogue", fontWeight: 400, fontSize: 22, color: muted, flexShrink: 0, lineClamp: 1 }, `oleh ${text.author}`),
+        h("div", { display: "block", fontFamily: "Epilogue", fontWeight: 400, fontSize: 22, color: MUTED, flexShrink: 0, lineClamp: 1 }, `oleh ${text.author}`),
       ],
     ),
     h("img", { width: artWidth, height: CARD_HEIGHT }, undefined, {
@@ -228,8 +234,53 @@ function cardTree(text: CardText, artPng: Buffer, artWidth: number) {
   ]);
 }
 
+async function renderTree(tree: unknown): Promise<Buffer> {
+  const svg = await satori(tree as any, { width: CARD_WIDTH, height: CARD_HEIGHT, fonts: fonts() });
+  return Buffer.from(new Resvg(svg, { fitTo: { mode: "width", value: CARD_WIDTH }, font: RESVG_FONTS }).render().asPng());
+}
+
 /** `artPng` fills the card height and is `artWidth` px wide; the text panel takes the rest. */
 export async function renderCard(text: CardText, artPng: Buffer, artWidth = ART_SIZE): Promise<Buffer> {
-  const svg = await satori(cardTree(text, artPng, artWidth) as any, { width: CARD_WIDTH, height: CARD_HEIGHT, fonts: fonts() });
-  return Buffer.from(new Resvg(svg, { fitTo: { mode: "width", value: CARD_WIDTH }, font: RESVG_FONTS }).render().asPng());
+  return renderTree(cardTree(text, artPng, artWidth));
+}
+
+const HOME_PAD = 56;
+const HOME_COVER_GAP = 22;
+// Five covers and four gaps fill the width between the margins: 5 * 200 + 4 * 22 = 1200 - 2 * 56.
+export const HOME_COVER_WIDTH = 200;
+const HOME_COVER_HEIGHT = 300;
+
+/** Share card of the homepage: a headline above a row of five 2:3 front covers. */
+export async function renderHomeCard(covers: Buffer[]): Promise<Buffer> {
+  return renderTree(
+    h(
+      "div",
+      {
+        display: "flex",
+        flexDirection: "column",
+        justifyContent: "space-between",
+        width: CARD_WIDTH - 2 * HOME_PAD,
+        height: CARD_HEIGHT - 2 * HOME_PAD,
+        padding: HOME_PAD,
+        background: CARD_BACKGROUND,
+      },
+      [
+        h("div", { display: "flex", flexDirection: "column" }, [
+          brandLine(),
+          h("div", { display: "block", marginTop: 22, fontFamily: "Syne", fontWeight: 700, fontSize: 54, lineHeight: 1.1, color: "#ffffff" }, "Buku belajar gratis berbahasa Indonesia"),
+        ]),
+        h(
+          "div",
+          { display: "flex", gap: HOME_COVER_GAP },
+          covers.map((png) =>
+            h("img", { width: HOME_COVER_WIDTH, height: HOME_COVER_HEIGHT, borderRadius: 4 }, undefined, {
+              src: `data:image/png;base64,${png.toString("base64")}`,
+              width: HOME_COVER_WIDTH,
+              height: HOME_COVER_HEIGHT,
+            }),
+          ),
+        ),
+      ],
+    ),
+  );
 }

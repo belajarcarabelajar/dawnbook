@@ -17,7 +17,7 @@
 
 import type { PagesFunction } from "./lib/pages-function";
 import { verifySession, type Env as AuthEnv } from "./lib/auth";
-import { hasDotSegment, isAiCrawler, isPublicPath } from "./lib/gating";
+import { hasDotSegment, isAiCrawler, isPublicPath, isSearchEngineBot } from "./lib/gating";
 import { isVerifiedBotRequest } from "./lib/bot-verify";
 import { resolveLocale, COOKIE_NAME } from "./lib/i18n";
 import {
@@ -340,7 +340,8 @@ const gatingMiddleware: PagesFunction<Env> = async (context) => {
 
     const country = (request.cf?.country as string) || null;
     const locale = resolveLocale({ cookieValue, country });
-    const needsCookie = !cookieValue;
+    // A crawler outside Indonesia would get "en" here; without the cookie it renders the Indonesian default.
+    const needsCookie = !cookieValue && !isSearchEngineBot(request.headers.get("User-Agent"));
 
     async function nextWithLocale(bought: string | null = null): Promise<Response> {
       const response = await nextChecked(context, bought);

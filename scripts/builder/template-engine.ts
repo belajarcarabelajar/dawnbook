@@ -8,6 +8,7 @@ import {
 } from "../../functions/lib/security-headers.ts";
 import { premiumSlugs } from "../../functions/lib/premium.ts";
 import type { CoverManifest } from "../covers/images";
+import { HOME_CARD_PATH } from "../og/paths";
 import { renderBookGrid } from "./book-grid";
 
 export function escapeHtml(unsafe: string): string {
@@ -56,6 +57,32 @@ interface HubPageMeta {
   path: string;
   description: string;
   noindex?: boolean;
+  /** Whole <title>; defaults to "<name> | Dawnbook Platform". */
+  documentTitle?: string;
+  /** 1200x630 share card; a page without one gets no Open Graph or Twitter tags. */
+  shareCard?: { path: string; alt: string };
+}
+
+function shareTags(title: string, page: HubPageMeta): string {
+  if (!page.shareCard) return "";
+  const escapedTitle = escapeHtml(title);
+  const description = escapeHtml(page.description);
+  const image = `${HUB_ORIGIN}${page.shareCard.path}`;
+  return `
+    <meta property="og:title" content="${escapedTitle}">
+    <meta property="og:description" content="${description}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="${HUB_ORIGIN}${page.path}">
+    <meta property="og:image" content="${image}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="${escapeHtml(page.shareCard.alt)}">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="Dawnbook">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="${escapedTitle}">
+    <meta name="twitter:description" content="${description}">
+    <meta name="twitter:image" content="${image}">`;
 }
 
 export async function generateSitePages(
@@ -122,6 +149,7 @@ gtag('config', ${JSON.stringify(gaMeasurementId)});
     content: string,
     page: HubPageMeta,
     isHome: boolean = false,
+    documentTitle: string = page.documentTitle ?? `${title} | Dawnbook Platform`,
   ) => `<!DOCTYPE html>
 <html lang="id">
 <head>
@@ -131,10 +159,11 @@ ${gaTag}    <meta charset="UTF-8">
 ${
   page.noindex
     ? `    <meta name="robots" content="noindex">`
-    : `    <link rel="canonical" href="${HUB_ORIGIN}${page.path}">`
+    : `    <meta name="robots" content="max-image-preview:large">
+    <link rel="canonical" href="${HUB_ORIGIN}${page.path}">`
 }
     <meta name="theme-color" content="#000000">
-    <title>${title} | Dawnbook Platform</title>
+    <title>${documentTitle}</title>${shareTags(documentTitle, page)}
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,400..900;1,400..900&family=Syne:wght@400..800&display=swap">
@@ -534,7 +563,10 @@ ${turnstileWidget}        <a id="google-signin-btn" data-google-auth href="#" st
       indexContent,
       {
         path: "/",
-        description: "Dawnbook - A Scalable Educational Publishing Platform",
+        documentTitle: "Dawnbook | Buku Belajar Gratis Berbahasa Indonesia",
+        description:
+          "Kumpulan buku belajar gratis berbahasa Indonesia tentang psikologi, filsafat, ekonomi, sains, dan teknologi. Baca langsung di browser, bab demi bab.",
+        shareCard: { path: HOME_CARD_PATH, alt: "Lima sampul buku Dawnbook" },
       },
       true,
     ),

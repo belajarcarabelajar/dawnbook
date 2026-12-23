@@ -5,7 +5,8 @@ import { join } from "node:path";
 import { COVER_FONTS, loadCoverFont } from "../../scripts/covers/fonts";
 import { briefProblems, readBrief } from "../../scripts/covers/brief";
 import { outlineSlots, parseSlots } from "../../scripts/covers/slots";
-import { COVER_WIDTHS, renderFrontCover, writeCoverImages } from "../../scripts/covers/images";
+import { COVER_WIDTHS } from "../../scripts/covers/files";
+import { renderFrontCover, writeCoverImages } from "../../scripts/covers/images";
 
 const cover = (body: string) =>
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">' +

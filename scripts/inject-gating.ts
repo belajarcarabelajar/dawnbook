@@ -1,6 +1,7 @@
 import { readdir, readFile, writeFile, stat } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { join } from "node:path";
+import { largeCovers } from "./covers/files";
 import { ogImagePath } from "./og/paths";
 import { injectQuizBlock, loadQuizData, quizBlockHtml, type QuizData } from "./quiz/inject-quiz";
 
@@ -41,6 +42,8 @@ export interface InjectSeoOptions {
   ogImage?: string;
   /** What the card shows, for og:image:alt; defaults to the page title. */
   ogImageAlt?: string;
+  /** Absolute URL of the book's 640 px front cover, named in the JSON-LD of the book's main page. */
+  coverImage?: string;
   /** Add the Google "preferred source" card at the end of the chapter (book pages except toc, 404, print). */
   preferredSourceCard?: boolean;
   /**
@@ -108,6 +111,17 @@ export function shareCardUrl(outputDir: string, slug: string, page: string): str
   const cardPage = page === "" || page === "index.html" ? "index" : page.replace(/\.html$/, "");
   const rel = ogImagePath(slug, cardPage);
   return existsSync(join(outputDir, rel)) ? `https://dawnbook.belajarcarabelajar.com${rel}` : undefined;
+}
+
+/** Cover paths per output folder, so a run reads covers/ once. */
+const coversByOutput = new Map<string, Map<string, string>>();
+
+/** URL of a book's 640 px front cover, or undefined when writeCoverImages wrote none. */
+export function coverImageUrl(outputDir: string, slug: string): string | undefined {
+  const covers = coversByOutput.get(outputDir) ?? largeCovers(outputDir);
+  coversByOutput.set(outputDir, covers);
+  const file = covers.get(slug);
+  return file && `https://dawnbook.belajarcarabelajar.com${file}`;
 }
 
 const NAMED_ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " " };
@@ -274,10 +288,11 @@ export function injectSeoAndGating(html: string, options: InjectSeoOptions): str
   const escapedTitle = escapeHtml(pageTitle);
   const escapedCanonical = escapeHtml(options.canonicalUrl ?? url);
   const noindex = options.noindex === true;
-  const robotsTag = noindex && !/<meta\s+name=["']robots["']/i.test(content)
-    ? `
-        <meta name="robots" content="noindex" />`
-    : "";
+  // mdBook writes its own noindex into toc.html and print.html; a second robots meta would compete with it.
+  const robotsTag = /<meta\s+name=["']robots["']/i.test(content)
+    ? ""
+    : `
+        <meta name="robots" content="${noindex ? "noindex" : "max-image-preview:large"}" />`;
   const urlTags = noindex
     ? ""
     : `
@@ -309,6 +324,9 @@ export function injectSeoAndGating(html: string, options: InjectSeoOptions): str
       url: "https://dawnbook.belajarcarabelajar.com",
     },
   };
+
+  const articleImages = [ogImage, options.coverImage].filter(Boolean);
+  if (articleImages.length > 0) articleData.image = articleImages;
 
   if (isGatedClientSide) {
     articleData.hasPart = {
@@ -485,6 +503,7 @@ async function processDirectory(
       let isBookRoot = false;
       let ogImage: string | undefined;
       let ogImageAlt: string | undefined;
+      let coverImage: string | undefined;
       let preferredSourceCard = false;
       let canonicalUrl: string | undefined;
       let isFirstChapter = false;
@@ -515,6 +534,7 @@ async function processDirectory(
 
         if (page === "" || page === "index.html") {
           isBookRoot = true;
+          coverImage = coverImageUrl(join(process.cwd(), "output"), slug);
         }
         noindex = page === "404.html";
 
@@ -574,6 +594,7 @@ async function processDirectory(
         isBookRoot,
         ogImage,
         ogImageAlt,
+        coverImage,
         preferredSourceCard,
         canonicalUrl,
         isFirstChapter,

@@ -4,6 +4,7 @@
 // Run against an old build it fails, which is its positive control.
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
+import { largeCovers } from "./covers/files";
 
 const BASE = "https://dawnbook.belajarcarabelajar.com";
 const INDEXABLE_HUB: Record<string, string> = {
@@ -64,6 +65,16 @@ export function checkIndexingOutput(outputDir: string): string[] {
   }
   for (const file of NOINDEX_HUB) {
     if (existsSync(join(outputDir, file)) && !NOINDEX_META.test(read(file))) problems.push(`${file}: no noindex meta`);
+  }
+
+  if (existsSync(join(outputDir, "index.html"))) {
+    const image = read("index.html").match(/<meta property="og:image" content="([^"]*)"/)?.[1].replace(BASE, "");
+    if (!image) problems.push("index.html: no share image");
+    else if (!existsSync(join(outputDir, image))) problems.push(`index.html: share image ${image} is missing`);
+  }
+  for (const slug of largeCovers(outputDir).keys()) {
+    const page = `books/${slug}/index.html`;
+    if (!existsSync(join(outputDir, page)) || !read(page).includes('class="dawnbook-buku"')) problems.push(`${page}: no cover block`);
   }
 
   let chapters: Record<string, string[]> = {};

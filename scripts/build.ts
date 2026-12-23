@@ -11,8 +11,9 @@ import { checkFrontCovers, violationFile } from "./check-front-covers";
 import { runVoiceGate } from "./check-voice";
 import { runStructureGate } from "./check-book-structure";
 import { checkIndexingOutput } from "./check-indexing-output";
-import { renderOgCards } from "./render-og-cards";
+import { renderHomeCardFile, renderOgCards } from "./render-og-cards";
 import { writeCoverImages } from "./covers/images";
+import { injectBookInfo } from "./builder/book-info";
 import { normalizeTocLinks } from "./builder/normalize-toc-links";
 import { syncPremiumBooksForRepo } from "./premium-sync";
 import { markPremiumPages, unmarkedPremiumPages } from "./premium/mark-pages";
@@ -95,9 +96,14 @@ async function build() {
   // Before inject-gating, which points each page's og:image at its card.
   console.log("Rendering share cards...");
   await renderOgCards(rootDir, outputDir, builtBooks);
+  await renderHomeCardFile(rootDir, outputDir);
 
   console.log("Applying anti-FOUC script to gated books...");
   await $`bun run scripts/inject-gating.ts`;
+
+  // After inject-gating, which reads the meta description from the first paragraphs of the page.
+  console.log("Adding cover, book data and chapter list to book main pages...");
+  console.log(`  → ${await injectBookInfo(rootDir, outputDir, builtBooks, covers)} pages`);
 
   console.log("Normalizing sidebar links in toc JS...");
   const toc = await normalizeTocLinks(outputBooksDir);

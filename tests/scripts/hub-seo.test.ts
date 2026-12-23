@@ -17,7 +17,7 @@ const INDEXABLE: Record<string, string> = {
   "statistics.html": `${BASE}/statistics`,
   "dmca.html": `${BASE}/dmca`,
 };
-const NOINDEX = ["sign-in.html", "sign-up.html"];
+const NOINDEX = ["sign-in.html", "sign-up.html", "kuis.html"];
 const ALL = [...Object.keys(INDEXABLE), ...NOINDEX];
 
 const builtBooks: BuiltBook[] = [
@@ -66,7 +66,22 @@ function description(page: string): string {
   return all[0][1];
 }
 
+function robots(page: string): string[] {
+  return page.match(/<meta[^>]*\bname="robots"[^>]*>/g) ?? [];
+}
+
+function shareTags(page: string): Record<string, string> {
+  const tags = [...head(page).matchAll(/<meta (?:property|name)="((?:og|twitter):[^"]*)" content="([^"]*)">/g)];
+  const byName = Object.fromEntries(tags.map((m) => [m[1], m[2]]));
+  if (Object.keys(byName).length !== tags.length) throw new Error("duplicate share tag");
+  return byName;
+}
+
 const NOINDEX_META = '<meta name="robots" content="noindex">';
+const INDEXABLE_META = '<meta name="robots" content="max-image-preview:large">';
+const HOME_TITLE = "Dawnbook | Buku Belajar Gratis Berbahasa Indonesia";
+const HOME_DESCRIPTION =
+  "Kumpulan buku belajar gratis berbahasa Indonesia tentang psikologi, filsafat, ekonomi, sains, dan teknologi. Baca langsung di browser, bab demi bab.";
 
 describe("hub canonical links", () => {
   for (const [name, href] of Object.entries(INDEXABLE)) {
@@ -82,15 +97,17 @@ describe("hub canonical links", () => {
   }
 });
 
-describe("hub robots noindex", () => {
+describe("hub robots meta", () => {
   for (const name of NOINDEX) {
-    test(`${name} carries noindex in <head>`, () => {
-      expect(head(pages[name])).toContain(NOINDEX_META);
+    test(`${name} carries only noindex, in <head>`, () => {
+      expect(robots(pages[name])).toEqual([NOINDEX_META]);
+      expect(robots(head(pages[name]))).toEqual([NOINDEX_META]);
     });
   }
   for (const name of Object.keys(INDEXABLE)) {
-    test(`${name} is not noindex`, () => {
-      expect(pages[name]).not.toContain('name="robots"');
+    test(`${name} allows large image previews and is not noindex`, () => {
+      expect(robots(pages[name])).toEqual([INDEXABLE_META]);
+      expect(robots(head(pages[name]))).toEqual([INDEXABLE_META]);
     });
   }
   test("public/offline.html carries noindex in <head>", () => {
@@ -113,11 +130,55 @@ describe("hub pages declare Indonesian", () => {
   }
 });
 
+describe("hub titles", () => {
+  const titles = (page: string) => [...head(page).matchAll(/<title>([^<]*)<\/title>/g)].map((m) => m[1]);
+  test("the home has its own title", () => {
+    expect(titles(pages["index.html"])).toEqual([HOME_TITLE]);
+  });
+  test("the other pages keep the platform suffix", () => {
+    expect(ALL.filter((n) => n !== "index.html").map((n) => titles(pages[n]))).toEqual([
+      ["About | Dawnbook Platform"],
+      ["Contribute | Dawnbook Platform"],
+      ["Donate | Dawnbook Platform"],
+      ["Appreciation | Dawnbook Platform"],
+      ["Statistics | Dawnbook Platform"],
+      ["DMCA Notice | Dawnbook Platform"],
+      ["Sign In | Dawnbook Platform"],
+      ["Sign Up | Dawnbook Platform"],
+      ["Skor Kuis | Dawnbook Platform"],
+    ]);
+  });
+});
+
+describe("hub share tags", () => {
+  test("the home carries the full Open Graph and Twitter set", () => {
+    expect(shareTags(pages["index.html"])).toEqual({
+      "og:title": HOME_TITLE,
+      "og:description": HOME_DESCRIPTION,
+      "og:type": "website",
+      "og:url": `${BASE}/`,
+      "og:image": `${BASE}/og/home.png`,
+      "og:image:width": "1200",
+      "og:image:height": "630",
+      "og:image:alt": "Lima sampul buku Dawnbook",
+      "og:locale": "id_ID",
+      "og:site_name": "Dawnbook",
+      "twitter:card": "summary_large_image",
+      "twitter:title": HOME_TITLE,
+      "twitter:description": HOME_DESCRIPTION,
+      "twitter:image": `${BASE}/og/home.png`,
+    });
+  });
+  for (const name of ALL.filter((n) => n !== "index.html")) {
+    test(`${name} has no share tags`, () => {
+      expect(shareTags(pages[name])).toEqual({});
+    });
+  }
+});
+
 describe("hub meta descriptions", () => {
-  test("the home keeps its existing description", () => {
-    expect(description(pages["index.html"])).toBe(
-      "Dawnbook - A Scalable Educational Publishing Platform",
-    );
+  test("the home describes the book collection in Indonesian", () => {
+    expect(description(pages["index.html"])).toBe(HOME_DESCRIPTION);
   });
   test("the indexable pages have pairwise distinct descriptions", () => {
     const descs = Object.keys(INDEXABLE).map((n) => description(pages[n]));

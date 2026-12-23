@@ -21,7 +21,7 @@ describe("the search box, subject filter and sort menu of the homepage", () => {
   afterAll(() => rmSync(out, { recursive: true, force: true }));
 
   /** Runs the real language script on the controls found in the page. */
-  function shownIn(locale: "en" | "id") {
+  function shownIn(cookie: string) {
     const element = (tag: string) => {
       const attrs = Object.fromEntries([...tag.matchAll(/([a-z0-9-]+)="([^"]*)"/g)].map((m) => [m[1]!, m[2]!]));
       return { attrs, textContent: "", getAttribute: (n: string) => attrs[n] ?? null, setAttribute: (n: string, v: string) => void (attrs[n] = v) };
@@ -30,7 +30,7 @@ describe("the search box, subject filter and sort menu of the homepage", () => {
     const elements = [...filters.matchAll(/<(?:input|option)[^>]*>/g)].map((m) => element(m[0]));
     const catalogs = Object.fromEntries(["en", "id"].map((l) => [l, JSON.parse(readFileSync(join(ROOT, "i18n", l + ".json"), "utf8"))]));
     const document = {
-      cookie: "dawnbook_lang=" + locale,
+      cookie,
       documentElement: {},
       addEventListener: (_: string, run: () => void) => run(),
       querySelectorAll: (selector: string) => elements.filter((e) => selector.slice(1, -1) in e.attrs),
@@ -40,6 +40,7 @@ describe("the search box, subject filter and sort menu of the homepage", () => {
     return { search: search!.attrs.placeholder, subjects: subjects!.textContent, newest: newest!.textContent, popular: popular!.textContent, oldest: oldest!.textContent };
   }
 
-  test("are in Indonesian on the Indonesian site", () => expect(shownIn("id")).toEqual(TEXTS.id));
-  test("are in English on the English site", () => expect(shownIn("en")).toEqual(TEXTS.en));
+  test("are in Indonesian on the Indonesian site", () => expect(shownIn("dawnbook_lang=id")).toEqual(TEXTS.id));
+  test("are in English on the English site", () => expect(shownIn("dawnbook_lang=en")).toEqual(TEXTS.en));
+  test("are in Indonesian without a language cookie, as a crawler sees them", () => expect(shownIn("")).toEqual(TEXTS.id));
 });

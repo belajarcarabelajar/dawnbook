@@ -4,7 +4,7 @@ Two files per book, with different jobs:
 
 | File | What it is | Where readers see it |
 |---|---|---|
-| `books/<slug>/front-cover.svg` | The book cover: 1000x1500, with title, subtitle and author | Homepage grid, and the share card of the book's main page |
+| `books/<slug>/front-cover.svg` | The book cover: 1000x1500, with title, subtitle and author | Homepage grid, the book's main page, its share card, and the homepage share card |
 | `books/<slug>/cover.svg` | A 630x630 illustration without text | Share cards of the chapters |
 
 ## Front covers (added 2026-12-22)
@@ -83,6 +83,30 @@ No type may cover more than 25% of the books.
 
 - `scripts/covers/images.ts` writes each cover as WebP, 320 and 640 px wide, to `output/covers/<slug>-<hash>-<width>.webp`. The hash comes from the content, so browsers may keep these files for a year; everything else stays uncached (`GEMINI.md` section 3). The folder is emptied before each build. Covers go through `functions/_middleware.ts` like every other path: never add a `_routes.json` that excludes a folder, because the gate must see every path as the static server will read it.
 - `scripts/builder/book-grid.ts` builds the homepage grid and fails when a listed book has no cover image. `scripts/render-og-cards.ts` puts the cover on the main page's share card.
+- `scripts/builder/book-info.ts` adds the cover block to the main page of each listed book (next part). It uses the same `/covers/` files as the homepage, so Google sees one image URL per size.
+- `renderHomeCardFile` in `scripts/render-og-cards.ts` writes the homepage share card, `output/og/home.png`, from the five books in `HOME_COVER_SLUGS`. The build fails when one of them has no front cover; replace the slug when such a book is removed.
+
+### The cover block on a book's main page (added 2026-12-23)
+
+The owner chose this layout from mockups (`docs/code-plan/artifacts/2026-12-23-dawnbook-cover-seo/`). The earlier versions had three short lines beside a tall cover, and the owner found them unbalanced. So the text column is filled with real book data and its table ends level with the cover.
+
+- **Where:** only `/books/<slug>/`. The chapter 1 file, premium books, `404.html`, `toc.html` and `print.html` have no block.
+- **Order in the build:** after `inject-gating`, which takes the meta description from the first paragraphs of the page. Moving the block earlier would change the descriptions.
+- **Data:** nothing is typed by hand.
+
+| Cell | Source |
+|---|---|
+| Bidang | `subject_label` in `book.toml` |
+| Isi, Daftar bab | `SUMMARY.md` |
+| Waktu baca | words in the chapters divided by 200, rounded to 5 minutes (a chapter: to 1 minute) |
+| Rujukan | lines with a link in the Referensi chapter |
+| Diagram | `mermaid` blocks in the chapters |
+| Terbit | the release date of the homepage card (`GEMINI.md` section 12) |
+| Akses | "Gratis, pakai akun", because chapter 2 and later need a sign-in |
+
+  A cell without data is left out, and Bahasa goes with it when the pairs would become uneven.
+- **CSS:** `.dawnbook-buku-*` in `books/shared-header.css`. The layout follows the width of the text column through container queries: side by side from 740 px, stacked below that, and label over value in the table up to 479 px. The block keeps the 1 cm gap of `GEMINI.md` section 4.
+- **Check:** `scripts/check-indexing-output.ts` fails the build when a book with a cover has no block on its main page, or when the homepage share image is missing.
 
 ### Dispatch paragraph
 

@@ -3,10 +3,10 @@ import { createHash } from "node:crypto";
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { Resvg } from "@resvg/resvg-js";
+import { COVER_WIDTHS, coverPath } from "./files";
 import { outlineSlots } from "./slots";
 
 export const FRONT_COVER_FILE = "front-cover.svg";
-export const COVER_WIDTHS = [320, 640];
 const RASTER_WIDTH = 1000;
 const WEBP_QUALITY = 82;
 
@@ -48,7 +48,7 @@ export async function writeCoverImages(rootDir: string, outputDir: string, slugs
     const hash = createHash("sha256");
     for (const bytes of files) hash.update(bytes);
     const id = hash.digest("hex").slice(0, 10);
-    const [small, large] = COVER_WIDTHS.map((width) => "/covers/" + slug + "-" + id + "-" + width + ".webp");
+    const [small, large] = COVER_WIDTHS.map((width) => coverPath(slug, id, width));
     await writeFile(path.join(outputDir, small), files[0]);
     await writeFile(path.join(outputDir, large), files[1]);
     manifest[slug] = { small, large };
