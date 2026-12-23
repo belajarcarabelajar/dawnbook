@@ -208,7 +208,7 @@ html {
   .dawnbook-buku-panjang .dawnbook-buku-judul { font-size: 0.95em; }
   .content .dawnbook-buku .dawnbook-buku-subjudul { font-size: 0.88em; line-height: 1.3; }
   .content .dawnbook-buku .dawnbook-buku-penulis { font-size: 0.88em; }
-  .content .dawnbook-buku-lanjut { flex-direction: column; align-items: stretch; margin-top: 20px; }
+  .content .dawnbook-buku-lanjut { flex-direction: column; align-items: stretch; }
   .content .dawnbook-buku-data, .content .dawnbook-buku-data tbody { display: block; }
   .content .dawnbook-buku-data tr { display: grid; grid-template: auto auto / 1fr 1fr; grid-auto-flow: column; border: 1px solid var(--buku-garis); border-top: 0; }
   .content .dawnbook-buku-data tr:first-child { border-top: 1px solid var(--buku-garis); }
