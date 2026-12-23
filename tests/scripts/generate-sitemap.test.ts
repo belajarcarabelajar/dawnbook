@@ -3,6 +3,7 @@ import { readFileSync, existsSync } from "node:fs";
 import { mkdir, mkdtemp, rm, readFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { premiumSlugs } from "../../functions/lib/premium";
 import * as sitemap from "../../scripts/generate-sitemap";
 
 const { generateSitemap } = sitemap;
@@ -104,6 +105,89 @@ describe("sitemap chapter 1", () => {
     } finally {
       await rm(outputDir, { recursive: true, force: true });
     }
+  });
+});
+
+describe("sitemap cover images", () => {
+  const SITEMAP = "http://www.sitemaps.org/schemas/sitemap/0.9";
+  const IMAGE = "http://www.google.com/schemas/sitemap-image/1.1";
+  const PREMIUM = "lancar-nugas";
+
+  // A real XML parser: it fails on malformed XML and on an undeclared namespace prefix.
+  const PARSE = [
+    "import json, sys, xml.etree.ElementTree as ET",
+    "root = ET.fromstring(sys.stdin.buffer.read())",
+    "tree = lambda e: [e.tag, (e.text or '').strip(), [tree(c) for c in e]]",
+    "print(json.dumps([tree(u) for u in root]))",
+  ].join("\n");
+
+  type XmlNode = [tag: string, text: string, children: XmlNode[]];
+
+  function parseEntries(xml: string): Map<string, XmlNode[]> {
+    const run = Bun.spawnSync(["python3", "-I", "-c", PARSE], { stdin: Buffer.from(xml) });
+    if (run.exitCode !== 0) throw new Error(run.stderr.toString());
+    const urls: XmlNode[] = JSON.parse(run.stdout.toString());
+    return new Map(urls.map(([, , children]) => [children[0][1], children]));
+  }
+
+  const image = (url: string): XmlNode => [`{${IMAGE}}image`, "", [[`{${IMAGE}}loc`, url, []]]];
+
+  async function entriesFor(slugs: string[], covers: string[] | undefined): Promise<Map<string, XmlNode[]>> {
+    const outputDir = await mkdtemp(join(tmpdir(), "sitemap-covers-"));
+    try {
+      for (const slug of slugs) {
+        await Bun.write(join(outputDir, "books", slug, "index.html"), "<html></html>");
+        await Bun.write(join(outputDir, "books", slug, "content", "02_b.html"), "<html></html>");
+      }
+      for (const name of covers ?? []) await Bun.write(join(outputDir, "covers", name), "webp");
+      const lastmods = new Map(slugs.map((slug) => [`books/${slug}/book.toml`, "2026-04-20"]));
+      await generateSitemap({ outputDir, lastmods });
+      return parseEntries(await readFile(join(outputDir, "sitemap.xml"), "utf-8"));
+    } finally {
+      await rm(outputDir, { recursive: true, force: true });
+    }
+  }
+
+  const withImage = (entries: Map<string, XmlNode[]>) =>
+    [...entries].filter(([, children]) => children.some(([tag]) => tag.startsWith(`{${IMAGE}}`))).map(([loc]) => loc);
+
+  test("the book root alone carries its 640 px cover, after lastmod", async () => {
+    const entries = await entriesFor(["test-book"], ["test-book-0a1b2c3d4e-320.webp", "test-book-0a1b2c3d4e-640.webp"]);
+    expect(entries.get(`${BASE}/books/test-book/`)).toEqual([
+      [`{${SITEMAP}}loc`, `${BASE}/books/test-book/`, []],
+      [`{${SITEMAP}}lastmod`, "2026-04-20", []],
+      image(`${BASE}/covers/test-book-0a1b2c3d4e-640.webp`),
+    ]);
+    expect(entries.has(`${BASE}/books/test-book/content/02_b`)).toBe(true);
+    expect(withImage(entries)).toEqual([`${BASE}/books/test-book/`]);
+  });
+
+  test("slugs that share a prefix each get their own cover, or none", async () => {
+    const entries = await entriesFor(
+      ["test", "test-book", "test-book-dua"],
+      ["test-book-dua-1111111111-640.webp", "test-book-2222222222-640.webp"],
+    );
+    expect(entries.get(`${BASE}/books/test-book/`)).toContainEqual(image(`${BASE}/covers/test-book-2222222222-640.webp`));
+    expect(entries.get(`${BASE}/books/test-book-dua/`)).toContainEqual(
+      image(`${BASE}/covers/test-book-dua-1111111111-640.webp`),
+    );
+    expect(withImage(entries).sort()).toEqual([`${BASE}/books/test-book-dua/`, `${BASE}/books/test-book/`]);
+  });
+
+  test("a premium book with a cover file still has no entry", async () => {
+    expect(premiumSlugs()).toContain(PREMIUM);
+    const entries = await entriesFor(
+      ["test-book", PREMIUM],
+      ["test-book-0a1b2c3d4e-640.webp", `${PREMIUM}-0a1b2c3d4e-640.webp`],
+    );
+    expect(withImage(entries)).toEqual([`${BASE}/books/test-book/`]);
+    expect(JSON.stringify([...entries])).not.toContain(PREMIUM);
+  });
+
+  test("without a covers folder the book is listed with no image", async () => {
+    const entries = await entriesFor(["test-book"], undefined);
+    expect(entries.has(`${BASE}/books/test-book/`)).toBe(true);
+    expect(withImage(entries)).toEqual([]);
   });
 });
 

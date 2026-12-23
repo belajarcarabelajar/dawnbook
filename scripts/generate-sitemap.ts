@@ -1,10 +1,13 @@
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
 import { premiumSlugs } from "../functions/lib/premium";
+import { largeCovers } from "./covers/files";
 
 export interface SitemapItem {
   loc: string;
   lastmod?: string;
+  /** Absolute URL of the 640 px front cover, on a book root only. */
+  image?: string;
 }
 
 export interface SitemapOptions {
@@ -112,6 +115,7 @@ export async function generateSitemap(options: SitemapOptions = {}) {
   const rootDir = process.cwd();
   const outputDir = resolve(options.outputDir ?? join(rootDir, "output"));
   const firsts = await firstChapters(outputDir);
+  const covers = largeCovers(outputDir);
   const premium = new Set(premiumSlugs());
   const lastmods = options.lastmods ?? gitLastmods(rootDir);
   const baseUrl = "https://dawnbook.belajarcarabelajar.com";
@@ -160,9 +164,11 @@ export async function generateSitemap(options: SitemapOptions = {}) {
             cleanPath = cleanPath.replace(/\.html$/, "");
           }
 
+          const cover = slug && relativePath === `/books/${slug}/index.html` ? covers.get(slug) : undefined;
           entries.push({
             loc: `${baseUrl}${cleanPath}`,
             lastmod: pageLastmod(lastmods, relativePath),
+            image: cover && `${baseUrl}${cover}`,
           });
         }
       })
@@ -176,11 +182,11 @@ export async function generateSitemap(options: SitemapOptions = {}) {
   }
 
   const sitemapContent = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 ${entries
   .map(
     (e) => `  <url>
-    <loc>${e.loc}</loc>${e.lastmod ? `\n    <lastmod>${e.lastmod}</lastmod>` : ""}
+    <loc>${e.loc}</loc>${e.lastmod ? `\n    <lastmod>${e.lastmod}</lastmod>` : ""}${e.image ? `\n    <image:image><image:loc>${e.image}</image:loc></image:image>` : ""}
   </url>`,
   )
   .join("\n")}
