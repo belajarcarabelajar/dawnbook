@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-12-23-dawnbook-cover-seo
-status: Approved
+status: Complete
 version: 1
 runner_contract: true
 defaults:
@@ -228,10 +228,10 @@ flowchart TD
 
 **Blocked by:** T1, T2, T3, T4, T5, order of the owner. **Delivers:** the change on the live site.
 
-- [ ] Step 1: Deploy with `scripts/deploy-website.sh` after the owner orders it.
-- [ ] Step 2: Check three live book pages, the homepage and the sitemap.
-- [ ] Step 3: Resubmit the sitemap once the owner has signed in again.
+- [x] Step 1: Deploy with `scripts/deploy-website.sh` after the owner orders it.
+- [x] Step 2: Check three live book pages, the homepage and the sitemap.
+- [x] Step 3: Resubmit the sitemap once the owner has signed in again.
 
 ## Closeout status
 
-Kept open. T1 to T5 are done with evidence in the pull request. T6 (deploy, then the sitemap resubmit) waits for the order of the owner; the resubmit also needs a fresh Search Console sign-in. Compare the Google Images data 4 to 6 weeks after the deploy.
+Complete on 2026-12-23. PR #343 is merged and deployed. The live check found the cover block on 63 of 63 listed book pages, 63 cover images in the sitemap and the new homepage share image, and the sitemap was resubmitted to Search Console. `plan-closeout.mjs --readiness` reported T1 to T6 as DONE. The Google Images comparison is scheduled for 2027-01-27.
