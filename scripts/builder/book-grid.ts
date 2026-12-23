@@ -1,6 +1,7 @@
 /** The cover grid on the homepage: one card per listed book, newest first. */
 import { premiumSlugs } from "../../functions/lib/premium.ts";
-import { COVER_WIDTHS, type CoverImage, type CoverManifest } from "../covers/images";
+import { COVER_WIDTHS } from "../covers/files";
+import type { CoverImage, CoverManifest } from "../covers/images";
 import type { BuiltBook } from "./metadata";
 
 const { escapeHTML } = Bun;

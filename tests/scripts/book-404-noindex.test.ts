@@ -7,11 +7,13 @@ import { checkIndexingOutput } from "../../scripts/check-indexing-output";
 
 const SITE = "https://dawnbook.belajarcarabelajar.com";
 const ROBOTS = '<meta name="robots" content="noindex" />';
+const LARGE_PREVIEW = '<meta name="robots" content="max-image-preview:large" />';
 const html = `<html><head><title>Halaman Tidak Ditemukan - Buku Uji</title></head><body><main><p>Halaman yang kamu cari tidak ada di buku ini, coba kembali ke daftar isi.</p></main></body></html>`;
 
 function seo(out: string) {
   return {
     robots: out.split(ROBOTS).length - 1,
+    largePreview: out.split(LARGE_PREVIEW).length - 1,
     canonical: /<link rel="canonical"/.test(out),
     hreflangId: /<link rel="alternate" hreflang="id"/.test(out),
     hreflangDefault: /<link rel="alternate" hreflang="x-default"/.test(out),
@@ -27,6 +29,7 @@ describe("injectSeoAndGating noindex", () => {
   test("noindex adds one robots meta and drops canonical, both hreflang links and og:url", () => {
     expect(seo(injectSeoAndGating(html, { ...base, noindex: true }))).toEqual({
       robots: 1,
+      largePreview: 0,
       canonical: false,
       hreflangId: false,
       hreflangDefault: false,
@@ -36,9 +39,10 @@ describe("injectSeoAndGating noindex", () => {
     });
   });
 
-  test("without noindex the page keeps canonical, hreflang and og:url and gets no robots meta", () => {
+  test("without noindex the page keeps canonical, hreflang and og:url and allows large image previews", () => {
     expect(seo(injectSeoAndGating(html, base))).toEqual({
       robots: 0,
+      largePreview: 1,
       canonical: true,
       hreflangId: true,
       hreflangDefault: true,
@@ -68,7 +72,7 @@ function touch(file: string, content = "x") {
 describe("inject-gating.ts marks only the book 404 page noindex", () => {
   const script = join(import.meta.dir, "../../scripts/inject-gating.ts");
 
-  test("404.html is noindex without canonical; chapters, root and toc keep their canonical and get no robots meta", () => {
+  test("404.html is noindex without canonical; chapters, root and toc keep their canonical and are not noindex", () => {
     const cwd = mkdtempSync(join(tmpdir(), "book-404-"));
     tempDirs.push(cwd);
     touch(join(cwd, "output/manifest.json"), JSON.stringify({ chapters: { buku: ["/books/buku/content/01_a.html", "/books/buku/content/02_b.html"] } }));
@@ -82,9 +86,9 @@ describe("inject-gating.ts marks only the book 404 page noindex", () => {
     expect(result.stderr.toString()).toBe("");
     expect(result.exitCode).toBe(0);
     const page = (rel: string) => seo(readFileSync(join(cwd, "output/books/buku", rel), "utf8"));
-    expect(page("404.html")).toMatchObject({ robots: 1, canonical: false, hreflangId: false, hreflangDefault: false, ogUrl: false });
+    expect(page("404.html")).toMatchObject({ robots: 1, largePreview: 0, canonical: false, hreflangId: false, hreflangDefault: false, ogUrl: false });
     for (const rel of ["index.html", "content/01_a.html", "content/02_b.html", "toc.html"]) {
-      expect({ rel, ...page(rel) }).toMatchObject({ rel, robots: 0, canonical: true, hreflangId: true, ogUrl: true });
+      expect({ rel, ...page(rel) }).toMatchObject({ rel, robots: 0, largePreview: 1, canonical: true, hreflangId: true, ogUrl: true });
     }
   });
 });
