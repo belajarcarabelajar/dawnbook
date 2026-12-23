@@ -154,6 +154,7 @@ flowchart TD
 - **Large preview source:** the share card is 1200 px wide, so it is the first JSON-LD image. No larger cover file is added. `defer: cover files stop at 640 px, add a 1200 px size if Google Images shows covers but clicks stay low`.
 
 **Assumptions & Open Questions:** none open; the owner chose layout 1C on 2026-12-23.
+**Added on 2026-12-23 by the owner:** load Syne and Epilogue on book pages (`books/_template/theme/head.hbs`, `tests/books/book-fonts.test.ts`), and make Indonesian the hub default without a language cookie, with no such cookie for search bots (`apps/hub/src/scripts/i18n-runtime.js`, `functions/_middleware.ts`).
 **Dependencies & Impact:** `extractLeadText` reads the first paragraphs of a page, so the block is written after `inject-gating`. `book-404-noindex.test.ts` and `hub-seo.test.ts` now expect no robots meta on indexable pages and change with the rule.
 **Risks & Rollback:** two robots tags could hide a noindex, so one tag is built in one place. The block pushes chapter 1 down on phones; the owner accepted this with layout 1C. Rollback: revert the pull request and deploy again.
 **Security & Compatibility:** all values are HTML-escaped; no script is added. CSS container queries are the only newer feature; a browser without them shows the side-by-side layout.
