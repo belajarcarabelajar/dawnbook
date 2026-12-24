@@ -8,6 +8,7 @@ description = "Buku Aerodinamika dan Desain Airfoil membahas prinsip gaya angkat
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Penerbangan"
+synopsis = "Udara terasa kosong, padahal ia punya massa dan bisa mendorong benda. Saat pesawat melaju, udara di atas sayap mengalir lebih cepat dan tekanannya turun, sehingga sayap terdorong ke atas. Besarnya dorongan itu dipengaruhi oleh airfoil, yaitu bentuk irisan melintang sayap. Dari sini kamu akan menelusuri kenapa sayap pesawat layang begitu panjang, kenapa bola golf berlesung, apa guna sirip di ujung sayap, dan bagaimana rancangan diuji di terowongan angin. Rumusnya disertai contoh hitungan, supaya kamu bisa memahami alasan di balik bentuk sebuah sayap."
 
 [output.html.print]
 enable = false

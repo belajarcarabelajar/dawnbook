@@ -8,6 +8,7 @@ description = "Buku komprehensif tentang teori, sejarah, dan dinamika sistem eko
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Ekonomi"
+synopsis = "Laissez-faire, dibaca le-se-fer, berasal dari bahasa Prancis yang artinya biarkan terjadi. Dalam ekonomi, istilah ini dipakai untuk gagasan bahwa pemerintah cukup menjadi wasit, sementara harga dan perdagangan ditentukan oleh penjual dan pembeli. Ceritanya bergerak dari para pemikir Prancis abad ke-18 dan tangan tak terlihat Adam Smith, ke Inggris pada masa Revolusi Industri, lalu ke neoliberalisme di zaman sekarang. Kritiknya juga dibahas, termasuk saat pasar gagal dan perusahaan besar menyingkirkan pesaingnya. Setelahnya, kamu lebih mudah mengikuti berita tentang pajak, deregulasi, atau swastanisasi."
 
 [output.html.print]
 enable = false

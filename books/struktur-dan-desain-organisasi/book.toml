@@ -8,6 +8,7 @@ description = "Panduan memahami struktur fungsional, divisional, matriks, tim, d
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Manajemen"
+synopsis = "Staf gudang yang menemukan barang rusak perlu tahu harus bertanya kepada siapa. Urusan seperti itu diatur struktur organisasi, yaitu cara pekerjaan dibagi, dikelompokkan, dan disambungkan. Kamu akan melihat perusahaan yang mengumpulkan orang menurut keahlian seperti Apple, yang membaginya per produk atau wilayah, yang memberi satu orang dua atasan, dan yang mengandalkan tim kecil. Setelah itu dibahas kapan tiap bentuk cocok, apa pengaruhnya bagi karyawan, dan cara pindah ke susunan baru. Kamu bisa membaca bagan kantormu dan mengenali di mana pekerjaan tersendat."
 
 [output.html.print]
 enable = false

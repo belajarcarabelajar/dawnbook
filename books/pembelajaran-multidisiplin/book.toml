@@ -8,6 +8,7 @@ description = "Panduan pembelajaran multidisiplin dalam menghubungkan berbagai c
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Pendidikan"
+synopsis = "Perubahan iklim sulit dipahami dari satu mata pelajaran saja, karena di dalamnya ada urusan cuaca, ekonomi, dan kehidupan sosial. Belajar multidisiplin berarti mengajak beberapa bidang ilmu membahas satu persoalan, masing-masing dengan sudut pandangnya. Kamu akan melihat bedanya dengan pendekatan interdisipliner dan transdisiplin, kenapa sejarawan dan ilmuwan data bisa sulit menemukan titik temu, serta bagaimana sebuah kampus membolehkan mahasiswa meracik tiga bidang pilihannya. Cara menilai hasil belajar juga dibahas. Bekal ini bisa dipakai saat merancang proyek belajar atau bekerja dengan orang dari bidang lain."
 
 [output.html.print]
 enable = false

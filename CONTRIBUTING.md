@@ -151,12 +151,15 @@ Dawnbook supports responsive images, self-hosted videos, and YouTube embeds nati
 
 - **Images**: Use standard Markdown `![alt text](path/to/image.jpg)`.
 - **Self-Hosted Video**: Use HTML `<video controls src="path/to/video.mp4"></video>`.
-- **YouTube Embeds**: You must use the privacy-friendly domain `youtube-nocookie.com` and wrap the iframe in the responsive container.
+- **YouTube Embeds**: Use the privacy-friendly domain `youtube-nocookie.com` in this block, with a paragraph before it that introduces the video and text after it. A chapter that discusses a video must show it (`bun run check:embeds`, rule in `docs/rules/voice.md`).
 
 ```html
+<figure class="dawnbook-video">
 <div class="embed-responsive">
-  <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Name of the video and its maker" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 </div>
+<figcaption>Name of the video, official channel. One sentence on what to look for.</figcaption>
+</figure>
 ```
 
 **Note:** Regular `youtube.com` domains or other third-party video providers are blocked by default by the CSP `frame-src`.

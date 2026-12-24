@@ -8,6 +8,7 @@ description = "Tinjauan komprehensif teori-teori kepribadian utama dari psikoana
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Ada orang yang baru cemas saat menghadapi ujian, ada yang memang mudah cemas. Kepribadian adalah pola khas seseorang dalam berpikir, merasa, dan bertindak, dan para ahli menjelaskannya dengan cara yang berbeda. Freud mencarinya di alam bawah sadar, bagian pikiran yang tidak kita sadari. Rogers dan Maslow melihat dorongan untuk bertumbuh, sedangkan Pavlov dan Skinner melihat hasil belajar dari lingkungan. Ada pula yang meneliti sifat yang menetap, cara berpikir, dan pengaruh gen. Setelah semuanya dibandingkan, kamu punya beberapa cara untuk memahami diri sendiri dan orang lain, serta tahu batas tiap teori."
 
 [output.html.print]
 enable = false

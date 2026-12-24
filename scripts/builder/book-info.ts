@@ -7,6 +7,7 @@ import { COVER_WIDTHS } from "../covers/files";
 import type { CoverImage, CoverManifest } from "../covers/images";
 import { summaryPages } from "../og/cards";
 import type { BuiltBook } from "./metadata";
+import { titleClass } from "./synopsis-fit";
 
 const { escapeHTML } = Bun;
 const WORDS_PER_MINUTE = 200;
@@ -21,6 +22,8 @@ export interface BookInfo {
   subtitle: string;
   author: string;
   description: string;
+  /** The long text beside the cover, from book.toml `synopsis`; empty for a book that has none yet. */
+  synopsis: string;
   subject: string;
   chapterCount: number;
   minutes: number;
@@ -32,7 +35,12 @@ export interface BookInfo {
   chapters: { title: string; href: string; minutes: number }[];
 }
 
-const tomlValue = (toml: string, key: string) => toml.match(new RegExp("^" + key + '\\s*=\\s*"([^"]*)"', "m"))?.[1] ?? "";
+/** A text value of book.toml from [book] or [preprocessor.dawnbook]; empty when it is absent. */
+export function tomlValue(toml: string, key: string): string {
+  const { book, preprocessor } = Bun.TOML.parse(toml) as { book?: Record<string, unknown>; preprocessor?: { dawnbook?: Record<string, unknown> } };
+  const value = book?.[key] ?? preprocessor?.dawnbook?.[key];
+  return typeof value === "string" ? value : "";
+}
 
 const countWords = (markdown: string) =>
   markdown.replace(COMMENT, " ").replace(FENCED_BLOCK, " ").replace(HTML_TAG, " ").split(/\s+/).filter(Boolean).length;
@@ -80,6 +88,7 @@ export async function readBookInfo(rootDir: string, book: BuiltBook, cover: Cove
     subtitle: (await readBrief(bookDir)).subtitle,
     author: book.author,
     description: tomlValue(toml, "description"),
+    synopsis: tomlValue(toml, "synopsis"),
     subject: tomlValue(toml, "subject_label"),
     chapterCount: book.chapterCount,
     minutes: Math.max(5, Math.round(words / WORDS_PER_MINUTE / 5) * 5),
@@ -131,12 +140,12 @@ export function renderBookInfo(info: BookInfo): string {
   const author = escapeHTML(info.author);
   const small = escapeHTML(info.cover.small);
   const large = escapeHTML(info.cover.large);
-  const size = info.title.length <= 22 ? "pendek" : info.title.length <= 44 ? "sedang" : "panjang";
+  const size = titleClass(info.title);
   return `<section class="dawnbook-buku" aria-label="Tentang buku ini">
-<div class="dawnbook-buku-atas dawnbook-buku-${size}">
+<div class="dawnbook-buku-atas dawnbook-buku-${size}${info.synopsis && " dawnbook-buku-lengkap"}">
 <img src="${large}" srcset="${small} ${COVER_WIDTHS[0]}w, ${large} ${COVER_WIDTHS[1]}w" sizes="(max-width: 520px) 112px, (max-width: 780px) 128px, 260px" width="640" height="960" alt="Sampul buku ${title} karya ${author}" fetchpriority="high" decoding="async">
 <div class="dawnbook-buku-kepala"><p class="dawnbook-buku-judul">${title}</p><p class="dawnbook-buku-subjudul">${escapeHTML(info.subtitle)}</p><p class="dawnbook-buku-penulis">oleh ${author}</p></div>
-<p class="dawnbook-buku-deskripsi">${escapeHTML(info.description)}</p>
+<p class="dawnbook-buku-deskripsi">${escapeHTML(info.synopsis || info.description)}</p>
 ${dataTable(info)}
 </div>
 ${startStrip(info.chapters)}<div class="dawnbook-buku-bab"><p class="dawnbook-buku-bab-judul">Daftar bab</p><div class="dawnbook-buku-bab-kolom">${chapterLists(info.chapters)}</div></div>

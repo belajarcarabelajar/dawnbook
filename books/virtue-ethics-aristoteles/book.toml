@@ -8,6 +8,7 @@ description = "Pelajari etika keutamaan (Virtue Ethics) Aristoteles, konsep euda
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Filsafat"
+synopsis = "Kalau teman bertanya apakah presentasinya tadi membosankan, dan memang begitu, apa jawabanmu? Aristoteles, filsuf Yunani Kuno, mengajak kita memulai dari pertanyaan lain, yaitu ingin menjadi orang seperti apa. Pandangan ini dikenal sebagai etika kebajikan. Kamu diajak melihat karakter yang dilatih seperti jari pianis, keberanian yang letaknya di antara penakut dan nekat, serta kebijaksanaan untuk memilih tindakan yang pas saat keadaan serba sulit. Sesudahnya, kamu punya cara untuk menimbang keputusan sehari-hari sambil melatih watakmu sedikit demi sedikit."
 
 [output.html.print]
 enable = false

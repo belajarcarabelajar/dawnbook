@@ -8,6 +8,7 @@ description = "Kajian mendalam relief Karmawibhangga Candi Borobudur, filsafat h
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Arkeologi"
+synopsis = "Di kaki Candi Borobudur ada 160 pahatan batu yang sebagian besar tersembunyi di balik susunan batu tambahan. Pahatan itu bercerita tentang karma, yaitu hukum sebab-akibat dalam ajaran Buddha, lewat adegan orang bergunjing, mencuri, atau berbuat baik beserta akibatnya. Kamu akan menelusuri alasan relief ini ditutup, cara membaca panelnya, pakaian dan rumah orang Jawa kuno yang terekam di sana, sampai foto karya Kassian Cephas. Dari situ kamu bisa mengenali mana perbuatan dan mana akibat dalam satu panel."
 
 [output.html.print]
 enable = false

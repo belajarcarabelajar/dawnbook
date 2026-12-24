@@ -184,11 +184,11 @@ Given name first, family name second. HoneyWorks, Gom, shito (lower case), Yamak
 
 | ID | URL | Page title | Publisher or author | Date | Chapters |
 |---|---|---|---|---|---|
-| S1 | https://honeyworks.jp/profile/ | PROFILE | HoneyWorks | t.t. | 1, 2, 5, 6, 7, 10, 11 |
+| S1 | https://honeyworks.jp/profile/ | PROFILE | HoneyWorks | t.t. | 1, 7 |
 | S2 | https://realsound.jp/2023/03/post-1291608.html | HoneyWorksならではの楽曲制作の工夫　Gom・shito・ヤマコが語る、J-POPシーンへの広がり | Sugiyama, H., Real Sound | 2023, 29 Maret | 1 |
-| S3 | https://ananweb.jp/categories/entertainment/15124 | “青春と胸キュン”に定評あり！　結成10周年・HoneyWorksの魅力 | Shigenobu, A., anan | 2020, 20 Februari | 1, 2, 3, 4 |
-| S4 | https://animeanime.jp/article/2016/04/27/28270.html | 映画「ずっと前から好きでした。～告白実行委員会～」原作・音楽／HoneyWorksインタビュー「大事に描いてくださいました」 | Hosokawa, Y., Anime! Anime! | 2016, 27 April | 1 |
-| S5 | https://pashplus.jp/interview/200871 | 「10周年の集大成的な映画ができた」HoneyWorks結成10周年インタビュー！活動する中で一番大切にしてきたこととは… | PASH! PLUS | 2020, 24 Desember | 4, 5, 6 |
+| S3 | https://ananweb.jp/categories/entertainment/15124 | “青春と胸キュン”に定評あり！　結成10周年・HoneyWorksの魅力 | Shigenobu, A., anan | 2020, 20 Februari | 1, 2, 4 |
+| S4 | https://animeanime.jp/article/2016/04/27/28270.html | 映画「ずっと前から好きでした。～告白実行委員会～」原作・音楽／HoneyWorksインタビュー「大事に描いてくださいました」 | Hosokawa, Y., Anime! Anime! | 2016, 27 April | 2 |
+| S5 | https://pashplus.jp/interview/200871 | 「10周年の集大成的な映画ができた」HoneyWorks結成10周年インタビュー！活動する中で一番大切にしてきたこととは… | PASH! PLUS | 2020, 24 Desember | 4, 6 |
 | S6 | https://billboard-japan.com/special/detail/4317 | ＜インタビュー＞HoneyWorksのキャラクターの中にある音楽――“王子様”として完成したLIP×LIPと、バズよりも大切なものを語る | Billboard JAPAN | 2024 | 10, 11 |
 | S7 | https://www.nicovideo.jp/watch/sm16205143 | 初恋の絵本／HoneyWorks feat.GUMI | HoneyWorks | 2011, 18 November | 1 |
 | S8 | https://www.nicovideo.jp/watch/sm19218102 | 告白予行練習／HoneyWorks feat.GUMI | HoneyWorks | 2012, 27 Oktober | 2 |
@@ -196,35 +196,35 @@ Given name first, family name second. HoneyWorks, Gom, shito (lower case), Yamak
 | S10 | https://www.nicovideo.jp/watch/sm20332495 | ヤキモチの答え／HoneyWorks feat.GUMI | HoneyWorks | 2013, 14 Maret | 3 |
 | S11 | https://www.nicovideo.jp/watch/sm20565926 | ヤキモチの答え-another story-／HoneyWorks feat.初音ミク | HoneyWorks | 2013, 9 April | 3 |
 | S12 | https://ameblo.jp/honeyworks828/entry-11588663007.html | HoneyWorks『夏コミ頒布物』 | HoneyWorks | 2013, 8 Agustus | 4 |
-| S13 | http://tablet.wacom.co.jp/article/interview-yamako?linkId=22768621 | HoneyWorksヤマコインタビュー | Wacom | t.t. | 4 |
+| S13 | http://tablet.wacom.co.jp/article/interview-yamako?linkId=22768621 | HoneyWorksヤマコインタビュー | Wacom | t.t. | - |
 | S14 | https://blog.nicovideo.jp/niconews/ni043044.html | ハニーワークス、恋愛ソングベスト集リリース | Niconico Info | 2013, 27 November | 2 |
-| S15 | https://www.kadokawa.co.jp/product/321308000024/ | 告白予行練習 | KADOKAWA | 2014, 1 Februari | 5 |
+| S15 | https://www.kadokawa.co.jp/product/321308000024/ | 告白予行練習 | KADOKAWA | 2014, 1 Februari | 4, 5 |
 | S16 | https://group.kadokawa.co.jp/information/promotional_topics/article-3987.html | シリーズ関連累計300万部突破！　HoneyWorks原案・大人気「告白」シリーズ最新刊、『告白予行練習　乙女どもよ。』が2021年12月1日（水）発売！ | KADOKAWA | 2021, 1 Desember | 5 |
-| S17 | https://group.kadokawa.co.jp/information/promotional_topics/article-6236.html | シリーズ関連累計300万部突破！　HoneyWorks原案・大人気「告白」シリーズ最新刊、『告白実行委員会　ファンタジア　LOVE&KISS』が2022年11月1日（火）発売！ | KADOKAWA | 2022, 1 November | 5 |
+| S17 | https://group.kadokawa.co.jp/information/promotional_topics/article-6236.html | シリーズ関連累計300万部突破！　HoneyWorks原案・大人気「告白」シリーズ最新刊、『告白実行委員会　ファンタジア　LOVE&KISS』が2022年11月1日（火）発売！ | KADOKAWA | 2022, 1 November | - |
 | S18 | https://news.yahoo.co.jp/expert/articles/4289322640aa9b0135702c0d43db00913dcf4d67 | 中高生女子に支持され続けるボカロ小説　HoneyWorks『告白予行練習』シリーズの魅力とは | Iida, I., Yahoo! News | 2020, 15 Januari | 5 |
 | S19 | https://honeyworks.jp/release/charasong_2ndal | 僕じゃダメですか？ 〜「告白実行委員会」キャラクターソング集〜 | HoneyWorks | 2014, 26 November | 3, 5, 6 |
-| S20 | https://www.lisani.jp/0000007386/ | HoneyWorks、メジャー2ndアルバム『僕じゃダメですか？』の発売を記念して前作に続きアフレコ企画がスタート！ | LisAni! | 2014, 24 Oktober | 5, 6 |
+| S20 | https://www.lisani.jp/0000007386/ | HoneyWorks、メジャー2ndアルバム『僕じゃダメですか？』の発売を記念して前作に続きアフレコ企画がスタート！ | LisAni! | 2014, 24 Oktober | 6 |
 | S21 | https://oricon.co.jp/news/2056030/full | HoneyWorksの『告白実行委員会』劇場アニメ化　声優に神谷、梶、鈴村ら | ORICON NEWS | 2015, 15 Juli | 6 |
 | S22 | https://www.itmedia.co.jp/business/articles/1606/14/news033.html | 中高生をターゲットにした映画『ずっと前から好きでした。』はなぜヒットしたのか | Aoyagi, M., ITmedia | 2016, 14 Juni | 7 |
-| S23 | https://fod.fujitv.co.jp/title/6w85/6w85110001/ | ずっと前から好きでした。～告白実行委員会～ | Fuji Television | t.t. | 7 |
+| S23 | https://fod.fujitv.co.jp/title/6w85/6w85110001/ | ずっと前から好きでした。～告白実行委員会～ | Fuji Television | t.t. | - |
 | S24 | https://www.lisani.jp/0000013744/ | HoneyWorks原案のアニメ映画大ヒットを記念して『5000人の声援で告白を応援しよう！』国内最大級の「告白応援上映」開催決定！ | LisAni! | 2016, 22 Mei | 7 |
 | S25 | https://lisani.jp/0000013374 | アニメ映画『ずっと前から好きでした。』公開初日イベントは1万7千人による最大規模の映画鑑賞！ | LisAni! | 2016, 24 April | - |
-| S26 | https://kadokawa.co.jp/product/321511000479 | ずっと前から好きでした。～告白実行委員会～ | KADOKAWA | 2016, 5 April | 2, 7 |
-| S27 | https://honeyworks-movie.jp/1st/sp/character | CHARACTER | Aniplex | t.t. | 2, 3 |
-| S28 | https://tsubasabunko.jp/product/honeyworks/321604000598.html | 好きになるその瞬間を。～告白実行委員会～ | KADOKAWA | 2016, 5 Desember | 8 |
+| S26 | https://kadokawa.co.jp/product/321511000479 | ずっと前から好きでした。～告白実行委員会～ | KADOKAWA | 2016, 5 April | - |
+| S27 | https://honeyworks-movie.jp/1st/sp/character | CHARACTER | Aniplex | t.t. | 1, 2, 4, 7 |
+| S28 | https://tsubasabunko.jp/product/honeyworks/321604000598.html | 好きになるその瞬間を。～告白実行委員会～ | KADOKAWA | 2016, 5 Desember | - |
 | S29 | https://eiga.com/movie/84637/ | 好きになるその瞬間を。　告白実行委員会 | eiga.com | 2016 | 8 |
-| S30 | https://article.yahoo.co.jp/detail/a7c2264c1efe1b3499a91dff634a9e02456329e8 | 夏樹たちのまっすぐな"好き"が眩しすぎる『告白実行委員会』完全ガイド｜桜丘高校で紡がれる恋愛シリーズ＆アイドルシリーズのキャラクターを徹底解説！ | Animate Times | 2026, 18 Juli | 8 |
+| S30 | https://article.yahoo.co.jp/detail/a7c2264c1efe1b3499a91dff634a9e02456329e8 | 夏樹たちのまっすぐな"好き"が眩しすぎる『告白実行委員会』完全ガイド｜桜丘高校で紡がれる恋愛シリーズ＆アイドルシリーズのキャラクターを徹底解説！ | Animate Times | 2026, 18 Juli | 4, 8 |
 | S31 | https://honeyworks.jp/release/novel_daikirai | 告白予行練習 大嫌いなはずだった。 | HoneyWorks | 2019, 1 Juni | 8 |
 | S32 | https://honeyworks.jp/news/2298/ | 2017年11月24日 毎週金曜夜24:00～「いつだって僕らの恋は１０センチだった。」放送決定！ | HoneyWorks | 2017, 28 Agustus | 9 |
 | S33 | https://www.honeyworks-movie.jp/ | いつだって僕らの恋は10センチだった。 | Aniplex | t.t. | 9 |
-| S34 | https://www.kadokawa.co.jp/product/321708000445/ | いつだって僕らの恋は１０センチだった。 | KADOKAWA | 2018, 15 Januari | 9 |
+| S34 | https://www.kadokawa.co.jp/product/321708000445/ | いつだって僕らの恋は１０センチだった。 | KADOKAWA | 2018, 15 Januari | 1, 9 |
 | S35 | https://honeyworks.jp/honeyworks-sg_ed | HoneyWorks Newシングル！『東京ウインターセッション feat. 瀬戸口優・榎本夏樹・望月蒼太・早坂あかり・芹沢春輝・合田美桜(CV:神谷浩史・戸松遥・梶裕貴・阿澄佳奈・鈴村健一・豊崎愛生)』 | HoneyWorks | 2017 | 1, 9 |
 | S36 | https://animatetimes.com/news/details.php?id=1608787986 | 映画『HoneyWorks 10th Anniversary “LIP×LIP FILM×LIVE”』Gom、shito、ヤマコインタビュー | Animate Times | 2020, 24 Desember | 10 |
 | S37 | https://spice.eplus.jp/articles/280268 | HoneyWorks　愛してやまないLIP×LIPを語る「一緒に成長していきたいし、どんどん大きくなっていってほしい」 | Sugie, Y., SPICE | 2020, 20 Desember | 10 |
-| S38 | https://lisani.jp/0000153522 | 関連動画総再生回数7億回を超えるクリエイターユニットHoneyWorksがプロデュースするバーチャルアイドルLIP×LIPの映画化決定！ | LisAni! | 2020, 29 Agustus | 10 |
+| S38 | https://lisani.jp/0000153522 | 関連動画総再生回数7億回を超えるクリエイターユニットHoneyWorksがプロデュースするバーチャルアイドルLIP×LIPの映画化決定！ | LisAni! | 2020, 29 Agustus | - |
 | S39 | https://honeyworks.jp/news/6755 | LIP×LIP映画『HoneyWorks 10th Anniversary “LIP×LIP FILM×LIVE”』 2020年12月25日公開決定！アニメパートに加えて、バーチャルライブも同時上映！！ | HoneyWorks | 2020, 15 Oktober | 10 |
 | S40 | https://www.aniplex.co.jp/lineup/honeyworks/news/detail/?id=40851 | 本編劇中歌、HoneyWorks meets まふまふが歌う「好きと好きの方程式」、LIP×LIP（勇次郎・愛蔵／CV：内山昂輝・島﨑信長）が歌う「ロメオ」の2曲を解禁！ | Aniplex | 2016, 22 November | 10 |
-| S41 | https://honeyworks.jp/news/4004 | 「ノンファンタジー／必要不可欠」/LIP×LIP(勇次郎・愛蔵／CV：内山昂輝・島﨑信長)【クロスフェード】を投稿しました | HoneyWorks | 2017, 10 November | 10 |
+| S41 | https://honeyworks.jp/news/4004 | 「ノンファンタジー／必要不可欠」/LIP×LIP(勇次郎・愛蔵／CV：内山昂輝・島﨑信長)【クロスフェード】を投稿しました | HoneyWorks | 2017, 10 November | - |
 | S42 | https://honeyworks.jp/news/4762 | 明日11月27日(火)より「LIP×LIP LIVE “first kiss” ～どっちのkissか、選べよ。～」オフィシャルホームページ先行スタート！ | HoneyWorks | 2018, 26 November | 10 |
 | S43 | https://toyosu.pia-pit.jp/schedule/202502/7693.html | LIP×LIP LIVE “ジュリエッタとの契約” ～永遠に解けないkissの魔法～ | Toyosu PIT | 2025 | 10 |
 | S44 | https://excite.co.jp/news/article/Prtimes_2019-12-27-3707-202 | 【ピッコマ】HoneyWorksのアイドルキャラクターmonaが主人公のオールカラー縦読みマンガ『私、アイドル宣言』を3話先行無料配信！ | Kakao Japan, PR TIMES | 2019, 27 Desember | 11 |
@@ -232,17 +232,72 @@ Given name first, family name second. HoneyWorks, Gom, shito (lower case), Yamak
 | S46 | https://honeyworks.jp/news/4215 | CHiCO with HoneyWorks セカンド・フル・アルバム「私を染める i の歌」2月28日に発売決定！ | HoneyWorks | 2018, 30 Januari | 11 |
 | S47 | https://animatetimes.com/news/details.php?id=1650001600 | 春アニメ『ヒロインたるもの』HoneyWorks公式インタビューが到着 | Animate Times | 2022, 15 April | 11 |
 | S48 | https://honeyworks.jp/news/8080 | TVアニメ「ヒロインたるもの！～嫌われヒロインと内緒のお仕事～」4月7日（木）より放送開始決定！新キービジュアル＆エンディング主題歌＆第2弾PV＆配信情報も公開！ | HoneyWorks | 2022, 24 Maret | 11 |
-| S49 | https://billboard-japan.com/special/detail/3973 | Billboard JAPAN 2023年上半期チャート発表、Official髭男dismが【JAPAN Hot 100】／King & Princeが【Hot Albums】首位に | Billboard JAPAN | 2023 | 11 |
+| S49 | https://billboard-japan.com/special/detail/3973 | Billboard JAPAN 2023年上半期チャート発表、Official髭男dismが【JAPAN Hot 100】／King & Princeが【Hot Albums】首位に | Billboard JAPAN | 2023 | - |
 | S50 | https://www.oricon.co.jp/news/2300830/full/ | TikTokで人気の「可愛くてごめん （feat. かぴ）」が、1億回再生を突破【オリコンランキング】 | ORICON NEWS | 2023, 1 November | 11 |
 | S51 | https://honeyworks.jp/news/8957 | 「HoneyWorks Premium Live」運営サービス終了のお知らせ | HoneyWorks | 2023, 31 Januari | 12 |
 | S52 | https://gamebiz.jp/news/366798 | 【サービス終了、その瞬間】flaggs『HoneyWorks Premium Live（ハニプレ）』…終了間際、他のプレイヤーとのマルチライブで有終の美を飾る | gamebiz | 2023, 10 April | 12 |
 | S53 | https://honeyworks.jp/news/10971 | 告白実行委員会の新シリーズを発表！新作ＭＶと新キャラクター＆キャストを公開！子供世代による新たな恋の物語が始まる―！ | HoneyWorks | 2025, 29 Agustus | 12 |
 | S54 | https://billboard-japan.com/d_news/detail/153067/2 | HoneyWorks、『告白実行委員会』新シリーズ発表　望月あずき（CV:高橋李依）が歌う新作MVも公開 | Billboard JAPAN | 2025, 29 Agustus | 12 |
 | S55 | https://honeyworks.jp/news/11058 | 10/18(土)より『ムカつく』楽曲配信スタート！ | HoneyWorks | 2025, 17 Oktober | 12 |
-| S56 | https://www.animatetimes.com/news/details.php?id=1788501852 | 2026年「HoneyWorksの日」新曲・アルバム・ライブなど告知まとめ | Animate Times | 2026, 4 September | 12 |
-| S57 | https://ja.wikipedia.org/wiki/%E5%91%8A%E7%99%BD%E5%AE%9F%E8%A1%8C%E5%A7%94%E5%93%A1%E4%BC%9A%E3%80%9C%E6%81%8B%E6%84%9B%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%80%9C | 告白実行委員会〜恋愛シリーズ〜 | Wikipedia | t.t. | 4, 10, 12 |
-| S58 | https://www.nicovideo.jp/watch/sm17846438 | 【96猫】初恋の絵本 男女視点で歌って合わせてみた【halyosy】 | HoneyWorks, Niconico | 2012, 17 Mei | 3 |
+| S56 | https://www.animatetimes.com/news/details.php?id=1788501852 | 2026年「HoneyWorksの日」新曲・アルバム・ライブなど告知まとめ | Animate Times | 2026, 4 September | - |
+| S57 | https://ja.wikipedia.org/wiki/%E5%91%8A%E7%99%BD%E5%AE%9F%E8%A1%8C%E5%A7%94%E5%93%A1%E4%BC%9A%E3%80%9C%E6%81%8B%E6%84%9B%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%80%9C | 告白実行委員会〜恋愛シリーズ〜 | Wikipedia | t.t. | 4, 12 |
+| S58 | https://www.nicovideo.jp/watch/sm17846438 | 【96猫】初恋の絵本 男女視点で歌って合わせてみた【halyosy】 | HoneyWorks, Niconico | 2012, 17 Mei | 6 |
 | S59 | https://www.youtube.com/watch?v=K4xLi8IF1FM | 可愛くてごめん feat. ちゅーたん（CV：早見沙織）／HoneyWorks | HoneyWorks, YouTube | 2022, 18 November | 11 |
 | S60 | https://www.nicovideo.jp/watch/sm35983045 | 大嫌いなはずだった。 feat. 榎本虎太朗・瀬戸口雛（CV：花江夏樹・麻倉もも）／HoneyWorks | HoneyWorks, Niconico | 2019, 22 November | 8 |
 | S61 | https://www.nicovideo.jp/watch/sm40383456 | 選んでくれてありがとう。 feat. 榎本虎太朗・瀬戸口雛（CV：花江夏樹・麻倉もも）／HoneyWorks | HoneyWorks, Niconico | 2022, 28 April | 8 |
-| S62 | https://www.nicovideo.jp/watch/sm43674289 | 運命の人だった。 feat. 榎本虎太朗・瀬戸口雛（CV：花江夏樹・麻倉もも）／HoneyWorks | HoneyWorks, Niconico | 2024, 19 April | 8 |
+| S62 | https://www.nicovideo.jp/watch/sm43674289 | 運命の人だった。 feat. 榎本虎太朗・瀬戸口雛（CV：花江夏樹・麻倉もも）／HoneyWorks | HoneyWorks, Niconico | 2024, 19 April | - |
+| S63 | https://www.youtube.com/watch?v=0ciRrkoK5PA | 初恋の絵本／HoneyWorks feat.GUMI | HoneyWorks | 2012, 1 Agustus | 1 |
+| S64 | https://www.youtube.com/watch?v=bSUBiMCZAoo | HoneyWorks　『初恋の絵本 feat.合田美桜(CV：豊崎愛生)』 | Sony Music (Japan) | 2014, 10 November | 1 |
+| S65 | https://utaten.com/lyric/xa17021501/ | 初恋の絵本 歌詞 HoneyWorks feat. GUMI | UtaTen | t.t. | 1 |
+| S66 | https://www.uta-net.com/song/241018/ | Re:初恋の絵本 feat. 合田美桜(豊崎愛生) 歌詞 | Uta-Net | 2017, 6 Desember | 1, 9 |
+| S67 | https://www.youtube.com/watch?v=NnvtqapOu6g | Re: Hatsukoi No Ehon | HoneyWorks | 2021, 4 Agustus | 9 |
+| S68 | https://www.youtube.com/watch?v=YNkL6A1WRY8 | 告白予行練習／HoneyWorks feat.GUMI | HoneyWorks | 2012, 28 Oktober | 2 |
+| S69 | https://utaten.com/lyric/mo15090407 | 告白予行練習 歌詞 榎本夏樹(戸松遥) | UtaTen | t.t. | 2 |
+| S70 | https://www.youtube.com/watch?v=yzAw3E4UIJ4 | 告白予行練習-another story-／HoneyWorks feat.鏡音レン | HoneyWorks | 2012, 17 November | 3 |
+| S71 | https://www.youtube.com/watch?v=-b8h94sHfuQ | ヤキモチの答え／HoneyWorks feat.GUMI | HoneyWorks | 2013, 14 Maret | 3, 4 |
+| S72 | https://www.youtube.com/watch?v=Qlkezcz3tt4 | ヤキモチの答え-another story-／HoneyWorks feat.初音ミク | HoneyWorks | 2013, 10 April | 3 |
+| S73 | https://honeyworks.jp/release/novel_kokuhaku_series2/ | 告白予行練習 ヤキモチの答え | HoneyWorks | 2014, 1 Juni | 3 |
+| S74 | https://www.youtube.com/watch?v=q0T7Ex7MkLM | 東京サマーセッション／HoneyWorks feat.GUMI×flower | HoneyWorks | 2015, 24 Juli | 4 |
+| S75 | https://promo.kadokawa.co.jp/kokuhakuyokorenshu/ | 「告白予行練習」シリーズ特設サイト｜角川ビーンズ文庫 | KADOKAWA | t.t. | 4, 5 |
+| S76 | https://www.youtube.com/watch?v=9zlh7h76tK8 | 告白ライバル宣言／HoneyWorks feat.GUMI | HoneyWorks | 2014, 14 Februari | 5 |
+| S77 | https://honeyworks.jp/news/118/ | 「告白予行練習ショートストーリー」豪華キャスト発表！ | HoneyWorks | 2013, 12 Desember | 5, 6 |
+| S78 | https://ameblo.jp/honeyworks828/entry-11728269422.html | 「ずっと前から好きでした。」アフレコ企画スタート！ | HoneyWorks | 2013, 13 Desember | 6 |
+| S79 | https://honeyworks.jp/release/hw_bestalbum/ | ずっと前から好きでした。 | HoneyWorks | 2014, 29 Januari | 6 |
+| S80 | https://music.fanplus.co.jp/news/2014090442112ced2.html | ハニワことHoneyWorksのデビューアルバムに続編の発売が決定！ | Fanplus Music | 2014, 29 September | 6 |
+| S81 | https://www.youtube.com/watch?v=RxIeyXLba8k | HoneyWorks 『告白予行練習 feat.榎本夏樹(CV：戸松遥)』 | Sony Music (Japan) | 2014, 14 November | 6 |
+| S82 | https://www.youtube.com/watch?v=dKyjWeyeWDE | 【MV】婚約戦争 feat. 瀬戸口優×望月蒼太×芹沢春輝（CV：神谷浩史・梶裕貴・鈴村健一）／HoneyWorks | HoneyWorks | 2020, 6 November | 6 |
+| S83 | https://www.youtube.com/watch?v=EQbOQJx2ZWE | I've Always Liked You Trailer | Aniplex USA | 2016, 19 September | 7 |
+| S84 | https://eiga.com/movie/82531/ | ずっと前から好きでした。　告白実行委員会 | eiga.com | 2016 | 7 |
+| S85 | https://mihocinema.com/zuttomaekara-suki-70764 | 映画『ずっと前から好きでした。～告白実行委員会～』のネタバレあらすじ結末と感想 | MIHOシネマ | 2019, 21 Oktober | 7 |
+| S86 | https://en.wikipedia.org/wiki/Zutto_Mae_Kara_Suki_Deshita | Zutto Mae Kara Suki Deshita | Wikipedia | t.t. | 7 |
+| S87 | https://www.youtube.com/watch?v=hl9RMAbrkY0 | 映画『好きになるその瞬間を。～告白実行委員会～』第2弾本予告 HoneyWorks meets まふまふVer. | HoneyWorks | 2016, 13 Desember | 8 |
+| S88 | https://en.wikipedia.org/wiki/Suki_ni_Naru_Sono_Shunkan_o | Suki ni Naru Sono Shunkan o | Wikipedia | t.t. | 8 |
+| S89 | https://lovecommittee.fandom.com/wiki/Suki_ni_Naru_Sono_Shunkan_wo._~Kokuhaku_Jikkou_Iinkai~ | Suki ni Naru Sono Shunkan wo. ~Kokuhaku Jikkou Iinkai~ | Confession Executive Committee Wiki | t.t. | 8 |
+| S90 | https://www.youtube.com/watch?v=zARhHJNrpnU | 大嫌いなはずだった。 feat. 榎本虎太朗・瀬戸口雛（CV：花江夏樹・麻倉もも）／HoneyWorks | HoneyWorks | 2019, 23 November | 8 |
+| S91 | https://www.youtube.com/watch?v=ZGoG763vXMA | Our love has always been 10 centimeters apart Trailer | Aniplex USA | 2017, 2 November | 9 |
+| S92 | https://www.youtube.com/watch?v=RIqGiYjEJWo | HoneyWorks 『聞こえますか feat. 春輝＜幼少期＞ (CV：こいぬ) -N.Edit-』 | Sony Music (Japan) | 2017, 20 Desember | 9 |
+| S93 | https://animenewsnetwork.com/review/our-love-has-always-been-10-centimeters-apart./episodes-1-6/.125979 | Our love has always been 10 centimeters apart. Episodes 1-6 streaming | Martin, T. | 2018, 5 Januari | 9 |
+| S94 | https://chuatekming.wordpress.com/2018/04/07/itsudatte-bokura-no-koi-wa-10-cm-datta | Itsudatte Bokura No Koi Wa 10 cm Datta | chuatekming | 2018, 7 April | 9 |
+| S95 | https://rabujoi.wordpress.com/category/anime-reviews/fall-2017/itsudatte-bokura-no-koi-wa-10-cm-datta | Itsudatte Bokura no Koi wa 10 cm Datta. | RABUJOI | 2017 | 9 |
+| S96 | https://www.youtube.com/watch?v=00DPgfp7j3Y | HoneyWorks 『ロメオ -N.Edit-／LIP×LIP(勇次郎・愛蔵／CV.内山昂輝・島﨑信長)』 | Sony Music (Japan) | 2017, 22 Februari | 10 |
+| S97 | https://www.youtube.com/watch?v=8rMHu72DttM | 【MV】ジュリエッタ／LIP×LIP（勇次郎・愛蔵／CV：内山昂輝・島﨑信長）【HoneyWorks】 | HoneyWorks | 2022, 23 Juni | 10 |
+| S98 | https://honeyworks-anime.jp/story/ | STORY, HoneyWorks 10th Anniversary “LIP×LIP FILM×LIVE” | LIP×LIP Movie Project | 2020 | 10 |
+| S99 | https://www.honeyworks-anime.jp/character/ | CHARACTER, HoneyWorks 10th Anniversary “LIP×LIP FILM×LIVE” | LIP×LIP Movie Project | 2020 | 10 |
+| S100 | https://honeyworks-anime.jp/setlist/ | SETLIST, HoneyWorks 10th Anniversary “LIP×LIP FILM×LIVE” | LIP×LIP Movie Project | 2020 | 10 |
+| S101 | https://ja.wikipedia.org/wiki/LIP%C3%97LIP_FILM%C3%97LIVE%E3%80%9C%E3%81%93%E3%81%AE%E4%B8%96%E7%95%8C%E3%81%AE%E6%A5%BD%E3%81%97%E3%81%BF%E6%96%B9%E3%80%9C | LIP×LIP FILM×LIVE〜この世界の楽しみ方〜 | Wikipedia | t.t. | 10 |
+| S102 | https://prtimes.jp/main/html/rd/p/000000123.000110582.html | HoneyWorksの大人気バーチャルアイドルユニット「LIP×LIP」3Dバーチャルワンマンライブの開催が決定！ | NTT QONOQ | 2024, 9 Desember | 10 |
+| S103 | https://note.com/chico_ws/n/n02e11c0f27ca | レポ・セトリ｜LIP×LIP LIVE “ジュリエッタとの契約” ～永遠に解けないkissの魔法～ | chico workshop | 2025, 2 Maret | 10 |
+| S104 | https://www.youtube.com/watch?v=m7ddbml_vkY | 私、アイドル宣言 | CHiCO with HoneyWorks | 2018, 7 Maret | 11 |
+| S105 | https://honeyworks-tvanime.com/story/ | STORY, TVアニメ『ヒロインたるもの』公式サイト | ヒロインたるもの製作委員会 | 2022 | 11 |
+| S106 | https://honeyworks-tvanime.com/article/post87/ | 成海聖奈、成海萌奈のキャラクタービジュアル＆キャスト発表 | ヒロインたるもの製作委員会 | 2022, 3 Februari | 11 |
+| S107 | https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%AD%E3%82%A4%E3%83%B3%E3%81%9F%E3%82%8B%E3%82%82%E3%81%AE!%E3%80%9C%E5%AB%8C%E3%82%8F%E3%82%8C%E3%83%92%E3%83%AD%E3%82%A4%E3%83%B3%E3%81%A8%E5%86%85%E7%B7%92%E3%81%AE%E3%81%8A%E4%BB%95%E4%BA%8B%E3%80%9C | ヒロインたるもの!〜嫌われヒロインと内緒のお仕事〜 | Wikipedia | t.t. | 11 |
+| S108 | https://prtimes.jp/main/html/rd/p/000000650.000014531.html | 楽曲再生数1.4億回を突破の『可愛くてごめん』ちゅーたんの推し活を漫画化 第2弾！ | Futabasha | 2025, 21 Januari | 11 |
+| S109 | https://honeyworks.jp/release/cd_al2022 | 告白実行委員会 -FLYING SONGS- 恋してる | HoneyWorks | 2022, 13 Agustus | 11 |
+| S110 | https://www.billboard-japan.com/d_news/detail/132539/2 | 【ビルボード 2023年 年間TikTok Songs Chart】HoneyWorks「可愛くてごめん (feat. かぴ)」が首位獲得 | Billboard JAPAN | 2023 | 11 |
+| S111 | https://honeyworks.jp/news/7776/ | 東京スプリングセッション feat. 瀬戸口優・榎本夏樹・望月蒼太・早坂あかり・芹沢春輝・合田美桜 を投稿しました。 | HoneyWorks | 2021, 10 November | 12 |
+| S112 | https://www.animatetimes.com/news/details.php?id=1786361770 | 『告白実行委員会』完全ガイド｜新シリーズのキャラ＆楽曲を総まとめ | Animate Times | 2026, 11 Agustus | 12 |
+| S113 | https://www.youtube.com/watch?v=xQcGY251rbw | 今、恋がはじまれ。 feat. 望月あずき（CV：高橋李依）／HoneyWorks | HoneyWorks | 2025, 29 Agustus | 12 |
+| S114 | https://www.youtube.com/watch?v=HPO5c7jC4N8 | 今、恋がはじまれ。 -another story- feat. 瀬戸口流歌（CV：大塚剛央）／HoneyWorks | HoneyWorks | 2025, 19 September | 12 |
+| S115 | https://www.youtube.com/watch?v=5bAknWIXS3M | ムカつく feat. 瀬戸口清武（CV：岡本信彦）／HoneyWorks | HoneyWorks | 2025, 17 Oktober | 12 |
+| S116 | https://www.youtube.com/watch?v=BFgPlzIjCRw | HoneyWorks & CHiCO with HoneyWorksスペシャル特番① | HoneyWorks | 2025, 29 Agustus | 12 |
+| S117 | https://www.nicovideo.jp/watch/sm26776262 | 東京サマーセッション ／ HoneyWorks （sana×CHiCO） | HoneyWorks | 2015, 24 Juli | 4, 6 |

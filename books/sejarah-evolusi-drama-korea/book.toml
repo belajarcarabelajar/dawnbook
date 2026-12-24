@@ -8,6 +8,7 @@ description = "Kajian sejarah dan evolusi industri drama Korea dari produksi tra
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Drakor"
+synopsis = "Sebelum ditonton di ponsel, drama Korea didengarkan lewat radio, dengan suara api yang ditirukan dari kertas yang diremas. Cerita bersambung itu kemudian pindah ke televisi yang awalnya disiarkan langsung, sehingga dialog yang salah ikut terdengar penonton. Perjalanannya berlanjut ke siaran berwarna, persaingan stasiun swasta, demam Winter Sonata di Jepang, hingga masuknya Netflix. Ada juga cerita di balik layar tentang peran penulis naskah dan lagu tema. Setelah membacanya, kamu jadi tahu asal kebiasaan menutup episode dengan adegan yang bikin penasaran."
 
 [output.html.print]
 enable = false

@@ -8,6 +8,7 @@ description = "Strategi membangun resiliensi dan ketangguhan mental untuk bangki
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Saat badai datang, batang bambu melengkung hampir menyentuh tanah, lalu tegak lagi setelah angin reda. Pada manusia, kemampuan seperti itu disebut resiliensi, dan ia bisa dilatih seperti otot. Latihannya dimulai dari cara memandang kegagalan, menjaga kepala tetap dingin saat krisis, sampai memperlakukan diri sendiri sebaik kamu memperlakukan sahabat yang sedang jatuh. Kamu juga diajak melihat peran teman sebagai jaring pengaman, istirahat untuk mengisi tenaga, dan jurnal harian untuk merapikan pikiran. Harapannya, saat masalah berikutnya datang, kamu punya beberapa cara untuk bertahan dan melangkah lagi."
 
 [output.html.print]
 enable = false

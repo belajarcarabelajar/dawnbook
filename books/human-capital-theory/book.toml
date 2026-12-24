@@ -8,6 +8,7 @@ description = "Memahami konsep Human Capital Theory, investasi pada pendidikan d
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Manajemen"
+synopsis = "Lulus SMA, kamu bisa langsung bekerja atau kuliah empat tahun dulu dengan harapan gaji lebih besar. Ilmu ekonomi melihat pilihan itu sebagai investasi pada diri sendiri, dan pengetahuan, keterampilan, serta kesehatan yang terkumpul disebut modal manusia. Kamu akan belajar menghitung untung rugi kuliah, memahami kenapa kantor mau membayar pelatihan tertentu saja, dan mengikuti perdebatan apakah ijazah menambah kemampuan atau sekadar memberi tanda kepada perekrut. Pembahasannya lalu melebar ke ketimpangan, peran pemerintah, dan AI. Kamu jadi punya bekal untuk menimbang sekolah atau kursus berikutnya."
 
 [output.html.print]
 enable = false

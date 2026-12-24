@@ -8,6 +8,7 @@ description = "Buku komprehensif tentang filsafat eksistensialisme, kehendak beb
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Filsafat"
+synopsis = "Seorang aktor naik ke panggung tanpa naskah dan tanpa sutradara, lalu harus menentukan sendiri apa yang ia lakukan. Eksistensialisme, aliran filsafat tentang kebebasan dan tanggung jawab manusia, melihat hidup kita seperti itu. Kamu akan bertemu Sartre dengan contoh pisau kertasnya, Camus yang membayangkan Sisifus bahagia, dan Luffy dari One Piece yang dipakai untuk menguji arti bebas. Dari situ, kamu bisa lebih peka membedakan kapan kamu sungguh memilih dan kapan hanya ikut arus, juga memahami mengapa rasa cemas sering datang bersama kebebasan."
 
 [output.html.print]
 enable = false

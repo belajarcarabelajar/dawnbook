@@ -8,6 +8,7 @@ description = "Panduan komprehensif bias kognitif & heuristik berpikir: kuasai E
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Seorang pewawancara kerja bisa langsung menyukai pelamar yang rapi dan punya hobi yang sama dengannya, lalu mengabaikan pelamar lain yang hasil kerjanya lebih baik. Kekeliruan berpikir yang berpola seperti ini disebut bias kognitif, dan orang cerdas pun mengalaminya. Kamu akan melihat kenapa angka acak dari sebuah roda bisa menggeser tebakan orang, kenapa berita kecelakaan membuat naik pesawat terasa seram, dan kenapa film yang membosankan tetap ditonton sampai habis. Bias tidak bisa hilang sepenuhnya, tetapi kamu bisa belajar mengenalinya dan memeriksa ulang penilaianmu sebelum memutuskan hal penting."
 
 [output.html.print]
 enable = false

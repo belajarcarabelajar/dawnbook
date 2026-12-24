@@ -8,6 +8,7 @@ description = "Membedah psikologi penundaan: kenapa kita menunda tugas penting, 
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Laporan harus dikirim besok pagi, tetapi dokumennya masih kosong dan kamu malah merapikan folder unduhan dengan dada agak sesak. Orang sering menyebutnya malas, padahal kamu sebenarnya berniat mengerjakannya. Di sini kamu diajak melihat apa yang terjadi di kepala saat menunda, mulai dari hadiah yang terasa kecil karena masih jauh, diri di masa depan yang terasa seperti orang lain, sampai rasa lega sebentar ketika tugas berat dihindari. Setelah membacanya, kamu bisa mengenali pola menundamu sendiri dan mencoba memulai dari langkah kecil tanpa memarahi diri."
 
 [output.html.print]
 enable = false

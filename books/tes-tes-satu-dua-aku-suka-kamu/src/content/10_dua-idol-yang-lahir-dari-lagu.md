@@ -1,45 +1,65 @@
 ## Dua Idol yang Lahir dari Lagu
 
-LIP×LIP adalah duo idol yang punya singel, konser, dan film sendiri, sementara kedua anggotanya, Yujiro dan Aizo, adalah tokoh gambar. Yujiro Someya disuarakan Koki Uchiyama, dan Aizo Shibasaki disuarakan Nobunaga Shimazaki. Kalau kamu baru mendengar nama mereka hari ini, urutannya mungkin terasa terbalik. Lagunya terdengar lebih dulu di sebuah film, singelnya menyusul, dan kisah tentang bagaimana keduanya bertemu baru sampai ke bioskop beberapa tahun kemudian.
+LIP×LIP adalah duo idol berisi dua pemuda bernama Yujiro Someya dan Aizo Shibasaki, dan keduanya hanya ada sebagai tokoh gambar. Idol adalah sebutan di Jepang untuk bintang muda yang bernyanyi, menari, dan menjaga kedekatan dengan penggemarnya. Namanya dibaca "lip lip", dan *lip* berarti bibir dalam bahasa Inggris. Penciptanya HoneyWorks, kelompok musik yang kita ikuti di buku ini. Gom dan shito membuat lagunya, dan Yamako menggambar wajah mereka. Yang terdengar bernyanyi adalah dua pengisi suara, Koki Uchiyama sebagai Yujiro dan Nobunaga Shimazaki sebagai Aizo.
 
-Yujiro dan Aizo adalah tokoh yang pekerjaannya menyanyi. Karena itu lagu mereka hidup di dua tempat, di telinga pendengar dan di dalam cerita, sebagai lagu milik mereka sendiri. Kamu bisa menyukai lagunya tanpa tahu siapa mereka, lalu mulai penasaran kepada orangnya.
+Lagu pertama LIP×LIP diputar pada Desember 2016 dalam film animasi tentang Hina, gadis yang suratnya tidak jadi diserahkan. Di film itu mereka hanya terdengar sebagai penyanyi. Kelak Yujiro dan Aizo masuk ke SMA Hina juga, satu tingkat di bawahnya. Sekarang giliran mereka yang diceritakan, mulai dari lagu yang memperkenalkan mereka itu.
 
-## Dua Pangeran dalam Satu Lagu
+## Dua Pangeran dalam Lagu Romeo
 
-Awalnya sederhana. Kepada *Animate Times* pada Desember 2020, shito bercerita bahwa ia ingin menulis lagu idol dengan bebas, dan idol virtual membuat keinginan itu mungkin. Ia membawa gagasan tersebut kepada Gom dan Yamako. Sebelum ada lagu, wataknya sudah ditentukan. Unit ini akan berisi dua orang yang sama-sama sulit dihadapi dan tidak akur satu sama lain.
+Judulnya *Romeo*, dari nama pemuda dalam kisah Romeo dan Juliet. Di lagu ini ada dua Romeo dan satu putri. Seorang pangeran datang dari negeri di barat dan meminta sang putri menjadi miliknya. Pangeran satunya mengajak putri itu meninggalkan semuanya dan lari ke negeri di timur. Mereka berjanji akan menjaganya, mengajaknya berdansa, lalu memintanya memilih salah satu.
 
-Lalu lahirlah *Romeo*, lagu idol tulen dengan dua pangeran yang bisa dipilih. Aku suka jarak antara lagu itu dan rencana di baliknya. Pendengar disodori sepasang pangeran, sedangkan pembuatnya sudah tahu bahwa kedua pangeran ini susah berbagi ruangan.
+Putri itu dipanggil Juliet, dan pendengar diajak membayangkan diri sebagai dia. HoneyWorks ingin membuat lagu yang terasa idol sekali, dengan dua pangeran yang bisa dipilih penggemar. Orang yang menyukai LIP×LIP jadi punya bahan obrolan, yaitu kamu memihak siapa. Yujiro bernyanyi dengan suara manis, Aizo dengan gaya berdesah yang agak narsis. Penggemar mereka juga disebut Jurietta, cara orang Jepang mengucapkan Juliet.
 
-Dunia pangeran dan putri itu sempat membuat Yamako bingung. Dalam wawancara dengan *Billboard Japan*, ia mengaku mula-mula tidak tahu harus menggambarnya seperti apa. Ketika lagu lanjutannya, *Juliet*, datang, ia senang sekali bisa kembali ke dunia yang sama, kali ini dengan pemahaman yang jauh lebih dalam tentang LIP×LIP. Pengakuan kecil ini menyenangkan untuk dibaca, karena gambar yang tampak rapi ternyata pernah dimulai dari keraguan.
+Video berikut dimulai seperti dongeng. Yujiro, yang berambut biru tua, menghampiri putri di istana sampai dikepung pengawal. Aizo, yang berambut pirang, mendekapnya di taman, lalu berlutut menyodorkan setangkai mawar di bawah langit malam.
 
-*Romeo* terdengar sebagai lagu sisipan dalam *Suki ni Naru Sono Shunkan o*, film kedua yang tayang mulai 17 Desember 2016. Di film itulah LIP×LIP pertama kali muncul di layar. Hampir setahun kemudian, pada 6 Desember 2017, mereka menjalani debut mayor lewat satu singel dengan dua lagu utama, *Nonfantasy* dan *Hitsuyou Fukaketsu*.
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/00DPgfp7j3Y" title="Video musik Romeo dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><em>Romeo</em> (nama tokoh dalam kisah Romeo dan Juliet), kanal resmi Sony Music Japan. Tunggu bagian tengahnya, ketika warna memudar dan istana itu ternyata lokasi syuting.</figcaption>
+</figure>
 
-## Bertengkar di Tempat Audisi
+Di lokasi syuting itu kita tahu bahwa sang putri diperankan Sena Narumi, model remaja yang juga tokoh HoneyWorks. Kedua pangeran saling melirik, lalu membuang muka. Di depan penggemar mereka berkilau, sedangkan di balik panggung Aizo tidak nyaman menghadapi perempuan, Yujiro gampang cemberut, dan keduanya tidak akur.
 
-Di dalam cerita, keduanya datang ke dunia idol dengan membawa urusan rumah masing-masing. Yujiro berlatih kabuki, seni teater tradisional Jepang, tetapi ia tidak dipilih sebagai penerus. Aizo suka menyanyi, dan ia marah melihat cara hidup ibu serta kakak laki-lakinya. Kakak itu kabarnya Ken Shibasaki, yang juga muncul dalam cerita-cerita SMA seri ini.
+## Pertemuan Yujiro dan Aizo di Audisi
 
-Mereka masih di tahun terakhir SMP ketika mendatangi audisi idol yang sama. Di tempat audisi mereka bertengkar, tetapi keduanya sama-sama lolos. Tamura, pimpinan agensinya, lalu mengajukan syarat. Mereka boleh debut kalau mau debut berdua.
+Asal pertengkaran itu baru diceritakan empat tahun kemudian, dalam film animasi *LIP×LIP FILM×LIVE* yang tayang pada 25 Desember 2020. Bagian ceritanya berjudul *Kono Sekai no Tanoshimikata* ("Cara Menikmati Dunia Ini") dan mundur ke masa keduanya kelas tiga SMP. Aku akan menceritakannya sampai selesai, jadi tontonlah dulu kalau kamu tidak suka bocoran.
 
-Syarat itu mengubah pertengkaran sesaat menjadi urusan panjang. Dua anak yang baru saja berselisih harus berbagi satu nama dan lagu yang sama. Seakan belum cukup, mereka juga berbagi tanggal lahir, 22 Februari.
+Yujiro dibesarkan dalam keluarga pemain kabuki, teater tradisional Jepang yang biasanya diteruskan dari ayah kepada anak. Ia ingin berdiri di panggung itu. Kepala keluarga Someya, ayah tirinya, menilai ia tidak punya pesona seorang pemain. Yang dipilih menjadi penerus adalah Koichiro, anak kandung sang ayah.
 
-Menurutku, bagian inilah yang membuat LIP×LIP mudah diikuti oleh orang yang tidak akrab dengan dunia idol. Kamu mungkin belum pernah ikut audisi, tetapi kamu mungkin pernah satu kelompok dengan orang yang tidak kamu pilih. Kerja sama semacam itu bisa dimulai dari tugas yang harus selesai, dan rasa hormat menyusul belakangan, kalau memang datang.
+Aizo tinggal bersama ibunya dan kakaknya, Ken. Dulu ia bernyanyi diiringi piano ibunya. Setelah orang tuanya bercerai, ia tidak bernyanyi lagi. Ibunya sering tidak pulang, dan ketika pulang dalam keadaan mabuk, Aizo yang mengurusnya. Ken menyembunyikan perasaannya dan sibuk pergi dengan banyak gadis. Aizo marah kepada mereka berdua karena merasa keduanya hanya memikirkan diri sendiri.
 
-## Latihan yang Tidak Terbuang
+Yujiro dan Aizo mendaftar ke audisi idol yang sama tanpa banyak pertimbangan. Yujiro berharap menemukan sesuatu untuk dirinya, dan Aizo ingin ada yang berubah dalam hidupnya. Di tempat audisi mereka langsung bertengkar karena soal sepele. Keduanya lolos. Rei Tamura, perempuan yang memimpin agensi itu, melihat bakat pada mereka berdua, tetapi memberi satu syarat. Mereka harus debut sebagai satu duo.
 
-Kisah pembentukan unit ini akhirnya menjadi film. *HoneyWorks 10th Anniversary LIP×LIP FILM×LIVE* tayang pada 25 Desember 2020, disutradarai Fumie Muroi dan diedarkan oleh Toei. Isinya dua bagian, yaitu animasi tentang terbentuknya LIP×LIP dan sebuah konser virtual. Bibitnya adalah anime mini yang disertakan bersama album pertama mereka, dan filmnya dikerjakan oleh tim yang sama. Gom merasa kepribadian mereka yang punya dua sisi cocok untuk cerita dari masa sebelum debut.
+## Aizo Membela Latihan Kabuki Yujiro
 
-Yamako dan Gom membicarakan film itu dengan *SPICE* pada bulan yang sama. Yamako mengangkat sebuah adegan latihan. Yujiro kehabisan napas, lalu Aizo mengajaknya berlatih di tempat kesukaan Aizo sendiri. Kepada Yujiro ia mengatakan bahwa latihan kabukinya selama ini tidak sia-sia.
+Pada latihan menari pertama, gerakan mereka tidak serempak, sementara pasangan lain dari audisi yang sama menari tanpa salah. Aizo kuat dan lincah. Yujiro cepat kehabisan tenaga, tetapi terus berlatih sesudah pelajaran usai.
 
-Coba ingat siapa yang mengucapkannya. Yujiro datang sebagai anak yang tidak terpilih di bidang yang ia latih, dan pengakuan itu keluar dari mulut orang yang bertengkar dengannya di tempat audisi. Gom sendiri merasa dekat dengan Yujiro, sebab ia pun pernah berselisih dengan orang tuanya soal musik. Seorang idol gambar ternyata bisa memuat sepotong pengalaman pembuatnya.
+Suatu kali Yujiro terkapar di lantai karena kelelahan. Ia berkata bahwa semua latihan kabuki yang pernah ia jalani ternyata sia-sia. Aizo menjawab terus terang bahwa latihan itu tidak sia-sia. Yujiro menerima kata-kata itu, dan air matanya menetes sedikit.
 
-## Panggung untuk Tokoh Gambar
+Buatku inilah adegan terpenting dalam cerita mereka. Ayah tirinya sudah menilai Yujiro tidak cukup baik untuk panggung kabuki. Orang yang menghargai latihannya adalah orang yang bertengkar terus dengannya sejak audisi. Sejak saat itu jarak di antara mereka mengecil dan masing-masing mengakui kemampuan yang lain. Mereka masih sering bertengkar dan masih bersaing. Bedanya, kini ada satu tujuan yang mereka kejar bersama.
 
-Bagian konser dalam film itu tidak selalu sama. Setiap pemutaran memuat empat lagu, dan selama empat minggu dua di antaranya berganti setiap minggu. Penonton minggu pertama yang kembali seminggu kemudian mendengar separuh daftar lagu yang sudah berganti.
+Ayah tirinya tak kunjung mengakuinya, tetapi Yujiro tidak menyerah. Cerita berakhir dengan keduanya naik ke panggung sebagai LIP×LIP, dengan tanda bibir merah di leher yang menjadi lambang duo itu. Sesudahnya film berganti menjadi konser animasi berisi empat lagu. Dua di antaranya berganti tiap minggu, dan penutupnya selalu *Romeo*.
 
-Sebelum film itu, LIP×LIP sudah lebih dulu berdiri di gedung konser. Konser solo pertama mereka berlangsung pada Februari 2019 di Zepp Osaka Bayside dan Zepp DiverCity Tokyo. Koki Uchiyama dan Nobunaga Shimazaki tidak muncul di atas panggung. Yang dilihat penonton kabarnya adalah gambar komputer Yujiro dan Aizo yang diproyeksikan ke layar.
+## Lagu Juliet untuk Penggemar LIP×LIP
 
-Konser solo kedua datang enam tahun kemudian, pada 1 Maret 2025 di Toyosu PIT. Ada dua pertunjukan dalam sehari, diiringi band yang bermain langsung. Kedua pertunjukan itu didatangi total 5.000 orang. Aku membayangkan pemandangan yang ganjil sekaligus hangat, dengan pemain musik sungguhan mengiringi dua penyanyi yang digambar.
+Pada Juni 2022, kedua pangeran itu muncul lagi dalam *Jurietta* ("Juliet"). Kali ini mereka berterima kasih kepada sang putri, yang di sini berarti penggemar mereka, karena ia datang, ikut bernyanyi, menangis, bersorak, dan menulis surat. Kalau suatu hari ia jatuh hati kepada orang lain, mereka akan tetap mendukungnya, lalu berusaha merebut hatinya sekali lagi.
 
-Kalau suatu hari kamu ikut menonton, kamu akan membawa riwayat mereka ke dalam gedung, dari latihan kabuki sampai pertengkaran di tempat audisi. Bagiku, lagu memberi Yujiro dan Aizo pekerjaan, cerita memberi mereka alasan untuk bekerja, dan panggung memberi penggemar tempat untuk menemui keduanya.
+Dalam videonya, janji itu diuji. Seorang pangeran lain datang menunggang kuda, dan tangan putri disatukan dengan tangannya di depan mata Yujiro dan Aizo.
 
-Di panggung LIP×LIP selalu ada orang kedua. Ia bisa menyebalkan, tetapi ia juga bisa mengajak rekannya berlatih saat napasnya habis. Tokoh berikutnya berdiri sendirian di depan satu mikrofon, seorang gadis dengan nama panggung berhuruf kecil, mona.
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/8rMHu72DttM" title="Video musik Jurietta dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><em>Jurietta</em> ("Juliet"), kanal resmi HoneyWorks. Lihat wajah kedua pangeran ketika putri bersama orang lain, lalu surat-surat yang mereka baca.</figcaption>
+</figure>
+
+Yamako pun sudah lebih mengenal Yujiro dan Aizo. Ketika menggambar *Romeo*, ia belum tahu cara menampilkan dunia pangeran dan putri, dan bingung harus mencari contoh di mana. Saat mengerjakan *Jurietta*, ia sudah paham sifat keduanya serta pangeran seperti apa yang disukai penggemar.
+
+## Yujiro dan Aizo di Panggung Konser
+
+Idol seperti mereka disebut idol virtual, artinya sosok yang tampil berupa gambar. Gagasannya datang dari shito. HoneyWorks pernah menulis lagu untuk idol sungguhan, dan dengan idol buatan sendiri ia bebas menulis lagu yang ia suka sekaligus menentukan jalan hidup tokohnya. Sejak awal ia sudah membayangkan dua orang yang sama-sama berwatak sulit dan tidak akur.
+
+Konser tunggal pertama mereka digelar pada Februari 2019 di Osaka dan Tokyo. Musiknya dimainkan band di tempat, sedangkan kedua pengisi suaranya tidak naik panggung. Pada 1 Maret 2025 mereka kembali di Tokyo dengan konser *Jurietta to no Keiyaku* ("Kontrak dengan Juliet"). Yujiro dan Aizo menari di layar dengan gerakan yang direkam dari orang sungguhan. Penonton mengayunkan *lightstick*, bersorak, dan menjerit setiap kali keduanya saling mendekat. Dua orang yang dulu bertengkar di audisi kini berdiri sedekat itu di depan mereka, jadi aku bisa mengerti jeritannya.
+
+Sena, pemeran putri dalam video *Romeo*, punya adik perempuan yang suka idol dan belum percaya diri. Adiknya itulah yang kemudian naik panggung juga, dengan nama mona.

@@ -10,6 +10,8 @@ import { checkCovers, COVER_FILE } from "./check-covers";
 import { checkFrontCovers, violationFile } from "./check-front-covers";
 import { runVoiceGate } from "./check-voice";
 import { runStructureGate } from "./check-book-structure";
+import { checkSynopses } from "./check-synopsis";
+import { runEmbedGate } from "./check-embeds";
 import { checkIndexingOutput } from "./check-indexing-output";
 import { renderHomeCardFile, renderOgCards } from "./render-og-cards";
 import { writeCoverImages } from "./covers/images";
@@ -62,6 +64,14 @@ async function build() {
   const structureGate = runStructureGate(booksDir);
   if (!structureGate.ok) {
     for (const p of structureGate.problems) console.error(`books/${p}`);
+    process.exit(1);
+  }
+
+  // The space beside the cover is filled, and a chapter shows the videos it discusses (sections 27 and 29).
+  console.log("Checking synopses and videos...");
+  const readerProblems = [...checkSynopses(rootDir), ...runEmbedGate(booksDir).problems.map((p) => "books/" + p)];
+  if (readerProblems.length > 0) {
+    for (const p of readerProblems) console.error(p);
     process.exit(1);
   }
 

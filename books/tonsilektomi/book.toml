@@ -8,6 +8,7 @@ description = "Panduan medis dan komprehensif mengenai indikasi, prosedur bedah,
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Kedokteran"
+synopsis = "Amandel adalah dua gumpalan kecil di kiri dan kanan belakang tenggorokan yang ikut menangkap kuman saat kamu bernapas atau makan. Kalau terlalu sering terinfeksi atau sampai mengganggu napas waktu tidur, dokter bisa menyarankan operasi pengangkatan yang disebut tonsilektomi. Kamu akan diajak mengikuti jalannya, dari puasa sebelum operasi, suasana ruang bedah, sampai dua minggu pemulihan dengan makanan dingin dan lunak. Setelah membaca, kamu lebih siap berbicara dengan dokter dan bisa membedakan nyeri yang wajar dari tanda bahaya seperti perdarahan."
 
 [output.html.print]
 enable = false

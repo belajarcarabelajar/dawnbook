@@ -1,43 +1,67 @@
-## Dari mona sampai Kawaikute Gomen
+## Tiga Gadis di Sekitar LIP×LIP
 
-Di halaman resmi HoneyWorks, nama panggung mona ditulis dengan huruf kecil semua, sementara gadis di baliknya bernama Mona Narumi. Kalau kamu baru mengenal seri ini, huruf kecil itu mudah disangka salah ketik. Setelah tahu ceritanya, kamu bisa membaca dua cara menulis itu sebagai tanda dua peran. Mona Narumi adalah adik seorang model. Begitu tampil sebagai idol, ia menjadi mona.
+Bab ini bercerita tentang tiga gadis SMA yang hidupnya dekat dengan idol, yaitu mona si penyanyi, Hiyori si manajer magang, dan Chutan si penggemar. Ketiganya tokoh gambar buatan HoneyWorks, grup musik yang lagu-lagunya kita ikuti sejak awal buku ini. Cerita mereka bertemu di satu titik, yaitu LIP×LIP, duo idol Yujiro Someya dan Aizo Shibasaki dari bab sebelumnya.
 
-Bab ini mengikuti tiga gadis dalam Confession Executive Committee yang hidupnya dekat dengan dunia idol. Yang pertama menjadi idol, yang kedua bekerja untuk idol, dan yang ketiga mendukung idol sebagai penggemar. Dari ketiganya, lagu si penggemarlah yang kemudian ramai di TikTok, mungkin sampai ke orang yang belum pernah mendengar nama serinya.
+Cerita mona dan Chutan terutama hidup dalam lagu dan video musik, sedangkan cerita Hiyori tayang sebagai serial animasi di televisi. Akhir serial itu kuceritakan di bawah, termasuk pelaku di balik masalah terbesarnya. Kalau kamu ingin menontonnya tanpa bocoran, berhentilah dulu setelah bagian mona.
 
-## Idol yang Merahasiakan Kakaknya
+## Mona Narumi Menjadi Idol dengan Nama mona
 
-mona pertama kali terlihat dalam video musik *Watashi, Idol Sengen*. Lagu itu dinyanyikan CHiCO dan berasal dari album yang dirilis pada 28 Februari 2018. CHiCO punya peran ganda di sini, sebab tokoh mona dibuat dengan dirinya sebagai acuan. Orang yang kamu dengar suaranya di lagu itu juga menjadi contoh bagi gadis yang kamu lihat di videonya. Sebagai tokoh, mona disuarakan oleh Shiina Natsukawa.
+Mona Narumi adalah murid SMA yang sangat menyukai idol. Kakaknya, Sena, seorang model terkenal yang pernah menjadi sang putri dalam video *Romeo* milik LIP×LIP. Hubungan kakak beradik ini baik, dan mereka suka berbelanja bersama. Yang menyulitkan Mona adalah orang lain. Begitu tahu ia adik Sena, mereka membandingkan keduanya, lalu kecewa sendiri.
 
-Kakak Mona bernama Sena Narumi. Mona mengagumi Sena, tetapi ia juga terus dibandingkan dengannya. Karena itulah ia memulai debut dengan nama mona dan merahasiakan hubungan mereka. Keputusan ini mudah dipahami kalau kamu pernah dikenal hanya sebagai adik dari seseorang. Selama hubungan itu tersimpan, orang bisa menonton mona tanpa menaruh Sena di sebelahnya.
+Mona ingin dikenal karena usahanya. Kesempatan itu datang ketika ia bernyanyi di tempat kerja paruh waktunya dan ada yang tertarik. Ia menjadi idol dengan nama panggung mona, ditulis dengan huruf kecil, dan merahasiakan siapa kakaknya.
 
-Mona sendiri penggemar idol yang setia. Jadi, ia mengenal dunia itu dari dua arah, sebagai orang yang mendukung dan sebagai orang yang didukung. Kalau kamu juga punya idol kesayangan, sisi pertama itu mungkin terasa dekat.
+Lagu perkenalannya berjudul *Watashi, Idol Sengen*, kira-kira berarti "Aku Menyatakan Diri sebagai Idol". Di dalamnya mona menyapa penonton dan, setengah bercanda, meminta mereka setidaknya mengingat namanya. Ia merasa ketinggalan soal baju dan sempat ragu apakah ia pantas menjadi idol. Setelah itu ia bertekad membuktikan diri, sampai menjadi nomor satu di Jepang.
 
-Kisah mona lalu hadir dalam beberapa bentuk. Edisi pertama album tahun 2018 tadi disertai novel ringan setebal 105 halaman yang mengangkat *Watashi, Idol Sengen*. Video lagu mona berjudul *Fansa* keluar pada Juni 2019 dan ditonton 2,6 juta kali dalam tiga minggu. Mulai 15 Januari 2020, *Watashi, Idol Sengen* hadir sebagai manga web penuh warna di Piccoma, yang dibaca dengan menggulir layar ke bawah. Album pertama mona menyusul pada 25 Agustus 2021. Dalam tiga setengah tahun, gadis dari satu video musik sudah bisa kamu temui di novel, manga, dan albumnya sendiri.
+Video musiknya berupa animasi. Kamu akan melihat mona berlatih sampai terkapar, lalu tampil di panggung, di depan penonton yang salah satunya malah membawa kipas bertuliskan nama Aizo.
 
-## Pelari Gawang yang Menjadi Manajer Magang
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/m7ddbml_vkY" title="Video musik Watashi, Idol Sengen dari CHiCO with HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Watashi, Idol Sengen ("Aku Menyatakan Diri sebagai Idol"), kanal resmi CHiCO with HoneyWorks. Bandingkan penonton di tengah video dengan penonton di bagian akhir.</figcaption>
+</figure>
 
-Hiyori Suzumi masuk ke dunia idol lewat pintu belakang panggung. Ia gadis dari daerah dan atlet lari gawang yang pindah ke Tokyo untuk bersekolah di SMA Sakuragaoka. Di kota itu ia menjadi manajer magang LIP×LIP, duo Yujiro Someya dan Aizo Shibasaki. Kisahnya ditayangkan sebagai anime televisi *Heroine Tarumono!* pada April sampai Juni 2022, sepanjang 12 episode, dengan Inori Minase sebagai pengisi suaranya.
+Di tengah video, mona menangis sendirian di jalan, di dekat poster LIP×LIP. Ia menghapus air matanya dan kembali berlatih. Pada akhirnya ia kembali ke panggung, dan kini di antara penonton ada yang memakai kaus bertuliskan namanya. Rahasia tentang Sena masih ia simpan, juga ketika ia muncul lagi dalam serial animasi Hiyori.
 
-Tokoh seperti Hiyori menolong penonton baru. Kota, sekolah, dan pekerjaannya serba baru, sehingga penonton yang belum mengenal LIP×LIP bisa ikut belajar bersamanya. Lagi pula, seorang manajer melihat bagian yang jarang sampai ke penggemar, yaitu pekerjaan sehari-hari di balik penampilan.
+Suara dalam video itu milik CHiCO, penyanyi yang membentuk unit CHiCO with HoneyWorks bersama grup ini. Tokoh mona dibuat dengan CHiCO sebagai modelnya. Di serial animasi, mona diisi suaranya oleh Shiina Natsukawa, jadi jangan heran kalau suaranya berbeda.
 
-Bagi HoneyWorks, Hiyori sudah lama ada ketika anime itu tayang. Yamako bercerita bahwa gadis ini pertama kali muncul pada 2016 dan mendapat suara pada 2017. Dari sisi LIP×LIP, shito mengatakan cerita berlatar sekolah memang sudah masuk daftar keinginan mereka. Anime tahun 2022 mempertemukan keduanya, seorang tokoh yang sudah menunggu sekitar enam tahun dan sebuah latar yang memang ingin mereka garap.
+## Hiyori Suzumi, Manajer Magang LIP×LIP
 
-## Satu Lagu dengan Dua Penyanyi
+Serial itu berjudul *Heroine Tarumono!*, kira-kira "Beginilah Seharusnya Seorang Tokoh Utama Perempuan", dan tayang dari April sampai Juni 2022. Hiyori Suzumi murid kelas satu dan pelari gawang. Ia pindah sendirian dari desa ke Tokyo supaya bisa terus berlari, lalu masuk SMA Sakuragaoka, sekolah lama Natsuki dan Yuu, pasangan dari lagu tentang latihan pengakuan cinta. Di sana ia berteman dengan Juri Hattori dan Chizuru Nakamura, gadis pendiam berkacamata yang di luar sekolah adalah Chutan.
 
-Gadis ketiga bernama Chizuru Nakamura, dengan nama panggilan Chutan. *Kawaikute Gomen* adalah lagunya. Versi yang dinyanyikan Saori Hayami sebagai Chutan dirilis pada 18 November 2022 dan menjadi bagian dari Confession Executive Committee.
+Tidak lama kemudian, keluarganya tidak bisa lagi mengirim uang. Hiyori mencari pekerjaan, dan yang ia dapat ternyata pekerjaan sebagai manajer magang untuk dua teman sekelasnya, Yujiro dan Aizo. Hiyori sendiri tidak tertarik pada idol. Syarat kerjanya juga berat, sebab tidak seorang pun di sekolah boleh tahu.
 
-Namun, ramainya lagu ini berawal dari rekaman lain. Penyanyi bernama Kapi lebih dulu membawakannya, dan versi itu mulai beredar pada Agustus 2022. Versi Hayami naik sesudahnya. Kalau kamu pernah mendengar lagu ini di ponsel lalu mendapati suara penyanyinya lain di video yang berbeda, mungkin kamu bertemu dua rekaman tersebut.
+Awalnya banyak yang berantakan. Nilai Hiyori turun, dan ia membuat masalah di lokasi syuting. Suatu hari ia berlari mengantar barang khusus untuk para penggemar di konser LIP×LIP sampai kakinya cedera, lalu ia kalah di babak penyisihan lomba. Yujiro dan Aizo membantunya belajar dan memperlihatkan konser mereka kepadanya. Ia juga berkenalan dengan mona, yang ia tolong dari laki-laki yang mengganggunya.
 
-Di TikTok, orang memakainya dengan beberapa cara. Ada yang melakukan cium jauh ketika refrain tiba. Ada yang merekam diri dari wajah tanpa riasan sampai selesai berdandan. Ada pula yang memperlihatkan dukungannya kepada idol pilihan sendiri. Belakangan, artis K-pop ikut mengunggah tariannya.
+Ketika lari dan pekerjaannya mulai membaik, seseorang diam-diam memotret Hiyori bersama Yujiro dan Aizo. Di foto itu mereka tampak akrab. Fotonya menyebar sampai dibahas di acara televisi. Hiyori tidak mau mencurigai penggemar LIP×LIP. Ia merasa bertanggung jawab atas keributan itu, lalu memilih berhenti bekerja.
 
-Versi Kapi menempati nomor satu di tangga lagu TikTok Billboard Japan untuk paruh pertama 2023. Menurut hitungan Oricon, pemutarannya melewati 100 juta kali per 1 November 2023. Versi Hayami punya angkanya sendiri. Videonya di YouTube sudah ditonton lebih dari 190 juta kali per Desember 2026. Kedua angka itu datang dari layanan yang berbeda dan tanggal yang berjauhan, jadi keduanya kurang cocok dipakai untuk mengadu siapa yang lebih populer.
+## Foto yang Merusak Pertemanan Hiyori
 
-## Lagu yang Keluar dari Ceritanya
+Pelakunya Chizuru, teman sekelasnya sendiri. Di luar sekolah, Chizuru adalah penggemar berat Aizo. Ia selalu menjaga jarak seperti penggemar pada umumnya, sehingga ia marah melihat Hiyori bisa sedekat itu dengan Aizo. Ia tidak tahu bahwa Hiyori sedang bekerja.
 
-Misalnya, kamu membuka TikTok dan melihat seseorang berdandan sambil diiringi *Kawaikute Gomen*. Kamu bisa menikmati video itu sampai habis tanpa tahu siapa Chutan. Orang di layar sedang bercerita tentang dirinya sendiri, dan lagu itu cukup menemaninya.
+Keduanya bertengkar hebat, dan Chizuru menolak berbaikan. Hiyori tidak mau kehilangan teman, dan ia juga tidak mau LIP×LIP kehilangan penggemar seperti Chizuru. Ia berusaha keras mengajak Chizuru ke konser pergantian tahun LIP×LIP. Di akhir cerita, Hiyori mengaku bahwa ia manajer magang mereka. Chizuru datang ke konser, keduanya berbaikan, dan Hiyori kembali bekerja. Serial yang ramai oleh urusan idol ini ditutup dengan dua gadis yang berteman lagi.
 
-Lagu itu sudah bisa berjalan tanpa ceritanya, sampai-sampai muncul candaan tentang tokohnya. shito mengatakan orang-orang bercanda bahwa si penggemar sudah lebih terkenal daripada LIP×LIP. Candaan itu lucu karena urutannya terbalik. Biasanya penggemar yang mengenalkan idolnya kepada orang lain, sedangkan kali ini si penggemar sendiri yang dikenal lebih dulu.
+## Chutan Menyanyikan Kawaikute Gomen
 
-Di dalam cerita, keadaannya tidak ikut berubah. Yamako menjelaskan bahwa Chutan di sana masih seorang penggemar biasa yang bekerja keras di kafe maid yang kurang dikenal. Ramainya lagu di dunia kita tidak ikut masuk ke tempat kerjanya. Pendengar yang datang dari TikTok lalu mencari ceritanya akan menemukan gadis yang masih sibuk bekerja, seolah lagunya belum pernah dipakai siapa-siapa.
+Di luar sekolah, Chizuru memakai nama lain, Chutan. Sebagai Chutan, ia melepas kacamata, menguncir rambutnya di kiri dan kanan, dan memakai baju merah muda berenda. Ia bekerja di *maid cafe*, kafe yang pelayannya memakai kostum pelayan berenda, supaya punya uang untuk mendukung Aizo.
 
-Bab ini dibuka dengan nama yang ditulis kecil dan ditutup dengan nama yang mungkin terlewat oleh banyak pendengar. mona merahasiakan siapa kakaknya. Pada Chutan, lagunya berjalan lebih jauh daripada namanya. Kalau kamu lebih dulu mengenal lagunya, sekarang kamu sudah tahu nama gadis yang menyanyikannya di dalam cerita, Chizuru Nakamura.
+Lagunya, *Kawaikute Gomen*, berarti "Maaf ya, Aku Imut". Permintaan maaf itu hanya pura-pura. Chutan sedang senang dengan dirinya, dengan baju dan riasan yang ia pilih, juga dengan jalan-jalan sendirian memakai payung. Ia tahu ada yang mengejek seleranya dan bergosip tentangnya. Jawabannya kurang lebih, urus saja urusan kalian. Ia mau membela dirinya sendiri.
+
+Videonya, juga animasi, memperlihatkan Chizuru yang berkacamata dan Chutan yang berdandan sebagai satu orang yang sama. Kamu akan melihatnya di sekolah, di tempat kerja, lalu di konser LIP×LIP.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/K4xLi8IF1FM" title="Video musik Kawaikute Gomen dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Kawaikute Gomen ("Maaf ya, Aku Imut"), kanal resmi HoneyWorks. Lihat gambar terakhir, foto Chutan bersama dua temannya.</figcaption>
+</figure>
+
+Dua teman di foto terakhir itu adalah Hiyori dan Juri. Sebuah foto pernah merusak pertemanan Chizuru dan Hiyori, dan di sini mereka tertawa dalam satu foto.
+
+Lagu di video ini dinyanyikan sebagai Chutan, artinya pengisi suaranya, Saori Hayami, bernyanyi dalam peran itu. Video itu dirilis pada November 2022. Beberapa bulan sebelumnya, pada Agustus, sudah ada rekaman lain. HoneyWorks membuat album berisi lagu para tokoh yang dibawakan penyanyi tamu, dan *Kawaikute Gomen* dipercayakan kepada penyanyi bernama Kapi.
+
+## Kawaikute Gomen Ramai di TikTok
+
+Rekaman Kapi itulah yang lebih dulu ramai di TikTok. Orang menirukan gerakan mengirim ciuman, merekam wajah mereka dari sebelum sampai sesudah berdandan, atau memperlihatkan dukungan untuk idol kesayangan. Ketiganya juga dilakukan Chutan dalam videonya. Ia mengirim ciuman, berdandan untuk dirinya sendiri, dan rajin mendukung Aizo. Orang bisa ikut bergaya tanpa tahu cerita tentang foto Hiyori dan pertengkaran sesudahnya.
+
+Video yang baru kamu lihat sudah diputar lebih dari 190 juta kali sampai Desember 2026. Menurut cerita shito, salah satu penulis lagu HoneyWorks, orang sampai bercanda bahwa si penggemar kini lebih terkenal daripada LIP×LIP, idol yang ia dukung. Di dalam ceritanya, nasib Chutan tidak ikut berubah. Ia tetap penggemar biasa yang bekerja keras di kafe yang tidak terkenal, supaya bisa terus mendukung Aizo.

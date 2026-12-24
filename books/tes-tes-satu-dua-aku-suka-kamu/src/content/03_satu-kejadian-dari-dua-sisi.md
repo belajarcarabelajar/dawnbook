@@ -1,47 +1,74 @@
 ## Satu Kejadian dari Dua Sisi
 
-Pengakuan yang disebut latihan melibatkan dua orang, yang mengucapkan dan yang mendengar, dan masing-masing menyimpan resah yang berbeda.
+Bab ini bercerita tentang dua anak laki-laki SMA, Yuu dan Sota, yang sama-sama salah menebak isi hati gadis yang mereka sukai.
 
-Lalu apa yang didengar oleh orang yang menerima pengakuan itu? Kalau kamu baru mengenal *Kokuhaku Yokou Renshuu*, wajar kalau perhatianmu habis untuk Natsuki Enomoto. Dia yang mengucapkan pengakuan, dan dia pula yang menyebutnya latihan. Sebagai pendengar, kita tahu perasaannya sungguhan. Yuu Setoguchi, yang menerima pengakuan itu, tidak mendapat keterangan yang sama. Yang sampai kepadanya adalah pernyataan suka dari gadis yang ia sukai, disusul penjelasan bahwa itu latihan.
+Yuu adalah teman masa kecil Natsuki, orang yang mendengar pengakuan cinta lalu diberi tahu bahwa itu cuma latihan. HoneyWorks membuatkannya lagu sendiri, lengkap dengan video musik animasi yang sederhana. Kejadiannya sama, dan kali ini kamu melihatnya dari tempat Yuu berdiri. Sesudah itu mereka memakai cara yang sama untuk dua murid lain, Sota Mochizuki dan Akari Hayasaka. Sota bercerita di satu lagu, lalu Akari menceritakan kejadian yang sama di lagu berikutnya.
 
-HoneyWorks memberi Yuu lagunya sendiri. Kejadian yang sama diceritakan sekali lagi dari tempat ia berdiri, dan isinya ternyata cukup untuk satu cerita penuh.
+## Yuu Mengira Natsuki Menyukai Orang Lain
 
-## Permintaan di Kolom Komentar
+Yuu Setoguchi dan Natsuki Enomoto berteman sejak kecil dan sekarang sama-sama duduk di kelas tiga SMA. Di pintu sekolah, dalam cahaya jingga, Natsuki tiba-tiba bilang bahwa ia suka kepada Yuu. Wajah Yuu memerah. Ia sendiri sudah lama menyukai Natsuki, dan ia cemas detak jantungnya terdengar. Lalu Natsuki bersiul-siul dan berkata bahwa yang barusan hanya latihan.
 
-Dorongan untuk mendengar pihak laki-laki datang juga dari pendengar. shito bercerita bahwa komentar di bawah *Kokuhaku Yokou Renshuu* meminta dua hal, kelanjutan cerita dan versi dari sisi si anak laki-laki. Permintaan pertama mengajak cerita berjalan maju. Permintaan kedua mengajaknya berhenti sebentar di tempat yang sama, lalu bertanya apa yang dirasakan orang yang belum mendapat giliran bicara.
+Yuu percaya. Kalau itu latihan, pikirnya, berarti ada orang lain yang akan menerima pengakuan aslinya. Ia tidak berani bertanya siapa orangnya. Ia malah menggoda Natsuki, bilang bahwa kalau begini ia bisa saja menganggapnya serius, sampai Natsuki merengut dengan wajah merah. Yuu minta maaf, lalu mereka pulang bersama dan sempat membahas mau mampir makan ramen.
 
-Pada 17 November 2012, tiga minggu setelah lagu latihan itu, *Kokuhaku Yokou Renshuu -another story-* diunggah. Keterangan lagunya menyebutnya sebagai sudut pandang laki-laki dari lagu asli. Liriknya ditulis shito bersama Gom, musiknya dibuat shito, dan yang menyanyikannya adalah Kagamine Len, yang juga suara Vocaloid.
+Malamnya ia duduk di kamar sambil memandangi ponsel. Besok ia akan tahu siapa yang disukai Natsuki. Ia ingin tahu, dan ia juga tidak mau mendengarnya.
 
-Istilah *another story* berarti cerita yang lain, dan HoneyWorks sudah memakai istilah itu lebih dulu untuk versi *Hatsukoi no Ehon* dari sisi Haruki. Untuk Natsuki dan Yuu, nama itu terasa pas. Kejadiannya satu, orangnya sama, tetapi begitu tempat berdirinya dipindah, bagian yang terasa berat ikut berpindah.
+Keesokan harinya Natsuki meminta satu latihan terakhir. Yuu memasang senyum terbaiknya dan bilang bahwa ia mendukung Natsuki. Baru sesudah itu Natsuki minta maaf karena sudah berbohong. Dengan suara gemetar ia mengaku bahwa orang yang ia sukai sejak lama adalah Yuu. Yuu tertawa, lalu berusaha terdengar tenang waktu menjawab bahwa ia merasakan hal yang sama. Saingan yang ia takuti sejak kemarin ternyata dirinya sendiri.
 
-## Yuu Percaya bahwa Itu Latihan
+Judul lagu Yuu adalah *Kokuhaku Yokou Renshuu -another story-* ("latihan pengakuan cinta, cerita yang lain"). Videonya memakai cara yang sama dengan video Natsuki, pucat selama kebohongan berlangsung dan berwarna ketika Natsuki jujur. Gambar penutupnya juga sama. Keduanya pulang naik satu sepeda di bawah langit senja.
 
-Dalam lagunya, Yuu sudah lama menyukai Natsuki. Karena itu kata latihan terdengar berat baginya. Kalau ini latihan, berarti ada orang lain yang akan menerima pengakuan aslinya. Yuu tidak sanggup menanyakan siapa orang itu. Ia memasang senyum dan menyemangati Natsuki.
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/yzAw3E4UIJ4" title="Video musik Kokuhaku Yokou Renshuu -another story- dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Kokuhaku Yokou Renshuu -another story- ("latihan pengakuan cinta, cerita yang lain"), kanal resmi HoneyWorks. Lihat wajah Yuu saat ia menyemangati Natsuki, lalu saat warna kembali ke layar.</figcaption>
+</figure>
 
-Yuu memang tidak tahu. Tidak ada keterangan bahwa ia diam-diam menebak isi hati Natsuki, dan profil resminya menggambarkan dia sebagai orang yang tidak sadar bahwa dirinya disukai banyak orang. Gambaran itu cocok dengan sikapnya di lagu ini. Ia menerima kata latihan apa adanya, dan kemungkinan bahwa pengakuan itu ditujukan kepadanya luput dari perhatiannya.
+Di awal lagu Yuu takut detak jantungnya terdengar. Di akhir lagu, dengan Natsuki di boncengan sepedanya, ia malah ingin Natsuki mendengarnya. Kalau sekarang kamu kembali ke lagu Natsuki, kamu tahu seberapa besar usaha di balik senyum Yuu.
 
-Dilihat dari luar, senyum orang yang memberi semangat bisa terbaca sebagai tanda bahwa ia baik-baik saja. Setelah mendengar lagu Yuu, kamu tahu bahwa senyum itu butuh usaha, dan sesudahnya sulit mendengarkan lagu pertama dengan cara yang sama. Ketika pengakuan yang sungguhan akhirnya datang, Yuu masih menutupi perasaannya dan berpura-pura tenang.
+## Penonton Meminta Versi Yuu
 
-Jadi ada dua orang yang saling suka, dan keduanya sibuk menyembunyikan hal yang sama. Natsuki memakai kata latihan, Yuu memakai senyum. Resah mereka berbeda. Natsuki menyimpan pengakuan yang sebenarnya sudah terucap, sedangkan Yuu menyimpan dugaan bahwa ada orang lain yang disukai Natsuki.
+Lagu Yuu diunggah pada 17 November 2012, tiga minggu setelah lagu Natsuki. Penonton yang meminta versi anak laki-laki di kolom komentar jadi tidak perlu menunggu lama. shito menulis liriknya bersama Gom, rekannya di HoneyWorks. Penyanyinya Kagamine Len, suara anak laki-laki dalam Vocaloid, perangkat lunak yang juga punya suara GUMI.
 
-## Pesan yang Belum Dibalas
+Beberapa bulan kemudian mereka mengulang cara itu dengan dua tokoh baru, dan kali ini si anak laki-laki yang bernyanyi lebih dulu.
 
-Sebagai contoh dari hari-hari biasa, bayangkan kamu mengirim pesan kepada seorang teman dan sampai malam pesan itu belum dibalas. Kamu membacanya ulang, mencari kata yang mungkin menyinggung, lalu mulai menyesal sudah mengirimnya. Di tempat lain, temanmu membuka pesan yang sama, mengetik jawaban, menghapusnya, dan takut jawabannya terdengar terlalu dingin.
+## Sota Cemburu karena Akari
 
-Kalau cerita itu hanya diambil dari ponselmu, temanmu tampak tidak peduli. Kalau diambil dari ponselnya, kamu tampak sabar menunggu. Kedua gambaran itu keliru, dan kamu baru bisa melihat kekeliruannya setelah mendengar kedua belah pihak. Lagu Yuu bekerja dengan cara yang serupa. Ia mengisi bagian yang tidak terdengar di lagu pertama.
+Sota diam-diam menyukai Akari, teman sekelasnya, sejak upacara penerimaan murid baru. Akari disukai banyak anak laki-laki, padahal ia pemalu di depan orang yang belum akrab. Sota belum pernah berani menyapanya.
 
-## Sota Tidak Bisa Ikut Mendukung
+Suatu hari di kelas, Akari mengobrol dengan dua temannya tentang orang yang disukai. Sota duduk tidak jauh dari sana dengan syal bergaris menutupi mulutnya. Ia tidak mau mendengar, tetapi ia tetap menyimak, dan ia makin kesal. Dalam bayangannya, Akari pasti sedang menyukai seseorang. Yuu masih sanggup menyemangati Natsuki. Sota tidak bisa. Ia berharap cinta Akari gagal, bahkan berharap orang yang disukai Akari ternyata menyukai gadis lain, lalu merasa dirinya jahat.
 
-Pada pasangan lagu berikutnya, si anak laki-laki yang lebih dulu bersuara. *Yakimochi no Kotae*, dinyanyikan GUMI dan diunggah pada 14 Maret 2013, bercerita tentang Sota Mochizuki dan Akari Hayasaka. Sota tidak sengaja mendengar obrolan tentang orang yang disukai Akari, dan ia terbakar cemburu.
+Suatu pagi ia akhirnya berani menyapa. Setelah mengucapkan selamat pagi, ia memberi tahu bahwa rambut Akari masih berantakan bekas tidur. Akari tersipu, menempelkan telunjuk ke bibir, dan memintanya merahasiakan itu. Sejak saat itu hari-hari Sota terasa melayang, dan ia makin ingin Akari hanya untuk dirinya.
 
-Keadaannya mirip dengan Yuu. Keduanya menyukai seorang gadis, dan keduanya percaya bahwa hati gadis itu tertuju kepada orang lain. Yuu menanggapinya dengan senyum dan dukungan. Sota tidak sanggup mendoakan Akari berhasil, lalu ia memintanya datang ke ruang kelas sepulang sekolah. Lagunya ditutup dengan pertanyaan dari Sota, dan pertanyaan itu kemudian menjadi judul album tahun 2014, *Boku ja Dame desu ka?*
+Maka ia berlari menyusuri koridor sekolah dan menemukan Akari di depan ruang kelas. Ia minta bertemu sepulang sekolah, pukul empat lewat sepuluh, di kelas itu. Akari mengangguk. Lima menit sebelum waktunya, Sota meringkuk dengan tangan terkepal di dada. Kalau mereka jadian, janjinya dalam hati, ia akan membuat Akari tertawa setiap hari. Di depan pintu kelas ia menguatkan diri, dan muncullah pertanyaannya, "Tidak bisakah aku saja?" Maksudnya, tidak bisakah Akari memilih dia saja.
 
-Kalau berhenti di situ, kita tahu banyak tentang cemburu Sota dan sedikit sekali tentang Akari. Dialah yang dipanggil, dan dialah yang harus mendengar pertanyaan itu. Pada 9 April 2013, kurang dari sebulan kemudian, *another story* untuk lagu ini diunggah dengan suara Hatsune Miku, dan keterangannya menyebut sudut pandang perempuan. Lagu itu mengambil sisi Akari, sehingga orang yang dipanggil ke ruang kelas mendapat gilirannya juga.
+Layar berubah putih, hanya berisi pertanyaan itu, dan lagunya selesai tanpa jawaban. Judulnya *Yakimochi no Kotae*, artinya "jawaban atas rasa cemburu", dinyanyikan GUMI dan diunggah pada 14 Maret 2013.
 
-## Dua Lagu untuk Satu Kejadian
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/-b8h94sHfuQ" title="Video musik Yakimochi no Kotae dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Yakimochi no Kotae ("jawaban atas rasa cemburu"), kanal resmi HoneyWorks. Setelah judulnya lewat, gambarnya pucat, dan warnanya baru kembali ketika Sota menemukan Akari di depan ruang kelas.</figcaption>
+</figure>
 
-Kedua pasangan lagu itu punya susunan yang sama. Lagu pertama diberikan kepada orang yang bergerak, yaitu Natsuki dengan latihannya dan Sota dengan ajakannya ke ruang kelas. Lagu kedua diberikan kepada orang yang didatangi. Dalam cerita tentang pengakuan cinta, orang kedua ini mudah dianggap sebagai pemberi jawaban saja, seolah tugasnya selesai begitu ia berkata ya atau tidak.
+## Akari Belum Pernah Jatuh Cinta
 
-Lagu Yuu memperlihatkan betapa ramainya isi kepala orang yang mendengar pengakuan itu. Ia menyimpan rasa sukanya sendiri, pertanyaan yang tidak berani ia ajukan, dan senyum yang ia pasang untuk menyemangati Natsuki. Semua itu berlangsung bersamaan dengan pengakuan Natsuki, dan lagu pertama saja tidak cukup untuk menampung semuanya.
+Kurang dari sebulan kemudian, pada 9 April 2013, giliran Akari. *Yakimochi no Kotae -another story-* dinyanyikan Hatsune Miku, suara Vocaloid yang lain, dan memutar ulang kelas, pagi, serta janji bertemu yang sama.
 
-Kalau kamu ingin mencobanya, putar *Kokuhaku Yokou Renshuu* lebih dulu, lalu lanjutkan dengan versi Yuu. Setelah itu, putar lagi lagu pertama. Natsuki masih menyebutnya latihan, dan sekarang kamu tahu apa yang didengar Yuu.
+Ternyata orang yang dicemburui Sota tidak ada. Waktu teman-temannya membicarakan cinta, Akari merasa itu urusan orang lain, walaupun ia penasaran dan ikut berdebar. Ia pernah senang membayangkan jatuh cinta, tetapi belum pernah benar-benar menyukai siapa pun. Kalau suatu hari punya pacar, ia ingin pulang sekolah sambil bergandengan tangan. Itu saja, dan ia malu sendiri memikirkannya.
+
+Sapaan pagi itu pun terasa lain baginya. Seorang anak laki-laki di kelasnya mengajaknya bicara untuk pertama kali, dan ia kaget. Ketika Sota mengajaknya bertemu sepulang sekolah, itu baru percakapan mereka yang kedua. Jantung Akari berdebar, ia tidak sanggup menatap wajah Sota, dan ia bingung kenapa. Kalau nanti itu pengakuan cinta, apa yang harus ia jawab? Lagunya berhenti di sana, saat Sota mulai memenuhi pikirannya.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/Qlkezcz3tt4" title="Video musik Yakimochi no Kotae -another story- dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Yakimochi no Kotae -another story- ("jawaban atas rasa cemburu, cerita yang lain"), kanal resmi HoneyWorks. Banyak adegannya sama dengan video Sota, dan yang berganti adalah siapa yang bercerita.</figcaption>
+</figure>
+
+## Jawaban Akari untuk Sota
+
+Kedua lagu itu selesai sebelum Akari menjawab. Jawabannya ada di novel tahun 2014 yang juga berjudul *Yakimochi no Kotae*. Di luar dugaan Sota, Akari menerimanya. Masalahnya, Akari sendiri belum tahu seperti apa rasanya jatuh cinta, jadi Sota masih harus menunggu sampai Akari benar-benar menyukainya.
+
+Pertanyaan Sota juga dipakai lagi. Bunyi aslinya, *Boku ja Dame desu ka?* ("tidak bisakah aku saja?"), menjadi judul album HoneyWorks pada November 2014. Di album itu lagu-lagunya dinyanyikan para pengisi suara, yaitu aktor yang bernyanyi sebagai tokohnya. Lagu Sota ditaruh paling depan dan lagu Akari paling belakang, sehingga album itu dibuka dengan pertanyaan Sota.
+
+Video Sota masih menyimpan satu gambar setelah pertanyaannya hilang dari layar. Enam murid berdesakan untuk difoto di bawah langit biru. Sota dan Akari ada di tengah, dan di dekat mereka ada Natsuki dengan konde tingginya, serta Yuu. Dua yang lain adalah Miou dan Haruki dari lagu pertama. Keenamnya ternyata satu sekolah, dan di masa SMA ini jalan Miou dan Haruki belum berpisah.

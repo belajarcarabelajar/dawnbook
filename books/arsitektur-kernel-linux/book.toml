@@ -8,6 +8,7 @@ description = "Panduan mendalam arsitektur internal Kernel Linux: pelajari subsi
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Informatika"
+synopsis = "Saat kamu memutar lagu sambil mengunduh file dan mengetik dokumen, ada satu program di dalam komputer yang mengatur giliran supaya semuanya tetap lancar. Program inti itu disebut kernel, dan kernel Linux bermula dari proyek hobi seorang mahasiswa pada 1991. Buku ini mengikuti pekerjaannya satu per satu, mulai dari membagi memori, menanggapi ketukan keyboard, dan membaca isi flashdisk sampai mengantar data dari internet ke peramban. Di akhir, kamu bisa menceritakan apa yang terjadi di balik satu perintah sederhana, dari aplikasi sampai ke perangkat kerasnya."
 
 [output.html.print]
 enable = false

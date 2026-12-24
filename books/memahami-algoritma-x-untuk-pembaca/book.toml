@@ -8,6 +8,7 @@ description = "Panduan memahami algoritma rekomendasi X dari sisi pembaca, dari 
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Teknologi"
+synopsis = "Niatnya mencari satu kabar di X, tahu-tahu layarmu penuh pertengkaran dan promosi. Isi tab For You disusun oleh algoritma, yaitu sistem yang menebak post mana yang akan kamu tanggapi. Di sini kamu mengikuti perjalanan sebuah post sampai ke layarmu, melihat jejak yang tertinggal saat kamu membaca, dan mengenal beda tombol Not interested, mute, dan unfollow. Ada juga percobaan tujuh hari untuk menilai kebiasaan bacamu. Hasil akhirnya adalah rencana baca yang cocok dengan kebutuhanmu, termasuk kapan berhenti."
 
 [output.html.print]
 enable = false

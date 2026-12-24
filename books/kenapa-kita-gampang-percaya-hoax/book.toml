@@ -8,6 +8,7 @@ description = "Membedah psikologi di balik hoaks: bias kognitif, efek kebenaran 
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Sebuah pesan berhuruf kapital masuk ke grup keluarga larut malam, dan dalam sepuluh menit sudah diteruskan ke mana-mana, padahal isinya bohong. Siapa pun bisa terkecoh, karena otak suka mengambil jalan pintas saat menilai kabar. Kamu akan melihat kenapa kalimat yang sering diulang terasa makin benar, bagaimana rasa marah mendorong orang membagikan sesuatu, dan kenapa ralat sering kalah oleh kabar pertama. Setelah itu ada kebiasaan kecil untuk memeriksa foto, tautan, dan klaim, supaya kamu bisa berhenti sejenak sebelum ikut menyebarkan."
 
 [output.html.print]
 enable = false

@@ -1,41 +1,76 @@
-## Jarak Sepuluh Sentimeter
+## Jarak Sepuluh Sentimeter antara Miou dan Haruki
 
-Sepuluh sentimeter hanya sedikit lebih panjang daripada kartu ATM, dan sejauh itulah tangan Miou Aida dari tangan Haruki Serizawa. Jarak sependek itu bisa habis dengan satu gerakan kecil. Sampai tahun ketiga mereka di SMA, gerakan kecil itu belum juga terjadi.
+*Itsudatte Bokura no Koi wa 10 cm datta* adalah anime televisi enam episode tentang Miou Aida dan Haruki Serizawa, pasangan dari lagu pembuka buku ini. Judulnya berarti "cinta kita selalu berjarak sepuluh sentimeter". Serial animasi ini tayang pada akhir 2017, setelah dua film bioskop tentang Natsuki dan Hina, dan kini giliran Miou dan Haruki menjadi tokoh utama.
 
-Angkanya terpasang di judul serial televisi *Itsudatte Bokura no Koi wa 10 cm datta*. Mari Kousaka kemudian menulis versi novelnya, terbit pada 15 Januari 2018, dan di sana ukurannya jelas. Sepuluh sentimeter adalah celah antara tangan Miou dan tangan Haruki, yang bisa tertutup dengan sedikit keberanian. Tidak ada penjelasan mengapa angkanya sepuluh, jadi kamu bebas menafsirkannya sendiri.
+Kamu sudah bertemu mereka dalam video *Hatsukoi no Ehon* ("buku bergambar cinta pertama"). Dua murid duduk bersebelahan di anak tangga tanpa bersentuhan, dan si gadis bertanya-tanya apakah masa depan akan berubah seandainya ia punya keberanian sepuluh sentimeter lagi. Lagu itu selesai dengan jalan yang berpisah. Serialnya kembali ke dua orang di tangga itu, menjelaskan apa yang menahan mereka, lalu memberi kisah itu akhir yang lain. Aku akan menceritakannya sampai adegan terakhir, jadi simpan dulu bab ini kalau kamu ingin menonton tanpa bocoran.
 
-Bab ini memuat bocoran sampai episode terakhir. Kalau kamu ingin menonton tanpa tahu apa-apa, simpan dulu halaman ini dan kembalilah setelah selesai.
+## Miou yang Melukis dan Haruki yang Membuat Film
 
-## Berdua Sepanjang Jalan Pulang
+Serial ini memberi mereka pertemuan pertama yang lain dari video lagunya. Mereka bertemu di bawah pohon sakura pada hari penerimaan siswa baru SMA Sakuragaoka. Miou masuk klub seni. Ia pendiam dan sering meremehkan dirinya sendiri. Haruki masuk klub film, ramai, dan selalu dikelilingi teman. Suatu hari ada yang menggambar payung dengan nama mereka berdua di papan tulis, cara anak sekolah di Jepang menggoda dua orang yang dikira berpacaran. Miou kaku karena malu, dan Haruki menegur teman-temannya. Sejak itu mata Miou makin sering mencarinya.
 
-Serial ini pendek, hanya enam episode. Yang pertama tayang pada Jumat malam 24 November 2017 pukul 24.00, saat kalender sebenarnya sudah masuk Sabtu 25 November. Episodenya hadir enam minggu berturut-turut dan selesai pada 30 Desember. Titik berangkatnya dua video musik, *Hatsukoi no Ehon* dan *Ippun Ichibyou Kimi to Boku no*, yang ceritanya diperpanjang dengan banyak bahan baru. Sebuah lagu habis dalam hitungan menit, sedangkan enam episode memberi waktu untuk memperlihatkan bagaimana dua orang bisa sedekat itu dan terus menunggu.
+Keduanya lalu terbiasa pulang bersama dan singgah di sebuah tangga untuk mengobrol. Di sana pula, pada tahun terakhir SMA, terjadi percakapan yang sudah kamu baca di bab 1. Keduanya mengaku menyukai seseorang tanpa menyebut nama. Tangan mereka terpisah sepuluh sentimeter, dan tidak ada yang berani menggesernya.
 
-Miou dan Haruki bertemu di bawah pohon sakura saat upacara penerimaan siswa baru SMA Sakuragaoka. Miou masuk klub seni, Haruki masuk klub film. Haruki disuarakan Kenichi Suzumura, sedangkan Miou disuarakan Aki Toyosaki. Mereka pulang bersama, dan orang-orang mengira mereka berpacaran. Sampai kelas tiga, dugaan itu belum juga benar.
+Cuplikan resmi berikut memperlihatkan percakapan itu, dalam bahasa Jepang dengan teks bahasa Inggris.
 
-Misalnya kamu sedang menunggu bus di sebelah orang yang kamu sukai. Bagi orang yang lewat, kalian tampak akrab dan urusannya sudah jelas. Bagi kamu, setiap sentimeter di antara dua lengan itu terasa, dan kamu tahu persis belum ada yang diucapkan.
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/ZGoG763vXMA" title="Cuplikan resmi anime Itsudatte Bokura no Koi wa 10 cm datta" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Our love has always been 10 centimeters apart, judul bahasa Inggris serial ini, kanal resmi Aniplex USA. Lihat dua tangan di anak tangga, lalu dua sosok yang duduk membelakangi kita saat matahari terbenam.</figcaption>
+</figure>
 
-Kedekatan memang bisa membuat orang menunda. Selama masih ada jalan pulang yang ditempuh berdua, selalu ada besok untuk mengatakannya. Cerita ini menjadi menarik ketika persediaan besok itu mulai habis.
+## Malam Kembang Api dan Penolong Miou
 
-## Lukisan untuk Film Kelulusan
+Klub film sedang menyiapkan film terakhir sebelum lulus, kisah seorang murid klub seni yang jatuh cinta. Untuk itu mereka memerlukan lukisan tentang cinta. Haruki, sutradaranya, meminta tiga gadis klub seni membuatnya, yaitu Miou, Natsuki dari film pertama, dan Akari, gadis dalam lagu tentang cemburu. Permintaan ini sudah kamu temui dalam novel di bab 5, dan serialnya menceritakannya dengan jalan yang lain. Dari tiga lukisan itu Haruki akan memilih satu. Miou sangat ingin terpilih, tetapi kanvasnya tetap kosong.
 
-Haruki menyiapkan film kelulusan dan membutuhkan sebuah lukisan tentang cinta. Ia meminta Miou, Natsuki Enomoto, dan Akari Hayasaka melukisnya. Tiga orang mengerjakan tema yang sama, dan hanya satu lukisan yang akan ia pilih. Natsuki dan Akari sudah kamu kenal dari lagu mereka masing-masing. Untuk Miou keadaannya agak janggal, sebab yang memintanya melukis cinta adalah teman pulangnya selama ini.
+Pada festival kembang api musim panas, teman-teman sengaja membiarkan mereka berdua. Miou bercerita bahwa waktu kecil ia hampir tenggelam, seseorang menyelamatkannya, dan ia akan segera diajak menemui penolong itu. Ia belum tahu apa yang menunggunya. Ketika Haruki hendak beranjak, Miou menarik bajunya. Untuk sekali ini, ia yang mendekat. Wajah mereka hampir bersentuhan ketika gonggongan anjing membuyarkan semuanya.
 
-Kemudian datang kabar baik yang memperumit keadaan. Haruki meraih hadiah utama di sebuah lomba film, dan kemenangan itu membuka kesempatan belajar di Amerika. Sepuluh sentimeter bisa ditutup dengan mengulurkan tangan. Jarak ke Amerika memerlukan keputusan yang jauh lebih besar, dan Haruki bimbang. Pada episode kelima ia sudah hampir menolak kesempatan itu.
+Keesokan harinya ibu Miou mengantarnya menemui sang penolong, dan mereka tiba di pemakaman. Nama di batu nisannya Serizawa, nama keluarga Haruki. Akechi, guru Haruki, kebetulan sedang berziarah ke makam yang sama, dan dari dialah Miou tahu bahwa penolongnya adalah Chiaki, kakak laki-laki Haruki. Chiaki meninggal karena sakit. Meski begitu, Miou curiga bahwa pertolongan itu mempercepat kematiannya, dan ia merasa telah merampas kakak dari orang yang ia sukai.
 
-Di titik ini serialnya berbicara tentang hal yang akrab bagi siapa saja yang pernah lulus sekolah. Cita-cita dan orang yang disukai kadang berada di arah yang berlainan, dan keduanya meminta jawaban pada waktu yang sama. Kalau kamu pernah menerima kabar baik dan tidak langsung berani menjawab ya, kamu mengenal rasanya.
+Maka ia menjauh. Lukisannya ia tinggalkan. Saat Haruki menghadangnya di atap sekolah untuk bertanya ada apa, Miou hanya berkata bahwa dirinya tidak pantas dan meminta Haruki berhenti mengajaknya bicara. Haruki marah karena tidak tahu apa salahnya. Rahasia itu disimpan Miou karena takut dibenci, dan diamnya itulah yang melukai Haruki.
 
-## Ketika Jaraknya Melebar
+## Haruki Meragukan Mimpinya Menjadi Sutradara
 
-Di bawah kisah cinta itu tersimpan sebuah kehilangan. Pada episode ketiga, Miou mengetahui bahwa orang yang dulu menyelamatkan nyawanya telah meninggal, dan ia menyalahkan diri sendiri. Pada episode berikutnya, Haruki mengingat masa lalunya bersama Chiaki Serizawa, kakaknya yang sudah tiada, lalu menyadari sesuatu. Cerita memberi isyarat bahwa dua ingatan itu bersinggungan. Selebihnya lebih baik kamu temukan sendiri saat menonton.
+Di tengah kekacauan itu datang kabar yang seharusnya menggembirakan. Haruki memenangkan hadiah utama lomba film dan mendapat kesempatan belajar di Amerika. Namun ia sedang bertengkar dengan Miou dan bimbang soal jalannya. Dalam kebimbangan itu ia teringat Chiaki, orang yang dulu mengajarinya membuat film. Haruki mulai curiga bahwa menjadi sutradara adalah mimpi kakaknya, dan ia sendiri selama ini cuma meniru. Ia berhenti masuk sekolah dan berniat menolak tawaran ke Amerika.
 
-Orang yang membawa kabar penting kepada Haruki adalah Akechi, gurunya. Karena khawatir, ia datang ke rumah Haruki dan bercerita bahwa ia bertemu Miou di makam Chiaki, tepat pada hari peringatan kematiannya. Miou sendiri mulai lagi mengerjakan lukisan tentang cinta, karena ia ingin Haruki melihatnya. Dalam cerita tentang dua remaja yang sulit berterus terang, kabar itu sampai lewat orang dewasa yang cukup peduli untuk datang. Sementara itu, jarak di antara Miou dan Haruki sudah lebih dari sepuluh sentimeter.
+Masa kecil kedua bersaudara itu ada dalam video *Kikoemasu ka* ("apakah kamu mendengarku"), lagu yang diputar di dalam serial. Penyanyinya Koinu, pengisi suara Haruki kecil. Kenangan digambar dengan warna cokelat, sedangkan Haruki yang sudah SMA berdiri sendirian di kamar gelap yang kebiruan.
 
-Perubahan ukuran itu membuat judulnya terbaca lain. Pada awal cerita, sepuluh sentimeter terdengar seperti kekurangan, sisa jarak yang belum berani dihapus. Setelah keduanya renggang, angka yang sama terdengar seperti kenangan tentang masa ketika mereka masih berjalan bersebelahan. Lukisan Miou pun mendapat tugas baru. Sebuah gambar bisa dilihat dari jauh, dan barangkali karena itu ia cocok untuk dua orang yang sedang sulit berdekatan.
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/RIqGiYjEJWo" title="Video musik Kikoemasu ka dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Kikoemasu ka ("apakah kamu mendengarku"), kanal resmi Sony Music (Japan). Bandingkan gambar pertama dan terakhir. Mula-mula Haruki kecil berbaring berhadapan dengan kakaknya, lalu Haruki yang sudah besar berbaring di depan sebuah kamera.</figcaption>
+</figure>
 
-## Kembali ke Lagu Pertama
+## Tamparan Miou di Tangga Bersalju
 
-Episode terakhir membawa mereka ke kelulusan. Langkah masing-masing sudah ditentukan, dan jalan Haruki mengarah ke Amerika. Sepulang sekolah mereka menghabiskan jam-jam terakhir masa SMA berdua, sambil sama-sama menyembunyikan bahwa mereka tidak ingin berpisah. Penonton memegang dua rahasia yang isinya sama, dan hanya bisa menunggu salah satunya diucapkan. Apakah celah di antara dua tangan itu akhirnya tertutup, bagian itu sengaja tidak dibuka di sini.
+Miou lebih dulu bangkit. Natsuki dan Akari terus menemaninya sampai ia bercerita, lalu meyakinkannya bahwa kematian Chiaki bukan kesalahannya. Ia melukis lagi, kali ini supaya Haruki melihatnya. Akechi, yang khawatir melihat Haruki, mendatangi rumahnya dan memberi tahu bahwa ia pernah bertemu Miou di makam Chiaki. Kepada Miou, guru itu menitipkan sebuah DVD untuk ditonton berdua.
 
-Yang boleh kamu ketahui adalah lagu penutupnya. Episode itu berakhir dengan *Re: Hatsukoi no Ehon*, dinyanyikan sebagai Miou. Versi pertamanya pada 2011 adalah lagu sedih tentang jalan yang berpisah, dan para anggota HoneyWorks belakangan ingin kedua tokoh ini bahagia. Versi baru itu datang enam tahun sesudah lagu aslinya. Kalau kamu mendengarkan versi lama lebih dulu, lalu menonton enam episode ini, kamu akan tiba di lagu penutup itu dengan bekal yang berbeda.
+Miou mengirim pesan bahwa ia akan menunggu di tangga tempat mereka biasa mengobrol sampai Haruki datang. Salju turun makin lebat. Haruki masih marah, tetapi ia cemas membayangkan Miou kedinginan, lalu pergi ke sana. Di tangga itu Miou mengaku bahwa dialah anak yang dulu diselamatkan Chiaki. Haruki meledak. Ia berkata bahwa film adalah mimpi kakaknya dan semua penghargaannya milik Chiaki.
 
-Miou dan Haruki menjalani kisah mereka di sekolah dan di jalan pulang, cukup dekat untuk saling menyentuh. Kini tinggalkan sekolah itu sebentar dan pindahlah ke depan panggung. Di atasnya berdiri Yujiro Someya dan Aizo Shibasaki, dan antara penyanyi dan penggemarnya terbentang jarak yang jauh lebih lebar daripada sepuluh sentimeter.
+Miou menamparnya. Ia sudah lama memperhatikan Haruki, dan ia tahu betapa gembiranya Haruki setiap kali membuat film. Kakak beradik boleh punya mimpi yang sama. Sesudah itu ia memperlihatkan lukisannya yang sudah jadi, gambar mereka berdua. Bagiku inilah adegan paling berani dalam serial ini. Gadis yang selalu meremehkan dirinya sendiri menjadi paling galak ketika mimpi orang lain yang harus ia bela.
+
+Mereka berteduh di rumah Haruki dan memutar DVD tadi. Haruki kecil sedang merekam Chiaki, yang dengan bangga bercerita bahwa ia baru saja menyelamatkan seorang anak perempuan. Ketika ditanya soal mimpinya, si adik menjawab penuh semangat bahwa ia akan menjadi sutradara. Satu rekaman itu mengobati dua luka. Miou melihat Chiaki bahagia karena menolongnya, dan Haruki mendengar mimpinya dari mulutnya sendiri.
+
+## Tujuh Tahun Menunggu Haruki Pulang
+
+Haruki jadi berangkat. Setelah upacara kelulusan, sehari sebelum terbang, ia dan Miou tinggal berdua di kelas dan memenuhi papan tulis dengan mimpi masing-masing. Mereka sama-sama menyembunyikan bahwa mereka tidak ingin berpisah. Miou sempat menulis kata suka dengan tulisan mungil di tempat yang tidak dilihat Haruki. Tidak ada yang mengucapkannya, dan sepuluh sentimeter itu masih ada.
+
+Setelah itu Miou menonton DVD lain, titipan Yuu, teman Haruki di klub film. Di dalamnya Haruki meminta maaf kepada klubnya karena film kelulusan mereka, yang semula akan memakai lukisan cinta itu, tidak jadi diselesaikan. Ia belum menemukan akhir cerita yang bisa membuat Miou tersenyum dari hati. Miou terharu, lalu bertekad menunggunya.
+
+Tujuh tahun berlalu. Miou sudah menjadi guru seni di sekolah lamanya, dan Natsuki bertunangan dengan Yuu. Suatu hari Natsuki mengabarkan bahwa Haruki meraih penghargaan sutradara pendatang baru di Amerika. Tak lama kemudian Miou mendengar suara yang ia kenal. Haruki langsung pulang ke Jepang untuk memberitahunya sendiri. Di tangga tempat mereka dulu duduk, ia menggenggam tangan Miou. Keduanya akhirnya mengaku saling suka, lalu berciuman. Orang yang dulu tidak disebut namanya oleh Haruki ternyata Miou.
+
+## Lagu Penutup yang Menjawab Hatsukoi no Ehon
+
+Episode terakhir ditutup dengan *Re: Hatsukoi no Ehon*, versi baru dari lagu pertama mereka. Aki Toyosaki, pengisi suara Miou, menyanyikannya dalam peran Miou. Isinya sudah kuceritakan di bab 1, jadi sekarang kamu bisa mendengar sendiri lagu tempat Miou mengucapkan kata yang dulu ia tahan. Video di bawah ini hanya berisi suara dengan gambar sampul yang diam, jadi cukup dengarkan.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/NnvtqapOu6g" title="Audio lagu Re: Hatsukoi no Ehon dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Re: Hatsukoi no Ehon (versi baru "buku bergambar cinta pertama"), kanal resmi HoneyWorks, hanya audio. Kalau sempat, putar lagu lamanya dulu supaya terdengar bagian yang berubah.</figcaption>
+</figure>
+
+Lagu itu dirilis pada 6 Desember 2017, enam tahun setelah versi pertamanya. Dulu sepuluh sentimeter adalah penyesalan seorang gadis di anak tangga. Di akhir serial ini, jarak yang sama menjadi sesuatu yang berhasil ia lewati.
+
+Lagu pembuka serialnya, *Non-Fantasy*, dibawakan oleh LIP×LIP, duo idol yang terdiri atas Yujiro Someya dan Aizo Shibasaki. Mereka juga tokoh ciptaan HoneyWorks, dan kisah mereka berlangsung di atas panggung, di hadapan para penggemar.

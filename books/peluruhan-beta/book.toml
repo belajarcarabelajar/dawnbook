@@ -8,6 +8,7 @@ description = "Panduan komprehensif mengenai peluruhan beta, mekanisme fisika in
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Fisika"
+synopsis = "Umur sepotong kayu kuno bisa dihitung karena sebagian karbon di dalamnya perlahan berubah menjadi nitrogen. Perubahan itu disebut peluruhan beta, yaitu cara inti atom yang tidak stabil menjadi lebih stabil sambil melepaskan partikel kecil yang sangat cepat. Buku ini mulai dari isi inti atom, lalu mengikuti jejak neutrino yang hampir tidak menyentuh apa pun, cahaya biru di kolam reaktor nuklir, sampai pemakaiannya untuk mengobati kanker dan mengukur tebal kertas. Kamu jadi bisa menjelaskan kenapa sebuah unsur berubah menjadi unsur lain, memahami arti waktu paruh, dan tahu cara berlindung dari radiasinya."
 
 [output.html.print]
 enable = false

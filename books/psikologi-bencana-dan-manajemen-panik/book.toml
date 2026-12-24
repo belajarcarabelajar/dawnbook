@@ -8,6 +8,7 @@ description = "Kajian komprehensif psikologi bencana, respons neurobiologis keta
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Saat gempa mengguncang dan lampu tiba-tiba padam, ada orang yang mencari jalan keluar, ada yang lari tanpa arah, dan ada yang diam membeku. Psikologi bencana mempelajari reaksi seperti itu, dari sebelum sampai sesudah keadaan darurat. Kamu akan melihat apa yang terjadi di otak saat takut, bagaimana panik menular di kerumunan, cara menenangkan diri lewat napas, dan cara mendampingi orang yang baru selamat dari bencana. Dengan bekal itu, kamu bisa mengenali kecenderungan reaksimu sendiri dan mulai melatih diri sebelum keadaan darurat benar-benar datang."
 
 [output.html.print]
 enable = false

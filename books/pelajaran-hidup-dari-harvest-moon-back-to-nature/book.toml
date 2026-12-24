@@ -8,6 +8,7 @@ description = "Tiga belas pelajaran hidup dari Harvest Moon Back to Nature, dari
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Self-Help"
+synopsis = "Di hari pertama Harvest Moon Back to Nature, kamu mendapat ladang warisan kakek yang tertutup rumput liar, batu, dan tunggul. Lewat gim PlayStation tentang bertani di desa ini, kamu diajak membicarakan urusan sehari-hari. Petani yang pingsan kelelahan membuka obrolan tentang istirahat, ayam yang dibeli sebelum sapi tentang mulai berinvestasi, dan Cliff, pemuda yang tinggal sendirian di penginapan, tentang peduli pada orang sekitar. Setelahnya, kamu bisa mencoba menghadapi masalah besar mulai dari satu petak kecil dulu."
 
 [output.html.print]
 enable = false

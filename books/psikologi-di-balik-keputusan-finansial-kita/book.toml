@@ -8,6 +8,7 @@ description = "Mengupas psikologi keputusan finansial: mental accounting, bias m
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Bonus dan gaji yang jumlahnya sama sering diperlakukan berbeda. Gaji dibagi dengan hati-hati, sedangkan bonus terasa boleh dihabiskan. Kebiasaan seperti ini punya pola, dan para peneliti sudah lama mempelajarinya. Kamu akan melihat kenapa membayar dengan kartu terasa lebih ringan daripada tunai, kenapa harga yang dicoret tampak murah, dan kenapa saham yang rugi ditahan bertahun-tahun. Dari sana kamu bisa mengenali kebiasaanmu sendiri, lalu menyiapkan pengaman sederhana seperti transfer otomatis ke tabungan atau jeda semalam sebelum belanja."
 
 [output.html.print]
 enable = false

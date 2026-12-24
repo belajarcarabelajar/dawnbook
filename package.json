@@ -18,6 +18,8 @@
     "check:front-covers": "bun run scripts/check-front-covers.ts",
     "covers:preview": "bun run scripts/preview-front-covers.ts",
     "check:voice": "bun run scripts/check-voice.ts --all",
+    "check:synopsis": "bun run scripts/check-synopsis.ts",
+    "check:embeds": "bun run scripts/check-embeds.ts",
     "check:structure": "bun run scripts/check-book-structure.ts --all",
     "og:preview": "bun run scripts/render-og-cards.ts"
   },

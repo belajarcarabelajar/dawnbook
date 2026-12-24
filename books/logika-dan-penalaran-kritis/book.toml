@@ -8,6 +8,7 @@ description = "Buku panduan logika dan penalaran kritis: kuasai identifikasi fal
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Filsafat"
+synopsis = "Pernah melihat unggahan yang bilang minum kopi lima kali sehari bikin orang lebih cerdas? Berpikir kritis berarti menahan diri sebentar, memeriksa sumber dan buktinya, baru memutuskan percaya atau tidak. Kamu akan belajar memisahkan alasan dari kesimpulan, mengenali sesat pikir, yaitu cara menyimpulkan yang tampak benar padahal cacat, dan memahami mengapa label diskon membuat barang mahal terasa murah. Pembahasannya berlanjut ke hubungan sebab akibat, kata-kata yang memancing emosi, dan kabar bohong yang sengaja dibuat untuk menipu. Sesudahnya, kamu bisa lebih tenang menimbang berita dan keputusanmu."
 
 [output.html.print]
 enable = false

@@ -8,6 +8,7 @@ description = "Metode praktis membuat matriks keputusan (Decision Matrix) untuk 
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Manajemen"
+synopsis = "Memilih laptop jadi sulit ketika yang satu awet baterainya, yang lain ringan, dan yang ketiga paling kencang. Matriks keputusan adalah tabel yang memuat semua pilihan dan hal yang kamu anggap penting, lalu tiap pilihan diberi nilai untuk setiap hal itu. Kamu akan menyusun daftar pilihan, menentukan bobot atau tingkat kepentingan, menghitung skor, dan menguji apakah pemenangnya tetap sama saat prioritas bergeser. Contohnya dari memilih vendor logistik sampai membeli apartemen. Sesudahnya, kamu punya alasan yang bisa dijelaskan kepada orang lain."
 
 [output.html.print]
 enable = false

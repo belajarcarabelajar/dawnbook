@@ -1,51 +1,60 @@
-## Film untuk Penonton Belasan Tahun
+## Film Natsuki untuk Penonton Belasan Tahun
 
-Promosi film *Zutto Mae kara Suki deshita* diarahkan kepada murid SMP dan SMA, padahal pembeli album HoneyWorks rata-rata berumur 30 tahun. Kalau kamu yang memegang anggaran promosinya, angka 30 itu mungkin membuatmu ragu. Orang yang sudah terbukti mau mengeluarkan uang malah tidak dikejar.
+Pada April 2016, Natsuki dan Yuu dari lagu tentang latihan mengaku cinta muncul di bioskop Jepang dalam sebuah film animasi. Judulnya *Zutto Mae kara Suki deshita*, artinya "sudah lama aku menyukaimu", sama dengan judul album HoneyWorks tahun 2014. Album itu kumpulan lagu, sedangkan filmnya bercerita selama 63 menit. Ceritanya dikembangkan terutama dari *Kokuhaku Yokou Renshuu* ("latihan pengakuan"), lagu tentang gadis yang menyatakan suka lalu berkata bahwa ucapannya cuma latihan.
 
-Film ini tayang mulai 23 April 2016 dengan Tetsuya Yanagisawa sebagai sutradara dan Yoshimi Narita sebagai penulis naskah. Bab ini memuat bocoran tentang akhir kisah Natsuki dan Yuu, jadi simpan dulu kalau kamu ingin menontonnya tanpa tahu apa-apa.
+Aku akan menceritakan filmnya sampai adegan terakhir, jadi berhentilah dulu di sini kalau kamu ingin menonton tanpa bocoran. Sesudah itu baru kita lihat mengapa film ini diiklankan hanya kepada remaja, padahal pembeli album HoneyWorks rata-rata berumur 30 tahun.
 
-## Satu Jam Lebih Sedikit bersama Natsuki
+## Natsuki Berlatih Mengaku kepada Yuu
 
-Panjang filmnya 64 menit, dan masalah utamanya bisa diceritakan dalam satu tarikan napas. Natsuki Enomoto, murid tahun ketiga, menyukai Yuu Setoguchi, temannya sejak kecil. Ketika tiba waktunya mengaku, ia malah berkata bahwa Yuu hanya teman latihannya untuk menyatakan cinta.
+Natsuki Enomoto dan Yuu Setoguchi duduk di kelas tiga SMA Sakuragaoka. Rumah mereka bersebelahan dan mereka berteman sejak kecil. Natsuki periang, suka menggambar manga, dan diam-diam menyukai Yuu. Yuu adalah ketua klub film yang ramah kepada siapa saja, sampai murid dari kelas lain pun menyukainya. Ia juga menyukai Natsuki, tetapi tidak pernah mengatakannya.
 
-Sejak itu Natsuki harus hidup dengan kebohongannya sendiri. Selama ia terus menyembunyikan perasaannya, teman sekelasnya, Koyuki Ayase, mengajaknya pergi berkencan. Sekarang ada orang yang berani berterus terang kepadanya, sementara ia sendiri belum berani melakukan hal yang sama kepada Yuu.
+Suatu sore sepulang sekolah, Natsuki memberanikan diri dan menyatakan perasaannya. Yuu tampak bingung. Natsuki langsung panik, lalu berkata bahwa yang barusan hanya latihan sebelum ia mengaku kepada orang lain. Yuu percaya dan tidak memperpanjangnya.
 
-Di versi novelnya, Natsuki dan Yuu akhirnya terang-terangan saling suka. Menurutku, mengetahui akhir itu tidak merusak ceritanya. Bagian yang menegangkan ada di tengah, saat satu kalimat yang seharusnya sederhana terus tertunda.
+Trailer berikut memperlihatkan keduanya berhadapan di antara deretan loker, dengan cahaya sore di belakang mereka. Natsuki mengepalkan tangan, lalu mengucapkan kalimat yang menjadi judul film. Dialognya berbahasa Jepang dengan teks bahasa Inggris.
 
-Cerita seperti ini bisa dinikmati pada umur berapa saja. Orang dewasa mungkin menontonnya sambil mengingat masa sekolah, sedangkan bagi seorang murid, teman sekelas yang disukai masih bisa ditemui besok pagi. Film yang sama akan terasa berbeda bagi keduanya, dan orang yang bertugas mempromosikannya perlu memutuskan siapa yang diajak lebih dulu.
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/EQbOQJx2ZWE" title="Trailer film Zutto Mae kara Suki deshita dari Aniplex USA" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Trailer <em>Zutto Mae kara Suki deshita</em> ("sudah lama aku menyukaimu"), kanal resmi Aniplex USA. Lihat wajah Natsuki sesaat sesudah kalimatnya keluar.</figcaption>
+</figure>
 
-## Dua Kelompok di Balik Angka 30
+Di lagunya, kebohongan Natsuki selesai keesokan harinya. Film membuatnya jauh lebih panjang. Natsuki memakai alasan yang sama berulang kali. Ia menyatakan suka kepada Yuu, menyebutnya latihan, lalu mencoba lagi pada kesempatan lain. Yuu, yang mengira ada laki-laki lain di hati Natsuki, terus menemaninya berlatih.
 
-Orang itu Kazuya Aikawa, produser promosi di Aniplex, perusahaan yang mengedarkan filmnya. Ia belum pernah mendengar lagu-lagu HoneyWorks sebelum mendapat tugas ini. Dalam wawancara pada Juni 2016, ia bercerita bahwa ia memeriksa dulu siapa membeli apa.
+## Natsuki Pergi Menonton Konser bersama Koyuki
 
-Rata-rata umur 30 tahun ternyata menutupi dua kelompok yang berjauhan. Kelompok intinya berumur 15 sampai 20 tahun. Kelompok kedua berumur 40 sampai 50 tahun, yaitu orang tua yang membelikan album untuk anaknya. Uangnya keluar dari dompet orang dewasa, sedangkan albumnya sampai ke tangan anak mereka. Iklan yang dibuat untuk orang berumur 30 tahun akan jatuh di tengah-tengah, di antara pendengar muda dan orang tua yang membayar.
+Lalu ada Koyuki Ayase, anak laki-laki seangkatan mereka yang juga menyukai Natsuki. Ia pendiam dan ikut klub berkebun. Rambutnya panjang, ia berkacamata, dan ia sering diejek karena penampilannya. Di novel ia akrab dengan Natsuki terutama lewat manga, sedangkan di film juga lewat selera musik yang sama. Seusai libur musim panas, Koyuki datang tanpa kacamata dan dengan rambut pendek, dan para murid perempuan mendadak mengerumuninya. Ia mengubah diri supaya dilihat Natsuki.
 
-Pembeli novelnya berpola mirip. Kelompok intinya lebih muda, 10 sampai 15 tahun, ditambah kelompok seumur orang tua mereka. Setelah dua pola itu disandingkan, pilihan untuk berbicara hanya kepada murid SMP dan SMA terasa jauh lebih masuk akal.
+Koyuki kemudian memberi Natsuki tiket konser. Grup yang mereka tonton adalah HoneyWorks sendiri, jadi para pembuat lagunya ikut diselipkan ke dalam film. Teman-teman Natsuki menduga ajakan ini sebuah kencan. Natsuki hanya senang karena bisa menonton grup kesukaannya.
 
-Aikawa juga harus memperbaiki bayangannya sendiri. Ia mengira penggemar HoneyWorks adalah gadis kota yang pendiam. Yang ia temukan adalah murid perempuan SMP di pinggiran kota, anak-anak yang menjadi pusat pergaulan di kelasnya. Tebakan pertamanya terdengar wajar, dan mungkin akan jadi tebakanku juga. Lagu tentang orang yang sulit mengaku mudah sekali dibayangkan sebagai milik anak yang duduk sendirian di pojok.
+Pada hari konser, Yuu datang ke rumah Natsuki dan baru tahu bahwa Natsuki akan pergi dengan Koyuki. Yuu cemburu, ucapannya jadi ketus, dan mereka bertengkar. Sepulang konser, Koyuki mengantar Natsuki sampai ke dekat rumahnya. Di sana Koyuki memeluknya, Yuu datang, dan kedua laki-laki itu bertengkar seperti di bab 5. Yuu lalu membawa Natsuki pulang.
 
-## Tiket yang Terjangkau Uang Jajan
+Koyuki sadar bahwa Natsuki menyukai Yuu. Ia lalu menyemangati Sota Mochizuki, teman sekelasnya yang juga lama memendam rasa, supaya jangan menunggu sampai terlambat. Sota adalah anak pencemburu dari lagu *Yakimochi no Kotae* ("jawaban atas rasa cemburu"). Ia menurut, menyatakan perasaannya kepada Akari Hayasaka, gadis dari lagu yang sama, dan Akari mengajaknya pergi ke toko kue sepulang sekolah.
 
-Mengetahui siapa penontonnya baru setengah pekerjaan. Setelah itu, hal-hal kecil di sekitar film perlu disesuaikan dengan hidup mereka, dan salah satunya harga. Tiket yang dijual sebelum film tayang dipatok paling mahal 1.100 yen, karena bagi seorang remaja, harga tiket terasa lebih berat.
+## Natsuki Mengaku Lagi Sambil Menangis
 
-Misalnya, kamu masih SMP dan uang jajanmu harus cukup sampai akhir bulan. Selisih harga yang tidak dipikirkan orang dewasa bisa menentukan apakah kamu ikut menonton bersama teman-teman atau pulang duluan.
+Giliran Natsuki tiba. Ia meminta Yuu menunggunya sepulang sekolah untuk latihan yang terakhir. Di ruang kelas ia menyatakan suka dengan sungguh-sungguh, dan Yuu tetap mendengarnya sebagai latihan. Yuu bilang Natsuki sudah lulus latihan, mendoakannya berhasil dengan orang yang sebenarnya, lalu berbalik pergi.
 
-Ponsel menjadi pintu masuk mereka. Lebih dari 95 persen kunjungan ke situs filmnya datang dari sana. Iklan di ponsel diatur supaya hanya muncul sampai umur 24 tahun, batas yang sedikit lebih longgar daripada usia sekolah tetapi masih jauh dari usia para orang tua.
+Natsuki pun menangis. Ia berkata bahwa latihan itu bohong, dan semua pengakuannya selama ini memang untuk Yuu. Baru saat itu Yuu mengerti. Ia tersenyum lega, lalu memeluk Natsuki.
 
-Tiket awal itu laku terutama di pinggiran kota dan di bioskop dalam pusat perbelanjaan, sejalan dengan gambaran baru Aikawa tentang penggemarnya.
+Kata "latihan" menyelamatkan Natsuki dari penolakan pada hari pertama. Pada hari terakhir, kata yang sama membuat kalimatnya yang paling jujur tidak dipercaya. Ia harus membongkar kebohongannya dulu supaya bisa didengar.
 
-## Penonton yang Terus Berdatangan
+Di sela kredit penutup terlihat Hina, adik Yuu, berdiri di dekat loker sepatu dengan sepucuk surat di tangan. Film tidak memberi tahu surat itu untuk siapa. Sesudah kredit habis masih ada satu adegan ringan. Natsuki sadar Yuu belum pernah bilang bahwa ia juga menyukainya, lalu mendesaknya sampai kata itu keluar.
 
-Pada dua hari pertama, sekitar 50 ribu orang datang menonton, dan film ini berada di urutan kedelapan pekan itu. Posisi delapan mudah dilewatkan kalau kamu hanya membaca puncak daftar. Sebulan kemudian, 20 bioskop ditambahkan ke 60 bioskop yang memutarnya sejak awal.
+## Alasan Film Natsuki Diiklankan kepada Remaja
 
-Pada akhirnya, penontonnya melewati 250 ribu orang dan pendapatannya melewati 300 juta yen. Bandingkan dengan angka dua hari pertama, dan terlihat bahwa sebagian besar penonton datang sesudahnya. Aku tidak bisa memastikan seberapa besar jasa iklannya. Lagu dan novelnya sudah punya penggemar sebelum film ini ada, dan aku tidak punya pembanding berupa film serupa yang diiklankan ke semua umur.
+Cerita seperti ini paling mengena bagi orang yang besok pagi masih akan bertemu teman sekelas yang disukainya. Kazuya Aikawa, yang bertugas mempromosikannya di Aniplex, perusahaan pengedar film ini, ingin memastikan siapa penontonnya. Ia sendiri belum pernah mendengarkan lagu HoneyWorks sebelum mendapat tugas itu. Ketika ia memeriksa data pembeli album, muncullah rata-rata umur 30 tahun, dan ia kaget.
 
-Belakangan ada pula pemutaran yang mengajak penonton menyemangati Natsuki dengan suara keras. Biasanya kita diminta diam di dalam bioskop. Di pemutaran ini, orang-orang boleh berseru untuk tokoh yang begitu lama kesulitan mengatakan isi hatinya. Buatku, gambaran itu lebih mudah diingat daripada angka pendapatannya.
+Rata-rata itu menyesatkan, sebab pembeli berumur 30-an justru hampir tidak ada. Kelompok intinya berumur 15 sampai 20 tahun. Kelompok lain berumur 40 sampai 50 tahun, yaitu orang tua yang membelikan album untuk anaknya. Pembaca novel HoneyWorks, yang kita temui di bab 5, lebih muda lagi, kebanyakan 10 sampai 15 tahun. Aikawa lalu memusatkan seluruh promosi pada murid SMP dan SMA. Iklannya di ponsel diatur supaya tidak muncul bagi orang yang berumur lebih dari 24 tahun.
 
-## Iklan Ponsel yang Berhenti di Umur 24
+Akibatnya, banyak orang dewasa tidak tahu film ini ada. Mihoko Aoyagi, wartawan berumur 25 tahun yang mewawancarai Aikawa pada 2016, menontonnya di tengah kerumunan murid sekolah. Sepanjang film ia mendengar isak dan helaan napas dari segala arah.
 
-Setiap ajakan yang jelas alamatnya punya orang-orang yang terlewat. Seseorang berumur 25 tahun pada musim itu tidak akan melihat iklan film ini di ponselnya, walaupun ia mungkin akan menyukai filmnya. Para orang tua yang membelikan album juga berada di luar batas umur itu. Memilih satu kelompok berarti merelakan kelompok lain. Kalau kamu pernah menulis undangan, kamu tahu bahwa undangan untuk semua orang sering kali tidak terasa ditujukan kepada siapa-siapa.
+## Penonton Film Natsuki Datang Beramai-ramai
 
-Mungkin kamu membaca bab ini sebagai orang yang dulu tidak kebagian iklannya, atau yang baru mendengar nama HoneyWorks minggu ini. Tidak apa-apa. Aikawa sendiri memulai dari titik yang sama, lalu mencari tahu siapa yang sudah lebih dulu menyukai lagu-lagu itu.
+Uang jajan juga diperhitungkan. Tiket yang dijual sebelum film tayang dipatok paling mahal 1.100 yen supaya murid sekolah mampu menonton setidaknya sekali. Hampir tidak ada yang datang sendirian. Mereka datang bersama teman atau pacar, dan tampaknya sebagian penggemar ikut mengenalkan HoneyWorks kepada temannya.
 
-Natsuki dan Yuu sudah mendapat giliran di layar lebar, dan keduanya sama-sama punya adik. Kalau Natsuki saja sampai berdalih latihan saat mengaku, bagaimana dengan adiknya dan adik Yuu ketika tiba giliran mereka menyatakan perasaan?
+Film ini mulai diputar di 60 bioskop dan ditonton sekitar 50 ribu orang dalam dua hari pertama. Sebulan kemudian 20 bioskop menyusul, dan akhirnya lebih dari 250 ribu orang menontonnya. Untuk film yang hampir tidak dikenal orang dewasa, hasilnya cukup besar sampai media bisnis Jepang membahas mengapa ia laris. Pembuatan film kedua sudah diputuskan ketika yang pertama masih diputar.
+
+Ada pula pemutaran khusus yang dijadwalkan di sebuah gedung pertunjukan di Tokyo pada 19 Juni 2016. Penonton boleh membawa *lightstick*, tongkat bercahaya yang biasa diayunkan di konser, dan berteriak menyemangati Natsuki saat ia mengaku. Panitianya mengajak lima ribu orang datang untuk bersorak. Gadis yang sepanjang film takut mengucapkan satu kalimat akan disoraki orang satu gedung.
+
+Natsuki sudah mendapat jawabannya. Hina, di dekat loker sepatu, masih memegang suratnya.

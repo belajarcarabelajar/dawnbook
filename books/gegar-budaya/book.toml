@@ -8,6 +8,7 @@ description = "Panduan ilmiah dan praktis memahami fase gegar budaya, gejala psi
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Pindah ke negeri orang bisa membuat hal kecil terasa melelahkan, dari cara mengantre sampai kapan harus berjabat tangan. Rasa bingung dan cemas di lingkungan yang asing itu disebut gegar budaya, dan itu reaksi yang normal. Kamu akan mengikuti tahap-tahapnya, dari hari-hari pertama yang serba indah, masa ketika urusan harian mulai membebani, sampai saat kamu menikmati hidup di sana. Ada juga persiapan sebelum berangkat dan rasa asing yang muncul ketika kamu pulang. Dengan bekal itu, kamu bisa mengenali tahap yang kamu jalani dan memilih cara menghadapinya."
 
 [output.html.print]
 enable = false

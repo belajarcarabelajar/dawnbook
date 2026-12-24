@@ -8,6 +8,7 @@ description = "Buku Siklus Hidrologi dan Mikrofisika Awan membahas dinamika air 
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Meteorologi"
+synopsis = "Air yang kamu minum hari ini sudah berputar di Bumi sejak jutaan tahun lalu. Ia menguap, melayang sebagai uap yang tak terlihat, lalu jatuh lagi. Buku ini mengikutinya sampai ke dalam awan. Kamu akan melihat uap air menempel pada debu atau garam, tetesan bertabrakan dan menyatu sampai cukup berat untuk jatuh, serta air yang tetap cair di bawah titik beku sebelum menjadi salju atau hujan es. Sesudahnya, kamu bisa menatap langit dan lebih paham kenapa bentuk awan berbeda-beda dan dari mana hujan berasal."
 
 [output.html.print]
 enable = false

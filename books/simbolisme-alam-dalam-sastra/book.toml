@@ -8,6 +8,7 @@ description = "Cara penulis memakai matahari, bulan, musim, air, hutan, dan bada
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Sastra"
+synopsis = "Kabut tebal di ujung dermaga memberi tahu pembaca bahwa seorang tokoh kehilangan arah, tanpa penulisnya menyebut kata sedih. Cara bercerita ini disebut simbolisme alam, yaitu memakai cuaca, tumbuhan, atau pemandangan untuk mewakili perasaan. Kamu akan membaca hujan yang seolah ikut berduka, musim sebagai perjalanan usia, dan hutan tempat tokoh tersesat, lalu mencobanya pada tiga novel, termasuk Ronggeng Dukuh Paruk. Sesudahnya, kamu bisa membedakan pohon yang menyimpan makna dari pohon yang sekadar latar."
 
 [output.html.print]
 enable = false
