@@ -92,6 +92,8 @@ flowchart LR
 | AC5 | The rules stand in `GEMINI.md` sections 27 and 29, `docs/rules/` and the pipeline steps | D1 |
 | AC6 | Every new fact has a row in the source table, and every source used is in Referensi | W1, R1 |
 
+**Evidence (2026-12-24):** `bun run build` exit 0 and `bun run typecheck` exit 0 on the internal disk; `check:embeds` and `check:synopsis` exit 0; 64 book pages measured at 1440 px, the space between the end of the text and the foot of the cover is 4 px at most; all 21 videos render at 1366 px and the page does not scroll sideways at 390 px; 13 readers and fact checkers, the last one read the whole book in order and closed with "can be followed".
+
 **Non-goals:** the premium books, new subjects or chapters, renaming chapter files.
 **Risk:** a new fact added for context may be wrong; R1 checks each one against its source. **Rollback:** revert the pull request; each rule file names its own revert.
 
@@ -118,10 +120,10 @@ flowchart LR
 
 - [x] Step 1: fresh readers without notes read all chapters
 - [x] Step 2: reviewers check every new fact against its source
-- [ ] Step 3: fix and read the changed chapters again
+- [x] Step 3: fix and read the changed chapters again
 
 ## Task V1: Build, browser measurement, pull request
 
-- [ ] Step 1: full build on the internal disk, targeted tests, typecheck
-- [ ] Step 2: measure every book page in a browser and look at screenshots
+- [x] Step 1: full build on the internal disk, targeted tests, typecheck
+- [x] Step 2: measure every book page in a browser and look at screenshots
 - [ ] Step 3: pull request, then merge and deploy as approved
