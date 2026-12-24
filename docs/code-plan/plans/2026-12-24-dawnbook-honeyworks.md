@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-12-24-dawnbook-honeyworks
-status: InProgress
+status: Complete
 version: 1
 runner_contract: true
 session: "dawnbook-honeyworks"
@@ -193,7 +193,7 @@ tasks:
 
 # Plan: Dawnbook book Tes, Tes, Satu Dua, Aku Suka Kamu by Iwan Kurniawan
 
-Status: InProgress
+Status: Complete
 Session: dawnbook-honeyworks
 Branch: 2026-12-24-dawnbook-honeyworks/dawnbook-honeyworks
 Worktree: /mnt/belajarcarabelajar/wt/dawnbook-wt/dawnbook-honeyworks
@@ -437,3 +437,9 @@ Debt sweep, learning ledger, memory, closeout question.
 ## Follow-up Backlog
 
 - Deploy, D1 seed, Telegram announcement and Search Console run after the merge, only when the owner asks.
+
+## Closeout status
+
+- 2026-12-24: the owner answered Mark Complete at the `Close plan` gate, with pull request #347 open and not merged.
+- Readiness: open step boxes 0, open NOW follow-ups 0. T0 is proven by its `skip_if`; the other 14 tasks are asserted from the evidence in their step lines, because their `skip_if` is `false`.
+- Merge, deploy, D1 seed, Telegram announcement and Search Console wait for the owner's own request.
