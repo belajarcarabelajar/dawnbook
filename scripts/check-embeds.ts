@@ -10,7 +10,7 @@ import path from "node:path";
 import { contentGateExemptSlugs } from "../functions/lib/premium";
 
 /** Phrases that speak about one particular video; "video" alone is too wide (clips in general, lesson recordings). */
-const DISCUSSED = /\b(?:video\*? (?:musik|lagu|klip)(?:nya)?|videoklip(?:nya)?|music video|klip musik(?:nya)?|(?:di )?bawah video|deskripsi video|video resminya|(?-i:MV))\b/i;
+const DISCUSSED = /\b(?:video\*? (?:musik|lagu|klip)(?:nya)?|videoklip(?:nya)?|music video|klip musik(?:nya)?|(?:di )?bawah video|(?:deskripsi|keterangan) video(?:nya| (?:itu|ini|tersebut))|video resminya|(?-i:MV))\b/i;
 const MATH = /\$\$[\s\S]*?\$\$|\$[^$\n]+\$/g; // MV in the equation of exchange is not a music video
 const WAIVER = /<!--\s*tanpa-video:\s*[^\s-][^>]*-->/;
 const FIGURE = /<figure class="dawnbook-video">([\s\S]*?)<\/figure>/g;
