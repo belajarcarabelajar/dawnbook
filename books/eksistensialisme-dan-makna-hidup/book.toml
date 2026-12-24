@@ -8,6 +8,7 @@ description = "Eksplorasi pemikiran filsafat eksistensialisme mengenai kebebasan
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Filsafat"
+synopsis = "Pernah terbangun tengah malam dan bertanya untuk apa semua rutinitas ini? Eksistensialisme adalah aliran filsafat yang berangkat dari kegelisahan seperti itu. Menurut para pemikirnya, manusia lahir tanpa buku petunjuk, lalu membentuk dirinya lewat pilihan. Kamu akan bertemu Sisyphus yang terus mendorong batu ke puncak gunung, pelayan kafe yang terlalu larut dalam perannya, dan Viktor Frankl yang mencari makna di kamp konsentrasi Nazi. Sesudahnya, kamu punya cara untuk memahami rasa cemas, memilih dengan lebih jujur, dan mencari arti dalam keseharian."
 
 [output.html.print]
 enable = false

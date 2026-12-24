@@ -8,6 +8,7 @@ description = "Buku komprehensif tentang struktur pasar, persaingan sempurna, mo
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Ekonomi"
+synopsis = "Di pasar tradisional kamu bisa pindah ke pedagang sebelah kalau harga cabai terlalu mahal, tetapi untuk naik kereta antarkota pilihanmu hanya satu perusahaan. Jumlah penjual, kemiripan barang, dan sulitnya pemain baru masuk membentuk apa yang disebut struktur pasar. Penjelasannya bergerak dari pasar dengan banyak penjual, monopoli dengan satu penjual, puluhan merek sabun yang berebut pembeli, sampai operator seluler yang saling menyusul promo. Lalu ada peran pemerintah sebagai wasit dan cara kerja aplikasi seperti Gojek dan Grab. Kamu jadi punya bekal untuk memahami kenapa suatu barang murah atau mahal."
 
 [output.html.print]
 enable = false

@@ -8,6 +8,7 @@ description = "Panduan praktis navigasi Quarter-Life Crisis untuk usia 20-an dal
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Kuliah sudah selesai dan pekerjaan sudah ada, tetapi tengah malam kamu masih menatap langit-langit kamar sambil bertanya apakah ini hidup yang kamu mau. Kebingungan di usia 20-an sampai awal 30-an itu disebut quarter-life crisis, atau krisis seperempat abad. Kamu akan melihat dari mana datangnya, mulai dari harapan keluarga dan gaji yang cepat habis sampai unggahan teman yang membuatmu merasa tertinggal. Ada juga latihan napas, cara berkata tidak, dan tanda kapan sebaiknya mencari bantuan profesional. Setelah membacanya, kamu lebih mudah menjelaskan rasa bingung itu dan memilih langkah kecil berikutnya."
 
 [output.html.print]
 enable = false

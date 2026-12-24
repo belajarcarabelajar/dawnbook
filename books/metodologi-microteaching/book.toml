@@ -8,6 +8,7 @@ description = "Panduan praktis metodologi microteaching untuk calon pendidik dal
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Pendidikan"
+synopsis = "Calon pilot berlatih di simulator sebelum membawa penumpang, dan calon guru punya latihan serupa yang bernama microteaching. Kamu mengajar 5 sampai 10 orang, biasanya teman sendiri, selama 10 sampai 15 menit, dengan fokus pada satu atau dua keterampilan saja. Kamu mengikuti langkahnya satu per satu, mulai dari menyusun rencana ringkas, membuka pelajaran, dan mengajukan pertanyaan, hingga menonton rekaman videomu dan menerima masukan teman. Setelah itu kamu mengajar ulang dengan perbaikan. Dari latihan kecil ini, kamu bisa melihat apa yang perlu dibenahi sebelum berdiri di kelas sungguhan."
 
 [output.html.print]
 enable = false

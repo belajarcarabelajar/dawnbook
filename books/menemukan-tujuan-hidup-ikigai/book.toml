@@ -8,6 +8,7 @@ description = "Panduan praktis memahami filosofi Ikigai Jepang untuk menemukan p
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Banyak orang tetap merasa hampa walau target yang mereka kejar sudah tercapai. Di Jepang ada kata ikigai untuk menyebut hal yang membuat hidup terasa layak dijalani. Kamu akan mencarinya lewat empat pertanyaan tentang apa yang kamu cintai, apa yang kamu kuasai, apa yang dibutuhkan dunia, dan apa yang bisa memberi penghasilan. Ada latihan mengingat kegemaran masa kecil, bertanya kepada teman, dan kisah pembuat sushi Jiro Ono. Hasilnya adalah peta pribadi dan langkah kecil pertama, yang boleh kamu ubah ketika minat dan keadaanmu bergeser."
 
 [output.html.print]
 enable = false

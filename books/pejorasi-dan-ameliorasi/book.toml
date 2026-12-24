@@ -8,6 +8,7 @@ description = "Kajian komprehensif dinamika pergeseran makna pejorasi dan amelio
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Sastra"
+synopsis = "Kata oknum punya arti dasar yang netral, tetapi sekarang sering terdengar buruk. Penurunan nilai rasa seperti ini disebut pejorasi. Kebalikannya adalah ameliorasi, saat sebuah kata menjadi lebih terhormat daripada dulu, seperti yang terjadi pada kata wanita. Kamu akan menelusuri perjalanan kata-kata semacam itu dari masa ke masa, lalu melihat apa yang mendorongnya, mulai dari ukuran sopan santun yang berubah, kesan yang menempel pada sebuah kata, sampai istilah yang sengaja dipilih penguasa untuk mengarahkan pendapat orang. Setelah membacanya, kamu bisa lebih peka saat memilih sebutan untuk orang lain."
 
 [output.html.print]
 enable = false

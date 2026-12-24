@@ -88,7 +88,7 @@ No type may cover more than 25% of the books.
 
 ### The cover block on a book's main page (added 2026-12-23)
 
-The owner chose this layout from mockups (`docs/code-plan/artifacts/2026-12-23-dawnbook-cover-seo/`). The earlier versions had three short lines beside a tall cover, and the owner found them unbalanced. So the text column is filled with real book data and its table ends level with the cover.
+The owner chose this layout from mockups (`docs/code-plan/artifacts/2026-12-23-dawnbook-cover-seo/`). The earlier versions had three short lines beside a tall cover, and the owner found them unbalanced. So the text column is filled. Since 2026-12-24 the synopsis fills it down to the foot of the cover (see "Synopsis" below) and the data table runs over the full width under both.
 
 - **Where:** only `/books/<slug>/`. The chapter 1 file, premium books, `404.html`, `toc.html` and `print.html` have no block.
 - **Order in the build:** after `inject-gating`, which takes the meta description from the first paragraphs of the page. Moving the block earlier would change the descriptions.
@@ -106,8 +106,17 @@ The owner chose this layout from mockups (`docs/code-plan/artifacts/2026-12-23-d
 
   A cell without data is left out, and Bahasa goes with it when the pairs would become uneven.
 - **Start and resume button (owner, 2026-12-23):** the main page never opens a chapter by itself. The strip under the cover starts as "Mulai baca" (chapter 1). For a signed-in reader with saved progress, `showReadingPlace` in `books/shared-script.js` turns it into "Lanjut baca": the last chapter read, or the next one when that chapter is finished. It also shows how many chapters are finished and marks them in the list. The main page holds the text of chapter 1, so scrolling to its end counts as finishing chapter 1 and never moves the saved place. Premium books have no cover block and still open the last chapter read. Test: `tests/books/shared-script-book-page.test.ts`.
-- **CSS:** `.dawnbook-buku-*` in `books/shared-header.css`. The layout follows the width of the text column through container queries: side by side from 740 px, stacked below that, and label over value in the table up to 479 px. The block keeps the 1 cm gap of `GEMINI.md` section 4.
+- **CSS:** `.dawnbook-buku-*` in `books/shared-header.css`. The layout follows the width of the text column through container queries: side by side from 740 px with the data table below in four columns of two rows, stacked below that, and label over value in the table up to 479 px. The block keeps the 1 cm gap of `GEMINI.md` section 4.
 - **Check:** `scripts/check-indexing-output.ts` fails the build when a book with a cover has no block on its main page, or when the homepage share image is missing.
+
+### Synopsis, the text beside the cover (owner, 2026-12-24)
+
+- **What went wrong:** the block showed the search engine `description` (100 to 160 characters), so 43 to 123 px beside every cover stayed empty (measured at 1440 px on 64 books). The owner called it far too short and asked for a rule and a guard, so that it never happens again.
+- **What it is:** `synopsis = "..."` in `book.toml` under `[preprocessor.dawnbook]`, before `[output.html.print]`. One paragraph a visitor who knows nothing about the subject understands: a concrete sentence about the subject itself with its term explained, then what the book walks through with two to four concrete things from the chapters, then what the reader can understand or do afterwards. Everything in it is in the book. "kamu", no colon, emoji, em dash, link, Markdown, double quote or contrast framing.
+- **Length:** it ends within 18 px of the foot of the cover at the desktop width. That is 10 to 12 lines of about 50 characters, depending on the height of the title and subtitle, so roughly 480 to 620 characters. `description` keeps its own job and length (GEMINI.md section 8).
+- **Gate:** `scripts/check-synopsis.ts` (in the build; alone `HEAVY_LOCAL=check bun run check:synopsis [--book <slug>]`) counts the lines with the fonts of the site (`scripts/builder/synopsis-fit.ts`) and says how many are missing or too many. Its title heights matched Chromium within 1.5 px on all 64 books on 2026-12-24. The numbers in that file mirror `.dawnbook-buku` in `books/shared-header.css`: change both together and measure again in a browser.
+- **Look at it:** after writing a synopsis or changing the block, build the book and look at a screenshot at 1440 px and at phone width.
+- **Revert:** remove `synopsis` from the book.toml files, `dawnbook-buku-lengkap` from `book-info.ts` and `shared-header.css`, and the gate with its call in `scripts/build.ts`; the block then shows `description` again.
 
 ### Dispatch paragraph
 

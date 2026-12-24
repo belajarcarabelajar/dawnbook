@@ -8,6 +8,7 @@ description = "Panduan praktis filosofi Stoikisme untuk melatih ketenangan batin
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Filsafat"
+synopsis = "Zeno adalah pedagang yang kehilangan hartanya ketika kapalnya karam, lalu belajar filsafat dan mengajar di sebuah teras umum di Athena. Dari sana lahir Stoikisme, filsafat yang melatih orang memilah hal yang bisa ia kendalikan dan hal yang tidak. Pikiran dan tindakanmu termasuk yang pertama, sedangkan jalan macet dan pendapat orang termasuk yang kedua. Kamu akan mengenal latihan membayangkan rintangan sebelum terjadi, kebiasaan mengingat bahwa hidup terbatas, dan kisah seorang penasihat kaisar, seorang mantan budak, dan seorang kaisar. Bekal ini membantumu menanggapi kejadian sehari-hari lebih tenang."
 
 [output.html.print]
 enable = false

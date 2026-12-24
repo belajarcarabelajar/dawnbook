@@ -8,6 +8,7 @@ description = "Pelajari 4 fungsi utama manajemen POAC (Planning, Organizing, Act
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Manajemen"
+synopsis = "Budi membuka kedai kopi dengan target 50 cangkir sehari. Ia harus membuat rencana, membagi tugas barista dan kasir, menyemangati mereka, lalu mencari tahu mengapa yang terjual baru 30 cangkir. Empat pekerjaan itu dikenal sebagai POAC, dari planning, organizing, actuating, dan controlling, yaitu merencanakan, mengatur, menggerakkan, dan mengawasi. Kamu akan melihat masing-masing dari dekat, termasuk cara membagi wewenang dan gaya memimpin, lalu contohnya di Apple, Gojek, dan sebuah toko roti. Dari sana, kamu punya urutan kerja yang bisa dicoba untuk tugas kuliah, organisasi mahasiswa, atau usahamu sendiri."
 
 [output.html.print]
 enable = false

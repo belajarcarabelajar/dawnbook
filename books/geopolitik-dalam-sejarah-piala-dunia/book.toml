@@ -8,6 +8,7 @@ description = "Analisis kritis hubungan antara geopolitik, pengaruh kekuasaan, d
 [preprocessor.dawnbook]
 optional = true
 subject_label = "HI"
+synopsis = "Piala Dunia adalah turnamen sepak bola antarnegara, dan sejak 1930 banyak negara ikut memakainya untuk mencari pengaruh. Kamu akan mengikuti kisahnya dari Italia di bawah Mussolini, negara-negara Afrika yang menolak datang pada 1966, sampai pemain Chile yang menendang bola ke gawang kosong karena Uni Soviet tidak mau bertanding. Lalu ada Rusia dan Qatar, dua tuan rumah yang memoles citranya lewat sepak bola. Saat menonton turnamen berikutnya, kamu bisa ikut membaca kepentingan politik di sekitarnya."
 
 [output.html.print]
 enable = false

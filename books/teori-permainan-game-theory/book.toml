@@ -8,6 +8,7 @@ description = "Buku komprehensif tentang Teori Permainan (Game Theory), Ekuilibr
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Ekonomi"
+synopsis = "Dua toko yang berdampingan sama-sama tergoda memotong harga, lalu keduanya malah mendapat untung lebih kecil. Teori permainan mempelajari keadaan seperti ini, ketika hasil pilihanmu ikut ditentukan oleh pilihan orang lain. Lewat batu gunting kertas, kisah dua tahanan yang diinterogasi terpisah, dan lelang, kamu akan belajar memetakan siapa yang terlibat, apa pilihannya, dan apa yang didapat masing-masing. Dengan bekal itu, kamu bisa memperkirakan langkah pihak lain sebelum menentukan langkahmu sendiri."
 
 [output.html.print]
 enable = false

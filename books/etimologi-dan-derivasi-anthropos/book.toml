@@ -8,6 +8,7 @@ description = "Menelusuri kata Yunani anthrōpos dan turunannya, dari antropolog
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Antropologi"
+synopsis = "Antropologi, filantropi, dan likantropi terdengar jauh berbeda, padahal ketiganya menyimpan satu kata Yunani yang sama, anthropos, yang berarti manusia. Etimologi adalah ilmu yang melacak asal kata, dan di sini akar itu diikuti ke sebelas turunannya. Jalannya melewati Prometheus yang ditegur karena mencintai manusia, wajah yang seolah tampak di depan mobil, sampai raja yang berubah menjadi serigala. Nanti, saat bertemu istilah asing yang memuat akar ini, kamu punya pegangan untuk menebak artinya."
 
 [output.html.print]
 enable = false

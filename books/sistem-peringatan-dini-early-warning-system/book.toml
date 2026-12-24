@@ -8,6 +8,7 @@ description = "Panduan komprehensif Sistem Peringatan Dini untuk mitigasi bencan
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Keselamatan"
+synopsis = "Setelah gempa besar di laut, warga di sebagian pantai bisa hanya punya belasan menit, bahkan kurang, sebelum tsunami tiba. Sistem peringatan dini adalah rangkaian kerja untuk memanfaatkan waktu sesempit itu, dari alat pemantau dan petugas yang membaca datanya sampai warga yang tahu harus lari ke mana. Kamu akan mengikuti jalannya peringatan, dari sensor di laut dan gunung api ke sirene, pengeras masjid, dan rute evakuasi. Sesudahnya, kamu bisa memahami pesan resmi dan menyiapkan rencana evakuasi sederhana di rumah."
 
 [output.html.print]
 enable = false

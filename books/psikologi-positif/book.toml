@@ -8,6 +8,7 @@ description = "Pelajari prinsip psikologi positif, kebahagiaan otentik, karakter
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Taman tidak langsung indah setelah gulmanya dicabut, karena bunganya masih perlu ditanam dan disiram. Pikiran manusia juga begitu. Psikologi positif adalah cabang ilmu yang mempelajari apa yang membuat hidup seseorang berkembang, sambil tetap memberi tempat bagi rasa sedih dan marah. Kamu akan berkenalan dengan lima unsur kesejahteraan, dengan flow atau rasa larut dalam kegiatan sampai lupa waktu, dan dengan cara kita menjelaskan kegagalan kepada diri sendiri. Setelah itu, kamu bisa mulai mengenali kekuatan karaktermu dan mencoba latihan kecil di rumah atau tempat kerja, misalnya menulis jurnal syukur."
 
 [output.html.print]
 enable = false

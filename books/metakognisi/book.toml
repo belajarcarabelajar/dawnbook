@@ -8,6 +8,7 @@ description = "Buku metakognisi & teknik belajar efektif: pahami cara kerja kesa
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Saat membaca teks yang rumit, kadang kamu berhenti sebentar dan sadar bahwa bagian itu belum kamu pahami. Kesadaran seperti itu adalah contoh metakognisi, yaitu kemampuan mengamati dan mengatur cara berpikirmu sendiri ketika belajar. Kamu akan mengikuti satu putaran belajar, dari menyusun rencana, memeriksa pemahaman, sampai menilai hasilnya. Ada cara menulis jurnal belajar, contoh untuk matematika dan pemrograman, serta saran saat motivasi turun. Sesudahnya, kamu bisa lebih cepat menemukan bagian yang masih kabur dan mencoba cara belajar lain."
 
 [output.html.print]
 enable = false

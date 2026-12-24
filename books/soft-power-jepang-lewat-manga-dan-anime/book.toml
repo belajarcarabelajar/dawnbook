@@ -8,6 +8,7 @@ description = "Telusuri cara Jepang membawa budayanya ke dunia lewat manga dan a
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Anime"
+synopsis = "Jepang pernah ditakuti negara tetangganya, lalu beberapa puluh tahun kemudian disukai banyak orang karena komik dan kartunya. Kemampuan memikat tanpa memaksa seperti itu disebut soft power. Ceritanya bergerak dari bocah robot di televisi tahun 1963, penggemar yang menerjemahkan anime sendiri, dan dana pemerintah yang terus merugi, sampai Doraemon setiap Minggu pagi di Indonesia. Ada juga kisah para animator yang upahnya kecil. Sesudah membaca, kamu bisa melihat siapa saja yang bekerja, membayar, dan mendapat untung di balik tontonan masa kecilmu."
 
 [output.html.print]
 enable = false

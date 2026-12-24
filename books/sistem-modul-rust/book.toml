@@ -8,6 +8,7 @@ description = "Panduan teknis memahami sistem modul, paket (crates), visibilitas
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Informatika"
+synopsis = "Program kecil dalam bahasa pemrograman Rust masih nyaman ditulis di satu file, tetapi program besar yang ditumpuk di sana akan sulit ditelusuri, seperti perpustakaan tanpa rak. Untuk itu Rust menyediakan modul, yaitu wadah yang mengelompokkan bagian kode yang saling berkaitan. Kamu akan mulai dari membuat modul, memilih bagian mana yang boleh dipakai dari luar, memindahkan isinya ke file dan folder terpisah, sampai menulis alamat kode dengan lebih singkat. Contohnya memakai restoran dan toko online. Dari situ kamu bisa menata proyekmu supaya kodenya lebih mudah dicari, dibaca, dan dikerjakan bersama tim."
 
 [output.html.print]
 enable = false

@@ -8,6 +8,7 @@ description = "Panduan melatih kecerdasan interpersonal, kemampuan empati, komun
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Komunikasi"
+synopsis = "Andi, seorang programmer, sering kesal karena tim produk meminta fitur yang menurutnya tidak masuk akal. Rekannya mulai menghargainya setelah ia bertanya tujuan fitur itu dan menjelaskan kendalanya. Kemampuan membaca perasaan dan maksud orang lain, lalu menanggapinya dengan tepat, disebut kecerdasan interpersonal. Di sini kamu belajar mendengarkan tanpa sibuk menyiapkan jawaban, memberi masukan yang membantu, memandu rapat, dan meyakinkan orang walaupun kamu bukan manajer. Kemampuan ini bisa dilatih, dan kamu punya beberapa cara untuk dicoba dalam obrolan kerja berikutnya."
 
 [output.html.print]
 enable = false

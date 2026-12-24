@@ -8,6 +8,7 @@ description = "Buku komprehensif tentang Analisis Wacana Kritis (AWK) dalam krim
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Kriminologi"
+synopsis = "Satu unjuk rasa bisa ditulis sebagai ulah massa anarkis atau perlawanan rakyat, dan kesan pembacanya akan berbeda. Analisis wacana kritis adalah cara membaca teks dan ucapan untuk melihat kekuasaan di balik pilihan katanya. Di sini cara itu dipakai dalam kriminologi, ilmu tentang kejahatan. Kamu akan masuk ke ruang sidang, membaca bahasa undang-undang, lalu melihat bagaimana berita menumbuhkan rasa takut. Setelahnya, kamu bisa lebih teliti menangkap kata yang membuat orang tampak bersalah."
 
 [output.html.print]
 enable = false

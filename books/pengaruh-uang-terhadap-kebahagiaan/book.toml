@@ -8,6 +8,7 @@ description = "Membedah bukti ilmiah hubungan uang dan kebahagiaan: plateau pend
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Ada orang yang gajinya naik, lalu batas cukupnya ikut naik, sehingga ia terus merasa kurang sedikit lagi. Para peneliti sudah menguji apakah uang memang membuat orang lebih bahagia, dan jawabannya berliku. Kamu akan bertemu pemenang lotere yang rasa senangnya cepat memudar, petani tebu di India yang lebih sulit berpikir jernih saat uangnya menipis, dan perdebatan soal gaji 75 ribu dolar setahun. Lalu ada pengalaman yang senangnya lebih awet daripada barang, juga rasa senang saat memberi kepada orang lain. Dari situ kamu bisa menimbang sendiri tempat uang dalam hidupmu."
 
 [output.html.print]
 enable = false

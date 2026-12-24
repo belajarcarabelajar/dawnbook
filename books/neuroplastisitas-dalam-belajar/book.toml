@@ -8,6 +8,7 @@ description = "Eksplorasi kemampuan otak mengubah struktur saraf (neuroplastisit
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Belajar hal baru mirip membuka jalan setapak di hutan. Awalnya susah dilewati, lalu makin lebar setiap kali kamu kembali, dan tertutup semak lagi kalau lama ditinggalkan. Otak bekerja dengan cara serupa, dan kemampuannya untuk terus berubah disebut neuroplastisitas. Kamu akan berkenalan dengan sel saraf dan sambungannya, melihat perubahan pada otak sopir taksi, lalu memahami kenapa fokus, tidur, dan olahraga ikut berpengaruh. Ada cara yang bisa langsung dicoba, misalnya mengingat tanpa melihat catatan dan mengulang dengan jeda. Kamu juga belajar menghadapi masa ketika latihan terasa jalan di tempat dan kemajuannya belum kelihatan."
 
 [output.html.print]
 enable = false

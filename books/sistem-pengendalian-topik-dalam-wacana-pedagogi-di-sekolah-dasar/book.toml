@@ -8,6 +8,7 @@ description = "Analisis wacana pedagogi dan sistem pengendalian topik dalam inte
 [preprocessor.dawnbook]
 optional = true
 subject_label = "PGSD"
+synopsis = "Di kelas SD, guru bertanya, murid menjawab, lalu guru berkata nah dan pelajaran pindah ke hal lain. Percakapan seperti itu disebut wacana pedagogi, yaitu cara guru dan murid memakai bahasa saat belajar. Buku ini membahas penelitian di tiga SD di Bogor Timur, tempat guru hampir selalu memegang arah pembicaraan. Kamu akan melihat caranya lewat pertanyaan, kata sapaan, dan jawaban murid yang dibiarkan lewat. Setelahnya, kamu lebih peka saat mengamati kelas dan punya ide untuk memberi murid ruang bicara."
 
 [output.html.print]
 enable = false

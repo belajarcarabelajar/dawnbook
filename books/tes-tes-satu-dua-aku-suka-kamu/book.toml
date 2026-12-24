@@ -8,6 +8,7 @@ description = "Kisah HoneyWorks dan Confession Executive Committee, dari satu la
 [preprocessor.dawnbook]
 optional = true
 subject_label = "J-Pop"
+synopsis = "HoneyWorks adalah kelompok musik Jepang yang digerakkan oleh dua komponis, Gom dan shito, bersama ilustrator Yamako. Pada 2011 mereka mengunggah lagu tentang dua murid SMA yang saling suka tetapi tidak berani bilang. Penonton terus meminta kelanjutan, dan dari lagu ke lagu tumbuhlah satu sekolah penuh remaja yang sama-sama susah mengaku. Kisah mereka lalu pindah ke novel, bioskop, anime, panggung idol, sampai ramai di TikTok. Buku ini mengajakmu menonton videonya satu per satu sambil berkenalan dengan orang-orang di baliknya. Kamu tidak perlu tahu apa-apa lebih dulu."
 
 [output.html.print]
 enable = false

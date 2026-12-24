@@ -8,6 +8,7 @@ description = "Pelajari konsep State of Flow dari Mihaly Csikszentmihalyi untuk 
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Satu jam bisa terasa seperti lima menit ketika kamu asyik melukis, menulis kode, atau memasak resep baru. Psikolog menyebut keadaan itu flow, yaitu saat perhatianmu terpusat pada satu kegiatan sampai gangguan di sekitar seolah hilang. Kisahnya dimulai dari penelitian tentang pelukis yang lupa makan, lalu masuk ke apa yang terjadi di otak, kenapa tugas yang terlalu mudah membuat bosan, dan bagaimana notifikasi ponsel memecah perhatian. Setelah itu kamu bisa mencoba menata tempat kerja dan memilih tugas yang pas dengan kemampuanmu, sambil tetap ingat bahwa mengejar flow terus-menerus juga ada risikonya."
 
 [output.html.print]
 enable = false

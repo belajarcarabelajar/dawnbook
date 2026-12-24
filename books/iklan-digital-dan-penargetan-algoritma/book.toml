@@ -8,6 +8,7 @@ description = "Panduan mendalam tentang ekosistem iklan digital, teknologi pelac
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Periklanan"
+synopsis = "Kamu melihat sepasang sepatu di toko online, lalu iklan sepatu yang sama muncul di Instagram. Di baliknya ada algoritma, yaitu program yang menebak minatmu dari data yang kamu tinggalkan di internet. Bab-babnya bergerak dari zaman iklan yang berteriak ke semua orang, ke cookies yang mencatat kunjunganmu, lalu ke lelang ruang iklan yang selesai sebelum kamu sempat berkedip. Ada juga aturan hukum soal data pribadi. Sesudahnya, kamu lebih paham kenapa sebuah iklan sampai ke layarmu dan apa hakmu atas datamu."
 
 [output.html.print]
 enable = false

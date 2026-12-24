@@ -17,6 +17,40 @@ Moved verbatim from `GEMINI.md` on 2026-11-15, when the always-loaded instructio
 - **Measured scan (2026-12-04):** 16 books failed the new caps and are grandfathered. The 6 link-heavy ones: etimologi-dan-derivasi-anthropos 104 links, saat-dia-suka-tapi-kamu-tidak 60, simbolisme-alam-dalam-sastra 34, soft-power-jepang-lewat-manga-dan-anime 29, memahami-algoritma-x-untuk-pembaca 29, pelajaran-hidup-dari-harvest-moon-back-to-nature 26.
 - **Grandfather set:** lives in `scripts/check-voice.ts` and may only shrink; a test fails when a grandfathered book already passes, so a fixed book must leave the list.
 
+## Context before detail (owner, 2026-12-24)
+
+- **What went wrong:** the book "Tes, Tes, Satu Dua, Aku Suka Kamu" (PR #347) went live with every fact checked and every gate green, and the owner could not follow it. Chapter 1 had a section on a question below a video without saying which video or showing it, and a section named after a hotpot dinner nobody had heard of. His words: the research was there, but the context was lost in the writing, as if the author were enjoying himself alone while the reader did not understand what was meant. Four readers without the notes confirmed it in all 12 chapters: about ten places per chapter where a person, song, scene or number came out of nowhere.
+- **Cause:** the writers and the reviewers all had the research notes, so each of them silently filled the gaps. Nobody read the book the way a reader does.
+- **Rule, inside a chapter:**
+  1. The first two paragraphs say what the chapter is about, what kind of thing it is (a song with an animated video, a film, a game, a study) and why it comes now.
+  2. Story first: who, what they want, what gets in the way, what happens, how it ends. Background, dates, sales and rankings come after, and only with a sentence that says what they mean for the story.
+  3. Nobody and nothing appears as if already known. A name returning after a chapter away gets half a sentence of reminder. "Itu", "tadi" and "-nya" point to something the reader has read.
+  4. Every foreign title and term is translated or explained where it first appears.
+  5. A question raised is answered. A part of a story that no source tells is left out, never hinted at.
+  6. A reflection is short and follows the scene it is about.
+  7. A heading names the person, thing or event. Rejected examples: "Dari Satu Panci Hotpot ke Tiga Orang", "Pertanyaan di Bawah Video".
+- **Show the work you discuss.** When a chapter discusses a video, embed it from the official channel where it is told, with a paragraph before it that says what the reader is about to watch and a caption that says what to look for. The text still makes sense without pressing play. An image or diagram follows the same rule when the point depends on seeing it. Form, without blank lines inside:
+  ```html
+  <figure class="dawnbook-video">
+  <div class="embed-responsive">
+  <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" title="Video musik JUDUL dari KANAL" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+  </div>
+  <figcaption>JUDUL ("arti judul"), kanal resmi KANAL. Satu kalimat tentang apa yang perlu dilihat.</figcaption>
+  </figure>
+  ```
+  Check that the video exists, may be embedded and plays in Indonesia. List it in Referensi like any other source.
+- **Gate:** `scripts/check-embeds.ts` (in the build; alone `HEAVY_LOCAL=check bun run check:embeds`) fails a chapter that speaks about a music video, a video description or something below a video without showing one, and an embed without a title, a caption, lazy loading, a paragraph before it or text after it. A video that cannot be shown keeps `<!-- tanpa-video: <reason> -->`. No script can judge whether prose is understandable, so the next step is not optional.
+- **Cold read (required before the pull request of a new or rewritten book):** give the finished chapters, in order, to readers who get no notes, plan, sources or explanation (3 chapters per reader), with this prompt:
+  ```text
+  Read these chapters of a Dawnbook in order, as someone who has never heard of the subject. Open nothing else: no notes, plans, reports or web. For each chapter list, most harmful first, with the exact quote and line: (a) a person, work, event, term or picture referred to as if I knew it; (b) a heading I cannot understand from the table of contents; (c) a fact or number whose meaning is not told; (d) reflection about a scene I have not been shown; (e) an opening that does not tell me what the chapter is about; (f) a jump or an unanswered question; (g) a place where I want to see or hear the thing and cannot. For each item say what must be told. Then retell the chapter in three sentences. End with "can be followed" or "cannot be followed" per chapter.
+  ```
+  Fix every item that breaks understanding, then let a fresh reader read the changed chapters. A retelling that misses the point of the chapter counts as a failure even when no item was listed.
+- **Dispatch addition:** every authoring or rewriting dispatch also carries this paragraph:
+  ```text
+  Context (Dawnbook GEMINI.md section 29, items 11 and 12). The reader has never heard of this subject and sees none of your sources. Open by saying plainly what the chapter is about. Tell the story before the facts: who, what they want, what happens, how it ends. Introduce every person, work, place and term before you refer to it, translate foreign titles, answer every question you raise, and keep a number only when you say what it means here. Headings must make sense to someone who reads only the table of contents. Embed the official video when you discuss one, introduced before and explained after. Before returning, reread each chapter as that stranger and ask at every name, "itu" and "-nya" whether they know what it points to.
+  ```
+- **Revert:** items 11 and 12 of `GEMINI.md` section 29, this section, `scripts/check-embeds.ts` with its test and its call in `scripts/build.ts`.
+
 ## Moved from section 29 on 2026-12-18 (rule items, guards and the dispatch contract paragraph)
 
 Moved verbatim from `GEMINI.md` when it was cut to a summary per section; "this section" and "this file" mean that `GEMINI.md` section.

@@ -8,6 +8,7 @@ description = "Strategi praktis menerapkan digital minimalisme untuk mengurangi 
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Komunikasi"
+synopsis = "Niatnya membuka Instagram lima menit, tahu-tahu satu jam sudah lewat. Banyak aplikasi memang dirancang untuk menahan perhatianmu selama mungkin. Digital minimalisme berarti memilih sedikit teknologi yang benar-benar mendukung hal yang penting bagimu. Kamu akan mengenali dulu apa yang kamu anggap bernilai, berpuasa 30 hari dari aplikasi yang bisa ditinggal, lalu menyaring mana yang layak kembali. Ada juga cara meredam notifikasi, menikmati waktu sendirian, dan mengisi waktu luang tanpa layar. Setelahnya, kamu bisa memakai ponsel dengan sengaja dan tahu apa yang perlu dilakukan saat kebiasaan lama muncul lagi."
 
 [output.html.print]
 enable = false

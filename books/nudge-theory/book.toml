@@ -8,6 +8,7 @@ description = "Pelajari Nudge Theory dan sains perilaku untuk merancang pilihan 
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Di sebuah kantin sekolah, buah ditaruh sejajar dengan mata dan keripik dipindah ke rak paling bawah. Semua tetap dijual, tetapi siswa lebih mungkin mengambil buah. Dorongan halus seperti ini disebut nudge. Dari contoh itu kamu diajak memahami cara otak mengambil keputusan, kenapa pengaturan bawaan ponsel jarang diubah, dan kenapa 24 jenis selai bisa membuat orang batal membeli. Ada juga sisi gelapnya, yaitu rancangan yang sengaja mempersulit orang. Setelah itu, kamu bisa lebih peka saat pilihanmu diarahkan dan mulai merancang dorongan yang membantu."
 
 [output.html.print]
 enable = false

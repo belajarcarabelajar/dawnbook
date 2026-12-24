@@ -8,6 +8,7 @@ description = "Buku panduan lengkap memahami elastisitas harga permintaan dan pe
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Ekonomi"
+synopsis = "Waktu harga garam naik, orang tetap membelinya, tetapi saat satu merek sereal naik harga, pembelinya mudah pindah ke merek lain. Elastisitas adalah ukuran seberapa besar pembeli dan penjual bereaksi ketika harga berubah. Kamu mulai dari sisi pembeli, belajar menghitung reaksi itu, lalu melihat mengapa minimarket sering memberi promo. Setelah itu giliran penjual, misalnya stadion yang jumlah kursinya tetap walau tiketnya makin mahal. Di akhir, kamu bisa memperkirakan akibat kenaikan harga bagi sebuah usaha dan memahami siapa yang ikut menanggung pajak."
 
 [output.html.print]
 enable = false

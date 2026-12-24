@@ -8,6 +8,7 @@ description = "Memahami 4 teori gaya kelekatan (attachment styles) dan pengaruhn
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Anak kecil berani memanjat perosotan tinggi kalau tahu pengasuhnya siap menolong saat ia jatuh. Ikatan emosional seperti ini disebut kelekatan, dan polanya sering terbawa sampai dewasa. Ada orang yang tenang saat dekat dengan orang lain, ada yang gelisah menunggu balasan pesan, ada yang menjauh begitu hubungan jadi serius, dan ada yang ingin dekat sekaligus takut. Kamu akan melihat asal keempat pola itu dan apa yang terjadi saat pola yang berbeda bertemu, di rumah maupun di kantor. Dari sana, kamu bisa mengenali polamu sendiri dan mulai melatih rasa aman."
 
 [output.html.print]
 enable = false

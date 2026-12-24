@@ -8,6 +8,7 @@ description = "Kajian mendalam teori perkembangan kognitif Jean Piaget dari taha
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Balita yang berkali-kali menjatuhkan sendok dari meja makan sedang mencari tahu cara kerja dunia. Begitulah Jean Piaget, pemikir asal Swiss, melihat anak, sebagai ilmuwan kecil yang membangun pengetahuannya sendiri. Kamu akan mengikuti pertumbuhan cara berpikir itu, dari bayi yang mengenal bola dengan menggenggamnya, anak yang menaiki sapu seolah kuda, sampai remaja yang bisa memikirkan keadilan. Ada juga penerapannya di kelas dan kritik dari peneliti lain. Setelah membacanya, kamu bisa melihat jawaban anak yang keliru sebagai petunjuk cara ia berpikir."
 
 [output.html.print]
 enable = false

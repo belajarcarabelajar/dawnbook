@@ -8,6 +8,7 @@ description = "Panduan menghadapi perasaan yang tidak kamu balas, dari membaca s
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Hubungan"
+synopsis = "Pernah disukai seseorang yang baik, tetapi hatimu tidak bergerak ke arah yang sama? Keadaan ini umum, dan bisa terasa berat bagi kedua pihak. Kamu akan ditemani mulai dari ajakan yang disamarkan sebagai pertanyaan soal jadwal, sikap ramah yang disangka tertarik, sampai kenalan daring yang perlu dipercaya pelan-pelan. Ada contoh kalimat untuk menolak, pembahasan ghosting atau menghilang tanpa kabar, dan cerita dari sisi orang yang tidak dipilih. Harapannya, kamu bisa berkata tidak dengan jelas dan hangat, serta mengenali orang yang sejalan denganmu."
 
 [output.html.print]
 enable = false

@@ -8,6 +8,7 @@ description = "Panduan ilmiah neurobiologi di balik motivasi manusia, sistem rew
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Menggulir media sosial berjam-jam terasa ringan, sedangkan memulai satu halaman laporan terasa berat. Salah satu penjelasannya ada pada dopamin, zat kimia di otak yang mendorong kamu mengejar sesuatu. Kamu akan melihat cara otak menebak imbalan dan kenapa orang terus menonton episode berikutnya walau sudah bosan. Dari sana pembahasan beralih ke hal yang bisa dicoba, seperti jeda dari hiburan instan, tidur yang cukup, dan cahaya pagi. Kamu jadi lebih mengerti kebiasaanmu dan punya langkah kecil untuk memulai tugas berat atau menahan godaan."
 
 [output.html.print]
 enable = false

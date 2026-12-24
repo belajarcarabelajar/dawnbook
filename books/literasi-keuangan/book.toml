@@ -8,6 +8,7 @@ description = "Panduan dasar hingga advanced literasi keuangan: manajemen arus k
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Keuangan"
+synopsis = "Gaji masuk, cicilan dan belanja menyusul, lalu di akhir bulan kamu heran uangnya pergi ke mana. Literasi keuangan adalah kemampuan memahami cara kerja uang dan memakainya dalam keputusan sehari-hari. Langkahnya dimulai dari menyusun anggaran bulanan, lalu membedakan menabung dengan investasi, yaitu menaruh uang pada aset dengan harapan nilainya bertambah. Dari situ kamu belajar menilai utang, memahami asuransi, menghitung kebutuhan pensiun, dan mengenali email palsu yang mengincar datamu. Sesudahnya, kamu bisa menyusun rencana yang sesuai dengan keadaanmu dan lebih hati-hati sebelum meminjam uang."
 
 [output.html.print]
 enable = false

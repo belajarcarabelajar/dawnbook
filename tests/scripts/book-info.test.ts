@@ -17,6 +17,7 @@ const INFO: BookInfo = {
   subtitle: "Belajar dari contoh",
   author: "Iwan Kurniawan",
   description: "Deskripsi buku uji.",
+  synopsis: "",
   subject: "Filsafat",
   chapterCount: 3,
   minutes: 50,
@@ -58,6 +59,13 @@ const rows = (html: string) =>
 describe("renderBookInfo", () => {
   test("writes the agreed markup", () => {
     expect(renderBookInfo(INFO)).toBe(MARKUP);
+  });
+
+  test("shows the synopsis instead of the short description, and marks the block as full", () => {
+    const html = renderBookInfo({ ...INFO, synopsis: "Teks panjang & lengkap." });
+    expect(html).toContain('<div class="dawnbook-buku-atas dawnbook-buku-pendek dawnbook-buku-lengkap">');
+    expect(html).toContain('<p class="dawnbook-buku-deskripsi">Teks panjang &amp; lengkap.</p>');
+    expect(html).not.toContain("Deskripsi buku uji.");
   });
 
   test("escapes every value", () => {
@@ -194,6 +202,7 @@ describe("with book files", () => {
       subtitle: "Belajar dari contoh",
       author: "Iwan Kurniawan",
       description: "Deskripsi buku uji.",
+      synopsis: "",
       subject: "Filsafat",
       chapterCount: 3,
       minutes: 10,

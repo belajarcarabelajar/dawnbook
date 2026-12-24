@@ -8,6 +8,7 @@ description = "Membedah sains kenapa kebiasaan susah diubah: loop otak otomatis,
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Banyak hal kita lakukan setiap hari hampir tanpa berpikir, dari berbelok di jalan pulang sampai meraih ponsel begitu duduk. Itulah kebiasaan, tindakan otomatis yang dipicu tempat atau suasana yang sudah akrab. Kamu akan melihat bagaimana otak menyimpannya, dari mana angka 21 hari berasal, dan kenapa kebiasaan lama bisa muncul lagi. Sesudah itu ada cara praktis, misalnya memindahkan pengisi daya ponsel ke seberang kamar atau menyiapkan kegiatan pengganti. Kamu jadi punya cara untuk mengubah kebiasaan pelan-pelan, tanpa terus menyalahkan diri sendiri."
 
 [output.html.print]
 enable = false

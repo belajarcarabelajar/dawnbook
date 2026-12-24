@@ -8,6 +8,7 @@ description = "Memahami 8 jenis kecerdasan majemuk (Multiple Intelligences) Howa
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Seorang koki memotong bahan dengan tangan terampil, menakar bumbu dengan teliti, dan memimpin asistennya, semuanya dalam satu waktu. Menurut psikolog Howard Gardner, tiap kemampuan itu adalah jenis kecerdasan tersendiri, dan setiap orang punya semuanya dengan campuran berbeda. Kamu akan berkenalan dengan kecerdasan bahasa, logika, ruang, gerak tubuh, musik, sampai kepekaan mengenali alam, lalu melihat cara guru memakainya di kelas. Keberatan para ilmuwan yang menilai buktinya kurang juga dibahas. Kamu jadi bisa mengenali kekuatanmu, melatih sisi yang masih lemah, dan menilai teori ini dengan kepala dingin."
 
 [output.html.print]
 enable = false

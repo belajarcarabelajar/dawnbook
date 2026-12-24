@@ -17,7 +17,7 @@ Toolchain: Bun 1.5.0, mdBook v0.5.4 at `~/.cargo/bin/mdbook`, TypeScript run dir
 | One test file / one test | `HEAVY_LOCAL=tests bun test tests/<path>.test.ts`, add `-t '<name>'` |
 | Whole suite (ask the owner first) | `bun run test:audit` |
 | Content gates, one book | `bun run scripts/check-book-structure.ts <slug>`, `check:covers --book <slug>`, `check:diagrams --book <slug>` |
-| Content gates, all books | `check:structure`, `check:voice`, `check:headings`, `check:covers`, `check:front-covers`, `check:diagrams` |
+| Content gates, all books | `check:structure`, `check:voice`, `check:headings`, `check:covers`, `check:front-covers`, `check:synopsis`, `check:embeds`, `check:diagrams` |
 | Front cover, one book (section 27) | `HEAVY_LOCAL=one-cover bun run check:front-covers --book <slug>`, `bun run covers:preview <slug>` |
 | Diagrams and share cards | `diagrams:render [--book <slug>]` (section 25), `og:preview <slug>` (section 27) |
 | Local Pages + Functions + D1 | `npx wrangler pages dev output` after `npx wrangler d1 migrations apply dawnbook-db --local` |
@@ -126,6 +126,7 @@ Give an authoring subagent a hard size ceiling in the first dispatch (house leng
 
 ## 27. Covers and share cards (detail and dispatch paragraph: `docs/rules/covers.md`)
 - **Front cover (owner, 2026-12-22):** each listed book has `books/<slug>/front-cover.svg` (1000x1500, with title, subtitle, author) and its brief `front-cover.json`. The homepage, the book's main page (with a data table and chapter list, `scripts/builder/book-info.ts`) and the share cards show it. Colour, typeface and drawing follow the book's title and content, never the website's branding, and no two covers look alike. `check:front-covers` runs in the build, so a listed book without a valid front cover cannot deploy. Before a new book ships, the owner sees its subtitle and cover (`bun run covers:preview <slug>`).
+- **Synopsis, no blank space (owner, 2026-12-24):** the text beside the cover on a book's main page is `synopsis` in `book.toml`, a back cover text of about 480 to 620 characters that fills the height of the cover. The 100 to 160 character `description` is only for search engines. `check:synopsis` runs in the build and counts the lines with the site's fonts, so a missing, short or overlong synopsis cannot deploy, and no book is exempt except the unlisted premium ones. After a change to that block, look at a screenshot of the built page at desktop and phone width before calling it done.
 - Each book also has `books/<slug>/cover.svg` (630x630, hand-written, no text) for its chapter share cards. The build renders a 1200x630 share card per page into `output/og/` and points `og:image` at it. `check:covers` is the first build step, so a book without a valid cover cannot deploy.
 - A new book is done only when its cover passes the gate and you have looked at `HEAVY_LOCAL=read-preview bun run og:preview <slug>` (`index.png` and the longest-title chapter card). Write the cover after the chapters and `SUMMARY.md` are final. Every dispatch that creates a book or its cover carries the contract paragraph from `docs/rules/covers.md`.
 
@@ -145,8 +146,10 @@ A book went live with every fact right and every gate green, and the owner found
 8. Write for one reader: "kamu", concrete verbs, varied sentence length; invented scenes follow section 21.
 9. No contrast framing ("bukan X, tetapi Y", a trailing "X, bukan Y", "bukan hanya X, tetapi juga Y") and no colon inside a paragraph to reveal, explain or list (owner, 2026-11-02).
 10. Evidence lives in the prose where the claim is made, never in a `**Kekuatan bukti:**` or `Rujukan:` label (owner, 2026-11-02).
+11. **Context before detail (owner, 2026-12-24).** The reader has seen none of your sources. Say who, what and when in plain words before you refer to it, tell the story of a song, film, game or case before its dates and figures, translate a foreign title at first mention, and keep a fact only when you say what it means here. A heading makes sense to someone who reads only the table of contents. A video the chapter discusses is shown in the chapter at that point (`docs/rules/voice.md`, "Context before detail").
+12. **Cold read before shipping (owner, 2026-12-24).** A reader who has not seen the notes, plan or sources reads every new or rewritten chapter and lists what they could not follow. The book ships only when no serious item is left. Fact checks and green gates do not replace this.
 
-`check:voice` (inside `bun run build`) enforces items 2, 5, 9 and 10 mechanically; the parent audit and reviewers judge the rest. Every authoring or rewriting dispatch carries the contract paragraph from `docs/rules/voice.md`. Verbatim premium books are exempt (section 30).
+`check:voice` (inside `bun run build`) enforces items 2, 5, 9 and 10 mechanically, and `check:embeds` the video part of item 11; the parent audit and reviewers judge the rest. Every authoring or rewriting dispatch carries the contract paragraph from `docs/rules/voice.md`. Verbatim premium books are exempt (section 30).
 
 ## 30. Premium books (detail: `docs/rules/premium-books.md`)
 - A premium book is a slug in `data/premium-books.json` (`products`, `productUrl`). Chapter 1 is free; later chapters are gated by `checkPremiumAccess` in `functions/lib/premium.ts` against `entitlements` and `allowlist` in `bcbacademy-lms` (`LMS_DB`). That database belongs to the bcb repo: Dawnbook only runs `SELECT` on it. The premium rule runs before the bot pass-through of section 11 and fails closed. Paid files are also marked at build time and checked again before they are sent (`scripts/premium/mark-pages.ts`).

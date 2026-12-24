@@ -8,6 +8,7 @@ description = "Panduan neurobiologi sistem vestibular, anatomi labirin, fisiolog
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Kedokteran"
+synopsis = "Lift mulai bergerak naik dan kamu langsung merasakannya, walaupun tidak bisa melihat ke luar. Rasa itu datang dari sistem vestibular, indra keseimbangan yang letaknya jauh di dalam telinga. Kamu akan menelusuri cara kerjanya, dari tiga saluran berbentuk cincin yang menangkap putaran kepala, lewat saraf ke otak, sampai ke otot yang menjaga mata dan badan tetap stabil. Ada juga penjelasan mengapa membaca di mobil bisa bikin mual dan bagaimana otak menyesuaikan diri ketika sensor di satu telinga berhenti bekerja. Setelahnya, kamu lebih paham apa yang terjadi di tubuhmu saat dunia di sekitarmu mendadak terasa berputar."
 
 [output.html.print]
 enable = false

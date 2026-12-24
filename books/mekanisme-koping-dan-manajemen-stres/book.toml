@@ -8,6 +8,7 @@ title = "Mekanisme Koping dan Manajemen Stres"
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Psikologi"
+synopsis = "Stres muncul saat tuntutan terasa lebih besar daripada kemampuan kita menghadapinya, dan cara kita menanganinya disebut koping. Pembahasan dimulai dari tubuh, supaya kamu paham kenapa jantung bisa berdebar seperti dikejar harimau padahal yang menunggu cuma email. Dari sana kamu berlatih napas 4-7-8, cara kembali ke saat ini ketika panik, dan memeriksa pikiran yang terlalu cepat menyimpulkan hal buruk. Tidur, makan, cara mengatur waktu, batasan diri, dan dukungan teman juga dibahas. Pada akhirnya kamu bisa memilih cara yang cocok, lalu menyusunnya menjadi rencana pribadi."
 
 [output.html.print]
 enable = false

@@ -8,6 +8,7 @@ description = "Strategi manajemen kelas proaktif bagi guru untuk menciptakan lin
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Manajemen"
+synopsis = "Saat siswa harus pindah ke karpet untuk berdiskusi, kelas bisa langsung ribut, atau bisa tetap tenang karena langkahnya sudah disiapkan. Manajemen kelas proaktif berarti menyiapkan hal seperti ini sejak awal. Buku ini berjalan dari menata meja dan membuat kesepakatan bersama siswa, ke rutinitas harian, sampai isyarat kecil seperti tatapan atau berdiri lebih dekat. Ada pula cara memulihkan hubungan setelah konflik dan mengabari orang tua tentang hal baik. Kamu bisa mencobanya satu per satu, lalu memeriksa hasilnya lewat pendapat siswa."
 
 [output.html.print]
 enable = false

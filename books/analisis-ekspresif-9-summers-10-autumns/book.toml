@@ -8,6 +8,7 @@ description = "Panduan analisis psikologi ekspresif novel 9 Summers 10 Autumns k
 [preprocessor.dawnbook]
 optional = true
 subject_label = "Sastra"
+synopsis = "Iwan Setyawan, anak sopir angkot dari Kota Batu yang kemudian bekerja di New York, menuangkan perjalanan hidupnya ke dalam novel 9 Summers 10 Autumns. Novel itu dibaca di sini dengan pendekatan ekspresif, yaitu cara memahami cerita lewat perasaan dan pengalaman pengarangnya. Kamu akan menelusuri alur yang bolak-balik antara Batu dan New York, kerja keras Bapak, pengorbanan kakak sulungnya Mbak Isa, dan kebiasaan Iwan mengenang masa lalu lengkap dengan angka dan ukurannya. Terlihat bagaimana masa kecil, keluarga, dan rasa sepi di perantauan ikut membentuk sebuah cerita."
 
 [output.html.print]
 enable = false
