@@ -35,7 +35,12 @@ export interface BookInfo {
   chapters: { title: string; href: string; minutes: number }[];
 }
 
-const tomlValue = (toml: string, key: string) => toml.match(new RegExp("^" + key + '\\s*=\\s*"([^"]*)"', "m"))?.[1] ?? "";
+/** A text value of book.toml from [book] or [preprocessor.dawnbook]; empty when it is absent. */
+export function tomlValue(toml: string, key: string): string {
+  const { book, preprocessor } = Bun.TOML.parse(toml) as { book?: Record<string, unknown>; preprocessor?: { dawnbook?: Record<string, unknown> } };
+  const value = book?.[key] ?? preprocessor?.dawnbook?.[key];
+  return typeof value === "string" ? value : "";
+}
 
 const countWords = (markdown: string) =>
   markdown.replace(COMMENT, " ").replace(FENCED_BLOCK, " ").replace(HTML_TAG, " ").split(/\s+/).filter(Boolean).length;

@@ -300,3 +300,4 @@ Given name first, family name second. HoneyWorks, Gom, shito (lower case), Yamak
 | S114 | https://www.youtube.com/watch?v=HPO5c7jC4N8 | 今、恋がはじまれ。 -another story- feat. 瀬戸口流歌（CV：大塚剛央）／HoneyWorks | HoneyWorks | 2025, 19 September | 12 |
 | S115 | https://www.youtube.com/watch?v=5bAknWIXS3M | ムカつく feat. 瀬戸口清武（CV：岡本信彦）／HoneyWorks | HoneyWorks | 2025, 17 Oktober | 12 |
 | S116 | https://www.youtube.com/watch?v=BFgPlzIjCRw | HoneyWorks & CHiCO with HoneyWorksスペシャル特番① | HoneyWorks | 2025, 29 Agustus | 12 |
+| S117 | https://www.nicovideo.jp/watch/sm26776262 | 東京サマーセッション ／ HoneyWorks （sana×CHiCO） | HoneyWorks | 2015, 24 Juli | 4, 6 |

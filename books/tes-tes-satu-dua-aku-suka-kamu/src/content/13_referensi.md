@@ -90,6 +90,8 @@ HoneyWorks. (2014, 26 November). [*僕じゃダメですか？ 〜「告白実�
 
 HoneyWorks. (2015, 24 Juli). [*東京サマーセッション／HoneyWorks feat.GUMI×flower*](https://www.youtube.com/watch?v=q0T7Ex7MkLM) [Video]. YouTube.
 
+HoneyWorks. (2015, 24 Juli). [*東京サマーセッション ／ HoneyWorks （sana×CHiCO）*](https://www.nicovideo.jp/watch/sm26776262) [Video]. Niconico.
+
 HoneyWorks. (2016, 13 Desember). [*映画『好きになるその瞬間を。～告白実行委員会～』第2弾本予告 HoneyWorks meets まふまふVer.*](https://www.youtube.com/watch?v=hl9RMAbrkY0) [Video]. YouTube.
 
 HoneyWorks. (2017). [*HoneyWorks Newシングル！『東京ウインターセッション feat. 瀬戸口優・榎本夏樹・望月蒼太・早坂あかり・芹沢春輝・合田美桜(CV:神谷浩史・戸松遥・梶裕貴・阿澄佳奈・鈴村健一・豊崎愛生)』*](https://honeyworks.jp/honeyworks-sg_ed). Situs resmi HoneyWorks.

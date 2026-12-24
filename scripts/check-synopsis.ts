@@ -13,13 +13,13 @@ import { parseArgs } from "node:util";
 import { premiumSlugs } from "../functions/lib/premium";
 import { CONTRAST_CAPS } from "./check-voice";
 import { BRIEF_FILE } from "./covers/brief";
+import { tomlValue } from "./builder/book-info";
 import { MAX_GAP, synopsisFit } from "./builder/synopsis-fit";
 import { listBooks } from "./diagrams/books";
 
-const tomlValue = (toml: string, key: string) => toml.match(new RegExp("^" + key + '\\s*=\\s*"([^"]*)"', "m"))?.[1] ?? "";
-
 const FORBIDDEN: [name: string, pattern: RegExp][] = [
   ["em dash", /\u2014/],
+  ["double quote", /"/],
   ["emoji", /\p{Extended_Pictographic}/u],
   ["formal pronoun Anda", /\bAnda\b/],
   ["colon", /:(?!\/\/)/],

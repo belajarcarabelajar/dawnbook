@@ -66,6 +66,12 @@ describe("checkSynopses", () => {
     expect(checkSynopses(library(text(900)))[0]).toContain("past the cover");
   });
 
+  test("a double quote inside the synopsis fails, and the whole text is measured", () => {
+    const problems = checkSynopses(library(FULL + ' Lagu \\"Kokuhaku\\" jadi awalnya, ' + text(300))).join("\n");
+    expect(problems).toContain("double quote");
+    expect(problems).toContain("past the cover");
+  });
+
   test("a root without books fails instead of passing", () => {
     expect(checkSynopses(fs.mkdtempSync(path.join(SCRATCH, "none-")))).toEqual(["no listed books found"]);
   });
@@ -79,6 +85,7 @@ describe("synopsisProblems", () => {
     ["contrast framing", FULL.replace("yang belajar", "bukan diam tetapi"), "contrast"],
     ["colon", FULL.replace("murid", "murid:"), "colon"],
     ["link", FULL.replace("murid", "https://x.id"), "link"],
+    ["double quote", FULL.replace("murid", '"murid"'), "double quote"],
   ])("refuses %s", (_, synopsis, word) => {
     expect(synopsisProblems(synopsis).join(" ")).toContain(word);
   });

@@ -17,7 +17,7 @@ describe("embedProblems", () => {
     expect(embedProblems("a.md", chapter("Video musik lagu ini sederhana.", VIDEO, "Mereka duduk berjauhan."))).toEqual([]);
   });
 
-  test.each(["Video musik lagu itu sederhana.", "Di bawah video itu ada pertanyaan.", "Sebuah *music video* pendek."])("a chapter that discusses a video without showing it fails: %s", (line) => {
+  test.each(["Video klip lagu itu sederhana.", "Videoklip lagu itu sederhana.", "MV lagu itu sederhana.", "Klip musiknya sederhana.", "Video lagunya sederhana.", "Video musik lagu itu sederhana.", "Di bawah video itu ada pertanyaan.", "Sebuah *music video* pendek."])("a chapter that discusses a video without showing it fails: %s", (line) => {
     expect(embedProblems("a.md", chapter(line)).join()).toContain("shows no video");
   });
 
@@ -36,6 +36,7 @@ describe("embedProblems", () => {
 
   test("a chapter without a video is left alone", () => {
     expect(embedProblems("a.md", chapter("Potongan video pendek membuatmu terus menggulir."))).toEqual([]);
+    expect(embedProblems("a.md", chapter("Tegangan sel saraf itu sekitar 70 mV."))).toEqual([]);
   });
 
   test.each([
