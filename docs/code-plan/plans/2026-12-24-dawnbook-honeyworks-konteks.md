@@ -1,7 +1,7 @@
 ---
 schema: ultra-plan/v1
 plan_id: 2026-12-24-dawnbook-honeyworks-konteks
-status: Approved
+status: Complete
 version: 1
 runner_contract: true
 session: "dawnbook-honeyworks-konteks"
@@ -126,4 +126,4 @@ flowchart LR
 
 - [x] Step 1: full build on the internal disk, targeted tests, typecheck
 - [x] Step 2: measure every book page in a browser and look at screenshots
-- [ ] Step 3: pull request, then merge and deploy as approved
+- [x] Step 3: pull request, then merge and deploy as approved
