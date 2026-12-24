@@ -1,45 +1,64 @@
 ## Lagu yang Menjadi Novel
 
-Pada 1 Desember 2021, KADOKAWA mengumumkan bahwa seri Confession Executive Committee beserta judul terkaitnya sudah melewati 3 juta eksemplar. Penerbit itu tidak merinci judul apa saja yang masuk hitungan "terkait", dan angka yang sama disebut lagi pada November 2022.
+Novel *Kokuhaku Yokou Renshuu* menceritakan lagi pengakuan Natsuki kepada Yuu, kali ini dalam 264 halaman dan bersama teman-temannya.
 
-Seri sebesar itu berawal dari lagu. Sampai November 2022, novelnya sudah mencapai 16 jilid bernomor dalam format buku saku, ditambah buku berukuran lebih besar dan edisi untuk anak-anak. Kamu bisa mengenal para tokohnya dari rak buku, tanpa pernah menekan tombol putar.
+Judulnya sama dengan judul lagunya, yang berarti "latihan pengakuan cinta". Buku saku ini terbit di Jepang pada 1 Februari 2014. Penulisnya seorang novelis bernama Toko Fujitani, yang mengembangkan ide HoneyWorks, dan Yamako membuat gambarnya. Lagunya hanya punya beberapa menit, cukup untuk Natsuki dan Yuu. Novelnya punya ruang untuk tokoh dari dua lagu lain, yaitu Sota dan Akari dari *Yakimochi no Kotae* ("jawaban atas rasa cemburu") serta Haruki dan Miou dari *Hatsukoi no Ehon* ("buku bergambar cinta pertama"). Keenamnya duduk di tahun terakhir SMA yang sama. Aku akan menceritakan kisah Natsuki di dalamnya sampai akhir.
 
-Dua pertanyaan muncul dari situ. Siapa yang mengubah lagu menjadi ratusan halaman cerita, dan apa yang didapat pembaca ketika sebuah lagu pindah ke atas kertas?
+## Natsuki Mengaku di Depan Loker Sepatu
 
-## Tiga Lagu dalam 264 Halaman
+Ceritanya dimulai dari surat cinta di loker sepatu Yuu Setoguchi. Pengirimnya seorang adik kelas, dan Yuu menolaknya karena ujian masuk kuliah sudah dekat. Natsuki Enomoto, teman masa kecil yang tinggal di sebelah rumahnya, lega mendengar kabar itu. Lalu ia melihat wajah Yuu memerah saat bercerita. Selama ini ia mengira Yuu tidak tertarik pada urusan cinta. Kalau ada surat lagi, belum tentu jawabannya sama.
 
-Jilid pertamanya terbit pada 1 Februari 2014 di Kadokawa Beans Bunko. Judulnya diambil dari lagu yang diceritakan ulang di dalamnya, *Kokuhaku Yokou Renshuu*. Toko Fujitani menulis naskahnya, Yamako membuat gambarnya, dan idenya datang dari HoneyWorks. Lagunya sendiri keluar pada 27 Oktober 2012, jadi perjalanan dari lagu ke buku memakan waktu sekitar lima belas bulan.
+Sore itu juga, di depan loker sepatu dekat pintu sekolah yang sudah sepi, Natsuki berkata bahwa ia sudah lama menyukai Yuu. Yuu terpaku dengan wajah merah. Natsuki panik, lalu bilang bahwa yang barusan cuma latihan. Yuu percaya. Ia menepuk dahi Natsuki, bertanya siapa orang yang sebenarnya dituju, dan bersedia menjadi teman latihan asalkan ditraktir ramen.
 
-Inti lagu itu muat dalam satu kalimat. Natsuki Enomoto menyatakan suka kepada Yuu Setoguchi, lalu menyebut pengakuannya sebagai latihan. Satu kejadian seperti itu cukup untuk sebuah lagu. Buku setebal 264 halaman punya tempat untuk lebih banyak cerita, dan Fujitani mengisinya juga dengan bahan dari *Hatsukoi no Ehon* dan *Yakimochi no Kotae*. Tiga lagu itu, yang pernah berbagi satu buku tipis, kali ini dijalin menjadi satu cerita panjang.
+Di dalam lagu, kebohongan itu berakhir keesokan harinya. Di novel, Natsuki meneruskannya. Setiap kali mereka berpisah, ucapan "sampai besok" ia ganti dengan "aku suka kamu", dan Yuu menerimanya sebagai latihan. Yuu, yang sebenarnya juga menyukai Natsuki, makin yakin bahwa Natsuki menyukai laki-laki lain.
 
-Pertemuan itu mengubah cara orang masuk ke ceritanya. Pendengar bisa menyukai satu lagu dan tidak tahu bahwa ada dua lagu lain. Pembaca mendapat ketiganya sekaligus. Orang yang membeli jilid pertama itu sebelum mengenal nama HoneyWorks bisa mencari lagunya belakangan. Orang yang sudah hafal lagunya menempuh arah sebaliknya. Keduanya tetap bisa mengobrol tentang orang-orang yang sama, dan tidak ada yang perlu merasa datang terlambat.
+## Akari Melukis untuk Film Haruki
 
-## Orang yang Menulis Kalimatnya
+Haruki Serizawa dan Sota Mochizuki juga teman masa kecil Natsuki. Bersama Yuu, mereka menjalankan klub film di sekolah. Natsuki sendiri ikut klub seni rupa dengan dua sahabatnya, Miou Aida dan Akari Hayasaka. Kedua klub itu bertemu karena Haruki, sang sutradara, ingin membuat film kelulusan tentang gadis yang lukisannya berubah setelah ia jatuh cinta. Ia butuh orang yang bisa melukis.
 
-Menulis lagu dan menulis buku ratusan halaman adalah dua keterampilan yang berbeda. HoneyWorks membagi pekerjaan itu sejak awal. Gom dan shito mengawasi ceritanya, sedangkan kalimat demi kalimat dikerjakan oleh penulis profesional. Jurnalis perbukuan Ichishi Iida, dalam tulisannya pada Januari 2020, menganggap pembagian kerja ini sebagai salah satu dari dua alasan novelnya bertahan lama. Itu analisisnya sendiri, dan alasan yang kedua akan kita temui sebentar lagi.
+Haruki meminta ketiga gadis itu menyebutkan warna cinta. Natsuki menjawab merah muda. Miou memilih biru dan hitam, sebab cinta bisa terasa pahit. Akari menjawab emas, karena warnanya indah dan menyilaukan, tetapi bisa kusam kalau terlalu lama dibiarkan. Haruki girang, sebab ia merasa bertemu orang yang berpikir seperti dirinya.
 
-Bagi pembaca, pembagian itu memperjelas siapa yang merangkai ceritanya. Pada jilid pertama, HoneyWorks memberi idenya dan Fujitani memilih kata-katanya. Kalau ada kalimat yang kamu sukai di buku itu, orang yang patut kamu ingat adalah Fujitani.
+Lalu ia melihat karya mereka satu per satu. Ia memuji gambar Natsuki dan mengacak rambutnya sambil bercanda. Yuu melihat itu dan bergumam, ternyata Haruki orangnya. Mulai saat itu ia mengira Haruki yang ditunggu Natsuki. Kepada Miou, yang hampir setiap hari pulang bersamanya, Haruki malah berkata bahwa gambarnya kaku. Miou tetap tersenyum dan menyembunyikan tangannya yang gemetar. Akari akhirnya terpilih. Dalam satu pertemuan klub, tokoh dari tiga lagu itu sudah saling melukai tanpa sengaja.
 
-Susunan penulisnya ikut berubah seiring bertambahnya jilid. Pada jilid kelima, yang terbit pada 2016, nama Mari Kousaka muncul untuk pertama kali sebagai penulis bersama. Setelah itu ia menulis banyak jilid berikutnya. Penulis yang datang belakangan seperti dia masuk ke dunia yang sudah berjalan, dengan lagu dan jilid yang sudah lebih dulu dikenal pembacanya.
+## Koyuki Mengajak Natsuki Pergi
 
-Menyerahkan tokoh buatan sendiri kepada orang lain tentu butuh kerelaan. shito pernah mengatakan bahwa mereka tidak keberatan dengan apa saja, asalkan karyanya jadi lebih menarik. Sikap itu cocok untuk cerita yang tumbuh lewat banyak tangan.
+Pada libur musim panas, Natsuki pergi dengan Koyuki Ayase, anak laki-laki sekelasnya yang sering bertukar manga dengannya. Koyuki mengajaknya ke acara tanda tangan seorang komikus. Natsuki menganggapnya jalan-jalan biasa antara dua teman. Di taman dekat rumah, Koyuki tiba-tiba memeluknya dan mulai berkata bahwa ia tidak akan membuat Natsuki sedih seperti yang dilakukan Yuu. Kalimatnya terpotong. Yuu sudah berdiri di belakang mereka.
 
-Tangan Yamako termasuk di antaranya, dan pekerjaannya melampaui gambar untuk novel. Ia juga membuat komik untuk cerita utama seri ini, yang dikemas sebagai buklet dalam album edisi terbatas. Buklet yang menyertai album kedua tebalnya 100 halaman. Orang yang membeli album itu untuk mendengarkan musik pulang membawa bacaan juga.
+Kedua anak laki-laki itu beradu mulut, Natsuki menangis, dan Yuu membawanya pulang. Sejak hari itu latihan mereka berhenti. Mengobrol pun terasa kaku.
 
-## Buku yang Dibaca pada Bulan Mei
+Koyuki punya lagunya sendiri, *Kokuhaku Rival Sengen* ("deklarasi saingan cinta"), yang diunggah pada 14 Februari 2014, hampir dua minggu setelah novelnya terbit. Penyanyinya masih GUMI, perangkat lunak yang juga menyanyikan lagu Natsuki. Videonya menceritakan bagaimana Koyuki mulai menyukai Natsuki. Mula-mula ia anak berkacamata yang diejek karena mirip anak perempuan. Natsuki, dengan konde tingginya, menyapanya untuk berterima kasih soal manga. Koyuki jatuh hati, memotong rambutnya di salon, dan melepas kacamatanya, walaupun ia tahu peluangnya nol.
 
-Alasan kedua dari Iida menyangkut video musik. Novel-novel ini terikat pada video yang dunianya terasa seperti shojo manga. Ceritanya juga dituturkan dari dua pihak, anak laki-laki dan anak perempuan. Pembaca yang sudah menonton videonya bisa membuka buku dengan wajah dan suasana yang sudah ia kenal.
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/9zlh7h76tK8" title="Video musik Kokuhaku Rival Sengen dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><em>Kokuhaku Rival Sengen</em> ("deklarasi saingan cinta"), kanal resmi HoneyWorks. Menjelang akhir, lihat Natsuki mengaku di pintu sekolah, adegan yang sama dengan video lagunya sendiri.</figcaption>
+</figure>
 
-Lalu siapa yang membacanya? Iida menunjuk sebuah survei membaca di sekolah pada 2019. Murid perempuan dari kelas satu SMP sampai kelas satu SMA menyebut seri ini di antara buku yang mereka baca selama bulan Mei. Rentang itu mencakup empat tingkat kelas.
+Pada bagian penutup, Koyuki mengangkat kedua tangan dan berseru. Ia sudah kalah, dan ia menyemangati Natsuki dan Yuu.
 
-Survei seperti itu hanya memotret satu bulan dan bergantung pada jawaban muridnya sendiri. Meski begitu, ia melengkapi angka di awal bab ini. Hitungan 3 juta eksemplar memberi tahu kita tentang jumlah buku. Jawaban para murid memberi tahu kita tentang orang yang membukanya, termasuk mereka yang masih duduk di kelas satu SMP.
+## Latihan Haruki yang Disangka Sungguhan
 
-## Ruang untuk Isi Kepala
+Pada musim gugur, Haruki memergoki Natsuki duduk di kursi Yuu di kelas yang kosong. Dalam obrolan itu Haruki mengaku bahwa ia juga menyukai seseorang. Katanya ia mau menyelesaikan filmnya dulu, tetapi Natsuki merasa ada yang ia sembunyikan. Siapa orangnya, kita akan tahu di bab 9. Natsuki menawarkan diri menjadi teman latihannya. Haruki berdiri di depannya dengan wajah merah dan mengucapkan pengakuannya. Tepat setelah itu pintu kelas berbunyi. Mereka mengira itu angin.
 
-Lagu punya batas waktu. Dalam beberapa menit kamu menangkap satu perasaan, lalu musiknya selesai. Buku berjalan mengikuti kecepatanmu. Kamu boleh berhenti di tengah halaman, mundur dua paragraf, atau menutupnya dan melanjutkan besok malam. Prosa juga punya tempat untuk pikiran yang tidak pernah diucapkan seorang tokoh, sesuatu yang dalam lagu sering harus muat dalam satu baris.
+Sota ada di balik pintu. Ia berlari ke ruang klub dan memberi tahu Yuu bahwa Haruki baru saja menyatakan cinta kepada Natsuki. Yuu marah, lalu memilih menjauh dari Natsuki. Kebohongan Natsuki di depan loker kini berbalik kepadanya. Dulu pengakuan sungguhan disebut latihan, dan sekarang sebuah latihan dianggap sungguhan.
 
-Ruang semacam itu pas untuk cerita tentang pengakuan yang disebut latihan. Di sana ada ucapan, dan ada maksud yang disembunyikan di baliknya. Lagu bisa memberi isyarat tentang maksud itu, lalu pendengar menebak sisanya. Novel menyediakan halaman untuk tinggal lebih lama di sekitarnya, kalau penulisnya mau.
+Keesokan harinya keluar hasil lomba seni rupa yang juga diikuti Natsuki. Akari meraih hadiah utama, Miou mendapat penghargaan, dan nama Natsuki tidak ada. Natsuki lari dari sekolah. Akari menyusulnya dan bertanya kapan ia akan mengaku kepada Yuu, dan mengapa ia pergi dengan Koyuki. Mereka bertengkar sampai Akari menangis, lalu berpelukan di pinggir jalan.
 
-Keduanya bisa saling mengisi. Lagu gampang diulang, di perjalanan pulang atau sambil mencuci piring. Buku meminta kamu duduk dan memberi perhatian penuh, lalu membalasnya dengan waktu yang lebih panjang bersama tokohnya.
+## Natsuki Mengaku Tanpa Alasan Latihan
 
-Hanya saja, halaman buku itu sunyi. Kamu bisa mengenal nama Natsuki, melihat gambar buatan Yamako, dan mengikuti ceritanya sampai halaman terakhir tanpa tahu seperti apa suaranya. Untuk mendengarnya, kamu harus meninggalkan halaman dan memutar rekamannya.
+Kekalahan itu membuat Natsuki bertanya apa yang sungguh ingin ia kerjakan. Jawabannya menggambar manga. Ia berjanji akan mengaku kepada Yuu begitu satu manganya selesai, dan pada akhir Oktober manga itu rampung. Sepulang sekolah ia menyerahkannya kepada Yuu di ruang kelas. Yuu berkata, kalau ini pun latihan, ia tidak mau membacanya.
+
+Mereka hampir berpisah dalam keadaan marah. Natsuki menahan pergelangan tangan Yuu dan berkata kepada punggungnya bahwa semua latihan itu bohong, dan bahwa orang yang ia sukai adalah Yuu. Yuu berbalik dengan wajah antara tertawa dan menangis, lalu memeluknya. Hari itu mereka bergandengan tangan sebagai sepasang kekasih.
+
+Masih ada yang ditunggu Natsuki. Pada bagian penutup, Natsuki datang ke kamar Yuu dan menarik selimutnya. Sejak mereka berpacaran, Yuu hanya pernah bilang bahwa perasaannya sama. Kata "suka" belum pernah keluar dari mulutnya. Yuu akhirnya mengucapkannya. Ia juga bercerita mengapa dulu diam saja. Ia mengira Natsuki menyukai orang lain. Lagi pula, Haruki pandai membuat film, Sota pandai menulis naskah, dan ia merasa tidak bisa apa-apa. Di lagunya yang kita dengar di bab 3, Yuu menutupi perasaannya dengan senyum. Novel ini memberi tahu kita rasa minder di balik senyum itu.
+
+## Novel Berikutnya tentang Akari dan Miou
+
+HoneyWorks tidak menulis novelnya sendiri. Gom dan shito, dua komponisnya, mengawasi cerita, dan penulis profesional mengerjakan kalimatnya. Fujitani memulai, lalu Mari Kousaka ikut menulis sejak jilid kelima pada 2016.
+
+Dua jilid berikutnya berpindah ke pasangan lain. Dalam jilid kedua, Sota memberanikan diri mengaku dan Akari ternyata menerima, padahal ia belum tahu seperti apa rasanya jatuh cinta. Jilid ketiga mengikuti Miou, yang setiap hari pulang bersama Haruki dan menyimpan perasaannya. Di sana latihan Haruki di depan Natsuki muncul lagi, sekarang dari sisi Miou, yang menyukai Haruki.
+
+Banyak pembacanya lebih muda daripada para tokohnya. Surat kabar Mainichi dan perhimpunan perpustakaan sekolah Jepang setiap tahun menanyai murid tentang buku yang mereka baca. Dalam survei 2019, seri ini masuk daftar buku yang paling banyak dibaca murid perempuan selama bulan Mei, di setiap tingkat dari kelas satu SMP sampai kelas satu SMA. Pada Desember 2021, penerbitnya, KADOKAWA, menyebut seri ini dan judul-judul terkaitnya sudah melewati 3 juta eksemplar.
+
+Para pembaca itu bisa mengikuti Natsuki dari loker sepatu sampai kamar Yuu tanpa pernah mendengar suaranya. Suara itu sebenarnya sudah disiapkan. Beberapa minggu sebelum novel pertama terbit, HoneyWorks mengumumkan siapa yang akan berbicara sebagai Natsuki.

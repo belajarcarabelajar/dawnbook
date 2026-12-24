@@ -103,7 +103,7 @@ flowchart LR
 ## Task S1: Synopses for every listed book
 
 - [x] Step 1: write 64 synopses from the books
-- [ ] Step 2: fact check against the books and fix
+- [x] Step 2: fact check against the books and fix
 
 ## Task D1: Rules
 
@@ -111,13 +111,13 @@ flowchart LR
 
 ## Task W1: Rewrite 12 chapters with videos
 
-- [ ] Step 1: rewrite the chapters from the cold readers' findings
-- [ ] Step 2: source table, Referensi and book test follow the new facts
+- [x] Step 1: rewrite the chapters from the cold readers' findings
+- [x] Step 2: source table, Referensi and book test follow the new facts
 
 ## Task R1: Cold read and fact check
 
-- [ ] Step 1: fresh readers without notes read all chapters
-- [ ] Step 2: reviewers check every new fact against its source
+- [x] Step 1: fresh readers without notes read all chapters
+- [x] Step 2: reviewers check every new fact against its source
 - [ ] Step 3: fix and read the changed chapters again
 
 ## Task V1: Build, browser measurement, pull request

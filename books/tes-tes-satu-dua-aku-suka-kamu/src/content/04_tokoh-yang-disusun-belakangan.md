@@ -1,51 +1,67 @@
-## Tokoh yang Disusun Belakangan
+## Tiga Pasangan yang Ternyata Satu Sekolah
 
-Lagu-lagu HoneyWorks datang lebih dulu, sedangkan sekolah tempat para tokohnya saling mengenal baru disusun setelah lagu-lagu itu beredar.
+Enam murid berfoto bersama di akhir video Sota, padahal mereka berasal dari tiga lagu yang masing-masing menceritakan pasangan berbeda.
 
-Urutan ini mudah terlewat kalau kamu baru berkenalan dengan serinya sekarang. Natsuki Enomoto, Yuu Setoguchi, dan Akari Hayasaka sudah terasa seperti penghuni satu dunia, jadi wajar bila kamu mengira dunia itu dirancang sejak lagu pertama. Padahal *Hatsukoi no Ehon* keluar pada 18 November 2011 dan *Kokuhaku Yokou Renshuu* menyusul pada 27 Oktober 2012 sebagai lagu yang berdiri sendiri-sendiri. Latar para tokohnya, yakni keterangan tentang siapa mereka, kabarnya baru dibuat mulai 2013.
+Ketiga lagu itu sudah kamu temui. Ada *Hatsukoi no Ehon* ("buku bergambar cinta pertama") tentang Miou dan Haruki, *Kokuhaku Yokou Renshuu* ("latihan pengakuan cinta") tentang Natsuki dan Yuu, serta *Yakimochi no Kotae* ("jawaban atas rasa cemburu") tentang Sota dan Akari. Dua lagu pertama mulanya cerita yang terpisah. Di video lagu ketiga, tokoh-tokohnya sudah berada di sekolah yang sama, yang dalam seri ini bernama SMA Sakuragaoka. Di sekolah inilah sebagian besar cerita berikutnya berlangsung.
 
-Kalau kamu pernah mengarang cerita, mungkin kamu memulainya dari daftar tokoh. HoneyWorks memulai dari lagu, lalu kembali untuk melengkapi orang-orang di dalamnya.
+## Enam Murid SMA Sakuragaoka
 
-## Penonton yang Meminta Lanjutan
+Keenamnya duduk di kelas tiga, dan yang mengikat mereka adalah dua klub sekolah. Ketiga gadis ikut klub seni rupa. Ketiga anak laki-laki ikut klub film.
 
-Komentar yang meminta versi anak laki-laki ternyata berbuah lebih jauh. Sebuah lagu habis dalam beberapa menit, sedangkan penontonnya masih ingin tahu kabar tokohnya. Menurut shito, komentar-komentar yang meminta lebih itulah yang memunculkan gagasan untuk mempertemukan tokoh dari video yang berbeda. Jadi rasa ingin tahu penonton ikut memberi arah pada cerita yang belum selesai dikarang.
+| Tokoh | Klub | Lagu asalnya |
+|---|---|---|
+| Natsuki Enomoto | Seni rupa | *Kokuhaku Yokou Renshuu* |
+| Akari Hayasaka | Seni rupa, ketua | *Yakimochi no Kotae* |
+| Miou Aida | Seni rupa, wakil ketua | *Hatsukoi no Ehon* |
+| Yuu Setoguchi | Film, ketua | *Kokuhaku Yokou Renshuu* |
+| Sota Mochizuki | Film, wakil ketua | *Yakimochi no Kotae* |
+| Haruki Serizawa | Film, sutradara | *Hatsukoi no Ehon* |
 
-Gagasan itu membawa pekerjaan rumah. Selama sebuah lagu berdiri sendiri, tokohnya cukup punya satu perasaan. Kita tidak perlu tahu nama keluarganya, siapa teman dekatnya, atau siapa yang ia sapa di lorong sekolah. Begitu ia berpapasan dengan tokoh dari lagu lain, pertanyaan semacam itu minta dijawab. Apakah mereka sudah saling kenal? Siapa berteman dengan siapa? Aku membaca latar tokoh yang dibuat mulai 2013 sebagai jawaban atas pertanyaan-pertanyaan itu.
+Jadi Natsuki, Akari, dan Miou bertemu di ruang seni rupa, sedangkan Yuu, Sota, dan Haruki membuat film bersama. Ada juga ikatan yang lebih lama. Natsuki sudah berteman dengan ketiga anak laki-laki itu sejak kecil. Miou yang pemalu jarang mengobrol dengan anak laki-laki, kecuali dengan Haruki, teman pulangnya.
 
-## Buku Gratis Setebal 32 Halaman
+Dengan daftar ini, coba putar lagi video Sota di bab 3. Dua gadis yang mengobrol tentang cinta bersama Akari adalah Natsuki, yang gampang dikenali dari kondenya, dan Miou, yang berdiri di seberangnya. Ketika Sota terkapar di lapangan olahraga dengan hidung berdarah, dua teman yang memapahnya adalah Yuu dan Haruki. Setiap lagu tetap punya pasangannya sendiri, sementara tokoh dari lagu lain ikut lewat sebagai teman.
 
-Pada 8 Agustus 2013, HoneyWorks mengumumkan sebuah buku tipis yang akan dibagikan cuma-cuma. Tebalnya 32 halaman dan sebutannya volume 0 dari *Kokuhaku Yokou Renshuu*. Di dalamnya ada latar para tokoh serta komik pendek baru untuk tiga lagu, yakni *Hatsukoi no Ehon*, *Kokuhaku Yokou Renshuu*, dan *Yakimochi no Kotae* yang keluar pada 2013. Empat hari kemudian, pada 12 Agustus, buku itu dibagikan di Comic Market 84, sebuah bazar besar untuk komik buatan penggemar.
+## Tiga Pasangan Menonton Kembang Api
 
-Aturan mainnya ramah. Jatahnya dua eksemplar untuk setiap orang, dan pengunjung boleh datang hanya untuk mengambil buku gratis itu tanpa membeli apa pun. Pemesanan lewat pos tidak dilayani, jadi buku ini harus diambil di tempat.
+Dua tahun setelah lagu Sota, pada Juli 2015, ketiga pasangan mendapat satu lagu bersama. Judulnya *Tokyo Summer Session* ("sesi musim panas di Tokyo"), dan isinya obrolan mereka di sekitar pesta kembang api.
 
-Aku menyukai angka nol pada sebutannya. Bukunya datang belakangan, tetapi nomornya menempatkan buku itu di depan, seperti halaman perkenalan yang baru sempat ditulis setelah ceritanya berjalan. Tiga lagu yang mulanya terpisah kini berbagi satu jilid, dan pertemuan itu bisa kamu ikuti lewat tanggalnya pada bagan berikut.
+Natsuki memancing Yuu dengan bilang bahwa minggu depan ada pesta kembang api. Yuu mengeluh tidak suka keramaian. Natsuki kesal dan mengancam akan mengajak orang lain, dan Yuu buru-buru berubah pikiran. Pada malam pestanya Natsuki merajuk lagi karena Yuu tidak sadar ada yang berbeda dari dirinya. Yuu menebak bahwa berat badannya naik. Padahal Natsuki baru memotong rambutnya lima belas sentimeter.
 
-```mermaid
-flowchart LR
-    accTitle: Dari tiga lagu terpisah ke satu buku tokoh
-    accDescr: Hatsukoi no Ehon dari 2011, Kokuhaku Yokou Renshuu dari 2012, dan Yakimochi no Kotae dari 2013 mendapat latar tokoh yang kabarnya dibuat mulai 2013, lalu hadir bersama dalam buku volume 0 yang dibagikan pada 12 Agustus 2013.
-    A["Hatsukoi no Ehon (18 November 2011)"] --> D["Latar tokoh dibuat (kabarnya mulai 2013)"]
-    B["Kokuhaku Yokou Renshuu (27 Oktober 2012)"] --> D
-    C["Yakimochi no Kotae (2013)"] --> D
-    D --> E["Buku volume 0 dibagikan (12 Agustus 2013)"]
-```
+Sota menyodorkan minumannya kepada Akari yang kehausan, lalu keduanya salah tingkah karena sadar akan minum dari kaleng yang sama. Akari membalas dengan kue kering buatan sendiri. Miou dan Haruki paling banyak diam. Mereka berjalan berdampingan dengan tangan yang hampir bersentuhan, dan masing-masing menyembunyikan tangannya, sampai Miou memberanikan diri menarik ujung lengan baju Haruki. Ketika kembang api meledak di langit, Sota menggenggam tangan Akari dan Akari membalas genggamannya.
 
-Jarak dari lagu pertama ke pembagian buku itu kurang dari dua tahun. Orang yang mengikuti HoneyWorks sejak 2011 sempat mengenal lagunya tanpa bekal latar tokoh sama sekali, sementara kamu yang datang sekarang bisa menerima keduanya sekaligus.
+Video berikut digambar oleh tujuh ilustrator, termasuk Yamako dari HoneyWorks, jadi wajah tokohnya sedikit berubah dari adegan ke adegan. Yang bernyanyi GUMI dan flower, dua suara Vocaloid, perangkat lunak penyanyi yang kita temui di bab 1.
 
-## Satu Hari untuk Satu Tokoh
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/q0T7Ex7MkLM" title="Video musik Tokyo Summer Session dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Tokyo Summer Session ("sesi musim panas di Tokyo"), kanal resmi HoneyWorks. Kenali Natsuki dari kondenya, yang masih ada walaupun rambutnya sudah dipotong, Akari dari rambut ungunya, dan Miou dari baju putihnya yang bermotif bulat, lalu tunggu gambar terakhir saat keenamnya berdiri bersama.</figcaption>
+</figure>
 
-Latar tertulis memberi tahu siapa seseorang. Supaya kamu bisa mengenalinya lagi di video lain, ia juga perlu wajah, dan wajah itu datang dari Yamako, ilustrator HoneyWorks. Alat kerjanya punya cerita sendiri. Tablet gambar pertamanya dibelikan oleh kakak laki-lakinya dengan gaji pertama, ketika Yamako duduk di tahun terakhir SMA.
+Lagu seperti ini lebih lucu kalau kamu sudah tahu siapa mereka. Orang yang pernah mendengar Yuu berpura-pura tenang akan tersenyum melihatnya gugup dimarahi Natsuki.
 
-Untuk sebuah video, Yamako berkumpul dengan Gom dan shito. Mereka membicarakan kata-kata dalam lagunya, lalu menyusun naskah adegan bersama, yaitu catatan tertulis tentang apa yang akan tampak di tiap bagian lagu. Kadang Gom dan shito memperagakan pose untuknya. Detail kecil itu membuatku tersenyum, sebab di balik gerak seorang tokoh yang sedang kasmaran bisa jadi ada rekan kerja yang berpose di depan ilustratornya.
+## Penonton Ingin Para Tokohnya Bertemu
 
-Yamako senang menggambar tokoh yang lincah dengan emosi yang jelas, dan ia memperhatikan betul kekuatan mata serta mulut mereka. Satu tokoh memakan waktu sekitar sehari. Gambar berisi beberapa tokoh lengkap dengan latar belakangnya butuh berhari-hari, jadi mempertemukan banyak tokoh dalam satu gambar juga berarti menambah hari kerja. Adegan pengakuan cinta menuntut hal lain lagi. Yamako bercerita bahwa ia selalu tegang saat menggambarnya, sebab tokohnya sedang berdebar begitu keras sampai detak jantungnya seakan terdengar.
+Mari mundur ke awal. Gagasan mempertemukan tokoh datang dari kolom komentar. Penonton lagu Natsuki meminta kelanjutan ceritanya, dan menurut shito, salah satu dari dua komponis HoneyWorks, permintaan itulah yang memunculkan ide agar tokoh dari video yang berbeda bisa saling mengenal.
 
-## Sekolah yang Dibangun dari Lagu
+Menurutku, sejak itu pekerjaan mereka bertambah. Selama sebuah lagu berdiri sendiri, dua orang dan satu perasaan sudah cukup. Begitu tokohnya berteman, harus jelas siapa ikut klub apa dan siapa kenal dengan siapa. Keterangan semacam itu mulai mereka susun pada 2013, sekitar dua tahun setelah lagu pertama.
 
-Pada 2020, Yamako dan shito menceritakan cara mereka berbagi peran. Para komponis menetapkan hubungan antartokoh, lalu Yamako yang membuat tokoh-tokoh itu berkembang. Bagiku pembagian ini menjelaskan mengapa dunia yang disusun belakangan tidak terasa seperti tempelan. Ada kerangka yang dijaga, dan ada ruang bagi tokohnya untuk berubah di tangan orang yang menggambarnya setiap kali.
+## Buku Gratis tentang Para Tokoh
 
-Nama serinya, Confession Executive Committee atau Kokuhaku Jikkou Iinkai, cocok dengan suasana sekolah itu. Di telingaku namanya terdengar seperti panitia acara sekolah yang kebetulan mengurus pengakuan cinta. Ini kesanku sendiri, sebab aku belum menemukan penjelasan tentang asal-usul namanya di sumber-sumber yang kubaca.
+Hasilnya dibagikan sebagai buku tipis. Pada 12 Agustus 2013, di Comic Market, bazar besar di Tokyo untuk komik buatan penggemar dan kelompok kecil, pengunjung bisa mengambil buku 32 halaman dari HoneyWorks tanpa membayar. Isinya keterangan tentang para tokoh dan komik pendek baru untuk ketiga lagu.
 
-Setelah tahu semua ini, kamu masih bisa mendengarkan *Hatsukoi no Ehon* sebagai satu lagu yang utuh. Sekolah yang datang kemudian hanya memberinya tetangga.
+Buku itu diberi judul *Kokuhaku Yokou Renshuu* volume 0, meminjam judul lagu Natsuki. Miou, Natsuki, dan Akari, yang lagunya terpisah-pisah, kini berada dalam satu jilid. Setengah tahun kemudian judul yang sama muncul lagi di sampul sebuah novel.
 
-shito ingin orang yang selesai mendengarkan satu lagunya merasa seperti baru menamatkan satu manga shojo. Dengan keinginan seperti itu, jarak dari lagu ke buku sudah pendek. Para tokohnya kini punya nama, teman, dan sekolah. Apa saja yang bisa ditampung sebuah buku ketika lagunya sudah kehabisan waktu?
+## Cara Yamako Menggambar Pengakuan Cinta
+
+Keterangan tertulis belum cukup, sebab tokohnya juga harus dikenali dari wajah dan geraknya. Itu bagian Yamako, ilustrator HoneyWorks. Gom dan shito menetapkan hubungan antartokoh ketika menulis lagu, dan bagi shito, Yamako yang kemudian mengembangkan hubungan itu.
+
+Untuk sebuah video, ketiganya berkumpul, membahas arti liriknya, lalu merancang gambar untuk setiap bagian lagu. Kadang Gom dan shito berpose di depan Yamako supaya ia bisa menggambar sikap tubuhnya. Jadi, di balik gerak anak SMA yang sedang jatuh cinta kadang ada seorang komponis yang berpose.
+
+Adegan yang paling ia utamakan adalah pengakuan cinta. Suasananya selalu tegang, kata Yamako pada 2020, seolah detak jantung tokohnya ikut terdengar. Ketegangan serupa bisa kamu lihat pada Sota yang meringkuk dengan tangan terkepal, lima menit sebelum menemui Akari.
+
+## Adik Yuu dan Adik Natsuki Ikut Masuk
+
+Setelah sekolahnya ada, tokoh baru lebih mudah diperkenalkan lewat tokoh lama. Yuu punya adik perempuan bernama Hina. Natsuki punya adik laki-laki bernama Kotaro. Di kelas Natsuki ada Koyuki Ayase, anak laki-laki pendiam yang senang membicarakan manga dengannya. Ketiganya nanti mendapat lagu dan cerita sendiri. Hina akan menyukai Koyuki, Koyuki menyukai Natsuki, dan Kotaro menyukai Hina.
+
+shito ingin orang yang selesai mendengarkan satu lagu HoneyWorks merasa seperti habis membaca satu jilid shojo manga, komik cinta remaja. Lalu datang tawaran untuk membuat novel sungguhan. Enam murid SMA Sakuragaoka pun berpindah ke halaman buku, dan judulnya kembali *Kokuhaku Yokou Renshuu*.

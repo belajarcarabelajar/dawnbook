@@ -1,42 +1,73 @@
-## Game yang Tutup dan Generasi Baru
+## Anak-anak Natsuki dan Teman-temannya Masuk SMA
 
-Pada 31 Maret 2023 pukul 15.00, *HoneyWorks Premium Live* berhenti melayani pemainnya setelah dua tahun lebih hadir sebagai game ritme di ponsel.
+Bab ini bercerita tentang anak-anak dari pasangan yang sudah kita kenal, yang kini bersekolah di SMA yang sama dengan orang tua mereka dulu. HoneyWorks memperkenalkan mereka pada 29 Agustus 2025 lewat acara khusus di YouTube, walaupun empat di antaranya sudah muncul dalam sebuah gambar pada Januari. Lagu pertama mereka, *Ima, Koi ga Hajimare*, kira-kira berarti "Sekarang, Mulailah, Cinta", dan ceritanya digambar dalam video animasi.
 
-Game ritme adalah permainan yang mengajak kamu mengikuti irama lagu. Yang satu ini dibuka pada 18 November 2020, tepat sembilan tahun setelah *Hatsukoi no Ehon*, lagu pertama dalam seri ini. Pemain yang mengunduhnya pada hari pertama masuk ke dunia yang tokoh-tokohnya sudah punya masa lalu.
+Dua tahun sebelumnya, sebuah game ponsel yang menampilkan orang tua mereka ditutup. Kita mulai dari anak-anaknya, lalu mundur sebentar ke game itu.
 
-Kabar penutupan disampaikan pada 31 Januari 2023, dua bulan sebelum hari terakhir. Alasannya pendek. Tim pengelola menyimpulkan bahwa akan sulit untuk terus memberi layanan yang memuaskan pemain. Tidak ada penjelasan yang lebih rinci, dan aku memilih berhenti di situ juga. Kalau game kesayanganmu pernah ditutup, kamu tahu betapa cepat ruang kosong seperti ini terisi tebakan.
+## Anak-anak Natsuki, Akari, dan Miou
 
-## Teman Bermain Menjelang Pukul Tiga
+Dalam bab-bab awal, orang tua mereka masih remaja yang sulit mengaku suka. Natsuki menyebut pengakuannya kepada Yuu sebagai latihan. Sota gugup mendekati Akari. Miou dan Haruki berjalan pulang berdua tanpa berani jujur, lalu Haruki pergi belajar film ke Amerika dan baru pulang bertahun-tahun kemudian. Pada 2021, video *Tokyo Spring Session* ("Sesi Musim Semi Tokyo") memperlihatkan ketiga pasangan itu menikah.
 
-Pembaruan terakhir keluar pada 27 Februari 2023. Sesudah itu, selama kira-kira sebulan, pemain hanya ditemani isi game yang sudah ada dan tanggal penutupan yang sudah pasti.
+Cerita barunya melompat jauh ke depan, ketika anak-anak mereka sudah remaja dan masuk SMA Sakuragaoka.
 
-Tanggal itu punya arti lain di dalam game. Pada 31 Maret, Hiyori Suzumi dari *Heroine Tarumono!* berulang tahun. Jadi pada hari yang sama, pemain bisa mengucapkan selamat ulang tahun kepada seorang tokoh dan selamat tinggal kepada tempat mereka biasa menemuinya.
+- Azuki Mochizuki, kelas satu, putri sulung Sota dan Akari. Ia pemalu.
+- Ruka Setoguchi, kelas tiga, putra sulung Yuu dan Natsuki. Orang mengira ia anak nakal.
+- Kiyotake Setoguchi, kelas satu, adik Ruka. Ia ceria seperti ibunya.
+- Reo Serizawa, kelas satu, putra Miou dan Haruki. Ia tertarik membuat film seperti ayahnya.
 
-Beberapa menit sebelum layanan berakhir, seorang wartawan *gamebiz*, situs berita game Jepang, membuka mode bermain bersama yang menampung paling banyak enam orang. Ia ragu masih ada yang datang, tetapi pemain lain langsung bergabung. Lalu pukul 15.00 tiba, dan yang muncul di layar adalah pemberitahuan penutupan.
+Koyuki, yang dulu mengubah penampilannya demi Natsuki, juga punya anak kembar, Kuroe dan Raito. Dua murid lain, Koma dan Maria, melengkapi kelompok ini menjadi delapan orang.
 
-Adegan kecil ini isinya biasa saja. Penutupan sudah diumumkan dua bulan sebelumnya, pembaruan sudah berhenti, dan masih ada pemain yang mau mengisi satu sesi bersama pada menit-menit terakhir. Sebuah layanan bisa terasa sulit dipertahankan bagi pengelolanya dan sekaligus masih didatangi pemainnya. Sore itu memperlihatkan keduanya.
+## Azuki Mochizuki Jatuh Cinta kepada Ruka Setoguchi
 
-## Azuki Bertemu Ruka Lagi
+Karena orang tua mereka bersahabat, Azuki dan Ruka sering bermain bersama waktu kecil. Anak-anak itu menyimpan harta karun dalam sebuah kotak, dan Ruka menitipkan kuncinya kepada Azuki. Setelah itu mereka lama tidak saling bicara.
 
-Dua tahun lebih berlalu. Pada 29 Agustus 2025, lewat acara khusus di YouTube, HoneyWorks mengumumkan seri baru tentang generasi anak-anak. Tokoh yang kita ikuti semasa remaja kini sudah menjadi orang tua, dan giliran anak mereka yang jatuh cinta.
+Kini Azuki berpapasan dengan Ruka di koridor sekolah. Ruka sudah tinggi, suaranya berat, dan ia tampak agak menakutkan. Ia bahkan tidak menoleh, dan Azuki kesal sendiri karenanya. Pada papasan ketujuh, mata mereka bertemu. Ruka menahan Azuki, menyibak poninya, dan melihat dahinya untuk memastikan bahwa gadis itu memang Azuki. Dahi itu akan muncul lagi dalam cerita dari sisi Ruka. Teman-teman Ruka menggoda mereka, dan Ruka membentak supaya tidak ada yang mengganggu Azuki.
 
-Lagu pertamanya berjudul *Ima, Koi ga Hajimare*. Penyanyinya di dalam cerita adalah Azuki Mochizuki, dengan Rie Takahashi sebagai pengisi suara, dan videonya digambar oleh Yamako. Azuki bertemu lagi dengan Ruka, kakak kelas sekaligus teman masa kecilnya. Sejak pertemuan itu perasaannya tumbuh.
+Wajah Azuki memerah. Namun orang-orang di sekitarnya mengira Ruka sudah punya pacar, dan Azuki percaya. Ia menyapa Ruka dengan sopan seperti adik kelas biasa, cepat-cepat pergi, dan menangis di mejanya.
 
-Ceritanya sederhana, dan kamu bisa mengikutinya tanpa membaca sebelas bab sebelum ini. Pembaca yang sudah membacanya akan menangkap satu lapis tambahan begitu melihat nama lengkap keduanya.
+Video di bawah menceritakan semua itu dari sisi Azuki. Lagunya dinyanyikan sebagai Azuki, artinya pengisi suaranya, Rie Takahashi, bernyanyi dalam peran itu.
 
-## Nama Keluarga yang Sudah Kamu Kenal
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/xQcGY251rbw" title="Video musik Ima, Koi ga Hajimare dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Ima, Koi ga Hajimare ("Sekarang, Mulailah, Cinta"), kanal resmi HoneyWorks. Ikuti ke mana perginya kunci pemberian Ruka.</figcaption>
+</figure>
 
-Azuki memakai nama Mochizuki karena ia putri Sota Mochizuki dan Akari Hayasaka. Ruka memakai nama Setoguchi, begitu juga satu tokoh baru lain bernama Kiyotake. Keduanya putra Yuu Setoguchi dan Natsuki Enomoto, pasangan yang kisahnya dimulai dari pengakuan cinta yang disebut latihan. Ada pula Reo Serizawa, anak Haruki Serizawa. Reo sepertinya suka membuat film, seperti ayahnya.
+Menjelang akhir, Azuki menganggap cinta pertamanya selesai dan melepaskan kunci itu ke dalam air. Kunci itu kemudian ditemukan lagi dan diangkat ke arah langit. Judulnya berharap cinta dimulai, padahal Azuki baru saja mencoba mengakhirinya.
 
-Dengan begitu, *Ima, Koi ga Hajimare* mempertemukan dua keluarga yang orang tuanya sudah punya lagu masing-masing. Nama keluarga bekerja seperti catatan kecil di pinggir halaman. Pendengar baru bisa melewatinya, sedangkan pendengar lama mungkin berhenti sebentar dan tersenyum. Catatan itu juga bisa dibaca dari arah sebaliknya. Dari Azuki, kamu bisa mundur ke *Yakimochi no Kotae* untuk bertemu ayah dan ibunya, lalu ke *Kokuhaku Yokou Renshuu* untuk bertemu ayah dan ibu Ruka.
+## Ruka Mengira Azuki Membencinya
 
-Seluruhnya ada delapan tokoh baru. Empat di antaranya sudah muncul dalam sebuah gambar yang terbit pada Januari 2025, beberapa bulan sebelum serinya diumumkan. Perkenalan yang paling hangat, menurutku, datang dari sebuah drama suara, yaitu cerita yang dibawakan lewat suara para tokohnya. Di sana Natsuki, Yuu, Sota, Akari, Haruki, dan tokoh lama lainnya menyebutkan nama anak mereka sendiri, lalu memberi semangat. Mereka yang dulu menjadi pusat cerita kini berdiri di pinggir sebagai pendukung.
+Tiga minggu kemudian, HoneyWorks merilis lagu yang sama dari sisi Ruka, dengan tambahan judul *another story* ("cerita yang lain"). Cara ini sudah kita lihat pada Natsuki dan Yuu, ketika satu kejadian diceritakan oleh dua orang.
 
-Lagu-lagu berikutnya datang satu per satu. *Mukatsuku*, yang dinyanyikan sebagai Kiyotake, menyusul pada Oktober 2025. Lagu untuk tokoh baru lainnya, Kuroe Ayase, keluar pada HoneyWorks Day, 28 Agustus 2026. Sampai Desember 2026, belum ada pengumuman yang kutemukan tentang anime atau film untuk generasi ini.
+Ruka ternyata tidak pernah lupa. Waktu kecil, Azuki berjanji mau menjadi pacarnya kalau mereka sudah besar. Ia juga ingat hari ketika keluarga mereka memanggang makanan di tepi sungai. Angin menjatuhkan panggangan, arang yang menyala beterbangan, dan dahi Azuki terkena luka bakar yang berbekas walaupun Ruka berusaha melindunginya. Ruka menyalahkan dirinya sejak hari itu. Ketika Azuki menghindar, ia mengira Azuki membencinya.
 
-## Lagu yang Diwariskan
+Ruka juga tidak punya pacar. Azuki salah paham. Kamu bisa menonton versi Ruka sampai habis untuk melihat bagaimana Azuki mulai mengetahuinya.
 
-Jarak dari lagu pertama ke Azuki hampir empat belas tahun. Pada 2011 ada *Hatsukoi no Ehon*, dan pada 2012 *Kokuhaku Yokou Renshuu*, lagu tentang latihan itu. Novelnya mulai terbit pada 2014. Dua film tayang pada 2016, lalu serial televisi pada 2017. Tahun 2020 membawa film LIP×LIP dan game yang membuka bab ini, tahun 2022 membawa *Kawaikute Gomen*, dan pada 2023 game itu tutup. Generasi anak-anak diumumkan pada 2025. Supaya mudah dilihat, aku membagi perjalanan itu ke dalam empat babak.
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/HPO5c7jC4N8" title="Video musik Ima, Koi ga Hajimare another story dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Ima, Koi ga Hajimare -another story-, kanal resmi HoneyWorks. Tunggu adegan Azuki di depan toko pada detik-detik terakhir.</figcaption>
+</figure>
+
+Di adegan terakhir itu, Azuki mendengar dua siswi dari sekolah lain membicarakan Ruka. Salah satunya berkata bahwa ia tidak berpacaran dengan Ruka. Kabar tentang pacar Ruka ternyata keliru. Azuki memanggil mereka, dan videonya berhenti di situ.
+
+## Kiyotake Juga Berlatih Menyatakan Cinta
+
+Azuki disukai satu orang lagi, yaitu Kiyotake, adik Ruka. Lagunya keluar pada Oktober 2025 dengan judul *Mukatsuku* ("Menyebalkan"). Kiyotake ingin menyatakan cinta kepada Azuki dan terus berlatih di depan temannya, Koma. Dulu Natsuki, ibunya, memakai kata latihan untuk menutupi pengakuan yang sungguhan. Kiyotake benar-benar berlatih, sedangkan Koma, temannya sejak SMP, mendengarkan sambil menyimpan rasa suka kepada Kiyotake.
+
+Orang tua mereka ikut muncul dalam drama suara, cerita yang hanya bisa didengar, di acara khusus tadi. Mereka makan bersama menjelang anak-anak masuk sekolah. Miou tidak bisa datang karena ia guru seni di SMA itu dan sedang menyiapkan upacara penerimaan murid. Natsuki berharap anak-anak itu menikmati cinta dan kegiatan klub. Sota langsung panik membayangkan ada anak laki-laki yang diam-diam mengintip Azuki. Teman-temannya mengingatkan bahwa anak seperti itu adalah Sota sendiri waktu SMA.
+
+## Game HoneyWorks Premium Live Tutup pada 2023
+
+Sebelum bertemu anak-anak ini, penggemar bisa bermain bersama orang tua mereka dalam *HoneyWorks Premium Live*. Game ponsel itu dibuka pada November 2020. Pemain mengetuk layar mengikuti irama lagu dan membaca cerita para tokohnya.
+
+Game itu ditutup pada 31 Maret 2023, pukul tiga sore, karena pengelolanya merasa makin sulit memberi layanan yang memuaskan. Beberapa menit sebelumnya, masih ada pemain yang masuk ke ruang bermain bersama. Tokoh-tokohnya kehilangan satu tempat, lalu dua tahun kemudian mereka kembali sebagai orang tua.
+
+## Perjalanan Lagu HoneyWorks dari 2011 sampai 2025
+
+Perjalanan seri ini bisa dibagi menjadi empat masa. Masa pertama berisi lagu, mulai dari *Hatsukoi no Ehon* ("Buku Bergambar Cinta Pertama") pada 2011 dan lagu latihan Natsuki pada 2012. Masa kedua membawa tokohnya ke novel pada 2014, dua film pada 2016, dan serial televisi pada 2017. Masa ketiga diramaikan para idol, dengan film LIP×LIP dan game pada 2020 serta *Kawaikute Gomen* ("Maaf ya, Aku Imut") pada 2022, sampai game tutup pada 2023. Masa keempat dimulai oleh anak-anak pada 2025.
 
 ```mermaid
 timeline
@@ -48,6 +79,4 @@ timeline
     2025 : Generasi anak-anak diumumkan
 ```
 
-Game itu punya akhir yang jelas, lengkap dengan jamnya. Para tokohnya tidak ikut berhenti di sana. Mereka muncul lagi dalam drama suara, sudah dewasa, dan sibuk menyemangati anak masing-masing.
-
-Lagu pertama pada 2011 bercerita dengan sedih tentang jalan yang berpisah. Lagu pertama generasi anak-anak bercerita tentang dua orang yang bertemu lagi. Di antara keduanya ada sekumpulan remaja yang bergulat untuk mengatakan suka, dari sebuah latihan, sepucuk surat yang tidak jadi diserahkan, sampai jarak sepuluh sentimeter. Sekarang Azuki berdiri di tempat orang tuanya pernah berdiri, dan perasaannya baru mulai tumbuh.
+Lagu pertama pada 2011 bercerita tentang Miou, yang bertanya-tanya apa jadinya kalau dulu ia lebih berani mendekati Haruki. Pada 2025, Azuki berada di sekolah yang sama, satu angkatan dengan putra Miou. Ia juga belum berani bertanya langsung kepada orang yang ia sukai. Dari lagu Ruka, kita sudah tahu bahwa perasaannya berbalas. Azuki masih harus mencari tahu sendiri.

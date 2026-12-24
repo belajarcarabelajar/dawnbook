@@ -34,7 +34,8 @@ export function embedProblems(file: string, md: string): string[] {
     if (!/\bloading="lazy"/.test(iframe)) fail('the iframe needs loading="lazy"');
   }
   for (const figure of figures) {
-    if (!/<figcaption>\s*[^<\s][^<]{20,}[\s\S]*?<\/figcaption>/.test(figure[1])) fail("the video needs a figcaption that names it and says what to look for");
+    const caption = /<figcaption>([\s\S]*?)<\/figcaption>/.exec(figure[1])?.[1].replace(/<[^>]+>/g, "").trim() ?? "";
+    if (caption.length <= 20) fail("the video needs a figcaption that names it and says what to look for");
     if (/\n[ \t]*\n/.test(figure[1])) fail("no blank line inside the video block, or Markdown breaks the HTML apart");
     if (!isProse(md.slice(0, figure.index).trimEnd().split(/\n\s*\n/).at(-1))) fail("write a paragraph right before the video that says what the reader is about to watch");
     if (!md.slice(figure.index + figure[0].length).trim()) fail("write what the video shows after it; it cannot close the chapter");

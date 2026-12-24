@@ -27,6 +27,13 @@ describe("embedProblems", () => {
     expect(embedProblems("a.md", chapter(line, "<!-- tanpa-video: -->"))).toHaveLength(1);
   });
 
+  test("a caption may set the title of the work in italics", () => {
+    const italic = VIDEO.replace(/<figcaption>/, "<figcaption><em>Hatsukoi no Ehon</em>, ");
+    expect(embedProblems("a.md", chapter("Video musik ini pendek.", italic, "Mereka duduk berjauhan."))).toEqual([]);
+    const empty = VIDEO.replace(/<figcaption>.*<\/figcaption>/, "<figcaption><em></em></figcaption>");
+    expect(embedProblems("a.md", chapter("Video musik ini pendek.", empty, "Mereka duduk berjauhan.")).join()).toContain("figcaption");
+  });
+
   test("a chapter without a video is left alone", () => {
     expect(embedProblems("a.md", chapter("Potongan video pendek membuatmu terus menggulir."))).toEqual([]);
   });

@@ -1,55 +1,55 @@
 ## Ketika Tokohnya Punya Suara
 
-Satu lagu bisa dinyanyikan oleh perangkat lunak atau oleh seorang pengisi suara, dan dua cara itu meminta hal yang berbeda dari penulis lagunya.
+Pada akhir 2013, HoneyWorks mengumumkan enam aktor yang akan mengisi suara Natsuki, Yuu, Sota, Akari, Haruki, dan Miou.
 
-HoneyWorks memulai seri ini dengan cara pertama. *Hatsukoi no Ehon* dinyanyikan GUMI, suara Vocaloid yang sudah kamu temui di bab pertama.
+Aktor semacam ini disebut pengisi suara. Pekerjaannya memerankan tokoh dengan suara saja, misalnya dalam film animasi. Bagi HoneyWorks, kedatangan mereka mengubah banyak hal. Sebelumnya lagu-lagu para tokoh ini kebanyakan dinyanyikan Vocaloid, program komputer yang menyanyikan nada dan kata yang diketik pembuat lagunya. GUMI, misalnya, menyanyikan lagu Natsuki, lalu menyanyikan lagu Sota juga. Dengan pengisi suara, setiap tokoh punya suara yang hanya miliknya. Versi Vocaloid masih dibuat juga, seperti *Tokyo Summer Session* di bab 4, yang versi aslinya dinyanyikan dua penyanyi manusia.
 
-Cara kedua membawa orang lain ke dalam lagu. Seorang pengisi suara datang dengan napas, jeda, dan tafsirnya sendiri tentang tokoh yang ia perankan. Ia bisa membaca satu baris lalu memilih untuk mengucapkannya pelan, atau setengah tertawa. Pilihan semacam itu ikut terdengar di hasil akhirnya.
+## Penggemar Mengisi Suara Natsuki dan Yuu
 
-Pada 2014, HoneyWorks menerbitkan dua album, satu untuk tiap cara. Pengisi suara lalu mengubah cara lagu ditulis dan direkam, juga cara tokoh-tokohnya dilihat oleh orang yang menggambar mereka.
+Para aktor itu mula-mula diminta berbicara. Album pertama HoneyWorks di perusahaan rekaman besar, *Zutto Mae kara Suki deshita* ("sudah lama aku menyukaimu"), terbit pada 29 Januari 2014. Semua lagunya masih dinyanyikan Vocaloid. Edisi terbatasnya membawa bonus DVD berisi cerita pendek animasi dari tiga lagu yang sudah kamu kenal, dan di sanalah tokohnya bercakap-cakap.
 
-## Tujuh Ratus Video dari Penggemar
+Pembagian perannya mengikuti tiga pasangan. Haruka Tomatsu menjadi Natsuki dan Hiroshi Kamiya menjadi Yuu. Yuki Kaji menjadi Sota, yang cemburu, dan Kana Asumi menjadi Akari. Kenichi Suzumura menjadi Haruki, sedangkan Aki Toyosaki menjadi Miou, pasangan dari *Hatsukoi no Ehon*.
 
-Bersamaan dengan rilis album pertama, penggemar juga diberi kesempatan mencoba. Lewat sebuah kampanye di Niconico, situs berbagi video Jepang, mereka bisa mengisi suara tokoh-tokoh HoneyWorks. Lebih dari 700 video masuk, dan pemutarannya mencapai 3 juta kali.
+Sebelum albumnya terbit, HoneyWorks memasang potongan cerita Natsuki di Niconico, situs video tempat lagu-lagu mereka pertama kali diunggah. Penggemar diajak mengisi sendiri suara pada adegan pengakuannya. Lebih dari 700 video masuk, dan semuanya diputar sekitar 3 juta kali. Karya terbaiknya disiarkan sebagai iklan televisi. Aku senang membayangkan ratusan orang bergantian mengucapkan pengakuan Natsuki ke mikrofon masing-masing. Mereka benar-benar sedang berlatih mengaku cinta.
 
-Mengisi suara seorang tokoh menuntut keputusan yang bisa dilewati saat kita hanya mendengarkan lagunya. Seberapa cepat ia bicara? Apakah suaranya mengecil ketika gugup? Apakah ia terdengar yakin, atau sedang pura-pura yakin? Untuk menjawabnya, kamu harus punya bayangan tentang orangnya, lengkap dengan kebiasaan yang tidak tertulis di lirik.
+## Natsuki Bernyanyi dengan Suara Haruka Tomatsu
 
-Karena itu, 700 video lebih itu bisa dibaca sebagai tanda kedekatan. Ada banyak orang yang membayangkan tokoh-tokoh ini cukup jelas untuk meminjamkan suaranya sendiri.
+Sepuluh bulan kemudian para aktor itu bernyanyi. Album kedua, *Boku ja Dame desu ka?* ("tidak bisakah aku saja?"), terbit pada 26 November 2014 dan mengambil judulnya dari pertanyaan Sota kepada Akari. Isinya lagu tokoh, artinya lagu yang dinyanyikan aktor sambil tetap menjadi tokohnya. Kaji menyanyikan rasa cemburu Sota, lalu Asumi membawakan jawaban Akari. Tomatsu menyanyikan pengakuan Natsuki, dan Kamiya menyanyikan kejadian yang sama dari sisi Yuu. Di antara lagu-lagunya ada drama suara pendek. Para anak laki-laki mengobrol sepulang sekolah, lalu giliran para gadis.
 
-## Dua Album dalam Satu Tahun
+Di bawah ini kamu bisa mendengar Tomatsu bernyanyi sebagai Natsuki. Lagunya *Kokuhaku Yokou Renshuu* ("latihan pengakuan cinta"), lagu yang sama dengan yang dinyanyikan GUMI, dan gambarnya pun sama. Natsuki berdiri di pintu sekolah dengan wajah merah, mengaku kepada Yuu, lalu menyebutnya latihan. Malamnya ia menutup muka di bak mandi. Keesokan harinya ia berdandan dan menemui Yuu sekali lagi, sampai akhirnya mengaku sungguhan. Pada gambar terakhir ia duduk di boncengan sepeda Yuu di bawah langit senja.
 
-Album debut HoneyWorks di label besar, *Zutto Mae kara Suki deshita*, terbit pada 29 Januari 2014. Isinya kumpulan lagu Vocaloid. Album itu terjual 18 ribu keping pada minggu pertama dan langsung menempati posisi keempat tangga album mingguan Oricon di Jepang.
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/RxIeyXLba8k" title="Video musik Kokuhaku Yokou Renshuu dari HoneyWorks, dinyanyikan sebagai Natsuki" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><em>Kokuhaku Yokou Renshuu</em> ("latihan pengakuan cinta"), dinyanyikan Haruka Tomatsu sebagai Natsuki, kanal resmi Sony Music (Japan). Bandingkan kalimat pengakuannya di awal dan di akhir dengan versi GUMI.</figcaption>
+</figure>
 
-Sepuluh bulan kemudian, pada 26 November 2014, terbit *Boku ja Dame desu ka?*. Kali ini isinya lagu-lagu tokoh yang dinyanyikan para pengisi suara. Posisi mingguannya sama, nomor empat.
+Kalau kamu sempat, putar lagi versi GUMI di bab 2, lalu kembali ke sini. Adegannya tetap, dan pengakuannya kini diucapkan oleh manusia.
 
-Peringkat tidak bercerita tentang siapa yang membeli atau apa yang mereka cari. Dari dua angka yang sama itu, kita hanya tahu bahwa album dengan suara manusia mencapai tempat yang pernah dicapai album Vocaloid pada awal tahun. Mengapa HoneyWorks mulai memakai pengisi suara juga belum pernah kutemukan penjelasannya, jadi biarlah itu menjadi pertanyaan terbuka.
+shito merasakan perbedaan itu saat menulis lagu. Baginya, pengisi suara membawa emosi yang tidak dimiliki Vocaloid. Kalau ia sudah tahu siapa yang akan bernyanyi, ia menulis untuk orang itu. Pada bagian ketika perasaan tokohnya tumpah, ia mengurangi musik pengiringnya supaya nuansa halus dalam suara terdengar lewat earphone. Kadang suara yang bergetar sengaja ia biarkan.
 
-Kalau kamu baru mengenal HoneyWorks, dua album ini bisa menjadi pintu masuk. Dengarkan satu lagu dari masing-masing, lalu rasakan sendiri apa yang berubah ketika yang bernyanyi adalah orang yang sedang memerankan tokoh.
+## Yuki Kaji Mengubah Nyanyian Menjadi Percakapan
 
-Yang jelas, tokoh-tokohnya kini punya pemilik suara. Natsuki Enomoto dan Yuu Setoguchi, dua nama dari *Kokuhaku Yokou Renshuu*, diperankan Haruka Tomatsu dan Hiroshi Kamiya. Sota Mochizuki, yang sudah kamu temui di *Yakimochi no Kotae*, diperankan Yuki Kaji. Orang-orang yang bekerja bersama ketiga pengisi suara ini ikut terpengaruh.
+Seorang aktor juga bisa mengusulkan cara lain untuk membawakan lagu. Itu terjadi pada *Konyaku Sensou* ("perang pertunangan"), lagu tahun 2020 untuk Yuu, Sota, dan Haruki. Kali ini ketiganya keluar dari cerita sekolah. Videonya berupa sandiwara panggung yang kocak, lengkap dengan tirai merah dan penonton.
 
-## Musik yang Memberi Tempat
+Haruki menjadi pencuri, Sota menjadi detektif, dan Yuu menjadi raja. Si pencuri menggondol cincin berlian. Siapa yang memegang cincin itu bisa bertunangan dengan sang putri. Detektif melapor kepada raja dan menawarkan diri untuk menangkap pencurinya. Lalu ia bertanya, untuk bertunangan dengan sang putri, tidak bisakah ia saja. Itu pertanyaan Sota kepada Akari dulu, yang menjadi judul album kedua tadi, dan sekarang ia mengajukannya kepada seorang raja. Raja menyuruhnya membuktikan ucapannya. Mereka terus berkejaran, sementara sang putri tampak tidak peduli, dan sampai lagunya habis perang itu belum selesai.
 
-Bagi shito, pengisi suara membawa emosi yang tidak dimiliki Vocaloid. Cara kerjanya ikut menyesuaikan. Ketika sudah tahu siapa yang akan bernyanyi, ia menulis lagu untuk orang itu. Salah satu caranya adalah membuat musik pengiringnya lebih tenang supaya nuansa kecil dalam suara bisa terdengar.
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/dKyjWeyeWDE" title="Video musik Konyaku Sensou dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><em>Konyaku Sensou</em> ("perang pertunangan"), kanal resmi HoneyWorks. Lihat balon kata yang muncul di layar, tandanya tokoh itu sedang berbicara.</figcaption>
+</figure>
 
-Misalnya, seorang teman bercerita kepadamu di kantin yang ramai. Kamu menangkap kata-katanya, tetapi getar kecil di ujung kalimatnya hilang ditelan suara piring dan obrolan meja sebelah. Pindahkan cerita yang sama ke bangku taman yang sepi, dan kamu bisa mendengar bagian mana yang berat ia ucapkan.
+Gom, yang menulis musiknya, menyerahkan contoh rekaman yang dinyanyikan biasa saja. Kaji, pemeran Sota, lalu bertanya. Kalau Sota merasa begini, bolehkah barisnya diucapkan sebagai dialog? Gom mempersilakannya. Suzumura, pemeran Haruki, dan Kamiya, pemeran Yuu, merekam sesudahnya dan membalas dialog Kaji, sehingga lagunya menjadi percakapan bertiga.
 
-Pengiring yang tenang bekerja seperti bangku taman itu. Penulis lagu menahan diri di satu bagian agar penyanyinya punya ruang. Keputusan seperti ini lebih mudah diambil kalau ia sudah tahu siapa yang akan berdiri di depan mikrofon.
+Gom juga ingat kejadian serupa dalam rekaman lagu yang dibawakan beberapa tokoh. Kaji merekam paling dulu dan mengucapkan bagiannya sebagai percakapan. Rekan-rekannya harus ikut berbicara, sebab dialog tidak akan jalan kalau lawan bicaranya terus bernyanyi. Vocaloid tidak akan pernah mengajukan usul seperti itu.
 
-## Giliran Pertama Yuki Kaji
+## Yamako Menggambar Sambil Mengingat Suara Mereka
 
-Cerita dari Gom memperlihatkan pengaruh yang datang dari arah lain, yaitu dari dalam ruang rekaman. Ada sebuah lagu yang dibawakan beberapa tokoh, dan Yuki Kaji merekam bagiannya paling dulu. Baris yang semula untuk dinyanyikan ia ubah menjadi dialog yang diucapkan. Karena ia sudah memulai begitu, para pengisi suara yang merekam sesudahnya melakukan hal serupa.
+Suara para aktor sampai juga ke meja gambar Yamako. Dalam wawancara pada Desember 2020, ia berkata bahwa suara itu membuat watak para tokoh lebih kuat dan bayangannya tentang mereka lebih mantap. Baginya, akting Tomatsu adalah Natsuki itu sendiri. Bayangannya tentang Yuu sedikit berubah. Setelah mendengar Kamiya, Yamako membayangkannya sebagai pemuda yang lebih kalem dan lebih mirip kakak laki-laki. Setiap kali menggambar mereka, ia mendengar suara para aktor di kepalanya.
 
-Satu keputusan dari orang pertama ikut membentuk lagu itu sampai selesai. Andai urutan rekamannya lain, hasilnya mungkin juga lain. Pendengar yang menerima lagu jadinya bisa saja tidak menyadari bahwa bagian percakapan itu bermula dari orang yang merekam lebih dulu.
+Jadi pengaruhnya berjalan dua arah. Yamako memberi wajah kepada lagu, dan suara para aktor memantapkan bayangannya tentang tokoh yang ia gambar.
 
-Di sini perbedaan dengan perangkat lunak terasa paling nyata. Vocaloid menyanyikan apa yang diketikkan kepadanya. Seorang aktor bisa melihat baris yang sama dan memilih untuk mengucapkannya. Dalam lagu ini, pilihan itu lalu diikuti rekan-rekannya.
-
-## Suara yang Mengubah Gambar
-
-Yamako menggambar tokoh-tokoh ini, jadi mudah mengira bahwa ia sudah selesai mengenal mereka ketika para aktor datang. Dalam wawancara pada Desember 2020, ia menceritakan hal yang berbeda. Suara para aktor memperkuat kepribadian tokohnya dan membuat bayangannya tentang mereka semakin mantap.
-
-Untuk Natsuki, suara dan tokoh sudah menyatu. Bagi Yamako, akting Haruka Tomatsu adalah Natsuki itu sendiri. Pada Yuu, suara membawa perubahan. Lewat Hiroshi Kamiya, Yuu menjadi lebih keren dan lebih mirip seorang kakak di mata orang yang menggambarnya. Suara yang satu meneguhkan gambaran yang sudah ada, sedangkan suara yang lain menggesernya sedikit.
-
-Biasanya kita membayangkan urutannya lurus. Gambar dibuat, lalu seseorang mencari suara yang cocok dengan wajah itu. Pengalaman Yamako menunjukkan bahwa pengaruhnya bisa berbalik, sebab suara yang cocok ikut memantapkan bayangan tentang tokohnya.
-
-Pada akhir 2020 itu ia bercerita bahwa suara mereka terngiang di kepalanya ketika ia menggambar. Tokoh yang dulu bernyanyi lewat perangkat lunak kini ikut hadir di meja kerjanya, dengan suara orang yang memerankannya.
+Pada musim semi 2016, enam aktor yang sama kembali memerankan mereka. Natsuki akan mengaku kepada Yuu sekali lagi, kali ini di layar bioskop.

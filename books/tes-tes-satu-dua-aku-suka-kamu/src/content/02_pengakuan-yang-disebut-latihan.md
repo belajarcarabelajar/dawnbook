@@ -1,51 +1,54 @@
 ## Pengakuan yang Disebut Latihan
 
-Tes mikrofon dan sebuah latihan sama-sama memberi tahu siapa saja yang mendengarnya bahwa yang ini belum sungguhan. Orang yang mengetuk mikrofon lalu berkata "tes, tes, satu dua" belum memulai acaranya. Kalau suaranya pecah, tidak ada yang mengingatnya sebagai kegagalan. Judul buku ini meminjam bunyi itu, lalu menaruh kalimat yang jauh lebih berat di belakangnya.
+*Kokuhaku Yokou Renshuu* adalah lagu tentang gadis SMA yang menyatakan cinta kepada teman masa kecilnya, lalu buru-buru bilang bahwa itu cuma latihan.
 
-HoneyWorks punya lagu yang berdiri tepat di antara latihan dan pengakuan sungguhan. Judulnya *Kokuhaku Yokou Renshuu*, artinya "latihan pengakuan", dan yang diakui di sini adalah rasa suka. Lagu ini diunggah pada 27 Oktober 2012. shito menulis lirik dan musiknya, Yamako membuat gambarnya, dan yang bernyanyi lagi-lagi GUMI.
+Judulnya berarti "latihan pengakuan cinta". Seperti lagu di bab 1, ini video musik animasi buatan HoneyWorks, diunggah hampir setahun kemudian, dan suara GUMI kembali menjadi penyanyinya. Judul buku ini juga berangkat dari sini. Sebelum acara dimulai, orang biasa mengetuk mikrofon dan berkata "tes, tes, satu dua". Semua yang mendengar tahu bahwa ucapan itu belum dihitung. Gadis dalam lagu ini ingin kalimat "aku suka kamu" diperlakukan seperti itu juga, sebagai tes suara yang boleh dilupakan.
 
-## Natsuki Menarik Ucapannya
+## Natsuki Berbohong kepada Yuu di Pintu Sekolah
 
-Natsuki Enomoto menyukai Yuu Setoguchi, teman masa kecilnya. Ia menyatakan perasaan itu, tidak sanggup jujur sampai selesai, lalu bilang bahwa yang barusan cuma latihan. Sesudahnya, hubungan mereka jadi canggung.
+Gadis itu Natsuki Enomoto, teman Miou di klub seni rupa. Ia periang, makannya banyak, suka menggambar komik, dan selalu memakai celana olahraga di balik roknya. Rambutnya dikonde tinggi, jadi ia gampang dikenali di video ini. Anak laki-laki yang ia sukai adalah Yuu Setoguchi, ketua klub film tempat Haruki bergabung. Yuu ramah kepada semua orang dan tidak sadar bahwa banyak yang menyukainya. Natsuki dan Yuu berteman sejak kecil. Sekarang mereka duduk di kelas tiga SMA, tahun terakhir sebelum lulus.
 
-Profil resmi Natsuki membuatnya gampang disukai. Sepanjang tahun ia memakai celana olahraga di balik roknya. Ia suka menggambar manga dan makannya banyak. Dari tiga hal kecil itu, kesan yang kutangkap adalah gadis yang tidak repot menjaga penampilan. Karena itu aku tersentuh ketika gadis seperti ini tidak sanggup menuntaskan satu kalimat.
+Lagunya langsung mulai dengan pengakuan. Di pintu sekolah, di antara loker sepatu, Natsuki memejamkan mata, mukanya merah padam, dan ia bilang bahwa sudah lama ia menyukai Yuu. Yuu berdiri diam. Matanya tertutup rambut, jadi kita tidak bisa membaca wajahnya.
 
-Yang ia hadapi memang orang yang sudah lama dikenalnya. Menyatakan suka kepada orang yang baru kamu temui paling jauh berakhir dengan rasa malu. Kepada teman sejak kecil, taruhannya lain. Ada kebiasaan bersama yang sudah menumpuk bertahun-tahun, dan satu kalimat bisa membuat semuanya terasa berbeda besok pagi.
+Natsuki tidak tahan dengan diam itu. Sebentar kemudian ia pura-pura bersiul dan bilang bahwa tadi hanya latihan. Ia malah menggoda Yuu, bertanya apakah Yuu sempat kaget dan mengira itu serius. Yuu membalas bahwa kalau begini terus ia bisa jadi serius sungguhan. Natsuki salah tingkah dan mengibas-ngibaskan tangan di belakang punggung Yuu.
 
-## Rasa Aman dari Satu Kata
+Natsuki lalu mengajak Yuu pulang sambil mampir dulu di jalan, seolah tidak ada apa-apa. Namun kebohongannya butuh cerita tambahan. Kalau tadi latihan, harus ada orang lain yang akan menerima pengakuan aslinya. Maka Natsuki berjanji besok akan menyatakan cinta kepada orang yang ia suka, dan meminta Yuu mendukungnya.
 
-Aku tidak tahu mengapa shito menulis cerita seperti ini, dan aku tidak menemukan penjelasannya. Yang berikut ini renunganku sendiri sebagai pendengar.
+Aku paham kenapa kata "latihan" menggoda Natsuki. Pengakuan menunggu jawaban, sedangkan latihan tidak perlu dijawab. Natsuki jadi aman dari penolakan. Sayangnya, dengan kata yang sama ia juga menutup kesempatan Yuu untuk bilang ya.
 
-Latihan biasanya diumumkan sebelum mulai. Dalam cerita ini pengumumannya datang terlambat, setelah kalimatnya telanjur keluar. Kata "latihan" dipakai untuk mengubah sesuatu yang sudah terjadi, mirip orang yang terpeleset lalu berlagak memang mau duduk di situ.
+## Latihan Terakhir Natsuki Keesokan Harinya
 
-Aku paham kenapa kata itu menggoda. Sebuah pengakuan menunggu jawaban, dan masa menunggu itulah yang menakutkan. Begitu pengakuan diberi nama latihan, tidak ada lagi yang perlu dijawab. Penolakan tidak punya tempat untuk datang.
+Malamnya Natsuki gelisah. Ia berendam di bak mandi sambil menekan kedua pipinya, lalu membenamkan muka sampai mulutnya di bawah air. Di ponsel lipatnya ia mengetik sebuah permintaan untuk besok, tanpa mengisi nama penerimanya. Diam-diam ia berharap Yuu menebak sendiri bahwa latihan itu bohong. Kemudian muncul gambar-gambar masa kecilnya, disusun seperti lembar komik. Natsuki kecil belajar meniup suling, Natsuki memakai seragam SMP, lalu Natsuki yang sekarang berdiri lagi di pintu sekolah tadi. Ia berteman dengan Yuu selama masa itu, dan semuanya ia pertaruhkan dengan satu kalimat.
 
-Masalahnya, jawaban "ya" ikut kehilangan tempat. Misalnya kamu mengirim pesan yang terlalu jujur kepada seseorang, lalu buru-buru menambahkan bahwa pesan tadi salah kirim. Kamu selamat dari balasan yang kamu takuti. Balasan yang kamu harapkan ikut hilang, sebab orang itu sekarang menanggapi cerita salah kirimmu, sementara pesan aslinya menggantung tanpa ada yang berani menyentuhnya.
+Paginya, ramalan bintang di TV menyebut bintangnya paling beruntung hari itu dan menyarankan sebuah gantungan kecil sebagai pembawa untung. Biasanya Natsuki tidak peduli pada ramalan. Hari ini tangannya penuh dengan gantungan semacam itu. Ia juga memakai lipstik dan merapikan rambut.
 
-Barangkali dari situ rasa canggung tumbuh. Dua orang menyimpan kalimat yang sama, dan salah satunya sudah meminta agar kalimat itu dianggap tidak ada.
+Di sekolah ia menahan lengan Yuu dan minta latihan satu kali lagi, yang terakhir. Ia mengucapkan kata suka berulang-ulang. Yuu tersenyum dan memberinya semangat untuk menghadapi orang yang ia suka.
 
-## Satu Latihan Lagi Keesokan Harinya
+Saat itulah Natsuki berhenti pura-pura. Dengan mata terpejam dan suara gemetar, ia minta maaf karena sudah berbohong dan mengaku bahwa sejak dulu orang yang ia sukai adalah Yuu. Yuu tertawa lebar dan menjawab bahwa perasaannya sama.
 
-Di dalam lagunya, kebohongan itu berumur pendek. Keesokan harinya si gadis meminta satu latihan terakhir, lalu memakainya untuk mengatakan yang sebenarnya dan meminta maaf karena sudah berbohong. Perasaannya diterima.
+Lagunya ditutup dengan mereka berboncengan sepeda di bawah langit jingga. Natsuki bertanya-tanya apakah Yuu bisa mendengar degup jantungnya, lalu ia malah ingin Yuu mendengarnya. Seluruh kebohongannya hanya berumur satu malam. Dalam lagu, novel, dan film sesudahnya, mereka memang menjadi pasangan. Film animasinya, yang akan kita bahas di bab 7, memperpanjang kebohongan itu dan melibatkan teman sekelas yang juga menyukai Natsuki.
 
-Aku suka jalan pulang yang ia pilih. Ia kembali lewat kata yang kemarin dipakainya untuk bersembunyi. Permintaan untuk berlatih sekali lagi terdengar ringan, cukup ringan untuk diucapkan orang yang masih takut, dan dari sana ia punya kesempatan kedua untuk berkata jujur. Kata yang sama melindunginya pada hari pertama dan mengantarnya pada hari kedua.
+Sekarang kamu bisa menontonnya sendiri, selama dua menit empat puluh detik, dari pengakuan pertama sampai mereka pulang naik sepeda.
 
-Permintaan maafnya juga penting buatku. Ia bisa saja langsung mengulang pengakuannya dan berharap urusan kemarin terlupakan. Dengan mengaku telah berbohong, ia mengembalikan arti kalimat yang pertama. Yang terucap kemarin memang sungguhan, dan sekarang tidak ada lagi yang menutupinya.
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/YNkL6A1WRY8" title="Video musik Kokuhaku Yokou Renshuu dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Kokuhaku Yokou Renshuu ("latihan pengakuan cinta"), kanal resmi HoneyWorks. Lihat warnanya, yang hilang ketika Natsuki mulai berbohong dan kembali ketika ia akhirnya jujur.</figcaption>
+</figure>
 
-## Pengakuan yang Menular ke Penonton
+Warna itu mudah terlewat pada tontonan pertama. Pengakuan pertama digambar dengan warna jingga yang hangat. Begitu Natsuki menyebut kata latihan, gambarnya menjadi hampir hitam putih, terus begitu sepanjang malam dan pagi. Warnanya baru kembali di pengakuan kedua. Sejak awal video ini sudah memberi tahu mana ucapan Natsuki yang benar.
 
-Lagu ini lahir pada masa HoneyWorks mengejar target satu lagu baru setiap bulan supaya makin banyak orang mendengar karya mereka. Di antara lagu-lagu kelompoknya, shito memilih yang satu ini sebagai lagu yang berkesan.
+## Penonton Niconico Ikut Menyatakan Cinta
 
-Penonton rupanya sependapat. Pada November 2013, sekitar setahun setelah lagunya diunggah, situs video Niconico menyebutnya lagu yang mewakili HoneyWorks. Banyak orang membuat versi nyanyian dan tarian mereka sendiri. Lalu muncul gelombang yang lebih berani, yaitu orang-orang yang mengunggah pengakuan cinta mereka sendiri. Saat itu video yang berkaitan dengan HoneyWorks sudah ditonton lebih dari 20 juta kali secara keseluruhan.
+*Kokuhaku Yokou Renshuu* diunggah ke situs video Niconico pada 27 Oktober 2012. shito, salah satu penulis lagu HoneyWorks, membuat lagu dan liriknya. Yamako membuat gambarnya. Waktu itu mereka mengejar target satu lagu baru setiap bulan supaya makin banyak orang mengenal karya mereka. Ketika ditanya lagu mana yang paling berkesan, shito memilih yang ini, dan yang ia ceritakan adalah komentar penontonnya. Mereka ingin tahu lanjutan kisah itu dan meminta versi dari sisi anak laki-lakinya.
 
-Hitungan untuk lagunya sendiri, per Desember 2026, sekitar 2,26 juta kali di situs yang sama. *Hatsukoi no Ehon*, lagu pertama dalam rangkaian ini, ada di kisaran 1,15 juta, jadi lagu tentang latihan itu ditonton kira-kira dua kali lipatnya.
+Sebagian penonton melangkah lebih jauh. Di Niconico, orang biasa mengunggah video "mencoba menyanyikan" atau "mencoba menarikan" lagu kesukaan mereka, dan video seperti itu bermunculan untuk lagu ini. Lalu ada jenis baru yang ikut ramai, yaitu "mencoba menyatakan cinta". Setahun setelah lagunya terbit, pengelola Niconico menyebutnya lagu yang mewakili HoneyWorks. Aku suka bagian ini. Lagu tentang gadis yang takut jujur malah diikuti orang-orang yang mencoba menyatakan cinta.
 
-Dari semua hal tadi, yang paling lama kupikirkan adalah gelombang pengakuan itu. Aku membayangkan sebuah lagu bisa memberi perlindungan yang mirip dengan kata "latihan". Orang yang mengaku sambil menumpang lagu yang sedang ramai masih bisa berkata bahwa ia cuma ikut-ikutan. Ini dugaanku saja, dan aku tidak tahu berapa banyak dari mereka yang kemudian mendapat jawaban.
+## Arti Tes, Tes, Satu Dua pada Judul Buku
 
-## Latihan yang Terlalu Jujur
+Sekarang kita kembali ke judul buku ini. Di dalam lagu Natsuki tidak ada mikrofon. Adegan berikut ini murni gambaranku sendiri.
 
-"Satu dua" cocok untuk mengetes mikrofon karena isinya kosong. Kamu boleh mengulangnya sepuluh kali, salah hitung, atau berhenti di tengah, dan tidak ada yang berubah di antara kamu dan orang yang duduk di depan panggung. Kalimat "aku suka kamu" tidak bisa diperlakukan begitu. Isinya sudah penuh sejak pertama kali diucapkan, dan sebutan apa saja yang ditempelkan sesudahnya datang terlambat.
+Aku membayangkan Natsuki berdiri di panggung aula sekolah yang masih sepi. Ia mengetuk mikrofon, berkata "tes, tes, satu dua", lalu kelepasan menambahkan "aku suka kamu". Ia mengira mikrofonnya belum menyala. Padahal suaranya sudah keluar dari pengeras, dan di salah satu kursi ada Yuu yang mendengar semuanya. Natsuki boleh saja menyebutnya tes suara. Kalimatnya sudah telanjur sampai.
 
-Begitu juga dengan Natsuki. Rasa sukanya kepada Yuu sudah benar pada pengakuan pertama. Yang keliru adalah nama yang ia berikan setelahnya.
-
-Dan mikrofonnya sudah menyala sejak tadi. Suaranya keluar dari pengeras di ujung ruangan, sampai ke kursi tempat seorang teman masa kecil duduk. Ia ikut mendengar.
+Kembali ke cerita aslinya, Yuu mendengar pengakuan itu dan percaya bahwa itu cuma latihan. Apa yang ia pikirkan selama satu malam itu? HoneyWorks menjawabnya dengan satu lagu lagi, kali ini dari sisi Yuu.

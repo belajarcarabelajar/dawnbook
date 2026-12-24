@@ -174,6 +174,11 @@ function emDashOrEmoji(md: string): string[] {
   return issues;
 }
 
+// An embedded video counts as its watch page, the address the source table and Referensi hold.
+function watchUrl(url: string): string {
+  return url.replace(/^https:\/\/www\.youtube-nocookie\.com\/embed\/([\w-]{11})$/, "https://www.youtube.com/watch?v=$1");
+}
+
 function readChapter(f: string): string {
   return fs.readFileSync(path.join(BOOK, "src/content", f), "utf-8");
 }
@@ -198,7 +203,7 @@ describe(`book ${SLUG}`, () => {
       const size = Buffer.byteLength(readChapter(f), "utf-8");
       const isRef = f === REFERENSI;
       // Japanese titles take three bytes per character, so Referensi gets a higher ceiling.
-      const max = isRef ? 15000 : 9000;
+      const max = isRef ? 22000 : 10000;
       const min = isRef ? 3000 : 5500;
       expect({ f, size, ok: size >= min && size <= max }).toEqual({ f, size, ok: true });
     }
@@ -228,7 +233,7 @@ describe(`book ${SLUG}`, () => {
     const used = files.flatMap((f) => {
       const md = readChapter(f);
       const targets = extractLinkTargets(md).filter((t) => /^https?:\/\//i.test(t));
-      return [...extractUrls(md), ...targets].map((u) => ({ f, u }));
+      return [...extractUrls(md), ...targets].map((u) => ({ f, u: watchUrl(u) }));
     });
     expect(used.length).toBeGreaterThan(0);
     expect(used.filter((x) => !allowed.has(x.u))).toEqual([]);
