@@ -26,7 +26,7 @@ Ceritanya sederhana, dan kamu bisa mengikutinya tanpa membaca sebelas bab sebelu
 
 ## Nama Keluarga yang Sudah Kamu Kenal
 
-Azuki memakai nama Mochizuki karena ia putri Sota Mochizuki dan Akari Hayasaka. Ruka memakai nama Setoguchi, begitu juga Kiyotake. Keduanya putra Yuu Setoguchi dan Natsuki Enomoto, pasangan yang kisahnya dimulai dari pengakuan cinta yang disebut latihan. Ada pula Reo Serizawa, anak Haruki Serizawa. Reo sepertinya suka membuat film, seperti ayahnya.
+Azuki memakai nama Mochizuki karena ia putri Sota Mochizuki dan Akari Hayasaka. Ruka memakai nama Setoguchi, begitu juga satu tokoh baru lain bernama Kiyotake. Keduanya putra Yuu Setoguchi dan Natsuki Enomoto, pasangan yang kisahnya dimulai dari pengakuan cinta yang disebut latihan. Ada pula Reo Serizawa, anak Haruki Serizawa. Reo sepertinya suka membuat film, seperti ayahnya.
 
 Dengan begitu, *Ima, Koi ga Hajimare* mempertemukan dua keluarga yang orang tuanya sudah punya lagu masing-masing. Nama keluarga bekerja seperti catatan kecil di pinggir halaman. Pendengar baru bisa melewatinya, sedangkan pendengar lama mungkin berhenti sebentar dan tersenyum. Catatan itu juga bisa dibaca dari arah sebaliknya. Dari Azuki, kamu bisa mundur ke *Yakimochi no Kotae* untuk bertemu ayah dan ibunya, lalu ke *Kokuhaku Yokou Renshuu* untuk bertemu ayah dan ibu Ruka.
 

@@ -12,7 +12,7 @@ Kakak Mona bernama Sena Narumi. Mona mengagumi Sena, tetapi ia juga terus diband
 
 Mona sendiri penggemar idol yang setia. Jadi, ia mengenal dunia itu dari dua arah, sebagai orang yang mendukung dan sebagai orang yang didukung. Kalau kamu juga punya idol kesayangan, sisi pertama itu mungkin terasa dekat.
 
-Kisah mona lalu hadir dalam beberapa bentuk. Edisi pertama album tahun 2018 tadi disertai novel ringan setebal 105 halaman yang mengangkat *Watashi, Idol Sengen*. Video *Fansa* keluar pada Juni 2019 dan ditonton 2,6 juta kali dalam tiga minggu. Mulai 15 Januari 2020, *Watashi, Idol Sengen* hadir sebagai manga web penuh warna di Piccoma, yang dibaca dengan menggulir layar ke bawah. Album pertama mona menyusul pada 25 Agustus 2021. Dalam tiga setengah tahun, gadis dari satu video musik sudah bisa kamu temui di novel, manga, dan albumnya sendiri.
+Kisah mona lalu hadir dalam beberapa bentuk. Edisi pertama album tahun 2018 tadi disertai novel ringan setebal 105 halaman yang mengangkat *Watashi, Idol Sengen*. Video lagu mona berjudul *Fansa* keluar pada Juni 2019 dan ditonton 2,6 juta kali dalam tiga minggu. Mulai 15 Januari 2020, *Watashi, Idol Sengen* hadir sebagai manga web penuh warna di Piccoma, yang dibaca dengan menggulir layar ke bawah. Album pertama mona menyusul pada 25 Agustus 2021. Dalam tiga setengah tahun, gadis dari satu video musik sudah bisa kamu temui di novel, manga, dan albumnya sendiri.
 
 ## Pelari Gawang yang Menjadi Manajer Magang
 
@@ -36,7 +36,7 @@ Versi Kapi menempati nomor satu di tangga lagu TikTok Billboard Japan untuk paru
 
 Misalnya, kamu membuka TikTok dan melihat seseorang berdandan sambil diiringi *Kawaikute Gomen*. Kamu bisa menikmati video itu sampai habis tanpa tahu siapa Chutan. Orang di layar sedang bercerita tentang dirinya sendiri, dan lagu itu cukup menemaninya.
 
-Lagu itu sudah bisa berjalan tanpa ceritanya, dan akibatnya terasa sampai ke para tokohnya. shito mengatakan orang-orang bercanda bahwa si penggemar sudah lebih terkenal daripada LIP×LIP. Candaan itu lucu karena urutannya terbalik. Biasanya penggemar yang mengenalkan idolnya kepada orang lain, sedangkan kali ini si penggemar sendiri yang dikenal lebih dulu.
+Lagu itu sudah bisa berjalan tanpa ceritanya, sampai-sampai muncul candaan tentang tokohnya. shito mengatakan orang-orang bercanda bahwa si penggemar sudah lebih terkenal daripada LIP×LIP. Candaan itu lucu karena urutannya terbalik. Biasanya penggemar yang mengenalkan idolnya kepada orang lain, sedangkan kali ini si penggemar sendiri yang dikenal lebih dulu.
 
 Di dalam cerita, keadaannya tidak ikut berubah. Yamako menjelaskan bahwa Chutan di sana masih seorang penggemar biasa yang bekerja keras di kafe maid yang kurang dikenal. Ramainya lagu di dunia kita tidak ikut masuk ke tempat kerjanya. Pendengar yang datang dari TikTok lalu mencari ceritanya akan menemukan gadis yang masih sibuk bekerja, seolah lagunya belum pernah dipakai siapa-siapa.
 

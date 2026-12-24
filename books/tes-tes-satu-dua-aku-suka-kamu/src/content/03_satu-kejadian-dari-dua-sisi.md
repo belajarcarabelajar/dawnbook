@@ -12,7 +12,7 @@ Dorongan untuk mendengar pihak laki-laki datang juga dari pendengar. shito berce
 
 Pada 17 November 2012, tiga minggu setelah lagu latihan itu, *Kokuhaku Yokou Renshuu -another story-* diunggah. Keterangan lagunya menyebutnya sebagai sudut pandang laki-laki dari lagu asli. Liriknya ditulis shito bersama Gom, musiknya dibuat shito, dan yang menyanyikannya adalah Kagamine Len, yang juga suara Vocaloid.
 
-Istilah *another story* berarti cerita yang lain, dan HoneyWorks sudah memakainya lebih dulu untuk *Hatsukoi no Ehon*. Untuk Natsuki dan Yuu, nama itu terasa pas. Kejadiannya satu, orangnya sama, tetapi begitu tempat berdirinya dipindah, bagian yang terasa berat ikut berpindah.
+Istilah *another story* berarti cerita yang lain, dan HoneyWorks sudah memakai istilah itu lebih dulu untuk versi *Hatsukoi no Ehon* dari sisi Haruki. Untuk Natsuki dan Yuu, nama itu terasa pas. Kejadiannya satu, orangnya sama, tetapi begitu tempat berdirinya dipindah, bagian yang terasa berat ikut berpindah.
 
 ## Yuu Percaya bahwa Itu Latihan
 
@@ -20,7 +20,7 @@ Dalam lagunya, Yuu sudah lama menyukai Natsuki. Karena itu kata latihan terdenga
 
 Yuu memang tidak tahu. Tidak ada keterangan bahwa ia diam-diam menebak isi hati Natsuki, dan profil resminya menggambarkan dia sebagai orang yang tidak sadar bahwa dirinya disukai banyak orang. Gambaran itu cocok dengan sikapnya di lagu ini. Ia menerima kata latihan apa adanya, dan kemungkinan bahwa pengakuan itu ditujukan kepadanya luput dari perhatiannya.
 
-Dilihat dari luar, senyum orang yang memberi semangat bisa terbaca sebagai tanda bahwa ia baik-baik saja. Setelah mendengar lagu Yuu, kamu tahu bahwa senyum itu butuh usaha, dan sesudahnya sulit mendengarkan lagu pertama dengan cara yang sama. Ketika pengakuan yang sungguhan akhirnya datang, ia masih menutupi perasaannya dan berpura-pura tenang.
+Dilihat dari luar, senyum orang yang memberi semangat bisa terbaca sebagai tanda bahwa ia baik-baik saja. Setelah mendengar lagu Yuu, kamu tahu bahwa senyum itu butuh usaha, dan sesudahnya sulit mendengarkan lagu pertama dengan cara yang sama. Ketika pengakuan yang sungguhan akhirnya datang, Yuu masih menutupi perasaannya dan berpura-pura tenang.
 
 Jadi ada dua orang yang saling suka, dan keduanya sibuk menyembunyikan hal yang sama. Natsuki memakai kata latihan, Yuu memakai senyum. Resah mereka berbeda. Natsuki menyimpan pengakuan yang sebenarnya sudah terucap, sedangkan Yuu menyimpan dugaan bahwa ada orang lain yang disukai Natsuki.
 
@@ -42,6 +42,6 @@ Kalau berhenti di situ, kita tahu banyak tentang cemburu Sota dan sedikit sekali
 
 Kedua pasangan lagu itu punya susunan yang sama. Lagu pertama diberikan kepada orang yang bergerak, yaitu Natsuki dengan latihannya dan Sota dengan ajakannya ke ruang kelas. Lagu kedua diberikan kepada orang yang didatangi. Dalam cerita tentang pengakuan cinta, orang kedua ini mudah dianggap sebagai pemberi jawaban saja, seolah tugasnya selesai begitu ia berkata ya atau tidak.
 
-Lagu Yuu memperlihatkan betapa ramainya isi kepala orang yang mendengar pengakuan itu. Ia menyimpan rasa sukanya sendiri, pertanyaan yang tidak berani ia ajukan, dan senyum yang ia pasang untuk menyemangati Natsuki. Semua itu berlangsung bersamaan dengan pengakuan Natsuki, dan lagu pertama saja tidak cukup untuk menampung keduanya.
+Lagu Yuu memperlihatkan betapa ramainya isi kepala orang yang mendengar pengakuan itu. Ia menyimpan rasa sukanya sendiri, pertanyaan yang tidak berani ia ajukan, dan senyum yang ia pasang untuk menyemangati Natsuki. Semua itu berlangsung bersamaan dengan pengakuan Natsuki, dan lagu pertama saja tidak cukup untuk menampung semuanya.
 
 Kalau kamu ingin mencobanya, putar *Kokuhaku Yokou Renshuu* lebih dulu, lalu lanjutkan dengan versi Yuu. Setelah itu, putar lagi lagu pertama. Natsuki masih menyebutnya latihan, dan sekarang kamu tahu apa yang didengar Yuu.

@@ -1,13 +1,12 @@
 ## Pengakuan yang Disebut Latihan
 
-Tes mikrofon dan latihan menyampaikan pesan yang sama kepada siapa saja yang mendengar, yaitu bahwa yang ini belum sungguhan. Orang yang mengetuk mikrofon lalu berkata "tes, tes, satu dua" belum memulai acaranya. Kalau suaranya pecah, tidak ada yang mengingatnya sebagai kegagalan. Judul buku ini meminjam bunyi itu, lalu menaruh kalimat yang jauh lebih berat di belakangnya.
+Tes mikrofon dan sebuah latihan sama-sama memberi tahu siapa saja yang mendengarnya bahwa yang ini belum sungguhan. Orang yang mengetuk mikrofon lalu berkata "tes, tes, satu dua" belum memulai acaranya. Kalau suaranya pecah, tidak ada yang mengingatnya sebagai kegagalan. Judul buku ini meminjam bunyi itu, lalu menaruh kalimat yang jauh lebih berat di belakangnya.
 
 HoneyWorks punya lagu yang berdiri tepat di antara latihan dan pengakuan sungguhan. Judulnya *Kokuhaku Yokou Renshuu*, artinya "latihan pengakuan", dan yang diakui di sini adalah rasa suka. Lagu ini diunggah pada 27 Oktober 2012. shito menulis lirik dan musiknya, Yamako membuat gambarnya, dan yang bernyanyi lagi-lagi GUMI.
 
 ## Natsuki Menarik Ucapannya
 
-Natsuki Enomoto menyukai Yuu Setoguchi, teman masa kecilnya. Ia menyatakan perasaan itu, tidak sanggup jujur sampai selesai, lalu bilang bahwa yang barusan cuma latihan. Sesudahnya, hubungan mereka jadi canggung. Begitulah cerita ini diringkas secara resmi untuk novel anak yang diangkat dari filmnya.
-
+Natsuki Enomoto menyukai Yuu Setoguchi, teman masa kecilnya. Ia menyatakan perasaan itu, tidak sanggup jujur sampai selesai, lalu bilang bahwa yang barusan cuma latihan. Sesudahnya, hubungan mereka jadi canggung.
 Profil resmi Natsuki membuatnya gampang disukai. Sepanjang tahun ia memakai celana olahraga di balik roknya. Ia suka menggambar manga dan makannya banyak. Dari tiga hal kecil itu, kesan yang kutangkap adalah gadis yang tidak repot menjaga penampilan. Karena itu aku tersentuh ketika gadis seperti ini tidak sanggup menuntaskan satu kalimat.
 
 Yang ia hadapi memang orang yang sudah lama dikenalnya. Menyatakan suka kepada orang yang baru kamu temui paling jauh berakhir dengan rasa malu. Kepada teman sejak kecil, taruhannya lain. Ada kebiasaan bersama yang sudah menumpuk bertahun-tahun, dan satu kalimat bisa membuat semuanya terasa berbeda besok pagi.
@@ -20,7 +19,7 @@ Latihan biasanya diumumkan sebelum mulai. Dalam cerita ini pengumumannya datang 
 
 Aku paham kenapa kata itu menggoda. Sebuah pengakuan menunggu jawaban, dan masa menunggu itulah yang menakutkan. Begitu pengakuan diberi nama latihan, tidak ada lagi yang perlu dijawab. Penolakan tidak punya tempat untuk datang.
 
-Masalahnya, pintu yang sama juga dilewati jawaban "ya". Misalnya kamu mengirim pesan yang terlalu jujur kepada seseorang, lalu buru-buru menambahkan bahwa pesan tadi salah kirim. Kamu selamat dari balasan yang kamu takuti. Balasan yang kamu harapkan ikut hilang, sebab orang itu sekarang menanggapi cerita salah kirimmu, sementara pesan aslinya menggantung tanpa ada yang berani menyentuhnya.
+Masalahnya, jawaban "ya" ikut kehilangan tempat. Misalnya kamu mengirim pesan yang terlalu jujur kepada seseorang, lalu buru-buru menambahkan bahwa pesan tadi salah kirim. Kamu selamat dari balasan yang kamu takuti. Balasan yang kamu harapkan ikut hilang, sebab orang itu sekarang menanggapi cerita salah kirimmu, sementara pesan aslinya menggantung tanpa ada yang berani menyentuhnya.
 
 Barangkali dari situ rasa canggung tumbuh. Dua orang menyimpan kalimat yang sama, dan salah satunya sudah meminta agar kalimat itu dianggap tidak ada.
 

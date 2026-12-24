@@ -10,7 +10,7 @@ Dengan gambaran itu, kamu sudah punya bekal untuk masuk ke *Suki ni Naru Sono Sh
 
 Hina adalah adik Yuu Setoguchi. Kotaro adalah adik Natsuki Enomoto. Keduanya berteman sejak kecil dan masuk ke SMA Sakuragaoka bersama-sama. Hina datang ke sana untuk menyusul Koyuki, kakak kelasnya semasa SMP. Jadi sejak awal masa SMA, Kotaro berjalan di samping gadis yang sedang mengejar orang lain.
 
-Orang yang dipandang Koyuki dari ujung depan barisan adalah Natsuki, kakak Kotaro. Natsuki sendiri menyukai Yuu, kakak Hina. Selain Koyuki, semua orang di barisan itu ternyata berasal dari dua keluarga saja. Gadis yang disukai Koyuki adalah kakak dari teman masa kecil Hina, dan pemuda yang disukai gadis itu adalah kakak Hina sendiri.
+Orang yang dipandang Koyuki dari ujung depan barisan adalah Natsuki, kakak Kotaro. Natsuki sendiri menyukai Yuu, kakak Hina. Selain Koyuki, semua orang dalam rangkaian ini, dari Kotaro sampai Yuu, ternyata berasal dari dua keluarga saja. Gadis yang disukai Koyuki adalah kakak dari teman masa kecil Hina, dan pemuda yang disukai gadis itu adalah kakak Hina sendiri.
 
 Hubungan mereka lebih mudah diikuti dalam gambar, dengan setiap panah berarti “menyukai”.
 
@@ -38,7 +38,7 @@ Sesudah memahami semua itu, Hina memutuskan untuk menyatakan perasaannya. Urutan
 
 Paling belakang berarti paling jarang terlihat. Kotaro sudah lama menyukai Hina, dan perasaan itu tidak berbalas. Gilirannya untuk bicara datang dalam novel terbitan 2019. Saat mereka duduk di kelas dua, dalam karyawisata sekolah, ia memanggil Hina untuk menyatakan perasaannya. Ucapannya terpotong. Sesudah itu, Hina tidak lagi menatap matanya.
 
-Dalam barisan tadi, memanggil Hina berarti memintanya menoleh. Kotaro berhasil sebentar, lalu tatapan itu menghilang, padahal selama ini ia berdiri di dekat Hina sebagai teman yang dikenalnya sejak kecil. Pengakuan yang terpotong memang serba tanggung. Ia sudah terlalu jauh untuk ditarik kembali dan belum cukup utuh untuk dijawab. Misalnya, kamu mengajak seorang teman bicara berdua, lalu bel masuk berbunyi sebelum kalimatmu selesai. Keesokan harinya kalian sama-sama merasa ada yang hampir terucap, dan tidak ada yang tahu cara memulainya lagi. Penolakan yang jelas barangkali lebih mudah ditanggung.
+Dalam barisan tadi, memanggil Hina berarti memintanya menoleh. Sesudah panggilan itu Hina justru makin jauh, padahal selama ini Kotaro ada di dekatnya sebagai teman sejak kecil. Pengakuan yang terpotong memang serba tanggung. Ia sudah terlalu jauh untuk ditarik kembali dan belum cukup utuh untuk dijawab. Misalnya, kamu mengajak seorang teman bicara berdua, lalu bel masuk berbunyi sebelum kalimatmu selesai. Keesokan harinya kalian sama-sama merasa ada yang hampir terucap, dan tidak ada yang tahu cara memulainya lagi. Penolakan yang jelas barangkali lebih mudah ditanggung.
 
 Untungnya, cerita mereka tidak berhenti di situ. Kotaro dan Hina kemudian menyanyi berdua, antara lain dalam lagu dari tahun 2019, 2022, dan 2024. Kalau kamu bertanya apakah Hina akhirnya menoleh, jawabannya ya. Dalam seri ini keduanya termasuk pasangan yang akhirnya bersama.
 

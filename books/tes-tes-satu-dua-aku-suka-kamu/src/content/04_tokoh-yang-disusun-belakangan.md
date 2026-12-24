@@ -47,4 +47,4 @@ Nama serinya, Confession Executive Committee atau Kokuhaku Jikkou Iinkai, cocok 
 
 Setelah tahu semua ini, kamu masih bisa mendengarkan *Hatsukoi no Ehon* sebagai satu lagu yang utuh. Sekolah yang datang kemudian hanya memberinya tetangga.
 
-shito sendiri ingin satu lagu terasa seperti selesai membaca satu manga shojo, komik Jepang yang ditujukan bagi remaja perempuan. Dengan keinginan seperti itu, jarak dari lagu ke buku sudah pendek. Para tokohnya kini punya nama, teman, dan sekolah, sedangkan sebuah lagu selesai dalam beberapa menit. Apa saja yang bisa ditampung sebuah buku ketika lagunya sudah kehabisan waktu?
+shito ingin orang yang selesai mendengarkan satu lagunya merasa seperti baru menamatkan satu manga shojo. Dengan keinginan seperti itu, jarak dari lagu ke buku sudah pendek. Para tokohnya kini punya nama, teman, dan sekolah. Apa saja yang bisa ditampung sebuah buku ketika lagunya sudah kehabisan waktu?

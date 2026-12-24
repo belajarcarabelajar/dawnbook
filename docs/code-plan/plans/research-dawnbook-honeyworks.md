@@ -174,7 +174,7 @@ Given name first, family name second. HoneyWorks, Gom, shito (lower case), Yamak
 
 - Any lyric, quoted or translated.
 - Yuu knowing that the confession was not a rehearsal.
-- Hina telling Koyuki aloud, or Hina and Kotaro ending up as a couple.
+- Hina telling Koyuki aloud.
 - What the first film shows in its last scene; whether Miou and Haruki become a couple in the TV series.
 - A reason for the move to voice actors, for the change of novelist, for the ten centimetres, or for writing Kawaikute Gomen.
 - Member colours, blood types, school years of mona, the origin of the series name.

@@ -10,13 +10,13 @@ Dua pertanyaan muncul dari situ. Siapa yang mengubah lagu menjadi ratusan halama
 
 Jilid pertamanya terbit pada 1 Februari 2014 di Kadokawa Beans Bunko. Judulnya diambil dari lagu yang diceritakan ulang di dalamnya, *Kokuhaku Yokou Renshuu*. Toko Fujitani menulis naskahnya, Yamako membuat gambarnya, dan idenya datang dari HoneyWorks. Lagunya sendiri keluar pada 27 Oktober 2012, jadi perjalanan dari lagu ke buku memakan waktu sekitar lima belas bulan.
 
-Inti lagu itu muat dalam satu kalimat. Natsuki Enomoto menyatakan suka kepada Yuu Setoguchi, lalu menyebut pengakuannya sebagai latihan. Satu kejadian seperti itu cukup untuk sebuah lagu. Buku setebal 264 halaman punya tempat untuk lebih banyak cerita, dan Fujitani mengisinya juga dengan bahan dari *Hatsukoi no Ehon* dan *Yakimochi no Kotae*. Tiga lagu yang keluar pada tiga tahun berbeda akhirnya bertemu di antara dua sampul.
+Inti lagu itu muat dalam satu kalimat. Natsuki Enomoto menyatakan suka kepada Yuu Setoguchi, lalu menyebut pengakuannya sebagai latihan. Satu kejadian seperti itu cukup untuk sebuah lagu. Buku setebal 264 halaman punya tempat untuk lebih banyak cerita, dan Fujitani mengisinya juga dengan bahan dari *Hatsukoi no Ehon* dan *Yakimochi no Kotae*. Tiga lagu itu, yang pernah berbagi satu buku tipis, kali ini dijalin menjadi satu cerita panjang.
 
 Pertemuan itu mengubah cara orang masuk ke ceritanya. Pendengar bisa menyukai satu lagu dan tidak tahu bahwa ada dua lagu lain. Pembaca mendapat ketiganya sekaligus. Orang yang membeli jilid pertama itu sebelum mengenal nama HoneyWorks bisa mencari lagunya belakangan. Orang yang sudah hafal lagunya menempuh arah sebaliknya. Keduanya tetap bisa mengobrol tentang orang-orang yang sama, dan tidak ada yang perlu merasa datang terlambat.
 
 ## Orang yang Menulis Kalimatnya
 
-Menulis lagu dan menulis buku ratusan halaman adalah dua keterampilan yang berbeda. HoneyWorks membagi pekerjaan itu sejak awal. Gom dan shito mengawasi ceritanya, sedangkan kalimat demi kalimat dikerjakan oleh penulis profesional. Jurnalis perbukuan Ichishi Iida, dalam tulisannya pada Januari 2020, menganggap pembagian kerja ini sebagai salah satu dari dua alasan novelnya bertahan lama. Itu analisisnya sendiri, dan alasan keduanya akan kita temui sebentar lagi.
+Menulis lagu dan menulis buku ratusan halaman adalah dua keterampilan yang berbeda. HoneyWorks membagi pekerjaan itu sejak awal. Gom dan shito mengawasi ceritanya, sedangkan kalimat demi kalimat dikerjakan oleh penulis profesional. Jurnalis perbukuan Ichishi Iida, dalam tulisannya pada Januari 2020, menganggap pembagian kerja ini sebagai salah satu dari dua alasan novelnya bertahan lama. Itu analisisnya sendiri, dan alasan yang kedua akan kita temui sebentar lagi.
 
 Bagi pembaca, pembagian itu memperjelas siapa yang merangkai ceritanya. Pada jilid pertama, HoneyWorks memberi idenya dan Fujitani memilih kata-katanya. Kalau ada kalimat yang kamu sukai di buku itu, orang yang patut kamu ingat adalah Fujitani.
 

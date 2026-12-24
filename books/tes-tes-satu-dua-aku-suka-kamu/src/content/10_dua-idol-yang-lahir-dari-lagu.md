@@ -30,7 +30,7 @@ Kisah pembentukan unit ini akhirnya menjadi film. *HoneyWorks 10th Anniversary L
 
 Yamako dan Gom membicarakan film itu dengan *SPICE* pada bulan yang sama. Yamako mengangkat sebuah adegan latihan. Yujiro kehabisan napas, lalu Aizo mengajaknya berlatih di tempat kesukaan Aizo sendiri. Kepada Yujiro ia mengatakan bahwa latihan kabukinya selama ini tidak sia-sia.
 
-Coba ingat siapa yang mengucapkannya. Yujiro datang sebagai anak yang tidak terpilih di bidang yang ia latih, dan pengakuan itu keluar dari mulut orang yang bertengkar dengannya di tempat audisi. Gom sendiri melihat sesuatu yang dekat dalam diri Yujiro, yakni perselisihan yang ia alami dengan orang tuanya soal musik. Seorang idol gambar ternyata bisa memuat sepotong pengalaman pembuatnya.
+Coba ingat siapa yang mengucapkannya. Yujiro datang sebagai anak yang tidak terpilih di bidang yang ia latih, dan pengakuan itu keluar dari mulut orang yang bertengkar dengannya di tempat audisi. Gom sendiri merasa dekat dengan Yujiro, sebab ia pun pernah berselisih dengan orang tuanya soal musik. Seorang idol gambar ternyata bisa memuat sepotong pengalaman pembuatnya.
 
 ## Panggung untuk Tokoh Gambar
 

@@ -2,10 +2,10 @@
 
 Satu lagu bisa dinyanyikan oleh perangkat lunak atau oleh seorang pengisi suara, dan dua cara itu meminta hal yang berbeda dari penulis lagunya.
 
-HoneyWorks memulai seri ini dengan cara pertama. *Hatsukoi no Ehon* dinyanyikan GUMI, salah satu suara Vocaloid. Vocaloid adalah perangkat lunak yang bernyanyi dari nada dan kata yang diketik.
+HoneyWorks memulai seri ini dengan cara pertama. *Hatsukoi no Ehon* dinyanyikan GUMI, suara Vocaloid yang sudah kamu temui di bab pertama.
 Cara kedua membawa orang lain ke dalam lagu. Seorang pengisi suara datang dengan napas, jeda, dan tafsirnya sendiri tentang tokoh yang ia perankan. Ia bisa membaca satu baris lalu memilih untuk mengucapkannya pelan, atau setengah tertawa. Pilihan semacam itu ikut terdengar di hasil akhirnya.
 
-Pada 2014, HoneyWorks menerbitkan album dengan kedua cara itu. Perpindahannya mengubah cara lagu ditulis, cara lagu direkam, dan akhirnya cara tokoh-tokohnya dilihat oleh orang yang menggambar mereka.
+Pada 2014, HoneyWorks menerbitkan dua album, satu untuk tiap cara. Pengisi suara lalu mengubah cara lagu ditulis dan direkam, juga cara tokoh-tokohnya dilihat oleh orang yang menggambar mereka.
 
 ## Tujuh Ratus Video dari Penggemar
 
@@ -25,7 +25,7 @@ Peringkat tidak bercerita tentang siapa yang membeli atau apa yang mereka cari. 
 
 Kalau kamu baru mengenal HoneyWorks, dua album ini bisa menjadi pintu masuk. Dengarkan satu lagu dari masing-masing, lalu rasakan sendiri apa yang berubah ketika yang bernyanyi adalah orang yang sedang memerankan tokoh.
 
-Yang jelas, tokoh-tokohnya kini punya pemilik suara. Natsuki Enomoto dan Yuu Setoguchi, dua nama dari *Kokuhaku Yokou Renshuu*, diperankan Haruka Tomatsu dan Hiroshi Kamiya. Sota Mochizuki, yang juga duduk di kelas tiga, diperankan Yuki Kaji. Orang-orang yang bekerja bersama ketiga pengisi suara ini ikut terpengaruh.
+Yang jelas, tokoh-tokohnya kini punya pemilik suara. Natsuki Enomoto dan Yuu Setoguchi, dua nama dari *Kokuhaku Yokou Renshuu*, diperankan Haruka Tomatsu dan Hiroshi Kamiya. Sota Mochizuki, yang sudah kamu temui di *Yakimochi no Kotae*, diperankan Yuki Kaji. Orang-orang yang bekerja bersama ketiga pengisi suara ini ikut terpengaruh.
 
 ## Musik yang Memberi Tempat
 

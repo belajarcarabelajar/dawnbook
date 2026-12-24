@@ -20,13 +20,13 @@ Orang itu Kazuya Aikawa, produser promosi di Aniplex, perusahaan yang mengedarka
 
 Rata-rata umur 30 tahun ternyata menutupi dua kelompok yang berjauhan. Kelompok intinya berumur 15 sampai 20 tahun. Kelompok kedua berumur 40 sampai 50 tahun, yaitu orang tua yang membelikan album untuk anaknya. Uangnya keluar dari dompet orang dewasa, sedangkan albumnya sampai ke tangan anak mereka. Iklan yang dibuat untuk orang berumur 30 tahun akan jatuh di tengah-tengah, di antara pendengar muda dan orang tua yang membayar.
 
-Pembeli novelnya berpola mirip. Kelompok intinya lebih muda, 10 sampai 15 tahun, ditambah kelompok seumur orang tua mereka. Setelah dua daftar itu disandingkan, pilihan untuk berbicara hanya kepada murid SMP dan SMA terasa jauh lebih masuk akal.
+Pembeli novelnya berpola mirip. Kelompok intinya lebih muda, 10 sampai 15 tahun, ditambah kelompok seumur orang tua mereka. Setelah dua pola itu disandingkan, pilihan untuk berbicara hanya kepada murid SMP dan SMA terasa jauh lebih masuk akal.
 
 Aikawa juga harus memperbaiki bayangannya sendiri. Ia mengira penggemar HoneyWorks adalah gadis kota yang pendiam. Yang ia temukan adalah murid perempuan SMP di pinggiran kota, anak-anak yang menjadi pusat pergaulan di kelasnya. Tebakan pertamanya terdengar wajar, dan mungkin akan jadi tebakanku juga. Lagu tentang orang yang sulit mengaku mudah sekali dibayangkan sebagai milik anak yang duduk sendirian di pojok.
 
 ## Tiket yang Terjangkau Uang Jajan
 
-Mengetahui siapa penontonnya baru setengah pekerjaan. Setelah itu, hal-hal kecil di sekitar film perlu disesuaikan dengan hidup mereka, dan salah satunya harga. Tiket yang dijual sebelum film tayang dipatok paling mahal 1.100 yen, karena harga yang sama terasa berbeda beratnya bagi seorang remaja.
+Mengetahui siapa penontonnya baru setengah pekerjaan. Setelah itu, hal-hal kecil di sekitar film perlu disesuaikan dengan hidup mereka, dan salah satunya harga. Tiket yang dijual sebelum film tayang dipatok paling mahal 1.100 yen, karena bagi seorang remaja, harga tiket terasa lebih berat.
 
 Misalnya, kamu masih SMP dan uang jajanmu harus cukup sampai akhir bulan. Selisih harga yang tidak dipikirkan orang dewasa bisa menentukan apakah kamu ikut menonton bersama teman-teman atau pulang duluan.
 
@@ -38,7 +38,7 @@ Tiket awal itu laku terutama di pinggiran kota dan di bioskop dalam pusat perbel
 
 Pada dua hari pertama, sekitar 50 ribu orang datang menonton, dan film ini berada di urutan kedelapan pekan itu. Posisi delapan mudah dilewatkan kalau kamu hanya membaca puncak daftar. Sebulan kemudian, 20 bioskop ditambahkan ke 60 bioskop yang memutarnya sejak awal.
 
-Pada akhirnya, penontonnya melewati 250 ribu orang dan pendapatannya melewati 300 juta yen. Bandingkan dengan angka dua hari pertama, dan terlihat bahwa sebagian besar penonton datang sesudahnya. Aku tidak bisa memastikan seberapa besar jasa iklannya. Lagu dan novelnya sudah punya penggemar sebelum film ini ada, dan tidak ada film serupa yang diiklankan ke semua umur sebagai pembanding.
+Pada akhirnya, penontonnya melewati 250 ribu orang dan pendapatannya melewati 300 juta yen. Bandingkan dengan angka dua hari pertama, dan terlihat bahwa sebagian besar penonton datang sesudahnya. Aku tidak bisa memastikan seberapa besar jasa iklannya. Lagu dan novelnya sudah punya penggemar sebelum film ini ada, dan aku tidak punya pembanding berupa film serupa yang diiklankan ke semua umur.
 
 Belakangan ada pula pemutaran yang mengajak penonton menyemangati Natsuki dengan suara keras. Biasanya kita diminta diam di dalam bioskop. Di pemutaran ini, orang-orang boleh berseru untuk tokoh yang begitu lama kesulitan mengatakan isi hatinya. Buatku, gambaran itu lebih mudah diingat daripada angka pendapatannya.
 
@@ -48,4 +48,4 @@ Setiap ajakan yang jelas alamatnya punya orang-orang yang terlewat. Seseorang be
 
 Mungkin kamu membaca bab ini sebagai orang yang dulu tidak kebagian iklannya, atau yang baru mendengar nama HoneyWorks minggu ini. Tidak apa-apa. Aikawa sendiri memulai dari titik yang sama, lalu mencari tahu siapa yang sudah lebih dulu menyukai lagu-lagu itu.
 
-Natsuki dan Yuu sudah mendapat giliran di layar lebar, dan keduanya sama-sama punya adik. Kalau kakaknya saja sampai berdalih latihan saat mengaku, bagaimana dengan adik-adik mereka ketika tiba giliran mereka jatuh cinta?
+Natsuki dan Yuu sudah mendapat giliran di layar lebar, dan keduanya sama-sama punya adik. Kalau Natsuki saja sampai berdalih latihan saat mengaku, bagaimana dengan adiknya dan adik Yuu ketika tiba giliran mereka menyatakan perasaan?
