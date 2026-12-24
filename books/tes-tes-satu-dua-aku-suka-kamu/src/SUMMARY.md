@@ -1,0 +1,15 @@
+# Summary
+
+- [Lagu tentang Jalan yang Berpisah](content/01_lagu-tentang-jalan-yang-berpisah.md)
+- [Pengakuan yang Disebut Latihan](content/02_pengakuan-yang-disebut-latihan.md)
+- [Satu Kejadian dari Dua Sisi](content/03_satu-kejadian-dari-dua-sisi.md)
+- [Tokoh yang Disusun Belakangan](content/04_tokoh-yang-disusun-belakangan.md)
+- [Lagu yang Menjadi Novel](content/05_lagu-yang-menjadi-novel.md)
+- [Ketika Tokohnya Punya Suara](content/06_ketika-tokohnya-punya-suara.md)
+- [Film untuk Penonton Belasan Tahun](content/07_film-untuk-penonton-belasan-tahun.md)
+- [Cinta yang Saling Membelakangi](content/08_cinta-yang-saling-membelakangi.md)
+- [Jarak Sepuluh Sentimeter](content/09_jarak-sepuluh-sentimeter.md)
+- [Dua Idol yang Lahir dari Lagu](content/10_dua-idol-yang-lahir-dari-lagu.md)
+- [Dari mona sampai Kawaikute Gomen](content/11_dari-mona-sampai-kawaikute-gomen.md)
+- [Game yang Tutup dan Generasi Baru](content/12_game-yang-tutup-dan-generasi-baru.md)
+- [Referensi](content/13_referensi.md)

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1500" width="1000" height="1500">
+<defs>
+<pattern id="mesh" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect x="4" y="4" width="14" height="14" rx="3" fill="#6b4478"/></pattern>
+<clipPath id="head"><path d="M-74 -350C-104 -400 -108 -450 -96 -488C-80 -540 -42 -562 0 -562C42 -562 80 -540 96 -488C108 -450 104 -400 74 -350Z"/></clipPath>
+<clipPath id="body"><path d="M-36 -52L-60 -322H60L36 -52Z"/></clipPath>
+</defs>
+<rect width="1000" height="1500" fill="#19b086"/>
+<path d="M434 716C398 644 330 582 244 582C120 582 56 690 58 818C62 1030 300 1150 512 1304C730 1150 940 1010 940 812C940 686 866 596 750 596C662 596 600 636 548 690L500 760Z" fill="#fff4e2"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M528 706C505 768 466 778 434 716C398 644 330 582 244 582C120 582 56 690 58 818C62 1030 300 1150 512 1304C590 1361 588 1440 518 1440C440 1440 424 1366 512 1304C730 1150 940 1010 940 812C940 686 866 596 750 596C662 596 600 636 548 690" transform="translate(12 16)" stroke="#2a1033" stroke-width="32" opacity=".2"/>
+<path d="M528 706C505 768 466 778 434 716C398 644 330 582 244 582C120 582 56 690 58 818C62 1030 300 1150 512 1304C590 1361 588 1440 518 1440C440 1440 424 1366 512 1304C730 1150 940 1010 940 812C940 686 866 596 750 596C662 596 600 636 548 690" stroke="#2a1033" stroke-width="32"/>
+<path d="M528 706C505 768 466 778 434 716C398 644 330 582 244 582C120 582 56 690 58 818C62 1030 300 1150 512 1304C590 1361 588 1440 518 1440C440 1440 424 1366 512 1304C730 1150 940 1010 940 812C940 686 866 596 750 596C662 596 600 636 548 690" transform="translate(-4 -6)" stroke="#6b4478" stroke-width="6"/>
+<g stroke-linecap="butt"><path d="M383.8 1214.7C426.2 1243.8 469.6 1273.2 512 1304C547.1 1329.7 566 1359.8 569.8 1385.1" stroke="#2a1033" stroke-width="32"/>
+<path d="M321.2 1171.2C382.5 1214.7 448.4 1257.8 512 1304C566.6 1343.9 582 1394.6 562.3 1421.4" transform="translate(-4 -6)" stroke="#6b4478" stroke-width="6"/></g>
+</g>
+<path transform="translate(544 726) rotate(30) scale(1.08)" d="M-25 0V-52H-36L-60 -322H-76V-362C-104 -400 -108 -450 -96 -488C-80 -540 -42 -562 0 -562C42 -562 80 -540 96 -488C108 -450 104 -400 76 -362V-322H60L36 -52H25V0Z" fill="#2a1033" opacity=".2"/>
+<g transform="translate(528 706) rotate(30) scale(1.08)">
+<rect x="-25" y="-58" width="50" height="66" rx="9" fill="#f7d9c6"/>
+<path d="M-25 -36H25M-25 -16H25" stroke="#6b4478" stroke-width="6"/>
+<path d="M-36 -52L-60 -322H60L36 -52Z" fill="#2a1033"/>
+<path clip-path="url(#body)" d="M-22 -40L-42 -330H-18L-8 -40Z" fill="#6b4478"/>
+<rect x="-13" y="-262" width="26" height="62" rx="13" fill="#ffb08a"/><circle cx="0" cy="-246" r="9" fill="#2a1033"/>
+<g clip-path="url(#head)"><rect x="-120" y="-570" width="240" height="230" fill="#f7d9c6"/><rect x="-120" y="-570" width="240" height="230" fill="url(#mesh)"/>
+<path d="M30 -570C70 -500 60 -400 20 -340H130V-570Z" fill="#2a1033" opacity=".35"/>
+<path d="M-112 -450C-60 -430 60 -430 112 -450" fill="none" stroke="#2a1033" stroke-width="20"/></g>
+<rect x="-76" y="-362" width="152" height="42" rx="12" fill="#2a1033"/><path d="M-62 -341H62" stroke="#ffb08a" stroke-width="7" stroke-linecap="round"/>
+</g>
+<text data-slot="title" data-font="dm-sans-700" x="62" y="134" font-size="62" fill="#2a1033">Tes,</text>
+<text data-slot="title" data-font="dm-sans-700" x="62" y="236" font-size="90" fill="#2a1033">Tes,</text>
+<text data-slot="title" data-font="dm-sans-700" x="60" y="362" font-size="114" fill="#2a1033">Satu Dua,</text>
+<text data-slot="title" data-font="dm-serif-display-400i" x="500" y="910" font-size="186" fill="#d6205f" stroke="#d6205f" stroke-width="5" text-anchor="middle">Aku Suka</text>
+<text data-slot="title" data-font="dm-serif-display-400i" x="512" y="1084" font-size="202" fill="#d6205f" stroke="#d6205f" stroke-width="5" text-anchor="middle">Kamu</text>
+<text data-slot="subtitle" data-font="dm-sans-700" x="62" y="1346" font-size="36" fill="#2a1033">Kisah HoneyWorks,</text>
+<text data-slot="subtitle" data-font="dm-sans-700" x="62" y="1391" font-size="36" fill="#2a1033">dari satu lagu</text>
+<text data-slot="subtitle" data-font="dm-sans-700" x="62" y="1436" font-size="36" fill="#2a1033">ke semesta cerita</text>
+<text data-slot="author" data-font="dm-sans-700" x="938" y="1436" font-size="36" fill="#2a1033" text-anchor="end">Iwan Kurniawan</text>
+</svg>

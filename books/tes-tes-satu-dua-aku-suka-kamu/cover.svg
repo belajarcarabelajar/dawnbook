@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 630 630" width="630" height="630">
+  <defs>
+    <radialGradient id="cone" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.35" stop-color="#3a2158"/>
+      <stop offset="1" stop-color="#8d68bd"/>
+    </radialGradient>
+    <clipPath id="body"><rect x="-245" y="-165" width="490" height="340" rx="20"/></clipPath>
+  </defs>
+  <rect width="630" height="630" fill="#8781e0"/>
+  <circle cx="315" cy="285" r="442" fill="#9691ea"/>
+  <circle cx="315" cy="285" r="384" fill="#8781e0"/>
+  <circle cx="315" cy="285" r="326" fill="#a5a0f2"/>
+  <circle cx="315" cy="285" r="270" fill="#8f8ae6"/>
+  <circle cx="315" cy="285" r="218" fill="#bab6fa"/>
+
+  <rect x="-233" y="-143" width="490" height="340" rx="20" fill="#5a50b0" transform="translate(315 285) rotate(-8)"/>
+
+  <!-- audio cable: leaves the envelope at the left and ends in a plug -->
+  <path d="M160 466C84 500 88 602 186 590C268 580 306 551 390 567" fill="none" stroke="#5a50b0" stroke-width="13"/>
+  <g transform="translate(382 565.5) rotate(10.8)" fill="#5a50b0">
+    <rect x="0" y="-10" width="20" height="20" rx="4"/>
+    <rect x="16" y="-18" width="66" height="36" rx="7"/>
+    <path d="M82-9H138L150 0L138 9H82Z"/>
+  </g>
+  <path d="M154 455C78 489 82 591 180 579C262 569 300 540 384 556" fill="none" stroke="#2a1640" stroke-width="13"/>
+  <g transform="translate(376 554.5) rotate(10.8)">
+    <rect x="0" y="-10" width="20" height="20" rx="4" fill="#2a1640"/>
+    <rect x="16" y="-18" width="66" height="36" rx="7" fill="#ff5a3c"/>
+    <path d="M82-9H138L150 0L138 9H82Z" fill="#fff5e6"/>
+    <path d="M100-9H109V9H100ZM122-9H131V9H122Z" fill="#2a1640"/>
+  </g>
+
+  <g transform="translate(315 285) rotate(-8)">
+    <g clip-path="url(#body)">
+      <rect x="-245" y="-165" width="490" height="340" fill="#f8dfc9"/>
+      <path d="M-245 175L-22-10Q0-28 22-10L245 175Z" fill="#fff1df"/>
+      <path d="M-245-151L-24 36Q0 56 24 36L245-151V-165H-245Z" fill="#d9ad94"/>
+      <path d="M-245-165L-24 20Q0 40 24 20L245-165Z" fill="#fffaf0"/>
+    </g>
+    <!-- loudspeaker in the place of the wax seal -->
+    <circle cx="10" cy="14" r="144" fill="#cf9f88"/>
+    <circle r="144" fill="#ff5a3c"/>
+    <g fill="#2a1640">
+      <circle r="122"/>
+      <circle cx="94" cy="94" r="7"/>
+      <circle cx="-94" cy="94" r="7"/>
+      <circle cx="94" cy="-94" r="7"/>
+      <circle cx="-94" cy="-94" r="7"/>
+    </g>
+    <path d="M-109.5-15A110.5 110.5 0 0 1-15-109.5" fill="none" stroke="#8d68bd" stroke-width="7" stroke-linecap="round"/>
+    <circle r="98" fill="url(#cone)"/>
+    <circle r="80" fill="none" stroke="#2a1640" stroke-opacity="0.55" stroke-width="5"/>
+    <path d="M0 56C-38 29-60 7-60-19C-60-40-46-52-29-52C-16-52-6-45 0-34C6-45 16-52 29-52C46-52 60-40 60-19C60 7 38 29 0 56Z" fill="#1d0d30" transform="translate(6 9)"/>
+    <path d="M0 56C-38 29-60 7-60-19C-60-40-46-52-29-52C-16-52-6-45 0-34C6-45 16-52 29-52C46-52 60-40 60-19C60 7 38 29 0 56Z" fill="#ff5a3c"/>
+    <path d="M-43-16C-43-28-37-36-27-37" fill="none" stroke="#ffc9b3" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>

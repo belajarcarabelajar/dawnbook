@@ -1,0 +1,28 @@
+{
+  "type": "object-metaphor",
+  "subtitle": "Kisah HoneyWorks, dari satu lagu ke semesta cerita",
+  "concept": "A stage microphone lies on a jade green floor and its slack cable has fallen into the outline of a heart, with one loop left at the tip. The title is the sound check itself: 'Tes, Tes, Satu Dua,' starts small in a plain sans serif beside the microphone and grows word by word, then 'Aku Suka Kamu' fills the heart in a big, warm italic, as if the voice changed when the real words came. Fresh green instead of the usual pink keeps it young, and the raspberry red is saved for the confession alone.",
+  "palette": [
+    "#19b086",
+    "#2a1033",
+    "#fff4e2",
+    "#d6205f",
+    "#ffb08a",
+    "#6b4478",
+    "#f7d9c6"
+  ],
+  "fonts": [
+    "dm-serif-display-400i",
+    "dm-sans-700"
+  ],
+  "motifs": [
+    {
+      "what": "A confession of love passed off as a rehearsal, like a microphone check",
+      "chapter": "content/02_pengakuan-yang-disebut-latihan.md"
+    },
+    {
+      "what": "A single microphone waiting on a stage",
+      "chapter": "content/10_dua-idol-yang-lahir-dari-lagu.md"
+    }
+  ]
+}
