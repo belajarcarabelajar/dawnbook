@@ -413,13 +413,13 @@ Three staid reviewers: chapters 01 to 06, chapters 07 to 12 with Referensi, and 
 
 ### Task D1
 
-- [ ] Branch pushed and pull request open.
+- [x] Branch pushed, pull request #347 open with `Refs #346`.
 
 Commit by explicit path, push, open the pull request with `Refs` to the plan issue. Merge and deploy wait for the owner's own request.
 
 ### Task S1
 
-- [ ] Debt sweep, ledger, memory and closeout question.
+- [x] Debt sweep found no code debt (no `defer:` marker in the new files); ledger committed, project memory updated; closeout question asked with the pull request open.
 
 Debt sweep, learning ledger, memory, closeout question.
 
