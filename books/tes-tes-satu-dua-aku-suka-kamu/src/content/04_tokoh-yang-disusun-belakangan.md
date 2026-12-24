@@ -29,7 +29,7 @@ Natsuki memancing Yuu dengan bilang bahwa minggu depan ada pesta kembang api. Yu
 
 Sota menyodorkan minumannya kepada Akari yang kehausan, lalu keduanya salah tingkah karena sadar akan minum dari kaleng yang sama. Akari membalas dengan kue kering buatan sendiri. Miou dan Haruki paling banyak diam. Mereka berjalan berdampingan dengan tangan yang hampir bersentuhan, dan masing-masing menyembunyikan tangannya, sampai Miou memberanikan diri menarik ujung lengan baju Haruki. Ketika kembang api meledak di langit, Sota menggenggam tangan Akari dan Akari membalas genggamannya.
 
-Video berikut digambar oleh tujuh ilustrator, termasuk Yamako dari HoneyWorks, jadi wajah tokohnya sedikit berubah dari adegan ke adegan. Dalam video ini yang bernyanyi GUMI dan flower, dua suara Vocaloid, perangkat lunak penyanyi yang kita temui di bab 1. Pada hari yang sama HoneyWorks juga mengunggah versi yang dinyanyikan dua penyanyi manusia.
+Video berikut digambar oleh tujuh ilustrator, termasuk Yamako dari HoneyWorks, jadi wajah tokohnya sedikit berubah dari adegan ke adegan. Dalam video ini yang bernyanyi GUMI dan flower, dua suara Vocaloid, perangkat lunak penyanyi yang kita temui di bab 1. Pada hari video ini diunggah, HoneyWorks juga mengunggah versi yang dinyanyikan dua penyanyi manusia.
 
 <figure class="dawnbook-video">
 <div class="embed-responsive">
@@ -62,6 +62,6 @@ Adegan yang paling ia utamakan adalah pengakuan cinta. Suasananya selalu tegang,
 
 ## Adik Yuu dan Adik Natsuki Ikut Masuk
 
-Setelah sekolahnya ada, tokoh baru lebih mudah diperkenalkan lewat tokoh lama. Yuu punya adik perempuan bernama Hina. Natsuki punya adik laki-laki bernama Kotaro. Di kelas Natsuki ada Koyuki Ayase, anak laki-laki pendiam yang senang membicarakan manga dengannya. Ketiganya nanti mendapat lagu dan cerita sendiri. Hina akan menyukai Koyuki, Koyuki menyukai Natsuki, dan Kotaro menyukai Hina.
+Setelah sekolahnya ada, tokoh baru lebih mudah diperkenalkan lewat tokoh lama. Yuu punya adik perempuan bernama Hina. Natsuki punya adik laki-laki bernama Kotaro. Di angkatan Natsuki ada Koyuki Ayase, anak laki-laki pendiam yang senang membicarakan manga dengannya. Ketiganya nanti mendapat lagu dan cerita sendiri. Hina akan menyukai Koyuki, Koyuki menyukai Natsuki, dan Kotaro menyukai Hina.
 
 shito ingin orang yang selesai mendengarkan satu lagu HoneyWorks merasa seperti habis membaca satu jilid shojo manga, komik cinta remaja. Lalu datang tawaran untuk membuat novel sungguhan. Enam murid SMA Sakuragaoka pun berpindah ke halaman buku, dan judulnya kembali *Kokuhaku Yokou Renshuu*.

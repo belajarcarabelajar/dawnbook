@@ -54,7 +54,7 @@ Mereka berteduh di rumah Haruki dan memutar DVD tadi. Haruki kecil sedang mereka
 
 ## Tujuh Tahun Menunggu Haruki Pulang
 
-Haruki jadi berangkat. Setelah upacara kelulusan, sehari sebelum terbang, ia dan Miou tinggal berdua di kelas dan memenuhi papan tulis dengan mimpi masing-masing. Mereka sama-sama menyembunyikan bahwa mereka tidak ingin berpisah. Miou sempat menulis kata suka kecil-kecil di luar pandangan Haruki. Tidak ada yang mengucapkannya, dan sepuluh sentimeter itu masih ada.
+Haruki jadi berangkat. Setelah upacara kelulusan, sehari sebelum terbang, ia dan Miou tinggal berdua di kelas dan memenuhi papan tulis dengan mimpi masing-masing. Mereka sama-sama menyembunyikan bahwa mereka tidak ingin berpisah. Miou sempat menulis kata suka dengan tulisan mungil di tempat yang tidak dilihat Haruki. Tidak ada yang mengucapkannya, dan sepuluh sentimeter itu masih ada.
 
 Setelah itu Miou menonton DVD lain, titipan Yuu, teman Haruki di klub film. Di dalamnya Haruki meminta maaf kepada klubnya karena film kelulusan mereka, yang semula akan memakai lukisan cinta itu, tidak jadi diselesaikan. Ia belum menemukan akhir cerita yang bisa membuat Miou tersenyum dari hati. Miou terharu, lalu bertekad menunggunya.
 

@@ -2,7 +2,7 @@
 
 Pada akhir 2013, HoneyWorks mengumumkan enam aktor yang akan mengisi suara Natsuki, Yuu, Sota, Akari, Haruki, dan Miou.
 
-Aktor semacam ini disebut pengisi suara. Pekerjaannya memerankan tokoh dengan suara saja, misalnya dalam film animasi. Bagi HoneyWorks, kedatangan mereka mengubah banyak hal. Sebelumnya lagu-lagu para tokoh ini kebanyakan dinyanyikan Vocaloid, program komputer yang menyanyikan nada dan kata yang diketik pembuat lagunya. GUMI, misalnya, menyanyikan lagu Natsuki, lalu menyanyikan lagu Sota juga. Dengan pengisi suara, setiap tokoh punya suara yang hanya miliknya. Versi Vocaloid masih dibuat juga, seperti *Tokyo Summer Session* di bab 4, yang punya versi manusia dan versi Vocaloid.
+Aktor semacam ini disebut pengisi suara. Pekerjaannya memerankan tokoh dengan suara saja, misalnya dalam film animasi. Bagi HoneyWorks, kedatangan mereka mengubah banyak hal. Sebelumnya lagu-lagu para tokoh ini kebanyakan dinyanyikan Vocaloid, program komputer yang menyanyikan nada dan kata yang diketik pembuat lagunya. GUMI, misalnya, menyanyikan lagu Natsuki, lalu menyanyikan lagu Sota juga. Dengan pengisi suara, setiap tokoh punya suara yang hanya miliknya. Vocaloid juga masih dipakai. *Tokyo Summer Session* di bab 4, misalnya, terbit dalam versi Vocaloid dan versi penyanyi manusia.
 
 ## Penggemar Mengisi Suara Natsuki dan Yuu
 
@@ -14,7 +14,7 @@ Sebelum albumnya terbit, HoneyWorks memasang potongan cerita Natsuki di Niconico
 
 ## Natsuki Bernyanyi dengan Suara Haruka Tomatsu
 
-Sepuluh bulan kemudian para aktor itu bernyanyi. Album kedua, *Boku ja Dame desu ka?* ("tidak bisakah aku saja?"), terbit pada 26 November 2014 dan mengambil judulnya dari pertanyaan Sota kepada Akari. Isinya lagu tokoh, artinya lagu yang dinyanyikan aktor sambil tetap menjadi tokohnya. Kaji menyanyikan rasa cemburu Sota di lagu pembuka, dan Asumi membawakan sisi Akari di lagu penutup. Di antara keduanya, Tomatsu menyanyikan pengakuan Natsuki, dan Kamiya menyanyikan kejadian yang sama dari sisi Yuu. Di antara lagu-lagunya ada drama suara pendek. Para anak laki-laki mengobrol sepulang sekolah, lalu giliran para gadis.
+Sepuluh bulan kemudian para aktor itu bernyanyi. Album kedua, *Boku ja Dame desu ka?* ("tidak bisakah aku saja?"), terbit pada 26 November 2014 dan mengambil judulnya dari pertanyaan Sota kepada Akari. Isinya lagu tokoh, artinya lagu yang dinyanyikan aktor sambil tetap menjadi tokohnya. Kaji menyanyikan rasa cemburu Sota di lagu pembuka, dan Asumi membawakan sisi Akari di lagu penutup. Di antara keduanya, Tomatsu menyanyikan pengakuan Natsuki, dan Kamiya menyanyikan kejadian yang sama dari sisi Yuu. Album itu juga memuat drama suara pendek, yaitu cerita yang hanya bisa didengar. Para anak laki-laki mengobrol sepulang sekolah, lalu giliran para gadis.
 
 Di bawah ini kamu bisa mendengar Tomatsu bernyanyi sebagai Natsuki. Lagunya *Kokuhaku Yokou Renshuu* ("latihan pengakuan cinta"), lagu yang sama dengan yang dinyanyikan GUMI, dan gambarnya pun sama. Natsuki berdiri di pintu sekolah dengan wajah merah, mengaku kepada Yuu, lalu menyebutnya latihan. Malamnya ia menutup muka di bak mandi. Keesokan harinya ia berdandan dan menemui Yuu sekali lagi, sampai akhirnya mengaku sungguhan. Pada gambar terakhir ia duduk di boncengan sepeda Yuu di bawah langit senja.
 

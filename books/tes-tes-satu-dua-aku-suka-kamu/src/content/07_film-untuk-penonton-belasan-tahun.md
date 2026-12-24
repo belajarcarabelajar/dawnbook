@@ -23,11 +23,11 @@ Di lagunya, kebohongan Natsuki selesai keesokan harinya. Film membuatnya jauh le
 
 ## Natsuki Pergi Menonton Konser bersama Koyuki
 
-Lalu ada Koyuki Ayase, anak laki-laki seangkatan mereka yang juga menyukai Natsuki. Ia pendiam dan ikut klub berkebun. Rambutnya panjang, ia berkacamata, dan ia sering diejek karena penampilannya. Di novel mereka akrab lewat manga, sedangkan di film lewat selera musik yang sama. Seusai libur musim panas, Koyuki datang tanpa kacamata dan dengan rambut pendek, dan para murid perempuan mendadak mengerumuninya. Ia mengubah diri supaya dilihat Natsuki.
+Lalu ada Koyuki Ayase, anak laki-laki seangkatan mereka yang juga menyukai Natsuki. Ia pendiam dan ikut klub berkebun. Rambutnya panjang, ia berkacamata, dan ia sering diejek karena penampilannya. Di novel ia akrab dengan Natsuki lewat manga, sedangkan di film lewat selera musik yang sama. Seusai libur musim panas, Koyuki datang tanpa kacamata dan dengan rambut pendek, dan para murid perempuan mendadak mengerumuninya. Ia mengubah diri supaya dilihat Natsuki.
 
 Koyuki kemudian memberi Natsuki tiket konser. Grup yang mereka tonton adalah HoneyWorks sendiri, jadi para pembuat lagunya ikut diselipkan ke dalam film. Teman-teman Natsuki menduga ajakan ini sebuah kencan. Natsuki hanya senang karena bisa menonton grup kesukaannya.
 
-Pada hari konser, Yuu datang ke rumah Natsuki dan baru tahu bahwa Natsuki akan pergi dengan Koyuki. Yuu cemburu, ucapannya jadi ketus, dan mereka bertengkar. Sepulang konser, Koyuki mengantar Natsuki sampai ke dekat rumahnya. Di sana pelukan dan pertengkaran yang sudah kamu baca di bab 5 terjadi juga, dan Yuu membawa Natsuki pulang.
+Pada hari konser, Yuu datang ke rumah Natsuki dan baru tahu bahwa Natsuki akan pergi dengan Koyuki. Yuu cemburu, ucapannya jadi ketus, dan mereka bertengkar. Sepulang konser, Koyuki mengantar Natsuki sampai ke dekat rumahnya. Di sana Koyuki memeluknya, Yuu datang, dan kedua laki-laki itu bertengkar seperti di bab 5. Yuu lalu membawa Natsuki pulang.
 
 Koyuki sadar bahwa Natsuki menyukai Yuu. Ia lalu menyemangati Sota Mochizuki, teman sekelasnya yang juga lama memendam rasa, supaya jangan menunggu sampai terlambat. Sota adalah anak pencemburu dari lagu *Yakimochi no Kotae* ("jawaban atas rasa cemburu"). Ia menurut, menyatakan perasaannya kepada Akari Hayasaka, gadis dari lagu yang sama, dan Akari mengajaknya pergi ke toko kue sepulang sekolah.
 
