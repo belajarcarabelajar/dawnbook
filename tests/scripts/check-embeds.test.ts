@@ -37,6 +37,7 @@ describe("embedProblems", () => {
   test("a chapter without a video is left alone", () => {
     expect(embedProblems("a.md", chapter("Potongan video pendek membuatmu terus menggulir."))).toEqual([]);
     expect(embedProblems("a.md", chapter("Tegangan sel saraf itu sekitar 70 mV."))).toEqual([]);
+    expect(embedProblems("a.md", chapter("Persamaan pertukaran ditulis $MV = PQ$.", "<div>\n$$\nMV = PQ\n$$\n</div>"))).toEqual([]);
   });
 
   test.each([
