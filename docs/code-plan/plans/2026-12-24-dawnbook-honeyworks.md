@@ -228,12 +228,12 @@ Source: a private topic export from the owner's personal archive (path only in t
 
 Acceptance criteria:
 
-- [ ] AC-1: 13 SUMMARY entries equal 13 files, each first heading equals its SUMMARY title.
-- [ ] AC-2: every house rule holds: no em dash, emoji, "Anda", colon heading, contrast framing or inline link in prose; chapter metas of 110 to 155 characters.
-- [ ] AC-3: no run of 16 or more shared words with the private export in any chapter, the notes or this plan, and no claim from the banned list of the notes.
-- [ ] AC-4: every URL in the book is in the source table of the notes, and Referensi carries the fan-work sentence.
-- [ ] AC-5: both covers pass their gates and the owner has seen the subtitle and the front cover.
-- [ ] AC-6: the full build exits 0 with the slug in `output/manifest.json`.
+- [x] AC-1: 13 SUMMARY entries equal 13 files, each first heading equals its SUMMARY title.
+- [x] AC-2: every house rule holds: no em dash, emoji, "Anda", colon heading, contrast framing or inline link in prose; chapter metas of 110 to 155 characters.
+- [x] AC-3: no run of 16 or more shared words with the private export in any chapter, the notes or this plan, and no claim from the banned list of the notes.
+- [x] AC-4: every URL in the book is in the source table of the notes, and Referensi carries the fan-work sentence.
+- [x] AC-5: both covers pass their gates and the owner has seen the subtitle and the front cover.
+- [x] AC-6: the full build exits 0 with the slug in `output/manifest.json`.
 
 **Traceability:**
 
@@ -401,13 +401,13 @@ The parent shows the preview image and the subtitle in chat and asks the owner. 
 
 ### Task V2
 
-- [ ] All V2 gates and the full build on the internal disk exit 0.
+- [x] All V2 gates exit 0; full build in the detached worktree on the internal disk exit 0 with the book identical to commit a0204bb1 and the slug in output/manifest.json.
 
 The run steps of the frontmatter, in order. The all-books icon and Referensi guards also run against the main checkout, which holds the premium copies.
 
 ### Task V3
 
-- [ ] Independent review ends with the verdict correct.
+- [x] Three review rounds; the last verdict, on commit 5a2a4ce7, is correct (review report).
 
 Three staid reviewers: chapters 01 to 06, chapters 07 to 12 with Referensi, and test, covers, notes and plan. The parent triages, fixes, runs the V2 gates again and writes the review report.
 
