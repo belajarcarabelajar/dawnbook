@@ -23,7 +23,7 @@ Karena orang tua mereka bersahabat, Azuki dan Ruka sering bermain bersama waktu 
 
 Kini Azuki berpapasan dengan Ruka di koridor sekolah. Ruka sudah tinggi, suaranya berat, dan ia tampak agak menakutkan. Ia bahkan tidak menoleh, dan Azuki kesal sendiri karenanya. Pada papasan ketujuh, mata mereka bertemu. Ruka menahan Azuki, menyibak poninya, dan melihat dahinya untuk memastikan bahwa gadis itu memang Azuki. Dahi itu akan muncul lagi dalam cerita dari sisi Ruka. Teman-teman Ruka menggoda mereka, dan Ruka membentak supaya tidak ada yang mengganggu Azuki.
 
-Wajah Azuki memerah. Namun orang-orang di sekitarnya mengira Ruka sudah punya pacar, dan Azuki percaya. Ia menyapa Ruka dengan sopan seperti adik kelas biasa, cepat-cepat pergi, dan menangis di mejanya.
+Wajah Azuki memerah. Namun orang-orang di sekitarnya mengira Ruka sudah punya pacar, dan Azuki percaya. Ia menyapa Ruka dengan sopan seperti adik kelas biasa, lalu menangis di mejanya.
 
 Video di bawah menceritakan semua itu dari sisi Azuki. Lagunya dinyanyikan sebagai Azuki, artinya pengisi suaranya, Rie Takahashi, bernyanyi dalam peran itu.
 
@@ -40,7 +40,7 @@ Menjelang akhir, Azuki menganggap cinta pertamanya selesai dan melepaskan kunci 
 
 Tiga minggu kemudian, HoneyWorks merilis lagu yang sama dari sisi Ruka, dengan tambahan judul *another story* ("cerita yang lain"). Cara ini sudah kita lihat pada Natsuki dan Yuu, ketika satu kejadian diceritakan oleh dua orang.
 
-Ruka ternyata tidak pernah lupa. Waktu kecil, Azuki berjanji mau menjadi pacarnya kalau mereka sudah besar. Ia juga ingat hari ketika keluarga mereka memanggang makanan di tepi sungai. Angin menjatuhkan panggangan, arang yang menyala beterbangan, dan dahi Azuki terkena luka bakar yang berbekas walaupun Ruka berusaha melindunginya. Ruka menyalahkan dirinya sejak hari itu. Ketika Azuki menghindar, ia mengira Azuki membencinya.
+Ruka ternyata tidak pernah lupa. Waktu kecil, Azuki berjanji mau menjadi pacarnya kalau mereka sudah besar. Ia juga ingat hari ketika keluarga mereka memanggang makanan di tepi sungai. Panggangan roboh, arang yang menyala beterbangan, dan dahi Azuki terkena luka bakar yang berbekas walaupun Ruka berusaha melindunginya. Ruka menyalahkan dirinya sejak hari itu. Ketika Azuki menghindar, ia mengira Azuki membencinya.
 
 Ruka juga tidak punya pacar. Azuki salah paham. Kamu bisa menonton versi Ruka sampai habis untuk melihat bagaimana Azuki mulai mengetahuinya.
 
@@ -63,7 +63,7 @@ Orang tua mereka ikut muncul dalam drama suara, cerita yang hanya bisa didengar,
 
 Sebelum bertemu anak-anak ini, penggemar bisa bermain bersama orang tua mereka dalam *HoneyWorks Premium Live*. Game ponsel itu dibuka pada November 2020. Pemain mengetuk layar mengikuti irama lagu dan membaca cerita para tokohnya.
 
-Game itu ditutup pada 31 Maret 2023, pukul tiga sore, karena pengelolanya merasa makin sulit memberi layanan yang memuaskan. Beberapa menit sebelumnya, masih ada pemain yang masuk ke ruang bermain bersama. Tokoh-tokohnya kehilangan satu tempat, lalu dua tahun kemudian mereka kembali sebagai orang tua.
+Game itu ditutup pada 31 Maret 2023, pukul tiga sore, karena pengelolanya merasa akan sulit memberi layanan yang memuaskan. Beberapa menit sebelumnya, masih ada pemain yang masuk ke ruang bermain bersama. Tokoh-tokohnya kehilangan satu tempat, lalu dua tahun kemudian mereka kembali sebagai orang tua.
 
 ## Perjalanan Lagu HoneyWorks dari 2011 sampai 2025
 

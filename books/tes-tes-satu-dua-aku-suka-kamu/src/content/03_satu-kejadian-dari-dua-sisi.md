@@ -8,7 +8,7 @@ Yuu adalah teman masa kecil Natsuki, orang yang mendengar pengakuan cinta lalu d
 
 Yuu Setoguchi dan Natsuki Enomoto berteman sejak kecil dan sekarang sama-sama duduk di kelas tiga SMA. Di pintu sekolah, dalam cahaya jingga, Natsuki tiba-tiba bilang bahwa ia suka kepada Yuu. Wajah Yuu memerah. Ia sendiri sudah lama menyukai Natsuki, dan ia cemas detak jantungnya terdengar. Lalu Natsuki bersiul-siul dan berkata bahwa yang barusan hanya latihan.
 
-Yuu percaya. Kalau itu latihan, pikirnya, berarti ada orang lain yang akan menerima pengakuan aslinya. Ia tidak berani bertanya siapa orangnya. Ia malah menggoda Natsuki, bilang bahwa kalau begini ia bisa saja menganggapnya serius, sampai Natsuki merengut dengan wajah merah. Yuu minta maaf, lalu mereka mampir sebentar sebelum pulang.
+Yuu percaya. Kalau itu latihan, pikirnya, berarti ada orang lain yang akan menerima pengakuan aslinya. Ia tidak berani bertanya siapa orangnya. Ia malah menggoda Natsuki, bilang bahwa kalau begini ia bisa saja menganggapnya serius, sampai Natsuki merengut dengan wajah merah. Yuu minta maaf, lalu mereka pulang bersama sambil membicarakan mampir makan ramen.
 
 Malamnya ia duduk di kamar sambil memandangi ponsel. Besok ia akan tahu siapa yang disukai Natsuki. Ia ingin tahu, dan ia juga tidak mau mendengarnya.
 

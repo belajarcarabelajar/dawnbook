@@ -29,7 +29,7 @@ Natsuki memancing Yuu dengan bilang bahwa minggu depan ada pesta kembang api. Yu
 
 Sota menyodorkan minumannya kepada Akari yang kehausan, lalu keduanya salah tingkah karena sadar akan minum dari kaleng yang sama. Akari membalas dengan kue kering buatan sendiri. Miou dan Haruki paling banyak diam. Mereka berjalan berdampingan dengan tangan yang hampir bersentuhan, dan masing-masing menyembunyikan tangannya, sampai Miou memberanikan diri menarik ujung lengan baju Haruki. Ketika kembang api meledak di langit, Sota menggenggam tangan Akari dan Akari membalas genggamannya.
 
-Video berikut digambar oleh tujuh ilustrator, termasuk Yamako dari HoneyWorks, jadi wajah tokohnya sedikit berubah dari adegan ke adegan. Yang bernyanyi GUMI dan flower, dua suara Vocaloid, perangkat lunak penyanyi yang kita temui di bab 1.
+Video berikut digambar oleh tujuh ilustrator, termasuk Yamako dari HoneyWorks, jadi wajah tokohnya sedikit berubah dari adegan ke adegan. Dalam video ini yang bernyanyi GUMI dan flower, dua suara Vocaloid, perangkat lunak penyanyi yang kita temui di bab 1. Pada hari yang sama HoneyWorks juga mengunggah versi yang dinyanyikan dua penyanyi manusia.
 
 <figure class="dawnbook-video">
 <div class="embed-responsive">

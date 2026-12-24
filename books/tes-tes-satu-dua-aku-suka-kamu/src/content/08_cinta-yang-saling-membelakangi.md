@@ -8,7 +8,7 @@ Di film ini hampir setiap orang menyukai orang yang hatinya tertuju kepada orang
 
 Cerita dimulai beberapa tahun lebih awal, ketika Hina masih kelas satu SMP. Ia baru selesai menyapu lorong dan terburu-buru ingin pergi ke latihan klub. Sapunya menjegal seorang anak laki-laki yang membawa tempat sampah, dan isinya berhamburan ke lantai. Hina malah memarahinya. Anak itu lalu keceplosan mengatakan sesuatu yang membuat Hina sangat malu, dan Hina mengejarnya sepanjang lorong sampai memojokkannya ke dinding.
 
-Natsuki kebetulan lewat dan mengenali anak itu sebagai teman sekelasnya. Namanya Koyuki, dan ia dua tingkat di atas Hina. Hina buru-buru minta maaf. Koyuki menjawab dengan sopan dan lembut, tanpa marah sedikit pun, dan sejak hari itu Hina selalu ingin bertemu dengannya.
+Natsuki kebetulan lewat dan mengenali anak itu. Namanya Koyuki, dan ia dua tingkat di atas Hina. Hina buru-buru minta maaf. Koyuki menjawab dengan sopan dan lembut, tanpa marah sedikit pun, dan sejak hari itu Hina selalu ingin bertemu dengannya.
 
 Waktu itu Koyuki masih berambut panjang dan berkacamata merah. Pada hari Koyuki lulus SMP, Hina menangis, lalu mereka berfoto berdua. Hina pun belajar mati-matian supaya bisa masuk SMA yang sama.
 

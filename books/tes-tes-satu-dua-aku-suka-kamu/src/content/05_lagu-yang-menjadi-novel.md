@@ -22,7 +22,7 @@ Lalu ia melihat karya mereka satu per satu. Ia memuji gambar Natsuki dan mengaca
 
 ## Koyuki Mengajak Natsuki Pergi
 
-Pada libur musim panas, Natsuki pergi dengan Koyuki Ayase, anak laki-laki sekelasnya yang sering bertukar manga dengannya. Koyuki mengajaknya ke acara tanda tangan seorang komikus. Natsuki menganggapnya jalan-jalan biasa antara dua teman. Di taman dekat rumah, Koyuki tiba-tiba memeluknya dan mulai berkata bahwa ia tidak akan membuat Natsuki sedih seperti yang dilakukan Yuu. Kalimatnya terpotong. Yuu sudah berdiri di belakang mereka.
+Pada libur musim panas, Natsuki pergi dengan Koyuki Ayase, anak laki-laki seangkatannya yang sering bertukar manga dengannya. Koyuki mengajaknya ke acara tanda tangan seorang komikus. Natsuki menganggapnya jalan-jalan biasa antara dua teman. Di taman dekat rumah, Koyuki tiba-tiba memeluknya dan mulai berkata bahwa ia tidak akan membuat Natsuki sedih seperti yang dilakukan Yuu. Kalimatnya terpotong. Yuu sudah berdiri di belakang mereka.
 
 Kedua anak laki-laki itu beradu mulut, Natsuki menangis, dan Yuu membawanya pulang. Sejak hari itu latihan mereka berhenti. Mengobrol pun terasa kaku.
 
@@ -57,7 +57,7 @@ Masih ada yang ditunggu Natsuki. Pada bagian penutup, Natsuki datang ke kamar Yu
 
 HoneyWorks tidak menulis novelnya sendiri. Gom dan shito, dua komponisnya, mengawasi cerita, dan penulis profesional mengerjakan kalimatnya. Fujitani memulai, lalu Mari Kousaka ikut menulis sejak jilid kelima pada 2016.
 
-Dua jilid berikutnya berpindah ke pasangan lain. Dalam jilid kedua, Sota memberanikan diri mengaku dan Akari ternyata menerima, padahal ia belum tahu seperti apa rasanya jatuh cinta. Jilid ketiga mengikuti Miou, yang setiap hari pulang bersama Haruki dan menyimpan perasaannya. Di sana latihan Haruki di depan Natsuki muncul lagi, sekarang dari sisi Miou, yang menyukai Haruki.
+Dua jilid berikutnya berpindah ke pasangan lain. Jilid kedua adalah *Yakimochi no Kotae*, novel yang kusebut di bab 3, tempat Akari menjawab pertanyaan Sota. Jilid ketiga mengikuti Miou, yang setiap hari pulang bersama Haruki dan menyimpan perasaannya. Di sana latihan Haruki di depan Natsuki muncul lagi, sekarang dari sisi Miou, yang menyukai Haruki.
 
 Banyak pembacanya lebih muda daripada para tokohnya. Surat kabar Mainichi dan perhimpunan perpustakaan sekolah Jepang setiap tahun menanyai murid tentang buku yang mereka baca. Dalam survei 2019, seri ini masuk daftar buku yang paling banyak dibaca murid perempuan selama bulan Mei, di setiap tingkat dari kelas satu SMP sampai kelas satu SMA. Pada Desember 2021, penerbitnya, KADOKAWA, menyebut seri ini dan judul-judul terkaitnya sudah melewati 3 juta eksemplar.
 

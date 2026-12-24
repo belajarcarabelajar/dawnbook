@@ -26,7 +26,7 @@ Di sekolah ia menahan lengan Yuu dan minta latihan satu kali lagi, yang terakhir
 
 Saat itulah Natsuki berhenti pura-pura. Dengan mata terpejam dan suara gemetar, ia minta maaf karena sudah berbohong dan mengaku bahwa sejak dulu orang yang ia sukai adalah Yuu. Yuu tertawa lebar dan menjawab bahwa perasaannya sama.
 
-Lagunya ditutup dengan mereka berboncengan sepeda di bawah langit jingga. Natsuki bertanya-tanya apakah Yuu bisa mendengar degup jantungnya, lalu ia malah ingin Yuu mendengarnya. Seluruh kebohongannya hanya berumur satu malam. Dalam lagu, novel, dan film sesudahnya, mereka memang menjadi pasangan. Film animasinya, yang akan kita bahas di bab 7, memperpanjang kebohongan itu dan melibatkan teman sekelas yang juga menyukai Natsuki.
+Lagunya ditutup dengan mereka berboncengan sepeda di bawah langit jingga. Natsuki bertanya-tanya apakah Yuu bisa mendengar degup jantungnya, lalu ia malah ingin Yuu mendengarnya. Seluruh kebohongannya hanya berumur satu malam. Dalam lagu, novel, dan film sesudahnya, mereka memang menjadi pasangan. Film animasinya, yang akan kita bahas di bab 7, memperpanjang kebohongan itu dan melibatkan teman seangkatan yang juga menyukai Natsuki.
 
 Sekarang kamu bisa menontonnya sendiri, selama dua menit empat puluh detik, dari pengakuan pertama sampai mereka pulang naik sepeda.
 

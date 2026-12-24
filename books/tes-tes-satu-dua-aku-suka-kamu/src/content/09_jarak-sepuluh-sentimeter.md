@@ -6,9 +6,9 @@ Kamu sudah bertemu mereka dalam video *Hatsukoi no Ehon* ("buku bergambar cinta 
 
 ## Miou yang Melukis dan Haruki yang Membuat Film
 
-Mereka bertemu di bawah pohon sakura pada hari penerimaan siswa baru SMA Sakuragaoka. Miou masuk klub seni. Ia pendiam dan sering meremehkan dirinya sendiri. Haruki masuk klub film, ramai, dan selalu dikelilingi teman. Suatu hari ada yang menggambar payung dengan nama mereka berdua di papan tulis, cara anak sekolah di Jepang menggoda dua orang yang dikira berpacaran. Miou kaku karena malu, dan Haruki menegur teman-temannya. Sejak itu mata Miou makin sering mencarinya.
+Serial ini memberi mereka pertemuan pertama yang lain dari video lagunya. Mereka bertemu di bawah pohon sakura pada hari penerimaan siswa baru SMA Sakuragaoka. Miou masuk klub seni. Ia pendiam dan sering meremehkan dirinya sendiri. Haruki masuk klub film, ramai, dan selalu dikelilingi teman. Suatu hari ada yang menggambar payung dengan nama mereka berdua di papan tulis, cara anak sekolah di Jepang menggoda dua orang yang dikira berpacaran. Miou kaku karena malu, dan Haruki menegur teman-temannya. Sejak itu mata Miou makin sering mencarinya.
 
-Keduanya lalu terbiasa pulang bersama dan singgah di sebuah tangga untuk mengobrol. Pada tahun terakhir SMA, di tangga itu, Miou tanpa sengaja bertanya apakah Haruki menyukai seseorang. Haruki menjawab ada, lalu balik bertanya. Miou bilang bahwa ia juga punya. Keduanya tidak menyebut nama. Tangan mereka bertumpu di anak tangga yang sama, terpisah sepuluh sentimeter, dan tidak ada yang berani menggesernya.
+Keduanya lalu terbiasa pulang bersama dan singgah di sebuah tangga untuk mengobrol. Di sana pula, pada tahun terakhir SMA, terjadi percakapan yang sudah kamu baca di bab 1. Keduanya mengaku menyukai seseorang tanpa menyebut nama. Tangan mereka terpisah sepuluh sentimeter, dan tidak ada yang berani menggesernya.
 
 Cuplikan resmi berikut memperlihatkan percakapan itu, dalam bahasa Jepang dengan teks bahasa Inggris.
 
@@ -21,7 +21,7 @@ Cuplikan resmi berikut memperlihatkan percakapan itu, dalam bahasa Jepang dengan
 
 ## Malam Kembang Api dan Penolong Miou
 
-Klub film sedang menyiapkan film terakhir sebelum lulus, kisah seorang murid klub seni yang jatuh cinta. Untuk itu mereka memerlukan lukisan tentang cinta. Haruki, sutradaranya, meminta tiga gadis klub seni membuatnya, yaitu Miou, Natsuki dari film pertama, dan Akari, gadis dalam lagu tentang cemburu. Dari tiga lukisan itu ia akan memilih satu. Miou sangat ingin terpilih, tetapi kanvasnya tetap kosong.
+Klub film sedang menyiapkan film terakhir sebelum lulus, kisah seorang murid klub seni yang jatuh cinta. Untuk itu mereka memerlukan lukisan tentang cinta. Haruki, sutradaranya, meminta tiga gadis klub seni membuatnya, yaitu Miou, Natsuki dari film pertama, dan Akari, gadis dalam lagu tentang cemburu. Permintaan ini sudah kamu temui dalam novel di bab 5, dan serialnya menceritakannya dengan jalan yang lain. Dari tiga lukisan itu Haruki akan memilih satu. Miou sangat ingin terpilih, tetapi kanvasnya tetap kosong.
 
 Pada festival kembang api musim panas, teman-teman sengaja membiarkan mereka berdua. Miou bercerita bahwa waktu kecil ia hampir tenggelam, seseorang menyelamatkannya, dan ia akan segera diajak menemui penolong itu. Ia belum tahu apa yang menunggunya. Ketika Haruki hendak beranjak, Miou menarik bajunya. Untuk sekali ini, ia yang mendekat. Wajah mereka hampir bersentuhan ketika gonggongan anjing membuyarkan semuanya.
 
@@ -54,15 +54,15 @@ Mereka berteduh di rumah Haruki dan memutar DVD tadi. Haruki kecil sedang mereka
 
 ## Tujuh Tahun Menunggu Haruki Pulang
 
-Haruki jadi berangkat. Setelah upacara kelulusan, sehari sebelum terbang, ia dan Miou tinggal berdua di kelas dan memenuhi papan tulis dengan mimpi masing-masing. Mereka sama-sama menyembunyikan bahwa mereka tidak ingin berpisah. Miou sempat menulis kata suka dengan huruf kecil di luar pandangan Haruki. Tidak ada yang mengucapkannya, dan sepuluh sentimeter itu masih ada.
+Haruki jadi berangkat. Setelah upacara kelulusan, sehari sebelum terbang, ia dan Miou tinggal berdua di kelas dan memenuhi papan tulis dengan mimpi masing-masing. Mereka sama-sama menyembunyikan bahwa mereka tidak ingin berpisah. Miou sempat menulis kata suka kecil-kecil di luar pandangan Haruki. Tidak ada yang mengucapkannya, dan sepuluh sentimeter itu masih ada.
 
 Setelah itu Miou menonton DVD lain, titipan Yuu, teman Haruki di klub film. Di dalamnya Haruki meminta maaf kepada klubnya karena film kelulusan mereka, yang semula akan memakai lukisan cinta itu, tidak jadi diselesaikan. Ia belum menemukan akhir cerita yang bisa membuat Miou tersenyum dari hati. Miou terharu, lalu bertekad menunggunya.
 
-Tujuh tahun berlalu. Miou sudah menjadi guru seni di sekolah lamanya, dan Natsuki bertunangan dengan Yuu. Suatu hari Natsuki mengabarkan bahwa Haruki meraih penghargaan sutradara pendatang baru di Amerika. Tak lama kemudian Miou mendengar suara yang ia kenal. Haruki langsung pulang ke Jepang untuk memberitahunya sendiri. Di tangga tempat mereka dulu duduk, ia menggenggam tangan Miou. Keduanya akhirnya mengaku saling suka, lalu berciuman.
+Tujuh tahun berlalu. Miou sudah menjadi guru seni di sekolah lamanya, dan Natsuki bertunangan dengan Yuu. Suatu hari Natsuki mengabarkan bahwa Haruki meraih penghargaan sutradara pendatang baru di Amerika. Tak lama kemudian Miou mendengar suara yang ia kenal. Haruki langsung pulang ke Jepang untuk memberitahunya sendiri. Di tangga tempat mereka dulu duduk, ia menggenggam tangan Miou. Keduanya akhirnya mengaku saling suka, lalu berciuman. Orang yang dulu tidak disebut namanya oleh Haruki ternyata Miou.
 
 ## Lagu Penutup yang Menjawab Hatsukoi no Ehon
 
-Episode terakhir ditutup dengan *Re: Hatsukoi no Ehon*, versi baru dari lagu pertama mereka. Aki Toyosaki, pengisi suara Miou, menyanyikannya dalam peran Miou. Melodinya masih sama dan kata-katanya berubah. Kini Miou sudah dewasa dan berani berkata suka. Buku bergambar yang ditutup Miou di akhir lagu pertama kini terbuka lagi, dan lagunya selesai dengan ucapan terima kasih untuk keberanian sepuluh sentimeter itu. Video di bawah ini hanya berisi suara dengan gambar sampul yang diam, jadi cukup dengarkan.
+Episode terakhir ditutup dengan *Re: Hatsukoi no Ehon*, versi baru dari lagu pertama mereka. Aki Toyosaki, pengisi suara Miou, menyanyikannya dalam peran Miou. Isinya sudah kuceritakan di bab 1, jadi sekarang kamu bisa mendengar sendiri lagu tempat Miou mengucapkan kata yang dulu ia tahan. Video di bawah ini hanya berisi suara dengan gambar sampul yang diam, jadi cukup dengarkan.
 
 <figure class="dawnbook-video">
 <div class="embed-responsive">
@@ -71,6 +71,6 @@ Episode terakhir ditutup dengan *Re: Hatsukoi no Ehon*, versi baru dari lagu per
 <figcaption>Re: Hatsukoi no Ehon (versi baru "buku bergambar cinta pertama"), kanal resmi HoneyWorks, hanya audio. Kalau sempat, putar lagu lamanya dulu supaya terdengar bagian yang berubah.</figcaption>
 </figure>
 
-Lagu itu dirilis pada 6 Desember 2017, enam tahun setelah versi pertamanya. Para anggota HoneyWorks memang ingin melihat Miou dan Haruki bahagia. Dulu sepuluh sentimeter adalah penyesalan seorang gadis di anak tangga. Di akhir serial ini, jarak yang sama menjadi sesuatu yang berhasil ia lewati.
+Lagu itu dirilis pada 6 Desember 2017, enam tahun setelah versi pertamanya. Dulu sepuluh sentimeter adalah penyesalan seorang gadis di anak tangga. Di akhir serial ini, jarak yang sama menjadi sesuatu yang berhasil ia lewati.
 
 Lagu pembuka serialnya, *Non-Fantasy*, dibawakan oleh LIP×LIP, duo idol yang terdiri atas Yujiro Someya dan Aizo Shibasaki. Mereka juga tokoh ciptaan HoneyWorks, dan kisah mereka berlangsung di atas panggung, di hadapan para penggemar.

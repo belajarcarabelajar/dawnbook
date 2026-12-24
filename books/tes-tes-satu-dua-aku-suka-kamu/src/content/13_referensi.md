@@ -20,19 +20,15 @@ Aniplex. (t.t.). [*いつだって僕らの恋は10センチだった。*](https
 
 Aniplex. (2016, 22 November). [*本編劇中歌、HoneyWorks meets まふまふが歌う「好きと好きの方程式」、LIP×LIP（勇次郎・愛蔵／CV：内山昂輝・島﨑信長）が歌う「ロメオ」の2曲を解禁！*](https://www.aniplex.co.jp/lineup/honeyworks/news/detail/?id=40851).
 
-Aniplex. (2022). [*STORY, TVアニメ『ヒロインたるもの』公式サイト*](https://honeyworks-tvanime.com/story/).
+Aniplex USA. (2016, 19 September). [*I've Always Liked You Trailer*](https://www.youtube.com/watch?v=EQbOQJx2ZWE) [Video]. YouTube.
 
-Aniplex. (2022, 3 Februari). [*成海聖奈、成海萌奈のキャラクタービジュアル＆キャスト発表*](https://honeyworks-tvanime.com/article/post87/).
-
-Aniplex USA. (2016, 18 September). [*I've Always Liked You Trailer*](https://www.youtube.com/watch?v=EQbOQJx2ZWE) [Video]. YouTube.
-
-Aniplex USA. (2017, 1 November). [*Our love has always been 10 centimeters apart Trailer*](https://www.youtube.com/watch?v=ZGoG763vXMA) [Video]. YouTube.
+Aniplex USA. (2017, 2 November). [*Our love has always been 10 centimeters apart Trailer*](https://www.youtube.com/watch?v=ZGoG763vXMA) [Video]. YouTube.
 
 Aoyagi, M. (2016, 14 Juni). [*中高生をターゲットにした映画『ずっと前から好きでした。』はなぜヒットしたのか*](https://www.itmedia.co.jp/business/articles/1606/14/news033.html). ITmedia.
 
-Billboard JAPAN. (2023). [*【ビルボード 2023年 年間TikTok Songs Chart】HoneyWorks「可愛くてごめん (feat. かぴ)」が首位獲得*](https://www.billboard-japan.com/d_news/detail/132539/2).
+Billboard JAPAN. (2023, 8 Desember). [*【ビルボード 2023年 年間TikTok Songs Chart】HoneyWorks「可愛くてごめん (feat. かぴ)」が首位獲得*](https://www.billboard-japan.com/d_news/detail/132539/2).
 
-Billboard JAPAN. (2024). [*＜インタビュー＞HoneyWorksのキャラクターの中にある音楽――“王子様”として完成したLIP×LIPと、バズよりも大切なものを語る*](https://billboard-japan.com/special/detail/4317).
+Billboard JAPAN. (2024, 13 Maret). [*＜インタビュー＞HoneyWorksのキャラクターの中にある音楽――“王子様”として完成したLIP×LIPと、バズよりも大切なものを語る*](https://billboard-japan.com/special/detail/4317).
 
 Billboard JAPAN. (2025, 29 Agustus). [*HoneyWorks、『告白実行委員会』新シリーズ発表　望月あずき（CV:高橋李依）が歌う新作MVも公開*](https://billboard-japan.com/d_news/detail/153067/2).
 
@@ -42,11 +38,11 @@ chico workshop. (2025, 2 Maret). [*レポ・セトリ｜LIP×LIP LIVE “ジュ�
 
 chuatekming. (2018, 7 April). [*Itsudatte Bokura No Koi Wa 10 cm Datta*](https://chuatekming.wordpress.com/2018/04/07/itsudatte-bokura-no-koi-wa-10-cm-datta).
 
-Confession Executive Committee Wiki. (t.t.). [*Suki ni Naru Sono Shunkan wo. ~Kokuhaku Jikkou Iinkai~*](https://lovecommittee.fandom.com/wiki/Suki_ni_Naru_Sono_Shunkan_wo._~Kokuhaku_Jikkou_Iinkai~). Fandom.
-
-eiga.com. (2016). [*好きになるその瞬間を。　告白実行委員会*](https://eiga.com/movie/84637/).
+Confession Executive Committee Wiki. (t.t.). [*Suki ni Naru Sono Shunkan wo. \~Kokuhaku Jikkou Iinkai\~*](https://lovecommittee.fandom.com/wiki/Suki_ni_Naru_Sono_Shunkan_wo._~Kokuhaku_Jikkou_Iinkai~). Fandom.
 
 eiga.com. (2016). [*ずっと前から好きでした。　告白実行委員会*](https://eiga.com/movie/82531/).
+
+eiga.com. (2016). [*好きになるその瞬間を。　告白実行委員会*](https://eiga.com/movie/84637/).
 
 Fanplus Music. (2014, 29 September). [*ハニワことHoneyWorksのデビューアルバムに続編の発売が決定！*](https://music.fanplus.co.jp/news/2014090442112ced2.html).
 
@@ -64,7 +60,7 @@ HoneyWorks. (2012, 1 Agustus). [*初恋の絵本／HoneyWorks feat.GUMI*](https:
 
 HoneyWorks. (2012, 27 Oktober). [*告白予行練習／HoneyWorks feat.GUMI*](https://www.nicovideo.jp/watch/sm19218102) [Video]. Niconico.
 
-HoneyWorks. (2012, 27 Oktober). [*告白予行練習／HoneyWorks feat.GUMI*](https://www.youtube.com/watch?v=YNkL6A1WRY8) [Video]. YouTube.
+HoneyWorks. (2012, 28 Oktober). [*告白予行練習／HoneyWorks feat.GUMI*](https://www.youtube.com/watch?v=YNkL6A1WRY8) [Video]. YouTube.
 
 HoneyWorks. (2012, 17 November). [*告白予行練習-another story-／HoneyWorks feat.鏡音レン*](https://www.nicovideo.jp/watch/sm19372291) [Video]. Niconico.
 
@@ -76,13 +72,13 @@ HoneyWorks. (2013, 14 Maret). [*ヤキモチの答え／HoneyWorks feat.GUMI*](h
 
 HoneyWorks. (2013, 9 April). [*ヤキモチの答え-another story-／HoneyWorks feat.初音ミク*](https://www.nicovideo.jp/watch/sm20565926) [Video]. Niconico.
 
-HoneyWorks. (2013, 9 April). [*ヤキモチの答え-another story-／HoneyWorks feat.初音ミク*](https://www.youtube.com/watch?v=Qlkezcz3tt4) [Video]. YouTube.
+HoneyWorks. (2013, 10 April). [*ヤキモチの答え-another story-／HoneyWorks feat.初音ミク*](https://www.youtube.com/watch?v=Qlkezcz3tt4) [Video]. YouTube.
 
 HoneyWorks. (2013, 8 Agustus). [*HoneyWorks『夏コミ頒布物』*](https://ameblo.jp/honeyworks828/entry-11588663007.html). Ameba Blog.
 
 HoneyWorks. (2013, 12 Desember). [*「告白予行練習ショートストーリー」豪華キャスト発表！*](https://honeyworks.jp/news/118/). Situs resmi HoneyWorks.
 
-HoneyWorks. (2013, 12 Desember). [*「ずっと前から好きでした。」アフレコ企画スタート！*](https://ameblo.jp/honeyworks828/entry-11728269422.html). Ameba Blog.
+HoneyWorks. (2013, 13 Desember). [*「ずっと前から好きでした。」アフレコ企画スタート！*](https://ameblo.jp/honeyworks828/entry-11728269422.html). Ameba Blog.
 
 HoneyWorks. (2014, 29 Januari). [*ずっと前から好きでした。*](https://honeyworks.jp/release/hw_bestalbum/). Situs resmi HoneyWorks.
 
@@ -116,7 +112,7 @@ HoneyWorks. (2020, 6 November). [*【MV】婚約戦争 feat. 瀬戸口優×望�
 
 HoneyWorks. (2021, 4 Agustus). [*Re: Hatsukoi No Ehon*](https://www.youtube.com/watch?v=NnvtqapOu6g) [Video]. YouTube.
 
-HoneyWorks. (2021, November). [*東京スプリングセッション feat. 瀬戸口優・榎本夏樹・望月蒼太・早坂あかり・芹沢春輝・合田美桜 を投稿しました。*](https://honeyworks.jp/news/7776/). Situs resmi HoneyWorks.
+HoneyWorks. (2021, 10 November). [*東京スプリングセッション feat. 瀬戸口優・榎本夏樹・望月蒼太・早坂あかり・芹沢春輝・合田美桜（CV：神谷浩史・戸松遥・梶裕貴・阿澄佳奈・鈴村健一・豊崎愛生） を投稿しました。*](https://honeyworks.jp/news/7776/). Situs resmi HoneyWorks.
 
 HoneyWorks. (2022, 24 Maret). [*TVアニメ「ヒロインたるもの！～嫌われヒロインと内緒のお仕事～」4月7日（木）より放送開始決定！新キービジュアル＆エンディング主題歌＆第2弾PV＆配信情報も公開！*](https://honeyworks.jp/news/8080). Situs resmi HoneyWorks.
 
@@ -124,17 +120,17 @@ HoneyWorks. (2022, 28 April). [*選んでくれてありがとう。 feat. 榎�
 
 HoneyWorks. (2022, 23 Juni). [*【MV】ジュリエッタ／LIP×LIP（勇次郎・愛蔵／CV：内山昂輝・島﨑信長）【HoneyWorks】*](https://www.youtube.com/watch?v=8rMHu72DttM) [Video]. YouTube.
 
-HoneyWorks. (2022, Agustus). [*告白実行委員会 -FLYING SONGS- 恋してる*](https://honeyworks.jp/release/cd_al2022). Situs resmi HoneyWorks.
+HoneyWorks. (2022, 13 Agustus). [*告白実行委員会 -FLYING SONGS- 恋してる*](https://honeyworks.jp/release/cd_al2022). Situs resmi HoneyWorks.
 
 HoneyWorks. (2022, 18 November). [*可愛くてごめん feat. ちゅーたん（CV：早見沙織）／HoneyWorks*](https://www.youtube.com/watch?v=K4xLi8IF1FM) [Video]. YouTube.
 
 HoneyWorks. (2023, 31 Januari). [*「HoneyWorks Premium Live」運営サービス終了のお知らせ*](https://honeyworks.jp/news/8957). Situs resmi HoneyWorks.
 
-HoneyWorks. (2025, 29 Agustus). [*告白実行委員会の新シリーズを発表！新作ＭＶと新キャラクター＆キャストを公開！子供世代による新たな恋の物語が始まる―！*](https://honeyworks.jp/news/10971). Situs resmi HoneyWorks.
+HoneyWorks. (2025, 29 Agustus). [*HoneyWorks & CHiCO with HoneyWorksスペシャル特番① スタジオライブ／ボイスドラマ／キャラクター発表／キャスト映像など*](https://www.youtube.com/watch?v=BFgPlzIjCRw) [Video]. YouTube.
 
 HoneyWorks. (2025, 29 Agustus). [*今、恋がはじまれ。 feat. 望月あずき（CV：高橋李依）／HoneyWorks*](https://www.youtube.com/watch?v=xQcGY251rbw) [Video]. YouTube.
 
-HoneyWorks. (2025, 29 Agustus). [*HoneyWorks & CHiCO with HoneyWorksスペシャル特番①*](https://www.youtube.com/watch?v=BFgPlzIjCRw) [Video]. YouTube.
+HoneyWorks. (2025, 29 Agustus). [*告白実行委員会の新シリーズを発表！新作ＭＶと新キャラクター＆キャストを公開！子供世代による新たな恋の物語が始まる―！*](https://honeyworks.jp/news/10971). Situs resmi HoneyWorks.
 
 HoneyWorks. (2025, 19 September). [*今、恋がはじまれ。 -another story- feat. 瀬戸口流歌（CV：大塚剛央）／HoneyWorks*](https://www.youtube.com/watch?v=HPO5c7jC4N8) [Video]. YouTube.
 
@@ -154,13 +150,13 @@ KADOKAWA. (2018, 15 Januari). [*いつだって僕らの恋は１０センチだ
 
 KADOKAWA. (2021, 1 Desember). [*シリーズ関連累計300万部突破！　HoneyWorks原案・大人気「告白」シリーズ最新刊、『告白予行練習　乙女どもよ。』が2021年12月1日（水）発売！*](https://group.kadokawa.co.jp/information/promotional_topics/article-3987.html).
 
-Kakao Japan. (2019, 27 Desember). [*【ピッコマ】HoneyWorksのアイドルキャラクターmonaが主人公のオールカラー縦読みマンガ『私、アイドル宣言』を3話先行無料配信！*](https://excite.co.jp/news/article/Prtimes_2019-12-27-3707-202). PR TIMES.
-
-LIP×LIP Movie Project. (2020). [*STORY, HoneyWorks 10th Anniversary “LIP×LIP FILM×LIVE”*](https://honeyworks-anime.jp/story/).
+Kakao Japan. (2019, 27 Desember). [*【ピッコマ】HoneyWorksのアイドルキャラクターmonaが主人公のオールカラー縦読みマンガ『私、アイドル宣言』を3話先行無料配信！*](https://excite.co.jp/news/article/Prtimes_2019-12-27-3707-202). Excite News.
 
 LIP×LIP Movie Project. (2020). [*CHARACTER, HoneyWorks 10th Anniversary “LIP×LIP FILM×LIVE”*](https://www.honeyworks-anime.jp/character/).
 
 LIP×LIP Movie Project. (2020). [*SETLIST, HoneyWorks 10th Anniversary “LIP×LIP FILM×LIVE”*](https://honeyworks-anime.jp/setlist/).
+
+LIP×LIP Movie Project. (2020). [*STORY, HoneyWorks 10th Anniversary “LIP×LIP FILM×LIVE”*](https://honeyworks-anime.jp/story/).
 
 LisAni! (2014, 24 Oktober). [*HoneyWorks、メジャー2ndアルバム『僕じゃダメですか？』の発売を記念して前作に続きアフレコ企画がスタート！*](https://www.lisani.jp/0000007386/).
 
@@ -170,7 +166,7 @@ LisAni! (2021, 30 Juni). [*HoneyWorksプロデュースの女性アイドルmona
 
 Martin, T. (2018, 5 Januari). [*Our love has always been 10 centimeters apart. Episodes 1-6 streaming*](https://animenewsnetwork.com/review/our-love-has-always-been-10-centimeters-apart./episodes-1-6/.125979). Anime News Network.
 
-MIHOシネマ. (t.t.). [*映画『ずっと前から好きでした。～告白実行委員会～』のネタバレあらすじ結末と感想*](https://mihocinema.com/zuttomaekara-suki-70764).
+MIHOシネマ. (2019, 21 Oktober). [*映画『ずっと前から好きでした。～告白実行委員会～』のネタバレあらすじ結末と感想*](https://mihocinema.com/zuttomaekara-suki-70764).
 
 Niconico Info. (2013, 27 November). [*ハニーワークス、恋愛ソングベスト集リリース*](https://blog.nicovideo.jp/niconews/ni043044.html).
 
@@ -206,12 +202,16 @@ UtaTen. (t.t.). [*初恋の絵本 歌詞 HoneyWorks feat. GUMI*](https://utaten.
 
 UtaTen. (t.t.). [*告白予行練習 歌詞 榎本夏樹(戸松遥)*](https://utaten.com/lyric/mo15090407).
 
-Wikipedia. (t.t.). [*告白実行委員会〜恋愛シリーズ〜*](https://ja.wikipedia.org/wiki/%E5%91%8A%E7%99%BD%E5%AE%9F%E8%A1%8C%E5%A7%94%E5%93%A1%E4%BC%9A%E3%80%9C%E6%81%8B%E6%84%9B%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%80%9C).
-
-Wikipedia. (t.t.). [*Zutto Mae Kara Suki Deshita*](https://en.wikipedia.org/wiki/Zutto_Mae_Kara_Suki_Deshita).
+Wikipedia. (t.t.). [*LIP×LIP FILM×LIVE〜この世界の楽しみ方〜*](https://ja.wikipedia.org/wiki/LIP%C3%97LIP_FILM%C3%97LIVE%E3%80%9C%E3%81%93%E3%81%AE%E4%B8%96%E7%95%8C%E3%81%AE%E6%A5%BD%E3%81%97%E3%81%BF%E6%96%B9%E3%80%9C).
 
 Wikipedia. (t.t.). [*Suki ni Naru Sono Shunkan o*](https://en.wikipedia.org/wiki/Suki_ni_Naru_Sono_Shunkan_o).
 
-Wikipedia. (t.t.). [*LIP×LIP FILM×LIVE〜この世界の楽しみ方〜*](https://ja.wikipedia.org/wiki/LIP%C3%97LIP_FILM%C3%97LIVE%E3%80%9C%E3%81%93%E3%81%AE%E4%B8%96%E7%95%8C%E3%81%AE%E6%A5%BD%E3%81%97%E3%81%BF%E6%96%B9%E3%80%9C).
+Wikipedia. (t.t.). [*Zutto Mae Kara Suki Deshita*](https://en.wikipedia.org/wiki/Zutto_Mae_Kara_Suki_Deshita).
 
 Wikipedia. (t.t.). [*ヒロインたるもの!〜嫌われヒロインと内緒のお仕事〜*](https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%AD%E3%82%A4%E3%83%B3%E3%81%9F%E3%82%8B%E3%82%82%E3%81%AE!%E3%80%9C%E5%AB%8C%E3%82%8F%E3%82%8C%E3%83%92%E3%83%AD%E3%82%A4%E3%83%B3%E3%81%A8%E5%86%85%E7%B7%92%E3%81%AE%E3%81%8A%E4%BB%95%E4%BA%8B%E3%80%9C).
+
+Wikipedia. (t.t.). [*告白実行委員会〜恋愛シリーズ〜*](https://ja.wikipedia.org/wiki/%E5%91%8A%E7%99%BD%E5%AE%9F%E8%A1%8C%E5%A7%94%E5%93%A1%E4%BC%9A%E3%80%9C%E6%81%8B%E6%84%9B%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%80%9C).
+
+ヒロインたるもの製作委員会. (2022). [*STORY, TVアニメ『ヒロインたるもの』公式サイト*](https://honeyworks-tvanime.com/story/).
+
+ヒロインたるもの製作委員会. (2022, 3 Februari). [*成海聖奈、成海萌奈のキャラクタービジュアル＆キャスト発表*](https://honeyworks-tvanime.com/article/post87/).

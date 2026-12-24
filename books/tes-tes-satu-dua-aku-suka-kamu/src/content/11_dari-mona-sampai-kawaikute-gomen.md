@@ -27,7 +27,7 @@ Suara dalam video itu milik CHiCO, penyanyi yang membentuk unit CHiCO with Honey
 
 ## Hiyori Suzumi, Manajer Magang LIP×LIP
 
-Serial itu berjudul *Heroine Tarumono!*, kira-kira "Beginilah Seharusnya Seorang Tokoh Utama Perempuan", dan tayang dari April sampai Juni 2022. Hiyori Suzumi murid kelas satu dan pelari gawang. Ia pindah sendirian dari desa ke Tokyo supaya bisa terus berlari, lalu masuk SMA Sakuragaoka, sekolah Natsuki dan Yuu, pasangan dari lagu tentang latihan pengakuan cinta. Di sana ia berteman dengan Juri Hattori dan Chizuru Nakamura, gadis pendiam berkacamata yang di luar sekolah adalah Chutan.
+Serial itu berjudul *Heroine Tarumono!*, kira-kira "Beginilah Seharusnya Seorang Tokoh Utama Perempuan", dan tayang dari April sampai Juni 2022. Hiyori Suzumi murid kelas satu dan pelari gawang. Ia pindah sendirian dari desa ke Tokyo supaya bisa terus berlari, lalu masuk SMA Sakuragaoka, sekolah lama Natsuki dan Yuu, pasangan dari lagu tentang latihan pengakuan cinta. Di sana ia berteman dengan Juri Hattori dan Chizuru Nakamura, gadis pendiam berkacamata yang di luar sekolah adalah Chutan.
 
 Tidak lama kemudian, keluarganya tidak bisa lagi mengirim uang. Hiyori mencari pekerjaan, dan yang ia dapat ternyata pekerjaan sebagai manajer magang untuk dua teman sekelasnya, Yujiro dan Aizo. Hiyori sendiri tidak tertarik pada idol. Syarat kerjanya juga berat, sebab tidak seorang pun di sekolah boleh tahu.
 
@@ -64,4 +64,4 @@ Lagu di video ini dinyanyikan sebagai Chutan, artinya pengisi suaranya, Saori Ha
 
 Rekaman Kapi itulah yang lebih dulu ramai di TikTok. Orang menirukan gerakan mengirim ciuman, merekam wajah mereka dari sebelum sampai sesudah berdandan, atau memperlihatkan dukungan untuk idol kesayangan. Ketiganya juga dilakukan Chutan dalam videonya. Ia mengirim ciuman, berdandan untuk dirinya sendiri, dan rajin mendukung Aizo. Orang bisa ikut bergaya tanpa tahu cerita tentang foto Hiyori dan pertengkaran sesudahnya.
 
-Video yang baru kamu lihat sudah diputar lebih dari 190 juta kali sampai Desember 2026. Shito, salah satu penulis lagu HoneyWorks, bercerita bahwa orang sampai bercanda bahwa si penggemar kini lebih terkenal daripada LIP×LIP, idol yang ia dukung. Di dalam ceritanya, nasib Chutan tidak ikut berubah. Ia tetap penggemar biasa yang bekerja keras di kafe yang tidak terkenal, supaya bisa terus mendukung Aizo.
+Video yang baru kamu lihat sudah diputar lebih dari 190 juta kali sampai Desember 2026. Menurut cerita shito, salah satu penulis lagu HoneyWorks, orang sampai bercanda bahwa si penggemar kini lebih terkenal daripada LIP×LIP, idol yang ia dukung. Di dalam ceritanya, nasib Chutan tidak ikut berubah. Ia tetap penggemar biasa yang bekerja keras di kafe yang tidak terkenal, supaya bisa terus mendukung Aizo.
