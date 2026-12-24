@@ -46,4 +46,4 @@ All 24 were applied, in some places with slightly different wording. The banned 
 
 ## Round 3
 
-ROUND3
+One fresh reviewer checked the diff b53cdf85..5a2a4ce7: correct. It reported two small defects, both fixed: lost paragraph breaks (ch02, ch06 and one more found by a scan of all chapters), and this section, which was still empty in that commit.

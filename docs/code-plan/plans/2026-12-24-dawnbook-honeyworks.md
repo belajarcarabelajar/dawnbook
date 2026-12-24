@@ -331,6 +331,8 @@ Contract in every writing dispatch: the target files and titles, the verified it
 
 ### Task R0
 
+- [x] Research notes with 62 source rows and facts per chapter; the notes and source-table tests exit 0.
+
 Three researchers check every core fact above and write nothing. Source order: honeyworks.jp, kadokawa.co.jp, the film and anime sites, interviews (Real Sound 2023-03, PASH! PLUS 2020-12, anan 2020-02, Wacom), trade press (ITmedia, gamebiz, Natalie, Oricon), then ja.wikipedia only as a second source, because the page read on 2026-12-24 misspells two names. The parent writes docs/code-plan/plans/research-dawnbook-honeyworks.md: items K1 to K12 with CONFIRMED, CORRECTED, HEDGE or DROP, the name table, fact owners, banned claims and the source table with exact page titles.
 
 Already found on 2026-12-24 and to be confirmed on the primary page: the series starts with Hatsukoi no Ehon, and Kokuhaku Yokou Renshuu followed in October 2012; the rhythm game closed on 31 March 2023; Ijiwaru na Deai belongs to Shibasaki Ken; Hina keeps her feelings to herself according to ja.wikipedia, while the Apple TV synopsis says she decides to confess, so the film or its official synopsis settles chapter 08.
@@ -339,57 +341,85 @@ Banned until a source is found: a named house style for the songs, any quoted ly
 
 ### Task T0
 
+- [x] Book test written first: exit 1, 15 fail before the chapters existed; exit 0, 30 pass now, with the source variable set.
+
 chef writes tests/books/tes-tes-satu-dua-aku-suka-kamu.test.ts on the model of tests/books/struktur-dan-desain-organisasi.test.ts: chapter count and order, byte budget, chapter metas, allowed URLs, banned phrases, the fan-work sentence, fences other than mermaid, and the 16-word shared-run detector with a positive and a negative control. It fails first because the book does not exist.
 
 ### Task C1
+
+- [x] Scaffold, 13 SUMMARY titles, icon and release date; `check-book-structure.ts` exit 0.
 
 nappy copies books/_template/book.toml and theme/, sets title, author, language, description and subject label, writes icon.txt and SUMMARY.md with the 13 titles, and adds one release-dates.json key.
 
 ### Task W1
 
+- [x] Chapters 01 to 03 written, per-chapter checker exit 0 each.
+
 Chapters 01 to 03 by the contract above.
 
 ### Task W2
+
+- [x] Chapters 04 to 06 written, per-chapter checker exit 0 each.
 
 Chapters 04 to 06 by the contract above.
 
 ### Task W3
 
+- [x] Chapters 07 to 09 written, per-chapter checker exit 0 each.
+
 Chapters 07 to 09 by the contract above.
 
 ### Task W4
+
+- [x] Chapters 10 to 12 written, per-chapter checker exit 0 each.
 
 Chapters 10 to 12 by the contract above.
 
 ### Task RF
 
+- [x] Referensi with 61 entries; the test that compares it with the source table exit 1 with one entry removed, exit 0 complete.
+
 APA entries for the sources the chapters use, linked to the exact page, plus the unofficial fan-work sentence.
 
 ### Task V1
+
+- [x] Parent read all chapters against the notes; edits recorded in the review report.
 
 The parent reads every chapter against the notes, sentence by sentence, and fixes hedges, names, motives, repeated shapes and stiff prose.
 
 ### Task CV
 
+- [x] Front cover and square cover; `check:front-covers --book` and `check:covers --book` exit 0.
+
 hoggy draws front-cover.svg with its brief, and cover.svg, by the two dispatch paragraphs of docs/rules/covers.md. Idea to start from: a microphone whose tangled cable falls into the shape of a heart, with the title words set like a sound check. At least two rounds with the preview.
 
 ### Task OC
+
+- [x] Owner approved the front cover and the subtitle on 2026-12-24 (AskUserQuestion, Approve both).
 
 The parent shows the preview image and the subtitle in chat and asks the owner. A change request returns to CV.
 
 ### Task V2
 
+- [ ] All V2 gates and the full build on the internal disk exit 0.
+
 The run steps of the frontmatter, in order. The all-books icon and Referensi guards also run against the main checkout, which holds the premium copies.
 
 ### Task V3
+
+- [ ] Independent review ends with the verdict correct.
 
 Three staid reviewers: chapters 01 to 06, chapters 07 to 12 with Referensi, and test, covers, notes and plan. The parent triages, fixes, runs the V2 gates again and writes the review report.
 
 ### Task D1
 
+- [ ] Branch pushed and pull request open.
+
 Commit by explicit path, push, open the pull request with `Refs` to the plan issue. Merge and deploy wait for the owner's own request.
 
 ### Task S1
+
+- [ ] Debt sweep, ledger, memory and closeout question.
 
 Debt sweep, learning ledger, memory, closeout question.
 

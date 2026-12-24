@@ -31,6 +31,7 @@ flowchart LR
 ```
 
 Jarak dari lagu pertama ke pembagian buku itu kurang dari dua tahun. Orang yang mengikuti HoneyWorks sejak 2011 sempat mengenal lagunya tanpa bekal latar tokoh sama sekali, sementara kamu yang datang sekarang bisa menerima keduanya sekaligus.
+
 ## Satu Hari untuk Satu Tokoh
 
 Latar tertulis memberi tahu siapa seseorang. Supaya kamu bisa mengenalinya lagi di video lain, ia juga perlu wajah, dan wajah itu datang dari Yamako, ilustrator HoneyWorks. Alat kerjanya punya cerita sendiri. Tablet gambar pertamanya dibelikan oleh kakak laki-lakinya dengan gaji pertama, ketika Yamako duduk di tahun terakhir SMA.

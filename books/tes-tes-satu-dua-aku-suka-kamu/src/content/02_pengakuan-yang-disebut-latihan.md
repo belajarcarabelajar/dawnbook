@@ -7,6 +7,7 @@ HoneyWorks punya lagu yang berdiri tepat di antara latihan dan pengakuan sungguh
 ## Natsuki Menarik Ucapannya
 
 Natsuki Enomoto menyukai Yuu Setoguchi, teman masa kecilnya. Ia menyatakan perasaan itu, tidak sanggup jujur sampai selesai, lalu bilang bahwa yang barusan cuma latihan. Sesudahnya, hubungan mereka jadi canggung.
+
 Profil resmi Natsuki membuatnya gampang disukai. Sepanjang tahun ia memakai celana olahraga di balik roknya. Ia suka menggambar manga dan makannya banyak. Dari tiga hal kecil itu, kesan yang kutangkap adalah gadis yang tidak repot menjaga penampilan. Karena itu aku tersentuh ketika gadis seperti ini tidak sanggup menuntaskan satu kalimat.
 
 Yang ia hadapi memang orang yang sudah lama dikenalnya. Menyatakan suka kepada orang yang baru kamu temui paling jauh berakhir dengan rasa malu. Kepada teman sejak kecil, taruhannya lain. Ada kebiasaan bersama yang sudah menumpuk bertahun-tahun, dan satu kalimat bisa membuat semuanya terasa berbeda besok pagi.

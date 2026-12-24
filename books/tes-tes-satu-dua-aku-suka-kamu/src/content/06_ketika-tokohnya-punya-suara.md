@@ -3,6 +3,7 @@
 Satu lagu bisa dinyanyikan oleh perangkat lunak atau oleh seorang pengisi suara, dan dua cara itu meminta hal yang berbeda dari penulis lagunya.
 
 HoneyWorks memulai seri ini dengan cara pertama. *Hatsukoi no Ehon* dinyanyikan GUMI, suara Vocaloid yang sudah kamu temui di bab pertama.
+
 Cara kedua membawa orang lain ke dalam lagu. Seorang pengisi suara datang dengan napas, jeda, dan tafsirnya sendiri tentang tokoh yang ia perankan. Ia bisa membaca satu baris lalu memilih untuk mengucapkannya pelan, atau setengah tertawa. Pilihan semacam itu ikut terdengar di hasil akhirnya.
 
 Pada 2014, HoneyWorks menerbitkan dua album, satu untuk tiap cara. Pengisi suara lalu mengubah cara lagu ditulis dan direkam, juga cara tokoh-tokohnya dilihat oleh orang yang menggambar mereka.
