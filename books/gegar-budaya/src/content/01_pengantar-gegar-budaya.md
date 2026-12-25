@@ -32,7 +32,7 @@ Setiap tahun, jutaan orang melintasi batas negara untuk bekerja, belajar, atau b
 
 ### 2. Kesehatan Mental (*Mental Health Awareness*)
 
-Banyak orang yang merasa "gagal" atau "depresi" saat berada di luar negeri tanpa menyadari bahwa mereka sebenarnya sedang mengalami fase gegar budaya yang normal. Mengetahui hal ini dapat mengurangi rasa bersalah dan kecemasan berlebih.
+Banyak orang yang merasa "gagal" atau "depresi" saat berada di luar negeri tanpa menyadari bahwa mereka sebenarnya sedang mengalami fase gegar budaya yang normal. Mengetahui hal ini dapat mengurangi rasa bersalah dan kecemasan berlebih. Namun, kalau perasaan itu bertahan lebih dari dua minggu atau mengganggu keseharianmu, temui psikolog atau dokter, dan segera cari bantuan jika muncul pikiran untuk menyakiti diri.
 
 ### 3. Pengembangan Diri (*Personal Growth*)
 
