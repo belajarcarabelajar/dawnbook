@@ -1559,16 +1559,16 @@
         "difficulty": "mudah"
       },
       {
-        "question": "Seorang anak berdarah dari tenggorokan pada hari keenam. Ia sudah berkumur air es, tetapi setelah lima menit darahnya belum berhenti. Apa langkah orang tuanya?",
+        "question": "Pada hari keenam, seorang anak terbangun dengan bercak darah segar di bantal dan meludahkan sedikit darah merah. Ibunya langsung membawanya ke UGD. Mengapa keputusan itu tepat walaupun darahnya tampak sedikit?",
         "options": [
-          "Menunggu satu jam lagi sambil terus memantau",
-          "Membuat janji periksa di klinik untuk esok hari",
-          "Langsung membawa anaknya ke UGD saat itu juga",
-          "Mengulang kumur air es sampai darah berhenti"
+          "Darah merah segar menandakan infeksi yang memerlukan obat",
+          "Keropeng yang tersisa perlu dilepas supaya luka cepat kering",
+          "Perdarahan kecil bisa dihentikan sebelum menjadi serius",
+          "Perdarahan di hari keenam masih tergolong perdarahan primer"
         ],
         "answer_index": 2,
-        "explanation": "Darah merah segar yang mengalir aktif sudah menjadi alasan untuk segera ke UGD, jadi berkumur air es tidak boleh menunda keberangkatan. Perdarahan yang bertahan lebih dari beberapa menit juga perlu ditangani di sana, supaya dokter bisa menghentikannya sebelum menjadi serius.",
-        "evidence_quote": "Perdarahan terus berlangsung lebih dari beberapa menit dan tidak kunjung mereda",
+        "explanation": "Darah merah segar adalah alasan untuk segera ke UGD. Saat ditangani lebih awal, perdarahan kecil dapat dihentikan dengan prosedur sederhana. Hari keenam termasuk masa perdarahan sekunder, sedangkan perdarahan primer terjadi dalam 24 jam pertama.",
+        "evidence_quote": "dokter dapat menghentikan perdarahan kecil tersebut dengan prosedur sederhana sebelum berkembang menjadi perdarahan serius",
         "difficulty": "sedang"
       },
       {

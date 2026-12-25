@@ -49,7 +49,7 @@ Suhu tubuh yang sedikit meningkat (sekitar $37{,}5^\circ\text{C} - 38^\circ\text
 
 Berikut adalah contoh perbedaan penanganan medis yang cepat dibandingkan dengan penundaan tindakan:
 
-**Skenario A (Tindakan Cepat dan Tepat):** Rudi (8 tahun) terbangun pada hari keenam pascaoperasi dengan bercak darah segar di bantal, lalu meludahkan sedikit darah merah. Ibunya segera meminta Rudi berkumur dengan air es. Karena perdarahan tidak berhenti setelah lima menit, ibunya langsung membawa Rudi ke UGD. *Berkat itu, dokter dapat menghentikan perdarahan kecil tersebut dengan prosedur sederhana sebelum berkembang menjadi perdarahan serius.*
+**Skenario A (Tindakan Cepat dan Tepat):** Rudi (8 tahun) terbangun pada hari keenam pascaoperasi dengan bercak darah segar di bantal, lalu meludahkan sedikit darah merah. Meski darahnya tampak sedikit, ibunya langsung membawa Rudi ke UGD tanpa menunggu perdarahan itu berhenti sendiri. *Berkat itu, dokter dapat menghentikan perdarahan kecil tersebut dengan prosedur sederhana sebelum berkembang menjadi perdarahan serius.*
 
 **Skenario B (Tindakan Terlambat):** Santi merasa sangat lemas dan tidak buang air kecil sejak pagi karena takut merasakan nyeri saat menelan. Ia mengira kondisi lemas ini wajar setelah operasi. Sore harinya, Santi pingsan akibat dehidrasi berat. *Akibatnya, Santi harus menjalani rawat inap kembali untuk mendapatkan infus cairan intravena, yang sebenarnya bisa dicegah jika tanda dehidrasi diantisipasi lebih awal.*
 
