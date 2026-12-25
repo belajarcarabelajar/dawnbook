@@ -1,81 +1,56 @@
 /**
  * functions/api/quiz.ts
  *
- * Cloudflare Pages Function handling chapter quiz scores:
- *   GET  /api/quiz[?bookSlug=...]: list the user's scores, optionally for one book
- *   POST /api/quiz: save a score (latest always, best only when higher)
+ * Chapter quizzes of a signed-in reader:
+ *   GET  /api/quiz[?bookSlug=...]: list the reader's scores, optionally for one book
+ *   POST /api/quiz: grade the answers of one chapter, save the score and its points, return the key
+ *
+ * The browser sends the picked options, never a score, so a score cannot be made up.
  */
 
 import type { PagesFunction } from "../lib/pages-function";
-import { Env, verifySession } from "../lib/auth";
-import { enforceRateLimit } from "../lib/rate-limit";
+import { type Env, verifySession } from "../lib/auth";
 import { isJsonRequest } from "../lib/json-request";
+import { errorResponse, jsonResponse } from "../lib/json-response";
+import { isBookSlug, isChapterPath, loadChapterQuiz, type QuizBankQuestion } from "../lib/quiz-bank";
+import { awardQuiz, awardSavedScore } from "../lib/points";
+import { listScores, saveAttempt, type SavedScore } from "../lib/quiz-scores";
+import { enforceRateLimit } from "../lib/rate-limit";
+import type { AssetsEnv } from "../lib/static-assets";
 
-const SLUG_RE = /^[a-z0-9-]{1,100}$/;
-// A quiz key is one chapter file directly under content/ (spec 2026-12-09): no sub-folder, no "..".
-const CHAPTER_FILE_RE = /^[A-Za-z0-9_-]+\.html$/;
-const MAX_PATH_LENGTH = 1000;
-const MAX_TOTAL = 50;
-
-interface QuizScoreRow {
-  book_slug: string;
-  chapter_path: string;
-  latest_score: number;
-  best_score: number;
-  total: number;
-  updated_at: string;
-}
+type QuizEnv = Env & AssetsEnv;
 
 interface QuizPayload {
   bookSlug?: unknown;
   chapterPath?: unknown;
-  score?: unknown;
-  total?: unknown;
+  version?: unknown;
+  answers?: unknown;
 }
 
-function jsonResponse(data: unknown, status = 200): Response {
-  return new Response(JSON.stringify(data), {
-    status,
-    headers: {
-      "Content-Type": "application/json",
-      "Cache-Control": "no-store",
-    },
-  });
+/** One picked option per question, null for a question left open; at least one is picked. */
+function areAnswers(value: unknown, questions: QuizBankQuestion[]): value is (number | null)[] {
+  return (
+    Array.isArray(value) &&
+    value.length === questions.length &&
+    value.some((answer) => answer !== null) &&
+    value.every(
+      (answer, i) =>
+        answer === null || (Number.isInteger(answer) && answer >= 0 && answer < questions[i].options.length),
+    )
+  );
 }
 
-function errorResponse(message: string, status: number): Response {
-  return jsonResponse({ error: message }, status);
-}
-
-async function handleGetQuiz(env: Env, request: Request): Promise<Response> {
+async function handleGetQuiz(env: QuizEnv, request: Request): Promise<Response> {
   const session = await verifySession(request, env);
-  if (!session || !session.sub) {
-    return errorResponse("Unauthorized", 401);
-  }
+  if (!session || !session.sub) return errorResponse("Unauthorized", 401);
 
   const bookSlug = new URL(request.url).searchParams.get("bookSlug");
-  const columns = "book_slug, chapter_path, latest_score, best_score, total, updated_at";
-
-  const results = bookSlug
-    ? await env.DB.prepare(
-        `SELECT ${columns} FROM quiz_scores WHERE user_id = ?1 AND book_slug = ?2 ORDER BY chapter_path`,
-      )
-        .bind(session.sub, bookSlug)
-        .all<QuizScoreRow>()
-    : await env.DB.prepare(
-        `SELECT ${columns} FROM quiz_scores WHERE user_id = ?1 ORDER BY book_slug, chapter_path`,
-      )
-        .bind(session.sub)
-        .all<QuizScoreRow>();
-
-  return jsonResponse({ scores: results.results ?? [] });
+  return jsonResponse({ scores: await listScores(env.DB, session.sub, bookSlug) });
 }
 
-async function handlePostQuiz(env: Env, request: Request): Promise<Response> {
+async function handlePostQuiz(env: QuizEnv, request: Request): Promise<Response> {
   const session = await verifySession(request, env);
-  if (!session || !session.sub) {
-    return errorResponse("Unauthorized", 401);
-  }
+  if (!session || !session.sub) return errorResponse("Unauthorized", 401);
 
   const rateLimited = await enforceRateLimit(env, request, {
     route: "quiz",
@@ -85,9 +60,7 @@ async function handlePostQuiz(env: Env, request: Request): Promise<Response> {
   });
   if (rateLimited) return rateLimited;
 
-  if (!isJsonRequest(request)) {
-    return errorResponse("Content-Type must be application/json", 415);
-  }
+  if (!isJsonRequest(request)) return errorResponse("Content-Type must be application/json", 415);
 
   let payload: QuizPayload;
   try {
@@ -95,71 +68,57 @@ async function handlePostQuiz(env: Env, request: Request): Promise<Response> {
   } catch {
     return errorResponse("Invalid JSON body", 400);
   }
-  if (!payload || typeof payload !== "object") {
-    return errorResponse("Invalid JSON body", 400);
-  }
+  if (!payload || typeof payload !== "object") return errorResponse("Invalid JSON body", 400);
 
-  const { bookSlug, chapterPath, score, total } = payload;
+  const { bookSlug, chapterPath, version, answers } = payload;
+  if (!isBookSlug(bookSlug)) return errorResponse("Invalid bookSlug format or length", 400);
+  if (!isChapterPath(chapterPath, bookSlug)) return errorResponse("Invalid chapterPath format or length", 400);
+  if (typeof version !== "string") return errorResponse("Invalid version", 400);
 
-  // typeof first: RegExp.test coerces a number like 123 to "123" and passes it.
-  if (typeof bookSlug !== "string" || !SLUG_RE.test(bookSlug)) {
-    return errorResponse("Invalid bookSlug format or length", 400);
-  }
+  const quiz = await loadChapterQuiz(env, request, bookSlug, chapterPath);
+  if (!quiz) return errorResponse("No quiz for this chapter", 404);
+  if (version !== quiz.version) return errorResponse("The questions have changed", 409);
+  if (!areAnswers(answers, quiz.questions)) return errorResponse("Invalid answers", 400);
 
-  if (
-    typeof chapterPath !== "string" ||
-    chapterPath.length > MAX_PATH_LENGTH ||
-    !chapterPath.startsWith(`/books/${bookSlug}/content/`) ||
-    !CHAPTER_FILE_RE.test(chapterPath.slice(`/books/${bookSlug}/content/`.length))
-  ) {
-    return errorResponse("Invalid chapterPath format or length", 400);
-  }
+  const results = quiz.questions.map(({ answer_index, explanation }, i) => ({
+    correct: answers[i] === answer_index,
+    answer_index,
+    explanation,
+  }));
+  const score = results.filter((r) => r.correct).length;
+  const total = results.length;
 
-  if (typeof total !== "number" || !Number.isInteger(total) || total < 1 || total > MAX_TOTAL) {
-    return errorResponse("Invalid total", 400);
-  }
-
-  if (typeof score !== "number" || !Number.isInteger(score) || score < 0 || score > total) {
-    return errorResponse("Invalid score", 400);
-  }
-
-  const now = new Date().toISOString();
-
-  const row = await env.DB.prepare(
-    `INSERT INTO quiz_scores (user_id, book_slug, chapter_path, latest_score, best_score, total, updated_at)
-     VALUES (?1, ?2, ?3, ?4, ?4, ?5, ?6)
-     ON CONFLICT(user_id, book_slug, chapter_path) DO UPDATE SET
-       latest_score = excluded.latest_score,
-       best_score = MAX(quiz_scores.best_score, excluded.best_score),
-       total = excluded.total,
-       updated_at = excluded.updated_at
-     RETURNING latest_score, best_score, total`,
-  )
-    .bind(session.sub, bookSlug, chapterPath, score, total, now)
-    .first<{ latest_score: number; best_score: number; total: number }>();
-
-  if (!row) {
+  const attempt = {
+    userId: session.sub,
+    bookSlug,
+    chapterPath,
+    score,
+    total,
+    now: new Date().toISOString(),
+  };
+  // One transaction, in this order: the award compares with the score saved before.
+  const [, award, save] = await env.DB.batch<SavedScore | { points: number }>([
+    awardSavedScore(env.DB, attempt),
+    awardQuiz(env.DB, attempt),
+    saveAttempt(env.DB, attempt),
+  ]);
+  const saved = save.results[0] as SavedScore | undefined;
+  if (!saved) {
     console.error("DB write failed for quiz_scores");
     return errorResponse("Database write failed", 500);
   }
+  const points_earned = (award.results[0] as { points: number } | undefined)?.points ?? 0;
 
-  return jsonResponse({
-    latest_score: row.latest_score,
-    best_score: row.best_score,
-    total: row.total,
-  });
+  return jsonResponse({ score, total, results, saved, points_earned });
 }
 
-export const onRequest: PagesFunction<Env> = async (context) => {
-  const { request, env } = context;
-
+export const onRequest: PagesFunction<QuizEnv> = async ({ request, env }) => {
   try {
     switch (request.method) {
       case "GET":
         return await handleGetQuiz(env, request);
       case "POST":
         return await handlePostQuiz(env, request);
-
       default:
         return errorResponse("Method not allowed", 405);
     }

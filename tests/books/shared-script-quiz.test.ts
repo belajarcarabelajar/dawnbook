@@ -169,6 +169,12 @@ const QUESTIONS = [
 
 type Route = { status: number; body: unknown };
 
+const LOADED: Route = {
+  status: 200,
+  body: { version: "v1", questions: QUESTIONS.map(({ question, options }) => ({ question, options })), saved: null },
+};
+const UNAUTHORIZED: Route = { status: 401, body: { error: "Unauthorized" } };
+
 describe("Shared script chapter quiz", () => {
   const scriptContent = readFileSync(join(import.meta.dir, "../../books/shared-script.js"), "utf-8");
   const originalFetch = global.fetch;
@@ -180,7 +186,16 @@ describe("Shared script chapter quiz", () => {
     delete (global as any).sessionStorage;
   });
 
-  function setup(opts: { withBlock?: boolean; get?: Route; post?: Route; getGate?: Promise<void> } = {}) {
+  // Stands in for functions/api/quiz.ts, which has its own tests.
+  function grade(init: RequestInit): Route {
+    const { answers } = JSON.parse(init.body as string) as { answers: (number | null)[] };
+    const results = QUESTIONS.map((q, i) => ({ correct: answers[i] === q.answer_index, answer_index: q.answer_index, explanation: q.explanation }));
+    const score = results.filter((r) => r.correct).length;
+    const saved = { latest_score: score, total: 3, best_score: 6, best_total: 6 };
+    return { status: 200, body: { score, total: 3, results, saved, points_earned: score * 10 } };
+  }
+
+  function setup(opts: { withBlock?: boolean; get?: Route; post?: Route } = {}) {
     const withBlock = opts.withBlock ?? true;
     const body = new FakeNode("body");
     const main = body.appendChild(new FakeNode("main"));
@@ -193,22 +208,16 @@ describe("Shared script chapter quiz", () => {
       section.setAttribute("data-kuis-key", KEY);
       section.setAttribute("data-kuis-book", BOOK);
       section.setAttribute("aria-label", "Kuis bab");
-      const data = main.appendChild(new FakeNode("script"));
-      data.setAttribute("type", "application/json");
-      data.className = "dawnbook-kuis-data";
-      data.textContent = JSON.stringify({ book: BOOK, key: KEY, questions: QUESTIONS });
+      section.setAttribute("data-kuis-jumlah", "3");
     }
 
     const calls: Array<{ url: string; init?: RequestInit }> = [];
-    const getRoute = opts.get ?? { status: 401, body: { error: "Unauthorized" } };
-    const postRoute = opts.post ?? { status: 401, body: { error: "Unauthorized" } };
+    const routes = { get: opts.get ?? LOADED, post: opts.post };
     global.fetch = mock(async (input: any, init?: RequestInit) => {
       const url = String(input);
       calls.push({ url, init });
       if (url.startsWith("/api/quiz")) {
-        const isPost = init?.method === "POST";
-        const route = isPost ? postRoute : getRoute;
-        if (!isPost && opts.getGate) await opts.getGate;
+        const route = init?.method === "POST" ? (routes.post ?? grade(init)) : routes.get;
         return new Response(JSON.stringify(route.body), {
           status: route.status,
           headers: { "Content-Type": "application/json" },
@@ -253,7 +262,7 @@ describe("Shared script chapter quiz", () => {
     (global as any).window = mockWin;
     (global as any).document = mockDoc;
     (global as any).sessionStorage = mockWin.sessionStorage;
-    return { body, section, calls };
+    return { body, section, calls, routes };
   }
 
   async function run(opts: Parameters<typeof setup>[0] = {}) {
@@ -271,8 +280,19 @@ describe("Shared script chapter quiz", () => {
     return b!;
   }
   function choose(section: FakeNode, questionIndex: number, optionIndex: number) {
-    const fs = section.querySelectorAll("fieldset")[questionIndex];
-    fs.querySelectorAll("input")[optionIndex].checked = true;
+    const inputs = section.querySelectorAll("fieldset")[questionIndex].querySelectorAll("input");
+    inputs.forEach((input, i) => { input.checked = i === optionIndex; });
+    for (let n: FakeNode | null = inputs[optionIndex]; n; n = n.parent) {
+      (n.listeners.change || []).forEach((fn) => fn({ target: inputs[optionIndex] }));
+    }
+  }
+  const text = (section: FakeNode, cls: string) => section.querySelector("." + cls)?.textContent ?? "";
+  const buttons = (section: FakeNode) =>
+    section.querySelectorAll("button").filter((b) => !b.hidden).map((b) => b.textContent.trim());
+  async function answerAndCheck(section: FakeNode, picks: number[]) {
+    picks.forEach((pick, i) => choose(section, i, pick));
+    button(section, "Periksa jawaban").click();
+    await flush();
   }
 
   test("renders one fieldset per question with a legend and four labelled radios", async () => {
@@ -295,212 +315,170 @@ describe("Shared script chapter quiz", () => {
     expect(names.size).toBe(3);
   });
 
-  test("checking marks each question right or wrong in class and text and shows its explanation", async () => {
-    const { section } = await run();
-    choose(section!, 0, 1);
-    choose(section!, 1, 0);
-    button(section!, "Periksa jawaban").click();
-    await flush();
-    const [first, second, third] = section!.querySelectorAll("fieldset");
-    expect(first.classList.contains("is-benar")).toBe(true);
-    expect(first.textContent).toContain("Benar");
-    expect(second.classList.contains("is-salah")).toBe(true);
-    expect(second.textContent).toContain("Salah");
-    expect(second.textContent).toContain("Becker");
-    expect(third.textContent).toContain("Belum dijawab");
-    for (const [i, fs] of [first, second, third].entries()) {
-      const exp = fs.querySelector(".dawnbook-kuis-penjelasan")!;
-      expect(exp.hidden).toBe(false);
-      expect(exp.textContent).toContain(QUESTIONS[i].explanation);
-    }
+  test("asks for the questions of this chapter with the session cookie, and nothing else", async () => {
+    const { calls } = await run();
+    const quiz = quizCalls(calls);
+    expect(quiz.length).toBe(1);
+    expect(quiz[0].url).toBe("/api/quiz/questions?bookSlug=" + BOOK + "&chapterPath=" + encodeURIComponent(CHAPTER_PATH));
+    expect(quiz[0].init!.credentials).toBe("same-origin");
   });
 
-  test("an unanswered question is not marked as wrong", async () => {
-    const { section } = await run();
-    choose(section!, 1, 0);
-    button(section!, "Periksa jawaban").click();
-    await flush();
-    const [first, second] = section!.querySelectorAll("fieldset");
-    expect(first.classList.contains("is-kosong")).toBe(true);
-    expect(first.classList.contains("is-salah")).toBe(false);
-    expect(second.classList.contains("is-salah")).toBe(true);
-    expect(second.classList.contains("is-kosong")).toBe(false);
+  test("a signed-out visitor sees how many questions wait and a sign-in button that returns here", async () => {
+    const { section } = await run({ get: UNAUTHORIZED });
+    expect(section!.querySelectorAll("fieldset").length).toBe(0);
+    expect(section!.textContent).toContain("3 soal menunggumu");
+    expect(section!.querySelectorAll("button").length).toBe(0);
+    const link = section!.querySelector("a")!;
+    expect(link.textContent).toBe("Masuk");
+    expect(link.href).toBe("/sign-in?redirect_url=" + encodeURIComponent("/books/" + BOOK + "/content/02_investasi"));
   });
 
-  test("checking marks the right option and the wrong pick, each with words for a screen reader", async () => {
-    const { section } = await run();
-    choose(section!, 0, 1);
-    choose(section!, 1, 0);
-    button(section!, "Periksa jawaban").click();
-    await flush();
-    const marks = section!.querySelectorAll("fieldset").map((fs) =>
-      fs.querySelectorAll("label").map((label) => {
-        const note = label.querySelector(".dawnbook-kuis-tanda-teks")?.textContent ?? "";
-        const right = label.classList.contains("is-jawaban-benar");
-        const wrong = label.classList.contains("is-jawaban-salah");
-        return [right ? "benar" : "", wrong ? "salah" : "", note.trim()].filter(Boolean).join("|");
-      }),
-    );
-    expect(marks).toEqual([
-      ["", "benar|(jawabanmu, benar)", "", ""],
-      ["salah|(jawabanmu, salah)", "", "benar|(jawaban yang benar)", ""],
-      ["benar|(jawaban yang benar)", "", "", ""],
-    ]);
+  test("a chapter whose quiz is gone shows no empty box", async () => {
+    const { section } = await run({ get: { status: 404, body: { error: "No quiz" } } });
+    expect(section!.hidden).toBe(true);
   });
 
-  test("no option carries a mark before checking", async () => {
+  test("a failed load says so and can be tried again", async () => {
+    const { section, routes } = await run({ get: { status: 500, body: { error: "boom" } } });
+    expect(section!.textContent).toContain("belum bisa dimuat");
+    routes.get = LOADED;
+    button(section!, "Coba lagi").click();
+    await flush();
+    expect(section!.querySelectorAll("fieldset").length).toBe(3);
+    expect(section!.textContent).not.toContain("belum bisa dimuat");
+  });
+
+  test("shows the saved score, each number with its own total", async () => {
+    const saved = { latest_score: 1, total: 3, best_score: 6, best_total: 6 };
+    const { section } = await run({ get: { status: 200, body: { ...(LOADED.body as object), saved } } });
+    expect(text(section!, "dawnbook-kuis-tersimpan")).toBe("Skor terakhir 1/3, terbaik 6/6");
+  });
+
+  test("before checking there is no mark, no explanation and no Ulangi button", async () => {
     const { section } = await run();
     choose(section!, 0, 1);
     expect(section!.querySelectorAll(".dawnbook-kuis-tanda").length).toBe(0);
-    expect(section!.querySelectorAll(".is-jawaban-benar").length).toBe(0);
+    expect(section!.querySelectorAll(".dawnbook-kuis-penjelasan").every((e) => e.hidden)).toBe(true);
+    expect(buttons(section!)).toEqual(["Periksa jawaban"]);
   });
 
-  test("explanations stay hidden before checking", async () => {
+  test("counts the answered questions while the reader works", async () => {
     const { section } = await run();
-    const explanations = section!.querySelectorAll(".dawnbook-kuis-penjelasan");
-    expect(explanations.length).toBe(3);
-    for (const exp of explanations) {
-      expect(exp.hidden).toBe(true);
-    }
+    expect(text(section!, "dawnbook-kuis-catatan")).toBe("0 dari 3 soal terjawab");
+    choose(section!, 0, 1);
+    choose(section!, 0, 2);
+    choose(section!, 2, 0);
+    expect(text(section!, "dawnbook-kuis-catatan")).toBe("2 dari 3 soal terjawab");
   });
 
-  test("checking shows the score as 'N dari M benar'", async () => {
-    const { section } = await run();
-    choose(section!, 0, 1);
-    choose(section!, 1, 2);
-    choose(section!, 2, 3);
-    button(section!, "Periksa jawaban").click();
-    await flush();
-    expect(section!.querySelector(".dawnbook-kuis-hasil")!.textContent).toBe("2 dari 3 benar");
+  test("checking with open questions sends nothing and leads to the first open one", async () => {
+    const { section, calls } = await run();
+    await answerAndCheck(section!, [1]);
+    expect(quizCalls(calls).length).toBe(1);
+    expect(text(section!, "dawnbook-kuis-catatan")).toBe("Masih ada 2 soal yang belum kamu jawab.");
+    const second = section!.querySelectorAll("fieldset")[1];
+    expect((global as any).document.activeElement).toBe(second.querySelector("input"));
   });
 
-  test("checking posts the score with the chapter path and updates the saved line from the response", async () => {
-    const { section, calls } = await run({
-      get: { status: 200, body: { scores: [] } },
-      post: { status: 200, body: { latest_score: 2, best_score: 3, total: 3 } },
-    });
-    choose(section!, 0, 1);
-    choose(section!, 1, 2);
-    button(section!, "Periksa jawaban").click();
-    await flush();
-    const post = quizCalls(calls).find((c) => c.init?.method === "POST");
-    expect(post).toBeDefined();
-    expect(post!.url).toBe("/api/quiz");
-    expect(post!.init!.credentials).toBe("same-origin");
-    expect(JSON.parse(post!.init!.body as string)).toEqual({
+  test("checking sends the picked options, never a score", async () => {
+    const { section, calls } = await run();
+    await answerAndCheck(section!, [1, 0, 0]);
+    const post = quizCalls(calls).find((c) => c.init?.method === "POST")!;
+    expect(post.url).toBe("/api/quiz");
+    expect(post.init!.credentials).toBe("same-origin");
+    expect(JSON.parse(post.init!.body as string)).toEqual({
       bookSlug: BOOK,
       chapterPath: CHAPTER_PATH,
-      score: 2,
-      total: 3,
+      version: "v1",
+      answers: [1, 0, 0],
     });
-    expect(section!.querySelector(".dawnbook-kuis-tersimpan")!.textContent).toBe("Skor terakhir 2/3, terbaik 3/3");
   });
 
-  test("a 401 on saving shows the sign-in note with a link to /sign-in", async () => {
-    const { section } = await run({ post: { status: 401, body: { error: "Unauthorized" } } });
-    choose(section!, 0, 1);
-    button(section!, "Periksa jawaban").click();
-    await flush();
-    const note = section!.querySelector(".dawnbook-kuis-catatan")!;
-    expect(note.textContent).toContain("Masuk untuk menyimpan skormu");
-    const link = note.querySelector("a")!;
-    expect(link.getAttribute("href")!.startsWith("/sign-in")).toBe(true);
-  });
-
-  test("any other saving error adds no note and keeps the result", async () => {
-    const { section } = await run({
-      get: { status: 200, body: { scores: [] } },
-      post: { status: 500, body: { error: "boom" } },
-    });
-    choose(section!, 0, 1);
-    button(section!, "Periksa jawaban").click();
-    await flush();
-    expect(section!.querySelector(".dawnbook-kuis-catatan")?.textContent ?? "").toBe("");
-    expect(section!.querySelector(".dawnbook-kuis-tersimpan")?.textContent ?? "").toBe("");
-    expect(section!.querySelector(".dawnbook-kuis-hasil")!.textContent).toBe("1 dari 3 benar");
-  });
-
-  test("on load it asks GET /api/quiz for the book and shows the saved score of this chapter only", async () => {
-    const { section, calls } = await run({
-      get: {
-        status: 200,
-        body: {
-          scores: [
-            { book_slug: BOOK, chapter_path: "/books/" + BOOK + "/content/01_pengantar.html", latest_score: 1, best_score: 1, total: 4, updated_at: "2026-12-09 10:00:00" },
-            { book_slug: BOOK, chapter_path: CHAPTER_PATH, latest_score: 1, best_score: 3, total: 3, updated_at: "2026-12-09 11:00:00" },
-          ],
-        },
-      },
-    });
-    const get = quizCalls(calls).find((c) => (c.init?.method ?? "GET") === "GET");
-    expect(get).toBeDefined();
-    expect(get!.url).toBe("/api/quiz?bookSlug=" + BOOK);
-    expect(get!.init!.credentials).toBe("same-origin");
-    expect(section!.querySelector(".dawnbook-kuis-tersimpan")!.textContent).toBe("Skor terakhir 1/3, terbaik 3/3");
-  });
-
-  test("Ulangi clears the answers, the marks, the explanations and the score", async () => {
+  test("marks each question and option from the server's answer, with words for a screen reader", async () => {
     const { section } = await run();
-    choose(section!, 0, 1);
-    choose(section!, 1, 0);
-    button(section!, "Periksa jawaban").click();
-    await flush();
-    button(section!, "Ulangi").click();
-    for (const fs of section!.querySelectorAll("fieldset")) {
-      expect(fs.classList.contains("is-benar")).toBe(false);
-      expect(fs.classList.contains("is-salah")).toBe(false);
-      expect(fs.classList.contains("is-kosong")).toBe(false);
-      expect(fs.querySelectorAll(".dawnbook-kuis-tanda").length).toBe(0);
-      expect(fs.querySelectorAll(".is-jawaban-benar").length).toBe(0);
-      expect(fs.querySelectorAll(".is-jawaban-salah").length).toBe(0);
-      expect(fs.querySelectorAll("input").some((x) => x.checked)).toBe(false);
-      expect(fs.querySelector(".dawnbook-kuis-penjelasan")!.hidden).toBe(true);
-    }
-    expect(section!.querySelector(".dawnbook-kuis-hasil")!.textContent).toBe("");
-    expect(button(section!, "Periksa jawaban").disabled).toBe(false);
-  });
-
-  test("checking with no answer selected still grades but does not POST /api/quiz", async () => {
-    const { section, calls } = await run({
-      get: { status: 200, body: { scores: [] } },
-      post: { status: 200, body: { latest_score: 0, best_score: 3, total: 3 } },
+    await answerAndCheck(section!, [1, 0, 0]);
+    const fieldsets = section!.querySelectorAll("fieldset");
+    expect(fieldsets.map((f) => [f.classList.contains("is-benar"), f.classList.contains("is-salah")])).toEqual([
+      [true, false],
+      [false, true],
+      [true, false],
+    ]);
+    expect(fieldsets[1].textContent).toContain("Salah. Jawaban yang benar: Becker.");
+    fieldsets.forEach((f, i) => {
+      const explanation = f.querySelector(".dawnbook-kuis-penjelasan")!;
+      expect(explanation.hidden).toBe(false);
+      expect(explanation.textContent).toBe(QUESTIONS[i].explanation);
     });
-    button(section!, "Periksa jawaban").click();
-    await flush();
-    expect(section!.querySelector(".dawnbook-kuis-hasil")!.textContent).toBe("0 dari 3 benar");
-    expect(quizCalls(calls).filter((c) => c.init?.method === "POST").length).toBe(0);
+    const marks = fieldsets.map((f) =>
+      f.querySelectorAll("label").map((label) => (label.querySelector(".dawnbook-kuis-tanda-teks")?.textContent ?? "").trim()),
+    );
+    expect(marks).toEqual([
+      ["", "(jawabanmu, benar)", "", ""],
+      ["(jawabanmu, salah)", "", "(jawaban yang benar)", ""],
+      ["(jawabanmu, benar)", "", "", ""],
+    ]);
   });
 
-  test("checking moves keyboard focus to the result paragraph", async () => {
+  test("after checking, the score shows and has the focus, the options are locked and only Ulangi is left", async () => {
     const { section } = await run();
-    choose(section!, 0, 1);
-    button(section!, "Periksa jawaban").click();
-    await flush();
+    await answerAndCheck(section!, [1, 0, 0]);
     const result = section!.querySelector(".dawnbook-kuis-hasil")!;
+    expect(result.textContent).toBe("2 dari 3 benar, +20 poin");
     expect(result.getAttribute("tabindex")).toBe("-1");
     expect((global as any).document.activeElement).toBe(result);
+    expect(text(section!, "dawnbook-kuis-tersimpan")).toBe("Skor terakhir 2/3, terbaik 6/6");
+    expect(section!.querySelector(".dawnbook-kuis-catatan")!.querySelector("a")!.href).toBe("/profil");
+    expect(section!.querySelectorAll("input").every((input) => input.disabled)).toBe(true);
+    expect(buttons(section!)).toEqual(["Ulangi"]);
   });
 
-  test("a load GET that answers after the save POST does not overwrite the saved line", async () => {
-    let releaseGet!: () => void;
-    const getGate = new Promise<void>((r) => { releaseGet = r; });
-    const { section } = await run({
-      getGate,
-      get: {
-        status: 200,
-        body: { scores: [{ book_slug: BOOK, chapter_path: CHAPTER_PATH, latest_score: 1, best_score: 1, total: 3, updated_at: "2026-12-09 10:00:00" }] },
-      },
-      post: { status: 200, body: { latest_score: 2, best_score: 2, total: 3 } },
+  const failures: [string, Route, string][] = [
+    ["a lost session asks to sign in again", UNAUTHORIZED, "Masuk lagi untuk memeriksa jawabanmu"],
+    ["changed questions ask for a reload", { status: 409, body: {} }, "Soal kuis ini baru diperbarui"],
+    ["a server error can be tried again", { status: 500, body: {} }, "Jawabanmu belum bisa diperiksa"],
+  ];
+  for (const [label, post, message] of failures) {
+    test(`${label}, and the picks stay`, async () => {
+      const { section } = await run({ post });
+      await answerAndCheck(section!, [1, 0, 0]);
+      expect(text(section!, "dawnbook-kuis-catatan")).toContain(message);
+      expect(text(section!, "dawnbook-kuis-hasil")).toBe("");
+      expect(section!.querySelectorAll("input").filter((input) => input.checked && !input.disabled).length).toBe(3);
+      expect(button(section!, "Periksa jawaban").disabled).toBe(false);
     });
-    choose(section!, 0, 1);
-    choose(section!, 1, 2);
-    button(section!, "Periksa jawaban").click();
+  }
+
+  test("an attempt that earns nothing shows the score alone", async () => {
+    const { section } = await run();
+    await answerAndCheck(section!, [0, 0, 1]);
+    expect(text(section!, "dawnbook-kuis-hasil")).toBe("0 dari 3 benar");
+  });
+
+  test("two quick presses send one attempt", async () => {
+    const { section, calls } = await run();
+    [1, 0, 0].forEach((pick, i) => choose(section!, i, pick));
+    const check = button(section!, "Periksa jawaban");
+    check.click();
+    check.click();
     await flush();
-    const saved = section!.querySelector(".dawnbook-kuis-tersimpan")!;
-    expect(saved.textContent).toBe("Skor terakhir 2/3, terbaik 2/3");
-    releaseGet();
-    await flush();
-    expect(saved.textContent).toBe("Skor terakhir 2/3, terbaik 2/3");
+    expect(quizCalls(calls).filter((c) => c.init?.method === "POST").length).toBe(1);
+  });
+
+  test("Ulangi clears the attempt and leads back to the first question", async () => {
+    const { section } = await run();
+    await answerAndCheck(section!, [1, 0, 0]);
+    button(section!, "Ulangi").click();
+    for (const f of section!.querySelectorAll("fieldset")) {
+      expect(f.className).toBe("dawnbook-kuis-soal");
+      expect(f.querySelectorAll(".dawnbook-kuis-tanda").length).toBe(0);
+      expect(f.querySelectorAll("label").every((label) => label.className === "dawnbook-kuis-pilihan")).toBe(true);
+      expect(f.querySelectorAll("input").some((input) => input.checked || input.disabled)).toBe(false);
+      expect(f.querySelector(".dawnbook-kuis-penjelasan")!.hidden).toBe(true);
+    }
+    expect(text(section!, "dawnbook-kuis-hasil")).toBe("");
+    expect(text(section!, "dawnbook-kuis-catatan")).toBe("0 dari 3 soal terjawab");
+    expect(buttons(section!)).toEqual(["Periksa jawaban"]);
+    expect((global as any).document.activeElement).toBe(section!.querySelector("input"));
   });
 
   test("a page without a quiz block renders nothing and never calls /api/quiz", async () => {

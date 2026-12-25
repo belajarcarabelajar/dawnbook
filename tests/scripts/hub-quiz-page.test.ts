@@ -201,9 +201,9 @@ describe("quiz-scores.js", () => {
 
   test("scores of two books are grouped per book with chapter links and x/N", async () => {
     const scores = [
-      { book_slug: "human-capital-theory", chapter_path: "/books/human-capital-theory/content/03_investasi.html", latest_score: 3, best_score: 4, total: 5, updated_at: "2026-12-09 10:00:00" },
-      { book_slug: "fungsi-manajemen-poac", chapter_path: "/books/fungsi-manajemen-poac/content/01_perencanaan.html", latest_score: 2, best_score: 2, total: 4, updated_at: "2026-12-09 10:00:00" },
-      { book_slug: "human-capital-theory", chapter_path: "/books/human-capital-theory/content/01_pengantar.html", latest_score: 5, best_score: 5, total: 5, updated_at: "2026-12-09 10:00:00" },
+      { book_slug: "human-capital-theory", chapter_path: "/books/human-capital-theory/content/03_investasi.html", latest_score: 3, best_score: 6, total: 10, best_total: 6, updated_at: "2026-12-09 10:00:00" },
+      { book_slug: "fungsi-manajemen-poac", chapter_path: "/books/fungsi-manajemen-poac/content/01_perencanaan.html", latest_score: 2, best_score: 2, total: 4, best_total: 4, updated_at: "2026-12-09 10:00:00" },
+      { book_slug: "human-capital-theory", chapter_path: "/books/human-capital-theory/content/01_pengantar.html", latest_score: 5, best_score: 5, total: 5, best_total: 5, updated_at: "2026-12-09 10:00:00" },
     ];
     const { list } = await run({ status: 200, body: { scores } }, { "human-capital-theory": "Teori <b>Modal</b> Manusia" });
 
@@ -217,8 +217,7 @@ describe("quiz-scores.js", () => {
     expect(links.length).toBe(3);
 
     const text = list.textContent;
-    expect(text).toContain("3/5");
-    expect(text).toContain("4/5");
+    expect(text).toContain("Terakhir 3/10 Terbaik 6/6");
     expect(text).toContain("2/4");
     // Chapters of one book follow file order.
     const hct = all(list, "SECTION").find((s) => all(s, "H3")[0]?.textContent.startsWith("Teori"));

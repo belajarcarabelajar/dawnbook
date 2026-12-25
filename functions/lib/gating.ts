@@ -121,6 +121,21 @@ export function hasDotSegment(pathname: string): boolean {
 }
 
 /**
+ * True for the quiz answer keys (scripts/quiz/quiz-keys.ts), which no visitor
+ * may open, signed in or not. Every escape is decoded and case is ignored, so
+ * another spelling of the folder is refused as well.
+ */
+export function isQuizKeyPath(pathname: string): boolean {
+  let path = pathname;
+  let before: string;
+  do {
+    before = path;
+    path = path.replace(/%([0-9a-f]{2})/gi, (_, hex) => String.fromCharCode(parseInt(hex, 16)));
+  } while (path !== before);
+  return /^\/quiz-keys(\/|$)/i.test(canonicalPath(path));
+}
+
+/**
  * Determines whether a pathname is public (no auth required at edge).
  *
  * All content pages, book chapters, static assets, and public routes are public at the edge

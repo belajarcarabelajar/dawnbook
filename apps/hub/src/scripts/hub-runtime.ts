@@ -331,12 +331,20 @@ function mountUserControls(user: AuthUser | null): void {
       "position:absolute;top:calc(100% + 6px);right:0;min-width:180px;background:var(--color-surface);border:1px solid var(--color-secondary);border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,0.1);padding:0.5rem 0;display:none;z-index:50;";
     menu.setAttribute("role", "menu");
 
-    const link = document.createElement("a");
-    link.href = "/appreciation";
-    link.textContent = "Appreciation";
-    link.style.cssText =
-      "display:block;padding:0.5rem 0.9rem;color:var(--color-text);text-decoration:none;font-size:0.9rem;";
-    menu.appendChild(link);
+    const addLink = (href: string, text: string, i18nKey?: string) => {
+      const link = document.createElement("a");
+      link.href = href;
+      link.textContent = text;
+      if (i18nKey) link.setAttribute("data-i18n", i18nKey);
+      link.style.cssText =
+        "display:block;padding:0.5rem 0.9rem;color:var(--color-text);text-decoration:none;font-size:0.9rem;";
+      menu.appendChild(link);
+    };
+    addLink("/profil", "Profil dan poin", "hub.menu.profil");
+    if (user && user.role === "admin") {
+      addLink("/admin/pembaca", "Pembaca paling rajin", "hub.menu.pembaca");
+    }
+    addLink("/appreciation", "Appreciation");
 
     const sep = document.createElement("div");
     sep.style.cssText =
@@ -377,8 +385,8 @@ function mountUserControls(user: AuthUser | null): void {
   } else {
     if (desktopEl) desktopEl.appendChild(createSignInBtn());
     if (mobileEl) mobileEl.appendChild(createSignInBtn());
-    if (typeof window.applyLocale === "function") window.applyLocale();
   }
+  if (typeof window.applyLocale === "function") window.applyLocale();
 }
 
 function initUserControls(): void {

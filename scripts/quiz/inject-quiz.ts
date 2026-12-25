@@ -1,5 +1,6 @@
 // Quiz block for chapter pages (plan docs/code-plan/plans/2026-12-09-dawnbook-quiz.md, Contracts).
-// The block lives in the chapter HTML so it is gated exactly like the chapter.
+// The block holds no question: a signed-in reader gets them from /api/quiz/questions, so the
+// free first chapter shows none of them to a visitor and no page carries the answers.
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
@@ -43,17 +44,10 @@ function escapeAttr(value: string): string {
     .replace(/>/g, "&gt;");
 }
 
-export function quizBlockHtml(book: string, key: string, questions: QuizQuestion[]): string {
-  // evidence_quote and difficulty are for the quote test only; readers get the four fields below.
-  const data = {
-    book,
-    key,
-    questions: questions.map(({ question, options, answer_index, explanation }) => ({ question, options, answer_index, explanation })),
-  };
-  const json = JSON.stringify(data).replace(/</g, "\\u003c");
+export function quizBlockHtml(book: string, key: string, questionCount: number): string {
   return (
-    `<section ${BLOCK_MARKER} data-kuis-key="${escapeAttr(key)}" data-kuis-book="${escapeAttr(book)}" aria-label="Kuis bab"></section>` +
-    `<script type="application/json" class="dawnbook-kuis-data">${json}</script>`
+    `<section ${BLOCK_MARKER} data-kuis-key="${escapeAttr(key)}" data-kuis-book="${escapeAttr(book)}" ` +
+    `data-kuis-jumlah="${questionCount}" aria-label="Kuis bab"></section>`
   );
 }
 

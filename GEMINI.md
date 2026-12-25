@@ -166,3 +166,8 @@ A book went live with every fact right and every gate green, and the owner found
 
 ## 32. No inline scripts on hub pages
 Hub pages (every path outside `/books/`, `offline.html` included) are served with a `script-src` without `'unsafe-inline'` (`functions/lib/security-headers.ts`), so no inline `<script>`, `on*=` attribute or `javascript:` link there; JSON-LD blocks are allowed. A new hub script goes in `scripts/builder/hub-scripts/<name>.js` and loads by `src`; a click handler is a `data-action` attribute plus an entry in the `actions` map of `hub-actions.js`. The offline pages load no script (retry is `<a class="retry" href="">`). Check: `HEAVY_LOCAL=tests bun test tests/scripts/hub-inline-scripts.test.ts`. Revert: the pull request of plan `2026-11-14-securityheaders-a-plus`.
+
+## 33. Chapter quizzes (spec: `docs/code-plan/specs/2026-12-26-poin-pembaca-design.md`)
+- Quizzes are for signed-in readers and the server grades them (owner, 2026-12-26). Questions live in `data/quiz/<slug>.json`; the build writes only their number into the chapter page and the answers into `output/quiz-keys/`, which `functions/_middleware.ts` closes to everyone. Never put a question, answer or explanation into a page or any other public file.
+- A chapter's questions may change at any time without touching saved scores: the latest and the best score keep their own totals (`quiz_scores.total`, `best_total`).
+- Points (owner, 2026-12-26): 20 for a chapter read to the end, up to 100 for the first attempt at its quiz, half of the improvement for a retake. They are rows in `point_events` (`functions/lib/points.ts`), shown on `/profil`. The ranking on `/admin/pembaca` holds names and emails, so it stays admin only.
