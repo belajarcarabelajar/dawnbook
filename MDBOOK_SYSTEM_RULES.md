@@ -37,9 +37,9 @@ The following terms are canonical. **Do not introduce synonyms.**
 
 ### 1.3 Out-of-Scope Items
 
-- Dead code (`functions/lib/interstitial.ts`, `apps/admin/src/components/Dashboard.tsx`) — noted only in the audit report.
+- Dead code, noted only in the audit report.
 - Direct mutation of the live `dawnbook-db` D1 database outside of approved migration scripts.
-- Execution of `scripts/deploy-website.sh` against production without CI approval.
+- Execution of `scripts/deploy-website.sh` against production without the owner's request (`GEMINI.md` section 19).
 - Modification of application source code, build scripts, deploy scripts, SQL migrations, or book content as a result of following these rules.
 
 ---
@@ -54,7 +54,7 @@ The following terms are canonical. **Do not introduce synonyms.**
 | Static Site Generator | **mdBook** | Compiles `books/<slug>/` into HTML |
 | Edge Platform | **Cloudflare Pages + Pages Functions (TypeScript)** | Hosts static site and serverless API |
 | Edge Database | **Cloudflare D1 SQLite** (`dawnbook-db`) | Stores book metadata and content |
-| Authentication | **Clerk** | Session-based gating at edge and client |
+| Authentication | **D1 sessions** (`functions/lib/auth.ts`), opened by Google OAuth or the BCB store sign-in (`functions/api/auth/`) | Session-based gating at edge and client |
 | Type Check | **TypeScript** (`bun run typecheck`) | `scripts/`, `tests/`, `functions/` |
 
 ### 2.2 Fixed Entry Points and Paths
@@ -81,9 +81,9 @@ The following terms are canonical. **Do not introduce synonyms.**
 - `CLOUDFLARE_ACCOUNT_ID`
 - `CLOUDFLARE_API_TOKEN`
 - `CLOUDFLARE_ZONE_ID`
-- `CLERK_SECRET_KEY`
-- `CLERK_PUBLISHABLE_KEY`
-- `VITE_CLERK_PUBLISHABLE_KEY`
+- `GOOGLE_CLIENT_ID`
+- `GOOGLE_CLIENT_SECRET`
+- `BCB_SSO_SECRET`
 
 ---
 
@@ -111,7 +111,7 @@ cp -r books/_template books/<slug>
 **Trigger:** No shell command; authoring phase executed by AuthoringAgent.
 
 **What happens:**
-1. Update `books/<slug>/book.toml` — clone of `books/_template/book.toml` with `title` and `authors` replaced. Ensure `language = "id"` is explicitly set (override "en" if scaffolded from template). Any custom book configuration like `[preprocessor.dawnbook]` MUST be placed before `[output.html.print]` to prevent it from being overwritten by `sync-template.ts`. The `additional-css` and `additional-js` directives referencing `books/shared-header-v3.css` and `books/shared-script-v3.js` **must** be preserved.
+1. Update `books/<slug>/book.toml` — clone of `books/_template/book.toml` with `title` and `authors` replaced. Ensure `language = "id"` is explicitly set (override "en" if scaffolded from template). Any custom book configuration like `[preprocessor.dawnbook]` MUST be placed before `[output.html.print]` to prevent it from being overwritten by `sync-template.ts`. The `additional-css` and `additional-js` directives referencing `books/shared-header.css` and `books/shared-script.js` **must** be preserved.
 2. Write `books/<slug>/icon.txt` containing a single emoji character.
 3. Write chapter files as `books/<slug>/src/content/<NN>_<kebab-case-name>.md` — filenames begin with zero-padded two-digit number, strictly formatted in kebab-case to ensure URL consistency.
 4. Update `books/<slug>/src/SUMMARY.md` with chapter links using real extracted headings. No emoji. Plain text only.
@@ -174,9 +174,9 @@ bun run build
 3. For each `books/<slug>/` (skipping `_`- or `.`-prefixed and invalid slugs): copies it to `.build-tmp/<slug>/` and runs `mdbook build .build-tmp/<slug> -d output/books/<slug>/`. (corrected 2026-10-12)
 4. Reads `book.toml` for title, `SUMMARY.md` for chapter count (`- [` lines), `icon.txt` for emoji, then writes build-time stats to `functions/lib/built-stats.ts`. (corrected 2026-10-12)
 5. Generates `output/index.html`, `output/about.html`, `output/contribute.html`, `output/sign-in.html`, `output/manifest.json`.
-6. Copies hub CSS (`typography.css`, `tokens.css`, `HubLayout.css`) into `output/`.
+6. Copies hub CSS (`typography.css`, `tokens.css`, `HubLayout.css`) and everything in `public/` (`_redirects` included) into `output/`. (corrected 2026-12-26)
 7. Runs `scripts/inject-gating.ts` — injects `opacity:0; visibility:hidden` into `<head>` of non-public chapter HTML.
-8. Writes `output/_headers` (with CSP). No admin SPA is built (`apps/` holds only `hub`) and no `_redirects` file is written. (corrected 2026-10-12)
+8. Writes `output/_headers` (with CSP). No admin SPA is built (`apps/` holds only `hub`). (corrected 2026-12-26)
 9. Runs the heading gate (`check-heading-colons.ts` and `check-repeated-headings.ts`, exit 1 on any violation), then `generate-sitemap.ts`, `generate-llmstxt.ts`, and `check-seo.ts`. (corrected 2026-10-12)
 
 **Success gate:** Exit code 0. `output/books/<slug>/index.html` exists. `output/_headers` exists.
@@ -214,7 +214,7 @@ bash scripts/test-gating.sh [BASE_URL]
 bash scripts/test-i18n.sh
 ```
 
-**`test-gating.sh`:** Verifies all chapter HTML pages return 200 OK at the edge for SEO. Verifies that the dynamic FOUC prevention script (`sessionStorage.getItem('free_chapter_viewed')`) is injected into the HTML. Defaults to `http://localhost:8788`.
+**`test-gating.sh`:** checks nothing today: it prints a skip message and exits 0 (R13), so a pass is no evidence that gating works. The expected behaviour is in R6. (corrected 2026-12-26)
 
 **`test-i18n.sh`:** Verifies `en.json` and `id.json` have identical keys. Tests `resolveLocale()` with country/cookie combos.
 
@@ -227,6 +227,8 @@ bash scripts/test-i18n.sh
 ---
 
 ### Phase H — Deploy
+
+**When:** only when the owner asks. The script runs on the owner's laptop, where the credentials are (R4).
 
 **Trigger command:**
 ```bash
@@ -250,7 +252,7 @@ bash scripts/deploy-website.sh
 bash scripts/test-gating.sh https://dawnbook.belajarcarabelajar.com
 ```
 
-**What happens:** Re-runs full gating test suite against live production URL, verifying 200 OK for all HTML and FOUC script injection.
+**What happens:** the script checks nothing today: it prints a skip message and exits 0 (R13), so a pass is no evidence that gating works. To verify the live site, check the behaviour in R6 by hand. (corrected 2026-12-26)
 
 **Success gate:** All tests pass, exit code 0.
 
@@ -311,7 +313,7 @@ OrchestratorAgent
 | **Failure/rollback** | Report which success gate was not met. OrchestratorAgent re-invokes with corrected inputs. |
 
 - **Heading rule in every authoring prompt:** OrchestratorAgent MUST copy the heading anti-colon rule (no `:` in chapter headings, SUMMARY.md entries, or a new book's `book.toml` title; no dash or "dan" disguise; scaffold-label cap) into every AuthoringAgent dispatch prompt. The agent must then confirm `bun run scripts/check-heading-colons.ts` exits 0 before reporting. Source of truth: `GEMINI.md` section 24.
-- **Mermaid rule in every authoring prompt:** OrchestratorAgent MUST also copy the `GEMINI.md` section 25 dispatch clause (Mermaid diagram rule: allowed types only, mandatory `accTitle`/`accDescr`, every diagram grounded in the chapter's own text with no new facts or numbers, at most 3 per chapter, never required) into every AuthoringAgent dispatch prompt that may add or change a diagram. Source of truth: `GEMINI.md` section 25 "Mermaid Diagrams (Build-Time SVG)".
+- **Mermaid rule in every authoring prompt:** OrchestratorAgent MUST also copy the dispatch paragraph from `docs/rules/diagrams.md` (Mermaid diagram rule: allowed types only, mandatory `accTitle`/`accDescr`, every diagram grounded in the chapter's own text with no new facts or numbers, at most 3 per chapter, never required) into every AuthoringAgent dispatch prompt that may add or change a diagram. Source of truth: `GEMINI.md` section 25 and `docs/rules/diagrams.md`.
 
 ### 4.4 ValidationAgent
 
@@ -366,7 +368,7 @@ OrchestratorAgent
 | Field | Value |
 |---|---|
 | **Phase** | H |
-| **Input** | Confirmed Phase G success gate. Deployment credentials as env vars. |
+| **Input** | Confirmed Phase G success gate. The owner's request to deploy. Deployment credentials as env vars. |
 | **Allowed file scope** | Read: `output/**`, `wrangler.toml`. Execute: `scripts/deploy-website.sh`. |
 | **Allowed commands** | `bash scripts/deploy-website.sh` |
 | **Output artifact** | Deployment URL from wrangler output. |
@@ -396,7 +398,7 @@ Each rule includes a **statement**, the **exact command or file path**, and an *
 
 **R1 — Build Invocation and Required Pre-Checks**
 
-*Statement:* The canonical build command is `bun run build`. It must not be invoked unless Phases C and D have passed. The build script re-runs `scripts/check-latex-support.ts` and `scripts/check-media-support.ts` internally as guards.
+*Statement:* The canonical build command is `bun run build`. It must not be invoked unless Phases C and D have passed. The build script re-runs `scripts/check-media-support.ts` internally as a guard; it does not run `scripts/check-latex-support.ts` (Phase E, step 2).
 
 *Exact command:*
 ```bash
@@ -439,7 +441,7 @@ bun run scripts/migrate-to-d1.ts
 
 **R4 — Deploy Command and `--commit-dirty=true` Control**
 
-*Statement:* Deploy exclusively via `bash scripts/deploy-website.sh`. The `--commit-dirty=true` flag must not be used in CI/CD pipelines — permissible only for emergency local hotfixes with explicit documentation. Recommended: remove `--commit-dirty=true` and route all deploys through `.github/workflows/deploy.yml`.
+*Statement:* Deploy exclusively via `bash scripts/deploy-website.sh`, from the owner's laptop and only when the owner asks. GitHub Actions are off by owner decision (`GEMINI.md` section 19), so a merge to `main` deploys nothing. The script builds from the working tree and passes `--commit-dirty=true`, so uncommitted changes would ship without a warning: deploy from a clean checkout of `main`. (changed 2026-12-26, owner decision)
 
 *Exact command (current):*
 ```bash
@@ -459,15 +461,15 @@ bash scripts/deploy-website.sh
 bash scripts/test-gating.sh https://dawnbook.belajarcarabelajar.com
 ```
 
-*Acceptance check:* Exits 0. Output contains `All tests passed!`. Specific checks: book root -> 200, all chapter HTML -> 200 (for SEO), and HTML contains the `free_chapter_viewed` sessionStorage script.
+*Acceptance check:* Exits 0. The script is a stub today (R13), so its exit code proves nothing about gating. What a real check looks for without a session: book root and chapter 1 -> 200, later chapters -> 302 to `/sign-in`, and chapter HTML contains the `free_chapter_viewed` sessionStorage script. (corrected 2026-12-26)
 
 ---
 
 **R6 — Dynamic SEO-First Gating**
 
-*Statement:* The gating system (`functions/lib/gating.ts` and `books/shared-script.js`) treats all chapter HTML files as public at the edge to ensure full SEO indexing. Gating is enforced dynamically on the client-side using `sessionStorage`: a user's first visited chapter is their free preview, and subsequent chapters require authentication. The book index (`index.html`), `toc.html`, `404.html`, and `print.html` are always public and do not consume the free preview.
+*Statement:* The edge decides access (`isPublicPath` in `functions/lib/gating.ts`, applied by `functions/_middleware.ts`). In every book the root (`index.html`), `toc.html` and chapter 1 (file name starting with `01`) are public. Later chapters need a signed-in session; a visitor without one is redirected to `/sign-in`. Verified search-engine bots pass through so that gated chapters can be indexed, while AI crawlers get no pass-through (`GEMINI.md` section 11). `books/shared-script.js` repeats the check in the browser and keeps `free_chapter_viewed` in `sessionStorage`. Premium books follow `GEMINI.md` section 30. (changed 2026-12-26 to match the code)
 
-*Acceptance check:* `isPublicPath` in `functions/lib/gating.ts` returns `true` for all book paths. Client-side JS (`shared-script.js`) reads/writes `free_chapter_viewed` in `sessionStorage`.
+*Acceptance check:* `isPublicPath` returns `true` for a book's root and chapter 1 and `false` for its later chapters. Client-side JS (`shared-script.js`) reads `free_chapter_viewed` from `sessionStorage`.
 
 ---
 
@@ -668,13 +670,13 @@ Each rule states an **enforced constraint** and a **required end state**.
 
 **S1 — Visual-Only Admin Authorization Is Not Sufficient**
 
-*Surface:* `apps/admin/src/App.tsx` (lines 196-210).
+*Surface:* any admin page served to the browser.
 
-*Current state:* Admin access gated by client-side email/role check (`user?.primaryEmailAddress?.emailAddress === '<owner email>'` or `publicMetadata.role === 'admin'`). Purely visual: the JS bundle is public.
+*Current state:* the admin SPA (`apps/admin/`) was removed, so no admin page is built. The admin role is the `role` column of the D1 `users` table, read by `verifySession` in `functions/lib/auth.ts`. (corrected 2026-12-26)
 
 *Enforced constraint:* Frontend bundle must not contain sensitive data or logic assuming client-side auth is sufficient. Frontend is presentation only.
 
-*Required end state:* No sensitive data in Vite bundle. All authorization affecting data integrity must be server-side. (See also S2.)
+*Required end state:* No sensitive data in any frontend bundle. All authorization affecting data integrity must be server-side. (See also S2.)
 
 ---
 
@@ -682,33 +684,35 @@ Each rule states an **enforced constraint** and a **required end state**.
 
 *Surface:* `functions/api/books/index.ts` POST handler (`handlePostBook`).
 
-*Current state:* Verifies valid Clerk JWT but does not check admin role. Any valid Clerk user can POST to `/api/books` and overwrite book records.
+*Current state:* `handlePostBook` calls `verifySession` (D1 session), then answers 403 unless `session.role === "admin"`, before any SQL runs. (corrected 2026-12-26)
 
-*Enforced constraint:* Before any D1 write, API must verify from decoded JWT: user email matches admin email, or `publicMetadata.role === "admin"`.
+*Enforced constraint:* Before any D1 write, API must verify from the server-side session that the user's role is `admin`.
 
-*Required end state (code recommendation):* `handlePostBook` extracts `sub` from JWT, verifies admin status via `publicMetadata` or Clerk Backend API call, before executing SQL. Until implemented, all D1 write endpoints are an open risk.
+*Required end state:* Met. Keep the role check ahead of the first SQL statement.
 
 ---
 
 **S3 — Hardcoded `CLOUDFLARE_ACCOUNT_ID` Must Be Removed**
 
-*Surface:* `scripts/deploy-website.sh` (line 17: `export CLOUDFLARE_ACCOUNT_ID=1ec5420a78a852fd25bc2dd915740a71`).
+*Surface:* `scripts/deploy-website.sh`.
+
+*Current state:* the script reads the ID from the environment (`CLOUDFLARE_ACCOUNT_ID`, else `CF_ACCOUNT_ID`) and stops when it is empty. (corrected 2026-12-26)
 
 *Enforced constraint:* `CLOUDFLARE_ACCOUNT_ID` must not appear as a literal in any committed file. Must be injected via CI secrets or `.gitignore`-listed `.env` file.
 
-*Required end state:* Script references `${CLOUDFLARE_ACCOUNT_ID}` as env var. `.github/workflows/deploy.yml` already uses `${{ secrets.CLOUDFLARE_ACCOUNT_ID }}` correctly.
+*Required end state:* Met. Script references `${CLOUDFLARE_ACCOUNT_ID}` as env var. `.github/workflows/deploy.yml` already uses `${{ secrets.CLOUDFLARE_ACCOUNT_ID }}` correctly.
 
 ---
 
-**S4 — Hardcoded Clerk Publishable Key in `shared-script-v3.js`**
+**S4 — No Hardcoded Clerk Key in `shared-script.js`**
 
-*Surface:* `books/shared-script-v3.js` (line 13: hardcoded `pk_test_...`).
+*Surface:* `books/shared-script.js`.
 
-*Current state:* Publishable key is public by design but hardcoding creates maintenance debt (key rotation requires code change).
+*Current state:* the script holds no key. Clerk was replaced by D1 sessions, and the script asks `/api/auth/me` whether the visitor is signed in. (corrected 2026-12-26)
 
-*Enforced constraint:* No `pk_live_...` keys committed. Recommended: inject key at build time via `VITE_CLERK_PUBLISHABLE_KEY` env var and read from `<meta name="clerk-publishable-key">` tag.
+*Enforced constraint:* No `pk_live_...` keys committed.
 
-*Required end state:* `shared-script-v3.js` reads key from meta tag injected by `scripts/build.ts`. Until implemented, never commit `pk_live_...` keys.
+*Required end state:* Met. `shared-script.js` stays free of authentication keys.
 
 ---
 
@@ -724,24 +728,24 @@ Each rule states an **enforced constraint** and a **required end state**.
 
 ---
 
-**S6 — Local Deploy Bypasses CI and Peer Review**
+**S6 — Local Deploy and Peer Review**
 
 *Surface:* `scripts/deploy-website.sh` using `--commit-dirty=true`.
 
-*Current state:* Deploys from local working directory with uncommitted changes, bypassing PR review and GitHub Actions.
+*Current state:* production is deployed by this script from the owner's laptop, only when the owner asks. GitHub Actions are off by owner decision since 2026-10-21 (`GEMINI.md` section 19), so `.github/workflows/deploy.yml` does not run. (changed 2026-12-26, owner decision)
 
-*Enforced constraint:* All production deployments must go through `.github/workflows/deploy.yml` on merge to `main`. `--commit-dirty=true` must be removed. Local execution permitted only for staging.
+*Enforced constraint:* Changes reach `main` through a reviewed pull request before they are deployed. The script deploys whatever is in the working tree, so uncommitted or unmerged work must not be deployed. Never enable, dispatch or re-run a workflow unless the owner asks.
 
-*Required end state:* `deploy.yml` is sole production path. Direct pushes to `main` blocked by `CODEOWNERS` + required PR review.
+*Required end state:* `scripts/deploy-website.sh` is the sole production path while GitHub Actions are off. Direct pushes to `main` blocked by `CODEOWNERS` + required PR review.
 
 
-**S7 — Clerk Authentication Isolation Rule**
+**S7 — Authentication Isolation Rule**
 
 *Surface:* `functions/_middleware.ts`, `functions/lib/auth.ts`, `functions/lib/gating.ts`, and all edge-level authentication configurations.
 
-*Enforced constraint:* During the creation or modification of books, agents MUST NOT modify, rewrite, or attempt to troubleshoot any Clerk authentication logic, JWT verification middleware, gating redirects, or security keys. The authentication system is isolated and locked. Modifying any auth code during content processing is strictly forbidden.
+*Enforced constraint:* During the creation or modification of books, agents MUST NOT modify, rewrite, or attempt to troubleshoot any authentication logic (D1 sessions, Google OAuth, BCB sign-in), session verification middleware, gating redirects, or security keys. The authentication system is isolated and locked. Modifying any auth code during content processing is strictly forbidden.
 
-*Required end state:* The edge and client-side Clerk integration remains completely untouched and preserved in its verified stable state during all book additions.
+*Required end state:* The edge and client-side authentication remains completely untouched and preserved in its verified stable state during all book additions.
 
 ---
 
@@ -797,7 +801,7 @@ OrchestratorAgent **must** deploy subagents in 1:1 ratio with chapter files. Eac
   - **Text Formatting** (bold `**` and italics `*`) applied strategically to key terms, core quotes, or definitions.
   - **Consistent Headings**: Ensure H3 (`### `) and H4 (`#### `) are used consistently to represent subsections without skipping levels, and NEVER use raw plain-text lines as fake headings.
   - **Math**: write it by `GEMINI.md` section 9 (`$...$` inline, protected `<div>`/`$$` blocks for display).
-  - **Mermaid Diagrams**: Optional, for a process, cycle, decision, dated chronology, or numbers the chapter already states, and for converting ASCII-art diagrams into a fenced `mermaid` block. Follow `GEMINI.md` section 25 "Mermaid Diagrams (Build-Time SVG)": allowed types only, mandatory `accTitle`/`accDescr`, no new facts or numbers, at most 3 per chapter; render with `bun run diagrams:render`, then confirm `bun run check:diagrams` exits 0.
+  - **Mermaid Diagrams**: Optional, for a process, cycle, decision, dated chronology, or numbers the chapter already states, and for converting ASCII-art diagrams into a fenced `mermaid` block. Follow `GEMINI.md` section 25 and `docs/rules/diagrams.md`: allowed types only, mandatory `accTitle`/`accDescr`, no new facts or numbers, at most 3 per chapter; render with `bun run diagrams:render`, then confirm `bun run check:diagrams` exits 0.
 - **Rule 7.7.9: Strict Zero-Emoji Rule:** All chapter markdown content files (`src/content/*.md`) and `SUMMARY.md` MUST be 100% clean and free of emoji characters. The ONLY file permitted to contain an emoji is `icon.txt` (the book's icon, not shown on the homepage). Subagents MUST actively inspect for, strip, and completely remove any emoji characters found in source input or chapter content during processing.
 
 
@@ -854,19 +858,19 @@ Run this checklist before declaring a new book deployment "complete". Every item
 [ ] Phase F: 0001_init.sql applied to dawnbook-db (idempotent). (R3)
 [ ] Phase F: 'bun run scripts/migrate-to-d1.ts' exits 0. (R3)
 [ ] Phase F: D1 'books' table has row with slug = '<slug>' and status = 'published'.
-[ ] Phase G: 'bash scripts/test-gating.sh' exits 0 (exits immediately if in sandbox environment). (R5, R13)
+[ ] Phase G: 'bash scripts/test-gating.sh' exits 0 (a stub that checks nothing today). (R5, R13)
 [ ] Phase G: 'bash scripts/test-i18n.sh' exits 0. (R12)
 [ ] Phase H: 'bash scripts/deploy-website.sh' exits 0. (R4)
 [ ] Phase H: Wrangler prints deployment URL.
-[ ] Phase I: 'bash scripts/test-gating.sh <PRODUCTION_URL>' exits 0 (exits immediately if in sandbox environment). (R5, R13)
+[ ] Phase I: 'bash scripts/test-gating.sh <PRODUCTION_URL>' exits 0 (a stub that checks nothing today). (R5, R13)
 [ ] Phase I: /books/<slug>/ returns HTTP 200 on production.
-[ ] Phase I: All chapters return HTTP 200 on production for SEO.
+[ ] Phase I: Without a session, chapter 1 returns HTTP 200 and later chapters redirect to /sign-in on production. (R6)
 [ ] Phase I: HTML contains 'free_chapter_viewed' FOUC script.
 [ ] Security: No CLOUDFLARE_ACCOUNT_ID literal in any committed file. (S3)
-[ ] Security: No pk_live_... Clerk key in shared-script-v3.js. (S4)
+[ ] Security: No pk_live_... Clerk key in shared-script.js. (S4)
 [ ] Security: All matrix requirements map to at least one rule ID (R# or S#).
-[ ] Security: No sensitive data committed in apps/admin/.env.local (or file in .gitignore). (S3)
-[ ] Process: Deployment triggered via CI/CD or explicitly documented exception. (S6, R4)
+[ ] Security: No sensitive data committed in an .env file (.env, .env.* and .dev.vars are in .gitignore). (S3)
+[ ] Process: The owner asked for the deployment, and it ran from merged work on main. (S6, R4)
 ```
 
 ---
@@ -884,23 +888,20 @@ Assumption: 'wrangler pages dev' is running on port 8788 when test-gating.sh is
             invoked without a BASE_URL argument (Phase G). If not available, a
             deployed preview URL must be passed as the argument.
 
-Assumption: The Clerk JWT verification in functions/api/books/index.ts correctly
-            validates token expiry (exp claim). Audited and appears correct, but
-            live verification against Clerk JWKS requires network access.
-
 Assumption: The 'mdbook' binary is available in PATH during Phase E. The repo does
             not pin a specific mdBook version in package.json; the build is
-            tested with mdBook v0.5.4 (GEMINI.md sections 9 and 19).
+            tested with mdBook v0.5.4 (GEMINI.md sections 0 and 19).
 
 Assumption: The GitHub Actions workflow '.github/workflows/deploy.yml' has secrets
             CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID configured in repo settings.
-            Without these, the CI deploy step will fail.
+            Without these, the CI deploy step will fail. It matters only if the
+            owner turns GitHub Actions back on (GEMINI.md section 19).
 ```
 
 ## 10. Core Metadata and Gating Rules
 - **Subject Labels**: Must be defined in each book's `book.toml` as `subject_label = "..."` under the `[preprocessor.dawnbook]` section (along with `optional = true`). **CRITICAL: This `[preprocessor.dawnbook]` block MUST be placed at the top of the file, directly underneath the `[book]` block and BEFORE `[output.html.print]`.** Otherwise, it will be wiped out by `scripts/sync-template.ts` during the build phase. The value MUST strictly match an entry from `data/subject-labels.json`. This is parsed by `scripts/migrate-to-d1.ts` to hydrate the D1 `books` table, and the Hub pulls it dynamically via `/api/books?content=false` to support category filtering.
 - **View Count**: Tracked progressively via `POST /api/books/[slug]/view` and shown dynamically on the Hub to support 'Popular' sorting.
-- **Dynamic Gating**: `functions/lib/gating.ts` considers `index.html` as the ONLY free chapter by default (mdbook maps the first chapter to index.html automatically). NEVER hardcode chapter filenames in `gating.ts`.
+- **Dynamic Gating**: `functions/lib/gating.ts` keeps the book root (`index.html`, which mdBook builds from the first chapter), `toc.html` and the chapter 1 file (prefix `01`) free; every later chapter needs a session (R6). NEVER hardcode chapter filenames in `gating.ts`.
 - **Path Gating Constraints**: `isPublicPath` must NOT contain `/admin/`. The edge middleware protects `/admin` routes.
 - **Input Trust Boundaries**: All `POST /api/progress` and `POST /api/books` routes MUST implement rigid length, schema, and regex bounds-checking before D1 database binding to prevent DB bloat or SQL injection.
 
