@@ -28,6 +28,8 @@ Terms used in Dawnbook plans, specs, rules and tests. Meanings only; decisions l
 - **Quiz answer key:** the per-book file with the questions, answers and explanations, which only the site's own functions can read.
 - **Quiz key:** the chapter's output path inside its book (`content/NN_<name>.html`), which names one chapter quiz in the data and on the page.
 - **Pilot quiz book:** one of the four free books whose chapters carry a quiz in the first release.
+- **Quiz batch:** six free books that get their chapter quizzes in one pull request.
+- **Blind read:** a second reader answers a quiz from the chapter without seeing the key, before the questions ship.
 - **Front cover:** the portrait cover of a book, with its title, subtitle and author.
 - **Cover art:** the square illustration without text (`cover.svg`), used on share cards.
 - **Cover brief:** the per-book record of cover type, subtitle, concept, colours, fonts and motif sources, approved before drawing.

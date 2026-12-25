@@ -1,0 +1,1457 @@
+{
+  "book": "metakognisi",
+  "chapters": {
+    "content/01_pengantar-metakognisi-mengenal-konsep-belajar-cara-belajar.html": [
+      {
+        "question": "Empat siswa membaca teks rumit yang sama. Siapa yang sedang mempraktikkan metakognisi?",
+        "options": [
+          "Siswa yang menghafal lima istilah baru sebelum pelajaran dimulai",
+          "Siswa yang langsung menangkap isi teks karena topiknya sudah akrab",
+          "Siswa yang menyalin kalimat-kalimat penting sesuai perintah guru",
+          "Siswa yang membatin bahwa contoh kedua belum masuk akal baginya"
+        ],
+        "answer_index": 3,
+        "explanation": "Metakognisi terjadi ketika perhatianmu tertuju pada pikiranmu sendiri, misalnya saat kamu sadar belum paham. Menghafal atau cepat menangkap isi teks adalah kegiatan mengolah materi, dan itu bisa berlangsung tanpa kamu mengamati prosesnya.",
+        "evidence_quote": "Kesadaran spontan semacam itu sebenarnya adalah wujud nyata praktik metakognisi yang mungkin sering kamu alami sehari-hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat belajar, muncul empat pertanyaan di kepalamu. Mana yang tertuju pada cara berpikirmu sendiri?",
+        "options": [
+          "Apakah membaca ulang begini membuatku paham?",
+          "Mengapa air bisa berpindah lewat selaput sel?",
+          "Apa arti kata osmosis di paragraf pertama ini?",
+          "Kapan peristiwa ini terjadi di dalam tubuh kita?"
+        ],
+        "answer_index": 0,
+        "explanation": "Pertanyaan tentang osmosis, selaput sel, dan tubuh semuanya menyasar isi materi. Metakognisi menambahkan lapisan lain: kamu memperhatikan bagaimana kamu mengolah materi itu dan apakah caranya berhasil.",
+        "evidence_quote": "Selain materi yang sedang kamu pelajari, konsep ini menyoroti cara kamu memproses, mencerna, dan mempertahankan informasi tersebut.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang siswa sadar ia tidak mengerti satu halaman, tetapi ia terus membaca dengan cara yang sama. Bagaimana keadaan dua dimensi metakognisinya?",
+        "options": [
+          "Kesadaran dan pengaturan kognitif sama-sama belum tampak",
+          "Kesadaran dan pengaturan kognitif sama-sama sudah tampak",
+          "Pengaturan kognitif sudah tampak, kesadaran kognitif belum",
+          "Kesadaran kognitif sudah tampak, pengaturan kognitif belum"
+        ],
+        "answer_index": 3,
+        "explanation": "Ia menangkap sinyal bahwa dirinya belum paham, dan itu bagian dari kesadaran kognitif. Pengaturan kognitif baru terlihat kalau ia memakai sinyal itu untuk mengendalikan cara belajarnya.",
+        "evidence_quote": "Metakognisi adalah kemampuan seseorang untuk menyadari, mengendalikan, dan mengevaluasi alur pikirannya sendiri ketika sedang belajar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua siswa sama-sama lemah di bab peluang. Siswa pertama baru tahu setelah nilai ujian keluar, sedangkan siswa kedua sudah tahu seminggu sebelumnya. Apa yang paling mungkin dimiliki siswa kedua?",
+        "options": [
+          "Kecepatan membaca materi yang lebih tinggi",
+          "Kebiasaan menakar pemahamannya sendiri",
+          "Ingatan yang lebih kuat untuk rumus peluang",
+          "Bakat matematika yang lebih besar sejak awal"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang yang sadar batas kemampuannya bisa memperkirakan sejauh mana ia paham sebelum ada nilai dari luar. Ingatan kuat atau membaca cepat tidak otomatis memberi tahu bagian mana yang masih lemah.",
+        "evidence_quote": "Kamu bisa mengukur sejauh mana pemahamanmu terhadap sebuah topik tanpa harus menunggu hasil ujian keluar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa orang yang metakognisinya terlatih bisa belajar tanpa terus-menerus disuapi materi?",
+        "options": [
+          "Ia bisa menyusun rencana belajar dan menilai hasilnya sendiri",
+          "Ia memilih materi yang cukup mudah untuk dipelajari sendirian",
+          "Ia mengandalkan ingatan yang lebih kuat daripada penjelasan guru",
+          "Ia sudah menguasai sebagian besar materi sebelum mulai belajar"
+        ],
+        "answer_index": 0,
+        "explanation": "Kemandirian datang dari kemampuan mengelola proses: merencanakan, lalu mengevaluasi. Dengan bekal itu, materi yang masih asing pun bisa didekati tanpa menunggu arahan di setiap langkah.",
+        "evidence_quote": "Karena kamu sudah tahu cara merencanakan dan mengevaluasi proses belajarmu sendiri, kamu bisa belajar mandiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa rutin menelaah jalan pikirannya sendiri setiap selesai belajar. Perubahan apa yang wajar muncul pelan-pelan?",
+        "options": [
+          "Ia makin cepat memutuskan tanpa perlu menimbang dulu",
+          "Ia makin kritis dan runtut saat menghadapi masalah rumit",
+          "Ia makin setia pada satu cara belajar yang sudah akrab",
+          "Ia makin sering meminta arahan sebelum mengerjakan soal"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebiasaan memeriksa isi pikiran sendiri membentuk cara berpikir yang kritis dan terstruktur. Cara belajarnya pun terus berkembang, jadi bertahan pada satu cara yang akrab malah berlawanan dengan kebiasaan itu.",
+        "evidence_quote": "Kemampuan untuk menelaah isi pikiran sendiri pelan-pelan akan membentuk kebiasaan berpikir yang lebih kritis dan terstruktur.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu sudah tiga malam membaca ulang bab yang sama dan tetap bingung. Langkah mana yang paling mencerminkan metakognisi?",
+        "options": [
+          "Menambah jumlah malam membaca ulang sampai babnya terasa akrab",
+          "Melompati bab itu dan mengulang topik yang sudah ia kuasai",
+          "Mengakui cara itu macet, lalu mencoba cara belajar yang berbeda",
+          "Menunggu nilai ujian untuk tahu apakah membaca ulang berhasil"
+        ],
+        "answer_index": 2,
+        "explanation": "Metakognisi mendorong orang berpindah jalan ketika satu strategi tidak memberi hasil. Menambah jam dengan cara yang sama terasa seperti usaha ekstra, padahal waktunya habis untuk strategi yang sudah terbukti kurang efektif.",
+        "evidence_quote": "Kamu tidak akan membuang waktu memaksakan strategi yang sama terus-menerus.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang yang terbiasa memantau cara kerja pikirannya cenderung mengingat pelajaran lebih lama. Apa penjelasannya?",
+        "options": [
+          "Ia mengurangi jumlah informasi yang harus dipelajari tiap hari",
+          "Ia memperbesar kapasitas memori otaknya lewat latihan rutin",
+          "Ia mengolah informasi dengan cara yang cocok untuk memorinya",
+          "Ia mengulang semua materi dengan satu cara yang tetap sama"
+        ],
+        "answer_index": 2,
+        "explanation": "Ingatan jangka panjang menguat karena cara mengolahnya sesuai dengan kapasitas memori yang dimiliki. Kapasitas otaknya sendiri tidak ditambah; yang dimaksimalkan adalah potensi yang sudah ada.",
+        "evidence_quote": "Ingatan jangka panjang jadi lebih kuat karena kamu memproses informasi dengan cara yang memang paling cocok buat kapasitas memori otakmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menjelang tes, seorang siswa yang rajin memantau belajarnya terlihat lebih tenang daripada biasanya. Apa sumber ketenangan itu?",
+        "options": [
+          "Ia sudah menguasai semua materi tanpa ada celah",
+          "Ia merasa mengendalikan persiapannya sendiri",
+          "Ia yakin soal yang keluar sesuai dengan tebakannya",
+          "Ia menyerahkan rencana belajarnya kepada gurunya"
+        ],
+        "answer_index": 1,
+        "explanation": "Cemas biasanya turun ketika orang memegang kendali atas persiapan yang sudah ia lakukan. Menguasai semua materi terdengar lebih ampuh, padahal siswa yang memantau belajarnya justru cepat sadar kalau masih ada bagian yang kabur.",
+        "evidence_quote": "Rasa cemas atau stres sebelum tes biasanya menurun karena kamu memegang kendali atas persiapan yang sudah dilakukan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Begitu paham metakognisi, besok aku langsung jadi jenius.\" Tanggapan mana yang paling tepat?",
+        "options": [
+          "Metakognisi mengoptimalkan potensi yang sudah kamu punya, dan hasilnya bertahap",
+          "Metakognisi langsung menaikkan nilaimu, lalu hasilnya tinggal kamu pertahankan",
+          "Metakognisi baru terasa gunanya kalau sejak awal kamu memang sudah jenius",
+          "Metakognisi memberi kapasitas otak yang baru, asalkan kamu berlatih setiap malam"
+        ],
+        "answer_index": 0,
+        "explanation": "Praktik ini membantu memaksimalkan kapasitas dan potensi yang ada sejak awal, dan perubahannya terasa seiring waktu. Tawaran kapasitas otak baru terdengar menarik, padahal metakognisi bekerja pada cara memakai kapasitas itu.",
+        "evidence_quote": "Pada dasarnya, praktik ini membantumu memaksimalkan kapasitas otak dan potensi belajar yang sebenarnya sudah ada sejak awal.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/02_komponen-komponen-metakognisi-pengetahuan-deklaratif-prosedural-dan-ko.html": [
+      {
+        "question": "Seorang pelamar tahu bahwa wawancara menuntut jawaban lisan yang singkat dan perlu persiapan contoh pengalaman. Pengetahuan metakognitif apa yang ia tunjukkan?",
+        "options": [
+          "Prosedural, tentang langkah menjawabnya",
+          "Kondisional, tentang alasan memilih cara",
+          "Deklaratif, tentang karakteristik tugas",
+          "Deklaratif, tentang kelebihan diri sendiri"
+        ],
+        "answer_index": 2,
+        "explanation": "Ia menilai sifat dan tuntutan tugasnya, dan itu masuk pengetahuan deklaratif bagian mengenali tugas. Ia belum menunjukkan bagaimana menjalankan wawancara atau mengapa memilih cara tertentu.",
+        "evidence_quote": "Kamu bisa menilai karakteristik sebuah tugas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu bisa menuliskan dengan jelas apa kelebihan dan kekuranganmu saat belajar. Sifat pengetahuan deklaratif apa yang terlihat di sini?",
+        "options": [
+          "Eksplisit",
+          "Adaptif",
+          "Teknis",
+          "Strategis"
+        ],
+        "answer_index": 0,
+        "explanation": "Pengetahuan deklaratif bersifat eksplisit, jadi bisa diungkapkan langsung lewat kata-kata atau tulisan. Sifat strategis dan mudah beradaptasi lebih menggambarkan pengetahuan kondisional.",
+        "evidence_quote": "Pengetahuan semacam ini sifatnya eksplisit, artinya kamu bisa mengungkapkannya secara langsung lewat kata-kata atau tulisan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang siswa bisa menyebutkan lima teknik mencatat beserta perbedaannya. Saat diminta memakai salah satunya, ia tidak tahu harus mulai dari langkah apa. Kekurangan ini paling menunjukkan lemahnya pengetahuan apa?",
+        "options": [
+          "Deklaratif tentang strategi",
+          "Deklaratif tentang tugas",
+          "Kondisional",
+          "Prosedural"
+        ],
+        "answer_index": 3,
+        "explanation": "Ia sudah punya pengetahuan \"apa\", sebab ia mengenal teknik dan perbedaannya. Yang macet adalah \"bagaimana\", yaitu langkah konkret untuk mengeksekusi teknik itu.",
+        "evidence_quote": "Di sini, fokusnya ada pada langkah-langkah konkret atau cara mengeksekusi sebuah strategi belajar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mana ucapan yang menunjukkan pengetahuan prosedural?",
+        "options": [
+          "Aku sadar kalau aku cepat bosan membaca teks panjang",
+          "Aku tahu soal esai menuntut uraian yang agak panjang",
+          "Aku memilih menghafal karena soalnya menuntut ingatan",
+          "Aku bisa menyaring ide pokok bab ini jadi ringkasan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kemampuan memisahkan ide pokok lalu menyusunnya jadi ringkasan adalah soal \"bagaimana\". Ucapan tentang diri dan tentang tuntutan soal termasuk deklaratif, sedangkan ucapan yang menyebut alasan memilih cara termasuk kondisional.",
+        "evidence_quote": "yaitu dengan memisahkan ide pokok dari kalimat pendukungnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa mahir menghafal dengan kartu dan mahir membuat ringkasan. Untuk materi logika yang menuntut pemahaman, ia tetap menghafal kata demi kata, dan hasilnya buruk. Apa yang paling perlu ia perkuat?",
+        "options": [
+          "Pengenalan terhadap teknik belajar yang jumlahnya lebih banyak",
+          "Pertimbangan tentang kapan sebuah teknik cocok dipakai",
+          "Kebiasaan menulis ringkasan dengan susunan yang lebih rapi",
+          "Kelancaran menjalankan langkah-langkah teknik menghafal"
+        ],
+        "answer_index": 1,
+        "explanation": "Ia mengenal tekniknya dan mampu menjalankannya, tetapi salah memilih untuk situasi itu. Memperlancar hafalan terdengar masuk akal, padahal materinya memang meminta pendekatan lain. Inilah wilayah pengetahuan kondisional.",
+        "evidence_quote": "bisa jadi kurang maksimal karena kamu mungkin salah memilih strategi untuk situasi tertentu.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di ujian pilihan ganda yang waktunya hampir habis, seorang siswa beralih mencoret jawaban yang salah. Bagian mana dari tindakannya yang menunjukkan pengetahuan kondisional?",
+        "options": [
+          "Ia mengenali kelemahannya dalam soal pilihan ganda",
+          "Ia mampu mencoret jawaban yang salah dengan urutan rapi",
+          "Ia tahu eliminasi termasuk salah satu strategi ujian",
+          "Ia menyesuaikan caranya dengan keadaan saat itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Pengetahuan kondisional terlihat saat orang membaca situasi lalu punya alasan memilih satu strategi. Mampu mencoret dengan rapi adalah prosedural, sedangkan tahu ada strategi eliminasi dan kenal kelemahan diri adalah deklaratif.",
+        "evidence_quote": "Bisa membaca situasi dan menentukan kapan suatu metode paling pas untuk digunakan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti ingin tahu berapa persen warga yang memakai angkutan umum, lalu ia memilih metode kualitatif. Apa kekeliruannya dilihat dari pengetahuan kondisional?",
+        "options": [
+          "Jumlah metode yang ia kenal masih terlalu sedikit",
+          "Metodenya hanya bisa dipakai di luar bidang sosial",
+          "Metodenya tidak sesuai dengan tujuan mengukur angka",
+          "Langkah-langkah metodenya belum ia kuasai dengan urut"
+        ],
+        "answer_index": 2,
+        "explanation": "Metode kuantitatif lebih pas untuk mengukur data angka, sedangkan metode kualitatif cocok untuk memahami pengalaman dan persepsi. Soal penguasaan langkah termasuk prosedural, dan soal jumlah metode yang dikenal termasuk deklaratif.",
+        "evidence_quote": "sedangkan metode kuantitatif lebih pas buat mengukur data angka.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Bagaimana ketiga pengetahuan metakognitif sering kali dibangun, dari pijakan awal sampai penyempurnanya?",
+        "options": [
+          "Tahu apa, lalu bisa bagaimana, lalu paham kapan dan mengapa",
+          "Tahu apa, lalu paham kapan dan mengapa, lalu bisa bagaimana",
+          "Paham kapan dan mengapa, lalu tahu apa, lalu bisa bagaimana",
+          "Bisa bagaimana, lalu paham kapan dan mengapa, lalu tahu apa"
+        ],
+        "answer_index": 0,
+        "explanation": "Pengetahuan deklaratif sering kali menjadi pijakan awal sebelum kemampuan prosedural dikuasai. Pengetahuan kondisional lalu menyempurnakan keduanya, supaya proses belajar berjalan efektif sesuai situasi.",
+        "evidence_quote": "Pengetahuan deklaratif sering kali menjadi pijakan awal sebelum seseorang menguasai kemampuan prosedural.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu bilang: (1) belajar kelompok adalah salah satu cara belajar yang kukenal, (2) aku bisa memandu diskusi supaya tetap terarah, (3) akhir pekan ini kita belajar kelompok karena materinya perlu dipahami bareng. Jenis pengetahuan mana yang cocok untuk 1, 2, dan 3?",
+        "options": [
+          "Prosedural, deklaratif, kondisional",
+          "Deklaratif, prosedural, kondisional",
+          "Kondisional, prosedural, deklaratif",
+          "Deklaratif, kondisional, prosedural"
+        ],
+        "answer_index": 1,
+        "explanation": "Mengenal sebuah cara belajar menjawab \"apa\", mampu memandu diskusi menjawab \"bagaimana\", dan keputusan yang disertai alasan menjawab \"kapan\" dan \"mengapa\". Kata \"karena\" pada ucapan ketiga adalah petunjuk pentingnya.",
+        "evidence_quote": "*karena* materinya butuh pemahaman bareng-bareng (kondisional).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk ujian Sejarah, kamu perlu hafal tanggal dan perlu memahami sebab-akibat antarperistiwa. Pembagian strategi mana yang paling beralasan?",
+        "options": [
+          "Kartu flash untuk tanggal, timeline untuk sebab-akibat",
+          "Kartu flash untuk tanggal dan juga untuk sebab-akibat",
+          "Timeline untuk tanggal, kartu flash untuk sebab-akibat",
+          "Baca ulang semua materi untuk tanggal dan sebab-akibat"
+        ],
+        "answer_index": 0,
+        "explanation": "Hafalan butuh pengulangan yang rapi, dan kartu flash dipakai khusus untuk itu. Timeline membantu melihat benang merah antarperistiwa, jadi cocok untuk memahami sebab-akibat.",
+        "evidence_quote": "Ia membuka *timeline* setiap kali butuh memahami hubungan sebab-akibat antarperistiwa sejarah",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_proses-metakognitif-inti-siklus-perencanaan-pemantauan-dan-evaluasi.html": [
+      {
+        "question": "Kamu mau menyusun rencana belajar untuk malam ini. Tujuan mana yang paling siap dipakai?",
+        "options": [
+          "Menguasai fisika sampai setiap babnya terasa sangat lancar",
+          "Menjelaskan tiga hukum Newton dengan tepat dalam 30 menit",
+          "Membaca buku fisika sebanyak mungkin sebelum mengantuk",
+          "Belajar fisika malam ini dengan lebih sungguh-sungguh dari kemarin"
+        ],
+        "answer_index": 1,
+        "explanation": "Tujuan yang baik spesifik, terukur, bisa dicapai, relevan, dan punya batas waktu. Niat belajar lebih sungguh-sungguh terdengar positif, tetapi kamu tidak bisa memastikan kapan niat itu tercapai.",
+        "evidence_quote": "Tujuan harus spesifik, terukur, dapat dicapai, relevan, dan terikat waktu (SMART).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebelum membaca bab tentang inflasi, kamu mengingat lagi pelajaran lama tentang harga dan permintaan. Apa gunanya langkah ini dalam perencanaan?",
+        "options": [
+          "Memberi kaitan bagi informasi yang akan masuk",
+          "Memperkirakan waktu dan alat yang akan dipakai",
+          "Menetapkan ukuran keberhasilan untuk sesi itu",
+          "Menilai apakah strategi belajarmu sudah berhasil"
+        ],
+        "answer_index": 0,
+        "explanation": "Mengaktifkan pengetahuan awal membuat hal baru tersambung dengan yang sudah kamu tahu, sehingga pemahamannya lebih kokoh. Memperkirakan waktu dan alat juga bagian perencanaan, tetapi namanya mengalokasikan sumber daya.",
+        "evidence_quote": "Tujuannya mengaitkan yang baru dengan yang lama sehingga pemahaman menjadi lebih solid.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mana kegiatan yang termasuk fase pemantauan?",
+        "options": [
+          "Memilih flashcards sebagai cara menghafal istilah untuk besok",
+          "Membandingkan nilai ujian yang sudah keluar dengan target awal",
+          "Memperkirakan berapa jam yang dibutuhkan untuk bab berikutnya",
+          "Mengulang isi satu paragraf dengan kalimat sendiri sebelum lanjut"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemantauan berlangsung saat tugas dikerjakan, salah satunya dengan memeriksa pemahaman. Membandingkan hasil dengan target dilakukan setelah tugas selesai, sedangkan memilih cara dan memperkirakan waktu terjadi sebelum mulai.",
+        "evidence_quote": "Praktiknya bisa berupa bertanya pada diri sendiri atau mengulang konsep memakai gaya bahasa kamu sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa sudah punya target dan strategi yang jelas. Namun setelah sepuluh halaman, matanya hanya melewati kalimat dan ia tidak menangkap maknanya. Apa yang paling perlu ia tambahkan?",
+        "options": [
+          "Pengecekan pemahaman secara berkala sambil membaca",
+          "Perkiraan waktu yang lebih longgar untuk tiap halaman",
+          "Penilaian hasil belajar sesudah seluruh bab selesai",
+          "Tujuan belajar yang ditulis lebih rinci sebelum membaca"
+        ],
+        "answer_index": 0,
+        "explanation": "Membaca pasif dicegah oleh pemantauan aktif saat proses berjalan. Penilaian di akhir tetap berguna, tetapi datangnya terlambat untuk menolong halaman yang sedang dibaca.",
+        "evidence_quote": "Pemantauan aktif akan mencegah kebiasaan \"membaca pasif\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tengah tugas, kamu menemukan bahwa strategimu tidak berjalan. Ke mana siklus metakognitif membawamu?",
+        "options": [
+          "Tetap di jalur yang sama sampai tugasnya selesai",
+          "Kembali ke perencanaan untuk menata ulang strategi",
+          "Maju ke evaluasi untuk memberi nilai pada hasil akhir",
+          "Mulai tugas baru supaya urutan siklusnya terjaga"
+        ],
+        "answer_index": 1,
+        "explanation": "Siklusnya punya jalan balik: masalah yang ditemukan saat pemantauan bisa membawamu kembali ke perencanaan untuk menyesuaikan strategi. Evaluasi baru dilakukan setelah tugasnya selesai.",
+        "evidence_quote": "Jika pemantauan menunjukkan masalah, pembelajar dapat kembali ke **Perencanaan** untuk menyesuaikan strategi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat latihan koding, kamu sadar matamu terus kembali ke contekan kode. Bagaimana sebaiknya tanda ini dibaca dalam fase pemantauan?",
+        "options": [
+          "Contekannya kurang lengkap, jadi perlu dicari contoh yang lain",
+          "Contekannya membantu, jadi cara ini bisa diteruskan sampai akhir",
+          "Materinya belum melekat, jadi perlu waktu untuk mendalaminya",
+          "Latihannya terlalu banyak, jadi jumlah soalnya perlu dikurangi"
+        ],
+        "answer_index": 2,
+        "explanation": "Sering melirik contekan adalah pertanda bahwa materinya belum sepenuhnya melekat. Contekannya memang menolong, tetapi menangkap tanda ini membuatmu bisa menyesuaikan cara, misalnya menambah waktu khusus untuk bagian itu.",
+        "evidence_quote": "yang jadi pertanda bahwa materinya belum sepenuhnya melekat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Targetmu dalam dua minggu ada dua: bisa membuat skrip sederhana dan bisa memperbaiki kesalahan kodenya tanpa bantuan. Di akhir minggu kedua skripmu jalan, tetapi setiap muncul kesalahan kamu masih harus mencari referensi. Penilaian hasil belajar mana yang paling jujur?",
+        "options": [
+          "Tujuan tercapai penuh, karena skripnya berjalan tanpa gagal",
+          "Tujuan tercapai sebagian, penanganan kesalahan perlu dilatih",
+          "Tujuan tidak tercapai, karena skripnya masih memakai referensi",
+          "Tujuan belum bisa dinilai, karena baru ada satu skrip yang jadi"
+        ],
+        "answer_index": 1,
+        "explanation": "Menilai hasil berarti membandingkan kenyataan dengan seluruh isi tujuan awal. Bagian membuat skrip sudah tercapai, sedangkan bagian memperbaiki kesalahan secara mandiri belum. Melihat hanya satu sisi membuat penilaiannya terlalu manis atau terlalu keras.",
+        "evidence_quote": "Membandingkan hasil nyata dengan tujuan awal.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Nilai ujianmu mengecewakan. Pertanyaan mana yang paling membantu menganalisis kesalahan?",
+        "options": [
+          "Apakah bab berikutnya lebih mudah daripada bab yang ini?",
+          "Apakah nilai teman-temanku juga turun di ujian kali ini?",
+          "Apakah aku masih punya cukup waktu sebelum ujian lagi?",
+          "Apakah aku paham konsepnya, atau cuma hafal kalimatnya?"
+        ],
+        "answer_index": 3,
+        "explanation": "Analisis kesalahan mencari sebabnya: pengetahuan yang kurang, strategi yang keliru, atau konsentrasi yang lemah. Pertanyaan tentang paham atau sekadar hafal langsung menyasar sebab itu, sedangkan nilai teman tidak menjelaskan kesalahanmu.",
+        "evidence_quote": "Apakah itu karena kurangnya pengetahuan, strategi yang salah, atau kurangnya konsentrasi?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa langsung pindah ke tugas berikutnya tanpa pernah menengok bagaimana tugas sebelumnya berjalan. Risiko apa yang paling dekat?",
+        "options": [
+          "Pengetahuan awalnya tentang topik itu jadi hilang",
+          "Tujuan tugas yang sudah selesai jadi berubah",
+          "Kekeliruan lama mudah terbawa ke tugas baru",
+          "Kesulitan di tengah tugas jadi tidak terdeteksi"
+        ],
+        "answer_index": 2,
+        "explanation": "Evaluasi memberi bahan untuk perencanaan berikutnya, jadi tanpanya orang rentan mengulang kesalahan yang sama. Kesulitan di tengah tugas adalah urusan pemantauan, fase yang terjadi sebelum evaluasi.",
+        "evidence_quote": "Tanpa hal itu, kamu rentan mengulang kesalahan yang sama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu cuma punya satu sesi belajar 45 menit. Bagaimana siklus perencanaan, pemantauan, dan evaluasi sebaiknya dipakai?",
+        "options": [
+          "Ketiga prosesnya dijalankan dalam skala kecil di sesi itu",
+          "Cukup perencanaan, karena sesinya terlalu singkat untuk dipantau",
+          "Siklusnya ditunda sampai beberapa sesi belajar terkumpul",
+          "Cukup evaluasi, karena hasilnya langsung terlihat di akhir sesi"
+        ],
+        "answer_index": 0,
+        "explanation": "Siklus ini bisa diulang dalam skala mikro, yaitu selama satu sesi belajar, maupun skala makro seperti satu semester. Sesi yang singkat pun punya awal untuk merencanakan, proses untuk dipantau, dan hasil untuk dievaluasi.",
+        "evidence_quote": "Ini berarti siklus dapat diulang dalam skala mikro (selama satu sesi belajar) maupun makro",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_strategi-metakognitif-praktis-mengasah-keterampilan-belajar.html": [
+      {
+        "question": "Senin pagi, seorang siswa menulis target: \"Sampai Minggu malam aku selesai mengerjakan 2.000 soal ujian masuk kampus.\" Ia hanya punya dua jam belajar per hari. Perbaikan apa yang paling ia butuhkan?",
+        "options": [
+          "Menambahkan tenggat supaya targetnya tidak mengambang",
+          "Mengurangi jumlah soal supaya sesuai dengan waktunya",
+          "Menambahkan tolok ukur supaya hasilnya bisa dicek",
+          "Mengaitkan targetnya dengan kebutuhan jangka panjang"
+        ],
+        "answer_index": 1,
+        "explanation": "Target itu sudah punya angka, tenggat, dan kaitan dengan ujian masuk. Yang gagal adalah unsur Achievable, karena beban sebesar itu tidak masuk akal untuk waktu yang tersedia.",
+        "evidence_quote": "Targetnya harus masuk akal sesuai dengan kemampuan dan waktumu sekarang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Aku akan menulis tiga halaman draf laporan praktikum, karena laporan itu syarat lulus mata kuliahku.\" Unsur SMART apa yang belum terlihat pada target ini?",
+        "options": [
+          "Tenggat yang pasti",
+          "Tolok ukur hasilnya",
+          "Sasaran yang jelas",
+          "Kaitan dengan kebutuhan"
+        ],
+        "answer_index": 0,
+        "explanation": "Sasarannya jelas, tiga halaman bisa dihitung, dan laporan itu memang dibutuhkan untuk kuliah. Tanpa batas waktu, target yang rapi pun gampang bergeser menjadi \"kapan-kapan\".",
+        "evidence_quote": "(Ada Batas Waktu): Tujuannya harus punya tenggat yang pasti.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pertanyaan mana yang paling pas diajukan pada dirimu sebelum mulai belajar?",
+        "options": [
+          "Apa saja yang sudah kuketahui soal topik ini?",
+          "Masih adakah pertanyaan yang mengganjal di kepala?",
+          "Poin penting apa yang baru saja kudapatkan?",
+          "Kenapa penjelasan di bagian ini bikin bingung?"
+        ],
+        "answer_index": 0,
+        "explanation": "Mengecek bekal awal membantumu menentukan target sesi itu. Pertanyaan soal bagian yang membingungkan muncul saat belajar, sedangkan poin yang didapat dan hal yang mengganjal diperiksa setelah selesai.",
+        "evidence_quote": "\"Aku udah tahu apa aja soal topik ini?\"",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang mahasiswa membaca berjam-jam, tetapi tidak bisa menceritakan isinya. Kalau ia rajin bertanya pada diri sendiri selama membaca, apa yang paling mungkin berubah?",
+        "options": [
+          "Ia membaca lebih cepat sehingga lebih banyak bab yang tamat",
+          "Ia menampung lebih banyak isi buku dalam waktu yang sama",
+          "Ia lebih cepat tahu bagian mana yang belum dikuasainya",
+          "Ia tidak perlu lagi memeriksa pemahamannya setelah selesai"
+        ],
+        "answer_index": 2,
+        "explanation": "Bertanya pada diri sendiri mengubah posisi dari penampung menjadi pembelajar yang ikut berpikir, sehingga celah pemahaman cepat ketahuan. Kecepatan membaca tidak dijanjikan di sini, dan pertanyaan setelah selesai tetap berguna.",
+        "evidence_quote": "Kamu jadi lebih cepat sadar kalau ada materi yang belum dikuasai, sekaligus bisa nentuin langkah selanjutnya yang pas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat siswa menunjukkan catatannya. Catatan mana yang paling reflektif?",
+        "options": [
+          "Dua halaman ringkasan rapi yang ditulis sambil terus melihat buku",
+          "Setengah halaman intisari dengan kata sendiri dan satu pertanyaan",
+          "Sepuluh halaman berisi salinan definisi penting dari buku teks",
+          "Lima halaman rapi yang memuat setiap butir slide dari dosen"
+        ],
+        "answer_index": 1,
+        "explanation": "Catatan reflektif menunjukkan bahwa informasinya sudah diolah, misalnya lewat bahasa sendiri dan pertanyaan yang muncul. Catatan tebal dan rapi sering terlihat meyakinkan, padahal menyalin bisa dilakukan tanpa ikut berpikir.",
+        "evidence_quote": "Kalau cuma nyalin ulang isi buku atau slide presentasi ke buku tulis, otak kita nggak ikutan mikir.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu baru mengerti sebuah paragraf setelah membacanya tiga kali. Apa yang sebaiknya kamu lakukan di catatan reflektifmu?",
+        "options": [
+          "Menyalinnya utuh supaya kalimat aslinya tetap tersimpan",
+          "Memendekkannya supaya halaman catatanmu tidak terlalu tebal",
+          "Menandainya supaya nanti bisa mencari referensi tambahan",
+          "Melewatinya karena akhirnya paragraf itu sudah dimengerti"
+        ],
+        "answer_index": 2,
+        "explanation": "Paragraf yang harus dibaca sampai tiga kali termasuk bagian yang susah. Dengan menandainya, kamu tahu bagian mana yang nanti perlu dicarikan referensi tambahan.",
+        "evidence_quote": "Kalau ada paragraf yang harus dibaca sampai tiga kali baru masuk ke kepala, tandain aja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kapan rubrik sebaiknya mulai dipakai supaya paling membantu, dan untuk apa?",
+        "options": [
+          "Setelah tugas selesai, untuk mengenal kriterianya pertama kali",
+          "Sebelum mengerjakan, untuk memahami kriteria suksesnya",
+          "Setelah nilai keluar, untuk membandingkannya dengan nilai teman",
+          "Setelah revisi, untuk mulai mencari bagian yang masih kurang"
+        ],
+        "answer_index": 1,
+        "explanation": "Kriteria dilihat dulu supaya kamu tahu beda hasil yang biasa saja dan yang memuaskan sebelum bekerja. Rubrik memang dipakai lagi untuk menilai hasil, tetapi kalau baru dibaca di akhir, kamu bekerja tanpa arah.",
+        "evidence_quote": "Sebelum ngerjain sesuatu, lihat kriteria suksesnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah membandingkan esaimu dengan rubrik, kamu mengakui bahwa argumennya masih lemah. Apa langkah berikutnya yang paling sesuai?",
+        "options": [
+          "Menambah panjang esai supaya argumennya terlihat lebih banyak",
+          "Merapikan daftar pustaka supaya esainya terlihat lebih lengkap",
+          "Merencanakan pencarian jurnal untuk memperkuat argumen itu",
+          "Menilai ulang dengan perasaan supaya hasilnya lebih seimbang"
+        ],
+        "answer_index": 2,
+        "explanation": "Jujur mengakui kekurangan baru separuh jalan. Setelah celahnya ketemu, kamu menyusun rencana perbaikan yang menyasar celah itu, lalu merevisi dan mengecek lagi.",
+        "evidence_quote": "coba rencanakan buat cari tambahan jurnal referensi biar argumennya lebih berbobot.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memecah tugas esai menjadi beberapa bagian kecil. Hubungan urutan mana yang masuk akal?",
+        "options": [
+          "Menentukan target akhir menunggu pendahuluan selesai",
+          "Mencari referensi menunggu isi argumen selesai",
+          "Menyusun kerangka menunggu semua isi selesai",
+          "Menulis isi argumen menunggu risetnya berjalan"
+        ],
+        "answer_index": 3,
+        "explanation": "Isi tulisan butuh bahan, jadi riset didahulukan. Mengurutkan berarti melihat pekerjaan mana yang bergantung pada pekerjaan lain dan mana yang bisa dikerjakan barengan.",
+        "evidence_quote": "Jelas nggak mungkin nulis isi kalau risetnya belum jalan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jumlah pekerjaannya tetap sama setelah tugas besar dipecah. Lalu mengapa cara ini bisa mengurangi kebiasaan menunda?",
+        "options": [
+          "Tenggat akhirnya jadi bisa digeser mengikuti kecepatan kerja",
+          "Urutan kerjanya jadi bebas karena tiap bagian berdiri sendiri",
+          "Perkiraan waktunya jadi tidak perlu dibuat untuk tiap bagian",
+          "Yang dihadapi hari itu tinggal satu langkah kecil yang wajar"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang berubah adalah beban yang terasa di kepala: kamu cukup melihat langkah yang masuk akal selesai hari itu. Estimasi waktu tetap dibuat untuk tiap bagian, karena itu membantu mengatur ritme kerja.",
+        "evidence_quote": "Otak kita nggak ngerasa terlalu terbebani karena yang dilihat cuma langkah kecil yang masuk akal diselesaikan hari itu juga.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/05_dampak-metakognisi-meningkatkan-pemahaman-dan-prestasi-akademik.html": [
+      {
+        "question": "Sepanjang penjelasan guru, seorang siswa mengangguk-angguk. Setelah itu ia mencoba mengulang penjelasan tersebut dengan kata sendiri. Percobaan ini membantunya membedakan apa?",
+        "options": [
+          "Penjelasan yang benar dan penjelasan yang salah",
+          "Strategi hafalan dan strategi memecahkan soal",
+          "Paham sungguhan dan perasaan seolah paham",
+          "Materi yang utama dan materi yang pelengkap"
+        ],
+        "answer_index": 2,
+        "explanation": "Mengangguk memberi rasa paham, sedangkan mencoba mengulang memperlihatkan apakah pemahamannya nyata. Pemantauan diri bekerja dengan cek semacam ini, sehingga kamu tahu kapan perlu berhenti dan mengulang.",
+        "evidence_quote": "orang dengan metakognisi terlatih bakal refleks mengecek apakah mereka paham atau cuma pura-pura paham.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Ujian tinggal dua hari. Bab 1 dan 2 sudah kamu kuasai, bab 3 masih abu-abu. Pembagian waktu mana yang memanfaatkan identifikasi celah pengetahuan?",
+        "options": [
+          "Memberi porsi terbesar untuk bab 3",
+          "Membaca lagi ketiga bab urut dari halaman awal",
+          "Membagi waktu sama rata untuk ketiga bab",
+          "Mengulang bab 1 dan 2 supaya makin lancar"
+        ],
+        "answer_index": 0,
+        "explanation": "Gunanya mengenali celah adalah mengarahkan waktu ke area yang paling butuh perhatian. Bab 1 dan 2 sudah dikuasai, jadi waktu terbanyak lebih berguna untuk bab 3 yang masih abu-abu.",
+        "evidence_quote": "Jadinya, waktu belajarmu bisa difokuskan ke area yang emang butuh perhatian ekstra.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kegiatan mana yang merupakan latihan pemanggilan kembali (retrieval practice)?",
+        "options": [
+          "Merangkum isi bab sambil terus melihat halamannya",
+          "Membaca ulang bab yang sama sampai terasa akrab",
+          "Menandai kalimat penting dengan beberapa warna",
+          "Menutup buku lalu menuliskan isi bab dari ingatan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kuncinya adalah mencoba mengingat tanpa mengintip buku, sehingga otak bekerja sedikit lebih keras dan memorinya terlatih. Pada tiga kegiatan lain, teksnya masih dilihat.",
+        "evidence_quote": "mencoba mengingat sesuatu tanpa ngintip buku (*self-quizzing*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah membaca tentang gaya gesek, kamu diam sejenak dan memikirkan kenapa sandalmu licin di lantai basah. Cara memperkuat ingatan apa yang sedang kamu pakai?",
+        "options": [
+          "Validasi hasil akhir",
+          "Pemantauan proses",
+          "Pemanggilan kembali",
+          "Elaborasi dan refleksi"
+        ],
+        "answer_index": 3,
+        "explanation": "Kamu merenungkan materi lalu menghubungkannya dengan pengalaman sehari-hari, dan itulah elaborasi dan refleksi. Pemanggilan kembali berbeda karena fokusnya menguji ingatan tanpa melihat buku.",
+        "evidence_quote": "Duduk diam dan merenungkan materi yang baru dibaca, lalu menghubungkannya dengan pengalaman sehari-hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pertanyaan mana yang cocok diajukan pada tahap persiapan, sebelum kamu mulai mengerjakan sebuah masalah?",
+        "options": [
+          "Pelajaran apa yang bisa kupetik dari solusi yang kutemukan?",
+          "Di mana akar masalahnya, dan cara apa yang paling rasional?",
+          "Adakah cara lain yang lebih hemat waktu dari solusiku tadi?",
+          "Apakah strategiku sudah mulai membuahkan hasil sejauh ini?"
+        ],
+        "answer_index": 1,
+        "explanation": "Persiapan berisi jeda untuk memahami masalah dan memilih cara. Menanyakan apakah strategi mulai berhasil adalah pemantauan, sedangkan mencari alternatif dan pelajaran dilakukan setelah solusinya ketemu.",
+        "evidence_quote": "Sebelum langsung terjun mencoba, biasanya ada jeda untuk merencanakan langkah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa memakai rumus yang tepat dan tahapan yang runtut, tetapi salah menaruh koma. Hasilnya: tinggi seorang anak 14 meter, dan jawaban itu langsung ia kumpulkan. Kebiasaan apa yang paling mungkin menyelamatkannya?",
+        "options": [
+          "Memvalidasi apakah angka akhirnya masuk akal",
+          "Mengenali data apa saja yang tersedia di soal",
+          "Merencanakan rumus sebelum mulai menghitung",
+          "Mencari strategi lain saat pengerjaannya mentok"
+        ],
+        "answer_index": 0,
+        "explanation": "Anak setinggi 14 meter jelas janggal, jadi pengecekan akhir akan menangkapnya. Rumus dan tahapannya sudah tepat, dan ia juga tidak mentok, sehingga yang terlewat adalah memvalidasi hasil akhirnya.",
+        "evidence_quote": "mereka akan memvalidasi apakah angka hasil akhir itu masuk akal atau nggak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah meta-analisis menemukan metakognisi berkorelasi lemah dengan prestasi akademik, dan hubungan itu tetap ada setelah kecerdasan diperhitungkan. Kesimpulan mana yang didukung temuan ini?",
+        "options": [
+          "Keduanya tampak berkaitan sebab siswa cerdas cenderung unggul di keduanya",
+          "Metakognisi lebih menentukan prestasi siswa daripada tingkat kecerdasannya",
+          "Keduanya berkaitan, dan kaitannya tidak habis dijelaskan oleh kecerdasan",
+          "Metakognisi terbukti menjadi penyebab utama naiknya prestasi para siswa"
+        ],
+        "answer_index": 2,
+        "explanation": "Hubungan yang bertahan setelah kecerdasan diperhitungkan berarti ada kaitan tersendiri. Korelasi baru menunjukkan keterkaitan, jadi klaim soal penyebab utama melangkah terlalu jauh, apalagi hubungannya lemah.",
+        "evidence_quote": "hubungan itu tetap ada setelah faktor kecerdasan diperhitungkan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang siswa yang terbiasa mengatur cara belajarnya makin percaya diri dari bulan ke bulan. Apa sumber yang paling mungkin?",
+        "options": [
+          "Ia melihat kemajuan yang datang dari cara belajar yang pas",
+          "Ia menghafal lebih banyak materi daripada teman sekelasnya",
+          "Ia memasang target yang jauh melampaui kapasitasnya saat ini",
+          "Ia mendapat pujian setiap kali jam belajarnya bertambah"
+        ],
+        "answer_index": 0,
+        "explanation": "Percaya diri di sini tumbuh dari bukti: kamu melihat kemajuan karena cara belajarnya benar. Target yang melampaui kapasitas terdengar memacu, padahal mudah berujung kecewa.",
+        "evidence_quote": "Melihat ada kemajuan karena cara belajarnya benar biasanya bikin tingkat kepercayaan diri naik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Metakognisi tidak menyasar emosi secara langsung. Lalu lewat jalan apa ia bisa membuat pikiran lebih tenang saat belajar?",
+        "options": [
+          "Lewat latihan mengenali dan menamai rasa cemas",
+          "Lewat materi sulit yang menjadi lebih gampang",
+          "Lewat target awal yang dipasang setinggi mungkin",
+          "Lewat rencana belajar yang terstruktur"
+        ],
+        "answer_index": 3,
+        "explanation": "Rencana yang tertata memberi rasa pegang kendali, sehingga ketidakpastian berkurang. Materi sulitnya sendiri tidak otomatis menjadi gampang, dan target yang terlalu tinggi mudah berujung kecewa.",
+        "evidence_quote": "punya rencana yang terstruktur itu bikin pikiran lebih tenang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah sebulan berlatih metakognisi, temanmu mengeluh karena kalkulus tetap terasa sulit. Penjelasan mana yang paling tepat?",
+        "options": [
+          "Itu tanda gagal, sebab latihan ini mestinya membuat materi jadi gampang",
+          "Itu wajar, sebab yang dilatih adalah kemampuannya mengelola rasa bingung",
+          "Itu wajar, sebab latihan ini cuma berguna untuk pelajaran yang hafalan",
+          "Itu tanda gagal, sebab rasa bingung mestinya sudah hilang dalam sebulan"
+        ],
+        "answer_index": 1,
+        "explanation": "Metakognisi tidak otomatis membuat materi susah jadi gampang. Ia memberi alat bantu mental untuk mengelola rasa bingung dan menata ulang rencana secara mandiri.",
+        "evidence_quote": "Ia membekalimu alat bantu mental untuk mengelola rasa bingung dan menata ulang rencana secara mandiri.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_mengembangkan-kesadaran-metakognitif-latihan-untuk-pikiran.html": [
+      {
+        "question": "Seorang siswa menulis jurnal sehabis belajar selama dua hari, lengkap dengan perasaannya. Ia lalu berhenti karena merasa belum ada perubahan. Apa kekeliruannya?",
+        "options": [
+          "Ia mencatat perasaannya, padahal jurnal hanya memuat isi materi",
+          "Ia menulis tiap hari, padahal jurnal cukup diisi seminggu sekali",
+          "Ia menulis sehabis belajar, padahal jurnal hanya diisi sebelum mulai",
+          "Ia menunggu hasil cepat, padahal kemampuan ini perlu dibiasakan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kesadaran metakognitif tumbuh lewat latihan dan pembiasaan, jadi dua hari terlalu singkat untuk menilainya. Menulis sehabis belajar dan mencatat perasaan memang bagian dari jurnal belajar.",
+        "evidence_quote": "Tentu saja kemampuan ini tidak muncul tiba-tiba. Butuh latihan dan pembiasaan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Mana isi jurnal belajar yang paling kuat sisi metakognitifnya?",
+        "options": [
+          "Peta konsep menolongku, tapi aku masih mentok di contoh kedua",
+          "Bab tiga membahas jenis batuan dan bagaimana tiap jenis terbentuk",
+          "Besok ada kuis bab tiga dan tugas kelompok yang harus dikumpulkan",
+          "Tadi aku membaca bab tiga dari pukul tujuh sampai pukul sembilan"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalimat tentang peta konsep menilai strategi sekaligus menunjuk bagian yang belum dipahami. Ringkasan isi bab dan catatan jadwal juga berguna, tetapi keduanya tidak menceritakan cara belajarmu bekerja.",
+        "evidence_quote": "Strategi mana yang paling efektif (atau yang malah bikin repot)? Kenapa?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa akhirnya menyadari bahwa ia sering mentok setiap kali belajar dalam keadaan cemas. Kebiasaan menulis jurnal seperti apa yang paling mungkin memunculkan temuan itu?",
+        "options": [
+          "Sesekali mencatat daftar tugas yang belum ia kerjakan",
+          "Rutin mencatat proses dan perasaannya di tiap sesi",
+          "Sesekali menulis panjang ketika nilainya sedang jelek",
+          "Rutin menyalin ringkasan materi dari buku di tiap sesi"
+        ],
+        "answer_index": 1,
+        "explanation": "Pola baru terlihat kalau ada catatan yang berulang tentang hal yang sama, dalam kasus ini proses dan emosi. Ringkasan materi yang rajin pun tidak akan memperlihatkan hubungan antara rasa cemas dan mentok.",
+        "evidence_quote": "Kalau kamu rutin menulis pikiranmu, perlahan kamu bakal mengenali pola, kelebihan, dan bagian mana dari cara belajarmu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa menulis refleksi: \"Ulangan matematikaku dapat 65. Mulai besok aku latihan soal aljabar tiap sore.\" Langkah refleksi pasca-tugas apa yang ia lompati?",
+        "options": [
+          "Merencanakan tindakan nyata untuk menghadapi tugas berikutnya",
+          "Menuliskan secara singkat hasil dari tugas yang dikerjakan",
+          "Menyebutkan tugas apa yang baru saja selesai ia kerjakan",
+          "Menganalisis bagian yang lancar dan macet beserta sebabnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Tugas, hasil, dan rencananya sudah ada, tetapi tidak ada penjelasan mengapa nilainya 65. Tanpa analisis proses, ia tidak tahu apakah latihan aljabar memang menyasar penyebabnya.",
+        "evidence_quote": "Mana yang macet? Kenapa?",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah ujian, kamu sadar sering terburu-buru dan salah mengenali jenis soal, sehingga rumusnya tidak cocok. Rencana perbaikan mana yang paling mengena?",
+        "options": [
+          "Berlatih memilah tipe soal dan mencatat kapan tiap rumus dipakai",
+          "Bertekad lebih serius dan lebih berkonsentrasi di ujian berikutnya",
+          "Membaca soal lebih cepat supaya tersisa waktu untuk memeriksa ulang",
+          "Mendahulukan rumus yang paling familier supaya pengerjaannya lancar"
+        ],
+        "answer_index": 0,
+        "explanation": "Rencana yang baik berupa tindakan nyata yang menjawab penyebab masalah. Tekad untuk lebih serius belum menyebut tindakan apa pun, sedangkan membaca lebih cepat dan mengandalkan rumus familier mengulang sumber kesalahannya.",
+        "evidence_quote": "Saya juga akan membuat daftar rumus dan kondisi penggunaannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada mind map perencanaan, cabang \"apa yang sudah kutahu\" dan cabang \"nanti kukerjakan dengan cara apa\" berturut-turut memuat pengetahuan jenis apa?",
+        "options": [
+          "Deklaratif dan kondisional",
+          "Deklaratif dan prosedural",
+          "Kondisional dan prosedural",
+          "Prosedural dan deklaratif"
+        ],
+        "answer_index": 1,
+        "explanation": "Hal yang sudah kamu tahu tentang topik itu adalah pengetahuan deklaratif, dan cara mengerjakannya adalah pengetahuan prosedural. Pengetahuan kondisional baru masuk saat kamu menjelaskan kapan atau mengapa sebuah cara dipilih.",
+        "evidence_quote": "Aku udah tahu apa aja soal ini? (Pengetahuan deklaratif)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kenapa cabang \"Potensi Hambatan\" berguna di mind map perencanaan?",
+        "options": [
+          "Kesalahan bisa dicatat setelah tugasnya selesai dinilai",
+          "Ukuran bahwa kamu sudah paham bisa ditentukan di sana",
+          "Jalan keluar bisa disiapkan sebelum masalahnya datang",
+          "Orang yang bisa dimintai bantuan bisa didaftar di sana"
+        ],
+        "answer_index": 2,
+        "explanation": "Cabang ini menebak di mana kamu bakal mentok, lalu memasangkannya dengan solusi, misalnya mematikan notifikasi kalau kamu gampang terganggu. Orang yang bisa membantu masuk Sumber Daya, dan ukuran paham masuk Evaluasi.",
+        "evidence_quote": "Kurang waktu (Solusi: pecah tugas jadi bagian kecil, bikin jadwal)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menulis di mind map: \"Kalau aku bisa menjawab 8 dari 10 soal kuis, berarti aku sudah paham.\" Di cabang mana kalimat ini paling pas?",
+        "options": [
+          "Evaluasi",
+          "Sumber Daya",
+          "Strategi",
+          "Pengetahuan Awal"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalimat itu menjawab dari mana kamu tahu bahwa kamu sudah paham, dan itulah isi cabang Evaluasi. Soal kuis bisa juga dipakai sebagai cara belajar, tetapi di sini fungsinya sebagai tolok ukur.",
+        "evidence_quote": "Dari mana aku tahu kalau aku udah paham?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kelompokmu selesai mencocokkan kunci jawaban. Apa yang perlu ditambahkan supaya pertemuan itu menjadi diskusi reflektif?",
+        "options": [
+          "Latihan soal baru yang tingkat kesulitannya sedikit lebih tinggi",
+          "Pembahasan ulang kunci jawaban sampai semua orang mencatatnya",
+          "Pembagian soal berikutnya supaya semua tugas cepat selesai",
+          "Cerita tentang bagaimana tiap orang sampai pada jawabannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Diskusi reflektif membedah proses berpikir dan strategi tiap orang. Mengulang kunci jawaban memang terasa seperti pendalaman, tetapi yang dibahas masih hasil akhirnya.",
+        "evidence_quote": "Membahas kunci jawabannya saja belum cukup.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam diskusi reflektif, beberapa anggota takut ditertawakan kalau mengaku bingung. Apa akibat yang paling mungkin bagi tujuan diskusinya?",
+        "options": [
+          "Diskusi lebih terarah, karena waktu tidak habis untuk cerita kegagalan",
+          "Diskusi lebih mendalam, karena yang bicara hanya anggota yang yakin",
+          "Cerita soal hambatan jarang muncul, sehingga solusinya tidak terbahas",
+          "Proses berpikir tetap terbahas, karena kunci jawabannya bisa dicocokkan"
+        ],
+        "answer_index": 2,
+        "explanation": "Suasana aman dibutuhkan supaya semua orang berani bercerita tentang kegagalan dan kebingungan. Diskusi reflektif berfokus pada proses berpikir, strategi, dan tantangan tiap orang, jadi tanpa cerita itu tujuannya sulit tercapai.",
+        "evidence_quote": "supaya semua orang berani cerita soal kegagalan atau kebingungan tanpa takut di-judge.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_metakognisi-dalam-pemecahan-masalah-kunci-berpikir-sistematis.html": [
+      {
+        "question": "Sebuah tim diminta memperbaiki layanan toko. Sebelum mencari solusi, mereka sepakat hanya menangani antrean kasir, sedangkan urusan parkir disisihkan. Langkah apa yang sedang mereka lakukan?",
+        "options": [
+          "Mengidentifikasi hambatan yang akan muncul",
+          "Menetapkan indikator keberhasilan",
+          "Memilih strategi yang paling menjanjikan",
+          "Membatasi ruang lingkup masalah"
+        ],
+        "answer_index": 3,
+        "explanation": "Tim sedang menentukan mana yang termasuk masalah dan mana yang tidak. Indikator keberhasilan baru menjawab kapan solusi dianggap manjur, padahal di sini solusinya saja belum dicari.",
+        "evidence_quote": "Apa yang termasuk dalam masalah dan apa yang tidak?",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Saat tim mengumpulkan ide solusi, seorang anggota ingin langsung mencoret satu ide karena menurutnya terlalu mahal. Kapan keberatan soal biaya itu paling tepat dibahas?",
+        "options": [
+          "Saat menimbang strategi, setelah ide-ide terkumpul",
+          "Saat meninjau hasil, setelah solusi berjalan",
+          "Saat mendefinisikan masalah, sebelum ide mulai dicari",
+          "Saat ide itu disebut, supaya daftarnya pendek"
+        ],
+        "answer_index": 0,
+        "explanation": "Brainstorming memberi ruang bagi semua ide tanpa dihakimi dulu. Soal biaya bisa dibahas di tahap berikutnya, ketika pro dan kontra tiap rencana ditimbang. Menunggu sampai solusi dijalankan membuat pertimbangan itu terlambat.",
+        "evidence_quote": "Jangan buru-buru menghakimi ide pada tahap ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sering terlambat masuk kelas, lalu berencana tidur lebih awal dan menyiapkan tas sejak malam. Apa yang masih perlu ditambahkan supaya nanti kamu bisa menilai apakah rencana itu manjur?",
+        "options": [
+          "Daftar hambatan, misalnya tugas sekolah yang sering selesai larut",
+          "Strategi cadangan, misalnya meminta keluarga membangunkanmu",
+          "Daftar kebutuhan, misalnya alarm dan tempat khusus untuk tas",
+          "Target angka, misalnya nol keterlambatan dalam dua minggu"
+        ],
+        "answer_index": 3,
+        "explanation": "Tujuan yang jelas memuat indikator, sehingga ada patokan untuk membandingkan hasil. Daftar hambatan memang berguna saat memilih strategi, namun tidak memberi tahu kapan rencana itu bisa disebut berhasil.",
+        "evidence_quote": "Bagaimana caranya tahu kalau solusi yang dipakai memang manjur?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah menyusun rencana belajar dengan teliti, temanmu berkata, \"Rencananya sudah matang, jadi tinggal dijalankan sampai selesai.\" Apa yang luput dari ucapannya?",
+        "options": [
+          "Rencana perlu dinilai sekali saja setelah semua langkah tuntas",
+          "Rencana yang teliti sulit diganti di tengah jalan",
+          "Kemajuan tetap perlu dicek sepanjang rencana dijalankan",
+          "Rencana sebaiknya dirinci lagi sebelum mulai dijalankan"
+        ],
+        "answer_index": 2,
+        "explanation": "Rencana yang bagus belum menjamin hasil, sehingga perkembangan dan cara berpikir perlu dipantau selama proses. Menilai hanya di akhir terdengar masuk akal, padahal strategi yang melenceng jadi terlambat ketahuan.",
+        "evidence_quote": "Kamu juga harus rajin memantau perkembangan dan caramu berpikir di tengah proses penyelesaian masalah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah seminggu, kamu mengakui bahwa caramu menghafal rumus menemui jalan buntu. Apa yang sebaiknya kamu lakukan sebelum memutuskan cara pengganti?",
+        "options": [
+          "Menurunkan target sampai hasilnya terasa cukup",
+          "Mencari penyebabnya, misalnya asumsi yang keliru",
+          "Mengulang cara itu seminggu lagi dengan waktu lebih lama",
+          "Menyimpan masalah itu untuk dibahas setelah ujian"
+        ],
+        "answer_index": 1,
+        "explanation": "Penyebab kegagalan memberi petunjuk apakah taktikmu cukup digeser sedikit atau perlu diganti seluruhnya. Mengulang cara yang sama lebih lama tidak menjawab mengapa cara itu gagal.",
+        "evidence_quote": "Kenapa taktik ini gagal? Adakah asumsi yang keliru?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah program seharusnya memberi ongkir gratis hanya untuk belanja di atas 200. Pembeli dengan total 250 mendapatkannya, pembeli dengan total 150 tidak, namun pembeli dengan total tepat 200 ikut mendapatkannya. Syarat apa yang paling mungkin tertulis di program?",
+        "options": [
+          "Total sama dengan 200",
+          "Total 200 atau kurang",
+          "Total 200 atau lebih",
+          "Total lebih dari 200"
+        ],
+        "answer_index": 2,
+        "explanation": "Syarat itu harus meloloskan 200 dan 250 sekaligus menolak 150, dan hanya \"200 atau lebih\" yang cocok. \"Lebih dari 200\" adalah aturan yang seharusnya dipakai, sehingga pembeli dengan total tepat 200 tidak akan lolos.",
+        "evidence_quote": "lalu sadar syarat diskon di programnya tertulis \"100 atau lebih\"",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah toko menambah tiga kasir. Antrean benar-benar hilang, tetapi ruang untuk memajang barang jadi menyempit. Pertanyaan evaluasi mana yang terlewat kalau pemilik langsung menyatakan semuanya beres?",
+        "options": [
+          "Adakah efek samping yang timbul dari solusi ini?",
+          "Apakah antreannya memang sudah teratasi?",
+          "Bagian masalah mana yang perlu dipecah?",
+          "Adakah ide lain yang belum terkumpul?"
+        ],
+        "answer_index": 0,
+        "explanation": "Masalah awalnya sudah selesai, jadi verifikasi solusi terpenuhi. Yang belum diperiksa adalah konsekuensinya, yaitu masalah lain yang muncul akibat solusi itu.",
+        "evidence_quote": "Adakah efek samping yang muncul dari solusi ini?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Usai lomba debat, seorang siswa menulis, \"Cara menyiapkan bantahan dari lomba tadi akan kupakai untuk presentasi kelompok bulan depan.\" Pertanyaan refleksi mana yang dijawab oleh catatan itu?",
+        "options": [
+          "Bagaimana pengalaman ini dipakai untuk masalah lain?",
+          "Fakta baru apa yang kuketahui dari topik debat tadi?",
+          "Apakah hasil lomba tadi sesuai dengan tujuan awal?",
+          "Taktik mana yang tadi berjalan paling lancar?"
+        ],
+        "answer_index": 0,
+        "explanation": "Catatan itu membawa pelajaran dari satu pengalaman ke situasi yang berbeda, dan itulah transfer pengetahuan. Menyebut taktik yang lancar baru menilai apa yang sudah terjadi.",
+        "evidence_quote": "Bagaimana pengalaman ini bisa dimanfaatkan saat menghadapi masalah lain nanti?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang montir sudah menangani puluhan kerusakan serupa, tetapi kesalahan kerjanya itu-itu saja. Apa yang paling mungkin kurang dari cara kerjanya?",
+        "options": [
+          "Alat bantu yang lebih lengkap untuk setiap perbaikan",
+          "Waktu untuk meninjau kembali langkah yang ia ambil",
+          "Contoh kerusakan lain yang lebih beragam jenisnya",
+          "Kecepatan dalam menuntaskan setiap perbaikan"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengalaman berubah menjadi pemahaman lewat perenungan dan evaluasi. Montir itu sudah kaya pengalaman, jadi menambah jumlah pekerjaan saja kemungkinan besar mengulang kesalahan yang sama.",
+        "evidence_quote": "Proses merenung dan mengevaluasi inilah yang mengubah pengalaman menjadi pemahaman.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tengah pengerjaan proyek, kamu sadar telah salah memahami masalahnya, lalu kamu kembali menyusun rencana. Bagaimana langkah ini sebaiknya dinilai?",
+        "options": [
+          "Kurang tepat, karena rencana baru disusun setelah evaluasi akhir",
+          "Wajar, karena rencana baru membuat pemantauan tidak diperlukan",
+          "Kurang tepat, karena pemantauan harus tuntas sebelum berbalik",
+          "Wajar, karena urutan tahapnya luwes dan boleh berbalik"
+        ],
+        "answer_index": 3,
+        "explanation": "Perencanaan, pemantauan, dan evaluasi tidak selalu berjalan lurus, dan keluwesan itu justru kekuatannya. Menunggu evaluasi akhir berarti meneruskan pekerjaan dengan pemahaman yang sudah diketahui keliru.",
+        "evidence_quote": "Kadang kamu harus mundur ke tahap rencana walau sedang di tengah pemantauan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_aplikasi-metakognisi-lintas-bidang-contoh-dalam-matematika-sains-dan-b.html": [
+      {
+        "question": "Seorang siswa langsung mengolah semua angka dalam soal cerita. Hitungannya rapi, tetapi hasilnya menjawab hal yang tidak diminta soal. Pertanyaan mana yang seharusnya ia ajukan sebelum mulai?",
+        "options": [
+          "Bagaimana aku menerangkan langkahku kepada teman?",
+          "Apakah setiap penjumlahanku sudah tepat?",
+          "Adakah jalan pintas yang lebih cepat dari caraku?",
+          "Apa saja yang diketahui dan apa yang dicari?"
+        ],
+        "answer_index": 3,
+        "explanation": "Kesalahannya terjadi di awal, yaitu tidak memastikan apa yang diminta soal. Mengecek penjumlahan berguna di tengah proses, tetapi hitungan yang rapi tetap meleset kalau tujuannya salah.",
+        "evidence_quote": "\"Informasi apa saja yang ada di soal?\" dan \"Hasil apa yang dicari?\".",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu menyelesaikan 4x + 7 = 27 dengan rencana mengurangi kedua sisi dengan 7, lalu menulis 4x = 34. Apa yang seharusnya kamu sadari saat memantau langkah ini?",
+        "options": [
+          "Angka 7 seharusnya dibagi dengan 4 dulu, jadi rencananya perlu diganti",
+          "Angka 7 malah ditambahkan ke 27, jadi langkah itu perlu diulang",
+          "Rencananya keliru, jadi kedua sisi seharusnya ditambah dengan 7",
+          "Pengurangannya sudah tepat, jadi tinggal membagi kedua sisi dengan 4"
+        ],
+        "answer_index": 1,
+        "explanation": "Mengurangi 27 dengan 7 menghasilkan 20, sedangkan 34 muncul dari penjumlahan. Rencananya sendiri sudah benar, jadi cukup langkah pengurangannya yang diulang.",
+        "evidence_quote": "kamu bakal langsung sadar ada yang salah dan mengulangi langkah pengurangannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk persamaan 2x + 5 = 19, kamu mendapat x = 6. Kamu lalu memasukkan nilai itu kembali ke persamaan awal. Apa kesimpulan yang tepat?",
+        "options": [
+          "Hasilnya 22, jadi angka 5 perlu dipindahkan ke sisi lain",
+          "Hasilnya 17, jadi jawabanmu cukup dekat untuk diterima",
+          "Hasilnya 19, jadi jawabanmu sudah cocok dengan soal",
+          "Hasilnya 17, jadi jawabanmu masih perlu diperbaiki"
+        ],
+        "answer_index": 3,
+        "explanation": "2 × 6 + 5 = 17, sedangkan sisi kanan bernilai 19. Memasukkan nilai ke persamaan awal menguji kecocokan kedua sisi, sehingga hasil yang hanya mendekati berarti ada langkah yang salah.",
+        "evidence_quote": "Kalau hitungannya cocok, berarti jawabanmu sudah tepat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin tahu pengaruh pupuk pada cabai dan menebak pupuk membuatnya tumbuh lebih baik. Pot pertama diberi pupuk dan ditaruh di tempat terang, pot kedua tanpa pupuk di tempat gelap. Air dan tanahnya sama. Apa kelemahan rancangan ini?",
+        "options": [
+          "Pupuknya hanya di satu pot, jadi kedua pot sulit dibandingkan",
+          "Tebakannya dibuat lebih dulu, jadi hasilnya sulit dipercaya",
+          "Cahayanya ikut berbeda, jadi pengaruh pupuk sulit dipisahkan",
+          "Airnya dibuat sama, jadi perbedaan kedua pot sulit terlihat"
+        ],
+        "answer_index": 2,
+        "explanation": "Kalau pot pertama tumbuh lebih baik, penyebabnya bisa pupuk atau cahaya. Selain hal yang diuji, kondisi lain perlu disamakan. Menebak hasil sebelum praktik justru bagian dari persiapan yang baik.",
+        "evidence_quote": "kamu mengatur supaya jumlah air, tanah, dan suhunya tetap sama",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu mengukur waktu jatuh sebuah bola lima kali dan mencatat 1,2; 1,1; 1,2; 2,9; dan 1,2 detik. Sikap mana yang menunjukkan pemantauan data yang baik?",
+        "options": [
+          "Merata-ratakan kelima angka karena semuanya hasil pengukuran",
+          "Memakai 2,9 detik sebagai hasil akhir karena paling menonjol",
+          "Menyimpulkan bola memang melambat pada percobaan keempat",
+          "Mencurigai alat atau tombol pengukur waktu pada percobaan keempat"
+        ],
+        "answer_index": 3,
+        "explanation": "Satu angka melenceng jauh dari kelompoknya, jadi wajar bertanya apakah ada kesalahan saat mengukur. Langsung merata-ratakan terlihat rapi, tetapi melewatkan pertanyaan apakah angkanya masuk akal.",
+        "evidence_quote": "kamu pasti langsung curiga ada pengukur waktu yang salah tekan atau alatnya kurang pas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Program rata-rata diberi angka 80, 90, dan 100, tetapi hasilnya 135. Penanda yang kamu pasang menunjukkan jumlah totalnya 270. Dari petunjuk ini, bagian mana yang paling mungkin keliru?",
+        "options": [
+          "Banyaknya angka, karena terhitung 2 dari yang seharusnya 3",
+          "Jumlah total, karena angka 80 terlewat saat dijumlahkan",
+          "Jumlah total, karena angka 100 dijumlahkan dua kali",
+          "Banyaknya angka, karena terhitung 4 dari yang seharusnya 3"
+        ],
+        "answer_index": 0,
+        "explanation": "80 + 90 + 100 memang 270, jadi penjumlahannya aman. Hasil 135 muncul dari 270 dibagi 2, sehingga kesalahannya ada pada banyaknya angka yang dihitung. Memeriksa nilai satu per satu mempersempit letak bug.",
+        "evidence_quote": "Pasang penanda untuk mengecek jumlah total yang terkumpul dan berapa banyak angka yang ikut dihitung",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebelum membaca artikel panjang, seorang siswa bertanya, \"Apa saja yang sudah kutahu tentang gempa?\" Kegiatan mana yang satu tahap dengan pertanyaan itu?",
+        "options": [
+          "Menceritakan ulang inti paragraf dalam hati",
+          "Mengulang kalimat yang terasa membingungkan",
+          "Menanyakan mengapa artikel itu perlu dibaca",
+          "Menandai istilah asing yang baru terlihat"
+        ],
+        "answer_index": 2,
+        "explanation": "Persiapan membaca berisi tujuan dan pengetahuan awal tentang topiknya. Menandai istilah, mengulang kalimat, dan menceritakan ulang isi baru bisa dilakukan setelah ada teks yang dibaca.",
+        "evidence_quote": "Kenapa aku butuh membaca artikel ini?",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu baru selesai membaca satu halaman dan ingin tahu apakah isinya benar-benar kamu tangkap. Cara mana yang paling langsung mengujinya?",
+        "options": [
+          "Menandai semua kata asing di halaman itu",
+          "Membaca ulang halaman itu sampai terasa lancar",
+          "Berhenti sebentar, lalu menceritakan ulang intinya",
+          "Mengingat kembali alasanmu memilih bacaan itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Menceritakan ulang inti bacaan dalam hati termasuk cara mengecek pemahaman selagi membaca. Mengingat alasan membaca membantu di awal, tetapi tidak memeriksa pemahaman.",
+        "evidence_quote": "Tarik napas sebentar dan coba ceritakan ulang inti bacaannya di dalam hati.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu baru menyelesaikan draf artikel dan ingin menilai alurnya. Tenggatnya masih tiga hari lagi. Apa langkah yang paling mendukung penilaianmu?",
+        "options": [
+          "Menyimpannya dulu dan membacanya lagi keesokan harinya",
+          "Menulis ulang seluruhnya hari ini supaya alurnya lebih baru",
+          "Meminta teman langsung memoles tata bahasanya hari ini",
+          "Memeriksanya sekarang juga selagi isinya masih kamu ingat"
+        ],
+        "answer_index": 0,
+        "explanation": "Tulisan sebaiknya ditinggalkan sebentar, lalu dibaca lagi saat kepala sudah segar supaya alur dan kalimat yang janggal lebih terasa. Memeriksa selagi ingat terasa efisien, tetapi melewatkan jeda itu.",
+        "evidence_quote": "Tinggalkan tulisanmu sebentar. Nanti baca lagi saat kepalamu sudah fresh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama beberapa hari kamu menghafal kosakata bahasa Inggris dengan kartu catatan, tetapi kata yang sama terus terlupa. Respons mana yang paling mencerminkan metakognisi?",
+        "options": [
+          "Menambah kata baru setiap hari supaya kemajuannya lebih terasa",
+          "Mencoba taktik lain, misalnya mengaitkannya dengan kata lucu",
+          "Mengulang kartu itu lebih sering supaya semua kata akhirnya melekat",
+          "Menunda penilaian cara belajar sampai semua kata selesai dihafal"
+        ],
+        "answer_index": 1,
+        "explanation": "Lupa yang berulang adalah tanda untuk menilai cara belajar, lalu mengganti taktiknya. Menunda penilaian sampai semua kata selesai berarti terus memakai cara yang sudah terlihat kurang berhasil.",
+        "evidence_quote": "Kalau ternyata besoknya masih lupa, kamu bakal ganti taktik",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_mengatasi-hambatan-dalam-latihan-metakognisi.html": [
+      {
+        "question": "Seorang siswa membaca satu bab empat kali sampai kalimatnya terasa akrab, lalu yakin sudah paham. Ketika bukunya ditutup, ia tidak bisa menjelaskan isinya. Apa yang paling mungkin menipunya?",
+        "options": [
+          "Ia hanya mencari informasi yang mendukung keyakinannya",
+          "Rasa lancar saat membaca ia anggap sebagai tanda paham",
+          "Jeda antarsesi belajarnya terlalu panjang sehingga ia lupa",
+          "Ia menilai kemampuannya lebih rendah dari yang sebenarnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Ini ilusi kefasihan: teks yang sudah berulang kali dibaca terasa mudah, padahal isinya belum menempel. Mencari informasi yang mendukung keyakinan adalah bias konfirmasi, dan itu tidak terjadi pada kasus ini.",
+        "evidence_quote": "Merasa sudah paham materi hanya karena teksnya gampang dibaca",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu yakin belajar paling cocok sambil mendengar musik, lalu hanya membaca artikel yang setuju dengan itu. Apa dampak yang paling mungkin pada cara belajarmu?",
+        "options": [
+          "Kamu terlalu sering berganti strategi belajar",
+          "Kamu merasa kemampuanmu di bawah teman-temanmu",
+          "Kamu enggan mencoba strategi belajar yang berbeda",
+          "Kamu kesulitan menyusun jadwal belajar harian"
+        ],
+        "answer_index": 2,
+        "explanation": "Bias konfirmasi membuat keyakinan awal terasa terus terbukti, sehingga cara lain tampak tidak perlu dicoba. Merasa di bawah teman padahal mampu lebih dekat ke efek Dunning-Kruger.",
+        "evidence_quote": "Akibatnya, kamu jadi malas mencoba strategi belajar yang baru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah pelatihan, peserta yang baru belajar merasa hampir menguasai bidangnya, sementara peserta yang mahir merasa dirinya biasa saja dibandingkan yang lain. Apa artinya bagi penilaian diri mereka menurut efek Dunning-Kruger?",
+        "options": [
+          "Penilaian si pemula meleset, sedangkan si mahir akurat",
+          "Penilaian si mahir meleset, sedangkan si pemula akurat",
+          "Penilaian keduanya akurat menurut tingkat masing-masing",
+          "Penilaian keduanya sama-sama meleset"
+        ],
+        "answer_index": 3,
+        "explanation": "Efek ini bekerja ke dua arah: yang belum ahli menilai diri terlalu tinggi, yang jago menilai posisinya terlalu rendah. Kerendahan hati orang mahir mudah dikira penilaian yang akurat, padahal ia juga meleset.",
+        "evidence_quote": "sementara yang aslinya jago cenderung meremehkan posisinya dibandingkan orang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa tahu persis bahwa cara belajarnya tidak membuahkan hasil. Meski begitu, ia tetap enggan menggantinya dan terus menunda tugas. Hambatan mana yang paling tergambar?",
+        "options": [
+          "Efek Dunning-Kruger",
+          "Kurangnya kesadaran diri",
+          "Kesulitan mengatur diri",
+          "Ilusi kefasihan"
+        ],
+        "answer_index": 2,
+        "explanation": "Ia sudah sadar akan masalahnya, jadi yang macet adalah kemampuan mengarahkan tindakan. Kurangnya kesadaran diri akan tampak sebagai tidak tahu di mana letak kesalahannya.",
+        "evidence_quote": "Tidak mau mengganti cara belajar padahal hasilnya jelas-jelas kurang memuaskan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Target belajar mana yang paling memenuhi kriteria SMART untuk seorang siswa yang sedang mempelajari pecahan?",
+        "options": [
+          "Mengerjakan soal pecahan sebanyak mungkin sampai Jumat sore",
+          "Menguasai seluruh materi matematika sekolah dalam dua hari",
+          "Memahami pecahan dengan lebih baik supaya nilainya meningkat",
+          "Menuntaskan 20 soal pecahan paling lambat Jumat sore"
+        ],
+        "answer_index": 3,
+        "explanation": "Targetnya punya jumlah yang bisa dihitung, topik yang relevan, dan batas waktu yang wajar. \"Sebanyak mungkin\" memang punya tenggat, namun tidak ada ukuran yang menandai kapan target tercapai.",
+        "evidence_quote": "Buat tujuan yang Spesifik, Terukur, Bisa Dicapai, Relevan, dan Punya Batas Waktu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ujianmu dua minggu lagi dan kamu hanya punya waktu total tiga jam untuk satu materi. Pembagian mana yang paling mendukung ingatan jangka panjang?",
+        "options": [
+          "Tiga jam sekaligus hari ini supaya seluruh materi langsung tuntas",
+          "Satu jam hari ini, satu jam tiga hari lagi, satu jam minggu depan",
+          "Satu setengah jam pagi dan satu setengah jam malam di hari terakhir",
+          "Tiga jam sekaligus pada malam terakhir sebelum ujian dimulai"
+        ],
+        "answer_index": 1,
+        "explanation": "Total waktunya sama, tetapi peninjauan bertahap di hari-hari berbeda lebih baik untuk retensi. Membagi dua sesi pada hari terakhir terlihat seperti jeda, padahal semuanya masih menumpuk di satu hari.",
+        "evidence_quote": "Retensi ingatan jangka panjang bakal lebih bagus kalau kamu meninjau ulang materi secara bertahap",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebelum tiga kuis, kamu menebak nilaimu 90, 85, dan 88. Hasilnya 70, 66, dan 69. Apa yang paling tepat kamu pelajari dari perbandingan ini?",
+        "options": [
+          "Keyakinanmu sudah selaras karena selisihnya hampir sama",
+          "Keyakinanmu masih kurang dan perlu dinaikkan lagi",
+          "Keyakinanmu melebihi kemampuan dan perlu disesuaikan",
+          "Tebakanmu kurang berguna karena semuanya meleset"
+        ],
+        "answer_index": 2,
+        "explanation": "Setiap tebakan sekitar 20 poin di atas hasil, tanda percaya diri yang berlebihan. Selisih yang konsisten mudah dikira akurat, padahal kalibrasi berarti tebakan mendekati hasil sebenarnya.",
+        "evidence_quote": "Cara ini membantu agar tingkat kepercayaan diri kita lebih selaras dengan kemampuan aslinya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang mahasiswa menganggap disiplin sama dengan memaksa diri mengerjakan hal yang tidak disukai. Pemahaman apa yang perlu ia tambahkan?",
+        "options": [
+          "Disiplin terutama soal mendahulukan yang terpenting saat ini",
+          "Disiplin terutama soal menuruti jadwal yang dibuat orang lain",
+          "Disiplin terutama soal menghapus jam istirahat dari jadwal",
+          "Disiplin terutama soal belajar lebih lama daripada orang lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Memaksa diri hanya satu sisi dari disiplin, sedangkan intinya ada pada memilih prioritas. Istirahat pun tetap punya tempat, karena batasan diri mencakup kapan mulai, kapan serius, dan kapan rehat.",
+        "evidence_quote": "Disiplin di sini lebih dekat ke memilih hal yang paling prioritas saat ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa bingung apa yang perlu direfleksikan dan tidak sadar kesalahannya berulang. Isi jurnal belajar mana yang paling membantunya?",
+        "options": [
+          "Target nilaiku dan daftar tugas pekan depan",
+          "Rangkuman isi bab dan istilah-istilah barunya",
+          "Jumlah halaman yang kubaca dan lama belajarku",
+          "Bagian yang tadi sulit dan caraku mengatasinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Mencatat kesulitan dan cara mengatasinya membuat pola belajar sendiri terlihat dari waktu ke waktu. Jumlah halaman dan jam belajar mudah dicatat, tetapi tidak menunjukkan di mana ia tersandung.",
+        "evidence_quote": "bagian mana yang susah, dan bagaimana kamu mengatasinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu terus menunda laporan. Setelah kamu perhatikan, sebabnya laporan itu terasa membebani dan kamu bingung harus mulai dari mana. Langkah mana yang paling langsung mengatasi penyebab itu?",
+        "options": [
+          "Memecahnya menjadi beberapa langkah kecil yang jelas",
+          "Mencatat perasaanmu setiap kali laporan itu tertunda",
+          "Menebak berapa lama laporan itu akan selesai",
+          "Menonaktifkan notifikasi supaya tidak mudah terganggu"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalau penyebabnya beban yang terasa besar dan titik mulai yang kabur, langkah kecil menjawab keduanya. Menebak waktu dan mengurangi gangguan juga berguna, namun belum menjawab harus mulai dari mana.",
+        "evidence_quote": "Amir memutuskan memecah tugas menyusun esai menjadi langkah-langkah yang lebih kecil",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_metakognisi-dan-pembelajaran-regulasi-diri-menuju-pembelajar-mandiri.html": [
+      {
+        "question": "Temanmu berkata bahwa pembelajaran regulasi diri cukup berupa jadwal belajar yang rapi. Apa yang belum tercakup dalam ucapannya?",
+        "options": [
+          "Perilaku belajar perlu dibuat sama di setiap tempat",
+          "Cara berpikir dan motivasi juga dipantau dan diatur",
+          "Jadwal belajar perlu dibuat lebih padat dan ketat",
+          "Target belajar perlu ditetapkan oleh guru atau tutor"
+        ],
+        "answer_index": 1,
+        "explanation": "Regulasi diri mencakup pikiran, motivasi, dan perilaku, lalu menyesuaikannya dengan lingkungan. Jadwal hanya menyentuh sisi perilaku. Targetnya pun ditetapkan oleh pelajar itu sendiri.",
+        "evidence_quote": "Mereka kemudian memantau serta mengatur cara berpikir, tingkat motivasi, dan perilaku",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pelajar punya target dan ruang belajar yang rapi, tetapi ia tidak bisa menjelaskan apa yang terjadi di kepalanya ketika ia bingung. Mengapa regulasi dirinya tetap goyah?",
+        "options": [
+          "Target yang ia buat sendiri membatasi pilihannya",
+          "Instruksi yang ia terima dari luar masih kurang",
+          "Metakognisi sebagai fondasinya belum terbentuk",
+          "Motivasi belajarnya belum dipancing dengan hadiah"
+        ],
+        "answer_index": 2,
+        "explanation": "Metakognisi menjadi fondasi regulasi diri: menyadari proses kognitif membuka jalan untuk mengaturnya. Menambah instruksi dari luar tidak mengisi kekosongan itu, karena yang kurang adalah kesadaran dari dalam.",
+        "evidence_quote": "Seseorang akan kesulitan mengatur cara belajarnya jika tidak menyadari proses kognitif yang sedang berjalan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum membuka bab sejarah, kamu ingat bahwa garis waktu dulu membantumu, lalu kamu memutuskan akan membuatnya nanti malam. Kamu sedang berada di fase apa?",
+        "options": [
+          "Perencanaan, karena pengalaman lama dipakai untuk memilih cara",
+          "Pelaksanaan, karena strategi yang dipilih sudah mulai dijalankan",
+          "Pemantauan, karena pemahaman terhadap bab itu sedang diperiksa",
+          "Evaluasi diri, karena hasil sesi yang baru selesai sedang dinilai"
+        ],
+        "answer_index": 0,
+        "explanation": "Belum ada yang dikerjakan, dan pengalaman sebelumnya memang ikut memengaruhi fase perencanaan. Menengok masa lalu mirip evaluasi, tetapi di sini tujuannya memilih strategi untuk sesi yang akan datang.",
+        "evidence_quote": "Pengalaman sebelumnya berpengaruh di sini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tengah sesi belajar, kamu sadar baru bisa mengulang kalimat buku tanpa mengerti maksudnya. Tindakan mana yang sesuai dengan fase pelaksanaan dan pemantauan?",
+        "options": [
+          "Menambah jumlah kalimat yang dihafal",
+          "Mencatatnya untuk rencana pekan depan, lalu lanjut menghafal",
+          "Menuntaskan sesi dengan cara semula, lalu menilainya di akhir",
+          "Menyesuaikan strategi belajar pada saat itu juga"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemantauan berjalan bersamaan dengan pelaksanaan, jadi cara yang tidak membuahkan hasil bisa langsung diubah. Menyimpan temuan itu sampai akhir sesi terasa tertib, tetapi waktu belajarmu terbuang.",
+        "evidence_quote": "kamu langsung menyesuaikan strategi agar tidak membuang waktu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Catatan mana yang paling mencerminkan fase evaluasi diri setelah sebuah sesi belajar?",
+        "options": [
+          "\"Nanti malam aku akan memakai flashcard\"",
+          "\"Hari ini aku belajar dua jam dan membaca tiga puluh halaman\"",
+          "\"Cara ini gagal karena aku cemas dan terburu-buru\"",
+          "\"Aku belum paham bagian ini, coba kucari video lain dulu\""
+        ],
+        "answer_index": 2,
+        "explanation": "Evaluasi diri mencari sebab sebuah metode berhasil atau gagal, termasuk emosi yang muncul. Mencatat lama belajar dan jumlah halaman hanya melaporkan kegiatan tanpa menilai mengapa hasilnya begitu.",
+        "evidence_quote": "Kamu mengevaluasi apa yang menyebabkan sebuah metode berhasil atau gagal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa ketiga fase regulasi diri digambarkan sebagai siklus yang terus berputar?",
+        "options": [
+          "Setiap fase diulang sampai nilainya sempurna",
+          "Hasil evaluasi menjadi bekal rencana berikutnya",
+          "Ketiga fase dikerjakan pada waktu yang sama",
+          "Rencana pertama dipakai lagi tanpa perubahan"
+        ],
+        "answer_index": 1,
+        "explanation": "Hasil evaluasi di akhir sesi dipakai untuk merencanakan sesi selanjutnya, sehingga ketiga fase tersambung lagi dari awal. Kalau rencana lama dipakai persis sama, hasil evaluasi itu tidak terpakai.",
+        "evidence_quote": "Hasil pemikiran ini nantinya dipakai sebagai bekal utama untuk merencanakan fase berikutnya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang siswa paling cepat menangkap materi rumit di pagi hari, tetapi ia biasa mempelajarinya malam hari di kafe yang ramai. Perubahan mana yang paling sesuai dengan regulasi lingkungan?",
+        "options": [
+          "Mempelajari materi rumit di pagi hari di tempat yang tenang",
+          "Mempelajari materi rumit di pagi hari di kafe yang ramai",
+          "Mempelajari materi rumit di malam hari di kafe sampai terbiasa",
+          "Mempelajari materi rumit di malam hari di tempat yang tenang"
+        ],
+        "answer_index": 0,
+        "explanation": "Dua hal diperbaiki sekaligus: waktu disesuaikan dengan jam produktifnya dan tempat dipilih yang mendukung fokus. Pindah ke tempat tenang di malam hari baru memperbaiki satu hal, karena ia lebih cepat menangkap materi rumit di pagi hari.",
+        "evidence_quote": "Menyesuaikan jadwal dengan jam produktif tubuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat belajar, konsentrasimu terus buyar dan suasana hatimu terasa tidak enak. Langkah pertama mana yang paling membantu?",
+        "options": [
+          "Menahan perasaan itu sampai babnya selesai",
+          "Mengenali dulu emosi apa yang sedang dominan",
+          "Mempercepat membaca supaya sesi lekas usai",
+          "Menaikkan target supaya pikiranmu teralihkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Emosi yang disadari bisa dicarikan cara meredakannya, misalnya mengatur napas atau rehat sejenak. Menahannya sampai selesai terlihat tekun, padahal perasaan yang terabaikan biasanya makin merusak konsentrasi.",
+        "evidence_quote": "Perasaan yang terabaikan biasanya malah merusak tingkat konsentrasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa yang membuat dorongan belajar pada pembelajar mandiri cenderung muncul dengan sendirinya?",
+        "options": [
+          "Mereka memilih materi yang sudah mereka kuasai sebelumnya",
+          "Mereka jarang menemui kebuntuan saat mempelajari materi",
+          "Mereka merasa memegang kemudi atas proses belajarnya",
+          "Mereka menerima petunjuk yang lengkap dari pengajarnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Kendali atas proses sendiri menjadi sumber dorongan itu. Pembelajar mandiri tetap bisa menemui kebuntuan, dan yang membedakan mereka adalah cepatnya mencari metode lain.",
+        "evidence_quote": "Dorongan untuk terus belajar muncul secara alami lantaran mereka memegang kendali atas prosesnya sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menjelang ujian, jantungmu berdetak kencang karena cemas. Bagaimana sebaiknya detak itu kamu maknai?",
+        "options": [
+          "Tubuhku memberi tanda bahwa persiapanku belum cukup",
+          "Tubuhku memastikan bahwa semua materinya sudah kukuasai",
+          "Tubuhku harus tenang dulu sebelum aku boleh mulai",
+          "Tubuhku sedang memompa energi untuk mengerjakan soal"
+        ],
+        "answer_index": 3,
+        "explanation": "Detak yang kencang diberi makna baru sebagai energi yang siap dipakai. Menunggu tubuh benar-benar tenang tetap memperlakukan detak itu sebagai gangguan, jadi sudut pandangnya belum berubah.",
+        "evidence_quote": "tubuhmu sedang memompa energi agar lebih siap menghadapi soal",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/11_studi-kasus-dan-aplikasi-nyata-metakognisi-dalam-aksi.html": [
+      {
+        "question": "Seorang mahasiswa rajin membaca buku statistika sampai larut malam, tetapi nilainya terus di bawah rata-rata. Dugaan mana yang paling mencerminkan cara berpikir metakognitif?",
+        "options": [
+          "Bukuku belum cukup sering kubaca dari awal",
+          "Jam belajarku masih kurang dan perlu kutambah",
+          "Metode belajarku mungkin keliru dan perlu kuubah",
+          "Statistika memang tidak cocok untuk orang sepertiku"
+        ],
+        "answer_index": 2,
+        "explanation": "Usaha yang besar dengan hasil yang mandek adalah tanda untuk memeriksa cara belajarnya. Menambah jam atau mengulang bacaan hanya memperbanyak cara yang sudah terbukti kurang berhasil.",
+        "evidence_quote": "Ardi akhirnya sadar bahwa ada yang salah dengan metode belajarnya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Rencana belajarmu berbunyi: \"Selasa mempelajari peluang, Rabu mengerjakan lima soal.\" Tambahan mana yang membuat perencanaannya lebih matang secara metakognitif?",
+        "options": [
+          "Uraian kesalahan yang dibuat, misalnya pada soal hari Rabu",
+          "Cara belajar yang cocok, misalnya video atau mind map",
+          "Daftar topik berikutnya, misalnya untuk hari Kamis dan Jumat",
+          "Jam belajar yang lebih panjang, misalnya sampai larut malam"
+        ],
+        "answer_index": 1,
+        "explanation": "Rencana tadi baru memuat apa yang dipelajari, sedangkan perencanaan metakognitif juga memikirkan bagaimana mempelajarinya. Membedah kesalahan memang penting, namun itu bagian evaluasi setelah soal dikerjakan.",
+        "evidence_quote": "Ia juga memikirkan *bagaimana* cara belajarnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mencocokkan jawaban latihan dan menemukan empat soal yang salah. Tindakan mana yang paling berguna untuk menyesuaikan strategi belajarmu minggu depan?",
+        "options": [
+          "Menelusuri di mana logikamu keliru pada tiap soal",
+          "Mencatat nilai akhirnya lalu beralih ke materi baru",
+          "Mengerjakan soal lain yang jenisnya sudah kamu kuasai",
+          "Menghafal kunci jawaban dari keempat soal tersebut"
+        ],
+        "answer_index": 0,
+        "explanation": "Mengetahui mengapa logika meleset memberi petunjuk tentang apa yang perlu diubah. Menghafal kunci membuat soal yang sama terjawab, tetapi kekeliruan berpikirnya tetap terbawa ke materi berikutnya.",
+        "evidence_quote": "ia mencari tahu *kenapa* logikanya bisa keliru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sejak awal kamu condong membeli laptop merek tertentu. Langkah mana yang paling ampuh menahan bias konfirmasi sebelum memutuskan?",
+        "options": [
+          "Membandingkan harga merek itu di beberapa toko",
+          "Menanyai teman yang sama-sama menyukainya",
+          "Mencari data yang bisa mematahkan pilihanmu",
+          "Membaca lebih banyak pujian untuk merek itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Bias ini menarikmu ke data yang membenarkan firasat awal, jadi penawarnya adalah sengaja mencari data yang berlawanan. Bertanya kepada sesama penggemar terasa seperti riset, padahal jawabannya cenderung searah.",
+        "evidence_quote": "Ia secara sengaja mencari data pembanding yang berpotensi mematahkan asumsinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sambil mengumpulkan data, seorang manajer bertanya kepada dirinya, \"Apakah aku condong ke pilihan yang aman cuma karena malas mengurus risikonya?\" Apa fungsi pertanyaan itu?",
+        "options": [
+          "Memeriksa apakah motif pribadi ikut menyetir pilihannya",
+          "Membandingkan hasil keputusan dengan perkiraan awalnya",
+          "Menghitung kerugian yang timbul dari pilihan yang berisiko",
+          "Meyakinkan dirinya bahwa pilihan yang berisiko lebih baik"
+        ],
+        "answer_index": 0,
+        "explanation": "Pertanyaan itu mengarah ke cara ia berpikir selama keputusan masih digodok, sehingga termasuk pemantauan. Membandingkan hasil dengan perkiraan baru bisa dilakukan setelah keputusan dijalankan.",
+        "evidence_quote": "Apakah aku lebih condong ke produk B cuma karena aku malas mengelola risiko produk A?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Produk baru sebuah tim meleset dari perkiraan penjualan. Sesi evaluasi seperti apa yang paling berguna bagi keputusan serupa nanti?",
+        "options": [
+          "Membandingkan penjualan dengan perkiraan lalu menyimpan angkanya",
+          "Membedah akar penyebabnya lalu mencatatnya sebagai panduan",
+          "Menunggu produk berikutnya lalu melihat apakah hal itu terulang",
+          "Menentukan siapa yang lalai lalu memindahkannya ke tim lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Akar penyebab yang dicatat bisa dipakai lagi saat tim menghadapi dilema serupa. Mencari siapa yang lalai terasa tegas, tetapi perhatian bergeser ke orang dan penyebabnya bisa luput.",
+        "evidence_quote": "ia menggelar sesi evaluasi khusus untuk membedah akar penyebabnya, tanpa menyalahkan individu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang gitaris mahir mulai belajar ukulele. Ia ingin meniru programmer berpengalaman yang belajar bahasa pemrograman baru secara efisien. Fokus mana yang paling sesuai?",
+        "options": [
+          "Seluruh dasar musik dari awal dengan porsi yang sama",
+          "Hal-hal pada ukulele yang sudah ia kuasai lewat gitar",
+          "Hafalan semua nama kunci sebelum mencoba memainkannya",
+          "Hal-hal pada ukulele yang berbeda dari gitar"
+        ],
+        "answer_index": 3,
+        "explanation": "Dasar yang sudah dimiliki membuat perhatian bisa dipusatkan ke bagian yang berbeda, seperti programmer yang mencari apa yang membedakan bahasa baru dari bahasa lamanya. Memilih bagian yang sudah dikuasai membuat bagian yang baru kurang tersentuh.",
+        "evidence_quote": "ia memusatkan perhatiannya pada apa yang membedakan Rust dari bahasa yang selama ini ia pakai",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Evaluasi mingguanmu menunjukkan enam jam menonton tutorial memasak dan hanya satu jam memasak, sementara kemampuanmu jalan di tempat. Penyesuaian mana yang paling masuk akal?",
+        "options": [
+          "Memindahkan jam menonton ke pagi hari saat kamu lebih fokus",
+          "Mengurangi tontonan dan memperbanyak praktik langsung",
+          "Mempertahankan porsinya dan menaikkan target bulanan",
+          "Menambah tontonan sampai seluruh teorinya terasa lengkap"
+        ],
+        "answer_index": 1,
+        "explanation": "Evaluasi rutin berguna karena memperlihatkan komposisi waktu yang timpang, lalu komposisi itu diubah. Menaikkan target tanpa mengubah porsinya membiarkan penyebabnya tetap sama.",
+        "evidence_quote": "mengurangi jam membaca serta menonton tutorial dan lebih banyak melakukan *hands-on coding*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Anggota sebuah tim terampil secara teknis, tetapi mereka sering membantah usulan yang maksudnya belum mereka tangkap. Aturan rapat mana yang paling langsung mengatasi masalah itu?",
+        "options": [
+          "Pilih dulu ide lewat suara terbanyak, baru membahas isinya",
+          "Tuliskan dulu semua keberatanmu, baru temanmu berbicara",
+          "Rangkum dulu ide temanmu dengan tepat, baru boleh menolaknya",
+          "Ikuti dulu pelatihan teknis, baru boleh mengajukan ide"
+        ],
+        "answer_index": 2,
+        "explanation": "Kewajiban merangkum memaksa orang mendengarkan sampai pesannya tertangkap. Pelatihan teknis tidak menyentuh masalahnya, karena kendalanya ada pada cara mereka berkomunikasi.",
+        "evidence_quote": "ia wajib merangkum ulang ide temannya itu sampai si pemilik ide merasa pesannya sudah ditangkap dengan benar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ketika rapat memanas, ketua meminta semua orang berhenti sejenak dan bertanya, \"Apakah usulan yang tadi disampaikan sudah kita dengarkan sampai selesai?\" Tahap metakognisi mana yang sedang ia jalankan?",
+        "options": [
+          "Evaluasi, karena kerja sama tim ditinjau setelah proyek usai",
+          "Perencanaan, karena poin tiap orang disiapkan sebelum rapat",
+          "Perencanaan, karena aturan bicara disepakati untuk rapat nanti",
+          "Pemantauan, karena cara berdiskusi diamati selagi berlangsung"
+        ],
+        "answer_index": 3,
+        "explanation": "Jeda itu terjadi di tengah diskusi dan mengajak tim mengamati prosesnya sendiri. Evaluasi juga menengok cara bekerja sama, tetapi dilakukan setelah pekerjaannya selesai.",
+        "evidence_quote": "Ia mengajak timnya mengamati suasana sejenak.",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

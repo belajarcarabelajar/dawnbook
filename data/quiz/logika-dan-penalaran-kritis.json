@@ -1,0 +1,1457 @@
+{
+  "book": "logika-dan-penalaran-kritis",
+  "chapters": {
+    "content/01_dasar-dasar-berpikir-kritis.html": [
+      {
+        "question": "Seorang pengguna forum rajin mencari kesalahan di tulisan orang lain. Saat ditanya dasar pendapatnya, ia hanya menjawab, “Dari dulu aku yakin begitu.” Unsur berpikir kritis apa yang masih kurang padanya?",
+        "options": [
+          "Menyampaikan kritiknya dengan bahasa yang lebih santun",
+          "Menilai mutu pemikirannya sendiri berdasarkan bukti",
+          "Menghafal lebih banyak informasi sebelum ikut berdebat",
+          "Memperluas kritiknya ke lebih banyak topik dan penulis"
+        ],
+        "answer_index": 1,
+        "explanation": "Berpikir kritis berarti memikirkan cara kita berpikir, supaya hasilnya lebih jernih dan berlandaskan bukti. Mengkritik lebih banyak atau lebih sopan tetap mengarah ke luar, padahal yang belum disentuh adalah pikirannya sendiri.",
+        "evidence_quote": "Tujuannya adalah memperbaiki kualitas pemikiran agar lebih jernih, akurat, dan berlandaskan bukti.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karena takut tertipu, seseorang menolak setiap informasi dari internet tanpa melihat isinya. Jika pikirannya diumpamakan penambang emas, apa akibat kebiasaan ini?",
+        "options": [
+          "Butiran emas ikut terbuang bersama lumpurnya",
+          "Lumpur menumpuk di gudang bersama emasnya",
+          "Ayakannya memisahkan emas dengan lebih teliti",
+          "Emas tersimpan rapi setelah lumpurnya disaring"
+        ],
+        "answer_index": 0,
+        "explanation": "Ayakan dipakai untuk memilah: ada yang disimpan, ada yang dibuang. Menolak semuanya sama-sama melewatkan penyaringan seperti menerima semuanya, sehingga informasi berharga pun hilang.",
+        "evidence_quote": "Ada informasi yang kamu simpan dan ada yang kamu buang, dan semuanya lewat penyaringan ketat lebih dulu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dulu seorang pelajar harus ke perpustakaan kota demi satu artikel kesehatan. Kini ratusan artikel yang saling bertentangan muncul di ponselnya dalam semenit. Ke mana tantangan utamanya bergeser?",
+        "options": [
+          "Menemukan tempat yang menyediakan artikel kesehatan",
+          "Membaca seluruh artikel itu sampai tuntas satu per satu",
+          "Mengumpulkan artikel sebanyak mungkin sebelum memutuskan",
+          "Memilah mana yang layak dipercaya dari limpahan artikel"
+        ],
+        "answer_index": 3,
+        "explanation": "Masalah zaman dulu adalah akses, sedangkan masalah sekarang adalah kelebihan informasi. Menambah jumlah artikel hanya memperbesar tumpukan yang harus disaring.",
+        "evidence_quote": "Sekarang, tantangannya justru **kelebihan** informasi",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah tim yakin aplikasinya mudah dipakai. Uji coba yang rapi lalu menunjukkan kebanyakan pengguna tersesat di menu utama. Tanggapan mana yang mencerminkan kerendahan hati intelektual?",
+        "options": [
+          "Mengakui dugaan awal keliru dan mengubah menunya",
+          "Menganggap peserta uji kurang teliti dan mencari peserta lain",
+          "Menghargai hasil uji, lalu tetap memakai menu semula",
+          "Meminta maaf kepada pengguna tanpa meninjau menunya"
+        ],
+        "answer_index": 0,
+        "explanation": "Kerendahan hati intelektual tampak saat seseorang mau mengubah pendapat ketika bukti baru lebih kuat. Sekadar menghargai atau meminta maaf terdengar rendah hati, tetapi pendapat lamanya tetap tidak tersentuh.",
+        "evidence_quote": "Mereka tidak ragu mengubah pendapat ketika menemukan bukti baru yang lebih valid.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua teman berbeda pandangan soal seragam sekolah. Setelah menyimak alasan temannya dengan tenang sampai paham, salah satu dari mereka tetap pada pendapatnya. Apakah ia gagal berpikiran terbuka?",
+        "options": [
+          "Tidak, karena pendapat pribadi tidak perlu diuji oleh orang lain",
+          "Ya, karena menyimak alasan temannya seharusnya mengubah sikapnya",
+          "Ya, karena orang yang terbuka akan mengambil jalan tengah",
+          "Tidak, karena memahami pandangan lain tidak menuntut persetujuan"
+        ],
+        "answer_index": 3,
+        "explanation": "Keterbukaan pikiran diukur dari kesediaan mendengarkan argumen yang berseberangan tanpa langsung tersinggung. Hasil akhirnya boleh tetap berbeda, karena memahami pandangan seseorang tidak sama dengan menyetujuinya.",
+        "evidence_quote": "Memahami perspektif orang lain tidak berarti kamu harus menyetujuinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pintu sebuah toko tertutup tiga hari, lalu beredar kabar bahwa toko itu bangkrut. Sikap mana yang menunjukkan skeptisisme sehat?",
+        "options": [
+          "Menerima kabar itu karena toko yang bangkrut pasti tutup",
+          "Mulai percaya setelah banyak warga mengatakan hal yang sama",
+          "Mencari tahu alasan toko itu tutup sebelum menyimpulkan",
+          "Menolak kabar itu karena asalnya dari obrolan warga"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang yang skeptis menunda penilaian sampai buktinya memadai, jadi ia masih bisa percaya nanti. Langsung menolak kabar sama tergesanya dengan langsung menerima, dan ramainya obrolan belum menjadi bukti.",
+        "evidence_quote": "Ia menunda penilaian sampai ada bukti memadai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ketua kelas berkata, “Seluruh siswa tidak suka jadwal baru.” Pertanyaan mana yang paling tepat untuk menguji ketelitian ucapannya?",
+        "options": [
+          "Kapan keluhan seluruh siswa itu akan disampaikan ke guru?",
+          "Mengapa jadwal baru itu tidak disukai oleh seluruh siswa?",
+          "Siapa yang mengusulkan jadwal baru itu kepada sekolah?",
+          "Berapa banyak siswa yang tidak suka dari seluruh kelas?"
+        ],
+        "answer_index": 3,
+        "explanation": "Kata “seluruh” adalah generalisasi, jadi yang perlu dicek lebih dulu adalah siapa dan berapa bagian yang keberatan. Bertanya “mengapa” terasa kritis, padahal pertanyaan itu sudah menerima klaimnya begitu saja.",
+        "evidence_quote": "Berapa persentase dari total kelompok tersebut?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah survei menemukan bahwa siswa yang rajin mendengarkan musik klasik punya nilai lebih tinggi. Pertanyaan mana yang memeriksa kemungkinan adanya variabel lain?",
+        "options": [
+          "Siapa yang mendanai dan menerbitkan survei tersebut?",
+          "Apakah siswa itu juga belajar lebih lama setiap hari?",
+          "Seberapa besar selisih nilainya dengan siswa lain?",
+          "Nilai pelajaran apa yang dipakai sebagai ukurannya?"
+        ],
+        "answer_index": 1,
+        "explanation": "Variabel lain adalah hal ketiga yang mungkin menjelaskan hasil, misalnya kebiasaan belajar yang lebih intens. Pertanyaan soal pendana memeriksa sumber, sedangkan soal ukuran dan selisih nilai menguji klaimnya.",
+        "evidence_quote": "Mungkinkah responden yang meminum kopi lima kali sehari memang memiliki kebiasaan belajar yang lebih intens?",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Unggahan viral mengutip riset bahwa sebuah minuman melipatgandakan daya ingat. Ternyata riset itu didanai oleh produsen minumannya. Bagaimana fakta ini sebaiknya memengaruhi penilaianmu?",
+        "options": [
+          "Klaimnya perlu dikonfirmasi lagi dari sumber yang independen",
+          "Klaimnya tidak terpengaruh karena risetnya sudah terbit",
+          "Klaimnya makin kuat karena produsen paling mengenal produknya",
+          "Klaimnya pasti palsu karena produsen hanya mencari untung"
+        ],
+        "answer_index": 0,
+        "explanation": "Pendana yang berkepentingan adalah alasan untuk memeriksa lebih jauh, dan belum cukup untuk memvonis klaimnya palsu. Penilaian ditunda sampai ada konfirmasi dari jurnal yang kredibel.",
+        "evidence_quote": "Apakah lembaga ilmiah independen atau industri produsen kopi?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sejak kecil seseorang percaya bahwa orang kidal pasti lebih cerdas karena seluruh keluarganya berkata begitu. Langkah mana yang paling membangun kemandirian berpikirnya?",
+        "options": [
+          "Mencari contoh orang kidal yang cerdas di sekitarnya",
+          "Mengambil pendapat yang berlawanan dengan keluarganya",
+          "Mencocokkan keyakinan itu dengan bukti yang sahih",
+          "Memegang keyakinan itu sebagai pendapat pribadinya"
+        ],
+        "answer_index": 2,
+        "explanation": "Banyak keyakinan terbentuk dari opini lingkungan tanpa pernah dievaluasi sendiri. Sekadar melawan pendapat keluarga pun masih digerakkan oleh pendapat orang lain, sedangkan pengujian dengan bukti memberi dasar yang mandiri.",
+        "evidence_quote": "Menguji kembali keyakinan-keyakinan tersebut dengan bukti yang sahih merupakan langkah awal yang sehat untuk membangun kemandirian berpikir.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_logika-deduktif-vs-induktif-memahami-kepastian-dan-probabilitas.html": [
+      {
+        "question": "Sebuah kotak berisi tepat 24 telur. Sebanyak 23 telur sudah diambil dan tidak ada yang ditambahkan, jadi tersisa satu telur. Mengapa kesimpulan ini pasti, asalkan keterangannya benar?",
+        "options": [
+          "Isinya didukung oleh banyak pengamatan serupa",
+          "Isinya sudah terkandung dalam premis-premisnya",
+          "Isinya lebih luas daripada premis-premisnya",
+          "Isinya belum pernah terbantah sampai sekarang"
+        ],
+        "answer_index": 1,
+        "explanation": "Ini deduksi: strukturnya menjamin kesimpulan karena kesimpulan itu hanya mengungkap apa yang sudah tersirat. Dukungan banyak pengamatan adalah ciri induksi, dan hasilnya paling jauh berupa peluang besar.",
+        "evidence_quote": "Kesimpulan sudah terkandung dalam premis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "“Semua ikan bisa terbang. Lele adalah ikan. Jadi, lele bisa terbang.” Penilaian mana yang tepat untuk argumen ini?",
+        "options": [
+          "Sound, tetapi tidak valid",
+          "Valid dan juga sound",
+          "Tidak valid dan tidak sound",
+          "Valid, tetapi tidak sound"
+        ],
+        "answer_index": 3,
+        "explanation": "Struktur silogismenya benar, sehingga argumen ini valid. Premis pertamanya salah secara faktual, padahal soundness menuntut struktur yang benar sekaligus premis yang benar.",
+        "evidence_quote": "sebuah argumen bisa **Valid** secara struktur tetapi **Salah** secara isi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "“Semua kucing butuh makan. Semua anjing butuh makan. Jadi, semua anjing adalah kucing.” Kedua premisnya benar. Mengapa argumen ini tetap tidak sound?",
+        "options": [
+          "Premisnya terlalu umum untuk dipakai dalam sebuah silogisme",
+          "Strukturnya tidak menghubungkan premis ke kesimpulan secara sah",
+          "Premisnya hanya dua, padahal soundness menuntut lebih dari itu",
+          "Kesimpulannya hanya bersifat peluang karena sampelnya kecil"
+        ],
+        "answer_index": 1,
+        "explanation": "Soundness butuh dua hal: struktur yang benar dan premis yang benar. Premisnya sudah benar, tetapi sama-sama butuh makan tidak membuat anjing menjadi kucing, jadi strukturnya yang cacat.",
+        "evidence_quote": "terwujud jika strukturnya benar **dan** semua premis penyusunnya terbukti secara faktual benar.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pelancong bertemu dua pelayan toko yang ketus, lalu menyimpulkan bahwa seluruh warga kota itu kasar. Bagaimana penalarannya paling tepat dinilai?",
+        "options": [
+          "Deduksi yang tidak valid",
+          "Induksi yang kuat",
+          "Deduksi yang valid",
+          "Induksi yang lemah"
+        ],
+        "answer_index": 3,
+        "explanation": "Ia bergerak dari pengamatan khusus ke kesimpulan umum, jadi ini induksi dan ukurannya kuat atau lemah. Dua orang terlalu sedikit untuk mewakili satu kota, sehingga generalisasinya terburu-buru.",
+        "evidence_quote": "Menghakimi seluruh kelompok berdasarkan perilaku sebagian anggotanya adalah contoh nyata dari induksi yang lemah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "“Kebun kakakku dan kebunku sama tanahnya, sama ketinggiannya, dan sama curah hujannya. Cabai tumbuh subur di kebunnya, jadi mungkin subur juga di kebunku.” Penalaran jenis apa ini?",
+        "options": [
+          "Analogi",
+          "Generalisasi",
+          "Hubungan kausalitas",
+          "Silogisme"
+        ],
+        "answer_index": 0,
+        "explanation": "Dua kebun dibandingkan, lalu kemiripan di beberapa aspek dipakai untuk menduga kemiripan di aspek lain. Generalisasi akan menarik kesimpulan tentang seluruh kebun dari beberapa contoh.",
+        "evidence_quote": "Jika keduanya memiliki kemiripan dalam beberapa aspek, kita mengasumsikan mereka juga mirip dalam aspek lainnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko memperkirakan penjualan bulan depan dari pola penjualan tiga tahun terakhir. Apa yang membuat perkiraan ini tergolong induktif?",
+        "options": [
+          "Kesimpulannya melampaui keterangan yang ada dalam data",
+          "Kesimpulannya diturunkan dari aturan umum yang diterima",
+          "Kesimpulannya hanya mengulang isi data dengan kata lain",
+          "Kesimpulannya dinilai dari valid atau tidaknya struktur"
+        ],
+        "answer_index": 0,
+        "explanation": "Data hanya memuat masa lalu, sedangkan perkiraan bicara tentang bulan yang belum terjadi. Karena melompat ke luar data, hasilnya berupa peluang yang bisa kuat atau lemah.",
+        "evidence_quote": "Kesimpulan melampaui informasi dalam premis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang teknisi mencatat mesin cetak macet setiap kali kertas tebal dipakai, lalu menduga rol penariknya aus. Langkah berikutnya yang mana sudah masuk tahap deduktif?",
+        "options": [
+          "Memperluas dugaan itu ke mesin cetak lain di kantor yang sama",
+          "Menyusun aturan umum tentang rol aus, lalu memeriksa rol mesin itu",
+          "Menambah catatan kejadian macet supaya polanya makin jelas terlihat",
+          "Membandingkan mesin itu dengan mesin lain yang bergejala mirip"
+        ],
+        "answer_index": 1,
+        "explanation": "Tahap deduktif bergerak dari aturan umum ke kasus khusus: jika rol aus maka mesin macet, lalu rol mesin ini dicek. Menambah catatan masih mencari pola, yang merupakan kerja induktif.",
+        "evidence_quote": "Setelah menemukan pola tersebut, kamu menyusun premis deduktif untuk memvalidasi masalah:",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Premis mayor: hanya peserta yang lulus tes yang boleh menyelam. Konklusi: peserta ini tidak boleh menyelam. Premis minor mana yang melengkapi silogisme itu?",
+        "options": [
+          "Peserta ini belum pernah menyelam",
+          "Tes menyelam sulit bagi pemula",
+          "Peserta ini tidak lulus tes",
+          "Semua peserta wajib ikut tes"
+        ],
+        "answer_index": 2,
+        "explanation": "Premis minor memuat fakta khusus yang terhubung langsung dengan aturan umumnya, yaitu soal lulus tes. Pengalaman menyelam terdengar masuk akal, tetapi aturan itu tidak menyebutnya.",
+        "evidence_quote": "berisi kasus atau fakta spesifik yang berhubungan langsung dengan premis mayor.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Selama 30 tahun pengamatan, sebuah sungai belum pernah meluap. Warga menyimpulkan sungai itu mustahil meluap. Apa yang luput dari penalaran mereka?",
+        "options": [
+          "Sungai itu tentu sudah pernah meluap sebelum diamati",
+          "Pengalaman masa lalu tidak berguna untuk prediksi",
+          "Satu kejadian baru dapat menggugurkan generalisasi itu",
+          "Pengamatan tambahan akan menjadikannya kepastian mutlak"
+        ],
+        "answer_index": 2,
+        "explanation": "Induksi tidak memberi kepastian mutlak, seperti generalisasi “semua angsa putih” yang runtuh oleh satu angsa hitam. Menambah pengamatan bisa memperkuat dugaan, tetapi kata “mustahil” tetap terlalu jauh.",
+        "evidence_quote": "sampai suatu hari seekor angsa hitam muncul dan membatalkan seluruh generalisasimu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah argumen deduktif strukturnya valid, tetapi salah satu premisnya ternyata keliru. Apa yang bisa kamu katakan tentang kesimpulannya?",
+        "options": [
+          "Kesimpulannya tetap pasti benar karena strukturnya valid",
+          "Kesimpulannya pasti salah karena premisnya keliru",
+          "Kebenarannya tidak lagi dijamin oleh argumen itu",
+          "Kesimpulannya berubah menjadi hasil penalaran induktif"
+        ],
+        "answer_index": 2,
+        "explanation": "Jaminan deduksi berlaku hanya bila struktur dan premisnya sama-sama benar. Premis yang keliru menghapus jaminan itu, sedangkan kesimpulannya sendiri masih mungkin benar karena alasan lain.",
+        "evidence_quote": "Jika premis awalmu salah, kesimpulannya tidak lagi terjamin benar.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_anatomi-argumen-premis-dan-konklusi.html": [
+      {
+        "question": "Manakah ucapan yang sudah memenuhi syarat minimal sebuah argumen?",
+        "options": [
+          "Aku kesal sekali setiap kali harus melewati jalan yang gelap ini",
+          "Jalan ini gelap, panjangnya dua kilometer, dan sepi pada malam hari",
+          "Tolong segera pasang lampu di jalan ini, jangan ditunda sampai besok",
+          "Jalan ini perlu lampu, sebab sudah tiga kali ada kecelakaan malam"
+        ],
+        "answer_index": 3,
+        "explanation": "Argumen minimal punya premis dan konklusi: kecelakaan menjadi alasan, perlunya lampu menjadi klaim. Luapan kesal, deretan keterangan, dan permintaan saja tidak memberi alasan yang mendukung sebuah klaim.",
+        "evidence_quote": "Tanpa salah satunya, yang kamu sampaikan mungkin hanya pernyataan atau ungkapan perasaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "“Kantin sebaiknya menyediakan air minum gratis. Siswa jadi lebih jarang membeli minuman manis. Sampah botol plastik juga berkurang.” Apa peran kalimat pertama?",
+        "options": [
+          "Premis, karena letaknya di awal sebagai dasar kalimat berikutnya",
+          "Konklusi, karena dua kalimat sesudahnya memberi alasan untuknya",
+          "Konklusi, karena klaim utama diletakkan di awal sebuah paragraf",
+          "Premis, karena menjelaskan mengapa sampah botol plastik berkurang"
+        ],
+        "answer_index": 1,
+        "explanation": "Peran sebuah kalimat ditentukan oleh fungsinya: inti yang ingin dibuktikan adalah konklusi, sedangkan alasan pendukungnya adalah premis. Letaknya di awal atau di akhir paragraf tidak menentukan apa-apa.",
+        "evidence_quote": "Konklusi adalah pernyataan akhir yang ingin kamu buktikan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "“Stok payung perlu ditambah. ___ penjualannya naik tiga minggu berturut-turut.” Ungkapan mana yang tepat mengisi bagian kosong agar alur argumennya jelas?",
+        "options": [
+          "Konsekuensinya",
+          "Sebab",
+          "Oleh karena itu",
+          "Dapat disimpulkan bahwa"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalimat kedua adalah alasan mengapa stok perlu ditambah, jadi perlu penanda premis. Tiga ungkapan lain menandai konklusi, sehingga kenaikan penjualan malah terbaca sebagai hal yang disimpulkan.",
+        "evidence_quote": "Gunakan kata-kata ini untuk menemukan alasan:",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pembicara memaparkan lima data tentang sampah kota. Saat ditanya apa yang ingin ia sampaikan, ia bingung menjawab. Apa yang kurang dari paparannya?",
+        "options": [
+          "Kata indikator premis di depan setiap data",
+          "Opini pribadi untuk mengimbangi datanya",
+          "Konklusi yang ditopang oleh data-data itu",
+          "Premis tambahan yang memperkuat data itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Lima data itu sudah berperan sebagai premis, tetapi belum mengarah ke satu klaim. Menambah data lagi hanya memperpanjang daftar alasan tanpa memberi tahu pendengar apa poinnya.",
+        "evidence_quote": "Itu tandanya mereka menyampaikan banyak premis tanpa konklusi yang jelas.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Manakah pernyataan tentang sebuah ruang kelas yang tergolong fakta?",
+        "options": [
+          "Warna dinding ruang ini terasa menenangkan",
+          "Suhu ruang ini 31°C pada pukul satu siang",
+          "Ruang ini terlalu panas untuk belajar siang",
+          "Ruang yang sejuk lebih nyaman untuk belajar"
+        ],
+        "answer_index": 1,
+        "explanation": "Suhu bisa dicek siapa saja dengan alat ukur, jadi pernyataannya dapat diverifikasi. “Terlalu panas” terdengar seperti fakta, padahal batasnya bergantung pada perasaan orang yang menilai.",
+        "evidence_quote": "Objektif (Dapat diverifikasi)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin mendukung konklusi “kota ini perlu menambah halte bus”. Premis mana yang membuat argumenmu paling sulit dipatahkan?",
+        "options": [
+          "Catatan dinas menunjukkan penumpang naik 20% setahun",
+          "Naik bus lebih menyenangkan daripada naik sepeda motor",
+          "Kota yang punya banyak halte terasa jauh lebih modern",
+          "Halte yang ada sekarang kurang menarik untuk dilihat"
+        ],
+        "answer_index": 0,
+        "explanation": "Argumen yang kuat biasanya memakai fakta sebagai premis untuk menopang opini yang logis. Premis berupa selera membuat argumen menjadi subjektif, sehingga orang dengan selera lain mudah menolaknya.",
+        "evidence_quote": "Jika premismu hanyalah opini tanpa dasar, maka argumenmu akan menjadi subjektif dan mudah dipatahkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu menulis satu paragraf panjang untuk membela usulannya. Apa yang kamu peroleh dengan menyusun ulang paragraf itu ke dalam Bentuk Standar?",
+        "options": [
+          "Kata indikatornya bertambah sehingga klaimnya lebih meyakinkan",
+          "Usulannya menjadi benar karena susunannya sudah logis",
+          "Alur dari alasan ke konklusi terlihat jelas untuk diuji",
+          "Premis yang lemah tersisih sehingga argumennya menguat"
+        ],
+        "answer_index": 2,
+        "explanation": "Bentuk Standar hanya menata argumen secara berurutan agar kekuatannya bisa diperiksa. Penataan itu tidak mengubah isi, jadi premis yang lemah tetap ada dan justru lebih mudah terlihat.",
+        "evidence_quote": "Ini adalah cara menuliskan argumen secara berurutan agar alur logikanya terlihat jelas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sekolah berargumen perlu membeli laptop karena harganya turun 30% dan ujian kini memakai komputer. Ternyata harga laptop tidak turun. Apa akibatnya bagi argumen itu?",
+        "options": [
+          "Dukungannya melemah sehingga perlu dinilai ulang",
+          "Konklusinya terbukti salah karena satu premis gugur",
+          "Premis tentang ujian ikut gugur karena saling terkait",
+          "Kekuatannya tetap karena masih ada premis yang lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Konklusi bertumpu pada premis-premisnya bersama-sama, jadi hilangnya satu premis membuat argumen tidak cukup kuat lagi. Itu belum membuktikan konklusinya salah, karena yang runtuh adalah dukungannya.",
+        "evidence_quote": "argumen untuk pindah menjadi tidak cukup kuat.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah iklan berbunyi, “Rasanya paling istimewa dan bikin hari lebih indah. Ayo beli sekarang!” Bagaimana susunan argumen iklan ini?",
+        "options": [
+          "Konklusinya ajakan membeli, premisnya berupa opini",
+          "Konklusinya ajakan membeli, premisnya berupa fakta",
+          "Konklusinya rasa istimewa, premisnya ajakan membeli",
+          "Konklusinya hari yang indah, premisnya rasa istimewa"
+        ],
+        "answer_index": 0,
+        "explanation": "Iklan biasanya bermuara pada ajakan membeli, dan kalimat lainnya menjadi alasan untuk membujukmu. “Paling istimewa” dan “lebih indah” adalah penilaian rasa yang tidak bisa diverifikasi, meski diucapkan seperti fakta.",
+        "evidence_quote": "Evaluasi apakah premis tersebut berupa fakta atau sekadar opini yang dikemas seolah-olah fakta.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin menguji apakah sebuah argumen kuat. Cara mana yang paling tepat?",
+        "options": [
+          "Bandingkan konklusinya dengan pendapat umum, lalu lihat apakah keduanya sejalan",
+          "Hitung jumlah premisnya, lalu pastikan jumlahnya melebihi premis argumen lawan",
+          "Cermati nada penyampaiannya, lalu nilai seberapa yakin pembicara pada konklusinya",
+          "Andaikan premis-premisnya benar, lalu cek seberapa sulit konklusinya untuk salah"
+        ],
+        "answer_index": 3,
+        "explanation": "Kekuatan argumen terletak pada hubungan premis dan konklusi: kalau premisnya benar, konklusinya harus sangat sulit salah. Jumlah premis dan kerasnya suara tidak menunjukkan apakah hubungan itu ada.",
+        "evidence_quote": "Sebuah argumen yang kuat adalah argumen yang jika semua premisnya benar, maka konklusinya sangat sulit (atau tidak mungkin) untuk salah.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/04_apa-itu-sesat-pikir-logical-fallacy.html": [
+      {
+        "question": "Sebuah argumen memakai data yang semuanya benar, tetapi tetap tergolong sesat pikir. Di mana letak cacatnya?",
+        "options": [
+          "Pada niat pembicara yang ingin memanipulasi",
+          "Pada urutan data saat disampaikan ke orang",
+          "Pada hubungan antara data dan kesimpulannya",
+          "Pada pilihan kata yang terdengar meyakinkan"
+        ],
+        "answer_index": 2,
+        "explanation": "Bahan bangunan yang bagus tetap bisa roboh bila disusun dengan teknik yang salah. Sesat pikir merusak rantai penalaran yang menghubungkan fakta dengan kesimpulan, jadi data yang benar saja belum cukup.",
+        "evidence_quote": "cacat dalam logika argumen yang menyebabkan kesimpulan tidak didukung secara sah oleh premisnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "“Usulan jadwal piketnya tidak usah didengar. Kamarnya sendiri saja berantakan!” Sesat pikir apa yang dipakai?",
+        "options": [
+          "Ad hominem",
+          "False dilemma",
+          "Strawman",
+          "Appeal to authority"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang diserang adalah kebiasaan pribadi pengusul, sedangkan isi jadwalnya tidak disentuh. Pada strawman, usulannya dibahas dalam versi yang sudah dipelintir, dan di sini usulan itu tidak dibahas.",
+        "evidence_quote": "Seseorang menyerang karakter, latar belakang, atau ciri fisik lawan bicaranya tanpa menyanggah argumennya sama sekali.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "A mengusulkan rapat dikurangi dari lima menjadi tiga kali seminggu. B menjawab, “Jadi kamu mau tim ini berjalan tanpa koordinasi?” Di mana letak kesalahan B?",
+        "options": [
+          "Ia bersandar pada tokoh yang tidak relevan",
+          "Ia membantah versi ekstrem dari usulan A",
+          "Ia mencela sifat pribadi A sebagai pengusul",
+          "Ia meramalkan rentetan kejadian tanpa bukti"
+        ],
+        "answer_index": 1,
+        "explanation": "Tiga kali rapat diubah menjadi “tanpa koordinasi” supaya lebih mudah diserang, dan itulah manusia jerami. Usulan A yang sebenarnya belum dijawab sama sekali.",
+        "evidence_quote": "seseorang menyimpangkan atau melebih-lebihkan argumen lawan sehingga menjadi ekstrem",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "“Kalau satu karyawan boleh bekerja dari rumah, nanti semuanya minta, kantor kosong, lalu perusahaan tutup.” Tanggapan mana yang paling tepat mengenai titik lemahnya?",
+        "options": [
+          "Apa ada pengusaha terkenal yang setuju dengan pendapatmu?",
+          "Apa kamu sendiri tidak pernah ingin bekerja dari rumah?",
+          "Apa kamu tega melarang karyawan yang rumahnya sangat jauh?",
+          "Apa buktinya izin satu orang akan berujung pada penutupan?"
+        ],
+        "answer_index": 3,
+        "explanation": "Lereng licin menganggap satu langkah kecil pasti memicu rangkaian bencana, jadi yang perlu diminta adalah bukti antarlangkahnya. Tanggapan lain beralih ke pribadi, perasaan, atau ketenaran orang.",
+        "evidence_quote": "minta mereka membuktikan hubungan sebab-akibat antarlangkah yang diklaim.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "“Pilihannya cuma dua: ikut lembur malam ini atau proyek ini kita batalkan.” Padahal tenggatnya masih bisa dibicarakan. Sesat pikir apa yang terjadi?",
+        "options": [
+          "Slippery slope",
+          "Ad hominem",
+          "False dilemma",
+          "Strawman"
+        ],
+        "answer_index": 2,
+        "explanation": "Dua ujung ekstrem disodorkan seolah hanya itu yang tersedia, padahal ada jalan lain seperti menggeser tenggat. Slippery slope akan memuat rangkaian kejadian yang makin parah, dan rangkaian itu tidak ada di sini.",
+        "evidence_quote": "Menyajikan hanya dua pilihan ekstrem, padahal sebenarnya ada banyak pilihan lain di tengah-tengahnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Manakah ucapan yang memakai otoritas semu (appeal to authority)?",
+        "options": [
+          "Pakar gizi itu menunjukkan data ujinya, jadi datanya perlu kita periksa",
+          "Pembalap juara itu sombong, jadi pendapatnya soal mesin pasti keliru",
+          "Pembalap juara itu bilang obat ini manjur, jadi obat ini pasti manjur",
+          "Kalau kamu tidak percaya obat ini, berarti kamu membenci dunia medis"
+        ],
+        "answer_index": 2,
+        "explanation": "Keahlian membalap tidak relevan dengan khasiat obat, tetapi ucapan si pembalap dijadikan jaminan kebenaran. Bandingkan dengan pakar gizi yang bidangnya sesuai dan masih menyodorkan data untuk diperiksa.",
+        "evidence_quote": "meskipun keahlian orang tersebut tidak relevan dengan topik yang dibahas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Diketahui aturan “pintu terkunci jika alarm berbunyi”. Penalaran mana yang mengikuti pola valid Modus Ponens?",
+        "options": [
+          "Pintu terkunci, maka alarm tidak berbunyi",
+          "Pintu terkunci, maka alarm berbunyi",
+          "Alarm tidak berbunyi, maka pintu tidak terkunci",
+          "Alarm berbunyi, maka pintu terkunci"
+        ],
+        "answer_index": 3,
+        "explanation": "Modus Ponens berangkat dari syaratnya (P) lalu tiba di akibatnya (Q). Membalik arah dari pintu terkunci ke alarm berbunyi tampak wajar, padahal pintu dapat terkunci karena hal lain.",
+        "evidence_quote": "(Maka, jalanan pasti basah) - **VALID**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "“Jika baterai habis, ponsel mati. Ponselku mati, jadi baterainya pasti habis.” Fakta mana yang paling jelas menunjukkan kelemahan penalaran ini?",
+        "options": [
+          "Ponsel tetap mati selama baterainya masih habis",
+          "Ponsel dapat mati karena baru saja terendam air",
+          "Baterai yang habis dapat diisi ulang sampai penuh",
+          "Baterai ponsel dapat habis lebih cepat saat dipakai"
+        ],
+        "answer_index": 1,
+        "explanation": "Akibat yang sama bisa muncul dari sebab lain, jadi ponsel yang mati belum memastikan baterainya habis. Fakta lain hanya bercerita tentang baterai dan tidak membuka kemungkinan sebab yang berbeda.",
+        "evidence_quote": "Karena jalanan bisa saja basah akibat hal lain",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu mengusulkan agar dana kegiatan dicek ulang. Seorang panitia berkata, “Kamu memang tukang curiga! Kalau dicek, semua panitia mundur, acara gagal, dan organisasi ini bubar.” Pasangan sesat pikir mana yang muncul?",
+        "options": [
+          "Slippery slope dan appeal to authority",
+          "Strawman dan false dilemma",
+          "Ad hominem dan appeal to authority",
+          "Ad hominem dan slippery slope"
+        ],
+        "answer_index": 3,
+        "explanation": "Sebutan “tukang curiga” menyerang pribadi, lalu pengecekan dana diklaim pasti memicu rentetan bencana. Tidak ada tokoh yang dijadikan sandaran, dan usulmu juga tidak dipelintir menjadi usul lain.",
+        "evidence_quote": "Ada klaim ekstrem bahwa peninjauan efisiensi pasti akan berujung pada kehancuran semangat kerja",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu mengusulkan jadwal acara diperiksa lagi. Rekanmu membalas, “Jadi kamu mau acaranya dibatalkan?” Tanggapan mana yang paling baik untuk mengembalikan diskusi?",
+        "options": [
+          "Usulku hanya memeriksa jadwal. Mari kita lihat tanggal yang bentrok",
+          "Kalau begitu batalkan saja. Nanti kamu yang menanggung akibatnya",
+          "Itu namanya strawman. Orang yang memakainya tidak layak didengar",
+          "Baik, acaranya tidak dibatalkan. Soal jadwal kita lupakan saja"
+        ],
+        "answer_index": 0,
+        "explanation": "Luruskan maksudmu dengan tenang, lalu kembali ke pokok bahasan. Nama sesat pikir tidak dipakai untuk melabeli orang demi memenangkan perdebatan, dan mengalah begitu saja membuat usul soal jadwal tetap tidak dibahas.",
+        "evidence_quote": "Tunjukkan kekeliruan tersebut dengan tenang dan sopan agar pembahasan tidak melenceng.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/05_memahami-bias-kognitif-kacamata-buram-otak-kita.html": [
+      {
+        "question": "Apa yang membedakan bias kognitif dari sesat pikir (logical fallacy)?",
+        "options": [
+          "Bias muncul dalam perdebatan, sesat pikir muncul saat berpikir sendirian",
+          "Bias terjadi saat datanya salah, sesat pikir terjadi saat datanya kurang",
+          "Bias berasal dari cara kerja otak, sesat pikir ada pada susunan argumen",
+          "Bias ada pada susunan argumen, sesat pikir berasal dari cara kerja otak"
+        ],
+        "answer_index": 2,
+        "explanation": "Bias ibarat bug dalam perangkat lunak otak, sedangkan sesat pikir tampak pada struktur argumen di luar. Jadi, yang membedakan keduanya adalah letak kesalahannya.",
+        "evidence_quote": "maka bias kognitif adalah \"bug\" atau kesalahan sistematis dalam perangkat lunak otak kita sendiri.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang langsung menandatangani cicilan lima tahun karena suasana pamerannya menyenangkan. Isi perjanjiannya baru ia hitung sesudahnya. Apa yang terjadi menurut gagasan dua sistem berpikir Daniel Kahneman?",
+        "options": [
+          "Sistem 2 bekerja terlalu keras sehingga perhitungannya menjadi keliru",
+          "Sistem 1 dan Sistem 2 bekerja bersamaan sehingga saling menghambat",
+          "Sistem 2 mengambil alih urusan yang seharusnya ditangani Sistem 1",
+          "Sistem 1 mengambil alih urusan yang seharusnya ditangani Sistem 2"
+        ],
+        "answer_index": 3,
+        "explanation": "Keputusan cicilan butuh perhitungan yang lambat dan berusaha, yaitu wilayah Sistem 2. Keputusan yang cepat dan digerakkan perasaan menandakan Sistem 1 yang memimpin, tempat sebagian besar bias terjadi.",
+        "evidence_quote": "Bias kognitif terjadi ketika Sistem 1 mengambil alih situasi yang seharusnya dianalisis oleh Sistem 2.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pelatih yakin metodenya ampuh. Saat tim menang, ia menyebutnya bukti metodenya. Saat tim kalah, ia menyalahkan cuaca dan mengabaikan catatan evaluasi. Bias apa yang paling tampak?",
+        "options": [
+          "Sunk cost fallacy",
+          "Bias konfirmasi",
+          "Heuristik ketersediaan",
+          "Efek jangkar"
+        ],
+        "answer_index": 1,
+        "explanation": "Hasil apa pun ia tafsirkan agar keyakinan lamanya selamat, dan catatan yang bertentangan ia abaikan. Bias konfirmasi memang mencakup cara menafsirkan informasi, selain cara mencarinya.",
+        "evidence_quote": "mencari, menafsirkan, dan mengingat informasi yang memperkuat keyakinan yang sudah mereka miliki sebelumnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah jaket dijual Rp300.000 dengan harga coret Rp600.000. Toko lalu mengganti harga coretnya menjadi Rp1.200.000, sedangkan jaket dan harga jualnya tetap. Apa dampak yang paling mungkin pada pembeli?",
+        "options": [
+          "Jaket terasa makin mahal karena angka coretnya lebih tinggi",
+          "Mutu jaket ikut naik karena harga awalnya lebih tinggi",
+          "Penilaian pembeli tetap karena harga jualnya tidak berubah",
+          "Jaket terasa makin hemat walau nilainya tidak berubah"
+        ],
+        "answer_index": 3,
+        "explanation": "Angka coret berperan sebagai jangkar, dan selisihnya dengan harga jual terasa sebagai keuntungan. Selisih itu melebar dari Rp300.000 menjadi Rp900.000, padahal barang yang diterima sama saja.",
+        "evidence_quote": "akan menjadi besar secara psikologis, terlepas dari nilai intrinsik barang tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah sepekan menonton berita serangan hiu, seseorang merasa berenang di laut lebih berbahaya daripada naik motor ke pantai. Dari mana penilaian risikonya terutama berasal?",
+        "options": [
+          "Angka pertama yang ia dengar menjadi patokannya",
+          "Kemampuan renangnya ia nilai terlalu tinggi",
+          "Contoh yang dramatis mudah muncul di pikirannya",
+          "Waktu dan biaya liburannya telanjur ia keluarkan"
+        ],
+        "answer_index": 2,
+        "explanation": "Heuristik ketersediaan membuat hal yang mudah diingat terasa lebih mungkin terjadi. Seberapa sering sesuatu diberitakan berbeda dari seberapa sering ia benar-benar terjadi.",
+        "evidence_quote": "Menilai kemungkinan sesuatu berdasarkan seberapa mudah contohnya muncul di pikiran.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemula yang baru seminggu belajar catur yakin sanggup mengalahkan pemain klub. Mengapa menurut efek Dunning-Kruger ia sulit menyadari kekeliruannya?",
+        "options": [
+          "Ia belum cukup tahu untuk melihat kekurangannya",
+          "Ia terpaku pada hasil pertandingan pertamanya",
+          "Ia hanya bergaul dengan orang yang memuji permainannya",
+          "Ia merasa sayang dengan waktu belajar yang sudah terpakai"
+        ],
+        "answer_index": 0,
+        "explanation": "Pengetahuan yang dibutuhkan untuk bermain baik juga dibutuhkan untuk menilai permainan sendiri. Pujian teman bisa menebalkan keyakinan, tetapi inti efek ini adalah kurangnya bekal untuk menilai diri.",
+        "evidence_quote": "karena mereka tidak memiliki pengetahuan yang cukup untuk menyadari kekurangan mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang melanjutkan kursus yang sama. Alasan siapa yang menunjukkan sunk cost fallacy?",
+        "options": [
+          "“Tempatnya jauh, tetapi penjelasan gurunya paling mudah kupahami”",
+          "“Materinya sulit, tetapi keterampilannya kubutuhkan tahun depan”",
+          "“Biayanya naik, tetapi masih lebih murah daripada kursus lain”",
+          "“Materinya tidak kupakai, tetapi sayang, sudah setahun kujalani”"
+        ],
+        "answer_index": 3,
+        "explanation": "Waktu setahun sudah berlalu dan tidak kembali, apa pun keputusannya, tetapi itulah satu-satunya alasan bertahan. Tiga alasan lain menimbang manfaat atau biaya yang masih akan datang.",
+        "evidence_quote": "Terus melakukan sesuatu karena kita sudah menginvestasikan waktu, uang, atau tenaga di sana",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penjual motor bekas membuka harga Rp20 juta, dan kamu menduga angka itu sengaja ditinggikan. Langkah mana yang paling melepaskanmu dari pengaruh angka tersebut?",
+        "options": [
+          "Menawar tepat separuh dari harga yang dibuka penjual",
+          "Mencari harga pasaran motor sejenis sebelum menawar",
+          "Meminta potongan sepuluh persen dari harga yang dibuka",
+          "Mengira-ngira harga wajarnya setelah mendengar angka penjual"
+        ],
+        "answer_index": 1,
+        "explanation": "Data pembanding yang objektif memberi patokan baru di luar angka penjual. Menawar separuh terasa berani, padahal hitungannya masih bertolak dari Rp20 juta, jadi jangkarnya tetap bekerja.",
+        "evidence_quote": "segera mencari data pembanding yang objektif untuk \"mencabut\" jangkar tersebut.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang programmer yakin fungsi penghitung ongkos kirimnya benar untuk segala masukan. Pengujian mana yang paling membantunya melawan bias konfirmasi?",
+        "options": [
+          "Memasukkan berat paket nol atau bernilai negatif",
+          "Mengulang uji dengan berat paket yang sudah lolos",
+          "Menambah banyak uji dengan berat paket yang wajar",
+          "Mencatat semua uji yang hasilnya sesuai harapan"
+        ],
+        "answer_index": 0,
+        "explanation": "Dugaan diuji dengan skenario yang bisa membuktikannya salah, seperti masukan yang janggal. Menambah uji yang wajar terlihat rajin, tetapi peluangnya kecil untuk membongkar anggapan yang keliru.",
+        "evidence_quote": "Berpikir kritis di sini berarti sengaja menguji skenario yang bisa membuktikan dugaan mereka salah.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang juri lomba foto ingin nilainya tidak terseret komentar juri lain. Langkah mana yang paling sesuai untuk mengurangi bias itu?",
+        "options": [
+          "Mendengar seluruh komentar, lalu mengambil jalan tengahnya",
+          "Mengikuti penilaian juri yang paling banyak pengalamannya",
+          "Menetapkan ukuran penilaiannya sebelum mendengar komentar",
+          "Memberi nilai segera setelah mendengar komentar terakhir"
+        ],
+        "answer_index": 2,
+        "explanation": "Standar yang dibuat dari data mentah lebih dulu memberi pegangan sebelum opini orang lain masuk. Menilai terburu-buru malah berisiko, karena bias paling kuat saat kita tergesa.",
+        "evidence_quote": "tentukan standar atau nilaimu sendiri berdasarkan data mentah.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_analisis-hubungan-sebab-akibat-mengurai-benang-kusut-peristiwa.html": [
+      {
+        "question": "Sebuah data menunjukkan bahwa makin lama siswa bermain gim, makin rendah nilainya. Kesimpulan mana yang sah jika hanya data ini yang kamu punya?",
+        "options": [
+          "Keduanya berkorelasi negatif, sebabnya belum diketahui",
+          "Bermain gim terbukti menjadi sebab turunnya nilai siswa",
+          "Keduanya berkorelasi positif, sebabnya belum diketahui",
+          "Keduanya tidak berhubungan karena arahnya berlawanan"
+        ],
+        "answer_index": 0,
+        "explanation": "Satu naik saat yang lain turun adalah korelasi negatif. Gerakan bersama itu belum menjamin sebab-akibat, karena bisa saja ada faktor lain atau arah sebabnya terbalik.",
+        "evidence_quote": "Namun, gerakan bersama ini tidak menjamin adanya hubungan sebab-akibat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kota yang punya banyak bioskop ternyata juga mencatat banyak kasus pencurian. Faktor mana yang paling masuk akal sebagai variabel perancu (confounding variable)?",
+        "options": [
+          "Harga tiket di bioskop itu",
+          "Jumlah kursi tiap bioskop",
+          "Jenis barang yang dicuri",
+          "Jumlah penduduk di kota itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Variabel perancu harus bisa mendorong kedua hal sekaligus. Penduduk yang banyak dapat menambah bioskop dan juga kasus pencurian, sedangkan pilihan lain hanya berkaitan dengan salah satunya.",
+        "evidence_quote": "yang sebenarnya menyebabkan kemunculan $A$ dan $B$ secara bersamaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penjualan sebuah toko mulai naik pada Maret, sedangkan iklannya baru tayang pada April. Syarat kausal mana yang gagal dipenuhi oleh klaim bahwa iklan memicu kenaikan pada Maret?",
+        "options": [
+          "Temporal precedence (urutan temporal)",
+          "Non-spuriousness (tanpa hubungan semu)",
+          "Counterfactual (analisis kontrafaktual)",
+          "Covariation (kovariasi)"
+        ],
+        "answer_index": 0,
+        "explanation": "Sebab wajib terjadi lebih dulu daripada akibatnya, padahal kenaikan sudah berjalan sebelum iklan muncul. Kovariasi menyangkut perubahan yang selaras, dan urutan waktu adalah soal yang berbeda.",
+        "evidence_quote": "Sebab wajib mendahului akibat secara kronologis.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pesanan terlambat karena motor kurir mogok. Motor mogok karena olinya kering. Oli kering karena servis berkala tidak pernah dijadwalkan. Tindakan mana yang paling mencegah kejadian ini berulang?",
+        "options": [
+          "Menyewa motor lain untuk mengantar pesanan",
+          "Menyusun dan menjalankan jadwal servis berkala",
+          "Mengisi oli motor kurir yang sudah kering",
+          "Memperbaiki mesin motor kurir yang mogok"
+        ],
+        "answer_index": 1,
+        "explanation": "Akar masalahnya adalah servis yang tidak dijadwalkan. Mengisi oli atau memperbaiki mesin membuat motor jalan hari ini, tetapi oli akan kering lagi selama jadwalnya tetap tidak ada.",
+        "evidence_quote": "masalah serupa akan terus berulang karena akar masalahnya tidak pernah diselesaikan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Manakah kejadian yang membentuk lingkar umpan balik (feedback loop)?",
+        "options": [
+          "Hujan deras membuat jalan banjir, lalu banjir itu membuat lalu lintas macet",
+          "Kabel yang putus membuat listrik padam, lalu kulkas di dapur ikut berhenti",
+          "Libur panjang membuat hotel penuh dan sekaligus membuat jalan tol padat",
+          "Toko sepi membuat stok dikurangi, lalu stok sedikit membuat toko makin sepi"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada lingkar umpan balik, akibat berbalik memperkuat sebabnya. Hujan dan kabel putus membentuk rantai satu arah, sedangkan libur panjang adalah satu sebab dengan dua akibat.",
+        "evidence_quote": "Ada kalanya hubungan bersifat melingkar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "“Orang yang sering ke dokter lebih sering sakit. Berarti pergi ke dokter membuat orang sakit.” Kebanyakan dari mereka baru membuat janji setelah merasa tidak enak badan. Jebakan apa yang paling tepat menggambarkan kekeliruannya?",
+        "options": [
+          "Post hoc ergo propter hoc",
+          "Masalah variabel ketiga",
+          "Kausalitas terbalik",
+          "Lingkar umpan balik"
+        ],
+        "answer_index": 2,
+        "explanation": "Hubungannya ada, tetapi arahnya tertukar: sakit membuat orang pergi ke dokter. Pada masalah variabel ketiga, kedua hal digerakkan faktor tersembunyi, padahal di sini yang satu langsung mendorong yang lain.",
+        "evidence_quote": "Kesalahan ketika kita mengira $A \\rightarrow B$, padahal arah aslinya adalah $B \\rightarrow A$.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Manakah ucapan yang paling jelas memuat post hoc ergo propter hoc?",
+        "options": [
+          "Banyak petugas pemadam di kebakaran besar. Petugaslah yang merugikan",
+          "Tim kami menang sesudah aku pakai kaus merah. Kaus itulah sebabnya",
+          "Payung dan jas hujan laris bersamaan. Payunglah yang melariskan jas hujan",
+          "Siswa yang ikut remedial punya nilai rendah. Remediallah sebabnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Post hoc menganggap sesuatu sebagai sebab hanya karena terjadi lebih dulu. Ucapan lain bertumpu pada dua hal yang muncul bersamaan, sehingga masalahnya ada pada faktor ketiga atau arah sebab yang tertukar.",
+        "evidence_quote": "Hubungan berurutan secara waktu tidak otomatis berarti hubungan sebab-akibat.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah situs melambat setiap Senin pagi, bersamaan dengan pembuatan laporan mingguan. Teknisi menduga laporan itu menghabiskan memori, tetapi catatan galat tidak menyebut masalah memori. Kesimpulan mana yang tepat?",
+        "options": [
+          "Baru ada korelasi, dugaan sebabnya belum terkonfirmasi",
+          "Laporan itu terbukti tidak memengaruhi kecepatan situs",
+          "Laporan itu tetap terbukti sebabnya karena jamnya cocok",
+          "Arah sebabnya terbalik, situs lambat memicu laporan"
+        ],
+        "answer_index": 0,
+        "explanation": "Waktu yang bersamaan hanya memberi bahan untuk hipotesis. Tanpa jejak di catatan galat, dugaan soal memori belum menguat, tetapi ketiadaan jejak itu juga belum membuktikan laporan tidak berpengaruh.",
+        "evidence_quote": "yang tersisa hanyalah korelasi, sedangkan hubungan sebab-akibatnya belum terkonfirmasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sekolah memberi les tambahan sekaligus sarapan gratis di kelas yang sama, lalu nilai kelas itu naik. Cara mana yang paling membantu mengetahui pengaruh les saja?",
+        "options": [
+          "Menanyai siswa kelas itu program mana yang lebih mereka sukai",
+          "Menambah jam les di kelas yang sudah mendapat sarapan gratis",
+          "Memberi les saja di kelas serupa, lalu membandingkannya dengan kelas biasa",
+          "Menunggu setahun untuk melihat apakah nilai kelas itu terus naik"
+        ],
+        "answer_index": 2,
+        "explanation": "Dua program berjalan bersamaan, jadi pengaruhnya tercampur. Menguji les di kelas yang tidak mendapat sarapan mengisolasi variabelnya, sedangkan menunggu atau menambah les di kelas lama tetap mencampur keduanya.",
+        "evidence_quote": "misalnya dengan menguji dampak pemasangan lampu jalan di wilayah yang tidak mendapatkan tambahan unit patroli.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Menjelang hari raya, seorang pedagang memasang spanduk baru dan dagangannya laris. Ia yakin spanduk itu penyebabnya. Pertanyaan mana yang merupakan uji kontrafaktual?",
+        "options": [
+          "Apakah spanduk itu dipasang sebelum dagangannya laris?",
+          "Tanpa spanduk itu, apakah dagangannya tetap laris?",
+          "Apakah pembeli melihat spanduk itu sebelum berbelanja?",
+          "Berapa kenaikan penjualannya sejak spanduk dipasang?"
+        ],
+        "answer_index": 1,
+        "explanation": "Uji kontrafaktual membayangkan sebabnya tidak pernah ada, lalu bertanya apakah akibatnya tetap muncul. Kalau jawabannya ya, kemungkinan besar ada penyebab utama lain. Pertanyaan soal waktu pemasangan memeriksa urutan temporal.",
+        "evidence_quote": "Tanyakan pada diri sendiri, \"Jika $A$ tidak pernah terjadi, apakah $B$ akan tetap muncul?\"",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_evaluasi-bukti-dan-kredibilitas-sumber-menjadi-detektif-di-era-post-truth.html": [
+      {
+        "question": "Peneliti mencatat dengan rapi kebiasaan sarapan dan nilai ratusan siswa, tanpa mengatur siapa yang harus sarapan. Cara mana yang menaikkan kekuatan bukti ini tepat satu tingkat dalam hierarki bukti?",
+        "options": [
+          "Melanjutkan pencatatan yang sama pada siswa yang sama selama setahun lagi",
+          "Mengumpulkan testimoni siswa yang nilainya naik setelah rajin sarapan",
+          "Menganalisis secara kolektif banyak studi yang sudah ada tentang sarapan",
+          "Menguji pengaruh sarapan lewat percobaan terkontrol yang dapat diulang"
+        ],
+        "answer_index": 3,
+        "explanation": "Pencatatan tanpa kontrol ketat tergolong bukti observasional, dan satu tingkat di atasnya adalah bukti eksperimental. Analisis kolektif atas banyak studi memang lebih kuat, tetapi letaknya di puncak, dua tingkat di atas pengamatan. Menambah lama pencatatan tidak mengubah jenis buktinya.",
+        "evidence_quote": "Hasil dari uji coba terkontrol yang dapat direplikasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sejauh ini belum ada penelitian yang menemukan bukti bahwa sebuah ramuan berbahaya. Kesimpulan mana yang bisa dipertanggungjawabkan?",
+        "options": [
+          "Ramuan itu berbahaya, karena keamanannya belum dibuktikan",
+          "Bahaya ramuan itu belum terbukti, dan belum bisa dikesampingkan",
+          "Ramuan itu aman, sampai ada penelitian yang membantahnya",
+          "Ramuan itu aman, karena penelitian tidak menemukan bahayanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Belum adanya bukti hanya memberi tahu bahwa kita belum tahu. Menyatakan ramuan itu aman berarti mengubah ketiadaan bukti menjadi bukti ketiadaan, dan menyatakannya berbahaya melakukan lompatan yang sama ke arah sebaliknya.",
+        "evidence_quote": "Belum adanya bukti bahwa sesuatu itu ada atau benar tidak membuktikan bahwa hal tersebut pasti tidak ada atau salah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tes diklaim mengukur kemampuan bernalar, padahal soalnya hanya menguji hafalan kosakata. Ketika tes itu diulang dalam kondisi yang sama, skor peserta hampir tidak berubah. Bagaimana mutu tes ini sebagai alat ukur kemampuan bernalar?",
+        "options": [
+          "Tidak valid dan tidak reliabel",
+          "Valid dan juga reliabel",
+          "Reliabel, tetapi tidak valid",
+          "Valid, tetapi tidak reliabel"
+        ],
+        "answer_index": 2,
+        "explanation": "Skor yang stabil saat diulang menunjukkan reliabilitas. Namun, yang terukur adalah hafalan, padahal yang seharusnya diukur adalah penalaran, jadi validitasnya gagal. Hasil yang konsisten mudah disangka tepat, padahal keduanya adalah pertanyaan yang berbeda.",
+        "evidence_quote": "Apakah data tersebut benar-benar mengukur apa yang seharusnya diukur?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah uji obat melaporkan nilai p < 0,05. Tafsiran mana yang tepat untuk angka itu?",
+        "options": [
+          "Andai obat itu tanpa efek, peluang muncul hasil seekstrem ini atau lebih ada di bawah 5%",
+          "Setelah melihat hasil ini, peluang bahwa obat itu ternyata tanpa efek ada di bawah 5%",
+          "Andai uji obat itu diulang sekali lagi, peluang muncul hasil yang berbeda ada di bawah 5%",
+          "Andai obat itu diberikan kepada orang lain, peluang obat itu gagal bekerja ada di bawah 5%"
+        ],
+        "answer_index": 0,
+        "explanation": "Nilai p dihitung dengan mengandaikan obat itu tanpa efek, lalu melihat seberapa langka hasil seperti ini akan muncul. Angka itu mudah terbaca terbalik sebagai peluang bahwa obat tersebut tanpa efek, padahal ketiadaan efek adalah pengandaian awalnya.",
+        "evidence_quote": "peluang memperoleh hasil seekstrem ini atau yang lebih ekstrem adalah kurang dari 5%",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang profesor fisika ternama menulis buku berisi anjuran diet. Bagaimana sebaiknya unsur Authority dalam metode CRAAP dinilai untuk buku itu?",
+        "options": [
+          "Sudah kuat, sebab nama dan jabatan penulisnya bisa diverifikasi",
+          "Masih lemah, sebab keahliannya berada di luar bidang gizi",
+          "Sudah kuat, sebab gelar profesor membuktikan keahlian ilmiahnya",
+          "Masih lemah, sebab bukunya ditujukan kepada pembaca awam"
+        ],
+        "answer_index": 1,
+        "explanation": "Otoritas berlaku pada bidang yang dikuasai seseorang, jadi reputasi di fisika tidak otomatis berpindah ke urusan gizi. Gelar tinggi mudah memberi kesan ahli dalam segala hal. Kecocokan audiens dinilai lewat unsur lain, yaitu Relevance.",
+        "evidence_quote": "Otoritas harus spesifik pada bidang keahliannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah artikel tampil seperti berita kesehatan biasa, padahal isinya iklan terselubung dari produsen vitamin. Pertanyaan mana yang paling langsung membongkar masalah ini?",
+        "options": [
+          "Apa gelar penulis artikel ini?",
+          "Kapan artikel ini diterbitkan?",
+          "Untuk apa artikel ini dibuat?",
+          "Apakah artikel ini sesuai dengan topikku?"
+        ],
+        "answer_index": 2,
+        "explanation": "Masalahnya terletak pada tujuan tersembunyi, yaitu menjual, sehingga unsur Purpose yang paling tepat dipakai. Artikel semacam ini disebut native advertising, dan bisa saja terbitan baru, sesuai topik, serta ditulis orang bergelar, sehingga ketiga pertanyaan lain tidak menyingkapnya.",
+        "evidence_quote": "yang terlihat seperti berita padahal sebenarnya adalah iklan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Klip 10 detik memperlihatkan seorang pejabat seolah menghina petani. Kamu sudah menahan diri, mengecek reputasi pengunggahnya, dan menemukan beberapa media tepercaya yang membahas klip itu. Langkah SIFT apa yang masih tersisa?",
+        "options": [
+          "Mencari rekaman utuh yang menjadi asal klip itu",
+          "Mencari tahu mengapa klip itu membuatmu emosional",
+          "Mencari tahu bidang keahlian pengunggah klip itu",
+          "Mencari liputan yang lebih lengkap tentang klip itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Stop, Investigate, dan Find sudah dijalankan, jadi yang tersisa adalah Trace, yaitu melacak klaim ke konteks aslinya. Liputan media membahas klip itu, sedangkan rekaman utuhnya memperlihatkan konteks asli tempat ucapan itu muncul.",
+        "evidence_quote": "Lacak klaim kembali ke konteks aslinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mengunduh data riset, lalu menghitung hash SHA-256 dari file itu. Hasilnya berbeda dari hash SHA-256 yang tercantum di sumber data. Dugaan apa yang didukung oleh perbedaan ini?",
+        "options": [
+          "Penyedia data itu tidak punya keahlian di bidangnya",
+          "Isi file yang kamu terima tidak sama lagi dengan aslinya",
+          "Metode pengumpulan datanya keliru sejak awal riset",
+          "Data riset itu hanya mewakili sebagian kecil populasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Hash dihitung dari seluruh isi file, jadi nilai yang berbeda menandakan isinya mungkin sudah diubah saat transmisi. Hash hanya memeriksa keutuhan file. Mutu metode, keahlian penyedia, dan keterwakilan populasi harus dinilai dengan cara lain.",
+        "evidence_quote": "Jika berbeda, ada kemungkinan data telah dimanipulasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Laba toko A naik dari Rp1 juta menjadi Rp3 juta. Laba toko B naik dari Rp100 juta menjadi Rp150 juta. Pembacaan mana yang tepat?",
+        "options": [
+          "A tumbuh 300% dengan tambahan Rp3 juta, B tumbuh 50% dengan tambahan Rp50 juta",
+          "A tumbuh 300% dengan tambahan Rp2 juta, B tumbuh 150% dengan tambahan Rp50 juta",
+          "A tumbuh 200% dengan tambahan Rp3 juta, B tumbuh 50% dengan tambahan Rp150 juta",
+          "A tumbuh 200% dengan tambahan Rp2 juta, B tumbuh 50% dengan tambahan Rp50 juta"
+        ],
+        "answer_index": 3,
+        "explanation": "Pertumbuhan dihitung dari tambahan laba dibagi laba awal: 2 dibagi 1 untuk A, dan 50 dibagi 100 untuk B. Angka 300% muncul bila laba akhir yang dibagi laba awal. Persentase A tampak hebat karena basisnya kecil, padahal secara nominal tambahannya jauh di bawah B.",
+        "evidence_quote": "itu memang tumbuh 200%, tetapi secara nominal nilainya tidak seberapa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Grup keluargamu ramai membahas kabar penemuan obat baru. Sikap mana yang mencerminkan skeptisisme yang sehat?",
+        "options": [
+          "Menolaknya karena berita apa pun pasti punya kepentingan",
+          "Menganggapnya salah karena belum ada buktinya",
+          "Belum memercayainya selama buktinya belum memadai",
+          "Memercayainya dulu sambil menunggu ada bantahan"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang yang skeptis secara sehat masih terbuka untuk percaya, asalkan buktinya cukup. Menolak semua berita terasa kritis, padahal itu sinisme, karena bukti sebaik apa pun tidak lagi diberi kesempatan.",
+        "evidence_quote": "menunda keyakinan sampai ada bukti yang memadai",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/08_bahasa-dan-retorika-dalam-penalaran.html": [
+      {
+        "question": "Kata \"wafat\" dan \"mampus\" sama-sama menyatakan bahwa seseorang meninggal, tetapi pendengar bereaksi sangat berbeda. Lapisan makna mana yang membuat reaksinya berbeda?",
+        "options": [
+          "Konotasi, karena salah satu kata itu tidak punya makna harfiah",
+          "Konotasi, karena nilai rasa yang melekat pada keduanya berlainan",
+          "Denotasi, karena makna kamus kedua kata itu saling bertentangan",
+          "Denotasi, karena peristiwa yang dirujuk oleh keduanya berlainan"
+        ],
+        "answer_index": 1,
+        "explanation": "Peristiwa yang dirujuk sama, jadi makna harfiahnya tidak bertentangan. Yang membedakan adalah perasaan dan asosiasi yang melekat pada tiap kata. Di lapisan inilah pilihan kata bisa menggiring reaksi tanpa mengubah faktanya.",
+        "evidence_quote": "Perasaan, asosiasi, atau nilai budaya yang melekat pada kata tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah memo kantor menyebut pemecatan 200 orang sebagai \"penyegaran struktur tim\". Efek apa yang paling mungkin diharapkan dari pilihan kata itu?",
+        "options": [
+          "Kebencian pembaca terbangun terhadap orang yang dipecat",
+          "Penolakan emosional mereda dan fakta pahitnya tersamar",
+          "Pembaca terjebak mengakui anggapan yang belum terbukti",
+          "Klaim memo itu tampak didukung pihak lain yang tak disebut namanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Mengganti istilah yang menyakitkan dengan istilah halus adalah eufemisme, dan tujuannya meredam resistensi atau menutupi kenyataan pahit. Membangun kebencian adalah tujuan disfemisme, yang arah penggantian katanya berlawanan.",
+        "evidence_quote": "Mengurangi resistensi emosional atau menyembunyikan fakta yang pahit.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penulis mengganti beberapa istilah di naskahnya. Penggantian mana yang tergolong disfemisme?",
+        "options": [
+          "\"Orang miskin\" menjadi \"warga prasejahtera\"",
+          "\"Penjara\" menjadi \"lembaga pemasyarakatan\"",
+          "\"Perang\" menjadi \"operasi pengamanan\"",
+          "\"Penggemar\" menjadi \"pemuja buta\""
+        ],
+        "answer_index": 3,
+        "explanation": "Disfemisme memilih kata yang lebih kasar untuk merendahkan pihak yang dibicarakan. Tiga penggantian lainnya bergerak ke arah sebaliknya, yaitu melunakkan istilah yang terasa berat, sehingga termasuk eufemisme.",
+        "evidence_quote": "disfemisme menggunakan kata-kata yang lebih kasar atau negatif untuk merendahkan sesuatu atau seseorang",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kalimat mana yang terdengar meyakinkan, padahal menyediakan jalan bagi pembicaranya untuk mengelak ketika dimintai bukti?",
+        "options": [
+          "\"Program yang busuk dan keji ini akan meracuni masa depan kita.\"",
+          "\"Program ini berjalan di 40 dari 50 sekolah, menurut laporan dinas.\"",
+          "\"Banyak kalangan menilai program ini barangkali yang terbaik.\"",
+          "\"Apakah kamu masih suka menghalangi program ini?\""
+        ],
+        "answer_index": 2,
+        "explanation": "\"Banyak kalangan\" tidak menunjuk siapa pun dan \"barangkali\" memberi jalan keluar, ciri khas kata-kata musang. Kalimat dengan \"busuk\" dan \"keji\" memang tanpa bukti juga, tetapi cara kerjanya lewat emosi, dan pembicaranya terang-terangan menyerang.",
+        "evidence_quote": "tampak memberikan klaim yang kuat, tetapi sebenarnya memberikan jalan keluar bagi pembicara untuk mengelak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam jumpa pers, seseorang bertanya, \"Kapan wali kota akan berhenti menutupi data banjir?\" Wali kota menjawab, \"Mulai besok.\" Apa akibat dari jawaban itu?",
+        "options": [
+          "Ia ikut mengakui bahwa data banjir selama ini ditutupi",
+          "Ia lolos dari jebakan karena jawabannya singkat dan jelas",
+          "Ia membuktikan bahwa data banjir sudah lama dibuka",
+          "Ia membantah tuduhan bahwa data banjir pernah ditutupi"
+        ],
+        "answer_index": 0,
+        "explanation": "Kata \"berhenti\" hanya masuk akal jika penutupan data memang sedang terjadi, padahal itu belum dibuktikan. Menjawab dengan waktu apa pun berarti ikut mengakuinya. Jawaban yang singkat dan lugas pun tidak membebaskannya dari asumsi itu.",
+        "evidence_quote": "Pertanyaan ini menjebak lawan bicara dalam asumsi yang belum tentu benar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Singkirkan semua kata sifat dari empat kalimat berikut. Kalimat mana yang masih menyisakan fakta untuk diperiksa?",
+        "options": [
+          "Jalan itu mengerikan, kejam, berbahaya, dan amat menakutkan bagi kita",
+          "Jalan baru itu luar biasa, indah, membanggakan, dan sangat istimewa",
+          "Proyek jalan itu buruk, busuk, memalukan, dan sungguh mengecewakan",
+          "Jalan yang megah itu menghubungkan pasar induk dengan terminal kota"
+        ],
+        "answer_index": 3,
+        "explanation": "Tanpa kata \"megah\", klaim bahwa jalan itu menghubungkan pasar dengan terminal tetap ada dan bisa diuji. Tiga kalimat lain runtuh begitu kata sifatnya dibuang, tanda bahwa isinya hanya retorika. Hal ini berlaku juga untuk pujian, sebab kata sifat yang manis sama-sama bisa menutupi kekosongan.",
+        "evidence_quote": "Jika tidak ada yang tersisa, maka pernyataan tersebut hanyalah retorika.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penjual berkata, \"Orang tua yang sayang anak pasti membeli ensiklopedia ini. Kamu sayang anakmu, kan?\" Di mana kelemahan logika ucapan itu?",
+        "options": [
+          "Pendengar dituduh pernah menelantarkan anaknya sebelum percakapan itu",
+          "Istilah yang kasar diganti dengan kata \"sayang\" supaya terdengar halus",
+          "Hubungan antara rasa sayang dan membeli ensiklopedia itu tidak jelas",
+          "Sumber klaimnya adalah sekelompok orang tua yang tidak disebut namanya"
+        ],
+        "answer_index": 2,
+        "explanation": "Sulit menyangkal rasa sayang kepada anak, dan perasaan itu dipinjam untuk mendorong pembelian. Padahal, orang bisa menyayangi anaknya tanpa membeli barang tersebut. Pertanyaan di ujungnya mirip jebakan, tetapi isinya tidak menuduh pendengar pernah berbuat salah.",
+        "evidence_quote": "Namun secara logika, tidak ada hubungan kausalitas yang jelas antara",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebotol sirop diberi label \"Dibuat hanya dari bahan alami\". Andaikan label itu jujur, apa yang bisa kamu simpulkan?",
+        "options": [
+          "Label itu setidaknya menjamin siropnya bebas dari lemak jenuh",
+          "Sirop itu lebih sehat daripada sirop yang tidak berlabel alami",
+          "Label itu belum menunjukkan apakah siropnya menyehatkan",
+          "Sirop itu rendah gula, sebab gula tidak tergolong bahan alami"
+        ],
+        "answer_index": 2,
+        "explanation": "Gula, garam, dan lemak jenuh juga bahan alami, jadi label tersebut bisa jujur sekaligus menyesatkan. Jebakannya ada pada konotasi: kata \"alami\" menimbulkan kesan sehat yang sebenarnya tidak pernah diklaim.",
+        "evidence_quote": "gula, garam, dan lemak jenuh juga merupakan bahan alami",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang calon bupati berjanji mewujudkan \"keadilan bagi petani\". Langkah mana yang paling membantu agar janji itu dapat dinilai?",
+        "options": [
+          "Menanyakan wujud konkret keadilan itu bagi petani saat ini",
+          "Meminta calon itu mengulang janjinya secara terbuka di depan petani",
+          "Mengganti kata keadilan dengan kesejahteraan agar lebih netral",
+          "Mencari makna kata keadilan di kamus lalu memakainya sebagai ukuran"
+        ],
+        "answer_index": 0,
+        "explanation": "Kata abstrak bisa diisi arti apa saja oleh pendengar, jadi mintalah definisi operasional: apa artinya secara spesifik dalam konteks sekarang. Definisi kamus tetap umum, dan \"kesejahteraan\" sama abstraknya, sehingga janji itu belum juga bisa diuji.",
+        "evidence_quote": "tanyakan apa definisi spesifiknya mengenai hal itu dalam konteks sekarang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu menolak setiap pidato yang bahasanya indah karena menganggapnya manipulasi. Penilaian mana yang tepat tentang sikap ini?",
+        "options": [
+          "Tepat, sebab bahasa yang indah menandakan fondasi argumen yang sudah retak",
+          "Keliru, sebab bahasa indah boleh saja selama argumennya tetap diperiksa",
+          "Tepat, sebab retorika baru dipakai orang ketika argumennya kekurangan bukti",
+          "Keliru, sebab bahasa yang indah menandakan pembicara yang menguasai logika"
+        ],
+        "answer_index": 1,
+        "explanation": "Keindahan bahasa dan kekuatan logika adalah dua hal terpisah. Pidato yang indah bisa berisi argumen kukuh maupun rapuh, jadi menolaknya atau memercayainya hanya karena gaya bahasa sama-sama melewatkan pemeriksaan argumen.",
+        "evidence_quote": "Berpikir kritis tidak melarang bahasa yang indah atau retorika.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_pemecahan-masalah-secara-sistematis.html": [
+      {
+        "question": "Sebuah toko sering dikeluhkan pembeli. Rumusan masalah mana yang bebas dari solusi terselubung?",
+        "options": [
+          "Toko kita belum punya aplikasi untuk mengatur antrean",
+          "Kasir kita kurang mendapat pelatihan melayani pembeli",
+          "Toko kita hanya punya 2 mesin kasir, padahal idealnya 4",
+          "Antrean kasir rata-rata 20 menit, padahal targetnya 5 menit"
+        ],
+        "answer_index": 3,
+        "explanation": "Rumusan yang baik menunjukkan jarak antara kenyataan dan target, lalu membiarkan penyebabnya tetap terbuka. Kata \"belum punya\", \"hanya punya\", dan \"kurang mendapat\" terdengar seperti masalah, padahal sudah menentukan obatnya: buat aplikasi, beli mesin, atau adakan pelatihan.",
+        "evidence_quote": "Hindari mendefinisikan masalah dalam bentuk solusi yang terselubung.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat mendefinisikan masalah dengan 5W1H, sebuah tim mengisi bagian Why dengan \"karena mesin cetaknya sudah tua\". Mengapa isian itu kurang tepat untuk tahap ini?",
+        "options": [
+          "Bagian Why menanyakan pihak yang terkena dampak dari masalah itu",
+          "Bagian Why menanyakan jarak antara keadaan sekarang dan target ideal",
+          "Bagian Why menanyakan alasan masalah itu harus segera diselesaikan",
+          "Bagian Why menanyakan alur kejadian sampai masalah itu terbentuk"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam 5W1H, Why menggali urgensi: apa ruginya bila dibiarkan. Mencari penyebab lewat rangkaian kata mengapa adalah pekerjaan 5 Whys di tahap analisis berikutnya, sehingga keduanya mudah tertukar. Alur terbentuknya masalah masuk ke How.",
+        "evidence_quote": "Mengapa situasi ini harus segera diselesaikan dan tidak boleh dibiarkan?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Paket sering terlambat karena kurir berangkat siang. Kurir menunggu barang dikemas, pengemas menunggu daftar pesanan, dan daftar itu telat karena tidak ada petugas cetak yang dijadwalkan pagi. Tindakan mana yang paling mungkin mencegah keterlambatan berulang?",
+        "options": [
+          "Memberi potongan harga kepada pembeli yang paketnya telat",
+          "Menambah pengemas agar barang lebih cepat siap dikirim",
+          "Menetapkan petugas cetak daftar pesanan untuk pagi hari",
+          "Meminta kurir memakai rute yang lebih cepat pada siang hari"
+        ],
+        "answer_index": 2,
+        "explanation": "Rangkaian mengapa berujung pada jadwal petugas cetak, jadi di situlah akar masalahnya. Menambah pengemas terasa masuk akal, tetapi mereka tetap akan menunggu daftar yang sama. Tindakan yang hanya menyentuh gejala membuat gangguan mudah terulang.",
+        "evidence_quote": "tanpa menyentuh akar masalahnya, gangguan yang sama kemungkinan besar akan terulang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap kali ketua tim mengusulkan ide, anggota lain langsung ikut setuju sehingga gagasannya itu-itu saja. Cara mana yang dirancang untuk mengatasi pola ini?",
+        "options": [
+          "Setiap orang memberi skor pada ide yang diusulkan ketua",
+          "Setiap orang mencari contoh solusi dari industri yang lain",
+          "Setiap orang melontarkan ide di forum tanpa saling menilai",
+          "Setiap orang menulis idenya sendiri sebelum tim berdiskusi"
+        ],
+        "answer_index": 3,
+        "explanation": "Pola ikut setuju seperti ini adalah groupthink. Brainwriting mencegahnya karena gagasan sudah tertulis sebelum pengaruh kelompok bekerja. Brainstorming memang menunda penilaian, tetapi idenya tetap disampaikan bersama-sama sehingga orang masih bisa terbawa suara ketua.",
+        "evidence_quote": "tuliskan gagasan secara mandiri sebelum didiskusikan bersama kelompok demi menghindari jebakan *groupthink*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tim sedang mengumpulkan ide sebanyak mungkin. Seorang anggota langsung menghitung biaya setiap ide dan mencoret yang mahal. Apa kekeliruannya?",
+        "options": [
+          "Ia mencari akar masalah pada tahap yang dipakai untuk memilih solusi",
+          "Ia memakai biaya, padahal kriteria itu terlalu subjektif untuk memilih",
+          "Ia berpikir konvergen pada tahap yang membutuhkan cara divergen",
+          "Ia berpikir divergen pada tahap yang membutuhkan cara konvergen"
+        ],
+        "answer_index": 2,
+        "explanation": "Menimbang dan mencoret adalah kerja konvergen, yang tempatnya setelah daftar alternatif terkumpul. Biaya sendiri adalah kriteria yang sah dalam matriks keputusan, jadi masalahnya terletak pada waktu pemakaiannya. Menilai terlalu dini membuat kemungkinan bagus hilang sebelum dijelajahi.",
+        "evidence_quote": "Menampung seluruh ide yang muncul tanpa perlu dihakimi atau dinilai terlebih dahulu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memilih laptop dengan bobot harga 0,6, daya tahan 0,3, dan desain 0,1. Skor laptop A berturut-turut 5, 8, dan 9. Skor laptop B berturut-turut 8, 6, dan 5. Mana yang dipilih menurut matriks keputusan?",
+        "options": [
+          "Laptop B, dengan total skor 7,1 berbanding 6,3",
+          "Laptop B, dengan total skor 8 berbanding 5",
+          "Laptop A, dengan total skor 22 berbanding 19",
+          "Laptop A, dengan total skor 7,3 berbanding 6,3"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalikan setiap skor dengan bobotnya, lalu jumlahkan. A memperoleh 3,0 + 2,4 + 0,9 = 6,3, sedangkan B memperoleh 4,8 + 1,8 + 0,5 = 7,1. Tanpa bobot, A tampak menang 22 berbanding 19, karena harga yang paling penting dianggap setara dengan desain.",
+        "evidence_quote": "Total Skor ($S$) untuk setiap alternatif dapat dihitung dengan rumus:",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam sebuah matriks keputusan, Solusi A keluar sebagai pilihan terbaik, padahal Solusi B jauh lebih unggul pada satu kriteria yang bobotnya besar. Bagaimana hal ini bisa terjadi?",
+        "options": [
+          "Matriks mendahulukan solusi yang menang di kriteria terbanyak",
+          "Kelebihan A di kriteria lain cukup untuk menutup selisih itu",
+          "Bobot dipakai hanya ketika total skor kedua solusi seimbang",
+          "Kriteria tempat B unggul dikeluarkan dari hitungan total skor"
+        ],
+        "answer_index": 1,
+        "explanation": "Keputusan mengikuti jumlah skor berbobot dari semua kriteria, jadi kekalahan di satu kriteria bisa ditebus di kriteria lain. Yang dihitung adalah besar totalnya. Banyaknya kriteria yang dimenangkan tidak menentukan, karena tiap kriteria bisa berbeda bobot dan selisihnya.",
+        "evidence_quote": "adalah pilihan terbaik meskipun Solusi B unggul dalam fitur",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah jaringan kedai kopi berencana memakai mesin pesan mandiri di 40 cabang. Kegiatan mana yang sesuai dengan tahap Do dalam siklus PDCA?",
+        "options": [
+          "Menetapkan target waktu antre setelah mesin dipakai",
+          "Menjadikan mesin itu bagian dari standar tiap cabang",
+          "Memasang mesin itu di seluruh cabang",
+          "Memasang mesin itu di dua cabang dahulu"
+        ],
+        "answer_index": 3,
+        "explanation": "Tahap Do menjalankan rencana sebagai proyek percontohan berskala kecil, dan dua dari 40 cabang cocok dengan ukuran itu. Penetapan target termasuk Plan, sedangkan standardisasi menunggu tahap Act setelah hasilnya terbukti baik.",
+        "evidence_quote": "Jalankan rencana dalam skala kecil (pilot project).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Uji coba jadwal kerja baru selesai, dan tahap Check menunjukkan target yang ditetapkan di awal tidak tercapai. Apa yang dilakukan pada tahap Act?",
+        "options": [
+          "Menurunkan target, lalu menetapkan jadwal itu sebagai standar",
+          "Kembali menyusun rencana, lalu menjalankan siklusnya lagi",
+          "Menutup siklusnya, lalu mencatat jadwal itu sebagai kegagalan",
+          "Memperluas uji coba, lalu menunggu hasilnya mendekati target"
+        ],
+        "answer_index": 1,
+        "explanation": "Act adalah titik cabang: solusi yang berhasil distandardisasi, sedangkan yang gagal membawa tim kembali ke Plan. Menurunkan target setelah melihat hasil terasa praktis, padahal metrik yang ditetapkan di awal kehilangan gunanya sebagai alat uji.",
+        "evidence_quote": "Jika gagal, kembali ke langkah awal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim merumuskan masalah, langsung mengumpulkan puluhan ide, memilih satu dengan matriks keputusan, mengujinya, lalu mengevaluasi hasilnya. Apa risiko terbesar dari urutan kerja ini?",
+        "options": [
+          "Solusi yang dipilih mungkin hanya menangani gejala",
+          "Pilihan solusi yang ditimbang terlalu sedikit jumlahnya",
+          "Pemilihan solusinya bersandar pada selera anggota tim",
+          "Hasil solusinya tidak pernah dibandingkan dengan kenyataan"
+        ],
+        "answer_index": 0,
+        "explanation": "Tim melewatkan analisis akar masalah, langkah yang seharusnya ada di antara perumusan dan pencarian ide. Idenya banyak, pemilihannya memakai kriteria, dan hasilnya diuji, jadi tiga risiko lain sudah ditangani. Semua kerja rapi itu tetap bisa salah sasaran bila penyebabnya belum ditemukan.",
+        "evidence_quote": "Telusuri gejala permukaan sampai kamu menemukan akar masalahnya.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/10_penalaran-etis-dan-pengambilan-keputusan-di-mana-logika-bertemu-nurani.html": [
+      {
+        "question": "Sebuah perusahaan menyusun argumen yang valid secara logika untuk menaikkan harga obat saat wabah. Apa yang sudah dipastikan oleh validitas argumen itu?",
+        "options": [
+          "Kesimpulannya memang mengikuti premis-premisnya",
+          "Kenaikan harganya memang pantas untuk dilakukan",
+          "Fakta yang dipakai di dalam premisnya memang benar",
+          "Prinsip moral di dalam premisnya bisa diterima"
+        ],
+        "answer_index": 0,
+        "explanation": "Validitas hanya memeriksa cara berpikir, yaitu apakah kesimpulan mengikuti premisnya. Pantas atau tidaknya sebuah tindakan adalah wilayah etika, sedangkan kebenaran fakta dan prinsipnya perlu diperiksa tersendiri. Karena itu, argumen yang rapi masih bisa membawa kita ke arah yang tidak layak ditempuh.",
+        "evidence_quote": "Logika memberi tahu kita *bagaimana* cara berpikir yang benar (validitas)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "\"Pabrik itu membuang limbah beracun ke sungai dan membuat warga yang meminum airnya sakit. Jadi, pembuangan limbah itu harus dihentikan.\" Premis apa yang perlu ditambahkan agar argumen etis ini lengkap?",
+        "options": [
+          "Pabrik itu sudah lama tahu bahwa limbahnya berbahaya bagi warga",
+          "Pabrik itu wajib segera mencari cara lain mengolah limbahnya",
+          "Sebagian besar warga di hilir belum memiliki sumber air lain",
+          "Membahayakan kesehatan orang lain adalah tindakan yang salah"
+        ],
+        "answer_index": 3,
+        "explanation": "Argumen tersebut baru punya fakta dan kesimpulan. Yang kurang adalah premis normatif, yaitu aturan umum tentang benar dan salah. Fakta tambahan bahwa pabrik sudah lama tahu terasa menguatkan, tetapi belum menyatakan aturan moral yang dilanggar. Kewajiban mencari cara lain mengolah limbah adalah keputusan khusus untuk pabrik itu, jadi letaknya di kesimpulan.",
+        "evidence_quote": "Aturan umum tentang apa yang benar atau salah.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kebijakan A memberi manfaat 3 poin kepada 10 orang dan merugikan 2 orang lain masing-masing 5 poin. Kebijakan B memberi manfaat 1 poin kepada 10 orang yang sama tanpa merugikan siapa pun. Mana yang dipilih seorang utilitarian?",
+        "options": [
+          "Keduanya setara, sebab jumlah penerima manfaatnya sama-sama 10 orang",
+          "Kebijakan A, sebab total manfaat bersihnya 20 poin dan B 10 poin",
+          "Kebijakan B, sebab manfaat dan bebannya dibagikan lebih merata",
+          "Kebijakan B, sebab kebijakan itu dijalankan tanpa ada korban"
+        ],
+        "answer_index": 1,
+        "explanation": "Utilitarianisme membandingkan jumlah utilitas: A menghasilkan 30 dikurangi 10, yaitu 20, sedangkan B hanya 10. Menolak A karena ada korban atau karena bebannya timpang adalah pertimbangan yang masuk akal, tetapi itu datang dari lensa hak dan keadilan.",
+        "evidence_quote": "kebaikan terbesar untuk jumlah orang terbanyak",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang akuntan menolak memalsukan laporan, padahal pemalsuan itu bisa menyelamatkan pekerjaan 50 orang. Alasan mana yang mencerminkan deontologi?",
+        "options": [
+          "\"Manfaatnya terlalu kecil dibandingkan dengan kerugiannya.\"",
+          "\"Berbohong melanggar kewajiban moral, apa pun hasilnya.\"",
+          "\"Jika terbongkar, lebih banyak orang yang akan menderita.\"",
+          "\"Orang yang berintegritas tidak akan melakukan hal ini.\""
+        ],
+        "answer_index": 1,
+        "explanation": "Deontologi menilai tindakan dari kepatuhannya pada kewajiban, terlepas dari akibatnya. Menghitung siapa yang akan menderita berujung pada sikap yang sama, tetapi jalannya utilitarian. Merujuk pada sosok berintegritas memakai etika kebajikan.",
+        "evidence_quote": "Fokus pada aturan dan kewajiban moral, terlepas dari hasilnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu melihat atasan merundung rekan kerjamu dan bingung harus bersikap bagaimana. Pertanyaan mana yang akan diajukan oleh etika kebajikan?",
+        "options": [
+          "Aturan mana yang wajib dipatuhi siapa pun di posisiku?",
+          "Pilihan mana yang manfaat totalnya paling besar bagi kantor?",
+          "Siapa saja yang akan terkena dampak dari pilihanku ini?",
+          "Apa yang akan dilakukan orang yang berani di posisiku?"
+        ],
+        "answer_index": 3,
+        "explanation": "Etika kebajikan memusatkan perhatian pada karakter: ingin menjadi orang seperti apa kamu lewat keputusan ini. Pertanyaan tentang manfaat total milik utilitarianisme, pertanyaan tentang aturan milik deontologi, dan daftar pihak terdampak dipakai untuk mengenali stakeholder.",
+        "evidence_quote": "Fokus pada menjadi orang seperti apa kita jika mengambil keputusan tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Situasi mana yang paling tepat disebut dilema etika?",
+        "options": [
+          "Menjaga rahasia sahabat atau jujur kepada orang tuanya yang khawatir",
+          "Mengembalikan dompet temuan atau memakai uangnya untuk berbelanja",
+          "Mengambil kerja yang dekat rumah atau yang gajinya sedikit lebih besar",
+          "Menerima nilai rendah atau menyalin jawaban teman ketika ujian"
+        ],
+        "answer_index": 0,
+        "explanation": "Dilema etika mempertemukan dua nilai yang sama-sama benar, di sini kesetiaan dan kejujuran. Memakai uang temuan atau menyalin jawaban memang menggoda, tetapi salah satu pilihannya jelas keliru. Memilih tempat kerja lebih menyangkut selera dan kebutuhan.",
+        "evidence_quote": "Dilema etika muncul ketika dua nilai moral yang benar saling bertabrakan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tempat pembuangan sampah akan melayani 100.000 warga kota, sementara seluruh bau dan pencemarannya ditanggung satu desa kecil. Total manfaatnya diperkirakan jauh melebihi total kerugiannya. Bagaimana hasilnya bila rencana ini diuji dengan lensa utilitas dan keadilan?",
+        "options": [
+          "Lemah pada uji utilitas dan juga pada uji keadilan",
+          "Kuat pada uji utilitas dan juga pada uji keadilan",
+          "Kuat pada uji utilitas, lemah pada uji keadilan",
+          "Kuat pada uji keadilan, lemah pada uji utilitas"
+        ],
+        "answer_index": 2,
+        "explanation": "Uji utilitas melihat apakah banyak orang mendapat manfaat, dan di sini total manfaatnya melebihi kerugian. Uji keadilan melihat pembagian beban, dan di sini semuanya jatuh ke satu desa. Karena itulah memakai lebih dari satu lensa membantu: masalah yang lolos di satu uji bisa terlihat di uji lain.",
+        "evidence_quote": "Apakah beban dan manfaat dibagikan secara merata?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tim perancang mobil otonom mengusulkan, \"Hitung saja peluang selamat tiap orang, lalu pilih angka terbaik. Urusan etikanya selesai.\" Apa keberatan yang tepat terhadap usulan ini?",
+        "options": [
+          "Lensa utilitarian melarang nyawa penumpang dibandingkan dengan pejalan kaki",
+          "Pertimbangan moral berlaku bagi pengemudi manusia, mesin dikecualikan",
+          "Nilai moral sebuah keputusan tidak habis dijelaskan oleh statistik",
+          "Prinsip deontologi meminta jumlah korban dihitung lebih teliti lagi"
+        ],
+        "answer_index": 2,
+        "explanation": "Angka peluang membantu, tetapi masih tersisa pertanyaan seperti bolehkah kendaraan sengaja mengorbankan penumpangnya. Prinsip semacam itu tidak muncul dari hitungan. Membandingkan jumlah korban justru cara kerja lensa utilitarian, jadi lensa itu tidak melarangnya.",
+        "evidence_quote": "\\text{Nilai Etis} \\neq \\text{Hanya Probabilitas Statistik}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam rapat tentang pungutan liar, seseorang berkata, \"Benar atau salah itu tergantung masing-masing orang, jadi tidak perlu dibahas.\" Apa bahaya utama dari cara berpikir ini?",
+        "options": [
+          "Kepentingan orang banyak didahulukan sehingga hak individu terlanggar",
+          "Satu langkah kecil dianggap akan berujung pada bencana yang besar",
+          "Diskusi kritis berhenti dan orang sulit dimintai pertanggungjawaban",
+          "Karakter pembicara diserang sehingga isi argumennya terabaikan"
+        ],
+        "answer_index": 2,
+        "explanation": "Ini relativisme ekstrem: kalau semua penilaian moral dianggap urusan pribadi, tidak ada lagi dasar bersama untuk mengkritik pungutan liar. Akibatnya, pembahasan berhenti dan pelakunya sulit dimintai pertanggungjawaban. Menyerang karakter dan meramalkan bencana adalah sesat pikir lain.",
+        "evidence_quote": "Ini berbahaya karena menghentikan diskusi kritis dan akuntabilitas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan menjelaskan mengapa pembagian lembur di kantornya tidak adil. Rekannya menjawab, \"Kamu orangnya menyebalkan, jadi usulmu tidak layak didengar.\" Apa kesalahan jawaban itu?",
+        "options": [
+          "Usulnya ditolak karena melanggar aturan yang berlaku",
+          "Usulnya ditolak tanpa ditunjukkan letak kelirunya",
+          "Usulnya dianggap sekadar soal selera tiap karyawan",
+          "Usulnya dianggap akan memicu rentetan akibat buruk"
+        ],
+        "answer_index": 1,
+        "explanation": "Rekan itu menyerang pribadi pengusul, yang dikenal sebagai ad hominem. Orang yang menyebalkan tetap bisa punya argumen yang benar soal keadilan. Yang seharusnya dibahas adalah apakah pembagian lemburnya memang timpang.",
+        "evidence_quote": "tanpa menunjukkan di mana argumennya salah",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_memahami-medan-perang-misinformasi-vs-disinformasi.html": [
+      {
+        "question": "Sebuah akun mengarang kabar bahwa sebuah bank akan tutup supaya warga panik. Tetanggamu memercayainya, lalu meneruskannya untuk memperingatkan keluarga. Bagaimana kedua tindakan itu digolongkan?",
+        "options": [
+          "Akun itu menyebar disinformasi, tetanggamu menyebar misinformasi",
+          "Akun itu menyebar malinformasi, tetanggamu menyebar misinformasi",
+          "Akun itu menyebar misinformasi, tetanggamu menyebar disinformasi",
+          "Akun itu dan tetanggamu sama-sama menyebar disinformasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Kabar yang sama bisa berganti golongan tergantung niat penyebarnya. Akun itu sengaja membuat kebohongan, sedangkan tetanggamu mengira kabarnya benar. Malinformasi tidak cocok karena golongan itu berangkat dari informasi yang nyata, padahal kabar ini karangan.",
+        "evidence_quote": "Informasi yang salah, tetapi orang yang membagikannya percaya bahwa itu benar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengunggah alamat rumah dan nomor telepon asli lawan debatnya agar orang ramai-ramai mengganggunya. Semua data itu benar. Unggahan ini tergolong apa?",
+        "options": [
+          "Malinformasi, karena fakta dipakai untuk menyakiti orang",
+          "Informasi biasa, karena seluruh isinya sesuai kenyataan",
+          "Disinformasi, karena penyebarnya sengaja berniat buruk",
+          "Misinformasi, karena penyebarannya tidak seizin pemiliknya"
+        ],
+        "answer_index": 0,
+        "explanation": "Malinformasi berisi hal yang nyata, tetapi dipakai untuk melukai. Niat buruknya memang mirip disinformasi, hanya saja disinformasi mengharuskan isinya dibuat salah. Jadi, informasi yang benar pun bisa menjadi alat untuk merugikan orang.",
+        "evidence_quote": "Informasi yang berdasarkan kenyataan tetapi digunakan untuk menyakiti seseorang atau kelompok",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah kamu menyukai beberapa unggahan tentang sebuah pola diet, berandamu dipenuhi orang yang memujinya. Apa penjelasan yang paling tepat untuk isi beranda itu?",
+        "options": [
+          "Klaim diet itu lolos pemeriksaan kebenaran di platform",
+          "Algoritma mengulang hal yang serupa dengan kesukaanmu",
+          "Kebanyakan orang kini sudah yakin dengan diet tersebut",
+          "Orang yang gagal dengan diet itu jumlahnya hanya sedikit"
+        ],
+        "answer_index": 1,
+        "explanation": "Beranda mencerminkan apa yang kamu sukai, jadi pengulangannya tidak mengukur kebenaran maupun jumlah pendukung. Kesan bahwa semua orang sudah sepakat adalah ilusi konsensus yang tumbuh di dalam ruang gema.",
+        "evidence_quote": "mempelajari apa yang kamu sukai dan memberikan lebih banyak hal serupa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sadar beranda media sosialmu hampir selalu membenarkan keyakinanmu. Kebiasaan mana yang paling langsung mengatasi masalah itu?",
+        "options": [
+          "Mengikuti lebih banyak akun yang disarankan berandamu",
+          "Mengurangi waktu menggulir layar pada malam hari",
+          "Mencari versi lengkap dari setiap video yang kamu tonton",
+          "Mengikuti media yang sudut pandangnya berlainan denganmu"
+        ],
+        "answer_index": 3,
+        "explanation": "Masalahnya adalah gelembung filter: pandangan berlawanan tersaring sehingga nalarmu jarang berlatih. Obatnya adalah memasukkan sudut pandang lain secara sengaja. Mengurangi waktu layar memberi jeda untuk berpikir, tetapi isi yang kamu lihat tetap searah.",
+        "evidence_quote": "ikuti akun atau bacalah media yang memiliki sudut pandang berbeda denganmu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu membaca berita yang membuatmu sangat setuju sampai ingin langsung membagikannya. Bagaimana langkah Stop dalam SIFT diterapkan di sini?",
+        "options": [
+          "Boleh lanjut, sebab langkah Stop ditujukan untuk rasa marah dan takut",
+          "Berhenti dulu, sebab rasa setuju yang kuat juga bisa menumpulkan nalar",
+          "Berhenti dulu, sebab berita yang kamu setujui biasanya terbukti palsu",
+          "Boleh lanjut, sebab rasa setuju menandakan beritanya cocok dengan fakta"
+        ],
+        "answer_index": 1,
+        "explanation": "Emosi kuat apa pun, termasuk setuju, adalah tanda bahwa pemeriksaan mudah terlewat. Kabar yang menyenangkan pun bisa lolos tanpa dicek. Berhenti di sini memberi waktu untuk memeriksa, tanpa memvonis beritanya palsu.",
+        "evidence_quote": "Emosi yang kuat adalah tanda bahwa nalar kritismu mudah terabaikan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kabar tentang skandal pejabat hanya beredar dari satu akun anonim. Kamu tidak menemukan media kredibel yang memberitakannya. Bagaimana sebaiknya kabar itu diperlakukan?",
+        "options": [
+          "Dicurigai dan belum dipercaya selama sumber lain belum ada",
+          "Dipercaya sementara karena media biasanya terlambat meliput",
+          "Dipercaya sementara karena pejabat itu belum membantahnya",
+          "Dinyatakan palsu karena penyebarnya menyembunyikan identitas"
+        ],
+        "answer_index": 0,
+        "explanation": "Tidak adanya liputan lain membuat kabar itu layak dicurigai, tetapi belum membuktikan bahwa isinya palsu. Memvonis palsu hanya karena akunnya anonim melompat terlalu jauh, sama seperti memercayainya hanya karena belum ada bantahan.",
+        "evidence_quote": "informasi itu patut dicurigai dan belum dapat dipercaya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menemukan situs kesehatan yang belum pernah kamu dengar. Desainnya rapi dan bahasanya meyakinkan. Cara mana yang menerapkan membaca lateral?",
+        "options": [
+          "Membaca halaman profil situs itu dari atas sampai bawah",
+          "Menilai kelengkapan menu dan mutu gambar di situs itu",
+          "Mencari pendapat situs kredibel lain tentang situs itu",
+          "Membuka tab baru untuk membaca artikel lain milik situs itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Membaca lateral berarti bergerak menyamping, keluar dari situs yang sedang dinilai. Membaca profilnya sampai habis terasa teliti, tetapi semua keterangannya tetap berasal dari pihak yang sedang kamu nilai.",
+        "evidence_quote": "Periksa apa yang dikatakan oleh situs *lain* yang kredibel tentang situs tersebut.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kredibilitas sumber dihitung dengan K ≈ (R + T) / 2, dengan R rekam jejak dan T transparansi, dalam skala 0 sampai 10. Media A punya R = 2 dan T = 10. Media B punya R = 8 dan T = 6. Mana yang lebih kredibel?",
+        "options": [
+          "Media B, dengan nilai 14 berbanding 12",
+          "Media B, dengan nilai 8 berbanding 2",
+          "Media A, dengan nilai 10 berbanding 6",
+          "Media B, dengan nilai 7 berbanding 6"
+        ],
+        "answer_index": 3,
+        "explanation": "K adalah rata-rata keduanya: A memperoleh (2 + 10) / 2 = 6, dan B memperoleh (8 + 6) / 2 = 7. Transparansi A sempurna, tetapi rekam jejaknya yang buruk menarik nilainya turun. Jadi, tampilan terbuka saja belum cukup untuk membuat sebuah sumber kredibel.",
+        "evidence_quote": "maka meskipun tampilannya transparan, kredibilitasnya ikut turun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah video banjir disebut terjadi pagi ini, tetapi kamu curiga itu rekaman lama. Langkah mana yang paling langsung menguji kecurigaanmu?",
+        "options": [
+          "Memeriksa apakah keterangan videonya memakai kata-kata bombastis",
+          "Mengamati apakah ada kedipan mata yang tampak tidak alami di video itu",
+          "Menelusuri tangkapan layarnya dengan pencarian gambar terbalik",
+          "Mengamati apakah gerak mulut orang di video sinkron dengan suaranya"
+        ],
+        "answer_index": 2,
+        "explanation": "Pencarian gambar terbalik membantu menunjukkan kapan gambar itu pertama kali muncul di internet, persis hal yang kamu ragukan. Gerak mulut dan kedipan berguna untuk mencari tanda deepfake. Rekaman lama yang asli bisa lolos dari pemeriksaan itu.",
+        "evidence_quote": "untuk melihat kapan video itu pertama kali muncul di internet",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menerima pesan berawalan \"SEBARKAN SEBELUM DIHAPUS!!!\". Dengan cara pikir probabilistik, bagaimana kamu menilai pesan itu?",
+        "options": [
+          "Pesan itu sudah terbukti hoaks, dan isinya tidak perlu diperiksa",
+          "Peluangnya sebagai hoaks tetap, karena gaya bahasa tidak berpengaruh",
+          "Peluangnya sebagai hoaks turun, karena pengirimnya tampak khawatir",
+          "Peluangnya sebagai hoaks naik, dan isinya tetap perlu diperiksa"
+        ],
+        "answer_index": 3,
+        "explanation": "Kata-kata bombastis adalah petunjuk yang menaikkan peluang hoaks. Petunjuk belum sama dengan kepastian, sebab jarang ada informasi yang bisa langsung dinilai 100% benar atau salah. Langsung memvonis hoaks melewatkan langkah verifikasi.",
+        "evidence_quote": "(misalnya, \"SEBARKAN SEBELUM DIHAPUS!!!\"), maka nilai $P(H)$ meningkat",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

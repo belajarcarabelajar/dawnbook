@@ -1,0 +1,1589 @@
+{
+  "book": "matriks-keputusan-decision-matrix",
+  "chapters": {
+    "content/01_matriks-keputusan-decision-matrix.html": [
+      {
+        "question": "Sebuah toko menambah pilihan headphone dari 5 menjadi 40 model. Apa yang diperkirakan terjadi menurut gagasan Paradox of Choice?",
+        "options": [
+          "Pembeli makin sulit memutuskan karena mutunya menurun",
+          "Pembeli lebih yakin karena bisa membandingkan banyak model",
+          "Pembeli makin sulit memutuskan karena pilihannya banyak",
+          "Pembeli lebih cepat memutuskan karena seleranya terwakili"
+        ],
+        "answer_index": 2,
+        "explanation": "Paradox of Choice menggambarkan keadaan ketika bertambahnya pilihan membuat keputusan makin berat. Mudah sekali mengira pilihan yang banyak pasti membantu, padahal setiap tambahan opsi menambah hal yang harus ditimbang.",
+        "evidence_quote": "makin banyak pilihan, makin sulit memutuskan dengan bijak",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua tempat kursus dinilai dengan dua kriteria: mutu pengajar (bobot 4) dan harga (bobot 2). Kursus P mendapat skor 3 untuk mutu dan 5 untuk harga. Kursus Q mendapat skor 5 untuk mutu dan 2 untuk harga. Kursus mana yang unggul menurut total skor berbobot?",
+        "options": [
+          "Kursus Q, dengan 24 lawan 22",
+          "Kursus Q, dengan 20 lawan 12",
+          "Kursus P, dengan 8 lawan 7",
+          "Kursus P, dengan 26 lawan 18"
+        ],
+        "answer_index": 0,
+        "explanation": "Setiap skor dikalikan bobot kriterianya, lalu dijumlahkan: P = 3 × 4 + 5 × 2 = 22, Q = 5 × 4 + 2 × 2 = 24. Kalau skor dijumlahkan begitu saja, P tampak menang 8 lawan 7 karena bobot mutu yang lebih besar terabaikan.",
+        "evidence_quote": "| Opsi A | 4 | 2 | $(4 \\times 5) + (2 \\times 3) = 26$ |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kejadian mana yang paling menggambarkan decision fatigue pada seorang manajer?",
+        "options": [
+          "Ia mengubah penilaiannya karena kabar yang baru didengarnya tadi pagi",
+          "Ia asal menyetujui usulan terakhir setelah seharian memutuskan banyak hal",
+          "Ia memilih kantor di pusat kota karena ingin perusahaannya tampak bergengsi",
+          "Ia hanya membaca ulasan yang memuji vendor yang sudah ia sukai sejak awal"
+        ],
+        "answer_index": 1,
+        "explanation": "Decision fatigue muncul karena kapasitas mental terkuras oleh keputusan yang datang beruntun. Membaca ulasan yang memuji saja adalah bias konfirmasi, sedangkan terpaku pada kabar terbaru adalah efek kebaruan.",
+        "evidence_quote": "Kapasitas mental kita terus tergerus ketika harus mengambil banyak keputusan secara beruntun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu hampir membeli laptop karena desainnya keren. Ia lalu berhenti, menuliskan kriteria, dan memberi skor pada tiap laptop. Pergeseran cara berpikir apa yang terjadi?",
+        "options": [
+          "Tetap di System 1, hanya saja dengan data yang lebih banyak",
+          "Dari System 2 yang analitis ke System 1 yang serba cepat",
+          "Dari System 2 yang intuitif ke System 1 yang analitis",
+          "Dari System 1 yang intuitif ke System 2 yang analitis"
+        ],
+        "answer_index": 3,
+        "explanation": "Tertarik pada desain adalah reaksi cepat khas System 1. Menulis kriteria dan memberi skor menuntut cara berpikir terstruktur. Jadi, System 1 bekerja cepat dan intuitif, sedangkan System 2 analitis dan terstruktur.",
+        "evidence_quote": "berpindah ke cara berpikir yang lebih analitis dan terstruktur (System 2)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pembeli tergoda blender yang sangat murah, padahal bahannya ringkih. Bagaimana pemberian skor per kriteria menahan godaan itu?",
+        "options": [
+          "Mutu bahan dinilai tersendiri sehingga kelemahannya tidak tertutup harga",
+          "Harga murah diberi skor rendah sehingga pembeli tidak mudah tergoda",
+          "Harga dikeluarkan dari kriteria sehingga tidak lagi memengaruhi hasil",
+          "Harga dan mutu dilebur menjadi satu skor sehingga keduanya seimbang"
+        ],
+        "answer_index": 0,
+        "explanation": "Karena tiap kriteria dinilai terpisah, harga yang mencolok tidak bisa menutupi mutu yang buruk. Harga murah tetap boleh mendapat skor bagus. Meleburnya dengan mutu justru menyembunyikan kelemahan yang perlu kamu lihat.",
+        "evidence_quote": "kamu mencegah satu faktor yang mencolok (seperti harga yang murah) menutupi kelemahan serius lainnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu membandingkan ponsel dari harga (rupiah), daya tahan baterai (jam), dan kenyamanan digenggam. Apa yang membuat ketiganya bisa dibandingkan dengan adil dalam matriks keputusan?",
+        "options": [
+          "Tiap faktor dijumlahkan langsung dalam satuan aslinya",
+          "Tiap faktor diubah dulu nilainya ke dalam satuan rupiah",
+          "Faktor yang tidak punya satuan dikeluarkan dari tabel",
+          "Tiap faktor dinilai dengan rentang skor yang seragam"
+        ],
+        "answer_index": 3,
+        "explanation": "Rupiah, jam, dan rasa nyaman tidak bisa dijumlahkan begitu saja. Setelah semuanya dinilai dengan skala seragam, misalnya 1 sampai 5, barulah perbandingannya setara. Faktor tanpa satuan seperti kenyamanan pun tetap bisa ikut dinilai.",
+        "evidence_quote": "Matriks keputusan menyamakan skala penilaian dari berbagai faktor yang berbeda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anggota tim memprotes pemasok yang terpilih karena merasa keputusannya tidak jelas. Apa sumbangan matriks keputusan dalam keadaan ini?",
+        "options": [
+          "Ia bisa melihat bahwa pemasok itu dipilih lewat suara terbanyak",
+          "Ia bisa menerima hasilnya karena rumusnya bebas dari penilaian orang",
+          "Ia bisa menelusuri angka penilaian yang mendasari pilihan itu",
+          "Ia bisa memastikan bahwa pemasok itu paling murah di antara semua calon"
+        ],
+        "answer_index": 2,
+        "explanation": "Angka di setiap sel memperlihatkan dasar pemikiran, sehingga orang yang ragu dapat memeriksa alasannya sendiri. Skornya tetap diberikan oleh orang, dan justru itulah yang bisa ditelusuri lewat tabel.",
+        "evidence_quote": "Setiap angka di dalam tabel memaparkan dasar pemikiran secara transparan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang CEO langsung memilih kantor di pusat kota demi gengsi, padahal ada dua calon lokasi lain. Apa kelemahan utama cara memutuskan itu?",
+        "options": [
+          "Pilihan di pusat kota belum ditambah jumlahnya",
+          "Dua calon lain belum cukup untuk dijadikan pembanding",
+          "Biaya sewa dan akses karyawan belum ikut ditimbang",
+          "Gengsi kantor belum diberi skor yang cukup tinggi"
+        ],
+        "answer_index": 2,
+        "explanation": "Gengsi langsung menjadi penentu tanpa dibandingkan dengan kebutuhan lain. Kalau biaya, akses, dan fasilitas dinilai juga, lokasi yang lebih hemat bisa saja mendapat total tertinggi.",
+        "evidence_quote": "seorang CEO mungkin saja terburu-buru memilih Sudirman hanya demi gengsi perusahaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Opsi ini kalah di kriteria yang bobotnya paling besar, jadi totalnya pasti kalah juga.\" Tanggapan mana yang paling tepat?",
+        "options": [
+          "Tepat, karena kriteria berbobot terbesar sudah menentukan urutan akhirnya",
+          "Keliru, karena keunggulan besar di kriteria lain dapat menutup selisihnya",
+          "Tepat, karena skor di kriteria berbobot kecil tidak masuk ke dalam total",
+          "Keliru, karena bobot kriteria baru dipakai saat ada dua total yang seri"
+        ],
+        "answer_index": 1,
+        "explanation": "Total skor menjumlahkan sumbangan dari setiap kriteria. Opsi yang sedikit tertinggal di kriteria terberat masih bisa menang kalau unggul jauh di kriteria lain. Bobot besar memberi pengaruh lebih, namun tidak menentukan hasil sendirian.",
+        "evidence_quote": "Opsi B menjadi pemenang meskipun skornya lebih rendah pada Kriteria 1",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Harapan mana yang paling masuk akal terhadap matriks keputusan?",
+        "options": [
+          "Penilaian subjektif berkurang karena skor tiap opsi ditentukan oleh tabel",
+          "Waktu memilih kriteria lebih singkat karena total skor akan mengoreksinya",
+          "Peluang berhasil jadi sama besar untuk setiap pilihan yang diberi angka",
+          "Peluang mengambil langkah yang bisa dipertanggungjawabkan jadi lebih besar"
+        ],
+        "answer_index": 3,
+        "explanation": "Matriks melatih disiplin berpikir dengan mengubah intuisi menjadi data terukur, dan itu memperbesar peluang memilih dengan baik. Skor dan kriterianya tetap kamu yang menetapkan, jadi tabel tidak bisa mengisi atau mengoreksinya sendiri.",
+        "evidence_quote": "peluang kamu untuk mengambil langkah terbaik yang dapat dipertanggungjawabkan akan lebih besar",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_manfaat-dan-kegunaan-matriks-keputusan.html": [
+      {
+        "question": "Sikap mana yang paling mencerminkan bias ketersediaan saat memilih jasa pengiriman?",
+        "options": [
+          "Mencoret sebuah jasa karena tarifnya melewati anggaran yang ditetapkan",
+          "Memilih sebuah jasa karena skor ketepatan waktunya paling tinggi",
+          "Menunda pilihan karena data tarif dari dua jasa belum lengkap",
+          "Mencoret sebuah jasa karena satu kejadian pahit yang masih membekas"
+        ],
+        "answer_index": 3,
+        "explanation": "Bias ketersediaan membuat ingatan yang baru atau emosional terasa lebih berbobot daripada data lainnya. Mencoret karena tarif melewati anggaran bertumpu pada batas yang jelas, jadi itu bagian dari penilaian yang wajar.",
+        "evidence_quote": "cenderung mengingat informasi yang paling baru atau yang paling membekas secara emosional",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemilik warung sering tepat menebak menu harian yang laku. Ia ingin memakai firasat yang sama untuk membeli mesin kopi seharga tabungannya selama tiga tahun. Apa masalah utamanya?",
+        "options": [
+          "Sumber daya dan risiko yang dipertaruhkan jauh lebih besar",
+          "Mesin perlu diputuskan lebih cepat daripada menu harian",
+          "Firasat hanya berguna untuk hal yang bisa diukur dengan angka",
+          "Firasatnya belum dicocokkan dengan firasat pemilik warung lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Intuisi terkadang berguna, dan tebakan soal menu menunjukkan hal itu. Keputusan yang melibatkan banyak sumber daya atau risiko tinggi berbeda, karena bertumpu pada perasaan saja sering berakhir merugikan.",
+        "evidence_quote": "mengambil keputusan besar yang melibatkan banyak sumber daya atau risiko tinggi hanya berdasarkan perasaan sering kali berakhir merugikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setahun setelah sebuah sekolah memilih aplikasi absensi, kepala sekolah yang baru menanyakan alasannya. Tim membuka lembar matriks yang dulu diisi. Manfaat matriks mana yang paling terasa di sini?",
+        "options": [
+          "Klarifikasi",
+          "Objektivitas",
+          "Dokumentasi",
+          "Prioritas"
+        ],
+        "answer_index": 2,
+        "explanation": "Lembar matriks menjadi catatan tertulis tentang alasan di balik keputusan, sehingga masih bisa dibuka lama sesudahnya. Klarifikasi adalah manfaat lain, yaitu memecah masalah rumit menjadi bagian kecil saat keputusan sedang disusun.",
+        "evidence_quote": "Menyediakan catatan tertulis mengenai alasan logis di balik setiap keputusan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang ketua panitia menentukan sendiri semua bobot kriteria supaya cepat. Manfaat matriks mana yang terlewat?",
+        "options": [
+          "Catatan tertulis tentang alasan di balik pilihan",
+          "Skor total yang menyatukan harga dan kenyamanan",
+          "Kesepakatan tim dan diskusi yang fokus pada data",
+          "Cara mengenali opsi yang gagal di kriteria wajib"
+        ],
+        "answer_index": 2,
+        "explanation": "Ikut menentukan bobot membuat anggota merasa dilibatkan, sehingga perdebatan berubah menjadi diskusi yang berfokus pada data. Catatan alasan dan hitungan total tetap ada, siapa pun yang menetapkan bobotnya.",
+        "evidence_quote": "Saat setiap anggota tim ikut menentukan bobot kriteria, mereka merasa dilibatkan dalam keputusan tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim terbiasa membandingkan 2 pemasok dengan matriks keputusan. Kini ada 20 pemasok yang harus dibandingkan. Apa yang terjadi pada cara analisisnya?",
+        "options": [
+          "Rumusnya diganti karena opsinya jauh lebih banyak",
+          "Susunan tabelnya tetap, hanya baris opsinya bertambah",
+          "Penilaiannya kembali ke intuisi karena tabel jadi rumit",
+          "Bobot kriterianya dibagi rata ke dua puluh pemasok"
+        ],
+        "answer_index": 1,
+        "explanation": "Matriks bersifat skalabel: tiap opsi dinilai dengan kriteria, bobot, dan rumus yang sama, berapa pun jumlahnya. Bobot melekat pada kriteria, jadi penambahan pemasok tidak membuatnya terbagi.",
+        "evidence_quote": "struktur analisisnya tetap konsisten dan rapi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tim memilih vendor cloud dengan bobot keamanan 50%, harga 30%, dan layanan 20%. Vendor X mendapat skor 4, 10, dan 8. Vendor Y mendapat skor 8, 6, dan 7, dengan urutan kriteria yang sama. Mana yang unggul menurut total skor berbobot?",
+        "options": [
+          "Vendor X, dengan 7,8 lawan 6,8",
+          "Vendor Y, dengan 8,0 lawan 4,0",
+          "Vendor Y, dengan 7,2 lawan 6,6",
+          "Vendor X, dengan 22 lawan 21"
+        ],
+        "answer_index": 2,
+        "explanation": "X = 4 × 0,5 + 10 × 0,3 + 8 × 0,2 = 6,6 dan Y = 8 × 0,5 + 6 × 0,3 + 7 × 0,2 = 7,2. Jumlah skor mentah membuat X tampak menang 22 lawan 21, padahal kelemahannya ada di kriteria yang paling berat.",
+        "evidence_quote": "Mereka menentukan bahwa **Keamanan Data** memiliki bobot 50%, sedangkan **Harga** hanya 30%, dan **Layanan Pelanggan** 20%.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah tim sudah menyepakati kriteria dan bobot untuk memilih gedung acara. Kalau matriks dipakai sebagaimana mestinya, apa yang dibahas pada rapat berikutnya?",
+        "options": [
+          "Urutan kepentingan antara biaya dan lokasi",
+          "Kriteria tambahan yang disukai tiap anggota",
+          "Perlu tidaknya biaya masuk dalam penilaian",
+          "Skor tiap gedung pada masing-masing kriteria"
+        ],
+        "answer_index": 3,
+        "explanation": "Kesepakatan di awal menutup perdebatan tentang hal mendasar, sehingga rapat tinggal mengisi nilai. Membuka lagi urutan kepentingan atau daftar kriteria berarti mengulang debat yang ingin dicegah.",
+        "evidence_quote": "Diskusi selanjutnya hanya berfokus pada pemberian skor untuk masing-masing opsi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Batas anggaran sebuah acara adalah Rp50 juta dan termasuk kriteria wajib. Satu paket berharga Rp70 juta, dengan fasilitas yang sangat menarik. Langkah mana yang paling menghemat waktu tim?",
+        "options": [
+          "Menilai paket itu secara penuh karena fasilitasnya menarik",
+          "Menyisihkan paket itu tanpa perlu mengulas keunggulan lainnya",
+          "Mengecilkan bobot anggaran supaya paket itu tetap bersaing",
+          "Menaikkan skor fasilitasnya supaya sebanding dengan harganya"
+        ],
+        "answer_index": 1,
+        "explanation": "Opsi yang gagal di kriteria wajib bisa langsung dikenali dan dihentikan analisisnya. Fasilitas yang menarik memang menggoda untuk dinilai dulu, padahal nilai setinggi apa pun tidak membuat harganya masuk anggaran.",
+        "evidence_quote": "kamu tidak perlu membuang waktu untuk menganalisis keunggulan lainnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang rekan menolak matriks keputusan karena menurutnya boros waktu. Penilaian mana yang paling tepat tentang pemakaian waktunya?",
+        "options": [
+          "Lebih lama di tahap awal, lebih lama pula pada pembahasan berikutnya",
+          "Lebih lama di tahap awal, lebih hemat dalam jangka panjang",
+          "Sama lamanya dengan rapat biasa, unggul dalam kerapian catatan saja",
+          "Lebih singkat di tahap awal, lebih boros saat opsi mulai dinilai"
+        ],
+        "answer_index": 1,
+        "explanation": "Menyusun kriteria dan bobot memang menambah waktu di awal, jadi keluhan rekan itu ada benarnya. Waktu tersebut terbayar karena debat tidak berulang dan opsi yang gagal cepat dikenali.",
+        "evidence_quote": "Meskipun menyusun matriks membutuhkan waktu lebih di awal, metode ini menghemat banyak waktu serta tenaga dalam jangka panjang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengurus diam-diam menaikkan skor opsi favoritnya, lalu berkata hasilnya objektif karena dihitung dengan rumus. Di mana letak kekeliruannya?",
+        "options": [
+          "Mutu hasil bergantung pada kejujuran orang yang memberi skor",
+          "Skor yang dinaikkan akan dinetralkan oleh bobot kriteria lain",
+          "Hasil hitungan baru objektif kalau bobot kriterianya dibuat sama",
+          "Rumus berbobot hanya objektif jika jumlah opsinya cukup banyak"
+        ],
+        "answer_index": 0,
+        "explanation": "Rumus hanya mengolah angka yang diberikan, sehingga skor yang direkayasa menghasilkan total yang ikut melenceng. Kerapian tabel mudah memberi kesan objektif, padahal pemikiran kritisnya tetap harus datang dari pengisinya.",
+        "evidence_quote": "Hasil akhir matriks tetap bergantung pada kejujuranmu dalam memberikan penilaian",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_anatomi-dan-komponen-utama-membedah-struktur-matriks-keputusan.html": [
+      {
+        "question": "Sebuah sekolah memilih tujuan studi wisata: museum, kebun raya, atau pabrik cokelat. Penilaiannya memakai jarak, biaya, dan manfaat belajar. Apa yang ditulis sebagai baris dalam matriks keputusan?",
+        "options": [
+          "Skor jarak, skor biaya, dan skor manfaat",
+          "Museum, kebun raya, dan pabrik cokelat",
+          "Bobot jarak, bobot biaya, dan bobot manfaat",
+          "Jarak, biaya, dan manfaat belajar"
+        ],
+        "answer_index": 1,
+        "explanation": "Baris memuat hal yang dipilih, yaitu ketiga tujuan wisata. Jarak, biaya, dan manfaat belajar adalah tolok ukur, sehingga tempatnya di judul kolom. Bobot dan skor diisikan setelah baris dan kolom ini tersusun.",
+        "evidence_quote": "Merepresentasikan daftar pilihan atau alternatif yang akan dinilai.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang mahasiswa mencari tempat tinggal dan menyusun daftar alternatif. Daftar mana yang layak masuk ke dalam satu matriks keputusan?",
+        "options": [
+          "Kos dekat kampus, harga sewa per bulan, jarak ke ruang kuliah",
+          "Kos dekat kampus, kos dekat stasiun, kontrakan bersama teman",
+          "Kos dekat kampus, motor bekas, kursus bahasa di akhir pekan",
+          "Kontrakan bersama teman, luas kamar, keamanan lingkungan sekitar"
+        ],
+        "answer_index": 1,
+        "explanation": "Alternatif harus sebanding, artinya sama-sama menjawab satu keputusan yang sedang diambil. Harga sewa dan luas kamar terasa berkaitan, padahal keduanya adalah kriteria untuk menilai tempat tinggal.",
+        "evidence_quote": "Setiap alternatif harus bersifat *comparable* (sebanding).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rumusan kriteria mana yang paling memperkecil bias saat membandingkan laptop?",
+        "options": [
+          "Baterai yang tergolong awet menurut ulasan pembeli",
+          "Lama baterai menyala dalam sekali pengisian daya",
+          "Mutu baterai secara umum dibanding merek lain",
+          "Ketahanan baterai yang memadai untuk kerja harian"
+        ],
+        "answer_index": 1,
+        "explanation": "Lama baterai menyala bersifat spesifik dan bisa diukur, jadi penilai yang berbeda akan melihat hal yang sama. Kata seperti memadai, awet, dan mutu secara umum longgar maknanya, sehingga bias lebih mudah masuk.",
+        "evidence_quote": "Semakin spesifik kriteria yang kamu tentukan, semakin minim bias yang muncul.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pekerja lapangan sangat mengandalkan daya tahan baterai. Salah satu laptop incarannya cepat sekali habis baterainya. Bagaimana hal ini dicatat dalam matriks?",
+        "options": [
+          "Bobot baterai tinggi, skor laptop itu pada baterai tinggi",
+          "Bobot baterai rendah, skor laptop itu pada baterai tinggi",
+          "Bobot baterai rendah, skor laptop itu pada baterai rendah",
+          "Bobot baterai tinggi, skor laptop itu pada baterai rendah"
+        ],
+        "answer_index": 3,
+        "explanation": "Bobot menyatakan seberapa penting kriteria bagi pengambil keputusan, sedangkan skor menyatakan seberapa baik suatu alternatif memenuhinya. Baterai yang boros menurunkan skor laptopnya. Kepentingan baterai bagi pemakainya tidak ikut turun.",
+        "evidence_quote": "nilai numerik yang menunjukkan tingkat kepentingan suatu kriteria dibandingkan dengan kriteria lainnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam matriks pemilihan pemasok, kriteria mutu berbobot 0,6 dan kriteria kemasan berbobot 0,15. Seberapa penting mutu dibandingkan kemasan bagi pengambil keputusan?",
+        "options": [
+          "0,75 kali lebih penting",
+          "0,45 kali lebih penting",
+          "4 kali lebih penting",
+          "2,5 kali lebih penting"
+        ],
+        "answer_index": 2,
+        "explanation": "Perbandingan kepentingan diperoleh dengan membagi bobot: 0,6 ÷ 0,15 = 4. Angka 0,45 adalah selisih kedua bobot dan 0,75 adalah jumlahnya. Keduanya tidak menjawab pertanyaan berapa kali.",
+        "evidence_quote": "itu berarti Kriteria A dua setengah kali lebih penting bagi keputusanmu dibandingkan Kriteria B",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat kriteria dipakai untuk memilih gedung. Tiga di antaranya sudah berbobot 0,35, 0,25, dan 0,3. Mengikuti konvensi umum, berapa bobot kriteria keempat?",
+        "options": [
+          "0,25",
+          "0,9",
+          "0,3",
+          "0,1"
+        ],
+        "answer_index": 3,
+        "explanation": "Jumlah seluruh bobot harus 1,0, sedangkan tiga bobot pertama sudah berjumlah 0,9, jadi sisanya 0,1. Angka 0,25 muncul kalau kamu membagi rata untuk empat kriteria, padahal bobot tidak harus sama besar.",
+        "evidence_quote": "Dalam konvensi umum, akumulasi seluruh bobot kriteria harus bernilai",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang kandidat meminta gaji jauh lebih tinggi daripada kandidat lain. Pada kriteria ekspektasi gaji dengan skala 1 sampai 5, bagaimana perusahaan sewajarnya memberi skor?",
+        "options": [
+          "Skor rendah, karena permintaannya terlalu berat bagi perusahaan",
+          "Skor tinggi, karena gaji besar menandakan kemampuan yang baik",
+          "Skor tinggi, karena angka gaji yang dimintanya paling besar",
+          "Skor tengah, karena gaji belum menunjukkan kemampuan kerjanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Skor menunjukkan seberapa baik alternatif memenuhi kriteria dari sudut pengambil keputusan. Permintaan gaji yang sangat tinggi berarti buruk bagi perusahaan, jadi skornya kecil walaupun angka rupiahnya besar.",
+        "evidence_quote": "ekspektasi gajinya sangat tinggi sehingga mendapat skor terendah untuk kriteria gaji (skor 1)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa sudah menetapkan bobot tiap kriteria. Ia lalu menjumlahkan skor mentah tiap opsi dan langsung menetapkan pemenangnya. Apa akibat dari cara itu?",
+        "options": [
+          "Semua kriteria berpengaruh sama besar pada hasilnya",
+          "Opsi dengan skor merata otomatis kalah dari yang lain",
+          "Kriteria yang berbobot kecil jadi hilang dari total",
+          "Kriteria yang berbobot besar terhitung dua kali"
+        ],
+        "answer_index": 0,
+        "explanation": "Hasil yang adil diperoleh dengan mengalikan skor dan bobot lebih dulu, baru menjumlahkannya. Tanpa perkalian itu, bobot yang sudah disusun tidak terpakai dan kriteria sepele setara dengan kriteria utama.",
+        "evidence_quote": "kita mengalikan skor setiap alternatif dengan bobot masing-masing kriteria terlebih dahulu, baru kemudian menjumlahkannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bobot rekrutmen: coding 50%, kerja sama 30%, gaji 20%. Total skor berbobot kandidat P adalah 3,8. Kandidat Q mendapat skor 5 untuk coding dan 1 untuk gaji. Pada skala bilangan bulat 1 sampai 5, berapa skor kerja sama terkecil agar Q melampaui P?",
+        "options": [
+          "4",
+          "2",
+          "3",
+          "5"
+        ],
+        "answer_index": 0,
+        "explanation": "Dari coding dan gaji, Q sudah punya 5 × 0,5 + 1 × 0,2 = 2,7. Skor kerja sama 3 menambah 0,9 menjadi 3,6 dan masih kalah, sedangkan skor 4 menambah 1,2 menjadi 3,9. Skor 5 juga menang, hanya saja lebih besar dari yang diperlukan.",
+        "evidence_quote": "Kemampuan *coding* (bobot 50%), kerja sama tim (bobot 30%), dan ekspektasi gaji (bobot 20%).",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Harga dan kualitas sama-sama berbobot 0,4, sedangkan kecepatan 0,2. Sebuah vendor punya skor harga tertinggi, yaitu 9, tetapi total berbobotnya paling rendah di antara tiga vendor. Penjelasan mana yang paling masuk akal?",
+        "options": [
+          "Skor harga yang tinggi berarti tarifnya paling mahal",
+          "Skor tertinggi dikurangi dulu agar perbandingannya adil",
+          "Skornya di kualitas dan kecepatan tertinggal dari vendor lain",
+          "Bobot harga mengecil dengan sendirinya saat skornya tinggi"
+        ],
+        "answer_index": 2,
+        "explanation": "Total skor menghimpun semua kriteria, jadi satu keunggulan bisa tertutup oleh kelemahan di tempat lain. Skor harga 9 menandakan harganya dinilai sangat baik, dan bobotnya tetap 0,4 berapa pun skornya.",
+        "evidence_quote": "Vendor C memegang skor Harga paling tinggi (9), tetapi total skor berbobotnya justru paling rendah (7,2).",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/04_langkah-1-identifikasi-alternatif-pilihan.html": [
+      {
+        "question": "Sebuah tim menghitung matriksnya dengan sangat teliti. Belakangan mereka sadar bahwa pemasok terbaik tidak pernah masuk daftar. Bisakah hitungan yang lebih teliti memperbaiki hasilnya?",
+        "options": [
+          "Bisa, karena bobot yang tepat akan menutup kekurangan daftar",
+          "Bisa, karena total skor akan menunjukkan opsi yang terlewat",
+          "Tidak, karena yang perlu ditambah adalah jumlah kriterianya",
+          "Tidak, karena matriks hanya memilih dari opsi yang terdaftar"
+        ],
+        "answer_index": 3,
+        "explanation": "Mutu keputusan dibatasi oleh mutu daftar alternatif. Bobot, kriteria, dan hitungan hanya bekerja pada opsi yang sudah tercantum, sehingga perbaikannya harus dimulai dari daftar itu sendiri.",
+        "evidence_quote": "Jika pilihan terbaik tidak masuk ke dalam daftarmu sejak awal, perhitungan secanggih apa pun tidak akan menghasilkan solusi terbaik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap liburan, sebuah keluarga hanya menimbang dua penginapan yang biasa mereka datangi dan tidak pernah melirik yang lain. Istilah mana yang paling tepat untuk kebiasaan ini?",
+        "options": [
+          "Decoy option",
+          "Tunnel vision",
+          "Analysis paralysis",
+          "Fatal flaw"
+        ],
+        "answer_index": 1,
+        "explanation": "Tunnel vision berarti pandangan menyempit pada satu atau dua opsi yang sudah lazim. Analysis paralysis adalah masalah sebaliknya, yaitu macet karena pilihan yang ditimbang terlalu banyak.",
+        "evidence_quote": "hanya berfokus pada satu atau dua opsi yang sudah lazim",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Saat brainstorming, seorang anggota langsung menolak setiap usul yang menurutnya kurang realistis. Apa yang keliru dari tindakannya?",
+        "options": [
+          "Ia menolak satu per satu, padahal jumlah ide cukup dibatasi tujuh",
+          "Ia menolak tanpa bobot, padahal tiap ide perlu dibobot saat muncul",
+          "Ia menilai sendirian, padahal penolakan harus lewat suara terbanyak",
+          "Ia menyaring terlalu dini, padahal ide masih perlu dikumpulkan"
+        ],
+        "answer_index": 3,
+        "explanation": "Tahap awal mengejar jumlah ide, sehingga sikap kritis ditahan dulu. Penyaringan dengan batas anggaran, waktu, dan kemampuan teknis tetap penting, dan gilirannya datang setelah semua kemungkinan tercatat.",
+        "evidence_quote": "Pada tahap awal, jangan terlalu kritis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Acara digelar 14 hari lagi dengan anggaran maksimal Rp15 juta, dan keduanya tidak bisa ditawar. Vendor P meminta Rp12 juta dan siap dalam 10 hari, Q Rp15 juta dan siap dalam 14 hari, R Rp11 juta dan siap dalam 20 hari. Vendor mana yang tetap masuk daftar alternatif?",
+        "options": [
+          "P, Q, dan R",
+          "P dan R",
+          "P saja",
+          "P dan Q"
+        ],
+        "answer_index": 3,
+        "explanation": "Batas maksimal masih meloloskan Q yang harga dan waktunya tepat di batas. R memang paling murah, tetapi baru siap setelah acara lewat, jadi batas waktu mengeluarkannya.",
+        "evidence_quote": "Identifikasi batas-batas yang tidak bisa dilanggar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam daftar alternatif katering, ada dua paket yang isinya hampir sama dari dapur yang sama. Menurut prinsip mutually exclusive, apa yang sebaiknya dilakukan?",
+        "options": [
+          "Membagi bobot kriteria secara merata pada keduanya",
+          "Menggabungkannya atau mengambil satu yang lebih baik",
+          "Menghapus keduanya karena isinya saling tumpang tindih",
+          "Mempertahankan keduanya agar daftar terlihat lengkap"
+        ],
+        "answer_index": 1,
+        "explanation": "Mutually exclusive meminta tiap opsi berdiri terpisah, sehingga dua paket yang hampir sama cukup diwakili satu. Menghapus keduanya berlebihan, karena jenis paket itu jadi hilang dari daftar.",
+        "evidence_quote": "Jika Opsi A dan Opsi B sangat mirip, gabungkan saja atau pilih salah satu yang terbaik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk mengatasi sulitnya karyawan datang ke kantor, sebuah tim mendaftar bus sewa, mobil dinas, dan motor dinas. Ketiganya jelas berbeda. Kerja jarak jauh dan tunjangan transportasi belum terpikir. Prinsip apa yang belum terpenuhi?",
+        "options": [
+          "Mutually exclusive",
+          "Batas jumlah opsi",
+          "Collectively exhaustive",
+          "Fatal flaw test"
+        ],
+        "answer_index": 2,
+        "explanation": "Ketiga opsi sudah saling lepas, tetapi semuanya berupa kendaraan dari kantor. Collectively exhaustive meminta daftar mencakup semua kategori solusi. Tiga opsi juga masih berada dalam jumlah yang ideal.",
+        "evidence_quote": "Jangan sampai ada celah solusi yang terlewatkan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Panitia mencari lokasi pasar malam. Calon lokasi mana yang gugur lewat fatal flaw test, sebelum penilaian dimulai?",
+        "options": [
+          "Lokasi yang sewanya paling mahal dan masih sesuai kemampuan",
+          "Lokasi yang area parkirnya lebih sempit daripada calon lain",
+          "Lokasi yang menurut peraturan kota terlarang untuk jual beli",
+          "Lokasi yang kurang disukai oleh sebagian anggota panitia"
+        ],
+        "answer_index": 2,
+        "explanation": "Fatal flaw test membuang opsi yang memang tidak mungkin dijalankan, misalnya karena menabrak aturan. Parkir sempit atau sewa lebih mahal hanyalah kelemahan, dan itu urusan pemberian skor nanti.",
+        "evidence_quote": "Apakah opsi ini menabrak hukum atau regulasi yang berlaku?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang staf memasukkan satu pemasok yang jelas buruk supaya pemasok kesukaannya tampak menonjol. Kesalahan apa yang ia lakukan?",
+        "options": [
+          "Decoy option, yang merusak objektivitas analisis",
+          "Analysis paralysis, yang membuat tim sulit memilih",
+          "Tunnel vision, yang menyempitkan daftar pilihan",
+          "Collectively exhaustive, yang memperpanjang daftar"
+        ],
+        "answer_index": 0,
+        "explanation": "Pilihan buruk yang dipasang agar favorit menonjol disebut decoy option atau opsi boneka, dan perbandingannya jadi kurang objektif. Tunnel vision terjadi saat perhatian hanya tertuju pada satu atau dua opsi yang sudah lazim.",
+        "evidence_quote": "Hal ini dapat merusak objektivitas analisis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah brainstorming, timmu punya 14 opsi yang semuanya terasa mungkin. Apa langkah terbaik sebelum mengisi matriks?",
+        "options": [
+          "Menyaring dulu sampai tersisa 3 sampai 7 opsi",
+          "Mengurangi kriteria agar 14 opsi cepat dinilai",
+          "Menilai semuanya agar tidak ada yang terlewat",
+          "Mengambil dua opsi yang paling dikenal oleh tim"
+        ],
+        "answer_index": 0,
+        "explanation": "Menilai belasan opsi melelahkan dan rentan bias, jadi daftar panjang perlu dipangkas lewat anggaran, waktu, dan kapasitas teknis. Memotong langsung ke dua opsi yang dikenal mengembalikanmu ke tunnel vision.",
+        "evidence_quote": "Jika lebih dari 7, proses penilaian akan terasa melelahkan dan rentan bias.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Panitia wisuda menulis daftar alternatif tempat acara. Penulisan mana yang paling memudahkan penilaian nanti?",
+        "options": [
+          "Ruangan di luar sekolah dengan paket sewa termurah",
+          "Gedung pertemuan yang cukup besar di dekat sekolah",
+          "Aula kelurahan, sewa paket sehari penuh dengan kursi",
+          "Hotel di pusat kota, paket dan ruangannya menyusul"
+        ],
+        "answer_index": 2,
+        "explanation": "Alternatif yang ditulis dengan nama dan paket yang jelas bisa langsung dicek harga serta fasilitasnya. Sebutan seperti \"gedung yang cukup besar\" masih bisa berarti banyak tempat, sehingga tiap penilai mungkin membayangkan hal berbeda.",
+        "evidence_quote": "**Tuliskan definisi secara detail.** Jangan hanya menulis \"Cloud\".",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_langkah-2-menentukan-kriteria-penilaian.html": [
+      {
+        "question": "Sebuah toko kecil memilih aplikasi kasir. Pemiliknya ingin tampilan yang keren, sedangkan tokonya hanya bisa berjalan jika stok tercatat akurat. Bagaimana kedua hal itu sebaiknya diperlakukan?",
+        "options": [
+          "Tampilan dan akurasi stok dinilai dengan kepentingan yang sama",
+          "Akurasi stok dinilai, tampilan disimpan untuk keputusan lain",
+          "Akurasi stok jadi pijakan, tampilan boleh ikut dinilai",
+          "Tampilan jadi pijakan karena pemilik yang memakai aplikasinya"
+        ],
+        "answer_index": 2,
+        "explanation": "Keinginan boleh masuk ke daftar, asalkan kriterianya berpijak pada hal yang membuat keputusan berhasil. Menyimpan tampilan untuk nanti terdengar disiplin, padahal tampilan tetap boleh ikut dinilai.",
+        "evidence_quote": "Hal-hal yang kamu inginkan boleh masuk, tetapi kriteria yang baik harus berpijak pada apa yang benar-benar dibutuhkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sekolah akan memilih pengelola kantin. Langkah mana yang paling sesuai dengan analisis pemangku kepentingan?",
+        "options": [
+          "Mencatat batas anggaran, lalu menjadikan biaya sebagai kriteria yang wajib",
+          "Menulis semua kriteria yang terpikir, lalu mengelompokkan yang fungsinya mirip",
+          "Menyalin kriteria sekolah lain yang kantinnya sudah lama berjalan baik",
+          "Menanyai siswa, guru, dan bendahara tentang hal yang penting bagi mereka"
+        ],
+        "answer_index": 3,
+        "explanation": "Analisis pemangku kepentingan dimulai dari orang yang terdampak dan mengumpulkan masukan mereka. Menulis bebas lalu mengelompokkan adalah brainstorming, sedangkan mencatat batas anggaran adalah analisis batasan.",
+        "evidence_quote": "Cari tahu siapa saja yang terdampak oleh keputusan ini dan kumpulkan masukan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah acara harus terlaksana sebelum tanggal tertentu dan tenggat itu tidak bisa ditawar. Bagaimana kedudukan waktu pengerjaan saat panitia menyusun kriteria untuk memilih vendor?",
+        "options": [
+          "Menjadi catatan di luar matriks karena sudah pasti",
+          "Menjadi bagian dari kriteria biaya agar tidak berulang",
+          "Menjadi kriteria tambahan jika kriterianya masih sedikit",
+          "Menjadi kriteria yang wajib dimuat di dalam matriks"
+        ],
+        "answer_index": 3,
+        "explanation": "Batasan nyata yang tidak bisa ditawar otomatis menjadi kriteria mutlak. Tenggat yang sudah pasti tetap perlu dimuat, karena tanpa itu matriks tidak menguji vendor terhadap tenggat.",
+        "evidence_quote": "otomatis menjadi kriteria mutlak yang wajib dimasukkan ke dalam matriks",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menyusun kriteria untuk memilih tempat kos. Pasangan kriteria mana yang paling perlu digabung atau dipilih salah satunya?",
+        "options": [
+          "Harga sewa bulanan dan keamanan lingkungan kos",
+          "Luas kamar dan banyaknya angkutan umum terdekat",
+          "Jarak ke kampus dan lama perjalanan menuju kampus",
+          "Kelengkapan dapur dan aturan jam malam penghuni"
+        ],
+        "answer_index": 2,
+        "explanation": "Jarak dan lama perjalanan mengukur hal yang hampir sama, yaitu seberapa dekat kos itu dari kampus. Pasangan lain sama-sama penting bagi penghuni, tetapi masing-masing menilai sisi yang berbeda.",
+        "evidence_quote": "Solusinya, pilih salah satu kriteria yang paling mewakili atau gabungkan keduanya menjadi satu parameter yang lebih luas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa akibatnya jika dua kriteria yang mengukur hal yang sama dibiarkan bersama dalam satu matriks?",
+        "options": [
+          "Aspek yang diukur menjadi sulit diberi skor",
+          "Satu aspek berpengaruh lebih besar dari semestinya",
+          "Skor semua alternatif menjadi sama besar",
+          "Pengaruh kedua kriteria itu saling meniadakan"
+        ],
+        "answer_index": 1,
+        "explanation": "Ini disebut double counting: aspek yang sama menyumbang nilai dua kali, sehingga alternatif yang unggul di sana mendapat keuntungan tidak adil. Pengaruh keduanya menumpuk ke arah yang sama, jadi tidak saling menghapus.",
+        "evidence_quote": "Hal ini akan memberikan bobot penilaian yang berlebih pada satu aspek secara tidak adil.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang rekan ingin mencoret kriteria \"kemudahan penggunaan\" karena tidak punya satuan seperti rupiah atau hari. Tanggapan mana yang paling tepat?",
+        "options": [
+          "Kriteria itu bisa dipakai dengan skala persepsi, misalnya 1 sampai 5",
+          "Kriteria itu bisa dipakai setelah nilainya diubah ke dalam satuan rupiah",
+          "Kriteria itu perlu dicoret karena persepsi melanggar syarat independen",
+          "Kriteria itu perlu dicoret karena matriks menuntut angka yang pasti"
+        ],
+        "answer_index": 0,
+        "explanation": "Terukur tidak harus berarti punya satuan. Hal kualitatif seperti kemudahan penggunaan dan reputasi bisa dinilai lewat skala persepsi. Syarat independen mengatur soal tumpang tindih antarkriteria, jadi tidak ada kaitannya di sini.",
+        "evidence_quote": "Kriteria harus dapat dinilai secara objektif, baik melalui pendekatan kuantitatif maupun kualitatif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga juri menilai lomba dengan kriteria \"kualitas\". Juri pertama membayangkan kerapian, yang kedua keaslian ide, yang ketiga manfaatnya. Sifat kriteria apa yang belum terpenuhi?",
+        "options": [
+          "Operasional",
+          "Proporsional",
+          "Relevan",
+          "Kuantitatif"
+        ],
+        "answer_index": 0,
+        "explanation": "Kriteria yang operasional dipahami secara seragam oleh semua orang yang terlibat. \"Kualitas\" bisa saja relevan dengan lombanya, tetapi tanpa definisi yang jelas tiap juri sebenarnya menilai hal berbeda.",
+        "evidence_quote": "Parameter penilaian harus jelas dan dapat dipahami secara seragam oleh semua orang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk memilih sistem keuangan, tim P memakai 2 kriteria dan tim Q memakai 25 kriteria. Risiko apa yang dihadapi masing-masing tim?",
+        "options": [
+          "Tim P analisisnya dangkal, tim Q matriksnya sulit dikelola",
+          "Tim P kriterianya tidak terukur, tim Q analisisnya dangkal",
+          "Tim P matriksnya sulit dikelola, tim Q analisisnya dangkal",
+          "Tim P menghitung ganda, tim Q kehabisan alternatif"
+        ],
+        "answer_index": 0,
+        "explanation": "Kriteria yang terlalu sedikit melewatkan banyak sisi keputusan, sedangkan yang terlalu banyak membuat matriks rumit. Jumlah yang ideal ada di antaranya, yaitu sekitar 5 sampai 10 kriteria.",
+        "evidence_quote": "Kriteria yang terlalu sedikit membuat analisis menjadi dangkal",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu ingin membandingkan keamanan lingkungan tiga calon rumah dalam matriks. Dasar penilaian mana yang paling cocok?",
+        "options": [
+          "Kesan ramah dari tetangga yang kamu temui",
+          "Keterangan penjual tentang suasana sekitar",
+          "Rasa tenang saat kamu pertama berkunjung",
+          "Catatan kasus kejahatan di wilayah tiap rumah"
+        ],
+        "answer_index": 3,
+        "explanation": "Data seperti ini memberi pijakan yang sama untuk semua calon rumah, sehingga bisa dibandingkan. Rasa tenang saat berkunjung hanya kesan pribadi, sehingga tidak bisa dicek dengan data.",
+        "evidence_quote": "Mengacu pada data statistik kriminalitas wilayah setempat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang suami istri berkeliling melihat rumah dulu, jatuh hati pada taman yang asri, lalu baru menyusun kriteria. Apa risiko terbesar dari urutan ini?",
+        "options": [
+          "Kriterianya tumpang tindih sehingga satu aspek dihitung dua kali",
+          "Kriterianya condong ke hal sekunder sehingga kebutuhan utama terabaikan",
+          "Kriterianya hanya kualitatif sehingga tidak bisa diberi skala",
+          "Kriterianya melebihi jumlah ideal sehingga matriks sulit dikelola"
+        ],
+        "answer_index": 1,
+        "explanation": "Kriteria yang ditetapkan sejak awal mengunci logika sebelum emosi ikut campur. Kalau urutannya dibalik, daya tarik sekunder seperti taman bisa ikut membentuk tolok ukur, padahal lokasinya mungkin jauh dari tempat kerja.",
+        "evidence_quote": "agar tidak mudah terpikat oleh aspek sekunder",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/06_langkah-3-pemberian-bobot-pada-kriteria.html": [
+      {
+        "question": "Sebuah tim akan memakai sistem persentase untuk membobot tiga kriteria. Pembagian mana yang sah dipakai?",
+        "options": [
+          "Harga 40%, mutu 30%, layanan 20%",
+          "Harga 35%, mutu 35%, layanan 35%",
+          "Harga 45%, mutu 35%, layanan 20%",
+          "Harga 50%, mutu 40%, layanan 20%"
+        ],
+        "answer_index": 2,
+        "explanation": "Seluruh bobot harus berjumlah tepat 100%, dan hanya 45 + 35 + 20 yang memenuhinya. Pembagian lain ada yang kurang, yaitu 90%, dan ada yang kelebihan, yaitu 105% dan 110%.",
+        "evidence_quote": "Semua nilai bobot yang didistribusikan harus berjumlah tepat 100% atau 1,0.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dengan skala 1 sampai 10, kamu memberi skor kepentingan 8 untuk mutu, 6 untuk harga, 4 untuk layanan, dan 2 untuk kemasan. Setelah dinormalisasi, berapa bobot harga?",
+        "options": [
+          "30%",
+          "25%",
+          "75%",
+          "60%"
+        ],
+        "answer_index": 0,
+        "explanation": "Jumlah semua skor kepentingan adalah 20, jadi bobot harga 6 ÷ 20 = 0,30 atau 30%. Angka 60% muncul kalau 6 dibagi batas atas skala, yaitu 10. Normalisasi membagi dengan jumlah skor semua kriteria.",
+        "evidence_quote": "kamu harus melakukan proses normalisasi agar jumlah seluruh bobot tepat bernilai 1,0",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Skor kepentingan sebuah tim: harga 5, mutu 3, desain 2. Tim lalu menambahkan kriteria keamanan dengan skor 10 dan menormalisasi ulang. Apa yang terjadi pada bobot harga?",
+        "options": [
+          "Turun dari 50% menjadi 40%",
+          "Naik dari 50% menjadi 75%",
+          "Tetap 50% karena skornya sama",
+          "Turun dari 50% menjadi 25%"
+        ],
+        "answer_index": 3,
+        "explanation": "Awalnya bobot harga 5 ÷ 10 = 50%. Setelah keamanan masuk, jumlah skor menjadi 20 sehingga bobotnya 5 ÷ 20 = 25%. Skor kepentingan harga memang tidak berubah, tetapi porsinya mengecil karena pembaginya membesar.",
+        "evidence_quote": "Total jumlah skor dari semua kriteria yang ada",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Empat anggota tim berbeda pendapat soal prioritas. Supaya damai, keempat kriteria diberi bobot 25%. Apa kerugian terbesar dari jalan tengah ini?",
+        "options": [
+          "Total bobotnya menyimpang dari aturan sistem persentase",
+          "Skor alternatifnya tidak dapat dikalikan dengan bobot itu",
+          "Kriteria yang sama akan terhitung dua kali dalam total skor",
+          "Hasilnya tidak lagi mencerminkan apa yang diutamakan tim"
+        ],
+        "answer_index": 3,
+        "explanation": "Bobot seragam membuat hal vital dan hal opsional berpengaruh sama besar, sehingga inti analisisnya hilang. Hitungannya sendiri tetap jalan karena 4 × 25% = 100%.",
+        "evidence_quote": "Jika semuanya dianggap sama penting, esensi dari analisis terstruktur ini akan hilang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim bingung menentukan kriteria yang paling penting. Pertanyaan mana yang paling membantu mereka?",
+        "options": [
+          "Mana yang wajib dipertahankan jika kriteria lain harus dikorbankan?",
+          "Mana yang paling sering dipakai tim lain saat memilih hal serupa?",
+          "Mana yang paling mudah diukur dengan angka oleh semua anggota tim?",
+          "Mana yang membuat opsi kesukaan kita mendapat total skor tertinggi?"
+        ],
+        "answer_index": 0,
+        "explanation": "Membayangkan pengorbanan memaksa tim melihat kebutuhan nyatanya. Kriteria yang mudah diukur belum tentu penting, dan bertanya dari sisi opsi kesukaan malah mengundang bias konfirmasi.",
+        "evidence_quote": "mana yang paling wajib dipertahankan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan memberi bobot 70% pada biaya dan 30% pada mutu saat memilih mesin. Apa yang tersirat dari pembagian itu?",
+        "options": [
+          "Mutu siap dinomorduakan demi pengeluaran yang lebih kecil",
+          "Mutu dan biaya dianggap hampir sama pentingnya",
+          "Mesin yang dipilih akan menghabiskan 70% dari anggaran",
+          "Mesin dengan skor biaya di bawah 70 langsung dikeluarkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Bobot menggambarkan prioritas, jadi porsi 70% berarti perusahaan sangat peka terhadap harga dan rela mengalah pada faktor lain. Angka itu menyatakan kepentingan, sehingga jangan dibaca sebagai porsi anggaran atau batas kelulusan.",
+        "evidence_quote": "artinya kamu sangat sensitif terhadap harga dan bersedia menomorduakan faktor kualitas demi menekan pengeluaran",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bobot keamanan 40% dan biaya 20%. Vendor P mendapat skor 3 untuk keamanan dan 9 untuk biaya. Vendor Q mendapat skor 8 untuk keamanan dan 4 untuk biaya. Skor mereka pada kriteria lain sama. Bagaimana hasil akhirnya?",
+        "options": [
+          "Vendor P unggul 1,0 poin",
+          "Vendor Q unggul 2,0 poin",
+          "Vendor Q unggul 1,0 poin",
+          "Kedua vendor bernilai sama"
+        ],
+        "answer_index": 2,
+        "explanation": "Q unggul 5 poin di keamanan, setara 5 × 0,4 = 2,0. P unggul 5 poin di biaya, setara 5 × 0,2 = 1,0. Selisihnya 1,0 untuk Q. Skor mentah membuat keduanya tampak seri, padahal keamanan berbobot dua kali lipat.",
+        "evidence_quote": "akan langsung menurunkan skor total vendor tersebut",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Laptop kesukaan seorang pembeli ternyata kalah total skor. Ia lalu menaikkan bobot desain, karena laptop itu unggul di sana, sampai hasilnya berbalik. Penilaian mana yang tepat?",
+        "options": [
+          "Ini penyesuaian wajar, karena prioritas memang boleh berubah",
+          "Ini penghitungan ganda, karena desain akhirnya dinilai dua kali",
+          "Ini normalisasi, karena bobotnya disesuaikan supaya jumlahnya pas",
+          "Ini bias konfirmasi, karena bobotnya diatur demi pilihan kesukaan"
+        ],
+        "answer_index": 3,
+        "explanation": "Tandanya terletak pada alasan perubahan: bobot naik supaya favorit menang, tanpa ada kebutuhan baru. Prioritas memang boleh berubah saat keadaan berubah, tetapi di sini yang berubah hanya keinginan atas hasilnya.",
+        "evidence_quote": "Ada kecenderungan psikologis untuk meninggikan bobot kriteria tertentu demi memenangkan opsi favorit sejak awal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk memilih ponsel, seseorang memberi bobot 20% pada \"ketahanan baterai\" dan 20% pada \"lama pakai sekali isi daya\". Apa yang sebenarnya terjadi?",
+        "options": [
+          "Urusan baterai tetap berpengaruh 20% karena maknanya mirip",
+          "Urusan baterai berpengaruh sekitar 40%, dua kali yang tertera",
+          "Pengaruh baterai turun ke 10% karena terbagi dua kriteria",
+          "Pengaruh baterai hilang karena dua kriterianya bertabrakan"
+        ],
+        "answer_index": 1,
+        "explanation": "Kedua kriteria mengukur aspek yang hampir sama, sehingga bobotnya menumpuk pada satu hal. Di tabel masing-masing tertulis 20%, padahal pengaruh gabungannya sekitar 40%.",
+        "evidence_quote": "aspek yang sama akan terhitung dua kali dan mendistorsi nilai bobot sesungguhnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tahun lalu sebuah usaha memberi bobot terbesar pada pertumbuhan. Tahun ini ekonomi lesu, dan bobot terbesar dipindahkan ke efisiensi biaya. Bagaimana menilai perubahan itu?",
+        "options": [
+          "Keliru, karena bobot yang sudah dipakai berlaku untuk tahun berikutnya",
+          "Wajar, asalkan bobot barunya dipakai konsisten selama sesi keputusan",
+          "Wajar, termasuk jika bobotnya diubah lagi ketika skor sedang dihitung",
+          "Keliru, karena pergeseran bobot antartahun adalah tanda bias konfirmasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Bobot mencerminkan strategi yang sedang berjalan, jadi boleh bergeser ketika keadaan berubah. Yang perlu dijaga adalah konsistensi dalam satu sesi, sebab bobot yang digeser di tengah penghitungan merusak objektivitas.",
+        "evidence_quote": "Perubahan seperti ini wajar, asalkan kamu tetap konsisten dan objektif selama sesi pengambilan keputusan berlangsung.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_langkah-4-menentukan-skala-dan-sistem-penilaian.html": [
+      {
+        "question": "Dalam satu matriks ada harga dalam rupiah dan kualitas layanan yang berupa opini. Kenapa keduanya perlu dikonversi ke skala yang sama?",
+        "options": [
+          "Agar bobot kedua kriteria otomatis menjadi sama besar",
+          "Agar penilaian yang berupa opini berubah menjadi fakta pasti",
+          "Agar keduanya bisa dijumlahkan menjadi satu total skor",
+          "Agar kriteria yang berupa opini bisa dikeluarkan dari matriks"
+        ],
+        "answer_index": 2,
+        "explanation": "Rupiah dan opini punya sifat berbeda, jadi keduanya baru bisa disandingkan setelah berada dalam satuan nilai yang setara. Bobot adalah urusan lain: menyamakan skala tidak membuat kepentingan kedua kriteria ikut sama.",
+        "evidence_quote": "sehingga semuanya dapat dikonversi ke dalam satuan nilai yang setara untuk dijumlahkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah matriks, skor 5 untuk kecepatan diberikan kepada produk yang sekadar memenuhi syarat. Skor 5 untuk kemudahan penggunaan hanya diberikan kepada produk terbaik. Perbaikan apa yang paling tepat?",
+        "options": [
+          "Memindahkan kriteria kecepatan ke skala 1–10",
+          "Menyetarakan makna skor 5 di dua kriteria itu",
+          "Menggabungkan kecepatan dan kemudahan jadi satu kriteria",
+          "Menaikkan bobot kecepatan supaya skornya seimbang"
+        ],
+        "answer_index": 1,
+        "explanation": "Angka yang sama seharusnya menandakan tingkat keunggulan yang setara di setiap kriteria. Mengubah bobot tidak menolong, karena arti angkanya tetap timpang.",
+        "evidence_quote": "harus merepresentasikan tingkat keunggulan yang setara dengan skor \"5\" pada aspek kemudahan penggunaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tim teknik menilai dua belas mesin yang konsumsi bahan bakarnya hanya terpaut beberapa persen. Dengan skala 1–5, hampir semuanya mendapat skor 4. Perubahan mana yang paling menolong?",
+        "options": [
+          "Menambahkan skor 0 agar mesin terlemah bisa langsung gugur",
+          "Memakai skala biner agar penilaiannya menjadi lebih tegas",
+          "Menaikkan bobot efisiensi agar skor 4 menjadi lebih berarti",
+          "Memakai skala 1–10 agar selisih kecil bisa tampak"
+        ],
+        "answer_index": 3,
+        "explanation": "Rentang yang lebih lebar memberi ruang untuk membedakan alternatif yang performanya mirip. Menaikkan bobot tidak memisahkan mereka, sebab semua skor 4 dikalikan angka yang sama.",
+        "evidence_quote": "Rentang yang lebih lebar memberikan ruang untuk membedakan skor antar-pilihan secara lebih rinci.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sedang membandingkan pemasok bahan kue. Kriteria mana yang paling cocok dinilai dengan skala biner (0 atau 1)?",
+        "options": [
+          "Kepemilikan sertifikat halal pemasok",
+          "Kecepatan rata-rata pengiriman pemasok",
+          "Kemudahan memesan lewat aplikasi pemasok",
+          "Keramahan layanan pelanggan pemasok"
+        ],
+        "answer_index": 0,
+        "explanation": "Skala biner dipakai untuk kriteria mutlak dengan dua kemungkinan jawaban, seperti punya atau tidak punya sertifikat. Keramahan, kecepatan, dan kemudahan punya tingkatan, jadi butuh rentang skor yang lebih lebar.",
+        "evidence_quote": "Skala ini khusus digunakan untuk kriteria mutlak yang hanya memiliki dua kemungkinan jawaban.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Tiga skor teratas di rubrik baterai sebuah tim adalah skor 3 untuk 5 s.d. 8 jam, skor 4 untuk 8 s.d. 12 jam, dan skor 5 untuk lebih dari 12 jam. Bagian mana yang perlu diperbaiki?",
+        "options": [
+          "Batas 8 jam, karena masuk ke skor 3 sekaligus skor 4",
+          "Satuan jamnya, karena rubrik sebaiknya memakai kata sifat",
+          "Arah skornya, karena baterai terawet mendapat angka 5",
+          "Batas 12 jam, karena masuk ke skor 4 sekaligus skor 5"
+        ],
+        "answer_index": 0,
+        "explanation": "Baterai yang tahan tepat 8 jam bisa mendapat 3 atau 4, jadi dua penilai bisa memberi skor berbeda. Tulis skor 3 sebagai 5 s.d. kurang dari 8 jam supaya setiap angka punya satu tempat.",
+        "evidence_quote": "Tahan 5 s.d. kurang dari 8 jam",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memilih AC kantor dengan skala 1–5 dan memasukkan kriteria \"Tingkat Kebisingan\". Bagaimana skor kriteria ini sebaiknya diberikan?",
+        "options": [
+          "AC paling bising mendapat 5, lalu bobot kriterianya dikecilkan",
+          "AC paling bising mendapat 5, AC paling senyap mendapat 1",
+          "AC paling senyap mendapat 3, AC paling bising mendapat 5",
+          "AC paling senyap mendapat 5, AC paling bising mendapat 1"
+        ],
+        "answer_index": 3,
+        "explanation": "Skor tinggi harus mewakili kondisi yang lebih baik, dan untuk kebisingan kondisi yang lebih baik adalah suara yang rendah. Kebisingan yang tinggi mudah tertukar dengan skor yang tinggi, padahal bising justru keadaan yang buruk.",
+        "evidence_quote": "**Skor yang lebih tinggi harus selalu merepresentasikan kondisi yang lebih baik**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Skor harga dihitung dengan rumus (harga termurah ÷ harga alternatif) × skala maksimal. Kursi termurah di daftarmu Rp600.000 dan kursi yang kamu nilai Rp800.000. Berapa skornya pada skala maksimal 5?",
+        "options": [
+          "0,75",
+          "6,67",
+          "1,25",
+          "3,75"
+        ],
+        "answer_index": 3,
+        "explanation": "600.000 ÷ 800.000 = 0,75, lalu 0,75 × 5 = 3,75. Kalau pembagiannya terbalik, hasilnya 6,67 dan melewati skala maksimal, tanda bahwa posisi kedua harga tertukar.",
+        "evidence_quote": "| Laptop A | Rp15.000.000 | (10.000.000 ÷ 15.000.000) × 5 | 3,33 |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu dan rekanmu sama-sama memberi skor 4 untuk \"Kenyamanan Kantor\". Ternyata bagimu 4 berarti nyaris sempurna, sedangkan bagi rekanmu berarti lumayan. Apa yang paling tepat dilakukan?",
+        "options": [
+          "Menuliskan deskripsi tiap skor dan menyepakatinya bersama",
+          "Menghitung ulang skornya dengan rumus normalisasi harga",
+          "Memberi bobot yang lebih besar pada kriteria kenyamanan",
+          "Mengganti skala 1–5 dengan skala 1–10 khusus untuk kriteria itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Data kualitatif diposisikan lewat kesepakatan yang berpegang pada rubrik, sehingga angka 4 berarti sama bagi semua penilai. Skala yang lebih rinci tidak menolong selama arti setiap angkanya belum tertulis.",
+        "evidence_quote": "Di sinilah deskripsi tertulis pada setiap angka skala memainkan peran penting untuk menyamakan persepsi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penilai memberi skor 3 kepada hampir semua vendor, padahal mutu layanan mereka jelas berbeda. Apa saran yang paling tepat untuknya?",
+        "options": [
+          "Menilai ulang tanpa kriteria yang perbedaannya paling mencolok",
+          "Menambah bobot layanan sampai total skor para vendor menyebar",
+          "Berani memberi skor tinggi atau rendah sesuai mutunya",
+          "Menaikkan setiap skor satu angka agar keluar dari titik tengah"
+        ],
+        "answer_index": 2,
+        "explanation": "Ini kecenderungan memusat: skor tengah terasa aman, tetapi menyembunyikan perbedaan yang nyata. Menaikkan semua skor satu angka hanya memindahkan tumpukannya, karena jarak antar-vendor tidak berubah.",
+        "evidence_quote": "beranikan diri untuk memberikan skor yang tegas, baik tinggi maupun rendah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Banyak skala penilaian dimulai dari angka 1, sedangkan angka 0 sengaja dihindari. Apa alasannya?",
+        "options": [
+          "Agar skor terendah bisa dipakai sebagai tanda alternatif gugur",
+          "Agar alternatif terlemah tetap menyumbang sedikit nilai pada total",
+          "Agar data harga tidak perlu lagi melewati tahap normalisasi",
+          "Agar jumlah bobot seluruh kriteria tetap tepat 100 persen"
+        ],
+        "answer_index": 1,
+        "explanation": "Skor 0 yang dikalikan bobot berapa pun hasilnya 0, jadi kriteria itu tidak memberi kontribusi apa-apa. Jumlah bobot diatur terpisah dan tidak dipengaruhi oleh angka awal skala.",
+        "evidence_quote": "skala penilaian dimulai dari angka 1 agar setiap alternatif tetap memberikan nilai kontribusi sekecil apa pun",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_langkah-5-perhitungan-skor-berbobot.html": [
+      {
+        "question": "Kos P mendapat skor 10 untuk dekorasi dan 5 untuk keamanan. Kos Q mendapat 5 dan 9. Bobot dekorasi 0,2 dan keamanan 0,8. Apa yang terjadi ketika jumlah skor mentah diganti dengan total skor berbobot?",
+        "options": [
+          "Posisi teratas berpindah dari Kos P ke Kos Q",
+          "Posisi teratas berpindah dari Kos Q ke Kos P",
+          "Kos Q tetap teratas dengan selisih yang lebih lebar",
+          "Kos P tetap teratas dengan selisih yang lebih lebar"
+        ],
+        "answer_index": 0,
+        "explanation": "Jumlah mentahnya 15 untuk P dan 14 untuk Q. Setelah dibobot, P = 2 + 4 = 6 dan Q = 1 + 7,2 = 8,2. Bobot membuat keamanan yang lebih penting ikut lebih menentukan hasil.",
+        "evidence_quote": "kita bisa memastikan bahwa keamanan, yang berbobot lebih tinggi, tetap memberikan pengaruh lebih besar pada keputusan akhir",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang teman memilih laptop dengan menjumlahkan skor mentah semua kriteria. Anggapan apa yang diam-diam ia pakai?",
+        "options": [
+          "Setiap skor sama akuratnya",
+          "Setiap laptop sama kuatnya",
+          "Setiap penilai sama ahlinya",
+          "Setiap kriteria sama pentingnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Tanpa bobot, satu poin di kriteria sepele bernilai sama dengan satu poin di kriteria utama. Anggapan ini jarang cocok untuk keputusan kompleks, karena prioritas tiap kriteria biasanya berbeda.",
+        "evidence_quote": "Tanpa perhitungan skor berbobot, setiap kriteria dianggap memiliki tingkat kepentingan yang sama.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pada kriteria Harga yang bobotnya 0,3, sebuah alternatif tercatat memiliki skor berbobot 2,4. Berapa skor mentahnya?",
+        "options": [
+          "8",
+          "0,72",
+          "2,7",
+          "2,1"
+        ],
+        "answer_index": 0,
+        "explanation": "Skor berbobot adalah skor mentah dikali bobot, jadi skor mentah = 2,4 ÷ 0,3 = 8. Angka 0,72 muncul kalau 2,4 dikalikan lagi dengan bobot, padahal angka 2,4 itu sudah memuat bobotnya.",
+        "evidence_quote": "adalah hasil kali antara skor mentah yang diberikan pada suatu alternatif dengan bobot kepentingan kriteria tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua tim menilai vendor yang sama dengan kriteria dan skor mentah yang persis sama. Hitungan mereka tidak ada yang keliru, tapi total skor berbobotnya berbeda. Apa penyebabnya?",
+        "options": [
+          "Mereka menetapkan prioritas kriteria yang berbeda",
+          "Mereka mengurutkan hasil akhirnya dengan arah berbeda",
+          "Mereka membandingkan jumlah vendor yang berbeda",
+          "Mereka menghitung kriterianya dengan urutan berbeda"
+        ],
+        "answer_index": 0,
+        "explanation": "Total skor hanya dibentuk oleh dua hal, yaitu skor mentah dan bobot. Kalau skor mentahnya sama, perbedaan pasti datang dari bobot. Urutan menjumlahkan tidak mengubah hasil.",
+        "evidence_quote": "$W$ adalah *Weight*, yaitu bobot tingkat kepentingan kriteria yang ditentukan pada Langkah 3.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu membandingkan empat laptop. Matriks sudah terisi lengkap dan total skor laptop pertama baru saja selesai dihitung. Apa langkah berikutnya?",
+        "options": [
+          "Menguji apakah laptop pertama tetap unggul bila bobotnya digeser",
+          "Membandingkan total itu dengan skor mentah ketiga laptop lain",
+          "Menghitung total ketiga laptop lain dengan cara yang sama",
+          "Mengurutkan kriteria laptop pertama dari skor yang tertinggi"
+        ],
+        "answer_index": 2,
+        "explanation": "Satu total belum bermakna sebelum ada pembandingnya, jadi perhitungan diulang untuk semua alternatif lalu diurutkan. Uji pergeseran bobot baru berguna setelah peringkatnya terbentuk.",
+        "evidence_quote": "Lakukan kalkulasi yang sama untuk semua alternatif lain, lalu urutkan hasilnya dari nilai tertinggi ke terendah.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Bobot empat kriteria ditulis 40%, 25%, 20%, dan 20%. Skor mentah sudah siap. Apa yang perlu dilakukan sebelum mulai mengalikan?",
+        "options": [
+          "Membedakan dua bobot 20% karena nilainya tidak boleh kembar",
+          "Mengubah skor mentah ke persen karena bobotnya memakai persen",
+          "Menaikkan bobot 40% karena kriteria utama harus melebihi separuh",
+          "Menyesuaikan bobot karena jumlahnya melewati 100%"
+        ],
+        "answer_index": 3,
+        "explanation": "40 + 25 + 20 + 20 = 105, padahal total bobot dalam persen harus tepat 100%. Dua kriteria dengan bobot sama tidak masalah selama keseluruhannya pas.",
+        "evidence_quote": "total dari seluruh bobot kriteria harus berjumlah tepat 100% atau 1.0",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pelamar mendapat skor 6 untuk tes teknis (bobot 0,7) dan 9 untuk wawancara (bobot 0,3). Berapa total skor berbobotnya?",
+        "options": [
+          "7,5",
+          "6,9",
+          "15,0",
+          "8,1"
+        ],
+        "answer_index": 1,
+        "explanation": "(6 × 0,7) + (9 × 0,3) = 4,2 + 2,7 = 6,9. Angka 7,5 adalah rata-rata biasa, sedangkan 8,1 muncul kalau kedua bobot tertukar. Hasilnya lebih dekat ke 6 karena tes teknis lebih berat.",
+        "evidence_quote": "jumlahkan seluruh skor berbobot dari setiap kriteria yang ada",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah vendor bisa menaikkan skornya 2 poin pada Keamanan (bobot 0,5) atau 3 poin pada Harga (bobot 0,3). Perbaikan mana yang lebih besar menaikkan total skornya?",
+        "options": [
+          "Harga, karena totalnya naik 0,9 lawan 0,5",
+          "Keamanan, karena totalnya naik 1,0 lawan 0,9",
+          "Harga, karena skor mentahnya naik 3 lawan 2",
+          "Sama besar, karena jumlah bobotnya tetap 1,0"
+        ],
+        "answer_index": 1,
+        "explanation": "Kenaikan total sama dengan kenaikan skor dikali bobot: 2 × 0,5 = 1,0 dan 3 × 0,3 = 0,9. Kenaikan mentah yang lebih besar bisa kalah kalau jatuh pada kriteria yang bobotnya lebih rendah.",
+        "evidence_quote": "kalikan skor mentah dengan bobot kriteria pada kolom yang sesuai",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Bobot pemilihan vendor cloud adalah keamanan 0,50, harga 0,30, dan fitur 0,20. Vendor yang lebih mahal ternyata menang. Penjelasan mana yang paling masuk akal?",
+        "options": [
+          "Vendor itu punya fitur lengkap yang memperkecil bobot harganya",
+          "Vendor itu mendapat skor harga tinggi karena tarifnya tinggi",
+          "Vendor itu unggul pada kriteria keamanan yang bobotnya paling besar",
+          "Vendor itu dinilai tanpa memasukkan harga ke dalam total skor"
+        ],
+        "answer_index": 2,
+        "explanation": "Kekurangan di harga bisa tertutup oleh keunggulan di keamanan, yang bobotnya terbesar. Harga tetap ikut dihitung, dan vendor yang mahal justru menerima skor harga yang lebih rendah.",
+        "evidence_quote": "Hal ini disebabkan oleh keunggulan Vendor A pada kriteria keamanan yang memiliki bobot penilaian paling tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua rumah incaranmu mendapat total skor 7,6 dan 7,5. Sikap mana yang paling tepat?",
+        "options": [
+          "Menambah kriteria baru sampai selisihnya melebar",
+          "Menjalankan analisis sensitivitas sebelum memutuskan",
+          "Membeli rumah berskor 7,6 karena angkanya sudah final",
+          "Membulatkan total keduanya lalu memilih yang lebih murah"
+        ],
+        "answer_index": 1,
+        "explanation": "Selisih setipis itu bisa terbalik oleh perubahan kecil pada bobot atau skor, jadi ketahanannya perlu diuji dulu. Matriks adalah alat bantu, dan skor tertinggi belum mengakhiri pertimbanganmu.",
+        "evidence_quote": "Apabila selisih skor antaralternatif sangat tipis (misalnya 7.6 vs 7.5), disarankan untuk melakukan analisis sensitivitas",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_analisis-sensitivitas-dan-validasi-hasil.html": [
+      {
+        "question": "Analisis sensitivitas diibaratkan sebagai uji gempa untuk matriks keputusan. Apa yang diguncang dan apa yang diamati?",
+        "options": [
+          "Daftar alternatif diubah, lalu jumlah kriterianya diamati",
+          "Bobot atau skor diubah, lalu peringkatnya diamati",
+          "Peringkat diubah, lalu bobot yang cocok dengannya diamati",
+          "Rumus total skor diubah, lalu ketelitian hitungannya diamati"
+        ],
+        "answer_index": 1,
+        "explanation": "Input matriks, yaitu bobot dan skor, digeser sedikit untuk melihat apakah peringkatnya bertahan. Peringkat adalah hasil yang diamati, jadi ia tidak ikut diubah dengan sengaja.",
+        "evidence_quote": "berubah ketika input (bobot kriteria atau skor penilaian) divariasikan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Bobot biaya digeser dari 30% ke 32% dan pemenang matriks langsung berganti. Bagaimana membaca hasil ini?",
+        "options": [
+          "Keputusannya sensitif, jadi kriteria biaya sebaiknya dihapus",
+          "Keputusannya tangguh, karena matriks tetap memberi satu pemenang",
+          "Keputusannya tangguh, karena pergeseran bobotnya hanya kecil",
+          "Keputusannya sensitif, jadi akurasi datanya perlu dicek lagi"
+        ],
+        "answer_index": 3,
+        "explanation": "Keputusan disebut sensitif ketika pergeseran kecil sudah cukup untuk mengubah pemenang. Langkah yang disarankan adalah kembali ke pengumpulan data, sedangkan membuang kriteria biaya hanya menutupi masalahnya.",
+        "evidence_quote": "jika perubahan kecil langsung mengacaukan peringkat alternatif, luangkan waktu kembali ke tahap pengumpulan data",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin meyakinkan klien bahwa sebuah vendor tetap terbaik meskipun biayanya naik 15%. Apa yang perlu kamu kerjakan dulu?",
+        "options": [
+          "Menghapus kriteria biaya, lalu menjumlahkan sisa skornya",
+          "Memotong total skor semua vendor sebesar 15%, lalu mengurutkannya",
+          "Menaikkan bobot pada kriteria tempat vendor itu paling unggul",
+          "Menurunkan skor biaya vendor itu, lalu melihat susunan peringkat barunya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kenaikan biaya memburukkan skor biaya vendor itu saja, jadi di situlah perubahannya dimasukkan. Memotong total semua vendor dengan persentase yang sama tidak akan mengubah urutan, sehingga tidak menguji apa pun.",
+        "evidence_quote": "Turunkan skor Lokasi B pada kriteria \"Biaya Operasional\" sesuai lonjakan biayanya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Saat bobot \"Waktu\" digeser 10%, pemenang matriks berganti. Saat bobot \"Desain\" digeser 10%, urutannya tetap. Apa yang bisa disimpulkan?",
+        "options": [
+          "Waktu berpengaruh lebih dominan pada hasil",
+          "Desain mengukur hal yang sama dengan waktu",
+          "Waktu dinilai dengan data yang kurang akurat",
+          "Desain layak menerima bobot yang paling besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Salah satu manfaat analisis ini adalah menemukan kriteria kunci, yaitu yang paling menggerakkan keputusan akhir. Hasil ini hanya bicara soal pengaruh dan belum memberi tahu apakah data waktunya akurat.",
+        "evidence_quote": "mengidentifikasi kriteria mana yang memiliki pengaruh paling dominan terhadap keputusan akhir",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Vendor P mendapat skor 9 untuk Biaya dan 5 untuk Kualitas. Vendor Q mendapat 6 dan 8. Bobot Biaya 60% diturunkan ke 40%, dan selisihnya dipindahkan ke Kualitas yang semula 40%. Bagaimana hasil barunya?",
+        "options": [
+          "Vendor P unggul 7,2 lawan 6,6",
+          "Kedua vendor seri di angka 5,6",
+          "Vendor P unggul 7,4 lawan 6,8",
+          "Vendor Q unggul 7,2 lawan 6,6"
+        ],
+        "answer_index": 3,
+        "explanation": "Dengan bobot baru 40% dan 60%, P = 3,6 + 3,0 = 6,6 dan Q = 2,4 + 4,8 = 7,2. Sebelumnya P unggul 7,4 lawan 6,8, jadi pemenangnya berganti. Hasil seri 5,6 muncul kalau kamu lupa memindahkan selisih bobotnya ke Kualitas.",
+        "evidence_quote": "selisih 10% tersebut dipindahkan ke kriteria \"Kualitas\"",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam uji break-even, peringkat pertama dan kedua di matriks Tim X bertukar setelah bobot digeser 1%. Di matriks Tim Y, pertukaran baru terjadi setelah digeser 25%. Kesimpulan mana yang tepat?",
+        "options": [
+          "Keputusan Tim X lebih aman karena perubahannya kecil",
+          "Keputusan dua tim itu setara karena sama-sama bisa terbalik",
+          "Keputusan Tim X lebih berisiko karena mudah terbalik",
+          "Keputusan Tim Y lebih berisiko karena pergeserannya besar"
+        ],
+        "answer_index": 2,
+        "explanation": "Angka break-even menunjukkan seberapa jauh bobot harus bergeser sampai hasilnya terbalik. Makin kecil angkanya, makin rapuh pemenangnya. Angka besar pada Tim Y justru kabar baik.",
+        "evidence_quote": "Jika hanya butuh perubahan sebesar 1% pada bobot untuk membalik hasil, artinya keputusanmu berisiko tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu belum yakin soal waktu kirim sebuah vendor: bisa dua hari, bisa juga tujuh hari. Kamu ingin tahu rentang hasil akhirnya. Teknik mana yang paling cocok?",
+        "options": [
+          "Uji break-even dengan mencari bobot yang menukar dua teratas",
+          "Pemeriksaan ambang batas dengan anggaran maksimal yang tersedia",
+          "Skenario what-if dengan skor terendah dan tertinggi vendor tersebut",
+          "Variasi bobot dengan menaikkan kriteria yang paling penting"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang belum pasti adalah performa vendor, jadi skornya yang digerakkan ke kemungkinan terburuk dan terbaik. Variasi bobot dan break-even menggeser tingkat kepentingan kriteria, padahal prioritasmu tidak sedang diragukan.",
+        "evidence_quote": "Ubah skor penilaian untuk alternatif tertentu ke titik terendah dan tertinggi yang mungkin terjadi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemenang matriks terasa janggal bagi tim yang paham kondisi lapangan, padahal semua perkalian sudah dicek dan tepat. Apa langkah yang paling bijak?",
+        "options": [
+          "Mengganti pemenangnya dengan alternatif yang disukai tim lapangan",
+          "Mengambil peringkat kedua sebagai jalan tengah bagi tim",
+          "Meninjau lagi bobot, skor, dan kelengkapan kriterianya",
+          "Menerima pemenangnya karena hitungannya sudah terbukti tepat"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasa janggal bisa menjadi petunjuk bahwa ada kriteria vital yang terlewat atau bobot yang kurang pas. Hitungan yang tepat hanya membuktikan aritmetikanya, sedangkan masukannya masih bisa keliru.",
+        "evidence_quote": "Jika matriks mengeluarkan keputusan yang terasa janggal atau bertentangan dengan realitas lapangan, tinjau ulang bobot dan skor.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Batas anggaran maksimal adalah Rp100 juta. Vendor K meraih total skor 8,9 dengan harga Rp120 juta, sedangkan Vendor L meraih 8,1 dengan harga Rp95 juta. Apa hasil validasi akhirnya?",
+        "options": [
+          "Vendor K gugur karena melanggar syarat mutlak",
+          "Vendor K menang karena total skornya paling tinggi",
+          "Vendor L gugur karena skornya tertinggal cukup jauh",
+          "Vendor K menang asalkan bobot harganya diturunkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Syarat mutlak diperiksa terpisah dari total skor, dan alternatif yang melanggarnya tidak layak dipilih setinggi apa pun skornya. Menurunkan bobot harga tidak membuat dana yang tersedia bertambah.",
+        "evidence_quote": "Tidak ada gunanya skor total tinggi jika opsi tersebut melanggar batas anggaran maksimal yang tersedia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemenang matriksmu bertahan meski bobot tiap kriteria digeser 20%. Ternyata kuotasi harga yang dipakai berasal dari dua tahun lalu. Apa yang masih perlu dilakukan?",
+        "options": [
+          "Mengesahkan pemenangnya karena sudah terbukti tangguh",
+          "Memperbarui data harga lalu menghitung ulang skornya",
+          "Menggeser bobot harga lebih jauh lagi sampai 40%",
+          "Menghapus kriteria harga karena datanya sudah usang"
+        ],
+        "answer_index": 1,
+        "explanation": "Uji bobot memeriksa pengaruh prioritas dan tidak memeriksa kebenaran datanya. Data mentah seperti kuotasi harga dari vendor perlu akurat dan mutakhir sebelum hasilnya dipercaya.",
+        "evidence_quote": "Pastikan data mentah untuk penilaian (seperti kuotasi harga terbaru dari vendor) memang akurat dan mutakhir.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_variasi-matriks-pugh-dan-unweighted-matrix.html": [
+      {
+        "question": "Tas P mendapat skor 5 untuk warna, gantungan, dan kemasan, tapi 1 untuk kekuatan. Tas Q mendapat 3 untuk tiga hal itu dan 5 untuk kekuatan. Bagi pembeli, kekuatan paling menentukan. Apa hasil matriks tanpa bobot?",
+        "options": [
+          "Tas P menang, meski lemah di hal terpenting",
+          "Tas Q menang, sebab kuat di hal terpenting",
+          "Tas Q menang, sebab skornya lebih merata",
+          "Kedua tas seri, sebab semua kriterianya setara"
+        ],
+        "answer_index": 0,
+        "explanation": "Jumlahnya 16 untuk P dan 14 untuk Q, jadi keunggulan di tiga hal kecil mengalahkan satu hal yang penting. Inilah risiko distorsi hasil: matriks tanpa bobot tidak tahu bahwa kekuatan lebih berarti bagi pembeli.",
+        "evidence_quote": "Pilihan yang unggul di banyak kriteria sepele bisa mengalahkan pilihan yang sangat kuat di satu kriteria yang paling menentukan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah komunitas sepakat bahwa harga, jarak, dan luas tempat sama pentingnya. Setiap calon tempat akan diberi skor 1–5. Matriks mana yang paling pas?",
+        "options": [
+          "Matriks Pugh, karena tempat acuannya belum ditentukan",
+          "Matriks Pugh, karena kriterianya hanya tiga",
+          "Matriks tanpa bobot, karena kriterianya dianggap setara",
+          "Matriks berbobot, karena skornya memakai angka 1–5"
+        ],
+        "answer_index": 2,
+        "explanation": "Kalau semua pihak sepakat setiap kriteria bernilai sama, pengali bobot tidak diperlukan. Matriks Pugh memakai simbol plus, minus, dan same terhadap sebuah acuan, sedangkan di sini tiap tempat diberi skor angka.",
+        "evidence_quote": "Cocok jika semua pemangku kepentingan sepakat bahwa setiap kriteria bernilai sama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sekolah ingin mengganti aplikasi absensinya dan memakai Matriks Pugh. Apa yang paling lazim dijadikan datum?",
+        "options": [
+          "Skor rata-rata dari semua aplikasi calon",
+          "Aplikasi absensi yang sekarang dipakai",
+          "Aplikasi khayalan yang fiturnya paling lengkap",
+          "Aplikasi calon yang harganya paling murah"
+        ],
+        "answer_index": 1,
+        "explanation": "Datum adalah titik referensi, biasanya solusi yang sudah berjalan atau kompetitor terkuat. Dengan aplikasi yang sekarang sebagai datum, setiap tanda plus berarti ada perbaikan dibanding keadaan saat ini.",
+        "evidence_quote": "Biasanya, datum adalah solusi yang sudah ada saat ini (*status quo*) atau kompetitor terkuat di pasar.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam Matriks Pugh, biaya langganan sebuah aplikasi baru lebih tinggi daripada aplikasi acuan. Simbol apa yang tepat untuk kriteria \"Biaya Langganan\"?",
+        "options": [
+          "Plus, karena angkanya lebih besar daripada acuan",
+          "Same, karena kriteria biaya belum diberi bobot",
+          "Minus, karena biayanya lebih memberatkan",
+          "Plus, karena harga tinggi menandakan mutu tinggi"
+        ],
+        "answer_index": 2,
+        "explanation": "Plus dan minus berarti lebih baik dan lebih buruk daripada datum. Angka yang lebih besar mudah dikira plus, padahal pada biaya angka besar adalah kerugian.",
+        "evidence_quote": "**(-) Minus**: Menunjukkan alternatif lebih buruk daripada datum.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada Matriks Pugh dengan lima kriteria, Alternatif P mendapat tiga plus dan dua minus. Alternatif Q mendapat dua plus dan tiga same. Mana yang skor net-nya lebih tinggi?",
+        "options": [
+          "Keduanya sama, dengan +2",
+          "P, dengan +5 lawan +2",
+          "P, dengan +3 lawan +2",
+          "Q, dengan +2 lawan +1"
+        ],
+        "answer_index": 3,
+        "explanation": "Skor net adalah jumlah plus dikurangi jumlah minus: P = 3 − 2 = +1 dan Q = 2 − 0 = +2. Kalau hanya plus yang dihitung, P terlihat unggul karena dua kelemahannya terlewat.",
+        "evidence_quote": "| **Skor Net** | **+1** | **+2** | - |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim memakai sistem yang sekarang sebagai datum. Setelah Matriks Pugh diisi, semua sistem calon mendapat skor net negatif. Apa arti hasil itu?",
+        "options": [
+          "Para calon sudah lolos karena perbedaannya dengan datum terlihat jelas",
+          "Para calon belum bisa dinilai karena skornya tidak absolut",
+          "Para calon setara karena sama-sama berada di bawah nol",
+          "Para calon secara keseluruhan masih kalah dari sistem yang sekarang"
+        ],
+        "answer_index": 3,
+        "explanation": "Net negatif berarti kelemahannya lebih banyak daripada kelebihannya dibanding datum. Hasil ini mengajak tim bertanya apakah perlu berganti atau hanya mengikuti tren. Sesama calon pun belum tentu setara, karena nilai negatifnya bisa berbeda.",
+        "evidence_quote": "Menunjukkan alternatif lebih buruk daripada datum.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah tim berdebat lama apakah kenyamanan sebuah kursi layak diberi 7 atau 7,5. Bagaimana Matriks Pugh meringankan perdebatan itu?",
+        "options": [
+          "Tim cukup memakai nilai tengah 7,25 sebagai skor kenyamanan kursi",
+          "Tim cukup menilai apakah kursi itu lebih nyaman daripada acuannya",
+          "Tim cukup menghapus kenyamanan karena sifatnya terlalu subjektif",
+          "Tim cukup menaikkan bobot kenyamanan supaya selisihnya tidak terasa"
+        ],
+        "answer_index": 1,
+        "explanation": "Membandingkan dengan acuan lebih mudah daripada menetapkan angka yang spesifik, sehingga subjektivitas skor berkurang. Kriteria yang subjektif tetap dipakai, hanya cara menilainya yang disederhanakan.",
+        "evidence_quote": "Lebih mudah menentukan apakah suatu aspek \"lebih baik\" daripada harus menetapkan angka spesifik seperti 7,5.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam pengembangan botol minum, Rancangan A mendapat plus di daya tahan dan minus di berat. Rancangan B kebalikannya. Peluang apa yang dibuka oleh Matriks Pugh di sini?",
+        "options": [
+          "Menghapus kriteria tempat kedua rancangan saling berbeda",
+          "Memilih A karena plus-nya jatuh pada kriteria yang teratas",
+          "Menggabungkan kelebihan A dan B jadi rancangan baru",
+          "Mengganti datum sampai salah satu rancangan terlihat unggul"
+        ],
+        "answer_index": 2,
+        "explanation": "Pola plus dan minus memperlihatkan letak kekuatan tiap rancangan, sehingga tim bisa merancang gabungannya. Mengutak-atik datum atau kriteria hanya mengubah tampilan hasil, sedangkan produknya tidak menjadi lebih baik.",
+        "evidence_quote": "Memungkinkan kamu melihat potensi penggabungan fitur positif dari Alternatif A dan B",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah startup punya 15 kandidat sistem kasir dan satu sistem lama. Pilihan akhirnya berdampak finansial jangka panjang. Urutan matriks mana yang paling masuk akal?",
+        "options": [
+          "Berbobot, lalu tanpa bobot, lalu Pugh",
+          "Tanpa bobot, lalu Pugh, lalu berbobot",
+          "Berbobot, lalu Pugh, lalu tanpa bobot",
+          "Pugh, lalu berbobot, lalu tanpa bobot"
+        ],
+        "answer_index": 1,
+        "explanation": "Mulai dari yang cepat untuk memangkas 15 kandidat, lalu bandingkan sisanya dengan sistem lama, dan simpan analisis terdalam untuk finalis. Memulai dari matriks berbobot berarti menghabiskan waktu untuk kandidat yang akan gugur.",
+        "evidence_quote": "mulai dari yang sederhana (unweighted) untuk menyaring, hingga yang mendalam (Weighted) untuk menetapkan pilihan terbaik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Matriks berbobot paling teliti, jadi kita pakai itu saja untuk segala keputusan.\" Tanggapan mana yang paling tepat?",
+        "options": [
+          "Matriks itu lama dikerjakan, jadi cocoknya untuk keputusan final",
+          "Ketelitian itu berlaku asalkan bobot semua kriterianya sama",
+          "Matriks tanpa bobot lebih teliti karena bebas dari distorsi",
+          "Matriks Pugh lebih teliti karena memakai pembanding yang nyata"
+        ],
+        "answer_index": 0,
+        "explanation": "Matriks berbobot tergolong paling kompleks dan cukup lama dikerjakan, jadi pas untuk keputusan final yang menentukan. Untuk keputusan ringan atau penyaringan awal, variasi yang lebih sederhana sudah cukup.",
+        "evidence_quote": "| **Waktu Pengerjaan** | Sangat Cepat | Cepat - Sedang | Cukup Lama |",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_menghindari-bias-dan-kesalahan-umum.html": [
+      {
+        "question": "Sebuah matriks dihitung tanpa satu pun salah kali, tetapi skornya diambil dari data yang berat sebelah. Seperti apa keputusan yang dihasilkan?",
+        "options": [
+          "Keputusan netral karena biasnya saling meniadakan",
+          "Keputusan objektif berkat hitungan yang tepat",
+          "Keputusan keliru yang bisa diperbaiki dengan menghitung ulang",
+          "Keputusan buruk yang terlihat profesional"
+        ],
+        "answer_index": 3,
+        "explanation": "Mutu keluaran mengikuti mutu masukan, sesuai prinsip Garbage In, Garbage Out. Hitungan yang rapi tidak membersihkan bias, dan justru bisa membuatnya tampak meyakinkan.",
+        "evidence_quote": "hasil akhirnya tetaplah keputusan buruk yang dibungkus format tabel profesional",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Mana situasi yang menggambarkan confirmation bias saat memilih laptop?",
+        "options": [
+          "Melihat harganya dulu, lalu menilai fiturnya dari kesan harga itu",
+          "Terpukau desainnya, lalu menganggap performanya pasti bagus",
+          "Menulis dua kriteria baterai, lalu menghitung keduanya terpisah",
+          "Naksir satu merek, lalu hanya mencatat ulasan yang memujinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Confirmation bias berangkat dari pilihan favorit, lalu informasi disaring supaya mendukungnya. Terpukau desain sampai performa ikut dinilai tinggi adalah halo effect, karena satu kesan positif menular ke aspek lain.",
+        "evidence_quote": "kecenderungan untuk mencari, menafsirkan, dan mengutamakan informasi yang mendukung pilihan favorit kita",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karena terkesan oleh nama besar sebuah vendor, penilai ikut memberi skor tinggi untuk layanan purnajual yang belum pernah ia periksa. Cara mana yang paling langsung menangkalnya?",
+        "options": [
+          "Menyamarkan identitas vendor saat skornya diberikan",
+          "Menggabungkan kriteria yang mengukur hal serupa",
+          "Menyeragamkan rentang skala semua kriteria",
+          "Menaikkan bobot kriteria layanan purnajual"
+        ],
+        "answer_index": 0,
+        "explanation": "Ini halo effect, dan sumbernya adalah nama vendor. Kalau namanya diganti label netral seperti \"Vendor X\", kesan itu kehilangan pemicunya. Menaikkan bobot purnajual justru memperbesar pengaruh skor yang tidak berdasar.",
+        "evidence_quote": "mintalah rekan tim untuk memberikan skor pada alternatif tanpa memberi tahu mereka nama alternatif tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hal pertama yang dilihat penilai adalah harga laptop yang jauh di atas perkiraannya. Setelah itu, skor layar dan keyboard ikut ia turunkan, padahal spesifikasinya bagus. Apa yang terjadi?",
+        "options": [
+          "Double counting, karena harga dimasukkan ke dalam dua kriteria",
+          "Confirmation bias, karena ia membela laptop yang sudah disukai",
+          "Anchoring bias, karena informasi awal menyeret penilaian berikutnya",
+          "Halo effect, karena kesan positif menular ke aspek yang lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Harga yang terlihat lebih dulu menjadi jangkar bagi semua penilaian berikutnya. Halo effect mirip, tetapi berawal dari kesan positif terhadap satu aspek, sedangkan di sini pemicunya adalah informasi yang datang pertama.",
+        "evidence_quote": "Kecenderungan untuk terlalu bergantung pada informasi pertama yang kita terima saat membuat penilaian.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua penilai sama-sama memberi skor 7. Yang satu bermaksud \"sangat baik\", yang lain hanya \"cukup baik\". Apa sumber masalahnya?",
+        "options": [
+          "Arti tiap angka belum didefinisikan",
+          "Rentang skalanya berbeda antarkriteria",
+          "Kriterianya mengukur hal yang sama",
+          "Bobot tiap kriteria belum disepakati"
+        ],
+        "answer_index": 0,
+        "explanation": "Tanpa definisi, angka hanya menjadi opini yang diberi nomor. Obatnya adalah rubrik yang menjelaskan arti setiap skor. Menyepakati bobot tidak menolong, karena bobot mengatur kepentingan kriteria, sedangkan arti skornya tetap kabur.",
+        "evidence_quote": "Jika kamu tidak mendefinisikan apa yang dimaksud dengan angka dalam skala milikmu, matriks tersebut hanyalah sekumpulan opini yang diberi nomor.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menyusun kriteria untuk memilih mobil. Pasangan mana yang paling berisiko membuat satu faktor dihitung dua kali?",
+        "options": [
+          "Kapasitas bagasi dan ketersediaan suku cadang",
+          "Jumlah tempat duduk dan lama waktu inden",
+          "Kenyamanan jok dan kelengkapan fitur keselamatan",
+          "Keiritan bensin dan biaya bensin per bulan"
+        ],
+        "answer_index": 3,
+        "explanation": "Mobil yang boros akan buruk di keiritan sekaligus di biaya bensin, jadi ia dihukum dua kali untuk satu kelemahan. Pasangan lain mengukur hal yang terpisah, sehingga nilai buruk di satu sisi tidak otomatis terulang di sisi lain.",
+        "evidence_quote": "Ini terjadi ketika dua kriteria sebenarnya mengukur hal yang sama, sehingga memberikan bobot ganda pada satu faktor.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga dinilai dengan skala 1–5 dan fitur dengan skala 1–10. Bobot keduanya sama, dan skornya langsung dijumlahkan tanpa normalisasi. Apa akibatnya?",
+        "options": [
+          "Total skornya berubah menjadi rata-rata dari kedua rentang skala",
+          "Fitur bisa menyumbang poin lebih banyak meski bobotnya sama",
+          "Keduanya menyumbang poin seimbang karena bobotnya sudah sama",
+          "Harga menyumbang poin lebih banyak karena skalanya lebih ringkas"
+        ],
+        "answer_index": 1,
+        "explanation": "Skor maksimal fitur 10, sedangkan harga hanya 5, sehingga fitur diam-diam lebih berpengaruh. Bobot yang sama baru adil setelah skalanya diseragamkan atau dinormalisasi.",
+        "evidence_quote": "Menggunakan skala 1-5 untuk satu kriteria dan 1-10 untuk kriteria lain tanpa normalisasi akan merusak perhitungan matematis total skor.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Empat orang di panel penilai memberi skor 8, 7, 4, dan 9 untuk kriteria yang sama. Berapa skor akhir yang masuk ke matriks kalau memakai rata-rata panel?",
+        "options": [
+          "7",
+          "7,5",
+          "28",
+          "8"
+        ],
+        "answer_index": 0,
+        "explanation": "(8 + 7 + 4 + 9) ÷ 4 = 28 ÷ 4 = 7. Angka 8 muncul kalau skor 4 dibuang, padahal pandangan yang berbeda adalah alasan panel dibentuk. Angka 28 baru jumlahnya, belum dibagi banyaknya penilai.",
+        "evidence_quote": "Gunakan rata-rata skor dari beberapa penilai:",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum mengesahkan pilihannya, sebuah tim bertanya, \"Kalau keputusan ini ternyata gagal, apa penyebab utamanya?\" Hal apa yang paling mungkin terungkap?",
+        "options": [
+          "Selisih bobot yang dibutuhkan agar dua alternatif menjadi seri",
+          "Penilai yang skornya paling jauh dari rata-rata anggota panel",
+          "Kriteria yang luput atau skor yang tanpa sadar dipaksakan",
+          "Rentang skala yang paling rinci untuk membedakan alternatif"
+        ],
+        "answer_index": 2,
+        "explanation": "Pertanyaan ini disebut pre-mortem. Membayangkan kegagalan lebih dulu membantu tim melihat kekurangan matriksnya sebelum pilihan disahkan. Mencari selisih bobot adalah pekerjaan uji sensitivitas.",
+        "evidence_quote": "jawaban dari pertanyaan ini akan menunjukkan kriteria yang kamu abaikan atau skor yang kamu manipulasi secara tidak sadar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer pernah memakai sebuah aplikasi di kantor lamanya. Kini ia memberi bobot 50% pada tampilan yang sudah akrab baginya, 10% pada integrasi yang menjadi titik lemah aplikasi itu, dan sisanya pada kriteria lain. Aplikasi itu menang. Di mana letak masalah utamanya?",
+        "options": [
+          "Skalanya berbeda antara tampilan dan integrasi",
+          "Bobotnya disusun mengikuti pilihan favorit",
+          "Kedua kriterianya mengukur hal yang sama",
+          "Bobot integrasinya belum dinormalisasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Di sini bobot melindungi kelemahan pilihan yang sudah disukai sejak awal, sehingga matriks hanya melegitimasi. Kelemahan integrasinya tetap ada dan bisa muncul setelah aplikasi dipakai.",
+        "evidence_quote": "Pernahkah kamu membuat matriks keputusan hanya untuk melegitimasi pilihan yang sebenarnya sudah kamu ambil sejak awal?",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_studi-kasus-implementasi-dalam-dunia-nyata.html": [
+      {
+        "question": "Bobot pemilihan vendor logistik: biaya 0,35, kecepatan 0,25, keandalan 0,25, dan teknologi 0,15. Vendor D mendapat skor 5, 2, 3, dan 4 secara berurutan. Berapa total skornya?",
+        "options": [
+          "3,00",
+          "14,00",
+          "3,50",
+          "3,60"
+        ],
+        "answer_index": 3,
+        "explanation": "1,75 + 0,50 + 0,75 + 0,60 = 3,60. Angka 3,50 adalah rata-rata biasa yang mengabaikan bobot, sedangkan 3,00 muncul kalau kriteria teknologi terlewat dijumlahkan.",
+        "evidence_quote": "\\text{Total Skor} = \\sum (\\text{Skor} \\times \\text{Bobot})",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Vendor A unggul di biaya (4 lawan 3, bobot 0,35). Vendor B unggul di kecepatan (5 lawan 3, bobot 0,25) dan teknologi (4 lawan 2, bobot 0,15). Skor keandalannya sama. Kenapa B menang?",
+        "options": [
+          "Keunggulan B bernilai 0,80, sedangkan keunggulan A 0,35",
+          "Keunggulan A di biaya terbagi dua karena keandalannya sama",
+          "Keunggulan A di biaya hangus karena B unggul di dua kriteria",
+          "Keunggulan B bernilai 0,40, sedangkan keunggulan A 0,35"
+        ],
+        "answer_index": 0,
+        "explanation": "Selisih skor dikalikan bobotnya: B mendapat (2 × 0,25) + (2 × 0,15) = 0,80 dan A mendapat 1 × 0,35. Angka 0,40 hanya menjumlahkan bobot dan melupakan bahwa B unggul dua poin di tiap kriteria.",
+        "evidence_quote": "keunggulan Vendor B pada aspek kecepatan pengiriman dan integrasi teknologi memberikan nilai tambah yang lebih besar bagi bisnis",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pada kriteria biaya, Vendor A mendapat skor 4, B mendapat 3, dan C mendapat 2. Total skor sementara adalah A 3,45, B 3,90, dan C 3,70. Kalau bobot biaya dinaikkan, siapa yang paling diuntungkan?",
+        "options": [
+          "Vendor A, karena skor biayanya paling tinggi",
+          "Ketiganya setara, karena bobotnya berlaku untuk semua",
+          "Vendor C, karena penawarannya paling mahal",
+          "Vendor B, karena total sementaranya paling tinggi"
+        ],
+        "answer_index": 0,
+        "explanation": "Bobot yang naik dikalikan dengan skor tiap vendor, jadi tambahan poin terbesar jatuh pada skor biaya tertinggi. Menggeser bobot seperti ini adalah cara menguji apakah pemenangnya kokoh. Total sementara tidak menentukan siapa yang terdorong naik.",
+        "evidence_quote": "| Biaya | 0.35 | 4 (Murah) | 3 (Sedang) | 2 (Mahal) |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk posisi Lead Developer, kandidat dengan skor teknis 4 mengalahkan kandidat dengan skor teknis 5. Pelajaran apa yang bisa diambil?",
+        "options": [
+          "Kriteria teknis seharusnya mendapat bobot yang paling kecil",
+          "Gaji yang lebih rendah menutup kekurangan di bidang teknis",
+          "Peran memimpin menuntut lebih dari kemahiran teknis",
+          "Selisih satu poin teknis terlalu kecil untuk memengaruhi total"
+        ],
+        "answer_index": 2,
+        "explanation": "Kemampuan mengelola tim dan kecocokan budaya ikut dinilai, dan pada posisi pemimpin dampaknya sering kali lebih besar dalam jangka panjang. Keterampilan teknis tetap penting dan bobotnya terbesar, tetapi kriteria lain ikut menentukan totalnya.",
+        "evidence_quote": "kandidat yang paling mahir di bidang teknis tidak selalu menjadi pilihan paling tepat untuk kebutuhan tim saat ini",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang kandidat mendapat total 3,6 dari teknis 5 (40%), leadership 2 (30%), culture fit 3 (20%), dan gaji 4 (10%). Kalau skor leadership-nya naik menjadi 5, berapa totalnya?",
+        "options": [
+          "4,5",
+          "5,1",
+          "3,9",
+          "6,6"
+        ],
+        "answer_index": 0,
+        "explanation": "Skor leadership naik 3 poin dan bobotnya 30%, jadi totalnya bertambah 0,9. Angka 5,1 muncul kalau skor baru 5 × 0,3 ditambahkan utuh, padahal skor 2 yang lama sudah terhitung di 3,6.",
+        "evidence_quote": "| **Budi** | 5 | 2 | 3 | 4 | **3.6** |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menilai apartemen untuk disewakan. Sebuah unit dekat stasiun dan kawasan kantor, tetapi harganya di atas rata-rata pasar. Bagaimana skornya paling masuk akal?",
+        "options": [
+          "Tinggi di fasilitas, rendah di harga",
+          "Tinggi di lokasi, rendah di harga",
+          "Rendah di lokasi, tinggi di harga",
+          "Tinggi di lokasi, tinggi di harga"
+        ],
+        "answer_index": 1,
+        "explanation": "Kriteria lokasi menilai akses ke transportasi dan kawasan bisnis, jadi unit ini kuat di sana. Kriteria harga menilai apakah unit berada di bawah rata-rata pasar, sehingga harga yang tinggi berarti skornya rendah.",
+        "evidence_quote": "Menilai apakah harga properti berada di bawah rata-rata pasar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu terpikat apartemen investasi karena interiornya cantik. Kriteriamu adalah lokasi, harga, fasilitas, dan potensi sewa. Bagaimana matriks keputusan menolongmu?",
+        "options": [
+          "Menambah skor fasilitas untuk unit yang interiornya indah",
+          "Mengubah rasa terpikatmu menjadi skor lokasi yang tinggi",
+          "Memaksamu menguji pengaruh keindahan itu pada hasil investasi",
+          "Menyamakan bobot semua kriteria agar rasa terpikat hilang"
+        ],
+        "answer_index": 2,
+        "explanation": "Daya tarik visual sering mendorong pembelian yang emosional. Dengan kriteria dan bobot yang ditulis lebih dulu, kamu harus bertanya seberapa besar tampilan benar-benar memengaruhi keberhasilan investasi.",
+        "evidence_quote": "menguji apakah aspek estetika tersebut memang memiliki bobot yang cukup besar untuk memengaruhi keberhasilan investasimu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua tahun setelah sebuah vendor dipilih, komisaris bertanya kenapa vendor itu yang diambil. Manfaat apa yang diberikan matriks keputusan pada saat seperti ini?",
+        "options": [
+          "Menunjukkan bahwa semua peserta rapat dulu setuju",
+          "Membuktikan bahwa pilihan itu memang paling berhasil",
+          "Memindahkan tanggung jawab dari direksi ke para penilai",
+          "Menyediakan catatan logis di balik pilihan itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Kriteria, bobot, dan skor yang tersimpan menjadi rekam jejak (audit trail) dari alasan yang dipakai saat itu. Rekam jejak menjelaskan dasar keputusan, sedangkan berhasil atau tidaknya baru terlihat dari kenyataan di lapangan.",
+        "evidence_quote": "Ketika di masa depan keputusan tersebut dipertanyakan oleh pemangku kepentingan, kamu memiliki catatan logis yang melandasinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lima orang di komite pengadaan ingin hasil matriksnya mewakili keputusan bersama. Cara mengisi skor mana yang paling sesuai?",
+        "options": [
+          "Tiap anggota menilai satu kriteria saja, lalu seluruh hasilnya digabung",
+          "Tiap anggota memberi skor sendiri, lalu seluruh hasilnya dirata-rata",
+          "Anggota memilih favorit bersama, lalu skornya disusun mengikuti",
+          "Ketua memberi skor lebih dulu, lalu anggota menyesuaikan diri"
+        ],
+        "answer_index": 1,
+        "explanation": "Penilaian mandiri membuat setiap pandangan tercatat sebelum digabung menjadi rata-rata. Kalau ketua mengisi lebih dulu, skor anggota lain tinggal mengikuti. Kalau satu orang memegang satu kriteria, tiap skor hanya memuat satu pandangan.",
+        "evidence_quote": "meminta seluruh anggota tim memberikan skor secara mandiri, lalu menghitung rata-ratanya demi memperoleh keputusan kolektif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Total skor menunjuk Vendor B, sedangkan naluri bisnismu condong ke Vendor A. Sikap mana yang paling sejalan dengan fungsi matriks keputusan?",
+        "options": [
+          "Menyesuaikan skor sampai hasilnya cocok dengan naluri",
+          "Memakai angkanya untuk menguji apa yang dirasakan oleh naluri",
+          "Mengikuti naluri dan menyimpan matriksnya sebagai pelengkap",
+          "Mengesampingkan naluri karena total skornya sudah tersedia"
+        ],
+        "answer_index": 1,
+        "explanation": "Matriks bekerja bersama intuisi dan pengalaman dengan cara mendisiplinkannya. Perbedaan antara angka dan naluri adalah alasan untuk memeriksa keduanya. Mengubah skor agar cocok berarti matriksnya tidak lagi menguji apa pun.",
+        "evidence_quote": "Gunakan data numerik untuk menguji apa yang dirasakan oleh naluri bisnismu",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}
