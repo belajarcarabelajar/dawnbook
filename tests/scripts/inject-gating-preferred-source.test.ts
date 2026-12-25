@@ -86,7 +86,8 @@ describe("injectSeoAndGating with preferredSourceCard", () => {
 
 describe("shared-header.css", () => {
   test("styles the card with mdBook theme variables and no one-side stripe", () => {
-    const rules = css.slice(css.indexOf(".dawnbook-sumber-google"));
+    const start = css.indexOf(".dawnbook-sumber-google");
+    const rules = css.slice(start, css.indexOf("/*", start));
     expect(css).toContain(".dawnbook-sumber-google {");
     expect(rules).toContain("var(--quote-bg)");
     expect(rules).toContain("var(--links)");

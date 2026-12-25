@@ -17,7 +17,7 @@
 
 import type { PagesFunction } from "./lib/pages-function";
 import { verifySession, type Env as AuthEnv } from "./lib/auth";
-import { hasDotSegment, isAiCrawler, isPublicPath, isSearchEngineBot } from "./lib/gating";
+import { hasDotSegment, isAiCrawler, isPublicPath, isQuizKeyPath, isSearchEngineBot } from "./lib/gating";
 import { isVerifiedBotRequest } from "./lib/bot-verify";
 import { resolveLocale, COOKIE_NAME } from "./lib/i18n";
 import {
@@ -323,6 +323,9 @@ const gatingMiddleware: PagesFunction<Env> = async (context) => {
 
   // Before every other rule: they would judge another file than the one served.
   if (hasDotSegment(pathname)) return applySecurityHeaders(badPathJson(), pathname);
+
+  // Only functions/lib/quiz-bank.ts reads the answer keys, through env.ASSETS.
+  if (isQuizKeyPath(pathname)) return applySecurityHeaders(jsonError(404, "Not Found"), pathname);
 
   // Browsers keep covers for a year, so they get no cookie and need no session.
   if (COVER_FILE.test(pathname)) return applySecurityHeaders(await next(), pathname);

@@ -1,8 +1,9 @@
 import { afterEach, describe, expect, test } from "bun:test";
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
 import { injectQuizBlock, loadQuizData, quizBlockHtml } from "../../scripts/quiz/inject-quiz";
+import { writeQuizKeys } from "../../scripts/quiz/quiz-keys";
 
 const BLOCK = 'class="dawnbook-kuis"';
 const CARD = 'class="dawnbook-sumber-google"';
@@ -17,57 +18,64 @@ const question = (n: number) => ({
   difficulty: "sedang",
 });
 
-/** The JSON payload of the page's quiz block, parsed. */
-function payload(html: string): any {
-  const m = html.match(/<script type="application\/json" class="dawnbook-kuis-data">([\s\S]*?)<\/script>/);
-  if (!m) throw new Error("no quiz data script");
-  return JSON.parse(m[1]);
-}
 const kuisKey = (html: string) => html.match(/data-kuis-key="([^"]*)"/)?.[1];
+const kuisCount = (html: string) => html.match(/data-kuis-jumlah="([^"]*)"/)?.[1];
 
 describe("quizBlockHtml", () => {
-  const block = quizBlockHtml("buku", "content/01_a.html", [question(1), question(2)]);
-
-  test("section with key, book and label, followed by the data script", () => {
-    expect(block).toContain(
-      '<section class="dawnbook-kuis" data-kuis-key="content/01_a.html" data-kuis-book="buku" aria-label="Kuis bab"></section>',
+  test("an empty section with the key, book and number of questions", () => {
+    expect(quizBlockHtml("buku", "content/01_a.html", 10)).toBe(
+      '<section class="dawnbook-kuis" data-kuis-key="content/01_a.html" data-kuis-book="buku" data-kuis-jumlah="10" aria-label="Kuis bab"></section>',
     );
-    expect(block.indexOf("<section")).toBeLessThan(block.indexOf('<script type="application/json" class="dawnbook-kuis-data">'));
-  });
-
-  test("data holds book, key and the four public fields of each question", () => {
-    expect(payload(block)).toEqual({
-      book: "buku",
-      key: "content/01_a.html",
-      questions: [1, 2].map((n) => ({
-        question: `Pertanyaan ${n} dengan <b> dan </script> di dalamnya?`,
-        options: ["A", "B", "C", "D"],
-        answer_index: n % 4,
-        explanation: `Penjelasan ${n}.`,
-      })),
-    });
-  });
-
-  test("no evidence_quote or difficulty in the output", () => {
-    expect(block).not.toContain("evidence_quote");
-    expect(block).not.toContain("Kutipan bukti");
-    expect(block).not.toContain("difficulty");
-  });
-
-  test("< inside the JSON is written \\u003c, so the data cannot close its script", () => {
-    expect(count(block, "</script>")).toBe(1);
-    expect(block).toContain("\\u003c/script>");
   });
 
   test("attribute values are escaped", () => {
-    const odd = quizBlockHtml('bu"ku', 'content/01_a"<b>.html', [question(1)]);
+    const odd = quizBlockHtml('bu"ku', 'content/01_a"<b>.html', 1);
     expect(odd).toContain('data-kuis-key="content/01_a&quot;&lt;b&gt;.html"');
     expect(odd).toContain('data-kuis-book="bu&quot;ku"');
   });
 });
 
+describe("writeQuizKeys", () => {
+  const dirs: string[] = [];
+  afterEach(() => {
+    for (const d of dirs.splice(0)) rmSync(d, { recursive: true, force: true });
+  });
+  function write(chapters: Record<string, ReturnType<typeof question>[]>, dir = mkdtempSync(join(tmpdir(), "quiz-keys-"))) {
+    dirs.push(dir);
+    writeQuizKeys(dir, new Map([["buku", { book: "buku", chapters }]]));
+    return { dir, bank: JSON.parse(readFileSync(join(dir, "quiz-keys/buku.json"), "utf8")) };
+  }
+
+  test("holds the four public fields and the answer of each question, without quote or difficulty", () => {
+    const { bank } = write({ "content/01_a.html": [question(1), question(2)] });
+    expect(bank.book).toBe("buku");
+    expect(bank.chapters["content/01_a.html"].questions).toEqual(
+      [1, 2].map((n) => ({
+        question: `Pertanyaan ${n} dengan <b> dan </script> di dalamnya?`,
+        options: ["A", "B", "C", "D"],
+        answer_index: n % 4,
+        explanation: `Penjelasan ${n}.`,
+      })),
+    );
+  });
+
+  test("the version of a chapter changes only when its questions change", () => {
+    const one = write({ "content/01_a.html": [question(1)], "content/02_b.html": [question(3)] }).bank.chapters;
+    const two = write({ "content/01_a.html": [question(1)], "content/02_b.html": [question(3), question(4)] }).bank.chapters;
+    expect(one["content/01_a.html"].version).toMatch(/^[0-9a-f]{12}$/);
+    expect(two["content/01_a.html"].version).toBe(one["content/01_a.html"].version);
+    expect(two["content/02_b.html"].version).not.toBe(one["content/02_b.html"].version);
+  });
+
+  test("a book that lost its quiz leaves no old key file behind", () => {
+    const { dir } = write({ "content/01_a.html": [question(1)] });
+    writeQuizKeys(dir, new Map());
+    expect(existsSync(join(dir, "quiz-keys/buku.json"))).toBe(false);
+  });
+});
+
 describe("injectQuizBlock", () => {
-  const block = quizBlockHtml("buku", "content/01_a.html", [question(1)]);
+  const block = quizBlockHtml("buku", "content/01_a.html", 1);
   const card = `<div ${CARD}><p>kartu</p></div>`;
 
   test("goes right before the preferred-source card when the page has one", () => {
@@ -75,7 +83,7 @@ describe("injectQuizBlock", () => {
     expect(count(out, BLOCK)).toBe(1);
     expect(out.indexOf(BLOCK)).toBeGreaterThan(out.indexOf("<p>isi</p>"));
     expect(out.indexOf(BLOCK)).toBeLessThan(out.indexOf(CARD));
-    expect(out).toContain(`</script>${card}`);
+    expect(out).toContain(`</section>${card}`);
   });
 
   test("goes right before </main> when there is no card", () => {
@@ -152,8 +160,7 @@ describe("inject-gating.ts adds the quiz block to book pages", () => {
     const two = read(cwd, "content/02_b.html");
     expect(count(two, BLOCK)).toBe(1);
     expect(kuisKey(two)).toBe("content/02_b.html");
-    expect(payload(two)).toMatchObject({ book: "buku", key: "content/02_b.html" });
-    expect(payload(two).questions).toHaveLength(1);
+    expect(kuisCount(two)).toBe("1");
     expect(kuisKey(read(cwd, "content/01_a.html"))).toBe("content/01_a.html");
   });
 
@@ -163,8 +170,7 @@ describe("inject-gating.ts adds the quiz block to book pages", () => {
     const root = read(cwd, "index.html");
     expect(count(root, BLOCK)).toBe(1);
     expect(kuisKey(root)).toBe("content/01_a.html");
-    expect(payload(root).key).toBe("content/01_a.html");
-    expect(payload(root).questions).toHaveLength(2);
+    expect(kuisCount(root)).toBe("2");
   });
 
   test("toc, 404, print and a chapter without questions get no block", () => {
@@ -175,14 +181,15 @@ describe("inject-gating.ts adds the quiz block to book pages", () => {
     }
   });
 
-  test("no evidence_quote reaches any page", () => {
+  test("no question, answer or explanation reaches any page; they are in the key file", () => {
     const cwd = site();
     run(cwd);
     for (const rel of ["index.html", "content/01_a.html", "content/02_b.html"]) {
       const page = read(cwd, rel);
-      expect(page).not.toContain("evidence_quote");
-      expect(page).not.toContain("Kutipan bukti");
+      for (const secret of ["Pertanyaan", "answer_index", "Penjelasan", "Kutipan bukti"]) expect(page).not.toContain(secret);
     }
+    const bank = JSON.parse(readFileSync(join(cwd, "output/quiz-keys/buku.json"), "utf8"));
+    expect(Object.keys(bank.chapters)).toEqual(["content/02_b.html", "content/01_a.html"]);
   });
 
   test("the preferred-source card stays after the block, and a second pass adds nothing", () => {

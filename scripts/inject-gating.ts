@@ -4,6 +4,7 @@ import { join } from "node:path";
 import { largeCovers } from "./covers/files";
 import { ogImagePath } from "./og/paths";
 import { injectQuizBlock, loadQuizData, quizBlockHtml, type QuizData } from "./quiz/inject-quiz";
+import { writeQuizKeys } from "./quiz/quiz-keys";
 
 export function escapeHtml(unsafe: string): string {
   return unsafe.replace(/[&<>"']/g, (m) => {
@@ -560,7 +561,7 @@ async function processDirectory(
             ? firstPath?.startsWith(bookPrefix) ? firstPath.slice(bookPrefix.length) : undefined
             : page;
           const questions = quizKey ? quizData.get(slug)?.chapters[quizKey] : undefined;
-          if (quizKey && questions && questions.length > 0) quizBlock = quizBlockHtml(slug, quizKey, questions);
+          if (quizKey && questions && questions.length > 0) quizBlock = quizBlockHtml(slug, quizKey, questions.length);
         }
 
         if (
@@ -613,7 +614,9 @@ async function processDirectory(
 
 if (import.meta.main) {
   const missingCards: string[] = [];
-  processDirectory(join(process.cwd(), "output/books"), "", null, missingCards).then(() => {
+  const quizData = loadQuizData(join(process.cwd(), "data/quiz"));
+  processDirectory(join(process.cwd(), "output/books"), "", null, missingCards, quizData).then(() => {
+    writeQuizKeys(join(process.cwd(), "output"), quizData);
     if (missingCards.length > 0) {
       console.error(`No share card for ${missingCards.length} book page(s); render-og-cards and inject-gating disagree on their names:`);
       for (const page of missingCards) console.error(`  ${page}`);

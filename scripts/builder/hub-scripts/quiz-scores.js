@@ -86,7 +86,7 @@
         li.appendChild(document.createTextNode(' '));
         li.appendChild(scoreSpan('kuis.latest', 'Terakhir', row.latest_score, row.total));
         li.appendChild(document.createTextNode(' '));
-        li.appendChild(scoreSpan('kuis.best', 'Terbaik', row.best_score, row.total));
+        li.appendChild(scoreSpan('kuis.best', 'Terbaik', row.best_score, row.best_total));
         ul.appendChild(li);
       });
       section.appendChild(ul);
