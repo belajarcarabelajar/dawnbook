@@ -10,6 +10,7 @@ import { premiumSlugs } from "../../functions/lib/premium.ts";
 import type { CoverManifest } from "../covers/images";
 import { HOME_CARD_PATH } from "../og/paths";
 import { renderBookGrid } from "./book-grid";
+import { adminReadersContent, profileContent } from "./reader-pages";
 
 export function escapeHtml(unsafe: string): string {
   return unsafe
@@ -113,7 +114,7 @@ export async function generateSitePages(
     "i18n.js": `window.I18N_CATALOGS = {\n  en: ${enCatalog},\n  id: ${idCatalog}\n};\n${minifyJs(runtimeScript)}\n`,
     "hub-actions.js": await readFile(join(hubScriptSources, "hub-actions.js"), "utf8"),
   };
-  for (const name of ["donate", "appreciation", "sign-in", "statistics", "quiz-scores"]) {
+  for (const name of ["donate", "appreciation", "sign-in", "statistics", "quiz-scores", "profile", "admin-readers"]) {
     const source = await readFile(join(hubScriptSources, `${name}.js`), "utf8");
     hubScripts[`${name}.js`] = `${minifyJs(source)}\n`;
   }
@@ -213,6 +214,7 @@ ${
                 <a href="/about" class="${title === "About" ? "active" : ""}" ${title === "About" ? 'aria-current="page"' : ""} data-i18n="hub.about">About</a>
                 <a href="/statistics" class="${title === "Statistics" ? "active" : ""}" ${title === "Statistics" ? 'aria-current="page"' : ""} data-i18n="hub.statistics">Statistics</a>
                 <a href="/kuis" class="${title === "Skor Kuis" ? "active" : ""}" ${title === "Skor Kuis" ? 'aria-current="page"' : ""} data-i18n="hub.kuis">Kuis</a>
+                <a href="/profil" class="${title === "Profil" ? "active" : ""}" ${title === "Profil" ? 'aria-current="page"' : ""} data-i18n="hub.profil">Profil</a>
                 <a href="/contribute" class="${title === "Contribute" ? "active" : ""}" ${title === "Contribute" ? 'aria-current="page"' : ""} data-i18n="hub.contribute">Contribute</a>
                 <a href="/donate" class="${title === "Donate" ? "active" : ""}" ${title === "Donate" ? 'aria-current="page"' : ""} data-i18n="hub.donate">Donate</a>
                 <a href="/dmca" class="${title === "DMCA Notice" ? "active" : ""}" ${title === "DMCA Notice" ? 'aria-current="page"' : ""} data-i18n="hub.dmca">DMCA</a>
@@ -635,6 +637,24 @@ ${turnstileWidget}        <a id="google-signin-btn" data-google-auth href="#" st
       path: "/kuis",
       description:
         "Skor kuis bab milikmu di Dawnbook, skor terakhir dan terbaik per bab, dikelompokkan per buku.",
+      noindex: true,
+    }),
+  );
+  await writeFile(
+    join(outputDir, "profil.html"),
+    generatePage("Profil", profileContent(builtBooks.filter((b) => !premium.has(b.slug))), {
+      path: "/profil",
+      description: "Poin, bab yang sudah kamu baca, dan kuis yang sudah kamu kerjakan di Dawnbook.",
+      noindex: true,
+    }),
+  );
+  // The edge asks for a session under /admin/ (functions/lib/gating.ts).
+  await mkdir(join(outputDir, "admin"), { recursive: true });
+  await writeFile(
+    join(outputDir, "admin/pembaca.html"),
+    generatePage("Pembaca Paling Rajin", adminReadersContent, {
+      path: "/admin/pembaca",
+      description: "Daftar pembaca dengan poin terbanyak, khusus admin.",
       noindex: true,
     }),
   );

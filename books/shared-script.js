@@ -521,7 +521,7 @@ document.addEventListener('DOMContentLoaded', function() {
             body.textContent = '';
             var count = section.getAttribute('data-kuis-jumlah');
             body.appendChild(el('p', 'dawnbook-kuis-hasil', count + ' soal menunggumu'));
-            body.appendChild(el('p', 'dawnbook-kuis-catatan', 'Masuk untuk mengerjakan kuis bab ini dan menyimpan skormu.'));
+            body.appendChild(el('p', 'dawnbook-kuis-catatan', 'Masuk untuk mengerjakan kuis bab ini dan mengumpulkan poin.'));
             var link = signInLink('Masuk');
             link.className = 'dawnbook-kuis-tombol';
             body.appendChild(link);
@@ -626,7 +626,10 @@ document.addEventListener('DOMContentLoaded', function() {
                 });
                 showSaved(graded.saved);
                 note.textContent = '';
-                result.textContent = graded.score + ' dari ' + graded.total + ' benar';
+                var link = el('a', null, 'Lihat poinmu di profil');
+                link.href = '/profil';
+                note.appendChild(link);
+                result.textContent = graded.score + ' dari ' + graded.total + ' benar' + (graded.points_earned > 0 ? ', +' + graded.points_earned + ' poin' : '');
                 checkButton.hidden = true;
                 resetButton.hidden = false;
                 result.focus();

@@ -59,7 +59,8 @@ Considered: (a) keep browser grading and flag odd scores, (b) answers bundled in
 
 - A partial unique index allows one `read` and one `quiz` event per reader and chapter.
 - The quiz event and the score are written in one D1 batch, so two requests at once cannot both count as the first attempt.
-- Existing data carries over with `carried_over = 1`: each finished chapter gives its `read` event, each saved best score its `quiz` event. Their dates are the last known ones, so a period leaves them out and "all time" includes them.
+- Existing data carries over with `carried_over = 1`: each finished chapter gives its `read` event, each saved best score its `quiz` event. Their dates are the last known ones, so a period leaves them out and "all time" includes them. Scores from before server grading were sent by the browser and cannot be checked, so a campaign uses a period.
+- A score the old code saves between the migration and the deploy gets its first-attempt event with the reader's next attempt.
 
 ### Pages
 
@@ -88,7 +89,7 @@ Considered: (a) keep browser grading and flag odd scores, (b) answers bundled in
 2. Merge the 10-question sets before that same deploy, or deploy them after it. Both keep every saved score exactly.
 3. The admin page needs an account with `role = 'admin'` (`CONTRIBUTING.md`).
 
-Rollback: deploy the commit before. The old code keeps working with both migrations applied, because the new column is nullable and the new table is not read.
+Rollback: deploy the commit before. The old code keeps working with both migrations applied: it does not read the new table, and the new code recognises a `best_total` that the old code left behind.
 
 ## Visual Map
 

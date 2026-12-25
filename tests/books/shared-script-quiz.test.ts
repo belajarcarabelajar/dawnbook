@@ -192,7 +192,7 @@ describe("Shared script chapter quiz", () => {
     const results = QUESTIONS.map((q, i) => ({ correct: answers[i] === q.answer_index, answer_index: q.answer_index, explanation: q.explanation }));
     const score = results.filter((r) => r.correct).length;
     const saved = { latest_score: score, total: 3, best_score: 6, best_total: 6 };
-    return { status: 200, body: { score, total: 3, results, saved } };
+    return { status: 200, body: { score, total: 3, results, saved, points_earned: score * 10 } };
   }
 
   function setup(opts: { withBlock?: boolean; get?: Route; post?: Route } = {}) {
@@ -423,11 +423,11 @@ describe("Shared script chapter quiz", () => {
     const { section } = await run();
     await answerAndCheck(section!, [1, 0, 0]);
     const result = section!.querySelector(".dawnbook-kuis-hasil")!;
-    expect(result.textContent).toBe("2 dari 3 benar");
+    expect(result.textContent).toBe("2 dari 3 benar, +20 poin");
     expect(result.getAttribute("tabindex")).toBe("-1");
     expect((global as any).document.activeElement).toBe(result);
     expect(text(section!, "dawnbook-kuis-tersimpan")).toBe("Skor terakhir 2/3, terbaik 6/6");
-    expect(text(section!, "dawnbook-kuis-catatan")).toBe("");
+    expect(section!.querySelector(".dawnbook-kuis-catatan")!.querySelector("a")!.href).toBe("/profil");
     expect(section!.querySelectorAll("input").every((input) => input.disabled)).toBe(true);
     expect(buttons(section!)).toEqual(["Ulangi"]);
   });
@@ -447,6 +447,12 @@ describe("Shared script chapter quiz", () => {
       expect(button(section!, "Periksa jawaban").disabled).toBe(false);
     });
   }
+
+  test("an attempt that earns nothing shows the score alone", async () => {
+    const { section } = await run();
+    await answerAndCheck(section!, [0, 0, 1]);
+    expect(text(section!, "dawnbook-kuis-hasil")).toBe("0 dari 3 benar");
+  });
 
   test("two quick presses send one attempt", async () => {
     const { section, calls } = await run();

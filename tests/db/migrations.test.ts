@@ -152,3 +152,55 @@ describe("0011 gives the best quiz score its own total", () => {
     ]);
   });
 });
+
+describe("0012 carries reading progress and quiz scores over into points", () => {
+  function carriedOver(fill: (db: Database) => void) {
+    const db = new Database(":memory:");
+    const files = readdirSync(MIGRATIONS_DIR).filter((f) => f.endsWith(".sql")).sort();
+    for (const f of files.filter((f) => f < "0012")) db.exec(readFileSync(join(MIGRATIONS_DIR, f), "utf-8"));
+    db.exec("INSERT INTO users (id, google_sub, email) VALUES ('ani', 'g1', 'ani@example.com')");
+    fill(db);
+    db.exec(readFileSync(join(MIGRATIONS_DIR, "0012_point_events.sql"), "utf-8"));
+    return db.query("SELECT user_id, kind, chapter_path, points, carried_over, created_at FROM point_events ORDER BY kind, chapter_path").values();
+  }
+  const progress = (db: Database, user: string, book: string, paths: unknown) =>
+    db
+      .query("INSERT INTO reading_progress (user_id, book_slug, last_read_path, updated_at, completed_paths) VALUES (?1, ?2, 'x', '2026-11-01T00:00:00.000Z', ?3)")
+      .run(user, book, typeof paths === "string" ? paths : JSON.stringify(paths));
+
+  test("each finished chapter gives 20 points once, with or without .html", () => {
+    const rows = carriedOver((db) =>
+      progress(db, "ani", "a", ["/books/a/content/01_x.html", "/books/a/content/01_x", "/books/a/content/02_y.html"]),
+    );
+    expect(rows).toEqual([
+      ["ani", "read", "/books/a/content/01_x.html", 20, 1, "2026-11-01T00:00:00.000Z"],
+      ["ani", "read", "/books/a/content/02_y.html", 20, 1, "2026-11-01T00:00:00.000Z"],
+    ]);
+  });
+
+  test("a book root, another book's path, a premium book, a broken list, an encoded path and an unknown user give nothing", () => {
+    const rows = carriedOver((db) => {
+      progress(db, "ani", "a", ["/books/a/index.html", "/books/b/content/01_x.html", 7, null]);
+      progress(db, "ani", "lancar-nugas", ["/books/lancar-nugas/content/01_x.html"]);
+      progress(db, "ani", "c", "not json");
+      progress(db, "ani", "d", ["/books/d/content/%30%31_x.html"]);
+      progress(db, "user_clerk", "a", ["/books/a/content/01_x.html"]);
+    });
+    expect(rows).toEqual([]);
+  });
+
+  test("a saved quiz gives its best share of 100 points", () => {
+    const rows = carriedOver((db) => {
+      const insert = db.query("INSERT INTO quiz_scores VALUES (?1, 'a', ?2, 1, ?3, 10, '2026-12-20T00:00:00.000Z', ?4)");
+      insert.run("ani", "/books/a/content/01_x.html", 6, 6);
+      insert.run("ani", "/books/a/content/02_y.html", 3, 7);
+      insert.run("ani", "/books/a/content/03_z.html", 50, 1); // the old API took any score
+      insert.run("user_clerk", "/books/a/content/01_x.html", 6, 6);
+    });
+    expect(rows.map((r) => [r[1], r[2], r[3]])).toEqual([
+      ["quiz", "/books/a/content/01_x.html", 100],
+      ["quiz", "/books/a/content/02_y.html", 43],
+      ["quiz", "/books/a/content/03_z.html", 100],
+    ]);
+  });
+});

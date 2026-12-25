@@ -3,7 +3,7 @@
  *
  * Chapter quizzes of a signed-in reader:
  *   GET  /api/quiz[?bookSlug=...]: list the reader's scores, optionally for one book
- *   POST /api/quiz: grade the answers of one chapter, save the score, return the key
+ *   POST /api/quiz: grade the answers of one chapter, save the score and its points, return the key
  *
  * The browser sends the picked options, never a score, so a score cannot be made up.
  */
@@ -13,6 +13,7 @@ import { type Env, verifySession } from "../lib/auth";
 import { isJsonRequest } from "../lib/json-request";
 import { errorResponse, jsonResponse } from "../lib/json-response";
 import { isBookSlug, isChapterPath, loadChapterQuiz, type QuizBankQuestion } from "../lib/quiz-bank";
+import { awardQuiz, awardSavedScore } from "../lib/points";
 import { listScores, saveAttempt, type SavedScore } from "../lib/quiz-scores";
 import { enforceRateLimit } from "../lib/rate-limit";
 import type { AssetsEnv } from "../lib/static-assets";
@@ -87,20 +88,28 @@ async function handlePostQuiz(env: QuizEnv, request: Request): Promise<Response>
   const score = results.filter((r) => r.correct).length;
   const total = results.length;
 
-  const saved = await saveAttempt(env.DB, {
+  const attempt = {
     userId: session.sub,
     bookSlug,
     chapterPath,
     score,
     total,
     now: new Date().toISOString(),
-  }).first<SavedScore>();
+  };
+  // One transaction, in this order: the award compares with the score saved before.
+  const [, award, save] = await env.DB.batch<SavedScore | { points: number }>([
+    awardSavedScore(env.DB, attempt),
+    awardQuiz(env.DB, attempt),
+    saveAttempt(env.DB, attempt),
+  ]);
+  const saved = save.results[0] as SavedScore | undefined;
   if (!saved) {
     console.error("DB write failed for quiz_scores");
     return errorResponse("Database write failed", 500);
   }
+  const points_earned = (award.results[0] as { points: number } | undefined)?.points ?? 0;
 
-  return jsonResponse({ score, total, results, saved });
+  return jsonResponse({ score, total, results, saved, points_earned });
 }
 
 export const onRequest: PagesFunction<QuizEnv> = async ({ request, env }) => {
