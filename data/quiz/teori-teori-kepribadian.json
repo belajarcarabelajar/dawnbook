@@ -1,0 +1,1457 @@
+{
+  "book": "teori-teori-kepribadian",
+  "chapters": {
+    "content/01_pendahuluan-memahami-kepribadian.html": [
+      {
+        "question": "Kata personality berakar pada persona, topeng yang dipakai aktor dalam drama. Sisi kepribadian mana yang ditonjolkan oleh asal kata ini?",
+        "options": [
+          "Pandangan seseorang tentang kemampuannya sendiri",
+          "Bawaan biologis yang tampak sejak seseorang masih kecil",
+          "Dorongan tak sadar yang menggerakkan perilaku seseorang",
+          "Cara seseorang menampilkan diri di hadapan orang lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Topeng aktor adalah hal yang dilihat penonton, jadi akar kata ini menyoroti cara seseorang memperkenalkan diri kepada dunia. Pandangan tentang kemampuan sendiri termasuk konsep diri, yang mengarah pada diri sendiri sebagai objek.",
+        "evidence_quote": "konsep kepribadian berkembang menjadi gambaran tentang bagaimana seseorang \"memperkenalkan diri\" kepada dunia.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Gordon Allport dan KBBI sama-sama mendefinisikan kepribadian. Unsur mana yang ada dalam definisi Allport dan tidak disebut dalam definisi KBBI?",
+        "options": [
+          "Hal yang membedakan satu orang dari orang lain",
+          "Kepribadian yang dapat dimiliki oleh suatu bangsa",
+          "Penyesuaian diri yang khas terhadap lingkungan",
+          "Sifat hakiki yang tercermin pada sikap seseorang"
+        ],
+        "answer_index": 2,
+        "explanation": "Allport melihat kepribadian sebagai organisasi dinamis yang menentukan cara khas seseorang menyesuaikan diri dengan lingkungannya. KBBI menekankan sifat hakiki yang tercermin pada sikap, dan memakainya untuk seseorang maupun suatu bangsa.",
+        "evidence_quote": "kepribadian merupakan organisasi dinamis dari sistem psikofisis dalam diri individu yang menentukan penyesuaian khas terhadap lingkungannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ketua tim akan memajukan tenggat. Ia tahu satu anggotanya sangat teliti, jadi ia menyiapkan penjelasan khusus untuk orang itu sebelum rapat. Manfaat belajar kepribadian mana yang paling langsung ia pakai?",
+        "options": [
+          "Menyelesaikan konflik yang sudah terjadi di tim",
+          "Mengenali kekuatan dan kelemahan diri sendiri",
+          "Mengambil keputusan yang sesuai nilai pribadinya",
+          "Memprediksi perilaku orang dalam situasi tertentu"
+        ],
+        "answer_index": 3,
+        "explanation": "Ketua tim itu memakai pengetahuannya tentang sifat seseorang untuk menduga reaksi yang belum terjadi. Menyelesaikan konflik juga termasuk manfaat belajar kepribadian, tetapi dalam cerita ini perselisihannya belum ada.",
+        "evidence_quote": "pemahaman kepribadian memungkinkan kita memprediksi perilaku seseorang dalam situasi tertentu",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu ingin tahu apakah rasa cemas seseorang merupakan trait atau state. Pengamatan mana yang paling mendukung dugaan trait?",
+        "options": [
+          "Ia cemas di rumah, di kantor, dan saat liburan selama bertahun-tahun",
+          "Ia cemas sampai sulit tidur pada malam sebelum wawancara kerja",
+          "Ia dan teman-temannya cemas ketika menunggu pengumuman lomba",
+          "Ia cemas menjelang ujian, lalu tenang lagi begitu ujiannya selesai"
+        ],
+        "answer_index": 0,
+        "explanation": "Trait relatif stabil dari waktu ke waktu dan konsisten di berbagai situasi. Rasa cemas yang kuat pun masih bisa berupa state kalau munculnya bergantung pada satu situasi, misalnya wawancara.",
+        "evidence_quote": "cenderung stabil seiring berjalannya waktu dan konsisten di berbagai situasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi psikologi melakukan empat hal kepada penggunanya. Bagian mana yang memakai konsep type?",
+        "options": [
+          "Meminta pengguna menuliskan pandangannya tentang kemampuannya sendiri",
+          "Memasukkan pengguna ke satu kelompok berdasarkan gabungan cirinya",
+          "Mencatat seberapa konsisten pengguna bersikap teliti sepanjang tahun",
+          "Menanyakan suasana hati pengguna pada saat ia membuka aplikasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Type mengelompokkan orang berdasarkan kombinasi beberapa trait yang saling terkait. Ketelitian yang diamati sepanjang tahun baru satu trait, jadi belum menjadi pengelompokan.",
+        "evidence_quote": "Pengelompokan individu berdasarkan kombinasi berbagai *trait* tertentu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua bayi dari keluarga yang sama bereaksi berbeda terhadap suara keras. Yang satu langsung menangis, yang lain cepat tenang. Penjelasan mana yang paling sesuai?",
+        "options": [
+          "Temperamen mereka berbeda, dan itu sudah menetapkan kepribadian mereka kelak",
+          "Temperamen mereka berbeda, dan lingkungan kelak masih ikut membentuknya",
+          "Identitas mereka berbeda, dan itu bertahan walaupun usia mereka bertambah",
+          "Konsep diri mereka berbeda, dan itu tumbuh dari cara mereka memandang diri"
+        ],
+        "answer_index": 1,
+        "explanation": "Perbedaan reaksi emosional yang muncul sejak dini termasuk temperamen, yang cenderung bawaan secara biologis. Temperamen menjadi landasan yang kelak dibentuk lingkungan, sehingga hasil akhirnya belum ditetapkan sejak bayi.",
+        "evidence_quote": "Temperamen sering menjadi landasan biologis yang kelak dibentuk oleh lingkungan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Identity (dalam pemikiran Erik Erikson) dan self-concept sama-sama berbicara tentang diri. Apa yang membedakan keduanya?",
+        "options": [
+          "Identity diwariskan secara biologis, self-concept muncul dari peran dalam masyarakat",
+          "Identity berisi penilaian orang lain, self-concept berisi penilaian diri sendiri",
+          "Identity menetap saat usia dan situasi berubah, self-concept dapat dipengaruhi pengalaman",
+          "Identity dapat berganti mengikuti situasi, self-concept menetap sejak masa kanak-kanak"
+        ],
+        "answer_index": 2,
+        "explanation": "Identity adalah inti kepribadian yang tetap ada meski lingkungan dan usia berubah. Self-concept berisi pikiran dan perasaan tentang diri sendiri, dan isinya dapat dipengaruhi pengalaman serta interaksi sosial.",
+        "evidence_quote": "adalah inti kepribadian yang menetap dalam diri seseorang meski situasi lingkungan dan usia berubah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengacara yang dulu selalu tertutup menjadi lebih terbuka sejak selamat dari kecelakaan besar sepuluh tahun lalu. Bagaimana memahami perubahan ini?",
+        "options": [
+          "Sifat tertutupnya dulu tetap trait, sebab kepribadian dapat berkembang",
+          "Sifat tertutupnya dulu hanya state, sebab kecelakaan bisa mengubahnya",
+          "Sifatnya mengikuti situasi, sehingga ia belum punya pola yang khas",
+          "Sifat terbukanya sekarang hanya state, sebab dipicu satu kejadian"
+        ],
+        "answer_index": 0,
+        "explanation": "Kepribadian umumnya konsisten, tetapi tidak sepenuhnya statis, dan peristiwa besar bisa mengubahnya. Sifat tertutup yang bertahan lama tetap termasuk trait. State hanya kondisi sementara, padahal sifat terbukanya sudah bertahan sepuluh tahun.",
+        "evidence_quote": "Seseorang bisa berkembang dan berubah, baik secara bertahap maupun akibat peristiwa hidup yang besar dan interaksi dengan lingkungan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa menolak menyontek karena ia percaya curang itu salah, padahal di kelasnya menyontek sudah dianggap lumrah. Bagaimana kedua pendorong perilaku ini dipetakan?",
+        "options": [
+          "Keduanya faktor eksternal, karena sama-sama diajarkan oleh lingkungan",
+          "Keduanya faktor internal, karena sama-sama hidup di dalam pikirannya",
+          "Kepercayaannya termasuk faktor eksternal, norma kelasnya faktor internal",
+          "Kepercayaannya termasuk faktor internal, norma kelasnya faktor eksternal"
+        ],
+        "answer_index": 3,
+        "explanation": "Kepercayaan personal bekerja dari dalam diri, sedangkan norma dan tekanan sosial berada di luar diri. Norma kelas itu memang ia ketahui dan ia pikirkan, tetapi sumbernya tetap kelompok di sekitarnya.",
+        "evidence_quote": "Faktor eksternal berasal dari tuntutan situasi, tekanan sosial, dan norma budaya yang berada di luar diri individu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Astrologi dan frenologi juga pernah dipakai untuk membaca kepribadian. Apa yang ingin dicapai pendekatan yang lebih sistematis dan kurang dimiliki kedua metode itu?",
+        "options": [
+          "Dugaan tentang kepribadian yang bisa diuji",
+          "Perhatian pada perbedaan antara tiap orang",
+          "Satu teori yang disepakati oleh semua aliran",
+          "Penjelasan yang mengaitkan sifat dengan tubuh"
+        ],
+        "answer_index": 0,
+        "explanation": "Pergeseran ke pendekatan sistematis bertujuan membangun hipotesis yang dapat diuji. Mengaitkan sifat dengan tubuh sudah dilakukan frenologi lewat bentuk tengkorak, dan aliran modern tetap menawarkan perspektif yang berbeda-beda.",
+        "evidence_quote": "Hal ini ditujukan untuk membangun hipotesis yang dapat diuji",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_pendekatan-psikodinamika-freud-dan-pengikutnya.html": [
+      {
+        "question": "Kamu melihat sepatu mahal dan sangat menginginkannya. Empat suara muncul di kepalamu. Mana yang paling mencerminkan kerja Ego?",
+        "options": [
+          "Kamu patut bangga kalau bisa hidup sederhana seperti ini",
+          "Tunggu gajian, lalu beli yang harganya masih masuk akal",
+          "Boros itu perbuatan salah, seharusnya kamu merasa bersalah",
+          "Ambil sekarang juga, memakainya pasti menyenangkan sekali"
+        ],
+        "answer_index": 1,
+        "explanation": "Ego memegang prinsip realitas: keinginan tetap dipenuhi, tetapi lewat jalan yang logis dan pada waktu yang tepat. Rasa bersalah dan rasa bangga sama-sama datang dari Superego, yang menilai dengan ukuran moral.",
+        "evidence_quote": "Ego mencoba menemukan cara memuaskan keinginan impulsif Id melalui jalur yang lebih logis dan masih bisa diterima secara sosial.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak berusia dua tahun merebut mainan temannya dan tidak tampak merasa bersalah. Bagaimana teori Freud menjelaskannya?",
+        "options": [
+          "Idnya belum berkembang sampai ia masuk sekolah",
+          "Superegonya sudah ada dan kalah oleh dorongan Id",
+          "Superegonya belum terbentuk pada usia itu",
+          "Egonya sudah menekan rasa bersalah tersebut"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasa bersalah datang dari Superego, dan elemen ini terbentuk paling akhir, sekitar usia 3-5 tahun. Karena itu belum tepat menyebut Superegonya kalah oleh Id. Id sendiri sudah ada sejak lahir.",
+        "evidence_quote": "**Superego** terbentuk paling akhir, sekitar usia 3-5 tahun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam teori Freud, sifat terlalu rapi dan sifat sangat berantakan pada orang dewasa bisa berasal dari fiksasi pada tahap yang sama. Konflik apa yang ada pada tahap itu?",
+        "options": [
+          "Antara menahan dan melepaskan saat belajar buang air",
+          "Antara dorongan seksual dan tuntutan tugas akademiknya",
+          "Antara ikatan pada ibu dan persaingan dengan ayahnya",
+          "Antara terus menyusu dan mulai disapih dari ASI ibunya"
+        ],
+        "answer_index": 0,
+        "explanation": "Keduanya dikaitkan dengan tahap anal, ketika toilet training memunculkan konflik antara kontrol dan pelepasan. Penyapihan adalah konflik tahap oral, dan fiksasinya dikaitkan dengan kebiasaan seperti merokok atau makan berlebihan.",
+        "evidence_quote": "Latihan *toilet training* memunculkan konflik antara kontrol dan pelepasan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang iri pada rekannya, dan perasaan itu memalukan baginya. Tanpa sadar ia malah yakin bahwa rekannyalah yang iri kepadanya. Mekanisme pertahanan apa ini?",
+        "options": [
+          "Displacement",
+          "Rationalization",
+          "Reaction formation",
+          "Projection"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam projection, perasaan yang tidak dapat diterima dikaitkan ke orang lain. Displacement juga melibatkan orang lain, tetapi di sana dorongan atau amarah dilepaskan ke target yang lebih aman, tanpa menganggap perasaan itu milik si target.",
+        "evidence_quote": "Terjadi ketika kamu mengaitkan perasaan tidak dapat diterima milikmu ke orang lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang sama-sama marah pada pelatihnya. Yang satu membentak adiknya di rumah. Yang lain menyalurkan amarahnya dengan berlatih keras untuk kejuaraan bela diri. Mekanisme apa yang tampak?",
+        "options": [
+          "Displacement pada yang pertama, sublimation pada yang kedua",
+          "Sublimation pada yang pertama, displacement pada yang kedua",
+          "Displacement pada keduanya, karena amarahnya berpindah sasaran",
+          "Regression pada yang pertama, reaction formation pada yang kedua"
+        ],
+        "answer_index": 0,
+        "explanation": "Adik adalah target yang lebih aman daripada pelatih, jadi itu displacement. Berlatih untuk kejuaraan mengarahkan energi marah ke jalan yang positif, dan itulah ciri sublimation yang membuatnya lebih dari sekadar berpindah sasaran.",
+        "evidence_quote": "Agresi berlebihan dapat disalurkan dengan menjadi atlet olahraga kompetitif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Carl Jung menganggap gambaran Freud tentang alam bawah sadar terlalu sempit. Apa yang ia tambahkan?",
+        "options": [
+          "Standar moral orang tua yang diserap sejak masa kecil",
+          "Energi seksual yang menjadi penggerak utama perilaku",
+          "Lapisan yang diwariskan dari pengalaman leluhur manusia",
+          "Kenangan pribadi yang didorong keluar dari kesadaran"
+        ],
+        "answer_index": 2,
+        "explanation": "Jung menyebut lapisan terdalam ini collective unconscious, yang diwariskan antargenerasi. Kenangan pribadi yang didorong ke bawah sadar sudah dikenal dalam teori Freud sebagai repression, dan Jung justru keberatan dengan dominasi unsur seksual.",
+        "evidence_quote": "Ia mengklaim ada sebuah lapisan terdalam alam bawah sadar yang diwariskan antargenerasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menyadari adanya Shadow, yaitu insting dan nafsu gelap di dalam dirinya. Apa yang sejalan dengan gagasan individuation dari Jung?",
+        "options": [
+          "Mengalihkan sisi itu ke kegiatan yang diterima umum",
+          "Menutup sisi itu dengan Persona yang lebih meyakinkan",
+          "Mendorong sisi itu kembali supaya kesadarannya tenang",
+          "Memadukan sisi itu dengan bagian dirinya yang sadar"
+        ],
+        "answer_index": 3,
+        "explanation": "Individuation adalah proses seumur hidup untuk memadukan segala sisi sadar dan tidak sadar sampai menjadi individu yang utuh. Mendorong sisi gelap kembali ke bawah sadar lebih dekat dengan repression, sedangkan Persona hanya topeng di depan umum.",
+        "evidence_quote": "target seumur hidup manusia adalah proses memadukan segala sisi sadar dan tidak sadar ini untuk menjadi individu yang utuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang balita jatuh berkali-kali saat belajar berjalan dan terus mencoba lagi. Penjelasan mana yang berasal dari Alfred Adler?",
+        "options": [
+          "Energi psikis yang mengarah ke luar membuatnya bergerak",
+          "Rasa percaya pada pengasuh membuatnya punya harapan",
+          "Dorongan insting menuntut kepuasan yang harus segera ada",
+          "Rasa kecil dan tak berdaya menggerakkannya untuk maju"
+        ],
+        "answer_index": 3,
+        "explanation": "Bagi Adler, perasaan inferior muncul karena manusia lahir sangat bergantung, dan perasaan itu menjadi motor untuk belajar dan tumbuh. Kepercayaan pada pengasuh dan harapan adalah gagasan Erikson, sedangkan arah energi psikis adalah gagasan Jung.",
+        "evidence_quote": "perasaan inferior ini murni sebagai motor penggerak seseorang untuk mulai berjalan, belajar, dan tumbuh.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang gelisah karena merasa belum memberi apa-apa bagi orang-orang yang lebih muda darinya. Krisis psikososial Erikson mana yang paling sesuai?",
+        "options": [
+          "Intimacy vs. Isolation",
+          "Generativity vs. Stagnation",
+          "Industry vs. Inferiority",
+          "Ego Integrity vs. Despair"
+        ],
+        "answer_index": 1,
+        "explanation": "Kegelisahannya menyangkut kontribusi untuk generasi berikutnya, dan itu inti krisis paruh baya. Ego Integrity vs. Despair juga berisi evaluasi hidup, tetapi arahnya memutar kembali kenangan dan menerima hal yang tidak bisa diubah.",
+        "evidence_quote": "sering menjadi masa evaluasi ketika orang mempertanyakan kontribusi mereka untuk generasi ke depan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti ingin menjelaskan kepribadian yang masih berkembang pada orang berusia 60-an. Teori mana yang memberi ruang paling jelas untuk itu?",
+        "options": [
+          "Teori Erikson, karena krisis perkembangannya terus ada seumur hidup",
+          "Teori Freud, karena tahap genital mencakup seluruh masa sesudah pubertas",
+          "Teori Freud, karena fiksasi baru terbentuk setelah seseorang dewasa",
+          "Teori Adler, karena posisi kelahiran memberi peran baru di setiap usia"
+        ],
+        "answer_index": 0,
+        "explanation": "Erikson menggambarkan krisis baru sampai usia 65 tahun ke atas. Tahap genital Freud memang berlangsung dari pubertas ke atas, tetapi teorinya mengikat kepribadian pada pengalaman prasekolah.",
+        "evidence_quote": "siklus perkembangan ini menunjukkan bahwa pembentukan kepribadian adalah proses adaptasi yang berlangsung dari lahir sampai akhir hayat.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/03_pendekatan-humanistik-aktualisasi-diri-dan-pertumbuhan.html": [
+      {
+        "question": "Pendekatan humanistik menolak cara psikoanalisis dan behaviorisme memandang manusia. Gambaran manusia mana yang dimiliki kedua aliran itu?",
+        "options": [
+          "Manusia yang tindakannya ditentukan hal di luar pilihannya",
+          "Manusia yang tindakannya terbentuk oleh stimulus lingkungan",
+          "Manusia yang tindakannya diarahkan oleh pencarian makna",
+          "Manusia yang tindakannya digerakkan dorongan bawah sadar"
+        ],
+        "answer_index": 0,
+        "explanation": "Dorongan bawah sadar hanya menggambarkan psikoanalisis, dan respons atas stimulus hanya menggambarkan behaviorisme. Pada keduanya, manusia tampak kurang memegang kendali, sedangkan humanistik menekankan kehendak bebas dan pencarian makna.",
+        "evidence_quote": "menolak gagasan deterministik psikoanalisis yang terlalu terpaku pada dorongan bawah sadar, serta menentang behaviorisme yang mereduksi manusia sekadar menjadi respons atas stimulus lingkungan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang remaja menulis: (1) aku pemalu, (2) aku mau jadi pembicara yang tenang, (3) aku cukup suka diriku. Elemen self-concept mana yang tampak secara berurutan?",
+        "options": [
+          "Self-esteem, ideal self, self-image",
+          "Self-image, ideal self, self-esteem",
+          "Self-image, self-esteem, ideal self",
+          "Ideal self, self-image, self-esteem"
+        ],
+        "answer_index": 1,
+        "explanation": "Self-image adalah gambaran diri di masa kini, ideal self adalah sosok yang ingin dicapai, dan self-esteem adalah takaran nilai yang disematkan pada diri. Kalimat pertama terdengar seperti penilaian, tetapi isinya sifat yang ia lihat pada dirinya sekarang.",
+        "evidence_quote": "Takaran nilai yang kita sematkan pada diri sendiri. Ini menunjukkan sejauh mana kita mampu menyukai, menerima, dan bangga terhadap keberadaan kita.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Siapa yang paling dekat dengan keadaan congruence dalam teori Rogers?",
+        "options": [
+          "Orang yang disayang keluarganya dan kecewa karena jauh dari idamannya",
+          "Orang yang ingin menjadi guru sabar dan melihat dirinya memang sabar",
+          "Orang yang tampak sukses di mata teman dan merasa cita-citanya jauh",
+          "Orang yang ingin menjadi pelukis dan dipuji karena rajin di kantornya"
+        ],
+        "answer_index": 1,
+        "explanation": "Congruence terjadi saat ideal self sejalan dengan self-image. Pujian, kesuksesan di mata orang lain, dan kasih sayang keluarga belum menutup jarak antara sosok yang diinginkan dan gambaran diri saat ini.",
+        "evidence_quote": "Saat *ideal self* seseorang sejalan dengan *self-image*-nya, ia berada dalam kondisi *congruence*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah melihat rapor anaknya, seorang ayah bisa mengucapkan empat kalimat ini. Mana yang paling berisiko menanamkan conditions of worth?",
+        "options": [
+          "Nilaimu turun, besok kita cari bagian yang sulit",
+          "Ayah sayang padamu kalau nilaimu terus bagus",
+          "Nilaimu belum memenuhi syarat masuk sekolah itu",
+          "Ayah kecewa pada nilaimu, dan tetap menyayangimu"
+        ],
+        "answer_index": 1,
+        "explanation": "Conditions of worth muncul ketika seseorang belajar bahwa ia baru bernilai jika memenuhi tuntutan tertentu. Kecewa pada nilai tanpa mencabut kasih sayang berbeda, karena penerimaan pada anak itu tetap ada.",
+        "evidence_quote": "mengajarkan seseorang bahwa mereka baru memiliki nilai jika bersikap dengan cara tertentu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang sedang menimbang pindah kerja. Siapa yang paling mencerminkan fully functioning person?",
+        "options": [
+          "Ia mengikuti penilaiannya sendiri dan siap menanggung risikonya",
+          "Ia memilih tawaran yang paling banyak dipuji oleh orang di sekitarnya",
+          "Ia memilih tawaran yang paling cepat meredakan cemasnya soal masa depan",
+          "Ia mengikuti intuisinya dan berharap atasan barunya menjamin hasilnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada pribadi semacam ini, kebebasan memilih berjalan bersama kesiapan memikul risiko. Mengikuti intuisi memang salah satu cirinya, tetapi mengharapkan orang lain menjamin hasil berarti risikonya belum ia pikul sendiri.",
+        "evidence_quote": "Kebebasan dalam mengambil pilihan berjalan beriringan dengan kesiapan memikul risikonya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang klien berkata kepada konselornya, \"Hidupku berantakan, aku harus bagaimana?\" Tanggapan mana yang sesuai dengan person-centered therapy?",
+        "options": [
+          "Memberi pujian setiap kali ia melakukan perilaku yang sudah ditargetkan",
+          "Menyusun daftar langkah praktis yang bisa langsung ia jalankan di rumah",
+          "Menerima ceritanya dan memberi ruang agar ia mengurai masalahnya sendiri",
+          "Menelusuri dorongan bawah sadar yang membuat hidupnya terasa berantakan"
+        ],
+        "answer_index": 2,
+        "explanation": "Konselor menyediakan ruang yang aman lewat empati, congruence, dan penerimaan tanpa syarat, lalu klien perlahan mengurai ketidakselarasannya. Daftar langkah praktis terasa membantu, tetapi itu termasuk solusi instan yang tidak dibawa konselor dalam pendekatan ini.",
+        "evidence_quote": "Konselor menyediakan ruang yang aman bagi klien agar perlahan sanggup mengurai *incongruence* di dalam dirinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang perantau cukup makan dan punya kamar sewa. Daerahnya rawan pencurian, ia belum punya teman, dan ia ingin dihormati di tempat kerja. Dalam hierarki Maslow, kebutuhan mana yang lebih dulu menyita fokusnya?",
+        "options": [
+          "Esteem needs",
+          "Physiological needs",
+          "Love and belonging needs",
+          "Safety needs"
+        ],
+        "answer_index": 3,
+        "explanation": "Makanan dan tempat berteduh sudah terpenuhi, jadi fokus bergeser ke lapisan berikutnya, yaitu perlindungan dari bahaya. Kebutuhan akan teman dan penghormatan ada, tetapi letaknya di lapisan yang lebih tinggi.",
+        "evidence_quote": "Sesudah ancaman fisik teratasi, fokus bergeser pada stabilitas dan rasa aman.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Kata Maslow, aku baru bisa mengembangkan bakat kalau kebutuhanku akan penghargaan sudah terpenuhi sempurna.\" Apa yang perlu diluruskan?",
+        "options": [
+          "Penghargaan berada di atas pengembangan bakat dalam piramida",
+          "Pengembangan bakat dan penghargaan ada di lapisan yang sama",
+          "Lapisan di bawahnya cukup terpenuhi sampai taraf tertentu",
+          "Urutan lapisan disusun sendiri menurut keinginan tiap orang"
+        ],
+        "answer_index": 2,
+        "explanation": "Temanmu benar soal urutannya: penghargaan berada tepat di bawah aktualisasi diri. Yang berlebihan adalah kata sempurna, karena Maslow mensyaratkan pemenuhan minimal sampai taraf tertentu sebelum fokus beralih ke atas.",
+        "evidence_quote": "kebutuhan pada lapisan paling bawah wajib dipenuhi (minimal sampai taraf tertentu) sebelum individu mampu mengarahkan fokus",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang penulis sudah terkenal dan dihormati rekan-rekannya. Ia kini menggarap jenis tulisan yang sepi peminat karena penasaran sejauh mana ia bisa menulis. Kebutuhan mana yang paling tampak?",
+        "options": [
+          "Self-actualization, karena ia mengejar kapasitas maksimal dirinya",
+          "Esteem, karena ia mengejar pengakuan baru atas jenis tulisan lain",
+          "Esteem, karena ia menjaga nama baiknya di mata rekan sejawatnya",
+          "Love and belonging, karena ia mencari kelompok pembaca yang akrab"
+        ],
+        "answer_index": 0,
+        "explanation": "Reputasi dan apresiasi rekan sudah ia dapatkan, jadi kebutuhan akan penghargaan sudah banyak terpenuhi. Ia digerakkan oleh keinginan mewujudkan kemampuan sepenuhnya, dan itu puncak piramida Maslow.",
+        "evidence_quote": "adalah dorongan menyadari dan mengejawantahkan kapasitas maksimal diri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gambaran mana yang paling cocok dengan orang yang mengaktualisasikan diri menurut pengamatan Maslow?",
+        "options": [
+          "Ia berprestasi, dan sulit menerima kekurangan",
+          "Temannya banyak, dan ia pandai berbasa-basi",
+          "Ia dermawan, dan senang saat orang memujinya",
+          "Temannya sedikit, dan ikatannya mendalam"
+        ],
+        "answer_index": 3,
+        "explanation": "Maslow menemukan ikatan yang dalam dan bermakna walaupun lingkarannya mungkin tidak terlalu luas. Prestasi atau kedermawanan saja belum cukup, sebab mereka juga toleran terhadap kekurangan dan mandiri secara batin tanpa haus pujian.",
+        "evidence_quote": "Ikatan emosional dalam hubungan sosial mereka dalam dan bermakna, meski lingkarannya mungkin tidak terlalu luas atau mencolok.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_pendekatan-behavioristik-dan-belajar-sosial.html": [
+      {
+        "question": "Seorang penganut behaviorisme klasik ingin memahami mengapa seorang anak sering menghindari teman sebayanya. Data mana yang paling ia cari?",
+        "options": [
+          "Keyakinan anak tentang kemampuannya untuk bergaul",
+          "Sifat bawaan yang membuatnya nyaman saat sendirian",
+          "Kejadian yang mendahului dan reaksi anak yang tampak",
+          "Konflik bawah sadar yang tersimpan sejak masa kecil"
+        ],
+        "answer_index": 2,
+        "explanation": "Behaviorisme memahami perilaku lewat hubungan stimulus dan respons, tanpa merujuk pada proses mental internal. Keyakinan akan kemampuan baru mendapat tempat ketika Bandura memasukkan dimensi kognitif.",
+        "evidence_quote": "perilaku dapat dipahami sepenuhnya melalui studi tentang hubungan antara stimulus dan respons",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bau cairan pembersih klinik mulanya biasa saja bagi seorang anak. Setelah beberapa kali disuntik di sana, ia menangis begitu mencium bau itu. Apa peran bau tersebut sekarang?",
+        "options": [
+          "Conditioned stimulus",
+          "Unconditioned response",
+          "Conditioned response",
+          "Unconditioned stimulus"
+        ],
+        "answer_index": 0,
+        "explanation": "Bau itu awalnya netral, lalu memicu tangisan karena berulang kali hadir bersama suntikan. Suntikan yang menyakitkan adalah unconditioned stimulus, sebab reaksi terhadapnya muncul tanpa perlu belajar. Tangisan karena bau adalah respons yang dipelajari.",
+        "evidence_quote": "Stimulus netral yang setelah diasosiasikan berulang kali dengan UCS, mulai memicu respons yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap kali anaknya merengek di toko, seorang ibu memberi permen dan rengekannya berhenti. Lama-lama si ibu makin sering memberi permen. Konsekuensi apa yang memperkuat perilaku si ibu?",
+        "options": [
+          "Negative reinforcement, karena rengekan yang mengganggu hilang",
+          "Positive reinforcement, karena permen adalah hal menyenangkan",
+          "Negative punishment, karena persediaan permennya berkurang",
+          "Positive punishment, karena rengekan itu tidak menyenangkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Bagi si ibu, memberi permen menghilangkan sesuatu yang tidak menyenangkan, jadi perilakunya cenderung diulang. Permen yang menyenangkan itu diterima anaknya, sehingga positive reinforcement berlaku untuk rengekan si anak.",
+        "evidence_quote": "Menghilangkan stimulus yang tidak menyenangkan setelah perilaku",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Apa yang terjadi pada negative punishment?",
+        "options": [
+          "Hal yang mengganggu diambil, dan perilakunya cenderung diulang",
+          "Hal yang disukai diambil, dan perilakunya cenderung diulang lagi",
+          "Hal yang mengganggu diberikan, dan perilakunya cenderung dihindari",
+          "Hal yang disukai diambil, dan perilakunya cenderung dihindari"
+        ],
+        "answer_index": 3,
+        "explanation": "Kata negative berarti ada yang dihilangkan, sedangkan punishment berarti konsekuensinya tidak menyenangkan sehingga perilaku cenderung dihindari. Mengambil hal yang mengganggu juga disebut negative, tetapi hasilnya penguatan, jadi namanya negative reinforcement.",
+        "evidence_quote": "Menghilangkan stimulus yang menyenangkan setelah perilaku (misalnya, pencabutan hak bermain gawai karena melanggar aturan).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru ingin muridnya yang pemalu berani berbicara di depan kelas. Cara mana yang memakai shaping?",
+        "options": [
+          "Memujinya saat menjawab dari bangku, lalu saat berdiri, lalu saat maju",
+          "Memujinya setelah ia berhasil berbicara dengan lancar di depan kelas",
+          "Meyakinkannya berkali-kali bahwa ia mampu tampil di depan temannya",
+          "Mengajaknya mengamati teman yang tampil lancar sebelum ia mencoba"
+        ],
+        "answer_index": 0,
+        "explanation": "Shaping memberi penguatan pada langkah-langkah yang makin mendekati perilaku target. Pujian yang baru datang setelah ia lancar tetap positive reinforcement, tetapi tahapan menuju target itu dilewatkan.",
+        "evidence_quote": "Penguatan perilaku yang secara bertahap mendekati perilaku target.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagi Skinner, apa arti sifat percaya diri pada orang yang sering tampil di depan umum?",
+        "options": [
+          "Keyakinan bahwa ia mampu menyelesaikan tugas tampil",
+          "Pola perilaku yang menguat karena sering diapresiasi",
+          "Pembawaan yang keluar ketika situasinya mendukung",
+          "Respons otomatis yang alami terhadap panggung dan penonton"
+        ],
+        "answer_index": 1,
+        "explanation": "Skinner melihat kepribadian sebagai kumpulan pola perilaku yang diperkuat dari waktu ke waktu. Keyakinan akan kemampuan sendiri adalah self-efficacy, konsep Bandura yang memasukkan unsur kognitif.",
+        "evidence_quote": "kepribadian adalah kumpulan pola perilaku yang telah diperkuat dari waktu ke waktu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang adik melihat kakaknya dipuji karena merapikan meja, lalu ia ikut merapikan mejanya untuk pertama kali. Mengapa operant conditioning saja belum cukup menjelaskan perilaku si adik?",
+        "options": [
+          "Merapikan meja adalah respons otomatis yang tidak disengaja",
+          "Pujian belum termasuk penguat, sebab bentuknya hanya kata-kata",
+          "Operant conditioning hanya menjelaskan perilaku yang dihukum",
+          "Ia belum pernah menerima konsekuensi atas perilakunya sendiri"
+        ],
+        "answer_index": 3,
+        "explanation": "Operant conditioning bekerja lewat konsekuensi yang mengikuti perilaku itu sendiri. Si adik belajar dari penghargaan yang diterima kakaknya, dan inilah yang ditambahkan observational learning. Pujian sendiri memang termasuk penguat.",
+        "evidence_quote": "Hal ini membebaskan kita dari keharusan mengalami *reinforcement* atau *punishment* secara langsung untuk memperoleh suatu pelajaran.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang siswa menonton peragaan origami dengan saksama, jarinya terampil, dan ia ingin membuatnya untuk hadiah. Esoknya ia bingung harus melipat bagian mana dulu. Tahap observational learning mana yang bermasalah?",
+        "options": [
+          "Motivation",
+          "Retention",
+          "Attention",
+          "Reproduction"
+        ],
+        "answer_index": 1,
+        "explanation": "Urutan lipatan tidak tersimpan dalam ingatannya, padahal retention menuntut perilaku yang diamati disimpan secara mental. Hasilnya memang gagal ditiru, tetapi reproduction menyangkut keterampilan fisik, dan jarinya sudah terampil.",
+        "evidence_quote": "Kita harus mengingat perilaku yang diamati dengan mengodekannya secara mental.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa ragu bisa memimpin rapat besar. Pengalaman mana yang membangun self-efficacy paling kuat?",
+        "options": [
+          "Ia melihat teman seangkatannya sukses memimpin rapat besar",
+          "Ia merasa rileks dan tenang pada pagi hari sebelum rapat",
+          "Ia pernah memimpin rapat kecil sampai selesai dengan baik",
+          "Ia mendengar dosennya berkata bahwa ia pasti bisa memimpin"
+        ],
+        "answer_index": 2,
+        "explanation": "Keempatnya bisa menjadi sumber self-efficacy, tetapi keberhasilan yang dialami sendiri membangun keyakinan paling kuat. Melihat orang yang serupa berhasil juga membantu, hanya saja itu pengalaman orang lain.",
+        "evidence_quote": "Kesuksesan di masa lalu membangun rasa percaya diri yang paling kuat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Anak itu rajin karena sekolahnya bagus.\" Apa yang ditambahkan oleh reciprocal determinism pada penjelasan ini?",
+        "options": [
+          "Sekolah membentuk kebiasaannya melalui penghargaan dan hukuman",
+          "Keyakinan anak itu menjadi penyebab awal, dan lingkungannya mengikuti",
+          "Keyakinan anak itu dan sekolahnya bersama-sama menghasilkan kebiasaannya",
+          "Kebiasaan dan keyakinan anak itu juga memengaruhi lingkungannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Perilaku, faktor pribadi, dan lingkungan saling memengaruhi dua arah. Menyebut keyakinan dan sekolah sebagai penyebab bersama masih satu arah, sebab perilaku hanya ditempatkan sebagai hasil akhir.",
+        "evidence_quote": "manusia secara aktif membentuk dan dibentuk oleh lingkungan serta proses kognisinya sendiri.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/05_pendekatan-trait-sifat-sifat-kepribadian.html": [
+      {
+        "question": "Hampir setiap keputusan seseorang, dari pekerjaan, pertemanan, sampai cara memakai uang, digerakkan oleh hasratnya akan keadilan. Dalam pembagian Allport, sifat apa ini?",
+        "options": [
+          "Sifat kardinal",
+          "Sifat sentral",
+          "Sifat sekunder",
+          "Sifat permukaan"
+        ],
+        "answer_index": 0,
+        "explanation": "Sifat kardinal amat dominan sampai menggerakkan hampir seluruh aspek hidup, dan jarang dimiliki orang. Sifat sentral juga penting, tetapi biasanya ada beberapa sekaligus yang bersama-sama menggambarkan seseorang. Sifat permukaan adalah istilah Cattell.",
+        "evidence_quote": "Sifat ini menjadi inti kepribadian dan motif utama yang menggerakkan hampir seluruh aspek kehidupan seseorang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menulis catatan tentang empat orang. Catatan mana yang paling mungkin menggambarkan sifat sekunder menurut Allport?",
+        "options": [
+          "Ia gugup setiap kali harus menawar harga di pasar",
+          "Ia jujur saat bekerja, berdagang, dan berteman",
+          "Ia berani, dan itu yang diingat banyak orang darinya",
+          "Ia mengejar ketenaran dalam setiap pilihan hidupnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Sifat sekunder hanya muncul sebagai respons terhadap rangsangan tertentu, misalnya tawar-menawar. Kejujuran dan keberanian yang tampak sehari-hari termasuk sifat sentral, sedangkan satu hasrat yang mengarahkan seluruh hidup mendekati sifat kardinal.",
+        "evidence_quote": "hanya muncul sebagai respons terhadap stimulasi tertentu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dulu seseorang memasak sendiri supaya hemat. Kini uangnya lebih dari cukup, dan ia tetap memasak karena merawat keluarga lewat makanan adalah tujuan hidupnya. Konsep Allport mana yang tepat?",
+        "options": [
+          "Perseverative functional autonomy, karena ia mengulang kebiasaan lamanya",
+          "Propriate functional autonomy, karena motifnya menyatu dengan nilai hidup",
+          "Perseverative functional autonomy, karena memasak memberinya penghematan",
+          "Propriate functional autonomy, karena alasan awalnya masih mendorongnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Alasan awalnya sudah lepas, dan motif barunya terikat pada tujuan hidup, jadi jenisnya propriate. Perseverative menggambarkan perilaku yang berlanjut murni karena kebiasaan berulang, tanpa ikatan dengan nilai seperti itu.",
+        "evidence_quote": "*propriate functional autonomy* (motif kompleks yang menyatu dengan nilai dan tujuan hidup)",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang peneliti mencatat bahwa orang yang suka menyapa juga sering membantu dan betah mengobrol. Langkah berikutnya yang paling khas Raymond Cattell adalah apa?",
+        "options": [
+          "Menetapkan ketiganya sebagai sifat sumber yang mudah diamati",
+          "Mencari sifat sumber di baliknya lewat analisis faktor",
+          "Mencari satu sifat kardinal yang menggerakkan ketiganya",
+          "Mengukur aktivasi korteks yang mendasari ketiga perilaku itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Perilaku yang mudah diamati adalah sifat permukaan. Cattell mencari sifat sumber yang tersembunyi, dan itu hanya bisa dipetakan melalui analisis faktor. Aktivasi korteks adalah penjelasan biologis dari Eysenck.",
+        "evidence_quote": "Sifat ini tersembunyi dan hanya bisa dipetakan melalui *factor analysis*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang introvert memilih pulang lebih awal dari acara yang bising. Bagaimana Eysenck menjelaskannya secara biologis?",
+        "options": [
+          "Korteksnya kurang aktif, sehingga rangsangan yang banyak sulit diolah",
+          "Energinya habis saat bergaul, sehingga ia butuh hening untuk pulih",
+          "Korteksnya sudah sangat aktif, sehingga sedikit rangsangan sudah cukup",
+          "Kontrol impulsnya kuat, sehingga ia menahan diri di tempat yang ramai"
+        ],
+        "answer_index": 2,
+        "explanation": "Menurut Eysenck, introvert punya tingkat aktivasi korteks bawaan yang sudah tinggi. Orang yang butuh banyak rangsangan agar korteksnya aktif adalah ekstrovert. Penjelasan tentang energi yang dipulihkan dalam hening ada pada uraian Big Five.",
+        "evidence_quote": "orang introvert punya *Cortical Arousal Level* (CAL) bawaan yang sudah terlampau tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada hari kerja yang biasa saja, seseorang mudah merasa cemas dan bersalah. Dalam model Eysenck, dimensi dan dasar biologis mana yang paling berkaitan?",
+        "options": [
+          "Psychoticism, dengan dasar sistem saraf otonom",
+          "Introversion, dengan dasar aktivasi korteks otak",
+          "Neuroticism, dengan dasar sistem saraf otonom",
+          "Neuroticism, dengan dasar aktivasi korteks otak"
+        ],
+        "answer_index": 2,
+        "explanation": "Neuroticism melihat seberapa mudah emosi negatif muncul, dan dasarnya adalah reaktivitas sistem saraf otonom. Aktivasi korteks dipakai Eysenck untuk menjelaskan perbedaan ekstrovert dan introvert.",
+        "evidence_quote": "Individu dengan reaktivitas ANS tinggi mudah terpicu emosinya meski situasi sekitarnya normal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang teman melihat skor psychoticism yang tinggi dalam model Eysenck, lalu menyimpulkan pemilik skor itu mengalami gangguan mental. Apa yang perlu diluruskan?",
+        "options": [
+          "Skor itu menggambarkan kontrol impuls yang baik, dan itu jauh dari sebuah gangguan",
+          "Skor itu dibentuk oleh pola asuh, jadi gangguan hanya muncul di keluarga yang keras",
+          "Skor itu menggambarkan mudahnya seseorang merasa cemas, dan itu belum berarti gangguan",
+          "Skor itu menggambarkan sifat seperti dingin dan impulsif, dan itu belum berarti gangguan"
+        ],
+        "answer_index": 3,
+        "explanation": "Psychoticism merujuk pada karakter seperti agresivitas, sikap dingin, dan impulsivitas. Kecemasan termasuk neuroticism, sedangkan kontrol impuls yang baik berada di kutub seberangnya. Eysenck juga mengakui kecenderungan genetik di dimensi ini.",
+        "evidence_quote": "Istilah ini tidak secara langsung menunjuk patologi klinis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam tes Big Five, seseorang mendapat skor extraversion di tengah. Bagaimana sebaiknya hasil itu dibaca?",
+        "options": [
+          "Ia perlu mengulang tes sampai masuk salah satu kutub",
+          "Ia akan mendapat skor tengah juga pada empat faktor lain",
+          "Ia berada di antara dua ujung skala yang bersambung",
+          "Ia termasuk tipe ketiga yang terpisah dari dua tipe lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Big Five mengukur tiap faktor dalam skala kontinu, jadi posisi tengah sah dan tidak membentuk kotak baru. Kelima faktornya juga berdiri sendiri, sehingga skor satu faktor tidak menentukan skor faktor lain.",
+        "evidence_quote": "Model ini mengukur lima faktor yang berdiri sendiri dalam skala yang kontinu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang rekan kerja selalu rapi dan memenuhi target. Ia juga sinis dan enggan bekerja sama. Profil Big Five mana yang paling cocok dengan dua hal itu?",
+        "options": [
+          "Agreeableness rendah, conscientiousness rendah",
+          "Openness rendah, conscientiousness tinggi",
+          "Conscientiousness tinggi, neuroticism tinggi",
+          "Conscientiousness tinggi, agreeableness rendah"
+        ],
+        "answer_index": 3,
+        "explanation": "Keteraturan dan orientasi pada target menandai conscientiousness tinggi, sedangkan sikap sinis dan enggan bekerja sama menandai agreeableness rendah. Neuroticism menakar kecemasan dan suasana hati yang mudah memburuk, dan keduanya tidak disebut di sini.",
+        "evidence_quote": "Mereka yang berskor rendah sering memperlihatkan sikap yang kelewat kompetitif atau bahkan sinis.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang siswa jenuh dengan tugas yang polanya sama dan bersemangat saat diminta mencari ide yang belum pernah dicoba. Faktor Big Five mana yang paling berguna bagi guru untuk menyesuaikan pengajaran?",
+        "options": [
+          "Extraversion",
+          "Openness to experience",
+          "Conscientiousness",
+          "Neuroticism"
+        ],
+        "answer_index": 1,
+        "explanation": "Suka pada ide baru dan tidak menyukai rutinitas monoton menandai openness yang tinggi. Rasa jenuh itu belum menunjukkan conscientiousness rendah, sebab faktor tersebut menyangkut ketekunan dan keteraturan kerja.",
+        "evidence_quote": "Individu di ujung spektrum tinggi imajinatif, kreatif, dan benci rutinitas yang monoton.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/06_pendekatan-kognitif-peran-pikiran-dalam-kepribadian.html": [
+      {
+        "question": "Dalam teori George Kelly, kapan sebuah konstruk dinilai lulus uji?",
+        "options": [
+          "Saat konstruk itu bertahan lama tanpa pernah diubah pemiliknya",
+          "Saat orang-orang di sekitar memakai cara menafsirkan yang sama",
+          "Saat tafsirnya membuat pemiliknya merasa tenang dan yakin",
+          "Saat kejadian berjalan sesuai perkiraan yang ditarik darinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kelly memandang manusia seperti ilmuwan: konstruk menghasilkan perkiraan, lalu kenyataan mengujinya. Kesamaan dengan orang lain tidak menjadi ukuran, sebab konstruk tiap orang unik menurut pengalamannya.",
+        "evidence_quote": "Saat rentetan langkah menghasilkan output sesuai perkiraan, konstruksi tersebut dinilai lulus uji.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang punya beberapa cara mengenali orang baru. Mana yang bentuknya paling sesuai dengan personal construct?",
+        "options": [
+          "Mengingat teman lama yang wajahnya mirip dengannya",
+          "Menilainya menepati janji atau suka ingkar janji",
+          "Memberinya angka kepercayaan dari satu sampai sepuluh",
+          "Merasa lega ketika orang itu bercerita dengan jujur"
+        ],
+        "answer_index": 1,
+        "explanation": "Personal construct berbentuk dua kutub yang berlawanan dan dipakai untuk memilah pengalaman. Angka bertingkat juga cara menilai, tetapi tidak membelah pengalaman menjadi dua kutub.",
+        "evidence_quote": "Sebuah konstruk berwujud nilai dikotomis, misalnya \"bijak vs ceroboh\" atau \"kooperatif vs egois\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua bersaudara menghadiri acara keluarga yang sama. Yang satu menangkapnya sebagai malam yang hangat, yang lain sebagai malam yang menekan. Gagasan Kelly mana yang paling langsung menjelaskannya?",
+        "options": [
+          "Individuality corollary",
+          "Construction corollary",
+          "Experience corollary",
+          "Organization corollary"
+        ],
+        "answer_index": 0,
+        "explanation": "Individuality corollary menyatakan bahwa tiap orang punya lensa sendiri saat menyerap peristiwa. Construction corollary berbicara tentang kejadian mirip di masa lalu yang membantu kita mengantisipasi, dan organization corollary tentang susunan berjenjang antarkonstruksi.",
+        "evidence_quote": "Setiap orang punya lensa kacamata yang spesifik saat menyerap rentetan peristiwa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berkata, \"Pengalaman membuatku melihat orang seperti ini, dan aku akan begini terus.\" Tanggapan mana yang sejalan dengan teori George Kelly?",
+        "options": [
+          "Tafsir itu berubah kalau orang lain memberinya penguatan",
+          "Tafsir itu mengikuti dorongan bawah sadar yang belum ia kenali",
+          "Tafsir itu masih bisa ditimbang ulang dan diganti",
+          "Tafsir itu menetap karena berakar pada pengalaman hidup"
+        ],
+        "answer_index": 2,
+        "explanation": "Kelly menyebut gagasan ini constructive alternativism: konstruk dibentuk oleh pengalaman, tetapi manusia tidak terikat sepenuhnya padanya. Penguatan dari luar adalah penjelasan behaviorisme, sedangkan dorongan bawah sadar adalah penjelasan psikodinamika.",
+        "evidence_quote": "Selalu ada keleluasaan untuk menimbang, menyingkirkan, atau beralih ke konstruksi lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang klien selalu menjauh dari rekan kerjanya. Apa yang terutama akan digali konselor yang memakai teori Kelly?",
+        "options": [
+          "Cara klien memilah orang menurut kategori buatannya sendiri",
+          "Skor sifatnya, misalnya apakah ia tergolong introvert",
+          "Konflik masa kecil yang belum ia sadari sampai sekarang",
+          "Penguatan yang ia terima setiap kali ia menjauhi orang"
+        ],
+        "answer_index": 0,
+        "explanation": "Konselor memandu klien membongkar personal constructs yang merugikan dan menghalangi kemajuannya. Penguatan, konflik tak sadar, dan skor sifat adalah pusat perhatian pendekatan lain, sedangkan Kelly berangkat dari tafsir pribadi klien.",
+        "evidence_quote": "Seorang konselor akan memandu klien membongkar *personal constructs* merugikan yang menghalangi kemajuan hidup mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru selalu sabar kepada muridnya dan selalu mudah kesal kepada sesama guru. Pola ini berulang dari tahun ke tahun. Bagaimana CAPS memandangnya?",
+        "options": [
+          "Situasi yang menentukan sikapnya, dan ciri pribadinya tidak ikut",
+          "Kepribadiannya belum stabil, karena sikapnya masih berubah-ubah",
+          "Salah satu sikapnya hanya topeng, dan sifat aslinya cuma satu",
+          "Kepribadiannya konsisten, dan polanya bergantung pada situasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam CAPS, reaksi yang berganti antarsituasi tetap punya keteraturan milik orang itu. Menyerahkan semuanya pada situasi juga kurang tepat, sebab perilaku lahir dari pertemuan karakter dan lingkungan.",
+        "evidence_quote": "Reaksi yang gonta-ganti pada berbagai ruang situasi punya keteraturan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mana yang paling tepat disebut personality signature milik seseorang?",
+        "options": [
+          "Ia pendiam dalam rapat, di rumah, dan juga di tengah teman-temannya",
+          "Jika ditanya mendadak ia diam, jika diberi waktu ia banyak bicara",
+          "Jika orang ditanya mendadak, kebanyakan dari mereka memilih diam",
+          "Ia pendiam ketika kecil, lalu menjadi banyak bicara sesudah dewasa"
+        ],
+        "answer_index": 1,
+        "explanation": "Personality signature berbentuk jika-maka: perilaku berpindah menurut situasi dengan pola tetap milik satu orang. Kalimat tentang kebanyakan orang memang berbentuk jika-maka, tetapi tidak menggambarkan pola khas seseorang.",
+        "evidence_quote": "Perilaku tampak gampang sekali berganti, tetapi perpindahan antarmode ini direkatkan oleh pola yang disebut *personality signature*.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pegawai punya usul bagus. Ia mengurungkan niatnya karena menduga atasannya akan menghukum orang yang membantah. Unit kognitif-afektif mana yang paling berperan?",
+        "options": [
+          "Affective responses",
+          "Expectancies and beliefs",
+          "Goals and values",
+          "Encoding strategies"
+        ],
+        "answer_index": 1,
+        "explanation": "Ia menghitung peluang hukuman yang mengikuti suatu tindakan, dan itulah isi expectancies and beliefs. Goals and values menyangkut sasaran hidup yang mengikat keputusan, sedangkan affective responses menyangkut reaksi jasmani yang menyertai emosi.",
+        "evidence_quote": "Kalkulasi mengenai besaran peluang imbalan atau hukuman setelah dilakukannya suatu tindakan sosial.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kelly dan Mischel sama-sama menempatkan proses kognitif di pusat kepribadian. Di mana letak perbedaan perhatian mereka?",
+        "options": [
+          "Kelly pada tafsir unik tiap orang, Mischel pada interaksi batin dengan situasi",
+          "Kelly pada tafsir yang sama pada tiap orang, Mischel pada sifat yang menetap",
+          "Kelly pada situasi yang membentuk orang, Mischel pada sifat yang diwariskan",
+          "Kelly pada interaksi batin dengan situasi, Mischel pada tafsir unik tiap orang"
+        ],
+        "answer_index": 0,
+        "explanation": "Bobot teori Kelly ada pada keunikan sistem tafsir per individu. Mischel membedah hubungan unit kognitif-afektif dengan kondisi nyata, dan ia justru mengkritik teori sifat klasik yang menganggap kepribadian himpunan ciri yang kaku.",
+        "evidence_quote": "Bobot utama teori Kelly terletak pada idiosinkrasi, yakni keunikan pembentukan sistem interpretasi per individu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aturan baru perusahaan sudah ditulis lengkap, tetapi tiga tim menjalankannya dengan cara berbeda. Dari sudut pandang kognitif, apa yang pertama perlu diperiksa?",
+        "options": [
+          "Kelengkapan rincian teknis aturan itu",
+          "Sanksi yang menyertai aturan itu",
+          "Makna aturan itu di kepala tiap tim",
+          "Sifat bawaan anggota di tiap tim"
+        ],
+        "answer_index": 2,
+        "explanation": "Pendekatan kognitif menyoroti tafsir, karena orang bertindak menurut pemahamannya atas suatu keadaan. Rinciannya sudah lengkap, jadi menambah fakta belum tentu menyamakan tafsir. Sanksi lebih dekat dengan cara pandang pengondisian.",
+        "evidence_quote": "Fakta teknis mengenai sebuah peristiwa sering kali tidak lagi sepenting interpretasi yang terbentuk di kepala para pendengarnya.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_pendekatan-biologis-dan-evolusioner-dalam-teori-kepribadian.html": [
+      {
+        "question": "Sebuah studi melaporkan heritability suatu sifat sekitar 50 persen. Temanmu berkata, \"Berarti separuh sifat itu dalam diriku berasal dari gen.\" Mengapa kesimpulan itu keliru?",
+        "options": [
+          "Angka itu dihitung dari anak kembar, sehingga tidak berlaku bagi orang yang lahir tunggal",
+          "Angka itu menjelaskan variasi di populasi, sehingga tidak berlaku bagi satu orang",
+          "Angka itu dihitung dari satu gen tertentu, sehingga gen lain belum ikut terhitung",
+          "Angka itu menunjukkan peran pengasuhan, sehingga peran gen ada pada separuh sisanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Heritability menghitung seberapa jauh perbedaan antarorang di sebuah populasi dijelaskan oleh perbedaan gen. Studi kembar memang dipakai untuk melacak pengaruh gen, tetapi angkanya tetap menggambarkan populasi dan tidak bisa dipakai menakar satu individu.",
+        "evidence_quote": "Penghitungan statistik ini berjalan murni di level populasi, sehingga angkanya tidak bisa dipakai sebagai takaran untuk satu individu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti ingin memisahkan pengaruh gen dari pengaruh rumah. Temuan mana yang paling kuat menunjukkan peran gen?",
+        "options": [
+          "Kembar identik yang tumbuh di dua rumah berbeda tetap sangat mirip sifatnya",
+          "Kembar dizigot yang tumbuh serumah sama miripnya dengan kembar identik",
+          "Kembar identik yang tumbuh di satu rumah yang sama sangat mirip sifatnya",
+          "Anak angkat lebih mirip sifatnya dengan orang tua angkat daripada orang tua biologis"
+        ],
+        "answer_index": 0,
+        "explanation": "Kembar identik punya gen yang sama. Kalau rumahnya berbeda dan sifatnya tetap mirip, kemiripan itu sulit dijelaskan oleh pengasuhan. Pada kembar yang tumbuh serumah, gen dan lingkungannya sama-sama serupa, jadi pengaruh keduanya belum terpisah.",
+        "evidence_quote": "Jika sepasang kembar identik menunjukkan kemiripan sifat yang tinggi meskipun dibesarkan di dua rumah yang terpisah, hal ini menunjukkan kuatnya pengaruh genetik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah kecelakaan berat, seseorang yang dulu penuh pertimbangan menjadi gegabah dan sulit menahan dorongan sesaat. Bagian otak mana yang mengelola fungsi yang berubah itu?",
+        "options": [
+          "Nucleus accumbens",
+          "Hipokampus",
+          "Amigdala",
+          "Korteks prefrontal"
+        ],
+        "answer_index": 3,
+        "explanation": "Korteks prefrontal mengurus kendali impuls, pengambilan keputusan, dan pengendalian emosi, sehingga kerusakan parah di sana bisa mengubah kepribadian. Amigdala berperan lain, yaitu memproses ancaman dan ketakutan.",
+        "evidence_quote": "Korteks prefrontal mengelola fungsi tingkat tinggi seperti kendali impuls, pengambilan keputusan, dan pengendalian emosi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Varian gen DRD4 dikaitkan dengan kegemaran mencari hal baru. Bagaimana kaitan itu dijelaskan?",
+        "options": [
+          "Kadar serotoninnya rendah, sehingga pemiliknya mencari penghibur suasana hati",
+          "Respons dopaminnya tumpul, sehingga pemiliknya mencari rangsangan dari luar",
+          "Aktivitas amigdalanya rendah, sehingga pemiliknya santai menghadapi hal asing",
+          "Respons dopaminnya kuat, sehingga hal baru terasa jauh lebih menyenangkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Varian gen ini berimbas pada respons dopamin yang tumpul, lalu seseorang terdorong mencari rangsangan luar untuk menutupi kekurangan itu. Respons yang kuat terdengar masuk akal, tetapi arahnya terbalik. Amigdala berperan lain, yaitu memproses ancaman dan ketakutan.",
+        "evidence_quote": "Varian gen ini berimbas pada tumpulnya respons dopamin, sehingga seseorang terdorong secara impulsif mencari rangsangan luar untuk menutupi kekurangan tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan ditawari proyek besar. Pikirannya langsung tertuju pada teguran yang mungkin ia terima kalau gagal. Dalam teori Jeffrey Gray, sistem mana yang tampak bekerja di sini?",
+        "options": [
+          "BAS, sistem yang identik dengan extraversion",
+          "BAS, sistem yang mendasari neuroticism",
+          "BIS, sistem yang identik dengan extraversion",
+          "BIS, sistem yang mendasari neuroticism"
+        ],
+        "answer_index": 3,
+        "explanation": "Behavioral Inhibition System (BIS) terus mewaspadai bahaya atau hukuman dan mendasari munculnya neuroticism. Behavioral Activation System (BAS) mengejar ganjaran, jadi akan lebih tampak kalau karyawan itu langsung membayangkan bonus dan pujian.",
+        "evidence_quote": "terus mewaspadai potensi bahaya atau hukuman, sebuah mekanisme bertahan hidup yang mendasari munculnya *neuroticism*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak penuh energi dan gemar mencari kegiatan seru. Namun, setiap kali menggambar, perhatiannya pindah begitu ada suara lain. Profil mana yang cocok dalam tiga pilar temperamen Mary Rothbart?",
+        "options": [
+          "Negative affectivity tinggi, effortful control rendah",
+          "Surgency rendah, negative affectivity tinggi",
+          "Surgency tinggi, effortful control rendah",
+          "Surgency rendah, effortful control tinggi"
+        ],
+        "answer_index": 2,
+        "explanation": "Energi tinggi dan pencarian aktivitas positif termasuk surgency, sedangkan kemampuan mengabaikan distraksi termasuk effortful control. Negative affectivity baru relevan kalau yang menonjol adalah amarah, kesedihan, atau rasa tidak nyaman.",
+        "evidence_quote": "*effortful control* menunjukkan kematangan anak untuk fokus mengabaikan distraksi demi menahan diri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kelompok purba pindah ke wilayah yang hewan dan medannya asing, sehingga tombak dan cara berburu lama mereka gagal. Dari sudut pandang evolusioner, sifat mana yang paling menolong mereka mengatasi kegagalan itu?",
+        "options": [
+          "Agreeableness",
+          "Conscientiousness",
+          "Extraversion",
+          "Openness to experience"
+        ],
+        "answer_index": 3,
+        "explanation": "Pindah habitat menuntut inovasi, dan openness to experience penting untuk menciptakan alat serta taktik berburu baru. Conscientiousness juga menyangkut pangan, tetapi perannya ada pada strategi menimbun pasokan untuk jangka panjang.",
+        "evidence_quote": "menjadikan sifat *openness to experience* penting untuk menciptakan alat dan taktik perburuan baru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah komunitas yang anggotanya saling percaya, segelintir orang curang hidup makmur. Apa yang terjadi pada keuntungan itu kalau hampir semua anggota ikut curang, menurut gagasan frequency-dependent selection?",
+        "options": [
+          "Tetap, karena keuntungan sebuah sifat ditentukan oleh gen yang dibawa pemiliknya",
+          "Membesar, karena sifat yang menguntungkan makin kuat ketika makin banyak pemiliknya",
+          "Menyusut, karena keuntungan sifat itu bergantung pada orang di sekitarnya",
+          "Tetap, karena sifat yang sudah lolos seleksi alam memberi untung di semua kelompok"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang curang diuntungkan karena mayoritas di sekitarnya ramah dan saling percaya. Kalau orang yang mudah percaya makin sedikit, peluang untuk mengambil jalan pintas ikut menyempit. Sifat yang sama bisa menguntungkan di satu populasi dan kurang berguna di populasi lain.",
+        "evidence_quote": "Sifat yang menguntungkan terkadang ditentukan oleh populasi di sekitarnya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Apa yang membedakan \"strategi cepat\" dan \"strategi lambat\" dalam life history strategies?",
+        "options": [
+          "Seberapa cepat otak seseorang bereaksi terhadap rangsangan",
+          "Seberapa banyak orang lain yang memiliki sifat serupa",
+          "Ke mana sumber daya hidup seseorang paling banyak dicurahkan",
+          "Berapa usia seseorang ketika kepribadiannya mulai menetap"
+        ],
+        "answer_index": 2,
+        "explanation": "Kedua strategi berbeda dalam membagi sumber daya hidup. Strategi cepat berfokus pada reproduksi maksimal dan berani mengambil risiko, sedangkan strategi lambat menanamkannya pada relasi dan ketahanan tubuh. Kata cepat dan lambat di sini tidak menyangkut kecepatan reaksi otak.",
+        "evidence_quote": "kepribadian merupakan bayangan dari *life history strategies* manusia dalam membagi sumber daya hidupnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berpendapat, \"Kalau sebuah sifat masih ada sampai sekarang, sifat itu pasti berguna bagi pemiliknya hari ini.\" Tanggapan mana yang sejalan dengan perspektif evolusioner?",
+        "options": [
+          "Sebagian sifat mungkin hanya efek samping dari perubahan saraf",
+          "Sebagian sifat mungkin sedang disiapkan untuk kebutuhan nanti",
+          "Sebagian sifat mungkin baru muncul setelah seleksi alam berhenti",
+          "Sebagian sifat mungkin makin berguna karena kehidupan sosial makin rumit"
+        ],
+        "answer_index": 0,
+        "explanation": "Perspektif evolusioner tidak menganggap semua perilaku modern sebagai adaptasi yang berguna. Ada corak kepribadian yang mungkin sekadar by-product acak, dan ada pula warisan masa berburu yang sudah tidak selaras dengan kehidupan sosial saat ini.",
+        "evidence_quote": "Beberapa corak kepribadian mungkin cuma *by-products* acak dari modifikasi saraf",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_pengukuran-dan-penilaian-kepribadian.html": [
+      {
+        "question": "Inventori kepribadian berisi pengakuan peserta tentang dirinya sendiri. Mengapa metode ini tetap disebut tes objektif?",
+        "options": [
+          "Pesertanya sangat banyak, sehingga jawaban yang keliru saling menutupi",
+          "Skoring dan penafsirannya dibakukan, sehingga pengaruh pendapat pemeriksa kecil",
+          "Pernyataannya dibuat samar, sehingga peserta sulit mengatur kesan dirinya",
+          "Jawaban peserta dicocokkan dengan perilakunya, sehingga kebohongan terbuka"
+        ],
+        "answer_index": 1,
+        "explanation": "Kata objektif merujuk pada cara menskor dan menafsirkan yang sudah baku, sehingga subjektivitas pemeriksa berkurang. Isi jawabannya tetap bergantung pada kejujuran dan wawasan diri peserta.",
+        "evidence_quote": "Metode ini disebut objektif karena sistem skoring dan penafsirannya sudah dibakukan sehingga meminimalkan subjektivitas pemeriksa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pelamar posisi penjualan tahu bahwa ia canggung bertemu orang baru. Di kuesioner, ia memilih \"sangat setuju\" pada semua pernyataan tentang senang bergaul. Kelemahan apa yang tampak dalam hasil tesnya?",
+        "options": [
+          "Social desirability",
+          "Self-insight yang rendah",
+          "Hawthorne effect",
+          "Bias persepsi penilai"
+        ],
+        "answer_index": 0,
+        "explanation": "Pelamar itu berusaha terlihat baik di mata perusahaan, dan itulah social desirability. Self-insight yang rendah kurang cocok karena ia sebenarnya mengenal dirinya, hanya memilih jawaban yang berbeda.",
+        "evidence_quote": "Peserta tes bisa saja berusaha terlihat baik (*social desirability*) atau sebaliknya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang psikolog menduga kliennya menutupi sesuatu saat mengisi kuesioner, lalu ia menambahkan Thematic Apperception Test. Apa yang ia peroleh, dan apa konsekuensinya?",
+        "options": [
+          "Jawaban lebih stabil saat diulang, sedangkan peserta lebih mudah berbohong",
+          "Jawaban lebih mudah dibandingkan dengan norma, sedangkan isinya lebih dangkal",
+          "Jawaban lebih cepat diskor, sedangkan dinamika batin klien kurang tergali",
+          "Jawaban lebih sulit direkayasa, sedangkan penilaiannya kurang objektif"
+        ],
+        "answer_index": 3,
+        "explanation": "Tes proyektif bisa membuka hal yang ditutupi atau tidak disadari, dan faking good lebih sulit dilakukan. Sebagai gantinya, objektivitasnya rendah serta bukti validitas dan reliabilitasnya relatif terbatas. Kemudahan skor dan perbandingan norma adalah keunggulan inventori.",
+        "evidence_quote": "Upaya peserta memanipulasi jawaban atau *faking good* jauh lebih sulit dilakukan di sini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam rapat simulasi di assessment center, seorang kandidat rajin melibatkan semua orang. Setelah diterima, ia jarang mengajak rekannya bicara. Kelemahan metode mana yang paling bisa menjelaskan perbedaan ini?",
+        "options": [
+          "Orang bisa menuangkan konflik batinnya pada stimulus yang samar",
+          "Orang bisa mendapat pertanyaan berbeda sehingga nilainya tidak sebanding",
+          "Orang bisa mengubah tindakannya ketika tahu dirinya sedang diamati",
+          "Orang bisa salah menilai dirinya ketika mengisi pernyataan"
+        ],
+        "answer_index": 2,
+        "explanation": "Assessment center termasuk observasi terstruktur, dan observasi sering memunculkan reaktivitas seperti Hawthorne effect. Salah menilai diri adalah kelemahan kuesioner, padahal di sini yang dinilai adalah tindakan langsung.",
+        "evidence_quote": "ketika seseorang mengubah perilakunya sekadar karena menyadari ia sedang diawasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pewawancara ingin memakai pertanyaan perilaku (behavioral question). Mana yang sesuai?",
+        "options": [
+          "Menurutmu, bagaimana karyawan yang baik sebaiknya menghadapi pelanggan yang marah?",
+          "Apa yang akan kamu lakukan kalau seorang pelanggan marah karena pesanannya terlambat?",
+          "Dari 1 sampai 5, seberapa sabar kamu saat menghadapi pelanggan yang sedang marah?",
+          "Kapan kamu pernah mengecewakan pelanggan, dan apa yang kamu lakukan saat itu?"
+        ],
+        "answer_index": 3,
+        "explanation": "Pertanyaan perilaku meminta pengalaman konkret yang sudah terjadi. Pertanyaan yang memakai kata \"kalau\" menyajikan skenario hipotesis, jadi termasuk pertanyaan situasional.",
+        "evidence_quote": "meminta subjek merinci pengalaman konkret masa lalu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tes agresivitas berisi 30 aitem, dan semuanya menanyakan kebiasaan memukul atau mendorong. Jenis validitas mana yang paling jelas bermasalah?",
+        "options": [
+          "Validitas konvergen",
+          "Validitas prediktif",
+          "Validitas konkuren",
+          "Validitas isi"
+        ],
+        "answer_index": 3,
+        "explanation": "Validitas isi menilai apakah aitem mewakili seluruh cakupan perilaku yang diukur. Agresivitas juga mencakup bentuk verbal dan sikap bermusuhan pasif, dan keduanya belum tersentuh. Jenis validitas lain baru bisa dinilai setelah skornya dibandingkan dengan ukuran lain.",
+        "evidence_quote": "aitem tes wajib memetakan agresivitas verbal, agresivitas fisik, maupun sikap bermusuhan pasif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Skor sebuah tes kecerdasan emosional baru ternyata sangat sejalan dengan skor tes kosakata. Bagaimana temuan ini sebaiknya dibaca?",
+        "options": [
+          "Validitas diskriminannya lemah, karena dua konsep berbeda malah berkorelasi",
+          "Reliabilitasnya lemah, karena skornya ikut berubah bersama skor tes lain",
+          "Validitas prediktifnya kuat, karena skornya bisa meramalkan kemampuan lain",
+          "Validitas konvergennya kuat, karena skornya sejalan dengan tes yang sudah ada"
+        ],
+        "answer_index": 0,
+        "explanation": "Tes kecerdasan emosional semestinya tidak berkorelasi dengan tes yang menargetkan konsep berbeda, seperti kosakata. Validitas konvergen juga melihat skor yang sejalan, tetapi pembandingnya harus tes yang mengukur teori yang sama.",
+        "evidence_quote": "terbukti saat hasil tidak berkorelasi dengan tes lain yang menargetkan konsep berbeda",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah lembaga khawatir peserta ujian ulang masih ingat soal lama, jadi mereka menyusun Versi A dan Versi B untuk dipakai bergantian. Reliabilitas mana yang perlu mereka periksa agar kedua versi itu bisa saling menggantikan?",
+        "options": [
+          "Test-retest reliability",
+          "Internal consistency",
+          "Parallel forms reliability",
+          "Split-half reliability"
+        ],
+        "answer_index": 2,
+        "explanation": "Parallel forms memeriksa apakah dua versi dengan pertanyaan berbeda memberi nilai yang ekuivalen. Test-retest melihat kestabilan angka dari percobaan pertama ke ulangan, sedangkan split-half membandingkan dua kelompok aitem di dalam satu tes.",
+        "evidence_quote": "Ketepatan dua lembar tes berisi versi pertanyaan berbeda namun memiliki nilai ekuivalen.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tes yang diberi nama \"tes kejujuran\" punya Cronbach's Alpha yang tinggi. Apa yang bisa kamu simpulkan dari angka itu saja?",
+        "options": [
+          "Aitem-aitemnya sudah mewakili seluruh cakupan perilaku jujur yang mau diukur",
+          "Skor tinggi pada tes itu sejalan dengan tindakan jujur peserta di kehidupan nyata",
+          "Aitem-aitemnya konsisten satu sama lain dalam mengukur satu hal yang sama",
+          "Skor peserta akan serupa kalau tes yang sama diberikan lagi beberapa bulan kemudian"
+        ],
+        "answer_index": 2,
+        "explanation": "Cronbach's Alpha menunjukkan konsistensi internal, yaitu sejauh mana semua pertanyaan mengukur hal yang sama. Apakah hal itu memang kejujuran adalah soal validitas, dan kestabilan antarwaktu diperiksa lewat test-retest.",
+        "evidence_quote": "Sejauh mana seluruh pertanyaan di dalam tes mengukur hal yang sama.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah perusahaan memberi tes kepribadian kepada para pelamar, dan hasilnya ditafsirkan psikolog bersertifikat. Pelamar yang skornya di bawah batas langsung ditolak. Prinsip etika mana yang dilanggar?",
+        "options": [
+          "Kompetensi asesor",
+          "Proporsi keputusan",
+          "Sensitivitas kultural",
+          "Privasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Hasil tes kepribadian berfungsi sebagai data penunjang, jadi keputusan rekrutmen yang hanya bertumpu pada kuesioner dilarang secara profesional. Kompetensi asesor sudah dipenuhi oleh psikolog bersertifikat, tetapi itu belum membuat satu skor cukup untuk memutuskan.",
+        "evidence_quote": "Hasil alat ukur kepribadian difungsikan sebagai data penunjang.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_integrasi-dan-perbandingan-teori-kepribadian.html": [
+      {
+        "question": "Mana kritik yang tepat sasaran untuk pendekatan trait?",
+        "options": [
+          "Masa depan seseorang dianggap sudah ditentukan oleh luka masa kecilnya",
+          "Sifat seseorang dipetakan, tetapi asal-usul sifat itu kurang dijelaskan",
+          "Cara berpikir seseorang diutamakan, sedangkan gejolak emosinya terpinggirkan",
+          "Konsep utamanya menarik, tetapi sulit diukur dengan cara yang objektif"
+        ],
+        "answer_index": 1,
+        "explanation": "Pendekatan trait kuat dalam memetakan sifat yang menetap, tetapi lebih banyak mendeskripsikan daripada menjelaskan penyebabnya. Soal sulit diukur adalah kritik untuk aktualisasi diri, sedangkan trait justru bertumpu pada data kuantitatif.",
+        "evidence_quote": "tanpa sungguh-sungguh menjelaskan penyebab kemunculan sifat tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah program mengatasi fobia hanya dengan mengatur rangsangan dan respons peserta, mengikuti behaviorisme klasik. Kritik mana yang paling mengena pada landasan teorinya?",
+        "options": [
+          "Sulit diuji, karena konsepnya merujuk pada dorongan yang tidak disadari peserta",
+          "Reduksionis, karena apa yang dipikirkan dan dirasakan peserta terabaikan",
+          "Deterministik, karena masa kecil peserta dianggap mengunci hidupnya kelak",
+          "Terlalu optimis, karena batas biologis dan lingkungan peserta terabaikan"
+        ],
+        "answer_index": 1,
+        "explanation": "Behaviorisme klasik memandang manusia seperti mesin yang merespons rangsangan, sehingga proses mental dan emosional diabaikan. Sulit diuji adalah kritik untuk psikodinamika, padahal konsep pengondisian justru kokoh dalam uji empiris.",
+        "evidence_quote": "sering terasa reduksionis, karena proses mental dan emosional diabaikan begitu saja",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pembicara seminar berkata, \"Siapa pun bisa menjadi apa pun begitu ia menemukan dirinya yang sejati.\" Kelemahan pendekatan mana yang tampak dalam ucapan ini?",
+        "options": [
+          "Kognitif",
+          "Humanistik",
+          "Behavioristik",
+          "Psikodinamika"
+        ],
+        "answer_index": 1,
+        "explanation": "Pendekatan humanistik menyoroti potensi manusia untuk tumbuh, dan kerap dikritik terlalu optimis karena mengabaikan batasan biologis serta lingkungan. Pendekatan kognitif juga melihat manusia sebagai agen aktif, tetapi kritik terhadapnya menyangkut emosi yang dinomorduakan.",
+        "evidence_quote": "dinilai terlalu optimis dan mengabaikan batasan biologis maupun lingkungan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Hasil tes menyebut seseorang ramah, padahal ia dingin di beberapa keadaan. Teori trait kerap luput membaca perbedaan seperti ini. Pendekatan mana yang paling langsung menjawab celah itu?",
+        "options": [
+          "Psikodinamika, lewat konflik masa kecil yang dipendam orang itu",
+          "Humanistik, lewat dorongan orang itu untuk mewujudkan potensinya",
+          "Kognitif, lewat cara orang itu memaknai kejadian di sekitarnya",
+          "Biologis, lewat susunan gen dan hormon yang dibawa orang itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Pendekatan kognitif menjawab titik buta teori trait dengan menunjukkan bahwa cara memaknai dunia ikut membentuk diri kita. Ada jeda antara kejadian dan respons, dan di sana orang mengolah informasi. Gen dan hormon menjelaskan sifat bawaan, padahal yang dicari di sini adalah perbedaan sikap antarkeadaan.",
+        "evidence_quote": "memperlihatkan bagaimana cara menginterpretasikan dunia ikut membentuk diri kita",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua karyawan mendadak dipanggil atasan. Yang satu melihat panggilan itu sebagai teguran, yang lain melihatnya sebagai tanda dipercaya. Unit CAPS mana yang berbeda pada keduanya?",
+        "options": [
+          "Encoding",
+          "Competencies and self-regulatory plans",
+          "Goals and values",
+          "Affects"
+        ],
+        "answer_index": 0,
+        "explanation": "Encoding adalah cara seseorang memaknai situasi, dan di sini satu kejadian yang sama diberi dua arti. Perasaan yang muncul sesudahnya termasuk affects, sedangkan yang dibandingkan di sini adalah arti panggilan itu.",
+        "evidence_quote": "unit kognitif-afektif seperti *encoding* (cara memaknai situasi)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang dengan extraversion tinggi punya riwayat pergaulan yang luas dan menyebut dirinya ekstrovert. Urutan mana yang sesuai dengan Five-Factor Theory dari McCrae dan Costa?",
+        "options": [
+          "Riwayat hidup membentuk konsep diri, lalu konsep diri itu melahirkan sifat",
+          "Konsep diri mengarahkan riwayat hidup, lalu riwayat itu melahirkan sifat yang menetap",
+          "Riwayat hidup melahirkan sifat, lalu sifat yang menetap itu membentuk konsep diri",
+          "Sifat bawaan mewarnai riwayat hidup, lalu riwayat itu membentuk konsep diri"
+        ],
+        "answer_index": 3,
+        "explanation": "Five-Factor Theory menempatkan sifat Big Five sebagai fondasi biologis yang ada lebih dulu. Sifat itu mewarnai biografi seseorang, dan konsep diri terbentuk paling akhir. Urutan yang dimulai dari riwayat hidup membalik titik awal teori ini.",
+        "evidence_quote": "perlahan akan mencatatkan biografi objektif yang diwarnai interaksi sosial tinggi, dan pada akhirnya merajut konsep diri",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang remaja selalu tegang menjelang lomba. Kumpulan faktor mana yang memenuhi Model Bio-Psiko-Sosial?",
+        "options": [
+          "Kepekaan bawaan, kerja hormon, dan aktivitas amigdala yang tinggi",
+          "Pikiran takut gagal, ingatan akan kekalahan, dan rasa malu",
+          "Kepekaan bawaan, pikiran takut gagal, dan tuntutan keluarga",
+          "Tuntutan keluarga, ejekan teman, dan pikiran takut gagal"
+        ],
+        "answer_index": 2,
+        "explanation": "Model ini meminta ketiga unsur hadir bersama, yaitu biologis, psikologis, dan sosial. Tuntutan keluarga, ejekan teman, dan pikiran takut gagal terlihat lengkap, padahal unsur biologisnya belum ada.",
+        "evidence_quote": "Kepribadian dipahami lewat interaksi unsur biologis (genetik, fungsi otak), psikologis (pikiran, emosi, memori), dan sosial",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah iklan tes DNA bayi berbunyi, \"Dari hasil ini, kamu sudah bisa memastikan anakmu akan jadi pemalu atau pemberani.\" Risiko pendekatan biologis mana yang tampak dalam iklan itu?",
+        "options": [
+          "Melupakan bahwa sifat hanya diturunkan kalau dulu berguna bagi leluhur",
+          "Melupakan bahwa rasa malu lebih ditentukan oleh hormon daripada gen",
+          "Melupakan bahwa pengaruh gen terbatas pada tubuh dan tidak menyentuh sifat",
+          "Melupakan bahwa gen butuh rangsangan lingkungan untuk terekspresi"
+        ],
+        "answer_index": 3,
+        "explanation": "Pendekatan biologis berguna untuk menelusuri peran gen, otak, hormon, dan temperamen. Risikonya muncul ketika peran lingkungan dilupakan, padahal warisan genetik membutuhkannya. Mengatakan gen tidak menyentuh sifat juga keliru karena temperamen bawaan termasuk kajian pendekatan ini.",
+        "evidence_quote": "warisan genetik selalu membutuhkan stimulasi lingkungan untuk bisa terekspresi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pabrik ingin semua pekerjanya otomatis memakai helm setiap kali masuk gudang. Perspektif mana yang paling pas sebagai pijakan programnya?",
+        "options": [
+          "Humanistik, karena yang dituju adalah pekerja yang mengenali nilainya sendiri",
+          "Kognitif, karena yang dituju adalah pola pikir yang merusak diri",
+          "Behavioristik, karena yang dituju adalah perubahan kebiasaan",
+          "Trait, karena yang dituju adalah kinerja pekerja yang konsisten"
+        ],
+        "answer_index": 2,
+        "explanation": "Metode behavioristik memberi solusi konkret untuk mengubah kebiasaan, misalnya lewat insentif. Trait lebih cocok untuk menyeleksi kandidat dan memperkirakan konsistensi performa, sedangkan pabrik ini ingin mengubah perilaku pekerja yang sudah ada.",
+        "evidence_quote": "Metode Behavioristik memberi solusi konkret dalam modifikasi kebiasaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beberapa mahasiswa berdebat tentang teori kepribadian mana yang terbaik. Ukuran apa yang paling tepat untuk menjawabnya?",
+        "options": [
+          "Kecocokannya dengan masalah yang sedang dibedah",
+          "Keseimbangannya dalam membahas bawaan dan pengasuhan",
+          "Luasnya ragam perilaku yang bisa dijelaskannya",
+          "Banyaknya data kuantitatif yang mendukungnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Setiap teori punya kekuatan dan celah, jadi pilihannya bergantung pada masalah yang dihadapi. Data kuantitatif memang kekuatan pendekatan trait, tetapi untuk luka masa lalu yang terpendam, perspektif psikodinamika lebih diutamakan.",
+        "evidence_quote": "Teori terbaik adalah landasan yang paling tepat untuk membedah masalah spesifik",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_aplikasi-teori-kepribadian-dalam-kehidupan-nyata.html": [
+      {
+        "question": "Seorang klien sulit membangun kedekatan dengan pasangannya. Terapisnya memakai asosiasi bebas dan analisis mimpi. Apa yang sedang dicari terapis itu?",
+        "options": [
+          "Konflik bawah sadar yang mungkin berakar di masa kecil",
+          "Pikiran irasional yang memicu rasa takutnya pada kedekatan",
+          "Tingkat neuroticism yang membuatnya sulit menjalin hubungan",
+          "Kesenjangan antara ideal self dan self-image yang ia miliki"
+        ],
+        "answer_index": 0,
+        "explanation": "Asosiasi bebas dan analisis mimpi adalah teknik psikodinamika untuk mengungkap konflik bawah sadar, termasuk trauma masa kecil yang belum terselesaikan. Pikiran irasional dicari lewat terapi kognitif seperti CBT.",
+        "evidence_quote": "Terapis biasanya menggunakan teknik asosiasi bebas atau analisis mimpi untuk mengungkap konflik bawah sadar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hasil tes Big Five seorang klien menunjukkan neuroticism yang tinggi. Bagaimana hasil itu paling tepat dimanfaatkan konselor yang memakai pendekatan trait?",
+        "options": [
+          "Menunda konseling sampai skor klien turun mendekati skor kebanyakan orang",
+          "Menetapkan jenis gangguan yang dialami klien berdasarkan skor yang tinggi itu",
+          "Menelusuri trauma masa kecil yang membuat skor klien menjadi setinggi itu",
+          "Menyesuaikan cara bicaranya dan menyusun strategi coping yang pas bagi klien"
+        ],
+        "answer_index": 3,
+        "explanation": "Trait dipandang sebagai sifat yang stabil, jadi hasil tes dipakai untuk menyesuaikan gaya komunikasi dan merancang strategi coping yang lebih personal. Menelusuri trauma masa kecil adalah cara kerja pendekatan psikodinamika.",
+        "evidence_quote": "Memahami sifat stabil klien melalui model *Big Five* membantu terapis menyesuaikan gaya komunikasi mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang konselor memakai Cognitive Behavioral Therapy (CBT). Ucapan klien mana yang paling langsung menjadi bahan kerjanya?",
+        "options": [
+          "Belakangan ini aku sering bermimpi tersesat di rumah tempatku dibesarkan",
+          "Aku ingin punya pekerjaan yang lebih sesuai dengan diriku yang sebenarnya",
+          "Kalau presentasiku tersendat sekali saja, seluruh karierku tamat",
+          "Sejak kecil aku memang lebih nyaman bekerja sendirian daripada bersama tim"
+        ],
+        "answer_index": 2,
+        "explanation": "CBT mengidentifikasi pola pikir irasional yang memicu masalah emosional, dan membayangkan karier tamat karena satu kali tersendat adalah pikiran katastrofik. Mimpi lebih dekat dengan bahan kerja pendekatan psikodinamika.",
+        "evidence_quote": "digunakan untuk mengidentifikasi pola pikir irasional yang memicu masalah emosional",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan merekrut kasir, analis, dan teknisi sekaligus, dan hanya sempat menyoroti satu sifat Big Five yang relevan bagi semuanya. Sifat mana yang paling masuk akal?",
+        "options": [
+          "Conscientiousness",
+          "Extraversion",
+          "Agreeableness",
+          "Openness to experience"
+        ],
+        "answer_index": 0,
+        "explanation": "Conscientiousness umumnya berkaitan dengan kinerja yang konsisten di berbagai posisi. Extraversion dan openness to experience lebih bernilai untuk peran tertentu, misalnya penjualan atau riset dan pengembangan.",
+        "evidence_quote": "umumnya berkaitan dengan kinerja yang konsisten di berbagai posisi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua staf berselisih. Salah satunya sangat agreeable dan berkata bahwa semuanya baik-baik saja. Mengapa manajer sebaiknya tetap menyiapkan mediasi?",
+        "options": [
+          "Orang yang sangat agreeable cenderung mendahulukan target pribadinya",
+          "Orang yang sangat agreeable cenderung menghindari konfrontasi langsung",
+          "Orang yang sangat agreeable cenderung lebih nyaman menyampaikan pendapat lewat tulisan",
+          "Orang yang sangat agreeable cenderung butuh waktu lama untuk memahami masalah"
+        ],
+        "answer_index": 1,
+        "explanation": "Ucapan \"baik-baik saja\" bisa muncul karena staf itu enggan berhadapan langsung, jadi masalahnya belum tentu selesai. Mediasi dengan aturan komunikasi yang menghargai perbedaan sifat dapat membantu. Berkontribusi lewat tulisan adalah saran untuk anggota tim yang introvert.",
+        "evidence_quote": "individu yang sangat *agreeable* cenderung menghindari konfrontasi langsung",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa SMA berganti-ganti gaya dan cita-cita dalam setahun. Bagaimana konselor yang memakai tahapan Erik Erikson akan memandangnya?",
+        "options": [
+          "Sebagai pola pikir irasional yang perlu diganti",
+          "Sebagai konflik masa kecil yang muncul kembali",
+          "Sebagai tantangan yang khas untuk tahap usianya",
+          "Sebagai sifat stabil yang akan ia bawa hingga dewasa"
+        ],
+        "answer_index": 2,
+        "explanation": "Tahapan psikososial Erikson membantu konselor mengenali tantangan yang sesuai usia. Pada remaja, tantangannya adalah identitas versus kebingungan peran. Memandangnya sebagai sifat stabil lebih dekat dengan pendekatan trait.",
+        "evidence_quote": "memandu konselor dalam mengenali tantangan spesifik usia, seperti identitas versus kebingungan peran pada remaja",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru ingin siswanya yakin bahwa mereka mampu membuat majalah dinding. Rencana mana yang paling sesuai dengan teori belajar sosial Albert Bandura?",
+        "options": [
+          "Memperlihatkan kakak kelas yang berhasil, lalu memberi tugas kecil yang bisa mereka tuntaskan",
+          "Memetakan sifat setiap siswa, lalu menunjuk mereka yang paling teliti sebagai penanggung jawab",
+          "Menerima setiap siswa apa adanya, lalu menunggu sampai mereka sendiri merasa siap memulai",
+          "Memperlihatkan hasil kelas lain yang gagal, lalu membahas kesalahan yang harus mereka hindari"
+        ],
+        "answer_index": 0,
+        "explanation": "Bandura menekankan pembelajaran lewat observasi dan penanaman self-efficacy, jadi siswa perlu figur positif yang bisa dicontoh dan pengalaman berhasil. Membahas kegagalan kelas lain juga memakai contoh, tetapi figur positif dan pengalaman berhasil itu belum ada.",
+        "evidence_quote": "menyajikan figur peran yang positif serta memberikan kesempatan bagi siswa untuk merasakan pengalaman keberhasilan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti mendalami rasa \"sungkan\" lewat cerita warga satu desa dan memahami artinya bagi mereka. Pendekatan mana yang ia pakai, dan apa alasannya?",
+        "options": [
+          "Etic, karena ia menggali kekhasan budaya setempat",
+          "Etic, karena ia mencari aspek yang ada di semua wilayah",
+          "Emic, karena ia mencari aspek yang ada di semua wilayah",
+          "Emic, karena ia menggali kekhasan budaya setempat"
+        ],
+        "answer_index": 3,
+        "explanation": "Pendekatan emic berfokus pada keunikan lokal, seperti konsep Amae di Jepang. Pendekatan etic mencari aspek psikologis mendasar yang ada di semua wilayah, jadi tidak cukup dengan mendalami satu desa.",
+        "evidence_quote": "yang berfokus pada keunikan lokal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tes buatan Barat memberi skor kemandirian rendah kepada orang yang meminta pendapat keluarga sebelum memutuskan. Di sebuah daerah berbudaya kolektif, banyak warga mendapat skor rendah. Bagaimana hasil ini sebaiknya dibaca?",
+        "options": [
+          "Warganya mungkin kurang mandiri, karena keputusan mereka ditentukan keluarga",
+          "Tesnya mungkin bias, karena konsep diri warga terjalin dengan kelompoknya",
+          "Warganya mungkin kurang mandiri, karena pertanyaan yang mereka jawab sama persis",
+          "Tesnya mungkin bias, karena warga di sana sulit menilai dirinya sendiri"
+        ],
+        "answer_index": 1,
+        "explanation": "Alat ukur yang berakar pada tradisi Barat perlu dikalibrasi ulang dengan nilai setempat. Pertanyaan yang sama persis belum tentu adil, sebab konsep diri di budaya kolektif cenderung terjalin erat dengan kelompok.",
+        "evidence_quote": "alat ukur yang digunakan harus dikalibrasi ulang dengan nilai setempat untuk menghindari bias yang menyesatkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam negosiasi, mitra dari kultur kolektif berkali-kali menunda pembahasan angka dan malah mengajak timmu makan malam. Dilihat dari prioritas budayanya, apa makna sikap itu?",
+        "options": [
+          "Mereka menguji ketegasan target perusahaanmu",
+          "Mereka menunggu tawaran pertama dari pihakmu",
+          "Mereka menolak kesepakatan dengan cara halus",
+          "Mereka mengutamakan hubungan jangka panjang"
+        ],
+        "answer_index": 3,
+        "explanation": "Perunding dari kultur kolektif memprioritaskan harmoni kelompok dan hubungan jangka panjang, sedangkan perunding individualis cenderung mengejar target spesifik. Memahami beda prioritas ini mencegah timmu salah mengartikan penundaan sebagai penolakan.",
+        "evidence_quote": "perunding dari kultur kolektif akan memprioritaskan terpeliharanya harmoni kelompok dan hubungan jangka panjang",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/11_asesmen-kepribadian-dan-aplikasinya.html": [
+      {
+        "question": "Seseorang diminta melanjutkan kalimat \"Hal yang paling aku sesali adalah...\". Apa yang membuat latihan ini tergolong tes proyektif?",
+        "options": [
+          "Isiannya menyentuh hal pribadi dan bisa membuat peserta enggan menjawab jujur",
+          "Isiannya dinilai dengan kunci baku dan dibandingkan dengan jawaban populasi",
+          "Isiannya menyangkut diri sendiri dan ditulis langsung oleh orang yang dites",
+          "Isiannya bebas dan dipakai untuk menggali motif yang mungkin tak disadari"
+        ],
+        "answer_index": 3,
+        "explanation": "Tes proyektif memakai stimulus terbuka tanpa jawaban benar atau salah, lalu mencari motif dan konflik di baliknya. Menjawab tentang diri sendiri belum cukup jadi ciri, sebab inventori juga berupa laporan diri.",
+        "evidence_quote": "Premis dasarnya adalah respons tersebut akan memproyeksikan aspek-aspek kepribadian bawah sadar, termasuk motif, konflik, dan keinginan yang mungkin tidak disadari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang psikolog ingin melihat bagaimana klien membayangkan hubungan antarmanusia beserta kebutuhan yang terus muncul dalam ceritanya. Instrumen mana yang paling pas?",
+        "options": [
+          "Rorschach Inkblot Test",
+          "Thematic Apperception Test",
+          "Myers-Briggs Type Indicator",
+          "Draw-a-Person Test"
+        ],
+        "answer_index": 1,
+        "explanation": "TAT meminta klien menyusun cerita dari gambar adegan sosial, lalu ceritanya dianalisis untuk menemukan tema berulang, kebutuhan, konflik, dan persepsi interpersonal. Rorschach juga proyektif, tetapi stimulusnya bercak tinta dan analisisnya melihat lokasi, determinan, serta konten.",
+        "evidence_quote": "Cerita tersebut dianalisis guna mengungkap tema berulang, *needs* (kebutuhan), konflik, serta persepsi interpersonal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang kandidat menjawab dengan jujur bahwa ia pendengar yang baik. Rekan-rekannya bercerita bahwa ia sering memotong pembicaraan. Mengapa inventori yang ia isi tidak menangkap hal itu?",
+        "options": [
+          "Inventori membiarkan peserta berpura-pura baik di depan penguji",
+          "Inventori menggali dorongan yang berada di luar kesadaran peserta",
+          "Inventori mengukur apa yang diyakini seseorang tentang dirinya",
+          "Inventori bergantung pada tafsir penguji yang bisa saja keliru"
+        ],
+        "answer_index": 2,
+        "explanation": "Inventori adalah laporan diri, jadi hasilnya bergantung pada ketepatan orang mengenal dirinya. Kandidat ini tidak melakukan faking good karena jawabannya jujur menurut keyakinannya sendiri.",
+        "evidence_quote": "Mengukur hal-hal yang disadari atau diyakini individu tentang diri mereka sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim riset akan mengetes ribuan orang untuk mencari tahu warga kota mana yang paling ekstravert. Keunggulan inventori mana yang paling mereka butuhkan?",
+        "options": [
+          "Jawabannya sulit direkayasa oleh peserta yang ingin terlihat baik",
+          "Hasilnya membuka motif yang belum disadari oleh pesertanya",
+          "Skornya tetap akurat meski peserta kurang mengenal dirinya",
+          "Skornya berupa angka normatif yang bisa dibandingkan antarpopulasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Inventori menghasilkan data kuantitatif, efisien diskor, dan bisa dijalankan dalam skala besar. Jawaban yang sulit direkayasa adalah keunggulan tes proyektif, sedangkan inventori rentan terhadap faking good dan faking bad.",
+        "evidence_quote": "Menghasilkan angka normatif yang dapat dibandingkan secara populasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer mau memakai tipe MBTI untuk menentukan siapa yang kelak berhasil sebagai ketua tim. Keberatan mana yang paling kuat?",
+        "options": [
+          "Penskorannya bergantung pada tafsir subjektif penguji",
+          "Kemampuan prediksinya masih diperdebatkan secara ilmiah",
+          "Fokusnya pada gejala gangguan mental orang dewasa",
+          "Isinya terbatas pada minat seseorang terhadap jenis pekerjaan"
+        ],
+        "answer_index": 1,
+        "explanation": "MBTI mengelompokkan orang ke dalam 16 tipe berdasarkan preferensi, dan validitas prediktifnya sering diperdebatkan. Fokus pada psikopatologi orang dewasa adalah ciri MMPI, sedangkan minat kejuruan diukur Holland Code.",
+        "evidence_quote": "Validitas prediktifnya sering diperdebatkan secara ilmiah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang lulusan SMA sudah tahu bahwa ia teliti dan pendiam, tetapi belum tahu ranah kerja apa yang menarik baginya. Instrumen mana yang paling membantu?",
+        "options": [
+          "Holland Code",
+          "Kinetic Family Drawing",
+          "Big Five Personality Test",
+          "16 Personality Factor Questionnaire"
+        ],
+        "answer_index": 0,
+        "explanation": "Holland Code (RIASEC) secara khusus memetakan minat kejuruan dalam enam dimensi. Big Five dan 16PF mengukur sifat kepribadian, padahal gambaran sifatnya sudah ia miliki.",
+        "evidence_quote": "Instrumen seperti Holland Code membantu individu membidik ranah pekerjaan yang relevan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang peserta riset mengaku tenang saat menonton adegan tegang. Peneliti ingin tanda emosi yang tidak bergantung pada kata-kata peserta maupun cerita orang lain. Metode mana yang cocok?",
+        "options": [
+          "Wawancara klinis",
+          "Collateral information",
+          "Analisis dokumen",
+          "Asesmen psikofisiologis"
+        ],
+        "answer_index": 3,
+        "explanation": "Asesmen psikofisiologis mengukur detak jantung, konduktivitas kulit, atau aktivitas otak yang berkorelasi dengan respons emosional. Collateral information memberi sudut pandang luar, tetapi sumbernya tetap cerita orang terdekat.",
+        "evidence_quote": "Mengukur detak jantung, konduktivitas kulit, atau aktivitas otak yang berkorelasi dengan respons emosional",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua terapis menangani klien dengan keluhan kecemasan serupa. Terapis pertama memakai tes bercak tinta, terapis kedua memilih wawancara terbuka tentang cara klien memandang dirinya. Apa yang paling bisa menjelaskan perbedaan itu?",
+        "options": [
+          "Terapis pertama berpijak pada teori psikodinamik, sedangkan terapis kedua pada teori trait",
+          "Terapis pertama berpijak pada teori humanistik, sedangkan terapis kedua pada teori psikodinamik",
+          "Terapis pertama berpijak pada teori psikodinamik, sedangkan terapis kedua pada teori humanistik",
+          "Terapis pertama berpijak pada teori trait, sedangkan terapis kedua pada teori humanistik"
+        ],
+        "answer_index": 2,
+        "explanation": "Terapis psikodinamik memakai instrumen proyektif untuk melacak sumber kecemasan bawah sadar, sedangkan terapis humanistik menggali konsep diri lewat wawancara terbuka. Kerangka trait banyak memakai inventori berupa kuesioner terstruktur.",
+        "evidence_quote": "Terapis psikodinamik menggunakan instrumen proyektif untuk melacak sumber kecemasan bawah sadar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan mencari staf customer service. Kalau hanya melihat profil Big Five, kandidat mana yang paling sesuai?",
+        "options": [
+          "Agreeableness tinggi, extraversion tinggi, openness sedang",
+          "Openness tinggi, extraversion tinggi, agreeableness rendah",
+          "Openness tinggi, extraversion sedang, agreeableness sedang",
+          "Agreeableness tinggi, openness sedang, extraversion rendah"
+        ],
+        "answer_index": 0,
+        "explanation": "Customer service lebih membutuhkan agreeableness dan extraversion. Openness yang tinggi lebih menonjol manfaatnya untuk peran riset atau inovasi, jadi tidak bisa menutup kekurangan pada dua sifat itu.",
+        "evidence_quote": "sedangkan *customer service* lebih membutuhkan *Agreeableness* dan *Extraversion*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua klien mendapat skor sama pada tes yang terstandar, tetapi psikolog bersertifikat memberi interpretasi berbeda untuk keduanya. Bagaimana kamu menilainya?",
+        "options": [
+          "Wajar, karena skor perlu dibaca bersama latar belakang setiap klien",
+          "Keliru, karena kunci jawaban yang baku semestinya memberi interpretasi yang sama",
+          "Keliru, karena format jawaban yang tetap sudah menghapus pengaruh budaya klien",
+          "Wajar, karena penskoran tes terstandar memang bergantung pada penilaian psikolog"
+        ],
+        "answer_index": 0,
+        "explanation": "Skor tes boleh sama, tetapi interpretasi yang valid menyeimbangkannya dengan latar demografis, rekam jejak, dan budaya klien. Penskorannya sendiri tetap baku. Asesmennya juga harus dijalankan oleh profesional tersertifikasi.",
+        "evidence_quote": "Interpretasi yang valid wajib menyeimbangkan skor tes dengan latar belakang demografis, rekam jejak, dan pengaruh budaya klien.",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

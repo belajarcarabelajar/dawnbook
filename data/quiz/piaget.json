@@ -1,0 +1,1589 @@
+{
+  "book": "piaget",
+  "chapters": {
+    "content/01_pengantar-jean-piaget-dan-genetika-epistemologi.html": [
+      {
+        "question": "Latar biologi Piaget, termasuk disertasinya tentang siput, ikut membentuk pandangannya tentang kecerdasan. Pandangan mana yang paling mencerminkan pengaruh itu?",
+        "options": [
+          "Kecerdasan adalah cara pikiran menyesuaikan diri dengan lingkungan",
+          "Kecerdasan adalah ukuran yang tampak saat anak dibandingkan dengan seusianya",
+          "Kecerdasan adalah kemampuan yang matang sendiri seiring usia tubuh",
+          "Kecerdasan adalah sifat bawaan yang diturunkan lewat gen orang tua"
+        ],
+        "answer_index": 0,
+        "explanation": "Piaget melihat siput beradaptasi secara fisik, lalu bertanya apakah pikiran manusia melakukan hal yang sama. Karena itu ia memandang kecerdasan sebagai bentuk adaptasi. Kata genetika dalam teorinya pun tidak berkaitan dengan gen.",
+        "evidence_quote": "Piaget memandang kecerdasan sebagai bentuk **adaptasi biologis** yang memungkinkan manusia bertahan hidup",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sekelompok anak seusia mengerjakan soal penalaran, dan banyak yang keliru dengan cara yang mirip. Bagaimana Piaget akan membaca pola semacam ini?",
+        "options": [
+          "Anak pada usia itu bernalar dengan logika yang khas",
+          "Anak pada usia itu kekurangan informasi yang dimiliki orang dewasa",
+          "Soalnya perlu disederhanakan agar sesuai dengan usia mereka",
+          "Kemampuan kelompok itu berada di bawah rata-rata usianya"
+        ],
+        "answer_index": 0,
+        "explanation": "Kesalahan yang serupa pada usia yang sama menunjukkan ada logika tersendiri di baliknya. Menganggap anak hanya kurang informasi berarti melihatnya sebagai orang dewasa kecil, dan pandangan itu ditolak Piaget.",
+        "evidence_quote": "Baginya, kesalahan semacam itu membuktikan bahwa anak-anak memiliki **logika yang berbeda** dengan orang dewasa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa yang paling tepat digambarkan oleh julukan ilmuwan kecil untuk anak?",
+        "options": [
+          "Kemampuan anak bernalar dengan logika setara orang dewasa",
+          "Kebiasaan anak mencari jawaban lewat penjelasan orang tua",
+          "Cara anak membangun pemahaman lewat percobaannya sendiri",
+          "Minat anak pada pelajaran sains yang muncul sejak usia dini"
+        ],
+        "answer_index": 2,
+        "explanation": "Piaget percaya anak aktif membangun pemahamannya tentang dunia melalui eksperimen mandiri. Julukan itu menyoroti cara belajarnya. Logika anak sendiri tetap berbeda dari logika orang dewasa.",
+        "evidence_quote": "Piaget percaya bahwa anak-anak secara aktif membangun pemahaman mereka tentang dunia melalui eksperimen mandiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Topik penelitian mana yang paling pas disebut kajian genetika epistemologi?",
+        "options": [
+          "Gen yang membuat sebagian anak lebih cepat pandai berhitung",
+          "Perubahan pemahaman anak tentang jumlah dari balita sampai remaja",
+          "Metode yang paling cepat membuat anak hafal tabel perkalian",
+          "Selisih skor tes berhitung pada anak-anak yang usianya sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Genetika di sini berasal dari kata genesis, yaitu asal-usul atau perkembangan. Kajiannya adalah bagaimana pengetahuan berkembang seiring pertumbuhan manusia. Penelitian tentang gen terdengar cocok, tetapi istilah ini tidak berkaitan dengan DNA.",
+        "evidence_quote": "adalah studi tentang bagaimana pengetahuan berkembang dalam diri manusia seiring dengan pertumbuhan mereka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kalimat mana yang masih memperlakukan pengetahuan sebagai benda jadi?",
+        "options": [
+          "Bayi mengenal benda dengan menggigit dan melemparnya",
+          "Pemahaman anak tentang waktu berubah seiring usianya",
+          "Siswa mengenal pecahan dengan melipat dan membagi kertas",
+          "Guru menyerahkan ilmunya, lalu siswa menyimpannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Bagi Piaget, pengetahuan adalah proses yang tumbuh dari tindakan. Kalimat tentang guru yang menyerahkan ilmu menggambarkan pengetahuan seperti barang yang bisa dipindahkan. Tiga kalimat lainnya menunjukkan pemahaman yang dibangun atau berubah.",
+        "evidence_quote": "Baginya, pengetahuan adalah sebuah **proses**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua anak mendapat mainan yang sama. Seminggu kemudian, pemahaman mereka tentang mainan itu berbeda jauh. Penjelasan mana yang paling sejalan dengan konstruktivisme Piaget?",
+        "options": [
+          "Salah satu anak lahir dengan bakat memahami benda",
+          "Tiap anak melakukan hal yang berbeda terhadap mainan itu",
+          "Salah satu anak mendapat penjelasan yang lebih lengkap",
+          "Salah satu anak lebih sering menonton orang memainkannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengetahuan muncul dari interaksi anak dengan objek, dan manusia membangunnya melalui tindakan. Benda yang sama bisa menghasilkan pemahaman berbeda bila tindakannya berbeda. Penjelasan dan tontonan menempatkan anak sebagai penerima.",
+        "evidence_quote": "Ia berpendapat bahwa manusia **membangun (mengonstruksi)** pengetahuan mereka sendiri melalui tindakan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pertumbuhan pengetahuan bisa diibaratkan perubahan pada sebuah rumah. Perubahan mana yang khas pandangan Piaget dan tidak ada dalam epistemologi tradisional?",
+        "options": [
+          "Ruangan kosong diisi perabot sedikit demi sedikit",
+          "Perabot lama ditukar dengan perabot yang lebih baru",
+          "Tembok dibongkar, lalu ruang yang lebih rumit dibangun",
+          "Perabot yang berserakan ditata menurut jenisnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Epistemologi tradisional membayangkan pengetahuan seperti mengisi ruangan kosong dengan furnitur. Piaget menambahkan bahwa strukturnya sendiri ikut dirombak menjadi lebih kompleks. Mengganti atau menata perabot tidak mengubah bangunannya.",
+        "evidence_quote": "kita menambah furnitur sekaligus **meruntuhkan tembok dan membangun struktur yang lebih kompleks**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru berpandangan Piagetian memeriksa jawaban anak yang logikanya keliru. Apa nilai utama jawaban itu baginya?",
+        "options": [
+          "Bukti bahwa anak kurang memperhatikan penjelasan",
+          "Tanda bagian materi yang perlu diulang di kelas",
+          "Ukuran jarak anak dari kemampuan teman seusianya",
+          "Petunjuk tentang tahap berpikir anak saat ini"
+        ],
+        "answer_index": 3,
+        "explanation": "Kesalahan logika diperlakukan sebagai jendela untuk memahami tahap perkembangan anak. Mengulang materi terasa wajar, tetapi langkah itu menganggap masalahnya ada pada informasi yang kurang.",
+        "evidence_quote": "kesalahan logika anak adalah jendela untuk memahami tahap perkembangan mereka saat ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang tua dari anak usia 5 tahun yang sangat cerdas ingin mengajarinya kalkulus. Menurut gagasan kesiapan belajar, apa penghalang utamanya?",
+        "options": [
+          "Struktur berpikirnya belum sampai pada pemahaman abstrak",
+          "Hafalan rumus matematika dasarnya belum cukup banyak",
+          "Kecerdasannya belum setinggi yang diperlukan untuk kalkulus",
+          "Minatnya pada matematika belum tumbuh pada usia semuda itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Kesiapan belajar bergantung pada tahap yang sudah dicapai struktur berpikir anak. Kepintaran tidak menjadi soal di sini, jadi anak yang sangat cerdas pun menghadapi penghalang yang sama.",
+        "evidence_quote": "mereka belum mencapai tahap yang memungkinkan pemahaman abstrak tersebut",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang ayah berkata, \"Nanti juga anak ini bisa berpikir matang sendiri kalau umurnya sudah cukup.\" Apa yang terlewat dari pandangan Piaget?",
+        "options": [
+          "Cara berpikir anak pada dasarnya sudah sama dengan orang dewasa",
+          "Pengalaman dengan lingkungan ikut membentuk perkembangan berpikir",
+          "Tes berkala diperlukan agar perkembangan berpikir bisa berlanjut",
+          "Penjelasan orang dewasa menjadi sumber utama pengetahuan anak"
+        ],
+        "answer_index": 1,
+        "explanation": "Perkembangan kognitif adalah hasil interaksi kematangan biologis dan pengalaman lingkungan. Sang ayah hanya menghitung kematangan. Penjelasan orang dewasa pun tidak menggantikan peran anak dalam membangun pengetahuannya sendiri.",
+        "evidence_quote": "Perkembangan kognitif adalah hasil interaksi antara kematangan biologis dan pengalaman lingkungan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_konsep-dasar-skema-dan-struktur-kognitif.html": [
+      {
+        "question": "Dari mana perjalanan skema seseorang bermula?",
+        "options": [
+          "Kata-kata pertama yang diajarkan oleh orang tua",
+          "Kategori abstrak yang sudah lengkap sejak lahir",
+          "Gambaran di kepala yang lalu diwujudkan jadi gerak",
+          "Refleks bawaan yang berkembang lewat pengalaman"
+        ],
+        "answer_index": 3,
+        "explanation": "Bayi baru lahir sudah punya skema primitif, misalnya refleks menyusu. Skema sederhana ini berkembang menjadi pola pikir yang lebih kompleks. Gambaran di kepala muncul belakangan, setelah masa skema yang berupa tindakan fisik.",
+        "evidence_quote": "Bayi baru lahir sudah dibekali skema primitif, contohnya refleks menyusu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang bayi yang masih memakai skema sensorimotor mendapat sendok kayu. Apa arti sendok itu baginya?",
+        "options": [
+          "Alat yang dipakai untuk makan",
+          "Benda yang terbuat dari kayu",
+          "Barang yang ada di dapur",
+          "Sesuatu yang bisa digenggam"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada fase ini bayi memahami benda dari apa yang bisa ia perbuat padanya. Fungsi, bahan, dan tempat sendok menuntut pemikiran tentang benda itu sendiri, dan bayi belum sampai ke sana.",
+        "evidence_quote": "Mereka memahami suatu benda dari apa yang bisa mereka perbuat padanya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perilaku mana yang paling jelas menunjukkan skema mental, dan tidak cukup dijelaskan dengan skema sensorimotor?",
+        "options": [
+          "Anak membicarakan rumah nenek saat ia di sekolah",
+          "Anak meremas adonan sambil mengamati bentuknya",
+          "Anak menggoyang kerincingan karena suka bunyinya",
+          "Anak memasukkan balok di tangannya ke dalam kotak"
+        ],
+        "answer_index": 0,
+        "explanation": "Skema mental memungkinkan anak memikirkan sesuatu yang sedang tidak ia lihat atau sentuh. Tiga perilaku lainnya masih bertumpu pada benda yang sedang dipegang.",
+        "evidence_quote": "Anak bisa memikirkan suatu benda tanpa perlu melihat atau menyentuhnya langsung.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peristiwa mana yang menunjukkan proses organisasi?",
+        "options": [
+          "Skema anjing terpakai saat seorang anak melihat kucing di jalan",
+          "Skema mengayuh dan skema menyeimbangkan badan melebur jadi bersepeda",
+          "Skema roda mendapat satu contoh lagi setelah anak melihat gerobak",
+          "Skema menggenggam dipakai bayi untuk mengenali mainan yang baru"
+        ],
+        "answer_index": 1,
+        "explanation": "Organisasi adalah penggabungan skema-skema terpisah menjadi sistem yang lebih tinggi, seperti menendang dan bola yang melebur menjadi main sepak bola. Pada tiga peristiwa lain hanya satu skema yang bekerja.",
+        "evidence_quote": "Proses penggabungan berbagai skema terpisah jadi sistem yang lebih tinggi ini disebut **Organisasi**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa tahu banyak hal tentang hujan, sungai, dan laut, tetapi ia menganggap ketiganya tidak berkaitan. Apa yang belum terbentuk padanya?",
+        "options": [
+          "Folder terpisah untuk masing-masing topik",
+          "Skema dasar tentang hujan, sungai, dan laut",
+          "Skema sensorimotor tentang benda berair",
+          "Struktur kognitif yang memuat ketiganya"
+        ],
+        "answer_index": 3,
+        "explanation": "Siswa ini sudah punya skema untuk tiap topik, ibarat folder yang berdiri sendiri. Struktur kognitif adalah kumpulan skema yang terorganisir, dan bagian inilah yang belum ada.",
+        "evidence_quote": "| **Struktur Kognitif** | Kumpulan skema yang terorganisir. |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak akan memasuki tahap perkembangan berikutnya. Perubahan apa yang menjadi penanda utamanya?",
+        "options": [
+          "Skema barunya bertambah banyak, sedangkan susunan pikirannya bertahan",
+          "Skema lamanya makin sering dipakai, lalu pikirannya bekerja lebih cepat",
+          "Skema lamanya gagal menjelaskan kenyataan, lalu pikirannya ditata ulang",
+          "Skema fisiknya makin terlatih, sedangkan skema mentalnya belum muncul"
+        ],
+        "answer_index": 2,
+        "explanation": "Penanda kenaikan tahap adalah perombakan struktur kognitif saat skema lama usang. Bertambahnya jumlah skema terdengar seperti kemajuan, tetapi susunan pikirannya masih sama.",
+        "evidence_quote": "Perombakan struktur kognitif inilah yang menjadi penanda utama seorang anak naik level ke tahap perkembangan selanjutnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak yang mengenal truk melihat traktor untuk pertama kali dan berseru, \"Truk!\" Apa yang terjadi di pikirannya?",
+        "options": [
+          "Traktor sudah punya skema sendiri, tetapi namanya tertukar",
+          "Skema truk terhapus karena tercampur dengan ciri traktor",
+          "Traktor dicocokkan dengan skema truk yang sudah ada",
+          "Traktor diabaikan karena belum ada skema yang cocok"
+        ],
+        "answer_index": 2,
+        "explanation": "Anak menafsirkan hal baru dengan skema yang sudah ia miliki, jadi folder truk yang terbuka. Sebutannya memang keliru, dan kekeliruan itu justru menunjukkan skemanya sedang bekerja.",
+        "evidence_quote": "Andi menafsirkan informasi baru dengan mencocokkannya pada skema yang sudah ia miliki.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Skema anjing seorang anak baru berisi \"berbulu, berkaki empat, berekor panjang\". Tambahan ciri mana yang paling membantunya membedakan anjing dari kucing?",
+        "options": [
+          "Ekornya bisa bergerak",
+          "Bulunya terasa halus",
+          "Suaranya menggonggong",
+          "Tinggalnya di rumah"
+        ],
+        "answer_index": 2,
+        "explanation": "Skema yang makin spesifik membantu anak memilah. Bulu halus, ekor yang bergerak, dan tinggal di rumah bisa cocok untuk anjing maupun kucing, jadi folder yang sama tetap akan terbuka.",
+        "evidence_quote": "Skema anjing di kepalanya berisi hewan berbulu, berkaki empat, dan berekor panjang.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Guru sudah menjelaskan pembagian dengan runtut, tetapi sebagian siswa tetap tidak bisa mengikutinya. Dari sudut pandang skema, apa yang perlu diperiksa lebih dulu?",
+        "options": [
+          "Penguasaan mereka atas perkalian",
+          "Kecepatan mereka menghitung pembagian",
+          "Hafalan mereka atas langkah pembagian",
+          "Jumlah latihan pembagian mereka"
+        ],
+        "answer_index": 0,
+        "explanation": "Ilmu baru perlu gantungan, yaitu skema dasar yang sudah dimiliki siswa. Untuk pembagian, skema dasarnya adalah perkalian. Menambah latihan pembagian belum menyediakan gantungan itu.",
+        "evidence_quote": "Materi pembagian otomatis sia-sia kalau anak belum mengantongi skema dasar soal perkalian.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang desainer aplikasi catatan ingin tombol hapus langsung dipahami. Pilihan mana yang paling memanfaatkan skema pengguna?",
+        "options": [
+          "Memberi warna paling mencolok",
+          "Memakai ikon tempat sampah",
+          "Merancang ikon baru yang unik",
+          "Menampilkan panduan di awal"
+        ],
+        "answer_index": 1,
+        "explanation": "Ikon tempat sampah bekerja seperti ikon keranjang belanja di toko daring, yaitu memanggil skema yang sudah ada sehingga fungsinya langsung dikenali. Ikon unik belum punya skema, sedangkan panduan justru menambah bacaan.",
+        "evidence_quote": "Ikon keranjang belanja dipakai agar pengguna langsung tahu fungsinya tanpa perlu baca buku panduan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_proses-adaptasi-asimilasi-dan-akomodasi.html": [
+      {
+        "question": "Bagi seorang anak, kue adalah makanan manis yang empuk. Ia mencicipi bolu pandan untuk pertama kali dan langsung menyebutnya kue. Apa yang terjadi pada skemanya?",
+        "options": [
+          "Isinya tetap, aturannya berubah",
+          "Isinya bertambah, aturannya tetap",
+          "Skema baru muncul di sampingnya",
+          "Isi dan aturannya sama-sama berubah"
+        ],
+        "answer_index": 1,
+        "explanation": "Bolu pandan cocok dengan aturan \"manis dan empuk\", jadi anak itu melakukan asimilasi. Skemanya hanya lebih luas. Aturan baru diperlukan kalau makanannya bertentangan dengan skema yang ada.",
+        "evidence_quote": "| **Hasil** | Skema tetap sama, hanya lebih luas |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Skema burung seorang balita adalah \"punya sayap dan bisa terbang\". Ia melihat pesawat dan berseru, \"Burung!\" Kesimpulan mana yang tepat?",
+        "options": [
+          "Asimilasi gagal, sebab pesawat bukan burung",
+          "Adaptasi tertunda, sebab skemanya belum lengkap",
+          "Asimilasi terjadi, walau hasilnya keliru",
+          "Akomodasi terjadi, sebab pesawat itu asing"
+        ],
+        "answer_index": 2,
+        "explanation": "Balita itu memasukkan pesawat ke kategori yang sudah ada tanpa mengubah skemanya, dan itulah asimilasi. Hasil yang keliru tidak membatalkan prosesnya. Akomodasi baru terjadi kalau skema burungnya diubah.",
+        "evidence_quote": "individu \"memaksa\" informasi baru tersebut agar muat ke dalam kategori yang sudah ada",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak yakin semua daun berwarna hijau. Ia lalu melihat tanaman berdaun ungu. Ucapan mana yang menunjukkan akomodasi?",
+        "options": [
+          "\"Itu pasti hiasan, soalnya daun itu hijau\"",
+          "\"Daun kebanyakan hijau, tapi ada yang ungu\"",
+          "\"Itu daun hijau juga, cuma belum matang\"",
+          "\"Daun itu sebenarnya hijau, cuma kena bayangan\""
+        ],
+        "answer_index": 1,
+        "explanation": "Pada akomodasi, aturan lama diubah agar cocok dengan kenyataan. Tiga ucapan lainnya menafsirkan daun ungu sedemikian rupa sehingga aturan \"daun itu hijau\" tetap utuh.",
+        "evidence_quote": "menjadi \"sebagian besar burung terbang, tapi ada juga yang tidak\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Akomodasi berarti mencocokkan pikiran ke dunia. Kejadian mana yang sesuai dengan arah itu?",
+        "options": [
+          "Kamu menaruh resep baru di kelompok resep sup yang sudah kamu punya",
+          "Kamu mengubah pengertianmu tentang gurun setelah tahu ada gurun bersalju",
+          "Kamu mengenali tombol simpan karena mirip dengan aplikasi yang lama",
+          "Kamu menyebut alat musik asing sebagai gitar karena sama-sama berdawai"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada akomodasi, pikiranlah yang berubah mengikuti kenyataan. Saat resep, alat musik, atau tombol dimasukkan ke kategori lama, dunialah yang dicocokkan ke pikiran, dan itu asimilasi.",
+        "evidence_quote": "| **Interaksi** | Mencocokkan dunia ke pikiran | Mencocokkan pikiran ke dunia |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengemudi yang terbiasa dengan mobil lamanya mencoba mobil dengan letak tuas yang berbeda. Bagian mana dari pengalamannya yang merupakan asimilasi?",
+        "options": [
+          "Ia membentuk patokan baru soal letak tuas",
+          "Ia menyusun ulang urutan gerak tangannya",
+          "Ia sadar letak tuas bisa berbeda antarmobil",
+          "Ia meraih tuas sein di tempat yang biasa"
+        ],
+        "answer_index": 3,
+        "explanation": "Meraih tuas di tempat biasa berarti memakai skema lama pada situasi baru. Menyadari perbedaan lalu mengubah patokan atau gerakan sudah termasuk akomodasi, karena skemanya ikut berubah.",
+        "evidence_quote": "Kamu mengasimilasi konsep \"menutup jendela\" dari pengalaman Windows kamu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kelas mendapat materi yang jauh lebih mudah daripada kemampuan siswanya. Apa yang paling mungkin terjadi pada cara berpikir mereka?",
+        "options": [
+          "Strukturnya berubah lebih cepat karena tanpa hambatan",
+          "Informasinya tertolak karena kaitnya tidak tersedia",
+          "Informasinya bertambah, strukturnya nyaris tetap",
+          "Skemanya terpecah karena materinya terlalu familier"
+        ],
+        "answer_index": 2,
+        "explanation": "Materi yang terlalu mudah hanya memicu asimilasi, sehingga struktur kognitif tidak berkembang secara signifikan. Ketiadaan kait adalah masalah pada materi yang terlalu sulit.",
+        "evidence_quote": "Jika materi terlalu mudah, siswa hanya akan melakukan asimilasi tanpa perkembangan struktur kognitif yang signifikan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemula yang belum mengenal nada langsung diberi pelajaran menyusun harmoni yang rumit. Setelah berminggu-minggu, cara berpikirnya tentang musik tidak berubah. Mengapa akomodasi tidak terjadi?",
+        "options": [
+          "Pelajarannya terlalu mirip dengan skema lama",
+          "Pelajarannya hanya terserap lewat asimilasi",
+          "Skema awal yang bisa diubah belum ada",
+          "Skema awalnya terlalu kuat untuk diubah"
+        ],
+        "answer_index": 2,
+        "explanation": "Akomodasi mengubah skema, jadi perlu ada skema awal sebagai kait. Pemula ini belum memilikinya. Menganggap skemanya terlalu kuat keliru, sebab ia belum mengenal nada.",
+        "evidence_quote": "akomodasi tidak bisa terjadi karena tidak ada \"kait\" skema awal yang bisa diubah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemilik toko menganggap setiap keluhan pelanggan sebagai \"cuma minta diskon\", termasuk keluhan soal barang rusak. Risiko apa yang paling sesuai dengan pola ini?",
+        "options": [
+          "Skemanya goyah karena terlalu sering dirombak",
+          "Pola umum hilang karena kategorinya terlalu banyak",
+          "Keluhan terasa unik karena belum punya kategori",
+          "Pemahamannya dangkal karena perbedaan terabaikan"
+        ],
+        "answer_index": 3,
+        "explanation": "Memasukkan semua keluhan ke satu kategori adalah tanda terlalu banyak asimilasi. Kategori yang terlalu banyak dan hal yang serba unik adalah risiko dari arah sebaliknya, yaitu terlalu banyak akomodasi.",
+        "evidence_quote": "kita akan cenderung mengabaikan perbedaan dan memiliki pemahaman yang dangkal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pendengar musik membuat kategori tersendiri untuk hampir setiap lagu, sampai ia tak bisa menyebut kemiripan di antara lagu-lagu itu. Ketidakseimbangan apa yang terjadi?",
+        "options": [
+          "Akomodasinya terlalu banyak",
+          "Skema awalnya terlalu luas",
+          "Kait skema awalnya belum ada",
+          "Asimilasinya terlalu banyak"
+        ],
+        "answer_index": 0,
+        "explanation": "Setiap lagu dianggap kategori baru yang unik, sehingga pola umum sulit ditemukan. Itulah akibat terlalu banyak akomodasi. Kalau asimilasinya yang berlebihan, lagu-lagu yang berbeda akan masuk ke satu kategori.",
+        "evidence_quote": "kita akan kesulitan menemukan pola umum karena setiap hal dianggap sebagai kategori baru yang unik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang belajar mengelompokkan batuan. Siapa yang paling mencerminkan ekuilibrasi?",
+        "options": [
+          "Yang memakai kelompok lama, lalu mengubahnya saat ada temuan tak cocok",
+          "Yang menunda membuat kelompok sampai temuannya terkumpul banyak",
+          "Yang memakai kelompok lama, lalu mencari alasan agar temuan apa pun cocok",
+          "Yang membuat kelompok baru untuk tiap temuan yang sedikit berbeda"
+        ],
+        "answer_index": 0,
+        "explanation": "Ekuilibrasi menyeimbangkan asimilasi dan akomodasi, sehingga pikiran efisien dan tetap akurat. Memaksakan kecocokan berarti condong ke asimilasi, sedangkan membuat kelompok untuk tiap temuan condong ke akomodasi.",
+        "evidence_quote": "sebuah proses yang memastikan pikiran kita efisien tetapi tetap akurat dalam memetakan realitas",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/04_ekuilibrasi-dinamika-keseimbangan-berpikir.html": [
+      {
+        "question": "Asimilasi dan akomodasi bisa diibaratkan perkakas untuk membangun pemahaman. Dalam perumpamaan ini, apa kedudukan ekuilibrasi?",
+        "options": [
+          "Bangunan yang jadi setelah perkakas dipakai",
+          "Tenaga yang membuat perkakas itu bekerja",
+          "Petunjuk pemakaian yang dihafal lebih dulu",
+          "Perkakas cadangan bila dua lainnya gagal"
+        ],
+        "answer_index": 1,
+        "explanation": "Ekuilibrasi berperan sebagai mesin pendorong. Tanpanya, perkembangan kognitif mandek atau kacau. Pemahaman yang sudah jadi adalah keseimbangan baru, yaitu hasil dari proses itu.",
+        "evidence_quote": "Ekuilibrasi adalah mesin pendorongnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa ekuilibrasi lebih mirip sepeda yang sedang dikayuh daripada sepeda yang diparkir dengan standar?",
+        "options": [
+          "Keseimbangannya terjaga selama arahnya tidak berubah",
+          "Keseimbangannya perlu disesuaikan tanpa henti",
+          "Keseimbangannya bertahan sendiri setelah tercapai",
+          "Keseimbangannya datang dari topangan orang lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengendara terus memutar kemudi ke kanan dan kiri supaya tidak jatuh. Ekuilibrasi pun proses dinamis tanpa henti. Keseimbangan yang bertahan sendiri lebih cocok untuk sepeda yang diparkir.",
+        "evidence_quote": "Ekuilibrasi itu proses dinamis tanpa henti.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang anak yakin semua benda berat pasti tenggelam. Di pelabuhan ia melihat kapal besar mengapung. Ia mengernyit dan terus bertanya dengan gusar. Fase apa yang sedang ia alami?",
+        "options": [
+          "Disekuilibrium",
+          "Asimilasi",
+          "Ekuilibrium",
+          "Akomodasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Fakta baru bertabrakan dengan skema lama dan menimbulkan rasa tak nyaman, itulah disekuilibrium. Akomodasi baru terjadi kalau ia mulai mengubah aturan \"benda berat pasti tenggelam\".",
+        "evidence_quote": "Ketika fakta baru bertabrakan dengan skema lama, muncullah rasa gelisah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam siklus pertumbuhan kognitif, kapan seorang anak sampai pada langkah membongkar skema lamanya?",
+        "options": [
+          "Begitu ia bertemu fenomena yang ganjil baginya",
+          "Setelah info baru tak berhasil dimasukkan ke skema itu",
+          "Begitu info baru cocok dengan isi skema itu",
+          "Setelah pikirannya mencapai keseimbangan yang baru"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam proses adaptasi, asimilasi dicoba lebih dulu. Akomodasi menyusul kalau asimilasi mentok. Bertemu fenomena ganjil baru memulai siklus, jadi masih ada rasa terganggu dan upaya asimilasi sebelum skema dibongkar.",
+        "evidence_quote": "Jika mentok, bongkar laci lama atau bikin laci baru (**Akomodasi**).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Termostat AC yang mendinginkan ruangan panas bisa menggambarkan ekuilibrasi. Di bagian mana perumpamaan ini tidak lagi pas?",
+        "options": [
+          "Titik seimbang pikiran yang baru lebih kompleks dari semula",
+          "Pikiran bereaksi lebih dulu sebelum ada perubahan",
+          "Pikiran tetap tenang ketika keadaan di luar berubah",
+          "Titik seimbang pikiran yang baru sama persis dengan semula"
+        ],
+        "answer_index": 0,
+        "explanation": "Termostat mengembalikan ruangan ke suhu yang sama. Dalam pikiran, keseimbangan yang baru punya struktur lebih kompleks dari sebelumnya. Kembali ke titik semula hanya berlaku pada termostat, dan di situlah perumpamaannya berhenti cocok.",
+        "evidence_quote": "di dunia kognitif, titik keseimbangan yang baru ini punya struktur yang lebih kompleks dari sebelumnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang temanmu menolak setiap bukti yang berlawanan dengan pendapatnya. Teman yang lain berganti pendapat setiap membaca satu unggahan. Apa kesamaan mereka?",
+        "options": [
+          "Asimilasi dan akomodasinya berat sebelah",
+          "Ekuilibrasinya bekerja terlalu cepat",
+          "Asimilasinya mengalahkan akomodasi",
+          "Akomodasinya mengalahkan asimilasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang keras kepala kebanyakan asimilasi, sedangkan yang plin-plan kebanyakan akomodasi. Arahnya berlawanan, tetapi pada keduanya ekuilibrasi sedang macet. Dua pilihan soal satu proses yang menang hanya cocok untuk salah satu teman.",
+        "evidence_quote": "Menurut kacamata Piaget, ekuilibrasi mereka sedang macet.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang balita mengira warna hanya bisa muncul dari kuas, jadi langit biru pasti dicat. Gurunya lalu bercerita soal cahaya matahari. Kapan akomodasi terjadi padanya?",
+        "options": [
+          "Saat ia heran mengapa cat langit tak luntur oleh hujan",
+          "Saat ia melihat awan bergerak tanpa ada tetesan cat",
+          "Saat ia menerima bahwa cahaya pun bisa memberi warna",
+          "Saat ia menduga matahari memegang kuas yang besar"
+        ],
+        "answer_index": 2,
+        "explanation": "Akomodasi tampak ketika skemanya bergeser, yaitu sumber warna tidak lagi terbatas pada kuas. Rasa heran masih disekuilibrium, awan tanpa cat adalah tantangannya, dan matahari yang memegang kuas masih memakai skema lama.",
+        "evidence_quote": "Selain kuas yang dioles, ternyata cahaya juga bisa menghasilkan warna.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru langsung memberi kunci jawaban setiap kali siswanya tampak bingung. Apa akibatnya bagi ekuilibrasi siswa?",
+        "options": [
+          "Prosesnya selesai lebih cepat karena jalannya singkat",
+          "Prosesnya makin berat karena siswa bertambah bingung",
+          "Prosesnya berpindah ke akomodasi tanpa asimilasi",
+          "Prosesnya tidak berjalan karena pemicunya hilang"
+        ],
+        "answer_index": 3,
+        "explanation": "Kebingungan adalah disekuilibrium yang menggerakkan ekuilibrasi. Kunci jawaban yang datang terlalu cepat menghilangkannya, jadi yang tampak seperti jalan singkat membuat prosesnya tidak terjadi.",
+        "evidence_quote": "Guru yang buru-buru ngasih kunci jawaban malah menghilangkan disekuilibrium.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa sudah lancar mengerjakan persamaan satu langkah seperti x + 3 = 7. Soal mana yang paling mendekati titik optimal untuknya?",
+        "options": [
+          "Sistem persamaan dengan tiga variabel",
+          "Penjumlahan biasa dengan bilangan besar",
+          "Persamaan dua langkah dengan bilangan kecil",
+          "Persamaan satu langkah dengan bilangan lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Titik optimal ada sedikit di atas batas pemahaman. Persamaan satu langkah dan penjumlahan membuat siswa bertahan di zona ekuilibrium, sedangkan tiga variabel melompat terlalu jauh.",
+        "evidence_quote": "Berikan soal yang sedikit di atas batas pemahaman mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah soal terlampau susah bagi seorang anak. Mengapa rasa bingung yang besar ini tidak membawanya ke keseimbangan baru?",
+        "options": [
+          "Ia bosan, lalu bertahan di zona nyamannya",
+          "Ia memakai skema lama, lalu merasa sudah paham",
+          "Ia terus mencoba, lalu skemanya terbongkar habis",
+          "Ia tertekan, lalu menghindari soalnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Sedikit kebingungan itu menyehatkan, tetapi soal yang terlampau susah membuat anak stres dan berbalik badan, sehingga ekuilibrasi batal. Rasa bosan adalah akibat soal yang terlalu gampang.",
+        "evidence_quote": "Anak stres dan memilih balik badan (ekuilibrasi batal)",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_tahap-sensorimotor-membangun-dunia-lewat-indra-dan-gerak.html": [
+      {
+        "question": "Kamu ingin bayi usia 5 bulan mengenal cangkir plastik yang baru dibeli. Cara mana yang paling cocok dengan cara belajarnya?",
+        "options": [
+          "Memperlihatkan gambar cangkir yang berwarna",
+          "Membiarkan tangannya menggenggam cangkir",
+          "Mencontohkan cara orang dewasa memakainya",
+          "Mengulang kata cangkir dengan perlahan"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada tahap ini pengetahuan bayi datang dari aksi fisik, terutama lewat indra dan gerakannya sendiri. Kata dan gambar adalah simbol, dan simbol belum menjadi alat berpikirnya.",
+        "evidence_quote": "Pengetahuan mereka benar-benar hasil dari aksi fisik.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang bayi tak sengaja mempertemukan jari kedua tangannya, merasa senang, lalu mengulanginya. Subtahap mana yang paling cocok?",
+        "options": [
+          "Reaksi sirkular sekunder",
+          "Reaksi sirkular primer",
+          "Refleks sederhana",
+          "Reaksi sirkular tersier"
+        ],
+        "answer_index": 1,
+        "explanation": "Bayi mengulang tindakan menyenangkan yang berpusat pada tubuhnya sendiri, dan itu ciri reaksi sirkular primer. Refleks muncul otomatis sejak lahir. Reaksi sekunder menyasar benda di luar tubuh.",
+        "evidence_quote": "tetapi tindakan ini **berpusat pada tubuh mereka sendiri**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang bayi memukul gantungan di atas ranjangnya berulang kali karena suka melihatnya berputar. Ciri mana yang membedakan perilaku ini dari reaksi sirkular primer?",
+        "options": [
+          "Perbuatannya diulang karena terasa menyenangkan",
+          "Perbuatannya digabung dengan perbuatan yang berbeda",
+          "Perhatiannya tertuju pada benda di luar tubuhnya",
+          "Perbuatannya diubah-ubah untuk mencoba hasil lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada reaksi sekunder, fokus bayi beralih ke objek luar dan dampak tindakannya. Pengulangan karena rasa senang ada juga pada reaksi primer, jadi ciri itu tidak membedakan keduanya.",
+        "evidence_quote": "Fokus bayi mulai beralih dari tubuh sendiri ke **objek di luar diri mereka**.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang bayi menarik taplak, lalu mengambil biskuit yang ikut mendekat. Ciri apa yang menempatkan perilaku ini pada subtahap koordinasi (sekitar 8-12 bulan)?",
+        "options": [
+          "Dua tindakan digabung demi satu tujuan",
+          "Satu tindakan diulang demi hasil yang sama",
+          "Dua tindakan muncul otomatis karena disentuh",
+          "Satu tindakan divariasikan demi melihat hasilnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Menarik taplak dipakai untuk mendapatkan biskuit, jadi niat mendahului aksi dan dua skema bekerja bersama. Mengulang demi hasil yang sama adalah ciri subtahap sebelumnya, dan variasi muncul sesudahnya.",
+        "evidence_quote": "Bayi mulai menggabungkan beberapa skema untuk mencapai tujuan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perilaku mana yang paling jelas menunjukkan reaksi sirkular tersier?",
+        "options": [
+          "Meniru gerakan menyapu yang dilihatnya tadi pagi",
+          "Memencet mainan bebek berkali-kali agar berbunyi",
+          "Menuang air dari ketinggian yang berbeda-beda",
+          "Membuka tutup kotak untuk mengambil bola di dalamnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Reaksi tersier ditandai variasi, seolah anak sedang bereksperimen. Memencet mainan yang sama hanya mengulang hasil, membuka kotak mengejar tujuan, dan meniru gerakan tadi pagi memerlukan simbol mental.",
+        "evidence_quote": "Gerakan yang mereka ulang mulai diberi **variasi**, seolah sedang bereksperimen.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pagi hari seorang anak melihat kakaknya menyisir rambut. Sore harinya, tanpa ada yang menyisir di dekatnya, ia meniru gerakan itu. Apa yang terutama ditunjukkan oleh jeda waktunya?",
+        "options": [
+          "Ia mengulang gerakan karena menyukai hasilnya",
+          "Ia baru memahami bahwa sisir itu benda nyata",
+          "Ia sedang mencoba berbagai variasi gerakan",
+          "Ia sudah menyimpan peristiwa itu di benaknya"
+        ],
+        "answer_index": 3,
+        "explanation": "Peniruan yang tertunda menandakan anak bisa membayangkan peristiwa dengan simbol mental sederhana. Mengulang karena suka hasilnya dan mencoba variasi bertumpu pada aksi yang sedang berlangsung.",
+        "evidence_quote": "beberapa jam kemudian ia mencoba meniru gerakan tersebut dengan tangannya sendiri (imitasi tertunda)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bola menggelinding ke balik kursi. Bayi 5 bulan berhenti memperhatikannya, sedangkan bayi 11 bulan merangkak ke balik kursi. Perbedaan apa yang paling menjelaskan hal ini?",
+        "options": [
+          "Bayi yang lebih muda belum tertarik pada benda luar",
+          "Bayi yang lebih tua sadar bola itu masih ada",
+          "Bayi yang lebih muda sedang menguji arah gerak bola",
+          "Bayi yang lebih tua sudah tahu nama benda itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Bayi yang sudah punya objek permanen tahu benda tetap ada meski tak terlihat, jadi ia mencarinya. Bagi bayi yang lebih muda, bola itu seakan lenyap. Minat pada benda luar sendiri mulai muncul sekitar 4 sampai 8 bulan.",
+        "evidence_quote": "kesadaran bahwa benda tetap ada meski sudah tidak terlihat, terdengar, atau disentuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin mencari variasi permainan yang melatih hal yang sama dengan cilukba. Mana yang paling sesuai?",
+        "options": [
+          "Memencet boneka yang berbunyi, lalu mengulanginya",
+          "Merangkak ke arah boneka, lalu memeluknya",
+          "Meraba boneka kain, lalu meraba boneka plastik",
+          "Menutup boneka dengan kain, lalu membukanya lagi"
+        ],
+        "answer_index": 3,
+        "explanation": "Cilukba menguji objek permanen lewat pengalaman hilang dan muncul kembali. Boneka yang ditutup kain memberi pengalaman yang sama. Permainan lainnya melatih sebab-akibat atau penjelajahan lewat sentuhan dan gerak.",
+        "evidence_quote": "Bayi memproses konsep \"hilang\" dan \"muncul kembali\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin memperkuat pemahaman bayi tentang hubungan sebab-akibat. Mainan mana yang paling sesuai?",
+        "options": [
+          "Kotak yang berbunyi saat tombolnya ditekan",
+          "Boneka yang bisa disembunyikan di balik kain",
+          "Buku kain dengan halaman kasar dan halus",
+          "Boneka yang bisa disuapi secara pura-pura"
+        ],
+        "answer_index": 0,
+        "explanation": "Bunyi yang muncul saat tombol ditekan memperkuat pemahaman sebab-akibat. Boneka di balik kain melatih objek permanen, halaman kasar dan halus mengenalkan tekstur, dan menyuapi boneka memakai simbol mental.",
+        "evidence_quote": "Mainan yang mengeluarkan bunyi kalau ditekan sangat memperkuat pemahaman mereka soal hubungan sebab-akibat.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Urutan mana yang menggambarkan perubahan perilaku anak selama tahap sensorimotor?",
+        "options": [
+          "Refleks, pengulangan, tindakan bertujuan, eksperimen, simbol",
+          "Pengulangan, refleks, eksperimen, tindakan bertujuan, simbol",
+          "Refleks, tindakan bertujuan, pengulangan, simbol, eksperimen",
+          "Refleks, eksperimen, pengulangan, simbol, tindakan bertujuan"
+        ],
+        "answer_index": 0,
+        "explanation": "Anak bergerak dari refleks bawaan, mengulang hal menyenangkan, bertindak dengan niat, bereksperimen dengan variasi, lalu memakai simbol mental. Tindakan bertujuan muncul setelah pengulangan karena beberapa skema yang sudah ada digabungkan.",
+        "evidence_quote": "transisi dari makhluk yang bergerak berdasarkan refleks menjadi individu yang mampu berpikir simbolis",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_tahap-praoperasional-dunia-simbol-dan-imajinasi.html": [
+      {
+        "question": "Perilaku mana yang paling jelas menunjukkan fungsi simbolik?",
+        "options": [
+          "Mengguncang kaleng agar berbunyi",
+          "Memilih gelas yang paling tinggi",
+          "Memakai pisang sebagai telepon",
+          "Mengupas pisang lalu memakannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Simbol adalah sesuatu yang mewakili hal lain, seperti sapu yang dianggap kuda. Pisang di sini mewakili telepon. Pada perilaku lain, benda diperlakukan sebagai dirinya sendiri.",
+        "evidence_quote": "Simbol adalah sesuatu yang mewakili hal lain.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang anak bercerita tentang ayunan di taman yang ia kunjungi kemarin. Kemajuan apa yang terlihat dibandingkan dengan tahap sensorimotor?",
+        "options": [
+          "Ia bisa membayangkan ayunan dari sudut pandang orang lain",
+          "Ia bisa menjelaskan gerak ayunan dengan alasan yang logis",
+          "Ia bisa menilai ayunan dari beberapa sisi sekaligus",
+          "Ia bisa memikirkan ayunan tanpa menyentuhnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Dengan kata sebagai simbol, anak bisa membicarakan benda yang tidak ada di depannya. Melihat dari beberapa sisi, memahami sudut pandang orang lain, dan bernalar logis masih menjadi keterbatasan tahap praoperasional.",
+        "evidence_quote": "Mereka bisa membayangkan benda yang tidak ada di depan mata.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang balita memberi ibunya mobil-mobilan sebagai kado ulang tahun, yakin ibunya akan sesenang dirinya. Bagaimana egosentrisme menjelaskan hal ini?",
+        "options": [
+          "Ia terpaku pada satu ciri mainan dan melewatkan ciri lainnya",
+          "Ia mengutamakan keinginannya sendiri di atas keinginan ibunya",
+          "Ia menganggap mobil-mobilan itu punya perasaan seperti ibunya",
+          "Ia belum membedakan sudut pandangnya dari sudut pandang ibunya"
+        ],
+        "answer_index": 3,
+        "explanation": "Egosentrisme di sini adalah keterbatasan kognitif, yaitu belum bisa memisahkan perspektif sendiri dari perspektif orang lain. Istilah ini tidak menyangkut sifat egois, jadi anak itu tidak sedang mementingkan dirinya.",
+        "evidence_quote": "ketidakmampuan secara kognitif untuk membedakan antara perspektif diri sendiri dan perspektif orang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ucapan anak mana tentang awan yang merupakan contoh animisme?",
+        "options": [
+          "\"Awannya capek, makanya berhenti jalan\"",
+          "\"Awannya aku lihat, jadi Nenek juga lihat\"",
+          "\"Awannya tinggi, jadi airnya pasti banyak\"",
+          "\"Awannya mirip kelinci di buku ceritaku\""
+        ],
+        "answer_index": 0,
+        "explanation": "Animisme berarti menganggap benda mati hidup, punya perasaan, atau punya niat. Awan yang capek masuk ke sini. Ucapan soal kelinci hanya menyamakan bentuk, dan ucapan soal Nenek lebih dekat ke egosentrisme.",
+        "evidence_quote": "Anak-anak suka menganggap benda mati itu hidup, punya perasaan, dan punya niat seperti manusia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah bola tanah liat digulung menjadi batang panjang di depan seorang anak. Ia berkata, \"Sekarang tanah liatnya jadi lebih banyak!\" Bagaimana centration menjelaskan jawabannya?",
+        "options": [
+          "Ia melihat batang itu sebagai lambang benda lain",
+          "Ia mengira orang lain melihat batang yang lebih pendek",
+          "Ia melihat panjangnya dan melewatkan tipisnya",
+          "Ia mengira tanah liat itu tumbuh seperti makhluk hidup"
+        ],
+        "answer_index": 2,
+        "explanation": "Centration adalah pemusatan perhatian pada satu ciri sambil mengabaikan ciri lain. Batang itu lebih panjang dan juga lebih tipis, jadi banyaknya tetap. Tanah liat yang dikira tumbuh sendiri akan lebih cocok disebut animisme.",
+        "evidence_quote": "memusatkan perhatian pada satu karakteristik objek dan mengabaikan karakteristik lainnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Air dari gelas pendek dan lebar dituang ke gelas tinggi dan ramping. Ucapan mana yang menunjukkan seorang anak sudah mengatasi irreversibility (ketidakterbalikan)?",
+        "options": [
+          "\"Airnya jadi tinggi karena gelasnya memang tinggi\"",
+          "\"Gelas ini memang tinggi, tapi badannya juga sempit\"",
+          "\"Kalau air ini masuk ke gelas tadi, tingginya seperti semula\"",
+          "\"Di gelas tadi airnya rendah, jadi memang lebih sedikit\""
+        ],
+        "answer_index": 2,
+        "explanation": "Mengatasi ketidakterbalikan berarti bisa memutar balik penuangan itu di kepala. Memperhatikan tinggi sekaligus sempitnya gelas juga kemajuan, tetapi yang diatasi di situ adalah centration.",
+        "evidence_quote": "Anak tidak bisa secara mental memutar balik proses tersebut",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang anak praoperasional yakin nasinya bertambah banyak setelah diratakan memenuhi piring. Orang tuanya sudah berkali-kali beradu alasan dengannya, tanpa hasil. Apa sebab utamanya?",
+        "options": [
+          "Penjelasan orang tuanya belum disampaikan dengan runtut",
+          "Struktur kognitifnya belum mampu memahami konservasi",
+          "Kosakatanya belum cukup untuk mengikuti alasan itu",
+          "Keinginannya untuk menang membuatnya bertahan"
+        ],
+        "answer_index": 1,
+        "explanation": "Anak pada tahap ini belum paham bahwa banyaknya nasi tetap sama walau bentuknya berubah. Karena keterbatasannya ada pada struktur kognitif, orang tua tidak perlu berdebat logis dengannya, serapi apa pun alasannya.",
+        "evidence_quote": "secara struktur kognitif, otak Budi memang belum mampu memahami konservasi massa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru taman kanak-kanak ingin mengenalkan penjumlahan. Kegiatan mana yang paling cocok untuk cara berpikir anak praoperasional?",
+        "options": [
+          "Mendengar aturan menjumlah, lalu mengulanginya",
+          "Menyatukan dua tumpuk balok, lalu menghitungnya",
+          "Menghafal hasil penjumlahan lewat lagu pendek",
+          "Menyalin angka dari papan, lalu membacanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Anak pada tahap ini sulit berpikir abstrak, jadi benda nyata lebih membantu. Angka di papan, lagu, dan aturan tidak memberi benda yang bisa dilihat dan dihitung.",
+        "evidence_quote": "Mengajar berhitung lebih efektif dengan apel nyata daripada angka di papan tulis.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu meminta seorang anak praoperasional, \"Taruh tasmu, cuci tangan, lalu ambil piring.\" Ia menaruh tas, lalu diam. Perubahan mana yang paling sesuai dengan keterbatasannya?",
+        "options": [
+          "Meminta ia menghafal ketiga langkah sebelum mulai",
+          "Menyebut langkah berikutnya setelah satu langkah selesai",
+          "Mengulang ketiga langkah dengan suara yang lebih jelas",
+          "Menjelaskan alasan di balik ketiga langkah tersebut"
+        ],
+        "answer_index": 1,
+        "explanation": "Kemampuan anak memproses urutan langkah masih terbatas, jadi instruksi lebih baik diberikan satu per satu. Mengulang dengan lebih jelas tetap memberinya tiga langkah sekaligus.",
+        "evidence_quote": "Berikan instruksi satu per satu karena kemampuan mereka memproses urutan langkah masih terbatas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak melarangmu melempar bantal karena \"nanti bantalnya sakit\". Tanggapan mana yang paling sejalan dengan saran menghadapi animisme?",
+        "options": [
+          "\"Yuk, kita taruh bantalnya pelan-pelan\"",
+          "\"Coba tanya bantalnya, sakit atau tidak\"",
+          "\"Yuk, kita main yang lain saja dulu\"",
+          "\"Bantal itu benda mati, jadi tidak sakit\""
+        ],
+        "answer_index": 0,
+        "explanation": "Imajinasi anak bisa dipakai untuk membangun empati, misalnya dengan mengajaknya memperlakukan benda secara lembut. Pernyataan bahwa bantal itu benda mati memang benar, tetapi melewatkan kesempatan tersebut.",
+        "evidence_quote": "gunakan imajinasi itu untuk membangun empati",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_tahap-operasional-konkret-ketika-logika-mulai-berakar.html": [
+      {
+        "question": "Dua baris sama panjang, masing-masing berisi enam koin. Satu baris lalu direnggangkan. Empat anak sama-sama yakin jumlah koinnya tetap. Anak mana yang memakai alasan kompensasi?",
+        "options": [
+          "Yang bilang koinnya tadi tidak ditambah dan tidak diambil",
+          "Yang bilang barisnya memanjang karena jarak koinnya melebar",
+          "Yang bilang isi baris itu masih koin yang sama dengan tadi",
+          "Yang bilang koin itu bisa dirapatkan lagi seperti semula"
+        ],
+        "answer_index": 1,
+        "explanation": "Kompensasi berarti satu perubahan diimbangi perubahan lain: barisnya memanjang, jarak antarkoinnya melebar. Alasan tidak ada yang ditambah atau diambil disebut identitas, sedangkan membayangkan koin kembali ke susunan awal disebut reversibilitas.",
+        "evidence_quote": "**Kompensasi:** \"Gelasnya emang lebih tinggi, tapi kan lebih sempit juga.\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di meja ada 7 apel dan 4 jeruk. Saat ditanya mana yang lebih banyak, apel atau buah, seorang anak menjawab apel. Apa yang belum ia pahami?",
+        "options": [
+          "Apel ikut terhitung dalam kelompok buah",
+          "Jumlah buah tetap sama walau letaknya diubah",
+          "Apel dan jeruk bisa diurutkan dari yang terberat",
+          "Jumlah apel melebihi jumlah jeruk di meja"
+        ],
+        "answer_index": 0,
+        "explanation": "Anak itu membandingkan apel dengan jeruk, padahal yang ditanyakan adalah bagian dan keseluruhannya. Anak yang paham inklusi kelas tahu bahwa kelompok buah memuat apel dan jeruk sekaligus.",
+        "evidence_quote": "Jadi, kategori \"Bunga\" pasti lebih besar dari sekadar subkategori \"Mawar\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak diberi delapan ranting yang panjangnya berbeda-beda. Perilaku mana yang menunjukkan kemampuan seriasinya sudah berkembang?",
+        "options": [
+          "Ia menyusun ranting dari pendek ke panjang dengan sedikit bongkar pasang",
+          "Ia memisahkan ranting pendek dan ranting panjang ke dalam dua tumpukan",
+          "Ia memperhatikan panjang dan tebal setiap ranting secara bersamaan",
+          "Ia yakin rantingnya tetap delapan setelah disebar di lantai"
+        ],
+        "answer_index": 0,
+        "explanation": "Seriasi adalah kemampuan mengurutkan barang menurut ukuran seperti panjang, tinggi, atau berat tanpa banyak coba-coba. Memisahkan ranting ke dua tumpukan memang memakai ukuran, tetapi itu pengelompokan, jadi termasuk klasifikasi.",
+        "evidence_quote": "Mereka bisa ngurutin 10 pensil dari yang paling pendek sampai paling panjang tanpa perlu banyak coba-coba keliru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mana pasangan kemampuan dan contoh yang cocok?",
+        "options": [
+          "Seriasi: mengumpulkan semua kancing yang warnanya sama ke dalam satu wadah",
+          "Reversibilitas: menjajarkan kancing dari yang terkecil hingga yang terbesar",
+          "Konservasi: memperhatikan warna dan bentuk kancing pada saat yang bersamaan",
+          "Klasifikasi: memilah kancing menurut warna, lalu tiap warna menurut bentuk"
+        ],
+        "answer_index": 3,
+        "explanation": "Memilah menurut warna lalu bentuk menghasilkan kategori dan subkategori, ciri khas klasifikasi. Mengumpulkan kancing sewarna juga klasifikasi, menjajarkan dari kecil ke besar adalah seriasi, dan memperhatikan dua hal sekaligus adalah desentrasi.",
+        "evidence_quote": "| **Klasifikasi** | Mengelompokkan benda ke dalam kategori dan subkategori. |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak baru saja menghitung 9 + 6 = 15. Ucapan mana yang menunjukkan reversibilitas?",
+        "options": [
+          "\"Berarti 9 ditambah 7 hasilnya 16\"",
+          "\"Berarti 15 dikurangi 9 hasilnya 6\"",
+          "\"Berarti 9 dan 6 sama-sama angka\"",
+          "\"Berarti 15 itu lebih banyak dari 9\""
+        ],
+        "answer_index": 1,
+        "explanation": "Reversibilitas adalah berpikir mundur: penjumlahan tadi bisa dibatalkan dengan pengurangan sehingga kembali ke angka awal. Menebak 9 + 7 memang memakai hasil sebelumnya, tetapi arahnya tetap maju.",
+        "evidence_quote": "Mereka sadar kalau sebuah tindakan itu bisa dibatalkan atau dibalikin ke kondisi awal.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang anak mulai paham bahwa temannya bisa sedih oleh hal yang baginya sepele. Kemampuan di balik perubahan itu juga mengubah caranya menilai air di gelas. Apa yang kini ia lakukan?",
+        "options": [
+          "Ia ingat bahwa airnya belum ditambah ataupun dibuang",
+          "Ia menimbang tinggi air dan lebar gelas bersamaan",
+          "Ia mengurutkan gelas dari yang isinya paling sedikit",
+          "Ia membayangkan air itu dituang lagi ke gelas semula"
+        ],
+        "answer_index": 1,
+        "explanation": "Keduanya buah dari desentrasi: perhatian lepas dari satu hal yang paling menonjol lalu menjangkau beberapa hal. Di ranah sosial, hal lain itu adalah sudut pandang dan perasaan orang lain.",
+        "evidence_quote": "Kalau dulu si anak cuma fokus ke \"tingginya air\", sekarang mereka ngeh juga soal \"lebarnya wadah\". Efeknya juga merembet ke ranah sosial.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang anak 9 tahun bisa menunjuk siapa yang tertinggi di antara tiga temannya. Ia bingung ketika soal serupa ditulis sebagai A > B dan B > C. Apa penjelasan yang paling cocok?",
+        "options": [
+          "Ia belum paham bahwa sebuah hubungan dapat dibalik arahnya",
+          "Ia belum mampu mengurutkan lebih dari dua benda sekaligus",
+          "Logikanya masih bersandar pada sesuatu yang berwujud",
+          "Ia masih menilai tinggi dari ciri yang paling mencolok saja"
+        ],
+        "answer_index": 2,
+        "explanation": "Anak ini bisa menjawab ketika yang dibandingkan adalah tiga teman yang nyata. Yang hilang dalam versi huruf adalah orang nyata yang bisa dilihat atau dibayangkan, padahal logika tahap ini masih menempel pada benda fisik.",
+        "evidence_quote": "tapi logikanya masih nempel erat sama benda fisik yang kelihatan, bisa dipegang, dan diutak-atik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin mengenalkan perkalian 4 × 3 kepada anak 8 tahun. Urutan mana yang paling sesuai dengan cara berpikirnya?",
+        "options": [
+          "Menata kancing, menggambar titik-titik, lalu menulis 4 × 3 = 12",
+          "Menulis 4 × 3 = 12, menggambar titik-titik, lalu menata kancing",
+          "Menggambar titik-titik, menata kancing, lalu menulis 4 × 3 = 12",
+          "Menata kancing, menulis 4 × 3 = 12, lalu menggambar titik-titik"
+        ],
+        "answer_index": 0,
+        "explanation": "Urutannya bergerak dari benda nyata, ke gambar pengganti benda, baru ke persamaan. Gambar menjadi jembatan, jadi letaknya di antara benda dan lambang angka.",
+        "evidence_quote": "Gambar lingkaran sama titik-titik di kertas sebagai pengganti balok.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa alasan terkuat memilih Scratch untuk mengenalkan pemrograman kepada anak kelas 3 SD?",
+        "options": [
+          "Anak terlatih merancang seluruh program di kepala sebelum mencoba",
+          "Perintahnya berupa teks pendek yang mudah dihafal lalu diketik",
+          "Anak bisa membuat program tanpa memikirkan urutan perintahnya",
+          "Perintahnya bisa digeser dan akibatnya segera tampak di layar"
+        ],
+        "answer_index": 3,
+        "explanation": "Blok yang terlihat dan hasil yang langsung muncul membuat hubungan sebab-akibat terasa konkret. Urutan perintah tetap dipikirkan anak, sebab blok-bloknya memang disusun berurutan.",
+        "evidence_quote": "Mereka langsung paham sebab-akibatnya gara-gara hasilnya langsung nongol di layar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebatang cokelat dipatahkan menjadi delapan. Si adik berseru cokelatnya jadi lebih banyak, sedangkan kakaknya yang berumur 9 tahun tidak setuju. Apa yang dilakukan si kakak di pikirannya?",
+        "options": [
+          "Mengandalkan kesan pertama tentang ukuran setiap potongan",
+          "Membandingkan jumlah potongan sebelum dan sesudah dipatahkan",
+          "Menyusun ulang kejadian itu sehingga tidak terkecoh tampilan",
+          "Memakai firasat yang makin sering tepat karena usianya bertambah"
+        ],
+        "answer_index": 2,
+        "explanation": "Si kakak memakai operasi mental, yaitu tindakan di dalam pikiran untuk menata informasi agar masuk akal. Kalau hanya membandingkan jumlah potongan, ia akan setuju dengan adiknya karena satu batang kini menjadi delapan.",
+        "evidence_quote": "mereka mulai pakai **operasi mental**, tindakan di dalam pikiran buat menyusun ulang informasi biar lebih masuk akal",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_tahap-operasional-formal-gerbang-menuju-pemikiran-tanpa-batas.html": [
+      {
+        "question": "Empat anak menjelaskan arti kata \"setia\". Jawaban mana yang paling menunjukkan pemikiran abstrak?",
+        "options": [
+          "Setia itu meminjamkan pensil waktu punya temanku hilang di kelas",
+          "Setia itu duduk di sebelah teman yang sama dari kelas satu",
+          "Setia itu menunggu temanku selesai piket supaya bisa pulang bersama",
+          "Setia itu nilai yang bisa berbenturan dengan nilai kejujuran"
+        ],
+        "answer_index": 3,
+        "explanation": "Jawaban itu membahas hubungan dua nilai yang tidak punya wujud fisik. Menunggu, meminjamkan, dan duduk bersama adalah tindakan yang terlihat, mirip anak tahap konkret yang mengartikan jujur sebagai mengembalikan uang kembalian.",
+        "evidence_quote": "Remaja mulai paham konsep tanpa wujud fisik seperti keadilan, cinta, nilai moral, atau politik.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu tahu satu aturan yang benar: jika hujan deras, lapangan tergenang. Penalaran mana yang kesimpulannya pasti mengikuti aturan itu?",
+        "options": [
+          "Semalam hujan ringan, maka lapangan sedikit tergenang",
+          "Lapangan tergenang, maka semalam hujan deras",
+          "Semalam hujan deras, maka lapangan tergenang",
+          "Semalam tidak hujan deras, maka lapangan kering"
+        ],
+        "answer_index": 2,
+        "explanation": "Aturannya berbentuk jika P maka Q, dan kesimpulan Q pasti benar ketika P diketahui benar. Mulai dari lapangan tergenang membalik arahnya: aturan itu tidak berkata apa-apa tentang penyebab lain genangan.",
+        "evidence_quote": "Maka kita bisa menyimpulkan $Q$ pasti benar.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang remaja ingin tahu apakah suhu air atau kecepatan mengaduk yang lebih memengaruhi larutnya gula. Cara mana yang paling mencerminkan pemikiran operasional formal?",
+        "options": [
+          "Mengaduk sama cepat di air bersuhu beda, lalu menukar yang diubah",
+          "Mengulang satu gabungan suhu dan adukan sampai waktunya terasa konsisten",
+          "Memanaskan air dan mengaduk lebih cepat, lalu mencatat waktu larutnya",
+          "Mencoba banyak gabungan suhu dan adukan sampai menemukan yang tercepat"
+        ],
+        "answer_index": 0,
+        "explanation": "Ia menahan satu faktor tetap sama sambil mengubah faktor lain, jadi pengaruh masing-masing terlihat. Kalau suhu dan adukan berubah bersamaan, hasilnya tidak bisa menunjukkan mana yang berperan.",
+        "evidence_quote": "Mereka menahan beban agar tetap sama sambil mencoba berbagai panjang tali, atau sebaliknya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Periode ayunan pendulum mengikuti rumus T = 2π√(L/g), dengan L panjang tali. Panjang tali dibiarkan sama, lalu bebannya diganti dengan yang lebih berat. Apa yang diperkirakan rumus itu?",
+        "options": [
+          "Periodenya memendek, sebab beban berat turun lebih cepat",
+          "Periodenya berubah, sebab beban ikut menentukan nilai L",
+          "Periodenya tetap, sebab berat beban tidak ada di rumus",
+          "Periodenya memanjang, sebab beban berat lebih sulit diayun"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam rumus itu T bergantung pada panjang tali L dan g. Karena L tidak diubah dan berat beban tidak tercantum, mengganti beban tidak mengubah T. L adalah panjang tali, jadi nilainya tidak ikut berubah saat beban diganti.",
+        "evidence_quote": "T = 2\\pi \\sqrt{\\frac{L}{g}}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perhatikan: semua ikan bisa bernyanyi, lele adalah ikan, jadi lele bisa bernyanyi. Tanggapan mana yang menunjukkan kemampuan logika proposisional?",
+        "options": [
+          "Kesimpulannya benar di dunia nyata karena penalarannya runtut",
+          "Kesimpulannya sahih menurut premisnya, walau faktanya keliru",
+          "Kesimpulannya baru sahih setelah ada lele yang terbukti bernyanyi",
+          "Kesimpulannya cacat secara logika karena ikan tidak bisa bernyanyi"
+        ],
+        "answer_index": 1,
+        "explanation": "Remaja tahap formal bisa memisahkan dua hal: apakah kesimpulan mengikuti premis, dan apakah isinya sesuai kenyataan. Menolak penalarannya karena ikan tidak bernyanyi berarti mencampur keduanya, seperti anak tahap konkret yang langsung protes.",
+        "evidence_quote": "\"Secara logika penalarannya sahih karena kesimpulannya mengikuti premis awal, biarpun di dunia nyata itu salah.\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kemampuan mana yang membuat siswa mulai siap belajar aljabar ketika memasuki tahap operasional formal?",
+        "options": [
+          "Mengolah lambang tanpa perlu benda yang diwakilinya",
+          "Membalik penjumlahan menjadi pengurangan dengan alat peraga",
+          "Mengurutkan bilangan dari yang terkecil sampai yang terbesar",
+          "Mengelompokkan benda ke dalam kategori dan subkategori"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam aljabar huruf seperti x dan y menggantikan angka, sehingga siswa perlu mengutak-atik ide murni di pikiran. Mengurutkan, membalik hitungan, dan mengelompokkan sudah muncul pada tahap operasional konkret.",
+        "evidence_quote": "Mereka bisa mengutak-atik ide murni di dalam pikiran tanpa butuh alat peraga lagi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Internet di rumah mati. Setelah memeriksa lampu router dan bertanya kepada tetangga, seorang remaja memutuskan menghubungi ISP. Hasil pemeriksaan mana yang mendukung keputusan itu?",
+        "options": [
+          "Lampu router baru hijau setelah di-restart dan internet tetangga lancar",
+          "Lampu router hijau dan internet tetangga tetap lancar",
+          "Lampu router hijau dan internet tetangga ikut mati",
+          "Lampu router tidak menyala dan internet tetangga lancar"
+        ],
+        "answer_index": 2,
+        "explanation": "Lampu hijau menyingkirkan dugaan masalah di router, dan internet tetangga yang ikut mati mengarah ke ISP. Kalau internet tetangga lancar, yang perlu diperiksa adalah perangkat di rumah sendiri.",
+        "evidence_quote": "Kalau router hijau dan internet tetangga ikut mati, saatnya menghubungi ISP.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mana contoh audiens imajiner pada remaja?",
+        "options": [
+          "Yakin dunia bisa bebas dari aturan yang ia anggap tidak adil",
+          "Yakin tidak ada orang yang pernah patah hati seberat dirinya",
+          "Yakin ia lebih cepat paham kalau belajar sambil menggambar",
+          "Yakin seisi kantin memperhatikan noda kecil di bajunya"
+        ],
+        "answer_index": 3,
+        "explanation": "Audiens imajiner adalah perasaan bahwa semua orang sedang memperhatikan kita. Merasa patah hatinya paling berat termasuk dongeng pribadi, karena pengalamannya dianggap paling unik. Keduanya bagian dari egosentrisme remaja.",
+        "evidence_quote": "Merasa seisi kelas diam-diam memperhatikan jerawat di hidungnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Egosentrisme jenis baru muncul justru ketika cara berpikir remaja makin maju. Apa yang menjelaskan hal ini?",
+        "options": [
+          "Mereka sibuk menguji pendapat sendiri sehingga lupa pada pendapat orang",
+          "Mereka bisa membayangkan pikiran orang lain, tetapi salah menebak isinya",
+          "Mereka belum menyadari bahwa orang lain memiliki pikiran yang berbeda",
+          "Mereka lebih percaya pada hal yang terlihat daripada pada dugaan sendiri"
+        ],
+        "answer_index": 1,
+        "explanation": "Kemampuan memikirkan apa yang dipikirkan orang lain adalah kemajuan. Kekeliruannya ada pada isi tebakan: remaja sering mengira semua orang selalu memperhatikan dirinya.",
+        "evidence_quote": "Karena mereka sekarang bisa memikirkan \"apa yang orang lain pikirkan\", remaja sering salah mengira bahwa semua orang selalu memperhatikan mereka.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang remaja yang dulu patuh kini sering memprotes aturan sekolah dan penuh idealisme. Kemampuan berpikir mana yang ikut menjelaskan perubahan itu?",
+        "options": [
+          "Menerima premis tanpa mencocokkannya dengan fakta",
+          "Membayangkan keadaan lain yang mungkin ada",
+          "Menilai aturan dari akibat yang langsung terlihat",
+          "Menguji beberapa faktor satu per satu secara berurutan"
+        ],
+        "answer_index": 1,
+        "explanation": "Remaja mulai memikirkan apa yang mungkin, sehingga ia bisa membayangkan versi dunia yang ideal lalu membandingkannya dengan kenyataan. Dari selisih itulah muncul sikap kritis terhadap aturan dan otoritas.",
+        "evidence_quote": "Mereka sering membayangkan versi dunia yang ideal lalu membandingkannya dengan realita.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_peran-lingkungan-fisik-dalam-perkembangan.html": [
+      {
+        "question": "Sebuah iklan mengaku bisa meramal kecerdasan anak dari gennya saja. Bantahan mana yang sejalan dengan Piaget?",
+        "options": [
+          "Kecerdasan terbentuk dari banyaknya penjelasan yang didengar anak",
+          "Kecerdasan terbentuk dari banyaknya nama benda yang dihafal anak",
+          "Kecerdasan muncul dengan sendirinya begitu umur anak sudah cukup",
+          "Kecerdasan dibangun lewat tindakan anak pada benda di sekitarnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kecerdasan tumbuh dari interaksi aktif anak dengan dunia fisik, sehingga gen saja tidak cukup. Bertambahnya umur saja juga tidak cukup. Mendengar penjelasan dan menghafal nama menempatkan anak sebagai penerima informasi.",
+        "evidence_quote": "Gen dan bertambahnya usia saja tidak membuatnya muncul begitu saja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Piaget menolak gambaran anak sebagai bejana kosong. Kegiatan belajar magnet mana yang masih mengikuti gambaran itu?",
+        "options": [
+          "Siswa membongkar mainan bermagnet, lalu mencari sebab geraknya",
+          "Siswa menebak benda yang akan tertarik, lalu menguji tebakannya",
+          "Siswa menyimak sifat magnet dari guru, lalu mencatatnya",
+          "Siswa menempelkan magnet ke berbagai benda, lalu mencatat hasilnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Bejana kosong menunggu diisi informasi, seperti siswa yang hanya menyimak dan mencatat. Pada tiga kegiatan lain, anak bertindak pada benda dan menguji dugaannya seperti ilmuwan kecil.",
+        "evidence_quote": "Gambaran anak sebagai bejana kosong yang menunggu untuk diisi informasi tidak cocok dengan pandangannya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang anak terbiasa menumpuk balok kayu. Suatu hari ia mencoba menumpuk balon, dan balonnya terus menggelinding jatuh. Apa yang mendorong skemanya berubah?",
+        "options": [
+          "Balon itu berperilaku lain dari yang ia perkirakan",
+          "Balon itu lebih menarik daripada balok yang biasa ia pakai",
+          "Balon itu cocok dengan cara menumpuk yang sudah ia kuasai",
+          "Balon itu memberinya informasi baru soal warna dan tekstur"
+        ],
+        "answer_index": 0,
+        "explanation": "Benda yang tidak berperilaku seperti yang diketahui anak mengganggu keseimbangan mentalnya, dan gangguan itu mendorong ia merevisi skema. Warna dan tekstur memang bisa ia serap juga, tetapi informasi itu tidak bertentangan dengan apa yang ia tahu.",
+        "evidence_quote": "Ketika seorang anak bertemu dengan objek fisik yang perilakunya tidak sesuai dengan apa yang ia ketahui, terjadilah gangguan keseimbangan mental.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak bermain dengan batu kali. Mana hasil dari abstraksi empiris?",
+        "options": [
+          "Ia menganggap batu itu seekor kura-kura",
+          "Ia tahu batu itu kasar dan berat",
+          "Ia tahu batunya tetap enam walau disebar",
+          "Ia menjumlah batu di kepala tanpa melihat"
+        ],
+        "answer_index": 1,
+        "explanation": "Abstraksi empiris menyerap ciri fisik benda, seperti berat, tekstur, warna, dan bunyi. Mengetahui jumlahnya tetap enam termasuk konservasi jumlah, sedangkan menganggapnya kura-kura adalah permainan simbolik.",
+        "evidence_quote": "Ini adalah proses ketika anak menyerap informasi tentang karakteristik fisik suatu benda:",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dulu seorang anak menghitung dengan menggeser manik satu per satu. Kini ia bisa menghitung tanpa menyentuh apa pun. Bagaimana Piaget menjelaskan perubahan ini?",
+        "options": [
+          "Manik itu dulu menghambatnya sehingga perlu disingkirkan",
+          "Gerakan menggeser itu kini berlangsung di dalam pikirannya",
+          "Kemampuan itu datang dari usia dan lepas dari pengalaman manik",
+          "Hafalan hasil hitung kini menggantikan gerakan menggeser"
+        ],
+        "answer_index": 1,
+        "explanation": "Bagi Piaget, berpikir adalah aksi yang diinternalisasi, jadi hitungan di kepala berakar pada gerakan yang dulu dilakukan tangan. Karena itu memindahkan benda menjadi bekal yang mendahului hitungan abstrak.",
+        "evidence_quote": "Bagi Piaget, **berpikir adalah aksi yang diinternalisasi**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak menjajarkan delapan tutup botol, lalu menyusunnya menjadi lingkaran. Saat itu juga gurunya berkata, \"Jumlahnya tetap delapan.\" Bagian mana dari proses belajar yang terpotong?",
+        "options": [
+          "Anak mengamati sendiri hasil tindakannya",
+          "Anak melihat contoh dari orang dewasa",
+          "Anak menyentuh dan memindahkan bendanya",
+          "Anak mendengar kesimpulan yang tepat"
+        ],
+        "answer_index": 0,
+        "explanation": "Prosesnya berjalan dari aksi fisik, ke pengamatan hasil, lalu ke internalisasi logika. Aksi fisiknya sudah terjadi, tetapi kesimpulan guru datang sebelum anak sempat menemukan sendiri bahwa jumlahnya tetap.",
+        "evidence_quote": "\\text{Aksi Fisik} \\rightarrow \\text{Pengamatan Hasil} \\rightarrow \\text{Internalisasi Logika}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah kelompok bermain ingin menambah alat untuk anak 4 tahun. Tujuannya melatih representasi mental. Pilihan mana yang paling tepat?",
+        "options": [
+          "Kotak dan balok polos yang bisa dianggap kapal atau rumah",
+          "Kerincingan berwarna kontras yang mudah digenggam anak",
+          "Timbangan mainan untuk membandingkan berat beberapa benda",
+          "Sempoa kayu untuk memperagakan penjumlahan sederhana"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada masa praoperasional, permainan simbolik membuat satu benda mewakili benda lain, dan itulah latihan representasi mental. Kerincingan lebih cocok bagi bayi, sedangkan timbangan dan sempoa menopang anak operasional konkret.",
+        "evidence_quote": "Alat-alat permainan simbolik (seperti telepon mainan atau balok kayu yang dianggap sebagai mobil) membantu perkembangan kemampuan representasi mental.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu kelas menuang air ke wadah berbagai bentuk, kelas lain menyalin rumus volume. Mengapa pengetahuan kelas pertama tersimpan lebih lama?",
+        "options": [
+          "Mereka mengulang rumusnya setiap kali menuang air",
+          "Mereka menerima penjelasan yang lebih ringkas dari guru",
+          "Mereka membangunnya dari kejadian yang dialami sendiri",
+          "Mereka mendapat hasil yang selalu sesuai dugaan awal"
+        ],
+        "answer_index": 2,
+        "explanation": "Pengalaman langsung membuat pengetahuan tidak bergantung pada hafalan. Hasil yang sesuai dugaan malah tidak memberi kejutan, padahal kejutan fisik itulah yang memicu akomodasi.",
+        "evidence_quote": "Pengetahuan tersimpan lebih lama karena dibangun dari pengalaman langsung, tanpa bergantung pada hafalan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perkembangan kognitif diibaratkan membangun gedung. Seorang anak sanggup berasimilasi dan berakomodasi, tetapi kamarnya hampir kosong dari benda untuk dijelajahi. Bagaimana keadaan gedungnya?",
+        "options": [
+          "Cetak birunya lengkap, tetapi tukangnya kurang terampil",
+          "Bahannya melimpah, tetapi tukangnya belum datang",
+          "Tukang dan bahannya siap, tetapi cetak birunya hilang",
+          "Tukangnya siap bekerja, tetapi bahannya kurang"
+        ],
+        "answer_index": 3,
+        "explanation": "Asimilasi dan akomodasi adalah tukangnya, lingkungan fisik adalah materialnya, dan skema adalah cetak birunya. Anak ini punya tukang yang mampu, jadi yang membatasi gedungnya adalah semen, bata, dan kayu.",
+        "evidence_quote": "Tanpa material bangunan yang memadai dan bervariasi, tukang bangunan tidak akan bisa mendirikan gedung yang kokoh dan kompleks.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu membelikan anak satu set alat main yang sesuai tahap perkembangannya. Langkah mana yang paling sejalan dengan peran orang dewasa menurut Piaget?",
+        "options": [
+          "Menerangkan nama dan fungsi tiap bagian sebelum anak memegangnya",
+          "Menyimpannya sampai anak bisa menjelaskan kegunaan tiap bagian",
+          "Memperagakan cara pakainya sampai anak bisa meniru urutannya",
+          "Menaruhnya di tempat terjangkau dan membiarkannya dijajaki"
+        ],
+        "answer_index": 3,
+        "explanation": "Tugas orang dewasa terutama menyediakan lingkungan berisi benda yang sesuai tahap anak untuk dijelajahi. Memperagakan sampai bisa ditiru terasa membantu, tetapi cara itu mengajarkan bendanya dan mengambil alih penjelajahan anak.",
+        "evidence_quote": "tersedia untuk dijelajahi dan dieksplorasi, tanpa harus \"mengajarkan\" objek itu",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_implikasi-teori-piaget-dalam-strategi-pembelajaran.html": [
+      {
+        "question": "Setelah bermain senter, seorang siswa menyimpulkan bahwa bayangan selalu sama panjang dengan bendanya. Tanggapan guru mana yang paling sesuai dengan pembelajaran penemuan?",
+        "options": [
+          "\"Coba salin kesimpulan kelompok sebelah yang sudah tepat\"",
+          "\"Kurang tepat, panjang bayangan bergantung pada letak senter\"",
+          "\"Apa yang terjadi kalau senternya kamu angkat lebih tinggi?\"",
+          "\"Tidak apa-apa, setiap orang boleh punya kesimpulan sendiri\""
+        ],
+        "answer_index": 2,
+        "explanation": "Guru memancing pemikiran dengan pertanyaan, sebab kesalahan adalah langkah penting dalam ekuilibrasi. Memberi tahu jawaban yang tepat memang cepat, tetapi siswa kehilangan kesempatan mengonstruksi pengetahuannya sendiri.",
+        "evidence_quote": "Guru lebih sering melontarkan pertanyaan pemantik untuk memancing pemikiran siswa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru mengganti ceramahnya dengan video berdurasi sama, yang ditonton siswa dalam diam. Apakah kelasnya sudah menerapkan pembelajaran penemuan?",
+        "options": [
+          "Belum, sebab siswa masih menerima informasi jadi",
+          "Sudah, sebab guru tidak lagi berbicara di depan kelas",
+          "Belum, sebab video perlu diawali ceramah pengantar guru",
+          "Sudah, sebab gambar bergerak menggantikan rumus di papan"
+        ],
+        "answer_index": 0,
+        "explanation": "Ukurannya adalah siapa yang membangun pengetahuan. Dalam pembelajaran penemuan, siswa mengalami, mengamati, lalu menyimpulkan sendiri. Penjelasan lewat video tetap satu arah meskipun gurunya diam.",
+        "evidence_quote": "Siswa harus mengonstruksi sendiri pengetahuannya melalui pengalaman, karena pengetahuan tidak bisa ditransfer begitu saja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Anak TK diminta menjumlahkan angka yang hanya ditulis di papan. Hampir semuanya kebingungan dan tidak bisa mulai. Penjelasan mana yang paling sesuai dengan gagasan kesiapan kognitif?",
+        "options": [
+          "Materinya disajikan di luar jangkauan tahap berpikir mereka",
+          "Soalnya terlalu ringan sehingga mereka kehilangan minat",
+          "Latihannya kurang banyak untuk membuat angka itu melekat",
+          "Kebingungan itu tanda bahwa takaran tantangannya sudah pas"
+        ],
+        "answer_index": 0,
+        "explanation": "Bagi anak praoperasional, angka tertulis saja masih abstrak, sehingga benda seperti kelereng asli lebih masuk akal. Bingung yang berguna adalah yang masih bisa diolah lewat akomodasi, sedangkan di sini anak bahkan tidak bisa mulai.",
+        "evidence_quote": "Memaksa anak belajar sesuatu di luar tahap perkembangannya sering kali berujung pada kebingungan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kelas berisi siswa 14 tahun yang sudah berada di tahap operasional formal sedang membahas hutan. Pertanyaan mana yang paling memanfaatkan kemampuan mereka?",
+        "options": [
+          "Apa yang akan terjadi pada desa ini jika separuh hutannya hilang?",
+          "Daun mana yang paling lebar di antara lima daun di meja ini?",
+          "Bagian pohon mana yang terasa paling kasar saat kamu sentuh?",
+          "Daun yang kamu kumpulkan bisa dibagi menjadi berapa kelompok?"
+        ],
+        "answer_index": 0,
+        "explanation": "Siswa tahap formal siap menalar keadaan yang belum terjadi, sehingga pertanyaan andai-andai menjadi alat utama guru. Mengelompokkan daun juga melatih logika, tetapi kemampuan itu sudah dimiliki anak operasional konkret.",
+        "evidence_quote": "siswa siap diberi pertanyaan hipotesis. *\"Apa yang akan terjadi jika...?\"* menjadi alat utama guru",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang guru mencoba empat paket soal. Reaksi siswa mana yang menandakan tingkat tantangannya pas?",
+        "options": [
+          "Mereka meniru langkah guru, lalu mendapat hasil yang benar",
+          "Mereka menjawab cepat dan benar, lalu meminta soal lain",
+          "Mereka ragu sejenak, lalu mengubah penjelasan lamanya",
+          "Mereka berhenti mencoba, lalu menunggu kunci jawaban"
+        ],
+        "answer_index": 2,
+        "explanation": "Tantangan yang pas membuat anak sedikit bingung, lalu pemahaman lamanya dirombak lewat akomodasi. Jawaban yang lancar terlihat menyenangkan, tetapi tidak ada pemahaman lama yang terusik.",
+        "evidence_quote": "Berikan informasi baru yang cukup mengusik pemahaman lama mereka, tapi tetap bisa diproses lewat akomodasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa yakin bahwa benda yang lebih besar pasti lebih berat. Guru ingin memicu konflik kognitif dengan timbangan. Pasangan benda mana yang paling tepat?",
+        "options": [
+          "Bola besi besar dan kubus gabus kecil yang lebih ringan",
+          "Batu besar dan kerikil kecil yang jauh lebih ringan",
+          "Dua batu yang ukuran dan beratnya hampir sama",
+          "Balok gabus besar dan bola besi kecil yang lebih berat"
+        ],
+        "answer_index": 3,
+        "explanation": "Konflik muncul saat kenyataan membantah keyakinan siswa, seperti benda kecil yang mengalahkan benda besar di timbangan. Bola besi besar melawan gabus kecil terlihat mencolok, tetapi hasilnya malah membenarkan keyakinan lama.",
+        "evidence_quote": "Kontradiksi ini akan memaksa otak anak untuk melakukan akomodasi dan membongkar skema pemahaman mereka yang lama.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Guru dalam kerangka Piaget disebut arsitek lingkungan belajar. Tindakan mana yang paling mewujudkan peran itu?",
+        "options": [
+          "Menata semua bangku menghadap papan agar penjelasan mudah disimak",
+          "Membuat ringkasan materi untuk dihafal sebelum anak bereksperimen",
+          "Menyusun ceramah runtut agar semua anak menerima isi yang sama",
+          "Menata pojok kelas dengan benda yang mengundang anak mencoba"
+        ],
+        "answer_index": 3,
+        "explanation": "Arsitek di sini menyiapkan ruang yang kaya stimulus untuk memancing rasa ingin tahu. Bangku yang menghadap papan juga hasil penataan ruang, tetapi susunan itu mendukung ceramah satu arah dan belum memberi anak sesuatu untuk dijelajahi.",
+        "evidence_quote": "Mereka menyiapkan ruang kelas yang kaya stimulus untuk memancing rasa ingin tahu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Piaget lebih banyak menyoroti penjelajahan benda, tetapi ia juga mendukung debat antarsiswa. Apa manfaat debat bagi cara berpikir anak?",
+        "options": [
+          "Anak bisa melewati tahap yang membutuhkan benda nyata",
+          "Anak terdorong keluar dari sudut pandangnya sendiri",
+          "Anak belajar mengikuti pendapat yang paling banyak didukung",
+          "Anak memperoleh pengetahuan jadi dari teman yang lebih pandai"
+        ],
+        "answer_index": 1,
+        "explanation": "Interaksi sosial dinilai efektif untuk mengubah cara pandang egosentris anak. Mendapat jawaban dari teman yang pandai terdengar berguna, tetapi pengetahuan dalam pandangan Piaget tetap dibangun sendiri oleh anak.",
+        "evidence_quote": "ia sangat setuju bahwa interaksi sosial efektif untuk mengubah cara pandang egosentris anak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Topik pelajarannya pertumbuhan tanaman, dan siswanya berada di tahap operasional konkret. Kegiatan mana yang paling pas?",
+        "options": [
+          "Menganalisis data panen dunia, lalu memprediksi krisis pangan",
+          "Menanam biji di dua pot, lalu mengukur tinggi tunasnya",
+          "Berdebat soal etika mengubah gen tanaman demi panen besar",
+          "Mewarnai gambar biji yang tumbuh menjadi pohon besar"
+        ],
+        "answer_index": 1,
+        "explanation": "Anak operasional konkret cocok diberi eksperimen sederhana dengan benda yang bisa ia olah dan amati langsung. Mewarnai gambar lebih cocok untuk anak praoperasional, sedangkan prediksi data dan etika menunggu tahap formal.",
+        "evidence_quote": "Berikan eksperimen sains sederhana tempat mereka bisa langsung memanipulasi variabel.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lama bingung soal pecahan, seorang siswa mendadak berseru, \"Oh, begitu!\" lalu menjelaskan dengan caranya sendiri. Apa yang baru saja terjadi dalam pikirannya?",
+        "options": [
+          "Pemahamannya bertahan karena tidak ada yang perlu diubah",
+          "Pemahamannya mulai terganggu oleh informasi baru",
+          "Pemahamannya digantikan hafalan dari penjelasan guru",
+          "Pemahamannya kembali seimbang setelah terganggu"
+        ],
+        "answer_index": 3,
+        "explanation": "Momen \"Aha!\" adalah ekuilibrasi yang sedang bekerja. Gangguannya, yaitu disekuilibrium, terjadi lebih awal saat siswa masih bingung.",
+        "evidence_quote": "Itulah ekuilibrasi yang sedang bekerja.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_kritik-terhadap-teori-piaget.html": [
+      {
+        "question": "Dalam sebuah eksperimen, bayi 4 bulan tampak kaget ketika sebuah benda lenyap secara tak wajar. Mengapa temuan seperti ini menjadi kritik bagi Piaget?",
+        "options": [
+          "Pemahaman itu berbeda antara budaya Barat dan non-Barat",
+          "Pemahaman itu muncul sesudah anak memakai simbol",
+          "Pemahaman itu muncul lebih awal dari patokan usianya",
+          "Pemahaman itu diperoleh dari bimbingan orang dewasa"
+        ],
+        "answer_index": 2,
+        "explanation": "Bayi 4 bulan itu sudah menunjukkan tanda memahami objek permanen, padahal Piaget mematoknya pada usia 8-12 bulan. Jadi, yang dipersoalkan adalah patokan usia yang meremehkan kemampuan anak.",
+        "evidence_quote": "Lewat eksperimen, bayi 3-4 bulan saja sudah kaget kalau ada objek yang tiba-tiba \"menghilang\" secara tak wajar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak prasekolah gagal dalam tes sudut pandang yang rumit, tetapi berhasil ketika tesnya dibuat sederhana. Pelajaran apa yang bisa diambil peneliti?",
+        "options": [
+          "Tes yang rumit lebih jujur menunjukkan kemampuan anak yang sebenarnya",
+          "Kegagalan bisa berasal dari tugasnya, padahal kemampuannya sudah ada",
+          "Kemampuan melihat sudut pandang baru terbentuk selama tes kedua",
+          "Tes yang sederhana kurang sah karena anak mudah menebak jawabannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kritik terhadap eksperimen Tiga Gunung menyebut tugasnya terlalu rumit bagi anak. Saat diganti dengan boneka yang bersembunyi dari polisi mainan, anak 3 tahun pun bisa melihat dari sudut pandang orang lain.",
+        "evidence_quote": "Eksperimen \"Tiga Gunung\" ala Piaget ternyata terlalu rumit bagi anak.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang anak lancar mengerjakan hitungan yang menuntut logika, tetapi bingung membaca suasana saat temannya tersinggung. Anggapan Piaget mana yang dipersoalkan oleh kasus ini?",
+        "options": [
+          "Skema berubah lewat asimilasi dan akomodasi",
+          "Kemampuan anak meningkat seiring usianya",
+          "Anak membangun sendiri pengetahuannya",
+          "Satu tahap berlaku serempak untuk semua bidang"
+        ],
+        "answer_index": 3,
+        "explanation": "Anak itu tampak operasional konkret dalam matematika dan praoperasional dalam situasi sosial pada saat yang sama. Tahapan yang kaku seperti anak tangga sulit menampung keadaan campuran ini.",
+        "evidence_quote": "Namun di saat bersamaan, dia masih kebingungan saat membaca situasi sosial (praoperasional).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penganut pendekatan sosiokultural menilai sebutan \"ilmuwan kecil\" menyimpan titik buta. Apa yang mereka persoalkan?",
+        "options": [
+          "Anak seolah menemukan segalanya seorang diri",
+          "Anak seolah mampu berpikir abstrak sejak kecil",
+          "Anak seolah memiliki memori sebesar orang dewasa",
+          "Anak seolah menerima pengetahuan jadi dari guru"
+        ],
+        "answer_index": 0,
+        "explanation": "Pendekatan ini menekankan bahwa bahasa, interaksi sosial, dan norma budaya ikut menentukan seberapa cepat anak berpikir. Gambaran anak yang asyik meneliti dunia sendirian melupakan bimbingan orang dewasa.",
+        "evidence_quote": "Dia melihat anak sebagai \"ilmuwan kecil\" yang asyik meneliti dunia sendirian.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti hendak memakai patokan usia Piaget untuk menilai anak di sebuah kampung adat di Kalimantan. Alasan mana yang paling kuat untuk berhati-hati?",
+        "options": [
+          "Patokan itu dibuat dengan mengamati anak yang selalu dibantu",
+          "Patokan itu bersumber dari anak Eropa Barat yang bersekolah",
+          "Patokan itu hanya memuat kemampuan bahasa dan norma sosial",
+          "Patokan itu disusun dari pengukuran kapasitas memori kerja"
+        ],
+        "answer_index": 1,
+        "explanation": "Sampel yang sempit membuat hasilnya belum tentu cocok untuk masyarakat lain, karena kecepatan perkembangan bisa mengikuti nilai-nilai lokal. Memori kerja adalah tambahan kelompok Neo-Piagetian, jadi tidak menjadi dasar patokan Piaget.",
+        "evidence_quote": "Sampel penelitian Piaget berpusat pada anak-anak Eropa Barat yang bersekolah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak 5 tahun kewalahan menjalankan empat perintah sekaligus, sedangkan kakaknya yang 9 tahun sanggup. Penjelasan mana yang khas Neo-Piagetian?",
+        "options": [
+          "Anak yang lebih tua sudah pindah ke tahap baru",
+          "Anak yang lebih tua lebih sering berasimilasi",
+          "Pengalaman fisik anak bertambah seiring usia",
+          "Memori kerja anak bertambah besar seiring usia"
+        ],
+        "answer_index": 3,
+        "explanation": "Neo-Piagetian mencari alasan mengapa anak mampu, dan jawabannya adalah kapasitas memori kerja yang meningkat. Menyebut tahap baru hanya menamai apa yang sudah bisa dilakukan anak, seperti pertanyaan yang biasa diajukan Piaget.",
+        "evidence_quote": "Jawaban mereka adalah peningkatan kapasitas **Memori Kerja (Working Memory)**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Anak yang membaca tanpa mengeja lebih mudah menangkap isi cerita daripada anak yang masih mengeja. Bagaimana gagasan Robbie Case menjelaskannya?",
+        "options": [
+          "Membaca yang otomatis menyisakan ruang di memori kerja",
+          "Membaca yang otomatis membuat isi cerita ikut terhafal",
+          "Membaca lancar menguras energi lebih besar daripada mengeja",
+          "Membaca lancar menaikkan kemampuan di semua bidang lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Ketika suatu keterampilan sudah otomatis, energi yang terkuras lebih sedikit dan sisa memori kerja bisa dipakai untuk hal yang lebih rumit. Kemajuannya terjadi di bidang yang spesifik, jadi tidak menjalar begitu saja ke semua bidang.",
+        "evidence_quote": "Karena sudah otomatis, ada ruang kosong di memori kerja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak bisa menyelesaikan teka-teki saat didampingi kakaknya. Keesokan harinya ia mengerjakan sendiri dan hasilnya lebih rendah. Bagaimana Kurt Fischer membaca kejadian ini?",
+        "options": [
+          "Kemampuan aslinya hanya yang tampak saat ia sendirian",
+          "Perkembangannya mundur ke tahap yang lebih awal",
+          "Tingkat kemampuannya memang bergeser menurut konteks",
+          "Bantuan kakaknya melemahkan kemampuan yang ia punya"
+        ],
+        "answer_index": 2,
+        "explanation": "Fischer membedakan tingkat optimal, yang tampak saat anak dibantu, dan tingkat fungsional saat ia dilepas sendiri. Penurunan itu wajar dalam teorinya dan tidak berarti anak kehilangan kemampuan.",
+        "evidence_quote": "Kurt Fischer menyoroti pentingnya konteks. Menurutnya, kemampuan anak tidak datar begitu saja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah soal cerita memuat tiga hitungan sekaligus. Siswa bisa mengerjakan tiap hitungan, tetapi sering tersesat ketika semuanya digabung. Perbaikan mana yang paling sesuai dengan gagasan beban kognitif?",
+        "options": [
+          "Menerangkan kegunaan soal itu sebelum siswa mulai membaca",
+          "Membagi soal menjadi bagian yang dikerjakan satu per satu",
+          "Menambahkan petunjuk untuk ketiga hitungan di awal soal",
+          "Membacakan ulang seluruh soal dengan suara yang lebih pelan"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalau memori kerja anak hanya sanggup menampung sedikit informasi, tugas besar perlu dipecah lalu dicerna satu per satu. Petunjuk yang ditumpuk di awal terasa membantu, tetapi menambah hal yang harus ditampung bersamaan.",
+        "evidence_quote": "Kalau memori kerja anak hanya bisa menampung sedikit informasi sekaligus, guru harus memecah instruksi besar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru mendampingi siswa dengan bantuan bertahap karena yakin siswa sulit naik tingkat tanpa itu. Keyakinannya lebih dekat dengan pandangan siapa, dan mengapa?",
+        "options": [
+          "Neo-Piagetian, sebab lingkungan dianggap sangat penting",
+          "Piaget, sebab bantuan dianggap inti dari proses akomodasi",
+          "Piaget, sebab lingkungan dianggap penentu utama kemajuan",
+          "Neo-Piagetian, sebab lingkungan dianggap pemicu konflik saja"
+        ],
+        "answer_index": 0,
+        "explanation": "Bagi Neo-Piagetian, anak butuh bantuan (scaffolding) agar naik level, sehingga peran lingkungan sangat penting. Dalam pandangan Piaget, perannya sekunder, yaitu sekadar memicu konflik kognitif.",
+        "evidence_quote": "| **Peran Lingkungan** | Sekunder. Sekadar pemicu konflik kognitif | Sangat penting. Anak butuh bantuan (*scaffolding*) agar naik level |",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/12_ringkasan-dan-sintesis-perkembangan-anak.html": [
+      {
+        "question": "Seorang anak menyebut semua yang beroda \"mobil\". Setelah mengamati gerobak yang didorong orang, ia memakai kata \"gerobak\" sebagai jenis tersendiri. Jika pikirannya sebuah perpustakaan, apa yang terjadi?",
+        "options": [
+          "Buku baru masuk ke rak lama yang labelnya cocok",
+          "Semua rak dikosongkan lalu diisi lagi dari awal",
+          "Rak baru dibuat karena rak lama tidak memadai",
+          "Buku di rak lama bertambah tanpa mengubah raknya"
+        ],
+        "answer_index": 2,
+        "explanation": "Kategori lama tidak cukup lagi, sehingga anak membuat kategori baru, dan itulah akomodasi. Saat gerobak masih ia sebut mobil, yang berlangsung adalah asimilasi: buku baru dimasukkan ke rak yang sudah ada.",
+        "evidence_quote": "**Akomodasi** terjadi ketika kategori lama tidak cukup lagi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak mengira semua hewan laut adalah ikan, lalu ia dikejutkan oleh kepiting. Kapan ekuilibrasi tercapai?",
+        "options": [
+          "Saat ia bingung melihat kepiting berkaki banyak",
+          "Saat ikan dan kepiting punya tempat yang pas",
+          "Saat kepiting ia sebut sebagai ikan yang aneh",
+          "Saat ia mulai ragu pada pengertian ikan miliknya"
+        ],
+        "answer_index": 1,
+        "explanation": "Ekuilibrasi diibaratkan kepuasan ketika semua buku tertata di rak yang tepat. Menyebut kepiting sebagai ikan yang aneh baru sebatas asimilasi ke kategori lama, sedangkan bingung dan ragu menandakan keseimbangannya masih terganggu.",
+        "evidence_quote": "**Ekuilibrasi** adalah kepuasan saat semua buku tertata rapi di rak yang tepat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua anak sama-sama melewati tahap praoperasional, tetapi yang satu mencapai konservasi setahun lebih cepat. Apakah ini cocok dengan sifat invariant dalam teori Piaget?",
+        "options": [
+          "Cocok, karena yang disebut sama adalah urutannya",
+          "Cocok, karena urutan tahap boleh berbeda antaranak",
+          "Tidak cocok, karena usia pencapaiannya harus seragam",
+          "Tidak cocok, karena anak yang cepat melompati satu tahap"
+        ],
+        "answer_index": 0,
+        "explanation": "Invariant berarti setiap anak melewati urutan tahap yang sama, sedangkan kecepatannya bisa berbeda. Rentang usia tiap tahap karena itu tidak perlu dibaca sebagai jadwal yang seragam.",
+        "evidence_quote": "artinya setiap anak melewati urutan yang sama, meskipun dengan kecepatan yang berbeda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mana yang memenuhi pengertian \"operasi\" dalam teori Piaget?",
+        "options": [
+          "Membayangkan wajah nenek ketika ia sedang tidak di rumah",
+          "Tahu adonan pipih bisa jadi bulat lagi tanpa mencobanya",
+          "Mengetuk panci berulang kali untuk mendengar bunyinya",
+          "Berpura-pura sisir adalah mikrofon saat bermain dengan teman"
+        ],
+        "answer_index": 1,
+        "explanation": "Operasi adalah tindakan mental yang dapat dibalik, seperti mengembalikan bentuk adonan di dalam pikiran. Membayangkan wajah nenek juga terjadi di kepala, tetapi itu baru simbol tanpa proses yang dibalik.",
+        "evidence_quote": "Operasi adalah tindakan mental yang dapat dibalik (**reversible**).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak 4 tahun bercerita bahwa ia punya seorang kakak. Saat ditanya apakah kakaknya punya adik, ia menjawab tidak. Ciri berpikir apa yang tampak?",
+        "options": [
+          "Ia belum bisa memakai kata sebagai simbol",
+          "Ia belum bisa membayangkan orang yang jauh",
+          "Ia belum bisa membahas gagasan yang abstrak",
+          "Ia belum bisa membalik arah sebuah hubungan"
+        ],
+        "answer_index": 3,
+        "explanation": "Anak praoperasional sudah bisa memakai simbol, terbukti ia bisa menyebut kakaknya. Yang belum konsisten adalah memutar balik hubungan itu, dari \"aku punya kakak\" menjadi \"kakakku punya adik\".",
+        "evidence_quote": "Mereka belum bisa memutar balik proses mental secara konsisten.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak bisa mengelompokkan benda dan menjelaskan mengapa jumlah air tetap, asalkan bendanya ada di depannya. Capaian apa yang menantinya di tahap berikutnya?",
+        "options": [
+          "Membalik hitungan tambah menjadi hitungan kurang",
+          "Bernalar tentang hal yang tidak ada wujudnya",
+          "Mencari benda yang disembunyikan dari pandangan",
+          "Memakai kata dan gambar untuk mewakili benda"
+        ],
+        "answer_index": 1,
+        "explanation": "Ciri tadi menggambarkan operasional konkret, jadi tahap berikutnya adalah operasional formal dengan abstraksi dan hipotesis. Membalik hitungan sudah dikuasai pada tahap konkret, sedangkan simbol dan objek permanen dicapai lebih awal.",
+        "evidence_quote": "Pada tahap formal, mereka bisa melakukan operasi mental pada ide-ide abstrak tanpa bantuan benda fisik.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Anak 9 tahun protes karena temannya mengambil giliran dua kali. Penjelasan tentang keadilan mana yang paling cocok dengan cara berpikirnya?",
+        "options": [
+          "\"Kita sudah sepakat, setiap orang mendapat satu giliran\"",
+          "\"Setiap manusia punya hak yang perlu kita junjung\"",
+          "\"Lihat, potongan kue kalian berdua tampak sama besar\"",
+          "\"Adil kadang berarti memberi lebih kepada yang butuh\""
+        ],
+        "answer_index": 0,
+        "explanation": "Pada tahap operasional konkret, keadilan bisa dijelaskan sebagai aturan permainan yang disepakati bersama. Ukuran potongan yang tampak sama lebih pas untuk anak 5 tahun, sedangkan hak asasi dan equity bisa didiskusikan dengan remaja.",
+        "evidence_quote": "Keadilan berarti \"mengikuti aturan permainan yang telah disepakati bersama.\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari bayi sampai remaja, perkembangan kognitif bisa dibaca sebagai satu proses desentrasi yang panjang. Apa arti gagasan itu?",
+        "options": [
+          "Anak makin mampu melihat dari luar sudut pandangnya sendiri",
+          "Anak makin banyak menyimpan pengetahuan tentang benda di sekitarnya",
+          "Anak makin mandiri dan tidak lagi memerlukan pandangan orang lain",
+          "Anak makin mampu memusatkan perhatian pada satu hal penting"
+        ],
+        "answer_index": 0,
+        "explanation": "Desentrasi bergerak dari keadaan sangat egosentris menuju kemampuan melihat dunia dari berbagai perspektif. Memusatkan perhatian pada satu hal adalah arah sebaliknya.",
+        "evidence_quote": "menuju kemampuan untuk melihat dunia dari berbagai perspektif dan prinsip abstrak yang universal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang tua sudah berkali-kali menerangkan bahwa balok besar sebaiknya diletakkan di bawah, tetapi menara anaknya terus roboh. Langkah mana yang paling sejalan dengan teori Piaget?",
+        "options": [
+          "Meminta anak menghafal urutan balok dari gambar",
+          "Menunda main balok sampai anak paham penjelasannya",
+          "Membiarkan anak menguji berbagai susunan balok",
+          "Menerangkan lagi dengan kalimat yang lebih sederhana"
+        ],
+        "answer_index": 2,
+        "explanation": "Pengetahuan dibangun melalui aktivitas, jadi penjelasan lisan saja tidak cukup. Menyederhanakan kalimat terasa masuk akal, tetapi jalurnya tetap sama: menyampaikan lewat kata-kata.",
+        "evidence_quote": "Ingatlah bahwa pengetahuan dibangun melalui aktivitas, sehingga transmisi verbal saja tidak cukup.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Orang tua memutar ulang rekaman anaknya dari lahir sampai ulang tahun kedua. Perubahan mana yang paling sesuai dengan sintesis tahap Piaget untuk masa itu?",
+        "options": [
+          "Dari bernalar tentang benda nyata menjadi berteori tentang gagasan",
+          "Dari bernalar satu arah menjadi bisa membalik hitungan di kepala",
+          "Dari bermain pura-pura menjadi mengelompokkan benda menurut jenis",
+          "Dari mengisap secara otomatis menjadi meraih mainan dengan sengaja"
+        ],
+        "answer_index": 3,
+        "explanation": "Masa 0-2 tahun adalah tahap sensorimotor, dengan perubahan dari refleks otomatis menjadi tindakan bertujuan. Mengelompokkan benda dan membalik hitungan menjadi capaian tahap operasional konkret, sedangkan berteori muncul pada tahap formal.",
+        "evidence_quote": "Dari refleks otomatis menjadi tindakan bertujuan.",
+        "difficulty": "mudah"
+      }
+    ]
+  }
+}
