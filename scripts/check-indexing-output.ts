@@ -93,8 +93,13 @@ export function checkIndexingOutput(outputDir: string): string[] {
       if (TOC_HTML_LINK.test(readFileSync(join(booksDir, slug, f), "utf8"))) problems.push(`${slug}/${f}: chapter link still ends in .html`);
     }
     const notFound = join(booksDir, slug, "404.html");
-    if (existsSync(notFound) && !NOINDEX_META.test(readFileSync(notFound, "utf8"))) {
-      problems.push(`books/${slug}/404.html: no robots noindex meta, so Google crawls it as a page`);
+    if (existsSync(notFound)) {
+      const html = readFileSync(notFound, "utf8");
+      if (!NOINDEX_META.test(html)) problems.push(`books/${slug}/404.html: no robots noindex meta, so Google crawls it as a page`);
+      const base = html.match(/<base href="([^"]*)"/)?.[1];
+      if (base !== undefined && base !== `/books/${slug}/`) {
+        problems.push(`books/${slug}/404.html: base href is "${base}", expected "/books/${slug}/", so its styles, scripts and toc.html are 404`);
+      }
     }
     const first = chapters[slug]?.[0];
     if (!first) continue;

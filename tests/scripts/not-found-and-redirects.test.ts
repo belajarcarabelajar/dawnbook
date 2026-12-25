@@ -8,6 +8,13 @@ const redirectsPath = join(repoRoot, "public/_redirects");
 
 const readText = (path: string): string => (existsSync(path) ? readFileSync(path, "utf-8") : "");
 
+/** The source file behind a book root or a chapter URL (with or without .html), else null. */
+const pageFileFor = (urlPath: string): string | null => {
+  const root = /^\/books\/([^/]+)\/$/.exec(urlPath);
+  if (root) return join(repoRoot, "books", root[1], "src/SUMMARY.md");
+  return chapterFileFor(urlPath.replace(/\.html$/, ""));
+};
+
 const chapterFileFor = (urlPath: string): string | null => {
   const match = /^\/books\/([^/]+)\/content\/([^/]+)$/.exec(urlPath);
   if (!match) return null;
@@ -72,15 +79,38 @@ describe("Redirect rules (public/_redirects)", () => {
     expect(sources.length).toBeLessThanOrEqual(2000);
   });
 
-  test("every destination is an existing chapter and no source is one", () => {
+  test("every destination is an existing extensionless chapter or a book root, and no source is an existing page", () => {
     for (const line of redirectRules()) {
       const [source, destination] = line.split(" ");
-      const destinationFile = chapterFileFor(destination);
+      expect(destination).not.toEndWith(".html");
+      const destinationFile = pageFileFor(destination);
       expect(destinationFile).not.toBeNull();
       expect(existsSync(destinationFile as string)).toBe(true);
-      const sourceFile = chapterFileFor(source);
+      const sourceFile = pageFileFor(source);
       if (sourceFile) expect(existsSync(sourceFile)).toBe(false);
     }
+  });
+
+  test("every old URL is covered with and without .html, to the same page", () => {
+    const targets = new Map(redirectRules().map((line) => line.split(" ").slice(0, 2) as [string, string]));
+    for (const [source, destination] of targets) {
+      const twin = source.endsWith(".html") ? source.slice(0, -".html".length) : `${source}.html`;
+      expect({ source, twin: targets.get(twin) }).toEqual({ source, twin: destination });
+    }
+  });
+
+  test("every source is written the way a browser sends it, because Pages compares the exact path", () => {
+    for (const line of redirectRules()) {
+      const source = line.split(" ")[0];
+      expect(new URL(source, "https://dawnbook.belajarcarabelajar.com").pathname).toBe(source);
+    }
+  });
+
+  test("covers the chapters renamed in June 2026", () => {
+    const rules = redirectRules();
+    expect(rules).toContain("/books/metakognisi/content/part10.html /books/metakognisi/content/11_studi-kasus-dan-aplikasi-nyata-metakognisi-dalam-aksi 301");
+    expect(rules).toContain("/books/piaget/Kritik%20Terhadap%20Teori%20Piaget /books/piaget/content/11_kritik-terhadap-teori-piaget 301");
+    expect(rules).toContain("/books/filosofi-stoikisme/introduction /books/filosofi-stoikisme/ 301");
   });
 
   test("contains the two moved chapter URLs with search impressions", () => {

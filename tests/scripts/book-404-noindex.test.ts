@@ -81,12 +81,14 @@ describe("inject-gating.ts marks only the book 404 page noindex", () => {
       touch(join(cwd, `output/og/buku/${page}.png`));
     }
     touch(join(cwd, "output/books/buku/toc.html"), html);
-    touch(join(cwd, "output/books/buku/404.html"), html);
+    touch(join(cwd, "output/books/buku/404.html"), html.replace("<head>", '<head><base href="/">'));
     const result = Bun.spawnSync(["bun", "run", script], { cwd, stdout: "pipe", stderr: "pipe" });
     expect(result.stderr.toString()).toBe("");
     expect(result.exitCode).toBe(0);
     const page = (rel: string) => seo(readFileSync(join(cwd, "output/books/buku", rel), "utf8"));
     expect(page("404.html")).toMatchObject({ robots: 1, largePreview: 0, canonical: false, hreflangId: false, hreflangDefault: false, ogUrl: false });
+    // mdBook writes <base href="/">, so the page's CSS, scripts and toc.html would load from the site root and 404.
+    expect(readFileSync(join(cwd, "output/books/buku/404.html"), "utf8").match(/<base [^>]*>/g)).toEqual(['<base href="/books/buku/">']);
     for (const rel of ["index.html", "content/01_a.html", "content/02_b.html", "toc.html"]) {
       expect({ rel, ...page(rel) }).toMatchObject({ rel, robots: 0, largePreview: 1, canonical: true, hreflangId: true, ogUrl: true });
     }
@@ -110,6 +112,12 @@ describe("checkIndexingOutput book 404 pages", () => {
 
   test("a book 404.html with the meta is not reported", () => {
     expect(about404(output(`<html><head>${ROBOTS}</head><body></body></html>`))).toEqual([]);
+  });
+
+  test("a book 404.html whose base is not its own book is reported", () => {
+    const page = (base: string) => `<html><head><base href="${base}">${ROBOTS}</head><body></body></html>`;
+    expect(about404(output(page("/")))).toEqual(['books/x/404.html: base href is "/", expected "/books/x/", so its styles, scripts and toc.html are 404']);
+    expect(about404(output(page("/books/x/")))).toEqual([]);
   });
 
   test("an output without books is skipped silently", () => {
