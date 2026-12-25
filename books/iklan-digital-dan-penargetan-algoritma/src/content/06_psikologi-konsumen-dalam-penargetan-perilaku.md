@@ -14,7 +14,7 @@ Dalam dunia digital, setiap klik, durasi tontonan, dan pencarian adalah sinyal p
 
 ## 2. Memanfaatkan Bias Kognitif
 
-Otak manusia berevolusi untuk mengambil keputusan cepat menggunakan "jalan pintas" mental yang disebut **Bias Kognitif**. Pengiklan menggunakan algoritma untuk memicu bias ini secara sistematis.
+Otak manusia berevolusi untuk mengambil keputusan cepat menggunakan "jalan pintas" mental yang disebut **[Bias Kognitif](/books/bias-kognitif/)**. Pengiklan menggunakan algoritma untuk memicu bias ini secara sistematis.
 
 ### A. Efek Paparan Semata (Mere Exposure Effect)
 

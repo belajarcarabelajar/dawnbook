@@ -93,7 +93,7 @@ Pengamat yang baik bersikap jujur tanpa menjadi kritikus yang kejam, dan ia tida
 
 - **Fokus pada Indikator:** Jangan menilai kepribadian, nilailah perilaku mengajar yang tampak.
 - **Catat Waktu:** Menghubungkan kejadian dengan durasi (misalnya "Guru berbicara sendiri selama 5 menit tanpa interaksi") efektif untuk refleksi.
-- **Hindari "Halo Effect":** Jangan memberikan nilai tinggi pada semua aspek hanya karena guru tersebut sangat menguasai materi, padahal manajemen kelasnya buruk.
+- **Hindari "[Halo Effect](/books/bias-kognitif/)":** Jangan memberikan nilai tinggi pada semua aspek hanya karena guru tersebut sangat menguasai materi, padahal manajemen kelasnya buruk.
 
 > **Pesan Penting:** Instrumen observasi adalah alat bantu pertumbuhan. Data yang jujur dan akurat membantu rekan sejawat kamu menjadi pendidik yang lebih baik.
 

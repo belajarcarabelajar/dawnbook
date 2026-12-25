@@ -2,7 +2,7 @@
 
 Dalam pasar oligopoli, perusahaan tidak bisa cuma menentukan harga lalu duduk tenang. Setiap langkah yang mereka ambil, seperti meluncurkan iklan baru atau memotong harga, akan memicu reaksi dari pesaing. Inilah yang disebut dengan **interdependensi strategis**.
 
-Untuk memahami bagaimana perusahaan-perusahaan besar ini bersaing dan berinteraksi satu sama lain, para ekonom menggunakan alat analisis yang disebut **Teori Permainan (Game Theory)**.
+Untuk memahami bagaimana perusahaan-perusahaan besar ini bersaing dan berinteraksi satu sama lain, para ekonom menggunakan alat analisis yang disebut **[Teori Permainan](/books/teori-permainan-game-theory/) (Game Theory)**.
 
 ### 1. Apa Itu Teori Permainan?
 

@@ -30,7 +30,7 @@ Gary Becker, ekonom peraih Hadiah Nobel, memformulasikan perbedaan mendasar inve
 > Pelatihan Umum ibarat memberikan sebuah pisau lipat serbaguna kepada seorang pekerja. Pisau tersebut sama bermanfaatnya di mana pun pekerja itu berada. Karena alat ini berguna di tempat lain, pekerja memiliki fleksibilitas untuk berpindah ke organisasi lain yang bersedia menawarkan kompensasi lebih tinggi.
 
 #### Implikasi terhadap Upah dan Pembiayaan
-Dalam pasar persaingan sempurna, **perusahaan tidak memiliki insentif untuk menanggung biaya pelatihan umum**. Jika perusahaan membiayai pelatihan umum dan tetap membayar gaji lama, pekerja akan segera menerima tawaran dari perusahaan pesaing yang bersedia membayar upah setara nilai produktivitas barunya. Apabila perusahaan menaikkan gaji pekerja sekaligus menanggung biaya pelatihan, perusahaan akan mengalami kerugian bersih (*net loss*).
+Dalam [pasar persaingan sempurna](/books/struktur-pasar-dan-persaingan/), **perusahaan tidak memiliki insentif untuk menanggung biaya pelatihan umum**. Jika perusahaan membiayai pelatihan umum dan tetap membayar gaji lama, pekerja akan segera menerima tawaran dari perusahaan pesaing yang bersedia membayar upah setara nilai produktivitas barunya. Apabila perusahaan menaikkan gaji pekerja sekaligus menanggung biaya pelatihan, perusahaan akan mengalami kerugian bersih (*net loss*).
 
 - **Pihak yang Menanggung Biaya:** Pekerja menanggung biaya pelatihan, biasanya secara tidak langsung melalui penerimaan upah yang lebih rendah selama masa pelatihan berlangsung.
 - **Dampak terhadap Pola Upah:** Setelah masa pelatihan selesai, upah pekerja akan naik menyesuaikan dengan nilai produktivitas marginal pasar (*Value of Marginal Product* / $\text{VMP}$) yang baru.

@@ -50,7 +50,7 @@ flowchart LR
 
 ## 4. Logoterapi Viktor Frankl
 
-Viktor Frankl, seorang psikiater dan penyintas kamp konsentrasi Nazi, dalam bukunya *Man’s Search for Meaning*, merumuskan bahwa motivasi utama manusia adalah **pencarian makna**.
+[Viktor Frankl](/books/eksistensialisme-dan-makna-hidup/), seorang psikiater dan penyintas kamp konsentrasi Nazi, dalam bukunya *Man’s Search for Meaning*, merumuskan bahwa motivasi utama manusia adalah **pencarian makna**.
 
 Ia menggunakan konsep matematika sederhana untuk menjelaskan keputusasaan:
 

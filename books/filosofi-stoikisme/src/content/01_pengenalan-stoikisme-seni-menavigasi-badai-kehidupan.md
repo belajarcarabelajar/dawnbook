@@ -27,7 +27,7 @@ Bayangkan jiwa kita sedang "sakit" karena terus-menerus merasa cemas, marah, dan
 
 ## Mencapai Ketenangan Batin
 
-Dua konsep utama yang sering dibahas dalam perjalanan seorang Stoik adalah **Eudaimonia** dan **Ataraxia**, meski kaum Stoik klasik sendiri lebih memilih istilah *apatheia* untuk ketenangan batin ini.
+Dua konsep utama yang sering dibahas dalam perjalanan seorang Stoik adalah **[Eudaimonia](/books/virtue-ethics-aristoteles/)** dan **Ataraxia**, meski kaum Stoik klasik sendiri lebih memilih istilah *apatheia* untuk ketenangan batin ini.
 
 ### 1\. Eudaimonia (Kemakmuran Jiwa)
 

@@ -12,7 +12,7 @@ Secara etimologi, *Premeditatio Malorum* berasal dari bahasa Latin yang berarti 
 
 > Mengapa gedung-gedung melakukan latihan evakuasi kebakaran padahal tidak ada api? Karena ketika api benar-benar muncul, kepanikan adalah musuh terbesar. Latihan memungkinkan tubuh dan pikiran bergerak secara otomatis dan tenang. *Premeditatio Malorum* adalah latihan evakuasi kebakaran untuk jiwa kamu.
 
-Latihan ini adalah alat untuk membangun **resiliensi psikologis** dan menghargai apa yang kita miliki saat ini sebelum hal itu hilang. Kamu tidak sedang melatih diri menjadi pesimis atau menyebarkan aura negatif.
+Latihan ini adalah alat untuk membangun **[resiliensi psikologis](/books/resiliensi-dan-ketangguhan/)** dan menghargai apa yang kita miliki saat ini sebelum hal itu hilang. Kamu tidak sedang melatih diri menjadi pesimis atau menyebarkan aura negatif.
 
 ## Mengapa Kita Melakukannya?
 
@@ -28,7 +28,7 @@ Penderitaan manusia sering kali berasal dari **kesenjangan antara ekspektasi kit
 
 ### 2\. Melawan Adaptasi Hedonik (Hedonic Adaptation)
 
-Sebagai manusia, kita sangat cepat terbiasa dengan hal-hal baik. Mobil baru, promosi jabatan, atau pasangan yang mencintai kita akan terasa "biasa saja" setelah beberapa bulan. Ini disebut adaptasi hedonik. *Premeditatio Malorum* memaksa kita membayangkan hidup *tanpa* hal-hal tersebut, yang memicu rasa syukur atas apa yang masih kita miliki saat ini.
+Sebagai manusia, kita sangat cepat terbiasa dengan hal-hal baik. Mobil baru, promosi jabatan, atau pasangan yang mencintai kita akan terasa "biasa saja" setelah beberapa bulan. Ini disebut [adaptasi hedonik](/books/pengaruh-uang-terhadap-kebahagiaan/). *Premeditatio Malorum* memaksa kita membayangkan hidup *tanpa* hal-hal tersebut, yang memicu rasa syukur atas apa yang masih kita miliki saat ini.
 
 ## Panduan Langkah-Demi-Langkah Latihan
 

@@ -6,7 +6,7 @@ Kamu sudah mempelajari cara kerja dopamin, bagaimana sistem *reward* bisa "rusak
 
 Jawabannya adalah **tidak**.
 
-Alasannya adalah **neuroplastisitas**, kemampuan otak manusia untuk berubah, beradaptasi, dan menyusun ulang dirinya sendiri sebagai respons terhadap pengalaman, perilaku, dan lingkungan. Bab penutup ini menunjukkan bahwa kamu bisa ikut membentuk otakmu sendiri.
+Alasannya adalah **[neuroplastisitas](/books/neuroplastisitas-dalam-belajar/)**, kemampuan otak manusia untuk berubah, beradaptasi, dan menyusun ulang dirinya sendiri sebagai respons terhadap pengalaman, perilaku, dan lingkungan. Bab penutup ini menunjukkan bahwa kamu bisa ikut membentuk otakmu sendiri.
 
 ### Apa Itu Neuroplastisitas?
 
@@ -56,7 +56,7 @@ Berikut adalah langkah-langkah untuk melatih ulang otak kamu menggunakan prinsip
 
 #### 1. Kesadaran akan *The Peak of Discomfort*
 
-Saat kamu mencoba membangun kebiasaan baru (misalnya membaca buku alih-alih bermain HP), otak kamu akan merasa tidak nyaman. Ini adalah tanda bahwa otak sedang mencoba memaksa kamu kembali ke jalur saraf yang lama (jalur dopamin murah).
+Saat kamu mencoba [membangun kebiasaan](/books/kenapa-kebiasaan-susah-diubah/) baru (misalnya membaca buku alih-alih bermain HP), otak kamu akan merasa tidak nyaman. Ini adalah tanda bahwa otak sedang mencoba memaksa kamu kembali ke jalur saraf yang lama (jalur dopamin murah).
 
 > **Penting:** Rasa tidak nyaman adalah tanda bahwa neuroplastisitas sedang terjadi. Kamu sedang "mencangkul" jalan baru di otak kamu.
 

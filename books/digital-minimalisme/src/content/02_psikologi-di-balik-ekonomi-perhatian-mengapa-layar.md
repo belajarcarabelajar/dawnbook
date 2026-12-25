@@ -14,7 +14,7 @@ Bayangkan perhatianmu seperti sebidang tanah yang subur. Perusahaan teknologi ad
 
 ## 2\. Peran Dopamin
 
-Banyak orang salah mengira bahwa **Dopamin** adalah hormon "kebahagiaan". Secara teknis, dopamin lebih tepat disebut sebagai neurotransmiter "pencarian" atau "antisipasi".
+Banyak orang salah mengira bahwa **[Dopamin](/books/neurobiologi-motivasi-dopamin/)** adalah hormon "kebahagiaan". Secara teknis, dopamin lebih tepat disebut sebagai neurotransmiter "pencarian" atau "antisipasi".
 
 ### Siklus Dopamin
 

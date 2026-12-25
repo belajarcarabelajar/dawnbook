@@ -59,7 +59,7 @@ Keberhasilan formula ini ditopang oleh tiga pilar komunikasi darurat (Prinsip 3C
 
 ### 4. Manajemen Informasi dan Meredam Rumor Digital
 
-Di era keterhubungan digital, kepanikan dan misinformasi menyebar lebih cepat daripada kobaran fisik bencana. Ketiadaan informasi resmi menciptakan ruang hampa yang segera diisi oleh spekulasi liar dan rumor yang memperburuk histeria massal.
+Di era keterhubungan digital, kepanikan dan [misinformasi](/books/kenapa-kita-gampang-percaya-hoax/) menyebar lebih cepat daripada kobaran fisik bencana. Ketiadaan informasi resmi menciptakan ruang hampa yang segera diisi oleh spekulasi liar dan rumor yang memperburuk histeria massal.
 
 Protokol pengendalian misinformasi terdiri atas tiga langkah:
 

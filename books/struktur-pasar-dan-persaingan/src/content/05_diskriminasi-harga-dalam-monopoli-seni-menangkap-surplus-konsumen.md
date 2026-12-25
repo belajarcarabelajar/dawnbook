@@ -20,7 +20,7 @@ Tujuan utamanya adalah **Maksimisasi Keuntungan**. Dalam skema harga tunggal, te
 Tidak semua perusahaan bisa melakukan strategi ini. Agar diskriminasi harga berhasil, tiga syarat utama harus dipenuhi:
 
 1. **Memiliki Kekuatan Pasar:** Perusahaan haruslah penentu harga (*price maker*), yang merupakan karakteristik utama monopoli.
-2. **Segmentasi Pasar:** Perusahaan harus mampu membedakan konsumen berdasarkan **Elastisitas Permintaan** mereka (seberapa sensitif mereka terhadap perubahan harga).
+2. **Segmentasi Pasar:** Perusahaan harus mampu membedakan konsumen berdasarkan **[Elastisitas Permintaan](/books/elastisitas-harga-permintaan-dan-penawaran/)** mereka (seberapa sensitif mereka terhadap perubahan harga).
 3. **Mencegah Resale (Arbitrase):** Perusahaan harus memastikan konsumen yang membeli dengan harga murah tidak menjual kembali produk tersebut kepada konsumen yang seharusnya membayar harga mahal.
    - *Contoh:* Kamu tidak bisa menjual kembali tiket bioskop "tarif pelajar" kepada pembeli lain di lokasi.
 

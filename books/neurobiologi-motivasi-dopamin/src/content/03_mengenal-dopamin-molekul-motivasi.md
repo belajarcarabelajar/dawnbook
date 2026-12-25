@@ -75,7 +75,7 @@ Sering kali penundaan berawal dari **antisipasi** terhadap rasa lelah atau kebos
 **Solusi Praktis:** Pecah tugas besar menjadi langkah-langkah mikro. Setiap kali kamu menyelesaikan satu langkah kecil, otak menerima sinyal kemajuan (*progress signal*) yang melepaskan dopamin dalam jumlah pas, memberikan energi untuk menyelesaikan langkah berikutnya.
 
 ### 3. Olahraga dan Kondisi Aliran (*Flow State*)
-Saat kamu mulai melangkah untuk berolahraga, dopamin dilepaskan sebagai antisipasi terhadap rasa bugar serta pencapaian target. Lonjakan awal ini membantu kamu menembus hambatan awal hingga mencapai *flow state* ketika tindakan terasa mengalir alami.
+Saat kamu mulai melangkah untuk berolahraga, dopamin dilepaskan sebagai antisipasi terhadap rasa bugar serta pencapaian target. Lonjakan awal ini membantu kamu menembus hambatan awal hingga mencapai [*flow state*](/books/state-of-flow/) ketika tindakan terasa mengalir alami.
 
 ---
 

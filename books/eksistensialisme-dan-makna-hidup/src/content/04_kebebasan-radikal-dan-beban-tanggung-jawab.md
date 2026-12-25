@@ -1,6 +1,6 @@
 ## Kebebasan Radikal dan Beban Tanggung Jawab
 
-Kebebasan radikal berarti kamu memikul sendiri tanggung jawab atas setiap pilihan, karena tidak ada buku petunjuk yang menentukan siapa kamu. Jika sebelumnya kita telah memahami bahwa kita lahir tanpa "buku petunjuk" (eksistensi mendahului esensi), sekarang saatnya menghadapi **kebebasan radikal**, konsekuensi yang logis sekaligus menakutkan dari kenyataan tersebut.
+[Kebebasan radikal](/books/eksistensialisme-dan-kehendak-bebas/) berarti kamu memikul sendiri tanggung jawab atas setiap pilihan, karena tidak ada buku petunjuk yang menentukan siapa kamu. Jika sebelumnya kita telah memahami bahwa kita lahir tanpa "buku petunjuk" (eksistensi mendahului esensi), sekarang saatnya menghadapi **kebebasan radikal**, konsekuensi yang logis sekaligus menakutkan dari kenyataan tersebut.
 
 Pernahkah kamu merasa lumpuh saat harus mengambil keputusan besar? Atau merasa bersalah saat menyadari bahwa hidupmu saat ini adalah hasil dari pilihan-pilihanmu sendiri? Itulah rasanya berhadapan dengan kebebasan radikal.
 

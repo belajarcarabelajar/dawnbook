@@ -6,7 +6,7 @@ Kata-kata dalam formulasi hukum, pemberitaan kriminal di media massa, dan argume
 
 ## Apa itu Analisis Wacana Kritis (AWK)?
 
-Secara konseptual, AWK adalah pendekatan interdisipliner yang mempelajari cara kekuasaan sosial, dominasi, dan ketimpangan diproduksi, direproduksi, serta dilawan melalui teks dan ucapan dalam konteks sosial maupun politik.
+Secara konseptual, AWK adalah [pendekatan interdisipliner](/books/pembelajaran-multidisiplin/) yang mempelajari cara kekuasaan sosial, dominasi, dan ketimpangan diproduksi, direproduksi, serta dilawan melalui teks dan ucapan dalam konteks sosial maupun politik.
 
 > **Analogi Kaca Pembesar dan Filter Warna**
 > 

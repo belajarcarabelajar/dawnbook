@@ -84,7 +84,7 @@ Tidak semua kristal es yang bertabrakan akan menyatu. Keberhasilan agregasi sang
 
 ### Keselamatan Penerbangan (Aircraft Icing)
 
-Proses **akresi** adalah faktor pembatas utama dalam penerbangan. Ketika pesawat melewati awan yang mengandung tetesan air superdingin, air tersebut dapat melakukan akresi pada sayap pesawat (mirip proses pembentukan graupel).
+Proses **akresi** adalah faktor pembatas utama dalam penerbangan. Ketika pesawat melewati awan yang mengandung tetesan air superdingin, air tersebut dapat melakukan akresi pada [sayap pesawat](/books/aerodinamika-dan-desain-airfoil/) (mirip proses pembentukan graupel).
 
 - **Dampaknya:** Mengubah profil aerodinamis sayap, menambah berat, dan dapat menyebabkan kehilangan daya angkat (*stall*).
 - **Solusi:** Pilot menggunakan sistem *anti-icing* (pemanas sayap) untuk mencegah air superdingin membeku saat bersentuhan dengan badan pesawat.

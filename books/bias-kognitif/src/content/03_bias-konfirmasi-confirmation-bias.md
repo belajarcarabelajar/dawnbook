@@ -66,7 +66,7 @@ Seorang investor yang sudah terlanjur membeli saham perusahaan X cenderung hanya
 
 ### 2\. Media Sosial dan "Echo Chambers"
 
-Algoritma media sosial dirancang untuk menunjukkan konten yang kamu sukai. Jika kamu sering berinteraksi dengan konten politik tertentu, algoritma akan terus menyuapimu dengan pandangan serupa.
+[Algoritma media sosial](/books/memahami-algoritma-x-untuk-pembaca/) dirancang untuk menunjukkan konten yang kamu sukai. Jika kamu sering berinteraksi dengan konten politik tertentu, algoritma akan terus menyuapimu dengan pandangan serupa.
 
 > **Wawasan Penting:** Media sosial mencerminkan bias kita sekaligus memperkuatnya dengan menciptakan "ruang gema" tempat suara-suara yang berbeda diredam.
 

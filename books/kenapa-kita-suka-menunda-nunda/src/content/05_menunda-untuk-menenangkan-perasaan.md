@@ -48,7 +48,7 @@ Studi ketiga berupa uji acak terkontrol (RCT) dua lengan, dan hasilnya menunjukk
 
 ### Saat stres menumpuk
 
-Sirois (2023), dalam tinjauan konseptual, mengajukan *stress context vulnerability model*. Menurut model ini, konteks yang penuh stres menguras sumber daya koping dan menurunkan toleransi terhadap emosi negatif, sehingga risiko menunda naik. Dalam keadaan lelah, menunda menjadi cara yang hemat tenaga untuk menghindari emosi aversif dari sebuah tugas. Penulisnya menerapkan model ini pada stresor masa pandemi COVID-19.
+Sirois (2023), dalam tinjauan konseptual, mengajukan *stress context vulnerability model*. Menurut model ini, konteks yang penuh stres menguras [sumber daya koping](/books/mekanisme-koping-dan-manajemen-stres/) dan menurunkan toleransi terhadap emosi negatif, sehingga risiko menunda naik. Dalam keadaan lelah, menunda menjadi cara yang hemat tenaga untuk menghindari emosi aversif dari sebuah tugas. Penulisnya menerapkan model ini pada stresor masa pandemi COVID-19.
 
 Implikasinya menyentuh cara kita menilai diri. Kalau menunda sebagian dipengaruhi oleh isi tangki koping yang sedang menipis, label malas tidak menjelaskannya dengan akurat. Sirois mendorong pandangan yang lebih penuh welas asih terhadap orang yang menunda, dan itu layak kamu terapkan pada dirimu sendiri tanpa mengurangi tanggung jawab atas tugasmu.
 

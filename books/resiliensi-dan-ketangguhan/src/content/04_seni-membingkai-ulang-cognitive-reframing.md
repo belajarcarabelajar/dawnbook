@@ -8,7 +8,7 @@ Itulah inti dari **Cognitive Reframing** atau Membingkai Ulang Kognitif. Teknik 
 
 Secara teknis, membingkai ulang adalah teknik psikologis yang membantu kita mengidentifikasi dan mengubah cara kita memandang suatu peristiwa, ide, atau emosi. Dalam konteks resiliensi, fokus utama kita adalah mengubah narasi tentang **kegagalan**.
 
-Filsuf Stoik Epiktetos sudah merumuskan gagasan ini hampir dua ribu tahun lalu dalam *Enchiridion* (bagian 5). Menurutnya, yang mengganggu manusia adalah pandangan yang mereka bentuk tentang sebuah peristiwa. Peristiwa itu sendiri tidak.
+[Filsuf Stoik Epiktetos](/books/filosofi-stoikisme/) sudah merumuskan gagasan ini hampir dua ribu tahun lalu dalam *Enchiridion* (bagian 5). Menurutnya, yang mengganggu manusia adalah pandangan yang mereka bentuk tentang sebuah peristiwa. Peristiwa itu sendiri tidak.
 
 ### Mengubah Kegagalan dari Vonis Menjadi Data
 

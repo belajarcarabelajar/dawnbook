@@ -32,7 +32,7 @@ Hidup di luar gim juga berjalan dari panen ke panen, entah gaji bulanan, honor p
 
 Federal Reserve bertanya kepada orang dewasa di Amerika Serikat bagaimana mereka akan menutup pengeluaran darurat sebesar 400 dolar AS yang muncul tiba-tiba. Dalam laporan SHED yang dirilis tahun 2025 (survei tahun 2024), 63 persen menjawab dengan uang tunai atau yang setara, sama seperti tahun sebelumnya. Itu jawaban atas situasi andaian di negara lain, jadi angkanya tidak bisa dipindahkan begitu saja ke sini. Lebih dari sepertiga responden tidak memilih jawaban itu, dan bagian inilah yang terasa dekat.
 
-Seberapa tebal bantalan yang wajar? Sebuah artikel KPKNL Lahat di situs DJKN Kemenkeu menyarankan orang dengan penghasilan tetap menyiapkan dana darurat paling sedikit tiga bulan pengeluaran, ditambah asuransi dasar, sebelum mulai berinvestasi. Tiga bulan itu baru batas bawahnya.
+Seberapa tebal bantalan yang wajar? Sebuah artikel KPKNL Lahat di situs DJKN Kemenkeu menyarankan orang dengan penghasilan tetap menyiapkan [dana darurat](/books/literasi-keuangan/) paling sedikit tiga bulan pengeluaran, ditambah asuransi dasar, sebelum mulai berinvestasi. Tiga bulan itu baru batas bawahnya.
 
 Cara mengumpulkannya bisa meniru pagi di Mother's Hill, sedikit demi sedikit dan diulang setiap hari. Pemasukan sampingan yang kecil tidak menggantikan gaji, sama seperti Truffle tidak menggantikan ladang. Namun, kalau terus disisihkan, ia bisa menjadi bantalan yang membuatmu tidak panik ketika panen besar belum tiba.
 

@@ -2,7 +2,7 @@
 
 Setelah melewati proses *digital declutter* dan menata ulang perangkat kamu, tantangan sebenarnya adalah **menjaganya agar bertahan lama**.
 
-Banyak orang terjebak dalam siklus "diet digital". Mereka membuang banyak aplikasi dan merasa bebas selama dua minggu. Sayangnya, perlahan-lahan desain algoritma dan tekanan lingkungan sekitar menarik mereka kembali ke kebiasaan lama. Agar gaya hidup ini bertahan, kamu butuh sebuah **sistem** yang bekerja secara otomatis untuk melindungi fokusmu. Kemauan (*willpower*) saja tidak cukup.
+Banyak orang terjebak dalam siklus "diet digital". Mereka membuang banyak aplikasi dan merasa bebas selama dua minggu. Sayangnya, perlahan-lahan desain algoritma dan tekanan lingkungan sekitar menarik mereka [kembali ke kebiasaan lama](/books/kenapa-kebiasaan-susah-diubah/). Agar gaya hidup ini bertahan, kamu butuh sebuah **sistem** yang bekerja secara otomatis untuk melindungi fokusmu. Kemauan (*willpower*) saja tidak cukup.
 
 ## 1\. Mengapa Disiplin Saja Akan Gagal
 

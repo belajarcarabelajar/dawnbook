@@ -109,7 +109,7 @@ Dalam kriminologi, penting untuk membedakan antara **ancaman nyata** dan sekadar
 
 Untuk menerapkan AWK di era digital, peneliti harus memperhatikan tiga elemen kunci:
 
-- **Arsitektur Platform:** Memahami bagaimana desain media sosial (seperti tombol *like* atau algoritma rekomendasi) memengaruhi cara pesan kriminalitas disampaikan.
+- **Arsitektur Platform:** Memahami bagaimana desain media sosial (seperti tombol *like* atau [algoritma rekomendasi](/books/memahami-algoritma-x-untuk-pembaca/)) memengaruhi cara pesan kriminalitas disampaikan.
 - **Aktor Non-Manusia:** Mengakui dan menganalisis peran *bot* serta kecerdasan buatan dalam memproduksi wacana.
 - **Resistensi Digital:** Mencari narasi tandingan dari kelompok-kelompok yang terpinggirkan melalui tagar atau gerakan bawah tanah digital.
 

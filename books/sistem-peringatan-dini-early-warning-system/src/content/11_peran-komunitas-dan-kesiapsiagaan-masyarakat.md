@@ -12,7 +12,7 @@ Kesiapan komunitas dapat dinyatakan secara sederhana melalui hubungan pengetahua
 
 \\[ K_{\text{siap}} = \frac{P_{\text{pengetahuan}} + P_{\text{latihan}} + P_{\text{sumberdaya}}}{3} \\]
 
-Nilai \\( K_{\text{siap}} \\) tinggi hanya bila ketiga komponen berkembang seimbang. Pengetahuan tanpa latihan menimbulkan kepanikan, latihan tanpa sumber daya menimbulkan kelelahan, dan sumber daya tanpa pengetahuan menimbulkan salah respons.
+Nilai \\( K_{\text{siap}} \\) tinggi hanya bila ketiga komponen berkembang seimbang. [Pengetahuan tanpa latihan menimbulkan kepanikan](/books/psikologi-bencana-dan-manajemen-panik/), latihan tanpa sumber daya menimbulkan kelelahan, dan sumber daya tanpa pengetahuan menimbulkan salah respons.
 
 ### Struktur Formal di Tingkat Desa dan Kelurahan
 

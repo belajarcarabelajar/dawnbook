@@ -1,6 +1,6 @@
 ## Pentingnya Komunikasi Nonverbal dalam Integrasi
 
-Pernahkah kamu merasa bingung ketika seseorang mengangguk tetapi sebenarnya ia bermaksud mengatakan "tidak" kepadamu? Atau mungkin kamu merasa tidak nyaman karena seseorang berdiri terlalu dekat dengan kamu saat berbicara? Keduanya adalah contoh **komunikasi nonverbal**.
+Pernahkah kamu merasa bingung ketika seseorang mengangguk tetapi sebenarnya ia bermaksud mengatakan "tidak" kepadamu? Atau mungkin kamu merasa tidak nyaman karena seseorang berdiri terlalu dekat dengan kamu saat berbicara? Keduanya adalah contoh **[komunikasi nonverbal](/books/kecerdasan-interpersonal/)**.
 
 Dalam proses integrasi budaya, kata-kata hanyalah puncak dari gunung es. Di bawah permukaan air, terdapat massa besar berupa bahasa tubuh, kontak mata, dan penggunaan ruang yang menentukan apakah kamu akan "tenggelam" atau "berenang" di lingkungan baru.
 

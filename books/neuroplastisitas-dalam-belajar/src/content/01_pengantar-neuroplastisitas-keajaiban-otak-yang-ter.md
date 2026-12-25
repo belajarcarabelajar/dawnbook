@@ -13,7 +13,7 @@ Secara etimologis, kata **Neuroplastisitas** berasal dari dua kata:
 
 > **Definisi:** Neuroplastisitas adalah kemampuan otak untuk mengorganisasi ulang dirinya sendiri dengan membentuk koneksi saraf baru sepanjang hidup. Proses ini memungkinkan sel-sel saraf (neuron) di otak untuk merespons situasi baru atau perubahan di lingkungan.
 
-Sederhananya, neuroplastisitas adalah alasan mengapa kita bisa belajar keterampilan baru, melupakan kebiasaan lama, dan pulih dari cedera otak. Otak kamu hari ini secara fisik berbeda dengan otak kamu kemarin, karena pengalaman yang kamu lalui telah "memahat" sirkuit saraf yang baru.
+Sederhananya, neuroplastisitas adalah alasan mengapa kita bisa belajar keterampilan baru, melupakan [kebiasaan lama](/books/kenapa-kebiasaan-susah-diubah/), dan pulih dari cedera otak. Otak kamu hari ini secara fisik berbeda dengan otak kamu kemarin, karena pengalaman yang kamu lalui telah "memahat" sirkuit saraf yang baru.
 
 ## 2\. Pergeseran Paradigma dari Statis ke Dinamis
 

@@ -15,7 +15,7 @@ Pembelajaran mikro adalah sebuah desain instruksional yang sengaja diperkecil sk
 Dalam kelas normal, kamu mungkin menghadapi 30 hingga 40 siswa dengan berbagai karakter. Dalam *microteaching*, jumlah ini dipangkas secara drastis.
 
 - **Skala:** Biasanya hanya terdiri dari **5 hingga 10 orang** siswa (sering kali diperankan oleh teman sejawat atau *peer teaching*).
-- **Tujuan:** Mengurangi beban pengelolaan kelas (*classroom management*). Dengan jumlah siswa yang sedikit, kamu bisa mencurahkan perhatian pada cara kamu mengajar karena beban menertibkan kelas ikut mengecil.
+- **Tujuan:** Mengurangi beban [pengelolaan kelas](/books/strategi-manajemen-kelas-proaktif/) (*classroom management*). Dengan jumlah siswa yang sedikit, kamu bisa mencurahkan perhatian pada cara kamu mengajar karena beban menertibkan kelas ikut mengecil.
 
 #### B. Pembatasan Durasi Waktu
 

@@ -6,7 +6,7 @@ Namun, para Stoik menawarkan perspektif lain, dan perspektif itu dikenal sebagai
 
 ## Apa Itu Amor Fati?
 
-Secara etimologis, **Amor Fati** berasal dari bahasa Latin yang berarti **"Cinta pada Takdir"**. Meskipun istilah ini dipopulerkan oleh filsuf Friedrich Nietzsche di kemudian hari, akarnya tertanam kuat dalam praktik Stoikisme kuno.
+Secara etimologis, **Amor Fati** berasal dari bahasa Latin yang berarti **"Cinta pada Takdir"**. Meskipun istilah ini dipopulerkan oleh filsuf [Friedrich Nietzsche](/books/eksistensialisme-dan-makna-hidup/) di kemudian hari, akarnya tertanam kuat dalam praktik Stoikisme kuno.
 
 Amor Fati adalah sikap aktif untuk **mencintai** setiap momen dalam hidup, baik itu kesuksesan maupun kegagalan, sukacita maupun penderitaan, dan menganggapnya sebagai sesuatu yang diperlukan dan bermanfaat. Sikap ini melangkah lebih jauh daripada sekadar "menerima" apa yang terjadi dengan pasrah (resignasi).
 

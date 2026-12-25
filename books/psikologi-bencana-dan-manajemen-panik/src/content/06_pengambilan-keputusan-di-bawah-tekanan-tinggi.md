@@ -16,7 +16,7 @@ Penyempitan atensi ini terjadi secara fisik maupun kognitif. Atensi seseorang me
 
 ### Bias Informasi dalam Krisis
 
-Terdapat tiga bias kognitif yang paling sering melumpuhkan pertimbangan saat menghadapi bencana:
+Terdapat tiga [bias kognitif](/books/bias-kognitif/) yang paling sering melumpuhkan pertimbangan saat menghadapi bencana:
 
 1. **Bias Normalitas (*Normalcy Bias*):** Kecenderungan psikologis untuk meremehkan potensi bahaya atau menafsirkan tanda-tanda ancaman sebagai peristiwa rutin yang tidak berbahaya. Contohnya, menganggap aroma asap pekat sekadar latihan kebakaran biasa.
 2. **Bias Konfirmasi (*Confirmation Bias*):** Kecenderungan selektif untuk hanya menyerap informasi yang selaras dengan harapan pribadi, seperti terus mencari kabar bahwa debit air banjir akan segera surut, kendati fakta lapangan menunjukkan air kian meninggi.

@@ -55,7 +55,7 @@ Tidak semua pesan kimiawi itu sama. Dalam konteks pembelajaran, ada beberapa akt
 
 - **Glutamat:** Neurotransmitter "gas" atau eksitatori yang paling utama. Ia bertanggung jawab atas penguatan koneksi antarsaraf. Rumus kimianya adalah $C\_5H\_9NO\_4$.
 - **GABA:** Neurotransmitter "rem" atau inhibitori. Berfungsi menenangkan otak agar tidak terjadi kelebihan informasi (*overload*).
-- **Dopamin:** Neurotransmitter "hadiah" (*reward*). Saat kamu berhasil memecahkan soal sulit, dopamin dilepaskan, membuat otak menandai aktivitas tersebut sebagai sesuatu yang penting untuk diingat.
+- **[Dopamin](/books/neurobiologi-motivasi-dopamin/):** Neurotransmitter "hadiah" (*reward*). Saat kamu berhasil memecahkan soal sulit, dopamin dilepaskan, membuat otak menandai aktivitas tersebut sebagai sesuatu yang penting untuk diingat.
 
 ## 5\. Mengapa Belajar Itu Melelahkan?
 

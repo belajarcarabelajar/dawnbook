@@ -2,7 +2,7 @@
 
 Bayangkan kamu berada dalam sebuah ruangan yang penuh dengan orang-orang yang sedang berdebat panas. Di tengah kekacauan itu, ada satu orang yang mampu masuk, mendengarkan tanpa memotong, membaca bahasa tubuh setiap individu, dan dalam beberapa menit berhasil meredakan ketegangan serta membuat semua orang setuju pada sebuah solusi. Orang tersebut sedang mempraktikkan kecerdasan interpersonal yang tinggi.
 
-Howard Gardner menempatkan kecerdasan interpersonal sebagai kapasitas untuk memahami dan menjalin hubungan yang efektif dengan orang lain. Ini mencakup kemampuan merasakan perbedaan dalam suasana hati, temperamen, motivasi, hingga niat tersembunyi.
+Howard Gardner menempatkan [kecerdasan interpersonal](/books/kecerdasan-interpersonal/) sebagai kapasitas untuk memahami dan menjalin hubungan yang efektif dengan orang lain. Ini mencakup kemampuan merasakan perbedaan dalam suasana hati, temperamen, motivasi, hingga niat tersembunyi.
 
 ## Radar Sosial di Dalam Dirimu
 

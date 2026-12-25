@@ -8,7 +8,7 @@ Kabar baiknya, cara kerja bawaan bisa dilatih ulang. Bab ini adalah bab pertahan
 
 Ingat dua sistem berpikir dari Bab 3. System 1 itu otomatis dan cepat. System 2 itu lambat, teliti, dan mahal energi. Hoax dirancang, sengaja atau tidak, untuk memuaskan System 1 lewat judul yang bikin kaget, gambar yang bikin emosi, dan klaim yang langsung cocok dengan apa yang sudah kamu percaya.
 
-Berpikir kritis pada dasarnya adalah **memanggil System 2 dengan sengaja**. Kamu berhenti sebentar, lalu bertanya. Empat pertanyaan ini cukup jadi bekal harian:
+[Berpikir kritis](/books/logika-dan-penalaran-kritis/) pada dasarnya adalah **memanggil System 2 dengan sengaja**. Kamu berhenti sebentar, lalu bertanya. Empat pertanyaan ini cukup jadi bekal harian:
 
 - **Siapa sumbernya?** Siapa yang menulis atau memotret ini, dan dari mana asalnya?
 - **Apa buktinya?** Apakah ada data, dokumen, atau saksi, atau cuma "katanya"?

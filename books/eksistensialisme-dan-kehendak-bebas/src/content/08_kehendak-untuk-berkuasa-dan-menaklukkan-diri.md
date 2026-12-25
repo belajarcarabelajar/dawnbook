@@ -48,7 +48,7 @@ flowchart TD
 
 ### 4. *Übermensch* dan Model Pertumbuhan Diri
 
-Puncak dari proyek filosofis Nietzsche adalah figur **Übermensch** (Manusia Unggul / *Overman*). Übermensch adalah idealitas pencapaian eksistensial manusia yang berhasil melampaui nihilisme melalui penegasan hidup total (*Amor Fati*). Istilah ini tidak merujuk pada spesies mutan biologis.
+Puncak dari proyek filosofis Nietzsche adalah figur **Übermensch** (Manusia Unggul / *Overman*). Übermensch adalah idealitas pencapaian eksistensial manusia yang berhasil melampaui nihilisme melalui penegasan hidup total ([*Amor Fati*](/books/filosofi-stoikisme/)). Istilah ini tidak merujuk pada spesies mutan biologis.
 
 Secara konseptual, pertumbuhan potensi eksistensial teraktualisasi dapat dimodelkan sebagai fungsi atas intensitas penaklukan diri:
 

@@ -2,7 +2,7 @@
 
 Bayangkan kamu sedang berada di tengah laut yang sedang dilanda badai. Gelombang tinggi adalah ekspektasi karier, angin kencang adalah tekanan sosial, dan kompasmu tampak berputar tanpa arah. Dalam psikologi, kemampuan untuk tetap mengapung dan akhirnya mengarahkan kapalmu menuju ketenangan disebut dengan **Coping Strategy**.
 
-Quarter-Life Crisis (QLC) adalah masa saat tuntutan hidup melonjak tajam sementara sumber daya internal kita masih berkembang. Tanpa manajemen stres yang tepat, kita berisiko mengalami kelelahan mental (*burnout*) sebelum perjalanan yang sesungguhnya dimulai.
+Quarter-Life Crisis (QLC) adalah masa saat tuntutan hidup melonjak tajam sementara sumber daya internal kita masih berkembang. Tanpa [manajemen stres](/books/mekanisme-koping-dan-manajemen-stres/) yang tepat, kita berisiko mengalami kelelahan mental (*burnout*) sebelum perjalanan yang sesungguhnya dimulai.
 
 ## 1. Memahami "Stress Circuit" Kita
 
@@ -79,7 +79,7 @@ Banyak anak muda terjebak dalam *productivity porn*, yaitu berusaha mengatur wak
 **Penerapan Coping Strategy:**
 
 1. **Cognitive Reframing:** Andi mengubah kalimat "Aku gagal" menjadi "Aku sedang membangun fondasi finansialku sendiri, dan perjalananku berbeda dengan mereka."
-2. **Digital Detox:** Andi menonaktifkan notifikasi media sosial selama 2 jam setelah bangun tidur untuk fokus pada rutinitas paginya.
+2. **[Digital Detox](/books/digital-minimalisme/):** Andi menonaktifkan notifikasi media sosial selama 2 jam setelah bangun tidur untuk fokus pada rutinitas paginya.
 3. **Aksi Terukur:** Alih-alih meratapi nasib, Andi mengalokasikan $X\text{\%}$ dari gajinya untuk dana darurat secara otomatis (mengubah kecemasan menjadi aksi nyata).
 
 ## 6. Jurnal Refleksi

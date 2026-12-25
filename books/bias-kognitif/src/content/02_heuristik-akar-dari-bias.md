@@ -20,7 +20,7 @@ Istilah ini berasal dari bahasa Yunani *heuriskein* yang berarti "menemukan". Da
 Untuk memahami bagaimana heuristik bekerja, kita perlu melihat model **Sistem 1 dan Sistem 2** yang dipopulerkan oleh Daniel Kahneman:
 
 - **Sistem 1 (Cepat & Intuitif):** Beroperasi secara otomatis, sangat cepat, tanpa usaha sadar, dan emosional. Heuristik tinggal di sini.
-- **Sistem 2 (Lambat & Analitis):** Membutuhkan perhatian penuh, usaha mental yang berat, dan logika. Ini adalah mode "berpikir kritis".
+- **Sistem 2 (Lambat & Analitis):** Membutuhkan perhatian penuh, usaha mental yang berat, dan logika. Ini adalah mode "[berpikir kritis](/books/logika-dan-penalaran-kritis/)".
 
 Karena Sistem 2 menuntut banyak usaha mental, otak cenderung mendelegasikan sebanyak mungkin tugas ke Sistem 1.
 
@@ -50,7 +50,7 @@ Jika heuristik adalah "alat", maka bias adalah "cacat produksi" yang muncul akib
 
 1. **Akurasi vs. Kecepatan:** Kita sering kali lebih memprioritaskan "selesai" daripada "tepat".
 2. **Keterbatasan Data:** Heuristik hanya bekerja berdasarkan informasi yang mudah diingat atau yang paling mencolok secara emosional.
-3. **Konteks yang Tidak Relevan:** Menggunakan insting "lawan atau lari" dari zaman purba untuk mengambil keputusan finansial modern di pasar saham.
+3. **Konteks yang Tidak Relevan:** Menggunakan insting "lawan atau lari" dari zaman purba untuk mengambil [keputusan finansial](/books/psikologi-di-balik-keputusan-finansial-kita/) modern di pasar saham.
 
 ## 5\. Heuristik dalam Dunia Teknik & Bisnis
 

@@ -16,7 +16,7 @@ Dalam dosis kecil, ini disebut sebagai **Eustress** (stres positif) yang membant
 
 ### 2. Teknik "Grounding" dan Pernapasan
 
-Untuk mengelola stres secara instan, kita perlu menginterupsi respons fisiologis tubuh. Berikut adalah dua teknik berbasis sains yang bisa kamu gunakan di mana saja:
+Untuk [mengelola stres](/books/mekanisme-koping-dan-manajemen-stres/) secara instan, kita perlu menginterupsi respons fisiologis tubuh. Berikut adalah dua teknik berbasis sains yang bisa kamu gunakan di mana saja:
 
 #### A. Teknik Pernapasan Kotak (Box Breathing)
 

@@ -22,7 +22,7 @@ Rumus sederhana yang sering diperdebatkan dalam psikometri adalah $I = g + s$, d
 
 ### C. Overlap dengan Kepribadian
 
-Beberapa ahli berpendapat bahwa kecerdasan interpersonal dan intrapersonal lebih tepat dikategorikan sebagai ciri kepribadian, seperti *extraversion* atau *agreeableness* dalam model Big Five, dibandingkan kemampuan kognitif murni. Tantangan utama terhadap MI adalah mempertanyakan apakah label "kecerdasan" secara saintifik tepat untuk menggambarkan kemampuan-kemampuan tersebut, meski kemampuan itu sendiri memang ada.
+Beberapa ahli berpendapat bahwa kecerdasan interpersonal dan intrapersonal lebih tepat dikategorikan sebagai ciri kepribadian, seperti *extraversion* atau *agreeableness* dalam model [Big Five](/books/teori-teori-kepribadian/), dibandingkan kemampuan kognitif murni. Tantangan utama terhadap MI adalah mempertanyakan apakah label "kecerdasan" secara saintifik tepat untuk menggambarkan kemampuan-kemampuan tersebut, meski kemampuan itu sendiri memang ada.
 
 ## 2\. Tantangan dalam Pengukuran dan Penilaian
 

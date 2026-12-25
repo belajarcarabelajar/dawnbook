@@ -2,7 +2,7 @@
 
 Pernahkah terbayangkan apa yang terjadi jika salah satu "sensor keseimbangan" di telinga dalam tiba-tiba berhenti mengirimkan sinyal? Dunia akan terasa berputar (vertigo), mual melanda, dan berdiri tegak terasa mustahil. Namun, dalam beberapa minggu, sebagian besar orang dapat kembali berjalan normal.
 
-Organ yang rusak itu tidak sembuh dengan sendirinya. Kemampuan pulih ini datang dari otak kita yang melakukan **reprogramming**. Inilah yang kita sebut sebagai **Kompensasi Vestibular**, sebuah wujud dari **Neuroplastisitas**.
+Organ yang rusak itu tidak sembuh dengan sendirinya. Kemampuan pulih ini datang dari otak kita yang melakukan **reprogramming**. Inilah yang kita sebut sebagai **Kompensasi Vestibular**, sebuah wujud dari **[Neuroplastisitas](/books/neuroplastisitas-dalam-belajar/)**.
 
 ### 1. Apa Itu Kompensasi Vestibular?
 

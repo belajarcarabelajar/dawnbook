@@ -32,7 +32,7 @@ Ini adalah kondisi ekstrem ketika perubahan harga **sama sekali tidak berpengaru
 Kondisi ekstrem lainnya ketika pada tingkat harga tertentu, konsumen bersedia membeli **berapa pun** jumlah barang. Namun, jika harga naik sedikit saja (hanya satu rupiah), permintaan akan langsung jatuh ke angka nol.
 - **Karakteristik:** Penjual dapat menjual semua barangnya pada harga pasar, tetapi tidak ada yang mau membeli jika harga dinaikkan di atas harga tersebut.
 - **Representasi Grafis:** Kurva berbentuk **garis horizontal mendatar**.
-- **Contoh:** Barang dalam pasar persaingan sempurna, seperti hasil pertanian (gandum atau beras) di pasar induk yang standar mutunya sama persis. Jika satu petani menaikkan harga sendiri, pembeli akan langsung beralih ke ribuan petani lainnya yang harganya normal.
+- **Contoh:** Barang dalam [pasar persaingan sempurna](/books/struktur-pasar-dan-persaingan/), seperti hasil pertanian (gandum atau beras) di pasar induk yang standar mutunya sama persis. Jika satu petani menaikkan harga sendiri, pembeli akan langsung beralih ke ribuan petani lainnya yang harganya normal.
 ### Lima Derajat Elastisitas Permintaan
 | Jenis Elastisitas | Nilai Koefisien ($\lvert \text{E}_d \rvert$) | Deskripsi | Bentuk Kurva |
 | :--- | :--- | :--- | :--- |

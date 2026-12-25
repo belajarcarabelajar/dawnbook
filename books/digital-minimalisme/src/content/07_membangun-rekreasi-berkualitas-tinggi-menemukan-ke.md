@@ -20,7 +20,7 @@ Semakin tinggi keterampilan ($\text{Skill}$) dan usaha ($\text{Effort}$) yang di
 
 Mengejar hobi yang menghasilkan karya fisik adalah salah satu cara terbaik mempraktikkan rekreasi berkualitas. Saat ini kita terlalu sering berkutat dengan bit dan piksel, sehingga kembali ke dunia analog bisa menjadi semacam jangkar bagi pikiran. 
 
-Aktivitas analog memberikan umpan balik secara instan. Saat kamu memperbaiki sepeda atau merawat tanaman, hasil tindakanmu langsung terlihat. Keterlibatan fisik ini juga mempermudah munculnya kondisi *flow*, ketika kamu begitu larut dalam pekerjaan sampai lupa waktu. Belajar membuat atau memperbaiki sesuatu secara mandiri memunculkan rasa berdaya yang sulit didapat hanya dari mengonsumsi konten.
+Aktivitas analog memberikan umpan balik secara instan. Saat kamu memperbaiki sepeda atau merawat tanaman, hasil tindakanmu langsung terlihat. Keterlibatan fisik ini juga mempermudah munculnya [kondisi *flow*](/books/state-of-flow/), ketika kamu begitu larut dalam pekerjaan sampai lupa waktu. Belajar membuat atau memperbaiki sesuatu secara mandiri memunculkan rasa berdaya yang sulit didapat hanya dari mengonsumsi konten.
 
 Kamu bisa mulai mengeksplorasi kegiatan seperti pertukangan kayu, merestorasi barang lama, atau bahkan fotografi film. Tidak perlu sesuatu yang rumit; menjahit pakaian yang robek atau melukis di akhir pekan juga bisa menjadi awal yang baik.
 

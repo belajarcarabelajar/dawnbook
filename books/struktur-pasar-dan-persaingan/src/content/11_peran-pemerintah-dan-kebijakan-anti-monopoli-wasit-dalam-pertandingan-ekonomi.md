@@ -6,7 +6,7 @@ Dalam dunia ekonomi, pemerintah berperan sebagai "wasit" yang memastikan bahwa "
 
 ### 1. Mengapa Pemerintah Harus Campur Tangan?
 
-Secara teoretis, pasar sering kali gagal mencapai alokasi sumber daya yang optimal. Fenomena ini disebut dengan **Kegagalan Pasar (Market Failure)**. Dalam konteks struktur pasar, intervensi pemerintah diperlukan karena:
+Secara teoretis, pasar sering kali gagal mencapai alokasi sumber daya yang optimal. Fenomena ini disebut dengan **[Kegagalan Pasar](/books/ekonomi-laissez-faire/) (Market Failure)**. Dalam konteks struktur pasar, intervensi pemerintah diperlukan karena:
 
 - **Mencegah Eksploitasi Konsumen:** Tanpa persaingan, perusahaan monopoli dapat menetapkan harga di atas biaya marginal $P > \text{MC}$ karena konsumen tidak memiliki pilihan lain.
 - **Mendorong Inovasi:** Persaingan memaksa perusahaan untuk terus berinovasi. Jika sebuah perusahaan merasa aman tanpa pesaing, mereka cenderung malas untuk meningkatkan kualitas produk.

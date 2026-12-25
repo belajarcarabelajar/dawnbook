@@ -2,7 +2,7 @@
 
 Mengapa pemerintah perlu terlibat dalam urusan pendidikan dan pelatihan? Jika individu menikmati manfaat berupa kenaikan gaji dan peningkatan karier, bukankah wajar jika mereka sendiri yang menanggung biaya pengembangannya?
 
-Dalam pasar hipotetis yang sempurna, argumen tersebut mungkin berlaku. Namun, pada realitas perekonomian, pasar bebas kerap gagal mengalokasikan sumber daya secara efisien untuk pembentukan **Human Capital**. Di sinilah **Public Policy** berperan menghubungkan kebutuhan industri, potensi individu, dan peningkatan kesejahteraan masyarakat secara luas.
+Dalam pasar hipotetis yang sempurna, argumen tersebut mungkin berlaku. Namun, pada realitas perekonomian, [pasar bebas](/books/ekonomi-laissez-faire/) kerap gagal mengalokasikan sumber daya secara efisien untuk pembentukan **Human Capital**. Di sinilah **Public Policy** berperan menghubungkan kebutuhan industri, potensi individu, dan peningkatan kesejahteraan masyarakat secara luas.
 
 ---
 

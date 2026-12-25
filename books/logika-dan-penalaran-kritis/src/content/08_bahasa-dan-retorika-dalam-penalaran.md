@@ -19,7 +19,7 @@ Salah satu teknik paling umum dalam retorika adalah mengubah label suatu peristi
 
 ### A. Eufemisme (Penghalusan)
 
-Eufemisme adalah penggunaan kata-kata yang lebih halus atau kurang ofensif untuk menggantikan kata yang dianggap kasar, menakutkan, atau tidak menyenangkan.
+[Eufemisme](/books/pejorasi-dan-ameliorasi/) adalah penggunaan kata-kata yang lebih halus atau kurang ofensif untuk menggantikan kata yang dianggap kasar, menakutkan, atau tidak menyenangkan.
 
 - **Tujuan:** Mengurangi resistensi emosional atau menyembunyikan fakta yang pahit.
 - **Contoh:**

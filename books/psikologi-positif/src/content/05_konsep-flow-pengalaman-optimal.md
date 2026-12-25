@@ -2,7 +2,7 @@
 
 Pernahkah kamu tenggelam dalam suatu aktivitas, lalu tiba-tiba menyadari bahwa beberapa jam telah berlalu tanpa terasa? Aktivitas itu bisa berupa menulis, bermain musik, atau menyusun kode program. Rasa lapar tidak lagi dihiraukan, suara bising di sekitar seakan memudar, dan jemarimu bergerak sendiri menyelesaikan tugas dengan tepat.
 
-Dalam psikologi positif, pengalaman optimal ini dikenal dengan istilah **Flow** (Aliran).
+Dalam psikologi positif, pengalaman optimal ini dikenal dengan istilah **[Flow](/books/state-of-flow/)** (Aliran).
 
 Konsep ini dipelopori oleh **Mihaly Csikszentmihalyi** (diucapkan: *me-high chick-sent-me-high*). Ia mendefinisikannya sebagai kondisi ketika seseorang begitu menyatu dengan aktivitasnya hingga segala hal di luar itu tampak tidak relevan. Pengalaman tersebut mendatangkan kepuasan yang besar, sehingga pelakunya rela mencurahkan banyak energi hanya demi bisa terus melakukannya.
 

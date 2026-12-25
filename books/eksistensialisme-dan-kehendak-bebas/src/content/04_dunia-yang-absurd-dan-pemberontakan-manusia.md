@@ -1,6 +1,6 @@
 ## Dunia yang Absurd dan Pemberontakan Manusia
 
-Konsep absurdisme Albert Camus menelaah ketegangan eksistensial saat hasrat manusia akan makna berbenturan dengan kesunyian alam semesta yang irasional. Jika Jean-Paul Sartre menekankan bahwa kebebasan merupakan kondisi ontologis niscaya, Camus mengajak kita menelaah realitas yang lebih mendasar, yakni disonansi antara kerinduan rasional manusia akan kejelasan dan realitas kosmik yang sepenuhnya membisu.
+Konsep [absurdisme Albert Camus](/books/eksistensialisme-dan-makna-hidup/) menelaah ketegangan eksistensial saat hasrat manusia akan makna berbenturan dengan kesunyian alam semesta yang irasional. Jika Jean-Paul Sartre menekankan bahwa kebebasan merupakan kondisi ontologis niscaya, Camus mengajak kita menelaah realitas yang lebih mendasar, yakni disonansi antara kerinduan rasional manusia akan kejelasan dan realitas kosmik yang sepenuhnya membisu.
 
 ### 1. Apa yang Dimaksud Absurd
 

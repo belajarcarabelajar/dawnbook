@@ -63,7 +63,7 @@ Banyak orang merasa bersalah saat menolak permintaan orang lain atau berkata tid
 
 ## 4. Regulasi Emosi
 
-Karena gaya kelekatan juga melibatkan aspek neurobiologis, pemulihannya perlu melibatkan tubuh secara langsung. Ketika kamu merasa terpicu (*triggered*), sistem sarafmu otomatis masuk ke mode *fight-or-flight* (lawan atau lari).
+Karena gaya kelekatan juga melibatkan aspek neurobiologis, pemulihannya perlu melibatkan tubuh secara langsung. Ketika kamu merasa terpicu (*triggered*), sistem sarafmu otomatis masuk ke mode [*fight-or-flight*](/books/mekanisme-koping-dan-manajemen-stres/) (lawan atau lari).
 
 ### Teknik "Grounding" 5-4-3-2-1
 

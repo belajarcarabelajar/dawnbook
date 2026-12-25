@@ -95,7 +95,7 @@ Mari kita lihat bagaimana transisi ini membantu sebuah bisnis kecil bernama *Ked
 Memahami era periklanan digital penting bagi praktisi pemasaran, dan sama pentingnya bagi kita sebagai pengguna internet.
 
 - **Bagi Bisnis:** Ini adalah alat untuk efisiensi dan pertumbuhan.
-- **Bagi Konsumen:** Ini adalah alasan mengapa layanan seperti Google, YouTube, dan Facebook bisa kita gunakan secara gratis (kita "membayar" dengan perhatian kita terhadap iklan).
+- **Bagi Konsumen:** Ini adalah alasan mengapa layanan seperti Google, YouTube, dan Facebook bisa kita gunakan secara gratis (kita ["membayar" dengan perhatian kita](/books/digital-minimalisme/) terhadap iklan).
 
 > **Poin Utama:** Periklanan digital telah mengubah pemasaran dari seni menebak menjadi sains yang berbasis data. Transisi dari media tradisional ke digital membawa efisiensi, personalisasi, dan transparansi.
 

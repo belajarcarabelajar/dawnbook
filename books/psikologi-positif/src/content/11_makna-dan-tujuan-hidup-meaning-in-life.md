@@ -54,7 +54,7 @@ Transendensi diri merupakan kondisi saat perhatian kita teralihkan dari ego prib
 
 #### Menemukan Ikigai
 
-Salah satu metode visual yang membantu untuk memetakan tujuan hidup adalah diagram yang memakai nama konsep Jepang **Ikigai** (alasan untuk bangun di pagi hari). Cobalah renungkan dan jawab empat pertanyaan dasar berikut:
+Salah satu metode visual yang membantu untuk memetakan tujuan hidup adalah diagram yang memakai nama konsep Jepang **[Ikigai](/books/menemukan-tujuan-hidup-ikigai/)** (alasan untuk bangun di pagi hari). Cobalah renungkan dan jawab empat pertanyaan dasar berikut:
 
 1. Apa hal yang benar-benar kamu **cintai**?
 2. Bidang apa saja yang paling kamu **kuasai**?

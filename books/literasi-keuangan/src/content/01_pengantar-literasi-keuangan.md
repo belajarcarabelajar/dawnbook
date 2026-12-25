@@ -8,7 +8,7 @@ Kemampuan kamu dalam mengatur keuangan akan memengaruhi kualitas hidupmu di masa
 
 Secara sederhana, **literasi keuangan** (*financial literacy*) adalah kemampuan individu untuk memahami sekaligus menerapkan berbagai keterampilan finansial. Ini meliputi manajemen keuangan pribadi, cara penganggaran, hingga investasi.
 
-Kamu perlu tahu konsep dasar seperti menabung, berutang, bunga, serta mengelola pengeluaran. Dari situ, kamu bisa mengambil keputusan finansial yang tepat berdasarkan informasi yang jelas.
+Kamu perlu tahu konsep dasar seperti menabung, berutang, bunga, serta mengelola pengeluaran. Dari situ, kamu bisa mengambil [keputusan finansial](/books/psikologi-di-balik-keputusan-finansial-kita/) yang tepat berdasarkan informasi yang jelas.
 
 > Literasi keuangan baru terasa manfaatnya ketika keterampilan tersebut kamu praktikkan setiap hari.
 

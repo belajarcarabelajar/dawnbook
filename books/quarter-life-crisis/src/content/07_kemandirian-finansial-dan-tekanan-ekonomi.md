@@ -80,11 +80,11 @@ Jika kamu merasa 50% tidak cukup untuk kebutuhan, mampukah kamu menekan bagian '
 
 ### B. Membangun Dana Darurat (Emergency Fund)
 
-Target awalnya adalah **ketenangan pikiran**. Memiliki dana darurat setara 3 bulan biaya hidup dapat menurunkan tingkat stres secara nyata saat menghadapi ketidakpastian ekonomi global.
+Target awalnya adalah **ketenangan pikiran**. Memiliki [dana darurat](/books/literasi-keuangan/) setara 3 bulan biaya hidup dapat menurunkan tingkat stres secara nyata saat menghadapi ketidakpastian ekonomi global.
 
 ### C. Literasi Investasi
 
-Mulailah belajar tentang instrumen yang melawan inflasi, seperti reksa dana atau emas. Ingat, investasi terbaik saat kamu berusia 20-an adalah **investasi pada keahlian diri sendiri** (human capital) untuk meningkatkan daya tawar di pasar kerja.
+Mulailah belajar tentang instrumen yang melawan inflasi, seperti reksa dana atau emas. Ingat, investasi terbaik saat kamu berusia 20-an adalah **investasi pada keahlian diri sendiri** ([human capital](/books/human-capital-theory/)) untuk meningkatkan daya tawar di pasar kerja.
 
 ## Menghadapi Kenaikan Biaya Hidup
 

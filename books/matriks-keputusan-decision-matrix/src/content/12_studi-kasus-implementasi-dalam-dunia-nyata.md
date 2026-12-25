@@ -110,7 +110,7 @@ Berdasarkan hasil penilaian, Citra memperoleh skor tertinggi. Pada posisi kepemi
 
 ### 3. Memilih Apartemen untuk Investasi
 
-Kamu memiliki dana simpanan dan berencana membeli apartemen pertama untuk disewakan kembali. Langkah ini merupakan keputusan finansial besar yang rentan dipengaruhi emosi. Di sinilah matriks keputusan membantu menjaga penilaian tetap objektif dan logis.
+Kamu memiliki dana simpanan dan berencana membeli apartemen pertama untuk disewakan kembali. Langkah ini merupakan [keputusan finansial](/books/psikologi-di-balik-keputusan-finansial-kita/) besar yang rentan dipengaruhi emosi. Di sinilah matriks keputusan membantu menjaga penilaian tetap objektif dan logis.
 
 **Kriteria:**
 

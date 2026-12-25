@@ -14,7 +14,7 @@ Untuk mengasah pemikiran kritis, ada beberapa langkah praktis yang bisa kamu ter
 - Cari tahu asumsi di balik sebuah teori, lalu uji apakah asumsi tersebut tetap berlaku jika dilihat dari kacamata disiplin ilmu lain.
 - Biasakan memisahkan antara opini pribadi dan fakta keras, serta periksa kualitas bukti yang mendukung sebuah klaim.
 - Secara aktif cari dan pelajari sudut pandang dari bidang atau orang lain, terutama yang berseberangan dengan pemikiranmu sendiri.
-- **Latih metakognisi (*metacognition*):** Luangkan waktu untuk merenungkan kembali proses berpikirmu. Bagaimana kamu bisa sampai pada kesimpulan tersebut? Adakah bias pribadi yang memengaruhi keputusanmu?
+- **Latih [metakognisi](/books/metakognisi/) (*metacognition*):** Luangkan waktu untuk merenungkan kembali proses berpikirmu. Bagaimana kamu bisa sampai pada kesimpulan tersebut? Adakah bias pribadi yang memengaruhi keputusanmu?
 
 > **Penting:** Pemikiran kritis melatih diri agar lebih jeli dan berhati-hati dalam menilai kebenaran serta kegunaan suatu informasi, tanpa harus menjadi skeptis terhadap segala informasi.
 

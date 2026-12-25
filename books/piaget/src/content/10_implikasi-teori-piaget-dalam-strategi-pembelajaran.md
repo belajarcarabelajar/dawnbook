@@ -20,7 +20,7 @@ Untuk anak tahap Praoperasional (seperti TK atau awal SD), instruksi perlu dibua
 
 Ketika mereka masuk ke tahap Operasional Konkret, mereka sudah bisa mengklasifikasi objek. Berikan eksperimen sains sederhana tempat mereka bisa langsung memanipulasi variabel. Kaitkan juga materi dengan kejadian sehari-hari yang dekat dengan dunia mereka.
 
-Barulah pada tahap Operasional Formal (sekitar usia 11 atau 12 tahun ke atas), siswa siap diberi pertanyaan hipotesis. *"Apa yang akan terjadi jika...?"* menjadi alat utama guru. Di fase ini, mereka sudah mampu mendiskusikan konsep abstrak seperti etika, politik, atau teori sains tingkat lanjut menggunakan penalaran deduktif.
+Barulah pada tahap Operasional Formal (sekitar usia 11 atau 12 tahun ke atas), siswa siap diberi pertanyaan hipotesis. *"Apa yang akan terjadi jika...?"* menjadi alat utama guru. Di fase ini, mereka sudah mampu mendiskusikan konsep abstrak seperti etika, politik, atau teori sains tingkat lanjut menggunakan [penalaran deduktif](/books/logika-dan-penalaran-kritis/).
 
 ### Memicu Konflik Kognitif
 
@@ -51,7 +51,7 @@ Selain itu, guru bertugas mengobservasi tingkat pemahaman siswa secara intens. T
 
 ### Penerapan pada Konsep Siklus Air
 
-Mari kita lihat perbedaan strategi mengajar untuk satu topik yang sama, yaitu siklus air.
+Mari kita lihat perbedaan strategi mengajar untuk satu topik yang sama, yaitu [siklus air](/books/siklus-hidrologi-mikrofisika-awan/).
 
 - **Praoperasional:** Anak-anak mewarnai gambar awan. Bisa juga dengan membiarkan mereka mengamati genangan air yang pelan-pelan mengering di bawah terik matahari.
 - **Operasional Konkret:** Praktik langsung membuat miniatur siklus air. Siswa memasukkan air ke dalam botol tertutup, menjemurnya, lalu mengamati titik-titik air hasil kondensasi uap air yang menempel di dinding botol.

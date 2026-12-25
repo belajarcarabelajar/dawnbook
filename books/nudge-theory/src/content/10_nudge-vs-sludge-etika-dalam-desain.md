@@ -82,7 +82,7 @@ Di beberapa negara, formulir *financial aid* mahasiswa sangat rumit sehingga ban
 
 ### Sludge vs Nudge dalam Privasi Data
 
-Penerapan *sludge* biasanya terlihat saat tombol "Terima Semua Cookies" dibuat sangat mencolok, sementara opsi menolak disembunyikan di balik berlapis-lapis menu. Sebaliknya, *nudge* yang etis akan menyajikan pilihan "Terima Semua" dan "Atur Preferensi Saya" dengan bobot visual yang seimbang sejak awal.
+Penerapan *sludge* biasanya terlihat saat tombol ["Terima Semua Cookies"](/books/iklan-digital-dan-penargetan-algoritma/) dibuat sangat mencolok, sementara opsi menolak disembunyikan di balik berlapis-lapis menu. Sebaliknya, *nudge* yang etis akan menyajikan pilihan "Terima Semua" dan "Atur Preferensi Saya" dengan bobot visual yang seimbang sejak awal.
 
 ## Inti Perbedaan Nudge dan Sludge
 

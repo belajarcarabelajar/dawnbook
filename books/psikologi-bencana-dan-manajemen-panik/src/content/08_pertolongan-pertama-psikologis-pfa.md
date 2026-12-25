@@ -42,7 +42,7 @@ Organisasi Kesehatan Dunia (*World Health Organization* / WHO) merumuskan tiga p
 
 2. **Dengar (*Listen*):**
    - **Pendekatan Hangat:** Dekati individu secara santun dan tanyakan kebutuhan mendesak yang dirasakan.
-   - **Mendengar Aktif:** Berikan ruang bagi penyintas untuk mengekspresikan perasaannya tanpa memotong pembicaraan atau memaksanya bercerita.
+   - **[Mendengar Aktif](/books/kecerdasan-interpersonal/):** Berikan ruang bagi penyintas untuk mengekspresikan perasaannya tanpa memotong pembicaraan atau memaksanya bercerita.
    - **Stabilisasi Emosi:** Dampingi individu agar pernapasan dan detak jantungnya kembali tenang melalui kehadiran yang menenangkan.
 
 3. **Hubungkan (*Link*):**

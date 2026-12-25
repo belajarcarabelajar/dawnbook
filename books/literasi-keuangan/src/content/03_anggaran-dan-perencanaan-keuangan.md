@@ -2,7 +2,7 @@
 
 Anggaran bulanan membantu kamu tahu ke mana uang pergi dan berapa yang bisa disisihkan untuk tabungan, investasi, dan pelunasan utang. Di sini, kamu akan belajar tentang anggaran dan perencanaan keuangan untuk mengelola uang secara efektif.
 
-Bagian ini adalah panduan langkah demi langkah untuk membangun kebiasaan finansial yang sehat. Lewat panduan ini, kamu bisa menyusun rencana yang jelas menuju tujuan keuanganmu.
+Bagian ini adalah panduan langkah demi langkah untuk [membangun kebiasaan](/books/kenapa-kebiasaan-susah-diubah/) finansial yang sehat. Lewat panduan ini, kamu bisa menyusun rencana yang jelas menuju tujuan keuanganmu.
 
 ## Apa Itu Anggaran dan Mengapa Ini Penting?
 

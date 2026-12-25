@@ -8,7 +8,7 @@ Sering kali, orang salah mengira bahwa "berpikir kritis" berarti "suka mengkriti
 
 Berpikir kritis adalah proses intelektual yang aktif dan disiplin untuk mengonseptualisasikan, menerapkan, menganalisis, menyintesis, serta mengevaluasi informasi. Informasi ini bisa diperoleh dari pengamatan, pengalaman, refleksi, penalaran, atau komunikasi, yang kemudian menjadi panduan untuk menentukan keyakinan dan tindakan.
 
-> **Esensi:** Berpikir kritis adalah kegiatan "berpikir tentang cara kita berpikir" (*metakognisi*). Tujuannya adalah memperbaiki kualitas pemikiran agar lebih jernih, akurat, dan berlandaskan bukti.
+> **Esensi:** Berpikir kritis adalah kegiatan "berpikir tentang cara kita berpikir" (*[metakognisi](/books/metakognisi/)*). Tujuannya adalah memperbaiki kualitas pemikiran agar lebih jernih, akurat, dan berlandaskan bukti.
 
 ### Ayakan Penambang Emas
 
@@ -21,7 +21,7 @@ Bayangkan pikiran kamu adalah seorang penambang emas. Setiap hari, arus informas
 
 Dahulu, tantangan utama kita adalah mencari **akses** informasi. Sekarang, tantangannya justru **kelebihan** informasi (*information overload*). Berikut beberapa alasan mengapa kemampuan ini penting bagi kita sekarang:
 
-1. **Menyaring Berita Palsu:** Di era pasca-kebenaran (*post-truth*), emosi sering kali mengalahkan fakta. Berpikir kritis membantu kita mengenali manipulasi emosional dalam hoaks.
+1. **Menyaring Berita Palsu:** Di era pasca-kebenaran (*post-truth*), emosi sering kali mengalahkan fakta. Berpikir kritis membantu kita mengenali [manipulasi emosional dalam hoaks](/books/kenapa-kita-gampang-percaya-hoax/).
 2. **Kemandirian Berpikir:** Tanpa berpikir kritis, kita hanya menjadi pemantul opini orang lain. Kemampuan ini melatih kita untuk membentuk sudut pandang yang mandiri.
 3. **Keputusan yang Lebih Bijak:** Baik dalam memilih karier, investasi, atau keputusan harian lainnya, berpikir kritis meminimalkan keputusan impulsif yang memicu penyesalan.
 4. **Kebutuhan Dunia Modern:** Mesin dan algoritma bisa melakukan tugas rutin, tetapi kemampuan menganalisis masalah rumit serta merumuskan solusi kreatif tetap menjadi keunggulan manusia.
