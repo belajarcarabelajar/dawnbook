@@ -1,0 +1,1457 @@
+{
+  "book": "sejarah-evolusi-drama-korea",
+  "chapters": {
+    "content/01_akar-awal-era-drama-radio-dan-kelahiran-televisi.html": [
+      {
+        "question": "Drama radio Kkot-jang-su lahir pada 1927. Selain menghibur, apa peran drama radio bagi masyarakat Korea pada masa itu?",
+        "options": [
+          "Membantu pendengar menguasai bahasa Jepang lewat cerita yang ringan",
+          "Membantu pejuang menyebarkan rencana perlawanan secara tersembunyi",
+          "Menjaga bahasa dan jati diri Korea tetap hidup di bawah penjajahan",
+          "Membantu warga desa mengikuti kabar perang yang disensor penjajah"
+        ],
+        "answer_index": 2,
+        "explanation": "Siaran saat itu dilakukan dalam bahasa Jepang dan Korea. Drama radio menjadi hiburan langka sekaligus cara melestarikan budaya dan bahasa Korea dari represi penjajah. Perannya ada di ranah budaya, jadi menyebarkan rencana perlawanan tidak termasuk.",
+        "evidence_quote": "drama radio berfungsi sebagai sarana hiburan langka sekaligus cara untuk melestarikan identitas budaya dan bahasa Korea dari represi penjajah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah naskah drama radio lama memuat adegan tokoh yang marah lalu berjalan menjauh. Cara penyampaian mana yang paling sesuai dengan gagasan theater of the mind?",
+        "options": [
+          "Suara aktor meninggi lalu mengecil, disusul bunyi langkah buatan kru",
+          "Narator menerangkan bahwa tokoh itu marah, lalu menyebut arah perginya",
+          "Aktor memasang raut marah, lalu melangkah pelan meninggalkan panggung",
+          "Aktor lain menyebut wajah tokoh itu memerah, lalu berpamitan kepadanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam theater of the mind, emosi, jarak, dan tindakan disampaikan lewat intonasi dan efek suara manual, lalu pendengar membayangkan gambarnya. Raut wajah tidak terlihat di radio, sedangkan keterangan narator hanya menyebut kemarahan itu tanpa memperdengarkannya.",
+        "evidence_quote": "aktor harus menyampaikan emosi, jarak, dan tindakan hanya melalui intonasi suara dan efek suara manual",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah Perang Korea berakhir, radio menjadi media massa yang dominan dan melodrama digemari. Apa yang dicari pendengar dalam cerita-cerita itu?",
+        "options": [
+          "Teladan moral yang dianjurkan pemerintah baru",
+          "Kisah kepahlawanan prajurit dari medan perang",
+          "Jeda dari beratnya membangun kembali negeri mereka",
+          "Gambaran hidup mewah yang ingin mereka tiru"
+        ],
+        "answer_index": 2,
+        "explanation": "Masyarakat yang sedang berjuang membangun kembali negaranya mencari pelarian dalam melodrama. Yang mereka ikuti adalah kisah cinta rumit penuh air mata seperti Cheongsilhongsil, yang mengikat pendengar secara emosional.",
+        "evidence_quote": "Masyarakat yang sedang berjuang membangun kembali negara mereka mencari pelarian dalam cerita-cerita melodrama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andai alat perekam video sudah tersedia ketika The Gate of Heaven dibuat, kesulitan mana yang paling langsung teratasi?",
+        "options": [
+          "Properti panggung yang mahal untuk dibuat",
+          "Salah ucap aktor yang telanjur sampai ke penonton",
+          "Siaran televisi yang belum menjangkau luar kota",
+          "Dialog yang terlalu puitis bagi penonton televisi"
+        ],
+        "answer_index": 1,
+        "explanation": "Tanpa alat perekam, seluruh drama harus disiarkan langsung, sehingga dialog yang salah tidak bisa diedit. Jangkauan siaran, biaya properti, dan gaya dialog tidak berubah hanya karena adegan bisa direkam.",
+        "evidence_quote": "Jika aktor lupa dialog atau salah mengucapkan kalimat, kesalahan itu langsung tersiar ke para penonton tanpa ada kesempatan untuk diedit.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada pertengahan 1950-an, warga Seoul sering menonton televisi di tempat umum atau di rumah tetangga. Apa yang membentuk kebiasaan ini?",
+        "options": [
+          "Pemerintah menyediakan televisi umum untuk menyatukan warga kota",
+          "Acara televisi baru tayang sesekali, seperti pertunjukan panggung",
+          "Sinyal televisi hanya tertangkap dengan baik di beberapa titik kota",
+          "Harga televisi jauh di luar jangkauan kebanyakan keluarga"
+        ],
+        "answer_index": 3,
+        "explanation": "Harga satu televisi bisa setara dengan rumah kecil dan jumlahnya di Seoul diperkirakan hanya sekitar 300 unit. Karena sedikit yang punya, orang menumpang menonton, dan dari situ tumbuh tradisi menonton bersama.",
+        "evidence_quote": "Keterbatasan kepemilikan ini melahirkan tradisi komunal menonton bersama",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pengisi suara radio pindah menjadi aktor drama televisi generasi pertama. Bekal apa yang sudah ia bawa, dan apa yang masih harus ia pelajari?",
+        "options": [
+          "Ia membawa kekuatan vokal dan harus belajar cerita bersambung",
+          "Ia membawa bahasa tubuh dan harus belajar cerita bersambung",
+          "Ia membawa kekuatan vokal dan harus belajar bahasa tubuh",
+          "Ia membawa bahasa tubuh dan harus belajar mengolah vokal"
+        ],
+        "answer_index": 2,
+        "explanation": "Aktor radio terbiasa mengandalkan vokal, sedangkan televisi memperlihatkan tubuh dan wajahnya. Cerita bersambung sudah berkembang matang di radio, jadi format itu tidak asing baginya.",
+        "evidence_quote": "Mereka yang terbiasa mengandalkan vokal harus belajar cara mengekspresikan karakter menggunakan bahasa tubuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Televisi sudah bisa menampilkan gambar, tetapi naskah drama televisi pertama tetap penuh dialog kuat dan puitis. Apa sebabnya?",
+        "options": [
+          "Stasiun masa itu menyiarkan ulang naskah radio yang sudah terkenal",
+          "Aktor masa itu perlu dialog panjang agar mudah menghafal naskah",
+          "Penonton masa itu belum mampu membaca ekspresi wajah aktor",
+          "Kamera masa itu belum bisa bercerita banyak lewat gambar"
+        ],
+        "answer_index": 3,
+        "explanation": "Karena gambar dari kamera awal terbatas, naskah bertumpu pada kata-kata, sebuah warisan dari era radio. Yang diwarisi adalah cara menulisnya. Penonton televisi awal sendiri terfokus pada ekspresi wajah aktor.",
+        "evidence_quote": "Karena keterbatasan visual pada kamera awal, naskah drama televisi pertama sangat bergantung pada dialog yang kuat dan puitis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata bahwa akhir episode yang menggantung diciptakan penulis drakor masa kini. Koreksi mana yang paling tepat?",
+        "options": [
+          "Asalnya sandiwara radio, agar pendengar menyalakan radio lagi esok hari",
+          "Asalnya siaran TV langsung, agar aktor punya waktu berlatih adegan lanjutan",
+          "Asalnya drama TV pertama, agar penonton memaafkan gambar yang masih terbatas",
+          "Asalnya radio masa penjajahan, agar siaran bahasa Korea tidak dihentikan"
+        ],
+        "answer_index": 0,
+        "explanation": "Cliffhanger yang dipakai penulis seperti Kim Eun-sook berakar dari sandiwara radio 1950-an. Ketegangan di akhir siaran membuat pendengar ingin kembali. Drama televisi datang belakangan dan mengadopsi format bersambung yang sudah matang di radio.",
+        "evidence_quote": "ketegangan di akhir siaran dibuat sedemikian rupa agar pendengar kembali menyalakan radio mereka keesokan harinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Musik latar yang dramatis dalam drakor masa kini dipandang sebagai kelanjutan era radio. Alasan mana yang menjelaskan hubungan itu?",
+        "options": [
+          "Di radio, para penyanyi terkenal merangkap sebagai pengisi suara",
+          "Di radio, suasana hati cerita hanya bisa dibangun lewat bunyi",
+          "Di radio, musik dipakai untuk menutupi dialog aktor yang salah",
+          "Di radio, lagu populer diputar bergantian dengan episode drama"
+        ],
+        "answer_index": 1,
+        "explanation": "Tanpa gambar, pembuat drama radio harus membentuk emosi sepenuhnya lewat suara. Kepekaan audio itu berkembang menjadi penggunaan OST yang dominan. Hubungannya terletak pada cara membangun emosi.",
+        "evidence_quote": "suasana emosional harus dibangun sepenuhnya lewat suara tanpa bantuan elemen visual",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa menulis: \"Keterbatasan justru membentuk kekuatan drama Korea.\" Pasangan sebab dan akibat mana yang mendukung kalimatnya?",
+        "options": [
+          "Kamera masih terbatas, maka naskah bertumpu pada bahasa tubuh",
+          "Televisi sangat langka, maka imajinasi penontonnya menjadi kuat",
+          "Tak ada gambar di radio, maka aktor melatih ekspresi wajahnya",
+          "Tak ada rekaman ulang, maka latihan menjadi sangat disiplin"
+        ],
+        "answer_index": 3,
+        "explanation": "Siaran langsung memaksa kru dan aktor berlatih berulang kali, sehingga lahir kedisiplinan tinggi. Kekuatan imajinasi lahir dari radio yang tanpa gambar, sedangkan kamera yang terbatas membuat naskah bertumpu pada dialog.",
+        "evidence_quote": "Tanpa kesempatan untuk melakukan rekaman ulang, proses latihan dilakukan berulang kali dengan disiplin yang ketat.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/02_era-hitam-putih-dan-formasi-dasar-1960-an-kelahiran-sang-raksasa-layar-kaca.html": [
+      {
+        "question": "Drama televisi awal 1960-an diibaratkan sebagai \"radio dengan mata\". Keadaan mana yang digambarkan oleh perumpamaan itu?",
+        "options": [
+          "Gambar mulai tampil, tetapi suaranya masih dipancarkan terpisah melalui radio",
+          "Wajah tokoh kini terlihat, tetapi kamera hanya merekam akting ala panggung",
+          "Wajah tokoh kini terlihat, tetapi latar tempatnya tetap harus dibayangkan sendiri",
+          "Gambar mulai tampil, tetapi cerita masih dibacakan narator dari awal hingga akhir"
+        ],
+        "answer_index": 1,
+        "explanation": "Pendengar radio membayangkan sendiri wajah para tokoh, sedangkan televisi memperlihatkannya. Namun, pengambilan gambarnya masih kaku, seperti panggung teater yang difilmkan, sehingga kekuatan kamera belum banyak dipakai.",
+        "evidence_quote": "teknik pengambilan gambar masih terasa kaku karena hanya merekam adegan layaknya panggung teater yang difilmkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang sutradara drama hitam putih ingin kesedihan tokohnya terasa oleh penonton. Pada 1960-an, apa andalan utamanya?",
+        "options": [
+          "Raut wajah aktor dan permainan cahaya",
+          "Lagu tema dan suara latar yang sendu",
+          "Kostum dan dekorasi yang tampak lusuh",
+          "Gerak kamera dan pergantian lokasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Tanpa warna, emosi sangat bergantung pada ekspresi wajah aktor serta pencahayaan yang dramatis. Kamera saat itu masih merekam dengan kaku seperti memfilmkan panggung, jadi gerak kamera belum bisa diandalkan.",
+        "evidence_quote": "penyampaian emosi sangat bergantung pada kedalaman ekspresi wajah aktor serta permainan cahaya (*lighting*) yang dramatis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada 1962 KBS memilih menayangkan drama serial seminggu sekali. Pertimbangan mana yang mendasari jadwal itu?",
+        "options": [
+          "Penulis dan aktor memerlukan waktu untuk menyiapkan tiap episode",
+          "Keluarga penonton baru punya waktu luang bersama pada akhir pekan",
+          "Pita rekaman yang langka harus dipakai bergantian dengan acara lain",
+          "Drama harian sudah lebih dulu dikuasai oleh stasiun televisi pesaing"
+        ],
+        "answer_index": 0,
+        "explanation": "Dengan sumber daya saat itu, membuat drama setiap hari mustahil. Jeda seminggu memberi ruang untuk menulis naskah dan berlatih. Pita rekaman yang langka menjelaskan mengapa dramanya disiarkan langsung, sedangkan jadwal mingguan berkaitan dengan waktu persiapan.",
+        "evidence_quote": "Format mingguan memberikan ruang bagi penulis untuk merangkai naskah dan aktor untuk berlatih",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Drama 1960-an tampil di layar berasio 4:3. Pilihan gambar mana yang paling memanfaatkan sifat layar itu?",
+        "options": [
+          "Menyisakan ruang luas di kiri dan kanan tokohnya",
+          "Menjauhkan kamera supaya seluruh desa terlihat",
+          "Mengisi bingkai dengan gerak-gerik tokohnya",
+          "Menaruh tokoh di tepi supaya latarnya menonjol"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasio 4:3 membuat gambar terasa padat dan memusatkan perhatian penonton pada gerak-gerik karakter. Tiga pilihan lain mengutamakan latar atau ruang kosong, sehingga pemusatan itu tidak dimanfaatkan.",
+        "evidence_quote": "visual yang dihasilkan terasa padat dan memusatkan fokus penonton langsung pada gerak-gerik karakter",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Drama 1960-an kerap menampilkan keluarga yang tetap bersatu. Mengapa cerita seperti itu begitu berarti bagi penonton zamannya?",
+        "options": [
+          "Banyak penonton baru pindah ke kota dan rindu desanya",
+          "Banyak penonton ingin meniru keluarga kota yang modern",
+          "Banyak penonton hidup serumah dengan mertua yang keras",
+          "Banyak penonton kehilangan kerabat akibat perang"
+        ],
+        "answer_index": 3,
+        "explanation": "Masyarakat dilanda trauma karena kehilangan anggota keluarga, dan drama tentang persatuan keluarga menjadi semacam terapi sosial. Konflik mertua dan perpindahan ke kota memang muncul sebagai pola cerita, tetapi peran terapi itu terkait dengan luka pascaperang.",
+        "evidence_quote": "Masyarakat yang dilanda trauma akibat kehilangan anggota keluarga menemukan semacam terapi sosial dalam drama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah drama 1960-an mengisahkan pemuda yang bekerja di pabrik baru dan tetap merawat ayahnya. Dari sisi pemerintah saat itu, apa guna cerita seperti ini?",
+        "options": [
+          "Membujuk pekerja muda agar pulang membangun desa asalnya",
+          "Mengganti nilai lama dengan cara hidup baru yang lebih mandiri",
+          "Mengenalkan kemajuan sambil menguatkan kembali nilai lama",
+          "Menyindir pabrik yang menjauhkan anak dari orang tuanya"
+        ],
+        "answer_index": 2,
+        "explanation": "Pemerintah memakai televisi sebagai media edukasi moral dengan dua pesan sekaligus: modernisasi dan bakti kepada orang tua. Pabrik mewakili pesan pertama, merawat ayah mewakili pesan kedua. Nilai lama ditanamkan kembali, jadi tidak diganti.",
+        "evidence_quote": "Televisi dipakai untuk menyebarkan pesan modernisasi sekaligus menanamkan kembali nilai luhur seperti bakti kepada orang tua",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat cerita berikut sama-sama mungkin tayang pada 1960-an. Mana yang paling khas genre Shinpa?",
+        "options": [
+          "Seorang ibu menjual semua miliknya demi masa depan anaknya",
+          "Seorang pedagang jujur bekerja keras hingga dipercaya orang",
+          "Seorang pemuda desa bergulat dengan kerasnya hidup di kota",
+          "Seorang menantu terus berselisih dengan mertuanya soal dapur"
+        ],
+        "answer_index": 0,
+        "explanation": "Shinpa adalah melodrama emosional yang menyorot pengorbanan ibu atau nasib malang anak yatim piatu. Konflik mertua, hidup kaum urban, dan pesan kejujuran juga sering muncul pada masa itu, tetapi itu pola cerita lain.",
+        "evidence_quote": "melodrama emosional yang menyorot pengorbanan seorang ibu atau nasib malang anak yatim piatu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah drama masa kini berpusat pada anak muda yang ingin menjadi musisi, padahal kakeknya menghendaki ia memimpin perusahaan. Warisan 1960-an mana yang menggerakkan konfliknya?",
+        "options": [
+          "Melodrama Shinpa",
+          "Sentimen Han",
+          "Struktur drama harian",
+          "Hierarki keluarga"
+        ],
+        "answer_index": 3,
+        "explanation": "Jenjang dalam keluarga dan penghormatan kepada orang tua tetap menjadi sumbu konflik drama modern seperti Reborn Rich dan Sky Castle. Tiga hal lain juga jejak 1960-an, tetapi konflik di sini lahir dari kehendak anggota keluarga yang lebih tua.",
+        "evidence_quote": "**hierarki keluarga** dan penghormatan kepada orang tua tetap menjadi sumbu konflik utama dalam drama populer modern",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah TBC dan MBC ikut bersaing dengan KBS, naskah drama mulai berubah. Perubahan mana yang terjadi?",
+        "options": [
+          "Dialognya makin puitis, meneruskan kekuatan sandiwara radio",
+          "Dialognya makin dekat dengan cara orang bercakap sehari-hari",
+          "Dialognya makin formal, mengikuti kaidah teater klasik",
+          "Dialognya makin sedikit, digantikan gerak dan ekspresi aktor"
+        ],
+        "answer_index": 1,
+        "explanation": "Kompetisi antarstasiun memicu akting yang lebih baik dan cerita yang lebih beragam. Penulis pun berani mencoba dialog yang natural dan meninggalkan gaya kaku teater klasik.",
+        "evidence_quote": "Para penulis skenario mulai berani bereksperimen dengan dialog yang lebih natural",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Melodrama modern seperti Autumn in My Heart kerap memuat sentimen Han. Adegan mana yang paling mencerminkannya?",
+        "options": [
+          "Seorang anak menahan amarah dan menyusun balas dendam bagi ayahnya",
+          "Seorang istri lama meratapi suaminya dan tetap tabah menjalani hari",
+          "Seorang kekasih menangis semalaman dan esoknya melupakan segalanya",
+          "Seorang adik menuruti keputusan kakaknya demi menjaga rasa hormat"
+        ],
+        "answer_index": 1,
+        "explanation": "Han memadukan dua hal: duka yang mendalam dan ketabahan. Tangis yang hilang dalam semalam tidak menunjukkan duka mendalam. Menuruti kakak lebih dekat dengan hierarki keluarga, warisan lain dari era yang sama.",
+        "evidence_quote": "yaitu perasaan duka mendalam sekaligus ketabahan yang kerap muncul dalam melodrama modern",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/03_revolusi-tv-berwarna-dan-ekspansi-genre-1970-an-1980-an.html": [
+      {
+        "question": "Setelah siaran berwarna dimulai, penata rias harus mengubah cara kerjanya. Perubahan mana yang disertai alasan yang tepat?",
+        "options": [
+          "Riasan dibuat lebih mencolok karena warna kini terlihat penonton",
+          "Riasan dibuat lebih tebal karena tata cahaya studio makin terang",
+          "Riasan dibuat lebih alami karena kamera menangkap rincian kulit",
+          "Riasan dibuat lebih pucat karena kamera menguatkan warna merah"
+        ],
+        "answer_index": 2,
+        "explanation": "Kamera berwarna merekam detail kulit dengan tajam, sehingga riasan harus lebih halus dan alami. Riasan yang tebal atau mencolok akan tampak jelas di layar.",
+        "evidence_quote": "Tata rias wajah harus dibuat lebih halus dan alami karena kamera berwarna menangkap detail kulit dengan tajam.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang sutradara era 1980-an menyusun dua adegan berurutan: pengkhianatan yang menegangkan, lalu pertemuan sepasang kekasih. Palet warna mana yang sejalan dengan kebiasaan masa itu?",
+        "options": [
+          "Merah pekat, lalu warna pastel",
+          "Abu-abu tua, lalu kuning cerah",
+          "Biru langit, lalu merah mawar",
+          "Warna pastel, lalu merah pekat"
+        ],
+        "answer_index": 0,
+        "explanation": "Sutradara mulai memakai psikologi warna: merah pekat memicu ketegangan dan pastel memperkuat nuansa romantis. Merah memang mudah dikaitkan dengan cinta, tetapi pada masa itu merah pekat dipakai untuk rasa tegang.",
+        "evidence_quote": "Warna merah pekat digunakan demi memicu ketegangan, sedangkan warna pastel memperkuat nuansa romantis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat proposal drama sejarah masuk ke meja produser pada 1980-an. Mana yang paling mencerminkan arah baru Sageuk Modern?",
+        "options": [
+          "Kisah roh penjaga istana, dibagi menjadi puluhan episode bersambung",
+          "Legenda pendiri kerajaan, ditampilkan dengan Hanbok berwarna asli",
+          "Perebutan takhta antarpangeran, disusun dari catatan resmi kerajaan",
+          "Dongeng rakyat tentang putri istana, dengan set istana yang megah"
+        ],
+        "answer_index": 2,
+        "explanation": "Sageuk Modern beralih dari legenda bercampur mitos ke catatan sejarah resmi seperti Annals of the Joseon Dynasty dan menonjolkan intrik politik. Kostum berwarna dan set megah memperindah tampilan, tetapi sumber ceritanya masih yang lama.",
+        "evidence_quote": "kini tim produksi mulai menggali catatan sejarah resmi seperti *Annals of the Joseon Dynasty*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada 1970-an dan 1980-an, latar drama Korea bergeser dari desa dan keluarga tradisional ke kota. Apa pendorong pergeseran itu?",
+        "options": [
+          "Reorganisasi media memindahkan semua studio ke pusat kota",
+          "Ekonomi yang tumbuh pesat mengubah gaya hidup masyarakat",
+          "Penonton muda meminta cerita pengganti drama sejarah istana",
+          "Siaran berwarna membuat gedung kota lebih menarik direkam"
+        ],
+        "answer_index": 1,
+        "explanation": "Kemajuan ekonomi yang dijuluki Miracle on the Han River mengubah gaya hidup secara drastis, dan drama merekam perubahan itu. Siaran berwarna baru resmi dimulai pada akhir 1980, sedangkan drama kota seperti Chief Inspector sudah tayang sejak 1971.",
+        "evidence_quote": "Drama televisi mulai merekam fenomena ini melalui genre kehidupan perkotaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gedung kantor bertingkat dan apartemen padat sama-sama muncul sebagai latar drama perkotaan. Apa yang diwakili masing-masing?",
+        "options": [
+          "Kantor mewakili gesekan warga, apartemen mewakili ambisi karier",
+          "Kantor mewakili disiplin kerja, apartemen mewakili kerukunan warga",
+          "Kantor mewakili ketimpangan, apartemen mewakili kemapanan keluarga",
+          "Kantor mewakili ambisi karier, apartemen mewakili gesekan warga"
+        ],
+        "answer_index": 3,
+        "explanation": "Kantor bertingkat mencerminkan kelas menengah baru yang meniti karier, sedangkan apartemen padat menggambarkan gesekan sosial warga kota. Latar kota jadi ikut bercerita tentang perubahan masyarakat.",
+        "evidence_quote": "Kompleks apartemen padat penduduk yang menggambarkan gesekan sosial masyarakat perkotaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Chief Inspector adalah drama detektif, tetapi serial ini juga dibahas sebagai potret sosial. Sisi masyarakat mana yang diperlihatkannya?",
+        "options": [
+          "Perebutan jabatan di antara pejabat kota",
+          "Korupsi yang merajalela di tubuh kepolisian",
+          "Kerinduan kaum pendatang pada desa asalnya",
+          "Kemiskinan yang tertutup oleh kemajuan kota"
+        ],
+        "answer_index": 3,
+        "explanation": "Di sela pengejaran pelaku kejahatan, serial ini menyajikan kemiskinan dan ketimpangan sosial yang membayangi kota besar. Polisinya digambarkan sebagai detektif jujur yang menegakkan keadilan.",
+        "evidence_quote": "serial ini menyajikan potret kemiskinan dan ketimpangan sosial yang membayangi kemajuan kota besar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penulis Chief Inspector mengangkat kasus kriminal yang sungguh terjadi. Bagaimana pendekatan ini memengaruhi pandangan masyarakat?",
+        "options": [
+          "Drama kriminal dipercaya sebagai pengganti berita",
+          "Kepolisian kembali dipandang baik oleh publik",
+          "Kota besar dipandang makin aman dan makmur",
+          "Kepolisian makin diragukan kemampuannya oleh publik"
+        ],
+        "answer_index": 1,
+        "explanation": "Pendekatan realistis itu membuat rating sempat menyentuh 70% dan memulihkan citra positif kepolisian. Tokoh utamanya adalah detektif jujur yang berjuang menegakkan keadilan.",
+        "evidence_quote": "berhasil memulihkan citra positif kepolisian di mata publik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada 1980-an seorang produser membuat drama 16 episode tentang perempuan yang sibuk meniti karier. Dua perkembangan masa itu yang mana tampak dalam rencananya?",
+        "options": [
+          "Format mingguan dan sasaran penonton usia lanjut",
+          "Format harian dan sasaran utama ibu rumah tangga",
+          "Format miniseries dan sasaran penonton luar negeri",
+          "Format miniseries dan sasaran penonton yang meluas"
+        ],
+        "answer_index": 3,
+        "explanation": "Enam belas episode masuk rentang miniseries, yaitu 10 sampai 24 episode. Tokohnya cocok dengan sasaran baru, yakni penonton muda dan wanita karier, di samping ibu rumah tangga yang sudah lebih dulu dibidik.",
+        "evidence_quote": "Mulai menargetkan penonton muda dan wanita karier di samping ibu rumah tangga.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penonton 1980-an meniru gaya rambut bintang televisi berwarna. Gejala masa kini mana yang merupakan kelanjutan pola itu?",
+        "options": [
+          "Penggemar di berbagai negara mempelajari sejarah Joseon seusai menonton",
+          "Penggemar di berbagai negara menonton lewat layanan streaming berbayar",
+          "Penggemar di berbagai negara memburu kosmetik yang muncul di drama",
+          "Penggemar di berbagai negara mendatangi istana yang menjadi lokasi drama"
+        ],
+        "answer_index": 2,
+        "explanation": "Polanya adalah meniru penampilan bintang. Dulu gaya rambut, kini produk kecantikan dan pakaian yang muncul di drama. Berwisata atau belajar sejarah adalah bentuk ketertarikan lain, karena yang ditiru bukan penampilan.",
+        "evidence_quote": "saat penonton global berburu produk kecantikan dan pakaian yang muncul di drama",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Jewel in the Palace sukses pada era 2000-an. Dua fondasi dari era 1980-an mana yang menopangnya?",
+        "options": [
+          "Riset sejarah dan pengolahan warna",
+          "Kasus nyata dan pendekatan realistis",
+          "Latar perkotaan dan kritik ketimpangan",
+          "Format pendek dan bidikan penonton muda"
+        ],
+        "answer_index": 0,
+        "explanation": "Sebagai drama sejarah, serial ini bergantung pada riset yang kuat dan estetika warna yang dirintis pada 1980-an. Kasus nyata dan kritik ketimpangan juga lahir pada masa itu, tetapi keduanya milik drama detektif perkotaan.",
+        "evidence_quote": "bergantung pada fondasi riset sejarah yang kuat dan estetika warna yang dirintis selama era 1980-an",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_kebangkitan-stasiun-swasta-dan-era-persaingan-1990-an.html": [
+      {
+        "question": "SBS memproduksi drama yang lebih berani daripada KBS dan MBC sejak awal berdiri. Apa yang mendorongnya?",
+        "options": [
+          "Modalnya paling besar, jadi ia sanggup menanggung rugi",
+          "Penontonnya kaum muda, jadi ia mengikuti selera mereka",
+          "Hidupnya dari iklan, jadi ia harus merebut penonton",
+          "Statusnya swasta, jadi ia terbebas dari aturan sensor"
+        ],
+        "answer_index": 2,
+        "explanation": "Sebagai stasiun swasta komersial, SBS bergantung pada iklan, sehingga perlu menarik penonton dua stasiun lama dengan konten yang memikat. Batas sensor tetap ada pada masa itu, dan Sandglass dikenang karena berani mendobraknya.",
+        "evidence_quote": "Ketergantungan SBS pada iklan mendorong mereka memproduksi konten yang lebih berani",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ketika penonton mulai melirik SBS, bagaimana industri televisi Korea menanggapi persaingan itu?",
+        "options": [
+          "Memperbanyak drama keluarga yang sudah punya penonton setia",
+          "Menaikkan anggaran dan membayar mahal penulis ternama",
+          "Memangkas biaya agar tarif iklan bisa lebih murah dari pesaing",
+          "Membagi genre agar setiap stasiun punya penontonnya sendiri"
+        ],
+        "answer_index": 1,
+        "explanation": "Seluruh stasiun berinvestasi besar: anggaran naik, kamera diperbarui, penulis dan aktor papan atas digandeng. Seperti toko roti lama yang kedatangan pesaing, mereka harus merombak resep. Bertahan dengan drama keluarga lama berisiko kehilangan penonton.",
+        "evidence_quote": "menggandeng penulis dan aktor papan atas dengan bayaran tinggi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sandglass menampilkan Pembantaian Gwangju 1980 di layar kaca. Mengapa langkah ini dipandang berani pada 1995?",
+        "options": [
+          "Topik itu tabu semasa rezim militer masih berkuasa",
+          "Topik itu dilarang pemerintah yang berkuasa pada 1995",
+          "Topik itu dinilai hanya pantas untuk film bioskop",
+          "Topik itu dapat mengganggu hubungan dengan Jepang"
+        ],
+        "answer_index": 0,
+        "explanation": "Peristiwa itu sensitif dan tabu di bawah rezim militer, lalu Sandglass untuk pertama kalinya menampilkan cuplikan nyata dan dramatisasinya. Pembungkaman itu melekat pada rezim sebelumnya, sedangkan pada 1995 dramanya bisa tayang.",
+        "evidence_quote": "padahal topik ini sensitif dan tabu selama rezim militer sebelumnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sandglass mengangkat tragedi Gwangju dan ditonton begitu banyak orang sampai jalanan Seoul konon lengang. Apa yang diperlihatkan drama ini tentang peran drama televisi?",
+        "options": [
+          "Drama dapat menggantikan berita sebagai sumber informasi politik",
+          "Drama dapat membuat penonton melupakan masa lalu yang pahit",
+          "Drama dapat menjadi ruang untuk memulihkan luka sejarah",
+          "Drama dapat mempercepat runtuhnya pemerintahan yang menindas"
+        ],
+        "answer_index": 2,
+        "explanation": "Lewat Sandglass, drama terbukti mampu menyuarakan kritik sosial dan membantu pemulihan trauma sejarah. Serial ini menjadi cermin sejarah bagi bangsanya, jadi masa lalu itu dilihat kembali dan tidak dilupakan.",
+        "evidence_quote": "drama terbukti mampu menjadi sarana kritik sosial dan pemulihan trauma sejarah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada 1990-an sebuah stasiun menyiapkan dua drama: kisah anak muda Seoul, lalu kisah keluarga dari masa penjajahan Jepang hingga Perang Korea. Persiapan mana yang sejalan dengan contoh sukses masa itu?",
+        "options": [
+          "Busana dan musik pop untuk yang pertama, legenda rakyat untuk yang kedua",
+          "Busana dan musik pop untuk yang pertama, riset mendalam untuk yang kedua",
+          "Kritik politik yang tajam untuk yang pertama, riset mendalam untuk yang kedua",
+          "Riset mendalam untuk yang pertama, busana dan musik pop untuk yang kedua"
+        ],
+        "answer_index": 1,
+        "explanation": "Jealousy, pelopor trendy drama, memotret gaya hidup kelas menengah baru lewat busana modis dan musik pop. Eyes of Dawn membentang dari masa penjajahan hingga Perang Korea, dan riset mendalamnya menetapkan standar baru melodrama kolosal.",
+        "evidence_quote": "Riset mendalam di dalamnya menetapkan standar baru bagi melodrama kolosal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Star in My Heart (1997) ikut menyebarkan drama Korea sampai ke Tiongkok. Apa arti fakta ini bagi sejarah Hallyu?",
+        "options": [
+          "Hallyu bermula dari drama sejarah yang berbasis riset",
+          "Hallyu baru mungkin setelah drama syuting di luar negeri",
+          "Istilah Hallyu sudah populer sejak awal dekade 1990-an",
+          "Drama Korea sudah menyebar sebelum istilah Hallyu populer"
+        ],
+        "answer_index": 3,
+        "explanation": "Star in My Heart memicu penyebaran drama Korea di mancanegara, sedangkan istilah Hallyu baru populer pada dekade berikutnya. Gejalanya muncul lebih dulu daripada namanya. Syuting di luar negeri hanya menyangkut lokasi gambar.",
+        "evidence_quote": "memicu penyebaran drama Korea di mancanegara, seperti Tiongkok, jauh sebelum istilah *Hallyu* populer",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Industri OST lahir pada era 1990-an. Apa yang berubah pada musik drama dibandingkan dekade sebelumnya?",
+        "options": [
+          "Lagu pop mulai dibuat khusus untuk sebuah drama",
+          "Lagu lama yang terkenal mulai dipakai ulang sebagai latar",
+          "Musik latar mulai dikurangi supaya dialog lebih menonjol",
+          "Musik instrumental mulai menggantikan lagu bervokal"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada 1980-an drama memakai musik latar instrumental sederhana. Pada 1990-an muncul lagu pop yang diproduksi khusus untuk drama. Arah perubahannya dari instrumental ke lagu pop.",
+        "evidence_quote": "Lagu-lagu pop yang diproduksi khusus (Lahirnya industri OST).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu menemukan empat potongan adegan drama tanpa keterangan tahun. Mana yang paling mungkin berasal dari 1980-an, sebelum era persaingan?",
+        "options": [
+          "Percakapan panjang di ruang tamu buatan, diambil kamera yang diam",
+          "Perpisahan di sebuah kota luar negeri, diambil kamera yang bergerak",
+          "Pengejaran di jalan raya, diambil dari crane dengan filter kebiruan",
+          "Rahasia yang nyaris terbongkar, dipotong tepat pada akhir episode"
+        ],
+        "answer_index": 0,
+        "explanation": "Drama 1980-an umumnya dibuat di dalam studio, bergambar statis, dan bertempo lambat. Lokasi luar negeri, crane, filter warna, dan cliffhanger di setiap episode adalah ciri 1990-an.",
+        "evidence_quote": "| **Sinematografi** | Statis, menggunakan kamera standar TV. | Lebih dinamis, penggunaan *crane*, dan filter warna. |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andai SBS tidak muncul dan Sandglass tidak menantang sensor, seperti apa kemungkinan drama Korea sekarang?",
+        "options": [
+          "Lebih sering mengangkat kritik politik yang tajam",
+          "Dipenuhi drama sejarah istana berbiaya besar",
+          "Didominasi kisah cinta kaum muda di kota besar",
+          "Masih bertumpu pada kisah rumah tangga dengan pola yang sama"
+        ],
+        "answer_index": 3,
+        "explanation": "Tanpa persaingan dan keberanian itu, drama Korea mungkin masih terjebak dalam opera sabun keluarga yang monoton. Kisah anak muda kota dan keberanian politik justru tumbuh pada era persaingan 1990-an.",
+        "evidence_quote": "K-Drama mungkin masih akan terjebak dalam format opera sabun keluarga yang monoton",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kanal videomu tentang resep rumahan kedatangan pesaing baru yang cepat ramai. Langkah mana yang paling sejalan dengan pelajaran dari industri drama 1990-an?",
+        "options": [
+          "Mengangkat masakan yang belum digarap orang dengan cara merekam yang sama",
+          "Mengunggah lebih sering dan menambah promosi supaya penonton tidak berpindah",
+          "Membeli kamera yang lebih baik untuk membuat resep yang sedang ramai di kanal pesaing",
+          "Memperbaiki mutu gambar dan mengangkat cerita yang belum digarap orang"
+        ],
+        "answer_index": 3,
+        "explanation": "Kompetisi dipandang sebagai katalisator: pesaing baru memicu inovasi teknis dan pencarian narasi baru. Memperbarui kamera saja masih mengulang isi pesaing, sedangkan mengganti isi saja belum menyentuh inovasi teknis.",
+        "evidence_quote": "hadirnya kompetitor baru seharusnya memicumu untuk melakukan inovasi teknis dan mencari \"narasi baru\"",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_gelombang-hallyu-pertama-ledakan-di-asia-awal-2000-an.html": [
+      {
+        "question": "Beberapa hal membuat K-Drama disukai di Asia pada awal 2000-an. Mana yang termasuk faktor kedekatan budaya?",
+        "options": [
+          "Tokohnya hormat kepada orang tua dan rela berkorban",
+          "Tokohnya bebas menentukan hidup tanpa campur tangan keluarga",
+          "Lagu temanya melankolis dan membekas di ingatan",
+          "Gambarnya sinematik dan lokasi syutingnya indah"
+        ],
+        "answer_index": 0,
+        "explanation": "Kedekatan budaya menyangkut nilai yang terasa akrab, seperti menghormati orang tua dan pengorbanan diri. Gambar dan lagu juga membantu keberhasilan, tetapi masuk faktor kualitas produksi dan musik. Individualisme dikaitkan dengan tontonan Barat.",
+        "evidence_quote": "Nilai-nilai seperti menghormati orang tua dan pengorbanan diri terasa relevan bagi masyarakat di Jepang, Tiongkok, hingga Asia Tenggara.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Winter Sonata membuat Bae Yong-joon sangat digemari di Jepang sampai ia dijuluki Yonsama. Apa makna yang lebih luas dari gejala ini?",
+        "options": [
+          "Produk budaya mudah diterima jika sejarahnya tidak disinggung",
+          "Produk budaya bisa laku asalkan aktornya sudah lebih dulu tenar",
+          "Produk budaya bisa melunakkan hubungan yang lama membeku",
+          "Produk budaya bisa mengambil alih tugas para perunding negara"
+        ],
+        "answer_index": 2,
+        "explanation": "Kesuksesan Winter Sonata menunjukkan bahwa produk budaya dapat mencairkan ketegangan sejarah. Pengaruhnya bekerja melalui budaya, jadi tidak berarti drama mengambil alih perundingan antarnegara.",
+        "evidence_quote": "Kesuksesan *Winter Sonata* di Jepang membuktikan bahwa produk budaya dapat mencairkan ketegangan sejarah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Winter Sonata berfokus di Asia Timur, sedangkan Jewel in the Palace juga meraih rating sangat tinggi di Iran. Apa yang ditunjukkan capaian di Iran itu tentang Hallyu pertama?",
+        "options": [
+          "Drama Korea baru dapat menyebar jauh setelah terkenal di Jepang",
+          "Drama Korea dapat diterima di negara jauh asalkan romansanya menonjol",
+          "Drama Korea dapat menyentuh penonton yang bahasanya jauh berbeda",
+          "Drama Korea baru dapat mendunia setelah layanan streaming tersedia"
+        ],
+        "answer_index": 2,
+        "explanation": "Gelombang Hallyu pertama membuktikan bahwa emosi yang universal mampu melintasi batas bahasa. Jewel in the Palace populer di lebih dari 90 negara sebelum era streaming, dan daya tarik utamanya berbeda dari romansa Winter Sonata.",
+        "evidence_quote": "emosi yang universal mampu melintasi batas bahasa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Winter Sonata menarik penonton lewat romansa, Jewel in the Palace lewat sejarah dan kisah koki istana. Bagaimana perbedaan itu tampak pada dampak keduanya?",
+        "options": [
+          "Yang pertama mencairkan hubungan dengan Jepang, yang kedua mengangkat nama Pulau Nami",
+          "Yang pertama meramaikan istana-istana di Seoul, yang kedua mengenalkan masakan Korea",
+          "Yang pertama mencairkan hubungan dengan Jepang, yang kedua mengenalkan masakan Korea",
+          "Yang pertama mengenalkan masakan Korea, yang kedua mencairkan hubungan dengan Jepang"
+        ],
+        "answer_index": 2,
+        "explanation": "Kisah koki istana ikut membuat kimchi dan bibimbap dikenal luas, dan istana di Seoul ramai didatangi wisatawan. Winter Sonata meninggalkan jejak lain: ketegangan sejarah dengan Jepang mencair dan Pulau Nami menjadi latar ikonik.",
+        "evidence_quote": "Kuliner tradisional seperti kimchi dan bibimbap mulai dikenal luas oleh masyarakat dunia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tokoh utama Jewel in the Palace dibaca sebagai gambaran pemberdayaan perempuan. Sisi kisahnya yang mana yang mendasari pembacaan itu?",
+        "options": [
+          "Ia memikat hati raja lewat kelembutan dan kesetiaannya",
+          "Ia dihormati karena setia menjaga adat dan aturan istana",
+          "Ia bangkit dari nasib yatim piatu berkat belas kasih orang istana",
+          "Ia gigih maju di tengah aturan yang memihak laki-laki"
+        ],
+        "answer_index": 3,
+        "explanation": "Tokohnya digambarkan tangguh, cerdas, dan gigih menghadapi patriarki yang ketat. Nasibnya sebagai yatim piatu hanya menjelaskan titik awalnya, sedangkan pemberdayaan terlihat dari sikapnya menghadapi aturan itu.",
+        "evidence_quote": "Karakter utama wanita digambarkan tangguh, cerdas, dan gigih menghadapi patriarki yang ketat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pertumbuhan ekspor budaya dapat digambarkan dengan E(t) = P × (1 + r)ᵗ. Sebagai latihan, misalkan nilai awalnya 100 juta dolar dan tumbuh 10% per tahun. Berapa nilainya setelah dua tahun?",
+        "options": [
+          "110 juta dolar",
+          "121 juta dolar",
+          "220 juta dolar",
+          "120 juta dolar"
+        ],
+        "answer_index": 1,
+        "explanation": "Hitungannya 100 × 1,1 × 1,1 = 121. Pada tahun kedua, yang tumbuh 10% adalah 110 juta, jadi tambahannya 11 juta. Jawaban 120 muncul jika kedua tahun dianggap menambah 10 juta, padahal pertumbuhan eksponensial menghitung dari nilai terbaru.",
+        "evidence_quote": "Pertumbuhan ini bisa dianalogikan dengan fungsi eksponensial dalam ekonomi kreatif",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pendapatan pariwisata Korea naik dari sekitar 5,3 miliar dolar pada 2003 menjadi lebih dari 10 miliar dolar dalam waktu kurang dari sepuluh tahun. Judul berita mana yang paling setia pada data itu?",
+        "options": [
+          "Ekspor Drama Korea Tembus 10 Miliar Dolar Berkat Hallyu",
+          "Pendapatan Wisata Korea Melonjak, Drama Ikut Berperan",
+          "Pendapatan Wisata Korea Naik Dua Kali Lipat Setiap Tahun",
+          "Wisata Drama Sumbang 10 Miliar Dolar bagi Korea Selatan"
+        ],
+        "answer_index": 1,
+        "explanation": "Angka itu adalah seluruh pendapatan pariwisata, dan K-Drama tourism disebut sebagai salah satu pendorongnya. Menyebut 10 miliar sebagai hasil wisata drama atau ekspor drama berarti mencampur bagian dengan keseluruhan.",
+        "evidence_quote": "salah satunya didorong oleh *K-Drama tourism*",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pada awal 2000-an, stasiun televisi swasta di Indonesia berebut hak siar K-Drama. Perhitungan bisnis mana yang mendasarinya?",
+        "options": [
+          "Biaya lisensinya terjangkau, sedangkan penontonnya banyak",
+          "Biaya lisensinya ditanggung Korea demi mempromosikan negaranya",
+          "Biaya lisensinya mahal, tetapi pendapatan iklannya lebih besar",
+          "Biaya lisensinya rendah karena peminatnya masih sedikit"
+        ],
+        "answer_index": 0,
+        "explanation": "Lisensi K-Drama saat itu masih terjangkau sementara ratingnya tinggi, sehingga menarik bagi stasiun televisi. Biaya yang terjangkau itu tidak menandakan sepi peminat, sebab ratingnya justru tinggi.",
+        "evidence_quote": "Karena biaya lisensi masih terjangkau sementara ratingnya tinggi, stasiun TV saling berebut hak siar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang diplomat memakai drama untuk nation branding negaranya. Hasil mana yang paling menunjukkan bahwa ia berhasil?",
+        "options": [
+          "Rating drama negaranya mengalahkan drama negara tetangga",
+          "Orang asing menilai negaranya lebih modern daripada dulu",
+          "Stasiun televisi asing berebut hak siar drama negaranya",
+          "Kosmetik yang dipakai para pemeran laris di luar negeri"
+        ],
+        "answer_index": 1,
+        "explanation": "Nation branding menyangkut citra sebuah negara, seperti Korea Selatan yang dulu dipandang sebagai negara pascaperang lalu dikenal sebagai pusat kebudayaan modern. Kosmetik yang laris menunjukkan peran lain, yaitu drama sebagai katalis ekspor.",
+        "evidence_quote": "Korea Selatan mengubah citranya dari negara pascaperang menjadi pusat kebudayaan modern yang estetik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah negara ingin mengikuti formula Hallyu pertama. Dramanya sudah digarap dengan mutu tinggi dan nilai lokalnya mudah dipahami orang luar. Bahan mana yang masih kurang?",
+        "options": [
+          "Aktor yang sudah tenar di luar negeri",
+          "Cerita cinta segitiga yang melankolis",
+          "Layanan streaming milik negara sendiri",
+          "Dukungan penuh dari pemerintahnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Formula yang coba ditiru banyak negara memadukan tiga hal: produksi berkualitas tinggi, nilai lokal yang universal, dan dukungan penuh pemerintah. Kisah cinta segitiga ada pada Winter Sonata, tetapi tidak menjadi bagian formula.",
+        "evidence_quote": "produksi berkualitas tinggi, nilai lokal yang universal, dan dukungan penuh pemerintah",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_modernisasi-narasi-komedi-romantis-dan-melodrama-modern.html": [
+      {
+        "question": "Pada masa modernisasi, kisah romansa mulai dipadukan dengan busana dan gaya hidup kota. Pengamatan mana yang mendorong produser melakukannya?",
+        "options": [
+          "Penonton ingin meniru cara hidup tokoh yang ditontonnya",
+          "Penonton lebih menyukai kisah sedih yang berlatar kota",
+          "Penonton ingin melihat tokoh yang senasib dengan mereka",
+          "Penonton mulai bosan dengan kisah percintaan"
+        ],
+        "answer_index": 0,
+        "explanation": "Produser menyadari bahwa pemirsa ingin meniru gaya hidup karakter, di samping larut dalam kesedihannya. Dari situ romansa dan tren modern dipadukan. Romansa sendiri tetap menjadi inti cerita.",
+        "evidence_quote": "para produser menyadari bahwa pemirsa ingin meniru gaya hidup karakter",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Empat sinopsis berikut sama-sama menyentuh emosi. Mana yang paling mencerminkan melodrama modern setelah formula shinpa ditinggalkan?",
+        "options": [
+          "Sepasang kekasih kota berpisah karena salah satunya sakit parah",
+          "Dua saudara yang terpisah bertemu lagi menjelang ajal salah satunya",
+          "Dua orang yang terluka batinnya perlahan pulih lewat kedekatan mereka",
+          "Seorang perancang busana kehilangan segalanya dalam satu musibah tragis"
+        ],
+        "answer_index": 2,
+        "explanation": "Melodrama modern beralih ke tema healing, yaitu trauma psikologis dan pemulihan batin melalui hubungan antarmanusia. Penyakit mematikan dan tragedi berlebihan adalah ciri formula lama, walaupun latarnya kota dan tokohnya modis.",
+        "evidence_quote": "kini fokus beralih ke tema *healing* yang mengeksplorasi trauma psikologis serta proses pemulihan batin melalui hubungan interpersonal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Cinematic melodrama sengaja memperlambat tempo ceritanya. Apa yang ingin dicapai dengan cara itu?",
+        "options": [
+          "Akhir episode terasa lebih menegangkan bagi penonton",
+          "Gambar yang puitis mendapat lebih banyak ruang",
+          "Dialog yang cerdas terdengar lebih jelas dan berbobot",
+          "Alur yang rumit menjadi lebih mudah diikuti penonton"
+        ],
+        "answer_index": 1,
+        "explanation": "Tempo yang diperlambat memberi ruang bagi visual yang puitis. Dialog cerdas juga ciri masa ini, tetapi perannya mengemas konflik emosional dan tidak terkait dengan tempo.",
+        "evidence_quote": "tempo cerita yang sengaja diperlambat untuk memberi ruang bagi visual yang puitis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Chemistry digambarkan dengan rumus (O + A) × T: O kepribadian berlawanan, A daya tarik, T ketegangan. Dua tokoh sangat berbeda dan saling tertarik, tetapi hampir tak pernah menghadapi situasi tegang. Apa yang diramalkan rumus itu?",
+        "options": [
+          "Chemistry turun sedikit, sebab T hanya satu dari tiga unsur",
+          "Chemistry justru naik, sebab suasana tenang memperkuat A",
+          "Chemistry tetap kuat, sebab O dan A sudah sama-sama besar",
+          "Chemistry nyaris hilang, sebab T mengalikan semuanya"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam rumus ini T berperan sebagai pengali. Jika T mendekati nol, hasilnya ikut mendekati nol walaupun O dan A besar. Penurunan kecil baru masuk akal jika T dijumlahkan seperti O dan A.",
+        "evidence_quote": "C_{\\text{chemistry}} = (O_{\\text{opposites}} + A_{\\text{attraction}}) \\times T_{\\text{tension}}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang aktor berdiri di pasar yang ramai, dan sutradara ingin penonton menangkap getar kecil di sudut bibirnya. Teknik mana yang paling membantu?",
+        "options": [
+          "Lensa dengan aperture sempit",
+          "Warna dingin biru atau abu-abu",
+          "Bingkai simetris seperti lukisan",
+          "Lensa dengan aperture lebar"
+        ],
+        "answer_index": 3,
+        "explanation": "Aperture lebar mengaburkan latar belakang, mengisolasi karakter, dan mengarahkan mata pada ekspresi mikro. Bingkai simetris menata gambar, tetapi keramaian pasar tetap terlihat jelas dan berebut perhatian.",
+        "evidence_quote": "Teknik ini mengisolasi karakter, menciptakan suasana yang lebih intim dan mengarahkan perhatian penonton pada perubahan ekspresi mikro wajah sang aktor.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di awal serial seorang tokoh berkemeja kusam, lalu sejak pertengahan ia muncul dengan setelan jas rapi. Dari sisi penceritaan, apa fungsi perubahan itu?",
+        "options": [
+          "Menunjukkan bahwa kedudukan sosial tokoh itu berubah",
+          "Memberi tanda bahwa tokoh itu mulai menyembunyikan sesuatu",
+          "Menyesuaikan warna tokoh dengan suasana latar tempatnya",
+          "Menandai bahwa cerita beralih ke genre yang lebih ringan"
+        ],
+        "answer_index": 0,
+        "explanation": "Busana dipakai untuk menyampaikan perkembangan karakter, misalnya perubahan status sosial. Setelan jas yang pas dapat membangun wibawa dan otoritas tanpa dialog penjelasan yang panjang.",
+        "evidence_quote": "seperti perubahan status sosial yang tercermin dari gaya berpakaian mereka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kisah Cinderella klasik diperbarui dalam drama Korea modern. Seperti apa tokoh perempuannya sekarang?",
+        "options": [
+          "Hidup serba kekurangan dan masih menyimpan luka lama",
+          "Hidup serba kekurangan dan menolak bantuan pria kaya",
+          "Berpenghasilan sendiri dan sudah bebas dari luka lama",
+          "Berpenghasilan sendiri dan masih menyimpan luka lama"
+        ],
+        "answer_index": 3,
+        "explanation": "Tokoh perempuan versi baru mandiri secara finansial tetapi punya luka emosional masa lalu. Hidup mapan tidak membuatnya lepas dari beban batin, jadi kedua sisi itu hadir bersamaan.",
+        "evidence_quote": "Tokoh perempuan yang mandiri secara finansial tetapi memiliki luka emosional masa lalu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam versi modern cinta segitiga, dua orang masih bersaing untuk hati yang sama. Ke mana pusat konfliknya digeser?",
+        "options": [
+          "Ke jurang kelas sosial di antara para pesaing",
+          "Ke proses tiap tokoh tumbuh menjadi lebih dewasa",
+          "Ke adu sindiran yang jenaka di antara pesaing",
+          "Ke rahasia keluarga yang memisahkan ketiganya"
+        ],
+        "answer_index": 1,
+        "explanation": "Di balik persaingan memperebutkan hati, konflik versi baru berfokus pada pendewasaan diri masing-masing karakter. Sindiran jenaka dan humor segar adalah pembaruan untuk trope lain, yaitu enemies-to-lovers.",
+        "evidence_quote": "Konflik yang berfokus pada pendewasaan diri masing-masing karakter di balik persaingan memperebutkan hati.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu merekam seorang teman dengan gaya soft high-key. Wajahnya sudah cerah dan lembut, tetapi rambut hitamnya menyatu dengan tirai gelap. Apa yang perlu ditambahkan?",
+        "options": [
+          "Sedikit tint magenta pada gambar",
+          "Reflektor di bawah dagunya",
+          "Lampu kecil dari arah belakang",
+          "Softbox kedua di depan wajahnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Back light memisahkan rambut dari latar belakang dan memberi dimensi pada siluet. Reflektor bertugas melembutkan bayangan di bawah dagu, sedangkan tint magenta membuat warna kulit terlihat lebih segar.",
+        "evidence_quote": "Tempatkan lampu kecil di belakang subjek guna memisahkan rambut dari latar belakang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menganggap komedi romantis Korea sekadar tontonan ringan yang murahan. Kenyataan mana yang paling kuat membantahnya?",
+        "options": [
+          "Kualitas gambarnya memenuhi standar film layar lebar",
+          "Ceritanya kembali memakai konflik kelas sosial yang berat",
+          "Lokasi syutingnya berubah menjadi tujuan liburan populer",
+          "Situasinya diambil dari keseharian masyarakat perkotaan"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang diragukan adalah mutu garapannya, dan genre ini disajikan dengan kualitas produksi setara film blockbuster. Situasi sehari-hari dan lokasi yang menjadi tujuan wisata memang ada, tetapi keduanya tidak menjawab soal mutu.",
+        "evidence_quote": "mampu disajikan dengan kualitas produksi setara film *blockbuster*",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_era-digital-dan-aksesibilitas-global-2010-an.html": [
+      {
+        "question": "Sebuah situs kecil ingin menyediakan drama Korea dalam banyak bahasa dengan meniru cara khas Viki. Langkah mana yang paling sesuai?",
+        "options": [
+          "Mengajak penonton dari berbagai negara menggarap terjemahannya",
+          "Menerjemahkan dengan mesin lalu merapikannya di kantor",
+          "Mengontrak satu perusahaan penerjemah untuk semua bahasa",
+          "Membeli lisensi resmi lalu menutup biayanya dengan iklan"
+        ],
+        "answer_index": 0,
+        "explanation": "Viki memakai model berbasis komunitas: sukarelawan dari berbagai penjuru dunia menerjemahkan secara gotong royong. Lisensi resmi yang ditopang iklan adalah jalur DramaFever.",
+        "evidence_quote": "para sukarelawan dari berbagai penjuru dunia menerjemahkan dialog secara gotong royong",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum Netflix kuat di dunia, seorang investor ragu penonton Barat mau menonton drama Korea. Apa yang ditunjukkan pengalaman Viki dan DramaFever kepadanya?",
+        "options": [
+          "Peminatnya besar di Asia, sedangkan di Barat belum terlihat",
+          "Peminatnya ada asalkan dramanya dibuat ulang di Barat",
+          "Peminatnya sudah besar walau dialognya berbahasa asing",
+          "Peminatnya muncul setelah layanan besar membuka jalan"
+        ],
+        "answer_index": 2,
+        "explanation": "Kedua platform itu membuktikan ada permintaan besar untuk konten non-bahasa Inggris di wilayah Barat. Bukti itu muncul jauh sebelum Netflix mendominasi, jadi minatnya tidak menunggu pemain besar.",
+        "evidence_quote": "ada permintaan besar untuk konten non-bahasa Inggris di wilayah Barat, jauh sebelum Netflix mendominasi pasar global",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kesuksesan global digambarkan dengan rumus (Kualitas Produksi + Daya Tarik Visual) × Aksesibilitas Digital. Sebuah drama digarap sangat baik, tetapi aplikasinya sulit diakses di banyak negara. Apa yang dapat disimpulkan?",
+        "options": [
+          "Mutunya ikut turun karena akses bagian dari produksi",
+          "Mutunya tetap ada, tetapi pengaruhnya sulit berlipat",
+          "Mutunya makin menonjol karena penontonnya terbatas",
+          "Mutunya cukup untuk menutup akses yang lemah"
+        ],
+        "answer_index": 1,
+        "explanation": "Aksesibilitas berperan sebagai pengali, jadi akses yang membaik membuat efek kualitas berlipat ganda. Anggapan bahwa mutu bisa menutup akses yang lemah cocok untuk penjumlahan, sedangkan di sini hubungannya perkalian.",
+        "evidence_quote": "membuat efek dari **Kualitas Produksi** berlipat ganda",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah sebuah drama tayang, penonton di berbagai negara ramai-ramai makan ayam goreng dan minum bir seperti tokoh utamanya. Peristiwa ini paling tepat dibaca sebagai apa?",
+        "options": [
+          "Soft power yang bekerja lewat pilihan sehari-hari",
+          "Diplomasi resmi yang digerakkan kampanye pemerintah",
+          "Asimilasi budaya yang dipicu video reaksi di YouTube",
+          "Kerja komunitas penggemar yang bergotong royong"
+        ],
+        "answer_index": 0,
+        "explanation": "Tren chimaek dari My Love from the Star menunjukkan keputusan konsumsi penonton terpengaruh langsung oleh apa yang mereka lihat di layar. Pengaruh itu datang dari tokoh di layar, sedangkan kampanye formal pemerintah adalah jalur lain.",
+        "evidence_quote": "keputusan konsumsi penonton terpengaruh langsung oleh apa yang mereka lihat di layar kaca",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang produser ingin meniru keberanian cerita My Love from the Star. Rancangan mana yang paling dekat?",
+        "options": [
+          "Kisah cinta tragis di masa kerajaan yang setia pada catatan sejarah",
+          "Kisah cinta dua tentara di luar negeri dengan gambar sekelas bioskop",
+          "Kisah cinta jenaka di kota modern dengan hantu dari masa kerajaan",
+          "Kisah cinta jenaka di kota modern dengan dua pasangan sekaligus"
+        ],
+        "answer_index": 2,
+        "explanation": "Salah satu daya tarik drama ini adalah perpaduan genre yang berani: latar era Joseon, fiksi ilmiah bertema alien, dan komedi romantis modern. Menambah pasangan atau memperindah gambar tidak menghasilkan perpaduan seperti itu.",
+        "evidence_quote": "mencampurkan latar sejarah era Joseon, fiksi ilmiah bertema alien, dan komedi romantis modern",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa Descendants of the Sun dirampungkan seluruhnya sebelum episode pertamanya tayang?",
+        "options": [
+          "Agar biaya syuting di Yunani dapat ditekan",
+          "Agar lulus sensor China dan bisa tayang bersamaan di sana",
+          "Agar ratingnya di Korea bisa diperkirakan lebih awal",
+          "Agar semua episodenya bisa dirilis sekaligus di internet"
+        ],
+        "answer_index": 1,
+        "explanation": "Penayangan bersamaan di Korea dan China baru mungkin kalau dramanya lulus sensor ketat di China. Soal biaya, sistem ini justru memungkinkan anggaran besar yang terlihat pada gambarnya.",
+        "evidence_quote": "agar drama bisa lulus sensor ketat di China, sehingga memungkinkan penayangan bersamaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim terbiasa dengan syuting kejar tayang, lalu pindah ke sistem pre-production. Keleluasaan apa yang mereka lepaskan?",
+        "options": [
+          "Mengubah naskah mengikuti tanggapan penonton",
+          "Menyusun alur yang utuh sejak awal",
+          "Memakai anggaran besar untuk gambar yang megah",
+          "Mengambil adegan di lokasi luar negeri"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada kejar tayang, naskah masih bisa diubah berdasarkan reaksi penonton secara berkala. Kalau semua episode sudah selesai sebelum tayang, ruang itu tertutup, sedangkan anggaran besar dan lokasi luar negeri justru terlihat pada Descendants of the Sun.",
+        "evidence_quote": "memungkinkan tim penulis mengubah naskah berdasarkan reaksi berkala dari penonton",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penggemar di Jakarta aktif membahas drama Korea pada 2003, lalu masih aktif pada 2015. Perubahan apa yang paling ia rasakan dalam pergaulan antarpenggemar?",
+        "options": [
+          "Obrolannya makin terpusat pada penggemar senegaranya",
+          "Obrolannya menunggu ulasan dari media setempat",
+          "Obrolannya berpindah ke ruang keluarga di rumah",
+          "Obrolannya melebar ke penggemar dari negara lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada awal 2000-an interaksi penggemar terpecah per negara. Media sosial kemudian menjadi \"ruang keluarga digital\", tempat penggemar berdiskusi dan berbagi cuplikan secara langsung lintas negara.",
+        "evidence_quote": "| **Interaksi** | Terfragmentasi per negara | Komunitas global yang saling terkoneksi |",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Mana contoh dampak K-Drama yang sudah masuk ke sektor riil perekonomian?",
+        "options": [
+          "Tagar sebuah drama memenuhi lini masa",
+          "Video reaksi kreator Barat bermunculan",
+          "Rating sebuah drama menembus 30 persen",
+          "Petite France ramai didatangi turis asing"
+        ],
+        "answer_index": 3,
+        "explanation": "Kunjungan turis ke lokasi syuting dan lonjakan ekspor kosmetik adalah kegiatan ekonomi nyata. Rating, tagar, dan video reaksi menunjukkan kepopuleran di layar dan media sosial.",
+        "evidence_quote": "mendadak ramai dikunjungi turis asing",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat catatan penggemar ditemukan tanpa tanggal. Mana yang paling cocok berasal dari masa Hallyu 1.0?",
+        "options": [
+          "\"Aku di Prancis, membahas drama kejar tayang lewat media sosial\"",
+          "\"Aku di Jepang, menonton di aplikasi drama yang rampung sebelum tayang\"",
+          "\"Aku di Jepang, membeli DVD drama yang rampung sebelum tayang\"",
+          "\"Aku di Jepang, membeli DVD drama yang syutingnya kejar tayang\""
+        ],
+        "answer_index": 3,
+        "explanation": "Hallyu 1.0 ditandai tiga hal: media TV dan DVD, pasar regional Asia, dan syuting kejar tayang. Catatan lain memuat ciri Hallyu 2.0, seperti layanan streaming, media sosial, penonton di Eropa, atau drama yang rampung sebelum tayang.",
+        "evidence_quote": "| **Pasar Utama** | Regional Asia (Jepang, China, Asia Tenggara) | Global (Amerika Serikat, Amerika Latin, Eropa) |",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/08_revolusi-platform-ott-dan-produksi-original-2016-sekarang.html": [
+      {
+        "question": "Netflix hadir di Korea Selatan sejak 2016. Langkah mana yang membuatnya mulai mengubah cara drama Korea dibuat?",
+        "options": [
+          "Mengumpulkan drama lama dalam satu katalog",
+          "Ikut menanam modal pada drama orisinal",
+          "Bersaing dengan TVING dan Wavve",
+          "Membuka layanannya secara resmi di sana"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada awalnya Netflix hanya berperan sebagai perpustakaan konten. Perubahan besar datang ketika ia berinvestasi pada konten orisinal, jadi pembukaan layanan pada 2016 barulah pintu masuknya.",
+        "evidence_quote": "segalanya berubah ketika mereka mulai berinvestasi dalam **Original Content**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah naskah thriller yang ganjil ditolak stasiun televisi, lalu diterima platform OTT. Perbedaan apa yang paling menjelaskannya?",
+        "options": [
+          "OTT mencari kisah panjang 16 episode, televisi mencari kisah pendek",
+          "OTT bisa mengandalkan iklan, televisi bergantung pada uang langganan",
+          "OTT mengejar penonton keluarga, televisi mengejar penonton dewasa",
+          "OTT bisa membidik selera khusus, televisi perlu cocok untuk segala usia"
+        ],
+        "answer_index": 3,
+        "explanation": "Televisi ibarat prasmanan hotel yang menunya harus disukai anak-anak sampai lansia. OTT lebih mirip restoran khusus, tempat cerita yang spesifik dan eksperimental mendapat ruang.",
+        "evidence_quote": "| **Fokus Cerita** | Luas (Family-friendly) | Niche (Spesifik & Eksperimental) |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua tayangan sama-sama menampilkan tokoh yang menggenggam pisau. Di tayangan pertama pisaunya diburamkan, di tayangan kedua terlihat jelas. Dugaan mana yang paling masuk akal?",
+        "options": [
+          "Yang pertama dibuat untuk televisi, yang kedua untuk OTT",
+          "Yang pertama bergenre horor, yang kedua bergenre romansa",
+          "Yang pertama dibuat sesudah 2016, yang kedua sebelum 2016",
+          "Yang pertama dibuat untuk OTT, yang kedua untuk televisi"
+        ],
+        "answer_index": 0,
+        "explanation": "Stasiun televisi mengikuti aturan sensor KCSC yang ketat, termasuk memburamkan gambar tajam. Batas seperti ini jauh lebih longgar di OTT, yang juga menayangkan drama berating dewasa.",
+        "evidence_quote": "Aturan ketat di stasiun TV konvensional sering kali menyensor gambar tajam seperti pisau (sensor buram)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kualitas sinematik OTT diilustrasikan dengan rumus (Distribusi Global × Kebebasan Kreatif) + Anggaran. Misalkan nilainya berturut-turut 4, 2, dan 5. Apa yang terjadi kalau Kebebasan Kreatif naik menjadi 3?",
+        "options": [
+          "Hasilnya naik dari 11 menjadi 12",
+          "Hasilnya naik dari 28 menjadi 32",
+          "Hasilnya naik dari 13 menjadi 17",
+          "Hasilnya naik dari 14 menjadi 19"
+        ],
+        "answer_index": 2,
+        "explanation": "Mula-mula (4 × 2) + 5 = 13, lalu (4 × 3) + 5 = 17. Kenaikan satu angka menambah 4 karena kebebasan kreatif dikalikan distribusi global. Rumus ini hanya ilustrasi konsep, jadi angkanya pun rekaan.",
+        "evidence_quote": "\\text{K}_s = (\\text{D}_g \\times \\text{K}_k) + \\text{A}_u",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang penulis televisi menggarap serial OTT pertamanya. Naskahnya memuat banyak adegan santai seperti yang biasa ia tulis untuk tayangan mingguan. Penyesuaian mana yang paling sejalan dengan model OTT?",
+        "options": [
+          "Memangkas adegan itu supaya alurnya lebih cepat",
+          "Menambah adegan itu supaya tiap episode mencapai 60 menit",
+          "Menyebar adegan itu supaya penonton maraton bisa beristirahat",
+          "Memindahkan adegan itu ke awal supaya tokohnya lebih dikenal"
+        ],
+        "answer_index": 0,
+        "explanation": "Adegan pengisi biasa dipakai untuk mencukupi durasi 60 menit di televisi. Di OTT, alur berjalan lebih cepat dan adegan semacam itu dikurangi.",
+        "evidence_quote": "meminimalkan adegan pengisi (filler) yang biasa dipakai untuk mencukupi durasi 60 menit di TV konvensional",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Data sebuah platform menunjukkan thriller Korea banyak ditonton di Amerika Latin. Keputusan mana yang mencerminkan strategi hyper-localization Netflix?",
+        "options": [
+          "Mengalihkan dana ke genre yang belum digemari di sana",
+          "Mendanai versi buatan ulang dengan pemain Amerika Latin",
+          "Menambah dana untuk thriller Korea berikutnya",
+          "Menyunting thriller itu agar cocok untuk semua umur"
+        ],
+        "answer_index": 2,
+        "explanation": "Data minat penonton dipakai untuk menentukan arah pendanaan. Ketika thriller Korea terlihat digemari di suatu wilayah, dana untuk drama sejenis ditingkatkan.",
+        "evidence_quote": "platform langsung meningkatkan pendanaan untuk drama sejenis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jung Ho-yeon menjadi bintang global lewat Squid Game. Apa yang membuat rumah produksi di jalur OTT lebih berani memilih wajah baru sebagai pemeran utama?",
+        "options": [
+          "Dramanya disodorkan sesuai riwayat tontonan",
+          "Dramanya tidak terikat jaminan iklan televisi",
+          "Dramanya kelak dilanjutkan ke musim berikutnya",
+          "Dramanya hanya terdiri atas sedikit episode"
+        ],
+        "answer_index": 1,
+        "explanation": "Pendapatan OTT berasal dari langganan, sehingga pemilihan pemain tidak terikat pada jaminan iklan televisi nasional. Jumlah episode yang lebih sedikit memang ciri OTT, tetapi tidak menjadi alasan keberanian ini.",
+        "evidence_quote": "Karena tidak terikat pada jaminan iklan televisi nasional, rumah produksi berani menaruh wajah-wajah baru sebagai pemeran utama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sistem rekomendasi sederhana hanya mengenal dua pola: thriller gelap dan romansa modern. Seorang penonton baru punya riwayat berisi acara memasak. Apa yang paling wajar disodorkan sistem itu?",
+        "options": [
+          "Judul romansa yang suasananya ringan",
+          "Judul thriller yang paling baru rilis",
+          "Judul yang populer secara global",
+          "Judul campuran thriller dan romansa"
+        ],
+        "answer_index": 2,
+        "explanation": "Sistem mencocokkan riwayat dengan pola yang dikenalnya. Kalau belum ada yang cocok, yang disodorkan adalah pilihan populer global, misalnya Kingdom. Romansa atau thriller baru muncul kalau riwayatnya mengarah ke sana.",
+        "evidence_quote": "| Belum cocok dengan kedua pola itu | *Kingdom*, sebagai pilihan populer global |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Drama garapan sebuah rumah produksi lokal meledak di puluhan negara lewat platform global, tetapi pemasukan rumah produksi itu tidak ikut bertambah. Penyebab mana yang paling mungkin?",
+        "options": [
+          "Dramanya kalah bersaing dengan stasiun lokal",
+          "Hak kekayaan intelektualnya dipegang platform",
+          "Penontonnya membayar langganan, tanpa iklan",
+          "Anggaran dramanya terlalu besar untuk ditutup"
+        ],
+        "answer_index": 1,
+        "explanation": "Platform global kerap menguasai hak kekayaan intelektual sepenuhnya, sehingga rumah produksi tidak mendapat royalti tambahan. Tim Squid Game mengalaminya pada musim pertama.",
+        "evidence_quote": "kepemilikan kekayaan intelektual (IP rights) kerap dikuasai sepenuhnya oleh platform global",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "K-Drama kini dinilai sejajar dengan produksi Hollywood. Pertanyaan apa yang ikut muncul akibat perkembangan itu?",
+        "options": [
+          "Mampukah K-Drama menarik penonton di luar Asia?",
+          "Mampukah K-Drama mengangkat sisi gelap masyarakat?",
+          "Mampukah K-Drama menandingi mutu gambar film?",
+          "Mampukah K-Drama menjaga ciri khasnya sendiri?"
+        ],
+        "answer_index": 3,
+        "explanation": "Pengaruh gaya produksi global memicu diskusi tentang jati diri K-Drama. Tiga hal lainnya sudah terjawab: penontonnya sudah global, genre beraninya sudah lahir, dan mutu gambarnya mendekati film layar lebar.",
+        "evidence_quote": "apakah K-Drama mampu mempertahankan jati diri khasnya di tengah pengaruh gaya produksi global",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_diversifikasi-konten-adaptasi-webtoon-dan-eksperimen-genre.html": [
+      {
+        "question": "Mana rencana yang paling tepat disebut One Source Multi-Use (OSMU)?",
+        "options": [
+          "Satu drama ditayangkan di televisi, OTT, dan bioskop",
+          "Satu platform mendanai drama, film, dan gim yang berbeda kisah",
+          "Tiga webtoon dilebur menjadi satu drama baru",
+          "Satu kisah webtoon digarap menjadi drama, film, dan gim"
+        ],
+        "answer_index": 3,
+        "explanation": "Inti OSMU adalah satu kekayaan intelektual yang dikembangkan ke berbagai format media. Menayangkan drama yang sama di banyak tempat hanya menambah saluran, sebab formatnya tetap satu.",
+        "evidence_quote": "satu *intellectual property* (IP) dikembangkan ke berbagai format media",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Membuat drama dari webtoon diibaratkan membangun rumah dengan cetak biru yang sudah diperiksa ribuan arsitek. Apa yang dimaksud dengan pemeriksaan itu?",
+        "options": [
+          "Platform sudah menghitung biaya produksinya",
+          "Sutradara sudah menyetujui semua gambarnya",
+          "Pembaca sudah lebih dulu menguji ceritanya",
+          "Kreator sudah menyusun naskah untuk syuting"
+        ],
+        "answer_index": 2,
+        "explanation": "Ribuan arsitek dalam perumpamaan ini adalah para pembaca. Cerita yang sudah terbukti disukai membuat risiko kegagalannya lebih kecil dibandingkan memulai tanpa perencanaan matang.",
+        "evidence_quote": "membangun rumah dengan cetak biru yang sudah divalidasi oleh ribuan arsitek (pembaca)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang sutradara baru saja beralih dari naskah asli ke proyek adaptasi webtoon. Bagian pekerjaan mana yang menjadi lebih ringan baginya?",
+        "options": [
+          "Menghidupkan monster dengan efek visual yang rumit",
+          "Merancang gambar adegan dan mencari sosok pemain",
+          "Melatih gerak pemain bersama koreografer tari",
+          "Menyaring tema tabu yang diangkat oleh ceritanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Webtoon menyediakan acuan visual yang jelas untuk sinematografi dan casting. Efek visual tetap perlu digarap, seperti pada Sweet Home, walau gambarnya sudah ada di webtoon.",
+        "evidence_quote": "memiliki acuan visual yang jelas untuk merancang sinematografi dan menentukan proses *casting*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim menggarap kisah pahlawan super yang penuh unsur budaya Korea dan ingin bersaing dengan produksi Hollywood. Pelajaran apa yang bisa diambil dari Moving?",
+        "options": [
+          "Unsur lokalnya cocok untuk pasar Korea, versi dunianya dibuat terpisah",
+          "Unsur lokalnya perlu dikurangi supaya ceritanya mudah diikuti dunia",
+          "Unsur lokalnya bisa dipertahankan tanpa kehilangan daya saing",
+          "Unsur lokalnya cukup tampil di kostum, ceritanya mengikuti pola Hollywood"
+        ],
+        "answer_index": 2,
+        "explanation": "Moving membuktikan bahwa kisah superhero bermuatan kearifan lokal mampu bersaing dengan skala produksi Hollywood. Jadi mengurangi warna lokal tidak menjadi syarat untuk bersaing.",
+        "evidence_quote": "kisah *superhero* bermuatan kearifan lokal mampu bersaing dengan skala produksi Hollywood",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim ingin menyegarkan kisah zombi dengan cara yang ditempuh Kingdom. Rancangan mana yang paling dekat?",
+        "options": [
+          "Perebutan takhta di kerajaan kuno yang penuh pengkhianatan",
+          "Wabah mengerikan di kerajaan kuno yang membuat tabib kewalahan",
+          "Wabah mengerikan di sekolah yang sedang menggelar ujian akhir",
+          "Wabah mengerikan di kota masa depan yang serba digital"
+        ],
+        "answer_index": 1,
+        "explanation": "Kingdom mengawinkan latar sejarah Joseon dengan unsur medical horror. Wabah di sekolah atau kota masa depan kehilangan latar sejarahnya, sedangkan perebutan takhta saja kehilangan horor medisnya.",
+        "evidence_quote": "Mengawinkan latar sejarah Dinasti Joseon dengan elemen *medical horror* yang mencekam",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Squid Game menaruh adegan yang brutal di ruangan berwarna pastel cerah. Untuk apa pilihan warna itu?",
+        "options": [
+          "Menimbulkan efek psikologis lewat suasana yang bertabrakan",
+          "Melunakkan kekerasannya supaya memenuhi aturan televisi",
+          "Menandai bahwa ceritanya berlangsung di masa kecil tokohnya",
+          "Menutupi keterbatasan efek visual pada adegan yang rumit"
+        ],
+        "answer_index": 0,
+        "explanation": "Warna yang manis berlawanan dengan kekerasannya, dan pertentangan itu menciptakan efek psikologis bagi penonton. Drama ini tayang saat OTT sudah melonggarkan batas, jadi warna itu tidak dipilih demi aturan televisi.",
+        "evidence_quote": "kontras dengan adegan kekerasan brutal, menciptakan efek psikologis bagi penonton",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Permainan anak-anak Korea dalam Squid Game asing bagi sebagian besar penonton dunia, tetapi dramanya tetap mengena. Apa yang menjembataninya?",
+        "options": [
+          "Kemiripan permainan itu dengan permainan negara lain",
+          "Basis pembaca webtoon yang sudah mengenal permainannya",
+          "Isu kesenjangan sosial yang menyertai permainan itu",
+          "Aturan permainan yang disesuaikan dengan versi Barat"
+        ],
+        "answer_index": 2,
+        "explanation": "Unsur lokal itu dibenturkan dengan isu yang dipahami di mana-mana, yaitu kesenjangan sosial. Permainannya tetap khas Korea, jadi daya jangkaunya datang dari tema yang dibawanya.",
+        "evidence_quote": "bisa beresonansi secara universal ketika dibenturkan dengan isu kesenjangan sosial",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Popularitas drama eksperimental dirumuskan sebagai (Kearifan Lokal × Tema Universal) + Kualitas Produksi. Sebuah drama kaya unsur lokal, tetapi nilai tema universalnya nol. Apa yang terjadi menurut rumus itu?",
+        "options": [
+          "Popularitasnya setara dengan nilai unsur lokalnya saja",
+          "Popularitasnya hanya bertumpu pada kualitas produksi",
+          "Popularitasnya bertumpu pada unsur lokal dan produksi",
+          "Popularitasnya menjadi nol walau produksinya bagus"
+        ],
+        "answer_index": 1,
+        "explanation": "Perkalian dengan nol menghapus sumbangan unsur lokal, sehingga yang tersisa hanya kualitas produksi. Popularitasnya tidak ikut menjadi nol karena kualitas produksi ditambahkan di luar tanda kurung.",
+        "evidence_quote": "\\text{Popularitas} = (\\text{Kearifan Lokal} \\times \\text{Tema Universal}) + \\text{Kualitas Produksi OTT}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kartu penilaian sebuah webtoon mencatat 1,5 juta pembaca aktif per bulan dan skor sentiment analysis 0,85. Apa arti skor 0,85 itu?",
+        "options": [
+          "Tanggapan pembacanya positif",
+          "Kisahnya cocok untuk serial 8 episode",
+          "Jumlah pembacanya terus naik",
+          "Sebagian besar pembacanya tamat membaca"
+        ],
+        "answer_index": 0,
+        "explanation": "Keterangan kartu itu menyebut skor 0,85 menunjukkan respons pembaca yang positif, sehingga webtoonnya menjadi kandidat kuat untuk diproduksi. Besarnya khalayak terbaca dari angka lain, yaitu jumlah pembaca aktif.",
+        "evidence_quote": "menunjukkan respons pembaca yang positif, menjadikannya kandidat kuat untuk masuk ke tahap produksi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah thriller dibuka dengan penangkapan tokohnya, mundur ke masa kecilnya, lalu kembali ke ruang interogasi. Apa yang ingin dicapai penulis dengan susunan ini?",
+        "options": [
+          "Kesempatan menampilkan riasan efek khusus",
+          "Ruang bagi aktor untuk mendalami method acting",
+          "Kesetiaan pada urutan panel di webtoon asalnya",
+          "Ketegangan yang dinamis seperti di film layar lebar"
+        ],
+        "answer_index": 3,
+        "explanation": "Alur maju-mundur atau non-linear narrative dipakai untuk membangun ketegangan dinamis. Akting yang lebih intens dan riasan efek khusus juga ikut berkembang, tetapi keduanya menyangkut aktor dan kru teknis.",
+        "evidence_quote": "menerapkan alur maju-mundur yang rumit untuk membangun ketegangan dinamis layaknya film layar lebar",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_ekosistem-produksi-peran-penulis-skenario-dan-strategi-ost.html": [
+      {
+        "question": "Dalam sebuah proyek film Hollywood dan sebuah proyek drama Korea, tim berselisih soal arah cerita. Siapa yang lazimnya memegang keputusan akhir di masing-masing proyek?",
+        "options": [
+          "Sutradara di Hollywood, aktor utama di Korea",
+          "Penulis skenario di Hollywood, sutradara di Korea",
+          "Sutradara di Hollywood, penulis skenario di Korea",
+          "Sutradara di Hollywood, begitu juga di Korea"
+        ],
+        "answer_index": 2,
+        "explanation": "Hollywood mengenal sistem auteur yang menempatkan sutradara sebagai pengambil keputusan utama. Di dunia K-Drama, kendali tertinggi ada pada penulis skenario.",
+        "evidence_quote": "di dunia K-Drama, penulis skenario memegang kendali tertinggi",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang penulis ternama menyelesaikan naskah drama barunya. Kewenangan mana yang lazim ia miliki berkat namanya?",
+        "options": [
+          "Menata sajian akhir gambarnya di lokasi",
+          "Memilih sutradara yang akan menggarapnya",
+          "Mengarahkan musik agar penonton larut",
+          "Mengatur jadwal rilis tiap lagu temanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Penulis bernama besar berhak memilih sutradara yang dirasa cocok. Jadwal rilis lagu diurus pihak produksi, suasana audio dijaga pengarah musik, dan sajian gambarnya bagian sutradara.",
+        "evidence_quote": "Penulis dengan nama besar berhak memilih sutradara yang dirasa cocok untuk menggarap naskah mereka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Produksi drama diibaratkan restoran mewah. Sebuah drama punya aktor hebat dan penyajian indah, tetapi hasilnya hambar. Bagian mana yang paling mungkin lemah?",
+        "options": [
+          "Resep dari kepala juru masak",
+          "Bahan yang masuk ke dapur",
+          "Kerja pramusaji di ruang makan",
+          "Penataan ruang makannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Resep melambangkan naskah, dan kepala juru masaknya adalah penulis skenario. Aktor adalah bahan masakan dan sutradara adalah pramusaji yang menata ruangan, padahal dua bagian itu sudah baik.",
+        "evidence_quote": "Tanpa resep yang kuat, bahan berkualitas tinggi sekalipun akan terasa hambar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ide yang sama, perawat yang jatuh cinta kepada pasiennya, digarap oleh Kim Eun-sook dan Noh Hee-kyung. Perbedaan apa yang paling mungkin tampak?",
+        "options": [
+          "Versi Kim Eun-sook peka dan sederhana, versi Noh Hee-kyung ganjil dan jenaka",
+          "Versi Kim Eun-sook puitis dan megah, versi Noh Hee-kyung menggali luka batin",
+          "Versi Kim Eun-sook menggali luka batin, versi Noh Hee-kyung puitis dan megah",
+          "Versi Kim Eun-sook puitis dan megah, versi Noh Hee-kyung ganjil dan jenaka"
+        ],
+        "answer_index": 1,
+        "explanation": "Kim Eun-sook dikenal dengan dialog puitis dalam romansa komedi yang megah, sedangkan Noh Hee-kyung dengan humanisme yang peka dan pemulihan luka batin. Premis unik yang dikemas dengan humor segar menjadi ciri Park Ji-eun.",
+        "evidence_quote": "Sentuhan humanisme yang peka, berfokus pada pemulihan luka batin dan kesehatan mental.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hampir semua pemain sebuah drama baru belum terkenal. Poster promosinya hanya cukup untuk menonjolkan satu nama. Nama siapa yang paling mungkin menarik penonton Korea?",
+        "options": [
+          "Manajer yang mengatur jadwal produksinya",
+          "Sutradara yang menata penyajian gambarnya",
+          "Penulis yang meracik naskah ceritanya",
+          "Pengarah musik yang menata suasananya"
+        ],
+        "answer_index": 2,
+        "explanation": "Di Korea, penulis andalan punya penggemar yang siap mengikuti karya terbarunya, seperti penggemar aktor. Reputasi penulis pun sering menjadi dasar memilih tontonan. Menonjolkan sutradara lebih sejalan dengan sistem auteur di Hollywood.",
+        "evidence_quote": "penulis andalan memiliki barisan penggemar setia yang siap mengikuti karya terbarunya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sejak episode pertama, satu lagu diputar setiap kali kedua tokoh utama berpapasan. Di episode kesepuluh, intro lagu itu terdengar saat layar masih gelap. Reaksi penonton mana yang diharapkan?",
+        "options": [
+          "Rasa penasarannya timbul karena adegannya tak tertebak",
+          "Perasaannya mereda karena lagunya sudah terlalu akrab",
+          "Perasaannya terbangun walau adegannya belum mulai",
+          "Perhatiannya beralih dari cerita ke lirik lagunya"
+        ],
+        "answer_index": 2,
+        "explanation": "Pengulangan lagu pada momen tertentu membuat intro saja cukup untuk membangunkan memori emosional. Pendekatan Pavlovian ini memanfaatkan keakraban, jadi lagu yang sering diulang justru menjadi pemicu perasaan.",
+        "evidence_quote": "ketika mendengar intro lagunya saja, memori emosional penonton akan langsung terbangun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah drama punya delapan lagu tema yang sudah selesai direkam, tetapi hanya satu yang dirilis tiap minggu. Apa tujuan strategi ini?",
+        "options": [
+          "Menunggu cerita selesai supaya lagunya selaras",
+          "Menjaga drama tetap hadir di tangga musik",
+          "Menyesuaikan lirik dengan komentar penonton",
+          "Memastikan tiap lagu dinyanyikan vokalis ternama"
+        ],
+        "answer_index": 1,
+        "explanation": "Rilis berkala Part 1, Part 2, dan seterusnya membuat drama terus punya lagu baru di tangga musik digital. Vokalis ternama dan lirik yang selaras adalah strategi lain dengan tujuan yang berbeda.",
+        "evidence_quote": "untuk menjaga eksistensi drama di tangga musik digital",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penulis lirik mendapat pesanan lagu tema untuk adegan perpisahan dua sahabat. Sejalan dengan strategi OST K-Drama, apa yang sebaiknya dibawa liriknya?",
+        "options": [
+          "Isi hati yang tidak diucapkan tokohnya",
+          "Pesan moral yang ingin diajarkan dramanya",
+          "Gambaran tempat kedua tokohnya berpisah",
+          "Ringkasan kejadian dari episode sebelumnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Lirik sengaja ditulis untuk mewakili perasaan yang tidak keluar lewat dialog. Dengan begitu, lagunya ikut membawa cerita tokoh. Ringkasan kejadian atau gambaran tempat belum menyampaikan perasaan itu.",
+        "evidence_quote": "Lirik lagu sengaja ditulis untuk mewakili isi hati karakter yang tidak terucap lewat dialog langsung.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Musik berperan besar dalam Goblin maupun Hospital Playlist. Apa yang membedakan pemakaiannya?",
+        "options": [
+          "Goblin membawakan ulang lagu lama, Hospital Playlist memadukan rap dan vokal",
+          "Goblin menjadikan lagu motor cerita, Hospital Playlist menjadikannya latar suasana",
+          "Goblin menjadikan pemainnya sebuah band, Hospital Playlist mengundang penyanyi luar",
+          "Goblin memakai lagu pengiring, Hospital Playlist membuat tokohnya bermain musik"
+        ],
+        "answer_index": 3,
+        "explanation": "Stay With Me mengiringi Goblin dan menjadi identitasnya. Di Hospital Playlist, para pemeran dilatih menjadi band yang membawakan lagu lama, sehingga musiknya ikut menggerakkan cerita.",
+        "evidence_quote": "melatih para pemeran utama agar benar-benar bisa membawakan aransemen musik tersebut sebagai sebuah band",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang manajer produksi mengusulkan anggaran lagu tema dihapus karena \"lagu hanya pemanis adegan\". Sanggahan mana yang paling kuat?",
+        "options": [
+          "Lagu tema mengarahkan alur sejak naskah mulai ditulis",
+          "Lagu tema dapat menggantikan naskah yang logikanya lemah",
+          "Lagu tema menentukan pemain dan sutradara yang akan dipilih",
+          "Lagu tema membangun citra drama dan mendatangkan pendapatan"
+        ],
+        "answer_index": 3,
+        "explanation": "OST berfungsi sebagai identitas sekaligus sumber pemasukan lewat platform musik digital. Lagu yang kuat tetap tidak menggantikan naskah, sebab kualitas drama bertumpu pada keseimbangan narasi dan suasana audio.",
+        "evidence_quote": "Lagu tema dikembangkan untuk membangun citra drama sekaligus menjadi sumber pendapatan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_dampak-budaya-diplomasi-soft-power-dan-masa-depan-k-drama.html": [
+      {
+        "question": "Negara A mengancam membatasi impor dari negara B sampai B mengubah kebijakannya. Tidak ada tentara yang dikerahkan. Mengapa cara ini tetap tergolong hard power?",
+        "options": [
+          "Paksaan lewat jalur ekonomi tergolong hard power",
+          "Kebijakan luar negeri suatu negara tergolong hard power",
+          "Pengaruh yang datang dari pemerintah tergolong hard power",
+          "Urusan dagang antarnegara tergolong hard power"
+        ],
+        "answer_index": 0,
+        "explanation": "Hard power mencakup paksaan militer maupun ekonomi, dan ancaman tadi bekerja seperti palu. Kebijakan luar negeri sendiri bisa menjadi sumber soft power kalau pengaruhnya datang dari daya tarik.",
+        "evidence_quote": "tanpa menggunakan paksaan militer atau ekonomi (*hard power*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dulu seorang warga asing membayangkan Korea Selatan sebagai negeri bekas perang. Setelah menonton beberapa drama, ia membayangkan kota yang modern dan romantis. Dampak mana yang paling tepat menggambarkannya?",
+        "options": [
+          "Tumbuhnya tren set-jetting",
+          "Terbentuknya jembatan budaya",
+          "Pulihnya citra nasional",
+          "Berjalannya efek pengganda"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang berubah adalah pandangan orang tentang negara itu, jadi ini soal citra nasional. Jembatan budaya merujuk pada pendekatan tidak resmi di wilayah yang hubungan politiknya tegang.",
+        "evidence_quote": "mengubah persepsi publik global dari negara bekas perang menjadi negara modern yang modis dan romantis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rangkaian peristiwa mana yang paling tepat menggambarkan efek pengganda dari sebuah drama?",
+        "options": [
+          "Turis berdatangan, kotanya terkenal, lalu dipilih sebagai lokasi syuting",
+          "Drama laris, mi instan di dalamnya diburu, lalu turis berdatangan",
+          "Ekspor mi instan naik, pabriknya untung, lalu mendanai sebuah drama",
+          "Drama laris, musim keduanya dibuat, lalu penontonnya bertambah"
+        ],
+        "answer_index": 1,
+        "explanation": "Efek pengganda bermula dari keberhasilan drama, lalu merambat ke ekspor makanan, kosmetik, dan pariwisata. Rangkaian yang berawal dari ekspor atau turis membalik arah sebabnya.",
+        "evidence_quote": "Keberhasilan sebuah serial drama secara berantai memicu peningkatan ekspor produk",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang berlibur ke Korea Selatan. Siapa yang sedang melakukan set-jetting?",
+        "options": [
+          "Yang ke Pohang demi melihat latar Hometown Cha-Cha-Cha",
+          "Yang ke Incheon demi menemui aktor pada acara penggemar",
+          "Yang ke Seoul demi memborong kosmetik yang dipakai aktris",
+          "Yang ke Busan demi mencicipi makanan yang muncul di drama"
+        ],
+        "answer_index": 0,
+        "explanation": "Set-jetting berarti sengaja mendatangi lokasi syuting drama favorit. Berburu kosmetik atau makanan dari drama juga dampak Hallyu, tetapi yang dikejar adalah produknya.",
+        "evidence_quote": "fenomena ketika pelancong sengaja mendatangi lokasi syuting drama favorit mereka",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Naskah sebuah drama meminta adegan di padang pasir, sedangkan seluruh kru harus tetap berada di Seoul. Teknologi mana yang paling sesuai?",
+        "options": [
+          "Metaverse yang diisi avatar para tokohnya",
+          "De-aging yang dipadukan dengan kilas balik",
+          "Dinding LED yang dipadukan dengan mesin gim",
+          "Deepfake yang dipasang pada pemeran utama"
+        ],
+        "answer_index": 2,
+        "explanation": "Studio produksi virtual menggabungkan LED wall dengan mesin gim seperti Unreal Engine untuk merekayasa lokasi di dalam studio. De-aging dan deepfake mengubah tampilan aktor, sedangkan masalah di sini adalah tempatnya.",
+        "evidence_quote": "lokasi mana pun di belahan dunia lain dapat direkayasa secara langsung di dalam studio di Seoul",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah drama ditawarkan ke negara lain dalam dua versi: sulih suara oleh pengisi suara setempat dan AI dubbing. Apa keistimewaan versi AI dubbing?",
+        "options": [
+          "Alur ceritanya disesuaikan dengan selera penonton setempat",
+          "Suara aktor aslinya dibuat lebih muda untuk kilas balik",
+          "Warna suara aktor aslinya ditiru dalam bahasa lain",
+          "Aktor aslinya merekam ulang dialog dalam bahasa lain"
+        ],
+        "answer_index": 2,
+        "explanation": "AI dubbing meniru suara asli aktor dan menerjemahkannya ke berbagai bahasa dengan emosi yang tetap terjaga. Penyesuaian alur dengan selera penonton adalah penerapan AI yang lain, yaitu pada penulisan.",
+        "evidence_quote": "mampu meniru suara asli aktor dan menerjemahkannya ke berbagai bahasa dengan emosi yang tetap terjaga",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua hal dibicarakan dalam masa depan K-Drama: aktor senior memerankan dirinya saat muda lewat de-aging, dan penggemar bercengkerama dengan avatar tokoh di metaverse. Bagaimana status keduanya digambarkan?",
+        "options": [
+          "Keduanya sudah menjadi bagian rutin dari produksi drama",
+          "Keduanya masih berupa rencana yang menunggu teknologinya",
+          "Pertemuan dengan avatar sudah dipakai, de-aging masih dinantikan",
+          "De-aging sudah dipakai, pertemuan dengan avatar masih dinantikan"
+        ],
+        "answer_index": 3,
+        "explanation": "Penerapan AI di balik layar, termasuk de-aging, disebut sudah menjadi kenyataan. Interaksi di metaverse digambarkan sebagai perkembangan dalam waktu dekat.",
+        "evidence_quote": "Dalam waktu dekat, interaksi kita dengan drama favorit tidak akan lagi bersifat satu arah.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Penonton bisa mengeklik jaket seorang tokoh di layar, lalu membelinya saat itu juga. Selain penjualan, apa yang diperoleh produser dari V-commerce ini?",
+        "options": [
+          "Hak memakai wajah aktor untuk iklan berikutnya",
+          "Bukti kepemilikan digital atas busana yang dikenakan tokoh",
+          "Saran alur cerita yang disukai algoritma platform",
+          "Data langsung tentang benda yang menarik minat penonton"
+        ],
+        "answer_index": 3,
+        "explanation": "Setiap klik memberi data waktu nyata tentang elemen visual yang diminati pemirsa. Kepemilikan digital atas busana tokoh berkaitan dengan NFT, sedangkan saran alur datang dari perangkat AI.",
+        "evidence_quote": "menyuplai data waktu nyata (*real-time data*) bagi produser mengenai elemen visual apa saja yang paling diminati pemirsa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah studio memakai AI untuk menghadirkan suara dan wajah seorang aktor di drama baru, padahal aktor itu tidak ikut syuting. Persoalan mana yang paling langsung muncul?",
+        "options": [
+          "Keseragaman konten yang menenggelamkan karya baru",
+          "Sengketa hak kekayaan intelektual dan royalti",
+          "Kejenuhan pasar karena judul yang terlalu banyak",
+          "Benturan antara orisinalitas cerita dan algoritma"
+        ],
+        "answer_index": 1,
+        "explanation": "Mereplikasi visual dan suara aktor memicu sengketa tentang siapa yang berhak dan siapa yang dibayar. Benturan orisinalitas dengan algoritma muncul saat ceritanya yang didikte oleh AI.",
+        "evidence_quote": "maraknya penggunaan AI untuk mereplikasi visual dan suara aktor, memicu sengketa rumit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah studio kecil tidak sanggup membeli teknologi virtual terbaru dan khawatir dramanya kalah di pasar dunia. Tanggapan mana yang paling sejalan dengan pandangan tentang masa depan K-Drama?",
+        "options": [
+          "Ia bisa mengejar dengan menyerahkan alur cerita kepada AI",
+          "Ia akan tertinggal karena teknologi menentukan minat dunia",
+          "Ia sebaiknya menunggu sampai harga teknologinya terjangkau",
+          "Ia tetap punya peluang lewat cerita yang menyentuh emosi"
+        ],
+        "answer_index": 3,
+        "explanation": "Teknologi dipandang sebagai sarana penunjang, sedangkan daya tarik K-Drama bersandar pada kemampuannya menyentuh emosi. Menyerahkan alur sepenuhnya kepada AI justru dikhawatirkan menghilangkan keunikan cerita.",
+        "evidence_quote": "akan selalu bersandar pada kemampuannya menyentuh emosi penonton",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

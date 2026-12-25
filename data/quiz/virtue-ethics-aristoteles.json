@@ -1,0 +1,1589 @@
+{
+  "book": "virtue-ethics-aristoteles",
+  "chapters": {
+    "content/01_pengantar-etika-kebajikan-menjadi-pribadi-yang-baik.html": [
+      {
+        "question": "Seorang pemuda mengembalikan dompet yang ia temukan di jalan. Penilaian mana yang memakai sudut pandang etika kebajikan?",
+        "options": [
+          "Perbuatan itu mencerminkan watak orang yang melakukannya",
+          "Perbuatan itu menghindarkan pemilik dompet dari kerugian besar",
+          "Perbuatan itu memenuhi kewajiban mengembalikan milik orang lain",
+          "Perbuatan itu layak dijadikan aturan bagi setiap penemu dompet"
+        ],
+        "answer_index": 0,
+        "explanation": "Pusat perhatian etika kebajikan ada pada pelakunya. Penilaian lewat kewajiban atau aturan termasuk deontologi, sedangkan penilaian lewat akibat bagi pemilik dompet termasuk utilitarianisme.",
+        "evidence_quote": "| **Pusat Perhatian** | Tindakan (Action) | Pelaku (Agent) |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang warga menaati setiap hukum yang berlaku. Mengapa etika kebajikan belum tentu menyebutnya orang baik?",
+        "options": [
+          "Kepatuhannya belum disertai pengetahuan tentang alasan di balik tiap hukum",
+          "Kepatuhannya belum tentu mendatangkan manfaat terbesar bagi orang banyak",
+          "Kepatuhannya masih mungkin berbenturan dengan aturan lain yang lebih tinggi",
+          "Kepatuhannya belum memperlihatkan kecenderungan batin dan motivasinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang baik memiliki disposisi batin untuk melakukan hal yang benar dengan waktu, cara, dan motivasi yang tepat. Ukuran ini lebih luas daripada patuh pada hukum. Menuntut manfaat terbesar berarti berpindah ke ukuran utilitarianisme.",
+        "evidence_quote": "Menjadi baik bermakna memiliki **disposisi batin** (kecenderungan) untuk melakukan hal yang benar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kalimat \"kita adalah apa yang kita kerjakan berulang kali\" tercetak di sebuah poster dengan nama Aristoteles di bawahnya. Koreksi mana yang tepat?",
+        "options": [
+          "Kalimat itu ditulis murid Aristoteles, lalu disunting Will Durant",
+          "Kalimat itu ditulis Will Durant saat meringkas etika Aristoteles",
+          "Kalimat itu ditulis Will Durant saat membantah etika Aristoteles",
+          "Kalimat itu ditulis Aristoteles, lalu diterjemahkan Will Durant"
+        ],
+        "answer_index": 1,
+        "explanation": "Will Durant menulisnya dalam The Story of Philosophy (1926) sebagai ringkasan etika Aristoteles. Gagasannya memang tentang Aristoteles, tetapi susunan katanya milik Durant, jadi ia lebih dari sekadar penerjemah.",
+        "evidence_quote": "Penulisnya sebenarnya Will Durant, yang meringkas etika Aristoteles dalam *The Story of Philosophy* (1926).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang guru baru mengajar persis mengikuti naskah. Ketika listrik padam dan naskahnya tak bisa dibuka, kelasnya kacau, sedangkan guru senior di sebelah tetap mengajar lancar. Guru senior itu menggambarkan apa dalam etika kebajikan?",
+        "options": [
+          "Watak terlatih yang menuntun tindakan dari dalam",
+          "Aturan lengkap yang sudah dihafal di luar kepala",
+          "Perhitungan cepat atas hasil terbaik bagi para murid",
+          "Bakat bawaan yang membuat latihan tidak diperlukan"
+        ],
+        "answer_index": 0,
+        "explanation": "Guru senior mirip koki maestro yang indra perasanya sudah terlatih sehingga ia jarang membuka resep. Kalau yang diandalkan hanya hafalan aturan, ia masih bekerja seperti koki pemula, hanya saja bukunya ada di kepala.",
+        "evidence_quote": "Ia jarang membuka buku resep karena indra perasanya sudah terlatih tajam.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Apa alasan etika kebajikan lebih mengandalkan latihan watak daripada menyusun buku aturan yang makin tebal?",
+        "options": [
+          "Aturan hanya menghitung hasil akhir dan melupakan kewajiban manusia",
+          "Watak lebih cepat terbentuk daripada waktu untuk mempelajari aturan",
+          "Aturan disusun orang lain sehingga tidak mengikat diri kita sendiri",
+          "Kehidupan terlalu rumit untuk ditampung dalam satu buku petunjuk"
+        ],
+        "answer_index": 3,
+        "explanation": "Aturan yang kaku sering kali tidak memadai karena dunia terlalu kompleks. Orang yang terlatih jujur, berani, dan murah hati diharapkan menemukan keputusan yang benar dari dalam dirinya. Latihan watak sendiri butuh proses, jadi alasannya tidak terletak pada kecepatan.",
+        "evidence_quote": "aturan kaku sering kali tidak memadai karena dunia terlalu kompleks untuk dimasukkan dalam satu buku petunjuk",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah sekolah ingin membuat program moral dengan metode etika kebajikan. Rancangan mana yang paling cocok?",
+        "options": [
+          "Siswa menyusun tata tertib bersama lalu menandatangani kesepakatannya",
+          "Siswa menghitung manfaat dan kerugian sebelum mengambil keputusan kelas",
+          "Siswa rutin berbagi tugas dan mengakui kesalahan dalam kegiatan harian",
+          "Siswa membahas prinsip moral lalu menguji logikanya dalam diskusi"
+        ],
+        "answer_index": 2,
+        "explanation": "Metode etika kebajikan adalah melatih kebiasaan dan watak, sehingga siswa perlu mengulang tindakan baiknya. Diskusi prinsip dan logika lebih dekat dengan metode etika aturan.",
+        "evidence_quote": "| **Metode** | Mengikuti prinsip/logika | Melatih kebiasaan dan watak |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu bertanya apakah cerpennya membingungkan, dan memang begitu. Penganut aturan ketat dan pribadi berkebajikan sama-sama tidak akan berbohong. Apa yang khas dari cara pribadi berkebajikan menjawab?",
+        "options": [
+          "Menyampaikan kelebihannya dulu supaya kekurangannya tersamar",
+          "Menyampaikan kekurangannya dengan empati agar temannya maju",
+          "Menyampaikan kekurangannya karena jujur itu wajib",
+          "Menyampaikan kekurangannya tanpa polesan agar ia tahan kritik"
+        ],
+        "answer_index": 1,
+        "explanation": "Pribadi berkebajikan memadukan kejujuran dan empati, lalu memberi kritik yang membangun demi kemajuan temannya. Membuat kekurangan tersamar mengurangi kejujurannya, sedangkan kejujuran tanpa polesan berisiko melukai perasaannya.",
+        "evidence_quote": "Karena ia mempunyai paduan karakter jujur dan penuh empati, ia akan menyampaikan kebenaran lewat kritik yang membangun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ketua kelas sudah terbiasa jujur dan setia kawan. Hari ini sahabatnya sendiri ketahuan curang, dan ia tidak tahu harus berbuat apa. Apa yang paling ia perlukan sekarang?",
+        "options": [
+          "Eudaimonia (hidup yang berkembang)",
+          "Habituasi (pembiasaan tindakan baik)",
+          "Phronesis (kebijaksanaan praktis)",
+          "Deontologi (etika kewajiban)"
+        ],
+        "answer_index": 2,
+        "explanation": "Phronesis dipakai untuk mengambil keputusan sulit di dunia nyata. Habituasi membentuk watak lewat rutinitas, dan bagian itu sudah ia miliki karena ia sudah terbiasa jujur dan setia kawan.",
+        "evidence_quote": "Mengasah kebijaksanaan praktis guna mengambil keputusan sulit di dunia nyata.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pegawai dikenal ramah di kantor dan di media sosial. Kalau kualitas dirinya dinilai dengan ukuran etika kebajikan, keterangan mana yang paling penting dicari?",
+        "options": [
+          "Bagaimana sikapnya ketika ia sedang sendirian",
+          "Seberapa banyak orang yang terbantu olehnya",
+          "Seberapa patuh ia pada peraturan kantornya",
+          "Bagaimana rekan kerja menilai keramahannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Kualitas diri dinilai dari siapa seseorang saat sendirian dan dari dorongan batinnya. Penilaian rekan kerja hanya menangkap sikap yang tampak di depan orang lain.",
+        "evidence_quote": "Kualitas diri sesungguhnya dinilai dari siapa kamu saat kamu sendirian",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Aku terlahir baik hati, jadi hidup yang bermakna akan datang sendiri,\" kata seorang remaja. Apa yang luput dari pikirannya?",
+        "options": [
+          "Watak perlu ditopang oleh rasa senang yang bertahan lama",
+          "Watak perlu dibuktikan lewat manfaat yang bisa diukur",
+          "Watak perlu diarahkan oleh aturan yang jelas dan tegas",
+          "Watak perlu dikuatkan lewat pembiasaan yang konsisten"
+        ],
+        "answer_index": 3,
+        "explanation": "Jalan menuju Eudaimonia memadukan karakter dengan latihan. Lewat pembiasaan yang konsisten, karakter perlahan menguat. Aturan yang tegas menjadi andalan etika kewajiban, sedangkan etika kebajikan mengandalkan latihan watak.",
+        "evidence_quote": "Lewat pembiasaan yang konsisten, karakter perlahan menguat sampai ke tahap Eudaimonia",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_akar-filosofis-aristoteles-dan-tradisi-klasik.html": [
+      {
+        "question": "Seorang pegawai hafal seluruh kode etik profesinya. Kalau Aristoteles menilainya dengan perumpamaan pengukir kayu yang mahir, apa yang akan ia tanyakan?",
+        "options": [
+          "Apakah kode etik itu sudah mencakup seluruh situasi kerjanya",
+          "Apakah kepatuhannya sudah memberi hasil baik bagi kantornya",
+          "Apakah kebaikan sudah terlatih menjadi bagian dari dirinya",
+          "Apakah ia memahami alasan di balik setiap pasal kode etik itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Pengukir menjadi mahir karena tangan, mata, dan seleranya terlatih bertahun-tahun. Moralitas juga begitu, yaitu soal menjadi jenis orang tertentu. Memahami alasan setiap pasal masih menempatkan daftar aturan sebagai pusatnya.",
+        "evidence_quote": "Baginya, moralitas adalah soal **menjadi jenis orang tertentu**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin membuka esai etika dengan titik berangkat yang sama seperti Nicomachean Ethics. Pertanyaan mana yang cocok menjadi pembukanya?",
+        "options": [
+          "Ke mana hidup manusia menuju, dan watak apa yang diperlukan?",
+          "Tindakan apa yang benar, dan aturan apa yang mendasarinya?",
+          "Apa kewajiban manusia, dan dari mana kewajiban itu berasal?",
+          "Akibat apa yang terbaik, dan cara apa yang mendatangkannya?"
+        ],
+        "answer_index": 0,
+        "explanation": "Aristoteles berangkat dari tujuan akhir hidup (telos), lalu menanyakan karakter yang diperlukan untuk mencapainya. Pertanyaan tentang kewajiban atau tindakan yang benar berangkat dari titik yang berbeda.",
+        "evidence_quote": "\"Apa tujuan akhir dari hidup manusia (Telos)?\" dan \"Karakter seperti apa yang harus saya miliki untuk mencapainya?\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang membahas sayap burung. Ucapan siapa yang memakai cara berpikir teleologis?",
+        "options": [
+          "\"Sayap tersusun dari bulu, otot, dan tulang\"",
+          "\"Sayap tumbuh karena sel-selnya membelah\"",
+          "\"Sayap ada supaya burung bisa terbang\"",
+          "\"Sayap berbeda-beda karena habitatnya berbeda\""
+        ],
+        "answer_index": 2,
+        "explanation": "Berpikir teleologis berarti melihat sesuatu dari tujuan atau fungsinya. Penjelasan tentang pembelahan sel memang menjawab pertanyaan \"mengapa\", tetapi yang disebut adalah proses terbentuknya, sedangkan tujuannya tidak disinggung.",
+        "evidence_quote": "Ia percaya bahwa segala sesuatu di alam semesta memiliki tujuan atau fungsi spesifik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu baru memikirkan etika saat ia terjerat masalah besar. Perubahan mana yang paling sejalan dengan etika kebajikan?",
+        "options": [
+          "Melatih watak lewat urusan biasa sehari-hari",
+          "Meminta nasihat orang bijak sebelum keputusan berat",
+          "Menyusun daftar aturan yang siap dibuka saat diperlukan",
+          "Mencatat pelajaran setiap kali satu kasus selesai"
+        ],
+        "answer_index": 0,
+        "explanation": "Etika kebajikan diumpamakan sebagai latihan kebugaran yang dilakukan setiap hari. Daftar aturan yang baru dibuka saat diperlukan masih mirip kotak pertolongan pertama, yang digunakan ketika ada masalah.",
+        "evidence_quote": "Etika seperti \"Latihan Kebugaran\" (dilakukan setiap hari untuk kesehatan jiwa).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Uang seseorang jatuh tanpa ia sadari, lalu dipungut orang yang sedang kelaparan untuk membeli makan. Mengapa Aristoteles tidak menyebut si pemilik uang dermawan?",
+        "options": [
+          "Pemberian itu terlalu kecil untuk mengubah hidup si penerima",
+          "Pemberian itu tidak lahir dari karakternya yang menetap",
+          "Pemberian itu tidak diwajibkan oleh aturan yang ia pegang",
+          "Pemberian itu tidak pernah diketahui asalnya oleh si penerima"
+        ],
+        "answer_index": 1,
+        "explanation": "Tindakan baik yang terjadi tanpa sengaja tidak menjadikan seseorang orang baik. Yang dicari Aristoteles adalah tindakan yang lahir dari karakter yang tetap. Besar kecilnya hasil tidak mengubah penilaian itu.",
+        "evidence_quote": "sebuah tindakan baik yang dilakukan secara tidak sengaja tidak membuat seseorang menjadi orang baik",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Etika Aristoteles digambarkan lewat seorang pemanah. Kalau hari ini kamu memutuskan meminta maaf kepada tetangga, keputusan itu setara dengan apa?",
+        "options": [
+          "Titik tengah yang kamu bidik",
+          "Anak panah yang kamu lepaskan",
+          "Latihan yang kamu ulang-ulang",
+          "Otot yang mengingat gerakanmu"
+        ],
+        "answer_index": 1,
+        "explanation": "Busur dan anak panah melambangkan tindakan dan keputusan sehari-hari. Sasarannya adalah Eudaimonia, sedangkan latihan melambangkan pengulangan yang membuat bidikan makin tepat. Satu keputusan baru merupakan satu tembakan.",
+        "evidence_quote": "**Busur dan Anak Panah:** Ini adalah tindakan dan keputusan kita sehari-hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Antreanmu diserobot dan kamu marah. Dalam pandangan Aristoteles, hubungan mana antara akal dan rasa marah yang disebut kebajikan?",
+        "options": [
+          "Akal mencarikan jalan bagi tujuan yang ditentukan rasa marah",
+          "Akal dan rasa marah memimpin secara bergantian menurut keadaan",
+          "Akal meredam rasa marah sampai perasaan itu lenyap",
+          "Akal melatih rasa marah agar tepat waktu dan caranya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kebajikan terjadi saat bagian rasional melatih emosi, sehingga kita menginginkan hal yang benar pada waktu dan dengan cara yang tepat. Melenyapkan rasa marah meniadakan salah satu unsur yang seharusnya diselaraskan.",
+        "evidence_quote": "Kebajikan terjadi ketika bagian rasional kita melatih emosi kita sehingga kita menginginkan hal yang benar",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pembentukan karakter diringkas sebagai: Karakter = (Akal Budi + Emosi) × Kebiasaan. Seseorang berpikir jernih dan berperasaan peka, tetapi belum pernah mempraktikkan keduanya. Apa yang disiratkan rumus ini?",
+        "options": [
+          "Karakternya sudah kuat, karena akal dapat menggantikan kebiasaan",
+          "Karakternya setengah jadi, karena kebiasaan hanya menambah nilainya",
+          "Karakternya hampir utuh, karena dua dari tiga unsurnya terpenuhi",
+          "Karakternya belum terbentuk, karena kebiasaan menjadi pengalinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kebiasaan ditulis sebagai pengali. Kalau nilainya nol, hasil akhirnya ikut nol, setinggi apa pun akal dan emosinya. Kebiasaan yang hanya menambah nilai akan ditulis dengan tanda tambah.",
+        "evidence_quote": "**Proses:** Kebajikan dipelajari lewat praktik dan pembiasaan, seperti halnya keterampilan (techne).",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Berkali-kali seorang manajer memilih laporan yang jujur walau bonus timnya hilang. Menurut Aristoteles, bagaimana kira-kira pilihan serupa terasa baginya di kemudian hari?",
+        "options": [
+          "Sama beratnya, karena godaan bonusnya tidak berubah",
+          "Lebih ringan, karena kejujuran sudah tumbuh menjadi sifatnya",
+          "Lebih ringan, karena ia tidak lagi menginginkan bonus",
+          "Lebih berat, karena kerugian timnya terus bertambah"
+        ],
+        "answer_index": 1,
+        "explanation": "Setiap pilihan jujur memperkuat otot kejujuran, sehingga lama-lama jujur menjadi karakter dan tidak terasa sebagai beban. Yang berubah adalah wataknya. Keinginan pada bonus tidak disebut harus hilang.",
+        "evidence_quote": "Di masa depan, kejujuran akan menjadi sifat alaminya (karakter), dan keputusan seperti ini tidak lagi terasa sebagai beban yang sulit.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagi Aristoteles, hidup manusia mempunyai telos. Gambaran mana yang sesuai dengan telos itu?",
+        "options": [
+          "Hidup yang dijalani selaras dengan akal budi yang unggul",
+          "Hidup yang diisi dengan menguasai banyak keterampilan",
+          "Hidup yang patuh pada hukum yang disepakati bersama",
+          "Hidup yang terbebas dari keinginan dan ketakutan"
+        ],
+        "answer_index": 0,
+        "explanation": "Tujuan hidup manusia adalah hidup sesuai dengan akal budi yang unggul. Keinginan dan ketakutan tetap menjadi bagian jiwa yang perlu dilatih agar selaras dengan akal. Keterampilan hanya dipakai sebagai perumpamaan untuk cara belajarnya.",
+        "evidence_quote": "**Telos:** Manusia memiliki tujuan hidup, yaitu hidup sesuai dengan akal budi yang unggul.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/03_konsep-eudaimonia-melampaui-sekadar-kesenangan.html": [
+      {
+        "question": "Mengapa \"keberkembangan manusia\" dipandang lebih akurat daripada \"kebahagiaan\" untuk menerjemahkan eudaimonia?",
+        "options": [
+          "Eudaimonia menunjuk pada spirit baik yang datang dari luar diri manusia",
+          "Eudaimonia menunjuk pada hidup utuh yang mewujudkan kapasitas terbaik",
+          "Eudaimonia menunjuk pada rasa gembira yang lebih kuat dari biasanya",
+          "Eudaimonia menunjuk pada kemajuan yang dicapai sebuah masyarakat"
+        ],
+        "answer_index": 1,
+        "explanation": "Kata \"kebahagiaan\" terlalu sempit karena mudah dibaca sebagai emosi sesaat. Eudaimonia menunjuk pada kehidupan yang dijalani dengan mengerahkan kapasitas terbaik. Soal spirit baik, asal katanya merujuk pada diri batiniah, jadi letaknya di dalam.",
+        "evidence_quote": "Ini merujuk pada kehidupan yang secara utuh dijalani dengan mengerahkan dan mewujudkan kapasitas terbaik sebagai manusia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang juragan merasa puas dan tenang dengan harta hasil memeras buruhnya. Mengapa ia tetap tidak bisa disebut mencapai eudaimonia?",
+        "options": [
+          "Eudaimonia menunggu pengakuan orang lain atas keberhasilan yang ia raih",
+          "Eudaimonia menolak kepemilikan harta karena harta merusak ketenangan jiwa",
+          "Eudaimonia menilai mutu hidupnya secara objektif berdasarkan kebajikan",
+          "Eudaimonia menuntut rasa puas yang lebih dalam daripada yang ia rasakan"
+        ],
+        "answer_index": 2,
+        "explanation": "Fokus eudaimonia adalah kualitas hidup objektif yang berlandaskan kebajikan, sedangkan rasa puas bersifat subjektif. Kemenangan yang dibangun dengan mengorbankan nilai kemanusiaan tidak memenuhinya, sekuat apa pun rasa puasnya. Harta sendiri tidak ditolak.",
+        "evidence_quote": "| **Fokus** | Kepuasan subjektif atas sebuah keinginan. | Kualitas hidup objektif berlandaskan kebajikan. |",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah mesin menawarkan sensasi nikmat seumur hidup sementara tubuhmu berbaring. Banyaknya kenikmatan sudah terjamin, tetapi tawaran itu terasa hampa. Apa yang ditunjukkan rasa hampa ini?",
+        "options": [
+          "Hidup manusia menuntut pencapaian yang sungguh terjadi",
+          "Kenikmatan perlu diselingi rasa sakit supaya tetap terasa",
+          "Kenikmatan perlu dirasakan tubuh yang sehat supaya utuh",
+          "Hidup manusia menuntut kebebasan memilih jenis kenikmatan"
+        ],
+        "answer_index": 0,
+        "explanation": "Kualitas hidup manusia menuntut interaksi dan pencapaian otentik, dan kepuasan saraf belaka tidak cukup mengisinya. Memilih sendiri jenis kenikmatannya tetap menyisakan hidup yang hanya berisi sensasi.",
+        "evidence_quote": "Kualitas hidup manusia menuntut interaksi dan pencapaian otentik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang tua melarang anaknya ikut lomba dan organisasi supaya anak itu aman dari kegagalan. Kalau anak itu diibaratkan benih pohon ek, apa penilaian yang sesuai?",
+        "options": [
+          "Ia seperti benih yang disimpan dulu, lalu tumbuh saat waktunya tiba",
+          "Ia seperti benih di tanah subur, tumbuh karena tekanannya disingkirkan",
+          "Ia seperti benih yang rusak, kapasitasnya hilang karena terlalu lama diam",
+          "Ia seperti benih di kotak perhiasan, terjaga tetapi tidak berkembang"
+        ],
+        "answer_index": 3,
+        "explanation": "Benih yang disimpan demi menghindari cuaca buruk tidak mencapai pemenuhan hidupnya, karena kodratnya menuntut ia menghadapi tekanan lingkungan. Manusia pun perlu mengasah kapasitas bawaannya lewat tindakan. Menunggu dalam penyimpanan tidak membuat benih bertumbuh.",
+        "evidence_quote": "tidak akan tercapai jika ia disimpan rapi di dalam kotak perhiasan demi menjaganya dari cuaca buruk",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pisau yang unggul memotong dengan baik karena memotong adalah fungsinya. Dengan jalan pikiran yang sama, manusia unggul adalah manusia yang bagaimana?",
+        "options": [
+          "Yang merasakan emosi lebih peka daripada makhluk lain",
+          "Yang memakai nalarnya dengan baik saat memilih tindakan",
+          "Yang menghasilkan karya berguna bagi orang di sekitarnya",
+          "Yang menjaga tubuhnya tetap kuat untuk bekerja keras"
+        ],
+        "answer_index": 1,
+        "explanation": "Aristoteles menunjuk akal budi sebagai fungsi khas manusia, jadi keunggulannya diukur dari cara nalar dipakai. Menghasilkan karya berguna terdengar mirip fungsi pisau, tetapi fungsi khas yang disebut untuk manusia adalah bernalar.",
+        "evidence_quote": "Aristoteles menunjuk tegas pada **kemampuan merangkai nalar logis (Akal Budi)**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Kalau eudaimonia soal karakter, uang dan kesehatan tidak ada artinya,\" kata temanmu. Tanggapan mana yang sesuai dengan pandangan Aristoteles?",
+        "options": [
+          "Uang dan kesehatan menjadi pendukung, dengan karakter sebagai fondasi",
+          "Uang dan kesehatan menjadi fondasi, dengan karakter sebagai pelengkap",
+          "Uang dan kesehatan menjadi penghalang, sehingga orang bajik menjauhinya",
+          "Uang dan kesehatan menjadi tujuan yang kedudukannya setara dengan karakter"
+        ],
+        "answer_index": 0,
+        "explanation": "Kebajikan adalah fondasi utama, sedangkan kesehatan fisik dan kecukupan materi adalah prasyarat pendukung yang realistis. Kedudukannya tidak setara, sebab aset dan kebugaran hanyalah sarana yang melayani pembentukan karakter.",
+        "evidence_quote": "akumulasi aset atau kebugaran otot hanyalah sarana yang melayani pembentukan karakter yang unggul",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berencana hidup menyendiri seumur hidup di pondok terpencil supaya karakternya sempurna. Bagaimana gagasan manusia sebagai Zoon Politikon menilai rencana ini?",
+        "options": [
+          "Ia lebih dekat ke eudaimonia karena bebas dari pengaruh buruk",
+          "Ia menunda eudaimonia sampai karakternya selesai dibentuk",
+          "Ia bisa mencapai eudaimonia asalkan kebutuhan pokoknya cukup",
+          "Ia kehilangan hubungan sosial, tempat eudaimonia hadir"
+        ],
+        "answer_index": 3,
+        "explanation": "Manusia adalah makhluk yang selalu berjejaring, sehingga hubungan sosial menempati posisi esensial. Kecukupan materi memang mendukung, tetapi eudaimonia tetap hadir dalam interaksi sosial dan kerja sama.",
+        "evidence_quote": "Eudaimonia hadir dalam interaksi sosial dan kerja sama komunal; ia mustahil tumbuh dalam ruang hampa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ahli data meninggalkan perusahaan yang mencuri data pribadi, lalu memetakan daerah rawan longsor dengan gaji lebih kecil. Apa yang membuat langkahnya mendekati eudaimonia?",
+        "options": [
+          "Perasaannya kini lebih senang daripada di pekerjaan yang lama",
+          "Gajinya yang lebih kecil melatihnya untuk hidup lebih sederhana",
+          "Pekerjaan barunya menuntut kecerdasan yang jauh lebih tinggi",
+          "Akal budinya kini dipakai untuk manfaat nyata bagi masyarakat"
+        ],
+        "answer_index": 3,
+        "explanation": "Eudaimonia memadukan akal budi dengan kebajikan, dan keduanya bertemu saat keahlian dipakai untuk kebaikan masyarakat. Gaji yang mengecil hanya konsekuensi pilihannya. Rasa senang saja lebih dekat dengan hedonia.",
+        "evidence_quote": "Kapasitas intelektualnya (Akal Budi) digunakan untuk memastikan hadirnya manfaat konkret bagi masyarakat (Kebajikan).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lima orang berkumpul setiap Sabtu dan menikmatinya. Ketika salah satu dari mereka terpuruk, grup itu sepi. Menurut standar persahabatan eudaimonik, apa yang belum mereka miliki?",
+        "options": [
+          "Kesamaan minat yang lebih kuat supaya mereka betah saling bertemu",
+          "Waktu bersama yang lebih panjang supaya keakraban mereka bertambah",
+          "Penghargaan atas watak satu sama lain sebagai dasar pertemanan",
+          "Kegiatan yang lebih beragam supaya pertemuan mereka tetap menarik"
+        ],
+        "answer_index": 2,
+        "explanation": "Persahabatan eudaimonik bertumpu pada penghargaan atas karakter dan kebajikan, sehingga setiap orang mau menolong saat yang lain terpuruk. Waktu, kegiatan, dan minat yang ditambah belum mengubahnya dari sekadar pelarian akhir pekan.",
+        "evidence_quote": "Kita merawat lingkaran sahabat berlandaskan penghargaan mendalam atas karakter dan kebajikan satu sama lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah sehari menjadi relawan, temanmu menulis, \"Hidupku sekarang sudah eudaimon.\" Apa yang diingatkan perumpamaan Aristoteles tentang satu burung walet dan musim semi?",
+        "options": [
+          "Satu hari yang baik belum cukup untuk menilai seluruh hidup",
+          "Satu hari yang baik menandakan hari-hari baik akan menyusul",
+          "Satu orang yang baik belum cukup untuk mengubah masyarakat",
+          "Satu perbuatan baik berharga bila dilakukan pada musim yang tepat"
+        ],
+        "answer_index": 0,
+        "explanation": "Seekor walet tidak membuat musim semi, dan satu hari bahagia tidak membuat seseorang sepenuhnya diberkati. Kesejahteraan dipandang sebagai proses yang terus tumbuh. Perumpamaan ini membahas waktu dalam hidup seseorang, sedangkan jumlah orang di masyarakat tidak disinggung.",
+        "evidence_quote": "satu hari atau satu saat kebahagiaan tidak membuat seseorang sepenuhnya diberkati dan bahagia",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_arete-definisi-dan-jenis-jenis-keutamaan.html": [
+      {
+        "question": "Kapan sebuah payung dapat dikatakan memiliki arete?",
+        "options": [
+          "Saat ia melindungi pemakainya dari hujan dengan sangat baik",
+          "Saat ia dibuat dari bahan langka oleh perajin yang terkenal",
+          "Saat ia disukai banyak orang karena bentuknya yang indah",
+          "Saat ia dirawat pemiliknya sampai bertahan puluhan tahun"
+        ],
+        "answer_index": 0,
+        "explanation": "Arete berarti keunggulan sesuai fungsi. Fungsi payung adalah melindungi dari hujan, jadi di situlah ukurannya. Keindahan dan bahan langka tidak menunjukkan bahwa fungsinya terpenuhi.",
+        "evidence_quote": "Arete berarti menjadi versi terbaik dari sesuatu sesuai dengan fungsinya (*ergon*).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Aristoteles membagi arete menjadi dua kategori besar. Apa yang menjadi dasar pembagiannya?",
+        "options": [
+          "Hasil yang dicapai, yaitu berupa karya dan berupa tindakan",
+          "Cara memperolehnya, yaitu lewat studi dan lewat kebiasaan",
+          "Bagian jiwa manusia, yaitu yang berpikir dan yang merasakan",
+          "Tujuan hidup manusia, yaitu yang pribadi dan yang bersama"
+        ],
+        "answer_index": 2,
+        "explanation": "Kebajikan intelektual berkaitan dengan bagian jiwa yang berpikir, sedangkan kebajikan moral dengan bagian yang merasakan atau berkeinginan. Cara memperolehnya memang berlainan, tetapi yang dipakai sebagai dasar pembagian adalah bagian jiwanya.",
+        "evidence_quote": "berdasarkan dua bagian jiwa manusia, yaitu bagian yang berpikir (intelektual) dan bagian yang merasakan atau berkeinginan (karakter/moral)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang ingin menjadi murah hati, lalu membeli lima buku tentang kemurahan hati. Mengapa cara itu belum memadai?",
+        "options": [
+          "Kebajikan moral tumbuh dengan sendirinya seiring usia",
+          "Kebajikan moral tumbuh lewat studi yang lebih mendalam",
+          "Kebajikan moral tumbuh lewat pengajaran langsung dari guru",
+          "Kebajikan moral tumbuh lewat pembiasaan dalam tindakan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kemurahan hati termasuk kebajikan moral, yang diperoleh lewat habituasi. Pengajaran dan studi adalah jalan utama untuk kebajikan intelektual, sehingga guru atau bacaan tambahan belum menutup kekurangannya.",
+        "evidence_quote": "kebajikan moral diperoleh melalui **habituasi (pembiasaan)**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ahli matematika memahami teorema yang sangat abstrak, tetapi berkali-kali mempercayakan tabungannya kepada orang yang sudah pernah menipunya. Bagaimana menggambarkan keadaannya dengan istilah Aristoteles?",
+        "options": [
+          "Phronesis tinggi, sophia rendah",
+          "Techne tinggi, sophia rendah",
+          "Sophia tinggi, techne rendah",
+          "Sophia tinggi, phronesis rendah"
+        ],
+        "answer_index": 3,
+        "explanation": "Sophia menyangkut prinsip dasar dan hal abadi seperti matematika. Phronesis menyangkut keputusan yang tepat dalam situasi konkret, dan di sinilah ia lemah. Techne berkaitan dengan keahlian membuat sesuatu, yang tidak dibahas dalam kisahnya.",
+        "evidence_quote": "Hal ini menunjukkan bahwa ia mungkin memiliki Sophia yang tinggi, namun rendah dalam Phronesis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang perajin gerabah mampu membuat kendi yang tipis, kuat, dan rapi. Keunggulan itu termasuk apa, dan mengapa?",
+        "options": [
+          "Kebajikan moral, karena diperoleh lewat latihan berulang",
+          "Techne, karena menyangkut keahlian menciptakan sesuatu",
+          "Sophia, karena menyangkut pemahaman tentang sifat tanah liat",
+          "Phronesis, karena menyangkut ketepatan dalam situasi nyata"
+        ],
+        "answer_index": 1,
+        "explanation": "Techne adalah keunggulan dalam mencipta atau keahlian teknis, dan ia termasuk kebajikan intelektual. Latihan berulang tidak otomatis menjadikannya kebajikan moral, karena kebajikan moral berkaitan dengan karakter, perasaan, dan tindakan terhadap orang lain.",
+        "evidence_quote": "Keunggulan dalam menciptakan sesuatu atau keahlian teknis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ketua panitia membayar honor menurut jam kerja setiap anggota, termasuk anggota yang tidak ia sukai. Kebajikan moral mana yang paling jelas tampak?",
+        "options": [
+          "Kemurahan hati, karena ia tetap memberi orang yang tak disukai",
+          "Keadilan, karena hak dibagikan secara proporsional",
+          "Keberanian, karena ia siap menghadapi protes para anggota",
+          "Pengendalian diri, karena ia menahan rasa tidak sukanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Keadilan berarti memberikan hak kepada orang lain secara proporsional. Honor itu memang hak para anggota. Pengendalian diri dalam pembagian Aristoteles menyangkut keinginan jasmani dan nafsu, jadi kurang cocok untuk kasus ini.",
+        "evidence_quote": "**Keadilan (Justice):** Kemampuan memberikan hak kepada orang lain secara proporsional.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Relawan yang tulus mengirim puluhan karung mantel tebal ke daerah banjir yang panas. Mantel itu menumpuk dan menyulitkan petugas. Apa yang kurang dari kebaikan para relawan?",
+        "options": [
+          "Kebajikan moral, yang memberi dorongan untuk menolong sesama",
+          "Kemurahan hati, yang menuntun sikap dalam memberi materi",
+          "Phronesis, yang memandu cara menolong dalam situasi tertentu",
+          "Sophia, yang memberi pemahaman tentang prinsip-prinsip abadi"
+        ],
+        "answer_index": 2,
+        "explanation": "Dorongan untuk menolong sudah ada, jadi sisi moralnya bekerja. Yang kurang adalah kebajikan intelektual, khususnya phronesis, yang menunjukkan cara menolong yang tepat dalam situasi itu. Tanpanya, niat baik bisa menjadi bumerang.",
+        "evidence_quote": "memberikan panduan teknis tentang bagaimana melakukan hal tersebut dalam situasi yang rumit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penipu ulung cermat membaca keadaan, berpengetahuan luas, dan rapi menyusun rencana. Apa yang ditunjukkan sosok ini tentang hubungan dua jenis arete?",
+        "options": [
+          "Kecerdasan memerlukan kebajikan moral sebagai pendorong ke arah yang benar",
+          "Kecerdasan yang cukup tinggi dengan sendirinya membawa kebajikan moral",
+          "Kecerdasan dan kebajikan moral berdiri terpisah tanpa saling memerlukan",
+          "Kecerdasan melemah perlahan ketika kebajikan moral pemiliknya berkurang"
+        ],
+        "answer_index": 0,
+        "explanation": "Kebajikan moral memberi dorongan untuk melakukan hal yang benar. Tanpa dorongan itu, kecerdasan bisa dipakai untuk tujuan jahat, jadi kepintaran saja tidak menjamin arahnya. Karena itu, kedua jenis arete tidak bisa dipisahkan.",
+        "evidence_quote": "Tanpa kebajikan moral, kecerdasan kita bisa digunakan untuk tujuan yang jahat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang arsitek merancang gedung yang dipuji banyak ahli, tetapi ia melimpahkan kesalahan hitungnya kepada bawahan. Bagaimana penilaian dari sudut pandang arete?",
+        "options": [
+          "Unggul secara utuh, karena karyanya bermanfaat bagi banyak orang",
+          "Unggul secara teknis, belum unggul secara utuh sebagai manusia",
+          "Belum unggul secara teknis, karena wataknya mencemari karyanya",
+          "Unggul secara moral, dengan kekurangan kecil di sisi intelektual"
+        ],
+        "answer_index": 1,
+        "explanation": "Rancangan yang dipuji menunjukkan keunggulan intelektual (techne). Melimpahkan kesalahan menunjukkan karakter yang lemah, sehingga keunggulannya belum utuh. Kelemahan watak tidak menghapus keahlian teknisnya, karena keduanya dinilai sebagai dua sisi yang berbeda.",
+        "evidence_quote": "seseorang yang hanya mahir coding (intelektual) tapi manipulatif (moral) tidak unggul secara utuh sebagai manusia",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang sarjana baru dengan nilai etika tertinggi merasa keputusannya di lapangan masih kalah jitu dibanding seniornya. Mengingat cara kebajikan intelektual diperoleh, apa yang paling mungkin masih kurang?",
+        "options": [
+          "Teori moral yang belum cukup banyak ia baca",
+          "Bakat bawaan yang memang tidak ia miliki",
+          "Pengalaman dan waktu yang belum banyak ia jalani",
+          "Dorongan berbuat baik yang belum cukup kuat"
+        ],
+        "answer_index": 2,
+        "explanation": "Ketepatan memutuskan adalah phronesis, salah satu kebajikan intelektual. Selain pengajaran dan studi, kebajikan ini memerlukan pengalaman dan waktu. Nilainya menunjukkan studinya sudah kuat, jadi menambah teori kurang menjawab masalahnya.",
+        "evidence_quote": "Kebajikan intelektual diperoleh terutama melalui **pengajaran, studi, serta pengalaman dan waktu**.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/05_habituasi-membentuk-karakter-melalui-kebiasaan.html": [
+      {
+        "question": "Bagaimana Aristoteles memandang hubungan antara bawaan lahir dan kebajikan moral?",
+        "options": [
+          "Manusia lahir dengan kebajikan yang utuh, lalu lingkungan mengikisnya perlahan",
+          "Manusia lahir tanpa kapasitas untuk bajik, lalu kebiasaan menanamkannya dari luar",
+          "Manusia lahir dengan kadar kebajikan masing-masing, lalu kebiasaan menampakkannya",
+          "Manusia lahir dengan kapasitas untuk bajik, lalu kebiasaan menyempurnakannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kebajikan moral tidak muncul secara alami, tetapi kita punya kapasitas alami untuk menerimanya. Kebiasaan lalu menyempurnakan kapasitas itu. Kalau kebajikannya sudah ada sejak lahir, kebiasaan tidak perlu membentuk apa pun.",
+        "evidence_quote": "Kita memiliki kapasitas alami untuk menerimanya dan menyempurnakannya melalui kebiasaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setahun ini seseorang menekan \"ya\" pada tawaran donasi di kasir sambil menatap ponselnya. Mengapa ini belum bisa disebut habituasi moral?",
+        "options": [
+          "Pengulangannya tidak disertai kesadaran dan pilihan yang disengaja",
+          "Pengulangannya bernilai kecil sehingga tidak terasa sebagai pengorbanan",
+          "Pengulangannya belum cukup lama untuk membentuk sifat yang menetap",
+          "Pengulangannya tidak memberi manfaat yang terlihat bagi penerimanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Habituasi moral membutuhkan kesadaran, pilihan yang disengaja, dan perasaan yang selaras. Menekan tombol sambil menatap ponsel lebih mirip kebiasaan mekanis seperti mengikat tali sepatu. Diperpanjang sepuluh tahun pun sifat mekanisnya tetap sama.",
+        "evidence_quote": "habituasi moral membutuhkan kesadaran, pilihan yang disengaja, serta perasaan yang selaras",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dulu seorang anak berbagi bekal karena disuruh ibunya. Kini ia mengulanginya di sekolah, di perjalanan, dan saat bekalnya sedikit, walau berbagi belum terasa spontan baginya. Di mana posisinya dalam transformasi karakter?",
+        "options": [
+          "Karakter sejati, karena ia bertindak tanpa disuruh lagi",
+          "Tahap pemula, karena tindakannya belum terasa spontan",
+          "Kebiasaan mekanis, karena tindakannya sudah berulang kali",
+          "Tahap latihan, karena ia konsisten di berbagai situasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada tahap latihan, tindakan baik diulang secara konsisten di berbagai situasi menantang. Tahap pemula sudah lewat karena ia tidak lagi menunggu suruhan. Hexis baru tercapai saat tindakannya spontan, menetap, dan memunculkan kepuasan batin.",
+        "evidence_quote": "kita masuk ke tahap latihan dengan mengulangi tindakan tersebut di berbagai situasi menantang secara konsisten",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mana tanda bahwa keberanian seseorang sudah menjadi hexis?",
+        "options": [
+          "Ia menaklukkan ketakutan besar setiap kali bahaya datang",
+          "Ia bertindak berani tanpa pergulatan berat setiap kali",
+          "Ia bertindak berani setelah diingatkan akan kewajibannya",
+          "Ia dapat menerangkan alasan keberanian itu bernilai baik"
+        ],
+        "answer_index": 1,
+        "explanation": "Hexis adalah disposisi yang menetap, sehingga tindakan berani mengalir dari jati dirinya. Menaklukkan ketakutan besar memang mengagumkan, tetapi kalau perjuangan berat itu masih terjadi setiap kali, disposisinya belum menetap.",
+        "evidence_quote": "tidak lagi harus berjuang keras melawan ketakutan setiap kali menghadapi bahaya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang juara debat etika heran karena rekannya, yang jarang bicara soal teori, dikenal lebih adil daripada dirinya. Penjelasan mana yang paling sejalan dengan gagasan habituasi?",
+        "options": [
+          "Rekannya lebih beruntung karena lahir dengan sifat yang adil",
+          "Rekannya lebih sering melakukan tindakan adil kepada orang lain",
+          "Rekannya lebih memahami arti adil meski jarang mengungkapkannya",
+          "Rekannya lebih patuh pada peraturan yang mengatur keadilan"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang menjadi adil dengan melakukan tindakan adil, seperti pemain lira belajar dengan memainkan liranya. Pemahaman dan kepatuhan pada peraturan belum tentu membentuk watak. Kebajikan moral juga tidak dibawa sejak lahir.",
+        "evidence_quote": "| **Menjadi Adil** | Melakukan tindakan-tindakan adil kepada orang lain. |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu orang mengadakan aksi amal besar setahun sekali. Orang lain membantu tetangganya dalam hal kecil setiap minggu selama bertahun-tahun. Mana yang lebih menjanjikan bagi pembentukan karakter, dan mengapa?",
+        "options": [
+          "Bantuan mingguan, karena karakter menumpuk dari tindakan yang konsisten",
+          "Aksi tahunan, karena manfaatnya menjangkau lebih banyak penerima",
+          "Aksi tahunan, karena satu tindakan besar lebih berbobot bagi watak",
+          "Bantuan mingguan, karena usaha ringan lebih disukai pelakunya"
+        ],
+        "answer_index": 0,
+        "explanation": "Karakter adalah akumulasi tindakan jangka panjang yang dikalikan dengan konsistensi. Banyaknya penerima mengukur hasil aksi amal, sedangkan yang ditanyakan adalah watak pelakunya. Usaha yang ringan pun tidak menjadi alasan karakter terbentuk.",
+        "evidence_quote": "pembentukan karakter merupakan akumulasi tindakan jangka panjang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemain biola berlatih setiap hari dengan posisi tangan yang keliru, dan gurunya diam saja. Apa peringatan yang bisa dipetik untuk pembentukan karakter?",
+        "options": [
+          "Pengulangan yang terlalu sering membuat watak menjadi jenuh",
+          "Pengulangan baru berguna setelah teorinya dikuasai sepenuhnya",
+          "Pengulangan juga menguatkan watak buruk bila kesalahan dibiarkan",
+          "Pengulangan tidak membentuk apa-apa bila caranya masih keliru"
+        ],
+        "answer_index": 2,
+        "explanation": "Karakter bisa bergerak ke dua arah. Kesalahan yang berulang tanpa koreksi melahirkan cacat moral (vice), seperti postur yang salah membentuk teknik buruk. Jadi pengulangan yang keliru tetap membentuk sesuatu, yaitu kebiasaan yang salah.",
+        "evidence_quote": "kesalahan moral yang dibiarkan berulang tanpa dikoreksi akan melahirkan cacat moral (*vice*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pembeli menerima uang kembalian yang terlalu banyak. Isi pikiran mana yang menunjukkan bahwa kejujuran sudah menjadi hexis baginya?",
+        "options": [
+          "\"Aku kembalikan, menyimpannya terasa asing bagiku\"",
+          "\"Aku kembalikan, sebab menyimpannya itu dilarang\"",
+          "\"Aku kembalikan, siapa tahu nanti kasirnya sadar\"",
+          "\"Aku kembalikan, supaya orang lain percaya padaku\""
+        ],
+        "answer_index": 0,
+        "explanation": "Saat kejujuran menjadi hexis, orang enggan berbuat curang karena ia sudah utuh menjadi pribadi yang jujur. Mengembalikan uang karena dilarang menyimpannya masih bersandar pada aturan dari luar, seperti pada tahap pemula.",
+        "evidence_quote": "ia enggan melakukannya karena ia sudah utuh menjadi pribadi yang jujur",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seminggu belajar mendengarkan tanpa memotong ucapan orang, kamu merasa lelah dan kaku. Kesimpulan mana yang paling tepat?",
+        "options": [
+          "Rasa berat itu akan menetap karena kebaikan memang menuntut perjuangan",
+          "Rasa berat itu menandakan latihanmu belum lahir dari niat yang tulus",
+          "Rasa berat itu lazim di awal dan dapat berkurang lewat pengulangan",
+          "Rasa berat itu menandakan sifat tersebut kurang cocok dengan dirimu"
+        ],
+        "answer_index": 2,
+        "explanation": "Resistensi awal termasuk tantangan dalam habituasi, saat berbuat baik terasa menguras tenaga dan pikiran. Dengan latihan, mendengarkan pelan-pelan menjadi gaya komunikasi yang natural. Menganggap sifat itu tidak cocok berarti berhenti sebelum latihannya sempat bekerja.",
+        "evidence_quote": "Ada resistensi awal ketika melakukan hal baik terasa menguras tenaga dan pikiran.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah perusahaan ingin menumbuhkan budaya jujur lewat habituasi. Langkah mana yang paling sesuai?",
+        "options": [
+          "Memasang slogan kejujuran di ruang kerja supaya terbaca setiap hari",
+          "Menjadikan pelaporan jujur praktik harian yang diikuti pegawai baru",
+          "Mengadakan seminar tahunan tentang makna kejujuran bagi pegawai",
+          "Merekrut calon pegawai dengan nilai ujian etika yang paling tinggi"
+        ],
+        "answer_index": 1,
+        "explanation": "Habituasi terjadi lewat tindakan yang diulang, dan lingkungan ikut menentukan arahnya. Pegawai baru yang melihat rekannya melapor jujur akan ikut melakukannya sampai terbiasa. Slogan yang terbaca setiap hari memang berulang, tetapi yang berulang hanya membacanya.",
+        "evidence_quote": "ia melihat rekan-rekannya jujur melaporkan setiap pengeluaran, lalu ia ikut-ikutan mematuhi aturan main",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_doktrin-jalan-tengah-the-golden-mean-seni-menemukan-keseimbangan-moral.html": [
+      {
+        "question": "Seorang remaja memanjat menara tinggi tanpa pengaman demi video. Temannya menyebut itu keberanian. Bagaimana penilaian menurut Doktrin Jalan Tengah?",
+        "options": [
+          "Itu berani yang kurang matang, karena ia belum banyak berlatih",
+          "Itu nekat, karena bahayanya dihadapi tanpa alasan yang logis",
+          "Itu berani, karena ia sanggup mengalahkan rasa takutnya sendiri",
+          "Itu penakut, karena ia takut kehilangan perhatian penontonnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Keberanian menghadapi bahaya demi tujuan yang benar dengan perhitungan yang tepat. Melempar diri ke bahaya tanpa alasan logis adalah nekat, ujung kelebihan pada spektrum ini. Mengalahkan rasa takut saja belum cukup, dan aksi seperti ini sungguh membahayakan nyawa.",
+        "evidence_quote": "nekat (*recklessness*), yaitu melempar diri ke bahaya tanpa alasan logis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pegawai memberi uang kepada siapa pun yang meminta, sampai ia sendiri tidak sanggup membayar listrik. Di mana posisinya pada spektrum memberi?",
+        "options": [
+          "Di sisi kelebihan, karena ia memberi tanpa menimbang",
+          "Di sisi kekurangan, karena hartanya terus menyusut",
+          "Di luar spektrum, karena memberi itu pada dasarnya baik",
+          "Di jalan tengah, karena ia mendahulukan orang lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Memberi secara membabi buta hingga merugikan diri sendiri disebut boros, yaitu ekses. Orang dermawan memberi kepada orang yang tepat, dalam jumlah yang sesuai, dan pada waktu yang pas. Mendahulukan orang lain belum memenuhi syarat itu.",
+        "evidence_quote": "orang yang boros (*prodigality*) memberi secara membabi buta hingga merugikan diri sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menolak semua hiburan dan makanan enak seumur hidupnya, lalu merasa sudah mencapai puncak pengendalian diri. Bagaimana doktrin jalan tengah menempatkannya?",
+        "options": [
+          "Di atas jalan tengah, sebagai kebajikan tertinggi",
+          "Di ujung kelebihan, yang disebut pemuas diri",
+          "Di ujung kekurangan, yang disebut tidak peka",
+          "Di jalan tengah, yang disebut bersahaja"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang diukur pada spektrum ini adalah cara menikmati kesenangan fisik. Menolak semuanya secara ekstrem berarti kekurangan, yaitu tidak peka. Bersahaja justru menikmati kesenangan secara wajar, jadi menolak total sudah melewatkan titik tengahnya.",
+        "evidence_quote": "Orang yang menolak semua bentuk kesenangan fisik secara ekstrem dikatakan tidak peka (*insensibility*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berhitung, \"Paling sedikit menyumbang nol, paling banyak seluruh gaji. Jadi orang dermawan menyumbang setengah gaji.\" Di mana letak kekeliruannya?",
+        "options": [
+          "Ia memakai rata-rata yang kaku untuk titik yang sifatnya relatif",
+          "Ia lupa bahwa makin besar sumbangan, makin dermawan orangnya",
+          "Ia memasang batas atas terlalu tinggi sehingga rata-ratanya meleset",
+          "Ia memasukkan angka nol padahal nol sudah termasuk kekurangan"
+        ],
+        "answer_index": 0,
+        "explanation": "Jalan tengah tidak bisa dihitung dengan rata-rata matematika, karena titiknya relatif terhadap orang dan situasinya. Mengganti batas atasnya hanya mengubah angka, sedangkan cara berpikirnya tetap keliru.",
+        "evidence_quote": "**Jalan Tengah tidak bisa dihitung dengan rata-rata matematika yang kaku.**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tertawa keras di rumah duka terasa berlebihan. Mengapa kita belum bisa menyimpulkan bahwa tertawa keras selalu termasuk ekses?",
+        "options": [
+          "Takaran yang tepat terletak persis di antara diam dan keras",
+          "Takaran yang tepat ikut ditentukan oleh situasinya",
+          "Takaran yang tepat ikut ditentukan oleh suasana hati pelakunya",
+          "Takaran yang tepat ikut ditentukan oleh suara terbanyak"
+        ],
+        "answer_index": 1,
+        "explanation": "Tindakan yang sama bisa menjadi ekses di satu tempat dan tepat di tempat lain, seperti berteriak di perpustakaan dan berteriak memperingatkan kebakaran. Penentunya adalah pertimbangan atas konteks. Suasana hati pelaku tidak menjadi ukurannya.",
+        "evidence_quote": "titik ideal ini bersifat **relatif terhadap kita** dan situasi yang kita hadapi",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Menurut Aristoteles, mana yang tidak mempunyai takaran yang pas?",
+        "options": [
+          "Pemberian harta kepada orang yang meminta",
+          "Kesenangan menikmati makanan dan hiburan",
+          "Rasa takut saat menghadapi bahaya nyata",
+          "Iri hati melihat keberhasilan orang lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Iri hati, seperti pencurian dan pembunuhan, buruk secara intrinsik sehingga tidak punya jalan tengah. Rasa takut, kesenangan fisik, dan pemberian harta masing-masing berada pada spektrum yang memiliki kekurangan, kelebihan, dan titik tepat.",
+        "evidence_quote": "Contohnya adalah tindakan seperti pembunuhan, perzinaan, dan pencurian, serta perasaan seperti iri hati.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu tahu rekanmu salah menghitung anggaran, lalu diam karena tidak enak hati. Kamu merasa sudah bersikap di tengah sebab tidak marah-marah. Dalam hal menegur orang, sikapmu berada di mana?",
+        "options": [
+          "Di sisi kelebihan, karena kesabaranmu melampaui batas",
+          "Di jalan tengah, karena kamu menghindari sikap kasar",
+          "Di sisi kekurangan, karena rasa segan menahan ucapanmu",
+          "Di jalan tengah, karena suasana tim tetap terjaga baik"
+        ],
+        "answer_index": 2,
+        "explanation": "Diam karena takut menyinggung adalah sikap segan, yaitu defisiensi. Menghindari makian memang baik, tetapi itu hanya berarti kamu tidak jatuh ke ekses. Jalan tengahnya adalah kritik konstruktif yang disampaikan secara privat dengan menghargai martabatnya.",
+        "evidence_quote": "Sikap segan (defisiensi) akan membuatmu tidak mengatakan apa-apa karena takut menyinggung perasaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sadar sering memberi secara boros sampai merugikan diri sendiri. Latihan mana yang sesuai dengan cara Aristotelian untuk bergeser ke titik dermawan?",
+        "options": [
+          "Menghentikan semua pemberian sampai dorongan boros itu hilang",
+          "Mematok jumlah pemberian persis di titik tengah sejak hari pertama",
+          "Mempertahankan kebiasaanmu sambil belajar memahami batasnya",
+          "Sengaja memberi sedikit lebih hemat daripada biasanya"
+        ],
+        "answer_index": 3,
+        "explanation": "Setiap orang punya bias pribadi, dan cara melatihnya adalah sedikit memaksakan diri ke arah sebaliknya agar perlahan bergeser. Orang pelit dianjurkan sedikit lebih boros, jadi orang boros melakukan kebalikannya. Menghentikan semua pemberian melompat ke ekstrem lain.",
+        "evidence_quote": "cobalah sedikit memaksakan diri untuk lebih \"boros\" dari biasanya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu baru menjadi ketua tim dan bingung menakar ketegasan. Dari cara belajar berikut, mana yang dipandang paling efektif untuk menemukan titik seimbangnya?",
+        "options": [
+          "Menghafal aturan ketegasan dari buku kepemimpinan",
+          "Mengikuti gaya memimpin yang paling disukai anggota",
+          "Mencoba sikap paling keras lalu melunak perlahan",
+          "Mengamati lalu meniru pemimpin yang berintegritas"
+        ],
+        "answer_index": 3,
+        "explanation": "Meniru teladan yang baik disebut langkah paling efektif untuk mempelajari titik keseimbangan. Kamu bisa melihat bagaimana orang berintegritas bereaksi dalam situasi sulit. Hafalan aturan tidak memberi kepekaan pada konteks yang dituntut etika kebajikan.",
+        "evidence_quote": "Meniru teladan yang baik adalah langkah yang paling efektif untuk mempelajari titik keseimbangan ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap kali tim berselisih, seorang ketua menolak berpendapat dan berkata, \"Aku di jalan tengah saja.\" Apa yang keliru dari pemahamannya?",
+        "options": [
+          "Jalan tengah menuntut tindakan yang tepat, sedangkan ia tanpa pendirian",
+          "Jalan tengah menuntut kompromi antarpihak, sedangkan ia belum merumuskannya",
+          "Jalan tengah menuntut sikap netral, sedangkan ia masih terlihat ragu",
+          "Jalan tengah menuntut suara terbanyak, sedangkan ia belum menghitungnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Doktrin Jalan Tengah menekankan ketepatan tindakan, seperti pemanah yang membidik satu titik sasaran. Sikap suam-suam kuku tidak termasuk di dalamnya. Kompromi antarpihak pun belum tentu mengenai titik yang tepat itu.",
+        "evidence_quote": "Sikap tanpa pendirian atau suam-suam kuku tidak termasuk di dalamnya.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_phronesis-sang-navigasi-dalam-labirin-kehidupan.html": [
+      {
+        "question": "Seorang siswa berusia 12 tahun menjuarai olimpiade matematika tingkat dunia. Mengapa pemikiran Aristoteles tetap tidak akan menyerahkan keputusan etis yang rumit kepadanya?",
+        "options": [
+          "Pengetahuannya tentang kebenaran universal masih terbatas",
+          "Ia belum mempelajari teori etika sedalam teori matematika",
+          "Pengalaman hidupnya belum cukup untuk membaca urusan manusia",
+          "Ia belum terbukti berniat baik terhadap orang lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Keputusan etis memerlukan phronesis, dan phronesis tumbuh dari pengalaman serta pengamatan jangka panjang. Tambahan teori etika tidak menggantikan pengalaman itu.",
+        "evidence_quote": "*Phronesis* menuntut asam garam kehidupan dan observasi jangka panjang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang koki hafal ratusan resep beserta takarannya, tetapi bingung ketika satu bahan habis. Dari kacamata Aristoteles, apa yang belum ia kuasai?",
+        "options": [
+          "Menentukan langkah yang pas untuk keadaan khusus",
+          "Menakar bahan dengan ketelitian yang lebih tinggi",
+          "Memahami teori di balik setiap resep",
+          "Menghafal resep pengganti untuk setiap bahan"
+        ],
+        "answer_index": 0,
+        "explanation": "Phronesis adalah kemampuan menentukan tindakan terbaik dalam situasi spesifik. Koki kawakan bisa menyesuaikan bumbu dengan bahan seadanya, sedangkan tambahan hafalan membuat orang tetap bergantung pada resep.",
+        "evidence_quote": "kemampuan intelektual untuk menentukan tindakan terbaik dalam situasi spesifik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua saudara berselisih tentang giliran merawat ibu mereka. Kamu mendengarkan keduanya, lalu mampu menilai dengan tepat mana ucapan yang berbobot dan mana yang sekadar emosi. Kemampuan apa yang kamu pakai?",
+        "options": [
+          "Bouleusis",
+          "Sunesis",
+          "Empeiria",
+          "Prohairesis"
+        ],
+        "answer_index": 1,
+        "explanation": "Sunesis adalah pemahaman yang membuat kita tepat menilai perkataan orang lain tentang persoalan praktis. Bouleusis baru berlangsung saat kamu menimbang beberapa pilihan tindakanmu sendiri.",
+        "evidence_quote": "kemampuan menilai dengan tepat apa yang dikatakan orang lain tentang persoalan praktis",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang ketua RT sudah 20 tahun mengurus warga dan paham siapa saja yang terlibat dalam sebuah sengketa. Begitu masalah muncul, ia langsung menjalankan ide pertama yang terlintas. Unsur kebijaksanaan praktis mana yang ia lompati?",
+        "options": [
+          "Bouleusis",
+          "Prohairesis",
+          "Empeiria",
+          "Pemahaman konteks"
+        ],
+        "answer_index": 0,
+        "explanation": "Ia punya pengalaman dan mengenali pihak yang terlibat, tetapi tidak membandingkan berbagai opsi. Fase menimbang itulah bouleusis. Prohairesis tetap terjadi karena ia akhirnya mengambil keputusan.",
+        "evidence_quote": "menimbang-nimbang berbagai opsi tindakan yang mungkin dilakukan sebelum akhirnya mengambil keputusan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pegawai menemukan bukti korupsi atasannya. Ia menyerahkan bukti itu kepada tim pengawas tanpa menantang atasannya di rapat. Rekannya menyebut ia kurang berani. Bagaimana gagasan phronesis menanggapinya?",
+        "options": [
+          "Ia memang kurang berani, karena keberanian berarti menghadapi lawan secara langsung",
+          "Ia memang kurang berani, karena ia masih mempertimbangkan risiko bagi dirinya",
+          "Ia bisa tetap berani, karena wujud keberanian ditentukan lewat pembacaan situasi",
+          "Ia tetap berani, karena niat melawan korupsi sudah cukup apa pun caranya"
+        ],
+        "answer_index": 2,
+        "explanation": "Phronesis memandu kapan langkah berani yang frontal diperlukan dan kapan strategi lain lebih aman sekaligus efektif. Di kantor, melaporkan korupsi pun bisa menjadi wujud keberanian. Niat baik saja tidak cukup, sebab caranya tetap perlu ditimbang.",
+        "evidence_quote": "kapan harus mengambil langkah berani yang frontal dan kapan strategi lain lebih aman sekaligus efektif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan memasang program yang memutuskan setiap kasus pelanggaran etika berdasarkan daftar aturan. Keberatan mana yang sejalan dengan gagasan phronesis?",
+        "options": [
+          "Aturan sebaiknya dihapus agar setiap orang mengikuti kata hatinya",
+          "Aturan cocok untuk kasus besar, sedangkan kasus kecil cukup dengan niat baik",
+          "Aturan yang dipakai belum lengkap, jadi daftarnya perlu diperpanjang dulu",
+          "Aturan memberi batas, sedangkan arah tindakan perlu ditimbang manusia"
+        ],
+        "answer_index": 3,
+        "explanation": "Aturan tertulis berguna sebagai koridor, tetapi kejelasan arah datang dari phronesis. Memperpanjang daftar aturan tidak menyelesaikan soal ini, karena pertimbangan etis dipandang tidak bisa diotomatisasi.",
+        "evidence_quote": "Aturan tertulis memang mampu menciptakan koridor batasan, namun *Phronesis*-lah yang memberikan kejelasan arah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru pernah dibohongi seorang murid. Ketika nilai murid itu naik, ia langsung melihatnya sebagai hasil menyontek, lalu dengan tulus mencari hukuman yang adil. Pada tahap mana prosesnya mulai meleset?",
+        "options": [
+          "Analisis konteks",
+          "Prohairesis",
+          "Integrasi keutamaan",
+          "Persepsi"
+        ],
+        "answer_index": 3,
+        "explanation": "Persepsi menuntut kita melihat situasi tanpa terdistorsi bias pribadi. Guru itu memang memanggil nilai keadilan, tetapi gambaran situasinya sudah bengkok sejak tahap pertama.",
+        "evidence_quote": "kemampuan melihat suatu situasi setajam mungkin tanpa terdistorsi oleh bias pribadi",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang kapten tim menegur rekannya di depan umum, dan suasana malah memburuk. Dalam siklus phronesis, apa kegunaan kejadian ini baginya?",
+        "options": [
+          "Dasar aturan tetap agar teguran selalu diberikan berdua saja",
+          "Tanda bahwa rekannya yang perlu belajar menerima teguran",
+          "Bahan belajar untuk menajamkan pertimbangan berikutnya",
+          "Bukti bahwa nilai yang dipegangnya perlu diganti"
+        ],
+        "answer_index": 2,
+        "explanation": "Tahap evaluasi membuat hasil sebuah tindakan mengasah phronesis untuk kesempatan selanjutnya. Mengubahnya menjadi aturan tetap malah menghilangkan pembacaan konteks.",
+        "evidence_quote": "belajar dari hasil akhirnya untuk terus mengasah *Phronesis* kita di kemudian hari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aturan perpustakaan mewajibkan denda untuk setiap keterlambatan. Seorang peminjam belum sempat mengembalikan buku yang masih utuh karena rumahnya kebanjiran. Langkah petugas mana yang paling mencerminkan phronesis?",
+        "options": [
+          "Menunda keputusan sampai pengelola membuat aturan khusus banjir",
+          "Menagih denda penuh agar adil bagi peminjam lain yang terlambat",
+          "Membebaskan denda dan merelakan bukunya karena ia sedang kesusahan",
+          "Meringankan denda dan menyepakati tanggal pengembalian yang baru"
+        ],
+        "answer_index": 3,
+        "explanation": "Phronesis menjaga keadilan bagi lembaga sekaligus belas kasih kepada orangnya. Denda penuh hanya menjalankan aturan secara kaku, sedangkan merelakan buku melepas sisi keadilannya.",
+        "evidence_quote": "Langkah ini menyeimbangkan keadilan bagi jalannya perusahaan dengan belas kasih terhadap individu.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sehari sebelum rilis, seorang insinyur mengabaikan celah keamanan karena tampak kecil. Rekannya menuntut rilis dibatalkan saat itu juga tanpa rencana. Kekurangan apa yang sama pada keduanya?",
+        "options": [
+          "Belum peduli pada keamanan data pengguna",
+          "Belum menelaah seberapa besar bahaya celah itu",
+          "Belum mengikuti prosedur rilis yang berlaku",
+          "Belum menguasai sisi teknis perangkat lunaknya"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang yang memakai phronesis menelaah dulu risikonya secara teknis dan etis, lalu memilih menunda atau menyiapkan perbaikan susulan. Insinyur kedua peduli, tetapi kepeduliannya belum disertai penimbangan.",
+        "evidence_quote": "akan menelaah risiko secara teknis maupun etis",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_kesatuan-karakter-dan-integritas-harmoni-di-balik-keutamaan.html": [
+      {
+        "question": "Seorang relawan menerobos arus banjir tanpa memperhitungkan bahaya, dan rekannya ikut terseret saat menyusul. Bagaimana pandangan Aristotelian menilai keberaniannya?",
+        "options": [
+          "Keberaniannya cacat karena tidak ditopang kebijaksanaan",
+          "Keberaniannya belum bisa dinilai sebelum hasil akhirnya jelas",
+          "Keberaniannya tetap bajik karena niatnya menolong orang",
+          "Keberaniannya utuh, yang kurang hanya kebijaksanaannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Kebajikan saling mengandaikan, jadi keberanian tanpa kebijaksanaan praktis berubah menjadi kenekatan yang membahayakan. Menyebutnya berani secara utuh berarti memisahkan kebajikan yang semestinya saling menopang.",
+        "evidence_quote": "\"keberanian\" tanpa \"kebijaksanaan\" merupakan sebuah cacat karakter",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ketua kelompok tidak tega menegur anggota yang tidak pernah bekerja. Akibatnya, anggota lain menanggung tugas orang itu. Apa yang terjadi pada kebaikan hatinya?",
+        "options": [
+          "Menjadi kenekatan karena tidak didampingi pengendalian diri",
+          "Menjadi kelemahan karena tidak didampingi kesabaran",
+          "Menjadi kelemahan karena tidak didampingi keadilan",
+          "Menjadi kekejaman karena tidak didampingi kejujuran"
+        ],
+        "answer_index": 2,
+        "explanation": "Kebajikan saling mengoreksi. Beban yang tidak seimbang menunjukkan bahwa keadilan absen, dan tanpa keadilan kebaikan hati bisa berubah menjadi kelemahan.",
+        "evidence_quote": "Kebaikan hati tanpa keadilan bisa menjadi kelemahan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keberanian, kejujuran, dan keadilan tampak berlainan, tetapi disebut berakar sama. Apa akar itu?",
+        "options": [
+          "Dorongan perasaan untuk menyenangkan orang lain",
+          "Bakat watak baik yang dibawa sejak lahir",
+          "Kemampuan membuat pilihan rasional yang baik",
+          "Kepatuhan pada aturan yang disepakati bersama"
+        ],
+        "answer_index": 2,
+        "explanation": "Semua kebajikan moral bersumber pada satu kemampuan pusat, yaitu memilih dengan nalar yang baik. Kepatuhan pada aturan berada di luar akar itu, sebab etika di sini dilihat sebagai pembangunan diri.",
+        "evidence_quote": "kemampuan untuk membuat pilihan rasional yang baik",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang bendahara dikenal jujur selama kasnya kecil. Ketika mengelola dana besar dan terdesak utang, ia mengambil sebagian. Bila karakter diibaratkan gedung dan kebajikan adalah pilarnya, apa yang lemah?",
+        "options": [
+          "Tinggi pilar yang melebihi rancangannya",
+          "Pengikat yang menyatukan pilar-pilarnya",
+          "Jumlah pilar yang menopang atapnya",
+          "Tanah tempat gedung itu didirikan"
+        ],
+        "answer_index": 1,
+        "explanation": "Integritas diibaratkan semen dan kerangka baja yang mengikat pilar. Tanpa pengikat itu, seseorang terlihat baik saat situasi mudah lalu runtuh ketika tertekan atau tergoda.",
+        "evidence_quote": "Integritas adalah semen dan kerangka baja yang mengikat pilar-pilar tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang juri lomba membacakan seluruh kelemahan peserta termuda di atas panggung sampai anak itu menangis. Ia yakin tindakannya berintegritas karena setiap ucapannya benar. Bagaimana kesatuan kebajikan menilai keyakinan itu?",
+        "options": [
+          "Tepat, karena kejujuran tetap utuh walau berdiri sendiri",
+          "Tepat, karena ucapannya selaras dengan nilai yang ia pegang",
+          "Keliru, karena kejujuran semestinya mengalah pada kebaikan hati",
+          "Keliru, karena kebaikan hati dikorbankan demi kejujuran"
+        ],
+        "answer_index": 3,
+        "explanation": "Tindakan disebut berintegritas bila kebajikan yang relevan ditimbang sehingga saling menguatkan. Di sini kejujuran berjalan tanpa kebaikan hati. Kalau dibalik, yaitu kejujuran yang dikorbankan, tindakannya juga menjadi tidak seimbang.",
+        "evidence_quote": "Bila satu kebajikan dikorbankan demi yang lain, tindakan itu menjadi tidak seimbang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer memangkas waktu produksi hingga separuh, dan lemburnya jatuh kepada pegawai yang tidak berani protes. Direksi memujinya sebagai pemimpin berintegritas. Penilaian mana yang sesuai dengan kesatuan karakter?",
+        "options": [
+          "Pujian itu tepat, karena kecakapannya terbukti dari hasil kerja",
+          "Pujian itu keliru, karena kecakapannya tidak disertai keadilan",
+          "Pujian itu keliru, karena hasilnya hanya bagus dalam jangka pendek",
+          "Pujian itu tepat, karena tegas pada target juga termasuk kebajikan"
+        ],
+        "answer_index": 1,
+        "explanation": "Ahli yang kompeten berbeda dari pemimpin yang berintegritas. Efisiensi tanpa keadilan terhadap bawahan menghancurkan integritas. Hasil kerja yang bagus baru menunjukkan kecakapannya.",
+        "evidence_quote": "jika ia tidak memiliki \"Keadilan\" terhadap bawahannya, integritasnya sebagai pemimpin hancur",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang jurnalis sangat teliti menjaga fakta dalam tulisannya, tetapi rutin membohongi pasangannya soal uang. Bagaimana etika kebajikan memandang kejujurannya?",
+        "options": [
+          "Sudah ia miliki, karena urusan pribadi berada di luar penilaian karakter",
+          "Belum sungguh ia miliki, karena belum meresap ke seluruh hidupnya",
+          "Belum sungguh ia miliki, karena kejujurannya di kantor demi gaji",
+          "Sudah ia miliki separuh, karena berlaku di salah satu bidang hidupnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebajikan sejati bersifat dispositional, yaitu meresap ke seluruh aspek kehidupan. Karena itu, kejujuran yang berhenti di pintu kantor belum dihitung sebagai kebajikan, termasuk sebagai separuh kebajikan.",
+        "evidence_quote": "kebajikan sejati harus meresap ke seluruh aspek kehidupan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu tegas saat memimpin rapat dan lembut saat menemani anak belajar. Kedua sikap itu lahir dari nilai yang sama-sama kamu pegang. Apakah integritasmu terganggu?",
+        "options": [
+          "Tidak, karena kebajikan yang menonjol boleh berganti menurut situasi",
+          "Ya, karena pribadi yang sama berarti sikapnya sama di segala tempat",
+          "Tidak, karena integritas hanya dinilai dari sikap di tempat kerja",
+          "Ya, karena kelembutan di rumah melemahkan ketegasan di kantor"
+        ],
+        "answer_index": 0,
+        "explanation": "Berintegritas berarti menjadi pribadi yang sama dengan nilai yang sama. Phronesis tetap mengatur kapan ketegasan atau kelembutan lebih dominan, jadi sikap yang menyesuaikan situasi tidak sama dengan bermuka dua.",
+        "evidence_quote": "Phronesis-lah yang menentukan kapan keberanian harus lebih dominan, atau kapan kelembutan hati harus mengambil peran utama.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu berkomitmen hidup sabar dan adil, lalu suatu malam membentak adikmu tanpa alasan. Penilaian mana yang sesuai dengan arti integritas?",
+        "options": [
+          "Integritas tidak tersentuh, karena niatmu sudah baik",
+          "Integritas baru berlaku setelah semua kebajikan dikuasai",
+          "Integritas gugur, karena utuh berarti bebas dari kesalahan",
+          "Integritas tetap berjalan bila kamu kembali menyelaraskan diri"
+        ],
+        "answer_index": 3,
+        "explanation": "Integritas adalah komitmen untuk terus menyelaraskan bagian diri yang terpecah, dan kesalahan masih bisa terjadi di perjalanan itu. Niat baik saja tidak cukup, sebab tindakan juga perlu selaras dengan nilai.",
+        "evidence_quote": "Kesalahan masih bisa terjadi di sepanjang jalan itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Eudaimonia dilambangkan sebagai kebajikan yang terikat integritas, dipandu phronesis, lalu diintegralkan terhadap waktu. Apa pesan dari unsur waktu itu?",
+        "options": [
+          "Kebahagiaan sejati terbentuk dari hidup bajik yang terus dijalankan",
+          "Kebahagiaan sejati baru muncul sesudah latihan kebajikan selesai",
+          "Kebahagiaan sejati bertambah dengan sendirinya seiring usia",
+          "Kebahagiaan sejati tercapai pada saat satu kebajikan memuncak"
+        ],
+        "answer_index": 0,
+        "explanation": "Lambang itu menggambarkan kebajikan yang terintegrasi dan dijalankan dengan kebijaksanaan praktis sepanjang waktu. Usia saja tidak cukup, sebab yang diakumulasikan adalah kebajikan yang dijalankan.",
+        "evidence_quote": "kebahagiaan sejati adalah hasil dari kebajikan yang terintegrasi dan dijalankan melalui kebijaksanaan praktis sepanjang waktu",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_konteks-sosial-kebajikan-dalam-komunitas-polis.html": [
+      {
+        "question": "Seorang anak punya watak sabar dan adil, tetapi tumbuh di tempat tanpa pendidikan yang layak dan tanpa hukum yang melindungi. Bila kebajikan diibaratkan pohon, apa perkiraan yang paling sesuai?",
+        "options": [
+          "Potensinya tetap berkembang penuh, asalkan kemauannya kuat",
+          "Potensinya ada, tetapi sulit berkembang sampai batas maksimal",
+          "Potensinya makin kuat, karena ditempa oleh kesulitan",
+          "Potensinya lenyap, karena watak dibentuk seluruhnya oleh lingkungan"
+        ],
+        "answer_index": 1,
+        "explanation": "Pohon yang berpotensi besar tetap membutuhkan tanah, air, dan perlindungan, yaitu budaya, pendidikan, dan hukum. Potensi itu tidak lenyap, tetapi sulit mencapai batasnya tanpa dukungan komunitas.",
+        "evidence_quote": "pohon tersebut sulit mencapai batas maksimalnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aristoteles berkata bahwa orang yang tidak membutuhkan masyarakat pastilah binatang buas atau dewa. Pandangan apa tentang manusia yang ia tegaskan?",
+        "options": [
+          "Manusia perlu diawasi komunitas karena nalurinya buas",
+          "Manusia berada di antara naluri hewan dan akal para dewa",
+          "Keterikatan pada komunitas adalah bagian dari menjadi manusia",
+          "Kemandirian dari komunitas adalah puncak keunggulan manusia"
+        ],
+        "answer_index": 2,
+        "explanation": "Sebutan itu menempatkan orang yang lepas dari masyarakat di luar golongan manusia. Pesannya adalah identitas manusia tidak terpisah dari komunitas, tempat karakternya diuji dan diwujudkan.",
+        "evidence_quote": "identitas manusia tidak terlepas dari komunitasnya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah kota mewajibkan warganya antre dengan tertib. Bertahun-tahun kemudian, warga tetap antre walaupun tidak ada petugas. Peran hukum mana dalam polis yang tampak di sini?",
+        "options": [
+          "Membiasakan tindakan benar sampai menetap sebagai karakter",
+          "Menggantikan karakter warga dengan aturan yang jelas",
+          "Menjaga ketertiban warga melalui rasa takut akan hukuman",
+          "Mengesahkan karakter yang sudah dimiliki warga sejak awal"
+        ],
+        "answer_index": 0,
+        "explanation": "Hukum dalam polis melatih warga melakukan tindakan yang benar hingga tindakan itu mengendap. Rasa takut akan hukuman tidak menjelaskan mengapa warga tetap antre saat petugas tidak ada.",
+        "evidence_quote": "membiasakan warganya melakukan tindakan yang benar sampai tindakan tersebut mengendap menjadi karakter",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pedagang konsisten jujur soal timbangan. Menurut gagasan tentang individu dan polis, apa akibat kejujurannya?",
+        "options": [
+          "Manfaat bagi pasar muncul setelah kejujuran diwajibkan hukum",
+          "Modal sosial pasar tempatnya berdagang ikut bertambah",
+          "Pembeli diuntungkan, sedangkan ia sendiri hanya berkorban",
+          "Karakternya menguat, sedangkan pasarnya tidak terpengaruh"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang yang mempraktikkan kebajikan menyumbang pada modal sosial komunitasnya. Kebahagiaan pribadi dan kebahagiaan komunitas berjalan beriringan, jadi yang satu tidak menggantikan yang lain.",
+        "evidence_quote": "ia menyumbang pada \"modal sosial\" komunitas tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keberanian dan keadilan sama-sama kebajikan, tetapi hanya keadilan yang disebut paling utuh. Apa alasannya?",
+        "options": [
+          "Keadilan tertulis dalam hukum sehingga paling mudah diukur",
+          "Keadilan menuntut penguasaan rasa takut yang lebih besar",
+          "Keadilan membagi segala sesuatu sama rata kepada warga",
+          "Keadilan terarah pada perlakuan kita kepada orang lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Keberanian berurusan dengan cara mengelola rasa takut di dalam diri. Keadilan menyangkut cara seseorang memperlakukan orang lain. Pembagiannya pun bersifat proporsional, jadi tidak harus sama rata.",
+        "evidence_quote": "dianggap sebagai kebajikan yang paling utuh karena berorientasi pada orang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penjual menipu pembeli sehingga harga yang dibayar dua kali lipat. Ia kemudian diwajibkan mengembalikan kelebihannya. Bentuk keadilan apa ini, dan mengapa?",
+        "options": [
+          "Distributif, karena uang dibagi ulang di antara dua pihak",
+          "Korektif, karena uang dibagi sesuai kontribusi tiap pihak",
+          "Korektif, karena memulihkan transaksi yang berat sebelah",
+          "Distributif, karena tiap pihak akhirnya mendapat bagian setara"
+        ],
+        "answer_index": 2,
+        "explanation": "Keadilan korektif memperbaiki ketidakseimbangan akibat transaksi yang berat sebelah atau tindakan kriminal. Keadilan distributif menyangkut pembagian sumber daya, kehormatan, dan tanggung jawab secara proporsional.",
+        "evidence_quote": "Berfokus pada perbaikan ketidakseimbangan akibat transaksi yang berat sebelah atau tindakan kriminal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lima orang menyelesaikan proyek dengan total 100 jam kerja, dan kamu menyumbang 25 jam. Bonus Rp12 juta dibagi menurut keadilan distributif dengan jam kerja sebagai ukuran kontribusi. Berapa bagianmu?",
+        "options": [
+          "Rp2,4 juta",
+          "Rp3 juta",
+          "Rp4 juta",
+          "Rp4,8 juta"
+        ],
+        "answer_index": 1,
+        "explanation": "Porsimu adalah 25 dibagi 100, lalu dikali Rp12 juta. Angka Rp2,4 juta muncul bila bonus dibagi sama rata untuk lima orang, padahal keadilan distributif menghitung sebanding dengan kontribusi.",
+        "evidence_quote": "porsi setiap individu dihitung sebanding dengan kontribusinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kantor menuntut target bulanan dengan cara apa pun, dan setahun kemudian banyak pegawai memanipulasi laporan. Bila kantor dipandang sebagai polis, tindakan mana yang paling menyentuh akar masalahnya?",
+        "options": [
+          "Pimpinan membangun budaya kerja yang berlandaskan integritas",
+          "Pimpinan mengirim pelaku ke pelatihan etika pribadi",
+          "Pimpinan memperketat pemeriksaan laporan setiap bulan",
+          "Pimpinan mengganti pelaku dengan pegawai yang lebih jujur"
+        ],
+        "answer_index": 0,
+        "explanation": "Lingkungan yang menghalalkan segala cara cenderung melahirkan pegawai manipulatif, sedangkan ekosistem berintegritas mendorong kejujuran. Mengganti atau melatih orangnya saja membiarkan lingkungan yang membentuk mereka tetap sama.",
+        "evidence_quote": "pemimpin yang membangun ekosistem kerja berlandaskan integritas akan mendorong orang-orang di dalamnya untuk jujur",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu hampir mengirim komentar pedas dari akun tanpa nama. Kesadaran apa yang dituntut oleh kebijaksanaan praktis digital sebelum kamu menekan tombol kirim?",
+        "options": [
+          "Komentar itu bisa melanggar aturan pengelola situs",
+          "Komentar itu bisa dilacak kembali ke identitas aslimu",
+          "Komentar itu ikut memengaruhi kesehatan mental komunitasnya",
+          "Komentar itu hanya berdampak pada orang yang dituju"
+        ],
+        "answer_index": 2,
+        "explanation": "Media sosial dipandang sebagai polis digital, jadi setiap komentar menyentuh kehidupan bersama. Dampaknya melampaui orang yang dituju, sedangkan aturan situs dan jejak identitas hanya menyangkut risiko bagi dirimu sendiri.",
+        "evidence_quote": "setiap komentar yang diketik ikut memengaruhi kesehatan mental komunitas maya tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tetanggamu berkata, \"Aku cukup menjaga karakterku sendiri. Lingkungan itu urusan orang lain.\" Tanggapan mana yang sesuai dengan etika kebajikan Aristoteles?",
+        "options": [
+          "Menjaga karakter sendiri baru berguna setelah lingkungan baik",
+          "Menjaga karakter sendiri didahulukan, lingkungan akan mengikuti",
+          "Memperbaiki lingkungan lebih penting daripada menjaga karakter",
+          "Membuat orang lain mudah berbuat baik sama pentingnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Karakter terbentuk melalui interaksi, dan kualitas hidup kita terikat pada karakter orang di sekitar. Karena itu, menjaga diri dan membangun lingkungan berdiri sejajar, tanpa salah satunya menunggu yang lain.",
+        "evidence_quote": "membangun lingkungan yang memudahkan orang lain untuk berbuat baik sama pentingnya dengan menjaga karakter diri sendiri",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_etika-kebajikan-vs-teori-etika-modern.html": [
+      {
+        "question": "Empat siswa menolak menyontek dengan alasan berbeda. Alasan mana yang khas etika kebajikan?",
+        "options": [
+          "\"Aku tidak mau prinsip seperti itu berlaku bagi semua orang\"",
+          "\"Kalau kulakukan, lebih banyak siswa yang dirugikan daripada ditolong\"",
+          "\"Menyontek itu dilarang, dan kewajibanku adalah patuh\"",
+          "\"Kalau kulakukan, aku pelan-pelan menjadi orang curang\""
+        ],
+        "answer_index": 3,
+        "explanation": "Etika kebajikan bertanya ingin menjadi orang seperti apa diri kita. Alasan kerugian terbanyak bercorak utilitarian, sedangkan kepatuhan dan prinsip yang berlaku bagi semua bercorak deontologi.",
+        "evidence_quote": "**'Saya ingin menjadi orang yang seperti apa?'**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengemudi hafal semua rambu, tetapi panik ketika jembatan di depannya ambruk dan tidak ada petunjuk. Bila etika diibaratkan berkendara, apa yang ditekankan etika kebajikan?",
+        "options": [
+          "Kelengkapan rambu untuk keadaan darurat",
+          "Pilihan rute yang menguntungkan semua penumpang",
+          "Ketaatan pada rambu meskipun jalannya sepi",
+          "Kecakapan dan kewaspadaan pengemudinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Etika kebajikan menaruh perhatian pada pengemudi yang terampil, waspada, dan bijaksana, sehingga ia tahu cara bertindak dalam situasi darurat. Rambu mewakili deontologi, sedangkan rute terbaik mewakili utilitarianisme.",
+        "evidence_quote": "Etika Kebajikan adalah menjadi pengemudi yang terampil, waspada, dan bijaksana",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang menyembunyikan temannya dari orang yang hendak membunuhnya, lalu si pengejar bertanya di mana teman itu. Apa yang dituntut deontologi Kant tentang berbohong dalam keadaan ini?",
+        "options": [
+          "Dibolehkan, karena niatnya menyelamatkan orang",
+          "Dibolehkan, karena nyawa bernilai lebih tinggi",
+          "Tetap dilarang, karena ketaatan pada prinsip lebih utama",
+          "Tetap dilarang, karena akibatnya bisa lebih buruk"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam pandangan deontologi, berbohong yang salah tetap salah walaupun untuk menyelamatkan nyawa. Larangan itu tidak bersandar pada akibat, dan niat menolong tidak membuka pengecualian.",
+        "evidence_quote": "jika berbohong itu salah, maka tindakan itu selalu salah meskipun untuk menyelamatkan nyawa",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Deontologi dan etika kebajikan sama-sama menghargai kejujuran. Apa yang khas dari orang jujur menurut etika kebajikan?",
+        "options": [
+          "Ia tahu kapan dan bagaimana kejujuran perlu disampaikan",
+          "Ia jujur selama hasilnya membahagiakan orang banyak",
+          "Ia jujur karena menghormati hukum moral universal",
+          "Ia jujur dengan cara yang sama kepada semua orang"
+        ],
+        "answer_index": 0,
+        "explanation": "Etika kebajikan memprioritaskan sifat jujur yang dipandu phronesis, sehingga penyampaiannya bijaksana. Rasa hormat pada hukum moral adalah motivasi deontologi, sedangkan menghitung kebahagiaan orang banyak adalah cara utilitarian.",
+        "evidence_quote": "akan tahu kapan harus bicara jujur dan bagaimana menyampaikannya secara bijaksana",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat kebijakan diperkirakan menghasilkan kebahagiaan dan penderitaan dalam satuan yang sama. Mana yang paling baik menurut hitungan utilitarian?",
+        "options": [
+          "Kebahagiaan 25, penderitaan 0",
+          "Kebahagiaan 40, penderitaan 5",
+          "Kebahagiaan 70, penderitaan 45",
+          "Kebahagiaan 60, penderitaan 30"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang dibandingkan adalah kebahagiaan dikurangi penderitaan, dan 40 dikurangi 5 memberi selisih terbesar, yaitu 35. Kebahagiaan terbesar atau penderitaan terkecil saja belum cukup untuk menentukan pilihan.",
+        "evidence_quote": "kebaikan dihitung dari total kebahagiaan dikurangi penderitaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang wali kota bisa menenangkan sejuta warga dengan menyalahkan satu orang yang tidak bersalah. Alasan penolakan mana yang berasal dari etika kebajikan?",
+        "options": [
+          "Ketenangan warga tidak akan sebanding dengan penderitaan orang itu",
+          "Integritas pelakunya tidak bisa ditukar dengan jumlah orang yang tenang",
+          "Tindakan itu tidak bisa dijadikan hukum yang berlaku bagi semua orang",
+          "Kebahagiaan satu orang tidak kalah nilainya dari kebahagiaan orang banyak"
+        ],
+        "answer_index": 1,
+        "explanation": "Etika kebajikan menolak menawar integritas dengan angka. Membandingkan ketenangan dan penderitaan masih memakai hitungan utilitarian, sedangkan menguji hukum bagi semua orang adalah cara deontologi.",
+        "evidence_quote": "Integritas pribadi tidak bisa ditawar dengan angka.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua orang sama-sama rutin menjenguk tetangga yang sakit. Yang pertama datang dengan berat hati demi kewajiban, yang kedua datang dengan senang. Bagaimana etika kebajikan menilai mereka?",
+        "options": [
+          "Yang pertama lebih mencerminkan orang baik, karena ia menaklukkan perasaannya",
+          "Keduanya sama baiknya, karena perbuatan dan hasilnya sama",
+          "Yang kedua kurang bermoral, karena ia mendapat kesenangan dari perbuatannya",
+          "Yang kedua lebih mencerminkan orang baik, karena emosinya ikut serta"
+        ],
+        "answer_index": 3,
+        "explanation": "Emosi adalah bagian dari karakter dalam etika kebajikan, jadi orang baik merasa senang saat berbuat baik. Menghargai tindakan yang mengalahkan perasaan lebih dekat dengan deontologi.",
+        "evidence_quote": "Orang baik melakukan kebaikan dan merasa senang saat melakukannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer tahu produknya memiliki cacat yang memperpendek umur pakai. Pertimbangan apa yang bisa membawa seorang utilitarian pada keputusan untuk diam?",
+        "options": [
+          "Kerugian perusahaan dinilai jauh melebihi kekecewaan pelanggan",
+          "Pemimpin yang bijak dinilai berhak menyimpan informasi",
+          "Aturan yang ada tidak menyebut cacat semacam itu",
+          "Kewajiban setia kepada perusahaan dinilai lebih tinggi"
+        ],
+        "answer_index": 0,
+        "explanation": "Utilitarian membandingkan kerugian finansial dengan kekecewaan pelanggan, jadi keputusannya mengikuti hasil perbandingan itu. Kewajiban dan aturan adalah ranah deontologi, sedangkan sosok pemimpin yang pantas adalah ranah etika kebajikan.",
+        "evidence_quote": "Keputusan untuk diam bisa diambil jika kerugian finansial dinilai jauh lebih besar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di satu masyarakat, bicara terus terang dipuji sebagai kejujuran. Di masyarakat lain, sikap itu dianggap tidak sopan. Kritik apa terhadap etika kebajikan yang tampak, dan apa jawaban deontologi?",
+        "options": [
+          "Makna kebajikan terlalu kaku, maka dibuat aturan yang lentur",
+          "Makna kebajikan terlalu mekanis, maka dilibatkan peran emosi",
+          "Makna kebajikan bisa berbeda, maka dicari aturan yang universal",
+          "Makna kebajikan bisa berbeda, maka diikuti adat setempat"
+        ],
+        "answer_index": 2,
+        "explanation": "Definisi kebajikan dapat berlainan di tiap kebudayaan, dan deontologi mencoba mengatasinya lewat aturan universal. Kritik terlalu mekanis diarahkan kepada teori modern.",
+        "evidence_quote": "sebuah kelemahan yang justru coba diselesaikan oleh Deontologi lewat pencarian aturan universal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah yayasan punya kode etik lengkap dan laporan dampak yang rapi. Namun, pengurusnya menjalankan semuanya dengan enggan, sekadar menggugurkan tugas. Sumbangan teori mana yang paling mereka perlukan?",
+        "options": [
+          "Utilitarianisme, untuk mengingat dampak bagi orang lain",
+          "Deontologi, untuk menjaga mereka tetap di jalur yang adil",
+          "Etika kebajikan, untuk motivasi dan karakter yang matang",
+          "Deontologi, untuk menumbuhkan rasa wajib yang lebih kuat"
+        ],
+        "answer_index": 2,
+        "explanation": "Aturan dan perhatian pada dampak sudah tersedia. Yang kosong adalah fondasi karakter yang membuat aturan dijalankan secara bijaksana dengan motivasi yang tepat. Tanpa itu, aturan menjadi beban belaka.",
+        "evidence_quote": "Tanpa karakter, aturan akan menjadi beban belaka",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_kebangkitan-etika-kebajikan-kontemporer-menemukan-kembali-jiwa-dalam-moralitas.html": [
+      {
+        "question": "Seorang pemikir menolak adanya Tuhan sebagai pemberi hukum, tetapi tetap berbicara tentang apa yang \"wajib secara moral\". Apa keberatan Anscombe terhadapnya?",
+        "options": [
+          "Istilah itu masih diucapkan, padahal maknanya sudah kosong",
+          "Istilah itu keliru, karena yang wajib perlu dihitung dari akibatnya",
+          "Istilah itu terlalu kabur, karena tiap budaya mengartikannya berbeda",
+          "Istilah itu masih sahih, asalkan aturannya disusun secara rasional"
+        ],
+        "answer_index": 0,
+        "explanation": "Anscombe melihat \"kewajiban\" sebagai sisa tradisi teologis. Tanpa pemberi hukum, istilah itu seperti membahas pelanggaran hukum di negara tanpa undang-undang dan hakim.",
+        "evidence_quote": "Istilahnya masih sering diucapkan, namun maknanya sudah kosong.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa ingin mempelajari moral dengan mengikuti saran Anscombe. Pertanyaan mana yang paling tepat untuk memulai?",
+        "options": [
+          "\"Akibat apa yang membuat tindakan jadi baik?\"",
+          "\"Apa sebenarnya niat dan keinginan manusia?\"",
+          "\"Hukum siapa yang menjadi sumber kewajiban?\"",
+          "\"Prinsip apa yang berlaku bagi semua orang?\""
+        ],
+        "answer_index": 1,
+        "explanation": "Anscombe mendorong pergeseran ke psikologi filosofis, yaitu memahami niat, keinginan, dan tindakan manusia. Mencari prinsip universal atau akibat terbaik berarti tetap berada di jalur etika modern yang ia kritik.",
+        "evidence_quote": "memahami secara mendalam apa itu niat, keinginan, dan tindakan manusia",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua warga berdebat apakah sebuah kebijakan \"adil\". Keduanya fasih memakai kata itu, tetapi debatnya berakhir dengan saling marah tanpa titik temu. Bagaimana MacIntyre akan menjelaskan kebuntuan ini?",
+        "options": [
+          "Mereka memakai kata yang sudah lepas dari konteks maknanya",
+          "Mereka lebih mengutamakan akibat kebijakan daripada aturannya",
+          "Mereka memakai kata yang maknanya terlalu teknis bagi warga",
+          "Mereka kurang mengenal prinsip rasional yang berlaku universal"
+        ],
+        "answer_index": 0,
+        "explanation": "MacIntyre membandingkan moral modern dengan dunia yang tinggal menyimpan pecahan ilmu. Kata seperti \"adil\" masih dihafal, tetapi konteks sejarah dan filosofis yang memberinya makna telah hilang.",
+        "evidence_quote": "kita telah kehilangan konteks sejarah maupun filosofis yang memberi makna pada kata-kata tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang tekun belajar gitar selama bertahun-tahun. Menurut gagasan \"praktik\" MacIntyre, mana yang termasuk keunggulan internal dari kegiatan itu?",
+        "options": [
+          "Undangan tampil karena permainannya memikat",
+          "Kepekaan nada yang terasah lewat latihan",
+          "Pengakuan guru atas kemajuannya bermain",
+          "Honor yang sepadan dengan kerja kerasnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Keunggulan internal tumbuh dari kegiatannya sendiri, seperti kemampuan strategis dalam catur, dan perlahan membangun karakter. Undangan, pengakuan, dan honor sejajar dengan hadiah serta ketenaran, yaitu barang eksternal.",
+        "evidence_quote": "kemampuan berpikir strategis adalah keunggulan internal yang secara perlahan membangun karakter pemainnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang melepas pekerjaan bergaji besar untuk mengurus kebun warisan. Bila memakai gagasan kesatuan naratif MacIntyre, bagaimana makna tindakan itu dipahami?",
+        "options": [
+          "Dengan menelaah niatnya pada saat keputusan itu dibuat",
+          "Dengan membandingkan manfaat dan kerugian bagi keluarganya",
+          "Dengan menguji apakah keputusan itu pantas ditiru semua orang",
+          "Dengan melihat tempatnya dalam perjalanan menuju tujuan hidupnya"
+        ],
+        "answer_index": 3,
+        "explanation": "MacIntyre melihat hidup sebagai kisah yang utuh dan berkesinambungan. Niat pada satu saat hanyalah sepenggal kisah, sehingga maknanya terasa bila dihubungkan dengan arah perjalanan orang itu.",
+        "evidence_quote": "Sebuah tindakan hanya akan terasa maknanya jika diletakkan dalam konteks perjalanan menuju tujuan akhir yang ingin dicapai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Relawan sebuah rumah singgah menghadapi kasus yang tidak diatur dalam buku pedoman. Etika kebajikan disebut bekerja seperti kompas. Apa artinya bagi mereka?",
+        "options": [
+          "Arahnya jelas, sedangkan langkahnya bisa menyesuaikan keadaan",
+          "Langkahnya sudah tersedia, tinggal dicocokkan dengan kasusnya",
+          "Langkahnya dipilih dari hasil yang paling menguntungkan",
+          "Arahnya bebas, tergantung perasaan tiap relawan saat itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Kompas karakter menunjukkan arah tanpa membatasi langkah. Kelenturan ini tetap menjaga keutuhan diri, jadi berbeda dari sekadar menuruti perasaan sesaat.",
+        "evidence_quote": "menunjukkan arah tanpa membatasi langkah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pendukung etika modern berkata, \"Patokan moral berasal dari akal yang berlaku bagi siapa pun.\" Dari mana etika kebajikan kontemporer mengambil patokannya?",
+        "options": [
+          "Kesepakatan yang dibuat mayoritas pada suatu waktu",
+          "Suara hati tiap orang ketika menghadapi dilema",
+          "Praktik dan tradisi yang hidup di sebuah komunitas",
+          "Perintah ilahi yang mendasari semua kewajiban"
+        ],
+        "answer_index": 2,
+        "explanation": "Etika modern bersandar pada prinsip rasional yang universal, sedangkan etika kebajikan kontemporer bersandar pada praktik dan tradisi komunitas. Ini sejalan dengan MacIntyre, yang melihat kebajikan tumbuh dalam aktivitas sosial.",
+        "evidence_quote": "| **Sumber Otoritas** | Prinsip rasional yang universal | Praktik dan tradisi dalam komunitas |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang dokter mengubah sebagian isi diagnosis berat karena memperkirakan kabar lengkapnya akan memperburuk kondisi jiwa pasien. Pola pikir etika mana yang ia pakai?",
+        "options": [
+          "Etika kebajikan, karena ia menyesuaikan diri dengan situasi",
+          "Etika kebajikan, karena ia berempati kepada pasien",
+          "Deontologi, karena ia merasa wajib melindungi pasien",
+          "Utilitarian, karena ia menimbang akibat kabar itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Mengubah informasi demi hasil yang dianggap lebih baik adalah ciri pertimbangan utilitarian. Dokter yang mempraktikkan etika kebajikan menjaga kejujuran profesional sambil berempati, jadi empati tidak membenarkan manipulasi.",
+        "evidence_quote": "ia memanipulasi informasi demi \"kebaikan yang lebih besar\"",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang dokter menyampaikan diagnosis berat secara lengkap, tepat, dan sesuai prosedur rumah sakit, dengan nada seperti membaca laporan. Dilihat dari etika kebajikan, apa yang kurang?",
+        "options": [
+          "Penyaringan bagian kabar yang menakutkan",
+          "Perhitungan dampak kabar itu bagi pasien",
+          "Empati yang menyertai kejujurannya",
+          "Prosedur bicara yang lebih terperinci"
+        ],
+        "answer_index": 2,
+        "explanation": "Keunggulan moral dokter tampak saat kejujuran profesional berdampingan dengan empati kemanusiaan. Menyaring kabar akan mengorbankan kejujuran, dan prosedur yang lebih rinci masih bertumpu pada aturan.",
+        "evidence_quote": "menempatkan kejujuran profesional bersisian dengan empati kemanusiaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ketahuan sekali berbohong dalam lamaran kerja. Apa yang menjadi pusat perhatian etika kebajikan kontemporer ketika menilai peristiwa itu?",
+        "options": [
+          "Benar atau salahnya kebohongan itu sebagai tindakan",
+          "Kerugian pihak lain akibat kebohongannya",
+          "Prinsip rasional yang dilanggar kebohongannya",
+          "Karakter yang ia bentuk sepanjang hidupnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Etika modern mengevaluasi tindakan secara spesifik lewat aturan atau hasilnya. Etika kebajikan kontemporer memusatkan perhatian pada pembentukan karakter seumur hidup, sehingga satu tindakan dibaca sebagai bagian dari proses itu.",
+        "evidence_quote": "| **Fokus Utama** | Evaluasi tindakan secara spesifik | Pembentukan karakter seumur hidup |",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_panduan-praktis.html": [
+      {
+        "question": "Bila karakter diibaratkan senar alat musik, ke arah mana kamu perlu menyetem keberanian seorang siswa yang menolak lomba, enggan bertanya, dan menghindari hal baru karena takut gagal?",
+        "options": [
+          "Dikendurkan, karena rasa takutnya berlebih",
+          "Dikencangkan, karena ia terlalu nekat",
+          "Dikendurkan, karena keberaniannya kurang",
+          "Dikencangkan, karena keberaniannya kurang"
+        ],
+        "answer_index": 3,
+        "explanation": "Senar yang terlalu kendur melambangkan kekurangan, dan menghindari risiko sekecil apa pun adalah tanda kekurangan keberanian. Yang disetem adalah keberaniannya, jadi rasa takut yang besar tetap berarti senarnya kendur.",
+        "evidence_quote": "terlalu kendur (kekurangan/defisiensi) atau terlalu kencang (kelebihan/ekses)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sedang melatih kesabaran, lalu internet mati saat kamu mengerjakan tugas. Dalam strategi micro-virtues, bagaimana kejadian itu sebaiknya diperlakukan?",
+        "options": [
+          "Sebagai pemicu untuk melakukan satu tindakan kecil",
+          "Sebagai tanda untuk beralih melatih kebajikan lain",
+          "Sebagai ujian yang menentukan latihanmu berhasil atau gagal",
+          "Sebagai gangguan yang perlu dicegah supaya latihan lancar"
+        ],
+        "answer_index": 0,
+        "explanation": "Rasa kesal dipakai sebagai cue, seperti gym mental tempat kebajikan dilatih. Tindakan kecil yang mengikutinya menambah satu pengulangan, tanpa perlu menjadi penentu keberhasilan latihan.",
+        "evidence_quote": "lihat itu sebagai \"Gym Mental\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa menulis, \"Mulai besok aku akan sabar, jujur, berani, dan dermawan sekaligus.\" Bagaimana strategi micro-virtues mengubah rencananya?",
+        "options": [
+          "Satu tindakan besar dipilih untuk mewakili keempatnya",
+          "Keempatnya digilir tiap hari supaya latihannya seimbang",
+          "Satu kebajikan dilatih selama sebulan, yang lain menyusul",
+          "Keempatnya tetap dilatih lewat tindakan yang lebih kecil"
+        ],
+        "answer_index": 2,
+        "explanation": "Strategi ini meminta satu fokus saja, yaitu satu kebajikan per bulan, tanpa mencoba sempurna dalam segala hal sekaligus. Tindakan kecil memang bagian dari latihannya, tetapi dikerjakan untuk satu kebajikan yang sedang dipilih.",
+        "evidence_quote": "Pilih satu kebajikan per bulan (misalnya Kesabaran).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu lulus ujian sertifikasi setelah berlatih berbulan-bulan. Saat diberi selamat, kamu menjawab, \"Ah, cuma kebetulan.\" Dalam hal berbagi pencapaian, di mana letak jawaban itu?",
+        "options": [
+          "Di jalan tengah, karena menjaga perasaan orang lain",
+          "Di jalan tengah, karena tidak terdengar pamer",
+          "Di sisi kekurangan, karena menutupi hasil usahamu",
+          "Di sisi kelebihan, karena memancing pujian orang"
+        ],
+        "answer_index": 2,
+        "explanation": "Rendah diri yang palsu berada di ekstrem kekurangan, sedangkan pamer berada di ekstrem kelebihan. Tidak pamer saja belum cukup, sebab jalan tengahnya adalah kejujuran, misalnya mengakui hasil latihanmu apa adanya.",
+        "evidence_quote": "| **Berbagi Pencapaian** | Rendah diri yang palsu | **Kejujuran/Autentisitas** | Pamer/Sombong |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamar adikmu memang kotor, dan kamu menegurnya karena peduli pada kesehatannya. Teguran itu kamu teriakkan ketika ia sedang menerima tamu. Unsur kebajikan mana yang belum terpenuhi?",
+        "options": [
+          "Alasan dan orang",
+          "Alasan dan waktu",
+          "Orang dan cara",
+          "Waktu dan cara"
+        ],
+        "answer_index": 3,
+        "explanation": "Kebajikan menuntut hal, orang, waktu, cara, dan alasan yang tepat. Alasanmu baik dan adikmu memang orang yang perlu ditegur, tetapi teriakan di depan tamu meleset pada dua unsur lainnya.",
+        "evidence_quote": "pada waktu yang tepat, dengan cara yang tepat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di jurnal malamnya, seseorang menulis, \"Tadi aku memotong pembicaraan ibu. Aku terlalu tidak sabar.\" Bagian refleksi apa yang masih perlu ia tambahkan?",
+        "options": [
+          "Daftar kebajikan lain yang juga ia langgar hari ini",
+          "Satu hal kecil yang akan ia ubah bila itu terulang",
+          "Janji untuk bersabar dalam segala situasi mulai besok",
+          "Penjelasan tentang sikap ibu yang membuatnya kesal"
+        ],
+        "answer_index": 1,
+        "explanation": "Ia sudah mencatat momen yang mengujinya dan arah melesetnya. Pertanyaan ketiga meminta satu perubahan kecil untuk situasi yang sama. Janji untuk segala situasi terlalu luas bagi latihan yang bertahap.",
+        "evidence_quote": "apa satu hal kecil yang akan saya ubah agar lebih baik?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah beberapa kali tertipu hoaks, temanmu menolak memercayai berita dari sumber mana pun. Di mana sikapnya berada pada peta jalan tengah konsumsi berita?",
+        "options": [
+          "Kekritisan intelektual, di jalan tengah",
+          "Sinisme, di ekstrem kelebihan",
+          "Naif, di ekstrem kekurangan",
+          "Sinisme, di ekstrem kekurangan"
+        ],
+        "answer_index": 1,
+        "explanation": "Tidak percaya apa pun adalah sinisme, yaitu sisi ekses. Sikap itu tampak kritis, padahal kekritisan intelektual berada di antara percaya semua hal dan tidak percaya apa pun.",
+        "evidence_quote": "Sinisme (tidak percaya apa pun)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di kolom komentar, seseorang dihina karena asal daerahnya. Temanmu membalas si penghina dengan makian. Kamu melihatnya, lalu diam supaya tetap santun. Bagaimana kedua sikap itu dinilai dengan jalan tengah?",
+        "options": [
+          "Keduanya meleset, ke arah yang sama",
+          "Sikapmu tepat, sikap temanmu berlebihan",
+          "Sikap temanmu tepat, sikapmu kurang",
+          "Keduanya meleset, ke arah yang berlawanan"
+        ],
+        "answer_index": 3,
+        "explanation": "Jalan tengahnya adalah ketegasan yang santun. Diam saat melihat ketidakadilan termasuk defisiensi, sedangkan membalas dengan makian termasuk ekses. Kesantunan tanpa ketegasan belum mencapai titik itu.",
+        "evidence_quote": "| **Komentar di Sosmed** | Apatis (diam saat melihat ketidakadilan) | **Ketegasan yang Santun** | Agresif (cyberbullying/menghina) |",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu mengagumi tetangga yang terkenal sabar dan ingin menjadikannya role model. Apa yang paling perlu kamu perhatikan darinya?",
+        "options": [
+          "Reaksinya ketika sedang berada di bawah tekanan",
+          "Masa kecilnya yang membentuk sifat itu",
+          "Nasihatnya tentang pentingnya bersabar",
+          "Kebiasaannya ketika suasana sedang tenang"
+        ],
+        "answer_index": 0,
+        "explanation": "Dari seorang role model, yang dipelajari adalah cara ia bereaksi terhadap tekanan. Nasihatnya saja belum cukup, sebab yang ingin kamu tiru adalah kebajikan yang terwujud dalam tindakannya.",
+        "evidence_quote": "Pelajari cara mereka bereaksi terhadap tekanan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah tiga bulan melatih kesabaran, seseorang mulai memandang rendah teman-temannya yang masih mudah marah. Apa yang ia salah pahami?",
+        "options": [
+          "Lama latihannya, yang semestinya lebih dari tiga bulan",
+          "Ukuran kemajuannya, yang semestinya dilihat dari role model",
+          "Tujuan latihannya, yaitu hidup sesuai potensi terbaik manusia",
+          "Fokus latihannya, yang semestinya mencakup beberapa kebajikan"
+        ],
+        "answer_index": 2,
+        "explanation": "Latihan kebajikan mengarah pada flourishing, dan tidak dimaksudkan untuk membuat orang merasa paling suci. Menambah waktu atau jenis kebajikan tidak meluruskan tujuan yang sudah bergeser.",
+        "evidence_quote": "Latihan ini tidak dimaksudkan untuk membuatmu \"merasa paling suci\".",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

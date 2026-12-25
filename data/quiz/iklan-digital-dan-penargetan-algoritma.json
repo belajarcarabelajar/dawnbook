@@ -1,0 +1,1325 @@
+{
+  "book": "iklan-digital-dan-penargetan-algoritma",
+  "chapters": {
+    "content/01_pengantar-era-periklanan-digital.html": [
+      {
+        "question": "Iklan tradisional hanya memberi tahu, sedangkan iklan digital juga mendengarkan. Kejadian mana yang paling menggambarkan kemampuan mendengarkan itu?",
+        "options": [
+          "Pendengar radio hafal lagu iklan lalu menyanyikannya di rumah",
+          "Penonton YouTube melihat iklan yang sama berulang kali sampai hafal",
+          "Penonton mengklik iklan lalu menulis komentar tentang isinya",
+          "Penonton menyukai iklan televisi lalu menceritakannya ke tetangga"
+        ],
+        "answer_index": 2,
+        "explanation": "Mendengarkan berarti arusnya dua arah: orang bisa mengklik, berkomentar, atau membeli lewat iklan itu. Iklan yang diputar ulang di YouTube memang memakai saluran digital, namun penontonnya di sini hanya melihat.",
+        "evidence_quote": "| **Interaksi** | Satu arah (hanya melihat) | Dua arah (klik, komentar, beli) |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko tahu persis berapa biaya sewa papan reklamenya di pinggir jalan. Meski begitu, ROI iklan itu tetap sulit dihitung. Apa yang mengganjal?",
+        "options": [
+          "Laba yang datang berkat papan reklame itu hanya bisa ditebak",
+          "Papan reklame dilihat orang yang lewat, padahal ROI menghitung penonton",
+          "Biaya papan reklame dibayar di muka sehingga tidak masuk rumus",
+          "Rumus ROI hanya berlaku untuk iklan yang bisa diklik orang"
+        ],
+        "answer_index": 0,
+        "explanation": "ROI butuh dua angka, yaitu laba bersih dari iklan dan biaya iklan. Biayanya sudah jelas di sini, sedangkan pemilik tidak tahu pasti berapa orang yang membeli setelah melihat papan reklame. Rumusnya sendiri bisa dipakai untuk iklan apa pun.",
+        "evidence_quote": "Pemilik bisnis tidak pernah tahu pasti berapa banyak orang yang benar-benar membeli produk setelah melihat iklan di papan reklame pinggir jalan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer menargetkan CTR 44% untuk banner barunya karena banner pertama di dunia pada 1994 mencapai angka itu. Apa kelemahan target tersebut?",
+        "options": [
+          "Angka itu hanya perkiraan karena klik belum tercatat pada masa itu",
+          "Angka setinggi itu hampir mustahil diraih pada masa sekarang",
+          "Angka itu berasal dari iklan mesin pencari yang formatnya berbeda",
+          "Angka itu mengukur jumlah pembelian, padahal CTR mengukur klik"
+        ],
+        "answer_index": 1,
+        "explanation": "CTR 44% dicapai banner AT&T di HotWired, dan angka sebesar itu hampir mustahil terulang di era sekarang. Angkanya memang tentang klik pada sebuah banner, jadi masalahnya ada pada perbedaan zaman.",
+        "evidence_quote": "mencapai 44%, angka yang hampir mustahil dicapai di era sekarang",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang belum pernah mencari alat lukis di Google. Namun, iklan cat air muncul di media sosialnya setelah ia lama mengikuti akun para ilustrator. Apa bedanya dengan iklan mesin pencari awal 2000-an?",
+        "options": [
+          "Iklannya dipilih dari kata pencarian milik para ilustrator tersebut",
+          "Iklannya dikirim ke semua pengguna tanpa menimbang siapa mereka",
+          "Minat dan perilaku orang itu ikut menentukan iklan yang tampil",
+          "Iklannya baru tampil setelah orang itu mengetik kata yang sesuai"
+        ],
+        "answer_index": 2,
+        "explanation": "Iklan di mesin pencari muncul berdasarkan apa yang sedang dicari. Era media sosial menambahkan pertimbangan lain, yaitu siapa kamu, apa minatmu, dan bagaimana perilakumu.",
+        "evidence_quote": "iklan ikut menimbang *siapa kamu*, *apa minat kamu*, dan *bagaimana perilaku kamu*, di samping *apa yang kamu cari*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah iklan menelan biaya Rp400.000 dan menghasilkan laba bersih Rp600.000. Berapa ROI iklan itu?",
+        "options": [
+          "150%",
+          "250%",
+          "50%",
+          "67%"
+        ],
+        "answer_index": 0,
+        "explanation": "ROI adalah laba bersih dari iklan dibagi biaya iklan: 600.000 ÷ 400.000 × 100% = 150%. Angka 50% muncul kalau biaya dikurangkan sekali lagi dari laba bersih, dan 67% muncul kalau pembagiannya terbalik.",
+        "evidence_quote": "\\text{ROI} = \\frac{\\text{Laba Bersih dari Iklan}}{\\text{Biaya Iklan}} \\times 100\\%",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah usaha rumahan menayangkan dua versi iklan daring dengan modal Rp50.000, membandingkan hasilnya sore itu juga, lalu mengganti versi yang lemah. Mengapa rencana ini sulit ditiru di koran cetak?",
+        "options": [
+          "Biaya mukanya mahal, hasilnya hanya perkiraan, dan isinya cepat diganti",
+          "Produksinya lama, hasilnya hanya perkiraan, dan modal awalnya fleksibel",
+          "Biaya mukanya mahal, produksinya lama, dan hasilnya terukur pasti",
+          "Biaya mukanya mahal, produksinya lama, dan hasilnya hanya perkiraan"
+        ],
+        "answer_index": 3,
+        "explanation": "Rencana itu bersandar pada tiga ciri media digital: biaya fleksibel, pengukuran real-time, dan iklan yang bisa diubah dalam hitungan detik. Media cetak berciri sebaliknya pada ketiganya, jadi pilihan yang menyisakan satu kelebihan untuk koran keliru di bagian itu.",
+        "evidence_quote": "| **Kecepatan** | Butuh waktu produksi lama | Bisa diubah dalam hitungan detik |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko roti mengatur iklannya agar hanya muncul pada orang berusia 20 sampai 40 tahun, berada dalam radius 3 km, dan berminat pada roti sourdough. Siapa yang paling mungkin melihatnya?",
+        "options": [
+          "Desainer 29 tahun, 8 km dari toko, gemar berburu roti sourdough",
+          "Dosen 47 tahun, 1 km dari toko, rutin membuat roti sourdough",
+          "Mahasiswa 22 tahun, 500 m dari toko, gemar fotografi dan futsal",
+          "Perawat 33 tahun, 2 km dari toko, gemar mencoba roti sourdough"
+        ],
+        "answer_index": 3,
+        "explanation": "Ketiga syarat berlaku bersamaan: lokasi, usia, dan minat. Dosen gagal pada usia, desainer gagal pada jarak, dan mahasiswa gagal pada minat, walaupun dua syarat lainnya terpenuhi.",
+        "evidence_quote": "Dia mengatur agar iklannya hanya muncul pada:",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pemilik kedai mengeluarkan Rp50.000 untuk iklan media sosial. Laporannya menunjukkan 15 orang mengklik petunjuk arah ke kedai. Kesimpulan mana yang didukung data itu?",
+        "options": [
+          "Biaya untuk setiap orang yang melihat iklan sekitar Rp3.333",
+          "Biaya untuk setiap pembeli baru sekitar Rp3.333",
+          "Biaya untuk setiap klik petunjuk arah sekitar Rp3.333",
+          "Laba dari setiap orang yang datang ke kedai sekitar Rp3.333"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang tercatat adalah 15 klik petunjuk arah, jadi Rp50.000 ÷ 15 menghasilkan sekitar Rp3.333 per klik. Laporan itu belum menyebut berapa orang yang melihat iklan, benar-benar datang, atau membeli.",
+        "evidence_quote": "Pemilik bisa melihat bahwa dari modal Rp50.000, ada 15 orang yang mengklik petunjuk arah menuju kedainya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Google, YouTube, dan Facebook bisa kamu pakai tanpa membayar uang. \"Bayaran\" apa dari pengguna yang membuat layanan itu bisa gratis?",
+        "options": [
+          "Waktumu untuk menjawab survei produk",
+          "Perhatianmu pada iklan yang tampil",
+          "Komentarmu pada video orang lain",
+          "Ulasanmu tentang produk yang dibeli"
+        ],
+        "answer_index": 1,
+        "explanation": "Periklanan digital adalah alasan layanan seperti itu bisa dipakai gratis. Bayarannya berupa perhatianmu terhadap iklan, sedangkan komentar dan ulasan tidak menjadi penyebab gratisnya layanan.",
+        "evidence_quote": "Ini adalah alasan mengapa layanan seperti Google, YouTube, dan Facebook bisa kita gunakan secara gratis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemasaran disebut bergeser dari seni menebak menjadi sains berbasis data. Keputusan mana yang paling mencerminkan pergeseran itu?",
+        "options": [
+          "Menambah dana untuk slot TV pada jam dengan rating penonton tertinggi",
+          "Menambah dana untuk iklan daring yang mendatangkan pesanan terbanyak",
+          "Menambah dana untuk iklan yang paling sering dipuji pelanggan di toko",
+          "Menambah dana untuk papan reklame di jalan yang paling ramai dilewati"
+        ],
+        "answer_index": 1,
+        "explanation": "Pesanan dari iklan daring bisa dilacak, jadi keputusannya bertumpu pada hasil iklan itu. Rating TV dan ramainya jalan terdengar seperti data, padahal keduanya hanya memperkirakan penonton dan belum menunjukkan siapa yang membeli.",
+        "evidence_quote": "Periklanan digital telah mengubah pemasaran dari seni menebak menjadi sains yang berbasis data.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_evolusi-dari-penyiaran-massal-ke-personalisasi.html": [
+      {
+        "question": "Sebuah merek pakan ikan hias memasang satu iklan TV pada jam apa saja. Banyak penontonnya tidak memelihara ikan, dan direkturnya tidak keberatan. Keyakinan apa yang paling sesuai dengan sikapnya?",
+        "options": [
+          "Makin banyak orang yang melihat, makin besar peluang terjual",
+          "Makin jarang pesaing di jam itu, makin mudah iklannya diingat",
+          "Makin tepat jam tayangnya, makin cocok penonton yang didapat",
+          "Makin beragam penontonnya, makin mudah pesannya disesuaikan"
+        ],
+        "answer_index": 0,
+        "explanation": "Itulah filosofi penyiaran massal: satu pesan untuk audiens seluas mungkin, walau banyak penontonnya tidak relevan. Memilih jam tayang tertentu adalah cara segmentasi, sedangkan menyesuaikan pesan adalah logika personalisasi.",
+        "evidence_quote": "Semakin banyak orang yang melihat iklan, semakin besar peluang terjadinya penjualan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Iklan TV seharga Rp200 juta ditonton 2 juta orang dan 1% di antaranya tertarik. Iklan terarah seharga Rp20 juta dilihat 10.000 orang dan 40% di antaranya tertarik. Kesimpulan mana yang tepat?",
+        "options": [
+          "Biaya per orang yang tertarik lebih murah pada iklan terarah",
+          "Biaya per orang yang melihat lebih murah pada iklan terarah",
+          "Jumlah orang yang tertarik lebih banyak dari iklan terarah",
+          "Biaya per orang yang tertarik lebih murah pada iklan TV"
+        ],
+        "answer_index": 0,
+        "explanation": "Iklan TV menarik 20.000 orang, jadi Rp10.000 per orang tertarik. Iklan terarah menarik 4.000 orang, jadi Rp5.000 per orang. TV menang dalam jumlah dan biaya per penonton, tetapi sebagian besar biayanya habis untuk orang yang tidak tertarik.",
+        "evidence_quote": "Membayar mahal untuk menjangkau jutaan orang, meski hanya 1% yang benar-benar tertarik.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Merek mainan memasang iklan robot pada jam tayang kartun Minggu pagi. Sebagian penontonnya suka robot, sebagian lagi hanya suka boneka. Keterbatasan apa yang terlihat?",
+        "options": [
+          "Semua orang menerima iklan itu tanpa ada pembagian kelompok",
+          "Setiap penonton menerima pesan yang berubah menurut perilakunya",
+          "Semua anggota kelompok diperlakukan seolah-olah seleranya sama",
+          "Setiap kelompok dibentuk dari riwayat pencarian para anggotanya"
+        ],
+        "answer_index": 2,
+        "explanation": "Memilih jam kartun adalah segmentasi, jadi pembagian kelompoknya sudah ada. Kelemahannya, orang di dalam satu kelompok dianggap identik, padahal minat mereka bisa berbeda.",
+        "evidence_quote": "segmentasi tetap memiliki kelemahan karena memperlakukan semua orang dalam kelompok tersebut sebagai individu yang identik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah merek alat masak ingin beralih dari segmentasi ke personalisasi. Rumusan sasaran mana yang paling sesuai?",
+        "options": [
+          "Keluarga muda berpendapatan menengah dengan dua anak",
+          "Orang yang minggu ini berkali-kali membandingkan ulasan wajan",
+          "Perempuan menikah berusia 30 sampai 45 tahun di kota besar",
+          "Pembaca setia majalah resep yang terbit sebulan sekali"
+        ],
+        "answer_index": 1,
+        "explanation": "Personalisasi berpijak pada apa yang dilakukan orang, misalnya membandingkan ulasan. Usia, pendapatan, dan status keluarga adalah demografi, sedangkan pembaca majalah tertentu adalah kelompok besar ala segmentasi.",
+        "evidence_quote": "Target baru berbunyi \"Seseorang yang baru saja mencari resep makanan sehat dan sering mengunjungi gym\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Personalisasi membawa beberapa pergeseran, salah satunya dari iklan statis ke iklan dinamis. Kejadian mana yang menjadi contoh pergeseran ini?",
+        "options": [
+          "Iklan yang sama dipindahkan dari koran ke media sosial",
+          "Penonton mulai menganggap iklan sebagai saran yang berguna",
+          "Sasaran iklan ditulis ulang dari umur menjadi kebiasaan belanja",
+          "Isi banner berganti begitu pengguna mulai mencari barang lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Dinamis berarti iklannya berubah secara real-time mengikuti preferensi pengguna. Mengganti umur dengan kebiasaan adalah pergeseran dari demografi ke perilaku, dan iklan yang terasa berguna adalah pergeseran dari interupsi ke relevansi.",
+        "evidence_quote": "Iklan dapat berubah secara *real-time* berdasarkan preferensi pengguna.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rumus personalisasi Pesan(f(u)) → Pengguna(u) memakai satu fungsi f untuk semua orang. Isi f(u) adalah minat dan perilaku pengguna u. Apa akibatnya bagi dua pengguna yang kebiasaannya tidak sama?",
+        "options": [
+          "Pesan untuk mereka sama karena fungsi yang dipakai hanya satu",
+          "Pesan untuk mereka sama, hanya jam tayangnya yang berbeda",
+          "Pesan untuk mereka digabung menjadi satu pesan rata-rata",
+          "Pesan untuk mereka bisa berbeda karena masukannya berbeda"
+        ],
+        "answer_index": 3,
+        "explanation": "Pesan ditentukan oleh perilaku dan minat tiap pengguna, jadi masukan yang berbeda bisa menghasilkan pesan yang berbeda. Fungsinya boleh satu, namun yang dimasukkan ke dalamnya adalah pengguna tertentu.",
+        "evidence_quote": "dengan pesan sebagai fungsi dari perilaku dan minat spesifik pengguna",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pelanggan lama kesal karena situs toko langganannya terus menawarkan perlengkapan bayi, padahal anaknya sudah SMA. Pendorong personalisasi mana yang paling tergambar?",
+        "options": [
+          "Keinginan perusahaan menekan biaya perolehan pelanggan",
+          "Upaya perusahaan menjangkau audiens seluas mungkin",
+          "Harapan konsumen agar merek memahami kebutuhannya",
+          "Kebutuhan konsumen menyaring ribuan informasi harian"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasa kesal itu datang dari harapan yang tidak terpenuhi: konsumen kini mengharapkan merek memahami mereka. Kelimpahan informasi berbicara tentang banyaknya paparan setiap hari, sedangkan biaya perolehan adalah sudut pandang perusahaan.",
+        "evidence_quote": "Konsumen kini *mengharapkan* merek untuk memahami kebutuhan mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dengan iklan massal, toko mendapat 40 pelanggan baru dari biaya Rp2 juta. Setelah membidik orang berniat beli tinggi, toko mendapat 50 pelanggan baru dari Rp1 juta. Bagaimana biaya perolehan per pelanggannya berubah?",
+        "options": [
+          "Turun dari Rp50.000 menjadi Rp20.000",
+          "Naik dari Rp20.000 menjadi Rp50.000",
+          "Turun dari Rp50.000 menjadi Rp40.000",
+          "Turun dari Rp50.000 menjadi Rp25.000"
+        ],
+        "answer_index": 0,
+        "explanation": "Bagi biaya dengan jumlah pelanggan baru: Rp2 juta ÷ 40 = Rp50.000, lalu Rp1 juta ÷ 50 = Rp20.000. Angka Rp25.000 muncul kalau kamu memakai jumlah pelanggan lama, dan Rp40.000 muncul kalau kamu memakai biaya lama.",
+        "evidence_quote": "menjadi jauh lebih murah jika mereka hanya menargetkan orang yang memiliki niat beli (intent) yang tinggi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah halaman berita penuh iklan. Matamu langsung tertuju ke banner tas yang kemarin kamu simpan di keranjang belanja. Apa kesamaannya dengan menoleh di pesta yang bising saat namamu disebut?",
+        "options": [
+          "Pesan yang paling mencolok mengalahkan pesan lain di sekitarnya",
+          "Pesan yang terus diulang akhirnya melekat dalam ingatan",
+          "Pesan dari orang yang dikenal lebih mudah dipercaya",
+          "Pesan yang terasa pribadi mendapat perhatian lebih tinggi"
+        ],
+        "answer_index": 3,
+        "explanation": "Inilah cocktail party effect: di tengah kebisingan, otak memberi perhatian lebih pada hal yang terasa pribadi dan penting. Banner itu memuat barang pilihanmu sendiri, sehingga terasa seperti sebutan namamu.",
+        "evidence_quote": "otak kamu secara tidak sadar memberikan perhatian lebih tinggi karena pesan tersebut terasa \"pribadi\" dan \"penting\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Iklan yang sangat akurat membuat seorang pengguna senang karena dimudahkan, sedangkan temannya gelisah karena merasa diawasi. Pertanyaan apa yang paling tepat diajukan dari dua reaksi ini?",
+        "options": [
+          "Bagaimana iklan dibuat makin akurat supaya keduanya merasa dimudahkan",
+          "Sampai di mana iklan boleh mengenal penggunanya demi relevansi",
+          "Seberapa luas iklan perlu disebar supaya biaya tiap penonton turun",
+          "Kelompok umur mana yang sebaiknya menerima iklan yang akurat itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Data yang membuat iklan terasa membantu juga bisa membuat orang merasa diawasi. Karena keakuratan itu sendiri yang memicu rasa gelisah, tantangannya terletak pada batas antara relevansi dan privasi.",
+        "evidence_quote": "Perbatasan antara relevansi dan privasi adalah tantangan terbesar dalam evolusi ini.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_big-data-bahan-bakar-utama-algoritma.html": [
+      {
+        "question": "Sebuah platform menemukan banyak akun memakai tanggal lahir asal-asalan, sehingga profil penggunanya meleset. Unsur 5V mana yang bermasalah?",
+        "options": [
+          "Variety",
+          "Veracity",
+          "Velocity",
+          "Volume"
+        ],
+        "answer_index": 1,
+        "explanation": "Veracity menyangkut keakuratan data, supaya profil pengguna benar-benar valid. Variety berbicara tentang ragam format seperti teks, gambar, dan video, jadi data yang beragam pun tetap bisa keliru.",
+        "evidence_quote": "Keakuratan data untuk memastikan profil pengguna benar-benar valid.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah toko menyimpan jutaan catatan klik selama bertahun-tahun, namun penjualannya tidak terbantu. Jika data diibaratkan minyak, apa yang paling perlu dilakukan toko itu?",
+        "options": [
+          "Membeli catatan serupa dari agregator di berbagai situs",
+          "Mempercepat pencatatan klik supaya masuk secara real-time",
+          "Mengumpulkan catatan klik sampai mencapai ukuran petabyte",
+          "Mengolah catatan itu menjadi prediksi perilaku pembeli"
+        ],
+        "answer_index": 3,
+        "explanation": "Minyak tidak berguna sebelum dimurnikan, begitu juga data. Pemurniannya adalah mengubah catatan perilaku menjadi prediksi. Menambah jumlah atau kecepatan hanya memperbanyak bahan mentah.",
+        "evidence_quote": "seperti minyak, ia tidak berguna jika tidak dimurnikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Platform mencatat empat hal tentang seorang pengguna. Mana yang tergolong data perilaku?",
+        "options": [
+          "Ia menonton video merawat kaktus selama dua menit",
+          "Ia tinggal di kota yang berudara sejuk",
+          "Ia bergabung dengan grup pencinta tanaman hias",
+          "Ia bekerja sebagai guru biologi di sekolah"
+        ],
+        "answer_index": 0,
+        "explanation": "Lama menonton sebuah video (dwell time) termasuk data perilaku. Bergabung dengan grup dipakai untuk membaca minat, kota tempat tinggal adalah data geografis, dan pekerjaan adalah data demografis.",
+        "evidence_quote": "Berapa lama kamu berhenti untuk menonton sebuah video (*dwell time*)?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Toko alat kemah hanya boleh memakai satu daftar untuk menebak siapa yang paling mungkin membeli tenda. Daftar mana yang paling menjanjikan?",
+        "options": [
+          "Orang yang berusia 20-an dan berpendapatan menengah",
+          "Orang yang pernah memasukkan tenda ke keranjang belanja",
+          "Orang yang menyukai halaman komunitas pencinta alam",
+          "Orang yang tinggal di kota dekat kawasan pegunungan"
+        ],
+        "answer_index": 1,
+        "explanation": "Data perilaku disebut paling prediktif, sebab tindakan masa lalu adalah petunjuk terbaik untuk keinginan berikutnya. Menyukai halaman pencinta alam menunjukkan minat, tetapi belum menunjukkan tindakan ke arah membeli tenda.",
+        "evidence_quote": "Ini adalah data yang paling prediktif. Perilaku masa lalu adalah indikator terbaik untuk keinginan masa depan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kedai es ingin promonya muncul hanya ketika seseorang sedang berada beberapa ratus meter dari pintunya. Data apa yang paling dibutuhkan?",
+        "options": [
+          "Kota tempat tinggal",
+          "Hobi dan gaya hidup",
+          "Lokasi GPS terkini",
+          "Riwayat perjalanan"
+        ],
+        "answer_index": 2,
+        "explanation": "Syaratnya adalah jarak pada saat ini, sehingga yang dibutuhkan posisi terkini. Kota tempat tinggal dan riwayat perjalanan juga data geografis, namun keduanya tidak memberi tahu di mana orang itu sekarang.",
+        "evidence_quote": "Menampilkan iklan promo restoran yang hanya berjarak 500 meter dari posisi kamu saat ini.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Aplikasi musik menanyakan genre favorit saat kamu mendaftar, lalu mencatat lagu yang kamu putar setiap hari. Bagaimana kedua data itu digolongkan menurut sumbernya?",
+        "options": [
+          "Jawaban genre zero-party, catatan putar third-party",
+          "Jawaban genre dan catatan putar sama-sama first-party",
+          "Jawaban genre zero-party, catatan putar first-party",
+          "Jawaban genre first-party, catatan putar zero-party"
+        ],
+        "answer_index": 2,
+        "explanation": "Zero-party adalah data yang kamu berikan secara sadar dan sukarela, seperti jawaban saat mendaftar. Catatan putar berasal dari interaksimu di platform itu sendiri, jadi first-party, meskipun keduanya dipegang aplikasi yang sama.",
+        "evidence_quote": "| **Zero-party Data** | Data yang diberikan pengguna secara sadar dan sukarela. | Mengisi preferensi makanan saat mendaftar aplikasi. |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah hotel menerima data tamu yang dikumpulkan sendiri oleh perusahaan travel mitranya, lewat kerja sama kedua pihak. Bagi hotel, data ini termasuk jenis apa?",
+        "options": [
+          "Second-party, karena berasal dari data milik mitra",
+          "Third-party, karena berasal dari luar perusahaan hotel",
+          "Zero-party, karena dibagikan secara sukarela oleh mitra",
+          "First-party, karena dikumpulkan langsung dari pelanggan"
+        ],
+        "answer_index": 0,
+        "explanation": "Second-party data adalah first-party data milik perusahaan lain yang dibagikan atau dijual kepada mitra. Third-party berasal dari agregator yang menghimpun data dari berbagai sumber di internet, jadi datang dari luar saja belum cukup.",
+        "evidence_quote": "First-party data milik perusahaan lain yang dibagikan atau dijual kepada perusahaan mitra.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peluang klik dirumuskan sebagai f(Demografi, Minat, Perilaku, Konteks). Dua orang dengan profil yang persis sama melihat iklan yang sama, namun peluang kliknya dihitung berbeda. Unsur mana yang paling mungkin berbeda?",
+        "options": [
+          "Minat",
+          "Perilaku",
+          "Demografi",
+          "Konteks"
+        ],
+        "answer_index": 3,
+        "explanation": "Demografi, minat, dan perilaku termasuk data profil, dan profil kedua orang ini sama persis. Yang tersisa hanya konteks, satu unsur tambahan di luar profil.",
+        "evidence_quote": "sebagai fungsi dari data profil seperti itu, ditambah satu unsur lagi, yaitu konteks",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu mengobrol tentang panci listrik dengan teman serumah. Besoknya iklan panci itu muncul di ponselmu. Ternyata temanmu baru saja membelinya. Penjelasan mana yang paling sesuai dengan cara kerja big data?",
+        "options": [
+          "Pembelian temanmu dipakai untuk menebak minatmu karena kalian dekat dan mirip",
+          "Iklan panci dikirim ke semua orang di kotamu lalu kebetulan sampai kepadamu",
+          "Preferensimu diberikan secara sukarela oleh temanmu ketika ia membeli panci",
+          "Obrolan kalian direkam ponsel lalu dicocokkan dengan daftar produk pengiklan"
+        ],
+        "answer_index": 0,
+        "explanation": "Algoritma bisa menggabungkan data pertemanan, pembelian, minat yang sama, dan lokasi yang sama untuk menyimpulkan ketertarikanmu. Iklan seperti ini sering dianggap hasil menguping, padahal sering kali hanya hasil olahan data.",
+        "evidence_quote": "Algoritma tahu Budi memiliki minat yang sama dengan Andi dan mereka sering berada di lokasi yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengguna berkata, \"Platform cuma tahu umurku, kotaku, dan merek ponselku. Profilku pasti kabur.\" Apa yang luput dari pemikirannya?",
+        "options": [
+          "Data perilaku baru dipakai ketika umur dan kota pengguna tidak diketahui",
+          "Data kecil dari banyak sumber bisa digabung menjadi profil yang akurat",
+          "Umur dan kota adalah data yang paling kuat untuk menebak perilaku",
+          "Profil baru terbentuk setelah pengguna mengisi data dirinya secara lengkap"
+        ],
+        "answer_index": 1,
+        "explanation": "Algoritma menumpuk berbagai lapisan dan sumber data, sehingga gabungannya bisa sangat akurat. Pengumpulan data seperti ini memberi iklan yang relevan sekaligus memicu perdebatan besar mengenai privasi.",
+        "evidence_quote": "Kombinasi dari berbagai sumber data (Zero, First, Second, Third party) menciptakan profil digital yang sangat akurat.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_mekanisme-algoritma-penargetan.html": [
+      {
+        "question": "Seseorang yang biasanya menonton video memasak mulai sering menonton video merakit komputer. Apa yang terjadi pada vektor penggunanya?",
+        "options": [
+          "Angkanya berubah sehingga posisinya di peta minat bergeser",
+          "Isinya dikosongkan lalu disusun ulang sejak video pertama",
+          "Angkanya tetap sampai ia menulis hobi baru di profilnya",
+          "Isinya diganti dengan daftar judul video yang ia tonton"
+        ],
+        "answer_index": 0,
+        "explanation": "Setiap tindakan, seperti lama menonton atau tombol yang diklik, diberi bobot numerik. Kebiasaan baru menggeser koordinat pengguna secara real-time, tanpa menunggu ia menyatakan hobinya.",
+        "evidence_quote": "Algoritma adalah navigator yang memetakan posisi kamu di peta ini secara real-time.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu membeli raket dan kok bulu tangkis, lalu toko menyarankan teh melati, barang yang sifatnya jauh berbeda. Pendekatan mana yang paling mungkin bekerja?",
+        "options": [
+          "Lookalike, sebab penjual teh itu mencari barang yang mirip dengan raket",
+          "Kolaboratif, sebab pembeli yang seleranya mirip denganmu menyukai teh itu",
+          "Berbasis konten, sebab kamu belum banyak berinteraksi dengan pembeli lain",
+          "Berbasis konten, sebab metadata teh itu serupa dengan metadata raket"
+        ],
+        "answer_index": 1,
+        "explanation": "Penyaringan kolaboratif melihat pola perilaku antar pengguna dan tidak perlu memahami isi barangnya, jadi sarannya bisa melompat ke jenis lain. Penyaringan berbasis konten akan mencari barang dengan ciri serupa.",
+        "evidence_quote": "Tidak perlu memahami isi konten, hanya perlu melihat pola perilaku antar pengguna.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengguna baru hampir belum berinteraksi dengan siapa pun, namun sudah menonton tiga video merajut. Langkah apa yang paling cocok untuk memberinya saran?",
+        "options": [
+          "Mencari video dengan bid tertinggi dari semua kategori yang ada",
+          "Mencari pengguna yang menyerupai pelanggan terbaik toko benang",
+          "Mencari video lain yang metadatanya serupa dengan video merajut",
+          "Mencari pengguna lain yang riwayat tontonannya paling mirip"
+        ],
+        "answer_index": 2,
+        "explanation": "Penyaringan berbasis konten sangat efektif untuk pengguna baru yang interaksinya sedikit tetapi minatnya sudah spesifik. Mencocokkan riwayat dengan pengguna lain adalah cara kolaboratif, yang bertumpu pada pola antar pengguna.",
+        "evidence_quote": "Sangat efektif untuk pengguna baru yang belum memiliki banyak interaksi sosial tetapi sudah menunjukkan minat spesifik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko sepeda menyerahkan data 500 pelanggan terbaiknya ke platform iklan untuk lookalike modeling. Siapa yang kemudian dicari platform?",
+        "options": [
+          "Pengguna lain yang sedang mencari toko sepeda terdekat",
+          "Ke-500 orang itu sendiri supaya mereka membeli lagi",
+          "Teman dekat yang sering berkomunikasi dengan 500 orang itu",
+          "Pengguna lain yang perilakunya menyerupai 500 orang itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Data pelanggan terbaik berfungsi sebagai contoh, lalu algoritma mencari \"kloningan\" mereka di antara pengguna lain. Patokannya kemiripan perilaku, sehingga berteman dengan pelanggan itu saja belum cukup.",
+        "evidence_quote": "algoritma mencari \"kloningan\" perilaku dari pengguna lain di platform tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aplikasi baru saja memberi tahu server bahwa kamu sedang aktif dan butuh iklan. Apa yang terjadi berikutnya, sebelum iklan tampil di layarmu?",
+        "options": [
+          "Satu iklan dipilih, lalu kecocokannya dengan vektormu diberi skor",
+          "Ribuan iklan diberi skor, lalu yang skornya tertinggi dipilih",
+          "Para pengiklan diberi tahu, lalu yang tercepat menjawab dipilih",
+          "Beberapa iklan ditampilkan sekejap, lalu yang diklik diberi skor"
+        ],
+        "answer_index": 1,
+        "explanation": "Setelah permintaan masuk, urutannya adalah scoring, selection, lalu rendering. Penilaian mendahului pemilihan, karena iklan yang menang ditentukan dari skornya.",
+        "evidence_quote": "Algoritma melakukan *scoring* terhadap ribuan iklan yang tersedia berdasarkan kecocokan dengan vektor kamu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim mengusulkan agar petugas memilih sendiri iklan yang cocok setiap kali seseorang membuka aplikasi. Mengapa usul ini tidak sejalan dengan cara iklan ditayangkan?",
+        "options": [
+          "Pemilihan iklan harus rampung dalam sepersekian detik",
+          "Iklan sudah dipilih sebelum orang itu membuka aplikasinya",
+          "Skor iklan baru bisa dihitung setelah iklannya tampil di layar",
+          "Iklan dengan bid tertinggi dijamin tampil tanpa perlu dipilih"
+        ],
+        "answer_index": 0,
+        "explanation": "Dari aplikasi dibuka sampai iklan muncul, waktunya kurang dari 100 milidetik. Prosesnya dimulai saat kamu membuka aplikasi, dan skor dihitung sebelum iklan tampil.",
+        "evidence_quote": "terjadi dalam waktu kurang dari **100 milidetik**",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Skor iklan dihitung dengan mengalikan minat pengguna dan bid. Empat iklan bersaing untuk satu slot. Iklan mana yang menang?",
+        "options": [
+          "Iklan kopi, minat 0,9 dan bid 400",
+          "Iklan mobil, minat 0,3 dan bid 1.500",
+          "Iklan hotel, minat 0,6 dan bid 700",
+          "Iklan buku, minat 0,8 dan bid 600"
+        ],
+        "answer_index": 3,
+        "explanation": "Skor iklan buku 480, mobil 450, hotel 420, dan kopi 360. Mobil punya bid tertinggi dan kopi punya minat tertinggi, namun yang menentukan adalah hasil kali keduanya.",
+        "evidence_quote": "meskipun iklan \"Luxury Watch\" memiliki bayaran (bid) tertinggi, iklan \"Smartphone X\" menang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Skor iklan adalah minat dikali bid. Iklan pesaing memegang skor 540, sedangkan minat pengguna pada kategori iklanmu 0,3. Berapa bid terkecil dalam kelipatan 100 yang membuat skormu lebih tinggi?",
+        "options": [
+          "1.700",
+          "2.400",
+          "1.900",
+          "1.800"
+        ],
+        "answer_index": 2,
+        "explanation": "Bagi skor pesaing dengan minat: 540 ÷ 0,3 = 1.800. Bid 1.800 baru menyamai skor 540, jadi kelipatan berikutnya, 1.900 dengan skor 570, yang melampauinya. Minat yang rendah harus ditutup dengan bid yang besar.",
+        "evidence_quote": "mengalikan minat pengguna terhadap kategori iklan (dalam skala 0-1) dengan harga bid yang ditawarkan pengiklan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang memasukkan kandang kucing ke keranjang belanja, lalu keluar tanpa membayar. Bagaimana algoritma penargetan kemungkinan besar membacanya?",
+        "options": [
+          "Peminat perlengkapan kucing yang niat belinya sudah hilang",
+          "Peminat perlengkapan kucing dengan niat beli tinggi",
+          "Pengunjung yang belum memberi sinyal minat apa pun",
+          "Pembeli yang kebutuhannya sudah terpenuhi di toko lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Keranjang yang ditinggalkan membuat vektor pengguna diperbarui dengan tanda minat dan niat tinggi (high intent). Karena itu iklan terkait bisa segera muncul di situs lain, meskipun transaksi pertamanya batal.",
+        "evidence_quote": "Algoritma segera memperbarui vektor pengguna dengan tag \"Parenting\" dan \"High Intent\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu rutin membeli makanan burung untuk kakek. Bulan ini burungnya sudah diberikan ke orang lain, namun iklan makanan burung terus berdatangan. Apa yang ditunjukkan kejadian ini?",
+        "options": [
+          "Tebakan algoritma bersandar pada peluang dari belanja yang lalu",
+          "Tebakan algoritma bersandar pada minat teman yang mirip denganmu",
+          "Tebakan algoritma bersandar pada bid tertinggi tanpa melihat riwayat",
+          "Tebakan algoritma bersandar pada kebutuhan baru yang belum kamu sadari"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang dihitung adalah probabilitas statistik dari pola masa lalu, jadi hasilnya tidak pasti sesuai dengan keinginanmu saat ini. Bid ikut masuk ke skor iklan, namun dikalikan dengan minat yang terbaca dari tindakanmu.",
+        "evidence_quote": "Algoritma menghitung **probabilitas statistik** berdasarkan pola masa lalu",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_teknologi-pelacakan-dan-jejak-digital.html": [
+      {
+        "question": "Cookie sering diibaratkan tiket penitipan jaket. Di mana tiket itu disimpan dan kapan dipakai?",
+        "options": [
+          "Di server pengiklan, lalu dilihat saat gambar dimuat",
+          "Di metadata server, lalu dicocokkan dengan ciri teknismu",
+          "Di perambanmu, lalu dilihat situs ketika kamu kembali",
+          "Di sistem operasi ponsel, lalu dilihat tiap aplikasi"
+        ],
+        "answer_index": 2,
+        "explanation": "Cookie adalah file teks kecil yang disimpan situs di perangkatmu lewat peramban, dan situs mengenalimu dari sana. Server pengiklan, sistem operasi, dan metadata server adalah tempat bagi pixel, Device ID, dan fingerprinting.",
+        "evidence_quote": "Saat kamu kembali ke kasir, mereka cukup melihat tiket tersebut untuk mengetahui pesanan atau jaket milikmu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu mengatur peramban agar memblokir third-party cookie saja, lalu berbelanja di sebuah toko daring. Apa yang paling mungkin terjadi?",
+        "options": [
+          "Isi keranjangmu tersimpan di cookie jaringan iklan",
+          "Toko itu memintamu login ulang di setiap halaman",
+          "Jaringan iklan masih mengikutimu lewat cookie miliknya",
+          "Toko itu masih mengingat isi keranjang belanjamu"
+        ],
+        "answer_index": 3,
+        "explanation": "Isi keranjang dan status login diingat lewat first-party cookie, yang dibuat toko itu sendiri dan tidak ikut diblokir. Yang tertahan adalah cookie dari domain lain, seperti milik jaringan iklan.",
+        "evidence_quote": "Fungsinya sangat berguna, seperti mengingat isi keranjang belanja atau status *login*-mu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu membuka sebuah email promosi tanpa mengklik apa pun. Pengirimnya tetap bisa tahu kapan email itu dibuka. Cara kerja mana yang paling menjelaskannya?",
+        "options": [
+          "Email itu menitipkan cookie yang membaca isi kotak masukmu",
+          "Email itu memuat gambar sangat kecil dari server pengiklan",
+          "Email itu meminta ponselmu mengganti pengenal iklannya",
+          "Email itu menebak waktunya dari resolusi layar dan daftar font"
+        ],
+        "answer_index": 1,
+        "explanation": "Pixel tracking berupa gambar transparan 1×1 piksel di situs web atau email. Saat gambar itu diminta dari server, ikut terkirim data seperti alamat IP dan waktu, walau matamu tidak melihat apa-apa.",
+        "evidence_quote": "yang disematkan dalam situs web atau email",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Alamat sebuah tracking pixel di toko daring berakhir dengan user_id=88 dan event=add_to_cart. Pesan apa yang diterima server pengiklan?",
+        "options": [
+          "Pengguna bernomor 88 menyelesaikan pembayaran keranjangnya",
+          "Pengguna bernomor 88 memasukkan barang ke keranjang",
+          "Sebanyak 88 pengguna memasukkan barang ke keranjang",
+          "Pengguna memasukkan 88 barang yang sama ke keranjang"
+        ],
+        "answer_index": 1,
+        "explanation": "Alamat gambar itu membawa dua hal: nomor pengenal pengguna (user_id) dan aktivitas yang sedang dilakukan (event). Angka 88 adalah pengenal, dan add_to_cart baru berarti memasukkan ke keranjang, belum membayar.",
+        "evidence_quote": "alamat gambar itu sekaligus membawa pesan untuk server pengiklan, yaitu nomor pengenal kamu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah jaringan iklan ingin mengenali orang yang sama ketika ia berpindah dari aplikasi gim ke aplikasi peta di ponselnya. Teknologi mana yang paling cocok?",
+        "options": [
+          "AAID atau IDFA dari sistem operasi ponsel",
+          "Third-party cookie dari peramban di ponsel",
+          "First-party cookie dari situs pembuat gim",
+          "Nomor sesi login dari akun aplikasi peta"
+        ],
+        "answer_index": 0,
+        "explanation": "Di aplikasi ponsel, cookie tidak bekerja seefektif di peramban web. Sebagai gantinya dipakai ID perangkat, yang memungkinkan pengiklan mengenali pengguna secara konsisten di berbagai aplikasi.",
+        "evidence_quote": "untuk mengenali pengguna secara konsisten melintasi berbagai aplikasi",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "ID iklan di ponsel hanya berisi rangkaian angka dan huruf, tanpa nama pemiliknya. Mengapa pengiklan tetap bisa menyusun profil minat yang akurat darinya?",
+        "options": [
+          "ID itu umumnya tetap sama, jadi jejak dari banyak aplikasi menyatu",
+          "ID itu memuat nama asli pemilik dalam bentuk kode yang bisa dibuka",
+          "ID itu disusun dari daftar hobi yang diisi pemilik ponsel saat mendaftar",
+          "ID itu berganti tiap hari, jadi yang tercatat hanya minat terbarunya"
+        ],
+        "answer_index": 0,
+        "explanation": "Selama ID-nya tidak berubah, aplikasi yang diunduh dan digunakan bisa dikaitkan ke satu \"pemilik\" yang sama. Tidak adanya nama pada ID itu tidak menghalangi terbentuknya profil minat yang sangat akurat.",
+        "evidence_quote": "karena ID ini umumnya tetap sama, pengiklan dapat membangun profil minat yang sangat akurat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menghapus semua cookie di perambannya setiap malam. Mengapa browser fingerprinting tetap bisa mengenalinya?",
+        "options": [
+          "Sidik jarinya tersimpan di cookie milik situs yang dikunjungi",
+          "Sidik jarinya disalin dari ID iklan di sistem operasi ponsel",
+          "Ciri teknis perambannya dikumpulkan tanpa menyimpan file",
+          "Sidik jarinya tersimpan dalam gambar 1×1 di perambannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Fingerprinting mengumpulkan informasi teknis kecil dari peramban tanpa menaruh file di perangkat, jadi tidak ada yang ikut terhapus. Gambar 1×1 adalah cara kerja pixel tracking, sedangkan ID iklan dipakai untuk mengenali pengguna antar aplikasi.",
+        "evidence_quote": "Melacak tanpa perlu menyimpan file lokal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu yakin perambannya sulit dikenali. Alasannya, resolusi layar, zona waktu, dan bahasanya masing-masing juga dipakai jutaan orang. Di mana letak kekeliruannya?",
+        "options": [
+          "Resolusi layar saja sudah cukup untuk membedakan setiap orang",
+          "Zona waktu dan bahasa baru terbaca setelah cookie diizinkan",
+          "Ciri yang umum satu per satu bisa menjadi unik ketika digabung",
+          "Ciri teknis baru berguna bila disertai nama asli pemiliknya"
+        ],
+        "answer_index": 2,
+        "explanation": "Browser fingerprinting menggabungkan puluhan informasi teknis kecil, dan kombinasi 20 sampai 30 informasi hampir pasti unik. Satu ciri memang dimiliki banyak orang, karena itu yang dipakai adalah gabungannya.",
+        "evidence_quote": "kombinasi dari 20-30 informasi teknis ini hampir pasti bersifat unik bagimu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu melihat sebuah koper di situs toko. Beberapa menit kemudian iklan koper itu muncul di aplikasi media sosial. Urutan kejadian mana yang paling masuk akal?",
+        "options": [
+          "Iklan dilelang, pixel melapor ke server iklan, aplikasi mengenali ponselmu",
+          "Pixel melapor ke server iklan, aplikasi mengenali ponselmu, iklan dilelang",
+          "Aplikasi mengenali ponselmu, iklan dilelang, pixel melapor ke server iklan",
+          "Cookie toko pindah ke aplikasi, iklan dilelang, pixel melapor ke server iklan"
+        ],
+        "answer_index": 1,
+        "explanation": "Kunjunganmu dilaporkan lebih dulu oleh pixel di situs toko. Setelah itu aplikasi mengenali Device ID ponselmu, lalu lelang cepat menentukan iklan yang tampil. Tanpa laporan awal, sistem belum tahu koper mana yang kamu lihat.",
+        "evidence_quote": "Pixel tersebut melaporkan ke server iklan bahwa",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah melihat-lihat toko yang memasang tracking pixel, kamu membersihkan seluruh data peramban. Kamu merasa kunjungan tadi sudah hilang tanpa bekas. Apa yang terlewat?",
+        "options": [
+          "Catatan dari pixel berada di sistem operasi, di luar perambanmu",
+          "Catatan dari pixel berada di cookie toko, yang tidak ikut terhapus",
+          "Catatan dari pixel baru terkirim ketika kamu kembali ke toko itu",
+          "Catatan dari pixel berada di server pengiklan, di luar perambanmu"
+        ],
+        "answer_index": 3,
+        "explanation": "Data dari pixel terkirim ke server pengiklan ketika halaman dimuat, sehingga membersihkan peramban tidak menghapusnya. Sistem operasi adalah tempat Device ID, sedangkan cookie tersimpan di peramban dan ikut terhapus.",
+        "evidence_quote": "Server Pengiklan | Memantau konversi & perilaku spesifik.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_psikologi-konsumen-dalam-penargetan-perilaku.html": [
+      {
+        "question": "Seseorang awalnya biasa saja terhadap sebuah ransel. Dalam dua minggu, gambar ransel itu lewat di Instagram, portal berita, dan aplikasi video, tanpa ulasan maupun potongan harga. Kini ransel itu terasa seperti pilihan yang aman. Apa yang bekerja di sini?",
+        "options": [
+          "Petunjuk dari orang lain yang sudah membeli",
+          "Rasa takut kehilangan kesempatan membeli",
+          "Rasa akrab yang berubah menjadi rasa percaya",
+          "Kecocokan produk dengan nilai yang ia pegang"
+        ],
+        "answer_index": 2,
+        "explanation": "Ini efek paparan semata: makin sering sesuatu terlihat, makin kita cenderung menyukainya. Petunjuk dari orang lain baru berperan kalau iklannya memuat ulasan atau jumlah pembeli, padahal di sini keduanya tidak ada.",
+        "evidence_quote": "Semakin sering kita melihat sesuatu, semakin kita cenderung menyukainya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengguna sedang berminat pada earphone. Kapan iklan earphone paling mendekati momen reseptivitas maksimal?",
+        "options": [
+          "Saat ia teliti membandingkan harga earphone di catatannya",
+          "Saat ia fokus menulis laporan yang harus selesai malam itu",
+          "Saat ia mengantuk sambil asyik menonton ulasan earphone",
+          "Saat ia santai karena earphone barunya baru saja tiba"
+        ],
+        "answer_index": 2,
+        "explanation": "Reseptivitas maksimal butuh dua syarat sekaligus: keinginan sedang tinggi dan pertahanan kognitif sedang rendah. Orang yang teliti membandingkan harga memang berminat, tetapi pertahanannya sedang aktif.",
+        "evidence_quote": "yaitu saat pertahanan kognitif kamu paling rendah dan keinginan kamu paling tinggi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengguna sering membagikan tulisan yang membela perajin lokal. Ia lalu mendapat iklan tas berbunyi \"Karya perajin lokal, kebanggaan kita\" dan langsung tertarik. Mengapa iklan ini kuat baginya?",
+        "options": [
+          "Iklan itu menampilkan sosok ideal yang ingin ia capai",
+          "Iklan itu terasa membenarkan pandangan yang sudah ia pegang",
+          "Iklan itu memberi kesan bahwa persediaan tasnya terbatas",
+          "Iklan itu menunjukkan bahwa banyak orang sudah membeli tasnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Bias konfirmasi membuat kita condong pada informasi yang mendukung keyakinan sendiri, sehingga iklan yang selaras terasa seperti validasi pribadi. Pesan tadi tidak menyebut jumlah pembeli, jadi validasi sosial belum berperan.",
+        "evidence_quote": "Kita cenderung mencari informasi yang mendukung keyakinan kita sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko panci ingin menambahkan validasi sosial (social proof) pada iklannya. Kalimat mana yang paling cocok?",
+        "options": [
+          "Panci favoritmu tinggal 4 buah di gudang Bandung",
+          "Kamu peduli bumi, panci hemat energi ini cocok untukmu",
+          "Dapur impian keluarga Bandung dimulai dari panci ini",
+          "3.200 keluarga di Bandung memasak dengan panci ini"
+        ],
+        "answer_index": 3,
+        "explanation": "Validasi sosial memberi petunjuk lewat pilihan orang lain, dan jumlah keluarga pemakai adalah petunjuk semacam itu. Kalimat tentang dapur impian menyentuh gambaran ideal, jadi yang dipicu adalah aspirasi.",
+        "evidence_quote": "Manusia adalah makhluk sosial yang mencari petunjuk dari orang lain.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah tim pemasaran tahu persis usia, kota, dan minat calon pembelinya. Iklannya memang sampai ke orang-orang itu, tetapi hampir tidak ada yang bergerak membeli. Unsur apa yang paling mungkin kurang?",
+        "options": [
+          "Data demografi yang lebih rinci tentang tiap orang",
+          "Hitungan peluang membeli untuk pengunjung umum",
+          "Sinyal klik yang memastikan minat calon pembeli",
+          "Pemicu emosi seperti aspirasi atau takut ketinggalan"
+        ],
+        "answer_index": 3,
+        "explanation": "Data membantu algoritma mengenali siapa orangnya, sedangkan dorongan untuk bertindak datang dari emosi. Menambah rincian data hanya memperjelas sasaran yang sebenarnya sudah tepat.",
+        "evidence_quote": "tetapi emosi adalah apa yang membuat kamu *bertindak*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah toko daring, 5% pengunjung membeli. Kebiasaan menonton video produk sampai habis ada pada 60% pembeli dan pada 20% dari seluruh pengunjung. Berapa peluang membeli bagi pengunjung yang menonton sampai habis?",
+        "options": [
+          "60%",
+          "15%",
+          "3%",
+          "12%"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalikan 60% dengan 5%, hasilnya 3%, lalu bagi dengan 20%, sehingga didapat 15%. Angka 60% menjawab pertanyaan yang terbalik, yaitu seberapa sering pembeli menonton videonya sampai habis.",
+        "evidence_quote": "P(C|B) = \\frac{P(B|C) \\cdot P(C)}{P(B)}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Algoritma memilih satu kebiasaan pengunjung sebagai petunjuk bahwa seseorang akan membeli. Kebiasaan seperti apa yang paling menaikkan perkiraan peluang belinya?",
+        "options": [
+          "Jarang ada pada pembeli, jarang ada pada pengunjung umum",
+          "Sering ada pada pembeli, jarang ada pada pengunjung umum",
+          "Jarang ada pada pembeli, sering ada pada pengunjung umum",
+          "Sering ada pada pembeli, sering ada pada pengunjung umum"
+        ],
+        "answer_index": 1,
+        "explanation": "Perkiraan peluang beli naik saat kebiasaan itu lazim pada pembeli, dan turun saat kebiasaan itu lazim pada semua orang. Kebiasaan yang umum memperbesar pembagi dalam rumusnya, sehingga petunjuknya melemah.",
+        "evidence_quote": "adalah frekuensi perilaku tersebut muncul secara umum.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang batal membeli sepeda lipat karena harganya terasa berat. Besoknya ia menerima kode potongan 15% yang hangus tengah malam. Lewat dua jalur apa kode itu bekerja?",
+        "options": [
+          "Meringankan rasa berat membayar dan memicu kesan langka",
+          "Memicu kesan langka dan membangun keakraban dengan merek",
+          "Memberi bukti sosial dan menguatkan keyakinan lama pembeli",
+          "Meringankan rasa berat membayar dan memberi bukti sosial"
+        ],
+        "answer_index": 0,
+        "explanation": "Potongan harga mengurangi pain of paying, sedangkan batas waktunya memicu scarcity (kelangkaan). Bukti sosial butuh petunjuk dari orang lain, misalnya testimoni, dan kode ini tidak memuatnya.",
+        "evidence_quote": "muncul iklan dengan kode promo 10% yang berlaku hanya hari ini (memicu *Scarcity* dan mengurangi *Pain of Paying*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah layanan streaming mencoba empat hal. Mana yang tergolong dark pattern?",
+        "options": [
+          "Jumlah pelanggan di kotamu dipasang besar di halaman depan",
+          "Iklan film alam ditampilkan kepada pencinta kegiatan luar ruang",
+          "Tautan berhenti langganan dibuat nyaris menyatu dengan latar",
+          "Iklan film yang kamu tonton cuplikannya muncul di aplikasi lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Dark pattern bekerja lewat tampilan antarmuka yang menggiring pengguna tanpa ia sadari, misalnya pilihan keluar yang sulit terlihat. Iklan yang muncul lagi di aplikasi lain adalah retargeting, yang bekerja lewat paparan berulang.",
+        "evidence_quote": "Taktik antarmuka pengguna yang menggiring pengguna melakukan tindakan tanpa disadari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karena sering menyukai konten mobil listrik, seseorang kini hanya menemukan konten yang memujinya. Ia heran ketika temannya menyebut beberapa kekurangan mobil listrik. Istilah mana yang paling pas untuk keadaan di berandanya?",
+        "options": [
+          "Filter bubble",
+          "Dark pattern",
+          "Social proof",
+          "Retargeting"
+        ],
+        "answer_index": 0,
+        "explanation": "Algoritma yang hanya menampilkan hal yang disukai dapat memperkuat bias dan menutup perspektif baru, seperti kekurangan yang disebut temannya. Retargeting menampilkan lagi produk yang pernah dilihat, dan itu tidak terjadi di sini.",
+        "evidence_quote": "Algoritma yang hanya menunjukkan apa yang kita sukai dapat memperkuat bias dan menutup perspektif baru.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_ekosistem-adtech-dan-iklan-programatik.html": [
+      {
+        "question": "Ruang iklan programatik sering disamakan dengan saham di bursa efek. Kemiripan apa yang dimaksud?",
+        "options": [
+          "Dibeli untuk disimpan sampai harganya naik",
+          "Berpindah tangan lewat jual beli seketika",
+          "Memberi pemiliknya bagian dari laba situs",
+          "Dipatok dengan satu harga setiap pagi"
+        ],
+        "answer_index": 1,
+        "explanation": "Iklan programatik menjadikan ruang iklan komoditas yang diperdagangkan secara real-time, mirip cara saham diperdagangkan di bursa. Dalam lelang RTB, harganya muncul dari penawaran para pengiklan, jadi tidak dipatok sejak pagi.",
+        "evidence_quote": "Iklan programatik mengubah ruang iklan menjadi komoditas yang diperdagangkan secara real-time",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemilik blog resep punya ruang iklan kosong. Pemilik kedai kopi ingin iklannya tampil di blog semacam itu secara otomatis. Alat apa yang dipakai masing-masing?",
+        "options": [
+          "Blog memakai DSP, kedai kopi memakai SSP",
+          "Blog memakai SSP, kedai kopi memakai DMP",
+          "Blog memakai DMP, kedai kopi memakai DSP",
+          "Blog memakai SSP, kedai kopi memakai DSP"
+        ],
+        "answer_index": 3,
+        "explanation": "SSP melayani penerbit yang menjual ruang iklan, sedangkan DSP melayani pengiklan yang membelinya. DMP adalah gudang data tentang audiens, jadi ia tidak menjual atau membeli ruang iklan.",
+        "evidence_quote": "untuk menjual ruang iklan yang kosong di situs mereka kepada penawar tertinggi",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam sebuah uji coba real-time bidding, SSP sudah meneruskan data halaman dan pengunjung, tetapi tidak satu pun DSP menerima kabar soal ruang iklan itu. Bagian mana yang paling mungkin macet?",
+        "options": [
+          "Situs belum melaporkan ruang iklan kosong",
+          "Penawaran harga belum dibandingkan satu sama lain",
+          "Pemenang lelang belum mengirim gambar iklannya",
+          "Ad Exchange belum menyebarkan informasinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Urutannya situs, SSP, Ad Exchange, lalu berbagai DSP. Karena SSP sudah bekerja, laporan dari situs pasti sudah masuk, dan perbandingan harga baru terjadi setelah DSP menerima informasinya.",
+        "evidence_quote": "Ad Exchange menyebarkan informasi ini ke berbagai DSP.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah lelang memakai aturan harga kedua dengan tambahan USD 0,01. Tiga merek menawar USD 1,80, USD 2,40, dan USD 1,20. Berapa yang dibayar pemenangnya?",
+        "options": [
+          "USD 2,41",
+          "USD 1,81",
+          "USD 2,40",
+          "USD 1,21"
+        ],
+        "answer_index": 1,
+        "explanation": "Penawar USD 2,40 menang, tetapi tagihannya mengikuti penawaran tertinggi kedua, yaitu USD 1,80 ditambah USD 0,01. Angka USD 2,40 adalah tawarannya sendiri, yang tidak menjadi dasar tagihan dalam aturan ini.",
+        "evidence_quote": "pemenang membayar harga penawar tertinggi kedua ditambah satu sen",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah bid request mencantumkan bidfloor USD 1,50. Satu DSP menyiapkan tawaran USD 1,20 karena yakin pesaingnya sedikit. Apa masalah tawaran itu?",
+        "options": [
+          "Nilainya di bawah batas terendah untuk slot tersebut",
+          "Nilainya belum ditambah satu sen seperti aturan harga kedua",
+          "Nilainya terlalu tinggi untuk ruang iklan yang sepi peminat",
+          "Nilainya di bawah harga yang dibayar pemenang sebelumnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Bidfloor adalah batas bawah penawaran, jadi sedikitnya pesaing tidak mengubah syarat minimal USD 1,50. Tambahan satu sen urusan lain: itu dipakai saat menghitung tagihan pemenang di lelang harga kedua.",
+        "evidence_quote": "Ukuran slot iklan dan batas bawah penawaran untuk slot itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah majalah daring premium hanya mau menerima iklan dari 12 merek pilihannya. Harga tiap slot tetap ingin ditentukan oleh persaingan antarmerek itu. Metode mana yang paling cocok?",
+        "options": [
+          "Negosiasi manual",
+          "Private Marketplace",
+          "Programmatic Direct",
+          "Open Auction"
+        ],
+        "answer_index": 1,
+        "explanation": "Private Marketplace adalah lelang yang pesertanya hanya pengiklan undangan. Programmatic Direct juga bisa dipakai untuk merek tertentu, tetapi harganya sudah disepakati di depan sehingga tidak ada persaingan harga.",
+        "evidence_quote": "Lelang eksklusif yang hanya bisa diikuti oleh pengiklan undangan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Open Auction dan Programmatic Direct berbeda dalam banyak hal. Apa yang tetap sama pada keduanya?",
+        "options": [
+          "Pembelian ruang iklannya berjalan otomatis",
+          "Pesertanya diundang oleh pemilik situs",
+          "Harganya disepakati sebelum penayangan",
+          "Harganya terbentuk dari adu tawaran"
+        ],
+        "answer_index": 0,
+        "explanation": "Keduanya termasuk pembelian programatik, jadi prosesnya dijalankan sistem. Adu tawaran hanya ada di Open Auction, sedangkan harga yang disepakati di depan adalah ciri Programmatic Direct.",
+        "evidence_quote": "Pembelian ruang iklan secara otomatis tanpa lelang, dengan harga yang sudah disepakati di depan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengunjung meninggalkan gitar di keranjang belanja, lalu membaca berita di situs lain. DSP toko gitar itu mengajukan tawaran jauh di atas biasanya untuk slot di halaman berita tersebut. Apa alasannya?",
+        "options": [
+          "Toko itu ingin tampil di depan semua pembaca situs berita",
+          "Pembaca berita umumnya lebih tertarik pada alat musik",
+          "Orang itu dikenali sebagai calon pembeli yang hampir jadi",
+          "Slot di situs berita punya batas bawah tawaran yang tinggi"
+        ],
+        "answer_index": 2,
+        "explanation": "DSP mengenali ID anonim orang itu dan tahu ia hampir membeli, sehingga tawaran dinaikkan agar iklannya menang di depan orang tersebut. Yang dinilai adalah pengunjungnya, sedangkan topik situsnya tidak menjadi alasan.",
+        "evidence_quote": "mengenali ID anonim Santi dan tahu bahwa dia hampir membeli sepatu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah merek membayar Rp10 juta untuk iklan. Uang itu melewati tiga perantara berurutan yang memotong 10%, 20%, lalu 25% dari jumlah yang sampai ke mereka. Berapa yang diterima penerbit?",
+        "options": [
+          "Rp5,4 juta",
+          "Rp5,5 juta",
+          "Rp4,5 juta",
+          "Rp7,2 juta"
+        ],
+        "answer_index": 0,
+        "explanation": "Hitung bertahap: Rp10 juta menjadi Rp9 juta, lalu Rp7,2 juta, lalu Rp5,4 juta. Menjumlahkan ketiga potongan menjadi 55% keliru karena tiap potongan dihitung dari sisa uang. Tumpukan potongan inilah yang disebut AdTech Tax.",
+        "evidence_quote": "yang mengambil potongan biaya di setiap tahap",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah kampanye mencatat 40.000 klik dalam satu malam. Jeda antarkliknya seragam dan tidak satu pun berujung pembelian, padahal iklannya tayang di situs yang baik. Tantangan AdTech mana yang paling patut dicurigai?",
+        "options": [
+          "Brand safety",
+          "AdTech Tax",
+          "Ad fraud",
+          "Cart abandonment"
+        ],
+        "answer_index": 2,
+        "explanation": "Pola seragam tanpa pembelian mengarah pada bot yang berpura-pura menjadi manusia. Brand safety menyangkut situs tempat iklan muncul, dan di kasus ini situsnya sudah baik.",
+        "evidence_quote": "Bot yang berpura-pura menjadi manusia untuk mengklik iklan.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/08_mikro-penargetan-di-platform-media-sosial.html": [
+      {
+        "question": "Bertahun-tahun lalu seorang pengguna Instagram menekan Like pada banyak halaman masak. Belakangan ia lama memandangi foto kamera dan sering membuka akun kamera, tanpa menekan apa pun. Minat apa yang terbaca oleh Meta?",
+        "options": [
+          "Masak saja, karena Like adalah pernyataan minat yang jelas",
+          "Masak dan kamera, karena keduanya meninggalkan sinyal",
+          "Kamera saja, karena durasi melihat menggantikan Like lama",
+          "Belum pasti, karena Meta menunggu data dari toko kamera"
+        ],
+        "answer_index": 1,
+        "explanation": "Meta membaca sinyal eksplisit seperti Like sekaligus sinyal implisit seperti lama memandang foto dan akun yang sering dikunjungi. Keduanya dipakai bersama, jadi minat bisa terbaca walau tombolnya tidak ditekan.",
+        "evidence_quote": "Meta mengenali kesukaanmu yang eksplisit (tombol *Like*) sekaligus yang implisit.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sanggar tari mengunggah daftar email mantan muridnya ke fitur Custom Audiences. Apa yang kemudian dilakukan Meta dengan daftar itu?",
+        "options": [
+          "Menyusun kata kunci dari minat para murid",
+          "Mencari orang lain yang perilakunya serupa",
+          "Mencocokkannya dengan profil pengguna Meta",
+          "Mengirimkan promosi ke kotak masuk mereka"
+        ],
+        "answer_index": 2,
+        "explanation": "Custom Audiences mempertemukan data milik pengiklan dengan profil yang sudah ada di Meta, sehingga iklan tampil kepada orang di daftar itu. Mencari orang baru yang serupa adalah kerja Lookalike Audiences. Penargetan spesifik seperti ini tetap membawa isu privasi.",
+        "evidence_quote": "Meta kemudian mencocokkan data tersebut dengan profil pengguna mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Toko tanaman hias ingin mencari pembeli baru lewat Lookalike Audiences. Ia punya dua daftar: 5.000 peserta undian gratis dan 1.000 pembeli setia. Daftar mana yang sebaiknya menjadi contoh?",
+        "options": [
+          "Pembeli setia, karena iklannya akan dikirim kembali kepada mereka",
+          "Peserta undian, karena contoh yang lebih banyak lebih penting dari kualitasnya",
+          "Pembeli setia, karena yang dicari adalah orang yang perilakunya serupa",
+          "Peserta undian, karena mereka sudah pernah mendengar nama toko itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Lookalike Audiences mencari pengguna baru yang perilakunya sangat mirip dengan orang di daftar contoh, jadi contohnya perlu berisi pelanggan terbaik. Menampilkan iklan kepada orang yang ada di daftar itu sendiri adalah kerja Custom Audiences.",
+        "evidence_quote": "Meta dapat mencari pengguna baru yang memiliki karakteristik perilaku yang sangat mirip dengan pelanggan terbaikmu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengguna TikTok menonton video merapikan dapur sampai habis. Video itu tidak memakai teks maupun tagar. Bagaimana TikTok bisa tetap menentukan segmennya?",
+        "options": [
+          "Menganalisis objek dan musik di dalam video itu",
+          "Memeriksa kesukaan teman-teman pengguna itu",
+          "Menunggu pengguna mencari alat dapur di Google",
+          "Mencocokkan email pengguna dengan data toko"
+        ],
+        "answer_index": 0,
+        "explanation": "Algoritma TikTok menganalisis isi video yang ditonton: objek, musik, dan kata kunci. Hubungan pertemanan adalah pijakan Social Graph milik Meta, sedangkan TikTok bertumpu pada tontonan.",
+        "evidence_quote": "Algoritma TikTok menganalisis objek, musik, dan kata kunci dalam video yang kamu tonton",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jasa perbaikan pipa ingin muncul tepat ketika seseorang butuh pertolongan mendadak. Pendekatan mana yang paling sesuai dengan tujuan itu?",
+        "options": [
+          "Graf minat lewat lama menonton di TikTok",
+          "Social Graph lewat hubungan dan aktivitas di Meta",
+          "Penargetan niat lewat pencarian Google",
+          "Kelompok Afinitas lewat kebiasaan jangka panjang"
+        ],
+        "answer_index": 2,
+        "explanation": "Google membaca apa yang sedang dicari orang, sehingga kebutuhan saat itu tertangkap. Afinitas juga milik Google, tetapi dasarnya kebiasaan jangka panjang, padahal pipa bocor adalah kebutuhan sesaat.",
+        "evidence_quote": "Jika Meta tahu siapa kamu, Google tahu apa yang kamu butuhkan saat ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengguna pertama sudah bertahun-tahun rutin membaca tulisan perjalanan. Pengguna kedua minggu ini mencari koper kabin dan membandingkan harganya. Bagaimana Google mengelompokkan mereka?",
+        "options": [
+          "Keduanya In-Market, dengan waktu beli berbeda",
+          "Yang pertama In-Market, yang kedua Afinitas",
+          "Keduanya Afinitas, dengan kekuatan minat berbeda",
+          "Yang pertama Afinitas, yang kedua In-Market"
+        ],
+        "answer_index": 3,
+        "explanation": "Afinitas disusun dari kebiasaan jangka panjang, sedangkan In-Market dari niat membeli yang mendesak. Rutin membaca soal perjalanan menunjukkan minat, tetapi belum menunjukkan niat membeli dalam waktu dekat.",
+        "evidence_quote": "Google mengelompokkan pengguna berdasarkan kebiasaan jangka panjang (Afinitas) atau niat membeli yang mendesak (In-Market).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Profil pelanggan ideal punya skor minat 8 dan skor frekuensi belanja 4. Kemiripan dihitung dengan cosine similarity, yang melihat sudut antara dua vektor. Pengguna mana yang paling mirip?",
+        "options": [
+          "Minat 4, frekuensi 8",
+          "Minat 4, frekuensi 2",
+          "Minat 6, frekuensi 6",
+          "Minat 8, frekuensi 1"
+        ],
+        "answer_index": 1,
+        "explanation": "Skor 4 dan 2 punya perbandingan yang sama dengan 8 dan 4, jadi arah vektornya sama dan nilai kosinusnya 1. Skor 8 dan 1 tampak dekat karena minatnya sama persis, tetapi arahnya sudah bergeser.",
+        "evidence_quote": "Algoritma akan menghitung sudut antara vektor pengguna baru dengan vektor ideal tersebut.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah toko hanya beriklan kepada pemain biola kidal di satu kota. Iklannya hemat dan banyak yang membeli. Kini pemiliknya ingin usahanya tumbuh jauh lebih besar. Langkah mana yang paling masuk akal?",
+        "options": [
+          "Melebarkan segmen, karena segmen yang sangat sempit sulit dibuat besar",
+          "Mempertahankan segmen, karena iklan yang hemat ikut memperbesar pasarnya",
+          "Menambah kriteria, karena iklan yang makin spesifik menjangkau lebih banyak orang",
+          "Menambah anggaran, karena segmen sempit masih menyimpan banyak pembeli baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Ini tantangan skalabilitas: usaha sulit tumbuh besar kalau hanya terpaku pada segmen yang sangat sempit. Iklan yang hemat dan relevan memang keuntungan mikro-penargetan, tetapi jumlah orang di segmen itu tetap kecil.",
+        "evidence_quote": "Sulit untuk tumbuh besar jika hanya terpaku pada segmen yang sangat sempit.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Iklan untuk segmen berisi 600 orang ramai diklik pada bulan pertama. Pada bulan ketiga kliknya sepi, padahal materi iklan dan minat mereka pada produk itu tidak berubah. Dugaan mana yang paling masuk akal?",
+        "options": [
+          "Pesannya terlalu spesifik sehingga sulit menggerakkan orang",
+          "Orang-orang itu sudah terlalu sering bertemu iklannya",
+          "Datanya terlalu sedikit sehingga iklannya salah sasaran",
+          "Segmennya terlalu luas sehingga banyak yang tidak relevan"
+        ],
+        "answer_index": 1,
+        "explanation": "Ini gejala ad fatigue: audiens yang kecil membuat iklan yang sama berputar di orang yang sama. Pesan spesifik lebih mudah menggerakkan orang, dan bulan pertama sudah menunjukkan sasarannya tepat.",
+        "evidence_quote": "Karena audiensnya kecil, mereka mungkin akan melihat iklan yang sama terlalu sering.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah merek terus menambah kriteria penargetan, dari kota, jam aktif, sampai kebiasaan harian. Apa yang paling mungkin terjadi?",
+        "options": [
+          "Iklan makin relevan, anggaran yang terbuang makin besar",
+          "Iklan makin umum, data pribadi yang diintip makin banyak",
+          "Iklan makin relevan, data pribadi yang diintip makin sedikit",
+          "Iklan makin relevan, data pribadi yang diintip makin banyak"
+        ],
+        "answer_index": 3,
+        "explanation": "Penargetan yang makin spesifik menuntut makin banyak data pribadi, dan di situlah isu privasinya. Anggaran yang terbuang untuk audiens yang tidak relevan justru dapat diperkecil.",
+        "evidence_quote": "Semakin spesifik penargetan, semakin banyak data pribadi yang harus \"diintip\" oleh algoritma",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_etika-periklanan-dan-privasi-data.html": [
+      {
+        "question": "Iklan mana yang paling mirip pelayan profesional di restoran, yang membantu sambil tetap menjaga jarak?",
+        "options": [
+          "Aplikasi peta menampilkan iklan klinik karena menebak keluhanmu",
+          "Aplikasi resep menawarkan telur karena tahu isi kulkasmu hampir habis",
+          "Toko buku mengirim promo karena tahu kamu baru lewat di depan gerainya",
+          "Toko buku menyarankan novel sejenis dengan yang sedang kamu buka"
+        ],
+        "answer_index": 3,
+        "explanation": "Pelayan yang baik memberi saran dari menu yang sedang kamu lihat, seperti toko yang memakai halaman yang kamu buka. Tiga iklan lain memakai hal yang tidak pernah kamu tunjukkan kepada mereka, mirip penguntit yang muncul di tempat yang tidak semestinya.",
+        "evidence_quote": "memberikan rekomendasi berdasarkan menu yang kamu lihat, tapi tetap menjaga jarak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah tahu setiap pencariannya diikuti sistem iklan, seseorang mulai enggan mencari topik yang sebenarnya ingin ia pelajari. Persoalan mana yang paling tergambar?",
+        "options": [
+          "Berkurangnya relevansi iklan",
+          "Kebocoran data sensitif",
+          "Dampak surveillance capitalism",
+          "Hilangnya granularitas persetujuan"
+        ],
+        "answer_index": 2,
+        "explanation": "Perasaan terus-menerus diawasi dapat mengubah perilaku alami, dan di sini orang itu menahan diri untuk mencari. Kebocoran data adalah risiko lain: data sensitif jatuh ke tangan yang salah, dan hal itu tidak disebut dalam kasus ini.",
+        "evidence_quote": "Perasaan terus-menerus diawasi yang dapat mengubah perilaku alami manusia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi cuaca melacak lokasi sejak pertama dipasang. Pengguna yang keberatan bisa mematikannya di menu pengaturan. Model persetujuan apa ini?",
+        "options": [
+          "Opt-in, karena pengguna bisa mengubahnya kapan saja",
+          "Opt-out, karena persetujuan dianggap sudah ada sejak awal",
+          "Opt-in, karena pengguna memasang aplikasinya secara sadar",
+          "Opt-out, karena pengguna sudah membaca menu pengaturannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada opt-out, platform menganggap kamu setuju sampai kamu sendiri mematikannya. Memasang aplikasi belum sama dengan menekan tombol setuju untuk pelacakan, padahal itulah yang dituntut opt-in.",
+        "evidence_quote": "Platform mengasumsikan kamu setuju untuk dilacak kecuali kamu secara manual masuk ke pengaturan dan mematikannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi menjelaskan dengan ringkas data apa yang diambil dan untuk apa. Di bawahnya hanya ada dua tombol: terima seluruh paket (email promosi, lokasi, dan riwayat) atau keluar. Unsur persetujuan eksplisit mana yang belum ada?",
+        "options": [
+          "Transparansi",
+          "Tujuan",
+          "Akuntabilitas",
+          "Granularitas"
+        ],
+        "answer_index": 3,
+        "explanation": "Granularitas berarti pengguna bisa memilih per bagian, misalnya menerima email promosi sambil menolak pelacakan lokasi. Transparansi dan tujuan sudah terpenuhi lewat penjelasannya, sedangkan akuntabilitas menyangkut tanggung jawab saat data bocor.",
+        "evidence_quote": "Pengguna bisa memilih, misalnya \"Ya untuk email marketing, tapi Tidak untuk pelacakan lokasi.\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perpustakaan mengirim buletin bulanan lewat email. Formulirnya meminta alamat email, usia, nomor telepon, dan pekerjaan. Perubahan mana yang paling sesuai dengan minimisasi data?",
+        "options": [
+          "Sisakan alamat email dan hapus tiga isian lainnya",
+          "Hapus pekerjaan dan biarkan usia serta nomor telepon",
+          "Biarkan semua isian dan simpan datanya dengan lebih aman",
+          "Biarkan semua isian dan jelaskan kegunaannya satu per satu"
+        ],
+        "answer_index": 0,
+        "explanation": "Minimisasi data berarti mengambil hanya yang benar-benar dibutuhkan, dan buletin itu sampai cukup dengan alamat email. Menjelaskan kegunaan memenuhi unsur tujuan dalam persetujuan, namun data yang diambil tetap berlebih.",
+        "evidence_quote": "Hanya kumpulkan data yang benar-benar dibutuhkan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah toko roti meminta nomor telepon pelanggan untuk mengabari pesanan yang siap diambil. Beberapa bulan kemudian, nomor-nomor itu dijual ke perusahaan asuransi. Prinsip mana yang paling jelas dilanggar?",
+        "options": [
+          "Implicit consent (persetujuan implisit)",
+          "Accountability (akuntabilitas)",
+          "Purpose limitation (batasan tujuan)",
+          "Data minimization (minimisasi data)"
+        ],
+        "answer_index": 2,
+        "explanation": "Nomor itu dikumpulkan untuk mengabari pesanan, jadi menjualnya ke pihak ketiga melanggar batasan tujuan. Minimisasi data tidak dilanggar, sebab nomor telepon memang dibutuhkan untuk mengabari pesanan.",
+        "evidence_quote": "Jika data dikumpulkan untuk tujuan pengiriman barang, data tersebut tidak boleh dijual ke pihak ketiga",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Banner privasi sebuah situs sudah muncul, tetapi pengunjung belum menekan apa pun dan terus membaca. Apa yang seharusnya dilakukan situs itu?",
+        "options": [
+          "Menampilkan iklan umum tanpa memuat pelacak",
+          "Memuat pelacak karena pengunjung terus membaca",
+          "Memuat pelacak lalu menghapusnya jika ditolak",
+          "Menahan semua iklan sampai pengunjung memilih"
+        ],
+        "answer_index": 0,
+        "explanation": "Pelacak baru boleh dimuat setelah ada persetujuan, dan diam belum berarti setuju. Situs tetap boleh beriklan selama iklannya tidak dipersonalisasi dan tidak melacak.",
+        "evidence_quote": "situs tetap menampilkan iklan, tetapi iklan yang tidak dipersonalisasi dan tanpa pelacakan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bulan lalu seorang pengunjung menyetujui pelacakan. Hari ini ia membuka lagi banner privasi dan menekan \"Tolak\". Penanganan mana yang tepat?",
+        "options": [
+          "Simpan penolakannya dan biarkan cookie lama habis masanya",
+          "Simpan penolakannya dan hapus cookie pelacakan yang ada",
+          "Hentikan pelacak baru dan simpan cookie lama untuk arsip",
+          "Hapus cookie pelacakan dan tetap pakai persetujuan bulan lalu"
+        ],
+        "answer_index": 1,
+        "explanation": "Penolakan perlu dicatat, dan cookie pelacakan yang terlanjur ada harus dibersihkan. Membiarkan cookie lama membuat jejak pelacakan masih tersisa setelah pengunjung menolak.",
+        "evidence_quote": "Situs menyimpan penolakan itu dan memastikan semua cookie pelacakan yang sudah ada dihapus.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Paling parah, penyalahgunaan data iklan cuma bikin iklan sepatu muncul terus.\" Fakta mana dari kasus Cambridge Analytica yang paling langsung membantahnya?",
+        "options": [
+          "Pengguna yang datanya diambil berjumlah jutaan orang",
+          "Pengambilan data berlangsung tanpa persetujuan eksplisit",
+          "Data diambil lewat kuis kepribadian milik pihak ketiga",
+          "Profil psikologis dipakai untuk memengaruhi pilihan pemilih"
+        ],
+        "answer_index": 3,
+        "explanation": "Temanmu bicara soal akibat terburuk, jadi bantahannya adalah akibat yang menyentuh pemilu dan demokrasi. Tiga fakta lain memang terjadi, tetapi hanya menjelaskan cara dan skala pengambilan datanya.",
+        "evidence_quote": "Data tersebut digunakan untuk membuat profil psikologis (micro-targeting) guna memengaruhi pilihan pemilih dalam pemilu.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah tim memberi skor 0 sampai 100. Personalisasi mulai terasa berguna pada skor 50, dan ambang batas hak asasi untuk privasi juga ada di skor 50. Rancangan mana yang paling sesuai dengan tujuan etika periklanan?",
+        "options": [
+          "Personalisasi 90, privasi 45",
+          "Personalisasi 75, privasi 40",
+          "Personalisasi 65, privasi 55",
+          "Personalisasi 25, privasi 90"
+        ],
+        "answer_index": 2,
+        "explanation": "Titik yang dicari memenuhi dua syarat: personalisasi cukup tinggi untuk memberi nilai dan privasi tetap di atas ambang. Skor personalisasi 90 menggoda, tetapi manfaat besar tidak menebus privasi yang sudah turun di bawah ambang.",
+        "evidence_quote": "tetapi $V$ tidak turun di bawah ambang batas hak asasi manusia",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_regulasi-global-dan-uu-pelindungan-data-pribadi.html": [
+      {
+        "question": "Toko batik di Solo menjual lewat situsnya sendiri kepada pembeli di Jerman dan mengolah data mereka. Kantor dan servernya ada di Indonesia. Bagaimana kedudukan GDPR bagi toko ini?",
+        "options": [
+          "Tidak berlaku, karena Indonesia sudah punya UU PDP",
+          "Tidak berlaku, karena kantor dan servernya di Indonesia",
+          "Berlaku, karena toko itu melayani orang di Uni Eropa",
+          "Berlaku, karena GDPR mengikat semua toko daring di dunia"
+        ],
+        "answer_index": 2,
+        "explanation": "Jangkauan GDPR ditentukan oleh siapa yang dilayani, jadi letak kantor tidak membebaskan toko itu. Jangkauan ini juga ada batasnya: yang terikat adalah perusahaan yang melayani orang di Uni Eropa.",
+        "evidence_quote": "berlaku bagi perusahaan mana pun yang melayani orang di Uni Eropa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Batas denda GDPR dihitung dari dua angka, yaitu 20 juta euro dan 4% pendapatan global tahunan. Berapa batas denda untuk perusahaan dengan pendapatan global 300 juta euro setahun?",
+        "options": [
+          "8 juta euro",
+          "20 juta euro",
+          "12 juta euro",
+          "32 juta euro"
+        ],
+        "answer_index": 1,
+        "explanation": "Empat persen dari 300 juta adalah 12 juta euro, lebih kecil dari 20 juta euro. GDPR memakai angka yang lebih besar di antara keduanya, tanpa menjumlahkannya, jadi batasnya 20 juta euro.",
+        "evidence_quote": "\\max(20 \\text{ Juta Euro}, 4 \\% \\text{ dari total pendapatan global tahunan})",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi keuangan mencatat nama lengkap, kewarganegaraan, agama, dan saldo tabungan penggunanya. Mana yang digolongkan UU PDP sebagai data pribadi bersifat spesifik?",
+        "options": [
+          "Agama",
+          "Kewarganegaraan",
+          "Nama lengkap",
+          "Saldo tabungan"
+        ],
+        "answer_index": 3,
+        "explanation": "Data keuangan pribadi masuk kelompok spesifik bersama data kesehatan dan biometrik. Agama ditempatkan dalam kelompok umum bersama nama lengkap dan kewarganegaraan, dan data umum pun tetap termasuk data pribadi.",
+        "evidence_quote": "Data kesehatan, data biometrik, genetika, catatan kejahatan, data anak, data keuangan pribadi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di halaman pendaftaran sebuah aplikasi, kotak \"Saya setuju menerima iklan yang dipersonalisasi\" sudah tercentang. Pengguna bisa menghapus centangnya. Mengapa cara ini bermasalah?",
+        "options": [
+          "Persetujuannya muncul tanpa tindakan pengguna",
+          "Iklan yang dipersonalisasi dilarang oleh UU PDP",
+          "Pilihan iklan tidak boleh ada di halaman pendaftaran",
+          "Persetujuan iklan perlu digabung dengan syarat umum"
+        ],
+        "answer_index": 0,
+        "explanation": "Persetujuan harus eksplisit, jadi kotak yang sudah terisi otomatis tidak boleh dipakai. Iklan yang dipersonalisasi sendiri tetap boleh, asalkan pengguna yang menyalakan pilihannya.",
+        "evidence_quote": "Tidak boleh lagi ada kotak centang yang sudah terisi otomatis (*pre-ticked boxes*).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengguna memprotes karena merasa tidak pernah setuju datanya diolah untuk iklan. Perusahaan yakin ia pernah setuju. Siapa yang perlu membuktikan, dan dengan apa?",
+        "options": [
+          "Perusahaan, dengan catatan persetujuan pengguna itu",
+          "Pengguna, dengan salinan pengaturan akunnya",
+          "Perusahaan, dengan catatan bahwa ia aktif memakai aplikasi",
+          "Pengguna, dengan bukti bahwa ia pernah menolak"
+        ],
+        "answer_index": 0,
+        "explanation": "Pengendali data wajib bisa menunjukkan bukti persetujuan, jadi beban itu ada pada perusahaan. Catatan pemakaian aplikasi hanya membuktikan bahwa ia memakai layanan, belum bahwa ia setuju datanya diolah.",
+        "evidence_quote": "Perusahaan harus bisa membuktikan bahwa pengguna memang setuju datanya diolah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah platform akan memakai AI baru yang menebak kondisi ekonomi pengguna untuk menentukan iklan. Kewajiban mana yang terutama muncul karena sifat proyek ini?",
+        "options": [
+          "Menilai dampaknya terhadap pelindungan data",
+          "Mengumumkan rumus algoritmanya kepada publik",
+          "Memindahkan tanggung jawab ke pembuat AI itu",
+          "Mengganti semua iklan menjadi iklan kontekstual"
+        ],
+        "answer_index": 0,
+        "explanation": "Teknologi baru yang berisiko tinggi terhadap privasi memerlukan DPIA, yaitu penilaian dampak pelindungan data. Penargetan yang mengevaluasi kondisi ekonomi untuk iklan juga diawasi sangat ketat. Kewajiban lain, seperti memperoleh persetujuan eksplisit, tetap berlaku.",
+        "evidence_quote": "Terutama jika pengolahan data menggunakan teknologi baru (seperti AI penargetan) yang berisiko tinggi terhadap privasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat mendaftar di sebuah toko daring, seorang pengguna menolak iklan yang dipersonalisasi. Perlakuan mana yang sejalan dengan UU PDP?",
+        "options": [
+          "Ia tetap bisa berbelanja dan semua iklan harus hilang",
+          "Ia tetap bisa berbelanja dan melihat iklan umum",
+          "Ia tetap dilacak selama namanya tidak dicantumkan",
+          "Ia bisa berbelanja setelah menyetujui iklan personal"
+        ],
+        "answer_index": 1,
+        "explanation": "Penolakan atas iklan personal tidak boleh menutup akses belanja. Toko masih boleh beriklan, hanya saja iklannya tidak memakai data pribadi pengguna itu.",
+        "evidence_quote": "TokoCepat tetap harus mengizinkan mereka berbelanja, meski tanpa iklan yang dipersonalisasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pembaca membiarkan pilihan iklan personal dalam keadaan mati. Ia sedang membuka artikel cara menanam cabai. Iklan mana yang sesuai dengan pilihannya?",
+        "options": [
+          "Iklan sekop, karena profilnya cocok dengan pencinta kebun",
+          "Iklan benih, karena bulan lalu ia membeli benih tomat",
+          "Iklan pupuk, karena artikelnya tentang berkebun",
+          "Iklan pot, karena kemarin ia mencari pot di toko daring"
+        ],
+        "answer_index": 2,
+        "explanation": "Saat pilihan itu mati, iklan dipilih dari isi halaman yang sedang dibuka, tanpa profil pengguna. Ketiga iklan lain juga bertema kebun, tetapi dasarnya adalah riwayat atau profil orang itu.",
+        "evidence_quote": "Isi halaman yang sedang dibuka, tanpa profil pengguna",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko daring memakai layanan iklan milik perusahaan lain untuk retargeting. Apa yang harus dipastikan toko itu terkait UU PDP?",
+        "options": [
+          "Layanan itu meminta sendiri persetujuan dari pengguna",
+          "Layanan itu berkantor dan menyimpan data di Indonesia",
+          "Layanan itu mengambil alih tanggung jawab toko",
+          "Layanan itu terikat kontrak untuk ikut patuh"
+        ],
+        "answer_index": 3,
+        "explanation": "Memakai pihak ketiga tidak melepaskan toko dari kewajibannya, jadi kepatuhan pihak itu perlu diikat dengan kontrak hukum yang kuat. Menyerahkan tanggung jawab begitu saja bertentangan dengan prinsip akuntabilitas.",
+        "evidence_quote": "mereka harus memastikan pihak ketiga tersebut juga patuh pada UU PDP melalui kontrak hukum yang kuat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan rintisan merilis aplikasinya dulu dan baru memikirkan pengamanan data setelah pengguna ramai. Belum ada data yang bocor. Prinsip mana yang paling jelas diabaikan?",
+        "options": [
+          "Akuntabilitas",
+          "Privacy by Design",
+          "Kedaulatan Data",
+          "Transparansi"
+        ],
+        "answer_index": 1,
+        "explanation": "Privacy by Design meminta keamanan dan privasi dirancang sejak awal pengembangan, sehingga menambahkannya belakangan sudah terlambat menurut prinsip ini. Akuntabilitas berbicara tentang tanggung jawab ketika kebocoran atau penyalahgunaan terjadi.",
+        "evidence_quote": "Sistem harus dirancang aman dan privat sejak awal pengembangan.",
+        "difficulty": "mudah"
+      }
+    ]
+  }
+}
