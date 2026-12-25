@@ -8,7 +8,7 @@ Ibaratnya seperti beralih dari melihat dengan mata telanjang ke memakai teleskop
 
 Mulai dari usia 11 atau 12 tahun sampai dewasa, otak mengalami transisi. Selain memproses informasi konkret ("apa yang ada di depan mata"), remaja mulai memikirkan "apa yang mungkin terjadi". Mereka bisa mengutak-atik ide murni di dalam pikiran tanpa butuh alat peraga lagi.
 
-> **Wawasan Penting:** Di fase ini, remaja juga mengembangkan kemampuan metakognisi, yaitu "berpikir tentang cara mereka berpikir".
+> **Wawasan Penting:** Di fase ini, remaja juga mengembangkan kemampuan [metakognisi](/books/metakognisi/), yaitu "berpikir tentang cara mereka berpikir".
 
 ## 2\. Karakteristik Utama Pemikiran Formal
 

@@ -54,7 +54,7 @@ Ini adalah fondasi. Sebelum bertindak, manajer harus menentukan tujuan dan cara 
 
 ### O - Organizing (Pengorganisasian)
 
-Setelah rencana dibuat, langkah berikutnya adalah mengatur orang dan sumber daya yang ada. Pertanyaan utamanya adalah "Siapa mengerjakan apa?" dan "Bagaimana pembagian tanggung jawabnya?". Hasil dari tahap ini berupa struktur organisasi, deskripsi pekerjaan, serta alokasi sumber daya.
+Setelah rencana dibuat, langkah berikutnya adalah mengatur orang dan sumber daya yang ada. Pertanyaan utamanya adalah "Siapa mengerjakan apa?" dan "Bagaimana pembagian tanggung jawabnya?". Hasil dari tahap ini berupa [struktur organisasi](/books/struktur-dan-desain-organisasi/), deskripsi pekerjaan, serta alokasi sumber daya.
 
 ### A - Actuating (Penggerakan)
 

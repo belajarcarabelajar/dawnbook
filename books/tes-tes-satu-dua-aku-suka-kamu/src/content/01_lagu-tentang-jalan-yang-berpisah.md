@@ -41,7 +41,7 @@ Kisah Miou dibuat oleh tiga orang yang semula berkarya sendiri-sendiri di intern
 
 Lagu itu perlu suara dan gambar. Untuk suaranya, mereka memakai Vocaloid, perangkat lunak yang bisa bernyanyi setelah diberi nada dan kata-kata. Vocaloid punya beberapa suara dengan nama masing-masing, dan suara yang kamu dengar di *Hatsukoi no Ehon* bernama GUMI. Untuk gambar, Gom menghubungi Yamako, seorang ilustrator yang rajin mengunggah karyanya di internet. Yamako bergabung sekitar Mei 2010, dan jadilah HoneyWorks. Sampai sekarang pembagian kerjanya sama. Gom dan shito menulis lagu, Yamako menggambar.
 
-Waktu itu shito sedang ketagihan shojo manga, komik Jepang yang banyak bercerita tentang cinta remaja, dan gambar Yamako mirip dengan komik semacam itu. Tidak heran kisah Miou terlihat seperti komik yang dinyanyikan, lengkap dengan balon percakapan. Lagunya mereka unggah ke Niconico pada 18 November 2011.
+Waktu itu shito sedang ketagihan [shojo manga](/books/soft-power-jepang-lewat-manga-dan-anime/), komik Jepang yang banyak bercerita tentang cinta remaja, dan gambar Yamako mirip dengan komik semacam itu. Tidak heran kisah Miou terlihat seperti komik yang dinyanyikan, lengkap dengan balon percakapan. Lagunya mereka unggah ke Niconico pada 18 November 2011.
 
 ## Lagu Lanjutan Tahun 2017 untuk Miou
 

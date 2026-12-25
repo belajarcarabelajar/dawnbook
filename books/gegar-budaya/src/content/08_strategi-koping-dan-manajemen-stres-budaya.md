@@ -2,7 +2,7 @@
 
 Berada di lingkungan baru sering kali terasa seperti mencoba menjalankan perangkat lunak terbaru pada perangkat keras lama. Ada jeda, kesalahan sistem, dan terkadang sistem mati total (crash). Dalam konteks budaya, "crash" ini dikenal sebagai stres akulturatif.
 
-Strategi koping adalah kumpulan teknik dan mekanisme yang kita gunakan untuk mengelola tuntutan internal maupun eksternal yang dianggap membebani sumber daya pribadi kita. Di bagian ini, kita akan mempelajari bagaimana mengubah tekanan budaya menjadi proses pertumbuhan yang terstruktur.
+[Strategi koping](/books/mekanisme-koping-dan-manajemen-stres/) adalah kumpulan teknik dan mekanisme yang kita gunakan untuk mengelola tuntutan internal maupun eksternal yang dianggap membebani sumber daya pribadi kita. Di bagian ini, kita akan mempelajari bagaimana mengubah tekanan budaya menjadi proses pertumbuhan yang terstruktur.
 
 ### 1. Memahami Persamaan Stres Budaya
 
@@ -40,7 +40,7 @@ Koping kognitif melibatkan perubahan cara kamu memproses informasi tentang buday
 Menghadapi gegar budaya membutuhkan ketahanan emosional. Berikut adalah teknik praktis untuk menjaga kesehatan mental:
 
 - **Penerimaan (Radical Acceptance):** Terimalah bahwa merasa bingung, sedih, atau marah adalah bagian normal dari proses. Jangan menekan emosi tersebut.
-- **Self-Compassion (Welas Asih Diri):** Berbicaralah kepada diri sendiri seperti kamu berbicara kepada sahabat yang sedang kesulitan.
+- **[Self-Compassion](/books/resiliensi-dan-ketangguhan/) (Welas Asih Diri):** Berbicaralah kepada diri sendiri seperti kamu berbicara kepada sahabat yang sedang kesulitan.
 - **Teknik Grounding 5-4-3-2-1:** Saat merasa kewalahan oleh hiruk-pikuk lingkungan asing, fokuslah pada:
   1. 5 benda yang bisa kamu **lihat**.
   2. 4 benda yang bisa kamu **sentuh**.

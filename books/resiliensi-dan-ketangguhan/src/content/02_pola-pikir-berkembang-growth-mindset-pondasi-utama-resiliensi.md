@@ -38,7 +38,7 @@ Kata "belum" memberi ruang bagi masa depan. Ia mengubah kegagalan dari sebuah ko
 
 ### 4. Dasar Ilmiah Neuroplastisitas
 
-Mengapa kita yakin otak bisa berubah? Jawabannya adalah **Neuroplastisitas**. Otak manusia bisa beradaptasi. Setiap kali kita mempelajari sesuatu yang baru atau memecahkan masalah sulit, koneksi antarneuron (sinapsis) di otak kita menjadi lebih kuat.
+Mengapa kita yakin otak bisa berubah? Jawabannya adalah **[Neuroplastisitas](/books/neuroplastisitas-dalam-belajar/)**. Otak manusia bisa beradaptasi. Setiap kali kita mempelajari sesuatu yang baru atau memecahkan masalah sulit, koneksi antarneuron (sinapsis) di otak kita menjadi lebih kuat.
 
 Ilustrasi berikut sederhana saja dan tidak mengikuti model ilmiah yang baku. Pertumbuhan kemampuan kita tidak selalu berjalan lurus (linear). Jika kita konsisten, ia bisa melonjak secara eksponensial. Jika $\text{P}$ adalah potensi dan $\text{t}$ adalah waktu dengan usaha yang tepat, maka:
 

@@ -6,7 +6,7 @@ Dalam bagian ini, kita akan melihat bagaimana Teori Permainan membantu memahami 
 
 ## 1. Persaingan di Pasar Oligopoli
 
-Oligopoli adalah struktur pasar tempat hanya ada sedikit perusahaan yang mendominasi. Karena pemainnya sedikit, setiap tindakan satu perusahaan akan sangat memengaruhi perusahaan lain. Ini adalah bentuk nyata dari **interdependensi strategis**.
+[Oligopoli](/books/struktur-pasar-dan-persaingan/) adalah struktur pasar tempat hanya ada sedikit perusahaan yang mendominasi. Karena pemainnya sedikit, setiap tindakan satu perusahaan akan sangat memengaruhi perusahaan lain. Ini adalah bentuk nyata dari **interdependensi strategis**.
 
 Ada dua model klasik dalam Teori Permainan yang menjelaskan perilaku ini:
 
@@ -54,7 +54,7 @@ Bayangkan dua maskapai penerbangan, *Lestari Air* dan *Mega Flight*, yang melaya
 
 ## 3. Penentuan Harga lewat Lelang
 
-Lelang adalah salah satu aplikasi Teori Permainan, digunakan mulai dari menjual lukisan kuno hingga mengalokasikan frekuensi 5G dan iklan digital (Google Ads).
+Lelang adalah salah satu aplikasi Teori Permainan, digunakan mulai dari menjual lukisan kuno hingga mengalokasikan frekuensi 5G dan [iklan digital](/books/iklan-digital-dan-penargetan-algoritma/) (Google Ads).
 
 ### Jenis-Jenis Lelang Utama
 

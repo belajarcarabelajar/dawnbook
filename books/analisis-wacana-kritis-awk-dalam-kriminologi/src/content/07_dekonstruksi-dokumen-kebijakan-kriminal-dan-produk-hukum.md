@@ -37,7 +37,7 @@ Dalam dokumen kebijakan, sering kali tindakan keras atau kegagalan sistem disama
 
 #### B. Penggunaan Eufemisme
 
-Eufemisme digunakan untuk memperhalus tindakan negara yang bersifat koersif (memaksa).
+[Eufemisme](/books/pejorasi-dan-ameliorasi/) digunakan untuk memperhalus tindakan negara yang bersifat koersif (memaksa).
 
 - **Contoh:** Istilah *"stabilisasi wilayah"* sering digunakan dalam dokumen kebijakan keamanan untuk menutupi praktik militerisme atau pengawasan ketat terhadap kelompok oposisi.
 

@@ -61,7 +61,7 @@ Memiliki "kotak peralatan" koping yang sehat penting karena:
 
 1. **Mencegah Akumulasi:** Stres yang tidak dikelola akan menumpuk seperti bunga utang di bank. Koping yang sehat membantu kita mencicil tekanan tersebut setiap hari.
 2. **Menjaga Kesehatan Fisik:** Stres kronis melepaskan hormon kortisol secara berlebihan. Koping membantu menenangkan sistem hormonal kita.
-3. **Meningkatkan Resiliensi (*Resilience*):** Semakin baik kemampuan koping kamu, semakin cepat kamu bangkit kembali (*bounce back*) setelah mengalami kegagalan atau kesulitan.
+3. **[Meningkatkan Resiliensi](/books/resiliensi-dan-ketangguhan/) (*Resilience*):** Semakin baik kemampuan koping kamu, semakin cepat kamu bangkit kembali (*bounce back*) setelah mengalami kegagalan atau kesulitan.
 
 ### Perbandingan Koping Andi dan Budi
 

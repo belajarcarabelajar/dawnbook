@@ -28,7 +28,7 @@ Kepercayaan (*Trust*) dibangun melalui konsistensi dan empati. Siswa perlu meras
 
 1. **Konsistensi**: Bersikaplah dapat diprediksi. Jika kamu berkata akan membantu mereka di jam istirahat, hadirlah.
 2. **Kerentanan Terukur**: Jangan takut mengakui kesalahan. Jika kamu salah menulis rumus di papan tulis, akui dengan santai. Ini menunjukkan bahwa belajar adalah proses yang boleh diwarnai kesalahan.
-3. **Mendengarkan Aktif**: Saat siswa berbicara, berikan perhatian penuh. Gunakan teknik *mirroring* (mengulang kembali inti pembicaraan mereka) untuk menunjukkan pemahaman.
+3. **[Mendengarkan Aktif](/books/kecerdasan-interpersonal/)**: Saat siswa berbicara, berikan perhatian penuh. Gunakan teknik *mirroring* (mengulang kembali inti pembicaraan mereka) untuk menunjukkan pemahaman.
 
 *Apakah kamu lebih sering berbicara "kepada" siswa atau berbicara "dengan" siswa? Pergeseran preposisi ini mengubah seluruh dinamika kekuasaan di kelas.*
 

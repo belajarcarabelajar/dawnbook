@@ -86,6 +86,6 @@ Bayangkan kamu menghadapi tugas berat seperti menulis esai atau laporan. Otak ka
 - **Motivasi adalah proses biologis** yang berjalan lewat mekanisme saraf, dan keteguhan mental hanya salah satu bagiannya.
 - **Otak berfungsi sebagai mesin prediksi** yang terus-menerus menghitung kelayakan suatu tindakan berdasarkan pertimbangan imbalan dan usaha.
 - **Dopamin** adalah molekul utama yang mendorong tindakan.
-- Memahami formulasi motivasi biologis membantu kamu mengubah kebiasaan sendiri untuk mengatasi penundaan pekerjaan.
+- Memahami formulasi motivasi biologis membantu kamu mengubah kebiasaan sendiri untuk mengatasi [penundaan pekerjaan](/books/kenapa-kita-suka-menunda-nunda/).
 
 > **Pelajaran Utama:** Perasaan tidak selalu bisa kita kendalikan. Lingkungan dan cara kita menyajikan tugas kepada otak bisa kita kelola untuk memicu dorongan bertindak yang tepat.

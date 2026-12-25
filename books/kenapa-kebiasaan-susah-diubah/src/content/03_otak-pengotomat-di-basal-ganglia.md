@@ -24,7 +24,7 @@ Tapi sifat hemat ini punya sisi lain yang langsung menjelaskan masalah kita. Nia
 
 ### Dopamin mengkode selisih prediksi hadiah
 
-Beralih ke tokoh kedua. Selama ini dopamin dikenal sebagai "molekul kenikmatan", seolah tugasnya hanya membuat senang. Penelitian Schultz, Dayan, dan Montague (1997) menunjukkan bahwa ceritanya berbeda. Neuron dopamin di midbrain mengkode **reward prediction error**, selisih antara hadiah yang datang dan hadiah yang kamu prediksi. Polanya tiga arah. Ketika hasil lebih baik dari prediksi, aktivitas neuron dopamin naik. Ketika hasil persis sesuai prediksi, aktivitasnya tidak berubah dari garis dasar. Ketika hasil lebih buruk dari prediksi, aktivitasnya turun di bawah garis dasar.
+Beralih ke tokoh kedua. Selama ini [dopamin](/books/neurobiologi-motivasi-dopamin/) dikenal sebagai "molekul kenikmatan", seolah tugasnya hanya membuat senang. Penelitian Schultz, Dayan, dan Montague (1997) menunjukkan bahwa ceritanya berbeda. Neuron dopamin di midbrain mengkode **reward prediction error**, selisih antara hadiah yang datang dan hadiah yang kamu prediksi. Polanya tiga arah. Ketika hasil lebih baik dari prediksi, aktivitas neuron dopamin naik. Ketika hasil persis sesuai prediksi, aktivitasnya tidak berubah dari garis dasar. Ketika hasil lebih buruk dari prediksi, aktivitasnya turun di bawah garis dasar.
 
 > Anggap dopamin itu sistem notifikasi yang hanya berbunyi untuk kejutan. Toko langgananmu memberi bonus tak terduga, bunyi nyaring. Pesanan datang persis seperti biasa, hening. Pesanan datang rusak, bunyinya justru nada menurun. Sistem ini tidak peduli kamu senang atau tidak, ia hanya melapor apakah kenyataan lebih baik, pas, atau lebih buruk dari perkiraan.
 

@@ -25,7 +25,7 @@ Jika sistem operasi mengalami kegagalan kognitif (*crash* atau *freezing*) akiba
 Psikologi bencana beroperasi secara berkesinambungan di seluruh tahapan krisis melalui spektrum **Siklus Manajemen Bencana**:
 
 1. **Fase Prabencana (Mitigasi dan Kesiapsiagaan):**
-   - Menganalisis alasan psikologis mengapa masyarakat kerap mengabaikan peringatan dini (*normalcy bias* atau penyangkalan).
+   - Menganalisis alasan psikologis mengapa masyarakat kerap mengabaikan [peringatan dini](/books/sistem-peringatan-dini-early-warning-system/) (*normalcy bias* atau penyangkalan).
    - Membangun kesiapsiagaan mental terstruktur agar masyarakat tidak mengalami disorientasi ketika ancaman tiba.
 
 2. **Fase Saat Bencana (Respons dan Evakuasi):**

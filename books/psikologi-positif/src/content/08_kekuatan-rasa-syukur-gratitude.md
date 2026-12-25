@@ -78,7 +78,7 @@ Siapkan sebuah wadah atau toples kosong. Setiap kali mendapati momen kecil yang 
 
 ### 5. Hambatan Adaptasi Hedonik
 
-Salah satu rintangan terbesar dalam mempertahankan rasa syukur adalah *Hedonic Adaptation* (Adaptasi Hedonik). Ini merupakan kecenderungan alami manusia untuk cepat terbiasa dengan kenyamanan atau pencapaian baru, sehingga hal-hal tersebut segera terasa biasa saja.
+Salah satu rintangan terbesar dalam mempertahankan rasa syukur adalah *Hedonic Adaptation* ([Adaptasi Hedonik](/books/pengaruh-uang-terhadap-kebahagiaan/)). Ini merupakan kecenderungan alami manusia untuk cepat terbiasa dengan kenyamanan atau pencapaian baru, sehingga hal-hal tersebut segera terasa biasa saja.
 
 Sebagai ilustrasi, ingat kembali saat pertama kali kamu mendapatkan ponsel baru atau diterima di pekerjaanmu saat ini. Betapa gembiranya kamu saat itu! Mengapa seiring berjalannya waktu, antusiasme tersebut memudar?
 

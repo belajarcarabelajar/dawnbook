@@ -2,7 +2,7 @@
 
 Bayangkan kamu ingin menjadi seorang pianis ulung. Apakah kamu bisa mencapainya hanya dengan membaca buku teori musik selama sepuluh tahun tanpa pernah menyentuh tuts piano? Tentu tidak. Kamu harus duduk, berlatih tangga nada berulang kali, membuat kesalahan, memperbaikinya, dan melakukannya lagi setiap hari sampai jari-jarimu bergerak secara otomatis dengan tepat.
 
-Begitu pula dengan moralitas dalam Etika Kebajikan. Menjadi orang baik itu layaknya sebuah keterampilan yang diperoleh lewat **habituasi**. Hal ini berbeda jauh dengan menghafal peraturan atau sekadar menang berdebat soal etika.
+Begitu pula dengan moralitas dalam Etika Kebajikan. Menjadi orang baik itu layaknya sebuah keterampilan yang diperoleh lewat **[habituasi](/books/kenapa-kebiasaan-susah-diubah/)**. Hal ini berbeda jauh dengan menghafal peraturan atau sekadar menang berdebat soal etika.
 
 ## 1\. Apa itu Habituasi?
 

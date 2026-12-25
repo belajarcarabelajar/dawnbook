@@ -18,7 +18,7 @@ Supaya kamu tidak salah mengutip, ingat bahwa istilah bounded rationality dan sa
 
 Contoh favorit Simon datang dari papan catur. Mesin catur yang mencoba mempertimbangkan semua kemungkinan langkah akan kewalahan sebelum giliran kedua, karena jumlah variasi permainan yang harus dihitung meledak melebihi kapasitas komputasi apa pun. Solusi pemain manusia, dan juga program catur yang ia bahas, adalah menyederhanakan dengan mengurangi variasi yang diperiksa di tiap posisi menjadi kurang dari seratus. Ia menyebut hasilnya penyederhanaan yang spektakuler terhadap masalah pilihan.
 
-Pesannya berlaku untuk catur sekaligus untuk uang. Pemain cukup mencari langkah yang baik. Untuk gajimu, alokasi yang cukup baik, bisa dijalankan, dan tidak membuatmu kelelahan berpikir setiap tanggal satu sudah memadai, meski secara matematis belum sempurna. Masalahnya, cara berpikir hemat energi ini tidak berhenti di momen-momen besar. Ia dipakai untuk semua keputusan, termasuk keputusan uang yang sebenarnya mudah dihitung. Di sinilah jalan pintas berpikir, yang disebut heuristik, mulai memainkan perannya.
+Pesannya berlaku untuk catur sekaligus untuk uang. Pemain cukup mencari langkah yang baik. Untuk gajimu, alokasi yang cukup baik, bisa dijalankan, dan tidak membuatmu kelelahan berpikir setiap tanggal satu sudah memadai, meski secara matematis belum sempurna. Masalahnya, cara berpikir hemat energi ini tidak berhenti di momen-momen besar. Ia dipakai untuk semua keputusan, termasuk keputusan uang yang sebenarnya mudah dihitung. Di sinilah [jalan pintas berpikir, yang disebut heuristik](/books/bias-kognitif/), mulai memainkan perannya.
 
 ### Jalan pintas yang bernama heuristik
 

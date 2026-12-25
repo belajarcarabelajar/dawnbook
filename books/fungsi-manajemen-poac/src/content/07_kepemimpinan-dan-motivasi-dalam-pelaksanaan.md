@@ -30,7 +30,7 @@ Komunikasi menjadi penghubung utama dalam pelaksanaan rencana. Tanpa penyampaian
 
 Beberapa strategi komunikasi yang dapat diterapkan oleh manajer meliputi:
 
-- **Mendengarkan Aktif (Active Listening):** Hindari kebiasaan hanya menunggu giliran bicara. Berikan perhatian penuh, tunjukkan sikap terbuka, dan konfirmasikan kembali poin utama dari lawan bicara untuk menyamakan persepsi.
+- **[Mendengarkan Aktif](/books/kecerdasan-interpersonal/) (Active Listening):** Hindari kebiasaan hanya menunggu giliran bicara. Berikan perhatian penuh, tunjukkan sikap terbuka, dan konfirmasikan kembali poin utama dari lawan bicara untuk menyamakan persepsi.
 - **Kejelasan dan Keringkasan (Clarity & Conciseness):** Sampaikan pesan secara lugas tanpa jargon yang berlebihan. Pendekatan sederhana seperti prinsip **KISS** (*Keep It Short and Simple*) akan lebih mudah dipahami.
 - **Umpan Balik Dua Arah (Feedback Loop):** Pastikan komunikasi berjalan dua arah, baik dari atas ke bawah maupun sebaliknya, agar aspirasi karyawan tetap terdengar.
 - **Memahami Komunikasi Nonverbal:** Sadari bahwa sebagian pesan yang diterima manusia tersampaikan lewat ekspresi wajah, nada suara, dan sikap tubuh.

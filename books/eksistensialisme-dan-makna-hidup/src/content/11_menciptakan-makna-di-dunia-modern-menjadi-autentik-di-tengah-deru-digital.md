@@ -41,7 +41,7 @@ Viktor Frankl, mengutip Nietzsche, mengajarkan bahwa kita sanggup melewati masa-
 Menjaga autentisitas di tengah derasnya arus informasi membutuhkan prinsip yang kokoh. Tiga langkah berikut dapat membantu menavigasi keseharianmu:
 
 1. **Redefinisikan Kebebasan:** Kebebasan sejati adalah kekuatan untuk menolak tekanan luar demi memeluk nilai-nilai yang kamu yakini sendiri. Ia berbeda dari kebebasan melakukan apa saja tanpa batas.
-2. **Mengingat Batas Waktu Hidup (Memento Mori):** Menyadari batas akhir kehidupan membantu kita memilah informasi. Saat terjebak dalam riuh media sosial, tanyakan pada dirimu, "Jika ini tahun terakhirku di bumi, apakah opini netizen ini masih penting?"
+2. **Mengingat Batas Waktu Hidup ([Memento Mori](/books/filosofi-stoikisme/)):** Menyadari batas akhir kehidupan membantu kita memilah informasi. Saat terjebak dalam riuh media sosial, tanyakan pada dirimu, "Jika ini tahun terakhirku di bumi, apakah opini netizen ini masih penting?"
 3. **Tindakan Menentukan Jati Diri:** Sartre menekankan bahwa dirimu adalah akumulasi dari apa yang kamu lakukan secara nyata. Rencana dan lamunan untuk menjadi sosok yang baik atau sukses belum membentuk siapa dirimu.
 
 ## 4. Karier dan Hubungan

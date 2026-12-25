@@ -90,4 +90,4 @@ Langkah-langkah praktisnya:
 5. **Pasang target kecil-kecilan.** Bikin target simpel, misalnya "Sore ini aku harus dapet 5 sumber jurnal utama yang bisa dipakai."
 6. **Mulai eksekusi.** Langsung kerjain dari langkah paling pertama. Nggak usah kepikiran bagian akhirnya dulu.
 
-Memecah tugas kayak gini ampuh buat ngurangin kebiasaan menunda. Otak kita nggak ngerasa terlalu terbebani karena yang dilihat cuma langkah kecil yang masuk akal diselesaikan hari itu juga.
+Memecah tugas kayak gini ampuh buat ngurangin [kebiasaan menunda](/books/kenapa-kita-suka-menunda-nunda/). Otak kita nggak ngerasa terlalu terbebani karena yang dilihat cuma langkah kecil yang masuk akal diselesaikan hari itu juga.

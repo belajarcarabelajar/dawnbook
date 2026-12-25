@@ -20,7 +20,7 @@ Aktivitas fisik adalah salah satu cara tercepat untuk memetabolisme kelebihan ho
 
 1. **Pelepasan Endorfin:** Olahraga memicu produksi *neurotransmitter* yang membuat kita merasa nyaman.
 2. **Penurunan Kortisol:** Setelah lonjakan singkat saat latihan, kadar kortisol biasanya turun di bawah level sebelum latihan, menciptakan efek relaksasi jangka panjang.
-3. **Neuroplastisitas:** Olahraga meningkatkan *Brain-Derived Neurotrophic Factor* (BDNF), protein yang membantu otak memperbaiki diri dari kerusakan akibat stres kronis.
+3. **[Neuroplastisitas](/books/neuroplastisitas-dalam-belajar/):** Olahraga meningkatkan *Brain-Derived Neurotrophic Factor* (BDNF), protein yang membantu otak memperbaiki diri dari kerusakan akibat stres kronis.
 
 **Pilihan Jenis Latihan:**
 

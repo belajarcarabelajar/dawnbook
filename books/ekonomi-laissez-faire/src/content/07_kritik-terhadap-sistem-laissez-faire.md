@@ -6,7 +6,7 @@ Meskipun prinsip "biarkan terjadi" (Laissez-faire) menawarkan kebebasan, para kr
 
 ## 1. Risiko Monopoli
 
-Salah satu ironi dari Laissez-faire adalah bahwa persaingan bebas cenderung menghancurkan dirinya sendiri. Tanpa regulasi antimonopoli, perusahaan yang paling efisien atau paling agresif dapat menyingkirkan pesaingnya hingga tidak ada lagi pilihan bagi konsumen.
+Salah satu ironi dari Laissez-faire adalah bahwa persaingan bebas cenderung menghancurkan dirinya sendiri. Tanpa [regulasi antimonopoli](/books/struktur-pasar-dan-persaingan/), perusahaan yang paling efisien atau paling agresif dapat menyingkirkan pesaingnya hingga tidak ada lagi pilihan bagi konsumen.
 
 ### Permainan Papan Monopoly
 

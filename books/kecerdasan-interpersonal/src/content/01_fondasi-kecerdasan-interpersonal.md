@@ -6,7 +6,7 @@ Bagian ini membahas esensi kecerdasan interpersonal dan urgensi perannya sebagai
 
 ## Apa Itu Kecerdasan Interpersonal?
 
-Dalam teori *Multiple Intelligences* yang dirumuskan oleh psikolog **Howard Gardner**, kecerdasan interpersonal ditempatkan sebagai salah satu kemampuan fundamental manusia. Secara sederhana, ini adalah kapasitas untuk memahami dan berinteraksi secara efektif dengan orang lain.
+Dalam teori [*Multiple Intelligences*](/books/multiple-intelligences/) yang dirumuskan oleh psikolog **Howard Gardner**, kecerdasan interpersonal ditempatkan sebagai salah satu kemampuan fundamental manusia. Secara sederhana, ini adalah kapasitas untuk memahami dan berinteraksi secara efektif dengan orang lain.
 
 > **Definisi:** Kecerdasan interpersonal melibatkan kemampuan untuk membaca perbedaan suasana hati, temperamen, motivasi, hingga niat orang lain, kemudian bertindak secara tepat berdasarkan pemahaman tersebut.
 

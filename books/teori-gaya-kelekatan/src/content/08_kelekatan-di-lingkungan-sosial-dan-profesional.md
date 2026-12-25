@@ -42,7 +42,7 @@ Gaya kelekatan seorang pemimpin dapat memengaruhi iklim psikologis bagi seluruh 
 | **Anxious** | *Micromanaging* dan butuh persetujuan terus-menerus. | Tim merasa tercekik dan kurang percaya diri. |
 | **Avoidant** | *Hands-off* yang ekstrem, dingin, dan tidak tersedia secara emosional. | Tim merasa bingung dan kurang mendapatkan arahan atau dukungan. |
 
-Seorang pemimpin yang aman mampu menciptakan **Keamanan Psikologis (Psychological Safety)**. Ini adalah kondisi ketika anggota tim merasa berani berbicara tanpa takut dipermalukan atau dihukum.
+Seorang pemimpin yang aman mampu menciptakan **[Keamanan Psikologis](/books/kecerdasan-interpersonal/) (Psychological Safety)**. Ini adalah kondisi ketika anggota tim merasa berani berbicara tanpa takut dipermalukan atau dihukum.
 
 ## 3. Interaksi dengan Teman Sebaya dan Networking
 
@@ -52,7 +52,7 @@ Di luar pekerjaan teknis, gaya kelekatan memengaruhi bagaimana kita membangun je
 * **Resolusi Konflik:**
   + *Secure:* "Mari kita bicarakan masalah ini agar hubungan kita lebih baik."
   + *Anxious:* "Apakah kamu marah padaku? Maafkan aku jika aku salah (meski tidak tahu salahnya di mana)."
-  + *Avoidant:* "Aku tidak punya waktu untuk drama ini," lalu menghilang (*ghosting*).
+  + *Avoidant:* "Aku tidak punya waktu untuk drama ini," lalu menghilang ([*ghosting*](/books/saat-dia-suka-tapi-kamu-tidak/)).
 
 ## Skenario Rapat Proyek
 

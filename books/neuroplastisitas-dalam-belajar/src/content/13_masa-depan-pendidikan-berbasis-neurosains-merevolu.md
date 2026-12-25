@@ -16,7 +16,7 @@ Pendidikan masa depan akan beralih dari penguasaan materi statis menuju pengemba
 
 1. **Fleksibilitas Kognitif:** Melatih otak untuk beralih antarkonsep dengan cepat.
 2. **Regulasi Emosi:** Memahami bahwa sistem limbik (emosi) yang tenang sangat membantu prefrontal cortex (logika) bekerja optimal.
-3. **Metakognisi:** Mengajarkan siswa untuk memahami bagaimana otak mereka belajar, sehingga mereka bisa menjadi arsitek bagi pertumbuhan saraf mereka sendiri.
+3. **[Metakognisi](/books/metakognisi/):** Mengajarkan siswa untuk memahami bagaimana otak mereka belajar, sehingga mereka bisa menjadi arsitek bagi pertumbuhan saraf mereka sendiri.
 
 ## 2\. Personalisasi Pembelajaran Melalui Kecerdasan Buatan (AI)
 

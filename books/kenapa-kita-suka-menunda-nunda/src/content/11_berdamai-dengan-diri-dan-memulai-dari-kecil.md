@@ -6,7 +6,7 @@ Bab-bab sebelumnya memberi alasan untuk meragukan hitungan itu. Menunda digerakk
 
 ### Kaitan welas diri dengan stres
 
-Sirois (2014) meneliti empat sampel, tiga dari mahasiswa dan satu dari orang dewasa di komunitas. Di semuanya, penundaan sebagai sifat berkaitan dengan **welas diri** (*self-compassion*) yang lebih rendah dan stres yang lebih tinggi. Welas diri juga menjadi mediator hubungan penundaan dan stres di keempat sampel. Penulisnya melihat welas diri sebagai target intervensi yang menjanjikan. Ini temuan korelasional, jadi belum dipastikan bahwa memarahi diri sendiri menyebabkan stres.
+Sirois (2014) meneliti empat sampel, tiga dari mahasiswa dan satu dari orang dewasa di komunitas. Di semuanya, penundaan sebagai sifat berkaitan dengan **[welas diri](/books/resiliensi-dan-ketangguhan/)** (*self-compassion*) yang lebih rendah dan stres yang lebih tinggi. Welas diri juga menjadi mediator hubungan penundaan dan stres di keempat sampel. Penulisnya melihat welas diri sebagai target intervensi yang menjanjikan. Ini temuan korelasional, jadi belum dipastikan bahwa memarahi diri sendiri menyebabkan stres.
 
 Studi yang lebih dekat dengan kehidupan nyata datang dari Wohl, Pychyl, dan Bennett (2010). Mahasiswa tahun pertama (119 menurut abstrak) mengisi ukuran penundaan dan **memaafkan diri** sebelum dua ujian tengah semester. Mereka yang lebih memaafkan diri atas penundaannya sebelum ujian pertama menunda lebih sedikit sebelum ujian kedua, dan afek negatif menjadi mediatornya. Dengan kata lain, rasa bersalah yang lebih ringan berjalan bersama penundaan yang lebih sedikit.
 

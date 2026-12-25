@@ -27,7 +27,7 @@ Keterangan:
 
 Manusia secara alami adalah makhluk emosional. Saat mengambil keputusan, kita sering kali dipengaruhi oleh:
 
-1. **Confirmation Bias (Bias Konfirmasi):** Kecenderungan alami kita untuk hanya mencari informasi yang mendukung pilihan favorit saat ini, sembari mengabaikan fakta yang bertentangan.
+1. **Confirmation Bias ([Bias Konfirmasi](/books/bias-kognitif/)):** Kecenderungan alami kita untuk hanya mencari informasi yang mendukung pilihan favorit saat ini, sembari mengabaikan fakta yang bertentangan.
 2. **Recency Effect (Efek Kebaruan):** Hal ini terjadi ketika kita cenderung mengagungkan informasi terbaru yang masuk ke ingatan, terlepas dari relevansi jangka panjangnya.
 3. **Decision Fatigue (Kelelahan Keputusan):** Kapasitas mental kita terus tergerus ketika harus mengambil banyak keputusan secara beruntun.
 

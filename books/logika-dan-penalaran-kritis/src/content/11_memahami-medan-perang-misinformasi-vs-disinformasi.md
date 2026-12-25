@@ -16,7 +16,7 @@ Sebelum kita menyaring informasi, kita harus tahu apa yang sedang kita hadapi. T
 
 ## 2. Algoritma dan Arsitektur Pilihan
 
-Media sosial dikembangkan agar kamu **bertahan lama di aplikasi**. Inilah yang disebut dengan *Attention Economy* (Ekonomi Perhatian).
+Media sosial dikembangkan agar kamu **bertahan lama di aplikasi**. Inilah yang disebut dengan [*Attention Economy*](/books/digital-minimalisme/) (Ekonomi Perhatian).
 
 ### Ruang Gema (Echo Chambers)
 

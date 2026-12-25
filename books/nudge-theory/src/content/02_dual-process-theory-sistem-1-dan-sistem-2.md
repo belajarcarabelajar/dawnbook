@@ -86,7 +86,7 @@ Pendekatan Nudge Theory bertumpu pada kenyataan bahwa kita tidak selalu bertinda
 Dalam merancang pilihan, para arsitek pilihan menggunakan asumsi dasar berikut:
 
 1. Manusia lebih sering dikendalikan oleh Sistem 1 saat lelah, terburu-buru, atau malas berpikir.
-2. Keputusan yang diambil Sistem 1 sangat rentan terhadap berbagai bias kognitif.
+2. Keputusan yang diambil Sistem 1 sangat rentan terhadap berbagai [bias kognitif](/books/bias-kognitif/).
 3. Perubahan perilaku lebih efektif jika kita membuat pilihan terbaik menjadi sangat mudah diakses oleh Sistem 1, ketimbang menyodorkan argumen logis yang panjang kepada Sistem 2.
 
 > **Pesan Penting:** Intervensi pilihan yang efektif biasanya membidik Sistem 1 dengan cara menyederhanakan informasi atau menyajikan isyarat visual, sehingga Sistem 2 tidak perlu memeras tenaga untuk mengambil keputusan yang benar.

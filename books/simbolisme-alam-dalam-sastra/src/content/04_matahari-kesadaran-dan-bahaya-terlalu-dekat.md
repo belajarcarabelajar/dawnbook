@@ -39,7 +39,7 @@ Bayangkan kamu menulis tentang Pak Darmo, seorang kepala desa rekaan yang jatuh 
 
 ### Pisau Berkilat di Pantai Meursault
 
-Dalam L'Étranger (1942) karya Albert Camus, matahari ikut hadir pada detik yang menentukan. Di sebuah pantai, panas dan silau membuat Meursault kehilangan pegangan. Cahaya matahari memantul dari bilah pisau seorang lelaki Arab dan menusuk matanya seperti pedang. Meursault lalu menembak lelaki itu dengan revolver. Di persidangan, ia mengatakan bahwa ia membunuh karena matahari. Lelaki Arab itu sendiri tidak pernah diberi nama di sepanjang novel.
+Dalam L'Étranger (1942) karya [Albert Camus](/books/eksistensialisme-dan-makna-hidup/), matahari ikut hadir pada detik yang menentukan. Di sebuah pantai, panas dan silau membuat Meursault kehilangan pegangan. Cahaya matahari memantul dari bilah pisau seorang lelaki Arab dan menusuk matanya seperti pedang. Meursault lalu menembak lelaki itu dengan revolver. Di persidangan, ia mengatakan bahwa ia membunuh karena matahari. Lelaki Arab itu sendiri tidak pernah diberi nama di sepanjang novel.
 
 Bagi banyak pembaca, matahari dalam adegan itu terasa memusuhi, menekan tokoh dari segala arah dan tidak peduli pada pertimbangan moral siapa pun. Alasan bahwa matahari yang membuatnya membunuh tetaplah pembingkaian Meursault sendiri di ruang sidang. Pembaca bisa menimbang sendiri apakah alasan itu jujur, absurd, atau sekadar dalih. Teknik meminjamkan ketegangan batin kepada cuaca seperti ini dekat dengan pathetic fallacy yang dibahas di bab 2.
 

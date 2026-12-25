@@ -18,7 +18,7 @@ Bayangkan seorang dirigen orkestra di tengah pertunjukan. Dia tidak lagi memikir
 
 ## Peran Flow dalam Psikologi Positif
 
-Selama puluhan tahun, psikologi lebih banyak berfokus pada cara menyembuhkan penyakit mental (depresi, kecemasan, trauma). Namun, pada akhir abad ke-20, muncul pergerakan **Psikologi Positif** yang dipelopori oleh tokoh-tokoh seperti Martin Seligman dan Mihaly Csikszentmihalyi.
+Selama puluhan tahun, psikologi lebih banyak berfokus pada cara menyembuhkan penyakit mental (depresi, kecemasan, trauma). Namun, pada akhir abad ke-20, muncul pergerakan **[Psikologi Positif](/books/psikologi-positif/)** yang dipelopori oleh tokoh-tokoh seperti Martin Seligman dan Mihaly Csikszentmihalyi.
 
 Psikologi Positif mengajukan pertanyaan *"Apa yang membuat hidup layak dijalani?"*
 
@@ -55,7 +55,7 @@ Kondisi ini tidak eksklusif untuk seniman atau atlet elit. *Flow* adalah kemampu
 
 ## Mengapa Kita Membutuhkan Flow Sekarang?
 
-Di era *attention economy* saat ini, kemampuan untuk mencapai *state of flow* menjadi keunggulan. Kita dikelilingi oleh notifikasi, gangguan media sosial, dan tuntutan untuk selalu cepat.
+Di era [*attention economy*](/books/digital-minimalisme/) saat ini, kemampuan untuk mencapai *state of flow* menjadi keunggulan. Kita dikelilingi oleh notifikasi, gangguan media sosial, dan tuntutan untuk selalu cepat.
 
 Memahami dan melatih diri untuk masuk ke dalam kondisi *flow* membuat kita lebih produktif sekaligus membantu kita **merebut kembali kendali atas perhatian kita**. Dengan menguasai *flow*, kita beralih dari sekadar "bertahan hidup" (surviving) menjadi benar-benar "berkembang" (thriving).
 

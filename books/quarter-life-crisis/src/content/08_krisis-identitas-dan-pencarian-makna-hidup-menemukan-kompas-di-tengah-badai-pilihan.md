@@ -33,7 +33,7 @@ Jika pembaginya (ekspektasi sosial) terlalu besar, maka nilai kepuasan hidupmu a
 
 ### 3. Mencari Makna di Tengah Kekosongan (Logotherapy)
 
-Viktor Frankl, seorang psikiater dan penyintas Holocaust, menyatakan dalam bukunya *Man's Search for Meaning* bahwa motivasi utama manusia adalah **pencarian makna**.
+[Viktor Frankl](/books/eksistensialisme-dan-makna-hidup/), seorang psikiater dan penyintas Holocaust, menyatakan dalam bukunya *Man's Search for Meaning* bahwa motivasi utama manusia adalah **pencarian makna**.
 
 Dalam konteks *Quarter-Life Crisis*, kita sering terjebak mencari "kebahagiaan" (yang bersifat sementara) daripada "makna" (yang bersifat jangka panjang). Menurut Frankl, makna hidup itu **ditemukan**, dan jalannya ada tiga:
 
@@ -43,7 +43,7 @@ Dalam konteks *Quarter-Life Crisis*, kita sering terjebak mencari "kebahagiaan" 
 
 ### 4. Menemukan "Ikigai" Kamu
 
-Salah satu cara untuk menjawab pertanyaan eksistensial adalah dengan memetakan irisan antara kebutuhan dunia dan kapasitas diri. Konsep Jepang **Ikigai** (Alasan untuk Bangun di Pagi Hari), yang di luar Jepang sering digambarkan dengan diagram empat lingkaran, adalah alat yang berguna.
+Salah satu cara untuk menjawab pertanyaan eksistensial adalah dengan memetakan irisan antara kebutuhan dunia dan kapasitas diri. Konsep Jepang **[Ikigai](/books/menemukan-tujuan-hidup-ikigai/)** (Alasan untuk Bangun di Pagi Hari), yang di luar Jepang sering digambarkan dengan diagram empat lingkaran, adalah alat yang berguna.
 
 | Lingkaran | Pertanyaan Kunci |
 | --- | --- |

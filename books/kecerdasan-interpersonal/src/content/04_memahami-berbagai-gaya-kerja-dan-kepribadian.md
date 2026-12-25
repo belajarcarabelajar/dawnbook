@@ -2,7 +2,7 @@
 
 Pernahkah kamu merasa mudah berbicara dengan rekan setim divisi desain, tetapi mendadak seperti memakai bahasa asing saat berdiskusi dengan tim finance? Atau mungkin kamu merasa frustrasi saat atasan hanya ingin melihat angka-angka mentah, sementara kamu ingin menjabarkan visi kreatif di balik proyek tersebut?
 
-Perbedaan ini murni bersumber dari **gaya kerja dan kepribadian** yang berbeda. Ia tidak menunjukkan bahwa salah satu pihak kurang kompeten. Di dalam profil *T-Shaped Professional*, kemampuan teknis spesifik kamu merupakan garis vertikal, sementara keluwesan beradaptasi dengan beragam kepribadian adalah garis horizontal yang memungkinkan kolaborasi.
+Perbedaan ini murni bersumber dari **[gaya kerja dan kepribadian](/books/teori-teori-kepribadian/)** yang berbeda. Ia tidak menunjukkan bahwa salah satu pihak kurang kompeten. Di dalam profil *T-Shaped Professional*, kemampuan teknis spesifik kamu merupakan garis vertikal, sementara keluwesan beradaptasi dengan beragam kepribadian adalah garis horizontal yang memungkinkan kolaborasi.
 
 ## Mengapa Kita Perlu Memahami Gaya Kerja?
 

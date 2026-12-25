@@ -70,5 +70,5 @@ Kelly maupun Mischel menempatkan proses kognitif di pusat pemahaman kepribadian.
 Eksplorasi di ranah kognitif semacam ini menelurkan sederet penerapan teknis:
 
 - **Cognitive Behavioral Therapy (CBT):** Gagasan kognitif ini menjadi pijakan bagi para praktisi dalam menelusuri pikiran otomatis. Kerangka ini menjelaskan bagaimana interpretasi keliru bisa merongrong suasana emosional pasien kecemasan kronis.
-- **Membongkar Bias Kognitif:** Paradigma kognitif menjelaskan mengapa lima saksi kecelakaan dari titik pantau yang sama berpeluang memberikan lima narasi yang jauh berbeda tanpa satu pun berniat mengarang.
+- **Membongkar [Bias Kognitif](/books/bias-kognitif/):** Paradigma kognitif menjelaskan mengapa lima saksi kecelakaan dari titik pantau yang sama berpeluang memberikan lima narasi yang jauh berbeda tanpa satu pun berniat mengarang.
 - **Lingkungan Akademik dan Manajerial:** Sudut pandang ini relevan diterapkan sewaktu merancang buku panduan budaya perusahaan atau taktik edukasi tenaga pendidik. Fakta teknis mengenai sebuah peristiwa sering kali tidak lagi sepenting interpretasi yang terbentuk di kepala para pendengarnya.

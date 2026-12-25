@@ -33,7 +33,7 @@ Banyak hoaks disebar lewat situs yang menyamar jadi media resmi. Periksa alamat 
 
 Ada temuan yang melegakan. Pennycook dan rekan-rekannya (2021), dalam riset di jurnal *Nature*, menunjukkan bahwa banyak orang menyebarkan misinformasi karena perhatian mereka teralih. Penyebabnya tidak terletak pada rasa percaya terhadap isinya. Media sosial mendorong kita memikirkan apakah ini lucu, apakah akan disukai, apakah bikin aku terlihat pintar. Soal akurasi malah lupa ditanyakan.
 
-Intervensinya sederhana. Cukup mengingatkan orang untuk memikirkan akurasi sebelum membagikan, dan kualitas apa yang mereka bagikan pun membaik. Ini disebut *accuracy nudge* atau dorongan akurasi.
+Intervensinya sederhana. Cukup mengingatkan orang untuk memikirkan akurasi sebelum membagikan, dan kualitas apa yang mereka bagikan pun membaik. Ini disebut [*accuracy nudge*](/books/nudge-theory/) atau dorongan akurasi.
 
 > Sebelum menekan tombol bagikan, tanyakan satu hal: "Apakah aku cukup yakin ini akurat?" Jeda beberapa detik itu sudah cukup untuk mengaktifkan bagian pikiran yang lebih hati-hati.
 

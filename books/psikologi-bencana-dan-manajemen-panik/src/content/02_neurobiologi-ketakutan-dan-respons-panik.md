@@ -54,7 +54,7 @@ Reaksi fisiologis tubuh terhadap bencana dimediasi oleh Sistem Saraf Otonom (*Au
 
 #### Sistem Saraf Simpatik
 
-Aktivasi amigdala memicu kaskade simpatoadrenal yang mempersiapkan organisme untuk menghadapi ancaman (*fight-or-flight*). Pelepasan hormon katekolamin memicu sejumlah perubahan fisiologis:
+Aktivasi amigdala memicu kaskade simpatoadrenal yang mempersiapkan organisme untuk menghadapi ancaman ([*fight-or-flight*](/books/mekanisme-koping-dan-manajemen-stres/)). Pelepasan hormon katekolamin memicu sejumlah perubahan fisiologis:
 
 - **Epinefrin (Adrenalin) dan Norepinefrin:** Mempercepat frekuensi denyut jantung (*tachycardia*), meningkatkan kontraktilitas miokardium, dan menaikkan tekanan darah guna mempercepat pasokan oksigen ke organ vital.
 - **Pelepasan Glukosa:** Memobilisasi glikogen dari hati menjadi glukosa darah sebagai sumber energi siap pakai.

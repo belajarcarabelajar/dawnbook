@@ -54,7 +54,7 @@ Untuk dikategorikan sebagai tindakan Libertarian Paternalisme, sebuah intervensi
 
 Mari kita lihat bagaimana prinsip ini bekerja dalam skenario pendaftaran dana pensiun karyawan.
 
-**Pendekatan Tradisional (Laissez-faire)**  
+**Pendekatan Tradisional ([Laissez-faire](/books/ekonomi-laissez-faire/))**  
 Perusahaan memberikan formulir kosong. Karyawan harus proaktif mengisi data untuk menabung. Hasilnya, banyak orang menunda karena malas berurusan dengan dokumen, meskipun mereka tahu menabung itu penting. Pendekatan ini menghargai kebebasan, tetapi gagal mendorong kesejahteraan.
 
 **Pendekatan Otoriter (Mandat)**  

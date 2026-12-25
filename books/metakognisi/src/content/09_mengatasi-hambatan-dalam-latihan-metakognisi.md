@@ -27,7 +27,7 @@ Kebiasaan belajar yang pasif dan kurang efektif sering jadi penghalang. Metakogn
 
 ### 3. Bias Kognitif (Cognitive Biases)
 
-Bias kognitif adalah pola pikir yang kadang membuat kita mengambil kesimpulan keliru atau kurang logis. Beberapa bias ini bisa mengganggu cara kerja metakognisi.
+[Bias kognitif](/books/bias-kognitif/) adalah pola pikir yang kadang membuat kita mengambil kesimpulan keliru atau kurang logis. Beberapa bias ini bisa mengganggu cara kerja metakognisi.
 
 - **Bias yang sering muncul:**
     - **Efek Dunning-Kruger:** Orang yang belum terlalu ahli di suatu bidang sering merasa kemampuannya tinggi, sementara yang aslinya jago cenderung meremehkan posisinya dibandingkan orang lain. Ini membuat penilaian diri jadi tidak akurat.

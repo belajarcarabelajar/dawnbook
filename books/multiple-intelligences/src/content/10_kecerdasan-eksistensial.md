@@ -6,7 +6,7 @@ Pertanyaan-pertanyaan ini merupakan bentuk dorongan dari apa yang Howard Gardner
 
 ## Kemampuan Melihat "Mengapa"
 
-Kecerdasan eksistensial bertumpu pada kemampuan menempatkan diri di tengah alam semesta yang luas serta merenungkan kondisi-kondisi manusia seperti makna hidup, kematian, hingga nasib akhir dunia fisik maupun batin.
+Kecerdasan eksistensial bertumpu pada kemampuan menempatkan diri di tengah alam semesta yang luas serta merenungkan kondisi-kondisi manusia seperti [makna hidup](/books/eksistensialisme-dan-makna-hidup/), kematian, hingga nasib akhir dunia fisik maupun batin.
 
 Kecerdasan lain mungkin lebih sibuk memecahkan masalah "bagaimana" sesuatu bekerja, entah itu membangun jembatan yang kokoh atau merangkai nada menjadi lagu. Sebaliknya, kecerdasan eksistensial terus menuntut jawaban atas "mengapa".
 

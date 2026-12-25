@@ -28,7 +28,7 @@ Pada praktiknya, guru sekolah dasar memegang posisi sentral dalam mengendalikan 
 
 ### Struktur Hierarki Wacana Pedagogi
 
-Interaksi di dalam kelas memiliki tingkatan atau hierarki yang teratur. Berdasarkan kajian analisis wacana pedagogi, struktur komunikasi guru dan siswa di sekolah dasar terbagi ke dalam lima tingkatan berjenjang:
+Interaksi di dalam kelas memiliki tingkatan atau hierarki yang teratur. Berdasarkan kajian [analisis wacana](/books/analisis-wacana-kritis-awk-dalam-kriminologi/) pedagogi, struktur komunikasi guru dan siswa di sekolah dasar terbagi ke dalam lima tingkatan berjenjang:
 
 | Tingkatan Wacana | Istilah Teknis | Deskripsi dan Fungsi dalam Kelas |
 | :--- | :--- | :--- |

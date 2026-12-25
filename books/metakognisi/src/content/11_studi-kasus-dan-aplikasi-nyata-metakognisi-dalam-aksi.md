@@ -44,7 +44,7 @@ Mari kita lihat beberapa contoh praktis saat pola pikir ini diterapkan dalam ber
 
 ## 3. Mempelajari Bahasa Pemrograman Baru
 
-**Tujuan Pembelajaran:** Budi, seorang programmer senior, ingin menguasai bahasa pemrograman Rust. Meski sudah terbiasa dengan Python, ia butuh memperbarui keterampilannya agar selaras dengan tren industri terkini.
+**Tujuan Pembelajaran:** Budi, seorang programmer senior, ingin menguasai [bahasa pemrograman Rust](/books/sistem-modul-rust/). Meski sudah terbiasa dengan Python, ia butuh memperbarui keterampilannya agar selaras dengan tren industri terkini.
 
 **Strategi yang Digunakan:**
 

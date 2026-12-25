@@ -6,7 +6,7 @@ Bab ini tidak sedang menuduh teknologi jahat. Yang berbahaya adalah cara pikiran
 
 ### Algoritma yang membuatmu bertahan lebih lama
 
-Beranda media sosial kamu tidak tampil menurut urutan waktu. Ia disusun oleh algoritma rekomendasi dengan satu misi utama, yaitu membuat kamu bertahan lebih lama. Metriknya konkret dan bisa diukur:
+Beranda media sosial kamu tidak tampil menurut urutan waktu. Ia disusun oleh [algoritma rekomendasi](/books/memahami-algoritma-x-untuk-pembaca/) dengan satu misi utama, yaitu membuat kamu bertahan lebih lama. Metriknya konkret dan bisa diukur:
 
 - **Waktu tonton**: berapa lama kamu berhenti di sebuah unggahan.
 - **Klik**: apakah kamu membuka, memperbesar, membaca.
@@ -61,7 +61,7 @@ Kombinasi kecepatan dan ruang tertutup ini berarti hoaks sering menang dalam soa
 
 ### Hoaks yang murah dan menguntungkan dalam ekonomi perhatian
 
-Ada alasan ekonomi di balik semua ini. Dalam ekonomi perhatian, perhatian manusia adalah komoditas yang diperjualbelikan. Siapa yang bisa menahan mata, dia yang untung.
+Ada alasan ekonomi di balik semua ini. Dalam [ekonomi perhatian](/books/digital-minimalisme/), perhatian manusia adalah komoditas yang diperjualbelikan. Siapa yang bisa menahan mata, dia yang untung.
 
 Hoaks unggul secara ekonomi karena:
 

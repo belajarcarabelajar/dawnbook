@@ -63,7 +63,7 @@ Ada lima anak tangga dalam piramida tersebut:
 - **Safety Needs:** Sesudah ancaman fisik teratasi, fokus bergeser pada stabilitas dan rasa aman. Ini mencakup perlindungan dari marabahaya, stabilitas pekerjaan, jaminan masa tua, hingga kebutuhan akan tata tertib. 
 - **Love and Belonging Needs:** Selesai urusan perut dan keamanan, insting sosial manusia mulai bekerja. Ada hasrat kuat untuk berafiliasi, menjalin hubungan asmara, hingga menemukan kelompok sosial. Lubang pada level ini kerap memancing rasa terasing dan depresi.
 - **Esteem Needs:** Kebutuhan untuk merengkuh apresiasi dari dalam maupun luar diri. Secara internal, orang mengejar *self-esteem*, kemandirian, dan perasaan kompeten. Dari luar, mereka membutuhkan pengakuan status, reputasi, atau apresiasi rekan sejawat. Terpenuhinya hal ini melahirkan rasa percaya diri.
-- **Self-Actualization Needs:** Puncak dari piramida kebutuhan Maslow adalah dorongan menyadari dan mengejawantahkan kapasitas maksimal diri. Ruang lingkupnya mencakup upaya pencarian makna hidup, kreativitas, dan aktualisasi bakat. Maslow mengamati bahwa tidak banyak orang yang bisa bersandar secara menetap di lapisan tertinggi ini.
+- **Self-Actualization Needs:** Puncak dari piramida kebutuhan Maslow adalah dorongan menyadari dan mengejawantahkan kapasitas maksimal diri. Ruang lingkupnya mencakup upaya [pencarian makna hidup](/books/eksistensialisme-dan-makna-hidup/), kreativitas, dan aktualisasi bakat. Maslow mengamati bahwa tidak banyak orang yang bisa bersandar secara menetap di lapisan tertinggi ini.
 
 Bagan di bawah menyusun kelima lapisan itu dari dasar hingga puncak, mengikuti urutan yang dijelaskan Maslow.
 

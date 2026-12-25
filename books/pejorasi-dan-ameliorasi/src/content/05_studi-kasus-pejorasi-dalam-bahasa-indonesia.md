@@ -67,7 +67,7 @@ Di samping kata *oknum* dan *gerombolan*, beberapa leksikon lain dalam bahasa In
 Pemahaman mengenai pergeseran pejoratif berfungsi sebagai panduan penting dalam etika berbahasa dan analisis teks sosial:
 
 1. **Etika Komunikasi Formal**: Penutur dapat memilih padanan kata yang tepat dan menghindari leksikon terpejorasi (seperti *gerombolan*) agar tidak menyinggung mitra tutur dalam forum resmi.
-2. **Analisis Wacana Kritis**: Pembaca mampu menelaah secara kritis strategi bahasa media ketika membingkai suatu berita melalui leksikon pelindung (seperti *oknum*).
+2. **[Analisis Wacana Kritis](/books/analisis-wacana-kritis-awk-dalam-kriminologi/)**: Pembaca mampu menelaah secara kritis strategi bahasa media ketika membingkai suatu berita melalui leksikon pelindung (seperti *oknum*).
 3. **Penulisan Kreatif**: Penulis dapat memanfaatkan leksikon pejoratif secara terukur untuk mempertegas karakter tokoh yang antagonis atau membangun suasana narasi yang tegang.
 
 ### Analogi Perubahan Nilai Rasa

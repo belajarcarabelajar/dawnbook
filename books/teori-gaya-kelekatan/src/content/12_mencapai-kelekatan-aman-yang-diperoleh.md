@@ -29,7 +29,7 @@ Penelitian oleh Mary Main menemukan bahwa kemampuan menceritakan kisah hidup sec
 
 ### 1. Kesadaran Diri dan Metakognisi
 
-Metakognisi adalah kemampuan untuk "berpikir tentang cara kita berpikir." Langkah ini melibatkan pengenalan yang mendalam terhadap pemicu (*triggers*) yang kamu miliki.
+[Metakognisi](/books/metakognisi/) adalah kemampuan untuk "berpikir tentang cara kita berpikir." Langkah ini melibatkan pengenalan yang mendalam terhadap pemicu (*triggers*) yang kamu miliki.
 
 * **Contoh:** Saat pasangan tidak membalas pesan, alih-alih langsung panik (gaya Cemas) atau menarik diri (gaya Menghindar), kamu menyadari: *"Ini adalah luka lama saya yang sedang aktif. Situasi ini memicu ingatan akan pengabaian di masa lalu, dan itulah yang membuat saya merasa terancam. Rasa terancam ini tidak berarti dia tidak peduli."*
 

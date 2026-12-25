@@ -22,7 +22,7 @@ Hubungan kita dengan teknologi berubah melalui pergeseran yang halus tetapi luas
 
 Pada era sebelum 2007, ponsel umumnya hanya dipakai untuk menelepon dan SMS. Internet adalah tujuan yang kita kunjungi melalui komputer desktop, dan sama sekali tidak mengikuti kita di dalam saku. Ketika iPhone pertama kali diluncurkan, tujuannya sederhana, yaitu iPod yang bisa menelepon. Seiring berjalannya waktu, jumlah aplikasi bertambah pesat.
 
-Perusahaan teknologi menyadari bahwa semakin lama kita menatap layar, semakin banyak iklan yang bisa mereka jual. Mereka pun merancang fitur seperti *infinite scroll* dan *push notifications* untuk memanipulasi psikologi agar kita kecanduan. Kini, kita sampai pada titik jenuh. Teknologi mulai mendikte cara kita berpikir, merasa, dan menghabiskan waktu luang.
+Perusahaan teknologi menyadari bahwa semakin lama kita menatap layar, [semakin banyak iklan](/books/iklan-digital-dan-penargetan-algoritma/) yang bisa mereka jual. Mereka pun merancang fitur seperti *infinite scroll* dan *push notifications* untuk memanipulasi psikologi agar kita kecanduan. Kini, kita sampai pada titik jenuh. Teknologi mulai mendikte cara kita berpikir, merasa, dan menghabiskan waktu luang.
 
 ## Mengapa Kita Perlu Mengevaluasi Hubungan dengan Layar?
 

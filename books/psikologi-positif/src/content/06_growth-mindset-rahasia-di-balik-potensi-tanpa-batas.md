@@ -30,7 +30,7 @@ Sebaliknya, individu dengan *growth mindset* percaya bahwa kemampuan dasar selal
 
 ### Landasan Ilmiah Neuroplastisitas
 
-Mengapa *growth mindset* secara ilmiah masuk akal? Jawabannya ada pada neuroplastisitas. Otak kita merupakan jaringan yang dinamis dan adaptif.
+Mengapa *growth mindset* secara ilmiah masuk akal? Jawabannya ada pada [neuroplastisitas](/books/neuroplastisitas-dalam-belajar/). Otak kita merupakan jaringan yang dinamis dan adaptif.
 
 Setiap kali kita mempelajari hal baru atau memaksakan diri keluar dari zona nyaman, neuron-neuron di otak kita membentuk koneksi baru. Secara matematis, kita bisa menggambarkan pertumbuhan kapasitas ini sebagai fungsi dari usaha, strategi, dan konsistensi:
 

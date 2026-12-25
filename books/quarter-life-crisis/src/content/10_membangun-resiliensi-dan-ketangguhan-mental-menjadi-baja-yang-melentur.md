@@ -2,7 +2,7 @@
 
 Pernahkah kamu memperhatikan sebuah bola tenis dan sebuah telur yang dijatuhkan ke lantai? Telur akan hancur berkeping-keping saat menghadapi benturan, sementara bola tenis akan memantul kembali.
 
-Dalam menghadapi **Quarter-Life Crisis**, kita sering kali merasa seperti telur, rapuh dan mudah retak di bawah tekanan ekspektasi dan ketidakpastian. Namun, kapasitas mental manusia sebenarnya dirancang untuk menjadi seperti bola tenis. Inilah yang kita sebut sebagai **Resiliensi**.
+Dalam menghadapi **Quarter-Life Crisis**, kita sering kali merasa seperti telur, rapuh dan mudah retak di bawah tekanan ekspektasi dan ketidakpastian. Namun, kapasitas mental manusia sebenarnya dirancang untuk menjadi seperti bola tenis. Inilah yang kita sebut sebagai **[Resiliensi](/books/resiliensi-dan-ketangguhan/)**.
 
 Resiliensi adalah kemampuan untuk beradaptasi dan pulih setelah mengalami kegagalan, kesulitan, atau stres yang berat. Cakupannya lebih luas daripada sikap "tahan banting" atau menahan beban tanpa mengeluh.
 

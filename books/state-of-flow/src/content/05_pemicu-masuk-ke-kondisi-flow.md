@@ -6,7 +6,7 @@ Namun, bagaimana kita bisa sampai ke sana tanpa harus selalu mempertaruhkan nyaw
 
 ## Memahami Mekanisme Pemicu
 
-Secara biologis, pemicu flow bekerja dengan cara membanjiri sistem saraf kita dengan neurokimia seperti **Dopamin** dan **Norepinefrin**. Kedua zat ini berfungsi untuk meningkatkan fokus, mempercepat pemrosesan informasi, dan menyaring gangguan.
+Secara biologis, pemicu flow bekerja dengan cara membanjiri sistem saraf kita dengan neurokimia seperti **[Dopamin](/books/neurobiologi-motivasi-dopamin/)** dan **Norepinefrin**. Kedua zat ini berfungsi untuk meningkatkan fokus, mempercepat pemrosesan informasi, dan menyaring gangguan.
 
 > **Analogi:** Jika Kondisi Flow adalah sebuah stasiun radio, maka Pemicu adalah tombol "tuning" yang membantu kamu menemukan frekuensi yang tepat sehingga suara musik terdengar jernih tanpa statis/gangguan.
 

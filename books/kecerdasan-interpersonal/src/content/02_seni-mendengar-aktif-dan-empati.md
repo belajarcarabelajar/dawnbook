@@ -46,7 +46,7 @@ Hindari pertanyaan tertutup yang hanya membutuhkan jawaban "Ya/Tidak". Gunakan p
 
 ## 3. Membangun Empati Lintas Departemen
 
-Dalam struktur organisasi, setiap departemen memiliki "bahasa" dan "prioritas" yang berbeda. Tim Engineering fokus pada stabilitas, Marketing fokus pada kecepatan pasar, dan Finance fokus pada efisiensi biaya. Tanpa empati, perbedaan ini menjadi sumber konflik.
+Dalam [struktur organisasi](/books/struktur-dan-desain-organisasi/), setiap departemen memiliki "bahasa" dan "prioritas" yang berbeda. Tim Engineering fokus pada stabilitas, Marketing fokus pada kecepatan pasar, dan Finance fokus pada efisiensi biaya. Tanpa empati, perbedaan ini menjadi sumber konflik.
 
 **Analogi Gajah dan Orang Buta:** Ingatkah kamu cerita tentang beberapa orang buta yang menyentuh bagian berbeda dari seekor gajah? Satu memegang belalai dan mengira itu ular, yang lain memegang kaki dan mengira itu pohon. Empati dalam konteks profesional adalah kemampuan untuk melangkah mundur dan melihat "seluruh gajah" tersebut melalui mata departemen lain.
 

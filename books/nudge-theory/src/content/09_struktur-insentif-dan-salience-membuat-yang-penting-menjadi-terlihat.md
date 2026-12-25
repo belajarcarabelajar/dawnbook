@@ -60,7 +60,7 @@ Dalam kebijakan publik, cara pajak atau biaya dikenakan sangat memengaruhi peril
 
 **Biaya Kantong Plastik.** Di banyak negara, menetapkan harga kecil (misalnya Rp200 atau USD 0,05) untuk kantong plastik ternyata jauh lebih efektif daripada memberikan diskon yang sama jika pelanggan membawa tas sendiri. Mengapa?
 
-1. **Loss Aversion.** Otak kita memproses kerugian secara berbeda. Kehilangan Rp200 rasanya jauh lebih menyakitkan ketimbang melewatkan diskon dengan nilai yang sama.
+1. **[Loss Aversion](/books/psikologi-di-balik-keputusan-finansial-kita/).** Otak kita memproses kerugian secara berbeda. Kehilangan Rp200 rasanya jauh lebih menyakitkan ketimbang melewatkan diskon dengan nilai yang sama.
 2. **Kehadiran Salience di Kasir.** Pertanyaan kasir, "Mau pakai plastik seharga Rp200?", memicu kesadaran saat transaksi. Biaya kecil ini terasa nyata tepat sebelum tindakan dilakukan.
 
 ### Contoh Implementasi dalam Desain Antarmuka (UI/UX)

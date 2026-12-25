@@ -6,7 +6,7 @@ Kita akan melihat bagaimana sebuah serial televisi bisa menjadi alat pengaruh po
 
 ## 1. K-Drama sebagai Instrumen Soft Power
 
-Pernahkah kamu bertanya-tanya mengapa tiba-tiba banyak orang di seluruh dunia ingin belajar bahasa Korea, memakai produk kecantikan Korea, atau mencicipi *tteokbokki*? Inilah yang disebut dengan *soft power*.
+Pernahkah kamu bertanya-tanya mengapa tiba-tiba banyak orang di seluruh dunia ingin belajar bahasa Korea, memakai produk kecantikan Korea, atau mencicipi *tteokbokki*? Inilah yang disebut dengan [*soft power*](/books/soft-power-jepang-lewat-manga-dan-anime/).
 
 > **Definisi:** *Soft power* adalah kemampuan suatu negara untuk memengaruhi pihak lain melalui daya tarik budaya, nilai-nilai politik, dan kebijakan luar negeri, tanpa menggunakan paksaan militer atau ekonomi (*hard power*).
 

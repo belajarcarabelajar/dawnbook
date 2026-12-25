@@ -6,7 +6,7 @@ Adegan rekaan itu memakai cara menunjukkan alih-alih memberi tahu yang sudah kit
 
 ### Mekar di Ambang Layu
 
-Sekuntum bunga mencapai puncak kecantikannya tepat ketika ia mulai bergerak menuju layu. Paradoks kecil ini membuka dua jalan bagi penulis. Jalan pertama bernama memento mori, ungkapan Latin yang mengingatkan setiap orang bahwa ia akan mati. Jalan kedua bernama carpe diem, ajakan untuk memetik hari ini, yang menutup ode Horace kepada Leuconoe (Odes 1.11) bersama nasihat agar ia menaruh kepercayaan sesedikit mungkin pada hari esok. Keduanya lahir dari kesadaran yang sama. Yang satu mengajak berhenti dan merenung, yang lain mengajak bergegas selagi kelopak masih segar.
+Sekuntum bunga mencapai puncak kecantikannya tepat ketika ia mulai bergerak menuju layu. Paradoks kecil ini membuka dua jalan bagi penulis. Jalan pertama bernama [memento mori](/books/filosofi-stoikisme/), ungkapan Latin yang mengingatkan setiap orang bahwa ia akan mati. Jalan kedua bernama carpe diem, ajakan untuk memetik hari ini, yang menutup ode Horace kepada Leuconoe (Odes 1.11) bersama nasihat agar ia menaruh kepercayaan sesedikit mungkin pada hari esok. Keduanya lahir dari kesadaran yang sama. Yang satu mengajak berhenti dan merenung, yang lain mengajak bergegas selagi kelopak masih segar.
 
 Perasaan itu sudah lama punya bentuk yang padat. Mazmur 103:15-16 menyamakan hari-hari manusia dengan rumput dan dengan bunga di padang yang sedang berkembang, lalu lenyap begitu angin lewat di atasnya. Dua ayat itu tidak memerlukan badai. Cukup embusan angin biasa, dan seluruh kemekaran tadi tinggal kenangan. Jarak antara mekar dan hilang bisa sependek satu tarikan napas.
 

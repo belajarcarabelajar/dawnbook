@@ -22,7 +22,7 @@ Tapi ingat catatan bab lalu bahwa jendela itu sempit dan efeknya memudar. Prinsi
 
 ### Aturan memakai momen fresh start
 
-Aturan pertama adalah memilih landmark yang terdekat. Banyak orang menunda perubahan sampai 1 Januari karena merasa momen itu paling "sah", padahal Senin depan atau tanggal 1 bulan depan bekerja dengan mekanisme yang sama. Menunggu landmark besar sering kali hanya penundaan yang menyamar jadi persiapan. Karena garis pemisahnya datang tiap minggu, kamu tidak kekurangan kesempatan; yang kamu butuhkan hanya mau memakai yang terdekat.
+Aturan pertama adalah memilih landmark yang terdekat. Banyak orang menunda perubahan sampai 1 Januari karena merasa momen itu paling "sah", padahal Senin depan atau tanggal 1 bulan depan bekerja dengan mekanisme yang sama. Menunggu landmark besar sering kali hanya [penundaan yang menyamar jadi persiapan](/books/kenapa-kita-suka-menunda-nunda/). Karena garis pemisahnya datang tiap minggu, kamu tidak kekurangan kesempatan; yang kamu butuhkan hanya mau memakai yang terdekat.
 
 Aturan kedua menyangkut persiapan. Siapkan desain konteks sebelum landmark tiba. Ini pelajaran langsung dari bab sebelumnya. Jendela perubahan itu sempit, jadi membuang hari-hari pertamanya untuk merapikan lingkungan sama saja dengan membiarkan pintu terbuka tanpa masuk. Susun ulang meja, ganti rute, jauhkan pemicu lama sebelum garis pemisah digores. Begitu momen tiba, kamu tinggal berlari di lintasan yang sudah rapi tanpa harus menyapunya sambil berlari.
 

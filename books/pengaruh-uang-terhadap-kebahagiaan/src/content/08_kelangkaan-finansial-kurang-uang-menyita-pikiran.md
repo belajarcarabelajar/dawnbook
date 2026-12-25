@@ -58,7 +58,7 @@ Jika kamu sendiri yang sedang di lorong itu, nasihat klasik seperti "bersabarlah
 - **Otomatisasi keputusan kecil.** Tagihan dan transfer rutin dijadwalkan otomatis sehingga tidak perlu diputuskan ulang setiap bulan.
 - **Sederhanakan struktur.** Lebih sedikit akun, tempat menyimpan uang, dan langganan yang harus dipantau. Setiap kesederhanaan mengembalikan sedikit bandwidth.
 - **Kelompokkan jatuh tempo.** Kalkulator di kepala tidak perlu jalan setiap hari kalau semua tagihan dikumpulkan di satu-dua tanggal yang sama.
-- **Bangun bantalan sekecil apa pun.** Dana darurat bernominal kecil berguna karena menurunkan intensitas alarm yang berbunyi di kepala. Angkanya sendiri tidak terlalu penting.
+- **Bangun bantalan sekecil apa pun.** [Dana darurat](/books/literasi-keuangan/) bernominal kecil berguna karena menurunkan intensitas alarm yang berbunyi di kepala. Angkanya sendiri tidak terlalu penting.
 
 Langkah-langkah ini tidak dirancang untuk menyelesaikan persoalan struktural yang lebih besar. Gunanya memberi kepalamu sedikit ruang, karena keputusan yang diambil di ruang yang lebih longgar biasanya lebih baik.
 

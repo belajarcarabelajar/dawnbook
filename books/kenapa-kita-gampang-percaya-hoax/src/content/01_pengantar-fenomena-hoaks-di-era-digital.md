@@ -48,7 +48,7 @@ Buku ini tidak akan menceramahi kamu supaya "lebih pintar". Sebaliknya, buku ini
 Perjalanannya kira-kira begini:
 
 - Kita mulai dari **cara kerja otak**, tentang kenapa ada mode berpikir cepat (Sistem 1) dan mode berpikir lambat (Sistem 2), dan kenapa yang cepat sering menang.
-- Lalu masuk ke **bias kognitif**, jalan pintas berpikir yang bikin kita melihat apa yang ingin kita lihat.
+- Lalu masuk ke **[bias kognitif](/books/bias-kognitif/)**, jalan pintas berpikir yang bikin kita melihat apa yang ingin kita lihat.
 - Kita lihat **efek pengulangan** yang membuat sesuatu yang sering kita dengar terasa makin benar, walau tidak ada bukti baru.
 - Kita bahas peran **emosi dan identitas**, yang menjelaskan kenapa kabar yang bikin marah atau yang sesuai keyakinan kelompok kita jadi paling susah ditolak.
 - Kita bongkar peran **algoritma** dan melihat bagaimana lini masa yang kamu lihat sebenarnya sudah disaring dan dibentuk.

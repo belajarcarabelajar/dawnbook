@@ -45,7 +45,7 @@ Pada tahap ini, tujuannya adalah memproduksi gagasan sebanyak-banyaknya terlebih
 
 ### 4. Memilih Solusi yang Paling Rasional
 
-Setelah memiliki daftar alternatif, saatnya menggunakan cara berpikir konvergen. Kita memerlukan kriteria yang objektif untuk memilih. Salah satu alatnya adalah **Matriks Keputusan (Decision Matrix)**.
+Setelah memiliki daftar alternatif, saatnya menggunakan cara berpikir konvergen. Kita memerlukan kriteria yang objektif untuk memilih. Salah satu alatnya adalah **[Matriks Keputusan (Decision Matrix)](/books/matriks-keputusan-decision-matrix/)**.
 
 Misalkan kamu harus memilih antara 2 solusi perangkat lunak (A dan B) dengan kriteria biaya, kemudahan penggunaan, dan fitur.
 
