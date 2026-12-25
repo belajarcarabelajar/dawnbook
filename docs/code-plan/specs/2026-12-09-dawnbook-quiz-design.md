@@ -54,7 +54,9 @@ Premium books, the other 59 free books, server-side grading, leaderboards or sha
 
 The deploy that ships this applies migration `0008` (`scripts/deploy-website.sh` step 3); it is asked as its own question at the end. Rollout to more books later is a data-only change plus the quote test.
 
-A saved row keeps `best_score` across attempts while `total` takes the latest attempt's value. If the number of questions of a chapter that already has saved scores changes, `best_score / total` can stop matching: such a change also runs `DELETE FROM quiz_scores WHERE chapter_path = '/books/<slug>/content/<file>.html'` on `dawnbook-db` in the same deploy, so every reader starts that chapter fresh.
+A saved row keeps `best_score` across attempts while `total` takes the latest attempt's value. Since migration `0011_quiz_best_total.sql` (2026-12-26) the best score has its own `best_total`, so a change of the question count keeps every saved score and needs no delete.
+
+**Ten questions per chapter (owner, 2026-12-26).** The four pilot books grew from 250 to 467 questions: 46 chapters have ten, and the Referensi chapter of the relief book has 7, because a list of 11 works does not carry ten honest questions. `tests/books/quiz-data.test.ts` checks the count, and its `SHORT_CHAPTERS` map names each exception. Migration `0011` holds the old counts, so scores saved before this change stay correct in either deploy order.
 
 The chapter UI saves nothing when "Periksa jawaban" is pressed with no answer picked, and ignores the initial score request once a save has answered (owner follow-ups, 2026-12-09).
 

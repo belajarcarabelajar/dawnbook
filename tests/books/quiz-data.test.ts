@@ -9,6 +9,14 @@ import { join } from "node:path";
 const ROOT = join(import.meta.dir, "../..");
 const QUIZ_DIR = process.env.DAWNBOOK_QUIZ_DIR ?? join(ROOT, "data/quiz");
 
+// Owner, 2026-12-26: ten questions per chapter. A chapter whose text cannot carry ten honest
+// questions is listed here with the number it has, never padded.
+const QUESTIONS_PER_CHAPTER = 10;
+const SHORT_CHAPTERS: Record<string, number> = {
+  // A list of 11 works with one or two sentences each.
+  "relief-karmawibhangga-dan-hukum-sebab-akibat/content/13_referensi.html": 7,
+};
+
 interface Question {
   question: string;
   options: string[];
@@ -72,6 +80,17 @@ describe("pilot quiz data", () => {
           if (!q.explanation?.trim()) problems.push(`${where}: empty explanation`);
           if (!q.evidence_quote?.trim() || !chapter.includes(normaliseQuote(q.evidence_quote))) problems.push(`${where}: quote not found in the chapter`);
         });
+      }
+      expect(problems).toEqual([]);
+    });
+
+    test(`${slug}: every chapter has ${QUESTIONS_PER_CHAPTER} questions, none asked twice`, () => {
+      const problems: string[] = [];
+      for (const [key, questions] of Object.entries(data.chapters)) {
+        const expected = SHORT_CHAPTERS[`${slug}/${key}`] ?? QUESTIONS_PER_CHAPTER;
+        if (questions.length !== expected) problems.push(`${key}: ${questions.length} questions, expected ${expected}`);
+        const distinct = new Set(questions.map((q) => normaliseQuote(q.question)));
+        if (distinct.size !== questions.length) problems.push(`${key}: a question is repeated`);
       }
       expect(problems).toEqual([]);
     });
