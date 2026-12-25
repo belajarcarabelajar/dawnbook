@@ -79,6 +79,58 @@
         "explanation": "Pandangan modern melihat pekerja sebagai aset yang nilainya naik lewat learning by doing. Penyusutan karena usia adalah ciri pandangan tradisional berbasis biaya.",
         "evidence_quote": "Mengalami apresiasi melalui akumulasi pengalaman (*learning by doing*).",
         "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pabrik memperbaiki layanan kesehatan fisik dan mental bagi pekerjanya. Dampak ekonomi apa yang menjadi ciri komponen kesehatan dan kebugaran?",
+        "options": [
+          "Intuisi profesional makin tajam dan kerja makin cermat",
+          "Pemahaman teknis naik dan masalah lebih cepat terpecahkan",
+          "Kolaborasi organisasi makin efektif dan tugas teknis tuntas",
+          "Produktivitas lebih konsisten dan tingkat absensi menurun"
+        ],
+        "answer_index": 3,
+        "explanation": "Kapasitas fisik dan mental yang terjaga membuat pekerja lebih jarang absen dan hasil kerjanya lebih stabil. Pemahaman teknis datang dari pendidikan, sedangkan intuisi profesional tumbuh dari pengalaman kerja.",
+        "evidence_quote": "Menjaga konsistensi produktivitas dan mengurangi tingkat absensi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Apa yang diamati Theodore Schultz dari lonjakan pertumbuhan ekonomi negara maju setelah Perang Dunia II?",
+        "options": [
+          "Lonjakan itu terutama ditopang oleh kelimpahan sumber daya alam mentah",
+          "Lonjakan itu belum cukup dijelaskan oleh modal fisik dan jam kerja",
+          "Lonjakan itu berasal dari penambahan jam kerja kasar di sektor pertanian",
+          "Lonjakan itu terjadi saat pendidikan diperlakukan sebagai konsumsi"
+        ],
+        "answer_index": 1,
+        "explanation": "Tambahan mesin dan jam kerja kasar tidak cukup untuk menerangkan besarnya lonjakan tersebut. Schultz lalu menegaskan pendidikan sebagai bentuk investasi produktif.",
+        "evidence_quote": "lonjakan pertumbuhan ekonomi pasca-Perang Dunia II di negara-negara maju tidak dapat dijelaskan semata-mata oleh penambahan modal fisik atau akumulasi jam kerja kasar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer menghapus program pelatihan karyawan supaya laba tahun ini terlihat lebih besar. Cara pandang apa yang tercermin dari keputusannya?",
+        "options": [
+          "Pandangan tradisional, karena pekerja dilihat makin bernilai dari waktu ke waktu",
+          "Pandangan modern, karena pekerja dilihat sebagai penentu keunggulan bersaing",
+          "Pandangan tradisional, karena pelatihan dilihat sebagai pengurang margin",
+          "Pandangan modern, karena pelatihan dilihat sebagai investasi masa depan"
+        ],
+        "answer_index": 2,
+        "explanation": "Pandangan berbasis biaya menganggap pelatihan sebagai pengeluaran yang memotong keuntungan, sehingga wajar bila dipangkas demi laba. Pandangan berbasis aset akan mempertahankannya karena pelatihan menambah kapasitas produksi masa depan.",
+        "evidence_quote": "Pengeluaran atau konsumsi yang mengurangi margin keuntungan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Negara pertama kaya tambang, tetapi keterampilan warganya rendah. Negara kedua miskin tambang dengan warga yang terdidik dan cakap. Penilaian mana yang sejalan dengan prinsip modal manusia di era modern?",
+        "options": [
+          "Negara pertama lebih unggul karena keterampilan mengikuti kekayaan alam",
+          "Negara kedua lebih unggul karena kualitas warganya menjadi penentu",
+          "Keduanya setara karena kekurangan satu modal tertutup modal lain",
+          "Negara pertama lebih unggul karena tambang menjadi penentu ekonomi"
+        ],
+        "answer_index": 1,
+        "explanation": "Keunggulan sebuah negara di era modern ditentukan oleh kualitas dan kapasitas intelektual penduduknya. Tambang yang melimpah tidak lagi menjadi penentu, jadi negara kedua yang warganya terdidik lebih unggul.",
+        "evidence_quote": "Di era modern, keunggulan suatu entitas atau negara ditentukan oleh kualitas dan kapasitas intelektual populasi yang mengelolanya.",
+        "difficulty": "sulit"
       }
     ],
     "content/02_komponen-utama-investasi-modal-manusia.html": [
@@ -159,6 +211,58 @@
         "explanation": "Investasi modal manusia saling melengkapi. Kalau tubuhmu sehat, kamu bisa bekerja lebih lama sehingga hasil dari pendidikanmu juga bisa dinikmati lebih lama.",
         "evidence_quote": "fisik yang bugar memperpanjang periode imbal hasil investasi pendidikan",
         "difficulty": "sedang"
+      },
+      {
+        "question": "Sebagai sinyal di pasar kerja, apa yang ditunjukkan oleh keberhasilanmu menyelesaikan pendidikan formal?",
+        "options": [
+          "Kemampuan mengoperasikan mesin khusus di satu pabrik",
+          "Kedisiplinan dan ketekunan menuntaskan program yang berat",
+          "Ketahanan fisik untuk bekerja dengan tingkat absensi rendah",
+          "Kesediaan berpindah wilayah demi upah yang lebih tinggi"
+        ],
+        "answer_index": 1,
+        "explanation": "Lulus dari program akademis yang menantang memberi tahu pemberi kerja bahwa kamu disiplin dan tekun. Kemampuan memakai mesin tertentu baru terbentuk lewat pelatihan di tempat kerja.",
+        "evidence_quote": "Menunjukkan kepada pasar tenaga kerja (*Labor Market*) bahwa kamu memiliki disiplin dan ketekunan untuk menyelesaikan program akademis yang menantang.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah rutin berolahraga dan makan bergizi, energimu lebih stabil sepanjang hari dan kamu jarang izin sakit. Lewat mekanisme apa kesehatan menambah modal manusiamu dalam situasi ini?",
+        "options": [
+          "Mengasah spesialisasi keterampilan",
+          "Memperpanjang masa hidup produktif",
+          "Meningkatkan intensitas kerja",
+          "Memperluas mobilitas spasial"
+        ],
+        "answer_index": 2,
+        "explanation": "Energi yang stabil dan absensi yang rendah adalah ciri mekanisme intensitas kerja. Mekanisme memperpanjang masa hidup produktif berkaitan dengan menekan kematian dini dan penyakit kronis pada usia kerja.",
+        "evidence_quote": "Tenaga kerja yang bugar memiliki kapasitas energi fisik dan mental yang lebih stabil, meminimalkan tingkat absensi (*absenteeism*).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sertifikasi berbiaya Rp10.000.000 menaikkan gajimu Rp1.000.000 per bulan. Berapa ROI bersihnya jika periode proyeksinya 24 bulan?",
+        "options": [
+          "240%",
+          "140%",
+          "58%",
+          "42%"
+        ],
+        "answer_index": 1,
+        "explanation": "Total kenaikan gajimu Rp24.000.000, dikurangi biaya Rp10.000.000 menjadi Rp14.000.000, lalu dibagi biaya sehingga hasilnya 140%. Angka 240% muncul kalau kamu lupa mengurangkan biaya pelatihan lebih dulu.",
+        "evidence_quote": "| ROI bersih 3 tahun | (Rp72.000.000 - Rp15.000.000) ÷ Rp15.000.000 × 100% | 380% |",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Mengapa pendidikan formal dipandang meningkatkan produktivitas marjinal seseorang?",
+        "options": [
+          "Karena masa kerjanya jadi lebih panjang dan bebas penyakit kronis",
+          "Karena keahliannya berpindah ke wilayah yang memberi upah lebih tinggi",
+          "Karena kualifikasi umumnya berubah menjadi keahlian khusus perusahaan",
+          "Karena nalar kritisnya membuat ia lebih efisien memecahkan masalah"
+        ],
+        "answer_index": 3,
+        "explanation": "Literasi, numerasi, dan berpikir kritis membuat seseorang lebih efisien menangani masalah serta pekerjaan kompleks. Mengubah kualifikasi umum menjadi keahlian khusus perusahaan adalah peran pelatihan di tempat kerja.",
+        "evidence_quote": "Dengan menguasai literasi, numerasi, dan kemampuan berpikir kritis, seseorang menjadi lebih efisien dalam memecahkan masalah dan menyelesaikan pekerjaan yang kompleks.",
+        "difficulty": "sedang"
       }
     ],
     "content/03_analisis-biaya-dan-manfaat-pendidikan.html": [
@@ -226,6 +330,71 @@
         "explanation": "Setelah investasi besar di modal manusia, orang cenderung mencari pasar kerja dengan pengembalian tertinggi. Gaji yang jauh lebih tinggi di negara maju bisa menutup biaya migrasi sehingga NPV-nya tetap positif.",
         "evidence_quote": "Meskipun biaya migrasi awal cukup tinggi, perbedaan manfaat moneter ($\\text{B}\\_t$) yang besar di negara maju dapat membuat kalkulasi $\\text{NPV}$ tetap bernilai positif.",
         "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu punya beberapa rencana pengeluaran tahun ini. Mana yang tergolong konsumsi dalam analisis ekonomi pendidikan?",
+        "options": [
+          "Membeli perangkat lunak untuk kuliah",
+          "Membayar ujian sertifikasi keahlian",
+          "Berlibur ke luar kota di akhir tahun",
+          "Melunasi biaya semester perguruan tinggi"
+        ],
+        "answer_index": 2,
+        "explanation": "Liburan memberi kepuasan saat itu juga tanpa pengembalian finansial, jadi masuk konsumsi. Uang kuliah, sertifikasi, dan alat belajar dikeluarkan untuk menambah produktivitas serta pendapatanmu nanti.",
+        "evidence_quote": "| **Contoh** | Membeli pakaian modis atau liburan. | Membayar biaya kuliah atau sertifikasi keahlian. |",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pemerintah memberi subsidi yang memangkas uang kuliah. Apa akibatnya bagi keputusan investasi pendidikan individu?",
+        "options": [
+          "Tingkat pengembalian naik dan partisipasi pendidikan meluas",
+          "Tingkat pengembalian tetap karena biaya langsung tidak dihitung",
+          "Tingkat pengembalian turun karena gaji lulusan ikut dipangkas",
+          "Tingkat diskonto naik sehingga masa kerja aktif lebih panjang"
+        ],
+        "answer_index": 0,
+        "explanation": "Biaya langsung yang lebih kecil membuat hasil dari setiap rupiah yang ditanam menjadi lebih besar. Karena itu lebih banyak orang terdorong untuk melanjutkan pendidikan.",
+        "evidence_quote": "tingkat pengembalian investasi individu akan meningkat dan mendorong partisipasi pendidikan yang lebih luas.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di suatu negara, gaji lulusan SMA perlahan naik hingga hampir menyamai gaji sarjana, sementara biaya kuliah tidak berubah. Apa yang cenderung terjadi pada dorongan untuk kuliah?",
+        "options": [
+          "Menguat, karena biaya peluang selama kuliah ikut mengecil",
+          "Menguat, karena masa kerja lulusan sarjana jadi lebih panjang",
+          "Melemah, karena tambahan gaji dari gelar sarjana mengecil",
+          "Tetap, karena biaya langsung kuliah tidak mengalami perubahan"
+        ],
+        "answer_index": 2,
+        "explanation": "Insentif untuk kuliah membesar ketika jurang gaji melebar, jadi jurang yang menyempit membuatnya melemah. Biaya peluang kuliah malah membesar karena gaji SMA yang dilepas kini lebih tinggi.",
+        "evidence_quote": "Semakin lebar jurang gaji antara lulusan SMA dan sarjana di pasar kerja, semakin tinggi insentif individu untuk kuliah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa pendapatan masa depan harus didiskon ke nilai saat ini ketika menghitung NPV pendidikan?",
+        "options": [
+          "Karena biaya peluang baru dibayarkan setelah masa kuliah selesai",
+          "Karena suku bunga dan inflasi mengubah nilai uang seiring waktu",
+          "Karena manfaat non-moneter perlu diubah menjadi satuan uang",
+          "Karena selisih gaji lulusan makin mengecil menjelang masa pensiun"
+        ],
+        "answer_index": 1,
+        "explanation": "Uang yang sama jumlahnya tidak bernilai sama pada tahun yang berbeda akibat suku bunga dan inflasi. Dengan mendiskonnya, kamu bisa membandingkan biaya hari ini dan pendapatan nanti secara setara.",
+        "evidence_quote": "Karena nilai uang berubah seiring waktu akibat suku bunga dan inflasi, pendapatan di masa depan harus didiskon ke nilai saat ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam nilai sekarang, manfaat pendidikan yang kamu incar Rp180 juta, biaya langsungnya Rp70 juta, dan pendapatan yang hilang selama studi Rp130 juta. Penilaian mana yang tepat?",
+        "options": [
+          "Layak karena biaya yang dihitung Rp70 juta",
+          "Layak karena biaya yang dihitung Rp130 juta",
+          "Belum layak karena biaya totalnya Rp200 juta",
+          "Belum layak karena biaya totalnya Rp250 juta"
+        ],
+        "answer_index": 2,
+        "explanation": "Biaya pendidikan mencakup biaya langsung dan biaya peluang, jadi totalnya Rp200 juta dan melebihi manfaatnya. Kalau biaya peluang terlupa, pilihan ini tampak menguntungkan padahal belum.",
+        "evidence_quote": "Seseorang akan memilih untuk melanjutkan pendidikan jika **Nilai Sekarang** (*Present Value*) dari perkiraan manfaat masa depan lebih besar daripada total biaya yang dikeluarkan saat ini.",
+        "difficulty": "sulit"
       }
     ],
     "content/04_pelatihan-di-tempat-kerja.html": [
@@ -319,6 +488,45 @@
         "explanation": "Pelatihan umum memberi keamanan karier karena keterampilannya tetap bernilai di banyak tempat. Pelatihan spesifik hanya melindungi posisimu selama perusahaan itu masih ada.",
         "evidence_quote": "Sebaliknya, pelatihan umum memberikan **keamanan karier (*career security*)** karena keterampilan kamu tidak bergantung pada keberlangsungan satu perusahaan tertentu untuk mempertahankan nilai ekonomis di pasar kerja.",
         "difficulty": "sulit"
+      },
+      {
+        "question": "Atas dasar apa Gary Becker membedakan pelatihan umum dari pelatihan spesifik?",
+        "options": [
+          "Besarnya biaya langsung pelatihan untuk tiap pekerja",
+          "Lamanya pekerja mengikuti pelatihan di tempat kerja",
+          "Tingginya jenjang pendidikan formal peserta pelatihan",
+          "Mudahnya keterampilan dibawa ke perusahaan lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Becker memakai tingkat keteralihan, yaitu sejauh mana keterampilan tetap berguna ketika pekerja pindah perusahaan. Biaya dan lama pelatihan tidak menjadi dasar pembedanya.",
+        "evidence_quote": "memformulasikan perbedaan mendasar investasi ini berdasarkan tingkat keteralihannya (*transferability*) antarperusahaan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Selama pelatihan spesifik berlangsung, bagaimana perusahaan dan pekerja berbagi biayanya?",
+        "options": [
+          "Perusahaan membayar semua biaya langsung, pekerja digaji sedikit di atas produktivitas aslinya",
+          "Pekerja membayar semua biaya langsung, perusahaan menggajinya setara nilai produktivitas penuhnya",
+          "Perusahaan membayar sebagian besar biaya langsung, pekerja digaji sedikit di bawah produktivitas",
+          "Pekerja membayar sebagian besar biaya langsung, perusahaan menggantinya setelah pelatihan usai"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam model investasi bersama, perusahaan menanggung porsi terbesar pengeluaran langsung. Bagian pekerja berupa upah yang sedikit lebih rendah dari produktivitas aslinya selama masa pelatihan.",
+        "evidence_quote": "Perusahaan menanggung sebagian besar pengeluaran langsung, sementara pekerja menerima upah yang sedikit di bawah produktivitas aslinya selama pelatihan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan membiayai kursus IELTS untuk stafnya, lalu menaikkan gajinya setara produktivitas baru supaya ia tidak pindah. Apa akibatnya bagi perusahaan dalam pasar persaingan sempurna?",
+        "options": [
+          "Impas, karena biaya kursusnya tertutup kenaikan output",
+          "Rugi bersih, karena biaya kursusnya tidak tertutup",
+          "Untung, karena keahlian staf tidak laku di tempat lain",
+          "Untung, karena produktivitas staf kini melebihi upahnya"
+        ],
+        "answer_index": 1,
+        "explanation": "IELTS termasuk pelatihan umum, dan seluruh tambahan produktivitasnya sudah dibayarkan kepada staf sebagai kenaikan gaji. Biaya kursus pun menjadi kerugian karena tidak ada selisih yang tersisa untuk menutupnya.",
+        "evidence_quote": "Apabila perusahaan menaikkan gaji pekerja sekaligus menanggung biaya pelatihan, perusahaan akan mengalami kerugian bersih (*net loss*).",
+        "difficulty": "sulit"
       }
     ],
     "content/05_fungsi-upah-mincer.html": [
@@ -386,6 +594,71 @@
         "explanation": "Model dasar Mincer hanya melihat durasi tahun sekolah, jadi perbedaan kualitas institusi diabaikan. Ini salah satu keterbatasan yang disebut di bab ini.",
         "evidence_quote": "Satu tahun pendidikan di institusi terkemuka dihitung sama dengan satu tahun di sekolah berfasilitas minim pada model dasar.",
         "difficulty": "mudah"
+      },
+      {
+        "question": "Dua pekerja punya lama sekolah dan pengalaman yang sama, tetapi upahnya berbeda karena salah satunya memiliki jejaring sosial yang luas. Bagian mana dari persamaan dasar Mincer yang menampung perbedaan ini?",
+        "options": [
+          "Koefisien β1, yaitu imbal hasil dari pendidikan",
+          "Variabel E², yaitu efek non-linear pengalaman",
+          "Error term ε, yaitu variasi yang tidak teramati",
+          "Konstanta α, yaitu pendapatan dasar pekerja"
+        ],
+        "answer_index": 2,
+        "explanation": "Jejaring sosial tidak diukur oleh variabel sekolah maupun pengalaman, jadi pengaruhnya masuk ke error term. Bakat bawaan dan keberuntungan juga ditampung di sana.",
+        "evidence_quote": "Sisa variasi yang tidak teramati (*unobserved factors*), seperti bakat bawaan (*ability*), keberuntungan, atau jejaring sosial.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Apa yang membuat pendapatan pekerja mendatar atau menurun perlahan menjelang masa pensiun?",
+        "options": [
+          "Biaya peluang yang membesar dan masa studi yang memanjang",
+          "Keterampilan yang usang dan kapasitas fisik yang menurun",
+          "Keberuntungan yang berkurang dan jejaring yang menyempit",
+          "Mutu sekolah yang merosot dan tahun belajar yang berkurang"
+        ],
+        "answer_index": 1,
+        "explanation": "Depresiasi keterampilan dan turunnya kapasitas fisik menahan pertumbuhan upah di ujung karier. Keberuntungan serta jejaring sosial masuk ke faktor tak teramati, tanpa kaitan khusus dengan masa pensiun.",
+        "evidence_quote": "mendatar atau menurun perlahan saat mendekati masa pensiun akibat depresiasi keterampilan (*skill obsolescence*) dan penurunan kapasitas fisik.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang peneliti ingin memisahkan selisih upah akibat modal manusia dari selisih akibat diskriminasi pasar kerja. Apa yang ia lakukan pada model Mincer?",
+        "options": [
+          "Menghapus variabel pengalaman kerja dari persamaannya",
+          "Mengganti logaritma upah dengan nilai upah dalam rupiah",
+          "Menyamakan koefisien pendidikan untuk seluruh pekerja",
+          "Menambahkan variabel kontrol seperti gender atau wilayah"
+        ],
+        "answer_index": 3,
+        "explanation": "Variabel kontrol seperti gender atau wilayah membantu melihat selisih upah yang tersisa setelah modal manusia diperhitungkan. Menghapus pengalaman malah membuang salah satu ukuran modal manusia itu sendiri.",
+        "evidence_quote": "Peneliti memasukkan variabel kontrol tambahan (seperti gender atau wilayah) untuk memisahkan perbedaan upah yang disebabkan oleh modal manusia vs diskriminasi pasar kerja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pendidikan masuk ke model Mincer dalam bentuk linear terhadap logaritma upah. Apa artinya jika kamu membandingkan tambahan sekolah pada tahun ke-10 dan tahun ke-16?",
+        "options": [
+          "Persentase kenaikan upahnya lebih besar pada tahun ke-10",
+          "Persentase kenaikan upahnya lebih besar pada tahun ke-16",
+          "Persentase kenaikan upahnya sama pada kedua tahun tersebut",
+          "Jumlah rupiah kenaikan upahnya sama pada kedua tahun tersebut"
+        ],
+        "answer_index": 2,
+        "explanation": "Bentuk linear terhadap logaritma upah berarti setiap tahun sekolah menambah upah dengan persentase yang tetap. Jumlah rupiahnya bisa berbeda karena persentase itu dihitung dari upah yang sudah lebih tinggi.",
+        "evidence_quote": "Hal ini mengimplikasikan bahwa setiap tambahan satu tahun sekolah meningkatkan upah sebesar persentase yang konstan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Simulasi upah model Mincer memakai koefisien pendidikan 0,12, pengalaman 0,05, dan pengalaman kuadrat -0,0007. Dari dua lulusan SMA, satu menambah 4 tahun kuliah dan satu lagi langsung bekerja 4 tahun. Selama 4 tahun itu, tambahan upah siapa yang lebih besar?",
+        "options": [
+          "Yang bekerja, karena imbal hasil pengalaman tinggi di awal karier",
+          "Yang kuliah, karena imbal hasil sekolah per tahun lebih tinggi",
+          "Keduanya sama, karena tambahan waktunya sama-sama 4 tahun",
+          "Yang bekerja, karena pengalaman dihitung dua kali lewat kuadratnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Setiap tahun sekolah menambah upah sekitar 12%, sedangkan setiap tahun pengalaman menambah paling banyak sekitar 5%. Koefisien kuadrat yang negatif juga memperkecil hasil pengalaman, jadi tidak menambah nilainya.",
+        "evidence_quote": "Setiap tambahan satu tahun sekolah memberikan kenaikan upah rata-rata sebesar 12%.",
+        "difficulty": "sulit"
       }
     ],
     "content/06_tingkat-pengembalian-investasi-rate-of-return.html": [
@@ -466,6 +739,58 @@
         "explanation": "Kalau manfaat pribadinya sudah besar, orang umumnya rela menanggung biayanya sendiri. Jadi negara cukup memberi subsidi terbatas dan bisa memakai anggarannya untuk pendidikan yang manfaat sosialnya tinggi.",
         "evidence_quote": "Apabila manfaat pribadi sudah besar dan memberikan insentif finansial yang kuat bagi individu (seperti gelar MBA profesional atau spesialisasi tertentu), individu umumnya bersedia menanggung biayanya sendiri tanpa memerlukan subsidi besar dari negara.",
         "difficulty": "sedang"
+      },
+      {
+        "question": "Apa yang dimaksud dengan Internal Rate of Return (IRR) dalam investasi modal manusia?",
+        "options": [
+          "Porsi biaya pendidikan pribadi yang diganti oleh subsidi negara",
+          "Selisih gaji sebelum dan sesudah pelatihan dibagi lama studi",
+          "Suku bunga bank yang dipakai sebagai patokan biaya modal",
+          "Tingkat diskonto yang menyamakan nilai sekarang manfaat dan biaya"
+        ],
+        "answer_index": 3,
+        "explanation": "IRR adalah tingkat diskonto ketika nilai sekarang manfaat persis sama dengan nilai sekarang biaya, sehingga NPV bernilai nol. Suku bunga bank menjadi pembanding untuk menilai apakah angka itu menguntungkan.",
+        "evidence_quote": "yang menyamakan nilai sekarang (*present value*) dari manfaat masa depan dengan nilai sekarang dari biaya investasi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di banyak negara berkembang, mengapa pengembalian sosial pendidikan tinggi relatif lebih rendah daripada pengembalian pribadinya?",
+        "options": [
+          "Karena subsidi pemerintah untuk tiap mahasiswa besar",
+          "Karena biaya peluang mahasiswa ditanggung perusahaan",
+          "Karena selisih gaji lulusan perguruan tinggi sempit",
+          "Karena lulusannya cenderung pasif dalam demokrasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Subsidi per mahasiswa ikut dihitung sebagai biaya sosial, sehingga pengembalian bagi masyarakat menjadi lebih kecil. Selisih gaji lulusannya sendiri lebar, dan itu yang membuat pengembalian pribadinya besar.",
+        "evidence_quote": "Namun, pengembalian sosialnya relatif lebih rendah karena besarnya subsidi pemerintah per mahasiswa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siska lulus dari Coding Bootcamp dan bekerja sebagai Junior Software Developer. Mana yang termasuk pengembalian sosial dari investasinya?",
+        "options": [
+          "Gaji bulanannya naik menjadi Rp12.000.000",
+          "Kepuasan kerja dan status sosialnya meningkat",
+          "Biaya kursusnya tertutup dalam hitungan bulan",
+          "Perusahaannya melayani lebih banyak pengguna"
+        ],
+        "answer_index": 3,
+        "explanation": "Pengembalian sosial mencakup manfaat bagi masyarakat luas, misalnya perusahaan yang lebih efisien dan bisa melayani lebih banyak pengguna. Kenaikan gaji, titik impas, serta kepuasan kerja termasuk pengembalian pribadi Siska.",
+        "evidence_quote": "Perusahaan tempat Siska bekerja mengalami peningkatan efisiensi perangkat lunak, sehingga dapat melayani lebih banyak pengguna.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk satu mahasiswa, uang kuliah dan buku yang ia bayar Rp20 juta, gaji yang ia lepas Rp60 juta, dan subsidi pemerintah Rp40 juta. Berapa biaya yang masuk ke perhitungan pengembalian pribadi dan sosial?",
+        "options": [
+          "Pribadi Rp80 juta dan sosial Rp120 juta",
+          "Pribadi Rp60 juta dan sosial Rp100 juta",
+          "Pribadi Rp20 juta dan sosial Rp120 juta",
+          "Pribadi Rp80 juta dan sosial Rp40 juta"
+        ],
+        "answer_index": 0,
+        "explanation": "Biaya pribadi adalah biaya langsung ditambah biaya peluang, yaitu Rp80 juta. Biaya sosial menjumlahkan seluruh biaya pribadi itu dengan subsidi Rp40 juta sehingga menjadi Rp120 juta.",
+        "evidence_quote": "Biaya langsung pribadi + Biaya peluang (*opportunity cost*). | Total pengeluaran publik (subsidi) + Seluruh biaya pribadi.",
+        "difficulty": "sulit"
       }
     ],
     "content/07_modal-manusia-dan-pertumbuhan-ekonomi.html": [
@@ -559,6 +884,45 @@
         "explanation": "Keterampilan yang tidak di-update akan usang karena laju otomasi dan AI, dan ini disebut knowledge obsolescence.",
         "evidence_quote": "Keterampilan yang tidak diperbarui secara berkala akan kehilangan nilainya akibat laju otomasi dan kecerdasan buatan (AI).",
         "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam model Paul Romer, apa yang membuat pertumbuhan ekonomi bisa terus berlangsung?",
+        "options": [
+          "Kemajuan teknologi yang datang dari luar sistem ekonomi",
+          "Terciptanya ide-ide baru dari riset dan pengembangan",
+          "Melimpahnya bahan mentah untuk memenuhi permintaan ekspor",
+          "Penambahan unit mesin yang melampaui jumlah tenaga kerja"
+        ],
+        "answer_index": 1,
+        "explanation": "Romer menyoroti sektor riset dan pengembangan, tempat modal manusia menghasilkan desain, produk, dan gagasan baru. Anggapan bahwa teknologi datang dari luar sistem adalah ciri model Solow.",
+        "evidence_quote": "Selama penciptaan ide-ide baru terus berlangsung, pertumbuhan ekonomi terus berlangsung.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam rantai efek pengganda modal manusia, apa yang terjadi di antara naiknya keterampilan tenaga kerja dan bertambahnya investasi asing?",
+        "options": [
+          "Tenaga kerja terampil bermigrasi ke luar negeri",
+          "Anggaran pendidikan dan kesehatan mulai ditambah",
+          "Harga komoditas di pasar dunia menjadi stabil",
+          "Inovasi dan kapasitas industri ikut meningkat"
+        ],
+        "answer_index": 3,
+        "explanation": "Tenaga kerja yang lebih terampil mendorong inovasi dan kapasitas industri, lalu investasi asing ikut meningkat. Investasi pada pendidikan dan kesehatan berada di awal rantai, sebelum keterampilan naik.",
+        "evidence_quote": "Investasi pendidikan dan kesehatan meningkatkan keterampilan tenaga kerja, lalu meningkatkan inovasi dan kapasitas industri, lalu investasi asing atau FDI meningkat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kampus di sebuah negara meluluskan banyak ahli teori dasar, sementara pabriknya kekurangan teknisi dan analis data. Langkah Korea Selatan mana yang paling cocok ditiru untuk masalah ini?",
+        "options": [
+          "Menuntaskan pendidikan dasar bagi seluruh warganya",
+          "Merancang kurikulum vokasi bersama sektor manufaktur",
+          "Mendirikan konglomerasi teknologi berskala global",
+          "Mengandalkan ekspor komoditas tambang dan pertanian"
+        ],
+        "answer_index": 1,
+        "explanation": "Masalahnya adalah skill mismatch, yaitu keterampilan lulusan tidak selaras dengan kebutuhan industri. Kurikulum vokasi yang disusun bersama industri langsung menyasar celah itu, sedangkan ekspor komoditas adalah jalur Ghana.",
+        "evidence_quote": "Kurikulum vokasi dirancang bersama sektor manufaktur untuk memastikan keterampilan lulusan sesuai kebutuhan pasar kerja.",
+        "difficulty": "sulit"
       }
     ],
     "content/08_teori-sinyal-dan-penyaringan.html": [
@@ -626,6 +990,71 @@
         "explanation": "Saat gelar S1 sudah umum, gelar itu kurang bisa membedakan pelamar. Akibatnya orang mengejar S2 supaya tetap menonjol di pasar kerja.",
         "evidence_quote": "Ketika semakin banyak populasi memiliki gelar S1, nilai sinyal dari gelar tersebut menurun.",
         "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana Teori Modal Manusia menjelaskan upah lulusan yang lebih tinggi?",
+        "options": [
+          "Ijazah membuktikan potensi yang ada sejak awal",
+          "Produktivitas pekerja meningkat setelah belajar",
+          "Seleksi kampus menandakan ketahanan kerja tinggi",
+          "Gelar memudahkan perusahaan menyaring pelamar"
+        ],
+        "answer_index": 1,
+        "explanation": "Teori ini melihat pendidikan sebagai proses yang mengubah kapasitas seseorang, lalu upah naik mengikuti produktivitasnya. Penjelasan lewat ijazah sebagai bukti potensi berasal dari teori sinyal.",
+        "evidence_quote": "Upah meningkat karena produktivitas individu meningkat setelah belajar",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Jika pendidikan dilihat dari kacamata sinyal dan penyaringan, apa yang paling utama dari sebuah gelar?",
+        "options": [
+          "Tingkat kesulitan untuk meraihnya",
+          "Kesesuaian materi kuliah dengan pekerjaan",
+          "Banyaknya keterampilan teknis yang diajarkan",
+          "Besarnya subsidi publik yang diterimanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam pandangan ini kurikulum sekadar sarana, dan gelar berguna sebagai saringan karena sulit diraih. Kesesuaian materi lebih menentukan dalam pandangan Teori Modal Manusia.",
+        "evidence_quote": "Sekadar sarana (yang utama adalah tingkat kesulitan perolehan gelar)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rina mengambil gelar tambahan agar kualitasnya terlihat oleh perekrut. Sebuah perusahaan mensyaratkan gelar agar tidak perlu mengetes pelamar satu per satu. Disebut apa kedua tindakan itu?",
+        "options": [
+          "Rina melakukan screening, perusahaan melakukan signaling",
+          "Rina melakukan signaling, perusahaan melakukan screening",
+          "Keduanya melakukan signaling dengan alasan yang berbeda",
+          "Keduanya melakukan screening dengan alasan yang berbeda"
+        ],
+        "answer_index": 1,
+        "explanation": "Signaling dilakukan pelamar untuk menunjukkan kualitasnya, sedangkan screening dilakukan pemberi kerja untuk mengelompokkan pelamar. Keduanya sama-sama menjawab ketimpangan informasi di pasar kerja.",
+        "evidence_quote": "Individu berinvestasi dalam pendidikan untuk memberi sinyal kualitas mereka kepada pasar kerja demi mengatasi *information asymmetry*.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Andaikan pendidikan tinggi cuma berfungsi sebagai sinyal. Apa risiko dari subsidi publik yang besar untuk sektor itu?",
+        "options": [
+          "Pasar kerja kekurangan pelamar yang bergelar tinggi",
+          "Perusahaan beralih ke tes individual yang lebih mahal",
+          "Sumber daya masyarakat teralokasi secara tidak efisien",
+          "Biaya psikis belajar menjadi lebih berat bagi pelamar"
+        ],
+        "answer_index": 2,
+        "explanation": "Dana publik bisa terpakai untuk perlombaan mengejar gelar yang lebih tinggi tanpa kenaikan produktivitas riil. Perlombaan itu membuat orang terus mengambil gelar, jadi pelamar bergelar tinggi malah bertambah.",
+        "evidence_quote": "subsidi publik yang besar untuk pendidikan tinggi dapat memicu inefisiensi alokasi sumber daya secara sosial",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam realitas pasar kerja, bagaimana Teori Modal Manusia dan Teori Sinyal saling melengkapi?",
+        "options": [
+          "Pendidikan memberi keterampilan, ijazah membuktikannya ke pasar",
+          "Ijazah membentuk keterampilan, pendidikan menyaring para pelamar",
+          "Pendidikan membuka lowongan, ijazah menentukan jumlah pelamarnya",
+          "Ijazah menekan biaya kuliah, pendidikan menaikkan nilai sinyalnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Keterampilan teknis yang kamu peroleh adalah sisi modal manusianya, sedangkan ijazah memvalidasinya di mata pasar. Karena itu, kritik dari Teori Sinyal tidak berarti pendidikan kehilangan nilainya.",
+        "evidence_quote": "sementara ijazah dari institusi memberikan tiket dan validasi untuk membuktikan keterampilan tersebut kepada pasar",
+        "difficulty": "mudah"
       }
     ],
     "content/09_kesenjangan-modal-manusia-dan-ketimpangan-ekonomi.html": [
@@ -705,6 +1134,58 @@
         "answer_index": 2,
         "explanation": "Tanpa investasi pada pendidikan teknik, penduduk hanya punya keterampilan kasar, jadi saat komoditas jatuh mereka tidak bisa beralih ke pekerjaan lain.",
         "evidence_quote": "Ketika harga komoditas jatuh, wilayah ini jatuh ke dalam kemiskinan karena modal manusia mereka tidak cukup fleksibel untuk berpindah ke industri lain.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang anak mengalami kekurangan gizi kronis pada 1.000 hari pertama kehidupannya. Mengapa hal ini bisa menjadi hambatan ekonomi seumur hidup?",
+        "options": [
+          "Perkembangan otaknya terganggu sehingga ia sulit bersaing",
+          "Sekolahnya terhenti karena ia harus ikut mencari nafkah",
+          "Biaya pengobatannya menghabiskan seluruh aset keluarga",
+          "Lingkungannya kehilangan tenaga kerja yang produktif"
+        ],
+        "answer_index": 0,
+        "explanation": "Kekurangan gizi kronis pada masa awal membuat perkembangan otak tidak optimal, dan dampaknya terbawa sampai dewasa. Aset keluarga yang habis akibat sakit parah termasuk persoalan akses layanan kesehatan.",
+        "evidence_quote": "anak yang mengalami kekurangan gizi kronis di 1.000 hari pertama kehidupan akan memiliki perkembangan otak yang tidak optimal.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Anak A dan Anak B memiliki potensi kecerdasan yang sama, tetapi upah mereka di pasar kerja berbeda jauh. Apa penyebab yang ditunjukkan oleh perbandingan itu?",
+        "options": [
+          "Kapasitas otak bawaan mereka berbeda sejak dilahirkan",
+          "Biaya kesehatan salah satu keluarga ditanggung negara",
+          "Dukungan belajar dan gizi yang mereka terima berbeda",
+          "Harga komoditas di daerah asal mereka naik dan turun"
+        ],
+        "answer_index": 2,
+        "explanation": "Anak A tumbuh dengan perpustakaan, internet cepat, dan gizi baik, sedangkan Anak B kekurangan ketiganya. Potensi awal mereka setara, jadi perbedaan upah berasal dari investasi yang masuk selama mereka tumbuh.",
+        "evidence_quote": "Meskipun keduanya memiliki \"kapasitas otak\" awal yang sama, **investasi** yang masuk ke dalam diri mereka berbeda jauh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Modal manusia tinggi terus diwariskan di kalangan keluarga tertentu tanpa intervensi kebijakan yang tepat. Apa akibatnya bagi masyarakat?",
+        "options": [
+          "Modal manusia menyebar perlahan ke semua kelas sosial",
+          "Modal budaya memudar dan persaingan kerja makin setara",
+          "Kesenjangan antarwilayah menyempit seiring pergantian generasi",
+          "Struktur sosial makin kaku dan orang sulit naik kelas"
+        ],
+        "answer_index": 3,
+        "explanation": "Modal manusia akan mengelompok pada kelas sosial tertentu, sehingga mobilitas vertikal menjadi terbatas. Penyebaran yang lebih merata membutuhkan campur tangan kebijakan.",
+        "evidence_quote": "modal manusia akan mengelompok (*cluster*) pada kelas sosial tertentu dan memperkaku struktur masyarakat, sehingga mobilitas vertikal menjadi terbatas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama belajar daring di masa pandemi, seorang siswa memakai ponsel bergantian dengan adiknya dan sering kehilangan sinyal. Berdasarkan perkiraan para ekonom, risiko jangka panjang apa yang ia hadapi?",
+        "options": [
+          "Penurunan pendapatan masa depan akibat learning loss",
+          "Depresiasi keterampilan digital yang telah ia kuasai",
+          "Tingkat diskonto yang makin tinggi saat ia mulai bekerja",
+          "Modal budaya yang hilang karena jauh dari orang tuanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Keterbatasan perangkat dan sinyal bisa membuat capaian belajarnya hilang, dan kehilangan itu diperkirakan menurunkan pendapatan kelak. Dari sini terlihat bagaimana ketimpangan belajar hari ini bisa memperbesar ketimpangan ekonomi nanti.",
+        "evidence_quote": "Para ekonom memperkirakan bahwa *learning loss* ini berdampak pada penurunan pendapatan masa depan bagi generasi dari keluarga kurang mampu",
         "difficulty": "sulit"
       }
     ],
@@ -799,6 +1280,45 @@
         "explanation": "Berpindah dari kasir ke analis data berarti mempelajari keahlian baru, dan itulah definisi reskilling dalam bab ini.",
         "evidence_quote": "Negara harus memfasilitasi pekerja dewasa untuk melakukan **Reskilling** (mempelajari keahlian baru) dan **Upskilling** (meningkatkan keahlian yang ada) secara cepat, terjangkau, dan selaras dengan pergeseran industri.",
         "difficulty": "mudah"
+      },
+      {
+        "question": "Banyak calon pekerja memilih jurusan yang kurang relevan karena tidak tahu arah kebutuhan industri. Mengapa pemerintah dinilai mampu membantu mengatasi hal ini?",
+        "options": [
+          "Pemerintah dapat menyamakan kenaikan gaji untuk setiap jurusan",
+          "Pemerintah dapat menjadikan keahlian warga sebagai agunan di bank",
+          "Pemerintah dapat membatasi perusahaan yang merekrut karyawan pesaing",
+          "Pemerintah dapat mengumpulkan data dan memetakan kebutuhan kerja"
+        ],
+        "answer_index": 3,
+        "explanation": "Akar masalahnya adalah asimetri informasi, dan pemerintah punya wewenang serta kapasitas mengumpulkan data makroekonomi. Data itu dipakai untuk memproyeksikan kebutuhan tenaga kerja dan menyelaraskan kurikulum.",
+        "evidence_quote": "Pemerintah memiliki wewenang dan kapasitas pengumpulan data makroekonomi untuk memetakan proyeksi kebutuhan tenaga kerja serta menyelaraskan kurikulum pendidikan nasional",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemerintah ingin tiap pencari kerja bebas memilih sendiri program sertifikasi yang cocok dengan kariernya. Instrumen mana yang paling sesuai?",
+        "options": [
+          "Voucher Pelatihan",
+          "Beasiswa seperti LPDP",
+          "Direct Provision",
+          "Super Tax Deduction"
+        ],
+        "answer_index": 0,
+        "explanation": "Voucher menyalurkan dana yang terikat pada akun individu, sehingga penerimanya leluasa memilih program sertifikasi. Super Tax Deduction ditujukan bagi perusahaan, sedangkan LPDP membiayai studi magister dan doktoral.",
+        "evidence_quote": "Pemberian dana bantuan langsung yang terikat pada akun individu untuk memilih program sertifikasi sesuai kebutuhan karier mereka.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Anggaran negara terbatas, sementara ada usulan kuliah gratis bagi semua lulusan sekolah menengah dan usulan subsidi pelatihan teknis singkat. Bagaimana sebaiknya pembuat kebijakan menentukan pilihannya?",
+        "options": [
+          "Membagi rata anggaran agar kedua pilihan terdanai",
+          "Menimbang struktur ekonomi dan kesenjangan keahlian",
+          "Mengutamakan kuliah karena jenjangnya lebih tinggi",
+          "Mengutamakan pelatihan karena durasinya lebih singkat"
+        ],
+        "answer_index": 1,
+        "explanation": "Pilihan terbaik bergantung pada struktur ekonomi nasional, kesenjangan keahlian di pasar kerja, dan efisiensi pelaksanaannya. Jenjang atau durasi program saja belum menunjukkan mana yang tingkat pengembalian sosialnya lebih tinggi.",
+        "evidence_quote": "Pilihan terbaik bergantung pada struktur ekonomi nasional, tingkat kesenjangan keahlian di pasar kerja, serta efisiensi eksekusi dari instrumen yang dipilih.",
+        "difficulty": "sulit"
       }
     ],
     "content/11_modal-manusia-di-era-ekonomi-digital-dan-ai.html": [
@@ -866,6 +1386,71 @@
         "explanation": "Eksekusi gambar dasar sekarang banyak dibantu AI, jadi yang membedakan desainer adalah selera estetika dan arahan kreatifnya. Kecepatan menggambar manual jadi kurang menentukan.",
         "evidence_quote": "Modal manusia desainer berpindah dari kecepatan teknis mengeksekusi gambar menuju visi estetika dan pengarahan kreatif.",
         "difficulty": "sedang"
+      },
+      {
+        "question": "Dari pekerjaan sehari-hari di kantor, mana yang paling cenderung digantikan oleh AI?",
+        "options": [
+          "Bernegosiasi dengan mitra dalam kontrak besar",
+          "Memimpin tim yang sedang kehilangan semangat",
+          "Merancang gagasan baru untuk layanan pelanggan",
+          "Merekap data penjualan dan membuat laporannya"
+        ],
+        "answer_index": 3,
+        "explanation": "AI cenderung mengambil alih tugas rutin kognitif tingkat dasar seperti rekapitulasi data dan laporan sederhana. Kepemimpinan dan negosiasi tingkat tinggi sulit ditiru AI, sedangkan pekerja yang kreatif justru diperkuat olehnya.",
+        "evidence_quote": "Teknologi AI cenderung menggantikan tugas-tugas rutin kognitif tingkat dasar (seperti rekapitulasi data atau penyusunan laporan sederhana).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Ketika banyak informasi bisa didapat seketika lewat AI, kemampuan apa yang menjadi jauh lebih bernilai?",
+        "options": [
+          "Mengajukan pertanyaan tepat dan menyintesis jawaban",
+          "Mengerjakan tugas rutin dengan cepat dan tanpa salah",
+          "Mengingat fakta sebanyak mungkin tanpa bantuan mesin",
+          "Menguasai satu bidang lewat sekali belajar di awal karier"
+        ],
+        "answer_index": 0,
+        "explanation": "Fakta kini mudah diperoleh, jadi nilai lebihmu ada pada cara bertanya dan mengolah jawabannya. Hafalan dan pengerjaan tugas rutin makin mudah dibantu mesin.",
+        "evidence_quote": "kemampuan mengajukan pertanyaan yang tepat (*prompt engineering*) dan menyintesis jawaban menjadi jauh lebih bernilai daripada sekadar kemampuan menghafal fakta.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam analogi pilot dan autopilot, apa yang terjadi pada modal manusia sang pilot?",
+        "options": [
+          "Bergeser ke penulisan kode untuk sistem autopilotnya",
+          "Hilang karena algoritma sudah mengambil alih semua fungsinya",
+          "Tetap bertumpu pada keterampilan memutar tuas manual",
+          "Bergeser ke pengawasan sistem dan keputusan darurat"
+        ],
+        "answer_index": 3,
+        "explanation": "Autopilot mengurangi kerja manual, sementara pilot kini mengawasi sistem, menangani krisis, dan memutuskan saat darurat. Fungsi itu belum bisa digantikan sepenuhnya oleh algoritma, jadi perannya tetap dibutuhkan.",
+        "evidence_quote": "modal manusia sang pilot kini bergeser dari memutar tuas secara manual setiap detik ke arah pengawasan sistem, pengambilan keputusan darurat yang kompleks, serta manajemen krisis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pelatihan teknologi tinggi di sebuah negara terkumpul pada pekerja kota besar. Arah kebijakan apa yang diperlukan agar digital divide tidak makin lebar?",
+        "options": [
+          "Program belajar seumur hidup yang terbuka bagi semua pekerja",
+          "Pembatasan penggunaan AI sampai semua daerah siap memakainya",
+          "Penguatan pendidikan formal sebagai bekal sekali di awal karier",
+          "Pelatihan lanjutan yang diutamakan bagi pekerja paling terampil"
+        ],
+        "answer_index": 0,
+        "explanation": "Kesenjangan melebar ketika akses teknologi dan pelatihan terkumpul pada kelompok tertentu, jadi aksesnya perlu dibuka untuk seluruh tingkatan tenaga kerja. Bekal sekali di awal karier tidak lagi cukup karena keterampilan perlu terus diperbarui.",
+        "evidence_quote": "Kebijakan publik perlu mengarah pada penyediaan akses program *lifelong learning* yang inklusif untuk seluruh tingkatan tenaga kerja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu membangun aplikasi dengan bantuan AI Assistant dan berperan sebagai System Architect. Pembagian kerja mana yang sesuai dengan peran itu?",
+        "options": [
+          "AI menafsirkan hasil akhir, kamu menyiapkan boilerplate aplikasinya",
+          "AI menetapkan parameter etis, kamu menulis kode dasar secara manual",
+          "AI menghasilkan kode dasar, kamu mengarahkan logika bisnis aplikasinya",
+          "AI mengarahkan logika bisnis, kamu menangani algoritma dan optimasi"
+        ],
+        "answer_index": 2,
+        "explanation": "Kode dasar bisa dihasilkan AI, sedangkan arah logika bisnis, pengujian keamanan, dan parameter etis menjadi tanggung jawabmu. Pembagian lain menyerahkan penilaian kepada AI dan menyisakan untukmu pekerjaan yang justru bisa dibantu AI.",
+        "evidence_quote": "Berperan sebagai *System Architect*: mengarahkan logika bisnis dan pengujian keamanan, menetapkan parameter etis, serta menafsirkan hasil",
+        "difficulty": "sulit"
       }
     ]
   }

@@ -66,6 +66,71 @@
         "explanation": "Koping adalah upaya sadar lewat pikiran atau perilaku untuk mengelola tuntutan yang membebani. Menulis jurnal dengan sengaja memenuhi syarat itu, sedangkan pilihan lain adalah reaksi otomatis tubuh.",
         "evidence_quote": "didefinisikan sebagai upaya sadar, baik melalui pemikiran maupun perilaku, yang dilakukan untuk mengelola tuntutan internal atau eksternal yang dianggap membebani.",
         "difficulty": "sulit"
+      },
+      {
+        "question": "Stres digambarkan seperti tegangan pada senar gitar. Gagasan apa yang disampaikan gambaran itu?",
+        "options": [
+          "Tegangan diperlukan, tetapi yang berlebihan merusak",
+          "Tegangan yang makin kencang membuat nada makin indah",
+          "Tegangan tidak memengaruhi bunyi maupun kekuatan senar",
+          "Tegangan perlu dihapus supaya senar bisa berbunyi"
+        ],
+        "answer_index": 0,
+        "explanation": "Senar tanpa tegangan tidak menghasilkan nada, sedangkan senar yang ditarik terlalu kencang akan putus. Begitu pula stres, yang tetap punya guna selama kadarnya tidak berlebihan.",
+        "evidence_quote": "Jika tidak ada tegangan sama sekali, ia tidak akan menghasilkan nada. Namun, jika ditarik terlalu kencang, ia akan putus.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam istilah psikologis, stres sering dilihat sebagai ketidakseimbangan antara tuntutan dan apa?",
+        "options": [
+          "Harapan yang dimiliki orang lain",
+          "Waktu luang yang tersisa setiap hari",
+          "Kemampuan yang kita rasa kita miliki",
+          "Imbalan yang kita terima nantinya"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang dibandingkan dengan tuntutan adalah kemampuan yang kita rasa kita miliki untuk mengatasinya. Jadi, penilaianmu terhadap kemampuan sendiri ikut berperan dalam munculnya stres.",
+        "evidence_quote": "stres sering dilihat sebagai ketidakseimbangan antara tuntutan yang kita hadapi dan kemampuan yang kita rasa kita miliki untuk mengatasinya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Stres yang tidak dikelola menumpuk seperti bunga utang di bank. Kebiasaan mana yang sejalan dengan cara mencicil tekanan itu?",
+        "options": [
+          "Menyisihkan waktu setiap hari untuk berolahraga",
+          "Membiarkan tekanan sampai reda dengan sendirinya",
+          "Mengurus tekanan saat keadaan sudah gawat",
+          "Menunggu libur panjang untuk memulihkan diri"
+        ],
+        "answer_index": 0,
+        "explanation": "Koping yang sehat mencicil tekanan sedikit demi sedikit setiap hari, misalnya lewat olahraga. Kalau kamu menunda atau membiarkannya, tekanan itu terus menumpuk.",
+        "evidence_quote": "Koping yang sehat membantu kita mencicil tekanan tersebut setiap hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andi mendapat tugas mendadak yang harus selesai dalam 24 jam. Tiga jam pertama ia habiskan untuk mengeluh di media sosial dan makan berlebihan. Mengapa koping itu merugikannya?",
+        "options": [
+          "Ia terpaksa bekerja tanpa jeda istirahat",
+          "Ia menganggap tugas itu sebagai tantangan besar",
+          "Ia makin lelah dan sisa waktunya makin sedikit",
+          "Ia membagi tugas ke dalam terlalu banyak bagian"
+        ],
+        "answer_index": 2,
+        "explanation": "Cara Andi menenangkan diri justru menguras tenaga dan waktu, sehingga hasil kerjanya buruk. Membagi tugas dan merasa tertantang adalah cara Budi, yang selesai tepat waktu.",
+        "evidence_quote": "Akibatnya, ia semakin lelah, waktu tersisa sedikit, dan hasil kerjanya buruk.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Awalnya kamu gugup menjelang lomba, tetapi bersemangat dan berlatih lebih baik. Lalu tuntutan datang terus tanpa henti sampai kamu kelelahan dan merasa tidak berdaya. Disebut apa kedua keadaan itu secara berurutan?",
+        "options": [
+          "Mula-mula eustress, kemudian distress",
+          "Keduanya distress dengan durasi berbeda",
+          "Keduanya eustress dengan kadar berbeda",
+          "Mula-mula distress, kemudian eustress"
+        ],
+        "answer_index": 0,
+        "explanation": "Gugup yang memberi semangat dan meningkatkan kinerja adalah ciri eustress. Kelelahan dan rasa tidak berdaya adalah ciri distress, jadi dampaknya pada dirimu yang menjadi pembeda.",
+        "evidence_quote": "Menurunkan produktivitas, menyebabkan kelelahan, dan memicu perasaan tidak berdaya.",
+        "difficulty": "sulit"
       }
     ],
     "content/02_memahami-sistem-saraf-fight-or-flight.html": [
@@ -146,6 +211,58 @@
         "explanation": "Tubuh sudah menyiapkan energi untuk melawan atau lari, padahal tidak ada ancaman fisik di ruang rapat. Energi yang tidak tersalurkan itu muncul sebagai kecemasan dan gerakan gelisah.",
         "evidence_quote": "Karena tidak ada bahaya fisik langsung untuk dilawan, akumulasi energi ini berubah menjadi rasa cemas atau gerakan gelisah (seperti kaki yang bergoyang-goyang).",
         "difficulty": "sulit"
+      },
+      {
+        "question": "Sistem simpatik dan parasimpatik biasanya saling menyeimbangkan. Apa yang terjadi pada keseimbangan itu saat stres melanda?",
+        "options": [
+          "Bergeser ke arah sistem simpatik",
+          "Bertahan karena keduanya sama kuat",
+          "Bergeser ke arah sistem parasimpatik",
+          "Terhenti karena keduanya beristirahat"
+        ],
+        "answer_index": 0,
+        "explanation": "Saat stres, pedal gas tubuh lebih dominan, sehingga keseimbangan bergeser ke sistem simpatik. Sistem parasimpatik mengambil alih setelah ancaman berlalu.",
+        "evidence_quote": "Saat stres melanda, keseimbangan ini bergeser ke arah sistem simpatik.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Ketika ancaman terdeteksi, hati melepaskan cadangan glukosa. Untuk apa glukosa itu?",
+        "options": [
+          "Penurun kadar adrenalin dalam darah",
+          "Sumber energi yang tersedia seketika",
+          "Pelebar saluran udara di paru-paru",
+          "Penajam penglihatan lewat pupil mata"
+        ],
+        "answer_index": 1,
+        "explanation": "Gula darah yang dilepaskan hati menjadi sumber energi instan untuk menghadapi ancaman. Pupil dan bronkiolus juga berubah saat itu, tetapi tugasnya berkaitan dengan cahaya dan oksigen.",
+        "evidence_quote": "Melepaskan cadangan glukosa (gula darah) sebagai sumber energi instan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Rapat yang menegangkan baru saja usai. Perubahan tubuh mana yang menandakan sistem parasimpatik mulai mengambil alih?",
+        "options": [
+          "Detak jantung melambat dan pencernaan aktif lagi",
+          "Pupil mata membesar dan saluran udara melebar",
+          "Adrenalin meningkat dan pencernaan terhambat",
+          "Glukosa dilepaskan dan detak jantung meningkat pesat"
+        ],
+        "answer_index": 0,
+        "explanation": "Sistem parasimpatik bekerja seperti rem, yaitu memperlambat jantung dan menghidupkan lagi pencernaan. Pupil yang membesar, adrenalin yang naik, dan pelepasan glukosa adalah tanda sistem simpatik.",
+        "evidence_quote": "Mengaktifkan kembali sistem pencernaan dan kelenjar ludah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jantungmu berdebar kencang sebelum wawancara di kantor yang aman. Cara pandang mana yang dapat membantumu merasa lebih tenang?",
+        "options": [
+          "Tubuhku gagal bekerja sebagaimana seharusnya",
+          "Tubuhku sedang menyiapkan energi untuk tantangan",
+          "Tubuhku memberi tanda bahwa nyawaku terancam",
+          "Tubuhku sedang kehabisan energi untuk berjuang"
+        ],
+        "answer_index": 1,
+        "explanation": "Debar jantung karena stres adalah proses biologis otomatis yang menyiapkan energi. Memahaminya dengan cara ini dapat membantu kamu merasa lebih tenang dan terkendali.",
+        "evidence_quote": "Tubuhku sedang menyiapkan energi untuk menghadapi tantangan. Tidak ada bahaya nyata di sini.",
+        "difficulty": "sedang"
       }
     ],
     "content/03_mindfulness-seni-menyadari-momen-kini.html": [
@@ -212,6 +329,71 @@
         "answer_index": 1,
         "explanation": "Kritik atasan adalah fakta, sedangkan \"dipecat\" hanya skenario buatan pikiran. Dengan memisahkannya, kamu bisa merespons berdasarkan fakta tanpa terbawa emosi.",
         "evidence_quote": "Kamu memisahkan antara **fakta** (kritikan atasan) dan **cerita** (pikiran bahwa kamu akan dipecat).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sambil makan siang, kamu tiba-tiba teringat kesalahan kemarin. Tanggapan mana yang memenuhi kedua pilar mindfulness, yaitu fokus pada saat ini dan tanpa penilaian?",
+        "options": [
+          "Menyalahkan diri, lalu memikirkan cara menebusnya nanti malam",
+          "Menegur diri karena melamun, lalu kembali merasakan makanan",
+          "Menyadari pikiran itu, lalu kembali merasakan makanan",
+          "Memaklumi pikiran itu, lalu terus mengenang kejadian kemarin"
+        ],
+        "answer_index": 2,
+        "explanation": "Menyadari pikiran tanpa menghukum diri memenuhi pilar tanpa penilaian, dan kembali merasakan makanan memenuhi pilar saat ini. Menegur diri masih menghakimi, sedangkan terus mengenang membuatmu tinggal di masa lalu.",
+        "evidence_quote": "katakanlah, \"Oh, aku menyadari ada pikiran tentang masa lalu yang muncul.\" Berikan label, lalu lepaskan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Mindfulness diibaratkan otot mental. Mengapa ia perlu dilatih secara rutin?",
+        "options": [
+          "Supaya tubuh tidak mudah merasa pegal",
+          "Supaya durasi latihannya bisa terus bertambah",
+          "Supaya stres berat tidak datang lagi",
+          "Supaya cukup kuat saat stres berat datang"
+        ],
+        "answer_index": 3,
+        "explanation": "Seperti otot, kemampuan ini perlu dilatih lebih dulu agar siap dipakai ketika stres berat datang. Latihan itu tidak menjanjikan bahwa stres berat akan berhenti datang.",
+        "evidence_quote": "Mindfulness adalah \"otot\" mental; ia perlu dilatih agar kuat saat stres berat benar-benar datang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dengan metode S.T.O.P, kamu sudah berhenti, mengambil napas, dan mengamati perasaanmu. Apa langkah penutupnya?",
+        "options": [
+          "Menghentikan seluruh pekerjaan sampai besok",
+          "Melanjutkan kegiatan dengan kesadaran baru",
+          "Mencari penyebab munculnya emosi tadi",
+          "Mencatat emosi yang dominan dalam jurnal"
+        ],
+        "answer_index": 1,
+        "explanation": "Huruf P berarti Proceed, yaitu melanjutkan aktivitas dengan kesadaran yang baru. Teknik ini hanya jeda sejenak, jadi kamu tidak perlu menghentikan pekerjaan sampai besok.",
+        "evidence_quote": "**P (Proceed):** Lanjutkan aktivitasmu dengan kesadaran yang baru.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dari sisi biologis, apa yang dilatih lewat praktik mindfulness yang konsisten?",
+        "options": [
+          "Amigdala untuk makin aktif saat kita stres",
+          "Amigdala untuk menggantikan peran pusat logika",
+          "Korteks prefrontal untuk memperkuat rasa takut",
+          "Korteks prefrontal untuk memegang kendali diri"
+        ],
+        "answer_index": 3,
+        "explanation": "Korteks prefrontal adalah pusat logika dan kendali diri, dan bagian inilah yang dilatih untuk memegang kendali. Amigdala adalah pusat emosi atau rasa takut yang menjadi sangat aktif saat kita stres.",
+        "evidence_quote": "kita melatih **korteks prefrontal** (*prefrontal cortex*, pusat logika dan kendali diri) untuk mengambil alih kendali",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu ingin mengubah perjalanan kaki ke kantor menjadi latihan mindfulness. Apa yang sebaiknya kamu lakukan?",
+        "options": [
+          "Mengingat lagi obrolan yang keliru kemarin",
+          "Merasakan gesekan telapak kaki dengan tanah",
+          "Menyusun rencana makan malam di sepanjang jalan",
+          "Menonton video supaya jarak terasa pendek"
+        ],
+        "answer_index": 1,
+        "explanation": "Merasakan sentuhan kaki dengan tanah menjaga perhatianmu pada apa yang terjadi sekarang. Rencana nanti malam, obrolan kemarin, dan video membawa pikiran pergi dari momen itu.",
+        "evidence_quote": "Rasakan gesekan telapak kaki dengan lantai atau tanah.",
         "difficulty": "sedang"
       }
     ],
@@ -280,6 +462,71 @@
         "explanation": "Satu siklus napas memberimu waktu jeda, jadi kamu tidak langsung bereaksi mengikuti impuls emosi.",
         "evidence_quote": "Ini memberi jeda antara impuls emosional dan tindakan.",
         "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu baru mulai mencoba teknik 4-7-8 dan belum tahu reaksi tubuhmu. Pada keadaan mana latihan ini harus dihindari?",
+        "options": [
+          "Saat akan tidur, karena detak jantung bisa naik",
+          "Saat tersinggung, karena napas bisa makin pendek",
+          "Saat duduk tegak, karena punggung bisa pegal",
+          "Saat menyetir, karena bisa timbul sedikit pusing"
+        ],
+        "answer_index": 3,
+        "explanation": "Penyesuaian pola napas bisa menyebabkan sedikit pusing pada awalnya. Karena itu, jangan berlatih sambil menyetir atau mengoperasikan mesin berat sampai kamu tahu pasti bagaimana tubuhmu bereaksi.",
+        "evidence_quote": "**jangan pernah** melakukannya saat sedang menyetir atau mengoperasikan mesin berat sampai kamu tahu pasti bagaimana tubuhmu bereaksi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa fungsi tahap menahan napas selama 7 hitungan?",
+        "options": [
+          "Mempercepat irama napas serta detak jantung",
+          "Membuang karbon dioksida sebanyak mungkin dari darah",
+          "Memperpanjang jeda dan memperlambat ritme napas",
+          "Mengisi paru-paru melalui hidung dan mulut"
+        ],
+        "answer_index": 2,
+        "explanation": "Menahan napas memberi jeda yang lebih panjang sehingga ritme pernapasan melambat. Membuang terlalu banyak karbon dioksida adalah akibat napas pendek dan cepat saat cemas.",
+        "evidence_quote": "Menahan napas memperpanjang jeda dan memperlambat ritme pernapasan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Saat berlatih, kamu diajak merasakan udara yang sejuk ketika masuk dan hangat ketika keluar. Apa gunanya?",
+        "options": [
+          "Membantu mengukur kadar oksigen di dalam darah",
+          "Membantu menjaga ujung lidah di belakang gigi atas",
+          "Membantu mengingat jumlah siklus yang sudah selesai",
+          "Membantu memusatkan pikiran pada momen saat ini"
+        ],
+        "answer_index": 3,
+        "explanation": "Perbedaan suhu udara adalah detail kecil yang membuat perhatianmu tertuju pada apa yang sedang terjadi. Posisi lidah dan hitungan siklus punya petunjuk sendiri.",
+        "evidence_quote": "Detail kecil ini membantu memfokuskan pikiranmu pada momen saat ini.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah sekali mencoba 4-7-8, kamu merasa lebih tenang. Bagaimana latihan ini sebaiknya diteruskan?",
+        "options": [
+          "Sebulan sekali supaya sistem saraf sempat pulih",
+          "Sewaktu-waktu saja ketika panik sudah memuncak",
+          "Secara berkala, setidaknya dua kali dalam sehari",
+          "Sekali seminggu dengan siklus sebanyak mungkin"
+        ],
+        "answer_index": 2,
+        "explanation": "Manfaatnya bisa terasa segera, tetapi teknik ini bekerja paling baik sebagai latihan kumulatif. Karena itu, lakukan setidaknya dua kali sehari.",
+        "evidence_quote": "Lakukan setidaknya dua kali sehari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengosongkan napas, menarik napas lewat mulut selama 4 hitungan, menahannya selama 7 hitungan, lalu mengembuskannya lewat mulut selama 8 hitungan. Apa yang perlu ia perbaiki?",
+        "options": [
+          "Embusan napasnya seharusnya 4 hitungan",
+          "Tarikan napasnya seharusnya lewat hidung",
+          "Tahanan napasnya seharusnya 8 hitungan",
+          "Embusan napasnya seharusnya lewat hidung"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada tahap menarik napas, mulut ditutup dan udara masuk lewat hidung. Hitungannya sudah sesuai, dan embusan memang dilakukan lewat mulut dengan suara desis.",
+        "evidence_quote": "**Tutup mulut dan tarik napas** dengan tenang melalui hidung dalam hitungan **4**.",
+        "difficulty": "sulit"
       }
     ],
     "content/05_grounding-teknik-membumi-saat-panik.html": [
@@ -373,6 +620,45 @@
         "explanation": "Seperti jangkar, grounding tidak menghentikan badai panik seketika. Ia menjagamu tetap stabil sampai kondisi kembali tenang.",
         "evidence_quote": "Jangkar menjaga perahu tetap stabil dan tidak terbawa arus hingga cuaca kembali tenang.",
         "difficulty": "sulit"
+      },
+      {
+        "question": "Serangan panikmu berulang dan mulai mengganggu aktivitas harian, walaupun kamu rajin berlatih grounding. Langkah apa yang disarankan?",
+        "options": [
+          "Menunggu beberapa bulan sampai tubuh menjadi terbiasa",
+          "Mengganti latihan indra dengan menggenggam es batu",
+          "Memperpanjang latihan sampai serangan panik tidak muncul",
+          "Mempertimbangkan konsultasi ke psikolog atau psikiater"
+        ],
+        "answer_index": 3,
+        "explanation": "Grounding berfungsi sebagai langkah awal untuk meredakan serangan panik. Kalau serangannya berulang dan mengganggu kegiatan harian, pertimbangkan bantuan profesional kesehatan mental.",
+        "evidence_quote": "Apabila kamu mengalami serangan panik yang berulang dan mengganggu aktivitas harian, pertimbangkan untuk berkonsultasi dengan profesional kesehatan mental",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rasa cemas membuat tubuhmu seperti melayang. Apa gunanya menghentakkan telapak kaki ke lantai dengan mantap?",
+        "options": [
+          "Memberi sinyal bahwa pijakanmu aman dan nyata",
+          "Memancing ingatan tentang tempat yang tenang",
+          "Menguras tenaga supaya tubuhmu cepat tertidur",
+          "Mempercepat detak jantung supaya kamu waspada"
+        ],
+        "answer_index": 0,
+        "explanation": "Hentakan kaki memberi otak sinyal fisik yang kuat bahwa kamu berdiri di permukaan yang aman dan nyata. Saat melakukannya, rasakan pijakan yang kokoh di bawah telapak kakimu.",
+        "evidence_quote": "menghentakkan kaki memberikan sinyal fisik yang kuat kepada otak bahwa kamu berdiri di atas permukaan yang aman dan nyata",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di ruang tunggu, kamu sudah mengamati lima benda dan merasakan empat tekstur dengan metode 5-4-3-2-1. Apa yang kamu lakukan berikutnya?",
+        "options": [
+          "Menghirup tiga aroma, misalnya kopi dan teh",
+          "Mendengarkan tiga suara, misalnya detak jam",
+          "Meresapi satu rasa, misalnya sisa rasa teh",
+          "Mendengarkan dua suara, misalnya mesin AC"
+        ],
+        "answer_index": 1,
+        "explanation": "Setelah penglihatan (5) dan sentuhan (4), giliran pendengaran dengan tiga suara. Setelah itu, barulah kamu mencium dua aroma dan meresapi satu rasa.",
+        "evidence_quote": "**Pendengaran (3)** | Suara sekitar | Mendengarkan detak jam, mesin AC, atau lalu lintas di kejauhan",
+        "difficulty": "mudah"
       }
     ],
     "content/06_restrukturisasi-kognitif-dan-manajemen-pikiran.html": [
@@ -453,6 +739,58 @@
         "explanation": "Uji hipotesis berarti mengetes keyakinanmu dengan pengalaman nyata. Mulai dari kelompok kecil memberi kamu data asli tentang kemampuanmu.",
         "evidence_quote": "cobalah bicara di depan kelompok kecil terlebih dahulu untuk mengumpulkan data nyata.",
         "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu menerima banyak komentar baik dan satu kritik, lalu sepanjang hari kritik itu saja yang kamu pikirkan. Perangkap pikiran mana yang paling sesuai?",
+        "options": [
+          "Pemikiran Hitam-Putih",
+          "Katastrofisasi",
+          "Membaca Pikiran",
+          "Filter Mental"
+        ],
+        "answer_index": 3,
+        "explanation": "Filter Mental membuat kamu terpaku pada satu detail negatif dan mengabaikan hal positif lainnya. Katastrofisasi berbeda karena berisi dugaan bahwa skenario terburuk akan terjadi.",
+        "evidence_quote": "Hanya fokus pada satu detail negatif dan mengabaikan semua hal positif lainnya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang yakin atasannya membenci hasil kerjanya, lalu ia menunda revisi karena takut salah lagi. Dalam Model ABCDE, tindakan menunda itu termasuk apa?",
+        "options": [
+          "Kejadian Pemicu, yaitu fakta yang objektif",
+          "Penyanggahan, yaitu tantangan bagi pikiran",
+          "Konsekuensi, yaitu akibat pikiran otomatis",
+          "Keyakinan, yaitu pikiran yang langsung muncul"
+        ],
+        "answer_index": 2,
+        "explanation": "Langkah C mencatat apa yang kamu rasakan dan lakukan akibat pikiran otomatis, termasuk menunda pekerjaan. Dugaan bahwa atasan membenci hasil kerjanya termasuk langkah B.",
+        "evidence_quote": "Merasa cemas berlebihan, jantung berdebar, dan menunda mengerjakan revisi karena takut salah lagi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu gelisah karena acaramu mungkin saja gagal. Pertanyaan mana yang paling membantumu menimbang apakah kekhawatiran itu masuk akal?",
+        "options": [
+          "Seberapa buruk akibatnya kalau gagal nanti?",
+          "Seberapa besar peluang kegagalan itu terjadi?",
+          "Siapa yang akan kecewa kalau acaranya gagal?",
+          "Mengapa kegagalan sering menimpa diriku?"
+        ],
+        "answer_index": 1,
+        "explanation": "Sesuatu yang mungkin terjadi belum tentu berpeluang besar untuk terjadi, jadi yang perlu kamu tanyakan adalah peluangnya. Membayangkan akibat terburuk justru mendekati katastrofisasi.",
+        "evidence_quote": "Sesuatu mungkin saja terjadi (bisa terjadi), tetapi apakah itu *sangat mungkin* (probabilitas tinggi) terjadi?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah satu programnya bermasalah, seseorang berpikir, \"Aku memang tidak layak bekerja di sini.\" Kalimat mana yang paling cocok sebagai langkah E (Keyakinan Baru yang Efektif)?",
+        "options": [
+          "Aku membuat satu kesalahan, dan aku bisa memperbaikinya",
+          "Aku yakin rekan kerjaku diam-diam sudah menganggapku gagal",
+          "Aku memang ceroboh, jadi tugas berikutnya lebih baik kutolak",
+          "Aku pekerja terbaik di sini, jadi kesalahan itu tidak berarti"
+        ],
+        "answer_index": 0,
+        "explanation": "Langkah E mengganti pikiran lama dengan perspektif yang lebih seimbang. Kalimat ini mengakui kesalahan sekaligus melihat jalan perbaikannya, sedangkan memuji diri sambil meremehkan masalah lebih dekat dengan pemikiran positif yang buta.",
+        "evidence_quote": "Ganti pikiran lama dengan perspektif yang lebih seimbang.",
+        "difficulty": "sulit"
       }
     ],
     "content/07_regulasi-emosi-dan-penyaluran-perasaan.html": [
@@ -507,6 +845,84 @@
         "explanation": "Saat menulis, perasaan dan pikiran yang masih kabur harus diubah jadi kata-kata yang jelas. Karena itu kamu bisa mendapatkan kejelasan kognitif.",
         "evidence_quote": "Menulis jurnal (*journaling*) merupakan salah satu mekanisme koping (*coping mechanism*) yang efektif karena memaksa otak memproses ide abstrak menjadi struktur bahasa yang nyata.",
         "difficulty": "mudah"
+      },
+      {
+        "question": "Emosi diibaratkan air di balik bendungan. Apa yang bisa terjadi kalau emosi terus ditekan tanpa penyaluran?",
+        "options": [
+          "Emosi mengendap lalu hilang perlahan",
+          "Emosi meluap dan menimbulkan kerusakan",
+          "Emosi berubah menjadi pikiran yang jernih",
+          "Emosi menjadi lebih mudah diberi nama"
+        ],
+        "answer_index": 1,
+        "explanation": "Seperti air yang debitnya terlalu besar, emosi yang terus ditekan akan meluap dan merusak. Karena itu, emosi perlu dikelola dan disalurkan secara memadai.",
+        "evidence_quote": "jika terus ditekan tanpa penyaluran memadai akan meluap dan menimbulkan kerusakan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pikiranmu penuh sesak dan kamu ingin mencoba brain dump. Cara menulis mana yang sesuai dengan teknik itu?",
+        "options": [
+          "Menuliskan semua isi pikiran tanpa menyuntingnya",
+          "Menuliskan tiga hal kecil yang disyukuri hari ini",
+          "Menuliskan isi pikiran dengan struktur yang rapi",
+          "Menuliskan bagian yang pantas dibaca orang lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Brain dump mengalirkan seluruh isi pikiran ke kertas tanpa memusingkan tata bahasa, struktur, atau sensor. Mencatat tiga hal yang disyukuri adalah teknik lain, yaitu jurnal syukur.",
+        "evidence_quote": "Tuliskan seluruh isi pikiran ke atas kertas tanpa memikirkan tata bahasa, struktur, atau sensor mandiri.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam keadaan seperti apa ekspresi kreatif berperan sebagai media penyaluran emosi?",
+        "options": [
+          "Ketika kamu sudah mahir menggambar atau menari",
+          "Ketika kata-kata belum mampu mewakili perasaan",
+          "Ketika catatan jurnalmu perlu diberi hiasan",
+          "Ketika emosimu sudah reda dan mulai terlupakan"
+        ],
+        "answer_index": 1,
+        "explanation": "Ekspresi kreatif adalah penyaluran nonverbal, jadi ia membantu saat perasaan sulit diungkapkan dengan kata-kata. Kamu tidak perlu menjadi seniman profesional untuk memakainya.",
+        "evidence_quote": "Ketika kata-kata belum mampu mewakili sesaknya perasaan, ekspresi kreatif hadir sebagai media penyaluran nonverbal.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu sedang gelisah dan ingin memakai musik untuk membantu menstabilkan emosi. Urutan musik seperti apa yang disarankan?",
+        "options": [
+          "Musik yang sesuai suasana hati dulu, lalu yang bertempo tenang",
+          "Musik yang berlawanan suasana hati dulu, lalu diulang terus",
+          "Musik bertempo cepat dulu, lalu yang temponya makin cepat lagi",
+          "Musik bertempo tenang dulu, lalu musik yang sesuai suasana hati"
+        ],
+        "answer_index": 0,
+        "explanation": "Mulailah dari musik yang selaras dengan suasana hatimu, kemudian perlahan beralih ke tempo yang lebih tenang. Cara mendengarkan ini membantu menyelaraskan detak jantung dan kestabilan emosi.",
+        "evidence_quote": "Mendengarkan musik yang selaras dengan suasana hati (lalu perlahan bertransisi ke tempo yang lebih tenang)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah dikritik atasannya di hadapan rekan kerja, Andi ingin berteriak. Apa yang ia lakukan paling awal untuk mengelola emosinya?",
+        "options": [
+          "Menulis kejengkelannya di aplikasi catatan ponsel",
+          "Berlatih di gym untuk melepaskan sisa beban emosi",
+          "Mengevaluasi kinerjanya secara rasional bersama atasan",
+          "Menjauh sejenak, menarik napas, dan menamai emosinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Langkah pertamanya adalah Pause & Name, yang membantu meredam amigdala yang terlalu aktif. Menulis kilat dan penyaluran energi menyusul sesudahnya, dan evaluasi yang rasional menjadi hasil akhirnya.",
+        "evidence_quote": "Andi melangkah ke kamar mandi, menenangkan diri, menarik napas dalam tiga kali, dan berbisik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah bertengkar, kamu berbisik \"aku kecewa\", menulis isi pikiranmu tanpa menyunting, lalu berjalan cepat selama 15 menit. Teknik apa saja yang kamu pakai secara berurutan?",
+        "options": [
+          "Labeling, journaling, lalu penyaluran fisik",
+          "Journaling, labeling, lalu ekspresi kreatif",
+          "Labeling, ekspresi kreatif, lalu journaling",
+          "Journaling, penyaluran fisik, lalu labeling"
+        ],
+        "answer_index": 0,
+        "explanation": "Menyebut nama emosi adalah labeling, menulis tanpa menyunting adalah journaling, dan berjalan cepat adalah penyaluran fisik. Ketiganya mengalirkan emosi tanpa menekannya.",
+        "evidence_quote": "Berjalan kaki tempo cepat selama 15 menit saat merasakan sensasi marah atau meledak.",
+        "difficulty": "sulit"
       }
     ],
     "content/08_pilar-gaya-hidup-untuk-ketahanan-stres.html": [
@@ -574,6 +990,71 @@
         "explanation": "Aktivitas intensitas rendah seperti yoga dan jalan santai menurunkan sistem saraf simpatik dan mengaktifkan sistem parasimpatik, yaitu mode istirahat.",
         "evidence_quote": "Menurunkan aktivitas sistem saraf simpatik (mode bertarung) dan mengaktifkan sistem parasimpatik (mode istirahat).",
         "difficulty": "mudah"
+      },
+      {
+        "question": "Kortisol dikenal sebagai hormon utama dalam respons stres. Apa peran baiknya ketika kadarnya tepat?",
+        "options": [
+          "Membersihkan limbah otak selama kita tidur",
+          "Menjaga mikroba usus tetap dalam keadaan sehat",
+          "Membantu kita bangun pagi dan memberi energi",
+          "Membuat otot dan saraf menjadi lebih rileks"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam dosis yang tepat, kortisol berguna untuk bangun pagi dan memberi energi. Dampak buruknya muncul ketika stres kronis membuat kadarnya tetap tinggi.",
+        "evidence_quote": "Dalam dosis yang tepat, kortisol membantu kita bangun pagi dan memberi energi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Budi mengubah kebiasaan minum kopi, makan, bergerak, dan tidur selama sebulan. Perubahan apa yang ia laporkan?",
+        "options": [
+          "Ia lebih tenang meski beban kerjanya tetap sama",
+          "Ia lebih fokus karena timnya mengambil alih tugas",
+          "Ia lebih tenang karena beban kerjanya berkurang",
+          "Ia bebas dari masalah meski jam kerjanya bertambah"
+        ],
+        "answer_index": 0,
+        "explanation": "Beban kerja Budi tidak berubah, tetapi reaksinya terhadap masalah menjadi lebih tenang. Tubuhnya kini punya cadangan energi yang cukup untuk memproses stres.",
+        "evidence_quote": "meskipun beban kerjanya tetap sama, reaksinya terhadap masalah menjadi lebih tenang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam daftar nutrisi penunjang ketahanan stres, ubi dimasukkan ke kelompok mana dan untuk manfaat apa?",
+        "options": [
+          "Sumber magnesium, untuk merilekskan otot dan saraf",
+          "Sumber probiotik, untuk menjaga mikroba di usus",
+          "Karbohidrat kompleks, untuk menjaga gula darah stabil",
+          "Sumber omega-3, untuk mengurangi peradangan otak"
+        ],
+        "answer_index": 2,
+        "explanation": "Ubi dan gandum utuh termasuk karbohidrat kompleks yang menjaga kadar gula darah tetap stabil. Magnesium dicontohkan lewat bayam, probiotik lewat yogurt, dan omega-3 lewat ikan.",
+        "evidence_quote": "**Karbohidrat Kompleks (Gandum utuh, ubi):** Menjaga kadar gula darah stabil.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah beberapa malam kurang tidur, komentar kecil dari rekanmu terasa seperti bencana besar. Apa yang dapat menjelaskan reaksi itu?",
+        "options": [
+          "Suhu inti tubuh turun beberapa derajat Celsius",
+          "Sistem glimfatik di otak bekerja terlalu keras",
+          "Produksi endorfin di tubuh terlalu berlebihan",
+          "Pusat emosi di otak menjadi jauh lebih reaktif"
+        ],
+        "answer_index": 3,
+        "explanation": "Tanpa tidur yang cukup, amigdala sebagai pusat emosi menjadi lebih reaktif, sehingga hal kecil bisa terasa seperti bencana besar. Sistem glimfatik justru bekerja membersihkan limbah otak saat kamu tidur.",
+        "evidence_quote": "Tanpa tidur yang cukup, **amigdala** (pusat emosi di otak) menjadi 60% lebih reaktif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu tidur pukul 22.00 pada hari kerja, mematikan layar satu jam sebelumnya, dan menjaga kamarnya sejuk. Pada akhir pekan ia tidur pukul 02.00 dan bangun siang. Apa yang perlu diperbaiki?",
+        "options": [
+          "Jadwal akhir pekannya, karena perlu sama tiap hari",
+          "Jam tidur hari kerjanya, karena masih terlalu awal",
+          "Suhu kamarnya, karena tubuh perlu tetap hangat",
+          "Waktu layarnya, karena layar perlu mati sejak sore"
+        ],
+        "answer_index": 0,
+        "explanation": "Higiene tidur menganjurkan jam bangun dan tidur yang sama, termasuk pada akhir pekan. Mematikan layar 60 menit sebelum tidur dan menjaga suhu yang sejuk sudah sesuai anjuran.",
+        "evidence_quote": "Bangun dan tidur pada jam yang sama, bahkan di akhir pekan.",
+        "difficulty": "sulit"
       }
     ],
     "content/09_manajemen-waktu-dan-penetapan-batasan.html": [
@@ -628,6 +1109,84 @@
         "explanation": "24 dikurangi (11 + 14) hasilnya -1, jadi tidak ada sisa waktu untuk istirahat dan pertidaksamaannya tidak terpenuhi. Artinya kamu sedang defisit waktu dan berisiko stres kronis.",
         "evidence_quote": "Jika pertidaksamaan di atas tidak terpenuhi, berarti kamu sedang mengalami **defisit waktu** yang akan berujung pada stres kronis.",
         "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam gambaran toples kehidupan, mengapa batu besar perlu dimasukkan paling awal?",
+        "options": [
+          "Supaya tugas kecil dapat diselesaikan lebih dulu",
+          "Supaya tugas prioritas utama mendapat tempat",
+          "Supaya toples lebih cepat terlihat penuh",
+          "Supaya kerikil dan pasir tidak perlu dimasukkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Batu besar melambangkan tugas prioritas utama, yang tidak akan muat kalau pasir masuk lebih dulu. Dengan urutan yang tepat, kerikil dan pasir tetap bisa masuk sesudahnya.",
+        "evidence_quote": "Jika kamu memasukkan pasir terlebih dahulu, batu besar tidak akan muat.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Karena sungkan, kamu menyanggupi permintaan yang tidak sesuai dengan prioritasmu. Secara psikologis, apa arti kata \"ya\" itu?",
+        "options": [
+          "Kamu sedang mendelegasikan tugas yang tidak penting",
+          "Kamu sedang menyiapkan alternatif untuk lain waktu",
+          "Kamu sedang berkata \"tidak\" pada waktu istirahatmu",
+          "Kamu sedang mempertegas batasan dengan orang lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Setiap \"ya\" untuk hal di luar prioritasmu mengambil jatah diri sendiri, keluarga, atau waktu istirahat. Karena itu, menolak dengan sopan tidak otomatis berarti egois.",
+        "evidence_quote": "kamu sebenarnya sedang berkata \"tidak\" pada diri sendiri, keluarga, atau waktu istirahat kamu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sudah menyerahkan tugas kepada rekan yang tepat dan menjelaskan hasil yang diinginkan. Namun, ia harus menunggu izinmu untuk setiap keputusan kecil. Langkah delegasi mana yang terlewat?",
+        "options": [
+          "Mengidentifikasi tugas",
+          "Memberikan otoritas",
+          "Memilih orang yang tepat",
+          "Memberikan instruksi jelas"
+        ],
+        "answer_index": 1,
+        "explanation": "Tugas perlu diserahkan bersama wewenang untuk mengambil keputusan kecil, dan itulah yang belum dimiliki rekanmu. Pemilihan orang dan penjelasan hasil akhir sudah kamu lakukan.",
+        "evidence_quote": "Sertakan wewenang untuk mengambil keputusan kecil bersama tugas yang kamu serahkan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setiap kali sahabatmu punya masalah keluarga, kamu ikut murung berhari-hari. Batasan mana yang paling perlu kamu perkuat?",
+        "options": [
+          "Batasan emosional, dengan berempati tanpa ikut tenggelam",
+          "Batasan fisik, dengan menjaga ruang pribadi dan sentuhan",
+          "Batasan waktu, dengan menetapkan jam berhenti bekerja",
+          "Batasan digital, dengan mematikan notifikasi grup keluarga"
+        ],
+        "answer_index": 0,
+        "explanation": "Batasan emosional membedakan masalah orang lain dari emosimu sendiri. Kamu tetap bisa berempati kepada sahabatmu tanpa ikut tenggelam dalam masalahnya.",
+        "evidence_quote": "Kamu bisa berempati tanpa harus ikut \"tenggelam\" dalam drama orang lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa batasan diri diibaratkan sebagai gerbang?",
+        "options": [
+          "Karena ia membiarkan orang lain mengatur agenda kita",
+          "Karena ia memisahkan tugas penting dari yang mendesak",
+          "Karena ia menutup pergaulan agar kita tidak terganggu",
+          "Karena ia menerima hal baik dan menahan hal buruk"
+        ],
+        "answer_index": 3,
+        "explanation": "Seperti gerbang, batasan memungkinkan hal baik masuk dan menahan hal buruk tetap di luar. Jadi, kamu masih terhubung dengan orang lain sambil melindungi ruang fisik, emosional, dan mentalmu.",
+        "evidence_quote": "memungkinkan hal-hal baik masuk dan menahan hal-hal buruk tetap di luar",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu diminta menghadiri rapat hari ini juga, tetapi isinya tidak penting bagi tujuanmu. Apa yang disarankan Matriks Eisenhower?",
+        "options": [
+          "Lakukan segera",
+          "Delegasikan",
+          "Rencanakan",
+          "Eliminasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Kegiatan yang mendesak tetapi tidak penting masuk kotak Delegasikan, dan beberapa rapat termasuk contohnya. Kotak Eliminasi dipakai untuk hal yang tidak penting dan juga tidak mendesak.",
+        "evidence_quote": "**DELEGASIKAN:** Gangguan, beberapa rapat, email yang tidak relevan.",
+        "difficulty": "sedang"
       }
     ],
     "content/10_membangun-sistem-dukungan-sosial.html": [
@@ -708,6 +1267,58 @@
         "explanation": "Selalu membelokkan pembicaraan ke diri sendiri termasuk ciri jaringan toksik. Interaksi seperti ini cenderung bikin kamu lelah secara emosional.",
         "evidence_quote": "Selalu membelokkan pembicaraan ke diri sendiri",
         "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang punya ribuan pengikut di media sosial, tetapi tidak punya teman untuk bercerita saat tertekan. Bagaimana keadaan sistem dukungannya?",
+        "options": [
+          "Kuat, karena lingkaran luarnya sudah meluas",
+          "Kuat, karena jumlah pengikutnya sangat besar",
+          "Lemah, karena hubungannya kurang mendalam",
+          "Lemah, karena jumlah pengikutnya masih kurang"
+        ],
+        "answer_index": 2,
+        "explanation": "Sistem dukungan diukur dari kualitas dan kedalaman hubungan antarpribadi. Jumlah pengikut di media sosial tidak masuk hitungan, sebesar apa pun angkanya.",
+        "evidence_quote": "Sistem dukungan diukur dari kualitas dan kedalaman hubungan interpersonal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa secara evolusi otak kita menanggapi isolasi sosial sebagai ancaman serius?",
+        "options": [
+          "Karena hormon ikatan muncul saat kita sendirian",
+          "Karena kehidupan modern membatasi pertemuan",
+          "Karena kelompok purba sering saling bermusuhan",
+          "Karena dulu terpisah dari kelompok bisa mematikan"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada zaman purba, isolasi berarti ancaman kematian karena manusia hidup berkelompok. Zaman sudah berubah, tetapi otak masih memberi tanggapan yang serupa.",
+        "evidence_quote": "Pada zaman purba, isolasi berarti ancaman kematian.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang teman dekat justru menjadi sumber stres utamamu karena terus mengejek masalahmu. Apa yang berhak kamu lakukan?",
+        "options": [
+          "Menarik diri dari semua orang yang mendukungmu",
+          "Mengikuti semua sarannya supaya ia berhenti",
+          "Menjaga jarak dan mengutamakan kesehatan mentalmu",
+          "Menganggap ejekannya sebagai kritik yang membangun"
+        ],
+        "answer_index": 2,
+        "explanation": "Kamu berhak membuat batasan dengan orang yang menjadi sumber stres utama, sekalipun ia bagian dari sistem dukunganmu. Hubungan lain yang sehat tetap perlu dijaga, jadi kamu tidak perlu mengisolasi diri.",
+        "evidence_quote": "kamu berhak untuk menjaga jarak (*set boundaries*) dan memprioritaskan kesehatan mentalmu sendiri",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu kewalahan mengisi formulir beasiswa. Dina memberi tahu cara mengisinya, sedangkan Raka mendengarkan keluhanmu tanpa menghakimi. Jenis dukungan apa yang mereka berikan?",
+        "options": [
+          "Dina emosional, Raka instrumental",
+          "Dina informatif, Raka emosional",
+          "Dina instrumental, Raka penilaian",
+          "Dina penilaian, Raka informatif"
+        ],
+        "answer_index": 1,
+        "explanation": "Petunjuk yang membantu memecahkan masalah termasuk dukungan informatif, sedangkan mendengarkan tanpa menghakimi termasuk dukungan emosional. Dukungan instrumental baru terjadi kalau bantuannya berupa barang atau jasa.",
+        "evidence_quote": "Pemberian saran, petunjuk, atau informasi yang dapat membantu memecahkan masalah.",
+        "difficulty": "sulit"
       }
     ],
     "content/11_menyusun-rencana-manajemen-stres-berkelanjutan.html": [
@@ -788,6 +1399,58 @@
         "explanation": "Stres itu bagian wajar dari hidup, jadi yang dituju adalah membangun kapasitasmu supaya sanggup menghadapinya.",
         "evidence_quote": "Manajemen stres bertujuan memastikan bahwa kamu memiliki kapasitas yang cukup untuk menghadapi stres.",
         "difficulty": "sulit"
+      },
+      {
+        "question": "Semua tanda bahaya perlu ditanggapi dengan serius. Tanda mana yang secara khusus disebut sebagai kondisi darurat?",
+        "options": [
+          "Sakit kepala kronis yang tidak kunjung sembuh",
+          "Pikiran atau dorongan untuk menyakiti diri sendiri",
+          "Rasa sedih mendalam yang bertahan lebih dari dua minggu",
+          "Stres yang membuat kamu tidak bisa bekerja lagi"
+        ],
+        "answer_index": 1,
+        "explanation": "Pikiran atau dorongan untuk menyakiti diri atau mengakhiri hidup adalah kondisi darurat, jadi bantuan perlu segera dicari. Tanda lainnya juga menunjukkan bahwa kamu memerlukan bantuan profesional.",
+        "evidence_quote": "Adanya pikiran atau dorongan untuk mengakhiri hidup atau menyakiti diri sendiri (ini adalah kondisi darurat).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Orang yang kakinya patah pergi ke dokter spesialis. Apa yang dijelaskan perumpamaan itu tentang kesehatan mental?",
+        "options": [
+          "Pikiran positif cukup untuk memulihkan diri",
+          "Meminta bantuan berarti kita kurang kuat",
+          "Ada keadaan yang memerlukan bantuan ahli",
+          "Gangguan mental berawal dari cedera fisik"
+        ],
+        "answer_index": 2,
+        "explanation": "Kaki patah tidak bisa disembuhkan hanya dengan berpikir positif, dan kesehatan mental mengikuti prinsip yang sama. Mengakui bahwa kamu memerlukan keahlian khusus tidak membuatmu lemah.",
+        "evidence_quote": "Kamu pasti pergi ke dokter spesialis bedah tulang.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sejak tertekan, seseorang mulai mengandalkan alkohol untuk lari dari perasaannya, walaupun pekerjaannya masih beres. Bagaimana keadaan itu sebaiknya dipahami?",
+        "options": [
+          "Cukup ditambah latihan napas, karena stresnya masih ringan",
+          "Tanda perlu bantuan profesional, karena kopingnya maladaptif",
+          "Belum perlu bantuan, karena pekerjaannya masih berjalan lancar",
+          "Perlu ditunggu dua minggu, karena keadaannya baru dimulai"
+        ],
+        "answer_index": 1,
+        "explanation": "Mengandalkan alkohol untuk melarikan diri dari perasaan adalah salah satu tanda bahwa kamu memerlukan bantuan profesional. Pekerjaan yang masih beres tidak menghapus tanda itu.",
+        "evidence_quote": "Mulai mengandalkan alkohol, obat-obatan terlarang, atau perilaku berisiko untuk melarikan diri dari perasaan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Jadwalmu padat dan liburan masih lama. Kegiatan mana yang merupakan contoh ritual mikro untuk membantu pemulihan harian?",
+        "options": [
+          "Menilai tingkat stres dengan skala angka tiap pagi",
+          "Mengambil cuti singkat untuk memperbaiki jam tidur",
+          "Meninjau kegiatan yang menguras energi tiap akhir pekan",
+          "Berlatih napas selama lima menit sesudah makan siang"
+        ],
+        "answer_index": 3,
+        "explanation": "Ritual mikro berarti menyelipkan teknik pernapasan atau grounding ke dalam jadwal harian. Meninjau kegiatan di akhir pekan adalah audit energi, dan memberi skor stres tiap pagi adalah evaluasi diri.",
+        "evidence_quote": "Masukkan teknik pernapasan atau *grounding* dalam jadwal harian (misalnya 5 menit setelah makan siang).",
+        "difficulty": "sedang"
       }
     ]
   }
