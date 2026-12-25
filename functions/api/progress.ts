@@ -10,6 +10,10 @@ import type { PagesFunction } from "../lib/pages-function";
 import { Env, verifySession } from "../lib/auth";
 import { enforceRateLimit } from "../lib/rate-limit";
 import { isJsonRequest } from "../lib/json-request";
+import { awardReading } from "../lib/points";
+import type { AssetsEnv } from "../lib/static-assets";
+
+type ProgressEnv = Env & AssetsEnv;
 
 const MAX_COMPLETED_PATHS_PER_BOOK = 500;
 const MAX_BOOKS_PER_USER = 500;
@@ -119,7 +123,7 @@ async function handleGetProgress(
 }
 
 async function handlePostProgress(
-  env: Env,
+  env: ProgressEnv,
   request: Request,
 ): Promise<Response> {
   const session = await verifySession(request, env);
@@ -233,10 +237,19 @@ async function handlePostProgress(
     return errorResponse("Database write failed", 500);
   }
 
+  if (payload.completed_path) {
+    try {
+      await awardReading(env, request, session.sub, payload.bookSlug, payload.completed_path);
+    } catch (err) {
+      // The place in the book matters more; the points come with the next visit to this chapter.
+      console.error("[progress] reading points not saved:", err);
+    }
+  }
+
   return jsonResponse({ success: true, completed_paths: completedPaths }, 201);
 }
 
-export const onRequest: PagesFunction<Env> = async (context) => {
+export const onRequest: PagesFunction<ProgressEnv> = async (context) => {
   const { request, env } = context;
 
   try {

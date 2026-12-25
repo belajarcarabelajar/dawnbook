@@ -41,6 +41,7 @@ beforeAll(async () => {
   for (const name of readdirSync(outDir)) {
     if (name.endsWith(".html")) pages[name] = readFileSync(join(outDir, name), "utf8");
   }
+  pages["admin/pembaca.html"] = readFileSync(join(outDir, "admin/pembaca.html"), "utf8");
   pages["public/offline.html"] = readFileSync(join(ROOT, "public/offline.html"), "utf8");
   pages["scripts/public/offline.html"] = readFileSync(join(ROOT, "scripts/public/offline.html"), "utf8");
 });
@@ -82,6 +83,8 @@ describe("hub pages run under a script-src without 'unsafe-inline'", () => {
   test("every hub page and both offline pages were rendered", () => {
     expect(Object.keys(pages).sort()).toEqual(
       [
+        "admin/pembaca.html",
+        "profil.html",
         "about.html",
         "appreciation.html",
         "contribute.html",
