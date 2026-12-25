@@ -1,0 +1,1721 @@
+{
+  "book": "tonsilektomi",
+  "chapters": {
+    "content/01_pengenalan-amandel-garda-terdepan-pertahanan-tubuh.html": [
+      {
+        "question": "Temanmu berkata, \"Aku baru tahu kalau aku punya amandel. Berarti aku sedang sakit, ya?\" Tanggapan mana yang meluruskan kekeliruannya?",
+        "options": [
+          "Amandel adalah pembengkakan ringan, sedangkan tonsilitis adalah pembengkakan yang berat",
+          "Amandel dan tonsilitis adalah dua nama untuk satu penyakit tenggorokan yang sama",
+          "Amandel baru terbentuk di tenggorokan setelah seseorang terkena tonsilitis berulang",
+          "Amandel adalah organ normal, sedangkan tonsilitis adalah sebutan saat ia meradang"
+        ],
+        "answer_index": 3,
+        "explanation": "Amandel adalah kumpulan jaringan limfoid yang memang menjadi bagian tubuh normal. Kekeliruan ini sering muncul karena kata amandel biasanya baru dibicarakan saat organ itu meradang, padahal kondisi radangnya punya nama sendiri.",
+        "evidence_quote": "Amandel sendiri adalah organ tubuh yang normal.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang anak membuka mulut lebar-lebar di depan cermin. Ia melihat dua gumpalan oval di kiri dan kanan tenggorokan, tetapi adenoidnya tidak tampak. Apa penyebabnya?",
+        "options": [
+          "Adenoid tertutup oleh dua gumpalan oval di depannya",
+          "Adenoid sudah menyusut sejak anak itu mulai bersekolah",
+          "Adenoid berada lebih tinggi, di belakang rongga hidung",
+          "Adenoid berada lebih rendah, di jaringan dasar lidah"
+        ],
+        "answer_index": 2,
+        "explanation": "Gumpalan yang terlihat adalah tonsila palatina di orofaring. Adenoid atau tonsila faringeal tersembunyi di balik rongga hidung, sehingga cermin saja tidak cukup. Jaringan yang letaknya di dasar lidah adalah tonsila lingual.",
+        "evidence_quote": "Posisinya tersembunyi lebih tinggi di belakang rongga hidung.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jaringan Cincin Waldeyer tersebar di belakang hidung, di sisi tenggorokan, dan di dasar lidah. Mengapa letak seperti ini menguntungkan bagi pertahanan tubuh?",
+        "options": [
+          "Udara dan makanan dari luar melintasi daerah itu lebih dulu ketika masuk ke dalam tubuh",
+          "Darah dari jantung disaring dulu di daerah itu sebelum menuju organ vital",
+          "Daerah itu jarang tersentuh kuman sehingga sel kekebalan aman disimpan di sana",
+          "Kuman yang sudah dilumpuhkan di paru-paru dibuang kembali lewat daerah itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Cincin Waldeyer melingkari pintu masuk saluran napas dan saluran cerna. Karena kuman ikut terbawa napas dan makanan, jaringan pelindung di gerbang ini bisa bertemu kuman lebih awal, sebelum kuman mencapai paru-paru atau lambung.",
+        "evidence_quote": "sebuah lingkaran jaringan pelindung di pintu masuk saluran pernapasan dan pencernaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Efektivitas penangkapan partikel (P) dimodelkan sebanding dengan luas permukaan amandel (A), atau P ∝ A. Jika lekukan kripta membuat A menjadi 4 kali lebih besar, apa yang diperkirakan terjadi pada P?",
+        "options": [
+          "P tetap sama, sebab kripta hanya mengubah bentuk permukaan amandel",
+          "P menjadi 4 kali lebih besar, sebab permukaan penangkapnya bertambah",
+          "P turun menjadi seperempatnya, sebab partikel tersebar di area yang lebih luas",
+          "P menjadi 16 kali lebih besar, sebab luas dihitung dengan kuadrat"
+        ],
+        "answer_index": 1,
+        "explanation": "Sebanding berarti P naik dengan faktor yang sama seperti A. Itulah guna kripta: lekukannya memperluas permukaan sehingga lebih banyak kuman tertangkap. Kuadrat tidak dipakai lagi karena A sudah berupa luas.",
+        "evidence_quote": "memperluas permukaan amandel agar bisa menangkap lebih banyak kuman atau partikel asing",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seekor bakteri terjebak di dalam kripta. Apa respons amandel berikutnya?",
+        "options": [
+          "Membuat satu jenis antibodi umum untuk segala kuman",
+          "Membuat antibodi khusus yang disesuaikan untuk melawan bakteri itu",
+          "Menutup kripta agar bakteri itu terkurung di dalamnya",
+          "Mendorong bakteri itu ke lambung agar hancur di sana"
+        ],
+        "answer_index": 1,
+        "explanation": "Amandel kaya akan limfosit, dan saat kuman terjebak, antibodi khusus dibuat untuk melumpuhkan ancaman itu secara spesifik. Jadi kripta bekerja sebagai perangkap, lalu sel kekebalan yang menuntaskan tugasnya.",
+        "evidence_quote": "amandel merespons dengan memproduksi antibodi khusus",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Amandel sering diibaratkan ruang kelas bagi sistem imun. Peristiwa mana yang paling menggambarkan hasil belajar di kelas itu?",
+        "options": [
+          "Kuman yang baru pertama kali datang langsung dikenali tanpa perlu proses belajar",
+          "Kuman yang dulu pernah menyerang datang lagi dan tubuh lebih siap menghadapinya",
+          "Kuman tersaring di tenggorokan sehingga jumlah yang sampai ke paru-paru berkurang",
+          "Aliran darah ke tenggorokan meningkat sehingga amandel tampak merah dan membesar"
+        ],
+        "answer_index": 1,
+        "explanation": "Hasil belajar itu disebut memori imunologis: sistem imun mengenali kuman yang pernah ditemui dan bertahan dengan lebih matang. Menyaring kuman memang tugas amandel juga, tetapi itu termasuk fungsi deteksi dini.",
+        "evidence_quote": "Berkat proses belajar ini, tubuh bisa membentuk memori imunologis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam perumpamaan pos perbatasan, amandel adalah penjaga yang memeriksa \"paspor\" setiap pendatang. Pada tubuh yang sebenarnya, paspor itu mewakili apa?",
+        "options": [
+          "Antibodi, yaitu senjata yang dibuat khusus untuk melumpuhkan kuman",
+          "Limfosit, yaitu sel darah putih di dalam amandel",
+          "Antigen, yaitu penanda yang membuat pendatang bisa dikenali",
+          "Kripta, yaitu lekukan tempat kuman tertangkap"
+        ],
+        "answer_index": 2,
+        "explanation": "Penjaga perlu sesuatu yang melekat pada pendatang untuk membedakan kawan dan penjahat, dan peran itu dipegang antigen. Antibodi mudah tertukar dengannya, padahal antibodi dibuat oleh pihak tubuh sebagai alat perlawanan.",
+        "evidence_quote": "Penjaga perbatasan akan memeriksa 'paspor' (antigen) dari setiap pendatang.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pada orang dewasa, amandel umumnya lebih kecil dan perannya tidak sedominan saat kanak-kanak. Apa penjelasannya?",
+        "options": [
+          "Organ pertahanan lain sudah matang sehingga amandel tidak lagi memikul beban utama",
+          "Infeksi berulang di masa kecil mengikis jaringan amandel sampai tersisa sedikit",
+          "Sistem imun orang dewasa melemah sehingga amandel ikut berhenti bekerja",
+          "Jumlah kuman yang masuk lewat mulut dan hidung menurun setelah masa pubertas"
+        ],
+        "answer_index": 0,
+        "explanation": "Setelah pubertas amandel perlahan menyusut, atau mengalami atrofi. Pada masa anak-anak sistem imun masih belajar sehingga amandel bekerja paling keras. Saat dewasa, bagian pertahanan lain sudah berkembang dan ikut memikul tugas itu.",
+        "evidence_quote": "organ pertahanan tubuh yang lain sudah berkembang matang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat seseorang terkena flu, amandelnya menjadi merah, besar, dan nyeri. Urutan kejadian mana yang menjelaskan perubahan itu?",
+        "options": [
+          "Virus terperangkap, sinyal dikirim, lalu aliran darah ke amandel meningkat",
+          "Sel darah putih pergi, lalu virus mengisi ruang di amandel",
+          "Virus terperangkap, darah tersumbat, lalu cairan menumpuk",
+          "Aliran darah meningkat dulu, lalu virus ikut terbawa dan menumpuk di amandel"
+        ],
+        "answer_index": 0,
+        "explanation": "Amandel yang menangkap virus memanggil lebih banyak sel darah putih, dan aliran darah ke sana bertambah. Bengkak dalam keadaan ini adalah tanda bahwa sistem imun sedang bekerja keras melawan virus.",
+        "evidence_quote": "Aliran darah ke area tersebut meningkat, menyebabkan amandel menjadi merah, besar, dan nyeri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua anak sama-sama pernah mengalami amandel bengkak. Keadaan mana yang memberi petunjuk bahwa fungsi pelindung amandel bisa berubah menjadi sumber masalah?",
+        "options": [
+          "Amandelnya merah dan nyeri selama tubuh sedang melawan virus",
+          "Ukuran amandelnya lebih besar daripada amandel orang dewasa",
+          "Bengkaknya muncul bersama flu lalu mereda ketika flu itu hilang",
+          "Bengkaknya menetap atau infeksi hebatnya sering kambuh"
+        ],
+        "answer_index": 3,
+        "explanation": "Pembengkakan yang normal mereda setelah infeksi hilang. Yang patut diperhatikan adalah polanya: terus-menerus bengkak atau sering terinfeksi hebat. Ukuran yang lebih besar pada anak sejalan dengan masa amandel bekerja paling keras.",
+        "evidence_quote": "jika amandel terus-menerus membengkak atau sering mengalami infeksi hebat",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_apa-itu-tonsilektomi.html": [
+      {
+        "question": "Seorang pasien akan menjalani tonsilektomi. Jaringan mana yang diangkat dalam operasi ini?",
+        "options": [
+          "Tonsil palatina beserta adenoid dan tonsil lingual",
+          "Sepasang tonsil palatina, secara keseluruhan",
+          "Kelenjar getah bening yang membengkak di sekitar leher",
+          "Sebagian tonsil palatina yang sedang meradang saja"
+        ],
+        "answer_index": 1,
+        "explanation": "Sasaran operasi ini adalah tonsil palatina, sepasang jaringan di kiri dan kanan tenggorokan, dan yang diangkat adalah keseluruhannya. Adenoid dan tonsil lingual termasuk jaringan limfoid lain yang tetap aktif setelahnya.",
+        "evidence_quote": "Tonsilektomi adalah operasi pengangkatan **tonsil palatina** secara keseluruhan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Amandel diibaratkan pos penjagaan di gerbang tenggorokan. Pertimbangan apa yang membuat dokter menyarankan pos itu diangkat permanen?",
+        "options": [
+          "Pos lain di tubuh perlu diberi ruang agar dapat bekerja lebih kuat",
+          "Masalah yang ditimbulkannya sudah lebih besar daripada kegunaannya",
+          "Pasien sudah dewasa sehingga tugas pos itu dianggap selesai",
+          "Pos itu pernah sekali kemasukan kuman yang berbahaya"
+        ],
+        "answer_index": 1,
+        "explanation": "Keputusannya adalah soal menimbang manfaat dan masalah. Timbangan itu bergeser ketika amandel terus terinfeksi atau membesar sampai menghalangi napas. Usia dewasa saja tidak menjadi alasan, sebab operasi tetap memerlukan indikasi medis.",
+        "evidence_quote": "Ketika pos penjagaan ini mendatangkan lebih banyak masalah dibanding kegunaannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa pengangkatan amandel di zaman kuno sangat berisiko menimbulkan perdarahan berat?",
+        "options": [
+          "Alat guillotine memotong amandel terlalu cepat",
+          "Panas dari alat potong merusak pembuluh darah",
+          "Pembiusan yang terlalu dalam membuat darah encer",
+          "Alat pembeku darah pada masa itu belum memadai"
+        ],
+        "answer_index": 3,
+        "explanation": "Amandel dilepas dengan kuku jari atau pengait besi, lalu dipotong tanpa pembiusan dan tanpa alat pembeku darah yang memadai. Alat potong yang memakai panas baru muncul dalam teknik modern, dan panasnya dipakai untuk menyumbat pembuluh darah.",
+        "evidence_quote": "Tanpa adanya pembiusan (anestesi) serta alat pembeku darah yang memadai, tindakan ini menjadi prosedur dengan risiko perdarahan sangat tinggi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Alat Tonsillotome dari abad ke-19 menjepit dan memotong amandel seperti pemotong cerutu. Masalah mana yang berhasil diatasinya, dan mana yang masih tersisa?",
+        "options": [
+          "Kerusakan jaringan sekitar teratasi, tetapi amandel sering tumbuh kembali",
+          "Rasa nyeri sesudah operasi teratasi, tetapi alatnya merusak jaringan dengan panas",
+          "Operasi menjadi lebih singkat, tetapi perdarahan sesudahnya masih berisiko tinggi",
+          "Perdarahan sesudah operasi teratasi, tetapi waktu operasinya menjadi lebih lama"
+        ],
+        "answer_index": 2,
+        "explanation": "Alat ini menjepit dan memotong amandel dalam waktu singkat, sehingga durasi tindakan berkurang. Risiko perdarahan sesudah operasi tetap tinggi. Dari sini terlihat bahwa operasi yang lebih cepat belum tentu lebih aman bagi pasien.",
+        "evidence_quote": "Walaupun durasi tindakan menjadi lebih cepat, risiko perdarahan pascaoperasi tetap saja tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Teknologi baru terus bermunculan, tetapi pisau bedah baja (cold knife) masih banyak dipilih. Kelebihan apa yang membuatnya bertahan?",
+        "options": [
+          "Pembuluh darah langsung tersumbat pada saat pisaunya memotong",
+          "Ikatan molekul jaringan terputus oleh gelombang radio bersuhu rendah",
+          "Jaringan di sekitar amandel terhindar dari kerusakan akibat panas",
+          "Amandel terpotong dalam sekali jepit sehingga operasi sangat singkat"
+        ],
+        "answer_index": 2,
+        "explanation": "Pisau baja memotong tanpa menghasilkan panas, jadi tidak ada cedera termal pada jaringan sekitar. Menyumbat pembuluh darah sambil memotong adalah kelebihan elektrokauter, sedangkan gelombang radio dipakai pada coblation.",
+        "evidence_quote": "Metode ini masih menjadi pilihan utama karena tidak menghasilkan panas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang dokter ingin satu alat yang memotong amandel sambil menutup pembuluh darah dengan energi panas. Teknik mana yang cocok dengan gambaran itu?",
+        "options": [
+          "Elektrokauter",
+          "Tonsillotome",
+          "Cold knife",
+          "Retraktor"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada elektrokauter, panas bekerja ganda: memotong jaringan dan menyumbat pembuluh darah untuk mencegah perdarahan. Pisau baja dan guillotine hanya memotong, sedangkan retraktor berfungsi menjaga mulut tetap terbuka.",
+        "evidence_quote": "menggunakan energi panas untuk memotong amandel sekaligus menyumbat pembuluh darah",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Coblation bekerja pada suhu sekitar 40°C sampai 70°C. Apa tujuan memakai suhu serendah itu dibandingkan pembedahan panas konvensional?",
+        "options": [
+          "Agar amandel cukup diangkat sebagian saja",
+          "Agar mulut pasien tidak perlu dibuka lebar",
+          "Agar nyeri yang dirasakan setelah operasi lebih ringan",
+          "Agar pasien tidak memerlukan obat bius"
+        ],
+        "answer_index": 2,
+        "explanation": "Coblation memutus ikatan molekul jaringan dengan radiofrekuensi pada suhu rendah, dan tujuannya memperingan nyeri pascaoperasi. Pasiennya tetap menjalani anestesi umum, dan akses ke amandel tetap lewat mulut yang dibuka lebar.",
+        "evidence_quote": "guna memperingan rasa nyeri pascaoperasi jika dibandingkan dengan pembedahan panas konvensional",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak dengan sleep apnea akibat amandel besar tumbuh lebih pesat setelah tonsilektomi. Rangkaian sebab mana yang menjelaskannya?",
+        "options": [
+          "Infeksi hilang, nafsu makan naik, lalu oksigen darah bertambah",
+          "Saluran napas terbuka, tidur lebih berkualitas, lalu pertumbuhan membaik",
+          "Amandel berhenti menyerap gizi, lalu gizi itu dialihkan untuk pertumbuhan tubuh",
+          "Kekebalan tubuh menguat, anak jarang sakit, lalu saluran napasnya melebar"
+        ],
+        "answer_index": 1,
+        "explanation": "Masalah awalnya adalah sumbatan: setiap malam oksigen dalam darah anak itu menurun. Setelah sumbatan hilang ia bisa tidur nyenyak, dan mutu istirahat itulah yang menopang pertumbuhannya. Infeksi tidak berperan dalam rangkaian ini.",
+        "evidence_quote": "pertumbuhan fisiknya meningkat pesat karena kualitas istirahat yang membaik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ragu menjalani tonsilektomi karena yakin tubuhnya akan kehilangan kekebalan. Mengapa keyakinan itu keliru?",
+        "options": [
+          "Amandel akan tumbuh kembali dan mengambil alih tugasnya setelah luka sembuh",
+          "Amandel hanya menangani makanan, sedangkan kuman ditangani oleh paru-paru",
+          "Obat yang diberikan sesudah operasi menggantikan tugas amandel secara permanen",
+          "Ratusan kelenjar getah bening dan jaringan limfoid lain masih aktif menjaga tubuh"
+        ],
+        "answer_index": 3,
+        "explanation": "Amandel hanya sebagian dari sistem pertahanan. Ratusan kelenjar getah bening, juga adenoid dan tonsil lingual, tetap aktif setelah operasi. Jadi pengangkatannya tidak melumpuhkan kekebalan tubuh.",
+        "evidence_quote": "Karena amandel hanyalah sebagian dari sistem pertahanan tubuh, pengangkatannya tidak akan melumpuhkan kekebalan tubuhmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang remaja khawatir tonsilektomi meninggalkan bekas sayatan di lehernya. Penjelasan mana yang menjawab kekhawatiran itu?",
+        "options": [
+          "Amandel dicapai lewat mulut yang ditahan terbuka dengan retraktor",
+          "Sayatannya dibuat di bawah dagu sehingga tersembunyi dari pandangan",
+          "Sayatan di leher ditutup dengan panas listrik sehingga bekasnya memudar",
+          "Amandel dicapai lewat hidung karena letaknya di balik hidung"
+        ],
+        "answer_index": 0,
+        "explanation": "Tahap akses memakai alat penahan khusus agar mulut terbuka lebar, jadi tidak ada sayatan di luar leher atau wajah. Lukanya ada di dalam tenggorokan, dan perdarahan di sana ditangani pada tahap hemostasis.",
+        "evidence_quote": "tanpa menyisakan luka sayatan di bagian luar leher atau wajah",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_alasan-medis-dan-indikasi-operasi.html": [
+      {
+        "question": "Kriteria Paradise menghitung episode infeksi per tahun. Riwayat berikut mencatat tiga tahun berturut-turut, dari tahun terlama sampai setahun terakhir, dan setiap episode disertai gejala yang disyaratkan. Riwayat mana yang memenuhi kriteria?",
+        "options": [
+          "1 episode, 3 episode, 6 episode",
+          "2 episode, 6 episode, 4 episode",
+          "2 episode, 4 episode, 6 episode",
+          "1 episode, 5 episode, 5 episode"
+        ],
+        "answer_index": 3,
+        "explanation": "Batasnya adalah 7 episode dalam satu tahun, 5 per tahun selama dua tahun berturut-turut, atau 3 per tahun selama tiga tahun berturut-turut. Riwayat 1, 5, 5 lolos lewat batas kedua. Tiga riwayat lain memuat 6 episode dalam setahun, tetapi tidak memenuhi satu pun dari ketiga batas itu.",
+        "evidence_quote": "episode per tahun selama dua tahun berturut-turut",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Tidak setiap sakit tenggorokan dihitung sebagai episode dalam Kriteria Paradise. Dari keterangan yang tertulis saja, kejadian mana yang sudah memenuhi syarat?",
+        "options": [
+          "Sakit tenggorokan dengan hasil swab negatif",
+          "Sakit tenggorokan saat menelan makanan pedas",
+          "Sakit tenggorokan lima hari dengan suhu tubuh 37,6°C",
+          "Sakit tenggorokan disertai suhu tubuh 38,8°C"
+        ],
+        "answer_index": 3,
+        "explanation": "Sebuah episode perlu disertai minimal satu gejala: demam di atas 38,3°C, kelenjar getah bening leher membengkak, bercak putih pada amandel, atau swab positif GABHS. Lamanya sakit atau rasa perih saat menelan tidak termasuk daftar itu.",
+        "evidence_quote": "harus disertai dengan minimal salah satu gejala klinis berikut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak absen sekolah sampai 20 hari setahun karena radang amandel berulang. Mengapa jumlah absen itu ikut dipertimbangkan saat membahas operasi?",
+        "options": [
+          "Operasi pada usia sekolah lebih ringan risikonya daripada operasi saat dewasa",
+          "Absen selama itu menggantikan syarat gejala klinis pada setiap episode infeksi",
+          "Absen selama itu membuktikan bahwa amandelnya sudah menyumbat jalan napas",
+          "Tertinggal pelajaran bisa berdampak lebih buruk bagi anak itu daripada risiko operasinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Keputusan operasi menimbang dua sisi: risiko prosedur dan kerugian bila dibiarkan. Bagi anak, sering absen dapat mengganggu perkembangannya. Ini pertimbangan praktis dan tidak menghapus syarat gejala klinis.",
+        "evidence_quote": "ketertinggalan pelajaran bisa berdampak lebih buruk bagi perkembangannya dibandingkan dengan risiko dari prosedur operasi itu sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada pemeriksaan, amandel pasien pertama mengisi sekitar 40% ruang tenggorokan. Pada pasien kedua, amandel kiri dan kanan sudah saling menempel. Berapa nilai mereka pada Skala Brodsky?",
+        "options": [
+          "Pasien pertama +2, pasien kedua +3",
+          "Pasien pertama +3, pasien kedua +4",
+          "Pasien pertama +2, pasien kedua +4",
+          "Pasien pertama +1, pasien kedua +3"
+        ],
+        "answer_index": 2,
+        "explanation": "Rentang 25% sampai 50% masuk Grade +2. Amandel yang saling menempel dijuluki kissing tonsils, ciri Grade +4 dengan ruang terisi lebih dari 75%. Grade +3 masih menyisakan celah karena rentangnya 50% sampai 75%.",
+        "evidence_quote": "Kondisi ini sering dijuluki *\"Kissing Tonsils\"* karena amandel kiri dan kanan saling menempel.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pasien dengan hipertrofi tonsil sulit menelan makanan padat, dan suaranya seperti orang mengulum kentang panas. Apa yang menghubungkan kesulitan menelan itu dengan amandelnya?",
+        "options": [
+          "Amandel yang membesar menyempitkan ruang di tenggorokan",
+          "Kelenjar getah bening di leher menekan saluran makanan",
+          "Batu amandel mengeras dan melukai dinding tenggorokan",
+          "Demam berulang melemahkan otot yang dipakai menelan"
+        ],
+        "answer_index": 0,
+        "explanation": "Hipertrofi berarti pembesaran organ, dan pembesaran itu memakan ruang yang dilewati makanan. Keluhan suara termasuk dampak hipertrofi yang sama. Batu amandel lain ceritanya: keluhan yang ditimbulkannya adalah bau mulut.",
+        "evidence_quote": "Makanan padat menjadi sulit melewati tenggorokan karena ruang yang menyempit.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak yang dulu sudah tidak mengompol kini mengompol lagi. Ia mendengkur sangat keras, dan di sekolah justru hiperaktif serta sulit berkonsentrasi. Gabungan tanda ini paling patut dicurigai sebagai apa?",
+        "options": [
+          "Obstructive sleep apnea yang mengganggu napas saat tidur",
+          "Tonsilitis rekuren yang memenuhi hitungan Kriteria Paradise",
+          "Abses peritonsilar yang menumpuk nanah di balik amandel",
+          "Sindrom PFAPA yang menimbulkan demam secara berkala"
+        ],
+        "answer_index": 0,
+        "explanation": "Mendengkur sangat keras, kembali mengompol, dan sulit berkonsentrasi termasuk gejala OSA. Di siang hari, anak dengan OSA bisa sangat mengantuk atau justru hiperaktif. Tanda seperti ini perlu dibicarakan dengan dokter spesialis THT.",
+        "evidence_quote": "Kembali mengompol pada anak yang sebenarnya sudah bisa mengontrol buang air kecil saat tidur.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Salah satu amandel seorang pasien membesar drastis, sedangkan sisi lainnya normal dan tidak ada tanda infeksi. Mengapa dokter menyarankan pengangkatan pada keadaan ini?",
+        "options": [
+          "Jaringannya perlu diperiksa lewat biopsi untuk menepis kemungkinan tumor ganas",
+          "Amandel yang membesar akan menularkan pembesaran itu ke sisi sebelahnya",
+          "Pembesaran tanpa infeksi menandakan nanah sudah menumpuk di balik amandel",
+          "Pembesaran satu sisi biasanya menyumbat napas lebih parah daripada dua sisi"
+        ],
+        "answer_index": 0,
+        "explanation": "Ukuran yang tidak simetris tanpa infeksi menimbulkan kecurigaan keganasan, sehingga pengangkatan berfungsi sebagai biopsi. Kecurigaan ini masih harus dipastikan dan belum berarti pasien pasti mengidap kanker.",
+        "evidence_quote": "Dokter akan menyarankan biopsi lewat operasi pengangkatan untuk menepis kemungkinan tumor ganas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Batu amandel (tonsilloliths) dapat menyebabkan bau mulut kronis. Dari mana batu ini berasal?",
+        "options": [
+          "Sel darah putih yang mati dan lama mengendap",
+          "Nanah di belakang amandel yang lama mengering",
+          "Sisa makanan yang tersangkut di kripta lalu mengeras",
+          "Jaringan amandel yang membesar lalu mengeras di bagian tepinya"
+        ],
+        "answer_index": 2,
+        "explanation": "Celah kripta yang berguna untuk menangkap kuman juga bisa menjebak sisa makanan. Penumpukan nanah di balik amandel adalah abses peritonsilar, keadaan darurat yang berbeda. Untuk bau mulut, tonsilektomi bisa menjadi solusi akhir bila pembersihan biasa tidak menolong.",
+        "evidence_quote": "mengeras menjadi batu amandel (*tonsilloliths*)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang dewasa sakit tenggorokan dua kali dalam setahun. Amandelnya kadang terasa mengganjal, tetapi ia tidak pernah demam tinggi atau sulit bernapas saat tidur. Mengapa operasi tidak disarankan?",
+        "options": [
+          "Operasi harus menunggu sampai amandelnya bernanah lebih dulu",
+          "Risiko operasinya dinilai lebih besar daripada manfaatnya",
+          "Tonsilektomi hanya ditujukan bagi pasien usia anak-anak",
+          "Rasa mengganjal menandakan amandelnya sudah mulai menyusut"
+        ],
+        "answer_index": 1,
+        "explanation": "Dua episode setahun tanpa demam tinggi dan tanpa gangguan napas belum memenuhi kriteria medis yang kuat. Tanpa indikasi kuat, manfaat operasi kecil sementara risikonya tetap ada. Usia dewasa sendiri tidak menghalangi tonsilektomi.",
+        "evidence_quote": "risiko operasi dianggap melebihi potensi manfaatnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada kasus infeksi berulang, kapan pembedahan biasanya baru dipilih?",
+        "options": [
+          "Ketika amandel mulai membengkak pada infeksi berikutnya",
+          "Ketika obat-obatan atau antibiotik sudah tidak lagi efektif",
+          "Ketika infeksi pertama terbukti disebabkan oleh bakteri",
+          "Ketika pasien ingin menghindari pemakaian antibiotik"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada infeksi berulang, operasi biasanya menjadi pilihan terakhir setelah terapi obat tidak lagi memadai. Hasil bakteri yang positif hanya membantu memastikan satu episode infeksi. Keputusan akhirnya tetap dibicarakan mendalam dengan dokter spesialis THT.",
+        "evidence_quote": "langkah pembedahan biasanya menjadi pilihan terakhir saat terapi obat-obatan atau antibiotik tidak lagi efektif",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_persiapan-sebelum-operasi.html": [
+      {
+        "question": "Sebelum tonsilektomi, dokter ingin mengetahui dua hal: apakah pasien mengalami anemia, dan seberapa besar risiko perdarahannya. Pemeriksaan mana yang sesuai untuk kedua hal itu?",
+        "options": [
+          "Darah lengkap untuk anemia, elektrolit untuk perdarahan",
+          "Darah lengkap untuk anemia, profil koagulasi untuk perdarahan",
+          "Profil koagulasi untuk anemia, darah lengkap untuk perdarahan",
+          "Fungsi ginjal untuk anemia, profil koagulasi untuk perdarahan"
+        ],
+        "answer_index": 1,
+        "explanation": "Darah lengkap memuat kadar hemoglobin, sehingga anemia dapat terdeteksi. Profil koagulasi (PT, APTT, INR) menilai risiko perdarahan selama operasi. Fungsi ginjal dan elektrolit diperiksa untuk memastikan cairan tubuh seimbang.",
+        "evidence_quote": "Pemeriksaan penting untuk menilai risiko perdarahan selama operasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang calon pasien sering memar tanpa sebab, tetapi ia menganggapnya sepele. Apa yang sebaiknya ia lakukan dengan informasi itu?",
+        "options": [
+          "Memberitahukannya jika ada anggota keluarga yang punya keluhan serupa",
+          "Memberitahukannya kepada dokter bedah sejak tahap pemeriksaan laboratorium",
+          "Memberitahukannya kepada dokter anestesi di hari operasi, sebelum dibius",
+          "Memberitahukannya kepada dokter bedah kalau hasil laboratoriumnya janggal"
+        ],
+        "answer_index": 1,
+        "explanation": "Memar tanpa sebab bisa berkaitan dengan pembekuan darah, sedangkan amandel dikelilingi banyak pembuluh darah. Karena itu dokter bedah perlu tahu sejak tahap pemeriksaan, tanpa menunggu hasil laboratorium atau hari operasi. Keluhan memar saja sudah cukup untuk disampaikan.",
+        "evidence_quote": "sering mengalami memar tanpa sebab, segera informasikan kepada dokter bedahmu pada tahap ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat konsultasi, dokter anestesi memeriksa lebar bukaan mulut dan susunan gigi pasien. Untuk apa pemeriksaan ini?",
+        "options": [
+          "Mempermudah pemasangan selang napas ketika operasi berlangsung",
+          "Mencari gigi berlubang yang memicu radang amandel berulang",
+          "Menghitung lama puasa yang diperlukan sebelum dibius total",
+          "Menentukan apakah amandel perlu diangkat satu atau dua sisi"
+        ],
+        "answer_index": 0,
+        "explanation": "Selang napas dipasang lewat mulut ketika pasien sudah dibius, jadi kondisi jalan napas, bukaan mulut, dan gigi perlu diketahui sebelumnya. Dokter anestesi berfokus pada keamanan pembiusan, sedangkan amandelnya menjadi urusan dokter bedah.",
+        "evidence_quote": "meraba susunan gigi geligimu untuk mempermudah pemasangan selang napas saat operasi berlangsung",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pasien pernah mual hebat setelah operasi beberapa tahun lalu. Apa gunanya ia menceritakan hal itu kepada dokter anestesi?",
+        "options": [
+          "Dokter bisa menghentikan obat bius di tengah operasi",
+          "Dokter bisa membatalkan pemeriksaan darah yang memicu rasa mual",
+          "Dokter bisa menyiapkan obat anti-mual tambahan selama prosedur",
+          "Dokter bisa memperpendek masa puasa agar lambungnya tidak kosong"
+        ],
+        "answer_index": 2,
+        "explanation": "Pengalaman dibius sebelumnya memberi petunjuk tentang respons tubuh pasien, sehingga mual dapat diantisipasi. Memperpendek puasa mungkin terdengar masuk akal, padahal lambung yang berisi justru berbahaya saat pasien dibius total.",
+        "evidence_quote": "agar mereka dapat mengantisipasinya dengan obat anti-mual tambahan selama prosedur",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa lambung yang masih berisi berbahaya saat seseorang dibius total?",
+        "options": [
+          "Refleks batuk dan menelan terhenti, sehingga isi lambung bisa masuk ke paru-paru",
+          "Makanan menyerap obat bius di lambung, sehingga pasien terbangun di tengah operasi",
+          "Lambung yang penuh menekan pembuluh darah, sehingga amandel lebih mudah berdarah",
+          "Pencernaan menjadi lebih cepat, sehingga obat bius habis sebelum operasi selesai"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam keadaan sadar, batuk dan menelan melindungi saluran napas. Saat refleks itu berhenti, isi lambung yang naik dapat masuk ke saluran napas (aspirasi) dan memicu infeksi paru-paru yang membahayakan nyawa.",
+        "evidence_quote": "refleks alami seperti menelan dan batuk akan berhenti untuk sementara",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Panduan umum puasa: makanan padat berhenti 6 sampai 8 jam sebelum operasi, susu 6 jam, dan cairan jernih 2 jam. Seorang pasien dijadwalkan operasi pukul 10.00. Asupan mana yang melanggar panduan itu?",
+        "options": [
+          "Setangkup roti pada pukul 23.30 malam sebelumnya",
+          "Segelas cairan jernih pada pukul 07.30",
+          "Sepiring nasi pada pukul 21.00 malam sebelumnya",
+          "Segelas susu pada pukul 05.30 pagi di hari operasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Dari pukul 05.30 ke pukul 10.00 hanya ada 4,5 jam, kurang dari 6 jam untuk susu. Jebakannya adalah menyamakan susu dengan cairan jernih, padahal batas waktunya berbeda. Angka ini panduan umum, jadi pasien tetap mengikuti petunjuk dokternya.",
+        "evidence_quote": "Jangan meminum susu, kopi dengan krimer, atau jus buah yang berserat.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Menjelang operasi, seseorang tetap minum kapsul minyak ikan dan vitamin E. Alasannya, \"Ini kan cuma suplemen.\" Apa yang luput dari perhatiannya?",
+        "options": [
+          "Suplemen itu membuat obat bius kehilangan pengaruhnya",
+          "Suplemen itu berpotensi memicu perdarahan berlebih",
+          "Suplemen itu menyamarkan gejala flu menjelang operasi",
+          "Suplemen itu dapat membatalkan puasanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Minyak ikan dan vitamin E termasuk yang dihindari selama 7 hingga 10 hari sebelum operasi. Label suplemen mudah membuat orang lengah, padahal yang dinilai adalah pengaruhnya terhadap perdarahan.",
+        "evidence_quote": "Jenis obat ini berpotensi memicu perdarahan berlebih.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua hari sebelum operasi, seorang pasien mendadak demam tinggi dan batuk berdahak. Langkah apa yang sesuai?",
+        "options": [
+          "Tetap datang sesuai jadwal, karena demam akan ditangani saat pembiusan",
+          "Menunggu sampai hari operasi, karena dokter akan memeriksanya sebelum dibius",
+          "Segera menghubungi rumah sakit, karena jadwal mungkin perlu diatur ulang",
+          "Memulai puasa lebih awal, karena lambung kosong meredakan batuk berdahak"
+        ],
+        "answer_index": 2,
+        "explanation": "Flu, demam, atau batuk berdahak menjelang operasi berkaitan dengan keselamatan jalan napas. Rumah sakit perlu tahu segera agar dapat memutuskan apakah operasi dijadwalkan ulang.",
+        "evidence_quote": "Operasi terkadang perlu dijadwalkan ulang demi menjaga keselamatan jalan napasmu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Orang tua ingin menenangkan anaknya sebelum tonsilektomi dengan berkata, \"Kita cuma mau jalan-jalan.\" Mengapa cara ini kurang tepat?",
+        "options": [
+          "Anak akan mengira rumah sakit adalah tempat bermain biasa",
+          "Anak akan mengira operasinya masih bisa dibatalkan kapan saja",
+          "Anak akan menolak berpuasa karena merasa hendak bepergian",
+          "Anak akan merasa dikhianati begitu tiba di rumah sakit"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang dianjurkan adalah kejujuran yang lembut, misalnya dengan perumpamaan sederhana tentang kelereng kecil pengganggu di tenggorokan. Jujur tidak berarti harus menjelaskan rincian medis kepada anak.",
+        "evidence_quote": "mereka akan merasa dikhianati saat sampai di rumah sakit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pasien dewasa berencana pulang sendiri naik taksi setelah tonsilektomi, lalu beristirahat sendirian di rumah. Apa yang kurang dari rencananya?",
+        "options": [
+          "Orang dewasa yang mengantarnya pulang dan menemaninya selama minimal 24 jam pertama",
+          "Kendaraan pribadi yang bisa ia kemudikan sendiri dari rumah sakit ke rumahnya",
+          "Anggota keluarga yang datang menjenguknya setelah 24 jam pertama terlewati",
+          "Teman dewasa yang mengantarnya pulang, lalu pergi supaya ia bisa beristirahat"
+        ],
+        "answer_index": 0,
+        "explanation": "Pendamping termasuk bagian dari persiapan, dan bisa berasal dari keluarga atau teman dewasa. Tugasnya mencakup dua hal: mengantar pulang dan menemani di rumah selama minimal 24 jam pertama. Teman yang langsung pergi baru memenuhi separuhnya.",
+        "evidence_quote": "mengantar pulang dan menemanimu di rumah selama minimal 24 jam pertama pascaoperasi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_teknik-bedah-tonsilektomi.html": [
+      {
+        "question": "Sebuah alat memotong jaringan amandel, dan tepi potongannya langsung tertutup hampir tanpa rembesan darah. Alat ini digolongkan ke teknik mana, dan mengapa?",
+        "options": [
+          "Teknik dingin, karena tidak ada darah yang perlu dihentikan secara manual",
+          "Teknik panas, karena jaringannya dilepas secara fisik dengan baja bedah",
+          "Teknik panas, karena energi termalnya menyegel pembuluh darah yang terbuka",
+          "Teknik dingin, karena tepi potongannya bersih seperti kulit jeruk yang dikupas"
+        ],
+        "answer_index": 2,
+        "explanation": "Ciri teknik panas adalah energi termal yang memotong sekaligus menyegel pembuluh darah, seperti hot wire cutter. Teknik dingin melepas tonsil secara fisik dengan baja bedah, dan rembesan darahnya dihentikan secara manual.",
+        "evidence_quote": "untuk memotong sekaligus menyegel pembuluh darah yang terbuka (kauterisasi)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa operasi dengan cold knife dissection cenderung sedikit lebih lama daripada teknik modern?",
+        "options": [
+          "Otot tenggorokannya perlu dipulihkan dari panas",
+          "Perdarahannya harus dikendalikan secara manual",
+          "Kapsul tonsilnya sengaja dibiarkan tetap utuh",
+          "Pisaunya harus didinginkan berulang kali"
+        ],
+        "answer_index": 1,
+        "explanation": "Pisau tidak menyegel pembuluh darah, jadi dokter mengendalikan perdarahan secara manual dengan kasa atau dengan mengikat pembuluh darahnya. Imbalannya, tidak ada panas yang merambat ke otot, sehingga nyeri di hari-hari pertama relatif lebih ringan.",
+        "evidence_quote": "pengendalian perdarahan harus dilakukan secara manual menggunakan *packing* kasa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dokter ingin memakai elektrokauter dengan paparan panas yang terbatas pada jaringan yang dijepit. Sistem mana yang cocok, dan mengapa?",
+        "options": [
+          "Bipolar, karena arus menyebar merata ke seluruh tubuh pasien",
+          "Monopolar, karena arus berhenti tepat di ujung alat yang dipegang dokter",
+          "Bipolar, karena arus hanya mengalir di antara dua ujung pinset",
+          "Monopolar, karena arus dialirkan menuju grounding pad di bawah tubuh"
+        ],
+        "answer_index": 2,
+        "explanation": "Jalur arus menentukan sebaran panasnya. Pada bipolar, arus tetap di antara dua ujung pinset sehingga lebih presisi. Pada monopolar, arus melewati tubuh pasien menuju grounding pad, dan keunggulannya adalah cepat mengendalikan perdarahan aktif.",
+        "evidence_quote": "Arus listrik hanya mengalir di antara dua ujung pinset *forceps* yang menjepit jaringan secara spesifik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Elektrokauter membuat perdarahan saat operasi sangat rendah, tetapi nyeri pemulihannya cenderung tinggi. Apa yang menjelaskan sisi buruk itu?",
+        "options": [
+          "Arusnya lemah sehingga pemotongannya perlu diulang",
+          "Getarannya merangsang saraf tenggorokan",
+          "Suhu tingginya mudah mencederai otot tenggorokan",
+          "Sebagian amandel tertinggal lalu meradang"
+        ],
+        "answer_index": 2,
+        "explanation": "Panas 400°C sampai 600°C menutup pembuluh darah dengan cepat, tetapi panas yang sama dapat mengenai otot di sekitarnya. Satu sifat alat bisa memberi keuntungan dan kerugian sekaligus.",
+        "evidence_quote": "mempermudah terjadinya cedera termal pada otot tenggorokan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Coblation mampu melepas jaringan tonsil tanpa panas ekstrem. Bagaimana cara kerjanya?",
+        "options": [
+          "Berkas cahaya berenergi tinggi menguapkan jaringan",
+          "Getaran ultrasonik membelah jaringan secara mekanis",
+          "Cairan saline membekukan jaringan hingga mudah dilepas",
+          "Plasma dari cairan saline memutus ikatan molekul jaringan"
+        ],
+        "answer_index": 3,
+        "explanation": "Energi frekuensi radio melewati cairan saline dan membentuk lapisan plasma dingin, yang bekerja sekitar 40°C sampai 70°C. Getaran ultrasonik adalah cara kerja harmonic scalpel, sedangkan cahaya berenergi tinggi dipakai laser.",
+        "evidence_quote": "Lapisan plasma inilah yang memutus ikatan molekul jaringan tonsil secara presisi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harmonic scalpel dan elektrokauter monopolar sama-sama bisa memotong dan menghentikan perdarahan. Apa kelebihan harmonic scalpel dari segi risiko terhadap saraf?",
+        "options": [
+          "Alatnya bekerja tanpa mengalirkan arus listrik ke tubuh pasien",
+          "Arus listriknya diarahkan menuju grounding pad",
+          "Alatnya hanya mengangkat sebagian jaringan amandel",
+          "Pemotongannya berlangsung pada suhu ruang tanpa panas"
+        ],
+        "answer_index": 0,
+        "explanation": "Harmonic scalpel memakai getaran ultrasonik, sehingga risiko stimulasi saraf yang tidak disengaja dapat ditekan. Alat ini tetap menghasilkan panas, sekitar 50°C sampai 100°C, jadi suhunya masih di atas suhu ruang.",
+        "evidence_quote": "tanpa perlu mengalirkan arus listrik ke tubuh pasien, sehingga meminimalkan risiko stimulasi saraf",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pada teknik microdebrider, dokter sengaja membiarkan kapsul tonsil tetap utuh. Apa akibatnya bagi pasien?",
+        "options": [
+          "Pembuluh darahnya tersegel, sehingga operasinya singkat",
+          "Amandel terangkat seluruhnya, sehingga sumber infeksinya hilang",
+          "Jaringan parutnya terlepas, sehingga batasnya bersih",
+          "Otot di bawahnya terlindungi, sehingga nyerinya minimal"
+        ],
+        "answer_index": 3,
+        "explanation": "Microdebrider biasanya dipakai untuk tonsilotomi, yaitu pengangkatan sebagian amandel yang menyumbat napas. Kapsul yang tersisa menjadi lapisan pelindung otot, jadi pemulihannya lebih cepat. Pengangkatan seluruh amandel adalah tujuan diseksi total.",
+        "evidence_quote": "sengaja membiarkan kapsul tonsil tetap utuh untuk melindungi otot tenggorokan di bawahnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Laser sangat efektif menekan perdarahan selama operasi. Pertimbangan apa yang membatasi pemakaiannya?",
+        "options": [
+          "Arusnya melewati tubuh pasien sehingga dokter perlu memasang grounding pad",
+          "Alatnya mahal dan risiko cedera panasnya besar bila operator kurang berpengalaman",
+          "Pembuluh darahnya harus diikat manual sehingga operasinya jauh lebih lama",
+          "Energinya terlalu lemah untuk menguapkan jaringan amandel yang membesar"
+        ],
+        "answer_index": 1,
+        "explanation": "Laser menyegel pembuluh darah secara instan, tetapi menuntut biaya alat yang tinggi, protokol khusus seperti kacamata pelindung, dan operator yang sangat berpengalaman. Grounding pad adalah perlengkapan elektrokauter monopolar.",
+        "evidence_quote": "Risiko cedera termal juga cukup besar jika tindakan tidak dilakukan oleh operator berpengalaman luas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang dewasa mengidap tonsilitis kronis berulang dan pernah mengalami abses peritonsil. Mengapa ia lebih membutuhkan diseksi total daripada pencukuran sebagian amandel?",
+        "options": [
+          "Orang dewasa perlu segera minum agar terhindar dari dehidrasi",
+          "Jaringan parut melekatkan tonsilnya pada jaringan sekitar",
+          "Kapsul tonsilnya hilang karena infeksi berulang",
+          "Amandel orang dewasa terlalu kecil untuk dijangkau alat pencukur"
+        ],
+        "answer_index": 1,
+        "explanation": "Infeksi berulang dapat membentuk fibrosis yang membuat tonsil lengket, sehingga perlu dilepas bersih di sepanjang batas kapsul. Kebutuhannya berbeda dengan anak yang amandelnya hanya membesar, karena di sana tujuannya mengecilkan ukuran dengan trauma minimal.",
+        "evidence_quote": "sering kali melekatkan tonsil pada jaringan sekelilingnya, sehingga memerlukan diseksi total",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah iklan menyatakan bahwa rumah sakit dengan alat tercanggih pasti memberi hasil tonsilektomi terbaik. Apa kelemahan pernyataan itu?",
+        "options": [
+          "Hasilnya juga bergantung pada keahlian dokter yang memakai alat dan kondisi pasien",
+          "Alat canggih dirancang untuk pasien anak dan kurang cocok bagi orang dewasa",
+          "Teknik pisau dingin umumnya memberi hasil yang lebih baik daripada alat baru",
+          "Alat canggih mempercepat operasi, tetapi perdarahannya menjadi lebih banyak"
+        ],
+        "answer_index": 0,
+        "explanation": "Setiap teknik membawa trade-off antara kecepatan, kontrol perdarahan, dan kenyamanan pemulihan. Karena itu pilihannya disesuaikan dengan kondisi pasien, fasilitas, dan kemahiran dokter, lalu didiskusikan dengan dokter spesialis THT.",
+        "evidence_quote": "Alat tercanggih sekalipun tetap bergantung pada keahlian operator yang mengendalikannya.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/06_prosedur-di-ruang-operasi.html": [
+      {
+        "question": "Selama operasi, angka pada klip oksimetri nadi di jari pasien tiba-tiba menurun, sedangkan pembacaan alat lain stabil. Informasi apa yang disampaikan alat itu?",
+        "options": [
+          "Irama jantungnya mulai tidak teratur",
+          "Tekanan darahnya turun",
+          "Kedalaman tidur pasien mulai berkurang",
+          "Kadar oksigen dalam darah pasien turun"
+        ],
+        "answer_index": 3,
+        "explanation": "Setiap sensor membaca hal yang berbeda. Klip di jari mengukur oksigen dalam darah, stiker EKG di dada memantau irama jantung, dan manset di lengan memantau tekanan darah.",
+        "evidence_quote": "klip oksimetri nadi di jari untuk mengukur kadar oksigen",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Semua anggota tim sudah siap, tetapi mereka berhenti sejenak untuk melakukan Time-Out Bedah. Kesalahan seperti apa yang dicegah oleh langkah ini?",
+        "options": [
+          "Perdarahan yang muncul setelah amandel terangkat",
+          "Operasi yang keliru jenisnya, lokasinya, atau pasiennya",
+          "Selang napas yang dilepas sebelum pasien bernapas sendiri",
+          "Isi lambung yang naik ke saluran napas saat dibius"
+        ],
+        "answer_index": 1,
+        "explanation": "Time-Out memastikan identitas pasien, jenis operasi, dan lokasi pembedahan sudah benar sebelum tindakan dimulai. Perdarahan dan pelepasan selang napas ditangani pada tahap lain, yaitu hemostasis dan ekstubasi.",
+        "evidence_quote": "Prosedur keselamatan standar ini memastikan identitas pasien, jenis operasi, dan lokasi pembedahan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pasien tonsilektomi sudah tertidur lelap karena obat bius. Mengapa dokter masih memasang selang pernapasan?",
+        "options": [
+          "Agar obat bius dapat dialirkan langsung ke jaringan amandel yang dipotong",
+          "Agar darah dari luka operasi dapat dihisap keluar lewat selang yang sama",
+          "Agar jalan napas tetap aman dan terbuka selagi dokter bedah bekerja di tenggorokan",
+          "Agar mulut pasien tertahan terbuka tanpa perlu memasang alat pembuka lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada operasi ini, area kerja dokter bedah sekaligus jalan lewat udara. Selang pernapasan mengamankan jalan itu. Tugas membuka mulut dipegang mouth gag, sedangkan darah dibersihkan dengan alat hisap khusus.",
+        "evidence_quote": "agar jalan napas tetap aman dan terbuka selama dokter bedah bekerja di area tenggorokan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam posisi Rose, bahu pasien yang telentang diganjal. Apa pengaruh ganjalan itu pada operasi?",
+        "options": [
+          "Leher menunduk sehingga lidah tidak menghalangi",
+          "Tubuh miring sehingga darah mengalir keluar lewat sudut mulut",
+          "Dada terangkat sehingga pasien setengah duduk",
+          "Leher menengadah sehingga tenggorokan lebih mudah dicapai"
+        ],
+        "answer_index": 3,
+        "explanation": "Ganjalan di bahu membuat leher sedikit ekstensi atau menengadah, dan posisi ini memberi tim bedah akses optimal ke tenggorokan. Lidah ditangani dengan cara lain, yaitu ditahan ke bawah oleh mouth gag.",
+        "evidence_quote": "dengan bahu sedikit diganjal agar leher sedikit menengadah (ekstensi)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Alat McIvor atau Crowe-Davis dipasang sebelum pengangkatan amandel. Apa yang akan menyulitkan dokter jika alat ini tidak ada?",
+        "options": [
+          "Amandel tidak dapat dijepit dan ditarik ke arah tengah",
+          "Bagian belakang tenggorokan menjadi gelap tanpa sumber cahaya",
+          "Mulut pasien bisa menutup dan lidahnya menghalangi pandangan",
+          "Pembuluh darah di bekas amandel tidak dapat ditutup dengan panas"
+        ],
+        "answer_index": 2,
+        "explanation": "Mouth gag menahan lidah ke bawah dan menjaga mulut tetap terbuka tanpa merusak gigi atau gusi. Cahaya berasal dari lampu kepala dokter, sedangkan amandel dipegang dengan klem.",
+        "evidence_quote": "Alat ini menahan lidah ke bawah dan menjaga mulut tetap terbuka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat melepas amandel, dokter bedah berusaha mengikuti garis kapsul tonsil dengan teliti. Apa risikonya jika sayatan melenceng terlalu dalam dari garis itu?",
+        "options": [
+          "Obat bius bisa hilang pengaruhnya sebelum waktunya",
+          "Selang pernapasan bisa bergeser dari tempatnya",
+          "Adenoid di balik rongga hidung bisa ikut terangkat",
+          "Otot tenggorokan yang dipakai untuk menelan bisa cedera"
+        ],
+        "answer_index": 3,
+        "explanation": "Kapsul membatasi amandel dari jaringan otot di bawahnya. Dengan mengikuti batas itu, amandel dapat terangkat utuh dan otot untuk menelan tetap aman. Karena itulah tahap ini menuntut ketelitian tinggi.",
+        "evidence_quote": "agar tonsil terangkat utuh tanpa mencederai otot tenggorokan yang berfungsi untuk menelan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Amandel berada di dalam fossa tonsil dan dibungkus kapsul tonsil. Setelah amandel diangkat utuh dengan mengikuti garis kapsulnya, apa yang terjadi pada fossa dan kapsul itu?",
+        "options": [
+          "Fossa dan kapsul tertinggal, hanya isi amandelnya yang dikeluarkan",
+          "Fossa ikut terangkat, kapsul tertinggal melapisi otot",
+          "Kapsul ikut terangkat, fossa tertinggal sebagai ruang bekasnya",
+          "Fossa dan kapsul ikut terangkat bersama sebagian otot di bawahnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Fossa adalah kantong tempat amandel berada, sedangkan kapsul adalah selaput yang membungkus amandelnya. Pembungkus ikut keluar bersama isinya, dan kantongnya tetap di tenggorokan sebagai area yang diperiksa dari rembesan darah.",
+        "evidence_quote": "tonsil kanan beserta kapsulnya dipisahkan dari otot di bawahnya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah amandel terangkat, dokter menemukan pembuluh darah yang masih merembes, lalu mengikatnya dengan benang bedah. Apa nama dan tujuan tindakan ini?",
+        "options": [
+          "Ligasi, salah satu cara untuk mencapai hemostasis",
+          "Diseksi, pemisahan amandel dari otot di bawahnya",
+          "Ekstubasi, langkah untuk mengakhiri pembiusan",
+          "Elektrokauter, penutupan pembuluh dengan panas"
+        ],
+        "answer_index": 0,
+        "explanation": "Hemostasis berarti penghentian perdarahan, dan caranya bisa beragam: panas listrik, ikatan benang (ligasi), atau tekanan dengan kasa steril. Benang menjadi ciri ligasi, sedangkan elektrokauter bekerja dengan panas.",
+        "evidence_quote": "mengikat pembuluh darah dengan benang bedah (ligasi)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kedua amandel sudah diangkat dan dosis obat tidur mulai dikurangi. Tanda apa yang ditunggu dokter anestesi sebelum mencabut selang pernapasan?",
+        "options": [
+          "Pasien bernapas sendiri secara stabil",
+          "Pasien sudah berhenti merasakan nyeri",
+          "Pasien sudah bisa menjawab pertanyaan",
+          "Pasien sudah tiba di ruang pemulihan"
+        ],
+        "answer_index": 0,
+        "explanation": "Selang itu menjaga jalan napas selama pasien dibius, jadi baru dilepas ketika pasien mampu bernapas sendiri. Proses ini disebut ekstubasi, dan termasuk langkah penutup sebelum pasien keluar dari ruang operasi.",
+        "evidence_quote": "selang pernapasan akan dicabut begitu kamu bisa kembali bernapas sendiri secara stabil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perkiraan waktu untuk tahap pengangkatan amandel adalah 20 sampai 40 menit. Sebuah keluarga cemas karena tahap itu sudah berjalan 45 menit. Pemahaman mana yang membantu mereka menilai keadaan?",
+        "options": [
+          "Angka 40 menit adalah batas aman, jadi tim medis harus segera mengakhiri operasinya",
+          "Lama operasi bisa berbeda antarpasien, dan tim medis mengutamakan ketelitian",
+          "Waktu tambahan dipakai untuk menunggu pasien bangun sampai selangnya bisa dilepas",
+          "Perkiraan itu berlaku untuk satu amandel, jadi dua amandel perlu waktu 80 menit"
+        ],
+        "answer_index": 1,
+        "explanation": "Angka durasi hanyalah perkiraan. Bagi tim medis, ketelitian dan perdarahan yang benar-benar berhenti lebih penting daripada kecepatan. Selisih beberapa menit saja belum cukup untuk menyimpulkan ada masalah.",
+        "evidence_quote": "ketelitian dan penghentian perdarahan yang tuntas jauh lebih penting daripada kecepatan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_pemulihan-awal-di-rumah-sakit.html": [
+      {
+        "question": "Operasi sudah selesai dengan lancar. Mengapa pasien masih singgah di PACU sebelum pindah ke kamar rawat inap?",
+        "options": [
+          "Kamar rawat inapnya baru boleh dipakai setelah hasil laboratorium keluar",
+          "Obat biusnya perlu ditambah agar ia tertidur sampai nyerinya menghilang",
+          "Luka di tenggorokannya perlu dijahit setelah ia sadar",
+          "Peralihannya dari kondisi terbius ke kondisi stabil perlu diawasi"
+        ],
+        "answer_index": 3,
+        "explanation": "PACU ibarat terminal transit: pesawat sudah mendarat, tetapi perjalanan belum selesai. Di sana tim memeriksa tanda vital, memastikan tidak ada perdarahan, dan menunggu kesadaran pulih.",
+        "evidence_quote": "tim medis mendampingi transisi dari kondisi tidak sadar akibat bius menuju kondisi stabil secara aman",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Monitor di PACU menunjukkan saturasi oksigen (SpO₂) seorang pasien 92%, sedangkan detak jantung dan tekanan darahnya stabil. Bagaimana membaca angka itu?",
+        "options": [
+          "Oksigennya cukup karena tekanan darahnya stabil",
+          "Oksigennya sudah melampaui target yang diperlukan",
+          "Oksigennya masih di bawah target pemantauan di PACU",
+          "Oksigennya wajar turun karena ia masih mengantuk"
+        ],
+        "answer_index": 2,
+        "explanation": "Target SpO₂ di PACU adalah di atas 95%, untuk memastikan paru-paru berfungsi optimal setelah anestesi. Setiap parameter dinilai sendiri, jadi tekanan darah yang stabil tidak menutupi saturasi yang kurang.",
+        "evidence_quote": "Alat pemantau memastikan paru-paru berfungsi optimal pascaanestesi dengan target di atas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di PACU, seorang pasien yang baru bangun dari anestesi masih linglung dan ingin tidur lagi. Keluarganya khawatir otaknya terganggu. Penjelasan mana yang sesuai?",
+        "options": [
+          "Tubuhnya sedang melawan infeksi, jadi rasa lemas ini akan bertambah",
+          "Tubuhnya kehilangan banyak darah, jadi kesadarannya sulit pulih penuh",
+          "Tubuhnya masih membuang sisa obat bius, jadi keadaan ini wajar",
+          "Tubuhnya kekurangan cairan, jadi ia perlu segera minum"
+        ],
+        "answer_index": 2,
+        "explanation": "Mengantuk atau linglung setelah bangun termasuk hal wajar karena tubuh masih membuang sisa obat anestesi. Kesadaran pulih perlahan, dan perawat terus memantaunya. Pasien baru boleh meninggalkan PACU setelah kesadarannya dipastikan pulih.",
+        "evidence_quote": "Tubuh sedang bekerja menetralisasi dan membuang sisa obat anestesi dari sistem metabolisme.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pasien membuka mata ketika namanya dipanggil, lalu terpejam lagi. Ia belum bisa mengikuti perintah menarik napas dalam. Sampai di mana proses bangunnya?",
+        "options": [
+          "Sudah mencapai orientasi penuh, tinggal menunggu tenaga",
+          "Baru bergerak secara refleks, belum merespons suara",
+          "Kembali ke fase refleks setelah sempat berorientasi penuh",
+          "Merespons suara, tetapi belum mencapai orientasi penuh"
+        ],
+        "answer_index": 3,
+        "explanation": "Membuka mata saat dipanggil lalu terpejam lagi adalah ciri fase kedua. Orientasi penuh ditandai kemampuan mengenali lingkungan dan mengikuti instruksi sederhana. Fase refleks lebih awal, berupa gerakan tangan tanpa sadar atau batuk spontan.",
+        "evidence_quote": "dengan membuka mata saat dipanggil, meski biasanya langsung terpejam kembali",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak terbangun dari bius sambil menangis histeris dan gelisah. Ibunya yakin penyebabnya hanya rasa sakit yang hebat. Apa yang luput dari dugaan ibu itu?",
+        "options": [
+          "Suhu ruang pemulihan yang terlalu sejuk bagi anak-anak",
+          "Rasa haus yang memuncak akibat puasa menjelang operasi",
+          "Pengaruh obat bius yang masih terlalu kuat di tubuhnya",
+          "Kebingungan sensorik saat pengaruh obat bius menghilang"
+        ],
+        "answer_index": 3,
+        "explanation": "Keadaan ini disebut emergence delirium dan umumnya dipicu kebingungan sensorik. Menganggap nyeri sebagai satu-satunya sebab memang menggoda karena anak baru dioperasi, padahal rasa sakit saja tidak cukup menjelaskannya.",
+        "evidence_quote": "Keadaan ini umumnya dipicu oleh kebingungan sensorik setelah pengaruh obat bius menghilang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah tonsilektomi, perawat membaringkan seorang anak dalam posisi miring. Bahaya apa yang ingin dicegah?",
+        "options": [
+          "Air liur atau rembesan darah masuk ke saluran napas",
+          "Sisa obat bius mengendap di paru-paru",
+          "Tenggorokan membengkak karena terlalu lama tegak",
+          "Leher menjadi kaku setelah lama menengadah"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam posisi lateral, cairan mengalir keluar lewat sudut mulut sehingga aspirasi dapat dicegah. Pembengkakan ditangani dengan posisi lain, yaitu semi-Fowler atau setengah duduk.",
+        "evidence_quote": "cairan akan mengalir keluar melewati sudut mulut sehingga tidak masuk ke saluran napas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pasien ditempatkan dalam posisi semi-Fowler setelah operasi. Bagaimana posisinya, dan apa manfaatnya?",
+        "options": [
+          "Berbaring miring, membantu cairan keluar dari mulut",
+          "Duduk tegak lurus, membantu pasien lebih cepat sadar dari bius",
+          "Setengah duduk, membantu mengurangi bengkak di tenggorokan",
+          "Telentang dengan bahu diganjal, membantu tenggorokan terlihat jelas"
+        ],
+        "answer_index": 2,
+        "explanation": "Semi-Fowler memakai sandaran sekitar 30° hingga 45°, jadi pasien setengah duduk. Selain mengurangi bengkak, posisi ini memudahkan bernapas. Mengalirkan cairan keluar dari mulut adalah kegunaan posisi miring.",
+        "evidence_quote": "Pengaturan ini membantu mengurangi pembengkakan pada area tenggorokan sekaligus memudahkan pernapasan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Skor Aldrete seorang pasien sudah memadai dan tanda vitalnya stabil selama 40 menit. Namun, di area operasinya masih terlihat darah segar mengalir. Apakah ia sudah memenuhi syarat keluar dari PACU?",
+        "options": [
+          "Belum, area operasinya harus bersih dari perdarahan aktif",
+          "Belum, tanda vitalnya harus stabil selama 1 sampai 2 jam",
+          "Sudah, tanda vitalnya stabil melampaui batas minimal 30 menit",
+          "Sudah, skor Aldrete telah mencakup penilaian perdarahan di area operasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Skor Aldrete menilai gerak, napas, tekanan darah, kesadaran, dan warna kulit. Perdarahan di area operasi menjadi syarat tersendiri, begitu juga nyeri dan mual yang minimal. Angka 1 sampai 2 jam adalah lama tinggal di PACU pada umumnya.",
+        "evidence_quote": "Area operasi (fauces) bersih dari tanda-tanda perdarahan aktif.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pendamping memperhatikan pasien berkali-kali menelan, padahal tidak sedang minum. Mengapa ia perlu segera memanggil perawat?",
+        "options": [
+          "Bisa jadi pasien sudah siap diberi makan",
+          "Bisa jadi ada darah yang ikut tertelan",
+          "Bisa jadi obat biusnya perlu ditambah",
+          "Bisa jadi infusnya mengalir terlalu cepat"
+        ],
+        "answer_index": 1,
+        "explanation": "Menelan berulang kali padahal tidak sedang minum bisa menunjukkan adanya darah yang tertelan. Suara napas kasar seperti mengorok atau melengking juga menjadi alasan untuk segera memanggil perawat.",
+        "evidence_quote": "segera panggil perawat jika melihat pasien berulang kali menelan (indikasi adanya darah yang tertelan)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di ruang pemulihan, seorang pasien tampak sadar dan meminta air kepada keluarganya. Mengapa permintaan itu perlu menunggu instruksi perawat?",
+        "options": [
+          "Air dapat memperlambat pembuangan sisa obat biusnya",
+          "Refleks menelannya belum pulih sempurna setelah anestesi",
+          "Air dapat melarutkan jahitan di tenggorokannya",
+          "Lambungnya harus kosong sampai ia pulang"
+        ],
+        "answer_index": 1,
+        "explanation": "Pasien yang tampak sadar belum tentu bisa menelan dengan aman setelah anestesi. Karena itu makanan dan minuman hanya diberikan atas instruksi langsung dari perawat, misalnya saat pasien dinilai siap mencoba beberapa teguk.",
+        "evidence_quote": "Refleks menelan pasien belum pulih sempurna setelah anestesi.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_manajemen-nyeri-dan-pengobatan.html": [
+      {
+        "question": "Seorang pasien panik karena telinganya ikut sakit beberapa hari setelah operasi amandel. Apa penjelasan yang paling sesuai untuk rasa sakit itu?",
+        "options": [
+          "Bengkak di tenggorokan menekan gendang telinga dari arah dalam",
+          "Ujung saraf di dalam telinga ikut terbuka saat amandel diangkat",
+          "Infeksi dari bekas luka mulai menyebar ke saluran telinga",
+          "Tenggorokan dan telinga dilayani saraf yang sama, sehingga nyerinya menjalar"
+        ],
+        "answer_index": 3,
+        "explanation": "Rasa sakit ini disebut nyeri rujukan: sumbernya di tenggorokan, tetapi terasa juga di telinga lewat saraf Glossopharyngeal. Dugaan infeksi mudah muncul, padahal nyeri telinga seperti ini bagian normal dari pemulihan.",
+        "evidence_quote": "saraf *Glossopharyngeal* melayani area tenggorokan sekaligus telinga",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pasien baru minum obat pereda nyeri setelah rasa sakitnya sangat hebat. Prinsip pengelolaan nyeri apa yang ia lewatkan?",
+        "options": [
+          "Menyimpan obat untuk malam hari karena nyeri siang bisa ditahan",
+          "Menaikkan takaran obat setiap kali nyeri terasa lebih berat dari kemarin",
+          "Mengganti jenis obat setiap hari supaya tubuh tidak menjadi terbiasa",
+          "Minum obat secara teratur sesuai jadwal, sejak nyeri masih ringan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kunci pengelolaan nyeri dengan obat adalah konsistensi, yaitu mendahului rasa sakit. Menunggu sampai nyeri hebat membuat pasien selalu tertinggal satu langkah. Mengubah takaran sendiri tidak termasuk dalam prinsip ini.",
+        "evidence_quote": "Langkah terbaik adalah mendahului rasa sakit sebelum memuncak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Parasetamol dan ibuprofen sama-sama dipakai setelah operasi amandel. Apa yang membedakan cara keduanya membantu pasien?",
+        "options": [
+          "Parasetamol menaikkan ambang rasa sakit, ibuprofen meredakan bengkak dan radang",
+          "Parasetamol meredakan bengkak dan radang, ibuprofen menaikkan ambang rasa sakit",
+          "Parasetamol membuat tenggorokan mati rasa, ibuprofen menaikkan ambang rasa sakit",
+          "Parasetamol mengendurkan otot yang kram, ibuprofen membuat tenggorokan mati rasa"
+        ],
+        "answer_index": 0,
+        "explanation": "Parasetamol bekerja pada sistem saraf pusat, sedangkan ibuprofen termasuk NSAID yang menyasar bengkak dan peradangan. Efek mati rasa datang dari obat lain, yaitu obat kumur atau spray yang mengandung lidokain.",
+        "evidence_quote": "Golongan obat ini membantu meredakan bengkak dan peradangan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa sebagian dokter membatasi NSAID tertentu pada awal pemulihan, padahal obat ini efektif?",
+        "options": [
+          "Ada kekhawatiran soal risiko perdarahan",
+          "Ada kekhawatiran tenggorokan jadi kering",
+          "Ada kekhawatiran bengkak makin parah",
+          "Ada kekhawatiran rahang menjadi kaku"
+        ],
+        "answer_index": 0,
+        "explanation": "Sebagian dokter membatasi NSAID tertentu di awal pemulihan karena risiko perdarahan. Studi terbaru menunjukkan kombinasi yang tepat tetap aman dan ampuh, jadi pemakaiannya mengikuti keputusan dokter yang merawat. Soal bengkak, NSAID malah membantu meredakannya.",
+        "evidence_quote": "sebagian dokter membatasi pemakaian NSAID tertentu di awal pemulihan karena risiko perdarahan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pasien diberi resep spray kebas berisi lidokain. Ia ingin spray itu paling membantu saat menyantap bubur. Kapan sebaiknya spray dipakai?",
+        "options": [
+          "Satu jam sebelum mulai makan",
+          "Segera setelah selesai makan",
+          "Sesaat sebelum mulai makan",
+          "Malam hari menjelang tidur"
+        ],
+        "answer_index": 2,
+        "explanation": "Lidokain memberi efek mati rasa yang sementara, jadi waktunya perlu berdekatan dengan kegiatan menelan. Pola menunggu cukup lama lebih cocok untuk obat pereda nyeri yang diminum, seperti jeda sekitar 30 menit sebelum makan.",
+        "evidence_quote": "Efek anestesi lokal ini sangat membantu jika digunakan sesaat sebelum makan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pasien jarang minum karena menelan terasa perih. Apa yang dapat terjadi pada keropeng putih di bekas operasinya?",
+        "options": [
+          "Keropeng menjadi kaku, lalu pecah",
+          "Keropeng memudar, lalu berganti kulit baru",
+          "Keropeng menebal, lalu melindungi luka",
+          "Keropeng melunak, lalu larut di air liur"
+        ],
+        "answer_index": 0,
+        "explanation": "Aliran cairan yang konsisten menjaga keropeng agar tidak kaku dan pecah. Orang mudah mengira luka lebih cepat pulih bila kering, padahal tenggorokan yang kering juga membuat rasa sakit berlipat ganda.",
+        "evidence_quote": "Aliran cairan yang konsisten mencegah keropeng putih (*slough*) di bekas operasi menjadi kaku dan pecah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak berusia 7 tahun dan ibunya menjalani operasi amandel pada hari yang sama. Pada hari ke-6, pola nyeri mana yang paling mungkin terlihat?",
+        "options": [
+          "Nyeri ibunya sudah banyak menurun, nyeri si anak masih bertahan",
+          "Nyeri si anak sudah banyak menurun, nyeri ibunya masih bertahan",
+          "Nyeri keduanya sedang memuncak karena luka mereka seusia",
+          "Nyeri keduanya tinggal separuh karena usia tidak berpengaruh"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada anak sepuluh tahun ke bawah, nyeri biasanya memuncak di hari kedua dan tinggal sekitar separuh pada hari keenam. Pada pasien yang lebih tua, nyeri cenderung bertahan hingga sekitar hari ke-9. Tanggal operasi yang sama tidak membuat polanya sama.",
+        "evidence_quote": "Pada pasien di atas sepuluh tahun, nyeri cenderung bertahan hingga sekitar hari ke-9 sebelum mereda.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Keluhan nyeri mana yang menjadi alasan untuk menghubungi dokter?",
+        "options": [
+          "Nyeri masih terasa pada hari kelima setelah operasi",
+          "Nyeri sempat mereda, lalu menjadi makin berat",
+          "Nyeri menjalar dari tenggorokan sampai ke telinga",
+          "Nyeri sudah cukup terasa sejak hari pertama"
+        ],
+        "answer_index": 1,
+        "explanation": "Arah perubahan nyeri lebih penting daripada sekadar masih adanya nyeri. Nyeri pada hari kelima biasanya memang belum mereda, jadi itu sesuai dengan polanya. Yang perlu dilaporkan adalah nyeri yang memberat setelah reda, atau kondisi yang tidak kunjung membaik.",
+        "evidence_quote": "Hubungi dokter jika nyeri makin berat setelah sempat mereda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama pemulihan, kompres dingin dianjurkan sedangkan mandi air panas dihindari. Perbedaan efek apa yang mendasari kedua anjuran itu?",
+        "options": [
+          "Dingin melebarkan pembuluh darah, panas menyempitkannya",
+          "Dingin melemaskan otot leher, panas membuatnya kaku",
+          "Dingin menyempitkan pembuluh darah, panas melebarkannya",
+          "Dingin melembapkan tenggorokan, panas mengeringkannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Suhu dingin membantu menyempitkan pembuluh darah dan mematirasakan ujung saraf yang meradang, sedangkan suhu panas dapat melebarkan pembuluh darah dan memperbesar risiko perdarahan. Dugaan soal kelembapan kurang pas, sebab tempat beruap tinggi pun termasuk yang dihindari.",
+        "evidence_quote": "suhu panas dapat memicu pelebaran pembuluh darah dan memperbesar risiko perdarahan pascaoperasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah minum obat sesuai jadwal, seorang pasien masih merasakan sedikit nyeri, tetapi ia bisa minum dengan nyaman. Bagaimana menilai pengelolaan nyerinya?",
+        "options": [
+          "Belum berhasil, karena nyeri seharusnya hilang seluruhnya oleh obat",
+          "Sudah berlebihan, karena nyeri sebaiknya dibiarkan agar luka terpantau",
+          "Belum berhasil, karena sisa nyeri menandakan jenis obatnya keliru",
+          "Sudah sesuai tujuan, karena ia masih bisa menjaga asupan cairannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Sasaran pengelolaan nyeri adalah tingkat yang wajar agar pasien tetap bisa minum. Mengejar nyeri nol persen adalah harapan yang keliru, sebab fokus utama pemulihan ada pada cairan tubuh.",
+        "evidence_quote": "Nyeri tidak harus hilang sepenuhnya hingga nol persen.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_panduan-nutrisi-dan-diet-pasca-operasi.html": [
+      {
+        "question": "Sebuah keluarga ingin mencegah penyebab utama pasien harus dirawat kembali setelah operasi amandel. Hal apa yang paling perlu mereka pantau setiap hari?",
+        "options": [
+          "Warna keropeng di luka pasien",
+          "Kecukupan minum pasien",
+          "Jumlah kalori makanan pasien",
+          "Lama waktu tidur pasien"
+        ],
+        "answer_index": 1,
+        "explanation": "Kekurangan cairan adalah penyebab utama pasien kembali dirawat di rumah sakit. Makanan bergizi tetap mendukung perbaikan jaringan, tetapi makan sampai habis belum menjamin cairannya cukup.",
+        "evidence_quote": "Kekurangan cairan adalah penyebab utama yang memaksa pasien pascatonsilektomi harus kembali dirawat di rumah sakit.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pasien bosan dengan air putih dan ingin minum jus buah. Pilihan mana yang cocok untuk luka di tenggorokannya?",
+        "options": [
+          "Jus pir bersuhu ruang",
+          "Jus tomat bersuhu ruang",
+          "Jus lemon yang diencerkan",
+          "Jus jeruk yang didinginkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Jus buah boleh selama tidak asam, misalnya apel atau pir. Jeruk, lemon, dan tomat termasuk kelompok asam yang menimbulkan perih hebat pada luka terbuka, dan mendinginkannya tidak mengubah sifat asam itu.",
+        "evidence_quote": "Jus buah yang tidak asam seperti jus apel atau pir.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Semangkuk bubur lembut disajikan masih panas. Teksturnya sudah lunak, tetapi mengapa tetap berisiko bagi pasien yang baru dioperasi?",
+        "options": [
+          "Panas mengeraskan keropeng, sehingga luka lebih mudah tergores",
+          "Panas mengentalkan lendir, sehingga bubur lebih susah untuk ditelan",
+          "Panas melebarkan pembuluh darah, sehingga luka lebih rawan berdarah",
+          "Panas membuat bubur lengket, sehingga sisa makanan menempel di luka"
+        ],
+        "answer_index": 2,
+        "explanation": "Ada dua syarat yang berjalan bersama: lunak dan dingin. Tekstur lunak mencegah goresan, sedangkan suhu yang dingin membantu menyempitkan pembuluh darah. Bubur panas hanya memenuhi satu syarat.",
+        "evidence_quote": "Memicu pelebaran pembuluh darah (risiko perdarahan).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada hari pertama di rumah, kamu ingin membelikan camilan dingin untuk pasien. Mana yang paling aman?",
+        "options": [
+          "Es krim vanila yang lembut dan dingin",
+          "Es krim kacang yang sudah agak meleleh",
+          "Yogurt dingin dengan potongan buah",
+          "Es krim dengan pecahan cokelat batangan"
+        ],
+        "answer_index": 0,
+        "explanation": "Suhu dingin saja belum cukup, isinya juga harus lembut. Kacang, cokelat batangan, dan topping keras perlu dihindari pada es krim, sedangkan yogurt dipilih yang tanpa potongan buah.",
+        "evidence_quote": "Es krim (hindari yang mengandung kacang, cokelat batangan, atau topping keras).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Memasuki hari ketiga, seorang pasien mulai mencoba makanan lunak yang lebih beragam. Hidangan mana yang memenuhi semua syarat pada tahap ini?",
+        "options": [
+          "Kentang tumbuk halus yang diberi sambal dan banyak lada",
+          "Roti panggang kering yang dipotong kecil dan didinginkan",
+          "Ikan kukus yang dihaluskan dan baru diangkat dari kukusan",
+          "Telur orak-arik sangat lembut yang sudah bersuhu ruang"
+        ],
+        "answer_index": 3,
+        "explanation": "Setelah dua hari pertama, tekstur lunak, suhu dingin atau ruang, dan bumbu ringan harus terpenuhi sekaligus. Ikan kukus halus sebenarnya boleh, hanya saja suhunya harus dipastikan tidak panas.",
+        "evidence_quote": "Telur orak-arik yang dimasak sangat lembut.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Keripik dan selai kacang kental sama-sama dihindari selama pemulihan. Apa beda alasannya?",
+        "options": [
+          "Keripik mengiritasi jaringan yang meradang, selai kacang membuat luka perih",
+          "Keripik melebarkan pembuluh darah, selai kacang mengiritasi jaringan meradang",
+          "Keripik bisa menempel di area operasi, selai kacang dapat merobek keropeng",
+          "Keripik dapat merobek keropeng, selai kacang bisa menempel di area operasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Setiap kelompok makanan punya masalahnya sendiri. Keripik keras dan tajam, sedangkan selai kacang kental itu lengket dan sulit ditelan. Iritasi jaringan yang meradang adalah alasan untuk makanan pedas.",
+        "evidence_quote": "Sulit ditelan dan bisa menempel di area operasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pasien minum air dingin dengan sedotan karena terasa lebih praktis. Mengapa cara minum ini sebaiknya diganti?",
+        "options": [
+          "Minum dengan sedotan mengentalkan lendir di luka",
+          "Tekanan saat menyedot berpotensi merusak luka",
+          "Aliran dari sedotan membuat air kurang dingin",
+          "Udara dari sedotan mengeringkan keropeng luka"
+        ],
+        "answer_index": 1,
+        "explanation": "Masalahnya ada pada tekanan negatif ketika menyedot, yang juga dapat memicu perdarahan. Minumannya sendiri sudah tepat, jadi cukup ubah caranya dengan minum langsung dari gelas.",
+        "evidence_quote": "tekanan negatif saat menyedot berpotensi merusak luka operasi dan memicu perdarahan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pasien minum obat pereda nyeri dari dokter pada pukul 12.00. Pukul berapa waktu yang paling ideal untuk mulai makan?",
+        "options": [
+          "Pukul 11.30",
+          "Pukul 12.45",
+          "Pukul 14.30",
+          "Pukul 12.05"
+        ],
+        "answer_index": 1,
+        "explanation": "Waktu idealnya 30 sampai 60 menit setelah obat, yaitu antara pukul 12.30 dan 13.00. Makan lima menit setelah minum obat berarti menelan saat efeknya belum optimal.",
+        "evidence_quote": "Waktu paling ideal untuk makan adalah 30 hingga 60 menit setelah mengonsumsi obat pereda nyeri dari dokter",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Karena sangat perih, seorang anak tidak bisa minum apa pun sejak siang, dan kini sudah malam. Apa yang perlu dilakukan orang tuanya?",
+        "options": [
+          "Menawarkan minum lagi besok pagi",
+          "Mencatatnya untuk jadwal kontrol nanti",
+          "Menghubungi dokter malam itu juga",
+          "Memberinya puding sebagai pengganti air"
+        ],
+        "answer_index": 2,
+        "explanation": "Tidak bisa minum sama sekali selama lebih dari beberapa jam sudah menjadi alasan untuk segera menghubungi dokter. Dehidrasi dapat terjadi dengan cepat, terutama pada anak-anak, sehingga menunggu sampai pagi berisiko.",
+        "evidence_quote": "sama sekali tidak bisa minum cairan selama lebih dari beberapa jam, segera hubungi dokter",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah makan, sisa makanan masih terasa di dalam mulut pasien. Cara membersihkan mana yang sesuai?",
+        "options": [
+          "Berkumur kuat dengan air bersuhu ruang",
+          "Menggosok bekas luka dengan kain lembut",
+          "Membilas mulut perlahan dengan air putih",
+          "Membilas mulut dengan air perasan lemon"
+        ],
+        "answer_index": 2,
+        "explanation": "Kebersihan mulut tetap perlu dijaga dengan bilasan yang perlahan memakai air putih. Air lemon termasuk bahan asam yang menimbulkan rasa perih hebat pada luka terbuka.",
+        "evidence_quote": "membilasnya perlahan memakai air putih setelah makan untuk menyingkirkan sisa makanan",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/10_aktivitas-dan-masa-penyembuhan-di-rumah.html": [
+      {
+        "question": "Pada hari kelima, kamu melihat lapisan putih keabu-abuan di bekas amandel pasien. Tidak ada keluhan lain. Bagaimana lapisan itu sebaiknya dipahami?",
+        "options": [
+          "Jaringan amandel yang tumbuh kembali",
+          "Sisa makanan yang perlu dibersihkan",
+          "Keropeng alami yang melindungi luka",
+          "Nanah yang menandakan adanya infeksi"
+        ],
+        "answer_index": 2,
+        "explanation": "Lapisan ini disebut slough dan mulai terbentuk sejak hari-hari pertama. Warnanya sering disangka tanda infeksi, padahal fungsinya melindungi luka di bawahnya.",
+        "evidence_quote": "Lapisan ini berfungsi sebagai keropeng pelindung alami, dan kehadirannya tidak menandakan infeksi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang remaja merasa sudah sehat pada hari ke-6 dan ingin bersepeda di luar rumah. Mengapa waktunya justru rawan?",
+        "options": [
+          "Efek obat bius masih tersisa dan keseimbangannya terganggu",
+          "Keropeng sedang mulai mengelupas dan lukanya mudah berdarah",
+          "Keropeng baru mulai terbentuk dan lukanya belum tertutup",
+          "Udara luar terlalu lembap dan bengkaknya mudah bertambah"
+        ],
+        "answer_index": 1,
+        "explanation": "Keropeng mengelupas pada hari ke-5 hingga ke-10, jadi rasa sehat dan luka yang aman adalah dua hal berbeda. Pembentukan keropeng sendiri sudah dimulai sejak hari-hari pertama.",
+        "evidence_quote": "keropeng ini mulai mengelupas pada hari ke-5 hingga ke-10, yang dapat memicu risiko perdarahan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana aktivitas fisik yang melelahkan bisa berujung pada perdarahan di luka bekas amandel?",
+        "options": [
+          "Tekanan darah melonjak, lalu mendorong sumbat darah di luka",
+          "Pembuluh darah menyempit, lalu luka kekurangan aliran darah",
+          "Suhu tubuh meningkat, lalu keropeng melunak dan larut",
+          "Napas menjadi cepat, lalu keropeng mengering dan mengeras"
+        ],
+        "answer_index": 0,
+        "explanation": "Luka yang baru mulai mengering ditahan oleh sumbat darah. Tekanan yang tinggi dapat mendorong sumbat itu, sehingga memicu perdarahan hebat. Panas memang berpengaruh juga, tetapi lewat pembuluh darah yang melebar.",
+        "evidence_quote": "Tekanan tinggi ini dapat mendorong sumbat darah pada luka yang baru mulai mengering",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada hari ke-14, dokter mengizinkan seorang anak kembali ke sekolah, tetapi belum membolehkannya ikut pelajaran olahraga selama satu minggu lagi. Apa makna keputusan itu?",
+        "options": [
+          "Syarat makan dan tidur untuk kembali ke sekolah ternyata belum terpenuhi",
+          "Siap kembali ke kelas belum berarti siap untuk kegiatan fisik yang berat",
+          "Izin sekolah diberikan lebih cepat daripada masa pemulihan pada umumnya",
+          "Masa keropeng mengelupas diperkirakan baru dimulai pada minggu ketiga"
+        ],
+        "answer_index": 1,
+        "explanation": "Tiap kegiatan memberi beban yang berbeda. Olahraga berat bisa menaikkan tekanan darah, sehingga kembalinya mengikuti izin dokter, terpisah dari izin sekolah. Keropeng sendiri biasanya mengelupas pada hari ke-5 hingga ke-10.",
+        "evidence_quote": "meski ia belum boleh mengikuti pelajaran olahraga selama satu minggu ke depan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada tiga hari pertama, pasien dianjurkan berbaring dengan 2-3 bantal di bawah kepala. Apa dua manfaat posisi ini?",
+        "options": [
+          "Keropeng cepat lepas dan nyeri telinga hilang",
+          "Tekanan darah stabil dan suara lebih jernih",
+          "Bengkak berkurang dan napas lebih mudah",
+          "Tenggorokan tetap basah dan rasa mual mereda"
+        ],
+        "answer_index": 2,
+        "explanation": "Kepala yang lebih tinggi sangat membantu mengurangi pembengkakan di tenggorokan sekaligus melegakan pernapasan. Kelembapan tenggorokan dijaga dengan cara lain, misalnya minum berkala dan pelembap udara.",
+        "evidence_quote": "Cara ini sangat membantu mengurangi pembengkakan di tenggorokan dan mempermudah pernapasan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pada hari ke-8, nyeri seorang pasien sudah mulai mereda. Sikap mana yang paling sesuai dengan tahap pemulihannya?",
+        "options": [
+          "Beralih ke makanan keras karena rasa nyeri sudah tidak mengganggu",
+          "Kembali berolahraga karena masa pengelupasan keropeng sudah selesai",
+          "Meneruskan tirah baring penuh karena luka belum boleh digerakkan",
+          "Lebih banyak bergerak di dalam rumah sambil tetap waspada perdarahan"
+        ],
+        "answer_index": 3,
+        "explanation": "Fase transisi memberi sedikit kelonggaran, tetapi keropeng masih bisa mengelupas sampai sekitar hari ke-10. Nyeri yang mereda mudah disangka tanda bahwa risiko sudah selesai.",
+        "evidence_quote": "risiko perdarahan belum sepenuhnya hilang di awal fase ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di rumah, seorang pasien melakukan empat kebiasaan berikut selama pemulihan. Mana yang perlu ia hentikan?",
+        "options": [
+          "Menyalakan pelembap udara di kamar saat malam",
+          "Mengatur AC agar embusannya menjauh dari wajah",
+          "Menyikat gigi belakang dengan gerakan pelan",
+          "Memakai obat kumur dengan kadar alkohol tinggi"
+        ],
+        "answer_index": 3,
+        "explanation": "Merawat mulut tetap perlu, termasuk menyikat gigi secara teratur. Yang dihindari adalah berkumur terlalu kuat dan obat kumur beralkohol tinggi, meskipun niatnya menjaga kebersihan.",
+        "evidence_quote": "Hindari berkumur terlalu kuat atau memakai obat kumur (*mouthwash*) beralkohol tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat siswa sama-sama berada di hari ke-12 setelah operasi. Siapa yang paling memenuhi syarat untuk kembali ke sekolah?",
+        "options": [
+          "Siswa yang tidur nyenyak dan makan cukup tanpa obat nyeri dosis tinggi",
+          "Siswa yang tidur nyenyak tanpa obat, tetapi baru sanggup makan sedikit",
+          "Siswa yang makan cukup tanpa obat, tetapi terbangun malam karena nyeri",
+          "Siswa yang makan dan tidur dengan baik berkat obat nyeri golongan narkotik"
+        ],
+        "answer_index": 0,
+        "explanation": "Ada tiga syarat yang perlu terpenuhi bersama: lepas dari obat nyeri kuat, asupan makan dan minum cukup, dan tidur stabil. Siswa yang tampak baik karena obat golongan narkotik belum memenuhi syarat pertama.",
+        "evidence_quote": "Tidak lagi bergantung pada obat pereda nyeri dosis tinggi atau golongan narkotik.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pekerja lapangan ingin pulih total sebelum kembali ke pekerjaannya yang berat. Langkah apa yang disarankan untuknya?",
+        "options": [
+          "Membahas dengan dokter perpanjangan istirahat hingga 3 minggu",
+          "Berlatih mengangkat beban ringan sejak minggu pertama di rumah",
+          "Mulai bekerja separuh hari pada hari ke-8 agar tubuh terbiasa",
+          "Kembali bekerja penuh segera setelah nyerinya mulai mereda"
+        ],
+        "answer_index": 0,
+        "explanation": "Masa 10 hingga 14 hari berlaku secara umum. Atlet dan pekerja lapangan disarankan membahas perpanjangan istirahat hingga 3 minggu dengan dokter demi memastikan pemulihan total. Nyeri yang mereda belum cukup sebagai patokan.",
+        "evidence_quote": "diskusikan dengan dokter untuk memperpanjang masa istirahat hingga 3 minggu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa pasien dianjurkan memakai papan tulis atau pesan teks pada hari-hari pertama?",
+        "options": [
+          "Supaya udara kering tidak masuk lewat mulut",
+          "Supaya otot tenggorokan bisa beristirahat",
+          "Supaya nyeri tidak menjalar sampai telinga",
+          "Supaya keropeng lebih cepat terbentuk rapi"
+        ],
+        "answer_index": 1,
+        "explanation": "Berbicara membuat otot tenggorokan terus bekerja, padahal fase awal berfokus pada istirahat. Untuk udara yang kering, jalan keluarnya adalah pelembap udara di kamar.",
+        "evidence_quote": "batasi berbicara dan gunakan papan tulis atau pesan teks untuk berkomunikasi agar otot tenggorokan bisa beristirahat",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/11_risiko-dan-komplikasi-tonsilektomi.html": [
+      {
+        "question": "Beberapa saat setelah bangun dari bius umum, seorang pasien merasa mual dan pening. Apa arti keluhan ini pada umumnya?",
+        "options": [
+          "Respons alami tubuh saat mengeluarkan sisa obat bius",
+          "Tanda jalan napas menyempit karena anak tekak bengkak",
+          "Gejala awal reaksi alergi berat terhadap obat bius",
+          "Tanda pembuluh darah di luka belum menutup sempurna"
+        ],
+        "answer_index": 0,
+        "explanation": "Mual, muntah, atau pening termasuk efek samping umum anestesi dan bisa terasa selama beberapa saat. Reaksi alergi berat memang ada, tetapi sangat jarang, sekitar satu dari puluhan ribu kasus.",
+        "evidence_quote": "Ini adalah respons alami tubuh saat mencoba mengeluarkan sisa gas atau obat anestesi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pasien mengalami perdarahan delapan jam setelah operasi. Apa penyebab yang biasanya mendasari perdarahan pada waktu ini?",
+        "options": [
+          "Pembuluh darah tidak menutup sempurna saat operasi",
+          "Pembuluh darah pecah setelah olahraga yang berat",
+          "Keropeng terlepas terlalu dini akibat makanan keras",
+          "Keropeng retak karena tenggorokan terlalu kering"
+        ],
+        "answer_index": 0,
+        "explanation": "Perdarahan dalam 24 jam pertama disebut perdarahan primer. Lepasnya keropeng berkaitan dengan perdarahan sekunder, yang datang sekitar hari ke-5 hingga ke-10.",
+        "evidence_quote": "biasanya karena pembuluh darah yang tidak menutup sempurna selama prosedur",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada hari ketujuh, seorang remaja makan keripik, lalu lukanya berdarah. Apa yang terjadi pada lukanya?",
+        "options": [
+          "Pembuluh darah luka tidak menutup sempurna saat operasi",
+          "Keropeng yang belum matang robek karena tergores keripik",
+          "Keropeng melunak dan larut karena terkena minyak keripik",
+          "Pembuluh darah melebar karena rasa asin dari keripik"
+        ],
+        "answer_index": 1,
+        "explanation": "Potongan keripik yang tajam merobek keropeng yang belum matang untuk lepas secara alami. Hari ketujuh masih termasuk masa rawan perdarahan sekunder, meskipun nyerinya sudah berkurang.",
+        "evidence_quote": "telah merobek keropeng (scab) yang sebenarnya belum matang untuk terkelupas secara alami",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada hari ke-6, seorang pasien meludah dan melihat darah merah segar. Apa yang harus ia lakukan?",
+        "options": [
+          "Beristirahat dulu dan memeriksanya esok hari",
+          "Segera mencari bantuan medis tanpa menunda",
+          "Mencatatnya untuk dilaporkan saat jadwal kontrol",
+          "Menunggu sampai darah itu berubah kecokelatan"
+        ],
+        "answer_index": 1,
+        "explanation": "Perdarahan sekunder sering diawali tetesan darah berwarna merah terang. Karena itu, darah merah segar yang tampak sedikit pun perlu segera mendapat bantuan medis. Menunggu warnanya berubah hanya membuang waktu.",
+        "evidence_quote": "Jika kamu melihat darah merah segar, segera cari bantuan medis tanpa menunda.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dehidrasi setelah operasi amandel sering digambarkan sebagai lingkaran setan. Urutan mana yang menunjukkan putaran itu?",
+        "options": [
+          "Mual sesudah bius, sering muntah, nyeri mereda, makin jarang minum",
+          "Enggan minum, tenggorokan kering, nyeri memburuk, makin takut minum",
+          "Banyak minum, tenggorokan bengkak, nyeri memburuk, makin enggan minum",
+          "Enggan minum, keropeng melunak, nyeri menghilang, makin lupa minum"
+        ],
+        "answer_index": 1,
+        "explanation": "Disebut lingkaran setan karena akibatnya kembali menjadi penyebab. Tenggorokan kering terasa jauh lebih sakit, lalu rasa sakit itu membuat pasien semakin menghindari minum.",
+        "evidence_quote": "Rasa sakit yang memburuk tersebut membuat pasien semakin takut untuk minum",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Minum obat pereda nyeri sesuai jadwal ikut membantu mencegah dehidrasi. Bagaimana hubungan keduanya?",
+        "options": [
+          "Keropeng lebih cepat lepas, sehingga menelan terasa mudah",
+          "Obat menahan cairan, sehingga tubuh jarang kehilangan air",
+          "Obat melembapkan luka, sehingga kebutuhan minum berkurang",
+          "Nyeri lebih terkendali, sehingga pasien tetap sanggup minum"
+        ],
+        "answer_index": 3,
+        "explanation": "Obat tidak menambah cairan tubuh secara langsung. Perannya menjaga kenyamanan, sehingga rasa sakit tidak menghalangi makan dan minum. Karena itu, menunggu nyeri memuncak membuat pasien kesakitan sekaligus makin enggan minum.",
+        "evidence_quote": "untuk menjaga kenyamanan, sehingga kamu tetap bisa makan dan minum dengan baik",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pada malam-malam pertama setelah operasi, seorang pasien malah terdengar mendengkur dan merasa ada yang mengganjal. Apa penyebab yang mungkin?",
+        "options": [
+          "Amandel yang diangkat mulai tumbuh kembali",
+          "Ruang tenggorokan yang lapang menggetarkan udara",
+          "Anak tekak dan jaringan sekitarnya membengkak",
+          "Keropeng putih menebal dan menutup tenggorokan"
+        ],
+        "answer_index": 2,
+        "explanation": "Manipulasi alat bedah dapat membuat anak tekak dan jaringan sekitarnya mengalami edema (pembengkakan) dalam beberapa hari pertama. Pada situasi yang sangat jarang, bengkak berlebihan dapat mempersempit jalan napas. Bila napas terasa sesak atau berbunyi mencicit, segera ke UGD.",
+        "evidence_quote": "Uvula (anak tekak) serta jaringan di sekitarnya bisa mengalami edema atau pembengkakan akibat manipulasi alat bedah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pasien merasakan rasa logam di lidahnya untuk sementara waktu setelah operasi. Apa pemicu yang biasa menyebabkan dysgeusia ini?",
+        "options": [
+          "Perubahan resonansi karena ruang mulut melebar",
+          "Pembengkakan pada anak tekak sesudah operasi",
+          "Tekanan pada saraf lidah selama operasi",
+          "Tubuh yang masih mengeluarkan sisa gas bius"
+        ],
+        "answer_index": 2,
+        "explanation": "Dysgeusia biasanya berkaitan dengan saraf lidah yang tertekan saat operasi, atau dengan penggunaan alat elektrokauter. Sisa gas dan obat bius lebih berkaitan dengan mual dan pening setelah terbangun.",
+        "evidence_quote": "Hal ini biasanya dipicu oleh tekanan pada saraf lidah selama operasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum operasi, seorang pasien bersuara sengau karena amandelnya besar. Setelah pulih, suaranya terdengar lebih jernih. Apa penjelasannya?",
+        "options": [
+          "Anak tekaknya mengecil, sehingga pita suaranya bergetar lebih kuat",
+          "Ototnya lama beristirahat, sehingga pita suaranya menjadi lebih kencang",
+          "Saraf lidahnya kini lebih peka, sehingga pengucapannya lebih jelas",
+          "Ruang tenggorokan lebih lapang, sehingga resonansi suaranya berubah"
+        ],
+        "answer_index": 3,
+        "explanation": "Amandel yang besar menyumbat ruang tempat suara bergema. Setelah sumbatan diangkat, ruangnya menjadi lapang dan gema suara ikut berubah. Mudah mengira pita suaranya yang membaik, padahal kuncinya ada pada ruang itu.",
+        "evidence_quote": "Perubahan ruang ini otomatis memengaruhi resonansi suara",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perdarahan sekunder terjadi pada sekitar 2% hingga 5% pasien. Kalau ada 200 pasien yang dioperasi, kira-kira berapa yang mengalaminya?",
+        "options": [
+          "Sekitar 4 sampai 10 orang",
+          "Sekitar 20 sampai 50 orang",
+          "Sekitar 2 sampai 5 orang",
+          "Sekitar 40 sampai 100 orang"
+        ],
+        "answer_index": 0,
+        "explanation": "Dua persen dari 200 adalah 4 dan lima persennya adalah 10. Angka 2 sampai 5 muncul bila persen dibaca sebagai jumlah orang. Mayoritas pasien melewati operasi dengan aman, tetapi risikonya cukup nyata untuk diwaspadai.",
+        "evidence_quote": "Kasus ini terjadi pada sekitar 2% hingga 5% pasien.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_tanda-bahaya-dan-kapan-menghubungi-dokter.html": [
+      {
+        "question": "Seorang pasien muntah dan warnanya gelap seperti bubuk kopi. Apa arti muntahan itu dan apa langkahnya?",
+        "options": [
+          "Ada keropeng yang tertelan, amati sampai muntah berikutnya",
+          "Ada sisa obat yang belum larut, minum air lebih banyak",
+          "Ada darah lama bercampur asam lambung, tunggu jadwal kontrol",
+          "Ada darah lama bercampur asam lambung, segera ke UGD"
+        ],
+        "answer_index": 3,
+        "explanation": "Darah yang sudah bercampur asam lambung berwarna gelap, jadi mudah dikira bukan darah. Warna gelap tidak membuatnya lebih ringan, karena tanda ini termasuk alasan untuk segera ke UGD.",
+        "evidence_quote": "Ini menandakan adanya darah lama yang bercampur dengan asam lambung.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perdarahan muncul pada hari ke-7 setelah operasi. Bagaimana perdarahan ini digolongkan, dan apa yang sedang terjadi pada luka?",
+        "options": [
+          "Primer, saat pembuluh darah luka belum menutup",
+          "Sekunder, saat keropeng pelindung baru terbentuk",
+          "Primer, saat keropeng pelindung mulai terkelupas",
+          "Sekunder, saat keropeng pelindung mulai terkelupas"
+        ],
+        "answer_index": 3,
+        "explanation": "Batas perdarahan primer adalah 24 jam pertama. Sesudah itu, masa rawannya ada di hari ke-5 hingga ke-10, tepat ketika eschar atau keropeng putih terlepas dan pembuluh di bawahnya bisa terbuka lagi.",
+        "evidence_quote": "terjadi antara hari ke-5 hingga ke-10, tepat saat keropeng putih pelindung luka (*eschar*) mulai terkelupas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pasien takut menelan, lemas luar biasa, dan tidak buang air kecil sejak pagi. Ia tetap beristirahat karena menganggap itu wajar sesudah operasi. Apa kekeliruannya?",
+        "options": [
+          "Ia mengira perdarahan sekunder sebagai rasa nyeri biasa",
+          "Ia mengira tanda dehidrasi sebagai kelelahan biasa",
+          "Ia mengira tanda infeksi sebagai demam yang biasa",
+          "Ia mengira jalan napas menyempit sebagai bengkak biasa"
+        ],
+        "answer_index": 1,
+        "explanation": "Lemas luar biasa dan tidak buang air kecil sejak pagi mengarah pada dehidrasi, jadi dokter bedah atau klinik perlu dihubungi. Tidak buang air kecil lebih dari 8 jam saja sudah menjadi alasan untuk menghubungi mereka. Bila diabaikan, pasien dapat berakhir dengan rawat inap untuk infus.",
+        "evidence_quote": "Ia mengira kondisi lemas ini wajar setelah operasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karena takut nyeri, seorang pasien hanya minum sedikit selama beberapa hari. Selain pemulihan jaringan yang melambat, risiko apa yang ikut naik?",
+        "options": [
+          "Perdarahan saat keropeng terlepas",
+          "Perdarahan pada 24 jam pertama",
+          "Penumpukan nanah di bekas luka",
+          "Penyempitan pada jalan napas"
+        ],
+        "answer_index": 0,
+        "explanation": "Kurang minum dapat membuat lapisan pelindung luka terkelupas terlalu cepat, sehingga risiko perdarahan sekunder meningkat. Perdarahan primer sudah lewat waktunya, karena terjadi dalam 24 jam pertama.",
+        "evidence_quote": "kekurangan cairan justru memperlambat pemulihan jaringan tenggorokan dan meningkatkan risiko perdarahan sekunder",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Tiga dari keluhan berikut ditangani dengan menghubungi dokter bedah atau klinik. Mana satu keluhan yang harus segera dibawa ke UGD?",
+        "options": [
+          "Nyeri hebat yang tidak mempan obat",
+          "Napas berbunyi mencicit",
+          "Tidak buang air kecil selama 9 jam",
+          "Demam setinggi 39°C"
+        ],
+        "answer_index": 1,
+        "explanation": "Napas mencicit atau stridor menandakan bengkak mulai menyempitkan jalan napas. Tiga keluhan lain tetap perlu dilaporkan ke dokter bedah atau klinik dan tidak boleh diabaikan.",
+        "evidence_quote": "| Sesak napas atau napas berbunyi mencicit | **Segera ke UGD** |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Air liur seorang anak terus mengalir keluar setelah operasi. Mengapa hal ini termasuk tanda darurat?",
+        "options": [
+          "Keropengnya terlepas dan larut di mulut",
+          "Tubuhnya kelebihan cairan setelah minum",
+          "Tenggorokannya tidak bisa dipakai menelan",
+          "Lukanya sedang mengeluarkan banyak nanah"
+        ],
+        "answer_index": 2,
+        "explanation": "Air liur menumpuk dan keluar karena tidak bisa ditelan. Tanda ini berkaitan dengan pembengkakan yang mulai menyempitkan jalan napas, sehingga perlu segera dibawa ke UGD.",
+        "evidence_quote": "karena tenggorokan sama sekali tidak bisa digunakan untuk menelan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada malam setelah operasi, suhu tubuh seorang anak 37,8°C tanpa keluhan lain. Bagaimana sebaiknya orang tuanya membaca angka ini?",
+        "options": [
+          "Tanda dehidrasi berat karena luka membutuhkan cairan",
+          "Tanda perdarahan primer yang belum terlihat dari luar",
+          "Kenaikan suhu ringan yang biasa pada hari-hari awal",
+          "Tanda infeksi karena sudah melewati suhu 37,5°C"
+        ],
+        "answer_index": 2,
+        "explanation": "Suhu sekitar 37,5°C sampai 38°C biasa terjadi pada hari pertama atau kedua. Hubungi dokter bedah atau klinik bila demam melewati 38,5°C, terutama jika tidak kunjung turun walau sudah minum obat pereda demam.",
+        "evidence_quote": "biasa terjadi pada hari pertama atau kedua",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada hari ke-9, nyeri hebat seorang pasien malah bertambah parah dan demamnya bertahan di 39°C walau sudah minum obat. Kumpulan tanda ini mengarah ke mana?",
+        "options": [
+          "Pengelupasan keropeng yang wajar",
+          "Pembengkakan pada jalan napas",
+          "Kekurangan cairan yang berat",
+          "Infeksi pada bekas operasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Nyeri hebat yang bertambah parah setelah hari ketujuh dan demam di atas 38,5°C yang tidak turun dengan obat adalah tanda infeksi. Keadaan ini perlu disampaikan ke dokter bedah atau klinik.",
+        "evidence_quote": "Nyeri hebat yang justru bertambah parah setelah hari ketujuh.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang anak berdarah dari tenggorokan pada hari keenam. Ia sudah berkumur air es, tetapi setelah lima menit darahnya belum berhenti. Apa langkah orang tuanya?",
+        "options": [
+          "Menunggu satu jam lagi sambil terus memantau",
+          "Membuat janji periksa di klinik untuk esok hari",
+          "Langsung membawa anaknya ke UGD saat itu juga",
+          "Mengulang kumur air es sampai darah berhenti"
+        ],
+        "answer_index": 2,
+        "explanation": "Darah merah segar yang mengalir aktif sudah menjadi alasan untuk segera ke UGD, jadi berkumur air es tidak boleh menunda keberangkatan. Perdarahan yang bertahan lebih dari beberapa menit juga perlu ditangani di sana, supaya dokter bisa menghentikannya sebelum menjadi serius.",
+        "evidence_quote": "Perdarahan terus berlangsung lebih dari beberapa menit dan tidak kunjung mereda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kondisi seorang pasien terasa tidak beres bagimu, padahal belum ada tanda bahaya yang jelas. Apa langkah yang sesuai?",
+        "options": [
+          "Segera menghubungi tenaga medis",
+          "Mengamati dulu sampai satu tanda bahaya terlihat",
+          "Menyimpan pertanyaannya untuk jadwal kontrol",
+          "Membandingkan dulu dengan pengalaman pasien lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Pemeriksaan yang ternyata menunjukkan tidak ada masalah serius jauh lebih ringan akibatnya daripada gejala berbahaya yang diabaikan. Firasat bahwa ada yang tidak beres sudah cukup menjadi alasan.",
+        "evidence_quote": "Jika instingmu mengatakan ada sesuatu yang tidak beres, segera hubungi tenaga medis.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/13_manfaat-jangka-panjang-tonsilektomi.html": [
+      {
+        "question": "Dua tahun setelah operasi amandel, seseorang mengalami radang tenggorokan ringan dan mengira operasinya gagal. Penjelasan mana yang lebih tepat?",
+        "options": [
+          "Faringitis masih mungkin terjadi, biasanya dengan gejala lebih ringan",
+          "Tubuhnya kehilangan antibiotik alami yang dulu dibuat oleh amandel",
+          "Luka bekas operasinya belum pulih, sehingga peradangannya muncul lagi",
+          "Sistem imunnya melemah, sehingga semua infeksi kini lebih mudah masuk"
+        ],
+        "answer_index": 0,
+        "explanation": "Tonsilitis menyerang amandel, sedangkan faringitis adalah radang tenggorokan biasa yang tetap bisa datang. Satu kali radang ringan tidak menandakan imun melemah, sebab frekuensi dan beratnya biasanya jauh berkurang.",
+        "evidence_quote": "pasien masih bisa terkena faringitis (radang tenggorokan biasa)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana berkurangnya infeksi tenggorokan setelah tonsilektomi bisa ikut menguntungkan usus?",
+        "options": [
+          "Antibiotik lebih jarang dipakai, sehingga mikrobiota usus terlindungi",
+          "Kuman tenggorokan tidak lagi tertelan, sehingga usus bebas dari racun",
+          "Tubuh berhenti melawan radang, sehingga energinya dialihkan ke usus",
+          "Napas saat tidur lebih lancar, sehingga usus bisa beristirahat lebih lama"
+        ],
+        "answer_index": 0,
+        "explanation": "Hubungannya berjalan lewat obat: infeksi yang jarang membuat kebutuhan antibiotik turun. Dampaknya terasa pada mikrobiota usus sekaligus pada risiko resistensi kuman.",
+        "evidence_quote": "Tanpa infeksi berulang, tubuh tidak lagi membutuhkan banyak antibiotik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang dengan amandel sangat besar bernapas lancar saat terjaga, tetapi napasnya tersumbat ketika tidur. Apa yang membuat tidur berbeda?",
+        "options": [
+          "Hormon pertumbuhan dilepaskan, sehingga jaringan amandel ikut membesar",
+          "Amandel meradang di malam hari, sehingga ukurannya bertambah besar",
+          "Kebutuhan oksigen meningkat, sehingga saluran udara terasa lebih sempit",
+          "Otot tenggorokan rileks, sehingga amandel dapat menutup saluran udara"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang berubah saat tidur adalah otot tenggorokan. Otot itu rileks, sehingga amandel yang besar dapat menutup saluran udara sepenuhnya.",
+        "evidence_quote": "Ketika otot-otot tenggorokan rileks saat tidur, amandel ini dapat menutup saluran udara sepenuhnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak dianggap hiperaktif di kelas. Setiap malam ia mendengkur keras dan napasnya sering terganggu. Apa yang mungkin menjadi akar perilakunya?",
+        "options": [
+          "Terlalu sering absen karena infeksi",
+          "Kekurangan gizi karena sulit menelan",
+          "Kurang tidur yang berlangsung lama",
+          "Penurunan daya tahan karena obat"
+        ],
+        "answer_index": 2,
+        "explanation": "Gangguan napas malam memotong tidur, dan kurang tidur kronis pada anak bisa tampak sebagai perilaku hiperaktif atau sulit fokus. Karena itu, banyak anak yang fokusnya membaik setelah tidurnya tenang.",
+        "evidence_quote": "ternyata hanya mengalami kurang tidur kronis akibat gangguan pernapasan saat malam hari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah amandel yang membesar diangkat, tumbuh kembang anak dapat membaik lewat dua jalur. Pasangan jalur mana yang tepat?",
+        "options": [
+          "Kelenjar getah bening membesar, dan tubuh menyimpan lebih banyak energi",
+          "Hormon pertumbuhan lepas lebih optimal, dan makan terasa lebih nyaman",
+          "Adenoid membuat hormon pertumbuhan, dan antibiotik menambah nafsu makan",
+          "Oksigen menggantikan sebagian gizi, dan kebutuhan makan ikut berkurang"
+        ],
+        "answer_index": 1,
+        "explanation": "Jalur pertama lewat tidur nyenyak yang membantu pelepasan hormon pertumbuhan. Jalur kedua lewat hilangnya disfagia (sulit menelan), sehingga anak bisa makan nyaman dan berat badannya terbantu.",
+        "evidence_quote": "Tidur nyenyak tanpa hambatan membantu pelepasan hormon pertumbuhan berlangsung lebih optimal.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang rajin menyikat gigi, tetapi bau mulut kronisnya baru hilang setelah tonsilektomi. Apa sumber bau yang ikut terangkat?",
+        "options": [
+          "Tonsilolit",
+          "Keropeng luka",
+          "Mikrobiota usus",
+          "Tonsil lingual"
+        ],
+        "answer_index": 0,
+        "explanation": "Tonsilolit atau batu amandel menjadi penyebab bau mulut kronis, dan masalah ini tuntas ketika amandelnya diangkat. Keropeng baru ada setelah operasi, jadi tidak bisa menjadi penyebab bau yang sudah lama.",
+        "evidence_quote": "Operasi ini menuntaskan masalah batu amandel (tonsilolit) penyebab bau mulut kronis.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Amandel ikut menjaga tenggorokan dari kuman. Mengapa pertahanan tubuh umumnya tetap terjaga setelah amandel diangkat?",
+        "options": [
+          "Lapisan keropeng menetap sebagai pelindung tenggorokan",
+          "Antibiotik rutin menggantikan peran jaringan yang hilang",
+          "Amandel baru tumbuh perlahan di bekas luka operasi",
+          "Jaringan limfoid lain siap mengambil alih tugasnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Pertahanan tenggorokan dikerjakan bersama oleh beberapa jaringan, termasuk adenoid, tonsil lingual, dan kelenjar getah bening. Kebutuhan antibiotik malah berkurang ketika infeksi tidak lagi berulang.",
+        "evidence_quote": "yang siap mengambil alih tugas pertahanan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Amandel itu organ pertahanan, jadi keberadaannya selalu menguntungkan tubuh.\" Apa yang ia lewatkan?",
+        "options": [
+          "Amandel yang rusak pulih sendiri setelah infeksinya berulang beberapa kali",
+          "Amandel sejak awal berperan untuk pernapasan, terpisah dari sistem imun",
+          "Amandel yang sering terinfeksi menjadi lebih terlatih melawan bakteri",
+          "Amandel yang rusak kehilangan fungsinya dan menjadi sarang bakteri"
+        ],
+        "answer_index": 3,
+        "explanation": "Peran awal amandel memang pertahanan, tetapi infeksi berulang dapat merusaknya. Dalam keadaan itu, amandel lebih mirip filter kotor yang merugikan daripada penjaga yang makin kuat.",
+        "evidence_quote": "justru kehilangan fungsinya dan berubah menjadi sarang bakteri yang merugikan tubuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siapa yang paling mungkin menilai rasa sakit selama pemulihan tonsilektomi sepadan dengan hasilnya?",
+        "options": [
+          "Orang dengan radang tenggorokan ringan yang jarang sekali muncul",
+          "Orang sehat yang ingin terhindar dari flu dan batuk musiman",
+          "Orang dengan radang amandel yang kambuh berkali-kali tiap tahun",
+          "Orang dengan imun lemah yang ingin daya tahannya menjadi kuat"
+        ],
+        "answer_index": 2,
+        "explanation": "Bagi sebagian besar orang dengan infeksi kronis atau gangguan pernapasan, hasil jangka panjangnya dinilai sepadan. Operasi ini umumnya tidak melemahkan imun, tetapi juga tidak dijanjikan sebagai penguat imun. Keputusan untuk operasi tetap dibahas dengan dokter THT.",
+        "evidence_quote": "bagi sebagian besar orang yang menderita infeksi kronis atau gangguan pernapasan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sudah sembuh secara fisik, tetapi masih cemas dan menghindari teman-temannya. Bagaimana kualitas hidupnya dinilai?",
+        "options": [
+          "Sudah pulih penuh, karena kesehatan fisik menentukan sisi lainnya",
+          "Belum pulih penuh, karena sisi mental dan sosialnya ikut dihitung",
+          "Belum bisa dinilai, karena sisi sosial berada di luar ukurannya",
+          "Sudah pulih penuh, karena rasa cemas termasuk urusan yang terpisah"
+        ],
+        "answer_index": 1,
+        "explanation": "Kualitas hidup menggabungkan kesehatan fisik, kesehatan mental, dan fungsi sosial. Tubuh yang sembuh baru menjawab satu bagian, sehingga dua bagian lainnya tetap perlu diperhatikan.",
+        "evidence_quote": "Kualitas hidup adalah parameter luas yang mencakup kesejahteraan fisik, emosional, dan sosial.",
+        "difficulty": "mudah"
+      }
+    ]
+  }
+}

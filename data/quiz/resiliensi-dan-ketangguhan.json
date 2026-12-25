@@ -1,0 +1,1589 @@
+{
+  "book": "resiliensi-dan-ketangguhan",
+  "chapters": {
+    "content/01_dasar-dasar-resiliensi-dan-ketangguhan.html": [
+      {
+        "question": "Seorang siswa gagal di seleksi olimpiade sains. Tindakan mana yang menunjukkan bounce forward (melompat ke depan)?",
+        "options": [
+          "Menahan rasa kecewanya supaya teman-temannya melihat ia tetap kuat",
+          "Beralih ke lomba yang lebih mudah supaya tidak kecewa lagi",
+          "Ikut seleksi lagi dengan cara belajar baru hasil evaluasinya",
+          "Ikut seleksi lagi dengan cara belajar lama setelah kecewanya reda"
+        ],
+        "answer_index": 2,
+        "explanation": "Bounce forward terjadi saat seseorang kembali dengan membawa pelajaran dan kekuatan baru. Kembali memakai cara lama setelah kecewa reda lebih mirip karet gelang: pulih ke bentuk semula, tanpa ada yang bertambah.",
+        "evidence_quote": "setelah mengalami tekanan, kita kembali dengan membawa pembelajaran dan kekuatan baru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat IGD penuh sesak, seorang perawat tetap bekerja teliti tanpa goyah. Malamnya ia mengolah rasa lelahnya dan memikirkan pelajaran dari hari itu. Bagaimana kedua sikap ini paling tepat dibaca?",
+        "options": [
+          "Saat di IGD ia menunjukkan ketangguhan, malamnya resiliensi",
+          "Saat di IGD ia menunjukkan resiliensi, malamnya ketangguhan",
+          "Keduanya ketangguhan, sebab ia tidak menyerah seharian penuh",
+          "Keduanya resiliensi, sebab ia menyesuaikan diri dengan keadaan"
+        ],
+        "answer_index": 0,
+        "explanation": "Ketangguhan tampak saat seseorang tetap berfungsi di bawah tekanan langsung. Resiliensi tampak saat ia memulihkan diri dan belajar dari pengalaman. Tidak menyerah seharian baru menggambarkan yang pertama.",
+        "evidence_quote": "| **Fokus Utama** | Pemulihan & Adaptasi | Daya Tahan & Kekuatan |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu selalu sanggup menahan tekanan sampai tugas selesai, tetapi sesudahnya butuh waktu sangat lama untuk pulih. Kemampuan mana yang paling perlu ia latih?",
+        "options": [
+          "Menjaga disiplin kerja saat tekanan sedang memuncak",
+          "Menumbuhkan keberanian untuk menghadapi benturan keras",
+          "Mempertahankan fokus ketika keadaan di sekitarnya kacau",
+          "Mengenali dan mengolah emosinya dengan lebih lentur"
+        ],
+        "answer_index": 3,
+        "explanation": "Daya tahannya sudah baik. Yang kurang adalah sisi resiliensi, yaitu kelenturan dan pengolahan emosi yang mempercepat pemulihan. Menambah disiplin atau keberanian hanya menguatkan perisai yang sudah ia punya.",
+        "evidence_quote": "Fleksibel, mampu mengolah emosi, dan memiliki daya pulih yang cepat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pekerja kantor hidup aman dan jarang kelelahan fisik. Namun, sejak bergabung dengan belasan grup kerja di ponselnya, pikirannya terasa habis tiap malam. Apa penjelasan yang paling cocok?",
+        "options": [
+          "Kariernya tidak pasti sehingga ia terus mencari kabar baru",
+          "Otaknya dipaksa terus mengolah informasi tanpa jeda",
+          "Keahliannya mulai tergeser oleh perubahan teknologi",
+          "Tubuhnya sedang bereaksi terhadap ancaman fisik di sekitarnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Tantangan modern banyak datang sebagai stres kognitif dan emosional. Arus informasi tanpa henti membuat otak terus bekerja. Tanpa resiliensi, keadaan itu mudah berujung pada kelelahan mental. Pergeseran keahlian akibat teknologi adalah tantangan lain, yaitu soal karier.",
+        "evidence_quote": "Arus informasi yang terus-menerus menuntut otak kita untuk terus bekerja.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Temanmu berkata, \"Kakakku lahir dengan mental kuat, aku tidak. Jadi percuma aku berusaha.\" Tanggapan mana yang paling tepat?",
+        "options": [
+          "Mental yang lemah sejak lahir bisa ditutupi dengan bantuan orang lain",
+          "Mental kuat bawaan biasanya baru terlihat setelah krisis besar datang",
+          "Mental kuat bawaan ada pada setiap orang dan akan muncul pada waktunya",
+          "Mental kuat terbentuk lewat pikiran dan tindakan yang dipelajari bertahap"
+        ],
+        "answer_index": 3,
+        "explanation": "Resiliensi bekerja seperti otot: latihan membuatnya lebih kuat. Anggapan bahwa semua orang sudah membawanya dan tinggal menunggu terdengar menghibur, padahal tetap menganggap resiliensi sebagai bawaan lahir.",
+        "evidence_quote": "mental yang bisa dilatih dan diperkuat melalui perilaku, pikiran, dan tindakan yang dipelajari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menjelang acara, seorang ketua panitia berkata, \"Acara ini akan berjalan baik, walau dananya mepet dan dua pengisi acara belum pasti.\" Komponen resiliensi mana yang paling tampak dari ucapannya?",
+        "options": [
+          "Regulasi emosi",
+          "Optimisme realistis",
+          "Efikasi diri",
+          "Kesadaran diri"
+        ],
+        "answer_index": 1,
+        "explanation": "Ia percaya hasilnya baik sekaligus mengakui tantangan yang nyata, dan itulah optimisme realistis. Efikasi diri mudah tertukar dengannya, padahal komponen itu berisi keyakinan pada kemampuan sendiri untuk memecahkan masalah.",
+        "evidence_quote": "Percaya bahwa hal baik akan terjadi, sambil sadar akan tantangan yang ada.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam rapat, seseorang membentak rekannya. Saat itu juga ia tahu persis bahwa ia kesal karena idenya diabaikan. Apa yang bisa disimpulkan tentang komponen resiliensinya?",
+        "options": [
+          "Efikasi dirinya ada, kesadaran dirinya masih lemah",
+          "Kesadaran dirinya ada, efikasi dirinya masih lemah",
+          "Kesadaran dirinya ada, regulasi emosinya masih lemah",
+          "Regulasi emosinya ada, kesadaran dirinya masih lemah"
+        ],
+        "answer_index": 2,
+        "explanation": "Ia mengenali perasaan dan penyebabnya, jadi kesadaran dirinya bekerja. Namun, ia belum mampu tetap tenang di bawah tekanan. Mengenali emosi dan mengaturnya adalah dua kemampuan berbeda yang sama-sama perlu dilatih.",
+        "evidence_quote": "Memahami apa yang kita rasakan dan mengapa kita merasakannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Resiliensi bisa digambarkan sebagai (kekuatan internal + dukungan eksternal) × adaptabilitas. Seseorang bermental kuat dan didukung keluarga, tetapi hampir tidak mau menyesuaikan diri. Apa perkiraan dari rumus ini?",
+        "options": [
+          "Resiliensinya besar karena dukungan keluarga menutup kekurangan itu",
+          "Resiliensinya kecil karena faktor yang mengalikan jumlah itu kecil",
+          "Resiliensinya turun sedikit karena hanya satu dari tiga unsur yang kurang",
+          "Resiliensinya tetap karena adaptabilitas berada di luar penjumlahan"
+        ],
+        "answer_index": 1,
+        "explanation": "Adaptabilitas mengalikan seluruh isi kurung, jadi nilainya yang kecil mengecilkan semua kekuatan lain. Dukungan keluarga hanya bisa menutup kekurangan kekuatan internal, sebab keduanya dijumlahkan.",
+        "evidence_quote": "\\text{Resiliensi} \\approx (\\text{Kekuatan Internal} + \\text{Dukungan Eksternal}) \\times \\text{Adaptabilitas}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Proyekmu gagal dan atasan mengkritiknya dengan tajam. Pikiran mana yang paling menunjukkan resiliensi sesudah krisis seperti ini?",
+        "options": [
+          "Tahap uji coba kami lemah, jadi bagian itu yang kubenahi",
+          "Aku memang tidak kompeten, jadi lebih baik aku mundur",
+          "Kritik itu berlebihan, jadi tidak perlu kupikirkan lagi",
+          "Rekan-rekan pasti kecewa, jadi aku menjauh dulu dari mereka"
+        ],
+        "answer_index": 0,
+        "explanation": "Resiliensi berarti mengevaluasi kejadian secara objektif dan mencari apa yang bisa diperbaiki. Menolak kritik terasa melindungi harga diri, padahal kesempatan untuk mengevaluasi ikut hilang.",
+        "evidence_quote": "Ia mengevaluasi kejadian itu secara objektif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Divisi tempatmu bekerja tiba-tiba dibubarkan dan kamu masih sedih. Sikap mana yang paling sesuai dengan dasar resiliensi?",
+        "options": [
+          "Menolak kenyataan itu sampai perusahaan memberi alasan yang terasa adil",
+          "Mencari cara supaya keputusan perusahaan bisa kamu kendalikan lain kali",
+          "Menerima kenyataan itu dan mulai menata langkah berikutnya sambil bersedih",
+          "Menunggu sampai kesedihan itu hilang, baru mulai menata langkah berikutnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Resiliensi berangkat dari penerimaan bahwa kesulitan itu bagian dari hidup, lalu berfokus pada respons yang bisa kamu kendalikan. Menunggu sedih hilang dulu terasa masuk akal, padahal kamu bisa melangkah sambil tetap merasakannya.",
+        "evidence_quote": "Resiliensi berarti kamu terus melangkah maju *meskipun* sedang merasakan sakit atau kesedihan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_pola-pikir-berkembang-growth-mindset-pondasi-utama-resiliensi.html": [
+      {
+        "question": "Setelah satu penampilan buruk, seorang pemain piano berhenti berlatih dan berkata, \"Ternyata memang cuma segini aku.\" Pandangan apa yang mendasari sikapnya?",
+        "options": [
+          "Kemampuan itu naik turun, dan gagal berarti ia sedang kurang fokus",
+          "Kemampuan itu tumbuh lambat, dan gagal berarti butuh guru yang tepat",
+          "Kemampuan itu menyusut bila tidak diberi beban latihan yang cukup",
+          "Kemampuan itu bentukan jadi, dan gagal berarti cacat menetap"
+        ],
+        "answer_index": 3,
+        "explanation": "Ia memandang kemampuannya seperti patung batu: sekali dipahat bentuknya tetap, dan retak berarti rusak. Pandangan bahwa kemampuan menyusut tanpa latihan justru menganggapnya seperti otot, yang masih bisa dibentuk.",
+        "evidence_quote": "Jika patung itu retak (gagal), maka ia dianggap rusak selamanya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rekanmu lolos beasiswa yang juga kamu incar, sedangkan kamu tidak. Respons mana yang paling mencerminkan pola pikir berkembang?",
+        "options": [
+          "Memberinya selamat, lalu mencoret beasiswa itu dari rencanamu",
+          "Bertekad mengalahkannya supaya kamu tidak merasa kalah",
+          "Menyimpulkan bahwa ia memang lebih cerdas sejak awal",
+          "Bertanya bagaimana ia menyiapkan berkas dan wawancaranya"
+        ],
+        "answer_index": 3,
+        "explanation": "Pola pikir berkembang memakai keberhasilan orang lain sebagai sumber pelajaran. Tekad untuk mengalahkannya terlihat penuh semangat, tetapi dorongannya adalah rasa terancam, ciri pola pikir tetap.",
+        "evidence_quote": "| Merasa terancam atau iri. | Menjadikannya sumber inspirasi dan pelajaran. |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengganti kalimat \"Saya tidak bisa berenang\" menjadi \"Saya belum bisa berenang\". Apa yang sebenarnya berubah?",
+        "options": [
+          "Kegagalan dipahami sebagai tahap yang masih berjalan",
+          "Kegagalan dilupakan sehingga rasa percaya dirinya pulih",
+          "Kegagalan dianggap akan teratasi seiring bertambahnya usia",
+          "Kegagalan terasa ringan karena tanggung jawabnya berkurang"
+        ],
+        "answer_index": 0,
+        "explanation": "Kata \"belum\" membuka ruang bagi masa depan, jadi ketidakmampuan hari ini tidak lagi dibaca sebagai kondisi permanen. Kata itu tidak menghapus kegagalan atau tanggung jawab untuk berlatih.",
+        "evidence_quote": "Ia mengubah kegagalan dari sebuah kondisi permanen menjadi sebuah proses yang sedang berjalan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang karyawan ragu belajar bahasa pemrograman karena merasa otaknya sudah \"jadi\". Temuan tentang neuroplastisitas mana yang paling menjawab keraguannya?",
+        "options": [
+          "Hubungan antarneuron menguat saat orang memecahkan masalah sulit",
+          "Kekuatan hubungan antarneuron menetap, dan orang belajar mengakalinya",
+          "Otak menyimpan bakat tersembunyi yang muncul saat orang membutuhkannya",
+          "Neuron lama diganti neuron yang lebih cepat saat orang belajar hal baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Neuroplastisitas berarti otak bisa beradaptasi: belajar hal baru dan memecahkan masalah memperkuat sinapsis. Yang berubah adalah koneksi antarneuron, jadi gagasan penggantian neuron lama keliru membaca prosesnya.",
+        "evidence_quote": "koneksi antarneuron (sinapsis) di otak kita menjadi lebih kuat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pertumbuhan kemampuan diilustrasikan dengan P(t) = P₀·eᵏᵗ. Dua orang punya kemampuan awal dan lama latihan yang sama, tetapi yang satu lebih terbuka pada umpan balik. Apa yang diperkirakan rumus ini?",
+        "options": [
+          "Nilai P₀-nya lebih besar, jadi ia unggul sejak hari pertama",
+          "Nilai k-nya lebih besar, jadi jarak mereka makin lebar",
+          "Nilai k-nya lebih besar, tetapi jarak mereka tetap sama",
+          "Nilai t-nya lebih besar, jadi ia sampai lebih dulu"
+        ],
+        "answer_index": 1,
+        "explanation": "Keterbukaan pada umpan balik diwakili oleh k, laju pertumbuhan. Karena k ada di pangkat, selisih kecil pada k membuat jarak kemampuan mereka melebar seiring waktu. P₀ dan t milik keduanya sudah sama, jadi perbedaan tidak datang dari sana.",
+        "evidence_quote": "adalah konstanta tingkat pembelajaran (seberapa terbuka kita pada umpan balik).",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang mahasiswa lulus ujian yang sulit. Pujian mana kepada dirinya sendiri yang paling memperkuat pola pikir berkembang?",
+        "options": [
+          "\"Ternyata aku memang pintar di mata kuliah ini\"",
+          "\"Aku berbakat, jadi ujian berikutnya juga akan mudah\"",
+          "\"Nilaiku lebih tinggi daripada kebanyakan teman sekelas\"",
+          "\"Membuat ringkasan tiap minggu ternyata cara yang pas\""
+        ],
+        "answer_index": 3,
+        "explanation": "Memuji strategi atau kegigihan mengarahkan perhatian pada hal yang bisa diulang dan diperbaiki. Memuji diri karena \"pintar\" memang menyenangkan, tetapi mengikat hasil pada sifat yang dianggap tetap.",
+        "evidence_quote": "\"strategi yang tepat\" atau \"usaha yang gigih\"",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pemain catur selalu menang mudah melawan pemula dan merasa permainannya mandek. Langkah mana yang paling membantunya berkembang?",
+        "options": [
+          "Menunggu sampai ia yakin siap menang di tingkat lain",
+          "Menambah jumlah partai melawan lawan yang sama",
+          "Melawan pemain yang kemampuannya sedikit melebihi dia",
+          "Melawan juara nasional supaya cepat terbiasa kalah"
+        ],
+        "answer_index": 2,
+        "explanation": "Tantangan yang pas terasa menantang tetapi masih bisa diatasi. Lawan yang terlalu mudah tidak memberi pelajaran, sedangkan lawan yang jauh di atas kemampuannya berisiko membuatnya frustrasi.",
+        "evidence_quote": "tempat kamu merasa tertantang tetapi masih mampu mengatasinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Adonan rotimu gagal mengembang. Kamu langsung mencoba lagi dengan takaran dan cara yang persis sama. Bagian mana dari siklus belajar ala pola pikir berkembang yang kamu lewati?",
+        "options": [
+          "Menambah jumlah percobaan sampai tangan terbiasa",
+          "Menganalisis kesalahan, lalu menyesuaikan strategi",
+          "Memulihkan rasa percaya diri sebelum mencoba lagi",
+          "Menurunkan target supaya tidak gagal untuk kedua kali"
+        ],
+        "answer_index": 1,
+        "explanation": "Setelah gagal, siklusnya berlanjut ke analisis kesalahan dan penyesuaian strategi, baru mencoba lagi. Langsung mengulang cara yang sama terlihat gigih, padahal belum ada pemahaman baru yang dipakai.",
+        "evidence_quote": "menyesuaikan strategi, sampai mencoba lagi dengan bekal pemahaman yang baru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Atasan mengkritik isi presentasimu. Sejak itu kamu berhenti menyapanya dan memilih jalan lain supaya tidak berpapasan. Apa kekeliruan khas pola pikir tetap di sini?",
+        "options": [
+          "Memperlakukan kritik sebagai data tanpa memeriksa kebenarannya dulu",
+          "Menilai kemampuan presentasi sendiri terlalu tinggi sebelum dikritik",
+          "Membaca kritik atas hasil kerja sebagai penolakan terhadap diri",
+          "Mengandalkan latihan keras tanpa memikirkan strategi yang sesuai"
+        ],
+        "answer_index": 2,
+        "explanation": "Pola pikir tetap mudah mengubah komentar tentang pekerjaan menjadi serangan pribadi, sehingga orang menjauh dan kehilangan bahan perbaikan. Respons yang bertumbuh adalah mencatat kekurangan dan meminta saran yang spesifik.",
+        "evidence_quote": "menganggap atasan tidak menyukaimu secara pribadi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang teman berkata, \"Kalau percaya growth mindset, berarti semua orang yang tekun pasti jadi sehebat Mozart.\" Bagaimana pernyataan ini perlu diluruskan?",
+        "options": [
+          "Ketekunan membawa orang sampai batas bakat yang bisa diukur dari awal",
+          "Ketekunan menjamin hasil setara asalkan dimulai sejak usia yang sama",
+          "Ketekunan bisa membawa orang jauh, tetapi hasil akhirnya tidak dijamin",
+          "Ketekunan hanya berguna bagi orang yang bakatnya sudah terlihat"
+        ],
+        "answer_index": 2,
+        "explanation": "Pola pikir berkembang mengatakan kita tidak tahu seberapa jauh seseorang bisa melangkah jika tekun. Itu berbeda dengan janji bahwa semua orang akan menjadi Mozart. Itu juga berbeda dengan anggapan bahwa batasnya sudah diketahui sejak awal.",
+        "evidence_quote": "Itu tidak berarti semua orang pasti bisa menjadi Einstein atau Mozart.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_kecerdasan-emosional-dalam-krisis-menavigasi-badai-tanpa-kehilangan-arah.html": [
+      {
+        "question": "Kamu membalas pesan rekan dengan kata-kata kasar. Semenit kemudian kamu heran mengapa bisa menulis begitu. Apa yang paling mungkin terjadi di otakmu?",
+        "options": [
+          "Prefrontal cortex mengambil alih sebelum amigdala sempat memberi alarm",
+          "Prefrontal cortex kelelahan karena terlalu lama menimbang jawaban",
+          "Amigdala terlambat memberi alarm sehingga pesan itu lolos dari kendali",
+          "Amigdala mengambil alih sebelum prefrontal cortex sempat menimbang"
+        ],
+        "answer_index": 3,
+        "explanation": "Amigdala bekerja sebagai sistem alarm. Dalam amygdala hijack, ia lebih dulu memegang kendali, sedangkan bagian rasional baru menyusul. Karena itu, kamu bisa bereaksi lebih dulu dan baru menimbangnya sesudah itu.",
+        "evidence_quote": "amigdala sering kali mengambil alih kendali sebelum bagian otak rasional kita",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Emosi negatif bisa diibaratkan lampu merah di dashboard mobil. Kamu cemas soal tagihan yang menumpuk. Tindakan mana yang sejalan dengan cara membaca lampu itu dengan baik?",
+        "options": [
+          "Segera meminjam uang supaya rasa cemasnya cepat mereda",
+          "Mengalihkan pikiran dengan hiburan sampai cemasnya lewat",
+          "Mengingatkan diri bahwa banyak orang punya tagihan serupa",
+          "Mencari tahu sumber cemasnya, lalu menyusun rencana bayar"
+        ],
+        "answer_index": 3,
+        "explanation": "Lampu indikator perlu dibaca artinya, lalu ditindaklanjuti dengan tenang. Mengalihkan pikiran sama dengan mengabaikan lampu sampai mesin rusak. Keputusan mendadak saat panik mirip membanting setir.",
+        "evidence_quote": "mengambil tindakan perbaikan yang tepat tanpa kehilangan kendali atas kemudi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ada ilustrasi sederhana: kapasitas rasional ≈ 1 / intensitas emosi. Kalau intensitas emosi seseorang naik dari 2 menjadi 4, apa yang terjadi pada kapasitas rasionalnya?",
+        "options": [
+          "Turun menjadi separuh dari semula",
+          "Turun sebanyak dua satuan dari semula",
+          "Naik menjadi dua kali lipat dari semula",
+          "Turun menjadi seperempat dari semula"
+        ],
+        "answer_index": 0,
+        "explanation": "Kapasitasnya berubah dari 1/2 menjadi 1/4, jadi tinggal separuh. Angka 1/4 adalah nilai barunya, dan itu mudah tertukar dengan \"seperempat dari semula\". Pesannya: makin tinggi emosi, makin sempit ruang untuk logika.",
+        "evidence_quote": "semakin tinggi emosimu (marah, takut, panik), semakin kecil ruang yang tersisa untuk logika",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu iri melihat teman naik jabatan. Kalimat mana yang mengakui emosi itu sekaligus memberi jarak antara emosi dan identitasmu?",
+        "options": [
+          "\"Aku tidak iri, hanya kurang tidur beberapa hari ini\"",
+          "\"Aku memang iri, dan begitulah aku dari dulu\"",
+          "\"Ada rasa iri yang sedang muncul dalam diriku\"",
+          "\"Aku iri, dan ini gara-gara dia suka pamer\""
+        ],
+        "answer_index": 2,
+        "explanation": "Menyebut emosi sebagai sesuatu yang hadir membuatmu bisa mengamatinya tanpa melebur dengannya. Menyangkal rasa iri tidak memberi jarak, sebab emosinya hanya ditekan dan tidak dikenali.",
+        "evidence_quote": "menciptakan jarak antara identitasmu dan emosi tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa yang berubah dalam situasi krisis ketika seseorang memakai metode S.T.O.P dengan baik?",
+        "options": [
+          "Reaksi spontannya menjadi lebih cepat dan lebih terarah",
+          "Pemicu yang mengganggunya menjadi lebih jarang muncul",
+          "Emosi negatifnya hilang sebelum ia mulai bertindak",
+          "Jeda antara pemicu dan reaksinya menjadi lebih longgar"
+        ],
+        "answer_index": 3,
+        "explanation": "S.T.O.P memperlebar ruang antara stimulus dan respons, tempat kamu bebas memilih tindakan. Pemicunya tetap ada, dan emosinya cukup mereda sedikit sebelum kamu lanjut. Menunggu emosi hilang total tidak diperlukan.",
+        "evidence_quote": "Teknik untuk memperlebar ruang ini adalah dengan **Metode S.T.O.P**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Adikmu memecahkan gelas kesayanganmu. Kamu sudah berhenti bicara dan menarik napas dalam. Menurut urutan S.T.O.P, apa yang kamu lakukan sekarang?",
+        "options": [
+          "Menasihati adikmu selagi suaramu sudah lebih tenang",
+          "Memperhatikan ketegangan tubuh dan isi pikiranmu apa adanya",
+          "Menanyakan pada dirimu tindakan apa yang paling efektif",
+          "Menilai apakah kemarahanmu ini pantas atau berlebihan"
+        ],
+        "answer_index": 1,
+        "explanation": "Setelah berhenti dan bernapas, giliran Observe: mengamati tubuh dan pikiran tanpa menghakimi. Bertanya soal tindakan paling efektif termasuk Proceed, langkah sesudahnya. Menilai pantas tidaknya emosi berarti sudah menghakimi.",
+        "evidence_quote": "Amati apa yang terjadi di dalam tubuhmu dan apa yang sedang kamu pikirkan tanpa menghakimi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Situasi mana yang paling cocok ditangani dengan memberi waktu satu malam sebelum bertindak (Filter 24 Jam)?",
+        "options": [
+          "Membalas surel rekan yang menyinggung perasaanmu",
+          "Mengangkat barang dari gudang yang mulai kebanjiran",
+          "Menghubungi teknisi saat server toko sedang mati",
+          "Mengabari klien bahwa rapat sejam lagi harus batal"
+        ],
+        "answer_index": 0,
+        "explanation": "Filter ini berlaku untuk hal yang tidak menuntut tindakan detik itu juga, terutama balasan yang emosional. Server mati, banjir, dan rapat sejam lagi akan memburuk bila ditunda semalam.",
+        "evidence_quote": "berikan waktu satu malam sebelum mengambil keputusan besar atau mengirim pesan balasan yang emosional",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu sangat kesal dan bimbang apakah harus mundur dari kepanitiaan. Pertanyaan mana yang merupakan teknik self-distancing?",
+        "options": [
+          "\"Apa nama emosi yang sedang kurasakan sekarang?\"",
+          "\"Apa saranku kalau sahabatku ada di posisi ini?\"",
+          "\"Apa yang kurasakan di tubuhku saat memikirkannya?\"",
+          "\"Bagian mana dari ceritaku yang benar-benar terjadi?\""
+        ],
+        "answer_index": 1,
+        "explanation": "Self-distancing mengajakmu melihat masalah dari sudut orang luar, misalnya dengan membayangkan sahabat yang mengalaminya. Pertanyaan lain juga berguna, tetapi fungsinya memindai emosi atau memisahkan fakta dari narasi.",
+        "evidence_quote": "Ini membantu kamu melihat masalah dari perspektif objektif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa bercerita, \"Dosen mengembalikan proposalku penuh coretan. Ia menyesal membimbingku dan skripsiku pasti gagal.\" Bagian mana yang layak menjadi pijakan untuk mencari solusi?",
+        "options": [
+          "Dosennya menyesal menjadi pembimbingnya",
+          "Skripsinya kemungkinan besar akan gagal",
+          "Proposalnya kembali dengan banyak catatan",
+          "Kemampuannya diragukan oleh sang dosen"
+        ],
+        "answer_index": 2,
+        "explanation": "Hanya coretan pada proposal yang benar-benar terjadi, dan dari situ perbaikan bisa dimulai. Penyesalan dosen dan kegagalan skripsi adalah narasi yang disusun emosi, walau terasa sama nyatanya.",
+        "evidence_quote": "*Fokuslah hanya pada fakta untuk mencari solusi.*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siapa yang paling menunjukkan kecerdasan emosional yang sehat?",
+        "options": [
+          "Orang yang masih sering marah, tetapi tindakannya tetap sesuai nilainya",
+          "Orang yang jarang marah karena menghindari situasi yang menekan",
+          "Orang yang tampak tenang karena terlatih menepis rasa marahnya",
+          "Orang yang mengutarakan semua marahnya saat itu juga supaya lega"
+        ],
+        "answer_index": 0,
+        "explanation": "Kecerdasan emosional berarti merasakan emosi tanpa membiarkannya memegang kendali atas nilai dan tindakanmu. Tampak tenang belum tentu tanda sehat, sebab langkah awal mengelola emosi adalah mengenalinya tanpa menekan.",
+        "evidence_quote": "menjaganya agar tidak memegang kendali atas nilai-nilai dan tindakan jangka panjangmu",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_seni-membingkai-ulang-cognitive-reframing.html": [
+      {
+        "question": "Kamu ditolak magang, lalu membingkai ulang penolakan itu. Apa yang terjadi pada fakta dan caramu memandangnya?",
+        "options": [
+          "Faktanya kamu perhalus supaya tidak terlalu menyakitkan",
+          "Faktanya kamu lupakan, perasaanmu menjadi lebih positif",
+          "Faktanya tetap, tanggung jawabnya pindah ke pihak lain",
+          "Faktanya tetap, makna yang kamu ambil darinya bergeser"
+        ],
+        "answer_index": 3,
+        "explanation": "Membingkai ulang mirip menggeser sudut kamera: pemandangannya sama, komposisinya berbeda. Kamu tidak perlu memperhalus atau melupakan penolakan itu, cukup mencari makna yang lebih berguna.",
+        "evidence_quote": "melihat situasi yang sama melalui \"lensa\" yang berbeda",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua orang terjebak kemacetan yang sama. Satu murka, satu lagi santai mendengarkan musik. Bagaimana Epiktetos akan menjelaskan perbedaan ini?",
+        "options": [
+          "Pengalaman mereka di jalan raya berlainan",
+          "Kerugian mereka akibat kemacetan itu berlainan",
+          "Penilaian mereka tentang kemacetan itu berlainan",
+          "Watak bawaan mereka sejak lahir berlainan"
+        ],
+        "answer_index": 2,
+        "explanation": "Epiktetos menempatkan sumber gangguan pada pandangan orang tentang peristiwa. Peristiwanya sama, jadi yang membedakan reaksi mereka adalah cara menilainya. Karena penilaian bisa diubah, di sinilah pembingkaian ulang bekerja.",
+        "evidence_quote": "yang mengganggu manusia adalah pandangan yang mereka bentuk tentang sebuah peristiwa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat kalimat ini diucapkan setelah kalah lomba menulis. Kalimat mana yang masih memakai narasi lama dan perlu dibingkai ulang?",
+        "options": [
+          "\"Lombaku kalah, dan aku kecewa dengan hasil akhirnya\"",
+          "\"Lombaku kalah, ternyata alur ceritaku sulit diikuti juri\"",
+          "\"Lombaku kalah, berarti menulis memang bukan duniaku\"",
+          "\"Lombaku kalah, rupanya riset seminggu belum mencukupi\""
+        ],
+        "answer_index": 2,
+        "explanation": "Narasi lama menggabungkan kegagalan dengan identitas dan akhir jalan. Mengakui kecewa tidak termasuk di dalamnya, karena rasa kecewa boleh ada selama tidak berubah menjadi vonis tentang siapa dirimu.",
+        "evidence_quote": "kegagalan dirasakan sebagai sebuah akhir atau vonis terhadap identitas diri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebulan kamu mencoba promosi lewat video pendek, tetapi pembeli tidak bertambah. Langkah mana yang meniru cara ilmuwan memandang eksperimen gagal?",
+        "options": [
+          "Menulis bagian yang tidak berhasil, lalu mengubah caranya",
+          "Mengulang promosi yang sama sampai pembelinya bertambah",
+          "Menyimpulkan bahwa kamu tidak punya bakat berjualan",
+          "Langsung mencoba cara promosi lain yang sedang ramai"
+        ],
+        "answer_index": 0,
+        "explanation": "Ilmuwan mencatat apa yang tidak berhasil dan dalam kondisi apa, sehingga kegagalan menjadi satu titik data. Mengulang cara yang sama atau langsung pindah cara membuat data dari sebulan itu tidak terpakai.",
+        "evidence_quote": "Dia akan mengambil catatan dan menulis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu baru sadar bahwa pikiran \"Seluruh tim membenciku\" muncul otomatis setelah rapat. Apa langkah berikutnya dalam membingkai ulang?",
+        "options": [
+          "Memeriksa apakah pikiran itu fakta atau perasaan sesaat",
+          "Mengganti pikiran itu dengan pujian untuk diri sendiri",
+          "Menulis ulang pikiran itu menjadi rencana tindakan",
+          "Mencari informasi baru yang bisa dipetik dari rapat itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Setelah narasi otomatis dikenali, langkah kedua adalah menantangnya dengan bukti. Mencari informasi baru dan menulis ulang narasi memang bagian dari prosesnya, tetapi keduanya datang setelah pemeriksaan ini.",
+        "evidence_quote": "*\"Apakah ini benar-benar fakta objektif, atau hanya perasaan saya saat ini?\"*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Toko daringmu tutup setelah setahun. Pertanyaan mana yang paling tepat untuk langkah mencari data yang tersembunyi?",
+        "options": [
+          "\"Siapa yang paling bertanggung jawab atas tutupnya toko ini?\"",
+          "\"Apa yang kini kutahu tentang pembeli, yang dulu belum kutahu?\"",
+          "\"Berapa banyak uang dan waktu yang hilang karena toko ini?\"",
+          "\"Benarkah aku tidak berbakat, atau itu cuma perasaanku?\""
+        ],
+        "answer_index": 1,
+        "explanation": "Langkah ini menggali pengetahuan baru yang hanya didapat dari kegagalan itu. Menghitung kerugian masih meratapi yang hilang, sedangkan bertanya soal benar tidaknya bakatmu termasuk langkah memeriksa bukti.",
+        "evidence_quote": "*\"Informasi spesifik apa yang saya dapatkan dari kegagalan ini yang tidak saya miliki sebelumnya?\"*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu tidak terpilih menjadi ketua panitia. Membingkai ulang bisa memakai lensa data dan lensa peluang. Kalimat mana yang memakai lensa peluang?",
+        "options": [
+          "\"Tahun ini mereka mengutamakan pengalaman mengelola dana\"",
+          "\"Aku jadi punya alasan untuk meminta masukan dari pembina\"",
+          "\"Aku sudah bekerja keras, jadi keputusan ini tidak adil\"",
+          "\"Pembina sejak awal sudah punya calon yang lebih ia sukai\""
+        ],
+        "answer_index": 1,
+        "explanation": "Lensa peluang melihat kesempatan yang terbuka karena kejadian itu, misalnya meminta umpan balik. Kalimat tentang pengalaman mengelola dana juga hasil pembingkaian ulang, tetapi isinya informasi baru, jadi termasuk lensa data.",
+        "evidence_quote": "\"Ini adalah kesempatan untuk meminta umpan balik langsung dari atasan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Penjualan sebuah warung turun tiga bulan berturut-turut. Pemiliknya berkata, \"Tenang, bulan depan pasti ramai,\" lalu membuka warung seperti biasa. Mengapa ini belum termasuk membingkai ulang?",
+        "options": [
+          "Ia terlalu mengandalkan logika sehingga lambat mengambil tindakan",
+          "Ia belum menunjukkan rasa kecewanya atas penurunan penjualan itu",
+          "Ia belum cukup yakin bahwa keadaan warungnya akan segera membaik",
+          "Ia tidak mengakui masalahnya dan tidak memakainya untuk berbenah"
+        ],
+        "answer_index": 3,
+        "explanation": "Berharap yang terbaik sambil mengabaikan masalah adalah optimisme buta: melegakan sesaat, tetapi pasif. Membingkai ulang mengakui penurunan itu, mencari kegunaannya sebagai data, lalu memperbaiki strategi.",
+        "evidence_quote": "| Mengabaikan masalah dan berharap yang terbaik. | Mengakui masalah dan mencari kegunaannya. |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sedih karena gagal tes masuk kerja. Sikap mana yang paling sejalan dengan membingkai ulang?",
+        "options": [
+          "Menganggap sedih itu tanda bahwa kamu belum mampu",
+          "Menyingkirkan sedih itu supaya pikiranmu tetap logis",
+          "Membiarkan sedih itu hadir tanpa menjadikannya label diri",
+          "Menunda pembingkaian ulang sampai sedih itu hilang"
+        ],
+        "answer_index": 2,
+        "explanation": "Sedih dan membingkai ulang bisa berjalan bersama. Yang perlu dijaga adalah agar emosi tidak menulis kesimpulan permanen tentang dirimu. Menyingkirkan sedih demi logika terdengar rasional, padahal emosi itu perlu diizinkan hadir.",
+        "evidence_quote": "jangan biarkan emosi tersebut menulis narasi permanen tentang siapa dirimu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sudah tiga hari kamu gagal bangun pagi untuk olahraga. Narasi baru mana yang paling berguna?",
+        "options": [
+          "\"Mulai besok aku akan lebih rajin karena niatku sudah lebih kuat\"",
+          "\"Aku orangnya kurang disiplin, jadi wajar kalau jadwalku berantakan\"",
+          "\"Tiga hari ini badanku kurang istirahat, jadi wajar kalau kesiangan\"",
+          "\"Ponsel di kasur membuatku begadang, nanti kutaruh di luar kamar\""
+        ],
+        "answer_index": 3,
+        "explanation": "Narasi yang berguna menunjuk penyebab spesifik yang bisa diubah, lalu menyebut tindakannya. Janji untuk lebih rajin tidak memuat data tentang mengapa tiga hari itu gagal. Menyebut kurang istirahat sudah menunjuk penyebab, tetapi belum ada tindakan yang diubah.",
+        "evidence_quote": "\"Lingkungan saya saat ini terlalu banyak godaan; saya perlu merancang ulang isi kulkas saya.\"",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_grit-kekuatan-gairah-dan-ketekunan.html": [
+      {
+        "question": "Naskah seorang penulis ditolak. Ia sempat terpuruk, lalu pulih, dan terus menulis tiap minggu selama enam tahun sampai bukunya terbit. Bagian mana yang paling menggambarkan Grit?",
+        "options": [
+          "Pulih dari rasa terpuruk setelah naskahnya ditolak penerbit",
+          "Merasakan semangat besar saat mulai menulis naskahnya",
+          "Menulis tiap minggu bertahun-tahun sampai bukunya terbit",
+          "Berani mengirim naskah pertamanya kepada penerbit"
+        ],
+        "answer_index": 2,
+        "explanation": "Grit adalah kemampuan terus berjalan sampai garis finis, juga saat motivasi awal memudar. Pulih setelah ditolak lebih tepat disebut resiliensi, yaitu bangkit kembali setelah jatuh. Keduanya saling membantu.",
+        "evidence_quote": "Grit adalah kemampuan untuk terus berjalan sampai garis finis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pakai dua persamaan Duckworth tentang bakat, usaha, keterampilan, dan pencapaian. Orang A punya bakat 8 dan usaha 3, orang B punya bakat 4 dan usaha 6. Siapa yang pencapaiannya lebih tinggi?",
+        "options": [
+          "Keduanya setara, karena bakat × usaha mereka sama besar",
+          "B, karena usahanya ikut dihitung lagi pada tahap kedua",
+          "B, karena keterampilannya sudah lebih besar pada tahap pertama",
+          "A, karena bakatnya dua kali lipat bakat yang dimiliki B"
+        ],
+        "answer_index": 1,
+        "explanation": "Keterampilan keduanya sama: 8 × 3 = 24 dan 4 × 6 = 24. Pencapaian adalah keterampilan × usaha, jadi A mendapat 72 dan B 144. Berhenti di tahap pertama membuat keduanya tampak setara.",
+        "evidence_quote": "usaha (*effort*) berperan jauh lebih besar karena muncul dua kali dalam perhitungan kesuksesan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Siapa yang paling menunjukkan gairah (passion) dalam arti yang dipakai untuk Grit?",
+        "options": [
+          "Orang yang meledak-ledak antusias saat memulai proyek baru",
+          "Orang yang tujuannya tetap sama setelah delapan tahun berkarya",
+          "Orang yang berlatih sepuluh jam sehari pada pekan pertamanya",
+          "Orang yang rutin berganti hobi supaya semangatnya terjaga"
+        ],
+        "answer_index": 1,
+        "explanation": "Gairah dalam Grit diukur dari konsistensi dalam jangka panjang. Antusiasme besar di awal sering disangka gairah, padahal itu baru masa \"jatuh cinta\" dan belum menunjukkan kesetiaan pada tujuan.",
+        "evidence_quote": "Dalam konteks Grit, gairah adalah **konsistensi dalam jangka waktu lama**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bertahun-tahun seorang peneliti mencintai topik yang sama. Namun, setiap kali pengumpulan data terasa membosankan, ia berhenti di tengah jalan. Bagaimana keadaan Grit-nya?",
+        "options": [
+          "Ketekunannya ada, gairahnya masih lemah",
+          "Gairah dan ketekunannya sama-sama kuat",
+          "Gairahnya ada, ketekunannya masih lemah",
+          "Gairah dan ketekunannya sama-sama lemah"
+        ],
+        "answer_index": 2,
+        "explanation": "Cinta yang konsisten pada satu topik menunjukkan gairah. Ketekunan adalah stamina menghadapi kesulitan dan kebosanan, dan bagian inilah yang masih lemah padanya. Grit membutuhkan keduanya.",
+        "evidence_quote": "Ketekunan adalah kemampuan untuk bertahan menghadapi kesulitan, kegagalan, dan kebosanan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu belum mulai menekuni apa pun karena belum menemukan \"panggilan hidup\". Saran mana yang paling sesuai dengan cara Grit ditumbuhkan?",
+        "options": [
+          "Menunggu sampai panggilan hidupnya terasa jelas",
+          "Memaksa diri berlatih keras di bidang yang belum disukai",
+          "Mulai menjelajahi hal yang membuatnya penasaran",
+          "Memilih bidang yang manfaat sosialnya paling besar"
+        ],
+        "answer_index": 2,
+        "explanation": "Tahap pertama Grit adalah minat, yang tumbuh dari eksplorasi dan rasa ingin tahu. Latihan terarah dan manfaat bagi orang lain juga penting, tetapi menyusul setelah ada hal yang dinikmati.",
+        "evidence_quote": "Kamu tidak harus langsung menemukan panggilan hidupmu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemain biola punya waktu satu jam. Cara mana yang paling sesuai dengan deliberate practice (latihan sengaja)?",
+        "options": [
+          "Memainkan lagu yang sudah lancar dari awal sampai akhir",
+          "Mendengarkan rekaman pemain hebat sampai hafal nadanya",
+          "Memainkan sebanyak mungkin lagu sampai satu jamnya habis",
+          "Mengulang dan memperbaiki bagian lagu yang sering meleset"
+        ],
+        "answer_index": 3,
+        "explanation": "Latihan sengaja berfokus pada kelemahan dan memperbaikinya. Memainkan banyak lagu terasa produktif, tetapi itu mengejar kuantitas, padahal kualitas latihan lebih menentukan daripada jumlah jamnya.",
+        "evidence_quote": "disiplin untuk fokus pada kelemahanmu dan mencoba memperbaikinya setiap hari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru les awalnya mengajar karena menyukai matematika. Tekadnya makin kuat setelah melihat murid-muridnya bisa melanjutkan sekolah. Pilar Grit mana yang menguatkan tekadnya itu?",
+        "options": [
+          "Tujuan",
+          "Latihan",
+          "Harapan",
+          "Minat"
+        ],
+        "answer_index": 0,
+        "explanation": "Pilar tujuan bekerja ketika seseorang merasa pekerjaannya bermanfaat bagi orang lain. Rasa sukanya pada matematika adalah minat, titik awalnya. Dorongan baru muncul saat minat itu tersambung dengan manfaat sosial.",
+        "evidence_quote": "pekerjaanmu berkontribusi bagi kesejahteraan orang lain",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Nilai tengah semestermu buruk. Kalimat mana yang mencerminkan harapan sebagai pilar Grit?",
+        "options": [
+          "\"Kalau cara belajarku kubenahi, nilaiku bisa naik\"",
+          "\"Nilai buruk di tengah semester biasanya membaik sendiri\"",
+          "\"Semoga soal ujian akhirnya lebih mudah daripada kemarin\"",
+          "\"Semester depan dosennya ganti, jadi nilaiku akan naik\""
+        ],
+        "answer_index": 0,
+        "explanation": "Harapan dalam Grit bersifat aktif: kamu yakin usahamu sendiri bisa mengubah hasilnya. Berharap pada dosen baru atau soal yang lebih mudah tetap optimis, tetapi menyerahkan perubahan kepada keadaan.",
+        "evidence_quote": "Kamu yakin bahwa usahamu mampu mengubah masa depanmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Proposal taman baca buatanmu sudah ditolak delapan sponsor. Langkah mana yang paling menunjukkan Grit?",
+        "options": [
+          "Menyimpan proposalnya dan menunggu waktu yang lebih baik untuk mencoba",
+          "Mengirim proposal yang sama ke lebih banyak sponsor sampai diterima",
+          "Mengganti tujuan kegiatan supaya cocok dengan selera sponsor",
+          "Mempertahankan tujuannya dan membenahi proposal dari masukan mereka"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang dengan Grit memegang visi jangka panjang sambil memakai setiap penolakan sebagai umpan balik. Mengirim proposal yang sama memang gigih, tetapi masukan dari delapan sponsor itu tidak terpakai.",
+        "evidence_quote": "menggunakan umpan balik dari setiap penolakan untuk memperbaiki model bisnisnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memakai aturan \"hal sulit\" dan berjanji belajar bahasa asing 30 menit sehari. Hari ini kamu bosan sejak menit ke-10. Apa yang sesuai dengan aturan itu?",
+        "options": [
+          "Meneruskan belajar sampai rasa bosannya hilang",
+          "Berhenti sekarang dan belajar 50 menit besok",
+          "Beralih ke hal sulit lain yang lebih menarik",
+          "Meneruskan belajar sampai waktunya habis"
+        ],
+        "answer_index": 3,
+        "explanation": "Aturannya sederhana: berhenti hanya setelah tujuan kecil tercapai atau waktu yang dijanjikan selesai. Patokannya adalah janji itu, jadi hilang atau tidaknya rasa bosan tidak menentukan kapan kamu selesai.",
+        "evidence_quote": "Kamu hanya boleh berhenti setelah tujuan kecil tersebut tercapai atau periode waktu yang dijanjikan selesai.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/06_self-compassion-belas-kasih-pada-diri-sendiri.html": [
+      {
+        "question": "Kamu tidak sengaja merusak laptop pinjaman dan terus menyesal. Sikap mana yang paling menggambarkan self-compassion?",
+        "options": [
+          "Bersikap pada dirimu seperti kepada sahabat yang mengalaminya",
+          "Mengingat kelebihanmu sampai rasa menyesalnya tertutupi",
+          "Membayangkan orang lain yang kesalahannya lebih besar",
+          "Meyakinkan dirimu bahwa kerusakan itu hanya masalah kecil"
+        ],
+        "answer_index": 0,
+        "explanation": "Self-compassion berarti memberi dirimu kehangatan dan pengertian yang sama seperti yang kamu berikan kepada sahabat. Mengecilkan kesalahan atau membandingkan diri hanya menghindari rasa tidak nyamannya.",
+        "evidence_quote": "kemampuan untuk memberikan kehangatan dan pengertian yang sama kepada **dirimu sendiri**",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Bayangkan kamu adalah pelatih bagi dirimu sendiri setelah lomba lari yang buruk. Ucapan mana yang paling mencerminkan self-kindness?",
+        "options": [
+          "\"Larimu sudah bagus, hasil hari ini cuma soal kurang beruntung\"",
+          "\"Akhir larimu payah, kalau begini terus kamu tidak pantas ikut\"",
+          "\"Akhir larimu melambat, wajar, besok kita latih bagian itu\"",
+          "\"Akhir larimu melambat, mestinya kamu bisa lebih kuat dari ini\""
+        ],
+        "answer_index": 2,
+        "explanation": "Self-kindness itu lembut sekaligus tegas: kekurangan diakui, lalu dilatih tanpa merendahkan. Memuji tanpa menyebut kekurangan terasa ramah, tetapi ketegasannya hilang dan tidak ada yang dilatih.",
+        "evidence_quote": "pelatih yang mendukung (tetapi tegas) akan membuat atletnya berkembang lebih jauh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah lamaran kerjanya ditolak, seseorang berpikir, \"Cuma aku yang gagal terus.\" Kalimat mana yang menjawab pikiran itu dengan common humanity?",
+        "options": [
+          "\"Banyak pelamar lain lebih buruk dariku\"",
+          "\"Banyak pelamar lain juga mengalami ini\"",
+          "\"Aku mau istirahat dulu sebelum melamar lagi\"",
+          "\"Aku sedang kecewa, dan itu yang kurasakan\""
+        ],
+        "answer_index": 1,
+        "explanation": "Common humanity menyadarkan bahwa gagal adalah pengalaman bersama, sehingga rasa terasing berkurang. Mengakui kecewa adalah mindfulness dan memberi diri istirahat adalah self-kindness. Merasa lebih baik dari pelamar lain malah menciptakan jarak.",
+        "evidence_quote": "penderitaan dan kegagalan adalah pengalaman kolektif manusia",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang baru bertengkar dengan sahabatnya. Kalimat mana yang menunjukkan over-identification, lawan dari mindfulness?",
+        "options": [
+          "\"Aku sedih, orang yang habis bertengkar biasanya begini\"",
+          "\"Aku sedih, dan aku masih kesal dengan kata-katanya tadi\"",
+          "\"Aku sedih, dan memang begini aku: perusak hubungan\"",
+          "\"Aku sedih, dadaku terasa berat sejak sore tadi\""
+        ],
+        "answer_index": 2,
+        "explanation": "Over-identification terjadi saat emosi melebar menjadi kesimpulan tentang seluruh diri. Menyebut sedih dan rasa berat di dada masih termasuk mindfulness, karena emosinya dilihat apa adanya.",
+        "evidence_quote": "tanpa membiarkan emosi tersebut mendominasi identitas kita sepenuhnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Semalaman seseorang memaki dirinya karena lupa menghadiri rapat penting. Apa yang terjadi secara biologis?",
+        "options": [
+          "Sistem pengasuhan aktif dan kortisol dilepaskan",
+          "Sistem pengasuhan aktif dan oksitosin dilepaskan",
+          "Sistem ancaman aktif dan endorfin dilepaskan",
+          "Sistem ancaman aktif dan kortisol dilepaskan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kritik diri yang kejam dibaca otak sebagai ancaman, sehingga hormon stres seperti kortisol keluar. Oksitosin dan endorfin menyertai sistem pengasuhan (caregiving), yang aktif saat seseorang berbelas kasih pada dirinya.",
+        "evidence_quote": "Ini melepaskan hormon stres seperti kortisol.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Resiliensi digambarkan sebanding dengan self-compassion dibagi self-criticism. Belas kasih seseorang tetap, tetapi kritik dirinya berkurang menjadi separuh. Apa perkiraan dari hubungan ini?",
+        "options": [
+          "Resiliensinya menjadi dua kali lipat",
+          "Resiliensinya tetap seperti semula",
+          "Resiliensinya naik separuh dari semula",
+          "Resiliensinya berkurang menjadi separuh"
+        ],
+        "answer_index": 0,
+        "explanation": "Kritik diri ada di posisi pembagi, jadi saat ia menjadi separuh, hasil baginya berlipat dua. Artinya, meredakan kritik diri saja sudah membantu, walau belas kasihnya belum bertambah.",
+        "evidence_quote": "\\text{R} \\propto \\frac{\\text{Self-Compassion}}{\\text{Self-Criticism}}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Temanmu berkata, \"Hidupku yang paling berat, tidak ada yang bisa mengerti.\" Ia menyebutnya self-compassion. Bagaimana penilaianmu?",
+        "options": [
+          "Itu self-compassion, karena ia tidak menyalahkan dirinya sendiri",
+          "Itu self-compassion, karena ia tidak menyembunyikan deritanya",
+          "Itu mengasihani diri, karena ia mengakui hidupnya terasa berat",
+          "Itu mengasihani diri, karena ia merasa terpisah dari orang lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Mengasihani diri mengurung orang dalam perasaan bahwa hanya dia yang menderita. Self-compassion juga mengakui bahwa hidup terasa berat, tetapi menghubungkannya dengan pengalaman manusia lain. Letak bedanya ada pada keterhubungan itu.",
+        "evidence_quote": "Mengasihani diri membuat kita terisolasi",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pelatih khawatir atletnya menjadi malas kalau terlalu lembut pada diri sendiri. Mengapa self-compassion justru dapat menaikkan motivasi?",
+        "options": [
+          "Hasil latihan tidak lagi dianggap penting",
+          "Gagal tidak lagi terasa sebagai ancaman bagi harga diri",
+          "Target diturunkan sehingga lebih mudah dicapai",
+          "Kritik orang lain memacu mereka membuktikan diri"
+        ],
+        "answer_index": 1,
+        "explanation": "Saat kegagalan tidak lagi mengancam harga diri, motivasi dari dalam justru meningkat. Self-compassion juga tidak menghapus tanggung jawab, jadi anggapan bahwa ia membuat orang malas itu keliru.",
+        "evidence_quote": "tidak lagi takut akan kegagalan yang menghancurkan harga diri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rekanmu berkata bahwa self-compassion adalah tanda orang lemah. Jawaban mana yang paling sesuai?",
+        "options": [
+          "Orang yang lemah memang lebih membutuhkannya saat mereka gagal",
+          "Orang yang kuat baru memerlukannya setelah kritik diri gagal",
+          "Kelembutan pada diri membuat rasa sakit itu tidak terasa lagi",
+          "Menghadapi rasa sakit dengan kelembutan butuh keberanian besar"
+        ],
+        "answer_index": 3,
+        "explanation": "Bersikap lembut saat gagal berarti tetap menghadapi rasa sakitnya, dan itu butuh keberanian. Rasa sakitnya tetap ada, hanya saja dihadapi tanpa pelarian atau kemarahan pada diri sendiri.",
+        "evidence_quote": "Membutuhkan keberanian besar untuk menghadapi rasa sakit dan kegagalan dengan kelembutan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang kasir salah menghitung uang sehingga ada selisih. Tindakan mana yang paling sesuai dengan self-compassion?",
+        "options": [
+          "Menghukum diri dengan lembur supaya kesalahannya tidak terulang",
+          "Memaafkan diri, lalu menganggap urusan selisih itu selesai",
+          "Mengakui dan membereskan selisihnya tanpa memaki diri",
+          "Menerima selisih itu sebagai hal wajar yang dialami semua kasir"
+        ],
+        "answer_index": 2,
+        "explanation": "Self-compassion memberi ruang aman untuk belajar dari kesalahan, dan tanggung jawab tetap dijalankan. Memaafkan diri lalu berhenti di situ sering disangka self-compassion, padahal akibat kesalahannya belum diurus.",
+        "evidence_quote": "Perilaku buruk tidak lantas dimaafkan, dan tanggung jawab tidak boleh diabaikan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_membangun-jaring-pengaman-sosial-mengapa-kita-tidak-bisa-tangguh-sendirian.html": [
+      {
+        "question": "Seorang mahasiswa pandai menenangkan diri dan berpikir jernih saat gagal, tetapi tidak punya siapa pun untuk dihubungi ketika keadaan memburuk. Kalau ia diibaratkan pemain akrobat di atas tali, bagaimana keadaannya?",
+        "options": [
+          "Keseimbangannya bagus, tetapi tidak ada jaring di bawah talinya",
+          "Jaringnya kuat, tetapi keseimbangannya di atas tali kurang terlatih",
+          "Talinya terlalu tinggi, sehingga keseimbangannya kurang berguna",
+          "Keseimbangan dan jaringnya sama-sama belum terbentuk dengan baik"
+        ],
+        "answer_index": 0,
+        "explanation": "Keterampilan mengelola diri adalah resiliensi internal, seperti keseimbangan si pemain akrobat. Dukungan orang lain adalah jaring yang menahan saat ia terpeleset. Mahasiswa ini punya yang pertama, sedangkan yang kedua masih kosong.",
+        "evidence_quote": "Dia terampil, memiliki keseimbangan yang baik, dan fokus yang tajam; itulah **resiliensi internal**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pelari gagal mencapai garis akhir dan merasa payah. Namun, setiap kali berkumpul dengan klub larinya, ia tetap merasa dirinya berharga. Manfaat komunitas mana yang paling tampak di sini?",
+        "options": [
+          "Transfer strategi koping, karena anggota lain membagikan tips yang sudah teruji",
+          "Identitas kolektif, karena kegagalan pribadi tidak menghapus tempatnya di klub",
+          "Akses sumber daya, karena klub memberinya bantuan yang tidak ia miliki sendiri",
+          "Distribusi beban, karena masalahnya dibagi dan dipikul oleh banyak anggota klub"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang bertahan di sini adalah rasa menjadi anggota yang bernilai, walaupun ia merasa gagal secara pribadi. Distribusi beban terdengar mirip, padahal itu soal masalah yang ditanggung bersama sehingga terasa lebih ringan.",
+        "evidence_quote": "Saat kita merasa gagal sebagai individu, identitas kita sebagai anggota komunitas yang berharga tetap utuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang baru saja di-PHK dan merasa sendirian. Siapa yang paling mungkin memberinya validasi pengalaman?",
+        "options": [
+          "Mantan atasan yang memuji hasil kerjanya selama bertahun-tahun",
+          "Kenalan yang pernah di-PHK dan bercerita bagaimana rasanya",
+          "Konselor karier yang hafal teori menghadapi kehilangan pekerjaan",
+          "Saudara yang menawarkan pinjaman uang untuk beberapa bulan"
+        ],
+        "answer_index": 1,
+        "explanation": "Validasi pengalaman lahir dari orang yang pernah berada di posisi serupa, sehingga kata \"aku mengerti\" terasa nyata. Teori, pujian, dan bantuan uang bisa berguna, tetapi tidak membawa pengalaman yang sama.",
+        "evidence_quote": "mendengar kata-kata \"Aku mengerti apa yang kamu rasakan karena aku pernah mengalaminya\" memiliki efek penyembuhan yang lebih besar",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sahabatmu tahu bahwa laporan yang akan kamu kumpulkan berisi data asal-asalan. Respons mana yang menunjukkan kejujuran yang penuh kasih?",
+        "options": [
+          "Menyebut kesalahan itu langsung kepadamu, lalu menawarkan bantuan memperbaikinya",
+          "Menyindir laporan itu di depan teman-teman supaya kamu kapok mengulanginya",
+          "Menceritakan keberatannya kepada teman lain, lalu menunggu kamu sadar sendiri",
+          "Memuji kerja kerasmu dan menyimpan keberatannya supaya kamu tidak tersinggung"
+        ],
+        "answer_index": 0,
+        "explanation": "Kejujuran yang penuh kasih punya dua syarat: berani menegur dan caranya mendukung pertumbuhanmu. Pujian yang menutupi masalah gagal di syarat pertama, sedangkan sindiran di depan umum gagal di syarat kedua.",
+        "evidence_quote": "Mereka berani menegurmu saat kamu salah, tetapi dengan cara yang mendukung pertumbuhanmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu dan temanmu nyaman bercerita apa saja dan bisa saling menegur dengan baik. Setiap kali kamu kesulitan, ia datang menolong, tetapi saat ia yang kesulitan, kamu sering menghindar. Ciri hubungan sehat mana yang belum terpenuhi?",
+        "options": [
+          "Keamanan psikologis, karena kalian takut dihakimi saat bercerita",
+          "Kejujuran penuh kasih, karena kesalahan dibiarkan tanpa teguran",
+          "Distribusi beban, karena kesulitanmu masih kamu tanggung sendiri",
+          "Timbal balik, karena dukungan hanya mengalir ke satu arah"
+        ],
+        "answer_index": 3,
+        "explanation": "Hubungan yang memperkuat resiliensi menyeimbangkan memberi dan menerima. Rasa nyaman bercerita dan keberanian menegur sudah ada, jadi yang timpang adalah siapa yang menolong siapa.",
+        "evidence_quote": "Ada keseimbangan antara memberi dan menerima dukungan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebagai ilustrasi, kekuatan dukungan dari luar dihitung dengan mengalikan kualitas hubungan dan tingkat kepercayaan pada tiap orang, lalu menjumlahkan semuanya. Lingkaran mana yang nilainya paling besar?",
+        "options": [
+          "10 orang dengan kualitas 4 dan kepercayaan 4",
+          "20 orang dengan kualitas 7 dan kepercayaan 1",
+          "5 orang dengan kualitas 9 dan kepercayaan 3",
+          "3 orang dengan kualitas 8 dan kepercayaan 8"
+        ],
+        "answer_index": 3,
+        "explanation": "Tiga orang menghasilkan 3 × 8 × 8 = 192, sedangkan yang lain 135, 160, dan 140. Jumlah kenalan yang banyak mudah mengecoh, padahal nilainya kecil kalau kepercayaannya rendah.",
+        "evidence_quote": "Lebih baik memiliki 3 hubungan dengan kualitas dan kepercayaan tinggi",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pemilik usaha berkata, \"Nanti saja aku cari komunitas, kalau usahaku sudah benar-benar goyah.\" Apa kelemahan utama rencana itu?",
+        "options": [
+          "Bergabung dengan komunitas membuatnya kurang mandiri saat krisis",
+          "Komunitas lebih cocok untuk masalah perasaan daripada masalah usaha",
+          "Saat krisis datang, belum ada jaring yang siap menahannya",
+          "Dukungan keluarga perlu dibangun dulu sebelum mencari komunitas"
+        ],
+        "answer_index": 2,
+        "explanation": "Hubungan yang kuat butuh waktu, jadi jaring perlu dirajut ketika keadaan masih stabil. Komunitas juga bisa membantu urusan usaha, misalnya lewat informasi, tenaga, atau bantuan finansial.",
+        "evidence_quote": "Jaring pengaman perlu dirajut saat kamu masih berdiri tegak di atas tali.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan punya banyak teman dekat, tetapi semuanya rekan sekantor. Langkah mana yang paling tepat untuk memperluas jaring pengamannya?",
+        "options": [
+          "Ikut grup daring mantan rekan kantornya",
+          "Menyapa rekan kerja yang jarang ia ajak bicara",
+          "Mendaftar pelatihan yang diadakan kantornya",
+          "Ikut komunitas lari di dekat rumahnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Jaringnya bertumpu pada satu lingkungan, yaitu pekerjaan. Kelompok minat mempertemukannya dengan orang di luar lingkaran profesional. Menambah keakraban di kantor tetap berguna, tetapi jaringnya masih berada di lingkaran profesional.",
+        "evidence_quote": "Ini memperluas jaringmu di luar lingkaran profesional.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu membuat peta jaring pengaman dengan tiga lingkaran: inti, pendukung, dan komunitas. Kamu sering mengobrol dengan seorang sepupu, tetapi ia tidak termasuk orang yang pertama kamu telepon saat musibah. Di mana namanya ditulis?",
+        "options": [
+          "Di luar peta, karena ia tidak dihubungi saat keadaan sedang darurat",
+          "Lingkaran komunitas, karena keluarga besar termasuk sebuah kelompok",
+          "Lingkaran pendukung, karena kalian akrab tetapi belum sedekat inti",
+          "Lingkaran inti, karena hubungan keluarga dihitung sebagai yang terdekat"
+        ],
+        "answer_index": 2,
+        "explanation": "Letak di peta ditentukan oleh kedekatan nyata, terutama siapa yang akan kamu hubungi pertama kali saat bencana. Status keluarga tidak otomatis membuat seseorang masuk lingkaran inti, dan kerabat yang sering berinteraksi punya tempat sendiri.",
+        "evidence_quote": "Tuliskan teman atau kerabat yang sering berinteraksi denganmu tetapi tidak sedekat Lingkaran 1.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang bangga karena menolak bantuan siapa pun, bahkan saat ia sakit parah. Bagaimana sikap itu sebaiknya dipahami?",
+        "options": [
+          "Cara sehat menjaga hubungan agar tetap timbal balik",
+          "Tanda bahwa resiliensinya sudah mencapai tahap matang",
+          "Cara melindungi diri yang bisa berakar pada trauma",
+          "Bukti bahwa ia sudah menjadi basis aman bagi dirinya"
+        ],
+        "answer_index": 2,
+        "explanation": "Kemandirian yang ekstrem dapat menjadi mekanisme pertahanan dari trauma. Sikap ini bisa terlihat seperti ketangguhan, padahal resiliensi yang sejati juga mencakup tahu kapan perlu bersandar pada orang lain.",
+        "evidence_quote": "Kemandirian yang ekstrem (Hyper-independence) sebenarnya dapat menjadi mekanisme pertahanan dari trauma.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_fleksibilitas-kognitif-dan-adaptasi-seni-menjadi-air-di-dunia-yang-terus-berubah.html": [
+      {
+        "question": "Seorang manajer yang tegas melewati banyak krisis dengan cara yang itu-itu saja, lalu ambruk saat datang krisis yang jauh lebih besar. Kalau dibaca lewat perumpamaan pohon oak dan bambu, apa sebabnya?",
+        "options": [
+          "Ia terlalu sering melengkung mengikuti tekanan yang datang dari luar",
+          "Ia menghabiskan tenaga untuk pulih sebelum krisisnya benar-benar reda",
+          "Ia melawan tekanan secara kaku sampai batas kekuatannya terlewati",
+          "Ia lemah sejak awal, hanya saja kelemahannya belum pernah terlihat"
+        ],
+        "answer_index": 2,
+        "explanation": "Oak memang kuat, tetapi ia patah ketika angin melebihi kekuatannya karena ia hanya bisa melawan. Jadi masalahnya terletak pada kekakuan. Melengkung justru cara bambu selamat dari badai.",
+        "evidence_quote": "ketika angin melampaui batas kekuatannya, Oak akan tumbang atau patah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua pelamar sama-sama ditolak oleh perusahaan impian mereka. Yang satu sangat tertekan, yang lain jauh lebih tenang. Penjelasan mana yang paling cocok dengan gagasan fleksibilitas kognitif?",
+        "options": [
+          "Yang tenang yakin perusahaan itu akan berubah pikiran",
+          "Yang tenang lebih kuat menahan emosi agar tidak terlihat",
+          "Yang tenang tidak menggantungkan diri pada satu hasil",
+          "Yang tenang sejak awal kurang menginginkan pekerjaan itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang yang fleksibel cenderung lebih rendah stresnya karena ia tidak terpaku pada satu ekspektasi. Ia tetap boleh sangat menginginkan pekerjaan itu. Yang membedakan adalah kesiapannya melihat kemungkinan lain.",
+        "evidence_quote": "Lebih rendah tingkat stresnya karena tidak terpaku pada satu ekspektasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penjualan tokomu turun bulan ini. Kamu langsung berkata, \"Pasti gara-gara toko baru di seberang jalan,\" lalu memotong harga hari itu juga. Kesalahan apa yang terjadi dalam siklus OODA?",
+        "options": [
+          "Dugaan diperlakukan sebagai data sebelum keadaan diamati",
+          "Pilihan ditimbang terlalu lama di tahap memutuskan",
+          "Data dikumpulkan terlalu banyak sehingga lambat bertindak",
+          "Hasil tindakan diamati terlalu cepat sesudah dijalankan"
+        ],
+        "answer_index": 0,
+        "explanation": "Tahap Observe meminta kamu mengumpulkan data mentah tentang apa yang sebenarnya terjadi. Di sini dugaan langsung menjadi dasar tindakan. Bertindak cepat memang dianjurkan, tetapi setelah tahap sebelumnya dilalui.",
+        "evidence_quote": "Mengumpulkan data mentah. Apa yang sebenarnya terjadi? Jangan berasumsi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemilik warung makan sudah mencatat bahwa pengunjung di tempat menurun dan pesanan antar melonjak. Ia berkata, \"Warung itu ya harus ramai mejanya,\" lalu membeli kursi tambahan. Tahap OODA mana yang bermasalah?",
+        "options": [
+          "Act, karena keputusannya terlalu lambat dijalankan",
+          "Observe, karena data tentang pelanggan belum ia kumpulkan",
+          "Decide, karena ia belum menentukan tindakan apa pun",
+          "Orient, karena anggapan lama menutupi arti situasi baru"
+        ],
+        "answer_index": 3,
+        "explanation": "Datanya sudah ada dan keputusannya sudah dijalankan. Yang gagal adalah menyingkirkan bias dan membaca bagaimana situasi baru mengubah posisinya. Data yang bagus tidak banyak menolong kalau ditafsirkan dengan kacamata lama.",
+        "evidence_quote": "Singkirkan biasmu. Bagaimana situasi baru ini mengubah posisimu?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang rekan mengabari, \"Pembicara utama kita batal datang sore ini.\" Tanggapan mana yang paling mencerminkan prinsip improvisasi \"Yes, and...\"?",
+        "options": [
+          "Ya, dia batal, dan sesi itu kita jadikan tanya jawab dengan peserta",
+          "Ya, dia batal, dan itu berarti acara hari ini sudah pasti gagal total",
+          "Tidak apa-apa, tapi panitia harusnya mengabari kita sejak kemarin",
+          "Tidak mungkin, kita tunggu saja karena biasanya dia datang mepet"
+        ],
+        "answer_index": 0,
+        "explanation": "Prinsip ini menerima kenyataan dulu, lalu menambahkan langkah yang bisa dijalankan. Memakai kata \"ya\" dan \"dan\" saja belum cukup: kalimat yang menutup jalan tidak menghasilkan respons yang fleksibel.",
+        "evidence_quote": "**Ya**, server mati, **dan** kita akan menggunakan momen ini untuk mengirim email personal ke pelanggan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa kebiasaan sepele seperti menyikat gigi dengan tangan yang jarang dipakai bisa membantumu menghadapi perubahan besar?",
+        "options": [
+          "Tangan yang lemah menjadi seterampil tangan yang dominan",
+          "Otak terlatih menghadapi rasa janggal dalam takaran kecil",
+          "Otak belajar mencari banyak kegunaan dari satu benda",
+          "Otak menghemat tenaga karena kegiatan itu berjalan otomatis"
+        ],
+        "answer_index": 1,
+        "explanation": "Mengubah rutinitas kecil membangun neuroplastisitas, sehingga otak lebih siap saat perubahan besar datang. Mencari banyak kegunaan satu benda adalah latihan lain, yaitu berpikir divergen.",
+        "evidence_quote": "membuat otak terbiasa dengan ketidaknyamanan kecil sehingga siap menghadapi perubahan besar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Panitia sudah membayar sebagian besar sewa gedung, lalu baru tahu bahwa gedung itu tidak aman dan tidak bisa segera diperbaiki. Ucapan mana yang menunjukkan sunk cost fallacy?",
+        "options": [
+          "\"Gedung lain lebih mahal, jadi kita hitung lagi anggarannya\"",
+          "\"Kita cari gedung lain walau susunan acaranya harus diubah\"",
+          "\"Uangnya telanjur keluar, jadi kita teruskan saja di sana\"",
+          "\"Acaranya kita tunda dulu sampai ada tempat yang layak\""
+        ],
+        "answer_index": 2,
+        "explanation": "Sunk cost fallacy terjadi saat biaya yang sudah keluar dijadikan alasan untuk bertahan pada pilihan yang tidak lagi layak. Menghitung ulang anggaran juga menyebut uang, tetapi itu menimbang langkah ke depan.",
+        "evidence_quote": "dengan tambalan ala kadarnya karena sudah telanjur mengalokasikan anggaran dan waktu",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di tengah proyek, pemasok mengganti warna kemasan. Produknya tetap berfungsi dan jadwal tidak terganggu. Kalau kamu berpikir seperti sistem yang punya jalur cadangan, langkah mana yang tepat?",
+        "options": [
+          "Menghentikan proyek dulu, karena keadaan sudah berbeda",
+          "Memakai sistem cadangan, karena tim perlu terus beradaptasi",
+          "Pindah ke Rencana B, karena setiap perubahan perlu dijawab",
+          "Meneruskan rencana awal, karena perubahannya tidak kritis"
+        ],
+        "answer_index": 3,
+        "explanation": "Langkah pertama saat ada perubahan adalah menilai apakah perubahan itu kritis. Jalur alternatif baru dipakai kalau jawabannya ya. Fleksibel tidak berarti berganti rencana setiap ada hal baru.",
+        "evidence_quote": "Kalau tidak kritis, rencana awal tetap dijalankan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebagai ilustrasi sederhana, peluang bertahan ditaksir dengan menjumlahkan efektivitas semua alternatif, lalu membaginya dengan waktu untuk menemukannya. Tim mana yang taksirannya paling tinggi?",
+        "options": [
+          "2 alternatif, efektivitas masing-masing 0,5, ditemukan dalam 2 jam",
+          "4 alternatif, efektivitas masing-masing 0,3, ditemukan dalam 2 jam",
+          "1 alternatif, efektivitasnya 0,9, ditemukan dalam 3 jam",
+          "6 alternatif, efektivitas masing-masing 0,3, ditemukan dalam 4 jam"
+        ],
+        "answer_index": 1,
+        "explanation": "Empat alternatif memberi 4 × 0,3 ÷ 2 = 0,6, sedangkan yang lain 0,5, 0,45, dan 0,3. Jumlah alternatif penting, begitu pula waktunya: enam alternatif kalah karena butuh waktu dua kali lebih lama.",
+        "evidence_quote": "yang bisa dipikirkan otakmu secara fleksibel, semakin tinggi probabilitasmu untuk bertahan dan menang",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang guru bertekad membuat muridnya gemar membaca. Dalam setahun ia berganti cara, dari lomba ke klub buku, lalu ke komik. Rekannya menilai ia tidak punya pendirian. Tanggapan mana yang paling tepat?",
+        "options": [
+          "Penilaian itu tepat, karena orang tangguh setia pada satu cara",
+          "Penilaian itu tepat, karena tujuannya ikut bergeser tiap kali",
+          "Pendirian memang perlu dilepas supaya seseorang bisa fleksibel",
+          "Yang berganti hanya rutenya, tujuannya masih sama"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang yang fleksibel tetap memegang prinsip dan tujuannya, sementara rutenya boleh berubah berkali-kali. Guru ini sejak awal mengejar hal yang sama, jadi pergantian cara menunjukkan adaptasi.",
+        "evidence_quote": "Orang yang fleksibel secara kognitif memegang prinsip dan tujuannya.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_manajemen-stres-dan-pemulihan-energi.html": [
+      {
+        "question": "Rasa tegang menjelang lomba membuat seorang siswa lebih fokus dan waspada. Kapan stres semacam ini berubah menjadi merugikan?",
+        "options": [
+          "Saat ketegangannya tidak pernah mereda",
+          "Saat adrenalinnya mulai dilepaskan",
+          "Saat jantungnya mulai berdebar",
+          "Saat ia sadar bahwa ia sedang stres"
+        ],
+        "answer_index": 0,
+        "explanation": "Stres dalam dosis kecil (eustress) membantu kita fokus. Kalau tidak kunjung berhenti, ia menjadi distress yang merusak sel tubuh dan menurunkan fungsi kognitif. Jantung berdebar dan adrenalin adalah bagian dari respons pertahanan yang wajar.",
+        "evidence_quote": "jika terjadi terus-menerus, ia berubah menjadi **Distress** yang merusak sel tubuh dan menurunkan fungsi kognitif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang mendapat teguran keras di tempat kerja. Dilihat dari cara kerja sistem saraf, siapa yang paling menunjukkan resiliensi?",
+        "options": [
+          "Yang tetap siaga penuh sampai malam agar tidak ditegur lagi",
+          "Yang menghindari tugas apa pun yang bisa memicu teguran",
+          "Yang tegang sebentar, lalu tubuhnya cepat kembali tenang",
+          "Yang menahan diri supaya rasa tegangnya tidak terlihat orang"
+        ],
+        "answer_index": 2,
+        "explanation": "Resiliensi tampak dari respons stres yang singkat dan sistem parasimpatik yang cepat aktif. Menyembunyikan ketegangan sering terlihat tangguh, padahal tubuhnya bisa saja masih dalam keadaan siaga.",
+        "evidence_quote": "Resiliensi dibangun dengan memperpendek durasi respons stres",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berlatih pernapasan kotak: tarik napas 4 detik, tahan 4 detik, buang 4 detik, lalu langsung menarik napas lagi. Apa yang perlu ia perbaiki?",
+        "options": [
+          "Membuang napas dua kali lebih lama daripada menariknya",
+          "Menambah jeda 4 detik setelah napas dibuang",
+          "Menghapus jeda 4 detik setelah napas ditarik",
+          "Menarik napas lewat mulut, lalu membuangnya lewat hidung"
+        ],
+        "answer_index": 1,
+        "explanation": "Pola napas ini punya empat langkah yang sama panjang: tarik, tahan, buang, tahan. Yang terlewat oleh temanmu adalah menahan napas dalam keadaan kosong sebelum putaran berikutnya.",
+        "evidence_quote": "Tahan napas dalam keadaan kosong selama 4 detik.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Mengapa menyebut lima benda yang terlihat, empat benda yang bisa disentuh, dan seterusnya dapat meredakan cemas tentang hari esok?",
+        "options": [
+          "Indra diistirahatkan karena rangsangan luar dihentikan",
+          "Pikiran diberi ruang untuk menyusun rencana hari esok",
+          "Beban pikiran dikeluarkan sehingga kepala terasa kosong",
+          "Perhatian ditarik kembali ke apa yang ada sekarang"
+        ],
+        "answer_index": 3,
+        "explanation": "Teknik grounding memakai pancaindra untuk membawa otak ke saat ini, sehingga spiral kecemasan terputus. Mengistirahatkan indra adalah istirahat sensorik, sedangkan mengeluarkan beban pikiran adalah brain dump.",
+        "evidence_quote": "Teknik ini memaksa otakmu kembali ke saat ini (*present moment*) dan menghentikan spiral kecemasan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ketua organisasi tidur cukup, jarang menatap layar, dan pikirannya tidak dipenuhi tugas. Ia tetap letih karena harus tampak kuat di depan siapa pun. Apa yang paling ia perlukan?",
+        "options": [
+          "Istirahat sensorik, dengan menjauh dari layar dan kebisingan",
+          "Tidur lebih awal, karena tidur adalah fondasi pemulihan",
+          "Istirahat emosional, di tempat ia boleh tampil apa adanya",
+          "Istirahat mental, dengan meredakan pikiran yang bekerja di malam hari"
+        ],
+        "answer_index": 2,
+        "explanation": "Letihnya datang dari keharusan berpura-pura kuat, jadi obatnya adalah ruang untuk menjadi diri sendiri. Tidur memang fondasi, tetapi kebutuhan itu sudah terpenuhi dan tidak menyentuh sumber lelahnya.",
+        "evidence_quote": "Memiliki ruang tempat kamu bisa menjadi diri sendiri secara autentik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap malam kamu sulit terlelap karena kepala terus memutar daftar urusan besok. Langkah mana yang paling langsung menyasar penyebabnya?",
+        "options": [
+          "Menyicil urusan itu di laptop sampai waktunya tidur",
+          "Mencatat semua urusan itu di kertas sebelum berbaring",
+          "Menonton video ringan di ponsel sampai mata mengantuk",
+          "Berbaring lebih awal sambil mengingat-ingat urusan itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Menuangkan isi kepala ke kertas membuat otak tidak perlu terus memproses informasi di malam hari. Menyicil pekerjaan terasa produktif, tetapi pekerjaan dan layar sebaiknya sudah berhenti sebelum waktu tidur.",
+        "evidence_quote": "Melakukan \"Brain Dump\" (menuliskan semua beban pikiran di kertas) sebelum tidur",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin tidur pukul 22.00 dan mengikuti rumus higiene tidur 10-3-2-1-0. Kebiasaan mana yang melanggarnya?",
+        "options": [
+          "Mematikan layar ponsel pukul 20.45",
+          "Minum kopi terakhir pukul 13.00",
+          "Makan malam berat pukul 18.30",
+          "Berhenti bekerja pukul 19.45"
+        ],
+        "answer_index": 1,
+        "explanation": "Batas kafein adalah 10 jam sebelum tidur, yaitu pukul 12.00, jadi kopi pukul 13.00 sudah terlambat. Batas makan berat pukul 19.00, kerja pukul 20.00, dan layar pukul 21.00, sehingga kebiasaan lain masih aman.",
+        "evidence_quote": "**10 jam sebelum tidur:** Tidak ada kafein.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kegiatan mencuci piring bisa menjadi latihan micro-mindfulness. Cara mana yang paling sesuai?",
+        "options": [
+          "Mencuci secepatnya supaya ada waktu untuk duduk bermeditasi",
+          "Menilai apakah pikiranmu sudah cukup tenang selama mencuci",
+          "Mendengarkan siniar tentang stres selama mencuci",
+          "Merasakan suhu air dan gerak tanganmu selama mencuci"
+        ],
+        "answer_index": 3,
+        "explanation": "Mindfulness adalah kesadaran penuh tanpa penghakiman, dan bisa dilatih lewat kegiatan rutin. Terus menilai diri sudah cukup tenang atau belum justru memasukkan penghakiman ke dalamnya.",
+        "evidence_quote": "Rasakan tekstur air, suhu udara, dan sensasi kaki menyentuh tanah.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Laporan besar harus selesai dalam dua hari. Rencana mana yang paling mungkin menjaga ketelitianmu sampai akhir?",
+        "options": [
+          "Begadang di malam pertama, lalu bersantai di malam kedua",
+          "Menambah kopi dan camilan manis setiap kali mulai mengantuk",
+          "Bekerja 25 menit, jeda 5 menit, ditambah tidur siang singkat",
+          "Bekerja tanpa jeda sejak pagi, lalu tidur panjang setelah selesai"
+        ],
+        "answer_index": 2,
+        "explanation": "Jeda pendek dan tidur siang memulihkan energi selagi pekerjaan berjalan. Memaksa diri dulu dan beristirahat belakangan terasa hemat waktu, padahal kelelahan kognitif bisa memicu kesalahan fatal di jam-jam terakhir.",
+        "evidence_quote": "Akibatnya, terjadi kesalahan fatal di jam-jam terakhir karena kelelahan kognitif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siang ini stresmu berada di tingkat tinggi. Tindakan mana yang cocok menurut protokol pemulihan sesuai tingkat stres?",
+        "options": [
+          "Beberapa putaran pernapasan kotak, lalu brain dump",
+          "Meneruskan kerja fokus sambil menjaga mindfulness",
+          "Jeda sekitar 10 menit, minum air, lalu peregangan",
+          "Secangkir kopi, lalu bekerja tanpa jeda sampai selesai"
+        ],
+        "answer_index": 0,
+        "explanation": "Stres tinggi dijawab dengan pernapasan kotak, lalu brain dump. Jeda sekitar 10 menit dengan minum air dan peregangan ditujukan untuk stres sedang, sedangkan meneruskan kerja fokus cocok saat stresnya rendah.",
+        "evidence_quote": "Lakukan beberapa putaran pernapasan kotak, lalu *brain dump*",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_menemukan-makna-di-balik-tantangan-seni-bertumbuh-melalui-badai.html": [
+      {
+        "question": "Setelah bencana, warga pertama kembali menjalani hidup persis seperti semula. Warga kedua juga pulih, dan kini memahami hidup dengan cara yang belum pernah ia miliki. Bagaimana membedakan keduanya?",
+        "options": [
+          "Yang pertama resilien, yang kedua mengalami pertumbuhan pasca-trauma",
+          "Yang pertama mengalami pertumbuhan pasca-trauma, yang kedua resilien",
+          "Keduanya resilien, hanya saja kecepatan pulihnya yang berbeda",
+          "Yang pertama masih menyimpan trauma, yang kedua sudah resilien"
+        ],
+        "answer_index": 0,
+        "explanation": "Resiliensi diibaratkan pegas yang kembali ke titik semula. Pertumbuhan pasca-trauma melampaui titik itu karena cara pandang dan karakternya berubah. Kembali seperti semula tidak berarti traumanya belum selesai.",
+        "evidence_quote": "kemampuan untuk melenting melampaui titik semula",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang yakin hidupnya bisa ia kendalikan sepenuhnya. Penyakit berat lalu mematahkan keyakinan itu. Dalam mekanisme guncangan seismik, kapan pertumbuhannya terjadi?",
+        "options": [
+          "Saat ia menyusun pandangan baru yang lebih luas dan kokoh",
+          "Saat keyakinan lamanya berhasil ia pulihkan seperti semula",
+          "Saat keyakinan lamanya runtuh karena penyakit itu datang",
+          "Saat ia masih merasa dunia aman dan semuanya terkendali"
+        ],
+        "answer_index": 0,
+        "explanation": "Krisis hanya meruntuhkan bangunan mental yang lama. Pertumbuhan terjadi pada tahap rekonstruksi, ketika bangunan baru didirikan dari puingnya. Guncangan memang mendahului dan memaksa proses itu, tetapi belum menghasilkan pertumbuhan.",
+        "evidence_quote": "kita terpaksa membangun kembali bangunan mental yang lebih kokoh, lebih luas, dan lebih tahan gempa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pabrik tempat seseorang bekerja tutup selamanya. Setelah masa sulit itu, ia menekuni pertanian dan mengubah gaya hidupnya. Domain pertumbuhan mana yang paling tampak?",
+        "options": [
+          "Kekuatan pribadi, karena ia yakin sanggup melewati apa pun",
+          "Kemungkinan baru, karena ia membuka jalur yang berbeda",
+          "Perubahan spiritual, karena ia mempertanyakan arti keberadaan",
+          "Apresiasi terhadap hidup, karena hal kecil terasa berharga"
+        ],
+        "answer_index": 1,
+        "explanation": "Jalur lama sudah tidak relevan, lalu ia mengembangkan minat dan arah hidup baru. Domain kekuatan pribadi berbicara tentang keyakinan pada kemampuan diri, dan hal itu tidak disebut dalam ceritanya.",
+        "evidence_quote": "mengadopsi gaya hidup yang lebih bermakna karena jalur lama sudah tidak relevan lagi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah melewati masa duka, seseorang merasakan beberapa perubahan. Perubahan mana yang termasuk domain hubungan dengan orang lain?",
+        "options": [
+          "Mulai menikmati udara pagi yang dulu ia abaikan",
+          "Berani mengakui kerapuhannya kepada sahabat",
+          "Beralih ke pekerjaan yang lebih sesuai nilainya",
+          "Yakin sanggup menghadapi cobaan lain di masa depan"
+        ],
+        "answer_index": 1,
+        "explanation": "Domain ini mencakup kedekatan, empati, dan keberanian menjadi rentan di hadapan orang lain. Keyakinan menghadapi cobaan termasuk kekuatan pribadi, menikmati hal kecil termasuk apresiasi hidup, dan pindah karier termasuk kemungkinan baru.",
+        "evidence_quote": "memiliki empati yang lebih dalam bagi mereka yang menderita, dan keberanian untuk menjadi \"rentan\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Frankl menggambarkan keputusasaan sebagai penderitaan dikurangi makna. Seorang anak merawat ibunya yang sakit. Bebannya sama berat seperti dulu, tetapi kini ia melihatnya sebagai wujud bakti. Apa yang terjadi menurut rumus itu?",
+        "options": [
+          "Penderitaannya naik sebanding dengan makna yang ia temukan",
+          "Keputusasaannya turun walau penderitaannya tetap",
+          "Keputusasaannya tetap karena bebannya belum berkurang",
+          "Keputusasaannya naik karena ia makin terikat pada tugas itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam D = S − M, nilai S tetap sedangkan M bertambah, sehingga D mengecil. Keputusasaan bisa turun walaupun bebannya belum hilang, karena makna juga ikut menentukan hasilnya.",
+        "evidence_quote": "penderitaan itu berhenti menjadi beban semata dan berubah menjadi tugas untuk diselesaikan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sikap mana yang paling sejalan dengan semangat kintsugi terhadap kegagalan di masa lalu?",
+        "options": [
+          "Melupakannya supaya kamu bisa memulai dari lembaran yang bersih",
+          "Menghindari tantangan serupa supaya kamu tidak retak lagi",
+          "Menerimanya sebagai bagian dari kisah yang membentuk dirimu",
+          "Memperbaiki diri sampai bekas kegagalan itu tidak terlihat lagi"
+        ],
+        "answer_index": 2,
+        "explanation": "Kintsugi menonjolkan retakan dengan garis emas karena retakan itu menandai sejarah keramiknya. Memperbaiki diri sampai bekasnya hilang terdengar baik, tetapi itu sama dengan menyembunyikan retakan.",
+        "evidence_quote": "Lukamu adalah bagian dari sejarah pertumbuhanmu yang membuatmu menjadi pribadi yang unik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sehari setelah kehilangan ayahnya, temanmu menulis, \"Aku harus menemukan hikmahnya sekarang juga.\" Langkah mana dalam menulis ulang narasi yang ia lompati?",
+        "options": [
+          "Mengakui bahwa kejadian itu menyakitkan",
+          "Menandai kejadian itu sebagai titik balik",
+          "Mengingat siapa saja yang tetap mendampinginya",
+          "Menggali keterampilan baru dari kejadian itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Setelah kejadiannya dikenali, luka perlu divalidasi dulu sebelum mencari \"emas\" di dalamnya. Menggali keterampilan dan mengingat orang yang mendampingi termasuk langkah sesudahnya, jadi belum waktunya.",
+        "evidence_quote": "Jangan terburu-buru menjadi positif. Akui bahwa itu menyakitkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sudah mengakui lukanya dan ingin mencari \"emas\" di balik retakan. Pertanyaan mana yang paling membantunya?",
+        "options": [
+          "\"Bagaimana seharusnya aku dulu mencegahnya?\"",
+          "\"Siapa yang paling bersalah atas kejadian ini?\"",
+          "\"Kenapa hal seperti ini harus menimpaku?\"",
+          "\"Apa yang kini kupahami tentang diriku?\""
+        ],
+        "answer_index": 3,
+        "explanation": "Pertanyaan yang membantu mengarah pada hal yang tumbuh: keterampilan baru, orang yang tetap mendampingi, dan pemahaman diri. Bertanya \"kenapa aku\" terasa reflektif, tetapi arahnya kembali ke kejadian yang tidak bisa diubah.",
+        "evidence_quote": "Apa yang sekarang saya pahami tentang diri saya yang tidak saya ketahui sebelumnya?",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Beberapa orang terkena perampingan di perusahaan yang sama. Siapa yang menunjukkan jalur pertumbuhan?",
+        "options": [
+          "Yang meyakinkan diri bahwa industri lamanya memang tidak layak",
+          "Yang menjauh dari teman-temannya sampai merasa siap bercerita",
+          "Yang sadar dulu mengejar status, lalu memilih kerja sesuai nilainya",
+          "Yang menerima pekerjaan apa pun supaya status lamanya segera kembali"
+        ],
+        "answer_index": 2,
+        "explanation": "Pertumbuhan ditandai perubahan cara pandang hasil refleksi, misalnya tentang apa yang sebenarnya dikejar. Mengejar status lama secepatnya melewatkan refleksi itu.",
+        "evidence_quote": "Melakukan refleksi dan menyadari bahwa ia selama ini hanya mengejar status",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penyintas kecelakaan berkata, \"Aku tidak akan menemukan makna, karena aku tidak sanggup bersyukur atas kecelakaan itu.\" Tanggapan mana yang paling tepat?",
+        "options": [
+          "Makna muncul begitu ia berhenti menganggap kejadian itu buruk",
+          "Makna hanya bisa ditemukan pada penderitaan yang dipilih sendiri",
+          "Makna akan datang setelah ia belajar menyukai pengalaman itu",
+          "Makna bisa lahir dari apa yang ia lakukan dengan penderitaan itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Mencari makna tidak menuntut kita mensyukuri kejadian buruk atau menyukai penderitaan. Ia boleh tetap menganggap kecelakaan itu buruk, sambil menentukan tindakannya sesudah itu.",
+        "evidence_quote": "kita tidak harus mensyukuri kejadian buruk atau menyukai penderitaan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_protokol-jurnal-resiliensi-harian.html": [
+      {
+        "question": "Latihan resiliensi diibaratkan cara kerja sistem kekebalan tubuh. Kesimpulan mana yang paling sesuai dengan perumpamaan itu?",
+        "options": [
+          "Mental cukup dilatih sekali dengan berat agar terlindungi seterusnya",
+          "Mental sudah kuat atau lemah sejak lahir, latihan hanya merawatnya",
+          "Mental menguat karena dijauhkan dari hal-hal yang membuat tertekan",
+          "Mental menguat karena berulang kali belajar menghadapi kesulitan"
+        ],
+        "answer_index": 3,
+        "explanation": "Tubuh menjadi kuat setelah terpapar kuman, belajar melawannya, dan beradaptasi. Resiliensi juga keterampilan yang diasah lewat pengulangan, jadi satu latihan berat atau menghindari tekanan tidak cukup.",
+        "evidence_quote": "Tubuh kita menjadi kuat karena ia belajar mengenali, melawan, dan beradaptasi setelah terpapar kuman.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Malam ini kamu mengisi jurnal 3-2-1. Kalimat mana yang paling cocok untuk bagian \"2\"?",
+        "options": [
+          "\"Aku perlu memeriksa data lebih awal sebelum rapat\"",
+          "\"Aku tetap menyimak rapat meski baru saja dikritik\"",
+          "\"Aku beruntung punya rekan yang mau membantu laporanku\"",
+          "\"Aku senang hujan berhenti tepat sebelum aku pulang\""
+        ],
+        "answer_index": 1,
+        "explanation": "Bagian \"2\" mencatat tindakan tangguh yang kamu lakukan sendiri. Hujan yang berhenti dan rekan yang membantu masuk ke hal yang disyukuri, sedangkan kebutuhan memeriksa data adalah pelajaran dari kesulitan.",
+        "evidence_quote": "\"Saya tetap tenang saat dikritik\" dan \"Saya tetap menyelesaikan laporan meski merasa lelah.\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu baru bertengkar hebat dengan teman sekamar dan terus menyalahkan diri. Metode jurnal mana yang paling pas saat itu?",
+        "options": [
+          "ABCDE, karena ada satu kejadian menekan yang perlu diurai",
+          "3-2-1, karena mendebat pikiran sebaiknya menunggu rasa syukur",
+          "3-2-1, karena metode itu dirancang khusus untuk keadaan krisis",
+          "ABCDE, karena metode itu dirancang sebagai rutinitas tiap malam"
+        ],
+        "answer_index": 0,
+        "explanation": "ABCDE dipakai saat ada kejadian spesifik yang membuat stres, dan membantumu mendebat keyakinan yang menyertainya. Metode 3-2-1 lebih cocok sebagai kebiasaan harian sebelum tidur.",
+        "evidence_quote": "Gunakan metode ini saat kamu mengalami kejadian spesifik yang menekan atau membuat stres.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menulis jurnal ABCDE setelah makalahmu dikembalikan dosen. Kalimat mana yang tepat untuk bagian A (Adversity)?",
+        "options": [
+          "\"Makalahku dikembalikan dengan dua belas catatan\"",
+          "\"Aku jadi malas membuka makalah itu seharian\"",
+          "\"Dosen itu sengaja mempersulitku sejak awal\"",
+          "\"Aku memang tidak punya bakat menulis makalah\""
+        ],
+        "answer_index": 0,
+        "explanation": "Bagian A hanya memuat fakta, tanpa opini. Tuduhan kepada dosen dan penilaian tentang bakat adalah keyakinan (B), sedangkan rasa malas adalah akibatnya (C).",
+        "evidence_quote": "Apa peristiwa yang terjadi? (Hanya fakta, tanpa opini).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa menulis, \"Nilaiku 50. Aku memang bodoh. Aku jadi enggan masuk kelas.\" Kalau ia melanjutkan ke tahap D (Disputation), apa yang ia debat?",
+        "options": [
+          "\"Aku jadi enggan masuk kelas\", karena itu tindakan yang tampak",
+          "\"Nilaiku 50\", karena itu fakta yang menjadi pangkal masalahnya",
+          "Ketiga kalimatnya, karena seluruh isi catatan perlu dibantah",
+          "\"Aku memang bodoh\", karena itu keyakinan yang memicu akibatnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Tahap D menguji keyakinan negatif dengan bukti. Nilai 50 adalah fakta yang diterima apa adanya, dan rasa enggan muncul akibat keyakinan tadi, sehingga yang perlu digoyang adalah kalimat di tengahnya.",
+        "evidence_quote": "Debat keyakinan negatifmu. Apa bukti bahwa itu tidak sepenuhnya benar?",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam sebulan kamu hanya punya sekitar dua jam untuk menulis jurnal. Cara mana yang paling efektif memakainya?",
+        "options": [
+          "Menulis panjang saat suasana hati baik",
+          "Menulis hanya ketika ada masalah besar",
+          "Menulis beberapa menit setiap hari",
+          "Menulis dua jam penuh di akhir bulan"
+        ],
+        "answer_index": 2,
+        "explanation": "Konsistensi lebih berharga daripada durasi, jadi tulisan pendek yang rutin mengalahkan satu sesi panjang. Sesi dua jam sebulan sekali terasa lebih mendalam, tetapi hasilnya kalah efektif dari tulisan singkat setiap hari.",
+        "evidence_quote": "Menulis selama 5 menit setiap hari lebih efektif",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Menjelang presentasi, kamu berlatih reverse mental rehearsal. Adegan mana yang sebaiknya kamu bayangkan?",
+        "options": [
+          "Presentasi mulus dari awal sampai akhir, lalu semua orang memuji",
+          "Presentasi sudah selesai, lalu kamu bersantai di rumah dengan lega",
+          "Proyektor mati, kamu menarik napas, lalu melanjutkan dengan tenang",
+          "Proyektor mati, kamu panik, lalu semua orang menertawakanmu"
+        ],
+        "answer_index": 2,
+        "explanation": "Latihan ini sengaja memasukkan hambatan, lalu membayangkan dirimu mengatasinya. Adegan yang serbamulus melewatkan hambatannya, sedangkan adegan panik hanya mengulang kecemasan yang ingin dibalik.",
+        "evidence_quote": "Jangan bayangkan semuanya berjalan mulus. Bayangkan ada masalah kecil yang muncul di tengah jalan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang yang gagal ujian menulis di jurnalnya, \"Kalau sahabatku mengalami ini, apa yang akan kukatakan kepadanya?\" Apa yang dilatih oleh pertanyaan itu?",
+        "options": [
+          "Kemampuan menasihati teman",
+          "Kelembutan terhadap diri sendiri",
+          "Kemampuan memilah hal yang bisa dikendalikan",
+          "Kebiasaan melihat masalah dari masa depan"
+        ],
+        "answer_index": 1,
+        "explanation": "Kata-kata hangat yang biasa kita beri kepada sahabat diarahkan kembali kepada diri sendiri. Pertanyaannya memang menyebut sahabat, tetapi sasarannya adalah self-compassion. Kendali dan jarak waktu dilatih oleh pertanyaan lain.",
+        "evidence_quote": "kata-kata penyemangat apa yang akan saya berikan kepadanya? (Gunakan ini untuk melatih Self-Compassion)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Indeks resiliensi harian = (tingkat stres × 10) ÷ (waktu pemulihan dalam menit + 1). Hari mana yang indeksnya paling tinggi?",
+        "options": [
+          "Tingkat stres 8, pulih dalam 79 menit",
+          "Tingkat stres 3, pulih dalam 24 menit",
+          "Tingkat stres 9, pulih dalam 59 menit",
+          "Tingkat stres 6, pulih dalam 29 menit"
+        ],
+        "answer_index": 3,
+        "explanation": "Hitungannya 60 ÷ 30 = 2, sedangkan hari lain 1,5, 1,2, dan 1. Stres tertinggi atau pemulihan tersingkat saja tidak cukup, karena indeks ini membandingkan keduanya.",
+        "evidence_quote": "Semakin singkat waktu pemulihan pada tingkat stres yang tinggi, semakin tinggi indeks resiliensinya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah kalah lomba desain, seseorang meminta catatan tertulis dari juri. Dari sudut pandang resiliensi, apa nilai utama langkah itu?",
+        "options": [
+          "Kekalahannya berubah menjadi bahan untuk perbaikan",
+          "Rasa kecewanya teralihkan karena ia sibuk dengan hal lain",
+          "Kekalahannya terbukti berasal dari penilaian yang kurang adil",
+          "Hubungannya dengan juri terjaga untuk lomba berikutnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Umpan balik tertulis mengubah kegagalan menjadi data yang bisa dipakai pada kesempatan berikutnya. Langkah ini menghadapi kegagalan secara langsung, jadi berbeda dari mengalihkan perhatian atau mencari pembenaran.",
+        "evidence_quote": "meminta feedback tertulis dari klien, mengubah \"kegagalan\" menjadi \"data\"",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_visi-masa-depan-yang-tangguh-menjadikan-resiliensi-sebagai-gaya-hidup.html": [
+      {
+        "question": "Banyak orang memperlakukan resiliensi seperti ban serep. Ucapan mana yang sudah lepas dari cara pandang itu?",
+        "options": [
+          "\"Aku pernah lolos dari masalah besar, jadi tak perlu berlatih\"",
+          "\"Aku akan belajar tangguh kalau masalah besar sudah datang\"",
+          "\"Aku menyimpan teknik tenang untuk keadaan darurat saja\"",
+          "\"Aku melatih ketenanganku selagi hidupku baik-baik saja\""
+        ],
+        "answer_index": 3,
+        "explanation": "Cara pandang proaktif membangun kapasitas sebelum dibutuhkan. Menyimpan teknik untuk keadaan darurat memperlakukan resiliensi seperti ban serep, dan pernah lolos dari masalah belum berarti persiapannya berjalan.",
+        "evidence_quote": "Banyak orang menganggap resiliensi seperti \"ban serep\" yang hanya digunakan saat keadaan darurat.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang mudah berganti arah setiap ada perubahan, tetapi ia tidak tahu nilai apa yang sebenarnya ia pegang. Kalau ia diibaratkan bambu, apa yang masih kurang?",
+        "options": [
+          "Kekerasan, yaitu daya lawan seperti milik pohon ek",
+          "Kelenturan, yaitu kemampuan merunduk saat angin datang",
+          "Akar, yaitu dasar yang membuatnya tetap kokoh",
+          "Ketinggian, yaitu ambisi besar yang ingin ia capai"
+        ],
+        "answer_index": 2,
+        "explanation": "Bambu bertahan karena dua hal: batangnya lentur dan akarnya kuat. Orang ini sudah lentur, tetapi tanpa fondasi nilai ia mudah terbawa ke mana saja. Menambah kekerasan malah membuatnya mirip pohon ek yang bisa tumbang.",
+        "evidence_quote": "proses menjadi \"Bambu\" yang memiliki sistem akar (fondasi) yang kokoh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah keluarga ingin menyusun rencana sepuluh tahun, padahal penghasilan mereka belum pasti. Pendekatan mana yang paling sesuai dengan visi masa depan yang tangguh?",
+        "options": [
+          "Mencari ramalan paling akurat, lalu mengikuti satu rencana darinya",
+          "Menyusun rencana yang jelas arahnya dan masih bisa disesuaikan",
+          "Menunda rencana sampai penghasilan mereka benar-benar pasti",
+          "Menyusun rencana rinci yang menuntut tiap langkah berjalan tepat"
+        ],
+        "answer_index": 1,
+        "explanation": "Visi yang tangguh punya struktur kuat sekaligus ruang untuk menyesuaikan diri. Mencari ramalan yang akurat terlihat cermat, tetapi perencanaan di tengah ketidakpastian tidak bertumpu pada prediksi yang presisi.",
+        "evidence_quote": "memiliki struktur kuat namun cukup fleksibel untuk menyesuaikan diri dengan ketidakpastian",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ingin menentukan \"True North\" untuk menuntun rencana hidupnya. Mana yang paling layak dijadikan pegangan?",
+        "options": [
+          "Jabatan kepala cabang sebelum usia empat puluh",
+          "Perusahaan tempat ia bekerja sejak lulus kuliah",
+          "Pengakuan dari rekan sebagai ahli di bidangnya",
+          "Kejujuran dalam pekerjaan apa pun yang ia ambil"
+        ],
+        "answer_index": 3,
+        "explanation": "True North adalah nilai inti yang tetap ada meskipun pekerjaan atau status sosial hilang. Jabatan, pengakuan, dan perusahaan bisa menjadi target yang baik, tetapi semuanya dapat lenyap ketika situasi berubah.",
+        "evidence_quote": "Visi yang tangguh berakar pada nilai-nilai yang tidak berubah meskipun situasi berubah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu akan membuka kedai kopi dan ingin memakai teknik pre-mortem. Apa yang kamu lakukan lebih dulu?",
+        "options": [
+          "Membayangkan kedai itu sudah bangkrut, lalu mencari sebabnya",
+          "Mempelajari kedai lain yang sukses, lalu meniru caranya",
+          "Membuka kedai dulu, lalu mencatat pelajaran dari tiap masalah",
+          "Membayangkan kedai itu selalu ramai supaya kamu bersemangat"
+        ],
+        "answer_index": 0,
+        "explanation": "Pre-mortem membayangkan kegagalan sebelum terjadi, supaya risikonya bisa diantisipasi sekarang. Mencatat pelajaran setelah masalah muncul juga berguna, tetapi waktunya sudah terlambat untuk pencegahan.",
+        "evidence_quote": "Bayangkan rencana jangka panjangmu gagal total dalam dua tahun ke depan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang desainer sangat mahir memakai satu perangkat lunak. Ia ingin menambah meta-skill ke dalam portofolio keterampilannya. Pilihan mana yang tepat?",
+        "options": [
+          "Menguasai perangkat lunak desain yang paling baru",
+          "Mempelajari dasar pemrograman di luar bidangnya",
+          "Melatih cara mempelajari hal baru dengan cepat",
+          "Mengambil kursus lanjutan untuk perangkat yang sama"
+        ],
+        "answer_index": 2,
+        "explanation": "Meta-skill mencakup kemampuan belajar cara belajar, komunikasi, dan regulasi emosi. Menguasai perangkat terbaru memang relevan, tetapi masih tergolong keahlian teknis atau hard skill.",
+        "evidence_quote": "Kemampuan belajar cara belajar, komunikasi, dan regulasi emosi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap kali pekerjaan menumpuk, seseorang membatalkan makan teratur, meditasi, dan janji dengan sahabatnya. Apa yang keliru dari caranya memperlakukan jadwal pemeliharaan diri?",
+        "options": [
+          "Ia menjadikannya rutinitas harian",
+          "Ia menjalankannya terlalu kaku",
+          "Ia menganggapnya boleh ditawar",
+          "Ia mencampur urusan fisik dan sosial"
+        ],
+        "answer_index": 2,
+        "explanation": "Resiliensi butuh bahan bakar, jadi jadwal pemeliharaan fisik, mental, dan sosial sebaiknya tidak bisa dinegosiasikan. Menjadikannya rutinitas justru dianjurkan, agar tidak terasa sebagai beban tambahan.",
+        "evidence_quote": "\"Maintenance Schedule\" (Jadwal Pemeliharaan) yang tidak bisa dinegosiasikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang relawan yang selalu menjadi sandaran banyak orang memutuskan rehat dua minggu. Temannya berkata, \"Berarti kamu sudah tidak tangguh lagi.\" Tanggapan mana yang paling tepat?",
+        "options": [
+          "Ketangguhannya memang hilang, tetapi kembali setelah rehat",
+          "Mengenali saatnya berhenti juga termasuk tangguh",
+          "Ia sebaiknya tetap membantu sambil menyembunyikan lelahnya",
+          "Rasa lelah itu tanda bahwa latihan resiliensinya keliru"
+        ],
+        "answer_index": 1,
+        "explanation": "Terus-menerus menjadi kuat bisa melelahkan, dan gaya hidup tangguh mengakui fase istirahat. Rehat menjadi bagian dari ketangguhan itu sendiri, jadi anggapan bahwa ketangguhannya hilang dulu tidak tepat.",
+        "evidence_quote": "Mengetahui kapan harus berhenti sejenak adalah bentuk ketangguhan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Proyek sebuah tim gagal. Tindakan ketua mana yang paling membangun budaya tangguh?",
+        "options": [
+          "Mengambil alih semua tugas supaya hasil berikutnya aman",
+          "Mengajak tim membahas kegagalannya dan mencari jalan keluar",
+          "Meminta tim merahasiakan kegagalan supaya semangat terjaga",
+          "Mencari siapa yang lalai supaya kejadian itu tidak terulang"
+        ],
+        "answer_index": 1,
+        "explanation": "Budaya tangguh tumbuh dari keterbukaan tentang kegagalan dan fokus pada solusi. Mencari siapa yang lalai sering dianggap tegas, padahal itu menggeser perhatian dari solusi ke menyalahkan.",
+        "evidence_quote": "dorong keterbukaan tentang kegagalan dan fokus pada solusi daripada menyalahkan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Beberapa tim menghadapi krisis yang sama. Tim mana yang paling pantas disebut antifragile?",
+        "options": [
+          "Tim yang justru bekerja lebih baik setelah ditempa krisis",
+          "Tim yang pulih ke keadaan semula lebih cepat dari tim lain",
+          "Tim yang terhindar dari krisis karena memilih jalur aman",
+          "Tim yang melewati krisis dengan kemampuan yang tetap sama"
+        ],
+        "answer_index": 0,
+        "explanation": "Sesuatu yang antifragile menjadi lebih kuat karena tekanan. Tim yang bertahan atau cepat kembali seperti semula tergolong tangguh. Yang membedakan adalah keadaan tim sesudah krisis dibandingkan dengan sebelumnya.",
+        "evidence_quote": "justru menjadi lebih kuat saat menghadapi tekanan dan kekacauan",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1589 @@
+{
+  "book": "aerodinamika-dan-desain-airfoil",
+  "chapters": {
+    "content/01_pengantar-aerodinamika-pesawat-terbang.html": [
+      {
+        "question": "Temanmu berkata bahwa udara itu kosong, jadi sayap tidak punya apa pun untuk didorong. Apa tanggapan yang paling tepat?",
+        "options": [
+          "Udara punya massa, jadi sayap yang lewat memindahkan sesuatu yang nyata",
+          "Udara hanya bermassa saat berangin, jadi sayap terangkat oleh angin saja",
+          "Udara memang tidak bermassa, tetapi tekanannya bisa menahan sayap",
+          "Udara baru punya massa setelah dimampatkan oleh gerakan sayap"
+        ],
+        "answer_index": 0,
+        "explanation": "Udara adalah fluida seperti air: bisa mengalir, menekan, dan punya massa. Karena bermassa, udara yang disingkirkan sayap bisa memberi gaya. Massa itu selalu ada, baik saat udara diam, bergerak, maupun dimampatkan.",
+        "evidence_quote": "tetapi fluida ini memiliki massa",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Udara mengalir tunak, tanpa gesekan, tidak termampatkan, dan pada ketinggian yang tetap. Di satu titik alirannya melambat. Apa yang terjadi pada tekanan statis di titik itu?",
+        "options": [
+          "Turun, karena energi geraknya ikut berkurang",
+          "Tetap, karena ketinggian alirannya tidak berubah",
+          "Naik, karena P + ½ρv² harus tetap",
+          "Turun, karena udara yang lambat menekan lebih lemah"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada ketinggian tetap, jumlah P dan ½ρv² tidak berubah. Kalau suku kecepatan mengecil, tekanan harus naik untuk mengimbanginya. Anggapan bahwa udara lambat menekan lebih lemah justru kebalikan dari prinsip Bernoulli.",
+        "evidence_quote": "peningkatan kecepatan fluida akan terjadi bersamaan dengan penurunan tekanan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari sudut pandang hukum ketiga Newton, gaya mana yang mengangkat sayap?",
+        "options": [
+          "Dorongan sayap pada udara yang dibelokkan ke bawah",
+          "Dorongan mesin yang diteruskan udara ke permukaan sayap",
+          "Dorongan balik dari udara yang dibelokkan sayap ke bawah",
+          "Dorongan berat udara di atas sayap pada badan pesawat"
+        ],
+        "answer_index": 2,
+        "explanation": "Sayap mendorong udara ke bawah, lalu udara membalas dengan mendorong sayap ke atas. Dorongan sayap pada udara adalah aksinya, dan gaya itu bekerja pada udara. Yang mengangkat sayap adalah pasangannya, yaitu reaksi dari udara.",
+        "evidence_quote": "Udara memberikan gaya dorong balik ke sayap ke arah atas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengklaim sayap buatannya menghasilkan beda tekanan besar, padahal udara di belakangnya tetap mengalir lurus. Mengapa klaim ini meragukan?",
+        "options": [
+          "Beda tekanan membuat udara di belakang sayap berhenti",
+          "Beda tekanan seharusnya membelokkan udara ke arah atas",
+          "Beda tekanan baru muncul setelah pesawat berhenti menanjak",
+          "Beda tekanan dan pembelokan aliran muncul bersama"
+        ],
+        "answer_index": 3,
+        "explanation": "Beda tekanan dan pembelokan udara ke bawah adalah dua cara melihat peristiwa yang sama. Kalau salah satunya ada, yang lain juga ada. Jadi sayap yang mengangkat pasti meninggalkan aliran yang berbelok ke bawah di belakangnya.",
+        "evidence_quote": "Tidak mungkin tercipta perbedaan tekanan (Bernoulli) tanpa adanya pembelokan aliran massa udara (Newton)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pesawat bersayap melengkung diparkir di dalam hanggar, dan sayapnya tidak menghasilkan gaya angkat. Apa yang belum ada?",
+        "options": [
+          "Beda bentuk antara dua sisi sayap",
+          "Udara yang mengalir melewati sayap",
+          "Tekanan udara pada sisi bawah sayap",
+          "Massa udara di sekitar badan pesawat"
+        ],
+        "answer_index": 1,
+        "explanation": "Lengkung sayap hanya berguna kalau ada aliran yang mengikutinya. Itu sebabnya dorongan mesin menjadi langkah awal: pesawat maju, lalu udara mengalir melewati sayap. Saat pesawat diam, udara di sekitarnya tetap punya massa dan tekanan, hanya saja tidak mengalir.",
+        "evidence_quote": "Propulsi menggerakkan pesawat ke depan, mengalirkan udara melewati kontur sayap.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Zona bertekanan rendah terbentuk di atas sayap pesawat yang sedang terbang. Menurut prinsip Bernoulli, apa yang terjadi bersamaan dengan itu?",
+        "options": [
+          "Aliran di sisi atas dipercepat saat mengikuti kontur sayap",
+          "Udara di sisi atas tersedot ke belakang oleh kerja mesin",
+          "Aliran di sisi bawah tertahan oleh berat badan pesawat",
+          "Udara di sisi atas menipis karena pesawat bertambah tinggi"
+        ],
+        "answer_index": 0,
+        "explanation": "Lengkung sayap memandu udara, lalu aliran di sisi atas menjadi lebih cepat. Kecepatan yang naik dibarengi tekanan yang turun, sesuai prinsip Bernoulli. Mesin berperan memajukan pesawat, sedangkan zona tekanan rendah lahir dari aliran di sekitar sayap.",
+        "evidence_quote": "Aliran fluida di sisi atas mengalami percepatan (Bernoulli), membentuk zona bertekanan rendah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sayap belakang mobil balap dipasang terbalik dibandingkan sayap pesawat. Di sisi mana udara mengalir lebih cepat, dan apa akibatnya?",
+        "options": [
+          "Di sisi bawah, sehingga tekanan di sana lebih tinggi dan ban makin mencengkeram",
+          "Di sisi atas, sehingga tekanan di sana lebih tinggi dan ban makin mencengkeram",
+          "Di sisi atas, sehingga tekanan di sana lebih rendah dan ban makin mencengkeram",
+          "Di sisi bawah, sehingga tekanan di sana lebih rendah dan ban makin mencengkeram"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada sayap pesawat, udara lebih cepat di sisi atas dan tekanannya lebih rendah di sana. Kalau sayap dibalik, sisi cepat dan bertekanan rendah pindah ke bawah, jadi gayanya menekan mobil ke aspal. Di kedua sayap, sisi yang alirannya lebih cepat adalah sisi yang tekanannya lebih rendah.",
+        "evidence_quote": "Profil sayap mobil balap dipasang terbalik untuk menghasilkan *downforce* (gaya tekan ke bawah)",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Apa yang membuat layar kapal bisa disamakan dengan sayap pesawat?",
+        "options": [
+          "Gaya yang dihasilkannya mengangkat lambung dari air",
+          "Permukaannya membelokkan angin ke arah permukaan air",
+          "Angin mendorongnya lurus dari arah belakang kapal",
+          "Beda tekanan di kedua sisinya menghasilkan gaya"
+        ],
+        "answer_index": 3,
+        "explanation": "Layar bekerja seperti sayap yang berdiri tegak. Beda tekanan antara sisi depan dan belakangnya memberi dorongan maju. Karena itu kapal tetap bisa melaju walau arahnya tidak persis searah angin, hal yang sulit dijelaskan kalau layar hanya didorong dari belakang.",
+        "evidence_quote": "Perbedaan tekanan antara sisi depan dan belakang layar menghasilkan gaya dorong maju",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Luas sayap sebuah drone dilipatduakan, sedangkan beratnya dibuat tetap. Bagaimana beda tekanan rata-rata minimum yang diperlukan untuk menopangnya?",
+        "options": [
+          "Menjadi dua kali lipat, karena bidang yang luas perlu dorongan lebih",
+          "Tetap sama, karena berat yang harus ditopang tidak berubah",
+          "Menjadi separuhnya, karena beban ditopang bidang yang lebih luas",
+          "Menjadi seperempatnya, karena luas berpengaruh secara kuadrat"
+        ],
+        "answer_index": 2,
+        "explanation": "Gaya sama dengan beda tekanan dikali luas. Kalau gayanya tetap dan luasnya dua kali, beda tekanan yang diperlukan cukup separuhnya. Berat memang tetap, tetapi yang ditanya adalah beban per satuan luas.",
+        "evidence_quote": "F = \\Delta P \\times A",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Udara bergerak 40 m/s di bawah sayap dan 50 m/s di atasnya, dengan massa jenis 1,2 kg/m³. Berapa selisih tekanan bawah dan atas menurut persamaan Bernoulli?",
+        "options": [
+          "60 Pa",
+          "540 Pa",
+          "1.500 Pa",
+          "1.080 Pa"
+        ],
+        "answer_index": 1,
+        "explanation": "Selisih tekanannya ½ρ(v atas² − v bawah²). Kuadratkan dulu tiap kecepatan: 2.500 − 1.600 = 900, lalu 0,5 × 1,2 × 900 = 540 Pa. Hasil 60 Pa muncul kalau yang dikuadratkan adalah selisih kecepatannya, yaitu 10² = 100.",
+        "evidence_quote": "percepatan aliran dari 50 m/s menjadi 60 m/s menurunkan tekanan di sisi atas sayap",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_nomenklatur-dan-geometri-airfoil.html": [
+      {
+        "question": "Sebuah model pesawat yang terbang pelan diberi sayap dengan tepi depan setajam silet. Masalah apa yang paling mungkin muncul?",
+        "options": [
+          "Gelombang kejut muncul di permukaan atas sayapnya",
+          "Aliran mudah lepas dan stall datang lebih awal",
+          "Aliran atas dan bawah gagal bertemu di tepi belakang",
+          "Momen angguk negatif membesar dan perlu diimbangi"
+        ],
+        "answer_index": 1,
+        "explanation": "Tepi depan yang membulat membantu aliran tetap menempel ketika sudut serang berubah. Kalau terlalu tajam pada kecepatan rendah, terbentuk gelembung separasi dan stall datang terlalu cepat. Gelombang kejut adalah urusan penerbangan di dekat kecepatan suara.",
+        "evidence_quote": "yang kelewat tajam pada kecepatan rendah memicu gelembung separasi laminer",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tepi depan airfoil umumnya membulat, sedangkan tepi belakangnya dibuat tipis dan tajam. Apa tujuan bentuk tepi belakang itu?",
+        "options": [
+          "Memenuhi kondisi Kutta agar gaya angkat terbentuk dengan mulus",
+          "Menampung perubahan sudut serang tanpa memicu pelepasan aliran",
+          "Mempermudah pembuatan agar bentuknya tidak gampang berubah",
+          "Melemahkan gelombang kejut agar pesawat bisa terbang lebih cepat"
+        ],
+        "answer_index": 0,
+        "explanation": "Di tepi belakang, aliran atas dan bawah bertemu lagi. Bentuk yang tajam memenuhi kondisi Kutta, sehingga sirkulasi dan gaya angkat terbentuk stabil. Menampung variasi sudut serang adalah tugas tepi depan, dan tepi tajam justru menuntut pembuatan yang presisi.",
+        "evidence_quote": "tepi belakang dirancang tipis dan tajam guna memenuhi kondisi Kutta",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Garis tengah antara permukaan atas dan bawah sebuah airfoil ternyata berimpit dengan garis kordnya dari depan sampai belakang. Apa kesimpulannya?",
+        "options": [
+          "Airfoil itu punya camber terbesar di tengah",
+          "Airfoil itu simetris, tanpa camber",
+          "Airfoil itu sama tebal di setiap titik",
+          "Airfoil itu punya camber positif"
+        ],
+        "answer_index": 1,
+        "explanation": "Camber adalah jarak terjauh antara garis kelengkungan rata-rata dan garis kord. Kalau keduanya berimpit, jaraknya nol dan airfoilnya simetris. Ketebalan adalah ukuran lain: airfoil simetris tetap punya tebal, dan tebalnya bisa berubah sepanjang kord.",
+        "evidence_quote": "berhimpit sempurna dengan garis kord di sepanjang bentang profil",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua airfoil setebal sama diuji pada sudut serang 0°. Yang satu simetris, yang lain punya camber positif. Apa yang akan teramati?",
+        "options": [
+          "Hanya airfoil simetris yang menghasilkan gaya angkat",
+          "Keduanya baru menghasilkan gaya angkat setelah sudutnya naik",
+          "Keduanya menghasilkan gaya angkat yang sama karena setebal",
+          "Hanya airfoil bercamber yang menghasilkan gaya angkat"
+        ],
+        "answer_index": 3,
+        "explanation": "Kelengkunganlah yang menentukan gaya angkat pada sudut serang nol. Dengan camber positif, airfoil sudah mengangkat meski garis kordnya sejajar aliran. Airfoil simetris perlu sudut serang dulu, dan ketebalan yang sama tidak mengubah hal itu.",
+        "evidence_quote": "mampu menghasilkan gaya angkat bahkan saat sudut serang berada pada",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim memperbesar camber supaya gaya angkat maksimum sayapnya naik. Konsekuensi apa yang perlu disiapkan?",
+        "options": [
+          "Ruang di dalam sayap menyusut, sehingga tangki bahan bakar perlu dipindah",
+          "Hambatan bentuk mengecil, sehingga pesawat lebih sulit diperlambat",
+          "Gaya angkat pada sudut nol berkurang, sehingga hidung perlu lebih mendongak",
+          "Momen angguk negatif membesar, sehingga trim tab perlu lebih besar"
+        ],
+        "answer_index": 3,
+        "explanation": "Camber menambah gaya angkat, tetapi ada harganya: momen angguk negatif ikut membesar dan perlu diimbangi trim tab. Hambatan bentuknya juga sedikit naik. Ruang di dalam sayap lebih ditentukan oleh ketebalan.",
+        "evidence_quote": "membesar, menuntut *trim tab* lebih besar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk pangkal sayap pesawat kargo berat yang terbang subsonik, mengapa airfoil dengan tebal 16% lebih masuk akal daripada 7%?",
+        "options": [
+          "Ruang tangkinya lebih besar dan stall-nya lembut",
+          "Hambatan gelombangnya lebih kecil di dekat kecepatan suara",
+          "Momen angguk negatifnya hilang sehingga tidak perlu trim tab",
+          "Gaya angkatnya tetap sama saat pesawat terbang terbalik"
+        ],
+        "answer_index": 0,
+        "explanation": "Airfoil tebal memberi ruang untuk bahan bakar dan mekanisme, membuat sayap lebih kaku, dan stall-nya lembut. Untuk hambatan gelombang, ketebalan justru merugikan. Karena itu profil tipis dipakai pada wahana yang sangat cepat.",
+        "evidence_quote": "memberikan volume internal yang besar untuk tangki bahan bakar dan mekanisme aktuator",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah airfoil punya kord 2 m dan ketebalan maksimum 0,16 m. Berapa ketebalan relatifnya, dan untuk apa airfoil itu paling cocok?",
+        "options": [
+          "12,5%, untuk pesawat komersial subsonik",
+          "16%, untuk pesawat latih mula",
+          "8%, untuk wahana berkecepatan tinggi",
+          "8%, untuk pangkal sayap pesawat kargo"
+        ],
+        "answer_index": 2,
+        "explanation": "Ketebalan relatif adalah tebal maksimum dibagi kord: 0,16 ÷ 2 = 0,08 atau 8%. Nilai ini masuk kelompok tipis, yang dipakai untuk menekan hambatan gelombang. Angka 12,5 muncul kalau pembagiannya terbalik.",
+        "evidence_quote": "Diterapkan pada sebagian wahana berkecepatan tinggi untuk menekan hambatan gelombang",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu mencari airfoil NACA 4 digit dengan camber maksimum 4% kord, letak camber maksimum 30% kord dari tepi depan, dan tebal 15% kord. Kode mana yang sesuai?",
+        "options": [
+          "NACA 4315",
+          "NACA 4153",
+          "NACA 3415",
+          "NACA 1543"
+        ],
+        "answer_index": 0,
+        "explanation": "Urutannya: besar camber, letak camber dalam kelipatan 10%, lalu dua digit untuk tebal. Jadi 4, lalu 3, lalu 15. NACA 3415 menukar dua digit awal, sehingga artinya camber 3% yang terletak di 40% kord.",
+        "evidence_quote": "Menunjukkan posisi kelengkungan maksimum yang berjarak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Letak ketebalan maksimum sebuah airfoil digeser dari 30% ke 45% kord. Keuntungan apa yang dikejar?",
+        "options": [
+          "Ruang tangki yang lebih besar di pangkal sayap",
+          "Momen angguk negatif yang lebih besar",
+          "Hambatan gesek kulit yang lebih kecil",
+          "Gaya angkat yang lebih besar pada sudut nol"
+        ],
+        "answer_index": 2,
+        "explanation": "Dengan titik tertebal lebih ke belakang, gradien tekanan yang menguntungkan bertahan lebih panjang di permukaan. Hasilnya, hambatan gesek kulit menurun, seperti pada keluarga NACA seri 6. Gaya angkat pada sudut nol diatur lewat camber.",
+        "evidence_quote": "lebih panjang, sehingga menekan hambatan gesek kulit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pesawat komersial yang terbang di dekat kecepatan suara banyak memakai airfoil superkritis. Apa manfaat permukaan atasnya yang relatif rata?",
+        "options": [
+          "Perilaku sayap sama saat terbang terbalik",
+          "Gaya angkat terpusat di bagian depan sayap",
+          "Stall tertunda ketika pesawat terbang lambat",
+          "Gelombang kejut di permukaan sayap melemah"
+        ],
+        "answer_index": 3,
+        "explanation": "Permukaan atas yang rata melemahkan gelombang kejut lokal, sehingga lonjakan hambatan baru muncul pada kecepatan yang lebih tinggi. Gaya angkatnya dipulihkan oleh lengkung cekung di bagian bawah belakang. Perilaku yang sama saat terbang terbalik adalah ciri airfoil simetris.",
+        "evidence_quote": "permukaan atas yang relatif rata untuk melemahkan intensitas gelombang kejut",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_mekanika-gaya-angkat-lift.html": [
+      {
+        "question": "Tekanan di permukaan atas dan bawah sebuah sayap sama-sama turun 500 Pa. Apa yang terjadi pada gaya angkatnya?",
+        "options": [
+          "Tetap, karena selisih kedua tekanan tidak berubah",
+          "Hilang, karena kedua tekanan berubah ke arah yang sama",
+          "Naik, karena tekanan di permukaan atas makin rendah",
+          "Turun, karena tekanan yang menopang dari bawah berkurang"
+        ],
+        "answer_index": 0,
+        "explanation": "Gaya angkat berasal dari selisih tekanan bawah dan atas di seluruh luas sayap. Kalau keduanya turun sama besar, selisihnya tetap. Melihat satu sisi saja mudah mengecoh, karena yang bekerja pada sayap adalah hasil bersih dari dua sisi.",
+        "evidence_quote": "gaya angkat tercipta akibat adanya perbedaan distribusi tekanan fluida antara permukaan atas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sayap dipasang sedemikian rupa sehingga membelokkan udara ke atas. Ke mana arah gaya udara pada sayap itu?",
+        "options": [
+          "Ke bawah, karena udara yang naik menambah berat sayap",
+          "Ke atas, mengikuti arah belokan udara di belakang sayap",
+          "Ke atas, karena sayap didorong menjauhi permukaan tanah",
+          "Ke bawah, sebagai reaksi atas dorongan sayap pada udara"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalau sayap mendorong udara ke atas, udara membalas dengan mendorong sayap ke bawah. Gaya angkat biasa memakai aturan yang sama dengan arah terbalik: udara ke bawah, sayap ke atas. Gaya pada sayap berlawanan dengan arah belokan udara.",
+        "evidence_quote": "setiap aksi gaya menghasilkan reaksi gaya yang sama besar dengan arah berlawanan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua drone mula-mula identik. Drone A melipatduakan luas sayapnya, sedangkan drone B melipatduakan kecepatannya. Faktor lain tetap. Drone mana yang kini punya gaya angkat lebih besar?",
+        "options": [
+          "B, sebesar empat kali gaya angkat A",
+          "Keduanya sama, karena sama-sama dikali dua",
+          "B, sebesar dua kali gaya angkat A",
+          "A, sebesar dua kali gaya angkat B"
+        ],
+        "answer_index": 2,
+        "explanation": "Gaya angkat sebanding dengan luas, jadi A menjadi 2 kali semula. Terhadap kecepatan hubungannya kuadrat, jadi B menjadi 4 kali semula. Angka empat itu dibandingkan keadaan awal; terhadap A, gaya angkat B hanya dua kalinya.",
+        "evidence_quote": "Penggandaan kecepatan terbang akan melipatgandakan gaya angkat hingga empat kali lipat",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah pesawat terbang di udara yang massa jenisnya 20% lebih rendah. Kecepatan, luas sayap, dan CL tetap. Bagaimana gaya angkatnya?",
+        "options": [
+          "Tetap, karena kecepatan dan luas sayapnya sama",
+          "Turun 36%, karena sebanding dengan kuadrat massa jenis",
+          "Naik 20%, karena udara tipis lebih mudah dibelah",
+          "Turun 20%, karena sebanding dengan massa jenis"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam L = ½ρv²SCL, massa jenis masuk tanpa kuadrat. Turun 20% pada ρ berarti turun 20% pada gaya angkat. Kuadrat hanya berlaku untuk kecepatan, jadi angka 36% lahir dari menerapkan kuadrat pada besaran yang keliru.",
+        "evidence_quote": "L = \\frac{1}{2} \\rho v^2 S C_L",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Garis kord sayap mendongak 10° terhadap tanah, sedangkan pesawatnya bergerak menanjak 6°. Udara relatif datang tepat dari arah tujuan gerak pesawat. Berapa sudut serangnya?",
+        "options": [
+          "6°, sudut tanjakan pesawat terhadap tanah",
+          "10°, sudut garis kord terhadap tanah",
+          "4°, selisih arah kord dan arah udara relatif",
+          "16°, jumlah sudut kord dan sudut tanjakan"
+        ],
+        "answer_index": 2,
+        "explanation": "Sudut serang diukur dari garis kord ke arah udara relatif. Udara relatif datang dari arah gerak yang menanjak 6°, jadi sisanya 10° − 6° = 4°. Hidung yang mendongak tinggi belum tentu berarti sudut serangnya besar.",
+        "evidence_quote": "dengan vektor kecepatan aliran udara relatif",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sudut serang dinaikkan dari posisi jelajah, tetapi masih jauh di bawah batas kritis. Mengapa CL ikut naik?",
+        "options": [
+          "Massa jenis udara di sekitar permukaan sayap bertambah",
+          "Luas permukaan sayap yang tersentuh aliran bertambah",
+          "Beda tekanan antara permukaan atas dan bawah membesar",
+          "Aliran di permukaan atas mulai terlepas dari sayap"
+        ],
+        "answer_index": 2,
+        "explanation": "Sudut yang lebih besar membuat aliran lebih kuat dibelokkan, sehingga beda tekanan atas dan bawah membesar. Di bawah batas kritis, aliran masih menempel. Kalau aliran sudah terlepas, efeknya terbalik dan CL turun.",
+        "evidence_quote": "memperbesar gradien tekanan antara permukaan atas dan bawah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pilot terus menaikkan hidung pesawat sampai sudut serangnya melewati batas kritis, lalu gaya angkatnya merosot. Apa penyebabnya?",
+        "options": [
+          "Udara di permukaan atas mengalir terlalu cepat",
+          "Mesin mati karena kekurangan aliran udara",
+          "Luas sayap yang menopang pesawat menyusut",
+          "Aliran terlepas dari permukaan atas sayap"
+        ],
+        "answer_index": 3,
+        "explanation": "Melewati sudut kritis, aliran tidak sanggup lagi mengikuti permukaan atas dan terlepas. Akibatnya CL turun tajam dan hambatan melonjak. Keadaan ini disebut stall. Yang gagal adalah aliran di sayap, sedangkan luas sayap dan mesinnya tidak menjadi penyebab.",
+        "evidence_quote": "di permukaan atas mengalami separasi aliran",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Drone seberat 100 N bersiap lepas landas. Tekanan dinamisnya 200 Pa, luas sayapnya 0,5 m², dan CL-nya 0,9. Berapa gaya angkatnya, dan cukupkah untuk naik?",
+        "options": [
+          "90 N, belum cukup",
+          "100 N, tepat seimbang",
+          "180 N, sudah cukup",
+          "45 N, belum cukup"
+        ],
+        "answer_index": 0,
+        "explanation": "Gaya angkat = tekanan dinamis × luas × CL = 200 × 0,5 × 0,9 = 90 N, masih di bawah 100 N. Faktor ½ sudah termasuk di dalam tekanan dinamis. Kalau kamu mengalikannya lagi, hasilnya menjadi 45 N yang terlalu kecil.",
+        "evidence_quote": "Langkah kedua mengalikan tekanan dinamis itu dengan luas sayap dan koefisien gaya angkat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat lepas landas, pesawat dipacu di landasan, lalu hidungnya dinaikkan. Dalam L = ½ρv²SCL, besaran apa yang bertambah pada tiap langkah?",
+        "options": [
+          "ρ saat dipacu, lalu CL saat hidung naik",
+          "v saat dipacu, lalu CL saat hidung naik",
+          "v saat dipacu, lalu S saat hidung naik",
+          "CL saat dipacu, lalu v saat hidung naik"
+        ],
+        "answer_index": 1,
+        "explanation": "Memacu pesawat menaikkan kecepatan, yang berpengaruh secara kuadrat. Menaikkan hidung memperbesar sudut serang, dan CL ikut naik. Luas sayap dan massa jenis udara tidak berubah hanya karena pesawat mendongak atau melaju.",
+        "evidence_quote": "Gerakan rotasi ini menaikkan sudut serang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selembar kertas yang menjuntai melengkung di depan bibirmu terangkat ketika kamu meniup mendatar di atasnya. Dari mana dorongan ke atas itu berasal?",
+        "options": [
+          "Udara napas yang hangat sehingga kertas menjadi ringan",
+          "Udara diam di bawah kertas yang tekanannya lebih tinggi",
+          "Udara tiupan yang memantul lalu mengenai sisi bawah kertas",
+          "Udara di atas kertas yang tekanannya naik karena ditiup"
+        ],
+        "answer_index": 1,
+        "explanation": "Aliran di atas kertas mengikuti lengkungannya, dan tekanan di sana turun. Udara diam di bawah tetap pada tekanan atmosfer, jadi kertas terdorong ke atas. Tiupanmu berperan menurunkan tekanan di atas, sedangkan yang mendorong adalah udara di bawah.",
+        "evidence_quote": "udara diam di bawah permukaan kertas mempertahankan tekanan atmosfer standar yang lebih tinggi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_komponen-dan-analisis-gaya-hambat-drag.html": [
+      {
+        "question": "Aliran udara terlepas di belakang roda pendaratan dan meninggalkan olakan bertekanan rendah yang menarik roda ke belakang. Hambatan jenis apa ini?",
+        "options": [
+          "Induced drag",
+          "Skin friction drag",
+          "Form drag",
+          "Interference drag"
+        ],
+        "answer_index": 2,
+        "explanation": "Form drag muncul dari beda tekanan antara bagian depan dan belakang benda, terutama ketika aliran terlepas di belakangnya. Skin friction drag berasal dari gesekan di permukaan. Induced drag lahir dari sayap yang menghasilkan gaya angkat, padahal roda tidak bertugas mengangkat.",
+        "evidence_quote": "Hambatan akibat distribusi perbedaan tekanan antara bagian depan dan belakang benda.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Tindakan mana yang paling langsung menyasar skin friction drag?",
+        "options": [
+          "Menghaluskan permukaan luar sayap dan badan pesawat",
+          "Memperpanjang bentang sayap dengan luas yang tetap",
+          "Merampingkan ekor badan pesawat agar olakannya mengecil",
+          "Membentuk ulang sambungan pangkal sayap dan badan pesawat"
+        ],
+        "answer_index": 0,
+        "explanation": "Skin friction drag timbul dari gesekan lapisan udara dengan permukaan, jadi permukaan yang halus mengurangi sumbernya. Sambungan sayap dan badan berkaitan dengan hambat interferensi, olakan dengan form drag, dan bentang sayap dengan induced drag.",
+        "evidence_quote": "kekasaran mikroskopis permukaan wahana menghasilkan tegangan geser dinding",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pusaran di ujung sayap menguat, sehingga downwash di sepanjang sayap ikut menguat. Mengapa hal ini menambah gaya hambat?",
+        "options": [
+          "Gaya angkat sayap menjadi lebih miring ke arah depan",
+          "Olakan di belakang badan pesawat menjadi lebih lebar",
+          "Gaya angkat sayap menjadi lebih miring ke belakang",
+          "Gesekan udara di permukaan sayap menjadi lebih besar"
+        ],
+        "answer_index": 2,
+        "explanation": "Downwash membuat gaya angkat setempat condong ke belakang. Bagian mendatar dari gaya yang miring itulah yang menahan laju pesawat, dan disebut hambat induksi. Jadi hambatan ini lahir dari gaya angkat sendiri, tanpa perlu tambahan gesekan.",
+        "evidence_quote": "Komponen horizontal dari vektor gaya angkat yang miring ke belakang inilah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pesawat mendekati landasan dengan kecepatan rendah. Mengapa hambat induksinya justru besar?",
+        "options": [
+          "Sudut serangnya diperbesar untuk menjaga gaya angkat",
+          "Gesekan di permukaan sayap meningkat saat pesawat melambat",
+          "Tekanan di atas dan di bawah sayapnya menjadi sama besar",
+          "Roda pendaratannya keluar dan menghalangi aliran udara"
+        ],
+        "answer_index": 0,
+        "explanation": "Saat lambat, sayap perlu sudut serang lebih besar agar tetap menopang berat pesawat. Akibatnya downwash menguat dan hambat induksi naik. Roda yang keluar memang menambah hambatan, tetapi jenisnya hambat parasit.",
+        "evidence_quote": "yang lebih besar demi mempertahankan gaya angkat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pesawat menggandakan kecepatannya sambil tetap terbang datar. Bagaimana perkiraan perubahan kedua komponen hambatannya?",
+        "options": [
+          "Hambat parasit 2 kali semula, hambat induksi separuhnya",
+          "Hambat parasit seperempat semula, hambat induksi 4 kali",
+          "Hambat parasit 4 kali semula, hambat induksi juga 4 kali",
+          "Hambat parasit 4 kali semula, hambat induksi seperempatnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Hambat parasit sebanding dengan kuadrat kecepatan, jadi 2² = 4 kali. Hambat induksi berbanding terbalik dengan kuadrat kecepatan, jadi tinggal seperempat. Keduanya bergerak berlawanan arah, dan itulah asal kurva hambat total berbentuk U.",
+        "evidence_quote": "menurun berbanding terbalik terhadap kuadrat kecepatan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pesawat sudah terbang lebih lambat daripada titik terendah kurva hambat totalnya. Apa yang terjadi pada hambat total kalau ia melambat lagi?",
+        "options": [
+          "Turun, karena hambat parasit terus mengecil",
+          "Naik, karena hambat induksi bertambah lebih banyak",
+          "Tetap, karena kedua hambatan saling mengimbangi",
+          "Naik, karena hambat parasit bertambah lebih banyak"
+        ],
+        "answer_index": 1,
+        "explanation": "Kurva hambat total berbentuk U. Di sisi kiri titik terendah, melambat berarti hambat induksi naik lebih banyak daripada turunnya hambat parasit. Jadi terbang lebih pelan belum tentu mengurangi hambatan.",
+        "evidence_quote": "pada kecepatan rendah dan sudut serang tinggi, **gaya hambat induksi** menjadi kontributor dominan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Mesin pesawat mati dan pilot ingin sudut luncur terbaik. Kecepatan mana yang sebaiknya dipilih?",
+        "options": [
+          "Kecepatan saat hambat totalnya paling kecil",
+          "Kecepatan saat hambat induksinya paling kecil",
+          "Kecepatan saat gaya dorong dan hambatnya seimbang",
+          "Kecepatan saat hambat parasitnya paling kecil"
+        ],
+        "answer_index": 0,
+        "explanation": "Titik terendah kurva hambat total adalah kecepatan dengan rasio gaya angkat terhadap hambatan tertinggi, jadi luncurannya paling landai. Mengejar satu komponen saja menyesatkan: hambat induksi terkecil dicapai saat sangat cepat, ketika hambat parasit sudah besar.",
+        "evidence_quote": "Titik minimum pada kurva hambat total merepresentasikan kecepatan dengan rasio efisiensi aerodinamika maksimum",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pesawat terbang mendatar dengan tenaga mesin penuh, dan kecepatannya sudah tidak bisa bertambah lagi. Apa yang sedang terjadi?",
+        "options": [
+          "Gaya dorong sudah habis untuk melawan gravitasi",
+          "Gaya hambat sudah menyamai gaya dorong",
+          "Gaya angkat sudah tidak sanggup menopang berat",
+          "Gaya hambat sudah jauh melebihi gaya dorong"
+        ],
+        "answer_index": 1,
+        "explanation": "Selama gaya dorong lebih besar daripada hambatan, pesawat masih bisa dipercepat. Ketika keduanya sama, kecepatannya mentok. Kalau hambatan melebihi gaya dorong, pesawat malah melambat.",
+        "evidence_quote": "Batas atas kecepatan horizontal tercapai ketika gaya dorong mesin maksimum seimbang dengan gaya hambat total",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa perancang pesawat akrobatik memilih sayap berbentang pendek, padahal hambat induksinya jadi lebih tinggi?",
+        "options": [
+          "Supaya konsumsi bahan bakar jelajahnya lebih hemat",
+          "Supaya pesawat bisa berguling dengan cepat",
+          "Supaya lapisan udara di sayapnya tetap laminar",
+          "Supaya pusaran di ujung sayapnya lebih lemah"
+        ],
+        "answer_index": 1,
+        "explanation": "Sayap pendek lebih lincah berguling dan kuat menahan beban manuver, dua hal yang utama dalam akrobatik. Harga yang diterima adalah hambat induksi yang lebih besar. Untuk hemat bahan bakar, pilihannya malah sayap panjang seperti pada pesawat penumpang.",
+        "evidence_quote": "yang lebih tinggi demi agilitas manuver",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pesawat jelajah dengan tekanan dinamis 2.000 Pa, luas sayap 15 m², dan koefisien hambat 0,03. Berapa gaya dorong yang diperlukan agar kecepatannya tetap?",
+        "options": [
+          "450 N",
+          "1.800 N",
+          "60 N",
+          "900 N"
+        ],
+        "answer_index": 3,
+        "explanation": "Gaya hambat = tekanan dinamis × luas × koefisien hambat = 2.000 × 15 × 0,03 = 900 N, dan gaya dorong harus menyamainya. Faktor ½ sudah masuk dalam tekanan dinamis, jadi membaginya dua lagi menghasilkan 450 N yang terlalu kecil.",
+        "evidence_quote": "inilah yang harus diatasi oleh gaya dorong pesawat latih",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_geometri-sayap-dan-planform.html": [
+      {
+        "question": "Sebuah pesawat terlalu mudah miring ke kiri dan ke kanan, jadi perancangnya ingin menambah kestabilan guling. Parameter sayap mana yang tujuannya memang untuk itu?",
+        "options": [
+          "Aspect ratio, kelangsingan sayap terhadap luasnya",
+          "Twist, perubahan sudut pasang di sepanjang sayap",
+          "Dihedral, kemiringan bidang sayap ke atas",
+          "Taper ratio, perbandingan kord ujung dan pangkal"
+        ],
+        "answer_index": 2,
+        "explanation": "Dihedral memiringkan sayap ke atas dari bidang mendatar untuk kestabilan lateral atau guling. Twist sering tertukar karena sama-sama soal sudut, padahal gunanya mengatur di mana stall bermula.",
+        "evidence_quote": "ke atas relatif terhadap bidang horizontal untuk kestabilan lateral",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Mengapa sayap persegi panjang dianggap aman untuk pesawat latih?",
+        "options": [
+          "Stall cenderung mulai di pangkal, jadi aileron masih bekerja",
+          "Stall cenderung mulai di ujung, jadi pangkal masih menopang badan",
+          "Stall cenderung mulai di aileron, jadi pilot lebih cepat menyadarinya",
+          "Stall cenderung terjadi serentak, jadi tandanya mudah dirasakan"
+        ],
+        "answer_index": 0,
+        "explanation": "Aileron berada di dekat ujung sayap. Kalau aliran lebih dulu terlepas di pangkal, udara di sekitar aileron masih menempel dan pilot tetap bisa mengendalikan guling. Stall yang serentak di seluruh bentang adalah kelemahan sayap elips.",
+        "evidence_quote": "di dekat ujung sayap tetap efektif mempertahankan kontrol guling",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Supermarine Spitfire memakai sayap elips. Pertukaran apa yang diterima perancangnya?",
+        "options": [
+          "Stall yang bermula di pangkal, dengan biaya pembuatan tinggi",
+          "Pembuatan yang murah, dengan hambatan terinduksi yang besar",
+          "Rusuk sayap yang seragam, dengan stall yang datang serentak",
+          "Hambatan terinduksi minimum, dengan pembuatan yang rumit"
+        ],
+        "answer_index": 3,
+        "explanation": "Sayap elips mendekati batas terendah hambatan terinduksi, tetapi setiap penampangnya berbeda sehingga sulit dan mahal dibuat. Rusuk seragam dan biaya murah adalah ciri sayap persegi panjang, begitu juga stall yang bermula di pangkal.",
+        "evidence_quote": "Kompleksitas manufaktur sangat tinggi karena setiap penampang memiliki kord",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa keuntungan struktur dari sayap yang meruncing ke ujung dibandingkan sayap persegi panjang?",
+        "options": [
+          "Momen lentur di pangkal lebih kecil, sehingga spar bisa lebih ringan",
+          "Kelengkungan tiap penampang sama, sehingga beban terbagi rata ke rusuk",
+          "Kord di ujung lebih lebar, sehingga aileron menahan beban lebih besar",
+          "Ukuran semua rusuk sama, sehingga sayap lebih murah diproduksi"
+        ],
+        "answer_index": 0,
+        "explanation": "Momen lentur di pangkal yang lebih kecil memungkinkan spar, yaitu struktur penopang sayap, dibuat lebih ringan. Selain itu, distribusi gaya angkatnya bisa mendekati elips. Rusuk yang seragam adalah keunggulan sayap persegi panjang, sedangkan rusuk sayap meruncing berbeda-beda.",
+        "evidence_quote": "sehingga menurunkan momen lentur (*bending moment*) pada pangkal sayap",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sayap meruncing punya kord pangkal 2 m dan kord ujung 0,9 m. Berapa taper ratio-nya, dan apa artinya?",
+        "options": [
+          "2,22, ujung sayapnya lebih lebar daripada pangkalnya",
+          "0,45, distribusi gaya angkatnya mendekati elips",
+          "2,22, distribusi gaya angkatnya mendekati elips",
+          "0,45, bentuknya hampir seperti persegi panjang"
+        ],
+        "answer_index": 1,
+        "explanation": "Taper ratio adalah kord ujung dibagi kord pangkal: 0,9 ÷ 2 = 0,45. Nilai sekitar 0,4 sampai 0,5 membuat distribusi gaya angkat mendekati elips. Sayap persegi panjang punya nilai 1, dan angka 2,22 muncul kalau pembagiannya terbalik.",
+        "evidence_quote": "distribusi gaya angkat mendekati kurva elips teoretis",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Mengapa banyak jet yang terbang mendekati kecepatan transonik memakai sayap yang menekuk ke belakang?",
+        "options": [
+          "Lonjakan hambatan gelombang bisa ditunda",
+          "Distribusi gaya angkatnya menjadi elips murni",
+          "Kord sayapnya menjadi sama dari pangkal ke ujung",
+          "Pembuatan rusuk sayapnya menjadi lebih sederhana"
+        ],
+        "answer_index": 0,
+        "explanation": "Sayap sapu memecah kecepatan udara menjadi komponen tegak lurus dan sejajar sayap. Dengan begitu, lonjakan hambatan gelombang saat mendekati kecepatan transonik bisa ditunda. Rusuk yang sederhana dan kord yang seragam adalah ciri sayap persegi panjang.",
+        "evidence_quote": "untuk menunda lonjakan hambatan gelombang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gaya angkat sebuah sayap terdistribusi elips. Bagaimana aliran turun (downwash) di belakangnya?",
+        "options": [
+          "Paling cepat di dekat kedua ujung sayap",
+          "Berubah mengikuti besar gaya angkat setempat",
+          "Paling cepat di belakang pangkal sayap",
+          "Sama cepat di sepanjang bentang"
+        ],
+        "answer_index": 3,
+        "explanation": "Distribusi elips membuat downwash seragam dari ujung ke ujung, dan saat itulah hambatan terinduksi mencapai nilai minimum. Gaya angkatnya memang paling besar di pangkal dan mengecil ke ujung, tetapi kecepatan aliran turunnya tetap rata.",
+        "evidence_quote": "di belakang sayap bernilai konstan di sepanjang bentang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karena rancangan yang kurang baik, beban angkat sebuah sayap menumpuk di dekat ujungnya. Apa akibat yang bisa diperkirakan?",
+        "options": [
+          "Pusaran ujung menguat dan pangkal menahan lenturan lebih ringan",
+          "Pusaran ujung melemah dan pangkal menahan lenturan lebih berat",
+          "Pusaran ujung menguat dan pangkal menahan lenturan lebih berat",
+          "Pusaran ujung melemah dan pangkal menahan lenturan lebih ringan"
+        ],
+        "answer_index": 2,
+        "explanation": "Seperti dayung yang ditekan kuat hanya di ujungnya, sayap semacam ini menimbulkan pusaran besar di tepi dan tegangan lentur yang berat. Energi dorong pun terbuang. Itu sebabnya perancang mengejar distribusi beban yang mendekati elips.",
+        "evidence_quote": "Distribusi beban yang tidak seimbang memperbesar pusaran ujung sayap",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di satu titik sayap tanpa twist, distribusi menurut bentuk planform bernilai 800 N/m, dan metode Schrenk memperkirakan gaya angkat 900 N/m. Berapa nilai distribusi elips ideal di titik itu?",
+        "options": [
+          "1.700 N/m",
+          "1.000 N/m",
+          "700 N/m",
+          "850 N/m"
+        ],
+        "answer_index": 1,
+        "explanation": "Metode Schrenk mengambil rata-rata distribusi planform dan distribusi elips. Jumlah keduanya harus 2 × 900 = 1.800, jadi nilai elipsnya 1.800 − 800 = 1.000 N/m. Angka 850 muncul kalau kamu merata-ratakan dua angka yang diketahui.",
+        "evidence_quote": "merupakan nilai rata-rata aritmetika antara distribusi bentuk fisik planform",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pesawat komersial modern jarang memakai sayap elips murni. Alasan mana yang masuk akal?",
+        "options": [
+          "Hambatan terinduksinya melebihi sayap persegi panjang",
+          "Flap dan slat memerlukan garis engsel yang lurus",
+          "Stall-nya bermula di ujung sehingga aileron cepat gagal",
+          "Bentuk elips memusatkan gaya angkat di ujung sayap"
+        ],
+        "answer_index": 1,
+        "explanation": "Tepi sayap elips melengkung, padahal flap dan slat perlu engsel lurus. Ruang tangki dan kesulitan produksi komponen besar juga menjadi pertimbangan. Secara teori hambatan terinduksinya malah paling rendah, dan stall-nya cenderung serentak di seluruh bentang.",
+        "evidence_quote": "yang memerlukan garis engsel lurus",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_efek-aspect-ratio-pada-efisiensi-bahan-bakar.html": [
+      {
+        "question": "Sebuah tim ingin menaikkan aspect ratio tanpa mengubah luas sayap. Apa yang harus dilakukan?",
+        "options": [
+          "Memendekkan bentang sambil memperlebar kord",
+          "Memperlebar kord sambil mempertahankan bentang",
+          "Memperpanjang bentang sambil menyempitkan kord",
+          "Memperpanjang bentang sambil mempertahankan kord"
+        ],
+        "answer_index": 2,
+        "explanation": "Aspect ratio adalah bentang kuadrat dibagi luas, jadi bentang yang lebih panjang menaikkannya. Supaya luasnya tetap, kordnya harus menyempit. Kalau kord dipertahankan, aspect ratio memang naik, tetapi luas sayap ikut bertambah.",
+        "evidence_quote": "merepresentasikan rasio kuadrat bentang sayap terhadap luas permukaan sayap",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana urutan sebab akibat yang melahirkan induced drag?",
+        "options": [
+          "Pusaran terbentuk, gesekan di permukaan naik, gaya angkat miring ke depan",
+          "Udara melingkari ujung sayap, pusaran terbentuk, gaya angkat miring ke belakang",
+          "Udara terlepas di pangkal sayap, pusaran terbentuk, gaya dorong mesin melemah",
+          "Gaya angkat miring ke belakang, udara melingkari ujung sayap, pusaran terbentuk"
+        ],
+        "answer_index": 1,
+        "explanation": "Udara bertekanan tinggi di bawah sayap mengalir memutar ke atas lewat ujungnya dan membentuk pusaran. Pusaran itu menimbulkan downwash, lalu gaya angkat condong ke belakang. Kemiringan itu adalah hasil akhir, sedangkan pemicunya beda tekanan di ujung sayap.",
+        "evidence_quote": "yang secara vektor memiringkan gaya angkat total ke arah belakang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aspect ratio sebuah sayap dinaikkan dari 8 menjadi 10, dengan CL dan faktor efisiensi yang sama. Bagaimana koefisien induced drag-nya?",
+        "options": [
+          "Turun 36%",
+          "Turun 20%",
+          "Naik 25%",
+          "Turun 25%"
+        ],
+        "answer_index": 1,
+        "explanation": "Koefisien induced drag berbanding terbalik dengan aspect ratio, jadi nilainya menjadi 8/10 atau 80% dari semula. Artinya turun 20%. Kenaikan aspect ratio-nya memang 25%, tetapi penurunannya dihitung dari kebalikan perbandingan itu.",
+        "evidence_quote": "secara proporsional berbanding terbalik",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua pesawat sama berat terbang jelajah. Rasio L/D pesawat P adalah 15, sedangkan pesawat Q 20. Pesawat mana yang mesinnya bisa bekerja lebih ringan?",
+        "options": [
+          "Keduanya sama, karena beratnya sama",
+          "P, karena rasio kecil berarti hambatannya juga kecil",
+          "Q, karena hambatan yang harus dilawan lebih kecil",
+          "P, karena gaya angkat yang harus dihasilkan lebih kecil"
+        ],
+        "answer_index": 2,
+        "explanation": "Berat yang sama menuntut gaya angkat yang sama. Dengan L/D lebih tinggi, gaya angkat itu dibayar dengan hambatan yang lebih kecil, sehingga gaya dorong yang diperlukan juga lebih kecil. Rasio yang kecil justru menandakan hambatan yang relatif besar.",
+        "evidence_quote": "semakin kecil gaya dorong (*thrust*) yang diperlukan mesin untuk mempertahankan terbang jelajah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa pusaran di ujung sayap kurang mengganggu pada sayap yang panjang dan ramping?",
+        "options": [
+          "Ujungnya lebih jauh dari bagian utama sayap",
+          "Tekanan di atas dan bawah sayapnya sama besar",
+          "Kordnya lebih lebar sehingga pusarannya terhalang",
+          "Udara di ujungnya mengalir dari atas ke bawah"
+        ],
+        "answer_index": 0,
+        "explanation": "Pusaran tetap ada karena sayap tetap punya beda tekanan. Pada sayap panjang, sumber gangguan itu berada jauh di ujung, jadi sebagian besar sayap kurang terpengaruh. Kalau tekanan atas dan bawah sama, sayap malah tidak menghasilkan gaya angkat.",
+        "evidence_quote": "pengaruh pusaran ujung sayap terhadap bagian utama sayap menjadi relatif lebih kecil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada sebuah pesawat, 40% dari hambatan total saat jelajah adalah induced drag. Rancangan baru memangkas induced drag itu separuhnya, dan hambatan lain tetap. Berapa penurunan hambatan totalnya?",
+        "options": [
+          "20%",
+          "40%",
+          "10%",
+          "50%"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang dipangkas hanya porsi induced drag: separuh dari 40% adalah 20% dari hambatan total. Angka 50% berlaku untuk induced drag saja. Sisa hambatan yang 60% tidak tersentuh oleh perubahan ini.",
+        "evidence_quote": "secara langsung memangkas porsi hambatan ini",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah tim terus memperpanjang sayap demi aspect ratio yang lebih tinggi. Kapan langkah itu mulai merugikan efisiensi total?",
+        "options": [
+          "Saat ujung sayap menjadi terlalu jauh dari garis tengah badan pesawat",
+          "Saat momen lentur di pangkal menjadi lebih besar daripada sebelumnya",
+          "Saat struktur pangkal sayap mulai perlu dibuat lebih tebal dan kokoh",
+          "Saat tambahan bobot struktur mengalahkan penghematan bahan bakar"
+        ],
+        "answer_index": 3,
+        "explanation": "Sayap panjang menimbulkan momen lentur besar di pangkal, sehingga strukturnya harus diperkuat dan menjadi lebih berat. Selama penghematan dari turunnya hambatan masih lebih besar, langkah itu menguntungkan. Jadi momen lentur dan struktur yang menebal baru merugikan kalau bobot tambahannya melampaui penghematan itu.",
+        "evidence_quote": "Jika penalti bobot struktur melampaui penghematan bahan bakar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Boeing 777X punya ujung sayap yang bisa dilipat. Masalah apa yang diatasi dengan cara ini?",
+        "options": [
+          "Hambatan gelombang yang tinggi saat terbang jelajah",
+          "Getaran flutter pada sayap yang terlalu lentur",
+          "Momen lentur yang terlalu besar di pangkal sayap",
+          "Bentang yang terlalu lebar untuk gate bandara"
+        ],
+        "answer_index": 3,
+        "explanation": "Bandara membatasi bentang pesawat menurut kategori gate. Dengan ujung yang dilipat, pesawat bisa punya sayap panjang untuk terbang dan tetap muat saat di darat. Flutter dan momen lentur juga tantangan sayap panjang, tetapi ditangani lewat kekakuan dan kekuatan struktur.",
+        "evidence_quote": "Sayap yang terlampau panjang dibatasi oleh klasifikasi *gate* bandara",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Bagaimana komposit serat karbon membantu pesawat modern memakai sayap yang lebih panjang dan ramping?",
+        "options": [
+          "Kekakuannya menghapus momen lentur di pangkal",
+          "Permukaannya mencegah pusaran di ujung sayap",
+          "Kekuatannya tinggi untuk bobot yang ringan",
+          "Kelenturannya membuat sayap panjang bebas flutter"
+        ],
+        "answer_index": 2,
+        "explanation": "Sayap ramping menuntut struktur yang kuat, dan memperkuatnya dengan bahan biasa menambah bobot. Komposit punya kekuatan spesifik tinggi, jadi bentuk ramping bisa dicapai tanpa beban berlebihan. Momen lenturnya tetap ada, hanya bahannya lebih sanggup menahannya.",
+        "evidence_quote": "Material berkekuatan spesifik tinggi ini memungkinkan perancangan sayap berkontur ramping",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim merancang wahana yang harus berguling cepat dan menembus kecepatan suara. Pilihan aspect ratio (AR) mana yang paling cocok?",
+        "options": [
+          "AR sekitar 3, dengan induced drag yang lebih kecil",
+          "AR sekitar 3, dengan induced drag yang lebih besar",
+          "AR sekitar 25, dengan rasio L/D yang sangat tinggi",
+          "AR sekitar 10, dengan konsumsi bahan bakar yang hemat"
+        ],
+        "answer_index": 1,
+        "explanation": "Jet tempur memakai AR rendah demi laju guling, kekuatan struktur, dan hambatan gelombang yang kecil. Harganya adalah induced drag yang lebih besar, karena hambatan itu berbanding terbalik dengan AR. AR sekitar 10 cocok untuk pesawat komersial, dan AR sekitar 25 untuk pesawat layang.",
+        "evidence_quote": "Prioritas utama jet tempur adalah laju guling",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_aerodinamika-kecepatan-tinggi-dan-transonik.html": [
+      {
+        "question": "Dua pesawat melaju dengan kecepatan yang persis sama dalam km/jam. Satu terbang rendah di udara hangat, satu lagi terbang tinggi di udara troposfer yang lebih dingin. Pesawat mana yang angka Mach-nya lebih besar?",
+        "options": [
+          "Sama besar, karena kecepatan kedua pesawat itu tidak berbeda",
+          "Yang terbang tinggi, karena kecepatan suara di sana lebih tinggi",
+          "Yang terbang tinggi, karena kecepatan suara di sana lebih rendah",
+          "Yang terbang rendah, karena kecepatan suara di sana lebih tinggi"
+        ],
+        "answer_index": 2,
+        "explanation": "Angka Mach membagi kecepatan pesawat dengan kecepatan suara di tempat itu. Udara dingin menurunkan kecepatan suara, jadi pembaginya mengecil dan angka Mach naik. Jebakannya adalah mengira kecepatan yang sama memberi angka Mach yang sama di ketinggian mana pun.",
+        "evidence_quote": "kecepatan suara lokal juga menurun pada elevasi jelajah yang lebih tinggi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada kecepatan rendah, udara di depan sayap sudah mulai membelok sebelum sayap tiba. Apa yang berubah ketika pesawat mendekati kecepatan suara?",
+        "options": [
+          "Gelombang tekanan hampir tersusul pesawat, lalu menumpuk di dekat sayap",
+          "Gelombang tekanan melemah oleh udara dingin, lalu hilang sebelum sampai ke depan",
+          "Gelombang tekanan berbalik arah, lalu mendorong pesawat dari arah belakang",
+          "Gelombang tekanan merambat makin cepat, lalu udara membelok jauh lebih awal"
+        ],
+        "answer_index": 0,
+        "explanation": "Sinyal tekanan merambat dengan laju suara. Saat pesawat hampir secepat itu, sinyal tidak lagi bisa mendahului sayap, sehingga gelombang-gelombang kecil berkumpul menjadi gelombang kejut. Laju rambatnya sendiri tidak ikut naik hanya karena pesawat dipercepat.",
+        "evidence_quote": "informasi tekanan tidak lagi mampu mendahului wahana secara efektif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pesawat jelajah pada M = 0,80, masih di bawah kecepatan suara. Mengapa gelombang kejut tetap bisa muncul di atas sayapnya?",
+        "options": [
+          "Lengkungan atas sayap mempercepat udara sampai setempat melebihi M = 1",
+          "Tepi depan sayap mendinginkan udara sampai kecepatan suara setempat naik",
+          "Permukaan bawah sayap menahan udara sampai tekanannya melebihi batas kritis",
+          "Tepi belakang sayap mempercepat udara dari subsonik menjadi supersonik"
+        ],
+        "answer_index": 0,
+        "explanation": "Kecepatan udara tidak seragam di sekitar sayap. Di atas lengkungan, udara melaju lebih cepat daripada pesawatnya sendiri, jadi kantung supersonik bisa terbentuk lebih dulu. Menuju tepi belakang yang terjadi adalah perlambatan kembali ke subsonik, dan di situlah gelombang kejut berada.",
+        "evidence_quote": "airfoil akan berakselerasi melebihi kecepatan aliran bebas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah airfoil diuji sambil kecepatan aliran bebas dinaikkan perlahan. Tepat pada M = 0,76, titik tercepat di permukaan atasnya untuk pertama kali mencapai M = 1,0. Apa sebutan untuk angka 0,76 itu?",
+        "options": [
+          "Angka Mach efektif",
+          "Angka Mach kritis",
+          "Angka Mach lokal",
+          "Angka Mach divergensi hambatan"
+        ],
+        "answer_index": 1,
+        "explanation": "Angka Mach kritis adalah nilai aliran bebas saat satu titik di permukaan sayap baru saja menyentuh kecepatan suara. Angka Mach divergensi hambatan berbeda lagi: istilah itu menandai saat koefisien hambat mulai naik curam. Angka Mach lokal di titik tercepatnya justru 1,0.",
+        "evidence_quote": "Kecepatan aliran bebas terendah yang membuat kecepatan lokal pada titik tertentu di permukaan sayap tepat mencapai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah gelombang kejut terbentuk di atas sayap, pesawat bisa bergetar dan gaya angkatnya anjlok. Rangkaian kejadian mana yang menjelaskannya?",
+        "options": [
+          "Temperatur merosot, lalu udara di atas sayap berhenti bergesekan",
+          "Tekanan merosot, lalu lapisan batas makin rapat ke permukaan sayap",
+          "Tekanan melonjak, lalu lapisan batas terlepas dari permukaan sayap",
+          "Kecepatan melonjak, lalu kantung supersonik meluas ke bawah sayap"
+        ],
+        "answer_index": 2,
+        "explanation": "Di belakang gelombang kejut, tekanan statis naik tiba-tiba. Udara dekat permukaan harus melawan kenaikan itu dan akhirnya terlepas, sehingga muncul getaran dan gaya angkat turun drastis. Temperatur di sana ikut naik, jadi dugaan bahwa udara mendingin keliru arah.",
+        "evidence_quote": "di belakang gelombang kejut menyebabkan lapisan batas terlepas dari permukaan sayap",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pesawat transonik menambah kecepatan sedikit saja, tetapi daya dorong yang dibutuhkan melonjak berkali-kali lipat. Komponen hambatan mana yang menjadi biang keladinya?",
+        "options": [
+          "Hambat parasitik, karena luas kulit sayap yang bergesekan bertambah",
+          "Hambat gelombang, karena energi aliran terbuang di gelombang kejut",
+          "Hambat terinduksi, karena energi aliran terbuang di gelombang kejut",
+          "Hambat terinduksi, karena gaya angkat harus naik berkali-kali lipat"
+        ],
+        "answer_index": 1,
+        "explanation": "Lonjakan tajam di dekat kecepatan suara datang dari suku hambat gelombang, yang baru berarti setelah gelombang kejut muncul. Hambat terinduksi memang ikut dijumlahkan dalam hambat total, tetapi asalnya lain dan tidak bersumber dari gelombang kejut.",
+        "evidence_quote": "menuntut peningkatan daya dorong (*thrust*) mesin berkali-kali lipat hanya untuk menambah sedikit kecepatan jelajah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Permukaan atas airfoil superkritis dibuat lebih datar, padahal ini mengurangi gaya angkat di bagian atas. Mengapa perancang tetap memilihnya?",
+        "options": [
+          "Udara tetap subsonik di mana saja, sehingga kejut tidak terbentuk",
+          "Udara lebih dipercepat, sehingga gaya angkat bagian depan naik",
+          "Udara tertahan di tepi depan, sehingga puncak isapnya menajam",
+          "Udara tidak terlalu dipercepat, sehingga gelombang kejut melemah"
+        ],
+        "answer_index": 3,
+        "explanation": "Lengkungan yang lebih landai membatasi percepatan udara, dan kejut yang lebih lemah berarti hambat gelombang lebih kecil. Kejutnya diperlemah, jadi belum tentu hilang sama sekali. Gaya angkat yang berkurang digantikan oleh lengkungan di dekat tepi belakang bagian bawah.",
+        "evidence_quote": "untuk membatasi percepatan aliran udara berlebih, sehingga memperlemah intensitas gelombang kejut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dengan bentuk superkritis, sebuah tim dapat memakai sayap yang lebih tebal tanpa menurunkan angka Mach jelajah. Keuntungan apa yang mereka peroleh dari ketebalan itu?",
+        "options": [
+          "Tangki bahan bakar lebih lapang dan struktur sayap lebih kokoh",
+          "Divergensi hambatan lebih dini dan mesin bekerja lebih ringan",
+          "Gelombang kejut lebih tegak dan gaya angkat atas lebih besar",
+          "Komponen kecepatan tegak lurus lebih kecil dan sayap lebih ringan"
+        ],
+        "answer_index": 0,
+        "explanation": "Sayap tebal memberi ruang di dalam dan membuat struktur lebih kuat dengan bobot yang lebih ringan. Komponen kecepatan yang mengecil adalah hasil sudut sapu, jadi itu keuntungan dari strategi lain. Divergensi hambatan pada airfoil superkritis justru tertunda.",
+        "evidence_quote": "memberikan ruang internal yang lebih besar untuk volume tangki bahan bakar",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua pesawat terbang sama cepat. Sayap A disapu ke belakang 20°, sayap B disapu 35°. Profil sayap mana yang merasakan aliran lebih lambat, dan mengapa?",
+        "options": [
+          "Sayap B, karena komponen kecepatan yang sejajar bentang lebih kecil",
+          "Sayap B, karena komponen kecepatan yang tegak lurus sayap lebih kecil",
+          "Sayap A, karena komponen kecepatan yang tegak lurus sayap lebih kecil",
+          "Sayap A, karena komponen kecepatan yang sejajar bentang lebih besar"
+        ],
+        "answer_index": 1,
+        "explanation": "Distribusi tekanan profil praktis ditentukan oleh kecepatan yang tegak lurus sayap. Makin besar sudut sapu, makin banyak kecepatan yang beralih ke arah bentang, sehingga bagian tegak lurusnya menyusut. Jadi pada sayap B komponen sejajar bentangnya justru lebih besar.",
+        "evidence_quote": "hanya ditentukan oleh komponen kecepatan aliran udara yang tegak lurus terhadap garis seperempat kord",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah jet melaju pada M = 0,85 dengan sudut sapu sayap 30°. Diketahui cos 30° ≈ 0,87 dan sin 30° = 0,50. Kira-kira berapa angka Mach efektif yang dirasakan profil sayapnya?",
+        "options": [
+          "0,85",
+          "0,43",
+          "0,98",
+          "0,74"
+        ],
+        "answer_index": 3,
+        "explanation": "Angka Mach efektif diperoleh dari 0,85 × 0,87 ≈ 0,74, karena yang dihitung adalah bagian kecepatan yang tegak lurus sayap. Nilai 0,43 muncul bila memakai sinus, sedangkan 0,98 muncul bila angka Mach dibagi kosinus. Hasil yang lebih besar dari 0,85 patut dicurigai karena sapuan mengurangi angka Mach efektif.",
+        "evidence_quote": "yang dirasakan langsung oleh profil sayap berkurang menjadi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_stabilitas-longitudinal-dan-pusat-tekanan.html": [
+      {
+        "question": "Sebuah pesawat bersayap melengkung (cambered) menurunkan sudut serangnya, masih jauh dari stall. Ke mana pusat tekanan (CP) pada sayapnya berpindah?",
+        "options": [
+          "Maju, mendekati tepi depan",
+          "Tetap, di sekitar 25% kord",
+          "Turun, mendekati pusat massa",
+          "Mundur, menjauhi tepi depan"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada airfoil melengkung, CP maju saat sudut serang naik dan mundur saat sudut serang turun. Titik yang diam di sekitar 25% kord adalah pusat aerodinamika, konsep yang berbeda dari CP. Kebiasaan CP berpindah inilah yang membuatnya kurang praktis sebagai acuan.",
+        "evidence_quote": "Sebaliknya, saat sudut serang berkurang, $\\text{CP}$ akan **bergerak mundur** menjauhi tepi depan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sudut serang sayap naik sedikit dan masih dalam rentang linear. Kalau semua dihitung terhadap pusat aerodinamika (AC), apa yang berubah?",
+        "options": [
+          "Gaya angkat dan momen angguk tetap, tetapi AC bergeser maju",
+          "Gaya angkat dan momen angguk sama-sama bertambah",
+          "Momen angguk bertambah, sedangkan gaya angkatnya tetap",
+          "Gaya angkat bertambah, sedangkan momen angguknya tetap"
+        ],
+        "answer_index": 3,
+        "explanation": "AC dipilih justru karena momen di titik itu tidak terpengaruh sudut serang, sehingga perubahan cukup dilihat dari gaya angkatnya. Yang bergeser saat sudut serang berubah adalah pusat tekanan. Pemisahan ini membuat hitungan kestabilan jauh lebih sederhana.",
+        "evidence_quote": "Bekerja pada titik $\\text{AC}$ dengan besar yang bertambah secara linear terhadap sudut serang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah airfoil tipis punya panjang kord 1,6 m dan bekerja di aliran subsonik lambat. Kira-kira berapa jarak pusat aerodinamikanya dari tepi depan?",
+        "options": [
+          "0,8 m",
+          "0,4 m",
+          "0,6 m",
+          "1,2 m"
+        ],
+        "answer_index": 1,
+        "explanation": "Teori airfoil tipis menempatkan pusat aerodinamika di sekitar seperempat kord dari tepi depan, jadi 0,25 × 1,6 m = 0,4 m. Hasil 1,2 m muncul kalau jaraknya diukur dari tepi belakang. Angka 0,8 m adalah titik tengah kord.",
+        "evidence_quote": "panjang kord (*quarter-chord point*) diukur dari tepi depan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Embusan angin mendongakkan hidung pesawat yang pusat massanya (CG) ada di depan titik netral. Apa yang membuat hidungnya turun kembali?",
+        "options": [
+          "Gaya angkat tambahan muncul di depan CG dan memutar hidung turun",
+          "Gaya berat bertambah di CG dan menarik hidung ke arah tanah",
+          "Gaya angkat tambahan muncul di belakang CG dan memutar hidung turun",
+          "Gaya angkat menghilang di sayap dan hidung jatuh karena stall"
+        ],
+        "answer_index": 2,
+        "explanation": "CG berperan sebagai poros putar. Gaya ke atas yang bekerja di belakang poros mengangkat bagian belakang, sehingga hidung menunduk ke posisi semula. Kalau gaya tambahan itu bekerja di depan CG, hidung malah makin mendongak.",
+        "evidence_quote": "akan menghasilkan momen pemulih hidung turun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah terkena embusan, sebuah pesawat uji bertahan di sudut barunya: tidak kembali, tetapi simpangannya juga tidak membesar. Di mana kira-kira letak pusat massanya?",
+        "options": [
+          "Berimpit dengan titik netral",
+          "Di belakang titik netral",
+          "Jauh di depan titik netral",
+          "Sedikit di depan titik netral"
+        ],
+        "answer_index": 0,
+        "explanation": "Saat pusat massa tepat di titik netral, gangguan tidak menimbulkan momen pemulih maupun momen yang memperbesar simpangan. Kalau pusat massa ada di depan titik netral, walau sedikit, pesawat masih cenderung kembali. Kalau di belakangnya, dongakan akan terus membesar.",
+        "evidence_quote": "Pesawat mempertahankan sikap sudut baru tanpa menghasilkan momen pemulih",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada pesawat stabil dengan sayap melengkung, hidung secara alami cenderung menunduk. Bagaimana ekor horizontal mengatasinya?",
+        "options": [
+          "Menambah gaya angkat total agar sayap bekerja lebih ringan",
+          "Mengangkat bagian belakang ke atas agar hidung ikut naik",
+          "Menekan bagian belakang ke bawah agar hidung terdorong naik",
+          "Menambah berat di belakang agar CG mundur ke titik netral"
+        ],
+        "answer_index": 2,
+        "explanation": "Pesawat berputar terhadap pusat massanya, jadi dorongan ke bawah di ekor menghasilkan putaran hidung naik yang melawan kecenderungan menunduk. Ekor yang mengangkat justru membuat hidung makin turun. Karena arahnya ke bawah, gaya ekor ini tidak menambah gaya angkat total.",
+        "evidence_quote": "Menghasilkan gaya angkat negatif ke bawah untuk menyeimbangkan momen angguk",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Petugas kargo menaruh palet terberat terlalu jauh di belakang, sampai pusat massa mendekati titik netral. Apa risikonya saat lepas landas?",
+        "options": [
+          "Pesawat terlalu berat di hidung dan elevator bekerja sampai batasnya",
+          "Pesawat terlalu peka terhadap kemudi dan mudah masuk ke stall",
+          "Pesawat terlalu stabil dan perlu gaya kemudi besar untuk mendongak",
+          "Pesawat tetap aman karena titik netral ikut mundur bersama palet"
+        ],
+        "answer_index": 1,
+        "explanation": "Makin dekat pusat massa ke titik netral, makin tipis kestabilannya, sehingga gerakan kemudi kecil pun berdampak besar. Hidung berat dan elevator yang kehabisan tenaga adalah gejala muatan yang terlalu ke depan. Memindahkan palet menggeser pusat massa, dan jaraknya ke titik netral itulah yang menentukan kestabilan.",
+        "evidence_quote": "Pesawat menjadi sangat sensitif terhadap input kendali",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat hendak mendarat, pilot sudah menggerakkan elevator hampir penuh, tetapi hidung pesawat kargo tetap sulit diangkat. Dugaan mana yang paling masuk akal?",
+        "options": [
+          "Pusat tekanan terlalu maju, sehingga momen di AC berubah-ubah",
+          "Muatan terlalu ke belakang, sehingga momen mendongaknya sangat besar",
+          "Pusat massa tepat di titik netral, sehingga momen pemulihnya hilang",
+          "Muatan terlalu ke depan, sehingga momen menunduknya sangat besar"
+        ],
+        "answer_index": 3,
+        "explanation": "Pusat massa yang jauh di depan membuat hidung berat, dan elevator harus bekerja keras hanya untuk menyeimbangkannya. Sisa kemampuan untuk mengangkat hidung saat flare pun habis. Muatan yang terlalu ke belakang menimbulkan masalah sebaliknya, yaitu hidung terlalu mudah naik.",
+        "evidence_quote": "yang dapat menghabiskan otoritas kendali saat fase pendaratan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pesawat seperti F-16 sengaja dirancang tidak stabil secara statis, lalu dijaga komputer sepanjang penerbangan. Apa yang diincar perancangnya?",
+        "options": [
+          "Hidung pesawat dapat berputar sangat cepat saat bermanuver",
+          "Pusat tekanan berhenti bergeser saat sudut serang berubah",
+          "Pesawat pulih sendiri dari embusan tanpa bantuan komputer",
+          "Ekor pesawat dapat dihilangkan karena sayap sudah seimbang"
+        ],
+        "answer_index": 0,
+        "explanation": "Pesawat yang stabil melawan setiap perubahan arah, sifat yang menghambat manuver tempur. Dengan pusat massa di belakang titik netral, perlawanan itu hilang dan respons angguknya jadi sangat cepat. Harganya, komputer harus terus mengoreksi karena pesawat tidak pulih sendiri.",
+        "evidence_quote": "karena ketidakstabilan statis memberikan laju respons rotasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pesawat P punya static margin lebih kecil daripada pesawat Q, sedangkan pusat massa keduanya ada di depan titik netral. Perbandingan mana yang tepat?",
+        "options": [
+          "P lebih stabil, dan butuh gaya kendali lebih kecil untuk bermanuver",
+          "P lebih stabil, tetapi butuh gaya kendali lebih besar untuk bermanuver",
+          "Q lebih stabil, tetapi butuh gaya kendali lebih besar untuk bermanuver",
+          "Q lebih stabil, dan butuh gaya kendali lebih kecil untuk bermanuver"
+        ],
+        "answer_index": 2,
+        "explanation": "Static margin mengukur jarak pusat massa dari titik netral. Jarak yang lebih besar memperkuat kecenderungan kembali ke posisi semula, dan kecenderungan itu juga harus dilawan pilot saat mengubah sikap pesawat. Kestabilan dan kelincahan karena itu saling tarik-menarik.",
+        "evidence_quote": "tetapi semakin besar gaya kendali yang dibutuhkan untuk mengubah orientasi terbang",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/09_boundary-layer-dan-separasi-aliran.html": [
+      {
+        "question": "Udara mengalir 60 m/s di atas sayap. Berapa kecepatan molekul udara yang tepat bersentuhan dengan permukaan, diukur terhadap sayap itu?",
+        "options": [
+          "0 m/s, karena molekulnya melekat pada permukaan",
+          "60 m/s, karena udara belum sempat terhambat",
+          "Di atas 60 m/s, karena udara terjepit permukaan",
+          "30 m/s, karena gesekan memangkas separuh lajunya"
+        ],
+        "answer_index": 0,
+        "explanation": "Molekul yang menyentuh dinding tertahan oleh gaya adhesi, sehingga diam terhadap sayap. Kecepatan lalu naik bertahap seiring jarak dari permukaan sampai mendekati aliran bebas. Lapisan tempat perubahan itu terjadi disebut lapisan batas.",
+        "evidence_quote": "memiliki kecepatan nol relatif terhadap dinding karena gaya adhesi antarmolekul",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah tim berhasil menjaga aliran tetap laminar di hampir seluruh permukaan sayap. Apa untung dan ruginya dibandingkan aliran turbulen?",
+        "options": [
+          "Hambat geseknya lebih besar, tetapi alirannya lebih sulit terlepas",
+          "Hambat geseknya lebih kecil, tetapi alirannya lebih mudah terlepas",
+          "Hambat geseknya lebih besar, dan alirannya lebih mudah terlepas",
+          "Hambat geseknya lebih kecil, dan alirannya lebih sulit terlepas"
+        ],
+        "answer_index": 1,
+        "explanation": "Aliran laminar licin dan minim gesekan, tetapi udara di dekat dindingnya miskin energi sehingga cepat menyerah saat tekanan naik. Aliran turbulen punya sifat kebalikannya. Tidak ada yang unggul di kedua sisi sekaligus, jadi perancang harus memilih sesuai kebutuhan.",
+        "evidence_quote": "Rendah (mudah terpisah)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada lapisan batas turbulen, udara tepat di atas permukaan masih bergerak cukup kencang. Apa yang membuatnya begitu?",
+        "options": [
+          "Pencampuran membawa energi dari lapisan atas ke dekat dinding",
+          "Lapisan yang lebih tipis mendekatkan aliran bebas ke dinding",
+          "Susunan lapisan yang sejajar mencegah udara saling bertukar",
+          "Gesekan yang kecil menjaga energi udara di dekat dinding"
+        ],
+        "answer_index": 0,
+        "explanation": "Gerak acak partikel terus mengantar momentum dari atas ke bawah, sehingga udara di dekat dinding mendapat pasokan energi baru. Gesekannya justru lebih besar daripada aliran laminar. Lapisan sejajar dan lapisan yang lebih tipis adalah ciri aliran laminar.",
+        "evidence_quote": "Terjadi transfer momentum dan energi kinetik yang intensif dari lapisan atas ke lapisan dekat dinding",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bilangan Reynolds dihitung dengan Re = ρvL/μ, dengan L jarak dari tepi depan. Pada sayap yang sama, titik P berjarak 0,1 m dan titik Q berjarak 1 m dari tepi depan. Di mana aliran lebih mungkin sudah turbulen?",
+        "options": [
+          "Sama saja, karena udara dan kecepatannya tidak beda",
+          "Di P, karena nilai Re-nya sepuluh kali lebih besar",
+          "Di P, karena lapisan batasnya masih paling tipis",
+          "Di Q, karena nilai Re-nya sepuluh kali lebih besar"
+        ],
+        "answer_index": 3,
+        "explanation": "Dengan udara dan kecepatan yang sama, Re sebanding dengan jarak dari tepi depan, jadi Re di Q adalah 1 ÷ 0,1 = 10 kali Re di P. Makin besar Re, makin dekat aliran ke ambang transisi. Lapisan yang masih tipis di dekat tepi depan adalah tempat aliran laminar bermula.",
+        "evidence_quote": "mengindikasikan dominasi gaya inersia yang memicu transisi menuju aliran turbulen",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di bagian mana dari permukaan atas airfoil aliran udara paling terancam terlepas?",
+        "options": [
+          "Tepat di tepi depan, karena lapisan batas di sana masih sangat tipis",
+          "Setelah titik kecepatan puncak, karena tekanan naik di depan aliran",
+          "Setelah titik kecepatan puncak, karena tekanan turun di depan aliran",
+          "Sebelum titik kecepatan puncak, karena tekanan turun di depan aliran"
+        ],
+        "answer_index": 1,
+        "explanation": "Udara yang bergerak ke daerah bertekanan lebih tinggi harus melawan dorongan balik sambil terus kehilangan energi karena gesekan. Itu terjadi setelah kecepatannya memuncak. Sebelum titik itu tekanan menurun, dan penurunan ini mempercepat udara serta menjaga aliran stabil.",
+        "evidence_quote": "tekanan fluida meningkat seiring penurunan kecepatan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aliran yang melawan kenaikan tekanan mirip bola yang menggelinding naik tanjakan. Saat bola berhenti sesaat sebelum menggelinding turun, keadaan apa di permukaan sayap yang sepadan dengannya?",
+        "options": [
+          "Titik separasi, saat gerak maju udara dekat dinding habis",
+          "Titik kecepatan puncak, saat tekanan udara paling rendah",
+          "Titik tepi depan, saat udara mulai menyentuh permukaan",
+          "Titik transisi, saat aliran laminar berubah menjadi turbulen"
+        ],
+        "answer_index": 0,
+        "explanation": "Bola berhenti karena momentumnya habis, sama seperti udara dekat dinding yang melambat sampai nol lalu berbalik arah. Titik kecepatan puncak lebih mirip dengan awal tanjakan, saat bola masih kencang. Transisi ke turbulen adalah perubahan pola aliran, urusan yang berbeda dari berhentinya aliran.",
+        "evidence_quote": "Titik saat gradien kecepatan di dinding bernilai nol ini dinamakan titik separasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada airfoil yang cukup tebal, sudut serang naik sedikit demi sedikit menuju batas kritis. Bagaimana daerah aliran yang terlepas biasanya berkembang di permukaan atas sayap?",
+        "options": [
+          "Bermula di titik tengah kord, lalu melebar ke dua arah",
+          "Bermula di tepi depan, lalu merambat ke arah belakang",
+          "Bermula di permukaan bawah, lalu berpindah ke atas",
+          "Bermula di tepi belakang, lalu merambat ke arah depan"
+        ],
+        "answer_index": 3,
+        "explanation": "Udara yang sampai di bagian belakang sudah banyak kehilangan energi, jadi aliran di sana yang pertama menyerah. Makin besar sudut serang, titik lepasnya makin maju sampai separasi menutupi sebagian besar permukaan atas. Saat itulah gaya angkat anjlok dan hambat bentuk melonjak.",
+        "evidence_quote": "Titik separasi mulai bergeser maju dari tepi belakang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Vortex generator adalah pelat kecil yang menonjol di sayap dan tampak seperti pengganggu. Bagaimana pelat ini malah membantu aliran tetap melekat?",
+        "options": [
+          "Pelatnya menurunkan tekanan balik di sekitar tepi belakang",
+          "Pelatnya memperlambat udara luar agar setara dengan dinding",
+          "Pusarannya menarik udara berenergi tinggi ke dekat permukaan",
+          "Pusarannya mempertahankan aliran laminar sampai ke belakang"
+        ],
+        "answer_index": 2,
+        "explanation": "Udara di dekat permukaan kehabisan energi, jadi pusaran kecil dipakai untuk memasok momentum dari aliran luar. Tekanan baliknya tetap ada, hanya saja lapisan batas kini lebih kuat melawannya. Titik separasi pun mundur ke posisi yang lebih belakang.",
+        "evidence_quote": "menarik massa fluida berenergi kinetik tinggi dari aliran bebas di luar lapisan batas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lesung pipit membuat lapisan batas bola golf menjadi turbulen, padahal aliran turbulen punya hambat gesek lebih besar. Mengapa hambatan total bola malah turun?",
+        "options": [
+          "Lapisan batas menipis, sehingga hambat gesek akhirnya ikut mengecil",
+          "Aliran terlepas lebih dini, sehingga udara lebih sebentar menggesek bola",
+          "Olakan di belakang bola menyempit, sehingga hambat bentuk turun jauh",
+          "Olakan di belakang bola melebar, sehingga tekanan belakang mendorong bola"
+        ],
+        "answer_index": 2,
+        "explanation": "Lapisan batas turbulen melekat lebih lama pada lengkungan bola, jadi daerah olakan bertekanan rendah di belakangnya mengecil. Penghematan hambat bentuk ini jauh melebihi tambahan gesekan. Pelepasan yang dini justru menjadi masalah bola licin.",
+        "evidence_quote": "sehingga mempersempit volume olakan belakang (*wake*) dan mereduksi gaya hambat total",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Stall strip sengaja membuat pangkal sayap mengalami stall lebih dulu daripada bagian lain. Mengapa ini dianggap lebih aman?",
+        "options": [
+          "Pangkal sayap mendapat gaya angkat tambahan sebelum stall",
+          "Aileron di dekat ujung sayap masih bisa mengendalikan guling",
+          "Ujung sayap menyusul stall sehingga hambatan cepat turun",
+          "Seluruh sayap stall serentak sehingga pesawat tetap datar"
+        ],
+        "answer_index": 1,
+        "explanation": "Kendali guling bergantung pada aileron, dan aileron bekerja optimal kalau aliran di sana masih melekat. Dengan mengorbankan pangkal lebih dulu, pilot mendapat tanda awal stall sambil tetap memegang kendali. Pangkal yang stall kehilangan gaya angkat, jadi keuntungannya terletak pada kendali.",
+        "evidence_quote": "sehingga kendali lateral pesawat tetap berfungsi optimal saat tanda-tanda awal",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_perangkat-high-lift-dan-kontrol-aerodinamika.html": [
+      {
+        "question": "Sayap yang ramping dan tipis cocok untuk jelajah cepat. Mengapa sayap yang sama kesulitan menopang pesawat saat mendarat?",
+        "options": [
+          "Hambatan sayap menghilang, padahal pesawat perlu melambat di landasan",
+          "Laju rendah menaikkan gaya angkat, padahal pesawat harus segera turun",
+          "Bobot pesawat bertambah saat turun, padahal gaya angkat sayap tetap",
+          "Laju rendah memangkas gaya angkat, padahal bobot tetap harus ditopang"
+        ],
+        "answer_index": 3,
+        "explanation": "Gaya angkat bergantung pada kuadrat kecepatan, jadi terbang lambat memotongnya dengan tajam. Bobot pesawat tidak ikut mengecil, sehingga kekurangannya harus ditutup lewat koefisien gaya angkat atau luas sayap. Di sinilah flap dan slat berperan.",
+        "evidence_quote": "gaya angkat harus menyeimbangkan berat total pesawat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kecepatan stall dihitung dengan v = √(2W/(ρ S CLmax)). Sebuah pesawat punya kecepatan stall 200 km/jam. Flap dan slat lalu menggandakan CLmax, sedangkan besaran lain tetap. Berapa kecepatan stall barunya? (√2 ≈ 1,41)",
+        "options": [
+          "Sekitar 282 km/jam",
+          "Sekitar 142 km/jam",
+          "Sekitar 100 km/jam",
+          "Sekitar 50 km/jam"
+        ],
+        "answer_index": 1,
+        "explanation": "CLmax ada di penyebut dan di dalam akar, jadi penggandaannya membagi kecepatan dengan √2: 200 ÷ 1,41 ≈ 142 km/jam. Jawaban 100 km/jam muncul kalau tanda akarnya terlewat. Hasil 282 km/jam berlawanan arah, karena gaya angkat yang lebih besar memungkinkan terbang lebih lambat.",
+        "evidence_quote": "perancang harus memperbesar penyebut",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah pesawat perintis berkecepatan rendah memakai slots, yaitu celah tetap di tepi depan, alih-alih slats yang bisa dijulurkan. Apa alasan yang paling masuk akal?",
+        "options": [
+          "Celahnya bisa ditutup saat jelajah, sehingga hambatannya lebih rendah",
+          "Tidak ada bagian yang bergerak, sehingga lebih andal dan sederhana",
+          "Fungsi fisiknya berbeda, sehingga pesawat bisa mendarat tanpa flap",
+          "Celahnya menambah luas sayap, sehingga gaya angkatnya lebih besar"
+        ],
+        "answer_index": 1,
+        "explanation": "Slots dan slats bekerja dengan prinsip fisik yang sama, bedanya slots terpasang permanen. Tanpa aktuator, ada lebih sedikit hal yang bisa rusak dan bebannya berkurang. Kemampuan membuka dan menutup sesuai fase terbang adalah milik slats.",
+        "evidence_quote": "demi keandalan mekanis tanpa beban aktuator tambahan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Plain flap dan split flap sama-sama ditekuk ke bawah dan menambah gaya angkat. Mengapa split flap menimbulkan hambatan yang jauh lebih besar?",
+        "options": [
+          "Hanya pelat bawahnya yang menekuk, sehingga di belakangnya timbul olakan",
+          "Seluruh ujung sayapnya menekuk, sehingga kelengkungan sayap malah hilang",
+          "Pelatnya terangkat dari sisi atas, sehingga gaya angkat sayap ikut lenyap",
+          "Celah di pelatnya terlalu lebar, sehingga udara bawah tertahan di depannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Permukaan atas split flap tetap di tempat, jadi terbuka ruang di belakang pelat yang terisi aliran bergolak. Olakan inilah yang menahan pesawat. Pelat yang terangkat di sisi atas adalah spoiler, dan celah adalah ciri slotted flap.",
+        "evidence_quote": "menimbulkan olakan turbulen masif di belakang pelat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Fowler flap dan plain flap sama-sama menambah kelengkungan sayap. Keunggulan apa yang diperoleh Fowler flap dari gerakannya yang khas?",
+        "options": [
+          "Kendali guling membaik karena bilahnya bergerak tidak simetris",
+          "Sudut serang kritis melonjak karena bilahnya menjulur ke depan",
+          "Hambatan menghilang karena bilahnya berputar di engsel tetap",
+          "Luas sayap ikut bertambah karena bilahnya bergeser mundur dulu"
+        ],
+        "answer_index": 3,
+        "explanation": "Gaya angkat naik lewat koefisien dan luas sayap, dan Fowler flap menggarap keduanya sekaligus. Engsel tetap adalah ciri plain flap, yang hanya mengubah kelengkungan. Bilah yang menjulur ke depan adalah slat, letaknya di tepi depan sayap.",
+        "evidence_quote": "bilah flap bergerak mundur di sepanjang rel pemandu sebelum berputar turun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Begitu roda utama menyentuh landasan, panel spoiler di atas sayap langsung terbuka penuh. Mengapa gaya angkat perlu segera dihilangkan pada saat itu?",
+        "options": [
+          "Supaya sudut serang naik dan hidung lebih mudah diangkat",
+          "Supaya aliran udara melekat lagi dan sayap tidak stall",
+          "Supaya bobot menekan roda dan pengereman lebih efektif",
+          "Supaya sayap kembali ramping dan pesawat siap menanjak"
+        ],
+        "answer_index": 2,
+        "explanation": "Selama sayap masih mengangkat, sebagian bobot belum ditopang roda, sehingga gesekan ban dengan landasan lemah. Membuang gaya angkat memindahkan seluruh bobot ke roda. Spoiler bekerja dengan merusak aliran di atas sayap, jadi tujuannya berlawanan dengan mencegah stall.",
+        "evidence_quote": "memaksimalkan gaya gesek dan efisiensi pengereman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat terbang, hanya spoiler di sayap kanan yang dibuka sebagian. Gerakan apa yang paling mungkin terjadi?",
+        "options": [
+          "Pesawat berguling ke kanan karena gaya angkat sayap kanan turun",
+          "Pesawat berguling ke kiri karena hambatan sayap kanan menurun",
+          "Pesawat berguling ke kiri karena gaya angkat sayap kanan naik",
+          "Pesawat tetap datar karena spoiler hanya mengubah kecepatan"
+        ],
+        "answer_index": 0,
+        "explanation": "Spoiler merusak aliran di atas sayap tempatnya berada, jadi sisi kanan kehilangan sebagian gaya angkat dan turun. Karena itulah spoiler bisa dipakai asimetris untuk membantu aileron. Kalau kedua sisi dibuka bersama, barulah perannya menjadi rem udara.",
+        "evidence_quote": "Beroperasi secara asimetris bersama bidang kendali",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah satu perangkat dioperasikan, kurva CL terhadap sudut serang naik secara keseluruhan, tetapi puncaknya dicapai pada sudut yang sedikit lebih kecil. Perangkat apa itu?",
+        "options": [
+          "Flap dan slat",
+          "Slat saja",
+          "Flap saja",
+          "Spoiler saja"
+        ],
+        "answer_index": 2,
+        "explanation": "Flap menambah kelengkungan, sehingga pada sudut serang nol pun gaya angkatnya lebih besar dan seluruh kurva terangkat. Akibat sampingannya, sudut serang kritis sedikit turun. Kalau slat ikut dibuka, batas sudutnya justru memanjang ke kanan, dan spoiler menurunkan CL.",
+        "evidence_quote": "mengalami sedikit penurunan karena peningkatan gradien tekanan merugikan di tepi belakang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sayap bersih sebuah pesawat mengalami stall di sekitar 15°. Perancang ingin sayap itu tetap bekerja sampai sekitar 24°. Perangkat mana yang paling tepat ditambahkan?",
+        "options": [
+          "Spoiler, karena mengubah aliran di permukaan atas sayap",
+          "Plain flap, karena menambah kelengkungan di tepi belakang sayap",
+          "Split flap, karena menekuk pelat bawah saat sudut serang tinggi",
+          "Slat, karena menunda lepasnya aliran pada sudut serang tinggi"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang dibutuhkan adalah batas sudut serang yang lebih besar, dan itulah sumbangan utama perangkat tepi depan. Flap memang menambah gaya angkat, tetapi cenderung sedikit menurunkan sudut kritis. Spoiler mengubah aliran atas dengan cara memaksanya terlepas.",
+        "evidence_quote": "memperpanjang kelurusan kurva $C_L$ ke arah kanan hingga sudut serang yang jauh lebih besar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Flap penuh saat mendarat menghasilkan hambatan besar. Mengapa hambatan ini justru diterima pada fase pendekatan, padahal dihindari saat lepas landas?",
+        "options": [
+          "Hambatan itu ikut mengerem dan membantu mengatur sudut luncur",
+          "Hambatan itu memberi mesin cadangan dorong untuk menanjak lagi",
+          "Hambatan itu menaikkan kecepatan stall ke batas yang lebih aman",
+          "Hambatan itu menghapus gaya angkat sebelum roda menyentuh tanah"
+        ],
+        "answer_index": 0,
+        "explanation": "Pendekatan membutuhkan kecepatan rendah dan penurunan yang stabil, jadi rem dari udara terasa menguntungkan. Saat lepas landas pesawat perlu menanjak, sehingga hambatan yang sama menjadi beban. Flap penuh menurunkan kecepatan stall, dan gaya angkat baru dibuang spoiler setelah roda menyentuh landasan.",
+        "evidence_quote": "sebagai rem aerodinamika alami untuk mengontrol kemiringan sudut luncur",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_desain-wingtip-dan-reduksi-vorteks.html": [
+      {
+        "question": "Mengapa pusaran udara yang kuat terbentuk di ujung sayap, padahal di bagian tengah bentang aliran relatif teratur?",
+        "options": [
+          "Di ujung, udara bertekanan tinggi bisa memutar ke sisi atas",
+          "Di ujung, sayap lebih tipis sehingga aliran cepat terlepas",
+          "Di ujung, udara berhenti mengalir ke arah tepi belakang",
+          "Di ujung, udara bertekanan tinggi bisa tumpah ke sisi bawah"
+        ],
+        "answer_index": 0,
+        "explanation": "Sisi bawah sayap bertekanan lebih tinggi daripada sisi atas. Di tengah bentang, sayap sendiri menjadi pemisah, sedangkan di ujung tidak ada penghalang sehingga udara bocor ke atas sambil berputar. Arah bocornya dari bawah ke atas, karena udara bergerak menuju tekanan yang lebih rendah.",
+        "evidence_quote": "tidak ada pembatas fisik yang mengisolasi gradien tekanan ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana pusaran di ujung sayap akhirnya menghasilkan gaya yang menahan laju pesawat?",
+        "options": [
+          "Aliran turun yang dibangkitkannya memperbesar sudut serang efektif",
+          "Aliran turun yang dibangkitkannya memperluas permukaan yang bergesekan",
+          "Aliran turun yang dibangkitkannya memiringkan gaya angkat ke belakang",
+          "Aliran turun yang dibangkitkannya memiringkan gaya angkat ke depan"
+        ],
+        "answer_index": 2,
+        "explanation": "Aliran turun (downwash) mengubah arah udara yang dirasakan sayap, sehingga sudut serang efektif mengecil dan gaya angkat condong ke belakang. Bagian gaya yang mengarah ke belakang itulah hambatan induksi. Gesekan pada permukaan sayap masuk ke jenis hambatan lain, yaitu parasit.",
+        "evidence_quote": "sehingga memiringkan vektor gaya angkat total ke arah belakang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pesawat berat sudah jauh meninggalkan jalurnya. Mengapa jalur itu masih berbahaya bagi pesawat kecil yang lewat sesudahnya?",
+        "options": [
+          "Pusaran di jejaknya lemah, lalu menguat setelah beberapa menit",
+          "Pusaran di jejaknya kuat dan dapat bertahan beberapa menit",
+          "Pusaran di jejaknya menambah gaya angkat sehingga pesawat melonjak",
+          "Pusaran di jejaknya segera hilang, tetapi panas mesinnya tertinggal"
+        ],
+        "answer_index": 1,
+        "explanation": "Pesawat berbobot besar meninggalkan pusaran dengan sirkulasi yang sangat tinggi, dan pusaran itu tidak langsung hilang bersama kepergian pesawatnya. Bahayanya berupa turbulensi jejak. Seiring waktu pusaran mereda, jadi dugaan bahwa ia menguat belakangan keliru.",
+        "evidence_quote": "dapat bertahan selama beberapa menit di atmosfer",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Winglet kadang diibaratkan layar kapal. Bagian mana dari kerja winglet yang digambarkan perumpamaan itu?",
+        "options": [
+          "Menahan udara dari arah depan untuk memperlambat laju pesawat",
+          "Mengambil manfaat dari udara yang berputar untuk dorongan ke depan",
+          "Membelokkan udara ke arah bawah untuk menambah aliran downwash",
+          "Menangkap udara dari sisi bawah untuk memperkuat pusaran ujung"
+        ],
+        "answer_index": 1,
+        "explanation": "Layar mengubah angin samping menjadi gerak maju, dan winglet melakukan hal serupa pada aliran menyamping di ujung sayap. Gaya angkat kecil yang dihasilkannya punya komponen ke depan. Jadi winglet bekerja lebih dari sekadar dinding penghalang kebocoran.",
+        "evidence_quote": "vektor gaya angkat ini memiliki komponen horizontal yang mengarah ke depan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada blended winglet, sayap menyatu dengan sirip lewat lengkungan mulus. Kerugian apa yang terutama ditekan oleh bentuk sambungan itu dibandingkan sudut yang tajam?",
+        "options": [
+          "Momen lentur di pangkal akibat beban di ujung sayap",
+          "Bobot kosong pesawat akibat tambahan struktur sirip",
+          "Hambatan gesek akibat bertambahnya luas permukaan",
+          "Hambatan interferensi di pertemuan sayap dan sirip"
+        ],
+        "answer_index": 3,
+        "explanation": "Pertemuan dua permukaan menimbulkan hambatan tersendiri yang disebut interferensi, dan lengkungan yang kontinu menekannya. Luas permukaan, bobot, dan momen lentur tetap bertambah begitu winglet dipasang. Karena itu, ketiganya tetap harus masuk hitungan untung rugi.",
+        "evidence_quote": "Bentuk lengkungan kontinu ini meminimalkan hambatan interferensi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Split scimitar winglet punya sirip ke atas dan ke bawah. Apa pengaruh susunan ganda itu terhadap pusaran ujung sayap?",
+        "options": [
+          "Pusaran terpecah menjadi inti kecil yang lebih cepat hilang",
+          "Pusaran berbalik arah dan mengalir dari sisi atas ke bawah",
+          "Pusaran bergeser ke pangkal sayap dan tertahan badan pesawat",
+          "Pusaran menyatu menjadi inti besar yang lebih lama bertahan"
+        ],
+        "answer_index": 0,
+        "explanation": "Dua sirip membagi sirkulasi yang semula terpusat, sehingga tiap bagiannya lebih lemah dan lebih cepat meluruh. Satu inti besar justru keadaan yang ingin dihindari. Sebagai harganya, struktur ujung sayap dan spar perlu diperkuat.",
+        "evidence_quote": "membagi sirkulasi vorteks menjadi beberapa inti yang lebih kecil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Koefisien hambatan induksi dihitung dengan CDi = CL²/(π × AR × e). Kalau CL sebuah sayap naik dua kali lipat, sedangkan AR dan e tetap, apa yang terjadi pada CDi?",
+        "options": [
+          "Menjadi seperempatnya",
+          "Menjadi setengahnya",
+          "Menjadi empat kali lipat",
+          "Menjadi dua kali lipat"
+        ],
+        "answer_index": 2,
+        "explanation": "CL dikuadratkan, jadi 2² = 4 kali. Karena itu hambatan induksi paling terasa saat sayap bekerja dengan koefisien gaya angkat tinggi. Yang mengecilkan CDi adalah kenaikan AR atau e, sebab keduanya berada di penyebut.",
+        "evidence_quote": "C_{D,i} = \\frac{C_L^2}{\\pi \\cdot \\text{AR} \\cdot e}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah winglet dipasang, spar utama di pangkal sayap ternyata perlu diperkuat. Apa penyebabnya?",
+        "options": [
+          "Luas permukaan basah mengecil, sehingga beban terpusat di pangkal sayap",
+          "Resultan gaya angkat bergeser ke dalam, sehingga lenturan pangkal naik",
+          "Hambatan induksi membesar, sehingga sayap lebih kuat tertarik ke belakang",
+          "Resultan gaya angkat bergeser ke luar, sehingga lenturan pangkal naik"
+        ],
+        "answer_index": 3,
+        "explanation": "Makin jauh gaya bekerja dari pangkal, makin panjang lengannya dan makin besar momen lenturnya. Winglet memindahkan titik tangkap gaya ke arah ujung sayap. Pergeseran ke dalam justru akan meringankan pangkal, dan winglet mengurangi hambatan induksi.",
+        "evidence_quote": "meningkatkan momen lentur pada pangkal sayap sehingga memerlukan perkuatan spar utama",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah winglet baru terbukti menurunkan hambatan induksi, tetapi pesawat yang memakainya malah sedikit lebih boros. Penjelasan mana yang paling masuk akal?",
+        "options": [
+          "Tambahan gesekan dan bobotnya melebihi hambatan yang dihemat",
+          "Pusaran ujung yang melemah mengurangi selisih tekanan sayap",
+          "Faktor efisiensi Oswald yang naik menambah hambatan induksi",
+          "Dorongan ke depan dari winglet membuat mesin bekerja lebih berat"
+        ],
+        "answer_index": 0,
+        "explanation": "Winglet membawa penalti berupa permukaan basah dan massa tambahan. Kalau penghematannya tipis, penalti itu bisa menang. Faktor Oswald yang lebih tinggi menurunkan hambatan induksi, jadi kenaikannya tidak bisa menjelaskan pesawat yang lebih boros.",
+        "evidence_quote": "penurunan hambatan induksi jauh melampaui penalti hambatan parasit dan beban massa struktural",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Elang yang meluncur membentangkan bulu di ujung sayapnya ke arah atas. Manfaat apa yang serupa dengan winglet pada pesawat?",
+        "options": [
+          "Aliran turun bertambah, sehingga gaya angkatnya lebih besar",
+          "Hambatan induksi berkurang, sehingga tenaganya lebih hemat",
+          "Permukaan basah berkurang, sehingga gesekan udara lebih kecil",
+          "Pusaran ujung menguat, sehingga tubuhnya terdorong ke atas"
+        ],
+        "answer_index": 1,
+        "explanation": "Bulu yang terbentang di ujung sayap meredam kerugian akibat pusaran, mirip tujuan winglet. Aliran turun dan pusaran yang lebih kuat justru memperbesar hambatan induksi. Bagi burung, keuntungannya terasa sebagai energi yang dihemat saat memanfaatkan arus termal.",
+        "evidence_quote": "untuk mengurangi hambatan induksi dan menghemat energi metabolisme",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/12_metode-pengujian-dan-simulasi-cfd.html": [
+      {
+        "question": "Sebuah tim punya 200 variasi bentuk sayap, waktu yang sempit, dan anggaran terbatas. Urutan kerja mana yang paling masuk akal?",
+        "options": [
+          "Menyaring semuanya dengan CFD, lalu menguji yang terbaik di terowongan angin",
+          "Menyaring semuanya dengan CFD, lalu memasang yang terbaik di pesawat berawak",
+          "Memilih satu secara teoretis, lalu mengujinya berulang di terowongan angin",
+          "Menguji semuanya di terowongan angin, lalu menghitung yang terbaik dengan CFD"
+        ],
+        "answer_index": 0,
+        "explanation": "Mencoba variasi baru di CFD murah dan cepat, sedangkan setiap model fisik harus dibuat dengan mesin presisi. Karena itu CFD dipakai untuk memilih dan terowongan angin untuk membuktikan. Melompat dari simulasi ke pesawat berawak menghilangkan pembuktian fisik yang justru menjaga keselamatan.",
+        "evidence_quote": "Hanya beberapa geometri paling menjanjikan yang kemudian diproduksi menjadi model skala",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa industri lebih sering memakai RANS daripada DNS untuk mensimulasikan aliran di sekitar pesawat?",
+        "options": [
+          "RANS memakai kisi yang jauh lebih padat, jadi cocok untuk Reynolds tinggi",
+          "RANS menghitung nilai rata-rata dan memodelkan turbulensinya, jadi lebih ringan",
+          "RANS menghitung semua pusaran secara langsung, jadi hasilnya paling rinci",
+          "RANS mengabaikan turbulensi seluruhnya, jadi persamaannya jauh lebih mudah"
+        ],
+        "answer_index": 1,
+        "explanation": "RANS memisahkan aliran menjadi rata-rata dan fluktuasi, lalu pengaruh fluktuasinya diwakili model turbulensi. Turbulensi tetap diperhitungkan, hanya tidak dihitung satu per satu. Menghitung semua pusaran dengan kisi sangat padat adalah cara DNS, yang mahal dan umumnya terbatas pada penelitian.",
+        "evidence_quote": "Pendekatan ini merupakan standar industri karena efisiensi komputasinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa memakai model k-ω SST tanpa fungsi dinding, tetapi sel kisi pertamanya terlalu jauh dari permukaan sayap, dengan y⁺ = 40. Apa akibat yang paling perlu dikhawatirkan?",
+        "options": [
+          "Kecepatan suara di sekitar sayap dihitung lebih rendah dari aslinya",
+          "Perhitungan menjadi jauh lebih berat karena sel kisinya terlalu rapat",
+          "Perubahan kecepatan yang tajam di dekat dinding tidak terekam baik",
+          "Batas luar domain ikut mengganggu aliran yang melewati airfoil"
+        ],
+        "answer_index": 2,
+        "explanation": "Kecepatan udara berubah sangat cepat dalam lapisan tipis di dekat dinding. Model tanpa fungsi dinding perlu sel pertama yang sangat dekat, biasanya dengan y⁺ paling besar 1, agar perubahan itu tertangkap. Sel yang jauh berarti kisinya terlalu renggang, jadi beban hitungnya tidak membesar.",
+        "evidence_quote": "sangat kritis untuk menangkap gradien kecepatan pada sub-lapisan viskos",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam simulasi airfoil, tepi luar daerah hitung ditempatkan sejauh puluhan panjang kord dari airfoil. Apa tujuannya?",
+        "options": [
+          "Agar lapisan batas di permukaan airfoil terekam lebih halus",
+          "Agar jumlah sel kisi lebih sedikit dan hitungan lebih cepat",
+          "Agar bilangan Mach dan bilangan Reynolds bernilai sama",
+          "Agar batas buatan itu tidak ikut memengaruhi aliran di airfoil"
+        ],
+        "answer_index": 3,
+        "explanation": "Batas domain adalah ciptaan simulasi yang tidak ada di udara bebas, jadi perlu dijauhkan supaya pengaruhnya kecil. Kehalusan lapisan batas ditentukan kisi di dekat dinding. Daerah hitung yang lebih luas tidak mengurangi pekerjaan komputer.",
+        "evidence_quote": "untuk meminimalkan gangguan batas domain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Residual sebuah simulasi sudah turun di bawah ambang, tetapi nilai Cl masih naik turun di setiap iterasi. Kesimpulan mana yang tepat?",
+        "options": [
+          "Belum konvergen, karena koefisiennya belum mencapai nilai stabil",
+          "Sudah konvergen, karena residual cukup dijadikan satu-satunya syarat",
+          "Belum konvergen, karena residualnya harus menyentuh angka nol",
+          "Sudah konvergen, karena Cl baru dihitung pada tahap visualisasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Ada dua hal yang diperiksa sekaligus: residual yang kecil dan koefisien aerodinamika yang sudah tenang. Residual memang hanya perlu turun di bawah ambang, tidak harus nol. Berhenti saat Cl masih bergerak berarti memakai angka yang belum selesai dihitung.",
+        "evidence_quote": "mencapai nilai konstan stabil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di terowongan angin, model pesawat diam dan udaranya yang bergerak. Mengapa gaya yang terukur tetap mewakili pesawat yang terbang di udara tenang?",
+        "options": [
+          "Gaya pada model diam lebih kecil, lalu dikalikan faktor skala",
+          "Gaya ditentukan oleh bentuk benda, terlepas dari kecepatan udara",
+          "Gaya pada model diam berasal dari pantulan dinding terowongan",
+          "Gaya ditentukan oleh gerak relatif antara benda dan udara"
+        ],
+        "answer_index": 3,
+        "explanation": "Bagi sayap, udara yang datang dengan kecepatan tertentu terasa sama, entah udaranya yang bergerak atau sayapnya. Inilah prinsip relativitas Galileo yang menjadi dasar terowongan angin. Soal skala adalah urusan lain, yang ditangani lewat bilangan Reynolds dan Mach.",
+        "evidence_quote": "identik dengan gaya yang dialami benda diam yang dialiri fluida",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bilangan Reynolds adalah Re = ρvc/μ. Model berskala 1:10 diuji di udara dan kecepatan yang sama dengan pesawat aslinya. Bagaimana Re model itu, dan apa yang perlu dilakukan agar setara?",
+        "options": [
+          "Sepuluh kalinya, jadi kecepatan atau kerapatan udara perlu diturunkan",
+          "Sepersepuluhnya, jadi kecepatan atau kerapatan udara perlu dinaikkan",
+          "Sepersepuluhnya, jadi kekentalan atau suhu udara perlu dinaikkan",
+          "Sama besar, jadi hasil ukurnya bisa langsung dipakai untuk pesawat asli"
+        ],
+        "answer_index": 1,
+        "explanation": "Panjang kord model hanya sepersepuluh, dan karena besaran lain tetap, Re ikut menjadi sepersepuluh. Untuk mengejarnya, pembilang harus dibesarkan lewat kecepatan atau kerapatan, misalnya di terowongan bertekanan tinggi. Menaikkan kekentalan malah memperkecil Re karena letaknya di penyebut.",
+        "evidence_quote": "menuntut peningkatan kecepatan fluida atau peningkatan densitas fluida",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah tim ingin memetakan arah dan besar kecepatan udara di sekitar model secara utuh, tanpa memasang alat ukur yang mengganggu aliran. Teknik mana yang paling sesuai?",
+        "options": [
+          "Timbangan aerodinamika strain gauge",
+          "Lubang tekanan (pressure taps)",
+          "Benang halus (tufts)",
+          "Partikel pelacak dan laser (PIV)"
+        ],
+        "answer_index": 3,
+        "explanation": "PIV memakai laser dan partikel pelacak, sehingga menghasilkan peta vektor kecepatan secara optik. Benang halus memang menunjukkan arah aliran, tetapi hanya di tempat benang itu terpasang dan tanpa angka kecepatan. Lubang tekanan memetakan tekanan, sedangkan timbangan mengukur gaya dan momen.",
+        "evidence_quote": "Teknik pengukuran optik non-intrusif berbasis laser dan partikel pelacak",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Gaya angkat dihitung dari data tekanan dengan aturan trapesium. Pada satu pias selebar 0,2 kord, selisih Cp bawah dan atas adalah 1,0 di satu ujung dan 0,6 di ujung lain. Berapa sumbangan pias itu terhadap Cl?",
+        "options": [
+          "0,80",
+          "0,08",
+          "0,16",
+          "0,32"
+        ],
+        "answer_index": 2,
+        "explanation": "Selisih di kedua ujung dirata-rata dulu: (1,0 + 0,6) ÷ 2 = 0,8. Hasilnya dikali lebar pias: 0,8 × 0,2 = 0,16. Angka 0,32 muncul kalau kedua selisih dijumlahkan tanpa dirata-rata, dan 0,80 muncul kalau lebar piasnya terlupa.",
+        "evidence_quote": "Rata-rata itu dikalikan lebar piasnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hasil CFD dan terowongan angin untuk airfoil yang sama ternyata berbeda. Sumber galat mana yang khas berasal dari sisi terowongan angin?",
+        "options": [
+          "Model turbulensi yang dipilih kurang sesuai",
+          "Batas luar daerah hitung terlalu dekat dengan model",
+          "Dinding di sekitar model ikut mengganggu aliran",
+          "Kisi di dekat permukaan model terlalu kasar"
+        ],
+        "answer_index": 2,
+        "explanation": "Ruang uji yang terbatas membuat dinding ikut memengaruhi aliran, gangguan yang disebut blockage effect. Model turbulensi, kisi, dan batas daerah hitung adalah titik lemah simulasi. Karena kelemahannya berbeda, kedua metode berguna untuk saling memeriksa.",
+        "evidence_quote": "Menghadapi interferensi dinding terowongan",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}
