@@ -160,7 +160,7 @@ A book went live with every fact right and every gate green, and the owner found
 
 ## 31. Indexing hygiene (detail: `docs/rules/indexing.md`)
 - Never delete `public/404.html`; without it Pages answers every unknown URL with the home page and status 200.
-- A renamed or removed chapter with search impressions gets `<old extensionless path> <new extensionless path> 301` in `public/_redirects`.
+- A renamed or removed chapter gets two lines in `public/_redirects`: `<old path> <new extensionless path> 301`, once with the old path extensionless and once with `.html`.
 - Hub links are extensionless and each indexable hub page has one absolute self canonical. Each book's `404.html` carries `noindex`; every `/api/` response carries `X-Robots-Tag: noindex` (never `Disallow` it in `robots.txt`). Chapter 1 canonicals to the book root and stays out of the sitemap; `hreflang` is `id` and `x-default`, never `en`. A page has one robots meta: `max-image-preview:large` when indexable, else `noindex` alone. Sitemap `lastmod` comes from git, so build from a full-history checkout.
 - `checkIndexingOutput` runs inside the build. Read the detail file before changing the sitemap, canonicals, hreflang, `_redirects`, `404.html`, hub pages or sidebar links.
 

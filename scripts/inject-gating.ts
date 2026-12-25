@@ -602,6 +602,9 @@ async function processDirectory(
       });
       // After the SEO pass, so the meta description never reads quiz text; it lands before the card.
       if (quizBlock) updatedContent = injectQuizBlock(updatedContent, quizBlock);
+      // mdBook writes <base href="/"> into 404.html (site-url is unset), so its CSS, scripts and toc.html
+      // pointed at the site root, where they are 404. The base must be absolute: any depth serves this page.
+      if (noindex) updatedContent = updatedContent.replace(/<base href="[^"]*">/, `<base href="/books/${baseSlug}/">`);
 
       await writeFile(fullPath, updatedContent, "utf-8");
     }

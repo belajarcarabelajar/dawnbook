@@ -1,3 +1,115 @@
-# 301s for chapter URLs that moved and had search impressions (GEMINI.md section 31).
+# 301s for chapter URLs that moved (GEMINI.md section 31, docs/rules/indexing.md).
+# Rules match the exact path, and Pages does not strip .html from a file that is gone,
+# so every old URL has two lines: extensionless and .html.
+
+# Moved URLs with search impressions (2026-11-07); their old names were never committed.
 /books/filosofi-stoikisme/content/09_amor-fati-menerima-takdir-tanpa-protes /books/filosofi-stoikisme/content/09_amor-fati-mencintai-takdir 301
+/books/filosofi-stoikisme/content/09_amor-fati-menerima-takdir-tanpa-protes.html /books/filosofi-stoikisme/content/09_amor-fati-mencintai-takdir 301
 /books/matriks-keputusan-decision-matrix/content/06_langkah-3-pembagian-bobot-pada-kriteria /books/matriks-keputusan-decision-matrix/content/06_langkah-3-pemberian-bobot-pada-kriteria 301
+/books/matriks-keputusan-decision-matrix/content/06_langkah-3-pembagian-bobot-pada-kriteria.html /books/matriks-keputusan-decision-matrix/content/06_langkah-3-pemberian-bobot-pada-kriteria 301
+
+# Name in a built page of 2026-06-19 (temp.html in d54fc482).
+/books/quarter-life-crisis/content/02_mengenali-gejala-dan-tanda-tanda-utama-quarter-life /books/quarter-life-crisis/content/02_mengenali-gejala-dan-tanda-tanda-utama-quarter-life-crisis 301
+/books/quarter-life-crisis/content/02_mengenali-gejala-dan-tanda-tanda-utama-quarter-life.html /books/quarter-life-crisis/content/02_mengenali-gejala-dan-tanda-tanda-utama-quarter-life-crisis 301
+
+# filosofi-stoikisme: chapters renamed, or the old introduction removed, on 2026-06-19 (e57efd21).
+/books/filosofi-stoikisme/content/01_Pengenalan_Stoikisme_Seni_Menavigasi_Badai_Kehidupan /books/filosofi-stoikisme/content/01_pengenalan-stoikisme-seni-menavigasi-badai-kehidupan 301
+/books/filosofi-stoikisme/content/01_Pengenalan_Stoikisme_Seni_Menavigasi_Badai_Kehidupan.html /books/filosofi-stoikisme/content/01_pengenalan-stoikisme-seni-menavigasi-badai-kehidupan 301
+/books/filosofi-stoikisme/content/02_Sejarah_dan_Evolusi_Stoikisme_Dari_Teras_Athena_ke_Istana_Romawi /books/filosofi-stoikisme/content/02_sejarah-dan-evolusi-stoikisme-dari-teras-athena-ke-istana-romawi 301
+/books/filosofi-stoikisme/content/02_Sejarah_dan_Evolusi_Stoikisme_Dari_Teras_Athena_ke_Istana_Romawi.html /books/filosofi-stoikisme/content/02_sejarah-dan-evolusi-stoikisme-dari-teras-athena-ke-istana-romawi 301
+/books/filosofi-stoikisme/content/03_Konsep_Utama_Dikotomi_Kendali /books/filosofi-stoikisme/content/03_konsep-utama-dikotomi-kendali 301
+/books/filosofi-stoikisme/content/03_Konsep_Utama_Dikotomi_Kendali.html /books/filosofi-stoikisme/content/03_konsep-utama-dikotomi-kendali 301
+/books/filosofi-stoikisme/content/04_Tiga_Pilar_Stoikisme_Logika_Fisika_dan_Etika /books/filosofi-stoikisme/content/04_tiga-pilar-stoikisme-logika-fisika-dan-etika 301
+/books/filosofi-stoikisme/content/04_Tiga_Pilar_Stoikisme_Logika_Fisika_dan_Etika.html /books/filosofi-stoikisme/content/04_tiga-pilar-stoikisme-logika-fisika-dan-etika 301
+/books/filosofi-stoikisme/content/05_Empat_Kebajikan_Utama_Cardinal_Virtues_Kompas_Moral_Kaum_Stoik /books/filosofi-stoikisme/content/05_empat-kebajikan-utama-cardinal-virtues-kompas-moral-kaum-stoik 301
+/books/filosofi-stoikisme/content/05_Empat_Kebajikan_Utama_Cardinal_Virtues_Kompas_Moral_Kaum_Stoik.html /books/filosofi-stoikisme/content/05_empat-kebajikan-utama-cardinal-virtues-kompas-moral-kaum-stoik 301
+/books/filosofi-stoikisme/content/06_Hidup_Selaras_dengan_Alam_Living_in_Accordance_with_Nature /books/filosofi-stoikisme/content/06_hidup-selaras-dengan-alam-living-in-accordance-with-nature 301
+/books/filosofi-stoikisme/content/06_Hidup_Selaras_dengan_Alam_Living_in_Accordance_with_Nature.html /books/filosofi-stoikisme/content/06_hidup-selaras-dengan-alam-living-in-accordance-with-nature 301
+/books/filosofi-stoikisme/content/07_Memahami_Pathe_Ketika_Emosi_Menjadi_Penyakit_Jiwa /books/filosofi-stoikisme/content/07_memahami-pathe-ketika-emosi-menjadi-penyakit-jiwa 301
+/books/filosofi-stoikisme/content/07_Memahami_Pathe_Ketika_Emosi_Menjadi_Penyakit_Jiwa.html /books/filosofi-stoikisme/content/07_memahami-pathe-ketika-emosi-menjadi-penyakit-jiwa 301
+/books/filosofi-stoikisme/content/08_Latihan_Praktis_Premeditatio_Malorum /books/filosofi-stoikisme/content/08_latihan-praktis-premeditatio-malorum 301
+/books/filosofi-stoikisme/content/08_Latihan_Praktis_Premeditatio_Malorum.html /books/filosofi-stoikisme/content/08_latihan-praktis-premeditatio-malorum 301
+/books/filosofi-stoikisme/content/09_Amor_Fati_Mencintai_Takdir /books/filosofi-stoikisme/content/09_amor-fati-mencintai-takdir 301
+/books/filosofi-stoikisme/content/09_Amor_Fati_Mencintai_Takdir.html /books/filosofi-stoikisme/content/09_amor-fati-mencintai-takdir 301
+/books/filosofi-stoikisme/content/10_Memento_Mori_Kesadaran_akan_Kefanaan /books/filosofi-stoikisme/content/10_memento-mori-kesadaran-akan-kefanaan 301
+/books/filosofi-stoikisme/content/10_Memento_Mori_Kesadaran_akan_Kefanaan.html /books/filosofi-stoikisme/content/10_memento-mori-kesadaran-akan-kefanaan 301
+/books/filosofi-stoikisme/content/11_Tiga_Tokoh_Besar_Stoikisme_Romawi_Dari_Budak_hingga_Kaisar /books/filosofi-stoikisme/content/11_tiga-tokoh-besar-stoikisme-romawi-dari-budak-hingga-kaisar 301
+/books/filosofi-stoikisme/content/11_Tiga_Tokoh_Besar_Stoikisme_Romawi_Dari_Budak_hingga_Kaisar.html /books/filosofi-stoikisme/content/11_tiga-tokoh-besar-stoikisme-romawi-dari-budak-hingga-kaisar 301
+/books/filosofi-stoikisme/introduction /books/filosofi-stoikisme/ 301
+/books/filosofi-stoikisme/introduction.html /books/filosofi-stoikisme/ 301
+
+# literasi-keuangan: chapters renamed, or the old introduction removed, on 2026-06-19 (e57efd21).
+/books/literasi-keuangan/introduction /books/literasi-keuangan/ 301
+/books/literasi-keuangan/introduction.html /books/literasi-keuangan/ 301
+
+# metakognisi: chapters renamed, or the old introduction removed, in June 2026 (30d5b86c, e57efd21).
+/books/metakognisi/content/00_intro /books/metakognisi/content/01_pengantar-metakognisi-mengenal-konsep-belajar-cara-belajar 301
+/books/metakognisi/content/00_intro.html /books/metakognisi/content/01_pengantar-metakognisi-mengenal-konsep-belajar-cara-belajar 301
+/books/metakognisi/content/01_part1 /books/metakognisi/content/02_komponen-komponen-metakognisi-pengetahuan-deklaratif-prosedural-dan-ko 301
+/books/metakognisi/content/01_part1.html /books/metakognisi/content/02_komponen-komponen-metakognisi-pengetahuan-deklaratif-prosedural-dan-ko 301
+/books/metakognisi/content/02_part2 /books/metakognisi/content/03_proses-metakognitif-inti-siklus-perencanaan-pemantauan-dan-evaluasi 301
+/books/metakognisi/content/02_part2.html /books/metakognisi/content/03_proses-metakognitif-inti-siklus-perencanaan-pemantauan-dan-evaluasi 301
+/books/metakognisi/content/03_part3 /books/metakognisi/content/04_strategi-metakognitif-praktis-mengasah-keterampilan-belajar 301
+/books/metakognisi/content/03_part3.html /books/metakognisi/content/04_strategi-metakognitif-praktis-mengasah-keterampilan-belajar 301
+/books/metakognisi/content/04_part4 /books/metakognisi/content/05_dampak-metakognisi-meningkatkan-pemahaman-dan-prestasi-akademik 301
+/books/metakognisi/content/04_part4.html /books/metakognisi/content/05_dampak-metakognisi-meningkatkan-pemahaman-dan-prestasi-akademik 301
+/books/metakognisi/content/05_part5 /books/metakognisi/content/06_mengembangkan-kesadaran-metakognitif-latihan-untuk-pikiran 301
+/books/metakognisi/content/05_part5.html /books/metakognisi/content/06_mengembangkan-kesadaran-metakognitif-latihan-untuk-pikiran 301
+/books/metakognisi/content/06_part6 /books/metakognisi/content/07_metakognisi-dalam-pemecahan-masalah-kunci-berpikir-sistematis 301
+/books/metakognisi/content/06_part6.html /books/metakognisi/content/07_metakognisi-dalam-pemecahan-masalah-kunci-berpikir-sistematis 301
+/books/metakognisi/content/07_part7 /books/metakognisi/content/08_aplikasi-metakognisi-lintas-bidang-contoh-dalam-matematika-sains-dan-b 301
+/books/metakognisi/content/07_part7.html /books/metakognisi/content/08_aplikasi-metakognisi-lintas-bidang-contoh-dalam-matematika-sains-dan-b 301
+/books/metakognisi/content/08_part8 /books/metakognisi/content/09_mengatasi-hambatan-dalam-latihan-metakognisi 301
+/books/metakognisi/content/08_part8.html /books/metakognisi/content/09_mengatasi-hambatan-dalam-latihan-metakognisi 301
+/books/metakognisi/content/09_part9 /books/metakognisi/content/10_metakognisi-dan-pembelajaran-regulasi-diri-menuju-pembelajar-mandiri 301
+/books/metakognisi/content/09_part9.html /books/metakognisi/content/10_metakognisi-dan-pembelajaran-regulasi-diri-menuju-pembelajar-mandiri 301
+/books/metakognisi/content/10_part10 /books/metakognisi/content/11_studi-kasus-dan-aplikasi-nyata-metakognisi-dalam-aksi 301
+/books/metakognisi/content/10_part10.html /books/metakognisi/content/11_studi-kasus-dan-aplikasi-nyata-metakognisi-dalam-aksi 301
+/books/metakognisi/content/intro /books/metakognisi/content/01_pengantar-metakognisi-mengenal-konsep-belajar-cara-belajar 301
+/books/metakognisi/content/intro.html /books/metakognisi/content/01_pengantar-metakognisi-mengenal-konsep-belajar-cara-belajar 301
+/books/metakognisi/content/part1 /books/metakognisi/content/02_komponen-komponen-metakognisi-pengetahuan-deklaratif-prosedural-dan-ko 301
+/books/metakognisi/content/part1.html /books/metakognisi/content/02_komponen-komponen-metakognisi-pengetahuan-deklaratif-prosedural-dan-ko 301
+/books/metakognisi/content/part10 /books/metakognisi/content/11_studi-kasus-dan-aplikasi-nyata-metakognisi-dalam-aksi 301
+/books/metakognisi/content/part10.html /books/metakognisi/content/11_studi-kasus-dan-aplikasi-nyata-metakognisi-dalam-aksi 301
+/books/metakognisi/content/part2 /books/metakognisi/content/03_proses-metakognitif-inti-siklus-perencanaan-pemantauan-dan-evaluasi 301
+/books/metakognisi/content/part2.html /books/metakognisi/content/03_proses-metakognitif-inti-siklus-perencanaan-pemantauan-dan-evaluasi 301
+/books/metakognisi/content/part3 /books/metakognisi/content/04_strategi-metakognitif-praktis-mengasah-keterampilan-belajar 301
+/books/metakognisi/content/part3.html /books/metakognisi/content/04_strategi-metakognitif-praktis-mengasah-keterampilan-belajar 301
+/books/metakognisi/content/part4 /books/metakognisi/content/05_dampak-metakognisi-meningkatkan-pemahaman-dan-prestasi-akademik 301
+/books/metakognisi/content/part4.html /books/metakognisi/content/05_dampak-metakognisi-meningkatkan-pemahaman-dan-prestasi-akademik 301
+/books/metakognisi/content/part5 /books/metakognisi/content/06_mengembangkan-kesadaran-metakognitif-latihan-untuk-pikiran 301
+/books/metakognisi/content/part5.html /books/metakognisi/content/06_mengembangkan-kesadaran-metakognitif-latihan-untuk-pikiran 301
+/books/metakognisi/content/part6 /books/metakognisi/content/07_metakognisi-dalam-pemecahan-masalah-kunci-berpikir-sistematis 301
+/books/metakognisi/content/part6.html /books/metakognisi/content/07_metakognisi-dalam-pemecahan-masalah-kunci-berpikir-sistematis 301
+/books/metakognisi/content/part7 /books/metakognisi/content/08_aplikasi-metakognisi-lintas-bidang-contoh-dalam-matematika-sains-dan-b 301
+/books/metakognisi/content/part7.html /books/metakognisi/content/08_aplikasi-metakognisi-lintas-bidang-contoh-dalam-matematika-sains-dan-b 301
+/books/metakognisi/content/part8 /books/metakognisi/content/09_mengatasi-hambatan-dalam-latihan-metakognisi 301
+/books/metakognisi/content/part8.html /books/metakognisi/content/09_mengatasi-hambatan-dalam-latihan-metakognisi 301
+/books/metakognisi/content/part9 /books/metakognisi/content/10_metakognisi-dan-pembelajaran-regulasi-diri-menuju-pembelajar-mandiri 301
+/books/metakognisi/content/part9.html /books/metakognisi/content/10_metakognisi-dan-pembelajaran-regulasi-diri-menuju-pembelajar-mandiri 301
+
+# piaget: chapters renamed, or the old introduction removed, on 2026-06-19 (e57efd21).
+/books/piaget/Ekuilibrasi%20Dinamika%20Keseimbangan%20Berpikir /books/piaget/content/04_ekuilibrasi-dinamika-keseimbangan-berpikir 301
+/books/piaget/Ekuilibrasi%20Dinamika%20Keseimbangan%20Berpikir.html /books/piaget/content/04_ekuilibrasi-dinamika-keseimbangan-berpikir 301
+/books/piaget/Implikasi%20Teori%20Piaget%20dalam%20Strategi%20Pembelajaran /books/piaget/content/10_implikasi-teori-piaget-dalam-strategi-pembelajaran 301
+/books/piaget/Implikasi%20Teori%20Piaget%20dalam%20Strategi%20Pembelajaran.html /books/piaget/content/10_implikasi-teori-piaget-dalam-strategi-pembelajaran 301
+/books/piaget/Konsep%20Dasar%20Skema%20dan%20Struktur%20Kognitif /books/piaget/content/02_konsep-dasar-skema-dan-struktur-kognitif 301
+/books/piaget/Konsep%20Dasar%20Skema%20dan%20Struktur%20Kognitif.html /books/piaget/content/02_konsep-dasar-skema-dan-struktur-kognitif 301
+/books/piaget/Kritik%20Terhadap%20Teori%20Piaget /books/piaget/content/11_kritik-terhadap-teori-piaget 301
+/books/piaget/Kritik%20Terhadap%20Teori%20Piaget.html /books/piaget/content/11_kritik-terhadap-teori-piaget 301
+/books/piaget/Pengantar%20Jean%20Piaget%20dan%20Genetika%20Epistemologi /books/piaget/content/01_pengantar-jean-piaget-dan-genetika-epistemologi 301
+/books/piaget/Pengantar%20Jean%20Piaget%20dan%20Genetika%20Epistemologi.html /books/piaget/content/01_pengantar-jean-piaget-dan-genetika-epistemologi 301
+/books/piaget/Peran%20Lingkungan%20Fisik%20dalam%20Perkembangan /books/piaget/content/09_peran-lingkungan-fisik-dalam-perkembangan 301
+/books/piaget/Peran%20Lingkungan%20Fisik%20dalam%20Perkembangan.html /books/piaget/content/09_peran-lingkungan-fisik-dalam-perkembangan 301
+/books/piaget/Proses%20Adaptasi%20Asimilasi%20dan%20Akomodasi /books/piaget/content/03_proses-adaptasi-asimilasi-dan-akomodasi 301
+/books/piaget/Proses%20Adaptasi%20Asimilasi%20dan%20Akomodasi.html /books/piaget/content/03_proses-adaptasi-asimilasi-dan-akomodasi 301
+/books/piaget/Ringkasan%20dan%20Sintesis%20Perkembangan%20Anak /books/piaget/content/12_ringkasan-dan-sintesis-perkembangan-anak 301
+/books/piaget/Ringkasan%20dan%20Sintesis%20Perkembangan%20Anak.html /books/piaget/content/12_ringkasan-dan-sintesis-perkembangan-anak 301
+/books/piaget/Tahap%20Operasional%20Formal%20Gerbang%20Menuju%20Pemikiran%20Tanpa%20Batas /books/piaget/content/08_tahap-operasional-formal-gerbang-menuju-pemikiran-tanpa-batas 301
+/books/piaget/Tahap%20Operasional%20Formal%20Gerbang%20Menuju%20Pemikiran%20Tanpa%20Batas.html /books/piaget/content/08_tahap-operasional-formal-gerbang-menuju-pemikiran-tanpa-batas 301
+/books/piaget/Tahap%20Operasional%20Konkret%20Ketika%20Logika%20Mulai%20Berakar /books/piaget/content/07_tahap-operasional-konkret-ketika-logika-mulai-berakar 301
+/books/piaget/Tahap%20Operasional%20Konkret%20Ketika%20Logika%20Mulai%20Berakar.html /books/piaget/content/07_tahap-operasional-konkret-ketika-logika-mulai-berakar 301
+/books/piaget/Tahap%20Praoperasional%20Dunia%20Simbol%20dan%20Imajinasi /books/piaget/content/06_tahap-praoperasional-dunia-simbol-dan-imajinasi 301
+/books/piaget/Tahap%20Praoperasional%20Dunia%20Simbol%20dan%20Imajinasi.html /books/piaget/content/06_tahap-praoperasional-dunia-simbol-dan-imajinasi 301
+/books/piaget/Tahap%20Sensorimotor%20Membangun%20Dunia%20Lewat%20Indra%20dan%20Gerak /books/piaget/content/05_tahap-sensorimotor-membangun-dunia-lewat-indra-dan-gerak 301
+/books/piaget/Tahap%20Sensorimotor%20Membangun%20Dunia%20Lewat%20Indra%20dan%20Gerak.html /books/piaget/content/05_tahap-sensorimotor-membangun-dunia-lewat-indra-dan-gerak 301
