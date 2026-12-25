@@ -39,7 +39,7 @@ The following terms are canonical. **Do not introduce synonyms.**
 
 - Dead code, noted only in the audit report.
 - Direct mutation of the live `dawnbook-db` D1 database outside of approved migration scripts.
-- Execution of `scripts/deploy-website.sh` against production without CI approval.
+- Execution of `scripts/deploy-website.sh` against production without the owner's request (`GEMINI.md` section 19).
 - Modification of application source code, build scripts, deploy scripts, SQL migrations, or book content as a result of following these rules.
 
 ---
@@ -214,7 +214,7 @@ bash scripts/test-gating.sh [BASE_URL]
 bash scripts/test-i18n.sh
 ```
 
-**`test-gating.sh`:** Verifies all chapter HTML pages return 200 OK at the edge for SEO. Verifies that the dynamic FOUC prevention script (`sessionStorage.getItem('free_chapter_viewed')`) is injected into the HTML. Defaults to `http://localhost:8788`.
+**`test-gating.sh`:** checks nothing today: it prints a skip message and exits 0 (R13), so a pass is no evidence that gating works. The expected behaviour is in R6. (corrected 2026-12-26)
 
 **`test-i18n.sh`:** Verifies `en.json` and `id.json` have identical keys. Tests `resolveLocale()` with country/cookie combos.
 
@@ -227,6 +227,8 @@ bash scripts/test-i18n.sh
 ---
 
 ### Phase H — Deploy
+
+**When:** only when the owner asks. The script runs on the owner's laptop, where the credentials are (R4).
 
 **Trigger command:**
 ```bash
@@ -250,7 +252,7 @@ bash scripts/deploy-website.sh
 bash scripts/test-gating.sh https://dawnbook.belajarcarabelajar.com
 ```
 
-**What happens:** Re-runs full gating test suite against live production URL, verifying 200 OK for all HTML and FOUC script injection.
+**What happens:** the script checks nothing today: it prints a skip message and exits 0 (R13), so a pass is no evidence that gating works. To verify the live site, check the behaviour in R6 by hand. (corrected 2026-12-26)
 
 **Success gate:** All tests pass, exit code 0.
 
@@ -366,7 +368,7 @@ OrchestratorAgent
 | Field | Value |
 |---|---|
 | **Phase** | H |
-| **Input** | Confirmed Phase G success gate. Deployment credentials as env vars. |
+| **Input** | Confirmed Phase G success gate. The owner's request to deploy. Deployment credentials as env vars. |
 | **Allowed file scope** | Read: `output/**`, `wrangler.toml`. Execute: `scripts/deploy-website.sh`. |
 | **Allowed commands** | `bash scripts/deploy-website.sh` |
 | **Output artifact** | Deployment URL from wrangler output. |
@@ -439,7 +441,7 @@ bun run scripts/migrate-to-d1.ts
 
 **R4 — Deploy Command and `--commit-dirty=true` Control**
 
-*Statement:* Deploy exclusively via `bash scripts/deploy-website.sh`. The `--commit-dirty=true` flag must not be used in CI/CD pipelines — permissible only for emergency local hotfixes with explicit documentation. Recommended: remove `--commit-dirty=true` and route all deploys through `.github/workflows/deploy.yml`.
+*Statement:* Deploy exclusively via `bash scripts/deploy-website.sh`, from the owner's laptop and only when the owner asks. GitHub Actions are off by owner decision (`GEMINI.md` section 19), so a merge to `main` deploys nothing. The script builds from the working tree and passes `--commit-dirty=true`, so uncommitted changes would ship without a warning: deploy from a clean checkout of `main`. (changed 2026-12-26, owner decision)
 
 *Exact command (current):*
 ```bash
@@ -459,15 +461,15 @@ bash scripts/deploy-website.sh
 bash scripts/test-gating.sh https://dawnbook.belajarcarabelajar.com
 ```
 
-*Acceptance check:* Exits 0. Output contains `All tests passed!`. Specific checks: book root -> 200, all chapter HTML -> 200 (for SEO), and HTML contains the `free_chapter_viewed` sessionStorage script.
+*Acceptance check:* Exits 0. The script is a stub today (R13), so its exit code proves nothing about gating. What a real check looks for without a session: book root and chapter 1 -> 200, later chapters -> 302 to `/sign-in`, and chapter HTML contains the `free_chapter_viewed` sessionStorage script. (corrected 2026-12-26)
 
 ---
 
 **R6 — Dynamic SEO-First Gating**
 
-*Statement:* The gating system (`functions/lib/gating.ts` and `books/shared-script.js`) treats all chapter HTML files as public at the edge to ensure full SEO indexing. Gating is enforced dynamically on the client-side using `sessionStorage`: a user's first visited chapter is their free preview, and subsequent chapters require authentication. The book index (`index.html`), `toc.html`, `404.html`, and `print.html` are always public and do not consume the free preview.
+*Statement:* The edge decides access (`isPublicPath` in `functions/lib/gating.ts`, applied by `functions/_middleware.ts`). In every book the root (`index.html`), `toc.html` and chapter 1 (file name starting with `01`) are public. Later chapters need a signed-in session; a visitor without one is redirected to `/sign-in`. Verified search-engine bots pass through so that gated chapters can be indexed, while AI crawlers get no pass-through (`GEMINI.md` section 11). `books/shared-script.js` repeats the check in the browser and keeps `free_chapter_viewed` in `sessionStorage`. Premium books follow `GEMINI.md` section 30. (changed 2026-12-26 to match the code)
 
-*Acceptance check:* `isPublicPath` in `functions/lib/gating.ts` returns `true` for all book paths. Client-side JS (`shared-script.js`) reads/writes `free_chapter_viewed` in `sessionStorage`.
+*Acceptance check:* `isPublicPath` returns `true` for a book's root and chapter 1 and `false` for its later chapters. Client-side JS (`shared-script.js`) reads `free_chapter_viewed` from `sessionStorage`.
 
 ---
 
@@ -726,15 +728,15 @@ Each rule states an **enforced constraint** and a **required end state**.
 
 ---
 
-**S6 — Local Deploy Bypasses CI and Peer Review**
+**S6 — Local Deploy and Peer Review**
 
 *Surface:* `scripts/deploy-website.sh` using `--commit-dirty=true`.
 
-*Current state:* Deploys from local working directory with uncommitted changes, bypassing PR review and GitHub Actions. GitHub Actions are off by owner decision since 2026-10-21 (`GEMINI.md` section 19), so `deploy.yml` does not run and this script is the working deploy path. (added 2026-12-26)
+*Current state:* production is deployed by this script from the owner's laptop, only when the owner asks. GitHub Actions are off by owner decision since 2026-10-21 (`GEMINI.md` section 19), so `.github/workflows/deploy.yml` does not run. (changed 2026-12-26, owner decision)
 
-*Enforced constraint:* All production deployments must go through `.github/workflows/deploy.yml` on merge to `main`. `--commit-dirty=true` must be removed. Local execution permitted only for staging.
+*Enforced constraint:* Changes reach `main` through a reviewed pull request before they are deployed. The script deploys whatever is in the working tree, so uncommitted or unmerged work must not be deployed. Never enable, dispatch or re-run a workflow unless the owner asks.
 
-*Required end state:* `deploy.yml` is sole production path. Direct pushes to `main` blocked by `CODEOWNERS` + required PR review.
+*Required end state:* `scripts/deploy-website.sh` is the sole production path while GitHub Actions are off. Direct pushes to `main` blocked by `CODEOWNERS` + required PR review.
 
 
 **S7 — Authentication Isolation Rule**
@@ -856,19 +858,19 @@ Run this checklist before declaring a new book deployment "complete". Every item
 [ ] Phase F: 0001_init.sql applied to dawnbook-db (idempotent). (R3)
 [ ] Phase F: 'bun run scripts/migrate-to-d1.ts' exits 0. (R3)
 [ ] Phase F: D1 'books' table has row with slug = '<slug>' and status = 'published'.
-[ ] Phase G: 'bash scripts/test-gating.sh' exits 0 (exits immediately if in sandbox environment). (R5, R13)
+[ ] Phase G: 'bash scripts/test-gating.sh' exits 0 (a stub that checks nothing today). (R5, R13)
 [ ] Phase G: 'bash scripts/test-i18n.sh' exits 0. (R12)
 [ ] Phase H: 'bash scripts/deploy-website.sh' exits 0. (R4)
 [ ] Phase H: Wrangler prints deployment URL.
-[ ] Phase I: 'bash scripts/test-gating.sh <PRODUCTION_URL>' exits 0 (exits immediately if in sandbox environment). (R5, R13)
+[ ] Phase I: 'bash scripts/test-gating.sh <PRODUCTION_URL>' exits 0 (a stub that checks nothing today). (R5, R13)
 [ ] Phase I: /books/<slug>/ returns HTTP 200 on production.
-[ ] Phase I: All chapters return HTTP 200 on production for SEO.
+[ ] Phase I: Without a session, chapter 1 returns HTTP 200 and later chapters redirect to /sign-in on production. (R6)
 [ ] Phase I: HTML contains 'free_chapter_viewed' FOUC script.
 [ ] Security: No CLOUDFLARE_ACCOUNT_ID literal in any committed file. (S3)
 [ ] Security: No pk_live_... Clerk key in shared-script.js. (S4)
 [ ] Security: All matrix requirements map to at least one rule ID (R# or S#).
 [ ] Security: No sensitive data committed in an .env file (.env, .env.* and .dev.vars are in .gitignore). (S3)
-[ ] Process: Deployment triggered via CI/CD or explicitly documented exception. (S6, R4)
+[ ] Process: The owner asked for the deployment, and it ran from merged work on main. (S6, R4)
 ```
 
 ---
@@ -899,7 +901,7 @@ Assumption: The GitHub Actions workflow '.github/workflows/deploy.yml' has secre
 ## 10. Core Metadata and Gating Rules
 - **Subject Labels**: Must be defined in each book's `book.toml` as `subject_label = "..."` under the `[preprocessor.dawnbook]` section (along with `optional = true`). **CRITICAL: This `[preprocessor.dawnbook]` block MUST be placed at the top of the file, directly underneath the `[book]` block and BEFORE `[output.html.print]`.** Otherwise, it will be wiped out by `scripts/sync-template.ts` during the build phase. The value MUST strictly match an entry from `data/subject-labels.json`. This is parsed by `scripts/migrate-to-d1.ts` to hydrate the D1 `books` table, and the Hub pulls it dynamically via `/api/books?content=false` to support category filtering.
 - **View Count**: Tracked progressively via `POST /api/books/[slug]/view` and shown dynamically on the Hub to support 'Popular' sorting.
-- **Dynamic Gating**: `functions/lib/gating.ts` considers `index.html` as the ONLY free chapter by default (mdbook maps the first chapter to index.html automatically). NEVER hardcode chapter filenames in `gating.ts`.
+- **Dynamic Gating**: `functions/lib/gating.ts` keeps the book root (`index.html`, which mdBook builds from the first chapter), `toc.html` and the chapter 1 file (prefix `01`) free; every later chapter needs a session (R6). NEVER hardcode chapter filenames in `gating.ts`.
 - **Path Gating Constraints**: `isPublicPath` must NOT contain `/admin/`. The edge middleware protects `/admin` routes.
 - **Input Trust Boundaries**: All `POST /api/progress` and `POST /api/books` routes MUST implement rigid length, schema, and regex bounds-checking before D1 database binding to prevent DB bloat or SQL injection.
 
