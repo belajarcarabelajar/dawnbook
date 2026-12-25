@@ -1,0 +1,1589 @@
+{
+  "book": "nudge-theory",
+  "chapters": {
+    "content/01_pengantar-nudge-theory.html": [
+      {
+        "question": "Sebuah bank memasang layar sentuh di mesin antrean. Siapa yang sedang bertindak sebagai arsitek pilihan?",
+        "options": [
+          "Pegawai yang menentukan urutan layanan di layar itu",
+          "Petugas loket yang melayani nasabah sesuai nomor terpanggil",
+          "Nasabah yang menimbang dua layanan sebelum menyentuh layar",
+          "Peneliti yang menghitung layanan mana paling sering disentuh"
+        ],
+        "answer_index": 0,
+        "explanation": "Arsitek pilihan adalah siapa saja yang menyusun konteks tempat orang memutuskan. Urutan di layar adalah bagian dari konteks itu. Nasabah memang memilih, sedangkan susunan pilihannya sudah dibuat orang lain.",
+        "evidence_quote": "adalah siapa saja yang bertanggung jawab untuk menyusun konteks tersebut.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di sebuah kantin, keripik dijual dekat kasir dan buah ada di pojok belakang. Buah jarang laku, lalu pengelola menyimpulkan siswa tidak suka buah. Apa celah dalam kesimpulan itu?",
+        "options": [
+          "Keripik dekat kasir jarang terlihat, jadi datanya kurang adil",
+          "Letak buah yang tersembunyi bisa ikut membuatnya jarang dipilih",
+          "Selera siswa baru bisa dinilai setelah keripik berhenti dijual",
+          "Harga buah perlu diturunkan dulu sebelum seleranya bisa dinilai"
+        ],
+        "answer_index": 1,
+        "explanation": "Menu yang sama bisa menghasilkan pilihan berbeda ketika tata letaknya diubah. Buah di awal barisan dan sejajar mata cenderung lebih banyak diambil. Untuk melihat pengaruh letak, keripik tidak perlu dihapus.",
+        "evidence_quote": "Meskipun pilihan menu yang ditawarkan sama persis (siswa bebas memilih apa saja), Skenario A cenderung mendongkrak konsumsi buah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang desainer ingin formulirnya netral, jadi ia membiarkan kotak \"Ikut program\" kosong dan pengguna boleh mencentangnya. Bagaimana menilai rancangan itu?",
+        "options": [
+          "Belum netral, dan baru netral bila kotaknya tercentang dari awal",
+          "Sudah netral, karena pengguna mencentang atas kemauan sendiri",
+          "Kotak kosong pun ikut memengaruhi berapa banyak orang yang mendaftar",
+          "Sudah netral, asalkan tulisan ikut dan tidak ikut sama besar"
+        ],
+        "answer_index": 2,
+        "explanation": "Formulir harus memilih antara meminta orang mencentang untuk ikut atau mencentang untuk menolak. Kedua rancangan itu memengaruhi jumlah peserta. Kotak yang tercentang sejak awal hanya memindahkan arah pengaruhnya.",
+        "evidence_quote": "Tidak ada opsi ketiga yang benar-benar \"netral\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Halaman donasi menampilkan lima nominal dengan ukuran dan warna yang sama, berurut dari kecil ke besar. Saat halaman dibuka, Rp25.000 sudah tertandai. Unsur digital nudging mana yang paling jelas dipakai?",
+        "options": [
+          "Pilihan default",
+          "Tanda urgensi",
+          "Urutan klik",
+          "Bobot visual"
+        ],
+        "answer_index": 0,
+        "explanation": "Satu nominal sudah terpilih sebelum pengguna bertindak, sama seperti kotak buletin yang tercentang sejak awal. Bobot visual akan terlihat dari satu nominal yang dibuat lebih menonjol, padahal di sini semuanya tampil setara.",
+        "evidence_quote": "kotak persetujuan buletin sudah tercentang sejak awal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat kamu hendak menghapus akun, muncul \"Pertahankan akun (Direkomendasikan)\" sebagai tombol besar berwarna dan \"Tetap hapus\" sebagai teks kecil abu-abu. Hasil apa yang paling mungkin dikejar perancangnya?",
+        "options": [
+          "Lebih banyak pengguna yang menimbang keduanya secara setara",
+          "Lebih sedikit pilihan yang harus dibaca pengguna",
+          "Lebih banyak pelanggan yang batal pergi",
+          "Lebih banyak pengguna yang paham akibat penghapusan"
+        ],
+        "answer_index": 2,
+        "explanation": "Kedua pilihan masih bisa ditekan, hanya bobot visualnya condong ke pilihan yang diinginkan bisnis. Dialog seperti ini berfokus pada retensi. Label \"Direkomendasikan\" tidak menjelaskan akibat apa pun, dan jumlah pilihannya tetap dua.",
+        "evidence_quote": "Kedua pilihan masih tersedia, tetapi bobotnya tidak seimbang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kantor ingin lebih banyak karyawan naik tangga. Langkah mana yang memakai prinsip yang sama dengan tangga piano di stasiun Swedia?",
+        "options": [
+          "Mewajibkan karyawan lantai dua memakai tangga, sementara tamu bebas",
+          "Membatasi lift untuk lantai lima ke atas, sementara tangga diperlebar",
+          "Mematikan lift pada jam masuk kerja, sementara tangga tetap dibuka",
+          "Menghias tangga dengan permainan warna, sementara lift tetap menyala"
+        ],
+        "answer_index": 3,
+        "explanation": "Tangga piano memicu orang naik dengan membuat tangganya menarik, dan eskalator tetap tersedia. Mematikan atau membatasi lift mungkin menaikkan pemakaian tangga, tetapi caranya mengurangi kebebasan memilih.",
+        "evidence_quote": "tangga yang dicat menyerupai piano dan mengeluarkan bunyi musik berhasil memicu orang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aplikasi pemesanan hotel menulis \"Tinggal 2 kamar!\" di samping sebuah kamar. Efek apa yang dikejar dari tulisan itu?",
+        "options": [
+          "Pengguna melihat daftar kamar lebih ringkas",
+          "Pengguna memutuskan memesan lebih cepat",
+          "Pengguna membandingkan kamar lebih teliti",
+          "Pengguna tahu kamar yang paling laris dipilih"
+        ],
+        "answer_index": 1,
+        "explanation": "Tulisan tentang sisa barang adalah tanda urgensi untuk memicu transaksi yang lebih cepat. Label yang menunjukkan pilihan banyak orang adalah \"Terlaris\", jenis label yang lain.",
+        "evidence_quote": "tanda urgensi \"Hanya sisa 2 barang lagi!\" untuk memicu transaksi yang lebih cepat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Halaman antrean tiket memperbarui diri setiap lima detik. Tim menambahkan tombol \"Segarkan\" yang sebenarnya tidak mengubah apa pun. Manfaat apa yang paling masuk akal, jika dilihat dari kasus tombol tutup pintu lift?",
+        "options": [
+          "Pengguna diarahkan memilih tiket yang lebih baik untuk dirinya",
+          "Pengguna menunggu dengan pasif, jadi tidak perlu menekan apa pun",
+          "Pengguna mendapat giliran lebih awal karena datanya lebih baru",
+          "Pengguna merasa memegang kendali, jadi lebih tenang menunggu"
+        ],
+        "answer_index": 3,
+        "explanation": "Tombol yang tidak berfungsi bisa memberi ilusi kendali, dan rasa punya kendali menurunkan stres selama menunggu. Waktu tunggunya sendiri tetap sama, seperti pintu lift yang menutup pada saat yang sama.",
+        "evidence_quote": "yang secara psikologis menurunkan tingkat stres selama menunggu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aplikasi keuangan punya empat rancangan halaman depan. Mana yang paling sesuai dengan tanggung jawab seorang arsitek pilihan?",
+        "options": [
+          "Membuka hanya tabungan yang cocok bagi pengguna, supaya ia tidak salah memilih",
+          "Menonjolkan tabungan yang cocok bagi pengguna, dengan menu lain tetap terbuka",
+          "Menonjolkan produk yang paling untung bagi bank, dengan menu lain tetap terbuka",
+          "Mengacak urutan produk setiap hari, supaya pengguna tidak diarahkan ke mana pun"
+        ],
+        "answer_index": 1,
+        "explanation": "Ada dua syarat yang berjalan bersama: orang tetap bebas memilih dan arahnya menuju hasil yang lebih baik bagi mereka sendiri. Membuka satu menu saja memenuhi syarat kedua sambil mengorbankan yang pertama.",
+        "evidence_quote": "pengguna tetap memiliki kebebasan memilih, tetapi diarahkan menuju hasil yang lebih baik bagi diri mereka sendiri",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Temanmu yakin barang yang ia masukkan ke keranjang belanja daring adalah hasil murni kehendak bebasnya. Tanggapan mana yang paling tepat?",
+        "options": [
+          "Toko sebenarnya sudah menentukan barang yang harus ia pilih",
+          "Semua barang boleh dipilih, jadi susunannya tidak berpengaruh",
+          "Cara barang disajikan ikut membentuk apa yang akhirnya ia pilih",
+          "Susunan barang baru berpengaruh saat ia sedang terburu-buru"
+        ],
+        "answer_index": 2,
+        "explanation": "Setiap keputusan terjadi di dalam lingkungan yang sudah dirancang, dan penyajiannya memengaruhi hasilnya. Pengaruh ini tidak mengunci pilihan, karena arsitektur pilihan memandu tanpa menghilangkan kebebasan.",
+        "evidence_quote": "Cara pilihan-pilihan tersebut disajikan kepadamu sangat memengaruhi apa yang akhirnya kamu pilih.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_dual-process-theory-sistem-1-dan-sistem-2.html": [
+      {
+        "question": "Tugas mana yang paling khas dikerjakan Sistem 1?",
+        "options": [
+          "Mencari wajah seorang teman di stasiun yang sedang penuh orang",
+          "Menangkap raut kesal di wajah kasir saat kamu tiba di depannya",
+          "Membandingkan biaya dua paket internet dengan masa aktif berbeda",
+          "Menjaga langkahmu tetap lebih cepat daripada kebiasaan berjalanmu"
+        ],
+        "answer_index": 1,
+        "explanation": "Menilai wajah tampak marah atau bersahabat berlangsung seketika dan tanpa usaha. Mencari teman di kerumunan juga menyangkut wajah, tetapi butuh perhatian penuh, sehingga termasuk tugas Sistem 2.",
+        "evidence_quote": "Menilai apakah suatu wajah tampak marah atau bersahabat secara langsung.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tengah rapat, kamu mulai menghitung ulang anggaran yang rumit. Beberapa menit kemudian kamu sadar tidak menangkap isi diskusi. Sifat apa yang menjelaskan kejadian ini?",
+        "options": [
+          "Sistem 1 kehabisan energi mental setelah dipakai terlalu lama",
+          "Sistem 1 menolak informasi yang tidak cocok dengan pola lamanya",
+          "Sistem 2 hanya sanggup menangani satu tugas kompleks sekaligus",
+          "Sistem 2 berjalan otomatis sehingga sulit dihentikan di tengah"
+        ],
+        "answer_index": 2,
+        "explanation": "Menghitung anggaran dan mengikuti diskusi sama-sama menuntut perhatian, sedangkan kapasitas Sistem 2 terbatas. Sistem 1 justru hemat energi dan berjalan tanpa usaha sadar.",
+        "evidence_quote": "sehingga hanya bisa fokus pada satu tugas kompleks dalam satu waktu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat mewawancarai pelamar, kamu langsung mendapat kesan bahwa orangnya jujur. Kamu menimbang sebentar, setuju dengan kesan itu, lalu yakin. Bagaimana urutan kerja kedua sistem?",
+        "options": [
+          "Sistem 2 menyusun kesan, lalu Sistem 1 mengesahkannya menjadi keyakinan",
+          "Sistem 2 meragukan kesan, lalu Sistem 1 menggantinya dengan intuisi baru",
+          "Sistem 1 menyodorkan kesan, lalu Sistem 2 mengesahkannya jadi keyakinan",
+          "Sistem 1 menemui hambatan, lalu Sistem 2 menghitung jawabannya dari awal"
+        ],
+        "answer_index": 2,
+        "explanation": "Kesan spontan datang dari Sistem 1 dan baru menjadi keyakinan kuat setelah disetujui Sistem 2. Jalur meminta bantuan karena hambatan terjadi pada soal yang tidak bisa dijawab spontan, misalnya perkalian rumit.",
+        "evidence_quote": "Begitu Sistem 2 menyetujui masukan tersebut, kesan tadi langsung berubah menjadi keyakinan kuat dan tindakan nyata.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang baru datang ke warung langganan dalam keadaan segar. Ia hanya melirik tagihannya sebelum membayar, karena selama ini hitungannya benar. Apa penjelasan yang paling pas?",
+        "options": [
+          "Sistem 2 menyerahkan tugas ini ke Sistem 1 karena situasinya terasa aman",
+          "Sistem 2 kelelahan karena sudah terlalu lama dipakai untuk berkonsentrasi",
+          "Sistem 1 memeriksa tagihan dengan logika karena kapasitasnya lebih besar",
+          "Sistem 1 meminta bantuan Sistem 2 karena angka di tagihan sulit dibaca"
+        ],
+        "answer_index": 0,
+        "explanation": "Sistem 2 menguras energi, sehingga cenderung malas dan menyerahkan tugas ketika dirasa aman. Kelelahan mental adalah hal lain, dan orang ini sedang dalam keadaan segar.",
+        "evidence_quote": "Sistem 2 cenderung malas dan sering menyerahkan tugas kepada Sistem 1 jika dirasa aman",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah situs kampus menambah 30 kolom perbandingan supaya calon mahasiswa memilih jurusan dengan lebih cermat. Dampak apa yang paling mungkin menurut hukum usaha minimum?",
+        "options": [
+          "Makin banyak pengunjung mengambil jalan pintas, misalnya memilih jurusan teratas",
+          "Makin banyak pengunjung menganalisis dengan tekun karena datanya makin lengkap",
+          "Makin banyak pengunjung menghemat energi karena semua jawabannya sudah tersedia",
+          "Makin banyak pengunjung membaca semua kolom karena tertantang oleh kerumitannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Semakin sulit suatu pilihan diproses, semakin besar kemungkinan otak menyerah atau mencari jalan pintas. Data yang lengkap menambah beban itu, padahal otak condong ke cara yang paling sedikit menguras tenaga.",
+        "evidence_quote": "semakin sulit suatu pilihan diproses secara kognitif, semakin besar kemungkinan otak kita akan menyerah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karyawan sering lupa mematikan proyektor seusai rapat. Solusi mana yang bekerja tanpa mengandalkan perhatian sadar mereka?",
+        "options": [
+          "Daftar periksa seusai rapat ditempel tepat di meja proyektor",
+          "Proyektor menyala hanya selama kartu akses karyawan terpasang",
+          "Layar terakhir presentasi berisi ajakan mematikan proyektor",
+          "Stiker di dekat pintu mengingatkan untuk mematikan proyektor"
+        ],
+        "answer_index": 1,
+        "explanation": "Begitu kartu akses dibawa pergi, proyektor mati dengan sendirinya, seperti kartu kunci yang memutus listrik kamar hotel. Stiker, ajakan, dan daftar periksa baru bekerja kalau orang sempat memperhatikannya.",
+        "evidence_quote": "seluruh aliran listrik mati secara otomatis tanpa membutuhkan memori aktif dari tamu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kantin kantor memasang poster informasi kalori, tetapi pilihan makan siang karyawan tidak berubah. Penjelasan mana yang paling sesuai?",
+        "options": [
+          "Sistem 1 menghitung kalori dengan hasil yang keliru",
+          "Sistem 2 membaca poster terlalu cepat pada jam makan",
+          "Sistem 2 sudah lelah setelah bekerja setengah hari",
+          "Sistem 1 kehabisan energi setelah bekerja setengah hari"
+        ],
+        "answer_index": 2,
+        "explanation": "Poster berisi informasi mengandalkan Sistem 2 untuk mencernanya, padahal pada jam istirahat sistem ini sudah terkuras. Sistem 1 memakai sangat sedikit energi, jadi kehabisan energi tidak cocok sebagai penjelasannya.",
+        "evidence_quote": "Cara ini kerap gagal karena Sistem 2 sudah kelelahan setelah bekerja setengah hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu langsung curiga pada seorang penjual karena gayanya mirip tokoh penipu di film. Proses apa yang sedang terjadi?",
+        "options": [
+          "Sistem 1 menghitung peluang penipuan dengan cepat berdasarkan data",
+          "Sistem 1 mengaitkan orang baru ini dengan pola yang sudah kamu simpan",
+          "Sistem 2 bersikap skeptis dan menyelidiki kejujuran penjual ini",
+          "Sistem 2 memusatkan perhatian pada ciri yang paling masuk akal"
+        ],
+        "answer_index": 1,
+        "explanation": "Sistem 1 bersifat asosiatif: informasi baru dihubungkan dengan pola atau stereotip yang ada. Sistem 2 memang skeptis, tetapi kerjanya lambat dan teliti, sedangkan kecurigaan ini muncul seketika dari kemiripan.",
+        "evidence_quote": "menghubungkan informasi baru dengan pola atau stereotip yang sudah ada",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata hidupnya akan lebih baik kalau semua hal, sekecil apa pun, dipikirkan dengan Sistem 2. Akibat apa yang paling mungkin ia alami?",
+        "options": [
+          "Ia mudah terkena bias, sebab Sistem 2 bersandar pada stereotip yang sudah ada",
+          "Ia lebih banyak menampung tugas, sebab Sistem 2 punya kapasitas lebih besar",
+          "Ia mudah tertipu, sebab Sistem 2 langsung percaya pada kesan pertama yang muncul",
+          "Ia cepat lelah, sebab melangkah dan mengenali wajah pun harus dipikirkan"
+        ],
+        "answer_index": 3,
+        "explanation": "Sistem 1 menangani hal kecil secara otomatis sehingga energi mental terjaga. Sistem 2 teliti dan skeptis, tetapi menguras tenaga dan kapasitasnya terbatas. Bersandar pada stereotip adalah ciri Sistem 1.",
+        "evidence_quote": "Tanpa bantuan Sistem 1, kita akan cepat lelah karena harus terus berpikir sadar",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah stasiun mengganti papan penjelasan rute yang panjang dengan garis berwarna di lantai menuju tiap peron. Mengapa perubahan ini cenderung lebih efektif mengarahkan penumpang?",
+        "options": [
+          "Garis warna memuat keterangan lebih rinci daripada papan",
+          "Garis warna melatih Sistem 2 mengingat rute tiap peron",
+          "Garis warna memberi Sistem 2 waktu lebih lama untuk menimbang",
+          "Garis warna bisa diikuti tanpa memeras tenaga Sistem 2"
+        ],
+        "answer_index": 3,
+        "explanation": "Intervensi yang efektif biasanya membidik Sistem 1 dengan informasi sederhana atau isyarat visual. Garis warna memuat lebih sedikit rincian daripada papan, dan kesederhanaan itulah yang memudahkan penumpang.",
+        "evidence_quote": "dengan cara menyederhanakan informasi atau menyajikan isyarat visual",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_prinsip-libertarian-paternalisme-keseimbangan-antara-kebebasan-dan-kesejahteraan.html": [
+      {
+        "question": "Pemerintah sebuah kota menaikkan pajak minuman manis sampai harganya dua kali lipat demi kesehatan warga. Mengapa kebijakan ini tidak tergolong nudge murni?",
+        "options": [
+          "Warga lebih mudah menghindari minuman yang manis",
+          "Warga digerakkan lewat perubahan harga yang besar",
+          "Warga didorong ke perilaku yang lebih menyehatkan",
+          "Warga kehilangan hak membeli minuman yang legal"
+        ],
+        "answer_index": 1,
+        "explanation": "Nudge tidak memakai denda besar, hadiah uang, atau perubahan harga yang drastis, karena itu wilayah ekonomi klasik. Minumannya sendiri tetap boleh dibeli, dan tujuan menyehatkan justru sejalan dengan sisi paternalisme.",
+        "evidence_quote": "Kebijakan yang mengubah harga secara drastis (seperti pajak gula yang sangat tinggi) tidak tergolong *nudge* murni",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pusat kebugaran memperpanjang keanggotaan secara otomatis. Anggota boleh berhenti, asalkan datang langsung, mengisi tiga formulir, dan menunggu persetujuan. Bagaimana menilainya dari kacamata libertarian paternalisme?",
+        "options": [
+          "Sisi paternalistiknya hilang karena ada perpanjangan otomatis",
+          "Sisi libertariannya hilang karena jalan keluarnya berbelit",
+          "Sisi paternalistiknya menuntut jalan keluar yang lebih panjang",
+          "Sisi libertariannya terjaga karena anggota masih boleh keluar"
+        ],
+        "answer_index": 1,
+        "explanation": "Hak keluar saja belum cukup, sebab keluar harus sangat mudah, misalnya dengan satu klik atau langkah sederhana. Perpanjangan otomatis sendiri masih bisa diterima selama pembatalannya gampang.",
+        "evidence_quote": "Jika proses pembatalannya berbelit-belit, sifat libertarian itu hilang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aplikasi lari menyarankan hari istirahat supaya tubuh penggunanya pulih. Pengguna boleh melewati saran itu tanpa akibat apa pun. Bagian mana yang mewakili sisi paternalistik?",
+        "options": [
+          "Anjuran beristirahat demi kebaikan pengguna",
+          "Kebebasan berlari pada hari yang dianjurkan libur",
+          "Ketiadaan hukuman bagi pengguna yang tidak menurut",
+          "Kendali pengguna atas jadwal larinya sendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Sisi paternalistik adalah upaya mengarahkan orang ke hal yang baik baginya, seperti GPS yang menyarankan rute tercepat. Bebas mengabaikan saran tanpa hukuman adalah sisi libertariannya.",
+        "evidence_quote": "Aplikasi menyarankan rute tercepat agar kamu bisa sampai ke tujuan dengan efisien.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah kampus ingin lebih banyak mahasiswa bersepeda daripada naik motor. Cara mana yang memenuhi semua kriteria nudge?",
+        "options": [
+          "Parkir motor ditutup dan mahasiswa disediakan sepeda pinjaman",
+          "Parkir motor tidak berubah, dan pesepeda mendapat hadiah uang besar",
+          "Parkir motor dikenai tarif tinggi dan tetap berada di dekat pintu",
+          "Parkir sepeda ditaruh dekat pintu dan parkir motor sedikit lebih jauh"
+        ],
+        "answer_index": 3,
+        "explanation": "Motor masih boleh dibawa, biayanya tidak berubah, dan pemiliknya hanya perlu berjalan sedikit lebih jauh. Tarif tinggi dan hadiah uang besar termasuk insentif ekonomi, sedangkan menutup parkir motor berarti menghilangkan pilihan.",
+        "evidence_quote": "| **Nudge (LP)** | **Tidak** | **Tidak** |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kantor membuka program tabungan. Karyawan harus mengambil formulir dan mendaftar sendiri. Sedikit yang ikut, padahal hampir semua mengaku menabung itu penting. Bagaimana menilai pendekatan ini?",
+        "options": [
+          "Kebebasan karyawan dihargai, dan kesejahteraannya ikut terdorong",
+          "Kesejahteraan karyawan belum terdorong, dan kebebasannya dilanggar",
+          "Kebebasan karyawan dihargai, tetapi kesejahteraannya belum terdorong",
+          "Kesejahteraan karyawan terjamin, tetapi kebebasannya dikorbankan"
+        ],
+        "answer_index": 2,
+        "explanation": "Ini pendekatan laissez-faire: semua orang bebas, tetapi banyak yang menunda karena malas mengurus dokumen. Kesejahteraan yang terjamin dengan mengorbankan kebebasan adalah ciri pendekatan mandat.",
+        "evidence_quote": "Pendekatan ini menghargai kebebasan, tetapi gagal mendorong kesejahteraan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemerintah mewajibkan semua karyawan menabung 10% gaji. Sementara itu, sebuah perusahaan mendaftarkan karyawannya secara otomatis sebesar 5% dan menyediakan kotak untuk berhenti. Apa pembeda pokok kedua pendekatan ini?",
+        "options": [
+          "Pihak yang menyelenggarakan tabungan bagi karyawan",
+          "Besar kecilnya bagian gaji yang disisihkan karyawan",
+          "Ada tidaknya niat untuk menyejahterakan karyawan",
+          "Ada tidaknya jalan keluar yang mudah bagi karyawan"
+        ],
+        "answer_index": 3,
+        "explanation": "Mandat berlaku tanpa kecuali, sedangkan pendaftaran otomatis bisa dibatalkan dengan mudah. Keduanya sama-sama mengejar kesejahteraan. Persentase yang lebih kecil pun tetap mandat kalau tidak ada pilihan untuk berhenti.",
+        "evidence_quote": "Siapa saja yang membutuhkan uang tunai dalam waktu dekat bisa membatalkan kepesertaan mereka dengan mudah.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang manajer gemar berolahraga pagi. Ia menata jadwal agar karyawan condong ikut olahraga pukul enam, padahal mereka ingin tidur cukup. Mereka boleh menolak. Apa yang meleset dari libertarian paternalisme?",
+        "options": [
+          "Jadwal itu memengaruhi pilihan, padahal pengaruh apa pun melanggar kebebasan",
+          "Karyawan boleh menolak, padahal kebiasaan sehat perlu dijaga lewat kewajiban",
+          "Ukuran \"lebih baik\" diambil dari manajer, padahal acuannya penilaian karyawan",
+          "Karyawan tidak diberi hadiah, padahal perubahan perilaku memerlukan insentif"
+        ],
+        "answer_index": 2,
+        "explanation": "Pengaruhnya diarahkan untuk membuat pemilih lebih baik menurut penilaian mereka sendiri. Memengaruhi pilihan boleh saja, asalkan arahnya sesuai keinginan orang yang memilih dan mereka tetap bebas.",
+        "evidence_quote": "dengan cara yang akan membuat pemilih lebih baik, menurut penilaian mereka sendiri",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah aplikasi belanja menata menunya agar pengguna lebih hemat. Seorang kritikus bertanya siapa yang berhak menentukan hal yang baik bagi pengguna. Tanggapan mana yang paling sesuai dengan libertarian paternalisme?",
+        "options": [
+          "Menjelaskan secara terbuka arah tatanan itu dan keinginan pengguna yang didukungnya",
+          "Menghapus semua arahan dalam menu supaya tatanannya menjadi netral bagi pengguna",
+          "Menyerahkan penentuan hal yang baik kepada para ahli yang paling memahami keuangan",
+          "Menunjukkan data bahwa sebagian besar pengguna memang mengikuti tatanan menu itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Kritik ini dijawab dengan transparansi: orang didampingi mencapai apa yang sebenarnya mereka inginkan, tanpa manipulasi terselubung. Menghapus arahan tidak menyelesaikannya, karena lingkungan tidak pernah netral.",
+        "evidence_quote": "Untuk menjawab ini, arsitek pilihan harus bertindak secara transparan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengurus koperasi menata rak secara acak. Alasannya, dengan begitu tidak ada pembeli yang dipengaruhi. Apa tanggapan yang paling tepat?",
+        "options": [
+          "Tatanan acak pun memengaruhi pembeli, dan hasilnya bisa merugikan mereka",
+          "Tatanan acak menghapus pengaruh rak, tetapi pembeli jadi lama memilih",
+          "Tatanan acak lebih menghormati kebebasan daripada tatanan yang disengaja",
+          "Tatanan acak membuat pembeli menimbang barang dengan lebih rasional"
+        ],
+        "answer_index": 0,
+        "explanation": "Di mana ada pilihan, di situ ada arsitektur pilihan, termasuk yang terbentuk tanpa disengaja. Rancangan sadar yang mendukung keputusan lebih baik tetap bisa menjaga hak orang untuk berkata tidak.",
+        "evidence_quote": "Daripada membiarkan arsitektur tersebut terbentuk secara acak dan mungkin merugikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aplikasi film menaruh dokumenter di halaman depan dan memindahkan film horor satu menu lebih dalam. Seorang pengguna protes bahwa kebebasannya dirampas. Bagaimana menilai protes itu?",
+        "options": [
+          "Cukup tepat, sebab tambahan langkah sekecil apa pun menghapus kebebasan",
+          "Kurang tepat, sebab film horor masih bisa dipilih dengan sedikit usaha",
+          "Kurang tepat, sebab aplikasi berhak menghapus film yang kurang bermutu",
+          "Cukup tepat, sebab penempatan di depan sama artinya dengan kewajiban"
+        ],
+        "answer_index": 1,
+        "explanation": "Kasus ini serupa dengan gorengan yang dipindahkan ke sudut kafetaria: kamu hanya berjalan sedikit lebih jauh. Alasan bahwa aplikasi boleh menghapus film justru melanggar syarat tanpa larangan.",
+        "evidence_quote": "Kamu tetap bisa membeli gorengan, hanya saja kamu harus berjalan sedikit lebih jauh.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_kekuatan-pilihan-standar-defaults.html": [
+      {
+        "question": "Di formulir pemesanan hotel, kamar mana yang menjadi default?",
+        "options": [
+          "Kamar keluarga yang fotonya tampil paling besar di halaman itu",
+          "Kamar termurah yang tertulis paling atas, dengan kotak yang masih kosong",
+          "Kamar dengan sarapan yang diberi label paling sering dipesan tamu",
+          "Kamar tanpa sarapan yang tercatat bila tamu langsung menekan lanjut"
+        ],
+        "answer_index": 3,
+        "explanation": "Default adalah opsi yang berlaku ketika orang tidak melakukan tindakan aktif untuk mengubahnya. Label, foto besar, dan urutan teratas bisa menarik perhatian, tetapi kamar itu tetap harus dipilih dulu.",
+        "evidence_quote": "opsi yang secara otomatis terpilih jika pengambil keputusan tidak melakukan tindakan aktif untuk mengubahnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemilik ponsel baru membiarkan pengaturan keamanannya. Katanya, \"Pabriknya pasti lebih tahu mana yang aman.\" Alasan psikologis mana yang sedang bekerja?",
+        "options": [
+          "Setelan bawaan terasa sudah dimiliki sehingga berat untuk dilepas",
+          "Setelan bawaan dibaca sebagai anjuran dari pihak yang lebih ahli",
+          "Setelan bawaan dianggap cocok karena mengikuti kebiasaan pemakainya",
+          "Setelan bawaan dipertahankan karena mengubahnya menguras pikiran"
+        ],
+        "answer_index": 1,
+        "explanation": "Ini saran tersirat: pengguna berasumsi opsi standar adalah yang paling direkomendasikan atau paling aman. Inersia juga membuat orang bertahan, tetapi alasannya hemat tenaga, sedangkan orang ini menyebut keahlian pabrik.",
+        "evidence_quote": "pengguna berasumsi bahwa itu adalah opsi yang paling direkomendasikan atau paling aman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim ingin memanfaatkan loss aversion agar pengguna mempertahankan fitur cadangan data. Rancangan mana yang paling sesuai?",
+        "options": [
+          "Fitur belum aktif di awal, lalu pengguna wajib menjawab aktifkan atau tidak",
+          "Fitur belum aktif di awal, lalu pengguna diberi tahu bahwa ahli menyarankannya",
+          "Fitur sudah aktif dari awal, lalu pengguna memutuskan melepasnya atau tidak",
+          "Fitur belum aktif di awal, lalu pengguna ditawari kesempatan mendapatkannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasa rugi muncul ketika orang merasa sudah memiliki fitur itu dan harus melepasnya. Rasa rugi ini lebih besar daripada rasa senang saat memperoleh fitur yang sama, jadi menawarkannya belakangan tidak memberi efek serupa.",
+        "evidence_quote": "rasa rugi saat melepaskannya lebih besar daripada rasa senang saat memperoleh fitur yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Halaman pembayaran menampilkan tiga cara pengiriman tanpa menandai satu pun. Tombol lanjut baru berfungsi setelah kamu memilih salah satunya. Jenis rancangan apa ini?",
+        "options": [
+          "Opt-in",
+          "Pilihan wajib",
+          "Pilihan pintar",
+          "Opt-out"
+        ],
+        "answer_index": 1,
+        "explanation": "Kamu harus memutuskan sebelum bisa melanjutkan, dan tidak ada nilai bawaan yang mengisikannya. Pada opt-in, orang yang diam tetap bisa lanjut dan hanya tercatat tidak ikut.",
+        "evidence_quote": "memaksa pengguna membuat keputusan sebelum melanjutkan proses, tanpa menyediakan nilai bawaan otomatis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mana contoh pilihan adaptif (adaptive default)?",
+        "options": [
+          "Aplikasi musik menggeser volume awal sedikit demi sedikit mengikuti kebiasaanmu",
+          "Aplikasi cuaca memintamu memilih kota sebelum menampilkan prakiraan hari ini",
+          "Aplikasi musik memakai volume awal yang sama bagi semua pengguna barunya",
+          "Aplikasi cuaca mengisi nama kota dari lokasi ponsel saat pertama kali dibuka"
+        ],
+        "answer_index": 0,
+        "explanation": "Pilihan adaptif berubah bertahap mengikuti riwayat kebiasaan pengguna. Mengisi kota dari lokasi ponsel juga memakai data pengguna, tetapi itu pilihan pintar: opsi yang relevan ditentukan langsung tanpa penyesuaian bertahap.",
+        "evidence_quote": "menyesuaikan diri secara bertahap mengikuti riwayat kebiasaan pengguna",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Negara pertama mencatat persetujuan donor organ sekitar 15%, negara kedua mendekati 99%. Seseorang menyimpulkan warga negara kedua lebih peduli sesama. Penjelasan mana yang lebih tepat?",
+        "options": [
+          "Warga lebih sering menyatakan menolak secara aktif di negara pertama",
+          "Warga yang menolak harus membayar di negara kedua, tetapi tidak di negara pertama",
+          "Warga lebih sering mendapat penjelasan manfaat donor di negara kedua",
+          "Warga yang diam dianggap setuju di negara kedua, tetapi tidak di negara pertama"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang berbeda adalah pilihan standarnya: opt-out menganggap orang sebagai donor kecuali menyatakan tidak, sedangkan opt-in menunggu orang mendaftar. Selisih ini tidak berasal dari tingkat kepedulian sosial.",
+        "evidence_quote": "Perbedaan tingkat persetujuan yang kontras ini terjadi karena kekuatan pilihan standar (default).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di formulir pembayaran, kotak \"Cukup struk digital\" sudah tercentang. Dari 1.000 pengirim formulir, 150 orang mengeklik kotak itu satu kali dan sisanya tidak menyentuhnya. Berapa yang tercatat ikut, dan berapa jadinya bila kotak itu awalnya kosong tetapi jumlah orang yang mengeklik tetap 150?",
+        "options": [
+          "150 orang, lalu menjadi 850 orang",
+          "1.000 orang, lalu menjadi 150 orang",
+          "850 orang, lalu menjadi 150 orang",
+          "850 orang, lalu tetap 850 orang"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada kotak yang tercentang, satu klik berarti menolak, jadi 1.000 dikurangi 150 tetap ikut. Pada kotak kosong, satu klik berarti ikut serta. Jumlah kliknya sama, tetapi default membalik hasilnya.",
+        "evidence_quote": "Pengguna yang mengirim formulir tanpa menyentuh kotak itu berarti mengikuti *default*.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah kampus menghemat kertas dengan mengganti setelan bawaan printer menjadi cetak bolak-balik. Kantor mana yang meniru cara itu untuk menghemat listrik?",
+        "options": [
+          "Kantor yang mengunci semua layar pada tingkat redup sepanjang jam kerja",
+          "Kantor yang menempel ajakan meredupkan layar di setiap meja karyawan",
+          "Kantor yang meminta karyawan memilih tingkat terang setiap kali masuk",
+          "Kantor yang menyetel layar redup sejak awal dan membolehkan perubahan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kampus itu mengubah setelan bawaan tanpa melarang cetak satu sisi. Mengunci layar menghapus pilihan, sedangkan ajakan dan pertanyaan harian masih menunggu tindakan aktif dari karyawan.",
+        "evidence_quote": "Tanpa melarang pencetakan satu sisi, langkah sederhana ini berhasil menghemat penggunaan kertas",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Aplikasi tiket mengaktifkan layanan tambahan sejak awal. Keterangannya besar dan jelas, dan satu klik cukup untuk mematikannya. Sebagian besar pengguna tidak membutuhkannya, sementara aplikasi mendapat komisi. Prinsip mana yang dilanggar?",
+        "options": [
+          "Pilihan standar berorientasi pada kebaikan mayoritas pengguna",
+          "Pilihan standar bisa diubah lewat langkah yang sederhana",
+          "Pilihan standar memberi ruang untuk mengambil arah berbeda",
+          "Pilihan standar diberitahukan secara terbuka kepada pengguna"
+        ],
+        "answer_index": 0,
+        "explanation": "Keterangan yang jelas dan pembatalan satu klik sudah memenuhi syarat transparansi dan kemudahan. Yang gagal adalah dasarnya, karena keuntungan sepihak perusahaan tidak boleh menjadi alasan memilih default.",
+        "evidence_quote": "Keuntungan sepihak perusahaan tidak boleh menjadi dasarnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan tidak menyukai jadwal piket bawaan dan tahu jadwal itu dibuat asal. Ia ingin menggantinya lewat formulir singkat, tetapi berbulan-bulan tidak juga mengisinya. Apa penjelasan yang paling pas?",
+        "options": [
+          "Jadwal bawaan terasa seperti miliknya yang sayang untuk dilepas",
+          "Jadwal bawaan sudah bergeser sedikit demi sedikit ke arah maunya",
+          "Jadwal bawaan dibiarkan karena menggantinya menuntut usaha memutuskan",
+          "Jadwal bawaan terasa seperti anjuran dari orang yang lebih paham"
+        ],
+        "answer_index": 2,
+        "explanation": "Mengambil keputusan butuh usaha mental, sehingga tidak melakukan apa pun sering lebih mudah. Karyawan ini tidak menganggap jadwal itu anjuran ahli dan malah ingin melepasnya, jadi inersia lebih cocok menjelaskannya.",
+        "evidence_quote": "Ketika kita dihadapkan pada pilihan, sering kali lebih mudah untuk tidak melakukan apa pun.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_mengantisipasi-kesalahan-expect-error.html": [
+      {
+        "question": "Mana contoh post-completion error?",
+        "options": [
+          "Fotokopi terhenti di tengah karena persediaan kertasnya habis",
+          "Jumlah salinan keliru karena tombol angka tertekan dua kali",
+          "Dokumen asli tertinggal di mesin setelah hasil fotokopi diambil",
+          "Kertas terpasang terbalik karena petunjuk di mesin tidak dibaca"
+        ],
+        "answer_index": 2,
+        "explanation": "Otak menganggap tugas selesai begitu tujuan utama tercapai, yaitu mendapat salinan. Langkah kecil sesudahnya lalu terlupa. Salah tekan dan salah pasang terjadi sebelum tujuan utama tercapai.",
+        "evidence_quote": "menganggap suatu tugas telah selesai setelah tujuan utama tercapai, sehingga kita melupakan langkah-langkah kecil setelahnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mesin tiket mencetak tiket dulu, baru mengeluarkan kartu pembayaran. Banyak kartu tertinggal. Perbaikan mana yang menerapkan forcing function?",
+        "options": [
+          "Kartu keluar tepat bersamaan dengan tiket yang tercetak",
+          "Mesin berbunyi nyaring sampai kartu dicabut dari mesin",
+          "Tiket baru tercetak setelah kartu dicabut dari mesin",
+          "Layar mengingatkan soal kartu sebelum pembayaran dimulai"
+        ],
+        "answer_index": 2,
+        "explanation": "Forcing function menjadikan suatu tindakan sebagai syarat untuk lanjut, seperti ATM yang menahan uang sampai kartu diambil. Bunyi nyaring hanya memberi peringatan, dan pemilik kartu masih bisa pergi membawa tiketnya.",
+        "evidence_quote": "Dengan menjadikan pengambilan kartu sebagai syarat mendapatkan uang, tingkat kehilangan kartu menurun drastis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari empat rancangan alat berikut, mana yang bekerja sebagai sinyal peringatan?",
+        "options": [
+          "Laci kasir terkunci sampai transaksi dicatat",
+          "Penanak nasi berbunyi ketika nasinya matang",
+          "Mesin cuci diam sampai pintunya tertutup rapat",
+          "Kulkas berbunyi ketika pintunya lama terbuka"
+        ],
+        "answer_index": 3,
+        "explanation": "Sinyal peringatan memberi tanda bahwa sesuatu yang tidak diinginkan akan terjadi, seperti bunyi sensor parkir. Bunyi penanak nasi mengabarkan hal yang memang ditunggu. Mesin cuci dan laci kasir memakai forcing function.",
+        "evidence_quote": "Sistem harus memberikan tanda yang jelas jika sesuatu yang tidak diinginkan akan terjadi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Formulir janji temu berulang kali menolak tanggal karena pengguna menulisnya dengan cara berbeda-beda. Perbaikan mana yang paling sejalan dengan desain yang mengantisipasi kesalahan?",
+        "options": [
+          "Pengguna diminta mengulang sampai tanggalnya sesuai format baku",
+          "Pesan penolakan dilengkapi contoh penulisan tanggal yang benar",
+          "Sistem menerima berbagai penulisan lalu menyeragamkannya sendiri",
+          "Petunjuk format baku ditulis lebih besar di atas kolom tanggal"
+        ],
+        "answer_index": 2,
+        "explanation": "Lewat kelenturan format, sistemlah yang menyesuaikan diri dengan manusia, lalu merapikan data di belakang layar. Contoh, petunjuk, dan permintaan mengulang masih menuntut pengguna mengikuti format kaku komputer.",
+        "evidence_quote": "biarkan sistem yang menyesuaikan diri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah bengkel, dua selang yang berbahaya bila tertukar sudah diberi warna berbeda, tetapi masih pernah tertukar. Perbaikan mana yang memakai prinsip yang sama dengan konektor oksigen dan infus di rumah sakit?",
+        "options": [
+          "Pekerja dilatih ulang mengenali kedua selang",
+          "Ujung kedua selang dibuat berlainan bentuk",
+          "Pemasangan selang diperiksa oleh pekerja kedua",
+          "Warna kedua selang dibuat lebih mencolok"
+        ],
+        "answer_index": 1,
+        "explanation": "Bentuk yang berbeda membuat sambungan keliru tertahan secara fisik. Warna, pelatihan, dan pemeriksaan masih bergantung pada perhatian manusia, padahal desain antisipatif berangkat dari anggapan bahwa manusia akan keliru.",
+        "evidence_quote": "Hal ini secara fisik mencegah perawat secara tidak sengaja menghubungkan selang oksigen ke jalur intravena.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah proses terdiri dari 3 langkah, dan tiap langkah berhasil dengan peluang 0,9. Berapa peluang terjadi kesalahan di sepanjang proses itu?",
+        "options": [
+          "Sekitar 30%",
+          "Sekitar 27%",
+          "Sekitar 73%",
+          "Sekitar 10%"
+        ],
+        "answer_index": 1,
+        "explanation": "Peluang seluruh langkah berhasil adalah 0,9³ ≈ 0,73, jadi peluang ada kesalahan sekitar 27%. Menjumlahkan 10% tiga kali memberi 30%, padahal peluang keberhasilan tiap langkah harus dikalikan.",
+        "evidence_quote": "Ini berarti ada **23% kemungkinan terjadi kesalahan** secara keseluruhan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Gmail menampilkan dialog ketika kamu menulis \"saya lampirkan\" tetapi tidak ada file. Mobil modern tidak bisa dikunci dari luar selama kuncinya masih di kabin. Apa perbedaan cara kerja keduanya?",
+        "options": [
+          "Dialog Gmail masih memberi jalan untuk lanjut tanpa memenuhi syarat",
+          "Dialog Gmail menuntut pengguna menyebut nama file sebelum mengirim",
+          "Dialog Gmail baru muncul setelah surel sampai di kotak masuk penerima",
+          "Dialog Gmail menahan surel sampai ada file yang benar-benar terlampir"
+        ],
+        "answer_index": 0,
+        "explanation": "Dialog itu bertanya \"Kirim saja?\", jadi pengguna boleh meneruskan. Pintu mobil memakai forcing function: kunci harus dikeluarkan dulu sebelum pintunya bisa dikunci. Keduanya sama-sama mengantisipasi kelalaian.",
+        "evidence_quote": "Kamu menyebutkan lampiran tetapi tidak ada file yang dilampirkan. Kirim saja?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa isian kolom email diperiksa selagi pengguna masih mengetik?",
+        "options": [
+          "Supaya sistem bisa melengkapi alamat yang belum selesai",
+          "Supaya tombol kirim tidak perlu memeriksa isian lagi",
+          "Supaya formulir tetap terkirim walau alamatnya keliru",
+          "Supaya kekeliruan ketahuan sebelum formulirnya dikirim"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemeriksaan selagi mengetik mencegah kesalahan pengiriman sebelum terjadi. Tombol kirim tetap memeriksa isian, karena formulir tanpa tanda \"@\" tidak akan terkirim. Pesannya hanya mengingatkan dan tidak melengkapi alamat.",
+        "evidence_quote": "sehingga kesalahan pengiriman formulir dicegah sebelum terjadi",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Aplikasi kantor sering salah dipakai. Manajernya ingin mengirim panduan rinci dan meminta semua orang lebih teliti. Bagaimana sudut pandang seorang arsitek pilihan?",
+        "options": [
+          "Kekeliruan wajar muncul, jadi pengguna perlu merasakan akibatnya dulu",
+          "Kekeliruan akan hilang bila panduannya dibaca sebelum aplikasi dipakai",
+          "Kekeliruan muncul dari segelintir orang, jadi merekalah yang perlu dilatih",
+          "Kekeliruan pasti muncul, jadi aplikasinya yang dibuat tahan terhadapnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Arsitek pilihan berasumsi manusia pasti keliru dan tidak mengandalkan pengguna untuk selalu fokus. Panduan rinci tetap bertumpu pada ketelitian, padahal Econs yang selalu teliti hanyalah makhluk fiktif.",
+        "evidence_quote": "Ia tidak mengandalkan pengguna untuk selalu fokus dan rasional.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pengguna aplikasi catatan sering tidak sengaja menghapus tulisan penting. Rancangan mana yang paling tepat disebut jaring pengaman dalam desain pemaaf?",
+        "options": [
+          "Catatan terhapus disimpan sementara dan bisa dikembalikan",
+          "Dialog bertanya sekali lagi sebelum catatan dihapus permanen",
+          "Pengguna mengetik kata hapus sebelum catatan dihapus permanen",
+          "Tombol hapus diberi warna merah agar pengguna lebih waspada"
+        ],
+        "answer_index": 0,
+        "explanation": "Jaring pengaman menolong ketika kesalahan sudah terjadi, sehingga akibatnya tidak serius. Dialog, ketikan, dan warna merah bekerja sebelum catatan terhapus. Kalau semuanya terlewat, catatan itu tetap hilang.",
+        "evidence_quote": "menyediakan jaring pengaman saat mereka melakukan kesalahan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_umpan-balik-feedback-yang-efektif.html": [
+      {
+        "question": "Pada situasi mana umpan balik tambahan paling dibutuhkan, dilihat dari jarak antara tindakan dan akibatnya?",
+        "options": [
+          "Keran bocor dibiarkan dan baru terasa saat tagihan air datang",
+          "Sakelar ditekan dan lampu di kamar langsung menyala",
+          "Panci panas tersentuh dan tangan langsung terasa perih",
+          "Kunci yang dimasukkan keliru dan pintu tidak mau terbuka"
+        ],
+        "answer_index": 0,
+        "explanation": "Akibat keran bocor datang jauh setelah kejadiannya, seperti tagihan listrik karena lampu yang dibiarkan menyala. Pada tiga situasi lain, akibatnya sudah terasa seketika, sehingga tindakan itu sendiri memberi umpan balik.",
+        "evidence_quote": "tagihan listrik baru akan membengkak bulan berikutnya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Aplikasi keuangan menampilkan sisa anggaran tepat setelah kamu membayar. Apa yang diharapkan terjadi pada kedua sistem berpikir?",
+        "options": [
+          "Sistem 1 makin leluasa bekerja karena akibatnya sudah tercatat rapi",
+          "Sistem 2 segera mengambil alih karena akibatnya langsung terlihat",
+          "Sistem 1 berhenti memengaruhi pilihan karena angkanya sudah jelas",
+          "Sistem 2 bisa beristirahat karena Sistem 1 yang menimbang risikonya"
+        ],
+        "answer_index": 1,
+        "explanation": "Jeda waktu membuat Sistem 1 cenderung mengabaikan risiko. Umpan balik memendekkan jarak antara tindakan dan akibat, sehingga Sistem 2 yang reflektif bisa segera memegang kendali.",
+        "evidence_quote": "sehingga Sistem 2 (reflektif) bisa segera mengambil alih kendali",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Begitu pemakaian internet melonjak, ponselmu menampilkan tulisan merah besar \"Pemakaian data tinggi\". Kamu membacanya, lalu melanjutkan seperti biasa. Tambahan apa yang paling melengkapi umpan balik ini?",
+        "options": [
+          "Tulisan yang muncul beberapa detik lebih cepat dari sekarang",
+          "Saran untuk mematikan unduhan otomatis yang sedang berjalan",
+          "Rincian pemakaian data setiap aplikasi selama setahun",
+          "Bunyi yang membuat tulisan itu makin sulit terlewatkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Pesan itu sudah seketika dan menonjol, tetapi belum memberi petunjuk konkret yang bisa langsung dikerjakan. Rincian setahun hanya menambah data dan tetap tidak menunjukkan langkah berikutnya.",
+        "evidence_quote": "Umpan balik harus menyajikan petunjuk konkret yang bisa langsung dikerjakan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah setiap latihan, aplikasi olahraga langsung menulis saran yang jelas untuk sesi berikutnya. Saran itu berupa teks abu-abu kecil di bawah dua belas tabel. Ciri umpan balik efektif mana yang belum terpenuhi?",
+        "options": [
+          "Memuat data terperinci",
+          "Seketika",
+          "Terlihat dan relevan",
+          "Dapat ditindaklanjuti"
+        ],
+        "answer_index": 2,
+        "explanation": "Umpan balik perlu menonjol dan mudah dipahami tanpa menguras daya pikir. Sarannya sudah cepat dan konkret, tetapi tenggelam di antara tabel. Dua belas tabel hanya menumpuk data dan membuat saran itu makin sulit terlihat.",
+        "evidence_quote": "Umpan balik harus menonjol dan mudah dipahami tanpa menguras daya pikir.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang guru berkali-kali menurunkan suhu AC karena kelas masih terasa panas. Beberapa menit kemudian kelas menjadi terlalu dingin, lalu ia menaikkannya terlalu jauh. Apa sumber masalahnya?",
+        "options": [
+          "Penyetelan terakhirnya terlalu kecil untuk terasa",
+          "AC bereaksi terlalu cepat terhadap penyetelan",
+          "Pengaruh setiap penyetelan terlambat terasa",
+          "Suhu yang dituju guru itu berubah setiap saat"
+        ],
+        "answer_index": 2,
+        "explanation": "Ketika umpan balik terlambat, orang terus menambah koreksi karena mengira belum ada perubahan. Hasilnya koreksi berlebihan ke satu arah, lalu berlebihan ke arah sebaliknya, seperti pada air pancuran yang lambat menyesuaikan suhu.",
+        "evidence_quote": "Jika umpan balik terlambat diberikan, maka koreksi yang dilakukan pengguna cenderung berlebihan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Target tabunganmu bulan ini Rp500 ribu dan sekarang baru terkumpul Rp350 ribu. Dengan rumus E = T − C, berapa nilai E dan ke mana umpan balik seharusnya membawanya?",
+        "options": [
+          "Rp150 ribu, dan nilainya perlu mendekati nol",
+          "Rp850 ribu, dan nilainya perlu mendekati nol",
+          "Rp350 ribu, dan nilainya perlu mendekati Rp500 ribu",
+          "Rp150 ribu, dan nilainya perlu mendekati Rp500 ribu"
+        ],
+        "answer_index": 0,
+        "explanation": "E adalah selisih target dan kondisi saat ini, jadi Rp500 ribu dikurangi Rp350 ribu menghasilkan Rp150 ribu. Yang mendekati Rp500 ribu adalah tabunganmu (C), sedangkan selisihnya mengecil ke arah nol.",
+        "evidence_quote": "adalah membuat nilai $E$ mendekati nol sesegera mungkin.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko daring ingin pendaftar membuat kata sandi yang lebih aman, tanpa mengunci pendaftaran. Rancangan mana yang memakai umpan balik sebagai nudge?",
+        "options": [
+          "Label kekuatan yang berubah setiap kali satu karakter diketik",
+          "Surel berisi nilai kekuatan kata sandi pada minggu berikutnya",
+          "Halaman panduan kata sandi aman yang dibaca sebelum mendaftar",
+          "Aturan yang menolak kata sandi sampai semua syarat terpenuhi"
+        ],
+        "answer_index": 0,
+        "explanation": "Label yang berubah saat mengetik memberi tahu dampak tindakan pada saat itu juga dan pilihannya tetap di tangan pengguna. Penolakan mengunci pendaftaran, surel datang terlambat, dan panduan tidak menanggapi apa yang diketik.",
+        "evidence_quote": "Keberadaan indikator visual langsung mendorong mereka untuk merancang kombinasi karakter yang lebih aman.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu rumah menerima rincian tagihan listrik di akhir bulan. Rumah lain memakai Ambient Orb, bola lampu yang menyala merah atau hijau menurut pemakaian listrik. Mengapa cara kedua lebih berhasil menekan pemakaian di jam sibuk?",
+        "options": [
+          "Warnanya menandai tarif yang sudah diturunkan perusahaan",
+          "Rinciannya lebih lengkap daripada isi tagihan bulanan",
+          "Lampunya memutus aliran ketika pemakaian terlalu tinggi",
+          "Isyaratnya hadir selagi listrik dipakai dan mudah dibaca"
+        ],
+        "answer_index": 3,
+        "explanation": "Warna memberi kabar pada saat pemakaian sedang melonjak, sehingga penghuni bisa segera menyesuaikan. Tagihan lebih rinci, tetapi datang setelah semuanya lewat. Lampu itu hanya memberi tanda dan tidak memutus listrik.",
+        "evidence_quote": "Bola ini menyala merah saat penggunaan listrik rumah tangga sedang melonjak tinggi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Garis bergerigi di tepi jalan tol bergetar saat terlindas. Jam tangan pintar bergetar saat target langkah tercapai. Apa perbedaan fungsi kedua getaran itu?",
+        "options": [
+          "Garis jalan menguatkan kebiasaan, jam tangan memicu koreksi",
+          "Garis jalan memberi tahu kecepatan, jam tangan memberi tahu jarak",
+          "Garis jalan menahan mobil di lajur, jam tangan menaikkan target",
+          "Garis jalan memicu koreksi, jam tangan menguatkan kebiasaan"
+        ],
+        "answer_index": 3,
+        "explanation": "Getaran jalan menyadarkan pengemudi yang mulai keluar lajur, sedangkan getaran jam mengapresiasi pencapaian kecil. Garis jalan tidak menahan mobil. Pengemudilah yang mengoreksi arah setelah menerima peringatan.",
+        "evidence_quote": "Apresiasi instan terhadap pencapaian kecil ini memperkuat kebiasaan sehat",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di sebuah aplikasi, banyak pengguna menekan tombol \"Pesan\" sampai lima kali sehingga pesanannya berlipat. Dugaan mana yang paling masuk akal tentang rancangan tombolnya?",
+        "options": [
+          "Tombol baru aktif setelah semua isian pesanan dilengkapi pengguna",
+          "Tombol berukuran kecil sehingga sentuhan sering meleset dari sasaran",
+          "Tombol berwarna sama dengan tombol lain sehingga sulit dibedakan",
+          "Tombol tidak menunjukkan tanda bahwa sentuhan sudah diterima"
+        ],
+        "answer_index": 3,
+        "explanation": "Tanpa umpan balik, orang bingung dan ragu, lalu menekan berulang kali, seperti pada keyboard yang tidak bersuara atau bergetar. Pesanannya berlipat, jadi sentuhan mereka sebenarnya mengenai tombol dan diterima.",
+        "evidence_quote": "Kamu pasti bingung, ragu, dan akhirnya menekan tombol berulang kali dengan kesal.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_pemetaan-mapping-dari-pilihan-ke-hasil.html": [
+      {
+        "question": "Halaman layanan penyimpanan foto menulis: peluang data hilang 0,02% per tahun. Kamu membacanya dua kali dan tetap tidak tahu seberapa perlu khawatir. Hambatan pemetaan apa yang sedang kamu alami?",
+        "options": [
+          "Layanan yang tersedia terlalu banyak untuk dibandingkan",
+          "Angka statistik yang abstrak sulit dibayangkan dampaknya",
+          "Satuan teknis produk belum diterjemahkan jadi pengalaman",
+          "Akibat pilihannya baru terasa bertahun-tahun kemudian"
+        ],
+        "answer_index": 1,
+        "explanation": "Inilah buta probabilitas: persentase yang sangat kecil hampir mustahil dibayangkan dampak nyatanya. Bahasa teknis adalah hambatan lain, yaitu saat spesifikasi seperti megapiksel atau kilowatt-jam tidak langsung berarti apa-apa bagi konsumen.",
+        "evidence_quote": "Risiko sebesar 0,01%, misalnya, hampir mustahil dibayangkan dampaknya secara riil dalam keseharian.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko menjual paket internet 100 Mbps. Kalimat mana yang paling baik memetakan paket itu ke hasil bagi pembeli? (Angka sekadar ilustrasi.)",
+        "options": [
+          "Paket paling laris, sudah dipakai ribuan rumah di kotamu",
+          "Film dua jam selesai diunduh dalam sekitar tujuh menit",
+          "Kecepatan 100 Mbps lewat jaringan serat optik generasi terbaru",
+          "Kecepatan 100 Mbps setara dengan 12,5 megabita per detik"
+        ],
+        "answer_index": 1,
+        "explanation": "Memetakan berarti menerjemahkan spesifikasi ke pengalaman yang bisa dibayangkan pembeli. Megabita per detik memang satuan lain, tetapi tetap bahasa teknis yang belum menjawab apa dampaknya bagi keseharian.",
+        "evidence_quote": "Alih-alih menyajikan data mentah, sajikan data dalam unit yang dipahami oleh \"Sistem 1\" (instingtif) manusia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Stiker di keran kantor semula berbunyi \"9 liter per menit\". Perancangnya mengganti tulisan itu menjadi \"setengah galon air minum setiap menit\". Mengapa versi kedua lebih mudah dinilai?",
+        "options": [
+          "Angkanya kini lebih teliti daripada hasil pengukuran semula",
+          "Pemakaian airnya kini tampak lebih hemat daripada sebelumnya",
+          "Angkanya kini punya pembanding yang sudah dikenal orang",
+          "Dampak yang masih jauh kini terasa seolah terjadi hari ini"
+        ],
+        "answer_index": 2,
+        "explanation": "Manusia memproses informasi lewat perbandingan, sehingga angka yang berdiri sendiri sulit dinilai. Membawa dampak masa depan ke masa kini adalah teknik lain, yaitu visualisasi untuk pilihan berjangka panjang.",
+        "evidence_quote": "Menampilkan angka tunggal yang terisolasi sering kali membuat otak kesulitan memahami nilainya secara riil.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Brosur tabungan pendidikan memajang rumus bunga majemuk lengkap dengan r dan n. Banyak orang tua membacanya, lalu pergi tanpa bayangan apa pun. Tambahan mana yang paling menjembatani masalah ini?",
+        "options": [
+          "Tabel nilai rumus untuk beberapa tingkat bunga yang berbeda",
+          "Keterangan bahwa bunga majemuk tumbuh secara eksponensial",
+          "Contoh setoran per bulan dan kebutuhan yang bisa dibayar kelak",
+          "Penjelasan arti setiap huruf dalam rumus beserta satuannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Otak sulit membayangkan bunga dan waktu yang bekerja secara eksponensial, jadi masa depan perlu dibuat konkret. Menjelaskan huruf dalam rumus menambah pengetahuan, tetapi hasil akhirnya bagi keluarga itu tetap kabur.",
+        "evidence_quote": "\"Jika kamu menabung Rp500.000 per bulan mulai sekarang, kamu bisa mengumpulkan uang muka rumah dalam waktu 10 tahun.\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan mengambil asuransi berpremi termurah, lalu kewalahan membayar biaya berobat. Rekannya mengambil yang termahal, padahal hampir tidak pernah ke dokter. Informasi apa yang paling membantu keduanya saat memilih?",
+        "options": [
+          "Keterangan paket mana yang paling banyak dipilih rekan kerja",
+          "Rincian isi polis dalam istilah asuransi yang lebih lengkap",
+          "Daftar paket lain di luar pilihan yang disediakan kantor",
+          "Perkiraan pengeluaran tiap paket menurut pola berobat mereka"
+        ],
+        "answer_index": 3,
+        "explanation": "Keduanya memilih dari harga premi karena sulit memprediksi seberapa sering mereka akan sakit. Alat yang memproyeksikan riwayat pengobatan ke tiap paket membuat akibat pilihannya terlihat, sedangkan pilihan rekan kerja belum tentu sesuai dengan pola mereka.",
+        "evidence_quote": "Sistem ini secara otomatis memproyeksikan pengeluaran kesehatan dari rekam medis tahun lalu ke dalam ketiga paket yang tersedia",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aplikasi sepeda listrik sudah mengubah tulisan \"baterai 20%\" menjadi \"cukup untuk 15 km lagi\". Tim ingin membuat pemetaannya lebih lengkap lagi. Fitur mana yang paling sesuai?",
+        "options": [
+          "Menampilkan sisa baterai sampai dua angka desimal di samping jarak",
+          "Mengubah warna angka jarak menjadi merah saat baterai mulai menipis",
+          "Mencocokkan sisa jarak dengan rute dan menjadwalkan tempat isi daya",
+          "Menambahkan jarak tempuh dalam satuan meter di bawah angka kilometer"
+        ],
+        "answer_index": 2,
+        "explanation": "Pemetaan yang lebih lengkap menghubungkan sisa baterai dengan tujuan pengendara, lalu langsung menyiapkan perhentiannya. Warna merah membuat angka lebih mencolok, tetapi belum memberi tahu apakah pengendara akan sampai di tujuan.",
+        "evidence_quote": "Jika tujuan melampaui sisa baterai, sistem otomatis menjadwalkan perhentian di stasiun pengisian daya terdekat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Uang kopi Rp40.000 per hari yang disetor tiap awal tahun dengan bunga 6% menjadi sekitar Rp569 juta dalam 20 tahun. Kalau yang disisihkan hanya Rp20.000 per hari dan syarat lainnya sama, berapa hasilnya?",
+        "options": [
+          "Sekitar Rp285 juta",
+          "Sekitar Rp146 juta",
+          "Sekitar Rp427 juta",
+          "Sekitar Rp142 juta"
+        ],
+        "answer_index": 0,
+        "explanation": "Tabungan per tahun turun dari Rp14,6 juta menjadi Rp7,3 juta. Dalam rumusnya, jumlah itu dikalikan faktor bunga yang sama, jadi hasilnya ikut menjadi separuh. Angka Rp146 juta muncul kalau kamu hanya menjumlahkan setoran dan melupakan bunganya.",
+        "evidence_quote": "dalam 20 tahun nilainya bisa mencapai sekitar Rp569 juta.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pengelola tempat kebugaran mencoba empat perubahan pada halaman pendaftarannya. Perubahan mana yang merupakan pemetaan (mapping)?",
+        "options": [
+          "Mencentang paket tahunan sejak awal agar calon anggota tinggal lanjut",
+          "Mengurangi jumlah paket yang tampil di layar dari dua belas menjadi tiga",
+          "Memberi tanda terlaris pada paket yang paling banyak diambil anggota lain",
+          "Menampilkan biaya per kunjungan sesuai kebiasaan datang calon anggota"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemetaan menghubungkan pilihan dengan hasil yang akan dirasakan, di sini biaya dibandingkan dengan seberapa sering layanannya dipakai. Mengurangi jumlah paket memudahkan proses memilih, tetapi akibat tiap paket tetap belum terlihat.",
+        "evidence_quote": "gagal memetakan seberapa sering mereka benar-benar menggunakan layanan tersebut dibandingkan dengan biaya yang dikeluarkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sekolah menawarkan 40 kegiatan dan hanya mencantumkan namanya. Kepala sekolah berkata, \"Siswa kami benar-benar bebas memilih.\" Apa kelemahan pernyataan itu?",
+        "options": [
+          "Siswa baru benar-benar bebas kalau jumlah kegiatannya ditambah",
+          "Siswa belum bebas karena semua kegiatan ditentukan pihak sekolah",
+          "Siswa baru benar-benar bebas kalau kegiatannya dibagi per kelompok",
+          "Siswa sebenarnya menebak karena belum tahu hasil tiap kegiatan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kebebasan memilih menjadi kurang berarti saat orang tidak tahu apa yang akan ia dapat dari tiap pilihan. Menambah jumlah kegiatan tidak menolong, karena yang belum tersedia adalah gambaran hasilnya.",
+        "evidence_quote": "jika mereka tidak tahu apa hasil dari pilihan-pilihan tersebut, mereka sebenarnya sedang menebak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keputusan mana yang paling terhambat oleh jeda waktu antara pilihan dan hasilnya?",
+        "options": [
+          "Mulai menjaga pola makan selagi badan masih terasa bugar",
+          "Menilai peluang menang undian yang sangat kecil",
+          "Membandingkan isi bersih dua kemasan gula pasir",
+          "Memilih kamera berdasarkan jumlah megapikselnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Manfaat menjaga pola makan sering baru terlihat bertahun-tahun kemudian, sehingga sulit memotivasi diri sekarang. Megapiksel juga menyulitkan pemetaan, tetapi sebabnya angka teknis yang belum diterjemahkan ke pengalaman.",
+        "evidence_quote": "sering kali baru terlihat bertahun-tahun kemudian, sehingga sulit memotivasi diri di saat sekarang",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/08_menyederhanakan-pilihan-yang-kompleks.html": [
+      {
+        "question": "Sebuah toko teh menambah variannya dari 8 menjadi 40. Pengunjung berdiri lebih lama di depan rak, tetapi penjualan justru turun. Penjelasan mana yang paling sesuai?",
+        "options": [
+          "Banyaknya varian membuat teh di toko itu tampak kurang eksklusif",
+          "Beban menilai pilihan terlalu besar sehingga keputusan ditunda",
+          "Varian baru membuat pembeli sulit mengenali teh yang biasa dibeli",
+          "Rincian tiap varian kurang lengkap sehingga pembeli sulit yakin"
+        ],
+        "answer_index": 1,
+        "explanation": "Ini gejala choice overload: makin banyak pilihan, makin besar usaha untuk menilainya, dan ujungnya sering penundaan. Menambah rincian tiap varian malah menambah informasi yang harus diproses.",
+        "evidence_quote": "semakin besar usaha kognitif yang diperlukan untuk mengevaluasinya, yang sering kali berujung pada penundaan keputusan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Situs ponsel menampilkan 12 ponsel dengan 5 atribut per ponsel. Setelah dirombak, situs itu menampilkan 6 ponsel dengan 12 atribut per ponsel. Apa yang terjadi pada total informasi yang harus diproses pembeli?",
+        "options": [
+          "Naik dari 17 menjadi 18",
+          "Turun dari 60 menjadi 30",
+          "Turun dari 72 menjadi 60",
+          "Naik dari 60 menjadi 72"
+        ],
+        "answer_index": 3,
+        "explanation": "Total informasi dihitung dari jumlah pilihan dikali jumlah atribut: 12 × 5 = 60, lalu 6 × 12 = 72. Jumlah ponselnya memang tinggal separuh, tetapi tambahan atribut membuat bebannya malah bertambah.",
+        "evidence_quote": "Kompleksitas sering kali juga datang dari jumlah informasi yang harus dibaca pada setiap pilihan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Toko mebel daring membagi ratusan barangnya ke dalam kategori Lini Cetak, Lini Rakit, dan Lini Pengecatan. Pembeli yang mencari meja belajar tersesat. Apa yang keliru dari pembagian ini?",
+        "options": [
+          "Kategorinya mengikuti cara kerja pabrik",
+          "Kategorinya belum disertai rating untuk tiap barang",
+          "Kategorinya muncul sebelum pembeli memakai filter",
+          "Kategorinya terlalu sedikit untuk ratusan barang"
+        ],
+        "answer_index": 0,
+        "explanation": "Kategori menolong kalau sesuai dengan sudut pandang pengguna, misalnya menurut barang yang ia cari. Kategori yang muncul sebelum filter sudah tepat, karena penyaringan adalah langkah sesudahnya.",
+        "evidence_quote": "Hindari pengelompokan berdasarkan proses produksi internal perusahaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aplikasi resep membagi 300 resepnya ke dalam enam kelompok. Jumlah resep dan isi tiap resep tidak berubah, tetapi pengguna lebih cepat menemukan yang dicari. Mengapa?",
+        "options": [
+          "Pengguna membandingkan semua resep satu per satu dengan urutan yang tetap",
+          "Pengguna membaca keterangan yang lebih singkat pada setiap resep di daftar",
+          "Pengguna cukup menimbang enam kelompok, lalu mengabaikan yang tidak perlu",
+          "Pengguna menerima saran resep yang disusun dari kebiasaan memasaknya"
+        ],
+        "answer_index": 2,
+        "explanation": "Kategori bekerja seperti peta mental, sebuah bentuk chunking: yang diproses lebih dulu adalah beberapa kelompok besar. Saran dari kebiasaan pengguna juga menyederhanakan pilihan, tetapi itu cara kerja sistem rekomendasi.",
+        "evidence_quote": "Alih-alih memproses 100 item individual, pengguna cukup memproses 5 kategori besar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu mencari kamar kos di antara puluhan iklan. Cara mana yang mengikuti pola Elimination by Aspects?",
+        "options": [
+          "Mengambil tiga kos yang paling populer, lalu membandingkan rinciannya",
+          "Mencoret yang melewati anggaran, lalu mencoret yang jauh dari kampus",
+          "Membagi iklan menurut wilayah, lalu membaca iklan di setiap kelompok",
+          "Memberi skor pada setiap aspek, lalu mengambil kos dengan jumlah tertinggi"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam teori Amos Tversky ini, orang menyingkirkan opsi yang gagal memenuhi kriteria minimum, satu kriteria demi satu kriteria. Pada cara skor, tidak ada kos yang disingkirkan bertahap, karena semuanya dinilai lalu dijumlahkan.",
+        "evidence_quote": "mengeliminasi opsi yang tidak memenuhi kriteria minimum satu per satu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi menyaring polis asuransi menurut anggaran, jenis pertanggungan, dan rating. Ternyata masih ada 45 polis yang lolos. Apa langkah berikutnya yang paling tepat?",
+        "options": [
+          "Mengulang ketiga saringan dengan batas yang sama",
+          "Menambah rincian agar beda tiap polis terlihat",
+          "Menampilkan tiga polis saja di layar",
+          "Menampilkan ke-45 polis mulai dari premi termurah"
+        ],
+        "answer_index": 2,
+        "explanation": "Lolos saringan belum berarti ringan untuk dipilih, sebab 45 pilihan tetap bisa memicu choice overload, apa pun urutannya. Menambah rincian terdengar membantu, tetapi jumlah informasi yang harus diproses malah naik.",
+        "evidence_quote": "Dari polis yang lolos, tampilkan hanya 3 di layar untuk menghindari *choice overload*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aplikasi tiket hanya menampilkan empat bus, tetapi tiap bus memuat dua puluh baris keterangan. Pengguna masih mengeluh lelah membaca. Perbaikan mana yang paling mengena?",
+        "options": [
+          "Filter harga ditambahkan, agar pengguna cepat mencoret bus yang mahal",
+          "Jumlah bus dikurangi menjadi tiga, agar perbandingannya lebih pendek",
+          "Bus dibagi menurut perusahaan, agar pengguna mulai dari satu kelompok",
+          "Harga dan jam berangkat di atas, sisanya dibuka lewat tombol rincian"
+        ],
+        "answer_index": 3,
+        "explanation": "Beban di sini datang dari banyaknya informasi per pilihan, jadi obatnya hierarki informasi: yang terpenting dulu, detail menyusul saat diminta. Mengurangi satu bus tetap menyisakan enam puluh baris untuk dibaca.",
+        "evidence_quote": "Detail teknis yang rumit bisa disembunyikan di balik tombol \"Lihat Selengkapnya\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karyawan sebuah kantor bingung menghadapi 60 instrumen investasi pensiun. Kantor lalu menawarkan Target-Date Funds. Apa yang berubah dalam cara mereka memilih?",
+        "options": [
+          "Mereka cukup menentukan tahun pensiun, lalu sistem mengurus isinya",
+          "Mereka menyaring instrumen satu per satu menurut batas risiko sendiri",
+          "Mereka tidak menentukan apa pun karena sistem memilih tahun pensiunnya",
+          "Mereka tetap memilih instrumen, tetapi rinciannya dibuka secara bertahap"
+        ],
+        "answer_index": 0,
+        "explanation": "Pertanyaan yang rumit diganti dengan pertanyaan yang bisa dijawab karyawan, yaitu kapan ia berencana pensiun. Keputusan itu tetap di tangannya, sedangkan urusan saham dan obligasi dikelola di balik layar.",
+        "evidence_quote": "karyawan cukup memilih tahun kapan mereka berencana pensiun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Layanan musik menyodorkan daftar \"Karena kamu mendengarkan lagu ini\". Mengapa memilih dari daftar itu terasa lebih ringan daripada mencari sendiri di antara jutaan lagu?",
+        "options": [
+          "Pendengar mencoret lagu satu per satu menurut syarat yang ia tetapkan",
+          "Pendengar melihat pilihan mayoritas sehingga tidak takut salah pilih",
+          "Pendengar menelusuri kategori besar sebelum sampai pada satu lagu",
+          "Pendengar tinggal mengenali lagu yang menarik dari saran yang ada"
+        ],
+        "answer_index": 3,
+        "explanation": "Rekomendasi mengubah pencarian yang melelahkan menjadi pengenalan yang lebih mudah. Rasa aman karena mengikuti pilihan mayoritas datang dari label seperti terpopuler, sedangkan daftar ini disusun dari kebiasaan si pendengar.",
+        "evidence_quote": "mengubah proses pencarian yang melelahkan menjadi proses pengenalan yang jauh lebih mudah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengguna sudah menyaring paket internet menjadi empat dan paham isi masing-masing. Ia masih ragu karena takut menyesal. Elemen mana yang paling langsung menjawab keraguan itu?",
+        "options": [
+          "Tanda paling banyak dipilih pada satu paket",
+          "Filter harga tambahan di atas daftar paket",
+          "Tombol rincian teknis pada setiap paket",
+          "Judul kategori baru untuk keempat paket"
+        ],
+        "answer_index": 0,
+        "explanation": "Label rekomendasi atau terpopuler memberi panduan sosial yang mengurangi kekhawatiran salah pilih. Tombol rincian berguna bagi orang yang belum paham isinya, padahal pengguna ini sudah paham.",
+        "evidence_quote": "memberi panduan sosial yang mengurangi kekhawatiran salah pilih",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/09_struktur-insentif-dan-salience-membuat-yang-penting-menjadi-terlihat.html": [
+      {
+        "question": "Karyawan yang naik kendaraan umum mendapat bonus Rp150.000 per bulan, yang dilebur ke dalam gaji tanpa keterangan. Setelah setengah tahun, kebiasaan mereka tidak berubah. Langkah mana yang paling menjawab masalahnya?",
+        "options": [
+          "Memunculkan nilai bonus di ponsel setiap kali mereka naik bus",
+          "Menaikkan bonus menjadi dua kali lipat mulai bulan depan",
+          "Menjumlahkan bonus setahun lalu meleburnya ke gaji Desember",
+          "Mengganti bonus dengan potongan gaji yang dilebur setiap bulan"
+        ],
+        "answer_index": 0,
+        "explanation": "Insentif yang tidak terlihat sama saja dengan tidak ada, jadi nilainya perlu ditonjolkan saat orang bertindak. Melipatgandakan bonus terdengar kuat, tetapi tanpa keterangan jumlah itu tetap tersembunyi di dalam gaji.",
+        "evidence_quote": "Insentif yang tidak terlihat (not salient) sama saja dengan insentif yang tidak ada.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Alat bantu mana yang bekerja dengan cara yang paling mirip sensor parkir mobil?",
+        "options": [
+          "Poster di dinding yang memuat sudut duduk yang dianjurkan",
+          "Laporan mingguan tentang berapa lama kamu duduk membungkuk",
+          "Gelang yang bergetar makin cepat saat dudukmu makin bungkuk",
+          "Buku saku berisi jarak yang disarankan antara mata dan layar"
+        ],
+        "answer_index": 2,
+        "explanation": "Sensor parkir memberi tanda yang makin kuat pada saat kejadian, sehingga Sistem 1 langsung bereaksi tanpa berpikir panjang. Poster dan buku saku mengharuskan kamu mengingat dan mengukur sendiri dengan Sistem 2.",
+        "evidence_quote": "yang semakin cepat langsung memicu Sistem 1 kamu tanpa perlu berpikir panjang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam rumus utilitas yang didiskon, β adalah faktor present bias. Kalau β seseorang sangat kecil, perilaku apa yang paling mungkin terlihat?",
+        "options": [
+          "Ia baru tergerak kalau hadiah itu ditampilkan dengan warna mencolok",
+          "Ia memilih hadiah kecil hari ini daripada hadiah besar tahun depan",
+          "Ia menilai hadiah hari ini dan hadiah tahun depan sama besarnya",
+          "Ia menunda hadiah hari ini demi hadiah yang lebih besar tahun depan"
+        ],
+        "answer_index": 1,
+        "explanation": "β mengalikan semua manfaat di masa depan. Kalau nilainya sangat kecil, manfaat nanti hampir tidak punya bobot sehingga imbalan sekarang menang. Menunda demi hadiah yang lebih besar justru menuntut masa depan yang masih berbobot.",
+        "evidence_quote": "hampir tidak memiliki berat dalam pengambilan keputusan kita saat ini",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Banyak perokok sudah tahu bahwa rokok berbahaya. Lalu apa yang ditambahkan oleh gambar paru-paru hitam di bungkusnya?",
+        "options": [
+          "Akibat di masa depan terasa menonjol saat ini",
+          "Biaya tambahan yang langsung dibayar saat membeli",
+          "Informasi baru tentang penyakit yang belum dikenal",
+          "Dorongan untuk menyamai perokok lain yang berhenti"
+        ],
+        "answer_index": 0,
+        "explanation": "Imbalan atau hukuman yang masih jauh cenderung dinilai lebih rendah daripada yang terjadi sekarang. Gambar itu menampilkan akibatnya di depan mata, meski pengetahuan pembacanya tidak bertambah.",
+        "evidence_quote": "adalah upaya membuat konsekuensi masa depan menjadi **salient** saat ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu menghabiskan Rp300.000 hadiah undian untuk karaoke semalam. Minggu lalu ia sangat irit dengan Rp300.000 dari kerja lembur. Gejala apa yang paling pas menggambarkan perbedaan ini?",
+        "options": [
+          "Akuntansi mental",
+          "Loss aversion",
+          "Bias masa kini",
+          "Umpan balik sosial"
+        ],
+        "answer_index": 0,
+        "explanation": "Nilai uangnya sama, tetapi label di kepalanya berbeda: uang temuan dan uang hasil jerih payah. Bias masa kini menyangkut kapan imbalan diterima, padahal kedua uang ini sama-sama sudah ada di tangannya.",
+        "evidence_quote": "Kita memperlakukan uang secara berbeda tergantung \"label\" atau \"wadah\" mentalnya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah kedai kopi ingin mengurangi gelas kertas. Pilihannya: potongan Rp2.000 bagi yang membawa gelas sendiri, atau biaya Rp2.000 untuk setiap gelas kertas. Cara mana yang cenderung lebih efektif, dan mengapa?",
+        "options": [
+          "Potongan harga, karena hadiah terasa lebih menarik daripada biaya",
+          "Hasil keduanya sama, karena nilai uangnya sama-sama Rp2.000",
+          "Biaya gelas, karena kehilangan uang terasa lebih menyakitkan",
+          "Biaya gelas, karena nilai uangnya lebih besar daripada potongan"
+        ],
+        "answer_index": 2,
+        "explanation": "Karena loss aversion, membayar Rp2.000 terasa lebih berat daripada melewatkan potongan Rp2.000. Nilainya memang sama, tetapi otak memproses kerugian secara berbeda dari keuntungan yang terlewat.",
+        "evidence_quote": "rasanya jauh lebih menyakitkan ketimbang melewatkan diskon dengan nilai yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap tanggal 1, tiap karyawan menerima satu angka pemakaian kertasnya bulan lalu, berwarna merah besar, lengkap dengan rata-rata rekan sekantor. Kebiasaan mencetak mereka tetap sama. Bagian mana yang paling perlu diperbaiki?",
+        "options": [
+          "Pembandingnya, supaya karyawan melihat pemakaian orang lain",
+          "Waktunya, supaya tanda muncul ketika dokumen hendak dicetak",
+          "Isinya, supaya rincian yang tidak perlu lebih dulu dibuang",
+          "Tampilannya, supaya angka lebih menarik perhatian karyawan"
+        ],
+        "answer_index": 1,
+        "explanation": "Warna, satu angka utama, dan pembanding sosial sudah ada, sedangkan umpan baliknya datang lama setelah keputusan mencetak diambil. Sebulan kemudian, efeknya sudah terlambat.",
+        "evidence_quote": "Informasi penting sebaiknya disodorkan tepat saat keputusan diambil.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Langganan setahun seharga Rp600.000 dipotong Rp235.000. Di kartu harga tertulis besar: \"Hanya Rp1.000 per hari\". Apa yang berubah karena tulisan harian itu?",
+        "options": [
+          "Cara bayarnya, karena tagihan setahun dipecah menjadi harian",
+          "Besar hematnya, karena potongan bertambah melebihi Rp235.000",
+          "Dasar hitungannya, karena Rp1.000 berasal dari Rp600.000 setahun",
+          "Kesan beratnya, sedangkan yang dibayar tetap Rp365.000 setahun"
+        ],
+        "answer_index": 3,
+        "explanation": "Ini reframing (membingkai ulang): Rp365.000 dibagi 365 hari menjadi Rp1.000, sehingga harganya terasa ringan. Total yang kamu bayar dan besar potongannya tidak berubah.",
+        "evidence_quote": "Angka harian itulah yang membuat harga terasa ringan, padahal total yang dibayar tetap Rp900.000 per tahun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aplikasi mobil listrik sudah memakai warna hijau dan merah serta menampilkan sisa jarak tempuh. Tim kini ingin memanfaatkan dorongan reputasi. Fitur mana yang paling sesuai?",
+        "options": [
+          "Bunyi pujian setiap kali pengemudi melaju dengan hemat",
+          "Jumlah rupiah yang dihemat hari itu dengan angka besar",
+          "Grafik hemat energi pengemudi itu dari minggu ke minggu",
+          "Skor hemat energi yang disandingkan dengan pengemudi sekota"
+        ],
+        "answer_index": 3,
+        "explanation": "Dorongan reputasi muncul saat seseorang melihat posisinya di antara orang lain, dan itulah umpan balik sosial. Grafik mingguan juga memberi umpan balik, tetapi pembandingnya hanya diri sendiri.",
+        "evidence_quote": "Bandingkan tingkat efisiensimu dengan pengemudi lain di kota yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Produsen camilan memindahkan tabel gizi berisi empat belas angka kecil ke bagian depan kemasan. Pembeli tetap melewatkannya. Perubahan mana yang paling mungkin membuat informasinya tertangkap?",
+        "options": [
+          "Tabel dilengkapi persentase kebutuhan gizi harian",
+          "Tabel dicetak di sisi depan dan belakang kemasan",
+          "Tabel disertai petunjuk cara membaca angkanya",
+          "Tabel diganti satu tanda hijau, kuning, atau merah"
+        ],
+        "answer_index": 3,
+        "explanation": "Tanda warna membuang rincian yang mengganggu dan menonjolkan satu pesan utama, sehingga cepat tertangkap Sistem 1. Persentase dan petunjuk memperjelas tabel, tetapi pembeli jadi harus membaca lebih banyak.",
+        "evidence_quote": "Sistem \"Traffic Light\" (Hijau, Kuning, Merah) di bagian depan kemasan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_nudge-vs-sludge-etika-dalam-desain.html": [
+      {
+        "question": "Sebuah perpustakaan mencoba empat cara untuk mengubah perilaku pengunjung. Cara mana yang memenuhi pengertian nudge?",
+        "options": [
+          "Membayar Rp50.000 untuk setiap buku sains yang selesai dibaca",
+          "Memajang buku sains di rak setinggi mata dekat pintu masuk",
+          "Mewajibkan surat bermeterai bagi anggota yang ingin berhenti",
+          "Melarang peminjaman komik sampai satu buku sains selesai dibaca"
+        ],
+        "answer_index": 1,
+        "explanation": "Nudge mengarahkan perilaku tanpa melarang opsi dan tanpa mengubah insentif ekonomi secara berarti. Bayaran Rp50.000 mungkin mendorong orang membaca, tetapi caranya lewat uang, sehingga tidak masuk pengertian ini.",
+        "evidence_quote": "mengubah perilaku orang secara terprediksi tanpa melarang opsi apa pun atau mengubah insentif ekonomi mereka secara berarti",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aplikasi belanja membuat pembelian yang merugikan penggunanya selesai dalam satu ketukan. Desainernya berkata, \"Ini nudge, karena gesekannya hampir nol.\" Apa kelemahan alasan itu?",
+        "options": [
+          "Mengurangi gesekan hanya boleh dilakukan pada layanan yang gratis",
+          "Menyebutnya nudge baru tepat kalau penggunanya menerima imbalan uang",
+          "Mempermudah orang melakukan hal yang merugikan juga termasuk sludge",
+          "Menyebutnya nudge baru tepat kalau ada langkah tambahan untuk berpikir"
+        ],
+        "answer_index": 2,
+        "explanation": "Gesekan saja tidak cukup untuk menilai, karena arah dan tujuannya ikut menentukan. Sludge sering berupa hambatan berlebih, tetapi pengertiannya juga mencakup jalan yang dibuat terlalu mudah menuju hal yang merugikan.",
+        "evidence_quote": "atau mempermudah mereka melakukan hal yang merugikan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Aplikasi belajar menaruh latihan soal di urutan teratas karena memang membantu nilai penggunanya. Melewatinya cukup satu ketukan. Di layar tertulis bahwa urutan itu acak. Prinsip etis mana yang dilanggar?",
+        "options": [
+          "Mengabaikan dorongan harus semudah mengikutinya",
+          "Dorongan harus bermanfaat bagi orang yang diarahkan",
+          "Pengguna harus bisa melihat bahwa ia diarahkan",
+          "Dorongan tidak boleh mengubah urutan pilihan yang ada"
+        ],
+        "answer_index": 2,
+        "explanation": "Dorongannya bermanfaat dan mudah dilewati, jadi kesejahteraan pengguna dan kemudahan opt-out terpenuhi. Yang gagal adalah transparansi, karena keterangan \"acak\" menipu. Tindakan mengatur urutannya tetap boleh, seperti menaruh buah di tingkat mata.",
+        "evidence_quote": "Pengguna harus bisa melihat bahwa mereka sedang diarahkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam rapat, seorang manajer berkata, \"Taktik ini cuma jalan kalau pelanggan tidak tahu cara kerjanya.\" Penilaian mana yang paling sesuai dengan The Publicity Test?",
+        "options": [
+          "Taktik itu kemungkinan besar sludge",
+          "Taktik itu belum bisa dinilai sebelum ada keluhan pelanggan",
+          "Taktik itu wajar karena nudge memang bekerja diam-diam",
+          "Taktik itu etis selama pelanggan bisa keluar dengan satu klik"
+        ],
+        "answer_index": 0,
+        "explanation": "Ujiannya sederhana: apakah kamu nyaman kalau strateginya dimuat di halaman depan surat kabar? Jalan keluar satu klik memang perlu, tetapi taktik yang harus disembunyikan agar berhasil tetap gagal dalam ujian ini.",
+        "evidence_quote": "Jika kamu merasa perlu menyembunyikan taktikmu agar berhasil, itu kemungkinan besar adalah *sludge*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu membeli satu tiket konser. Di halaman pembayaran sudah ada biaya perlindungan tiket Rp15.000 yang tidak pernah kamu pilih. Pola apa ini?",
+        "options": [
+          "Pre-filling",
+          "Confirmshaming",
+          "Roach Motel",
+          "Sneak into Basket"
+        ],
+        "answer_index": 3,
+        "explanation": "Sneak into Basket memasukkan barang atau biaya ke keranjang tanpa persetujuan eksplisit. Pre-filling juga mengisi sesuatu secara otomatis, tetapi yang diisi adalah data yang sudah ada supaya formulir lebih mudah diselesaikan.",
+        "evidence_quote": "ke keranjang belanja secara otomatis tanpa persetujuan eksplisit",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Tawaran sebuah kursus punya dua tombol yang sama besar dan sama mudah ditekan: \"Ya, saya mau maju\" dan \"Tidak, saya puas begini saja\". Mengapa desain ini tetap tergolong dark pattern?",
+        "options": [
+          "Jalan untuk menolak lebih panjang daripada jalan menerima",
+          "Pilihan untuk menolak sengaja dibuat sulit ditemukan",
+          "Biaya kursusnya ditambahkan sebelum orang menyetujuinya",
+          "Kata-katanya membuat orang yang menolak merasa bersalah"
+        ],
+        "answer_index": 3,
+        "explanation": "Ini confirmshaming: tekanannya ada pada bahasa di tombol. Jalan yang mudah dan ukuran tombol yang seimbang memang sudah baik, tetapi belum menghapus rasa bersalah yang sengaja dipancing.",
+        "evidence_quote": "Menggunakan bahasa yang membuat pengguna merasa bersalah jika tidak memilih opsi tertentu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk menghapus akun, pengguna melewati pertanyaan \"Apakah kamu yakin?\", halaman survei, lalu surel verifikasi yang baru dikirim setelah 24 jam. Bagian mana yang hanya memperlambat proses?",
+        "options": [
+          "Jeda 24 jam dan pertanyaan konfirmasi",
+          "Halaman survei dan jeda 24 jam",
+          "Pertanyaan konfirmasi dan surel verifikasi",
+          "Pertanyaan konfirmasi dan halaman survei"
+        ],
+        "answer_index": 1,
+        "explanation": "Survei dan jeda 24 jam tidak diperlukan untuk menghapus akun dan hanya memperlambat prosesnya. Yang dipersoalkan pada surel verifikasi adalah penundaan pengirimannya.",
+        "evidence_quote": "Keduanya hanya ditambahkan agar proses penghapusan berjalan lambat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Formulir beasiswa daerah tebalnya empat belas halaman, dan banyak siswa yang berhak menyerah di tengah jalan. Perbaikan mana yang mengikuti solusi nudge untuk kasus seperti ini?",
+        "options": [
+          "Memasang poster yang mengajak siswa lebih gigih mengisinya",
+          "Mengisi otomatis kolom yang datanya sudah dimiliki pemerintah",
+          "Menambah uang saku bagi siswa yang menyelesaikan formulirnya",
+          "Memperpanjang batas waktu untuk mengisi formulir yang sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Masalahnya ada pada kerumitan formulir, jadi solusinya mengurangi gesekan itu lewat pre-filling. Waktu yang lebih panjang terdengar meringankan, tetapi keempat belas halamannya tetap harus diisi sendiri.",
+        "evidence_quote": "solusi *nudge* diterapkan dengan mengisi data secara otomatis (*pre-filling*) menggunakan data pajak yang sudah ada",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah situs berita ingin memperbaiki permintaan izin cookies agar menjadi nudge yang etis. Rancangan mana yang paling tepat?",
+        "options": [
+          "Tombol menerima dibuat mencolok, dengan tautan penjelasan di bawahnya",
+          "Tombol mengatur dibuat mencolok, dan tombol menerima ada di menu lain",
+          "Tombol menerima dan tombol mengatur tampil setara di layar pertama",
+          "Tombol menerima tampil sendiri, dan cookies bisa dihapus lewat menu"
+        ],
+        "answer_index": 2,
+        "explanation": "Kuncinya bobot visual yang seimbang sejak awal, sehingga tidak ada pilihan yang harus dicari. Tautan penjelasan menambah keterangan, tetapi tombol menerima tetap jauh lebih mencolok daripada pilihan lainnya.",
+        "evidence_quote": "dengan bobot visual yang seimbang sejak awal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu merancang dompet digital untuk orang yang baru pertama memakainya. Pengaturan bawaan mana yang paling sesuai dengan tanggung jawab etis seorang choice architect?",
+        "options": [
+          "Pemberitahuan transaksi aktif dan batas belanja harian rendah",
+          "Berbagi data dengan mitra aktif supaya promonya lebih sesuai",
+          "Langganan premium aktif supaya semua fitur bisa langsung dicoba",
+          "Batas belanja harian tertinggi supaya transaksi tidak tertolak"
+        ],
+        "answer_index": 0,
+        "explanation": "Pilihan standar seharusnya paling aman dan menguntungkan bagi pengguna awam. Fitur premium dan promo tampak menyenangkan, tetapi pengguna baru jadi berlangganan atau membagikan data tanpa pernah memilihnya.",
+        "evidence_quote": "memastikan pilihan standar selalu menjadi opsi paling aman dan menguntungkan bagi pengguna awam",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_studi-kasus-kesehatan-keuangan-dan-lingkungan.html": [
+      {
+        "question": "Seorang peneliti ingin memeriksa pengaruh pilihan standar pada jumlah peserta program sumbangan karyawan. Pasangan mana yang mengikuti cara perbandingan donor organ Jerman dan Austria?",
+        "options": [
+          "Dua kantor yang budayanya mirip dan aturan pendaftarannya sama",
+          "Dua kantor yang budayanya berlawanan dan aturan pendaftarannya sama",
+          "Dua kantor yang budayanya mirip dan aturan pendaftarannya berlawanan",
+          "Dua kantor yang budayanya berlawanan dan aturan pendaftarannya berlawanan"
+        ],
+        "answer_index": 2,
+        "explanation": "Jerman dan Austria mirip secara budaya, sedangkan pilihan standarnya berlawanan, yaitu opt-in dan opt-out. Karena itu selisih partisipasinya dibaca sebagai akibat desain. Kalau budayanya ikut berbeda, sumber selisihnya jadi kabur.",
+        "evidence_quote": "terdapat perbedaan drastis dalam tingkat partisipasi donor organ antarnegara yang secara budaya mirip",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Banyak mahasiswa mendukung daur ulang, tetapi sedikit yang mendaftar jadi relawannya. Kampus lalu mewajibkan jawaban \"Ya\" atau \"Tidak\" di formulir daftar ulang. Lewat cara kerja apa aturan ini bisa menambah pendaftar?",
+        "options": [
+          "Mahasiswa yang tadinya diam kini harus menimbang lalu menjawab",
+          "Mahasiswa yang tadinya ragu kini melihat jawaban mayoritas",
+          "Mahasiswa yang tadinya menolak kini harus memberi alasan",
+          "Mahasiswa yang tadinya diam kini tercatat ikut sejak awal"
+        ],
+        "answer_index": 0,
+        "explanation": "Ini pilihan terpaksa (mandated choice), seperti pada pembaruan SIM di beberapa negara bagian Amerika Serikat. Tidak ada status bawaan, sehingga Sistem 2 harus bekerja. Tercatat ikut sejak awal adalah cara kerja opt-out.",
+        "evidence_quote": "Langkah ini memaksa Sistem 2 (berpikir reflektif) untuk bekerja",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan menolak menabung 3% gaji mulai bulan ini. Ia setuju saat ditawari mulai menabung ketika gajinya naik tahun depan. Mengapa tawaran kedua lebih mudah diterima?",
+        "options": [
+          "Uang itu akan berbunga lebih tinggi karena disetor setelah gaji naik",
+          "Uang itu belum masuk anggaran bulanannya, jadi tidak terasa hilang",
+          "Janji yang ia buat sekarang tidak bisa dibatalkan setelah gaji naik",
+          "Kenaikan gaji membuat uang belanja hari ini terasa kurang menarik"
+        ],
+        "answer_index": 1,
+        "explanation": "Menabung sekarang terasa sebagai kerugian langsung pada uang yang siap dibelanjakan. Save More Tomorrow mengambilnya dari kenaikan gaji mendatang, dan pesertanya tetap boleh keluar kapan saja.",
+        "evidence_quote": "alokasi tabungan diambil dari uang yang belum menjadi bagian dari anggaran bulanan mereka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gaji seseorang Rp5.000.000 dan ia menabung 4%. Lewat program seperti SMarT, gajinya naik 5% dan tabungannya menjadi 6% dari gaji baru. Apa yang terjadi pada uang yang ia bawa pulang?",
+        "options": [
+          "Tetap Rp4.800.000 karena tabungannya ikut naik",
+          "Naik dari Rp4.800.000 menjadi Rp5.040.000",
+          "Turun dari Rp4.800.000 menjadi Rp4.700.000",
+          "Naik dari Rp4.800.000 menjadi Rp4.935.000"
+        ],
+        "answer_index": 3,
+        "explanation": "Gaji barunya Rp5.250.000, dan 6% darinya adalah Rp315.000, jadi sisanya Rp4.935.000. Kenaikan gajinya Rp250.000, lebih besar daripada tambahan tabungannya yang Rp115.000. Angka Rp4.700.000 muncul kalau tabungan 6% dipotong dari gaji lama.",
+        "evidence_quote": "karyawan tidak akan merasakan penurunan jumlah gaji bersih yang biasa mereka bawa pulang",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua karyawan bergaji sama dan selalu mendapat kenaikan yang sama. Yang satu menabung tetap 5%, yang lain ikut SMarT mulai dari 3%. Beberapa tahun kemudian, setoran peserta SMarT lebih besar. Apa pendorongnya?",
+        "options": [
+          "Bagian gajinya yang ditabung dikunci sejak awal",
+          "Rasio tabungannya bertambah pada setiap kenaikan gaji",
+          "Bunga tabungannya lebih tinggi daripada skema biasa",
+          "Setoran awalnya lebih besar sejak bulan pertama"
+        ],
+        "answer_index": 1,
+        "explanation": "Total tabungan dihitung dari gaji dikali rasio tabungan tiap tahun, dan pada SMarT rasionya ikut naik otomatis. Peserta ini justru mulai dari rasio yang lebih kecil, sehingga setoran awal tidak bisa menjelaskan hasilnya.",
+        "evidence_quote": "adalah rasio tabungan yang terus meningkat secara otomatis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kantor ingin karyawan mematikan komputer sebelum pulang. Pesan mana yang memakai cara kerja kartu handuk hotel versi bukti sosial?",
+        "options": [
+          "Satu komputer yang menyala semalaman menghabiskan Rp3.000",
+          "Delapan dari sepuluh orang di lantai ini mematikan komputernya",
+          "Komputermu mati pukul enam kecuali kamu membatalkannya",
+          "Matikan komputermu dan bantu kami menyelamatkan lingkungan"
+        ],
+        "answer_index": 1,
+        "explanation": "Kartu handuk yang berhasil menunjukkan apa yang dilakukan kebanyakan tamu, sehingga orang ingin menyesuaikan diri. Ajakan menyelamatkan lingkungan adalah versi lamanya, yang kurang efektif karena terlalu umum.",
+        "evidence_quote": "menyentuh sisi psikologis manusia yang ingin menyesuaikan diri dengan norma kelompok",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kedai menyingkirkan wadah sedotan plastik dari meja kasir dan hanya memberikannya kalau diminta. Pemakaian sedotan turun tajam. Apa yang mengubah perilaku pembeli?",
+        "options": [
+          "Pembeli kini harus membayar sehingga menghitung untung ruginya",
+          "Pembeli kini tahu bahwa kebanyakan orang sudah berhenti memakainya",
+          "Pembeli kini menerima minuman tanpa sedotan sebagai pilihan standar",
+          "Pembeli kini dilarang memakai sedotan selama minum di dalam kedai"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang sering mengambil barang sekali pakai hanya karena benda itu ada di depan mata. Setelah pilihan standarnya diubah, sedotan tetap boleh dipakai tanpa biaya, tetapi orang harus bertindak dulu untuk mendapatkannya.",
+        "evidence_quote": "hanya diberikan apabila pelanggan secara eksplisit memintanya (*by request only*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Stiker \"Tutup Pintu\" sudah dua tahun menempel di ruang berpendingin udara, dan pintunya tetap sering terbuka. Pengelola ingin mencetak ulang stiker yang sama. Mengapa rencana ini kecil peluangnya berhasil?",
+        "options": [
+          "Mata orang sudah terbiasa sehingga stikernya terlewat",
+          "Orang belum menerima alasan lengkap di balik aturannya",
+          "Orang merasa kebebasannya dibatasi oleh tulisan itu",
+          "Orang menunggu rekannya lebih dulu menutup pintu"
+        ],
+        "answer_index": 0,
+        "explanation": "Pengingat yang selalu ada lama-lama diabaikan Sistem 1 secara otomatis. Menambah alasan pun masih sebatas pemberian informasi, sedangkan nudge mengubah pilihan standar atau memberi umpan balik.",
+        "evidence_quote": "mata orang sudah terbiasa melihat stiker tersebut, sehingga Sistem 1 mengabaikannya secara otomatis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Layar di lift sebuah apartemen menampilkan pemakaian air kemarin dan menyandingkannya dengan apartemen sebelah. Pendekatan apa yang dipakai?",
+        "options": [
+          "Komitmen untuk berhemat di masa mendatang",
+          "Pilihan standar yang bekerja secara otomatis",
+          "Umpan balik yang ditambah dorongan sosial",
+          "Pilihan terpaksa yang menuntut satu jawaban"
+        ],
+        "answer_index": 2,
+        "explanation": "Data harian memberi tahu penghuni hasil perilakunya, dan pembandingnya memancing persaingan sehat. Pada pilihan standar, penghematan berjalan tanpa tindakan penghuni, misalnya lewat sensor yang mematikan lampu.",
+        "evidence_quote": "Langkah ini memanfaatkan dorongan sosial dan persaingan sehat.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pengelola kota ingin lebih banyak orang naik bus. Langkah mana yang paling sejalan dengan analogi jalur sepeda yang landai dan rindang?",
+        "options": [
+          "Menutup jalan utama bagi mobil pada jam sibuk",
+          "Menempelkan poster manfaat naik bus di tiap halte",
+          "Memungut biaya dari mobil yang masuk pusat kota",
+          "Membuat haltenya teduh, dekat, dan mudah dicapai"
+        ],
+        "answer_index": 3,
+        "explanation": "Arsitektur pilihan membuat pilihan yang baik mudah dan menyenangkan, sementara mobil tetap boleh dikendarai. Poster baru sebatas pemberian informasi, sedangkan naik busnya sendiri belum menjadi lebih mudah.",
+        "evidence_quote": "sehingga orang-orang secara sukarela beralih, sementara mobil masih boleh dikendarai",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_metodologi-merancang-nudge-basic-framework.html": [
+      {
+        "question": "Sebuah sekolah memulai rancangan nudge untuk perpustakaannya. Rumusan mana yang paling siap dipakai pada tahap Behaviour?",
+        "options": [
+          "Siswa semakin peduli pada kerapian buku di perpustakaan sekolah",
+          "Siswa mengembalikan buku ke raknya sebelum meninggalkan ruangan",
+          "Siswa memahami pentingnya merawat buku selama tahun ajaran ini",
+          "Sekolah memasang tanda panah yang mengarah ke rak pengembalian"
+        ],
+        "answer_index": 1,
+        "explanation": "Tahap ini menuntut tindakan spesifik yang bisa diamati, lengkap dengan pelaku dan konteksnya. Kepedulian dan pemahaman masih terlalu abstrak, sedangkan tanda panah sudah melompat ke solusi.",
+        "evidence_quote": "mendefinisikan masalah dalam bentuk **perilaku nyata** sebelum mencari solusi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim menetapkan target agar warga memilah sampah dapur setiap pagi. Rapat berikutnya langsung memilih stiker lucu untuk tong sampah. Menurut urutan BASIC, apa yang seharusnya dikerjakan sebelum memilih stiker?",
+        "options": [
+          "Mencari tahu mengapa warga belum memilah sampahnya",
+          "Menguji stikernya pada sebagian warga lebih dahulu",
+          "Menyusun jadwal untuk memantau efek stikernya",
+          "Memastikan stikernya tidak merugikan warga"
+        ],
+        "answer_index": 0,
+        "explanation": "Setelah perilaku sasaran jelas, tahap berikutnya adalah Analysis, yaitu memahami hambatan yang ada. Pengujian memang penting, tetapi tempatnya sesudah strategi dipilih.",
+        "evidence_quote": "langkah berikutnya adalah memahami alasan masyarakat belum melakukannya saat ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari 1.000 orang yang mulai mendaftar kursus daring, hanya 200 yang selesai. Tim ingin tahu di layar mana orang-orang itu berhenti. Alat apa yang paling cocok?",
+        "options": [
+          "Audit kognitif",
+          "Friction vs. Fuel",
+          "Randomized Controlled Trial",
+          "Peta perjalanan pengguna"
+        ],
+        "answer_index": 3,
+        "explanation": "Peta perjalanan pengguna menunjukkan titik tempat orang menyerah atau lupa melanjutkan. Audit kognitif memeriksa hal lain, yaitu apakah informasi atau alur keputusannya terlalu rumit bagi pengguna.",
+        "evidence_quote": "Mengidentifikasi titik kritis tempat orang biasanya menyerah atau lupa melanjutkan proses.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Peserta senam kantor ingat jadwalnya dan tahu banyak rekannya ikut. Mereka tetap sering absen karena manfaatnya baru terasa berbulan-bulan lagi. Strategi mana yang paling cocok?",
+        "options": [
+          "Mengurangi pilihan kelas menjadi dua macam",
+          "Mengirim pesan sehari sebelum jadwal senam",
+          "Mengumumkan jumlah rekan yang rutin hadir",
+          "Memberi hadiah kecil setiap kali peserta hadir"
+        ],
+        "answer_index": 3,
+        "explanation": "Manfaat yang terlalu jauh dijawab dengan reward substitution, yaitu insentif jangka pendek. Pengingat dan norma sosial menjawab hambatan lain, yaitu lupa dan tidak tahu apa yang dilakukan orang lain.",
+        "evidence_quote": "| Manfaat terasa terlalu jauh di masa depan | **Reward Substitution** (Insentif jangka pendek). |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim menulis hipotesis: \"Jika kita mengirim pesan sehari sebelum jatuh tempo, peminjam akan cenderung mengembalikan buku tepat waktu.\" Apa yang masih kurang dari hipotesis kerja ini?",
+        "options": [
+          "Perilaku yang diharapkan muncul",
+          "Kelompok yang menjadi pembanding",
+          "Alasan perubahan itu akan berhasil",
+          "Perubahan yang akan dilakukan tim"
+        ],
+        "answer_index": 2,
+        "explanation": "Pola hipotesisnya memuat tiga bagian: apa yang diubah, apa yang akan dilakukan orang, dan karena apa. Kelompok pembanding baru diatur pada tahap pengujian.",
+        "evidence_quote": "*\"Jika kita mengubah [X], maka orang akan cenderung melakukan [Y] karena [Z].\"*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perusahaan air mengirim surat tagihan versi baru kepada seluruh 4.000 pelanggannya. Pembayaran tepat waktu naik 8%, lalu tim menyatakan surat baru itu efektif. Apa kelemahan utama kesimpulan ini?",
+        "options": [
+          "Tidak ada pelanggan bersurat lama sebagai pembanding",
+          "Kenaikan 8% terlalu kecil untuk disebut berhasil",
+          "Jumlah pelanggan yang menerima surat terlalu sedikit",
+          "Surat barunya belum dikirim ulang pada bulan berikutnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam RCT, keberhasilan diukur dari selisih hasil antara kelompok kontrol dan kelompok eksperimen. Tanpa kelompok yang tetap menerima surat lama, selisih itu tidak bisa dihitung, sebesar apa pun kenaikannya.",
+        "evidence_quote": "Keberhasilan diukur dari perbedaan hasil antara kedua kelompok tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah uji, 41% kelompok eksperimen dan 40% kelompok kontrol melakukan perilaku yang diharapkan. Selisihnya tidak signifikan secara statistik. Kesimpulan mana yang tepat?",
+        "options": [
+          "Nudge itu merugikan karena hasilnya hampir sama",
+          "Nudge itu belum terbukti efektif",
+          "Nudge itu efektif karena angkanya lebih tinggi",
+          "Nudge itu siap diperluas ke wilayah yang lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Angka yang lebih tinggi belum cukup, karena selisihnya harus signifikan secara statistik. Perluasan baru dilakukan kalau intervensinya terbukti berhasil. Hasil yang hampir sama pun belum menunjukkan adanya dampak merugikan.",
+        "evidence_quote": "secara statistik signifikan, intervensi *nudge* terbukti efektif",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Tempat sampah yang berbunyi lucu saat diisi membuat pemakaiannya naik 40% pada bulan pertama. Pada bulan keempat angkanya hampir kembali seperti semula. Kegiatan mana pada tahap Change yang dibuat untuk situasi seperti ini?",
+        "options": [
+          "Mengamati efeknya secara berkala",
+          "Menerapkannya di wilayah yang lebih luas",
+          "Memeriksa apakah kebebasan memilih terjaga",
+          "Membagi pemakai menjadi dua kelompok"
+        ],
+        "answer_index": 0,
+        "explanation": "Efektivitas nudge bisa menurun setelah efek kebaruan (novelty effect) hilang, dan pemantauan berkala dibuat untuk melihatnya. Membagi dua kelompok adalah bagian dari pengujian pada tahap Intervention.",
+        "evidence_quote": "Mengamati apakah efektivitas *nudge* menurun seiring berjalannya waktu setelah efek kebaruan (*novelty effect*) mulai hilang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Surat pajak kendaraan diberi kalimat: \"9 dari 10 warga di lingkunganmu membayar pajak tepat waktu.\" Temuan analisis mana yang paling langsung dijawab oleh kalimat ini?",
+        "options": [
+          "Penunggak tidak punya cukup uang untuk membayar",
+          "Penunggak menganggap alur birokrasinya rumit",
+          "Penunggak lupa bahwa pajaknya sudah jatuh tempo",
+          "Penunggak mengira banyak orang lain juga menunggak"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalimat itu memakai norma sosial untuk menjawab anggapan bahwa menunggak itu wajar. Lupa juga ditemukan dalam analisis, tetapi strategi untuk hambatan itu adalah pengingat.",
+        "evidence_quote": "merasa wajar menunggak sebab berasumsi banyak orang lain melakukan hal serupa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Cermin di depan wastafel berhasil membuat karyawan satu kantor mencuci piringnya. Kantor kedua memasang cermin serupa dan tidak ada yang berubah. Pelajaran apa yang paling tepat?",
+        "options": [
+          "Kantor kedua perlu langsung menjadikan cermin itu kebijakan permanen",
+          "Kantor kedua perlu memasang cerminnya lebih lama agar efeknya muncul",
+          "Kantor kedua perlu menganalisis hambatannya sendiri lebih dulu",
+          "Kantor kedua perlu memilih target yang lebih umum daripada cuci piring"
+        ],
+        "answer_index": 2,
+        "explanation": "Solusi yang sukses di satu tempat belum tentu berhasil di tempat lain, karena kondisinya berbeda. Memasang cermin lebih lama tidak menjelaskan mengapa karyawan di sana belum mencuci piringnya, dan penyebab itulah yang dicari pada tahap Analysis.",
+        "evidence_quote": "Solusi yang sukses di satu lingkungan kerja belum tentu memberikan hasil yang sama di tempat lain.",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

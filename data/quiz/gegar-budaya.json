@@ -1,0 +1,1589 @@
+{
+  "book": "gegar-budaya",
+  "chapters": {
+    "content/01_pengantar-gegar-budaya.html": [
+      {
+        "question": "Empat perantau bercerita tentang bulan pertamanya. Cerita mana yang paling menunjukkan inti gegar budaya?",
+        "options": [
+          "\"Aku ragu kapan harus serius dan kapan boleh bercanda dengan rekan di sini\"",
+          "\"Aku kaget karena biaya hidup di sini dua kali lipat dari perkiraanku\"",
+          "\"Aku menangis tiap kali melihat foto keluarga di layar ponselku\"",
+          "\"Aku kecewa karena kamar sewaanku lebih kecil daripada yang ada di foto iklan\""
+        ],
+        "answer_index": 0,
+        "explanation": "Gegar budaya muncul ketika tanda sosial yang biasa memandu interaksi sehari-hari hilang, misalnya kapan harus serius. Menangis melihat foto keluarga adalah rindu rumah, padahal cakupan gegar budaya lebih luas. Kecewa pada kamar dan kaget pada harga tidak menyangkut tanda sosial.",
+        "evidence_quote": "Gegar budaya terjadi karena hilangnya \"tanda-tanda\" (cues) sosial yang biasa kita gunakan dalam interaksi sehari-hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang yang baru pindah negara tetap bisa belanja, naik bus, dan bekerja, tetapi malamnya kehabisan tenaga. Bagaimana analogi pindah dari Windows ke macOS menjelaskan keadaannya?",
+        "options": [
+          "Sistem baru lebih rumit, jadi jumlah tugas hariannya ikut bertambah",
+          "Kebiasaan lama tak lagi berlaku, jadi tugas mudah pun menguras pikiran",
+          "Kemampuan lama terhapus, jadi tugas mudah harus dipelajari dari nol",
+          "Kedua sistem berjalan bersamaan, jadi setiap tugas dikerjakan dua kali"
+        ],
+        "answer_index": 1,
+        "explanation": "Setelah pindah sistem, letak tombol dan pintasan yang kamu hafal berubah. Kamu masih bisa bekerja, jadi kemampuanmu tidak terhapus. Yang bertambah adalah usaha mental untuk tugas sederhana.",
+        "evidence_quote": "Kamu tetap bisa bekerja, tetapi setiap tugas sederhana membutuhkan usaha mental ekstra yang melelahkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua dosen membahas diplomat yang cemas di pos barunya. Dosen pertama memakai pandangan awal Kalervo Oberg, dosen kedua memakai pandangan para ahli psikologi sesudahnya. Apa beda penilaian mereka?",
+        "options": [
+          "Yang pertama melihat karakter yang lemah, yang kedua melihat penyakit pekerjaan",
+          "Yang pertama melihat gejala emosional saja, yang kedua menambahkan gejala fisik",
+          "Yang pertama melihat penyakit pekerjaan, yang kedua melihat transisi yang normal",
+          "Yang pertama melihat transisi yang normal, yang kedua melihat gangguan mental"
+        ],
+        "answer_index": 2,
+        "explanation": "Oberg semula memandang gegar budaya hampir seperti penyakit pekerjaan. Seiring waktu, para ahli melihatnya sebagai proses transisi yang sehat. Gejala fisik sudah masuk dalam pengamatan Oberg sejak tahun 1950-an.",
+        "evidence_quote": "para ahli psikologi mulai melihat gegar budaya sebagai **proses transisi yang sehat dan normal**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pekerja migran menganggap dirinya gagal karena gelisah di negara baru. Lalu ia belajar apa itu gegar budaya. Apa manfaat paling langsung dari pengetahuan itu?",
+        "options": [
+          "Rasa bersalah atas kegelisahannya bisa berkurang",
+          "Isyarat orang setempat bisa lebih mudah ia baca",
+          "Respons siaga di otaknya bisa berhenti menyala",
+          "Perbedaan nilai di sekitarnya bisa terasa mengecil"
+        ],
+        "answer_index": 0,
+        "explanation": "Mengetahui bahwa ini fase yang normal dapat mengurangi rasa bersalah dan kecemasan berlebih. Isyarat budaya dan perbedaan nilainya tetap harus ia hadapi. Kalau rasa tertekannya berat atau menetap, ia tetap perlu membicarakannya dengan tenaga profesional.",
+        "evidence_quote": "Mengetahui hal ini dapat mengurangi rasa bersalah dan kecemasan berlebih.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menghadapi gegar budaya bisa disamakan dengan menarik otot agar menjadi lebih kuat. Keadaan mana yang paling cocok dengan perumpamaan itu?",
+        "options": [
+          "Kamu berhadapan dengan nilai yang bertentangan dan cara pikirmu ikut melentur",
+          "Kamu memegang nilai lamamu lebih erat supaya tidak goyah di tempat baru",
+          "Kamu memaksa badanmu tetap aktif walau tenagamu sudah hampir habis",
+          "Kamu menunda pertemuan dengan nilai yang berbeda sampai mentalmu siap"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang dilatih adalah fleksibilitas mental, dan latihannya terjadi saat kamu menghadapi perbedaan nilai yang mendasar. Memegang nilai lama lebih erat terdengar kuat, tetapi tidak melatih kelenturan. Menunda perbedaan berarti ototnya belum ikut ditarik.",
+        "evidence_quote": "fleksibilitas mental kita diuji saat kita menghadapi perbedaan nilai yang mendasar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ada gambaran sederhana: ketidakpastian sebanding dengan 1 / I, dengan I sebagai jumlah isyarat budaya yang kamu pahami. Kalau I naik dari 10 menjadi 40, apa yang terjadi pada ketidakpastian?",
+        "options": [
+          "Turun menjadi separuh dari semula",
+          "Turun sebanyak 30 satuan dari semula",
+          "Naik menjadi empat kali dari semula",
+          "Turun menjadi seperempat dari semula"
+        ],
+        "answer_index": 3,
+        "explanation": "I menjadi empat kali lipat, sehingga 1 / I tinggal seperempatnya. Angka 30 adalah tambahan isyarat yang dipahami, sedangkan rumusnya memakai perbandingan. Pesannya: makin banyak isyarat yang kamu pahami, makin kecil ketidakpastiannya.",
+        "evidence_quote": "$I$ adalah jumlah informasi atau isyarat budaya yang dipahami",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di hari pertamanya, seorang mahasiswa pertukaran mendadak siaga, seperti siap lari atau melawan, padahal lingkungannya aman. Apa yang paling mungkin memicu respons itu?",
+        "options": [
+          "Otaknya mengingat bahaya dari lingkungan lamanya",
+          "Otaknya terlalu lelah untuk mengenali rasa aman",
+          "Otaknya membaca kesepian sebagai tanda bahaya",
+          "Otaknya membaca ketidakpastian sebagai ancaman"
+        ],
+        "answer_index": 3,
+        "explanation": "Otak manusia membenci ketidakpastian dan menganggapnya ancaman, sehingga respons fight-or-flight (lawan atau lari) menyala. Makin sedikit isyarat budaya yang dipahami, makin tinggi ketidakpastiannya.",
+        "evidence_quote": "Otak manusia membenci ketidakpastian karena dianggap sebagai ancaman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di halte bus di Finlandia, seorang mahasiswa Indonesia mengantre 50 cm di belakang seorang warga. Warga itu bergeser maju dan menoleh dingin. Mahasiswa itu yakin dirinya tidak disukai. Di mana letak salah bacanya?",
+        "options": [
+          "Ia menganggap jaraknya terlalu dekat, padahal di sana itu sudah wajar",
+          "Ia menganggap warga itu menolaknya, padahal jaraknya yang jadi soal",
+          "Ia menganggap warga itu terganggu, padahal warga itu hanya terburu-buru",
+          "Ia menganggap tatapan itu dingin, padahal di sana itu cara menyapa"
+        ],
+        "answer_index": 1,
+        "explanation": "Warga itu memang tidak nyaman, tetapi sebabnya adalah ruang amannya terlanggar. Ukuran ruang personal keduanya berbeda, jadi reaksi terhadap jarak mudah terbaca sebagai rasa tidak suka pada orangnya.",
+        "evidence_quote": "padahal warga lokal tersebut hanya merasa \"ruang amannya\" dilanggar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu risih karena orang di sebelahmu berbicara sangat keras di dalam kereta. Apa hubungan rasa risih itu dengan gegar budaya?",
+        "options": [
+          "Rasa risih itu baru terkait kalau kamu ada di luar negeri",
+          "Rasa risih itu bentuk awal yang kecil dari gegar budaya",
+          "Rasa risih itu penyesuaian yang mengakhiri gegar budaya",
+          "Rasa risih itu urusan sopan santun di luar gegar budaya"
+        ],
+        "answer_index": 1,
+        "explanation": "Perasaan tidak nyaman saat orang berdiri terlalu dekat atau berbicara terlalu keras adalah benih kecil gegar budaya. Jadi kamu bisa mengenali rasanya dari pengalaman sehari-hari, tanpa harus pindah negara dulu.",
+        "evidence_quote": "Perasaan tidak nyaman itulah benih kecil dari gegar budaya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang teman berkata, \"Namanya saja shock. Begitu kagetnya lewat, ya selesai.\" Tanggapan mana yang paling tepat?",
+        "options": [
+          "Ini memang kejutan sesaat, sedangkan yang berlangsung lama adalah rindunya",
+          "Ini proses emosional yang idealnya berujung pada kembalinya identitas lama",
+          "Ini proses emosional yang idealnya berujung pada identitas yang lebih luas",
+          "Ini memang kejutan sesaat, tetapi bisa berulang setiap kali kamu pindah kota"
+        ],
+        "answer_index": 2,
+        "explanation": "Gegar budaya berjalan lebih lama daripada kejutan sesaat. Prosesnya dimulai dari hilangnya kenyamanan terhadap hal yang familiar dan idealnya berakhir pada penemuan identitas baru. Kembali ke identitas lama tidak menggambarkan ujung itu.",
+        "evidence_quote": "berakhir (idealnya) pada penemuan identitas baru yang lebih luas",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_fase-1-tahap-bulan-madu.html": [
+      {
+        "question": "Empat orang bercerita tentang perbedaan budaya di tempat tinggal barunya. Siapa yang paling mungkin berada di Tahap Bulan Madu?",
+        "options": [
+          "\"Perbedaan di sini seru, tiap hari ada saja yang ingin kufoto\"",
+          "\"Perbedaan di sini sudah jarang kupikirkan sejak punya rutinitas\"",
+          "\"Perbedaan di sini masuk akal setelah aku tahu alasannya\"",
+          "\"Perbedaan di sini melelahkan, di kotaku semua lebih praktis\""
+        ],
+        "answer_index": 0,
+        "explanation": "Di tahap ini perbedaan dirayakan sebagai hiburan, dan hal sederhana pun menarik untuk difoto. Memahami alasan di balik perbedaan kurang cocok, sebab norma yang lebih dalam cenderung terabaikan pada tahap ini.",
+        "evidence_quote": "terasa menarik untuk difoto dan diceritakan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tingkat kepuasan digambarkan sebagai (ekspektasi + stimulasi baru) / kesadaran realitas. Awalnya ekspektasi 6, stimulasi 4, kesadaran 2. Lalu kesadaran naik menjadi 5, yang lain tetap. Apa yang terjadi pada kepuasan?",
+        "options": [
+          "Naik dari 2 menjadi 5",
+          "Tetap di angka 5",
+          "Turun dari 5 menjadi 2",
+          "Turun dari 8 menjadi 5"
+        ],
+        "answer_index": 2,
+        "explanation": "Mula-mula 10 / 2 = 5, lalu 10 / 5 = 2. Kesadaran akan realitas adalah pembagi, jadi kepuasan turun saat ia naik meski ekspektasi dan stimulasinya sama. Hasil 8 dan 5 muncul kalau pembaginya keliru dipakai sebagai pengurang.",
+        "evidence_quote": "Selama pembaginya (kesadaran akan realitas sehari-hari) masih rendah, maka tingkat kepuasan akan tetap tinggi.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dari sisi kerja otak, apa yang membuat hari-hari pertama di negara baru terasa begitu menyenangkan?",
+        "options": [
+          "Berkurangnya rangsangan memberi otak waktu istirahat",
+          "Banyaknya hal akrab meningkatkan pelepasan dopamin",
+          "Berkurangnya tekanan kerja menurunkan kadar dopamin",
+          "Banyaknya hal baru meningkatkan pelepasan dopamin"
+        ],
+        "answer_index": 3,
+        "explanation": "Dopamin adalah zat kimia otak yang berkaitan dengan rasa senang, dan pelepasannya bertambah karena banyaknya rangsangan baru (novelty). Hari-hari pertama justru padat rangsangan, jadi otak tidak sedang beristirahat darinya.",
+        "evidence_quote": "karena banyaknya rangsangan baru (*novelty*)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pekerja yang baru tiba berkata, \"Tinggal di sini rasanya seperti liburan panjang.\" Keadaan apa yang paling mendukung perasaannya itu?",
+        "options": [
+          "Teman senegaranya banyak yang tinggal di sana",
+          "Tanggung jawab sosialnya di sana belum berat",
+          "Budaya barunya mirip dengan budaya asalnya",
+          "Kemampuan bahasanya sudah cukup untuk bekerja"
+        ],
+        "answer_index": 1,
+        "explanation": "Perasaan seperti turis muncul karena tanggung jawab sosial yang berat belum ada, sehingga tekanan hidup sehari-hari belum terasa. Perasaan ini bisa muncul meski budayanya sangat berbeda, sebab perbedaan pun masih terasa memesona.",
+        "evidence_quote": "Karena kamu belum memiliki tanggung jawab sosial yang berat di tempat baru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seminggu setelah pindah, seseorang ramai bercerita soal layanan bank yang cepat. Bahwa ia sudah ditolak dua pemilik kos, ia tidak ingat menyebutnya. Kebutuhan apa yang paling mungkin dilayani oleh cara otaknya memilih cerita?",
+        "options": [
+          "Menandai masalah yang perlu segera dibereskan",
+          "Menjaga hubungan baik dengan warga setempat",
+          "Menyiapkan diri untuk kabar yang lebih buruk",
+          "Merasa yakin bahwa keputusan pindahnya tepat"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada fase ini otak secara tidak sadar menyaring informasi negatif dan fokus pada hal yang membenarkan keputusan untuk pindah. Kalau tujuannya menandai masalah, penolakan dari pemilik kos justru yang akan diingat.",
+        "evidence_quote": "lebih fokus pada hal-hal yang memvalidasi keputusan kita untuk pindah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa baru tiba di negara tujuan. Tidurnya kacau karena beda zona waktu dan antrean izin tinggalnya panjang, tetapi ia tetap antusias. Apa peran antusiasmenya saat itu?",
+        "options": [
+          "Bukti bahwa persiapannya sebelum berangkat sudah matang",
+          "Sebab tidurnya kacau, karena ia terlalu banyak kegiatan",
+          "Bantalan yang menolongnya melewati lelahnya masa pindah",
+          "Tanda bahwa ia sudah menyesuaikan diri dengan budaya baru"
+        ],
+        "answer_index": 2,
+        "explanation": "Antusiasme yang tinggi membantu orang mengatasi jet lag dan birokrasi yang melelahkan. Antusias di awal belum berarti sudah menyesuaikan diri, sebab ini baru tahap pertama dan tantangan masih bisa muncul.",
+        "evidence_quote": "Antusiasme yang tinggi membantu kita mengatasi kelelahan dan gangguan jam biologis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang tiba di luar negeri pada hari yang sama. Bulan madu yang satu usai dalam tiga minggu, sedangkan yang lain bertahan lima bulan. Informasi apa yang paling membantu menjelaskan selisih itu?",
+        "options": [
+          "Besarnya perbedaan budaya dan tingkat persiapan masing-masing",
+          "Tujuan kepindahan dan besarnya tabungan masing-masing",
+          "Usia dan jenis pekerjaan yang dijalani masing-masing",
+          "Lamanya penerbangan dan beratnya jet lag masing-masing"
+        ],
+        "answer_index": 0,
+        "explanation": "Fase ini biasanya berlangsung antara 2 minggu hingga 6 bulan, jadi keduanya masih dalam rentang yang biasa. Lamanya tergantung pada seberapa besar perbedaan budaya dan tingkat persiapan orangnya.",
+        "evidence_quote": "tergantung pada seberapa besar perbedaan budaya dan tingkat persiapan individu tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di hari kedua, seorang warga menolongmu memakai mesin tiket. Kamu langsung menulis, \"Semua orang di sini pasti baik.\" Risiko apa yang paling perlu kamu sadari dari kesimpulan itu?",
+        "options": [
+          "Harapanmu bisa melampaui kenyataan yang nanti kamu temui",
+          "Stres kepindahanmu bisa bertambah karena kagum berlebihan",
+          "Kamu bisa merasa berutang budi sehingga sulit akrab dengan warga",
+          "Semangatmu menjelajahi kota bisa habis di minggu pertama"
+        ],
+        "answer_index": 0,
+        "explanation": "Fase ini bisa menciptakan ekspektasi yang tidak realistis dan membuat norma yang lebih dalam terabaikan. Soal semangat, perkenalan, dan stres awal, fase ini justru memberi manfaat.",
+        "evidence_quote": "Menciptakan ekspektasi yang tidak realistis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu yang baru dua minggu merantau sedang sangat bahagia, tetapi ia takut nanti kecewa. Saran mana yang paling tepat?",
+        "options": [
+          "Redam rasa senangmu dari sekarang supaya nanti jatuhnya tidak terlalu keras",
+          "Nikmati rasa senangmu dan tunda dulu memikirkan tantangan yang mungkin datang",
+          "Manfaatkan rasa senangmu untuk memutuskan apakah kamu akan menetap",
+          "Nikmati rasa senangmu sambil sadar bahwa ini satu tahap dari transisi"
+        ],
+        "answer_index": 3,
+        "explanation": "Perasaan bahagia ini tidak perlu ditekan, asal kamu tetap terbuka pada kenyataan bahwa tantangan akan muncul. Fase ini bisa dianggap sebagai cadangan baterai emosional untuk menghadapi tantangan nanti.",
+        "evidence_quote": "Jangan menekan perasaan bahagiamu pada fase ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga bulan setelah pindah, kamu rindu rumah dan mulai ragu. Kebiasaan mana dari minggu-minggu pertama yang paling mungkin menolongmu sekarang?",
+        "options": [
+          "Mencatat hal yang kurang nyaman supaya bisa dibenahi",
+          "Menulis jurnal tentang pengalaman yang menyenangkan",
+          "Berteman dengan warga lokal saja supaya cepat membaur",
+          "Mengamati warga dulu sebelum mulai berkenalan"
+        ],
+        "answer_index": 1,
+        "explanation": "Foto dan catatan positif menjadi pengingat yang berharga saat rindu rumah datang di fase berikutnya. Soal pertemanan, sesama perantau dan warga lokal sama-sama layak didekati selagi rasa percaya dirimu tinggi.",
+        "evidence_quote": "Catatan positif ini akan menjadi pengingat yang berharga",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_fase-2-tahap-krisis-atau-penolakan.html": [
+      {
+        "question": "Seorang mahasiswa menikmati minggu-minggu awalnya di luar negeri. Memasuki bulan kedua, hal-hal yang sama terasa berat. Apa penjelasan yang paling tepat?",
+        "options": [
+          "Perbedaan budayanya makin besar setelah ia tinggal lama",
+          "Sikap warga berubah setelah ia tidak lagi dianggap tamu",
+          "Rasa ingin tahunya terpuaskan sehingga ia mulai bosan",
+          "Tenaga mentalnya terkuras oleh usaha menyesuaikan diri"
+        ],
+        "answer_index": 3,
+        "explanation": "Krisis biasanya muncul setelah beberapa minggu atau bulan, saat energi mental untuk terus beradaptasi mulai habis. Perbedaan budayanya masih sama seperti dulu, tetapi kini terasa membebani.",
+        "evidence_quote": "energi mental yang kamu gunakan untuk terus-menerus beradaptasi mulai terkuras",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Kenapa kantor pos di sini tutup jam dua belas siang? Di kotaku tidak mungkin begini!\" Reaksi apa yang paling tampak dari ucapan itu?",
+        "options": [
+          "Frustrasi, sebab budaya asal dijadikan ukuran yang benar",
+          "Kerinduan, sebab ia ingin segera kembali ke kotanya",
+          "Kebingungan, sebab ia belum hafal jam buka kantor di sana",
+          "Penarikan diri, sebab ia ingin bergaul dengan orang sekotanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Ciri khas frustrasi adalah membanding-bandingkan dan selalu memenangkan budaya asal. Kota asalnya memang disebut, tetapi sebagai tolok ukur, dan ia tidak mengungkapkan keinginan untuk pulang.",
+        "evidence_quote": "kecenderungan untuk membanding-bandingkan dan selalu memenangkan budaya asal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu keluar dari kedai makan dengan kepala penat, padahal hanya memesan makan siang. Sepanjang memesan, kamu menimbang kata, senyum, dan nada bicaramu. Apa yang membuat hal sekecil itu begitu menguras?",
+        "options": [
+          "Hal yang dulu dikeluhkan kini justru terasa dirindukan",
+          "Hal yang dulu disukai kini terasa salah dan tidak logis",
+          "Hal yang dulu dianggap eksotis kini terlalu sering ditemui",
+          "Hal yang dulu otomatis kini harus dipikirkan satu per satu"
+        ],
+        "answer_index": 3,
+        "explanation": "Ini cognitive overload (beban pikir berlebih): hal kecil yang di negara asal berjalan otomatis kini perlu dipikirkan. Menganggap perbedaan sebagai salah atau tidak logis adalah ciri frustrasi, reaksi yang lain di fase ini.",
+        "evidence_quote": "harus memikirkan hal-hal kecil yang biasanya dilakukan secara otomatis di negara asal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di perantauan, seseorang bercerita bahwa kampungnya tertata dan warganya baik. Dulu ia sering mengeluhkan jalan rusak dan tetangga yang usil di sana. Istilah mana yang paling tepat untuk caranya bercerita sekarang?",
+        "options": [
+          "Idealisasi, karena tempat asal dikenang tanpa cela",
+          "Validasi, karena perasaannya terhadap kampung ia terima",
+          "Stereotip, karena warga kampungnya diberi label yang sama",
+          "Hostilitas, karena kampungnya dipakai menyerang budaya baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Saat rindu mendalam, orang cenderung memuja negara asal secara berlebihan dan melupakan kekurangannya. Stereotip di fase krisis berupa label negatif yang luas pada penduduk lokal, sedangkan ceritanya memuji kampung sendiri.",
+        "evidence_quote": "melupakan kekurangan-kekurangannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ketegangan digambarkan sebagai T = (D × C) / S, dengan D perbedaan budaya, C kerumitan tugas, dan S dukungan. Sekarang D = 8, C = 3, S = 4. Perubahan mana yang membuat T tinggal separuh?",
+        "options": [
+          "S turun dari 4 menjadi 2",
+          "S naik dari 4 menjadi 8",
+          "D turun dari 8 menjadi 6",
+          "C turun dari 3 menjadi 2"
+        ],
+        "answer_index": 1,
+        "explanation": "Semula T = 24 / 4 = 6. Dengan S = 8, T menjadi 3. Menurunkan D menjadi 6 hanya menghasilkan 4,5, dan menurunkan C menjadi 2 menghasilkan 4. Dukungan adalah pembagi, jadi menguranginya malah menaikkan ketegangan.",
+        "evidence_quote": "Jaringan dukungan sosial dan mekanisme koping yang dimiliki.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah tiga kali gagal mengurus dokumen, seorang pendatang menyimpulkan, \"Petugas di negara ini memang tidak jujur.\" Fungsi apa yang paling mungkin dijalankan kesimpulan itu bagi dirinya?",
+        "options": [
+          "Menjaga harga dirinya saat ia merasa tidak mampu",
+          "Membantunya menilai petugas berdasarkan pengalaman nyata",
+          "Memberinya rasa akrab di tengah lingkungan yang asing",
+          "Mendorongnya mempelajari aturan setempat lebih dalam"
+        ],
+        "answer_index": 0,
+        "explanation": "Ketika orang merasa tidak mampu menguasai lingkungan, otak cenderung menyalahkan lingkungan itu untuk melindungi harga diri. Label seluas itu termasuk stereotip, salah satu bentuk penolakan di fase krisis.",
+        "evidence_quote": "otak kita cenderung menyalahkan lingkungan tersebut untuk melindungi harga diri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa selalu menolak ajakan teman kampusnya dan hanya mau berkumpul dengan orang senegaranya. Ia tidak pernah menjelekkan warga setempat. Bentuk penolakan mana yang ia tunjukkan?",
+        "options": [
+          "Idealisasi",
+          "Penarikan diri",
+          "Stereotip",
+          "Hostilitas"
+        ],
+        "answer_index": 1,
+        "explanation": "Hanya bergaul dengan orang dari negara asal berarti membuat gelembung budaya, salah satu bentuk penarikan diri. Hostilitas butuh sikap bermusuhan terhadap norma lokal, dan stereotip butuh label negatif, padahal keduanya tidak tampak.",
+        "evidence_quote": "Hanya ingin bergaul dengan sesama ekspatriat atau orang dari negara asal",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setiap selesai rapat panjang di kantor barumu di luar negeri, kamu merasa benci pada budaya setempat. Esok paginya rasa itu reda. Langkah mana yang paling tepat lebih dulu?",
+        "options": [
+          "Mengurangi obrolan dengan rekan setempat sampai rasa itu hilang",
+          "Mencatat kebiasaan rapat yang harusnya diperbaiki di sana",
+          "Memeriksa apakah lelah berbahasa asing yang memicunya",
+          "Mengakui bahwa kamu kurang cocok dengan budaya di sana"
+        ],
+        "answer_index": 2,
+        "explanation": "Kelelahan linguistik sering disalahartikan sebagai kebencian terhadap budaya, jadi pemicunya perlu dikenali dulu. Daftar hal yang harusnya diperbaiki malah menambah perbandingan, padahal itu yang perlu dikurangi.",
+        "evidence_quote": "disalahartikan sebagai kebencian terhadap budaya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di bulan ketiga, seorang mahasiswa menulis surat pengunduran diri dan ingin mengirimnya malam ini juga. Semua hal di sana terasa buruk baginya. Apa alasan terkuat untuk menunda surat itu?",
+        "options": [
+          "Fase bulan madunya biasanya datang lagi sesudah krisis",
+          "Budaya setempat perlu waktu untuk menyesuaikan diri dengannya",
+          "Keadaan emosinya di puncak krisis bersifat sementara",
+          "Rasa buruknya akan hilang begitu ia terbiasa menahannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Keputusan besar seperti berhenti kuliah sebaiknya tidak diambil di puncak krisis, sebab kondisi emosional ini sementara. Merasa marah atau sedih adalah bagian normal dari proses ini. Kalau perasaannya makin berat, ia perlu bercerita kepada orang tepercaya atau tenaga profesional.",
+        "evidence_quote": "Ingatlah bahwa ini adalah kondisi emosional yang bersifat sementara.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang perantau selalu didampingi agen yang mengurus semuanya, sehingga ia hampir tidak pernah bergesekan dengan kebiasaan setempat. Kalau krisis dipandang sebagai katalisator, apa yang paling mungkin ia lewatkan?",
+        "options": [
+          "Alasan untuk mengingat negara asalnya",
+          "Dorongan untuk mendalami norma setempat",
+          "Kesempatan menikmati fase bulan madu",
+          "Dukungan yang meredakan ketegangannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Gesekan di fase krisis mendorong orang mempelajari norma baru secara mendalam, dan dari situ ketangguhan lintas budaya terbentuk. Dukungan justru ia punya banyak, jadi yang kurang adalah pemicu untuk belajar.",
+        "evidence_quote": "krisis adalah katalisator penting",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_gejala-fisik-dan-psikologis-gegar-budaya.html": [
+      {
+        "question": "Gejala psikologis gegar budaya sering datang paling awal, tetapi paling sulit dikenali. Apa sebabnya?",
+        "options": [
+          "Gejala itu tertutup oleh nyeri di tubuh",
+          "Gejala itu disangka penyakit medis biasa",
+          "Gejala itu dirasakan secara subjektif",
+          "Gejala itu muncul sebentar lalu hilang"
+        ],
+        "answer_index": 2,
+        "explanation": "Sifat subjektif membuat gejala psikologis sulit diidentifikasi, meski sering menjadi tanda pertama. Yang sering disalahartikan sebagai penyakit medis biasa adalah gejala fisiknya.",
+        "evidence_quote": "paling sulit diidentifikasi karena sifatnya yang subjektif",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Contoh mana yang paling dekat dengan free-floating anxiety (kecemasan mengambang) pada seorang perantau?",
+        "options": [
+          "Kesal sejak sore karena tetangga menyetel musik keras-keras",
+          "Takut naik kereta malam karena pernah turun di kota yang salah",
+          "Gugup sejak bangun pagi tanpa tahu apa yang ia takutkan",
+          "Gugup sejak semalam karena besok ujian lisan bahasa asing"
+        ],
+        "answer_index": 2,
+        "explanation": "Kecemasan ini terasa walau sumbernya tidak jelas. Gugup menghadapi ujian lisan juga kecemasan, tetapi pemicunya bisa ditunjuk. Kesal karena suara tetangga lebih dekat dengan iritabilitas.",
+        "evidence_quote": "Individu sering merasakan kecemasan tanpa sumber yang jelas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bus terlambat lima menit. Di kota asalmu kamu biasa saja, tetapi di negara baru kamu merasa seperti dihina. Mengapa reaksimu bisa sebesar itu?",
+        "options": [
+          "Cadangan sabarmu habis dipakai memproses budaya baru",
+          "Keterlambatan punya arti yang lebih kasar di budaya baru",
+          "Kamu belum hafal jadwal dan rute bus di negara baru itu",
+          "Kamu diam-diam merindukan kebiasaan di kota asalmu"
+        ],
+        "answer_index": 0,
+        "explanation": "Iritabilitas muncul karena cadangan kesabaran terkuras untuk memproses budaya baru, sehingga hal kecil terasa seperti penghinaan pribadi. Busnya sama-sama terlambat, yang berbeda adalah sisa kesabaranmu.",
+        "evidence_quote": "cadangan kesabaran kamu telah habis terkuras untuk memproses budaya baru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang perantau menangis karena salah menekan tombol mesin kopi, lalu menyebut dirinya cengeng. Apa yang paling mungkin ditunjukkan oleh tangisnya?",
+        "options": [
+          "Kapasitas kognitifnya sedang bekerja mendekati batas",
+          "Kepribadiannya kurang cocok untuk hidup di perantauan",
+          "Rasa rindunya pada rumah muncul lewat hal kecil",
+          "Masa krisisnya sudah lewat dan emosinya mulai lega"
+        ],
+        "answer_index": 0,
+        "explanation": "Reaksi emosional yang kuat adalah tanda bahwa kapasitas kognitif bekerja mendekati batasnya. Reaksi itu tidak mencerminkan karakter yang lemah, jadi label cengeng atau tidak cocok merantau kurang tepat.",
+        "evidence_quote": "tanda bahwa kapasitas kognitif kamu sedang bekerja mendekati batasnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sudah tiga bulan merantau, seorang mahasiswa ingin tidur terus, siang maupun malam. Ia tidak sulit terlelap, dan bangun baginya berarti kembali ke hari yang melelahkan. Istilah mana yang paling sesuai dengan uraian itu?",
+        "options": [
+          "Insomnia karena pikiran terus berputar",
+          "Kecemasan tanpa sumber yang jelas",
+          "Jet lag karena perbedaan zona waktu",
+          "Hipersomnia sebagai bentuk pelarian"
+        ],
+        "answer_index": 3,
+        "explanation": "Hipersomnia adalah keinginan tidur sepanjang waktu sebagai pelarian dari realitas yang melelahkan. Insomnia ditandai kesulitan tidur karena otak terus memikirkan interaksi sosial di siang hari. Keluhan tidur yang berlangsung lama tetap perlu dibicarakan dengan dokter.",
+        "evidence_quote": "Keinginan untuk tidur sepanjang waktu sebagai bentuk pelarian",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beberapa malam ini, sesudah makan malam, seorang perantau masih berkeliling kota mencari mi instan dari negaranya. Kebutuhan apa yang paling mungkin sedang ia kejar?",
+        "options": [
+          "Makanan yang cocok di perut",
+          "Kenyamanan emosional",
+          "Perkenalan dengan kota baru",
+          "Pengalihan dari sulit tidur"
+        ],
+        "answer_index": 1,
+        "explanation": "Mencari makanan dari negara asal secara kompulsif adalah comfort eating, yaitu makan untuk mencari kenyamanan emosional. Perut yang tidak cocok dengan makanan lokal lebih terkait dengan hilangnya nafsu makan.",
+        "evidence_quote": "Mencari makanan dari negara asal secara kompulsif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang perantau sakit kepala hebat setiap sore. Ia mengira itu sakit fisik, sedangkan temannya menebak itu gejala gegar budaya. Cara mana yang paling tepat untuk mengetahui sumbernya?",
+        "options": [
+          "Menunggu sampai keluhannya reda sendiri",
+          "Mencocokkan gejalanya dengan cerita teman",
+          "Berhenti berbahasa asing beberapa hari",
+          "Berkonsultasi tentang keluhannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Gejala fisik gegar budaya bisa disangka penyakit biasa, jadi dugaan sendiri belum cukup. Seorang pekerja di Berlin baru memahami sumber sakit kepalanya setelah berkonsultasi. Sakit kepala hebat yang berulang perlu dibicarakan dengan dokter.",
+        "evidence_quote": "setelah berkonsultasi, ia menyadari bahwa ia mengalami gejala gegar budaya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Bayangkan energi harianmu 100. Di negara baru, bahasa memakan 45, navigasi 30, dan norma sosial 40. Apa yang digambarkan model baterai mental untuk hari itu?",
+        "options": [
+          "Sisa energimu 0 karena kebutuhannya saling menutup",
+          "Sisa energimu 15 dan gejala belum muncul",
+          "Sisa energimu −15 dan gejala mulai muncul",
+          "Energi totalmu naik menjadi 115 untuk menutupnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Kebutuhannya 45 + 30 + 40 = 115, lebih besar daripada 100, sehingga sisanya negatif. Di titik itu gejala fisik dan psikologis muncul sebagai alarm. Energi total harianmu tetap 100, tidak ikut naik karena kebutuhannya bertambah.",
+        "evidence_quote": "Inilah titik ketika gejala fisik dan psikologis mulai muncul sebagai \"alarm\" sistem.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang perantau mengalami tiga hal: otot bahu tegang, cemas, dan bergantung pada komunitas sesama perantau. Secara berurutan, ketiganya termasuk kategori gejala apa?",
+        "options": [
+          "Perilaku, psikologis, fisik",
+          "Fisik, perilaku, psikologis",
+          "Psikologis, fisik, perilaku",
+          "Fisik, psikologis, perilaku"
+        ],
+        "answer_index": 3,
+        "explanation": "Ketegangan otot terasa di tubuh, kecemasan terasa di pikiran, sedangkan ketergantungan pada sesama perantau tampak dari cara bergaul. Memilah gejala seperti ini membantu kamu mengenalinya, dan itu langkah pertama.",
+        "evidence_quote": "ketergantungan pada komunitas sesama perantau",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sudah sadar bahwa lelah dan amarahmu belakangan ini bagian dari proses adaptasi. Langkah mana yang paling sejalan dengan kesadaran itu?",
+        "options": [
+          "Mencari sifatmu yang membuat prosesnya berat",
+          "Memberi tubuhmu waktu untuk beristirahat",
+          "Menambah acara bergaul supaya cepat terbiasa",
+          "Membiarkan lelahmu karena itu memang normal"
+        ],
+        "answer_index": 1,
+        "explanation": "Kesadaran itu membantumu berhenti menyalahkan diri dan memberi ruang bagi tubuh untuk beristirahat. Gejala fisik adalah sinyal peringatan dari tubuh saat pikiran sedang stres. Kalau lelahnya tidak kunjung membaik, periksakan ke dokter.",
+        "evidence_quote": "mulai memberikan ruang bagi tubuh kamu untuk beristirahat",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_mengapa-pengalaman-setiap-orang-berbeda.html": [
+      {
+        "question": "Adaptasi bisa diibaratkan pelayaran: ada ombak, kapal, dan peta. Seseorang berkepribadian tangguh, tetapi berangkat tanpa mencari tahu apa pun tentang negara tujuannya. Bagaimana keadaannya dalam perumpamaan itu?",
+        "options": [
+          "Petanya lengkap, tetapi kapalnya mudah goyah",
+          "Kapalnya kokoh, tetapi ombaknya terlalu tinggi",
+          "Kapalnya kokoh, tetapi ia tidak membawa peta",
+          "Ombaknya tenang, tetapi ia tidak membawa peta"
+        ],
+        "answer_index": 2,
+        "explanation": "Kapal mewakili kepribadian dan peta mewakili persiapan. Ombak mewakili lingkungan, dan keadaan lingkungannya tidak disebutkan. Berat-ringannya guncangan bergantung pada kombinasi ketiganya.",
+        "evidence_quote": "kombinasi antara kekuatan ombak (lingkungan), ketangguhan kapal (kepribadian), dan peta yang dibawa (persiapan)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang dari kota dan budaya yang sama pindah ke kota yang sama di luar negeri. Yang satu cepat berbaur, yang lain sangat tertekan. Faktor mana yang paling lemah untuk menjelaskan perbedaan mereka?",
+        "options": [
+          "Dukungan sosial",
+          "Jarak budaya",
+          "Kepribadian",
+          "Pengalaman masa lalu"
+        ],
+        "answer_index": 1,
+        "explanation": "Jarak budaya adalah selisih antara budaya asal dan budaya tujuan. Karena asal dan tujuan mereka sama, jaraknya kurang lebih sama. Kepribadian, pengalaman, dan dukungan sosial masih bisa berbeda pada tiap orang.",
+        "evidence_quote": "sejauh mana perbedaan antara budaya asal seseorang dan budaya tujuan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Negara A berjarak dua jam terbang, tetapi alfabet, iklim, dan nilai sosialnya berbeda. Negara B delapan jam terbang, tetapi bahasa, makanan, dan agama mayoritasnya mirip dengan asalmu. Mana yang jarak budayanya lebih jauh?",
+        "options": [
+          "Negara B, karena letaknya lebih jauh dari rumah",
+          "Keduanya setara, karena selisihnya saling menutup",
+          "Negara A, karena dua jam terlalu singkat untuk bersiap",
+          "Negara A, karena kesehariannya lebih berbeda"
+        ],
+        "answer_index": 3,
+        "explanation": "Jarak budaya diukur dari perbedaan bahasa, struktur sosial, nilai, dan iklim. Lamanya terbang tidak termasuk komponennya, sehingga negara yang dekat di peta bisa menuntut lebih banyak energi.",
+        "evidence_quote": "Semakin besar perbedaannya, semakin besar pula energi yang dibutuhkan untuk menjembataninya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang pindah dari daerah tropis ke negara yang musim dinginnya ekstrem. Bahasa resminya sama dengan bahasa sehari-harinya. Perkiraan mana yang paling tepat?",
+        "options": [
+          "Tekanannya kecil, sebab bahasa adalah inti dari jarak budaya",
+          "Tekanannya baru muncul kalau nilai dan agamanya juga berbeda",
+          "Perubahan iklimnya sendiri bisa memicu stres fisik yang berat",
+          "Perubahan iklimnya terasa di badan, tetapi di luar jarak budaya"
+        ],
+        "answer_index": 2,
+        "explanation": "Iklim dan geografi termasuk komponen jarak budaya, bersama bahasa, struktur sosial, serta agama dan nilai. Pindah dari daerah tropis ke negara dengan empat musim yang ekstrem bisa memicu stres fisik yang berat.",
+        "evidence_quote": "ke negara dengan empat musim yang ekstrem bisa memicu stres fisik yang berat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang pernah setahun tinggal di Thailand dan kini akan pindah ke Norwegia. Temannya bilang pengalaman itu percuma karena negaranya berbeda jauh. Tanggapan mana yang paling tepat?",
+        "options": [
+          "Kurang berguna, sebab yang membantu adalah pengalaman di Norwegia",
+          "Tetap berguna, sebab ia sudah terbiasa memproses perbedaan",
+          "Kurang berguna, sebab kebiasaan lama akan bercampur dengan yang baru",
+          "Tetap berguna, sebab norma dua negara biasanya punya kemiripan"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengalaman bekerja seperti vaksin: paparan terhadap keragaman membuat otak lebih lincah memproses perbedaan. Karena itu, orang yang pernah tinggal di luar negeri biasanya sudah punya mekanisme pertahanan mental, meski negaranya berbeda.",
+        "evidence_quote": "Paparan sebelumnya terhadap keragaman membuat otak lebih lincah dalam memproses perbedaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Waktumu sebelum berangkat tinggal sebulan. Kegiatan mana yang paling langsung mengurangi hal-hal yang akan membuatmu kaget di sana?",
+        "options": [
+          "Menyusun daftar tempat wisata di kota tujuan",
+          "Melatih diri menikmati rencana yang berubah",
+          "Mencari komunitas orang senegara di kota tujuan",
+          "Mempelajari norma, hukum, dan bahasa dasarnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Semakin sedikit hal yang mengejutkanmu, semakin rendah intensitas gegar budayanya, dan riset tentang norma, hukum, serta bahasa bekerja di titik itu. Komunitas senegara juga membantu, tetapi perannya memahami rasa rindu rumahmu.",
+        "evidence_quote": "Semakin sedikit hal yang membuat kamu terkejut, semakin rendah intensitas gegar budayanya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di negara baru, kamu bingung mengapa rekan kerja terdiam ketika kamu menyela dalam rapat. Dukungan siapa yang paling pas untuk kebingungan seperti ini?",
+        "options": [
+          "Sesama perantau, sebab bahasanya lebih mudah kamu mengerti",
+          "Teman warga setempat, sebab ia tahu aturan mainnya",
+          "Sesama perantau, sebab ia pernah merasakan bingung yang sama",
+          "Keluarga di rumah, sebab mereka paling mengenal sifatmu"
+        ],
+        "answer_index": 1,
+        "explanation": "Host national support (dukungan warga lokal) membantu kamu memahami aturan main setempat. Sesama perantau kuat di sisi lain, yaitu mengerti rasa rindu rumahmu. Keduanya berguna untuk kebutuhan yang berbeda.",
+        "evidence_quote": "Teman dari warga lokal yang membantu kamu memahami \"aturan main\" di negara tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sejak tiba, seorang pekerja hanya bergaul dengan orang senegaranya. Ia merasa betah dan tidak kesepian. Apa yang perlu ia waspadai?",
+        "options": [
+          "Jarak budayanya bisa bertambah besar",
+          "Rindu rumahnya bisa makin sulit dimengerti",
+          "Adaptasi jangka panjangnya bisa melambat",
+          "Masa krisisnya bisa datang jauh lebih cepat"
+        ],
+        "answer_index": 2,
+        "explanation": "Expat bubble (gelembung sesama perantau) terasa nyaman di awal, tetapi dapat memperlambat adaptasi dan memperpanjang masa krisis. Jarak budaya sendiri tidak berubah oleh pergaulan, sebab itu selisih antara budaya asal dan tujuan.",
+        "evidence_quote": "mungkin terasa nyaman di awal, tetapi justru dapat **memperlambat** adaptasi jangka panjang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang akan pindah ke negara yang bahasa dan iklimnya sangat berbeda. Ia terbuka pada hal baru, tidak tahan ketidakjelasan, belum pernah ke luar negeri, belum kenal warga setempat, dan sudah punya komunitas senegara di sana. Langkah mana yang paling ia butuhkan?",
+        "options": [
+          "Melatih bahasa dan segera mencari mentor setempat",
+          "Mengandalkan keterbukaannya untuk menutup kekurangan lain",
+          "Memperdalam hubungan dengan komunitas senegaranya",
+          "Menunggu di lokasi sampai pengalamannya terbentuk sendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Celah terbesarnya ada pada bahasa dan kontak dengan warga lokal. Komunitas senegara sudah ia punya, dan keterbukaan saja belum menutup rendahnya toleransi terhadap ambiguitas serta pengalaman yang masih kosong.",
+        "evidence_quote": "fokus pada pelatihan bahasa dan segera mencari mentor lokal",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang perawat Medan pindah ke Kuala Lumpur dan hanya sedikit rindu rumah. Seorang mahasiswa introvert yang takut salah pindah dari desa di Jawa ke Tokyo dan sangat tertekan. Kesimpulan mana yang paling didukung perbandingan ini?",
+        "options": [
+          "Jarak budaya dan kepribadian sama-sama ikut berperan",
+          "Orang yang tertekan punya karakter yang lebih lemah dari yang lain",
+          "Jarak budaya berperan, sedangkan kepribadian kurang berpengaruh",
+          "Orang yang bekerja lebih mudah beradaptasi daripada yang kuliah"
+        ],
+        "answer_index": 0,
+        "explanation": "Perawat itu menghadapi bahasa dan makanan yang mirip, sedangkan mahasiswa itu menghadapi jarak budaya yang tinggi sekaligus rasa takut salah. Berat-ringannya gegar budaya adalah hasil interaksi, jadi tidak mengukur kekuatan karakter.",
+        "evidence_quote": "hasil interaksi antara siapa kamu, dari mana kamu berasal, dan ke mana kamu pergi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_fase-3-tahap-pemulihan.html": [
+      {
+        "question": "Seorang perantau baru memasuki Tahap Pemulihan. Harapan mana yang paling masuk akal untuk beberapa minggu ke depan?",
+        "options": [
+          "Perbedaan budaya mulai hilang, sehingga urusan harian menjadi ringan",
+          "Urusan harian makin terkendali, walau budayanya tetap terasa berbeda",
+          "Rasa kagum di hari pertama kembali, lalu bertahan lebih lama dari dulu",
+          "Kebiasaan lamanya terganti, sehingga ia tampak seperti warga setempat"
+        ],
+        "answer_index": 1,
+        "explanation": "Di tahap ini perbedaan masih ada, sementara kemampuan menavigasinya terus tumbuh. Prosesnya boleh pelan-pelan, tanpa tuntutan menjadi penduduk lokal dalam semalam.",
+        "evidence_quote": "perbedaan masih ada, sementara kemampuanmu untuk menavigasinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bulan lalu kamu hampir menangis karena salah naik bus. Hari ini kamu salah naik lagi, lalu menertawakannya bersama teman. Apa arti perubahan itu?",
+        "options": [
+          "Kamu sudah selesai beradaptasi, karena emosimu stabil",
+          "Kamu kembali ke bulan madu, karena semuanya terasa seru",
+          "Kamu mulai pulih, meski kesalahannya masih terjadi",
+          "Kamu masih di puncak krisis, karena kesalahannya terulang"
+        ],
+        "answer_index": 2,
+        "explanation": "Kembalinya selera humor adalah ciri pemulihan: kesalahan kecil yang dulu membuatmu menangis kini bisa ditertawakan. Kesalahan yang terulang tidak membatalkannya, sebab yang berubah adalah caramu menanggapinya.",
+        "evidence_quote": "menertawakan kesalahan-kesalahan kecil yang sebelumnya membuatmu menangis atau marah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang perantau mencatat tingkat nyamannya: bulan 1 = 8, bulan 3 = 5, bulan 4 = 2, bulan 6 = 4. Dalam kurva-U, kapan Fase Pemulihannya mulai terlihat?",
+        "options": [
+          "Sesudah bulan 6, karena nilainya belum kembali ke 8",
+          "Antara bulan 1 dan 3, karena nilainya masih tinggi",
+          "Antara bulan 3 dan 4, karena nilainya turun tajam",
+          "Antara bulan 4 dan 6, karena nilainya mulai naik"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemulihan ditandai kemiringan positif setelah titik terendah, dan titik terendahnya ada di bulan 4. Yang dilihat adalah arah perubahannya, jadi nilai 4 sudah termasuk pemulihan meski masih jauh dari 8.",
+        "evidence_quote": "kemiringan positif setelah titik terendah (nadir) dalam kurva-U gegar budaya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dulu seorang mahasiswa kesal pada aturan buang sampah yang rumit di apartemennya. Kini ia melihatnya sebagai tanggung jawab bersama, padahal aturannya sama. Perubahan apa yang paling menjelaskannya?",
+        "options": [
+          "Ia mulai lelah mengeluh sehingga memilih untuk pasrah",
+          "Ia mulai menilai budaya asalnya kurang bertanggung jawab",
+          "Ia mulai mengabaikan kebiasaan yang tidak ia sukai",
+          "Ia mulai menangkap logika di balik kebiasaan setempat"
+        ],
+        "answer_index": 3,
+        "explanation": "Memahami kode budaya berarti menyadari bahwa perilaku yang dulu dianggap aneh punya logika internal sendiri. Pasrah tidak memberi makna baru pada aturan itu, sedangkan ia kini melihat tujuannya.",
+        "evidence_quote": "ternyata memiliki logika internal sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perubahan mana yang paling khas menandai kemajuan bahasa di Tahap Pemulihan?",
+        "options": [
+          "Menangkap gurauan rekan tanpa mengartikan kata demi kata",
+          "Mengucapkan kalimat baku dengan aksen yang lebih rapi",
+          "Menerjemahkan setiap kata di kepala dengan lebih cepat",
+          "Menghafal lebih banyak kosakata baru dalam seminggu"
+        ],
+        "answer_index": 0,
+        "explanation": "Otak mulai memproses bahasa asing dengan lebih otomatis, sehingga makna terasa tanpa terjemahan harfiah. Menerjemahkan lebih cepat masih cara yang lama, dan cara itu melelahkan. Bahasa juga mencakup konteks, tidak hanya kosakata.",
+        "evidence_quote": "\"merasakan\" makna kalimat tanpa perlu menerjemahkannya secara harfiah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengalaman mana yang paling mencerminkan pulihnya rasa percaya diri di lingkungan baru?",
+        "options": [
+          "Dipuji keluarga di rumah karena berani hidup merantau",
+          "Mengagumi suasana kota seperti pada minggu pertama",
+          "Menitipkan urusan izin tinggal kepada teman senegara",
+          "Membereskan sendiri izin tinggal yang berbelit"
+        ],
+        "answer_index": 3,
+        "explanation": "Rasa percaya diri yang turun di Fase Krisis pulih ketika kamu berhasil menangani hal sulit di tempat baru, misalnya birokrasi yang rumit. Kalau urusannya dititipkan, izinnya memang selesai, tetapi kemampuanmu menghadapi lingkungan itu belum terlihat.",
+        "evidence_quote": "Kamu merasa bangga ketika berhasil menyelesaikan urusan birokrasi yang rumit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa yang dulu hanya bisa membungkuk kaku kini bisa mengobrol singkat soal cuaca dengan tetangganya. Mengapa momen sekecil ini penting dalam proses adaptasi?",
+        "options": [
+          "Momen seperti ini membuatnya bertahan menuju adaptasi penuh",
+          "Momen seperti ini menandai bahwa adaptasi penuhnya tercapai",
+          "Momen seperti ini menghapus kenangan buruk dari masa krisis",
+          "Momen seperti ini menggantikan kebutuhannya akan teman lama"
+        ],
+        "answer_index": 0,
+        "explanation": "Kemenangan kecil membuat seseorang terus bertahan hingga mencapai tahap adaptasi penuh. Ia belum sampai di sana, sebab pemulihan adalah fondasi sebelum penyesuaian yang stabil.",
+        "evidence_quote": "yang membuat seseorang terus bertahan hingga mencapai tahap adaptasi penuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah krisis, seseorang tidak sempat menjalani pemulihan dengan sehat. Apa risiko yang paling perlu diperhatikan?",
+        "options": [
+          "Kembali ke euforia awal lalu jatuh ke krisis yang lebih berat",
+          "Mencapai tahap penyesuaian terlalu cepat tanpa rutinitas",
+          "Hanya bergaul dengan orang senegara atau pulang lebih awal",
+          "Terlalu melebur dengan warga hingga lupa pada budaya asal"
+        ],
+        "answer_index": 2,
+        "explanation": "Tanpa pemulihan yang sehat, orang berisiko terjebak dalam gelembung ekspatriat atau memutuskan pulang lebih awal. Mencapai penyesuaian terlalu cepat tidak cocok, sebab pemulihan adalah fondasi tahap itu.",
+        "evidence_quote": "seseorang berisiko terjebak dalam \"gelembung ekspatriat\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin mengecek apakah kamu sudah masuk Tahap Pemulihan. Pertanyaan mana yang paling membantu?",
+        "options": [
+          "\"Hal apa di sini yang harusnya diubah oleh warganya?\"",
+          "\"Hal apa yang dulu kukagumi dan kini terasa mengganggu?\"",
+          "\"Hal apa yang dulu menjengkelkan dan kini terasa wajar?\"",
+          "\"Hal apa di rumah yang dulu kukeluhkan dan kini kurindukan?\""
+        ],
+        "answer_index": 2,
+        "explanation": "Tandanya terlihat saat hal yang dulu terasa sulit kini terasa biasa saja atau bahkan masuk akal. Rasa kagum yang memudar, keluhan, dan rindu rumah lebih khas untuk masa krisis.",
+        "evidence_quote": "tetapi sekarang terasa biasa saja atau bahkan masuk akal",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pemulihan bisa digambarkan sebagai berhenti melawan arus dan belajar berenang mengikutinya. Sikap mana yang paling sesuai dengan gambaran itu?",
+        "options": [
+          "Bertahan dengan cara lama sampai lingkungan sekitar mulai menerimanya",
+          "Mempelajari kebiasaan setempat dan mencobanya sedikit demi sedikit",
+          "Membiarkan diri terbawa keadaan sampai semuanya terasa akrab sendiri",
+          "Meninggalkan semua kebiasaan lama supaya segera menyatu dengan warga"
+        ],
+        "answer_index": 1,
+        "explanation": "Berenang tetap menuntut gerak, dan pemulihan memang fase penyesuaian yang aktif serta penuh pembelajaran. Membiarkan diri terbawa berarti tidak belajar, sedangkan menyatu seketika tidak dituntut di tahap ini.",
+        "evidence_quote": "berhenti melawan arus dan mulai belajar cara berenang mengikuti arus budaya lokal",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_fase-4-tahap-adaptasi-dan-penyesuaian.html": [
+      {
+        "question": "Siapa yang paling menggambarkan keseimbangan fungsional di lingkungan budaya baru?",
+        "options": [
+          "Perantau yang lancar mengurus hidupnya dan masih memegang budaya asalnya",
+          "Perantau yang pekerjaannya beres, meski tiap malam pikirannya terkuras habis",
+          "Perantau yang sudah hidup persis seperti warga lokal dan melepas budaya asalnya",
+          "Perantau yang pikirannya tenang karena segala urusannya ditangani teman lokal"
+        ],
+        "answer_index": 0,
+        "explanation": "Keseimbangan fungsional berarti bisa beroperasi secara efektif tanpa tekanan mental berlebihan, sambil tetap membawa budaya asal. Pekerjaan yang beres dengan pikiran terkuras baru memenuhi separuh syaratnya, dan menjadi warga lokal sepenuhnya tidak diharuskan.",
+        "evidence_quote": "Kamu telah menemukan cara untuk beroperasi secara efektif tanpa tekanan mental yang berlebihan, sambil membawa budaya asalmu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang perantau sudah bisa berbelanja di pasar setempat tanpa salah langkah. Namun, setiap kali ke sana, ia masih mengeja urutannya di dalam hati: ambil nomor, tunggu dipanggil, baru memilih. Ia paling dekat dengan tahap apa?",
+        "options": [
+          "Tahap adaptasi",
+          "Tahap krisis",
+          "Tahap pemulihan",
+          "Tahap bulan madu"
+        ],
+        "answer_index": 2,
+        "explanation": "Ia sudah bisa, tetapi otaknya masih bekerja keras dan perlu terus diingatkan. Itu ciri tahap pemulihan. Di tahap adaptasi, tindakan semacam ini berjalan otomatis sehingga pikirannya bebas untuk hal lain.",
+        "evidence_quote": "Kamu bisa menyetir, tapi otak kamu bekerja keras.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setahun lalu, sebuah kebiasaan setempat membuatmu uring-uringan. Sekarang kebiasaan itu masih persis sama, dan kamu sudah berada di tahap adaptasi. Apa yang berbeda?",
+        "options": [
+          "Kebiasaan itu tidak lagi membebani emosimu",
+          "Kebiasaan itu kini kamu setujui dan kamu anggap terbaik",
+          "Kebiasaan itu tidak lagi terlihat berbeda di matamu",
+          "Kebiasaan itu kini bisa kamu hindari dengan sopan"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam adaptasi, perbedaan budaya masih ada. Beban emosional yang dulu menyertainya yang hilang, sehingga kamu bisa menjalani hari tanpa harus menyetujui atau menghindarinya.",
+        "evidence_quote": "Yang hilang adalah beban emosional yang dulu menyertainya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ada satu nilai di tempat barumu yang tidak kamu setujui. Sikap mana yang mencerminkan penerimaan terhadap paradoks?",
+        "options": [
+          "Menunda pendapat sampai kamu akhirnya bisa ikut menyetujui nilai itu",
+          "Tetap tidak setuju, sambil mengakui nilai itu punya logikanya sendiri",
+          "Menganggap nilai asalmu keliru karena warga setempat hidup tanpanya",
+          "Menyimpan rasa kesalmu dan membatasi obrolan dengan warga setempat"
+        ],
+        "answer_index": 1,
+        "explanation": "Penerimaan di sini berarti memahami bahwa budaya lokal punya logika tersendiri dan menerimanya sebagai kenyataan tanpa marah. Kamu tidak perlu menunggu sampai setuju, sebab ketidaksetujuan dan penerimaan bisa hadir bersamaan.",
+        "evidence_quote": "Kamu mungkin tetap tidak setuju dengan nilai tertentu, tetapi kamu bisa menerimanya sebagai bagian dari realitas tanpa merasa marah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang perantau kini bisa saling melempar candaan dengan tetangga lokalnya. Mengapa hal ini menjadi petunjuk kuat bahwa ia sudah beradaptasi?",
+        "options": [
+          "Candaan yang nyambung menuntut kosakata yang setara penutur asli",
+          "Candaan yang nyambung menandakan perbedaan budaya sudah lenyap",
+          "Candaan yang nyambung menuntut pemahaman konteks yang dalam",
+          "Candaan yang nyambung membuat orang lokal memaafkan kesalahannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Humor bergantung pada konteks. Kalau kamu bisa bercanda dengan orang lokal, artinya kamu menangkap konteks itu dengan baik. Perbedaan budayanya sendiri masih ada, dan kamu bahkan bisa menertawakan kesalahan budaya yang pernah kamu buat.",
+        "evidence_quote": "Humor memerlukan pemahaman konteks yang dalam",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tahap adaptasi, naik turun suasana hati berkurang dan kecemasan menurun. Apa penyebabnya?",
+        "options": [
+          "Hubungan dengan budaya asal sudah mulai longgar",
+          "Lingkungan baru tidak lagi harus ditebak setiap hari",
+          "Lingkungan baru mulai menyesuaikan diri dengan pendatang",
+          "Harapan terhadap lingkungan baru sudah diturunkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Kecemasan turun karena lingkungan berhenti menjadi teka-teki harian. Keanehan yang dulu terasa mengancam sudah menjadi rutinitas yang bisa diprediksi, sementara budaya asal tetap kamu bawa.",
+        "evidence_quote": "Tingkat kecemasan menurun karena lingkungan baru sudah berhenti menjadi \"teka-teki\" yang harus dipecahkan setiap hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Efisiensi adaptasi digambarkan sebagai fungsi sosial dibagi usaha mental. Saat baru tiba, nilaimu 2 untuk fungsi sosial dan 8 untuk usaha mental. Kini nilainya 6 dan 2. Bagaimana perubahan efisiensimu?",
+        "options": [
+          "Naik 12 kali lipat",
+          "Naik 3 kali lipat",
+          "Naik 4 kali lipat",
+          "Naik 7 kali lipat"
+        ],
+        "answer_index": 0,
+        "explanation": "Awalnya 2 dibagi 8, yaitu 0,25. Sekarang 6 dibagi 2, yaitu 3, atau 12 kali lebih besar. Kalau kamu hanya menghitung kenaikan fungsi sosial, hasilnya 3 kali lipat, padahal usaha mental yang mengecil ikut mendorong efisiensi.",
+        "evidence_quote": "Pada awal kedatangan, input energi mental yang kamu keluarkan sangat besar tetapi output fungsionalnya kecil.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pada tahun pertamanya di Berlin, Maya sering menangis karena ucapan orang di sekitarnya terasa kasar. Pemahaman baru apa yang menandai pemulihannya?",
+        "options": [
+          "Ucapan yang lugas adalah tanda bahwa ia sudah dianggap dekat",
+          "Ucapan yang lugas adalah ujian bagi pendatang yang baru tiba",
+          "Ucapan yang lugas adalah sifat pribadi yang perlu dimaklumi",
+          "Ucapan yang lugas adalah cara menghormati waktu orang lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Maya mulai melihat kejujuran langsung sebagai bentuk rasa hormat terhadap waktu orang lain. Dengan tafsir itu, kritik tajam di rapat akhirnya tidak lagi ia rasakan sebagai serangan pribadi.",
+        "evidence_quote": "Dia mulai memahami bahwa kejujuran langsung adalah bentuk rasa hormat terhadap waktu orang lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah dua tahun merasa nyaman di negara baru, seorang perantau pindah kantor. Rasa kesal dan cemas yang dulu tiba-tiba muncul lagi. Penjelasan mana yang paling sesuai?",
+        "options": [
+          "Adaptasi bersifat menetap, jadi sebelumnya ia masih di tahap pemulihan",
+          "Adaptasi bisa merosot saat ada tekanan baru, jadi perlu dirawat",
+          "Adaptasi hanya berlaku di satu kantor, jadi tahapnya terulang dari awal",
+          "Adaptasi yang terlalu lama membuat jenuh, jadi ia butuh suasana baru"
+        ],
+        "answer_index": 1,
+        "explanation": "Mencapai tahap adaptasi adalah prestasi besar, tetapi perawatan mental tetap diperlukan agar tidak merosot saat ada stresor baru. Caranya antara lain terus belajar, menjaga pertemanan campuran, dan meninjau perkembangan diri secara berkala.",
+        "evidence_quote": "perawatan mental tetap diperlukan agar tidak merosot kembali saat menghadapi stresor baru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di kantor, seorang perantau bersikap dan berbicara dengan gaya setempat. Saat berkumpul dengan keluarganya, ia beralih ke kebiasaan daerah asalnya tanpa canggung. Apa yang ia jalani?",
+        "options": [
+          "Asimilasi, sebab budaya asalnya hanya muncul di rumah",
+          "Asimilasi, sebab ia memakai gaya setempat di kantor",
+          "Adaptasi, sebab ia memakai satu kode budaya di mana pun",
+          "Adaptasi, sebab ia menguasai dua kode budaya"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang yang beradaptasi mempertahankan budaya asal sambil mahir di budaya baru, dan mampu berpindah kode (code-switching). Asimilasi berarti melepas budaya asal, sedangkan perantau ini masih memakainya dengan luwes.",
+        "evidence_quote": "Mampu berpindah kode (*code-switching*) antarbudaya.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_strategi-koping-dan-manajemen-stres-budaya.html": [
+      {
+        "question": "Tingkat stres budaya diilustrasikan sebagai tekanan lingkungan × jarak budaya, dibagi jumlah resiliensi dan dukungan sosial. Nilaimu berturut-turut 6, 4, 3, dan 1. Kalau dukungan sosial naik dari 1 menjadi 5, bagaimana tingkat stresmu?",
+        "options": [
+          "Turun dari 6 menjadi 2",
+          "Turun dari 6 menjadi 3",
+          "Turun dari 6 menjadi 4,8",
+          "Turun dari 6 menjadi 1,2"
+        ],
+        "answer_index": 1,
+        "explanation": "Mula-mula 24 dibagi 4 sama dengan 6. Setelah dukungan sosial naik, 24 dibagi 8 sama dengan 3. Dukungan sosial dijumlahkan dulu dengan resiliensi, jadi naik lima kali lipat pun tidak membuat stres turun menjadi seperlimanya.",
+        "evidence_quote": "tingkatkan $R$ (Resiliensi) dan $S_p$ (Dukungan Sosial)",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Untuk menurunkan stres budaya, kamu disarankan tidak bertumpu pada perubahan tekanan lingkungan dan jarak budaya. Fokusnya adalah resiliensi dan dukungan sosial. Apa alasan memilih dua hal terakhir ini?",
+        "options": [
+          "Keduanya lebih cepat terasa hasilnya",
+          "Keduanya ikut memperkecil jarak budaya",
+          "Keduanya berada dalam jangkauan usahamu",
+          "Keduanya lebih besar pengaruhnya pada stres"
+        ],
+        "answer_index": 2,
+        "explanation": "Resiliensi dan dukungan sosial bisa kamu usahakan sendiri, sedangkan tekanan lingkungan dan jarak budaya tidak selalu bisa kamu ubah. Jadi, pertimbangannya soal kendali. Cepatnya hasil atau besarnya pengaruh tidak dipakai sebagai alasan.",
+        "evidence_quote": "Keduanya bisa kamu usahakan sendiri, sementara $P$ dan $D$ tidak selalu bisa kamu ubah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di kantor barumu, semua orang makan siang di mejanya masing-masing dan tidak ada yang mengajakmu. Ucapan batin mana yang merupakan reframing (pembingkaian ulang)?",
+        "options": [
+          "\"Tidak apa-apa, aku juga bisa makan sendiri dengan tenang\"",
+          "\"Mereka orangnya dingin, jadi aku saja yang harus lebih ramah\"",
+          "\"Mereka belum menerimaku, tetapi lama-lama pasti akrab juga\"",
+          "\"Mungkin di sini jam istirahat dihargai sebagai waktu pribadi\""
+        ],
+        "answer_index": 3,
+        "explanation": "Reframing mengubah tafsir atas perbedaan itu sendiri, misalnya dari tanda tidak suka menjadi cara menghargai privasi. Ucapan lain terdengar tabah, tetapi masih memegang tafsir lama bahwa mereka dingin atau menolakmu, atau tidak menafsirkan ulang apa pun.",
+        "evidence_quote": "Katakanlah, \"Budaya di sini sangat menghargai privasi dan kemandirian.\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Target belajar bahasa mana yang paling sejalan dengan prinsip Kaizen?",
+        "options": [
+          "Menambah beberapa ungkapan baru setiap minggu, terus-menerus",
+          "Menguasai percakapan harian dalam sebulan, lewat kursus padat",
+          "Menunggu urusan pindahan beres, lalu belajar sepenuh waktu",
+          "Menghafal seribu kata pada minggu pertama, selagi semangat"
+        ],
+        "answer_index": 0,
+        "explanation": "Kaizen berarti perbaikan kecil yang berkelanjutan. Prinsip ini dipakai supaya harapanmu tetap realistis dan kamu tidak menuntut diri langsung fasih dalam sebulan.",
+        "evidence_quote": "Gunakan prinsip *Kaizen* (perbaikan kecil yang berkelanjutan).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu melihat warga setempat selalu diam di dalam lift. Tindakan mana yang sesuai dengan teknik \"Antropolog Amatir\"?",
+        "options": [
+          "Menimbang mana yang lebih baik, pola itu atau kebiasaan asalmu",
+          "Meniru pola itu secepatnya supaya kamu tidak tampak asing",
+          "Mencoba memecah suasana untuk melihat apakah mereka ramah",
+          "Memperhatikan pola itu, lalu mencari nilai yang mendasarinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Observasi aktif berarti mengamati tanpa menghakimi, lalu bertanya mengapa mereka melakukannya dan nilai apa di baliknya. Menimbang mana yang lebih baik sudah masuk ke penilaian, sedangkan meniru cepat-cepat melewatkan pertanyaan mengapa.",
+        "evidence_quote": "Amati tanpa menghakimi. Mengapa mereka melakukan itu? Apa nilai di baliknya?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada bulan kedua merantau, seorang mahasiswa merasa sedih dan mudah marah. Respons mana yang mencerminkan penerimaan (radical acceptance)?",
+        "options": [
+          "Mengisi hari dengan tugas supaya rasa itu tidak sempat muncul",
+          "Mengakui bahwa dirinya memang tidak cocok tinggal di sana",
+          "Membiarkan rasa itu hadir sebagai bagian wajar dari proses",
+          "Mengingatkan diri bahwa orang lain mengalami hal lebih berat"
+        ],
+        "answer_index": 2,
+        "explanation": "Penerimaan berarti mengakui bahwa bingung, sedih, atau marah itu normal dalam proses ini, tanpa menekannya. Menyibukkan diri agar rasa itu tidak muncul adalah cara menekan. Kalau rasa sedihnya berat atau tidak kunjung reda, bicarakan dengan tenaga profesional.",
+        "evidence_quote": "Terimalah bahwa merasa bingung, sedih, atau marah adalah bagian normal dari proses. Jangan menekan emosi tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di stasiun yang riuh dan asing, kamu merasa kewalahan lalu memakai teknik grounding 5-4-3-2-1. Perhatianmu diarahkan ke mana?",
+        "options": [
+          "Lima penyebab yang membuatmu kewalahan",
+          "Hal-hal di sekitar yang tertangkap indramu",
+          "Kenangan rumah yang membuatmu tenang",
+          "Napas yang kamu hitung mundur dari lima"
+        ],
+        "answer_index": 1,
+        "explanation": "Angkanya menunjukkan jumlah hal yang kamu cari lewat tiap indra: 5 benda yang dilihat, 4 yang disentuh, 3 suara, 2 aroma, dan 1 rasa di lidah. Jadi, hitungan mundurnya tidak dipakai untuk mengatur napas.",
+        "evidence_quote": "Saat merasa kewalahan oleh hiruk-pikuk lingkungan asing, fokuslah pada:",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam strategi jaringan tiga lapis, apa sumbangan khas dari teman-teman yang juga sedang merantau?",
+        "options": [
+          "Kepastian bahwa perasaanmu itu normal",
+          "Pengingat akan identitas asli kamu",
+          "Hubungan yang menggantikan keluarga",
+          "Penjelasan soal norma yang tak tertulis"
+        ],
+        "answer_index": 0,
+        "explanation": "Lapis senasib memberi validasi karena mereka mengalami hal serupa. Norma tak tertulis lebih tepat dipelajari dari penduduk asli, sedangkan pengingat identitas datang dari keluarga dan teman di negara asal.",
+        "evidence_quote": "Mereka memberikan validasi bahwa perasaan kamu normal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pekerja yang sering berpindah negara selalu memulai pagi dengan teh yang sama dan peregangan 10 menit. Apa manfaat utama kebiasaan ini bagi stres budayanya?",
+        "options": [
+          "Mengubah tafsirnya tentang perbedaan budaya",
+          "Memberi rasa kendali saat hal lain berubah",
+          "Menyalurkan rasa kesal yang ia pendam",
+          "Mempercepat kedekatan dengan budaya setempat"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebiasaan yang sama di mana pun berada adalah jangkar rutinitas. Ia memberi rasa kendali (sense of control). Mengubah tafsir adalah kerja koping kognitif, sedangkan menyalurkan rasa kesal lebih dekat dengan koping emosional.",
+        "evidence_quote": "Rutinitas memberikan rasa kendali (sense of control).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap malam, seorang perantau menuangkan kekesalannya hari itu ke dalam buku harian supaya tidak menumpuk. Termasuk jenis koping apa langkah ini?",
+        "options": [
+          "Emosional, sebab yang diolah adalah perasaannya",
+          "Sosial, sebab kekesalannya menyangkut orang lain",
+          "Kognitif, sebab menulis berarti menata pikiran",
+          "Fisik, sebab dilakukan sebagai rutinitas harian"
+        ],
+        "answer_index": 0,
+        "explanation": "Jenis koping dilihat dari tujuannya. Menulis jurnal di sini dipakai untuk mengeluarkan rasa frustrasi, jadi termasuk koping emosional. Sari di Tokyo melakukan hal yang sama. Dilakukan tiap malam tidak otomatis menjadikannya koping fisik.",
+        "evidence_quote": "Dia mulai menulis jurnal harian untuk mengeluarkan rasa frustrasinya daripada memendamnya.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_pentingnya-komunikasi-non-verbal-dalam-integrasi.html": [
+      {
+        "question": "Ada angka yang sering dikutip: 7 persen pesan dari kata, 38 persen dari nada suara, dan 55 persen dari bahasa tubuh. Untuk situasi mana pembagian ini dimaksudkan?",
+        "options": [
+          "Kamu menyebutkan alamat rumahmu kepada sopir taksi",
+          "Kamu membacakan jadwal kereta untuk teman seperjalanan",
+          "Kamu bilang kepada teman bahwa kamu kecewa padanya",
+          "Kamu menerangkan cara mengisi formulir kepada tetangga"
+        ],
+        "answer_index": 2,
+        "explanation": "Pembagian itu berbicara tentang saat kita menyampaikan perasaan atau sikap, seperti rasa kecewa. Jadwal, petunjuk, dan alamat adalah informasi, sehingga angka tersebut tidak bisa langsung dipakai untuk menyimpulkan bahwa kata-kata di sana kurang penting.",
+        "evidence_quote": "saat kita menyampaikan perasaan atau sikap, sebagian besar pesan kita tidak berasal dari mulut kita",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu baru sebulan di negara baru dan bahasamu masih terbatas. Bagaimana sebaiknya kamu memandang komunikasi nonverbal pada masa ini?",
+        "options": [
+          "Pelengkap yang baru berguna setelah bahasamu lancar",
+          "Sarana sementara untuk menjalin hubungan",
+          "Alat bantu untuk menebak arti kata yang belum dikenal",
+          "Pengganti yang membuat bahasa lokal tidak mendesak"
+        ],
+        "answer_index": 1,
+        "explanation": "Di fase awal, bahasa tubuh membantumu membangun koneksi sebelum kamu mahir berbicara. Perannya disebut sementara, jadi belajar bahasa lokal tetap berjalan. Kamu bisa memakainya sejak sekarang, saat bahasamu masih terbatas.",
+        "evidence_quote": "komunikasi nonverbal menjadi cara sementara untuk membangun koneksi sebelum kamu mahir berbicara bahasa lokal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah pesta, seorang tamu terus melangkah maju saat mengobrol, sedangkan lawan bicaranya terus mundur. Keduanya merasa sudah bersikap wajar. Bidang apa yang mempelajari hal ini?",
+        "options": [
+          "Proksemik",
+          "Kronemik",
+          "Okulesik",
+          "Kinesik"
+        ],
+        "answer_index": 0,
+        "explanation": "Proksemik mempelajari penggunaan ruang saat berkomunikasi. Tiap budaya punya \"gelembung\" yang menentukan seberapa dekat orang boleh berdiri. Kinesik juga menyangkut tubuh, tetapi bahasannya gerak, ekspresi wajah, dan postur.",
+        "evidence_quote": "**Proksemik** adalah studi tentang bagaimana manusia menggunakan ruang saat berkomunikasi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di Bulgaria, kamu menawarkan kursimu kepada seorang penumpang. Ia tersenyum lalu menggeleng, sesuai kebiasaan setempat. Apa maksudnya?",
+        "options": [
+          "Ia menerima tawaranmu",
+          "Ia menolak tawaranmu dengan halus",
+          "Ia memintamu menawari orang lain",
+          "Ia belum menangkap maksudmu"
+        ],
+        "answer_index": 0,
+        "explanation": "Di Bulgaria, menggeleng berarti \"ya\" dan mengangguk berarti \"tidak\". Kalau kamu membacanya dengan kebiasaan sendiri, tawaranmu akan tampak ditolak. Inilah contoh gestur yang terasa universal, padahal maknanya bergantung pada tempat.",
+        "evidence_quote": "Di Bulgaria, mengangguk berarti \"tidak\" dan menggeleng berarti \"ya\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Memakai gestur yang keliru di negara baru diibaratkan memasang steker tipe A ke stopkontak tipe C. Apa yang ditekankan oleh perumpamaan ini?",
+        "options": [
+          "Kamu kurang bersemangat, sehingga orang tidak menanggapi",
+          "Pesanmu tersambung sebagian, lalu perlu dilengkapi kata",
+          "Kamu berusaha menyampaikan sesuatu, tetapi tidak tersambung",
+          "Pesanmu tersambung, tetapi diterima sebagai penghinaan"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam perumpamaan itu energinya ada, tetapi koneksinya tidak terjadi. Jadi, yang bermasalah adalah kecocokan bentuknya, sedangkan semangatmu sudah cukup. Hinaan memang bisa muncul dari gestur tertentu, tetapi perumpamaan ini berbicara tentang sambungan yang gagal.",
+        "evidence_quote": "Energinya ada, tetapi tidak akan ada koneksi yang terjadi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat ditegur, seorang karyawan baru menunduk karena ingin bersikap hormat. Atasannya yang berbeda budaya malah mengira ia menyembunyikan sesuatu. Di mana letak persoalannya?",
+        "options": [
+          "Isyarat mata si karyawan bertentangan dengan niatnya",
+          "Si karyawan belum percaya diri untuk menatap atasannya",
+          "Satu isyarat mata dibaca dengan dua aturan budaya",
+          "Sang atasan lebih percaya pada mata daripada kata-kata"
+        ],
+        "answer_index": 2,
+        "explanation": "Bagi si karyawan, menunduk sudah sejalan dengan niatnya untuk hormat. Bagi atasannya, menghindari tatapan bisa terasa mencurigakan. Isyaratnya sama, tetapi aturan tafsirnya berbeda, sehingga terjadi kegagalan integrasi nonverbal.",
+        "evidence_quote": "Mahasiswa tersebut menundukkan kepala sebagai tanda hormat. Namun, sang dosen merasa mahasiswa tersebut tidak mendengarkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rekan P tersinggung karena rekan Q datang terlambat 5 menit. Rekan Q heran, sebab ia terlambat karena menemani tetangganya mengobrol sampai selesai. Cara memandang waktu mana yang cocok untuk keduanya?",
+        "options": [
+          "P polikronik, Q monokronik",
+          "P dan Q monokronik, beda tingkat ketelitian",
+          "P dan Q polikronik, beda jenis kesibukan",
+          "P monokronik, Q polikronik"
+        ],
+        "answer_index": 3,
+        "explanation": "P memandang waktu secara linear, jadi terlambat 5 menit pun terasa menghina. Q mendahulukan hubungan manusia daripada jadwal, yang menjadi ciri waktu polikronik. Kesibukan dan ketelitian tidak menjadi pembeda kedua cara pandang ini.",
+        "evidence_quote": "hubungan manusia lebih penting daripada jadwal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu duduk 15 menit di taman kota barumu untuk melakukan observasi diam. Catatan mana yang paling sesuai dengan tujuannya?",
+        "options": [
+          "Topik yang sedang dibicarakan orang di sekitarmu",
+          "Jarak antarorang dan cara mereka saling menyapa",
+          "Kata-kata asing yang artinya kamu cari di ponsel",
+          "Reaksi orang ketika kamu mencoba mengajak bicara"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang diamati adalah tanda nonverbal: cara menyapa, jarak, dan banyaknya gerakan tangan. Ponsel sebaiknya disimpan dulu. Mengajak orang bicara bisa menyusul, sebab pada langkah ini kamu cukup memperhatikan.",
+        "evidence_quote": "Amati bagaimana orang menyapa, berapa jarak antara mereka, dan seberapa banyak mereka menggerakkan tangan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu biasa berbicara dengan tangan yang bergerak lebar. Lawan bicaramu yang orang setempat berbicara tenang dengan tangan di bawah. Bagaimana menerapkan mirroring?",
+        "options": [
+          "Menyalin setiap gerakannya begitu ia bergerak",
+          "Tetap dengan gayamu supaya terlihat apa adanya",
+          "Bertanya apakah gerakanmu mengganggunya",
+          "Mengurangi gerakan tanganmu pelan-pelan"
+        ],
+        "answer_index": 3,
+        "explanation": "Mirroring berarti menyelaraskan bahasa tubuhmu secara halus dengan lawan bicara. Hasil yang dituju adalah rasa aman secara psikologis bagi penduduk lokal. Menyalin setiap gerakan seketika kehilangan sisi halusnya.",
+        "evidence_quote": "Secara halus, tirulah bahasa tubuh lawan bicara kamu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sudah mengamati cara orang setempat memberi salam, tetapi masih ragu apakah caramu sudah pas. Langkah mana yang termasuk verifikasi verbal?",
+        "options": [
+          "Menerangkan cara memberi salam yang lazim di negaramu",
+          "Menyebut pola yang kamu amati, lalu menanyakan caramu",
+          "Menanyakan asal-usul salam itu kepada orang setempat",
+          "Mengamati lebih lama sampai rasa ragumu hilang sendiri"
+        ],
+        "answer_index": 1,
+        "explanation": "Verifikasi verbal memakai kalimat terbuka: sebutkan kecenderungan yang kamu lihat, lalu tanyakan apakah kamu melakukannya dengan benar. Menanyakan asal-usul salam tidak menjawab keraguan soal caramu, sedangkan mengamati lebih lama masih berupa langkah observasi.",
+        "evidence_quote": "apakah saya melakukannya dengan benar?",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_gegar-budaya-balik-reverse-culture-shock.html": [
+      {
+        "question": "Gegar budaya saat pulang sering terasa lebih menyakitkan daripada saat berangkat. Apa penyebabnya?",
+        "options": [
+          "Ia muncul karena keluarga menuntutmu cepat berubah",
+          "Ia muncul saat tenaga sudah habis untuk merantau",
+          "Ia muncul karena perbedaan budayanya lebih besar",
+          "Ia muncul tanpa diduga di tempat yang dianggap aman"
+        ],
+        "answer_index": 3,
+        "explanation": "Sebelum berangkat, kita biasanya menyiapkan mental dengan sungguh-sungguh, tetapi untuk pulang persiapan itu sering terlupa. Guncangannya datang tanpa peringatan, di tempat yang seharusnya terasa paling aman.",
+        "evidence_quote": "ia datang tanpa peringatan dan terjadi di tempat yang seharusnya kita rasa \"paling aman\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah empat tahun di luar negeri, seseorang pulang dan mengeluh, \"Kota ini dan teman-temanku sudah berubah.\" Apa yang luput dari pengamatannya?",
+        "options": [
+          "Kota itu tetap sama, hanya ingatannya yang pudar",
+          "Nilai dan kebiasaannya sendiri ikut bergeser",
+          "Teman-temannya akan kembali seperti dulu",
+          "Negara yang ia tinggalkan berubah lebih banyak"
+        ],
+        "answer_index": 1,
+        "explanation": "Selama merantau, dua hal terjadi bersamaan: rumah berubah dan dirimu juga berubah. Keluhan itu baru menangkap sisi rumah. Perspektif, kebiasaan, dan nilai yang berkembang pada dirinya ikut membuat rumah terasa asing.",
+        "evidence_quote": "Perspektif, kebiasaan, dan nilai-nilaimu berkembang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Derajat gegar budaya balik diilustrasikan sebagai hasil kali intensitas integrasi dan perbedaan budaya, yang menumpuk selama masa tinggal. Anggap nilainya tetap tiap tahun. Perantau mana yang menghadapi derajat terbesar?",
+        "options": [
+          "Tinggal 4 tahun, intensitas 2, perbedaan 5",
+          "Tinggal 2 tahun, intensitas 6, perbedaan 3",
+          "Tinggal 3 tahun, intensitas 3, perbedaan 4",
+          "Tinggal 5 tahun, intensitas 1, perbedaan 6"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalikan ketiganya: 4 × 2 × 5 = 40, sedangkan yang lain 30, 36, dan 36. Masa tinggal terlama tidak otomatis memberi hasil terbesar, sebab intensitas integrasi dan perbedaan budaya ikut menentukan.",
+        "evidence_quote": "tingkat kesulitan adaptasi kembali dapat dibayangkan sebagai fungsi dari waktu dan intensitas integrasi di luar negeri",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pengalaman lengkap seorang perantau, dari berangkat sampai pulang, biasanya digambarkan dengan Kurva-W. Mengapa bentuknya menjadi W?",
+        "options": [
+          "Euforia muncul dua kali di perantauan sebelum krisis mereda",
+          "Kepulangan menghapus lembah pertama lalu membentuk yang baru",
+          "Kepulangan membawa lembah kedua setelah lembah di perantauan",
+          "Krisis di perantauan biasanya datang dua kali sebelum pulang"
+        ],
+        "answer_index": 2,
+        "explanation": "Kurva-U menggambarkan masa berangkat. Setelah kembali ke budaya asal, muncul lembah kedua yang bergerak dari euforia, ke frustrasi, lalu ke penyesuaian kembali. Dua lembah yang bersambung inilah yang membentuk huruf W.",
+        "evidence_quote": "Gegar budaya balik adalah bagian kedua dari \"lembah\" dalam kurva tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebulan setelah pulang, seseorang merasa teman-temannya cepat bosan mendengar cerita perantauannya. Ia juga gusar karena layanan di kotanya terasa lamban. Ia sedang berada di tahap apa?",
+        "options": [
+          "Euforia",
+          "Frustrasi",
+          "Pemulihan",
+          "Penyesuaian kembali"
+        ],
+        "answer_index": 1,
+        "explanation": "Kecewa karena orang kurang tertarik pada ceritamu dan menilai standar di rumah lebih rendah adalah ciri tahap frustrasi. Pada tahap penyesuaian kembali, identitas lama dan baru sudah mulai menyatu.",
+        "evidence_quote": "Kamu mulai menyadari bahwa orang-orang tidak terlalu tertarik mendengar cerita perjalananmu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Mana yang merupakan contoh reverse homesickness?",
+        "options": [
+          "Kangen tantangan karena hari-hari di rumah terasa begitu rutin",
+          "Kangen masakan rumah saat masih tinggal di asrama luar negeri",
+          "Kangen pasar di dekat asrama luar negeri setelah tiba di rumah",
+          "Kangen teman lama yang kini terasa tidak nyambung lagi di rumah"
+        ],
+        "answer_index": 2,
+        "explanation": "Arah rindunya terbalik: kamu sudah di rumah, tetapi merindukan negara tempatmu merantau. Hari-hari yang terasa rutin adalah gejala kebosanan, sedangkan teman yang tidak nyambung termasuk perasaan terasing.",
+        "evidence_quote": "Merasa rindu (kangen) pada negara tempat kamu merantau sebelumnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepatu favorit yang disimpan lima tahun terasa sesak ketika dipakai lagi. Apa yang disampaikan perumpamaan ini tentang orang yang pulang merantau?",
+        "options": [
+          "Rumah dan dirinya sama-sama wajar, hanya kecocokannya bergeser",
+          "Ikatannya dengan rumah putus, sehingga ia perlu tempat baru",
+          "Rumahnya tertinggal, sehingga perlu diperbaiki lebih dulu",
+          "Dirinya terlalu berubah, sehingga perlu kembali seperti semula"
+        ],
+        "answer_index": 0,
+        "explanation": "Sepatunya masih sama, kakinya yang tumbuh. Perumpamaan ini mengatakan bahwa tidak ada yang salah pada keduanya. Kamu sudah melampaui ukuran lamamu, jadi rasa sesak itu tidak perlu dijadikan alasan menyalahkan rumah atau dirimu.",
+        "evidence_quote": "Tidak ada yang salah dengan sepatu maupun kakimu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepulang kuliah S2 di Belanda, Budi menyanggah ide seniornya di depan umum. Ia dianggap tidak sopan, lalu merasa \"pintar sendiri\". Apa yang sebenarnya terjadi?",
+        "options": [
+          "Seniornya menolak ide yang berasal dari luar negeri",
+          "Rasa percaya dirinya berlebihan karena gelar barunya",
+          "Gaya bicaranya bertabrakan dengan kebiasaan di kantornya",
+          "Ilmunya sudah terlalu jauh melampaui rekan-rekan kantornya"
+        ],
+        "answer_index": 2,
+        "explanation": "Di Belanda, Budi terbiasa dengan diskusi yang blak-blakan. Di kantornya, menyanggah di depan umum dibaca sebagai tidak sopan. Jadi, yang berbenturan adalah gaya komunikasi, dan itu tidak membuktikan siapa yang lebih pintar.",
+        "evidence_quote": "padahal ia hanya sedang mengalami benturan gaya komunikasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di kantormu dulu di luar negeri, setiap rapat ditutup dengan daftar tugas yang jelas. Di kantor sekarang tidak begitu. Pikiran mana yang paling sejalan dengan strategi menghadapi gegar budaya balik?",
+        "options": [
+          "\"Rekan di sini perlu tahu bahwa rapat di sana lebih rapi\"",
+          "\"Keadaannya beda, rapat di sini memang tidak bisa rapi\"",
+          "\"Lebih baik aku lupakan saja cara kerja di sana itu\"",
+          "\"Bagaimana supaya rapat di sini juga punya daftar tugas?\""
+        ],
+        "answer_index": 3,
+        "explanation": "Sarannya adalah mengarahkan energi untuk membangun, dengan bertanya bagaimana hal yang kamu pelajari bisa diterapkan di sini. Melupakan pengalaman di sana membuang bekal yang berguna, sedangkan memamerkannya masih berupa perbandingan.",
+        "evidence_quote": "cobalah berpikir \"Bagaimana cara menerapkan efisiensi yang saya pelajari di sana ke sini?\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam jurnalnya, seorang perantau yang baru pulang menulis dua nilai: \"terus terang\" dari negara rantau dan \"menjaga perasaan\" dari rumah. Kalimat mana yang cocok mengisi bagian titik temu?",
+        "options": [
+          "Saya memilih terus terang karena terbukti lebih cepat dan jelas",
+          "Saya kembali menjaga perasaan karena sekarang sudah di rumah",
+          "Saya menyimpan keberatan dulu sampai semua orang terbiasa lagi",
+          "Saya menyampaikan keberatan apa adanya, dengan kata yang lembut"
+        ],
+        "answer_index": 3,
+        "explanation": "Titik temu memadukan nilai yang dibawa pulang dengan nilai lama yang ingin dipeluk kembali. Kalimat yang hanya memenangkan salah satunya belum mempertemukan keduanya. Contoh lain dari jurnal semacam ini adalah tetap mandiri sambil menghormati hierarki keluarga.",
+        "evidence_quote": "saya akan tetap mandiri, tetapi tetap menghormati hierarki keluarga",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_tips-praktis-sebelum-dan-selama-keberangkatan.html": [
+      {
+        "question": "Temanmu sudah riset berbulan-bulan, tetapi tetap kaget saat tiba di negara tujuan. Ia merasa persiapannya sia-sia. Tanggapan mana yang paling tepat?",
+        "options": [
+          "Kaget itu soal perasaan, sedangkan persiapan hanya soal teknis",
+          "Kaget datang karena riset yang banyak menaikkan ekspektasimu",
+          "Kaget berarti risetmu kurang lengkap dan masih perlu ditambah",
+          "Kaget tetap bisa datang, dan persiapanmu menjadi alat untuk bangkit"
+        ],
+        "answer_index": 3,
+        "explanation": "Persiapan bertujuan memperkecil guncangan dan memberi alat untuk bangkit. Rasa kagetnya sendiri mungkin masih muncul, jadi kemunculannya tidak membuktikan persiapan gagal. Persiapan juga mencakup sisi mental, di samping urusan teknis.",
+        "evidence_quote": "Persiapan ini membekalimu dengan alat untuk bangkit kembali saat rasa kaget muncul.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keberhasilan adaptasi digambarkan dengan A = (P + R) × F: pengetahuan ditambah ketangguhan, lalu dikali keluwesan. Nilaimu sekarang P = 5, R = 3, F = 1. Perubahan mana yang menghasilkan A terbesar?",
+        "options": [
+          "Menaikkan P dan R masing-masing 3",
+          "Menaikkan R dari 3 menjadi 8",
+          "Menaikkan F dari 1 menjadi 2",
+          "Menaikkan P dari 5 menjadi 9"
+        ],
+        "answer_index": 2,
+        "explanation": "Dengan F = 2, hasilnya (5 + 3) × 2 = 16. Tiga perubahan lain memberi 12, 13, dan 14. Keluwesan menjadi pengali, sehingga kenaikan kecil padanya melipatgandakan pengetahuan dan ketangguhan yang sudah kamu punya.",
+        "evidence_quote": "A = (P + R) \\times F",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebelum berangkat, kamu sengaja membayangkan tersesat tanpa sinyal di kota tujuan. Apa gunanya latihan ini?",
+        "options": [
+          "Kamu punya rencana darurat di kepala ketika itu terjadi",
+          "Kamu bisa menilai apakah kota itu layak kamu datangi",
+          "Kamu menurunkan harapan sehingga perjalanan terasa ringan",
+          "Kamu jadi lebih hati-hati sehingga itu tidak akan terjadi"
+        ],
+        "answer_index": 0,
+        "explanation": "Visualisasi skenario buruk mengajakmu memikirkan reaksimu lebih dulu, sehingga kepanikan berkurang saat situasi sulit benar-benar muncul. Latihan ini tidak menjanjikan bahwa kejadian buruknya bisa dicegah.",
+        "evidence_quote": "Memiliki rencana darurat mental akan mengurangi kepanikan saat situasi sulit benar-benar muncul.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di minggu pertama, kamu tidak paham cara memakai mesin cuci asrama dan merasa malu. Respons mana yang menunjukkan bahwa kamu menerima peran sebagai pemula?",
+        "options": [
+          "Meniru penghuni lain diam-diam supaya tidak ketahuan",
+          "Mencari caranya di internet supaya tidak terlihat bingung",
+          "Bertanya kepada penghuni lain bagaimana cara memakainya",
+          "Menjelaskan bahwa mesin di rumahmu lebih mudah dipakai"
+        ],
+        "answer_index": 2,
+        "explanation": "Di tempat baru, kamu akan menjadi \"anak kecil\" lagi, dan itu tidak perlu ditutupi. Menerima status sebagai pembelajar menurunkan beban ego. Meniru diam-diam mungkin membuat cucianmu selesai, tetapi kamu masih memikul beban untuk terlihat tahu.",
+        "evidence_quote": "Menerima status sebagai pembelajar akan menurunkan beban egomu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam metode lima indra untuk riset, hal mana yang termasuk bagian sentuhan?",
+        "options": [
+          "Cara orang berpakaian saat berada di tempat umum",
+          "Kebiasaan bersalaman atau membungkuk saat bertemu",
+          "Tekstur makanan pokok yang biasa disajikan di sana",
+          "Bahan pakaian yang nyaman untuk cuaca setempat"
+        ],
+        "answer_index": 1,
+        "explanation": "Sentuhan di sini berarti etika fisik: ruang personal dan cara orang memberi salam. Cara berpakaian masuk ke penglihatan, sedangkan makanan masuk ke penciuman dan rasa. Bahan pakaian terdengar cocok, tetapi tidak menyangkut aturan antarorang.",
+        "evidence_quote": "Apakah orang di sana bersalaman, membungkuk, atau berpelukan saat bertemu?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Brosur dan vlog wisata membuat kota tujuanmu tampak sempurna. Sumber mana yang paling mungkin menunjukkan kenyataan yang tidak ditampilkan di sana?",
+        "options": [
+          "Obrolan anggota grup perantau di kota itu",
+          "Tur virtual lewat Google Street View di kota itu",
+          "Halaman Wikipedia tentang kota itu",
+          "Ulasan pelancong yang berlibur di kota itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Keluhan para perantau biasanya memuat realitas yang tidak ada di brosur. Street View juga berguna, tetapi untuk membangun rasa familiar secara visual. Wikipedia saja belum cukup untuk memahami aturan tak tertulis.",
+        "evidence_quote": "Baca keluhan-keluhan mereka; biasanya di sana terdapat realitas yang tidak ada di brosur wisata.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kopermu tinggal muat satu barang kecil. Mana yang paling berperan sebagai sauh mental?",
+        "options": [
+          "Adaptor untuk semua jenis stopkontak",
+          "Sabun yang wanginya sama dengan di rumah",
+          "Kartu pos bergambar kota tujuan",
+          "Buku saku berisi ungkapan bahasa setempat"
+        ],
+        "answer_index": 1,
+        "explanation": "Sauh mental adalah barang kecil dengan keterikatan emosional kuat. Aroma disebut sebagai salah satu pemicu memori yang paling kuat, jadi wangi rumah bisa membantu saat kamu rindu. Kartu pos dari kota yang belum kamu kenal tidak membawa ikatan seperti itu.",
+        "evidence_quote": "Bawalah barang-barang kecil yang memiliki keterikatan emosional kuat.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu alergi kacang dan sedang menyiapkan catatan navigasi di ponsel sebelum pindah. Bagaimana sebaiknya informasi ini dicatat?",
+        "options": [
+          "Ditulis dalam bahasa Indonesia pada bagian kontak darurat",
+          "Ditulis dalam bahasa Inggris pada bagian frasa bertahan hidup",
+          "Ditulis dalam bahasa lokal pada bagian frasa bertahan hidup",
+          "Ditulis dalam bahasa Inggris pada bagian lokasi penting"
+        ],
+        "answer_index": 2,
+        "explanation": "Kalimat seperti \"Saya alergi kacang\" termasuk frasa bertahan hidup dan ditulis dalam bahasa lokal. Di catatan yang sama, simpan juga kontak darurat dan lokasi rumah sakit dengan layanan bahasa Inggris.",
+        "evidence_quote": "Ditulis dalam bahasa lokal: \"Tolong bantu saya\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pesawatmu mendarat pukul 10 pagi waktu setempat dan kamu mengantuk. Apa isi aturan tidur lokal untuk hari pertama?",
+        "options": [
+          "Tidur sampai segar, lalu ikuti jam setempat besok",
+          "Tidur menurut jam asal, lalu geser sedikit tiap hari",
+          "Tidur sampai sore, lalu tidur lagi pada malam hari",
+          "Tetap terjaga sampai malam waktu setempat"
+        ],
+        "answer_index": 3,
+        "explanation": "Aturan tidur lokal berarti segera mengikuti zona waktu tujuan. Kalau mendarat pukul 10 pagi, tidurnya menunggu malam waktu setempat. Kebiasaan ini disebut disiplin pertama dalam adaptasi.",
+        "evidence_quote": "Jika mendarat jam 10 pagi, jangan tidur sampai malam hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di hari pertama, tenagamu hanya cukup untuk satu kegiatan. Mana yang paling membantu menumbuhkan rasa kendali atas lingkungan barumu?",
+        "options": [
+          "Mengikuti tur bus keliling kota bersama pemandu",
+          "Berjalan ke toko terdekat dan membeli roti",
+          "Menonton video tentang kota itu di kamar asrama",
+          "Menelepon keluarga untuk bercerita soal kedatanganmu"
+        ],
+        "answer_index": 1,
+        "explanation": "Tahu di mana membeli air minum atau roti memberi rasa kendali. Andi juga merasa \"menang\" di hari pertamanya di Jerman setelah berhasil membeli roti sendiri. Tur keliling kota memperlihatkan banyak hal, tetapi orang lain yang memegang kendalinya.",
+        "evidence_quote": "Merasa tahu di mana harus membeli air minum atau roti akan memberikan rasa kendali (sense of control).",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_membangun-kecerdasan-lintas-budaya.html": [
+      {
+        "question": "Orang dengan kecerdasan lintas budaya (CQ) tinggi diibaratkan alat elektronik yang membawa adaptor universal. Saat ia pindah dari satu budaya ke budaya lain, apa yang berubah?",
+        "options": [
+          "Lingkungannya, mengikuti cara yang ia bawa",
+          "Jati dirinya, mengikuti budaya yang ia masuki",
+          "Caranya terhubung, sedangkan jati dirinya tetap",
+          "Tempat tujuannya, dipilih yang mirip asalnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Adaptor menyesuaikan sambungan, sementara alatnya tidak berubah. Begitu pula CQ: repertoar perilakumu meluas sehingga kamu tetap menjadi diri sendiri dalam berbagai konteks. Memaksa lingkungan mengikuti caramu justru mirip memaksa steker ke lubang yang tidak cocok.",
+        "evidence_quote": "Mereka mampu menyesuaikan koneksinya sehingga tetap bisa berfungsi di mana pun mereka berada",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan menerima tugas di luar negeri karena senang mencoba hal baru, dan posisinya bagus untuk karier. Namun, ia ragu sanggup menghadapi perbedaan budaya di sana. Bagian CQ Drive mana yang masih lemah?",
+        "options": [
+          "Awareness",
+          "Motivasi ekstrinsik",
+          "Motivasi intrinsik",
+          "Self-efficacy"
+        ],
+        "answer_index": 3,
+        "explanation": "Senang pada hal baru adalah motivasi intrinsik, dan keuntungan karier adalah motivasi ekstrinsik. Keduanya sudah ada. Yang kurang adalah keyakinan bahwa ia mampu, yaitu self-efficacy. Awareness termasuk pilar CQ Strategy.",
+        "evidence_quote": "Keyakinan bahwa kamu *mampu* menghadapi tantangan budaya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang perantau hafal norma setempat, merencanakan percakapannya, dan sadar kapan ia harus melunak. Namun, saat berbicara, nada suaranya tetap setajam biasanya. Pilar CQ mana yang perlu ia latih?",
+        "options": [
+          "CQ Strategy",
+          "CQ Action",
+          "CQ Knowledge",
+          "CQ Drive"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengetahuannya ada, begitu pula rencana dan kesadarannya, yang termasuk CQ Strategy. Perilakunya yang belum ikut berubah. Mengubah perilaku verbal dan nonverbal, termasuk nada bicara, adalah urusan CQ Action.",
+        "evidence_quote": "Kemampuan untuk mengubah perilaku verbal dan nonverbal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seusai rapat, kamu menduga klien yang diam itu setuju. Kamu lalu bertanya kepada rekan lokal apakah dugaanmu tepat. Bagian CQ Strategy mana yang sedang kamu jalankan?",
+        "options": [
+          "Checking",
+          "Knowledge",
+          "Awareness",
+          "Planning"
+        ],
+        "answer_index": 0,
+        "explanation": "Checking berarti memeriksa apakah asumsimu benar setelah interaksi selesai. Awareness berlangsung selama interaksi, misalnya saat kamu menyadari klien mulai diam. Planning dilakukan sebelum bertemu, dan Knowledge adalah pilar tersendiri.",
+        "evidence_quote": "Memeriksa apakah asumsi kamu benar atau salah setelah interaksi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setahun di luar negeri, seorang mahasiswa mengalami banyak salah paham budaya, tetapi ia merasa tidak berkembang. Berdasarkan rumus pertumbuhan, apa yang kurang?",
+        "options": [
+          "Waktu tinggal yang lebih lama di negara tersebut",
+          "Perenungan atas kejadian yang ia alami",
+          "Dukungan dari teman yang senasib dengannya",
+          "Tantangan yang lebih besar dari sebelumnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pertumbuhan digambarkan sebagai tantangan ditambah refleksi. Tantangannya sudah banyak, tetapi tanpa refleksi semuanya hanya menjadi stres yang sia-sia. Menambah tantangan lagi tidak mengisi bagian yang kosong.",
+        "evidence_quote": "Tanpa **Refleksi**, tantangan hanya akan menjadi stres yang sia-sia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang perantau kini terbiasa mengantre rapi seperti warga setempat. Pada saat yang sama, ia tetap menyapa setiap orang di lorong seperti di kampungnya. Tahap pertumbuhan mana yang tampak di sini?",
+        "options": [
+          "Disorientasi",
+          "Asimilasi",
+          "Integrasi",
+          "Eksplorasi"
+        ],
+        "answer_index": 2,
+        "explanation": "Ia menyerap nilai positif dari budaya baru dan menyatukannya dengan nilai lamanya, dan itulah integrasi. Eksplorasi terjadi sebelumnya, saat ia masih mencari tahu mengapa orang setempat bertindak demikian. Asimilasi tidak termasuk dalam tiga tahap pertumbuhan ini.",
+        "evidence_quote": "Kamu menyerap nilai positif dari budaya baru dan menggabungkannya dengan nilai lama kamu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu salah menangkap maksud rekan lokal, dan pekerjaan jadi terlambat. Pikiran mana yang mencerminkan growth mindset budaya?",
+        "options": [
+          "\"Bagian mana yang keliru kutangkap, dan apa perbaikannya?\"",
+          "\"Lain kali biar teman sebangsaku yang bicara dengannya\"",
+          "\"Lain kali aku menghindari topik yang rawan salah paham\"",
+          "\"Wajar saja, budaya kami memang terlalu jauh berbeda\""
+        ],
+        "answer_index": 0,
+        "explanation": "Growth mindset memperlakukan salah paham sebagai hal yang bisa diperbaiki dan mendorongmu tetap mencari interaksi. Menganggapnya wajar terdengar lapang dada, tetapi berhenti di situ berarti tidak ada yang dipelajari.",
+        "evidence_quote": "\"Saya salah paham kali ini, apa yang bisa saya perbaiki?\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer yang terbiasa mengkritik secara langsung memimpin tim yang menjaga harmoni. Setelah kritiknya di rapat, semangat tim merosot. Penyesuaian mana yang menunjukkan CQ?",
+        "options": [
+          "Memberi umpan balik di rapat dengan bahasa lebih halus",
+          "Memberi umpan balik empat mata dengan bahasa lebih halus",
+          "Mengurangi umpan balik supaya harmoni tim tetap terjaga",
+          "Menjelaskan bahwa kritik terbuka itu wajar di budayanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Ada dua hal yang disesuaikan: tempatnya menjadi privat dan bahasanya lebih halus, sementara umpan baliknya tetap jalan demi hasil kerja. Bahasa halus di rapat baru menyentuh satu sisi, karena anggota tim masih bisa merasa dipermalukan di depan umum.",
+        "evidence_quote": "bahwa umpan balik di Indonesia lebih efektif diberikan secara privat (Strategy) dan menyesuaikan bahasanya menjadi lebih halus (Action)",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu ingin meniru cara berbicara rekan lokal yang paling disegani. Kesempatan mana yang paling cocok untuk percobaan pertamamu?",
+        "options": [
+          "Mengobrol santai dengan rekan semeja saat makan siang",
+          "Mewakili tim dalam rapat yang juga dihadiri rekan itu",
+          "Menyampaikan keberatan kepada atasan setempat",
+          "Membuka presentasi di depan calon klien setempat"
+        ],
+        "answer_index": 0,
+        "explanation": "Cultural mirroring dicoba sedikit demi sedikit dalam situasi berisiko rendah. Di obrolan santai, salah gaya tidak membawa akibat besar. Rapat bersama rekan yang ditiru memberi contoh langsung, tetapi taruhannya lebih tinggi.",
+        "evidence_quote": "Cobalah untuk meniru sedikit demi sedikit dalam situasi berisiko rendah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tetanggamu mengembalikan piring dalam keadaan terisi makanan, dan kamu bingung. Apa yang sebaiknya kamu tulis di jurnal refleksi untuk melatih CQ?",
+        "options": [
+          "Tiga perasaan yang muncul saat kamu menerima piring itu",
+          "Tiga perbedaan dengan kebiasaan di daerah asalmu",
+          "Tiga cara membalas yang menurutmu paling sopan",
+          "Tiga kemungkinan alasan dari sudut pandang tetanggamu"
+        ],
+        "answer_index": 3,
+        "explanation": "Jurnal refleksi ini mencatat satu kejadian yang membingungkan, lalu tiga kemungkinan penjelasan dari sudut pandang orang lokal. Mencatat perbedaan atau perasaan tetap berangkat dari sudut pandangmu sendiri, padahal yang dilatih adalah melihat dari sisi mereka.",
+        "evidence_quote": "tuliskan tiga kemungkinan penjelasan dari sudut pandang orang lokal",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

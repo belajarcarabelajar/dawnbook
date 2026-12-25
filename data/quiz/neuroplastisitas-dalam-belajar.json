@@ -1,0 +1,1721 @@
+{
+  "book": "neuroplastisitas-dalam-belajar",
+  "chapters": {
+    "content/01_pengantar-neuroplastisitas-keajaiban-otak-yang-ter.html": [
+      {
+        "question": "Otak disebut plastis. Benda mana yang perilakunya paling mirip dengan arti kata itu?",
+        "options": [
+          "Karet gelang yang kembali ke bentuk awal setelah ditarik",
+          "Spons yang menyerap air lalu mengering seperti semula",
+          "Tanah liat yang menyimpan bekas tekanan jari",
+          "Cangkir keramik yang bentuknya terkunci setelah dibakar"
+        ],
+        "answer_index": 2,
+        "explanation": "Akar katanya, plastos, berarti dapat dibentuk atau mudah ditempa. Karet gelang memang lentur, tetapi ia pulih ke bentuk awal, sedangkan otak membawa bekas pengalaman dalam sirkuitnya.",
+        "evidence_quote": "yang berarti \"dapat dibentuk\" atau \"mudah ditempa\" (seperti plastik atau tanah liat)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Temuan mana yang paling sulit dijelaskan oleh paradigma otak statis?",
+        "options": [
+          "Otak orang lanjut usia masih berubah dan menyesuaikan diri",
+          "Otak anak berkembang pesat pada tahun-tahun awal hidupnya",
+          "Orang dewasa memakai sirkuit yang sama sejak lulus sekolah",
+          "Orang dewasa kehilangan satu kemampuan setelah sel otaknya rusak"
+        ],
+        "answer_index": 0,
+        "explanation": "Paradigma statis mengakui perkembangan pesat di masa kanak-kanak dan hilangnya fungsi saat sel rusak. Yang dianggap mustahil adalah perubahan sirkuit setelah dewasa, jadi otak lansia yang masih beradaptasi mematahkan keyakinan itu.",
+        "evidence_quote": "Bahkan pada lansia, otak masih memiliki kemampuan untuk berubah dan beradaptasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana hubungan genetik dan aktivitas dalam pandangan otak yang dinamis?",
+        "options": [
+          "Genetik tidak lagi berperan sejak aktivitas diketahui bisa mengubah otak",
+          "Genetik masih ikut membatasi, dan aktivitas ikut mengarahkan perkembangan",
+          "Genetik menetapkan batas, dan aktivitas sebatas menjaga agar tidak menurun",
+          "Genetik berperan sampai usia dewasa, lalu aktivitas mengambil alih sesudahnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Genetik tidak lagi dipandang sebagai satu-satunya batas, jadi perannya tetap ada. Aktivitas dan cara berpikir memberi kita kendali atas perkembangan otak, dan itu lebih dari sekadar menjaga kondisi yang ada.",
+        "evidence_quote": "dan \"genetik\" tidak lagi menjadi satu-satunya batas.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam perumpamaan jalan di hutan, apa yang terjadi di otak ketika seseorang sudah sampai di tahap \"jalan raya\"?",
+        "options": [
+          "Sinyal melambat supaya setiap gerakan lebih teliti",
+          "Jalur bertambah ke segala arah tanpa ada yang utama",
+          "Jalur baru dibuka lagi dari awal pada tiap latihan",
+          "Sinyal meluncur cepat di jalur yang sering dilewati"
+        ],
+        "answer_index": 3,
+        "explanation": "Jalan raya menggambarkan keahlian: jalur yang sama sudah dilewati berulang kali sampai bersih dan lebar. Membuka jalur dari awal justru menggambarkan fase menembus semak, ketika sesuatu baru mulai dipelajari.",
+        "evidence_quote": "Sinyal listrik di otak kamu kini bisa meluncur dengan cepat tanpa hambatan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pemindaian menunjukkan satu area otak menebal setelah pemiliknya berlatih berbulan-bulan. Jenis perubahan apa ini, dan apa alasannya?",
+        "options": [
+          "Fungsional, karena areanya makin sering bekerja",
+          "Struktural, karena wujud fisik areanya berubah",
+          "Struktural, karena tugasnya berpindah ke area lain",
+          "Fungsional, karena tugasnya berpindah ke area lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Area yang menebal adalah perubahan pada bentuk fisik otak akibat pembelajaran, dan itu ciri perubahan struktural. Perpindahan tugas ke area lain adalah ciri perubahan fungsional, sedangkan hasil pemindaian ini tidak menunjukkan perpindahan apa pun.",
+        "evidence_quote": "Kemampuan otak untuk secara fisik mengubah strukturnya sebagai hasil dari pembelajaran",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perubahan otak digambarkan sebagai fungsi dari atensi dikali repetisi. Kalau keduanya diberi angka dan hasil kali terbesar berarti perubahan terbesar, latihan mana yang paling unggul?",
+        "options": [
+          "Atensi 5, diulang 4 kali",
+          "Atensi 4, diulang 6 kali",
+          "Atensi 2, diulang 9 kali",
+          "Atensi 8, diulang 2 kali"
+        ],
+        "answer_index": 1,
+        "explanation": "Hasil kalinya 24, sedangkan yang lain 18, 16, dan 20. Karena keduanya dikalikan, ulangan yang paling banyak atau atensi yang paling tinggi belum tentu unggul kalau faktor pasangannya rendah.",
+        "evidence_quote": "adalah fungsi ($f$) dari seberapa besar perhatian yang kamu berikan dikalikan dengan seberapa sering kamu mengulanginya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Terapi fisik intensif setelah stroke dapat membantu pasien bergerak kembali. Perubahan apa di otak yang menjelaskan kemungkinan itu?",
+        "options": [
+          "Bagian yang rusak menebal sampai sanggup bekerja lagi",
+          "Bagian yang rusak hidup kembali karena sering digerakkan",
+          "Bagian yang sehat menyusut supaya energinya bisa dialihkan",
+          "Bagian yang sehat mengambil alih tugas bagian yang rusak"
+        ],
+        "answer_index": 3,
+        "explanation": "Ini contoh perubahan fungsional: tugas berpindah dari area yang rusak ke area yang tidak rusak. Lewat terapi yang intensif, pasien dapat mengajar bagian yang sehat untuk mengambil alih, jadi yang berubah adalah pembagian tugasnya.",
+        "evidence_quote": "pasien dapat \"mengajar\" bagian otak yang sehat untuk mengambil alih fungsi bagian yang rusak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peneliti menemukan korteks yang menebal pada orang dewasa yang belajar bahasa baru. Temuan itu menjadi petunjuk untuk kesimpulan yang mana?",
+        "options": [
+          "Korteks yang tebal membuat orang gemar bahasa",
+          "Orang dewasa belajar bahasa secepat anak-anak",
+          "Plastisitas masih bekerja di usia dewasa",
+          "Bahasa baru menggantikan bahasa ibu di korteks"
+        ],
+        "answer_index": 2,
+        "explanation": "Penebalan itu memberi petunjuk bahwa otak dewasa masih bisa berubah saat belajar. Temuannya tidak membandingkan kecepatan dengan anak-anak, dan urutannya adalah belajar dulu, lalu penebalan terlihat.",
+        "evidence_quote": "orang dewasa yang belajar bahasa baru, petunjuk bahwa \"plastisitas\" masih bekerja",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap malam seseorang mengulang-ulang kekhawatiran yang sama. Kalau dilihat dari cara kerja neuroplastisitas, apa yang terjadi pada otaknya?",
+        "options": [
+          "Jalur rasa cemasnya menjadi makin efisien",
+          "Otaknya tetap sama karena emosi tidak dilatih",
+          "Jalur rasa cemasnya melemah karena jenuh dipakai",
+          "Otaknya menyaring pola itu karena merugikan"
+        ],
+        "answer_index": 0,
+        "explanation": "Otak tidak membedakan apakah yang dilatih itu baik atau buruk, jadi pikiran cemas yang terus diulang pun menguat. Tidak ada saringan yang menolak pola merugikan, tetapi sirkuitnya tetap bisa dipahat ulang. Rasa cemas yang mengganggu tetap perlu dibicarakan dengan tenaga profesional.",
+        "evidence_quote": "Jika kamu terus-menerus melatih pikiran negatif atau kecemasan, otak kamu akan menjadi sangat efisien dalam merasa cemas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Belum ada keahlian baru yang kukuasai minggu ini, jadi secara fisik otakku sama persis dengan minggu lalu.\" Apa yang keliru dari ucapannya?",
+        "options": [
+          "Pengalaman yang dilalui sudah ikut mengubah sirkuit otak",
+          "Perubahan otak berjalan mengikuti usia, terlepas dari pengalaman",
+          "Sirkuit otak berganti seluruhnya setiap kali satu minggu berlalu",
+          "Keahlian baru sudah terbentuk, hanya saja ia belum menyadarinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Otak hari ini berbeda secara fisik dengan otak kemarin karena pengalaman memahat sirkuitnya. Jadi perubahan sudah berlangsung sebelum keahlian tercapai, dan pemicunya adalah apa yang kamu alami.",
+        "evidence_quote": "Otak kamu hari ini secara fisik berbeda dengan otak kamu kemarin",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_anatomi-pembelajaran-neuron-dan-sinapsis.html": [
+      {
+        "question": "Kalau otak diumpamakan komputer, neuron adalah prosesornya. Di bagian mana perumpamaan ini meleset?",
+        "options": [
+          "Neuron dapat berubah bentuk, sedangkan prosesor tetap",
+          "Neuron sebatas menyimpan informasi, sedangkan prosesor mengolahnya",
+          "Neuron bekerja sendiri-sendiri, sedangkan prosesor terhubung",
+          "Neuron bekerja tanpa listrik, sedangkan prosesor memakainya"
+        ],
+        "answer_index": 0,
+        "explanation": "Neuron dan prosesor sama-sama mengolah informasi, dan neuron juga memakai sinyal listrik. Bedanya, prosesor silikon bersifat statis, sedangkan neuron dinamis dan bentuknya bisa berubah.",
+        "evidence_quote": "tidak seperti prosesor silikon yang statis, neuron bersifat dinamis dan dapat berubah bentuk",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dendrit sebuah neuron sudah menerima sinyal, tetapi pesannya tidak diteruskan. Bagian mana yang menentukan hal itu?",
+        "options": [
+          "Mielin, tempat sinyal yang lemah ditahan dan disaring",
+          "Akson, tempat sinyal diubah menjadi molekul kimia",
+          "Terminal akson, tempat sinyal dari tetangga diterima",
+          "Soma, tempat sinyal ditimbang cukup kuat atau tidak"
+        ],
+        "answer_index": 3,
+        "explanation": "Soma memutuskan apakah pesan diteruskan, berdasarkan kuatnya sinyal dari dendrit. Mielin memang ikut memengaruhi sinyal, tetapi tugasnya mempercepat dan mencegah kebocoran di sepanjang akson.",
+        "evidence_quote": "Jika sinyal yang diterima dari dendrit cukup kuat, soma akan memutuskan untuk meneruskan pesan tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andaikan selubung mielin pada sebuah akson menipis. Apa akibat yang paling bisa diperkirakan?",
+        "options": [
+          "Sinyal melambat dan lebih mudah bocor",
+          "Celah sinapsis melebar di ujung akson",
+          "Sinyal tidak lagi tertangkap oleh dendrit",
+          "Neurotransmitter tertahan di dalam vesikel"
+        ],
+        "answer_index": 0,
+        "explanation": "Mielin bekerja seperti isolasi kabel: mempercepat transmisi dan mencegah kebocoran informasi. Kalau lapisannya berkurang, dua manfaat itulah yang ikut berkurang. Dendrit, vesikel, dan celah sinapsis punya urusan sendiri.",
+        "evidence_quote": "Fungsinya mirip dengan isolasi kabel listrik, yaitu mempercepat transmisi sinyal dan mencegah kebocoran informasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah neuron menerima stimulus, tetapi tegangannya belum mencapai ambang sekitar −55 mV. Apa yang terjadi?",
+        "options": [
+          "Neuron menembak dengan lonjakan yang lebih lemah",
+          "Neuron tidak menembak dan pesan berhenti di situ",
+          "Neuron melewatkan listrik dan langsung melepas zat kimia",
+          "Neuron menembak, tetapi sinyalnya berjalan lebih lambat"
+        ],
+        "answer_index": 1,
+        "explanation": "Ambang bekerja sebagai syarat: selama belum tercapai, pesan tidak dikirim. Stimulus yang kurang kuat tidak menghasilkan versi pesan yang lebih lemah atau lebih lambat, dan zat kimia baru dilepas setelah sinyal listrik sampai ke terminal akson.",
+        "evidence_quote": "Jika stimulus yang diterima tidak mencapai ambang batas ini, pesan tidak akan dikirim.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di dalam neuron pesan berjalan sebagai listrik, tetapi antarneuron pesan itu dibawa zat kimia. Mengapa perlu berganti bentuk?",
+        "options": [
+          "Lapisan mielin menahan listrik agar tidak keluar dari akson",
+          "Zat kimia bergerak lebih cepat daripada sinyal listrik",
+          "Ada celah kosong yang tidak bisa dilompati listrik",
+          "Listriknya sudah habis dipakai soma untuk mengolah nutrisi"
+        ],
+        "answer_index": 2,
+        "explanation": "Terminal akson dan dendrit tetangga tidak bersentuhan. Listrik tidak bisa melompati celah sinapsis, jadi pesannya dititipkan pada neurotransmitter. Mielin membungkus akson, sedangkan pergantian bentuk ini terjadi di ujungnya.",
+        "evidence_quote": "Karena sinyal listrik tidak bisa \"melompati\" celah kosong, otak mengubah bahasa listrik menjadi bahasa kimiawi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Neurotransmitter sudah dilepaskan dan sudah menyeberangi celah sinapsis, tetapi neuron penerima tetap diam. Penyebab mana yang paling masuk akal?",
+        "options": [
+          "Soma neuron pengirim belum meneruskan pesannya",
+          "Vesikel di terminal akson masih tertutup rapat",
+          "Sinyal listrik belum sampai ke terminal akson",
+          "Molekulnya tidak cocok dengan reseptor di dendrit"
+        ],
+        "answer_index": 3,
+        "explanation": "Molekul harus menempel pada reseptor seperti kunci yang pas dengan gembok, baru muncul sinyal listrik baru. Tiga kemungkinan lain terjadi sebelum pelepasan, padahal molekulnya sudah telanjur menyeberang.",
+        "evidence_quote": "Jika kunci tersebut pas, neuron penerima akan membangkitkan sinyal listrik baru, dan pesan pun berlanjut.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Apa yang paling mungkin terganggu kalau peran GABA di otak melemah?",
+        "options": [
+          "Kemampuan menahan banjir informasi",
+          "Kecepatan sinyal di sepanjang akson",
+          "Pengolahan nutrisi di badan sel",
+          "Penguatan koneksi antara sel saraf"
+        ],
+        "answer_index": 0,
+        "explanation": "GABA adalah rem yang menenangkan otak supaya tidak kelebihan informasi. Penguatan koneksi adalah tugas glutamat, nutrisi diolah di soma, dan kecepatan sinyal bergantung pada mielin.",
+        "evidence_quote": "Berfungsi menenangkan otak agar tidak terjadi kelebihan informasi (*overload*).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu akhirnya berhasil memecahkan soal yang sulit, dan otakmu melepaskan dopamin. Apa sumbangan dopamin pada momen itu?",
+        "options": [
+          "Menebalkan lapisan mielin di jalur yang baru",
+          "Membuka celah sinapsis supaya listrik bisa lewat",
+          "Memasok energi bagi sinapsis yang kelelahan",
+          "Memberi tanda bahwa kegiatan ini layak diingat"
+        ],
+        "answer_index": 3,
+        "explanation": "Dopamin adalah neurotransmitter hadiah. Pelepasannya setelah berhasil membuat otak menandai aktivitas itu sebagai sesuatu yang penting. Lapisan mielin menebal lewat pengulangan latihan, sedangkan energi untuk sinapsis berasal dari ATP.",
+        "evidence_quote": "dopamin dilepaskan, membuat otak menandai aktivitas tersebut sebagai sesuatu yang penting untuk diingat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah belajar intensif dua jam, badanmu terasa lelah walau kamu hanya duduk. Dugaan biologis mana yang bisa ikut menjelaskannya?",
+        "options": [
+          "Soma berhenti mengolah nutrisi selama sinyal lewat",
+          "Pengiriman pesan di sinapsis memakan banyak energi",
+          "Pertukaran ion menghabiskan persediaan natrium di akson",
+          "Dendrit yang makin rimbun menyerap nutrisi milik otot"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengiriman pesan di sinapsis membutuhkan energi (ATP) yang besar, dan hal itu diduga ikut berperan dalam rasa lelah. Natrium bertukar melintasi membran saat sinyal berjalan, soma mengolah nutrisi, dan dendrit menerima sinyal.",
+        "evidence_quote": "Proses pengiriman pesan di sinapsis membutuhkan energi (ATP) yang besar, dan itu diduga ikut berperan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah sebulan berlatih gitar, jarimu bergerak lancar dan orang menyebutnya memori otot. Perubahan apa yang ada di balik sebutan itu?",
+        "options": [
+          "Celah sinapsis tertutup sehingga neuron saling bersentuhan",
+          "Neurotransmitter tidak dilepas lagi karena jalurnya hafal",
+          "Reseptor bertambah dan selubung mielin menebal",
+          "Otot jari menyimpan urutan gerak menggantikan neuron"
+        ],
+        "answer_index": 2,
+        "explanation": "Meski namanya memori otot, yang berubah adalah jalur sarafnya: reseptor lebih banyak dan mielin lebih tebal, sehingga sinyal mengalir lebih cepat. Pesan antarneuron tetap menyeberang lewat neurotransmitter.",
+        "evidence_quote": "Jumlah reseptor meningkat, dan selubung mielin menebal.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_mekanisme-pembentukan-jalur-saraf-bagaimana-otak-m.html": [
+      {
+        "question": "Ujung akson sudah menumbuhkan cabang baru, tetapi belum ada sambungan dengan neuron lain. Apa yang masih harus terjadi?",
+        "options": [
+          "Cabang menemukan dendrit, lalu protein mengunci sambungannya",
+          "Cabang yang lain dipangkas, lalu akson kedua mulai ditumbuhkan",
+          "Mielin membungkus cabang, lalu cabang mencari neuron tetangga",
+          "Area korteks meluas, lalu dendrit menghasilkan akson yang baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Setelah tumbuh, cabang akson mencari neuron yang relevan lewat ujungnya yang peka (growth cones), kemudian terjadi jabat tangan kimiawi dan struktur protein mengunci koneksi. Mielin baru berperan setelah jalurnya terbentuk.",
+        "evidence_quote": "Struktur protein mulai terbentuk untuk mengunci koneksi ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perubahan pertama: dua neuron kini punya titik temu yang tadinya tidak ada. Perubahan kedua: jalur yang sudah ada dibungkus lapisan lemak. Apa nama keduanya secara berurutan?",
+        "options": [
+          "Sinaptogenesis, lalu reorganisasi kortikal",
+          "Mielinisasi, lalu sinaptogenesis",
+          "Reorganisasi kortikal, lalu mielinisasi",
+          "Sinaptogenesis, lalu mielinisasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Sinaptogenesis menciptakan titik temu baru, sedangkan mielinisasi melapisi akson supaya sinyalnya lebih cepat. Reorganisasi kortikal berbeda skalanya, yaitu ketika area otak untuk suatu keterampilan memperluas wilayahnya.",
+        "evidence_quote": "yaitu proses penciptaan sinapsis (titik temu) baru antara neuron",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang baru seminggu berlatih dribble. Koneksi sarafnya sudah terbentuk, tetapi gerakannya masih lambat. Apa penjelasan yang paling pas?",
+        "options": [
+          "Area korteks untuk gerakan itu sudah terlalu luas",
+          "Akson di jalur itu belum banyak terbungkus mielin",
+          "Cabang akson di jalur itu masih mencari dendrit",
+          "Sinapsis di jalur itu sudah mulai ikut terpangkas"
+        ],
+        "answer_index": 1,
+        "explanation": "Jalur yang baru terbentuk masih lambat dan rapuh sampai mielinnya menebal lewat latihan. Tahap mencari dendrit sudah lewat, karena koneksinya sudah ada.",
+        "evidence_quote": "Setelah koneksi atau jalur saraf terbentuk, jalur tersebut awalnya masih lambat dan rapuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana mielin membuat sinyal bergerak lebih cepat di sepanjang akson?",
+        "options": [
+          "Sinyal meloncat dari satu celah mielin ke celah berikutnya",
+          "Sinyal terbagi ke banyak cabang sehingga bebannya lebih ringan",
+          "Sinyal menempuh akson yang memendek karena terbungkus rapat",
+          "Sinyal diubah menjadi zat kimia yang mengalir di dalam lapisan"
+        ],
+        "answer_index": 0,
+        "explanation": "Di antara bungkus mielin ada celah yang disebut Nodes of Ranvier, dan sinyal elektrik meloncat dari celah ke celah. Panjang akson dan jenis sinyalnya tidak berubah, yang berubah adalah cara sinyal itu melaju.",
+        "evidence_quote": "Mielin memungkinkan sinyal elektrik meloncat dengan kecepatan tinggi dari celah ke celah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Semasa kecil seseorang fasih berbahasa daerah, lalu belasan tahun tidak memakainya. Kini ia canggung saat mencobanya lagi. Apa yang paling mungkin terjadi pada jalur sarafnya?",
+        "options": [
+          "Sebagian tertutup mielin yang terus menebal",
+          "Sebagian terkunci karena masa kecilnya sudah lewat",
+          "Sebagian dipangkas untuk menghemat energi",
+          "Sebagian aus karena dulu terlalu sering dipakai"
+        ],
+        "answer_index": 2,
+        "explanation": "Otak memakai prinsip gunakan atau hilangkan: koneksi yang jarang dipakai diputus agar energi mengalir ke jalur yang lebih sering digunakan. Jalur yang sering dipakai justru mendapat aliran energi itu, jadi pemakaian tidak membuatnya aus.",
+        "evidence_quote": "Otak akan memutus koneksi tersebut agar energi bisa dialirkan ke jalur yang lebih sering digunakan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada pemain biola, area korteks yang mewakili jari tangan kiri lebih luas. Dari mana wilayah tambahan seperti itu diperoleh?",
+        "options": [
+          "Dari sinapsis lama yang sudah selesai dipangkas",
+          "Dari area tangan kanan yang sama aktifnya",
+          "Dari area di sekitarnya yang kurang aktif",
+          "Dari lapisan mielin yang menumpuk di korteks"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam reorganisasi kortikal, keterampilan yang dilatih intensif memperluas wilayahnya dengan mengambil alih area sekitar yang kurang aktif. Area tangan kanan yang sama aktifnya tidak cocok, karena yang diambil alih adalah area yang kurang aktif.",
+        "evidence_quote": "dengan mengambil alih area di sekitarnya yang kurang aktif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa berhenti berlatih ketika penguatan jalur sarafnya belum melewati ambang. Bagaimana nasib jalur itu?",
+        "options": [
+          "Bertahan, hanya saja lebih lambat matang",
+          "Lenyap seketika begitu latihannya berhenti",
+          "Menguat perlahan selama ia beristirahat",
+          "Tetap lemah dan mudah ikut terpangkas"
+        ],
+        "answer_index": 3,
+        "explanation": "Jalur dianggap bertahan bila penguatannya melewati semacam ambang, dan penguatan yang bertahan lama itu dikenal sebagai Long-Term Potentiation. Di bawah ambang, jalurnya rentan dipangkas, dan itu berbeda dari lenyap seketika.",
+        "evidence_quote": "Kalau belum melewati ambang itu, jalurnya tetap lemah dan rentan ikut dipangkas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa sumbangan fokus yang tajam bagi sinapsis yang baru terbentuk?",
+        "options": [
+          "Membungkus sambungannya dengan lapisan lemak",
+          "Memicu zat kimia otak yang merekatkan sambungannya",
+          "Memutus sambungan lama supaya ruangnya tersedia",
+          "Memberi waktu istirahat bagi pembentukan proteinnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Fokus tinggi memicu pelepasan neurokimia yang berfungsi seperti lem untuk sinapsis baru. Lapisan lemak yang membungkus akson adalah mielin, dan perannya mempercepat sinyal di jalur yang sudah ada.",
+        "evidence_quote": "Fokus yang tajam memicu pelepasan neurokimia yang berfungsi seperti \"lem\" untuk sinapsis baru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu punya tiga jam dalam seminggu untuk menghafal kosakata. Jadwal mana yang paling sesuai dengan repetisi berjarak?",
+        "options": [
+          "Tiga jam pada Sabtu, dengan jeda tiap setengah jam",
+          "Satu jam pada Senin, Rabu, dan Sabtu",
+          "Dua jam Sabtu pagi, lalu satu jam Sabtu siang",
+          "Tiga jam pada Sabtu, tepat sebelum kuis dimulai"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengulangan berkala memberi sinyal kepada otak bahwa jalur ini penting, sehingga mielinisasinya terpicu lebih tebal. Jadwal tiga hari membuatmu kembali ke materi secara berkala, sedangkan tiga jadwal lain menaruh semuanya di hari Sabtu.",
+        "evidence_quote": "Pengulangan berkala memberikan sinyal kepada otak bahwa jalur ini \"penting\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa memotong jam tidurnya demi menambah latihan. Proses mana yang paling dirugikan karena berlangsung maksimal saat tidur nyenyak?",
+        "options": [
+          "Penumbuhan cabang akson dan pencarian dendrit",
+          "Perluasan area korteks untuk keterampilan yang dilatih",
+          "Pembentukan protein sinapsis dan pembersihan jalur",
+          "Penebalan lapisan mielin dan percepatan sinyal"
+        ],
+        "answer_index": 2,
+        "explanation": "Pembentukan protein sinapsis dan pruning terjadi secara maksimal saat tidur nyenyak, jadi keduanya paling terganggu ketika jam tidur berkurang. Cabang akson tumbuh saat informasi baru diterima, dan mielin menebal lewat pengulangan yang konsisten.",
+        "evidence_quote": "Proses fisik pembentukan protein sinapsis dan pembersihan jalur saraf yang tidak perlu (pruning) terjadi secara maksimal saat kita tidur nyenyak.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_prinsip-hebbian-fire-together-wire-together.html": [
+      {
+        "question": "Pada tahun 1949, teori-teori yang ada memandang otak sebagai mesin statis. Apa yang ditawarkan Donald Hebb saat itu?",
+        "options": [
+          "Mekanisme biologis tentang cara pembelajaran terjadi",
+          "Semboyan pendek tentang sel yang menyala bersamaan",
+          "Pembagian area otak menurut jenis ingatan yang disimpan",
+          "Hasil pemindaian yang menunjukkan otak dewasa menebal"
+        ],
+        "answer_index": 0,
+        "explanation": "Lewat The Organization of Behavior, Hebb mengusulkan mekanisme biologis tentang bagaimana pembelajaran terjadi. Semboyan \"cells that fire together wire together\" adalah rangkuman Carla Shatz atas gagasan itu.",
+        "evidence_quote": "Hebb mengusulkan sebuah mekanisme biologis tentang bagaimana pembelajaran terjadi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Neuron A sangat sering menyala, tetapi koneksinya dengan neuron B tidak kunjung menguat. Penyebab mana yang paling sesuai dengan prinsip Hebbian?",
+        "options": [
+          "B terletak terlalu dekat dengan ujung akson A",
+          "B terlalu sering menyala serempak dengan A",
+          "B tidak ikut merespons saat A menyala",
+          "B sudah pernah dipicu oleh A pada hari sebelumnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Penguatan memerlukan sinkronisitas. Seberapa sering pun A menyala, koneksi tidak menguat kalau B tidak merespons. Kedekatan, keserempakan, dan pemicuan berulang justru syarat yang mendukung penguatan.",
+        "evidence_quote": "Jika sel A menyala tetapi sel B tidak merespons, atau jika sel B menyala tanpa pengaruh dari sel A, maka koneksi tidak akan menguat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Istilah Long-Term Potentiation (LTP) paling tepat dipakai untuk peristiwa yang mana?",
+        "options": [
+          "Neuron baru terus bertambah selama masa latihan",
+          "Sinyal antara dua neuron menguat dan bertahan lama",
+          "Satu neuron terus menyala lama tanpa pasangannya",
+          "Listrik di dalam satu neuron melonjak sesaat"
+        ],
+        "answer_index": 1,
+        "explanation": "LTP adalah penguatan jangka panjang dalam transmisi sinyal antara dua neuron yang lahir dari stimulasi sinkron. Jadi yang berubah adalah hubungan keduanya, dan aktivitas satu neuron saja belum cukup.",
+        "evidence_quote": "Ini adalah penguatan jangka panjang dalam transmisi sinyal antara dua neuron yang dihasilkan dari stimulasi sinkron.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Perubahan kekuatan koneksi dirumuskan sebagai laju pembelajaran × aktivitas neuron i × aktivitas neuron j. Jika kedua aktivitas dilipatduakan dan laju pembelajaran tetap, perubahannya menjadi berapa?",
+        "options": [
+          "Delapan kali semula",
+          "Dua kali semula",
+          "Tetap seperti semula",
+          "Empat kali semula"
+        ],
+        "answer_index": 3,
+        "explanation": "Kedua aktivitas dikalikan, jadi 2 × 2 menghasilkan empat kali perubahan semula. Jawaban dua kali muncul kalau hanya satu neuron yang aktivitasnya naik, sedangkan delapan kali butuh laju pembelajaran yang ikut dilipatduakan.",
+        "evidence_quote": "\\Delta w_{ij} = \\eta x_i x_j",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu ingin kata Korea untuk payung langsung muncul setiap kali melihat payung. Cara latihan mana yang paling memanfaatkan prinsip Hebbian?",
+        "options": [
+          "Melihat gambarnya sambil mendengar katanya, berkali-kali",
+          "Mendengar katanya berkali-kali malam ini, gambarnya besok",
+          "Melihat gambarnya lama-lama, lalu mendengar katanya sekali",
+          "Mendengar katanya berkali-kali sambil membayangkan kata lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Neuron visual dan neuron auditoris perlu menyala pada waktu yang sama supaya saling terhubung. Mengulang salah satunya di waktu terpisah membuat pasangan itu tidak menyala bersama, walau jumlah ulangannya banyak.",
+        "evidence_quote": "secara bersamaan, kedua kelompok neuron ini menyala (*fire*) pada waktu yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jembatan permanen dibangun menggantikan tali tambang yang rapuh. Tahap mana dalam proses belajar yang digambarkan perumpamaan ini?",
+        "options": [
+          "Gambar langsung memunculkan kata yang jadi pasangannya",
+          "Dua kelompok neuron mulai menyala bersamaan",
+          "Otak mengirim protein untuk memperkuat sinapsis",
+          "Zat kimia di celah sinapsis membuka reseptor khusus"
+        ],
+        "answer_index": 2,
+        "explanation": "Perumpamaan ini menggambarkan perubahan struktural, saat sambungan yang rapuh diperkokoh dengan protein. Aktivasi ganda dan terbukanya reseptor terjadi sebelum itu, sedangkan kata yang muncul otomatis adalah hasil akhirnya.",
+        "evidence_quote": "Ibarat membangun jembatan permanen menggantikan tali tambang yang rapuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin mulai rutin menulis jurnal. Rencana mana yang paling sesuai dengan habit stacking?",
+        "options": [
+          "Menulis setiap kali suasana hati sedang bersemangat",
+          "Menulis tepat setelah makan malam yang sudah rutin",
+          "Menulis beberapa jam setelah makan malam yang sudah rutin",
+          "Menulis tepat setelah lari pagi yang juga baru dimulai"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebiasaan baru ditempelkan tepat sesudah kebiasaan lama supaya kedua sirkuitnya menyala bersama. Lari pagi yang baru dimulai belum menjadi kebiasaan lama, dan jarak beberapa jam membuat keduanya tidak menyala bersama.",
+        "evidence_quote": "kamu memaksa kedua sirkuit ini untuk *fire together*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah lama bermain sebuah gim, reaksimu jauh lebih cepat. Apa yang terjadi pada sirkuit penglihatan dan sirkuit gerakmu?",
+        "options": [
+          "Sirkuit penglihatan mengambil alih tugas sirkuit gerak yang lambat",
+          "Sirkuit gerak menguat sendiri dan tidak lagi memerlukan penglihatan",
+          "Keduanya belajar aktif bergantian sehingga tidak saling mengganggu",
+          "Keduanya berulang kali aktif serempak hingga sinapsisnya menguat"
+        ],
+        "answer_index": 3,
+        "explanation": "Input visual dan respons motorik terjadi berulang kali secara sinkron, lalu sinapsis di sirkuit itu menguat (LTP). Aktif bergantian justru menghilangkan keserempakan yang dibutuhkan untuk penguatan.",
+        "evidence_quote": "karena input visual dan respons motorik terjadi berulang kali secara sinkron, sinapsis di sirkuit tersebut menguat (LTP)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu harus mengingat arti istilah inflasi. Cara mana yang paling mengandalkan asosiasi?",
+        "options": [
+          "Membaca definisinya, lalu menguji ingatan keesokan harinya",
+          "Membaca definisinya sambil mengingat harga jajan yang naik",
+          "Membaca definisinya dengan suara keras sebanyak lima kali",
+          "Menyalin definisinya sambil mewarnai kata-kata pentingnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Otak belajar dengan menghubungkan informasi baru dengan yang sudah ada lewat aktivitas bersamaan. Mengulang dengan suara keras memang repetisi, dan mewarnai membuatmu memperhatikan tulisannya, tetapi di situ belum ada pengetahuan lama yang ikut dinyalakan.",
+        "evidence_quote": "Otak belajar dengan menghubungkan informasi baru dengan informasi yang sudah ada melalui aktivitas yang bersamaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selain menambah jumlah pengulangan, apa lagi yang dapat membuat koneksi dua neuron makin permanen?",
+        "options": [
+          "Keduanya menyala bersama dengan lebih kuat",
+          "Salah satunya menyala jauh lebih lama",
+          "Keduanya menyala kuat, tetapi secara bergantian",
+          "Salah satunya terhubung ke lebih banyak neuron"
+        ],
+        "answer_index": 0,
+        "explanation": "Koneksi makin permanen ketika dua neuron makin sering atau makin kuat menyala bersama. Menyala bergantian atau menambah lama aktivitas satu neuron saja tidak memenuhi syarat menyala bersama.",
+        "evidence_quote": "Semakin sering atau semakin kuat dua neuron menyala bersama, semakin permanen koneksi yang terbentuk.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_neurogenesis-kelahiran-sel-saraf-baru.html": [
+      {
+        "question": "Empat perubahan berikut terjadi di otak yang sedang belajar. Mana yang tergolong neurogenesis?",
+        "options": [
+          "Akson lama mendapat lapisan mielin yang baru",
+          "Dua neuron lama membentuk titik temu baru",
+          "Neuron lama menumbuhkan cabang dendrit baru",
+          "Sel punca neural menghasilkan sel saraf baru"
+        ],
+        "answer_index": 3,
+        "explanation": "Neurogenesis menambahkan perangkat keras baru, yaitu neuron yang lahir dari sel punca. Cabang, titik temu, dan mielin yang baru muncul pada neuron yang sudah ada, jadi itu penguatan atau penyusunan ulang kabel lama.",
+        "evidence_quote": "adalah proses pembentukan neuron (sel saraf) baru dari sel punca neural (*neural stem cells*)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Bagaimana neurogenesis di otak orang dewasa digambarkan dibandingkan dengan masa janin?",
+        "options": [
+          "Lebih deras, karena orang dewasa lebih banyak belajar",
+          "Lebih terbatas, terutama di beberapa lokasi",
+          "Sudah berhenti, lalu digantikan oleh penguatan sinapsis",
+          "Sama derasnya, tetapi tersebar merata di seluruh otak"
+        ],
+        "answer_index": 1,
+        "explanation": "Neurogenesis dewasa digambarkan terbatas dibandingkan masa perkembangan janin, dan terutama terjadi di beberapa lokasi seperti hipokampus. Anggapan bahwa prosesnya sudah berhenti adalah dogma lama yang ditinggalkan.",
+        "evidence_quote": "Meskipun terjadi secara terbatas di otak dewasa dibandingkan saat masa perkembangan janin",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hipokampus diibaratkan salah satu bagian perpustakaan. Bagian mana yang paling cocok dengan tugasnya?",
+        "options": [
+          "Pusat sortir yang menerima dan meneruskan buku baru",
+          "Meja baca tempat pengunjung memahami isi buku",
+          "Katalog tetap yang isinya disusun sekali di awal",
+          "Rak besar yang menyimpan buku untuk jangka panjang"
+        ],
+        "answer_index": 0,
+        "explanation": "Hipokampus menerima informasi baru, mengategorikannya, lalu mengirimkannya ke tempat yang tepat. Rak penyimpanan jangka panjangnya adalah korteks, jadi penerimaan dan penyimpanan jangka panjang berlangsung di tempat yang berbeda.",
+        "evidence_quote": "Tugasnya adalah menerima buku-buku baru (informasi), mengategorikannya, dan mengirimkannya ke rak yang tepat (memori jangka panjang di korteks).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Otak sudah punya miliaran neuron. Kelebihan apa yang membuat neuron muda tetap berguna?",
+        "options": [
+          "Lebih cepat mengirim sinyal karena mielinnya tebal",
+          "Lebih hemat energi saat meneruskan sinyal",
+          "Lebih kuat menyimpan ingatan lama yang sudah mapan",
+          "Lebih lentur dan lebih mudah membentuk koneksi"
+        ],
+        "answer_index": 3,
+        "explanation": "Neuron muda lebih fleksibel dan lebih mudah menjalin koneksi dibandingkan neuron senior. Karena itu ia diibaratkan karyawan baru yang membantu memproses arus informasi, sedangkan tugas menyimpan untuk jangka panjang ada di korteks.",
+        "evidence_quote": "Neuron muda lebih fleksibel dan lebih mudah membentuk koneksi dibandingkan neuron \"senior\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kemampuan sehari-hari mana yang paling mengandalkan pemisahan pola (pattern separation)?",
+        "options": [
+          "Mengingat letak kunci hari ini tanpa tertukar dengan kemarin",
+          "Mengingat wajah teman lama setelah melihat foto masa kecilnya",
+          "Mengingat nomor telepon dengan cara mengulangnya terus-menerus",
+          "Mengingat langkah menyetir tanpa perlu memikirkannya lagi"
+        ],
+        "answer_index": 0,
+        "explanation": "Pemisahan pola adalah kemampuan membedakan dua memori yang sangat mirip, seperti letak kunci di dua hari yang berurutan. Mengenali wajah lewat foto juga soal ingatan, tetapi di sana tidak ada dua memori mirip yang harus dipisahkan.",
+        "evidence_quote": "Ini adalah kemampuan otak untuk membedakan dua memori yang sangat mirip.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penelitian menemukan bahwa neurogenesis yang tinggi berkorelasi dengan kemampuan pulih dari stres psikologis. Pernyataan mana yang melampaui temuan itu?",
+        "options": [
+          "Neurogenesis yang tinggi cenderung muncul bersama kemampuan pulih",
+          "Arah sebab akibat antara keduanya belum terjawab oleh korelasi itu",
+          "Neurogenesis yang tinggi menyebabkan orang cepat pulih dari stres",
+          "Faktor lain mungkin ikut menjelaskan mengapa keduanya bergerak bersama"
+        ],
+        "answer_index": 2,
+        "explanation": "Korelasi menunjukkan bahwa dua hal bergerak bersama. Menyebut salah satunya sebagai penyebab adalah langkah tambahan yang belum didukung oleh kata berkorelasi. Tiga pernyataan lain masih berada dalam batas temuannya.",
+        "evidence_quote": "Penelitian menunjukkan bahwa tingkat neurogenesis yang tinggi berkorelasi dengan kemampuan seseorang untuk pulih dari stres psikologis.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kalimat mana yang paling setia pada temuan tentang depresi klinis dan hipokampus?",
+        "options": [
+          "Aktivitas fisik sudah terbukti memulihkan volume hipokampus",
+          "Volume hipokampus yang menyusut memicu depresinya",
+          "Volume hipokampus penderita sering kali menyusut",
+          "Obat antidepresan sudah terbukti bekerja lewat neuron baru"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang dilaporkan adalah penyusutan yang sering terlihat pada penderita, tanpa menyebutnya sebagai pemicu. Peran kelahiran neuron baru dalam kerja obat antidepresan dan aktivitas fisik masih berupa dugaan, dan itu pun hanya sebagian. Keluhan depresi tetap perlu dibicarakan dengan dokter.",
+        "evidence_quote": "penderita depresi klinis sering kali mengalami penyusutan volume hipokampus",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sel baru sudah tiba di lokasi yang membutuhkannya, tetapi jenisnya belum ditentukan. Tahap apa yang menyusul?",
+        "options": [
+          "Migrasi, saat sel berpindah tempat",
+          "Diferensiasi, saat sel menjadi neuron",
+          "Integrasi, saat sel menjalin sambungan",
+          "Proliferasi, saat sel punca membelah"
+        ],
+        "answer_index": 1,
+        "explanation": "Urutannya proliferasi, migrasi, diferensiasi, lalu integrasi sinaptik. Sel yang sudah tiba berarti telah melewati migrasi, dan ia harus menjadi neuron dulu sebelum bisa berjabat tangan dengan neuron lama.",
+        "evidence_quote": "Sel tersebut memilih identitasnya dan menjadi neuron.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menulis, \"Studi sopir taksi London membuktikan bahwa neuron baru lahir di hipokampus mereka.\" Apa kelemahan kesimpulan itu?",
+        "options": [
+          "Pemindaiannya mengukur volume, dan kelahiran sel tidak terlihat",
+          "Pemindaiannya tidak memakai kelompok pembanding di luar sopir taksi",
+          "Volumenya ternyata sama dengan volume pada kelompok pembanding",
+          "Volumenya tidak berkaitan dengan lamanya seseorang menjadi sopir"
+        ],
+        "answer_index": 0,
+        "explanation": "Hipokampus posterior sopir memang lebih besar daripada kelompok pembanding dan sejalan dengan lamanya bekerja. Namun, data MRI tidak bisa menunjukkan kelahiran sel, sehingga neurogenesis hanya disebut sebagai salah satu kemungkinan mekanisme.",
+        "evidence_quote": "Studi ini mengukur volume tanpa menghitung kelahiran sel.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang rutin bersepeda sampai detak jantungnya naik, tetapi ia juga hidup dalam stres kronis. Bagaimana dua hal itu diperkirakan memengaruhi neurogenesis di hipokampus?",
+        "options": [
+          "Bersepeda merugikannya lewat kortisol, stres kronis mendukungnya sebagai tantangan",
+          "Bersepeda mendukungnya lewat BDNF, stres kronis merugikannya lewat kortisol",
+          "Bersepeda mendukungnya lewat kortisol, stres kronis merugikannya lewat BDNF",
+          "Bersepeda dan stres kronis mendukungnya, sebab keduanya menantang tubuh"
+        ],
+        "answer_index": 1,
+        "explanation": "Aktivitas yang meningkatkan detak jantung memicu produksi BDNF, protein yang dijuluki pupuk bagi otak. Stres kronis melepaskan kortisol, yang diibaratkan racun tanaman, jadi keduanya menarik ke arah yang berlawanan.",
+        "evidence_quote": "Stres kronis melepaskan hormon kortisol yang bertindak seperti \"racun tanaman\" bagi neurogenesis di hipokampus.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_faktor-lingkungan-yang-memacu-plastisitas.html": [
+      {
+        "question": "Situasi mana yang paling memenuhi gagasan lingkungan yang diperkaya (enriched environment)?",
+        "options": [
+          "Kelas ramai tempat siswa mengulang soal yang sudah dikuasai",
+          "Balai warga sederhana tempat orang membahas masalah baru",
+          "Ruang kerja mewah yang tenang dengan rutinitas yang tetap",
+          "Kamar penuh gawai terbaru untuk menonton film sendirian"
+        ],
+        "answer_index": 1,
+        "explanation": "Lingkungan yang kaya menawarkan kebaruan, kompleksitas, dan interaksi sosial, dan tidak harus mahal. Gawai terbaru memang memberi hal baru, tetapi menonton sendirian tidak menyediakan interaksi sosial.",
+        "evidence_quote": "Lingkungan seperti itu tidak harus mahal atau mewah.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Otak yang terpapar lingkungan kaya mengalami beberapa perubahan. Pasangan perubahan dan manfaat mana yang tepat?",
+        "options": [
+          "Korteks serebral menebal, aliran darah berkurang",
+          "Cabang dendrit bertambah, pasokan nutrisi membaik",
+          "Aliran darah meningkat, penerima sinyal bertambah",
+          "Aliran darah meningkat, pasokan oksigen membaik"
+        ],
+        "answer_index": 3,
+        "explanation": "Peningkatan vaskularisasi memastikan pasokan oksigen dan nutrisi yang lebih baik. Cabang dendrit yang bertambah punya manfaat lain, yaitu menerima lebih banyak informasi.",
+        "evidence_quote": "Aliran darah ke otak meningkat, memastikan pasokan oksigen dan nutrisi yang lebih baik untuk mendukung aktivitas saraf.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap hari sekelompok teman mencoba kafe yang berbeda sambil mengobrol, lalu mengisi teka-teki yang jawabannya sudah mereka hafal. Elemen stimulasi apa yang paling lemah di sana?",
+        "options": [
+          "Kompleksitas",
+          "Interaksi sosial",
+          "Paparan sensorik",
+          "Kebaruan"
+        ],
+        "answer_index": 0,
+        "explanation": "Kafe yang berganti memberi kebaruan dan bahan bagi indra, sedangkan mengobrol memberi interaksi sosial. Teka-teki yang sudah hafal tidak menuntut otak memecahkan masalah atau mempelajari pola baru.",
+        "evidence_quote": "Lingkungan harus memberikan tantangan yang memaksa otak untuk memecahkan masalah atau mempelajari pola baru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sudah bisa menyelesaikan sudoku tingkat mudah tanpa berpikir keras. Langkah mana yang paling sesuai dengan gagasan beban kognitif?",
+        "options": [
+          "Menambah jumlah sudoku tingkat mudah yang dikerjakan tiap hari",
+          "Mengerjakan sudoku tingkat mudah di ruangan yang berganti-ganti",
+          "Naik ke tingkat berikutnya yang sedikit lebih menuntut",
+          "Melompat ke tingkat tersulit supaya bebannya langsung maksimal"
+        ],
+        "answer_index": 2,
+        "explanation": "Seperti otot, otak membutuhkan beban yang meningkat secara bertahap. Menambah jumlah soal mudah mirip dengan mengangkat 1 kg lebih sering, sedangkan melompat ke puncak melewatkan tahapannya.",
+        "evidence_quote": "Otak membutuhkan \"beban kognitif\" yang meningkat secara bertahap.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa mengobrol dengan orang lain tergolong tugas kognitif yang sangat kompleks?",
+        "options": [
+          "Setiap ucapan disimpan dahulu, lalu diolah satu per satu sesudahnya",
+          "Otak memusatkan kerjanya pada pendengaran dan menekan bagian lain",
+          "Beberapa proses berjalan serentak di jaringan saraf yang luas",
+          "Satu jaringan saraf yang sama dipakai berulang-ulang tanpa jeda"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam percakapan kamu mendengarkan, berempati, dan merespons, dan semua itu melibatkan jaringan yang luas secara simultan. Kalau prosesnya bergiliran atau hanya memakai pendengaran, bebannya tidak seluas itu.",
+        "evidence_quote": "Mendengarkan, berempati, dan merespons dalam percakapan melibatkan jaringan saraf yang luas secara simultan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa pertukaran pelajar merasa tidak nyaman di negara barunya. Apa kaitan rasa itu dengan plastisitas otaknya?",
+        "options": [
+          "Mengalihkan kerja otak dari belajar ke menjaga keselamatan",
+          "Membanjiri indra dengan suara dan aroma yang masih asing",
+          "Memicu neuromodulator yang membuat sinapsis lebih lentur",
+          "Membuat sinapsis berhenti berubah sampai suasananya akrab"
+        ],
+        "answer_index": 2,
+        "explanation": "Tantangan di zona tidak nyaman memicu sistem neuromodulator, dan itu membuat sinapsis lebih fleksibel. Banjir suara dan aroma memang terjadi juga, tetapi sumbernya adalah lingkungan asing lewat jalur sensorik, terpisah dari jalur emosional ini.",
+        "evidence_quote": "Tantangan berada di zona tidak nyaman memicu sistem neuromodulator yang membuat sinapsis lebih fleksibel (plastis).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu belajar bab yang sama di meja kamar, lalu di perpustakaan, lalu di taman. Mengapa cara ini dapat menguatkan ingatan?",
+        "options": [
+          "Materinya terasa lebih mudah di tempat yang baru",
+          "Konteks tempatnya berbeda saat materi disimpan",
+          "Waktu istirahatnya lebih panjang di sela belajar",
+          "Gangguannya lebih sedikit di tempat yang terbuka"
+        ],
+        "answer_index": 1,
+        "explanation": "Rotasi ruang belajar dapat memicu encoding (penyimpanan memori) yang lebih kuat karena konteks lingkungannya berbeda. Alasannya terletak pada variasi tempat, jadi istirahat atau sepinya tempat tidak dipakai sebagai penjelasan.",
+        "evidence_quote": "dapat memicu *encoding* memori yang lebih kuat karena konteks lingkungan yang berbeda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sudah membaca satu bab sejarah. Tambahan mana yang paling sesuai dengan belajar multisensori?",
+        "options": [
+          "Membaca ulang bab itu pada hari lain di jam yang sama",
+          "Membaca dua artikel lain yang membahas topik yang sama",
+          "Membaca ringkasan bab itu di ponsel, lalu di layar laptop",
+          "Mendengar podcast topik itu, lalu menggambar peta pikiran"
+        ],
+        "answer_index": 3,
+        "explanation": "Belajar multisensori menggabungkan berbagai indra, misalnya auditori lewat podcast dan kinestetik lewat peta pikiran manual. Menambah sumber bacaan memperbanyak materi, tetapi indra yang bekerja tetap penglihatan.",
+        "evidence_quote": "Dengarkan podcast terkait (auditori) atau buat model fisik/peta pikiran manual (kinestetik).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kelompok diskusi mana yang paling melatih fleksibilitas kognitif?",
+        "options": [
+          "Kelompok teman sejurusan yang cepat mencapai kesepakatan",
+          "Kelompok besar yang menyimak pemaparan seorang ahli",
+          "Kelompok kecil yang rutin mengulas catatan yang sama",
+          "Kelompok lintas jurusan yang sering berbeda pandangan"
+        ],
+        "answer_index": 3,
+        "explanation": "Bertemu sudut pandang yang berbeda dari milikmu memaksa otak melatih fleksibilitasnya. Kelompok yang cepat sepakat tetap memberi interaksi sosial, tetapi pandangan yang harus kamu tanggapi tidak banyak berbeda.",
+        "evidence_quote": "Bergabunglah dengan komunitas atau diskusi yang memiliki sudut pandang berbeda dari kamu. Ini memaksa otak untuk melatih fleksibilitas kognitif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin mengubah ruang belajar agar kadar hormon stres turun dan atensi meningkat. Pengaturan mana yang paling langsung dikaitkan dengan dua dampak itu?",
+        "options": [
+          "Menaruh meja dekat jendela dengan pemandangan luar",
+          "Memutar musik tanpa lirik selama mengerjakan tugas",
+          "Mengubah letak furnitur supaya jalurnya terasa baru",
+          "Mengundang rekan dari bidang lain untuk bekerja bersama"
+        ],
+        "answer_index": 0,
+        "explanation": "Paparan alam, termasuk pemandangan luar dan tanaman, dikaitkan dengan turunnya kortisol dan naiknya atensi. Musik tanpa lirik dikaitkan dengan ritme kerja dan fokus, sedangkan letak furnitur dengan navigasi spasial dan memori.",
+        "evidence_quote": "| **Paparan Alam** | Menurunkan kortisol (stres) & meningkatkan atensi |",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_peran-fokus-dan-atensi-dalam-perubahan-otak-sang-p.html": [
+      {
+        "question": "Atensi diibaratkan sinar senter, dan para pekerja konstruksi berkumpul di tempat yang disinari. Siapa para pekerja itu di dalam otak?",
+        "options": [
+          "Korteks prefrontal",
+          "Neuromodulator",
+          "Ion kalsium",
+          "Neuron baru"
+        ],
+        "answer_index": 1,
+        "explanation": "Neuromodulator seperti asetilkolin bekerja di tempat perhatian diarahkan. Dalam perumpamaan ini, senter yang bergerak ke sana kemari membuat para pekerja bingung, sehingga tidak ada pekerjaan yang selesai.",
+        "evidence_quote": "di situlah para \"pekerja konstruksi\" (neuromodulator) akan berkumpul",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang dewasa memutar rekaman bahasa asing setiap hari sambil mengerjakan laporan, tanpa menyimaknya. Apa yang bisa diperkirakan soal perubahan di otaknya?",
+        "options": [
+          "Sulit terjadi karena paparannya pasif",
+          "Lebih mudah terjadi karena otaknya santai",
+          "Tetap terjadi asalkan diputar cukup sering",
+          "Sulit terjadi karena usianya sudah dewasa"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada orang dewasa, neuroplastisitas membutuhkan usaha sadar dan perhatian yang intens. Usia sendiri tidak menutup kemungkinan berubah, dan seringnya rekaman diputar tidak menggantikan perhatian yang hilang.",
+        "evidence_quote": "Neuroplastisitas pada orang dewasa sulit terjadi secara pasif. Ia membutuhkan usaha sadar dan perhatian yang intens.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat mengerjakan soal logika, perhatianmu terpusat penuh, lalu kamu merasa sudah berada di jalur yang benar. Urutan kerja neuromodulator mana yang cocok?",
+        "options": [
+          "Asetilkolin menandai sinapsis, lalu dopamin memperkuatnya",
+          "Norepinefrin menandai sinapsis, lalu dopamin memperkuatnya",
+          "Dopamin memperkuat sinapsis, lalu asetilkolin menandainya",
+          "Asetilkolin menandai sinapsis, lalu epinefrin memperkuatnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Asetilkolin bekerja seperti stabilo ketika kamu fokus. Dopamin menyusul saat kamu merasa mencapai sesuatu, dan ia memperkuat koneksi yang sudah ditandai. Norepinefrin dan epinefrin berkaitan dengan rasa waspada dan energi.",
+        "evidence_quote": "Dopamin membantu memperkuat koneksi yang telah ditandai oleh asetilkolin.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam rangkaian perubahan saraf saat kamu fokus, bagian mana yang mengawali prosesnya dengan mengirim sinyal bahwa suatu informasi penting?",
+        "options": [
+          "Nukleus basalis, sumber asetilkolin",
+          "Korteks prefrontal, sang pusat kendali",
+          "Batang otak, sumber norepinefrin",
+          "Kelenjar adrenal, sumber epinefrin"
+        ],
+        "answer_index": 1,
+        "explanation": "Rangkaiannya dimulai dari sinyal atensi yang dikirim korteks prefrontal. Nukleus basalis memang penting untuk fokus, tetapi perannya melepaskan asetilkolin, dan pelepasan itu adalah langkah sesudahnya.",
+        "evidence_quote": "Korteks prefrontal (pusat kendali) mengirim sinyal bahwa informasi ini penting.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Neuromodulator disebut bertindak sebagai gerbang (gating mechanism). Mengapa neuron jadi lebih mudah menembakkan sinyal karenanya?",
+        "options": [
+          "Rangsangan dari luar tubuh diperbesar",
+          "Celah di antara neuron dipersempit",
+          "Ambang aktivasi neuron diturunkan",
+          "Jumlah neuron di area itu diperbanyak"
+        ],
+        "answer_index": 2,
+        "explanation": "Gerbang di sini berarti syarat untuk menyala dibuat lebih ringan, karena ambang batas aktivasinya turun. Rangsangannya sendiri tidak perlu bertambah besar, sebab yang berubah adalah batas yang harus dicapai neuron.",
+        "evidence_quote": "Mereka menurunkan ambang batas aktivasi neuron sehingga lebih mudah bagi neuron tersebut untuk menembakkan sinyal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penguatan jangka panjang membutuhkan protein baru. Apa peran fokus pada tahap ini?",
+        "options": [
+          "Menahan protein sampai sesi belajar selesai dijalani",
+          "Mengirim protein ke sinapsis yang belum pernah dipakai",
+          "Mengarahkan protein ke sinapsis yang sedang dipakai",
+          "Membagi protein secara merata ke seluruh jaringan otak"
+        ],
+        "answer_index": 2,
+        "explanation": "Fokus membuat pengiriman protein tepat sasaran, yaitu ke sinapsis yang sedang bekerja. Kalau protein dibagi merata, sebagian akan sampai ke jalur yang tidak sedang kamu latih, padahal fokus mencegah penyebaran acak seperti itu.",
+        "evidence_quote": "Fokus memastikan bahwa protein-protein baru dikirim tepat ke sinapsis yang sedang digunakan dan tidak tersebar secara acak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu baru sadar bunyi kipas angin di kelas ketika guru selesai bicara, padahal kipas itu menyala sejak pagi. Apa penjelasannya?",
+        "options": [
+          "Telingamu berhenti menangkap bunyi itu selama kelas",
+          "Otakmu menyimpan bunyi itu untuk diolah setelah kelas",
+          "Otakmu menekan sinyal bunyi itu selama kamu menyimak",
+          "Suara guru menandai bunyi itu sebagai hal yang penting"
+        ],
+        "answer_index": 2,
+        "explanation": "Atensi bekerja dengan inhibisi, yaitu menekan sinyal yang tidak relevan secara aktif. Bunyinya tetap ada sebagai sinyal, dan otaklah yang meredamnya, jadi masalahnya tidak terletak pada telinga.",
+        "evidence_quote": "Salah satu cara atensi bekerja adalah menekan sinyal yang tidak relevan (**inhibisi**).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang membaca materi di kantin yang bising dengan fokus yang lemah. Apa akibatnya bagi sirkuit yang terbentuk?",
+        "options": [
+          "Sirkuitnya kuat karena otak terlatih melawan bising",
+          "Sirkuitnya kacau karena kebisingan ikut ditandai",
+          "Sirkuitnya kosong karena semua sinyal ditekan",
+          "Sirkuitnya rapi, hanya terbentuk lebih lambat"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalau fokus lemah, sinyal yang tidak relevan lolos dan ikut ditandai, sehingga sirkuitnya kacau dan lemah. Yang terganggu adalah mutu sirkuitnya, jadi persoalannya lebih dari sekadar kecepatan.",
+        "evidence_quote": "\"noise\" ini akan ikut ditandai oleh sistem saraf, sehingga sirkuit yang terbentuk menjadi kacau dan lemah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang belajar rumus fisika sambil terus membalas pesan, dan rumusnya tidak menempel. Apa yang terjadi pada asetilkolinnya?",
+        "options": [
+          "Terkunci di sirkuit rumus sehingga pesannya terlupa",
+          "Terhapus oleh dopamin yang keluar saat pesan masuk",
+          "Terhenti pelepasannya begitu ada dua kegiatan sekaligus",
+          "Terbagi ke beberapa sirkuit sehingga tandanya kurang"
+        ],
+        "answer_index": 3,
+        "explanation": "Saat melakukan beberapa hal sekaligus, asetilkolin tersebar ke sirkuit sosial, visual, dan sedikit ke sirkuit materi. Zatnya tetap dilepaskan, tetapi tidak ada sirkuit yang mendapat cukup tanda untuk berubah secara permanen.",
+        "evidence_quote": "tidak ada sirkuit yang mendapatkan cukup \"tanda\" untuk berubah secara permanen",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu belajar tanpa gangguan apa pun dari luar, tetapi perhatianmu tetap lepas karena materinya terasa hambar. Latihan mana yang paling cocok dengan masalah ini?",
+        "options": [
+          "Memperpanjang sesi belajar menjadi 45 menit",
+          "Menatap satu titik di tembok selama 90 detik",
+          "Menutup tab peramban yang tidak ada kaitannya",
+          "Mengingatkan diri mengapa materi itu penting"
+        ],
+        "answer_index": 3,
+        "explanation": "Masalahnya terletak pada makna materi, dan itu disasar oleh latihan pelibatan emosi. Menutup tab termasuk eliminasi interupsi, padahal gangguan dari luar sudah tidak ada. Menambah menit belajar juga belum memberi alasan untuk peduli pada materinya.",
+        "evidence_quote": "Ingatkan diri kamu mengapa materi ini penting.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_psikologi-belajar-growth-mindset-vs-fixed-mindset.html": [
+      {
+        "question": "Dua mahasiswa sama-sama mendapat nilai D pada kuis pertama. Yang satu mulai membolos, yang lain mendatangi dosen dan menambah jam latihan. Perbedaan apa yang paling menjelaskan tindakan mereka?",
+        "options": [
+          "Tingkat kesulitan materi yang mereka hadapi",
+          "Dukungan dosen yang mereka terima",
+          "Bakat awal yang mereka bawa ke kelas",
+          "Makna yang mereka berikan pada nilai D tersebut"
+        ],
+        "answer_index": 3,
+        "explanation": "Nilai dan mata kuliahnya sama, sedangkan maknanya berbeda. Bagi yang satu nilai D adalah vonis atas kapasitas otaknya, bagi yang lain nilai itu data tentang cara belajar yang belum efektif.",
+        "evidence_quote": "Bagi Iwan, nilai D hanyalah data dan tidak menentukan siapa dirinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa dengan fixed mindset lulus ujian tanpa persiapan. Ia lalu melihat temannya belajar tiga jam untuk ujian yang sama. Tafsiran mana yang paling sesuai dengan cara pandangnya?",
+        "options": [
+          "Temannya sedang menajamkan kemampuannya",
+          "Temannya belum menemukan strategi yang pas",
+          "Temannya kurang berbakat di pelajaran itu",
+          "Temannya lebih menikmati pelajaran itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam fixed mindset, kerja keras dibaca sebagai tanda bahwa seseorang tidak cukup pintar. Melihat usaha sebagai cara menajamkan kemampuan adalah sudut pandang growth mindset.",
+        "evidence_quote": "Usaha dianggap sebagai tanda bahwa seseorang tidak cukup pintar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa menolak masuk kelas lanjutan: \"Nilaiku di sini selalu bagus, sayang kalau nanti turun.\" Jika ia memakai fixed mindset, tujuan apa yang paling mungkin ada di balik penolakannya?",
+        "options": [
+          "Menjaga kesan cerdas di mata orang lain",
+          "Menyimpan tenaga untuk pelajaran lain",
+          "Memperkuat dasar sebelum naik tingkat",
+          "Mencari materi yang lebih sesuai dengan minatnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Tujuan utama dalam fixed mindset adalah terlihat cerdas dan menghindari kesalahan. Kelas lanjutan membawa risiko salah, sehingga tantangannya dihindari walaupun bisa menjadi peluang tumbuh.",
+        "evidence_quote": "Terlihat cerdas di mata orang lain dan menghindari kesalahan agar tidak terlihat \"bodoh\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana growth mindset memandang bakat awal para siswa di satu kelas?",
+        "options": [
+          "Bakat awal mereka setara, dan hasilnya berbeda karena masukan gurunya",
+          "Bakat awal mereka berbeda, dan urutan hasilnya mengikuti bakat itu",
+          "Bakat awal mereka setara, dan hasilnya berbeda karena usaha tiap siswa",
+          "Bakat awal mereka berbeda, dan setiap siswa tetap bisa maju lewat upaya"
+        ],
+        "answer_index": 3,
+        "explanation": "Growth mindset mengakui perbedaan bakat awal dan minat. Titik beratnya ada pada keyakinan bahwa semua orang bisa tumbuh melalui upaya dan pengalaman, jadi bakat yang setara tidak perlu diandaikan.",
+        "evidence_quote": "Meskipun setiap orang berbeda dalam hal bakat awal dan minat, semua orang bisa tumbuh melalui upaya dan pengalaman.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Growth mindset dapat diilustrasikan dengan rumus H = B × U², dengan H hasil belajar, B bakat, dan U usaha. Siswa pertama punya B = 4 dan U = 2, siswa kedua B = 2 dan U = 3. Siapa yang hasilnya lebih tinggi?",
+        "options": [
+          "Siswa pertama, dengan 64 berbanding 36",
+          "Siswa kedua, dengan 18 berbanding 16",
+          "Siswa pertama, dengan 8 berbanding 6",
+          "Siswa kedua, dengan 9 berbanding 4"
+        ],
+        "answer_index": 1,
+        "explanation": "Hanya usaha yang dikuadratkan: 4 × 2² = 16 dan 2 × 3² = 18. Dalam ilustrasi ini usaha mendapat bobot lebih besar, sehingga siswa dengan bakat lebih kecil bisa unggul.",
+        "evidence_quote": "**Growth Mindset View:** $H = B \\times U^2$",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang siswa mengganti kalimat \"Saya tidak mengerti algoritma ini\" menjadi \"Saya belum mengerti algoritma ini\". Makna apa yang ditambahkan oleh perubahan itu?",
+        "options": [
+          "Nilai ujian berikutnya akan membaik",
+          "Strategi belajarnya selama ini keliru",
+          "Pemahaman itu masih dalam perjalanan",
+          "Kesulitan itu berasal dari materinya"
+        ],
+        "answer_index": 2,
+        "explanation": "Kata \"belum\" memberi lintasan masa depan pada keadaan sekarang. Kata itu membuka kemungkinan untuk paham, tanpa menjanjikan nilai tertentu dan tanpa menunjuk penyebab kesulitannya.",
+        "evidence_quote": "itu menyiratkan bahwa pemahaman sedang dalam perjalanan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Empat mahasiswa menjelaskan mengapa mereka gagal ujian. Penjelasan mana yang paling khas bagi growth mindset?",
+        "options": [
+          "\"Ruang ujiannya bising dan aku terganggu\"",
+          "\"Latihan soalku minggu lalu masih kurang\"",
+          "\"Soal dari dosen kali ini terlalu sulit\"",
+          "\"Daya ingatku memang lemah sejak kecil\""
+        ],
+        "answer_index": 1,
+        "explanation": "Growth mindset mencari sebab yang berasal dari diri sendiri dan dapat dikontrol. Daya ingat bawaan juga berasal dari diri sendiri, tetapi dianggap di luar kendali, sedangkan soal dan ruangan berasal dari luar.",
+        "evidence_quote": "individu *Growth Mindset* melakukan atribusi internal yang dapat dikontrol",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru ingin mendorong growth mindset pada anak yang akhirnya menyelesaikan puzzle sulit. Ucapan mana yang paling sesuai?",
+        "options": [
+          "\"Kamu membuat Ibu bangga karena puzzle itu sudah jadi\"",
+          "\"Kamu terus mencoba sampai semua potongannya cocok\"",
+          "\"Kamu lebih cepat daripada teman-temanmu\"",
+          "\"Otakmu memang cocok untuk teka-teki\""
+        ],
+        "answer_index": 1,
+        "explanation": "Pujian yang disarankan menyoroti proses, misalnya kerja keras saat memecahkan masalah. Memuji otak yang cocok menekankan sifat bawaan, sedangkan pujian tentang kecepatan atau hasil jadi melewatkan usahanya.",
+        "evidence_quote": "\"Saya melihat kamu bekerja sangat keras untuk memecahkan masalah ini.\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap hari seorang siswa memilih soal yang selalu bisa ia jawab dengan mudah. Apa yang paling mungkin terjadi pada koneksi di otaknya selama latihan itu?",
+        "options": [
+          "Koneksi baru tidak sedang dibangun saat itu",
+          "Koneksi baru terbentuk, lalu cepat hilang",
+          "Koneksi lama melemah karena ia bosan",
+          "Koneksi baru tumbuh pesat karena ia percaya diri"
+        ],
+        "answer_index": 0,
+        "explanation": "Tugas yang terasa terlalu mudah menahan siswa di zona nyaman, sehingga otak tidak sedang membangun koneksi baru. Karena itu disarankan mencari tantangan yang tepat.",
+        "evidence_quote": "Jika sebuah tugas terasa terlalu mudah, otak kamu tidak sedang membangun koneksi baru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kegagalan bisa diperlakukan seperti petunjuk GPS. Dua kali kamu gagal menghafal istilah biologi dengan cara menandai buku. Langkah mana yang paling sejalan dengan perumpamaan itu?",
+        "options": [
+          "Beralih ke cara lain, misalnya tanya jawab dengan teman",
+          "Memilih pelajaran lain yang sesuai bakatmu",
+          "Menandai buku lagi dengan waktu dua kali lebih lama",
+          "Mengurangi jumlah istilah yang harus dihafal"
+        ],
+        "answer_index": 0,
+        "explanation": "GPS memberi tahu bahwa rute ini buntu, lalu menawarkan belokan lain, yaitu strategi baru. Menambah waktu pada cara yang sama berarti tetap melaju di rute yang buntu.",
+        "evidence_quote": "*\"Rute ini buntu, coba belok kiri (strategi baru).\"*",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_jembatan-sains-bagaimana-mindset-mengubah-otak.html": [
+      {
+        "question": "Seorang pemain piano salah menekan tuts. Hanya beberapa milidetik kemudian, EEG menangkap sinyal listrik pertama dari otaknya. Apa yang ditandai oleh sinyal itu?",
+        "options": [
+          "Munculnya rasa takut karena merasa terancam",
+          "Terarahnya perhatian sadar pada kesalahan itu",
+          "Terdeteksinya konflik antara harapan dan kenyataan",
+          "Keluarnya dopamin karena kesalahan sudah diperbaiki"
+        ],
+        "answer_index": 2,
+        "explanation": "Sinyal secepat itu adalah ERN, alarm bawah sadar yang menangkap beda antara harapan dan kenyataan. Perhatian yang diarahkan pada kesalahan tercermin pada sinyal lain, yaitu Pe.",
+        "evidence_quote": "Ini adalah alarm bawah sadar yang mendeteksi konflik antara apa yang kamu harapkan dan apa yang sebenarnya terjadi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti merekam EEG dua kelompok saat mereka membuat kesalahan. Berdasarkan penelitian Jason Moser, perbedaan apa yang ia perkirakan?",
+        "options": [
+          "Pe lebih kuat pada kelompok growth mindset",
+          "ERN lebih cepat pada kelompok growth mindset",
+          "ERN lebih lemah pada kelompok fixed mindset",
+          "Pe lebih kuat pada kelompok fixed mindset"
+        ],
+        "answer_index": 0,
+        "explanation": "Perbedaan mencolok yang dilaporkan ada pada Pe, sinyal kesadaran akan kesalahan. Pe yang jauh lebih kuat pada growth mindset mencerminkan perhatian yang lebih besar terhadap kesalahan.",
+        "evidence_quote": "Individu dengan **Growth Mindset** memiliki sinyal **Pe yang jauh lebih kuat**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa otak orang dengan fixed mindset cenderung memberi sedikit perhatian pada kesalahan yang baru dibuatnya?",
+        "options": [
+          "Kesalahan itu sudah dipahami sehingga tidak perlu ditinjau",
+          "Kesalahan itu mengancam citra dirinya sebagai orang cerdas",
+          "Kesalahan itu dianggap wajar dalam belajar",
+          "Kesalahan itu terdeteksi terlalu lambat untuk diolah"
+        ],
+        "answer_index": 1,
+        "explanation": "Kesalahan dianggap ancaman terhadap identitas cerdas, sehingga otak mencoba \"menutup mata\". Hal ini tampak pada sinyal Pe yang cenderung lemah.",
+        "evidence_quote": "karena menganggap kesalahan sebagai ancaman terhadap identitas cerdas mereka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang belajar setelah membuat kesalahan. Keadaan mana yang membuat kesalahan itu ikut menumbuhkan otaknya?",
+        "options": [
+          "Kesalahan itu muncul sesering mungkin dalam satu sesi",
+          "Kesalahan itu terjadi pada materi yang sudah lama dikuasai",
+          "Kesalahan itu disusul kerja keras untuk memperbaikinya",
+          "Kesalahan itu segera ditunjukkan oleh guru atau aplikasi"
+        ],
+        "answer_index": 2,
+        "explanation": "Pertumbuhan dikaitkan dengan dua hal yang berurutan, yaitu membuat kesalahan lalu bekerja keras memperbaikinya. Pilihan lain menyebut kapan, seberapa sering, atau bagaimana kesalahan itu ketahuan, tanpa upaya memperbaikinya.",
+        "evidence_quote": "Otak kamu juga bertumbuh saat kamu melakukan kesalahan, lalu bekerja keras untuk memperbaikinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana pembagian tugas antara Anterior Cingulate Cortex (ACC) dan Prefrontal Cortex (PFC) saat seseorang menghadapi kesalahan?",
+        "options": [
+          "ACC memantau konflik, PFC mengurus logika dan rencana",
+          "ACC memantau konflik, PFC membangkitkan rasa takut",
+          "ACC mengurus logika dan rencana, PFC memantau konflik",
+          "ACC membangkitkan rasa takut, PFC mengurus logika dan rencana"
+        ],
+        "answer_index": 0,
+        "explanation": "ACC diibaratkan menara pengawas yang memantau konflik dan mengatur emosi, sedangkan PFC menangani logika dan perencanaan. Rasa takut berpusat di bagian lain, yaitu amigdala.",
+        "evidence_quote": "ACC bertindak seperti menara pengawas yang memantau konflik dan mengatur emosi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam analogi pesawat, pilot dengan fixed mindset mematikan alarm ketika lampu merah menyala. Kebiasaan belajar mana yang paling mirip dengan tindakan itu?",
+        "options": [
+          "Mengerjakan soal sulit sambil merasa tertekan",
+          "Bertanya kepada guru sebelum mencoba",
+          "Memeriksa ulang jawabanmu karena cemas",
+          "Melewati bab yang dulu membuatmu salah menjawab"
+        ],
+        "answer_index": 3,
+        "explanation": "Mematikan alarm menggambarkan sikap menghindari tantangan agar tanda kesalahan tidak terdengar. Orang yang cemas tetapi tetap mengerjakan soal sulit masih menghadapi tandanya.",
+        "evidence_quote": "Ia mematikan alarm agar tidak perlu mendengar suaranya (menghindari tantangan).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa kalah lomba, lalu motivasinya langsung anjlok. Jika ia memakai fixed mindset, pola pelepasan dopamin mana yang diduga ada di balik hal itu?",
+        "options": [
+          "Terutama saat kesalahan ditemukan",
+          "Merata sejak latihan sampai lomba",
+          "Terutama selama proses berjuang",
+          "Terutama saat hasil akhir tercapai"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada fixed mindset, dopamin diduga dilepaskan terutama saat hasil akhir diraih, sehingga kegagalan membuat sistemnya \"anjlok\". Pada growth mindset, dopamin diduga mulai dilepaskan selama proses berjuang.",
+        "evidence_quote": "dopamin cenderung dilepaskan terutama saat mencapai hasil akhir",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebagai ilustrasi, pertumbuhan sinapsis sebanding dengan k × u, dengan k keyakinan dan u usaha. Siswa pertama punya k = 0,1 dan u = 10, siswa kedua k = 0,5 dan u = 4. Bagaimana perbandingan pertumbuhan mereka?",
+        "options": [
+          "Siswa kedua lima kali lipat siswa pertama",
+          "Siswa pertama dua setengah kali lipat siswa kedua",
+          "Siswa pertama dua kali lipat siswa kedua",
+          "Siswa kedua dua kali lipat siswa pertama"
+        ],
+        "answer_index": 3,
+        "explanation": "Hasil kalinya 0,1 × 10 = 1 dan 0,5 × 4 = 2. Usaha siswa pertama lebih besar, tetapi keyakinan yang mendekati nol membuat pertumbuhannya kecil dalam ilustrasi ini.",
+        "evidence_quote": "maka sebesar apa pun usaha ($u$) yang kamu lakukan, pertumbuhan sinapsis ($\\Delta S$) akan minimal",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua pemula menerima pesan error yang sama saat menulis kode. Pemula pertama menutup laptop. Pada pemula kedua, PFC terpicu untuk menganalisis kode. Apa yang membuat PFC pemula kedua terpicu?",
+        "options": [
+          "Aktifnya amigdala saat membaca pesan error",
+          "Keyakinannya bahwa otaknya bisa berkembang",
+          "Ditemukannya letak titik koma yang kurang",
+          "Pelepasan dopamin begitu pesan error muncul"
+        ],
+        "answer_index": 1,
+        "explanation": "ACC mendeteksi kesalahan, lalu keyakinan bahwa otak bisa berkembang ikut memicu PFC. Titik koma yang ditemukan dan dopamin yang dilepaskan datang sesudah analisis itu berjalan.",
+        "evidence_quote": "karena si pemula yakin otaknya bisa berkembang, PFC terpicu untuk menganalisis kode tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu salah menghitung di tengah latihan dan ingin mempraktikkan reframing (membingkai ulang) kesalahan. Kalimat batin mana yang paling sesuai?",
+        "options": [
+          "\"Otakku sedang memetakan jalur yang baru\"",
+          "\"Kesalahan ini tanda aku perlu pindah topik lain\"",
+          "\"Otakku sedang lelah, wajar aku keliru\"",
+          "\"Kesalahan sekecil ini lebih baik kulupakan\""
+        ],
+        "answer_index": 0,
+        "explanation": "Membingkai ulang berarti memaknai kesalahan sebagai tanda otak sedang belajar. Melupakannya atau memakluminya karena lelah memang menenangkan, tetapi kesalahan itu tidak dimaknai sebagai bagian dari belajar.",
+        "evidence_quote": "Otak saya sedang memetakan jalur baru.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/10_strategi-belajar-berbasis-neuroplastisitas-menguki.html": [
+      {
+        "question": "Kamu punya waktu dari pukul 08.00 sampai 11.30 untuk belajar. Pembagian waktu mana yang paling sesuai dengan batas durasi sesi yang disarankan?",
+        "options": [
+          "Dua sesi 90 menit, dipisah istirahat 30 menit",
+          "Satu sesi 180 menit, ditutup istirahat 30 menit",
+          "Dua sesi 105 menit yang langsung disambung",
+          "Enam sesi 30 menit, dipisah istirahat 6 menit"
+        ],
+        "answer_index": 0,
+        "explanation": "Satu sesi belajar disarankan berlangsung sekitar 90 menit, lalu disusul waktu istirahat. Sesi 180 menit memang ditutup dengan istirahat, tetapi panjangnya dua kali lipat dari saran itu.",
+        "evidence_quote": "Belajarlah dalam sesi sekitar 90 menit, kemudian beri dirimu waktu istirahat.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu punya sepuluh menit untuk mengulang materi fotosintesis. Kegiatan mana yang termasuk active recall?",
+        "options": [
+          "Menonton lagi videonya sambil mencatat hal penting",
+          "Menyalin ringkasannya dengan tulisan tangan",
+          "Membaca ulang babnya sambil menandai istilah",
+          "Menerangkan prosesnya kepada adikmu tanpa melihat buku"
+        ],
+        "answer_index": 3,
+        "explanation": "Active recall berarti mengambil informasi dari memori, dan mengajarkannya kepada orang lain adalah salah satu caranya. Saat menyalin, menonton, atau membaca ulang, informasinya tetap datang dari sumber di depan mata.",
+        "evidence_quote": "adalah praktik menguji diri sendiri untuk mengambil informasi dari memori",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat menguji diri, sebuah istilah baru muncul di kepalamu setelah kamu berusaha cukup lama. Apa arti usaha keras itu bagi otak?",
+        "options": [
+          "Bukti bahwa istilah itu dulu keliru dipelajari",
+          "Sinyal kuat bahwa istilah itu perlu dipertahankan",
+          "Tanda bahwa istilah itu mulai dibuang",
+          "Petunjuk bahwa istilah itu lebih baik dibaca ulang"
+        ],
+        "answer_index": 1,
+        "explanation": "Ini termasuk kesulitan yang diinginkan (desirable difficulty): makin sulit usaha mengingat, makin kuat sinyal bahwa informasinya perlu dipertahankan. Beralih ke membaca ulang menghilangkan usaha itu.",
+        "evidence_quote": "Semakin sulit kamu berusaha mengingat, semakin kuat sinyal yang dikirimkan ke otak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menyusun jadwal pengulangan untuk istilah geografi. Kapan peninjauan ulang paling mendorong otak mengonsolidasikan memori secara mendalam?",
+        "options": [
+          "Ketika istilah itu masih sangat segar",
+          "Ketika istilah itu hampir terlupakan",
+          "Ketika istilah itu akan diujikan besok pagi",
+          "Ketika istilah itu sudah hilang seluruhnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengulangan berjarak menempatkan tinjauan tepat saat kamu hampir melupakan materi. Mengulang saat ingatan masih segar berarti meninjau terlalu cepat.",
+        "evidence_quote": "Dengan meninjau kembali materi tepat saat kamu hampir melupakannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Salah satu model kurva melupakan adalah R = e^(−t/S), dengan R retensi, t waktu yang berlalu, dan S kekuatan memori. Jika S menjadi dua kali lipat, berapa lama waktu sampai retensi turun ke tingkat yang sama seperti sebelumnya?",
+        "options": [
+          "Dua kali lebih lama daripada semula",
+          "Empat kali lebih lama daripada semula",
+          "Tetap sama dengan waktu semula",
+          "Setengah dari waktu semula"
+        ],
+        "answer_index": 0,
+        "explanation": "Retensi bergantung pada perbandingan t/S. Bila S menjadi dua kali lipat, t juga harus dua kali lipat agar perbandingannya sama, jadi memori yang lebih kuat memudar lebih lambat.",
+        "evidence_quote": "Salah satu model eksponensial untuk kurva melupakan adalah $R = e^{-\\frac{t}{S}}$",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang siswa mengacak soal keliling, luas, dan volume dalam satu sesi. Apa yang membuat susunan ini melatih otaknya lebih jauh daripada mengerjakannya jenis demi jenis?",
+        "options": [
+          "Ia mendapat jeda istirahat saat soal berganti",
+          "Ia mengulang rumus yang sama secara berturut-turut",
+          "Ia terus dipaksa membedakan konsep yang saling mirip",
+          "Ia menuntaskan satu konsep sebelum pindah"
+        ],
+        "answer_index": 2,
+        "explanation": "Interleaving mencampur jenis soal, sehingga otak harus mengenali beda antara konsep yang serupa setiap saat. Menuntaskan satu konsep dulu adalah ciri blocked practice.",
+        "evidence_quote": "otak kamu dipaksa untuk terus-menerus membedakan antara konsep-konsep yang serupa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah tiga jam mengerjakan satu jenis soal, seorang siswa merasa nyaman dan menyimpulkan bahwa ia maju pesat. Penilaian mana yang paling tepat atas perasaannya?",
+        "options": [
+          "Rasa nyaman itu menandakan ia perlu menambah jam pada jenis soal ini",
+          "Rasa nyaman itu menandakan pola baru terbentuk",
+          "Rasa nyaman itu membuktikan materinya sudah menetap",
+          "Rasa nyaman itu bisa menipu soal kemajuannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Belajar satu subjek berjam-jam sering terasa nyaman, dan rasa itu bisa jadi ilusi kemajuan. Tanda bahwa sirkuit otak aktif membentuk pola baru justru rasa tertantang saat beralih antartopik.",
+        "evidence_quote": "rasa nyaman tersebut bisa jadi merupakan ilusi kemajuan kognitif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemula menulis kode perulangan dari nol tanpa membuka dokumentasi. Ia mengulangi latihan itu tiga hari kemudian, lalu sepuluh hari setelahnya. Dua teknik apa yang ia gabungkan?",
+        "options": [
+          "Blocked practice dan interleaving",
+          "Active recall dan interleaving",
+          "Interleaving dan spaced repetition",
+          "Active recall dan spaced repetition"
+        ],
+        "answer_index": 3,
+        "explanation": "Menulis tanpa dokumentasi memaksa informasi diambil dari memori, dan jarak yang makin panjang adalah ciri pengulangan berjarak. Interleaving baru muncul bila beberapa topik dicampur dalam satu sesi.",
+        "evidence_quote": "cobalah menulis kode dari awal tanpa melihat dokumentasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi kartu belajar mengalikan interval dengan 2 bila kartu terasa mudah dan dengan 1,2 bila terasa sulit. Interval kartumu kini 10 hari. Hari ini kartu itu terasa sulit, lalu mudah pada review berikutnya. Berapa interval barunya setelah itu?",
+        "options": [
+          "24 hari",
+          "20 hari",
+          "32 hari",
+          "22 hari"
+        ],
+        "answer_index": 0,
+        "explanation": "Review pertama mengubah interval menjadi 10 × 1,2 = 12 hari, lalu review kedua menjadi 12 × 2 = 24 hari. Pengali berikutnya bekerja pada interval yang sudah berubah, sehingga angka awal 10 tidak dipakai lagi.",
+        "evidence_quote": "| **Sulit** | Interval sekarang dikali 1,2 (waktu tunggu bertambah sedikit) |",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dari dua puluh kartu yang kamu ujikan pada diri sendiri, lima jawabanmu keliru. Bagaimana sebaiknya kamu membaca hasil itu?",
+        "options": [
+          "Lima kartu itu menandakan sesi belajarmu kurang panjang",
+          "Lima kartu itu menandakan cara menguji diri ini kurang cocok",
+          "Lima kartu itu menunjukkan materi yang belum kamu kuasai",
+          "Lima kartu itu perlu disisihkan supaya latihanmu lancar"
+        ],
+        "answer_index": 2,
+        "explanation": "Kesalahan saat menguji diri menandai bagian yang belum kamu kuasai, jadi tidak perlu membuat frustrasi. Menyisihkan kartunya memang membuat latihan terasa lancar, tetapi petunjuk tentang bagian yang masih lemah ikut hilang.",
+        "evidence_quote": "Kesalahan itu menandai bagian yang belum kamu kuasai.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_dampak-gaya-hidup-terhadap-efisiensi-sinaptik.html": [
+      {
+        "question": "Pada sebuah jaringan otak, neuron lama tetap bertahan hidup dan sambungan antarneuron bertambah, tetapi jumlah neuronnya tidak berubah. Dua peran BDNF mana yang tampak di sini?",
+        "options": [
+          "Neuroproteksi dan sinaptogenesis",
+          "Neuroproteksi dan penguatan sinyal (LTP)",
+          "Neurogenesis dan sinaptogenesis",
+          "Neuroproteksi dan neurogenesis"
+        ],
+        "answer_index": 0,
+        "explanation": "Neuroproteksi menjaga neuron yang ada agar tidak mati, dan sinaptogenesis mempercepat terbentuknya koneksi baru. Neurogenesis akan terlihat sebagai kelahiran neuron baru, padahal jumlahnya di sini tetap.",
+        "evidence_quote": "Mempercepat pembentukan koneksi baru antarsel saraf.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang belajar keras, tetapi kadar BDNF di otaknya rendah. Jika otaknya diibaratkan taman, gambaran mana yang paling mirip?",
+        "options": [
+          "Bibit rajin ditanam rapat hingga berebut cahaya",
+          "Bibit jarang ditanam di tanah yang penuh pupuk",
+          "Bibit rajin ditanam, lalu dipangkas sebelum berakar",
+          "Bibit rajin ditanam di tanah tanpa cukup pupuk"
+        ],
+        "answer_index": 3,
+        "explanation": "BDNF diibaratkan pupuk bagi neuron dan sinapsis. Tanpa kadar yang cukup, upaya belajar tetap ada, tetapi sinapsis sulit mengunci informasinya.",
+        "evidence_quote": "sinapsis kita sulit untuk \"mengunci\" informasi tersebut karena kurangnya dukungan protein ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana gerakan otot saat berlari dapat memengaruhi hipokampus yang letaknya jauh di dalam otak?",
+        "options": [
+          "Molekul dari otak masuk ke darah, lalu memicu gen di otot",
+          "Otot menyerap BDNF dari darah, lalu otak membuat gantinya",
+          "Molekul dari otot masuk ke darah, lalu memicu gen BDNF",
+          "Otot membuat BDNF, lalu mengirimnya lewat serabut saraf"
+        ],
+        "answer_index": 2,
+        "explanation": "Otot melepaskan molekul ke darah yang dapat menembus sawar darah otak, lalu ekspresi gen BDNF di hipokampus terpicu. Jadi, yang datang dari otot adalah pemicunya, sedangkan gen BDNF bekerja di hipokampus.",
+        "evidence_quote": "otot kamu melepaskan molekul ke dalam darah yang dapat menembus sawar darah otak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada strategi \"priming\", seorang mahasiswa berolahraga dengan intensitas sedang selama 20 menit sebelum membuka buku. Apa yang diharapkan dari urutan itu?",
+        "options": [
+          "Sinapsis lebih fleksibel saat materi mulai dipelajari",
+          "Materi yang sudah dibaca diputar ulang",
+          "Sisa metabolisme dibersihkan dari otak lebih dulu",
+          "Koneksi yang lemah dipangkas sejak awal"
+        ],
+        "answer_index": 0,
+        "explanation": "Olahraga diharapkan memicu lonjakan BDNF sehingga otak berada dalam kondisi \"siap serap\" ketika belajar dimulai. Tiga harapan lain menyebut proses yang dikaitkan dengan tidur.",
+        "evidence_quote": "Sinapsis menjadi lebih fleksibel dan siap diperkuat melalui Long-Term Potentiation.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat kita tidur, sistem glimfatik dan pruning sama-sama \"membersihkan\" otak. Apa beda sasaran keduanya?",
+        "options": [
+          "Glimfatik membuang sisa metabolisme, pruning menghapus neuron yang tua",
+          "Glimfatik membuang sisa metabolisme, pruning menghapus koneksi lemah",
+          "Glimfatik membuang kelebihan glukosa, pruning menghapus koneksi lemah",
+          "Glimfatik menghapus koneksi lemah, pruning membuang sisa metabolisme"
+        ],
+        "answer_index": 1,
+        "explanation": "Sistem glimfatik mengalirkan cairan serebrospinal yang membawa pergi sisa metabolisme seperti beta-amyloid. Pruning bekerja pada sambungan antarneuron, yaitu koneksi lemah yang dianggap tidak penting.",
+        "evidence_quote": "memungkinkan cairan serebrospinal membasuh otak dan membuang sisa-sisa metabolisme",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siang hari kamu berlatih gerakan tari baru, lalu malamnya tidur nyenyak. Apa yang dilakukan otak terhadap pola latihan itu selama kamu tidur?",
+        "options": [
+          "Menyimpannya tanpa perubahan sampai pagi",
+          "Menghapusnya agar ada ruang untuk gerakan lain",
+          "Menundanya sampai kamu berlatih lagi",
+          "Memutarnya ulang sehingga sinapsisnya menguat"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada fase tidur REM dan Slow Wave Sleep, otak memutar ulang pola penembakan saraf dari siang hari. Pemutaran ulang itu memperkuat sinapsisnya, jadi waktu tidur ikut mengerjakan hasil latihan.",
+        "evidence_quote": "Memutar ulang pola penembakan saraf yang terjadi saat belajar di siang hari",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang siswa belajar semalaman tanpa tidur, lalu esoknya banyak materi yang ia lupakan. Penjelasan mana yang paling sesuai?",
+        "options": [
+          "Materinya terhapus karena pruning bekerja berlebihan",
+          "Materinya belum sempat pindah ke memori jangka panjang",
+          "Materinya sudah menetap, tetapi tertutup rasa kantuk",
+          "Materinya terlalu sering diputar ulang selama malam itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Tanpa tidur yang memadai, otak kehilangan kesempatan mengonsolidasikan informasi dari memori jangka pendek ke jangka panjang. Pemutaran ulang dan pruning dikaitkan dengan fase tidur, padahal malam itu ia terjaga.",
+        "evidence_quote": "kehilangan kesempatan mengonsolidasikan informasi dari memori jangka pendek ke jangka panjang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "DHA, salah satu asam lemak omega-3, membantu neurotransmiter diterima dengan lebih efisien. Lewat cara apa?",
+        "options": [
+          "Memicu lahirnya neuron baru di hipokampus",
+          "Melindungi neuron dari stres oksidatif",
+          "Menjaga kelenturan membran di sinapsis",
+          "Menstabilkan pasokan glukosa otak"
+        ],
+        "answer_index": 2,
+        "explanation": "DHA membantu menjaga fleksibilitas membran sinapsis, tempat neurotransmiter diterima. Perlindungan dari stres oksidatif adalah peran polifenol, sedangkan pasokan glukosa berkaitan dengan indeks glikemik makanan.",
+        "evidence_quote": "DHA membantu menjaga fleksibilitas membran sinapsis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa makanan yang sangat manis dapat mengganggu fokus belajar, padahal otak memang membutuhkan glukosa?",
+        "options": [
+          "Gula darah turun perlahan sejak awal",
+          "Gula darah melonjak, lalu turun tajam",
+          "Gula darah naik, lalu bertahan tinggi",
+          "Gula darah stabil, tetapi terlalu rendah"
+        ],
+        "answer_index": 1,
+        "explanation": "Otak membutuhkan suplai glukosa yang stabil. Lonjakan drastis yang diikuti penurunan tajam dapat menyebabkan kabut otak (brain fog) dan mengganggu fokus, jadi masalahnya ada pada naik turunnya pasokan.",
+        "evidence_quote": "diikuti dengan penurunan tajam dapat menyebabkan kabut otak (*brain fog*) dan mengganggu fokus",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa rajin berolahraga dan makanannya terjaga, tetapi tidurnya kurang. Dilihat dari pembagian peran olahraga, nutrisi, dan tidur, apa yang paling mungkin kurang terdukung?",
+        "options": [
+          "Kerja BDNF dalam menguatkan sinapsis",
+          "Penyediaan lemak untuk bahan bangunan sinapsis",
+          "Produksi BDNF baru di hipokampus",
+          "Suplai darah dan oksigen ke sinapsis"
+        ],
+        "answer_index": 0,
+        "explanation": "Tidur memfasilitasi kerja BDNF dalam memperkuat sinapsis. Produksi BDNF baru serta suplai darah dan oksigen adalah sumbangan olahraga, sedangkan bahan bangunan berupa lemak datang dari nutrisi, dan keduanya sudah ia penuhi.",
+        "evidence_quote": "| Memfasilitasi kerja BDNF dalam memperkuat sinapsis |",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_1-memahami-anatomi-plateu-mengapa-kita-stuck.html": [
+      {
+        "question": "Tiga minggu berlatih rutin, skor kemampuanmu tidak naik. Apa yang mungkin sedang terjadi di otakmu pada fase seperti ini?",
+        "options": [
+          "Koneksi yang sudah terbentuk sedang diperkuat",
+          "Koneksi lama sedang diganti koneksi baru",
+          "Koneksi baru bertambah secepat minggu pertama",
+          "Kapasitas otak untuk keterampilan itu sudah penuh"
+        ],
+        "answer_index": 0,
+        "explanation": "Otak membutuhkan waktu untuk memperkuat koneksi yang ada sebelum bisa menambahkan kompleksitas baru. Skor yang datar tidak berarti proses belajarnya berhenti, sebab otak masih melakukan pemeliharaan di balik layar.",
+        "evidence_quote": "Otak membutuhkan waktu untuk memperkuat koneksi yang sudah ada",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pegawai mengetik laporan setiap hari selama bertahun-tahun, tetapi kecepatan mengetiknya tidak bertambah. Penjelasan mana yang paling sesuai dengan otomatisasi berlebih?",
+        "options": [
+          "Ia terlalu banyak membuat salah ketik",
+          "Ia terlalu sering mengganti cara mengetik",
+          "Ia mengulang hal yang sudah ia kuasai",
+          "Ia berlatih di atas kemampuannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam zona nyaman kognitif, kita mengulangi apa yang sudah bisa tanpa tantangan yang cukup untuk memicu perubahan saraf. Lamanya mengetik tidak menambah tantangan itu.",
+        "evidence_quote": "kita mengulangi apa yang sudah kita bisa tanpa memberikan tantangan yang cukup",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam proses kalibrasi saraf, kapan otak menjadi lebih fleksibel untuk mencari solusi?",
+        "options": [
+          "Sesaat sebelum otak memperkirakan hasilnya",
+          "Tepat ketika hasil sesuai dengan perkiraan",
+          "Setelah tindakan itu berjalan otomatis",
+          "Tak lama setelah hasil meleset dari perkiraan"
+        ],
+        "answer_index": 3,
+        "explanation": "Urutannya adalah prediksi, kesalahan, sinyal kesalahan, lalu plastisitas. Bila hasil sesuai perkiraan, sistem saraf berasumsi bahwa jalur yang aktif sudah memadai.",
+        "evidence_quote": "Otak menjadi fleksibel dalam beberapa saat setelah kesalahan terjadi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mengerjakan 20 soal setiap sesi dan ingin berlatih di tepi kemampuanmu. Kira-kira berapa soal yang salah jika tingkat kesulitannya sudah sesuai target yang disarankan?",
+        "options": [
+          "Sekitar 6 soal",
+          "Sekitar 3 soal",
+          "Sekitar 1 soal",
+          "Sekitar 10 soal"
+        ],
+        "answer_index": 1,
+        "explanation": "Target yang disarankan adalah tingkat keberhasilan sekitar 85%, yaitu 17 dari 20 soal, sehingga sekitar 3 soal salah. Jika keberhasilannya selalu 100%, kamu mungkin belajar lebih lambat dari yang seharusnya.",
+        "evidence_quote": "Targetkan tingkat keberhasilan sekitar **85%**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu merasa stagnan setelah lama berlatih soal simple past dalam bahasa Inggris. Susunan latihan mana yang paling sesuai dengan prinsip variabilitas?",
+        "options": [
+          "Mengacak soal simple past, past continuous, dan present perfect dalam satu sesi",
+          "Menuntaskan soal simple past, lalu past continuous, lalu present perfect",
+          "Menambah soal simple past serupa dengan kata kerja yang berbeda",
+          "Menyelingi soal simple past dengan hafalan nama planet dalam satu sesi"
+        ],
+        "answer_index": 0,
+        "explanation": "Variabilitas berarti mencampur topik yang serupa tetapi berbeda secara acak, sehingga otak terus melakukan kalibrasi ulang. Mengerjakan topik berurutan sampai tuntas menghilangkan unsur acaknya, dan nama planet terlalu jauh dari topiknya.",
+        "evidence_quote": "campurlah dengan topik lain yang serupa tetapi berbeda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam penelitian NIH tahun 2021, relawan berlatih mengetik urutan angka dengan jeda 10 detik. Apa yang ditemukan pada otak mereka selama jeda itu?",
+        "options": [
+          "Latihan tadi diputar ulang jauh lebih cepat",
+          "Aktivitasnya menurun untuk menghemat energi",
+          "Urutan angkanya dilepas untuk diisi yang baru",
+          "Latihan tadi diputar ulang dengan kecepatan sama"
+        ],
+        "answer_index": 0,
+        "explanation": "Otak mengulang latihan itu sekitar 20 kali lebih cepat selama jeda singkat. Karena itu, berhenti sejenak dan duduk diam tetap menjadi bagian dari latihan.",
+        "evidence_quote": "otak mereka mengulang (replay) latihan itu sekitar 20 kali lebih cepat",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Efisiensi belajar dapat dimodelkan sebagai L ≈ f × ΔE, dengan f fokus dan ΔE sinyal kesalahan yang disadari. Seseorang berlatih dengan fokus tinggi dan semua jawabannya benar. Perubahan mana yang paling menaikkan L?",
+        "options": [
+          "Menggandakan fokus pada soal dengan tingkat yang sama",
+          "Memilih soal yang lebih ringan supaya fokus terjaga",
+          "Menambah jumlah soal dengan tingkat yang sama",
+          "Memilih soal yang sebagian jawabannya masih meleset"
+        ],
+        "answer_index": 3,
+        "explanation": "Tanpa kesalahan, ΔE bernilai nol dan L mendekati nol, sebesar apa pun fokusnya. Karena itu menggandakan fokus belum menolong, sedangkan soal yang masih meleset memunculkan sinyal kesalahan yang bisa dikalikan dengan fokus.",
+        "evidence_quote": "(tidak ada kesalahan), maka $L$ mendekati nol, tidak peduli seberapa besar fokus kamu",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pengembang yang kemampuan debugging-nya mandek baru saja menemukan sebuah bug. Langkah mana yang paling membantunya keluar dari plateau?",
+        "options": [
+          "Mencetak log lagi untuk memastikan letaknya",
+          "Memperbaikinya segera selagi masih ingat",
+          "Mencatat perbaikannya agar bisa disalin nanti",
+          "Mencari dulu asumsi mana yang keliru"
+        ],
+        "answer_index": 3,
+        "explanation": "Sebelum memperbaiki, ia disarankan bertanya mengapa asumsinya salah. Mencetak log sudah menjadi cara yang ia kuasai, sehingga mengulanginya membuat otak tetap dalam mode autopilot.",
+        "evidence_quote": "Tanyakan dulu, *\"Mengapa asumsi saya salah?\"*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penulis cerpen merasa latihannya sudah serba otomatis. Latihan mana yang menerapkan cara \"menambah batasan baru\"?",
+        "options": [
+          "Menulis cerpen dengan tema yang ia sukai",
+          "Menulis ulang cerpen lamanya tanpa dialog",
+          "Menulis cerpen dengan kerangka yang biasa ia pakai",
+          "Menulis dua cerpen setiap pekan, naik dari satu"
+        ],
+        "answer_index": 1,
+        "explanation": "Batasan baru membuat pekerjaan yang sudah biasa harus diselesaikan dengan cara berbeda, seperti menulis ulang program tanpa percabangan. Menambah jumlah cerpen hanya memperbanyak cara yang sudah otomatis.",
+        "evidence_quote": "Tulis ulang program yang sudah biasa kamu buat dengan batasan (*constraint*) baru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu jam pertama latihan berjalan lancar. Setelah itu seorang pelajar makin sulit berpikir, dan kemajuannya macet. Solusi mana yang paling cocok untuk masalah ini?",
+        "options": [
+          "Batasan baru atau target waktu",
+          "Cara pandang baru atas kesalahan",
+          "Jeda singkat atau tidur berkualitas",
+          "Campuran beberapa sub-topik"
+        ],
+        "answer_index": 2,
+        "explanation": "Sulit berpikir setelah berlatih lama menandakan lelah mental, yang dipasangkan dengan konsolidasi lewat micro-rest atau tidur berkualitas. Batasan dan target waktu ditujukan untuk rasa bosan, campuran sub-topik untuk keadaan statis, dan cara pandang baru untuk takut salah.",
+        "evidence_quote": "| **Lelah Mental** | Konsolidasi Data | Gunakan *micro-rest* atau tidur berkualitas untuk BDNF. |",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/13_masa-depan-pendidikan-berbasis-neurosains-merevolu.html": [
+      {
+        "question": "Kebijakan sekolah mana yang paling jelas masih mengikuti model pabrik dalam pendidikan?",
+        "options": [
+          "Anak di satu kelas mendapat stimulasi berbeda",
+          "Anak yang sudah siap boleh lebih dulu belajar pecahan",
+          "Semua anak berusia tujuh tahun memulai materi yang sama",
+          "Anak dikelompokkan menurut kesiapan dan ditinjau berkala"
+        ],
+        "answer_index": 2,
+        "explanation": "Model industrial memproses siswa secara linear berdasarkan usia, tanpa memperhitungkan kesiapan kognitif. Pengelompokan menurut kesiapan justru memperhatikan hal yang diabaikan model itu.",
+        "evidence_quote": "Siswa diproses secara linear berdasarkan usia kronologis, tanpa memperhitungkan kesiapan kognitif.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kurikulum masa depan mengarah pada tiga kapasitas: fleksibilitas kognitif, regulasi emosi, dan metakognisi. Kegiatan mana yang paling melatih fleksibilitas kognitif?",
+        "options": [
+          "Berganti cepat antara sudut pandang sejarah dan ekonomi",
+          "Mencatat cara belajar yang paling berhasil bagi diri sendiri",
+          "Mengenali rasa kesal yang muncul saat berdebat di kelas",
+          "Mengulang satu konsep sejarah sampai benar-benar hafal"
+        ],
+        "answer_index": 0,
+        "explanation": "Fleksibilitas kognitif adalah kemampuan beralih antarkonsep dengan cepat. Mengenali rasa kesal lebih dekat ke regulasi emosi, sedangkan mencatat cara belajar yang berhasil termasuk metakognisi.",
+        "evidence_quote": "Melatih otak untuk beralih antarkonsep dengan cepat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum soal logika dibagikan, seorang guru memberi kelas yang tegang waktu sejenak untuk meredakan emosi. Alasan mana yang paling mendukung langkah itu?",
+        "options": [
+          "Prefrontal cortex perlu jeda sebelum dipakai berpikir logis",
+          "Sistem limbik mengambil alih tugas logika saat suasana tenang",
+          "Prefrontal cortex yang tenang memperkuat kerja sistem limbik",
+          "Sistem limbik yang tenang membantu kerja prefrontal cortex"
+        ],
+        "answer_index": 3,
+        "explanation": "Sistem limbik berkaitan dengan emosi, dan ketenangannya sangat membantu prefrontal cortex, bagian logika, bekerja optimal. Jadi, arah pengaruhnya dari emosi yang tenang menuju logika.",
+        "evidence_quote": "Memahami bahwa sistem limbik (emosi) yang tenang sangat membantu prefrontal cortex (logika) bekerja optimal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa bisa menjumlahkan pecahan sendiri, bisa membagi pecahan bila dibimbing, dan belum bisa aljabar walaupun dibimbing. Materi mana yang berada di Zone of Proximal Development-nya?",
+        "options": [
+          "Aljabar",
+          "Membagi pecahan",
+          "Menjumlahkan pecahan",
+          "Membagi pecahan dan aljabar"
+        ],
+        "answer_index": 1,
+        "explanation": "Zona ini adalah jarak antara yang bisa dicapai sendiri dan yang bisa dicapai dengan bantuan orang yang lebih berpengalaman. Aljabar masih berada di luar zona karena bantuan pun belum cukup.",
+        "evidence_quote": "jarak antara apa yang bisa dicapai siswa sendiri dan apa yang bisa ia capai dengan bantuan orang yang lebih berpengalaman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sistem menaikkan kesulitan 1,2 kali bila performa di atas 0,85 dan kelelahan di bawah 0,3. Bila kelelahan di atas 0,7, kesulitan menjadi 0,5 kali. Selain itu tidak ada perubahan. Performa siswa 0,9, kelelahannya 0,5, kesulitan materinya 10. Berapa kesulitan berikutnya?",
+        "options": [
+          "6",
+          "10",
+          "12",
+          "5"
+        ],
+        "answer_index": 1,
+        "explanation": "Performa 0,9 memenuhi syarat pertama, tetapi kelelahan 0,5 tidak di bawah 0,3. Kelelahan itu juga belum melewati 0,7, jadi siswa masuk kondisi lainnya dan tingkat kesulitannya tetap.",
+        "evidence_quote": "| Kondisi lainnya | Tidak mengubah apa pun | Tetap seperti semula |",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah sistem adaptif beralih ke pengulangan ringan ketika siswa sangat lelah, walaupun performanya sedang tinggi. Apa tujuan peralihan itu?",
+        "options": [
+          "Mengurangi bosan karena materinya terlalu mudah",
+          "Memeriksa apakah performa tingginya nyata",
+          "Mengukur batas kelelahan yang bisa ia tahan",
+          "Memberi memori kesempatan untuk terkonsolidasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Mode pemulihan (Recovery Mode) menurunkan beban agar memori sempat terkonsolidasi. Performa tinggi tidak membatalkannya, sebab indeks kelelahan yang tinggi sudah cukup untuk memicunya.",
+        "evidence_quote": "beralih ke pengulangan ringan agar memori sempat terkonsolidasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana peran guru sebagai \"Neuro-Architect\" ketika data saraf tersedia di kelas?",
+        "options": [
+          "Mengumpulkan data itu sebagai pengganti nilai rapor",
+          "Menyerahkan data itu kepada sistem yang mengajar",
+          "Memakai data itu untuk merancang interaksi sosial",
+          "Memakai data itu untuk menyusun peringkat siswa"
+        ],
+        "answer_index": 2,
+        "explanation": "Guru memakai data saraf untuk merancang interaksi sosial yang memperkuat belajar. Teknologi tidak menggantikan perannya, jadi menyerahkan pengajaran kepada sistem tidak sejalan dengan gambaran ini.",
+        "evidence_quote": "Mereka akan menggunakan data saraf untuk merancang interaksi sosial yang memperkuat belajar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru membuka pelajaran dengan teka-teki yang memancing rasa ingin tahu, lalu memberi tantangan yang sehat. Secara berurutan, neurotransmiter apa yang ia harapkan terpicu?",
+        "options": [
+          "Norepinefrin, lalu dopamin",
+          "Dopamin pada kedua bagian",
+          "Norepinefrin pada kedua bagian",
+          "Dopamin, lalu norepinefrin"
+        ],
+        "answer_index": 3,
+        "explanation": "Rasa ingin tahu dan reward dikaitkan dengan dopamin, sedangkan tantangan yang sehat dikaitkan dengan norepinefrin. Aktivitas kelas dirancang agar keduanya terpicu.",
+        "evidence_quote": "**Dopamin** (melalui rasa ingin tahu dan *reward*) dan **Norepinefrin** (melalui tantangan yang sehat)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peningkatan efisiensi sinaptik digambarkan sebagai laju belajar × (stimulus × atensi). Nilai stimulus dinaikkan dua kali lipat, tetapi atensi siswa turun menjadi setengahnya. Laju belajarnya tetap. Berapa besar peningkatan efisiensi sinaptiknya sekarang?",
+        "options": [
+          "Sama seperti semula",
+          "Dua kali semula",
+          "Satu setengah kali semula",
+          "Setengah dari semula"
+        ],
+        "answer_index": 0,
+        "explanation": "Stimulus dan atensi dikalikan, jadi 2 × ½ = 1 dan hasilnya tidak berubah. Dalam gambaran ini, materi yang lebih kaya kehilangan keuntungannya bila fokus sadar siswa ikut turun.",
+        "evidence_quote": "\\Delta w = \\eta \\cdot (\\text{Stimulus} \\times \\text{Atensi})",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Berdasarkan data saraf, sebuah sekolah menempatkan anak di jalur \"kapasitas rendah\" sampai lulus. Keberatan mana yang bertumpu pada inti neuroplastisitas?",
+        "options": [
+          "Kapasitas yang terukur hari ini masih bisa berubah kelak",
+          "Datanya perlu digabung dengan nilai ujian anak",
+          "Data saraf anak semestinya milik orang tuanya",
+          "Alat ukurnya belum terjangkau bagi semua keluarga"
+        ],
+        "answer_index": 0,
+        "explanation": "Melabeli anak dari kapasitas sarafnya saat ini mengabaikan bahwa otak selalu bisa berubah. Kepemilikan data dan keterjangkauan alat juga tantangan etika, tetapi keduanya menyangkut privasi dan kesetaraan akses.",
+        "evidence_quote": "Menghindari risiko melabeli anak berdasarkan kapasitas saraf mereka saat ini",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

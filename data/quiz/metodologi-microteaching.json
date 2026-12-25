@@ -1,0 +1,1721 @@
+{
+  "book": "metodologi-microteaching",
+  "chapters": {
+    "content/01_pengantar-dan-filosofi-microteaching.html": [
+      {
+        "question": "Empat latihan calon guru berikut punya aturan yang berbeda. Latihan mana yang paling sesuai dengan ciri microteaching?",
+        "options": [
+          "Tiga puluh lima siswa hadir, dan satu orang melatih seluruh tahap mengajar selama 12 menit",
+          "Enam teman menjadi siswa, dan satu orang melatih seluruh tahap mengajar selama 12 menit",
+          "Tiga puluh lima siswa hadir, dan satu orang melatih cara membuka pelajaran selama 90 menit",
+          "Enam teman menjadi siswa, dan satu orang melatih cara membuka pelajaran selama 12 menit"
+        ],
+        "answer_index": 3,
+        "explanation": "Microteaching mengecilkan tiga hal sekaligus: jumlah siswa, waktu, dan jumlah keterampilan yang dilatih. Kalau salah satunya kembali ke ukuran kelas biasa, kerumitan yang ingin dikurangi ikut kembali.",
+        "evidence_quote": "kompleksitas pengajaran di kelas yang sebenarnya dikurangi secara signifikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada awal 1960-an, calon guru sudah menjalani praktik lapangan. Mengapa para perintis di Stanford tetap merasa perlu merancang microteaching?",
+        "options": [
+          "Praktik lapangan terlalu jauh dari teori yang dipelajari di kampus",
+          "Praktik lapangan terlalu singkat untuk melihat perkembangan",
+          "Praktik lapangan terlalu ringan untuk menguji calon guru",
+          "Praktik lapangan menuntut terlalu banyak hal untuk dikuasai sekaligus"
+        ],
+        "answer_index": 3,
+        "explanation": "Dwight Allen dan rekan-rekannya menilai praktik lapangan tradisional kurang efektif karena kerumitannya sulit dikuasai sekaligus. Dari situ lahir gagasan mengecilkan situasi mengajar.",
+        "evidence_quote": "kurang efektif karena terlalu kompleks untuk dikuasai sekaligus",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dwight Allen memasukkan rekaman video ke dalam latihan calon guru. Masalah apa pada masa itu yang ingin ia jawab?",
+        "options": [
+          "Penilaian atas calon guru bergantung pada pandangan pribadi pengawas",
+          "Calon guru kekurangan contoh penampilan guru ahli untuk ditiru",
+          "Pengawas tidak sempat menghadiri setiap sesi praktik calon guru",
+          "Calon guru sulit mengingat materi yang sudah mereka ajarkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Pengawasan calon guru saat itu bersifat subjektif. Allen ingin keterampilan mengajar bisa diukur, diamati, dan diperbaiki secara objektif, dan rekaman video menyediakan bahan untuk itu.",
+        "evidence_quote": "pengawasan terhadap calon guru bersifat subjektif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di ujian, seorang mahasiswa lancar menguraikan cara memotivasi siswa. Saat simulasi ia tampil santai, tetapi tidak satu pun cara itu muncul. Alasan mana yang paling tepat untuk menyarankan microteaching kepadanya?",
+        "options": [
+          "Ia perlu mengikis kecemasannya sedikit demi sedikit",
+          "Ia perlu tempat berlatih yang tidak merugikan siswa asli",
+          "Ia perlu belajar menerapkan pengetahuannya dalam tindakan",
+          "Ia perlu memperdalam konsep motivasi sebelum tampil lagi"
+        ],
+        "answer_index": 2,
+        "explanation": "Ia tenang dan paham konsepnya, jadi kecemasan dan penguasaan teori tidak menjelaskan kesulitannya. Microteaching menjembatani teori dan praktik dengan mengubah pengetahuan abstrak menjadi tindakan nyata.",
+        "evidence_quote": "Microteaching mengubah pengetahuan abstrak menjadi tindakan nyata.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang peserta berkata, 'Ini kan ruang aman, jadi kesalahanku tadi lewatkan saja.' Tanggapan mana yang meluruskan cara pikirnya?",
+        "options": [
+          "Kesalahan di sini tetap merugikan siswa yang hadir",
+          "Kesalahan di sini dipakai sebagai bahan perbaikan",
+          "Kesalahan di sini menentukan kelayakannya mengajar",
+          "Kesalahan di sini baru dibahas kalau terulang lagi"
+        ],
+        "answer_index": 1,
+        "explanation": "Rasa aman dalam microteaching berarti kesalahan tidak merugikan masa depan siswa mana pun. Kesalahan itu sendiri tetap dipakai, karena ia menjadi data berharga untuk memperbaiki penampilan.",
+        "evidence_quote": "ruang aman tempat setiap kesalahan menjadi data berharga untuk perbaikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang calon guru ingin membenahi suara, gerak tubuh, media, dan cara bertanya. Ia punya beberapa sesi latihan. Rencana mana yang paling sejalan dengan cara kerja microteaching?",
+        "options": [
+          "Melatih keempatnya dengan durasi pendek, lalu menambah waktunya bertahap",
+          "Melatih satu komponen sampai mahir, lalu pindah ke komponen berikutnya",
+          "Melatih komponen terlemah satu kali, lalu keempatnya di sesi lainnya",
+          "Melatih keempatnya di tiap sesi, lalu mencatat kemajuan masing-masing"
+        ],
+        "answer_index": 1,
+        "explanation": "Memperbaiki banyak komponen secara bersamaan itu sulit. Microteaching membedahnya satu per satu hingga mahir. Memendekkan durasi saja belum cukup kalau keempat komponen masih dilatih bersamaan.",
+        "evidence_quote": "\"membedah\" komponen tersebut satu per satu hingga mahir",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang calon guru menyusun skenario, lalu mempraktikkannya di depan teman. Malamnya ia merombak skenario itu berdasarkan ingatannya sendiri, lalu tampil lagi esok hari. Langkah apa yang terlewat?",
+        "options": [
+          "Meninjau penampilannya lewat diskusi dan rekaman",
+          "Menyusun skenario cadangan dengan topik yang lain",
+          "Mencoba skenario pertamanya di kelas sungguhan",
+          "Mengulang praktik memakai skenario yang sama persis"
+        ],
+        "answer_index": 0,
+        "explanation": "Siklusnya adalah rencana, praktik, umpan balik, lalu revisi dan praktik ulang. Umpan balik berada di antara praktik dan revisi, sehingga perbaikan punya dasar dari diskusi dan rekaman video.",
+        "evidence_quote": "Melihat kembali performa melalui diskusi dan rekaman video.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru senior akan memakai aplikasi kuis yang baru baginya. Kegiatan mana yang termasuk microteaching?",
+        "options": [
+          "Ia mengamati rekan guru yang sudah mahir memakainya dan mencatat caranya",
+          "Ia memperagakan penggunaannya di depan rekan guru dan meminta masukan",
+          "Ia langsung memakainya di kelas yang ia ajar dan meminta masukan siswa",
+          "Ia mengirim rencana penggunaannya ke rekan guru dan meminta masukan"
+        ],
+        "answer_index": 1,
+        "explanation": "Guru profesional juga memakai microteaching untuk beradaptasi dengan teknologi baru. Cirinya ada praktik mengajar di depan rekan sejawat yang lalu memberi masukan. Mengamati atau mengirim rencana belum memuat praktik itu.",
+        "evidence_quote": "Ia melakukan sesi microteaching di depan rekan sejawatnya untuk mendapatkan masukan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Urutan latihan mana yang paling menggambarkan filosofi 'Simple to Complex' dalam microteaching?",
+        "options": [
+          "Mengajar utuh di kelas dengan topik mudah, lalu dengan topik yang sulit",
+          "Mengamati kelas utuh selama sebulan, lalu mengajar utuh di kelas yang sama",
+          "Berlatih menutup pelajaran di kelompok kecil, lalu mengajar utuh di kelas",
+          "Mengajar utuh di kelas, lalu berlatih bagian yang gagal di kelompok kecil"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang disederhanakan adalah situasi mengajarnya, seperti belajar mobil di lapangan kosong sebelum masuk jalan tol. Topik yang mudah tetap menyisakan kerumitan kelas utuh sejak hari pertama.",
+        "evidence_quote": "Orang belajar mengendarai mobil di lapangan kosong dulu, baru kemudian di jalan tol.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Usai tampil pertama kali, seorang peserta menerima banyak catatan dan merasa gagal menjalani microteaching. Tanggapan mana yang paling sesuai dengan pesan utama metode ini?",
+        "options": [
+          "Yang dituntut adalah kesediaan memperbaiki diri, jadi catatan itu dibawa ke sesi kedua",
+          "Yang dituntut adalah penampilan mulus, jadi sesi pertama dianggap sebagai pemanasan",
+          "Yang dituntut adalah keberanian tampil, jadi menyelesaikan sesi pertama sudah cukup",
+          "Yang dituntut adalah kemajuan cepat, jadi catatan sesi kedua harus jauh lebih sedikit"
+        ],
+        "answer_index": 0,
+        "explanation": "Hasil sempurna dalam satu kali coba tidak termasuk tuntutan microteaching. Banyaknya catatan pada sesi pertama menjadi bahan untuk terus memperbaiki diri demi peserta didik.",
+        "evidence_quote": "Microteaching meminta kesediaan untuk diamati, dikritik, dan terus memperbaiki diri",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/02_karakteristik-dan-prinsip-pembelajaran-mikro.html": [
+      {
+        "question": "Jumlah siswa dalam sebuah latihan dipangkas dari 35 menjadi 7 orang. Keuntungan apa yang terutama dicari dari pemangkasan ini?",
+        "options": [
+          "Setiap siswa bisa memahami materi dengan lebih mendalam",
+          "Calon guru terdorong membuang isi materi yang tidak perlu",
+          "Calon guru bisa memusatkan perhatian pada cara mengajarnya",
+          "Calon guru bisa mengenal karakter siswa satu per satu"
+        ],
+        "answer_index": 2,
+        "explanation": "Kelas kecil mengurangi beban menertibkan siswa, sehingga perhatian calon guru tersisa untuk caranya mengajar. Dorongan membuang isi yang tidak perlu datang dari pembatasan waktu.",
+        "evidence_quote": "kamu bisa mencurahkan perhatian pada cara kamu mengajar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Waktu latihanmu 12 menit, sedangkan rencana mengajarmu butuh 25 menit. Langkah mana yang sesuai dengan tujuan pembatasan waktu dalam pembelajaran mikro?",
+        "options": [
+          "Mempercepat bicara supaya isi rencana tetap utuh",
+          "Menjalankan 12 menit pertama dari rencana apa adanya",
+          "Membagi rencana ke dua sesi supaya penjelasannya lengkap",
+          "Memangkas isi rencana sampai tersisa bagian intinya saja"
+        ],
+        "answer_index": 3,
+        "explanation": "Batas waktu melatih efisiensi: hal yang tidak perlu dibuang dan perhatian tertuju pada esensi materi. Bicara lebih cepat atau memotong di tengah mempertahankan isi yang sama tanpa memilih mana yang penting.",
+        "evidence_quote": "Kamu dipaksa untuk membuang hal-hal yang tidak perlu dan fokus pada esensi materi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jadwalmu hari ini Keterampilan Bertanya. Teknik bertanyamu rapi, sedangkan penjelasan materimu agak melompat-lompat. Bagaimana pengamat sebaiknya menilai sesi ini?",
+        "options": [
+          "Tertuju pada kelengkapan materi yang tersampaikan",
+          "Tertuju pada caramu bertanya selama sesi itu",
+          "Ditunda sampai cara menjelaskanmu ikut membaik",
+          "Rata-rata dari cara bertanya dan menjelaskan"
+        ],
+        "answer_index": 1,
+        "explanation": "Di kelas mikro, penilaian dan perhatian mengikuti keterampilan yang sedang dilatih. Materi tetap disampaikan, tetapi kerapian penjelasannya tidak menjadi sasaran penilaian hari itu.",
+        "evidence_quote": "maka fokus penilaian dan perhatian kamu hanya pada teknik bertanya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah latihan sudah tertuju pada satu keterampilan, dicatat berdasarkan data yang terlihat, dan dijadwalkan berulang. Catatan pengamat baru dibuka sebulan setelah sesi. Prinsip mana yang paling terganggu?",
+        "options": [
+          "Prinsip penguasaan",
+          "Prinsip observasi objektif",
+          "Prinsip fokus",
+          "Prinsip umpan balik"
+        ],
+        "answer_index": 3,
+        "explanation": "Hasil pengajaran mikro harus segera didiskusikan. Catatannya memang objektif, tetapi jeda sebulan membuat latihan berulang berjalan tanpa masukan yang seharusnya memberi makna pada tiap sesi.",
+        "evidence_quote": "Hasil dari pengajaran mikro harus segera didiskusikan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Empat pengamat menulis catatan tentang sesi yang sama. Catatan mana yang memenuhi prinsip observasi objektif?",
+        "options": [
+          "Di menit ke-7, suaramu mengecil dan kamu mulai ragu",
+          "Selama 5 menit, kamu tersenyum karena menikmati kelas",
+          "Di menit ke-3, kamu lupa materi lalu berhenti bicara",
+          "Selama 10 menit, kamu hanya menunjuk siswa di sisi kiri"
+        ],
+        "answer_index": 3,
+        "explanation": "Penilaian didasarkan pada data yang terlihat selama praktik. Mencantumkan menit membuat catatan tampak objektif, tetapi isi pikiran seperti lupa, ragu, atau menikmati kelas adalah asumsi pengamat.",
+        "evidence_quote": "Penilaian didasarkan pada data yang terlihat selama praktik.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di sesi pertama, caramu memberi penguatan masih kaku. Sesi berikutnya semula disiapkan untuk keterampilan lain. Pilihan mana yang paling sejalan dengan prinsip pembelajaran mikro?",
+        "options": [
+          "Mengulang latihan penguatan sampai dikuasai, baru beralih",
+          "Beralih sesuai jadwal supaya setiap keterampilan sempat dicoba",
+          "Melatih penguatan dan keterampilan baru dalam satu sesi",
+          "Beralih sesuai jadwal dan membenahi penguatan saat praktik di sekolah"
+        ],
+        "answer_index": 0,
+        "explanation": "Prinsip penguasaan (mastery) meminta latihan berlanjut sampai keterampilan benar-benar dikuasai, lewat siklus ulang (re-teaching) bila sesi pertama belum berhasil. Menggabungkan dua keterampilan akan mengganggu prinsip fokus.",
+        "evidence_quote": "Latihan dilakukan hingga keterampilan tersebut benar-benar dikuasai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemain basket melatih free throw, dribbling, dan rebound secara terpisah. Kalau cara ini dipindahkan ke latihan guru, apa kelanjutannya setelah tiap keterampilan terlatih?",
+        "options": [
+          "Keterampilan itu dipadukan saat mengajar di kelas sesungguhnya",
+          "Keterampilan terkuat dipilih untuk menjadi ciri khas sang guru",
+          "Keterampilan itu dipakai satu per satu secara bergiliran di kelas",
+          "Keterampilan terlemah dikurangi supaya beban guru lebih ringan"
+        ],
+        "answer_index": 0,
+        "explanation": "Latihan terpisah adalah cara belajar, sedangkan tujuannya adalah permainan utuh. Di kelas normal, guru membuka, menjelaskan, bertanya, dan mengelola kelas secara bersamaan, jadi keterampilan yang sudah terlatih perlu menyatu.",
+        "evidence_quote": "dilatih secara terpisah itu digabungkan, mereka menjadi pemain yang hebat di lapangan sesungguhnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu baru saja melatih variasi suara dan posisi. Masukan mana yang paling berguna untuk sesi berikutnya?",
+        "options": [
+          "Di menit ke-6 ada yang kurang pas, coba perhatikan lagi penampilanmu",
+          "Suara dan posisimu lebih hidup daripada peserta lain, pertahankan",
+          "Perpindahan posisimu baik, tetapi suaramu mendatar sejak menit ke-6",
+          "Materi di menit ke-6 kurang lengkap, coba tambahkan contoh kasusnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Masukan yang berguna itu spesifik dan mengenai keterampilan yang sedang dilatih. Catatan tentang kelengkapan materi memang rinci, tetapi melenceng dari target sesi, yaitu variasi suara dan posisi.",
+        "evidence_quote": "nada suaranya di menit ke-8 mulai datar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beban kerja digambarkan sebagai kompleksitas variabel dibagi kapasitas fokus. Bagian mana yang diubah oleh pembelajaran mikro?",
+        "options": [
+          "Penyebutnya membesar karena otak dilatih menampung lebih banyak",
+          "Pembilangnya mengecil karena hal yang harus ditangani berkurang",
+          "Pembilangnya membesar karena keterampilan dilatih berulang kali",
+          "Penyebutnya mengecil karena perhatian tertuju pada satu hal"
+        ],
+        "answer_index": 1,
+        "explanation": "Siswa, waktu, dan keterampilan yang dibatasi menurunkan kompleksitas, yaitu pembilangnya. Kapasitas otak memang punya batas, jadi yang disesuaikan adalah tuntutan situasinya.",
+        "evidence_quote": "Dengan mengecilkan pembilang (penyederhanaan), kita meningkatkan kualitas fokus",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu akan berpidato di acara besar dan ingin memperbaiki kontak mata. Latihan mana yang paling sejalan dengan prinsip pembelajaran mikro?",
+        "options": [
+          "Lima menit di depan ratusan orang, sekali jalan, mencakup seluruh aspek pidato",
+          "Satu jam di depan ratusan orang, diulang, khusus kontak mata",
+          "Lima menit di depan lima teman, diulang, khusus kontak mata",
+          "Lima menit di depan lima teman, diulang, mencakup seluruh aspek pidato"
+        ],
+        "answer_index": 2,
+        "explanation": "Audiens kecil, waktu singkat, satu fokus, dan pengulangan bekerja bersama. Latihan yang mencakup seluruh aspek pidato tampak hemat waktu, tetapi kehilangan fokus tunggal yang menjadi karakteristik paling penting.",
+        "evidence_quote": "berlatih di depan 5 rekan sejawat selama 5 menit secara berulang",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_identifikasi-keterampilan-dasar-mengajar-kdm.html": [
+      {
+        "question": "Sebelum mengajarkan perkalian pecahan, guru meminta siswa mengingat kembali cara membagi kue sama besar yang mereka pelajari minggu lalu. Komponen membuka pelajaran apa yang ia pakai?",
+        "options": [
+          "Membuat kaitan",
+          "Menimbulkan motivasi",
+          "Menarik perhatian",
+          "Memberi acuan"
+        ],
+        "answer_index": 0,
+        "explanation": "Membuat kaitan (apersepsi) menghubungkan materi baru dengan materi yang sudah diketahui siswa. Memberi acuan berbeda, karena isinya tujuan pembelajaran dan garis besar materi.",
+        "evidence_quote": "Menghubungkan materi baru dengan materi yang sudah diketahui siswa.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Siswa antusias sejak menit pertama dan ingat materi sebelumnya. Di tengah pelajaran mereka bertanya, 'Sebenarnya kita mau sampai ke mana, Bu?' Apa yang paling mungkin terlewat saat pelajaran dibuka?",
+        "options": [
+          "Menunjukkan kehangatan dan antusiasme",
+          "Menyampaikan tujuan dan garis besar materi",
+          "Menyambungkan materi baru dengan materi lama",
+          "Memakai media yang mengundang perhatian"
+        ],
+        "answer_index": 1,
+        "explanation": "Pertanyaan siswa menandakan mereka belum mendapat acuan, yaitu tujuan pembelajaran dan garis besar materi. Antusiasme dan kaitan dengan materi lama sudah ada, jadi komponen itu tidak menjelaskan kebingungan mereka.",
+        "evidence_quote": "Menjelaskan tujuan pembelajaran dan garis besar materi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Usai pelajaran, siswa hafal rumus luas segitiga. Ketika ditanya mengapa hasilnya dibagi dua, mereka terdiam. Apa yang perlu ditambahkan guru pada penjelasannya?",
+        "options": [
+          "Contoh soal yang lebih banyak untuk rumus itu",
+          "Tulisan rumus yang lebih besar di papan",
+          "Uraian tentang asal-usul rumus luas segitiga",
+          "Penekanan suara saat menyebut rumus itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Menjelaskan berarti menunjukkan hubungan antara satu hal dengan hal lain, termasuk dari mana sebuah rumus berasal. Penekanan membantu siswa mengenali bagian penting, tetapi alasannya tetap perlu dijelaskan.",
+        "evidence_quote": "untuk menunjukkan adanya hubungan antara satu hal dengan hal lainnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru sejarah ingin beralih dari pertanyaan dasar ke pertanyaan lanjut tentang Perang Diponegoro. Pertanyaan mana yang cocok?",
+        "options": [
+          "Apa nama taktik perang itu, dan siapa yang memakainya?",
+          "Di daerah mana gerilya terjadi, dan siapa yang terlibat?",
+          "Seberapa tepat taktik gerilya saat itu, dan apa alasanmu?",
+          "Seberapa lama perang itu terjadi, dan kapan berakhirnya?"
+        ],
+        "answer_index": 2,
+        "explanation": "Pertanyaan lanjut meminta analisis, sintesis, atau evaluasi. Menimbang ketepatan taktik beserta alasannya adalah evaluasi, sedangkan nama, tempat, tokoh, dan waktu hanya meminta fakta walaupun ditanyakan berpasangan.",
+        "evidence_quote": "Fokus pada kemampuan analisis, sintesis, dan evaluasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa pendiam akhirnya berani bertanya. Guru ingin memberi penguatan nonverbal. Respons mana yang tepat?",
+        "options": [
+          "Menjawab pertanyaannya dengan rinci",
+          "Memuji keberaniannya di depan kelas",
+          "Memandang siswa lain agar ikut bertanya",
+          "Mengangguk sambil tersenyum kepadanya"
+        ],
+        "answer_index": 3,
+        "explanation": "Penguatan nonverbal hadir lewat senyuman, anggukan, acungan jempol, atau mendekati siswa. Pujian lisan juga penguatan, hanya saja termasuk jenis verbal.",
+        "evidence_quote": "Senyuman, anggukan kepala, acungan jempol, atau mendekati siswa",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah gambar sudah tampil di layar sejak awal ceramah. Di menit ke-10, guru meminta siswa saling menjelaskan gambar itu dengan teman sebangku. Variasi apa yang baru terjadi?",
+        "options": [
+          "Gaya mengajar, karena guru berhenti berceramah",
+          "Penggunaan media, karena siswa kini membahas gambar",
+          "Pola interaksi, karena arah komunikasinya berubah",
+          "Penggunaan media, karena gambar mendapat fungsi baru"
+        ],
+        "answer_index": 2,
+        "explanation": "Medianya tetap sama sejak awal. Yang berubah adalah siapa berbicara dengan siapa: dari guru ke siswa menjadi siswa ke siswa. Variasi gaya mengajar menyangkut nada suara, mimik wajah, dan gerak posisi guru.",
+        "evidence_quote": "Berubah dari ceramah (guru-siswa) menjadi diskusi kelompok (siswa-siswa).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam diskusi kelompok berempat, hanya dua siswa yang berbicara. Langkah mana yang sesuai dengan peran guru sebagai fasilitator?",
+        "options": [
+          "Mengundang dua siswa lainnya untuk berpendapat",
+          "Membiarkan kelompok mengatur gilirannya sendiri",
+          "Merangkum pendapat yang ada dan menutup diskusi",
+          "Menyampaikan pendapatnya sebagai bahan bersama"
+        ],
+        "answer_index": 0,
+        "explanation": "Fasilitator menahan diri agar tidak mendominasi, tetapi ia tetap bekerja, antara lain dengan meningkatkan partisipasi siswa yang pasif. Membiarkan diskusi berjalan sendiri melewatkan tugas itu.",
+        "evidence_quote": "Meningkatkan partisipasi siswa yang pasif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru melakukan empat hal dalam satu pertemuan. Tindakan mana yang termasuk sisi kuratif dari pengelolaan kelas?",
+        "options": [
+          "Menyepakati aturan bicara sebelum diskusi dimulai",
+          "Membagi pandangan ke seluruh kelas saat menjelaskan",
+          "Menunjukkan sikap tanggap sejak siswa memasuki ruangan",
+          "Memindahkan siswa yang terus mengganggu temannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kuratif berarti mengatasi perilaku menyimpang yang sudah terjadi agar pelajaran tidak terganggu. Aturan main di awal, perhatian yang terbagi, dan sikap tanggap bekerja lebih dulu sebagai pencegahan.",
+        "evidence_quote": "Mengatasi perilaku siswa yang menyimpang agar tidak mengganggu jalannya pelajaran.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kelas mulai gaduh, dan guru langsung menegur seorang siswa dengan halus sambil menyebut namanya. Kalau tindakan guru diurutkan bertahap, langkah apa yang ia lewati?",
+        "options": [
+          "Mengulang penjelasan dengan suara lebih keras",
+          "Mengingatkan seluruh kelas tentang aturan di awal",
+          "Meminta siswa yang tenang menegur temannya",
+          "Menatap siswa yang gaduh dan berhenti bicara sejenak"
+        ],
+        "answer_index": 3,
+        "explanation": "Guru memulai dari kontak mata dan jeda bicara. Teguran halus dengan nama baru menyusul kalau kegaduhan berlanjut setelah langkah itu.",
+        "evidence_quote": "guru lebih dulu melakukan kontak mata dan berhenti berbicara sejenak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menjelang bel, guru merangkum inti pelajaran, lalu memberi tugas untuk pertemuan berikutnya. Tindakan apa yang masih perlu ia tambahkan supaya penutupnya lengkap?",
+        "options": [
+          "Meninjau ulang poin penting pelajaran hari itu",
+          "Mengajukan kuis singkat tentang isi pelajaran tadi",
+          "Menginformasikan kegiatan pada pertemuan depan",
+          "Menyebutkan tujuan yang akan dicapai pelajaran itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Penutup memuat tinjauan ulang, evaluasi, dan tindak lanjut. Rangkuman dan tugas sudah ada, sedangkan guru belum memeriksa sejauh mana siswa paham. Menyampaikan tujuan termasuk bagian membuka pelajaran.",
+        "evidence_quote": "Memberikan pertanyaan singkat atau kuis untuk melihat sejauh mana pemahaman siswa.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_tahap-perencanaan-penyusunan-rpp-mikro.html": [
+      {
+        "question": "Kamu mendapat materi besar Sistem Pencernaan untuk simulasi 12 menit. Topik mana yang paling cocok untuk RPP mikro?",
+        "options": [
+          "Cara lambung mencerna makanan yang masuk",
+          "Perjalanan makanan dari mulut ke usus",
+          "Organ pencernaan dan fungsi tiap organ",
+          "Gangguan pencernaan dan pencegahannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Langkah pertama RPP mikro adalah mengisolasi satu konsep terkecil dari materi. Organ dan fungsinya, perjalanan makanan, serta gangguan dan pencegahannya masing-masing masih memuat beberapa konsep.",
+        "evidence_quote": "Pilih satu konsep terkecil dari materi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "RPP mikro diharapkan 'ramping' tetapi tetap 'berotot'. Rancangan mana yang memenuhi keduanya?",
+        "options": [
+          "Satu halaman: fokus KDM, satu tujuan, dan skenario per menit",
+          "Satu halaman: fokus KDM, enam tujuan, dan skenario per menit",
+          "Satu halaman: judul topik, durasi, dan daftar media yang dipakai",
+          "Lima halaman: fokus KDM, satu tujuan, dan salinan materi buku"
+        ],
+        "answer_index": 0,
+        "explanation": "Ramping berarti ringkas secara administratif, berotot berarti kuat secara pedagogis. Komponen wajibnya tetap ada: identitas dan fokus keterampilan, tujuan yang dibatasi 1 atau 2 indikator, serta skenario dengan pembagian waktu.",
+        "evidence_quote": "ringkas secara administratif tetapi kuat secara substansi pedagogis",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah tujuan berbunyi, 'Melalui diskusi, siswa dapat membedakan suhu dan kalor dengan tepat.' Unsur SMART apa yang masih perlu ditambahkan?",
+        "options": [
+          "Batas waktu pencapaiannya",
+          "Perilaku yang ditunjukkan siswa",
+          "Materi yang dipelajari siswa",
+          "Kriteria keberhasilan siswa"
+        ],
+        "answer_index": 0,
+        "explanation": "Membedakan adalah perilaku, suhu dan kalor adalah materi, dan tepat adalah kriteria. Unsur Time-bound belum muncul, misalnya keterangan 'dalam waktu 5 menit'.",
+        "evidence_quote": "dengan **tepat** (kriteria) dalam waktu 5 menit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk simulasi 10 menit, seorang calon guru memasukkan empat konsep sekaligus. Bagian mana yang paling berisiko dikorbankan?",
+        "options": [
+          "Pendahuluan",
+          "Penyampaian tujuan",
+          "Kegiatan inti",
+          "Penutup"
+        ],
+        "answer_index": 3,
+        "explanation": "Materi yang terlalu banyak membuat penutup terburu-buru atau bahkan terlewat. Karena itu, sarannya adalah jangan terlalu ambisius saat memilih isi.",
+        "evidence_quote": "memasukkan terlalu banyak materi sehingga bagian penutup terburu-buru",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pembagian ideal RPP mikro adalah 20% pendahuluan, 65% inti, dan 15% penutup. Untuk simulasi 12 menit, rancangan mana yang paling mendekati?",
+        "options": [
+          "Pendahuluan 3 menit, inti 6 menit, penutup 3 menit",
+          "Pendahuluan 4 menit, inti 7 menit, penutup 1 menit",
+          "Pendahuluan 1 menit, inti 10 menit, penutup 1 menit",
+          "Pendahuluan 2 menit, inti 8 menit, penutup 2 menit"
+        ],
+        "answer_index": 3,
+        "explanation": "Hitungannya 20% × 12 = 2,4 menit, 65% × 12 = 7,8 menit, dan 15% × 12 = 1,8 menit. Dibulatkan, hasilnya 2, 8, dan 2 menit, dengan jumlah tepat 12 menit.",
+        "evidence_quote": "Kita bisa menggunakan pendekatan proporsional untuk membagi durasi mengajar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam rencana 15 menit, kegiatan inti mendapat 10 menit. Pendahuluan molor 3 menit, sedangkan lama penutup dan waktu berakhirnya tetap. Berapa bagian waktu inti yang hilang?",
+        "options": [
+          "0%, karena pendahuluan punya jatah waktunya sendiri",
+          "30%, karena 3 menit diambil dari 10 menit inti",
+          "15%, karena 3 menit dibagi antara inti dan penutup",
+          "20%, karena 3 menit diambil dari 15 menit total"
+        ],
+        "answer_index": 1,
+        "explanation": "Total waktu dan penutup tetap, jadi seluruh kelebihan 3 menit diambil dari kegiatan inti: 3 dibagi 10 sama dengan 30%. Angka 20% muncul kalau pembaginya total waktu, padahal yang ditanya porsi inti.",
+        "evidence_quote": "mengakibatkan kehilangan sekitar 20% porsi waktu kegiatan inti",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "RPP mikro dibuat ringkas, tetapi kalimat instruksi untuk siswa tetap ditulis lengkap. Apa alasannya?",
+        "options": [
+          "Agar siswa bisa membaca instruksinya sendiri",
+          "Agar pengamat bisa menilai pilihan kata guru",
+          "Agar ucapan guru saat mengajar tidak boros kata",
+          "Agar materi buku teks tersampaikan utuh"
+        ],
+        "answer_index": 2,
+        "explanation": "Menuliskan kalimat yang akan diucapkan mencegah pemborosan kata (wordiness), karena waktu mengajarnya singkat. Kamu juga bisa membacanya keras-keras untuk memeriksa apakah kalimatnya sudah efektif.",
+        "evidence_quote": "tuliskan kalimat instruksi yang akan kamu ucapkan agar tidak terjadi pemborosan kata",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kolom kegiatan inti pada sebuah RPP mikro berisi dua paragraf teori tekanan zat cair dari buku teks. Perbaikan apa yang paling dibutuhkan?",
+        "options": [
+          "Meringkas teori itu menjadi beberapa poin kunci saja",
+          "Menuliskan tindakan guru dan siswa pada tiap langkah",
+          "Menambahkan rumus dan contoh soal pada teori itu",
+          "Menulis ulang teori itu dengan bahasa yang lebih mudah"
+        ],
+        "answer_index": 1,
+        "explanation": "RPP harus merinci apa yang dilakukan guru dan siswa. Teori yang diringkas atau disederhanakan tetap berupa isi materi, sehingga jalannya kegiatan belum tergambar.",
+        "evidence_quote": "RPP harus mendetailkan *apa yang dilakukan guru dan siswa*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa model menjawab setiap pertanyaanmu dengan cepat, sehingga kegiatan inti selesai 3 menit lebih awal. Persiapan mana yang seharusnya sudah ada di RPP mikromu?",
+        "options": [
+          "Satu ringkasan panjang untuk penutup",
+          "Satu pertanyaan tantangan tentang konsep yang sama",
+          "Satu konsep baru dari subtopik berikutnya",
+          "Satu indikator tujuan yang ketiga"
+        ],
+        "answer_index": 1,
+        "explanation": "Rencana cadangan (buffer) berupa satu pertanyaan tantangan mengisi waktu tanpa keluar dari konsep yang sedang dibahas. Konsep atau indikator baru melebarkan cakupan yang sengaja dibuat kecil.",
+        "evidence_quote": "siapkan satu pertanyaan tantangan tambahan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang kepala toko punya 10 menit untuk melatih stafnya memakai mesin kasir baru. Rancangan mana yang paling mencerminkan prinsip RPP mikro?",
+        "options": [
+          "Sebut semua fitur mesin, beri demo singkat, lalu bagikan buku panduan",
+          "Ceritakan alasan membeli mesin, beri demo singkat, lalu buka obrolan bebas",
+          "Sebut satu target, beri demo singkat, lalu ajukan satu pertanyaan cek",
+          "Sebut satu target, bacakan isi buku panduan, lalu tanyakan siapa yang bingung"
+        ],
+        "answer_index": 2,
+        "explanation": "Prinsipnya langsung ke poin utama, memakai demo singkat sebagai media, dan memastikan pemahaman lewat satu pertanyaan strategis. Menyebut semua fitur melebarkan cakupan dan meninggalkan pengecekan pemahaman.",
+        "evidence_quote": "Memastikan tim paham melalui satu pertanyaan strategis (Evaluasi).",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_keterampilan-variasi-stimulus-dan-bertanya.html": [
+      {
+        "question": "Seorang guru bicara lantang dan bersemangat dengan nada yang sama selama 40 menit. Di akhir pelajaran, banyak siswa melamun. Penjelasan mana yang paling sesuai dengan gagasan variasi stimulus?",
+        "options": [
+          "Semangat yang tinggi menutupi isi materi pelajaran",
+          "Suara yang lantang membuat siswa merasa tertekan",
+          "Rangsangan yang tidak berubah akhirnya diabaikan siswa",
+          "Nada yang tinggi hanya cocok untuk materi serius"
+        ],
+        "answer_index": 2,
+        "explanation": "Seperti radio dengan bunyi statis yang konstan, suara yang tidak berubah akan diabaikan telinga, termasuk kalau suara itu bersemangat. Yang menjaga perhatian adalah perubahan nada, kecepatan, dan volume.",
+        "evidence_quote": "radio dengan statis yang konstan; telinga kamu akan segera mengabaikannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru berkata, 'Inilah penyebab utama Perang Dunia I,' menyebutkan penyebabnya, lalu diam sejenak. Apa guna utama jeda di titik ini?",
+        "options": [
+          "Siswa mendapat waktu untuk mengolah informasi",
+          "Siswa mendapat tanda bahwa mereka boleh bertanya",
+          "Siswa mendapat waktu untuk menyusun jawaban",
+          "Siswa mendapat waktu istirahat dari penjelasan"
+        ],
+        "answer_index": 0,
+        "explanation": "Jeda setelah pernyataan penting disebut kesenyapan (pausing), dan gunanya memberi otak waktu memproses. Memberi kesempatan memikirkan jawaban adalah guna waktu tunggu, yaitu jeda setelah guru mengajukan pertanyaan.",
+        "evidence_quote": "dapat memberikan waktu bagi otak siswa untuk memproses informasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru IPA sudah memakai diagram biji kacang dan rekaman wawancara petani. Ia ingin melibatkan indra yang belum terpakai. Tambahan mana yang paling tepat?",
+        "options": [
+          "Model 3D biji kacang untuk dipajang di depan",
+          "Video tumbuhnya biji kacang dengan narasi",
+          "Biji kacang untuk diraba dan dibelah siswa",
+          "Lagu tentang biji kacang untuk didengar siswa"
+        ],
+        "answer_index": 2,
+        "explanation": "Diagram bersifat visual dan rekaman bersifat auditif, jadi yang belum tersentuh adalah jalur taktil atau kinestetik. Model 3D tergolong visual, dan di sini siswa hanya melihatnya dari jauh.",
+        "evidence_quote": "Memegang benda nyata (specimen), melakukan eksperimen kecil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengamat menyarankan agar kamu lebih banyak berpindah posisi, tetapi dengan gerakan yang bermakna. Kapan sebaiknya kamu berpindah?",
+        "options": [
+          "Setiap satu menit dengan jarak yang tetap",
+          "Saat kamu mencari kata untuk kalimat berikutnya",
+          "Sepanjang penjelasan supaya kelas terasa hidup",
+          "Saat penjelasan beralih dari satu topik ke topik baru"
+        ],
+        "answer_index": 3,
+        "explanation": "Gerakan bermakna terjadi saat transisi topik atau saat mendekati siswa yang menjawab. Berjalan terus tanpa tujuan diibaratkan harimau dalam kandang, walaupun niatnya menghidupkan kelas.",
+        "evidence_quote": "Berpindahlah saat transisi topik atau saat mendekati siswa yang menjawab.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru ingin menaikkan tuntutan berpikir dari ingatan ke analisis, lalu ke evaluasi. Urutan pertanyaan mana yang sesuai?",
+        "options": [
+          "Layakkah sekolah membuat kompos? Apa itu kompos? Apa hubungan jenis sampah dan lama prosesnya?",
+          "Apa itu kompos? Apa hubungan jenis sampah dan lama prosesnya? Layakkah sekolah membuatnya?",
+          "Apa itu kompos? Layakkah sekolah membuatnya? Apa hubungan jenis sampah dan lama prosesnya?",
+          "Apa hubungan jenis sampah dan lama pengomposan? Apa itu kompos? Layakkah sekolah membuatnya?"
+        ],
+        "answer_index": 1,
+        "explanation": "Mengingat arti kompos ada di level C1, mencari hubungan antara dua hal di level analisis (C4), dan menimbang kelayakan di level evaluasi (C5). Kata 'apa' muncul di dua pertanyaan, jadi yang perlu dilihat adalah tugas berpikirnya.",
+        "evidence_quote": "Mulailah dari level ingatan (C1), lalu naikkan ke level analisis (C4)",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pertanyaan guru mana yang memakai teknik pemberian acuan (structuring)?",
+        "options": [
+          "'Mengapa es bisa mencair? Coba pikirkan dulu, nanti Bapak tunjuk.'",
+          "'Tadi es ini mencair di bawah lampu. Menurutmu, dari mana panasnya?'",
+          "'Sudah paham, anak-anak? Tadi es ini mencair karena panas lampu.'",
+          "'Mengapa es mencair? Tadi dijawab temanmu, sekarang giliranmu.'"
+        ],
+        "answer_index": 1,
+        "explanation": "Acuan adalah informasi singkat sebelum pertanyaan yang memberi siswa pijakan untuk berpikir. Keterangan yang baru muncul sesudah pertanyaan belum berfungsi sebagai acuan.",
+        "evidence_quote": "Berikan informasi singkat sebelum bertanya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa pertama menjawab dengan benar. Guru menunda pembenaran, lalu mengajukan pertanyaan yang sama kepada siswa kedua. Apa manfaat utamanya?",
+        "options": [
+          "Kelas memperoleh sudut pandang yang lebih kaya atas soal itu",
+          "Siswa pertama tahu bahwa jawabannya masih keliru",
+          "Pertanyaan itu naik ke level kognitif yang lebih tinggi",
+          "Siswa berikutnya dapat mengulang jawaban temannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Pemindahan giliran (redirecting) melempar pertanyaan yang sama ke siswa lain untuk memperkaya perspektif. Karena pertanyaannya sama, level kognitifnya tidak berubah, dan penundaan itu tidak menandakan jawaban pertama salah.",
+        "evidence_quote": "Lempar pertanyaan yang sama ke siswa lain untuk memperkaya perspektif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru menerima jawaban dari semua sisi kelas. Kebiasaannya, begitu pertanyaan selesai diucapkan, siswa pertama yang mengangkat tangan langsung ditunjuk. Siapa yang paling kehilangan kesempatan?",
+        "options": [
+          "Siswa yang jawabannya berbeda dari jawaban guru",
+          "Siswa yang sudah menguasai materi sejak awal",
+          "Siswa yang lebih lambat memproses pertanyaan",
+          "Siswa yang duduk di barisan paling belakang"
+        ],
+        "answer_index": 2,
+        "explanation": "Waktu tunggu memberi siswa yang lambat memproses kesempatan untuk ikut berpikir. Tanpa jeda itu, pertanyaan sudah terjawab sebelum mereka sempat mengolahnya. Letak duduk tidak menjadi masalah di sini, karena jawaban sudah datang dari semua sisi kelas.",
+        "evidence_quote": "Ini memberi kesempatan bagi siswa yang lambat memproses untuk ikut berpikir.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jawaban seorang siswa masih kurang lengkap. Guru bertanya kepada siswa itu, 'Apa yang membuatmu berkesimpulan begitu?' Teknik apa yang dipakai guru?",
+        "options": [
+          "Pemindahan giliran (redirecting)",
+          "Pemberian acuan (structuring)",
+          "Penyebaran (distribution)",
+          "Pelacakan (probing)"
+        ],
+        "answer_index": 3,
+        "explanation": "Pelacakan menggali jawaban siswa yang sama, misalnya dengan meminta alasan, klarifikasi, atau perluasan. Pada pemindahan giliran, pertanyaannya dilempar ke siswa lain.",
+        "evidence_quote": "Jika jawaban siswa kurang tepat atau kurang lengkap, jangan langsung disalahkan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Usai menjelaskan, guru bertanya, 'Sudah paham, anak-anak?' Seluruh kelas menjawab, 'Sudah!' Kesimpulan mana yang paling bisa dipertanggungjawabkan?",
+        "options": [
+          "Kelas sudah siap menerima pertanyaan level analisis",
+          "Pemahaman siswa belum terlihat dari jawaban itu",
+          "Sebagian besar siswa sudah menangkap inti materi",
+          "Siswa sengaja menutupi bahwa mereka belum paham"
+        ],
+        "answer_index": 1,
+        "explanation": "Jawaban serentak biasanya tidak mencerminkan pemahaman yang sebenarnya, jadi guru belum mendapat informasi yang bisa dipakai. Menyimpulkan siswa berpura-pura juga terlalu jauh dari satu jawaban seperti itu.",
+        "evidence_quote": "biasanya tidak mencerminkan pemahaman yang sebenarnya",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_persiapan-teknis-dan-lingkungan-simulasi.html": [
+      {
+        "question": "Kamu akan melatih keterampilan bertanya di depan delapan siswa model. Ruangannya cukup luas. Tata letak mana yang paling mendukung, dan apa alasannya?",
+        "options": [
+          "Bentuk U, karena siswa terbagi menjadi dua kelompok",
+          "Bentuk U, karena kontak matamu bisa menjangkau siswa merata",
+          "Deret tradisional, karena jarak guru dan siswa terjaga",
+          "Meja berhadapan, karena siswa bisa saling berdiskusi"
+        ],
+        "answer_index": 1,
+        "explanation": "Bentuk U paling ideal untuk microteaching karena guru di mulut huruf U bisa menjangkau setiap siswa dengan kontak mata yang sama rata. Meja berhadapan cocok ketika fokusnya membimbing diskusi kelompok kecil.",
+        "evidence_quote": "Ini memungkinkan guru menjangkau seluruh siswa dengan kontak mata yang sama rata.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ruang latihan sangat sempit sehingga kursi terpaksa disusun berderet. Jarak mana yang paling perlu kamu jaga?",
+        "options": [
+          "Antara kursi siswa dalam satu baris",
+          "Antara baris depan dan area berdirimu",
+          "Antara baris belakang dan dinding ruangan",
+          "Antara papan tulis dan kamera perekam"
+        ],
+        "answer_index": 1,
+        "explanation": "Jarak dari barisan depan ke area berdiri guru menjaga mobilitas. Tanpa ruang itu, gerakmu saat mengajar menjadi terbatas.",
+        "evidence_quote": "pastikan ada jarak yang cukup antara barisan depan dan area berdiri guru",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu memilih ruang untuk simulasi yang juga akan direkam. Ruang mana yang paling mendukung?",
+        "options": [
+          "Ruang tanpa gema dengan cahaya dari arah depanmu",
+          "Ruang di tepi jalan ramai dengan cahaya dari arah belakangmu",
+          "Ruang tanpa gema dengan cahaya dari arah belakangmu",
+          "Ruang bergema dengan cahaya dari arah depanmu"
+        ],
+        "answer_index": 0,
+        "explanation": "Ruang yang minim gema dan bising membuat suaramu jernih tanpa perlu berteriak. Cahaya dari belakang (backlight) membuat ekspresi wajahmu sulit terlihat oleh siswa dan kamera, jadi ruang yang tenang saja belum cukup.",
+        "evidence_quote": "Pilih ruangan yang minim gema dan kebisingan luar agar suara kamu terdengar jernih tanpa harus berteriak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di ruang simulasi, suara guru terdengar jernih dan wajahnya terlihat jelas. Kabel proyektor melintang di lantai antara papan tulis dan kursi siswa. Aspek apa yang masih bermasalah?",
+        "options": [
+          "Keterbacaan",
+          "Akustik",
+          "Aksesibilitas",
+          "Pencahayaan"
+        ],
+        "answer_index": 2,
+        "explanation": "Aksesibilitas berarti kamu bisa berpindah dari papan tulis ke area siswa dalam 2-3 langkah tanpa tersandung kabel atau kaki meja. Kabel yang melintang menghalangi jalur itu.",
+        "evidence_quote": "2-3 langkah tanpa tersandung kabel atau kaki meja",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu akan mengajar jenis batuan selama 12 menit. Pilihan media mana yang memenuhi kriteria media untuk sesi mikro?",
+        "options": [
+          "Poster batuan yang tulisannya terbaca dari baris depan",
+          "Dua belas slide foto batuan yang sudah terbuka di layar",
+          "Video batuan yang akan dicari begitu sesi dimulai",
+          "Tiga sampel batuan yang sudah tertata di meja guru"
+        ],
+        "answer_index": 3,
+        "explanation": "Media mikro harus siap dalam hitungan detik, terbaca dari sudut paling belakang, dan hemat waktu. Dua belas slide memang sudah siap, tetapi jumlahnya melewati batas 3-5 slide untuk satu sesi mikro.",
+        "evidence_quote": "*slide* sudah di-load dan alat peraga sudah di meja",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang calon guru memeriksa slide-nya di laptop dan merasa tulisannya cukup besar. Pemeriksaan apa yang masih ia perlukan?",
+        "options": [
+          "Mencetak slide itu untuk dibagikan ke siswa",
+          "Melihat slide itu dari tempat guru berdiri",
+          "Membandingkan isi slide itu dengan buku teks",
+          "Melihat slide itu dari kursi paling belakang"
+        ],
+        "answer_index": 3,
+        "explanation": "Ukuran keterbacaan media visual adalah sudut paling belakang ruangan. Teks yang nyaman di layar laptop atau dari depan kelas belum menjawab apa yang dilihat siswa terjauh.",
+        "evidence_quote": "pastikan teks dapat dibaca dari sudut paling belakang ruangan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam simulasi kelas 4 SD, seorang rekan menjawab, 'Itu akibat evapotranspirasi, Bu.' Pengondisian apa yang tampaknya terlewat sebelum simulasi?",
+        "options": [
+          "Mengatur agar pertanyaan diberikan ke rekan yang berbeda",
+          "Mengingatkan rekan untuk menjawab sesuai usia perannya",
+          "Mengingatkan rekan agar tidak menghabiskan waktu simulasi",
+          "Mengingatkan rekan untuk aktif bertanya selama simulasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Siswa model perlu menjawab sesuai tingkat usia yang disimulasikan. Rekan ini aktif dan jawabannya singkat, jadi yang meleset adalah level kognitif perannya.",
+        "evidence_quote": "Ingatkan mereka untuk menjawab sesuai dengan tingkat usia yang disimulasikan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu akan menyimulasikan pelajaran aljabar pertama untuk kelas 7. Instruksi mana yang paling baik untuk siswa modelmu?",
+        "options": [
+          "'Kalian siswa kelas 7 yang baru kenal aljabar. Bertanyalah, tetapi jaga waktunya.'",
+          "'Kalian calon guru aljabar kelas 7. Catat kesalahan saya selama sesi berlangsung.'",
+          "'Kalian siswa kelas 7 yang baru kenal aljabar. Dengarkan saja supaya waktunya cukup.'",
+          "'Kalian siswa kelas 7 yang sudah mahir aljabar. Jawab cepat untuk menghemat waktu.'"
+        ],
+        "answer_index": 0,
+        "explanation": "Briefing peran memuat tingkat kelas, apa yang belum diketahui siswa, dan ajakan aktif yang tetap menjaga waktu. Meminta mereka mendengarkan saja memang hemat waktu, tetapi simulasi kehilangan tanya jawab.",
+        "evidence_quote": "Tolong aktif bertanya tapi jangan terlalu 'nakal' agar waktu tidak habis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Koki profesional mengenal mise en place. Tindakan guru mana yang paling sepadan dengannya?",
+        "options": [
+          "Mencari spidol cadangan ketika tinta menipis",
+          "Mengganti contoh ketika siswa terlihat bosan",
+          "Mengetes sambungan HDMI sebelum timer berjalan",
+          "Meninjau rekaman setelah simulasi berakhir"
+        ],
+        "answer_index": 2,
+        "explanation": "Mise en place adalah pekerjaan yang beres sebelum kompor menyala, seperti memotong bawang dan menajamkan pisau. Mencari spidol di tengah simulasi ibarat baru memotong bawang saat api sudah panas.",
+        "evidence_quote": "Sebelum kompor dinyalakan, koki sudah memotong bawang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang calon guru sibuk menangani proyektor selama empat menit. Di lembar penilaian, pengamat menulis, 'Belum cakap mengajar.' Apa yang keliru dari kesimpulan itu?",
+        "options": [
+          "Masalah logistik dibaca sebagai kemampuan mengajar yang lemah",
+          "Waktu simulasi dihitung sejak alat masih dalam persiapan",
+          "Kemampuan mengajar yang lemah dimaklumi sebagai gangguan alat",
+          "Persiapan teknis dianggap berpengaruh pada penampilan guru"
+        ],
+        "answer_index": 0,
+        "explanation": "Kegagalan persiapan teknis sering dianggap pengamat sebagai kegagalan kompetensi mengajar, padahal itu masalah manajemen logistik. Persiapan teknis memang berpengaruh pada penampilan, maka lingkungan perlu disiapkan lebih dulu.",
+        "evidence_quote": "padahal itu hanyalah masalah manajemen logistik",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_pelaksanaan-simulasi-mengajar.html": [
+      {
+        "question": "Kamu sudah mengeraskan suara sampai hampir berteriak, tetapi teman di baris belakang tetap tidak menangkap kata-katamu. Apa yang paling perlu kamu latih?",
+        "options": [
+          "Volume, agar suara lebih kuat daripada bising ruangan",
+          "Proyeksi, agar kata tetap jelas saat sampai di belakang",
+          "Intonasi, agar nada bicara lebih naik turun",
+          "Tempo, agar kalimat selesai sebelum suara melemah"
+        ],
+        "answer_index": 1,
+        "explanation": "Proyeksi mengirim suara ke bagian paling belakang tanpa kehilangan kejelasan, dan tidak menuntut teriakan. Suaramu sudah keras, jadi menambah volume belum menjawab soal kejelasan.",
+        "evidence_quote": "mengirimkan suara ke bagian paling belakang ruangan tanpa kehilangan kejelasan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rekaman menunjukkan materi 10 menit habis dalam 6 menit, dan beberapa suku kata tertelan. Kombinasi perbaikan mana yang paling tepat?",
+        "options": [
+          "Mempertahankan tempo, memperjelas suku kata, dan menambah materi",
+          "Memperlambat tempo, memperjelas suku kata, dan memberi jeda",
+          "Mempertahankan tempo, menambah volume, dan memperbanyak contoh",
+          "Memperlambat tempo, merendahkan nada, dan mengisi setiap keheningan"
+        ],
+        "answer_index": 1,
+        "explanation": "Bicara terlalu cepat terjadi pada banyak calon guru yang gugup. Tempo, artikulasi, dan jeda bekerja bersama supaya kata terdengar jelas dan siswa sempat mencerna. Keheningan sejenak tidak perlu ditakuti.",
+        "evidence_quote": "Pastikan setiap suku kata terdengar jelas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengamat mencatat bahwa pandanganmu hanya berpindah antara papan tulis dan dua teman yang rajin mengangguk. Teknik mana yang menjawab catatan itu?",
+        "options": [
+          "Menyapu pandangan ke seluruh kelas dengan pola W",
+          "Menatap lebih lama setiap siswa yang mengangkat tangan",
+          "Mengarahkan pandangan ke titik di atas kepala siswa",
+          "Memindahkan pandangan ke tengah kelas di tiap topik baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Teknik pemindaian memakai pola huruf W atau M supaya setiap siswa merasa dilihat. Menatap siswa yang mengangkat tangan saja membuat siswa lain tetap terlewat.",
+        "evidence_quote": "Gunakan pola huruf \"W\" atau \"M\" saat menyapu pandangan ke seluruh audiens.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pengamat mencatat empat perilaku calon guru. Perilaku mana yang sebaiknya diperbaiki?",
+        "options": [
+          "Bergeser ke sisi kanan kelas di tengah penjelasan",
+          "Memperagakan gerakan mendorong dengan kedua tangan",
+          "Bersandar di meja guru supaya suasana kelas terasa santai",
+          "Berhenti bicara sejenak setelah konsep yang berat"
+        ],
+        "answer_index": 2,
+        "explanation": "Berdiri tegak menunjukkan kepercayaan diri, sedangkan bersandar pada meja atau papan tulis sebaiknya dihindari. Gerakan tangan yang membantu penjelasan, perpindahan posisi, dan jeda setelah konsep berat justru dianjurkan.",
+        "evidence_quote": "Hindari bersandar pada meja guru atau papan tulis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam latihan 15 menit, kamu memakai 5 menit untuk pendahuluan, 7 menit untuk inti, dan 3 menit untuk penutup. Perubahan mana yang paling mendekatkanmu ke pembagian ideal?",
+        "options": [
+          "Memotong pendahuluan 3 menit dan menambahkannya ke inti",
+          "Memotong penutup 2 menit dan menambahkannya ke inti",
+          "Memotong pendahuluan 3 menit dan menambahkannya ke penutup",
+          "Memotong inti 1 menit dan menambahkannya ke penutup"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada sesi 15 menit, pendahuluan idealnya 2-3 menit, inti 10 menit, dan penutup 2-3 menit. Penutupmu sudah pas, jadi kelebihan pada pendahuluan dikembalikan ke inti.",
+        "evidence_quote": "**Kegiatan Inti (10 Menit):** Penyampaian materi utama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Waktu tersisa 2 menit dan masih ada tiga slide materi inti. Keputusan mana yang paling tepat?",
+        "options": [
+          "Membahas satu slide terpenting, lalu mengakhiri sesi",
+          "Mempercepat tiga slide, lalu mengakhiri dengan salam",
+          "Meringkas materi inti, lalu masuk ke penutup",
+          "Menjelaskan ketiga slide, lalu mengirim rangkuman tertulis"
+        ],
+        "answer_index": 2,
+        "explanation": "Penutup perlu diselamatkan, karena tanpa itu siswa berisiko mengakhiri sesi tanpa memahami rangkuman inti materi. Memaksakan slide selesai memang terasa tuntas, tetapi mengorbankan bagian yang penting.",
+        "evidence_quote": "segera lakukan ringkasan dan lompat ke penutup",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin memantau waktu selama simulasi tanpa menarik perhatian siswa. Cara mana yang paling cocok?",
+        "options": [
+          "Memakai jam tangan dan mengangkat lengan secara berkala",
+          "Memakai jam dinding di belakangmu dan menoleh ke sana sesekali",
+          "Menyimpan ponsel di saku dan mengeluarkannya tiap pergantian tahap",
+          "Menaruh stopwatch di meja, dalam jangkauan pandanganmu"
+        ],
+        "answer_index": 3,
+        "explanation": "Jam yang mudah terlihat di meja memungkinkan kamu memantau waktu tanpa mengangkat tangan secara mencolok. Memakai jam tangan sendiri tidak keliru, yang mengganggu adalah gerakan mengangkat lengannya.",
+        "evidence_quote": "mudah terlihat tanpa kamu harus mengangkat tangan secara mencolok",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Selama simulasi, pikiranmu tersita oleh dosen yang duduk sambil menulis. Cara pandang mana yang disarankan untuk mengelola kegugupan ini?",
+        "options": [
+          "Catatan dosen itu tidak akan memengaruhi hasilku",
+          "Rekan di depanku adalah siswa yang membutuhkan ilmu",
+          "Rasa gugupku menandakan persiapanku masih kurang",
+          "Rekan di depanku adalah pengamat yang akan memaklumi"
+        ],
+        "answer_index": 1,
+        "explanation": "Mindset yang disarankan adalah memperlakukan rekan sejawat sebagai siswa sungguhan dan melepaskan bayangan tentang pengamat. Rekan yang memaklumi tetap menempatkan mereka sebagai pengamat. Rasa gugup sendiri wajar.",
+        "evidence_quote": "Anggap rekan sejawat kamu benar-benar sebagai siswa yang butuh ilmu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Semalam sebelum simulasi kamu gugup, dan tidak ada teman untuk berlatih. Kegiatan mana yang termasuk teknik simulasi mental?",
+        "options": [
+          "Membayangkan kalimat pada slide sampai hafal urutannya",
+          "Mengatur napas dengan hitungan empat sampai tenang",
+          "Membayangkan sesi mengajar dari pembukaan sampai penutup",
+          "Membayangkan kesalahan yang mungkin dicatat pengamat"
+        ],
+        "answer_index": 2,
+        "explanation": "Simulasi mental berarti membayangkan skenario mengajar dari awal sampai akhir sebelum melakukannya. Mengatur napas juga membantu mengelola kegugupan, tetapi termasuk teknik pernapasan.",
+        "evidence_quote": "Bayangkan skenario mengajar kamu dari awal sampai akhir di dalam pikiran",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua peserta selesai tepat waktu. Peserta pertama mengajarkan satu konsep dengan banyak tanya jawab, peserta kedua menuntaskan enam konsep dengan cepat. Penilaian mana yang paling sesuai?",
+        "options": [
+          "Keduanya setara, karena sama-sama selesai tepat waktu",
+          "Peserta pertama unggul, karena materinya lebih mudah disiapkan",
+          "Peserta kedua unggul, karena waktunya terpakai lebih efisien",
+          "Peserta pertama unggul, karena interaksinya lebih berkualitas"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam simulasi mengajar, kualitas interaksi jauh lebih penting daripada kuantitas materi. Selesai tepat waktu memang dicek, tetapi itu belum menunjukkan apakah satu konsep sampai dengan jelas kepada siswa.",
+        "evidence_quote": "kualitas interaksi jauh lebih penting daripada kuantitas materi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_pemanfaatan-teknologi-rekaman-video.html": [
+      {
+        "question": "Seusai latihan, kamu merasa sudah berbicara dengan pelan dan jelas, dan temanmu punya kesan yang sama. Rekamannya sekarang ada di tanganmu. Bagaimana sebaiknya perasaan itu diperlakukan?",
+        "options": [
+          "Sebagai persepsi yang perlu dicocokkan dengan isi rekaman",
+          "Sebagai fakta yang setara, karena temanmu juga berkesan sama",
+          "Sebagai penilaian akhir, dengan rekaman untuk bukti pendukungnya",
+          "Sebagai pegangan utama, dengan rekaman untuk bagian yang terlupa"
+        ],
+        "answer_index": 0,
+        "explanation": "Apa yang kamu rasa kamu lakukan dan apa yang terjadi bisa berbeda, dan video menghubungkan keduanya. Kalau rekaman hanya dipakai untuk menambal bagian yang terlupa, perasaan yang keliru tetap lolos tanpa diperiksa.",
+        "evidence_quote": "Video berfungsi sebagai jembatan antara **persepsi** (apa yang kita rasa kita lakukan) dan **realitas** (apa yang sebenarnya terjadi).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat calon guru memanfaatkan rekaman latihannya. Siapa yang memakainya sebagai portofolio?",
+        "options": [
+          "Yang memutar lagi momen pemberian pujian untuk mengamati wajah siswanya",
+          "Yang mendengarkan beberapa bagian rekaman sebelum meninggalkan ruang latihan",
+          "Yang menyandingkan rekaman bulan Maret dan Juni untuk ditunjukkan ke dosen",
+          "Yang memeriksa apakah ia memang sering membelakangi kelas seperti kata temannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Sebagai portofolio, rekaman membuktikan kemajuan keterampilan dari waktu ke waktu, jadi dua masa latihan perlu terlihat. Memutar lagi satu momen adalah analisis berulang, sedangkan memeriksa ucapan teman memanfaatkan objektivitas video.",
+        "evidence_quote": "Rekaman menjadi aset digital yang membuktikan progres keterampilan mengajar kamu dari waktu ke waktu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu merekam dari dekat sehingga wajah dan gerak tubuhmu memenuhi layar. Suara dan cahayanya bagus. Pertanyaan mana yang sulit dijawab dari rekaman ini?",
+        "options": [
+          "Apakah raut wajahmu berubah saat kamu menerima pertanyaan",
+          "Apakah kata pengisi seperti \"oke\" terlalu sering kamu ucapkan",
+          "Apakah siswa mengangguk atau bingung saat kamu menjelaskan",
+          "Apakah gerak tanganmu mendukung isi yang kamu jelaskan"
+        ],
+        "answer_index": 2,
+        "explanation": "Bingkai rekaman perlu cukup luas untuk memuat guru, media pembelajaran, dan setidaknya beberapa siswa. Bidikan dekat menangkap wajah, gerak, dan ucapanmu, tetapi respons siswa berada di luar layar.",
+        "evidence_quote": "Setidaknya beberapa siswa model harus masuk dalam frame untuk melihat respons mereka.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Ruang latihanmu punya jendela besar dan terasa terang. Namun di rekaman, wajahmu gelap sampai ekspresinya tidak terbaca. Perubahan mana yang mengatasi penyebabnya?",
+        "options": [
+          "Membuka tirai supaya cahaya jendela makin banyak",
+          "Bergeser supaya jendela itu berada di sampingmu",
+          "Menaikkan resolusi supaya wajahmu tampak lebih tajam",
+          "Memajukan kamera supaya wajahmu tampak lebih besar"
+        ],
+        "answer_index": 1,
+        "explanation": "Wajah menjadi siluet ketika cahaya utama datang dari belakang guru. Cahaya dari depan atau samping mengatasinya. Menambah cahaya jendela terdengar masuk akal, tetapi arah datangnya tetap dari belakang.",
+        "evidence_quote": "Pastikan sumber cahaya utama berada di **depan** atau **samping** guru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari satu sesi latihan ada dua rekaman. Yang pertama gambarnya buram dengan suara guru yang jelas. Yang kedua gambarnya tajam, tetapi suara guru tidak terdengar. Mana yang lebih layak dianalisis?",
+        "options": [
+          "Yang tajam, karena ucapan guru bisa dilengkapi dengan membaca RPP",
+          "Yang tajam, karena gerak tubuh guru lebih penting daripada ucapannya",
+          "Yang buram, karena analisis mengajar tidak membutuhkan gambar",
+          "Yang buram, karena penjelasan guru masih bisa dipelajari"
+        ],
+        "answer_index": 3,
+        "explanation": "Dari gambar yang buruk kita masih bisa belajar lewat suaranya, sedangkan video tanpa suara yang terdengar hampir tidak berguna. RPP memuat rencana, jadi ucapan yang terjadi di kelas tidak bisa diambil dari sana.",
+        "evidence_quote": "Jika kualitas gambar buruk, kita masih bisa belajar dari suara.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin merekam caramu membimbing siswa satu per satu di meja mereka. Pengaturan kamera mana yang paling cocok, beserta risikonya?",
+        "options": [
+          "Di tripod belakang kelas, dengan risiko fokus siswa terganggu",
+          "Di tripod belakang kelas, dengan risiko ekspresi kecil tidak tertangkap",
+          "Dipegang rekan yang mengikutimu, dengan risiko momen sulit diperbesar",
+          "Dipegang rekan yang mengikutimu, dengan risiko gambar goyang"
+        ],
+        "answer_index": 3,
+        "explanation": "Kamera yang bergerak bisa mendekat ke momen seperti bimbingan individu, tetapi gambarnya berisiko goyang tanpa gimbal. Tripod di belakang memang berisiko kehilangan ekspresi kecil, dan karena itulah ia kurang cocok untuk tujuan ini.",
+        "evidence_quote": "Bisa melakukan *zoom-in* pada momen penting seperti saat guru membimbing siswa secara individu.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu menamai rekaman latihanmu \"20250310_NamaKamu_KeterampilanBertanya.mp4\". Keterampilan yang sama akan direkam lagi. Keterangan apa yang perlu ditambahkan supaya polanya lengkap?",
+        "options": [
+          "Sesi atau siklus latihannya",
+          "Resolusi gambar rekamannya",
+          "Nama rekan yang mengamati",
+          "Lama rekaman dalam menit"
+        ],
+        "answer_index": 0,
+        "explanation": "Pola namanya memuat tanggal, nama, keterampilan yang dilatih, dan sesi. Tiga yang pertama sudah ada. Resolusi dan lama rekaman tidak termasuk dalam pola yang membuat berkas mudah dicari ini.",
+        "evidence_quote": "Gunakan format nama yang konsisten seperti `TANGGAL_NAMA_KDM_SESI.mp4` agar file mudah dicari di masa depan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Tes suara sebelum latihan berjalan baik. Di rumah, kamu baru tahu bahwa suaramu hilang sejak menit ke-6. Kebiasaan mana yang akan menangkap masalah ini selagi kamu masih di ruangan?",
+        "options": [
+          "Memutar potongan awal, tengah, dan akhir begitu rekaman selesai",
+          "Menekan tombol rekam 5 detik sebelum guru mulai berbicara",
+          "Mendengarkan 30 detik pertama rekaman sesudah latihan usai",
+          "Menguji suara dari jarak 3 meter sebelum rekaman dimulai"
+        ],
+        "answer_index": 0,
+        "explanation": "Pengecekan di beberapa titik memastikan suara terekam jelas sampai akhir sebelum kamu meninggalkan ruangan. Mendengarkan 30 detik pertama saja akan memberi kesan aman, padahal gangguannya baru muncul sesudahnya.",
+        "evidence_quote": "(mengecek audio di detik ke-30, menit ke-5, dan akhir) untuk memastikan suara terekam jelas sebelum meninggalkan ruangan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa model mengizinkan rekaman latihanmu dipakai untuk kepentingan akademik. Sebulan kemudian kamu ingin memasangnya sebagai iklan les privat. Bagaimana kedudukan izin tadi?",
+        "options": [
+          "Belum mencakup iklan, karena rekamannya sudah lewat satu bulan",
+          "Belum mencakup iklan, karena tujuan pemakaiannya sudah berbeda",
+          "Sudah mencakup iklan, karena les privat juga kegiatan belajar mengajar",
+          "Sudah mencakup iklan, karena orang yang terekam sudah pernah setuju"
+        ],
+        "answer_index": 1,
+        "explanation": "Rekaman menyangkut privasi orang lain, dan izin yang diberikan hanya untuk kepentingan akademik. Persetujuan yang pernah diberikan tidak otomatis berlaku untuk iklan. Lewatnya waktu sebulan tidak mengubah batas izin itu.",
+        "evidence_quote": "Pastikan semua orang yang terekam memberikan izin bahwa video ini hanya untuk kepentingan akademik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu akan merekam latihan 15 menit dengan HP. Baterainya penuh, ruang kosongnya 10 GB, tripodnya setinggi mata, dan tes suaranya jernih. Persiapan mana yang masih kurang?",
+        "options": [
+          "Memutar HP ke posisi tegak (portrait)",
+          "Menurunkan resolusi ke bawah 720p",
+          "Mengosongkan memori HP sampai 20 GB",
+          "Mengaktifkan mode pesawat di HP"
+        ],
+        "answer_index": 3,
+        "explanation": "Panggilan masuk bisa menghentikan rekaman di HP, dan mode pesawat mencegahnya. Memori 10 GB sudah melewati kebutuhan minimal 2 sampai 4 GB untuk 15 menit rekaman HD, sedangkan 720p adalah batas bawah resolusi yang disarankan.",
+        "evidence_quote": "Jika menggunakan smartphone, aktifkan *Airplane Mode* agar rekaman tidak terhenti oleh panggilan masuk.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_instrumen-observasi-dan-penilaian-sejawat.html": [
+      {
+        "question": "Seorang pengamat menyukai guru yang bicaranya cepat, sehingga ia cenderung memberi nilai tinggi untuk gaya itu. Indikator mana yang paling bisa menahan bias tersebut?",
+        "options": [
+          "Kecepatan bicara guru terasa nyaman bagi pengamat",
+          "Gaya bicara guru menarik dan penuh semangat",
+          "Guru berbicara lancar tanpa banyak jeda panjang",
+          "Siswa tampak mampu mengikuti kecepatan bicara guru"
+        ],
+        "answer_index": 3,
+        "explanation": "Indikator ini memaksa pengamat melihat reaksi siswa, misalnya apakah mereka kesulitan mengikuti ritme guru. Indikator tentang gaya yang menarik atau bicara yang lancar masih memberi tempat bagi selera pengamat.",
+        "evidence_quote": "ia terpaksa mencatat bahwa siswa model terlihat kesulitan mengikuti ritme kamu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seusai latihan, seorang calon guru hanya menerima kertas bertuliskan \"Nilai akhir: 75\". Juri memasak menilai per unsur, misalnya kematangan dan keseimbangan rasa. Keunggulan apa dari cara juri itu yang tidak ia dapatkan?",
+        "options": [
+          "Kemudahan membandingkan hasil dengan rekannya",
+          "Petunjuk tentang bagian yang perlu ia perbaiki",
+          "Penghargaan atas usaha yang sudah ia curahkan",
+          "Kepastian bahwa hasilnya cukup untuk lulus"
+        ],
+        "answer_index": 1,
+        "explanation": "Penilaian per unsur membuat peserta tahu persis di bagian mana ia harus memperbaiki diri. Angka 75 sudah bisa dibandingkan dengan nilai rekan, tetapi perbandingan itu tidak menunjukkan keterampilan mana yang lemah.",
+        "evidence_quote": "Jika salah satu kurang, mereka tahu persis di bagian mana kontestan harus memperbaiki diri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada daftar cek, dua guru sama-sama mendapat \"Ya\" untuk butir \"menggunakan media\". Guru pertama memakainya dengan efektif, guru kedua sekadar menampilkannya. Apa yang perlu disiapkan supaya perbedaan itu tercatat?",
+        "options": [
+          "Skala angka untuk mutu penggunaan medianya",
+          "Pengamat kedua dengan daftar cek yang sama",
+          "Butir Ya dan Tidak untuk setiap jenis media",
+          "Kolom identitas yang memuat nama medianya"
+        ],
+        "answer_index": 0,
+        "explanation": "Daftar cek menilai apakah suatu komponen hadir, sedangkan skala penilaian menunjukkan kualitas atau frekuensinya. Menambah butir Ya dan Tidak membuat daftar lebih rinci, tetapi tetap hanya mencatat ada atau tidaknya sesuatu.",
+        "evidence_quote": "Menggunakan angka (misalnya 1-5) untuk menunjukkan kualitas atau frekuensi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengamat ingin menyimpan urutan kejadian ini: di menit ke-9 dua siswa berebut alat peraga, guru melerai, lalu kegiatan berhenti selama 3 menit. Format mana yang paling pas?",
+        "options": [
+          "Daftar cek perilaku",
+          "Skala penilaian",
+          "Rubrik empat tingkat",
+          "Catatan anekdot"
+        ],
+        "answer_index": 3,
+        "explanation": "Catatan anekdot berupa uraian kualitatif tentang peristiwa tertentu selama mengajar, jadi urutan dan akibatnya bisa ditulis. Skala dan rubrik meringkas kejadian menjadi angka atau tingkat, sedangkan daftar cek hanya mencatat muncul atau tidaknya perilaku.",
+        "evidence_quote": "Berupa deskripsi kualitatif tentang peristiwa spesifik yang terjadi selama mengajar.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua pengamat sama-sama memberi angka 3 untuk kemampuan bertanya. Pengamat pertama bermaksud memuji, pengamat kedua bermaksud menegur. Apa yang paling langsung mengatasi masalah ini?",
+        "options": [
+          "Indikator tambahan supaya jumlah skornya lebih banyak",
+          "Uraian perilaku yang diharapkan pada tiap tingkat skor",
+          "Rentang skor yang lebih lebar, misalnya dari 1 sampai 10",
+          "Rata-rata skor dari pengamat yang jumlahnya diperbanyak"
+        ],
+        "answer_index": 1,
+        "explanation": "Rubrik menjabarkan ekspektasi untuk setiap level, sehingga angka yang sama punya arti yang sama bagi semua pengamat. Rata-rata tetap mencampur angka yang maknanya berlainan, dan rentang yang lebar belum menjelaskan arti tiap angka.",
+        "evidence_quote": "Tanpa rubrik, angka \"3\" bagi Pengamat A bisa berarti berbeda dengan angka \"3\" bagi Pengamat B.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru melempar pertanyaan ke sisi kiri, kanan, depan, dan belakang kelas. Setiap kali, ia memilih siswa yang mengangkat tangan. Apa yang menahannya dari skor tertinggi pada indikator penyebaran pertanyaan?",
+        "options": [
+          "Pertanyaannya belum langsung ke inti masalah",
+          "Barisan yang ditanya masih terlalu sedikit",
+          "Siswa yang diam belum ikut dilibatkan",
+          "Pertanyaannya belum memicu pemikiran kritis"
+        ],
+        "answer_index": 2,
+        "explanation": "Menyebarkan pertanyaan ke berbagai sisi kelas sudah tergolong baik, dan tingkat tertinggi menuntut siswa yang pasif ikut terlibat. Memicu pemikiran kritis juga syarat skor tertinggi, tetapi untuk indikator kejelasan pertanyaan.",
+        "evidence_quote": "Pertanyaan tersebar merata dan melibatkan siswa yang pasif.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah instrumen punya 10 indikator dengan skor maksimal 4 untuk tiap indikator. Seorang calon guru mengumpulkan total skor 28. Berapa nilai akhirnya dalam skala 100?",
+        "options": [
+          "56",
+          "70",
+          "28",
+          "93"
+        ],
+        "answer_index": 1,
+        "explanation": "Skor maksimalnya 10 × 4 = 40, lalu 28 dibagi 40 dan dikali 100 menghasilkan 70. Angka 56 muncul kalau skor maksimal tiap indikator dikira 5, dan 93 muncul kalau dikira 3.",
+        "evidence_quote": "Jika seorang calon guru mendapatkan total skor 15 dari maksimal 20, hitungannya menjadi $\\text{Nilai} = \\frac{15}{20} \\times 100 = 75$",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu merasa sering memotong jawaban siswa saat mengajar dan ingin memastikannya lewat rekan yang akan mengamati. Apa yang tepat dilakukan pada tahap pra-observasi?",
+        "options": [
+          "Memintanya memberi perhatian khusus pada caramu menanggapi jawaban",
+          "Menunggu instrumennya terisi, lalu bertanya soal caramu menanggapi",
+          "Memintanya menilai kesan umum supaya semua aspek tercakup",
+          "Merahasiakan dugaanmu supaya penilaiannya tidak terpengaruh"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada tahap ini praktikan memberi tahu pengamat apa yang perlu difokuskan beserta alasannya. Merahasiakan dugaan terdengar lebih adil, tetapi penilaiannya tetap objektif selama bertumpu pada data yang dicatat.",
+        "evidence_quote": "\"Tolong fokus pada gerakan tubuh dan kontak mata saya, karena saya merasa sering terpaku di depan papan tulis.\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mengamati rekan yang sedang berlatih. Catatan mana yang paling berguna untuk bahan refleksinya?",
+        "options": [
+          "Guru orangnya tertutup, jadi siswa segan menjawab selama materi inti",
+          "Guru sudah baik di pembukaan, tetapi materi intinya masih terasa pasif",
+          "Menit ke-3 sampai ke-8 guru berbicara tanpa mengajak siswa menjawab",
+          "Menit ke-3 sampai ke-8 guru terlihat kurang interaktif dengan siswanya"
+        ],
+        "answer_index": 2,
+        "explanation": "Catatan yang berguna menunjuk perilaku yang tampak dan menghubungkannya dengan waktu. \"Kurang interaktif\" masih berupa kesan walaupun menitnya disebut, sedangkan \"orangnya tertutup\" menilai kepribadian guru.",
+        "evidence_quote": "Menghubungkan kejadian dengan durasi (misalnya \"Guru berbicara sendiri selama 5 menit tanpa interaksi\") efektif untuk refleksi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru sangat menguasai sejarah. Pengamat memberi angka 5 untuk penguasaan materi, lalu angka 5 juga untuk manajemen kelas, padahal siswa keluar masuk tanpa izin. Apa yang terjadi pada penilaian ini?",
+        "options": [
+          "Skala yang dipakai terlalu sempit untuk membedakan dua aspek",
+          "Aspek yang kurang penting diberi bobot sebesar aspek utama",
+          "Kesan kuat dari satu aspek ikut mengangkat nilai aspek lain",
+          "Kedekatan dengan rekan membuat pengamat segan memberi kritik"
+        ],
+        "answer_index": 2,
+        "explanation": "Ini Halo Effect: penguasaan materi yang mengesankan membuat aspek lain ikut dinilai tinggi. Skala 1 sampai 5 sebenarnya cukup untuk memberi angka berbeda, asalkan manajemen kelas dinilai dari kejadiannya sendiri.",
+        "evidence_quote": "Jangan memberikan nilai tinggi pada semua aspek hanya karena guru tersebut sangat menguasai materi, padahal manajemen kelasnya buruk.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_analisis-refleksi-berbasis-video.html": [
+      {
+        "question": "Mana kejadian yang menunjukkan kesenjangan persepsi?",
+        "options": [
+          "Kamu merasa mengajar dengan kacau, padahal siswa merasa terbantu",
+          "Kamu merasa sudah siap mengajar, lalu proyektornya tiba-tiba mati",
+          "Kamu merasa sesinya lancar, lalu hasil ujian siswa ternyata bagus",
+          "Kamu merasa sangat gugup, dan siswa bisa melihat kegugupanmu itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Kesenjangan persepsi muncul ketika perasaanmu tentang sesi itu berbeda dari yang dialami siswa. Arahnya bisa terbalik juga: merasa lancar, padahal banyak siswa tidak paham. Proyektor yang mati adalah gangguan teknis.",
+        "evidence_quote": "kamu merasa gugup dan kacau, tetapi siswa justru merasa terbantu?",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang guru keluar kelas dengan ingatan yang masih segar. Mengapa catatan dari ingatannya tetap bisa kehilangan detail kecil?",
+        "options": [
+          "Detail kecil baru terlihat sesudah siswa diuji",
+          "Suasana hatinya baru terbentuk sesudah kelas selesai",
+          "Siswa menutupi kebingungannya selama pelajaran",
+          "Perhatiannya tadi terpakai untuk mengelola kelas"
+        ],
+        "answer_index": 3,
+        "explanation": "Selama mengajar, otak sibuk mengelola kelas sehingga detail kecil sering terlewat. Detail yang terlewat itu tidak bisa dipanggil lagi hanya karena ingatannya masih baru, sedangkan video bisa dihentikan dan diperiksa per bagian.",
+        "evidence_quote": "saat mengajar, otak kita terlalu sibuk mengelola kelas sehingga sering melewatkan detail-detail kecil.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mulai menonton rekaman mengajarmu dan risih mendengar suaramu sendiri. Sikap mana yang paling membantu analisismu?",
+        "options": [
+          "Menundanya sampai rasa risih itu hilang supaya penilaianmu adil",
+          "Menontonnya sambil mendaftar semua kesalahan supaya cepat membaik",
+          "Menontonnya tanpa suara supaya perhatianmu tertuju pada gerakan",
+          "Menontonnya seakan kamu mendampingi guru lain yang ingin maju"
+        ],
+        "answer_index": 3,
+        "explanation": "Rasa tidak nyaman itu wajar, dan mengambil peran pengamat profesional membantumu melihat dengan jernih. Mendaftar semua kesalahan terdengar rajin, tetapi sikap itu mendekati kritikus diri yang kejam.",
+        "evidence_quote": "Lihatlah sosok di video tersebut sebagai orang lain yang sedang kamu bantu untuk berkembang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang calon guru baru pertama kali membuka rekamannya. Sejak menit awal ia berhenti di setiap momen dan mencatat waktunya. Langkah apa yang seharusnya ia dahulukan?",
+        "options": [
+          "Menghitung selisih waktu untuk bagian pembukaan",
+          "Menulis rencana perbaikan untuk momen yang ditemukan",
+          "Menonton sampai habis untuk merasakan suasana kelasnya",
+          "Membuka RPP untuk membandingkan rencana tiap bagian"
+        ],
+        "answer_index": 2,
+        "explanation": "Putaran pertama dipakai untuk menangkap alur dan energi kelas, tanpa berhenti dan tanpa mencatat. Membandingkan dengan RPP dan menghitung selisih waktu memang bagian prosedurnya, tetapi dikerjakan pada putaran berikutnya.",
+        "evidence_quote": "Tonton video dari awal hingga akhir tanpa berhenti. Jangan mencatat dulu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "RPP mikromu membagi waktu: pembukaan 3 menit, inti 8 menit, penutup 4 menit. Di rekaman: pembukaan 6 menit, inti 8 menit, penutup 1 menit. Dengan rumus ΔT = T aktual − T rencana, bacaan mana yang tepat?",
+        "options": [
+          "Penutup bernilai +3, jadi waktunya mungkin habis untuk rangkuman",
+          "Pembukaan bernilai +3, jadi waktunya mungkin habis untuk basa-basi",
+          "Pembukaan bernilai −3, jadi waktunya mungkin terlalu singkat",
+          "Setiap bagian bernilai 0, karena jumlah waktunya tetap 15 menit"
+        ],
+        "answer_index": 1,
+        "explanation": "Untuk pembukaan, 6 − 3 = +3 menit, artinya lebih lama dari rencana. Penutup justru −3. Total yang tetap 15 menit menutupi pergeseran ini, jadi selisihnya perlu dihitung per bagian.",
+        "evidence_quote": "bernilai positif besar pada bagian pembukaan, kamu mungkin kehilangan waktu terlalu banyak untuk basa-basi.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di RPP tertulis jeda 5 detik setelah guru bertanya. Di rekaman, guru menjawab pertanyaannya sendiri setelah 1 detik. Analisis celah mana yang paling tepat?",
+        "options": [
+          "Pertanyaannya belum cukup mudah untuk dijawab secara cepat",
+          "Guru belum cukup sabar memberi siswa ruang untuk berpikir",
+          "Siswa belum cukup siap untuk menjawab pertanyaan gurunya",
+          "Rencana jedanya belum cukup realistis untuk kelas sependek itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Celahnya ada pada tindakan guru yang memotong waktu tunggu. Kesiapan siswa dan tingkat kesulitan soal belum bisa dinilai, karena dalam satu detik mereka belum sempat mencoba menjawab.",
+        "evidence_quote": "Kurang sabar dalam memberikan ruang berpikir bagi siswa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mengelompokkan temuan dari rekaman ke dalam analisis verbal, nonverbal, dan pedagogis. Temuan mana yang masuk ke kelompok pedagogis?",
+        "options": [
+          "Wajah guru tampak tegang ketika siswa mulai mengangkat tangan",
+          "Pandangan guru lebih banyak tertuju ke satu sisi kelas saja",
+          "Perpindahan dari topik pertama ke topik kedua terasa melompat",
+          "Nada suara tetap datar ketika poin terpenting disampaikan"
+        ],
+        "answer_index": 2,
+        "explanation": "Alur logika antarmateri dan cara menanggapi siswa termasuk analisis pedagogis. Nada suara masuk ke verbal dan auditori, sedangkan arah pandangan dan ekspresi wajah masuk ke nonverbal.",
+        "evidence_quote": "Apakah transisi dari materi A ke materi B terdengar halus?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Demonstrasi yang direncanakan 5 menit berlangsung 15 menit. Di rekaman, guru lama memasang alat sementara siswa menunggu. Diskusi kelompok pun tidak sempat berjalan. Perbaikan mana yang mengenai sumber masalahnya?",
+        "options": [
+          "Menambah waktu pemasangan alat menjadi 15 menit",
+          "Memasang alatnya sebelum pelajaran dimulai",
+          "Mempercepat kesimpulan di akhir pelajaran",
+          "Memindahkan diskusi ke awal pelajaran"
+        ],
+        "answer_index": 1,
+        "explanation": "Waktu habis karena persiapan teknis alatnya kurang, jadi alat perlu sudah terakit atau dicoba dulu dalam simulasi mandiri. Memberi jatah lebih panjang hanya menyesuaikan jadwal dengan masalahnya, dan diskusi tetap terdesak.",
+        "evidence_quote": "Pada sesi berikutnya, alat harus sudah terakit sebelum kelas dimulai, atau melakukan simulasi mandiri sebelum mengajar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memeriksa rekaman bagian penutup dengan pertanyaan \"apakah saya memberi penguatan?\". Ucapan guru yang mana yang membuat jawabannya \"ya\"?",
+        "options": [
+          "Kalian tadi sudah bisa membedakan gaya dan massa dengan tepat",
+          "Waktunya sudah habis, silakan bereskan meja dan keluar dengan tertib",
+          "Latihan di halaman dua belas dikumpulkan sebelum pelajaran besok",
+          "Bagian yang belum sempat dibahas akan kita lanjutkan pekan depan"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalimat ini mengakui hal yang sudah berhasil dicapai siswa, dan itulah penguatan. Memberi tugas dan mengumumkan pelajaran berikutnya lazim di akhir sesi, tetapi keduanya hanya mengatur kegiatan sebelum kelas bubar.",
+        "evidence_quote": "Apakah saya memberikan penguatan atau sekadar membubarkan kelas?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang calon guru menulis temuan dari videonya, lengkap dengan penanda waktu dan perbandingan dengan RPP. Catatan itu ia simpan rapi di laci. Apa yang belum ada supaya refleksinya tuntas?",
+        "options": [
+          "Tindakan yang akan ia ubah pada sesi mengajar berikutnya",
+          "Skor angka yang ia berikan untuk setiap temuan di videonya",
+          "Rekaman kedua yang memperlihatkan sesi itu dari sudut lain",
+          "Ringkasan perasaannya selama sesi itu dari awal sampai akhir"
+        ],
+        "answer_index": 0,
+        "explanation": "Analisis refleksi berujung pada rencana aksi perbaikan untuk siklus berikutnya. Skor angka bisa terlihat lebih resmi, tetapi angka saja belum menyebut apa yang akan dilakukan secara berbeda.",
+        "evidence_quote": "Analisis refleksi berujung pada sebuah **Rencana Aksi Perbaikan** untuk siklus mengajar berikutnya.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_pemberian-umpan-balik-konstruktif.html": [
+      {
+        "question": "Dalam latihan memanah, instruktur yang baik menyebut letak jatuhnya anak panah dan sebabnya. Umpan balik mengajar mana yang bekerja dengan cara serupa?",
+        "options": [
+          "Instruksimu berisi enam langkah, dan itu disampaikan di menit ke-3",
+          "Dua kelompok salah mengerjakan karena instruksimu tadi masih kurang oke",
+          "Instruksimu sudah lumayan, tinggal dibuat lebih jelas untuk semua kelompok",
+          "Dua kelompok salah mengerjakan karena kamu menyebut enam langkah sekaligus"
+        ],
+        "answer_index": 3,
+        "explanation": "Umpan balik yang menunjukkan arah menyebut hasil yang terlihat beserta sebabnya, sehingga jelas apa yang perlu digeser. Menyebut jumlah langkah dan menitnya sudah spesifik, tetapi akibatnya bagi kelas belum tampak. Kata \"kurang oke\" terlalu umum untuk menunjukkan apa yang perlu diubah.",
+        "evidence_quote": "\"Anak panahmu jatuh 5 cm di sebelah kanan sasaran karena posisi bahumu terlalu tegang.\"",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu ingin mengubah kalimat \"Tulisanmu di papan berantakan\" menjadi I-Message. Mana yang paling tepat?",
+        "options": [
+          "Saya kesulitan membaca langkah kedua karena hurufnya kecil",
+          "Kamu sebaiknya menulis dengan huruf yang lebih besar di papan",
+          "Menurut saya, kamu menulis terlalu terburu-buru di papan tadi",
+          "Saya merasa kamu memang kurang rapi kalau menulis di papan"
+        ],
+        "answer_index": 0,
+        "explanation": "I-Message menceritakan pengalaman pengamat, sehingga karakter pengajar tidak ikut dinilai. Kalimat yang dibuka dengan \"saya merasa kamu\" kelihatan mirip, tetapi isinya tetap menilai orangnya.",
+        "evidence_quote": "Kalimat kedua berbicara tentang **pengalaman pengamat**, sehingga **karakter pengajar** tidak ikut dinilai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengamat berkata, \"Contohmu tentang pasar menarik sekali. Lalu di menit ke-6, kamu membelakangi kelas selama hampir dua menit.\" Ia berhenti di situ. Bagian teknik sandwich mana yang belum ada?",
+        "options": [
+          "Pertanyaan tentang alasan pengajar",
+          "Pengakuan atas hal yang berjalan baik",
+          "Saran praktis untuk latihan selanjutnya",
+          "Kritik yang bertumpu pada data"
+        ],
+        "answer_index": 2,
+        "explanation": "Lapis atas berupa pujian dan isi berupa kritik berbasis data sudah ada. Lapis bawahnya, yaitu harapan atau saran praktis, belum disampaikan. Menanyakan alasan pengajar tidak termasuk tiga lapis itu.",
+        "evidence_quote": "Akhiri dengan saran praktis untuk sesi berikutnya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu punya empat catatan untuk seorang rekan. Catatan mana yang sebaiknya tidak kamu jadikan kritik?",
+        "options": [
+          "Pembukaannya dua kali lebih lama dari waktu di rencana",
+          "Nada suaranya datar dari awal sampai akhir penjelasan",
+          "Slide yang sama tampil terus selama enam menit penuh",
+          "Logat daerahnya terdengar kental saat ia menjelaskan"
+        ],
+        "answer_index": 3,
+        "explanation": "Aksen bicara alami termasuk hal yang permanen atau di luar kendali, jadi kritik tentangnya tidak memberi arah perbaikan. Intonasi sama-sama soal suara, tetapi variasinya bisa dilatih seperti penggunaan media dan ketepatan waktu.",
+        "evidence_quote": "Hal yang bersifat permanen atau di luar kendali, seperti aksen bicara alami, sebaiknya tidak dikritik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Saat kerja kelompok di menit ke-12, kamu berdiri di dekat papan dan tidak mendatangi kelompok mana pun.\" Lanjutan mana yang melengkapi umpan balik ini menurut model SBI?",
+        "options": [
+          "Pada latihan berikutnya, cobalah berkeliling ke setiap kelompok siswa",
+          "Dua kelompok di belakang akhirnya mengobrol dan tugasnya tidak selesai",
+          "Itu terjadi tepat setelah lembar kerja dibagikan kepada semua kelompok",
+          "Kelihatannya kamu belum merasa nyaman untuk mendekati kelompok siswa"
+        ],
+        "answer_index": 1,
+        "explanation": "Situasi dan perilakunya sudah disebut, jadi yang kurang adalah dampaknya terhadap kelas. Ajakan berkeliling adalah saran yang bisa menyusul, tetapi saran tidak termasuk tiga komponen SBI.",
+        "evidence_quote": "| **Impact** | Apa dampak perilaku tersebut terhadap kelas? |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang rekan menulis bagian Behavior dalam model SBI: \"Kamu kurang adil dalam membagi kesempatan menjawab.\" Kalimat pengganti mana yang memenuhi syarat bagian itu?",
+        "options": [
+          "Siswa yang pendiam mulai berhenti memperhatikan pelajaran",
+          "Kamu menunjuk tiga siswa yang sama untuk semua pertanyaan",
+          "Kamu belum menguasai teknik menyebarkan pertanyaan ke kelas",
+          "Kamu lebih menyukai siswa yang pintar daripada yang pendiam"
+        ],
+        "answer_index": 1,
+        "explanation": "Behavior berisi perilaku spesifik yang teramati, seperti siapa yang ditunjuk dan seberapa sering. Siswa yang berhenti memperhatikan termasuk dampak (Impact), sedangkan \"belum menguasai\" adalah kesimpulan pengamat.",
+        "evidence_quote": "| **Behavior** | Apa perilaku spesifik yang teramati? |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengamat bilang pembukaanmu membingungkan, dan kamu belum paham maksudnya. Tanggapan mana yang paling tepat?",
+        "options": [
+          "Bukankah siswa yang lain tadi terlihat baik-baik saja?",
+          "Baik, pembukaannya akan saya ganti seluruhnya nanti",
+          "Di kalimat yang mana tadi kamu mulai bingung?",
+          "Saya sengaja membuatnya begitu supaya siswa penasaran"
+        ],
+        "answer_index": 2,
+        "explanation": "Meminta contoh memperjelas masukan tanpa membela diri. Pertanyaan tentang siswa lain memang berbentuk tanya, tetapi isinya membantah. Langsung mengganti semuanya juga terlalu cepat karena letak kebingungannya belum diketahui.",
+        "evidence_quote": "\"Bisa berikan contoh di bagian mana saya melakukan hal tersebut?\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah dikritik karena waktunya sering molor, temanmu berkata, \"Aku memang tidak berbakat jadi guru.\" Apa yang keliru dari caranya menerima kritik itu?",
+        "options": [
+          "Ia menyimpulkan masukan itu sebelum mencocokkannya dengan rekaman sesinya",
+          "Ia menerima masukan itu begitu saja tanpa menjelaskan alasan waktunya sering molor",
+          "Ia mengubah masukan tentang satu keterampilan menjadi penilaian atas dirinya",
+          "Ia mengungkapkan perasaannya sebelum mengucapkan terima kasih kepada pengamat"
+        ],
+        "answer_index": 2,
+        "explanation": "Kritik atas cara mengajar hanya menunjukkan satu keterampilan yang perlu diasah, jadi identitas dan kinerja perlu dipisahkan. Menjelaskan alasan waktunya molor berarti membela diri, dan keinginan itu sebaiknya ditahan dulu.",
+        "evidence_quote": "Kritik atas cara mengajar kamu hanya menunjukkan satu *skill* yang perlu diasah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mencatat delapan masukan, dan sesi mengajar ulang berlangsung beberapa hari lagi. Langkah mana yang paling sesuai?",
+        "options": [
+          "Menggarap masukan yang disampaikan paling awal oleh pembimbing",
+          "Menggarap dua atau tiga masukan yang dampaknya paling besar",
+          "Menggarap semua masukan supaya setiap pengamat merasa didengar",
+          "Menggarap masukan yang termudah supaya daftarnya cepat berkurang"
+        ],
+        "answer_index": 1,
+        "explanation": "Setelah dicatat, masukan dipilah menurut dampaknya dan cukup 2 atau 3 yang diperbaiki segera. Memilih yang termudah memang cepat selesai, tetapi ukuran pemilihannya bergeser dari dampak ke kemudahan.",
+        "evidence_quote": "Pilih 2-3 hal yang paling berdampak untuk diperbaiki segera.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat calon guru menyelesaikan rangkaian microteaching. Siapa yang paling menunjukkan keberhasilan?",
+        "options": [
+          "Yang banyak dikritik di awal, lalu mengubah cara mengajarnya secara nyata",
+          "Yang sejak awal dipuji, lalu mengulang cara mengajar yang sama di setiap sesi",
+          "Yang bisa menjelaskan alasan yang masuk akal di balik setiap kesalahannya",
+          "Yang paling rajin meminta masukan, lalu menyimpannya sebagai catatan lengkap"
+        ],
+        "answer_index": 0,
+        "explanation": "Ukurannya adalah besarnya perubahan positif setelah menerima masukan. Rajin meminta dan mencatat masukan adalah awal yang baik, tetapi keberhasilannya baru terlihat ketika cara mengajarnya ikut berubah.",
+        "evidence_quote": "keberhasilan seorang pengajar diukur dari seberapa besar perubahan positif yang ia lakukan setelah menerima masukan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_siklus-re-teaching.html": [
+      {
+        "question": "Mana kegiatan yang memenuhi pengertian re-teaching?",
+        "options": [
+          "Mengajarkan topik lanjutan ke kelompok yang sama, dengan media yang lebih menarik",
+          "Mengajarkan topik yang sama ke kelompok lain, dengan cara bertanya yang direvisi",
+          "Mengajarkan topik yang sama ke kelompok yang sama, dengan RPP yang belum diubah",
+          "Mengajarkan topik lain ke kelompok lain, dengan memakai umpan balik sesi pertama"
+        ],
+        "answer_index": 1,
+        "explanation": "Re-teaching mengulang topik yang sama dengan revisi dari umpan balik dan refleksi. Kelompok siswanya boleh sama atau berbeda. Mengulang dengan RPP lama belum memenuhi syarat karena tidak ada perbaikan yang diterapkan.",
+        "evidence_quote": "mengajar kembali topik yang sama, kepada kelompok siswa yang sama atau berbeda, dengan menerapkan revisi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sesi umpan balikmu baru saja selesai. Kamu dijadwalkan mengajar ulang minggu depan. Kapan proses re-teaching dimulai dan dengan apa?",
+        "options": [
+          "Minggu depan, dengan membuka pelajaran di depan kelas",
+          "Hari ini, dengan menulis ulang RPP dari halaman pertama",
+          "Sehari sebelum tampil, dengan berlatih sendiri di rumah",
+          "Hari ini, dengan meninjau hasil observasi dan rekaman"
+        ],
+        "answer_index": 3,
+        "explanation": "Prosesnya berjalan segera setelah umpan balik berakhir, dan langkah pertamanya analisis celah. Menulis ulang RPP hari ini terasa sigap, tetapi data observasi dan rekaman perlu ditinjau dulu supaya jelas apa yang direvisi.",
+        "evidence_quote": "Sebelum menyentuh RPP kamu, tinjau kembali data dari instrumen observasi dan rekaman video.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari satu sesi latihan, pembukaan dan kegiatan inti berjalan baik. Hanya penutupnya yang terburu-buru karena waktunya habis. Revisi RPP mana yang paling sesuai?",
+        "options": [
+          "Memperpanjang sesinya supaya penutup mendapat waktu",
+          "Menyusun ulang semua bagian supaya pembagiannya merata",
+          "Memendekkan apersepsi supaya penutup mendapat waktu",
+          "Mengganti kegiatan inti supaya alurnya terasa lebih segar"
+        ],
+        "answer_index": 2,
+        "explanation": "Revisi cukup menyentuh bagian yang bermasalah, yaitu pembagian waktunya. Menyusun ulang semuanya ikut mengubah bagian yang sudah baik, sedangkan memperpanjang sesi berarti alokasi waktunya sendiri belum dibenahi.",
+        "evidence_quote": "Jika sebelumnya kamu kekurangan waktu di bagian penutup, kurangi durasi di bagian apersepsi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Umpan balik untukmu berbunyi \"pertanyaannya terlalu tertutup\". Apa yang paling tepat kamu tulis di RPP revisi?",
+        "options": [
+          "Pertanyaan \"Mengapa besi bisa berkarat?\" di kolom kegiatan",
+          "Pengingat \"perbanyak pertanyaan terbuka\" di awal RPP",
+          "Pertanyaan \"Apakah besi bisa berkarat?\" di kolom kegiatan",
+          "Tambahan waktu 3 menit untuk tanya jawab di kegiatan inti"
+        ],
+        "answer_index": 0,
+        "explanation": "Revisi yang berguna menuliskan pertanyaan terbukanya secara eksplisit di kolom kegiatan. Pengingat umum menunjukkan niat yang sama, tetapi pertanyaannya belum ada. Pertanyaan \"apakah\" cukup dijawab ya atau tidak, jadi masih tertutup.",
+        "evidence_quote": "tuliskan daftar pertanyaan terbuka secara eksplisit di kolom kegiatan RPP revisi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Besok kamu akan mengajar ulang. Malam ini kamu melakukan run-through sendirian. Apa yang paling perlu dicoba?",
+        "options": [
+          "Perpindahan antarlangkah yang baru diubah",
+          "Susunan materi lain sebagai rencana cadangan",
+          "Hafalan naskah penjelasan kata demi kata",
+          "Bagian yang sudah lancar sejak sesi pertama"
+        ],
+        "answer_index": 0,
+        "explanation": "Simulasi mandiri dipakai untuk mempraktikkan transisi antarlangkah hasil revisi dan merasakan apakah tekniknya sudah natural. Mengulang bagian yang sudah lancar memang nyaman, tetapi hal yang baru diubah jadi tidak teruji.",
+        "evidence_quote": "Praktikkan transisi antarlangkah pembelajaran yang telah direvisi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Target re-teaching-mu adalah kontak mata. Di tengah penjelasan, pandanganmu mulai menempel pada catatan. Apa yang sejalan dengan fokus mental pada tahap ini?",
+        "options": [
+          "Membagi perhatian secara merata ke semua aspek mengajar",
+          "Mengalihkan perhatian ke aspek lain yang lebih kamu kuasai",
+          "Menyadarinya saat itu juga, lalu kembali menatap siswa",
+          "Membiarkannya dulu, lalu memeriksanya lewat rekaman nanti"
+        ],
+        "answer_index": 2,
+        "explanation": "Selama re-teaching, fokusnya ada pada poin revisi, jadi kamu perlu sadar setiap kali kebiasaan lama muncul. Rekaman tetap berguna sesudahnya, tetapi kesempatan memperbaiki kontak mata ada saat kamu masih mengajar.",
+        "evidence_quote": "sadarilah setiap kali mata kamu mulai terpaku pada catatan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pada sesi kedua, temanmu memakai teknik bertanya baru sekaligus materi baru. Siswa menjadi lebih aktif. Kesulitan apa yang muncul saat ia menilai perbaikannya?",
+        "options": [
+          "Ia sulit mencatat keaktifan siswa karena belum hafal materinya",
+          "Ia sulit tahu apakah teknik barunya yang membuat siswa aktif",
+          "Ia sulit memakai teknik baru itu lagi pada materi yang pertama",
+          "Ia sulit membuktikan bahwa siswa menyukai materi yang pertama"
+        ],
+        "answer_index": 1,
+        "explanation": "Materi yang tetap berfungsi sebagai kontrol dalam percobaan perbaikan ini. Kalau materi dan teknik berubah bersamaan, keaktifan siswa bisa berasal dari salah satunya, sehingga pengaruh revisinya tidak jelas.",
+        "evidence_quote": "Mengganti materi akan menghilangkan fungsi kontrol dari eksperimen perbaikan ini.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang calon guru mendiktekan ciri-ciri daun selama 10 menit. Umpan baliknya: siswa kurang terlibat dan rangsangan visualnya minim. Revisi mana yang menjawab kedua hal itu?",
+        "options": [
+          "Siswa menyimak slide berisi teks ciri daun, lalu menyalinnya ke buku tulis",
+          "Siswa mengamati daun asli, lalu menjawab pertanyaan guru tentang cirinya",
+          "Guru menayangkan foto daun besar, lalu menerangkan ciri-cirinya satu per satu",
+          "Guru mendiktekan ciri daun, lalu mengajak siswa berdiskusi tentang isinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Benda yang bisa diamati mengisi sisi visual, dan pertanyaan melibatkan siswa. Foto dengan penjelasan guru baru memperbaiki sisi visualnya, sedangkan diskusi setelah mendikte baru memperbaiki keterlibatannya.",
+        "evidence_quote": "suasana kelas lebih hidup karena ada interaksi fisik dengan media dan pertanyaan pemantik",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kalau calon guru diibaratkan orang yang merawat sebilah pisau, tindakan mana yang setara dengan re-teaching?",
+        "options": [
+          "Menyadari dari hasil potongannya bahwa pisau itu sudah tumpul",
+          "Memeriksa mata pisaunya dan menemukan bagian yang berkarat",
+          "Menggesekkannya lagi ke batu asah dengan sudut yang sama",
+          "Menggesekkannya lagi ke batu asah dengan sudut yang dibetulkan"
+        ],
+        "answer_index": 3,
+        "explanation": "Re-teaching adalah tindakan mengulang dengan cara yang sudah diperbaiki. Menyadari pisau tumpul setara dengan refleksi, dan melihat karat setara dengan umpan balik. Mengulang dengan sudut yang sama belum membawa perbaikan.",
+        "evidence_quote": "Tanpa gesekan kedua yang diperbaiki, pisau tersebut tetap tumpul.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Temanmu ingin menunda re-teaching sampai ia yakin tidak akan membuat kesalahan. Tanggapan mana yang paling sejalan dengan tujuan sesi itu?",
+        "options": [
+          "Lakukan saja, karena di sinilah kesalahan masih boleh terjadi",
+          "Lewati saja, karena kesalahannya sudah jelas dari umpan balik",
+          "Lakukan saja, karena nilainya diambil dari sesi yang terbaik",
+          "Tunda saja, karena kesalahan kedua akan melemahkan rasa percaya diri"
+        ],
+        "answer_index": 0,
+        "explanation": "Re-teaching adalah latihan di laboratorium, tempat kamu diizinkan salah agar bisa benar di kelas sesungguhnya. Mengetahui kesalahan dari umpan balik belum cukup, karena perbaikannya masih perlu dipraktikkan.",
+        "evidence_quote": "tempat kamu diizinkan untuk \"salah\" agar bisa menjadi \"benar\" di kelas yang sesungguhnya nanti.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/13_evaluasi-akhir-dan-portofolio-mengajar.html": [
+      {
+        "question": "Apa pembagian peran antara evaluasi akhir dan portofolio mengajar dalam microteaching?",
+        "options": [
+          "Evaluasi memberi nilai kelulusan, portofolio menyimpan bahan ajar terbaik",
+          "Evaluasi membuktikan perkembangan, portofolio merangkum teori mengajar",
+          "Evaluasi merangkum pengalaman, portofolio membuktikan perkembangan",
+          "Evaluasi mengukur penguasaan teori, portofolio mengukur hasil belajar siswa"
+        ],
+        "answer_index": 2,
+        "explanation": "Evaluasi akhir adalah proses merangkum seluruh latihan, sedangkan portofolio adalah bukti bahwa kamu berkembang dari paham teori menjadi mampu mengajar. Bahan ajar memang masuk portofolio, tetapi hanya sebagai salah satu isinya.",
+        "evidence_quote": "**Portofolio Mengajar** adalah bukti bahwa kamu telah berkembang dari seseorang yang memahami teori",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Nilai latihan seorang calon guru naik dari 55 ke 78. Rekannya bergerak dari 80 ke 82. Bagaimana pendekatan asesmen berkelanjutan membaca hasil keduanya?",
+        "options": [
+          "Melihat rata-rata nilai, karena tiap latihan dihitung sama",
+          "Melihat nilai terakhir bersama kemajuan yang ditempuh",
+          "Melihat besar kemajuan, karena titik awal mereka berbeda",
+          "Melihat nilai terakhir, karena itulah kemampuan terbaru"
+        ],
+        "answer_index": 1,
+        "explanation": "Performa terakhir dibaca bersama jarak yang berhasil dilalui. Memakai nilai terakhir saja mengabaikan kenaikan 23 poin calon guru itu, dan memakai kemajuan saja mengabaikan performa yang sudah dicapai rekannya.",
+        "evidence_quote": "Performa terakhir dibaca bersama jarak (gap) yang telah berhasil kamu lalui.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sedang menulis esai Filosofi Mengajar Pribadi untuk portofolio. Kalimat mana yang paling cocok masuk ke sana?",
+        "options": [
+          "Saya akan ikut pelatihan pengelolaan kelas tahun ini",
+          "Siswa belajar paling baik saat ikut mencari jawabannya",
+          "Siswa model menjawab benar delapan dari sepuluh soal",
+          "Saya masih sering kehabisan waktu di bagian penutup"
+        ],
+        "answer_index": 1,
+        "explanation": "Filosofi mengajar memuat pandanganmu tentang pendidikan, peran guru, dan cara siswa belajar. Hasil siswa model adalah data siklus, rencana pelatihan masuk ke rencana pengembangan, dan kehabisan waktu masuk ke kelemahan.",
+        "evidence_quote": "tentang pandangan kamu mengenai pendidikan, peran guru, dan bagaimana siswa belajar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Portofolio temanmu lengkap, kecuali satu hal: RPP versi pertama ia buang karena dianggap memalukan. Apa yang hilang dari berkasnya?",
+        "options": [
+          "Jejak perubahan rencananya sepanjang latihan",
+          "Rekaman saat rencana pertamanya dijalankan",
+          "Penilaian pembimbing atas latihan awalnya",
+          "Pernyataan bahwa rencananya buatan sendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "RPP sebelum dan sesudah re-teaching sama-sama disertakan, sehingga kemajuannya terlihat. Rekaman, penilaian pembimbing, dan pernyataan orisinalitas adalah komponen tersendiri, jadi ketiganya tetap ada di portofolio itu.",
+        "evidence_quote": "Sertakan RPP awal (sebelum revisi) dan RPP akhir (setelah siklus *re-teaching*).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penilai ingin tahu apakah calon guru mengenali sendiri letak kekurangannya. Bagian portofolio mana yang paling langsung menjawabnya?",
+        "options": [
+          "Analisis Gap",
+          "Siklus 2",
+          "Kesimpulan",
+          "Siklus 1"
+        ],
+        "answer_index": 0,
+        "explanation": "Analisis Gap berisi tulisan refleksi tentang apa yang salah atau kurang. Siklus 1 memang memuat latihan awal yang belum rapi, tetapi isinya RPP, video, dan lembar evaluasi sejawat, sehingga belum menunjukkan apa yang ia sadari sendiri.",
+        "evidence_quote": "| **Analisis Gap** | Tulisan refleksi tentang apa yang salah/kurang |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam analisis SWOT untuk dirimu, kamu menulis \"kelas nyata nanti berisi 40 siswa dengan kemampuan yang sangat beragam\". Di mana catatan ini paling tepat ditempatkan?",
+        "options": [
+          "Kekuatan, karena kamu sudah terbiasa mengajar kelompok kecil",
+          "Peluang, karena metode baru bisa dicoba di kelas sebesar itu",
+          "Kelemahan, karena mengelola kelas besar terasa berat bagimu",
+          "Ancaman, karena kondisi itu bisa menguji keterampilanmu"
+        ],
+        "answer_index": 3,
+        "explanation": "Ancaman berisi kondisi kelas nyata yang mungkin menguji keterampilanmu. Kelemahan berisi area dalam dirimu yang masih berat, misalnya manajemen waktu, sedangkan catatan ini menggambarkan keadaan di luar dirimu.",
+        "evidence_quote": "Kondisi kelas nyata seperti apa yang mungkin menguji keterampilan kamu nanti?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rekaman sesi pertamamu berantakan: instruksinya kacau dan waktunya habis. Apa yang sebaiknya kamu lakukan dengannya saat menyusun portofolio?",
+        "options": [
+          "Menyimpannya di luar portofolio supaya fokusnya pada hasil akhir",
+          "Memuatnya bersama catatan tentang apa yang kamu perbaiki",
+          "Menggantinya dengan ringkasan nilai dari sesi-sesi terbaikmu",
+          "Memuatnya tanpa catatan supaya pembaca menilainya sendiri"
+        ],
+        "answer_index": 1,
+        "explanation": "Kegagalan boleh tampil karena pendidik dinilai dari kemampuannya menemukan kesalahan dan memperbaikinya secara sadar. Memuat rekaman tanpa catatan memang jujur, tetapi kemampuan memperbaikinya jadi tidak terlihat.",
+        "evidence_quote": "Seorang pendidik yang hebat dinilai dari kemampuannya untuk mendeteksi kesalahan tersebut dan memperbaikinya secara sadar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua pelamar guru punya ijazah yang setara. Salah satunya membawa portofolio digital hasil microteaching. Apa yang bisa dilihat sekolah dari portofolio itu dan tidak tampak di ijazah?",
+        "options": [
+          "Perubahan cara mengajarnya dari satu siklus ke siklus lain",
+          "Pengakuan resmi bahwa ia lulus Pendidikan Profesi Guru",
+          "Kemampuannya mengelola kelas nyata yang penuh siswa",
+          "Nilai setiap mata kuliah yang ia ambil selama masa kuliah"
+        ],
+        "answer_index": 0,
+        "explanation": "Portofolio menunjukkan kemampuan, kemajuan, dan pencapaian dalam mengajar, dan itu memberi nilai plus saat melamar. Isinya berasal dari simulasi, jadi kemampuannya di kelas nyata belum terlihat dari sana.",
+        "evidence_quote": "Ini adalah kumpulan dokumen sistematis yang menunjukkan kemampuan, kemajuan, dan pencapaian kamu dalam mengajar.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu menulis laporan akhir tentang caramu melibatkan siswa. Kalimat mana yang paling kuat menunjukkan perkembangan?",
+        "options": [
+          "Siswa yang saya tunjuk pada sesi terakhir berjumlah 9 orang",
+          "Siswa yang saya tunjuk jauh lebih banyak dibandingkan sesi pertama",
+          "Siswa yang saya tunjuk sudah merata menurut rekan yang mengamati",
+          "Siswa yang saya tunjuk bertambah dari 3 menjadi 9 orang per sesi"
+        ],
+        "answer_index": 3,
+        "explanation": "Pendekatan berbasis data menyebut angka sebelum dan sesudahnya, sehingga perubahan terukur. Angka 9 sendirian belum menunjukkan titik awal, sedangkan \"jauh lebih banyak\" membandingkan tanpa angka.",
+        "evidence_quote": "pada siklus kedua saya berhasil meningkatkan frekuensi penguatan menjadi 6 kali",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mana Rencana Tindak Lanjut yang sudah memuat semua unsur yang diminta?",
+        "options": [
+          "Dalam 2 bulan, melatih bertanya dan menutup pelajaran sampai terasa lebih lancar",
+          "Melatih bertanya dan menutup pelajaran lewat rekaman mingguan sampai lebih lancar",
+          "Dalam 2 bulan, melatih bertanya dan menutup pelajaran lewat rekaman mingguan",
+          "Dalam 2 bulan, memperbaiki cara mengajar lewat rekaman mingguan dan satu workshop"
+        ],
+        "answer_index": 2,
+        "explanation": "Rencananya perlu dua keterampilan yang masih diasah, target waktu, dan strategi. Tiga pilihan lain masing-masing kehilangan satu unsur: strategi, batas waktu, atau keterampilan yang spesifik.",
+        "evidence_quote": "**Identifikasi 2 keterampilan** yang masih perlu diasah.",
+        "difficulty": "sulit"
+      }
+    ]
+  }
+}
