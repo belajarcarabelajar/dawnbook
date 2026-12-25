@@ -515,6 +515,7 @@ document.addEventListener('DOMContentLoaded', function() {
             var fieldset = el('fieldset', 'dawnbook-kuis-soal');
             fieldset.appendChild(el('legend', null, (i + 1) + '. ' + q.question));
             var inputs = [];
+            var labels = [];
             (q.options || []).forEach(function(option, j) {
                 var label = el('label', 'dawnbook-kuis-pilihan');
                 var input = document.createElement('input');
@@ -525,6 +526,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 label.appendChild(el('span', null, option));
                 fieldset.appendChild(label);
                 inputs.push(input);
+                labels.push(label);
             });
             var verdict = el('p', 'dawnbook-kuis-status');
             verdict.hidden = true;
@@ -533,7 +535,7 @@ document.addEventListener('DOMContentLoaded', function() {
             explanation.hidden = true;
             fieldset.appendChild(explanation);
             section.appendChild(fieldset);
-            items.push({ q: q, fieldset: fieldset, inputs: inputs, verdict: verdict, explanation: explanation });
+            items.push({ q: q, fieldset: fieldset, inputs: inputs, labels: labels, marks: [], verdict: verdict, explanation: explanation });
         });
 
         var actions = el('div', 'dawnbook-kuis-aksi');
@@ -553,6 +555,24 @@ document.addEventListener('DOMContentLoaded', function() {
         section.appendChild(note);
         // Set once a save answers, so the slower load GET cannot paint an older score over it.
         var saveAnswered = false;
+
+        // shared-header.css draws the icon; the hidden words say the same to a screen reader.
+        function markOption(item, index, className, words) {
+            var label = item.labels[index];
+            if (!label) return;
+            label.classList.add(className);
+            var mark = el('span', 'dawnbook-kuis-tanda');
+            mark.appendChild(el('span', 'dawnbook-kuis-tanda-teks', ' (' + words + ')'));
+            label.appendChild(mark);
+            item.marks.push(mark);
+        }
+
+        function clearMarks(item) {
+            item.fieldset.classList.remove('is-benar', 'is-salah', 'is-kosong');
+            item.labels.forEach(function(label) { label.classList.remove('is-jawaban-benar', 'is-jawaban-salah'); });
+            item.marks.forEach(function(mark) { mark.remove(); });
+            item.marks = [];
+        }
 
         function showSaved(latest, best, total) {
             saved.textContent = 'Skor terakhir ' + latest + '/' + total + ', terbaik ' + best + '/' + total;
@@ -592,8 +612,10 @@ document.addEventListener('DOMContentLoaded', function() {
                 if (picked !== -1) answered++;
                 var right = picked === item.q.answer_index;
                 if (right) correct++;
-                item.fieldset.classList.remove('is-benar', 'is-salah');
-                item.fieldset.classList.add(right ? 'is-benar' : 'is-salah');
+                clearMarks(item);
+                item.fieldset.classList.add(right ? 'is-benar' : picked === -1 ? 'is-kosong' : 'is-salah');
+                markOption(item, item.q.answer_index, 'is-jawaban-benar', right ? 'jawabanmu, benar' : 'jawaban yang benar');
+                if (!right && picked !== -1) markOption(item, picked, 'is-jawaban-salah', 'jawabanmu, salah');
                 var answerText = (item.q.options || [])[item.q.answer_index];
                 if (right) item.verdict.textContent = 'Benar.';
                 else if (picked === -1) item.verdict.textContent = 'Belum dijawab. Jawaban yang benar: ' + answerText + '.';
@@ -611,7 +633,7 @@ document.addEventListener('DOMContentLoaded', function() {
         resetButton.addEventListener('click', function() {
             items.forEach(function(item) {
                 item.inputs.forEach(function(input) { input.checked = false; });
-                item.fieldset.classList.remove('is-benar', 'is-salah');
+                clearMarks(item);
                 item.verdict.textContent = '';
                 item.verdict.hidden = true;
                 item.explanation.hidden = true;

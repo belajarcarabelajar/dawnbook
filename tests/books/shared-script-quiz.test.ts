@@ -78,6 +78,10 @@ class FakeNode {
     this.children.push(c);
     return c;
   }
+  remove() {
+    if (this.parent) this.parent.children = this.parent.children.filter((x) => x !== this);
+    this.parent = null;
+  }
   get nextElementSibling(): FakeNode | null {
     if (!this.parent) return null;
     const sibs = this.parent.children.filter((c) => c.nodeType === 1);
@@ -303,12 +307,52 @@ describe("Shared script chapter quiz", () => {
     expect(second.classList.contains("is-salah")).toBe(true);
     expect(second.textContent).toContain("Salah");
     expect(second.textContent).toContain("Becker");
-    expect(third.classList.contains("is-salah")).toBe(true);
+    expect(third.textContent).toContain("Belum dijawab");
     for (const [i, fs] of [first, second, third].entries()) {
       const exp = fs.querySelector(".dawnbook-kuis-penjelasan")!;
       expect(exp.hidden).toBe(false);
       expect(exp.textContent).toContain(QUESTIONS[i].explanation);
     }
+  });
+
+  test("an unanswered question is not marked as wrong", async () => {
+    const { section } = await run();
+    choose(section!, 1, 0);
+    button(section!, "Periksa jawaban").click();
+    await flush();
+    const [first, second] = section!.querySelectorAll("fieldset");
+    expect(first.classList.contains("is-kosong")).toBe(true);
+    expect(first.classList.contains("is-salah")).toBe(false);
+    expect(second.classList.contains("is-salah")).toBe(true);
+    expect(second.classList.contains("is-kosong")).toBe(false);
+  });
+
+  test("checking marks the right option and the wrong pick, each with words for a screen reader", async () => {
+    const { section } = await run();
+    choose(section!, 0, 1);
+    choose(section!, 1, 0);
+    button(section!, "Periksa jawaban").click();
+    await flush();
+    const marks = section!.querySelectorAll("fieldset").map((fs) =>
+      fs.querySelectorAll("label").map((label) => {
+        const note = label.querySelector(".dawnbook-kuis-tanda-teks")?.textContent ?? "";
+        const right = label.classList.contains("is-jawaban-benar");
+        const wrong = label.classList.contains("is-jawaban-salah");
+        return [right ? "benar" : "", wrong ? "salah" : "", note.trim()].filter(Boolean).join("|");
+      }),
+    );
+    expect(marks).toEqual([
+      ["", "benar|(jawabanmu, benar)", "", ""],
+      ["salah|(jawabanmu, salah)", "", "benar|(jawaban yang benar)", ""],
+      ["benar|(jawaban yang benar)", "", "", ""],
+    ]);
+  });
+
+  test("no option carries a mark before checking", async () => {
+    const { section } = await run();
+    choose(section!, 0, 1);
+    expect(section!.querySelectorAll(".dawnbook-kuis-tanda").length).toBe(0);
+    expect(section!.querySelectorAll(".is-jawaban-benar").length).toBe(0);
   });
 
   test("explanations stay hidden before checking", async () => {
@@ -405,6 +449,10 @@ describe("Shared script chapter quiz", () => {
     for (const fs of section!.querySelectorAll("fieldset")) {
       expect(fs.classList.contains("is-benar")).toBe(false);
       expect(fs.classList.contains("is-salah")).toBe(false);
+      expect(fs.classList.contains("is-kosong")).toBe(false);
+      expect(fs.querySelectorAll(".dawnbook-kuis-tanda").length).toBe(0);
+      expect(fs.querySelectorAll(".is-jawaban-benar").length).toBe(0);
+      expect(fs.querySelectorAll(".is-jawaban-salah").length).toBe(0);
       expect(fs.querySelectorAll("input").some((x) => x.checked)).toBe(false);
       expect(fs.querySelector(".dawnbook-kuis-penjelasan")!.hidden).toBe(true);
     }
