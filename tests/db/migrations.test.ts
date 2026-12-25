@@ -109,3 +109,46 @@ describe("Database Migrations", () => {
     sqlite.close();
   });
 });
+
+describe("0011 gives the best quiz score its own total", () => {
+  const CH = "/books/fungsi-manajemen-poac/content/01_pendahuluan-memahami-esensi-manajemen-dan-poac.html"; // 6 questions before the change
+  function migrated(rows: [user: string, latest: number, best: number, total: number, path?: string][]) {
+    const db = new Database(":memory:");
+    const files = readdirSync(MIGRATIONS_DIR).filter((f) => f.endsWith(".sql")).sort();
+    for (const f of files.filter((f) => f < "0011")) db.exec(readFileSync(join(MIGRATIONS_DIR, f), "utf-8"));
+    const insert = db.query(
+      "INSERT INTO quiz_scores (user_id, book_slug, chapter_path, latest_score, best_score, total, updated_at) VALUES (?1, 'b', ?2, ?3, ?4, ?5, '2026-12-20T00:00:00.000Z')",
+    );
+    for (const [user, latest, best, total, path = CH] of rows) insert.run(user, path, latest, best, total);
+    db.exec(readFileSync(join(MIGRATIONS_DIR, "0011_quiz_best_total.sql"), "utf-8"));
+    return db.query("SELECT user_id, latest_score, best_score, total, best_total FROM quiz_scores ORDER BY user_id").all();
+  }
+
+  test("run before the larger sets are live, every row keeps its scores and its own total", () => {
+    expect(migrated([["a", 4, 6, 6], ["b", 2, 2, 5]])).toEqual([
+      { user_id: "a", latest_score: 4, best_score: 6, total: 6, best_total: 6 },
+      { user_id: "b", latest_score: 2, best_score: 2, total: 5, best_total: 5 },
+    ]);
+  });
+
+  test("run after they are live, an old best above the latest score gets its old total back", () => {
+    expect(migrated([["a", 5, 6, 10]])).toEqual([
+      { user_id: "a", latest_score: 5, best_score: 6, total: 10, best_total: 6 },
+    ]);
+  });
+
+  test("the one chapter that grew to 7 questions is recovered too", () => {
+    const referensi = "/books/relief-karmawibhangga-dan-hukum-sebab-akibat/content/13_referensi.html"; // 2 questions before
+    expect(migrated([["a", 1, 2, 7, referensi]])).toEqual([
+      { user_id: "a", latest_score: 1, best_score: 2, total: 7, best_total: 2 },
+    ]);
+  });
+
+  test("a best that only the larger set can hold keeps 10", () => {
+    expect(migrated([["a", 5, 9, 10], ["b", 7, 7, 10], ["c", 3, 5, 10, "/books/lain/content/01_a.html"]])).toEqual([
+      { user_id: "a", latest_score: 5, best_score: 9, total: 10, best_total: 10 },
+      { user_id: "b", latest_score: 7, best_score: 7, total: 10, best_total: 10 },
+      { user_id: "c", latest_score: 3, best_score: 5, total: 10, best_total: 10 },
+    ]);
+  });
+});

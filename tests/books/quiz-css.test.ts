@@ -24,3 +24,7 @@ test("the quiz result paragraph shows a keyboard focus outline drawn in a theme 
   expect(outlines[0]).not.toMatch(/#[0-9a-f]{3,8}\b|rgba?\(|hsla?\(/i);
   expect(outlines[0]).not.toMatch(/:\s*none/);
 });
+
+test("a hidden quiz part stays hidden although its class sets a display", () => {
+  expect(declarationsFor(".dawnbook-kuis [hidden]").join()).toContain("display: none");
+});

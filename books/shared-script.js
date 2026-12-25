@@ -465,10 +465,9 @@ document.addEventListener('DOMContentLoaded', function() {
 })();
 
 
-// Chapter quiz (plan 2026-12-09-dawnbook-quiz). scripts/quiz/inject-quiz.ts writes an empty
-// section.dawnbook-kuis followed by script.dawnbook-kuis-data into the chapter HTML at build
-// time, so the questions are gated exactly like the chapter. Grading happens here; the score
-// is saved through /api/quiz only for a signed-in reader.
+// Chapter quiz (spec 2026-12-26-poin-pembaca). scripts/quiz/inject-quiz.ts writes an empty
+// section.dawnbook-kuis into the chapter HTML at build time. A signed-in reader gets the questions
+// from /api/quiz/questions; the server grades the answers, so the page never holds the key.
 (function() {
     function el(tag, className, text) {
         var node = document.createElement(tag);
@@ -477,185 +476,214 @@ document.addEventListener('DOMContentLoaded', function() {
         return node;
     }
 
-    function readData(section) {
-        var dataEl = section.nextElementSibling;
-        if (!dataEl || !dataEl.classList || !dataEl.classList.contains('dawnbook-kuis-data')) {
-            dataEl = document.querySelector('script.dawnbook-kuis-data');
-        }
-        if (!dataEl) return null;
-        try {
-            var data = JSON.parse(dataEl.textContent || '');
-            if (!data || !Array.isArray(data.questions) || data.questions.length === 0) return null;
-            return data;
-        } catch (err) {
-            console.warn('quiz data error:', err);
-            return null;
-        }
+    function button(label) {
+        var node = el('button', 'dawnbook-kuis-tombol', label);
+        node.type = 'button';
+        return node;
+    }
+
+    function signInLink(label) {
+        var link = el('a', null, label);
+        link.href = '/sign-in?redirect_url=' + encodeURIComponent(window.location.pathname);
+        return link;
     }
 
     function initQuiz() {
         var section = document.querySelector('section.dawnbook-kuis');
         if (!section || section.getAttribute('data-kuis-siap')) return;
-        var data = readData(section);
-        if (!data) return;
-        var book = data.book || section.getAttribute('data-kuis-book');
-        var key = data.key || section.getAttribute('data-kuis-key');
+        var book = section.getAttribute('data-kuis-book');
+        var key = section.getAttribute('data-kuis-key');
         if (!book || !key) return;
         section.setAttribute('data-kuis-siap', '1');
         var chapterPath = '/books/' + book + '/' + key;
-        var questions = data.questions;
 
         section.appendChild(el('h2', 'dawnbook-kuis-judul', 'Kuis bab'));
-        var saved = el('p', 'dawnbook-kuis-tersimpan');
-        saved.setAttribute('aria-live', 'polite');
-        section.appendChild(saved);
+        var body = el('div', 'dawnbook-kuis-isi');
+        section.appendChild(body);
 
-        var items = [];
-        questions.forEach(function(q, i) {
-            var fieldset = el('fieldset', 'dawnbook-kuis-soal');
-            fieldset.appendChild(el('legend', null, (i + 1) + '. ' + q.question));
-            var inputs = [];
-            var labels = [];
-            (q.options || []).forEach(function(option, j) {
-                var label = el('label', 'dawnbook-kuis-pilihan');
-                var input = document.createElement('input');
-                input.type = 'radio';
-                input.name = 'dawnbook-kuis-' + i;
-                input.value = String(j);
-                label.appendChild(input);
-                label.appendChild(el('span', null, option));
-                fieldset.appendChild(label);
-                inputs.push(input);
-                labels.push(label);
+        function load() {
+            body.textContent = '';
+            body.appendChild(el('p', 'dawnbook-kuis-catatan', 'Memuat soal...'));
+            fetch('/api/quiz/questions?bookSlug=' + encodeURIComponent(book) + '&chapterPath=' + encodeURIComponent(chapterPath), { credentials: 'same-origin' })
+                .then(function(res) {
+                    if (res.status === 401) { showInvitation(); return; }
+                    if (res.status === 404) { section.hidden = true; return; }
+                    if (!res.ok) throw new Error('HTTP ' + res.status);
+                    return res.json().then(showQuestions);
+                })
+                .catch(function(err) {
+                    console.warn('quiz load error:', err);
+                    showLoadError();
+                });
+        }
+
+        function showInvitation() {
+            body.textContent = '';
+            var count = section.getAttribute('data-kuis-jumlah');
+            body.appendChild(el('p', 'dawnbook-kuis-hasil', count + ' soal menunggumu'));
+            body.appendChild(el('p', 'dawnbook-kuis-catatan', 'Masuk untuk mengerjakan kuis bab ini dan menyimpan skormu.'));
+            var link = signInLink('Masuk');
+            link.className = 'dawnbook-kuis-tombol';
+            body.appendChild(link);
+        }
+
+        function showLoadError() {
+            body.textContent = '';
+            body.appendChild(el('p', 'dawnbook-kuis-catatan', 'Soal kuis belum bisa dimuat.'));
+            var retry = button('Coba lagi');
+            retry.addEventListener('click', load);
+            body.appendChild(retry);
+        }
+
+        function showQuestions(quiz) {
+            body.textContent = '';
+            var saved = el('p', 'dawnbook-kuis-tersimpan');
+            body.appendChild(saved);
+            showSaved(quiz.saved);
+
+            var items = quiz.questions.map(function(q, i) {
+                var fieldset = el('fieldset', 'dawnbook-kuis-soal');
+                fieldset.appendChild(el('legend', null, (i + 1) + '. ' + q.question));
+                var inputs = [];
+                var labels = q.options.map(function(option, j) {
+                    var label = el('label', 'dawnbook-kuis-pilihan');
+                    var input = document.createElement('input');
+                    input.type = 'radio';
+                    input.name = 'dawnbook-kuis-' + i;
+                    input.value = String(j);
+                    label.appendChild(input);
+                    label.appendChild(el('span', null, option));
+                    fieldset.appendChild(label);
+                    inputs.push(input);
+                    return label;
+                });
+                var verdict = el('p', 'dawnbook-kuis-status');
+                verdict.hidden = true;
+                fieldset.appendChild(verdict);
+                var explanation = el('p', 'dawnbook-kuis-penjelasan');
+                explanation.hidden = true;
+                fieldset.appendChild(explanation);
+                body.appendChild(fieldset);
+                return { options: q.options, fieldset: fieldset, inputs: inputs, labels: labels, marks: [], verdict: verdict, explanation: explanation };
             });
-            var verdict = el('p', 'dawnbook-kuis-status');
-            verdict.hidden = true;
-            fieldset.appendChild(verdict);
-            var explanation = el('p', 'dawnbook-kuis-penjelasan', q.explanation || '');
-            explanation.hidden = true;
-            fieldset.appendChild(explanation);
-            section.appendChild(fieldset);
-            items.push({ q: q, fieldset: fieldset, inputs: inputs, labels: labels, marks: [], verdict: verdict, explanation: explanation });
-        });
 
-        var actions = el('div', 'dawnbook-kuis-aksi');
-        var checkButton = el('button', 'dawnbook-kuis-tombol', 'Periksa jawaban');
-        checkButton.type = 'button';
-        var resetButton = el('button', 'dawnbook-kuis-tombol', 'Ulangi');
-        resetButton.type = 'button';
-        actions.appendChild(checkButton);
-        actions.appendChild(resetButton);
-        section.appendChild(actions);
-        var result = el('p', 'dawnbook-kuis-hasil');
-        result.setAttribute('aria-live', 'polite');
-        // Focus lands here after checking, because the disabled button drops it.
-        result.setAttribute('tabindex', '-1');
-        section.appendChild(result);
-        var note = el('p', 'dawnbook-kuis-catatan');
-        section.appendChild(note);
-        // Set once a save answers, so the slower load GET cannot paint an older score over it.
-        var saveAnswered = false;
+            var result = el('p', 'dawnbook-kuis-hasil');
+            // Focus lands here after checking, because the button that had it goes away.
+            result.setAttribute('tabindex', '-1');
+            body.appendChild(result);
+            var note = el('p', 'dawnbook-kuis-catatan');
+            note.setAttribute('aria-live', 'polite');
+            body.appendChild(note);
+            var actions = el('div', 'dawnbook-kuis-aksi');
+            var checkButton = button('Periksa jawaban');
+            var resetButton = button('Ulangi');
+            resetButton.hidden = true;
+            actions.appendChild(checkButton);
+            actions.appendChild(resetButton);
+            body.appendChild(actions);
 
-        // shared-header.css draws the icon; the hidden words say the same to a screen reader.
-        function markOption(item, index, className, words) {
-            var label = item.labels[index];
-            if (!label) return;
-            label.classList.add(className);
-            var mark = el('span', 'dawnbook-kuis-tanda');
-            mark.appendChild(el('span', 'dawnbook-kuis-tanda-teks', ' (' + words + ')'));
-            label.appendChild(mark);
-            item.marks.push(mark);
-        }
+            function showSaved(row) {
+                saved.textContent = row
+                    ? 'Skor terakhir ' + row.latest_score + '/' + row.total + ', terbaik ' + row.best_score + '/' + row.best_total
+                    : '';
+            }
 
-        function clearMarks(item) {
-            item.fieldset.classList.remove('is-benar', 'is-salah', 'is-kosong');
-            item.labels.forEach(function(label) { label.classList.remove('is-jawaban-benar', 'is-jawaban-salah'); });
-            item.marks.forEach(function(mark) { mark.remove(); });
-            item.marks = [];
-        }
+            function pickOf(item) {
+                for (var j = 0; j < item.inputs.length; j++) if (item.inputs[j].checked) return j;
+                return null;
+            }
 
-        function showSaved(latest, best, total) {
-            saved.textContent = 'Skor terakhir ' + latest + '/' + total + ', terbaik ' + best + '/' + total;
-        }
+            function openItems() {
+                return items.filter(function(item) { return pickOf(item) === null; });
+            }
 
-        function showSignInNote() {
-            note.textContent = '';
-            var link = el('a', null, 'Masuk untuk menyimpan skormu');
-            link.href = '/sign-in?redirect_url=' + encodeURIComponent(window.location.pathname);
-            note.appendChild(link);
-        }
+            function showCount() {
+                note.textContent = (items.length - openItems().length) + ' dari ' + items.length + ' soal terjawab';
+            }
 
-        function saveScore(score, total) {
-            fetch('/api/quiz', {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                credentials: 'same-origin',
-                body: JSON.stringify({ bookSlug: book, chapterPath: chapterPath, score: score, total: total })
-            }).then(function(res) {
-                saveAnswered = true;
-                if (res.status === 401) { showSignInNote(); return null; }
-                if (!res.ok) return null;
-                return res.json();
-            }).then(function(row) {
-                if (row && typeof row.latest_score === 'number') {
-                    showSaved(row.latest_score, row.best_score, row.total);
+            // shared-header.css draws the icon; the hidden words say the same to a screen reader.
+            function markOption(item, index, className, words) {
+                var label = item.labels[index];
+                label.classList.add(className);
+                var mark = el('span', 'dawnbook-kuis-tanda');
+                mark.appendChild(el('span', 'dawnbook-kuis-tanda-teks', ' (' + words + ')'));
+                label.appendChild(mark);
+                item.marks.push(mark);
+            }
+
+            function showResult(graded) {
+                items.forEach(function(item, i) {
+                    var answer = graded.results[i];
+                    var pick = pickOf(item);
+                    item.fieldset.classList.add(answer.correct ? 'is-benar' : 'is-salah');
+                    markOption(item, answer.answer_index, 'is-jawaban-benar', answer.correct ? 'jawabanmu, benar' : 'jawaban yang benar');
+                    if (!answer.correct) markOption(item, pick, 'is-jawaban-salah', 'jawabanmu, salah');
+                    item.verdict.textContent = answer.correct ? 'Benar.' : 'Salah. Jawaban yang benar: ' + item.options[answer.answer_index] + '.';
+                    item.verdict.hidden = false;
+                    item.explanation.textContent = answer.explanation;
+                    item.explanation.hidden = false;
+                    item.inputs.forEach(function(input) { input.disabled = true; });
+                });
+                showSaved(graded.saved);
+                note.textContent = '';
+                result.textContent = graded.score + ' dari ' + graded.total + ' benar';
+                checkButton.hidden = true;
+                resetButton.hidden = false;
+                result.focus();
+            }
+
+            function showCheckError(status) {
+                note.textContent = '';
+                if (status === 401) note.appendChild(signInLink('Masuk lagi untuk memeriksa jawabanmu'));
+                else if (status === 409) note.textContent = 'Soal kuis ini baru diperbarui. Muat ulang halaman untuk mengerjakan versi terbarunya.';
+                else note.textContent = 'Jawabanmu belum bisa diperiksa. Coba lagi sebentar lagi.';
+            }
+
+            body.addEventListener('change', showCount);
+
+            checkButton.addEventListener('click', function() {
+                var open = openItems();
+                if (open.length > 0) {
+                    note.textContent = 'Masih ada ' + open.length + ' soal yang belum kamu jawab.';
+                    open[0].inputs[0].focus();
+                    return;
                 }
-            }).catch(function(err) { console.warn('quiz save error:', err); });
+                checkButton.disabled = true;
+                fetch('/api/quiz', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    credentials: 'same-origin',
+                    body: JSON.stringify({ bookSlug: book, chapterPath: chapterPath, version: quiz.version, answers: items.map(pickOf) })
+                }).then(function(res) {
+                    if (!res.ok) { showCheckError(res.status); return; }
+                    return res.json().then(showResult);
+                }).catch(function(err) {
+                    console.warn('quiz check error:', err);
+                    showCheckError(0);
+                }).then(function() { checkButton.disabled = false; });
+            });
+
+            resetButton.addEventListener('click', function() {
+                items.forEach(function(item) {
+                    item.fieldset.classList.remove('is-benar', 'is-salah');
+                    item.labels.forEach(function(label) { label.classList.remove('is-jawaban-benar', 'is-jawaban-salah'); });
+                    item.marks.forEach(function(mark) { mark.remove(); });
+                    item.marks = [];
+                    item.inputs.forEach(function(input) { input.checked = false; input.disabled = false; });
+                    item.verdict.hidden = true;
+                    item.explanation.hidden = true;
+                });
+                result.textContent = '';
+                showCount();
+                resetButton.hidden = true;
+                checkButton.hidden = false;
+                items[0].inputs[0].focus();
+            });
+
+            showCount();
         }
 
-        checkButton.addEventListener('click', function() {
-            var correct = 0;
-            var answered = 0;
-            items.forEach(function(item) {
-                var picked = -1;
-                item.inputs.forEach(function(input, j) { if (input.checked) picked = j; });
-                if (picked !== -1) answered++;
-                var right = picked === item.q.answer_index;
-                if (right) correct++;
-                clearMarks(item);
-                item.fieldset.classList.add(right ? 'is-benar' : picked === -1 ? 'is-kosong' : 'is-salah');
-                markOption(item, item.q.answer_index, 'is-jawaban-benar', right ? 'jawabanmu, benar' : 'jawaban yang benar');
-                if (!right && picked !== -1) markOption(item, picked, 'is-jawaban-salah', 'jawabanmu, salah');
-                var answerText = (item.q.options || [])[item.q.answer_index];
-                if (right) item.verdict.textContent = 'Benar.';
-                else if (picked === -1) item.verdict.textContent = 'Belum dijawab. Jawaban yang benar: ' + answerText + '.';
-                else item.verdict.textContent = 'Salah. Jawaban yang benar: ' + answerText + '.';
-                item.verdict.hidden = false;
-                item.explanation.hidden = false;
-            });
-            result.textContent = correct + ' dari ' + items.length + ' benar';
-            // One save per attempt; Ulangi starts the next attempt.
-            checkButton.disabled = true;
-            result.focus();
-            if (answered > 0) saveScore(correct, items.length);
-        });
-
-        resetButton.addEventListener('click', function() {
-            items.forEach(function(item) {
-                item.inputs.forEach(function(input) { input.checked = false; });
-                clearMarks(item);
-                item.verdict.textContent = '';
-                item.verdict.hidden = true;
-                item.explanation.hidden = true;
-            });
-            result.textContent = '';
-            note.textContent = '';
-            checkButton.disabled = false;
-        });
-
-        fetch('/api/quiz?bookSlug=' + encodeURIComponent(book), { credentials: 'same-origin' })
-            .then(function(res) { return res.ok ? res.json() : null; })
-            .then(function(body) {
-                if (saveAnswered) return;
-                var rows = body && Array.isArray(body.scores) ? body.scores : [];
-                for (var i = 0; i < rows.length; i++) {
-                    if (rows[i].chapter_path === chapterPath) {
-                        showSaved(rows[i].latest_score, rows[i].best_score, rows[i].total);
-                        return;
-                    }
-                }
-            })
-            .catch(function(err) { console.warn('quiz load error:', err); });
+        load();
     }
 
     if (document.readyState === 'loading') {
