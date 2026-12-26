@@ -1,0 +1,1589 @@
+{
+  "book": "psikologi-positif",
+  "chapters": {
+    "content/01_pengantar-psikologi-positif-memahami-sisi-terang-manusia.html": [
+      {
+        "question": "Psikologi diumpamakan sebagai perawatan taman, dengan pekerjaan mencabut gulma dan menanam bunga. Program sekolah mana yang termasuk mencabut gulma?",
+        "options": [
+          "Membangun kebiasaan saling membantu antarsiswa",
+          "Mencari kegiatan yang membuat siswa betah belajar",
+          "Melatih siswa yang tekun memimpin kelompoknya",
+          "Meredakan rasa cemas siswa menjelang ujian lisan"
+        ],
+        "answer_index": 3,
+        "explanation": "Gulma melambangkan gangguan seperti depresi, kecemasan, dan trauma, jadi meredakan cemas termasuk mencabutnya. Tiga program lain menumbuhkan hal baik, seperti menanam bunga. Kedua pekerjaan dibutuhkan, sebab mencabut gulma menjaga tanaman tetap hidup.",
+        "evidence_quote": "psikologi tradisional berperan aktif mencabut gulma, seperti depresi, kecemasan, dan trauma",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Sejak lahir psikologi hanya mengurus gangguan mental. Urusan bakat baru dipikirkan mulai 1998.\" Fakta sejarah mana yang membantahnya?",
+        "options": [
+          "Psikologi positif sudah berdiri sendiri sebelum Perang Dunia II",
+          "Membina bakat sudah menjadi fokus sebelum Perang Dunia II",
+          "Mengobati gangguan baru menjadi fokus setelah Perang Dunia II",
+          "Membina bakat menjadi fokus terbesar setelah Perang Dunia II"
+        ],
+        "answer_index": 1,
+        "explanation": "Sebelum perang ada tiga fokus: menyembuhkan penyakit mental, membantu hidup yang produktif dan bermakna, serta membina bakat. Setelah perang, perhatian bergeser ke penyembuhan. Tahun 1998 menjadi momentum untuk kembali memperhatikan sisi yang terabaikan.",
+        "evidence_quote": "Ketiga, mengenali serta membina bakat terpendam maupun potensi unggul dalam diri manusia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang dulu sangat menderita. Kini gejalanya sudah hilang, tetapi ia belum punya semangat maupun tujuan yang jelas. Pada skala kesehatan mental, bagaimana perpindahannya?",
+        "options": [
+          "Dari −5 ke +5",
+          "Dari −10 ke −5",
+          "Dari −5 ke 0",
+          "Dari 0 ke +5"
+        ],
+        "answer_index": 2,
+        "explanation": "Titik 0 adalah kondisi netral: tidak ada depresi medis, tetapi semangat, gairah, dan tujuan juga belum terasa. Hilangnya gejala belum sama dengan +5, karena area positif ditandai hubungan yang sehat, makna hidup, dan potensi yang berkembang.",
+        "evidence_quote": "tidak mengalami depresi medis, tetapi juga tidak merasakan semangat hidup, gairah, atau tujuan yang jelas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang menceritakan hidupnya. Siapa yang paling sesuai dengan tahap berkembang (flourishing)?",
+        "options": [
+          "Yang baru gagal naik jabatan, tekun membimbing junior, dan tahu untuk apa ia bekerja",
+          "Yang sering tertawa, menikmati akhir pekan, dan puas dengan liburannya tahun ini",
+          "Yang keuangannya aman, pekerjaannya tenang, dan jarang merasa tertekan sepanjang tahun",
+          "Yang bebas dari gejala gangguan mental, tidurnya nyenyak, dan tubuhnya terasa bugar"
+        ],
+        "answer_index": 0,
+        "explanation": "Flourishing ditandai hubungan yang sehat, makna hidup, dan potensi yang dipakai. Membimbing junior dan punya tujuan memenuhi tanda itu walau orangnya baru gagal. Hidup yang aman, bebas gejala, atau ceria belum menunjukkan adanya makna.",
+        "evidence_quote": "seseorang aktif membangun hubungan yang sehat, menemukan makna hidup, dan mengoptimalkan potensi terbaik mereka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat peneliti mendatangi sekolah yang sama. Pertanyaan mana yang berada di level kelompok (institusi positif)?",
+        "options": [
+          "Bagaimana aturan sekolah ini membuat siswa saling membantu?",
+          "Seberapa sering guru di sekolah ini gembira saat mengajar?",
+          "Sifat apa yang membuat sebagian siswa di sini lebih tekun?",
+          "Seberapa puas para siswa di sekolah ini dengan hidup mereka?"
+        ],
+        "answer_index": 0,
+        "explanation": "Level kelompok melihat cara lembaga mendorong tanggung jawab sosial dan menciptakan lingkungan untuk tumbuh bersama. Penelitian di sekolah belum tentu berada di level ini. Kepuasan dan kegembiraan masuk level subjektif, sedangkan ketekunan masuk level individual.",
+        "evidence_quote": "bisa mendorong tanggung jawab sosial serta menciptakan lingkungan yang kondusif untuk tumbuh bersama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penelitian A mempelajari kepuasan hidup. Penelitian B mempelajari kapasitas untuk mencintai. Di level mana keduanya berada?",
+        "options": [
+          "A di level subjektif, B di level individual",
+          "A di level subjektif, B di level kelompok",
+          "A di level individual, B di level subjektif",
+          "A dan B sama-sama di level subjektif"
+        ],
+        "answer_index": 0,
+        "explanation": "Kepuasan hidup adalah pengalaman yang dirasakan, jadi masuk level subjektif. Kapasitas untuk mencintai digolongkan sebagai karakter personal, sejajar dengan keberanian dan ketekunan, walaupun cinta terdengar seperti emosi.",
+        "evidence_quote": "Menggali karakter personal, mulai dari kapasitas mencintai, keberanian, hingga ketekunan dan kebijaksanaan praktis.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah kalimat motivasi dan sebuah gagasan psikologi positif kebetulan memberi saran yang sama. Apa yang tetap membedakan keduanya?",
+        "options": [
+          "Gagasan itu dijelaskan dengan istilah yang lebih ilmiah",
+          "Gagasan itu berlaku sama bagi tiap orang yang mencoba",
+          "Gagasan itu bersandar pada hasil penelitian empiris",
+          "Gagasan itu lebih cepat memperbaiki suasana hati"
+        ],
+        "answer_index": 2,
+        "explanation": "Teori psikologi positif didasarkan pada eksperimen, analisis statistik, dan penelitian empiris. Istilah yang terdengar ilmiah belum memberi pijakan semacam itu. Hasilnya juga tidak seragam, sebab yang membuat satu orang bahagia belum tentu berlaku bagi orang lain.",
+        "evidence_quote": "seluruh teori di dalamnya didasarkan pada eksperimen, analisis statistik, dan penelitian empiris",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa merangkum psikologi positif dalam empat kalimat. Kalimat mana yang perlu diperbaiki?",
+        "options": [
+          "Ilmu ini menganggap marah dan takut penting untuk diproses",
+          "Ilmu ini ikut mengkaji lembaga seperti sekolah dan kantor",
+          "Ilmu ini memetakan pola umum tentang kesejahteraan",
+          "Ilmu ini hadir untuk menggantikan psikologi tradisional"
+        ],
+        "answer_index": 3,
+        "explanation": "Keduanya saling melengkapi, seperti antibiotik untuk infeksi dan nutrisi untuk kebugaran. Orang yang mengalami gangguan mental tetap membutuhkan penanganan. Psikologi positif juga memberi tempat bagi emosi negatif, jadi kalimat tentang marah dan takut sudah tepat.",
+        "evidence_quote": "Psikologi Positif tidak menggantikan psikologi tradisional. Keduanya saling melengkapi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang karyawan paling bersemangat saat melatih orang baru, tetapi laporannya sering terlambat. Keputusan manajer mana yang sejalan dengan pendekatan psikologi positif?",
+        "options": [
+          "Menambah tugas melatih setelah laporannya tepat waktu tiga bulan",
+          "Menambah tugas melatih sambil tetap meninjau soal laporannya",
+          "Memindahkan laporannya ke rekan supaya ia bisa fokus melatih",
+          "Memakai sebagian besar rapat untuk laporannya, lalu menutup dengan pujian"
+        ],
+        "answer_index": 1,
+        "explanation": "Porsi terbesar diskusi dipakai untuk kekuatan, lalu tanggung jawab baru disesuaikan dengan kekuatan itu. Area yang perlu diperbaiki tetap ditinjau, sehingga memindahkan laporannya pun meleset. Rapat yang didominasi laporan masih mengikuti pendekatan tradisional.",
+        "evidence_quote": "manajer memang tetap meninjau area yang memerlukan perbaikan, tetapi porsi terbesar diskusi dialokasikan untuk memetakan kekuatan unik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kebahagiaan digambarkan sebagai gabungan genetika, lingkungan, dan aktivitas disengaja. Mengapa pembahasan berikutnya dipusatkan pada aktivitas disengaja?",
+        "options": [
+          "Bagian itu sumbangannya paling besar",
+          "Bagian itu berada dalam kendali kita",
+          "Bagian itu hasilnya paling cepat terasa",
+          "Bagian itu bisa mengubah faktor genetika"
+        ],
+        "answer_index": 1,
+        "explanation": "Genetika tidak bisa kita ubah dan lingkungan terkadang sulit dipengaruhi, sedangkan cara berpikir dan bertindak dapat kita atur. Rumusnya hanya menjumlahkan tiga faktor, tanpa menyebut faktor mana yang sumbangannya paling besar.",
+        "evidence_quote": "kita memiliki kendali atas **aktivitas yang disengaja** (cara berpikir dan bertindak)",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_model-kesejahteraan-perma-lima-pilar-menuju-kehidupan-yang-berkembang-flourishing.html": [
+      {
+        "question": "Mengapa Seligman beralih dari kebahagiaan ke kesejahteraan sebagai tujuan utama?",
+        "options": [
+          "Kebahagiaan terlalu bergantung pada keadaan di luar diri",
+          "Kata bahagia terlalu lekat dengan suasana hati ceria",
+          "Kebahagiaan terlalu berbeda artinya bagi setiap budaya",
+          "Kebahagiaan terlalu sulit diukur dengan cara ilmiah"
+        ],
+        "answer_index": 1,
+        "explanation": "Seseorang bisa tetap sejahtera meskipun sedang tidak tertawa atau tersenyum, dan hal itu tidak tertangkap oleh kata bahagia. Perasaan senang tetap mendapat tempat dalam PERMA sebagai emosi positif.",
+        "evidence_quote": "kata \"bahagia\" terlalu identik dengan suasana hati yang ceria semata",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengusulkan uang sebagai elemen keenam PERMA. Surveinya menunjukkan bahwa orang mengejar uang karena rumah, rasa aman, dan liburan yang bisa dibelinya. Kriteria mana yang belum terpenuhi?",
+        "options": [
+          "Menyumbang pada kesejahteraan",
+          "Dapat diukur terpisah dari elemen lain",
+          "Dapat diraih dengan usaha yang konsisten",
+          "Dipilih demi elemen itu sendiri"
+        ],
+        "answer_index": 3,
+        "explanation": "Elemen PERMA boleh menjadi sarana untuk hal lain, asalkan orang juga memilihnya demi elemen itu sendiri. Pada survei ini uang hanya dikejar sebagai sarana. Konsistensi usaha dibahas dalam pilar pencapaian dan tidak termasuk tiga kriteria.",
+        "evidence_quote": "Dipilih secara sukarela demi elemen itu sendiri, walaupun ia juga bisa menjadi sarana",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah sebulan, skor Relationships seseorang naik dari 3 ke 8, sedangkan empat skor PERMA lainnya tidak berubah. Bagaimana hasil ini sebaiknya dibaca?",
+        "options": [
+          "Tidak mungkin, karena kesejahteraan adalah rata-rata lima skor",
+          "Mungkin terjadi, karena tiap elemen diukur secara mandiri",
+          "Tidak mungkin, karena kelima elemen saling mendukung",
+          "Mungkin terjadi, karena Relationships elemen yang paling utama"
+        ],
+        "answer_index": 1,
+        "explanation": "Salah satu kriteria elemen PERMA ialah dapat didefinisikan dan diukur terpisah dari elemen lain. Elemen-elemen itu memang saling mendukung, tetapi dukungan itu tidak mengharuskan semua skor naik bersamaan.",
+        "evidence_quote": "Dapat didefinisikan serta diukur secara mandiri dari elemen lainnya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Emosi positif diumpamakan sebagai pupuk bagi tanaman. Apa yang dikatakan perumpamaan ini tentang hidup dengan sedikit emosi positif?",
+        "options": [
+          "Hidup tetap berjalan, tetapi kurang subur dan kurang tangguh",
+          "Hidup berhenti bertumbuh sampai emosi positifnya kembali",
+          "Hidup tetap berjalan sama suburnya selama maknanya jelas",
+          "Hidup tetap bertumbuh, tetapi lebih cepat kehilangan tujuan"
+        ],
+        "answer_index": 0,
+        "explanation": "Tanaman tetap bisa hidup tanpa tambahan pupuk. Dengan pupuk, ia tumbuh lebih rimbun, kokoh, dan tahan hama. Perumpamaan ini memberi emosi positif peran sebagai penguat, sehingga ketiadaannya tidak langsung menghentikan pertumbuhan.",
+        "evidence_quote": "Tanaman memang bisa tetap hidup tanpa tambahan pupuk, tetapi dengannya, ia tumbuh jauh lebih rimbun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Skor PERMA seseorang paling rendah pada Engagement. Langkah kecil mana yang paling langsung menyasar elemen itu?",
+        "options": [
+          "Menuntaskan satu tugas yang lama tertunda",
+          "Menekuni hobi selama 30 menit tanpa gawai",
+          "Menelepon teman dekat untuk menanyakan kabar",
+          "Menulis tiga hal yang disyukuri sebelum tidur"
+        ],
+        "answer_index": 1,
+        "explanation": "Engagement adalah keadaan terserap penuh dalam suatu kegiatan, jadi yang dibutuhkan ialah waktu fokus tanpa gangguan. Menulis syukur menyasar emosi positif, menuntaskan tugas menyasar pencapaian, dan menelepon teman menyasar hubungan.",
+        "evidence_quote": "Menyisihkan waktu 30 menit tanpa gawai untuk menekuni hobi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Situasi mana yang menunjukkan capitalization dalam pilar hubungan positif?",
+        "options": [
+          "Kamu dan temanmu bergantian menjaga anak ketika ada yang sakit",
+          "Kamu kehilangan pekerjaan dan temanmu menemani semalaman",
+          "Kamu datang ke acara alumni dan mendapat banyak kenalan baru",
+          "Kamu bercerita soal kelulusanmu dan temanmu ikut bersorak"
+        ],
+        "answer_index": 3,
+        "explanation": "Capitalization adalah berbagi kebahagiaan sehingga sukacita berlipat. Ditemani saat kehilangan pekerjaan atau saling membantu ketika ada yang sakit juga ciri hubungan sehat, tetapi perannya sebagai penopang di masa sulit.",
+        "evidence_quote": "melipatgandakan sukacita di kala senang melalui proses berbagi kebahagiaan (*capitalization*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Merawat anggota keluarga yang sakit dijadikan contoh untuk pilar Meaning. Apa yang ingin ditunjukkan dengan contoh seberat ini?",
+        "options": [
+          "Makna dalam keluarga lebih kuat daripada dalam pekerjaan",
+          "Makna menuntut pengorbanan demi orang terdekat",
+          "Makna berbeda dari rasa senang yang sesaat",
+          "Makna lahir dari pengalaman yang menyakitkan"
+        ],
+        "answer_index": 2,
+        "explanation": "Merawat orang sakit mungkin tidak memicu emosi positif secara instan, tetapi memberi arti yang menopang kepuasan hidup jangka panjang. Makna juga bisa ditemukan dalam pekerjaan, keyakinan spiritual, dan kegiatan amal, jadi penderitaan tidak menjadi syaratnya.",
+        "evidence_quote": "Makna memiliki dimensi yang berbeda dengan kebahagiaan sesaat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru punya empat kebiasaan di sekolah. Kebiasaan mana yang terutama merawat pilar Meaning?",
+        "options": [
+          "Mengingat bahwa muridnya kelak ikut menghidupi banyak keluarga",
+          "Merayakan setiap bab yang berhasil ia tuntaskan bersama kelasnya",
+          "Membuka kelas dengan berbagi satu hal yang disyukuri",
+          "Makan siang bersama rekan tanpa membahas nilai ujian"
+        ],
+        "answer_index": 0,
+        "explanation": "Makna muncul ketika pekerjaan terhubung dengan sesuatu yang lebih besar dari diri sendiri, di sini kehidupan orang lain di masa depan. Merayakan bab yang tuntas terasa berarti juga, tetapi yang dirawat adalah pilar pencapaian.",
+        "evidence_quote": "Menjadi bagian dari sesuatu yang lebih besar dari diri sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang berlatih piano setiap hari. Alasan siapa yang paling mencerminkan motivasi dalam pilar Accomplishment?",
+        "options": [
+          "Ia ingin larut bermain sampai lupa waktu",
+          "Ia ingin orang tuanya bangga melihat ia tampil",
+          "Ia ingin benar-benar menguasai sonata yang sulit",
+          "Ia ingin menjuarai lomba piano tingkat nasional"
+        ],
+        "answer_index": 2,
+        "explanation": "Pencapaian dalam PERMA didorong motivasi intrinsik, yaitu kepuasan menguasai suatu bidang (mastery). Menjuarai lomba terdengar seperti pencapaian, tetapi alasannya bertumpu pada pengakuan dari luar. Larut sampai lupa waktu adalah ciri pilar Engagement.",
+        "evidence_quote": "pengejaran target demi kepuasan menguasai suatu bidang (*mastery*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa A punya keterampilan 9 dan upaya 3. Siswa B punya keterampilan 5 dan upaya 6. Bagaimana pencapaian mereka menurut rumus pencapaian dalam PERMA?",
+        "options": [
+          "B lebih tinggi, 30 berbanding 27",
+          "B lebih tinggi, 6 berbanding 3",
+          "A lebih tinggi, 12 berbanding 11",
+          "A lebih tinggi, 9 berbanding 6"
+        ],
+        "answer_index": 0,
+        "explanation": "Pencapaian dihitung dengan mengalikan keterampilan dan upaya: 9 × 3 = 27 dan 5 × 6 = 30. Menjumlahkan kedua angka akan memenangkan A. Hasil kali ini menunjukkan bagaimana upaya yang lebih besar dapat mengimbangi keterampilan yang lebih rendah.",
+        "evidence_quote": "\\text{Pencapaian} = \\text{Keterampilan} \\times \\text{Upaya}",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_emosi-positif-dan-teori-broaden-and-build.html": [
+      {
+        "question": "Andai seseorang tidak bisa merasakan takut maupun marah. Kemampuan mana yang paling terganggu?",
+        "options": [
+          "Menerima sudut pandang baru dengan luwes",
+          "Memusatkan perhatian pada satu hal yang mendesak",
+          "Menghubungkan gagasan yang tampak asing",
+          "Merencanakan masa depan ketika keadaan sulit"
+        ],
+        "answer_index": 1,
+        "explanation": "Takut dan marah mengaktifkan respons fight-or-flight yang memusatkan perhatian pada ancaman. Karena itu emosi negatif tidak perlu dihapus. Tiga kemampuan lainnya berkaitan dengan emosi positif, misalnya merencanakan masa depan saat sulit yang didorong oleh harapan.",
+        "evidence_quote": "respons *fight-or-flight* aktif secara otomatis agar kamu fokus penuh menghadapi ancaman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kelompok A menyusun puzzle dengan perasaan tenang dan tertarik. Kelompok B menyusunnya dalam keadaan frustrasi. Apa yang diperkirakan teori broaden-and-build?",
+        "options": [
+          "A lebih mudah menangkap pola warna di seluruh meja",
+          "A lebih teliti memeriksa bentuk tiap kepingan satu per satu",
+          "B lebih sering memindahkan kepingan sampai ketemu yang pas",
+          "B lebih cepat selesai karena terpusat pada satu kepingan"
+        ],
+        "answer_index": 0,
+        "explanation": "Rasa tenang dan tertarik meluaskan pandangan, sehingga pola di seluruh meja terlihat. Fokus yang menyempit saat frustrasi terdengar menguntungkan, tetapi orang cenderung memaksakan satu kepingan ke tempat salah yang sama berulang-ulang.",
+        "evidence_quote": "pandanganmu meluas sehingga kamu dapat melihat pola warna di seluruh meja",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sekelompok remaja bermain futsal dengan gembira. Seminggu kemudian rasa gembiranya sudah lewat. Apa yang, menurut Fredrickson, dapat bertahan?",
+        "options": [
+          "Dorongan spontan untuk mencoba permainan baru",
+          "Kebugaran dan pertemanan yang ikut terbentuk",
+          "Sudut pandang luas yang terbuka selama bermain",
+          "Suasana hati yang lebih cerah daripada biasanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Efek pelebaran pikiran bersifat sementara, sedangkan sumber daya yang terkumpul selama itu bertahan lama. Sumber daya fisik dan sosial termasuk di dalamnya. Sudut pandang yang luas dan dorongan bermain berada di sisi yang sementara.",
+        "evidence_quote": "Efek pelebaran (*broaden*) dari emosi positif memang bersifat sementara, tetapi dampak jangka panjangnya bertahan lama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Fredrickson membagi sumber daya pribadi ke dalam empat kategori. Mana yang termasuk sumber daya intelektual?",
+        "options": [
+          "Kemampuan memecahkan masalah yang makin terasah",
+          "Kebiasaan meminta bantuan teman saat ada masalah",
+          "Keyakinan bahwa diri mampu mengatasi masalah",
+          "Ketangguhan untuk bangkit sesudah dilanda masalah"
+        ],
+        "answer_index": 0,
+        "explanation": "Pengetahuan dan kemampuan pemecahan masalah masuk kategori intelektual. Keyakinan diri (efikasi diri) dan ketangguhan digolongkan sebagai sumber daya psikologis, sedangkan jejaring dukungan termasuk sumber daya sosial.",
+        "evidence_quote": "Hal ini memperkaya pengetahuan sekaligus mengasah kemampuan pemecahan masalah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama 10 hari, orang pertama merasakan emosi positif berintensitas 8 pada dua hari saja dan 0 pada hari lainnya. Orang kedua merasakan intensitas 3 setiap hari. Siapa yang lebih banyak membangun sumber daya menurut model akumulasi?",
+        "options": [
+          "Orang kedua, 10 berbanding 2",
+          "Orang pertama, 80 berbanding 30",
+          "Orang kedua, 30 berbanding 16",
+          "Orang pertama, 8 berbanding 3"
+        ],
+        "answer_index": 2,
+        "explanation": "Model ini menjumlahkan emosi positif sepanjang waktu: 8 × 2 = 16 dan 3 × 10 = 30. Melihat puncaknya saja atau jumlah harinya saja belum cukup, karena intensitas dan frekuensi sama-sama dihitung.",
+        "evidence_quote": "melambangkan intensitas serta frekuensi emosi positif sepanjang rentang waktu tertentu",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Karena bersyukur, seseorang lebih peka lalu diam-diam membersihkan halaman tetangganya. Tetangga itu tidak tahu siapa yang melakukannya. Bagian mana dari spiral ke atas yang kehilangan pemicunya?",
+        "options": [
+          "Emosi positif baru dari relasi yang menguat",
+          "Dorongan melakukan tindakan baik kepada sesama",
+          "Meluasnya pikiran akibat rasa syukur di awal",
+          "Kepekaan terhadap peluang untuk membantu"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam siklus itu tindakan baik mempererat hubungan, lalu relasi yang makin kuat memicu emosi positif baru. Di sini tetangganya tidak tahu siapa yang menolong, sehingga hubungan mereka tidak ikut menguat. Tiga bagian lainnya sudah berlangsung.",
+        "evidence_quote": "Relasi yang semakin kuat memicu emosi positif baru, yang kemudian memutar kembali siklus ini",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di teras rumah, seseorang menikmati momen dan merasa utuh dengan dirinya. Ia tidak sedang ingin bermain atau mencari tahu apa pun. Dalam daftar Fredrickson, apa yang dibangun oleh emosi ini?",
+        "options": [
+          "Nilai spiritual dan koneksi universal",
+          "Ketabahan dan resiliensi",
+          "Keterampilan sosial dan fisik",
+          "Pandangan hidup yang jernih"
+        ],
+        "answer_index": 3,
+        "explanation": "Dorongan menikmati momen dan integrasi diri adalah ciri ketenangan, dan ketenangan membangun pandangan hidup yang jernih. Nilai spiritual dibangun oleh kekaguman, yang dorongannya merasa menjadi bagian dari sesuatu yang besar.",
+        "evidence_quote": "Dorongan untuk menikmati momen dan integrasi diri. | Pandangan hidup yang jernih.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sukacita dan minat sama-sama memperluas dorongan untuk bertindak. Apa beda arah dorongannya?",
+        "options": [
+          "Sukacita mengajak merencanakan, minat mengajak bermain",
+          "Sukacita mengajak menikmati momen, minat mengajak berkreasi",
+          "Sukacita mengajak bermain, minat mengajak menjelajah",
+          "Sukacita mengajak menjelajah, minat mengajak merencanakan"
+        ],
+        "answer_index": 2,
+        "explanation": "Sukacita memunculkan dorongan bermain dan berkreasi, sedangkan minat memunculkan dorongan mengeksplorasi dan belajar. Menikmati momen adalah dorongan khas ketenangan, dan merencanakan masa depan adalah dorongan khas harapan.",
+        "evidence_quote": "| **Minat (Interest)** | Dorongan untuk mengeksplorasi dan belajar.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah tim menemui jalan buntu dan suasananya tegang. Sebelum brainstorming, ketuanya meminta setiap orang berbagi satu pencapaian kecil. Apa gunanya bila dijelaskan dengan teori Fredrickson?",
+        "options": [
+          "Cara yang pernah berhasil jadi bisa ditiru tim",
+          "Anggota yang pendiam jadi terbiasa ikut bicara",
+          "Hambatan proyek jadi terlupakan untuk sementara",
+          "Fokus yang menyempit karena tekanan jadi melebar"
+        ],
+        "answer_index": 3,
+        "explanation": "Emosi positif meluaskan cara pandang, sehingga ide yang tersumbat bisa mengalir lagi. Karena itu ia ditempatkan sebelum ide dicari. Meniru cara yang berhasil terdengar berguna, tetapi yang bekerja dalam teori ini adalah emosinya.",
+        "evidence_quote": "Efek emosi positif ini meluaskan cara pandang anggota tim.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu mencatat emosinya setiap hari demi mengejar angka rasio positif dan negatif tertentu, yang ia yakini sebagai ambang flourishing. Informasi mana yang perlu ia ketahui?",
+        "options": [
+          "Ambang itu hanya berlaku bagi kelompok kerja",
+          "Dasar matematis ambang itu telah dibantah",
+          "Ambang itu sudah dihitung ulang dengan hasil pasti",
+          "Bantahan atas ambang itu menggugurkan teori Fredrickson"
+        ],
+        "answer_index": 1,
+        "explanation": "Losada Ratio pernah diajukan sebagai ambang batas, tetapi dasar matematisnya kemudian dibantah dan angkanya masih didiskusikan. Gagasan utama Fredrickson tetap berdiri: emosi positif meluaskan pikiran dan membangun sumber daya.",
+        "evidence_quote": "tetapi dasar matematisnya kemudian dibantah dan angkanya masih terus didiskusikan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_kekuatan-karakter-dan-kebajikan-via-strengths.html": [
+      {
+        "question": "VIA disebut antitesis dari DSM karena yang dipetakannya berlawanan. Dalam hal apa keduanya tetap serupa?",
+        "options": [
+          "Keduanya mengukur bakat yang dibawa sejak lahir",
+          "Keduanya mengklasifikasikan hal yang ada pada manusia",
+          "Keduanya menunjukkan kelemahan yang perlu dibenahi",
+          "Keduanya disusun oleh Peterson dan Seligman"
+        ],
+        "answer_index": 1,
+        "explanation": "DSM mengklasifikasikan gangguan mental, sedangkan VIA mengklasifikasikan kekuatan karakter. Bentuknya sama, isinya berlawanan. Peterson dan Seligman hanya disebut sebagai pencipta VIA, dan bakat bawaan dibedakan dari kekuatan karakter.",
+        "evidence_quote": "untuk mengklasifikasikan gangguan mental, Dr. Christopher Peterson dan Dr. Martin Seligman menciptakan klasifikasi **Values in Action (VIA)** sebagai antitesisnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam perumpamaan pohon, di mana letak Kemanusiaan dan Kebaikan Hati?",
+        "options": [
+          "Kemanusiaan di batang, Kebaikan Hati di dahan",
+          "Kemanusiaan dan Kebaikan Hati sama-sama di dahan",
+          "Kemanusiaan di dahan, Kebaikan Hati di batang",
+          "Kemanusiaan dan Kebaikan Hati sama-sama di batang"
+        ],
+        "answer_index": 0,
+        "explanation": "Kemanusiaan adalah salah satu dari enam kebajikan, yaitu nilai universal yang menjadi akar dan batang. Kebaikan Hati adalah satu dari 24 kekuatan karakter, yaitu dahan yang mewujudkan kebajikan itu dalam interaksi sehari-hari.",
+        "evidence_quote": "cara-cara spesifik yang kita pilih untuk mengekspresikan kebajikan tersebut dalam interaksi sehari-hari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ketekunan digolongkan sebagai kekuatan karakter, sedangkan perfect pitch digolongkan sebagai bakat. Apa dasar pembedaan itu?",
+        "options": [
+          "Ketekunan terlihat dalam hubungan dengan orang lain",
+          "Ketekunan lebih sering membawa keberhasilan",
+          "Ketekunan melibatkan kehendak dan bisa dilatih",
+          "Ketekunan dihargai di hampir semua budaya"
+        ],
+        "answer_index": 2,
+        "explanation": "Kekuatan karakter menuntut peran kehendak dan keputusan moral, serta bisa diperkuat seiring waktu. Bakat biasanya bawaan dan bekerja otomatis. Dihargai hampir semua budaya adalah ciri kebajikan, dan hal itu tidak dipakai untuk memisahkan kekuatan dari bakat.",
+        "evidence_quote": "menuntut peran kehendak dan keputusan moral kita. Kekuatan ini bisa kita latih dan perkuat seiring waktu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum memihak dalam pertengkaran dua temannya, seseorang mendengar kedua cerita dan menahan diri untuk menyimpulkan. Kekuatan karakter VIA mana yang paling tampak?",
+        "options": [
+          "Kecerdasan Sosial",
+          "Keterbukaan Pikiran",
+          "Perspektif",
+          "Pengampunan"
+        ],
+        "answer_index": 1,
+        "explanation": "Memeriksa sesuatu dari berbagai sudut dan tidak terburu-buru menyimpulkan adalah ciri Keterbukaan Pikiran. Perspektif terdengar mirip, tetapi dalam VIA artinya mampu memberi nasihat bijak dan melihat gambaran besar kehidupan.",
+        "evidence_quote": "Memeriksa segala sesuatu dari berbagai sudut pandang; tidak terburu-buru mengambil kesimpulan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengampunan, Kerendahan Hati, dan Kehati-hatian berada dalam satu kebajikan yang sama. Apa benang merah ketiganya?",
+        "options": [
+          "Menjaga hubungan dekat dengan orang lain",
+          "Menguatkan kemauan saat menghadapi hambatan",
+          "Menjadi dasar kehidupan komunitas yang sehat",
+          "Melindungi diri dari perilaku berlebihan"
+        ],
+        "answer_index": 3,
+        "explanation": "Ketiganya masuk Kesederhanaan (Temperance), kelompok kekuatan yang menahan kita dari sikap berlebihan. Pengampunan memang menyangkut orang lain, tetapi kelompok Kemanusiaan berisi kapasitas mencintai, kebaikan hati, dan kecerdasan sosial.",
+        "evidence_quote": "Kekuatan yang melindungi kita dari perilaku berlebihan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang memimpin rapat dengan rapi dan sering dipuji. Namun, setiap selesai memimpin ia letih dan merasa sedang memainkan peran. Apakah Kepemimpinan termasuk kekuatan utamanya (signature strength)?",
+        "options": [
+          "Ya, sebab letih wajar muncul setelah mengurus banyak orang",
+          "Belum, sebab ciri esensial dan pengisi energinya tidak ada",
+          "Ya, sebab kekuatan utama tampak dari hal yang paling dikuasai",
+          "Belum, sebab ia perlu memimpin lebih sering sampai terbiasa"
+        ],
+        "answer_index": 1,
+        "explanation": "Kekuatan utama terasa sebagai diri yang sebenarnya, mengalir tanpa paksaan, dan mengisi kembali semangat. Terampil dan dipuji tidak termasuk kriterianya, jadi seseorang bisa mahir dalam hal yang tidak mewakili dirinya.",
+        "evidence_quote": "Alih-alih membuat letih, menggunakannya justru mengisi kembali daya hidup dan semangatmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kekuatan utama seseorang adalah Rasa Syukur. Rencana sepekan mana yang mengikuti strategi \"cara baru\"?",
+        "options": [
+          "Setiap hari berlatih satu kekuatan lain yang belum dikuasai",
+          "Setiap hari memilih kekuatan yang berbeda dari daftar VIA",
+          "Setiap hari menulis tiga hal yang disyukuri di buku harian",
+          "Setiap hari menyatakan syukur dengan bentuk yang berbeda"
+        ],
+        "answer_index": 3,
+        "explanation": "Strategi ini memilih satu kekuatan utama lalu memakainya dengan cara baru setiap hari selama seminggu. Menulis syukur tiap hari memang memakai kekuatannya, tetapi caranya sama terus. Dua rencana lain berpindah ke kekuatan yang berbeda.",
+        "evidence_quote": "menggunakannya dengan **cara baru** setiap hari selama satu minggu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hasil tes menunjukkan Kepemimpinan seseorang sangat kuat, tetapi ia belum memakainya untuk melayani apa pun. Menurut rumus kepuasan, berapa sumbangan kekuatan itu?",
+        "options": [
+          "Tetap besar, sebab nilai kekuatannya memang sudah tinggi",
+          "Sedang, sebab kekuatan dirata-ratakan dengan penggunaannya",
+          "Nol, sebab kekuatan dikalikan dengan penggunaannya",
+          "Setengah, sebab satu dari dua unsurnya sudah tersedia"
+        ],
+        "answer_index": 2,
+        "explanation": "Kepuasan digambarkan sebagai jumlah dari kekuatan × penggunaan dalam pelayanan. Bila penggunaannya nol, hasil kalinya juga nol, sebesar apa pun kekuatannya. Rumus sederhana ini adalah ilustrasi bahwa mengetahui kekuatan saja belum cukup.",
+        "evidence_quote": "\\text{Kepuasan} \\approx \\sum (\\text{Kekuatan} \\times \\text{Penggunaan dalam Pelayanan})",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang petugas arsip jenuh, dan tes VIA menunjukkan kekuatan utamanya Kreativitas. Ia ingin keterlibatannya dalam pekerjaan naik tanpa mengubah uraian tugas resminya. Langkah mana yang paling sesuai?",
+        "options": [
+          "Merancang sistem label baru untuk arsip yang ia kelola",
+          "Mengikuti kelas melukis yang ia sukai setiap akhir pekan",
+          "Menata arsip lebih teliti dengan aturan yang sudah ada",
+          "Menuntaskan arsip lebih cepat supaya sempat beristirahat"
+        ],
+        "answer_index": 0,
+        "explanation": "Kekuatan utama bisa dipakai di dalam tugas yang ada, seperti manajer proyek yang mengganti spreadsheet kaku dengan papan visualisasi rancangannya. Kelas melukis juga memakai kreativitas, tetapi pekerjaan hariannya tetap sama.",
+        "evidence_quote": "Budi mulai menerapkan kekuatannya tanpa mengubah deskripsi pekerjaan resminya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang tenaga penjualan pandai berbicara, tetapi lemah menulis laporan. Setahun penuh ia hanya melatih tulisannya. Hasil apa yang paling sesuai dengan gagasan tentang kelemahan dan kekuatan?",
+        "options": [
+          "Laporannya tetap bermasalah, karena kelemahan sulit diperbaiki",
+          "Laporannya menjadi keunggulan baru yang melampaui cara bicaranya",
+          "Laporannya tidak lagi bermasalah, tetapi keunggulannya belum terbangun",
+          "Laporannya membaik, dan cara bicaranya ikut terangkat menjadi unggul"
+        ],
+        "answer_index": 2,
+        "explanation": "Memperbaiki kelemahan berguna karena mencegah kegagalan, sedangkan keunggulan lahir dari membangun kekuatan. Kekuatannya adalah berbicara, dan itu tidak ia latih selama setahun.",
+        "evidence_quote": "Memperbaiki kelemahan memang mencegah kegagalan, tetapi membangun kekuatanlah yang melahirkan keunggulan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_konsep-flow-pengalaman-optimal.html": [
+      {
+        "question": "Seorang perenang tidak lagi memeriksa ayunan lengannya satu per satu. Gerakannya berjalan begitu saja. Elemen flow mana yang paling tepat menggambarkannya?",
+        "options": [
+          "Kejelasan tujuan yang dikejar",
+          "Lumpuhnya kritik internal",
+          "Umpan balik yang langsung",
+          "Menyatunya tindakan dan kesadaran"
+        ],
+        "answer_index": 3,
+        "explanation": "Hilangnya jarak antara pelaku dan aktivitas membuat orang mengalir tanpa menganalisis setiap gerakan. Lumpuhnya kritik internal menyangkut hal lain, yaitu diamnya suara yang meragukan kemampuan diri.",
+        "evidence_quote": "Kamu mengalir bersama apa yang sedang dikerjakan tanpa menganalisis setiap gerakan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang kiper merasa bola melambat sehingga ia sempat bereaksi. Temannya berkata itu tidak mungkin flow, sebab flow membuat waktu terasa cepat. Apa tanggapan yang tepat?",
+        "options": [
+          "Waktu terasa lambat bila tantangannya terlalu ringan",
+          "Dalam flow, waktu bisa terasa cepat atau lambat",
+          "Waktu terasa lambat menandakan ia sedang cemas",
+          "Rasa waktu baru berubah setelah flow berakhir"
+        ],
+        "answer_index": 1,
+        "explanation": "Distorsi waktu berjalan dua arah: beberapa jam bisa berlalu layaknya menit, dan detik-detik penting bisa terasa melambat. Perlambatan itu membantu orang merespons dengan presisi, seperti yang dialami sang kiper.",
+        "evidence_quote": "detik-detik penting terasa melambat agar kamu bisa merespons dengan presisi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat pernyataan berikut datang dari orang yang sedang flow. Pernyataan mana yang menunjukkan sifat autotelik?",
+        "options": [
+          "\"Aku yakin bisa mengarahkan bagaimana ini akan berakhir\"",
+          "\"Aku sudah tahu apa yang harus kukerjakan setelah ini\"",
+          "\"Aku tetap mengerjakannya meski tidak ada yang melihat hasilnya\"",
+          "\"Aku langsung tahu begitu ada langkah yang meleset\""
+        ],
+        "answer_index": 2,
+        "explanation": "Autotelik berarti prosesnya sendiri sudah memuaskan, tanpa menunggu uang atau pujian. Pernyataan lain juga elemen flow, yaitu umpan balik langsung, kendali penuh, dan kejelasan tujuan.",
+        "evidence_quote": "Kamu melakukannya karena prosesnya sendiri memberikan kepuasan mendalam, tanpa menunggu imbalan eksternal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada skala 1 sampai 10, tantangan sebuah tugas bernilai 2 dan keterampilan orangnya juga 2. Kondisi mental apa yang diperkirakan model kuadran?",
+        "options": [
+          "Apati, karena keduanya rendah",
+          "Flow, karena keduanya seimbang",
+          "Kecemasan, karena keterampilannya kurang",
+          "Relaksasi, karena tugasnya ringan"
+        ],
+        "answer_index": 0,
+        "explanation": "Keseimbangan saja belum cukup. Flow terbentuk saat tantangan dan keterampilan sejajar pada level yang cukup tinggi. Bila keduanya rendah, hasilnya apati, sedangkan relaksasi membutuhkan keterampilan yang tinggi.",
+        "evidence_quote": "Tantangan rendah dan keterampilan rendah (misalnya menonton televisi tanpa minat).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemandu wisata hafal rutenya sampai bosan. Perubahan mana yang paling mungkin membawanya ke arah flow?",
+        "options": [
+          "Mengambil rute baru yang menuntut seluruh keahliannya",
+          "Memecah rute lama menjadi beberapa bagian yang lebih pendek",
+          "Berlatih lagi pada rute lama supaya makin lancar",
+          "Memberi jeda lebih panjang di antara dua tur"
+        ],
+        "answer_index": 0,
+        "explanation": "Bosan muncul karena keterampilan melampaui tantangan, jadi tantangannya yang perlu dinaikkan. Memecah tugas menjadi bagian kecil cocok untuk keadaan sebaliknya, saat tugas terlalu berat, sedangkan latihan tambahan justru memperlebar jarak.",
+        "evidence_quote": "memecah tugas berat menjadi bagian kecil atau menaikkan standar kesulitan saat mulai terbiasa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa yang diduga terjadi pada otak saat flow menurut hipotesis transient hypofrontality?",
+        "options": [
+          "Aktivitas area evaluasi diri menurun untuk sementara",
+          "Aktivitas area evaluasi diri menurun menetap karena terlatih",
+          "Aktivitas area evaluasi diri meningkat agar fokus terjaga",
+          "Aktivitas seluruh otak menurun sehingga tubuh lebih rileks"
+        ],
+        "answer_index": 0,
+        "explanation": "Transient berarti sementara, hypo berarti menurun, dan frontality merujuk pada prefrontal cortex. Area itu mengurus analisis, perencanaan, dan kritik diri. Bagian otak inilah yang beristirahat sejenak, sehingga keraguan diri tidak menghambat.",
+        "evidence_quote": "bagian otak yang berfungsi mengkritik diri sendiri ini beristirahat sejenak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu belajar mulai pukul 19.00. Ponselmu berdering pukul 19.10, 19.20, dan 19.30, lalu senyap. Dengan perkiraan waktu adaptasi 15 hingga 20 menit, kapan flow paling awal mungkin tercapai?",
+        "options": [
+          "Sekitar pukul 19.30 sampai 19.35",
+          "Sekitar pukul 20.15 sampai 20.30",
+          "Sekitar pukul 19.15 sampai 19.20",
+          "Sekitar pukul 19.45 sampai 19.50"
+        ],
+        "answer_index": 3,
+        "explanation": "Setiap dering dapat mengembalikan proses adaptasi ke titik awal, jadi hitungannya dimulai lagi pada pukul 19.30. Menghitung sejak pukul 19.00 mengabaikan dering itu, dan potongan fokus di antara dering tidak dijumlahkan.",
+        "evidence_quote": "Setiap dering atau notifikasi ponsel dapat mengembalikan proses adaptasi ini ke titik awal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang programmer memakai pengujian otomatis yang menunjukkan syarat mana yang gagal. Jika hasil uji itu baru keluar besok, elemen flow mana yang paling dulu hilang?",
+        "options": [
+          "Kendali penuh",
+          "Sifat autotelik",
+          "Kejelasan tujuan",
+          "Umpan balik"
+        ],
+        "answer_index": 3,
+        "explanation": "Pengujian otomatis memberi tahu saat itu juga apakah langkahnya sudah tepat, dan itulah yang menjaganya di saluran flow. Tujuannya sendiri tetap jelas walau hasil uji terlambat, sebab syarat yang harus dipenuhi tidak berubah.",
+        "evidence_quote": "Umpan balik instan inilah yang menjaganya tetap berada di saluran *flow* tanpa terdistraksi",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang penjahit punya waktu luang di hari Minggu. Berdasarkan temuan Csikszentmihalyi, kegiatan mana yang paling berpeluang memberinya kepuasan tertinggi?",
+        "options": [
+          "Merapikan sisa kain menurut warna dan ukurannya",
+          "Menjahit baju model lama yang sudah ia hafal betul",
+          "Mengerjakan pola sulit yang hanya bisa ia ikuti dengan fokus penuh",
+          "Menonton peragaan busana kesukaannya sambil bersantai"
+        ],
+        "answer_index": 2,
+        "explanation": "Kepuasan tertinggi datang dari keterlibatan aktif dalam tantangan yang menuntut fokus penuh. Menonton adalah relaksasi pasif. Menjahit model yang sudah hafal memang aktif, tetapi tantangannya sudah rendah, begitu pula merapikan kain.",
+        "evidence_quote": "kepuasan hidup tertinggi datang dari keterlibatan aktif dalam tantangan yang menuntut fokus penuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengejar tenggat selama enam jam sampai lupa waktu. Begitu selesai, ia merasa sangat terkuras secara emosional. Kesimpulan mana yang paling tepat?",
+        "options": [
+          "Lebih mungkin flow, karena lupa waktu adalah cirinya",
+          "Lebih mungkin stres, karena flow terasa menyegarkan",
+          "Lebih mungkin flow, karena tantangan tinggi menguras emosi",
+          "Lebih mungkin apati, karena semangatnya habis sesudahnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Lupa waktu memang salah satu elemen flow, tetapi keterlibatan dalam flow menyenangkan dan menyegarkan. Sangat lelah secara emosional sesudahnya lebih mengarah ke kecemasan atau stres. Kelelahan yang berlarut tetap perlu dibicarakan dengan tenaga profesional.",
+        "evidence_quote": "kamu merasa sangat lelah secara emosional atau mental, kemungkinan besar yang kamu alami adalah kecemasan atau stres",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_growth-mindset-rahasia-di-balik-potensi-tanpa-batas.html": [
+      {
+        "question": "Atasan memberi kritik yang tajam dan berguna. Empat karyawan menanggapinya dengan cara berbeda. Tanggapan mana yang paling mencerminkan fixed mindset?",
+        "options": [
+          "Meminta contoh, karena belum paham apa yang dimaksud",
+          "Kecewa sepanjang sore, lalu membenahi bagian yang dikritik",
+          "Berterima kasih dengan sopan, lalu meneruskan cara lamanya",
+          "Memilih satu masukan dulu, karena belum sanggup semuanya"
+        ],
+        "answer_index": 2,
+        "explanation": "Fixed mindset cenderung mengabaikan kritik yang berguna, dan sikap sopan tidak mengubah hal itu. Growth mindset terlihat dari kritik yang dipakai untuk perbaikan, walaupun orangnya sempat kecewa atau mulai dari satu masukan.",
+        "evidence_quote": "Mengabaikan kritik yang berguna atau merasa terancam.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam growth mindset, kemampuan diibaratkan otot yang bisa terasa pegal. Dalam kegiatan belajar, pengalaman mana yang paling sepadan dengan rasa pegal itu?",
+        "options": [
+          "Rasa malu karena jawabannya ditertawakan teman",
+          "Rasa sulit saat mengerjakan soal yang menantang",
+          "Rasa puas setelah nilai ujiannya diumumkan",
+          "Rasa jenuh karena mengulang soal yang sudah dikuasai"
+        ],
+        "answer_index": 1,
+        "explanation": "Pegal muncul setelah otot berlatih menghadapi tantangan, dan dibaca sebagai tanda bertumbuh. Jenuh karena soal yang sudah dikuasai juga tidak nyaman, tetapi di sana tidak ada tantangan. Pada perumpamaan patung, kerusakan justru dianggap permanen.",
+        "evidence_quote": "rasa pegal itu menandakan bahwa ototmu sedang bertumbuh menjadi lebih kuat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa menyembunyikan jam belajarnya dari teman-teman. \"Kalau mereka tahu aku belajar sekeras ini, ketahuan aku sebenarnya tidak pintar,\" katanya. Ciri fixed mindset mana yang tampak?",
+        "options": [
+          "Merasa terancam oleh kesuksesan teman-temannya",
+          "Menghindari tantangan yang mungkin gagal ia lewati",
+          "Cepat menyerah ketika menghadapi kesulitan",
+          "Memandang usaha sebagai hal yang memalukan"
+        ],
+        "answer_index": 3,
+        "explanation": "Baginya, belajar keras menandakan kurangnya kemampuan, sehingga usaha perlu disembunyikan. Dalam growth mindset, usaha dilihat sebagai jalan menuju penguasaan. Kata-katanya menyoal kerja kerasnya sendiri, sedangkan tantangan dan kesuksesan teman tidak ia singgung.",
+        "evidence_quote": "Menganggap usaha sebagai hal yang sia-sia atau memalukan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa belajar empat jam setiap hari selama dua bulan dengan cara membaca ulang yang sama. Nilainya tidak bergerak. Dalam rumus kapasitas intelektual, faktor mana yang paling pantas ia periksa?",
+        "options": [
+          "Strateginya",
+          "Usahanya",
+          "Konsistensinya",
+          "Bakat awalnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Empat jam sehari menunjukkan usaha, dan dua bulan tanpa putus menunjukkan konsistensi. Yang tersisa adalah strategi, yang selama ini tidak berubah. Bakat awal tidak termasuk faktor dalam rumus tersebut.",
+        "evidence_quote": "pertumbuhan kapasitas ini sebagai fungsi dari usaha, strategi, dan konsistensi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perubahan apa di otak yang dipakai sebagai alasan ilmiah bahwa berlatih dapat meningkatkan kemampuan?",
+        "options": [
+          "Sambungan antarneuron menguat dan bekerja lebih cepat",
+          "Sambungan antarneuron tetap, tetapi dipakai lebih sering",
+          "Jumlah neuron bertambah sebanding dengan lamanya latihan",
+          "Ukuran tiap neuron membesar seperti serat otot"
+        ],
+        "answer_index": 0,
+        "explanation": "Belajar hal baru membentuk koneksi baru, dan latihan membuat sinapsis, yaitu jembatan antarneuron, lebih kuat serta lebih cepat. Perumpamaan otot menggambarkan kemampuan yang bertumbuh setelah ditantang, sedangkan perubahan yang dijelaskan di otak terletak pada koneksinya.",
+        "evidence_quote": "Ketika kamu berlatih, \"jembatan\" antarneuron (sinapsis) menjadi lebih kuat dan lebih cepat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana kegagalan dapat berujung pada kelumpuhan emosional dalam fixed mindset?",
+        "options": [
+          "Kegagalan disembunyikan dari orang lain sampai menumpuk",
+          "Target berikutnya dipasang terlalu tinggi untuk menebus",
+          "Satu kejadian berubah menjadi label tentang diri",
+          "Penyebab kegagalan dicari terlalu lama dan terlalu rinci"
+        ],
+        "answer_index": 2,
+        "explanation": "\"Aku gagal dalam ujian\" bergeser menjadi \"Aku adalah produk gagal\". Yang dinilai lalu seluruh diri, padahal yang terjadi hanya satu peristiwa. Mencari penyebabnya dengan mengevaluasi strategi justru respons khas growth mindset.",
+        "evidence_quote": "Dalam *fixed mindset*, kegagalan berubah menjadi label identitas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat karyawan mendapat proyek dengan teknologi yang asing bagi mereka. Perilaku siapa yang paling mencerminkan fixed mindset?",
+        "options": [
+          "Ia mengulang bagian yang gagal dengan pendekatan yang berbeda",
+          "Ia mengaku belum paham dan menanyakan hal dasar kepada senior",
+          "Ia mengikuti kursus daring dulu sehingga awal kerjanya lambat",
+          "Ia rajin menuntaskan bagian yang ia kuasai dan menunda yang sulit"
+        ],
+        "answer_index": 3,
+        "explanation": "Tetap sibuk di wilayah aman dapat menjadi cara menghindari risiko terlihat tidak kompeten. Mengaku belum paham atau mulai dengan lambat bisa terlihat lemah, padahal keduanya bagian dari mempelajari hal baru.",
+        "evidence_quote": "Ia cenderung mengerjakan bagian yang ia kuasai saja dan menunda bagian yang sulit.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sekolah di Chicago mengganti nilai \"Gagal\" dengan \"Not Yet\" bagi siswa yang tidak lulus. Apa yang terutama ingin diubah dengan pergantian itu?",
+        "options": [
+          "Jumlah kesempatan siswa mengulang ujiannya",
+          "Cara siswa memandang posisinya dalam belajar",
+          "Batas nilai yang harus dicapai untuk lulus",
+          "Penilaian orang tua terhadap mutu sekolah"
+        ],
+        "answer_index": 1,
+        "explanation": "Siswa itu tetap belum lulus. Yang berbeda adalah maknanya: \"Gagal\" terasa seperti akhir, sedangkan \"Belum\" memberi tahu bahwa ia sedang berada di sebuah lintasan belajar yang masih harus ditempuh.",
+        "evidence_quote": "kamu tahu bahwa kamu sedang berada di sebuah lintasan belajar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rekanmu menyelesaikan desain poster yang rumit. Pujian mana yang paling mendukung growth mindset?",
+        "options": [
+          "\"Posternya paling rapi di antara karya semua tim tahun ini\"",
+          "\"Beberapa rancangan awalmu membantu menemukan bentuk ini\"",
+          "\"Kamu cepat sekali menyelesaikannya, padahal desainnya rumit\"",
+          "\"Seleramu soal warna memang istimewa sejak dulu, hasilnya terlihat\""
+        ],
+        "answer_index": 1,
+        "explanation": "Pujian sebaiknya menyoroti usaha dan strategi, di sini mencoba beberapa rancangan. Pujian tentang selera menempelkan label bakat, sedangkan pujian tentang kerapian dan kecepatan menilai hasil tanpa menyebut proses yang ditempuh.",
+        "evidence_quote": "Latih dirimu untuk menghargai usaha dan strategi yang diambil.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang juru masak membuat empat kesalahan bulan ini. Mana yang paling pantas disebut kesalahan yang bernilai?",
+        "options": [
+          "Saus pecah saat ia mengolahnya dengan teknik yang belum pernah ia pakai",
+          "Pesanan tertukar saat ia menyajikannya tanpa membaca catatan pelayan",
+          "Sup keasinan saat ia menakar garam sambil mengobrol dengan rekannya",
+          "Nasi gosong saat ia memasaknya tanpa memasang pengatur waktu seperti biasa"
+        ],
+        "answer_index": 0,
+        "explanation": "Kesalahan bernilai lahir dari keberanian mencoba sesuatu yang baru dan menantang. Tiga kejadian lainnya muncul pada pekerjaan yang sudah biasa dan lebih dekat dengan kecerobohan, yang tidak dihitung sebagai kesalahan bernilai.",
+        "evidence_quote": "Kesalahan yang bernilai lahir dari keberanian mencoba sesuatu yang baru dan menantang.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_resiliensi-dan-pertumbuhan-pasca-trauma-seni-menemukan-kekuatan-dalam-retakan.html": [
+      {
+        "question": "Resiliensi diumpamakan sebagai pegas yang ditekan kuat. Bagian mana dari pegas itu yang mewakili resiliensi?",
+        "options": [
+          "Kekakuan yang membuat bentuknya tetap selama ditekan",
+          "Dorongan yang bertambah besar setiap kali pegas ditekan",
+          "Daya yang mengembalikan bentuknya setelah tekanan dilepas",
+          "Kemampuan menahan tekanan yang sama untuk waktu lama"
+        ],
+        "answer_index": 2,
+        "explanation": "Pegas dalam perumpamaan ini memang berubah bentuk saat ditekan. Yang disebut resiliensi adalah kelenturan untuk pulih sesudahnya. Kekakuan menggambarkan orang yang tidak goyah, padahal orang yang resilien tetap merasakan tekanannya.",
+        "evidence_quote": "Resiliensi adalah daya lentur yang membuat pegas kembali ke bentuk semula saat tekanan dilepaskan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang sama-sama sedih dan cemas setelah usahanya tutup. Hanya satu yang digambarkan resilien. Apa pembedanya?",
+        "options": [
+          "Kecemasannya lebih ringan sejak awal",
+          "Perasaannya lebih jarang ia ceritakan",
+          "Kesedihannya lebih cepat menghilang",
+          "Kegiatan sehari-harinya tetap bisa berjalan"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang yang resilien tetap merasakan sakit, sedih, atau cemas. Pembedanya adalah kemampuan mengelola rasa itu sehingga fungsi hidup sehari-hari tidak lumpuh. Seberapa ringan kesedihannya atau seberapa cepat hilangnya tidak dijadikan ukuran.",
+        "evidence_quote": "Perbedaannya terletak pada kemampuan mereka mengelola rasa sakit itu, sehingga tidak sampai melumpuhkan fungsi hidup sehari-hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berkata, 'Aku tidak bisa mencegah kantorku tutup, tetapi langkahku sesudah ini aku yang tentukan.' Faktor pembentuk resiliensi mana yang paling tampak?",
+        "options": [
+          "Efikasi diri",
+          "Optimisme realistis",
+          "Regulasi emosi",
+          "Hubungan suportif"
+        ],
+        "answer_index": 0,
+        "explanation": "Efikasi diri di sini berarti percaya bahwa kita memegang kendali atas cara merespons situasi. Optimisme realistis berbicara tentang cara memandang masalahnya, yaitu sementara dan spesifik, sedangkan kalimat itu tidak menilai berapa lama atau seluas apa masalahnya.",
+        "evidence_quote": "Rasa percaya bahwa kita memiliki kendali atas cara kita merespons situasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang bercerita tentang keadaannya setahun setelah masa yang berat. Pada cerita mana istilah Post-Traumatic Growth (PTG) paling pas dipakai?",
+        "options": [
+          "Ia bekerja lagi dengan ritme seperti sebelum krisis",
+          "Ia bisa menenangkan diri saat kabar buruk datang",
+          "Ia lebih peka pada orang yang terluka daripada dulu",
+          "Ia tetap mengurus rumah selama masa sedihnya"
+        ],
+        "answer_index": 2,
+        "explanation": "PTG menggambarkan perubahan positif yang melampaui kondisi awal, dan empati yang menguat termasuk salah satu domainnya. Kembali ke ritme lama, tetap berfungsi, dan mampu menenangkan diri menggambarkan resiliensi. Perubahan seperti PTG tidak terjadi secara otomatis setelah trauma.",
+        "evidence_quote": "Muncul rasa empati yang lebih kuat terhadap sesama yang juga sedang terluka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah melewati masa sulit, seseorang kembali ke pekerjaan lamanya. Kini ia menyisihkan waktu untuk sarapan tenang di teras, yang dulu ia lewatkan demi pekerjaan. Domain pertumbuhan mana dari Tedeschi dan Calhoun yang paling tepat?",
+        "options": [
+          "Kesadaran akan kekuatan diri sendiri",
+          "Apresiasi hidup yang lebih mendalam",
+          "Transformasi spiritual atau eksistensial",
+          "Terbukanya kemungkinan baru dalam hidup"
+        ],
+        "answer_index": 1,
+        "explanation": "Prioritasnya bergeser, dan hal sederhana yang dulu terabaikan kini berharga. Kemungkinan baru terdengar dekat, tetapi domain itu berisi keberanian seperti berganti karier, padahal pekerjaannya tetap sama. Perubahan seperti ini tidak datang otomatis setelah trauma.",
+        "evidence_quote": "Prioritas bergeser, dan hal-hal sederhana yang dulu terabaikan kini terasa berharga.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Secara sederhana, PTG digambarkan sebagai tantangan berat dikali pemrosesan kognitif deliberat. Gagasan apa yang ditangkap oleh bentuk perkalian itu?",
+        "options": [
+          "Tantangan saja tidak menghasilkan pertumbuhan bila tidak diproses secara sadar",
+          "Tantangan yang lebih berat membuat orang lebih banyak memprosesnya secara sadar",
+          "Tantangan dan pemrosesannya sama-sama mereda seiring berjalannya waktu",
+          "Pemrosesan yang lebih dalam membuat tantangannya terasa lebih ringan"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam perkalian, satu faktor yang nol membuat hasilnya nol. Ini sejalan dengan gagasan bahwa trauma tidak otomatis membuat seseorang tumbuh. Rumusnya tidak menyatakan bahwa salah satu faktor memperbesar atau memperkecil faktor yang lain.",
+        "evidence_quote": "Tanpa proses itu, trauma tidak otomatis membuat seseorang tumbuh.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua orang sama-sama sering memikirkan peristiwa berat yang mereka alami. Pada orang kedua, hal itu disebut pemrosesan kognitif deliberat, sedangkan pada orang pertama disebut rumination. Apa ciri orang kedua?",
+        "options": [
+          "Ia memikirkannya pada jam yang sudah ditentukan",
+          "Ia sengaja mencari arti kejadian itu baginya",
+          "Ia mengingat urutan kejadiannya dengan lebih rinci",
+          "Ia lebih sering mengalihkan pikirannya ke hal lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Pemrosesan deliberat adalah upaya sadar memikirkan makna kejadian, sedangkan rumination berputar dan buntu. Mengingat dengan rinci saja belum mengolah maknanya. Bila pikiran terus berputar dan terasa berat, bicarakan dengan tenaga profesional.",
+        "evidence_quote": "merupakan upaya sadar untuk memikirkan makna kejadian tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Latihan reframing mengganti pertanyaan yang berputar di kepala saat keadaan sulit. Pergeseran mana yang dilatih?",
+        "options": [
+          "Dari menanyakan perasaan ke menanyakan fakta",
+          "Dari menanyakan sebab ke menanyakan jalan keluar",
+          "Dari menanyakan diri ke menanyakan nasib orang lain",
+          "Dari menanyakan sebab ke menanyakan pelajaran"
+        ],
+        "answer_index": 3,
+        "explanation": "Pertanyaan 'mengapa nasib buruk ini menimpaku' diganti dengan 'pelajaran apa yang bisa kuambil'. Mencari jalan keluar terdengar dekat, tetapi yang diubah di sini adalah narasi tentang kejadiannya.",
+        "evidence_quote": "ganti sudut pandang dengan bertanya, *'Pelajaran apa yang bisa kuambil dari situasi ini?'*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Metode menulis ekspresif dari James Pennebaker dikatakan membantu. Lewat proses apa?",
+        "options": [
+          "Ingatan yang hilang muncul lagi dan tercatat lebih lengkap",
+          "Emosi yang kuat menjadi tumpul karena diulang setiap hari",
+          "Emosi yang kusut tersusun menjadi cerita yang lebih runtut",
+          "Pikiran yang mengganggu tergantikan oleh rencana yang jelas"
+        ],
+        "answer_index": 2,
+        "explanation": "Menumpahkan perasaan ke tulisan membantu otak mengurai emosi menjadi struktur yang lebih mudah dipahami. Tulisannya berisi perasaan terdalam, jadi rencana tidak menjadi sasarannya. Kalau bebannya terasa berat, bicarakan juga dengan tenaga profesional.",
+        "evidence_quote": "Proses ini membantu otak mengurai emosi yang kusut menjadi struktur cerita yang lebih teratur dan mudah dipahami.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam contoh respons yang resilien terhadap kehilangan pekerjaan, apa yang terjadi lebih dulu sebelum orang itu menghubungi relasi profesionalnya?",
+        "options": [
+          "Dukungan temannya terkumpul",
+          "Emosinya mereda",
+          "Penyebab pemecatannya dipahami",
+          "Arah karier barunya jelas"
+        ],
+        "answer_index": 1,
+        "explanation": "Ia tetap merasakan kesedihan dan kecemasan yang wajar, lalu mulai bergerak setelah emosi itu mereda. Meninjau arah karier datang bersama langkah menghubungi relasi, jadi tidak menjadi syarat awal. Dukungan teman tidak disebut dalam contoh ini.",
+        "evidence_quote": "setelah emosinya mereda, ia mulai menghubungi relasi profesionalnya",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/08_kekuatan-rasa-syukur-gratitude.html": [
+      {
+        "question": "Seseorang sudah mengakui bahwa hidupnya berisi banyak hadiah dan manfaat. Dalam pengertian Robert Emmons, komponen syukur apa yang masih perlu ada?",
+        "options": [
+          "Kesediaan menerima bahwa kebaikan itu suatu hari bisa hilang",
+          "Kesadaran bahwa kebaikan itu sering datang dari luar dirinya",
+          "Keinginan untuk membalas kebaikan itu kepada orang lain",
+          "Kebiasaan menyatakan kebaikan itu lewat ucapan setiap hari"
+        ],
+        "answer_index": 1,
+        "explanation": "Emmons menyebut dua komponen: mengakui adanya kebaikan dan mengenali sumbernya di luar diri, seperti orang lain, alam, atau kekuatan yang lebih besar. Membalas kebaikan dan mengucapkannya bisa menyertai syukur, tetapi keduanya tidak termasuk dua komponen itu.",
+        "evidence_quote": "Kesadaran bahwa sumber kebaikan tersebut sering kali berasal dari pihak lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pikiran diumpamakan sebagai kamera, dan otak cenderung memakai lensa wide-angle untuk memindai ancaman. Dalam perumpamaan ini, apa peran rasa syukur?",
+        "options": [
+          "Mengarahkan kamera ke pemandangan lain yang lebih indah",
+          "Menyaring cahaya supaya ancaman tidak masuk ke bingkai",
+          "Mendekatkan gambar ke detail indah yang biasanya terlewat",
+          "Memperlebar bidang pandang supaya ancaman tampak kecil"
+        ],
+        "answer_index": 2,
+        "explanation": "Syukur disamakan dengan lensa makro yang memperbesar detail kecil. Lensa wide-angle sudah dipakai untuk memindai ancaman, jadi memperlebar pandangan menggambarkan kecenderungan otak yang ingin diimbangi.",
+        "evidence_quote": "yang membantu kita melakukan *zoom-in* pada detail-detail indah yang biasanya luput dari perhatian",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Prinsip 'neurons that fire together, wire together' dipakai untuk menjelaskan satu hal tentang rasa syukur. Hal apa itu?",
+        "options": [
+          "Syukur melepaskan dopamin yang memunculkan rasa senang",
+          "Syukur baru muncul bila beberapa kabar baik datang bersamaan",
+          "Mencari hal yang patut dihargai makin terlatih bila dibiasakan",
+          "Syukur yang dirasakan bersama orang lain lebih bertahan"
+        ],
+        "answer_index": 2,
+        "explanation": "Jalur saraf yang berkaitan dengan emosi positif digambarkan makin kuat saat otak dibiasakan mencari hal yang patut dihargai. Dopamin memang dibahas juga, tetapi sebagai kimia otak. Kata 'together' merujuk pada neuron yang aktif bersamaan.",
+        "evidence_quote": "Ketika kita membiasakan otak mencari hal-hal yang patut dihargai, jalur saraf yang berkaitan dengan emosi positif ini akan semakin kuat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hubungan antara syukur dan kesejahteraan diilustrasikan dengan sebuah rumus integral. Hal apa yang ditekankan ilustrasi ini?",
+        "options": [
+          "Seberapa besar perubahan sesudah bersyukur",
+          "Seberapa konsisten syukur dipraktikkan",
+          "Seberapa banyak kebaikan yang diterima",
+          "Seberapa mendalam syukur pada satu momen"
+        ],
+        "answer_index": 1,
+        "explanation": "Integral menumpuk nilai dari waktu ke waktu, sehingga yang tergambar adalah praktik yang ajek dan akumulasinya. Satu momen yang sangat mendalam hanya menyumbang sebentar. Rumus ini sekadar ilustrasi sederhana.",
+        "evidence_quote": "semakin konsisten frekuensi syukur yang dipraktikkan dalam suatu rentang waktu, semakin tinggi pula akumulasi kebahagiaan mental yang dirasakan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kebiasaan bersyukur dikaitkan dengan lebih mudahnya seseorang memaafkan. Apa yang disebut sebagai penghubungnya?",
+        "options": [
+          "Suasana hati yang stabil",
+          "Empati yang terbangun",
+          "Keinginan membalas budi",
+          "Kesadaran akan salah sendiri"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada manfaat koneksi sosial, syukur membangun empati, lalu orang lebih mudah memaafkan dan menjalin hubungan yang hangat. Suasana hati yang stabil disebut juga, tetapi dalam pembahasan tentang serotonin.",
+        "evidence_quote": "Membangun empati yang membuat seseorang lebih mudah memaafkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum tidur, kamu mencoba metode Three Good Things. Catatan mana yang sudah memuat kedua unsurnya?",
+        "options": [
+          "Rapat selesai cepat, dan aku bersyukur atas kerja sama semua peserta",
+          "Rapat selesai cepat karena atasan harus mengejar kereta sore",
+          "Rapat selesai cepat karena aku menyiapkan ringkasan sejak pagi",
+          "Rapat selesai cepat, lalu aku sempat berjalan kaki di taman kota"
+        ],
+        "answer_index": 2,
+        "explanation": "Metode ini meminta kejadian menyenangkan beserta peran aktifmu di dalamnya. Catatan tentang atasan yang mengejar kereta memang memuat sebab, tetapi peranmu tidak terlihat. Berterima kasih kepada peserta juga belum menyebut apa yang kamu lakukan.",
+        "evidence_quote": "ingatlah tiga kejadian menyenangkan yang terjadi hari ini beserta peran aktifmu di dalamnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sudah menulis surat terima kasih untuk guru lamanya sebagai kunjungan syukur (gratitude visit). Bila mereka bisa bertemu, apa yang dianjurkan?",
+        "options": [
+          "Menyimpan surat itu dan mengajak gurunya mengobrol",
+          "Menceritakan isi surat itu tanpa membawa kertasnya",
+          "Menyerahkan surat itu untuk dibaca gurunya nanti",
+          "Membacakan surat itu di hadapan gurunya"
+        ],
+        "answer_index": 3,
+        "explanation": "Anjurannya adalah menemui orangnya secara langsung dan membacakan surat itu. Praktik ini disebut sebagai salah satu intervensi dengan dampak emosional paling kuat. Menyerahkan surat untuk dibaca nanti melewatkan bagian membacakannya.",
+        "evidence_quote": "temui orang tersebut secara langsung dan bacakan suratmu di depannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Toples syukur (gratitude jar) dan jurnal syukur sama-sama berupa catatan. Apa yang khas dari toples syukur?",
+        "options": [
+          "Catatan dibuat setiap kali momen kecil muncul",
+          "Catatan dibuat untuk satu orang yang pernah berjasa",
+          "Catatan dibuat tiga sampai lima buah setiap hari",
+          "Catatan dibuat malam hari beserta peran penulisnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Toples diisi saat ada momen yang membuatmu tersenyum, lalu dibuka lagi pada hari yang berat. Jumlah tiga sampai lima hal per hari adalah aturan jurnal syukur. Peran penulis menjadi ciri metode Three Good Things.",
+        "evidence_quote": "Setiap kali mendapati momen kecil yang membuatmu tersenyum, tuliskan pada secarik kertas kecil lalu masukkan ke dalam toples.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Enam bulan setelah dibeli, sebuah sepeda idaman terasa biasa saja bagi pemiliknya. Langkah mana yang sesuai dengan penawar adaptasi hedonik?",
+        "options": [
+          "Menabung untuk sepeda baru yang lebih bagus daripada itu",
+          "Menyimpan sepeda itu di gudang supaya catnya tetap tampak baru",
+          "Membandingkannya dengan sepeda temannya yang lebih mahal",
+          "Menghargai perjalanan pagi yang bisa ia nikmati berkat sepeda itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Rasa syukur disebut penawar adaptasi hedonik karena melatih kita menghargai apa yang sudah dimiliki. Sepeda yang lebih bagus memang terasa menyenangkan di awal, tetapi manusia cenderung cepat terbiasa dengan kenyamanan baru.",
+        "evidence_quote": "Rasa syukur berfungsi sebagai penawar alami untuk melawan adaptasi hedonik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer proyek yang lelah secara emosional berlatih syukur secara konsisten selama 21 hari. Hasil apa yang dicatat dalam contoh tersebut?",
+        "options": [
+          "Reaksi emosinya mereda, sementara tantangan kerjanya tetap ada",
+          "Tugasnya lebih cepat selesai, sementara rasa lelahnya belum berubah",
+          "Rasa lelahnya hilang, sementara hubungan dengan rekannya belum membaik",
+          "Rekan kerjanya lebih suportif, sementara beban tugasnya tetap sama"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang berubah adalah reaktivitas emosional dan kemampuannya mengelola stres. Contoh itu tidak menyebut rekan kerjanya berubah atau tugasnya lebih cepat selesai. Kelelahan kerja yang menetap tetap perlu dibicarakan dengan tenaga profesional.",
+        "evidence_quote": "Sari merasakan penurunan reaktivitas emosional. Tantangan pekerjaannya masih ada",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_optimisme-dan-gaya-penjelasan-seni-berbicara-pada-diri-sendiri.html": [
+      {
+        "question": "Gagal di sebuah audisi, seseorang berkata, 'Suaraku memang jelek dan akan terus begitu, tetapi pekerjaanku tetap lancar.' Pada dimensi mana gaya penjelasannya sudah optimis?",
+        "options": [
+          "Permanensi",
+          "Permanensi dan personalisasi",
+          "Personalisasi",
+          "Pervasivitas"
+        ],
+        "answer_index": 3,
+        "explanation": "Ia membatasi kegagalan pada satu bidang karena pekerjaannya dianggap tetap lancar, dan itulah sisi pervasivitas yang optimis. 'Akan terus begitu' masih permanen, dan 'suaraku memang jelek' menimpakan sebabnya pada diri sendiri.",
+        "evidence_quote": "Berpikir secara spesifik dengan mengisolasi masalah pada satu bidang saja tanpa memengaruhi hal lainnya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pelari baru saja menang lomba. Kalimat mana yang sesuai dengan gaya penjelasan optimis untuk peristiwa baik?",
+        "options": [
+          "Aku memang pelari yang kuat, dan ini akan terbawa ke lomba lain",
+          "Pelatihku menyusun strategi yang jitu, dan kami akan memakainya lagi",
+          "Cuacanya sejuk dan lintasannya datar, jadi langkahku terasa ringan",
+          "Aku berlatih keras bulan ini, jadi hasilnya bagus untuk lomba ini"
+        ],
+        "answer_index": 0,
+        "explanation": "Untuk peristiwa baik polanya terbalik: penyebabnya dipandang menetap, berlaku luas, dan berasal dari dalam diri. Kalimat tentang latihan bulan ini memang menyebut usaha sendiri, tetapi pengaruhnya dibatasi pada satu bulan dan satu lomba.",
+        "evidence_quote": "Individu yang optimis akan memandang kesuksesan sebagai sesuatu yang permanen, universal, dan berasal dari dalam diri.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pendaftar sebuah kursus menari berkurang. Kalimat pengelola mana yang menunjukkan sisi optimis pada dimensi personalisasi?",
+        "options": [
+          "Musim ujian mengurangi pendaftar, jadi tidak ada yang perlu kuubah",
+          "Musim ujian mengurangi pendaftar, dan promosiku juga terlambat",
+          "Kelas menariku sepi, tetapi kelas melukisku tetap ramai",
+          "Promosiku terlambat, dan bulan depan masih bisa kuperbaiki"
+        ],
+        "answer_index": 1,
+        "explanation": "Sisi optimis personalisasi mengenali faktor luar tanpa melepas tanggung jawab pribadi. Kalimat 'tidak ada yang perlu kuubah' melepas tanggung jawab itu. Kalimat 'masih bisa kuperbaiki' menyangkut permanensi, dan kelas melukis yang ramai menyangkut pervasivitas.",
+        "evidence_quote": "Mampu mengidentifikasi faktor luar atau situasi yang turut memengaruhi keadaan, tanpa melarikan diri dari tanggung jawab pribadi.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "'Aku selalu kacau saat wawancara kerja.' Kalimat pengganti mana yang mengubah dimensi permanensinya?",
+        "options": [
+          "Aku selalu kacau saat wawancara, tetapi tes tulisku bagus",
+          "Aku memang orang yang mudah gugup bila diwawancarai",
+          "Wawancara kali ini kacau karena aku kurang berlatih",
+          "Wawancaraku selalu kacau karena pertanyaannya menjebak"
+        ],
+        "answer_index": 2,
+        "explanation": "Permanensi menyangkut waktu, jadi yang harus berubah adalah kata 'selalu' menjadi keadaan yang sementara dan bisa diperbaiki. Menyebut tes tulis mempersempit cakupannya, dan pertanyaan yang menjebak memindahkan sebabnya ke luar. 'Memang mudah gugup' masih terdengar menetap.",
+        "evidence_quote": "Melihat kegagalan sebagai kondisi sementara yang masih bisa diperbaiki.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keunggulan orang optimis atas rekan yang pesimis di bidang olahraga dan penjualan terutama terlihat pada saat apa?",
+        "options": [
+          "Menjelang laga atau target besar",
+          "Selama menang atau laku berturut-turut",
+          "Sesudah kalah atau ditolak",
+          "Pada masa awal mempelajari keahlian"
+        ],
+        "answer_index": 2,
+        "explanation": "Perbedaannya paling menonjol setelah kekalahan atau penolakan. Ini sejalan dengan inti gaya penjelasan, yaitu cara menafsirkan kemunduran yang menentukan apakah orang berhenti atau mencoba lagi.",
+        "evidence_quote": "individu yang optimis cenderung mengungguli rekan mereka yang pesimis, terutama setelah menghadapi kekalahan atau penolakan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Membiasakan diri menjelaskan peristiwa buruk dengan cara tertentu dapat membantu menurunkan risiko depresi. Dua ciri penjelasan mana yang disebut dalam temuan itu?",
+        "options": [
+          "Sementara dan disebabkan keadaan luar",
+          "Sementara dan terbatas pada satu bidang",
+          "Disebabkan keadaan luar dan terbatas pada satu bidang",
+          "Disebabkan diri sendiri dan bisa diperbaiki"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang disebut adalah penjelasan yang temporer dan spesifik. Penyebab dari luar memang bagian dari gaya optimis, tetapi tidak ikut disebut pada manfaat ini. Gejala depresi tetap perlu dibicarakan dengan tenaga profesional.",
+        "evidence_quote": "Membiasakan diri untuk menjelaskan peristiwa buruk secara temporer dan spesifik dapat membantu menurunkan risiko depresi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memulai latihan ABCDE dan mengisi bagian A (Adversity). Catatan mana yang paling sesuai untuk bagian itu?",
+        "options": [
+          "Klien tampaknya kurang puas dengan hasil kerjaku",
+          "Klien mengabaikan tiga pesanku sejak hari Senin",
+          "Aku gelisah karena klien belum membalas pesanku",
+          "Tiga pesanku ke klien belum dibalas sejak Senin"
+        ],
+        "answer_index": 3,
+        "explanation": "Bagian A berisi fakta objektif yang netral. Kata 'mengabaikan' sudah menafsirkan niat klien. Dugaan bahwa klien kurang puas termasuk keyakinan (B), dan rasa gelisah termasuk konsekuensi (C).",
+        "evidence_quote": "Mengidentifikasi fakta objektif dari situasi sulit secara netral tanpa bumbu emosi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua karyawan menerima kritik yang sama. Yang satu ingin menyerah, yang lain penasaran memperbaiki. Dalam urutan ABCDE, dari mana perbedaan pada tahap C itu lahir?",
+        "options": [
+          "Dari banyaknya kritik yang pernah mereka terima sebelumnya",
+          "Dari cara masing-masing menenangkan diri setelah dikritik",
+          "Dari seberapa penting laporan itu bagi karier masing-masing",
+          "Dari pikiran yang langsung muncul di kepala masing-masing"
+        ],
+        "answer_index": 3,
+        "explanation": "Tahap C, yaitu dampak emosi dan tindakan, lahir dari keyakinan pada tahap B. Kejadiannya sama, jadi yang membedakan adalah dialog internal tentang kejadian itu. Menenangkan diri tidak termasuk salah satu tahap ABCDE.",
+        "evidence_quote": "Memahami dampak emosional serta tindakan nyata yang lahir dari keyakinan negatif tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru baru berpikir, 'Aku tidak bisa mengajar,' setelah satu kelas yang ribut. Tanggapan mana yang memenuhi syarat tahap Disputation?",
+        "options": [
+          "Kemarin kelas lain paham setelah mendengar penjelasanku",
+          "Besok aku akan memakai contoh yang lebih mudah dipahami",
+          "Kelas yang ribut itu sebaiknya tidak kupikirkan dulu",
+          "Aku pasti bisa mengajar kalau lebih percaya pada diriku"
+        ],
+        "answer_index": 0,
+        "explanation": "Sanggahan memakai bukti yang bertolak belakang dengan keyakinan negatif, dan kelas lain yang paham adalah bukti semacam itu. Menyemangati diri tidak memuat bukti. Rencana untuk besok berguna, tetapi belum membantah pikirannya, begitu pula menunda memikirkannya.",
+        "evidence_quote": "Menantang keyakinan negatif secara aktif menggunakan argumen logis dan bukti empiris yang bertolak belakang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kemunduran diumpamakan sebagai awan mendung. Dalam perumpamaan itu, orang yang optimis melihat dirinya sebagai apa?",
+        "options": [
+          "Langit tempat awan itu melintas",
+          "Orang yang berteduh sampai awan lewat",
+          "Matahari yang bersinar di balik awan",
+          "Angin yang mendorong awan itu pergi"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang optimis menyadari dirinya adalah langit, sedangkan awan hanya melintas dan punya batas. Gambaran ini merangkum dua dimensi: kemunduran bersifat sementara dan cakupannya terbatas. Orang yang pesimis menganggap awan itu seluruh langit.",
+        "evidence_quote": "orang yang optimis menyadari bahwa diri mereka adalah langit itu sendiri",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/10_hubungan-sosial-yang-positif-jembatan-menuju-kesejahteraan.html": [
+      {
+        "question": "Seorang pegawai baru tidak pernah diajak makan siang. Ia heran mengapa hal sekecil itu terasa begitu berat. Penjelasan evolusioner mana yang sesuai?",
+        "options": [
+          "Otaknya mengolah keterasingan mirip dengan sakit fisik",
+          "Otaknya menuntut kedudukan yang lebih tinggi dalam kelompok",
+          "Otaknya menganggap makan bersama sebagai kebutuhan pangan",
+          "Otaknya mengingat kejadian buruk lebih lama daripada yang baik"
+        ],
+        "answer_index": 0,
+        "explanation": "Di alam liar, menyendiri berarti bahaya maut, dan otak masih memproses isolasi sosial mirip dengan rasa sakit fisik. Makan siang hanya kesempatannya, sedangkan yang terasa berat adalah terpisah dari orang lain.",
+        "evidence_quote": "otak kita masih memproses isolasi sosial dengan cara yang mirip dengan rasa sakit fisik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengaruh kualitas hubungan sosial terhadap harapan hidup dibandingkan dengan dua hal lain, yaitu berhenti merokok dan kurang berolahraga. Bagaimana hasil perbandingannya?",
+        "options": [
+          "Setara dengan berhenti merokok, lebih besar daripada kurang olahraga",
+          "Lebih besar daripada berhenti merokok maupun kurang olahraga",
+          "Lebih kecil daripada berhenti merokok maupun kurang olahraga",
+          "Setara dengan kurang olahraga, lebih kecil daripada berhenti merokok"
+        ],
+        "answer_index": 0,
+        "explanation": "Hubungan sosial disebut sebanding dengan berhenti merokok dan melampaui pengaruh kurang berolahraga. Perbandingan ini menunjukkan besarnya peran hubungan. Berhenti merokok dan berolahraga tetap penting.",
+        "evidence_quote": "memiliki pengaruh terhadap harapan hidup yang sebanding dengan berhenti merokok, bahkan melampaui pengaruh kurang berolahraga",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kakakmu menemanimu di ruang tunggu sebelum wawancara kerja. Penjelasan mana yang sesuai dengan gagasan penyangga stres (stress buffer)?",
+        "options": [
+          "Nasihatnya membuat wawancara itu tampak lebih mudah",
+          "Obrolannya mengalihkan pikiranmu dari wawancara",
+          "Kehadirannya membantu menekan hormon kortisol",
+          "Pengalamannya membuatmu merasa lebih siap menjawab"
+        ],
+        "answer_index": 2,
+        "explanation": "Penyangga stres bekerja lewat kehadiran orang dekat, yang membantu menekan kortisol saat kamu menghadapi tekanan. Pengalihan, kesiapan, dan nasihat bisa terasa menolong, tetapi gagasan ini tidak bergantung pada ketiganya.",
+        "evidence_quote": "Kehadiran orang terdekat membantu menekan hormon kortisol, sehingga tubuh lebih rileks saat menghadapi tekanan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menurut teori Shelly Gable, respons kita pada momen mana yang lebih menentukan kualitas hubungan?",
+        "options": [
+          "Saat ia berbeda pendapat dengan kita",
+          "Saat ia menceritakan keberhasilannya",
+          "Saat ia meminta bantuan kepada kita",
+          "Saat ia sedang tertimpa kesulitan"
+        ],
+        "answer_index": 1,
+        "explanation": "Temuan Gable menempatkan respons terhadap kabar baik di atas respons terhadap kesulitan. Mendampingi orang yang kesulitan tetap berarti, tetapi dalam perbandingan ini tanggapan atas keberhasilan yang lebih menentukan.",
+        "evidence_quote": "saat orang lain mendapatkan kabar baik atau meraih sukses lebih menentukan kualitas hubungan dibandingkan respons kita saat mereka menghadapi kesulitan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, 'Aku diterima kuliah di luar kota!' Tanggapan mana yang termasuk aktif-konstruktif?",
+        "options": [
+          "Hebat! Biaya hidup di sana sudah kamu pikirkan matang-matang?",
+          "Oh, bagus. Selamat ya, semoga lancar kuliahnya nanti di sana",
+          "Keren! Aku juga baru dapat kabar baik dari kantorku hari ini",
+          "Wah! Kamu sedang di mana waktu membaca pengumumannya?"
+        ],
+        "answer_index": 3,
+        "explanation": "Respons aktif-konstruktif antusias dan menanyakan detail supaya momennya hidup kembali. Ucapan selamat yang tenang dan berhenti di situ termasuk pasif-konstruktif. Pertanyaan soal biaya mencari sisi beratnya, dan kabar dari kantor mengalihkan pembicaraan ke diri sendiri.",
+        "evidence_quote": "| **Aktif-Konstruktif** | Antusias, suportif, bertanya detail, merayakan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu bercerita, 'Aku lembur tiga hari, tetapi namaku tidak disebut dalam rapat.' Tanggapan mana yang memakai teknik refleksi?",
+        "options": [
+          "Mungkin kamu bisa menyampaikannya ke atasan",
+          "Aku juga pernah lembur dan tidak dianggap",
+          "Wajar kamu kesal setelah lembur selama itu",
+          "Jadi, kamu merasa kerja kerasmu tidak terlihat, ya?"
+        ],
+        "answer_index": 3,
+        "explanation": "Refleksi merumuskan kembali inti cerita dengan kalimatmu sendiri untuk memastikan kamu menangkap maksudnya. 'Wajar kamu kesal' adalah validasi perasaan, yaitu teknik yang berbeda. Saran ke atasan adalah nasihat yang belum diminta.",
+        "evidence_quote": "Coba rumuskan kembali inti ceritanya menggunakan kalimatmu sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin liburan ke gunung, sedangkan pasanganmu ingin ke pantai. Ia baru selesai menjelaskan keinginannya tanpa kamu sela. Apa langkah berikutnya dalam mindful listening?",
+        "options": [
+          "Menanyakan anggaran supaya pilihannya lebih jelas",
+          "Menawarkan jalan tengah yang adil bagi kalian berdua",
+          "Menyatakan bahwa perasaannya bisa kamu mengerti",
+          "Menjelaskan alasanmu memilih gunung dengan tenang"
+        ],
+        "answer_index": 2,
+        "explanation": "Urutannya adalah mendengarkan tanpa interupsi, memvalidasi perasaannya, lalu menyampaikan sudut pandangmu. Menjelaskan alasan dengan tenang tetap ada gilirannya, yaitu sesudah validasi. Jalan tengah dicari bersama setelah itu.",
+        "evidence_quote": "Validasi perasaan mereka sebelum menyampaikan sudut pandangmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hubungan yang hangat diumpamakan sebagai waduk. Seseorang sudah tegas menolak permintaan berlebihan, tetapi ia tetap terkuras dan jarang punya waktu untuk dirinya. Bagian waduk mana yang kurang?",
+        "options": [
+          "Saluran pengeluaran",
+          "Tembok bendungan",
+          "Kedalaman waduk",
+          "Pasokan air baru"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam perumpamaan ini, bendungan mewakili batasan dan pasokan air mewakili perawatan diri. Orang itu sudah punya batasan karena tegas menolak. Yang belum ada adalah hal yang mengisinya kembali.",
+        "evidence_quote": "tanpa bendungan (batasan) yang kokoh atau tanpa pasokan air baru (perawatan diri), waduk tersebut lama-lama akan mengering",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rekanmu sering mengirim tugas larut malam. Kalimat mana yang memuat seluruh unsur rumus komunikasi asertif?",
+        "options": [
+          "Aku merasa kamu tidak menghargai waktuku, dan aku butuh kabar sebelum sore",
+          "Aku melihat tugasmu masuk larut malam, dan aku butuh kabar sebelum pukul empat sore",
+          "Aku kewalahan ketika tugas masuk larut malam, dan aku butuh kabar sebelum sore",
+          "Aku kewalahan ketika tugas masuk larut malam, dan aku yakin kamu bisa mengerti"
+        ],
+        "answer_index": 2,
+        "explanation": "Rumusnya memuat perasaan, kejadian, dan kebutuhan. 'Aku merasa kamu tidak menghargai' tampak seperti perasaan, padahal isinya tuduhan yang memojokkan. Dua kalimat lain kehilangan satu unsur, yaitu kebutuhan atau perasaan.",
+        "evidence_quote": "Aku merasa [perasaan] ketika [kejadian], dan aku butuh [kebutuhan/solusi].",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di awal pertemuan, seorang ketua kelompok mengaku gugup dan belum tahu semua jawabannya. Pengaruh apa yang digambarkan muncul dari kerentanan (vulnerability) seperti ini?",
+        "options": [
+          "Anggota lain menawarkan diri untuk membantunya",
+          "Anggota lain ikut berani membuka diri",
+          "Anggota lain memaklumi kesalahannya nanti",
+          "Anggota lain lebih menghormati kejujurannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Menunjukkan kerentanan digambarkan sebagai undangan bagi orang lain untuk melakukan hal yang sama. Rasa hormat, bantuan, dan pemakluman terdengar masuk akal, tetapi pengaruh yang dijelaskan adalah keterbukaan yang berbalas.",
+        "evidence_quote": "akan mengundang orang lain untuk melakukan hal yang sama",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_makna-dan-tujuan-hidup-meaning-in-life.html": [
+      {
+        "question": "Orang tua baru kurang tidur, tabungannya menipis, dan ia sering lelah. Ia menganggap merawat anaknya sebagai sumbangsih yang ingin ia berikan. Bagaimana pembedaan Baumeister membaca hidupnya saat ini?",
+        "options": [
+          "Maknanya kuat, kebahagiaan hedonisnya sedang rendah",
+          "Makna dan kebahagiaan hedonisnya sama-sama rendah",
+          "Makna dan kebahagiaan hedonisnya sama-sama kuat",
+          "Kebahagiaan hedonisnya kuat, maknanya belum terbentuk"
+        ],
+        "answer_index": 0,
+        "explanation": "Kebahagiaan hedonis terkait dengan kenyamanan, kesehatan, dan keuangan, dan ketiganya sedang berkurang. Makna terkait dengan memberi, dan kerap menyertakan pengorbanan serta stres tertentu. Karena itu, keduanya bisa bergerak ke arah berbeda.",
+        "evidence_quote": "Kerap melibatkan pengorbanan, tantangan, dan tingkat stres tertentu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari segi orientasi waktu, apa yang menjadi ciri kehidupan yang bermakna?",
+        "options": [
+          "Perhatian tertuju pada masa depan yang ingin dicapai",
+          "Masa lalu, masa kini, dan harapan ke depan terhubung",
+          "Masa lalu dilepaskan supaya tujuan baru bisa dibangun",
+          "Perhatian kembali ke hal yang sedang dialami saat ini"
+        ],
+        "answer_index": 1,
+        "explanation": "Kehidupan bermakna merangkai ketiga waktu sekaligus. Berfokus pada saat ini adalah ciri kehidupan yang bahagia dalam pembedaan ini. Mengarah ke masa depan saja baru menyebut satu dari tiga bagian rangkaiannya.",
+        "evidence_quote": "Menghubungkan pengalaman masa lalu, masa kini, serta harapan masa depan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hidup yang sekadar memburu kebahagiaan disamakan dengan naik komidi putar. Keterbatasan apa yang ditunjukkan perumpamaan ini?",
+        "options": [
+          "Kesenangannya berakhir begitu mesinnya berhenti",
+          "Kesenangannya bergantung pada orang yang menemani",
+          "Kesenangannya mengecil pada setiap putaran berikutnya",
+          "Kesenangannya tidak memindahkanmu dari titik semula"
+        ],
+        "answer_index": 3,
+        "explanation": "Komidi putar menyenangkan, tetapi penumpangnya tetap di titik yang sama, sedangkan pendaki gunung makin dekat ke puncak meski lelah. Yang dibandingkan adalah kemajuan. Kesenangan yang mengecil atau berakhir tidak disebut dalam perumpamaan ini.",
+        "evidence_quote": "menyenangkan dan penuh tawa, tetapi kamu tetap berada di titik yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat kalimat ini diucapkan relawan di sebuah taman baca. Kalimat mana yang menunjukkan komponen keberartian (significance)?",
+        "options": [
+          "Dalam sepuluh tahun, aku ingin setiap desa punya taman baca",
+          "Dulu aku sulit membaca, dan itu yang membawaku ke tempat ini",
+          "Kalau aku absen, anak-anak di sini kehilangan teman membaca",
+          "Setiap kali membaca bersama mereka, suasana hatiku jadi ceria"
+        ],
+        "answer_index": 2,
+        "explanation": "Keberartian adalah perasaan bahwa keberadaanmu berharga dan memberi kontribusi nyata. Cita-cita sepuluh tahun menunjukkan tujuan (purpose). Benang merah dari kesulitan masa lalu menunjukkan koherensi, dan suasana hati yang ceria lebih dekat dengan kebahagiaan.",
+        "evidence_quote": "Perasaan bahwa keberadaanmu berharga dan memberikan kontribusi nyata bagi dunia di sekitarmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Viktor Frankl memakai istilah transendensi diri (self-transcendence). Apa yang bergeser dalam kondisi ini?",
+        "options": [
+          "Arah perhatian, dari ego ke hal di luarnya",
+          "Batas kemampuan, dari yang biasa ke yang unggul",
+          "Suasana hati, dari gelisah ke damai yang menetap",
+          "Pilihan kesenangan, dari benda ke pengalaman"
+        ],
+        "answer_index": 0,
+        "explanation": "Transendensi diri terjadi saat perhatian beralih dari ego pribadi menuju sesuatu di luar diri. Melampaui batas kemampuan terdengar cocok dengan kata 'transendensi', tetapi pusat perhatiannya masih diri sendiri.",
+        "evidence_quote": "kondisi saat perhatian kita teralihkan dari ego pribadi menuju hal lain di luar diri sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pendaki menatap matahari terbit dan sejenak lupa pada urusannya sendiri. Dari pembagian jalan menuju makna menurut Frankl, mana yang paling sesuai?",
+        "options": [
+          "Pengalaman atau pertemuan",
+          "Sikap terhadap penderitaan",
+          "Tujuan atau misi hidup",
+          "Pencapaian atau karya"
+        ],
+        "answer_index": 0,
+        "explanation": "Merasakan keindahan alam, mengapresiasi seni, dan mencintai orang lain masuk jalan pengalaman atau pertemuan. Mendaki memang terdengar seperti pencapaian, tetapi jalan pencapaian menyangkut penciptaan sesuatu yang bermanfaat bagi orang lain.",
+        "evidence_quote": "Merasakan keindahan alam, mengapresiasi seni, atau mencintai orang lain dengan tulus.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Salah satu jalan menuju makna adalah menggeser sikap terhadap penderitaan. Untuk keadaan seperti apa jalan ini disebutkan?",
+        "options": [
+          "Keadaan sulit yang sudah lama berlalu",
+          "Keadaan sulit yang tidak bisa diubah",
+          "Keadaan sulit yang dipilih demi orang lain",
+          "Keadaan sulit yang butuh waktu untuk diatasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Jalan ini disebut untuk situasi sulit yang tidak bisa diubah, dengan menggeser perspektif dan sikap. Keadaan yang sudah lama berlalu atau masih butuh waktu tidak disebut di sini. Bila bebannya terasa terlalu berat, carilah bantuan tenaga profesional.",
+        "evidence_quote": "Menemukan makna di balik situasi sulit yang tidak bisa diubah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pembuat gim menyukai pekerjaannya, mahir melakukannya, dan dibayar layak. Ia memetakan tujuan hidup dengan diagram Ikigai. Pertanyaan mana yang belum terjawab?",
+        "options": [
+          "Apakah gimnya selaras dengan pengalaman masa lalunya",
+          "Apakah gimnya akan dikenang dalam jangka panjang",
+          "Apakah gimnya menjawab kebutuhan dunia saat ini",
+          "Apakah gimnya membuat rekan satu timnya berkembang"
+        ],
+        "answer_index": 2,
+        "explanation": "Empat aspek diagram itu adalah hal yang dicintai, dikuasai, dibutuhkan dunia, dan bisa menghasilkan. Tiga sudah terpenuhi. Keselarasan dengan masa lalu dekat dengan koherensi, yaitu komponen makna yang tidak ada dalam empat pertanyaan ini.",
+        "evidence_quote": "Kontribusi apa yang sedang **dunia butuhkan** saat ini?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat perubahan ini dilakukan seorang pustakawan dalam pekerjaannya. Perubahan mana yang termasuk cognitive crafting?",
+        "options": [
+          "Ia mempelajari sistem katalog baru supaya pencarian lebih cepat",
+          "Ia mengobrol lebih lama dengan siswa yang rutin meminjam buku",
+          "Ia menukar sebagian jam layanan dengan kelas menulis cerita",
+          "Ia memandang menata rak sebagai cara membantu siswa belajar"
+        ],
+        "answer_index": 3,
+        "explanation": "Cognitive crafting mengubah cara memandang tujuan pekerjaan, sementara tugasnya bisa tetap sama. Menukar jam layanan mengubah tugas, jadi termasuk task crafting. Mengobrol lebih lama mengubah interaksi, jadi termasuk relational crafting.",
+        "evidence_quote": "Ubah cara pandangmu mengenai tujuan akhir dan nilai penting dari pekerjaan yang kamu lakukan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang akuntan ingin mencoba relational crafting. Hubungan dengan rekan sekantornya sudah hangat. Hubungan dengan siapa lagi yang termasuk sasaran teknik ini?",
+        "options": [
+          "Keluarga yang mendukung kariernya sejak awal",
+          "Teman kuliah yang kini bekerja di bidang serupa",
+          "Akuntan senior di kantor lain yang ia kagumi",
+          "Pedagang kecil yang terbantu laporan buatannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Selain rekan kerja, sasaran relational crafting adalah orang yang menerima manfaat dari pekerjaanmu. Keluarga, teman kuliah, dan akuntan senior mungkin dekat dengannya, tetapi mereka tidak memakai laporan itu.",
+        "evidence_quote": "Bangun interaksi yang lebih bermakna dengan rekan kerja atau orang-orang yang menerima manfaat dari pekerjaanmu.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_penerapan-psikologi-positif-dalam-kehidupan-sehari-hari.html": [
+      {
+        "question": "Seorang satpam museum yang suka bercerita mulai membuat rekaman singkat tentang sejarah gedung untuk rekan barunya. Bentuk job crafting mana yang paling tepat?",
+        "options": [
+          "Cognitive crafting",
+          "Relational crafting",
+          "Positive leadership",
+          "Task crafting"
+        ],
+        "answer_index": 3,
+        "explanation": "Ia menambah tanggung jawab yang selaras dengan kekuatannya, mirip staf IT yang membuat panduan video untuk rekannya. Rekan kerja memang terbantu, tetapi yang berubah adalah tugasnya. Relational crafting menyesuaikan kualitas hubungan, misalnya lewat makan siang bersama.",
+        "evidence_quote": "seorang staf IT yang gemar mengajar mulai membuat panduan video tutorial singkat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim keliru menghitung anggaran, dan ketuanya harus menyampaikan hal itu. Cara mana yang sesuai dengan anjuran budaya positive feedback?",
+        "options": [
+          "Menyampaikannya setelah pujiannya mencapai rasio tertentu",
+          "Menyampaikannya bersama saran perbaikan yang jelas",
+          "Menyampaikannya bersama pengakuan atas data yang sudah rapi",
+          "Menyampaikannya secara pribadi dengan nada yang ramah"
+        ],
+        "answer_index": 2,
+        "explanation": "Anjurannya, setiap kritik disertai apresiasi terhadap keberhasilan kecil tim. Saran perbaikan dan nada ramah berguna, tetapi belum memuat apresiasi itu. Mengejar angka rasio tidak dianjurkan, sebab dasar matematis rasio Losada sudah dibantah.",
+        "evidence_quote": "Untuk setiap kritik atau evaluasi negatif, sertakan juga apresiasi atau pengakuan terhadap keberhasilan kecil tim.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Nilai matematika seorang siswa turun. Pertanyaan guru mana yang mencerminkan pendekatan Positive Education?",
+        "options": [
+          "Kelebihanmu yang mana yang bisa dipakai untuk soal sesulit ini?",
+          "Bantuan apa yang kamu perlukan dari Ibu supaya nilaimu naik?",
+          "Bagian mana dari materi ini yang paling sulit kamu pahami?",
+          "Bagaimana cara belajarmu pada minggu sebelum ulangan kemarin?"
+        ],
+        "answer_index": 0,
+        "explanation": "Pendekatan ini memulai dari kekuatan yang bisa digunakan siswa untuk menghadapi tantangan. Menanyakan bagian tersulit terdengar membantu, tetapi titik tolaknya masih kelemahan yang perlu diperbaiki.",
+        "evidence_quote": "Kekuatan apa yang bisa kamu gunakan untuk menghadapi tantangan ini?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam kegiatan kelas Pohon Kekuatan, setiap siswa menempelkan daun kertas. Apa yang ditulis pada daun itu?",
+        "options": [
+          "Kekuatan yang ia rasakan pada dirinya",
+          "Kebaikan yang ia terima pekan itu",
+          "Kekuatan yang ingin ia kembangkan",
+          "Kekuatan yang ia lihat pada temannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Daun berisi apresiasi atas kekuatan yang diamati dari teman sekelas, sehingga tumbuh rasa saling menghargai. Kekuatan diri sendiri terdengar cocok dengan nama kegiatannya, tetapi yang diamati di sini adalah orang lain.",
+        "evidence_quote": "Siswa menempelkan daun kertas berisi apresiasi kekuatan yang mereka amati dari teman sekelasnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Optimisme dikaitkan dengan respons antibodi yang lebih aktif dan risiko gangguan jantung yang lebih rendah. Hal apa yang disebut menjembatani hubungan itu?",
+        "options": [
+          "Kualitas tidur yang cenderung lebih nyenyak",
+          "Dukungan teman yang cenderung lebih banyak",
+          "Kebiasaan olahraga yang cenderung lebih teratur",
+          "Kadar kortisol yang cenderung lebih rendah"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang optimis cenderung memiliki hormon stres kortisol yang lebih rendah, dan itu disebut membawa dampak baik bagi tubuh. Olahraga, tidur, dan dukungan teman masuk akal sebagai penjelasan lain, tetapi jalur yang diuraikan adalah kortisol. Keluhan kesehatan tetap perlu diperiksa dokter.",
+        "evidence_quote": "Individu yang optimis cenderung memiliki kadar hormon stres atau kortisol",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kalimat mana yang paling sesuai dengan latihan Body Gratitude?",
+        "options": [
+          "Bentuk tubuhku sekarang lebih bagus daripada tahun lalu",
+          "Kekurangan tubuhku kecil dan jarang diperhatikan orang",
+          "Kakiku sanggup membawaku menaiki tangga stasiun tadi",
+          "Tubuhku lebih bugar daripada kebanyakan teman seusiaku"
+        ],
+        "answer_index": 2,
+        "explanation": "Body Gratitude menghargai apa yang mampu dilakukan tubuh saat ini, seperti paru-paru yang membantumu bernapas lega. Tiga kalimat lain terdengar positif, tetapi isinya menilai penampilan atau membandingkan tubuh.",
+        "evidence_quote": "Menghargai apa yang mampu dilakukan oleh tubuhmu saat ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang berlari pada sore yang sama dengan alasan berbeda. Alasan siapa yang paling dekat dengan gagasan Mindful Movement?",
+        "options": [
+          "Ia menjaga supaya kebiasaan larinya tidak putus",
+          "Ia merayakan tubuhnya yang mampu bergerak",
+          "Ia mengimbangi makan siang yang terlalu banyak",
+          "Ia mengejar catatan waktu yang lebih baik lagi"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam gagasan ini, gerak dipandang sebagai perayaan atas kekuatan tubuh. Mengimbangi makan siang menjadikan olahraga semacam hukuman atas makanan. Menjaga kebiasaan dan mengejar catatan waktu wajar, tetapi pusatnya adalah target.",
+        "evidence_quote": "Melakukan aktivitas fisik atau olahraga sebagai bentuk perayaan atas kekuatan tubuh untuk bergerak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin memulai pagi dengan latihan Set Intentions. Tindakan mana yang sesuai?",
+        "options": [
+          "Memilih satu kekuatan karakter untuk dipakai hari itu",
+          "Menyebut tiga hal baik yang diharapkan terjadi hari itu",
+          "Memilih satu kebiasaan buruk untuk dihindari hari itu",
+          "Menulis tiga target kerja yang harus selesai hari itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Set Intentions dilakukan sebelum hari dimulai dengan menentukan satu kekuatan karakter, misalnya kebaikan hati dalam rapat. Daftar tiga hal baik adalah latihan lain yang ditulis malam hari, tentang hal yang sudah terjadi.",
+        "evidence_quote": "tentukan satu kekuatan karakter yang ingin kamu gunakan sepanjang hari",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Teknik pernapasan 4-7-8 dipraktikkan saat cemas atau tertekan. Bagian tubuh mana yang ingin diaktifkan?",
+        "options": [
+          "Otot jantung dan dada",
+          "Sistem saraf parasimpatis",
+          "Sistem saraf simpatis",
+          "Sistem kekebalan tubuh"
+        ],
+        "answer_index": 1,
+        "explanation": "Tarikan 4 detik, tahan 7 detik, dan embusan 8 detik ditujukan untuk mengaktifkan sistem saraf parasimpatis. Nama sistem saraf simpatis memang mirip, tetapi itu tidak disebut sebagai sasaran. Kecemasan yang sering datang perlu dibicarakan dengan tenaga profesional.",
+        "evidence_quote": "Praktikkan teknik ini saat merasa cemas atau tertekan untuk mengaktifkan sistem saraf parasimpatis",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah rumah sakit membuat platform 'Positivity Portals' untuk tenaga medisnya di masa krisis. Unggahan mana yang sesuai dengan isi yang dimaksud?",
+        "options": [
+          "Pasien kamar tiga menitip terima kasih sebelum pulang",
+          "Ruang istirahat baru di lantai dua sudah bisa dipakai",
+          "Tetap semangat, kita pasti bisa melewati masa ini",
+          "Jadwal jaga pekan depan sudah dibuat lebih longgar"
+        ],
+        "answer_index": 0,
+        "explanation": "Platform itu memuat keberhasilan kecil dan pesan apresiasi dari pasien yang sembuh. Seruan semangat terdengar cocok, tetapi tidak menceritakan momen nyata. Kabar jadwal dan ruang istirahat menyangkut kondisi kerja, sedangkan program ini menguatkan sumber daya batin tim.",
+        "evidence_quote": "agar tenaga medis dapat membagikan momen keberhasilan kecil atau pesan apresiasi dari para pasien yang sembuh",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

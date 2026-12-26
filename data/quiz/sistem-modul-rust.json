@@ -1,0 +1,1589 @@
+{
+  "book": "sistem-modul-rust",
+  "chapters": {
+    "content/01_pengenalan-sistem-modul-rust.html": [
+      {
+        "question": "Di main.rs ada dua fungsi bernama hitung, satu untuk ongkir dan satu untuk diskon. Keduanya ditulis sejajar tanpa modul. Apa yang terjadi saat kode ini dikompilasi?",
+        "options": [
+          "Berhasil, karena Rust membedakan keduanya lewat jenis parameter",
+          "Berhasil, karena definisi yang ditulis terakhir menggantikan yang awal",
+          "Gagal, karena dua urusan yang berbeda wajib ditulis di file terpisah",
+          "Gagal, karena dua nama yang sama berada di satu ruang lingkup"
+        ],
+        "answer_index": 3,
+        "explanation": "Dua fungsi senama di ruang lingkup global yang sama akan bertabrakan. File terpisah tidak diwajibkan: yang kurang di sini adalah modul yang memisahkan ruang lingkup keduanya.",
+        "evidence_quote": "jika keduanya dideklarasikan di ruang lingkup global yang sama tanpa module",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "File-file sebuah proyek sudah pendek dan rapi. Meski begitu, hitungan internal di satu bagian sering ikut diubah oleh kode dari bagian lain. Kemampuan modul mana yang paling menjawab masalah ini?",
+        "options": [
+          "Mengatur bagian mana yang boleh diakses dari luar modul",
+          "Mengelompokkan kode yang berkaitan supaya mudah ditelusuri",
+          "Menjadikan tiap bagian sebagai unit kompilasi tersendiri",
+          "Memisahkan nama supaya fungsi yang senama bisa berdampingan"
+        ],
+        "answer_index": 0,
+        "explanation": "Masalahnya ada pada privasi: logika internal perlu disembunyikan agar tidak termodifikasi tanpa sengaja oleh modul lain. Pengelompokan yang rapi membantu pembaca, tetapi kerapian saja tidak menutup akses.",
+        "evidence_quote": "Logika internal yang sensitif harus disembunyikan agar terhindar dari modifikasi yang tidak disengaja oleh module lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin memakai sebuah pustaka dari luar proyek. Di tingkat mana dependensi itu dicatat?",
+        "options": [
+          "Path, lewat awalan crate saat memanggilnya",
+          "Package, lewat file Cargo.toml",
+          "Crate, lewat baris awal src/lib.rs",
+          "Module, lewat modul yang memakainya"
+        ],
+        "answer_index": 1,
+        "explanation": "Package adalah proyek Cargo secara utuh, dan Cargo.toml memuat daftar dependensi eksternalnya. Modul memang tempat kode pustaka itu dipakai, sedangkan pencatatannya berada di tingkat proyek.",
+        "evidence_quote": "serta daftar *dependencies* eksternal yang diperlukan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Folder src sebuah proyek memuat main.rs dan lib.rs, dan keduanya dipakai sebagai file utama. Ada berapa crate di proyek itu?",
+        "options": [
+          "Satu crate dalam satu package, karena Cargo.toml hanya ada satu",
+          "Dua crate dalam satu package, yaitu satu binary dan satu library",
+          "Satu crate library, dengan main.rs sebagai modul di dalamnya",
+          "Dua package, karena tiap file utama membentuk proyek sendiri"
+        ],
+        "answer_index": 1,
+        "explanation": "src/main.rs adalah file utama binary crate, sedangkan src/lib.rs adalah pintu masuk library crate. Satu Cargo.toml menandai satu package, dan satu package bisa menyimpan lebih dari satu crate.",
+        "evidence_quote": "dengan file entry point utama di `src/lib.rs`",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Susunan crate mana yang melanggar aturan isi sebuah package?",
+        "options": [
+          "Dua library crate dan satu binary crate",
+          "Satu library crate tanpa binary crate",
+          "Satu library crate dan empat binary crate",
+          "Tiga binary crate tanpa library crate"
+        ],
+        "answer_index": 0,
+        "explanation": "Batas atas hanya berlaku untuk library crate, yaitu paling banyak satu. Package tanpa binary tetap sah, karena syarat minimalnya hanya satu crate dari jenis apa pun.",
+        "evidence_quote": "paling banyak satu library crate",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mengubah satu fungsi di modul laporan pada sebuah library crate, lalu membangun ulang. Apa unit kode terkecil yang bisa dikompilasi langsung oleh compiler Rust di sini?",
+        "options": [
+          "Package beserta seluruh crate di dalamnya",
+          "Modul laporan beserta sub-modulnya",
+          "Crate yang memuat modul laporan",
+          "File tempat modul laporan ditulis"
+        ],
+        "answer_index": 2,
+        "explanation": "Crate adalah satuan terkecil yang bisa dikompilasi langsung. Modul hanya mengelompokkan kode di dalamnya, seperti ruangan yang menjadi bagian dari sebuah gedung.",
+        "evidence_quote": "yaitu unit terkecil dari kode yang dapat dikompilasi langsung oleh compiler Rust",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menulis kumpulan fungsi konversi satuan yang akan dipakai program-program lain. Kumpulan itu tidak akan dijalankan sendiri. Bagaimana file utamanya sebaiknya disusun?",
+        "options": [
+          "src/main.rs, dengan fungsi main yang kosong",
+          "src/main.rs, dengan fungsi konversi ditandai pub",
+          "src/lib.rs, tanpa fungsi main",
+          "src/lib.rs, dengan fungsi main sebagai pintu masuk"
+        ],
+        "answer_index": 2,
+        "explanation": "Kode yang disediakan untuk program lain cocok menjadi library crate, yang tidak memiliki fungsi main. File src/main.rs dipakai untuk binary crate, yaitu program yang langsung dijalankan.",
+        "evidence_quote": "berfungsi sebagai pustaka kode pendukung tanpa fungsi `main`",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah program restoran, hosting (menerima tamu) dan serving (melayani pesanan) dipisah menjadi dua sub-modul di bawah front_of_house. Apa yang diperoleh dari pemisahan itu?",
+        "options": [
+          "Fungsi di hosting menjadi terbuka untuk dipanggil dari dalam serving",
+          "Kode penerimaan tamu dan pelayanan bisa dikompilasi sebagai dua crate",
+          "Fungsi di serving menjadi terbuka bagi modul di luar front_of_house",
+          "Alur pelayanan bisa diperbarui tanpa ikut mengurus kode penerimaan tamu"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemisahan ini membuat tanggung jawab tiap bagian jelas, sehingga perubahan pelayanan cukup dikerjakan di serving. Memecah modul tidak mengubahnya menjadi crate, dan hak aksesnya diatur tersendiri.",
+        "evidence_quote": "bertujuan agar tanggung jawab masing-masing bagian terdefinisi dengan jelas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko daring membagi kodenya menjadi modul pembayaran, stok, dan pengiriman. Pekerjaan mana yang paling mungkin selesai dengan menyentuh satu modul saja?",
+        "options": [
+          "Memeriksa masa berlaku kartu sebelum menagih pembeli",
+          "Menahan paket sampai tagihan pembeli lunas",
+          "Mengurangi jumlah barang begitu tagihan dibayar",
+          "Membatalkan kiriman saat barangnya ternyata habis"
+        ],
+        "answer_index": 0,
+        "explanation": "Kartu dan tagihan sama-sama urusan pembayaran, jadi fokusnya cukup di modul itu. Tiga pekerjaan lain menghubungkan dua domain, misalnya tagihan dengan jumlah barang.",
+        "evidence_quote": "fokus mereka cukup diarahkan ke dalam `mod payments`",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah kode tertulis pemanggilan fungsi crate::math::add. Bagaimana membaca letak fungsi itu?",
+        "options": [
+          "add berada di modul crate, dan math adalah nama filenya",
+          "add berada di root crate, dan math adalah tipe hasilnya",
+          "add berada di crate math, dan math terdaftar di Cargo.toml",
+          "add berada di modul math, dan math berada di bawah root crate"
+        ],
+        "answer_index": 3,
+        "explanation": "Path adalah rute menuju suatu item, dibaca dari root crate lalu masuk ke modul demi modul. Kata crate di awal menandai root dari kode itu sendiri, sehingga math di sini adalah modul di dalamnya.",
+        "evidence_quote": "Cara memanggil suatu item (contoh: `crate::math::add`)",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/02_deklarasi-modul-dengan-kata-kunci-mod.html": [
+      {
+        "question": "File main.rs memuat mod ucapan yang diikuti kurung kurawal berisi beberapa fungsi. Berapa file sumber yang dibutuhkan supaya modul itu lengkap?",
+        "options": [
+          "Dua, karena isi modul tetap harus disalin ke ucapan.rs",
+          "Dua, karena tiap modul harus punya file dengan nama yang sama",
+          "Satu, asalkan setiap fungsi di dalam modul diberi tanda pub",
+          "Satu, karena isi modul sudah tertulis di tempat deklarasinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Ini inline module: modul dideklarasikan dan diisi langsung di satu file, biasanya main.rs atau lib.rs. Tanda pub mengatur akses dari luar modul, dan kelengkapan modul tidak bergantung padanya.",
+        "evidence_quote": "yaitu modul yang dideklarasikan langsung di dalam satu file",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Modul kampus memuat satu struct, satu enum, dua fungsi, dan satu modul lain. Apa yang perlu diubah supaya susunan ini sah di Rust?",
+        "options": [
+          "Struct dan enum dipisah, karena satu modul memuat satu jenis item",
+          "Tidak ada, karena modul bisa menampung beragam jenis item",
+          "Modul di dalamnya dipindah ke root, karena modul tidak bisa bersarang",
+          "Fungsinya dijadikan method, karena modul data hanya memuat tipe"
+        ],
+        "answer_index": 1,
+        "explanation": "Modul adalah wadah untuk fungsi, struct, enum, trait, sampai modul lain. Memisahkannya menurut jenis boleh saja sebagai pilihan gaya, dan Rust tidak mewajibkannya.",
+        "evidence_quote": "modul berfungsi sebagai wadah untuk mengelompokkan berbagai item",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di main.rs ada mod cuaca berisi fn baca_suhu, keduanya tanpa pub. Fungsi main di file yang sama memanggil cuaca::baca_suhu(). Apakah ini bisa dikompilasi?",
+        "options": [
+          "Gagal, karena baca_suhu tertutup bagi kode di luar modul cuaca",
+          "Gagal, karena modul cuaca sendiri belum diberi tanda pub",
+          "Berhasil, karena main dan cuaca berada di file yang sama",
+          "Berhasil, karena nama modulnya sudah disebut dengan lengkap"
+        ],
+        "answer_index": 0,
+        "explanation": "Batas privasi mengikuti modul, sehingga berada di file yang sama tidak membantu. Fungsinya yang perlu pub: main bisa memakai modul tanpa pub yang ditulis di sebelahnya, asalkan fungsi yang dipanggil publik.",
+        "evidence_quote": "Secara default, semua item di dalam modul bersifat privat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam satu file terdapat mod teks dan mod gambar. Masing-masing memiliki pub fn simpan dengan parameter yang sama. Apa yang terjadi saat dikompilasi?",
+        "options": [
+          "Gagal, karena satu file hanya bisa memuat satu fungsi simpan",
+          "Gagal, karena fungsi senama harus berbeda parameternya",
+          "Berhasil, karena tiap modul punya ruang nama sendiri",
+          "Berhasil, karena pemanggilannya diarahkan ke modul teks lebih dulu"
+        ],
+        "answer_index": 2,
+        "explanation": "teks::simpan dan gambar::simpan adalah dua nama yang berbeda, karena modul memisahkan ruang nama. Konflik muncul bila keduanya ditaruh sejajar di root.",
+        "evidence_quote": "Modul meminimalkan risiko tersebut lewat pemisahan ruang nama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sub-modul cetak ditulis di dalam modul arsip. Kamu menghapus seluruh blok modul arsip dari crate. Apa akibatnya bagi cetak?",
+        "options": [
+          "Ikut hilang, karena isinya merupakan bagian dari arsip",
+          "Tetap ada, selama cetak ditandai dengan pub",
+          "Tetap ada, lalu naik menjadi modul di tingkat root",
+          "Ikut hilang, karena sub-modul bersifat privat"
+        ],
+        "answer_index": 0,
+        "explanation": "Modul anak adalah himpunan bagian dari modul induk, dan modul induk adalah bagian dari crate. Status publik atau privat hanya mengatur siapa yang boleh mengakses, sedangkan letaknya tetap di dalam induk.",
+        "evidence_quote": "hubungan ini digambarkan sebagai relasi himpunan bagian",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Fungsi bayar berada di sub-modul kasir, dan kasir berada di dalam modul toko. Kasir dan bayar sudah publik. Bagaimana main di tingkat root memanggilnya?",
+        "options": [
+          "toko.kasir.bayar()",
+          "kasir::toko::bayar()",
+          "toko::bayar()",
+          "toko::kasir::bayar()"
+        ],
+        "answer_index": 3,
+        "explanation": "Jalur ditulis dari modul terluar ke dalam, dengan tanda :: di antara tiap nama. Menulis toko::bayar() melompati satu tingkat, padahal bayar tidak berada langsung di dalam toko.",
+        "evidence_quote": "Jalur akses fungsi di dalam sub-modul ditulis menggunakan tanda `::`",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di root crate ada mod kantor. Di dalamnya ada mod brankas tanpa pub, yang berisi pub fn buka. Fungsi main memanggil kantor::brankas::buka(). Apa hasilnya?",
+        "options": [
+          "Berhasil, karena fungsi yang dipanggil sudah publik",
+          "Berhasil, karena jalurnya menyebut setiap tingkat modul",
+          "Gagal, karena sub-modul brankas masih privat",
+          "Gagal, karena mod kantor harus ditandai pub lebih dulu"
+        ],
+        "answer_index": 2,
+        "explanation": "Supaya jalur ini terbuka, sub-modul dan fungsinya sama-sama perlu publik. Tanda pub pada buka belum cukup karena brankas menutup jalan ke sana. Modul kantor sendiri terlihat oleh main karena keduanya sejajar di root.",
+        "evidence_quote": "jika modul `pelayanan` dan fungsi tersebut bersifat publik",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah modul berisi fungsi menghitung ongkir, memilih kurir, dan melacak paket. Deklarasi mana yang paling mengikuti anjuran penamaan?",
+        "options": [
+          "mod kumpulan_fungsi",
+          "mod PengirimanPaket",
+          "mod pengiriman",
+          "mod fungsi_ongkir"
+        ],
+        "answer_index": 2,
+        "explanation": "Nama modul sebaiknya menyebut kegunaannya dan memakai snake_case. fungsi_ongkir hanya mewakili sebagian isi, kumpulan_fungsi tidak menyebut kegunaan apa pun, dan PengirimanPaket tidak memakai snake_case.",
+        "evidence_quote": "Pilih nama modul yang menyebut kegunaannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu menyusun modul sampai tujuh tingkat, dan menurutnya makin dalam makin rapi. Apa kerugian yang akan ia rasakan?",
+        "options": [
+          "Fungsi di tingkat terdalam mulai bentrok nama dengan root",
+          "Compiler menolak modul yang lebih dalam dari empat tingkat",
+          "Item di tingkat terdalam tidak bisa lagi ditandai pub",
+          "Jalur pemanggilan fungsinya menjadi panjang untuk ditulis"
+        ],
+        "answer_index": 3,
+        "explanation": "Setiap tingkat menambah satu nama pada jalur pemanggilan. Batas 3 atau 4 tingkat adalah anjuran agar jalur itu tetap ringkas, sedangkan Rust sendiri tidak menolak susunan yang lebih dalam.",
+        "evidence_quote": "agar penulisan jalur pemanggilannya tidak terlalu panjang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin menulis pengujian unit untuk fungsi di diskon.rs dengan mengikuti kebiasaan umum di Rust. Di mana kamu menaruhnya?",
+        "options": [
+          "Di main.rs, sejajar dengan fungsi main",
+          "Di sub-modul tests dalam diskon.rs",
+          "Di crate terpisah yang khusus menguji diskon",
+          "Di file tests.rs di sebelah diskon.rs"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengujian unit di Rust umumnya diletakkan di file yang sama dengan kode utama, di dalam sub-modul tests. Fungsi yang diuji ada di diskon.rs, jadi sub-modul itu ditulis di sana juga.",
+        "evidence_quote": "Pengujian unit di Rust umumnya diletakkan di file yang sama dengan kode utama",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_kontrol-akses-dan-visibilitas-dengan-pub.html": [
+      {
+        "question": "Kamu baru menulis lima fungsi untuk sebuah library dan belum tahu mana yang dibutuhkan pengguna. Langkah mana yang paling aman untuk ke depannya?",
+        "options": [
+          "Beri pub dulu, lalu cabut dari fungsi yang ternyata tidak terpakai",
+          "Biarkan privat, lalu beri pub saat ada yang dibutuhkan dari luar",
+          "Tebak mana yang akan dipakai, lalu beri pub pada fungsi itu saja",
+          "Beri pub semuanya, lalu catat di dokumentasi mana yang internal"
+        ],
+        "answer_index": 1,
+        "explanation": "Mulailah dari privat dan buka hanya saat kebutuhannya terbukti. Mencabut pub belakangan berisiko memicu error di banyak tempat, karena kode orang lain bisa sudah bergantung pada fungsi itu.",
+        "evidence_quote": "Jika kamu menemukan kebutuhan untuk mengaksesnya dari luar, baru tambahkan `pub`.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Modul alat memuat pub struct Sensor dengan dua field: pub nama dan nilai (tanpa pub). Kode di luar modul membaca sensor.nilai. Apa yang terjadi saat dikompilasi?",
+        "options": [
+          "Gagal, karena pub pada struct tidak berlaku untuk field nilai",
+          "Gagal, karena field struct hanya terbuka bagi fungsi publik",
+          "Berhasil, karena struct Sensor sudah publik",
+          "Berhasil, karena yang dilarang hanya mengubah nilainya"
+        ],
+        "answer_index": 0,
+        "explanation": "Visibilitas field ditentukan satu per satu, sehingga nama terbuka dan nilai tetap tertutup. Penutupan itu berlaku juga untuk membaca, jadi kode luar tidak bisa sekadar melihat isinya.",
+        "evidence_quote": "Kamu harus menentukan visibilitas setiap field secara individual.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Struct Tiket publik, tetapi field kode di dalamnya privat. Akibatnya, kode luar tidak bisa menyusun nilai Tiket sendiri. Apa solusinya bila field kode harus tetap terlindung?",
+        "options": [
+          "Sediakan fungsi publik di impl Tiket yang membuatkan nilainya",
+          "Suruh kode luar mengisi field lain dan mengosongkan kode",
+          "Ubah Tiket menjadi enum publik dengan kode di dalam variannya",
+          "Beri pub pada field kode, lalu biarkan struct Tiket privat"
+        ],
+        "answer_index": 0,
+        "explanation": "Fungsi di modul yang sama boleh mengisi field privat, lalu menyerahkan hasilnya ke luar. Enum publik justru membuka seluruh variannya, sehingga perlindungan yang kamu inginkan tidak tercapai.",
+        "evidence_quote": "Kita butuh fungsi publik untuk membuat instance karena ada field privat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menandai field saldo pada struct publik Dompet dengan pub, hanya supaya saldonya bisa ditampilkan di layar. Efek samping apa yang ikut muncul?",
+        "options": [
+          "Kode di modul asalnya kehilangan akses khusus ke saldo",
+          "Kode luar bisa mengubah saldo hanya lewat fungsi publik",
+          "Field lain pada struct Dompet ikut menjadi publik",
+          "Kode luar juga bisa mengubah saldo secara langsung"
+        ],
+        "answer_index": 3,
+        "explanation": "Field yang diberi pub terbuka untuk dibaca dan ditulis dari luar. Rust menilai tiap field sendiri-sendiri, jadi field lain tetap seperti semula.",
+        "evidence_quote": "Bisa dibaca/tulis dari luar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Modul lampu memuat pub enum Mode dengan varian Terang dan Redup. Kedua varian ditulis tanpa pub. Fungsi main menulis let m = lampu::Mode::Redup. Apa hasilnya?",
+        "options": [
+          "Berhasil, karena varian mengikuti visibilitas enum-nya",
+          "Gagal, karena varian hanya bisa dibuat di modul asalnya",
+          "Gagal, karena varian Redup perlu ditandai pub sendiri",
+          "Berhasil, karena isi sebuah tipe publik ikut menjadi publik"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada enum publik, seluruh varian otomatis publik. Struct berbeda: field di dalam struct publik tetap privat sampai ditandai satu per satu.",
+        "evidence_quote": "seluruh variannya otomatis menjadi publik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andaikan Rust menyembunyikan varian enum publik, seperti ia menyembunyikan field struct. Apa yang paling terganggu bagi pengguna di luar modul?",
+        "options": [
+          "Memanggil fungsi publik yang mengembalikan nilai enum itu",
+          "Menuliskan nama enum itu sebagai tipe parameter fungsi mereka",
+          "Mencocokkan nilai enum itu dengan match untuk tiap kemungkinan",
+          "Menyimpan nilai enum yang mereka terima ke dalam variabel"
+        ],
+        "answer_index": 2,
+        "explanation": "Enum sering dipakai untuk pattern matching, dan pencocokan perlu menyebut variannya. Menyimpan nilai atau menulis nama tipenya cukup bergantung pada enum yang sudah publik.",
+        "evidence_quote": "pengguna luar tidak akan bisa melakukan pencocokan dengan efektif",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di sebuah library, fungsi hitung_ulang berada di modul publik yang bersarang tiga tingkat. Modul-modul di berbagai cabang library itu perlu memanggilnya, sedangkan pengguna library tidak boleh melihatnya. Penanda mana yang cocok?",
+        "options": [
+          "pub(super)",
+          "tanpa penanda",
+          "pub",
+          "pub(crate)"
+        ],
+        "answer_index": 3,
+        "explanation": "pub(crate) membuka fungsi untuk seluruh crate dan menutupnya bagi pihak yang mengimpor library. pub(super) terlalu sempit di sini, karena izinnya hanya menjangkau modul induk.",
+        "evidence_quote": "Pihak luar yang mengimpor library-mu tidak akan bisa melihatnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Modul mesin dan modul roda sejajar di root. Di dalam mesin ada pub mod karburator dengan pub(super) fn setel. Fungsi di modul roda memanggil setel lewat jalur lengkapnya. Apa hasilnya?",
+        "options": [
+          "Berhasil, karena mesin dan roda berada di crate yang sama",
+          "Gagal, karena pub(super) membuka setel untuk root saja",
+          "Berhasil, karena modul karburator sudah ditandai pub",
+          "Gagal, karena setel hanya dibuka untuk modul mesin"
+        ],
+        "answer_index": 3,
+        "explanation": "super menunjuk modul induk, dan induk karburator adalah mesin. Modul roda berada di luar mesin, sehingga izinnya tidak sampai ke sana walaupun crate-nya sama.",
+        "evidence_quote": "memberikan izin akses khusus kepada modul induk",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Root sebuah library memuat mod ukur tanpa pub, yang berisi pub fn jarak. Program lain yang memakai library ini memanggil fungsi jarak melalui modul ukur. Apa hasilnya?",
+        "options": [
+          "Berhasil, karena fungsi jarak sudah ditandai pub",
+          "Berhasil, karena modul di root library terbuka bagi pengguna",
+          "Gagal, karena modul ukur tidak terlihat dari luar library",
+          "Gagal, karena fungsi library harus ditandai pub(crate)"
+        ],
+        "answer_index": 2,
+        "explanation": "Fungsi publik hanya bisa dipanggil dari tempat yang bisa melihat modulnya. Karena ukur privat, pengguna library berhenti di modul itu dan tidak pernah sampai ke jarak.",
+        "evidence_quote": "Bisa dipanggil dari tempat yang bisa melihat modulnya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu merawat library pengolah gambar yang sudah dipakai banyak orang. Di dalamnya, hanya fungsi putar yang ditandai pub. Perubahan mana yang memaksa para pemakainya mengubah kode?",
+        "options": [
+          "Mengganti rumus di fungsi hitung_sudut yang dipanggil putar",
+          "Mengganti nama fungsi putar menjadi rotasi",
+          "Mengganti nama fungsi cek_ukuran menjadi periksa",
+          "Menghapus fungsi baca_piksel yang tidak lagi dipanggil putar"
+        ],
+        "answer_index": 1,
+        "explanation": "Kode pemakai bergantung pada fungsi yang ditandai pub, jadi nama putar menjadi pegangan mereka. Fungsi lainnya privat dan bebas dirombak selama cara memakai library tetap sama. Inilah enkapsulasi.",
+        "evidence_quote": "sekali suatu fungsi dipasangi `pub`, kode orang lain akan langsung bergantung padanya",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_memisahkan-modul-ke-dalam-file-terpisah.html": [
+      {
+        "question": "File src/main.rs memuat baris mod proses_bayar; yang diakhiri titik koma. Di antara lokasi berikut, di mana Rust mencari isi modulnya?",
+        "options": [
+          "src/main/proses_bayar.rs",
+          "src/proses_bayar.rs",
+          "proses_bayar.rs di sebelah Cargo.toml",
+          "src/ProsesBayar.rs"
+        ],
+        "answer_index": 1,
+        "explanation": "Rust mencari file yang namanya sama dengan nama modul, di dalam folder src yang juga memuat main.rs. Penulisannya mengikuti nama modul, jadi snake_case dipakai juga untuk nama file.",
+        "evidence_quote": "Buat file baru di dalam folder `src/` dengan nama yang sesuai dengan nama modul",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu menulis mod cuaca; di main.rs, tetapi belum membuat file apa pun untuk cuaca. Fungsi main juga belum memanggil isinya. Apa yang terjadi saat dikompilasi?",
+        "options": [
+          "Berhasil, karena file modul baru dicari saat isinya dipanggil",
+          "Berhasil, karena modul yang belum berisi dianggap sebagai modul kosong",
+          "Gagal, karena modul harus lebih dulu ditulis dengan kurung kurawal",
+          "Gagal, karena baris itu menyuruh Rust mencari isi modul di file lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Titik koma berarti isi modul berada di file bernama sama, dan file itu tidak ditemukan. Pencarian terjadi karena deklarasinya, sehingga pemanggilan dari main tidak berpengaruh.",
+        "evidence_quote": "Rust akan mencari file bernama pembersihan_data.rs",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Isi file src/teks.rs dibungkus dengan pub mod teks dan kurung kurawal, dan di dalamnya ada pub fn rapikan. main.rs menulis mod teks; lalu memanggil teks::rapikan(). Apa hasilnya?",
+        "options": [
+          "Berhasil, karena kurung kurawal menandai batas isi file modul",
+          "Berhasil, karena dua deklarasi senama digabung menjadi satu",
+          "Gagal, karena rapikan kini berada di modul teks di dalam teks",
+          "Gagal, karena file modul tidak boleh memuat kata kunci mod"
+        ],
+        "answer_index": 2,
+        "explanation": "Isi file teks.rs sudah otomatis menjadi isi modul teks. Pembungkus tambahan membuat satu modul lagi di dalamnya, sehingga teks::rapikan() tidak menemukan fungsi itu.",
+        "evidence_quote": "Isi file tersebut secara otomatis dianggap sebagai isi dari modul tersebut.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Fungsi main memanggil tanggal::cetak() dari modul yang ditulis di main.rs. Isi modul itu lalu kamu pindahkan ke src/tanggal.rs, dan bloknya diganti mod tanggal; di main.rs. Bagaimana bentuk pemanggilannya sekarang?",
+        "options": [
+          "tanggal.rs::cetak()",
+          "cetak()",
+          "src::tanggal::cetak()",
+          "tanggal::cetak()"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang berubah hanya tempat isi modul disimpan, sedangkan nama modulnya tetap tanggal. Karena itu kode di main tidak perlu disesuaikan, dan nama folder atau akhiran .rs tidak masuk ke dalam jalur.",
+        "evidence_quote": "let hasil = pembersihan_data::hapus_spasi(input);",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemula memindahkan seluruh blok mod stok dari main.rs ke src/stok.rs dan tidak menyisakan apa pun tentangnya di main.rs. Fungsi main tetap memanggil stok::hitung(). Apa akibatnya?",
+        "options": [
+          "Berhasil, karena stok.rs berada di folder yang sama dengan main.rs",
+          "Gagal, karena main.rs perlu memuat baris mod stok;",
+          "Gagal, karena pemanggilannya perlu diawali dengan nama folder src",
+          "Berhasil, karena nama file sudah cocok dengan nama di pemanggilan"
+        ],
+        "answer_index": 1,
+        "explanation": "Deklarasi modul tetap tinggal di file induk, hanya kurung kurawalnya yang diganti titik koma. Ibarat buku, bab stok sudah ditulis tetapi belum masuk daftar isi.",
+        "evidence_quote": "Deklarasi di file induk menggunakan `;`",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah sebuah fungsi dipindah ke file modul, pemanggilan dari main.rs memunculkan error yang menyebut function is private. Di mana perbaikannya?",
+        "options": [
+          "Di baris mod dalam main.rs, dengan menambahkan pub di depannya",
+          "Di pemanggilan dalam main.rs, dengan menulis nama filenya",
+          "Di definisi fungsi dalam file modul, dengan menambahkan pub",
+          "Di file modul, dengan membungkus isinya memakai blok mod"
+        ],
+        "answer_index": 2,
+        "explanation": "Error itu menunjuk status fungsinya, jadi pub ditaruh pada fungsi tersebut. Memberi pub pada baris mod mengatur modulnya, sedangkan fungsi di dalamnya tetap privat.",
+        "evidence_quote": "tapi lupa menambahkan `pub`, Rust akan memberikan error",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "File src/sandi.rs berisi pub fn acak yang memanggil fn campur (tanpa pub) di file yang sama. main.rs mendeklarasikan modulnya dan hanya memanggil sandi::acak(). Apakah ini bisa dikompilasi?",
+        "options": [
+          "Ya, karena campur dipanggil dari dalam modulnya sendiri",
+          "Tidak, karena acak ikut menjadi privat saat memakai campur",
+          "Tidak, karena tiap fungsi di file terpisah harus ditandai pub",
+          "Ya, karena baris mod membuka seluruh isi file bagi main.rs"
+        ],
+        "answer_index": 0,
+        "explanation": "Fungsi privat tetap bisa dipakai di dalam modul yang sama. Tanda pub dibutuhkan saat file induk memanggilnya langsung, dan main.rs di sini hanya memanggil acak.",
+        "evidence_quote": "Butuh `pub` untuk diakses file induk",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "File src/surat.rs berisi pub struct Surat dengan field tujuan tanpa pub. main.rs mendeklarasikan modulnya, lalu membuat nilai surat::Surat dengan mengisi tujuan. Apa hasilnya?",
+        "options": [
+          "Gagal, karena field tujuan masih privat bagi main.rs",
+          "Gagal, karena struct hanya bisa dibuat di file asalnya",
+          "Berhasil, karena struct-nya publik dan modulnya dideklarasikan",
+          "Berhasil, karena main.rs adalah induk dari modul surat"
+        ],
+        "answer_index": 0,
+        "explanation": "Memindahkan kode ke file lain tidak mengubah aturan privasi. Kode di main.rs baru bisa mengisi field itu setelah field-nya diberi pub, seperti field server pada contoh EmailConfig.",
+        "evidence_quote": "Meskipun kode telah dipindah ke file berbeda, aturan privasi Rust tetap berlaku.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang mengerjakan fitur berbeda di satu main.rs dan sering mengalami merge conflict. Mengapa memecah modul ke beberapa file dapat menguranginya?",
+        "options": [
+          "Deklarasi mod di main.rs menentukan urutan penggabungan file",
+          "Suntingan tiap orang lebih sering jatuh di file yang berlainan",
+          "Fungsi privat di file modul tidak terlihat oleh anggota tim lain",
+          "Tiap file modul dikompilasi sendiri sehingga hasilnya tidak bercampur"
+        ],
+        "answer_index": 1,
+        "explanation": "Merge conflict berkurang karena anggota tim bisa menyunting file yang berbeda secara bersamaan. Kata kunci mod hanya mendaftarkan modul, dan pub hanya mengatur aksesnya.",
+        "evidence_quote": "Setiap anggota tim bisa mengedit file berbeda secara bersamaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "File laporan.rs berisi kode kueri basis data dan kode tampilan tabel. Keduanya sama-sama dipakai fitur laporan. Penataan mana yang paling sesuai dengan kebiasaan yang baik?",
+        "options": [
+          "Pindahkan keduanya ke main.rs, karena di sanalah laporan dipanggil",
+          "Bungkus keduanya dengan blok mod laporan di dalam file itu",
+          "Pisahkan ke dua modul, satu untuk data dan satu untuk tampilan",
+          "Biarkan bersama, karena keduanya melayani fitur yang sama"
+        ],
+        "answer_index": 2,
+        "explanation": "Pegangannya adalah satu file untuk satu tanggung jawab, dan logika basis data berbeda tanggung jawab dari logika tampilan. Dipakai oleh fitur yang sama belum menjadi alasan untuk mencampurnya.",
+        "evidence_quote": "Hindari mencampuradukkan logika database dan logika UI dalam file modul yang sama.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_mengelola-kompleksitas-hierarki-modul-dengan-folder.html": [
+      {
+        "question": "File src/bank.rs memuat pub mod teller; dan mengikuti pola file dan folder berdampingan. Di mana isi modul teller disimpan?",
+        "options": [
+          "src/teller.rs",
+          "src/bank/teller.rs",
+          "src/bank_teller.rs",
+          "src/teller/bank.rs"
+        ],
+        "answer_index": 1,
+        "explanation": "File anak ditaruh di folder yang namanya sama dengan file induknya, yaitu bank/. Lokasi src/teller.rs cocok bila teller dideklarasikan di main.rs, karena saat itu teller menjadi anak langsung dari root.",
+        "evidence_quote": "untuk menyimpan file-file submodul tersebut",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di folder src ada file lama.rs yang penuh kesalahan tipe data. Tidak ada satu pun deklarasi mod lama; di proyek itu. Apa yang terjadi saat proyek dikompilasi?",
+        "options": [
+          "Gagal, karena setiap file .rs di folder src wajib dideklarasikan",
+          "Berhasil, karena kesalahan di luar main.rs hanya menjadi peringatan",
+          "Berhasil, karena Rust tidak menganggap file itu sebagai bagian proyek",
+          "Gagal, karena seluruh file .rs di dalam folder src ikut dikompilasi"
+        ],
+        "answer_index": 2,
+        "explanation": "Rust hanya mengenal file yang didaftarkan lewat mod di file induknya. Berada di folder src saja belum membuat sebuah file ikut dibaca oleh kompilator.",
+        "evidence_quote": "Rust tidak memindai folder secara otomatis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Fungsi main ingin memanggil media::video::stream(), dengan susunan file dan folder berdampingan. Deklarasi apa yang perlu ada di main.rs?",
+        "options": [
+          "mod video; saja",
+          "mod media; saja",
+          "mod media; dan mod video;",
+          "mod media::video;"
+        ],
+        "answer_index": 1,
+        "explanation": "main.rs cukup mendaftarkan anak langsungnya, yaitu media. File media.rs lalu menjadi jembatan yang mendaftarkan video, sehingga tiap induk hanya mengurus anaknya sendiri.",
+        "evidence_quote": "bertindak sebagai \"jembatan\" atau pintu masuk utama menuju submodul",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Folder src/suara hanya berisi rekam.rs dan putar.rs. Di folder src tidak ada suara.rs, sedangkan main.rs memuat mod suara; di baris awal. Apa hasil kompilasinya?",
+        "options": [
+          "Berhasil, karena folder suara mewakili modul suara",
+          "Gagal, karena rekam dan putar harus didaftarkan di main.rs",
+          "Berhasil, karena kedua anaknya sudah punya file masing-masing",
+          "Gagal, karena modul suara sendiri tidak punya file"
+        ],
+        "answer_index": 3,
+        "explanation": "Rust mencari file untuk modul suara, sedangkan folder saja tidak cukup. Pada pola file dan folder berdampingan, suara.rs mendeklarasikan rekam dan putar, lalu foldernya menyimpan isi keduanya.",
+        "evidence_quote": "File bernama `network.rs` untuk mendeklarasikan anak-anaknya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "File src/auth.rs memuat pub mod login; tetapi kamu menyimpan filenya di src/autentikasi/login.rs. Apa yang terjadi saat dikompilasi?",
+        "options": [
+          "Berhasil, karena Rust menelusuri setiap folder di dalam src",
+          "Gagal, karena nama folder berbeda dari nama file induknya",
+          "Berhasil, karena nama login.rs sudah sama dengan nama modulnya",
+          "Gagal, karena login harus dideklarasikan dari main.rs"
+        ],
+        "answer_index": 1,
+        "explanation": "File anak dari auth.rs dicari di folder auth/, sehingga folder autentikasi/ tidak pernah diperiksa. Nama file yang cocok belum cukup kalau foldernya salah.",
+        "evidence_quote": "Nama folder harus **sama persis** dengan nama file induknya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah proyek memiliki modul cucu di src/peta/jalan/rute.rs. Di file mana deklarasi mod rute seharusnya ditulis?",
+        "options": [
+          "src/peta/jalan.rs",
+          "src/peta/jalan/rute.rs",
+          "src/main.rs",
+          "src/peta.rs"
+        ],
+        "answer_index": 0,
+        "explanation": "Folder jalan/ menyimpan anak-anak dari jalan.rs, jadi jalan.rs yang mendaftarkan rute. Polanya berulang di setiap tingkat: main.rs mendaftarkan peta, lalu peta.rs mendaftarkan jalan.",
+        "evidence_quote": "pub mod compression; // Mencari file di media/image/compression.rs",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "main.rs memanggil menu::minuman::seduh() dan compiler melaporkan bahwa modul minuman privat. Fungsi seduh sudah ditandai pub. Di mana pub perlu ditambahkan?",
+        "options": [
+          "Pada baris pertama minuman.rs",
+          "Pada pemanggilan seduh() di main.rs",
+          "Pada baris mod minuman; di menu.rs",
+          "Pada baris mod menu; di main.rs"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang tertutup adalah submodul minuman, dan visibilitasnya ditentukan di tempat ia dideklarasikan, yaitu file induknya. Setelah baris itu menjadi pub mod minuman; jalurnya terbuka bagi main.rs.",
+        "evidence_quote": "Secara default, semua isi modul bersifat privat. Pastikan untuk menambahkan visibilitas `pub`",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "File stasiun.rs memuat deklarasi submodul peron dan jadwal, dan juga pub fn cek_status. Modul stasiun sudah terdaftar di main.rs. Bagaimana fungsi main memanggil cek_status?",
+        "options": [
+          "stasiun::cek_status()",
+          "stasiun::stasiun::cek_status()",
+          "cek_status()",
+          "stasiun::peron::cek_status()"
+        ],
+        "answer_index": 0,
+        "explanation": "Fungsi itu ditulis langsung di file stasiun.rs, sehingga ia milik modul stasiun. File induk boleh berisi kode sendiri di samping deklarasi anak-anaknya.",
+        "evidence_quote": "pub fn print_status() {",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Modul nota hanya 150 baris, tetapi memuat dua urusan yang berdiri sendiri: hitungan pajak dan pencetakan PDF. Apakah modul ini layak disusun menjadi hierarki folder?",
+        "options": [
+          "Layak, karena setiap fungsi sebaiknya punya file sendiri",
+          "Belum layak, karena panjangnya masih di bawah 200 baris",
+          "Belum layak, karena folder ditujukan untuk modul bercucu",
+          "Layak, karena tanggung jawab subkomponennya berbeda"
+        ],
+        "answer_index": 3,
+        "explanation": "Ada dua pertimbangan yang masing-masing bisa menjadi alasan: modul terasa terlalu besar, atau subkomponennya berbeda tanggung jawab. Angka 200 sampai 300 baris hanya contoh untuk pertimbangan ukuran.",
+        "evidence_quote": "ketika modul tersebut memiliki subkomponen dengan tanggung jawab yang berbeda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "File src/gudang.rs memuat mod rak; tanpa pub, dan pub fn cari yang memanggil rak::temukan(). Fungsi temukan di src/gudang/rak.rs sudah ditandai pub. main.rs mendeklarasikan mod gudang; dan hanya memanggil gudang::cari(). Apa hasil kompilasinya?",
+        "options": [
+          "Gagal, karena submodul di dalam folder harus ditulis dengan pub mod",
+          "Gagal, karena fungsi cari ikut tertutup selama rak masih privat",
+          "Berhasil, karena yang memakai rak hanya modul induknya",
+          "Berhasil, karena pub pada temukan membuat modul rak ikut publik"
+        ],
+        "answer_index": 2,
+        "explanation": "Tanda pub pada submodul dibutuhkan saat modul luar ingin mengaksesnya. Di sini main.rs cukup sampai di cari, dan pemanggilan ke rak terjadi di dalam gudang sendiri. Tanda pub pada temukan hanya mengatur fungsinya, sedangkan modul rak tetap privat.",
+        "evidence_quote": "agar submodul atau fungsi di dalamnya bisa diakses oleh modul luar",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_memahami-pohon-modul-module-tree.html": [
+      {
+        "question": "Sebuah kode menyebut crate::armada::truk::Muatan, dan Muatan adalah sebuah struct. Bagaimana peran tiap bagian dalam module tree?",
+        "options": [
+          "crate batang, armada akar, truk dan Muatan cabang",
+          "crate akar, armada cabang, truk dan Muatan daun",
+          "armada akar, truk cabang, Muatan daun",
+          "crate akar, armada dan truk cabang, Muatan daun"
+        ],
+        "answer_index": 3,
+        "explanation": "Akar pohon adalah crate, modul menjadi cabang yang mengelompokkan, dan item seperti struct berada di ujungnya. truk masih cabang karena ia modul yang memuat item lain.",
+        "evidence_quote": "adalah daun-daun di ujung cabang, seperti function, struct, atau enum",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Fungsi catat ditulis di root crate. Di file yang sama ada mod toko, dan fungsi di dalamnya memanggil catat() begitu saja. Apa hasil kompilasinya?",
+        "options": [
+          "Gagal, karena catat belum ditandai dengan pub",
+          "Gagal, karena catat dicari di dalam modul toko",
+          "Berhasil, karena item di root terlihat dari semua modul",
+          "Berhasil, karena keduanya ditulis di file yang sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Relative path mulai mencari dari modul tempat kode ditulis, dan di dalam toko tidak ada catat. Pemanggilannya perlu naik dulu lewat super, atau berangkat dari root lewat crate.",
+        "evidence_quote": "Relative Path memulai pencarian dari module tempat kode tersebut ditulis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di dalam modul crate::kampus::perpus, sebuah fungsi menulis super::jam(). Item mana yang dituju?",
+        "options": [
+          "crate::perpus::jam",
+          "crate::jam",
+          "crate::kampus::perpus::jam",
+          "crate::kampus::jam"
+        ],
+        "answer_index": 3,
+        "explanation": "super naik tepat satu tingkat dari modul saat ini, sehingga dari perpus ia sampai di kampus. super tidak langsung melompat ke root, kecuali modul saat ini memang berada tepat di bawah root.",
+        "evidence_quote": "berguna untuk mengakses item yang berada tepat satu tingkat di atas module saat ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Modul gudang memuat fungsi hitung dan periksa. Di dalam periksa, seseorang menulis self::hitung(), lalu temannya menggantinya dengan hitung(). Tidak ada nama hitung lain di sana. Apa yang berubah?",
+        "options": [
+          "Tidak ada, keduanya menuju fungsi hitung di modul gudang",
+          "Pencarian berpindah dari modul induk ke modul gudang",
+          "Pencarian berpindah dari modul gudang ke root crate",
+          "Pemanggilan method berubah menjadi pemanggilan fungsi biasa"
+        ],
+        "answer_index": 0,
+        "explanation": "Di dalam gudang, nama langsung dan self sampai di fungsi hitung yang sama, karena self merujuk ke modul saat ini. Untuk naik ke modul induk dipakai super, dan untuk berangkat dari root dipakai crate.",
+        "evidence_quote": "Merujuk ke module saat ini (mirip dengan `./` di terminal)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Fungsi cetak di crate::laporan memanggil crate::format::angka(). Kamu memindahkan cetak ke crate::admin::harian, sedangkan angka tetap di tempatnya. Bagaimana nasib pemanggilan itu?",
+        "options": [
+          "Tetap valid, karena rutenya dihitung dari root crate",
+          "Rusak, karena pemanggilnya kini satu tingkat lebih dalam",
+          "Tetap valid, karena Rust menyesuaikan path saat kode dipindah",
+          "Rusak, karena crate kini menunjuk ke modul admin"
+        ],
+        "answer_index": 0,
+        "explanation": "Absolute path tidak bergantung pada letak pemanggilnya, jadi memindahkan cetak tidak memengaruhinya. Rust tidak mengubah tulisan path untukmu: path ini bertahan karena titik awalnya memang tetap.",
+        "evidence_quote": "ketika kamu ingin pemanggilan tersebut tetap valid meskipun kamu memindahkan kode pemanggilnya ke module lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Modul servis berisi fungsi log dan sub-modul mesin. Seluruh servis, bersama mesin, dipindah dari root ke dalam modul bengkel. Di dalam mesin ada dua pemanggilan: super::log() dan crate::servis::log(). Mana yang perlu diubah?",
+        "options": [
+          "super::log() saja",
+          "Tidak ada yang perlu diubah",
+          "crate::servis::log() saja",
+          "super::log() dan crate::servis::log()"
+        ],
+        "answer_index": 2,
+        "explanation": "Hubungan mesin dan induknya tidak berubah, sehingga super tetap menunjuk servis. Rute dari root berubah menjadi crate::bengkel::servis, jadi path absolut yang lama tidak lagi sampai.",
+        "evidence_quote": "karena path `super` tetap valid",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Modul parkir dan modul stadion sejajar di root crate. Di dalam stadion ada sub-modul publik tribun dengan fungsi publik cari_kursi. Jalur relatif mana yang benar dari sebuah fungsi di modul parkir?",
+        "options": [
+          "super::tribun::cari_kursi()",
+          "self::stadion::tribun::cari_kursi()",
+          "stadion::tribun::cari_kursi()",
+          "super::stadion::tribun::cari_kursi()"
+        ],
+        "answer_index": 3,
+        "explanation": "Dari parkir, kamu naik satu tingkat ke root dengan super, lalu turun ke stadion dan tribun. Tanpa super, stadion dicari di dalam parkir, padahal keduanya sejajar.",
+        "evidence_quote": "menggunakan super untuk naik ke root, lalu turun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Fungsi hitung di modul crate::pajak tidak ditandai pub. Sebuah fungsi di modul crate::kasir memanggil crate::pajak::hitung(). Ejaan jalurnya sudah tepat. Apa hasilnya?",
+        "options": [
+          "Gagal, karena hitung tersembunyi bagi modul kasir",
+          "Gagal, karena jalur antarmodul harus ditulis dengan super",
+          "Berhasil, karena absolute path bisa mencapai seluruh isi crate",
+          "Berhasil, karena pajak dan kasir berada di crate yang sama"
+        ],
+        "answer_index": 0,
+        "explanation": "Jalur yang tepat hanya menunjukkan letak item, sedangkan izin aksesnya diatur oleh pub. Mengganti crate dengan super tidak menolong, karena hitung tetap privat bagi kasir.",
+        "evidence_quote": "path yang benar belum tentu bisa langsung diakses",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di root crate ada modul harga, dan di dalam modul menu juga ada sub-modul bernama harga. Keduanya punya pub fn hitung. Sebuah fungsi di modul menu menulis harga::hitung(), tanpa baris use apa pun. Fungsi mana yang terpanggil?",
+        "options": [
+          "Milik crate::harga, karena modul di root didahulukan",
+          "Milik crate::menu::harga, karena letaknya langsung di dalam menu",
+          "Tidak ada, karena dua modul senama membuat path itu ambigu",
+          "Milik crate::harga, karena path tanpa super dibaca dari root"
+        ],
+        "answer_index": 1,
+        "explanation": "Path relatif bisa dimulai dengan nama modul yang berada di tingkat yang sama dengan kode pemanggilnya. Untuk memakai harga yang ada di root, tulis super::harga::hitung() atau crate::harga::hitung(). Dua modul senama tidak bentrok karena induknya berbeda.",
+        "evidence_quote": "Nama item atau module yang berada di tingkat yang sama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di proyek besar, seorang pembaca kode menemukan crate::models::user::User di file yang belum pernah ia buka. Keuntungan apa yang ia dapat dari bentuk path ini?",
+        "options": [
+          "Path itu tetap berlaku walaupun User dipindah ke modul lain",
+          "User bisa dipakai di crate lain dengan path yang sama persis",
+          "Letak User terbaca tanpa perlu tahu posisi file yang dibuka",
+          "User pasti bisa diakses, karena path absolut melewati aturan pub"
+        ],
+        "answer_index": 2,
+        "explanation": "Absolute path menuliskan rute lengkap dari root, sehingga pembaca tidak perlu menghitung dari posisinya. Ketahanannya berlaku saat pemanggil yang pindah, sedangkan memindahkan User mengubah rutenya.",
+        "evidence_quote": "tanpa perlu mengecek posisi file saat ini",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_penyederhanaan-scope-dengan-kata-kunci-use.html": [
+      {
+        "question": "Di bagian atas sebuah file ada baris use crate::gudang::rak. Di file yang sama ada blok mod kasir, dan fungsi di dalam blok itu memanggil rak::ambil(). Apakah kode ini bisa dikompilasi?",
+        "options": [
+          "Gagal, sebab modul kasir punya scope sendiri yang belum memuat nama rak",
+          "Gagal, sebab baris use hanya boleh ditulis di dalam fungsi yang memakainya",
+          "Berhasil, asalkan blok mod kasir ditulis di bawah baris use tersebut",
+          "Berhasil, sebab baris use di atas file berlaku untuk semua modul di file itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Pintasan dari use hanya berlaku di scope tempat baris itu ditulis. Blok mod kasir membuka scope baru, walaupun letaknya di file yang sama. Kalau kasir juga butuh rak, tulis use di dalam blok itu.",
+        "evidence_quote": "perlu diingat bahwa `use` hanya berlaku untuk scope tempat ia didefinisikan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di baris 300 sebuah file ada panggilan kirim_ulang(). Temanmu tidak tahu apakah fungsi itu ditulis di file tersebut atau berasal dari modul surat::antrean. Perubahan mana yang mengikuti konvensi Rust dan menghilangkan keraguannya?",
+        "options": [
+          "Impor fungsinya dengan path absolut, lalu panggil kirim_ulang()",
+          "Impor semua isi antrean dengan glob, lalu panggil kirim_ulang()",
+          "Impor modul antrean, lalu panggil antrean::kirim_ulang()",
+          "Impor fungsinya dengan alias kirim, lalu panggil kirim()"
+        ],
+        "answer_index": 2,
+        "explanation": "Untuk fungsi, modul induknya yang dibawa ke scope. Nama modul di depan panggilan menunjukkan bahwa fungsi itu didefinisikan di tempat lain. Path absolut di baris use saja belum membantu, sebab di baris 300 pembaca tetap melihat nama fungsi tanpa asal-usul.",
+        "evidence_quote": "Cara ini menunjukkan secara visual bahwa fungsi tersebut didefinisikan di luar scope saat ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemula mengimpor modul std::collections, lalu menulis collections::HashMap::new() di seluruh kodenya. Kodenya berjalan. Saran mana yang sesuai dengan kebiasaan penulisan Rust?",
+        "options": [
+          "Impor HashMap langsung, sebab namanya sendiri sudah menunjukkan sebuah tipe",
+          "Tulis path std lengkap di tiap panggilan, sebab HashMap berasal dari luar crate",
+          "Impor fungsi new langsung, sebab itulah bagian yang dipanggil berulang kali",
+          "Pertahankan, sebab setiap item sebaiknya dipanggil lewat modul induknya"
+        ],
+        "answer_index": 0,
+        "explanation": "Struct dan enum biasanya diimpor langsung. HashMap::new() sudah jelas merujuk ke sebuah tipe, jadi awalan modul tidak menambah kejelasan. Aturan membawa modul induk ditujukan untuk fungsi, karena nama fungsi tanpa awalan bisa dikira fungsi lokal.",
+        "evidence_quote": "untuk tipe data seperti struct atau enum, biasanya kita mengimpor item tersebut secara langsung",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu modul memuat dua baris: use pembaca::Galat dan use pengirim::Galat. Compiler menolaknya. Perubahan mana yang membuat kedua tipe itu bisa dipakai di modul tersebut?",
+        "options": [
+          "Satukan keduanya dengan kurung kurawal dalam satu baris use",
+          "Tambahkan self di depan salah satunya agar dibaca sebagai modul",
+          "Tukar urutan barisnya agar tipe yang lebih sering dipakai menang",
+          "Impor salah satunya dengan as, misalnya sebagai GalatKirim"
+        ],
+        "answer_index": 3,
+        "explanation": "Dua item bernama sama tidak bisa masuk ke satu scope dengan nama itu juga. Kata kunci as memberi salah satunya nama samaran. Kurung kurawal hanya mengelompokkan impor, jadi kedua nama Galat tetap bertabrakan.",
+        "evidence_quote": "kita menggunakan kata kunci `as` untuk memberikan alias (nama samaran)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah file memanggil io::stdout() dan juga memakai trait Write yang berada di dalam std::io. Baris tunggal mana yang menyediakan kedua nama itu?",
+        "options": [
+          "use std::{io::Write};",
+          "use std::io::Write as io;",
+          "use std::io::{self, Write};",
+          "use std::io::{io, Write};"
+        ],
+        "answer_index": 2,
+        "explanation": "Di dalam kurung kurawal, self mewakili path di depannya, yaitu std::io. Hasilnya, nama io dan Write sama-sama masuk ke scope. Menulis io di dalam kurung berarti mencari item bernama io di dalam std::io.",
+        "evidence_quote": "Jika salah satu item adalah parent path itu sendiri, gunakan kata kunci `self`:",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga baris use untuk std::cmp::Ordering, std::io, dan std::collections::HashMap digabung menjadi satu baris dengan kurung kurawal. Apa pengaruhnya bagi kode di bawahnya?",
+        "options": [
+          "Ordering dan HashMap kini dipanggil lewat cmp dan collections",
+          "Semua item publik di cmp, io, dan collections kini ikut tersedia",
+          "Tidak ada; nama Ordering, io, dan HashMap dipakai seperti semula",
+          "Ketiga nama kini perlu awalan std karena berbagi satu induk"
+        ],
+        "answer_index": 2,
+        "explanation": "Nested path hanya merapikan penulisan impor yang punya induk sama. Item yang dibawa ke scope tetap tiga itu. Membawa semua item publik adalah tugas operator glob.",
+        "evidence_quote": "Kita bisa menggunakan kurung kurawal `{}` untuk mengelompokkan item yang berasal dari parent yang sama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kodemu memuat use peta::* dan use kamus::*, lalu memanggil cari() milik peta. Pada versi baru, kamus juga menambahkan fungsi publik bernama cari. Apa yang terjadi pada panggilanmu?",
+        "options": [
+          "Fungsi baru diabaikan sampai namanya ditulis di baris use",
+          "Fungsi milik kamus yang dipakai, sebab baris use-nya paling bawah",
+          "Fungsi milik peta tetap dipakai, sebab nama itu lebih dulu ada",
+          "Compiler menolaknya, sebab nama cari kini punya dua asal"
+        ],
+        "answer_index": 3,
+        "explanation": "Glob membawa semua item publik, termasuk yang baru ditambahkan kemudian. Dua nama cari lalu bentrok, padahal kodemu sendiri tidak berubah. Itulah risiko glob saat modul yang diimpor berkembang.",
+        "evidence_quote": "berisiko menimbulkan konflik nama jika modul tersebut menambahkan fungsi baru di masa mendatang",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dari empat tempat berikut, mana yang paling lazim memakai operator glob?",
+        "options": [
+          "File definisi struct",
+          "File pengujian",
+          "File main.rs",
+          "File logika bisnis"
+        ],
+        "answer_index": 1,
+        "explanation": "Glob biasanya muncul di file pengujian atau saat menyiapkan prelude. Di tempat lain ia perlu dipakai hati-hati, sebab pembaca jadi sulit mengetahui asal-usul suatu item.",
+        "evidence_quote": "Biasanya, operator glob digunakan dalam file pengujian (testing) atau saat menyiapkan prelude.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di sebuah file ada baris use serde_json::Result as JsonResult, lalu ada fungsi yang mengembalikan JsonResult<()>. Sebenarnya apa JsonResult itu?",
+        "options": [
+          "Nama asli tipe itu di serde_json sebelum disingkat menjadi Result",
+          "Tipe Result milik serde_json yang diberi nama lain di sini",
+          "Gabungan Result bawaan Rust dengan Result milik serde_json",
+          "Tipe baru yang membungkus Result milik serde_json di dalamnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kata kunci as hanya memberi nama samaran saat mengimpor. Tipenya tetap Result milik serde_json, tanpa pembungkus. Nama baru itu mencegah bentrok dengan Result lain.",
+        "evidence_quote": "Mengubah nama agar tidak terjadi konflik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menghapus baris use crate::laporan::cetak, lalu mengganti setiap cetak::mulai() dengan crate::laporan::cetak::mulai(). Apa akibatnya?",
+        "options": [
+          "Kompilasi gagal, sebab modul cetak belum dimuat tanpa baris use",
+          "Program tetap sama, hanya penulisannya lebih panjang dan berulang",
+          "Program melambat, sebab path panjang ditelusuri di tiap panggilan",
+          "Kompilasi gagal, sebab path dari crate hanya berlaku di baris use"
+        ],
+        "answer_index": 1,
+        "explanation": "Baris use hanya membuat pintasan untuk path yang memang sudah bisa dipakai. Tanpa use, path lengkap tetap sah. Yang hilang adalah kenyamanan membaca dan menulisnya.",
+        "evidence_quote": "sehingga kamu tidak perlu menuliskan path absolut yang panjang berulang kali",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_navigasi-hierarki-dengan-super-dan-self.html": [
+      {
+        "question": "Fungsi bersihkan ada di modul dapur. Di dalam dapur ada submodul cuci, dan kode di cuci memanggil self::bersihkan(). Semuanya ditulis dalam satu file. Apa hasil kompilasinya?",
+        "options": [
+          "Berhasil, sebab self mencakup dapur beserta submodulnya",
+          "Berhasil, sebab kedua modul berada di file yang sama",
+          "Gagal, sebab self menunjuk ke modul cuci",
+          "Gagal, sebab self hanya boleh dipakai di baris use"
+        ],
+        "answer_index": 2,
+        "explanation": "self merujuk pada modul tempat kode ditulis, yaitu cuci, padahal bersihkan milik dapur. Untuk naik ke induknya, pakai super::bersihkan(). Letak kedua modul di satu file tidak mengubah arti self.",
+        "evidence_quote": "Keyword **`self`** merujuk pada modul tempat kode tersebut ditulis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di modul kebun ada fn siapkan_air yang ditulis tanpa pub. Submodul pompa, yang berada di dalam kebun, memanggil super::siapkan_air(). Apa hasil kompilasinya?",
+        "options": [
+          "Gagal, sebab fungsi privat tertutup bagi semua submodul di dalamnya",
+          "Gagal, sebab super hanya menjangkau item yang ditandai pub",
+          "Berhasil, asalkan submodul pompa ditandai dengan pub",
+          "Berhasil, sebab modul anak boleh memakai fungsi privat induknya"
+        ],
+        "answer_index": 3,
+        "explanation": "Fungsi di modul induk bisa dipanggil lewat super walaupun ditulis tanpa pub. Penanda pub pada submodul mengatur siapa yang boleh masuk ke submodul itu dari luar. Penanda itu tidak memengaruhi apa yang bisa dipakai submodul dari induknya.",
+        "evidence_quote": "fn sajikan_makanan() {",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Fungsi bunyikan_alarm ada di crate root. Dari dalam modul crate::hotel::lantai::kamar, seseorang memanggil super::super::bunyikan_alarm() dan compiler tidak menemukannya. Perbaikan mana yang tepat?",
+        "options": [
+          "Ganti super pertama dengan self",
+          "Kurangi satu super dari depan path",
+          "Tambahkan satu super lagi di depan path",
+          "Tandai modul lantai dan hotel dengan pub"
+        ],
+        "answer_index": 2,
+        "explanation": "Dari kamar, super pertama sampai di lantai dan super kedua sampai di hotel. Perlu satu langkah lagi untuk tiba di crate root. Menghitung mulai dari modul tempat kode ditulis membantu menemukan jumlah yang pas.",
+        "evidence_quote": "// Bisa menggunakan super berkali-kali untuk naik lebih tinggi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kode di submodul struk memanggil super::format_rupiah() enam kali tanpa baris use. Temanmu bilang kode ini keliru karena super seharusnya ditulis di baris use. Tanggapan mana yang tepat?",
+        "options": [
+          "Kodenya sah; use super::format_rupiah hanya memendekkan panggilan",
+          "Kodenya sah, tetapi hanya panggilan pertama yang boleh memakai super",
+          "Temanmu benar, sebab super hanya dikenali di baris use",
+          "Temanmu benar, sebab fungsi milik induk perlu diimpor sebelum dipanggil"
+        ],
+        "answer_index": 0,
+        "explanation": "super bisa dipakai langsung di depan nama fungsi saat memanggilnya. Baris use super::format_rupiah membawa nama itu ke scope, sehingga panggilan berikutnya cukup memakai nama fungsinya. Keduanya menuju fungsi yang sama.",
+        "evidence_quote": "// Memanggil fungsi di parent module (satu tingkat di atas)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "File src/toko/kasir.rs berisi modul kasir, submodul dari toko. Proyek ini menaruh file utama modul di samping foldernya. Kode di kasir memanggil super::diskon(). Di file mana fungsi diskon ditulis?",
+        "options": [
+          "src/toko/kasir.rs",
+          "src/main.rs",
+          "src/toko.rs",
+          "src/toko/diskon.rs"
+        ],
+        "answer_index": 2,
+        "explanation": "super naik ke modul induk, yaitu toko, dan isi modul toko ada di src/toko.rs. Perumpamaan ../ membantu membayangkan arah naiknya. Yang dihitung tetap tingkat modul, sehingga super dari kasir tidak melompat ke main.rs.",
+        "evidence_quote": "Keyword **`super`** memungkinkan kita untuk mengakses item yang berada di parent module.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Modul kartu berada di dalam modul permainan dan memanggil super::acak(), fungsi milik permainan. Kemudian modul kartu saja yang dipindahkan, langsung ke crate root. Apa akibatnya?",
+        "options": [
+          "super kini menunjuk ke crate root, dan acak tidak ada di sana",
+          "Panggilan tetap berhasil, sebab path relatif tahan pemindahan",
+          "super kini sama dengan self, sebab kartu tidak punya induk",
+          "super tetap menunjuk ke permainan, tempat asal modul kartu"
+        ],
+        "answer_index": 0,
+        "explanation": "Arti super bergantung pada posisi modul saat ini. Setelah kartu pindah sendirian, induknya berganti menjadi crate root. Path relatif aman dipindahkan selama hubungan induk dan anaknya ikut terjaga.",
+        "evidence_quote": "Saat mengakses item yang berada tepat satu tingkat di atas (parent module).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah modul bersarang empat tingkat memanggil fungsi di cabang lain lewat super::super::super::super::gudang::stok::cek(). Kodenya berjalan. Saran mana yang paling sesuai untuk path ini?",
+        "options": [
+          "Pertahankan, sebab path relatif cocok untuk jarak berapa pun",
+          "Ganti dengan path absolut yang dimulai dari crate",
+          "Ganti dengan self, sebab keduanya berada di crate yang sama",
+          "Ringkas menjadi satu super, sebab Rust naik sampai menemukan gudang"
+        ],
+        "answer_index": 1,
+        "explanation": "Path absolut cocok saat targetnya ada di cabang hierarki yang jauh berbeda. Dengan crate::gudang::stok::cek, letaknya terbaca tanpa menghitung super. Satu super hanya naik satu tingkat, jadi tidak akan sampai ke cabang itu.",
+        "evidence_quote": "Saat mengakses item dari modul di cabang hierarki yang jauh berbeda.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Fungsi pub fn ke_fahrenheit ditulis di sebuah file, dan modul tests ada di bagian bawah file yang sama. Saat cargo test dijalankan, compiler berkata nama ke_fahrenheit tidak ditemukan di dalam tests. Apa penyebabnya?",
+        "options": [
+          "Modul tests dianggap crate lain sehingga perlu nama library di depan",
+          "Atribut cfg(test) mengabaikan semua kode di luar modul tests",
+          "Fungsi yang diuji seharusnya ditulis di bawah modul tests",
+          "Modul tests punya scope sendiri dan belum mengambil nama dari induknya"
+        ],
+        "answer_index": 3,
+        "explanation": "Berada di file yang sama tidak berarti berada di scope yang sama. Modul tests adalah submodul, jadi fungsi di file itu milik induknya. Baris use super::ke_fahrenheit membawanya masuk.",
+        "evidence_quote": "karena fungsi tersebut berada di luar scope modul `tests`",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "File src/ukur.rs berisi fungsi luas dan modul tests, dan ukur dideklarasikan di crate root. Baris mana di dalam tests yang hasilnya sama dengan use super::luas?",
+        "options": [
+          "use crate::luas",
+          "use crate::ukur::luas",
+          "use crate::ukur::tests::luas",
+          "use self::luas"
+        ],
+        "answer_index": 1,
+        "explanation": "Induk dari tests adalah modul ukur, jadi path absolutnya melewati crate lalu ukur. Path crate::luas menunjuk ke crate root, padahal fungsi itu ada di ukur. Sementara itu self::luas mencari di dalam tests sendiri.",
+        "evidence_quote": "Tanpa `super` (atau absolute path), modul `tests` tidak bisa langsung mengakses fungsi yang ingin diuji",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Path modul bisa diibaratkan path folder di komputer. Path super::arsip::buka paling mirip dengan yang mana?",
+        "options": [
+          "/arsip/buka",
+          "../arsip/buka",
+          "./arsip/buka",
+          "../../arsip/buka"
+        ],
+        "answer_index": 1,
+        "explanation": "super setara dengan ../ yang naik ke folder induk, lalu path masuk ke arsip. Tanda ./ setara dengan self karena tetap di tempat yang sama. Path yang dimulai dari akar lebih mirip dengan crate.",
+        "evidence_quote": "sedangkan `super` adalah seperti `../` (parent directory)",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/09_re-exporting-dengan-pub-use-menciptakan-antarmuka-yang-elegan.html": [
+      {
+        "question": "File lib.rs milik library geometri berisi mod bentuk dan use self::bentuk::Lingkaran. Struct Lingkaran sudah ditandai pub. Pengguna library menulis use geometri::Lingkaran. Apakah kodenya bisa dikompilasi?",
+        "options": [
+          "Berhasil, sebab penanda pub pada struct sudah cukup untuk pengguna luar",
+          "Gagal, sebab use biasa hanya membuka nama itu di dalam library sendiri",
+          "Berhasil, sebab Lingkaran sudah masuk ke scope akar library",
+          "Gagal, sebab isi modul privat tidak bisa diberi jalur publik"
+        ],
+        "answer_index": 1,
+        "explanation": "Secara default use membawa nama ke scope secara privat. Supaya pengguna luar ikut bisa memakainya, baris itu perlu ditulis dengan pub use. Penanda pub pada struct belum memberi pengguna jalur untuk mencapainya.",
+        "evidence_quote": "Secara default, kata kunci `use` hanya membawa item ke dalam scope saat ini secara **privat**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di lib.rs ada pub mod alat dan pub use self::alat::campur. Apa akibatnya bagi nama campur?",
+        "options": [
+          "Bisa dipakai langsung di lib.rs dan diimpor pengguna dari akar library",
+          "Bisa dipanggil dari semua modul di library tanpa path dan tanpa baris use",
+          "Bisa diimpor pengguna dari akar library, tetapi lib.rs butuh baris use sendiri",
+          "Bisa dipakai langsung di lib.rs, tetapi pengguna tetap harus lewat modul alat"
+        ],
+        "answer_index": 0,
+        "explanation": "pub use melakukan dua hal sekaligus. Ia memasukkan item ke scope tempat baris itu ditulis, lalu membukanya bagi siapa saja yang mengimpor modul tersebut. Modul lain di library punya scope sendiri, jadi di sana campur tetap perlu path atau baris use.",
+        "evidence_quote": "Memasukkan item ke dalam scope aktif saat ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "File src/pesanan/mod.rs berisi mod proses dan pub use proses::*. Di proses.rs ada pub fn buat. Lewat jalur mana main.rs, yang sudah mendeklarasikan mod pesanan, bisa memanggil fungsi itu?",
+        "options": [
+          "Kedua jalur, dengan atau tanpa proses",
+          "crate::buat, sebab isinya sudah diekspor ulang",
+          "crate::pesanan::buat saja",
+          "crate::pesanan::proses::buat saja"
+        ],
+        "answer_index": 2,
+        "explanation": "Modul proses dideklarasikan tanpa pub, jadi jalur yang melewatinya tertutup dari luar pesanan. Yang terbuka adalah hasil ekspor ulangnya di tingkat pesanan. Pemanggil pun tidak perlu tahu file mana yang memuat fungsi itu.",
+        "evidence_quote": "// Re-export agar pengguna tidak perlu tahu file spesifiknya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Library statistik menyimpan rata_rata di modul privat, lalu mengekspornya ulang di lib.rs. Penulisnya memindahkan fungsi itu ke modul privat lain dan menyesuaikan baris pub use. Apa yang perlu dilakukan pengguna yang menulis use statistik::rata_rata?",
+        "options": [
+          "Memberi alias agar nama lama tetap dikenali",
+          "Tidak ada; jalur yang ia pakai masih tersedia",
+          "Mengganti baris use dengan lokasi modul yang baru",
+          "Menambah baris use kedua untuk modul yang baru"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengguna bergantung pada jalur di akar library, dan jalur itu tidak berubah. Perpindahan di dalam cukup ditangani penulis lewat pub use. Modul asalnya privat, jadi tidak ada pengguna yang bergantung pada lokasi lama.",
+        "evidence_quote": "Kamu bebas mengubah struktur folder internal tanpa merusak kode pengguna selama jalur `pub use` di `lib.rs` tidak berubah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Library naskah punya pub mod olah, di dalamnya pub mod teks dengan fungsi rapikan, serta pub use yang mengekspor rapikan di akar. Penulis memindahkan rapikan ke modul lain dan memperbarui pub use. Kode siapa yang rusak?",
+        "options": [
+          "Tidak ada, sebab pub use sudah mengarah ke lokasi baru",
+          "Pengguna yang mengimpor naskah::olah::teks::rapikan",
+          "Semua pengguna, lewat jalur mana pun mereka mengimpor",
+          "Pengguna yang mengimpor naskah::rapikan"
+        ],
+        "answer_index": 1,
+        "explanation": "Modul yang ditandai pub membuat jalur panjangnya ikut menjadi jalur publik. Sebagian pengguna bisa memakainya, dan jalur itulah yang hilang. Agar bebas memindahkan isi, modul internal dideklarasikan tanpa pub.",
+        "evidence_quote": "modul internalnya tidak dideklarasikan dengan `pub mod`",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah tim ingin pengguna librarynya menulis jalur impor yang pendek, padahal foldernya bersarang empat tingkat. Rencana mana yang memenuhi keinginan itu tanpa mengorbankan kerapian internal?",
+        "options": [
+          "Pertahankan foldernya, lalu buka item yang perlu dengan pub use di lib.rs",
+          "Pertahankan foldernya, lalu minta pengguna memberi alias dengan as",
+          "Pertahankan foldernya, lalu tandai modul di setiap tingkat dengan pub",
+          "Ratakan foldernya, sebab jalur publik mengikuti letak file"
+        ],
+        "answer_index": 0,
+        "explanation": "Susunan internal tidak harus sama dengan susunan yang dilihat pengguna. pub use menyediakan jalur pendek tanpa memindahkan file. Menandai semua modul dengan pub memang membuka akses, tetapi jalurnya tetap panjang.",
+        "evidence_quote": "Struktur internal kode kamu (bagaimana kamu mengaturnya) tidak harus sama dengan struktur publik kode kamu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengguna mengeluh karena harus membuka submodul satu per satu di halaman hasil cargo doc untuk menemukan dua fungsi terpenting. Perubahan mana yang memunculkan keduanya di halaman utama?",
+        "options": [
+          "Ekspor ulang kedua fungsi itu di lib.rs",
+          "Pindahkan kedua fungsi ke file terpisah bernama utama",
+          "Ubah pub mod menjadi mod pada submodul keduanya",
+          "Impor kedua fungsi itu di lib.rs dengan use biasa"
+        ],
+        "answer_index": 0,
+        "explanation": "Item yang diekspor ulang di akar library langsung muncul di halaman utama dokumentasi. use biasa bersifat privat, sehingga tidak menambah apa pun pada API publik.",
+        "evidence_quote": "semua item yang di-re-export akan langsung muncul di halaman utama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penulis library pengolah gambar sedang memilih apa yang layak diekspor ulang di akar library. Mana yang paling layak?",
+        "options": [
+          "baca_blok, yang dibutuhkan sebagian kecil pengguna untuk format langka",
+          "cek_memori, yang dipanggil hampir semua modul di dalam library",
+          "susun_piksel, yang letaknya paling dalam di antara semua fungsi",
+          "ubah_ukuran, yang dipanggil oleh hampir semua pengguna library"
+        ],
+        "answer_index": 3,
+        "explanation": "Tingkat akar ditujukan untuk tipe dan fungsi yang paling sering dipakai pengguna. Letak yang dalam atau pemakaian di dalam library belum menjadi alasan, sebab ukurannya adalah kebutuhan orang luar.",
+        "evidence_quote": "Tarik tipe data serta fungsi yang paling sering dipakai ke tingkat atas (`lib.rs`).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Library kopi mengekspor ulang fungsi seduh dan enum Biji di akarnya. Seorang pengguna hanya menulis use kopi::seduh, lalu memanggil seduh(Biji::Arabika). Apa yang terjadi?",
+        "options": [
+          "Berhasil, sebab Biji sudah tersedia di akar library",
+          "Gagal dikompilasi, sebab enum perlu diimpor lewat modul asalnya",
+          "Gagal dikompilasi, sebab Biji belum diimpor ke file pengguna",
+          "Berhasil, sebab Biji ikut terbawa sebagai parameter seduh"
+        ],
+        "answer_index": 2,
+        "explanation": "Ekspor ulang menyediakan jalur pendek, sedangkan pengguna tetap memilih nama mana yang ia impor. Baris use kopi::{seduh, Biji} menyelesaikannya. Enum pun bisa diambil langsung dari akar setelah diekspor ulang.",
+        "evidence_quote": "use seni::{WarnaPrimer, campur};",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Library penanggalan punya modul kecil tanggal, jam, zona, dan libur, masing-masing di filenya sendiri. Penulisnya ingin file tetap terpisah, tetapi pengguna cukup mengenal satu modul bernama waktu. Rancangan mana yang cocok?",
+        "options": [
+          "Modul waktu mengimpor isi keempat modul itu dengan use biasa",
+          "Modul waktu memuat salinan fungsi dari keempat modul itu",
+          "Modul waktu mendeklarasikan keempat modul itu dengan pub mod saja",
+          "Modul waktu mengekspor ulang isi keempat modul itu dengan pub use"
+        ],
+        "answer_index": 3,
+        "explanation": "Ini adalah modul fasad: satu modul publik yang menyatukan banyak submodul kecil. Dengan pub mod saja, pengguna masih harus mengenal nama tanggal, jam, zona, dan libur. use biasa tidak membuka apa pun bagi pengguna.",
+        "evidence_quote": "Ketika proyekmu punya banyak submodul berukuran kecil, satukan semuanya ke dalam satu modul publik yang rapi demi kenyamanan pengguna.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_perbandingan-struktur-mod-rs-vs-pola-modern.html": [
+      {
+        "question": "Saat pindah ke pola modern, seseorang membuat src/cuaca.rs yang memuat pub mod radar; lalu ikut memindahkan radar.rs langsung ke src. Folder cuaca dihapus. Apa hasil kompilasinya?",
+        "options": [
+          "Berhasil, sebab kedua file kini berada di folder yang sama",
+          "Berhasil, sebab radar tetap dideklarasikan di dalam cuaca.rs",
+          "Gagal, sebab radar.rs dicari di dalam folder cuaca",
+          "Gagal, sebab cuaca.rs tidak boleh mendeklarasikan sub-modul"
+        ],
+        "answer_index": 2,
+        "explanation": "Hanya file utama yang keluar dari folder. File sub-modul tetap tinggal di folder bernama sama dengan induknya. Kedua file yang bersebelahan di src akan tampak seperti dua modul setingkat, padahal radar adalah bagian dari cuaca.",
+        "evidence_quote": "Biarkan file `server.rs` tetap berada di dalam direktori `src/network/`.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "File src/suara/mod.rs dipindahkan menjadi src/suara.rs. Bagaimana dengan baris mod suara; di main.rs?",
+        "options": [
+          "Menjadi pub mod suara; sebab filenya kini di luar folder",
+          "Tetap mod suara; sebab nama modulnya sama",
+          "Dihapus, sebab file yang ada di src langsung terdaftar",
+          "Menjadi mod suara::mod; sebab filenya dulu mod.rs"
+        ],
+        "answer_index": 1,
+        "explanation": "Compiler mencari modul suara di suara.rs atau di suara/mod.rs. Deklarasinya menyebut nama modul, jadi perpindahan antara dua letak itu tidak mengubahnya. Baris mod tetap dibutuhkan pada kedua pola.",
+        "evidence_quote": "File `auth.rs` memberi tahu compiler tentang keberadaan modul `auth`",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Proyekmu sudah punya src/akun/mod.rs. Rekanmu menambahkan src/akun.rs karena mengira keduanya saling melengkapi. Bagaimana reaksi compiler?",
+        "options": [
+          "Memakai akun.rs, sebab pola yang lebih baru didahulukan",
+          "Memakai akun/mod.rs, sebab letaknya di dalam folder modul",
+          "Menggabungkan isi kedua file menjadi satu modul akun",
+          "Memunculkan error, sebab letak file modul akun menjadi ambigu"
+        ],
+        "answer_index": 3,
+        "explanation": "Satu modul hanya boleh punya satu file utama. Jika kedua letak terisi, compiler berhenti dengan error dan tidak memilihkan salah satunya. Pilih satu pola saja untuk tiap modul.",
+        "evidence_quote": "Jika kamu meletakkan `auth.rs` sekaligus `auth/mod.rs` di proyek, compiler Rust akan memicu error",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu proyek edisi 2021 memakai auth/mod.rs untuk modul auth dan payment.rs dengan folder payment untuk modul payment. Tidak ada file ganda. Apakah proyek ini bisa dikompilasi?",
+        "options": [
+          "Tidak, sebab mod.rs hanya berlaku sebelum edisi 2018",
+          "Bisa, sebab kedua pola masih didukung dan modulnya berbeda",
+          "Bisa, tetapi isi auth/mod.rs dilewati pada edisi 2021",
+          "Tidak, sebab satu crate wajib memakai satu pola yang sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Pola klasik tetap didukung demi kompatibilitas ke belakang. Larangan mencampur berlaku untuk modul yang sama. Compiler tidak menuntut satu gaya di seluruh proyek.",
+        "evidence_quote": "Kedua pola ini masih didukung demi menjaga kompatibilitas ke belakang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim menimbang pindah dari mod.rs ke pola modern. Keluhan mana yang memang diatasi oleh perpindahan itu?",
+        "options": [
+          "Satu file modul memuat terlalu banyak tanggung jawab",
+          "Jalur impor yang ditulis pengguna library terlalu panjang",
+          "Tab editor sulit dibedakan karena nama filenya sama",
+          "Fungsi internal terlalu mudah dipanggil dari modul lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Pola modern menjawab masalah kegunaan di editor: nama file langsung menyebut nama modulnya. Jalur modul dan visibilitas tidak ikut berubah, sebab yang dipindah hanya letak file utamanya.",
+        "evidence_quote": "tab editor kodenya akan menumpuk dengan nama file yang sama",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang rekan masih menyukai pola mod.rs. Alasan mana yang memang menjadi ciri pola itu?",
+        "options": [
+          "Daftar sub-modul terlihat tanpa membuka foldernya",
+          "File utama dan sub-modulnya terkumpul di satu folder",
+          "Nama file utamanya sama dengan nama modulnya",
+          "File utamanya mudah ditemukan lewat pencarian nama"
+        ],
+        "answer_index": 1,
+        "explanation": "Karena mod.rs berada di dalam folder, modul itu terbungkus utuh di satu tempat. Tiga alasan lainnya justru ciri pola modern, yang menaruh file bernama modul di luar foldernya.",
+        "evidence_quote": "Lebih \"terenkapsulasi\" di dalam satu folder",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menyumbang modul baru bernama cache, lengkap dengan sub-modulnya, ke crate lama yang semua modul foldernya memakai mod.rs. Susunan mana yang sebaiknya kamu pilih?",
+        "options": [
+          "cache/mod.rs, mengikuti gaya yang sudah dipakai crate itu",
+          "cache.rs dengan folder cache, sambil memindahkan semua modul lama",
+          "cache.rs dengan folder cache, sebab modul baru memakai pola baru",
+          "cache.rs dan cache/mod.rs, agar cocok dengan kedua gaya"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada kode warisan yang sudah konsisten, konsistensi didahulukan. Anjuran memakai pola modern ditujukan untuk proyek baru. Mengisi kedua letak sekaligus malah memicu error.",
+        "evidence_quote": "sebaiknya ikuti gaya penulisan yang sudah ada demi konsistensi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "File src/pesan/mod.rs berisi pub mod kirim; dan fungsi buka. File itu dipindahkan menjadi src/pesan.rs mengikuti pola modern. Bagaimana dengan baris pub mod kirim;?",
+        "options": [
+          "Dihapus, sebab folder bernama sama dibaca secara otomatis",
+          "Diubah menjadi pub mod pesan::kirim; agar menunjuk ke folder",
+          "Dipindahkan ke main.rs, sebab letaknya kini berbeda folder",
+          "Tetap di pesan.rs tanpa perubahan"
+        ],
+        "answer_index": 3,
+        "explanation": "Folder pesan memang menampung sub-modul milik pesan.rs, jadi kirim.rs tetap ditemukan di sana. Isi mod.rs ikut pindah apa adanya, termasuk deklarasi sub-modul dan fungsinya. Deklarasi mod tetap dibutuhkan pada kedua pola.",
+        "evidence_quote": "network.rs      <-- Berisi kode fungsi connect() dan pub mod server;",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Proyek berpola klasik memuat baris pub mod ubah; di src/foto/mod.rs. Di antara letak berikut, di mana compiler mencari file modul ubah?",
+        "options": [
+          "src/foto/ubah.rs",
+          "src/foto/mod/ubah.rs",
+          "src/ubah.rs",
+          "src/foto/foto/ubah.rs"
+        ],
+        "answer_index": 0,
+        "explanation": "mod.rs mewakili modul foto, sehingga sub-modulnya dicari di folder yang sama. Nama mod pada file itu hanya penanda dan tidak menambah tingkat folder baru.",
+        "evidence_quote": "pub mod login; // Mencari file login.rs di folder yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada pola modern, bagaimana pembagian tugas antara file bayar.rs dan folder bayar?",
+        "options": [
+          "bayar.rs dipakai saat kompilasi, folder hanya untuk kerapian",
+          "bayar.rs hanya penunjuk, isi modul bayar ada di dalam folder",
+          "bayar.rs memuat isi modul bayar, folder menampung sub-modulnya",
+          "bayar.rs memuat fungsi publik, folder menampung fungsi privat"
+        ],
+        "answer_index": 2,
+        "explanation": "File bayar.rs adalah modul bayar itu sendiri, termasuk fungsi dan deklarasi sub-modulnya. Folder berisi file sub-modul. Publik atau privat ditentukan oleh penanda pub, sedangkan letak file tidak menentukannya.",
+        "evidence_quote": "sedangkan folder `auth/` menampung sub-modulnya",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_filosofi-organisasi-analogi-perpustakaan-kota.html": [
+      {
+        "question": "Main.rs sebuah aplikasi kasir berisi empat bagian. Bagian mana yang sebaiknya dipindahkan ke modul di library?",
+        "options": [
+          "Menghitung potongan harga untuk anggota lama",
+          "Memanggil fungsi utama milik library",
+          "Memuat file konfigurasi saat program mulai",
+          "Membaca argumen yang diketik di baris perintah"
+        ],
+        "answer_index": 0,
+        "explanation": "main.rs diperlakukan sebagai pintu masuk: urusan argumen, konfigurasi awal, dan memanggil library. Hitungan potongan harga adalah logika bisnis, jadi tempatnya di modul.",
+        "evidence_quote": "Menulis logika bisnis langsung di dalam `main.rs` adalah kekeliruan umum.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setiap kali fitur retur barang berubah, sebuah tim harus membuka folder models, controllers, dan validators. Susunan mana yang mengatasi keluhan mereka?",
+        "options": [
+          "Folder models, controllers, dan validators, masing-masing dibagi per fitur",
+          "Folder features yang menampung models, controllers, dan validators",
+          "Folder retur, pesanan, dan akun, masing-masing dengan model dan validasinya",
+          "Folder publik dan internal, masing-masing dengan model dan validasinya"
+        ],
+        "answer_index": 2,
+        "explanation": "Pengelompokan menurut domain mengumpulkan semua logika satu fitur di satu folder. Membagi tiap folder tipe per fitur tetap memaksa tim berpindah di antara tiga folder. Menaruh ketiga folder itu di dalam folder features juga tidak mengubah pembagiannya.",
+        "evidence_quote": "pendekatan yang lebih disarankan adalah mengelompokkan kode berdasarkan **Domain Bisnis** atau **Fitur**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Library toko punya pub mod pengiriman, dan struct Kilat tersimpan di src/pengiriman/luar_negeri/kilat/penyedia.rs. Kamu ingin pengguna cukup menulis toko::pengiriman::Kilat. Di file mana pub use untuk Kilat ditulis?",
+        "options": [
+          "src/pengiriman/luar_negeri/mod.rs",
+          "src/pengiriman/mod.rs",
+          "src/pengiriman/luar_negeri/kilat/penyedia.rs",
+          "src/lib.rs"
+        ],
+        "answer_index": 1,
+        "explanation": "pub use membuka nama di modul tempat baris itu ditulis. Karena jalur yang diinginkan berhenti di pengiriman, baris itu ditulis di modul tersebut. Di lib.rs, pub use menghasilkan jalur toko::Kilat.",
+        "evidence_quote": "teknik **re-exporting** pada `lib.rs` atau modul induk untuk memotong jalur akses tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Fungsi cek_stok ditandai pub(crate) di library toko. File tests/alur_beli.rs mencoba memanggil toko::cek_stok(). Apa hasilnya?",
+        "options": [
+          "Gagal, sebab file di tests/ hanya melihat API publik library",
+          "Gagal, sebab nama library tidak bisa dipakai dari tests/",
+          "Berhasil, sebab folder tests/ berada di proyek yang sama",
+          "Berhasil, asalkan file itu memakai atribut cfg(test)"
+        ],
+        "answer_index": 0,
+        "explanation": "File di folder tests/ dikompilasi sebagai crate terpisah, sehingga posisinya sama dengan pengguna luar. pub(crate) hanya membuka akses di dalam crate library. Fungsi seperti ini bisa diuji lewat unit test di file asalnya.",
+        "evidence_quote": "sehingga hanya bisa menguji API publik dari library milikmu",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Rekanmu menambahkan pub pada fungsi bulatkan_pajak hanya supaya bisa diuji dari folder tests/. Pengguna library sebenarnya tidak membutuhkannya. Saran mana yang tepat?",
+        "options": [
+          "Pertahankan pub, lalu beri komentar bahwa fungsi itu khusus untuk tes",
+          "Jadikan privat lagi, lalu uji dari modul tests di file yang sama",
+          "Pertahankan pub, sebab fungsi yang diuji perlu terlihat dari luar",
+          "Jadikan privat lagi, lalu uji dengan memanggilnya dari main.rs"
+        ],
+        "answer_index": 1,
+        "explanation": "Unit test di file yang sama boleh mengakses fungsi privat, jadi aksesnya tidak perlu dibuka demi pengujian. Selama pub dipertahankan, pengguna luar ikut melihat fungsi itu, dan sebuah komentar tidak menutup aksesnya.",
+        "evidence_quote": "unit test di Rust diizinkan mengakses fungsi internal yang bersifat privat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "lib.rs sebuah library berisi deklarasi modul, beberapa pub use, dan 400 baris hitungan diskon. Perbaikan mana yang membuatnya ramping sesuai perannya?",
+        "options": [
+          "Pindahkan hitungan diskon ke main.rs",
+          "Pindahkan deklarasi modul dan pub use ke main.rs",
+          "Hapus pub use agar pengguna memakai jalur lengkapnya",
+          "Pindahkan hitungan diskon ke modulnya sendiri"
+        ],
+        "answer_index": 3,
+        "explanation": "lib.rs berperan sebagai pusat koordinasi: ia mendeklarasikan modul dan mengekspor ulang yang perlu. Detail hitungan tinggal di modulnya. main.rs juga perlu ramping, jadi memindahkan logika ke sana hanya memindahkan masalah.",
+        "evidence_quote": "Hanya berisi deklarasi modul (`mod`) dan re-export (`pub use`) yang diperlukan, tanpa logika detail di dalamnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu enggan menulis unit test di file kode karena khawatir 300 baris tes ikut memperbesar aplikasi yang dirilis. Modul tesnya memakai atribut cfg(test). Tanggapan mana yang tepat?",
+        "options": [
+          "Tes itu ikut masuk, tetapi tidak dijalankan",
+          "Tes itu ikut masuk, kecuali filenya di folder tests/",
+          "Tes itu tidak ikut masuk ke biner produksi",
+          "Tes itu tidak ikut masuk, asalkan modulnya tanpa pub"
+        ],
+        "answer_index": 2,
+        "explanation": "Atribut cfg(test) menjaga kode pengujian agar tidak membebani ukuran biner produksi. Yang menentukan adalah atribut itu. Penanda pub pada modul tes tidak berperan di sini.",
+        "evidence_quote": "Terapkan atribut `#[cfg(test)]` agar kode pengujian tidak membebani ukuran biner produksi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Organisasi kode bisa diibaratkan perpustakaan. Situasi kode mana yang paling mirip dengan meja depan yang dijaga pustakawan?",
+        "options": [
+          "Penulis membagi kode ke beberapa file menurut kategorinya",
+          "Pengguna membaca kode sumber untuk menemukan fungsi yang tepat",
+          "Pengguna memanggil API publik tanpa menyentuh modul internal",
+          "Penulis menyimpan semua kode di main.rs agar mudah dicari"
+        ],
+        "answer_index": 2,
+        "explanation": "Meja depan mewakili bagian yang sengaja disediakan untuk orang luar, sedangkan gudang mewakili isi yang disembunyikan. Membagi file menurut kategori lebih mirip dengan rak fiksi, sejarah, dan sains.",
+        "evidence_quote": "Pengunjung bisa mencari informasi melalui pustakawan di meja depan tanpa perlu masuk mengacak-acak gudang penyimpanan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Langsung di folder tests/ ada bayar.rs dan retur.rs. Fungsi siapkan_data di bayar.rs ditandai pub(crate), dan retur.rs tidak mendeklarasikan modul apa pun. Bisakah retur.rs memanggilnya lewat crate::bayar::siapkan_data()?",
+        "options": [
+          "Tidak, sebab file tes hanya boleh memuat fungsi tes",
+          "Bisa, sebab pub(crate) berlaku untuk seluruh proyek",
+          "Bisa, sebab keduanya berada di folder tests/ yang sama",
+          "Tidak, sebab keduanya dikompilasi sebagai crate yang berbeda"
+        ],
+        "answer_index": 3,
+        "explanation": "Setiap file yang langsung berada di tests/ menjadi crate sendiri. Bagi retur.rs, kata crate berarti crate miliknya, dan di sana tidak ada modul bayar. Berbagi folder tidak membuat dua file menjadi satu crate.",
+        "evidence_quote": "Setiap file yang langsung ada di folder ini akan dikompilasi sebagai crate terpisah oleh Cargo",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Saat meninjau kode, kamu menemukan fungsi pembantu bertanda pub yang hanya dipanggil oleh fungsi lain di modul yang sama. Saran mana yang sejalan dengan prinsip privacy by default?",
+        "options": [
+          "Pertahankan pub agar fungsi lain di modul itu bisa memanggilnya",
+          "Hapus pub, biarkan fungsi itu privat",
+          "Ganti dengan pub(crate), pilihan paling ketat di Rust",
+          "Pertahankan pub, tetapi jangan masukkan ke pub use di lib.rs"
+        ],
+        "answer_index": 1,
+        "explanation": "pub dipakai hanya bila fungsi memang dirancang untuk diekspos ke luar modul. Fungsi lain di modul yang sama bisa memanggilnya tanpa penanda apa pun. pub(crate) masih lebih longgar karena membukanya untuk seluruh crate.",
+        "evidence_quote": "Hindari penggunaan kata kunci `pub` kecuali fungsi atau struct tersebut memang dirancang untuk diekspos ke luar modul.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_filosofi-organisasi-kode-di-rust.html": [
+      {
+        "question": "Sebuah aplikasi kecil dipecah menjadi 40 file modul, masing-masing berisi satu fungsi pendek. Apa dampaknya bagi orang yang membaca kodenya?",
+        "options": [
+          "Ia lebih mudah mengubah kode, sebab ketergantungannya hilang",
+          "Ia tidak bisa melacak panggilan, sebab tiap modul menutup diri",
+          "Ia lebih cepat paham, sebab tiap file hanya punya satu fokus",
+          "Ia harus berpindah-pindah file untuk mengikuti satu alur"
+        ],
+        "answer_index": 3,
+        "explanation": "Modul yang terlalu kecil ibarat rak yang hanya berisi satu lembar kertas: pembacanya lelah berpindah-pindah. Satu file satu fokus memang dianjurkan, dan pemecahannya tetap perlu seimbang.",
+        "evidence_quote": "pengunjung akan lelah berpindah-pindah rak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penomoran faktur ada di modul nomor, sedangkan tata letak faktur ada di modul tampilan. Hampir setiap perubahan aturan faktur menyentuh keduanya. Langkah mana yang sesuai dengan prinsip struktur modul yang baik?",
+        "options": [
+          "Hubungkan keduanya dengan trait di modul ketiga",
+          "Pertahankan, sebab nomor dan tampilan berbeda jenis tugasnya",
+          "Pindahkan masing-masing ke folder agar batasnya lebih tegas",
+          "Satukan keduanya dalam satu modul faktur"
+        ],
+        "answer_index": 3,
+        "explanation": "Komponen yang sering berubah bersamaan sebaiknya dikelompokkan. Memisahkannya berdasarkan jenis tugas membuat satu perubahan tersebar di beberapa tempat. Pemisahan cocok untuk bagian yang dapat berdiri sendiri.",
+        "evidence_quote": "Kelompokkan komponen yang sering berubah bersamaan, dan pisahkan bagian yang dapat berdiri sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penulis library memindahkan struct KlienPeta ke file lain di dalam folder internalnya, tetapi lupa mengubah baris pub use yang mengekspornya. Apa yang terjadi saat library itu dikompilasi?",
+        "options": [
+          "Kompilasi berhasil, sebab pub use mengikuti nama structnya",
+          "Kompilasi berhasil, tetapi kode pengguna library yang rusak",
+          "Kompilasi gagal sampai jalur di pub use disesuaikan",
+          "Kompilasi berhasil, dan pengguna memakai jalur file yang baru"
+        ],
+        "answer_index": 2,
+        "explanation": "pub use menunjuk ke sebuah jalur, dan jalur lama itu sudah kosong. Kebebasan memindahkan file berlaku selama pub use tetap mengarah ke jalur yang benar. Begitu disesuaikan, pengguna tidak merasakan perubahan apa pun.",
+        "evidence_quote": "Kamu bebas memindahkan file selama `pub use` tetap mengarah ke jalur yang benar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seluruh logika sebuah aplikasi ada di main.rs. Timnya ingin menguji logika itu dari folder tests/ dan memakainya di program kedua. Langkah mana yang memungkinkan keduanya?",
+        "options": [
+          "Tandai fungsi di main.rs dengan pub(crate), lalu impor dari program kedua",
+          "Salin main.rs ke folder tests/, lalu jadikan program kedua sebagai modul",
+          "Tandai fungsi di main.rs dengan pub, lalu impor dari tes dan program kedua",
+          "Pindahkan logikanya ke lib.rs, lalu panggil dari tes dan kedua program"
+        ],
+        "answer_index": 3,
+        "explanation": "Logika di lib.rs bisa dipakai ulang oleh binary lain dan oleh integration test. main.rs hanyalah titik masuk satu aplikasi. Menambah pub di sana tidak menjadikannya library yang bisa diimpor.",
+        "evidence_quote": "Memungkinkan logika bisnis kamu digunakan kembali oleh binary lain atau integration tests.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Empat folder berikut diambil dari empat proyek berbeda. Folder mana yang menunjukkan pengelompokan berbasis fitur?",
+        "options": [
+          "kupon, berisi struct, hitungan, dan handler kupon",
+          "api, berisi handler kupon, produk, dan akun",
+          "services, berisi hitungan kupon, ongkir, dan poin",
+          "models, berisi struct kupon, produk, dan akun"
+        ],
+        "answer_index": 0,
+        "explanation": "Pengelompokan berbasis fitur menaruh semua hal tentang satu topik di satu folder, apa pun jenis kodenya. Tiga folder lainnya mengumpulkan kode berdasarkan jenis atau lapisannya. Untuk proyek besar, susunan berbasis fitur biasanya lebih mudah dikelola.",
+        "evidence_quote": "pengelompokan berbasis fitur biasanya jauh lebih mudah dikelola",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "File laporan.rs mencapai 640 baris. Tindakan mana yang paling sesuai dengan prinsip file kecil dengan tanggung jawab jelas?",
+        "options": [
+          "Periksa apakah ada beberapa tanggung jawab, lalu pisahkan menurut itu",
+          "Biarkan, sebab panjang file tidak memberi petunjuk tentang rancangannya",
+          "Pisahkan tiap fungsi ke filenya sendiri agar tidak ada file panjang",
+          "Potong di sekitar baris ke-500 agar kedua file berada di bawah batas"
+        ],
+        "answer_index": 0,
+        "explanation": "Lebih dari 500 baris biasanya menjadi sinyal bahwa sebuah file memikul terlalu banyak tanggung jawab. Sinyal itu mengajakmu memeriksa isinya. Pemotongan yang hanya mengejar jumlah baris tidak membuat tanggung jawabnya lebih jelas.",
+        "evidence_quote": "biasanya menjadi sinyal kuat bahwa ia memikul terlalu banyak tanggung jawab",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Modul pesanan mengimpor struct Barang dari modul stok, sedangkan stok mengimpor struct Alamat dari pesanan. Perubahan mana yang membuat kedua modul itu tidak lagi saling bergantung?",
+        "options": [
+          "Taruh Barang dan Alamat di modul bersama yang dipakai keduanya",
+          "Ekspor ulang Barang dan Alamat dari lib.rs dengan pub use",
+          "Ganti baris use di kedua modul dengan path lengkap dari crate",
+          "Satukan baris use di tiap modul dengan kurung kurawal"
+        ],
+        "answer_index": 0,
+        "explanation": "Setelah struktur data itu pindah ke modul bersama, pesanan dan stok sama-sama bergantung ke sana. Keduanya tidak lagi saling bergantung. Mengganti cara menulis path atau menambah ekspor ulang hanya mengubah tampilannya, sebab letak kedua struct tetap sama.",
+        "evidence_quote": "Pindahkan fungsi atau struktur data yang dibutuhkan oleh kedua modul ke modul baru, misalnya `common` atau `shared`.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Modul notifikasi dan modul akun saling membutuhkan perilaku satu sama lain. Timmu memilih memutusnya dengan trait. Di mana trait itu diletakkan?",
+        "options": [
+          "Di modul notifikasi, lalu akun mengekspornya ulang",
+          "Di modul ketiga, lalu notifikasi dan akun mengimplementasikannya",
+          "Di modul akun, lalu notifikasi mengimpornya dari sana",
+          "Di kedua modul, masing-masing dengan salinan trait yang sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Trait di modul ketiga memberi kedua modul satu abstraksi bersama. Mereka bergantung pada trait itu dan tidak lagi langsung satu sama lain. Kalau trait tinggal di salah satu modul, modul yang lain tetap harus mengimpor dari sana.",
+        "evidence_quote": "Kamu bisa membuat *trait* di modul ketiga yang nantinya diimplementasikan oleh kedua modul yang saling membutuhkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Modul payments menyembunyikan file tiap penyedia dan hanya membuka tipenya. Kamu menambahkan qris.rs dengan struct publik QrisProvider. Baris apa yang ditulis di payments/mod.rs agar polanya sama?",
+        "options": [
+          "mod qris; dan use self::qris::QrisProvider;",
+          "mod qris; dan pub use self::qris::QrisProvider;",
+          "pub mod qris; tanpa baris lain",
+          "pub use self::qris::QrisProvider; tanpa baris lain"
+        ],
+        "answer_index": 1,
+        "explanation": "mod qris; memasukkan file itu sebagai sub-modul privat, lalu pub use membuka tipenya di tingkat payments. pub mod qris; ikut memamerkan sub-modulnya. pub use tanpa deklarasi mod gagal karena modul qris belum dikenal.",
+        "evidence_quote": "sembunyikan detail implementasi masing-masing penyedia dalam sub-modul privat",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah proyek masih satu file. Kodenya sudah terbagi dalam beberapa blok mod, dan blok-blok itu makin padat. Jika mengikuti pertumbuhan yang alami, apa langkah berikutnya?",
+        "options": [
+          "Pecah tiap blok mod menjadi satu fungsi per modul",
+          "Kelompokkan modul ke dalam folder per domain",
+          "Pindahkan blok modul ke file masing-masing",
+          "Susun folder api, models, dan services sekaligus"
+        ],
+        "answer_index": 2,
+        "explanation": "Urutannya dimulai dari main.rs, lalu modul, lalu file terpisah, baru kemudian folder. Folder dibutuhkan ketika file-file sudah ada dan mulai saling terkait. Menyusun banyak folder sejak sekarang berarti memaksakan struktur sebelum dibutuhkan.",
+        "evidence_quote": "Ketika modul semakin padat, pindahkan ke file terpisah.",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}
