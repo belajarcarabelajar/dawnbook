@@ -16,7 +16,7 @@ Teknologi BCI masa depan memungkinkan komputer untuk membaca aktivitas elektrik 
 
 ### B. Stimulasi Otak Non-Invasif
 
-Penggunaan **tDCS (transcranial Direct Current Stimulation)** atau **tACS (transcranial Alternating Current Stimulation)** sedang diteliti untuk menginduksi *Transient Hypofrontality* - kondisi ketika bagian korteks prefrontal "beristirahat" sejenak agar kreativitas dan insting mengambil alih.
+Penggunaan **tDCS (transcranial Direct Current Stimulation)** atau **tACS (transcranial Alternating Current Stimulation)** sedang diteliti untuk menginduksi *Transient Hypofrontality* - kondisi ketika bagian korteks prefrontal "beristirahat" sejenak agar kreativitas dan insting mengambil alih. Jangan mencoba mengalirkan listrik ke kepalamu sendiri, dan bicarakan dulu dengan dokter kalau kamu tertarik pada alat semacam ini.
 
 - *Analogi:* Bayangkan otak kamu seperti sebuah orkestra. tDCS bertindak seperti konduktor yang meminta bagian "analisis kritis" (yang sering membuat kita ragu) untuk bermain lebih pelan, sehingga melodi "intuisi" bisa terdengar lebih nyaring.
 

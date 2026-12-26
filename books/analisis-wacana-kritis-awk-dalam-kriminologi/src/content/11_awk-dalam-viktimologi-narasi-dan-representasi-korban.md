@@ -96,6 +96,8 @@ Sebagai latihan metode AWK, cermati potongan kutipan berita berikut:
 2. **Representasi Karakter:** Keterangan *"jarang bersosialisasi"* mengonstruksi stereotipe bahwa korban adalah sosok antisosial. Narasi ini secara halus merenggangkan kedekatan emosional pembaca sehingga menurunkan tingkat empati publik.
 3. **Penyembunyian Struktur Kekuasaan:** Teks tersebut tidak memberikan ruang kritik terhadap praktik bisnis pinjaman online (pinjol) yang berkarakteristik predatoris. Wacana secara sistematis melokalisasi masalah pada kegagalan psikologis individu, sementara ketimpangan regulasi ekonomi luput dari sorotan.
 
+Berita seperti ini bisa terasa berat. Kalau kamu sedang tertekan atau terpikir untuk mengakhiri hidup, segera ceritakan kepada orang yang kamu percaya, psikolog, atau dokter, dan datangi IGD rumah sakit terdekat dalam keadaan darurat.
+
 ---
 
 ### 6. Diksi yang Menyalahkan Korban di Ruang Digital

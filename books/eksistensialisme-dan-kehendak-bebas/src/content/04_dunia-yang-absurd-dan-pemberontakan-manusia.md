@@ -34,7 +34,7 @@ Camus menegaskan bahwa momen paling krusial terletak pada saat Sisifus melangkah
 Dalam menghadapi realitas absurd, Camus memetakan tiga kemungkinan sikap yang dapat diambil oleh manusia:
 
 #### a. Bunuh Diri Fisik (*Physical Suicide*)
-Upaya mengakhiri hidup jasmani setelah menyimpulkan ketiadaan makna hidup. Camus menolak opsi ini secara tegas karena tindakan bunuh diri tidak memecahkan absurditas. Baginya, tindakan itu adalah bentuk penyerahan diri dan kekalahan total di hadapan ketiadaan makna.
+Upaya mengakhiri hidup jasmani setelah menyimpulkan ketiadaan makna hidup. Camus menolak opsi ini secara tegas karena tindakan bunuh diri tidak memecahkan absurditas. Baginya, tindakan itu adalah bentuk penyerahan diri dan kekalahan total di hadapan ketiadaan makna. Kalau pikiran untuk mengakhiri hidup pernah datang kepadamu, kamu tidak harus menanggungnya sendirian. Ceritakan kepada orang yang kamu percaya, psikolog, atau dokter, dan segera datangi IGD rumah sakit terdekat dalam keadaan darurat.
 
 #### b. Bunuh Diri Filosofis (*Philosophical Suicide / Leap of Faith*)
 Tindakan melarikan diri dari ketegangan absurd dengan cara memaksakan makna transenden buatan melalui dogma keagamaan atau ilusi metafisik. Camus mengklasifikasikannya sebagai bunuh diri filosofis karena subjek mengorbankan integritas nalar rasional demi ilusi kepastian mental.

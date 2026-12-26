@@ -51,7 +51,7 @@ Dalam dinamika masyarakat kontemporer yang menyediakan multiplisitas opsi profes
 
 ### 5. Memaknai Ulang Rasa Cemas
 
-Bagi eksistensialisme, kecemasan adalah indikator otentisitas kesadaran. Aliran ini tidak memperlakukannya sebagai kondisi disfungsional yang harus dieliminasi melalui medikalisasi.
+Bagi eksistensialisme, kecemasan adalah indikator otentisitas kesadaran. Aliran ini tidak memperlakukannya sebagai kondisi disfungsional yang harus dieliminasi melalui medikalisasi. Kalau rasa cemas terus datang, mengganggu keseharianmu, atau disertai dorongan untuk menyakiti diri, bicarakan segera dengan psikolog atau dokter.
 
 1. **Kompas Eksistensial:** Kehadiran rasa cemas menandakan bahwa subjek menyadari bobot signifikansi dari keputusan yang sedang dihadapi.
 2. **Katalis Komitmen (*Engagement*):** Penanggulangan rasa pusing akibat kebebasan dicapai melalui tindakan nyata dan komitmen praksis.

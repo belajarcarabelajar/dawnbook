@@ -81,7 +81,7 @@ Mengapa kelelawar vampir berbagi darah dengan temannya yang kelaparan? Secara in
 
 #### C. Resistensi Antibiotik
 
-Dalam bidang medis, dokter menggunakan EGT untuk memahami bagaimana bakteri "bertarung" melawan antibiotik. Bakteri yang memiliki mutasi resistensi memiliki biaya energi lebih tinggi untuk bereproduksi. Jika penggunaan antibiotik dikurangi secara strategis, bakteri normal yang lebih cepat bereproduksi dapat "mengalahkan" bakteri resisten dalam kompetisi populasi.
+Dalam bidang medis, dokter menggunakan EGT untuk memahami bagaimana bakteri "bertarung" melawan antibiotik. Bakteri yang memiliki mutasi resistensi memiliki biaya energi lebih tinggi untuk bereproduksi. Jika penggunaan antibiotik dikurangi secara strategis, bakteri normal yang lebih cepat bereproduksi dapat "mengalahkan" bakteri resisten dalam kompetisi populasi. Strategi semacam ini hanya boleh diputuskan oleh dokter. Kalau kamu mendapat resep antibiotik, ikuti petunjuk dokter dan jangan mengurangi atau menghentikannya sendiri.
 
 ### 6. Populasi Elang dan Merpati dari Generasi ke Generasi
 

@@ -69,6 +69,8 @@ Tentukan waktu atau tempat tertentu yang tidak boleh dimasuki input digital sama
 
 **Skenario B (Dengan Prinsip Solitude):** Sari merasakan stres yang sama. Namun, setiap sore ia meluangkan waktu 15 menit untuk duduk di teras tanpa ponsel. Dalam kesendirian itu, ia menyadari stresnya bersumber dari ketidakmampuan berkata "tidak" pada tugas tambahan. Dengan kejernihan ini, Sari berdiskusi dengan atasannya dan berhasil mengatur beban kerja.
 
+Kalau stres atau cemas tidak kunjung reda, atau mulai mengganggu tidur dan pekerjaanmu, bicarakan dengan psikolog atau dokter.
+
 > **Penting:** Kesendirian menopang ketahanan mental. Tanpa itu, arah pikiran kita mudah ditentukan oleh arus informasi dari orang lain.
 
 ## Latihan Mandiri

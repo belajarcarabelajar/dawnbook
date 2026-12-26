@@ -72,4 +72,6 @@ Bagaimana cara kita menikmati manfaat flow tanpa jatuh ke dalam risikonya? Berik
 
 *Adiksi terhadap flow adalah perangkap nyata yang bisa membuat kamu melupakan janji penting, mengabaikan orang-orang terdekat, dan pada akhirnya kehilangan kendali atas aktivitas yang seharusnya kamu kendalikan.*
 
+Kalau judi, gim, atau pekerjaan sudah sulit kamu hentikan, atau suasana hatimu terus muram, bicarakan dengan psikolog atau dokter.
+
 > **Insight Memorable:** Flow adalah pelayan yang baik, tetapi tuan yang kejam. Biarkan ia meningkatkan kualitas hidup kamu tanpa menggantikan kehidupan itu sendiri.
