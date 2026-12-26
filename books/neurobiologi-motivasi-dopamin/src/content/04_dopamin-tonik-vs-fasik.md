@@ -139,7 +139,7 @@ Scrolling TikTok atau Instagram memberikan rentetan dopamin fasik yang cepat. Ha
 Kebahagiaan jangka panjang bertumpu pada **baseline tonik yang tinggi dan stabil**, dan lonjakan fasik tidak memberikannya. Berikut cara membangun baseline itu:
 
 1. **Paparan Cahaya Matahari Pagi:** Memicu pelepasan dopamin secara alami yang membantu mengatur ritme sirkadian dan baseline siang hari.
-2. **Paparan Dingin (Cold Plunge):** Satu penelitian menunjukkan berendam satu jam di air dingin (sekitar 14°C) dapat meningkatkan kadar dopamin dalam darah hingga $250\text{\%}$.
+2. **Paparan Dingin (Cold Plunge):** Satu penelitian menunjukkan berendam satu jam di air dingin (sekitar 14°C) dapat meningkatkan kadar dopamin dalam darah hingga $250\text{\%}$. Jangan meniru lamanya, karena berendam selama itu bisa menurunkan suhu tubuhmu sampai berbahaya. Jangan mencoba air dingin sendirian, dan tanyakan dulu kepada dokter kalau kamu punya penyakit jantung atau tekanan darah tinggi.
 3. **Asupan Tirosin:** Konsumsi makanan kaya asam amino tirosin (seperti telur, daging tanpa lemak, dan kacang-kacangan) sebagai bahan baku pembuat dopamin.
 4. **Menghindari Stimulasi Berlebih:** Membatasi penggunaan "dopamin murah" (junk food, pornografi, judi, scrolling tanpa henti) agar reseptor dopamin tetap sensitif.
 

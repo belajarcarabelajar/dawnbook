@@ -78,6 +78,8 @@ Hubungan positif adalah "pelumas" bagi disiplin kelas. Saat hubungan sudah kuat,
 	3. Tanyakan, *"Budi, kamu tidak seperti biasanya hari ini. Ada yang bisa Ibu bantu supaya kamu merasa lebih siap belajar?"*
 	4. Berikan pilihan, misalnya *"Mau istirahat 2 menit dulu atau kita kerjakan satu soal pertama bersama-sama?"*
 
+Lewati sentuhan di bahu kalau siswa tampak tidak nyaman atau aturan sekolahmu melarangnya. Kalau perubahan seperti ini berulang, libatkan guru BK, karena penyebabnya bisa sakit, perundungan, atau masalah di rumah.
+
 ## Lembar Profil Interaksi
 
 Untuk memastikan hubunganmu menjangkau semua siswa, selain yang populer atau yang paling bermasalah, gunakan format pelacakan sederhana seperti di bawah ini:

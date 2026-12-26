@@ -86,6 +86,8 @@ Memahami perbedaan ini adalah kunci untuk mendapatkan kembali kendali atas peril
 4. **Lakukan Interupsi Pola (*Pattern Interrupt*)**  
    Gunakan jeda fisik. Jika terjebak dalam siklus terus membuka aplikasi, letakkan ponsel di ruangan lain dan berjalan kaki selama 2 menit. Perubahan lingkungan fisik dapat membantu menurunkan intensitas aktivitas di *Nucleus Accumbens*.
 
+Kalau yang ingin kamu hentikan adalah alkohol, obat penenang, atau narkotika, jangan berhenti mendadak sendirian, karena putus zat bisa berbahaya bagi tubuh. Temui dokter dulu, dan mintalah bantuan psikolog atau psikiater juga kalau judi atau kebiasaan lain tetap sulit kamu hentikan.
+
 ---
 
 ### Empat Dimensi Wanting dan Liking

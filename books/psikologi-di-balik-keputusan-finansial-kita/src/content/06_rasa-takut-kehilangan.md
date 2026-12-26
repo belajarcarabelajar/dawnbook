@@ -44,6 +44,8 @@ Di sini perlu kejujuran ilmiah. Riset modern yang mengulang pengukuran dan meran
 
 Pengetahuan bahwa kepalamu memakai timbangan yang miring bisa kamu pakai sebagai peralatan. Pertama, kenali momen condongnya. Setiap kali kata "rugi" muncul di meja keputusan, anggap itu alarm untuk memperlambat diri. Rasa panikmu lebih keras dari yang seharusnya, jadi jangan biarkan volumenya menentukan keputusanmu. Kedua, awasi dua sisi magnet kepastian sekaligus. Saat menang, kamu cenderung lari dari risiko yang sebenarnya layak diambil; saat kalah, kamu tergoda menggandakan taruhan hanya agar tidak perlu mengakui rugi. Keduanya lahir dari akar yang sama, jadi keduanya layak dijaga dengan curiga yang sama. Ketiga, ubah satuan pengukuranmu. Sakit kerugian paling keras ketika kamu menatap satu transaksi dalam isolasi; taruh keputusan itu dalam gambaran kekayaan total hidupmu, dan pertanyaannya berubah dari "apakah aku rugi di sini" menjadi "apakah langkah ini baik untuk keseluruhan hidup keuanganku".
 
+Kalau kamu berjudi dan terus menaikkan taruhan untuk mengejar kekalahan, berhentilah menambah uang dan ceritakan kepada orang yang kamu percaya. Kalau berhenti terasa sulit, mintalah bantuan psikolog atau psikiater.
+
 ## Kesimpulan Bab
 
 - Fungsi nilai Kahneman dan Tversky (1979) lebih curam di sisi kerugian daripada di sisi keuntungan; Tversky dan Kahneman (1992) mengestimasi koefisiennya 2,25, riset modern menemukan rata-rata sekitar 1,96, dan arahnya sama.
