@@ -27,7 +27,7 @@ Asal pertengkaran itu baru diceritakan empat tahun kemudian, dalam film animasi 
 
 Yujiro dibesarkan dalam keluarga pemain kabuki, teater tradisional Jepang yang biasanya diteruskan dari ayah kepada anak. Ia ingin berdiri di panggung itu. Kepala keluarga Someya, ayah tirinya, menilai ia tidak punya pesona seorang pemain. Yang dipilih menjadi penerus adalah Koichiro, anak kandung sang ayah.
 
-Aizo tinggal bersama ibunya dan kakaknya, Ken. Dulu ia bernyanyi diiringi piano ibunya. Setelah orang tuanya bercerai, ia tidak bernyanyi lagi. Ibunya sering tidak pulang, dan ketika pulang dalam keadaan mabuk, Aizo yang mengurusnya. Ken menyembunyikan perasaannya dan sibuk pergi dengan banyak gadis. Aizo marah kepada mereka berdua karena merasa keduanya hanya memikirkan diri sendiri.
+Aizo tinggal bersama ibunya dan kakaknya, Ken. Dulu ia bernyanyi diiringi piano ibunya. Setelah orang tuanya bercerai, ia tidak bernyanyi lagi. Ibunya sering tidak pulang, dan ketika pulang dalam keadaan mabuk, Aizo yang mengurusnya. Ken menyembunyikan perasaannya dan sibuk pergi dengan banyak gadis. Aizo marah kepada mereka berdua karena merasa keduanya hanya memikirkan diri sendiri. Kalau kamu juga harus mengurus orang tua yang sering mabuk, itu bukan salahmu. Ceritakan kepada orang dewasa yang kamu percaya, misalnya guru atau saudara, supaya kamu tidak menanggungnya sendirian.
 
 Yujiro dan Aizo mendaftar ke audisi idol yang sama tanpa banyak pertimbangan. Yujiro berharap menemukan sesuatu untuk dirinya, dan Aizo ingin ada yang berubah dalam hidupnya. Di tempat audisi mereka langsung bertengkar karena soal sepele. Keduanya lolos. Rei Tamura, perempuan yang memimpin agensi itu, melihat bakat pada mereka berdua, tetapi memberi satu syarat. Mereka harus debut sebagai satu duo.
 

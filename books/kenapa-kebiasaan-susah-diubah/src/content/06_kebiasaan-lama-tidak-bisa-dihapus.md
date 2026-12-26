@@ -34,6 +34,8 @@ Dan panggilan itu bisa datang lagi. Gambaran berikut sering muncul dalam kisah n
 
 Sifat kebiasaan yang tidur ini perlu kamu cermati sebagai bahan perencanaan. Ia mengajarkan dua hal. Pertama, jangan uji dirimu dengan sengaja berkunjung ke konteks lama sembari mengandalkan kemauan; itu mengundang kebiasaan tidur untuk bangun. Kedua, kambuh adalah konsekuensi wajar dari jejak yang tidak pernah hilang. Kambuh tidak membuktikan kamu orang yang gagal atau munafik. Membaca kambuh sebagai kegagalan moral hanya membuat kamu berhenti lebih awal, padahal yang perlu dilakukan tinggal memperbaiki pengelolaan pemicunya.
 
+Rokok, alkohol, dan obat-obatan bisa menimbulkan ketergantungan, jadi mengatur pemicu saja sering tidak cukup dan dokter bisa membantumu berhenti. Kalau kamu sudah lama rutin minum alkohol atau memakai obat penenang, jangan berhenti mendadak sendirian, karena gejala putusnya bisa berbahaya.
+
 ### Mengelola konteks, imbalan, dan rencana
 
 Kalau kamu merasa kabar bab ini berat, tahan dulu. Karena kebiasaan tidak bisa dihapus, strategi yang pintar adalah mengelola arena tempat ia muncul. Tiga tuas yang disebut Wood dan Rünger (2016), yaitu konteks, imbalan, dan perencanaan, bisa langsung menjadi daftar kerja yang konkret. Jauhi konteks yang memanggil, pastikan kebiasaan pengganti memberi imbalan yang layak, dan rencanakan responsmu sebelum pemicu datang.

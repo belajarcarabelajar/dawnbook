@@ -58,6 +58,8 @@ timeline
 
 Pelajaran terpentingnya ada di luar angka-angka. Uang tidak bisa memperbaiki kesedihan yang akarnya bukan uang, seperti kehilangan orang tersayang, depresi klinis, atau kesepian yang dalam. Untuk luka-luka seperti ini tambahan gaji tidak punya khasiat menyembuhkan, karena solusinya memang tidak bisa dibeli.
 
+Depresi bisa diobati, jadi temui dokter atau psikolog kalau kamu murung hampir setiap hari selama dua minggu atau lebih, atau kalau kegiatan sehari-harimu mulai terganggu. Kalau muncul pikiran untuk mengakhiri hidup, jangan sendirian dan segera ke IGD rumah sakit terdekat.
+
 ### Kenapa dua studi bisa berpisah sejauh itu
 
 Bagaimana dua penelitian serius bisa sampai pada kesimpulan yang bertabrakan? Penjelasannya cukup membumi. Mereka mengukur kesejahteraan dengan cara yang berbeda. Satu mengandalkan ingatan harian tentang kemarin, satu menangkap perasaan saat itu juga lewat laporan real-time.

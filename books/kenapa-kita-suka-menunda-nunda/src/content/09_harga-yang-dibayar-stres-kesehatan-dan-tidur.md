@@ -14,7 +14,7 @@ Penulisnya menyebut ini pola yang merugikan diri sendiri, berupa keuntungan jang
 
 Sirois, Melia-Gordon, dan Pychyl (2003) menyoroti sisi kesehatannya. Mereka meneliti mahasiswa (n = 122) pada periode yang penuh stres. Penundaan berkaitan dengan kesehatan yang lebih buruk, kecenderungan menunda berobat, stres terpersepsi yang lebih tinggi, dan perilaku sehat yang lebih sedikit. Analisis prosesnya mendukung dua mediator, yaitu *stres* dan *penundaan berobat*. Perilaku sehat tidak terbukti menjadi jalur penghubungnya.
 
-Artinya, selain lewat jalur "gelisah lalu jatuh sakit", orang yang terbiasa menunda juga cenderung menunda hal-hal yang mengurus tubuhnya, termasuk periksa ke dokter. Buku suntingan Sirois dan Pychyl (2016) memuat bagian khusus tentang kesehatan fisik, perilaku kesehatan, dan kesejahteraan psikologis. Kerangkanya cocok dengan temuan di atas, bahwa kebiasaan menghindari rasa tidak nyaman hari ini ikut merembes ke urusan tubuh.
+Artinya, selain lewat jalur "gelisah lalu jatuh sakit", orang yang terbiasa menunda juga cenderung menunda hal-hal yang mengurus tubuhnya, termasuk periksa ke dokter. Buku suntingan Sirois dan Pychyl (2016) memuat bagian khusus tentang kesehatan fisik, perilaku kesehatan, dan kesejahteraan psikologis. Kerangkanya cocok dengan temuan di atas, bahwa kebiasaan menghindari rasa tidak nyaman hari ini ikut merembes ke urusan tubuh. Kalau ada keluhan tubuh yang tidak kunjung hilang, atau kamu sulit terlelap selama berminggu-minggu walaupun sudah berbaring tepat waktu, jadikan periksa ke dokter tugas yang kamu dahulukan.
 
 ### Tidur yang digeser sendiri
 

@@ -104,6 +104,8 @@ Banyak perusahaan mempertahankan lini produk yang merugi karena mereka telah men
 
 Banyak orang bertahan dalam hubungan yang beracun (*toxic*) hanya karena mereka "sudah pacaran selama 5 tahun". Mereka menganggap 5 tahun itu sebagai alasan untuk bertahan, tanpa menyadari bahwa dengan bertahan, mereka mungkin akan membuang 50 tahun sisa hidup mereka dalam ketidakbahagiaan.
 
+Ada juga yang bertahan karena takut, diancam, atau tidak punya tempat tujuan. Kalau pasanganmu menyakiti atau mengancammu, ceritakan kepada orang yang kamu percaya dan susun rencana pergi yang aman bersama mereka.
+
 ### Dalam Pendidikan dan Karier
 
 Seorang mahasiswa tetap melanjutkan jurusan yang tidak ia sukai hingga lulus hanya karena "sudah semester 6", meskipun gelar tersebut mungkin tidak akan pernah ia gunakan di masa depan.

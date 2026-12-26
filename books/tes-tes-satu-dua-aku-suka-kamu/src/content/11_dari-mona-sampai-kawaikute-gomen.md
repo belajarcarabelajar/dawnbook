@@ -35,6 +35,8 @@ Awalnya banyak yang berantakan. Nilai Hiyori turun, dan ia membuat masalah di lo
 
 Ketika lari dan pekerjaannya mulai membaik, seseorang diam-diam memotret Hiyori bersama Yujiro dan Aizo. Di foto itu mereka tampak akrab. Fotonya menyebar sampai dibahas di acara televisi. Hiyori tidak mau mencurigai penggemar LIP×LIP. Ia merasa bertanggung jawab atas keributan itu, lalu memilih berhenti bekerja.
 
+Padahal Hiyori tidak bersalah. Kalau seseorang diam-diam memotretmu lalu menyebarkan fotonya, simpan buktinya, minta foto itu dihapus, dan ceritakan kepada orang dewasa yang kamu percaya.
+
 ## Foto yang Merusak Pertemanan Hiyori
 
 Pelakunya Chizuru, teman sekelasnya sendiri. Di luar sekolah, Chizuru adalah penggemar berat Aizo. Ia selalu menjaga jarak seperti penggemar pada umumnya, sehingga ia marah melihat Hiyori bisa sedekat itu dengan Aizo. Ia tidak tahu bahwa Hiyori sedang bekerja.
