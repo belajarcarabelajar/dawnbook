@@ -65,6 +65,8 @@ Fakta-fakta di bab ini mudah dibaca berlebihan, jadi mari tarik garis batasnya. 
 
 Kebiasaan lain tidak semudah itu. Makan emosional, misalnya, tidak punya satu gerakan yang bisa dilawan dengan satu gerakan kompetitif, karena dorongannya menyelip di antara banyak momen dan reward-nya menyentuh pengaturan suasana hati. Untuk kebiasaan semacam itu, metode di bab ini tetap berguna sebagai kerangka, petakan cue dan reward, pasang pengganti, tulis rencana, tapi biasanya tidak cukup berdiri sendiri dan sering butuh pendampingan. Jangan menganggap satu sesi adalah janji untuk semua kasus.
 
+Gerakan yang muncul sendiri juga bisa berasal dari sebab medis. Kalau kelopak mata atau ototmu berkedut lebih dari dua minggu, atau di beberapa bagian tubuh, periksakan dulu ke dokter.
+
 ## Gagasan Utama
 
 - Golden rule of habit change: pertahankan cue dan reward, lalu ganti routine, karena loop kebiasaan bisa disambung ulang walau tidak bisa dihapus.

@@ -57,7 +57,7 @@ $$
 
 Lingkungan fisik harus menyediakan tantangan yang sesuai dengan tingkat perkembangan anak. Berikut adalah bagaimana interaksi fisik berperan dalam setiap fase:
 
-- **Masa Bayi (Sensorimotor):** Objek yang memiliki tekstur, bunyi, dan warna kontras membantu bayi memahami konsep **Objek Permanen**. Permainan "cilukba" atau benda yang bisa digenggam adalah alat belajar utama.
+- **Masa Bayi (Sensorimotor):** Objek yang memiliki tekstur, bunyi, dan warna kontras membantu bayi memahami konsep **Objek Permanen**. Permainan "cilukba" atau benda yang bisa digenggam adalah alat belajar utama. Pilih benda yang terlalu besar untuk masuk ke mulut bayi, dan dampingi ia selama bermain.
 - **Masa Kanak-kanak Awal (Praoperasional):** Alat-alat permainan simbolik (seperti telepon mainan atau balok kayu yang dianggap sebagai mobil) membantu perkembangan kemampuan representasi mental.
 - **Masa Sekolah Dasar (Operasional Konkret):** Alat peraga seperti sempoa, timbangan, atau eksperimen sains sederhana (mencampur warna) sangat penting karena mereka belum bisa berpikir sepenuhnya abstrak tanpa bantuan benda nyata.
 

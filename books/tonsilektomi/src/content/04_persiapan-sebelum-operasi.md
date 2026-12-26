@@ -44,7 +44,7 @@ Ketika tubuh berada di bawah pengaruh obat bius total, refleks alami seperti men
 
 Demi menekan risiko komplikasi medis, terdapat instruksi pemakaian obat yang harus kamu jalankan beberapa hari sebelum jadwal operasi:
 
-- **Hentikan Obat Pengencer Darah:** Kamu harus menghindari obat sejenis Aspirin, Ibuprofen, serta suplemen minyak ikan atau Vitamin E selama 7 hingga 10 hari sebelum operasi. Jenis obat ini berpotensi memicu perdarahan berlebih.
+- **Hentikan Obat Pengencer Darah:** Kamu harus menghindari obat sejenis Aspirin, Ibuprofen, serta suplemen minyak ikan atau Vitamin E selama 7 hingga 10 hari sebelum operasi. Jenis obat ini berpotensi memicu perdarahan berlebih. Kalau obat itu diresepkan untukmu, misalnya karena penyakit jantung, stroke, atau pemasangan ring, jangan menghentikannya sendiri. Tanyakan dulu kepada dokter bedah dan dokter yang meresepkannya.
 - **Waspadai Gejala Flu atau Demam:** Apabila tiba-tiba terserang batuk berdahak, demam tinggi, atau pilek menjelang hari H, segera hubungi pihak rumah sakit. Operasi terkadang perlu dijadwalkan ulang demi menjaga keselamatan jalan napasmu.
 
 ## 5. Persiapan Mental
