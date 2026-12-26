@@ -42,7 +42,7 @@ Ketika hubungan mulai terasa intim, alarm internal mereka berbunyi. Keintiman di
 
 ### B. Kesulitan Mengatur Emosi
 
-Karena latar belakang mereka, mereka sering kesulitan menenangkan diri sendiri (*self-soothing*). Emosi bisa terasa intens dan meluap-luap, sering kali berujung pada rasa cemas yang hebat atau depresi.
+Karena latar belakang mereka, mereka sering kesulitan menenangkan diri sendiri (*self-soothing*). Emosi bisa terasa intens dan meluap-luap, sering kali berujung pada rasa cemas yang hebat atau depresi. Kalau ini terjadi padamu, atau kenangan kekerasan di masa kecil kembali mengganggu, kamu tidak harus menanggungnya sendirian. Bicarakan dengan psikolog atau dokter, dan segera cari pertolongan kalau muncul dorongan untuk menyakiti diri.
 
 ### C. Kewaspadaan Berlebih (Hyper-attunement)
 

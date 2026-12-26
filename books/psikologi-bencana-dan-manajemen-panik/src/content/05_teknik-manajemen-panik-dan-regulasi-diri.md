@@ -126,6 +126,8 @@ flowchart TD
 2. **Stabilisasi Sensorik:** Memindai lima objek konkret di jalur evakuasi (pintu darurat, meja pelindung, lampu penunjuk arah, pegangan tangga, tas darurat). Langkah ini mengunci kesadaran pada realitas fisik dan mencegah tindakan gegabah seperti melompat ke area berbahaya.
 3. **Instruksi Kognitif Bertahap:** Mengarahkan diri dengan mengucapkan komando verbal tegas *"Struktur bangunan telah stabil. Langkah utama adalah mencapai tangga darurat dengan tenang dan teratur."*
 
+Dalam gempa sungguhan, jauhi dulu api, asap, dan benda yang bisa runtuh sebelum mengatur napas, karena kamu tidak bisa memastikan sendiri bahwa gedung sudah aman. Keluarlah lewat tangga begitu guncangan berhenti, waspadai gempa susulan, dan jangan masuk lagi sebelum petugas menyatakan gedung itu aman.
+
 ---
 
 ### 5. Regulasi Saraf Seperti Termostat

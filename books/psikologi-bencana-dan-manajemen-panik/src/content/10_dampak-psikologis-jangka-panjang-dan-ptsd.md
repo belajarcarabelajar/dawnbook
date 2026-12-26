@@ -107,4 +107,6 @@ Intervensi klinis mendesak wajib dicari apabila seorang penyintas atau individu 
 3. Episode disosiasi atau kilas balik intens yang menghilangkan kontak dengan orientasi realitas saat ini.
 4. Ketergantungan terhadap zat psikoaktif, alkohol, atau medikasi penenang tanpa pengawasan medis untuk meredakan kecemasan.
 
+Kalau kamu atau orang di dekatmu tidak mampu merawat diri, kehilangan kontak dengan kenyataan, atau bergantung pada alkohol atau obat penenang, segera cari bantuan dokter tanpa menunggu empat minggu. Jangan menghentikan obat penenang secara mendadak tanpa arahan dokter, dan datangi IGD rumah sakit terdekat kalau ada bahaya bagi nyawa.
+
 > Pemulihan menandakan bahwa memori traumatik tidak lagi mendikte dan mengendalikan setiap detik jalannya kehidupan, meski peristiwa yang telah terjadi masih diingat.
