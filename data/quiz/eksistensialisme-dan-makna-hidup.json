@@ -1,0 +1,1589 @@
+{
+  "book": "eksistensialisme-dan-makna-hidup",
+  "chapters": {
+    "content/01_pengantar-eksistensialisme-menemukan-diri-di-dunia-yang-tak-bertuan.html": [
+      {
+        "question": "Eksistensialisme punya titik berangkat yang khas saat membahas manusia. Pertanyaan mana yang paling sesuai dengan titik berangkat itu?",
+        "options": [
+          "Untuk apa alam semesta menghadirkan manusia?",
+          "Apa yang akan kulakukan dengan kebebasanku?",
+          "Hukum apa yang mengatur perilaku manusia?",
+          "Sifat apa yang dimiliki semua manusia?"
+        ],
+        "answer_index": 1,
+        "explanation": "Eksistensialisme berangkat dari pengalaman individu: kegelisahan, kebebasan, dan perjuangannya menciptakan makna. Mencari sifat atau hukum umum lebih dekat dengan filsafat tradisional, dan menanyakan maksud alam semesta menganggap tujuan itu sudah ditentukan.",
+        "evidence_quote": "eksistensialisme berangkat dari realitas subjektif berupa kegelisahan, kebebasan, dan perjuangan individu untuk menciptakan makna",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang perajin sudah tahu kegunaan pisau dapur sebelum membuatnya. Pernyataan mana yang memandang manusia dengan cara yang sama?",
+        "options": [
+          "Setiap orang lahir dulu, lalu menentukan sendiri kegunaannya",
+          "Setiap orang mengenal dirinya dari keputusan yang pernah ia buat",
+          "Setiap orang lahir membawa tugas hidup yang tinggal ia jalankan",
+          "Setiap orang bisa mengganti arah hidup yang dulu ia pilih"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada pisau, tujuan (esensi) mendahului keberadaan. Tugas hidup bawaan memakai pola itu juga. Bagi kaum eksistensialis, manusia adalah pengecualian karena ia ada dulu, baru mendefinisikan dirinya lewat pilihan.",
+        "evidence_quote": "Sebelum pisau itu dibuat, sang perajin sudah memiliki tujuan (esensi) di pikirannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Eksistensialisme merumuskan hidup manusia dengan urutan \"keberadaan → tujuan hidup\". Seorang teman berkata, \"Aku belum mau melangkah sebelum menemukan tujuan hidupku.\" Tanggapan mana yang mengikuti urutan itu?",
+        "options": [
+          "Kenali bakatmu dulu, karena tujuanmu sudah tersimpan di sana",
+          "Lupakan soal tujuan, karena hidup memang tidak bisa dimaknai",
+          "Bersabarlah dulu, karena tujuanmu akan terungkap pada waktunya",
+          "Melangkahlah dulu, karena tujuanmu terbentuk dari tindakanmu"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam urutan ini manusia ada dulu, lalu menciptakan tujuannya melalui tindakan. Menunggu tujuan terungkap atau mencarinya dalam bakat menganggap tujuan itu sudah tersedia sebelum ia bertindak.",
+        "evidence_quote": "*(Makhluknya ada dulu, baru ia menciptakan tujuannya melalui tindakan)*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada abad ke-19, Kierkegaard dan Nietzsche menggugat sistem filsafat besar dan institusi agama. Apa keberatan mereka?",
+        "options": [
+          "Sistem itu goyah karena perang telah meruntuhkan peradaban",
+          "Sistem itu longgar dan membiarkan orang membuat nilai sendiri",
+          "Sistem itu berpusat pada perasaan dan mengabaikan penalaran",
+          "Sistem itu kaku dan tidak menjawab derita orang per orang"
+        ],
+        "answer_index": 3,
+        "explanation": "Keduanya merasa sistem besar gagal menjawab penderitaan nyata yang dialami individu. Kehancuran akibat perang menjadi latar fase berikutnya, yaitu masa Sartre dan Camus setelah Perang Dunia II.",
+        "evidence_quote": "Mereka merasa sistem tersebut terlalu kaku dan gagal menjawab penderitaan nyata yang dialami individu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Eksistensialisme mencapai puncak popularitasnya di Prancis setelah Perang Dunia II. Keadaan apa yang membuat gagasan Sartre dan Camus terasa menjawab zamannya?",
+        "options": [
+          "Kepercayaan pada kemajuan peradaban runtuh",
+          "Orang mulai menerima perang sebagai takdir bersama",
+          "Institusi agama kembali menjadi pegangan masyarakat",
+          "Sistem filsafat besar berhasil menjelaskan perang"
+        ],
+        "answer_index": 0,
+        "explanation": "Setelah menyaksikan kehancuran akibat perang, dunia terasa gelap dan absurd. Sartre dan Camus menawarkan sudut pandang baru: kalau dunia tidak memberi makna, kitalah yang harus menciptakannya.",
+        "evidence_quote": "Setelah menyaksikan kehancuran akibat perang, manusia modern kehilangan kepercayaan pada kemajuan peradaban.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kebebasan radikal disebut memiliki sisi gelap. Apa yang dimaksud?",
+        "options": [
+          "Kamu tergoda berbuat sesuka hati sampai merugikan orang di sekitarmu",
+          "Kamu berhadapan dengan takdir yang diam-diam membatasi pilihanmu",
+          "Kamu kehilangan alasan untuk menyalahkan orang lain atas hidupmu",
+          "Kamu kehilangan dukungan orang terdekat karena berbeda dari mereka"
+        ],
+        "answer_index": 2,
+        "explanation": "Sisi gelap kebebasan radikal adalah tanggung jawab mutlak: karena kamu bebas memilih, akibatnya pun milikmu. Takdir yang membatasi justru ditolak dalam gagasan ini.",
+        "evidence_quote": "Jika kamu bebas memilih, kamu tidak punya alasan untuk menyalahkan siapa pun atas hidupmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Eksistensialisme dan nihilisme sama-sama berhadapan dengan dunia yang diam. Di titik mana eksistensialisme berpisah dari nihilisme?",
+        "options": [
+          "Eksistensialisme menolak anggapan bahwa hidup sia-sia",
+          "Eksistensialisme menolak anggapan bahwa dunia tidak peduli",
+          "Eksistensialisme menolak anggapan bahwa takdir tidak mengikat",
+          "Eksistensialisme menolak anggapan bahwa dunia tidak memberi makna"
+        ],
+        "answer_index": 0,
+        "explanation": "Nihilisme adalah keyakinan bahwa hidup itu sia-sia. Eksistensialisme mengakui dunia mungkin diam dan tidak memberi makna, lalu mengajak kita menjadi \"pemberontak\" yang menciptakan makna sendiri.",
+        "evidence_quote": "menolak menyerah pada nihilisme (keyakinan bahwa hidup itu sia-sia)",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah kehilangan jabatannya, seorang manajer berkata, \"Sekarang aku bukan siapa-siapa lagi.\" Dari sudut pandang eksistensialisme, apa yang keliru dalam ucapannya?",
+        "options": [
+          "Ia menilai dirinya dari pilihan yang ia buat",
+          "Ia mengira dirinya masih bisa dibentuk ulang",
+          "Ia lupa bahwa kariernya sudah digariskan",
+          "Ia menyamakan pekerjaan dengan esensi dirinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam sudut pandang eksistensial, pekerjaan tidak menentukan esensi seseorang. Karena itu ia tetap bebas merancang makna baru dari situasi yang sulit.",
+        "evidence_quote": "sudut pandang eksistensial membantu seseorang menyadari bahwa pekerjaan tidak menentukan esensi dirinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang lulusan sekolah memilih jalur seni, padahal orang tuanya berharap ia masuk bank. Apa yang membuat pilihannya autentik di mata eksistensialisme?",
+        "options": [
+          "Ia memakai pilihan itu untuk menentukan siapa dirinya",
+          "Ia berani mengambil risiko dan menentang kemauan orang tuanya",
+          "Ia mengutamakan kepuasan batin di atas penghasilan yang tinggi",
+          "Ia mengikuti bakat yang sudah menjadi kodratnya sejak lahir"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang membuatnya autentik adalah keinginan mendefinisikan diri sendiri dan tidak menjalani hidup yang ditentukan orang lain. Risiko dan perbedaan pendapat dengan orang tua hanya menyertai keputusan itu.",
+        "evidence_quote": "Keputusan ini diambil karena ia ingin mendefinisikan dirinya sendiri secara autentik",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah aplikasi menyimpulkan apa yang kamu butuhkan dari rata-rata pengguna seusiamu. Keberatan mana yang paling khas eksistensialisme?",
+        "options": [
+          "Kebutuhanmu mestinya dilihat dari hakikat umum manusia",
+          "Pengalaman pribadimu lenyap di balik angka",
+          "Data penggunanya kurang banyak untuk dirata-rata",
+          "Hasilnya meleset karena kebutuhanmu sudah ditakdirkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Eksistensialisme menolak pandangan bahwa manusia hanyalah angka dalam statistik. Menambah data atau merujuk hakikat umum tetap melewatkan apa yang dirasakan individu secara personal.",
+        "evidence_quote": "Eksistensialisme menolak pandangan bahwa manusia hanyalah \"angka\" dalam statistik",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_akar-historis-kierkegaard-dan-nietzsche.html": [
+      {
+        "question": "Seorang pemikir menyusun sistem logis yang ingin menjelaskan seluruh hidup manusia. Keberatan mana yang datang dari Kierkegaard?",
+        "options": [
+          "Hidup terus berubah, sehingga sistem itu perlu diperbarui secara berkala",
+          "Hidup perlu diamati dulu, sedangkan sistem itu belum punya bukti lapangan",
+          "Hidup sudah kehilangan nilai lama, sehingga sistem itu tidak punya dasar",
+          "Hidup harus dijalani, sedangkan sistem itu mengurainya sebagai soal logika"
+        ],
+        "answer_index": 3,
+        "explanation": "Kierkegaard muak dengan filsafat yang mencoba menjelaskan segalanya secara logis. Memperbarui sistem atau menambah bukti masih menganggap hidup sebagai teka-teki yang menunggu dipecahkan.",
+        "evidence_quote": "Bagi Kierkegaard, hidup adalah kenyataan yang mesti kamu jalani, lebih dari teka-teki logika yang menunggu dipecahkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pegawai setia pada semua kewajibannya, tetapi merasa hidupnya belum berarti. Dalam pembacaan Kierkegaard, langkah apa yang ia perlukan?",
+        "options": [
+          "Memakai kehendak untuk berkuasa guna menciptakan nilai baru",
+          "Mengambil loncatan menuju hal yang bermakna baginya secara pribadi",
+          "Memegang kewajibannya lebih teguh sampai makna itu terasa",
+          "Mencari suasana baru setiap kali kewajibannya mulai membosankan"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang yang berpegang pada kewajiban mungkin berada di tahap etis. Menurut Kierkegaard, ia perlu loncatan untuk menemukan apa yang bermakna baginya secara subjektif. Kehendak untuk berkuasa adalah jawaban Nietzsche, dan mengejar suasana baru termasuk tahap estetik.",
+        "evidence_quote": "Ia harus melakukan \"loncatan\" untuk menemukan apa yang secara subjektif bermakna baginya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemuda pindah komunitas setiap kali rasa barunya hilang. Dalam tahap eksistensi Kierkegaard, perubahan apa yang menandai ia masuk ke tahap berikutnya?",
+        "options": [
+          "Ia menyerahkan hidupnya kepada Tuhan melampaui nalarnya",
+          "Ia merumuskan nilai baru yang lepas dari moralitas lama",
+          "Ia menemukan komunitas yang selalu memberinya sensasi baru",
+          "Ia bertahan di satu komunitas karena merasa punya kewajiban"
+        ],
+        "answer_index": 3,
+        "explanation": "Mengejar kebaruan demi menghindari bosan termasuk tahap estetik, dan tahap sesudahnya adalah etis: moralitas, kewajiban, tanggung jawab. Penyerahan diri kepada Tuhan baru muncul di tahap religius.",
+        "evidence_quote": "**Tahap Etis**: Mulai hidup dengan berpegang pada moralitas, kewajiban, dan tanggung jawab sosial",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Empat orang menjelaskan mengapa mereka hidup menurut agamanya. Alasan mana yang mencerminkan loncatan iman Kierkegaard?",
+        "options": [
+          "Aku percaya kepada Tuhan, walau nalarku tidak sanggup menjelaskannya",
+          "Aku percaya kepada Tuhan, sebab bukti logisnya sudah kuperiksa",
+          "Aku menaati aturan agama, sebab itu kewajibanku sebagai warga",
+          "Aku mengikuti ibadah bersama, sebab suasananya menyenangkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Loncatan iman melampaui logika rasional demi keyakinan personal yang mendalam. Iman yang bersandar pada bukti logis tidak memerlukan loncatan, dan alasan kewajiban sosial lebih dekat dengan tahap etis.",
+        "evidence_quote": "Langkah ini melampaui logika rasional demi keyakinan personal yang mendalam.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kierkegaard membedakan kebenaran terpenting dari kebenaran objektif seperti 2 + 2 = 4. Contoh mana yang termasuk kebenaran terpenting itu?",
+        "options": [
+          "Kesepakatan warga desa tentang batas tanah yang sudah lama berlaku",
+          "Prinsip jujur yang dipegang seseorang sebesar apa pun risikonya",
+          "Hasil pengukuran jarak yang tetap sama siapa pun yang mengukurnya",
+          "Pendapat seseorang bahwa musik lama lebih enak daripada musik baru"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebenaran subjektif adalah nilai yang kamu yakini secara personal dan kamu pertahankan walau taruhannya sangat besar. Selera musik memang personal, tetapi tidak dipertahankan sampai sejauh itu.",
+        "evidence_quote": "Kebenaran sejati bersifat subjektif, yaitu nilai yang kamu yakini secara personal dan membuatmu rela hidup atau mati untuk mempertahankannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ucapan Nietzsche \"Tuhan sudah mati\" sering disalahpahami. Keadaan apa yang sebenarnya ia gambarkan?",
+        "options": [
+          "Iman tidak lagi menjadi poros moral masyarakat modern",
+          "Masyarakat modern sudah memiliki nilai baru yang kokoh",
+          "Sosok ilahi yang dahulu ada kini telah tiada",
+          "Ilmu pengetahuan modern berhasil membuktikan Tuhan tidak ada"
+        ],
+        "answer_index": 0,
+        "explanation": "Nietzsche berbicara tentang peran kepercayaan pada Tuhan dalam moral dan kebudayaan. Ia tidak sedang mengumumkan kematian sosok supranatural. Hilangnya sumber nilai itu membuat nihilisme membayangi, jadi nilai baru yang kokoh belum ada.",
+        "evidence_quote": "kepercayaan pada Tuhan telah kehilangan perannya sebagai poros moral dan kebudayaan masyarakat modern",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana Nietzsche memandang nihilisme?",
+        "options": [
+          "Krisis yang diredakan dengan memulihkan peran agama",
+          "Kenyataan akhir yang diterima dengan melepas semua nilai",
+          "Tantangan yang dijawab dengan menciptakan nilai baru",
+          "Tujuan yang diraih dengan membuang nilai-nilai lama"
+        ],
+        "answer_index": 2,
+        "explanation": "Nietzsche tidak ingin manusia terpuruk dalam nihilisme, sehingga ia menawarkan Übermensch yang mencipta nilai baru. Kembali kepada iman lebih dekat dengan jawaban Kierkegaard.",
+        "evidence_quote": "| **Solusi** | Loncatan Iman ke dalam religiusitas. | Penciptaan nilai baru melalui *Übermensch*. |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tindakan mana yang paling mendekati sosok Übermensch dalam gagasan Nietzsche?",
+        "options": [
+          "Memilih prinsip mayoritas dan menyebutnya pilihan pribadi",
+          "Menahan derita dan menanti ganjaran di kehidupan nanti",
+          "Menyusun prinsip sendiri dan mengiyakan hidup yang berat",
+          "Menolak semua prinsip dan memandang hidup tidak bernilai"
+        ],
+        "answer_index": 2,
+        "explanation": "Übermensch menciptakan nilainya sendiri dan menghadapi penderitaan dengan sikap afirmatif terhadap kehidupan. Memakai nilai mayoritas masih termasuk mentalitas ikut-ikutan yang hendak ia tinggalkan.",
+        "evidence_quote": "Menghadapi penderitaan dengan sikap afirmatif terhadap kehidupan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam gagasan Nietzsche tentang kehendak untuk berkuasa, perilaku siapa yang paling tepat menjadi contohnya?",
+        "options": [
+          "Penulis yang mengikuti selera pasar agar bukunya laku",
+          "Ketua tim yang menekan anggota agar tetap patuh",
+          "Petani yang menyimpan panen agar keluarganya selamat",
+          "Pelari yang melatih diri melewati batas lamanya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kehendak untuk berkuasa dapat dipahami sebagai penguasaan diri: hasrat tumbuh dan melampaui keterbatasan. Maknanya lebih luas daripada menindas orang lain dan melampaui sekadar bertahan hidup.",
+        "evidence_quote": "Manusia selalu berhasrat untuk tumbuh, mengekspresikan diri, dan melampaui keterbatasan dirinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kierkegaard seorang Kristen taat, sedangkan Nietzsche pengkritik keras agama. Di titik mana keduanya bertemu?",
+        "options": [
+          "Nilai lama perlu diganti yang baru",
+          "Kecemasan diatasi dengan iman",
+          "Kebenaran berpusat pada individu",
+          "Nilai moral bersumber dari Tuhan"
+        ],
+        "answer_index": 2,
+        "explanation": "Keduanya menempatkan individu sebagai pusat kebenaran, walau arahnya berbeda. Kierkegaard mencari makna di dalam Tuhan, sedangkan Nietzsche berbicara tentang penciptaan nilai baru.",
+        "evidence_quote": "keduanya sepakat bahwa **individu adalah pusat dari kebenaran.**",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/03_menghadapi-absurditas-dunia-pelajaran-dari-albert-camus.html": [
+      {
+        "question": "Dalam pengertian Camus, di mana letak absurditas?",
+        "options": [
+          "Pada pikiran manusia yang mengharapkan hal yang tidak masuk akal",
+          "Pada dunia yang kacau, dengan atau tanpa manusia yang memikirkannya",
+          "Pada hubungan manusia yang mencari makna dengan dunia yang diam",
+          "Pada kejadian aneh yang tidak bisa dijelaskan oleh ilmu pengetahuan"
+        ],
+        "answer_index": 2,
+        "explanation": "Camus menyebut absurditas sebagai hubungan atau \"perceraian\" antara keduanya. Dunia sendirian tidak absurd, manusia sendirian juga tidak, dan arti \"aneh\" dalam percakapan sehari-hari berbeda dari istilah Camus.",
+        "evidence_quote": "Dunia sendirian tidak absurd, begitu pula manusia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengalaman mana yang paling dekat dengan momen absurd yang digambarkan Camus?",
+        "options": [
+          "Di tengah ujian kamu lupa rumus penting, lalu merasa kerja kerasmu percuma",
+          "Di tengah film kamu menemukan adegan yang bertentangan dengan awal ceritanya",
+          "Di tengah rapat kamu mendengar usulan yang begitu aneh sampai semua tertawa",
+          "Di tengah kemacetan kamu bertanya apa arti semua ini, dan pertanyaan itu menggantung"
+        ],
+        "answer_index": 3,
+        "explanation": "Momen absurd muncul ketika pertanyaan manusia tentang arti hidup hanya bertemu keheningan. Usulan yang aneh memakai arti sehari-hari kata \"absurd\", sedangkan Camus memakainya secara khusus.",
+        "evidence_quote": "Perasaan hampa yang muncul saat teriakanmu tidak terjawab itulah yang disebut Camus sebagai **Momen Absurd**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Camus melihat Sisyphus sebagai gambaran manusia modern. Kemiripan apa yang ia maksud?",
+        "options": [
+          "Kerja yang berulang tanpa akhir yang jelas",
+          "Hukuman yang datang karena kesalahan sendiri",
+          "Beban yang makin berat setiap kali dipikul",
+          "Tenaga yang habis sebelum tujuan tercapai"
+        ],
+        "answer_index": 0,
+        "explanation": "Sisyphus sampai di puncak, lalu batunya menggelinding turun dan ia mulai lagi. Camus menyandingkannya dengan putaran bangun, bekerja, makan, dan tidur. Tujuannya tercapai berkali-kali, hanya saja tidak pernah selesai.",
+        "evidence_quote": "mendorong \"batu\" kewajiban mereka setiap hari tanpa akhir yang jelas",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang gelisah karena dunia terasa bisu. Ia lalu memeluk sebuah ideologi yang meyakinkannya bahwa segala hal punya maksud, dan gelisahnya hilang. Mengapa Camus menolak jalan ini?",
+        "options": [
+          "Orang itu memilih ideologi yang salah, padahal ada yang terbukti",
+          "Orang itu berhenti memakai akal sehatnya di hadapan kenyataan",
+          "Orang itu mencari makna sendirian, padahal makna milik bersama",
+          "Orang itu berhenti terlalu cepat, padahal maknanya belum lengkap"
+        ],
+        "answer_index": 1,
+        "explanation": "Camus menyebut jalan ini pelarian lewat loncatan keyakinan: makna dipaksakan ada tanpa bukti. Yang ia persoalkan adalah berhentinya akal sehat, sehingga mengganti ideologinya tidak menyelesaikan masalah.",
+        "evidence_quote": "orang tersebut berhenti menggunakan akal sehatnya untuk menghadapi kenyataan pahit dunia",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemberontakan (rebellion) adalah jawaban Camus terhadap absurditas. Sikap mana yang menggambarkannya?",
+        "options": [
+          "Mengakui hidup tanpa makna bawaan dan menjalaninya sepenuh hati",
+          "Menyangkal hidup tanpa makna bawaan dan mencari bukti sebaliknya",
+          "Mengakui hidup tanpa makna bawaan dan melawan aturan masyarakat",
+          "Melupakan hidup tanpa makna bawaan dan mengejar kesenangan baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Pemberontakan Camus adalah cara hidup yang terus sadar akan absurditas tanpa menyerah kepadanya. Menyangkal atau melupakannya menghilangkan kesadaran itu. Yang dihadapi adalah absurditas, jadi melawan aturan masyarakat belum menyentuh pokoknya.",
+        "evidence_quote": "pemberontakan adalah cara hidup yang terus sadar akan absurditas tanpa menyerah kepadanya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Camus menarik tiga konsekuensi dari menerima absurditas. Mengapa salah satunya adalah kebebasan?",
+        "options": [
+          "Kewajiban sehari-hari boleh ditinggalkan kapan saja",
+          "Tidak ada rencana besar dari luar yang harus dipenuhi",
+          "Kematian tidak lagi membatasi apa yang dikerjakan",
+          "Alam semesta pada akhirnya berpihak kepada manusia"
+        ],
+        "answer_index": 1,
+        "explanation": "Tanpa makna yang didiktekan dari luar, kamu tidak lagi terbebani takdir atau tuntutan rencana besar yang kaku. Alam semesta tetap membisu dan hidup tetap terbatas, jadi kebebasan ini tidak lahir dari sana.",
+        "evidence_quote": "Kamu tidak lagi terbebani oleh \"takdir\" atau tuntutan rencana besar yang kaku.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menerima gagasan Camus tentang semangat (passion) dalam hidup yang terbatas. Pertanyaan mana yang akan ia dahulukan?",
+        "options": [
+          "Seberapa dekat aku dengan takdirku?",
+          "Seberapa benar hidupku di mata moral?",
+          "Seberapa banyak yang sudah kualami?",
+          "Seberapa lama namaku akan diingat?"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada Camus, fokus bergeser dari mencari \"hidup terbaik\" menurut moralitas tradisional ke merasakan pengalaman sebanyak-banyaknya. Takdir sudah ia lepaskan, dan ia tahu semuanya fana.",
+        "evidence_quote": "menjadi merasakan pengalaman sebanyak-banyaknya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang di kafe sadar bahwa seratus tahun lagi tidak ada yang mengingat mereka. Yang satu nihilis, yang lain mengikuti Camus. Bagaimana pengikut Camus memandang kopi di depannya?",
+        "options": [
+          "Berharga, karena menyimpan makna yang abadi",
+          "Sepele, karena ada makna besar yang harus dicari",
+          "Berharga, karena membuatnya lupa bahwa ia fana",
+          "Berharga, karena saat itu akan berlalu"
+        ],
+        "answer_index": 3,
+        "explanation": "Keduanya melihat kenyataan yang sama. Si nihilis menganggap semuanya sia-sia lalu pasif, sedangkan pengikut Camus menikmati kopinya dengan kesadaran penuh karena momen itu fana.",
+        "evidence_quote": "Rasa pahit, aroma hangat, dan obrolan di kafe menjadi sangat berharga karena semuanya fana.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Camus menulis, \"Kita harus membayangkan Sisyphus bahagia.\" Dari mana kebahagiaan Sisyphus berasal?",
+        "options": [
+          "Dari kelegaan setiap kali batunya menggelinding turun",
+          "Dari kesadaran bahwa batu dan nasib itu miliknya",
+          "Dari harapan bahwa batunya kelak diam di puncak",
+          "Dari rasa suka yang tumbuh karena terbiasa mendorong"
+        ],
+        "answer_index": 1,
+        "explanation": "Sisyphus bahagia karena ia sadar nasib itu miliknya dan ia lebih kuat daripada batunya selama tidak menyerah pada keputusasaan. Kebahagiaan itu tidak datang dari rasa suka mendorong batu.",
+        "evidence_quote": "Sisyphus bahagia karena ia sadar bahwa batu itu adalah miliknya, nasibnya adalah miliknya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pegawai sadar pekerjaannya tidak punya makna besar. Ia lalu bermalas-malasan karena menganggap semuanya percuma. Mengapa sikapnya belum termasuk pemberontakan menurut Camus?",
+        "options": [
+          "Ia menyerah pada absurditas yang sudah ia sadari",
+          "Ia menyangkal absurditas yang sebenarnya ia rasakan",
+          "Ia belum menemukan maksud besar di balik pekerjaannya",
+          "Ia masih terikat pada rutinitas yang sama setiap hari"
+        ],
+        "answer_index": 0,
+        "explanation": "Pemberontakan berarti terus sadar akan absurditas tanpa menyerah kepadanya, lalu menjalani hidup sepenuhnya. Pegawai ini sudah sadar, tetapi memilih pasif seperti respons nihilis. Rutinitasnya boleh sama, seperti batu Sisyphus.",
+        "evidence_quote": "Kita tidak boleh menyerah pada nasib. Meskipun kematian menanti dan alam semesta membisu, kita melawan dengan terus berkarya serta mencari kebahagiaan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_kebebasan-radikal-dan-beban-tanggung-jawab.html": [
+      {
+        "question": "Kebebasan radikal disebut konsekuensi logis dari lahir tanpa \"buku petunjuk\". Bagaimana jalan pikirannya?",
+        "options": [
+          "Tanpa ketentuan bawaan, lingkungan yang mengisi seluruh diri kita",
+          "Tanpa ketentuan bawaan, kita sendiri yang menjawab atas pilihan kita",
+          "Tanpa ketentuan bawaan, pilihan kita tidak berdampak bagi orang lain",
+          "Tanpa ketentuan bawaan, kita perlu menunggu sampai tujuan itu terungkap"
+        ],
+        "answer_index": 1,
+        "explanation": "Karena tidak ada petunjuk yang menentukan siapa kamu, tanggung jawab atas setiap pilihan kamu pikul sendiri. Pengaruh lingkungan tidak bisa sepenuhnya mendikte pilihan itu.",
+        "evidence_quote": "berarti kamu memikul sendiri tanggung jawab atas setiap pilihan, karena tidak ada buku petunjuk yang menentukan siapa kamu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sartre mengatakan manusia \"dihukum untuk bebas\". Apa yang membuat kebebasan itu pantas disebut hukuman?",
+        "options": [
+          "Kita ada tanpa pernah memintanya, tetapi tetap harus bertanggung jawab",
+          "Kita baru memperoleh kebebasan setelah melewati banyak penderitaan",
+          "Kita menanggung akibat dari kesalahan orang-orang yang hidup sebelum kita",
+          "Kita merasa bebas, padahal takdir sudah mengatur setiap tindakan kita"
+        ],
+        "answer_index": 0,
+        "explanation": "Menurut Sartre, kita tidak menciptakan diri sendiri dan \"dilemparkan\" ke dunia, lalu bertanggung jawab atas segala yang kita lakukan. Kebebasan ini nyata, karena tidak ada takdir yang mendikte tindakan kita.",
+        "evidence_quote": "Dihukum, karena ia tidak menciptakan dirinya sendiri, namun tetap bebas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu diam saja saat kelompok memutuskan tempat acara. Setelah acaranya kacau, ia berkata, \"Aku kan tidak ikut memilih.\" Tanggapan mana yang sejalan dengan Sartre?",
+        "options": [
+          "Diam membebaskanmu, karena keputusan itu milik kelompok",
+          "Diam itu salah, karena moral mutlak mewajibkanmu bersuara",
+          "Diam pun sebuah pilihan, yaitu memilih bersikap pasif",
+          "Diam itu wajar, karena suasana yang menentukanmu"
+        ],
+        "answer_index": 2,
+        "explanation": "Tidak memilih sebenarnya juga pilihan. Menyebut diamnya sebagai pelanggaran moral mutlak tidak cocok, sebab dalam pandangan ini moralitas absolut tidak ada untuk mendikte tindakan kita.",
+        "evidence_quote": "Tidak memilih pun sebenarnya adalah sebuah pilihan untuk bersikap pasif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang staf memalsukan laporan karena disuruh atasannya. \"Aku cuma menjalankan perintah,\" katanya. Bagaimana Sartre membaca tindakannya?",
+        "options": [
+          "Ia menjadi alat, sehingga pilihan itu sepenuhnya milik atasan",
+          "Ia memilih patuh demi sesuatu, misalnya rasa aman",
+          "Ia kehilangan kebebasan selama hidupnya bergantung pada gaji",
+          "Ia melanggar hukum moral yang berlaku mutlak"
+        ],
+        "answer_index": 1,
+        "explanation": "Bagi Sartre, setiap tindakan adalah pilihan sadar, termasuk mengikuti perintah atasan yang korup. Dalih \"perintah\" menghindari beratnya tanggung jawab. Hukum moral yang mutlak tidak dikenal dalam pandangan ini.",
+        "evidence_quote": "kamu sebenarnya *memilih* untuk patuh demi keamanan finansial atau rasa aman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pedagang memberi tahu pembeli bahwa barangnya cacat, padahal tidak ada yang akan tahu. Menurut kaum eksistensialis, apa yang ikut terjadi saat ia memilih jujur?",
+        "options": [
+          "Ia menaati nilai yang sudah ditetapkan bagi seluruh umat manusia",
+          "Ia membuktikan bahwa manusia pada dasarnya terlahir sebagai makhluk jujur",
+          "Ia seolah menyatakan bahwa manusia semestinya bertindak begitu",
+          "Ia mengambil keputusan yang hanya berlaku bagi hidupnya sendiri"
+        ],
+        "answer_index": 2,
+        "explanation": "Setiap pilihan individu menyiratkan sebuah nilai bagi semua orang, jadi ia ikut membentuk gambaran tentang manusia yang seharusnya. Nilai itu berangkat dari pilihannya dan tidak lebih dulu ditetapkan.",
+        "evidence_quote": "ketika seseorang memilih untuk dirinya sendiri, ia seolah-olah ikut menetapkan standar bagi **seluruh umat manusia**",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sartre bercerita tentang murid yang bimbang antara bergabung dengan pasukan perlawanan dan merawat ibunya. Apa yang hendak ia perlihatkan?",
+        "options": [
+          "Nilai pribadi seperti kasih sayang lebih tinggi dari ideologi",
+          "Nilai tercipta lewat keputusan yang diambil murid itu",
+          "Nilai yang benar bergantung pada jumlah orang yang tertolong",
+          "Nilai yang benar akan tampak kalau ia menimbang lebih lama"
+        ],
+        "answer_index": 1,
+        "explanation": "Tidak ada doktrin atau \"tanda\" yang bisa memberi murid itu jawaban pasti. Dengan memilih, ia menciptakan nilainya sendiri. Menimbang lebih lama tetap menganggap jawabannya sudah tersedia di suatu tempat.",
+        "evidence_quote": "Murid itu harus memilih sendiri. Dan dengan memilih, ia **menciptakan nilainya sendiri**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kebebasan radikal diibaratkan pilot yang mesin pesawatnya mati di tengah badai, sementara tuas kendali ada di tangannya. Apa yang digambarkan oleh badai dan tuas itu?",
+        "options": [
+          "Badai adalah takdir yang mengatur segalanya, tuas adalah kebebasan yang semu",
+          "Badai adalah rasa cemas yang harus diredakan, tuas adalah ketenangan yang dilatih",
+          "Badai adalah akibat pilihan yang keliru, tuas adalah kesempatan memperbaikinya",
+          "Badai adalah keadaan yang tidak dipilih, tuas adalah kebebasan yang harus dipikul"
+        ],
+        "answer_index": 3,
+        "explanation": "Pilot itu tidak memilih berada di tengah badai, jadi badainya tidak menggambarkan akibat kesalahannya. Ia tetap bebas membelokkan pesawat, dan kebebasan itu terasa berat karena banyak yang bergantung pada satu tarikan tuas.",
+        "evidence_quote": "Kamu tidak memilih untuk berada dalam situasi itu. Namun, di tanganmu ada tuas kendali.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu membeli kaus dari pabrik yang mengeksploitasi pekerjanya dan berkata, \"Aku cuma ingin kausnya.\" Apa yang luput dari ucapan itu menurut etika kebebasan radikal?",
+        "options": [
+          "Pembelian itu terlalu kecil untuk memengaruhi pabriknya",
+          "Pembelian itu membuktikan watakmu memang egois",
+          "Tanggung jawab itu ada di pabrik, sedangkan pembeli netral",
+          "Pembelian itu ikut membenarkan cara kaus itu dibuat"
+        ],
+        "answer_index": 3,
+        "explanation": "Setiap produk yang kita beli adalah suara untuk jenis dunia yang kita inginkan. Tanggung jawab kita mencakup barangnya sekaligus cara barang itu dibuat, sehingga pembeli tidak berdiri netral. Watak asli yang sudah tertentu tidak dikenal di sini, sebab kita lahir tanpa \"buku petunjuk\".",
+        "evidence_quote": "sekaligus \"saya memvalidasi cara barang ini dibuat untuk semua orang\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Usaha seseorang hancur karena banjir. Ia berkata, \"Kalau manusia bebas sepenuhnya, berarti banjir ini juga pilihanku.\" Penjelasan mana yang meluruskannya?",
+        "options": [
+          "Yang bebas adalah rencanamu, sedangkan tanggapanmu diatur oleh watak",
+          "Yang bebas adalah pikiranmu, sedangkan tindakanmu ditentukan oleh keadaan",
+          "Yang bebas adalah tanggapanmu, sedangkan banjir termasuk faktisitas",
+          "Yang bebas adalah orang yang siap, sedangkan korban banjir kehilangan kebebasannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Faktisitas adalah hal yang terjadi pada kita dan tidak bisa kita kontrol. Kebebasan radikal menyangkut cara kita merespons kejadian itu, dan kebebasan tersebut tetap ada setelah banjir.",
+        "evidence_quote": "Meskipun kita tidak bisa mengontrol apa yang terjadi pada kita (faktisitas)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Aku dibesarkan di keluarga pemarah, jadi aku pasti menjadi pemarah.\" Tanggapan mana yang paling sesuai dengan prinsip ketiadaan determinisme?",
+        "options": [
+          "Didikan ikut memengaruhimu, sedangkan pilihannya tetap ada padamu",
+          "Didikan mendikte watakmu, tetapi kamu bebas memilih pekerjaan dan teman",
+          "Didikan tidak meninggalkan pengaruh, karena kamu lahir sebagai kanvas kosong",
+          "Didikan ikut memengaruhimu, sehingga orang tuamu turut menanggung pilihanmu"
+        ],
+        "answer_index": 0,
+        "explanation": "Takdir, faktor biologis, dan lingkungan tidak bisa sepenuhnya mendikte pilihan. Pengaruh didikan tidak perlu disangkal, sementara pilihan dan tanggung jawabnya tetap ada padamu.",
+        "evidence_quote": "Takdir, faktor biologis, atau pengaruh lingkungan tidak bisa sepenuhnya mendikte pilihanmu.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_kecemasan-angst-sebagai-gerbang-kesadaran.html": [
+      {
+        "question": "Kierkegaard dan Heidegger sama-sama memisahkan kecemasan dari ketakutan. Keadaan mana yang mereka golongkan sebagai kecemasan?",
+        "options": [
+          "Kamu gelisah karena tabunganmu hampir habis bulan ini",
+          "Kamu gelisah menjelang jarum suntik masuk ke lenganmu",
+          "Kamu gelisah saat mendengar anjing galak di balik pagar",
+          "Kamu gelisah pada malam yang tenang tanpa ada ancaman"
+        ],
+        "answer_index": 3,
+        "explanation": "Ketakutan tertuju pada objek yang jelas: jarum, kemiskinan, anjing. Kecemasan muncul tanpa objek tertentu. Kalau gelisah seperti ini berat atau terus mengganggu, bicarakan dengan tenaga kesehatan.",
+        "evidence_quote": "Sebaliknya, kecemasan bersifat abstrak dan tidak memiliki objek konkret.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang siswa cemas saat harus memilih jurusan kuliah. Menurut Kierkegaard, apa yang sedang ia sadari?",
+        "options": [
+          "Ketatnya persaingan dan kecilnya peluang untuk diterima",
+          "Luasnya kemungkinan dan tanggung jawab atas pilihannya",
+          "Harapan keluarga dan penilaian orang di sekelilingnya",
+          "Batas kemampuannya dan takdir yang sudah menantinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Bagi Kierkegaard, kecemasan adalah \"pusingnya kebebasan\": jiwa menyadari kemungkinan yang tak terbatas sekaligus tanggung jawab penuh atas pilihan. Persaingan dan penilaian orang adalah objek yang jelas, jadi lebih dekat dengan ketakutan.",
+        "evidence_quote": "Tanggung jawab penuh yang kita pikul atas setiap pilihan tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Heidegger menyebut keseharian manusia sering berada dalam kondisi \"terjatuh\" (fallenness). Siapa yang paling menggambarkannya?",
+        "options": [
+          "Orang yang membeli rumah karena semua temannya begitu, tanpa memikirkannya",
+          "Orang yang kehilangan rumah karena usahanya gagal, lalu menyewa kamar kecil",
+          "Orang yang mengikuti adat keluarganya setelah menimbang alasan di baliknya",
+          "Orang yang merasa asing di rumahnya sendiri dan mempertanyakan hidupnya"
+        ],
+        "answer_index": 0,
+        "explanation": "\"Terjatuh\" berarti hidup mekanis mengikuti Das Man (norma umum) tanpa merenung. Kegagalan usaha tidak termasuk di dalamnya. Mengikuti adat setelah menimbangnya sudah melibatkan perenungan.",
+        "evidence_quote": "melakukan apa yang dianggap \"seharusnya\" dilakukan tanpa merenungkannya terlebih dahulu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pegawai mendadak merasa asing dengan rutinitas yang biasanya nyaman. Mengapa Heidegger memandang rasa ini sebagai tanda positif?",
+        "options": [
+          "Rasa itu mendorongnya mencari kelompok lain yang lebih cocok",
+          "Rasa itu menunjukkan ancaman nyata yang bisa ia hindari",
+          "Rasa itu membuatnya lebih menghargai kebiasaan lamanya",
+          "Rasa itu mendorongnya bertanya siapa dirinya sebenarnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam keadaan unheimlich (tidak betah di rumah), orang terdorong berhenti mengekor kerumunan dan bertanya siapa dirinya di luar harapan masyarakat. Mencari kelompok lain belum tentu membawanya pada pertanyaan itu. Rasa asing yang berat atau terus mengganggu tetap perlu dibicarakan dengan tenaga kesehatan.",
+        "evidence_quote": "kita terdorong untuk berhenti mengekor pada kerumunan (*Das Man*) dan mulai bertanya pada diri sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah esai menyatakan bahwa kecemasan muncul ketika hal-hal duniawi terasa kehilangan arti, dan ujungnya adalah hidup autentik. Pandangan siapa ini, dan apa bedanya dengan tokoh yang lain?",
+        "options": [
+          "Heidegger, sedangkan Kierkegaard menyoroti kemungkinan tak terbatas",
+          "Kierkegaard, sedangkan Heidegger menyoroti lompatan menuju iman",
+          "Kierkegaard, sedangkan Heidegger menyoroti kemungkinan tak terbatas",
+          "Heidegger, sedangkan Kierkegaard menyoroti rasa asing di rumah sendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Bagi Heidegger, kecemasan terkait ketidakberartian duniawi dan menuju hidup autentik. Bagi Kierkegaard, kecemasan lahir dari sadar akan kemungkinan tak terbatas dan bermuara pada lompatan iman.",
+        "evidence_quote": "| **Penyebab** | Sadar akan kemungkinan tak terbatas | Sadar akan ketidakberartian duniawi |",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kecemasan eksistensial diibaratkan alarm alami manusia. Andaikan alarm itu tidak pernah berbunyi, apa risikonya?",
+        "options": [
+          "Hampa karena pekerjaan kehilangan arti",
+          "Hidup sebagai jiplakan orang lain",
+          "Celaka karena mengabaikan bahaya fisik",
+          "Lumpuh karena terlalu banyak menimbang"
+        ],
+        "answer_index": 1,
+        "explanation": "Tanpa kecemasan, kita berisiko hidup dalam penyangkalan atau menjadi jiplakan dari orang lain. Bahaya fisik adalah urusan ketakutan yang punya objek, sedangkan hilangnya arti pekerjaan justru dirasakan saat kecemasan datang.",
+        "evidence_quote": "kita berisiko hidup selamanya dalam penyangkalan atau sekadar menjadi jiplakan dari orang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sudah lama mengakui dan menerima cemasnya tentang arah hidup, tetapi ia terus menunggu dan arahnya tidak berubah. Kalau kesadaran punya dua unsur, unsur mana yang belum ada padanya?",
+        "options": [
+          "Kepastian tentang hasilnya",
+          "Kejelasan tentang penyebab cemasnya",
+          "Keberanian untuk memilih",
+          "Kemampuan meredam cemasnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Kesadaran dirumuskan sebagai penerimaan terhadap Angst ditambah keberanian memilih, dan orang ini baru punya yang pertama. Kepastian tidak termasuk syarat, sebab tindakan autentik diambil walau hasilnya belum terjamin.",
+        "evidence_quote": "\\text{Kesadaran} = \\text{Penerimaan terhadap Angst} + \\text{Keberanian Memilih}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang profesional muda bergaji besar merasa hampa setiap malam. Pertanyaan mana yang khas perspektif eksistensial atas keadaannya?",
+        "options": [
+          "Apakah aku kurang bersyukur atas karierku?",
+          "Apakah karier ini kupilih dengan sadar?",
+          "Apakah bebanku sebanding dengan gajiku?",
+          "Apakah kantor lain akan lebih menyenangkan?"
+        ],
+        "answer_index": 1,
+        "explanation": "Perspektif eksistensial membaca rasa hampa itu sebagai panggilan untuk menilai apakah karier dipilih secara sadar atau demi harapan orang luar. Kalau keluhannya terus mengganggu, ia tetap perlu berbicara dengan tenaga kesehatan.",
+        "evidence_quote": "memanggilnya untuk mengevaluasi apakah karier tersebut dipilih secara sadar atau sekadar memenuhi ekspektasi luar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kontrak kerjamu berakhir dan kamu cemas memikirkan, \"Apa yang harus kulakukan?\" Pertanyaan pengganti mana yang dianjurkan untuk menggeser sudut pandangmu?",
+        "options": [
+          "Jalan mana yang diharapkan keluargaku?",
+          "Siapa yang bisa memberitahuku jalannya?",
+          "Jalan apa saja yang terbuka bagiku?",
+          "Jalan mana yang hasilnya paling terjamin?"
+        ],
+        "answer_index": 2,
+        "explanation": "Menanyakan pilihan yang tersedia mengingatkanmu bahwa kendali ada di tanganmu. Mencari orang yang menentukan jalan atau mengikuti harapan keluarga menyerahkan kendali itu, dan jaminan hasil tidak menjadi syarat.",
+        "evidence_quote": "Ubah pertanyaan dari \"Apa yang harus kulakukan?\" menjadi \"Pilihan apa saja yang tersedia bagiku?\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin mengirim naskah pertamamu ke penerbit, tetapi cemas karena hasilnya tidak pasti. Langkah mana yang sesuai dengan cara mengelola kecemasan eksistensial?",
+        "options": [
+          "Kirim naskahnya dan jadikan cemas itu sebagai dorongan",
+          "Cari jaminan naskahmu diterima supaya langkahmu mantap",
+          "Alihkan cemasnya dengan hiburan sampai kamu merasa siap",
+          "Tunggu cemasnya reda supaya keputusanmu lebih jernih"
+        ],
+        "answer_index": 0,
+        "explanation": "Rasa cemas dapat dikelola sebagai bahan bakar untuk tindakan yang autentik, sekalipun hasilnya belum terjamin. Menunggu reda, mencari jaminan, atau lari ke hiburan membuat ketidakpastian itu belum diterima.",
+        "evidence_quote": "Kelola rasa cemas sebagai bahan bakar untuk mengambil tindakan nyata yang autentik, sekalipun hasilnya belum terjamin.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_autentisitas-vs-bad-faith-keyakinan-buruk-menanggalkan-topeng-menjadi-diri.html": [
+      {
+        "question": "Perilaku mana yang termasuk bad faith dalam pengertian Sartre?",
+        "options": [
+          "Mahasiswa menolak pindah jurusan setelah membandingkan pilihan yang ia punya",
+          "Mahasiswa meyakinkan dirinya bahwa ia tidak punya jalan selain jurusannya",
+          "Mahasiswa mengaku sakit kepada dosennya supaya boleh menyusul ujian nanti",
+          "Mahasiswa salah mengira jurusannya mudah karena kurang mencari informasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Bad faith adalah kebohongan pada diri sendiri, yaitu meyakinkan diri bahwa tidak ada pilihan lain. Berbohong kepada dosen menipu orang lain, sedangkan orang yang membandingkan pilihannya mengakui bahwa pilihan itu ada.",
+        "evidence_quote": "kita meyakinkan diri sendiri bahwa kita tidak punya pilihan lain selain melakukan apa yang kita lakukan sekarang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam bad faith, orang memandang dirinya seperti \"objek\" dengan aturan tetap. Apa yang ia dapatkan dari kepura-puraan ini?",
+        "options": [
+          "Perlindungan dari orang yang ingin merampas kebebasannya",
+          "Alasan yang kuat untuk mulai memperbaiki kehidupannya",
+          "Jarak dari rasa cemas karena harus bertanggung jawab",
+          "Keyakinan bahwa ia mampu mengubah keadaannya kapan saja"
+        ],
+        "answer_index": 2,
+        "explanation": "Kebebasan itu menakutkan karena berarti kita bertanggung jawab penuh atas kegagalan kita. Dengan berpura-pura menjadi objek, orang menghindari rasa cemas itu: kalau takdirnya sudah tetap, seolah tidak ada yang perlu ia pertanggungjawabkan.",
+        "evidence_quote": "Untuk menghindari rasa cemas ini, kita sering berpura-pura bahwa kita adalah sebuah \"objek\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sartre mencontohkan pelayan kafe yang geraknya terlalu kaku dan terlalu sopan. Pada titik mana pelayan itu jatuh ke dalam bad faith?",
+        "options": [
+          "Saat ia bersikap lebih sopan daripada perasaan hatinya",
+          "Saat ia bekerja di sana demi upah yang ia butuhkan",
+          "Saat ia percaya menjadi pelayan adalah sifat alaminya",
+          "Saat ia membayangkan pekerjaan lain yang lebih ia sukai"
+        ],
+        "answer_index": 2,
+        "explanation": "Masalahnya muncul ketika ia meyakinkan diri bahwa identitasnya memang pelayan, seolah tidak ada pilihan lain. Bekerja di sana sendiri adalah pilihan seorang manusia bebas.",
+        "evidence_quote": "Dengan berpura-pura bahwa pekerjaan itu adalah sifat alaminya (esensinya), dia melarikan diri dari tanggung jawab atas kebebasannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang pemalu diminta berpidato. Ucapan mana yang menolak transendensi, yaitu kemampuan melampaui fakta tentang diri?",
+        "options": [
+          "Aku pasti tampil hebat, jadi sifat pemaluku tidak berarti",
+          "Dari kecil aku pemalu, jadi aku perlu lebih banyak berlatih",
+          "Aku pemalu, dan kali ini aku memilih menolak undangannya",
+          "Dari kecil aku pemalu, jadi panggung memang tertutup bagiku"
+        ],
+        "answer_index": 3,
+        "explanation": "Transendensi ditolak ketika fakta masa lalu dijadikan kepastian yang tidak bisa berubah. Orang yang memilih menolak undangan masih mengakui kebebasannya, sedangkan orang yang meremehkan sifatnya menyangkal faktisitas.",
+        "evidence_quote": "*\"Saya memang pemalas dari sananya, tidak bisa berubah.\"* Di sini kita menolak kebebasan dan transendensi diri.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang yang belum pernah berlatih yakin bisa langsung lari maraton. \"Kondisi tubuhku tidak penting, yang penting mau,\" katanya. Mengapa ini juga termasuk bad faith?",
+        "options": [
+          "Ia mengakui keduanya, lalu mengikuti kemauan orang lain",
+          "Ia memeluk faktisitas dan menyangkal transendensi",
+          "Ia memeluk transendensi dan menyangkal faktisitas",
+          "Ia menyangkal faktisitas dan transendensi sekaligus"
+        ],
+        "answer_index": 2,
+        "explanation": "Bad faith muncul ketika faktisitas dan transendensi dipandang timpang. Faktisitas mencakup fakta seperti kondisi tubuh dan masa lalu, sedangkan transendensi adalah kemampuan melampauinya. Hidup yang jujur mengakui keduanya.",
+        "evidence_quote": "*\"Saya bisa menjadi apa saja tanpa memedulikan kenyataan fisik atau masa lalu.\"*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu ingin menyepi untuk \"menemukan jati diri sejati yang terpendam sejak lahir\". Apa tanggapan kaum eksistensialis?",
+        "options": [
+          "Dirimu terus dibentuk lewat pilihan yang kamu pertanggungjawabkan",
+          "Dirimu sudah tetap, sehingga cukup diterima tanpa perlu dicari",
+          "Dirimu terlihat dari peran yang kamu jalani di keluarga dan kantor",
+          "Dirimu baru tampak setelah semua aturan sosial kamu tinggalkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Bagi eksistensialis, autentisitas adalah proses terus-menerus mengambil tanggung jawab atas pilihan. Tidak ada jati diri yang sudah jadi sejak lahir dan tersembunyi di dalam hati.",
+        "evidence_quote": "Tidak ada \"jati diri sejati\" yang sudah jadi sejak lahir dan tersembunyi di dalam hati.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru tetap mengajar di sekolah yang tidak ia sukai. Dalam keadaan mana keputusannya bisa disebut autentik?",
+        "options": [
+          "Ia bertahan dengan ikhlas karena itulah keinginan orang tuanya",
+          "Ia mengakui memilih bertahan karena takut penghasilannya hilang",
+          "Ia sadar bahwa keadaan ekonomi tidak memberinya jalan lain",
+          "Ia belajar menyukai sekolah itu sampai keluhannya menghilang"
+        ],
+        "answer_index": 1,
+        "explanation": "Autentik berarti jujur bahwa bertahan adalah keputusannya, lengkap dengan alasan dan tanggung jawabnya. Berkata keadaan tidak memberi jalan lain terdengar jujur, padahal itu menyangkal kebebasannya.",
+        "evidence_quote": "*\"Saya memilih bertahan sebagai akuntan karena saya takut menghadapi ketidakpastian finansial jika keluar.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Cara memakai media sosial mana yang paling mendekati autentisitas?",
+        "options": [
+          "Mengunggah liburan terbaiknya supaya pengikutnya tidak kecewa",
+          "Mengunggah gambar buatannya tanpa memusingkan jumlah suka",
+          "Berhenti mengunggah apa pun karena takut dinilai teman-temannya",
+          "Mengunggah kisah gagalnya karena konten jujur sedang ramai disukai"
+        ],
+        "answer_index": 1,
+        "explanation": "Autentisitas di dunia digital berarti memakai platform sebagai ruang ekspresi yang jujur tanpa menakar nilai diri dari tanda suka. Kisah gagal yang diunggah demi disukai tetap digerakkan oleh penilaian orang lain.",
+        "evidence_quote": "tanpa menakar nilai dirinya dari jumlah tanda suka atau penilaian orang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mencatat \"selalu menyanggupi permintaan rekan kerja\" sebagai kewajiban yang membebani. Pertanyaan apa yang perlu diajukan pada langkah memetakan keharusan?",
+        "options": [
+          "Apakah ini adil, atau rekanku bekerja lebih sedikit dariku?",
+          "Apakah ini wajar, atau hanya aku yang merasa terbebani?",
+          "Apakah ini mendesak, atau masih bisa kukerjakan nanti?",
+          "Apakah ini mutlak, atau kupilih demi menghindari konflik?"
+        ],
+        "answer_index": 3,
+        "explanation": "Langkah ini menguji apakah sebuah keharusan benar-benar mutlak atau sebenarnya pilihanmu sendiri. Membandingkan beban atau mengatur waktu belum menyentuh pertanyaan itu.",
+        "evidence_quote": "apakah hal itu benar-benar mutlak harus dilakukan, atau sebenarnya itu adalah pilihan yang kamu ambil demi menghindari konflik",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "\"Supaya autentik, mulai sekarang aku akan mengabaikan pendapat dan kebutuhan orang lain.\" Penjelasan mana yang meluruskan ucapan ini?",
+        "options": [
+          "Autentik berarti berpijak pada keyakinan teruji, dan itu berbeda dari egois",
+          "Autentik berarti menyesuaikan keyakinan dengan orang lain supaya tidak egois",
+          "Autentik berarti melepas semua peran sosial, termasuk peran di dalam keluarga",
+          "Autentik berarti mendahulukan keinginan sendiri, dan sikap egois itu wajar"
+        ],
+        "answer_index": 0,
+        "explanation": "Menjadi autentik adalah berpijak pada keyakinan batin yang telah diuji sendiri, dan sikap ini tidak sama dengan egois atau antisosial. Menyesuaikan keyakinan dengan orang lain juga meleset, karena kamu kembali hanyut mengikuti arus.",
+        "evidence_quote": "tanpa hanyut mengikuti arus massa. Sikap ini tidak sama dengan egois atau antisosial.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_nietzsche-dan-transformasi-nilai.html": [
+      {
+        "question": "Tentang matinya Tuhan, Nietzsche menulis, \"Dan kita telah membunuhnya.\" Apa yang ia maksud dengan \"membunuh\" di sini?",
+        "options": [
+          "Para filsuf berhasil membuktikan bahwa Tuhan memang tidak ada",
+          "Ilmu dan nalar manusia mengikis dasar kepercayaan yang lama",
+          "Umat beragama saling bermusuhan sampai iman mereka rusak",
+          "Kaum ateis menyerang agama sampai orang enggan mengakui imannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Nietzsche mendiagnosis perubahan budaya: ilmu pengetahuan dan rasionalitas telah mengikis fondasi agama dan metafisika tradisional, walaupun orang masih berpura-pura hidup menurut perintah Tuhan. Membacanya sebagai pernyataan ateis yang sombong adalah salah tafsir.",
+        "evidence_quote": "ilmu pengetahuan dan rasionalitas telah mengikis fondasi kepercayaan agama dan metafisika tradisional.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pandangan Nietzsche tentang manusia modern bisa digambarkan dengan kapal yang masih mengapung setelah lampu mercusuarnya padam. Keadaan apa yang diwakili kapal itu?",
+        "options": [
+          "Manusia tetap tahu arah, hanya kehilangan semangat untuk berlayar",
+          "Manusia kehilangan kebebasan karena tidak lagi punya pemandu",
+          "Manusia mendapat pemandu baru yang sama mutlaknya, yaitu sains",
+          "Manusia menjadi bebas sekaligus kehilangan arah yang mutlak"
+        ],
+        "answer_index": 3,
+        "explanation": "Kapalnya tidak karam, jadi hidup tetap berjalan. Yang hilang adalah penunjuk arah absolut. Sains memang ikut mengikis kepercayaan lama, tetapi dalam gambaran ini tidak ada mercusuar pengganti yang menyala.",
+        "evidence_quote": "Begitulah kondisi manusia modern, bebas tetapi tersesat di tengah laut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang seniman berkata: (1) \"Nilai lama sudah runtuh.\" (2) \"Tidak ada gunanya mengubah keadaan.\" (3) \"Hidup tidak punya makna bawaan.\" (4) \"Tidak ada tujuan yang terberi dari luar.\" Ucapan mana yang memisahkannya dari nihilisme aktif?",
+        "options": [
+          "Tidak ada tujuan yang terberi dari luar",
+          "Hidup tidak punya makna bawaan",
+          "Nilai lama sudah runtuh",
+          "Tidak ada gunanya mengubah keadaan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kedua bentuk nihilisme berangkat dari keadaan yang sama, yaitu tidak adanya makna objektif. Perbedaannya ada pada tanggapan: bentuk pasif menyerah pada keadaan, sedangkan bentuk aktif membongkar yang usang demi sesuatu yang baru. Bentuk aktif inilah yang Nietzsche pandang sebagai tanda kekuatan.",
+        "evidence_quote": "Ini berujung pada keputusasaan, pesimisme, dan mentalitas menyerah pada keadaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tradisi di sebuah keluarga sudah lama terasa kosong bagi anak-anaknya. Tindakan anak yang mana paling dekat dengan nihilisme aktif versi Nietzsche?",
+        "options": [
+          "Meninggalkan tradisi itu lalu bersikap tak peduli pada nilai apa pun",
+          "Membongkar tradisi itu supaya ada tempat bagi kebiasaan yang baru",
+          "Meneruskan tradisi itu demi menjaga kerukunan keluarga besarnya",
+          "Mencari tokoh lain yang bisa memberi aturan pasti sebagai pengganti"
+        ],
+        "answer_index": 1,
+        "explanation": "Nihilisme aktif menghancurkan nilai usang dengan tujuan, yaitu memberi ruang bagi penciptaan. Meninggalkan tradisi lalu tidak peduli pada nilai apa pun berhenti pada kekosongan, jadi unsur penciptaannya hilang.",
+        "evidence_quote": "Kekuatan penghancur yang sengaja meruntuhkan nilai-nilai lama yang sudah usang guna memberi ruang bagi penciptaan sesuatu yang baru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah komunitas memberi penghargaan kepada anggota yang paling penurut, paling rendah hati, dan paling banyak berkorban. Apa keberatan Nietzsche terhadap ukuran semacam ini?",
+        "options": [
+          "Ukuran itu terlalu mengagungkan penegasan diri",
+          "Ukuran itu terlalu baru untuk dijadikan pegangan",
+          "Ukuran itu memusuhi kekuatan hidup",
+          "Ukuran itu menyangkal adanya nilai dalam hidup"
+        ],
+        "answer_index": 2,
+        "explanation": "Nietzsche menyebut pujian atas kepatuhan dan pengorbanan diri sebagai Moralitas Budak, yang ia anggap membenci kekuatan hidup. Penegasan diri adalah ciri kebalikannya, yaitu Moralitas Tuan.",
+        "evidence_quote": "Ini dianggap sebagai bentuk kebencian terhadap kekuatan hidup.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Nietzsche mengajak kita menjadi \"Filsuf dengan Palu\". Dari empat hal berikut, mana yang paling pantas menjadi sasaran palu itu?",
+        "options": [
+          "Keyakinan bahwa anak yang baik harus mengikuti jalan hidup orang tuanya",
+          "Keyakinan bahwa nilai lama boleh diperlakukan seperti sebuah permainan",
+          "Keyakinan bahwa tiap orang harus membuat sendiri ukuran hidup yang baik",
+          "Keyakinan bahwa orang yang kuat pantas menonjol dan menegaskan dirinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Palu itu diarahkan pada berhala lama, yaitu ideologi yang membatasi potensi manusia. Menegaskan diri dan bermain dengan nilai bisa terdengar sombong, tetapi Nietzsche menaruh keduanya di sisi yang ia hargai.",
+        "evidence_quote": "guna menghancurkan berhala-berhala lama (ideologi yang membatasi potensi manusia)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa kuat memikul jurusan berat yang ditentukan keluarganya. Ia disiplin, tekun, dan sering dipuji. Mengapa ia masih berada di tahap Unta dalam metamorfosis roh Nietzsche?",
+        "options": [
+          "Ia masih bermain-main dengan nilai yang diwarisinya",
+          "Ia masih mengambil makna dari luar dirinya",
+          "Ia masih kurang kuat memikul beban sebesar itu",
+          "Ia masih melawan otoritas tanpa tujuan yang jelas"
+        ],
+        "answer_index": 1,
+        "explanation": "Unta justru kuat memikul beban. Yang menandai tahap ini adalah kepatuhan pada \"Kamu Harus\" dan makna yang datang dari luar. Melawan otoritas baru muncul di tahap Singa.",
+        "evidence_quote": "Memikul beban tradisi, patuh pada hukum \"Kamu Harus\", dan mencari makna di luar diri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemusik keluar dari sekolahnya, menolak semua aturan genre, dan rajin menyerang gurunya. Saat ditanya musik apa yang ingin ia buat, ia belum punya jawaban. Tahap mana yang paling cocok menggambarkannya?",
+        "options": [
+          "Singa, karena kebebasannya baru berupa lepas dari sesuatu",
+          "Übermensch, karena ia sudah melampaui aturan yang konvensional",
+          "Anak Kecil, karena ia memulai babak baru tanpa beban masa lalu",
+          "Unta, karena pikirannya masih dibebani oleh gurunya"
+        ],
+        "answer_index": 0,
+        "explanation": "Singa berani berkata \"Aku Mau\" dan merobohkan nilai lama, tetapi kebebasannya masih kebebasan dari sesuatu. Tahap Anak Kecil menuntut satu hal lagi yang belum ia punya, yaitu menciptakan nilai sendiri.",
+        "evidence_quote": "Ini adalah tahap kebebasan *dari* sesuatu.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang meninggalkan kantor dan membuka studio seni. Tanda mana yang paling menunjukkan bahwa ia sudah sampai pada tahap Anak Kecil menurut Nietzsche?",
+        "options": [
+          "Ia menilai keberhasilannya dengan ukuran buatannya sendiri",
+          "Ia terus mengingatkan orang betapa buruk pekerjaan lamanya",
+          "Ia berani keluar walaupun seluruh keluarganya menentang",
+          "Ia berhasil membuktikan bahwa karyanya laku dan diakui"
+        ],
+        "answer_index": 0,
+        "explanation": "Keberanian menentang keluarga adalah langkah Singa. Langkah Anak Kecil terlihat saat standar lama seperti \"menghasilkan\" dan \"diakui\" tidak lagi dipakai, dan ia mencipta dengan standarnya sendiri.",
+        "evidence_quote": "Standar keberhasilan yang ia ciptakan sendiri adalah kebahagiaan dalam mencipta.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tentang satu tahun yang berat, seseorang berkata, \"Sudah kuterima. Tapi kalau bisa, tahun itu ingin kuhapus dari hidupku.\" Apa yang masih kurang agar sikapnya sejalan dengan amor fati?",
+        "options": [
+          "Meyakini bahwa masa berat itu akan dibalas dengan kebahagiaan",
+          "Menemukan siapa yang bertanggung jawab atas masa berat itu",
+          "Mencintai masa berat itu sebagai bagian yang membentuknya",
+          "Melupakan masa berat itu supaya bisa memulai awal yang baru"
+        ],
+        "answer_index": 2,
+        "explanation": "Amor fati berarti mencintai setiap detik kehidupan, termasuk penderitaannya, karena semuanya ikut membentuk kita. Menerima sambil berharap bisa menghapusnya baru sampai pada menoleransi.",
+        "evidence_quote": "kita mencintai setiap detik kehidupan kita, termasuk penderitaannya, karena itulah yang membentuk kita.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_logoterapi-menemukan-makna-dalam-penderitaan.html": [
+      {
+        "question": "Seorang direktur punya kuasa besar dan hidup penuh hiburan, tetapi hidupnya terasa kosong. Bagaimana Viktor Frankl akan menjelaskan kekosongan itu?",
+        "options": [
+          "Kehendaknya untuk bermakna terhambat",
+          "Dorongannya untuk berkuasa masih tertahan oleh orang lain",
+          "Kebebasannya untuk menentukan sikap sudah terampas",
+          "Dorongannya mencari kesenangan belum cukup terpuaskan"
+        ],
+        "answer_index": 0,
+        "explanation": "Bagi Frankl, motivasi utama manusia adalah mencari makna. Kesenangan (teori Freud) dan kekuasaan (teori Adler) sudah dimiliki sang direktur, tetapi kekosongannya tetap ada. Rasa kosong yang menetap juga perlu dibicarakan dengan tenaga profesional.",
+        "evidence_quote": "Motivasi utama manusia adalah mencari makna. Jika kehendak ini terhambat, manusia akan mengalami \"kekosongan eksistensial\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Frankl mengamati para tahanan di kamp konsentrasi. Ke mana pandangan mereka yang menurutnya berpeluang terbaik untuk bertahan hidup?",
+        "options": [
+          "Ke kenangan baik dari kehidupan sebelum mereka ditahan",
+          "Ke tugas berarti yang menanti mereka di kemudian hari",
+          "Ke tanggal pembebasan yang mereka perkirakan sudah dekat",
+          "Ke kebutuhan hari itu, tanpa memikirkan hari esok"
+        ],
+        "answer_index": 1,
+        "explanation": "Menurut pengamatan Frankl, pandangan mereka tertuju ke masa depan, yaitu pada makna yang harus mereka penuhi. Tanggal pembebasan juga menyangkut masa depan, tetapi yang ia soroti adalah makna itu. Ia berbicara tentang peluang, jadi hal ini tidak menjamin keselamatan.",
+        "evidence_quote": "yang mengarahkan pandangannya pada masa depan, yaitu pada makna yang harus mereka penuhi di kemudian hari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pembaca mencatat, \"Kata Frankl, makna itu terserah aku. Apa pun yang kutetapkan langsung menjadi makna.\" Bagian mana dari pandangan Frankl yang ia lewatkan?",
+        "options": [
+          "Makna sudah ada di dunia dan tugas kita menemukannya",
+          "Makna baru bisa dilihat setelah penderitaan berakhir",
+          "Makna perlu disepakati dulu bersama orang-orang terdekat",
+          "Makna hanya terbuka bagi orang yang mau menciptakan karya"
+        ],
+        "answer_index": 0,
+        "explanation": "Frankl memandang makna sebagai sesuatu yang objektif, jadi kita tidak menciptakannya secara bebas tanpa dasar. Di titik inilah ia berbeda dengan Sartre yang lebih radikal.",
+        "evidence_quote": "Makna itu objektif; ia sudah ada di dunia untuk kita temukan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Frankl menyebut tiga pintu menuju makna: Nilai Kreatif, Nilai Pengalaman, dan Nilai Sikap. Peristiwa mana yang paling tepat masuk Nilai Pengalaman?",
+        "options": [
+          "Menggubah lagu perpisahan untuk teman-teman sekelas",
+          "Tetap tabah setelah kehilangan suara untuk selamanya",
+          "Terharu saat mendengar orkestra memainkan lagu lama",
+          "Melatih paduan suara anak-anak di kampung halaman"
+        ],
+        "answer_index": 2,
+        "explanation": "Nilai Pengalaman hadir saat kita menerima atau merasakan sesuatu dari dunia. Menggubah dan melatih adalah pemberian kepada dunia, jadi termasuk Nilai Kreatif. Tabah menghadapi kehilangan yang menetap termasuk Nilai Sikap.",
+        "evidence_quote": "Makna ini hadir saat kita menerima atau merasakan sesuatu dari dunia",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Upah lemburmu bulan ini salah hitung, dan kamu belum melapor ke bagian keuangan. Seorang teman berkata, \"Sudah, latih saja Nilai Sikapmu.\" Mengapa saran itu salah tempat?",
+        "options": [
+          "Nilai Sikap ditujukan untuk orang yang sudah menghasilkan karya",
+          "Nilai Sikap ditujukan untuk menikmati hal yang diterima dari dunia",
+          "Nilai Sikap ditujukan untuk kesulitan di luar urusan pekerjaan",
+          "Nilai Sikap ditujukan untuk keadaan yang tak bisa diubah"
+        ],
+        "answer_index": 3,
+        "explanation": "Frankl menempatkan Nilai Sikap pada situasi tragis yang tidak bisa diubah, seperti kehilangan yang mendalam. Upah yang salah hitung masih bisa dibetulkan. Kesulitan di tempat kerja tetap bisa masuk, misalnya kehilangan pekerjaan yang sudah lama dirintis.",
+        "evidence_quote": "Saat menghadapi situasi tragis yang tidak bisa diubah (seperti penyakit berat atau kehilangan yang mendalam), kita tetap bisa menemukan makna melalui sikap kita",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang baru mengalami kehilangan besar. Sikap siapa yang paling dekat dengan Optimisme Tragis menurut Frankl?",
+        "options": [
+          "Ia menunggu rasa sakit itu hilang, lalu membuka diri lagi",
+          "Ia menganggap rasa sakit itu baik dan belajar menyukainya",
+          "Ia menepis rasa sakit itu supaya suasana hatinya tetap cerah",
+          "Ia mengakui rasa sakitnya dan tetap membuka diri pada hidup"
+        ],
+        "answer_index": 3,
+        "explanation": "Optimisme Tragis menyambut kehidupan di tengah kepedihan, jadi tidak perlu menunggu kepedihan itu pergi. Pendekatan ini juga tidak meminta siapa pun menyukai penderitaan.",
+        "evidence_quote": "kemampuan untuk tetap menyambut kehidupan dengan tangan terbuka di tengah kepedihan dan kematian.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang sama-sama merawat orang tua yang sakit, dengan beban dan lelah yang kurang lebih setara. Yang satu putus asa, yang lain bertahan. Perbedaan mana yang paling sesuai dengan penjelasan Frankl?",
+        "options": [
+          "Lama singkatnya beban itu masih harus mereka tanggung",
+          "Ada tidaknya makna yang mereka lihat dalam beban itu",
+          "Banyak sedikitnya hiburan yang mengimbangi beban itu",
+          "Kuat lemahnya mental yang mereka bawa sejak lahir"
+        ],
+        "answer_index": 1,
+        "explanation": "Bagi Frankl, penderitaan berubah menjadi keputusasaan ketika kehilangan maknanya. Karena itu, dua orang dengan beban serupa bisa berakhir berbeda. Rasa putus asa yang menetap tetap perlu dibicarakan dengan tenaga profesional.",
+        "evidence_quote": "Penderitaan hanya akan menjadi keputusasaan jika ia kehilangan maknanya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa sangat takut terlihat gugup saat presentasi. Langkah mana yang memakai intensi paradoks?",
+        "options": [
+          "Berlatih di depan cermin sampai rasa gugupnya menghilang",
+          "Sengaja berniat tampil segugup mungkin di depan kelas",
+          "Meyakinkan diri berulang kali bahwa ia tidak akan gugup",
+          "Memusatkan perhatian pada apa yang dibutuhkan pendengar"
+        ],
+        "answer_index": 1,
+        "explanation": "Intensi paradoks menantang seseorang menginginkan hal yang ia takuti, sehingga tekanan untuk menghindarinya lepas. Memusatkan perhatian pada pendengar adalah derefleksi. Kecemasan yang mengganggu keseharian tetap perlu dibicarakan dengan tenaga profesional.",
+        "evidence_quote": "Teknik ini menantang seseorang untuk menginginkan hal yang paling mereka takuti.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap beberapa jam seseorang memeriksa dirinya: \"Sudah bahagia belum? Apa yang salah denganku?\" Langkah mana yang paling sesuai dengan derefleksi?",
+        "options": [
+          "Mencatat perasaannya lebih rinci supaya polanya terlihat",
+          "Menyendiri sejenak supaya bisa memahami dirinya lebih dalam",
+          "Membantu tetangganya yang sedang membutuhkan tenaga",
+          "Mendaftar sifat baiknya supaya lebih percaya pada dirinya"
+        ],
+        "answer_index": 2,
+        "explanation": "Derefleksi mengalihkan perhatian yang berlebihan dari diri sendiri ke orang atau hal di luar yang membutuhkan kontribusi. Mencatat perasaan, mendaftar sifat baik, dan menyendiri tetap mengarahkan perhatian ke diri sendiri, jadi ketiganya tidak termasuk teknik ini. Rasa tidak bahagia yang menetap tetap perlu dibicarakan dengan tenaga profesional.",
+        "evidence_quote": "Langkah ini mengalihkan perhatian yang berlebihan dari diri sendiri dan masalah pribadi menuju hal-hal atau orang lain di luar sana yang membutuhkan kontribusi nyata.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang dokter lansia berduka karena istrinya meninggal. Frankl bertanya apa yang akan terjadi seandainya sang istri yang ditinggalkan. Apa yang dilakukan pertanyaan itu terhadap duka sang dokter?",
+        "options": [
+          "Menunjukkan bahwa dukanya berlebihan dan perlu dihentikan",
+          "Mengalihkan perhatiannya dari duka ke orang yang butuh bantuan",
+          "Memberi dukanya arti sebagai pengorbanan untuk istrinya",
+          "Menantangnya menginginkan duka yang justru ia takuti"
+        ],
+        "answer_index": 2,
+        "explanation": "Kehilangannya tidak berubah, tetapi sang dokter kini melihat bahwa dukanya menghindarkan istrinya dari penderitaan yang sama. Mengalihkan perhatian adalah derefleksi, teknik yang berbeda. Duka yang terasa terlalu berat tetap perlu dibicarakan dengan tenaga profesional.",
+        "evidence_quote": "Seketika, penderitaan dokter itu menemukan maknanya sebagai wujud pengorbanan cinta.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/09_relasi-antarmanusia-antara-konflik-dan-kehadiran.html": [
+      {
+        "question": "Kamu menari sendirian di kamar dengan bebas, lalu sadar adikmu menonton dari pintu. Menurut konsep \"Tatapan\" Sartre, apa yang berubah pada dirimu saat itu?",
+        "options": [
+          "Dari objek yang pasif, kamu menjadi subjek yang diperhatikan",
+          "Kamu tetap subjek seperti semula, hanya kini punya penonton",
+          "Kamu dan adikmu menjadi dua subjek yang saling mengakui",
+          "Dari subjek yang bertindak, kamu menjadi objek yang dilihat"
+        ],
+        "answer_index": 3,
+        "explanation": "Selama sendirian, kamu adalah pusat dari duniamu. Begitu dilihat, kamu mengalami dirimu dari luar, sehingga muncul rasa malu dan kaku. Menurut Sartre, kehadiran penonton mengubah posisimu, jadi keadaannya tidak lagi seperti semula.",
+        "evidence_quote": "Kamu baru saja berubah dari **Subjek yang melihat** menjadi **Objek yang dilihat**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah satu kali salah kirim berkas, seorang pegawai dijuluki \"si ceroboh\" oleh rekan-rekannya. Dalam pemikiran Sartre, apa artinya pandangan seperti ini \"membekukan\" seseorang?",
+        "options": [
+          "Kemungkinan dirinya dipadatkan menjadi satu sifat tetap",
+          "Kesalahannya dibesar-besarkan melebihi kejadian sebenarnya",
+          "Hubungannya dengan rekan kerja terhenti karena konflik terbuka",
+          "Keberaniannya mengambil keputusan hilang karena rasa malu"
+        ],
+        "answer_index": 0,
+        "explanation": "Label membuat kemungkinan bebas seseorang seolah terhenti, seakan ia benda dengan sifat yang kaku. Ini berlaku walaupun ceritanya tidak dilebihkan, dan label yang enak didengar seperti \"si pintar\" pun ikut membekukan.",
+        "evidence_quote": "Di mata mereka, kemungkinan-kemungkinan bebas kita seolah terhenti, berubah menjadi sebuah benda dengan sifat-sifat yang kaku.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sartre menulis bahwa neraka adalah orang lain. Situasi mana yang paling menggambarkan \"neraka\" yang ia maksud?",
+        "options": [
+          "Kamu mendengar kritik teman, lalu memutuskan sendiri isinya benar atau tidak",
+          "Kamu bertengkar tiap malam dengan tetangga yang suka berisik",
+          "Kamu baru percaya dirimu berharga setelah orang lain memujimu",
+          "Kamu terpaksa bekerja sama dengan orang yang tidak kamu sukai"
+        ],
+        "answer_index": 2,
+        "explanation": "Neraka di sini adalah keadaan menjadi tawanan pandangan orang lain, yaitu saat definisi diri diserahkan kepada mereka. Pertengkaran dan rasa tidak suka memang melelahkan, tetapi belum tentu menyentuh cara kamu memandang diri sendiri.",
+        "evidence_quote": "Istilah \"neraka\" di sini menggambarkan kondisi ketika kita membiarkan diri menjadi **tawanan** dari persepsi orang lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang lelah dihakimi, lalu ingin mengenal dirinya dengan memutus semua hubungan. Mengapa rencana ini bermasalah menurut pemikiran Sartre?",
+        "options": [
+          "Kita akan kehilangan penilaian orang yang selalu tepat",
+          "Kita akan dinilai lebih buruk lagi ketika menjauh",
+          "Kita membutuhkan orang lain untuk memahami diri sendiri",
+          "Kita baru bebas setelah berhasil menguasai orang lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Sartre melihat ketergantungan identitas: orang lain menjadi cermin untuk mengenali diri. Cermin itu sering menyempitkan atau keliru, jadi kebutuhan akan orang lain tidak berarti penilaian mereka selalu tepat.",
+        "evidence_quote": "kita membutuhkan mereka untuk memahami diri sendiri, meskipun pandangan mereka sering kali menyempitkan atau keliru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam gagasan Perjuangan untuk Pengakuan, dua orang yang sama-sama ingin diakui sebagai manusia bebas mudah berkonflik. Dari mana ketegangan itu muncul?",
+        "options": [
+          "Memberi pengakuan membuat kedua orang kehilangan perbedaannya",
+          "Memberi pengakuan menuntut seseorang menurunkan egonya",
+          "Memberi pengakuan mengubah penerimanya menjadi sebuah benda",
+          "Memberi pengakuan hanya bisa dilakukan oleh orang yang berkuasa"
+        ],
+        "answer_index": 1,
+        "explanation": "Agar A diakui, B harus menurunkan ego atau subjektivitasnya sendiri, padahal B menginginkan hal yang sama. Menjadi benda terjadi pada orang yang dilihat sebagai alat, sedangkan orang yang diakui justru dipandang sebagai subjek.",
+        "evidence_quote": "jika $B$ mengakui $A$, maka $B$ harus menurunkan ego atau subjektivitasnya sendiri.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Karena takut kehilangan, seseorang mengatur pakaian, teman, dan jadwal kekasihnya sampai sang kekasih menurut dalam segala hal. Menurut paradoks pengakuan, apa akibatnya bagi cinta yang ia terima?",
+        "options": [
+          "Cinta itu tidak lagi bermakna baginya",
+          "Cinta itu tetap utuh, hanya kebebasannya yang hilang",
+          "Cinta itu makin terjamin karena tak ada saingan",
+          "Cinta itu berubah menjadi hubungan Aku-Engkau"
+        ],
+        "answer_index": 0,
+        "explanation": "Kita ingin dicintai oleh subjek yang bebas, tetapi juga tergoda menguasainya. Begitu ia dikuasai sepenuhnya, cintanya datang dari pihak yang sudah dijadikan objek. Karena itu, cinta dan kebebasan di sini tidak bisa dipisahkan.",
+        "evidence_quote": "jika orang tersebut sudah kita kuasai sepenuhnya, cintanya tidak lagi memiliki makna.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kurir langganan datang ke rumahmu. Sikap mana yang paling mencerminkan hubungan Aku-Engkau menurut Martin Buber?",
+        "options": [
+          "Memberinya nilai tertinggi karena paketmu selalu cepat sampai",
+          "Mengingat namanya supaya paketmu didahulukan lain kali",
+          "Bersikap ramah supaya kamu dikenal sebagai pelanggan baik",
+          "Menanyakan kabarnya dan sungguh mendengarkan ceritanya"
+        ],
+        "answer_index": 3,
+        "explanation": "Hubungan Aku-Engkau menghargai kehadiran seseorang sebagai subjek yang utuh. Sikap lainnya sopan di permukaan, tetapi sang kurir tetap dipandang dari fungsinya atau dari keuntungan bagimu, dan itu ciri Aku-Itu.",
+        "evidence_quote": "membawa kita pada relasi yang tulus, menghargai kehadiran sesama manusia sebagai subjek yang utuh, bernilai, dan merdeka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sartre dan Martin Buber sama-sama membahas hubungan antarmanusia. Apa perbedaan tekanan di antara keduanya?",
+        "options": [
+          "Sartre membahas hubungan dengan benda, Buber hubungan dengan manusia",
+          "Sartre menyarankan hidup menyendiri, Buber menyarankan hidup bersama",
+          "Sartre menekankan konflik, Buber menawarkan perjumpaan yang tulus",
+          "Sartre menekankan perlunya cinta, Buber menekankan perebutan pengakuan"
+        ],
+        "answer_index": 2,
+        "explanation": "Bagi Sartre, inti relasi antarmanusia adalah konflik, sedangkan Buber dan Marcel lebih optimis lewat gagasan kehadiran. Sartre tidak menganjurkan menyendiri: ia tidak menyatakan bahwa hubungan sosial selalu buruk.",
+        "evidence_quote": "Meskipun Sartre menekankan konflik, filsuf eksistensial lain seperti **Gabriel Marcel** dan **Martin Buber** menawarkan sudut pandang yang lebih optimis",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Fotomu di media sosial mendapat komentar pedas, dan kamu merasa seluruh dirimu ditolak. Langkah awal mana yang sejalan dengan cara eksistensial menghadapinya?",
+        "options": [
+          "Memperbaiki foto berikutnya supaya penilaian orang membaik",
+          "Menambah pengikut yang mendukung supaya komentarnya tenggelam",
+          "Menjelaskan dirimu di kolom komentar sampai semua orang paham",
+          "Menyadari bahwa profil itu hanya menampilkanmu sebagai objek"
+        ],
+        "answer_index": 3,
+        "explanation": "Langkah awalnya adalah menyadari objektifikasi: yang dinilai orang adalah representasi, sedangkan kamu lebih luas dari itu. Memperbaiki foto atau menambah pendukung tetap menyerahkan definisi dirimu kepada pengakuan orang banyak.",
+        "evidence_quote": "Sadarilah bahwa profilmu hanyalah representasi objek dari dirimu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua sahabat bertekad menjalani persahabatan yang bebas dari konflik untuk seterusnya. Pandangan eksistensialis mana yang lebih realistis untuk mereka?",
+        "options": [
+          "Konflik akan hilang begitu keduanya berhenti saling menilai",
+          "Konflik tetap muncul, tetapi pengakuan yang tulus bisa menguatkan keduanya",
+          "Konflik akan hilang jika salah satunya rela selalu mengikuti",
+          "Konflik tetap muncul, jadi menjaga jarak adalah pilihan paling sehat"
+        ],
+        "answer_index": 1,
+        "explanation": "Konflik muncul karena setiap orang adalah subjek yang merdeka, jadi menghapusnya berarti menghapus kemerdekaan itu. Yang bisa diubah adalah cara memandang: dari tatapan yang menghakimi menjadi kehadiran yang menguatkan.",
+        "evidence_quote": "Kita akan selalu mengalami konflik karena setiap orang adalah subjek yang merdeka.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_eksistensialisme-feminis-menjadi-perempuan.html": [
+      {
+        "question": "Seorang guru berkata, \"Anak perempuan memang dari sananya lembut dan penurut.\" Bagaimana Simone de Beauvoir akan menanggapinya?",
+        "options": [
+          "Sifat itu terbentuk lewat pembiasaan masyarakat",
+          "Sifat itu pilihan bebas setiap anak sejak ia kecil",
+          "Sifat itu esensi feminin yang perlu lebih dihargai",
+          "Sifat itu bawaan tubuh yang bisa diubah lewat latihan"
+        ],
+        "answer_index": 0,
+        "explanation": "Beauvoir menolak adanya esensi feminin yang melekat sejak lahir. Kelembutan dan kepatuhan yang dilekatkan pada perempuan ia lihat sebagai bentukan masyarakat. Menghargai sifat itu sebagai esensi masih mempertahankan anggapan yang ia tolak.",
+        "evidence_quote": "sebenarnya adalah hasil bentukan dan pembiasaan masyarakat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah lowongan menulis, \"Khusus perempuan, karena tugasnya melayani tamu.\" Dilihat dari pembedaan seks dan gender, kekeliruan apa yang ada dalam alasan itu?",
+        "options": [
+          "Faktisitas pelamar diabaikan saat tugasnya dibagi",
+          "Peran sosial diperlakukan seperti fakta tubuh",
+          "Fakta tubuh diperlakukan seperti peran yang bisa dipilih",
+          "Harapan sosial dianggap berlaku sama bagi semua pelamar"
+        ],
+        "answer_index": 1,
+        "explanation": "Melayani tamu adalah ekspektasi yang dibebankan kepada seseorang, jadi letaknya di ranah gender. Lowongan itu memperlakukannya seolah mengikuti jenis kelamin biologis, yang memang bagian dari faktisitas.",
+        "evidence_quote": "Ini mencakup peran, ekspektasi perilaku, dan identitas yang dibebankan kepada seseorang berdasarkan jenis kelamin biologisnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah berita berjudul \"Istri Pengusaha Ternama Menangi Lomba Riset\", tanpa nama pemenangnya. Apa yang akan dipersoalkan Beauvoir dari judul itu?",
+        "options": [
+          "Ia dinilai dari fakta anatomi tubuhnya",
+          "Ia dikenali lewat hubungannya dengan laki-laki",
+          "Ia dianggap menang karena meniru cara kerja laki-laki",
+          "Ia digambarkan terjebak dalam rutinitas rumah tangga"
+        ],
+        "answer_index": 1,
+        "explanation": "Beauvoir mengamati bahwa perempuan sering didefinisikan sebagai pendamping, ibu, atau anak dari laki-laki. Judul itu melakukan hal serupa: prestasinya disebut, tetapi dirinya hadir sebagai istri seseorang.",
+        "evidence_quote": "eksistensinya didefinisikan hanya lewat hubungannya dengan laki-laki, entah sebagai pendamping, ibu, atau anak perempuan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pabrik menyebut sarung tangan ukuran laki-laki \"ukuran standar\" dan ukuran perempuan \"ukuran khusus\". Konsep Beauvoir mana yang paling tepat menjelaskan penamaan ini?",
+        "options": [
+          "Imanensi",
+          "Transendensi",
+          "Bad faith",
+          "Sang Liyan"
+        ],
+        "answer_index": 3,
+        "explanation": "Sebagai Sang Liyan, perempuan dianggap menyimpang dari norma yang diwakili laki-laki. Imanensi berbicara tentang hidup yang terjebak dalam pengulangan tanpa makna baru, jadi pokok soalnya berbeda.",
+        "evidence_quote": "bahkan sering kali dianggap sebagai penyimpangan dari norma standar yang diwakili oleh laki-laki.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beauvoir membedakan imanensi dan transendensi. Kegiatan mana yang paling jelas menunjukkan transendensi?",
+        "options": [
+          "Merintis perpustakaan keliling untuk desa-desa sekitar",
+          "Menyusun jadwal bersih-bersih rumah yang paling hemat waktu",
+          "Merapikan laporan bulanan yang isinya selalu serupa",
+          "Menguasai resep keluarga sampai rasanya persis seperti dulu"
+        ],
+        "answer_index": 0,
+        "explanation": "Transendensi berarti melampaui batas diri lewat proyek yang berdampak dan membentuk masa depan. Tiga kegiatan lain bisa dikerjakan dengan sangat terampil, tetapi tetap berputar dalam pengulangan yang sama.",
+        "evidence_quote": "kemampuan kita untuk melampaui batas-batas diri, meluncurkan proyek kreatif yang berdampak, dan aktif menulis masa depan kita sendiri.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang punya cita-cita yang jelas, tetapi seluruh biaya hidupnya ditanggung kerabat yang menentang cita-cita itu. Menurut jalan yang ditawarkan Beauvoir, apa yang perlu ia bangun lebih dulu?",
+        "options": [
+          "Restu kerabat supaya jalannya tidak dihalangi",
+          "Karya kreatif yang memberi makna baru bagi dunia",
+          "Penghasilan yang sanggup menopang hidupnya",
+          "Kesadaran bahwa kodrat hanyalah alat sosial"
+        ],
+        "answer_index": 2,
+        "explanation": "Kemandirian finansial ditempatkan sebagai fondasi sebelum kebebasan eksistensial. Tanpanya, seseorang rentan berada di bawah kehendak orang lain. Karya kreatif dan kesadaran tentang kodrat juga termasuk jalan pembebasan, tetapi tidak menghapus ketergantungan biaya itu.",
+        "evidence_quote": "Sebelum bisa bebas secara eksistensial, seseorang membutuhkan fondasi ekonomi yang mandiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat perempuan sama-sama berhenti bekerja untuk mengurus rumah. Alasan siapa yang paling jelas menunjukkan bad faith menurut Beauvoir?",
+        "options": [
+          "\"Aku menginginkannya, walaupun ibuku tidak setuju.\"",
+          "\"Ini yang kupilih, walaupun aku masih agak ragu.\"",
+          "\"Aku memilih anakku, dan akibatnya kutanggung.\"",
+          "\"Aku tinggal menjalani kodratku sebagai perempuan.\""
+        ],
+        "answer_index": 3,
+        "explanation": "Bad faith terletak pada alasannya: ia bersembunyi di balik kodrat, seolah tidak ada yang dipilih. Keputusan yang sama bisa autentik ketika seseorang mengakuinya sebagai pilihan, walaupun disertai rasa ragu.",
+        "evidence_quote": "Penting untuk berhenti bersembunyi di balik alasan \"memang sudah kodratnya begini.\"",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pengusaha perempuan yang sukses berkata, \"Aku sudah bebas. Nasib perempuan lain urusan mereka.\" Gagasan mana dalam eksistensialisme feminis yang ia abaikan?",
+        "options": [
+          "Kebebasan seseorang bertambah ketika ia memimpin lebih banyak orang",
+          "Kebebasan seseorang baru sah setelah diakui oleh laki-laki",
+          "Kebebasan seseorang terikat dengan kebebasan orang di sekitarnya",
+          "Kebebasan seseorang mensyaratkan ia melepas kedudukan dan hartanya"
+        ],
+        "answer_index": 2,
+        "explanation": "Solidaritas termasuk strategi hidup autentik, sebab kebebasan sejati belum ada selama sistem sosial masih mengobjekkan sesama. Mandiri secara ekonomi memang fondasi penting, tetapi belum memenuhi bagian ini.",
+        "evidence_quote": "Ingatlah bahwa kebebasanmu terikat erat dengan kebebasan orang di sekitarmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berpendapat, \"Perempuan disebut bebas kalau sudah berpikir dan bekerja persis seperti laki-laki.\" Ukuran apa yang lebih sesuai dengan eksistensialisme feminis?",
+        "options": [
+          "Jumlah bidang pekerjaan laki-laki yang sudah dimasuki",
+          "Tidak adanya hubungan yang mengikat dengan laki-laki",
+          "Hak yang setara untuk merumuskan makna hidup sendiri",
+          "Pengakuan bahwa sifat feminin lebih unggul dari maskulin"
+        ],
+        "answer_index": 2,
+        "explanation": "Menjadikan kemiripan dengan laki-laki sebagai ukuran berarti tetap memakai laki-laki sebagai standar. Yang diukur adalah kebebasan setiap orang memaknai keberadaannya tanpa dibatasi anatomi tubuh.",
+        "evidence_quote": "Kebebasan sejati diukur dari hak yang sama untuk merumuskan makna keberadaan kita sendiri tanpa dibatasi oleh anatomi tubuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di setiap acara keluarga, kamu yang menyajikan minuman. Kamu ingin tahu apakah kamu sungguh menginginkannya. Pertanyaan mana yang paling menolong?",
+        "options": [
+          "Kalau aku lebih terampil, apakah aku akan lebih menikmatinya?",
+          "Kalau aku berhenti melakukannya, apakah keluargaku akan kecewa?",
+          "Kalau aku dipuji karenanya, apakah aku akan merasa dihargai?",
+          "Kalau label gendernya dilepas, apakah aku tetap mau melakukannya?"
+        ],
+        "answer_index": 3,
+        "explanation": "Melepas label dalam pikiran membantu memisahkan keinginan murni dari naskah titipan masyarakat. Pertanyaan tentang kekecewaan atau pujian keluarga masih mengukur tindakanmu dari sudut pandang orang lain.",
+        "evidence_quote": "Jika label tersebut dilepas sepenuhnya, apakah kamu akan tetap memilih untuk melakukannya?",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_menciptakan-makna-di-dunia-modern-menjadi-autentik-di-tengah-deru-digital.html": [
+      {
+        "question": "Seorang lulusan baru membuka aplikasi lowongan dan menemukan ratusan jalur karier. Dua jam kemudian ia menutupnya tanpa melamar satu pun. Bagaimana gagasan Kierkegaard tentang kecemasan menjelaskannya?",
+        "options": [
+          "Makin jelas tujuan hidupnya, makin sulit ia merasa puas",
+          "Makin langka pilihan yang bagus, makin sengit persaingannya",
+          "Makin luas kebebasan memilih, makin terasa pusingnya",
+          "Makin sempit kebebasan memilih, makin besar rasa takutnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Kierkegaard menyebut kecemasan sebagai pusingnya kebebasan, dan pilihan yang melimpah di era digital menambah pusing itu. Hasilnya bisa berupa kelumpuhan pilihan. Kelangkaan adalah pergulatan manusia pada masa sebelumnya.",
+        "evidence_quote": "rasa pusing ini bertambah karena kita dihadapkan pada begitu banyak jalur karier, gaya hidup, dan ideologi hanya dalam sekali usap layar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemilik akun berkata, \"Aku terpaksa selalu tampil sempurna. Media sosial memang menuntut begitu.\" Apa yang akan dilihat Sartre dalam ucapan itu?",
+        "options": [
+          "Ia berpura-pura tidak punya pilihan di luar peran itu",
+          "Ia memberontak terhadap rutinitas yang terasa absurd",
+          "Ia pusing karena menghadapi terlalu banyak kemungkinan",
+          "Ia terlempar ke zaman yang tidak pernah ia pilih"
+        ],
+        "answer_index": 0,
+        "explanation": "Itulah bad faith menurut Sartre: menganggap diri hanya bisa mengikuti peran sosial. Keterlemparan adalah gagasan Heidegger, pusing karena kebebasan berasal dari Kierkegaard, dan pemberontakan terhadap absurditas dari Camus.",
+        "evidence_quote": "yaitu kepura-puraan bahwa kita tidak punya pilihan selain mengikuti peran sosial.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mulai mencari kerja ketika ekonomi sedang lesu. Kalimat mana yang paling sesuai dengan ajakan mengubah \"keterlemparan\" Heidegger menjadi \"kepemilikan\"?",
+        "options": [
+          "\"Titik awalku tak penting, yang penting tetap gembira.\"",
+          "\"Titik awalku tak kupilih, jadi hasilnya bukan urusanku.\"",
+          "\"Titik awalku kupilih, jadi keadaan ini salahku.\"",
+          "\"Titik awalku tak kupilih, langkah berikutnya kupilih.\""
+        ],
+        "answer_index": 3,
+        "explanation": "Keterlemparan berarti ada keadaan yang memang tidak kita pilih, jadi menyalahkan diri atas lesunya ekonomi keliru. Kepemilikan muncul ketika arah langkah selanjutnya tetap kita pegang.",
+        "evidence_quote": "Sadarilah bahwa meskipun kamu tidak menentukan titik awal perjalanan, arah langkah berikutnya sepenuhnya berada di bawah kendalimu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Albert Camus menjawab rutinitas yang terasa absurd dengan pemberontakan. Siapa yang paling mirip dengan \"pemberontak absurd\" itu?",
+        "options": [
+          "Orang yang merajut lalu memamerkannya, supaya hobinya ikut dihargai",
+          "Orang yang merajut untuk dijual, supaya waktu luangnya tidak terbuang percuma",
+          "Orang yang merajut karena suka, walaupun temannya menganggapnya sia-sia",
+          "Orang yang berhenti merajut, karena tidak menemukan tujuan akhirnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Pemberontakan di sini berarti melakukan sesuatu yang bernilai bagi diri sendiri tanpa menuntut imbalan. Menjual atau memamerkan hasilnya menggantungkan nilai kegiatan itu pada imbalan dari luar.",
+        "evidence_quote": "Lakukanlah aktivitas yang bernilai bagi dirimu sendiri, meskipun lingkungan sekitar menganggapnya sia-sia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang perawat mulai jenuh dengan pekerjaannya. Pertanyaan mana yang paling sejalan dengan cara Viktor Frankl mencari makna?",
+        "options": [
+          "\"Kapan aku mendapat jabatan yang lebih dihormati?\"",
+          "\"Beban siapa yang jadi lebih ringan karena kerjaku?\"",
+          "\"Bagaimana supaya aku bekerja lebih cepat dari biasanya?\"",
+          "\"Apa yang bisa kunikmati setelah jam kerja selesai?\""
+        ],
+        "answer_index": 1,
+        "explanation": "Frankl mengajarkan bahwa alasan yang kuat membantu kita melewati masa sulit, dan alasan itu bisa sesederhana kontribusi kecil bagi orang lain. Jenuh atau lelah yang berkepanjangan tetap perlu dibicarakan dengan tenaga profesional.",
+        "evidence_quote": "cobalah bertanya kepada diri sendiri, \"Siapa yang terbantu oleh pekerjaanku hari ini?\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di era digital, kebebasan sejati perlu didefinisikan ulang. Orang mana yang paling mencerminkan kebebasan dalam arti ini?",
+        "options": [
+          "Ia mengganti prinsip setiap kali bosan, karena tak mau diikat aturan apa pun",
+          "Ia tetap berpakaian sederhana walaupun diejek, karena menghargai hidup hemat",
+          "Ia membeli apa pun yang diinginkannya, karena uang itu hasil kerjanya sendiri",
+          "Ia mengikuti setiap tren terbaru, karena semua temannya melakukan hal yang sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebebasan sejati diartikan sebagai kekuatan menolak tekanan luar demi nilai yang diyakini. Membeli apa saja atau berganti prinsip sesuka hati lebih dekat dengan kebebasan tanpa batas, dan itu hal yang berbeda.",
+        "evidence_quote": "Kebebasan sejati adalah kekuatan untuk menolak tekanan luar demi memeluk nilai-nilai yang kamu yakini sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu gelisah seharian karena komentar orang asing di internet. Bagaimana memento mori, yaitu mengingat bahwa waktu hidup terbatas, dapat membantumu?",
+        "options": [
+          "Menolongmu memilah apa yang layak dipikirkan",
+          "Mendorongmu segera membalas selagi masih sempat",
+          "Membuatmu menyetujui komentar itu supaya cepat selesai",
+          "Mengingatkanmu untuk meninggalkan kesan yang baik bagi orang banyak"
+        ],
+        "answer_index": 0,
+        "explanation": "Mengingat batas waktu membantu kita menilai apakah sebuah opini masih penting. Mengejar kesan baik di mata orang banyak justru memberi tempat lebih besar pada penilaian yang sedang mengganggumu.",
+        "evidence_quote": "Menyadari batas akhir kehidupan membantu kita memilah informasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama tiga tahun seseorang menulis \"novelis\" di profilnya. Ia punya rencana cerita yang matang, tetapi belum menulis satu halaman pun. Menurut Sartre, apa yang membentuk siapa dirinya saat ini?",
+        "options": [
+          "Bakat yang sedang menunggu waktu yang tepat",
+          "Hal-hal yang sungguh ia lakukan selama ini",
+          "Pengakuan orang lain atas sebutan di profilnya",
+          "Niat menulis yang terus ia jaga dengan setia"
+        ],
+        "answer_index": 1,
+        "explanation": "Bagi Sartre, diri adalah akumulasi tindakan nyata. Rencana yang matang memang bisa menjadi awal, tetapi selama belum dikerjakan, ia belum membentuk siapa orang itu.",
+        "evidence_quote": "Sartre menekankan bahwa dirimu adalah akumulasi dari apa yang kamu lakukan secara nyata.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setiap kali butuh pujian, seseorang menghubungi teman kencannya dari aplikasi. Begitu suasana hatinya membaik, ia menghilang lagi. Apa yang membuat hubungan ini jauh dari autentik?",
+        "options": [
+          "Ia terlalu cepat membuka perasaannya kepada orang baru",
+          "Ia menolak mengikat orang itu dengan janji yang jelas",
+          "Ia memperlakukan orang itu sebagai alat bagi dirinya",
+          "Ia memberi orang itu kebebasan yang terlalu besar"
+        ],
+        "answer_index": 2,
+        "explanation": "Menjadi autentik berarti menghargai orang lain sebagai subjek yang merdeka dan berhenti memakainya demi ego atau validasi. Janji yang mengikat belum menyentuh pokoknya, sebab hubungan bermakna tumbuh di antara dua orang bebas yang tidak saling membelenggu.",
+        "evidence_quote": "Menjadi autentik berarti menghargai orang lain sebagai subjek yang merdeka dan berhenti memakai mereka untuk memuaskan ego atau mencari validasi diri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Makna digambarkan dengan M = A × (T − D): A autentisitas, T tindakan nyata, D distraksi dan tekanan luar. Seseorang sangat sibuk dan jarang terdistraksi, tetapi semua kerjanya bertentangan dengan nilai yang ia pegang. Bagaimana nilai M?",
+        "options": [
+          "Negatif, karena D melebihi T",
+          "Setara dengan T, karena D hampir nol",
+          "Tetap besar, karena T jauh melebihi D",
+          "Sangat kecil, karena A hampir nol"
+        ],
+        "answer_index": 3,
+        "explanation": "Selisih T dan D memang besar, tetapi hasilnya dikalikan dengan A. Ketika tindakan tidak selaras dengan nilai personal, A mendekati nol, sehingga kesibukan sebanyak apa pun menghasilkan makna yang kecil.",
+        "evidence_quote": "$A$ mewakili Autentisitas (hidup yang selaras dengan nilai personal), $T$ adalah Tindakan konkret",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/12_kesimpulan.html": [
+      {
+        "question": "Seseorang berkhayal, \"Seandainya hidup ini abadi, makan malam bersama keluarga pasti makin berharga karena bisa diulang terus.\" Mengapa eksistensialisme menilai sebaliknya?",
+        "options": [
+          "Pengulangan yang terus-menerus membuat orang lupa momen sebelumnya",
+          "Umur yang sangat panjang membuat orang menanggung lebih banyak duka",
+          "Esok yang tak terbatas membuat satu momen kehilangan nilainya",
+          "Waktu yang berlimpah membuat orang menuntut momen yang sempurna"
+        ],
+        "answer_index": 2,
+        "explanation": "Suatu momen berharga karena waktu kita terbatas. Kalau selalu ada esok, tidak ada momen yang perlu diutamakan. Rasa duka atau lupa bisa saja muncul, tetapi eksistensialisme mendasarkan nilai momen pada terbatasnya waktu.",
+        "evidence_quote": "Jika hidup ini abadi, setiap momen tidak akan memiliki nilai karena kita selalu punya \"esok\" yang tak terbatas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa tingkat akhir sedih setiap kali menghitung sisa semesternya. Kalau hidup dibayangkan sebagai jam pasir, ajakan apa yang cocok untuknya?",
+        "options": [
+          "Memperhatikan momen yang sedang ia lewati sekarang",
+          "Menyimpan kenangan dari masa yang sudah lewat selengkap mungkin",
+          "Mengalihkan pikirannya dari kenyataan bahwa masa itu akan usai",
+          "Mengisi sisa waktunya dengan kegiatan sebanyak mungkin"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam gambaran jam pasir, perhatian dipindahkan dari pasir yang sudah jatuh ke alirannya di celah sempit, yaitu saat ini. Batas waktunya tetap disadari, jadi melupakan akhir masa itu tidak termasuk ajakannya.",
+        "evidence_quote": "mulai memperhatikan aliran pasir tersebut saat ia melewati celah sempit yang bernama **momen saat ini.**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu baru mau memulai usahanya kalau masa depannya sudah pasti sampai rinci. Apa kata eksistensialisme tentang kepastian yang ia cari?",
+        "options": [
+          "Kepastian penuh menutup ruang kebebasannya",
+          "Kepastian penuh bisa diraih kalau ia menunggu dengan sabar",
+          "Kepastian penuh membuat pilihannya lebih bertanggung jawab",
+          "Kepastian penuh adalah syarat agar ia bebas memilih"
+        ],
+        "answer_index": 0,
+        "explanation": "Ketidakpastian dipandang sebagai ruang bagi kebebasan. Kepastian penuh memang terdengar aman, tetapi yang tersisa hanyalah menjalankan naskah yang sudah jadi seperti robot.",
+        "evidence_quote": "Eksistensialisme mengajarkan bahwa **ketidakpastian adalah ruang bagi kebebasan.**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu akan pindah ke kota baru dan merasa cemas. Kierkegaard mengaitkan rasa seperti ini dengan kebebasan. Tanggapan mana yang paling sesuai dengan pandangan itu?",
+        "options": [
+          "Mencari orang yang bisa memastikan hasil akhirnya",
+          "Menunggu rasa itu reda dulu, baru mulai melangkah",
+          "Membaca rasa itu sebagai tanda bahwa pilihanmu keliru",
+          "Tetap melangkah sambil belajar terbiasa dengan rasa itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalau cemas muncul karena kita bebas, rasa itu tidak otomatis menandakan pilihan yang salah. Yang dianjurkan adalah beradaptasi sambil terus maju. Kecemasan yang mengganggu keseharian tetap perlu dibicarakan dengan tenaga profesional.",
+        "evidence_quote": "Kita perlu belajar beradaptasi dan terus bergerak maju dalam ketidakpastian, tanpa melarikan diri darinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di reuni sekolah, seseorang menceritakan keadaannya apa adanya, padahal teman-temannya sibuk memamerkan keberhasilan. Unsur hidup berkesadaran mana yang paling terlihat?",
+        "options": [
+          "Kesadaran agensi diri",
+          "Merangkul ketidakpastian",
+          "Amor fati",
+          "Kehadiran otentik"
+        ],
+        "answer_index": 3,
+        "explanation": "Kehadiran otentik berarti terlibat secara jujur dengan orang lain dan melepaskan topeng sosial. Amor fati menyangkut penerimaan atas takdir, sedangkan agensi diri menyangkut kebebasan memilih sikap di tengah situasi sulit.",
+        "evidence_quote": "Berinteraksi dan terlibat secara jujur dengan orang lain, melepaskan topeng sosial yang sering kali membelenggu diri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beberapa gagasan dirangkum bersama nama tokohnya. Pasangan tokoh dan gagasan mana yang cocok?",
+        "options": [
+          "Nietzsche: kecemasan adalah pusing karena kebebasan",
+          "Frankl: sikap tetap bisa dipilih di situasi tersulit",
+          "Kierkegaard: takdir perlu dicintai seutuhnya",
+          "Frankl: manusia adalah tali menuju Übermensch"
+        ],
+        "answer_index": 1,
+        "explanation": "Logoterapi Frankl mengajarkan kebebasan memilih sikap dalam keadaan sesulit apa pun. Amor fati dan gambaran manusia sebagai tali menuju Übermensch berasal dari Nietzsche, sedangkan pusing karena kebebasan dari Kierkegaard.",
+        "evidence_quote": "Kamu selalu memiliki kebebasan untuk memilih sikap terbaik, bahkan di tengah situasi yang paling sulit sekalipun, sebagaimana diajarkan dalam logoterapi Viktor Frankl.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Usaha yang dirintis seseorang bangkrut. Tanggapan mana yang paling mencerminkan respons eksistensial terhadap kegagalan itu?",
+        "options": [
+          "\"Aku harus cepat bangkit supaya tidak diremehkan orang.\"",
+          "\"Ada ruang kosong untuk menata ulang siapa diriku.\"",
+          "\"Aku memang tidak berbakat dan harus menerimanya.\"",
+          "\"Kondisi pasar yang buruk membuat usahaku gagal.\""
+        ],
+        "answer_index": 1,
+        "explanation": "Respons eksistensial memakai kegagalan sebagai ruang untuk menciptakan nilai baru dan mendefinisikan ulang diri. Bangkit demi penilaian orang terlihat bersemangat, tetapi ukurannya masih penerimaan lingkungan.",
+        "evidence_quote": "Melihatnya sebagai \"ruang kosong\" untuk menciptakan nilai baru dan mendefinisikan ulang diri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang memilih mengejar mimpi yang berisiko daripada pekerjaan yang stabil. Setahun kemudian keadaannya masih sulit. Dalam perspektif eksistensial, apa yang tetap bisa membuat pilihannya \"benar\"?",
+        "options": [
+          "Keberhasilan yang akhirnya datang di kemudian hari",
+          "Keyakinannya bahwa jalan itu sudah digariskan baginya",
+          "Kesediaannya menanggung akibat pilihan itu",
+          "Keberaniannya memilih jalan dengan risiko terbesar"
+        ],
+        "answer_index": 2,
+        "explanation": "Tidak ada jawaban benar yang tertulis di luar sana, jadi hasil akhir dan garis nasib tidak menjadi penentunya. Pilihan yang aman pun bisa benar dengan syarat yang sama, yaitu tanggung jawab penuh.",
+        "evidence_quote": "Pilihan mana pun yang kamu ambil akan menjadi benar jika kamu bersedia memikul tanggung jawab penuh atas segala konsekuensinya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang kasir menjalani hari yang itu-itu saja dan menanti akhir pekan. Sikap mana yang mencerminkan respons eksistensial terhadap rutinitasnya?",
+        "options": [
+          "Mempercepat kerjanya supaya hari itu segera berlalu",
+          "Menunggu pekerjaan lain yang lebih menarik",
+          "Mencari makna kecil dalam obrolan dengan pembeli",
+          "Menganggap hari kerja sebagai harga untuk akhir pekan"
+        ],
+        "answer_index": 2,
+        "explanation": "Respons eksistensial menyadari bahwa hari ini pun bagian dari waktu yang fana, lalu mencari makna kecil dalam interaksi atau karya. Menunggu, entah akhir pekan atau pekerjaan baru, membuat hari ini lewat begitu saja.",
+        "evidence_quote": "Menyadari bahwa hari ini adalah bagian dari waktu yang fana; mencari makna kecil dalam interaksi atau karya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang remaja menyimpulkan, \"Hidup tidak punya buku petunjuk, berarti aku sudah tersesat sejak awal.\" Kesimpulan mana yang lebih sesuai dengan eksistensialisme?",
+        "options": [
+          "Tanpa buku petunjuk, ia perlu menanti jawaban dari semesta",
+          "Tanpa esensi bawaan, ia bebas menentukan akan menjadi apa",
+          "Tanpa esensi bawaan, apa pun yang dilakukannya tidak berarti",
+          "Tanpa buku petunjuk, ia perlu meneladani orang yang sudah berhasil"
+        ],
+        "answer_index": 1,
+        "explanation": "Tidak adanya esensi yang ditentukan sebelumnya dibaca sebagai kebebasan. Kesunyian semesta diisi dengan tindakan dan suara sendiri, jadi menunggu jawaban dari luar berlawanan arah dengan ajakan itu.",
+        "evidence_quote": "Dengan menerima bahwa kita tidak memiliki esensi yang ditentukan sebelumnya, kita bebas untuk menjadi apa saja.",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

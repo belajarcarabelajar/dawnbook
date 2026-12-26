@@ -1,0 +1,1457 @@
+{
+  "book": "siklus-hidrologi-mikrofisika-awan",
+  "chapters": {
+    "content/01_pengantar-siklus-hidrologi-global.html": [
+      {
+        "question": "Saat kemarau panjang, waduk dan sumur di banyak daerah menyusut. Temanmu bertanya apa yang terjadi pada massa air Bumi secara keseluruhan. Penjelasan mana yang tepat?",
+        "options": [
+          "Massanya menyusut sementara, karena uap air tidak ikut terhitung",
+          "Massanya menyusut, lalu dipulihkan oleh air baru dari proses kondensasi",
+          "Massanya nyaris tetap, karena jumlah air di tiap wilayah tidak berubah",
+          "Massanya nyaris tetap, airnya berpindah ke wadah atau wilayah lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Siklus hidrologi global bersifat tertutup, jadi air hanya pindah tempat atau berganti fase. Uap di udara tetap bagian dari sistem itu. Yang relatif konstan adalah totalnya, sedangkan isi tiap wadah bisa naik turun.",
+        "evidence_quote": "Air hanya berpindah tempat antarreservoir dan mengalami perubahan fase fisik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siklus air digerakkan dua kekuatan utama. Peristiwa mana yang penggerak langsungnya berbeda dari tiga peristiwa lainnya?",
+        "options": [
+          "Air sungai mengalir dari hulu sampai ke samudra",
+          "Air di parit perbukitan bergerak menuju sungai",
+          "Genangan di halaman mengering pada siang hari",
+          "Butir hujan es jatuh dari awan ke hamparan sawah"
+        ],
+        "answer_index": 2,
+        "explanation": "Genangan mengering karena molekul air mendapat energi termal dari radiasi matahari untuk lepas ke udara. Jatuhnya presipitasi dan aliran air dari tempat tinggi ke samudra digerakkan gravitasi.",
+        "evidence_quote": "Menyediakan energi termal bagi molekul air cair untuk melepaskan diri dari permukaan tanah atau lautan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua lahan sama luas punya laju penguapan tanah yang sama. Lahan pertama gundul, lahan kedua ditumbuhi vegetasi lebat. Perbandingan mana yang tepat?",
+        "options": [
+          "Evapotranspirasi lahan pertama lebih besar, karena tanahnya terbuka",
+          "Evapotranspirasi lahan kedua lebih besar, karena tumbuhannya melepas uap",
+          "Evapotranspirasi lahan kedua lebih kecil, karena air tanah diserap akar",
+          "Evapotranspirasi kedua lahan sama, karena penguapan tanahnya sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Evapotranspirasi menjumlahkan evaporasi dan transpirasi. Lahan kedua mendapat tambahan uap yang dilepas tumbuhan lewat stomata. Air yang diserap akar tidak hilang dari hitungan, sebab sebagian dilepaskan lagi ke udara.",
+        "evidence_quote": "Dalam skala luas, proses penguapan dari tanah/perairan (evaporasi) dan penguapan dari vegetasi (transpirasi) digabungkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam setahun, sebuah daerah aliran sungai menerima presipitasi 1.800 mm. Evapotranspirasinya 1.100 mm dan runoff-nya 500 mm. Apa yang terjadi pada cadangan air tanahnya?",
+        "options": [
+          "Bertambah 1.300 mm",
+          "Bertambah 700 mm",
+          "Berkurang 200 mm",
+          "Bertambah 200 mm"
+        ],
+        "answer_index": 3,
+        "explanation": "Neraca air berbunyi P = E + R + ΔS, jadi ΔS = 1.800 − 1.100 − 500 = 200 mm. Hasil positif berarti air yang masuk melebihi yang keluar. Angka 700 mm muncul bila runoff lupa dikurangkan.",
+        "evidence_quote": "$\\Delta S$ = Perubahan cadangan air (*storage*) pada media tanah dan akuifer air tanah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap tahun samudra menguapkan lebih banyak air daripada yang diterimanya dari hujan. Apa yang membuat neraca air samudra tetap seimbang?",
+        "options": [
+          "Hujan di daratan melebihi penguapannya, lalu sisanya mengalir lewat sungai",
+          "Hujan di daratan setara penguapannya, sedangkan gletser menutup selisih",
+          "Penguapan samudra melambat sendiri sampai setara dengan hujan di laut",
+          "Penguapan di daratan melebihi hujannya, lalu sisanya mengalir lewat sungai"
+        ],
+        "answer_index": 0,
+        "explanation": "Arah ketidakseimbangan darat dan laut berlawanan, sehingga saling menutup. Kelebihan presipitasi di daratan kembali ke samudra melalui jaringan sungai dan menutup kekurangan di laut.",
+        "evidence_quote": "Kelebihan volume air di daratan inilah yang dialirkan kembali menuju samudra melalui jaringan sungai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah molekul air tanah diserap akar pohon di pegunungan dan akhirnya sampai di samudra. Urutan perjalanan mana yang masuk akal?",
+        "options": [
+          "Runoff, stomata, presipitasi di darat, atmosfer",
+          "Stomata, runoff, atmosfer, presipitasi di darat",
+          "Atmosfer, stomata, presipitasi di darat, runoff",
+          "Stomata, atmosfer, presipitasi di darat, runoff"
+        ],
+        "answer_index": 3,
+        "explanation": "Air yang diserap akar keluar sebagai uap lewat stomata, jadi langkah berikutnya adalah atmosfer. Setelah mendingin dan mengembun, air jatuh sebagai presipitasi, lalu kelebihannya di daratan mengalir ke samudra.",
+        "evidence_quote": "tumbuhan melepas uap lewat transpirasi, uap air di atmosfer mendingin dan berkondensasi lalu jatuh sebagai presipitasi karena gravitasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rata-rata, sebuah molekul air tinggal sekitar 9 hari di atmosfer sebelum jatuh sebagai presipitasi. Kira-kira berapa kali isi uap air atmosfer berganti dalam setahun?",
+        "options": [
+          "Sekitar 40 kali",
+          "Sekitar 330 kali",
+          "Sekitar 9 kali",
+          "Sekitar 4 kali"
+        ],
+        "answer_index": 0,
+        "explanation": "Setahun punya 365 hari, dan 365 ÷ 9 ≈ 40,6. Waktu tinggal yang singkat berarti uap air di atmosfer cepat berganti. Angka 9 sendiri menyatakan lama tinggal dalam hari, sedangkan yang ditanya jumlah pergantian.",
+        "evidence_quote": "sebuah molekul air menghabiskan waktu tinggal (*residence time*) sekitar 9 hari di atmosfer",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bila semua uap air atmosfer turun serentak dan merata, tebalnya hanya 2,5 cm. Kesimpulan mana yang tepat tentang simpanan air ini?",
+        "options": [
+          "Porsinya kecil, karena tiap molekul uap menetap lama di udara",
+          "Porsinya kecil, sehingga cuaca dunia lebih ditentukan oleh air samudra",
+          "Porsinya kecil, tetapi ia mengendalikan cuaca dan iklim dunia",
+          "Porsinya besar, tetapi tersebar tipis di seluruh muka Bumi"
+        ],
+        "answer_index": 2,
+        "explanation": "Sungai, danau, dan atmosfer bersama-sama menyimpan kurang dari 0,1% air Bumi. Walau begitu, uap air di atmosfer mengendalikan sistem cuaca dan iklim. Besar simpanan tidak otomatis menunjukkan besar pengaruhnya.",
+        "evidence_quote": "fraksi uap air atmosfer inilah yang mengendalikan sistem cuaca dan iklim di seluruh dunia",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di sebuah kawasan tropis, hutan yang luas dibuka menjadi lahan kosong. Rangkaian akibat mana yang paling mungkin terjadi di kawasan itu?",
+        "options": [
+          "Transpirasi turun, udara lebih kering, suhu permukaan turun",
+          "Transpirasi turun, udara lebih kering, awan hujan berkurang",
+          "Evaporasi naik, udara lebih lembap, awan hujan bertambah",
+          "Transpirasi turun, air tanah menumpuk, awan hujan bertambah"
+        ],
+        "answer_index": 1,
+        "explanation": "Tumbuhan memasok uap air lewat transpirasi. Saat pasokan itu berkurang, kelembapan udara dan pembentukan awan hujan ikut menurun. Suhu permukaan setempat justru naik.",
+        "evidence_quote": "Penurunan ini menyebabkan kelembapan udara di atas kawasan tersebut berkurang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada masa yang sama, satu wilayah dilanda kekeringan dan wilayah lain diterjang banjir bandang. Bagaimana kenaikan suhu global dapat memicu dua kejadian itu sekaligus?",
+        "options": [
+          "Penguapan makin cepat, sehingga siklus airnya berubah",
+          "Penguapan makin lambat, sehingga air tertahan di satu wilayah",
+          "Penguapan tetap, tetapi aliran sungai ke samudra makin deras",
+          "Penguapan makin cepat, sehingga massa air Bumi berkurang"
+        ],
+        "answer_index": 0,
+        "explanation": "Suhu yang naik mempercepat evaporasi dan mengubah siklus hidrologi. Perubahan itu dapat berujung kekeringan di satu tempat dan banjir bandang di tempat lain, sementara jumlah total air Bumi tetap.",
+        "evidence_quote": "Peningkatan suhu global mempercepat laju evaporasi sehingga mengubah siklus hidrologi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_termodinamika-atmosfer-dan-perubahan-fase.html": [
+      {
+        "question": "Air di panci sudah mendidih pada 100°C, dan kompor dibiarkan menyala sepuluh menit lagi. Ke mana energi dari kompor itu pergi?",
+        "options": [
+          "Memutus ikatan antarmolekul cairan",
+          "Menggantikan panas yang dilepas uap",
+          "Menaikkan suhu uap di dalam cairan",
+          "Menaikkan suhu air yang masih cair"
+        ],
+        "answer_index": 0,
+        "explanation": "Selama perubahan fase, energi yang masuk dipakai untuk mengubah wujud cairan menjadi gas. Karena itu suhu air bertahan di 100°C. Energi yang tidak tampak sebagai kenaikan suhu inilah yang disebut panas laten.",
+        "evidence_quote": "Energi dari kompor kini terpakai untuk memutus ikatan antarmolekul cairan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Menguapkan 1 kg air butuh sekitar 2,5 × 10⁶ J, sedangkan meleburkan 1 kg es butuh sekitar 3,34 × 10⁵ J. Energi untuk menguapkan 1 kg air cukup untuk meleburkan berapa banyak es?",
+        "options": [
+          "Sekitar 7,5 kg",
+          "Sekitar 75 kg",
+          "Sekitar 0,13 kg",
+          "Sekitar 0,75 kg"
+        ],
+        "answer_index": 0,
+        "explanation": "Bagilah 2,5 × 10⁶ dengan 3,34 × 10⁵, hasilnya sekitar 7,5. Per kilogram, penguapan melibatkan energi jauh lebih besar daripada peleburan. Hasil 0,13 muncul bila pembagiannya terbalik.",
+        "evidence_quote": "| **Panas Laten Peleburan** | $L\\_f$ | $\\approx 3.34 \\times 10^5\\text{ J/kg}$ |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Es dapat berubah langsung menjadi uap tanpa mencair dulu. Dibandingkan menguapkan air cair dengan massa yang sama, berapa energi yang diserapnya?",
+        "options": [
+          "Lebih besar, karena uap dari es lebih panas daripada uap dari air",
+          "Sama besar, karena hasil akhirnya sama-sama uap air",
+          "Lebih kecil, karena tahap cairnya dilewati begitu saja",
+          "Lebih besar, karena mencakup panas peleburan dan penguapan"
+        ],
+        "answer_index": 3,
+        "explanation": "Panas laten sublimasi adalah jumlah panas laten penguapan dan peleburan. Tahap cairnya memang dilewati, tetapi energi untuk melepas molekul dari susunan padat tetap harus dipenuhi.",
+        "evidence_quote": "| **Panas Laten Sublimasi** | $L\\_s$ | $L\\_s = L\\_v + L\\_f$ |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada peristiwa mana air memberikan panas laten kepada lingkungannya?",
+        "options": [
+          "Keringat menghilang dari kulit yang ditiup kipas",
+          "Pakaian basah mengering di jemuran",
+          "Embun terbentuk di daun pada malam hari",
+          "Es batu mencair di dalam gelas minuman"
+        ],
+        "answer_index": 2,
+        "explanation": "Embun terbentuk ketika uap mengembun, dan kondensasi melepaskan panas laten. Mencair dan menguap menyerap panas dari sekitar. Itulah sebabnya kulit yang basah terasa dingin saat airnya menguap.",
+        "evidence_quote": "energi dilepaskan saat kondensasi dan pembekuan, serta diserap saat penguapan dan peleburan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Udara di atas sebuah kolam bersuhu 20°C. Tekanan uapnya 18 hPa, sedangkan tekanan uap jenuh pada suhu itu 23,37 hPa. Apa yang berlangsung di permukaan kolam?",
+        "options": [
+          "Penguapan dan kondensasi berlangsung sama cepat",
+          "Kondensasi berlangsung lebih cepat daripada penguapan",
+          "Penguapan berhenti, sedangkan kondensasi berlanjut",
+          "Penguapan berlangsung lebih cepat daripada kondensasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Tekanan uap 18 hPa masih di bawah batas jenuh, jadi udara belum jenuh dan penguapan unggul. Kedua laju baru setara ketika tekanan uap mencapai 23,37 hPa.",
+        "evidence_quote": "Laju penguapan lebih cepat dibandingkan laju kondensasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tekanan uap jenuh udara adalah 23,37 hPa pada 20°C, 12,27 hPa pada 10°C, dan 6,11 hPa pada 0°C. Udara bersuhu 30°C memiliki tekanan uap 12,27 hPa. Pada suhu berapa udara itu jenuh bila didinginkan?",
+        "options": [
+          "Sekitar 20°C",
+          "Sekitar 0°C",
+          "Sekitar 10°C",
+          "Sekitar 15°C"
+        ],
+        "answer_index": 2,
+        "explanation": "Udara jenuh ketika batas jenuhnya turun sampai menyamai tekanan uap yang ada. Batas 12,27 hPa dicapai pada 10°C. Pada 20°C batasnya masih 23,37 hPa, jadi udara itu masih belum jenuh.",
+        "evidence_quote": "turun hingga menyamai tekanan uap aktual ($e$), udara mencapai kondisi jenuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua parsel udara sama-sama jenuh. Parsel pertama mendingin dari 30°C ke 20°C, parsel kedua dari 0°C ke −10°C. Parsel mana yang tekanan uap jenuhnya turun lebih banyak dalam hPa?",
+        "options": [
+          "Parsel pertama, karena hubungannya dengan suhu eksponensial",
+          "Keduanya sama, karena penurunan suhunya sama-sama 10°C",
+          "Parsel kedua, karena suhunya turun melewati titik beku",
+          "Parsel kedua, karena udara dingin lebih cepat jenuh"
+        ],
+        "answer_index": 0,
+        "explanation": "Tekanan uap jenuh naik secara eksponensial terhadap suhu. Penurunan 10°C dari 30°C memangkas sekitar 19 hPa, sedangkan dari 0°C hanya sekitar 3 hPa. Selisih suhu yang sama tidak memberi perubahan yang sama.",
+        "evidence_quote": "tekanan uap jenuh meningkat secara **eksponensial** terhadap kenaikan suhu",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Badai di daerah tropis dapat memiliki intensitas tinggi. Apa kaitannya dengan suhu udara di sana?",
+        "options": [
+          "Udara hangat menahan uapnya sehingga jarang mengembun",
+          "Udara hangat memuat banyak uap yang menyimpan energi laten",
+          "Udara hangat menyerap panas laten ketika uapnya mengembun",
+          "Udara hangat cepat jenuh karena daya tampung uapnya kecil"
+        ],
+        "answer_index": 1,
+        "explanation": "Kapasitas udara menampung uap naik tajam bersama suhu. Uap yang melimpah berarti energi laten yang melimpah juga. Energi itu keluar ketika uap mengembun, jadi kondensasi melepas panas ke udara.",
+        "evidence_quote": "badai di daerah tropis memiliki intensitas tinggi, karena energi laten di sana tersedia melimpah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua tempat duduk sama-sama teduh. Yang satu dinaungi kain, yang lain dinaungi pohon rimbun dan udaranya lebih sejuk. Apa peran daun dalam perbedaan itu?",
+        "options": [
+          "Uap air di udara mengembun di daun dan mendinginkannya",
+          "Air yang menguap dari daun mengambil panas dari udara",
+          "Air yang menguap dari daun melepaskan panas ke udara",
+          "Stomata daun menyerap uap air sehingga udara mengering"
+        ],
+        "answer_index": 1,
+        "explanation": "Tanaman melepaskan uap air lewat stomata, dan penguapan itu menyerap panas laten dari udara sekitar. Kain hanya memberi naungan. Kondensasi berefek sebaliknya, yaitu melepaskan panas.",
+        "evidence_quote": "Penguapan ini menyerap panas dari udara sekitar (panas laten), sehingga menurunkan suhu lingkungan setempat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di dalam awan yang sedang tumbuh, parsel udara mendapat dorongan tambahan untuk naik. Dari mana dorongan itu berasal?",
+        "options": [
+          "Udara mendingin karena tetesan menyerap panasnya",
+          "Udara menghangat oleh panas dari uap yang mengembun",
+          "Udara menghangat karena memuai saat tekanannya turun",
+          "Udara menjadi ringan karena tekanan uap jenuhnya naik"
+        ],
+        "answer_index": 1,
+        "explanation": "Kondensasi melepaskan panas laten yang menghangatkan parsel, lalu parsel terdorong naik lagi. Ekspansi saat naik bekerja ke arah lain, sebab memuai secara adiabatik menurunkan suhu.",
+        "evidence_quote": "Pelepasan energi ini menghangatkan parsel udara di dalam awan dan memberikan dorongan konvektif tambahan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_stabilitas-atmosfer-dan-pembentukan-awan.html": [
+      {
+        "question": "Dua aliran angin yang sama-sama hangat datang dari utara dan selatan, lalu bertemu di atas laut khatulistiwa. Awan bermunculan di jalur pertemuannya. Mekanisme pengangkatan apa yang bekerja?",
+        "options": [
+          "Pengangkatan frontal",
+          "Konvergensi",
+          "Orografis",
+          "Konveksi"
+        ],
+        "answer_index": 1,
+        "explanation": "Udara dari arah berbeda yang bertemu tidak punya jalur lain selain ke atas. Pengangkatan frontal butuh udara dingin yang menyusup di bawah udara hangat, padahal di sini suhu kedua aliran serupa.",
+        "evidence_quote": "Ketika aliran angin dari arah yang berbeda bertemu di suatu titik, massa udara tidak memiliki jalur lain selain terdorong ke atas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Paket udara yang naik menjadi lebih dingin meskipun tidak bertukar kalor dengan sekelilingnya. Mengapa suhunya turun?",
+        "options": [
+          "Jaraknya menjauh dari tanah yang hangat",
+          "Tekanan luar yang turun memampatkannya",
+          "Energi dalamnya terpakai untuk memuai",
+          "Energi dalamnya bocor ke udara sekitar"
+        ],
+        "answer_index": 2,
+        "explanation": "Di lapisan bertekanan rendah, paket udara mengembang. Kerja untuk mengembang diambil dari energi dalamnya sendiri, sehingga suhunya turun. Perubahan suhu tanpa pertukaran kalor ini disebut proses adiabatik.",
+        "evidence_quote": "Untuk memuai, paket udara memerlukan energi kerja, dan energi tersebut diambil dari energi dalam",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Paket udara bersuhu 30°C naik dari permukaan. Ia menjadi jenuh di ketinggian 1.000 m, lalu terus naik sampai 2.000 m. Laju kering 10°C per km dan laju jenuh 6°C per km. Berapa suhunya di 2.000 m?",
+        "options": [
+          "18°C",
+          "10°C",
+          "14°C",
+          "24°C"
+        ],
+        "answer_index": 2,
+        "explanation": "Kilometer pertama memakai laju kering, 30 − 10 = 20°C. Kilometer kedua memakai laju jenuh, 20 − 6 = 14°C. Setelah jenuh, pendinginan melambat karena kondensasi melepaskan panas laten ke dalam paket.",
+        "evidence_quote": "karena saat kondensasi berlangsung, uap air melepaskan **panas laten** ke dalam paket udara, yang mengurangi laju pendinginan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah paket udara terdorong naik sampai suhunya 18°C, sedangkan udara di sekelilingnya 20°C. Apa yang cenderung terjadi begitu dorongannya hilang?",
+        "options": [
+          "Terus naik, karena udara dingin lebih ringan",
+          "Terus naik, karena tekanan di atasnya lebih rendah",
+          "Tetap di tempat, karena sudah jauh dari permukaan",
+          "Turun kembali, karena lebih padat daripada sekitarnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Paket yang lebih dingin punya massa jenis lebih besar, jadi cenderung kembali ke posisi semula. Inilah ciri atmosfer stabil. Untuk naik sendiri, paket harus lebih hangat daripada udara di sekitarnya.",
+        "evidence_quote": "Karena lebih dingin dan bermassa jenis lebih besar, paket udara tersebut akan cenderung turun kembali ke posisi semula.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Balon cuaca mencatat suhu udara lingkungan turun 11°C per km. Sebuah paket udara kering terdorong naik dan mendingin 9,8°C per km. Bagaimana geraknya?",
+        "options": [
+          "Terus naik, sebab makin hangat dibanding lingkungannya",
+          "Turun lagi, sebab makin dingin dibanding lingkungannya",
+          "Turun lagi, sebab udara kering belum mencapai titik jenuh",
+          "Berhenti naik, sebab suhunya segera setara lingkungannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Lingkungan mendingin lebih cepat daripada paket, jadi paket tetap lebih hangat dan lebih ringan. Daya apung positif mendorongnya naik sendiri. Keadaan ini disebut atmosfer tidak stabil.",
+        "evidence_quote": "udara tersebut akan terus naik secara mandiri akibat daya apung positif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di suatu tempat, laju jenuh 6, laju lingkungan 7,5, dan laju kering 9,8°C per km. Udara lembap yang belum jenuh dipaksa naik oleh lereng gunung sampai melewati titik jenuhnya. Bagaimana sifat paket itu?",
+        "options": [
+          "Tidak stabil sebelum jenuh, stabil sesudahnya",
+          "Tidak stabil sejak awal, makin kuat sesudahnya",
+          "Stabil sebelum jenuh, tidak stabil sesudahnya",
+          "Stabil sebelum jenuh, tetap stabil sesudahnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Sebelum jenuh, paket mendingin 9,8°C per km, lebih cepat daripada lingkungan, jadi ia lebih dingin dan stabil. Setelah jenuh lajunya hanya 6°C per km, sehingga paket dapat menjadi lebih hangat dan naik sendiri.",
+        "evidence_quote": "Paket udara bersifat stabil sewaktu dalam keadaan kering, tetapi berubah menjadi tidak stabil apabila dipaksa naik hingga mencapai titik jenuh.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sepanjang hari langit tertutup lapisan awan tipis yang mendatar dan tidak menjulang. Dugaan mana tentang atmosfer saat itu yang paling masuk akal?",
+        "options": [
+          "Stabil, paket yang naik lebih hangat dari sekitarnya",
+          "Stabil, paket yang naik lebih dingin dari sekitarnya",
+          "Tidak stabil, paket yang naik lebih dingin dari sekitarnya",
+          "Tidak stabil, paket yang naik menyebar ke samping"
+        ],
+        "answer_index": 1,
+        "explanation": "Awan lapis tipis seperti Stratus umumnya muncul ketika gerak vertikal terhambat. Hambatan itu terjadi karena paket yang naik lebih dingin dan cenderung turun lagi. Atmosfer tidak stabil menghasilkan awan yang menjulang.",
+        "evidence_quote": "Jika awan terbentuk, umumnya berupa lapisan tipis horizontal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beberapa awan cumulus di langit punya dasar rata pada ketinggian yang sama. Apa yang terjadi pada udara yang naik ketika melewati garis itu?",
+        "options": [
+          "Suhunya menyamai udara sekitar dan geraknya terhenti",
+          "Suhunya mencapai titik embun dan uapnya mulai mengembun",
+          "Suhunya turun lebih cepat karena uapnya sudah habis",
+          "Suhunya mulai naik karena udara terdorong memampat"
+        ],
+        "answer_index": 1,
+        "explanation": "Garis rata itu menandai Lifting Condensation Level, tempat kelembapan relatif mencapai 100%. Udara masih bisa naik melewatinya. Mulai dari sana pendinginannya melambat karena mengikuti laju jenuh.",
+        "evidence_quote": "Garis batas rata tersebut merupakan visualisasi nyata dari ketinggian",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tinggi dasar awan dalam meter kira-kira 125 × (suhu − titik embun). Pagi hari suhu permukaan 26°C dengan titik embun 22°C. Siang hari suhunya 34°C dan titik embunnya tetap. Bagaimana perkiraan dasar awannya?",
+        "options": [
+          "Naik dari 500 m menjadi 1.500 m",
+          "Naik dari 500 m menjadi 1.000 m",
+          "Tetap 2.750 m, pagi maupun siang",
+          "Turun dari 1.500 m menjadi 500 m"
+        ],
+        "answer_index": 0,
+        "explanation": "Pagi hari 125 × 4 = 500 m, siang hari 125 × 12 = 1.500 m. Makin jauh suhu dari titik embun, makin tinggi udara harus naik supaya cukup dingin untuk jenuh.",
+        "evidence_quote": "Udara harus mendingin terlebih dahulu hingga mencapai **Titik Embun (Dew Point)**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Udara lembap naik melewati gunung dan menurunkan hujan di lereng pertama. Di lembah seberang, pada ketinggian yang sama dengan awalnya, udara itu lebih panas. Apa penyebabnya?",
+        "options": [
+          "Naiknya memakai laju kering, turunnya sebagian memakai laju jenuh",
+          "Turunnya membuat udara memuai dan menyerap panas dari lereng",
+          "Turunnya membuat sisa uap mengembun dan melepas panas laten",
+          "Naiknya sebagian memakai laju jenuh, turunnya memakai laju kering"
+        ],
+        "answer_index": 3,
+        "explanation": "Setelah mengembun, udara yang naik mendingin lebih lambat. Saat turun, udara yang sudah kering memampat dan memanas cepat mengikuti laju kering. Kenaikan suhunya jadi melebihi penurunan sebelumnya.",
+        "evidence_quote": "Udara kering ini mengalami pemampatan (kompresi) dan memanas secara cepat mengikuti",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/04_aerosol-atmosfer-dan-inti-kondensasi-awan.html": [
+      {
+        "question": "Sebagian jenis aerosol bisa berasal dari alam sekaligus dari kegiatan manusia. Contoh mana yang tepat?",
+        "options": [
+          "Garam laut, dari pecahan ombak dan pembajakan lahan",
+          "Spora jamur, dari aerosol biogenik dan emisi amonia",
+          "Sulfat, dari gunung api dan bahan bakar fosil",
+          "Karbon hitam, dari pecahan ombak dan bahan bakar fosil"
+        ],
+        "answer_index": 2,
+        "explanation": "Gunung api menyumbang sulfur dioksida yang berubah menjadi aerosol sulfat. Pembakaran bahan bakar fosil juga menghasilkan sulfat. Garam laut datang dari ombak, sedangkan karbon hitam datang dari pembakaran.",
+        "evidence_quote": "Menyumbangkan sulfur dioksida ($\\text{SO}_2$) yang berubah menjadi aerosol sulfat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua butir garam laut melayang di udara. Butir A berjari-jari 0,5 µm dan butir B 4 µm. Butir mana yang bertahan lebih lama di atmosfer, dan mengapa?",
+        "options": [
+          "Butir A, karena B lebih cepat larut dalam uap air",
+          "Butir B, karena massanya membuatnya lebih stabil",
+          "Butir B, karena A lebih mudah terbawa angin",
+          "Butir A, karena B lebih cepat jatuh oleh gravitasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Butir di atas 1 µm tergolong giant particles yang cepat turun karena gravitasi. Butir 0,5 µm masuk rentang 0,1 sampai 1 µm, ukuran yang paling stabil di atmosfer dan berperan besar sebagai CCN.",
+        "evidence_quote": "Berupa garam laut atau debu gurun yang besar; cepat jatuh karena gaya gravitasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jelaga yang baru keluar dari knalpot sulit menjadi inti tetesan awan. Setelah beberapa lama di udara, sebagian jelaga itu bisa menjadi inti. Perubahan apa yang dapat menjelaskannya?",
+        "options": [
+          "Permukaannya terlapisi senyawa lain",
+          "Karbonnya berubah menjadi garam",
+          "Ukurannya menyusut menjadi Aitken nuclei",
+          "Muatannya menarik uap yang belum jenuh"
+        ],
+        "answer_index": 0,
+        "explanation": "Jelaga bersifat hidrofobik, jadi permukaannya menolak air. Hambatan itu dapat teratasi bila senyawa kimia lain di atmosfer melapisinya. Menyusut malah memperberat hambatan, sebab efek kelengkungan menguat pada ukuran kecil.",
+        "evidence_quote": "kecuali jika dilapisi oleh senyawa kimia lain di atmosfer",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kelembapan relatif udara pesisir mencapai 85%. Bagaimana keadaan butir garam laut yang melayang di udara itu?",
+        "options": [
+          "Masih kering, karena uap baru menempel setelah 100%",
+          "Sudah menjadi tetesan awan yang terus membesar",
+          "Masih kering, karena garam laut menolak air",
+          "Sudah menyerap air, tetapi belum menjadi tetesan awan"
+        ],
+        "answer_index": 3,
+        "explanation": "Garam laut bersifat higroskopis dan mulai larut pada kelembapan sekitar 75%. Menyerap air belum sama dengan teraktivasi. Aktivasi menjadi tetesan awan baru terjadi pada kejenuhan sedikit di atas 100%.",
+        "evidence_quote": "Partikel ini sudah menyerap air sebelum udara jenuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua tetesan punya jari-jari sama di udara yang sama. Satu berisi air murni, satu lagi mengandung garam terlarut. Tetesan mana yang lebih mudah menangkap uap air?",
+        "options": [
+          "Yang bergaram, karena tekanan uap jenuhnya lebih rendah",
+          "Yang murni, karena tekanan uap jenuhnya lebih rendah",
+          "Sama saja, karena jari-jari keduanya tidak berbeda",
+          "Yang bergaram, karena permukaannya lebih melengkung"
+        ],
+        "answer_index": 0,
+        "explanation": "Zat terlarut menurunkan tekanan uap jenuh di permukaan tetesan, sehingga uap lebih mudah mengembun. Efek kelengkungan pada kedua tetesan sama karena ukurannya sama, jadi zat terlarutlah yang membedakan.",
+        "evidence_quote": "menurunkan tekanan uap jenuh di atas permukaan tetesan, sehingga memudahkan uap air untuk mengembun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada suatu model, konsentrasi aerosol sebanding dengan r⁻³, dengan r jari-jari partikel. Dibandingkan partikel berukuran tertentu, berapa konsentrasi partikel yang jari-jarinya dua kali lipat?",
+        "options": [
+          "Setengahnya",
+          "Seperseribunya",
+          "Seperdelapannya",
+          "Seperenamnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Pangkat −3 berarti konsentrasi dibagi 2³ = 8. Penurunan seribu kali berlaku untuk jari-jari yang naik sepuluh kali, karena 10³ = 1.000. Membagi dengan 2 × 3 = 6 keliru membaca pangkat.",
+        "evidence_quote": "setiap kali radius naik sepuluh kali lipat, konsentrasinya turun seribu kali lipat",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di sebuah lokasi, partikel berjari-jari 0,01 µm seribu kali lebih banyak daripada partikel 0,1 µm. Temanmu menyimpulkan bahwa partikel 0,01 µm paling sering menjadi inti awan. Bagaimana tanggapanmu?",
+        "options": [
+          "Keliru, partikel yang lebih besar lebih sering menjadi inti",
+          "Tepat, partikel kecil lebih mudah melawan efek kelengkungan",
+          "Tepat, jumlah terbanyak memberi peluang inti terbesar",
+          "Keliru, partikel sekecil itu segera jatuh karena gravitasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Partikel sangat kecil memang mendominasi jumlah, tetapi yang paling sering menjadi inti adalah ukuran sedang hingga besar. Pada partikel kecil, hambatan kelengkungan lebih sulit diatasi.",
+        "evidence_quote": "Partikel berukuran sedang hingga besar inilah yang paling sering menjadi inti kondensasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua massa udara punya uap air sama banyak, tetapi udara kedua mengandung CCN jauh lebih banyak karena polusi. Bagaimana awan di udara kedua dibandingkan awan di udara pertama?",
+        "options": [
+          "Tetesannya lebih besar, hujannya lebih cepat turun",
+          "Tetesannya lebih besar, hujannya lebih sulit turun",
+          "Tetesannya lebih kecil, hujannya lebih cepat turun",
+          "Tetesannya lebih kecil, hujannya lebih sulit turun"
+        ],
+        "answer_index": 3,
+        "explanation": "Uap yang sama terbagi ke banyak inti, jadi tiap tetesan hanya mendapat sedikit air. Tetesan sekecil itu terlalu ringan untuk jatuh. Awan samudra dengan sedikit CCN besar lebih cepat menghasilkan hujan.",
+        "evidence_quote": "lebih sulit menghasilkan hujan karena tetesannya terlalu ringan untuk jatuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat partikel berada di udara yang sedikit lewat jenuh. Partikel mana yang paling mudah memulai tetesan awan?",
+        "options": [
+          "Butir minyak berjari-jari 0,8 µm",
+          "Garam laut berjari-jari 0,5 µm",
+          "Jelaga berjari-jari 0,5 µm",
+          "Garam laut berjari-jari 0,01 µm"
+        ],
+        "answer_index": 1,
+        "explanation": "Dua syarat perlu dipenuhi sekaligus, yaitu sifat higroskopis dan ukuran yang memadai. Jelaga dan minyak cukup besar tetapi menolak air. Garam 0,01 µm menyerap air, hanya saja hambatan kelengkungannya lebih kuat.",
+        "evidence_quote": "adalah dua faktor penentu utama efektivitas aerosol sebagai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu tim menyemai awan dengan garam higroskopis, tim lain dengan perak iodida. Apa yang ditambahkan masing-masing tim ke dalam awan?",
+        "options": [
+          "Tim garam menambah CCN, tim perak iodida menambah uap air",
+          "Tim garam menambah CCN, tim perak iodida menambah inti es",
+          "Tim garam menambah uap air, tim perak iodida menambah CCN",
+          "Tim garam menambah inti es, tim perak iodida menambah CCN"
+        ],
+        "answer_index": 1,
+        "explanation": "Garam higroskopis berperan sebagai inti kondensasi (CCN), sedangkan perak iodida berperan sebagai inti es (INP). Uap airnya sudah ada di awan. Penyemaian hanya menyediakan permukaan bagi uap itu.",
+        "evidence_quote": "$\\text{CCN}$ (dari garam higroskopis) atau inti es, $\\text{INP}$ (dari perak iodida)",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/05_proses-nukleasi-tetesan-air.html": [
+      {
+        "question": "Di udara yang sangat bersih dengan kelembapan relatif tepat 100%, tetesan berjari-jari beberapa nanometer cepat lenyap lagi. Apa penyebabnya?",
+        "options": [
+          "Permukaannya hampir datar, molekulnya mudah lepas",
+          "Permukaannya sangat melengkung, molekulnya mudah lepas",
+          "Permukaannya sangat melengkung, tekanan di dalamnya rendah",
+          "Ukurannya terlalu kecil, tegangan permukaannya hilang"
+        ],
+        "answer_index": 1,
+        "explanation": "Kelengkungan yang tajam menimbulkan tekanan internal tinggi, sehingga molekul air di permukaan mudah kembali ke udara. Itulah efek Kelvin. Udara 100% sudah jenuh untuk permukaan datar, tetapi belum cukup untuk tetesan sekecil ini.",
+        "evidence_quote": "Permukaannya yang sangat melengkung menciptakan tekanan internal yang tinggi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tetesan air murni berjari-jari 1 nm butuh kelembapan relatif sekitar 293% agar stabil, sedangkan tetesan 100 nm butuh sekitar 101%. Apa yang terjadi bila keduanya berada di udara dengan kelembapan 102%?",
+        "options": [
+          "Tetesan 1 nm bertahan, tetesan 100 nm menguap",
+          "Keduanya bertahan, karena udara sudah lewat jenuh",
+          "Tetesan 100 nm bertahan, tetesan 1 nm menguap",
+          "Keduanya menguap, karena udara belum mencapai 293%"
+        ],
+        "answer_index": 2,
+        "explanation": "Tiap ukuran punya batasnya sendiri. Kelembapan 102% sudah melampaui kebutuhan tetesan 100 nm, tetapi masih jauh di bawah kebutuhan tetesan 1 nm. Lewat jenuh saja belum menjamin semua tetesan bertahan.",
+        "evidence_quote": "Tetesan berjari-jari 1 nm baru stabil bila tekanan uap di sekitarnya hampir tiga kali tekanan uap jenuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tekanan uap di sebuah bejana 1,25 kali tekanan uap jenuhnya. Berapa kelembapan relatif dan tingkat lewat jenuhnya?",
+        "options": [
+          "Kelembapan 125%, lewat jenuh 25%",
+          "Kelembapan 125%, lewat jenuh 125%",
+          "Kelembapan 100%, lewat jenuh 25%",
+          "Kelembapan 25%, lewat jenuh 125%"
+        ],
+        "answer_index": 0,
+        "explanation": "Kelembapan relatif dihitung dari nol, jadi rasio 1,25 berarti 125%. Lewat jenuh hanya menghitung kelebihannya di atas 100%, yaitu 25%. Dengan cara yang sama, lewat jenuh 1% setara kelembapan 101%.",
+        "evidence_quote": "| 100 nm | 1,011 | 1,08% | ≈ 101% |",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Andaikan tegangan permukaan air turun, sedangkan suhu dan ukuran tetesannya tetap. Menurut efek Kelvin, apa akibatnya bagi tetesan kecil?",
+        "options": [
+          "Lewat jenuh yang dibutuhkan turun, tetesan lebih mudah menguap",
+          "Lewat jenuh yang dibutuhkan turun, tetesan lebih mudah bertahan",
+          "Lewat jenuh yang dibutuhkan naik, tetesan lebih mudah menguap",
+          "Lewat jenuh yang dibutuhkan tetap, karena ukurannya tidak berubah"
+        ],
+        "answer_index": 1,
+        "explanation": "Tegangan permukaan berperan sebagai penghambat bagi tetesan mikro. Dalam persamaan Kelvin ia ada di pembilang, jadi bila nilainya turun, rasio p/pₛ yang dibutuhkan ikut turun. Udara tidak perlu terlalu jenuh untuk menjaga tetesan.",
+        "evidence_quote": "Tegangan permukaan bertindak sebagai penghambat alami pada tetesan mikro",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tetesan awan di alam hampir tidak pernah terbentuk dari molekul air murni yang bergabung sendiri. Penjelasan mana yang paling kuat?",
+        "options": [
+          "Embrio dari air murni terlalu besar, padahal efek Kelvin menuntut ukuran kecil",
+          "Molekul uap murni saling menolak, padahal partikel asing jarang tersedia",
+          "Lewat jenuh di alam mencapai ratusan persen, padahal cukup sekitar 1%",
+          "Lewat jenuh di alam jarang melebihi 1%, padahal perlu ratusan persen"
+        ],
+        "answer_index": 3,
+        "explanation": "Embrio air murni awalnya sangat kecil, sehingga efek Kelvin menuntut kelembapan 400 sampai 500%. Kelembapan udara alami jarang sekali melebihi 101%. Karena itu awan alami bertumpu pada nukleasi heterogen.",
+        "evidence_quote": "nukleasi homogen hampir tidak pernah terjadi dalam pembentukan awan alami",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebutir debu yang tidak menarik air secara aktif tetap dapat memudahkan terbentuknya tetesan. Lewat cara apa?",
+        "options": [
+          "Lapisan air di atasnya melengkung landai, efek Kelvin melemah",
+          "Butirnya menaikkan kelembapan udara sampai di atas 400%",
+          "Lapisan air di atasnya melengkung tajam, efek Kelvin menguat",
+          "Butirnya menyerap uap ke dalam, tegangan permukaan melemah"
+        ],
+        "answer_index": 0,
+        "explanation": "Debu sudah punya jari-jari awal yang cukup besar, sehingga air di permukaannya tidak melengkung tajam. Pengaruh efek Kelvin pun mengecil. Sifat higroskopis adalah cara kedua yang terpisah dari ukuran.",
+        "evidence_quote": "yang cukup besar, sehingga pengaruh Efek Kelvin dapat diminimalkan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Beberapa molekul uap sempat bergabung menjadi embrio tetesan, lalu embrio itu menguap lagi. Kesimpulan mana yang paling masuk akal?",
+        "options": [
+          "Jari-jarinya sudah melewati radius kritis",
+          "Radius kritisnya turun terlalu rendah",
+          "Jari-jarinya belum melewati radius kritis",
+          "Embrionya tumbuh di permukaan aerosol"
+        ],
+        "answer_index": 2,
+        "explanation": "Embrio yang lebih kecil daripada radius kritis akan menguap kembali. Setelah batas itu terlampaui, tetesan dapat tumbuh secara spontan. Radius kritis yang rendah malah memudahkan embrio bertahan.",
+        "evidence_quote": "tetesan akan menguap kembali menjadi uap",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua bejana berisi uap air didinginkan perlahan. Di bejana A tetesan muncul saat kelembapan sekitar 101%, di bejana B baru di atas 400%. Perbedaan apa yang paling mungkin di antara keduanya?",
+        "options": [
+          "Embrio di A lebih kecil daripada embrio di B saat mulai",
+          "Tegangan permukaan air di A lebih tinggi daripada di B",
+          "Udara di A mengandung aerosol, udara di B bebas partikel",
+          "Udara di A bebas partikel, udara di B mengandung aerosol"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada nukleasi heterogen, permukaan aerosol membuat tetesan cukup dengan lewat jenuh yang sangat rendah. Tanpa partikel, tetesan harus terbentuk secara homogen, dan itu menuntut kelembapan di atas 400%.",
+        "evidence_quote": "| **Medium Pertumbuhan** | Molekul air murni tanpa partikel lain | Permukaan aerosol atau",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beberapa daerah sedang kekeringan. Daerah mana yang keadaannya paling sesuai dengan sasaran pembenihan awan?",
+        "options": [
+          "Awan kerap melintas, dan inti kondensasi yang efektif melimpah",
+          "Awan jarang muncul, dan inti kondensasi yang efektif kurang",
+          "Awan jarang muncul, tetapi inti kondensasi yang efektif melimpah",
+          "Awan kerap melintas, tetapi inti kondensasi yang efektif kurang"
+        ],
+        "answer_index": 3,
+        "explanation": "Pembenihan menyebarkan inti buatan ke dalam lapisan awan, jadi awannya harus sudah ada. Yang ditutup adalah kekurangan inti. Bila inti yang efektif sudah melimpah, kekurangan itu tidak ada.",
+        "evidence_quote": "awan yang melintas tidak kunjung menghasilkan hujan karena kekurangan inti kondensasi yang efektif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa yang membuat perak iodida sangat efektif sebagai inti buatan di dalam awan?",
+        "options": [
+          "Muatannya menarik molekul uap dari jauh",
+          "Struktur kristalnya mirip dengan es",
+          "Sifatnya higroskopis seperti garam laut",
+          "Ukurannya lebih besar daripada debu gurun"
+        ],
+        "answer_index": 1,
+        "explanation": "Kemiripan struktur dengan es membuat uap air cepat mengembun atau membeku di permukaan perak iodida. Menarik air secara aktif adalah ciri garam higroskopis, bahan pembenihan yang lain.",
+        "evidence_quote": "memiliki struktur kristal yang mirip dengan es, sehingga bertindak sebagai inti nukleasi buatan",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/06_pertumbuhan-tetesan-melalui-difusi-uap.html": [
+      {
+        "question": "Di dalam awan, tekanan uap udara sedikit lebih tinggi daripada tekanan uap jenuh di permukaan sebuah tetesan. Apa yang terjadi?",
+        "options": [
+          "Uap bergerak ke udara, tetesan mengecil",
+          "Uap bergerak ke tetesan, tetesan mendingin",
+          "Uap bergerak ke tetesan, tetesan membesar",
+          "Uap tidak berpindah, ukuran tetesan tetap"
+        ],
+        "answer_index": 2,
+        "explanation": "Molekul uap berpindah dari tekanan tinggi ke tekanan rendah, di sini dari udara ke permukaan tetesan, lalu mengembun. Pengembunan melepaskan panas, jadi suhu tetesan malah naik. Bila tekanan di permukaan tetesan yang lebih tinggi, arah uapnya berbalik.",
+        "evidence_quote": "Molekul uap air berpindah dari area bertekanan uap tinggi",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kelebihan kejenuhan di sebuah awan perlahan turun dari 0,5% menjadi nol. Bagaimana laju pertumbuhan tetesan lewat difusi uap selama itu?",
+        "options": [
+          "Melambat, lalu bertahan selama tetesan masih kecil",
+          "Tetap, karena laju hanya bergantung pada jari-jari",
+          "Meningkat, karena uap yang mengembun makin banyak",
+          "Melambat, lalu berhenti saat udara tepat jenuh"
+        ],
+        "answer_index": 3,
+        "explanation": "Laju pertumbuhan sebanding dengan S − 1, yaitu kelebihan kejenuhan. Saat nilainya nol, selisih tekanan uap yang mendorong molekul ke tetesan ikut hilang. Jari-jari memang berpengaruh, tetapi butuh dorongan itu.",
+        "evidence_quote": "yang mendorong molekul air untuk terus mengondensasi ke permukaan tetesan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua tetesan berada di udara lewat jenuh yang sama. Jari-jari tetesan A 4 µm dan tetesan B 12 µm. Jari-jari mana yang bertambah lebih cepat lewat difusi uap?",
+        "options": [
+          "Jari-jari A, sekitar sembilan kali lebih cepat",
+          "Jari-jari A, sekitar tiga kali lebih cepat",
+          "Jari-jari B, sekitar tiga kali lebih cepat",
+          "Keduanya sama cepat, karena udaranya sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Laju pertambahan jari-jari berbanding terbalik dengan jari-jari itu sendiri. Karena B tiga kali lebih besar, lajunya sepertiga laju A. Faktor sembilan muncul bila jari-jarinya dikuadratkan lebih dulu.",
+        "evidence_quote": "Laju pertumbuhan jari-jari tetesan berbanding terbalik dengan ukuran jari-jari itu sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mula-mula jari-jari tetesan di sebuah awan tersebar antara 2 dan 8 µm. Bila semua tetesan hanya tumbuh lewat difusi uap, bagaimana sebaran ukurannya nanti?",
+        "options": [
+          "Makin sempit, karena yang kecil mengejar yang besar",
+          "Makin sempit, karena yang besar menguap lebih dulu",
+          "Tetap selebar semula, karena semua tumbuh sama cepat",
+          "Makin lebar, karena yang besar menangkap lebih banyak uap"
+        ],
+        "answer_index": 0,
+        "explanation": "Tetesan kecil bertambah jari-jarinya lebih cepat, sehingga jaraknya dengan tetesan besar mengecil. Tetesan besar tetap tumbuh, hanya lebih lambat. Hasilnya populasi tetesan yang cenderung seragam.",
+        "evidence_quote": "distribusi ukuran tetesan di dalam awan cenderung seragam (homogen) seiring berjalannya waktu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Uap yang mengembun di permukaan tetesan melepaskan panas laten ke tetesan itu. Rangkaian akibat mana yang tepat bila panasnya tidak cepat terbuang?",
+        "options": [
+          "Tekanan uap jenuh permukaan naik, selisih dengan udara mengecil",
+          "Tekanan uap jenuh permukaan turun, selisih dengan udara mengecil",
+          "Tekanan uap jenuh permukaan naik, selisih dengan udara membesar",
+          "Tekanan uap jenuh permukaan turun, selisih dengan udara membesar"
+        ],
+        "answer_index": 0,
+        "explanation": "Panas laten menghangatkan tetesan, dan permukaan yang lebih hangat punya tekanan uap jenuh lebih tinggi. Selisihnya dengan tekanan uap udara menyempit, sehingga pertumbuhan tetesan melambat.",
+        "evidence_quote": "Kenaikan $e\\_s$ memperkecil selisih tekanan uap ($e - e\\_s$) antara udara sekitar dan permukaan tetesan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah tetesan berukuran sangat kecil dan mengandung garam terlarut. Bagaimana kedua sifat itu memengaruhi tekanan uap jenuh di permukaannya?",
+        "options": [
+          "Ukuran kecil menurunkannya, garam menaikkannya",
+          "Ukuran kecil dan garam sama-sama menaikkannya",
+          "Ukuran kecil menaikkannya, garam menurunkannya",
+          "Ukuran kecil dan garam sama-sama menurunkannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Permukaan yang sangat melengkung menaikkan tekanan uap jenuh dan menghambat pertumbuhan. Zat terlarut menurunkannya dan mempermudah kondensasi. Kurva Köhler menggabungkan dua efek yang berlawanan ini.",
+        "evidence_quote": "| **Zat Terlarut** | Hukum Raoult | Menurunkan $e\\_s$ akibat konsentrasi bahan kimia terlarut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada pertumbuhan lewat difusi uap, kuadrat jari-jari bertambah sebanding dengan waktu. Sebuah tetesan yang awalnya sangat kecil mencapai 5 µm dalam 2 menit. Kapan jari-jarinya kira-kira 10 µm, dihitung dari awal?",
+        "options": [
+          "Menit ke-16",
+          "Menit ke-6",
+          "Menit ke-8",
+          "Menit ke-4"
+        ],
+        "answer_index": 2,
+        "explanation": "Jari-jari dua kali lipat berarti kuadratnya empat kali lipat, jadi waktunya 4 × 2 = 8 menit. Jawaban 4 menit menganggap jari-jari bertambah secara tetap, padahal penambahannya makin lambat.",
+        "evidence_quote": "menggandakan jari-jari membutuhkan waktu empat kali lebih lama",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah awan mulai berkembang pukul 13.00, dan tetes hujan sebesar 2 mm sudah turun pukul 13.30. Apa yang dapat disimpulkan tentang pertumbuhan tetesannya?",
+        "options": [
+          "Supersaturasi awan cukup tinggi, sehingga difusi saja memadai",
+          "Difusi uap bertambah cepat setelah tetesannya cukup besar",
+          "Panas laten mempercepat difusi setelah tetesannya cukup besar",
+          "Tabrakan antartetesan mengambil alih setelah difusi melambat"
+        ],
+        "answer_index": 3,
+        "explanation": "Dengan difusi uap saja, tetesan 10 µm butuh berhari-hari untuk mencapai 2 mm. Waktu setengah jam cocok dengan proses tabrakan dan penyatuan. Difusi uap berperan pada tahap awal, lalu melambat drastis.",
+        "evidence_quote": "Setelah tetesan mencapai ukuran ambang batas tertentu, proses fisik lanjutan berupa **Tabrakan dan Penyatuan**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hasil simulasi menunjukkan tetesan sebuah awan berukuran sangat seragam dan nyaris tanpa gangguan turbulensi. Prakiraan mana yang paling sesuai?",
+        "options": [
+          "Awan cenderung menjulang menjadi badai berhujan",
+          "Awan cenderung bertahan mendung tanpa hujan",
+          "Awan cenderung lenyap karena tetesannya menguap",
+          "Awan cenderung segera menurunkan hujan yang merata"
+        ],
+        "answer_index": 1,
+        "explanation": "Populasi yang seragam menandakan difusi uap mendominasi. Awan seperti ini cenderung tetap mendung tanpa presipitasi, contohnya stratus. Ukuran yang merata tidak menandakan hujan sudah dekat.",
+        "evidence_quote": "awan tersebut cenderung bertahan sebagai awan mendung non-presipitasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Partikel garam disebarkan ke dalam awan supaya hujan lebih cepat terbentuk. Bagaimana garam mempercepat prosesnya?",
+        "options": [
+          "Tetesan menjadi seragam lebih awal, sehingga tabrakan segera dimulai",
+          "Tetesan besar terbentuk lebih awal, sehingga tabrakan segera dimulai",
+          "Tekanan uap jenuh tetesan meningkat, sehingga difusi berjalan cepat",
+          "Tetesan kecil bertambah banyak, sehingga uap terbagi lebih merata"
+        ],
+        "answer_index": 1,
+        "explanation": "Efek larutan mempercepat difusi uap di awal dan menghasilkan tetesan yang lebih besar. Tahap tabrakan dan penyatuan jadi lebih cepat tercapai. Zat terlarut bekerja dengan menurunkan tekanan uap jenuh di permukaan tetesan.",
+        "evidence_quote": "mempersingkat waktu pencapaian fase tabrakan-penyatuan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_mikrofisika-awan-hangat.html": [
+      {
+        "question": "Makin besar sebuah tetesan, makin banyak air yang didapatnya tiap detik lewat difusi uap. Mengapa radiusnya malah bertambah makin lambat?",
+        "options": [
+          "Permukaannya makin melengkung, jadi molekul airnya mudah menguap lagi",
+          "Hambatan udaranya makin besar, jadi air yang menempel mudah terlepas",
+          "Volumenya makin besar, jadi tambahan air hanya sedikit melebarkannya",
+          "Jatuhnya makin cepat, jadi uap tidak sempat mengembun di permukaannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Laju penambahan massa memang naik bersama radius. Namun, massa sebanding dengan pangkat tiga radius, sehingga tambahan air itu menghasilkan pertambahan radius yang makin kecil. Ini mirip mengecat dinding yang makin luas: satu kaleng cat yang sama hampir tidak menambah lebar bidang yang tertutup.",
+        "evidence_quote": "Karena massa tetesan berbanding lurus dengan pangkat tiga radiusnya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua tetesan awan saling mendekat sampai hampir menempel, lalu memantul dan tetap terpisah. Apa yang dapat menghalangi penyatuannya?",
+        "options": [
+          "Udara tipis di antara keduanya belum tersingkir",
+          "Udara di sekitarnya mendorong tetesan kecil ke samping",
+          "Kecepatan jatuh kedua tetesan itu berbeda",
+          "Inersia tetesan kecil terlalu rendah untuk menabrak"
+        ],
+        "answer_index": 0,
+        "explanation": "Permukaan air dua tetesan baru bisa bersentuhan setelah lapisan tipis udara di antaranya keluar. Tetesan yang terdorong ke samping atau kekurangan inersia akan luput sebelum sempat bertabrakan. Perbedaan kecepatan jatuh malah membuat tetesan besar menyusul dan menabrak tetesan kecil.",
+        "evidence_quote": "terdapat lapisan tipis udara di antara keduanya yang harus dikeluarkan sebelum permukaan air dapat bersentuhan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tetesan awan beradius 10 µm jatuh dengan kecepatan terminal sekitar 0,012 m/s. Di udara yang sama, kira-kira berapa kecepatan terminal tetesan beradius 20 µm?",
+        "options": [
+          "0,024 m/s",
+          "0,048 m/s",
+          "0,036 m/s",
+          "0,096 m/s"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada ukuran di bawah 40 µm, kecepatan terminal sebanding dengan kuadrat radius. Radius dua kali lipat membuat kecepatannya empat kali lipat, yaitu 4 × 0,012 = 0,048 m/s. Angka 0,024 muncul kalau kamu hanya menggandakan kecepatannya.",
+        "evidence_quote": "Radius yang tiga kali lebih besar membuat tetes pengumpul jatuh sembilan kali lebih cepat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu beralasan begini: tetesan besar mengalami hambatan udara yang lebih besar, jadi tetesan besar mestinya jatuh lebih lambat. Apa yang luput dari alasannya?",
+        "options": [
+          "Gaya gravitasi pada tetesan bertambah lebih cepat daripada hambatannya",
+          "Hambatan udara pada tetesan bertambah secepat gaya gravitasinya",
+          "Hambatan udara pada tetesan justru mengecil ketika ukurannya bertambah",
+          "Gaya gravitasi pada tetesan tetap sama walaupun ukurannya bertambah"
+        ],
+        "answer_index": 0,
+        "explanation": "Saat tetesan membesar, gravitasi dan hambatan udara sama-sama naik, tetapi gravitasi naik lebih cepat. Karena itu tetesan besar mencapai kecepatan terminal yang lebih tinggi dan bisa menyusul tetesan kecil di bawahnya.",
+        "evidence_quote": "gaya gravitasi yang bekerja padanya bertambah lebih cepat dibandingkan dengan gaya hambat udara",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tetesan yang sangat kecil berada tepat di jalur jatuh tetesan besar, tetapi keduanya tidak pernah bersentuhan. Apa penjelasannya?",
+        "options": [
+          "Kecepatan jatuhnya setara dengan tetesan besar sehingga jaraknya tetap",
+          "Inersianya besar sehingga mampu menembus udara yang terdorong",
+          "Muatan listriknya sejenis sehingga tertolak menjauhi tetesan besar",
+          "Massanya rendah sehingga terbawa udara yang terdorong ke samping"
+        ],
+        "answer_index": 3,
+        "explanation": "Tetesan besar mendorong udara di depannya ke samping, dan tetesan sangat kecil ikut mengalir bersama udara itu. Inersia yang cukup besar justru membuat tetesan menembus aliran udara dan bertabrakan.",
+        "evidence_quote": "Tetesan yang sangat kecil (massa rendah) akan mengikuti garis alir udara ini dan tertiup menjauh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menurut geometri lintasannya, sebuah tetesan pengumpul seharusnya menabrak 200 tetesan kecil. Kenyataannya 120 tertabrak, dan dari jumlah itu 60 menyatu. Berapa efisiensi koleksi totalnya?",
+        "options": [
+          "0,50",
+          "0,60",
+          "0,55",
+          "0,30"
+        ],
+        "answer_index": 3,
+        "explanation": "Efisiensi tabrakannya 120/200 = 0,6 dan efisiensi penyatuannya 60/120 = 0,5. Efisiensi koleksi adalah hasil kali keduanya, yaitu 0,6 × 0,5 = 0,30. Angka 0,60 baru menghitung tabrakan, dan 0,50 baru menghitung penyatuan.",
+        "evidence_quote": "merupakan hasil kali dari efisiensi tabrakan dan efisiensi penyatuan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua awan punya ukuran tetesan dan jumlah tabrakan yang sama. Awan kedua memiliki medan listrik, awan pertama tidak. Apa yang cenderung berbeda di awan kedua?",
+        "options": [
+          "Lebih banyak tetesan yang terbawa garis alir udara",
+          "Lebih banyak tetesan yang pecah menjadi butiran kecil",
+          "Lebih banyak tetesan yang memantul setelah bertabrakan",
+          "Lebih banyak tetesan yang menyatu setelah bertabrakan"
+        ],
+        "answer_index": 3,
+        "explanation": "Medan listrik sering kali menarik tetesan secara elektrostatik, sehingga peluang menyatu meningkat. Tabrakan saja belum menjamin penyatuan, sebab kedua tetesan juga bisa memantul.",
+        "evidence_quote": "Adanya medan listrik di awan sering kali meningkatkan efisiensi penyatuan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Temanmu berkata bahwa hujan lebat di Indonesia pasti berawal dari es yang mencair. Tanggapan mana yang tepat?",
+        "options": [
+          "Tepat, hujan lebat menuntut puncak awan yang lebih dingin dari 0°C",
+          "Keliru, tetesan cair dapat saling menyatu sampai menjadi hujan lebat",
+          "Keliru, uap air dapat mengembun langsung menjadi tetes hujan yang besar",
+          "Tepat, tetesan cair tumbuh terlalu lambat tanpa bantuan kristal es"
+        ],
+        "answer_index": 1,
+        "explanation": "Awan tropis dapat menurunkan hujan sangat lebat walaupun suhunya tidak pernah mencapai titik beku. Tetesannya membesar lewat tabrakan dan penyatuan. Difusi uap sendirian terlalu lambat, sebab butuh waktu berhari-hari untuk mencapai ukuran tetes hujan.",
+        "evidence_quote": "dapat menghasilkan hujan yang sangat lebat meskipun suhu di dalam awan tidak pernah mencapai titik beku",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Udara berpolusi dapat membuat tetesan awan hangat berukuran hampir seragam dan sangat kecil. Mengapa keadaan ini dapat menghambat hujan?",
+        "options": [
+          "Tetesannya jatuh terlalu cepat sehingga belum sempat menyatu",
+          "Tetesannya terlalu sering bertabrakan sehingga pecah kembali",
+          "Tetesannya jarang saling menyusul sehingga jarang bertabrakan",
+          "Tetesannya bermuatan sejenis sehingga saling menolak menjauh"
+        ],
+        "answer_index": 2,
+        "explanation": "Tabrakan membutuhkan selisih kecepatan jatuh, dan selisih itu datang dari perbedaan ukuran. Ketika ukurannya hampir seragam, kecepatan jatuhnya pun hampir sama, jadi tetesan sulit mengejar tetesan lain.",
+        "evidence_quote": "Tanpa adanya variasi ukuran, seluruh tetesan akan jatuh dengan kecepatan terminal yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tetes hujan terus menyapu tetesan di bawahnya sampai ukurannya melewati sekitar 6 mm. Apa kelanjutannya?",
+        "options": [
+          "Tetes itu tetap utuh dan melayang karena hambatan udaranya besar",
+          "Tetes itu tetap utuh dan menyapu tetesan lain dengan lebih cepat",
+          "Tetes itu pecah, dan pecahannya menjadi pengumpul baru",
+          "Tetes itu pecah, dan pecahannya kembali tumbuh lewat difusi saja"
+        ],
+        "answer_index": 2,
+        "explanation": "Di atas batas stabil itu, hambatan udara memecah tetes besar menjadi beberapa tetesan. Masing-masing pecahan kembali mengumpulkan tetesan kecil, dan rangkaian ini disebut Proses Berantai Langmuir.",
+        "evidence_quote": "hambatan udara akan memecah tetesan besar ini menjadi beberapa tetesan kecil baru, yang masing-masing kembali bertindak sebagai tetesan pengumpul",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_mikrofisika-awan-dingin-dan-inti-es.html": [
+      {
+        "question": "Temanmu yakin bahwa setiap tetesan awan yang bersuhu −30°C pasti sudah menjadi es. Apa yang belum ia perhitungkan?",
+        "options": [
+          "Molekul air berhenti bergerak sebelum sempat menyusun kisi es",
+          "Titik beku air naik ketika tetesannya berada di udara terbuka",
+          "Molekul air sulit menyusun kisi es tanpa pemicu atau templat",
+          "Kisi es yang terbentuk segera mencair oleh panas tetesan lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Es menuntut susunan kisi yang teratur, padahal molekul air masih bergerak acak. Tanpa pemicu yang memberi pola, tetesan murni dapat bertahan cair sampai mendekati −40°C, dan keadaan ini disebut air superdingin.",
+        "evidence_quote": "mengalami hambatan kinetik untuk menyusun kisi kristal secara spontan hanya karena penurunan suhu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di awan cirrus yang sangat tinggi, tetesan superdingin yang tidak memuat partikel asing dapat berubah menjadi es. Apa yang memungkinkannya?",
+        "options": [
+          "Benturan antartetesan menggantikan peran templat kisi yang tidak ada",
+          "Zat yang terlarut di dalamnya menyusun kisi es saat suhunya turun",
+          "Uap di sekitarnya mengendap pada permukaan debu yang melayang",
+          "Molekulnya spontan membentuk kluster es yang stabil pada suhu ekstrem"
+        ],
+        "answer_index": 3,
+        "explanation": "Inilah nukleasi homogen, yang umumnya terjadi di bawah −38°C sampai −40°C. Pada suhu itu molekul air dapat membentuk embrio es sendiri, sehingga tidak memerlukan bantuan partikel.",
+        "evidence_quote": "kelompok molekul air secara spontan membentuk kluster berstruktur kisi yang stabil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat partikel masuk ke awan bersuhu −20°C. Partikel mana yang paling memenuhi syarat sebagai inti es?",
+        "options": [
+          "Debu tak larut selebar 0,5 µm dengan permukaan mirip kisi es",
+          "Garam mudah larut selebar 0,5 µm yang gemar menarik uap air",
+          "Debu tak larut selebar 0,02 µm dengan permukaan mirip kisi es",
+          "Debu tak larut selebar 0,5 µm dengan permukaan tak beraturan"
+        ],
+        "answer_index": 0,
+        "explanation": "Inti es yang efektif punya tiga ciri: permukaannya menyerupai kisi es, tidak larut, dan umumnya lebih besar dari 0,1 µm. Garam yang menarik uap dan mudah larut lebih cocok sebagai inti kondensasi.",
+        "evidence_quote": "Memiliki kisi permukaan yang menyerupai struktur kisi heksagonal kristal es.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah awan yang suhunya baru −3°C sudah berisi beberapa kristal es. Sumber pemicu mana yang paling cocok dengan suhu ini?",
+        "options": [
+          "Bakteri dengan protein permukaan yang meniru kisi es",
+          "Medan listrik yang menarik tetesan untuk menyatu",
+          "Partikel garam laut yang aktif mengembunkan uap air",
+          "Fluktuasi spontan molekul di dalam tetesan air murni"
+        ],
+        "answer_index": 0,
+        "explanation": "Aerosol biologis seperti bakteri Pseudomonas syringae mampu memicu pembekuan pada suhu mendekati −2°C. Fluktuasi spontan molekul adalah nukleasi homogen, yang baru terjadi di sekitar −40°C.",
+        "evidence_quote": "Aerosol ini mampu memicu pembekuan pada suhu hangat mendekati $-2^\\circ\\text{C}$.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada nukleasi deposisi dan nukleasi kondensasi-pembekuan, uap air sama-sama berakhir menjadi es pada sebuah inti es. Apa pembeda keduanya?",
+        "options": [
+          "Letak partikel di dalam atau di luar tetesan superdingin",
+          "Ada tidaknya tahap air cair sebelum es terbentuk",
+          "Ada tidaknya partikel padat yang memicu pembekuan",
+          "Perlu tidaknya benturan antara partikel dan tetesan"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada deposisi, uap langsung menjadi kristal di permukaan partikel. Pada kondensasi-pembekuan, partikel mengembunkan uap menjadi tetesan lebih dulu, lalu memicu pembekuannya. Benturan adalah ciri nukleasi kontak.",
+        "evidence_quote": "Uap air mengendap langsung menjadi kristal es padat pada permukaan $\\text{IN}$ tanpa melalui fase cair sementara.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebutir debu mineral sudah berada di dalam tetesan superdingin sejak suhunya −8°C. Tetesan itu baru membeku ketika awan mendingin sampai −18°C. Mengapa ada jeda?",
+        "options": [
+          "Debunya baru bekerja setelah mencapai suhu aktivasi khasnya",
+          "Tetesannya perlu mencapai batas pembekuan homogen dahulu",
+          "Debunya perlu larut merata sebelum membentuk templat kisi",
+          "Debunya perlu menabrak permukaan tetesan dari luar dahulu"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada nukleasi imersi, partikel sudah terbenam di dalam tetesan dan menunggu suhu turun sampai suhu aktivasinya. Batas pembekuan homogen berada jauh lebih rendah, sekitar −38°C sampai −40°C.",
+        "evidence_quote": "Begitu suhu atmosfer mengalami penurunan hingga menyentuh suhu aktivasi khas partikel",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setetes air superdingin sudah lama melayang dalam keadaan cair. Begitu tersentuh inti es yang melayang, tetesan itu mendadak membeku. Mengapa sentuhan singkat bisa cukup?",
+        "options": [
+          "Benturannya memecah tetesan menjadi butiran kecil",
+          "Benturannya melarutkan partikel itu ke dalam tetesan",
+          "Benturannya mengganggu keadaan metastabil tetesan",
+          "Benturannya menurunkan suhu tetesan sampai −40°C"
+        ],
+        "answer_index": 2,
+        "explanation": "Air superdingin berada dalam kesetimbangan metastabil, jadi gangguan yang tepat dapat memicu pembekuan. Nukleasi kontak ini sangat efisien pada suhu yang relatif hangat, sehingga tetesan tidak perlu mencapai −40°C.",
+        "evidence_quote": "Benturan fisik ini mengganggu kesetimbangan metastabil dan memicu pembekuan mendadak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko memasang hiasan kepingan salju bercabang delapan. Mengapa bentuk itu tidak cocok dengan kristal es alami?",
+        "options": [
+          "Jumlah cabang salju mengikuti jumlah sisi partikel inti esnya",
+          "Ikatan hidrogen air paling stabil dalam susunan heksagonal",
+          "Jumlah cabang salju ditentukan oleh suhu ketika kristal jatuh",
+          "Ikatan hidrogen air paling stabil dalam susunan kubus"
+        ],
+        "answer_index": 1,
+        "explanation": "Molekul air mencapai kestabilan tertinggi dalam kisi bersisi enam, sehingga kristal es biasanya tumbuh dengan simetri enam. Inti es memicu pembentukannya, sedangkan pola kisinya berasal dari ikatan molekul air.",
+        "evidence_quote": "membentuk ikatan hidrogen yang mencapai tingkat kestabilan termodinamika maksimum dalam struktur **kisi heksagonal**",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah tim hendak menyemai awan dengan perak iodida. Awan mana yang paling masuk akal untuk dipilih?",
+        "options": [
+          "Awan 8°C dengan banyak tetesan air cair dan sedikit inti es",
+          "Awan −12°C dengan banyak inti es alami dan banyak kristal es",
+          "Awan −12°C dengan banyak kristal es dan sedikit air superdingin",
+          "Awan −12°C dengan banyak air superdingin dan sedikit inti es"
+        ],
+        "answer_index": 3,
+        "explanation": "Perak iodida berperan sebagai inti es buatan yang membekukan tetesan superdingin. Manfaatnya muncul ketika air superdingin melimpah dan pemicu alaminya kurang. Pada suhu 8°C, tetesannya belum superdingin.",
+        "evidence_quote": "Ketika awan campuran mengandung air superdingin melimpah tetapi kekurangan $\\text{IN}$ alami",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Badai gurun mengangkat banyak debu kaolinite ke awan bersuhu −25°C yang penuh tetesan superdingin. Perubahan apa yang paling masuk akal di awan itu?",
+        "options": [
+          "Kristal es tetap jarang karena suhunya belum mendekati −40°C",
+          "Kristal es bertambah karena permukaan pemicunya lebih banyak",
+          "Kristal es tetap jarang karena debu mineral hanya mengembunkan uap",
+          "Kristal es berkurang karena debu menghambat gerak molekul air"
+        ],
+        "answer_index": 1,
+        "explanation": "Kaolinite termasuk debu mineral, penyumbang inti es alami terbesar. Dengan inti es, tetesan dapat membeku pada suhu antara 0°C dan −38°C. Batas sekitar −40°C hanya berlaku untuk pembekuan tanpa partikel.",
+        "evidence_quote": "yang terangkat dari area gurun merupakan penyumbang $\\text{IN}$ alami terbesar di atmosfer global",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/09_proses-bergeron-findeisen.html": [
+      {
+        "question": "Di sebuah awan bersuhu −15°C, tetesan superdingin jauh lebih banyak daripada kristal es. Apa penyebabnya?",
+        "options": [
+          "Inti es lebih mudah larut daripada inti kondensasi",
+          "Inti kondensasi jauh lebih melimpah daripada inti es",
+          "Kristal es cepat mencair kembali menjadi tetesan air",
+          "Kristal es lebih mudah menguap daripada tetesan air"
+        ],
+        "answer_index": 1,
+        "explanation": "Setiap tetesan memerlukan inti kondensasi, yang banyak tersedia di atmosfer. Kristal es memerlukan inti es yang efektif, dan partikel seperti ini jauh lebih jarang, sehingga sebagian besar air tetap berupa tetesan superdingin.",
+        "evidence_quote": "yang jauh lebih melimpah dibandingkan Inti Es",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah permukaan air cair dan sebuah permukaan es sama-sama bersuhu −10°C. Dari permukaan mana molekul air lebih mudah lepas menjadi uap?",
+        "options": [
+          "Dari es, karena kisi heksagonalnya menyisakan rongga",
+          "Dari es, karena tekanan uap jenuhnya lebih tinggi",
+          "Dari air, karena ikatan antarmolekulnya lebih longgar",
+          "Dari keduanya sama mudah, karena suhunya sama"
+        ],
+        "answer_index": 2,
+        "explanation": "Kisi es mengikat molekul dengan ketat, sedangkan ikatan pada air cair lebih longgar. Akibatnya, pada suhu subnol yang sama, tekanan uap jenuh di atas air lebih besar daripada di atas es.",
+        "evidence_quote": "molekul air pada fase cair memiliki ikatan antarmolekul yang lebih longgar sehingga molekul lebih mudah melepaskan diri ke fase uap",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Udara bersuhu −10°C memiliki kelembapan relatif tepat 100% terhadap air cair. Bagaimana keadaan udara itu bagi kristal es di dalamnya?",
+        "options": [
+          "Belum jenuh, sehingga kristal kehilangan molekul airnya",
+          "Tepat jenuh, sehingga ukuran kristal tidak berubah",
+          "Lewat jenuh, sehingga uap dapat mengendap pada kristal",
+          "Lewat jenuh, sehingga kristal melepaskan uap lebih banyak"
+        ],
+        "answer_index": 2,
+        "explanation": "Tekanan uap jenuh di atas es lebih rendah, jadi jumlah uap yang pas untuk air sudah berlebih untuk es. Kelebihan itulah yang membuat uap mengendap dan kristal tumbuh.",
+        "evidence_quote": "udara tersebut berada pada kondisi lewat jenuh (*supersaturated*) terhadap permukaan kristal es",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada suhu tertentu di bawah nol, tekanan uap jenuh di atas air 1,91 hPa dan di atas es 1,65 hPa. Pada tekanan uap udara berapa tetesan air akan menguap sekaligus kristal es tumbuh?",
+        "options": [
+          "1,50 hPa",
+          "1,80 hPa",
+          "1,65 hPa",
+          "2,00 hPa"
+        ],
+        "answer_index": 1,
+        "explanation": "Kristal tumbuh jika tekanan uap udara melebihi 1,65 hPa, dan tetesan menguap jika tekanannya di bawah 1,91 hPa. Hanya 1,80 hPa yang berada di antara keduanya. Pada 2,00 hPa, udara sudah lewat jenuh juga bagi tetesan air.",
+        "evidence_quote": "| **Transformasi (Proses)** | Mengalami evaporasi mendadak | Mengalami deposisi uap pesat | Lewat-jenuh terhadap es",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pada tahap awal Proses Bergeron-Findeisen, bagaimana air berpindah dari tetesan superdingin ke kristal es?",
+        "options": [
+          "Tetesan menabrak kristal, lalu air cairnya membeku di permukaan kristal",
+          "Tetesan membeku sendiri, lalu butir esnya menempel di permukaan kristal",
+          "Tetesan menguap, lalu uapnya mengembun dan membeku di permukaan kristal",
+          "Tetesan menguap, lalu uapnya berdifusi dan mengendap langsung menjadi es"
+        ],
+        "answer_index": 3,
+        "explanation": "Perpindahannya lewat uap, dan di kristal terjadi deposisi, yaitu perubahan dari gas langsung ke padat. Tabrakan tetesan dengan kristal disebut riming, yang baru berperan setelah kristal cukup besar untuk jatuh.",
+        "evidence_quote": "uap air langsung mengalami perubahan fase menjadi padat (deposisi) dan menyatu dengan kisi kristal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Laju pertumbuhan kristal es sebanding dengan (Si − 1), dengan Si tingkat kejenuhan uap terhadap es. Kristal pertama berada di udara dengan Si = 1,05 dan kristal kedua dengan Si = 1,15. Jika faktor lain sama, seberapa cepat kristal kedua tumbuh?",
+        "options": [
+          "3 kali laju kristal pertama",
+          "1,1 kali laju kristal pertama",
+          "10 kali laju kristal pertama",
+          "2 kali laju kristal pertama"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang dibandingkan adalah kelebihan di atas 1, yaitu 0,15 dan 0,05, sehingga perbandingannya 3. Angka 1,1 muncul kalau kamu membagi 1,15 dengan 1,05 dan lupa mengurangi 1.",
+        "evidence_quote": "Karena nilai $(S\\_i - 1)$ umumnya positif dan signifikan dalam awan fase campuran",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah awan menyimpan banyak air dalam tetesan berukuran 10 sampai 20 µm, tetapi tidak ada yang jatuh sebagai hujan. Perubahan apa yang paling dibutuhkan agar hujan terbentuk?",
+        "options": [
+          "Arus naiknya menguat sampai tetesannya terdorong ke puncak",
+          "Jumlah tetesannya bertambah sampai awannya lebih rapat",
+          "Ukuran tetesannya menjadi seragam agar jatuh bersamaan",
+          "Partikelnya membesar sampai ratusan mikrometer atau lebih"
+        ],
+        "answer_index": 3,
+        "explanation": "Tetesan sekecil itu jatuh sangat lambat sehingga arus naik mampu membuatnya tetap melayang. Menambah jumlah tetesan sekecil itu tidak mengubah kecepatan jatuhnya. Partikel perlu cukup besar agar gravitasi mengalahkan arus naik.",
+        "evidence_quote": "partikel awan harus mencapai ukuran minimal tertentu (beberapa ratus mikrometer hingga milimeter)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hujan cair turun dari awan kumulonimbus di kota tropis yang panas. Mungkinkah air hujan itu pernah berupa kepingan salju atau graupel?",
+        "options": [
+          "Tidak, karena awan di khatulistiwa hanya berisi tetesan yang hangat",
+          "Tidak, karena partikel es habis menguap sebelum mencapai udara hangat",
+          "Mungkin, karena partikel es mencair setelah melewati tingkat pembekuan",
+          "Mungkin, karena partikel es mencair saat bertabrakan di puncak awannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Puncak kumulonimbus di khatulistiwa jauh di bawah titik beku, jadi es dapat tumbuh di sana. Saat jatuh ke lapisan bawah yang suhunya di atas 0°C, partikel itu mencair dan sampai ke tanah sebagai hujan.",
+        "evidence_quote": "partikel padat tersebut mencair sepenuhnya dan berubah menjadi presipitasi berbentuk **hujan cair**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah awan hanya berisi tetesan superdingin, lalu perak iodida ditaburkan ke dalamnya. Perubahan apa yang membuat Proses Bergeron-Findeisen mulai berjalan?",
+        "options": [
+          "Muncul permukaan es yang tekanan uap jenuhnya lebih rendah",
+          "Muncul permukaan es yang tekanan uap jenuhnya lebih tinggi",
+          "Muncul tetesan baru yang mengembun di atas perak iodida",
+          "Suhu tetesan turun sampai batas beku spontan sekitar −40°C"
+        ],
+        "answer_index": 0,
+        "explanation": "Perak iodida bertindak sebagai inti es, sehingga kristal es terbentuk di antara tetesan. Karena tekanan uap jenuh di atas es lebih rendah daripada di atas air, muncul gradien yang memindahkan uap ke kristal. Awannya tidak perlu mencapai −40°C, sebab perak iodida efektif pada suhu yang lebih hangat, sekitar −4°C.",
+        "evidence_quote": "Gradien tekanan uap langsung terbentuk antara tetesan air superdingin dan es baru tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di satu bagian awan, kristal es dan tetesan superdingin sudah lama berdampingan. Keadaan apa yang menandai tahap akhir Proses Bergeron-Findeisen di sana?",
+        "options": [
+          "Tetesan membeku semua dan ukuran kristal tetap seperti semula",
+          "Tetesan habis menguap dan kristal yang berat mulai jatuh",
+          "Kristal habis menyublim dan tetesan yang besar mulai jatuh",
+          "Tetesan dan kristal sama besar lalu berhenti bertukar uap"
+        ],
+        "answer_index": 1,
+        "explanation": "Uap terus pindah dari tetesan ke kristal, sehingga pemasoknya menyusut sementara penerimanya membesar. Prosesnya tidak berhenti pada ukuran yang sama, karena tekanan uap jenuh air tetap lebih besar daripada es.",
+        "evidence_quote": "| **Akhir (Terminasi)** | Menyusut hingga habis menguap | Tumbuh membesar dan semakin berat |",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_mekanisme-pembentukan-hujan-es-dan-salju.html": [
+      {
+        "question": "Kristal pertama berulang kali ditabrak tetesan superdingin yang langsung membeku. Kristal kedua berulang kali menabrak kristal lain dan melekat. Keduanya cenderung tumbuh menjadi apa?",
+        "options": [
+          "Kristal pertama menjadi graupel, kristal kedua menjadi kepingan salju",
+          "Kristal pertama menjadi graupel, kristal kedua menjadi hail berlapis",
+          "Kristal pertama menjadi kepingan salju, kristal kedua menjadi graupel",
+          "Kristal pertama menjadi kepingan salju, kristal kedua menjadi hail berlapis"
+        ],
+        "answer_index": 0,
+        "explanation": "Tabrakan es dengan air superdingin disebut akresi atau riming, dan hasilnya graupel. Tabrakan es dengan es disebut agregasi, dan hasilnya kepingan salju. Hail juga lahir dari akresi, dalam bentuk yang ekstrem.",
+        "evidence_quote": "saling bertabrakan dan melekat satu sama lain untuk membentuk **kepingan salju (snowflakes)**",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah partikel es menangkap tetesan superdingin dengan sangat cepat. Apa yang dapat terjadi pada suhu permukaannya?",
+        "options": [
+          "Turun lebih jauh, karena tetesan yang menempel lebih dingin",
+          "Tetap sama, karena tetesan dan partikel sama-sama di bawah 0°C",
+          "Turun lebih jauh, karena pembekuan menyerap panas partikel",
+          "Naik mendekati 0°C, karena pembekuan melepaskan panas"
+        ],
+        "answer_index": 3,
+        "explanation": "Saat air membeku, panas laten pembekuan dilepaskan ke permukaan partikel. Kalau akresinya sangat cepat, panas itu dapat menaikkan suhu permukaannya sampai mendekati 0°C, sekalipun tetesan yang datang bersuhu di bawah nol.",
+        "evidence_quote": "panas yang dilepaskan dapat meningkatkan suhu permukaan partikel es hingga mendekati",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua partikel es berukuran sama melewati kabut superdingin yang sama selama satu menit. Partikel kedua jatuh lebih cepat. Bagaimana lapisan es pada partikel kedua?",
+        "options": [
+          "Sama tebal, karena kabut dan waktu yang dilaluinya sama",
+          "Lebih tipis, karena tetesan memantul dari permukaan yang cepat",
+          "Lebih tebal, karena lebih banyak tetesan yang ditabraknya",
+          "Lebih tipis, karena tetesan hanya sempat bersentuhan sebentar"
+        ],
+        "answer_index": 2,
+        "explanation": "Ini seperti kaca depan mobil yang menembus gerimis superdingin: makin cepat melaju, makin tebal esnya. Sentuhan sebentar tidak menjadi penghalang, sebab tetesan superdingin langsung membeku saat menyentuh es.",
+        "evidence_quote": "Semakin cepat mobil melaju (semakin cepat kristal jatuh), semakin tebal lapisan es yang terbentuk.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah batu es hujan dibelah, dan salah satu lapisannya tampak bening seperti kaca. Apa yang terjadi ketika lapisan itu terbentuk?",
+        "options": [
+          "Air membeku seketika sehingga udara tidak sempat masuk",
+          "Uap air mengendap menjadi es tanpa membawa udara",
+          "Air membeku di puncak awan yang suhunya paling rendah",
+          "Air membeku perlahan sehingga udara sempat keluar"
+        ],
+        "answer_index": 3,
+        "explanation": "Lapisan bening terbentuk di bagian awan yang sedikit lebih hangat, tempat air membeku lebih lambat. Pembekuan seketika di bagian yang sangat dingin justru memerangkap gelembung udara, dan lapisannya menjadi buram.",
+        "evidence_quote": "Air membeku lebih lambat, memungkinkan udara keluar sebelum membeku total.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebutir hail memiliki kecepatan jatuh terminal 24 m/s. Arus naik yang menopangnya melemah dari 30 m/s menjadi 20 m/s, sedangkan ukuran hail tidak berubah. Apa yang terjadi?",
+        "options": [
+          "Hail turun, karena arus naik yang melemah membuat massanya bertambah",
+          "Hail turun, karena arus naik lebih lambat dari kecepatan jatuhnya",
+          "Hail tetap tertopang, karena arus naiknya masih mengarah ke atas",
+          "Hail tetap tertopang, karena massanya sama seperti sebelumnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Hail tertopang selama kecepatan arus naik sama dengan atau lebih besar dari kecepatan jatuh terminalnya. Pada 30 m/s syarat itu terpenuhi, dan pada 20 m/s tidak lagi, walaupun udaranya masih bergerak ke atas.",
+        "evidence_quote": "Sebuah partikel es akan tetap melayang di awan selama kecepatan arus naik ($w$) lebih besar atau sama dengan kecepatan jatuh terminalnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua awan mengandung air superdingin sama banyak, tetapi arus naik di awan kedua jauh lebih kuat. Mengapa hail besar lebih mungkin muncul di awan kedua?",
+        "options": [
+          "Lapisan esnya lebih cepat membeku dan menyimpan lebih banyak udara",
+          "Butir esnya tertopang lebih lama dan mengumpulkan lebih banyak air",
+          "Kristal esnya lebih sering beradu dan melekat menjadi satu gumpalan",
+          "Butir esnya turun lebih awal dan membesar di udara di bawah awan"
+        ],
+        "answer_index": 1,
+        "explanation": "Arus naik yang kuat mampu menopang butir es yang makin berat, sehingga akresinya berlanjut. Kristal yang saling melekat adalah agregasi, yang menghasilkan salju.",
+        "evidence_quote": "Tanpa arus naik yang kuat, hujan es sebesar bola kasti tidak akan pernah terbentuk.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kristal es saling bertabrakan di dua lapisan awan, satu bersuhu −20°C dan satu lagi −1°C. Di lapisan mana kepingan salju besar lebih mudah terbentuk?",
+        "options": [
+          "Lapisan −1°C, karena kristalnya lebih kuat saling memantul",
+          "Lapisan −1°C, karena permukaan kristalnya bersifat lengket",
+          "Lapisan −20°C, karena kristalnya kering dan mudah menempel",
+          "Lapisan −20°C, karena kristalnya keras dan mudah mengait"
+        ],
+        "answer_index": 1,
+        "explanation": "Di dekat titik beku, permukaan kristal memiliki lapisan tipis mirip cairan yang bekerja seperti lem. Pada suhu di bawah −10°C, kristal keras dan kering sehingga cenderung memantul.",
+        "evidence_quote": "yang membuat kristal-kristal es mudah menempel satu sama lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Butir-butir es putih jatuh di halaman. Kamu menduga itu graupel, sedangkan temanmu menduga itu hail. Pengamatan mana yang paling mendukung dugaanmu?",
+        "options": [
+          "Butirnya padat, sukar remuk, dan lebarnya 6 mm",
+          "Butirnya padat, berlapis-lapis, dan lebarnya 12 mm",
+          "Butirnya berpori, mudah remuk, dan lebarnya 3 mm",
+          "Butirnya bercabang, berbentuk kristal, dan lebarnya 9 mm"
+        ],
+        "answer_index": 2,
+        "explanation": "Graupel berpori, rapuh, dan ukurannya kurang dari 5 mm. Hail padat, berlapis, dan berukuran 5 mm ke atas. Bentuk bercabang menandakan kepingan salju.",
+        "evidence_quote": "| **Struktur** | Berpori, rapuh | Padat, berlapis-lapis |",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Energi kinetik hail dihitung dengan Ek = ½mv². Hail kedua memiliki massa dua kali hail pertama dan jatuh dua kali lebih cepat. Berapa kali lipat energinya saat menghantam tanah?",
+        "options": [
+          "6 kali",
+          "2 kali",
+          "8 kali",
+          "4 kali"
+        ],
+        "answer_index": 2,
+        "explanation": "Massa dua kali memberi faktor 2, dan kecepatan dua kali memberi faktor 2² = 4, sehingga hasilnya 2 × 4 = 8. Jawaban 4 muncul kalau kecepatannya lupa dikuadratkan. Gabungan massa dan kecepatan inilah yang membuat hail destruktif.",
+        "evidence_quote": "hail bisa besar dan kecepatan jatuh terminal ($v$) tinggi, dampak mekanisnya sangat destruktif",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Empat awan sama-sama bersuhu −8°C. Awan mana yang paling berisiko membuat es menumpuk pada sayap pesawat lewat akresi?",
+        "options": [
+          "Awan yang penuh tetesan air superdingin",
+          "Awan yang penuh kepingan salju hasil agregasi",
+          "Awan yang penuh kristal es keras dan kering",
+          "Awan yang tetesannya sudah membeku menjadi es"
+        ],
+        "answer_index": 0,
+        "explanation": "Akresi memerlukan air yang masih cair di bawah nol, yang membeku saat menyentuh sayap. Es itu mengubah profil sayap, menambah berat, dan dapat menghilangkan daya angkat, sehingga pilot memakai sistem anti-icing.",
+        "evidence_quote": "Ketika pesawat melewati awan yang mengandung tetesan air superdingin, air tersebut dapat melakukan akresi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_klasifikasi-dan-morfologi-awan.html": [
+      {
+        "question": "Pada siang yang terik, udara naik dengan cepat di area yang sempit. Bentuk awan apa yang paling mungkin muncul?",
+        "options": [
+          "Lapisan mendatar yang menutupi langit",
+          "Lapisan kelabu yang menyerupai kabut",
+          "Helai tipis berserat seperti rambut",
+          "Gumpalan dengan puncak membulat"
+        ],
+        "answer_index": 3,
+        "explanation": "Kenaikan yang cepat di area sempit berasal dari konveksi, tanda udara tidak stabil, dan hasilnya awan menggumpal atau cumuliform. Awan berlapis terbentuk ketika udara naik perlahan dan merata di area yang luas.",
+        "evidence_quote": "jika udara naik cepat di area yang sempit akibat konveksi (kondisi instabil), terbentuklah awan menggumpal",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Puncak sebuah awan yang tadinya bertepi tegas seperti kembang kol berubah menjadi kabur dan berserat. Apa yang paling mungkin sedang terjadi di puncak itu?",
+        "options": [
+          "Tetesan airnya bertambah rapat dan seragam",
+          "Kristal es mulai terbentuk di sana",
+          "Suhunya naik melewati titik beku air",
+          "Tetesan airnya membesar menjadi tetes hujan"
+        ],
+        "answer_index": 1,
+        "explanation": "Kristal es memberi tampilan berserat atau kabur, sedangkan tetesan air cair memberi tepi yang tegas. Tampilan berserat menandakan puncak awan sudah berada di bawah titik beku.",
+        "evidence_quote": "Kristal es memiliki sifat optik khas yang memberikan tampilan berserat atau kabur",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada malam hari, sebuah lingkaran cahaya mengelilingi bulan. Awan seperti apa yang kemungkinan terbentang di depannya?",
+        "options": [
+          "Selimut tipis kristal es di ketinggian lebih dari 6.000 meter",
+          "Lapisan seragam tetesan air di ketinggian kurang dari 2.000 meter",
+          "Lapisan tebal tetesan besar yang menurunkan hujan terus-menerus",
+          "Gumpalan air superdingin dan es di ketinggian 2.000 sampai 6.000 meter"
+        ],
+        "answer_index": 0,
+        "explanation": "Halo muncul ketika kristal es heksagonal pada awan cirrostratus membiaskan cahaya. Awan rendah hampir seluruhnya berisi tetesan air cair, jadi pembias berbentuk kristal itu tidak tersedia.",
+        "evidence_quote": "Awan ini kerap memicu fenomena optik *halo* di sekitar matahari atau bulan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Langit tertutup lapisan kelabu yang luas. Matahari terlihat samar seperti piringan di balik kaca buram, dan tiang bendera tidak punya bayangan. Awan apa ini?",
+        "options": [
+          "Altostratus",
+          "Altocumulus",
+          "Stratocumulus",
+          "Cirrostratus"
+        ],
+        "answer_index": 0,
+        "explanation": "Altostratus adalah lapisan menengah yang meredupkan matahari sampai tidak ada bayangan di tanah. Cirrostratus lebih tipis dan keputihan serta kerap menampilkan halo, sedangkan dua awan lain berbentuk gumpalan.",
+        "evidence_quote": "Matahari dapat terlihat samar menyerupai piringan terang di balik kaca buram",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua cumulus muncul pada siang yang sama di tempat berbeda. Awan pertama tetap pendek sampai sore, awan kedua menjulang menembus beberapa lapisan atmosfer. Keadaan apa yang cocok dengan awan pertama?",
+        "options": [
+          "Konveksinya kuat, tetapi puncaknya belum memuat es",
+          "Udaranya sangat tidak stabil, tetapi basisnya rata",
+          "Prosesnya mencakup fase es, dan konveksinya kuat",
+          "Prosesnya hanya air hangat, dan konveksinya lemah"
+        ],
+        "answer_index": 3,
+        "explanation": "Awan yang menjulang membutuhkan instabilitas konvektif yang kuat. Bila hanya proses air hangat yang bekerja tanpa konveksi kuat, pertumbuhan cumulus terbatas pada fase Cumulus humilis. Basis yang rata hanya menandai ketinggian tempat uap mulai mengembun.",
+        "evidence_quote": "Apabila mikrofisika awan hanya melibatkan proses air hangat tanpa konveksi kuat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Puncak kumulonimbus sering memipih dan melebar seperti landasan. Apa yang membuatnya berhenti menjulang?",
+        "options": [
+          "Kristal es di puncaknya terlalu berat untuk naik",
+          "Uap airnya habis mengembun di bagian tengah awan",
+          "Lapisan inversi di stratosfer menahan kenaikannya",
+          "Arus turun dari dalam awan menekan puncaknya"
+        ],
+        "answer_index": 2,
+        "explanation": "Awan ini dapat tumbuh sampai tropopause, sekitar 12 sampai 18 km. Di atasnya ada lapisan inversi yang menghambat gerak naik, sehingga puncak awan menyebar ke samping.",
+        "evidence_quote": "akibat tertahan oleh lapisan inversi stratosfer",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kumulonimbus menjulang dari dekat tanah sampai jauh di atas tingkat pembekuan. Bagaimana pembagian proses pertumbuhan partikel di dalamnya?",
+        "options": [
+          "Akresi es dominan di bawah, penyatuan tetesan terjadi di atas",
+          "Penyatuan tetesan dominan di seluruh bagian, dari bawah ke atas",
+          "Akresi es dominan di seluruh bagian, dari bawah ke atas",
+          "Penyatuan tetesan dominan di bawah, akresi es terjadi di atas"
+        ],
+        "answer_index": 3,
+        "explanation": "Bagian bawah yang hangat menjalankan proses hujan hangat, sedangkan bagian atas yang dingin menjalankan proses fase es. Dinamika di awan ini juga memicu pemisahan muatan yang menghasilkan kilat dan petir.",
+        "evidence_quote": "Mekanisme tabrakan dan penyatuan mendominasi bagian bawah awan (proses hujan hangat)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang petani melihat selimut tipis cirrostratus, lalu beberapa waktu kemudian langit ditutupi altostratus. Cuaca apa yang patut ia antisipasi?",
+        "options": [
+          "Gerimis tipis dari stratus di udara stabil",
+          "Hujan kontinu yang dibawa front hangat",
+          "Badai petir singkat akibat konveksi lokal",
+          "Cuaca cerah karena awan tingginya bubar"
+        ],
+        "answer_index": 1,
+        "explanation": "Urutan cirrostratus lalu altostratus menjadi indikator datangnya sistem front hangat, yang membawa hujan kontinu. Badai petir berkaitan dengan kumulonimbus, awan yang tumbuh menjulang karena instabilitas kuat.",
+        "evidence_quote": "menjadi indikator kedatangan sistem front hangat yang membawa hujan kontinu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengelola pembangkit surya melihat hamparan stratocumulus mendekat dan bersiap menghadapi turunnya daya. Sifat awan apa yang mendasari keputusan itu?",
+        "options": [
+          "Kemampuannya memantulkan radiasi gelombang pendek",
+          "Kemampuannya menyimpan panas laten dari pengembunan",
+          "Kemampuannya membiaskan cahaya menjadi lingkaran halo",
+          "Kemampuannya memisahkan muatan listrik di dalam awan"
+        ],
+        "answer_index": 0,
+        "explanation": "Albedo stratocumulus memantulkan sebagian sinar matahari sebelum mencapai panel. Pembiasan yang membentuk halo adalah ciri cirrostratus, dan pemisahan muatan adalah ciri kumulonimbus.",
+        "evidence_quote": "karena kemampuan albedonya memantulkan radiasi gelombang pendek matahari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kemarin langit dihiasi butir-butir awan kecil mirip sisik ikan di lapisan tinggi. Hari ini tampak gumpalan yang lebih besar di lapisan menengah. Apa perbedaan isi kedua awan itu?",
+        "options": [
+          "Awan kemarin campuran air dan es, awan hari ini hampir seluruhnya es",
+          "Awan kemarin hampir seluruhnya es, awan hari ini hampir seluruhnya air hangat",
+          "Awan kemarin hampir seluruhnya es, awan hari ini campuran air dan es",
+          "Awan kemarin hampir seluruhnya air cair, awan hari ini campuran air dan es"
+        ],
+        "answer_index": 2,
+        "explanation": "Sisik ikan di lapisan tinggi adalah cirrocumulus, yang tersusun dari kristal es. Gumpalan lebih besar di lapisan menengah adalah altocumulus, tempat air superdingin dan kristal es sering bercampur.",
+        "evidence_quote": "awan hampir seluruhnya terdiri dari kristal es",
+        "difficulty": "sulit"
+      }
+    ]
+  }
+}

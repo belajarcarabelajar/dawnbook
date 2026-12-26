@@ -1,0 +1,1589 @@
+{
+  "book": "ekonomi-laissez-faire",
+  "chapters": {
+    "content/01_pengantar-ekonomi-laissez-faire.html": [
+      {
+        "question": "Colbert bertanya apa yang bisa dilakukan negara untuk memajukan perdagangan. Permintaan pengusaha masa kini mana yang paling sejiwa dengan jawaban Le Gendre?",
+        "options": [
+          "Sederhanakan izin usaha, sisanya biar kami urus",
+          "Naikkan tarif barang asing, lalu biarkan kami bersaing",
+          "Tetapkan harga terendah, lalu biarkan kami berdagang",
+          "Beri kami subsidi ekspor, sisanya biar kami urus"
+        ],
+        "answer_index": 0,
+        "explanation": "Le Gendre meminta negara membiarkan pengusaha bekerja sendiri. Subsidi, tarif, dan harga terendah tetap meminta negara campur tangan, walau dibungkus kata \"biarkan\".",
+        "evidence_quote": "campur tangan pemerintah, sekecil apa pun, sering kali lebih banyak menghambat kemajuan ekonomi daripada mendorongnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah negara menghapus kontrol harga dan kuota produksi, lalu memasang tarif tinggi untuk tekstil impor. Seberapa cocok kebijakannya dengan ciri laissez-faire?",
+        "options": [
+          "Cocok sepenuhnya, karena harga tekstil lokal tetap ditentukan pasar",
+          "Menyimpang di dalam negeri, cocok pada perdagangan luar negeri",
+          "Cocok sepenuhnya, karena tarif hanya mengenai produsen asing",
+          "Cocok di dalam negeri, menyimpang pada perdagangan luar negeri"
+        ],
+        "answer_index": 3,
+        "explanation": "Bebas dari kontrol harga dan kuota memenuhi ciri tanpa intervensi. Ciri lainnya adalah perdagangan bebas, dan tarif impor termasuk hambatan yang ditolak.",
+        "evidence_quote": "Menolak tarif impor atau hambatan perdagangan antarnegara.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah tarif baru berlaku, pasokan dan harga kain jadi kacau. Bagaimana seorang penganut gagasan tatanan alami menjelaskannya?",
+        "options": [
+          "Pelaku pasar terlambat menghitung untung rugi dari tarif itu",
+          "Tarif itu terlalu kecil untuk menata ulang seluruh pasar",
+          "Keselarasan pasar memang perlu ditata ulang dari waktu ke waktu",
+          "Tarif itu mengusik keselarasan yang semula berjalan sendiri"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam gagasan ini ekonomi punya hukum yang harmonis, dan regulasi dipandang sebagai gangguan. Menata ulang pasar dengan tarif lain berarti menambah gangguan yang sama.",
+        "evidence_quote": "Campur tangan manusia melalui regulasi dianggap sebagai gangguan terhadap harmoni tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Warga desa lebih paham isi dapurnya daripada pejabat di ibu kota, jadi biarkan mereka memilih.\" Pilar filosofis mana yang paling langsung dipakai?",
+        "options": [
+          "Tatanan alami",
+          "Rasionalitas ekonomi",
+          "Otonomi individu",
+          "Mekanisme pasar"
+        ],
+        "answer_index": 2,
+        "explanation": "Argumen ini bertumpu pada siapa yang paling tahu kebutuhan seseorang, yaitu orang itu sendiri. Rasionalitas ekonomi membahas hal lain: anggapan bahwa orang berusaha memaksimalkan untung dan meminimalkan rugi.",
+        "evidence_quote": "Coba renungkan, siapa yang lebih tahu apa yang kamu butuhkan?",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Temuan mana yang paling langsung menggoyang pilar rasionalitas ekonomi?",
+        "options": [
+          "Penjual menaikkan harga ketika barangnya sedang diburu",
+          "Pembeli menunda belanja walau butuh, demi menunggu diskon",
+          "Pekerja meninggalkan kantor lama demi gaji yang lebih tinggi",
+          "Pembeli memilih paket lebih mahal walau tahu isinya sama"
+        ],
+        "answer_index": 3,
+        "explanation": "Pilar ini mengandaikan orang memaksimalkan keuntungan dan meminimalkan kerugian. Membayar lebih untuk isi yang sama melawan anggapan itu. Menunggu diskon masih sejalan, karena tujuannya mengurangi pengeluaran.",
+        "evidence_quote": "Kita akan selalu berusaha memaksimalkan keuntungan dan meminimalkan kerugian.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga produsen susu bersaing dan satu di antaranya hampir kalah. Tindakan pemerintah mana yang masih termasuk peran wasit?",
+        "options": [
+          "Membagi wilayah jual supaya semua kebagian pembeli",
+          "Memberi modal kepada produsen terlemah supaya imbang",
+          "Menindak produsen yang memalsukan isi label",
+          "Membatasi produksi yang terbesar supaya lomba lebih adil"
+        ],
+        "answer_index": 2,
+        "explanation": "Wasit bertindak saat ada pelanggaran dan tidak peduli tim mana yang menang. Memberi modal, membagi wilayah, atau membatasi yang terbesar berarti ikut mengatur hasil pertandingan, seperti pelatih.",
+        "evidence_quote": "Mengawasi dari dalam lapangan, bertindak hanya saat ada pelanggaran",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Produk sebuah perusahaan AI tidak laku sampai perusahaannya di ambang tutup. Sikap mana yang mengikuti pendekatan laissez-faire?",
+        "options": [
+          "Wajibkan perbaikan mutu, karena pembeli sudah kecewa",
+          "Biarkan tutup, karena pembeli sudah memberi penilaian",
+          "Atur harganya lebih rendah, karena pasar perlu digairahkan",
+          "Beri pinjaman sementara, karena inovasi memang butuh waktu"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam pendekatan ini pasar \"menghukum\" produk buruk dengan tidak membelinya, dan perusahaan bangkrut tanpa dibantu pemerintah. Pinjaman, kewajiban, dan pengaturan harga memindahkan keputusan itu ke tangan negara.",
+        "evidence_quote": "perusahaan itu akan bangkrut secara alami tanpa perlu dibantu pemerintah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Pada akhir 1990-an pemerintah lepas tangan dan internet tumbuh pesat. Jadi sikap yang sama akan memajukan teknologi apa pun.\" Di mana letak lompatan pikirannya?",
+        "options": [
+          "Sikap itu dibarengi regulasi tradisional sejak perusahaan internet berdiri",
+          "Sikap itu hanya diambil Amerika Serikat, jadi sulit ditiru negara lain",
+          "Sikap itu baru salah satu faktor di balik pertumbuhan internet",
+          "Sikap itu baru diambil sesudah internet telanjur tumbuh pesat"
+        ],
+        "answer_index": 2,
+        "explanation": "Pendekatan lepas tangan disebut sebagai salah satu sebab, lewat kata \"antara lain\". Satu sebab di satu masa belum menjamin hasil yang sama di tempat lain. Pendekatan itu juga diambil di banyak negara.",
+        "evidence_quote": "antara lain karena pemerintah di banyak negara (terutama Amerika Serikat) mengambil pendekatan yang relatif \"lepas tangan\"",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Judul berita mana yang menunjukkan langkah ke arah laissez-faire?",
+        "options": [
+          "Perusahaan listrik negara dilepas ke investor swasta",
+          "Investor swasta mendapat subsidi untuk pabrik baru",
+          "Impor gula dibatasi demi pabrik gula swasta",
+          "Harga obat kini disamakan di seluruh apotek swasta"
+        ],
+        "answer_index": 0,
+        "explanation": "Swastanisasi termasuk istilah yang menandai perdebatan prinsip laissez-faire. Kata \"swasta\" saja belum cukup: subsidi, harga seragam, dan pembatasan impor tetap membuat negara ikut mengatur pasar.",
+        "evidence_quote": "\"pemotongan pajak\", \"deregulasi\", atau \"swastanisasi\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kejadian mana yang paling menggambarkan jenis aturan yang dianggap paling efektif oleh laissez-faire?",
+        "options": [
+          "Wakil penjual diundang menteri untuk menyusun aturan retur nasional",
+          "Penjual dan pembeli di sebuah forum menyepakati tata cara retur",
+          "Pemilik forum menerapkan tata cara retur dari kementerian",
+          "Dinas perdagangan mengubah kebiasaan retur di forum menjadi aturan wajib"
+        ],
+        "answer_index": 1,
+        "explanation": "Laissez-faire tetap mengenal aturan, dan yang paling efektif diyakini lahir dari interaksi sukarela. Melibatkan wakil penjual atau meniru kebiasaan forum belum cukup jika akhirnya negara yang mewajibkan.",
+        "evidence_quote": "aturan yang paling efektif lahir dari interaksi sukarela antarmanusia, tanpa paksaan negara",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_sejarah-dan-latar-belakang-intelektual.html": [
+      {
+        "question": "Seorang menteri penganut merkantilisme ditanya apa tanda kebijakan dagangnya berhasil. Jawaban mana yang paling mungkin ia berikan?",
+        "options": [
+          "Barang yang bisa dibeli rakyat makin beragam",
+          "Simpanan emas dan perak negara bertambah",
+          "Hasil bersih dari lahan pertanian bertambah",
+          "Jumlah barang yang dibuat tiap pekerja bertambah"
+        ],
+        "answer_index": 1,
+        "explanation": "Merkantilisme mengontrol perdagangan demi menimbun emas dan perak. Hasil pertanian adalah ukuran kaum Fisiokrat, sedangkan produktivitas pekerja lebih dekat dengan Adam Smith.",
+        "evidence_quote": "negara mengontrol setiap aspek perdagangan demi menimbun emas dan perak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin menggambar bagaimana uang berpindah dari petani ke perajin, lalu kembali lagi ke petani. Sumbangan kaum Fisiokrat mana yang paling dekat dengan gambarmu?",
+        "options": [
+          "Produit Net",
+          "Ordre Naturel",
+          "Laissez-passer",
+          "Tableau Économique"
+        ],
+        "answer_index": 3,
+        "explanation": "Tableau Économique adalah diagram yang mencoba menjelaskan aliran kekayaan dalam ekonomi. Produit Net membahas sektor mana yang menghasilkan nilai tambah, dan Ordre Naturel membahas hukum alam.",
+        "evidence_quote": "Diagram pertama yang mencoba menjelaskan aliran kekayaan dalam ekonomi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah penggilingan mengubah gandum menjadi tepung, lalu menjualnya. Bagaimana kaum Fisiokrat menilai usaha itu?",
+        "options": [
+          "Tidak menambah nilai, karena tepungnya terkena pajak yang rumit",
+          "Menambah nilai, karena tepung laku lebih mahal daripada gandum",
+          "Tidak menambah nilai, karena hanya mengubah bentuk hasil tani",
+          "Menambah nilai, karena ada tenaga kerja yang mengolah hasil tani"
+        ],
+        "answer_index": 2,
+        "explanation": "Bagi Fisiokrat hanya pertanian yang benar-benar menghasilkan nilai tambah, dan industri disebut \"kelas steril\". Menilai usaha dari tenaga kerjanya adalah cara pandang Adam Smith.",
+        "evidence_quote": "Sektor industri dan perdagangan dianggap sebagai \"kelas steril\" yang hanya mengubah bentuk barang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemerintah hendak mengatur harga tiket pesawat. Keberatan mana yang paling dekat dengan cara Quesnay memandang ekonomi?",
+        "options": [
+          "Aturan itu menghambat aliran yang bisa lancar dengan sendirinya",
+          "Aturan itu mencegah maskapai membagi kerja menjadi tugas kecil",
+          "Aturan itu mengurangi pajak yang mestinya masuk ke kas negara",
+          "Aturan itu memindahkan emas negara ke tangan maskapai asing"
+        ],
+        "answer_index": 0,
+        "explanation": "Quesnay membandingkan ekonomi dengan peredaran darah, dan regulasi berlebih dengan sumbatan. Kekhawatiran soal emas milik merkantilisme, sedangkan pembagian kerja adalah gagasan Smith.",
+        "evidence_quote": "Jika darah (kekayaan) dibiarkan mengalir tanpa sumbatan (regulasi berlebih), maka tubuh (negara) akan sehat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa sumbangan Adam Smith bagi pemikiran laissez-faire?",
+        "options": [
+          "Ia mencetuskan ungkapan laissez-faire sebagai protes dagang",
+          "Ia menambahkan peran negara sebagai pengatur arus dagang",
+          "Ia merangkai gagasan yang sudah dirintis menjadi sistem utuh",
+          "Ia memindahkan sumber kekayaan dari tenaga kerja ke tanah"
+        ],
+        "answer_index": 2,
+        "explanation": "Fisiokrat meletakkan dasarnya, lalu Smith menyusunnya menjadi sistem. Ungkapan laissez-faire dikaitkan dengan Vincent de Gournay, dan Smith justru bergeser dari tanah ke tenaga kerja.",
+        "evidence_quote": "Fisiokrat merintis gagasan ini, lalu **Adam Smith** menyusunnya menjadi sistem yang utuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Negeri A punya lahan subur yang luas. Negeri B sempit, tetapi pekerjanya jauh lebih produktif. Negeri mana yang punya sumber kekayaan lebih kuat dalam pandangan Smith, dan mengapa?",
+        "options": [
+          "B, karena lahan yang sempit membuat hasil tani mahal",
+          "A, karena lahan luas menampung lebih banyak pekerja",
+          "B, karena kemakmuran bersumber dari kerja penduduknya",
+          "A, karena tanah menopang semua sektor yang lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Smith menggeser sumber kekayaan dari tanah ke tenaga kerja dan produktivitas. Memilih negeri A karena tanahnya berarti memakai kacamata Fisiokrat.",
+        "evidence_quote": "Smith berpendapat bahwa **tenaga kerja (labor)** adalah sumber sejati kekayaan bangsa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah bengkel tas, delapan orang masing-masing menjahit satu tas dari awal sampai jadi. Usul mana yang menerapkan pelajaran dari contoh jarum pentul Smith?",
+        "options": [
+          "Tiap orang berlomba membuat tas paling banyak",
+          "Tiap orang dilatih menguasai semua tahap pengerjaan",
+          "Tiap orang dibayar menurut jumlah tas yang selesai",
+          "Tiap orang memegang satu tahap pengerjaan tas"
+        ],
+        "answer_index": 3,
+        "explanation": "Contoh jarum pentul menunjukkan produktivitas naik pesat saat pekerjaan besar dipecah menjadi tugas kecil yang spesifik. Upah per tas dan lomba menyentuh semangat pekerja, sedangkan cara kerjanya tetap sama.",
+        "evidence_quote": "Dengan membagi tugas-tugas besar menjadi tugas-tugas kecil yang spesifik, produktivitas meningkat pesat.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Penenun di sebuah koloni wajib menjual kainnya ke negara induk, padahal pembeli di negeri tetangga menawar lebih tinggi. Selain ruginya si penenun, kerugian apa yang akan ditunjuk pemikir laissez-faire?",
+        "options": [
+          "Pembeli di negeri tetangga tidak mendapat kain yang dicari",
+          "Negara induk membayar kain itu di atas harga tetangga",
+          "Negara induk kekurangan kain karena koloni berhenti menenun",
+          "Pembeli di negeri tetangga menanggung pajak negara induk"
+        ],
+        "answer_index": 0,
+        "explanation": "Kasusnya mirip petani tembakau di Amerika yang dilarang menjual ke Belanda. Penjual kehilangan keuntungan, calon pembeli tidak mendapat barang, dan ekonomi global menjadi tidak efisien. Negara induk justru membeli murah.",
+        "evidence_quote": "Konsumen di Belanda tidak mendapat barang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pedagang abad ke-18 menggugat pembeli yang ingkar bayar, dan pengadilan memaksa pembeli itu melunasi. Bagaimana sikap para pemikir awal laissez-faire terhadap peran pengadilan ini?",
+        "options": [
+          "Menolak, karena pembeli ingkar akan dihukum pasar sendiri",
+          "Menerima, karena janji dagang yang sah perlu ditepati",
+          "Menolak, karena negara jadi ikut campur dalam pertukaran",
+          "Menerima, karena pengadilan bisa menentukan harga yang pantas"
+        ],
+        "answer_index": 1,
+        "explanation": "Mereka mengakui hukum harus melindungi hak milik dan memastikan kontrak dijalankan, sehingga sistem ini jauh dari anarki. Menentukan harga sudah melewati batas itu.",
+        "evidence_quote": "tetap mengakui bahwa hukum harus ada untuk melindungi hak milik dan memastikan kontrak dijalankan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam hal apa kaum Fisiokrat dan Adam Smith sependapat?",
+        "options": [
+          "Pertanian menjadi sumber kekayaan",
+          "Pasar sebaiknya dibiarkan bebas",
+          "Tenaga kerja menentukan kemakmuran",
+          "Industri menggerakkan kemajuan"
+        ],
+        "answer_index": 1,
+        "explanation": "Keduanya sama-sama mendukung kebebasan pasar. Mereka berpisah soal sumber kekayaan (tanah atau tenaga kerja) dan soal industri, yang dianggap steril oleh Fisiokrat dan penggerak kemajuan oleh Smith.",
+        "evidence_quote": "Smith setuju dengan Fisiokrat mengenai kebebasan pasar",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_konsep-the-invisible-hand.html": [
+      {
+        "question": "Dalam belasan tahun, harga ponsel pintar makin terjangkau dan fiturnya makin baik. Bagaimana konsep tangan tak terlihat menjelaskannya?",
+        "options": [
+          "Merek yang berbagi teknologi sepakat menekan harga bersama",
+          "Merek yang kekurangan stok terpaksa menurunkan harganya",
+          "Merek yang berebut pembeli ikut menguntungkan publik",
+          "Merek yang sudah untung besar mulai mengutamakan publik"
+        ],
+        "answer_index": 2,
+        "explanation": "Setiap perusahaan ingin mendominasi pasar dan meraup keuntungan. Demi menarik pembeli, mereka berlomba soal kamera, baterai, dan harga, lalu publik menikmati hasilnya. Stok yang kurang justru mendorong harga naik.",
+        "evidence_quote": "Demi menarik pembeli, mereka berlomba memberikan kamera terbaik, baterai paling awet, dan harga yang masuk akal.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang tukang cukur tetap ramah walau sudah lelah. Penjelasan mana yang paling segaris dengan pandangan Adam Smith?",
+        "options": [
+          "Ia ingin pelanggannya datang dan membayar lagi",
+          "Ia merasa wajib membalas kebaikan para tetangga",
+          "Ia peduli pada perasaan pelanggan yang ia kenal",
+          "Ia mengikuti adat ramah para pedagang di kotanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Seperti tukang roti yang bangun pukul 3 pagi untuk mencari nafkah, dorongannya adalah kepentingan pribadi. Pelayanan yang ramah menjadi syarat supaya dagangannya laku, dan pelanggan ikut diuntungkan.",
+        "evidence_quote": "karena ingin **mencari nafkah** demi kepentingan pribadinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah pulau hanya ada satu warung kopi. Pemiliknya gigih mengejar untung, tetapi kopinya hambar dan mahal. Mengapa tangan tak terlihat tidak bekerja di sana?",
+        "options": [
+          "Dorongan untungnya lebih besar daripada kepeduliannya",
+          "Dorongan untungnya tidak ditekan oleh persaingan",
+          "Dorongan untungnya belum diarahkan oleh pemerintah",
+          "Dorongan untungnya belum cukup kuat untuk memperbaiki mutu"
+        ],
+        "answer_index": 1,
+        "explanation": "Tangan tak terlihat lahir dari dua kekuatan yang bekerja bersama: kepentingan pribadi dan persaingan. Di pulau itu yang ada hanya kekuatan pertama. Smith tidak mensyaratkan kedermawanan.",
+        "evidence_quote": "Tangan tak terlihat lahir dari perpaduan dua kekuatan pasar utama, yaitu **Kepentingan Pribadi** dan **Persaingan**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Awal musim hujan, payung sulit didapat dan harganya melonjak. Sebagai sinyal, apa isi pesan lonjakan harga itu?",
+        "options": [
+          "Kepada pembeli: mutu payung membaik, segera beli",
+          "Kepada produsen: ada peluang untung, tambah pasokan",
+          "Kepada pemerintah: pasar terganggu, tetapkan harga baru",
+          "Kepada produsen: barang mulai menumpuk, kurangi pasokan"
+        ],
+        "answer_index": 1,
+        "explanation": "Harga tinggi mengundang produsen membuat lebih banyak. Ketika pasokan bertambah, harga perlahan turun ke titik keseimbangan. Barang menumpuk justru mendorong harga turun.",
+        "evidence_quote": "Harga yang tinggi ini memberi sinyal kepada produsen",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada harga Rp12.000, penjual menawarkan 90 kotak telur dan pembeli mencari 60. Pada harga Rp9.000, ditawarkan 70 dan dicari 80. Di mana kira-kira harga keseimbangannya?",
+        "options": [
+          "Tepat di harga Rp12.000",
+          "Sedikit di bawah Rp9.000",
+          "Sedikit di atas Rp12.000",
+          "Di antara Rp9.000 dan Rp12.000"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada Rp12.000 barang berlebih, jadi harga terdorong turun. Pada Rp9.000 barang kurang, jadi harga terdorong naik. Titik temu saat jumlah yang ditawarkan sama dengan yang diminta berada di antaranya.",
+        "evidence_quote": "Surplus (Barang menumpuk) | Produsen menurunkan harga agar barang laku",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Tiket sebuah konser dijual jauh di bawah harga keseimbangannya. Apa yang kemudian mendorong harganya naik?",
+        "options": [
+          "Promotor lain menambah konser karena tiket ini laris",
+          "Calon penonton menunda membeli karena curiga pada mutunya",
+          "Calon penonton berebut tiket yang jumlahnya kurang",
+          "Promotor menghabiskan sisa tiket yang menumpuk"
+        ],
+        "answer_index": 2,
+        "explanation": "Harga di bawah keseimbangan menimbulkan kelangkaan, lalu konsumen bersaing mendapatkan barang dan harga naik. Tiket menumpuk adalah gejala sebaliknya, yaitu saat harga terlalu tinggi.",
+        "evidence_quote": "Kelangkaan (Barang kurang) | Konsumen bersaing mendapatkan barang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah kota, makin banyak keluarga mencari jasa perawat lansia. Dalam gambaran tangan tak terlihat, apa yang cenderung terjadi tanpa instruksi pemerintah?",
+        "options": [
+          "Pekerja dan modal bergeser ke jasa perawatan lansia",
+          "Keluarga menyesuaikan kebutuhan dengan jumlah perawat",
+          "Pekerja bertahan di bidang lama sampai ada penempatan",
+          "Modal bergeser ke bidang lain yang pesaingnya lebih sedikit"
+        ],
+        "answer_index": 0,
+        "explanation": "Modal dan tenaga kerja cenderung mengalir ke sektor yang paling dibutuhkan masyarakat. Yang bergerak adalah sumber dayanya, mengikuti kebutuhan yang terlihat di pasar.",
+        "evidence_quote": "modal dan tenaga kerja cenderung mengalir secara alami ke sektor-sektor yang paling dibutuhkan masyarakat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pabrik kardus mengurangi sisa potongan yang terbuang, sehingga bisa menjual lebih murah dan tetap untung. Saluran manfaat publik mana yang paling tergambar?",
+        "options": [
+          "Kedaulatan konsumen",
+          "Keseimbangan pasar",
+          "Inovasi berkelanjutan",
+          "Efisiensi produksi"
+        ],
+        "answer_index": 3,
+        "explanation": "Meminimalkan pemborosan supaya harga turun tanpa kehilangan untung adalah inti efisiensi produksi. Inovasi berkelanjutan menghasilkan teknologi yang lebih baik bagi konsumen, padahal kardusnya di sini tetap sama.",
+        "evidence_quote": "Produsen dipaksa meminimalkan pemborosan agar dapat menjual barang lebih murah tetapi tetap memperoleh keuntungan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pasar madu di sebuah kota ramai penjual dan transaksinya aman. Namun madu murni dan madu campuran dijual dengan harga sama. Prasyarat mana yang paling mungkin belum terpenuhi?",
+        "options": [
+          "Informasi yang transparan",
+          "Keamanan berdagang",
+          "Kepentingan pribadi penjual",
+          "Ketiadaan monopoli"
+        ],
+        "answer_index": 0,
+        "explanation": "Harga yang sama untuk mutu berbeda memberi petunjuk bahwa pembeli tidak tahu persis kualitas barangnya. Penjualnya banyak, jadi persaingan terbuka. Transaksinya pun aman.",
+        "evidence_quote": "Memastikan konsumen tahu persis kualitas barang yang mereka beli.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pabrik bumbu diam-diam mengurangi isi kemasan di bawah berat yang tertulis. Pemiliknya berdalih, \"Mengejar untung itu berujung baik bagi publik, kata Smith.\" Apa yang ia lewatkan?",
+        "options": [
+          "Konsep itu baru berlaku setelah harga mencapai keseimbangan",
+          "Konsep itu mengandaikan hukum dan aturan main dihormati",
+          "Konsep itu mengandaikan pengusaha bertindak dermawan",
+          "Konsep itu mengandaikan negara ikut menentukan harga"
+        ],
+        "answer_index": 1,
+        "explanation": "Tangan tak terlihat berlaku dalam pasar yang kompetitif dan bermoral. Konsep ini tidak menjanjikan setiap tindakan egois berdampak baik. Kedermawanan juga tidak diminta, karena kepentingan pribadi tetap menjadi penggeraknya.",
+        "evidence_quote": "berlaku dalam kerangka pasar yang kompetitif dan bermoral, tempat hukum serta aturan main tetap dihormati",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_pilar-utama-kebebasan-individu-dan-hak-properti.html": [
+      {
+        "question": "Seorang petani memegang sertifikat sawah, tetapi dinas setempat mewajibkannya menanam tebu. Dilihat dari pengertian hak properti dalam laissez-faire, apa yang bermasalah?",
+        "options": [
+          "Keputusan atas pemakaian sawah diambil pihak lain",
+          "Sawah itu diperlakukan seperti milik bersama warga",
+          "Pengakuan bahwa ia pemilik sawah masih diragukan",
+          "Penjualan hasil sawah belum dituangkan dalam kontrak"
+        ],
+        "answer_index": 0,
+        "explanation": "Hak properti berarti hak eksklusif menentukan bagaimana sumber daya digunakan. Memegang sertifikat belum cukup jika pilihan tanamannya dipaksakan orang lain.",
+        "evidence_quote": "hak eksklusif individu untuk menentukan bagaimana sumber daya yang mereka miliki digunakan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamar-kamar di sebuah rumah kos bersih, tetapi dapur bersamanya kotor. Usul mana yang paling memakai logika di balik Tragedy of the Commons?",
+        "options": [
+          "Tiap rak dan kompor diserahkan ke satu penghuni",
+          "Dapur dibuka untuk tamu agar lebih banyak yang merawat",
+          "Biaya kebersihan dapur dibagi rata ke semua penghuni",
+          "Penghuni diingatkan lewat poster agar lebih peduli"
+        ],
+        "answer_index": 0,
+        "explanation": "Milik bersama sering kali kurang dirawat karena tidak ada yang merasa memiliki secara eksklusif. Kepemilikan yang jelas menjawab sebab itu. Poster dan iuran tetap membiarkan dapur tanpa pemilik.",
+        "evidence_quote": "Tidak ada yang merasa memiliki secara eksklusif, sehingga motivasi untuk menjaga dan berinvestasi menjadi rendah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pekerja A menghasilkan Rp10 juta dan dipotong pajak Rp4 juta. Pekerja B menghasilkan Rp8 juta dan dipotong Rp1 juta. Menurut rumus motivasi laissez-faire, siapa yang lebih terdorong bekerja, dan mengapa?",
+        "options": [
+          "A, karena potongan besar memacu kerjanya",
+          "B, karena targetnya lebih mudah dicapai",
+          "A, karena hasil kerjanya lebih besar",
+          "B, karena sisa yang ia simpan lebih besar"
+        ],
+        "answer_index": 3,
+        "explanation": "Motivasi dianggap sebanding dengan hasil dikurangi pajak atau penyitaan. A menyimpan Rp6 juta dan B menyimpan Rp7 juta. Melihat hasil kotornya saja akan mengarahkanmu ke A.",
+        "evidence_quote": "Motivasi seseorang sebanding dengan potensi keuntungan yang bisa mereka simpan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah daerah, tanah dan alat kerja warga bisa disita kapan saja. Menurut pemikiran laissez-faire, apa yang akan terjadi pada ekonomi daerah itu?",
+        "options": [
+          "Warga merawat tanah bersama supaya sulit disita",
+          "Warga giat berinovasi agar cepat balik modal",
+          "Warga menabung lebih banyak untuk berjaga-jaga",
+          "Warga hidup pas-pasan dari hasil hari ke hari"
+        ],
+        "answer_index": 3,
+        "explanation": "Menurut pemikiran ini, tanpa kepastian hukum atas hak milik, alasan untuk menabung atau berinvestasi hilang, dan ekonomi terjebak dalam kondisi subsisten. Menabung untuk berjaga-jaga terdengar masuk akal, tetapi berlawanan dengan alasan tersebut.",
+        "evidence_quote": "Tanpa kepastian hukum atas hak milik, ekonomi akan terjebak dalam kondisi subsisten",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menjual sepeda bekasnya seharga Rp700.000 dan pembelinya setuju tanpa paksaan. Apa yang tersirat dari transaksi itu dalam pandangan laissez-faire?",
+        "options": [
+          "Nilai sepeda itu tepat Rp700.000 bagi keduanya",
+          "Keduanya memberi nilai yang berbeda pada sepeda itu",
+          "Si penjual menilai sepedanya lebih dari Rp700.000",
+          "Untung si pembeli sama besar dengan rugi si penjual"
+        ],
+        "answer_index": 1,
+        "explanation": "Transaksi sukarela terjadi saat kedua pihak merasa untung. Penjual lebih menghargai uangnya, pembeli lebih menghargai sepedanya. Jika nilainya persis sama bagi keduanya, tidak ada yang merasa diuntungkan.",
+        "evidence_quote": "sebuah transaksi hanya terjadi jika **kedua belah pihak merasa diuntungkan**",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pemilik kios dan penyewa sama-sama mau bekerja sama. Dinas lalu menentukan besar sewa yang wajib mereka pakai. Komponen kebebasan berkontrak mana yang paling langsung terganggu?",
+        "options": [
+          "Kejelasan hukum",
+          "Otonomi kehendak",
+          "Dinamika harga",
+          "Akumulasi modal"
+        ],
+        "answer_index": 2,
+        "explanation": "Harga semestinya lahir dari kesepakatan, tanpa keputusan birokrat. Otonomi kehendak menyangkut paksaan untuk bekerja atau menjual, padahal kedua pihak di sini memang mau bertransaksi.",
+        "evidence_quote": "Harga ditentukan oleh kesepakatan, dan birokrat tidak ikut memutuskannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang buruh menerima upah rendah karena hanya ada satu pabrik di kotanya. Ada usul agar pemerintah turun tangan. Bagaimana pendukung laissez-faire biasanya menanggapi usul itu?",
+        "options": [
+          "Campur tangan boleh dilakukan sampai muncul pabrik pesaing",
+          "Kontraknya perlu disahkan pihak ketiga supaya tetap sukarela",
+          "Campur tangan akan mengurangi pilihan buruh di kemudian hari",
+          "Campur tangan percuma karena upah sudah mengikuti mutu kerja"
+        ],
+        "answer_index": 2,
+        "explanation": "Ini tanggapan para pendukungnya terhadap soal keterbatasan pilihan, dan orang boleh tidak sependapat. Mutu kerja tidak menjadi alasannya, sebab dalam pandangan ini harga ditentukan oleh kesepakatan kedua pihak.",
+        "evidence_quote": "Pendukung Laissez-faire berpendapat bahwa intervensi pemerintah justru mempersempit pilihan tersebut di masa depan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penemu merundingkan gaji dengan dua teknisi. Setahun kemudian ia menyimpan labanya untuk membangun pabrik lebih besar. Pilar mana yang bekerja pada kedua langkah itu, secara berurutan?",
+        "options": [
+          "Kebebasan berkontrak, lalu hak properti",
+          "Kebebasan berkontrak pada kedua langkah",
+          "Hak properti, lalu kebebasan berkontrak",
+          "Hak properti pada kedua langkah"
+        ],
+        "answer_index": 0,
+        "explanation": "Gaji yang disetujui bersama adalah kesepakatan sukarela. Laba yang disimpan untuk pabrik adalah hasil milik sendiri yang ia tentukan pemakaiannya. Kedua pilar bergantian menopang satu siklus usaha.",
+        "evidence_quote": "Keuntungan yang diperoleh disimpan oleh penemu untuk membangun pabrik yang lebih besar (**Hak Properti**).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah negara berhenti menindak pembajakan perangkat lunak. Dari sudut pandang hak properti, apa yang paling terancam?",
+        "options": [
+          "Persaingan harga di antara toko aplikasi",
+          "Kebebasan pengguna memilih aplikasi",
+          "Kesempatan pekerja lepas mencari klien",
+          "Kesediaan perusahaan membiayai riset"
+        ],
+        "answer_index": 3,
+        "explanation": "Kode program termasuk kekayaan intelektual, sebuah bentuk hak properti. Kepastian bahwa kode tidak boleh dibajak memungkinkan perusahaan menanam dana besar untuk riset dan pengembangan.",
+        "evidence_quote": "memungkinkan mereka menginvestasikan miliaran dolar untuk riset dan pengembangan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pemilik kebun mengalirkan air buangan ke lahan sebelah tanpa izin, dengan alasan kebebasan individu. Bagaimana laissez-faire memandang alasannya?",
+        "options": [
+          "Tepat, selama kebunnya menjadi lebih produktif",
+          "Keliru, karena lahan sebelah di luar kepemilikannya",
+          "Keliru, karena kebebasan perlu izin tertulis pemerintah",
+          "Tepat, selama belum ada aturan yang melarangnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebebasan individu berlaku di ruang lingkup milik sendiri dan lewat kesepakatan damai dengan orang lain. Bebas melakukan apa saja adalah anarki. Yang kurang di sini adalah persetujuan tetangganya.",
+        "evidence_quote": "berlaku di dalam ruang lingkup kepemilikan sendiri dan lewat kesepakatan damai dengan orang lain",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_peran-terbatas-pemerintah.html": [
+      {
+        "question": "Tindakan mana yang sudah melewati batas \"negara penjaga malam\"?",
+        "options": [
+          "Menyubsidi pabrik tekstil supaya tidak tutup",
+          "Memaksa pembeli memenuhi kontrak yang ia langgar",
+          "Mengejar kelompok yang menjarah gudang pabrik",
+          "Mengadili pedagang yang memalsukan isi kemasan"
+        ],
+        "answer_index": 0,
+        "explanation": "Negara penjaga malam melindungi orang dari paksaan, pencurian, penipuan, dan pelanggaran kontrak. Menyubsidi industri tertentu dianggap distorsi yang merusak efisiensi pasar.",
+        "evidence_quote": "misalnya dengan mengatur harga atau mensubsidi industri tertentu, hal itu dianggap sebagai distorsi",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah poster menulis \"Pemerintah yang terbaik adalah yang paling sedikit memerintah\" dengan nama Thomas Jefferson di bawahnya. Catatan mana yang tepat?",
+        "options": [
+          "Bentuk tertuanya terlacak ke pengantar sebuah majalah",
+          "Kalimat itu ringkasan Adam Smith tentang tugas negara",
+          "Kalimat itu dari Jefferson dan disimpan di Monticello",
+          "Kalimat itu pertama kali muncul dalam esai Thoreau"
+        ],
+        "answer_index": 0,
+        "explanation": "Ensiklopedia Monticello mencatatnya sebagai kutipan palsu Jefferson. Bentuk tertua yang diketahui muncul pada 1837 di sebuah majalah. Thoreau memakainya belakangan, dalam esai tahun 1849.",
+        "evidence_quote": "Bentuk tertua yang diketahui muncul pada 1837 dalam pengantar majalah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa pendukung peran terbatas tetap menerima belanja negara untuk militer?",
+        "options": [
+          "Militer mengawasi pedagang supaya harga tetap wajar",
+          "Investasi dan perdagangan butuh negara yang aman",
+          "Belanja militer membuka pesanan bagi industri lokal",
+          "Militer yang kuat melindungi produsen dari pesaing asing"
+        ],
+        "answer_index": 1,
+        "explanation": "Keamanan dipandang sebagai barang publik. Tanpa rasa aman, investasi tidak masuk dan perdagangan terhenti. Memberi pesanan ke industri atau menahan pesaing berarti ikut mengatur ekonomi.",
+        "evidence_quote": "Jika negara tidak aman, investasi tidak akan masuk, dan perdagangan akan terhenti.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah negara aman dari serangan dan jalannya mulus, tetapi putusan pengadilannya jarang dijalankan. Apa akibatnya bagi pasar?",
+        "options": [
+          "Orang tetap saling percaya karena wilayahnya aman",
+          "Orang ragu berdagang karena biaya angkutnya tinggi",
+          "Orang tetap saling percaya karena pasar mengatur diri",
+          "Orang ragu mengikat janji dagang dengan pihak lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Kepercayaan digambarkan sebagai fungsi dari penegakan hukum: jika hukum tidak ditegakkan, kepercayaan pasar runtuh. Tentara dan jalan yang baik adalah tugas lain yang tidak menggantikannya.",
+        "evidence_quote": "maka kepercayaan pasar akan runtuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Proyek mana yang paling cocok dengan tugas ketiga pemerintah menurut Adam Smith?",
+        "options": [
+          "Toko serba ada milik negara di kota yang padat penduduk",
+          "Gudang beras negara untuk menahan harga agar tetap murah",
+          "Jembatan yang berguna luas tetapi tidak dilirik investor",
+          "Jalan tol ramai yang sudah diperebutkan para investor"
+        ],
+        "answer_index": 2,
+        "explanation": "Tugas ketiga mencakup prasarana yang bermanfaat bagi masyarakat luas, sedangkan untungnya terlalu kecil atau tidak langsung bagi swasta. Gudang penahan harga dan toko negara ikut mengatur atau bersaing di pasar.",
+        "evidence_quote": "karena keuntungan yang tidak langsung atau terlalu kecil bagi individu, tetapi bermanfaat bagi masyarakat luas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Kalau setiap rugi selalu ditolong, pengelola pabrik malas mencari cara baru.\" Argumen pendukung laissez-faire mana yang dipakai kalimat ini?",
+        "options": [
+          "Hilangnya inisiatif",
+          "Persaingan tidak sehat",
+          "Ketidakefisienan birokrasi",
+          "Pelanggaran kebebasan"
+        ],
+        "answer_index": 0,
+        "explanation": "Argumen ini menyoroti insentif: terlalu banyak bantuan dianggap mengurangi dorongan berinovasi dan bekerja keras. Ketidakefisienan membahas birokrasi yang lebih lambat dan boros daripada swasta.",
+        "evidence_quote": "Jika pemerintah terlalu banyak membantu, individu dan perusahaan kehilangan insentif untuk berinovasi dan bekerja keras.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam perumpamaan pemerintah sebagai tukang kebun, tindakan mana yang sama dengan mencabut gulma?",
+        "options": [
+          "Menutup usaha yang kalah bersaing",
+          "Membangun jalan ke kawasan industri",
+          "Menghukum pelaku penipuan dagang",
+          "Menentukan usaha yang harus tumbuh"
+        ],
+        "answer_index": 2,
+        "explanation": "Mencabut gulma melambangkan penegakan hukum, dan membangun jalan lebih mirip menyirami tanaman. Usaha yang kalah bersaing dibiarkan menurut pasar. Menentukan mana yang tumbuh adalah cara kerja pemahat.",
+        "evidence_quote": "mencabut gulma (penegakan hukum), lalu membiarkan tanaman tumbuh sesuai kodratnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemerintah mematok harga beras di bawah harga pasar supaya warga terbantu. Akibat apa yang dikhawatirkan pendukung laissez-faire?",
+        "options": [
+          "Beras impor kalah bersaing dengan beras lokal",
+          "Beras makin sulit ditemukan di pasar",
+          "Pedagang berlomba menjual di bawah patokan",
+          "Beras menumpuk karena petani terlalu giat"
+        ],
+        "answer_index": 1,
+        "explanation": "Mereka berpendapat patokan harga merusak sinyal harga dan menyebabkan kelangkaan. Ini pandangan pendukung laissez-faire tentang pengaturan harga, terlepas dari niat baik kebijakannya.",
+        "evidence_quote": "Merusak sinyal harga dan menyebabkan kelangkaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Petugas pemerintah menguji timbangan pedagang di setiap pasar. Apakah ini sejalan dengan peran terbatas pemerintah?",
+        "options": [
+          "Sejalan, karena hasil ujinya dipakai untuk menentukan harga",
+          "Sejalan, karena ukuran yang seragam membuat transaksi adil",
+          "Bertentangan, karena ketelitian timbangan cukup dinilai pembeli",
+          "Bertentangan, karena pedagang kehilangan kebebasan memilih alat"
+        ],
+        "answer_index": 1,
+        "explanation": "Standar berat dan ukuran termasuk peran infrastruktur informasi yang mendasar: satu kilogram harus sama di semua pasar. Harga barangnya tetap diserahkan kepada penjual dan pembeli.",
+        "evidence_quote": "pemerintah memastikan bahwa 1 kilogram di pasar A sama dengan 1 kilogram di pasar B",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pulau dijadikan zona perdagangan bebas dengan tarif nol. Tugas apa yang masih dipegang pemerintah di sana?",
+        "options": [
+          "Menetapkan upah supaya investor berdatangan",
+          "Memberi modal awal bagi perusahaan pendatang",
+          "Memilih industri unggulan yang boleh masuk",
+          "Menjaga keamanan dan menyediakan pelabuhan"
+        ],
+        "answer_index": 3,
+        "explanation": "Di zona seperti ini pemerintah menghapus tarif dan regulasi ketat, lalu hanya menyediakan keamanan dan pelabuhan. Memilih industri, mengatur upah, dan memberi modal membawa pemerintah kembali ke tengah permainan.",
+        "evidence_quote": "pemerintah sengaja menghapus tarif dan regulasi ketat, hanya menyediakan keamanan dan pelabuhan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_mekanisme-persaingan-dan-efisiensi-pasar.html": [
+      {
+        "question": "Sebuah produsen kamera sedang untung besar, tetapi tetap mengucurkan dana riset. Penjelasan mana yang cocok dengan gambaran lomba lari tanpa garis finis?",
+        "options": [
+          "Begitu unggul, ia aman dari pesaing baru",
+          "Selagi untung, biaya riset terasa ringan",
+          "Begitu melambat, ia bisa disusul pesaing",
+          "Selagi untung, ia bisa menaikkan harga"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam lomba tanpa garis finis, pelari yang melambat akan disalip dan hadiahnya diambil. Keunggulan hari ini tidak memberi rasa aman, jadi produsen terdorong terus memperbaiki diri.",
+        "evidence_quote": "jika mereka melambat, pelari lain akan menyalip dan mengambil hadiahnya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Harga pasar sebuah tas Rp50.000. Perusahaan X menjual 100 tas dengan biaya Rp40.000 per tas. Perusahaan Y menjual 80 tas dengan biaya Rp35.000 per tas. Siapa yang labanya lebih besar?",
+        "options": [
+          "Y, dengan laba Rp1.200.000",
+          "Y, dengan laba Rp2.800.000",
+          "X, dengan laba Rp5.000.000",
+          "X, dengan laba Rp1.000.000"
+        ],
+        "answer_index": 0,
+        "explanation": "Laba adalah total pendapatan dikurangi total biaya. X: Rp5.000.000 dikurangi Rp4.000.000 sama dengan Rp1.000.000. Y: Rp4.000.000 dikurangi Rp2.800.000 sama dengan Rp1.200.000. Pendapatan X memang lebih besar, tetapi biayanya juga.",
+        "evidence_quote": "\\pi = \\text{TR} - \\text{TC}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang penjual jagung berada di pasar persaingan sempurna dan ingin labanya naik. Langkah mana yang paling mungkin berhasil?",
+        "options": [
+          "Menahan stok sampai harga pasar terdorong naik",
+          "Menaikkan harga sedikit di atas penjual lain",
+          "Mengurangi jagung yang terbuang saat diangkut",
+          "Memasang harga menurut biaya yang ia keluarkan"
+        ],
+        "answer_index": 2,
+        "explanation": "Di pasar seperti ini penjual adalah price taker, jadi ia tidak bisa menentukan harga sesuka hati. Yang bisa ia kendalikan adalah biayanya. Ketiga langkah lain bergantung pada kuasa atas harga.",
+        "evidence_quote": "produsen tidak bisa menentukan harga sesuka hati (mereka adalah *price takers*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perubahan mana di sebuah pabrik roti yang termasuk inovasi proses?",
+        "options": [
+          "Memakai oven baru yang memangkas waktu panggang",
+          "Menjual roti yang sama di gerai yang lebih ramai",
+          "Meluncurkan roti isi yang belum pernah ada di pasar",
+          "Memberi layanan tukar roti bila pembeli kecewa"
+        ],
+        "answer_index": 0,
+        "explanation": "Inovasi proses mengubah cara memproduksi barang, seperti robotika di pabrik. Roti isi yang benar-benar baru termasuk inovasi produk. Layanan tukar dan lokasi gerai tidak mengubah cara roti dibuat.",
+        "evidence_quote": "Menemukan cara baru memproduksi barang (misalnya, penggunaan robotika di pabrik).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ada yang khawatir perusahaan akan menindas pembeli jika pemerintah tidak ikut campur. Bagaimana teori laissez-faire menjawabnya?",
+        "options": [
+          "Perusahaan besar melindungi pembeli setianya",
+          "Arah pasar ditentukan pilihan pembeli",
+          "Pengusaha menahan diri karena hati nurani",
+          "Perusahaan terikat kesepakatan antarpengusaha"
+        ],
+        "answer_index": 1,
+        "explanation": "Jawaban teori ini adalah kedaulatan konsumen: pembeli yang menentukan arah pasar. Teori ini tidak bersandar pada kemurahan hati penjual, sesuai kutipan Smith tentang tukang daging dan tukang roti.",
+        "evidence_quote": "yaitu konsumen yang menentukan arah pasar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu pabrik sabun menemukan cara produksi yang lebih murah dan menurunkan harganya. Mengapa harga sabun merek lain kemudian ikut turun?",
+        "options": [
+          "Merek lain sepakat menyamakan harga di pasar",
+          "Merek lain berusaha supaya tidak kehilangan pembeli",
+          "Pabrik itu membagikan cara barunya ke merek lain",
+          "Pembeli mengurangi pemakaian sabun di rumah"
+        ],
+        "answer_index": 1,
+        "explanation": "Penurunan harga dipakai untuk merebut pangsa pasar. Pesaing lalu terpaksa ikut berinovasi atau menurunkan harga agar bertahan. Harga turun karena tekanan persaingan, tanpa perlu kesepakatan.",
+        "evidence_quote": "Pesaing kemudian dipaksa untuk ikut berinovasi atau menurunkan harga mereka agar tetap bertahan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pabrik membuat kaset pita dengan biaya sangat rendah dan tanpa bahan terbuang, padahal hampir tidak ada yang menginginkannya. Bagaimana menilai efisiensinya?",
+        "options": [
+          "Produksi dan alokasinya belum efisien",
+          "Produksi dan alokasinya sudah efisien",
+          "Produksinya efisien, alokasinya belum",
+          "Alokasinya efisien, produksinya belum"
+        ],
+        "answer_index": 2,
+        "explanation": "Biaya rendah tanpa pemborosan memenuhi efisiensi produksi. Efisiensi alokatif bertanya hal lain: apakah sumber daya dipakai untuk barang yang paling diinginkan masyarakat.",
+        "evidence_quote": "ketika sumber daya masyarakat dialokasikan untuk menghasilkan barang dan jasa yang paling diinginkan oleh masyarakat tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sekotak teh dijual Rp8.000, sedangkan biaya membuat satu kotak tambahan Rp5.000. Apakah syarat efisiensi alokatif dalam persaingan sempurna sudah terpenuhi?",
+        "options": [
+          "Sudah, karena produsen masih mendapat keuntungan",
+          "Belum, karena biaya marjinal mestinya di atas harga",
+          "Sudah, karena harga sudah menutup biaya marjinal",
+          "Belum, karena harga masih di atas biaya marjinal"
+        ],
+        "answer_index": 3,
+        "explanation": "Syaratnya adalah P = MC: harga sama dengan biaya marjinal, yaitu biaya memproduksi unit terakhir. Harga yang menutup biaya terdengar cukup, padahal selisih Rp3.000 menunjukkan keduanya belum bertemu.",
+        "evidence_quote": "yang dibayar konsumen sama dengan **Biaya Marjinal",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "SMS internasional dulu mahal, kini orang berkirim pesan hampir gratis lewat aplikasi. Dalam kacamata laissez-faire, apa yang membuka jalan bagi perubahan itu?",
+        "options": [
+          "Pengguna rela menerima fitur yang lebih sedikit",
+          "Operator seluler bekerja sama menekan biaya",
+          "Operator seluler diwajibkan menurunkan tarif",
+          "Pendatang baru bebas masuk dengan cara lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Pasar yang terbuka bagi inovasi memungkinkan WhatsApp, Telegram, dan Signal muncul dengan mengirim data lewat internet. Biayanya turun dan fiturnya justru bertambah, seperti panggilan video.",
+        "evidence_quote": "Karena pasar komunikasi terbuka bagi inovasi, muncullah aplikasi seperti WhatsApp, Telegram, dan Signal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah industri, mutu barang memburuk sementara harganya terus naik. Kemungkinan mana yang akan diperiksa lebih dulu oleh pendukung laissez-faire?",
+        "options": [
+          "Pembeli terlalu bebas berpindah dari merek ke merek",
+          "Produsen terlalu mementingkan keuntungannya sendiri",
+          "Persaingan antarprodusen berlangsung terlalu keras",
+          "Regulasi menghalangi pesaing baru untuk masuk"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam pandangan ini persaingan bebas mendorong barang terbaik dengan harga terendah. Jika hasilnya terbalik, yang dicurigai adalah hambatan masuk. Kepentingan diri produsen justru dianggap bisa diarahkan oleh persaingan.",
+        "evidence_quote": "apakah di industri tersebut terdapat persaingan bebas, ataukah ada hambatan masuk yang diciptakan oleh regulasi?",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_kritik-terhadap-sistem-laissez-faire.html": [
+      {
+        "question": "Dalam permainan Monopoly, semua pemain mulai dengan peluang yang sama. Lama-lama satu orang menguasai papan dan permainan selesai. Kritikus laissez-faire memakai gambaran ini untuk menunjukkan apa?",
+        "options": [
+          "Persaingan tanpa batas dapat menghabiskan persaingan itu sendiri",
+          "Persaingan yang bebas memberi hasil setara bila peluang awalnya sama",
+          "Persaingan tanpa modal awal yang setara sudah timpang sejak mulai",
+          "Persaingan yang panjang menekan pemenang untuk menurunkan harga sewa"
+        ],
+        "answer_index": 0,
+        "explanation": "Pemain yang menang menyingkirkan yang lain sampai tidak ada lagi lawan. Kritikus khawatir laissez-faire yang ekstrem juga menghilangkan kompetisi yang menggerakkannya. Dalam permainan itu, peluang awal yang sama tidak menjamin hasil akhir yang setara.",
+        "evidence_quote": "Di akhir permainan, satu orang menguasai segalanya, dan permainan berakhir karena tidak ada lagi persaingan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah raksasa minuman menekan semua distributor agar menolak produk merek rintisan yang baru lahir. Dampak negatif monopoli mana yang paling tepat menggambarkan tindakan ini?",
+        "options": [
+          "Hambatan masuk ke pasar",
+          "Ketimpangan yang melebar",
+          "Harga jual yang tinggi",
+          "Inovasi yang terhenti"
+        ],
+        "answer_index": 0,
+        "explanation": "Kekuatan raksasa itu dipakai untuk mencegah pemain baru masuk ke pasar. Harga tinggi dan inovasi yang terhenti juga dampak monopoli, sedangkan tindakan di sini menutup jalan bagi pesaing baru.",
+        "evidence_quote": "Perusahaan raksasa dapat menggunakan kekuatannya untuk mencegah pemain baru (startup) masuk ke pasar.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah jaringan toko roti menjual sangat murah sampai dua toko pesaing di kota itu tutup. Langkah lanjutan mana yang melengkapi pola predatory pricing?",
+        "options": [
+          "Harga disamakan dengan toko lain di kota tetangga",
+          "Harga dinaikkan kembali setelah pesaing tidak ada",
+          "Harga diturunkan lagi supaya pemasok ikut tertekan",
+          "Harga murah dipertahankan supaya pembeli tetap setia"
+        ],
+        "answer_index": 1,
+        "explanation": "Pola ini punya dua tahap: harga ditekan secara ekstrem untuk membangkrutkan pesaing, lalu dinaikkan setelah pesaing tumbang. Harga yang terus murah belum memenuhi tahap kedua.",
+        "evidence_quote": "menurunkan harga secara ekstrem untuk membangkrutkan pesaing, lalu menaikkannya kembali setelah pesaing tumbang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pembela pasar bebas berkata bahwa monopoli akan runtuh sendiri tanpa bantuan negara. Bagian mana dari kisah Standard Oil yang dipakai kritikus untuk membantahnya?",
+        "options": [
+          "Perusahaan itu tumbang akibat perang harga dari pesaingnya",
+          "Perusahaan itu melepas kilangnya sendiri karena rugi terus-menerus",
+          "Perusahaan itu dipecah lewat perintah Mahkamah Agung AS",
+          "Perusahaan itu menguasai kilang berkat izin khusus dari negara"
+        ],
+        "answer_index": 2,
+        "explanation": "Standard Oil sempat menguasai hampir 90% kilang minyak di AS, dan pemecahannya terjadi lewat campur tangan hukum. Kritikus melihatnya sebagai tanda bahwa pasar tidak selalu bisa menyembuhkan diri dari monopoli.",
+        "evidence_quote": "Kasus ini membuktikan bahwa pasar tidak selalu bisa menyembuhkan dirinya sendiri dari praktik monopoli.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kritikus memakai Efek Matius untuk menjelaskan mengapa orang yang mulai dari nol sering tertahan di upah rendah. Apa penjelasan mereka?",
+        "options": [
+          "Ia menanggung pajak progresif yang lebih berat dari orang kaya",
+          "Ia bergantung pada jaring pengaman sosial dari pemerintah",
+          "Ia menghabiskan upahnya untuk investasi teknologi yang gagal",
+          "Ia lemah saat menawar upah dengan pemilik modal besar"
+        ],
+        "answer_index": 3,
+        "explanation": "Menurut kritik ini, pemilik modal dapat berinvestasi pada teknologi dan pendidikan yang lebih baik, sedangkan orang tanpa modal tidak punya daya tawar. Pajak progresif dan jaring pengaman sosial justru disebut sebagai penahan ketimpangan.",
+        "evidence_quote": "Mereka yang mulai dari nol sering kali terjebak dalam upah rendah karena tidak memiliki daya tawar di hadapan pemilik modal besar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah negara, total kekayaan terus naik, tetapi toko-toko biasa makin sepi pembeli dan ekonomi mulai goyah. Bagaimana para kritikus laissez-faire menjelaskan keadaan ini?",
+        "options": [
+          "Modal mengalir ke usaha yang baru mulai, sehingga pembeli toko biasa berpindah ke sana",
+          "Pajak progresif memotong pendapatan atas, sehingga pembeli toko biasa berkurang",
+          "Pesaing baru terlalu banyak bermunculan, sehingga pembeli toko biasa terbagi-bagi",
+          "Kekayaan menumpuk pada sedikit orang, sehingga daya beli masyarakat luas turun"
+        ],
+        "answer_index": 3,
+        "explanation": "Menurut kritik ini, ketika sebagian kecil orang menguasai sebagian besar sumber daya, daya beli masyarakat luas menurun, dan pada akhirnya hal itu dapat memicu krisis. Modal dinilai cenderung mengalir kepada mereka yang sudah memilikinya.",
+        "evidence_quote": "Ketika sebagian kecil populasi menguasai sebagian besar sumber daya, daya beli masyarakat luas akan menurun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kejadian mana yang tergolong eksternalitas negatif?",
+        "options": [
+          "Pembeli kecewa karena ponsel yang baru ia bayar cepat rusak, tanpa ganti rugi",
+          "Warga sulit tidur karena bising bengkel di sebelah rumah, tanpa ganti rugi",
+          "Pemilik bengkel merugi karena pemasok menaikkan harga suku cadang",
+          "Montir bengkel mengeluh karena upah dalam kontraknya terlalu rendah"
+        ],
+        "answer_index": 1,
+        "explanation": "Eksternalitas negatif menimpa pihak ketiga yang berada di luar jual beli dan tidak mendapat kompensasi. Pembeli, pemasok, dan montir yang terikat kontrak semuanya berada di dalam transaksinya masing-masing.",
+        "evidence_quote": "Namun, sering kali ada pihak ketiga yang menanggung beban dari transaksi tersebut tanpa mendapatkan kompensasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pabrik tahu bahwa asapnya merugikan warga. Mengapa kritikus ragu pabrik itu akan memasang penyaring atas kemauan sendiri dalam laissez-faire murni?",
+        "options": [
+          "Penyaring membuat pabrik kalah dari pesaing yang sudah memasangnya",
+          "Penyaring menaikkan biaya dan memotong laba pabrik",
+          "Penyaring membuat harga pasar barangnya ikut jatuh",
+          "Penyaring membuat pabrik wajib mengganti rugi warga"
+        ],
+        "answer_index": 1,
+        "explanation": "Menurut kritik ini, perusahaan dalam laissez-faire murni tidak punya insentif finansial untuk mengurangi polusi. Kerugian warga ditanggung publik, sedangkan biaya penyaring masuk ke pembukuan pabrik.",
+        "evidence_quote": "perusahaan tidak memiliki insentif finansial untuk mengurangi polusi karena hal itu akan menambah biaya produksi dan mengurangi keuntungan mereka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada awal Revolusi Industri, banyak anak dipekerjakan di pabrik. Alasan apa yang disoroti para kritikus laissez-faire?",
+        "options": [
+          "Jumlah pekerja dewasa belum mencukupi kebutuhan",
+          "Keterampilan anak paling cocok untuk mesin baru",
+          "Upah anak paling murah dibanding pekerja lain",
+          "Undang-undang mewajibkan anak belajar bekerja"
+        ],
+        "answer_index": 2,
+        "explanation": "Kritikus menilai bahwa tanpa undang-undang ketenagakerjaan, pasar berujung pada pekerja anak, jam kerja 12 sampai 16 jam, dan lingkungan kerja berbahaya. Soal pekerja anak, yang mereka sorot adalah murahnya tenaga anak.",
+        "evidence_quote": "**Pekerja anak**, karena mereka adalah tenaga kerja yang paling murah.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah membaca kritik tentang monopoli, ketimpangan, polusi, dan eksploitasi, temanmu menyimpulkan bahwa para kritikus ingin pasar dihapus. Apa yang keliru dari kesimpulannya?",
+        "options": [
+          "Mereka meminta negara menetapkan harga, lalu pasar membagikan barangnya",
+          "Mereka meminta negara memegang industri besar, lalu pasar mengurus sisanya",
+          "Mereka meminta pasar dibingkai hukum dan etika, lalu tetap berjalan",
+          "Mereka meminta pasar dibebaskan dulu, lalu diatur setelah ekonomi maju"
+        ],
+        "answer_index": 2,
+        "explanation": "Kritik itu menekankan perlunya koridor hukum dan etika supaya manfaat pasar sampai ke orang banyak. Pasar itu sendiri tidak dianggap buruk.",
+        "evidence_quote": "agar manfaatnya sampai ke orang banyak dan tidak berhenti pada segelintir pemenang. Pasar itu sendiri tidak dianggap buruk.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_kegagalan-pasar-dan-perlunya-intervensi.html": [
+      {
+        "question": "Sebuah pabrik cat mengeluarkan biaya 40 per kaleng. Limbahnya menimbulkan kerugian 25 per kaleng bagi warga dan tidak diganti. Berapa biaya sosialnya, dan apa akibatnya pada jumlah produksi di pasar bebas?",
+        "options": [
+          "Biaya sosialnya 65, dan produksinya cenderung berlebih",
+          "Biaya sosialnya 65, dan produksinya cenderung kurang",
+          "Biaya sosialnya 25, dan produksinya cenderung berlebih",
+          "Biaya sosialnya 25, dan produksinya cenderung kurang"
+        ],
+        "answer_index": 0,
+        "explanation": "Biaya sosial adalah biaya privat ditambah biaya eksternal, jadi 40 + 25 = 65. Karena pabrik hanya menghitung 40, barang yang merusak lingkungan itu diproduksi melebihi tingkat yang efisien.",
+        "evidence_quote": "Produksi berlebih (*overproduction*) dari barang yang merusak lingkungan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pohon di halaman sebuah rumah ikut menyejukkan seluruh gang. Saat memutuskan berapa pohon yang ditanam, tiap pemilik rumah hanya menghitung manfaat bagi dirinya. Apa akibat yang diperkirakan?",
+        "options": [
+          "Jumlah pohon lebih sedikit daripada yang ideal bagi warga gang",
+          "Jumlah pohon tepat ideal karena tiap pemilik memilih yang terbaik",
+          "Jumlah pohon tepat ideal karena manfaat bagi tetangga itu gratis",
+          "Jumlah pohon lebih banyak daripada yang ideal bagi warga gang"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada eksternalitas positif, manfaat bagi individu lebih rendah daripada manfaat total bagi masyarakat, sehingga konsumsinya kurang dari tingkat ideal. Pilihan terbaik bagi satu orang belum tentu menghasilkan jumlah terbaik bagi semua.",
+        "evidence_quote": "Konsumsi yang kurang (*underconsumption*) dari tingkat ideal masyarakat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perpustakaan digital hanya bisa dibuka oleh pelanggan yang membayar. Seribu pelanggan dapat membaca buku yang sama pada saat yang sama. Layanan ini termasuk jenis barang apa?",
+        "options": [
+          "Barang pribadi",
+          "Sumber daya bersama",
+          "Barang publik",
+          "Barang klub"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang yang tidak membayar bisa dicegah masuk, jadi layanannya eksklusif. Pemakaian satu orang tidak mengurangi jatah orang lain, jadi sifatnya non-rivalitas, sama seperti TV kabel. Barang publik juga non-rivalitas, hanya saja sulit membatasi pemakainya.",
+        "evidence_quote": "**Barang Klub** (TV kabel, jalan tol)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Warga satu gang ditawari patungan untuk menyewa penjaga malam. Semua mengaku butuh, tetapi hampir tidak ada yang mau membayar. Sifat layanan mana yang membuat warga saling menunggu?",
+        "options": [
+          "Penjaga dapat memasang harga karena tidak ada pesaing",
+          "Rumah yang terjaga mengurangi jatah jaga rumah lain",
+          "Rumah yang tidak ikut membayar tetap ikut terjaga",
+          "Rumah yang tidak ikut membayar akan dilewati penjaga"
+        ],
+        "answer_index": 2,
+        "explanation": "Inilah masalah penumpang gelap: sulit mencegah orang menikmati layanan walaupun ia tidak membayar. Akibatnya semua menunggu pihak lain, dan layanan itu sulit disediakan oleh pasar bebas.",
+        "evidence_quote": "Semua orang menunggu pihak lain untuk membayar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pembeli laptop bekas tidak bisa membedakan barang bagus dan barang bermasalah, sehingga mereka hanya berani menawar murah. Apa yang cenderung terjadi berikutnya?",
+        "options": [
+          "Penjual laptop yang bagus menambah barangnya",
+          "Penjual laptop yang bermasalah memperbaiki barangnya",
+          "Penjual laptop yang bermasalah keluar dari pasar",
+          "Penjual laptop yang bagus keluar dari pasar"
+        ],
+        "answer_index": 3,
+        "explanation": "Harga yang rendah tidak sepadan bagi pemilik barang berkualitas, jadi merekalah yang pergi. Inilah seleksi merugikan, akibat penjual tahu cacat barangnya sedangkan pembeli tidak.",
+        "evidence_quote": "pembeli takut dan hanya bersedia menawar dengan harga murah, yang justru mengusir penjual mobil berkualitas baik keluar dari pasar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sejak sepedanya diasuransikan penuh terhadap pencurian, seseorang mulai malas mengunci sepeda itu. Apa nama gejala ini, dan apa tandanya?",
+        "options": [
+          "Moral hazard, karena ia menutupi cacat sepeda sebelum perjanjian",
+          "Moral hazard, karena sikapnya berubah setelah perjanjian berlaku",
+          "Adverse selection, karena sikapnya berubah setelah perjanjian berlaku",
+          "Adverse selection, karena ia menutupi cacat sepeda sebelum perjanjian"
+        ],
+        "answer_index": 1,
+        "explanation": "Moral hazard muncul setelah transaksi: orang cenderung kurang hati-hati karena kerugiannya ditanggung pihak lain. Adverse selection muncul sebelum transaksi, ketika satu pihak tidak tahu mutu yang sebenarnya.",
+        "evidence_quote": "cenderung kurang berhati-hati menjaga kesehatan karena tahu seluruh biaya ditanggung perusahaan asuransi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dibanding pasar persaingan sempurna, bagaimana monopoli menimbulkan deadweight loss (hilangnya kesejahteraan masyarakat)?",
+        "options": [
+          "Barang dibuat lebih banyak dan dijual lebih mahal",
+          "Barang dibuat lebih sedikit dan dijual lebih murah",
+          "Barang dibuat lebih sedikit dan dijual lebih mahal",
+          "Barang dibuat lebih banyak dan dijual lebih murah"
+        ],
+        "answer_index": 2,
+        "explanation": "Perusahaan yang memegang kekuatan pasar dapat menahan jumlah produksi dan menetapkan harga di atas biaya marginal. Produksi berlebih adalah ciri masalah lain, yaitu eksternalitas negatif.",
+        "evidence_quote": "hilangnya kesejahteraan masyarakat karena jumlah produksi ditahan lebih sedikit dan harga dipatok lebih mahal daripada pasar persaingan sempurna",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Permintaan suatu barang Qd = 100 − P dan penawarannya Qs = P. Pajak Pigovian 10 per unit mengubah penawaran menjadi Qs = P − 10. Berapa harga dan jumlah keseimbangan yang baru?",
+        "options": [
+          "Harga 45 dan jumlah 55 unit",
+          "Harga 60 dan jumlah 50 unit",
+          "Harga 55 dan jumlah 45 unit",
+          "Harga 60 dan jumlah 40 unit"
+        ],
+        "answer_index": 2,
+        "explanation": "Samakan keduanya: 100 − P = P − 10, sehingga P = 55 dan jumlahnya 45 unit. Sebelum pajak, harga dan jumlahnya sama-sama 50. Arahnya sesuai tujuan pajak Pigovian, yaitu menahan produksi berlebih.",
+        "evidence_quote": "Pasar mencapai keseimbangan ketika keduanya sama",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Krisis finansial 2008 dapat dibaca lewat dua jenis kegagalan pasar, walaupun penyebabnya masih diperdebatkan. Fakta mana yang menunjukkan informasi asimetris?",
+        "options": [
+          "Lembaga keuangan dinilai kurang diatur pemerintah",
+          "Pembeli instrumen investasi tidak paham risikonya",
+          "Bank raksasa yakin akan diselamatkan pemerintah",
+          "Bank raksasa berani mengambil risiko spekulatif"
+        ],
+        "answer_index": 1,
+        "explanation": "Informasi asimetris berarti satu pihak tahu lebih banyak daripada pihak lain dalam sebuah transaksi. Bank yang berani berspekulasi karena yakin akan diselamatkan adalah contoh moral hazard. Kurangnya regulasi termasuk bahan perdebatan tentang penyebab krisis.",
+        "evidence_quote": "yang tingkat risikonya tidak dipahami oleh pembeli",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aturan dibuat untuk memperbaiki pasar gula. Isinya ternyata disetir kepentingan politik, izinnya berbelit, dan pasar gula malah makin kacau. Istilah mana yang paling tepat untuk keadaan ini?",
+        "options": [
+          "Kegagalan pasar",
+          "Kegagalan pemerintah",
+          "Seleksi merugikan",
+          "Masalah penumpang gelap"
+        ],
+        "answer_index": 1,
+        "explanation": "Campur tangan negara juga bisa memperburuk distorsi pasar bila terhambat birokrasi atau ditunggangi kepentingan politik. Kegagalan pasar terjadi saat mekanisme harga gagal membagi sumber daya secara efisien, padahal di sini aturannya yang memperburuk keadaan.",
+        "evidence_quote": "Hambatan birokrasi dan kebijakan yang ditunggangi kepentingan politik kerap memperburuk distorsi pasar.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/09_perbandingan-laissez-faire-vs-intervensionisme.html": [
+      {
+        "question": "Intervensionisme memandang ekonomi seperti taman kota dengan pemerintah sebagai tukang kebunnya. Kebijakan mana yang paling sepadan dengan menyiram tanaman saat kemarau?",
+        "options": [
+          "Membatasi tugas negara pada keamanan",
+          "Memecah perusahaan yang memonopoli",
+          "Membiarkan upah turun saat resesi",
+          "Menambah belanja negara saat resesi"
+        ],
+        "answer_index": 3,
+        "explanation": "Menyiram saat kemarau berarti memberi dukungan ketika ekonomi sedang kering, seperti stimulus saat resesi. Memecah monopoli lebih cocok dengan mencabut gulma, sedangkan membiarkan upah turun adalah cara laissez-faire.",
+        "evidence_quote": "Tanpa tukang kebun (pemerintah) yang memangkas rumput, menyiram tanaman saat kemarau, dan mencabut gulma (monopoli)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Laissez-faire dikatakan mengutamakan kebebasan negatif. Ucapan pedagang mana yang paling mencerminkan kebebasan jenis ini?",
+        "options": [
+          "Jamin semua warga punya peluang usaha yang sama",
+          "Biarkan saya berdagang tanpa diganggu siapa pun",
+          "Lindungi saya dari resesi supaya usaha tetap jalan",
+          "Bantu saya dengan modal supaya bebas berdagang"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebebasan negatif berarti bebas dari gangguan. Permintaan modal, jaminan peluang, atau perlindungan dari resesi menuntut pihak lain berbuat sesuatu, dan itu lebih dekat dengan kesejahteraan kolektif dan stabilitas.",
+        "evidence_quote": "Laissez-faire mengutamakan **kebebasan negatif** (kebebasan dari gangguan)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemerintah menetapkan upah minimum. Mengapa kebijakan ini menyimpang dari gambaran ekonomi laissez-faire?",
+        "options": [
+          "Upah menjadi sama besar bagi semua pekerja di setiap bidang",
+          "Upah tidak lagi boleh dibayar di atas angka yang ditetapkan",
+          "Upah tidak lagi sepenuhnya mengikuti permintaan dan penawaran",
+          "Upah menjadi hasil tawar-menawar bebas pekerja dan pengusaha"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam laissez-faire, harga dan upah ditentukan sepenuhnya oleh suplai dan permintaan. Tawar-menawar bebas malah sejalan dengan gambaran itu, sedangkan upah minimum adalah pengaruh dari luar pasar.",
+        "evidence_quote": "| **Harga & Upah** | Ditentukan sepenuhnya oleh suplai dan permintaan. |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menurut Keynes, apa yang membuat pasar sulit bangkit sendiri pada masa depresi ekonomi?",
+        "options": [
+          "Upah terlalu rendah untuk menarik minat pekerja",
+          "Persaingan terlalu ketat untuk menghasilkan laba",
+          "Pasokan barang terlalu sedikit untuk memenuhi pasar",
+          "Permintaan terlalu lemah untuk menggerakkan ekonomi"
+        ],
+        "answer_index": 3,
+        "explanation": "Keynes menunjuk kurangnya permintaan sebagai penghambat: perusahaan takut berinvestasi dan masyarakat berhenti belanja. Karena itu ia melihat pengeluaran pemerintah sebagai penggerak yang tersisa.",
+        "evidence_quote": "pasar tidak bisa bangkit sendiri karena kurangnya permintaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Output dihitung dengan Y = C + I + G + (X − M). Konsumsi turun 30, investasi naik 10, sedangkan ekspor dan impor sama-sama turun 10. Berapa perubahan G agar output kembali seperti semula?",
+        "options": [
+          "Naik 10",
+          "Naik 40",
+          "Naik 20",
+          "Naik 30"
+        ],
+        "answer_index": 2,
+        "explanation": "Konsumsi dan investasi bersama-sama turun 20. Ekspor neto tidak berubah karena X dan M turun sama besar, jadi G perlu naik 20. Jawaban 30 muncul bila penurunan impor lupa dihitung.",
+        "evidence_quote": "output ekonomi ($Y$) ditentukan oleh formula berikut",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Saat resesi, seorang ekonom berhaluan laissez-faire menolak tindakan drastis dan membiarkan upah turun. Apa harapannya?",
+        "options": [
+          "Perusahaan kembali untung karena pajaknya ikut turun",
+          "Perusahaan kembali merekrut karena tenaga kerja murah",
+          "Pemerintah lebih leluasa memberi stimulus ke pasar",
+          "Pekerja lebih rajin belanja karena harga barang turun"
+        ],
+        "answer_index": 1,
+        "explanation": "Logikanya, upah yang turun membuat perusahaan mulai merekrut lagi secara alami. Pemotongan pajak dan stimulus termasuk cara Keynesian, sedangkan jalur laissez-faire berisiko lama dan menimbulkan penderitaan berat.",
+        "evidence_quote": "Biarkan upah turun hingga tenaga kerja menjadi murah kembali, sehingga perusahaan mulai merekrut lagi secara alami.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah negara menangani resesi dengan belanja infrastruktur besar-besaran, tetapi pengelolaannya buruk. Risiko mana yang melekat pada pendekatan ini?",
+        "options": [
+          "Persaingan hilang dan satu perusahaan menguasai pasar",
+          "Uang tersedot dari pasar dan daya beli merosot",
+          "Upah jatuh dan pengangguran bertahan bertahun-tahun",
+          "Utang negara menumpuk dan harga-harga naik"
+        ],
+        "answer_index": 3,
+        "explanation": "Stimulus fiskal menyuntikkan uang ke pasar, dan tanpa pengelolaan yang baik utang serta inflasi dapat membengkak. Upah yang jatuh dan pemulihan bertahun-tahun adalah risiko jalur laissez-faire.",
+        "evidence_quote": "Dapat menyebabkan utang negara membengkak dan inflasi jika tidak dikelola dengan baik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah negara mendorong kepemilikan swasta dan kompetisi, sekaligus punya jaminan sosial dan aturan anti-monopoli. Prinsip mana yang menjelaskan gabungan ini?",
+        "options": [
+          "Pasar dijalankan selama bisa, negara masuk bila diperlukan",
+          "Pasar dan negara masing-masing memegang separuh tiap sektor",
+          "Pasar berlaku saat ekonomi tumbuh, negara berlaku saat resesi",
+          "Negara dijalankan selama bisa, pasar masuk bila kas negara habis"
+        ],
+        "answer_index": 0,
+        "explanation": "Ini ciri ekonomi campuran yang dipakai kebanyakan negara modern. Unsur pasar dan unsur intervensi berjalan bersama, jadi jaminan sosial dan aturan anti-monopoli tidak menunggu resesi datang.",
+        "evidence_quote": "\"Pasar jika memungkinkan, negara jika diperlukan.\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama pandemi COVID-19 muncul banyak usulan ekonomi. Usulan mana yang paling dekat dengan sisi laissez-faire?",
+        "options": [
+          "Usaha tetap buka dan mencari cara baru beroperasi sendiri",
+          "Usaha tutup sementara dan negara mendanai riset vaksin",
+          "Usaha tetap buka dengan gaji karyawan ditanggung negara",
+          "Usaha tutup sementara dan pemiliknya diberi bantuan tunai"
+        ],
+        "answer_index": 0,
+        "explanation": "Sebagian pihak saat itu berpendapat pasar akan beradaptasi tanpa bantuan negara. Subsidi gaji, bantuan tunai, dan pendanaan riset vaksin termasuk intervensi, dan jalan itulah yang dipilih hampir semua negara.",
+        "evidence_quote": "bisnis harus tetap buka dan pasar akan beradaptasi dengan cara baru untuk beroperasi tanpa bantuan negara",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah debat, argumen mana yang paling mungkin diajukan pendukung intervensionisme?",
+        "options": [
+          "Sumber daya sebaiknya mengalir ke tempat paling menguntungkan",
+          "Persaingan yang ketat memaksa perusahaan mencari cara baru",
+          "Orang yang kalah bersaing tetap perlu mendapat layanan dasar",
+          "Keputusan ekonomi sebaiknya lepas dari pertimbangan politik"
+        ],
+        "answer_index": 2,
+        "explanation": "Pendukung intervensionisme menonjolkan keadilan dan stabilitas, termasuk tersedianya kesehatan dan pendidikan. Inovasi lewat kompetisi dan alokasi tanpa pertimbangan politik adalah keunggulan yang dikaitkan dengan laissez-faire.",
+        "evidence_quote": "Memastikan kebutuhan dasar (kesehatan, pendidikan) tersedia bagi mereka yang kalah dalam kompetisi pasar.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/10_penerapan-historis-era-revolusi-industri.html": [
+      {
+        "question": "Pada 1846 Inggris menghapus Corn Laws. Kelompok mana yang paling mungkin merasa dirugikan oleh keputusan itu?",
+        "options": [
+          "Pedagang pengimpor gandum",
+          "Pemilik pabrik di kota industri",
+          "Petani gandum di dalam negeri",
+          "Buruh pabrik pembeli makanan"
+        ],
+        "answer_index": 2,
+        "explanation": "Undang-undang itu mengenakan tarif tinggi pada gandum impor untuk melindungi petani lokal, jadi penghapusannya mencabut perlindungan mereka. Pendukung pasar bebas berargumen bahwa pekerja industri akan mendapat makanan lebih murah.",
+        "evidence_quote": "mengenakan tarif tinggi pada impor gandum untuk melindungi petani lokal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pola dagang Inggris setelah Corn Laws dihapus dianggap contoh keunggulan komparatif. Seperti apa pola itu?",
+        "options": [
+          "Membuat pangan dan barang pabrik untuk pasar sendiri",
+          "Membeli pangan dari luar dan menjual barang pabrik",
+          "Menjual pangan ke luar dan membeli barang pabrik",
+          "Menjual pangan dan barang pabrik ke luar sekaligus"
+        ],
+        "answer_index": 1,
+        "explanation": "Inggris beralih menjadi negara industri: makanan murah didatangkan dari luar, sedangkan barang manufaktur diekspor. Negara itu tidak berusaha membuat semuanya sendiri.",
+        "evidence_quote": "mengimpor makanan murah dan mengekspor barang manufaktur",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengusaha tekstil Inggris berlomba memasang mesin secara besar-besaran. Keadaan apa yang melatarbelakanginya?",
+        "options": [
+          "Upah minimum membuat buruh makin mahal",
+          "Negara menanggung harga mesin yang baru",
+          "Standar produksi masih sangat sedikit diatur",
+          "Undang-undang mewajibkan pemakaian mesin"
+        ],
+        "answer_index": 2,
+        "explanation": "Mekanisasi massal berlangsung saat aturan produksi masih sangat minim dan upah minimum belum ada. Pemerintah saat itu dianggap sebaiknya menjauh dari kemudi industri.",
+        "evidence_quote": "Dengan aturan yang masih sangat minim mengenai standar produksi dan tanpa upah minimum",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kereta api transkontinental AS sering dipakai sebagai contoh hasil kompetisi swasta. Fakta mana yang menunjukkan bahwa pemerintah tetap ikut berperan?",
+        "options": [
+          "Pemerintah menghibahkan tanah untuk jalurnya",
+          "Pemerintah membatasi jumlah perusahaan kereta",
+          "Pemerintah mengoperasikan sebagian keretanya",
+          "Pemerintah menetapkan tarif tiket penumpangnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Operasi dan pengembangan jalur sebagian besar diserahkan kepada swasta, tetapi pemerintah memberi hibah tanah. Jadi, kisah ini tidak sepenuhnya lepas dari peran negara.",
+        "evidence_quote": "Meskipun pemerintah memberikan hibah tanah, operasi dan pengembangan jalur kereta api sebagian besar diserahkan kepada kompetisi swasta.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Laissez-faire diibaratkan kebun yang tidak dipangkas. Oksigennya melimpah, tetapi tanaman kecil di bawah sulit mendapat cahaya. Keadaan ekonomi mana yang sepadan?",
+        "options": [
+          "Ekonomi tumbuh lambat, sedangkan usaha kecil sulit berkembang",
+          "Ekonomi tumbuh pesat, sedangkan usaha kecil sulit berkembang",
+          "Ekonomi tumbuh lambat, sedangkan perusahaan besar sulit bertahan",
+          "Ekonomi tumbuh pesat, sedangkan perusahaan besar sulit bertahan"
+        ],
+        "answer_index": 1,
+        "explanation": "Oksigen melambangkan pertumbuhan ekonomi, dan tanaman terkuat melambangkan perusahaan paling efisien yang mendominasi sinar matahari. Dalam kebun ini tidak ada tukang kebun, yaitu pemerintah, yang memangkas.",
+        "evidence_quote": "Kebun menghasilkan oksigen (pertumbuhan ekonomi) yang melimpah, tetapi tanaman kecil di bawahnya kesulitan mendapatkan cahaya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Temanmu berkata, \"PDB per kapita melonjak pada era Gilded Age, jadi hidup semua penduduknya ikut membaik.\" Apa kelemahan kesimpulan ini?",
+        "options": [
+          "Angka rata-rata hanya mencatat upah buruh yang bekerja di pabrik",
+          "Angka rata-rata hanya mencatat pendapatan para pemilik pabrik",
+          "Angka rata-rata naik karena jam kerja buruh makin dipersingkat",
+          "Angka rata-rata bisa naik saat kekayaan menumpuk di tangan 1% warga"
+        ],
+        "answer_index": 3,
+        "explanation": "PDB per kapita memang melonjak, tetapi pada masa yang sama kekayaan terkonsentrasi pada 1% populasi. Angka rata-rata tidak memperlihatkan pembagian itu. Jam kerja saat itu juga panjang, mencapai 14 sampai 16 jam sehari.",
+        "evidence_quote": "Kekayaan terkonsentrasi pada 1% populasi (*Gilded Age*).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pertumbuhan era Revolusi Industri dapat dibaca lewat fungsi Cobb-Douglas, dengan A teknologi, K modal, dan L tenaga kerja. Faktor mana yang disebut melonjak karena laba tidak dipajaki?",
+        "options": [
+          "Teknologi (A) dan tenaga kerja (L)",
+          "Teknologi (A) dan modal (K)",
+          "Modal (K) dan tenaga kerja (L)",
+          "Modal (K) dan porsi modal (α)"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam penjelasan ini, laba yang tidak dipotong pajak menumpuk, lalu mendorong teknologi dan modal naik drastis. Lapangan kerja memang terbuka luas, tetapi kenaikan L tidak dikaitkan dengan akumulasi laba itu.",
+        "evidence_quote": "meningkat drastis akibat akumulasi laba yang tidak dipajaki",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah usaha punya modal 100 dan laba 20% per tahun. Laba dipotong pajak 50%, lalu seluruh sisanya ditanam kembali. Berapa modalnya setelah 2 tahun?",
+        "options": [
+          "121",
+          "120",
+          "140",
+          "144"
+        ],
+        "answer_index": 0,
+        "explanation": "Pertumbuhan setelah pajak adalah 20% × (1 − 0,5) = 10% per tahun. Modalnya menjadi 100 × 1,1 × 1,1 = 121. Hasil 144 berlaku bila laba tidak dipajaki, sedangkan 120 lupa bahwa laba tahun pertama ikut berkembang.",
+        "evidence_quote": "laba dipotong pajak 35% sebelum sisanya diinvestasikan kembali",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah hitungan 10 tahun memperlihatkan modal tanpa pajak tumbuh dari 100 menjadi 619,17, sedangkan dengan pajak 35% hanya 339,46. Mengapa hitungan ini belum membuktikan penyebab kemajuan industri abad ke-19?",
+        "options": [
+          "Angkanya memakai laba dan seharusnya memakai jumlah pekerja",
+          "Angkanya mencakup 10 tahun dan era industri jauh lebih panjang",
+          "Angkanya dari Inggris dan belum dibandingkan dengan Amerika",
+          "Angkanya rekaan dan hanya menunjukkan logika penumpukan modal"
+        ],
+        "answer_index": 3,
+        "explanation": "Modal awal, laba, dan pajaknya adalah angka ilustrasi, jadi hasilnya memperlihatkan cara modal menumpuk tanpa menjadi bukti sejarah. Memperpanjang tahunnya pun tidak mengubah angka rekaan menjadi data.",
+        "evidence_quote": "Karena angkanya rekaan, hitungan ini hanya memperlihatkan logikanya dan belum membuktikan apa pun tentang sejarah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perlakuan pemerintah apa yang sama-sama dialami zona ekonomi khusus seperti Batam dan industri internet tahun 1990-an?",
+        "options": [
+          "Aturan dibuat longgar supaya usaha masuk dan tumbuh",
+          "Aturan dibuat ketat supaya usaha merasa terlindungi",
+          "Tarif impor dinaikkan supaya usaha lokal bertahan",
+          "Modal negara disuntikkan supaya usaha cepat tumbuh"
+        ],
+        "answer_index": 0,
+        "explanation": "Di zona ekonomi khusus, regulasi diperlonggar demi menarik investasi. Pada masa awal internet, pemerintah meminimalkan regulasi sehingga perusahaan seperti Google dan Amazon punya ruang untuk tumbuh.",
+        "evidence_quote": "tempat regulasi diperlonggar demi menarik investasi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_neoliberalisme-dan-relevansi-modern.html": [
+      {
+        "question": "Sebuah negara memperketat hukum paten dan menandatangani perjanjian dagang internasional. Mengapa langkah ini lebih dekat ke neoliberalisme daripada ke laissez-faire klasik?",
+        "options": [
+          "Negara giat membentuk dan menjaga pasar",
+          "Negara mengambil alih produksi dari swasta",
+          "Negara mundur agar pasar tumbuh alami",
+          "Negara menahan persaingan dari luar negeri"
+        ],
+        "answer_index": 0,
+        "explanation": "Laissez-faire klasik meminta negara mundur dan membiarkan pasar tumbuh sendiri. Neoliberalisme memberi negara tugas aktif untuk menciptakan dan melindungi pasar, tanpa mengambil alih produksinya.",
+        "evidence_quote": "Negara harus secara aktif menciptakan dan melindungi pasar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pemerintah menurunkan bea masuk, menyederhanakan izin usaha, dan menjual perusahaan listrik negara ke swasta. Pilar neoliberalisme mana yang belum dijalankan?",
+        "options": [
+          "Liberalisasi perdagangan",
+          "Deregulasi",
+          "Privatisasi",
+          "Austerity"
+        ],
+        "answer_index": 3,
+        "explanation": "Austerity berarti memotong belanja pemerintah, terutama bantuan sosial, untuk mengurangi utang. Bea masuk yang turun adalah liberalisasi perdagangan, izin yang disederhanakan adalah deregulasi, dan penjualan perusahaan listrik adalah privatisasi.",
+        "evidence_quote": "Memotong anggaran belanja pemerintah (terutama bantuan sosial) untuk mengurangi utang negara dan menstabilkan mata uang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Para pendukung privatisasi ingin mengalihkan perusahaan air milik negara ke swasta. Keyakinan apa yang mendasari usulan mereka?",
+        "options": [
+          "Swasta mematuhi aturan dengan lebih disiplin",
+          "Swasta mengelola aset dengan lebih efisien",
+          "Swasta melaporkan keuangan dengan lebih terbuka",
+          "Swasta membagi layanan dengan lebih merata"
+        ],
+        "answer_index": 1,
+        "explanation": "Pendukungnya percaya sektor swasta lebih efisien daripada negara. Soal pemerataan justru menjadi bahan kritik, misalnya ketika kelompok yang tidak mampu sulit menjangkau layanan yang dikelola pasar.",
+        "evidence_quote": "dengan keyakinan bahwa sektor swasta lebih efisien daripada negara",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Margaret Thatcher dan Ronald Reagan dikenal sebagai tokoh utama neoliberalisme pada 1980-an. Pasangan kebijakan mana yang mereka jalankan?",
+        "options": [
+          "Pajak kelompok kaya dipotong dan serikat buruh dibatasi",
+          "Pajak kelompok kaya dinaikkan dan serikat buruh diperkuat",
+          "Pajak kelompok kaya dinaikkan dan serikat buruh dibatasi",
+          "Pajak kelompok kaya dipotong dan serikat buruh diperkuat"
+        ],
+        "answer_index": 0,
+        "explanation": "Pemotongan pajak bagi kelompok kaya dikaitkan dengan teori trickle-down economics. Pada saat yang sama, keduanya membatasi kekuatan serikat buruh.",
+        "evidence_quote": "Mereka memangkas pajak bagi kelompok kaya melalui teori *trickle-down economics* dan membatasi kekuatan serikat buruh.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Luas antara garis kesetaraan sempurna dan kurva Lorenz adalah A, dan luas di bawah kurva Lorenz adalah B. Tahun ini A = 20 dan B = 30. Lima tahun kemudian A = 30 dan B = 20. Apa yang terjadi pada koefisien Gini?",
+        "options": [
+          "Naik dari 0,4 ke 0,6, jadi ketimpangan berkurang",
+          "Turun dari 0,6 ke 0,4, jadi ketimpangan berkurang",
+          "Naik dari 0,4 ke 0,6, jadi ketimpangan bertambah",
+          "Turun dari 0,6 ke 0,4, jadi ketimpangan bertambah"
+        ],
+        "answer_index": 2,
+        "explanation": "Rumusnya G = A / (A + B). Nilai awalnya 20/50 = 0,4 dan nilai akhirnya 30/50 = 0,6. Makin dekat G ke 1, makin terkonsentrasi kekayaan di tangan segelintir orang.",
+        "evidence_quote": "(mendekati 1), yang menunjukkan bahwa kekayaan terkonsentrasi di tangan segelintir orang",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam gig economy, pekerja diposisikan sebagai pengusaha bagi dirinya sendiri. Sisi lain apa yang disorot dari sebutan itu?",
+        "options": [
+          "Ia menentukan sendiri tunjangan dari perusahaannya",
+          "Ia terikat jam kerja tetap seperti pegawai kantor",
+          "Ia mendapat tunjangan yang lebih besar dari negara",
+          "Ia menanggung sendiri risiko sakit dan masa tua"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang disorot adalah perusahaan yang menekan biaya dengan tidak menyediakan tunjangan kesehatan atau jaminan pensiun, sehingga risikonya berpindah ke individu. Jam kerja tetap malah berlawanan dengan fleksibilitas yang menjadi cirinya.",
+        "evidence_quote": "Perusahaan menekan biaya dengan tidak menyediakan tunjangan kesehatan atau jaminan pensiun, serta memindahkan seluruh risiko kepada individu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam pembahasan privatisasi layanan kesehatan, pasangan keuntungan dan kerugian mana yang dikaitkan dengan pengelolaan oleh mekanisme pasar?",
+        "options": [
+          "Persaingan harga tumbuh, sedangkan teknologi medis berjalan lambat",
+          "Teknologi medis maju pesat, sedangkan akses warga miskin terbatas",
+          "Teknologi medis maju pesat, sedangkan persaingan harga menghilang",
+          "Teknologi medis berjalan lambat, sedangkan akses warga miskin meluas"
+        ],
+        "answer_index": 1,
+        "explanation": "Keuntungan yang dikaitkan dengan cara ini adalah inovasi teknologi medis dan kompetisi harga antarrumah sakit. Kerugiannya, akses terbatas bagi kelompok yang tidak mampu membayar premi asuransi berbiaya tinggi.",
+        "evidence_quote": "Akses menjadi terbatas bagi kelompok yang tidak mampu membayar premi asuransi berbiaya tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengkritik neoliberalisme menilai emisi karbon tidak akan turun bila hanya mengandalkan pasar. Hubungan biaya mana yang mendasari penilaian itu?",
+        "options": [
+          "Biaya bagi masyarakat sudah tercakup dalam biaya bagi pencemar",
+          "Biaya bagi masyarakat lebih besar daripada biaya bagi pencemar",
+          "Biaya bagi pencemar lebih besar daripada biaya bagi masyarakat",
+          "Biaya bagi pencemar sama besar dengan biaya bagi masyarakat"
+        ],
+        "answer_index": 1,
+        "explanation": "Polusi adalah eksternalitas negatif: biaya sosialnya melebihi biaya privat. Pencemar tidak merasakan seluruh kerugian itu, sehingga pengkritik menilai regulasi karbon yang tegas diperlukan.",
+        "evidence_quote": "Mekanisme pasar sering gagal menangani eksternalitas negatif seperti polusi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah krisis 1997/1998, Indonesia menjalankan privatisasi beberapa BUMN, pengurangan subsidi BBM, dan pembukaan investasi asing. Bagaimana hasilnya digambarkan?",
+        "options": [
+          "Ekonomi makro stabil, tetapi kedaulatan ekonomi diperdebatkan",
+          "Ketimpangan sosial menyusut, tetapi ekonomi makro tetap goyah",
+          "Ekonomi makro stabil, tetapi investasi asing makin dibatasi",
+          "Ketimpangan sosial menyusut, tetapi subsidi BBM makin besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Stabilitas makroekonomi tercapai, sedangkan perdebatan tentang kedaulatan ekonomi dan ketimpangan sosial masih terasa hingga kini. Keran investasi asing justru dibuka seluas-luasnya.",
+        "evidence_quote": "Stabilitas makroekonomi berhasil dicapai, tetapi memicu perdebatan panjang mengenai kedaulatan ekonomi dan ketimpangan sosial",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Neoliberalisme dikatakan menuntut orang menjadi sangat kompetitif dan adaptif. Apa alasannya?",
+        "options": [
+          "Bantuan subsidi dari negara sering diperluas",
+          "Persaingan antarnegara sering dibatasi oleh tarif",
+          "Perlindungan sosial dari negara sering dikurangi",
+          "Perusahaan sering menjamin pensiun para pekerjanya"
+        ],
+        "answer_index": 2,
+        "explanation": "Alasan yang diberikan adalah jaring pengaman sosial sering kali diminimalkan demi efisiensi pasar. Tarif malah diturunkan dalam neoliberalisme, dan subsidi termasuk yang dianggap memperlambat sistem.",
+        "evidence_quote": "karena jaring pengaman sosial dari pemerintah sering kali diminimalkan demi efisiensi pasar",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_masa-depan-dan-kesimpulan.html": [
+      {
+        "question": "Laissez-faire dikatakan menggeser perhatian dari kekuatan negara ke kedaulatan konsumen. Kebiasaan mana yang paling mencerminkan warisan itu?",
+        "options": [
+          "Kamu memilih tempat kerja dari penugasan yang disusun negara",
+          "Kamu memilih barang dari daftar merek yang disetujui negara",
+          "Kamu memakai merek yang sudah dipilihkan kantormu",
+          "Kamu memilih sendiri merek barang dan tempat kerjamu"
+        ],
+        "answer_index": 3,
+        "explanation": "Keputusan pribadi tentang apa yang dibeli dan di mana bekerja disebut sebagai bentuk nyata warisan laissez-faire. Memilih dari daftar negara masih menempatkan negara sebagai penentu, dan merek pilihan kantor pun tidak lahir dari keputusanmu.",
+        "evidence_quote": "Keputusan ekonomi kamu hari ini (apa yang kamu beli, di mana kamu bekerja) adalah bentuk nyata dari warisan Laissez-faire.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pabrik A menghasilkan 120 unit dari 40 satuan masukan. Pabrik B menghasilkan 100 unit dari 25 satuan masukan. Dengan ukuran E = Output / Input, pabrik mana yang lebih efisien, dan apa dasarnya?",
+        "options": [
+          "Pabrik B, karena jumlah masukannya 25",
+          "Pabrik B, karena hasil per masukannya 4",
+          "Pabrik A, karena hasil per masukannya 3",
+          "Pabrik A, karena jumlah hasilnya 120"
+        ],
+        "answer_index": 1,
+        "explanation": "Efisiensi membandingkan hasil dengan masukan: A = 120/40 = 3 dan B = 100/25 = 4. Hasil total yang besar atau masukan yang kecil belum cukup bila dilihat sendiri-sendiri.",
+        "evidence_quote": "E = \\frac{\\text{Output}}{\\text{Input}} \\rightarrow \\text{Maksimal}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kantor pusat ingin menentukan jumlah roti yang harus dibuat setiap toko. Keberatan mana yang paling sejalan dengan pandangan laissez-faire tentang pasar?",
+        "options": [
+          "Pasar menjaga harga roti tetap sama di semua toko tanpa rencana pusat",
+          "Pasar mengikuti keputusan toko terbesar sehingga rencana pusat tidak dibutuhkan",
+          "Pasar menghimpun kecerdasan bersama yang kerap mengungguli rencana pusat",
+          "Pasar membagi roti dengan lebih adil daripada yang bisa dicapai rencana pusat"
+        ],
+        "answer_index": 2,
+        "explanation": "Pendukung laissez-faire percaya bahwa pasar memiliki kecerdasan kolektif yang sering kali melampaui perencanaan pusat. Keyakinan ini tidak menjanjikan harga yang tetap sama atau pembagian yang lebih adil.",
+        "evidence_quote": "pasar memiliki kecerdasan kolektif yang sering kali melampaui kemampuan perencanaan pusat mana pun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pendukung kebijakan fiskal sisi penawaran mengusulkan pemotongan pajak. Keyakinan apa yang mendasari usulan itu?",
+        "options": [
+          "Modal lebih menumbuhkan ekonomi bila dipegang negara",
+          "Modal lebih menumbuhkan ekonomi bila dipegang swasta",
+          "Utang negara lebih cepat lunas saat warga banyak belanja",
+          "Belanja negara lebih menumbuhkan ekonomi saat pajak turun"
+        ],
+        "answer_index": 1,
+        "explanation": "Logika sisi penawaran: modal yang dibiarkan di tangan swasta akan menghasilkan pertumbuhan lebih besar daripada bila dikelola negara. Efektivitasnya sendiri masih akan terus diperdebatkan.",
+        "evidence_quote": "Modal yang dibiarkan di tangan swasta akan menghasilkan pertumbuhan yang lebih besar daripada jika dikelola oleh negara.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bank sentral mencetak uang untuk menutup biaya program pemerintah. Apa yang dikhawatirkan dari sudut pandang laissez-faire?",
+        "options": [
+          "Nilai uang terlalu terikat disiplin moneter",
+          "Bank sentral terlalu jauh dari program negara",
+          "Bank sentral kehilangan pengawasan negara",
+          "Nilai uang ikut disetir kepentingan politik"
+        ],
+        "answer_index": 3,
+        "explanation": "Dari sudut pandang ini, bank sentral dituntut independen dari intervensi politik. Nilai mata uang dipercaya sebaiknya ditentukan mekanisme pasar dan disiplin moneter, jadi keterikatan pada disiplin itu malah diharapkan.",
+        "evidence_quote": "Prinsip Laissez-faire tecermin dalam tuntutan agar bank sentral tetap independen dari intervensi politik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mata uang kripto disebut eksperimen laissez-faire paling murni di abad ini. Ciri mana yang menjadi alasannya?",
+        "options": [
+          "Nilainya bergerak tanpa bank sentral atau otoritas pusat",
+          "Nilainya dijamin oleh gabungan bank swasta tradisional",
+          "Nilainya diawasi oleh lembaga keuangan antarnegara",
+          "Nilainya dikunci oleh algoritma supaya harganya stabil"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang bekerja hanya algoritma serta pertemuan permintaan dan penawaran. Algoritma di sini tidak mengunci harga. Sebutan itu menjelaskan cara kerjanya, jadi jangan dibaca sebagai anjuran untuk membeli.",
+        "evidence_quote": "Tanpa bank sentral dan tanpa otoritas pusat, hanya algoritma dan pertemuan antara permintaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Algoritma sebuah platform menentukan tarif jasa para pekerja lepasnya. Bila platform itu dipandang sebagai pasar bebas tenaga kerja, apa yang dicerminkan tarif tersebut?",
+        "options": [
+          "Keseimbangan antara penyedia jasa dan pelanggan",
+          "Kesepakatan antara serikat pekerja dan perusahaan",
+          "Keputusan pemerintah tentang upah yang layak",
+          "Perhitungan perusahaan atas kebutuhan hidup pekerja"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam pandangan ini, tarif yang ditentukan algoritma secara real-time mencerminkan keseimbangan instan antara penyedia jasa dan pelanggan. Keputusan pemerintah atau kesepakatan serikat menjadi penentu dari luar mekanisme pasar itu.",
+        "evidence_quote": "mencerminkan keseimbangan instan antara penyedia jasa dan pelanggan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Laissez-faire masa depan diibaratkan taman luas: tanamannya bebas tumbuh, tetapi ada pagarnya. Kebijakan mana yang paling sepadan dengan pagar itu?",
+        "options": [
+          "Batas pencemaran untuk pabrik",
+          "Tarif tinggi untuk barang impor",
+          "Izin berlapis untuk usaha baru",
+          "Harga resmi untuk barang pokok"
+        ],
+        "answer_index": 0,
+        "explanation": "Pagar melambangkan regulasi lingkungan yang menjaga taman agar tidak membakar dirinya sendiri. Izin berlapis adalah hambatan birokrasi yang justru ingin dikurangi, dan tarif tinggi berlawanan dengan perdagangan bebas.",
+        "evidence_quote": "pagar-pagar regulasi lingkungan dipasang agar taman tersebut tidak membakar dirinya sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pajak karbon dan perdagangan emisi tergolong solusi berbasis pasar. Cara kerja mana yang membuatnya masuk golongan itu?",
+        "options": [
+          "Polusi dilarang penuh, lalu pelanggar ditutup usahanya",
+          "Polusi diberi harga, lalu pelaku usaha menghitungnya",
+          "Polusi dibiarkan bebas, lalu pasar menghapusnya sendiri",
+          "Polusi dibersihkan negara, lalu biayanya dibagi ke warga"
+        ],
+        "answer_index": 1,
+        "explanation": "Kedua alat itu mengurangi polusi lewat mekanisme harga. Larangan pemerintah adalah alat yang berbeda dan dapat berjalan di sampingnya, sedangkan membiarkan polusi sepenuhnya tidak memakai harga apa pun.",
+        "evidence_quote": "Menggunakan mekanisme harga, di samping larangan pemerintah, untuk mengurangi polusi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Masa depan laissez-faire diperkirakan bersifat hibrida. Gambaran mana yang sesuai dengan perkiraan itu?",
+        "options": [
+          "AI dikelola negara, sementara aturan sosial makin diperketat",
+          "AI dikelola negara, sementara bidang sosial diserahkan ke pasar",
+          "AI berkembang bebas, sementara aturan sosial menahan ketimpangan",
+          "AI berkembang bebas, sementara aturan sosial dihapus bertahap"
+        ],
+        "answer_index": 2,
+        "explanation": "Hibrida di sini berarti perpaduan kebebasan pasar yang radikal dalam teknologi dengan regulasi sosial yang lebih sadar akan ketimpangan. Bila salah satunya hilang, perpaduan itu tidak terjadi.",
+        "evidence_quote": "perpaduan antara kebebasan pasar yang radikal dalam teknologi (seperti AI dan DeFi) dengan regulasi sosial yang lebih sadar akan ketimpangan",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}
