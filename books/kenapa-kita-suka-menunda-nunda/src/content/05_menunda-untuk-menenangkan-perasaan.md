@@ -40,6 +40,8 @@ Tabel berikut hanya ilustrasi buatan penulis untuk memperlihatkan bagaimana ling
 
 > Untuk mengenali lingkaran ini dengan cepat, amati apa yang tubuhmu rasakan beberapa detik sebelum tanganmu berpindah ke ponsel. Biasanya ada sesuatu di sana.
 
+Dada sesak dan perut mulas juga bisa datang dari penyakit. Periksakan ke dokter kalau keluhannya sering kembali atau muncul saat kamu tidak sedang menghadapi tugas, dan segera cari pertolongan medis kalau dadamu nyeri atau sesaknya berat.
+
 ### Perasaan tidak enak bisa dilatih
 
 Kabar baiknya datang dari Eckert dan rekan (2016), yang melaporkan tiga studi. Pada studi pertama (potong lintang), keterampilan regulasi emosi berkaitan dengan penundaan, dengan kemampuan menoleransi emosi aversif sebagai penengah. Studi kedua (*cross-lagged*) menunjukkan bahwa kemampuan mengubah emosi aversif mengurangi penundaan berikutnya, sedangkan penundaan juga memengaruhi kemampuan menoleransi emosi aversif berikutnya. Jadi arah pengaruhnya tampak berputar, selaras dengan lingkaran tadi.

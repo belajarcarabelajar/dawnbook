@@ -73,6 +73,8 @@ Repositori xai-org/x-algorithm memakai urutan yang berbeda. Akun yang kamu block
 
 Kalau kamu ingin menjaga jarak dari satu akun dalam waktu lama, mute atau unfollow lebih langsung daripada mengandalkan satu umpan balik lama. Untuk kata yang ramai sesaat, misalnya istilah dari satu peristiwa, durasi 24 jam, 7 hari, atau 30 hari membuat mute itu berakhir sendiri. Sesekali, buka juga daftar mute-mu, karena akun atau kata yang dulu mengganggu bisa saja kini menjadi sumber berguna yang ikut tertutup.
 
+Lain halnya kalau sebuah akun mengancam, memeras, atau terus menerormu. Simpan dulu tangkapan layar dan tautannya, lalu block dan laporkan akun itu, dan ceritakan kepada orang yang kamu percaya supaya kamu tidak menghadapinya sendirian.
+
 ## Kesimpulan Bab
 
 - Pakai Not interested untuk satu rekomendasi, mute atau unfollow untuk akun, muted words untuk frasa, dan report hanya untuk pelanggaran.
