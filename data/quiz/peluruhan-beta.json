@@ -1,0 +1,1589 @@
+{
+  "book": "peluruhan-beta",
+  "chapters": {
+    "content/01_pendahuluan-peluruhan-beta.html": [
+      {
+        "question": "Peristiwa mana yang tergolong transmutasi?",
+        "options": [
+          "Atom natrium menjadi ion natrium",
+          "Atom kalium menjadi atom kalsium",
+          "Arang padat menjadi gas karbon dioksida",
+          "Uap air menjadi butiran es"
+        ],
+        "answer_index": 1,
+        "explanation": "Transmutasi mengubah satu unsur menjadi unsur lain. Arang yang terbakar memang berganti rupa, tetapi atom karbonnya tetap karbon.",
+        "evidence_quote": "ketika satu unsur kimia berubah menjadi unsur kimia lainnya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah satu peluruhan, nomor massa sebuah inti turun empat dan nomor atomnya turun dua. Jenis peluruhan apa yang terjadi?",
+        "options": [
+          "Peluruhan gamma",
+          "Peluruhan alfa",
+          "Peluruhan beta minus",
+          "Peluruhan beta plus"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang keluar adalah inti helium, dengan nomor massa 4 dan nomor atom 2. Pada peluruhan beta, satu nukleon hanya berganti jenis, sehingga nomor massanya tetap.",
+        "evidence_quote": "peluruhan alfa yang mengeluarkan paket besar berupa inti helium (${}^4_2\\text{He}$)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah satu peluruhan beta, label unsur pada sebuah sampel tidak cocok lagi untuk atom yang meluruh. Besaran apa yang menentukan nama barunya?",
+        "options": [
+          "Jumlah proton di intinya",
+          "Jumlah neutron di intinya",
+          "Jumlah partikel beta yang keluar",
+          "Jumlah seluruh nukleonnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Letak unsur di tabel periodik mengikuti jumlah proton. Jumlah neutronnya memang ikut berubah, tetapi nama unsur tidak ditentukan olehnya.",
+        "evidence_quote": "Jika jumlah proton dalam inti berubah, maka nama unsur tersebut di tabel periodik juga ikut berubah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah inti goyah karena neutronnya terlalu banyak. Apa yang berubah di dalam inti itu, dan partikel beta apa yang keluar?",
+        "options": [
+          "Proton menjadi neutron, elektron keluar",
+          "Proton menjadi neutron, positron keluar",
+          "Neutron menjadi proton, elektron keluar",
+          "Neutron menjadi proton, positron keluar"
+        ],
+        "answer_index": 2,
+        "explanation": "Kelebihan neutron dikurangi dengan mengubah satu neutron menjadi proton. Proton bermuatan positif, dan yang dipancarkan bersamanya adalah elektron bermuatan negatif.",
+        "evidence_quote": "ia akan mengubah neutron menjadi proton sambil memancarkan elektron (muatan negatif)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah detektor menangkap elektron cepat dari sampel beta minus. Dari mana elektron itu berasal?",
+        "options": [
+          "Dari dalam inti, saat neutronnya berubah",
+          "Dari kulit terluar, saat ikatannya melemah",
+          "Dari kulit terdalam, saat inti menolaknya",
+          "Dari atom tetangga, saat keduanya bertumbukan"
+        ],
+        "answer_index": 0,
+        "explanation": "Partikel beta lahir di dalam inti. Wujudnya sama dengan elektron biasa, sehingga mudah disangka lepas dari kulit atom.",
+        "evidence_quote": "partikel ini lahir di *dalam* inti atom dan tidak berasal dari kulit atom",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah partikel beta ternyata bermuatan positif. Bagaimana massanya jika dibandingkan dengan massa elektron?",
+        "options": [
+          "Jauh lebih besar, karena ia berasal dari proton",
+          "Hampir nol, karena ia tergolong antimateri",
+          "Sedikit lebih besar, karena muatannya positif",
+          "Sama besar, karena ia antimateri elektron"
+        ],
+        "answer_index": 3,
+        "explanation": "Partikel itu adalah positron, antimateri dari elektron. Muatannya berlawanan dengan elektron, sedangkan massanya sama.",
+        "evidence_quote": "Ia memiliki massa yang sama dengan elektron tetapi bermuatan positif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah inti dengan Z = 38 dan A = 90 meluruh beta minus. Bagaimana nomor atom dan nomor massa inti anaknya?",
+        "options": [
+          "Z = 37 dan A = 90",
+          "Z = 38 dan A = 89",
+          "Z = 39 dan A = 91",
+          "Z = 39 dan A = 90"
+        ],
+        "answer_index": 3,
+        "explanation": "Satu neutron menjadi proton, sehingga nomor atom naik satu. Jumlah proton dan neutron bila digabung tidak berubah, jadi nomor massanya tetap 90.",
+        "evidence_quote": "{}^{A}_{Z}\\text{X} \\rightarrow {}^{A}_{Z+1}\\text{Y} + e^- + \\bar{\\nu}_e",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana energi internal inti anak yang sudah stabil dibandingkan dengan inti induknya?",
+        "options": [
+          "Lebih tinggi, karena inti kokoh menyimpan lebih banyak energi",
+          "Lebih tinggi, karena inti anak mendapat proton baru",
+          "Sama saja, karena yang berganti hanya nama unsurnya",
+          "Lebih rendah, karena kelebihannya sudah dilepas"
+        ],
+        "answer_index": 3,
+        "explanation": "Inti yang tidak stabil punya kelebihan energi, dan peluruhan beta melepaskannya. Kokoh di sini berarti berada pada tingkat energi yang rendah.",
+        "evidence_quote": "Peluruhan beta adalah cara inti atom melepaskan energi berlebih tersebut agar bisa beristirahat dalam keadaan stabil.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sehelai kain kuno dari serat tanaman diperiksa dengan penanggalan karbon-14. Umur yang diperoleh dihitung sejak kapan?",
+        "options": [
+          "Sejak tanaman seratnya mulai tumbuh",
+          "Sejak seratnya ditenun menjadi kain",
+          "Sejak tanaman seratnya mati",
+          "Sejak kainnya terkubur"
+        ],
+        "answer_index": 2,
+        "explanation": "Selama hidup, tanaman terus menyerap karbon-14 dari atmosfer. Penyerapan berhenti saat tanaman mati, lalu sisa karbon-14 menunjukkan lama waktu sejak saat itu. Waktu penenunan tidak tercatat oleh karbon-14.",
+        "evidence_quote": "Setelah mati, penyerapan berhenti",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah penghalang tepat cukup untuk menahan partikel beta. Jika hanya melihat urutan daya tembus, apa yang kamu duga terjadi pada alfa dan gamma?",
+        "options": [
+          "Alfa dan gamma masih bisa lolos",
+          "Alfa dan gamma ikut tertahan",
+          "Alfa tertahan, gamma masih bisa lolos",
+          "Gamma tertahan, alfa masih bisa lolos"
+        ],
+        "answer_index": 2,
+        "explanation": "Daya tembus beta berada di tengah: lebih kuat daripada alfa dan lebih lemah daripada gamma. Penghalang yang cukup untuk beta berarti cukup untuk alfa, tetapi belum tentu untuk gamma.",
+        "evidence_quote": "Partikel beta memiliki daya tembus yang lebih kuat daripada partikel alfa, tetapi lebih lemah daripada sinar gamma.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_struktur-atom-dan-ketidakstabilan-inti.html": [
+      {
+        "question": "Dua proton yang berjauhan hanya saling menolak, sedangkan dua proton yang berdempetan di dalam inti dapat tetap bersatu. Apa yang menjelaskan perbedaan ini?",
+        "options": [
+          "Gaya Coulomb berubah menjadi tarikan di dalam inti",
+          "Gaya Coulomb menghilang ketika proton berdempetan",
+          "Gaya nuklir kuat hanya menjangkau jarak sangat pendek",
+          "Gaya nuklir kuat hanya bekerja di antara neutron"
+        ],
+        "answer_index": 2,
+        "explanation": "Gaya nuklir kuat seperti lem yang jangkauannya sangat pendek, jadi hanya terasa saat nukleon berdekatan. Gaya Coulomb tetap menolak di dalam inti, hanya saja ada perekat yang melawannya.",
+        "evidence_quote": "Seperti lem yang kuat tetapi memiliki jangkauan sangat pendek.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Inti berat yang stabil berisi jauh lebih banyak neutron daripada proton. Apa sumbangan neutron tambahan itu?",
+        "options": [
+          "Menarik proton melalui gaya Coulomb",
+          "Ikut merekatkan tanpa menambah tolakan",
+          "Menetralkan muatan proton di sebelahnya",
+          "Memperjauh jangkauan gaya nuklir kuat"
+        ],
+        "answer_index": 1,
+        "explanation": "Neutron memberi tarikan lewat gaya nuklir kuat dan tidak bermuatan. Muatan proton sendiri tetap ada, jadi neutron tidak menetralkannya.",
+        "evidence_quote": "yang memberikan gaya tarik tambahan tanpa menambah gaya tolak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Inti P dan inti Q sama-sama berisi 20 neutron, dan P diketahui stabil. Seseorang menyimpulkan bahwa Q pasti stabil juga. Mengapa kesimpulannya belum tentu benar?",
+        "options": [
+          "Jumlah proton Q bisa berbeda dari P",
+          "Inti dengan 20 neutron sudah tergolong terlalu berat",
+          "Tolakan Coulomb antarneutron Q bisa lebih besar",
+          "Letak neutron di inti Q bisa berbeda dari P"
+        ],
+        "answer_index": 0,
+        "explanation": "Kestabilan dinilai dari perbandingan neutron terhadap proton, jadi 20 neutron bisa cocok untuk satu inti dan berlebih untuk inti lain. Neutron tidak bermuatan, sehingga tolakan Coulomb hanya terjadi antarproton.",
+        "evidence_quote": "Jumlah proton atau neutronnya secara terpisah belum cukup untuk menilainya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Inti mana yang perbandingan neutron dan protonnya paling cocok dengan kondisi ideal untuk ukurannya?",
+        "options": [
+          "80 proton dan 80 neutron",
+          "79 proton dan 118 neutron",
+          "6 proton dan 9 neutron",
+          "8 proton dan 12 neutron"
+        ],
+        "answer_index": 1,
+        "explanation": "Rasio 118/79 sekitar 1,5, sesuai untuk atom berat. Rasio 1 hanya ideal bagi atom ringan, sedangkan rasio 1,5 terlalu tinggi untuk inti dengan 8 atau 6 proton.",
+        "evidence_quote": "- **Kondisi Ideal:** $\\frac{N}{Z}$ meningkat hingga mendekati $1.5$",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah inti berada di atas pita kestabilan pada grafik N terhadap Z. Setelah satu peluruhan beta yang sesuai, bagaimana N dan Z-nya berubah?",
+        "options": [
+          "N turun satu, Z tetap",
+          "N naik satu, Z turun satu",
+          "N turun satu, Z naik satu",
+          "N turun dua, Z turun dua"
+        ],
+        "answer_index": 2,
+        "explanation": "Di atas pita berarti neutronnya berlebih, dan satu neutron berubah menjadi proton. Karena itu Z ikut naik, tidak hanya N yang turun.",
+        "evidence_quote": "Inti ingin mengubah neutron menjadi proton untuk menurunkan rasio tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rasio N/Z sebuah inti terlalu rendah. Dua proses mana yang sama-sama dapat menaikkannya?",
+        "options": [
+          "Beta minus dan penangkapan elektron",
+          "Beta plus dan beta minus",
+          "Beta minus dan peluruhan alfa",
+          "Beta plus dan penangkapan elektron"
+        ],
+        "answer_index": 3,
+        "explanation": "Rasio yang terlalu rendah diperbaiki dengan mengubah proton menjadi neutron, dan kedua proses itu melakukannya. Beta minus bekerja ke arah sebaliknya.",
+        "evidence_quote": "Inilah pemicu **Peluruhan Beta Plus ($\\beta^+$)** atau **Penangkapan Elektron**.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Oksigen-15 punya nomor atom 8 dan nomor massa 15. Berapa rasio N/Z-nya, dan peluruhan apa yang cocok?",
+        "options": [
+          "Sekitar 0,88, beta plus",
+          "Sekitar 0,88, beta minus",
+          "Sekitar 1,88, beta minus",
+          "Sekitar 1,14, beta minus"
+        ],
+        "answer_index": 0,
+        "explanation": "Jumlah neutronnya 15 − 8 = 7, sehingga N/Z = 7/8. Untuk atom ringan angka ini terlalu rendah, jadi satu proton perlu menjadi neutron. Angka 1,88 muncul bila nomor massa dibagi langsung dengan nomor atom.",
+        "evidence_quote": "Inti ingin mengubah proton menjadi neutron untuk meningkatkan rasio tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua inti berat punya nomor massa sama. Energi ikat rata-rata per nukleon inti kedua jauh lebih tinggi. Apa artinya?",
+        "options": [
+          "Inti pertama dan kedua sama stabilnya",
+          "Inti kedua lebih stabil daripada inti pertama",
+          "Inti kedua menyimpan lebih banyak energi untuk dilepas",
+          "Inti pertama lebih stabil daripada inti kedua"
+        ],
+        "answer_index": 1,
+        "explanation": "Energi ikat yang lebih tinggi menandakan inti yang lebih stabil. Istilah ini mudah disangka sebagai energi simpanan yang siap dilepas inti.",
+        "evidence_quote": "menghasilkan inti baru dengan energi ikat yang lebih tinggi (lebih stabil)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karbon-14 berisi 6 proton dan 8 neutron. Berapa rasio N/Z inti anaknya setelah satu peluruhan beta minus?",
+        "options": [
+          "1,17",
+          "1,80",
+          "1,33",
+          "1,00"
+        ],
+        "answer_index": 3,
+        "explanation": "Satu neutron menjadi proton, sehingga inti anak berisi 7 proton dan 7 neutron. Angka 1,17 muncul bila neutronnya dikurangi tetapi protonnya lupa ditambah.",
+        "evidence_quote": "C-14 meluruh secara beta minus menjadi Nitrogen-14 ($7p, 7n$, $N/Z = 1$).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Inti P punya Z = 88 dan berada di ujung atas pita kestabilan. Inti Q punya Z = 20 dan berada di atas pita. Peluruhan apa yang diperkirakan untuk masing-masing?",
+        "options": [
+          "P alfa, Q beta plus",
+          "P beta minus, Q alfa",
+          "P alfa, Q beta minus",
+          "P beta plus, Q beta minus"
+        ],
+        "answer_index": 2,
+        "explanation": "P termasuk inti sangat berat karena Z-nya lebih dari 83, dan jalannya adalah peluruhan alfa. Q kelebihan neutron, sehingga cocok dengan beta minus. Ujung atas pita dan di atas pita adalah dua posisi yang berbeda.",
+        "evidence_quote": "Inti dengan terlalu banyak neutron berada di atas pita kestabilan dan menjalani beta minus. Inti dengan terlalu banyak proton berada di bawah pita dan menjalani beta plus. Inti sangat berat dengan Z lebih dari 83 berada di ujung atas pita dan menjalani peluruhan alfa.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_mekanisme-peluruhan-beta-minus.html": [
+      {
+        "question": "Sebuah inti dengan 20 proton dan 27 neutron tidak stabil karena rasio N/Z-nya terlalu tinggi. Mengapa ia tidak berubah menjadi 19 proton dan 28 neutron?",
+        "options": [
+          "Nomor massanya akan bertambah satu",
+          "Nomor atomnya akan bertambah satu",
+          "Rasio N/Z-nya akan makin tinggi",
+          "Rasio N/Z-nya akan terlalu rendah"
+        ],
+        "answer_index": 2,
+        "explanation": "Dari 27/20 ke 28/19, rasionya naik dari 1,35 menjadi sekitar 1,47. Inti yang kelebihan neutron perlu mengubah neutron menjadi proton, dan nomor massanya tetap 47 ke arah mana pun.",
+        "evidence_quote": "Untuk mencapai keseimbangan, inti tersebut mengubah salah satu neutronnya menjadi proton.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Neutron tidak bermuatan, tetapi setelah meluruh ia menjadi proton yang bermuatan +1. Mengapa muatan totalnya tetap nol?",
+        "options": [
+          "Antineutrino yang ikut tercipta bermuatan −1",
+          "Elektron yang ikut tercipta bermuatan −1",
+          "Proton lain di inti kehilangan muatannya",
+          "Satu elektron dari kulit atom masuk ke inti"
+        ],
+        "answer_index": 1,
+        "explanation": "Muatan +1 dari proton diimbangi muatan −1 dari elektron. Antineutrino tidak bermuatan, jadi ia tidak bisa mengimbangi proton.",
+        "evidence_quote": "alam semesta memiliki aturan ketat mengenai kekekalan muatan dan energi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andai gaya nuklir lemah tidak ada, apa akibatnya bagi inti yang kelebihan neutron?",
+        "options": [
+          "Elektron kulitnya tidak bisa tertarik ke inti",
+          "Protonnya tidak bisa saling menolak",
+          "Neutronnya tidak bisa berubah menjadi proton",
+          "Neutron dan protonnya tidak bisa saling merekat"
+        ],
+        "answer_index": 2,
+        "explanation": "Perubahan neutron menjadi proton digerakkan oleh gaya nuklir lemah. Yang merekatkan neutron dan proton di dalam inti adalah gaya nuklir kuat.",
+        "evidence_quote": "Proses ini digerakkan oleh **Gaya Nuklir Lemah**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa yang terjadi pada quark di dalam neutron saat peluruhan beta minus?",
+        "options": [
+          "Satu quark down keluar sebagai elektron",
+          "Dua quark down menjadi quark up",
+          "Satu quark down menjadi quark up",
+          "Satu quark up menjadi quark down"
+        ],
+        "answer_index": 2,
+        "explanation": "Neutron tersusun dari udd, sedangkan proton dari uud. Mengganti satu d dengan u sudah cukup. Jika dua quark down yang berubah, hasilnya uuu, dan itu tidak cocok dengan susunan proton.",
+        "evidence_quote": "satu quark **down** di dalam neutron berubah menjadi quark **up**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah inti berisi 15 proton dan 17 neutron. Apa isi inti anaknya setelah satu peluruhan beta minus?",
+        "options": [
+          "15 proton dan 16 neutron",
+          "14 proton dan 18 neutron",
+          "16 proton dan 17 neutron",
+          "16 proton dan 16 neutron"
+        ],
+        "answer_index": 3,
+        "explanation": "Satu neutron berkurang dan satu proton bertambah, sehingga jumlahnya tetap 32 nukleon. Pilihan 16 proton dan 17 neutron keliru karena menambah proton tanpa mengurangi neutron.",
+        "evidence_quote": "Karena jumlah proton dalam inti bertambah satu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah inti memancarkan elektron, tetapi nomor massanya tidak berkurang. Mengapa?",
+        "options": [
+          "Satu neutron hilang, satu proton menggantikannya",
+          "Satu elektron kulit masuk menggantikan yang keluar",
+          "Antineutrino mengembalikan massa yang terbawa elektron",
+          "Elektron yang keluar segera terikat lagi oleh inti"
+        ],
+        "answer_index": 0,
+        "explanation": "Nomor massa menghitung proton dan neutron saja. Neutron yang berubah menjadi proton tetap terhitung satu nukleon, dan elektron tidak ikut dihitung.",
+        "evidence_quote": "tetap sama karena total jumlah nukleon (proton + neutron) tidak berubah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu peluruhan beta minus menghasilkan inti dengan Z = 12 dan A = 24. Inti induknya yang mana?",
+        "options": [
+          "Z = 11 dan A = 24",
+          "Z = 13 dan A = 24",
+          "Z = 12 dan A = 25",
+          "Z = 11 dan A = 23"
+        ],
+        "answer_index": 0,
+        "explanation": "Beta minus menaikkan nomor atom satu tingkat, jadi untuk menemukan induknya kamu mundur satu. Pilihan Z = 13 didapat bila arahnya terbalik. Nomor massa sama di kedua sisi.",
+        "evidence_quote": "**Hasil Akhir**: Nomor atom bertambah 1 ($Z+1$), nomor massa tetap ($A$).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Inti-inti dari isotop yang sama melepas energi yang sama, tetapi energi elektron beta yang terukur berbeda-beda. Ke mana selisih energinya?",
+        "options": [
+          "Lenyap, karena energi inti tidak kekal",
+          "Tertinggal di inti sebagai energi ikat",
+          "Diserap elektron lain di kulit atom",
+          "Dibawa partikel netral yang ikut keluar"
+        ],
+        "answer_index": 3,
+        "explanation": "Energi peluruhan terbagi antara elektron dan antineutrino. Energi sempat tampak hilang, sampai Wolfgang Pauli mengusulkan partikel ketiga yang membawa sisanya.",
+        "evidence_quote": "mengusulkan keberadaan partikel ketiga yang membawa sisa energi tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di pabrik plastik, sumber beta diletakkan di satu sisi lembaran dan sensor di sisi lainnya. Tiba-tiba sensor mencatat lebih banyak elektron daripada biasanya. Apa dugaan terbaik?",
+        "options": [
+          "Sumber betanya melemah",
+          "Lembarannya menipis",
+          "Antineutrinonya ikut tercatat",
+          "Lembarannya menebal"
+        ],
+        "answer_index": 1,
+        "explanation": "Makin tipis lembaran, makin banyak elektron yang lolos ke sensor. Sumber yang melemah justru membuat catatan sensor turun. Antineutrino hampir selalu lewat tanpa menabrak atom, jadi ia tidak menambah hitungan.",
+        "evidence_quote": "jika terlalu sedikit yang lolos, berarti lembaran tersebut terlalu tebal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam brakiterapi dengan strontium-90, hasil peluruhan mana yang dimanfaatkan untuk mengobati jaringan?",
+        "options": [
+          "Antineutrino dari inti",
+          "Proton yang terlempar dari inti",
+          "Positron yang tercipta di inti",
+          "Elektron cepat dari inti"
+        ],
+        "answer_index": 3,
+        "explanation": "Strontium-90 dipakai karena ia pemancar beta, dan partikel beta minus adalah elektron cepat. Proton baru tetap berada di inti, sedangkan antineutrino hampir selalu lewat tanpa menabrak atom. Terapi seperti ini ditentukan oleh dokter.",
+        "evidence_quote": "Isotop pemancar beta seperti Strontium-90 digunakan untuk mengobati kanker tertentu",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/04_mekanisme-peluruhan-beta-plus.html": [
+      {
+        "question": "Sebuah inti berisi 7 proton dan 6 neutron. Apa isi inti anaknya setelah satu peluruhan beta plus?",
+        "options": [
+          "7 proton dan 7 neutron",
+          "6 proton dan 7 neutron",
+          "6 proton dan 6 neutron",
+          "8 proton dan 5 neutron"
+        ],
+        "answer_index": 1,
+        "explanation": "Satu proton berubah menjadi neutron, jadi yang satu berkurang dan yang lain bertambah. Pilihan 6 proton dan 6 neutron keliru karena neutron barunya tetap tinggal di inti.",
+        "evidence_quote": "Berkurang 1 (karena satu proton hilang berganti menjadi neutron).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peluruhan beta plus menghasilkan tiga partikel dari satu proton. Mana yang meninggalkan inti?",
+        "options": [
+          "Positron saja",
+          "Positron dan neutron",
+          "Positron dan neutrino",
+          "Neutron dan neutrino"
+        ],
+        "answer_index": 2,
+        "explanation": "Neutron tetap berada di dalam inti, sehingga nomor massanya tidak turun. Positron dipancarkan keluar, dan neutrino pergi membawa sebagian energi.",
+        "evidence_quote": "Partikel bermassa sangat kecil yang membawa pergi sebagian energi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Apa yang sama antara peluruhan beta minus dan beta plus?",
+        "options": [
+          "Nomor massa intinya tetap",
+          "Nomor atom intinya bertambah satu",
+          "Partikel yang keluar bermuatan negatif",
+          "Nukleon yang berubah adalah neutron"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada keduanya satu nukleon berganti jenis, jadi jumlah nukleon tidak berubah. Arah perubahannya berlawanan: beta plus menurunkan nomor atom dan memancarkan partikel positif.",
+        "evidence_quote": "Tetap (karena jumlah total nukleon tidak berubah).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Inti mana yang paling mungkin menjalani peluruhan beta plus?",
+        "options": [
+          "12 proton dan 11 neutron",
+          "12 proton dan 12 neutron",
+          "11 proton dan 13 neutron",
+          "10 proton dan 13 neutron"
+        ],
+        "answer_index": 0,
+        "explanation": "Beta plus terjadi pada inti yang kaya proton, dan hanya di pilihan ini protonnya melebihi neutron. Inti dengan 13 neutron punya masalah sebaliknya, yaitu neutronnya yang berlebih.",
+        "evidence_quote": "terjadi pada inti atom yang memiliki jumlah proton terlalu banyak dibandingkan dengan jumlah neutronnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa peluruhan beta plus menuntut ongkos energi yang lebih besar daripada beta minus?",
+        "options": [
+          "Neutron lebih berat daripada proton asalnya",
+          "Neutrino lebih berat daripada antineutrino",
+          "Proton lebih berat daripada neutron hasilnya",
+          "Positron lebih berat daripada elektron biasa"
+        ],
+        "answer_index": 0,
+        "explanation": "Mengubah sesuatu yang ringan menjadi lebih berat butuh energi tambahan. Positron sendiri adalah kembaran elektron yang berbeda muatan, jadi penyebabnya tidak terletak pada selisih massa keduanya.",
+        "evidence_quote": "massa sebuah neutron sebenarnya lebih besar daripada massa sebuah proton",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari mana inti memperoleh energi untuk menjalankan peluruhan beta plus?",
+        "options": [
+          "Dari gerak neutrino yang keluar",
+          "Dari anihilasi positron di luar inti",
+          "Dari elektron yang jatuh ke kulit dalam",
+          "Dari energi ikat yang dilepas inti"
+        ],
+        "answer_index": 3,
+        "explanation": "Saat susunan inti beralih ke keadaan yang lebih stabil, energi ikat dilepaskan dan menutup ongkos itu. Anihilasi baru terjadi sesudah positron terpancar, jadi terlambat untuk membiayai peluruhannya.",
+        "evidence_quote": "yang dilepaskan ketika konfigurasi inti bertransisi menuju keadaan yang lebih stabil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah positron dan sebuah elektron yang hampir diam bertemu, lalu muncul sinar gamma. Dari mana energi sinar itu?",
+        "options": [
+          "Dari muatan keduanya yang saling meniadakan",
+          "Dari gerak keduanya sebelum bertemu",
+          "Dari ikatan keduanya dengan inti atom",
+          "Dari seluruh massa kedua partikel"
+        ],
+        "answer_index": 3,
+        "explanation": "Seluruh massa keduanya diubah menjadi energi menurut E = mc², lalu terpancar sebagai foton. Muatan +1 dan −1 memang berjumlah nol, tetapi yang diubah menjadi energi adalah massanya.",
+        "evidence_quote": "Seluruh massa mereka diubah menjadi energi sesuai rumus $E = mc^2$.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah positron bertemu elektron dan keduanya saling melenyapkan. Salah satu foton melesat ke utara. Ke mana foton pasangannya?",
+        "options": [
+          "Ke timur atau barat",
+          "Ke arah yang acak",
+          "Ke selatan",
+          "Ke utara juga"
+        ],
+        "answer_index": 2,
+        "explanation": "Anihilasi memancarkan dua foton ke arah yang berlawanan, terpisah 180 derajat. Arah foton pertama langsung menentukan arah foton kedua, jadi arahnya tidak acak.",
+        "evidence_quote": "yang bergerak ke arah yang berlawanan ($180^\\circ$)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pelacak PET scan yang umum adalah fluorin-18 yang dipasang pada molekul mirip glukosa. Apa peran bagian yang mirip glukosa itu?",
+        "options": [
+          "Menghambat sel kanker memperoleh glukosa",
+          "Mengantar pelacak ke sel yang rakus glukosa",
+          "Memancarkan positron yang akan terdeteksi",
+          "Mempercepat peluruhan fluorin-18 di sel kanker"
+        ],
+        "answer_index": 1,
+        "explanation": "Sel kanker sangat aktif mengonsumsi glukosa, sehingga pelacak ini lebih banyak masuk ke sana. Yang meluruh dan memancarkan positron adalah fluorin-18-nya. Hasil pemindaian tetap perlu dibicarakan dengan dokter.",
+        "evidence_quote": "Tracer ini lebih banyak diserap oleh sel-sel kanker yang sangat aktif mengonsumsi glukosa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa yang ditangkap langsung oleh detektor di sekeliling pasien PET scan?",
+        "options": [
+          "Neutrino yang menembus tubuh",
+          "Positron yang keluar dari tubuh",
+          "Elektron yang terlepas dari sel",
+          "Sinar gamma hasil anihilasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Positron bertemu elektron di dalam tubuh dan lenyap di sana. Yang sampai ke detektor adalah sinar gamma dari pertemuan itu, lalu datanya diolah menjadi gambar 3D.",
+        "evidence_quote": "Detektor di sekeliling pasien menangkap sinar gamma ini untuk memetakan lokasi kanker",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_fenomena-penangkapan-elektron.html": [
+      {
+        "question": "Elektron mana yang biasanya diserap inti dalam penangkapan elektron?",
+        "options": [
+          "Elektron valensi milik atom itu",
+          "Elektron kulit K milik atom itu",
+          "Elektron yang tercipta di dalam inti",
+          "Elektron bebas dari atom tetangga"
+        ],
+        "answer_index": 1,
+        "explanation": "Inti mengambil elektron dari kulit bagian dalam, biasanya K atau L. Elektron yang tercipta di dalam inti adalah ciri beta minus, dan elektron itu justru dipancarkan keluar.",
+        "evidence_quote": "menyerap satu elektron dari kulit atom bagian dalam (biasanya kulit K atau L)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Berilium-7 (Z = 4, A = 7) menangkap satu elektron. Inti apa yang terbentuk?",
+        "options": [
+          "Z = 3 dan A = 6",
+          "Z = 4 dan A = 8",
+          "Z = 3 dan A = 7",
+          "Z = 5 dan A = 7"
+        ],
+        "answer_index": 2,
+        "explanation": "Satu proton berubah menjadi neutron, sehingga nomor atom turun satu. Elektron yang masuk tidak menambah nomor massa, karena nomor massa hanya menghitung proton dan neutron.",
+        "evidence_quote": "Unsur anak (nomor atom berkurang 1, massa tetap).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam penangkapan elektron, proton yang bermuatan +1 menjadi neutron yang netral. Apa yang terjadi dengan muatan positif itu?",
+        "options": [
+          "Terbawa keluar oleh neutrino",
+          "Berpindah ke awan elektron atom",
+          "Saling meniadakan dengan muatan elektron",
+          "Terbawa keluar oleh positron"
+        ],
+        "answer_index": 2,
+        "explanation": "Muatan +1 dan −1 bertemu di inti, sehingga jumlahnya nol. Positron baru muncul pada beta plus, sedangkan neutrino memang keluar di sini tetapi tidak membawa muatan.",
+        "evidence_quote": "**Persamaan Reaksi Inti:** $p + e^- \\rightarrow n + \\nu_e$",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah inti kaya proton. Selisih massa atom induk dan atom anaknya setara 0,8 MeV. Peluruhan apa yang bisa ia jalani?",
+        "options": [
+          "Beta plus saja",
+          "Beta minus saja",
+          "Beta plus dan penangkapan elektron",
+          "Penangkapan elektron saja"
+        ],
+        "answer_index": 3,
+        "explanation": "Beta plus butuh setidaknya 1,022 MeV, jadi 0,8 MeV belum cukup. Penangkapan elektron tidak menuntut ambang setinggi itu. Beta minus tidak cocok untuk inti yang kaya proton.",
+        "evidence_quote": "Membutuhkan energi cadangan setidaknya $1.022 \\text{ MeV}$.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua inti kaya proton yang sama jenisnya meluruh dengan cara berbeda: yang satu lewat beta plus, yang lain lewat penangkapan elektron. Bagaimana inti anak keduanya?",
+        "options": [
+          "Keduanya menjadi unsur yang sama",
+          "Nomor atomnya berselisih dua",
+          "Nomor massanya berselisih satu",
+          "Nomor atomnya berselisih satu"
+        ],
+        "answer_index": 0,
+        "explanation": "Kedua jalan sama-sama mengubah satu proton menjadi neutron, jadi nomor atom turun satu dan nomor massa tetap. Bedanya ada pada partikel yang diserap atau dipancarkan.",
+        "evidence_quote": "| **Hasil Akhir** | Proton $\\rightarrow$ Neutron | Proton $\\rightarrow$ Neutron |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peneliti ingin memastikan bahwa sebuah sampel mengalami penangkapan elektron. Sinyal apa yang paling tepat dicari?",
+        "options": [
+          "Neutron yang lepas dari inti",
+          "Partikel beta dari inti",
+          "Sepasang foton dari anihilasi",
+          "Sinar-X dari kulit atom"
+        ],
+        "answer_index": 3,
+        "explanation": "Penangkapan elektron tidak memancarkan partikel beta, tetapi meninggalkan lubang di kulit dalam. Pengisian lubang itu melepas sinar-X. Sepasang foton anihilasi menandai beta plus, karena perlu positron.",
+        "evidence_quote": "para ilmuwan biasanya mendeteksi fenomena ini dengan mengamati **Sinar-X**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah penangkapan elektron, lubang di atom terisi dan ada energi yang dilepaskan. Dari mana energi itu?",
+        "options": [
+          "Dari elektron yang turun ke kulit dalam",
+          "Dari neutron yang baru terbentuk di inti",
+          "Dari elektron yang naik ke kulit luar",
+          "Dari elektron yang lenyap bersama positron"
+        ],
+        "answer_index": 0,
+        "explanation": "Elektron yang mengisi lubang pindah ke tingkat energi lebih rendah, dan kelebihan energinya dilepaskan. Peristiwanya terjadi di awan elektron, tanpa positron.",
+        "evidence_quote": "Saat elektron turun ke tingkat energi yang lebih rendah, ia melepaskan kelebihan energinya dalam bentuk foton",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah penangkapan elektron, kekosongan di awan elektron sudah terisi, tetapi tidak ada foton yang keluar. Apa yang mungkin terjadi pada energinya?",
+        "options": [
+          "Diserahkan ke elektron lain di atom itu",
+          "Dibawa neutrino yang keluar dari kulit atom",
+          "Diserap inti untuk mengubah satu proton lagi",
+          "Dipakai untuk menciptakan positron di inti"
+        ],
+        "answer_index": 0,
+        "explanation": "Inilah efek Auger: energi perpindahan diberikan kepada elektron di kulit luar sebelum sempat menjadi sinar-X. Elektron penerimanya terpental keluar. Ia datang dari kulit atom, jadi ia berbeda dari partikel beta.",
+        "evidence_quote": "diserahkan kepada elektron lain di kulit luar tanpa sempat menjadi Sinar-X",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Iodium-123 meluruh lewat penangkapan elektron dan dipakai untuk memindai tiroid. Apa kelebihannya dibandingkan isotop pemancar beta?",
+        "options": [
+          "Gambar terbentuk dari positronnya",
+          "Pasien tidak menerima dosis partikel beta",
+          "Pasien tidak menerima paparan radiasi",
+          "Sel tiroid pasien pulih lebih cepat"
+        ],
+        "answer_index": 1,
+        "explanation": "Peluruhannya memberi sinar-X dan sinar gamma untuk pemindaian tanpa partikel beta yang merusak jaringan. Keduanya tetap radiasi, jadi pemeriksaan seperti ini perlu dibicarakan dengan dokter.",
+        "evidence_quote": "tanpa memberikan dosis radiasi partikel (beta) yang merusak jaringan tubuh pasien",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua kristal batuan awalnya mengandung kalium-40 yang sama banyak. Kini argon-40 hasil peluruhan di kristal P lebih banyak daripada di kristal Q. Apa kesimpulannya?",
+        "options": [
+          "P punya proton lebih banyak daripada Q",
+          "P membeku lebih dahulu daripada Q",
+          "P meluruh lebih cepat daripada Q",
+          "P membeku lebih belakangan daripada Q"
+        ],
+        "answer_index": 1,
+        "explanation": "Argon-40 terus bertambah dari peluruhan kalium-40, jadi argon yang lebih banyak berarti waktu yang lebih lama sejak batuan membeku. Isotopnya sama, sehingga perbedaannya berasal dari lamanya waktu.",
+        "evidence_quote": "menunjukkan berapa lama waktu telah berlalu sejak batuan tersebut membeku",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_peran-neutrino-dan-antineutrino.html": [
+      {
+        "question": "Andai sebuah inti berubah hanya dengan melepas satu elektron, tanpa partikel lain. Bagaimana energi elektron dari banyak inti sejenis?",
+        "options": [
+          "Mendekati nol pada setiap peluruhan",
+          "Mengecil dari peluruhan ke peluruhan",
+          "Sama besar pada setiap peluruhan",
+          "Berbeda-beda pada setiap peluruhan"
+        ],
+        "answer_index": 2,
+        "explanation": "Tanpa partikel lain, seluruh selisih energi menjadi milik elektron, sehingga nilainya pasti. Hasil pengukuran menunjukkan energi yang bervariasi, dan inilah yang memicu krisis.",
+        "evidence_quote": "maka energi elektron seharusnya selalu sama dengan selisih massa antara $A$ dan $B$",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Energi elektron beta sering lebih kecil dari yang seharusnya. Bagaimana Niels Bohr dan Wolfgang Pauli menanggapinya?",
+        "options": [
+          "Bohr meragukan alat ukur, Pauli menambah partikel",
+          "Bohr meragukan hukum kekekalan, Pauli menambah partikel",
+          "Bohr meragukan hukum kekekalan, Pauli meragukan massa inti",
+          "Bohr menambah partikel, Pauli meragukan hukum kekekalan"
+        ],
+        "answer_index": 1,
+        "explanation": "Bohr membuka kemungkinan bahwa kekekalan energi tidak berlaku di tingkat subatomik. Pauli mempertahankan hukum itu dengan mengusulkan partikel tak terlihat yang membawa sisa energi.",
+        "evidence_quote": "Hukum Kekekalan Energi tidak berlaku di tingkat subatomik (pendapat Niels Bohr).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa nama yang semula dipakai Pauli untuk partikel usulannya kemudian diganti oleh Fermi?",
+        "options": [
+          "Nama itu terpakai untuk partikel berat di inti",
+          "Partikel itu ternyata punya muatan listrik",
+          "Nama itu terpakai untuk pasangan antimaterinya",
+          "Partikel itu ternyata temuan Chadwick di inti"
+        ],
+        "answer_index": 0,
+        "explanation": "Pauli menyebutnya neutron, lalu nama itu melekat pada partikel berat yang ditemukan Chadwick. Keduanya sama-sama netral tetapi merupakan partikel yang berbeda, sehingga Fermi memilih nama neutrino.",
+        "evidence_quote": "setelah James Chadwick menemukan partikel berat di inti atom yang sekarang kita kenal sebagai neutron",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Elektron cepat berhenti di dalam bahan padat, sedangkan neutrino lewat begitu saja. Sifat neutrino mana yang paling menjelaskan perbedaan ini?",
+        "options": [
+          "Helisitasnya kidal",
+          "Bilangan leptonnya +1",
+          "Spinnya bernilai ½",
+          "Muatan listriknya nol"
+        ],
+        "answer_index": 3,
+        "explanation": "Partikel bermuatan cepat terhenti, sedangkan neutrino tidak tertarik atau ditolak oleh proton dan elektron. Tiga sifat lain memang dimiliki neutrino, tetapi tidak menjelaskan daya tembusnya.",
+        "evidence_quote": "Mereka tidak tertarik atau ditolak oleh proton atau elektron.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Eksperimen terbaru memberi gambaran seperti apa tentang massa neutrino?",
+        "options": [
+          "Nol, karena ia menembus Bumi dengan mudah",
+          "Setara neutron, karena keduanya netral",
+          "Ada, tetapi jauh di bawah massa proton",
+          "Setara elektron, karena keduanya lepton"
+        ],
+        "answer_index": 2,
+        "explanation": "Massanya lama dianggap nol, tetapi kini diketahui ada walau sangat kecil, kurang dari sekitar sepermiliar massa proton. Sama-sama lepton atau sama-sama netral tidak membuat massanya setara.",
+        "evidence_quote": "eksperimen terbaru menunjukkan massa mereka sangat kecil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pasangan gaya mana yang masih memengaruhi neutrino?",
+        "options": [
+          "Gaya nuklir lemah dan gravitasi",
+          "Gaya elektromagnetik dan gaya nuklir lemah",
+          "Gaya nuklir kuat dan gaya nuklir lemah",
+          "Gaya nuklir kuat dan gravitasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Neutrino berinteraksi hanya melalui gaya nuklir lemah dan gravitasi. Ia tidak bermuatan sehingga gaya elektromagnetik tidak bekerja padanya, dan gaya kuat tidak termasuk dalam interaksinya.",
+        "evidence_quote": "Mereka hanya berinteraksi melalui **Gaya Nuklir Lemah** dan gravitasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah proton berubah menjadi neutron sambil menciptakan positron. Partikel apa yang harus menyertainya agar bilangan lepton total tetap nol?",
+        "options": [
+          "Antineutrino, bilangan lepton +1",
+          "Antineutrino, bilangan lepton −1",
+          "Neutrino, bilangan lepton −1",
+          "Neutrino, bilangan lepton +1"
+        ],
+        "answer_index": 3,
+        "explanation": "Positron punya bilangan lepton −1, jadi pasangannya harus bernilai +1, yaitu neutrino. Antineutrino bernilai −1 dan cocok untuk mengimbangi elektron pada beta minus.",
+        "evidence_quote": "sehingga neutrino (bilangan lepton +1) harus menyertainya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah partikel hasil peluruhan beta tidak bermuatan dan spinnya searah dengan arah geraknya. Partikel apa itu, dan dari peluruhan mana?",
+        "options": [
+          "Antineutrino, dari beta plus",
+          "Antineutrino, dari beta minus",
+          "Neutrino, dari beta plus",
+          "Neutrino, dari beta minus"
+        ],
+        "answer_index": 1,
+        "explanation": "Spin yang searah gerak menandai antineutrino, dan antineutrino lahir bersama elektron pada beta minus. Neutrino bersifat kidal, artinya spinnya berlawanan dengan arah gerak.",
+        "evidence_quote": "selalu bersifat tangan kanan (spin searah dengan arah gerak)",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam eksperimen Cowan dan Reines, satu antineutrino yang menabrak proton menghasilkan dua kilatan berurutan. Dari mana kilatan yang pertama?",
+        "options": [
+          "Proton yang berubah menjadi neutron",
+          "Antineutrino yang menabrak proton",
+          "Positron yang bertemu elektron",
+          "Neutron yang ditangkap inti lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Reaksinya menghasilkan positron dan neutron. Positron segera mengalami anihilasi dan memberi kilatan pertama. Neutron baru memberi kilatan kedua beberapa mikrodetik kemudian, setelah ditangkap inti lain.",
+        "evidence_quote": "Positron akan segera bertemu elektron dan menghasilkan kilatan cahaya gamma khas (anihilasi)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Cahaya dari sebuah ledakan bintang terhalang debu angkasa, sedangkan neutrinonya sampai ke Bumi. Neutrino itu membawa informasi tentang apa?",
+        "options": [
+          "Kepadatan di bagian dalam inti Bumi",
+          "Kandungan debu di sepanjang jalannya",
+          "Suhu dan warna permukaan bintang itu",
+          "Peristiwa di bagian dalam bintang itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Neutrino hampir tidak berinteraksi dengan materi, sehingga ia sampai ke Bumi tanpa hambatan dan memberi informasi langsung dari dalam bintang. Karena itu pula debu tidak meninggalkan catatan padanya. Untuk memetakan kepadatan inti Bumi, ilmuwan memakai neutrino yang dihasilkan di atmosfer.",
+        "evidence_quote": "memberikan informasi langsung tentang apa yang terjadi di bagian dalam bintang",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_spektrum-energi-kontinu.html": [
+      {
+        "question": "Dua sampel isotop murni diukur. Energi partikel dari sampel P menumpuk di sekitar 5,0 MeV, sedangkan energi partikel dari sampel Q tersebar dari hampir nol sampai 2,3 MeV. Tafsiran mana yang tepat?",
+        "options": [
+          "Keduanya memancarkan partikel alfa, dengan energi inti anak berbeda",
+          "Keduanya memancarkan partikel beta, dengan energi maksimum berbeda",
+          "P memancarkan partikel beta dan Q memancarkan partikel alfa",
+          "P memancarkan partikel alfa dan Q memancarkan partikel beta"
+        ],
+        "answer_index": 3,
+        "explanation": "Partikel alfa dari satu isotop membawa energi yang hampir sama, sehingga hasil ukurnya menumpuk di satu nilai. Partikel beta membawa energi dari hampir nol sampai Emax. Kalau P juga pemancar beta, energinya akan ikut tersebar.",
+        "evidence_quote": "semuanya akan memiliki energi yang hampir persis sama",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Mengapa partikel alfa dari isotop yang sama keluar dengan energi yang hampir sama setiap kali?",
+        "options": [
+          "Partikel alfa bermassa besar, sehingga energinya tidak berkurang di perjalanan ke detektor",
+          "Hasil peluruhannya hanya dua, sehingga bagian energi tiap hasil sudah tertentu",
+          "Partikel alfa sudah bergerak dengan laju yang sama di dalam inti sebelum dilepaskan",
+          "Yang diukur ribuan peluruhan, sehingga selisih energinya hilang karena dirata-ratakan"
+        ],
+        "answer_index": 1,
+        "explanation": "Dengan dua hasil saja, kekekalan energi dan momentum memaksa partikel alfa membawa jumlah energi yang tetap. Pada peluruhan beta ada hasil ketiga, sehingga pembagiannya bisa berubah-ubah. Pengukuran ribuan peluruhan beta pun tetap menunjukkan sebaran.",
+        "evidence_quote": "hukum kekekalan momentum dan energi memaksa partikel alfa untuk membawa jumlah energi yang **spesifik dan tetap**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pembagian energi dalam peluruhan beta dapat diibaratkan uang Rp100.000 yang dibagi bebas kepada tiga anak. Apa padanan jumlah Rp100.000 itu?",
+        "options": [
+          "Energi total yang dilepas oleh peluruhan",
+          "Energi kinetik partikel beta",
+          "Energi rata-rata partikel beta",
+          "Energi yang dibawa neutrino"
+        ],
+        "answer_index": 0,
+        "explanation": "Jumlah uangnya tetap, sedangkan bagian tiap anak berubah-ubah. Begitu juga Q: nilainya tetap, sedangkan bagian partikel beta dan neutrino berbeda dari satu peluruhan ke peluruhan lain. Energi partikel beta sendiri hanya bagian satu anak.",
+        "evidence_quote": "Ketiganya boleh berbagi secara bebas asalkan totalnya Rp100.000.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Grafik spektrum beta suatu isotop mencapai puncak di 0,3 MeV dan menyentuh sumbu horizontal di 1,0 MeV. Apa arti puncak di 0,3 MeV itu?",
+        "options": [
+          "Partikel beta dari isotop itu paling tinggi berenergi 0,3 MeV",
+          "Partikel beta paling jauh menembus bahan pada energi 0,3 MeV",
+          "Partikel beta yang keluar paling awal berenergi sekitar 0,3 MeV",
+          "Partikel beta paling banyak keluar dengan energi sekitar 0,3 MeV"
+        ],
+        "answer_index": 3,
+        "explanation": "Sumbu vertikal menunjukkan banyaknya partikel, jadi titik tertinggi menandai energi yang paling sering muncul. Batas energi partikel beta dibaca di ujung kanan grafik, yaitu 1,0 MeV. Sumbu horizontalnya energi, sehingga urutan waktu tidak terbaca di sana.",
+        "evidence_quote": "Sumbu vertikal menunjukkan seberapa banyak partikel yang keluar dengan energi tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Suatu peluruhan beta melepaskan energi total 1,7 MeV. Partikel betanya terukur membawa 0,5 MeV. Jika energi kinetik inti anak diabaikan, berapa energi yang dibawa neutrino?",
+        "options": [
+          "2,2 MeV",
+          "1,7 MeV",
+          "1,2 MeV",
+          "0,5 MeV"
+        ],
+        "answer_index": 2,
+        "explanation": "Q kira-kira sama dengan energi partikel beta ditambah energi neutrino, jadi 1,7 − 0,5 = 1,2 MeV. Hasil 2,2 MeV muncul kalau kedua angka dijumlahkan, padahal 1,7 MeV sudah merupakan totalnya. Hasil 0,5 MeV menganggap neutrino selalu mendapat sebanyak partikel beta, padahal pembagiannya bebas.",
+        "evidence_quote": "energi kinetik inti ($K_{\\text{inti}}$) biasanya diabaikan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah partikel beta terukur tepat di ujung kanan spektrum isotopnya. Apa yang terjadi dengan neutrino dalam peluruhan itu?",
+        "options": [
+          "Neutrino membawa energi sebesar partikel beta",
+          "Neutrino tidak dihasilkan dalam peluruhan itu",
+          "Neutrino hanya mendapat energi yang mendekati nol",
+          "Neutrino membawa energi terbesar yang mungkin"
+        ],
+        "answer_index": 2,
+        "explanation": "Di ujung kanan, partikel beta mengambil hampir seluruh energi peluruhan, sehingga sisanya untuk neutrino mendekati nol. Neutrino tetap dihasilkan karena peluruhan beta selalu punya tiga hasil. Neutrino berenergi besar muncul ketika partikel beta membawa energi kecil.",
+        "evidence_quote": "maka neutrino membawa energi mendekati nol",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Spektrum beta suatu isotop sudah diketahui dengan lengkap. Seorang peneliti ingin meramalkan energi partikel beta berikutnya dari isotop itu. Apa yang bisa ia ketahui?",
+        "options": [
+          "Batas bawah energinya, yaitu sepertiga dari Emax",
+          "Peluang bahwa energinya jatuh di suatu rentang nilai",
+          "Satu nilai pasti, yaitu Q dikurangi energi inti anak",
+          "Satu nilai pasti, yaitu energi di puncak grafik"
+        ],
+        "answer_index": 1,
+        "explanation": "Energi partikel beta bersifat probabilistik, sehingga spektrum hanya memberi distribusinya. Puncak grafik dan energi rata-rata menggambarkan sekumpulan besar partikel, sedangkan satu partikel bisa jatuh di mana saja antara nol dan Emax.",
+        "evidence_quote": "| **Prediktabilitas** | Pasti | Probabilistik (distribusi) |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah alat andaian menangkap elektron dan neutrino dari setiap peluruhan beta suatu isotop, lalu menjumlahkan energi keduanya. Seperti apa grafik hasil penjumlahan itu?",
+        "options": [
+          "Satu garis yang menumpuk di sekitar nilai Q",
+          "Satu garis di sekitar sepertiga nilai Q",
+          "Sebaran lebar dari hampir nol sampai Emax",
+          "Dua garis, satu untuk elektron dan satu untuk neutrino"
+        ],
+        "answer_index": 0,
+        "explanation": "Bagian elektron dan bagian neutrino memang berubah-ubah, tetapi jumlah keduanya tetap di setiap peluruhan. Karena itu hasil penjumlahannya menumpuk di satu nilai. Sebaran lebar muncul kalau hanya elektron yang diukur.",
+        "evidence_quote": "Total energi keduanya selalu tetap, sehingga **Hukum Kekekalan Energi tetap berlaku.**",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah sumber beta memiliki Emax 2,4 MeV. Berapa kira-kira energi rata-rata partikel betanya?",
+        "options": [
+          "1,6 MeV",
+          "2,4 MeV",
+          "1,2 MeV",
+          "0,8 MeV"
+        ],
+        "answer_index": 3,
+        "explanation": "Energi rata-rata partikel beta biasanya sekitar sepertiga Emax, jadi 2,4 ÷ 3 = 0,8 MeV. Hasil 1,2 MeV berasal dari anggapan bahwa rata-ratanya tepat di tengah rentang energi.",
+        "evidence_quote": "yang biasanya bernilai sekitar sepertiga dari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Fisikawan medis menghitung dosis dari sumber beta di jaringan. Mengapa nilai Emax saja belum cukup untuk itu?",
+        "options": [
+          "Energi partikelnya beragam, sehingga kedalaman berhentinya berbeda-beda",
+          "Partikel berenergi tertinggi berhenti di permukaan, sehingga tidak ikut terhitung",
+          "Nilai Emax berubah setiap kali inti dari isotop yang sama meluruh",
+          "Emax hanya mencatat energi neutrino, sedangkan dosis datang dari partikel beta"
+        ],
+        "answer_index": 0,
+        "explanation": "Partikel berenergi rendah berhenti di dekat permukaan, sedangkan yang berenergi tinggi menembus lebih dalam. Dosisnya jadi tidak seragam di seluruh kedalaman, dan kurva spektrum dibutuhkan untuk menghitungnya. Emax sendiri tetap untuk satu isotop.",
+        "evidence_quote": "Karena spektrumnya kontinu, dosis radiasi yang diterima jaringan tidak seragam di seluruh kedalaman.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_hukum-kekekalan-dalam-proses-nuklir.html": [
+      {
+        "question": "Pada beta plus, proton berubah menjadi neutron dan sebuah positron keluar. Pada penangkapan elektron, proton berubah menjadi neutron setelah sebuah elektron diserap. Apa kesamaan peran positron dan elektron itu?",
+        "options": [
+          "Keduanya menambah satu nukleon pada inti",
+          "Keduanya menyumbang bilangan lepton +1 pada reaksinya",
+          "Keduanya menggantikan neutrino dalam membawa energi",
+          "Keduanya membuat muatan total tetap seimbang"
+        ],
+        "answer_index": 3,
+        "explanation": "Muatan +1 milik proton tidak boleh lenyap begitu saja. Pada beta plus muatan itu dibawa keluar oleh positron, dan pada penangkapan elektron ia dinetralkan oleh muatan −1 elektron. Bilangan leptonnya berbeda, yaitu −1 untuk positron dan +1 untuk elektron.",
+        "evidence_quote": "Elektron diserap untuk menetralkan proton |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kalium-40 memiliki nomor atom 19. Inti mana yang mungkin terbentuk dari satu peluruhan beta kalium-40?",
+        "options": [
+          "Nomor atom 19 dan nomor massa 39",
+          "Nomor atom 20 dan nomor massa 40",
+          "Nomor atom 17 dan nomor massa 36",
+          "Nomor atom 20 dan nomor massa 41"
+        ],
+        "answer_index": 1,
+        "explanation": "Peluruhan beta menukar neutron dengan proton atau sebaliknya, jadi nomor atom bergeser satu dan nomor massa tetap 40. Setiap pilihan dengan nomor massa selain 40 mengubah jumlah nukleon.",
+        "evidence_quote": "tetapi jumlah total partikel berat (nukleon) ini tidak berubah",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang menulis reaksi khayalan: neutron → proton + antineutrino, tanpa partikel lain. Hukum kekekalan mana yang dilanggar?",
+        "options": [
+          "Muatan dan nomor massa",
+          "Muatan saja",
+          "Muatan dan bilangan lepton",
+          "Bilangan lepton saja"
+        ],
+        "answer_index": 2,
+        "explanation": "Muatan berubah dari 0 menjadi +1, dan bilangan lepton berubah dari 0 menjadi −1. Nomor massa tetap 1 karena neutron dan proton sama-sama satu nukleon. Elektron yang hilang dari reaksi itu mestinya menutup kedua selisih sekaligus.",
+        "evidence_quote": "Hukum ini menyatakan bahwa total bilangan lepton harus sama di kedua sisi persamaan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah inti menangkap elektron: proton + elektron → neutron + X. Partikel apakah X?",
+        "options": [
+          "Neutrino",
+          "Elektron",
+          "Positron",
+          "Antineutrino"
+        ],
+        "answer_index": 0,
+        "explanation": "Muatan di sisi kiri +1 dan −1, jadi totalnya nol dan X harus netral. Bilangan lepton di sisi kiri +1 dari elektron, jadi X juga harus +1, yaitu neutrino. Antineutrino memang netral, tetapi bilangan leptonnya −1.",
+        "evidence_quote": "| **Lepton ($L$)** | Menciptakan $e^-$ ($+1$) dan $\\bar{\\nu}$ ($-1$) | Menciptakan $e^+$ ($-1$) dan $\\nu$ ($+1$) | $e^-$ ($+1$) di kiri, $\\nu$ ($+1$) di kanan |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa menulis peluruhan beta plus sebagai proton → neutron + positron + antineutrino. Berapa total bilangan lepton di sisi kanan tulisannya?",
+        "options": [
+          "0",
+          "−1",
+          "+2",
+          "−2"
+        ],
+        "answer_index": 3,
+        "explanation": "Positron dan antineutrino sama-sama antilepton, masing-masing bernilai −1, jadi totalnya −2. Sisi kiri bernilai 0, sehingga tulisan itu melanggar kekekalan bilangan lepton. Reaksi yang seimbang memakai neutrino, yang bernilai +1.",
+        "evidence_quote": "Antilepton (positron, antineutrino) memiliki bilangan lepton $L = -1$.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah inti yang diam mengalami peluruhan beta minus, lalu inti anaknya terpental ke kiri. Apa yang harus berlaku bagi elektron dan antineutrino?",
+        "options": [
+          "Jumlah vektor momentum keduanya mengarah ke kanan",
+          "Elektron dan antineutrino masing-masing bergerak lurus ke kanan",
+          "Elektron bergerak ke kanan, sedangkan arah antineutrino tidak berpengaruh",
+          "Jumlah laju keduanya sama dengan laju inti anak"
+        ],
+        "answer_index": 0,
+        "explanation": "Momentum awalnya nol, jadi jumlah vektor momentum ketiga hasil juga harus nol. Elektron dan antineutrino boleh menyebar ke arah berbeda asalkan jumlah vektornya mengimbangi inti anak. Yang diseimbangkan adalah momentum, dan antineutrino ikut membawanya.",
+        "evidence_quote": "Jika inti sisa bergerak ke kiri, maka elektron dan neutrino harus bergerak ke arah yang menyeimbangkannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah inti diam meluruh. Seorang siswa mencatat energi kinetik nol sebelum peluruhan, sedangkan energi kinetik semua hasilnya berjumlah lebih dari nol. Ia menyimpulkan energi tidak kekal. Apa kekeliruannya?",
+        "options": [
+          "Ia belum menambahkan energi antineutrino di sisi akhir",
+          "Ia belum menghitung energi massa diam di kedua sisi",
+          "Ia belum mengurangkan energi inti anak dari energi elektron",
+          "Ia belum menyamakan muatan listrik di kedua sisi"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang kekal adalah energi massa diam ditambah energi kinetik. Energi kinetik sesudah peluruhan boleh lebih besar asalkan energi massa diamnya berkurang sebanyak itu. Energi antineutrino sudah termasuk dalam energi kinetik semua hasil.",
+        "evidence_quote": "Total energi massa diam ditambah energi kinetik harus sama sebelum dan sesudah peluruhan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karbon-11 (nomor atom 6) meluruh menjadi boron-11 (nomor atom 5) sambil memancarkan X dan sebuah neutrino. X bermuatan +1. Mengapa X tidak mungkin proton?",
+        "options": [
+          "Nomor massa di sisi kanan akan menjadi 12",
+          "Bilangan lepton di sisi kanan akan menjadi +2",
+          "Nomor massa di sisi kanan akan menjadi 10",
+          "Muatan total di sisi kanan akan menjadi +7"
+        ],
+        "answer_index": 0,
+        "explanation": "Boron-11 sudah berisi 11 nukleon, jadi tambahan satu proton membuatnya 12 dan melanggar kekekalan nomor massa. Muatannya sendiri cocok, yaitu +5 ditambah +1. Bilangan leptonnya hanya +1 dari neutrino, sedangkan positron membuatnya kembali nol.",
+        "evidence_quote": "Nomor massa ($A$) adalah jumlah total proton dan neutron di dalam inti.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah detektor di luar gedung reaktor mencatat jumlah antineutrino per detik turun separuh, padahal komposisi bahan bakarnya hampir sama. Kesimpulan mana yang paling masuk akal?",
+        "options": [
+          "Daya reaktor tetap, karena elektron kini tercipta tanpa antineutrino",
+          "Daya reaktor tetap, karena reaktor beralih ke peluruhan beta plus",
+          "Daya reaktor turun, karena peluruhan beta di dalamnya berkurang",
+          "Daya reaktor naik, karena antineutrino habis diubah menjadi panas"
+        ],
+        "answer_index": 2,
+        "explanation": "Setiap elektron dari peluruhan beta minus disertai satu antineutrino, sehingga jumlah antineutrino dapat dipakai untuk mengetahui daya reaktor dari luar gedung. Elektron tanpa antineutrino akan melanggar kekekalan bilangan lepton.",
+        "evidence_quote": "Mengetahui berapa banyak daya yang dihasilkan reaktor tanpa harus masuk ke dalam gedung.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Apa dasar penggunaan antineutrino untuk memeriksa apakah bahan bakar reaktor diselewengkan menjadi bahan senjata?",
+        "options": [
+          "Antineutrino hanya keluar dari bahan yang dapat dijadikan senjata",
+          "Jumlahnya hanya bergantung pada ukuran gedung reaktor",
+          "Muatannya meninggalkan jejak pada bahan yang dipindahkan",
+          "Ciri pancaran antineutrino bergeser jika isi bahan bakar diubah"
+        ],
+        "answer_index": 3,
+        "explanation": "Komposisi bahan bakar yang berbeda memberi tanda tangan antineutrino yang berbeda, sehingga perubahan yang disembunyikan dapat terbaca. Antineutrino keluar dari peluruhan beta di dalam bahan bakar reaktor, jadi kehadirannya saja belum menandakan penyelewengan.",
+        "evidence_quote": "tanda tangan antineutrino akan berubah jika komposisi bahan bakar berubah",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_cahaya-biru-yang-misterius.html": [
+      {
+        "question": "Di air, cahaya merambat sekitar 0,75c. Sebuah elektron melintas di air yang sama dengan laju 0,9c. Mengapa hal ini tidak melanggar batas kecepatan Einstein?",
+        "options": [
+          "Batas itu adalah laju cahaya di ruang hampa",
+          "Batas itu naik ketika elektron berada di dalam medium",
+          "Batas itu hanya berlaku untuk cahaya, sedangkan elektron punya massa",
+          "Batas itu berlaku untuk benda yang tidak bermuatan listrik"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang tidak bisa dilampaui adalah c, laju cahaya di ruang hampa, dan 0,9c masih di bawahnya. Di air cahaya melambat, sehingga partikel dapat mendahuluinya. Nilai c sendiri tidak berubah karena medium.",
+        "evidence_quote": "Kecepatan yang tidak bisa dilampaui adalah kecepatan cahaya **di dalam ruang hampa ($c$)**.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah kaca memiliki indeks bias 1,5. Pada laju berapa sebuah elektron mulai menimbulkan radiasi Cherenkov di dalamnya?",
+        "options": [
+          "Di atas sekitar 1,50c",
+          "Di atas sekitar 0,50c",
+          "Di atas sekitar 0,75c",
+          "Di atas sekitar 0,67c"
+        ],
+        "answer_index": 3,
+        "explanation": "Laju cahaya di kaca itu c dibagi 1,5, yaitu sekitar 0,67c, dan elektron harus melampauinya. Nilai 0,75c berlaku untuk air yang indeks biasnya sekitar 1,33. Laju 1,50c muncul kalau c dikalikan indeks bias, dan tidak ada partikel yang bisa mencapainya.",
+        "evidence_quote": "ditentukan oleh indeks bias ($n$) medium tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Neutron dan elektron melintasi air dengan laju yang sama, lebih cepat dari cahaya di air. Hanya elektron yang secara langsung menimbulkan radiasi Cherenkov. Mengapa?",
+        "options": [
+          "Neutron menimbulkan pendaran yang seluruhnya berada di ultraviolet",
+          "Neutron bermassa besar, sehingga gelombang yang timbul saling meniadakan",
+          "Neutron menyerap kembali foton yang dilepas molekul air",
+          "Neutron tidak punya muatan untuk memolarisasi molekul air"
+        ],
+        "answer_index": 3,
+        "explanation": "Pendaran bermula ketika muatan partikel mendorong elektron-elektron di molekul air dan membuatnya terpolarisasi. Neutron netral, sehingga langkah pertama itu tidak terjadi. Gelombang yang saling meniadakan adalah ciri partikel bermuatan yang terlalu lambat.",
+        "evidence_quote": "muatan negatifnya mendorong elektron-elektron dalam molekul air",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Elektron beta melintas cepat di kolam reaktor dan muncul pendaran biru. Apa yang secara langsung melepaskan foton-foton itu?",
+        "options": [
+          "Elektron beta yang direm oleh inti oksigen",
+          "Elektron beta yang ditangkap molekul air",
+          "Molekul air yang kembali ke keadaan stabil",
+          "Inti radioaktif yang membuang sisa energinya"
+        ],
+        "answer_index": 2,
+        "explanation": "Elektron yang lewat membuat molekul air terpolarisasi. Setelah elektron berlalu, molekul-molekul itu kembali stabil dan melepaskan energi sebagai foton. Elektron beta menjadi pemicunya, sedangkan cahayanya datang dari air di sekitar lintasan.",
+        "evidence_quote": "Saat kembali stabil, mereka melepaskan energi dalam bentuk foton (cahaya).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah elektron melintas di air dengan laju 0,6c. Molekul air di sekitarnya tetap terpolarisasi, lalu kembali stabil, tetapi pendaran tidak tampak. Mengapa?",
+        "options": [
+          "Gelombang cahaya itu tertinggal jauh di belakang elektron",
+          "Gelombang cahaya dari molekul-molekul itu saling meniadakan",
+          "Gelombang cahaya dari molekul-molekul itu bergeser ke ultraviolet",
+          "Gelombang cahaya itu menyatu di satu sudut yang terlalu sempit"
+        ],
+        "answer_index": 1,
+        "explanation": "Laju 0,6c masih di bawah laju cahaya di air, sekitar 0,75c. Pada keadaan ini gelombang yang dilepaskan molekul-molekul air saling meniadakan. Gelombang yang menyatu di satu sudut baru terjadi kalau partikel mendahului cahaya di air.",
+        "evidence_quote": "gelombang cahaya yang dilepaskan molekul-molekul ini saling meniadakan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sudut pancaran Cherenkov memenuhi cos θ = 1/(nβ). Laju elektron di air dinaikkan dari 0,80c menjadi 0,95c. Apa yang terjadi dengan sudut θ?",
+        "options": [
+          "Mengecil, karena cos θ mengecil",
+          "Tetap, karena hanya bergantung pada n",
+          "Membesar, karena nilai cos θ mengecil",
+          "Membesar, karena cos θ membesar"
+        ],
+        "answer_index": 2,
+        "explanation": "β naik, sehingga nilai 1/(nβ) turun dari sekitar 0,94 menjadi sekitar 0,79. Untuk sudut antara 0° dan 90°, kosinus yang lebih kecil berarti sudut yang lebih besar. Arah perubahan sudut berlawanan dengan arah perubahan kosinusnya.",
+        "evidence_quote": "adalah rasio kecepatan partikel terhadap kecepatan cahaya di ruang hampa",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Andai mata kita dapat melihat ultraviolet, bagaimana pendaran Cherenkov di kolam reaktor akan tampak?",
+        "options": [
+          "Lebih terang, karena sebagian besar pancarannya ada di ultraviolet",
+          "Lebih redup, karena pancaran ultraviolet meniadakan cahaya biru",
+          "Lebih merah, karena frekuensi rendah menyumbang energi terbesar",
+          "Sama terang, karena pancarannya hanya berisi cahaya biru dan ungu"
+        ],
+        "answer_index": 0,
+        "explanation": "Semakin tinggi frekuensinya, semakin banyak energi yang dipancarkan, sehingga sebagian besar radiasi berada di ultraviolet. Warna biru dan ungu tampak karena itulah frekuensi tertinggi yang masih dapat dideteksi mata kita.",
+        "evidence_quote": "Sebagian besar radiasi sebenarnya berada di spektrum **Ultraviolet**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama beberapa tahun, pendaran biru di kolam bahan bakar bekas makin redup, padahal airnya tetap jernih. Apa yang ditunjukkan perubahan ini?",
+        "options": [
+          "Aktivitas radioaktif bahan bakar itu telah menurun",
+          "Elektron betanya kini melaju lebih cepat di air",
+          "Indeks bias air di kolam itu telah bertambah besar",
+          "Radiasinya telah berpindah dari bahan bakar ke air"
+        ],
+        "answer_index": 0,
+        "explanation": "Pendaran ini dipicu elektron cepat dari bahan yang masih radioaktif, jadi cahaya yang meredup menandakan aktivitasnya berkurang. Elektron yang lebih cepat atau indeks bias yang lebih besar justru mendukung munculnya pendaran. Cahaya redup tidak berarti bahan itu aman didekati.",
+        "evidence_quote": "Jika cahaya biru meredup, itu menandakan aktivitas radioaktif telah menurun.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Bagaimana detektor Super-Kamiokande di Jepang dapat mempelajari neutrino lewat radiasi Cherenkov?",
+        "options": [
+          "Energinya memanaskan air sampai molekulnya memancarkan cahaya",
+          "Tumbukannya dengan air menghasilkan elektron atau muon cepat",
+          "Peluruhannya di air menghasilkan foton biru yang ditangkap sensor",
+          "Lajunya di air melebihi cahaya, sehingga neutrino itu berpendar"
+        ],
+        "answer_index": 1,
+        "explanation": "Radiasi Cherenkov memerlukan partikel bermuatan. Neutrino yang menabrak molekul air menghasilkan elektron atau muon berkecepatan tinggi, dan partikel inilah yang memicu cahaya. Laju tinggi saja tidak membuat neutrino berpendar, karena ia tidak bermuatan.",
+        "evidence_quote": "Ketika neutrino menabrak molekul air, ia menghasilkan elektron atau muon berkecepatan tinggi yang memicu radiasi Cherenkov.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah elektron melaju 0,99c di ruang hampa. Apakah radiasi Cherenkov muncul?",
+        "options": [
+          "Ya, karena lajunya jauh di atas 0,75c",
+          "Tidak, karena elektron tidak bisa mendahului cahaya di sana",
+          "Tidak, karena lajunya harus tepat sama dengan c",
+          "Ya, karena muatannya tidak terhalang medium"
+        ],
+        "answer_index": 1,
+        "explanation": "Radiasi Cherenkov menuntut partikel mendahului cahaya di tempat yang sama. Di ruang hampa cahaya bergerak dengan c, dan elektron tidak bisa mencapainya. Batas 0,75c hanya berlaku di air, dan tanpa medium tidak ada molekul yang terpolarisasi.",
+        "evidence_quote": "Ingat kembali bahwa fenomena ini mensyaratkan adanya medium tempat cahaya bisa dilampaui.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_laju-peluruhan-dan-waktu-paruh.html": [
+      {
+        "question": "Waktu paruh suatu isotop satu jam. Kamu punya sampel berisi miliaran intinya, dan satu inti di antaranya kamu beri tanda. Apa yang bisa diramalkan?",
+        "options": [
+          "Keduanya tidak bisa diramalkan, karena peluruhan bersifat acak",
+          "Keduanya bisa diramalkan, karena waktu paruhnya sudah diketahui",
+          "Saat meluruhnya inti bertanda bisa diramalkan, sisa sampel tidak",
+          "Sisa sampel bisa diramalkan, saat meluruhnya inti bertanda tidak"
+        ],
+        "answer_index": 3,
+        "explanation": "Peluruhan setiap inti berlangsung acak, jadi saatnya tidak bisa ditebak. Perilaku sekelompok besar inti justru dapat diramalkan dengan sangat akurat, dan waktu paruh menggambarkan kelompok itu. Setelah satu jam, inti bertanda bisa sudah meluruh, bisa juga belum.",
+        "evidence_quote": "Namun, kita bisa memprediksi dengan sangat akurat bagaimana **sekelompok besar atom** akan berperilaku.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seribu dadu dikocok berulang kali, dan setiap dadu yang menunjukkan angka 6 dikeluarkan. Mengapa jumlah dadu yang keluar cenderung makin sedikit dari kocokan ke kocokan?",
+        "options": [
+          "Angka 6 sudah terlalu sering muncul di kocokan awal",
+          "Peluang tiap dadu menunjukkan angka 6 makin kecil",
+          "Dadu yang tersisa adalah dadu yang sulit menunjukkan angka 6",
+          "Dadu yang mengikuti tiap kocokan makin sedikit jumlahnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Peluang tiap dadu tetap sama di setiap kocokan, sedangkan jumlah dadunya berkurang. Inti radioaktif berperilaku serupa: laju peluruhan mengikuti jumlah inti yang masih ada. Inti yang bertahan tidak menjadi lebih kebal.",
+        "evidence_quote": "Seiring berjalannya waktu, jumlah dadu yang tersisa semakin sedikit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa yang digambarkan oleh konstanta peluruhan λ suatu isotop?",
+        "options": [
+          "Bagian inti yang tersisa setelah satu waktu paruh",
+          "Waktu yang diperlukan sampai separuh inti meluruh",
+          "Peluang sebuah inti meluruh per satuan waktu",
+          "Jumlah inti yang meluruh per satuan waktu"
+        ],
+        "answer_index": 2,
+        "explanation": "λ melekat pada jenis isotop dan menyatakan peluang peluruhan per satuan waktu. Jumlah inti yang meluruh per detik disebut aktivitas, yang masih bergantung pada banyaknya inti: A = λN. Waktu sampai separuh inti meluruh adalah waktu paruh.",
+        "evidence_quote": "Ini menunjukkan probabilitas peluruhan per unit waktu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Isotop P dan Q sama-sama berjumlah satu juta inti. Konstanta peluruhan P dua kali konstanta peluruhan Q. Perbandingan mana yang tepat?",
+        "options": [
+          "Aktivitas P dua kali Q, dan waktu paruhnya setengah Q",
+          "Aktivitas P sama dengan Q, dan waktu paruhnya setengah Q",
+          "Aktivitas P dua kali Q, dan waktu paruhnya dua kali Q",
+          "Aktivitas P setengah Q, dan waktu paruhnya dua kali Q"
+        ],
+        "answer_index": 0,
+        "explanation": "Aktivitas adalah λ dikali jumlah inti, jadi dengan jumlah inti yang sama P lebih aktif dua kali. Waktu paruh adalah 0,693 dibagi λ, jadi λ yang lebih besar memberi waktu paruh yang lebih pendek. Keduanya bergerak berlawanan arah.",
+        "evidence_quote": "**Konstanta peluruhan ($\\lambda$)** menentukan seberapa cepat suatu zat meluruh.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Suatu isotop memiliki konstanta peluruhan 0,231 per jam. Berapa waktu paruhnya?",
+        "options": [
+          "4,3 jam",
+          "0,33 jam",
+          "3,0 jam",
+          "0,16 jam"
+        ],
+        "answer_index": 2,
+        "explanation": "Waktu paruh = 0,693 ÷ λ = 0,693 ÷ 0,231 = 3,0 jam. Hasil 0,33 jam muncul kalau pembagiannya terbalik, 0,16 jam kalau kedua angka dikalikan, dan 4,3 jam kalau yang dihitung hanya 1 ÷ λ.",
+        "evidence_quote": "$T_{1/2} = \\frac{0{,}693}{\\lambda}$",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata: waktu paruh isotop ini 10 menit, jadi setelah 20 menit isotopnya habis. Di mana letak kekeliruannya?",
+        "options": [
+          "Waktu paruh yang kedua berlangsung lebih lama daripada yang pertama",
+          "Separuh yang kedua berubah kembali menjadi isotop semula",
+          "Waktu paruh baru mulai dihitung setelah separuh isotop meluruh",
+          "Separuh yang kedua dihitung dari isotop yang masih tersisa"
+        ],
+        "answer_index": 3,
+        "explanation": "Setiap waktu paruh memotong separuh dari sisa terakhir, jadi setelah 20 menit masih ada seperempat. Lama setiap waktu paruh tetap 10 menit. Kekeliruannya ada pada anggapan bahwa jumlah yang meluruh selalu sama banyak.",
+        "evidence_quote": "Setelah 20 menit, sampel itu belum habis. Yang tersisa 250 g, setengah dari 500 g.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aktivitas suatu isotop mula-mula 640 MBq dan waktu paruhnya 6 jam. Berapa aktivitasnya setelah 24 jam?",
+        "options": [
+          "40 MBq",
+          "80 MBq",
+          "160 MBq",
+          "20 MBq"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam 24 jam berlalu 24 ÷ 6 = 4 waktu paruh, jadi aktivitasnya 640 × (½)⁴ = 640 ÷ 16 = 40 MBq. Hasil 160 MBq muncul kalau 640 langsung dibagi 4, padahal setiap waktu paruh membagi dua. Hasil 80 MBq berarti baru tiga kali dibagi dua.",
+        "evidence_quote": "Tentukan jumlah waktu paruh yang telah berlalu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam satu menit terjadi 6.000 peluruhan di sebuah sumber beta. Berapa aktivitas sumber itu?",
+        "options": [
+          "100 Bq",
+          "360.000 Bq",
+          "60 Bq",
+          "6.000 Bq"
+        ],
+        "answer_index": 0,
+        "explanation": "Becquerel menghitung peluruhan per detik, jadi 6.000 dibagi 60 detik menghasilkan 100 Bq. Angka 6.000 masih berupa peluruhan per menit, sedangkan 360.000 muncul kalau dikalikan 60.",
+        "evidence_quote": "1 peluruhan per detik (Satuan SI)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Aktivitas sebuah sampel turun dari 96 kBq menjadi 12 kBq dalam 15 hari. Berapa waktu paruh isotopnya?",
+        "options": [
+          "7,5 hari",
+          "5 hari",
+          "8 hari",
+          "3 hari"
+        ],
+        "answer_index": 1,
+        "explanation": "Dari 96 ke 12 aktivitas dibagi dua sebanyak tiga kali: 48, 24, lalu 12. Tiga waktu paruh berlangsung 15 hari, jadi satu waktu paruh 5 hari. Angka 8 adalah perbandingan aktivitas awal dan akhir, sedangkan 3 adalah jumlah waktu paruhnya.",
+        "evidence_quote": "adalah durasi yang dibutuhkan agar sampel berkurang menjadi setengahnya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua wadah berisi isotop yang sama, wadah pertama 10 gram dan wadah kedua 40 gram. Wadah mana yang isotopnya lebih dulu tinggal separuh dari jumlah awal?",
+        "options": [
+          "Wadah 10 gram, karena inti yang harus meluruh lebih sedikit",
+          "Keduanya bersamaan, karena konstanta peluruhannya sama besar",
+          "Wadah 10 gram, karena konstanta peluruhannya lebih besar",
+          "Wadah 40 gram, karena peluruhan per detiknya lebih banyak"
+        ],
+        "answer_index": 1,
+        "explanation": "Waktu paruh hanya ditentukan oleh λ, dan λ sama untuk isotop yang sama. Wadah 40 gram memang mengalami lebih banyak peluruhan per detik, tetapi separuh jumlah awalnya juga lebih banyak. Kedua hal itu saling mengimbangi.",
+        "evidence_quote": "Laju peluruhan inti atom berbanding lurus dengan jumlah inti yang masih ada.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_aplikasi-dan-manfaat-peluruhan-beta.html": [
+      {
+        "question": "Sifat partikel beta mana yang membuatnya dapat merusak tumor dengan dampak terbatas pada organ di sekitarnya?",
+        "options": [
+          "Energinya habis dalam beberapa milimeter jaringan di sekitar sumber",
+          "Energinya baru banyak dilepas setelah jauh dari letak sumbernya",
+          "Kerusakan DNA yang ditimbulkannya khusus terjadi pada sel kanker",
+          "Daya tembusnya di jaringan lebih rendah daripada partikel alfa"
+        ],
+        "answer_index": 0,
+        "explanation": "Partikel beta cukup kuat untuk merusak DNA, dan energinya habis dalam jarak pendek dari sumbernya. Jarak pendek inilah yang melindungi organ di sekitarnya, sebab sel sehat pun dapat rusak kalau terkena. Daya tembus beta lebih besar daripada alfa.",
+        "evidence_quote": "jangkauannya di dalam jaringan tubuh sangat terbatas (hanya beberapa milimeter)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Radiasi eksternal melewati kulit dan jaringan sehat sebelum sampai di tumor. Mengapa brakiterapi dapat menghindari jalur ini?",
+        "options": [
+          "Sumbernya ditempatkan di dalam atau di dekat tumor",
+          "Sumbernya diminum lalu diserap oleh jaringan tumor",
+          "Sumbernya berada di luar tubuh dengan energi lebih rendah",
+          "Sumbernya memancarkan sinar gamma yang mudah diarahkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada brakiterapi, radiasi langsung bekerja di lokasi tumor sehingga tidak perlu menembus tubuh dari luar. Larutan isotop yang diminum dipakai pada pemeriksaan tiroid dengan iodin-131. Jangkauan beta yang pendek membuat dosisnya terkumpul di sekitar sumber.",
+        "evidence_quote": "Brakiterapi adalah jenis pengobatan kanker ketika sumber radioaktif diletakkan langsung di dalam atau di dekat tumor.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pasien meminum larutan iodin-131, lalu sebuah alat di luar tubuh memetakan sebarannya di kelenjar tiroid. Apa yang ditangkap alat itu?",
+        "options": [
+          "Antineutrino yang lepas dari setiap peluruhan",
+          "Partikel beta yang keluar menembus leher",
+          "Atom xenon yang terbentuk di kelenjar tiroid",
+          "Sinar gamma yang ikut terpancar saat isotop meluruh"
+        ],
+        "answer_index": 3,
+        "explanation": "Iodin-131 memancarkan partikel beta, tetapi jangkauannya di jaringan hanya beberapa milimeter. Alat pemindai melacak sebaran isotop lewat sinar gamma yang ikut dipancarkan. Dari sebaran itulah keabnormalan kelenjar tiroid dapat terdeteksi.",
+        "evidence_quote": "Alat pemindai dapat melacak distribusi isotop tersebut melalui sinar gamma yang menyertai peluruhannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di pabrik foil, lembaran keluar terlalu tebal, lalu tekanan rol dinaikkan sampai lembaran menipis ke ukuran yang benar. Bagaimana hitungan detektor beta berubah selama koreksi itu?",
+        "options": [
+          "Tetap, karena sumber betanya tidak berubah",
+          "Naik, karena makin sedikit partikel yang terserap",
+          "Turun, karena makin sedikit partikel yang terserap",
+          "Turun, karena makin banyak partikel yang terserap"
+        ],
+        "answer_index": 1,
+        "explanation": "Lembaran yang menipis menyerap lebih sedikit partikel, sehingga lebih banyak yang sampai ke detektor di sisi seberang. Detektor menghitung partikel yang lolos, jadi hitungannya bergerak berlawanan dengan jumlah yang terserap. Sumber yang tetap tidak membuat hitungan tetap.",
+        "evidence_quote": "artinya material terlalu **tebal** (lebih banyak partikel yang terserap)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pabrik kertas mengganti sumber beta di alat ukur ketebalannya dengan sumber gamma. Apa akibatnya pada hitungan detektor?",
+        "options": [
+          "Naik ketika kertas menebal dan turun ketika menipis",
+          "Turun ke nol karena kertas menahan seluruh radiasinya",
+          "Hampir tidak berubah walaupun ketebalan kertasnya berubah",
+          "Berubah lebih tajam sehingga selisih tebal makin jelas"
+        ],
+        "answer_index": 2,
+        "explanation": "Sinar gamma terlalu kuat dan menembus kertas tanpa berkurang secara berarti, sehingga perubahan tebal yang kecil tidak terbaca. Hitungan yang turun ke nol cocok untuk partikel alfa, yang terhenti oleh kertas tipis. Daya tembus lebih besar justru menurunkan kepekaan alat.",
+        "evidence_quote": "sehingga tidak sensitif terhadap perubahan ketebalan yang kecil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Detektor kromatografi gas dengan sumber beta sedang memeriksa sampel makanan. Arus listriknya mendadak menurun. Apa penyebab yang paling sesuai dengan cara kerjanya?",
+        "options": [
+          "Partikel beta mengionisasi lebih banyak molekul gas",
+          "Partikel beta tertahan oleh lapisan makanan",
+          "Molekul residu pestisida melepaskan elektron",
+          "Molekul residu pestisida menangkap elektron"
+        ],
+        "answer_index": 3,
+        "explanation": "Elektron dari peluruhan beta menabrak molekul gas dan menciptakan arus listrik. Molekul polutan yang lewat menangkap elektron, sehingga arusnya turun dan tercatat sebagai sinyal. Ionisasi tambahan atau elektron yang dilepas akan menaikkan arusnya.",
+        "evidence_quote": "jika ada molekul polutan yang lewat dan menangkap elektron, arus tersebut menurun dan tercatat sebagai sinyal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karbon-14 di tubuh tanaman jagung terus meluruh, tetapi selama tanaman itu hidup rasio karbon-14 di tubuhnya sama dengan rasio di atmosfer. Mengapa?",
+        "options": [
+          "Karbon-12 di tubuhnya meluruh sama cepat",
+          "Fotosintesis terus memasok karbon baru dari udara",
+          "Nitrogen hasil peluruhan diubah tanaman kembali menjadi karbon-14",
+          "Sinar kosmik mengubah nitrogen di daunnya menjadi karbon-14"
+        ],
+        "answer_index": 1,
+        "explanation": "Selama hidup, jagung terus menyerap CO₂ yang mengandung karbon-14, sehingga rasionya mengikuti atmosfer. Setelah tanaman mati pasokan itu berhenti, dan rasionya mulai turun. Karbon-12 stabil, sedangkan pembentukan karbon-14 oleh sinar kosmik terjadi di atmosfer.",
+        "evidence_quote": "Akibatnya, rasio ${}^{14}\\text{C}$ dalam tubuh makhluk hidup sama dengan rasio di atmosfer.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penanggalan radiokarbon membandingkan karbon-14 dengan karbon-12 di dalam artefak kayu. Apa yang membuat karbon-12 layak menjadi pembanding?",
+        "options": [
+          "Jumlahnya tidak berubah sejak pohon mati",
+          "Jumlahnya sama banyak dengan karbon-14 saat pohon mati",
+          "Jumlahnya bertambah saat karbon-14 meluruh",
+          "Jumlahnya berkurang secepat karbon-14"
+        ],
+        "answer_index": 0,
+        "explanation": "Karbon-12 stabil, jadi jumlahnya menjadi patokan tetap ketika karbon-14 berkurang. Karbon-14 yang meluruh berubah menjadi nitrogen, sehingga karbon-12 tidak bertambah karenanya. Kalau keduanya berkurang sama cepat, rasionya tidak akan menunjukkan umur.",
+        "evidence_quote": "sementara jumlah karbon stabil (${}^{12}\\text{C}$) tetap sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kadar karbon-14 pada sepotong kayu kuno tinggal seperdelapan dari kadar pada pohon hidup. Dengan waktu paruh 5.730 tahun, berapa perkiraan umurnya?",
+        "options": [
+          "11.460 tahun",
+          "22.920 tahun",
+          "45.840 tahun",
+          "17.190 tahun"
+        ],
+        "answer_index": 3,
+        "explanation": "Seperdelapan sama dengan tiga kali dibagi dua, jadi umurnya 3 × 5.730 = 17.190 tahun. Hasil 45.840 tahun muncul kalau 5.730 dikalikan 8, padahal 8 adalah faktor penurunan kadar. Dua waktu paruh, atau 11.460 tahun, baru menyisakan seperempat.",
+        "evidence_quote": "Satu periode waktu paruh mengurangi konsentrasi menjadi separuhnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang arkeolog hanya bisa mengirim satu temuan untuk penanggalan radiokarbon. Temuan mana yang cocok?",
+        "options": [
+          "Tulang hewan berumur sekitar 100.000 tahun",
+          "Fosil kayu berumur sekitar 2 juta tahun",
+          "Tiang kayu berumur sekitar 3.000 tahun",
+          "Koin perunggu berumur 2.000 tahun"
+        ],
+        "answer_index": 2,
+        "explanation": "Metode ini membaca karbon-14 yang dulu diserap makhluk hidup, dan jangkauannya sampai sekitar 50.000 tahun. Tulang dan fosil kayu itu berasal dari makhluk hidup, tetapi umurnya melewati jangkauan. Koin perunggu tidak pernah menyerap karbon lewat fotosintesis atau makanan.",
+        "evidence_quote": "menentukan usia fosil atau artefak kayu yang berumur hingga 50.000 tahun",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/12_keamanan-dan-proteksi-radiasi-beta.html": [
+      {
+        "question": "Suatu radiasi menembus selembar kertas, tetapi hampir seluruhnya tertahan oleh pelat akrilik setebal 1 cm. Jenis radiasi apa yang paling sesuai?",
+        "options": [
+          "Partikel alfa",
+          "Sinar gamma",
+          "Sinar-X",
+          "Partikel beta"
+        ],
+        "answer_index": 3,
+        "explanation": "Partikel alfa sudah terhenti oleh kertas, sedangkan sinar gamma dan sinar-X memerlukan timbal tebal atau beton. Partikel beta berada di antaranya: kertas dapat ditembus, dan plastik yang cukup tebal menghentikan sebagian besarnya.",
+        "evidence_quote": "Dapat menembus kertas dan masuk ke dalam jaringan kulit hingga beberapa milimeter, tergantung energinya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu berada dua meter dari sebuah sumber beta tanpa perisai. Mengapa jarak itu belum tentu melindungimu?",
+        "options": [
+          "Partikel beta menembus tubuh sejauh sinar gamma",
+          "Partikel beta dapat menempuh beberapa meter di udara",
+          "Udara mengubah partikel beta menjadi sinar-X",
+          "Intensitas radiasi beta tidak dipengaruhi oleh jarak"
+        ],
+        "answer_index": 1,
+        "explanation": "Jangkauan beta di udara bisa beberapa meter, jadi dua meter masih mungkin terjangkau. Menjauh tetap berguna karena intensitasnya berkurang drastis seiring jarak. Sumber radioaktif hanya boleh ditangani petugas terlatih, jadi menjauhlah dan laporkan kepada mereka.",
+        "evidence_quote": "Sedang (beberapa meter di udara, beberapa mm di jaringan tubuh).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Debu yang mengandung isotop pemancar beta terhirup oleh seseorang. Mengapa keadaan ini lebih berisiko daripada debu yang sama berada di luar tubuh?",
+        "options": [
+          "Laju peluruhan isotopnya bertambah cepat di dalam tubuh",
+          "Partikel betanya berubah menjadi sinar gamma di paru-paru",
+          "Energi partikel betanya diterima organ tanpa halangan kulit",
+          "Daya tembus partikel betanya meningkat setelah masuk ke tubuh"
+        ],
+        "answer_index": 2,
+        "explanation": "Di dalam tubuh, partikel beta melepaskan energinya langsung ke sel organ yang sensitif, yang dapat merusak DNA dan meningkatkan risiko kanker. Sifat radiasinya sendiri tidak berubah. Orang yang mungkin menghirup bahan radioaktif perlu segera ditangani petugas proteksi radiasi dan tenaga medis.",
+        "evidence_quote": "partikel beta akan melepaskan energinya langsung ke sel-sel organ yang sensitif tanpa ada penghalang kulit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti memakai fosfor-32, pemancar beta murni. Ia sudah bekerja di balik layar akrilik, tetapi tetap mengenakan kacamata pelindung. Risiko apa yang dikurangi kacamata itu?",
+        "options": [
+          "Radiasi pantulan yang mengenai lensa mata",
+          "Uap fosfor-32 yang terhirup saat bekerja",
+          "Sinar gamma fosfor-32 yang menembus layar",
+          "Panas dari layar akrilik yang terkena beta"
+        ],
+        "answer_index": 0,
+        "explanation": "Lensa mata sangat sensitif terhadap radiasi beta, dan kerusakannya dapat memicu katarak. Layar menahan pancaran langsung, sedangkan kacamata menjaga mata dari radiasi yang mungkin memantul. Fosfor-32 pemancar beta murni, jadi ia tidak mengirim sinar gamma.",
+        "evidence_quote": "menggunakan kacamata pelindung untuk menjaga mata dari radiasi yang mungkin memantul",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Partikel beta berenergi tinggi menghantam pelat timbal, lalu di sisi lain pelat terdeteksi sinar-X. Dari mana sinar-X itu berasal?",
+        "options": [
+          "Sinar gamma dari sumber yang melemah di dalam timbal",
+          "Energi gerak partikel beta yang mendadak direm",
+          "Inti timbal yang menjadi radioaktif setelah terkena beta",
+          "Partikel beta yang menembus pelat tanpa kehilangan energi"
+        ],
+        "answer_index": 1,
+        "explanation": "Partikel beta melambat mendadak di bahan bernomor atom tinggi, dan sebagian energi geraknya menjadi sinar-X. Inilah bremsstrahlung atau radiasi pengereman. Timbalnya tidak perlu menjadi radioaktif, dan sumbernya tidak perlu memancarkan gamma.",
+        "evidence_quote": "Energi kinetik yang hilang akibat pengereman mendadak ini diubah menjadi bentuk radiasi lain, yaitu **Sinar-X**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sifat apa yang membuat akrilik cocok menjadi perisai utama untuk partikel beta minus?",
+        "options": [
+          "Atom penyusunnya bernomor atom tinggi",
+          "Muatan listriknya menetralkan partikel beta",
+          "Permukaannya memantulkan partikel beta ke sumber",
+          "Atom penyusunnya bernomor atom rendah"
+        ],
+        "answer_index": 3,
+        "explanation": "Akrilik kaya hidrogen dan karbon, sehingga partikel beta berhenti tanpa menghasilkan banyak sinar-X. Timbal dipilih untuk menahan gamma karena nomor atomnya tinggi, dan sifat itu justru memicu sinar-X ketika terkena beta. Partikel beta diserap di dalam bahannya.",
+        "evidence_quote": "Material ini cocok karena kaya akan hidrogen dan karbon (nomor atom rendah).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perisai untuk sumber beta minus berenergi tinggi akan disusun dari akrilik dan timbal, karena di sekitarnya terukur sinar-X sekunder. Susunan mana yang sesuai?",
+        "options": [
+          "Timbal di sisi sumber, akrilik di sisi luar",
+          "Timbal di kedua sisi, akrilik di tengahnya",
+          "Urutan bebas, asalkan tebal totalnya sama",
+          "Akrilik di sisi sumber, timbal di sisi luar"
+        ],
+        "answer_index": 3,
+        "explanation": "Partikel beta perlu dihentikan dulu oleh bahan bernomor atom rendah, lalu timbal di luar menahan sinar-X yang masih timbul. Timbal di sisi sumber langsung terkena beta dan memicu sinar-X lebih banyak. Rancangan perisai sungguhan dikerjakan petugas proteksi radiasi.",
+        "evidence_quote": "di lapisan dalam untuk menghentikan partikel beta, kemudian tambahkan material **High-Z** (Timbal) di lapisan luar",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Waktu, jarak, dan perisai adalah tiga prinsip proteksi radiasi. Tindakan petugas laboratorium mana yang terutama menerapkan prinsip jarak?",
+        "options": [
+          "Memasang layar akrilik di depan vial isotop",
+          "Menyimpan vial isotop dalam wadah berdinding plastik",
+          "Mengambil vial isotop dengan penjepit",
+          "Membatasi lamanya bekerja di dekat vial isotop"
+        ],
+        "answer_index": 2,
+        "explanation": "Penjepit menjauhkan tangan dari sumber, dan intensitas beta berkurang drastis seiring jarak. Layar dan wadah plastik termasuk perisai, sedangkan membatasi lama kerja termasuk prinsip waktu. Ketiganya dipakai bersama untuk menekan dosis.",
+        "evidence_quote": "Gunakan penjepit (forceps) atau alat kendali jarak jauh saat menangani isotop beta.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Petugas terlatih harus bekerja di dekat sumber beta minus. Perisai akrilik sudah terpasang dan jaraknya sudah diatur sejauh yang memungkinkan. Langkah tambahan mana yang masih menurunkan dosisnya?",
+        "options": [
+          "Menggeser sumber lebih dekat supaya tugas lebih mudah dilihat",
+          "Bekerja sepelan mungkin supaya setiap gerakan lebih teliti",
+          "Menyusun urutan kerja sebelum mendekat supaya tugas lebih singkat",
+          "Mengganti perisai akrilik dengan lembaran timbal yang tipis"
+        ],
+        "answer_index": 2,
+        "explanation": "Dosis bertambah seiring lamanya seseorang berada di dekat sumber, jadi waktu di sana perlu dipersingkat. Bekerja sangat pelan memperpanjang paparan, dan menggeser sumber lebih dekat menaikkannya. Lembaran timbal yang langsung terkena beta memicu sinar-X, dan sinar-X memerlukan timbal tebal untuk ditahan.",
+        "evidence_quote": "Semakin sedikit waktu yang dihabiskan di dekat sumber, semakin kecil dosis yang diterima.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pelat aluminium dan pelat akrilik sama-sama dapat menjadi perisai beta. Kelebihan apa yang dimiliki akrilik bagi teknisi?",
+        "options": [
+          "Benda yang ditangani tetap terlihat selama bekerja",
+          "Partikel beta menembusnya tanpa menimbulkan sinar-X",
+          "Nomor atomnya tinggi sehingga pelatnya bisa lebih tipis",
+          "Sinar gamma tertahan sebaik oleh timbal tebal"
+        ],
+        "answer_index": 0,
+        "explanation": "Akrilik transparan memungkinkan teknisi melihat pekerjaannya tanpa terpapar langsung pancaran beta. Aluminium juga bernomor atom rendah, tetapi tidak tembus pandang. Perisai beta bekerja dengan menghentikan partikelnya, dan sinar gamma tetap memerlukan timbal tebal atau beton.",
+        "evidence_quote": "perisai akrilik transparan banyak dipakai karena memungkinkan teknisi melihat apa yang dikerjakan",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

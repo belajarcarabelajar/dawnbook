@@ -1,0 +1,1721 @@
+{
+  "book": "etimologi-dan-derivasi-anthropos",
+  "chapters": {
+    "content/01_akar-kata-anthropos.html": [
+      {
+        "question": "Temanmu hafal rumus \"anēr untuk laki-laki, anthrōpos untuk manusia\". Lalu ia menemukan syair yang memakai anēr untuk makhluk fana yang berhadapan dengan Zeus. Apa akibat temuan itu bagi rumusnya?",
+        "options": [
+          "Rumus itu gugur, karena kedua kata terbukti bersinonim dalam semua pemakaian",
+          "Rumus itu harus dibalik, karena anēr ternyata lebih luas daripada anthrōpos",
+          "Rumus itu tetap utuh, karena yang berhadapan dengan Zeus tentu seorang laki-laki",
+          "Rumus itu tinggal kecenderungan, karena pemakaian kedua kata bisa bersinggungan"
+        ],
+        "answer_index": 3,
+        "explanation": "Rumus itu cocok dengan arti pertama anēr, yaitu laki-laki dewasa atau suami. Anēr juga dipakai untuk manusia fana yang dibedakan dari dewa, sehingga garis pemisahnya kabur. Kabur berbeda dari hilang: lingkup anthrōpos tetap lebih lebar.",
+        "evidence_quote": "Begitu *anēr* dipakai untuk menyebut manusia fana di hadapan dewa, garis pemisahnya menjadi kabur.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penyair Yunani menyebut pahlawannya brotos, padahal ia bisa memilih anēr atau anthrōpos. Apa yang paling mungkin ingin ia tekankan?",
+        "options": [
+          "Pahlawan itu laki-laki yang sudah dewasa",
+          "Pahlawan itu mewakili umat manusia",
+          "Pahlawan itu suatu hari akan mati",
+          "Pahlawan itu berbeda dari binatang"
+        ],
+        "answer_index": 2,
+        "explanation": "Brotos berarti fana dan ditelusuri ke akar yang bermakna mati. Anēr pada arti pertamanya menyebut laki-laki dewasa. Anthrōpos menyebut manusia sebagai makhluk yang berbeda dari dewa dan binatang, sekaligus umat manusia.",
+        "evidence_quote": "yang berarti fana dan ditelusuri ke sebuah akar yang bermakna mati atau fana",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Bahasa puisi Yunani menyimpan anēr, anthrōpos, dan brotos berdampingan. Cara mana yang tepat untuk memahami hubungan ketiganya?",
+        "options": [
+          "Tiga golongan orang, dibedakan menurut kedudukannya",
+          "Satu makhluk yang sama, disorot dari sisi yang berlainan",
+          "Satu kata yang sama, berubah bentuk dari zaman ke zaman",
+          "Tiga makhluk berbeda, dari yang fana sampai yang abadi"
+        ],
+        "answer_index": 1,
+        "explanation": "Ketiganya diibaratkan jendela yang menghadap ke makhluk yang sama. Lewat anēr ia tampak sebagai laki-laki, lewat anthrōpos sebagai sesama manusia, lewat brotos sebagai makhluk yang akan mati.",
+        "evidence_quote": "Tiga kata itu seperti tiga jendela yang menghadap ke makhluk yang sama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa membaca naskah Yunani dan mendapati anthrōpos diperlakukan sebagai kata feminin. Bagaimana ia sebaiknya menilai temuan itu?",
+        "options": [
+          "Kata yang berbeda, karena di dalamnya ada unsur gynē",
+          "Pemakaian khusus, karena kata itu sedang menyebut dewi",
+          "Salah tulis, karena kata itu merupakan bentuk lain dari anēr",
+          "Wajar, karena kata itu bisa berjenis maskulin maupun feminin"
+        ],
+        "answer_index": 3,
+        "explanation": "Anthrōpos menyebut manusia dan umat manusia, dan tata bahasanya mengizinkan jenis maskulin maupun feminin. Dugaan salah tulis muncul kalau anthrōpos disamakan dengan anēr, yang arti pertamanya laki-laki dewasa.",
+        "evidence_quote": "Dalam tata bahasanya, ia bisa berjenis maskulin maupun feminin.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam dialog Cratylus, Socrates menunjuk satu kemampuan yang membuat manusia pantas bernama anthrōpos. Kejadian mana yang paling menggambarkan kemampuan itu?",
+        "options": [
+          "Seseorang mengenali ayahnya dari kejauhan, lalu berlari menyambutnya",
+          "Seseorang memandang bulan, lalu memikirkan mengapa bentuknya berubah",
+          "Seseorang melihat pohon tumbang, lalu teringat bahwa hidupnya terbatas",
+          "Seseorang memandang bulan, lalu menyebutkan namanya kepada anaknya"
+        ],
+        "answer_index": 1,
+        "explanation": "Menurut Socrates, binatang lain melihat tanpa memeriksa, sedangkan manusia menengadah dan menimbang apa yang telah dilihatnya. Menyebut nama atau mengenali seseorang belum memuat langkah menimbang itu.",
+        "evidence_quote": "Setelah melihat, ia menengadah dan merenungkan apa yang telah dilihatnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di buku catatannya, seorang siswa menulis, \"Asal kata anthrōpos: makhluk yang menengadah dan menimbang. Sumber: Plato.\" Perbaikan mana yang paling tepat?",
+        "options": [
+          "Catat sebagai usulan ahli bahasa yang setara dengan usulan-usulan lain",
+          "Tambahkan bahwa asal kata itu cocok dengan catatan Yunani Mikenai",
+          "Ganti sumbernya menjadi Socrates, lalu pertahankan asal katanya",
+          "Simpan sebagai renungan tentang manusia, dan biarkan asal katanya terbuka"
+        ],
+        "answer_index": 3,
+        "explanation": "Penjelasan itu etimologi jenaka yang Plato berikan kepada Socrates dalam sebuah dialog. Ilmu bahasa melacak asal kata dengan cara lain, jadi gambaran itu boleh disimpan sebagai renungan saja. Mengganti nama sumber tidak mengubah sifat penjelasannya.",
+        "evidence_quote": "asalkan tidak dicatat sebagai asal-usul kata",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kata anthrōpos sudah tercatat dalam bahasa Yunani Mikenai sebagai a-to-ro-qo. Kesimpulan mana yang aman ditarik dari catatan itu?",
+        "options": [
+          "Kata itu sudah dipakai pada masa Mikenai, sedangkan asalnya masih terbuka",
+          "Kata itu dipinjam pada masa Mikenai dari bahasa bangsa tetangga",
+          "Kata itu dibentuk pada masa Mikenai dari gabungan dua kata Yunani",
+          "Kata itu berarti laki-laki pada masa Mikenai, lalu meluas menjadi manusia"
+        ],
+        "answer_index": 0,
+        "explanation": "Catatan pertama memberi tahu kapan sebuah kata mulai terlihat dalam tulisan. Dari mana kata itu terbentuk adalah pertanyaan lain, dan untuk anthrōpos pertanyaan itu belum terjawab pasti.",
+        "evidence_quote": "Kata ini pertama kali tercatat dalam bahasa Yunani Mikenai, dengan bentuk *a-to-ro-qo*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ada usulan bahwa anthrōpos tersusun dari anēr dan ōps (wajah). Mengapa bentuk genitif andros menyulitkan usulan itu?",
+        "options": [
+          "Turunan anēr semestinya membawa bunyi d, dan bunyi itu tidak ada di anthrōpos",
+          "Genitif andros sudah berarti wajah, sehingga unsur ōps menjadi berlebihan",
+          "Turunan anēr semestinya membawa bunyi th, dan bunyi itu tidak ada di andros",
+          "Genitif andros lebih muda daripada anthrōpos, sehingga urutannya terbalik"
+        ],
+        "answer_index": 0,
+        "explanation": "Bentuk andros memperlihatkan bunyi δ (d) yang diharapkan muncul pada turunan anēr. Bunyi itu tidak terlihat di anthrōpos. Karena itu usulan ini punya batu sandungan, walau Rosén tetap membelanya.",
+        "evidence_quote": "Kalau kata itu memang turunan *anēr*, orang akan berharap menemukan bunyi δ di dalamnya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah situs menulis, \"Arti asal anthrōpos adalah makhluk bumi.\" Keterangan apa yang paling perlu ditambahkan?",
+        "options": [
+          "Arti itu berasal dari permainan kata Socrates dalam dialog Cratylus",
+          "Arti itu hanya berlaku ketika anthrōpos menyebut seorang laki-laki",
+          "Arti itu usulan seorang ahli, dan ada usulan lain yang menyainginya",
+          "Arti itu dipastikan oleh bentuk tertua yang tercatat, a-to-ro-qo"
+        ],
+        "answer_index": 2,
+        "explanation": "Makna yang bersifat bumi diusulkan Garnier pada 2008. Rosén membela gabungan anēr dan ōps, sedangkan Beekes menduga kata itu Pra-Yunani. Selama usulan-usulan ini belum bermuara pada satu jawaban, satu usulan tidak bisa ditulis sebagai kepastian.",
+        "evidence_quote": "Garnier (2008) mengusulkan penurunan lain yang bermakna *earthly*, sesuatu yang bersifat bumi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengira androgynos (asal kata androgini) tersusun dari \"manusia\" dan \"perempuan\". Di mana letak kekeliruannya?",
+        "options": [
+          "Unsur andr- memang dari anthrōpos, tetapi artinya di sini fana",
+          "Unsur gyn- berarti wajah, sedangkan unsur andr- sudah tepat",
+          "Unsur andr- berasal dari anēr, jadi artinya laki-laki",
+          "Unsur gyn- berarti manusia, sedangkan unsur andr- berarti perempuan"
+        ],
+        "answer_index": 2,
+        "explanation": "Androgynos menggabungkan anēr, dengan bentuk dasar andr-, dan gynē, perempuan. Kata berawalan andro- adalah keturunan anēr, sedangkan warisan anthrōpos dikenali dari unsur anthrop-.",
+        "evidence_quote": "yang menggabungkan *anēr*, dengan bentuk dasar *andr-*, dan *gynē*, perempuan",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/02_antropologi-ragawi-dan-budaya.html": [
+      {
+        "question": "Sebuah blog menulis, \"Kata Inggris anthropology diambil langsung dari bahasa Yunani kuno.\" Koreksi mana yang tepat?",
+        "options": [
+          "Bahannya Yunani, tetapi kata itu masuk lewat bahasa Latin Baru",
+          "Bahan dan jalurnya sama-sama Latin Baru, tanpa unsur Yunani",
+          "Bahannya Latin, tetapi kata itu masuk lewat bahasa Yunani kuno",
+          "Bahannya Yunani, tetapi kata itu baru dirangkai di Amerika Serikat"
+        ],
+        "answer_index": 0,
+        "explanation": "Anthropology berasal dari anthropologia dalam bahasa Latin Baru. Kata Latin Baru itu sendiri merangkai anthrōpos dan -logia. Asal bahan dan jalur masuk sebuah kata adalah dua hal yang perlu dipisahkan.",
+        "evidence_quote": "sendiri berasal dari bahasa Latin Baru *anthropologia*, rangkaian *anthrōpos* dan *-logia*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang antropolog di Amerika Serikat hampir seluruh waktunya menekuni arkeologi. Apakah itu berlawanan dengan sifat antropologi yang holistik?",
+        "options": [
+          "Ya, karena holistik berarti mendalami keempat bidang sama dalamnya",
+          "Tidak, karena sifat holistik hanya dituntut dari antropologi budaya",
+          "Ya, karena arkeologi berdiri di luar empat bidang antropologi",
+          "Tidak, selama ia tetap mengenal bidang antropologi lainnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Sifat holistik ada pada ilmunya, yang merangkai banyak sisi manusia. Seorang antropolog biasanya mendalami satu atau dua dari empat bidang sambil tetap mengenal semuanya, dan arkeologi termasuk salah satunya.",
+        "evidence_quote": "Seorang antropolog biasanya mendalami satu atau dua di antaranya, sambil tetap mengenal keempatnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua mahasiswa meneliti bahasa sebuah suku. Yang satu memakai peta AAA, yang lain memakai peta yang merujuk pada Koentjaraningrat. Di mana kajian bahasa itu berada?",
+        "options": [
+          "Di kedua peta ia bernaung di bawah antropologi budaya bersama etnologi",
+          "Di peta AAA ia bidang tersendiri, di peta lainnya ia bernaung di bawah budaya",
+          "Di peta AAA ia bernaung di bawah budaya, di peta lainnya ia cabang tersendiri",
+          "Di kedua peta ia menjadi bidang tersendiri yang sejajar dengan budaya"
+        ],
+        "answer_index": 1,
+        "explanation": "AAA menghitung linguistik sebagai satu dari empat bidang. Peta yang merujuk Koentjaraningrat hanya punya dua cabang besar, dan etnolinguistik ada di bawah antropologi budaya. Kajian yang sama bisa menempati kotak yang berbeda.",
+        "evidence_quote": "Cabang kedua adalah antropologi budaya, dengan prasejarah, etnolinguistik, dan etnologi di bawahnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Paleoantropologi dan prasejarah kedengarannya sama-sama mengurus masa lampau. Dalam pembagian dua cabang yang merujuk pada Koentjaraningrat, bagaimana letak keduanya?",
+        "options": [
+          "Keduanya di cabang fisik, karena menyangkut peninggalan purba",
+          "Paleoantropologi di cabang budaya, prasejarah di cabang fisik",
+          "Paleoantropologi di cabang fisik, prasejarah di cabang budaya",
+          "Keduanya di cabang budaya, karena menyangkut sejarah manusia"
+        ],
+        "answer_index": 2,
+        "explanation": "Pembagian ini memisahkan tubuh dan budaya, sehingga zaman yang dikaji tidak menentukan letaknya. Paleoantropologi masuk antropologi fisik, sedangkan prasejarah masuk antropologi budaya bersama etnolinguistik dan etnologi.",
+        "evidence_quote": "Cabang pertama adalah antropologi fisik, atau antropologi ragawi dalam padanan yang dipakai judul bab ini, dan di dalamnya ada paleoantropologi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang antropolog mengamati para perajin batik memegang canting. Pertanyaan mana yang bernaung di bawah payung ragawi?",
+        "options": [
+          "Kata apa yang dipakai perajin untuk menamai gerak tangannya?",
+          "Bagaimana cara duduk membatik diajarkan dari ibu ke anak?",
+          "Otot apa yang bekerja saat canting ditahan tetap miring?",
+          "Mengapa tangan kanan dianggap lebih pantas memegang canting?"
+        ],
+        "answer_index": 2,
+        "explanation": "Payung ragawi bertanya tentang tubuh itu sendiri, seperti tulang, otot, dan kulit yang memungkinkan sebuah gerakan. Pertanyaan lain memang menyebut tangan dan cara duduk, sedangkan yang ditanyakan adalah kebiasaan, ajaran, dan bahasa.",
+        "evidence_quote": "tentang tulang, otot, dan kulit yang membuat gerakan menyuap itu mungkin",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang peneliti ingin memahami mengapa warga sebuah gang memberi makan burung liar setiap pagi. Rencana kerja mana yang paling etnografis?",
+        "options": [
+          "Ikut kegiatan pagi mereka berulang kali sambil mendengarkan cerita warga",
+          "Membagikan angket kepada seluruh warga lalu menghitung alasan terbanyak",
+          "Mewawancarai pakar burung lalu mencocokkan jawabannya dengan data warga",
+          "Merekam kegiatan satu pagi penuh lalu menelaah rekamannya berulang kali"
+        ],
+        "answer_index": 0,
+        "explanation": "Etnografi berarti keterlibatan langsung yang berlangsung lama, dengan datang lagi dan lagi. Rekaman satu pagi bisa ditelaah berkali-kali, tetapi penelitinya tetap hanya hadir sekali.",
+        "evidence_quote": "Ia perlu datang lagi dan lagi, ikut terlibat dalam keseharian orang-orang yang ditelitinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah berbulan-bulan tinggal di sebuah kampung, kapan seorang etnografer boleh berkata bahwa ia mulai memahami suatu kebiasaan?",
+        "options": [
+          "Saat ia sudah menjalankannya sebagai bagian dari hidupnya sendiri",
+          "Saat ia sudah menemukan manfaatnya yang tidak disadari para pelakunya",
+          "Saat ia bisa menilainya dengan ukuran yang berlaku di banyak tempat",
+          "Saat ia bisa menerangkannya seperti pelakunya sendiri memandangnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Tujuan keterlibatan panjang itu adalah sanggup menceritakan kebiasaan dari sudut pandang orang yang menjalaninya. Ikut menjalankan kebiasaan bisa menjadi jalannya, sedangkan ukurannya tetap pemahaman akan pandangan mereka.",
+        "evidence_quote": "sampai ia sanggup menceritakan sebuah kebiasaan dari sudut pandang mereka sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di rumah temanmu, tidak seorang pun menyentuh makanan sebelum kakek mulai makan. Kamu merasa itu aneh. Tanggapan mana yang paling sejalan dengan relativisme budaya?",
+        "options": [
+          "Menerimanya sebagai hal baik, karena setiap budaya pasti punya alasan",
+          "Mencari tahu artinya bagi keluarga itu, baru menentukan sikap",
+          "Membandingkannya dengan aturan di rumahmu, baru menentukan sikap",
+          "Mengikutinya dengan sopan, karena tamu tidak perlu tahu alasannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Relativisme budaya mengajak kita mencoba memahami sebuah praktik di dalam konteks budayanya sendiri. Memahami datang lebih dulu, dan sikapmu diputuskan sesudahnya. Langsung menganggapnya baik berarti melompati langkah memahami.",
+        "evidence_quote": "sebuah praktik dicoba dipahami di dalam konteks budayanya sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ebola ikut menyebar lewat pemakaman di Liberia pada 2014. Mengapa pengetahuan tentang virus saja belum cukup untuk menanganinya?",
+        "options": [
+          "Tindakan yang menularkan itu juga sangat berarti bagi keluarga",
+          "Cara penularannya belum dikenal, sehingga keluarga perlu ditanyai dulu",
+          "Ritual itu baru muncul saat wabah, sehingga asal-usulnya perlu dilacak",
+          "Keluarga tidak menyentuh jenazah, sehingga sumber virusnya sulit dilacak"
+        ],
+        "answer_index": 0,
+        "explanation": "Keluarga memandikan dan menyentuh jenazah kerabatnya, ritual yang sangat mereka hargai dan yang ikut menyebarkan virus. Karena itu pengetahuan tentang penularan dan pengetahuan tentang makna dibutuhkan bersamaan.",
+        "evidence_quote": "Pengetahuan tentang penularan dan pengetahuan tentang makna bertemu dalam satu peristiwa yang sama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berkata, \"Kalau kita menghargai budaya, tata cara pemakaman tidak boleh diubah, meski ada wabah.\" Pelajaran apa dari kerja para antropolog saat wabah Ebola yang menjawabnya?",
+        "options": [
+          "Tata cara perlu dihapus dulu, lalu makna tradisinya dijelaskan kemudian",
+          "Tata cara bisa dibuat lebih aman dengan tradisi setempat tetap dihormati",
+          "Tata cara setempat perlu diganti dengan tata cara yang berlaku di negara lain",
+          "Tata cara lama boleh dijalankan asalkan maknanya sudah dipahami petugas"
+        ],
+        "answer_index": 1,
+        "explanation": "Antropolog membantu WHO merancang pemakaman yang lebih aman dan menghormati tradisi setempat. Menghargai makna ritual tidak menghapus bahaya penularannya, jadi saat wabah petunjuk petugas kesehatan tetap perlu diikuti.",
+        "evidence_quote": "membantu WHO merancang pemakaman yang lebih aman dan menghormati tradisi setempat",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/03_filantropi-sebagai-cinta-pada-sesama.html": [
+      {
+        "question": "Dalam Prometheus Bound, Kratos menyebut kebiasaan Prometheus philanthrōpou tropou. Dibandingkan dengan kata filantropi yang kita pakai hari ini, apa yang paling jelas berbeda?",
+        "options": [
+          "Sasarannya, di adegan itu kaum bangsawan dan kini orang yang kekurangan",
+          "Arti dasarnya, di adegan itu memuja para dewa dan kini mencintai manusia",
+          "Kegiatannya, di adegan itu menyumbang harta dan kini menolong dengan tenaga",
+          "Penilaiannya, di adegan itu celaan dan kini nama sebuah kebajikan"
+        ],
+        "answer_index": 3,
+        "explanation": "Arti dasarnya, mencintai manusia, sudah ada sejak adegan itu. Yang berubah adalah penilaiannya: Kratos memperlakukannya sebagai kebiasaan buruk yang harus ditinggalkan, sedangkan kita memakainya untuk sebuah kebajikan.",
+        "evidence_quote": "Mencintai manusia diperlakukan sebagai kebiasaan buruk yang harus ditinggalkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah poster penggalangan dana menulis, \"Filantropi secara harfiah berarti menyumbangkan uang.\" Koreksi mana yang paling tepat?",
+        "options": [
+          "Secara harfiah kata itu tentang menolong orang miskin, dan uang hanyalah salah satu sarananya",
+          "Secara harfiah kata itu tentang mencintai kebajikan, dan manusia adalah salah satu sasarannya",
+          "Secara harfiah kata itu tentang mencintai manusia, dan menyumbang adalah salah satu makna kininya",
+          "Secara harfiah kata itu tentang memberi dengan ikhlas, dan jumlah uangnya tidak dipersoalkan"
+        ],
+        "answer_index": 2,
+        "explanation": "Philanthrōpos berarti mencintai umat manusia, dan separuh belakangnya adalah anthrōpos. Uang tidak disebut di dalam susunan katanya. Kegiatan menyumbang masuk ke dalam makna philanthropy hari ini yang memang lebar.",
+        "evidence_quote": "Kata sifat itu, φιλάνθρωπος (*philanthrōpos*), berarti mencintai umat manusia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kampung kebanjiran setiap musim hujan. Dalam kerangka para pegiat, bantuan mana yang paling dekat ke filantropi, dibedakan dari amal?",
+        "options": [
+          "Menyumbang dana besar untuk dapur umum di posko",
+          "Membiayai perbaikan saluran air di kampung itu",
+          "Mendirikan yayasan yang membagikan sembako setiap banjir",
+          "Mengajak ribuan donatur membeli selimut dan pakaian kering"
+        ],
+        "answer_index": 1,
+        "explanation": "Kerangka itu membedakan kebutuhan hari ini dari akar masalah. Saluran air menyentuh sebab banjirnya, sedangkan sembako, dapur umum, dan selimut menjawab kebutuhan saat banjir. Besarnya dana dan bentuk lembaganya tidak menentukan.",
+        "evidence_quote": "Amal dipahami sebagai pertolongan untuk kebutuhan hari ini, sedangkan filantropi diarahkan pada akar masalah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah diskusi, seseorang berkata, \"Menurut kamus, membagikan sembako tidak termasuk filantropi.\" Apa yang keliru dari ucapan itu?",
+        "options": [
+          "Pembedaan itu cara berpikir para pegiat, dan kamus tidak memuatnya",
+          "Pembedaan itu hanya berlaku untuk sumbangan berupa uang tunai",
+          "Pembedaan itu dibuat ahli ekonomi, dan para pegiat menolaknya",
+          "Pembedaan itu sudah usang, dan kamus kini memakai arti Yunaninya"
+        ],
+        "answer_index": 0,
+        "explanation": "Memisahkan amal dan filantropi berguna untuk memikirkan tujuan sebuah pemberian. Pemisahan itu hidup di kalangan pegiat, sedangkan kamus tidak mencatatnya sebagai definisi. Jadi kamus tidak bisa dijadikan dasar ucapannya.",
+        "evidence_quote": "Pembedaan itu berguna sebagai cara berpikir, walau kamus tidak mencatatnya sebagai definisi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap Sabtu, seorang akuntan merapikan pembukuan sebuah panti tanpa dibayar. Dengan ungkapan time, talent, treasure, apa yang sedang ia berikan?",
+        "options": [
+          "Waktu dan harta",
+          "Harta dalam bentuk jasa",
+          "Keahlian dan harta",
+          "Waktu dan keahlian"
+        ],
+        "answer_index": 3,
+        "explanation": "Ia memberikan jam kerjanya dan keterampilannya. Treasure menunjuk pada harta, dan tidak ada uang yang ia serahkan. Ungkapan ini mengingatkan bahwa pemberian bisa berbentuk selain uang.",
+        "evidence_quote": "sebuah pemberian bisa berupa jam kerja dan keterampilan, selain uang",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Luks (1988) dan Moll bersama rekan-rekannya (2006) sama-sama meneliti orang yang memberi atau menolong. Apa yang membedakan jenis bukti keduanya?",
+        "options": [
+          "Luks memakai laporan para penolong, Moll memakai pemindaian otak",
+          "Luks memakai pemindaian otak, Moll memakai laporan para penolong",
+          "Luks memakai laporan para penerima, Moll memakai pemindaian otak",
+          "Luks memakai laporan para penolong, Moll memakai catatan sumbangan"
+        ],
+        "answer_index": 0,
+        "explanation": "Luks berangkat dari survei: para perempuan yang rutin menolong melaporkan sendiri rasa tenang yang mereka alami. Moll dan rekan-rekannya melihat sistem imbalan di otak ketika orang memutuskan menyumbang. Laporan perasaan dan kerja otak adalah dua jenis bukti yang berlainan.",
+        "evidence_quote": "Ia berangkat dari survei terhadap lebih dari 1.700 perempuan yang rutin menolong orang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang yakin bahwa memberi lewat lembaga baru dimulai oleh orang-orang superkaya zaman modern. Fakta mana yang paling melemahkan keyakinannya?",
+        "options": [
+          "The Giving Pledge sudah diluncurkan sebelum Kitabisa.com dikenal orang",
+          "Drama Yunani sudah memuat kata sifat yang berarti mencintai manusia",
+          "Wakaf dan dana perwalian gereja sudah berjalan berabad-abad sebelumnya",
+          "Rockefeller Foundation sudah berdiri sebelum istilah philanthrocapitalism ada"
+        ],
+        "answer_index": 2,
+        "explanation": "Wakaf dikenal sejak abad ke-7 Masehi, dan gereja mengelola dana perwalian pada Abad Pertengahan. Rockefeller Foundation memang lebih tua daripada istilah itu, tetapi ia sendiri lahir dari kekayaan raksasa zaman modern.",
+        "evidence_quote": "Pada Abad Pertengahan, gereja mengelola dana perwalian untuk amal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Matthew Bishop memakai istilah philanthrocapitalism untuk gejala tertentu. Contoh mana yang paling sesuai?",
+        "options": [
+          "Seorang miliarder berjanji lewat wasiat menyerahkan sebagian besar hartanya untuk amal",
+          "Sebuah perusahaan mensponsori konser amal supaya mereknya makin dikenal pembeli",
+          "Ribuan pegawai kantor mengumpulkan sumbangan kecil lewat situs urun dana",
+          "Seorang miliarder mengelola hibahnya dengan target dan evaluasi seperti di perusahaannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Istilah itu menamai orang kaya yang memakai cara kerja bisnis untuk memberi. Janji lewat wasiat menyebut berapa banyak yang diserahkan, tetapi belum menunjukkan cara kerja bisnis dalam pemberiannya.",
+        "evidence_quote": "untuk menamai orang-orang kaya yang memakai cara kerja bisnis untuk memberi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andreoni memberi nama warm-glow giving pada satu jenis kesenangan. Kejadian mana yang paling pas dengan istilah itu?",
+        "options": [
+          "Seseorang senang saat mendengar anak yang ia biayai akhirnya lulus sekolah",
+          "Seseorang senang saat memasukkan uang ke kotak amal, tanpa tahu siapa penerimanya",
+          "Seseorang senang saat tetangga yang pernah ia tolong membalas bantuannya",
+          "Seseorang senang saat namanya dipasang di dinding aula sebagai donatur"
+        ],
+        "answer_index": 1,
+        "explanation": "Warm-glow giving menunjuk kesenangan yang datang dari tindakan memberi itu sendiri. Pada kejadian lain, rasa senangnya bersumber dari hasil bantuan, pengakuan, atau balasan.",
+        "evidence_quote": "menamai kesenangan yang datang dari tindakan memberi itu sendiri sebagai *warm-glow giving*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah iklan donasi mengutip penelitian pemindaian otak, lalu menulis, \"Terbukti: rajin menyumbang membuat hidup lebih bahagia.\" Mengapa kesimpulan iklan itu terlalu jauh?",
+        "options": [
+          "Penelitiannya baru memperlihatkan sirkuit imbalan ikut aktif saat orang memberi",
+          "Penelitiannya baru memindai otak penerima bantuan dan belum memindai pemberinya",
+          "Penelitiannya baru memeriksa pajak wajib dan belum memeriksa sumbangan sukarela",
+          "Penelitiannya baru menunjukkan otak lebih aktif saat menerima uang daripada memberi"
+        ],
+        "answer_index": 0,
+        "explanation": "Studi Moll dan Harbaugh melihat area atau sistem imbalan bekerja ketika seseorang memberi. Kesimpulan yang lebih jauh, termasuk soal kebahagiaan hidup, belum bisa ditarik dari sana. Harbaugh sendiri memeriksa pajak wajib dan juga sumbangan sukarela.",
+        "evidence_quote": "Temuan-temuan ini sebatas menunjukkan bahwa memberi ikut menggerakkan sirkuit imbalan di otak.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/04_ketika-misantropi-tumbuh-dari-kecewa.html": [
+      {
+        "question": "Misalkan ada istilah yang dirangkai dari mîsos di depan dan kata Yunani untuk \"hal baru\" di belakang. Dengan pola yang sama seperti misantropi, apa arti harfiahnya?",
+        "options": [
+          "Cara baru untuk membenci",
+          "Kebencian pada manusia zaman baru",
+          "Kekecewaan pada hal baru",
+          "Kebencian pada hal baru"
+        ],
+        "answer_index": 3,
+        "explanation": "Mîsos berarti kebencian, dan unsur di belakangnya menyebut sasarannya. Rasa kecewa mungkin ada dalam cerita orang yang disebut misantrop, seperti Alceste, sedangkan unsur katanya sendiri hanya menyebut benci. Kata manusia berasal dari anthrōpos, yang tidak ada dalam istilah ini.",
+        "evidence_quote": "Unsur depannya berganti dari cinta menjadi benci, sementara sasarannya sama-sama manusia.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Secara harfiah, misantrop berarti pembenci manusia. Mengapa arti itu terasa terlalu keras untuk Alceste?",
+        "options": [
+          "Ia lebih mirip orang yang berkali-kali dikecewakan",
+          "Ia lebih mirip orang yang takut dinilai buruk oleh pergaulannya",
+          "Ia hanya bersandiwara muak supaya kejujurannya dipuji orang",
+          "Ia hanya membenci kaum terhormat dan akrab dengan rakyat biasa"
+        ],
+        "answer_index": 0,
+        "explanation": "Alceste menuntut kejujuran dan berulang kali tidak mendapatkannya, sehingga kebenciannya barangkali lebih dekat pada kekecewaan. Rasa muaknya sendiri sungguhan, dan yang memicunya adalah sanjungan kosong serta kemunafikan.",
+        "evidence_quote": "Kebenciannya barangkali lebih dekat pada kekecewaan seseorang yang menuntut kejujuran dan berulang kali tidak mendapatkannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Alceste menghadiri acara baca puisi. Kejadian mana yang paling mungkin membuatnya muak?",
+        "options": [
+          "Seorang tamu mengaku terus terang bahwa ia tidak memahami puisi itu",
+          "Seorang tamu mengecam puisi itu dengan pedas di depan penulisnya",
+          "Seorang tamu meninggalkan ruangan sebelum puisi itu selesai dibacakan",
+          "Seorang tamu memuji puisi yang ia anggap buruk demi menyenangkan penulisnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang tidak tertahankan bagi Alceste adalah sanjungan kosong dan kemunafikan pergaulan. Kecaman pedas mungkin menyakitkan, tetapi ia sendiri orang yang kejujurannya sampai pada taraf menyakitkan.",
+        "evidence_quote": "Dalam lakon itu ia tidak tahan pada sanjungan kosong dan kemunafikan pergaulan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah resensi menulis, \"Pada akhir Le Misanthrope, Alceste hidup menyepi jauh dari masyarakat.\" Bagian mana dari resensi itu yang perlu diperbaiki?",
+        "options": [
+          "Lakon menampilkan ia menyepi sejak awal, lalu perlahan membuka diri",
+          "Lakon membuat ia berubah pikiran, lalu berdamai dengan pergaulannya",
+          "Lakon berhenti pada rencananya, dan kepergiannya tidak diperlihatkan",
+          "Lakon berakhir saat ia sudah kembali, setelah sebentar hidup menyepi"
+        ],
+        "answer_index": 2,
+        "explanation": "Menjelang akhir, Alceste mengumumkan niat mencari sudut terpencil. Lakon selesai pada niat itu. Jadi yang kita ketahui adalah keinginannya, sedangkan hidup menyepinya hanya dugaan penulis resensi.",
+        "evidence_quote": "Lakon selesai pada niat itu, dan penonton tidak pernah melihatnya benar-benar berangkat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Diogenes menyalakan lentera di siang bolong dan berkata sedang mencari seorang manusia. Keterangan mana yang paling melemahkan cap misantrop baginya?",
+        "options": [
+          "Ia diceritakan oleh penulis riwayat yang juga bernama Diogenes",
+          "Ia menjadi sosok yang paling khas di antara kaum Sinis",
+          "Ia menjadikan sebuah tong di Metroön sebagai rumahnya",
+          "Yang ia tertawakan adalah adat dan kemewahan buatan manusia"
+        ],
+        "answer_index": 3,
+        "explanation": "Misantropi membidik manusianya, sedangkan Diogenes membidik aturan buatan manusia. Lenteranya barangkali lebih tepat dibaca sebagai sindiran yang tajam. Tinggal di tong menunjukkan cara hidupnya dan belum menjelaskan sikapnya kepada manusia.",
+        "evidence_quote": "Ia mengejek adat kebiasaan dan kemewahan, dan yang ia tertawakan adalah aturan buatan manusia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemuda dibesarkan di pondok terpencil dan jarang bertemu siapa pun. Ia ingin terus begitu, dengan alasan mengikuti The Wisdom of Life. Apa yang luput dari pemahamannya?",
+        "options": [
+          "Schopenhauer menilai orang bijak justru memerlukan pergaulan yang ramai",
+          "Schopenhauer mengizinkan menyendiri bila isi diri seseorang masih kosong",
+          "Schopenhauer menaruh pilihan menyendiri sesudah orang cukup mengenal sesamanya",
+          "Schopenhauer menganjurkan menyendiri hanya bagi orang yang pernah dikhianati"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam gambaran Schopenhauer, orang bijak boleh mundur setelah cukup mengenal sesamanya. Urutan itu yang terlewat. Ia juga tidak mensyaratkan pengkhianatan, dan ukurannya adalah kekayaan isi diri.",
+        "evidence_quote": "Setelah cukup mengenal sesamanya, orang seperti itu boleh memilih mundur dan menyendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Schopenhauer itu pesimis tulen, jadi jelas ia membenci manusia.\" Keterangan mana yang membuat kesimpulan itu goyah?",
+        "options": [
+          "Ia ikut memikirkan jalan keluar dari penderitaan",
+          "Ia menilai orang kaya batin butuh sedikit teman",
+          "Ia menulis kesendirian sebagai pilihan yang wajar",
+          "Ia menggambarkan orang bijak yang hidup bersahaja"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang yang masih mencari cara keluar dari penderitaan sulit dicap pembenci manusia begitu saja. Keterangan tentang hidup bersahaja dan kesendirian memang benar ada, tetapi keduanya tidak membantah tuduhan benci manusia.",
+        "evidence_quote": "Orang yang masih memikirkan cara keluar dari penderitaan sulit dicap pembenci manusia begitu saja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pedagang melayani semua pembeli dengan dingin. Keluarganya berkata, \"Wataknya memang begitu.\" Pertanyaan mana yang paling berguna untuk menguji ucapan itu?",
+        "options": [
+          "Apakah ia berkali-kali dikecewakan sebelum bersikap dingin?",
+          "Apakah ia memenuhi ciri gangguan kepribadian antisosial?",
+          "Apakah para pembelinya juga menganggap ia dingin?",
+          "Apakah ia lebih suka tinggal jauh dari keramaian?"
+        ],
+        "answer_index": 0,
+        "explanation": "Kecewa yang menumpuk pelan-pelan bisa menjadi sikap, dan sikap itu mulai terasa seperti watak. Karena itu riwayatnya perlu ditanyakan lebih dulu. Label antisosial menyangkut pengabaian hak orang lain, dan sikap dingin saja belum menunjukkannya.",
+        "evidence_quote": "kecewa yang menumpuk pelan-pelan berubah menjadi sikap, lalu sikap itu mulai terasa seperti watak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Misantropi adalah sikap terhadap sesama. Dengan pegangan itu, siapa yang paling dekat dengan sebutan misantrop?",
+        "options": [
+          "Orang yang menyendiri sepulang kerja untuk memulihkan tenaganya",
+          "Orang yang rajin ke arisan, tetapi memandang manusia pada umumnya busuk",
+          "Orang yang jarang keluar rumah karena asyik menekuni lukisannya",
+          "Orang yang terang-terangan mengejek pesta mewah para tetangganya"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang menentukan adalah cara seseorang memandang sesamanya. Orang bisa tetap bergaul sambil membenci manusia, dan orang bisa sering sendirian tanpa membenci siapa pun. Mengejek kemewahan membidik gaya hidup, seperti pada Diogenes.",
+        "evidence_quote": "Misantropi adalah sikap, cara seseorang memandang sesamanya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang karyawan selalu makan siang sendiri dan menolak ajakan berkumpul. Rekannya menyimpulkan ia mengidap gangguan kepribadian antisosial. Apa kelemahan kesimpulan itu?",
+        "options": [
+          "Menjauh dari pergaulan hanya menandakan bentuk yang ringan dari gangguan itu",
+          "Menjauh dari pergaulan tidak menunjukkan pengabaian terhadap hak orang lain",
+          "Menjauh dari pergaulan baru menjadi tanda bila sudah berlangsung bertahun-tahun",
+          "Menjauh dari pergaulan baru cukup sebagai tanda bila disertai rasa benci"
+        ],
+        "answer_index": 1,
+        "explanation": "Diagnosis itu ditandai pengabaian terhadap hak orang lain serta perilaku yang melanggar hukum dan impulsif. Sekadar menjauh tidak termasuk ciri tersebut, berapa pun lamanya. Menilai ada tidaknya gangguan tetap urusan tenaga kesehatan jiwa.",
+        "evidence_quote": "Menjauh dari pergaulan tidak termasuk ciri yang disebut tadi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_antropomorfisme-di-sekitar-kita.html": [
+      {
+        "question": "Seorang pekebun membicarakan tanaman cabainya. Kalimat mana yang mengandung antropomorfisme?",
+        "options": [
+          "\"Cabai ini layu sejak dua hari tidak disiram\"",
+          "\"Cabai ini merajuk sejak kupindahkan ke pojok\"",
+          "\"Cabai ini kunamai sesuai desa asal bibitnya\"",
+          "\"Cabai ini kutanam karena anakku suka pedas\""
+        ],
+        "answer_index": 1,
+        "explanation": "Merajuk adalah sifat manusia yang disematkan pada tanaman. Layu menggambarkan keadaan tanaman itu sendiri. Memberi nama tempat belum berarti menganggap tanaman punya perasaan.",
+        "evidence_quote": "berarti memberikan sifat manusia kepada sesuatu selain manusia, dari dewa-dewa yang dibahas Xenophanes",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Unsur kata antropomorfisme hanya menyebut manusia dan morphē, bentuk. Contoh mana yang menunjukkan bahwa pemakaiannya lebih luas daripada soal bentuk?",
+        "options": [
+          "Menggambar matahari dengan wajah tersenyum",
+          "Menganggap seekor kucing menyimpan dendam",
+          "Memahat dewa laut dengan tubuh manusia",
+          "Membuat robot dengan dua lengan dan kepala"
+        ],
+        "answer_index": 1,
+        "explanation": "Patung, gambar wajah, dan robot masih menyangkut rupa manusia, sesuai unsur katanya. Dendam adalah sifat batin yang tidak terlihat pada bentuk, padahal menyematkannya tetap disebut antropomorfisme.",
+        "evidence_quote": "yaitu kebiasaan memberikan sifat manusia kepada sesuatu selain manusia, entah hewan, benda, atau dewa-dewa",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah kampung nelayan melukis dewa mereka memakai caping dan memegang jala. Bagaimana Xenophanes kira-kira akan menerangkannya?",
+        "options": [
+          "Para pemuja mengambil rupa dewa dari bangsa yang mereka kagumi",
+          "Sang dewa menampakkan diri sesuai pekerjaan orang yang memujanya",
+          "Para pemuja meniru pakaian yang diyakini dikenakan dewanya",
+          "Para pemuja membayangkan yang ilahi menurut keadaan mereka sendiri"
+        ],
+        "answer_index": 3,
+        "explanation": "Xenophanes mengamati bahwa manusia membayangkan dewanya lahir, berpakaian, dan bertubuh seperti mereka sendiri. Arahnya dari pemuja ke gambaran dewa. Andaian kuda yang melukis dewa berwujud kuda menegaskan hal yang sama.",
+        "evidence_quote": "manusia membayangkan dewa-dewanya lahir, berpakaian, dan bertubuh seperti diri mereka sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu tidak pernah merasa hewan atau benda di sekitarnya punya perasaan. Ia menyimpulkan bahwa antropomorfisme hanya mitos. Tanggapan mana yang paling tepat?",
+        "options": [
+          "Kecenderungan itu umum, dan kuat lemahnya bergantung pada orang dan keadaan",
+          "Kecenderungan itu dimiliki setiap orang, dan ia hanya belum menyadarinya",
+          "Kecenderungan itu khas orang kesepian, dan ia tidak termasuk di dalamnya",
+          "Kecenderungan itu menyangkut dewa, dan hewan atau benda di luar cakupannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Epley dan rekan-rekannya memandangnya umum, meski tidak muncul pada semua orang dalam segala keadaan. Kekurangan hubungan sosial membuatnya lebih mungkin muncul, dan itu berbeda dari menjadi satu-satunya syarat.",
+        "evidence_quote": "memandang antropomorfisme sebagai hal yang umum, meski tidak muncul pada semua orang dalam segala keadaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang perantau yang belum punya teman mulai mengajak bicara robot penyedot debunya. Setelah akrab dengan para tetangga, kebiasaan itu berkurang. Faktor apa yang paling terlihat bekerja?",
+        "options": [
+          "Motivasi sosial",
+          "Pengetahuan berpusat pada manusia",
+          "Motivasi effectance",
+          "Ciri muka pada robotnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Kebiasaannya naik turun mengikuti ada tidaknya teman, sehingga yang tampak bekerja adalah kebutuhan akan hubungan sosial. Robotnya tetap sama, dan pengetahuan si perantau tentang manusia juga tidak berubah selama cerita itu.",
+        "evidence_quote": "Kecenderungan itu lebih mungkin muncul ketika seseorang kekurangan hubungan sosial.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang melihat wajah pada noda kopi, lalu merasa wajah itu sedang mengejeknya. Pasangan istilah mana yang tepat untuk dua langkah itu?",
+        "options": [
+          "Melihat wajah memakai teori pikiran, merasa diejek termasuk pareidolia",
+          "Melihat wajah termasuk lembah ganjil, merasa diejek memakai teori pikiran",
+          "Melihat wajah termasuk pareidolia, merasa diejek memakai teori pikiran",
+          "Melihat wajah termasuk pareidolia, merasa diejek termasuk lembah ganjil"
+        ],
+        "answer_index": 2,
+        "explanation": "Pareidolia berhenti pada menangkap gambar bermakna di pola yang acak atau samar. Mengejek adalah keadaan mental, dan menyematkan keadaan mental pada pihak lain adalah kemampuan yang disebut teori pikiran.",
+        "evidence_quote": "yaitu menangkap gambar bermakna pada pola yang acak atau samar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim desain ingin mobil barunya terkesan ramah. Dengan bekal temuan Windhager dan rekan-rekannya, langkah mana yang paling masuk akal?",
+        "options": [
+          "Membuatnya nyaris serupa makhluk hidup, karena kemiripan itu disukai orang",
+          "Mengolah suara mesinnya, karena kesan orang lebih mengikuti bunyi daripada rupa",
+          "Memasang gambar wajah manusia, karena bagian depan biasa tidak memberi kesan",
+          "Mengolah ciri bagian depannya, karena kesan orang berjalan seiring dengannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang memberi sifat dan emosi pada bagian depan mobil, dan ciri-cirinya berjalan seiring dengan penilaian itu. Polanya menyerupai cara menilai wajah manusia, jadi gambar wajah sungguhan tidak diperlukan.",
+        "evidence_quote": "Ciri-ciri muka mobil itu berjalan seiring dengan penilaian tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menurut hipotesis lembah ganjil, robot mana yang paling berisiko membuat orang jijik?",
+        "options": [
+          "Robot berkepala bulat dengan dua mata besar yang sederhana",
+          "Robot berbentuk kotak yang geraknya kaku dan suaranya datar",
+          "Robot yang nyaris serupa manusia, dengan senyum yang sedikit janggal",
+          "Robot yang rupanya sudah tidak bisa dibedakan dari manusia"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasa suka naik bersama kemiripan, lalu anjlok ketika rupa robot mendekati makhluk hidup tanpa benar-benar sampai. Robot kotak masih jauh dari titik itu, sedangkan robot yang tak terbedakan sudah melewatinya. Gagasan Mori ini tetap sebuah hipotesis.",
+        "evidence_quote": "lalu anjlok menjadi rasa jijik ketika rupanya mendekati makhluk hidup tanpa benar-benar sampai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Anjing pertama patuh, tetapi pemiliknya salah sangka lalu memarahinya. Anjing kedua menggigit sepatu, dan pemiliknya belum tahu. Menurut pola temuan Horowitz, anjing mana yang lebih mungkin memasang tatapan bersalah?",
+        "options": [
+          "Anjing kedua, karena tatapan itu menandakan sadar akan pelanggaran",
+          "Anjing kedua, karena tatapan itu muncul sebelum pemiliknya marah",
+          "Anjing pertama, karena tatapan itu menanggapi sikap pemiliknya",
+          "Keduanya setara, karena tatapan itu muncul tanpa pola yang jelas"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada 14 anjing yang diamati Horowitz, tatapan itu tidak lebih sering muncul setelah pelanggaran. Ia lebih sering muncul saat pemilik memarahi. Membacanya sebagai rasa bersalah berarti menyematkan kesadaran manusia pada isyarat itu.",
+        "evidence_quote": "Tatapan itu justru lebih sering muncul saat pemiliknya memarahi.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang bercerita bahwa ia sempat merasa dipandangi oleh muka sebuah mobil di tempat parkir. Apa yang bisa dikatakan tentang orang itu?",
+        "options": [
+          "Ia sedang kesepian, sebab rasa dipandangi menuntut kurangnya teman",
+          "Ia percaya mobil itu hidup, setidaknya selama rasa dipandangi itu muncul",
+          "Ia mengalami lembah ganjil, sebab rupa mobil itu nyaris serupa manusia",
+          "Ia tahu mobil itu benda mati, dan rasa dipandangi tetap bisa muncul"
+        ],
+        "answer_index": 3,
+        "explanation": "Pengetahuan bahwa benda itu hanya logam, kaca, dan karet bisa hadir bersama rasa sedang dipandangi. Kekurangan hubungan sosial membuat kecenderungan semacam ini lebih mungkin muncul, dan itu belum menjadikannya syarat.",
+        "evidence_quote": "Orang tahu benda itu hanya logam, kaca, dan karet, meski rasa sedang dipandangi bisa muncul sesaat.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_antroposentrisme-dalam-etika-lingkungan.html": [
+      {
+        "question": "Kata Yunani kentron berarti sengat dan tongkat penusuk, lalu juga pusat lingkaran. Apa yang menjembatani kedua arti itu?",
+        "options": [
+          "Titik tengah lingkaran yang dianggap paling peka terhadap tusukan",
+          "Kaki jangka yang menancap diam sementara kaki lainnya berputar",
+          "Garis lingkaran yang tipis seperti goresan ujung tajam",
+          "Tongkat runcing yang dipakai mengukur panjang garis lingkaran"
+        ],
+        "answer_index": 1,
+        "explanation": "Kentron juga dipakai untuk kaki jangka yang ditancapkan di kertas. Kaki itu menusuk sekaligus menjadi titik tetap bagi seluruh lingkaran, sehingga arti ujung tajam dan arti pusat bertemu pada satu benda.",
+        "evidence_quote": "Kata yang sama dipakai untuk kaki jangka yang ditancapkan diam di atas kertas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Antroposentrisme bisa digambarkan dengan jangka yang satu kakinya menancap diam. Dalam gambar itu, dari mana nilai sebuah hutan ditentukan?",
+        "options": [
+          "Dari hubungannya dengan manusia, tempat kaki jangka menancap",
+          "Dari letaknya yang sejajar dengan manusia di garis lingkaran",
+          "Dari titik tancap yang berpindah ke setiap makhluk di dalamnya",
+          "Dari kebaikannya sendiri, tanpa melihat letak kaki jangka"
+        ],
+        "answer_index": 0,
+        "explanation": "Setiap titik pada lingkaran mendapat tempatnya dari jarak ke tusukan pertama. Bila manusia menjadi kaki yang diam, segala hal lain diukur dari manusia. Memindahkan titik acuan berarti sudah memakai cara pandang lain.",
+        "evidence_quote": "di dalamnya manusia menjadi kaki yang diam dan segala sesuatu diukur dari sana",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah debat tambang, seorang pembicara mengutip Protagoras tentang manusia sebagai takaran segala hal untuk membenarkan penebangan hutan. Kritik mana yang paling kuat?",
+        "options": [
+          "Kalimat itu baru tercatat pada awal abad ke-20, jauh setelah Protagoras",
+          "Kalimat itu biasa dibaca sebagai soal relativisme, dan bacaan itu di luar etika alam",
+          "Kalimat itu membahas alam, tetapi hanya untuk antroposentrisme yang lemah",
+          "Kalimat itu memang membela manusia atas alam, tetapi tokohnya salah disebut"
+        ],
+        "answer_index": 1,
+        "explanation": "Makna kalimat Protagoras masih diperdebatkan dan sering dibaca sebagai pijakan awal relativisme. Pembacaan itu tidak menyangkut etika lingkungan. Yang lahir jauh setelah Protagoras adalah istilah antroposentrisme.",
+        "evidence_quote": "Ia sering dibaca sebagai pijakan awal relativisme, dan pembacaan itu tidak menyangkut etika lingkungan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Selama orang masih berpusat pada manusia, mustahil ia punya etika lingkungan.\" Bantahan mana yang sejalan dengan pendapat Bryan Norton?",
+        "options": [
+          "Pusat pada manusia sebenarnya sudah sama dengan menghormati tiap makhluk hidup",
+          "Pusat pada manusia perlu diganti dulu, baru etika itu bisa disusun",
+          "Pusat pada manusia dalam kadar kuat justru paling mampu menopang etika itu",
+          "Pusat pada manusia dalam kadar lemah pun bisa menopang etika itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Norton membedakan antroposentrisme kuat dan lemah, lalu berpendapat bahwa yang lemah pun bisa menopang sebuah etika lingkungan. Mengganti pusatnya lebih dulu adalah jalan yang ditempuh pandangan lain, seperti biosentrisme.",
+        "evidence_quote": "Ia berpendapat bahwa versi yang lemah pun bisa menopang sebuah etika lingkungan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Warga pesisir menolak penebangan bakau. Alasan mereka, akar bakau menahan ombak yang bisa merusak rumah mereka dan rumah anak cucu mereka. Pandangan mana yang tercermin?",
+        "options": [
+          "Kritik spesiesisme",
+          "Biosentrisme",
+          "Antroposentrisme prudensial",
+          "Ekosentrisme"
+        ],
+        "answer_index": 2,
+        "explanation": "Bakau dirawat karena kesejahteraan manusia bergantung padanya. Alasan yang menjangkau anak cucu memang berpandangan jauh, tetapi pusatnya tetap manusia. Biosentrisme akan menunjuk kebaikan bakau itu sendiri.",
+        "evidence_quote": "merawat alam karena kesejahteraan manusia bergantung padanya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah hutan akan dibelah jalan raya, dan warga menyiapkan pertanyaan untuk rapat. Pertanyaan mana yang tidak lagi menaruh manusia di pusat?",
+        "options": [
+          "Apakah mata air warga tetap jernih sampai cucu mereka dewasa?",
+          "Apakah hutan yang tersisa cukup teduh untuk menarik wisatawan?",
+          "Apakah hilangnya lebah hutan akan menurunkan panen warga?",
+          "Apa yang hilang bagi burung rangkong yang bersarang di sana?"
+        ],
+        "answer_index": 3,
+        "explanation": "Pertanyaan tentang mata air, wisata, dan panen menyebut unsur alam, tetapi yang ditimbang adalah akibatnya bagi manusia. Pertanyaan tentang rangkong menimbang kepentingan burung itu sendiri.",
+        "evidence_quote": "Semua timbangan di ruangan itu berporos pada manusia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebatang beringin tua tidak memberi manfaat apa pun bagi warga. Alasan mana untuk menghormatinya yang paling sesuai dengan biosentrisme Paul Taylor?",
+        "options": [
+          "Sebagai pohon tua, ia mungkin berguna bagi warga kelak",
+          "Sebagai makhluk hidup, ia punya kebaikannya sendiri",
+          "Sebagai bagian komunitas tanah, ia dinilai bersama tanahnya",
+          "Sebagai makhluk hidup, ia punya hak yang setara dengan warga"
+        ],
+        "answer_index": 1,
+        "explanation": "Taylor memandang setiap makhluk hidup memiliki kebaikannya sendiri sehingga layak dihormati. Ia merumuskannya sebagai kewajiban manusia dan tidak memakai bahasa hak. Gagasan komunitas tanah berasal dari Leopold dan menjadi sandaran ekosentrisme.",
+        "evidence_quote": "Taylor merumuskan sikap itu sebagai kewajiban manusia terhadap makhluk hidup, dan ia tidak memakai bahasa hak.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Bayangkan sebuah lingkaran berisi hal-hal yang layak dipertimbangkan. Urutan mana yang bergerak dari lingkaran paling sempit ke paling lebar?",
+        "options": [
+          "Antroposentrisme, biosentrisme, ekosentrisme",
+          "Antroposentrisme, ekosentrisme, biosentrisme",
+          "Ekosentrisme, biosentrisme, antroposentrisme",
+          "Biosentrisme, ekosentrisme, antroposentrisme"
+        ],
+        "answer_index": 0,
+        "explanation": "Antroposentrisme mendahulukan manusia. Biosentrisme memasukkan setiap makhluk hidup, dan ekosentrisme melebar lebih jauh lagi dengan bersandar pada gagasan komunitas tanah.",
+        "evidence_quote": "Ekosentrisme melebarkan lingkaran lebih jauh lagi dengan bersandar pada gagasan Leopold tentang komunitas tanah (1949).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Richard Ryder menciptakan istilah spesiesisme sebagai padanan rasisme. Sikap mana yang paling cocok dengan istilah itu?",
+        "options": [
+          "Menganggap seekor ayam bisa merasa malu seperti manusia",
+          "Menilai ayam kampung lebih unggul daripada ayam ras",
+          "Mengabaikan rasa sakit seekor ayam semata karena ia ayam",
+          "Memilih memelihara ayam karena kandangnya lebih murah"
+        ],
+        "answer_index": 2,
+        "explanation": "Sejajar dengan rasisme, spesiesisme adalah prasangka yang bertumpu pada golongan, dalam hal ini spesies, dan berpusat pada manusia. Menganggap ayam bisa malu adalah memberi sifat manusia pada hewan, yaitu antropomorfisme.",
+        "evidence_quote": "untuk prasangka yang berpusat pada manusia, sejajar dengan rasisme",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah makalah menulis, \"Lynn White Jr. membuktikan bahwa pemikiran Yahudi-Kristen menyebabkan krisis ekologis.\" Keterangan mana yang meluruskan kalimat itu?",
+        "options": [
+          "Itu pendapat White tentang akibat krisis, dan sebabnya belum ia singgung",
+          "Itu pendapat White tentang seluruh sejarah agama, dan sudah diterima para ahli",
+          "Itu pendapat White tentang sejumlah untaian pemikiran, dan belum terbukti",
+          "Itu pendapat Arne Naess tentang ekologi dangkal, dan White hanya mengutipnya"
+        ],
+        "answer_index": 2,
+        "explanation": "White berpendapat bahwa sejumlah untaian pemikiran itu mendorong eksploitasi alam. Gagasannya ramai dibahas dan statusnya masih tesis, belum terbukti sebagai penyebab. Naess dikenal lewat pembedaan ekologi dangkal dan ekologi dalam.",
+        "evidence_quote": "Statusnya masih sebuah tesis, dan ia belum terbukti sebagai penyebab.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_antropoid-dan-kerabat-terdekat-manusia.html": [
+      {
+        "question": "Sebuah teks berbahasa Inggris memakai kata anthropoid untuk robot berbadan dan berlengan seperti orang, lalu memakainya lagi untuk seekor gorila. Apa hubungan kedua pemakaian itu?",
+        "options": [
+          "Yang pertama menyebut keserupaan dengan manusia, yang kedua menyebut kera",
+          "Yang pertama keliru, sebab akhiran -eidēs khusus menandai kelompok hewan",
+          "Yang pertama kiasan dari yang kedua, sebab kata itu mula-mula nama gorila",
+          "Yang pertama menyebut benda buatan manusia, yang kedua menyebut leluhur manusia"
+        ],
+        "answer_index": 0,
+        "explanation": "Kata itu punya dua pemakaian dalam bahasa Inggris: untuk sesuatu yang menyerupai manusia dan untuk seekor kera. Akhiran -eidēs berarti serupa dalam bentuk, jadi robot berbadan mirip orang pun cocok dengan arti asalnya.",
+        "evidence_quote": "Dalam bahasa Inggris kata ini punya dua pemakaian, untuk sesuatu yang menyerupai manusia dan untuk seekor kera.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kata Yunani hippos berarti kuda. Kalau kata itu diberi akhiran yang sama seperti pada antropoid, apa arti kata rekaan yang terbentuk?",
+        "options": [
+          "Sesuatu yang diturunkan dari kuda",
+          "Sesuatu yang bentuknya serupa kuda",
+          "Kajian tentang rupa dan tubuh kuda",
+          "Kelompok hewan yang memangsa kuda"
+        ],
+        "answer_index": 1,
+        "explanation": "Akhiran -eidēs berarti serupa dalam bentuk, sehingga hasilnya menyebut keserupaan rupa. Akhiran itu tidak menyatakan garis keturunan, dan nama kajian memakai unsur lain, yaitu -logia.",
+        "evidence_quote": "gabungan *anthrōpos* dengan akhiran *-eidēs* yang berarti serupa dalam bentuk",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seekor monyet Dunia Lama, seekor monyet Dunia Baru, dan seekor gorila hendak ditempatkan pada cabang-cabang simian. Mana yang berada dalam satu cabang?",
+        "options": [
+          "Monyet Dunia Lama dan monyet Dunia Baru",
+          "Monyet Dunia Lama dan gorila",
+          "Masing-masing di cabang tersendiri",
+          "Monyet Dunia Baru dan gorila"
+        ],
+        "answer_index": 1,
+        "explanation": "Simian terbagi menjadi Platyrrhini, tempat monyet Dunia Baru, dan Catarrhini, tempat monyet Dunia Lama berkumpul dengan kera. Nama monyet yang sama membuat dua hewan pertama tampak sekelompok, padahal cabangnya berbeda.",
+        "evidence_quote": "Monyet Dunia Baru berada dalam Platyrrhini, sementara monyet Dunia Lama dan kera berkumpul dalam Catarrhini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah poster menggambar tangga: orangutan di anak tangga bawah, manusia di puncak. Fakta klasifikasi mana yang paling langsung bertentangan dengan gambar itu?",
+        "options": [
+          "Manusia punya 23 pasang kromosom, sedangkan orangutan 24 pasang",
+          "Orangutan tergolong kera kecil, setingkat dengan owa dan gibon",
+          "Manusia dan orangutan sama-sama kera besar dalam Hominoidea",
+          "Manusia berada di luar Hominoidea, terpisah dari para kera"
+        ],
+        "answer_index": 2,
+        "explanation": "Kera besar terdiri atas simpanse, gorila, orangutan, dan manusia. Keempatnya anggota kelompok yang sama, sehingga klasifikasi itu tidak menaruh salah satunya di puncak. Selisih jumlah kromosom memang ada, tetapi tidak menunjukkan siapa yang lebih tinggi.",
+        "evidence_quote": "sama-sama kera besar, sama-sama anggota Hominoidea, dan tidak ada anak tangga yang menaruh salah satunya di puncak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dahulu prosimian dipakai sebagai lawan kata antropoid. Kini tarsius ditempatkan dalam Haplorhini. Mengapa penempatan itu membuat pasangan lawan kata tersebut goyah?",
+        "options": [
+          "Haplorhini adalah nama lain antropoid, jadi kedua kata itu menjadi searti",
+          "Haplorhini berada di luar primata, jadi prosimian kehilangan satu anggota",
+          "Haplorhini hanya memuat kera besar, jadi tarsius setingkat dengan manusia",
+          "Haplorhini juga memuat simian, jadi tarsius sekelompok dengan mereka"
+        ],
+        "answer_index": 3,
+        "explanation": "Tarsius kini berbagi kelompok dengan simian, sehingga prosimian tidak lagi berdiri berseberangan dengan antropoid. Haplorhini lebih luas daripada antropoid: Anthropoidea adalah sebuah infraordo di dalamnya.",
+        "evidence_quote": "Hewan ini ditempatkan bersama simian dalam Haplorhini, sehingga kata prosimian tidak lagi bisa dipakai sebagai lawan kata antropoid.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Satu artikel menulis genom manusia dan simpanse hampir 99 persen identik. Artikel lain menulis sekitar 96 persen dari data yang sama. Dari mana selisih itu datang?",
+        "options": [
+          "Artikel kedua ikut menghitung perbedaan jumlah pasangan kromosom",
+          "Artikel pertama memakai urutan leluhur bersama sebagai pembanding",
+          "Artikel kedua hanya menghitung perbedaan pada satu huruf DNA",
+          "Artikel kedua ikut menghitung sisipan dan potongan DNA yang hilang"
+        ],
+        "answer_index": 3,
+        "explanation": "Angka hampir 99 persen berlaku untuk urutan yang bisa dibandingkan langsung. Begitu sisipan dan potongan yang hilang ikut dihitung, angkanya turun menjadi sekitar 96 persen. Keduanya sahih, jadi tanyakan dulu apa yang dihitung.",
+        "evidence_quote": "Bila sisipan dan potongan yang hilang ikut dihitung, angkanya turun menjadi sekitar 96 persen.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Manusia punya 23 pasang kromosom, sedangkan simpanse dan gorila punya 24 pasang. Peristiwa mana yang menjelaskan selisih satu pasang itu?",
+        "options": [
+          "Satu kromosom leluhur terbelah dua pada garis kera besar lain",
+          "Satu kromosom baru tersusun dari sisipan DNA pada garis simpanse",
+          "Dua kromosom leluhur menyatu menjadi satu pada garis manusia",
+          "Satu kromosom leluhur hilang seluruhnya pada garis manusia"
+        ],
+        "answer_index": 2,
+        "explanation": "Kromosom 2 manusia terbentuk dari penyatuan dua kromosom leluhur, sehingga jumlahnya berkurang satu pasang. Jumlah yang lebih kecil mudah dibaca sebagai kehilangan, padahal kedua kromosom itu bergabung.",
+        "evidence_quote": "Kromosom 2 manusia terbentuk dari penyatuan dua kromosom leluhur kera.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peneliti mencatat empat perilaku simpanse liar. Mana yang sejenis dengan 39 pola yang ditemukan Whiten dan rekan-rekannya lalu dikaitkan dengan kata budaya?",
+        "options": [
+          "Gerakan khas seekor jantan yang tidak ditiru anggota komunitasnya",
+          "Cara menyapa yang lazim di dua komunitas dan tidak muncul di tiga lainnya",
+          "Cara mencari makan yang berubah serempak di semua komunitas tiap musim",
+          "Cara menggendong bayi yang lazim di setiap komunitas yang diamati"
+        ],
+        "answer_index": 1,
+        "explanation": "Pola yang mereka catat lazim di sebagian komunitas dan tidak muncul di komunitas lain. Perilaku yang ada di setiap komunitas tidak memperlihatkan perbedaan itu, dan gerakan satu ekor saja belum lazim di komunitasnya.",
+        "evidence_quote": "mereka menemukan 39 pola perilaku yang lazim di sebagian komunitas dan tidak muncul di komunitas lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat siswa meringkas pengamatan tahun 2010 tentang sekelompok simpanse dan seekor betina tua yang sekarat. Ringkasan mana yang setia pada catatan penelitinya?",
+        "options": [
+          "Kelompok itu merawat dan menemani, lalu menghindari tempat kematiannya",
+          "Kelompok itu menjauhi si betina, lalu kembali setelah ia mati",
+          "Kelompok itu merawat si betina, lalu mengadakan upacara sederhana",
+          "Kelompok itu berjaga semalaman sebagai lambang duka untuk si betina"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang tercatat adalah perawatan, kehadiran, dan jarak yang dijaga sesudahnya. Penelitinya menegaskan tidak melihat simbol atau upacara, jadi kata lambang dan upacara menambahkan tafsir yang tidak mereka catat.",
+        "evidence_quote": "Yang tercatat adalah perawatan, kehadiran, dan jarak yang dijaga sesudahnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat tim mengajukan rencana penelitian. Tim mana yang bekerja dalam bidang paleoantropologi?",
+        "options": [
+          "Tim yang menafsirkan jejak kaki purba untuk menyusun evolusi manusia",
+          "Tim yang mewawancarai tetua desa tentang asal-usul adat kuno mereka",
+          "Tim yang membandingkan fosil ikan untuk menyusun sejarah lautan purba",
+          "Tim yang merekam pemakaian alat batu oleh simpanse liar masa kini"
+        ],
+        "answer_index": 0,
+        "explanation": "Nama bidang ini memuat palaios (tua), anthrōpos (manusia), dan -logia. Isinya merekonstruksi evolusi manusia dari fosil tulang, jejak kaki, dan alat batu. Fosil ikan memang tua, tetapi tidak menyangkut evolusi manusia.",
+        "evidence_quote": "cabang paleontologi sekaligus antropologi yang merekonstruksi evolusi manusia dari fosil tulang, jejak kaki, alat batu",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_antroposen-dan-jejak-manusia-di-bumi.html": [
+      {
+        "question": "Pengusul istilah Antroposen bisa saja memakai akhiran lain. Apa yang disampaikan oleh pilihan akhiran -sen?",
+        "options": [
+          "Nama itu dibuat sejajar dengan Holosen dan Pleistosen",
+          "Nama itu menunjuk perubahan yang bermula dari tangan manusia",
+          "Nama itu menandai kala tertua yang memuat jejak manusia",
+          "Nama itu menyebut masa setelah Kenozoikum berakhir"
+        ],
+        "answer_index": 0,
+        "explanation": "Akhiran -sen berasal dari kainos (baru) dan menandai pembagian di dalam Kenozoikum, sama seperti pada Holosen dan Pleistosen. Asal perubahan dari tangan manusia dinyatakan oleh kata lain, yaitu antropogenik.",
+        "evidence_quote": "Antroposen sengaja dibentuk mengikuti pola nama kala yang sudah ada, yaitu Holosen dan Pleistosen",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perkakas batu diperkirakan dibuat 9.000 tahun sebelum tahun 2000 Masehi. Menurut pembagian waktu geologi yang resmi, perkakas itu dibuat pada kala apa?",
+        "options": [
+          "Pleistosen, karena batas akhir kala ini lebih muda dari perkakas itu",
+          "Meghalaya, karena perkakas itu berasal dari kala sebelum Holosen",
+          "Antroposen, karena perkakas itu termasuk jejak buatan manusia",
+          "Holosen, karena batas awal kala ini lebih tua dari perkakas itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Holosen dimulai sekitar 11.700 tahun sebelum tahun 2000, jadi benda berumur 9.000 tahun jatuh di dalamnya. Jejak buatan manusia tidak otomatis menempatkan sebuah benda di Antroposen, yang tidak berstatus kala resmi.",
+        "evidence_quote": "Kala ini dimulai sekitar 11.700 tahun sebelum tahun 2000 Masehi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Crutzen dan Stoermer menawarkan akhir abad ke-18 sebagai awal Antroposen, sedangkan kelompok kerja memilih pertengahan abad ke-20. Dari mana perbedaan itu terutama datang?",
+        "options": [
+          "Dari tingkat waktu yang dinamai, yaitu sebuah kala dan sebuah zaman",
+          "Dari penyebab yang ditunjuk, yaitu kegiatan manusia dan perubahan alami",
+          "Dari umur inti es yang dipakai, yaitu Greenland dan Danau Crawford",
+          "Dari penanda yang dipakai, yaitu gas rumah kaca dan plutonium"
+        ],
+        "answer_index": 3,
+        "explanation": "Crutzen dan Stoermer mengacu pada inti es yang merekam naiknya gas rumah kaca. Kelompok kerja memakai plutonium dari uji coba nuklir, yang menunjuk waktu jauh lebih muda. Keduanya sama-sama membicarakan sebuah kala yang dinamai dari manusia.",
+        "evidence_quote": "memilih yang terakhir, dengan plutonium dari uji coba nuklir sebagai penanda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Inti es NGRIP dari Greenland punya peran bagi Holosen. Danau Crawford pernah diusulkan untuk peran yang serupa bagi Antroposen. Peran apakah itu?",
+        "options": [
+          "Lokasi dengan jejak manusia yang paling tua",
+          "Lokasi tempat sebuah kala dinyatakan berakhir",
+          "Lokasi rujukan bagi penetapan sebuah kala",
+          "Lokasi pengukuran tahunan gas rumah kaca"
+        ],
+        "answer_index": 2,
+        "explanation": "Batas awal Holosen ditetapkan pada inti es NGRIP, dan Danau Crawford ditunjuk kelompok kerja sebagai lokasi rujukan yang mereka usulkan. Danau itu tetap sebatas usulan, sebab Antroposen ditolak sebagai kala formal.",
+        "evidence_quote": "kelompok itu menunjuk Danau Crawford di Ontario sebagai lokasi rujukan yang mereka usulkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada 2019 hasil pemungutan suara tentang Antroposen adalah 29 setuju dan 4 menolak. Pada 2024 hasil pemungutan suara justru penolakan. Bagaimana kedua hasil itu bisa sama-sama terjadi?",
+        "options": [
+          "Kelompok kerja berubah pendapat pada 2024 setelah menilai ulang buktinya",
+          "Yang memilih pada 2019 kelompok kerja, pada 2024 subkomisi yang membawahinya",
+          "Suara pada 2019 sekadar jajak pendapat, baru pada 2024 hasilnya mengikat",
+          "Yang memilih pada 2019 pihak ICS, pada 2024 pihak IUGS yang membawahinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Dua lembaga berbeda memberi suara. Kelompok kerja berada di bawah Subkomisi Stratigrafi Kuarter, dan subkomisi itulah yang menolak pada 2024. Suara 2019 juga mengikat, jadi sifat suaranya tidak menjelaskan perbedaan hasil.",
+        "evidence_quote": "Pada Maret 2024 Subkomisi Stratigrafi Kuarter memungut suara dan menolak Antroposen sebagai kala formal",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang penulis buku pelajaran ingin menjelaskan kedudukan kata Antroposen sesudah Maret 2024. Kalimat mana yang layak ia pakai?",
+        "options": [
+          "Kita resminya hidup di Antroposen, dan Holosen menjadi nama kala sebelumnya",
+          "Kita resminya hidup di Holosen, dan Antroposen menjadi nama zaman di dalamnya",
+          "Kita resminya hidup di Holosen, dan Antroposen menyebut pengaruh manusia pada Bumi",
+          "Kita resminya hidup di Holosen, dan Antroposen ditinggalkan sebagai istilah"
+        ],
+        "answer_index": 2,
+        "explanation": "Penolakan itu menyangkut status kala formal, sedangkan katanya terus dipakai untuk pengaruh manusia pada sistem Bumi. Zaman resmi di dalam Holosen tempat kita hidup kini bernama Meghalaya.",
+        "evidence_quote": "di atas kertas kita tetap hidup di Holosen, sementara kata Antroposen terus dipakai untuk menyebut pengaruh manusia pada sistem Bumi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berkata, kadar karbon dioksida di atas 420 ppm sudah beberapa kali terjadi secara alami dalam 800.000 tahun sebelum Revolusi Industri. Keterangan mana dari inti es yang membantahnya?",
+        "options": [
+          "Kadar yang terekam di sana tidak pernah melewati 300 ppm",
+          "Kadar yang terekam di sana terus turun sampai pertengahan abad ke-20",
+          "Kadar yang terekam di sana baru dimulai pada Revolusi Industri",
+          "Kadar yang terekam di sana menetap di 280 ppm sepanjang waktu itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Rekaman inti es selama 800.000 tahun tidak pernah melewati 300 ppm, padahal rata-rata atmosfer pada 2024 mencapai 422,8 ppm. Angka 280 ppm menggambarkan kadar sebelum Revolusi Industri, dan tidak bisa dipakai untuk seluruh rentang itu.",
+        "evidence_quote": "Inti es menunjukkan kadarnya tidak pernah melewati 300 ppm selama 800.000 tahun terakhir",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menduga salju di Gunung Everest bersih dari plastik, setidaknya di bagian yang tinggi. Apa yang ditunjukkan sebelas sampel yang diambil Napper dan rekan?",
+        "options": [
+          "Semua sampel tercemar, dan yang tertinggi paling parah",
+          "Sebagian sampel tercemar, dengan kadar yang merata",
+          "Semua sampel tercemar, termasuk yang dari 8.440 meter",
+          "Sampel base camp tercemar, dan sampel di atasnya bersih"
+        ],
+        "answer_index": 2,
+        "explanation": "Kesebelas sampel mengandung mikroplastik, jadi ketinggian tidak membuat saljunya bersih. Kadar tertinggi tercatat di base camp, sehingga tempat yang paling tinggi juga tidak menjadi yang paling parah.",
+        "evidence_quote": "mengandung mikroplastik, dengan kadar tertinggi di *base camp* dan sebagian di ketinggian 8.440 meter",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah laporan mencatat jumlah spesies vertebrata yang hilang selama satu abad, lalu langsung menyebutnya kepunahan massal. Data apa yang masih perlu ditambahkan agar cara kerjanya mengikuti Ceballos dan rekan?",
+        "options": [
+          "Jumlah spesies vertebrata yang ditemukan pada abad itu",
+          "Kenaikan suhu global yang terjadi pada abad yang sama",
+          "Umur lapisan batuan yang memuat jejak manusia",
+          "Laju hilangnya spesies yang biasa terjadi sebagai latar"
+        ],
+        "answer_index": 3,
+        "explanation": "Kesimpulan tentang kepunahan massal keenam lahir dari perbandingan dengan laju latar yang dihitung secara konservatif. Tanpa pembanding itu, jumlah yang hilang belum menunjukkan apakah lajunya di luar kebiasaan.",
+        "evidence_quote": "dengan laju latar yang dihitung secara konservatif, dan hilangnya spesies itu mencapai hingga 100 kali laju latar tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah danau makin dangkal karena tanah dari lahan yang dibuka warga hanyut ke dalamnya setiap hujan. Kata mana yang tepat untuk menyebut sifat perubahan itu?",
+        "options": [
+          "Antroposen, karena perubahan itu berlangsung pada masa manusia hidup",
+          "Antropogenik, karena perubahan itu dipengaruhi manusia",
+          "Antropomorfis, karena perubahan itu membuat alam mirip manusia",
+          "Antroposentris, karena perubahan itu memusat pada kebutuhan manusia"
+        ],
+        "answer_index": 1,
+        "explanation": "Antropogenik menamai asal sebuah perubahan, termasuk yang terjadi secara tidak langsung seperti tanah yang terbawa hujan. Antroposen mencoba menamai rentang waktu, jadi tidak dipakai untuk sifat satu perubahan.",
+        "evidence_quote": "Antroposen mencoba menamai sebuah rentang waktu, sedangkan antropogenik menamai asal sebuah perubahan",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/09_mengukur-tubuh-lewat-antropometri.html": [
+      {
+        "question": "Sebuah sekolah akan memesan kursi baru. Kegiatan persiapan mana yang termasuk antropometri?",
+        "options": [
+          "Mewawancarai ratusan siswa tentang kebiasaan duduk di kelas",
+          "Mengukur tinggi ratusan kursi lama untuk mencari rata-ratanya",
+          "Mengukur tinggi lutut ratusan siswa untuk mencari rentangnya",
+          "Menghitung jumlah siswa di setiap kelas untuk mencari rata-ratanya"
+        ],
+        "answer_index": 2,
+        "explanation": "Antropometri mengukur tubuh manusia untuk menemukan rentang dan rata-rata ukurannya. Kursi memang dirancang dari ukuran tubuh, tetapi yang diukur dalam antropometri adalah tubuh pemakainya.",
+        "evidence_quote": "Antropometri adalah pengukuran tubuh manusia untuk menemukan rentang dan rata-rata ukurannya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah pabrik membuat helm satu ukuran dari rata-rata lingkar kepala pekerjanya. Hitungannya sudah diperiksa, tetapi hampir setiap orang mengeluh. Mengapa itu bisa terjadi?",
+        "options": [
+          "Rata-rata itu bisa tidak sama dengan ukuran kepala siapa pun",
+          "Rata-rata membuat helm pas untuk separuh pekerja dan longgar untuk sisanya",
+          "Rata-rata mengikuti pekerja yang kepalanya masuk lima persen terbesar",
+          "Rata-rata baru berlaku kalau diukur dengan pemindai tubuh tiga dimensi"
+        ],
+        "answer_index": 0,
+        "explanation": "Rata-rata bisa dihitung dengan benar dan tetap meleset bagi tiap pemakai, seperti pada meja kerja yang terlalu rendah bagi yang jangkung dan terlalu tinggi bagi yang lebih pendek. Alat ukur yang lebih canggih tidak mengubah hal itu.",
+        "evidence_quote": "tidak ada satu pun pemakai meja itu yang tubuhnya persis seukuran angka tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perancang kabin truk sudah punya panjang lengan atas dan lengan bawah sopir, diukur antara pusat sendi saat duduk diam. Letak tombol di dasbor masih menyulitkan. Data apa yang perlu ia tambahkan?",
+        "options": [
+          "Lebar bahu sopir saat berdiri tanpa pakaian",
+          "Jangkauan tangan sopir selagi mengemudi",
+          "Panjang tungkai sopir antara pusat sendinya",
+          "Rata-rata tinggi badan sopir di perusahaan lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang sudah ada adalah ukuran statis. Jangkauan termasuk ukuran dinamis, yang diambil ketika tubuh bergerak atau bekerja. Panjang tungkai dan lebar bahu pada tubuh yang diam hanya menambah data sejenis.",
+        "evidence_quote": "Ke dalamnya masuk jangkauan, ruang bebas, dan volume.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gagasan apa yang mendasari metode lima ukuran Bertillon?",
+        "options": [
+          "Rata-rata ukuran para pelaku dapat menggambarkan sosok penjahat",
+          "Ukuran saat tubuh bergerak lebih khas daripada saat tubuh diam",
+          "Ukuran kepala dapat menunjukkan kecenderungan berbuat jahat",
+          "Beberapa ukuran tubuh bersama-sama dapat menandai siapa seseorang"
+        ],
+        "answer_index": 3,
+        "explanation": "Bertillon memakai lima angka untuk mengenali orangnya, seperti fungsi sebuah kartu identitas. Metodenya adalah alat identifikasi, jadi ukuran kepala di situ tidak dipakai untuk membaca watak.",
+        "evidence_quote": "Seseorang dikenali dari lima angka yang dibawa tubuhnya sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Quetelet mendapati berat badan kira-kira sebanding dengan kuadrat tinggi badan. Kalau rata-rata tinggi kelompok A 1,2 kali rata-rata tinggi kelompok B, kira-kira berapa perbandingan berat rata-rata A terhadap B?",
+        "options": [
+          "Sekitar 1,44 kali",
+          "Sekitar 1,73 kali",
+          "Sekitar 2,4 kali",
+          "Sekitar 1,2 kali"
+        ],
+        "answer_index": 0,
+        "explanation": "Sebanding dengan kuadrat berarti 1,2 dikalikan dirinya sendiri, hasilnya 1,44. Angka 1,2 berlaku kalau berat sebanding langsung dengan tinggi, dan 2,4 muncul kalau kuadrat dikira sama dengan dikali dua.",
+        "evidence_quote": "mendapati berat badan kira-kira sebanding dengan kuadrat tinggi badan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah aplikasi meminta berat dan tinggi badan, menampilkan IMT, lalu menulis: ini kadar lemak tubuhmu. Mengapa tulisan itu keliru?",
+        "options": [
+          "IMT baru menunjukkan kadar lemak setelah dibandingkan dengan persentil",
+          "IMT menyaring lewat berat dan tinggi tanpa mengukur lemak secara langsung",
+          "IMT mengukur lemak secara langsung hanya jika tinggi dicatat dalam sentimeter",
+          "IMT menghitung lemak dari lima ukuran tubuh, sedangkan aplikasi memakai dua"
+        ],
+        "answer_index": 1,
+        "explanation": "IMT adalah berat dalam kilogram dibagi kuadrat tinggi dalam meter, sebuah alat penyaring yang cepat dan murah. Membandingkannya dengan persentil pun tidak mengubahnya menjadi ukuran lemak. Kalau ada yang ingin kamu ketahui tentang kesehatanmu, bicarakan dengan tenaga kesehatan.",
+        "evidence_quote": "IMT adalah alat penyaring yang cepat dan murah, dan tidak mengukur lemak tubuh secara langsung.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sarung tangan kerja dirancang untuk ukuran tangan antara persentil ke-5 dan ke-95 dari 200 pegawai. Kira-kira berapa pegawai yang berada di luar rancangan itu?",
+        "options": [
+          "20 orang",
+          "190 orang",
+          "5 orang",
+          "10 orang"
+        ],
+        "answer_index": 0,
+        "explanation": "Lima persen terkecil dan lima persen terbesar tidak ikut dihitung, jadi totalnya sepuluh persen dari 200 orang. Jawaban 10 orang hanya menghitung satu ujung rentang.",
+        "evidence_quote": "artinya lima persen ukuran terkecil dan lima persen ukuran terbesar dibiarkan di luar hitungan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penjahit seragam sebuah tim selama ini memakai rentang ukuran umum. Ternyata banyak anggota tim berada di luar rentang itu. Langkah mana yang sejalan dengan pelajaran dari pakaian antariksa NASA?",
+        "options": [
+          "Mempersempit rentang umum supaya hasil jahitan lebih seragam",
+          "Mendasarkan rancangan pada rata-rata seluruh anggota tim",
+          "Memilih anggota yang ukurannya masuk ke dalam rentang umum",
+          "Mendasarkan rancangan pada ukuran anggota tim yang ada"
+        ],
+        "answer_index": 3,
+        "explanation": "NASA mendapati banyak dimensi tubuh awaknya di luar rentang yang disyaratkan, sehingga pakaiannya harus pas untuk awak yang sesungguhnya. Memakai rata-rata tim akan mengulang masalah meja kerja yang tidak pas bagi siapa pun.",
+        "evidence_quote": "Karena itu pakaian antariksa harus pas untuk populasi awak yang sesungguhnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perancang kursi dan ahli antropologi forensik sama-sama bekerja dengan angka tubuh. Apa yang berbeda dari peran angka itu?",
+        "options": [
+          "Bagi perancang angka mengenali satu orang, bagi ahli forensik angka mewakili satu populasi",
+          "Bagi perancang angka memperkirakan usia, bagi ahli forensik angka menentukan ruang bebas",
+          "Bagi perancang angka membentuk benda, bagi ahli forensik angka memberi petunjuk tentang orang",
+          "Bagi perancang angka diambil dari tulang, bagi ahli forensik angka diambil saat tubuh bergerak"
+        ],
+        "answer_index": 2,
+        "explanation": "Di tangan ahli forensik, ukuran tulang panjang dapat dipakai untuk memperkirakan tinggi badan seseorang semasa hidupnya. Perancang bekerja ke arah sebaliknya, dari tubuh pemakai menuju bentuk benda.",
+        "evidence_quote": "Angka yang biasa dipakai untuk merancang benda kini menjadi petunjuk tentang siapa seseorang semasa hidupnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengusulkan menebak watak pelamar kerja dari lebar kepalanya dan menyebut caranya antropometri. Bagian mana dari sejarah ilmu ini yang terulang dalam usul itu?",
+        "options": [
+          "Metode Bertillon yang memakai panjang dan lebar kepala",
+          "Syarat NASA tentang rentang ukuran bagi awaknya",
+          "Gagasan Quetelet tentang sosok manusia rata-rata",
+          "Upaya mengaitkan ukuran tubuh dengan ras dan sifat kejiwaan"
+        ],
+        "answer_index": 3,
+        "explanation": "Usul itu membaca watak dari ukuran tubuh. Babak lama yang mengaitkan ukuran tubuh dengan ras dan sifat kejiwaan pantas diingat sebelum angka tubuh dipakai seperti itu. Bertillon juga mengukur kepala, tetapi tujuannya mengenali orang yang sama.",
+        "evidence_quote": "Sejarah ilmu ini juga mencatat upaya mengaitkan ukuran tubuh dengan ras dan sifat kejiwaan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_antroponim-dan-kisah-di-balik-nama.html": [
+      {
+        "question": "Bentuk Inggris anthroponym tercatat pada 1955. Seseorang menyimpulkan bahwa manusia baru memberi nama diri sekitar tahun itu. Di mana letak kesalahannya?",
+        "options": [
+          "Tahun lahir istilah Inggris disamakan dengan tahun lahir nama keluarga",
+          "Umur sebuah istilah disamakan dengan umur kebiasaan yang dinamainya",
+          "Umur kata Yunani onoma disamakan dengan umur kata Yunani anthrōpos",
+          "Tahun terbit sebuah kajian disamakan dengan tahun lahir onomastika"
+        ],
+        "answer_index": 1,
+        "explanation": "Angka 1955 mencatat munculnya istilah, sedangkan kebiasaan memberi nama lebih tua daripada istilahnya. Kata itu menamai sesuatu yang sudah dilakukan orang.",
+        "evidence_quote": "sehingga istilahnya tergolong muda dibanding kebiasaan memberi nama yang ia pelajari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti menelusuri asal-usul nama sungai sekaligus nama orang di satu kabupaten. Istilah mana yang bisa memayungi seluruh pekerjaannya?",
+        "options": [
+          "Onomastika, karena cakupannya nama diri secara umum",
+          "Antroponimi, karena semua nama diberikan oleh manusia",
+          "Antroponimi, karena onoma berarti nama apa saja",
+          "Teknonimi, karena nama orang bisa diambil dari sungai"
+        ],
+        "answer_index": 0,
+        "explanation": "Onomastika mengkaji sejarah dan asal-usul nama diri, dan nama orang hanya salah satunya. Antroponimi memang memuat onoma, tetapi unsur anthrōpos di depannya membatasi kajian pada nama manusia.",
+        "evidence_quote": "ilmu tentang sejarah dan asal-usul nama diri, termasuk nama orang, disebut onomastika",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Empat nama keluarga berbahasa Inggris: Fisher (nelayan), Short (pendek), Field (ladang), dan Williamson. Secara berurutan, dari golongan mana nama-nama itu berasal?",
+        "options": [
+          "Pekerjaan, tempat tinggal, julukan, nama ayah",
+          "Pekerjaan, nama ayah, tempat tinggal, julukan",
+          "Julukan, pekerjaan, tempat tinggal, nama ayah",
+          "Pekerjaan, julukan, tempat tinggal, nama ayah"
+        ],
+        "answer_index": 3,
+        "explanation": "Fisher menyebut pekerjaan seperti Baker, Short menyebut ciri tubuh seperti Little, Field merekam lanskap seperti Woods, dan akhiran -son menandai nama ayah seperti Johnson. Arti dasar katanya menjadi petunjuk golongannya.",
+        "evidence_quote": "empat golongan (pekerjaan, julukan, tempat tinggal, dan nama ayah)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kata arrow dalam bahasa Inggris berarti anak panah. Apa yang paling mungkin direkam oleh nama keluarga Arrowsmith?",
+        "options": [
+          "Leluhur yang membuat bagian logam anak panah",
+          "Leluhur yang dijuluki karena mahir memanah",
+          "Leluhur yang tinggal di dekat lapangan panahan",
+          "Leluhur yang ayahnya bernama Arrow"
+        ],
+        "answer_index": 0,
+        "explanation": "Unsur smith menandai pekerjaan perajin logam, sehingga nama ini masuk golongan pekerjaan. Nama ayah dalam pola Inggris ditandai akhiran -son, sedangkan nama tempat merekam lanskap seperti Lake atau Woods.",
+        "evidence_quote": "Kata *smith* dalam bahasa Inggris berarti perajin logam",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemain basket yang sangat jangkung punya nama keluarga Little. Penjelasan mana yang sesuai dengan asal nama semacam itu?",
+        "options": [
+          "Ia sendiri dijuluki begitu oleh kawan atau lawannya",
+          "Seorang leluhurnya dulu dijuluki menurut ciri tubuh",
+          "Ayahnya bernama Little, lalu ia menambahkan akhiran",
+          "Seorang leluhurnya dulu tinggal di rumah yang kecil"
+        ],
+        "answer_index": 1,
+        "explanation": "Nama seperti Little berasal dari julukan yang mencerminkan ciri tubuh, dan yang tercatat adalah ciri leluhur. Karena itu ciri tersebut tidak harus cocok dengan pemakai nama hari ini.",
+        "evidence_quote": "Nama jenis ini mencerminkan ciri tubuh, seperti pada Little, Bigg, atau Redd",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di Islandia, seorang laki-laki bernama Jón adalah putra Ólafur. Ia punya anak perempuan yang diberi nama belakang dari nama ayahnya. Apa nama belakang anak itu?",
+        "options": [
+          "Jónsson",
+          "Ólafsdóttir",
+          "Jónsdóttir",
+          "Ólafsson"
+        ],
+        "answer_index": 2,
+        "explanation": "Dasarnya adalah nama ayah si anak, yaitu Jón, dalam bentuk genitif lalu ditambah -dóttir untuk anak perempuan. Ólafur adalah kakeknya, jadi nama itu menjadi dasar nama belakang Jón sendiri.",
+        "evidence_quote": "menerima nama belakang dari nama ayahnya dalam bentuk genitif, ditambah *-son* untuk anak laki-laki atau *-dóttir* untuk anak perempuan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam aturan keturunan Minangkabau, apa yang diterima seorang anak dari garis ibunya?",
+        "options": [
+          "Keanggotaan klan, beserta nama ibu sebagai dasar nama belakangnya",
+          "Keanggotaan klan, sementara nama dirinya tidak diatur oleh garis itu",
+          "Nama belakang dari ibu, sementara klannya mengikuti pihak ayah",
+          "Nama diri dari ibu, sementara klannya dipilih setelah ia dewasa"
+        ],
+        "answer_index": 1,
+        "explanation": "Garis ibu mengatur keturunan dan klan, dan nama diri si anak tidak ikut diubah. Nama ibu sebagai dasar nama belakang terdapat di Islandia, dalam sebagian kasus.",
+        "evidence_quote": "Aturan ini mengatur garis keturunan dan keanggotaan klan, dan nama diri si anak tidak ikut diubah olehnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Teknonimi dan pola nama Islandia sama-sama menghubungkan nama orang tua dan anak. Apa beda arah keduanya?",
+        "options": [
+          "Teknonimi menyapa orang tua lewat nama anak, pola Islandia menamai anak lewat orang tua",
+          "Teknonimi mengganti nama si anak, pola Islandia mengganti nama kedua orang tuanya",
+          "Teknonimi menamai anak lewat nama orang tua, pola Islandia menyapa orang tua lewat anak",
+          "Teknonimi menamai anak lewat nama ibu, pola Islandia menamai anak lewat nama kakek"
+        ],
+        "answer_index": 0,
+        "explanation": "Unsur téknon berarti anak, dan nama anaklah yang dipakai untuk memanggil orang tuanya. Di Islandia yang dipinjam adalah nama orang tua untuk membentuk nama belakang anak. Dalam teknonimi nama si anak tetap utuh.",
+        "evidence_quote": "Kebiasaan menyapa orang tua lewat nama anaknya disebut teknonimi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang suami istri memilih nama Yohanan karena suka bunyinya dan belum pernah mencari artinya. Apa yang bisa dikatakan tentang nama itu?",
+        "options": [
+          "Artinya sama dengan Robert karena keduanya nama yang tua",
+          "Arti lamanya hilang karena dipakai di luar bahasa Ibrani",
+          "Arti lamanya tetap terbawa walau pemakainya tidak memikirkannya",
+          "Artinya kini ditentukan oleh alasan orang tua yang memilihnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Yohanan berarti Tuhan bermurah hati, dan arti itu memberi bobot yang melampaui bunyinya meski pemakainya belum tentu memikirkannya. Robert datang dari nama Jermanik dengan arti lain, kurang lebih kemuliaan yang bersinar.",
+        "evidence_quote": "Arti seperti itu memberi sebuah nama bobot yang melampaui bunyinya, meski pemakainya hari ini belum tentu memikirkannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang nenek Jawa bernama Desimah. Cucunya berkata, nama nenek belum lengkap karena sekarang nama diminta dua kata. Tanggapan mana yang tepat?",
+        "options": [
+          "Cucunya benar sebab aturan baru membuat nama satu kata belum lengkap",
+          "Cucunya benar sebab nama tunggal Jawa hanya panggilan sehari-hari",
+          "Cucunya keliru sebab aturan itu hanya untuk nama yang memakai marga",
+          "Cucunya keliru sebab bagi pemiliknya satu kata itu sudah lengkap"
+        ],
+        "answer_index": 3,
+        "explanation": "Beberapa suku bangsa di Indonesia terbiasa memakai satu nama, dan bagi pemiliknya satu kata itu sudah lengkap. Aturan yang meminta dua kata mencerminkan kebiasaan lain dan tidak membuat nama tunggal menjadi kurang.",
+        "evidence_quote": "sama-sama nama yang utuh, hanya lahir dari kebiasaan yang berbeda",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/11_antropofagi-dalam-sejarah-dan-ilmu.html": [
+      {
+        "question": "Seorang guru menyusun modul sejarah dan memilih kata antropofagi, sedangkan rekannya mengusulkan kata kanibal. Apa keuntungan pilihan guru itu?",
+        "options": [
+          "Artinya lebih sempit, sehingga pembahasan terbatas pada upacara kematian",
+          "Artinya lebih ringan, sehingga perbuatan yang dinamai terasa dapat dimaklumi",
+          "Nadanya tenang, sehingga perhatian pembaca bisa tertuju pada sejarah dan budaya",
+          "Asalnya dari catatan perjalanan, sehingga kesan tentang satu bangsa ikut terbawa"
+        ],
+        "answer_index": 2,
+        "explanation": "Kedua kata menamai perbuatan yang sama, tetapi antropofagi memberi jarak dari rasa ngeri. Jarak itu membantu membicarakan hal yang tabu, dan tidak mengubah berat perbuatannya.",
+        "evidence_quote": "Kata yang tenang memberi kita cara membicarakan hal yang tabu tanpa terseret rasa ngeri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kata Yunani ichthys berarti ikan. Dalam bahasa Inggris ada kata ichthyophagy, yang unsur belakangnya sama dengan unsur belakang antropofagi. Apa artinya?",
+        "options": [
+          "Kajian tentang kehidupan ikan",
+          "Kebiasaan ikan memangsa sesamanya",
+          "Ketakutan terhadap ikan",
+          "Perbuatan memakan ikan"
+        ],
+        "answer_index": 3,
+        "explanation": "Unsur -phagy berasal dari phagein, makan, dan unsur di depannya menyebut apa yang dimakan. Pada antropofagi yang disebut di depan adalah manusia, pada kata ini ikan.",
+        "evidence_quote": "bagian kedua itu berasal dari φαγεῖν (*phagein*), \"makan\"",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kata cannibal dan antropofagi menamai perbuatan yang sama. Kalau dilihat dari asal-usulnya, apa beda cara kedua kata itu terbentuk?",
+        "options": [
+          "Cannibal dari sebutan sebuah kaum, antropofagi dari uraian perbuatannya",
+          "Cannibal dari uraian perbuatannya, antropofagi dari sebutan sebuah kaum",
+          "Cannibal dari nama sebuah penyakit, antropofagi dari nama sebuah upacara",
+          "Cannibal dari kata Spanyol untuk makan, antropofagi dari kata Yunaninya"
+        ],
+        "answer_index": 0,
+        "explanation": "Caniba adalah kata Taíno, nama yang dicatat Columbus untuk orang Karib, dan bahasa Spanyol menjadi jalur lewatnya. Antropofagi dirangkai dari kata manusia dan phagein, makan, sehingga susunannya langsung menyebut perbuatannya.",
+        "evidence_quote": "datang lewat bahasa Spanyol dari kata Taíno *caniba*, nama yang dicatat Columbus untuk orang Karib yang ditakuti",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Para antropolog membedakan endokanibalisme dan eksokanibalisme. Pertanyaan mana yang harus dijawab lebih dulu untuk memilih istilahnya?",
+        "options": [
+          "Apakah perbuatan itu dilakukan oleh banyak orang?",
+          "Apakah perbuatan itu didahului masa kelaparan?",
+          "Apakah ada saksi tertulis dari masa kejadiannya?",
+          "Apakah yang dimakan termasuk kelompok sosial pelakunya?"
+        ],
+        "answer_index": 3,
+        "explanation": "Unsur endo- dipakai untuk anggota kelompok sendiri, ekso- untuk anggota kelompok lain. Upacara kematian dan permusuhan memang kerap menyertai masing-masing, tetapi yang membedakan keduanya adalah hubungan antara kedua pihak.",
+        "evidence_quote": "Endokanibalisme adalah memakan anggota kelompok sosial sendiri, paling sering di dalam upacara pemakaman atau kematian.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti membaca catatan yang memuat unsur duka sekaligus unsur permusuhan, sehingga sulit digolongkan endo- atau eksokanibalisme. Bagaimana sebaiknya ia memakai pasangan istilah itu?",
+        "options": [
+          "Sebagai pembuka pertanyaan tentang siapa dan dalam hubungan apa",
+          "Sebagai bukti bahwa catatan yang memuat dua unsur itu keliru",
+          "Sebagai ukuran untuk menilai perbuatan mana yang lebih berat",
+          "Sebagai dua golongan tetap, lalu memilih yang unsurnya lebih kuat"
+        ],
+        "answer_index": 0,
+        "explanation": "Pembedaan itu terbatas gunanya untuk bentuk nyata yang rumit, jadi ia diperlakukan sebagai peta kasar. Memaksa kasus masuk ke salah satu golongan akan menghapus kerumitan yang justru perlu dibaca.",
+        "evidence_quote": "Peta itu membantu kamu bertanya siapa yang dimakan dan dalam hubungan apa, sebelum buru-buru menilai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andaikan di sebuah desa jamuan yang menularkan kuru sudah lama berhenti, lalu seorang lanjut usia baru jatuh sakit karena kuru. Penjelasan mana yang paling masuk akal?",
+        "options": [
+          "Ia tertular belum lama ini dari orang serumah yang sedang demam",
+          "Ia tertular dari daging sapi, sebab kuru sama dengan penyakit sapi",
+          "Ia tertular ketika muda, dan penyakitnya muncul puluhan tahun kemudian",
+          "Ia sakit karena usia lanjut, sebab kuru timbul tanpa penularan"
+        ],
+        "answer_index": 2,
+        "explanation": "Masa inkubasi kuru bisa lebih dari 50 tahun, sehingga jarak antara tertular dan sakit bisa sepanjang itu. Arti kata kuru memang gemetar karena dingin atau demam, tetapi penyebarannya lewat jamuan dalam upacara kematian.",
+        "evidence_quote": "Seseorang bisa tertular saat masih muda dan baru jatuh sakit ketika rambutnya sudah memutih.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana hubungan kuru dengan bovine spongiform encephalopathy pada sapi?",
+        "options": [
+          "Keduanya berkerabat, dan masing-masing penyakit tersendiri",
+          "Keduanya mirip gejalanya, dan kuru tidak termasuk penyakit prion",
+          "Yang pertama timbul ketika yang kedua berpindah ke manusia",
+          "Keduanya penyakit yang sama pada inang yang berbeda"
+        ],
+        "answer_index": 0,
+        "explanation": "Kuru termasuk penyakit prion dan berkerabat dengan penyakit sapi itu. Kekerabatan ini mudah dibaca sebagai kesamaan, padahal keduanya tetap penyakit yang berbeda.",
+        "evidence_quote": "meski keduanya tetap penyakit yang berbeda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Herodotus menulis bahwa kaum Androphagi memakan manusia dan tidak mengenal keadilan maupun hukum. Seorang siswa ingin mengutipnya dalam esai. Apa yang perlu ia sadari tentang kutipan itu?",
+        "options": [
+          "Kutipan itu menggambarkan semua pengembara di kawasan tersebut",
+          "Kutipan itu bisa mencerminkan cara Herodotus memandang orang asing",
+          "Kutipan itu lebih tepercaya karena bahasa kaum itu ikut disebut",
+          "Kutipan itu menjelaskan bahwa kebiasaan makan lahir dari ketiadaan hukum"
+        ],
+        "answer_index": 1,
+        "explanation": "Uraian itu meletakkan kebiasaan makan di samping ketiadaan hukum seakan keduanya tanda dari hal yang sama. Itu bisa dibaca sebagai catatan sekaligus cermin sudut pandang penulisnya. Herodotus sendiri menulis bahwa hanya satu bangsa di kawasan itu yang memakan manusia.",
+        "evidence_quote": "sekaligus sebagai cermin cara seorang penulis memandang orang yang asing baginya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim menemukan tulang manusia dengan bekas yang tidak biasa. Mereka menduga ada kanibalisme dan ingin tahu apakah itu ritual atau demi bertahan hidup. Apa yang mereka butuhkan?",
+        "options": [
+          "Uraian penulis kuno tentang bangsa yang memakan manusia",
+          "Keterangan dari tempat dan keadaan temuan di sekitar tulang itu",
+          "Contoh bekas serupa pada tulang yang lebih tua usianya",
+          "Hitungan yang lebih teliti atas jumlah bekas pada tulang itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Jejak pada tulang saja belum cukup untuk memisahkan kedua kemungkinan itu, sehingga konteks temuannya perlu dibaca. Menghitung bekas dengan lebih teliti tetap bertumpu pada saksi yang sama.",
+        "evidence_quote": "Jejak pada tulang saja belum cukup untuk memisahkan kanibalisme demi bertahan hidup dari kanibalisme ritual",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Membaca kisah rombongan Donner-Reed dan jatuhnya pesawat di Andes, orang mungkin merasa iba lebih kuat daripada ngeri. Apa yang ditunjukkan reaksi itu?",
+        "options": [
+          "Jarak waktu dari sebuah perbuatan mengurangi kengerian yang kita rasakan",
+          "Banyaknya korban dalam sebuah peristiwa menentukan penilaian kita",
+          "Istilah yang tenang untuk sebuah perbuatan membuat kita lebih mudah iba",
+          "Keadaan di sekitar sebuah perbuatan memengaruhi cara kita menimbangnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kedua kisah menyangkut orang yang berusaha bertahan hidup. Perbuatan yang sama ditimbang berbeda karena konteksnya, sejalan dengan cara membaca temuan tulang.",
+        "evidence_quote": "Di sini pun konteks ikut menentukan cara kita menimbang perbuatan yang sama.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/12_likantropi-dan-mitos-manusia-serigala.html": [
+      {
+        "question": "Dalam puisi Ovid, orang yang pernah melihat raja Lycaon mungkin masih bisa mengenalinya setelah ia menjadi serigala. Dari mana?",
+        "options": [
+          "Dari warna rambut dan raut wajahnya",
+          "Dari pakaian raja yang masih ia kenakan",
+          "Dari lengannya yang tetap lengan manusia",
+          "Dari suaranya yang masih suara manusia"
+        ],
+        "answer_index": 0,
+        "explanation": "Rambut kelabu dan wajah garangnya tidak ikut berubah, sehingga serigala itu masih menyandang rupa sang raja. Suaranya sudah menjadi lolongan, pakaiannya menjadi bulu, dan lengannya menjadi kaki.",
+        "evidence_quote": "Ovid membiarkan kedua tanda itu tinggal, sehingga serigala yang berlari itu masih menyandang rupa sang raja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Filantropi berarti cinta kepada manusia. Seseorang lalu mengartikan likantropi sebagai \"cinta kepada serigala\". Di mana letak kekeliruannya?",
+        "options": [
+          "Unsur belakangnya serigala, jadi artinya manusia yang disukai serigala",
+          "Unsur depannya serigala, jadi kata itu menyatukan serigala dan manusia",
+          "Unsur depannya kebencian, jadi artinya permusuhan dengan serigala",
+          "Unsur depannya cinta, tetapi sasarannya serigala sekaligus manusia"
+        ],
+        "answer_index": 1,
+        "explanation": "Bagian depan likantropi adalah lykos, serigala, dan bagian belakangnya anthrōpos, manusia. Dua kata benda itu dijahit menjadi satu makhluk. Akhiran yang sama pada filantropi hanya menyumbang kata manusia, sedangkan unsur cintanya ada di depan.",
+        "evidence_quote": "Dua kata benda dijahit menjadi satu makhluk, dan makhluk itu berdiri di perbatasan antara hutan dan rumah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu buku menulis Lycaon dihukum Zeus, sedangkan puisi Ovid menulis ia dihukum Jupiter. Apa yang bisa disimpulkan?",
+        "options": [
+          "Mitosnya sama, tetapi Zeus mengubahnya dan Jupiter membakar rumahnya",
+          "Mitosnya berbeda, sebab ada dua raja yang bernama Lycaon",
+          "Mitosnya sama, sedangkan nama dewanya mengikuti sumber yang dipakai",
+          "Mitosnya berbeda, sebab Ovid bercerita tentang prajurit di antara makam"
+        ],
+        "answer_index": 2,
+        "explanation": "Keduanya menceritakan raja Arkadia yang diubah menjadi serigala. Nama dewanya mengikuti sumber yang dibaca, dan Ovid memakai nama Jupiter. Dalam puisi itu, Jupiter pula yang menghantam rumah sang raja dengan api.",
+        "evidence_quote": "Dalam puisi Ovid, dewa yang menjatuhkan hukuman itu bernama Jupiter.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bandingkan perubahan Lycaon dalam Metamorphoses dengan perubahan prajurit dalam Satyricon. Apa beda jalan ceritanya?",
+        "options": [
+          "Lycaon berubah sebagai balasan dewa, sang prajurit setelah menanggalkan pakaian",
+          "Lycaon berubah setelah menanggalkan pakaian, sang prajurit sebagai balasan dewa",
+          "Lycaon berubah setelah lehernya terluka, sang prajurit setelah memakan daging",
+          "Lycaon berubah di bawah purnama, sang prajurit saat bulan tertutup awan"
+        ],
+        "answer_index": 0,
+        "explanation": "Jupiter membalas perbuatan Lycaon, dan raja itu lari sambil melolong. Prajurit dalam cerita Niceros melepas pakaiannya di antara makam lalu menjadi serigala. Lehernya baru dirawat dokter keesokan harinya.",
+        "evidence_quote": "di antara batu-batu nisan, prajurit itu menanggalkan pakaiannya, lalu berubah menjadi serigala",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seandainya malam dalam cerita Niceros gelap tertutup awan, apa yang akan terjadi pada sang prajurit menurut logika cerita itu?",
+        "options": [
+          "Ia berubah sebagian, seperti Lycaon yang wajahnya tetap sama",
+          "Ia baru berubah pada malam berikutnya ketika bulan tampak",
+          "Ia tetap bisa berubah, hanya jalan dan makamnya sulit terlihat",
+          "Ia batal berubah, dan ceritanya kehilangan pemicu utama"
+        ],
+        "answer_index": 2,
+        "explanation": "Bulan di sana berperan sebagai penerang, dan cerita Niceros tidak menjadikannya syarat perubahan. Anggapan bahwa perubahan menunggu purnama tampaknya baru tumbuh lewat film-film modern.",
+        "evidence_quote": "Cahayanya menerangi jalan dan membuat makam-makam terlihat, sedangkan cerita Niceros tidak menjadikannya syarat perubahan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Peran bulan dalam kisah manusia serigala berubah dari masa ke masa. Urutan mana yang sesuai, dari Satyricon sampai film sesudah The Wolf Man (1941)?",
+        "options": [
+          "Penerang jalan, purnama sebagai pemicu, bulan musim gugur dalam sajak",
+          "Penerang jalan, bulan musim gugur dalam sajak, purnama sebagai pemicu",
+          "Purnama sebagai pemicu, penerang jalan, bulan musim gugur dalam sajak",
+          "Bulan musim gugur dalam sajak, penerang jalan, purnama sebagai pemicu"
+        ],
+        "answer_index": 1,
+        "explanation": "Versi awal sajak dalam The Wolf Man menyebut bulan musim gugur, dan film-film sesudahnyalah yang menjadikan purnama sebagai pemicu. Kesan bahwa aturan purnama setua dongengnya tidak didukung kisah Niceros.",
+        "evidence_quote": "Film-film sesudahnya menjadikan bulan purnama sebagai pemicu perubahan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pasien yakin tubuhnya sedang berubah menjadi anjing. Temanmu berpendapat istilah likantropi klinis tidak cocok karena lykos berarti serigala. Tanggapan mana yang tepat?",
+        "options": [
+          "Istilah klinis itu baru cocok bila keluarganya percaya pada manusia serigala",
+          "Istilah klinis itu menunggu perubahan yang terlihat pada tubuh pasien",
+          "Istilah klinis itu juga dipakai untuk keyakinan berubah menjadi hewan lain",
+          "Istilah klinis itu memang terbatas pada serigala, sesuai unsur pembentuknya"
+        ],
+        "answer_index": 2,
+        "explanation": "Arti klinisnya adalah keyakinan bahwa diri sedang berubah menjadi hewan, dan kasus yang terkumpul mencakup serigala maupun anjing. Asal kata tidak membatasi pemakaiannya. Orang yang mengalaminya perlu didampingi menemui dokter atau psikiater.",
+        "evidence_quote": "mengumpulkan 43 kasus, dengan hewan antara lain serigala atau anjing",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa mengira likantropi klinis timbul karena orang terlalu percaya dongeng. Apa yang ditunjukkan kasus-kasus yang dikumpulkan Guessoum dan rekan-rekannya?",
+        "options": [
+          "Keyakinan itu berkaitan dengan cerita rakyat di daerah pasiennya",
+          "Keyakinan itu berkaitan dengan penyakit prion yang menyerang otak",
+          "Keyakinan itu berkaitan dengan gangguan kepribadian antisosial",
+          "Keyakinan itu berkaitan dengan psikosis, misalnya skizofrenia"
+        ],
+        "answer_index": 3,
+        "explanation": "Kasus-kasus itu berkaitan dengan skizofrenia, depresi psikotik, gangguan bipolar, dan psikosis lain, sehingga likantropi klinis termasuk urusan kesehatan. Keyakinan seperti ini perlu disikapi dengan hormat dan dibicarakan dengan dokter atau psikiater.",
+        "evidence_quote": "Kasus-kasus itu berkaitan dengan skizofrenia, depresi psikotik, gangguan bipolar, dan psikosis lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah artikel menulis: obat antipsikotik menyembuhkan likantropi klinis, kondisi langka yang kasusnya sudah ditinjau pada 2021. Bagian mana yang perlu diperbaiki?",
+        "options": [
+          "Kata klinis, karena likantropi adalah istilah untuk dongeng dan film",
+          "Kata menyembuhkan, karena tinjauannya hanya sampai pada mungkin membantu",
+          "Kata langka, karena 43 kasus menunjukkan kondisi ini cukup lazim",
+          "Kata ditinjau, karena 43 kasus itu berasal dari satu rumah sakit"
+        ],
+        "answer_index": 1,
+        "explanation": "Ungkapan mungkin membantu jauh lebih lemah daripada menyembuhkan, dan penulis perlu menjaga kadar kepastiannya. Pilihan pengobatan dibicarakan dengan psikiater.",
+        "evidence_quote": "dan obat antipsikotik mungkin membantu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah berita tentang pasien dengan delusi menjadi hewan diberi judul: Manusia Serigala Dirawat di Rumah Sakit. Kekacauan makna apa yang terjadi pada judul itu?",
+        "options": [
+          "Makna klinis dipakai untuk kisah yang berasal dari Romawi",
+          "Makna mitos dipakai untuk aturan yang berasal dari film",
+          "Makna klinis dipakai untuk tokoh yang berasal dari dongeng",
+          "Makna mitos dipakai untuk orang yang mengalami keadaan klinis"
+        ],
+        "answer_index": 3,
+        "explanation": "Satu kata menaungi dongeng dan klinik, dan judul itu menarik seorang pasien ke wilayah dongeng. Yang dialaminya adalah keyakinan yang terasa nyata baginya dan layak ditangani tenaga profesional dengan hormat.",
+        "evidence_quote": "Satu kata menaungi dua wilayah, yaitu dongeng dan klinik",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/13_warisan-anthropos-dalam-kosakata-dunia.html": [
+      {
+        "question": "Seorang peneliti mengukur panjang tungkai warga desa, sedangkan rekannya menanyakan asal nama mereka. Bidang siapa yang dikerjakan masing-masing, secara berurutan?",
+        "options": [
+          "Antroponimi dan antropometri",
+          "Antropomorfisme dan antroponimi",
+          "Antropometri dan antropomorfisme",
+          "Antropometri dan antroponimi"
+        ],
+        "answer_index": 3,
+        "explanation": "Metron berarti ukuran dan onoma berarti nama, jadi pasangannya langsung menunjuk pekerjaan masing-masing. Antropomorfisme memuat morphē, rupa, tetapi menamai kebiasaan memberi sifat manusia kepada hal lain.",
+        "evidence_quote": "Antropometri menggandeng μέτρον (*metron*), ukuran, untuk mengukur tubuh manusia",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Temanmu menaruh misantropi di cabang nama ilmu, bersama antropologi. Bagaimana letak itu sebaiknya diperbaiki?",
+        "options": [
+          "Dipindah ke cabang kerabat primata dan Bumi, bersama antropoid",
+          "Dipindah ke cabang sikap terhadap sesama, bersama filantropi",
+          "Dipindah ke cabang cara memandang dunia, bersama antroposentrisme",
+          "Dibiarkan di sana, sebab unsur mîsos juga membentuk nama kajian"
+        ],
+        "answer_index": 1,
+        "explanation": "Pasangan misantropi adalah mîsos, kebencian, sehingga katanya menamai sikap. Ia satu cabang dengan filantropi walau perasaannya berseberangan. Unsur yang membentuk nama kajian pada antropologi adalah -logia.",
+        "evidence_quote": "Dua kata itu berbagi akar dan berdiri di kutub perasaan yang berseberangan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah bagan, antropofagi dan likantropi ditaruh pada cabang yang sama. Apa dasar pengelompokan itu?",
+        "options": [
+          "Hal yang dinamainya, yaitu gangguan kejiwaan",
+          "Hal yang dinamainya, yaitu sikap terhadap sesama",
+          "Bidang asalnya, yaitu sejarah dan mitos",
+          "Arti unsur pasangannya, yaitu nama hewan"
+        ],
+        "answer_index": 2,
+        "explanation": "Kedua kata dikumpulkan menurut bidang tempat kisahnya hidup. Unsur pasangannya berbeda, makan pada antropofagi dan serigala pada likantropi. Arti delusi hanya ada pada likantropi, dan itu pun satu dari dua maknanya.",
+        "evidence_quote": "Kelompok terakhir berasal dari sejarah dan mitos.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak berkata mobil mainannya sedang ngambek. Seorang pengamat primata menulis bahwa bentuk tangan seekor kera menyerupai tangan manusia. Kata mana yang cocok untuk masing-masing, secara berurutan?",
+        "options": [
+          "Antropomorfisme dan antropoid",
+          "Antroposentrisme dan antropoid",
+          "Antropomorfisme dan antropometri",
+          "Antropoid dan antropomorfisme"
+        ],
+        "answer_index": 0,
+        "explanation": "Kedua kata berurusan dengan rupa, tetapi arahnya berlawanan. Dalam antropomorfisme manusia meminjamkan sifatnya kepada hal lain, sedangkan dalam antropoid makhluk lainlah yang dinilai serupa dengan manusia.",
+        "evidence_quote": "Antropoid membalik arah itu, karena di sana makhluk lain yang dinilai serupa dengan manusia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Filantropi dan misantropi berakar sama, tetapi artinya berseberangan. Apa yang ditunjukkan pasangan kata itu tentang keluarga kata anthrōpos?",
+        "options": [
+          "Letak anthrōpos di belakang membalik arti unsur di depannya",
+          "Salah satu kata itu dibentuk dari akar selain anthrōpos",
+          "Arti anthrōpos sendiri berubah dari satu kata ke kata lain",
+          "Arah makna sebuah kata ditentukan oleh unsur pasangannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kedua kata memuat akar yang sama, yaitu manusia. Pasangannya berbeda, cinta pada filantropi dan kebencian pada misantropi. Letak akarnya sama-sama di belakang, jadi letak itu tidak menerangkan perbedaannya.",
+        "evidence_quote": "separuh lainnya yang menentukan ke mana kata itu pergi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua kata turunan anthrōpos sama-sama menyandang dua arti, sehingga pembaca perlu melihat konteks. Pasangan mana yang dimaksud?",
+        "options": [
+          "Misantropi dan antropometri",
+          "Likantropi dan misantropi",
+          "Antropoid dan likantropi",
+          "Antropometri dan antropoid"
+        ],
+        "answer_index": 2,
+        "explanation": "Antropoid berarti menyerupai manusia dan juga dipakai untuk seekor kera. Likantropi menamai manusia serigala dalam mitos sekaligus sebuah delusi. Konteks bacaan menentukan arti yang berlaku.",
+        "evidence_quote": "kata itu menamai manusia serigala dalam mitos sekaligus delusi seseorang yang merasa berubah menjadi hewan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam kata mana manusia menjadi pihak yang memandang sekaligus pihak yang dipandang?",
+        "options": [
+          "Antropologi",
+          "Antropoid",
+          "Likantropi",
+          "Antropomorfisme"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam antropologi manusia menatap dirinya sendiri, antara lain lewat budaya. Antropomorfisme juga melibatkan manusia, tetapi di sana manusia meminjamkan rupanya kepada hal lain, dan pada antropoid makhluk lainlah yang dipandang.",
+        "evidence_quote": "Dalam antropologi, antropometri, dan antroponimi, manusia menatap dirinya sendiri, entah lewat budaya, ukuran tubuh, atau nama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mau menambah anggota keluarga kata anthrōpos. Calonnya androsentrisme, antropogenik, dan paleoantropologi. Mana yang layak masuk?",
+        "options": [
+          "Androsentrisme dan paleoantropologi",
+          "Androsentrisme, antropogenik, dan paleoantropologi",
+          "Androsentrisme dan antropogenik",
+          "Antropogenik dan paleoantropologi"
+        ],
+        "answer_index": 3,
+        "explanation": "Antropogenik dan paleoantropologi sama-sama memuat anthrōpos, di depan maupun di tengah kata. Awalan andro- datang dari anēr, jadi androsentrisme berakar lain walau unsur pusatnya mirip dengan antroposentrisme.",
+        "evidence_quote": "kata berawalan andro- seperti androgini berasal dari akar lain dan tidak ikut dihitung di sini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah buku tentang tumbuhan kamu menemukan kata antropokori, yang belum pernah kamu dengar. Langkah pertama mana yang paling membantu?",
+        "options": [
+          "Mencari arti unsur -kori, lalu mencocokkan hasilnya di kamus",
+          "Mencari arti unsur antropo-, lalu menebak sisanya dari judul buku",
+          "Mencari asal-usul kata anthrōpos, lalu menurunkan arti kata itu darinya",
+          "Memasukkannya ke golongan ilmu, lalu menyamakannya dengan antropologi"
+        ],
+        "answer_index": 0,
+        "explanation": "Bagian antropo- sudah kamu kenal, jadi yang perlu dibuka adalah pasangannya. Setelah itu separuh maknanya biasanya terbuka, dan sisanya diperiksa di kamus yang baik.",
+        "evidence_quote": "Begitu pasangannya ditemukan, separuh maknanya biasanya sudah terbuka, dan sisanya bisa kamu periksa di kamus yang baik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah situs menulis: asal kata anthrōpos belum pasti, sedangkan makna ucapan Protagoras tentang manusia sudah disepakati. Bagaimana kedua pernyataan itu sebaiknya dinilai?",
+        "options": [
+          "Hanya yang pertama perlu diperbaiki, sebab asal kata itu sudah terbukti",
+          "Hanya yang kedua perlu diperbaiki, sebab maknanya masih diperdebatkan",
+          "Keduanya perlu diperbaiki, sebab asal kata dan makna itu sudah jelas",
+          "Keduanya sudah tepat, sebab keduanya sejalan dengan pendapat para ahli"
+        ],
+        "answer_index": 1,
+        "explanation": "Makna ucapan Protagoras dan asal kata anthrōpos sama-sama masih menyisakan perdebatan. Sebelas kata turunannya sudah dikenal, tetapi silsilah akarnya belum tuntas. Mencatat keraguan semacam itu sama pentingnya dengan mencatat jawabannya.",
+        "evidence_quote": "Sebagian kisahnya masih menyisakan perdebatan, seperti makna ucapan Protagoras dan asal kata *anthrōpos* itu sendiri.",
+        "difficulty": "sulit"
+      }
+    ]
+  }
+}

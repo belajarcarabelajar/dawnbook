@@ -1,0 +1,1589 @@
+{
+  "book": "sistem-peringatan-dini-early-warning-system",
+  "chapters": {
+    "content/01_pengantar-sistem-peringatan-dini.html": [
+      {
+        "question": "Empat daerah mengaku sudah punya sistem peringatan dini. Pengakuan daerah mana yang paling bisa diterima?",
+        "options": [
+          "Warga berlatih mengungsi tiap tahun, lalu saat hujan melihat sendiri naiknya air",
+          "Saat air mencapai garis merah, lonceng dibunyikan dan warga naik ke balai",
+          "Penyiar radio membacakan ramalan tinggi gelombang tiap pagi, lalu warga membahasnya",
+          "Situs pemerintah menampilkan peluang hujan lebat per kecamatan dan memperbaruinya setiap jam"
+        ],
+        "answer_index": 1,
+        "explanation": "Sistem peringatan dini menghubungkan prakiraan dengan tindakan nyata. Ramalan yang diperbarui atau disiarkan baru memberi tahu apa yang mungkin terjadi. Latihan tanpa pemantauan dan pesan juga baru satu mata rantai.",
+        "evidence_quote": "sementara sistem peringatan dini menghubungkan prakiraan dengan tindakan nyata",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tim penilai hanya sempat melakukan satu pengujian untuk mengetahui apakah sistem peringatan sebuah desa efektif. Pengujian mana yang paling mengena?",
+        "options": [
+          "Bertanya kepada kepala desa kapan pesan tiba dan apa langkahnya",
+          "Mencatat berapa pesan yang berhasil dikirim dari pusat ke nomor warga",
+          "Bertanya di rumah paling ujung kapan pesan tiba dan apa langkahnya",
+          "Mengukur jeda antara masuknya data sensor dan keluarnya keputusan"
+        ],
+        "answer_index": 2,
+        "explanation": "Ukuran keberhasilannya adalah orang terakhir yang menerima info tepat waktu dan tahu harus berbuat apa. Jawaban kepala desa, keputusan yang cepat, dan pesan terkirim belum menunjukkan keadaan di ujung rantai.",
+        "evidence_quote": "diukur dari orang terakhir di desa yang menerima info tepat waktu dan tahu apa yang harus dilakukan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Alat di hulu terus mengirim angka tinggi air ke posko. Petugas membaca angkanya, tetapi tidak bisa menyebut kampung mana yang akan terendam, sehingga belum ada pesan yang disusun. Mata rantai mana yang lemah?",
+        "options": [
+          "Pemantauan dan deteksi",
+          "Kesiapsiagaan dan respons",
+          "Diseminasi dan komunikasi",
+          "Analisis dan pemodelan"
+        ],
+        "answer_index": 3,
+        "explanation": "Data mentah sudah masuk, jadi pemantauan berjalan. Yang belum terjadi adalah mengolahnya menjadi info ancaman, misalnya peta rendaman banjir. Pesan yang belum tersebar hanyalah akibat dari celah itu.",
+        "evidence_quote": "Data mentah diolah menjadi info ancaman, seperti estimasi tinggi gelombang atau peta rendaman banjir",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Petir merusak satu-satunya pengukur air di hulu, dan malam itu banjir datang tanpa peringatan. Perubahan mana yang paling langsung mencegah kejadian serupa?",
+        "options": [
+          "Menguji data pengukur itu dengan catatan banjir lama",
+          "Mengganti pengukur itu dengan model yang lebih peka",
+          "Menambah jalur pengiriman pesan ke ponsel warga",
+          "Memasang beberapa pengukur yang bisa saling menggantikan"
+        ],
+        "answer_index": 3,
+        "explanation": "Jaringan pemantauan perlu saling mencadangkan supaya satu alat yang mati tidak melumpuhkan sistem. Pengukur yang lebih peka tetap meninggalkan satu titik gagal jika jumlahnya hanya satu.",
+        "evidence_quote": "Jaringan harus saling mencadangkan, jadi satu sensor mati tidak melumpuhkan sistem.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah layanan cuaca memakai istilah advisory, watch, dan warning. Status banjir di wilayahmu baru saja berganti dari watch ke warning. Apa yang berubah untukmu?",
+        "options": [
+          "Gangguannya lebih ringan, kegiatan cukup dikurangi",
+          "Potensi banjirnya membesar, persiapan perlu ditambah",
+          "Gangguan ringan berganti menjadi potensi yang perlu dipantau",
+          "Masa bersiap selesai, sekarang saatnya bertindak"
+        ],
+        "answer_index": 3,
+        "explanation": "Watch memberi tahu potensi dan meminta kamu bersiap, sedangkan warning menuntut tindakan segera, jadi menambah persiapan saja tidak lagi cukup. Gangguan yang lebih ringan punya istilah sendiri, yaitu advisory.",
+        "evidence_quote": "*Watch* memberi tahu potensi dan meminta kamu bersiap, *warning* menuntut tindakan segera",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sistem peringatan dini bisa diibaratkan sistem imun tubuh. Beberapa tahun lalu warga sebuah desa hafal rute evakuasi, tetapi kini banyak yang ragu harus lewat mana. Keadaan tubuh mana yang sepadan?",
+        "options": [
+          "Antibodi menurun karena tidak ada paparan ulang",
+          "Sel darah putih keliru menilai jenis patogen",
+          "Kulit menjadi kurang peka terhadap penyusup",
+          "Saraf terlambat meneruskan sinyal bahaya"
+        ],
+        "answer_index": 0,
+        "explanation": "Gladi rutin berperan sebagai memori imun komunitas, dan ingatan itu memudar bila tidak diulang. Sel darah putih sepadan dengan lembaga penilai ancaman, sedangkan saraf sepadan dengan sirene dan radio.",
+        "evidence_quote": "Tanpa gladi, pengetahuan rute evakuasi memudar seperti antibodi yang menurun tanpa paparan ulang.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Risiko dihitung sebagai (Ancaman × Kerentanan) / Kapasitas. Kampung di tepi sungai bernilai ancaman 6, kerentanan 4, kapasitas 3. Setelah berbenah, kerentanannya menjadi 3 dan kapasitasnya 4. Bagaimana risikonya?",
+        "options": [
+          "Turun dari 8 menjadi 6",
+          "Turun dari 8 menjadi 4,5",
+          "Turun dari 8 menjadi 7",
+          "Tetap 8 karena ancamannya sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Awalnya 6 × 4 / 3 = 8, lalu 6 × 3 / 4 = 4,5. Hasil 6 muncul bila hanya satu perubahan yang dihitung. Ancaman yang tetap tidak menghalangi risiko turun lewat kerentanan dan kapasitas.",
+        "evidence_quote": "Kamu tidak selalu dapat mengecilkan ancaman, tetapi dapat menurunkan kerentanan dan menaikkan kapasitas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk banjir bandang, sebuah desa perlu 3 menit deteksi, 12 menit diseminasi, dan 15 menit reaksi. Jendela amannya 22 menit dan dananya cukup untuk satu paket. Paket mana yang membuat total waktunya masuk jendela aman?",
+        "options": [
+          "Latihan warga yang memangkas reaksi menjadi 6 menit",
+          "Jalur redundan yang memangkas diseminasi menjadi 5 menit",
+          "Sensor dan sirene baru, deteksi 2 menit dan diseminasi 6 menit",
+          "Sensor baru yang memangkas deteksi menjadi 1 menit"
+        ],
+        "answer_index": 0,
+        "explanation": "Total awalnya 30 menit, jadi perlu dipangkas paling sedikit 8 menit. Latihan menghasilkan 3 + 12 + 6 = 21 menit. Jalur redundan berhenti di 23 menit, begitu juga paket sensor dan sirene.",
+        "evidence_quote": "Jika satu komponen membengkak, total waktu melewati jendela aman.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sirene terdengar jelas di seluruh kampung, tetapi sepuluh menit kemudian banyak warga masih berdiri di teras. Bulan lalu sirene dua kali berbunyi tanpa ada banjir. Penjelasan mana yang paling sesuai?",
+        "options": [
+          "Jendela aman memendek karena air naik lebih cepat",
+          "Waktu diseminasi memanjang karena jalurnya macet",
+          "Waktu reaksi memanjang karena warga ragu",
+          "Waktu deteksi memanjang karena data belum pasti"
+        ],
+        "answer_index": 2,
+        "explanation": "Sirene sudah terdengar jelas, jadi deteksi dan diseminasi selesai. Yang tersendat adalah reaksi, karena peringatan palsu sebelumnya membuat warga ragu. Saat sirene berbunyi, bergerak lebih dulu tetap langkah yang lebih aman.",
+        "evidence_quote": "warga ragu akibat peringatan palsu sebelumnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Petugas menyusun dua pesan: satu untuk longsor yang bisa terjadi dalam hitungan menit, satu lagi untuk luapan sungai yang diperkirakan tiba malam nanti. Pembagian isi mana yang paling tepat?",
+        "options": [
+          "Longsor boleh disertai peta retakan tanah, luapan satu perintah singkat",
+          "Longsor dan luapan sama-sama disertai peta supaya warga lebih yakin",
+          "Longsor satu perintah singkat, luapan boleh disertai peta genangan",
+          "Longsor dan luapan sama-sama satu perintah singkat supaya seragam"
+        ],
+        "answer_index": 2,
+        "explanation": "Ancaman cepat butuh pesan pendek yang langsung memerintah, karena waktunya tipis. Ancaman yang lebih lambat memberi ruang untuk peta dan perkiraan ketinggian air.",
+        "evidence_quote": "Ancaman cepat butuh pesan pendek dan imperatif, ancaman lambat dapat memuat peta dan estimasi ketinggian.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_konsep-dasar-ancaman-kerentanan-dan-risiko.html": [
+      {
+        "question": "Lereng besar runtuh di hutan yang tidak dihuni dan tidak dilalui jalan. Cara mana yang tepat untuk menyebut peristiwa ini?",
+        "options": [
+          "Fenomena alam yang belum menjadi bencana",
+          "Bencana alam yang kerugiannya belum tercatat",
+          "Kerentanan tinggi karena lerengnya mudah runtuh",
+          "Bencana kecil karena pemicunya proses geologi"
+        ],
+        "answer_index": 0,
+        "explanation": "Bencana lahir ketika bahaya bertemu manusia dan aset yang rentan serta terpapar. Lereng yang mudah runtuh adalah ciri ancamannya, sedangkan kerentanan berbicara tentang kondisi masyarakat yang terkena.",
+        "evidence_quote": "padahal tanpa manusia dan aset yang rentan, peristiwa itu hanya fenomena alam",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim sedang mengisi peta keterpaparan banjir. Data mana yang paling tepat dimasukkan?",
+        "options": [
+          "Letak puskesmas dan jumlah penduduk di dataran banjir",
+          "Jumlah warga dataran banjir yang tidak punya tabungan",
+          "Tinggi dan frekuensi banjir yang pernah tercatat",
+          "Jumlah warga terlatih dan perahu milik tim siaga"
+        ],
+        "answer_index": 0,
+        "explanation": "Keterpaparan menjawab apa dan siapa yang berada di tempat bahaya. Tidak punya tabungan termasuk kerentanan ekonomi, tinggi dan frekuensi banjir adalah ciri ancaman, dan tim siaga adalah kapasitas.",
+        "evidence_quote": "Keterpaparan menjawab pertanyaan *apa dan siapa yang berada di tempat bahaya terjadi*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rawa di pinggir kota diuruk menjadi kompleks toko. Sejak itu, hujan yang sama derasnya menggenangi kampung lama yang rumah dan penghuninya tidak berubah. Dimensi kerentanan mana yang memburuk?",
+        "options": [
+          "Ekonomi",
+          "Lingkungan",
+          "Sosial",
+          "Fisik"
+        ],
+        "answer_index": 1,
+        "explanation": "Alih fungsi rawa menghilangkan resapan, dan itu masuk kerentanan lingkungan. Kerentanan fisik berkaitan dengan bangunan dan prasarana, misalnya rumah yang tidak tahan gempa.",
+        "evidence_quote": "alih fungsi rawa menghilangkan resapan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Risiko = (Ancaman × Kerentanan × Keterpaparan) / Kapasitas. Dalam sepuluh tahun, sebuah kota melipatduakan kapasitasnya. Pada saat yang sama, penduduk dan aset di wilayah banjirnya juga berlipat dua. Bila unsur lain tetap, bagaimana risikonya?",
+        "options": [
+          "Naik menjadi sekitar dua kali lipat",
+          "Naik menjadi sekitar empat kali lipat",
+          "Kira-kira sama seperti semula",
+          "Turun menjadi sekitar separuhnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Keterpaparan di pembilang dan kapasitas di penyebut sama-sama dikali dua, sehingga pengaruhnya saling meniadakan. Risiko baru turun bila kapasitas tumbuh lebih cepat daripada keterpaparan.",
+        "evidence_quote": "\\text{Risiko} = \\frac{\\text{Ancaman} \\times \\text{Kerentanan} \\times \\text{Keterpaparan}}{\\text{Kapasitas}}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua ruko berdiri bersebelahan di atas tanah yang sama. Setelah gempa kuat, satu roboh dan satu lagi hanya retak rambut. Unsur risiko mana yang paling menjelaskan perbedaan itu?",
+        "options": [
+          "Kapasitas, karena kesiapan regu penolongnya berbeda",
+          "Keterpaparan, karena letak bangunannya berbeda",
+          "Kerentanan, karena mutu konstruksinya berbeda",
+          "Ancaman, karena kekuatan gempanya berbeda"
+        ],
+        "answer_index": 2,
+        "explanation": "Guncangan dan lokasi keduanya praktis sama, jadi ancaman dan keterpaparan tidak menjelaskan selisihnya. Pola ini terlihat di Padang pada 2009, ketika bangunan dengan standar tahan gempa tetap berdiri.",
+        "evidence_quote": "Perbedaan kerusakan ditentukan kerentanan fisik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat kalimat berikut muncul dalam laporan sebuah daerah. Kalimat mana yang sudah berbicara tentang risiko?",
+        "options": [
+          "Sesar di lepas pantai ini mampu memicu gempa besar di atas magnitudo 8",
+          "Banjir tahunan di sini berpeluang merugikan pedagang pasar Rp3 miliar",
+          "Sebanyak 4.000 orang tinggal di jalur awan panas gunung berapi ini",
+          "Sungai ini meluap rata-rata sekali dalam lima tahun setinggi dua meter"
+        ],
+        "answer_index": 1,
+        "explanation": "Risiko memuat peluang dan besaran kerugian ketika ancaman bertemu orang atau aset. Kekuatan gempa dan frekuensi luapan menggambarkan ancaman, sedangkan jumlah orang di jalur awan panas baru menunjukkan keterpaparan.",
+        "evidence_quote": "risiko adalah peluang dan besaran kerugian ketika ancaman bertemu keterpaparan dan kerentanan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kota padat di daerah gempa menulis target \"risiko gempa nol\". Rumusan mana yang paling masuk akal sebagai penggantinya?",
+        "options": [
+          "Kapasitas dinaikkan sampai ancaman gempanya berkurang",
+          "Risiko ditekan sampai tingkat yang dapat diterima",
+          "Ancaman gempa ditekan sampai tingkat yang aman",
+          "Kerentanan dipetakan sampai tingkat kelurahan"
+        ],
+        "answer_index": 1,
+        "explanation": "Selama ada ancaman alam dan manusia bermukim di sana, risiko tidak pernah nol. Kapasitas yang naik menurunkan risiko, sedangkan ancaman gempanya tetap. Peta kerentanan berguna, tetapi belum menyebut sampai mana risiko ditekan.",
+        "evidence_quote": "Tujuan pengelolaan adalah menekan risiko ke tingkat yang dapat diterima.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Berkat peringatan dini, warga satu dusun sudah berada di tempat tinggi dua jam sebelum sungai meluap. Air tetap naik setinggi perkiraan. Unsur risiko mana yang mengecil karena perpindahan warga itu?",
+        "options": [
+          "Ancaman",
+          "Kerentanan",
+          "Kapasitas",
+          "Keterpaparan"
+        ],
+        "answer_index": 3,
+        "explanation": "Warga tidak lagi berada di lokasi bahaya, jadi keterpaparannya turun. Peringatan dini sendiri menambah kapasitas. Ancamannya tidak berubah karena air tetap naik.",
+        "evidence_quote": "kamu dapat mengurangi keterpaparan lewat evakuasi dan menurunkan kerentanan lewat tindakan antisipasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kota diapit sesar aktif dan pabrik bahan kimia. Upaya mana yang bisa dilakukan terhadap pabrik, tetapi tidak terhadap sesar?",
+        "options": [
+          "Mencegah kejadiannya lewat aturan",
+          "Menyiapkan jalur evakuasi untuk warga",
+          "Memantau tanda awalnya dengan sensor",
+          "Memperkuat bangunan di sekitarnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Ancaman antropogenik terkait keputusan manusia, sehingga dapat dicegah lewat regulasi. Pemantauan, bangunan yang kuat, dan jalur evakuasi berguna untuk kedua jenis ancaman.",
+        "evidence_quote": "Terkait keputusan manusia sehingga dapat dicegah lewat regulasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pendekatan probabilistik menghitung risiko sebagai peluang × konsekuensi. Dalam setahun, banjir berpeluang 0,5 dengan kerugian Rp2 miliar, sedangkan longsor berpeluang 0,02 dengan kerugian Rp100 miliar. Ancaman mana yang risikonya lebih besar?",
+        "options": [
+          "Banjir, dua kali lipat longsor",
+          "Banjir, dua puluh lima kali lipat longsor",
+          "Longsor, lima puluh kali lipat banjir",
+          "Longsor, dua kali lipat banjir"
+        ],
+        "answer_index": 3,
+        "explanation": "Banjir bernilai 0,5 × 2 = 1 miliar dan longsor 0,02 × 100 = 2 miliar. Angka 25 hanya membandingkan peluang dan angka 50 hanya membandingkan kerugian, padahal keduanya harus dikalikan.",
+        "evidence_quote": "\\text{Risiko} = \\text{Probabilitas Ancaman} \\times \\text{Konsekuensi}",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/03_sejarah-dan-evolusi-early-warning-system.html": [
+      {
+        "question": "Seorang pendatang mendengar kentongan dari rumahnya dengan jelas pada saat yang tepat, tetapi ia mengira itu tanda ronda. Syarat efektivitas kentongan mana yang belum terpenuhi untuknya?",
+        "options": [
+          "Kesiagaan penjaga",
+          "Kesepakatan makna bunyi",
+          "Ketepatan waktu deteksi",
+          "Jangkauan suara"
+        ],
+        "answer_index": 1,
+        "explanation": "Bunyinya sampai dan penjaganya sigap, jadi dua syarat lain terpenuhi. Pola pukulan baru berguna bila semua warga memahami artinya, termasuk orang yang baru pindah.",
+        "evidence_quote": "**kesepakatan makna** yang dipahami semua warga",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Berdasarkan arah angin dan perilaku serangga, para tetua desa yakin mangsa ini rawan banjir. Kepala desa ingin menjadikannya satu-satunya dasar perintah evakuasi. Apa keterbatasan utamanya?",
+        "options": [
+          "Pembagian musimnya tidak dikaitkan dengan bahaya apa pun",
+          "Tandanya kurang dekat dengan keadaan alam setempat",
+          "Jeda sampai kejadian tidak bisa dihitung dengan pasti",
+          "Tandanya tidak berasal dari pengamatan yang panjang"
+        ],
+        "answer_index": 2,
+        "explanation": "Pranata mangsa kuat karena dekat dengan alam dan bertumpu pada observasi jangka panjang. Kelemahannya ada pada presisi waktu, sehingga tidak cukup untuk menetapkan kapan warga harus berangkat.",
+        "evidence_quote": "Tidak ada angka pasti untuk jeda peringatan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Luapan sungai akan mencapai sebuah desa pada pukul 16.00. Sensor menangkap tandanya pukul 15.10, dan evakuasi desa itu butuh 60 menit. Penilaian mana yang tepat tentang lead time-nya?",
+        "options": [
+          "Positif, dengan sisa 10 menit",
+          "Positif, tetapi kurang 10 menit",
+          "Positif, jadi evakuasi pasti sempat selesai",
+          "Negatif, karena deteksi mendahului luapan"
+        ],
+        "answer_index": 1,
+        "explanation": "Lead time adalah waktu kejadian dikurangi waktu deteksi, yaitu 50 menit. Nilai di atas nol saja belum cukup, karena marginnya harus memadai untuk evakuasi yang butuh 60 menit.",
+        "evidence_quote": "dengan margin cukup untuk evakuasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada 1980-an, gempa sudah bisa terdeteksi dalam beberapa menit. Hambatan mana yang ketika itu masih membuat rantai informasinya panjang?",
+        "options": [
+          "Pengamatan cuaca belum punya standar bersama",
+          "Siklon belum bisa dipantau dari luar angkasa",
+          "Kabar masih disebarkan lewat radio dan televisi",
+          "Muka air sungai belum bisa dibaca dari jauh"
+        ],
+        "answer_index": 2,
+        "explanation": "Deteksi menjadi cepat lebih dulu, sementara diseminasi tertinggal. Tiga hambatan lain sudah mulai teratasi sebelumnya lewat WMO, satelit TIROS-1, dan telemetri sungai.",
+        "evidence_quote": "waktu deteksi gempa turun menjadi beberapa menit, tetapi diseminasi masih via radio dan televisi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setahun setelah tsunami besar, sebuah negara menghabiskan seluruh dana peringatan dininya untuk seismometer baru. Kritik mana yang paling sejalan dengan pesan utama Hyogo Framework for Action?",
+        "options": [
+          "Pemahaman warga saat alarm berbunyi belum digarap",
+          "Alat untuk ancaman selain gempa belum ikut dibeli",
+          "Data alat barunya belum dibagikan ke negara tetangga",
+          "Relawan untuk merawat alat barunya belum dilatih"
+        ],
+        "answer_index": 0,
+        "explanation": "Pesan utama HFA adalah peringatan dini yang berpusat pada manusia: warga perlu paham tindakannya saat alarm berbunyi. Melatih perawat alat masih mengurus alatnya, sedangkan cakupan banyak ancaman menjadi dorongan target G Sendai.",
+        "evidence_quote": "kamu perlu memastikan warga paham apa yang harus dilakukan saat alarm berbunyi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kota pesisir ingin mengikuti arah target G Kerangka Sendai. Rencana mana yang paling cocok?",
+        "options": [
+          "Aplikasi terpisah untuk gempa, banjir, dan longsor dengan tim masing-masing",
+          "Jaringan sensor tsunami paling rapat yang bisa diakses warga",
+          "Satu platform untuk gempa, banjir, dan longsor khusus bagi para ahli",
+          "Satu platform untuk gempa, banjir, dan longsor yang bisa diakses warga"
+        ],
+        "answer_index": 3,
+        "explanation": "Target G menggabungkan dua hal: sistem untuk banyak ancaman dan akses bagi masyarakat. Platform khusus ahli kehilangan aksesnya, sedangkan jaringan tsunami saja masih sistem bahaya tunggal.",
+        "evidence_quote": "Meningkatkan ketersediaan dan akses masyarakat terhadap sistem peringatan dini multi-ancaman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ketika tsunami melanda Aceh pada 2004, data gempanya sudah ada di BMKG. Mata rantai apa yang belum dimiliki Indonesia saat itu?",
+        "options": [
+          "Alat yang mampu merekam gempa sekuat itu",
+          "Lembaga yang bertugas mencatat kejadian gempa",
+          "Jalur resmi dari data gempa ke perintah evakuasi",
+          "Metode untuk memastikan data gempanya benar"
+        ],
+        "answer_index": 2,
+        "explanation": "Data ada, tetapi tidak ada kanal yang mengubahnya menjadi perintah dalam hitungan menit. Di pantai, guncangan kuat atau lama sudah cukup menjadi alasan untuk segera ke tempat tinggi tanpa menunggu sirene.",
+        "evidence_quote": "tidak ada kanal resmi untuk mengubah data menjadi perintah evakuasi dalam menit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sesaat setelah gempa, SMS ke keluarga gagal terkirim karena jaringan sibuk. Namun pesan peringatan lewat cell broadcast tetap muncul di layar. Apa yang membuatnya bisa muncul?",
+        "options": [
+          "Pesannya diambil ponsel saat aplikasi dibuka",
+          "Pesannya sudah tersimpan di ponsel sebelum gempa",
+          "Kanalnya sama, tetapi pesannya lebih pendek",
+          "Kanalnya terpisah dari kanal SMS"
+        ],
+        "answer_index": 3,
+        "explanation": "Cell broadcast memakai kanal sendiri dan mendorong pesan langsung ke layar (push). Pesan yang baru diambil saat aplikasi dibuka termasuk cara pull.",
+        "evidence_quote": "Pesan muncul di layar bahkan saat jaringan sibuk karena memakai kanal terpisah dari SMS.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Petugas ingin mengubah pesan \"Angin 70 km/jam besok sore\" agar mengikuti tren impact-based forecasting. Versi mana yang paling sesuai?",
+        "options": [
+          "Angin 70 km/jam besok sore dapat menumbangkan pohon di Jalan Pasar",
+          "Angin 70 km/jam besok sore, dengan peluang terjadi 80 persen",
+          "Angin 70 km/jam besok sore, menurut pantauan radar dan dua satelit",
+          "Angin 70 km/jam besok sore, warga diminta memantau kabar terbaru"
+        ],
+        "answer_index": 0,
+        "explanation": "Impact-based forecasting melengkapi angka cuaca dengan akibatnya di tempat tertentu. Peluang, imbauan, dan sumber data menambah informasi, tetapi belum memberi tahu apa yang akan terjadi di sekitar warga.",
+        "evidence_quote": "hujan 100 mm akan merendam 3 kelurahan sedalam 40 sampai 80 cm dalam 2 jam",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sirene sebuah desa tepat waktu memutar pesan \"Banjir, segera ke balai desa\". Semua warga mendengar dan mengerti, lalu separuhnya terjebak di gang buntu. Dari empat pilar UN/ISDR, pilar mana yang paling perlu diperkuat?",
+        "options": [
+          "Dissemination and communication (penyebaran pesan)",
+          "Response capability (kapasitas bertindak)",
+          "Monitoring and warning service (pemantauan)",
+          "Risk knowledge (pemetaan bahaya dan kerentanan)"
+        ],
+        "answer_index": 1,
+        "explanation": "Peringatannya tepat waktu dan pesannya dipahami, jadi pemantauan dan penyebarannya berjalan. Yang lemah adalah kemampuan bertindak, yang mencakup jalur evakuasi dan latihan rutin. Sirene bisa gagal bila warga tidak tahu rutenya.",
+        "evidence_quote": "kapasitas komunitas untuk bertindak, termasuk jalur evakuasi dan latihan rutin",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_kerangka-hukum-dan-kelembagaan-ews-di-indonesia.html": [
+      {
+        "question": "Sensor sungai sebuah kabupaten bekerja baik dan ambang bahayanya sudah ditetapkan. Saat ambang itu terlampaui, tiga kantor menelepon satu sama lain selama satu jam dan tidak ada yang mengumumkan apa pun. Kekurangan mana yang paling menjelaskannya?",
+        "options": [
+          "Pemahaman warga terhadap isi pesan",
+          "Jumlah saluran untuk menyebarkan pesan",
+          "Alur komando dan pembagian peran lembaga",
+          "Kelengkapan daftar kontak antarlembaga"
+        ],
+        "answer_index": 2,
+        "explanation": "Tanpa landasan aturan yang jelas, alur komando kabur dan peran lembaga tumpang tindih. Ketiga kantor sudah saling terhubung, sehingga kontak atau saluran tambahan tidak menjawab siapa yang harus mengumumkan.",
+        "evidence_quote": "alur komando menjadi kabur dan pembagian peran tumpang tindih",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang kepala daerah berkata, \"Urusan bencana sepenuhnya tugas pemerintah pusat.\" Keberatan mana yang sesuai dengan UU Nomor 24 Tahun 2007?",
+        "options": [
+          "Daerah bertanggung jawab bila diminta oleh BNPB",
+          "Daerah ikut menjadi penanggung jawab penyelenggaraannya",
+          "Daerah baru bertanggung jawab setelah bencana terjadi",
+          "Daerah memegang tanggung jawab penuh, pusat hanya membantu"
+        ],
+        "answer_index": 1,
+        "explanation": "Pasal 5 menempatkan Pemerintah dan pemerintah daerah sebagai penanggung jawab. Tanggung jawab itu juga mencakup pengurangan risiko, yang dikerjakan sebelum bencana terjadi.",
+        "evidence_quote": "Pasal 5 menjadikan Pemerintah dan pemerintah daerah penanggung jawab penyelenggaraan penanggulangan bencana",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "BPBD menyebarkan peringatan banjir, sementara air belum masuk permukiman. Dalam pembagian tahap UU Nomor 24 Tahun 2007, kegiatan ini termasuk tahap apa?",
+        "options": [
+          "Tanggap darurat, karena warga harus segera bertindak",
+          "Tanggap darurat, karena peringatannya sudah diumumkan",
+          "Prabencana, karena bencananya baru berupa potensi",
+          "Prabencana, karena peringatannya belum terbukti benar"
+        ],
+        "answer_index": 2,
+        "explanation": "Peringatan dini dikelompokkan bersama kesiapsiagaan dan mitigasi, yaitu kegiatan ketika terdapat potensi bencana. Peringatan yang mendesak tetap berada di tahap ini.",
+        "evidence_quote": "kegiatan dalam situasi ketika terdapat potensi bencana",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Petugas sudah mengamati gejala banjir dan menganalisis hasilnya. Mengikuti rangkaian peringatan dini dalam Pasal 46, langkah resmi apa yang berikutnya?",
+        "options": [
+          "Pihak yang berwenang mengambil keputusan",
+          "Masyarakat bertindak menyelamatkan diri",
+          "Petugas menyebarluaskan hasilnya",
+          "Lembaga lain mengulang pengamatan gejalanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Keputusan pihak berwenang menjembatani hasil analisis dan penyebarluasan informasi, baru kemudian masyarakat bertindak. Ini urutan kerja lembaga. Bila bahaya sudah terlihat di depan mata, menjauhlah lebih dulu.",
+        "evidence_quote": "pengamatan gejala bencana, analisis hasil pengamatan, pengambilan keputusan oleh pihak yang berwenang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang menjelaskan siapa mengerjakan apa dalam peringatan dini di Indonesia. Penjelasan mana yang tepat?",
+        "options": [
+          "PVMBG mengamati gunung api dan gerakan tanah",
+          "BNPB menerbitkan peringatan gempa dan tsunami",
+          "BPBD menetapkan level aktivitas gunung api",
+          "BMKG mengelola sirene lokal dan jalur evakuasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Peringatan gempa dan tsunami terbit dari BMKG, sirene lokal dan jalur evakuasi dikelola BPBD, dan level gunung api berasal dari PVMBG. BNPB berperan dalam koordinasi nasional.",
+        "evidence_quote": "| PVMBG | Kepmen ESDM | Pengamatan gunung api dan gerakan tanah |",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Peringatan tsunami pertama dari InaTEWS bisa terbit sebelum satu pun alat di laut mencatat gelombang. Apa yang menjadi dasarnya?",
+        "options": [
+          "Pengamatan petugas daerah yang berjaga di tepi pantai",
+          "Parameter gempa yang dicocokkan dengan skenario tsunami",
+          "Penilaian kepala daerah berdasarkan SOP setempat",
+          "Catatan waktu tiba tsunami dari gempa-gempa sebelumnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Decision Support System membandingkan data gempa dengan skenario yang sudah tersedia. Data tide gauge dan buoy datang kemudian untuk memperbarui peringatan itu.",
+        "evidence_quote": "Decision Support System BMKG mencocokkan parameter gempa dengan skenario tsunami untuk menentukan potensi tsunami",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peringatan tsunami pertama terbit pada menit keempat. Pada menit kedua puluh, sebagian kampung pantai belum menerima kabar apa pun. Bagian mana yang paling perlu diperiksa?",
+        "options": [
+          "Penentuan lokasi sumber gempa oleh jaringan seismometer BMKG",
+          "Pencocokan data gempa oleh sistem pendukung keputusan BMKG",
+          "Penerusan pesan oleh lembaga perantara dan pemerintah daerah",
+          "Pembaruan peringatan oleh BMKG memakai data tide gauge dan buoy"
+        ],
+        "answer_index": 2,
+        "explanation": "Deteksi dan analisis sudah selesai dalam target lima menit, jadi hambatannya ada pada diseminasi. Di pantai, guncangan kuat atau lama sudah cukup menjadi alasan untuk segera ke tempat tinggi.",
+        "evidence_quote": "diseminasi lanjutan dan respons menjadi tanggung jawab lembaga perantara dan pemerintah daerah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Demi keseragaman, sebuah kabupaten menyalin utuh SOP peringatan milik kabupaten lain yang dinilai terbaik dan sudah selaras dengan SOP nasional. Apa kelemahan utama langkah ini?",
+        "options": [
+          "Ambangnya ditentukan di muka, padahal keputusan harus menunggu kejadian",
+          "Isinya terikat pada SOP nasional, padahal daerah bebas menyusun sendiri",
+          "Daftar kontaknya bertingkat, padahal pesan harus lewat satu orang",
+          "Ambang dan jalur evakuasinya tidak dibuat untuk ancaman setempat"
+        ],
+        "answer_index": 3,
+        "explanation": "SOP daerah perlu memenuhi dua hal: selaras dengan SOP nasional dan sesuai dengan ciri ancaman setempat. Kontak berjenjang dan ambang yang ditetapkan sejak awal termasuk isi SOP yang baik.",
+        "evidence_quote": "disesuaikan dengan karakteristik ancaman lokal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pesan dari pusat tiba di balai desa dalam dua menit: \"Potensi presipitasi ekstrem, probabilitas tinggi.\" Perangkat desa membacanya, lalu menyimpannya tanpa meneruskan. Tantangan koordinasi mana yang paling tampak?",
+        "options": [
+          "Keterbatasan anggaran perawatan sirene",
+          "Literasi aparat desa terhadap pesan teknis",
+          "Tumpang tindih kewenangan pusat dan daerah",
+          "Keterlambatan analisis di lembaga pemantau"
+        ],
+        "answer_index": 1,
+        "explanation": "Pesannya cepat sampai dan datang dari satu sumber, tetapi istilahnya tidak diterjemahkan menjadi tindakan. Tumpang tindih kewenangan akan tampak bila pusat dan daerah mengeluarkan peringatan bersamaan.",
+        "evidence_quote": "yang belum merata dalam membaca pesan peringatan teknis",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah kabupaten punya peraturan daerah, kantor BPBD, dan bagan komando yang rapi, tetapi belum pernah menggelar simulasi. Bagaimana keadaan ini sebaiknya dinilai?",
+        "options": [
+          "Sistemnya lengkap, kekurangannya tinggal alat pemantau",
+          "Strukturnya ada, kemampuannya terjamin oleh aturan",
+          "Sistemnya lengkap, simulasi menjadi pelengkap",
+          "Strukturnya ada, kemampuannya belum teruji"
+        ],
+        "answer_index": 3,
+        "explanation": "Aturan memerlukan lembaga, dan lembaga memerlukan latihan. Tanpa simulasi rutin, struktur yang rapi masih kosong. Peraturan daerah dan bagan komando belum menunjukkan apakah semuanya berjalan.",
+        "evidence_quote": "kelembagaan tanpa latihan adalah struktur kosong",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_empat-pilar-utama-early-warning-system.html": [
+      {
+        "question": "Peluang sukses sistem dihitung dengan mengalikan nilai empat pilar: risiko 0,8, pemantauan 0,9, diseminasi 0,2, respons 0,5. Dana cukup untuk satu perbaikan. Perbaikan mana yang paling menaikkan hasilnya?",
+        "options": [
+          "Respons dari 0,5 menjadi 0,8",
+          "Pemantauan dari 0,9 menjadi 1,0",
+          "Diseminasi dari 0,2 menjadi 0,4",
+          "Risiko dari 0,8 menjadi 1,0"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam perkalian, yang menentukan adalah kelipatannya. Diseminasi naik dua kali lipat, sedangkan respons naik 1,6 kali meski selisih angkanya lebih besar. Itu sebabnya pilar terlemah didahulukan.",
+        "evidence_quote": "Karena itu perkuat pilar terlemah dahulu",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah peta menandai semua rumah dalam jarak 300 meter dari pantai sebagai rentan dan rumah lainnya sebagai aman. Tambahan data mana yang paling memperbaiki penilaian kerentanan itu?",
+        "options": [
+          "Tahun dan sumber tsunami yang pernah terjadi",
+          "Ketinggian tanah dan jalan keluar tiap rumah",
+          "Letak dan jenis sensor yang dipasang di pantai",
+          "Jarak tiap rumah dari pantai dengan ketelitian lebih tinggi"
+        ],
+        "answer_index": 1,
+        "explanation": "Jarak saja belum cukup untuk menilai kerentanan di pesisir. Elevasi dan akses jalan ikut menentukannya. Mengukur jarak dengan lebih teliti tetap memakai ukuran yang sama, dan riwayat tsunami menjelaskan bahayanya.",
+        "evidence_quote": "Di pesisir, jarak dari pantai belum cukup untuk menilai kerentanan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bantaran sebuah anak sungai dipenuhi rumah baru dalam tiga tahun terakhir. Tidak ada sensor di hulunya, padahal anggaran alat masih tersisa dan sensor di sungai lain terawat. Kelemahan mana yang paling mungkin menjadi akarnya?",
+        "options": [
+          "Jadwal perawatan sensor yang tidak dijalankan",
+          "Peta risiko yang tidak mencatat rumah-rumah baru itu",
+          "Saluran pesan yang tidak menjangkau rumah-rumah itu",
+          "Jalur evakuasi yang tidak pernah dipakai berlatih"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengetahuan risiko mengarahkan penempatan sensor. Permukiman yang tidak ada di peta membuat pilar pemantauan tidak punya alasan untuk memasang alat di sana, walaupun dananya ada.",
+        "evidence_quote": "Jika pilar 1 tidak mencatat permukiman baru di sempadan sungai, pilar 2 tidak akan memasang sensor di hulu DAS itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pilar kedua mencakup monitoring dan forecasting. Kegiatan mana yang termasuk forecasting?",
+        "options": [
+          "Tide gauge mengirim angka tinggi air terbaru ke pusat data setiap menit",
+          "Petugas membandingkan dua sensor untuk menyaring alarm palsu",
+          "Radar cuaca menampilkan hujan yang sedang turun di hulu tanpa jeda",
+          "Model hidrologi menghitung puncak banjir untuk delapan jam ke depan"
+        ],
+        "answer_index": 3,
+        "explanation": "Monitoring mengumpulkan data real time, sedangkan forecasting mengolahnya menjadi prakiraan dengan waktu yang cukup untuk bertindak. Membandingkan dua sensor adalah validasi silang.",
+        "evidence_quote": "Forecasting mengolahnya menjadi prakiraan dengan *lead time* cukup untuk bertindak.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "SOP sebuah posko berbunyi, \"Naikkan status bila hujan terasa sangat deras.\" Pada malam yang sama, dua petugas mengambil keputusan berbeda. Perbaikan mana yang paling tepat sasaran?",
+        "options": [
+          "Menulis batas curah hujan dalam milimeter beserta jangka waktunya",
+          "Mewajibkan kedua petugas sepakat lebih dulu",
+          "Menulis contoh hujan deras yang pernah memicu banjir",
+          "Menyerahkan keputusan kepada petugas paling senior"
+        ],
+        "answer_index": 0,
+        "explanation": "Kenaikan status harus bertumpu pada angka yang jelas, misalnya jumlah hujan dalam sekian jam. Contoh kejadian lama atau petugas senior tetap mengandalkan perasaan, jadi dua orang masih bisa menilai berbeda.",
+        "evidence_quote": "harus berdasar angka jelas, misalnya curah hujan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Retakan di lereng mulai melebar. Pesan yang biasa dikirim berbunyi, \"Waspada longsor di wilayah perbukitan.\" Versi baru mana yang paling memenuhi prinsip pesan spesifik?",
+        "options": [
+          "Retakan melebar, warga RT 05 pindah sekarang juga ke balai desa",
+          "Retakan melebar 12 cm sejak pagi, warga perbukitan agar lebih waspada",
+          "Longsor besar mungkin terjadi, warga perbukitan segera mencari tempat aman",
+          "Status naik ke siaga 2, warga RT 05 bersiap pindah ke balai desa"
+        ],
+        "answer_index": 0,
+        "explanation": "Pesan spesifik menyebut keadaan, siapa yang bergerak, ke mana, dan kapan. Bila retakan melebar, pergilah saat itu juga tanpa menunggu status naik atau pesan berikutnya. Sebutan umum seperti tempat aman membuat warga menebak tujuannya.",
+        "evidence_quote": "warga RW 03 dan 04 evakuasi ke aula kelurahan dalam 60 menit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peringatan banjir masuk ke ponsel semua warga dusun dari nomor yang tidak dikenal. Kalimatnya sederhana, tetapi hampir tidak ada yang bergerak. Kalimat yang sama baru diikuti setelah dibacakan ketua RT. Syarat mana yang semula kurang?",
+        "options": [
+          "Dipahami",
+          "Dipercaya",
+          "Diterima",
+          "Konsisten"
+        ],
+        "answer_index": 1,
+        "explanation": "Pesannya sampai, mudah dimengerti, dan isinya tidak berubah. Yang berbeda hanya siapa yang menyampaikan. Warga lebih patuh pada kepala desa atau relawan yang mereka kenal.",
+        "evidence_quote": "Warga lebih patuh pada kepala desa atau relawan yang dikenal.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah sekolah di tepi pantai ingin meniru program Tsunami Tendenko dari Kamaishi. Bentuk latihan mana yang paling sesuai?",
+        "options": [
+          "Murid menghafal rambu dan titik kumpul di ruang kelas",
+          "Murid berkumpul di lapangan sampai semua kelas lengkap",
+          "Murid langsung menuju tempat tinggi tanpa menunggu aba-aba",
+          "Murid berjalan beriringan di belakang guru yang memimpin"
+        ],
+        "answer_index": 2,
+        "explanation": "Program itu melatih evakuasi mandiri, dan tingkat keselamatan siswa Kamaishi tinggi saat tsunami 2011. Tiga bentuk lain belum melatih murid bergerak atas keputusannya sendiri.",
+        "evidence_quote": "program *Tsunami Tendenko* yang melatih evakuasi mandiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama lima tahun, alat pengukur berkali-kali mencatat luapan di kampung yang pada peta resmi tertulis aman. Panitia lalu mengubah warna kampung itu di peta. Arah umpan balik mana yang terjadi?",
+        "options": [
+          "Diseminasi yang efektif menaikkan kepatuhan warga",
+          "Pengetahuan risiko mengarahkan letak alat pemantau",
+          "Pengalaman evakuasi memperbaiki isi pesan peringatan",
+          "Data pemantauan memperkaya pengetahuan risiko"
+        ],
+        "answer_index": 3,
+        "explanation": "Keempat pilar saling memberi umpan balik. Di sini catatan alat mengoreksi peta. Arah sebaliknya juga ada, yaitu ketika peta risiko dipakai untuk memilih tempat pemasangan sensor.",
+        "evidence_quote": "Data monitoring memperkaya peta risiko.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah desa memeriksa kematangan sistemnya dan mencocokkan tiap klaim dengan bukti. Pasangan mana yang buktinya sudah sesuai?",
+        "options": [
+          "Jalur evakuasi bertanda, dibuktikan foto rambu dan peta jalur",
+          "Sensor menyala terus, dibuktikan foto alat pada hari pemasangan",
+          "Pesan mudah dipahami warga, dibuktikan jumlah pesan yang terkirim",
+          "Warga siap mengungsi, dibuktikan dokumen rencana kontingensi"
+        ],
+        "answer_index": 0,
+        "explanation": "Bukti harus mengukur hal yang diklaim. Keterpahaman pesan perlu survei, sensor yang terus menyala perlu log operasional, dan kesiapan warga perlu catatan simulasi. Rencana di kertas belum menunjukkan warga mampu bergerak.",
+        "evidence_quote": "| Jalur evakuasi bertanda | Foto + peta jalur |",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_teknologi-pemantauan-dan-sensor-kebencanaan.html": [
+      {
+        "question": "Sebuah berita menulis, \"Berkat seismometer baru, kota ini akan tahu kapan gempa berikutnya datang.\" Koreksi mana yang tepat?",
+        "options": [
+          "Alat itu memperkirakan gempa beberapa jam sebelumnya",
+          "Alat itu mencatat getaran dari gempa yang sudah terjadi",
+          "Alat itu mencatat pergeseran lempeng sebelum gempa",
+          "Alat itu memperkirakan gempa bila jaringannya rapat"
+        ],
+        "answer_index": 1,
+        "explanation": "Seismometer merekam getaran tanah ketika gempa berlangsung dan tidak memprediksinya. Pergeseran lempeng dipantau oleh GPS CORS, dan jaringan yang rapat pun tidak mengubah fungsi seismometer.",
+        "evidence_quote": "Alat ini tidak memprediksi gempa.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seismometer tidak mengukur gelombang laut. Mengapa alat ini tetap penting untuk peringatan tsunami?",
+        "options": [
+          "Getaran tanah berubah saat gelombang melintas di laut dalam",
+          "Kabar tentang gempa pemicunya tersedia dalam hitungan detik",
+          "Kabar tentang gempa pemicunya tersedia sebelum tanah berguncang",
+          "Getaran tanah menunjukkan tinggi gelombang di pantai"
+        ],
+        "answer_index": 1,
+        "explanation": "Data seismometer datang dalam hitungan detik, sehingga peringatan tsunami masih mungkin dikeluarkan. Gelombangnya sendiri dipantau oleh tide gauge dan buoy DART.",
+        "evidence_quote": "dengan sangat cepat bahwa gempa baru saja terjadi sehingga peringatan tsunami masih mungkin dikeluarkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gelombang seismik merambat 6 km per detik. Stasiun pertama berjarak 120 km dari sumber gempa dan stasiun kedua 300 km. Berapa lama setelah stasiun pertama, gelombang itu tiba di stasiun kedua?",
+        "options": [
+          "70 detik",
+          "20 detik",
+          "50 detik",
+          "30 detik"
+        ],
+        "answer_index": 3,
+        "explanation": "Dari v = d/t, waktu tempuhnya t = d/v: 120/6 = 20 detik dan 300/6 = 50 detik. Yang ditanyakan adalah selisihnya, sedangkan 50 detik dihitung sejak gempa terjadi di sumbernya.",
+        "evidence_quote": "adalah kecepatan gelombang, \\\\( d \\\\) jarak, dan \\\\( t \\\\) waktu tempuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peneliti ingin menandai ruas lempeng yang terkunci, yang kelak dapat menghasilkan gempa besar. Alat mana yang paling cocok?",
+        "options": [
+          "Seismometer broadband",
+          "Jaringan GPS CORS",
+          "Buoy DART",
+          "Tide gauge"
+        ],
+        "answer_index": 1,
+        "explanation": "GPS CORS mengukur pergeseran lempeng, dan data itu dipakai untuk memetakan daerah yang terkunci. Seismometer merekam getaran, jadi ia bekerja ketika tanah sudah berguncang.",
+        "evidence_quote": "Data ini penting untuk memetakan daerah yang terkunci dan berpotensi menghasilkan gempa besar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gelombang tsunami sedang melintas di laut dalam dan belum mencapai pantai mana pun. Alat mana yang bisa menangkapnya, dan lewat perubahan apa?",
+        "options": [
+          "Buoy DART, lewat tekanan air di dasar laut",
+          "Tide gauge, lewat tinggi muka air setiap menit",
+          "Buoy DART, lewat suhu air di permukaan laut",
+          "Seismometer, lewat getaran yang dibawa gelombang"
+        ],
+        "answer_index": 0,
+        "explanation": "Buoy DART ditempatkan di laut dalam dan membaca perubahan tekanan di dasar laut. Tide gauge juga memantau tsunami, tetapi letaknya di pantai sehingga baru merekam ketika gelombang sampai.",
+        "evidence_quote": "buoy DART mendeteksi perubahan tekanan air di dasar laut akibat lewatnya gelombang tsunami",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap sensor punya keterbatasan sendiri. Apa yang terutama perlu diperhitungkan petugas saat menafsirkan angka dari tide gauge?",
+        "options": [
+          "Jangkauan pindainya yang 250 km",
+          "Vandalisme pada pelampungnya di laut lepas",
+          "Naik turunnya air karena pasang surut",
+          "Gangguan atmosfer pada sinyalnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Tide gauge mengukur muka air di pantai, dan pasang surut ikut mengubah angka itu. Koreksi atmosfer diperlukan GPS CORS, jangkauan 250 km milik radar, dan vandalisme menjadi masalah buoy DART.",
+        "evidence_quote": "| Tide gauge | Muka air pantai | Pantai | Menit | Terpengaruh pasang surut |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Radar Doppler tidak menampung air hujan, tetapi bisa memberi angka laju hujan. Bagaimana angka itu diperoleh?",
+        "options": [
+          "Suhu dan angin diubah menjadi laju hujan oleh model",
+          "Tinggi muka air sungai diubah menjadi laju hujan di hulunya",
+          "Citra awan diubah menjadi laju hujan tiap 10 menit",
+          "Reflektivitas diubah menjadi laju hujan lewat rumus empiris"
+        ],
+        "answer_index": 3,
+        "explanation": "Radar membaca reflektivitas Z, lalu laju hujan R diturunkan dari hubungan Z dan R dengan konstanta kalibrasi. Citra awan dari satelit menjadi data pendamping radar.",
+        "evidence_quote": "Laju hujan dari radar diturunkan melalui hubungan empiris",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Radar terdekat berjarak 300 km dari sebuah lembah, dan hujan di lembah itu tidak pernah terpantau. Langkah mana yang paling membantu?",
+        "options": [
+          "Memasang GPS CORS di sekitar lembah",
+          "Mempercepat pemindaian radar yang ada",
+          "Memasang alat ukur hujan otomatis di lembah",
+          "Mengkalibrasi ulang konstanta rumus radar"
+        ],
+        "answer_index": 2,
+        "explanation": "Jangkauan radar 250 km, jadi lembah itu berada di luar pandangannya. Pemindaian yang lebih sering atau kalibrasi baru tidak menambah jangkauan, sedangkan ARG atau AWS merekam hujan langsung di tempatnya.",
+        "evidence_quote": "(ARG) merekam hujan lokal",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Warga ingin memasang alat untuk memantau lereng yang mungkin longsor di daerah tanpa sinyal seluler. Pasangan perangkat mana yang paling cocok?",
+        "options": [
+          "Inklinometer dan pemancar LoRa",
+          "Sensor ultrasonik dan pemancar LoRa",
+          "Inklinometer dan pengirim SMS",
+          "Sensor ultrasonik dan aplikasi ponsel"
+        ],
+        "answer_index": 0,
+        "explanation": "Ada dua kebutuhan yang harus dipenuhi. Sensor longsor memakai inklinometer, sedangkan sensor ultrasonik dipakai untuk tinggi muka air sungai. LoRa mengirim data tanpa jaringan seluler.",
+        "evidence_quote": "sensor longsor berbasis inklinometer, dan pemancar LoRa yang mengirim data tanpa jaringan seluler",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dengan dana yang sama, sebuah desa terpencil bisa membeli 30 sensor murah, atau 20 sensor yang sama dengan sisa dana. Apa alasan terkuat untuk memilih 20 sensor?",
+        "options": [
+          "Jarak antarsensor yang lebih renggang mengurangi gangguan sinyal",
+          "Sisa dananya bisa disimpan untuk beralih ke sistem konvensional",
+          "Sisa dananya bisa menjaga alat tetap menyala dan akurat",
+          "Jumlah yang lebih sedikit membuat pemasangannya cepat selesai"
+        ],
+        "answer_index": 2,
+        "explanation": "Tantangan utama sensor murah ada pada perawatan, kalibrasi, dan daya di lokasi terpencil. Sensor yang mati karena baterai habis sama berbahayanya dengan tidak punya sensor.",
+        "evidence_quote": "setiap pemasangan harus disertai skema pemeliharaan dan redundansi komunikasi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_sistem-peringatan-dini-gempa-dan-tsunami-inatews.html": [
+      {
+        "question": "Perangkat lunak sudah menghitung magnitudo sebuah gempa laut secara otomatis, tetapi angka awal seperti ini sering direvisi. Pemeriksaan mana yang dilakukan operator untuk menekan kesalahannya?",
+        "options": [
+          "Mencocokkan magnitudo dengan kekuatan gempa susulannya",
+          "Mencocokkan magnitudo dengan catatan muka air di pelabuhan",
+          "Mencocokkan magnitudo dengan laporan kerusakan dari daerah",
+          "Mencocokkan magnitudo antarsensor dan mutu sinyalnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Operator memeriksa mutu sinyal, kecocokan magnitudo antarsensor, kedalaman, dan jenis sesar. Semua itu tersedia dari data gempa. Catatan muka air baru datang kemudian dan dipakai untuk memperbarui peringatan.",
+        "evidence_quote": "Operator kemudian memverifikasi kualitas sinyal, konsistensi magnitudo antarsensor, kedalaman, dan jenis sesar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "BMKG memakai ambang magnitudo, kedalaman, dan lokasi untuk memutuskan peringatan tsunami. Gempa mana yang memenuhi ketiganya?",
+        "options": [
+          "Magnitudo 7,6, dangkal, di pedalaman pulau",
+          "Magnitudo 7,1, dangkal, di bawah laut",
+          "Magnitudo 7,9, sangat dalam, di bawah laut",
+          "Magnitudo 6,7, dangkal, di bawah laut"
+        ],
+        "answer_index": 1,
+        "explanation": "Ambangnya magnitudo 7,0 atau lebih, dangkal, dan di bawah laut. Ini patokan kerja petugas. Untukmu yang berada di pantai, guncangan kuat sudah cukup menjadi alasan pergi, karena gempa darat di dekat Teluk Palu pun memicu tsunami.",
+        "evidence_quote": "Keputusan didasarkan pada ambang magnitudo 7,0 atau lebih, kedalaman dangkal, dan lokasi di bawah laut.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Peringatan tsunami untuk kabupatenmu menyebut perkiraan tinggi gelombang satu meter. Status dan tindakan mana yang sesuai?",
+        "options": [
+          "Siaga, warga pantai bersiap sampai status naik ke Awas",
+          "Waspada, warga pantai dan muara sungai dievakuasi",
+          "Awas, seluruh zona pesisir dan sempadan sungai dikosongkan",
+          "Siaga, warga pantai dan muara sungai dievakuasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Setengah meter sampai kurang dari tiga meter masuk Siaga, dan status ini sudah memerlukan evakuasi dari pantai serta muara karena arusnya kuat. Kata Siaga di sini tidak berarti masih boleh menunggu.",
+        "evidence_quote": "tetap memerlukan evakuasi dari pantai serta muara sungai karena arus kuat berbahaya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pelabuhan kecil berstatus Waspada tsunami, dengan perkiraan gelombang 30 cm. Pengaturan mana yang tepat selama status itu berlaku?",
+        "options": [
+          "Perahu ditahan, kegiatan di bibir pantai tetap berjalan",
+          "Perahu boleh berangkat selama status belum naik ke Siaga",
+          "Perahu ditahan dan orang menjauhi bibir pantai",
+          "Perahu boleh berangkat asalkan bibir pantai sudah kosong"
+        ],
+        "answer_index": 2,
+        "explanation": "Gelombang di bawah setengah meter tetap berbahaya bagi kegiatan di pantai dan pelayaran, jadi kedua hal itu dihentikan sementara. Setelah gempa Lombok 2018, makna Waspada inilah yang dinilai perlu dijelaskan lebih kuat.",
+        "evidence_quote": "warga diminta menjauhi bibir pantai dan perahu tidak melaut sementara",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peringatan tsunami InaTEWS melewati Warning Receiver System (WRS) dan sirene pantai. Bagaimana pembagian kerja keduanya?",
+        "options": [
+          "WRS menetapkan tingkat bahaya, sirene memberi tahu warga",
+          "WRS mencatat gelombang di laut, sirene memberi tahu warga",
+          "WRS memberi tahu kantor dan lembaga, sirene memberi tahu warga",
+          "WRS memberi tahu warga lewat ponsel, sirene memberi tahu petugas pantai"
+        ],
+        "answer_index": 2,
+        "explanation": "WRS terpasang di BPBD, kantor pemerintah, TNI, dan Polri, lengkap dengan konfirmasi penerimaan. Pemerintah daerah lalu meneruskan pesannya lewat sirene, pengeras suara, dan radio komunitas.",
+        "evidence_quote": "BMKG mengirimkan peringatan melalui Warning Receiver System di kantor BPBD",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Peringatan tsunami sudah terbit, tetapi buoy dan tide gauge terdekat tidak mengirim data. Keputusan mana yang sesuai dengan prosedur BMKG?",
+        "options": [
+          "Evakuasi disiapkan, lalu dimulai setelah peringatan diperbarui",
+          "Evakuasi berjalan, data laut menyusul untuk pembaruan",
+          "Evakuasi ditahan sampai satu alat laut mencatat kenaikan air",
+          "Evakuasi berjalan, lalu dihentikan bila data laut tetap kosong"
+        ],
+        "answer_index": 1,
+        "explanation": "Peringatan berbasis data gempa menjadi dasar utama untuk bertindak. Data yang kosong bisa berarti alatnya hanyut atau rusak, jadi keadaan itu tidak dapat dipakai untuk menunda atau menghentikan evakuasi.",
+        "evidence_quote": "prosedur BMKG menegaskan bahwa keputusan evakuasi tidak menunggu konfirmasi alat muka laut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "InaTEWS menyimpan ribuan skenario tsunami dari berbagai sumber gempa. Mengapa skenario berbasis subduksi kurang menggambarkan gelombang di Palu pada 2018?",
+        "options": [
+          "Jarak sumber yang jauh membuat gelombang melemah sebelum tiba",
+          "Kedalaman gempanya membuat dasar laut tidak ikut berubah",
+          "Kekuatan gempanya berada di bawah ambang magnitudo peringatan",
+          "Bentuk teluk dan kemungkinan longsor bawah laut memperbesar gelombang"
+        ],
+        "answer_index": 3,
+        "explanation": "Di teluk yang sempit, gelombang dapat membesar secara lokal, dan kemungkinan longsoran bawah laut menambah sumber yang tidak tercakup. Gempanya sendiri bermagnitudo 7,4, jadi masih di atas ambang.",
+        "evidence_quote": "Karakter teluk sempit dan kemungkinan longsoran bawah laut membuat skenario berbasis subduksi kurang menangkap amplifikasi lokal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sumber gempa berjarak 35 km dari desa pantai, gelombang melaju 700 km/jam, dan peringatan awal ditargetkan terbit dalam lima menit. Kebiasaan mana yang paling melindungi warga desa itu?",
+        "options": [
+          "Pergi ke tempat tinggi segera setelah guncangan kuat",
+          "Pergi ke tempat tinggi segera setelah air laut surut",
+          "Pergi ke tempat tinggi segera setelah sirene berbunyi",
+          "Pergi ke tempat tinggi segera setelah pesan BMKG masuk"
+        ],
+        "answer_index": 0,
+        "explanation": "Waktu tempuhnya 35/700 jam, yaitu 3 menit, lebih singkat daripada target peringatan. Untuk sumber sedekat ini, guncangan kuat itu sendiri menjadi tandanya. Menunggu tanda lain menghabiskan waktu yang tersisa.",
+        "evidence_quote": "Guncangan kuat harus langsung diikuti evakuasi mandiri.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Empat puluh menit setelah peringatan tsunami, gelombang pertama yang kecil sudah lewat. Sampai kapan warga di bukit sebaiknya bertahan?",
+        "options": [
+          "Sampai BMKG resmi mengakhiri peringatan",
+          "Sampai laut terlihat tenang setengah jam",
+          "Sampai perkiraan waktu tibanya terlewati",
+          "Sampai sirene di pantai berhenti berbunyi"
+        ],
+        "answer_index": 0,
+        "explanation": "Peringatan diakhiri setelah evaluasi muka laut, paling cepat dua jam sejak peringatan awal. Perkiraan waktu tiba hanya menyebut gelombang pertama, jadi terlewatinya waktu itu belum berarti aman.",
+        "evidence_quote": "Peringatan diakhiri resmi setelah evaluasi menunjukkan tidak ada kenaikan signifikan, paling cepat dua jam setelah peringatan awal diterbitkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah latihan, parameter gempanya benar dan semua sirene berfungsi. Namun, kabupaten yang paling dekat dengan sumber mendapat tingkat terendah, sedangkan yang jauh mendapat Awas. Tahap mana yang pertama perlu diperiksa?",
+        "options": [
+          "Pemantauan muka laut dengan tide gauge dan buoy",
+          "Pencatatan getaran oleh jaringan seismometer",
+          "Pencocokan parameter gempa dengan skenario tsunami",
+          "Penerusan pesan lewat sirene dan pengeras suara"
+        ],
+        "answer_index": 2,
+        "explanation": "Tingkat per wilayah ditetapkan ketika Decision Support System mencocokkan parameter dengan skenario. Deteksi sudah terbukti benar, sirene hanya meneruskan isi pesan, dan pemantauan laut berlangsung setelah peringatan terbit.",
+        "evidence_quote": "mencocokkan parameter dengan skenario dan menetapkan tingkat peringatan per wilayah",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/08_sistem-peringatan-dini-hidrometeorologi.html": [
+      {
+        "question": "Hujan deras sudah tiga jam turun di hulu, sementara air di kota hilir masih setinggi biasanya. Apa yang bisa diberikan FEWS kepada petugas kota saat itu?",
+        "options": [
+          "Peringatan gabungan untuk banjir, longsor, dan angin kencang",
+          "Prakiraan debit dan waktu tiba banjir di titik pantau",
+          "Prakiraan hujan harian untuk beberapa provinsi",
+          "Peta lereng kota yang paling mudah bergerak"
+        ],
+        "answer_index": 1,
+        "explanation": "FEWS memasukkan data hujan dan tinggi air ke model hidrologi, sehingga kenaikan di hulu bisa diterjemahkan menjadi muka air di hilir. Air kota yang masih biasa belum menjadi kabar baik.",
+        "evidence_quote": "mengintegrasikan data hujan, tinggi muka air, dan prakiraan cuaca untuk proyeksi debit dan waktu tiba banjir di titik pantau",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Satu hujan ekstrem membuat sebuah kecamatan menerima tiga surat peringatan dari tiga instansi, dan petugasnya bingung harus mulai dari mana. Apa yang berubah bila kecamatan itu dilayani MEWS?",
+        "options": [
+          "Banjir, longsor, dan cuaca ekstrem diumumkan terpisah, tetapi lebih cepat",
+          "Banjir, longsor, dan cuaca ekstrem memakai satu kerangka pesan",
+          "Banjir dihitung dengan model yang mencakup lebih banyak sungai",
+          "Banjir, longsor, dan cuaca ekstrem dipantau oleh satu instansi"
+        ],
+        "answer_index": 1,
+        "explanation": "MEWS menyatukan keluaran BMKG, PVMBG, dan instansi sumber daya air dalam satu kerangka ambang dan pesan. Tiap instansi tetap menghasilkan datanya, sedangkan yang disatukan adalah peringatannya.",
+        "evidence_quote": "dalam satu kerangka ambang dan pesan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sel hujan tumbuh di atas satu kecamatan dalam waktu kurang dari satu jam, padahal prakiraan kemarin tidak menampilkannya. Alat mana yang paling cocok untuk menangkapnya, dan mengapa?",
+        "options": [
+          "Model WRF, karena pengaruh gunung ikut dihitung di dalamnya",
+          "Pos duga air, karena kenaikan sungai langsung tercatat",
+          "Radar cuaca, karena gambarnya diperbarui tiap beberapa menit",
+          "Radar cuaca, karena prakiraannya menjangkau beberapa hari"
+        ],
+        "answer_index": 2,
+        "explanation": "Hujan lokal yang tumbuh cepat sering luput dari model kasar. Radar memperbarui datanya setiap enam sampai sepuluh menit dan mendukung prakiraan dua sampai tiga jam ke depan, jadi keunggulannya ada pada waktu yang sangat pendek.",
+        "evidence_quote": "penting untuk hujan lokal yang tumbuh cepat dan sering luput dari model kasar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keluaran model WRF untuk besok menunjukkan angka 62 mm tepat di titik desamu. Bagaimana angka itu sebaiknya dibaca?",
+        "options": [
+          "Panduan tentang hujan yang mungkin turun, angkanya bisa meleset",
+          "Prakiraan yang baru berguna dua jam sebelum hujan turun",
+          "Batas tertinggi, jadi hujan yang turun paling banyak sebesar itu",
+          "Takaran yang berlaku untuk desa itu karena resolusinya beberapa kilometer"
+        ],
+        "answer_index": 0,
+        "explanation": "WRF memproyeksikan atmosfer beberapa hari ke depan dan dipakai sebagai panduan. Resolusi beberapa kilometer membantu menangkap pengaruh gunung dan angin, tetapi angka untuk satu titik belum tentu tepat.",
+        "evidence_quote": "Untuk satu titik tertentu, angkanya belum tentu tepat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Status di pos duga air berganti dari siaga tiga menjadi siaga dua. Seorang tetangga lega karena angkanya mengecil. Arti mana yang seharusnya ia tangkap?",
+        "options": [
+          "Banjir dipastikan terjadi, permukiman harus segera dikosongkan",
+          "Air mulai memenuhi bantaran, kenaikannya perlu diwaspadai",
+          "Air kembali ke tinggi biasa, persiapan boleh dihentikan",
+          "Banjir berpotensi terjadi, permukiman rendah siap mengungsi"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada skala ini angka yang makin kecil berarti makin gawat: siaga empat normal dan siaga satu berarti banjir dipastikan terjadi. Siaga dua adalah saat menyiapkan evakuasi, dan pergi lebih awal tetap boleh.",
+        "evidence_quote": "Siaga dua menandakan potensi banjir yang memerlukan kesiapan evakuasi bagi permukiman rendah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Metode rasional memakai Q = C × I × A. Setelah kebun menjadi perumahan, C sebuah sungai kecil naik dari 0,3 menjadi 0,6. Hujan hari ini 40 mm/jam, sedangkan dulu 60 mm/jam. Bagaimana debit puncaknya dibandingkan dulu?",
+        "options": [
+          "Turun sekitar sepertiga",
+          "Naik sekitar sepertiga",
+          "Naik dua kali lipat",
+          "Turun separuh"
+        ],
+        "answer_index": 1,
+        "explanation": "Luasnya tetap, jadi cukup bandingkan C × I: dulu 0,3 × 60 = 18, sekarang 0,6 × 40 = 24. Naik dua kali lipat hanya melihat C, dan turun sepertiga hanya melihat hujannya.",
+        "evidence_quote": "C adalah koefisien limpasan yang mencerminkan tutupan lahan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua desa diperkirakan menerima akumulasi hujan yang sama, tetapi hanya satu yang masuk daftar peringatan longsor. Perbedaan mana yang paling mungkin menjelaskannya?",
+        "options": [
+          "Kemiringan lereng dan jenis batuannya",
+          "Tinggi muka air di pos duga terdekat",
+          "Jumlah penduduk di kaki lerengnya",
+          "Kapasitas drainase di permukimannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Peringatan longsor menggabungkan prakiraan hujan dengan peta kerentanan, yang disusun dari lereng, batuan, struktur geologi, vegetasi, dan riwayat kejadian. Jumlah penduduk tidak ikut membentuk peta itu, sedangkan drainase berkaitan dengan banjir.",
+        "evidence_quote": "memetakan wilayah yang secara bawaan lebih mudah bergerak berdasarkan kemiringan lereng, jenis batuan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dinas kota perlu dua hari untuk membersihkan drainase dan memeriksa pompa sebelum hujan lebat. Informasi mana yang memberinya cukup waktu?",
+        "options": [
+          "Nowcasting dari radar cuaca Doppler",
+          "Status siaga dari pos duga air di hulu",
+          "Peta kerentanan gerakan tanah PVMBG",
+          "Layanan prakiraan cuaca ekstrem BMKG"
+        ],
+        "answer_index": 3,
+        "explanation": "Layanan BMKG itu mencakup 72 jam ke depan. Nowcasting hanya menjangkau dua sampai tiga jam, pos duga air bereaksi ketika air sudah naik, dan peta kerentanan tidak memberi tahu kapan hujan datang.",
+        "evidence_quote": "Layanan ini memberi waktu bagi pemerintah daerah untuk membersihkan drainase, memeriksa pompa, dan menyiapkan tempat pengungsian.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dusun Jemblung di Banjarnegara tertimbun longsor pada Desember 2014 setelah hujan beberapa hari. Bagian rantai peringatan mana yang belum berjalan di sana?",
+        "options": [
+          "Penyusunan peta gerakan tanah sebelum kejadian",
+          "Penilaian kerentanan lereng di sekitarnya",
+          "Pengosongan sementara berdasarkan ambang hujan",
+          "Penandaan wilayah itu sebagai daerah rawan"
+        ],
+        "answer_index": 2,
+        "explanation": "Peta sudah menandai wilayah itu rawan, tetapi peringatan belum diterjemahkan menjadi pengosongan sementara atau relokasi musiman. Pengetahuan tentang bahayanya ada, sedangkan tindakannya belum.",
+        "evidence_quote": "peringatan berbasis ambang hujan belum diterjemahkan menjadi pengosongan sementara atau relokasi musiman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ambang yang disepakati: hujan harian 20 sampai 50 mm waspada, 50 sampai 100 mm siaga. Hari ini turun 30 mm di kecamatan dengan lereng berkerentanan menengah. Sikap mana yang tepat?",
+        "options": [
+          "Siaga, karena adanya lereng menaikkan satu tingkat",
+          "Waspada, yang perlu dipantau cukup drainasenya",
+          "Waspada, drainase dan lerengnya sama-sama dipantau",
+          "Aman, karena longsor baru perlu dipikirkan di atas 50 mm"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada rentang waspada, drainase mulai terbebani dan lereng berkerentanan menengah sudah perlu dipantau. Tingkatnya ditentukan jumlah hujan. Bila tanah di dekatmu retak atau bergerak, menjauhlah lebih dulu.",
+        "evidence_quote": "masuk waspada karena drainase mulai terbebani dan lereng dengan kerentanan menengah perlu dipantau",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_sistem-peringatan-dini-gunung-api-dan-kekeringan.html": [
+      {
+        "question": "Di pos sungai, siaga empat berarti keadaan normal. Seorang pendatang dari bantaran sungai melihat gunung di dekat rumah barunya berstatus level empat. Apa arti status itu?",
+        "options": [
+          "Aktivitas di atas latar belakang, kawasan sekitar kawah dibatasi",
+          "Aktivitas berada di latar belakang, jarak aman kawah tetap dijaga",
+          "Letusan akan atau sedang berlangsung, zona bahaya dikosongkan",
+          "Aktivitas menuju letusan, evakuasi sebagian mulai disiapkan"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada gunung api, level naik bersama bahayanya, jadi level empat adalah Awas dan menuntut evakuasi penuh di zona bahaya. Tiga arti lain milik Normal, Waspada, dan Siaga.",
+        "evidence_quote": "Level empat Awas menandakan letusan akan segera terjadi atau sedang berlangsung",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama sebulan, GPS dan tiltmeter mencatat tubuh gunung mengembang beberapa sentimeter. Jumlah gempa vulkaniknya belum berubah. Pembacaan mana yang paling masuk akal?",
+        "options": [
+          "Tekanan mungkin sedang berkurang, sehingga gempa tidak muncul",
+          "Gas mungkin sedang keluar dari kawah, sehingga tubuh gunung mengembang",
+          "Magma mungkin sedang naik, kenaikan gempa dapat menyusul",
+          "Alatnya mungkin rusak, karena kenaikan gempa mestinya datang lebih dulu"
+        ],
+        "answer_index": 2,
+        "explanation": "Magma yang naik menekan batuan sekitarnya, dan pengembangan ini sering mendahului peningkatan gempa. Gempa yang masih sepi belum cukup untuk menyebut alatnya rusak atau keadaannya aman.",
+        "evidence_quote": "Inflasi beberapa sentimeter selama minggu hingga bulan sering mendahului peningkatan seismisitas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bulan lalu catatan sebuah gunung didominasi gempa vulkanik dalam. Minggu ini yang bertambah adalah gempa vulkanik dangkal dan tremor. Perubahan apa yang ditunjukkan pola itu?",
+        "options": [
+          "Magma kini bergerak di saluran dekat permukaan",
+          "Sesar di sekitar gunung kini melepaskan energi",
+          "Pasokan magma dari kedalaman baru saja dimulai",
+          "Magma kembali turun ke kedalaman yang lebih besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Gempa vulkanik dalam menandakan pasokan dari kedalaman, sedangkan gempa dangkal dan tremor menunjukkan magma bergerak di conduit (saluran magma). Gempa dari sesar masuk golongan tektonik lokal.",
+        "evidence_quote": "peningkatan vulkanik dangkal dan tremor menunjukkan pergerakan magma di conduit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Fluks sulfur dioksida sebuah gunung melonjak dari ratusan menjadi ribuan ton per hari. Mengapa data deformasi dan gempa tetap dibaca bersamanya?",
+        "options": [
+          "Data gas baru terbaca setelah dua data lain meningkat",
+          "Kenaikan gas menandakan magma yang turun menjauhi kawah",
+          "Data gas menunjukkan suhu kawah, letak magma terbaca dari gempa",
+          "Data gas saja lebih mudah salah ditafsirkan"
+        ],
+        "answer_index": 3,
+        "explanation": "Lonjakan gas ini sering menandakan magma yang makin dangkal, jadi data gas memang bermakna. Membacanya bersama deformasi dan gempa mengurangi kesalahan tafsir.",
+        "evidence_quote": "Kombinasi tiga metode mengurangi kesalahan tafsir.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pejabat ingin menentukan status gunung setiap pagi berdasarkan nilai VEI (indeks letusan). Mengapa cara itu tidak cocok?",
+        "options": [
+          "VEI menggambarkan besar letusan, sedangkan status dibaca dari tren pemantauan",
+          "VEI berubah terlalu cepat, sedangkan status perlu bertahan beberapa bulan",
+          "VEI diukur di kawah, sedangkan status dihitung dari jarak permukiman",
+          "VEI menggambarkan kedalaman magma, sedangkan status dibaca dari volume abu"
+        ],
+        "answer_index": 0,
+        "explanation": "VEI dihitung dari volume material yang dikeluarkan, sehingga berguna untuk merencanakan zona dan membandingkan letusan. Status harian bertumpu pada evaluasi tren deformasi, gempa, dan gas.",
+        "evidence_quote": "Sebagai ambang harian, VEI tidak dipakai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "SPI tiga bulan di sebuah kabupaten bernilai minus 1,6, sedangkan SPI dua belas bulannya minus 0,1. Siapa yang paling perlu segera menyesuaikan rencana?",
+        "options": [
+          "Petani dan pengelola air baku, karena keduanya bernilai negatif",
+          "Petani, karena kekeringan jangka pendeknya sedang hingga berat",
+          "Pengelola air baku, karena nilai yang mendekati nol berarti ekstrem",
+          "Pengelola air baku, karena kekeringan jangka panjangnya berat"
+        ],
+        "answer_index": 1,
+        "explanation": "SPI satu dan tiga bulan dipakai untuk pertanian, dan minus 1,6 masuk kategori sedang hingga berat. SPI dua belas bulan dipakai untuk air baku, dan minus 0,1 masih ringan.",
+        "evidence_quote": "SPI satu dan tiga bulan dipakai untuk peringatan pertanian, sedangkan SPI enam dan dua belas bulan dipakai untuk perencanaan air baku.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kemarau panjang hampir berakhir di kaki gunung yang lerengnya masih tertutup abu lepas. Risiko mana yang meningkat ketika hujan pertama turun?",
+        "options": [
+          "Letusan, karena air hujan menambah tekanan magma",
+          "Lahar, karena endapan abunya mudah terkikis",
+          "Kekeringan, karena abu menahan air hujan di lereng",
+          "Awan panas, karena abu yang basah menjadi lebih berat"
+        ],
+        "answer_index": 1,
+        "explanation": "Endapan abu yang belum padat mudah tererosi oleh hujan pertama, sehingga risiko lahar meningkat. Awan panas dan letusan berasal dari kegiatan gunungnya. Saat hujan turun di puncak, jauhi sungai yang berhulu di gunung itu.",
+        "evidence_quote": "membuat endapan abu yang belum terkonsolidasi mudah tererosi saat hujan pertama sehingga risiko lahar meningkat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat status Merapi menjadi Awas pada Oktober 2010, zona bahayanya 10 km. Awal November, awan panas mencapai lebih dari 15 km. Pelajaran mana yang paling sesuai untuk perencanaan zona?",
+        "options": [
+          "Batas zona perlu ikut berubah mengikuti perkembangan letusan",
+          "Batas zona perlu sama lebar ke semua arah dari puncak",
+          "Batas zona perlu tetap sepanjang krisis agar mudah diingat warga",
+          "Batas zona perlu dihitung dari awan panas terjauh yang sudah turun"
+        ],
+        "answer_index": 0,
+        "explanation": "Zona Merapi diperluas sampai 20 km pada 5 November, dan evaluasinya memperkuat prosedur zona dinamis berdasarkan arah bukaan kawah dan pemodelan awan panas. Menunggu awan panas turun dulu berarti terlambat.",
+        "evidence_quote": "Evaluasi memperkuat prosedur perluasan zona dinamis berbasis arah bukaan kawah dan pemodelan awan panas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah berbulan-bulan mengungsi dengan status gunung yang tidak berubah, warga berhenti menyimak pengumuman dan ingin pulang. Berkaca pada Sinabung, langkah mana yang paling tepat?",
+        "options": [
+          "Menambah pengumuman tentang kegiatan gunung menjadi setiap jam",
+          "Menurunkan status satu tingkat supaya warga merasa lebih tenang",
+          "Mengizinkan warga pulang bergiliran selama gunung terlihat tenang",
+          "Menjelaskan arti lamanya status dan mendukung penghidupan warga"
+        ],
+        "answer_index": 3,
+        "explanation": "Di Sinabung, tantangannya adalah kejenuhan informasi dan keraguan untuk kembali. Pengumuman yang makin sering menambah jenuh, dan status harus mengikuti kondisi gunung. Selama zona bahaya berlaku, warga tetap perlu berada di luarnya.",
+        "evidence_quote": "harus dilengkapi komunikasi risiko tentang arti durasi status serta dukungan penghidupan selama pengungsian",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Awal kemarau, empat kabupaten di daerah kering menerima buletin yang memperkirakan hujan di bawah normal. Kabupaten mana yang paling mungkin menekan gagal panen?",
+        "options": [
+          "Yang menyepakati giliran air setelah puncak kemarau terlihat",
+          "Yang menyepakati giliran air dan jadwal tanam saat itu juga",
+          "Yang menambah luas padi sawah selagi waduk masih berisi",
+          "Yang menempelkan buletin di semua kantor desa setiap bulan"
+        ],
+        "answer_index": 1,
+        "explanation": "Peringatan kekeringan efektif bila diterjemahkan menjadi kalender tanam dan alokasi air sebelum puncak kemarau. Menyebarkan buletin belum mengubah apa pun di sawah, dan daerah yang berhasil justru menunda padi sawah.",
+        "evidence_quote": "diterjemahkan menjadi kalender tanam dan alokasi air yang disepakati sebelum puncak musim kering",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_diseminasi-informasi-dan-komunikasi-risiko.html": [
+      {
+        "question": "Peluang warga bertindak dihitung dengan mengalikan nilai pesan, saluran, dan penerima. Kota pertama bernilai 0,9, 0,9, dan 0,3. Kota kedua bernilai 0,7 di ketiganya. Peringatan di kota mana yang lebih mungkin ditindaklanjuti?",
+        "options": [
+          "Keduanya setara, karena rata-ratanya sama 0,7",
+          "Kota pertama, sekitar 0,81 berbanding 0,49",
+          "Kota kedua, sekitar 0,34 berbanding 0,24",
+          "Kota pertama, karena dua nilainya paling tinggi"
+        ],
+        "answer_index": 2,
+        "explanation": "0,9 × 0,9 × 0,3 = 0,243, sedangkan 0,7 × 0,7 × 0,7 = 0,343. Rata-ratanya memang sama, tetapi dalam perkalian satu komponen yang rendah menarik turun seluruh hasil.",
+        "evidence_quote": "Jika salah satu komponen rendah, hasil keseluruhan ikut rendah meski komponen lain kuat.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pesan resmi berbunyi, \"Warga RW 02 mengungsi ke gedung SMP sebelum pukul 20.00.\" Lima menit kemudian, di grup RT tertulis, \"Katanya mau banjir, siap-siap semua.\" Tantangan last mile mana yang tampak di sini?",
+        "options": [
+          "Penerusan yang terlambat ke warga",
+          "Kelelahan akibat peringatan palsu",
+          "Redaksi yang berubah di tiap simpul",
+          "Wilayah yang tidak terjangkau sinyal"
+        ],
+        "answer_index": 2,
+        "explanation": "Pesannya tiba dengan cepat dan sinyalnya ada, tetapi wilayah, tujuan, dan batas waktunya hilang di jalan. Meneruskan pesan resmi apa adanya menjaga perintahnya tetap utuh.",
+        "evidence_quote": "Tantangan hilir meliputi keterlambatan penerusan, perubahan redaksi tiap simpul",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setiap kali ada peringatan, petugas mengetik ulang isinya untuk televisi, aplikasi, dan sirene. Kemarin nama kecamatan di salah satunya keliru. Bagaimana Common Alerting Protocol (CAP) menjawab masalah ini?",
+        "options": [
+          "Satu format singkat dipakai supaya pengetikan lebih cepat",
+          "Satu pesan induk diteruskan otomatis ke semua kanal",
+          "Satu kanal utama dipilih untuk menggantikan kanal lainnya",
+          "Satu petugas ditunjuk untuk mengetik semua versi pesan"
+        ],
+        "answer_index": 1,
+        "explanation": "CAP memakai format terbuka berbasis XML, sehingga satu pesan master diterjemahkan ke berbagai kanal tanpa diketik ulang. Kanalnya tetap banyak, sedangkan sumber isinya satu.",
+        "evidence_quote": "satu pesan master diterjemahkan otomatis ke berbagai kanal tanpa pengetikan ulang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua lembaga sudah memakai CAP. Ketika keduanya mengirim peringatan untuk kecamatan yang sama, sirene yang berbunyi ternyata berada di daerah berbeda. Persiapan mana yang paling mungkin terlewat?",
+        "options": [
+          "Penyelarasan istilah ancaman antarlembaga",
+          "Penetapan masa berlaku untuk tiap pesan",
+          "Penyelarasan peta wilayah antarlembaga",
+          "Pengujian daya cadangan sirene setempat"
+        ],
+        "answer_index": 2,
+        "explanation": "Pesan CAP memuat wilayah dalam geocode dan polygon. Bila peta kedua lembaga berbeda, mesin menafsirkan nama yang sama sebagai tempat yang berlainan. Istilah ancaman juga perlu disamakan, tetapi yang meleset di sini adalah tempatnya.",
+        "evidence_quote": "menuntut sinkronisasi daftar istilah ancaman dan peta wilayah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sirene di pantai wisata terdengar jelas, tetapi pengunjung yang baru datang hanya saling berpandangan. Penjelasan mana yang paling sesuai dengan sifat kanal ini?",
+        "options": [
+          "Bunyinya tidak membawa rincian, dan pengunjung belum pernah dilatih",
+          "Bunyinya kalah cepat dibandingkan siaran televisi dan radio",
+          "Bunyinya baru cocok untuk ancaman yang datang dalam hitungan jam",
+          "Bunyinya bergantung pada jaringan seluler yang sering penuh"
+        ],
+        "answer_index": 0,
+        "explanation": "Sirene memberi sinyal instan, tetapi tidak memberi tahu apa yang terjadi dan harus ke mana. Karena itu ia bekerja baik di zona yang warganya sudah berlatih. Bila kamu mendengarnya di pantai, segera menuju tempat tinggi.",
+        "evidence_quote": "Sirene pesisir memberi sinyal akustik untuk evakuasi segera di zona yang sudah dilatih.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah desa sudah mengandalkan cell broadcast dan aplikasi. Gempa terakhir merusak menara seluler dan gardu di sekitarnya. Tambahan kanal mana yang paling menutup celah itu?",
+        "options": [
+          "Aplikasi kedua, karena rincian lokasinya lebih lengkap",
+          "SMS blast, karena menjangkau banyak ponsel sekaligus",
+          "Televisi, karena menampilkan peta dengan jelas",
+          "Radio, karena masih bisa dipakai dengan daya seadanya"
+        ],
+        "answer_index": 3,
+        "explanation": "Redundansi berguna bila kanal cadangan tidak ikut mati oleh gangguan yang sama. SMS dan aplikasi butuh jaringan, televisi butuh listrik, sedangkan radio lebih tahan saat listrik terbatas.",
+        "evidence_quote": "| Radio | Tahan saat listrik terbatas, jangkauan lokal kuat |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Banjir diperkirakan tiba enam jam lagi, dan perkiraan tinggi airnya terus berubah. Kanal mana yang paling cocok menjadi andalan selama enam jam itu?",
+        "options": [
+          "Sirene dan running text televisi",
+          "Aplikasi dan radio komunitas",
+          "Sirene dan cell broadcast",
+          "Buletin dan pertemuan desa"
+        ],
+        "answer_index": 1,
+        "explanation": "Ancaman dalam hitungan jam butuh pembaruan bertahap, dan aplikasi serta radio komunitas bisa memberikannya. Sirene dan cell broadcast didahulukan untuk ancaman belasan menit, sedangkan buletin untuk kekeringan.",
+        "evidence_quote": "Untuk banjir yang tiba dalam hitungan jam, aplikasi dan radio komunitas memberi pembaruan progresif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ambang peringatan banjir bandang sudah terlampaui, tetapi petugas belum yakin berapa kampung yang akan terkena. Sikap mana yang sesuai dengan prinsip komunikasi risiko?",
+        "options": [
+          "Mengirim pesan setelah jumlah kampung yang terkena dipastikan",
+          "Mengirim pesan sekarang tanpa menyebut bagian yang belum pasti",
+          "Mengirim pesan ke pejabat sekarang, ke warga setelah datanya pasti",
+          "Mengirim pesan sekarang dan menyebut apa yang belum pasti"
+        ],
+        "answer_index": 3,
+        "explanation": "Pesan pertama dikirim segera setelah ambang terpenuhi, dengan ketidakpastian yang dinyatakan jujur. Menyembunyikan bagian yang belum pasti melanggar prinsip transparansi, dan menunggu kepastian memakan waktu warga.",
+        "evidence_quote": "meski dengan ketidakpastian yang dinyatakan jujur",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di ponsel warga ada dua pesan dari BPBD: satu menyebut banjir setinggi 50 cm, satu lagi 90 cm. Keduanya masuk hampir bersamaan karena jaringan tersendat. Kebiasaan redaksi mana yang mencegah kebingungan ini?",
+        "options": [
+          "Menyebut sumber resmi di awal setiap pesan",
+          "Menambahkan peta genangan pada setiap pesan",
+          "Membedakan isi pesan untuk tiap kelompok warga",
+          "Memberi nomor urut pada setiap pembaruan"
+        ],
+        "answer_index": 3,
+        "explanation": "Nomor urut menunjukkan pesan mana yang terbaru dan menjadi bagian dari prinsip konsistensi. Sumber resmi memang perlu disebut, tetapi kedua pesan ini berasal dari sumber yang sama.",
+        "evidence_quote": "semua lembaga menyampaikan narasi selaras dan pembaruan diberi nomor urut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di Palu pada 2018 dan Merapi pada 2010, peringatan resmi sama-sama terbit. Selain jeda waktu yang lebih panjang, apa yang membantu Merapi berhasil?",
+        "options": [
+          "Peta rawan dan jalur evakuasi sudah dikenalkan sebelum krisis",
+          "Keputusan status menunggu letusan pertama supaya lebih akurat",
+          "Status langsung dinaikkan ke Awas supaya warga cepat pergi",
+          "Pengumuman dipusatkan di satu kanal supaya tidak simpang siur"
+        ],
+        "answer_index": 0,
+        "explanation": "Di Merapi, peta kawasan rawan disosialisasikan dan jalur evakuasi dilatih jauh sebelumnya. Statusnya naik bertahap dan diumumkan berulang lewat radio komunitas serta pertemuan desa. Di Palu, latihan evakuasi belum membumi.",
+        "evidence_quote": "peta kawasan rawan disosialisasikan jauh sebelum krisis, dan jalur evakuasi dilatih",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_peran-komunitas-dan-kesiapsiagaan-masyarakat.html": [
+      {
+        "question": "Peta evakuasi dari kabupaten ternyata melewati jalan yang setiap musim hujan terputus, dan semua warga desa tahu itu. Cara penyusunan mana yang paling mencegah kekeliruan seperti ini?",
+        "options": [
+          "Kabupaten memetakan lebih rinci, lalu petanya lebih sering disosialisasikan",
+          "Warga memetakan sendiri, lalu data teknis dikesampingkan",
+          "Kabupaten memetakan dengan citra terbaru, lalu warga menerima hasilnya",
+          "Warga memetakan sejak awal, lalu hasilnya dipadukan dengan data teknis"
+        ],
+        "answer_index": 3,
+        "explanation": "Pendekatan berbasis komunitas melibatkan warga sejak pemetaan risiko dan menggabungkan hasilnya dengan data BMKG, BNPB, atau BPBD. Citra terbaru dan sosialisasi tetap menempatkan warga sebagai penerima saja.",
+        "evidence_quote": "Hasil tersebut dipadukan dengan data teknis BMKG, BNPB, atau BPBD untuk menyusun peta evakuasi yang realistis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah desa baru menerima perahu, tenda, dan sirene. Warganya belum pernah membahas ancaman apa yang ada di desa itu. Akibat mana yang paling perlu diwaspadai?",
+        "options": [
+          "Warga bertindak keliru meski alatnya tersedia",
+          "Warga terlambat bergerak karena alatnya harus dibagi",
+          "Warga hafal rencana, tetapi gagap menjalankannya",
+          "Warga kelelahan karena latihannya terus bertambah"
+        ],
+        "answer_index": 0,
+        "explanation": "Sumber daya tanpa pengetahuan menimbulkan salah respons. Kelelahan muncul pada keadaan yang berbeda, yaitu latihan tanpa dukungan sumber daya. Kesiapan baru tinggi bila ketiga komponennya berkembang seimbang.",
+        "evidence_quote": "sumber daya tanpa pengetahuan menimbulkan salah respons",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah desa sudah punya forum pengurangan risiko, kajian risiko, dan rencana kontinjensi. Yang belum ada adalah orang yang terampil memberi pertolongan pertama dan mengelola dapur umum. Wadah mana yang paling melengkapinya?",
+        "options": [
+          "Destana",
+          "Forum PRB kecamatan",
+          "Sibat PMI",
+          "KMP"
+        ],
+        "answer_index": 2,
+        "explanation": "Sibat menekankan relawan dengan keahlian pertolongan pertama, dapur umum, dan penampungan. Destana bergerak di tata kelola, yang di desa ini sudah tersedia, sedangkan KMP menyesuaikan konsep itu untuk perkotaan.",
+        "evidence_quote": "menekankan relawan dusun dengan spesialisasi pertolongan pertama, dapur umum, penampungan, dan pemantauan ancaman",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kata smong dari Simeulue lebih dari sekadar nama untuk gelombang besar. Apa yang membuatnya bekerja seperti prosedur evakuasi?",
+        "options": [
+          "Artinya dicocokkan dengan pesan resmi dari lembaga pemantau",
+          "Tinggi dan waktu tiba gelombang disebut dalam syairnya",
+          "Tanda bahaya dan tindakannya menyatu dalam satu kata",
+          "Perintahnya baru berlaku setelah tetua desa mengumumkannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Smong merangkum gempa kuat, surut mendadak, dan dentuman, lalu perintah lari ke bukit. Warga tidak perlu menunggu pengumuman. Di pantai, gempa kuat saja sudah cukup menjadi alasan untuk segera naik.",
+        "evidence_quote": "merangkum gempa kuat, surut mendadak, dan dentuman yang diikuti perintah lari ke bukit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karena semua warga sudah tergabung dalam grup WhatsApp, pengurus desa ingin menyimpan kentongan di gudang. Alasan mana yang paling kuat untuk tetap memasangnya?",
+        "options": [
+          "Kentongan lebih dipercaya karena dibunyikan kepala desa sendiri",
+          "Kentongan menyampaikan lokasi dan jam kejadian lebih rinci",
+          "Kentongan menjangkau tempat yang lebih jauh daripada pesan grup",
+          "Kentongan tetap berfungsi ketika listrik dan sinyal mati"
+        ],
+        "answer_index": 3,
+        "explanation": "Kentongan tidak bergantung pada listrik atau sinyal, jadi ia menutup kelemahan grup pesan. Rincian lokasi dan jam lebih cocok ditulis di grup. Dipakai bersama, keduanya saling mencadangkan.",
+        "evidence_quote": "jangkauannya merata dan tidak bergantung pada listrik atau sinyal seluler",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang warga tunarungu tinggal sendirian. Desanya memakai sirene dan kentongan sebagai alat peringatan. Tambahan mana yang membuat peringatan sampai kepadanya?",
+        "options": [
+          "Peta jalur evakuasi bergambar di rumahnya",
+          "Pendamping yang berkunjung tiap akhir pekan",
+          "Lampu strobo yang terlihat dari dalam rumahnya",
+          "Pukulan kentongan dengan kode khusus untuknya"
+        ],
+        "answer_index": 2,
+        "explanation": "Peringatan multimodal menyediakan tanda yang terlihat bagi warga yang tidak bisa mendengar. Peta bergambar dan kunjungan mingguan membantunya bersiap, tetapi tidak menandai saat bahaya datang.",
+        "evidence_quote": "lampu strobo atau bendera warna untuk tunarungu",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setiap pengguna kursi roda di sebuah desa punya satu pendamping tetap. Pada hari banjir, dua pendamping sedang bekerja di luar kota. Perbaikan mana yang paling langsung menjawab kelemahan ini?",
+        "options": [
+          "Memberi pendamping pelatihan yang lebih lama",
+          "Menunjuk beberapa pendamping yang bergiliran",
+          "Memasang alat peringatan di rumah tiap pendamping",
+          "Memilih pendamping yang rumahnya paling dekat"
+        ],
+        "answer_index": 1,
+        "explanation": "Pendampingan yang bergantung pada satu orang gagal ketika orang itu tidak ada. Rumah yang dekat atau latihan yang lebih lama tidak menolong bila pendampingnya sedang di luar kota.",
+        "evidence_quote": "dengan rotasi pendamping agar tidak bergantung pada satu orang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "SOP sebuah desa baru selesai ditulis, dan belum jelas siapa yang memukul kentongan atau membuka jalur. Waktu yang tersedia cukup untuk dua kegiatan. Susunan mana yang paling baik?",
+        "options": [
+          "Drill dua kali supaya warga makin cepat mencapai titik kumpul",
+          "Tabletop untuk menyepakati peran, lalu drill untuk mengujinya",
+          "Drill untuk menemukan peran, lalu tabletop untuk mengukur waktunya",
+          "Tabletop dua kali supaya jembatan yang sempit bisa ditemukan"
+        ],
+        "answer_index": 1,
+        "explanation": "Diskusi di meja murah dan cocok untuk membereskan alur keputusan. Setelah peran disepakati, drill menguji kecepatan dan menemukan hambatan fisik, yang tidak terlihat dari ruang rapat.",
+        "evidence_quote": "dimulai dengan *tabletop* untuk menyepakati peran, lalu *drill* untuk menguji kesepakatan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Laporan drill menulis, \"Rata-rata warga tiba di titik aman dalam enam menit.\" Data mana yang paling perlu ditambahkan sebelum latihannya dinilai berhasil?",
+        "options": [
+          "Waktu mulai sirene dan jumlah alat peringatan yang berbunyi",
+          "Waktu tempuh tiap jalur dan jumlah rambu di sepanjang jalan",
+          "Waktu tiba warga tercepat dan jumlah relawan yang bertugas",
+          "Waktu tiba warga terakhir dan jumlah warga rentan yang terevakuasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Rata-rata bisa terlihat baik walaupun beberapa orang datang sangat terlambat. Karena itu evaluasi mencatat waktu sampai warga terakhir tiba dan berapa warga rentan yang berhasil dievakuasi.",
+        "evidence_quote": "Evaluasi mencatat waktu respons hingga warga terakhir tiba, jumlah warga rentan yang berhasil dievakuasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama ini perawatan sirene dan latihan warga berjalan karena kepala desanya bersemangat. Tahun depan ia diganti. Langkah mana yang paling menjaga kegiatan itu tetap berjalan?",
+        "options": [
+          "Peraturan desa yang disertai alokasi dana desa",
+          "Pembelian sirene baru sebelum masa jabatannya habis",
+          "Pelatihan kebencanaan bagi kepala desa yang baru",
+          "Satu drill besar sebelum masa jabatannya habis"
+        ],
+        "answer_index": 0,
+        "explanation": "Keberlanjutan dijaga lewat peraturan desa, dana untuk pemeliharaan dan pelatihan, serta regenerasi relawan. Alat baru dan drill besar hanya sekali jalan, sedangkan melatih kepala desa baru masih bergantung pada kemauan satu orang.",
+        "evidence_quote": "Keberlanjutan dijaga melalui peraturan desa tentang penanggulangan bencana, alokasi dana desa",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_evaluasi-simulasi-dan-masa-depan-ews-berbasis-teknologi.html": [
+      {
+        "question": "Dalam setahun, sebuah kota mengalami 20 banjir. Lima belas di antaranya didahului peringatan. Ada juga 10 peringatan yang tidak diikuti banjir. Berapa False Alarm Ratio (FAR) kota itu?",
+        "options": [
+          "0,50",
+          "0,33",
+          "0,75",
+          "0,40"
+        ],
+        "answer_index": 3,
+        "explanation": "FAR membagi peringatan kosong dengan semua peringatan yang terbit: 10 / (15 + 10) = 0,40. Hasil 0,50 muncul bila dibagi jumlah banjir, sedangkan 15/20 = 0,75 adalah POD.",
+        "evidence_quote": "\\text{FAR} = \\frac{\\text{False}}{\\text{Hit} + \\text{False}}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah daerah melaporkan, \"Setiap peringatan longsor yang kami terbitkan tahun ini terbukti benar.\" Pertanyaan mana yang paling perlu diajukan sebelum sistemnya dinilai baik?",
+        "options": [
+          "Berapa peringatan yang terbit sepanjang tahun?",
+          "Berapa peringatan yang tidak diikuti longsor?",
+          "Berapa longsor yang sudah didahului peringatan?",
+          "Berapa longsor yang terjadi tanpa peringatan?"
+        ],
+        "answer_index": 3,
+        "explanation": "Laporan itu hanya menunjukkan FAR sebesar nol. Sistem yang jarang bersuara bisa tampak selalu benar sambil melewatkan banyak kejadian, dan itu baru terlihat dari jumlah miss dalam POD.",
+        "evidence_quote": "adalah kejadian yang berhasil diperingatkan, \\\\( \\text{Miss} \\\\) kejadian terlewat",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "POD sebuah sistem banjir mendekati 1 dan FAR-nya mendekati 0. Meski begitu, warga menerima pesan ketika air sudah setinggi lutut. Apa kelemahan sistem itu?",
+        "options": [
+          "Lead time-nya terlalu singkat",
+          "Jumlah false-nya terlalu banyak",
+          "Jumlah miss-nya terlalu banyak",
+          "Skenarionya terlalu konservatif"
+        ],
+        "answer_index": 0,
+        "explanation": "POD tinggi berarti hampir semua kejadian diperingatkan, dan FAR rendah berarti peringatan kosongnya sedikit. Keduanya tidak mengukur waktu. Peringatan yang benar tetapi terlambat sama tidak bergunanya dengan yang keliru.",
+        "evidence_quote": "Peringatan yang selalu benar tetapi datang terlambat sama tidak bergunanya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah makalah menulis, \"Kerangka Sendai mewajibkan FAR tsunami di bawah 0,3.\" Koreksi mana yang tepat?",
+        "options": [
+          "Sendai menargetkan akses peringatan dini tanpa ambang FAR",
+          "Sendai menargetkan POD, sedangkan ambang FAR diatur tiap negara",
+          "Sendai menargetkan batas menit terbitnya peringatan tsunami",
+          "Sendai menargetkan FAR yang sama untuk semua jenis bencana"
+        ],
+        "answer_index": 0,
+        "explanation": "Tujuh target global Sendai membahas hal seperti korban, kerugian, dan akses peringatan dini, tanpa ambang POD, FAR, atau batas menit. Angka 0,3 hanyalah patokan ilustratif untuk berlatih membaca metrik.",
+        "evidence_quote": "tanpa ambang POD, FAR, atau batas menit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kabupaten ingin memeriksa dua hal: apakah alur telepon antarpetugas dalam SOP masuk akal, dan apakah sirene di satu dusun membuat warganya bergerak. Pasangan latihan mana yang paling hemat untuk itu?",
+        "options": [
+          "Full scale untuk alur telepon dan sirene dusun sekaligus",
+          "Tabletop untuk alur telepon, full scale untuk sirene dusun",
+          "Tabletop untuk alur telepon, drill untuk sirene dusun",
+          "Drill untuk alur telepon, tabletop untuk sirene dusun"
+        ],
+        "answer_index": 2,
+        "explanation": "Alur komunikasi dapat diuji lewat diskusi di meja, sedangkan sirene dan evakuasi satu dusun cukup dengan latihan parsial. Full scale melibatkan BPBD, TNI, PMI, dan warga berjam-jam, melebihi kebutuhan ini.",
+        "evidence_quote": "Latihan parsial seperti uji sirene dan evakuasi satu dusun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Catatan simulasi menunjukkan warga dua RT menumpuk di tikungan yang sama. Tindak lanjut mana yang paling memanfaatkan catatan itu?",
+        "options": [
+          "Memperpanjang bunyi sirene supaya warga lebih cepat berangkat",
+          "Mengubah jalur salah satu RT dan memasang rambu barunya",
+          "Mengulang simulasi di jalur yang sama sampai warga terbiasa",
+          "Menambah relawan untuk mencatat waktu tempuh di tikungan itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Titik macet yang tercatat menjadi bahan untuk merevisi peta jalur dan letak rambu. Mengulang di jalur yang sama tidak menghilangkan penyebab macetnya, dan catatan tambahan belum mengubah apa pun di lapangan.",
+        "evidence_quote": "Hasilnya menjadi masukan untuk merevisi peta jalur dan penempatan rambu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Model machine learning sedang dikembangkan untuk nowcasting. Kebutuhan mana yang paling sesuai dengan kemampuannya?",
+        "options": [
+          "Menaksir hari terjadinya gempa di sesar terdekat",
+          "Menaksir hujan di satu kecamatan untuk satu jam lagi",
+          "Menaksir hujan di satu provinsi untuk tiga hari lagi",
+          "Menaksir awal musim hujan untuk tahun depan"
+        ],
+        "answer_index": 1,
+        "explanation": "Nowcasting berarti prakiraan sangat pendek: 1 sampai 2 jam ke depan dengan resolusi 1 km. Untuk gempa, AI membantu memilah sinyal dari derau industri, dan itu berbeda dari meramalkan harinya.",
+        "evidence_quote": "dapat memprediksi hujan 1 sampai 2 jam ke depan dengan resolusi 1 km",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kota memasang ribuan sensor murah di sungai, lereng, dan atap rumah. Setahun kemudian, datanya mengalir setiap detik, tetapi petugas masih sulit memakainya. Pekerjaan mana yang paling perlu ditambah?",
+        "options": [
+          "Memilah data dan merawat sensornya",
+          "Menambah jumlah sensor di tiap lokasi",
+          "Mengganti LoRa dengan jaringan satelit",
+          "Mempercepat pengiriman data dari tiap sensor"
+        ],
+        "answer_index": 0,
+        "explanation": "Tantangan sensor masif ada pada kurasi data dan daya tahan alat. Datanya sudah datang setiap detik, jadi pengiriman yang lebih cepat atau sensor tambahan hanya menambah tumpukan yang harus dipilah.",
+        "evidence_quote": "Tantangannya adalah kurasi data dan daya tahan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemerintah kota ingin tahu apa yang terjadi pada arus evakuasi bila jembatan utama terendam, sebelum hal itu pernah terjadi. Teknologi mana yang paling cocok, dan apa caranya?",
+        "options": [
+          "Cell broadcast, dengan mengirim pesan ke ponsel di sekitar jembatan",
+          "Digital twin, dengan mencoba jalur lain pada replika kota",
+          "Nowcasting AI, dengan memperkirakan hujan dua jam sebelumnya",
+          "Sensor IoT, dengan mengukur tinggi air di jembatan setiap detik"
+        ],
+        "answer_index": 1,
+        "explanation": "Digital twin adalah replika virtual kota yang mensimulasikan banjir atau tsunami, sehingga jalur alternatif bisa diuji di layar. Sensor mengukur keadaan yang sedang berlangsung, sedangkan pertanyaannya tentang keadaan yang belum terjadi.",
+        "evidence_quote": "memungkinkan kamu melihat dampak skenario sebelum terjadi dan menguji jalur evakuasi alternatif di layar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap peringatan banjir di satu bantaran sungai dikirim ke seluruh ponsel kabupaten. Warga perbukitan mulai menggeser pesan itu tanpa membacanya. Perubahan mana yang paling tepat?",
+        "options": [
+          "Mengirim lebih jarang ke seluruh ponsel kabupaten",
+          "Mengirim lewat aplikasi yang harus dipasang warga",
+          "Mengirim hanya ke ponsel yang berada di area terdampak",
+          "Mengirim ke seluruh kabupaten dengan menyebut nama bantarannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Cell broadcast yang ditargetkan ke area terdampak akan mengurangi kelelahan peringatan dan meningkatkan kepatuhan. Menyebut nama bantaran tetap membuat warga perbukitan menerima pesan yang tidak menyangkut mereka.",
+        "evidence_quote": "Peringatan personal melalui cell broadcast yang hanya menargetkan ponsel di area terdampak spesifik",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}
