@@ -1,0 +1,1589 @@
+{
+  "book": "psikologi-di-balik-keputusan-finansial-kita",
+  "chapters": {
+    "content/01_kalkulator-bukan-kamu.html": [
+      {
+        "question": "Dua barang dijual dengan harga sama, tetapi salah satunya berlabel harga coret. Seorang guru matematika yakin label itu tidak akan memengaruhinya karena ia terbiasa berhitung. Apa kelemahan keyakinannya?",
+        "options": [
+          "Tahu bahwa harganya sama belum tentu menahan tarikan label itu",
+          "Label itu menarik orang yang salah menghitung potongannya",
+          "Keahlian berhitung baru berguna kalau kedua harganya berbeda",
+          "Kebiasaan berhitung membuatnya lebih mudah terpancing angka"
+        ],
+        "answer_index": 0,
+        "explanation": "Pembeli bisa paham bahwa dua harga setara secara aritmetika, lalu tangannya tetap mengambil barang yang berlabel diskon. Kemampuan menghitung ada, sedangkan keputusannya dibuat oleh manusia dengan segala keterbatasannya.",
+        "evidence_quote": "Kamu tahu, secara aritmetika, keduanya sama. Tapi tanganmu memilih yang kedua",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti memakai asumsi homo economicus untuk meramal cara orang memilih satu dari 300 paket pulsa. Ramalan mana yang akan ia buat?",
+        "options": [
+          "Orang menimbang belasan paket lalu mengambil yang memadai",
+          "Orang memeriksa paket satu per satu sampai ada yang memuaskan",
+          "Orang membandingkan paket yang harganya dekat dengan angka di iklan",
+          "Orang menimbang setiap paket lalu mengambil yang paling untung"
+        ],
+        "answer_index": 3,
+        "explanation": "Homo economicus menghitung setiap pilihan dan mengejar hasil yang paling menguntungkan. Berhenti pada paket yang memadai adalah gambaran Herbert Simon, yang memperhitungkan terbatasnya kemampuan manusia.",
+        "evidence_quote": "yang menghitung semua pilihan, membandingkan semua konsekuensi, lalu selalu memilih yang paling menguntungkan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang mencari kamar kos. Ia akan mengambil kamar pertama yang sewanya di bawah Rp900 ribu dan bisa ditempuh jalan kaki dari kantor. Dalam gagasan Simon, apa peran kedua syarat itu?",
+        "options": [
+          "Aspiration level, garis ambang yang dianggap cukup",
+          "Kesalahan sistematis, penyimpangan yang arahnya berpola",
+          "Rasionalitas global, ukuran untuk menemukan kamar terbaik",
+          "Jangkar, angka awal yang menarik penilaian berikutnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Syarat itu memisahkan kamar yang memuaskan dari yang tidak, tanpa perlu menyusun peringkat. Angka Rp900 ribu sekilas mirip jangkar, padahal di sini ia adalah batas yang ditetapkan sendiri oleh pencari kos.",
+        "evidence_quote": "Dia juga menyebut batas penilaian itu aspiration level, garis ambang yang kita anggap cukup.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu ingin menghitung lengkap semua pilihan setiap kali mengeluarkan uang, dari sabun sampai sewa rumah. Keberatan mana yang paling sejalan dengan pandangan Simon?",
+        "options": [
+          "Waktu dan tenaga berpikirnya tidak akan mencukupi",
+          "Pilihan yang terlalu cermat membuat orang cepat menyesal",
+          "Hitungan yang lengkap malah lebih sering meleset",
+          "Belanja kecil tidak tersentuh oleh jalan pintas berpikir"
+        ],
+        "answer_index": 0,
+        "explanation": "Simon menekankan batas informasi, daya ingat, dan kapasitas berhitung manusia. Menghitung semuanya dengan sempurna tidak terjangkau, sehingga orang berhenti di titik yang cukup baik.",
+        "evidence_quote": "Kita tidak punya waktu, daya ingat, dan tenaga berpikir yang cukup untuk menghitung semua pilihan secara sempurna.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap awal bulan seorang karyawan membandingkan puluhan skema pembagian gaji, lalu kelelahan dan tidak menjalankan satu pun. Perubahan mana yang meniru cara pemain catur?",
+        "options": [
+          "Menunda pembagian gaji sampai skema terbaiknya ditemukan",
+          "Memeriksa beberapa skema, lalu menjalankan yang memadai",
+          "Memeriksa seluruh skema sekali, lalu memakainya bertahun-tahun",
+          "Memakai program yang menghitung setiap kemungkinan skema"
+        ],
+        "answer_index": 1,
+        "explanation": "Pemain catur memangkas jumlah variasi yang ia periksa dan mencari langkah yang baik. Memeriksa seluruh kemungkinan, sekali atau dengan bantuan program, mengulang masalah yang membuat mesin catur kewalahan.",
+        "evidence_quote": "Untuk gajimu, alokasi yang cukup baik, bisa dijalankan, dan tidak membuatmu kelelahan berpikir setiap tanggal satu sudah memadai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengunjung toko A salah menaksir harga dengan arah yang acak. Pengunjung toko B salah menaksir ke arah yang sama setiap kali melihat angka besar lebih dulu. Toko mana yang menggambarkan kesalahan akibat heuristik?",
+        "options": [
+          "Toko B, karena pengunjungnya kurang pandai berhitung",
+          "Toko B, karena arah melesetnya bisa diperkirakan",
+          "Toko A, karena jalan pintas memberi hasil yang acak",
+          "Toko A, karena tiap orang punya jalan pintas sendiri"
+        ],
+        "answer_index": 1,
+        "explanation": "Tversky dan Kahneman menunjukkan bahwa heuristik dapat menyimpang secara sistematis. Arah yang seragam di toko B cocok dengan pola itu, dan karena berpola, kesalahannya bisa dipelajari. Kemampuan berhitung pengunjung tidak menjadi penyebabnya.",
+        "evidence_quote": "Kesalahannya berpola, sehingga bisa dipelajari dan diprediksi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam eksperimen tentang persentase negara Afrika di PBB, peserta melihat putaran roda keberuntungan sebelum menebak. Apa gunanya memakai roda, dibanding menunjukkan taksiran seorang ahli?",
+        "options": [
+          "Tiap peserta memperoleh angka awal yang berlainan",
+          "Angka awalnya jadi lebih mudah diingat oleh peserta",
+          "Tebakan peserta menyebar merata dari kecil ke besar",
+          "Angka awalnya jelas tidak memuat petunjuk jawaban"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalau angka itu datang dari ahli, wajar peserta mengikutinya. Roda menghasilkan angka acak, sehingga tarikan pada tebakan memperlihatkan jalan pintas yang memakai informasi tanpa memeriksa relevansinya.",
+        "evidence_quote": "Ia langsung memakai informasi yang tersedia tanpa menanyakan apakah informasi itu relevan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kelompok yang melihat roda berhenti di angka 10 menebak dengan median 25. Kelompok yang melihat angka 65 menebak dengan median 45. Bacaan mana yang sesuai dengan data itu?",
+        "options": [
+          "Tebakan bergerak menjauhi angka roda yang terlihat",
+          "Tebakan mengikuti angka roda dengan selisih yang tetap",
+          "Tebakan tertarik ke arah angka roda tanpa menyamainya",
+          "Tebakan yang lebih tinggi terbukti lebih akurat"
+        ],
+        "answer_index": 2,
+        "explanation": "Median 25 berada di atas 10 dengan selisih 15, sedangkan 45 berada di bawah 65 dengan selisih 20. Kelompok yang melihat angka besar menebak jauh lebih tinggi, jadi arahnya mengikuti roda walau angkanya tidak disalin.",
+        "evidence_quote": "Kelompok yang melihat roda berhenti di angka 10 memberi perkiraan median 25, sementara kelompok yang melihat angka 65 memberi perkiraan median 45.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Panitia lomba menaksir jumlah kelereng khawatir peserta terpengaruh sebuah angka acak di spanduk. Mereka lalu menjanjikan hadiah besar bagi taksiran paling tepat. Apa yang bisa diperkirakan dari temuan Tversky dan Kahneman?",
+        "options": [
+          "Taksiran makin dekat ke angka di spanduk karena peserta tegang",
+          "Taksiran menjauhi angka di spanduk karena peserta waspada",
+          "Taksiran tetap condong ke angka di spanduk",
+          "Taksiran lepas dari angka di spanduk karena peserta lebih teliti"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam eksperimen roda, janji hadiah bagi tebakan paling akurat tidak mengurangi efek jangkar. Kemauan untuk teliti saja belum cukup untuk melepaskan tebakan dari angka yang dilihat lebih dulu.",
+        "evidence_quote": "Janji hadiah bagi tebakan paling akurat tidak mengurangi efek jangkar itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat hal terjadi di sebuah pameran wisata. Mana yang cara kerjanya paling mirip dengan angka roda keberuntungan pada tebakan peserta?",
+        "options": [
+          "Tulisan \"sisa 3 kursi\" membuat orang takut kehabisan",
+          "Paket Rp4 juta dibayar dengan kartu sehingga tak terasa mahal",
+          "Antrean 50 orang di satu gerai membuat paketnya dikira bagus",
+          "Spanduk \"dari Rp9 juta\" dibaca sebelum brosur paketnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Spanduk itu menyodorkan angka awal sebelum pengunjung sempat menimbang isi paket, sama seperti roda yang dilihat sebelum menebak. Tiga kejadian lain memengaruhi orang lewat keramaian, cara bayar, dan rasa takut, tanpa menyodorkan harga awal sebagai pembanding.",
+        "evidence_quote": "semuanya bekerja persis seperti roda keberuntungan, dengan menyodorkan angka awal sebelum kamu sempat menimbang",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_dua-sistem-di-balik-keputusan-uang.html": [
+      {
+        "question": "Sebuah buku dan pembatasnya dijual Rp22.000. Bukunya Rp20.000 lebih mahal daripada pembatasnya. Berapa harga pembatasnya?",
+        "options": [
+          "Rp500",
+          "Rp2.000",
+          "Rp1.000",
+          "Rp1.100"
+        ],
+        "answer_index": 2,
+        "explanation": "Kalau pembatasnya Rp1.000, bukunya Rp21.000 dan jumlahnya pas Rp22.000. Angka Rp2.000 datang paling cepat, padahal bukunya jadi Rp22.000 dan totalnya Rp24.000. Memeriksa jumlahnya adalah kerja Sistem 2.",
+        "evidence_quote": "Kalau bolanya seratus rupiah dan pemukul harus Rp1.000 lebih mahal, pemukulnya Rp1.100, dan totalnya jadi Rp1.200, padahal soalnya menyebut Rp1.100.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Teka-teki pemukul dan bola berbahaya karena jawaban pertamanya terasa pas. Hitungan mana yang paling mungkin menjebak dengan cara yang sama?",
+        "options": [
+          "Hasil kali 17 dan 24 yang dicari tanpa alat hitung",
+          "Harga dua bungkus roti kalau sebungkusnya Rp7.000",
+          "Bagian tiap orang dari tagihan Rp347.000 untuk sembilan orang",
+          "Total potongan dari diskon 50%, lalu 20% lagi dari sisanya"
+        ],
+        "answer_index": 3,
+        "explanation": "Angka 70% langsung muncul dan terasa cocok, padahal 20% dari separuh harga hanya 10%, jadi totalnya 60%. Harga dua roti terjawab cepat dan tepat, sedangkan dua hitungan lain tidak memanggil jawaban kilat yang menarik.",
+        "evidence_quote": "ciri khas teka-teki mudah ini adalah ia memanggil sebuah jawaban yang intuitif, menarik, dan salah",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kegiatan mana yang paling mungkin ditangani Sistem 1, meski melibatkan angka?",
+        "options": [
+          "Menyebut hasil dua kali lima saat ditanya",
+          "Mencocokkan potongan gaji dengan slip bulan lalu",
+          "Membagi tagihan makan bertujuh beserta pajaknya",
+          "Menghitung ongkos kirim dari tiga jasa pengiriman"
+        ],
+        "answer_index": 0,
+        "explanation": "Perkalian yang sudah akrab muncul tanpa usaha, sama seperti menjawab dua kali tiga. Ada tidaknya angka tidak menjadi penentu. Yang membedakan adalah perlu tidaknya perhatian untuk mengerjakannya.",
+        "evidence_quote": "menjawab dua kali tiga sebelum kamu sempat menghitung",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang akuntan yang ahli berhitung mencentang tambahan garansi di halaman pembayaran tanpa membaca biayanya. Sifat mana yang paling menjelaskan kejadian itu?",
+        "options": [
+          "Sistem 1 biasanya memeriksa, tetapi lelah setelah bekerja seharian",
+          "Sistem 2 mampu memeriksa, tetapi enggan bergerak tanpa dipaksa",
+          "Sistem 1 mampu memeriksa, tetapi terlalu lambat untuk belanja daring",
+          "Sistem 2 mampu memeriksa, tetapi hanya untuk bidang keahliannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kemampuan menghitung dan memeriksa ada pada Sistem 2, dan sistem itu malas. Keahlian si akuntan tidak terpakai selama tidak ada yang membangunkannya. Sistem 1 selalu aktif dan tidak bertugas memeriksa.",
+        "evidence_quote": "Ia mampu menghitung, memeriksa, dan menahan impuls, tapi sayangnya ia malas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di akhir bulan seseorang kaget karena parkir, camilan, dan minuman dingin menghabiskan Rp900 ribu. Ia tidak ingat pernah merencanakannya. Bagaimana dua sistem menjelaskannya?",
+        "options": [
+          "Sistem 2 menimbang tiap belanja, lalu lupa menjumlahkannya",
+          "Belanja murah dan akrab lolos tanpa melibatkan Sistem 2",
+          "Sistem 1 menjaga belanja besar, lalu melepas belanja kecil",
+          "Sistem 2 menganggap belanja kecil layak, lalu menyetujuinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada pembelian kecil yang familiar, Sistem 2 sedang sibuk atau malas, sehingga Sistem 1 yang memutuskan. Tidak ada penimbangan yang terjadi, jadi tidak ada persetujuan sadar yang bisa dilupakan.",
+        "evidence_quote": "Nominalnya kecil, situasinya familiar, dan Sistem 2 sedang sibuk atau sedang malas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang tenaga penjual membacakan banyak angka dengan cepat, lalu meminta keputusan saat itu juga. Mengapa pembelian besar seperti ini tetap rentan keliru?",
+        "options": [
+          "Sistem 2 menghitung terlalu cepat supaya bisa menyusul",
+          "Jawaban Sistem 1 sudah jadi sebelum hitungan dimulai",
+          "Sistem 1 berhenti memberi jawaban saat nominalnya besar",
+          "Sistem 2 menyukai angka sehingga lebih mudah setuju"
+        ],
+        "answer_index": 1,
+        "explanation": "Besarnya nominal tidak otomatis membangunkan Sistem 2. Angka yang berputar cepat lebih dulu dijawab oleh Sistem 1, sedangkan penghitungan yang teliti belum sempat berjalan.",
+        "evidence_quote": "jawaban cepat dari Sistem 1 sudah tertulis sebelum Sistem 2 sempat membuka kalkulatornya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sering kebobolan belanja daring sepulang kerja, padahal ia ingin berhemat. Ia lalu bertekad menahan diri lebih kuat. Apa kelemahan rencananya?",
+        "options": [
+          "Rencana itu menuntut Sistem 2 siaga sepanjang hari",
+          "Rencana itu membuat Sistem 1 berhenti memberi jawaban",
+          "Rencana itu belum dilandasi niat berhemat yang sungguhan",
+          "Rencana itu menyerahkan tugas berjaga kepada Sistem 1"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang yang tampak tidak disiplin biasanya sudah punya niat. Yang tidak realistis adalah berharap Sistem 2 yang lelah tetap berjaga dua puluh empat jam, jadi menambah tekad mengulang harapan yang sama.",
+        "evidence_quote": "ia berharap Sistem 2 yang lelah itu siap berjaga dua puluh empat jam, dan itu harapan yang tidak realistis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andaikan setiap tindakan harus melewati Sistem 2 lebih dulu. Akibat mana yang paling mungkin muncul?",
+        "options": [
+          "Jawaban kilat yang keliru muncul lebih sering",
+          "Hitungan rumit terasa ringan karena sering dilatih",
+          "Kegiatan sederhana sehari-hari ikut tersendat",
+          "Keputusan besar beralih ke tangan Sistem 1"
+        ],
+        "answer_index": 2,
+        "explanation": "Sistem 1 mengurus hal rutin seperti memperkirakan jarak langkah. Tanpa bantuannya kamu akan terus berhenti untuk menghitung ulang. Ia baru menimbulkan kesalahan di wilayah yang tidak ia kuasai, seperti matematika cicilan.",
+        "evidence_quote": "Tanpanya, kamu akan berhenti setiap tiga detik untuk menghitung ulang jarak langkah, dan hidupmu terhenti.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kalau dibaca dengan kacamata dua sistem, apa kesamaan dari berbagai bias keuangan?",
+        "options": [
+          "Sistem 1 dan Sistem 2 memberi jawaban serentak",
+          "Sistem 2 menghitung dengan angka yang keliru",
+          "Pekerjaan Sistem 1 diambil oleh Sistem 2",
+          "Pekerjaan Sistem 2 diambil oleh Sistem 1"
+        ],
+        "answer_index": 3,
+        "explanation": "Setiap bias dibaca sebagai Sistem 1 yang bekerja di tempat milik Sistem 2. Salah hitung karena angka yang keliru berbeda kasusnya, sebab di sana Sistem 2 setidaknya sudah bekerja.",
+        "evidence_quote": "setiap bias yang akan kita bedah adalah Sistem 1 yang bekerja di tempat yang seharusnya milik Sistem 2",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang ingin mengurangi belanja spontan di mal. Siapa yang paling menerapkan gagasan merancang lingkungan?",
+        "options": [
+          "Yang berjanji akan menghitung ulang di tiap kasir",
+          "Yang bertekad menolak tawaran petugas di tiap gerai",
+          "Yang meninggalkan kartu belanjanya di laci rumah",
+          "Yang membaca lagi alasan berhemat sebelum berangkat"
+        ],
+        "answer_index": 2,
+        "explanation": "Kartu yang tertinggal bekerja walaupun pemiliknya sedang lelah. Janji, bacaan, dan tekad masih menunggu Sistem 2 bangun di saat yang tepat, padahal semangatnya datang dan pergi.",
+        "evidence_quote": "merancang lingkungan agar keputusan penting tidak bergantung pada semangat Sistem 2 yang datang dan pergi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_akuntansi-mental-anggaran-di-kepala.html": [
+      {
+        "question": "Jatah makan seseorang habis pada tanggal 25. Ia meminjam uang kepada temannya, padahal pos liburannya masih berisi Rp2 juta. Prinsip ekonomi mana yang ia langgar?",
+        "options": [
+          "Choice bracketing, beberapa keputusan dinilai sekaligus",
+          "Sunk cost, uang yang sudah keluar tidak dihitung lagi",
+          "Fungibility, tiap rupiah senilai dengan rupiah lainnya",
+          "Windfall, uang kejutan berdiri di luar uang yang rutin"
+        ],
+        "answer_index": 2,
+        "explanation": "Rp1 di pos liburan bernilai sama dengan Rp1 di pos makan, jadi uang itu bisa saling mengganti. Label di kepala membuat pos liburan terasa terlarang. Tidak ada biaya hangus maupun uang kejutan dalam kejadian ini.",
+        "evidence_quote": "sehingga satu rupiah di dompet nilainya sama dengan satu rupiah di saku belakang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua pedagang bazar sama-sama membawa pulang Rp900 ribu. Yang satu berharap Rp700 ribu dan merasa untung. Yang lain berharap Rp1,2 juta dan merasa rugi. Apa yang menjelaskan perbedaan itu?",
+        "options": [
+          "Hasil yang sama dinilai lewat kerangka yang berbeda",
+          "Hasil yang sama masuk ke pos anggaran yang berbeda",
+          "Akun hasil dagangnya ditinjau pada waktu yang berbeda",
+          "Uangnya datang dari kategori penghasilan yang berbeda"
+        ],
+        "answer_index": 0,
+        "explanation": "Komponen pertama akuntansi mental menyangkut cara hasil dipersepsikan dan dievaluasi. Harapan masing-masing menjadi kerangka yang menentukan apakah Rp900 ribu tercatat sebagai untung atau rugi. Pos, waktu tinjauan, dan asal uangnya tidak berbeda.",
+        "evidence_quote": "Untung dan rugi selalu dicatat lewat kerangka yang sedang kita pegang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam seminggu sebuah lapak rugi tiga hari dan untung empat hari, dengan total untung Rp200 ribu. Pemiliknya beralih dari menilai hasil per hari menjadi per minggu. Apa yang berubah dalam pembukuan di kepalanya?",
+        "options": [
+          "Rugi harian berubah menjadi biaya yang sudah tenggelam",
+          "Rugi harian tetap tercatat sebagai tiga hasil terpisah",
+          "Rugi harian melebur ke dalam satu hasil yang untung",
+          "Rugi harian berpindah ke pos anggaran yang lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Choice bracketing menyangkut seberapa luas beberapa keputusan digabungkan dalam satu evaluasi. Dengan tinjauan mingguan, tujuh hari dibaca sebagai satu hasil, yaitu untung Rp200 ribu. Uangnya sendiri tidak berubah.",
+        "evidence_quote": "yaitu seberapa luas beberapa keputusan digabungkan dalam satu kali evaluasi",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang menandai sebagian simpanannya sebagai \"dana sekolah adik\" dan tidak mau menyentuhnya untuk hal lain. Lapis pelabelan mana yang sedang bekerja?",
+        "options": [
+          "Kekayaan yang dialokasikan ke akun",
+          "Penghasilan yang dipilah menurut kategori",
+          "Keputusan yang digabung dalam satu evaluasi",
+          "Pengeluaran yang dikelompokkan ke anggaran"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang diberi label adalah uang yang sudah dimiliki dan disimpan, jadi termasuk lapis kekayaan, serupa dana pensiun. Lapis anggaran mengelompokkan uang yang dibelanjakan, dan lapis penghasilan melihat dari mana uang datang.",
+        "evidence_quote": "Kekayaan dialokasikan ke dalam akun-akun, misalnya rekening, dana pensiun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menang lomba foto dan menghabiskan hadiahnya Rp750 ribu dalam dua hari. Gajinya sendiri ia belanjakan dengan hati-hati. Apa yang membuat uang lomba begitu cepat habis?",
+        "options": [
+          "Uang itu masuk akun simpanan yang jarang ditinjau",
+          "Jumlahnya terlalu kecil untuk masuk anggaran",
+          "Uang itu dicatat sebagai uang muka gaji berikutnya",
+          "Belum ada kewajiban yang menunggu uang itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Hadiah lomba masuk kategori windfall, uang kejutan yang belum ditagih siapa pun. Gaji masuk kategori reguler yang sudah diantre kewajiban. Pembedanya label, sebab uang gaji dengan jumlah yang sama akan diperlakukan lebih ketat.",
+        "evidence_quote": "Bonus masuk kategori windfall, uang kejutan yang belum ditagih siapa pun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Honor menulis yang dulu terasa sebagai kejutan kini datang tiap tanggal 10 dan dipakai membayar listrik. Kalau labelnya ikut berubah, apa yang bisa diperkirakan?",
+        "options": [
+          "Honor jadi uang reguler dan dibelanjakan lebih longgar",
+          "Honor jadi uang windfall dan dibelanjakan lebih longgar",
+          "Honor jadi uang windfall dan dibelanjakan lebih hati-hati",
+          "Honor jadi uang reguler dan dibelanjakan lebih hati-hati"
+        ],
+        "answer_index": 3,
+        "explanation": "Uang yang datang teratur dan sudah ditunggu tagihan cocok dengan kategori reguler. Kategori itu penuh kewajiban, sehingga perlakuannya lebih ketat daripada uang kejutan. Asal uangnya tetap sama, hanya labelnya yang berpindah.",
+        "evidence_quote": "Gaji masuk kategori reguler, penuh kewajiban yang sudah antre menunggu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang pertama kehilangan uang tunai Rp150 ribu sebelum membeli tiket teater seharga Rp150 ribu. Orang kedua kehilangan tiket yang sudah ia beli dengan harga sama. Kalau masing-masing membeli tiket, berapa biaya menonton yang terasa di akun pertunjukannya?",
+        "options": [
+          "Rp300 ribu bagi yang pertama, Rp150 ribu bagi yang kedua",
+          "Rp150 ribu bagi yang pertama, Rp150 ribu bagi yang kedua",
+          "Rp300 ribu bagi yang pertama, Rp300 ribu bagi yang kedua",
+          "Rp150 ribu bagi yang pertama, Rp300 ribu bagi yang kedua"
+        ],
+        "answer_index": 3,
+        "explanation": "Uang tunai yang hilang dicatat ke akun umum, jadi menonton tetap terasa Rp150 ribu. Tiket yang hilang sudah masuk akun pertunjukan, lalu tiket baru menambahnya menjadi Rp300 ribu. Secara hitungan, total kehilangan mereka sama.",
+        "evidence_quote": "Kehilangan tiket langsung dibukukan ke akun pertunjukan yang sama, sehingga satu pementasan terasa harganya 20 dolar",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebanyak 88 persen peserta mau membeli tiket setelah kehilangan 10 dolar tunai, dan hanya 46 persen setelah kehilangan tiket 10 dolar. Hasil apa yang diharapkan kalau orang menganggap semua uang setara?",
+        "options": [
+          "Lebih sedikit pembeli pada situasi uang hilang",
+          "Persentase pembeli di dua situasi itu kurang lebih sama",
+          "Lebih banyak pembeli pada situasi tiket hilang",
+          "Selisih persentasenya melebar karena harga ikut dihitung"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada dua situasi itu orang kehilangan nilai 10 dolar dan memerlukan 10 dolar lagi untuk menonton. Tanpa label akun, tidak ada alasan untuk memutuskan secara berbeda. Jarak 88 dan 46 persen memperlihatkan kerja labelnya.",
+        "evidence_quote": "Dalam keduanya kamu kehilangan nilai 10 dolar dan butuh 10 dolar lagi untuk menonton.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sudah melunasi kelas melukis sepuluh sore dan uangnya tidak bisa kembali. Setelah tiga kali ia bosan dan ingin memakai sorenya untuk beristirahat. Pertimbangan mana yang layak dipakai, menurut gagasan sunk cost?",
+        "options": [
+          "Kerugian yang tercatat bila kelas itu tidak dihabiskan",
+          "Manfaat sore itu bila dipakai melukis atau beristirahat",
+          "Biaya tujuh sore tersisa yang sudah telanjur dibayar",
+          "Harga per pertemuan yang hangus bila ia berhenti datang"
+        ],
+        "answer_index": 1,
+        "explanation": "Biaya kelas sudah tenggelam sejak dibayar, dan besarnya sama entah ia datang atau tidak. Menghitung sisa pertemuan atau uang hangus berarti memasukkan biaya itu lagi, seperti orang yang menembus badai demi tiketnya.",
+        "evidence_quote": "biaya yang sudah tenggelam dan seharusnya tidak lagi dihitung dalam keputusan apa pun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang membeli pelantang telinga dengan kartu kredit pada tanggal 3, dan tagihannya datang pada tanggal 28. Dari sisi pembukuan di kepala, apa yang dilakukan kartu itu?",
+        "options": [
+          "Memisahkan saat menikmati dari saat kehilangan uang",
+          "Mengubah uang yang keluar menjadi biaya yang sudah tenggelam",
+          "Menggabungkan beberapa belanja dalam satu kali tinjauan",
+          "Memindahkan belanja dari pos kebutuhan ke pos kejutan"
+        ],
+        "answer_index": 0,
+        "explanation": "Barang dinikmati sekarang dan uang berkurang berpekan-pekan kemudian, sehingga keduanya tidak tercatat bersamaan. Itu sebabnya Thaler menyebut kartu kredit mungkin alat pemisah terbaik. Pos belanjanya sendiri tidak berubah.",
+        "evidence_quote": "Ia memisahkan momen menikmati barang dari momen kehilangan uang.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/04_rasa-sakit-membayar.html": [
+      {
+        "question": "Dua orang bermain gim di warnet dengan tarif dan lama bermain yang sama. Layar pertama menampilkan tagihan yang terus naik, layar kedua tidak. Apa yang bisa diperkirakan?",
+        "options": [
+          "Pemain pertama lebih tenang karena biayanya jelas",
+          "Pemain kedua kurang menikmati karena biayanya samar",
+          "Pemain pertama kurang menikmati permainannya",
+          "Kenikmatan mereka setara karena tarifnya sama"
+        ],
+        "answer_index": 2,
+        "explanation": "Tagihan yang terus terlihat bekerja seperti argometer taksi, yaitu membuat catatan rasa sakit terus berbunyi selama konsumsi. Tarif yang sama tidak menjamin rasa yang sama, sebab yang berbeda adalah dengungan pembukuannya.",
+        "evidence_quote": "Dering argometer taksi mengurangi kenikmatan perjalananmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua kali makan malam di restoran menghabiskan jumlah yang sama dan dibayar dengan cara yang sama. Membayar setelah hidangan yang lezat terasa lebih ringan daripada setelah hidangan yang hambar. Hubungan mana yang terlihat di sini?",
+        "options": [
+          "Rasa sakit membayar menurunkan kenikmatan konsumsi",
+          "Pembayaran di muka menutup catatan rasa sakit lebih awal",
+          "Alat bayar yang samar meredam rasa sakit membayar",
+          "Kenikmatan konsumsi melembutkan rasa sakit membayar"
+        ],
+        "answer_index": 3,
+        "explanation": "Dua catatan di kepala saling memengaruhi dua arah. Di sini arahnya dari kenikmatan ke rasa sakit. Arah sebaliknya terjadi kalau tagihan yang terbayang membuat makanannya terasa kurang nikmat, sedangkan cara dan waktu bayarnya sama.",
+        "evidence_quote": "kenikmatan konsumsi bisa melembutkan rasa sakit membayar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengelola taman bermain ingin pengunjung menikmati wahana seolah-olah gratis, tanpa menurunkan total harga. Cara mana yang paling cocok dengan gagasan double-entry?",
+        "options": [
+          "Tiap wahana dibayar tunai di pintu masuknya",
+          "Tiap wahana dicatat, lalu ditagih saat pulang",
+          "Biaya wahana muncul bertahap di gelang pengunjung",
+          "Tiket terusan dilunasi dua minggu sebelum datang"
+        ],
+        "answer_index": 3,
+        "explanation": "Biaya yang lunas lebih dulu menutup catatan rasa sakit, jadi tidak ada tagihan yang berbunyi saat wahana dinikmati. Menagih saat pulang membiarkan catatan itu terbuka sepanjang hari.",
+        "evidence_quote": "konsumsi yang sudah dibayar dapat dinikmati seolah-olah gratis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko roti mengganti pembayaran tunai dengan fitur bayar nanti. Dalam istilah coupling, apa yang terjadi pada pembelinya?",
+        "options": [
+          "Ikatan belanja dan bayar mengencang, rasa sakitnya menguat",
+          "Ikatan belanja dan bayar melonggar, rasa sakitnya melemah",
+          "Ikatan belanja dan bayar mengencang, rasa sakitnya melemah",
+          "Ikatan belanja dan bayar melonggar, rasa sakitnya menguat"
+        ],
+        "answer_index": 1,
+        "explanation": "Coupling adalah ikatan antara konsumsi dan pembayaran. Uang tunai membuatnya ketat karena keduanya terjadi bersamaan. Begitu momen bayar dipisah dari momen belanja, ikatan itu melonggar dan rasa sakitnya ikut melemah.",
+        "evidence_quote": "cenderung melemahkan coupling, ikatan antara konsumsi dan pembayaran, sementara uang tunai menghasilkan ikatan yang ketat",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Banyak toko rela menyerahkan beberapa persen pendapatannya kepada perusahaan kartu. Dalam pembahasan Thaler, kerelaan itu menjadi petunjuk tentang apa?",
+        "options": [
+          "Kartu mengubah perilaku belanja pembeli",
+          "Kartu menggeser pembeli dari toko pesaing",
+          "Kartu mempercepat uang masuk ke toko",
+          "Kartu menekan ongkos kasir di toko"
+        ],
+        "answer_index": 0,
+        "explanation": "Penalarannya begini: kalau kartu tidak mengubah cara orang berbelanja, pedagang tidak punya alasan menanggung biaya sebesar itu. Jadi biaya yang dibayar toko dibaca sebagai petunjuk adanya pengaruh pada pembeli.",
+        "evidence_quote": "Kalau kartu tidak mengubah perilaku belanja, tidak ada pedagang yang mau membayar harga sebesar itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah artikel menulis bahwa memasang isyarat kartu kredit di toko menaikkan belanja sampai 200%, dengan mengutip Feinberg (1986). Koreksi mana yang paling tepat?",
+        "options": [
+          "Arah temuannya boleh dikutip, angkanya masih diperdebatkan",
+          "Angkanya kuat karena berasal dari empat eksperimen dan studi lapangan",
+          "Temuannya gugur karena replikasi tahun 1990 tidak menemukan efek",
+          "Temuannya hanya menyangkut donasi, sedangkan belanja belum diuji"
+        ],
+        "answer_index": 0,
+        "explanation": "Replikasi Hunt dkk. tidak menemukan efek utama, sehingga angka awal perlu dibaca sebagai arah temuan. Angka 200% itu pun menyangkut kesediaan membayar yang hipotetis. Temuannya tidak langsung gugur, sebab temuan yang lebih modern dan berdata lebih besar bergerak ke arah yang sama.",
+        "evidence_quote": "sebaiknya dibaca sebagai arah temuan dari studi-studi awal yang kontroversial",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Separuh peserta sebuah acara menerima uang tunai Rp200 ribu, separuh lagi kartu hadiah senilai Rp200 ribu. Keduanya berlaku di toko yang sama. Siapa yang cenderung rela berbelanja lebih banyak, dan mengapa?",
+        "options": [
+          "Pemegang kartu, karena nilai kartunya lekas berkurang",
+          "Pemegang tunai, karena jumlah uangnya lebih mudah dihitung",
+          "Pemegang kartu, karena arus uang keluarnya lebih kabur",
+          "Pemegang tunai, karena uangnya lepas sekali serah di kasir"
+        ],
+        "answer_index": 2,
+        "explanation": "Raghubir dan Srivastava menjelaskannya lewat transparansi pembayaran. Uang tunai terlihat menyusut, sehingga orang lebih enggan melepasnya. Mudah dihitung justru termasuk ciri yang menahan belanja.",
+        "evidence_quote": "Semakin transparan arus uang yang keluar, semakin besar rasa enggan untuk belanja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang memegang dua kartu hadiah senilai sama. Yang satu ia beli sendiri, yang lain kado ulang tahun. Mengapa kartu kado lebih rawan dihabiskan tanpa pikir panjang?",
+        "options": [
+          "Di kepalanya, catatan biaya kartu itu masih terbuka",
+          "Kartu kado menyatukan saat belanja dan saat membayar",
+          "Di kepalanya, isi kartu itu sudah berlabel hadiah",
+          "Kartu kado memperlihatkan arus uangnya lebih jelas"
+        ],
+        "answer_index": 2,
+        "explanation": "Kartu apa pun sudah mengaburkan arus uang. Pada kado, ada lapisan tambahan berupa label hadiah atau bonus, sehingga menghabiskannya terasa tidak serius. Arus uang yang jelas justru akan menahan belanja.",
+        "evidence_quote": "karena secara mental uang itu sudah tercatat sebagai \"hadiah\" atau \"bonus\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dompet digital, poin loyalitas, dan cashback bentuknya berbeda-beda. Pengaruh apa yang sama-sama mereka punya pada pembeli?",
+        "options": [
+          "Menampilkan arus uang keluar dengan lebih terperinci",
+          "Membuat pengeluaran kurang terasa saat barang dinikmati",
+          "Menutup catatan biaya sebelum barangnya dinikmati",
+          "Merapatkan jarak antara menikmati barang dan membayarnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Alat-alat itu melemahkan ikatan antara kenikmatan sekarang dan rasa sakit membayar, sehingga berfungsi sebagai peredam rasa. Alatnya sendiri tidak salah. Menutup catatan biaya lebih dulu adalah ciri membayar di muka.",
+        "evidence_quote": "semuanya sama-sama melemahkan ikatan antara kenikmatan sekarang dan rasa sakit membayar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang tetap ingin memakai dompet digital, tetapi mau merasakan lagi bahwa uangnya pergi. Kebiasaan mana yang paling mendukung tujuan itu?",
+        "options": [
+          "Mengisi saldo besar sekaligus supaya jarang mengisi ulang",
+          "Menulis tangan tiap pembayaran pada hari yang sama",
+          "Mengaktifkan pembayaran otomatis untuk belanja rutinnya",
+          "Menyimpan cashback di akun yang terpisah dari saldonya"
+        ],
+        "answer_index": 1,
+        "explanation": "Mencatat dengan tangan membuat arus uang terlihat lagi, jadi transparansinya kembali tanpa harus meninggalkan dompet digital. Tiga kebiasaan lain membuat uang yang keluar makin jarang terlihat atau terpisah dari belanjanya.",
+        "evidence_quote": "menuliskan pengeluaran harian dengan tangan agar arus keluarnya terlihat lagi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_bias-masa-kini-masa-depan-selalu-kalah.html": [
+      {
+        "question": "Seseorang memilih Rp500 ribu hari ini daripada Rp600 ribu minggu depan. Untuk hadiah tahun depan, ia memilih Rp600 ribu di minggu ke-53 daripada Rp500 ribu di minggu ke-52. Apa yang ditunjukkan pilihannya?",
+        "options": [
+          "Menunggu seminggu terasa makin berat kalau waktunya makin jauh",
+          "Menunggu seminggu terasa berat ketika dimulai dari hari ini",
+          "Selisih Rp100 ribu terasa terlalu kecil untuk ditunggu",
+          "Kesabarannya sama di dua pilihan, hanya jumlah uangnya yang beda"
+        ],
+        "answer_index": 1,
+        "explanation": "Jarak dan selisihnya persis sama, hanya letaknya di waktu yang berbeda. Bobot melonjak saat salah satu momen adalah hari ini, sehingga pilihannya berbalik. Inilah preferensi yang tidak konsisten antarwaktu.",
+        "evidence_quote": "orang memberi bobot yang lebih besar pada momen yang lebih dekat, dan bobot itu makin besar begitu momen itu makin dekat",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Menunda pekerjaan (procrastination) dan berbuat terlalu cepat (preproperate) lahir dari bias yang sama. Apa yang menentukan seseorang jatuh ke yang mana?",
+        "options": [
+          "Hal yang dirasakan sekarang, biaya atau kenikmatan",
+          "Jauh dekatnya tenggat yang ia tetapkan sendiri",
+          "Kuat lemahnya niat yang ia pasang di awal",
+          "Besar kecilnya uang yang dipertaruhkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalau biayanya terasa sekarang dan manfaatnya nanti, orang cenderung menunda. Kalau kenikmatannya bisa dirasakan sekarang, orang cenderung bertindak terlalu cepat. Niat bisa kuat pada keduanya, karena masa kini tetap didahulukan.",
+        "evidence_quote": "menunda aktivitas yang biayanya terasa sekarang dan manfaatnya di masa depan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kejadian mana yang tergolong preproperate, sisi lain dari kebiasaan menunda?",
+        "options": [
+          "Pembelian jaket ditahan sampai musim promo tiba",
+          "Pendaftaran kursus bahasa bergeser terus ke bulan depan",
+          "Uang saku sebulan ludes untuk hiburan di pekan pertama",
+          "Laporan bulanan dikirim tepat pada jam terakhir"
+        ],
+        "answer_index": 2,
+        "explanation": "Preproperate berarti melakukan sesuatu terlalu cepat karena kenikmatannya ingin segera dirasakan. Kursus dan laporan adalah penundaan hal yang biayanya terasa sekarang, sedangkan menahan pembelian jaket menunjukkan kesabaran.",
+        "evidence_quote": "melakukan sesuatu terlalu cepat karena kenikmatannya ingin segera dirasakan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dengan beta 0,6 dan delta 0,99 per minggu, sebuah hadiah dinilai dari sudut hari ini. Kira-kira seberapa besar nilainya turun kalau digeser dari hari ini ke minggu depan, lalu dari minggu depan ke minggu berikutnya?",
+        "options": [
+          "Sekitar 1%, lalu sekitar 40%",
+          "Sekitar 60%, lalu sekitar 1%",
+          "Sekitar 40%, lalu sekitar 1%",
+          "Sekitar 40%, lalu sekitar 40% lagi"
+        ],
+        "answer_index": 2,
+        "explanation": "Pergeseran pertama terkena beta dan delta, 0,6 × 0,99 = 0,594, jadi turun sekitar 40%. Pergeseran kedua hanya terkena delta, jadi turun 1%. Angka 0,6 adalah nilai yang tersisa, sehingga potongannya sekitar 40%.",
+        "evidence_quote": "Tapi dari \"hari ini\" ke \"minggu depan\", penilaian langsung jatuh sekitar 40%.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang punya delta yang sama, yaitu 0,99. Beta orang pertama 0,6, sedangkan beta orang kedua 0,9. Siapa yang lebih tergoda mengambil hadiah hari ini, dan mengapa?",
+        "options": [
+          "Orang kedua, karena potongannya bertambah pada tiap minggu berikutnya",
+          "Orang pertama, karena kesabaran jangka panjangnya lebih rendah",
+          "Orang kedua, karena bobot untuk masa depannya lebih tinggi",
+          "Orang pertama, karena potongan untuk selain hari ini lebih besar"
+        ],
+        "answer_index": 3,
+        "explanation": "Beta 0,6 memotong hal selain hari ini sekitar 40%, sedangkan beta 0,9 hanya sekitar 10%. Kesabaran jangka panjang diatur oleh delta, dan delta mereka sama. Jadi perbedaannya muncul begitu hari ini ikut ditimbang.",
+        "evidence_quote": "angka beta menangani \"diskon tambahan\" yang diterapkan hanya pada semua hal selain hari ini",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang sengaja menyimpan sebagian uangnya di tempat yang sulit dicairkan, walaupun hasilnya sama dengan simpanan biasa. Dari sudut bias masa kini, apa gunanya?",
+        "options": [
+          "Godaan sesaat nanti sulit membatalkan rencananya",
+          "Uangnya terasa lebih dekat sehingga bobotnya meningkat",
+          "Potongan nilai untuk masa depan jadi terhapus dari pikirannya",
+          "Rencananya bisa disesuaikan tiap kali keadaannya berubah"
+        ],
+        "answer_index": 0,
+        "explanation": "Laibson mengibaratkan aset seperti ini dengan dongeng angsa bertelur emas. Sulitnya mengambil uang adalah inti desainnya, karena pintu tertutup bagi diri yang selalu punya alasan baru. Biasnya sendiri tidak terhapus.",
+        "evidence_quote": "Kesulitan mengakses uangmu sendiri itu adalah inti desainnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam penelitian McClure dkk., sebagian pilihan memuat hadiah yang bisa diterima segera, sebagian lagi hanya memuat hadiah tertunda. Apa yang terlihat di otak ketika ada hadiah segera?",
+        "options": [
+          "Wilayah limbik lebih aktif, prefrontal lateral tetap bekerja",
+          "Wilayah limbik lebih aktif, prefrontal lateral berhenti bekerja",
+          "Prefrontal lateral lebih aktif, wilayah limbik tetap bekerja",
+          "Prefrontal lateral dan wilayah limbik menguat sama besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Hadiah segera menambah aktivitas di wilayah limbik yang berkaitan dengan dopamin. Prefrontal lateral dan parietal posterior bekerja sama rata pada setiap pilihan antarwaktu, jadi wilayah itu tidak padam saat godaan datang.",
+        "evidence_quote": "teraktivasi lebih kuat ketika keputusan melibatkan hadiah yang tersedia segera",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang harus menyelesaikan tugas yang membosankan. Siapa yang bertindak seperti sofistikat dalam pembagian O'Donoghue dan Rabin?",
+        "options": [
+          "Yang mundur dari tugas karena merasa bukan orang yang rajin",
+          "Yang menitip uang ke teman dan merelakannya kalau ia telat",
+          "Yang menulis tekad lebih tegas setiap kali jadwalnya mundur",
+          "Yang menunda malam ini karena yakin akan mulai besok pagi"
+        ],
+        "answer_index": 1,
+        "explanation": "Sofistikat mengenali bahwa dirinya akan menunda, lalu membuat penundaan itu mahal, misalnya dengan uang yang bisa hilang. Orang yang percaya pada janji besok adalah naif, dan tekad yang lebih tegas belum mengubah biaya menundanya.",
+        "evidence_quote": "lalu merancang cara agar penundaan itu mahal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang tahu ia tidak akan tahan menyimpan voucher belanja sampai promo besar bulan depan. Karena itu, ia langsung memakainya hari ini. Temuan mana yang tergambar?",
+        "options": [
+          "Ketidaksadaran akan bias membuat orang yakin pada janjinya",
+          "Ketidaksadaran akan bias membuat orang menunda hal yang mahal",
+          "Kesadaran akan bias bisa memperparah kebiasaan menunda",
+          "Kesadaran akan bias bisa memperparah tindakan terlalu cepat"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang ini sadar akan kelemahannya, jadi ia tergolong sofistikat. Dalam model O'Donoghue dan Rabin, kesadaran mengurangi kecenderungan menunda, tetapi untuk hal yang nikmat sekarang kesadaran itu bisa membuat orang menyerah lebih dulu.",
+        "evidence_quote": "karena sofistikat tahu dirinya tak akan tahan, jadi ia menyerah lebih dulu",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah memahami bias masa kini, seseorang yakin mulai bulan ini ia akan rutin menabung. Apa yang luput dari perhitungannya?",
+        "options": [
+          "Menabung termasuk kegiatan yang manfaatnya terasa sekarang",
+          "Bias ini lebih kuat pada orang yang sudah mengenalnya",
+          "Niat menabungnya belum ia ceritakan kepada orang lain",
+          "Situasi yang memenangkan masa kini belum ia ubah"
+        ],
+        "answer_index": 3,
+        "explanation": "Menyadari bias adalah langkah pertama, dan langkah keduanya merancang situasi. Niat yang kuat, bahkan yang sudah ditulis dan diceritakan, tetap bisa gagal menjadi tindakan hari ini.",
+        "evidence_quote": "Langkah keduanya merancang situasi agar bias ini tidak lagi berkuasa penuh",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_rasa-takut-kehilangan.html": [
+      {
+        "question": "Sebuah toko ingin pembeli membawa tas sendiri. Nilai uang di balik empat pesan ini sama, yaitu Rp1.000. Berdasarkan bentuk fungsi nilai, pesan mana yang paling terasa bobotnya?",
+        "options": [
+          "Dengan tas sendiri, uangmu kembali Rp1.000",
+          "Tanpa tas sendiri, uangmu berkurang Rp1.000",
+          "Dengan tas sendiri, kamu mendapat poin Rp1.000",
+          "Dengan tas sendiri, kamu menghemat Rp1.000"
+        ],
+        "answer_index": 1,
+        "explanation": "Lereng fungsi nilai di sisi kerugian lebih curam daripada di sisi keuntungan. Pesan yang berbentuk kehilangan terasa lebih berat daripada pesan yang berbentuk perolehan, walaupun jumlahnya sama.",
+        "evidence_quote": "Sisi yang turun terbukti secara umum jauh lebih curam daripada sisi yang naik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang kehilangan Rp100 ribu saat belum rugi apa pun. Di bulan lain ia kehilangan Rp100 ribu setelah kerugiannya mencapai Rp2 juta. Apa yang diperkirakan oleh fungsi nilai?",
+        "options": [
+          "Kehilangan setelah rugi besar terasa lebih berat",
+          "Kehilangan setelah rugi besar terasa seringan untung Rp100 ribu",
+          "Kehilangan yang pertama terasa lebih berat",
+          "Beratnya setara karena jumlah uangnya sama"
+        ],
+        "answer_index": 2,
+        "explanation": "Kurvanya melengkung, sehingga tambahan rugi yang sama terasa lebih ringan ketika kerugian sudah besar. Meski melandai, lereng kerugian tetap lebih curam daripada lereng keuntungan, jadi beratnya tidak turun sampai setara dengan untung.",
+        "evidence_quote": "Kehilangan Rp100.000 pertama terasa lebih berat daripada Rp100.000 berikutnya ketika kerugianmu sudah membesar.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pilihan pertama memberi peluang 40% untuk mendapat Rp1 juta, sisanya nihil. Pilihan kedua memberi Rp350 ribu dengan pasti. Bila hasil dinilai dari rupiahnya saja, apa yang dipilih oleh penimbang dalam teori utilitas harapan?",
+        "options": [
+          "Uang pasti, karena Rp350 ribu tidak mungkin lepas",
+          "Peluang 40%, karena hasil tertimbangnya Rp400 ribu",
+          "Uang pasti, karena peluang gagalnya lebih dari separuh",
+          "Peluang 40%, karena hasil terbesarnya Rp1 juta"
+        ],
+        "answer_index": 1,
+        "explanation": "Kerangka klasik mengalikan peluang dengan nilai hasil, lalu menjumlahkannya: 40% × Rp1 juta = Rp400 ribu, di atas Rp350 ribu. Memihak yang pasti karena tidak bisa lepas adalah perilaku yang digambarkan prospect theory.",
+        "evidence_quote": "Peluang dikalikan nilai hasil, hasil-hasil dalam tiap opsi dijumlahkan, lalu opsi yang tertimbang paling berat dipilih.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemenang kuis boleh mengambil Rp850 ribu dengan pasti atau ikut undian berpeluang 90% untuk mendapat Rp1 juta. Apa yang diperkirakan oleh efek kepastian?",
+        "options": [
+          "Ia mengambil Rp850 ribu, walau nilai harapan undian lebih besar",
+          "Ia mengambil undian, sebab nilai harapannya mencapai Rp900 ribu",
+          "Ia mengambil Rp850 ribu, sebab nilai harapan undian lebih kecil",
+          "Ia mengambil undian, sebab peluang 90% terasa hampir pasti"
+        ],
+        "answer_index": 0,
+        "explanation": "Nilai harapan undian adalah 90% × Rp1 juta = Rp900 ribu, lebih besar daripada Rp850 ribu. Hasil yang hanya mungkin mendapat bobot terlalu kecil dibanding hasil yang pasti, jadi peluang 90% dihargai kurang dari hitungannya.",
+        "evidence_quote": "Manusia memberi bobot terlalu kecil pada hasil yang kejadiannya hanya mungkin",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah permainan, peserta harus memilih kehilangan Rp300 ribu dengan pasti atau melempar koin. Satu sisi koin membuatnya kehilangan Rp800 ribu, sisi lain tidak mengambil apa pun. Apa yang cenderung dipilih kebanyakan orang?",
+        "options": [
+          "Rugi pasti, sebab rata-rata ruginya lebih kecil",
+          "Lemparan koin, sebab rata-rata ruginya lebih kecil",
+          "Rugi pasti, sebab kepastian menarik di wilayah rugi",
+          "Lemparan koin, walau rata-rata ruginya lebih besar"
+        ],
+        "answer_index": 3,
+        "explanation": "Rata-rata rugi lemparan koin adalah 50% × Rp800 ribu = Rp400 ribu, lebih buruk daripada Rp300 ribu. Di wilayah rugi, orang umumnya mencari risiko demi peluang selamat. Kepastian menarik di wilayah untung, lalu berbalik di wilayah rugi.",
+        "evidence_quote": "kebanyakan orang justru menolak kepastian dan memilih melempar dadu",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sepeda statis yang tidak pernah dipakai ditawar orang dengan harga di bawah harga beli. Pemiliknya menolak dan membiarkannya menumpuk debu. Penjelasan mana yang paling sesuai dengan efek refleksi?",
+        "options": [
+          "Menjualnya terasa seperti mengambil risiko yang terlalu besar",
+          "Menahannya terasa seperti memegang keuntungan yang pasti",
+          "Menjualnya terasa seperti menunda kenikmatan memakai barang",
+          "Menahannya terasa seperti masih bisa lolos dari rugi"
+        ],
+        "answer_index": 3,
+        "explanation": "Menjual di bawah harga beli berarti menerima rugi yang pasti. Di wilayah rugi orang lebih suka menahan ketidakpastian, karena masih ada peluang ruginya tidak terjadi. Yang dihindari adalah kepastian rugi, sedangkan risikonya malah diterima.",
+        "evidence_quote": "karena menahannya terasa seperti masih menyimpan peluang lolos dari kerugian",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang kehilangan Rp200 ribu. Dengan hitungan sederhana memakai koefisien loss aversion 2,25, kira-kira keuntungan sebesar apa yang mengimbangi rasa sakitnya?",
+        "options": [
+          "Rp90 ribu",
+          "Rp225 ribu",
+          "Rp650 ribu",
+          "Rp450 ribu"
+        ],
+        "answer_index": 3,
+        "explanation": "Koefisien 2,25 berarti rugi terasa sekitar 2,25 kali lebih berat, jadi Rp200 ribu × 2,25 = Rp450 ribu. Membaginya akan menghasilkan sekitar Rp90 ribu, seolah-olah untung terasa lebih kuat daripada rugi.",
+        "evidence_quote": "kerugian harus diganjar keuntungan kira-kira dua kali lipat besarnya agar rasa sakitnya bisa dilunasi oleh rasa senang",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Estimasi tahun 1992 untuk koefisien loss aversion adalah 2,25, sedangkan rangkuman riset modern menemukan rata-rata sekitar 1,96. Bagaimana membaca perbedaan itu?",
+        "options": [
+          "Lereng rugi tetap lebih curam, hanya besarnya bergeser",
+          "Lereng rugi dan lereng untung kini hampir sama curam",
+          "Lereng rugi kini lebih landai daripada lereng untung",
+          "Lereng rugi baru lebih curam kalau koefisiennya di atas 2"
+        ],
+        "answer_index": 0,
+        "explanation": "Koefisien di atas 1 sudah berarti rugi terasa lebih berat daripada untung yang setara. Angka 1,96 masih mendekati dua kali lipat, jadi arah kesimpulannya sama. Batas untuk lereng yang seimbang adalah 1.",
+        "evidence_quote": "Lereng kerugian umumnya lebih curam, dan kerugian umumnya terasa lebih berat daripada keuntungan yang setara.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pedagang rugi di bazar pertama. Ia langsung menyewa stan dua kali lebih mahal di bazar berikutnya supaya uangnya cepat kembali. Kecenderungan mana yang perlu ia waspadai?",
+        "options": [
+          "Menghindari risiko yang sebenarnya layak diambil",
+          "Menganggap kerugian kedua lebih berat dari yang pertama",
+          "Mencari risiko agar tidak perlu mengakui rugi",
+          "Memberi bobot berlebih pada hasil yang sudah pasti"
+        ],
+        "answer_index": 2,
+        "explanation": "Saat kalah, orang tergoda memperbesar taruhan supaya kerugiannya tidak perlu diakui. Lari dari risiko yang layak adalah godaan di sisi lain, yaitu saat sedang untung. Kedua sisi itu patut dijaga dengan curiga yang sama.",
+        "evidence_quote": "saat kalah, kamu tergoda menggandakan taruhan hanya agar tidak perlu mengakui rugi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang terus gelisah karena satu pembeliannya merugi. Ia ingin mengganti satuan pengukurannya supaya rasa sakitnya tidak mendikte keputusan. Pertanyaan mana yang sesuai?",
+        "options": [
+          "Berapa untung yang kuperlukan untuk menutup kerugian ini",
+          "Berapa lama lagi nilainya kembali seperti saat kubeli",
+          "Apakah langkah ini baik bagi seluruh keuangan hidupku",
+          "Seberapa jauh harga sekarang dari harga yang kubayar"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasa sakit paling keras muncul ketika satu transaksi ditatap sendirian. Menaruhnya dalam gambaran kekayaan total mengubah pertanyaannya. Tiga pertanyaan lain masih memakai satu transaksi dan harga belinya sebagai ukuran.",
+        "evidence_quote": "Sakit kerugian paling keras ketika kamu menatap satu transaksi dalam isolasi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_menjual-pemenang-mengikuti-pengalah.html": [
+      {
+        "question": "Seorang investor butuh uang tunai dan harus melepas satu dari dua sahamnya. Saham pertama naik 20% dari harga beli, saham kedua turun 20%, dan prospek keduanya ia nilai setara. Apa yang diramalkan disposition effect?",
+        "options": [
+          "Ia melepas yang turun, karena kerugiannya ingin segera dihentikan",
+          "Ia melepas yang naik, karena untungnya bisa segera dikunci",
+          "Ia melepas yang turun, karena peluang pulihnya terasa lebih kecil",
+          "Ia melepas keduanya separuh, karena prospeknya dinilai setara"
+        ],
+        "answer_index": 1,
+        "explanation": "Disposition effect adalah kecenderungan menjual yang menang terlalu cepat dan menahan yang kalah terlalu lama. Ingin segera menghentikan kerugian adalah arah kebalikannya.",
+        "evidence_quote": "kecenderungan menahan yang kalah terlalu lama dan menjual yang menang terlalu cepat",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang investor memegang saham yang sudah lima tahun di bawah harga beli. Ia tidak lagi membaca laporan perusahaannya, tetapi menolak menjual. Apa yang ia dapat dari menunda penjualan itu?",
+        "options": [
+          "Kerugiannya masih terasa bisa dibantah",
+          "Peluang pulihnya bertambah setiap tahun ia menunggu",
+          "Kerugiannya lebih mudah ia terima sebagai fakta",
+          "Harga belinya terlupakan sehingga posisinya terasa baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Selama posisinya terbuka, kerugian masih dianggap ada di atas kertas dan masih bisa dibantah. Begitu dijual, yang tersisa adalah fakta bahwa pilihannya keliru, dan pengakuan itulah yang ia tunda.",
+        "evidence_quote": "Selama posisi rugi masih terbuka, kerugiannya masih \"di atas kertas\", masih bisa dibantah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam setahun, di sebuah akun muncul 40 saham yang untung di atas kertas dan 12 di antaranya dijual. Muncul pula 50 saham yang rugi dan 10 di antaranya dijual. Berapa rasio PGR (proporsi untung direalisasi) terhadap PLR (proporsi rugi direalisasi)?",
+        "options": [
+          "1,5, dari 30% dibagi 20%",
+          "1,2, dari 12 dibagi 10",
+          "0,8, dari 40 dibagi 50",
+          "0,67, dari 20% dibagi 30%"
+        ],
+        "answer_index": 0,
+        "explanation": "PGR adalah 12 dari 40 atau 30%, dan PLR adalah 10 dari 50 atau 20%, sehingga rasionya 1,5. Membagi 12 dengan 10 hanya membandingkan jumlah penjualan, padahal kelompok untung dan ruginya berbeda besar.",
+        "evidence_quote": "dari seluruh keuntungan di atas kertas yang muncul di akun, berapa bagian yang akhirnya dijadikan uang",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam data Odean dari 10.000 akun, rasio realisasi untung terhadap realisasi rugi sedikit di atas 1,5. Pembacaan mana yang tepat?",
+        "options": [
+          "Lebih dari separuh saham yang naik dijual dalam setahun",
+          "Saham yang naik memberi hasil 1,5 kali lipat setelah dijual",
+          "Saham yang naik lebih mungkin dijual daripada saham yang turun",
+          "Saham yang naik lebih banyak jumlahnya daripada saham yang turun"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasio itu membandingkan peluang dijual: saham yang sedang naik berpeluang lebih dari 50 persen lebih besar untuk dilepas. Angka itu tidak berbicara tentang jumlah saham, besarnya keuntungan, atau porsi mutlak yang dijual.",
+        "evidence_quote": "peluang saham yang sedang naik nilai untuk dijual lebih dari 50 persen lebih besar daripada peluang saham yang sedang turun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Misalkan di suatu negara kerugian saham yang direalisasikan boleh mengurangi pajak atas keuntungan. Seorang investor hanya ingin menekan pajaknya. Pola mana yang cocok dengan tujuan itu?",
+        "options": [
+          "Menahan yang untung dan yang rugi sampai semuanya kembali hijau",
+          "Merealisasikan yang rugi lebih banyak dan menahan yang untung",
+          "Merealisasikan yang untung lebih banyak dan menahan yang rugi",
+          "Merealisasikan yang untung dan yang rugi dalam porsi yang sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Dengan aturan seperti itu, kerugian baru berguna setelah direalisasikan. Investor dalam data Odean melakukan kebalikannya, dan mereka cenderung kurang memperhatikan konsekuensi pajak.",
+        "evidence_quote": "sehingga strategi yang optimal secara pajak justru kebalikan dari yang dilakukan investor",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat investor memegang saham yang sama-sama turun 15% dari harga beli. Alasan siapa yang paling mencerminkan disposition effect?",
+        "options": [
+          "\"Kujual, soalnya alasanku membelinya dulu sudah tidak berlaku\"",
+          "\"Kutahan, soalnya kalau dijual berarti aku resmi salah pilih\"",
+          "\"Kutahan, soalnya rencana tertulisku memang sepuluh tahun\"",
+          "\"Kujual, soalnya ruginya bisa kupakai untuk mengurangi pajak\""
+        ],
+        "answer_index": 1,
+        "explanation": "Ciri bias ini adalah menahan yang merah demi menghindari pengakuan bahwa pilihannya keliru. Menahan karena rencana yang sudah ditulis sejak awal punya dasar lain, walau tindakannya terlihat sama.",
+        "evidence_quote": "Menjual saham yang rugi memberi kebalikannya, semacam pengakuan tertulis bahwa pilihanmu keliru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang investor melepas saham yang baru naik 5%, padahal semua alasannya membeli masih berlaku. Selain uang, apa yang ia peroleh dari penjualan itu?",
+        "options": [
+          "Alasan untuk lebih jarang memeriksa isi portofolionya",
+          "Kepastian bahwa kenaikan harganya sudah mencapai puncak",
+          "Tanda yang jelas dan selesai bahwa pilihannya dulu tepat",
+          "Perlindungan dari kerugian pada saham lain yang ia pegang"
+        ],
+        "answer_index": 2,
+        "explanation": "Menjual saham yang naik ibarat menerima struk atas keputusan yang benar: cepat, jelas, dan rasanya selesai. Struk itu menilai pilihan yang sudah lewat dan tidak menjamin bahwa kenaikannya sudah berakhir.",
+        "evidence_quote": "Menjual saham yang naik memberi kamu struk atas keputusan yang benar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang memiliki portofolio yang isinya persis sama. Orang pertama membukanya tiap hari, orang kedua setahun sekali. Menurut gagasan myopic loss aversion, bagaimana pengalaman keduanya?",
+        "options": [
+          "Keduanya setara karena hasil akhir portofolionya sama",
+          "Orang pertama lebih kebal karena terbiasa melihat angka turun",
+          "Orang kedua lebih kesakitan karena ruginya menumpuk setahun",
+          "Orang pertama lebih sering merasakan sakitnya rugi"
+        ],
+        "answer_index": 3,
+        "explanation": "Setiap evaluasi ibarat sidang kecil yang memberi kesempatan rasa rugi muncul lagi. Orang pertama mengadakan ratusan sidang dalam setahun, walau isi portofolionya sama.",
+        "evidence_quote": "Setiap sidang adalah kesempatan lereng curam itu dituruni lagi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saham memberi imbal hasil ekstra di atas aset aman, yang disebut equity premium. Apa yang diperlihatkan simulasi Benartzi dan Thaler tentang besarnya imbal hasil ekstra itu?",
+        "options": [
+          "Cocok dengan investor yang menilai hasilnya setahun sekali",
+          "Cocok dengan investor yang menghitung pajaknya setahun sekali",
+          "Cocok dengan investor yang menilai hasilnya setiap hari",
+          "Cocok dengan investor yang menjual saham untung terlalu cepat"
+        ],
+        "answer_index": 0,
+        "explanation": "Mereka menunjukkan bahwa besarnya equity premium konsisten dengan evaluasi tahunan. Jadi, frekuensi menilai portofolio ikut membantu menjelaskan teka-teki tersebut, sedangkan soal pajak dan penjualan cepat datang dari penelitian lain.",
+        "evidence_quote": "konsisten dengan investor yang mengevaluasi hasil investasinya setiap tahun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang investor jangka panjang ingin meredam pengaruh warna hijau dan merah pada keputusannya. Kebiasaan mana yang paling sesuai?",
+        "options": [
+          "Berhenti memeriksa dan membiarkan portofolionya tanpa jadwal tinjauan",
+          "Memeriksa tiap pagi dengan batas waktu yang ditetapkan lebih dulu",
+          "Memeriksa tiap kali harga bergerak jauh supaya bisa segera bertindak",
+          "Memeriksa tiap empat bulan dengan alasan yang ditulis lebih dulu"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang membantu adalah menentukan jadwal evaluasi lebih dulu, misalnya tiap beberapa bulan, tanpa melirik warna hari itu. Menunggu harga bergerak jauh membuat warna posisi kembali memegang kendali. Portofolionya sendiri tidak perlu dijauhi selamanya.",
+        "evidence_quote": "misalnya tiap beberapa bulan dan dengan alasan tertulis, tanpa melirik warna hari ini",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_angka-pertama-yang-membelenggu.html": [
+      {
+        "question": "Dalam lelang seperti di MIT Sloan, dua peserta menawar barang yang sama. Nomor identitas peserta pertama berakhiran 18, peserta kedua berakhiran 87. Keduanya tahu angka itu acak. Apa dugaan yang paling masuk akal?",
+        "options": [
+          "Peserta kedua cenderung menawar lebih tinggi",
+          "Tawaran keduanya cenderung setara karena mereka tahu angkanya acak",
+          "Tawaran keduanya tidak berpola karena angkanya tak terkait dengan barang",
+          "Peserta pertama cenderung menawar lebih tinggi karena angkanya terasa murah"
+        ],
+        "answer_index": 0,
+        "explanation": "Peserta dengan dua digit di atas median menilai barang 57 hingga 107 persen lebih tinggi. Jangkar tidak butuh dipercaya; ia cukup masuk lebih dulu, jadi tahu bahwa angkanya acak tidak menghapus pengaruhnya.",
+        "evidence_quote": "Partisipan dengan dua digit di atas median menyatakan nilai barang 57 hingga 107 persen lebih tinggi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tawaran para peserta lelang saling konsisten antara satu barang dan barang lain. Mengapa kerapian itu belum membuktikan bahwa mereka punya selera harga yang tegas sejak awal?",
+        "options": [
+          "Tawaran mereka dibuat tanpa akibat apa pun bagi kantongnya",
+          "Seluruh skala nilainya ikut bergeser oleh angka acak di awal",
+          "Mereka menyamakan tawaran setelah melihat tawaran peserta lain",
+          "Mereka sudah diberi tahu harga toko untuk setiap barang"
+        ],
+        "answer_index": 1,
+        "explanation": "Inilah gagasan coherent arbitrariness: tawarannya konsisten satu sama lain, padahal titik awalnya arbitrer. Lelang itu juga memakai prosedur insentif yang berdampak nyata di kantong peserta.",
+        "evidence_quote": "Satu angka acak yang mereka lihat sebentar saja menggeser seluruh skala nilai mereka.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Temanmu yakin efek jangkar lenyap begitu orang mempertaruhkan uangnya sendiri. Temuan mana yang paling langsung membantahnya?",
+        "options": [
+          "Tawaran seorang peserta saling konsisten dari satu barang ke barang lain",
+          "Tagihan tiruan di laboratorium dibayar berbeda saat angka minimumnya dihapus",
+          "Digit nomor identitas tetap menggeser tawaran di lelang sungguhan",
+          "Harga coret membuat harga sekarang terasa murah sebelum dibandingkan"
+        ],
+        "answer_index": 2,
+        "explanation": "Lelang itu memakai uang sungguhan, dan pengaruh angka acaknya tetap muncul. Tagihan tiruan juga menunjukkan jangkar, tetapi pesertanya tidak membayar tagihan milik sendiri.",
+        "evidence_quote": "eksperimen lelang mahasiswa MBA menunjukkan efek itu bertahan saat pertaruhannya uang sungguhan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu hendak membeli blender. Di labelnya tertulis \"dulu Rp800.000, kini Rp450.000\". Informasi mana yang paling relevan untuk menilai harga itu?",
+        "options": [
+          "Harga blender termahal di rak yang sama",
+          "Selisih antara harga lama dan harga kini",
+          "Harga blender yang sama di toko lain",
+          "Persentase potongan yang tertera di label"
+        ],
+        "answer_index": 2,
+        "explanation": "Harga barang yang sama di toko lain memberi pembanding yang relevan. Selisih dan persentase potongan dihitung dari harga lama yang dicoret, yaitu angka yang sekadar tampil lebih dulu.",
+        "evidence_quote": "Harga di toko lain untuk barang yang sama, harga total setelah semua cicilan per bulan dijumlahkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko memajang tas Rp9 juta tepat di pintu masuk. Setelah melewatinya, seorang pengunjung merasa tas Rp2 juta di rak dalam cukup wajar harganya. Bias mana yang paling menjelaskan perasaannya?",
+        "options": [
+          "Efek jangkar",
+          "Bias masa kini",
+          "Akuntansi mental",
+          "Disposition effect"
+        ],
+        "answer_index": 0,
+        "explanation": "Harga termahal yang dipajang paling depan menjadi angka pertama yang menarik penilaian berikutnya. Akuntansi mental berbicara tentang label pada uang, sedangkan disposition effect tentang menjual yang untung dan menahan yang rugi.",
+        "evidence_quote": "harga produk termahal yang dipajang paling depan, cicilan termurah yang ditonjolkan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam eksperimen Stewart dengan tagihan kartu kredit tiruan, sebagian peserta menerima tagihan tanpa angka minimum payment. Apa yang tampak pada kelompok ini dibanding penerima tagihan biasa?",
+        "options": [
+          "Rata-rata bayarnya turun, karena mereka kehilangan patokan jumlah",
+          "Rata-rata bayar dan peluang lunas penuh sama-sama hampir tetap",
+          "Peluang lunas penuh naik tajam, tetapi rata-rata bayarnya hampir tetap",
+          "Rata-rata bayarnya naik, tetapi peluang lunas penuh hampir tetap"
+        ],
+        "answer_index": 3,
+        "explanation": "Tanpa angka minimum, pembayaran rata-rata lebih besar, sementara peluang melunasi penuh nyaris tidak berubah. Artinya, jangkar itu terutama merugikan orang yang membayar sebagian.",
+        "evidence_quote": "Probabilitas melunasi penuh nyaris tidak berubah, artinya jangkar itu khusus merugikan kelompok yang membayar parsial",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang membayar sebagian tagihan kartu kreditnya, dan total utang mereka sama. Tagihan orang pertama mencantumkan minimum Rp100 ribu, orang kedua Rp400 ribu. Apa yang diperkirakan dari pola survei Stewart?",
+        "options": [
+          "Orang kedua membayar lebih kecil, karena batasnya terasa berat",
+          "Orang kedua membayar lebih besar, sejalan dengan angka minimumnya",
+          "Orang pertama membayar lebih besar, karena batasnya terasa ringan",
+          "Keduanya membayar setara, karena total utangnya sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Survei itu menemukan korelasi positif antara besarnya minimum payment dan besarnya pembayaran. Jadi, orang yang minimumnya lebih besar diperkirakan membayar lebih besar, walau total utangnya sama. Survei ini baru menunjukkan bahwa keduanya berjalan bersama.",
+        "evidence_quote": "Orang yang tagihannya mencantumkan minimum lebih besar membayar lebih besar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mau membeli jaket saat ada promo besar. Urutan mana yang paling melindungimu dari angka milik penjual?",
+        "options": [
+          "Tetapkan angka wajar, lihat harga promo, lalu cek toko lain",
+          "Cek jaket termahal, lihat harga promo, lalu tetapkan angka wajar",
+          "Lihat harga promo, hitung diskonnya, lalu tetapkan angka wajar",
+          "Lihat harga promo, tetapkan angka wajar, lalu cek toko lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Angka sendiri perlu lahir lebih dulu supaya harga promo masuk sebagai pembanding. Kalau harga promo dilihat dulu, angka wajarmu sudah berangkat dari jangkar penjual, walau setelah itu kamu rajin mengecek toko lain.",
+        "evidence_quote": "Sebelum melihat harga promosi, tentukan berapa yang kamu anggap wajar untuk barang itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko menonjolkan ponsel dengan cicilan Rp350 ribu per bulan selama 12 bulan, tanpa uang muka. Toko lain menjual ponsel yang sama seharga Rp3,8 juta tunai. Apa yang terlihat setelah angkanya dibandingkan dengan benar?",
+        "options": [
+          "Cicilan itu lebih murah Rp3,45 juta",
+          "Cicilan itu lebih mahal Rp400 ribu",
+          "Cicilan itu lebih mahal Rp350 ribu",
+          "Cicilan itu setara dengan harga tunainya"
+        ],
+        "answer_index": 1,
+        "explanation": "Totalnya 12 × Rp350 ribu = Rp4,2 juta, jadi selisihnya Rp400 ribu dari Rp3,8 juta. Angka Rp3,45 juta muncul kalau satu kali cicilan langsung dibandingkan dengan harga penuh.",
+        "evidence_quote": "harga total setelah semua cicilan per bulan dijumlahkan, dan nilai barang bagimu secara pribadi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah angka di iklan tampil sebagai informasi biasa, tanpa tanda bahwa ia jangkar. Apa yang biasanya terjadi pada angka itu di pikiran orang yang melihatnya?",
+        "options": [
+          "Angka itu tersisih karena Sistem 2 segera menghitung harga wajarnya",
+          "Angka itu dikenali sebagai jangkar lalu diikuti demi menghemat waktu",
+          "Angka itu sudah dibandingkan dengan toko lain lalu dianggap wajar",
+          "Angka itu langsung menjadi titik mulai sebelum relevansinya diperiksa"
+        ],
+        "answer_index": 3,
+        "explanation": "Sistem 1 bekerja cepat dan hemat, sehingga angka pertama dipakai tanpa ditanya relevan atau tidak. Angka itu tampil sebagai informasi biasa, tanpa pemberitahuan bahwa ia jangkar.",
+        "evidence_quote": "angka pertama itu langsung dipakai sebagai titik mulai pertimbangan tanpa diperiksa dulu relevansinya",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_terlalu-percaya-diri-di-pasar.html": [
+      {
+        "question": "Barber dan Odean membandingkan hasil bersih tahunan rumah tangga investor dengan hasil pasar. Bagaimana urutannya dari yang tertinggi?",
+        "options": [
+          "Pasar, yang jarang berdagang, yang paling aktif berdagang",
+          "Pasar, yang paling aktif berdagang, yang jarang berdagang",
+          "Yang jarang berdagang, pasar, yang paling aktif berdagang",
+          "Yang paling aktif berdagang, pasar, yang jarang berdagang"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang jarang berdagang memperoleh sekitar 18,5 persen, sedikit di atas pasar yang 17,9 persen. Yang paling aktif hanya sekitar 11,4 persen. Dalam data itu, makin rajin memindahkan posisi, makin tipis hasilnya.",
+        "evidence_quote": "Yang jarang berdagang justru memperoleh sekitar 18,5 persen, sedikit di atas pasar.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang membaca bahwa kelompok paling aktif memperoleh 11,4 persen setahun, lalu berkata, \"Itu belum dipotong biaya transaksi, jadi hasil aslinya lebih rendah lagi.\" Di mana letak kekeliruannya?",
+        "options": [
+          "Angka itu gabungan enam tahun, sedangkan biayanya per tahun",
+          "Angka itu hasil pasar, sedangkan kelompok aktif lebih tinggi",
+          "Biaya transaksi terlalu kecil untuk mengubah angka itu",
+          "Biaya transaksi sudah dihitung di angka itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Pengembaliannya dihitung sebagai net annualized geometric mean, jadi biaya sudah dipotong dan hasilnya dinyatakan per tahun. Biaya itu sendiri cukup berarti, karena setiap perpindahan posisi menelannya.",
+        "evidence_quote": "angka yang sudah memotong semua biaya itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pilihan saham seorang investor sebenarnya bagus, tetapi ia berganti posisi hampir setiap minggu. Mengapa hasilnya tetap bisa tertinggal dari pasar?",
+        "options": [
+          "Tiap perpindahan membuatnya makin mudah meniru pilihan orang lain",
+          "Tiap perpindahan memakan biaya dan sering terjadi di waktu yang buruk",
+          "Tiap perpindahan membawanya ke saham yang risikonya lebih tinggi",
+          "Tiap perpindahan memperkuat keengganannya menjual saham yang rugi"
+        ],
+        "answer_index": 1,
+        "explanation": "Pilihan yang benar pun bisa tergerus oleh biaya yang berulang dan waktu masuk yang buruk. Enggan menjual yang rugi adalah disposition effect, masalah yang berbeda dari terlalu sering berpindah.",
+        "evidence_quote": "setiap perpindahan posisi menelan biaya transaksi dan sering kali masuk di waktu yang buruk",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga tahun berturut-turut rekening seorang investor tertinggal dari pasar. Ia menganggap caranya sudah tepat dan tetap berpindah saham tiap minggu. Bias mana yang paling menjelaskan seringnya ia berpindah?",
+        "options": [
+          "Myopic loss aversion",
+          "Kelebihan percaya diri",
+          "Disposition effect",
+          "Efek jangkar"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang yang terlalu yakin pada kemampuannya memilih waktu dan saham akan terus bertransaksi, sebab berdagang terasa menguntungkan baginya walau rekeningnya menunjukkan hal lain. Disposition effect akan terlihat dari saham rugi yang ditahan, dan myopic loss aversion dari rasa sakit karena terlalu sering menilai.",
+        "evidence_quote": "Orang yang terlalu yakin terhadap kemampuannya memilih waktu dan memilih saham akan merasa berdagang itu menguntungkan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam studi lanjutan, Barber dan Odean membandingkan transaksi pria dan wanita. Apa gunanya perbandingan itu bagi hipotesis mereka?",
+        "options": [
+          "Menguji apakah biaya tiap transaksi memang berbeda antara pria dan wanita",
+          "Menguji apakah kelompok yang rata-rata lebih yakin memang lebih sering berdagang",
+          "Menguji apakah wanita memang bebas dari kerugian akibat berdagang",
+          "Menguji apakah kelompok yang lebih berpengalaman memang memilih saham lebih baik"
+        ],
+        "answer_index": 1,
+        "explanation": "Temuan psikologi menunjukkan bahwa pria, secara rata-rata, punya kelebihan percaya diri yang lebih besar dalam urusan keuangan, sehingga teorinya meramalkan mereka lebih banyak berdagang. Data mengikuti ramalan itu, dan hasil wanita pun ikut tergerus.",
+        "evidence_quote": "Jika teorinya benar, prediksinya tegas bahwa pria akan berdagang lebih berlebihan daripada wanita.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perdagangan menggerus pengembalian bersih pria sekitar 2,65 poin persentase per tahun dan wanita 1,72 poin. Kesimpulan mana yang sesuai dengan angka itu?",
+        "options": [
+          "Keduanya dirugikan, dan pria kehilangan sekitar 0,93 poin lebih banyak",
+          "Keduanya dirugikan, dan pria kehilangan 45 persen dari hasil bersihnya",
+          "Hasil bersih pria 2,65 persen setahun, sedangkan hasil wanita 1,72 persen",
+          "Pria dirugikan 2,65 poin, sedangkan wanita diuntungkan 1,72 poin"
+        ],
+        "answer_index": 0,
+        "explanation": "Kedua angka adalah pengembalian yang hilang, dan 2,65 − 1,72 = 0,93. Angka 45 persen menunjukkan seberapa lebih banyak pria berdagang, sedangkan besar kerugiannya diukur dalam poin persentase.",
+        "evidence_quote": "Pola ini berlaku untuk dua gender sekaligus; selisihnya hanya pada intensitasnya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Empat investor menulis catatan akhir tahun. Catatan mana yang paling menandakan kelebihan percaya diri?",
+        "options": [
+          "\"Yang untung cepat kujual, supaya terbukti pilihanku dulu tepat\"",
+          "\"Yang ramai dibeli orang kuikuti, soalnya aku takut ketinggalan\"",
+          "\"Yang untung berkat analisisku, yang rugi karena pasarnya kacau\"",
+          "\"Yang untung karena pasar sedang naik, yang rugi karena aku ceroboh\""
+        ],
+        "answer_index": 2,
+        "explanation": "Mengaku berjasa atas setiap untung dan menyalahkan pasar atas setiap rugi menjaga keyakinan berlebih tetap hidup. Cepat menjual yang untung demi bukti bahwa pilihannya tepat lebih dekat ke disposition effect.",
+        "evidence_quote": "setiap keuntungan kamu atribusikan pada kemampuan sementara setiap kerugian kamu atribusikan pada sial atau pasar yang gila",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang investor bertanya pada diri sendiri, \"Apakah aku terlalu yakin?\" Ia merasa tidak, lalu lanjut berdagang seperti biasa. Mengapa pemeriksaan ini lemah?",
+        "options": [
+          "Dari dalam, keyakinan berlebih terasa seperti kecakapan",
+          "Dari dalam, keyakinan berlebih terasa seperti rasa takut rugi",
+          "Dari dalam, keyakinan berlebih terasa seperti keraguan yang wajar",
+          "Dari dalam, keyakinan berlebih baru terasa ketika rekeningnya merugi"
+        ],
+        "answer_index": 0,
+        "explanation": "Kelebihan percaya diri hampir tidak terasa oleh orangnya sendiri. Karena itu, perilaku seperti frekuensi berpindah posisi lebih berguna untuk dipantau daripada perasaannya.",
+        "evidence_quote": "kelebihan percaya diri hampir tidak terasa dari dalam. Ia terasa seperti kompetensi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat investor membandingkan rencana tertulis dengan kenyataan setahun. Siapa yang perilakunya paling patut dicurigai sebagai tanda terlalu yakin?",
+        "options": [
+          "Yang berencana meninjau tiap tiga bulan, lalu terlewat sekali",
+          "Yang berencana dua puluh empat transaksi, lalu melakukan dua puluh",
+          "Yang berencana empat transaksi, lalu melakukan dua puluh",
+          "Yang berencana empat puluh transaksi, lalu melakukan empat puluh tiga"
+        ],
+        "answer_index": 2,
+        "explanation": "Salah satu sinyalnya adalah memindahkan posisi jauh lebih sering daripada rencana awal. Yang dibandingkan adalah jarak antara rencana dan perilaku, jadi jumlah transaksi yang sama bisa berarti berbeda bagi dua orang.",
+        "evidence_quote": "Kamu memindahkan posisi jauh lebih sering daripada rencana awalmu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sore ini kamu tergoda menambah satu posisi baru. Langkah mana yang paling sesuai untuk menahan keputusan yang tidak perlu?",
+        "options": [
+          "Membeli separuh dulu, lalu menilai sisanya dengan tenang besok pagi",
+          "Menjual posisi lain dulu, supaya jumlah posisi di rekening tetap sama",
+          "Menunggu semalam, lalu membeli kalau harganya masih terus naik",
+          "Menunggu semalam, lalu menilai apakah harga saat itu layak kamu beli"
+        ],
+        "answer_index": 3,
+        "explanation": "Saran yang diturunkan dari temuan itu adalah jeda satu malam dan pertanyaan apakah kamu akan membelinya pada harga hari itu. Menjadikan kenaikan harga sebagai penentu melewatkan pertanyaan tersebut, dan membeli separuh sudah menelan biaya sebelum jedanya selesai.",
+        "evidence_quote": "Setiap keputusan dagang harus melewati jeda satu malam dan satu pertanyaan sederhana",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_ikut-arus-fomo-dan-kekuatan-kerumunan.html": [
+      {
+        "question": "Seorang wisatawan membawa catatan bahwa warung kiri enak. Di lokasi ia melihat enam orang berturut-turut masuk warung kanan, lalu ia ikut ke kanan. Gejala apa yang terjadi?",
+        "options": [
+          "Kelebihan percaya diri, karena ia yakin bisa menilai dari jauh",
+          "Informational cascade, karena catatannya sendiri ia kesampingkan",
+          "Disposition effect, karena ia enggan mengakui catatannya keliru",
+          "Efek kepastian, karena enam orang menjamin warung kanan enak"
+        ],
+        "answer_index": 1,
+        "explanation": "Cascade terjadi ketika seseorang mengikuti tindakan orang di depannya dan mengabaikan informasi miliknya. Kelebihan percaya diri akan mendorong arah sebaliknya, yaitu berpegang pada penilaian sendiri.",
+        "evidence_quote": "untuk mengikuti perilaku individu sebelumnya tanpa menghiraukan informasi miliknya sendiri",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setiap orang dalam sebuah antrean mengambil keputusan yang masuk akal, tetapi antrean itu bisa berujung di tempat yang mengecewakan. Bagaimana kedua hal itu bisa terjadi bersamaan?",
+        "options": [
+          "Mereka punya informasi lengkap, tetapi tidak membagikannya",
+          "Mereka tahu pilihannya buruk, tetapi segan keluar dari antrean",
+          "Mereka menimbang dengan wajar, tetapi bahannya hanya tindakan orang lain",
+          "Mereka meniru tanpa menimbang, tetapi menyebutnya keputusan"
+        ],
+        "answer_index": 2,
+        "explanation": "Bagi pengantre kelima, empat orang di depan memang bukti terkuat yang ia pegang, jadi mengikuti terasa optimal. Masalahnya ada pada struktur kerumunan, karena tiap orang yang bergabung membuat orang berikutnya makin tidak perlu berpikir.",
+        "evidence_quote": "Mereka semua bertindak atas dasar tindakan orang di depannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepuluh orang membeli aset yang sama secara berurutan. Hanya orang pertama yang sempat meriset sedikit, sisanya membeli karena melihat pembeli sebelumnya. Seberapa kuat sepuluh pembelian itu sebagai bukti mutu aset tersebut?",
+        "options": [
+          "Makin kuat setiap kali ada pembeli yang menyusul",
+          "Kira-kira sekuat riset kecil satu orang",
+          "Sepuluh kali lebih kuat daripada riset satu orang",
+          "Sembilan kali lebih kuat, karena yang pertama bisa keliru"
+        ],
+        "answer_index": 1,
+        "explanation": "Sembilan pembeli berikutnya tidak membawa pengetahuan baru tentang asetnya. Bagi orang kesepuluh deretan itu terasa seperti bukti, padahal jumlah pengikut hanya menghitung berapa orang yang ikut.",
+        "evidence_quote": "Jumlah pengikutnya hanya menghitung berapa orang yang ikut.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Harga sebuah barang koleksi melonjak dalam dua minggu. Bagaimana teori cascade menggambarkan awal lonjakan seperti ini?",
+        "options": [
+          "Satu analisis mendalam terbukti benar, lalu disebarkan ke orang lain",
+          "Beberapa pembeli besar bersepakat, lalu mengajak orang lain bergabung",
+          "Banyak orang meriset sendiri, lalu tiba pada kesimpulan yang sama",
+          "Satu pembelian sepele terlihat, lalu dibaca orang lain sebagai informasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Pembeli pertama mungkin hanya punya alasan pribadi yang sepele, tetapi tindakannya terbaca sebagai informasi oleh pengikutnya. Cascade tidak memerlukan kesepakatan, dan riset sendiri justru bagian yang ditinggalkan.",
+        "evidence_quote": "Cukup satu keputusan kecil yang terlihat, lalu strategi hemat tenaga yang sama dijalankan banyak orang sekaligus.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saldo tabungan seseorang tidak berubah minggu ini. Setelah mendengar temannya untung besar dari sebuah aset, ia gelisah seharian dan ingin segera ikut membeli. Apa yang membuat FOMO terasa sekeras itu?",
+        "options": [
+          "Penjualan yang rugi terasa seperti pengakuan salah",
+          "Uang di tabungan dilabeli sebagai uang kejutan",
+          "Untung orang lain dirasakan sebagai rugi sendiri",
+          "Keuntungan di masa depan diberi bobot lebih kecil"
+        ],
+        "answer_index": 2,
+        "explanation": "Melihat orang lain memperoleh sesuatu yang tidak kamu dapat terasa seperti kerugian, dan rasa kehilangan lebih keras daripada kenikmatan mendapatkan. Label uang, bobot masa depan, dan keengganan mengaku salah milik bias lain.",
+        "evidence_quote": "Ketertinggalan itu terasa seperti kerugian",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah grup berisi 200 orang, belasan anggota memamerkan pembelian yang sama. Banyak anggota lain sebenarnya ragu, tetapi grup itu tetap tampak sepakat. Mengapa?",
+        "options": [
+          "Pembelian dilakukan anggota yang paham, sedangkan keraguan milik pemula",
+          "Keraguan hilang begitu ada belasan orang yang lebih dulu membeli",
+          "Keraguan ikut dibicarakan, tetapi kalah kuat dari alasan para pembeli",
+          "Pembelian tampak di layar, sedangkan keraguan tinggal di kepala"
+        ],
+        "answer_index": 3,
+        "explanation": "Aksi kerumunan bersifat publik: dibeli, diposting, dan dihitung. Keraguan bersifat pribadi, sehingga orang yang ragu tidak saling melihat. Tindakan yang lebih terlihat belum tentu lebih benar.",
+        "evidence_quote": "Aksi kerumunan sebaliknya bersifat publik. Ia dibeli, diposting, dibicarakan, dihitung.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah gim menjadi tren karena orang saling meniru. Lalu beberapa pemain yang dikenal banyak orang tampak berhenti memainkannya. Apa yang diperkirakan teori cascade?",
+        "options": [
+          "Tren itu bertahan karena tiap pemain punya alasan sendiri",
+          "Tren itu bertahan karena pemainnya sudah terlalu banyak",
+          "Tren itu bisa cepat bubar karena dasarnya sedikit informasi",
+          "Tren itu surut perlahan karena kebiasaan sulit diubah"
+        ],
+        "answer_index": 2,
+        "explanation": "Kerumunan seperti ini berdiri di atas informasi yang sedikit, sehingga tindakan beberapa orang yang terlihat bisa menggeser semuanya. Jumlah yang besar tidak menambah kekokohan fondasinya.",
+        "evidence_quote": "tindakan yang terlihat dari beberapa orang saja bisa menggeser seluruh kerumunan, ke arah mana pun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum membeli, seseorang bertanya pada dirinya, \"Kalau tak seorang pun terlihat membeli, apa aku tetap mau?\" Jawabannya tidak. Apa yang baru saja ia ketahui?",
+        "options": [
+          "Yang ia hadapi adalah tren yang akan segera bubar",
+          "Yang ia ikuti adalah tindakan kerumunan",
+          "Yang ia incar adalah barang bermutu rendah",
+          "Yang ia pegang adalah informasi pribadi yang kuat"
+        ],
+        "answer_index": 1,
+        "explanation": "Pertanyaan itu memisahkan informasi pribadi dari tindakan orang lain. Jawaban tidak hanya menyingkap sumber keinginannya; mutu barang dan umur trennya tetap belum diketahui.",
+        "evidence_quote": "Kalau jawabannya tidak, kamu baru saja menemukan bahwa yang kamu ikuti adalah kerumunan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mendengar 500 orang di kotamu sudah ikut membeli sebuah aset. Pertanyaan mana yang paling membantu menguji kekuatan kerumunan itu?",
+        "options": [
+          "Apa alasan orang yang pertama kali membelinya?",
+          "Seberapa cepat harganya naik sejak mulai ramai?",
+          "Siapa saja kenalanku yang sudah membelinya?",
+          "Berapa orang lagi yang akan ikut minggu depan?"
+        ],
+        "answer_index": 0,
+        "explanation": "Tindakan yang terlihat tidak sama dengan pengetahuan yang mendalam, dan pembeli pertama bisa saja punya alasan sepele. Tiga pertanyaan lain hanya menambah catatan tentang kerumunan itu sendiri.",
+        "evidence_quote": "Menanyakan alasan orang pertama adalah kebiasaan murah yang jarang dilakukan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin menulis satu paragraf alasan sebelum mengambil keputusan beli. Kapan paragraf itu paling berguna untuk menahan arus?",
+        "options": [
+          "Saat tenang, sebelum membuka grafik dan linimasa",
+          "Setelah membaca alasan orang lain, supaya bisa membandingkan",
+          "Saat grafik terbuka, supaya alasannya memakai data terbaru",
+          "Setelah membeli, supaya alasannya sesuai dengan kejadian"
+        ],
+        "answer_index": 0,
+        "explanation": "Cascade bekerja paling kuat saat layar ramai dan kepala kosong. Alasan yang ditulis lebih dulu menyelamatkan informasi pribadimu, sedangkan alasan yang ditulis sambil melihat grafik sudah bercampur dengan tindakan orang lain.",
+        "evidence_quote": "tulis alasanmu sendiri dengan kalimat lengkap sebelum melihat grafik atau linimasa",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_jebakan-status-quo-dan-kekuatan-default.html": [
+      {
+        "question": "Paket internet yang isinya sama ditawarkan dalam tiga posisi: sudah terpasang di rumah, setara dengan paket lain, atau sebagai pengganti paket yang terpasang. Kalau mengikuti pola umum dalam eksperimen Samuelson dan Zeckhauser, bagaimana urutan peluangnya dipilih, dari yang tertinggi?",
+        "options": [
+          "Sama di ketiga posisi",
+          "Sudah terpasang, setara, pengganti",
+          "Pengganti, setara, sudah terpasang",
+          "Setara, sudah terpasang, pengganti"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam eksperimen itu, mayoritas alternatif yang diuji paling sering dipilih saat menjadi pilihan awal dan paling jarang saat harus menggantikannya. Isi yang sama tidak menjamin peluang yang sama, karena posisi ikut memengaruhi pilihan.",
+        "evidence_quote": "persentase pemilihan suatu opsi paling tinggi ketika opsi itu diletakkan sebagai pilihan awal (status quo)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang sama-sama rugi Rp1 juta setahun karena biaya bank. Orang pertama rugi setelah pindah bank, orang kedua karena bertahan di bank lama. Siapa yang cenderung menyalahkan dirinya?",
+        "options": [
+          "Orang kedua, karena ia punya lebih banyak waktu menimbang",
+          "Orang pertama, karena ia yang mengubah keadaan",
+          "Keduanya setara, karena jumlah ruginya sama",
+          "Orang kedua, karena ia melewatkan bank yang lebih baik"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalau pindah dan hasilnya buruk, orang menyalahkan dirinya; kalau bertahan dan hasilnya buruk, ia menyalahkan keadaan. Karena itu bertahan terasa aman secara emosional, bahkan saat hitungannya lebih mahal.",
+        "evidence_quote": "kalau kamu bertahan dan hasilnya buruk, kamu menyalahkan keadaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah kantor, hanya 3 dari 100 orang mengganti paket makan siangnya tiap tahun, padahal formulirnya singkat dan gratis. Penjelasan mana yang sejalan dengan bias status quo?",
+        "options": [
+          "Kelebihan paket baru terasa kecil karena baru bisa dinikmati nanti",
+          "Kelemahan paket lama sudah diperiksa tiap tahun dan ternyata lebih kecil",
+          "Kelebihan paket lama terlihat dari banyaknya rekan yang memakainya",
+          "Kelemahan paket baru terasa lebih berat daripada kelemahan paket lama"
+        ],
+        "answer_index": 3,
+        "explanation": "Bias ini dirawat antara lain oleh rasa takut rugi, yang membuat kelemahan pilihan baru lebih menonjol, dan oleh lelahnya membandingkan ulang. Memakai pilihan rekan sebagai petunjuk adalah ikut arus, sedangkan manfaat yang terasa kecil karena baru datang nanti adalah bias masa kini.",
+        "evidence_quote": "yang membuat kelemahan pilihan baru lebih terasa daripada kelemahan pilihan lama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perusahaan dalam studi Madrian dan Shea beralih dari pendaftaran sendiri ke pendaftaran otomatis untuk rekening pensiun. Apa yang sebenarnya diubah oleh aturan baru itu?",
+        "options": [
+          "Manfaat yang diterima karyawan yang ikut",
+          "Alasan karyawan untuk menabung bagi masa tuanya",
+          "Hak karyawan untuk menolak ikut",
+          "Akibat bagi karyawan yang diam saja"
+        ],
+        "answer_index": 3,
+        "explanation": "Sebelumnya diam berarti tidak ikut, sesudahnya diam berarti ikut. Karyawan tetap boleh keluar, tetapi partisipasi berubah dari sekitar 49 persen menjadi sekitar 86 persen.",
+        "evidence_quote": "menjadi sistem tempat semua karyawan baru otomatis didaftarkan dan harus keluar sendiri kalau tidak mau",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kantor mendaftarkan semua karyawan baru ke program tabungan dengan iuran awal yang rendah. Pesertanya banyak, dan direktur yakin mereka akan segera menyesuaikan iurannya sendiri. Apa yang lebih mungkin terjadi?",
+        "options": [
+          "Sebagian besar menaikkan iurannya setelah merasakan manfaatnya",
+          "Sebagian besar keluar setelah tahu mereka didaftarkan otomatis",
+          "Sebagian besar tetap di iuran bawaan yang rendah itu",
+          "Sebagian besar mengubah alokasi investasinya, tetapi iurannya tetap"
+        ],
+        "answer_index": 2,
+        "explanation": "Mayoritas karyawan yang didaftarkan otomatis tidak pernah mengubah iuran maupun alokasi bawaannya. Jadi, default menentukan siapa yang ikut sekaligus isi pilihan mereka.",
+        "evidence_quote": "Mayoritas karyawan yang didaftarkan otomatis juga tidak pernah mengubah tingkat kontribusi bawaan maupun alokasi investasi bawaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah situs tiket mencentang donasi Rp10 ribu secara bawaan. Pengelolanya berkata, \"Centangnya bebas dihapus, jadi kami tidak memengaruhi siapa pun.\" Apa yang terlewat dari pembelaan itu?",
+        "options": [
+          "Banyak orang menghapus centang bawaan, jadi donasinya malah akan berkurang",
+          "Centang bawaan memasang jangkar, jadi pembeli merasa harga tiketnya lebih murah",
+          "Banyak orang berhenti di pilihan bawaan, jadi letak centang ikut menentukan hasil",
+          "Centang bawaan menghilangkan pilihan, jadi pembeli sebenarnya tidak bisa menolak"
+        ],
+        "answer_index": 2,
+        "explanation": "Centangnya memang bebas dihapus, tetapi sebagian besar orang akan berhenti di pilihan yang sudah disiapkan. Secara teknis default netral, sedangkan akibatnya tidak. Karena itu, kejujuran tentang siapa yang menaruhnya menjadi penting.",
+        "evidence_quote": "Secara teknik default memang netral, tetapi akibatnya tidak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gaji seorang karyawan naik Rp500 ribu, dan Rp200 ribu darinya langsung masuk tabungan. Mengapa ini lebih ringan baginya daripada memotong Rp200 ribu dari gaji lamanya?",
+        "options": [
+          "Uang itu belum sempat terasa miliknya",
+          "Uang itu nilainya mengecil setelah gajinya naik",
+          "Uang itu tidak bisa lagi ia batalkan",
+          "Uang itu ia anggap hadiah yang boleh dihabiskan"
+        ],
+        "answer_index": 0,
+        "explanation": "Kenaikan tabungan yang berjalan bersama kenaikan gaji tidak pernah terasa hadir di rekening, sehingga rasa takut rugi tidak terpancing. Dalam Save More Tomorrow, peserta tetap bisa keluar kapan saja.",
+        "evidence_quote": "jadi uang yang \"hilang\" ke tabungan tidak pernah sempat terasa hadir di rekening",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kantor meniru Save More Tomorrow, tetapi potongan pertamanya diambil dari gaji bulan ini. Bias mana yang paling mungkin menggagalkan pendaftarannya?",
+        "options": [
+          "Ikut arus, karena karyawan menunggu rekannya mendaftar dulu",
+          "Kelebihan percaya diri, karena karyawan yakin gajinya akan naik",
+          "Bias masa kini, karena pengorbanannya tidak lagi di masa depan",
+          "Efek jangkar, karena potongan pertama dijadikan patokan harga"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam rancangan aslinya, karyawan berkomitmen sekarang atas kenaikan gaji di masa depan, sehingga dirinya hari ini tidak merasa kehilangan. Potongan bulan ini menghapus lapis itu, sehingga mendaftar terasa sebagai pengorbanan sekarang.",
+        "evidence_quote": "karyawan diminta berkomitmen sekarang untuk menyisihkan sebagian kenaikan gaji di masa depan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Save More Tomorrow dan pendaftaran otomatis 401(k) sama-sama memanfaatkan inersia. Apa yang khas pada Save More Tomorrow?",
+        "options": [
+          "Tingkat tabungan pesertanya naik sendiri seiring gaji",
+          "Peserta memilih sendiri besar setorannya setiap bulan",
+          "Semua karyawan baru menjadi peserta tanpa mendaftar",
+          "Peserta terikat sampai mencapai tingkat tabungan tertentu"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada Save More Tomorrow, orang yang sudah mendaftar tidak perlu bertindak lagi karena kenaikannya berjalan otomatis bersama kenaikan gaji. Menjadi peserta tanpa mendaftar adalah ciri pendaftaran otomatis.",
+        "evidence_quote": "kenaikan tabungan otomatis berjalan seiring kenaikan gaji",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin menabung tetap terjadi pada bulan ketika kamu lupa atau malas. Cara mana yang memakai kekuatan default?",
+        "options": [
+          "Menempelkan target tabungan di meja agar terlihat tiap hari",
+          "Memasang transfer otomatis sekali untuk tiap tanggal gajian",
+          "Memasang pengingat ponsel agar kamu transfer tiap tanggal gajian",
+          "Meminta temanmu menanyakan setoranmu tiap akhir bulan"
+        ],
+        "answer_index": 1,
+        "explanation": "Default adalah hal yang terjadi kalau kamu tidak melakukan apa-apa. Pengingat, catatan, dan teman bisa membantu, tetapi setorannya masih menunggu kamu bertindak.",
+        "evidence_quote": "Arahkan secara sengaja hal-hal yang terjadi kalau kamu tidak melakukan apa-apa.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/12_merancang-pertahanan-keputusan-baik-otomatis.html": [
+      {
+        "question": "Uang untuk memperbaiki atap selalu terpakai karena tersimpan di rekening harian. Perubahan mana yang paling sejalan dengan benang merah semua alat pertahanan?",
+        "options": [
+          "Memindahkannya ke saldo dompet digital di ponselnya",
+          "Memeriksa saldonya tiap malam agar lebih waspada",
+          "Mempelajari lebih banyak bias agar tidak tergoda lagi",
+          "Menyimpannya di bank lain tanpa membawa kartunya"
+        ],
+        "answer_index": 3,
+        "explanation": "Alat-alat itu mengubah lingkungan, urutan, atau pintu masuk, sehingga keputusan buruk butuh usaha ekstra. Kewaspadaan dan pengetahuan masih menuntut kamu kuat setiap hari, dan saldo di ponsel tetap mudah dipakai walau tempatnya baru.",
+        "evidence_quote": "Semua alat itu meminta kamu mengubah lingkungan, urutan, atau pintu masuk",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pasangan bias dan penangkal mana yang paling cocok?",
+        "options": [
+          "Ikut arus, dengan memisahkan rekening menurut tujuan tabungannya",
+          "Efek jangkar, dengan mengurangi seberapa sering portofolio diperiksa",
+          "Efek jangkar, dengan menetapkan angka wajar sebelum melihat tawaran",
+          "Bias masa kini, dengan mengambil keputusan saat godaannya sudah di depan"
+        ],
+        "answer_index": 2,
+        "explanation": "Jangkar bekerja lewat angka pertama, jadi angkamu sendiri perlu ada lebih dulu. Mengurangi frekuensi memeriksa portofolio ditujukan untuk kerugian kecil yang terlihat besar, dan bias masa kini ditangani sebelum godaan tiba.",
+        "evidence_quote": "jadi putuskan angka wajarmu sendiri sebelum melihat tawaran",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang membuka tiga rekening dan menamainya \"sekolah\", \"mudik\", dan \"servis motor\". Kecenderungan pikiran mana yang ia manfaatkan?",
+        "options": [
+          "Menganggap semua uang bisa saling menggantikan",
+          "Menahan posisi rugi supaya terasa belum kalah",
+          "Memperlakukan uang menurut labelnya",
+          "Mempercayai angka yang tampil lebih dulu"
+        ],
+        "answer_index": 2,
+        "explanation": "Uang di kepala diberi bermacam label, dan rekening terpisah memakai kebiasaan itu untuk menjaga tujuannya. Kalau semua uang dianggap bisa saling menggantikan, nama rekening tidak akan berpengaruh.",
+        "evidence_quote": "kamu bisa memanfaatkan labelnya dengan memisahkan rekening sesuai tujuan yang jelas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saldo tabungan kelompok yang ditawari akun komitmen SEED naik setelah dua belas bulan. Apa yang membuat kenaikan itu bisa dikaitkan dengan tawaran akunnya?",
+        "options": [
+          "Pesertanya nasabah yang sejak awal paling rajin menabung",
+          "Saldonya diperiksa selama setahun penuh pada nasabah yang sama",
+          "Penawarannya diacak dan ada kelompok kontrol sebagai pembanding",
+          "Uangnya terkunci sehingga saldo peserta tidak mungkin berkurang"
+        ],
+        "answer_index": 2,
+        "explanation": "Produk itu diuji dengan eksperimen acak, dan kenaikannya dihitung terhadap kelompok kontrol. Mengikuti nasabah selama setahun saja belum menunjukkan apa yang terjadi seandainya akun itu tidak ditawarkan.",
+        "evidence_quote": "saldo tabungan rata-rata kelompok yang ditawari akun komitmen naik sekitar 81 poin persentase dibanding kelompok kontrol",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Gaji dua orang selalu habis sebelum tanggal 10. Orang pertama yakin bulan depan ia akan lebih kuat. Orang kedua mengunci sebagian gajinya di tanggal 1. Bagaimana menggolongkan keduanya?",
+        "options": [
+          "Orang pertama sadar akan biasnya, orang kedua naif",
+          "Orang pertama naif, orang kedua sadar akan biasnya",
+          "Keduanya sadar akan biasnya, karena sama-sama punya niat",
+          "Keduanya naif, karena gaji mereka sama-sama habis"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang yang sadar akan biasnya memasang ikatan saat kepalanya masih jernih. Orang naif mengandalkan dirinya di masa depan, walau niatnya sama baik.",
+        "evidence_quote": "persis inilah yang membedakan orang yang sadar akan biasnya dari orang yang naif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Odysseus minta diikat ke tiang kapal agar selamat melewati nyanyian siren. Tindakan keuangan mana yang memakai cara yang sama?",
+        "options": [
+          "Mengembalikan barang diskon setelah menyesal keesokan harinya",
+          "Menaruh dana kuliah di deposito sebelum musim diskon tiba",
+          "Menghitung sisa saldo sesudah selesai belanja di musim diskon",
+          "Menahan diri sekuat tenaga ketika melihat barang yang didiskon"
+        ],
+        "answer_index": 1,
+        "explanation": "Kuncinya ada pada waktu: ikatan dipasang saat kepala jernih, sebelum godaan datang. Menahan diri di tengah diskon ibarat mendengar siren tanpa ikatan.",
+        "evidence_quote": "Ia memasang ikatan saat kepalanya masih jernih, jauh sebelum siren bernyanyi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang membayar belanja dengan uang tunai dan mengecek portofolionya lebih jarang. Gagasan apa yang menyatukan kedua kebiasaan itu?",
+        "options": [
+          "Mengunci uang sampai tanggal yang sudah ditentukan",
+          "Memberi Sistem 2 kesempatan ikut sebelum uang berpindah",
+          "Membuat keputusan baik terjadi tanpa keputusan sama sekali",
+          "Memisahkan saat menikmati barang dari saat membayarnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Keduanya termasuk prinsip memulihkan transparansi dan jeda. Keputusan yang terjadi tanpa keputusan adalah prinsip default, dan mengunci uang adalah prinsip mengikat diri.",
+        "evidence_quote": "memberi Sistem 2 kesempatan datang sebelum uang berpindah tangan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sudah punya transfer otomatis di tanggal gajian dan deposito yang terkunci. Namun, sisa uangnya sering habis karena ia langsung membayar begitu melihat barang menarik di ponsel. Tambahan mana yang mengisi prinsip yang masih kosong?",
+        "options": [
+          "Menunda setiap pembelian selama satu malam",
+          "Menetapkan tekad baru di awal setiap bulan",
+          "Memperpanjang jangka waktu depositonya",
+          "Menambah satu transfer otomatis di tengah bulan"
+        ],
+        "answer_index": 0,
+        "explanation": "Default sudah ada lewat transfer otomatis dan ikatan sudah ada lewat deposito. Yang belum ada adalah transparansi dan jeda, padahal kebocorannya terjadi saat ia membayar seketika.",
+        "evidence_quote": "Bayar tunai, tulis pengeluaran, tunda satu malam sebelum membeli, dan cek portofolio lebih jarang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang pertama ingin membeli saham karena merasa jago membaca pasar. Orang kedua ingin membelinya karena semua temannya membeli. Penangkal mana yang berlaku bagi keduanya?",
+        "options": [
+          "Mengandalkan semangat untuk lebih teliti",
+          "Mencari pendapat orang yang sudah membeli",
+          "Memisahkan rekening menurut tujuannya",
+          "Memberi jarak antara dorongan dan tindakan"
+        ],
+        "answer_index": 3,
+        "explanation": "Terlalu yakin dan ikut arus punya sumber yang berbeda, tetapi keduanya mendorong orang bertindak cepat dan sama-sama mahal. Pendapat orang yang sudah membeli akan menambah tarikan kerumunan bagi orang kedua.",
+        "evidence_quote": "kamu tahu terlalu yakin dan ikut arus sama-sama mahal, jadi beri jarak antara dorongan dan tindakan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sudah mempelajari semua bias keuangan, tetapi kemarin ia masih panik ketika nilai satu asetnya turun sedikit. Ia merasa usahanya belajar gagal. Tanggapan mana yang paling tepat?",
+        "options": [
+          "Bias memang tetap bekerja, dan pengetahuannya kini bisa dipakai untuk merancang",
+          "Hitungannya yang kurang teliti, sebab orang yang teliti bisa rasional sempurna",
+          "Disiplinnya yang kurang, dan rancangan baru berguna setelah tekadnya kuat",
+          "Pemahamannya belum lengkap, sebab bias akan hilang kalau dipahami betul"
+        ],
+        "answer_index": 0,
+        "explanation": "Memahami bias tidak membuat manusia rasional sempurna. Pemahaman membuat seseorang tidak kaget saat bias muncul, lalu menyambutnya dengan rancangan yang tidak bergantung pada tekad.",
+        "evidence_quote": "Ia hanya berhenti kaget setiap kali biasnya bekerja, lalu mulai menyambutnya dengan rancangan.",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

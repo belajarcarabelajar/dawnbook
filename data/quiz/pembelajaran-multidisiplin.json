@@ -1,0 +1,1457 @@
+{
+  "book": "pembelajaran-multidisiplin",
+  "chapters": {
+    "content/01_pengantar-pembelajaran-multidisiplin.html": [
+      {
+        "question": "Empat sekolah menyusun proyek bertema banjir. Rencana mana yang sudah memenuhi syarat dasar pembelajaran multidisiplin?",
+        "options": [
+          "Tiga guru geografi berbagi tugas meneliti sungai, curah hujan, dan bentuk lahan daerah banjir",
+          "Guru geografi membahas banjir, guru ekonomi membahas inflasi pada minggu yang sama",
+          "Guru geografi memetakan daerah rendah, guru ekonomi menghitung kerugian pedagang akibat banjir",
+          "Guru geografi membimbing kelas meneliti banjir lewat peta, wawancara, dan maket sungai"
+        ],
+        "answer_index": 2,
+        "explanation": "Syaratnya ada dua: minimal dua disiplin ilmu, dan keduanya menggarap masalah yang sama. Memakai banyak cara atau banyak guru dari satu ilmu belum memenuhi syarat pertama, sedangkan dua ilmu dengan topik berbeda belum memenuhi syarat kedua.",
+        "evidence_quote": "Pendekatan multidisiplin melibatkan minimal dua disiplin akademik untuk menyelesaikan suatu masalah tertentu secara bersama-sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam riset sampah plastik, ahli kimia meneliti bahan dan psikolog meneliti kebiasaan warga. Seorang pengamat protes: \"Ini belum multidisiplin, sebab metode mereka tidak pernah bercampur.\" Bagaimana menilai protes itu?",
+        "options": [
+          "Tepat, karena tiap ahli perlu keluar dari disiplinnya saat menggabungkan perspektif",
+          "Keliru, karena tiap ilmu boleh bekerja paralel dengan batas yang tetap utuh",
+          "Keliru, karena para ahli multidisiplin memang bekerja tanpa komunikasi antarbidang",
+          "Tepat, karena batas antara kimia dan psikologi perlu dileburkan lebih dulu"
+        ],
+        "answer_index": 1,
+        "explanation": "Multidisiplin bersifat aditif: tiap ilmu menggarap aspek yang berbeda dari satu topik tanpa meleburkan batasnya. Komunikasi antarbidang tetap dapat terjadi, hanya saja kolaborasinya mungkin lebih terbatas daripada pendekatan interdisipliner.",
+        "evidence_quote": "disiplin-disiplin ilmu bekerja secara paralel pada aspek-aspek berbeda dari suatu topik tanpa harus meleburkan batasan masing-masing disiplin",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kelas sejarah meneliti jalur rempah. Kelompok geografi memetakan rute kapal dan kelompok ekonomi menghitung harga lada. Tugas kelompok ketiga mana yang menambah dimensi baru dari ilmu lain?",
+        "options": [
+          "Menganalisis lukisan kapal dan hiasan peta sebagai karya seni pada zamannya",
+          "Menandai letak pelabuhan singgah beserta jarak tempuh dan arah anginnya",
+          "Mengurutkan peristiwa penting di sepanjang jalur itu menurut tahun kejadiannya",
+          "Membandingkan keuntungan pedagang lada dan cengkih di tiap pelabuhan singgah"
+        ],
+        "answer_index": 0,
+        "explanation": "Seni membawa cara baca yang belum ada di proyek itu. Keuntungan pedagang masih wilayah ekonomi, letak pelabuhan masih geografi, dan urutan peristiwa sudah menjadi pekerjaan sejarah sendiri, jadi ketiganya memperinci sudut pandang yang sama.",
+        "evidence_quote": "seni (menganalisis propaganda), dan ekonomi (menyelidiki dampak ekonomi perang) untuk memahami peristiwa tersebut dari berbagai dimensi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu menulis di esainya: \"Begitu konsep disiplin ilmu dikenal pada akhir zaman kuno, penelitian lintas ilmu langsung menjadi arus utama.\" Koreksi mana yang tepat?",
+        "options": [
+          "Konsep disiplin ilmu sendiri baru dikenal para ahli pada abad ke-19",
+          "Penelitian dengan satu disiplin lebih dulu mendominasi, terutama sampai abad ke-19",
+          "Konsep disiplin ilmu lahir belakangan, sebagai akibat dari globalisasi",
+          "Penelitian lintas ilmu baru mulai terlihat pada awal abad ke-21"
+        ],
+        "answer_index": 1,
+        "explanation": "Konsep disiplin memang sudah ada sejak akhir zaman kuno, jadi bagian itu tidak perlu dikoreksi. Yang meleset adalah lompatannya: pendekatan satu ilmu mendominasi dulu, dan perkembangan nyata ke arah multidisiplin baru mulai terlihat sejak abad ke-20.",
+        "evidence_quote": "pendekatan monodisipliner (fokus pada satu disiplin ilmu) mendominasi penelitian dan pendidikan, terutama hingga abad ke-19",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat mahasiswa sejarah meneliti masa kelangkaan beras di sebuah kota. Rancangan mana yang paling mencerminkan pergeseran menuju \"sejarah baru\"?",
+        "options": [
+          "Siapa saja pejabat yang menandatangani keputusan beras, ditelusuri lewat arsip negara",
+          "Mengapa menteri pertanian diganti saat beras langka, ditelusuri lewat notulen sidang kabinet",
+          "Mengapa kelangkaan memicu kerusuhan, ditelusuri lewat data harga dan keadaan sosial warga",
+          "Bagaimana partai oposisi memakai isu beras di parlemen, ditelusuri lewat naskah pidato"
+        ],
+        "answer_index": 2,
+        "explanation": "Sejarah baru bergeser dari kajian politik yang kaku menuju kajian bercorak ilmu sosial yang berangkat dari masalah. Tiga rancangan lain tetap berpusat pada kabinet, pejabat, dan partai, walaupun topiknya sama-sama beras.",
+        "evidence_quote": "sejarah baru menunjukkan pergeseran dari kajian politik yang kaku menuju studi yang lebih bersifat *social scientific*, berorientasi pada masalah",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah kampung menghadapi empat pekerjaan soal air. Pekerjaan mana yang paling membutuhkan beberapa disiplin ilmu sekaligus?",
+        "options": [
+          "Membagi air secara adil antara petani, rumah tangga, dan pabrik tahu",
+          "Mengukur kadar besi dalam contoh air dari dua belas sumur warga",
+          "Menghitung diameter pipa agar debit air sampai ke rumah paling ujung",
+          "Menentukan daya pompa yang sesuai dengan kedalaman sumur bor baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Pembagian air menyentuh kebutuhan tanaman, penghasilan, dan hubungan antarwarga, sehingga satu ilmu saja tidak cukup. Mengukur kadar besi, menghitung ukuran pipa, dan menentukan daya pompa bisa rumit juga, tetapi masing-masing terjawab dari satu bidang keahlian.",
+        "evidence_quote": "Permasalahan di dunia nyata jarang bersifat monodisiplin.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah proyek sawah lintas pelajaran, seorang guru mencari tanda bahwa pemahaman holistik mulai tumbuh. Catatan siswa mana yang paling menunjukkannya?",
+        "options": [
+          "\"Harga pupuk kami bahas di pelajaran ekonomi, mutu air kami bahas di pelajaran IPA\"",
+          "\"Kami hafal istilah ekonomi, pertanian, dan lingkungan yang dipakai di desa ini\"",
+          "\"Kelompok ekonomi dan kelompok IPA membagi tugas dengan rapi sampai laporan selesai\"",
+          "\"Harga pupuk mengubah cara petani menanam, lalu cara menanam mengubah mutu air\""
+        ],
+        "answer_index": 3,
+        "explanation": "Pemahaman holistik tampak ketika siswa melihat hubungan antarbidang, di sini ekonomi, pertanian, dan lingkungan. Membahas harga pupuk dan mutu air di pelajaran masing-masing memang menyentuh dua ilmu, tetapi pengaruh yang satu pada yang lain belum terlihat.",
+        "evidence_quote": "Ini memungkinkan mereka untuk melihat hubungan antara berbagai bidang studi dan bagaimana mereka saling berinteraksi di dunia nyata.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah brosur kampus menulis: \"Setiap proyek lintas ilmu pasti melahirkan inovasi.\" Kamu diminta menyunting kalimat itu agar tidak berlebihan. Suntingan mana yang paling tepat?",
+        "options": [
+          "Gabungan bidang memunculkan solusi baru asalkan batas tiap ilmu sudah dileburkan dulu",
+          "Gabungan bidang lebih berguna untuk memeriksa solusi lama daripada mencari yang baru",
+          "Gabungan bidang memunculkan solusi baru asalkan satu ilmu ditunjuk sebagai pemimpinnya",
+          "Gabungan bidang sering memunculkan solusi yang mungkin luput dari pendekatan tunggal"
+        ],
+        "answer_index": 3,
+        "explanation": "Kaitan antara perpaduan bidang dan solusi kreatif dinyatakan dengan kata \"sering\" dan \"mungkin\", jadi janji \"pasti\" harus turun. Syarat peleburan batas ilmu malah bertentangan dengan sifat multidisiplin yang membiarkan tiap disiplin tetap utuh.",
+        "evidence_quote": "Penggabungan berbagai bidang keilmuan sering menghasilkan solusi yang lebih kreatif dan inovatif yang mungkin tidak muncul jika hanya menggunakan pendekatan tunggal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu kelas melihat sisa makanan menumpuk di kantin, menimbangnya selama dua minggu, lalu mengusulkan porsi kecil. Proyek ditutup hari itu juga. Kemampuan apa yang belum sempat dilatih?",
+        "options": [
+          "Merumuskan jalan keluar berdasarkan data yang terkumpul",
+          "Mengenali persoalan nyata yang layak digarap bersama",
+          "Mempertimbangkan akibat usulan dari sisi beberapa ilmu",
+          "Mengumpulkan data yang berkaitan dengan persoalan itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Kelas itu sudah mengenali masalah, mengumpulkan data dengan menimbang, dan merumuskan solusi berupa porsi kecil. Yang tertinggal adalah menimbang hasilnya, misalnya bagi gizi siswa dan pendapatan kantin.",
+        "evidence_quote": "Ini juga membantu mereka mengidentifikasi masalah, mengumpulkan data, merumuskan solusi, dan mempertimbangkan hasil secara multidisiplin.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim guru gizi dan matematika memilih tugas akhir bersama. Tugas mana yang paling sesuai dengan fokus pembelajaran multidisiplin?",
+        "options": [
+          "Siswa menulis makalah tentang sejarah perkembangan ilmu gizi dan ilmu matematika",
+          "Siswa menyusun bekal seminggu yang bergizi dengan batas uang jajan tertentu",
+          "Siswa mengerjakan ujian gizi dan ujian matematika dengan nilai minimal delapan puluh",
+          "Siswa membuat kamus kecil berisi istilah penting dari pelajaran gizi dan matematika"
+        ],
+        "answer_index": 1,
+        "explanation": "Fokusnya ialah pola pikir yang memadukan dan menerapkan pengetahuan untuk masalah nyata, dan menyusun bekal menuntut keduanya bekerja bersamaan. Ujian, makalah, atau kamus bisa memuat dua ilmu tanpa pernah memakainya untuk memecahkan sesuatu.",
+        "evidence_quote": "berfokus pada penumbuhan pola pikir yang mampu memadukan dan menerapkan pengetahuan dari berbagai sumber untuk memecahkan masalah nyata",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_membedakan-multidisiplin-interdisiplin-dan-transdisiplin.html": [
+      {
+        "question": "Ahli gizi, ekonom, dan ahli hukum meneliti jajanan sekolah. Mereka bertukar kabar tiap minggu, menulis bab dengan metode masing-masing, lalu menjilidnya jadi satu laporan. Termasuk pendekatan apa kerja mereka?",
+        "options": [
+          "Multidisiplin, karena analisis tiap bidang tetap berdiri sendiri",
+          "Transdisiplin, karena tiga bidang menghasilkan satu laporan yang utuh",
+          "Interdisipliner, karena ketiga bidang mengkaji satu topik yang sama",
+          "Interdisipliner, karena para ahli bertemu secara rutin setiap minggu"
+        ],
+        "answer_index": 0,
+        "explanation": "Penentunya adalah seberapa jauh metode dan konsep berpadu. Topik yang sama, pertemuan rutin, dan jilid yang satu masih cocok dengan multidisiplin selama tiap ahli memakai cara bidangnya dan hasilnya baru disatukan di akhir.",
+        "evidence_quote": "tetapi analisis utamanya tetap berdiri sendiri sesuai keahlian masing-masing",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemerintah meminta ahli hukum, ekonom, dan ilmuwan politik menilai sebuah rancangan undang-undang. Tiap ahli menyetor analisis dengan metode bidangnya. Seorang mahasiswa menyebutnya transdisiplin \"karena ada pemerintah\". Di mana letak kelirunya?",
+        "options": [
+          "Transdisiplin berlaku untuk proyek berskala dunia, jadi undang-undang satu negara belum masuk",
+          "Pemerintah tergolong pihak akademik, jadi kehadirannya tidak dihitung sebagai pihak luar",
+          "Metode tiap ahli tidak berubah, jadi kerja itu masih menumpuk analisis yang terpisah",
+          "Tiga ahli menilai satu rancangan yang sama, jadi kerja itu sudah termasuk interdisipliner"
+        ],
+        "answer_index": 2,
+        "explanation": "Transdisiplin menuntut peleburan ilmu dan keterlibatan pihak nonakademik dalam merancang solusi. Di sini tiap ahli menyumbang analisis tanpa mengubah metodologinya, yang merupakan ciri multidisiplin. Menilai objek yang sama belum menjadikannya interdisipliner.",
+        "evidence_quote": "Masing-masing menyumbang analisis berharga tanpa perlu memodifikasi metodologi dasar keilmuan mereka.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Ahli musik dan ahli informatika sama-sama meneliti gamelan, tetapi masih sendiri-sendiri. Perubahan mana yang membawa mereka ke tingkat interdisipliner?",
+        "options": [
+          "Ahli musik memakai algoritma yang disesuaikan ahli informatika dengan laras gamelan",
+          "Hasil keduanya terbit dalam satu buku dengan kata pengantar yang ditulis bersama",
+          "Kedua ahli memakai rekaman gamelan yang sama untuk penelitian masing-masing",
+          "Ahli sejarah bergabung dan menulis bab tersendiri tentang asal-usul gamelan"
+        ],
+        "answer_index": 0,
+        "explanation": "Interdisipliner ditandai oleh saling meminjam dan mengadaptasi metode, seperti ahli biologi dan ahli komputer dalam bioinformatika. Buku bersama, tambahan ahli, atau bahan yang sama belum membuat cara kerja satu bidang memengaruhi bidang lain.",
+        "evidence_quote": "Setiap bidang saling meminjam dan mengadaptasi teori atau metode dari bidang lain untuk melahirkan kerangka kerja baru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Psikolog dan ahli statistik baru membandingkan catatan setelah laporan masing-masing selesai. Apa yang seharusnya berbeda kalau kerja mereka ingin disebut interdisipliner?",
+        "options": [
+          "Keduanya menunjuk seorang penyunting agar dua laporan menyatu dalam satu gaya bahasa",
+          "Keduanya bertukar konsep sejak merumuskan masalah sampai menarik kesimpulan",
+          "Keduanya membagi wilayah kerja lebih tegas supaya isi laporan tidak tumpang-tindih",
+          "Keduanya menyediakan rapat akhir lebih panjang agar perbandingan catatan lebih rinci"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam kerja interdisipliner, komunikasi berjalan intensif di setiap tahap. Rapat akhir yang panjang atau penyunting bersama hanya merapikan penggabungan di ujung, sehingga polanya tetap multidisiplin.",
+        "evidence_quote": "dengan komunikasi berjalan intensif mulai dari perumusan masalah, pengumpulan data, hingga penarikan kesimpulan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah riset meneliti kebiasaan tidur remaja. Luaran mana yang paling menandakan bahwa riset itu interdisipliner?",
+        "options": [
+          "Buku dengan bab psikologi dan bab teknik sensor yang saling melengkapi",
+          "Ringkasan temuan psikologi yang ditulis ulang agar mudah dibaca para insinyur",
+          "Alat ukur baru yang lahir dari perpaduan teori psikologi dan teknik sensor",
+          "Jam masuk baru yang dirancang bersama peneliti, orang tua, dan dinas pendidikan"
+        ],
+        "answer_index": 2,
+        "explanation": "Luaran khas interdisipliner ialah sintesis baru, seperti metode atau teori yang belum dimiliki satu bidang pun. Buku dengan bab terpisah adalah kumpulan perspektif, sedangkan jam masuk yang dirancang bersama pihak luar kampus condong ke transdisiplin.",
+        "evidence_quote": "| **Outcomes** | Kumpulan perspektif yang bervariasi. | Sintesis baru, melahirkan metode atau teori baru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang dosen menolak menyebut sebuah proyek interdisipliner karena pembaca masih bisa mengenali mana sumbangan sosiologi dan mana sumbangan biologi, walau metodenya saling diadaptasi. Bagaimana menilai penolakan itu?",
+        "options": [
+          "Keliru, karena interdisipliner justru menjaga batas tiap ilmu dengan ketat dari awal sampai akhir",
+          "Keliru, karena batas ilmu yang sedikit terlampaui dan masih dikenali sesuai dengan tingkat sedang",
+          "Tepat, karena interdisipliner menuntut sosiologi dan biologi melebur sampai asalnya tak terlihat",
+          "Tepat, karena asal ilmu yang masih terlihat menandakan keduanya bekerja secara paralel"
+        ],
+        "answer_index": 1,
+        "explanation": "Interdisipliner berada di tengah: batas ilmu sedikit dilampaui, tetapi masih bisa dikenali. Batas yang dijaga ketat adalah ciri multidisiplin, dan batas yang melebur sepenuhnya adalah ciri transdisiplin.",
+        "evidence_quote": "Sedikit melampaui, tetapi masih bisa dikenali.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peneliti kimia, sosiologi, dan desain meleburkan teori mereka menjadi metode baru untuk mengurangi sampah pasar. Para pedagang menerima rancangan jadi. Apa yang masih kurang supaya proyek ini disebut transdisiplin?",
+        "options": [
+          "Pedagang dan pengelola pasar ikut memutuskan sejak pemetaan masalah",
+          "Peneliti ekonomi dan hukum bergabung supaya jumlah ilmunya bertambah",
+          "Para peneliti membukukan metode barunya sebagai cabang ilmu tersendiri",
+          "Pedagang mengisi kuesioner kepuasan setelah rancangan itu dijalankan"
+        ],
+        "answer_index": 0,
+        "explanation": "Transdisiplin merangkul pihak nonakademik dan memandang pengetahuan praktis setara dengan teori akademis. Kuesioner di akhir belum memberi pedagang peran dalam keputusan, dan menambah ilmu hanya memperbanyak pihak akademik.",
+        "evidence_quote": "Mulai dari pemetaan masalah hingga perancangan infrastruktur, semua keputusan diambil bersama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kepala sekolah menggambarkan proyek pameran sains dan seni sebagai \"jazz ensemble\", memakai metafora yang lazim untuk pendekatan interdisipliner. Apa yang wajar kamu temukan di proyek itu?",
+        "options": [
+          "Guru sains dan guru seni menggarap bagiannya dengan cara masing-masing",
+          "Batas sains dan seni hilang, digantikan satu mata pelajaran yang baru",
+          "Guru sains dan guru seni memajang karya terpisah di ruang yang sama",
+          "Guru sains mengubah percobaannya setelah menanggapi gagasan guru seni"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam jazz ensemble, instrumen saling menyahut dan berimprovisasi, seperti dua guru yang saling memengaruhi cara kerjanya. Bagian yang digarap sendiri-sendiri lebih mirip orkestra untuk multidisiplin, sedangkan batas yang hilang lebih mirip fusion cuisine untuk transdisiplin.",
+        "evidence_quote": "*Jazz Ensemble* (instrumen saling menyahut dan berimprovisasi).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Tiga proyek menggarap naskah kuno. P: ahli bahasa dan informatika menciptakan cara baca baru. Q: ahli bahasa dan sejarah menulis bab terpisah. R: peneliti, pustakawan, dan warga pemilik naskah melebur pengetahuan untuk merancang perawatan. Urutkan dari integrasi terendah.",
+        "options": [
+          "P, Q, R",
+          "Q, P, R",
+          "R, Q, P",
+          "Q, R, P"
+        ],
+        "answer_index": 1,
+        "explanation": "Q multidisiplin karena babnya terpisah, P interdisipliner karena dua ilmu berpadu menjadi cara baru, dan R transdisiplin karena pengetahuan warga ikut melebur. P mudah disangka paling tinggi karena menghasilkan metode baru, padahal semua pelakunya masih akademisi.",
+        "evidence_quote": "| **Integration Level** | Rendah; tidak ada interaksi mendalam antardisiplin. | Sedang; ada interaksi dan adaptasi konsep/metode. | Tinggi; peleburan disiplin untuk paradigma baru. |",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang guru berkata, \"Transdisiplin tingkat integrasinya tertinggi, jadi semua proyek di sekolah kita harus transdisiplin.\" Tanggapan mana yang paling tepat?",
+        "options": [
+          "Interdisipliner lebih cocok jadi patokan karena integrasinya berada di tengah",
+          "Transdisiplin cocok bila jumlah mata pelajaran yang terlibat lebih dari tiga",
+          "Setiap proyek perlu mulai dari multidisiplin, lalu naik bertahap ke transdisiplin",
+          "Tingkat integrasi mengikuti jenis masalah dan hasil yang ingin dicapai"
+        ],
+        "answer_index": 3,
+        "explanation": "Ketiga pendekatan saling melengkapi, dan pilihannya kembali pada masalah serta seberapa dalam integrasi yang kamu inginkan. Tidak ada keharusan menaiki tangga satu per satu, dan jumlah mata pelajaran tidak menjadi ukurannya.",
+        "evidence_quote": "pilihan pendekatan yang paling cocok kembali pada jenis masalah yang ingin kamu selesaikan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_manfaat-dan-keunggulan-pembelajaran-multidisiplin.html": [
+      {
+        "question": "Guru ingin tugas bertema taman bermain memancing kreativitas lewat koneksi yang tidak biasa. Tugas mana yang paling cocok?",
+        "options": [
+          "Menyusun laporan berisi bab sejarah taman bermain dan bab keselamatan wahana",
+          "Merancang ayunan yang mengeluarkan nada berbeda menurut besar simpangannya",
+          "Melukis wahana di kelas seni, lalu menghitung kekuatan rantai ayunan di kelas fisika",
+          "Menghitung biaya wahana dengan rumus yang biasa dipakai siswa pada soal belanja"
+        ],
+        "answer_index": 1,
+        "explanation": "Kreativitas di sini tumbuh ketika pengetahuan dari bidang yang berbeda dipertemukan, misalnya musik dan gerak ayunan. Melukis lalu menghitung memang menyentuh seni dan fisika, tetapi gagasan keduanya tidak pernah bertemu dalam satu rancangan.",
+        "evidence_quote": "kamu didorong untuk membuat koneksi yang tidak biasa dan menghasilkan ide-ide baru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Poster seminar berbunyi: \"Penelitian membuktikan belajar multidisiplin membuat orang lebih kreatif.\" Rumusan mana yang lebih setia pada bukti yang ada?",
+        "options": [
+          "Sebagian penelitian menunjukkan kecenderungan itu, dengan penjelasan sebab yang masih berupa kemungkinan",
+          "Sebagian penelitian menunjukkan kecenderungan itu, dengan sebab yang sudah pasti, yaitu daya imajinasi",
+          "Seluruh penelitian menunjukkan kecenderungan itu, dengan besar pengaruh yang berbeda-beda",
+          "Sebagian penelitian menunjukkan kecenderungan sebaliknya, yaitu pelajar satu bidang ilmu lebih kreatif"
+        ],
+        "answer_index": 0,
+        "explanation": "Temuannya datang dari sebagian penelitian dan berbunyi \"cenderung\". Rangsangan pada imajinasi serta keberanian berinovasi pun disebut dengan kata \"mungkin\", jadi sebabnya belum bisa ditulis sebagai kepastian.",
+        "evidence_quote": "Hal ini mungkin terjadi karena keterlibatan dalam berbagai disiplin ilmu merangsang daya imajinasi serta keberanian dalam berinovasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kota menutup jalan pasar berdasarkan hitungan ahli lalu lintas. Kemacetan turun, tetapi pedagang kehilangan pembeli dan warga lansia sulit berbelanja. Perbaikan mana yang mencerminkan pemecahan masalah secara holistik?",
+        "options": [
+          "Meminta ahli ekonomi dan ahli sosial menjelaskan manfaat penutupan kepada warga",
+          "Mengkaji ulang aturan bersama ahli ekonomi dan pendamping warga lansia",
+          "Meminta ahli lalu lintas dan ahli tata jalan memeriksa ulang hitungan kemacetannya",
+          "Menyerahkan aturan itu kepada ahli ekonomi karena keluhan utamanya soal pendapatan"
+        ],
+        "answer_index": 1,
+        "explanation": "Pemecahan holistik mempertimbangkan berbagai faktor sekaligus, jadi pendapatan dan akses warga ikut menentukan aturannya. Mengajak ahli ekonomi dan ahli sosial untuk menjelaskan saja membuat aturan itu tetap bertumpu pada hitungan lalu lintas.",
+        "evidence_quote": "membekali kita dengan kemampuan untuk melihat masalah secara utuh dan mempertimbangkan berbagai faktor yang relevan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah gelang pemantau pasien terbukti akurat di laboratorium. Di bangsal, perawat kerepotan memakainya, dan data pasien dibagikan tanpa sepengetahuan pasien. Sasaran kolaborasi mana yang belum tercapai?",
+        "options": [
+          "Efektivitas ilmiah dan prinsip moral",
+          "Efektivitas ilmiah dan kepraktisan di lapangan",
+          "Prinsip moral dan kepraktisan di lapangan",
+          "Kepraktisan di lapangan dan ketepatan ukurnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Kolaborasi ahli biologi, kedokteran, teknik, dan etika mengejar tiga hal: efektif secara ilmiah, selaras dengan prinsip moral, dan praktis diterapkan. Akurasi di laboratorium memenuhi yang pertama saja, sebab data dibagikan diam-diam dan alatnya merepotkan.",
+        "evidence_quote": "Kolaborasi ini memastikan solusi yang diciptakan efektif secara ilmiah sekaligus selaras dengan prinsip moral serta praktis saat diterapkan di lapangan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru mencatat empat perkembangan di kelasnya. Catatan mana yang paling menunjukkan manfaat adaptabilitas?",
+        "options": [
+          "Siswa menggabungkan lukisan dan pantun menjadi permainan papan yang belum pernah ada",
+          "Siswa mengaitkan biologi, ekonomi, dan etika saat membahas rekayasa genetika",
+          "Siswa menimbang biaya, keamanan, dan aturan sebelum mengusulkan letak parkir",
+          "Siswa segera menguasai cara kerja baru ketika alat ukur lama tidak lagi dipakai"
+        ],
+        "answer_index": 3,
+        "explanation": "Adaptabilitas bertumpu pada fleksibilitas kognitif saat keadaan berubah, termasuk mempelajari keterampilan baru. Permainan papan dari lukisan dan pantun menunjukkan kreativitas, usulan letak parkir pemecahan holistik, dan pembahasan rekayasa genetika pemahaman yang terintegrasi.",
+        "evidence_quote": "fleksibilitas kognitif yang memungkinkan kamu beradaptasi dengan cepat terhadap lingkungan yang dinamis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa mana yang sedang mentransfer konsep dari satu domain ke domain lain?",
+        "options": [
+          "Siswa yang mempelajari rantai makanan dari buku teks, video, dan kunjungan ke kebun",
+          "Siswa yang mempelajari rantai makanan dan perdagangan sayur pada semester yang sama",
+          "Siswa yang memakai gagasan rantai makanan pada soal ekosistem laut yang lebih sulit",
+          "Siswa yang memakai gagasan rantai makanan untuk menelusuri pasokan sayur di pasar"
+        ],
+        "answer_index": 3,
+        "explanation": "Transfer terjadi ketika konsep dari biologi dipakai untuk memahami hal di luar biologi, dalam kasus ini perdagangan. Soal ekosistem laut masih berada di domain yang sama, dan dua topik dalam satu semester belum tentu saling dipakai.",
+        "evidence_quote": "menerapkan pengetahuan secara lintas konteks dengan mentransfer konsep dan keterampilan dari satu domain ke domain lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa bernilai bagus di fisika, ekonomi, dan sejarah, tetapi memperlakukan ketiganya sebagai kotak terpisah. Latihan mana yang paling membantu mengatasi hal itu?",
+        "options": [
+          "Membandingkan nilai ketiga pelajaran untuk mencari yang paling lemah",
+          "Menulis ringkasan ketiga pelajaran di satu buku catatan khusus",
+          "Menjelaskan kenaikan harga minyak dengan bahan dari ketiga pelajaran",
+          "Mengulang ketiga pelajaran bergiliran supaya semuanya tetap diingat"
+        ],
+        "answer_index": 2,
+        "explanation": "Fragmentasi berkurang ketika konsep yang biasanya terpisah dikaitkan menjadi jaringan pengetahuan. Satu buku catatan memang mengumpulkan ketiga pelajaran, tetapi isinya masih berdiri sendiri-sendiri.",
+        "evidence_quote": "kamu mulai membangun jaringan pengetahuan yang saling terhubung",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sekolah sudah melatih kreativitas, pemecahan masalah holistik, adaptabilitas, dan pemahaman terintegrasi. Kepala sekolah ingin menambahkan inovasi. Bagaimana hubungan inovasi dengan keempat kemampuan itu?",
+        "options": [
+          "Inovasi bertumpu pada keempatnya yang saling mendukung",
+          "Inovasi bertumpu pada kreativitas, terpisah dari tiga lainnya",
+          "Inovasi muncul lebih dulu, lalu menumbuhkan keempatnya",
+          "Inovasi sejajar dengan keempatnya dan dilatih tersendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Keempat keunggulan itu menjadi dasar untuk menciptakan hal baru, jadi inovasi adalah buahnya. Kreativitas memang terasa paling dekat, tetapi pandangan yang holistik, daya adaptasi, dan pemahaman terintegrasi ikut menopang.",
+        "evidence_quote": "Semua keunggulan di atas saling mendukung dalam memicu lahirnya inovasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bertahun-tahun perpustakaan sekolah sepi, dan tiap tahun solusinya menambah buku. Seorang guru melihatnya sebagai soal tempat berkumpul, lalu ruangnya ditata ulang. Jalan menuju inovasi mana yang paling tergambar?",
+        "options": [
+          "Cara pandang baru terhadap masalah lama",
+          "Pemindahan keterampilan ke domain lain",
+          "Penggabungan metode dari dua bidang ilmu",
+          "Jalan keluar yang tahan lama lintas sektor"
+        ],
+        "answer_index": 0,
+        "explanation": "Masalahnya tetap sama, yang berubah adalah cara melihatnya: dari kekurangan buku menjadi kebutuhan tempat berkumpul. Penggabungan metode menuntut dua cara kerja yang disatukan, dan hal itu tidak terlihat dalam cerita ini.",
+        "evidence_quote": "Inovasi sering kali lahir dari cara pandang baru terhadap masalah lama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kampus ingin mencetak lulusan inovatif bagi industri kreatif dengan memadukan seni rupa dan informatika secara sengaja. Langkah mana yang paling mewujudkannya?",
+        "options": [
+          "Menempatkan mahasiswa kedua fakultas di satu gedung kuliah yang baru",
+          "Merangkai mata kuliah kedua fakultas dalam satu program studi",
+          "Melengkapi studio seni rupa dengan perangkat gambar digital terbaru",
+          "Memberi mahasiswa seni rupa seminar teknologi satu kali tiap semester"
+        ],
+        "answer_index": 1,
+        "explanation": "Perpaduan yang disengaja terjadi pada isi belajarnya, yakni mata kuliah dari dua fakultas yang dirangkai menjadi satu program. Alat digital dan gedung bersama bisa ada tanpa pengetahuan kedua bidang pernah dipertemukan.",
+        "evidence_quote": "secara sengaja menggabungkan mata kuliah dari Fakultas Seni Rupa dan Desain (FSRD) dengan Sekolah Teknik Elektro dan Informatika (STEI)",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/04_tantangan-dan-hambatan-dalam-pembelajaran-multidisiplin.html": [
+      {
+        "question": "Seorang sejarawan dan seorang ilmuwan data meneliti ribuan koran lama. Rencana kerja mana yang menyatukan keduanya sambil menjaga kedalaman masing-masing?",
+        "options": [
+          "Keduanya memakai cara paling sederhana yang bisa dikuasai bersama dalam seminggu",
+          "Sejarawan membaca semua koran, lalu hitungan komputer dilampirkan di bagian belakang",
+          "Komputer mencari pola kata, lalu sejarawan menulis kata pengantar untuk hasilnya",
+          "Komputer mencari pola kata, lalu pola itu diuji terhadap konteks sejarah tiap koran"
+        ],
+        "answer_index": 3,
+        "explanation": "Tugas sulitnya adalah menyatukan dua cara analisis tanpa menghilangkan kedalaman keduanya. Kata pengantar dan lampiran hanya menempelkan satu bidang pada bidang lain, sedangkan cara paling sederhana mengorbankan kedalaman dua-duanya.",
+        "evidence_quote": "Menyatukan elemen-elemen ini tanpa menghilangkan kedalaman masing-masing disiplin adalah tugas yang sulit.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah mata kuliah memuat enam ilmu dalam delapan pertemuan. Di akhir, mahasiswa lancar menceritakan kaitan keenamnya, tetapi tersendat saat diminta menjelaskan satu konsep saja. Apa yang terjadi?",
+        "options": [
+          "Kedalaman tiap ilmu membuat integrasinya dangkal",
+          "Keluasan cakupan menggerus kedalaman tiap ilmu",
+          "Istilah keenam ilmu saling bertabrakan artinya",
+          "Bias pada satu ilmu menutup lima ilmu lainnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Mahasiswa menguasai kaitannya, jadi integrasi berjalan, tetapi penguasaan pada area spesifik lemah. Arah sebaliknya, yaitu terlalu fokus pada kedalaman, akan terlihat dari konsep yang kuat dengan kaitan yang dangkal.",
+        "evidence_quote": "fokus pada integrasi dapat mengorbankan pemahaman mendalam pada area spesifik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jadwal sebuah program studi farmasi sudah penuh dengan mata kuliah inti. Dosennya antusias memasukkan materi ekonomi, dan rektor berkata, \"Tinggal ditambahkan saja.\" Mengapa persoalannya lebih berat dari itu?",
+        "options": [
+          "Susunan kurikulum harus dirombak, padahal waktu dan sumber daya terbatas",
+          "Istilah ekonomi harus diterjemahkan, padahal dosen farmasi belum memahaminya",
+          "Dosen farmasi harus dilatih, padahal mereka enggan meninggalkan cara mengajar lama",
+          "Dosen farmasi harus diyakinkan, padahal mereka memandang rendah ilmu ekonomi"
+        ],
+        "answer_index": 0,
+        "explanation": "Kurikulum tradisional sering sudah padat, sehingga tambahan dari ilmu lain menuntut perombakan besar yang terkendala waktu, sumber daya, dan kebijakan. Bias dan keengganan tidak cocok dengan kasus ini karena para dosennya antusias.",
+        "evidence_quote": "Menambahkan atau mengintegrasikan materi dari disiplin lain memerlukan perombakan kurikulum secara besar-besaran",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ahli biologi dan sosiolog berdebat satu jam tentang \"kultur\". Ternyata yang satu memaksudkan biakan bakteri, yang lain kebiasaan masyarakat. Langkah apa yang paling tepat agar hal serupa tidak terulang?",
+        "options": [
+          "Menyusun daftar istilah kunci beserta artinya dalam proyek itu",
+          "Memakai arti dari bidang ketua tim di seluruh dokumen proyek",
+          "Mengganti istilah yang rawan dengan padanan bahasa Inggrisnya",
+          "Membiarkan tiap bidang memakai artinya sendiri di bagiannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Kosakata bersama atau glosarium menjelaskan konsep kunci tiap disiplin dalam konteks proyek. Memaksakan arti dari satu bidang menyingkirkan bidang lain, dan membiarkan dua arti berjalan sendiri menyimpan kebingungan yang sama untuk rapat berikutnya.",
+        "evidence_quote": "memerlukan upaya sadar untuk menciptakan \"kosakata bersama\" atau glosarium yang menjelaskan konsep kunci dari setiap disiplin",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang insinyur paham betul istilah dan isi wawancara yang disusun rekan sosiolognya. Meski begitu, ia memberi nilai rendah pada bagian itu karena \"cuma angka sensor yang layak dipercaya\". Hambatan apa yang bekerja di sini?",
+        "options": [
+          "Beda terminologi, karena arti wawancara bagi keduanya belum disamakan",
+          "Bias disipliner, karena metode bidangnya sendiri dianggap paling unggul",
+          "Beda gaya kerja, karena ia hanya lebih nyaman membaca grafik daripada narasi",
+          "Beban kerja ekstra, karena ia tidak sempat membaca bagian rekannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Ia memahami istilahnya dan sudah membaca isinya, jadi soal kosakata dan waktu gugur. Ini juga lebih dari selera penyajian, sebab kontribusi rekannya dinilai sebelah mata hanya karena berasal dari metode bidang lain.",
+        "evidence_quote": "menganggap pendekatan, metodologi, atau kerangka kerja dari bidangnya sendiri jauh lebih unggul atau relevan dibanding bidang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru IPA dan guru bahasa punya waktu luang dan mau mencoba kelas gabungan. Namun, setiap rapat berhenti di pertanyaan, \"Lalu cara memandu kelasnya bagaimana?\" Dukungan mana yang paling mengenai kebutuhan mereka?",
+        "options": [
+          "Penataan ulang sistem penilaian di rapor",
+          "Pengurangan jam mengajar di kelas biasa",
+          "Penghargaan bagi guru yang mau berubah",
+          "Bimbingan praktis mengajar lintas disiplin"
+        ],
+        "answer_index": 3,
+        "explanation": "Kemauan dan waktu sudah ada, jadi pengurangan jam atau penghargaan tidak menyentuh pokoknya. Tanpa bimbingan praktis, pendidik akan bingung dan tidak siap. Penilaian memang tantangan juga, tetapi pertanyaan mereka tentang cara mengajar.",
+        "evidence_quote": "Tanpa adanya bimbingan praktis mengenai cara mengajar lintas disiplin atau dukungan kebijakan yang jelas dari kampus, para pendidik akan merasa kebingungan dan tidak siap.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang dosen senior menolak mengajar kelas gabungan. Ia menghargai ilmu rekannya, sudah ikut pelatihan, dan jadwalnya longgar. Katanya, \"Dua puluh tahun aku mengajar begini, dan aku nyaman.\" Hambatan apa yang paling tepat menggambarkannya?",
+        "options": [
+          "Beban kerja ekstra, karena kelas gabungan menyita banyak waktunya",
+          "Bias disipliner, karena ia menganggap bidangnya sendiri paling unggul",
+          "Resistensi terhadap perubahan, karena ia berat melepas cara lamanya",
+          "Kurangnya pelatihan, karena ia belum tahu cara mengajar lintas ilmu"
+        ],
+        "answer_index": 2,
+        "explanation": "Dosen itu menghargai bidang lain, sudah dilatih, dan punya waktu. Yang menahannya adalah kebiasaan yang sudah nyaman, padahal kelas multidisiplin menuntut metode yang berbeda.",
+        "evidence_quote": "Banyak pendidik enggan keluar dari zona nyaman tradisional mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk laporan bersama, ahli statistik mengirim tiga grafik dan ahli sastra mengirim dua belas halaman cerita warga. Masing-masing merasa kiriman rekannya sulit dipakai. Langkah mana yang paling sesuai?",
+        "options": [
+          "Menyerahkan bentuk laporan kepada anggota yang paling berpengalaman",
+          "Meminta ahli sastra mengubah seluruh ceritanya menjadi tabel angka",
+          "Menyepakati satu bentuk yang memuat grafik beserta potongan cerita",
+          "Membuat dua versi laporan, lalu pembaca memilih yang mereka sukai"
+        ],
+        "answer_index": 2,
+        "explanation": "Perbedaan gaya kerja membutuhkan pemahaman dan kompromi dari seluruh anggota. Dua versi laporan memang meredakan keluhan, tetapi tidak ada anggota yang menyesuaikan diri dengan rekannya. Mengubah cerita menjadi angka berarti satu gaya mengalahkan yang lain.",
+        "evidence_quote": "Perbedaan gaya ini membutuhkan pemahaman dan kompromi dari seluruh anggota tim.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim lintas jurusan rukun dan rajin rapat. Seminggu sebelum tenggat, dua orang ternyata membuat kuesioner yang sama, dan izin ke desa belum diurus siapa pun. Apa yang paling mungkin terlewat di awal proyek?",
+        "options": [
+          "Menetapkan tugas dan tanggung jawab tiap anggota",
+          "Menyamakan arti istilah yang dipakai tiap jurusan",
+          "Menumbuhkan rasa hormat pada ilmu jurusan lain",
+          "Mencari jam rapat yang cocok bagi semua anggota"
+        ],
+        "answer_index": 0,
+        "explanation": "Kuesioner ganda adalah tumpang tindih pekerjaan, sedangkan izin yang tak diurus adalah kekosongan tanggung jawab. Keduanya sangat mungkin muncul tanpa pembagian peran yang jelas. Jadwal dan sikap tim ini sudah baik.",
+        "evidence_quote": "Tanpa adanya pembagian peran yang jelas sejak awal, tumpang tindih pekerjaan atau justru kekosongan tanggung jawab sangat mungkin terjadi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tim pemantau kebisingan kota punya empat keluhan. Tiga berakar pada bias disipliner. Keluhan mana yang berakar pada koordinasi?",
+        "options": [
+          "Tiap ahli memilih bekerja sendiri karena yakin bidangnya sudah cukup menjawab",
+          "Rapat batal terus karena ahli akustik di lapangan saat pemrogram mengejar tenggat",
+          "Sosiolog menganggap sensor tak berguna karena akar masalahnya ada di masyarakat",
+          "Hasil survei warga disebut pelengkap oleh pemrogram sebelum sempat dibahas"
+        ],
+        "answer_index": 1,
+        "explanation": "Rapat yang batal adalah soal menyelaraskan jadwal dan prioritas. Bekerja sendiri-sendiri sekilas tampak seperti masalah koordinasi, tetapi pemicunya keyakinan bahwa bidang sendiri sudah cukup, dan itulah silo mentality yang lahir dari bias.",
+        "evidence_quote": "Tantangan paling umum adalah menyelaraskan prioritas dan jadwal yang berbeda.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/05_strategi-efektif-mengimplementasikan-pembelajaran-multidisiplin.html": [
+      {
+        "question": "Dalam kelas Problem-Based Learning (PBL), siswa mendapat skenario pasar yang berulang kali terbakar. Mereka langsung membuka internet dan mengumpulkan data sebanyak-banyaknya. Langkah mana yang terlewat?",
+        "options": [
+          "Memilih satu ilmu yang paling relevan sebagai pegangan penyelidikan",
+          "Memilah hal yang sudah diketahui dan yang masih perlu dipelajari",
+          "Merumuskan solusi awal yang nanti dibuktikan dengan data temuan",
+          "Menentukan bentuk karya nyata yang akan dipamerkan di akhir"
+        ],
+        "answer_index": 1,
+        "explanation": "Setelah menghadapi skenario, siswa mengenali dulu apa yang sudah dan belum mereka ketahui, baru menyelidiki. Solusi dirumuskan kemudian, sesudah informasi dari berbagai ilmu disintesis.",
+        "evidence_quote": "Dari sana, mereka mengidentifikasi hal-hal yang sudah diketahui maupun yang masih perlu dipelajari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu kelas menerima berkas lengkap tentang rencana penutupan sebuah pelabuhan kecil. Siswa berperan sebagai pengambil keputusan dan memperdebatkan pilihannya dari sisi hukum, ekonomi, dan lingkungan. Metode apa yang dipakai?",
+        "options": [
+          "Pembelajaran berbasis kasus, karena siswa menimbang situasi yang sudah disusun",
+          "Jigsaw, karena siswa membahas pelabuhan itu dari tiga bidang yang berbeda",
+          "Pembelajaran berbasis proyek, karena siswa menggarap karya nyata untuk pelabuhan itu",
+          "Pembelajaran berbasis masalah, karena siswa menyelidiki dan mencari sendiri datanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Case-Based Learning memakai studi kasus mendalam yang menempatkan siswa dalam situasi pengambilan keputusan. Pembelajaran berbasis masalah memang serupa, tetapi di sana siswa mengumpulkan data lewat investigasi mandiri, sedangkan berkas di kelas ini sudah lengkap.",
+        "evidence_quote": "CBL menggunakan studi kasus mendalam untuk menempatkan peserta didik dalam situasi pengambilan keputusan yang nyata",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru membentuk empat kelompok pakar tentang air, tanah, biaya, dan hukum. Setelah tiap kelompok mendalami topiknya, kegiatan selesai. Apa yang perlu ditambahkan supaya menjadi Jigsaw yang utuh?",
+        "options": [
+          "Tiap pakar pulang ke kelompok asal dan mengajarkan topiknya",
+          "Tiap kelompok memamerkan karya topiknya kepada masyarakat",
+          "Tiap kelompok bertukar topik sampai mendalami keempatnya",
+          "Tiap siswa merenung sendiri dulu, lalu berdiskusi berpasangan"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam Jigsaw, siswa mendalami satu aspek sebagai pakar, lalu saling mengajar di kelompok asal. Berpikir sendiri lalu berpasangan adalah Think-Pair-Share, dan memamerkan karya di hadapan publik adalah penutup pembelajaran berbasis proyek.",
+        "evidence_quote": "peserta didik dikelompokkan sebagai \"pakar\" untuk mendalami aspek tertentu sebelum kembali ke kelompok asal untuk saling mengajar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru ingin membuka pembelajaran berbasis proyek dengan pertanyaan penggerak. Pertanyaan mana yang paling memenuhi syarat?",
+        "options": [
+          "Bagaimana halaman sekolah bisa tetap sejuk di musim kemarau?",
+          "Berapa suhu halaman sekolah pada pukul dua belas siang?",
+          "Apakah pohon mangga lebih teduh daripada pohon trembesi?",
+          "Mengapa udara di dekat permukaan tanah terasa lebih panas?"
+        ],
+        "answer_index": 0,
+        "explanation": "Pertanyaan penggerak terbuka dan menantang kreativitas, sehingga siswa bisa menempuh banyak jalan dan menghasilkan karya. Pertanyaan lain cukup ditutup dengan satu angka, satu perbandingan, atau satu penjelasan.",
+        "evidence_quote": "Pembelajaran diawali dengan pertanyaan terbuka yang menantang kreativitas peserta didik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Proyek dimulai dengan pertanyaan terbuka tentang tanjakan licin di gang sekolah. Guru menetapkan bahan, desain, dan urutan kerja, lalu siswa merakitnya bersama dan memamerkannya kepada warga. Ciri pembelajaran berbasis proyek mana yang belum terpenuhi?",
+        "options": [
+          "Kolaborasi tim",
+          "Otonomi belajar",
+          "Relevansi nyata",
+          "Pertanyaan penggerak"
+        ],
+        "answer_index": 1,
+        "explanation": "Karena bahan, desain, dan urutan kerja sudah ditetapkan guru, siswa tidak bebas menentukan arah proyeknya, padahal kebebasan itu menumbuhkan rasa kepemilikan. Tanjakan licin sudah relevan, pertanyaannya terbuka, dan perakitannya dikerjakan bersama.",
+        "evidence_quote": "Peserta didik diberikan kebebasan menentukan arah proyek mereka guna menumbuhkan rasa kepemilikan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dosen hukum dan dosen informatika bekerja sama dalam topik privasi data. Bentuk mana yang disebut co-teaching?",
+        "options": [
+          "Mereka mengisi seminar berkala tentang titik temu kedua ilmu",
+          "Mereka memakai bahan ajar yang sama di kelas masing-masing",
+          "Mereka mengampu satu kelas privasi data pada jam yang sama",
+          "Mereka merumuskan program studi privasi data dengan jurusan lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Co-teaching berarti dua dosen atau lebih dari bidang berbeda mengampu satu kelas secara bersamaan. Merumuskan program studi adalah kerja tim kurikulum lintas jurusan, dan seminar berkala termasuk lokakarya tematik.",
+        "evidence_quote": "Dua atau lebih dosen dengan latar belakang keilmuan berbeda mengampu satu kelas secara bersamaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kampus dengan kurikulum fleksibel membebaskan mahasiswa mengambil kelas di luar jurusan dan merancang arah studinya. Seorang mahasiswa memilih tari, statistika, dan hukum pajak karena jamnya cocok. Di tahun ketiga ia bingung mau ke mana. Unsur kurikulum fleksibel mana yang terlewat?",
+        "options": [
+          "Modul lintas ilmu yang disisipkan ke kuliah jurusannya",
+          "Tim lintas jurusan yang merumuskan program studi",
+          "Mata kuliah inti yang wajib bagi beberapa jurusan",
+          "Pendampingan dari pembimbing akademiknya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kebebasan merancang arah studi mandiri berjalan di bawah bimbingan akademik. Tim lintas jurusan merumuskan program studi terpadu, sedangkan mata kuliah inti dan modul sisipan adalah bentuk kurikulum terintegrasi yang lain.",
+        "evidence_quote": "merancang arah studi mandiri di bawah bimbingan akademik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jurusan teknik mesin belum bisa membuka mata kuliah baru. Dosennya ingin mahasiswa melihat sudut pandang sosiologi saat membahas perawatan mesin di kuliah yang sudah berjalan. Bentuk kurikulum mana yang cocok?",
+        "options": [
+          "Mata kuliah inti bersama yang wajib bagi dua jurusan",
+          "Kuliah pilihan bebas di jurusan sosiologi",
+          "Program minor yang memadukan mesin dan sosiologi",
+          "Modul lintas disiplin yang disisipkan ke kuliah itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Modul khusus dapat masuk ke mata kuliah konvensional untuk menunjukkan bagaimana ilmu lain memperluas pemahaman suatu topik. Mata kuliah bersama dan minor perlu wadah baru, sedangkan kuliah pilihan memindahkan pembahasan ke luar kelas itu.",
+        "evidence_quote": "menyusun modul pembelajaran khusus yang disisipkan ke dalam mata kuliah konvensional",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setahun setelah program terpadu berjalan, jajak pendapat mahasiswa positif dan rata-rata nilai naik. Pengelola masih ragu apakah mahasiswa sungguh memadukan teori antarbidang. Evaluasi mana yang paling menjawab keraguan itu?",
+        "options": [
+          "Membandingkan rata-rata nilai program itu dengan program biasa",
+          "Memperpanjang pemantauan nilai mahasiswa sampai beberapa semester",
+          "Memeriksa bagaimana tiap ilmu dipakai dalam proyek kelompok mereka",
+          "Menanyakan di jajak pendapat apakah mereka merasa sudah memadukan teori"
+        ],
+        "answer_index": 2,
+        "explanation": "Jejak perpaduan teori terlihat pada karya nyata, terutama dari sejauh mana integrasi itu diterapkan. Jajak pendapat menunjukkan pengalaman mahasiswa, jadi jawaban bahwa mereka merasa sudah memadukan teori belum memperlihatkan penerapannya.",
+        "evidence_quote": "Mengukur kualitas proyek kelompok dan sejauh mana integrasi teori dari berbagai bidang berhasil diterapkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa sastra ingin mendalami gabungan sastra dan informatika, lalu keahlian itu diakui resmi saat ia lulus. Bentuk mana yang paling sesuai?",
+        "options": [
+          "Satu kelas pilihan di jurusan informatika",
+          "Forum diskusi sastra dan informatika",
+          "Modul informatika di dalam kuliah sastra",
+          "Program minor sastra dan informatika"
+        ],
+        "answer_index": 3,
+        "explanation": "Program minor memberi wadah resmi untuk mendalami gabungan dua ilmu, lengkap dengan pengakuan akademik. Modul sisipan memperlihatkan sudut pandang ilmu lain di dalam kuliah yang sudah ada, dan kelas pilihan hanya menambah satu kelas di luar jurusan.",
+        "evidence_quote": "Jalur ini memberikan wadah resmi bagi peserta didik untuk mendalami gabungan dua ilmu atau lebih dengan pengakuan akademik yang jelas.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/06_mengembangkan-keterampilan-esensial-pembelajaran-multidisiplin.html": [
+      {
+        "question": "Sebuah teori ekonomi menganggap pembeli selalu berhitung sebelum membeli. Kamu ingin mengujinya dengan pemikiran kritis lintas disiplin. Langkah mana yang paling tepat?",
+        "options": [
+          "Memeriksa apakah ekonom lain memakai anggapan yang sama dalam tulisannya",
+          "Memeriksa apakah anggapan itu sesuai dengan kebiasaanmu sendiri saat belanja",
+          "Memeriksa apakah hitungan yang diturunkan dari anggapan itu bebas dari kekeliruan",
+          "Memeriksa apakah anggapan itu bertahan bila dilihat dari temuan psikologi"
+        ],
+        "answer_index": 3,
+        "explanation": "Langkahnya adalah mencari asumsi di balik teori, lalu mengujinya dari kacamata ilmu lain. Bertanya kepada sesama ekonom atau mengecek hitungannya membiarkan asumsi itu tetap diuji dari dalam bidangnya sendiri.",
+        "evidence_quote": "uji apakah asumsi tersebut tetap berlaku jika dilihat dari kacamata disiplin ilmu lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah ikut pelatihan berpikir kritis, seorang mahasiswa menolak semua sumber dari bidang lain, termasuk yang buktinya kuat. Penilaian mana yang paling tepat tentang sikapnya?",
+        "options": [
+          "Ia sudah kritis, karena standar pembuktian bidang lain berbeda dengan bidangnya",
+          "Ia sudah kritis, karena setiap sumber dari bidang lain membawa biasnya sendiri",
+          "Ia menyamaratakan sumber, padahal mutu bukti tiap klaim perlu ditimbang",
+          "Ia terlalu cepat, karena sumber dari pakar perlu diterima dulu sebelum dinilai"
+        ],
+        "answer_index": 2,
+        "explanation": "Pemikiran kritis membuatmu jeli menilai kebenaran dan kegunaan informasi tanpa menjadi skeptis terhadap segalanya. Bias dan standar bukti yang berbeda memang nyata, dan keduanya menjadi alasan untuk memeriksa, sehingga menolak semuanya melewatkan pemeriksaan itu.",
+        "evidence_quote": "lebih jeli dan berhati-hati dalam menilai kebenaran serta kegunaan suatu informasi, tanpa harus menjadi skeptis terhadap segala informasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa menulis jurnal setelah membahas pabrik di tepi sungai. Kalimat mana yang menunjukkan metakognisi?",
+        "options": [
+          "\"Bagaimana jika pabriknya dipindahkan ke daerah hilir?\"",
+          "\"Apa buktinya air sungai memburuk sejak pabrik itu berdiri?\"",
+          "\"Jangan-jangan aku menolak pabrik itu karena rumahku dekat sungai\"",
+          "\"Menurut ekonom, pabrik itu menambah pekerjaan bagi warga\""
+        ],
+        "answer_index": 2,
+        "explanation": "Metakognisi adalah merenungkan proses berpikir sendiri, termasuk bias pribadi yang memengaruhi kesimpulan. Menanyakan bukti dan \"bagaimana jika\" juga latihan berpikir kritis, tetapi sasarannya informasi tentang pabrik.",
+        "evidence_quote": "Luangkan waktu untuk merenungkan kembali proses berpikirmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Desainer meminta tampilan aplikasi \"lebih bernapas\". Pemrogram mengangguk, lalu membuat animasi. Ternyata yang dimaksud adalah ruang kosong yang lebih luas. Apa yang seharusnya dilakukan pemrogram saat itu?",
+        "options": [
+          "Menjelaskan dulu batas kemampuan teknis aplikasi sebelum menerima permintaan",
+          "Mengulang permintaan itu dengan kata-katanya sendiri untuk memastikan maksudnya",
+          "Mencatat permintaan itu persis kata demi kata sebagai pegangan selama bekerja",
+          "Membuat beberapa versi animasi agar desainer dapat memilih yang paling cocok"
+        ],
+        "answer_index": 1,
+        "explanation": "Pendengar aktif menanyakan hal yang kurang jelas dan mengulangi poin penting dengan bahasanya sendiri, sehingga salah paham ketahuan sebelum bekerja. Catatan kata demi kata menyimpan ungkapannya, sementara artinya tetap bisa ditafsirkan keliru.",
+        "evidence_quote": "ulangi poin penting lawan bicara dengan bahasamu sendiri untuk memastikan kesamaan pemahaman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ahli jaringan ingin menjelaskan bandwidth (kapasitas aliran data) kepada kelompok petani. Perumpamaan mana yang paling sesuai dengan saran komunikasi lintas disiplin?",
+        "options": [
+          "\"Seperti jumlah jalur data pada papan induk sebuah komputer\"",
+          "\"Seperti lebar pita frekuensi pada pemancar siaran radio daerah\"",
+          "\"Seperti lebar saluran irigasi yang menentukan banyaknya air lewat\"",
+          "\"Seperti jumlah landasan pacu di bandara internasional\""
+        ],
+        "answer_index": 2,
+        "explanation": "Analogi menolong ketika dekat dengan pengalaman audiens, dan saluran irigasi akrab bagi petani. Pita frekuensi dan papan induk menjelaskan satu istilah teknis dengan istilah teknis lain, sedangkan bandara jauh dari keseharian mereka.",
+        "evidence_quote": "Hubungkan gagasan yang sulit dipahami dengan analogi atau metafora sehari-hari yang dekat dengan pengalaman audiensmu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Tim perancang sekolah ramah difabel sudah saling memahami istilah. Kini arsitek, ahli terapi, dan ahli anggaran berebut porsi presentasi karena merasa bagiannya paling penting. Strategi komunikasi mana yang paling cocok?",
+        "options": [
+          "Memperlihatkan bagaimana ketiga bagian menopang tujuan sekolah itu",
+          "Membagi waktu presentasi sama rata supaya ketiganya merasa diperlakukan adil",
+          "Menyederhanakan istilah di ketiga bagian supaya penonton mudah paham",
+          "Mendahulukan bagian dengan data terbanyak supaya presentasi meyakinkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Fokus pada tujuan besar bersama membuat sumbangsih tiap bidang terlihat saling mendukung. Istilah sudah tidak menjadi masalah di tim ini, dan waktu yang sama rata belum mengubah anggapan bahwa bagian sendiri paling penting.",
+        "evidence_quote": "memperlihatkan bagaimana sumbangsih setiap bidang saling mendukung kesuksesan proyek tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ahli ekologi dan ekonom berbeda pendapat soal wisata pantai. Ucapan ahli ekologi mana yang paling menunjukkan empati intelektual?",
+        "options": [
+          "\"Baiklah, kita pakai ukuran lapangan kerja saja supaya tim ini tidak pecah\"",
+          "\"Terima kasih atas masukanmu, sekarang kita lanjut dengan ukuran ekologi\"",
+          "\"Kita sebenarnya sependapat, hanya kata-kata yang kita pakai berbeda\"",
+          "\"Aku belum setuju, tetapi aku paham kenapa lapangan kerja jadi ukuranmu\""
+        ],
+        "answer_index": 3,
+        "explanation": "Empati di sini berarti mengakui keabsahan perspektif lain meskipun kamu tidak sepenuhnya setuju. Mengalah demi ketenangan atau menyebut perbedaan itu sekadar soal kata membuat perspektif ekonom tidak pernah benar-benar dipahami.",
+        "evidence_quote": "Empati di sini berarti mengakui keabsahan perspektif lain, meskipun kamu tidak sepenuhnya setuju.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua anggota tim berselisih: yang satu ingin wawancara mendalam, yang lain ingin kuesioner untuk ratusan orang. Kamu menjadi penengah. Langkah pertama mana yang memanfaatkan empati sebagai peredam konflik?",
+        "options": [
+          "Mencari pakar metode dari luar untuk memilih yang terbaik",
+          "Menggali alasan dan nilai di balik pilihan tiap bidang",
+          "Mengusulkan pemungutan suara agar keputusan cepat diambil",
+          "Memakai kedua cara sekaligus agar tidak ada yang kecewa"
+        ],
+        "answer_index": 1,
+        "explanation": "Jalan tengah lebih mudah ditemukan setelah akar perbedaan sudut pandangnya dipahami. Memakai kedua cara mungkin menjadi hasil akhirnya, tetapi bila dipilih di langkah pertama, sebab perselisihannya belum tersentuh.",
+        "evidence_quote": "Memahami akar perbedaan sudut pandang memudahkanmu menengahi perselisihan dan mencari jalan tengah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa menemukan istilah \"stres\" di buku teknik bahan dan buku psikologi. Ia segera menyimpulkan bahwa keduanya membahas hal yang sama, lalu merangkainya dalam satu makalah. Tahap sintesis mana yang ia lompati?",
+        "options": [
+          "Menarik kesimpulan yang mencakup lebih dari satu disiplin ilmu",
+          "Mendalami tiap informasi beserta metode dan sudut pandang asalnya",
+          "Mengumpulkan informasi dari disiplin yang berkaitan dengan topik",
+          "Menghubungkan konsep dari satu disiplin dengan disiplin yang lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Ia sudah mengumpulkan bahan, menghubungkan, bahkan menyimpulkan. Yang terlewat adalah memahami tiap informasi secara mendalam dalam bidang asalnya, sehingga kesamaan kata terbaca sebagai kesamaan arti.",
+        "evidence_quote": "Pelajari dan pahami setiap informasi secara mendalam, termasuk metodologi serta sudut pandang asli dari disiplin tersebut.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Makalah tentang belanja daring berisi satu halaman ekonomi, satu halaman hukum, dan satu halaman teknologi. Isinya akurat dan rapi. Perbaikan mana yang membuatnya menjadi sintesis?",
+        "options": [
+          "Menerangkan bagaimana teknologi dan aturan hukum ikut menentukan harga barang",
+          "Menutup makalah dengan paragraf yang meringkas isi ketiga halaman itu",
+          "Menambah satu halaman sosiologi supaya sudut pandangnya makin beragam",
+          "Menyamakan panjang dan gaya bahasa ketiga halaman supaya terasa menyatu"
+        ],
+        "answer_index": 0,
+        "explanation": "Sintesis merajut konsep dari satu disiplin dengan disiplin lain sampai muncul pemahaman baru. Paragraf ringkasan memang menyebut ketiga bidang sekaligus, tetapi isinya mengulang tiga penjelasan yang belum terhubung.",
+        "evidence_quote": "Pikirkan bagaimana konsep dari disiplin A menjelaskan atau melengkapi konsep dari disiplin B.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_peran-teknologi-dalam-mendukung-pembelajaran-multidisiplin.html": [
+      {
+        "question": "Tim gabungan mahasiswa gizi dan informatika rutin berdiskusi lewat panggilan video dan menulis laporan di berkas yang sama. Pada akhir bulan, dua bagian tugas ternyata terlewat waktunya. Fitur platform kolaborasi mana yang paling langsung menjawab masalah itu?",
+        "options": [
+          "Papan tulis interaktif virtual",
+          "Penyuntingan berkas bersamaan",
+          "Saluran obrolan bertopik khusus",
+          "Alat manajemen proyek"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang belum terpantau adalah tenggat, dan itu tugas alat manajemen proyek. Saluran obrolan menambah tempat bicara, padahal komunikasi tim ini sudah berjalan lewat panggilan video.",
+        "evidence_quote": "sementara alat **manajemen proyek** membantu memantau tenggat waktu",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Peneliti kesehatan dan perencana wilayah ingin tahu apakah kasus demam berdarah menumpuk di kelurahan dekat rawa. Alat mana yang paling pas untuk pertanyaan itu?",
+        "options": [
+          "Power BI",
+          "Seaborn",
+          "Miro",
+          "QGIS"
+        ],
+        "answer_index": 3,
+        "explanation": "Pertanyaan tentang kedekatan dengan rawa adalah pertanyaan spasial, wilayah kerja sistem informasi geografis seperti QGIS atau ArcGIS. Power BI memang bisa merangkum data dari beberapa bidang, tetapi pilihan utama untuk data berbasis ruang adalah alat geografis.",
+        "evidence_quote": "untuk data berbasis spasial, sistem informasi geografis seperti **ArcGIS** atau **QGIS** menjadi pilihan utama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ahli tanah membuka peta warna kadar hara di depan timnya. Dalam beberapa menit, seorang ekonom di tim itu sudah bisa menunjuk wilayah yang panennya berisiko turun. Manfaat visualisasi data mana yang paling terlihat di sini?",
+        "options": [
+          "Mempermudah pemahaman bersama di antara para ahli",
+          "Menggabungkan data heterogen dari berbagai sumber",
+          "Menyajikan temuan yang rumit kepada publik luas",
+          "Mengungkap tren yang berubah dari waktu ke waktu"
+        ],
+        "answer_index": 0,
+        "explanation": "Ekonom itu cepat menangkap arti data yang berada di luar keahliannya. Penggabungan data heterogen belum terjadi, karena petanya hanya memuat satu jenis data, yaitu kadar hara.",
+        "evidence_quote": "Membantu para ahli memahami implikasi data di luar keahlian spesifik mereka dengan cepat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jumlah wisatawan, volume sampah, dan pendapatan warung selama lima tahun digambar sebagai tiga garis dalam satu bidang. Pola apa yang perlu dicari untuk menduga bahwa ketiganya berhubungan?",
+        "options": [
+          "Garis-garisnya saling memotong pada satu tahun tertentu",
+          "Garis-garisnya berada pada ketinggian yang hampir sama",
+          "Garis-garisnya naik dan turun pada tahun yang sama",
+          "Garis-garisnya terus menanjak sampai tahun terakhir"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang dibaca adalah keserempakan geraknya, seperti pada data curah hujan, hasil panen, dan penjualan yang sama-sama terendah di satu tahun dan sama-sama tertinggi di tahun lain. Ketinggian garis bisa berbeda, sebab tiap deret punya satuannya sendiri.",
+        "evidence_quote": "terlihat bahwa ketiganya naik dan turun pada tahun yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kelas mempelajari kebakaran hutan dengan bantuan komputer. Kegiatan mana yang tergolong simulasi interaktif?",
+        "options": [
+          "Menggabungkan data angin, suhu, dan titik api ke dalam satu grafik",
+          "Mengubah kecepatan angin pada model lalu melihat arah rambatan api",
+          "Menampilkan luas hutan terbakar sepuluh tahun terakhir pada peta warna",
+          "Memutar rekaman satelit kebakaran sambil dijelaskan oleh seorang pakar"
+        ],
+        "answer_index": 1,
+        "explanation": "Ciri simulasi interaktif adalah kamu mengubah variabel dan langsung mengamati akibatnya pada model. Peta warna dan grafik gabungan termasuk visualisasi data: isinya menggambarkan data yang sudah ada.",
+        "evidence_quote": "memungkinkan pengguna memanipulasi variabel dan mengamati hasilnya secara langsung",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa sejarah yang sudah mahir statistika telah membaca banyak artikel tentang harga beras dan perpindahan penduduk. Kini ia ingin menghitung sendiri hubungan keduanya. Sumber digital mana yang paling ia butuhkan?",
+        "options": [
+          "Repositori data terbuka milik pemerintah",
+          "Basis data jurnal seperti JSTOR dan Scopus",
+          "Kursus daring statistika di Coursera",
+          "Perpustakaan digital berisi buku teks sejarah"
+        ],
+        "answer_index": 0,
+        "explanation": "Untuk menghitung sendiri, ia perlu data yang bisa diolah, dan itulah isi repositori data terbuka. Kursus statistika mengajarkan hal yang sudah ia kuasai, sedangkan JSTOR dan Scopus memuat jurnal ilmiah, bahan bacaan yang sudah ia punya.",
+        "evidence_quote": "Kumpulan data penelitian atau data pemerintah untuk analisis lintas disiplin.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mahasiswa kedokteran dan teknik menguji tiga rancangan alat bedah lewat simulasi bedah virtual. Keuntungan mana yang paling khas dari simulasi itu?",
+        "options": [
+          "Alat itu bisa dipastikan aman bagi pasien tanpa pengujian lain",
+          "Perubahan berkas rancangan bisa dilacak dari versi ke versi",
+          "Rancangan serupa bisa disarankan menurut riwayat belajar",
+          "Kegagalan rancangan bisa dipelajari sebelum ada yang terluka"
+        ],
+        "answer_index": 3,
+        "explanation": "Simulasi interaktif membuka ruang eksperimen tanpa risiko fisik, jadi rancangan yang gagal di sana tidak melukai siapa pun. Tahap ini berlangsung sebelum alatnya benar-benar diproduksi, sehingga belum bisa memastikan alat itu aman bagi pasien. Pelacakan versi dilakukan di platform seperti GitHub.",
+        "evidence_quote": "membuka ruang eksperimen tanpa risiko fisik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah program membaca ribuan makalah ekologi dan psikologi. Hasilnya berupa daftar istilah kedua bidang yang maknanya sepadan, seperti istilah untuk daya pulih. Fungsi AI mana yang bekerja di sini?",
+        "options": [
+          "Asisten belajar dan chatbot",
+          "Personalisasi jalur belajar",
+          "Natural Language Processing (NLP)",
+          "Sistem rekomendasi pintar"
+        ],
+        "answer_index": 2,
+        "explanation": "NLP menganalisis teks ilmiah, menemukan konsep kunci, dan menjembatani istilah teknis antarbidang. Sistem rekomendasi juga berurusan dengan artikel, tetapi tugasnya menyarankan bacaan berdasarkan minat dan riwayat belajar kamu.",
+        "evidence_quote": "Menganalisis teks ilmiah untuk menemukan konsep kunci, menerjemahkan istilah teknis antarbidang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi mengaku punya fitur personalisasi jalur belajar. Perilaku mana yang paling cocok dengan pengakuan itu?",
+        "options": [
+          "Artikel baru disarankan karena kamu sering membuka topik yang serupa",
+          "Soal dibuat lebih sulit setelah jawabanmu di suatu topik makin tepat",
+          "Pertanyaanmu tentang teori rumit dijawab seketika dengan bahasa mudah",
+          "Istilah teknis dari bidang lain diberi padanan dari bidang yang kamu tekuni"
+        ],
+        "answer_index": 1,
+        "explanation": "Personalisasi jalur belajar mengubah materi dan tantangan menurut seberapa paham kamu. Menyarankan artikel dari topik yang sering dibuka juga terasa pribadi, tetapi itu kerja sistem rekomendasi, yang acuannya minat dan riwayat belajar.",
+        "evidence_quote": "Menyesuaikan materi dan tantangan berdasarkan tingkat pemahaman individu kamu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Program sederhana mencocokkan kata dari dua kalimat: satu tentang serat otot yang ulet, satu lagi tentang benang polimer yang kuat. Hasil pencocokannya kosong. Kesimpulan mana yang paling tepat?",
+        "options": [
+          "Kata yang pendek seharusnya ikut dibandingkan juga",
+          "Kedua bidang itu belum punya konsep yang bisa dipadukan",
+          "Kecocokan kata belum tentu menangkap kedekatan makna",
+          "Daftar kata umum yang dibuang masih kurang lengkap"
+        ],
+        "answer_index": 2,
+        "explanation": "Penyaringan istilah hanya mencari kata yang persis sama, jadi hasil kosong berarti titik temunya belum ditemukan dengan cara itu. Memetakan hubungan antarbidang memerlukan pemahaman semantik, yaitu pemahaman makna, yang lebih dalam.",
+        "evidence_quote": "Sistem AI yang matang akan menggunakan pemahaman semantik yang jauh lebih dalam",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/08_desain-kurikulum-dan-program-multidisiplin.html": [
+      {
+        "question": "Sebuah prodi kehutanan sudah memasukkan satu kuliah ekonomi dan satu kuliah antropologi, masing-masing dengan silabusnya sendiri. Perubahan mana yang membawa kurikulum itu dari model menambah ke model mengintegrasikan?",
+        "options": [
+          "Menyamakan bobot SKS ketiga ilmu supaya porsinya seimbang",
+          "Membuka seminar tempat dosen ketiga ilmu bergantian memaparkan bidangnya",
+          "Membuka seminar yang mengurai satu konflik lahan dengan ketiga ilmu",
+          "Menambahkan kuliah hukum agar jumlah sudut pandangnya makin lengkap"
+        ],
+        "answer_index": 2,
+        "explanation": "Integrasi berarti ilmu-ilmu itu bertemu dan disintesis, misalnya saat dipakai bersama untuk satu masalah. Seminar yang diisi bergantian memang menghadirkan ketiga ilmu, tetapi hubungan antarilmunya tetap belum dibangun.",
+        "evidence_quote": "model \"menambah\" mata kuliah baru menjadi model \"mengintegrasikan\" berbagai disiplin ilmu secara utuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mahasiswa program energi terbarukan langsung memasang panel surya di desa sejak minggu pertama. Mereka terampil memasang, tetapi tidak bisa menjelaskan mengapa rancangannya begitu. Apa yang perlu dibenahi saat memilih konten?",
+        "options": [
+          "Jumlah bidang ilmu yang dilibatkan di dalamnya",
+          "Lama praktik lapangan bagi tiap mahasiswa",
+          "Kaitan program itu dengan masalah dunia nyata",
+          "Porsi dasar teori yang menopang praktiknya"
+        ],
+        "answer_index": 3,
+        "explanation": "Konten program perlu menyeimbangkan teori dan aplikasi. Kesempatan berpraktik sudah banyak dan masalahnya nyata, jadi yang kurang adalah dasar teoretis yang kokoh.",
+        "evidence_quote": "mahasiswa mendapatkan dasar teoretis yang kokoh sekaligus kesempatan untuk mempraktikkannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tim perancang sudah menyepakati tujuan pembelajaran dan besok ingin membagi mata kuliah ke empat semester. Pekerjaan apa yang semestinya diselesaikan lebih dulu?",
+        "options": [
+          "Menyusun rubrik yang mengukur kemampuan menyintesis ilmu",
+          "Memilih pasangan dosen yang akan mengajar bersama di kelas",
+          "Menentukan isu sentral dan konsep yang menjembatani tiap bidang",
+          "Memutuskan apakah kelas memakai proyek atau studi kasus"
+        ],
+        "answer_index": 2,
+        "explanation": "Urutannya adalah tujuan, konten, struktur program, lalu metode pengajaran dan penilaian. Membagi mata kuliah per semester termasuk struktur, jadi pemilihan konten harus beres lebih dulu, sedangkan rubrik dan cara mengajar menyusul sesudahnya.",
+        "evidence_quote": "Setelah tujuan ditetapkan, langkah berikutnya adalah memilih konten yang paling relevan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Program gabungan gizi, ekonomi, dan antropologi sedang merumuskan tujuan pembelajaran. Rumusan mana yang paling menekankan integrasi?",
+        "options": [
+          "Mahasiswa menilai hidangan hajatan dari sisi gizi, biaya, dan budaya sekaligus",
+          "Mahasiswa menguasai konsep dasar gizi, ekonomi, dan antropologi dengan baik",
+          "Mahasiswa memilih satu dari tiga bidang untuk didalami sampai tugas akhirnya",
+          "Mahasiswa membuat laporan gizi, laporan biaya, dan laporan budaya hidangan hajatan"
+        ],
+        "answer_index": 0,
+        "explanation": "Tujuan yang menekankan integrasi meminta beberapa perspektif dipakai bersamaan pada satu masalah. Tiga laporan tentang hidangan hajatan memang membahas hal yang sama, tetapi tiap laporan masih bisa ditulis tanpa menyentuh dua bidang lainnya.",
+        "evidence_quote": "mampu menganalisis masalah lingkungan dari perspektif ilmiah, ekonomi, dan kebijakan secara bersamaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah kampus, mahasiswa tahun pertama belajar dasar biologi, ekonomi, dan informatika. Mulai tahun kedua, tiap mahasiswa memilih bioekonomi atau bioinformatika. Model struktur program apa yang dipakai?",
+        "options": [
+          "Model jalur atau spesialisasi",
+          "Model berbasis proyek atau penelitian",
+          "Model ko-kurikuler lintas jurusan",
+          "Model mata kuliah inti multidisiplin"
+        ],
+        "answer_index": 0,
+        "explanation": "Mahasiswa mempelajari dasar beberapa disiplin, lalu memilih arah yang menggabungkan dua bidang. Pada model mata kuliah inti, integrasinya dibawa oleh rangkaian kuliah wajib yang memang dirancang untuk memadukan bidang, seperti seminar interdisipliner.",
+        "evidence_quote": "kemudian memilih jalur spesialisasi yang menggabungkan dua atau lebih bidang studi",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Mahasiswa sebuah program sudah berlatih memadukan ilmu di mata kuliah wajib dan tugas akhir. Pengelola ingin menambahkan model ko-kurikuler. Rencana mana yang termasuk model itu?",
+        "options": [
+          "Membuka jalur spesialisasi gabungan dua jurusan",
+          "Membuka klub studi dan magang lintas jurusan",
+          "Mewajibkan seminar interdisipliner tiap semester",
+          "Mengganti tugas akhir dengan proyek capstone bersama"
+        ],
+        "answer_index": 1,
+        "explanation": "Model ko-kurikuler mengintegrasikan pembelajaran lewat kegiatan di luar kelas, seperti klub studi dan magang. Seminar wajib termasuk model mata kuliah inti, proyek capstone termasuk model berbasis proyek, dan spesialisasi gabungan termasuk model jalur.",
+        "evidence_quote": "mengintegrasikan pembelajaran lewat kegiatan luar kelas seperti lokakarya, klub studi, atau program magang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Program empat semester ingin penerapan ilmu lintas disiplin tumbuh secara bertahap. Urutan kegiatan mana yang paling sesuai?",
+        "options": [
+          "Studi kasus lokal, analisis isu komunitas, proyek solusi, proyek capstone",
+          "Proyek solusi, studi kasus lokal, proyek capstone, analisis isu komunitas",
+          "Proyek capstone, proyek solusi, analisis isu komunitas, studi kasus lokal",
+          "Analisis isu komunitas, proyek capstone, studi kasus lokal, proyek solusi"
+        ],
+        "answer_index": 0,
+        "explanation": "Mahasiswa mulai dari menelaah kasus, lalu menganalisis isu, mengembangkan solusi, dan menutupnya dengan proyek akhir yang merangkum semuanya. Kalau capstone diletakkan lebih awal, tahapan yang menyiapkan mahasiswa ke sana belum dilalui.",
+        "evidence_quote": "memudahkan interaksi dan penerapan pengetahuan lintas disiplin secara bertahap",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mahasiswa berkata kepada dosennya, \"Kami diminta memadukan statistika dan sejarah, tetapi belum pernah melihat orang melakukannya.\" Langkah mana yang paling langsung menjawab keluhan itu?",
+        "options": [
+          "Mahasiswa menulis refleksi tentang kesulitan memadukan kedua bidang",
+          "Dosen kedua bidang membahas satu arsip bersama di kelas yang sama",
+          "Mahasiswa mendapat masalah terbuka untuk dipecahkan dalam kelompok",
+          "Dosen kedua bidang mengajar bergantian, masing-masing di minggunya"
+        ],
+        "answer_index": 1,
+        "explanation": "Lewat co-teaching, mahasiswa melihat sendiri integrasi ilmu dipraktikkan oleh pengajarnya. Mengajar bergantian juga melibatkan dua dosen, tetapi kedua bidang tetap tampil terpisah, sehingga contohnya belum ada.",
+        "evidence_quote": "bisa secara langsung mencontohkan bagaimana integrasi ilmu dipraktikkan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Tujuan sebuah program adalah kemampuan memadukan biologi, ekonomi, dan hukum. Ujian akhirnya berisi 20 soal biologi, 20 soal ekonomi, dan 20 soal hukum. Penilaian mana yang tepat tentang ujian itu?",
+        "options": [
+          "Sudah selaras, sebab nilai totalnya menggabungkan ketiga bidang",
+          "Sudah selaras, sebab ketiga bidang mendapat porsi yang sama",
+          "Belum selaras, sebab jumlah soal tiap bidang masih terlalu sedikit",
+          "Belum selaras, sebab kemampuan yang dituju belum terukur"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalau tujuannya integrasi, alat ukurnya harus menagih integrasi juga. Menjumlahkan nilai tiga bidang hanya menggabungkan angka, sedangkan kemampuan menghubungkan ilmunya tidak pernah diuji.",
+        "evidence_quote": "Mengukur pemahaman masing-masing disiplin secara terpisah tidak cukup untuk itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Produk akhir sebuah kelompok sudah dinilai. Dosen masih ingin tahu bagaimana tiap mahasiswa memikirkan cara memadukan fisika dan musik ketika merancang alat itu. Bentuk evaluasi mana yang paling cocok ditambahkan?",
+        "options": [
+          "Debat multidisiplin",
+          "Penilaian ulang produk",
+          "Rubrik terintegrasi",
+          "Esai reflektif"
+        ],
+        "answer_index": 3,
+        "explanation": "Esai reflektif memberi ruang bagi mahasiswa untuk merenungkan caranya memadukan pengetahuan. Debat melatih penyampaian gagasan kepada audiens yang beragam, sedangkan rubrik adalah kriteria penilaian yang dipegang dosen.",
+        "evidence_quote": "agar mahasiswa dapat merenungkan cara mereka memadukan pengetahuan demi memecahkan suatu masalah",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_asesmen-dan-evaluasi-dalam-konteks-multidisiplin.html": [
+      {
+        "question": "Kelas gabungan IPA dan seni membuat instalasi untuk taman kota. Kriterianya dibagikan sejak awal, guru memberi masukan tiap minggu, dan nilai akhir diambil dari mutu instalasi saja. Prinsip asesmen mana yang belum terpenuhi?",
+        "options": [
+          "Bersifat otentik atau mirip tugas nyata",
+          "Berbasis kriteria yang eksplisit",
+          "Menyeimbangkan proses dan produk",
+          "Memadukan umpan balik dan penilaian akhir"
+        ],
+        "answer_index": 2,
+        "explanation": "Kerja sama, dinamika kelompok, dan refleksi siswa juga perlu dinilai, padahal di sini angkanya hanya datang dari hasil jadi. Masukan mingguan memang menyentuh proses, tetapi fungsinya formatif: menuntun perbaikan, dan belum masuk ke penilaian.",
+        "evidence_quote": "Menilai jalannya proses pembelajaran (seperti kolaborasi tim, dinamika kelompok, dan refleksi mandiri) sekaligus mengevaluasi kualitas produk akhir",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam proyek lintas mata pelajaran, guru melakukan empat hal berikut. Mana yang berfungsi sebagai penilaian formatif?",
+        "options": [
+          "Rata-rata nilai seluruh tugas yang ditulis di rapor semester",
+          "Catatan pada draf kedua yang dipakai tim untuk menulis draf ketiga",
+          "Komentar penguji yang menyertai nilai presentasi di hari terakhir",
+          "Skor laporan akhir yang dihitung dengan rubrik empat tingkat"
+        ],
+        "answer_index": 1,
+        "explanation": "Penilaian formatif berupa umpan balik yang menuntun proses belajar selagi masih berjalan. Komentar penguji di hari terakhir juga berbentuk umpan balik, tetapi datang bersama penilaian akhir yang mengukur pencapaian, jadi fungsinya sumatif.",
+        "evidence_quote": "Memberikan umpan balik berkelanjutan (formatif) untuk menuntun proses belajar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru menyiapkan Performance Assessment untuk kelas multidisiplin. Tugas mana yang memenuhi syarat utamanya?",
+        "options": [
+          "Memaparkan usulan jalur sepeda berbekal data cedera dan ongkos pembangunan",
+          "Memperagakan pengukuran keasaman larutan lalu menjelaskan tiap langkah kerjanya",
+          "Memaparkan urutan peristiwa sebuah perang berdasarkan arsip dan surat dari zamannya",
+          "Memperagakan cara mengukur denyut nadi, lalu menghitung laba warung di soal berikutnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Tugas kinerja di kelas multidisiplin harus menuntut sintesis sedikitnya dua disiplin, dan usulan jalur sepeda mempertemukan ilmu kesehatan dengan ekonomi. Mengukur denyut nadi lalu menghitung laba memang memakai dua ilmu, tetapi keduanya tidak pernah dipadukan.",
+        "evidence_quote": "tugas tersebut secara inheren membutuhkan sintesis dari minimal dua disiplin ilmu yang berbeda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rubrik proyek debu jalan raya sudah memuat kriteria \"akurasi pengukuran kadar debu\". Kriteria tambahan mana yang membuatnya menjadi rubrik terintegrasi?",
+        "options": [
+          "Kejelasan tabel dan grafik yang menyajikan kadar debu",
+          "Kelengkapan data kadar debu dan data cara warga bepergian",
+          "Akurasi survei tentang cara warga bepergian setiap hari",
+          "Ketajaman mengaitkan kadar debu dengan cara warga bepergian"
+        ],
+        "answer_index": 3,
+        "explanation": "Dimensi lintas disiplin menilai bagaimana pengetahuan digabungkan, misalnya membaca arti sosial dari temuan ilmiah. Kelengkapan dua macam data memang membawa ilmu sosial masuk, tetapi yang dinilai baru keberadaan datanya.",
+        "evidence_quote": "kriteria penilaian juga mencakup \"kemampuan menganalisis implikasi sosial dari temuan ilmiah tersebut\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah rubrik, tingkat \"Cukup\" hanya dijelaskan dengan kalimat \"integrasinya lumayan\". Pengganti mana yang paling membantu penilai?",
+        "options": [
+          "Konsep dua bidang terhubung, tetapi satu bagian masih terputus",
+          "Siswa sudah memadukan ilmu dengan cara yang cukup memadai",
+          "Perpaduan ilmunya berada di antara tingkat baik dan kurang",
+          "Mutu integrasinya setara dengan nilai 70 sampai 79 di rapor"
+        ],
+        "answer_index": 0,
+        "explanation": "Deskriptor yang baik menyebut tanda yang bisa dilihat pada karya siswa, misalnya konsep mana yang tersambung dan mana yang belum. Rentang nilai tampak pasti, tetapi tidak memberi tahu apa yang harus dicari di dalam karya itu.",
+        "evidence_quote": "didukung deskripsi indikator yang konkret",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah laporan tentang kebiasaan begadang punya bab biologi, bab psikologi, dan bab sosiologi. Paragraf penutupnya mencoba merangkai ketiganya, padahal temuan tiap bab tetap berjalan sendiri. Tingkat mana yang tepat untuk kriteria integrasi konseptual?",
+        "options": [
+          "Belum Tercapai, sebab tiap bab hanya memakai satu bidang",
+          "Perlu Perbaikan, sebab upaya memadukan ada tetapi belum berhasil",
+          "Sangat Baik, sebab jumlah bidang yang dipakai mencapai tiga",
+          "Cukup, sebab tiga bidang sudah dibahas secara memadai"
+        ],
+        "answer_index": 1,
+        "explanation": "Kriteria ini melihat keterhubungan konsep. Tingkat Cukup sudah menuntut konsep yang tersambung walau ada bagian yang terputus, sedangkan di sini tiap bab masih terpisah. Tingkat Belum Tercapai berlaku kalau upaya menghubungkan memang tidak ada.",
+        "evidence_quote": "Berupaya memadukan konsep, tetapi wawasan dari tiap disiplin masih terlihat terpisah.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Rubrik proyek poster kesehatan dibuat oleh guru biologi. Unsur seninya dinilai dengan satu kriteria, yaitu \"kerapian\". Perbaikan mana yang paling sesuai dengan cara menyusun rubrik terintegrasi?",
+        "options": [
+          "Menyusun ulang rubrik itu bersama guru seni",
+          "Menaikkan bobot kerapian sampai setara biologi",
+          "Memindahkan unsur seni ke rubrik yang terpisah",
+          "Meminta guru seni memakai rubrik itu saat menilai"
+        ],
+        "answer_index": 0,
+        "explanation": "Rubrik terintegrasi sebaiknya dikembangkan bersama pengajar dari tiap disiplin agar semua perspektif mendapat tempat yang adil. Kalau guru seni hanya memakai rubrik yang sudah jadi, pandangan bidang seni tentang mutu poster tetap belum masuk ke kriterianya.",
+        "evidence_quote": "sebaiknya dilakukan secara kolaboratif oleh para pengajar dari berbagai disiplin ilmu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di portofolionya, seorang siswa menulis satu halaman: mengapa ia memilih desain kemasan jamu ini, bagaimana kimia dan seni bertemu di dalamnya, dan apa yang ia pelajari. Halaman itu termasuk bagian mana?",
+        "options": [
+          "Artefak pilihan",
+          "Catatan refleksi",
+          "Rekam jejak evaluasi",
+          "Pernyataan tujuan"
+        ],
+        "answer_index": 1,
+        "explanation": "Alasan memilih karya, proses penggabungan ilmu, dan pelajaran yang didapat adalah isi catatan refleksi. Artefak pilihan adalah karyanya sendiri, yaitu desain kemasan jamu itu.",
+        "evidence_quote": "Tulisan singkat yang menjelaskan alasan pemilihan karya tersebut, bagaimana proses penggabungan ilmunya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Agar portofolio kelas tampak rapi, seorang guru meminta siswa hanya menyimpan versi akhir dari karya terbaik mereka. Apa yang paling mungkin hilang dari penilaian?",
+        "options": [
+          "Keragaman bentuk karya yang dikumpulkan",
+          "Bukti mutu hasil akhir yang dicapai siswa",
+          "Kesempatan memadukan dua bidang ilmu",
+          "Gambaran tumbuhnya cara berpikir siswa"
+        ],
+        "answer_index": 3,
+        "explanation": "Draf kasar, coretan awal, dan revisi memperlihatkan bagaimana pikiran siswa bergerak, dan bagian itulah yang disisihkan. Karya akhir tetap bisa beragam bentuknya dan tetap menunjukkan mutu serta perpaduan ilmunya.",
+        "evidence_quote": "catatan perbaikan, serta revisi untuk menunjukkan dinamika berpikir mereka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama dua bulan, tim lintas jurusan mengumpulkan data sendiri tentang warung sekitar kampus yang gulung tikar, dari sisi ekonomi, hukum, dan sosiologi. Kegiatannya ditutup dengan obrolan bersama dosen. Ciri Project-Based Evaluation mana yang belum ada?",
+        "options": [
+          "Kerja sama lintas latar belakang",
+          "Riset mendalam yang mandiri",
+          "Hasil akhir yang berwujud",
+          "Tugas yang kompleks dan otentik"
+        ],
+        "answer_index": 2,
+        "explanation": "Proyek semacam ini harus berujung pada karya nyata, misalnya purwarupa, aplikasi, pameran, atau laporan kebijakan. Riset, kerja tim lintas jurusan, dan masalah nyata sudah hadir, sedangkan obrolan penutup belum menghasilkan karya yang bisa diukur.",
+        "evidence_quote": "baik berupa purwarupa fisik, aplikasi digital, pameran publik, maupun laporan kebijakan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_studi-kasus-penerapan-pembelajaran-multidisiplin.html": [
+      {
+        "question": "Sebuah kampus meniru program gelar multidisiplin di West Virginia University. Rencana studi mana yang paling sesuai dengan pola itu?",
+        "options": [
+          "Mahasiswa mengikuti pelatihan singkat yang disusun oleh tiga fakultas",
+          "Mahasiswa teknik mengambil sebagian kuliah ilmu non-teknik dari kampusnya",
+          "Mahasiswa merangkai minor Hukum, Gizi, dan Jurnalistik pilihannya sendiri",
+          "Mahasiswa merancang purwarupa bersama pabrik dan perusahaan rintisan"
+        ],
+        "answer_index": 2,
+        "explanation": "Program di West Virginia University membebaskan mahasiswa merancang kurikulumnya dari tiga minor pilihan. Porsi ilmu non-teknik di kampus teknik adalah pola IIT di India, sedangkan purwarupa bersama dunia usaha adalah pola HAMK Design Factory.",
+        "evidence_quote": "merancang kurikulum mandiri dengan menggabungkan tiga bidang minor pilihan mereka",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah koperasi ingin meniru terobosan utama Grameen Bank. Aturan mana yang paling sesuai?",
+        "options": [
+          "Pedagang miskin tanpa aset tetap boleh meminjam modal usaha",
+          "Warga dengan catatan bank yang baik mendapat pinjaman lebih dulu",
+          "Pedagang boleh meminjam besar asal menjaminkan sertifikat rumah",
+          "Warga miskin menerima uang tunai yang tidak perlu dikembalikan"
+        ],
+        "answer_index": 0,
+        "explanation": "Grameen Bank meminjamkan modal usaha kecil tanpa jaminan kepada warga miskin yang ditolak perbankan konvensional. Uang yang tidak perlu dikembalikan adalah bantuan, sedangkan syarat sertifikat atau catatan bank kembali menyisihkan warga yang selama ini ditolak.",
+        "evidence_quote": "Lembaga ini memberikan pinjaman modal usaha kecil tanpa jaminan kepada warga miskin yang selama ini ditolak oleh sistem perbankan konvensional.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Human Genome Project melibatkan banyak bidang. Pekerjaan mana yang paling mencerminkan peran bioinformatika di dalamnya?",
+        "options": [
+          "Mengamati kerja gen di dalam sel hidup di laboratorium",
+          "Menelusuri sebaran penyakit di suatu kelompok penduduk",
+          "Menimbang boleh tidaknya data gen seseorang dipakai",
+          "Mengolah data urutan gen yang jumlahnya sangat besar"
+        ],
+        "answer_index": 3,
+        "explanation": "Bioinformatika memadukan biologi dan ilmu komputer, sehingga perannya ada pada pengolahan data genomik. Menimbang boleh tidaknya data dipakai adalah wilayah bioetika, bidang lain yang juga ikut menopang proyek ini.",
+        "evidence_quote": "memegang peran penting dalam mengolah data genomik tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah gelas pintar buatan mahasiswa dan perusahaan rintisan disukai calon pembeli, dan pabrik sanggup membuatnya. Setelah dihitung, ongkos produksinya melebihi harga yang mau dibayar orang. Aspek mana yang belum terpenuhi?",
+        "options": [
+          "Desirability",
+          "Viability",
+          "Time-to-market",
+          "Feasibility"
+        ],
+        "answer_index": 1,
+        "explanation": "Viability menyangkut kelangsungan bisnis, dan produk yang ongkosnya melebihi harga jual sulit bertahan. Feasibility sudah terpenuhi karena pabrik mampu membuatnya, begitu pula desirability karena calon pembeli menyukainya.",
+        "evidence_quote": "kelayakan teknis (*feasibility*), serta kelangsungan bisnis (*viability*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat membuat beras analog dari uwi, butirannya mudah hancur. Tim lalu mengatur ulang suhu, tekanan, dan kadar air di mesin sampai butirannya terbentuk rapi. Unsur STE(A)M mana yang paling berperan pada langkah ini?",
+        "options": [
+          "Technology",
+          "Engineering",
+          "Science",
+          "Mathematics"
+        ],
+        "answer_index": 1,
+        "explanation": "Merekayasa mesin dan mengatur parameter seperti suhu, tekanan, dan kadar air termasuk bagian Engineering. Technology juga berhubungan dengan ekstrusi, tetapi sumbangannya adalah penerapan teknologi ekstrusi panas untuk mengubah tepung menjadi butiran.",
+        "evidence_quote": "Rekayasa mesin ekstrusi serta pengaturan parameter penting seperti suhu, tekanan, dan kadar air",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Desain botol minum dinyatakan selesai, lalu pabrik memberi tahu bahwa lekukannya sulit dicetak. Cara kerja lintas fungsi mana yang paling mungkin mencegah kejadian ini?",
+        "options": [
+          "Pabrik menerima desain yang sudah disetujui oleh seluruh pimpinan",
+          "Tim pemasaran menyiapkan promosi sejak desain mulai digambar",
+          "Pengembang produk ikut menguji prototipe selagi desain berubah",
+          "Desainer menuntaskan gambar CAD serinci mungkin sebelum diserahkan"
+        ],
+        "answer_index": 2,
+        "explanation": "Kerja lintas fungsi memakai prototipe cepat dan pengembangan berulang, sehingga kendala produksi dapat ketahuan lebih awal. Gambar CAD yang rinci tetap menyisakan masalah yang sama kalau baru dilihat pihak lain setelah desainnya selesai.",
+        "evidence_quote": "Perusahaan dapat mengidentifikasi kendala produksi lebih awal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah sekolah pelosok, banyak siswa sering absen saat musim panen. Kepala sekolah ingin memakai pendekatan Positive Deviance. Langkah awal mana yang sesuai?",
+        "options": [
+          "Meniru program kehadiran dari sekolah kota yang berhasil",
+          "Mewawancarai siswa yang paling sering absen tentang sebabnya",
+          "Mengajukan bantuan sepeda bagi siswa yang rumahnya jauh",
+          "Mempelajari kebiasaan siswa setempat yang tetap rajin masuk"
+        ],
+        "answer_index": 3,
+        "explanation": "Positive Deviance mencari orang di komunitas yang sama, dengan kesulitan yang sama, tetapi hasilnya baik, lalu menyebarkan kebiasaannya. Mewawancarai siswa yang sering absen menggali masalahnya, sedangkan pendekatan ini berangkat dari yang sudah berhasil.",
+        "evidence_quote": "berfokus mencari keluarga miskin di komunitas setempat yang anak-anaknya justru tumbuh sehat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Program gizi anak di Vietnam dan kredit mikro Grameen Bank tampak sangat berbeda. Kesamaan apa yang menjelaskan keberhasilan yang dilaporkan dari keduanya?",
+        "options": [
+          "Modalnya didatangkan dari lembaga di luar desa",
+          "Pesertanya dipilih dari warga yang punya usaha",
+          "Solusinya ditiru dari warga yang sudah berhasil",
+          "Caranya disesuaikan dengan keadaan nyata warga"
+        ],
+        "answer_index": 3,
+        "explanation": "Kebiasaan makan yang disebarkan di Vietnam selaras dengan kemampuan dan budaya warga, dan Grameen Bank menyesuaikan instrumen keuangannya dengan realitas sosial. Meniru warga yang sudah berhasil hanya berlaku untuk program di Vietnam.",
+        "evidence_quote": "penyesuaian instrumen keuangan dengan realitas sosial sanggup memicu perubahan kesejahteraan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah desa ingin mengikuti jejak Kampung Flory. Lahannya tersedia, akun promosinya sudah aktif, dan rencana wisatanya baru saja selesai dibuat konsultan dari kota. Apa yang paling perlu ditambahkan?",
+        "options": [
+          "Keterlibatan warga, pemerintah daerah, pelaku usaha, dan kampus",
+          "Investor besar yang membiayai seluruh pembangunan wisatanya",
+          "Tim konsultan yang lebih lengkap, dari arsitek sampai ahli ekonomi",
+          "Kerja sama agen wisata dan perusahaan transportasi dari kota"
+        ],
+        "answer_index": 0,
+        "explanation": "Transformasi Kampung Flory terwujud berkat kolaborasi erat warga desa, pemerintah daerah, pelaku usaha, dan akademisi. Tim konsultan yang lebih lengkap memang menambah keahlian, tetapi warga dan pihak setempat tetap belum ikut merencanakan.",
+        "evidence_quote": "perencanaan wilayah yang melibatkan berbagai pemangku kepentingan mampu melahirkan nilai ekonomi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah yayasan nirlaba buntu pada satu soal teknis. Mereka ingin mengumumkannya agar ahli dari bidang dan negara mana saja bisa mengirim jawaban. Model kolaborasi mana yang paling cocok ditiru?",
+        "options": [
+          "InnoCentive",
+          "Earth Institute",
+          "HAMK Design Factory",
+          "The Cancer Genome Atlas"
+        ],
+        "answer_index": 0,
+        "explanation": "InnoCentive memfasilitasi organisasi untuk melempar tantangan kepada publik, lalu jaringan ahli lintas bidang menyumbangkan keahliannya. The Cancer Genome Atlas juga berskala global, tetapi wadah itu mempertemukan ilmuwan antarinstitusi dalam riset kanker.",
+        "evidence_quote": "untuk melempar berbagai tantangan sosial maupun ilmiah kepada publik",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_masa-depan-pembelajaran-multidisiplin-dan-tren-yang-muncul.html": [
+      {
+        "question": "Aplikasi jadwal angkot berjalan tanpa galat, tetapi penumpang lansia tetap memilih bertanya ke sopir. Menurut tren kolaborasi lintas bidang, siapa yang paling perlu diajak masuk ke tim pengembangnya?",
+        "options": [
+          "Ekonom dan pakar hukum",
+          "Desainer dan pakar humaniora",
+          "Ahli jaringan dan analis data",
+          "Pemrogram dan ahli keamanan data"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam proyek teknologi, para ahli bekerja bersama desainer dan pakar humaniora supaya solusinya tepat sasaran. Aplikasi ini sudah beres secara teknis, jadi menambah pemrogram memperkuat bagian yang sudah berjalan.",
+        "evidence_quote": "para ahli bekerja bersama desainer dan pakar humaniora guna melahirkan solusi yang tepat sasaran",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sekolah ingin mengikuti tren pembelajaran berbasis keterampilan. Perubahan mana yang paling sesuai?",
+        "options": [
+          "Tes hafalan rumus dipindahkan ke aplikasi kuis yang seru",
+          "Kelas hafalan dibagi menurut kecepatan belajar tiap siswa",
+          "Materi teori diperbanyak supaya siswa lebih siap bekerja",
+          "Tes hafalan rumus diganti tugas menyusun anggaran pentas seni"
+        ],
+        "answer_index": 3,
+        "explanation": "Arah tren ini adalah menerapkan pengetahuan dalam situasi nyata sambil melatih berpikir kritis, kreativitas, dan kerja sama. Aplikasi kuis mengganti medianya, sedangkan yang dilatih tetap hafalan.",
+        "evidence_quote": "Kurikulum akan lebih diarahkan pada penerapan langsung dalam situasi nyata",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu kelas menjelajahi benteng kuno lewat Augmented Reality. Setiap siswa mendapat tur dan penjelasan yang sama persis. Tren masa depan mana yang paling tergambar?",
+        "options": [
+          "Pembelajaran berbasis keterampilan",
+          "Penggunaan teknologi inovatif",
+          "Personalisasi pembelajaran",
+          "Kurikulum fleksibel dan adaptif"
+        ],
+        "answer_index": 1,
+        "explanation": "AR untuk menjelajahi situs sejarah termasuk pemakaian teknologi inovatif yang membuat belajar terasa lebih hidup. Personalisasi juga memakai teknologi, tetapi syaratnya materi berubah menurut kebutuhan tiap siswa, padahal di kelas ini semuanya sama.",
+        "evidence_quote": "menjelajahi situs sejarah lewat AR, membuat kegiatan belajar terasa lebih hidup",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap tahun, sebuah kampus meninjau isi program studinya, membuang modul yang usang, dan memasukkan bidang yang baru muncul. Tren mana yang sedang dijalankan kampus itu?",
+        "options": [
+          "Kolaborasi lintas bidang yang erat",
+          "Pembelajaran karier terintegrasi",
+          "Personalisasi dengan teknologi",
+          "Kurikulum fleksibel dan adaptif"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang lentur di sini adalah isi kurikulumnya, yang mengikuti perkembangan zaman. Personalisasi juga berarti menyesuaikan, tetapi penyesuaiannya tertuju pada kebutuhan dan kecepatan masing-masing siswa.",
+        "evidence_quote": "Kurikulum pendidikan akan menjadi lebih lentur untuk menyesuaikan dengan perkembangan zaman yang cepat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siapa yang paling menggambarkan gagasan belajar sepanjang hayat (lifelong learning)?",
+        "options": [
+          "Lulusan terbaik yang bekerja sesuai dengan ilmu dari kampusnya",
+          "Pustakawan senior yang belajar mengolah data atas kemauannya sendiri",
+          "Siswa yang mengikuti les setiap sore sejak kelas satu sampai lulus",
+          "Mahasiswa yang mengambil dua jurusan supaya lulus dengan dua gelar"
+        ],
+        "answer_index": 1,
+        "explanation": "Belajar sepanjang hayat berjalan mandiri dan terus berlanjut setelah sekolah selesai, supaya seseorang tetap relevan. Dua gelar menunjukkan usaha belajar yang besar, tetapi semuanya masih berlangsung di masa pendidikan formal.",
+        "evidence_quote": "mendorong proses belajar yang terus berjalan secara mandiri di kehidupan sehari-hari setelah lulus sekolah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah universitas punya dana untuk satu program teknologi, dan sasarannya adalah pendidikan yang inklusif dan merata. Pilihan mana yang paling sesuai dengan sasaran itu?",
+        "options": [
+          "Laboratorium VR paling lengkap di kampus utama",
+          "Sistem AI yang memberi remedial bagi mahasiswanya",
+          "Modul terbuka yang bisa dibuka warga di mana pun",
+          "Perangkat IoT untuk memantau ruang kuliah"
+        ],
+        "answer_index": 2,
+        "explanation": "Platform daring dan modul terbuka menjadi sarana utama untuk meratakan akses belajar, termasuk bagi penyandang disabilitas dan warga daerah pelosok. Laboratorium VR dan remedial AI dapat memperkaya belajar, tetapi yang menikmatinya hanya orang yang sudah ada di kampus itu.",
+        "evidence_quote": "lewat platform belajar daring dan modul terbuka, menjadi sarana utama untuk meratakan akses ini",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Empat pelamar memperkenalkan diri. Siapa yang paling cocok dengan gambaran T-shaped skills?",
+        "options": [
+          "Ahli akuntansi yang memahami dasar hukum dan pemasaran",
+          "Ahli akuntansi yang memusatkan diri pada audit perbankan",
+          "Ahli yang menguasai akuntansi dan hukum sama dalamnya",
+          "Lulusan yang mengenal dasar akuntansi, hukum, dan pemasaran"
+        ],
+        "answer_index": 0,
+        "explanation": "T-shaped skills berarti satu keahlian mendalam ditambah pemahaman tentang bidang di sekitarnya. Lulusan yang mengenal dasar tiga bidang punya keluasan, tetapi belum punya satu keahlian yang dalam.",
+        "evidence_quote": "memiliki satu keahlian mendalam sekaligus memahami bidang-bidang lain di sekitarnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kampus menambah kuliah tatap muka tentang kerja tim, tetapi mahasiswanya masih kikuk bekerja dalam kelompok. Tambahan mana yang paling sejalan dengan pembelajaran karier yang terintegrasi?",
+        "options": [
+          "Seminar alumni tentang rahasia sukses berkarier",
+          "Kuliah lanjutan tentang teori kerja tim modern",
+          "Proyek dari perusahaan dengan bimbingan mentor",
+          "Modul daring tentang cara membagi tugas"
+        ],
+        "answer_index": 2,
+        "explanation": "Kerja sama tim diasah lewat interaksi nyata, sehingga proyek industri dan mentor memberi latihan yang tidak diberikan ruang kuliah. Seminar alumni membawa cerita dari dunia kerja, tetapi mahasiswa tetap duduk mendengarkan.",
+        "evidence_quote": "Mendengarkan kuliah di dalam kelas saja belum cukup untuk menumbuhkannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk tugas tentang kemiskinan nelayan, seorang siswa baru mengumpulkan data harga ikan. Langkah mana yang paling mencerminkan pendekatan holistik?",
+        "options": [
+          "Menelusuri sejarah desa dan perubahan kondisi lautnya",
+          "Memperpanjang data harga ikan sampai dua puluh tahun",
+          "Memeriksa catatan utang dan tabungan keluarga nelayan",
+          "Menghitung untung rugi nelayan dan pedagang tiap musim"
+        ],
+        "answer_index": 0,
+        "explanation": "Pendekatan holistik melihat masalah sosial dari berbagai sudut, seperti ekonomi, sejarah, dan lingkungan. Data harga yang lebih panjang, hitungan untung rugi, atau catatan utang membuat analisis lebih rinci, tetapi sudut pandangnya tetap ekonomi.",
+        "evidence_quote": "mulai dari ekonomi, sejarah, hingga lingkungan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Proyek lintas ilmu di sebuah kampus menghasilkan alat pengering panen yang bekerja baik. Dosennya menilai tantangan terbesar pendekatan multidisiplin belum terjawab. Apa yang paling mungkin ia maksud?",
+        "options": [
+          "Kepedulian mahasiswa pada petani belum tentu tumbuh",
+          "Alatnya belum tentu memakai teknologi yang paling baru",
+          "Produknya belum tentu laku dijual kepada pembeli di pasar",
+          "Timnya belum tentu mencakup semua bidang yang terkait"
+        ],
+        "answer_index": 0,
+        "explanation": "Tantangan terbesarnya adalah memastikan pendekatan multidisiplin juga menumbuhkan empati dan tanggung jawab sosial, di samping memecahkan masalah teknis. Kebaruan alat, kelengkapan tim, dan penjualan masih menyangkut hasil proyeknya.",
+        "evidence_quote": "juga menumbuhkan empati dan tanggung jawab sosial yang mendalam",
+        "difficulty": "sulit"
+      }
+    ]
+  }
+}
