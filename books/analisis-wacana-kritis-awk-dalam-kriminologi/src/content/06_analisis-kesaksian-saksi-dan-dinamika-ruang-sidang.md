@@ -86,6 +86,8 @@ Mari melihat bagaimana manipulasi bahasa terjadi dalam skenario persidangan keke
 2. **Metafora "Lampu Hijau":** Penggunaan metafora ini menyederhanakan interaksi manusia yang kompleks menjadi aturan lalu lintas yang mekanis, mengabaikan hak agensi korban.
 3. **Normalisasi:** Kata "wajar" digunakan untuk membangun ideologi bahwa perilaku predator adalah reaksi biologis yang tidak terelakkan terhadap stimulus tertentu.
 
+Kalau kamu pernah mengalami kekerasan seksual, kesalahannya ada pada pelaku. Kamu tidak harus menghadapinya sendirian, jadi mintalah dukungan dari orang yang kamu percaya, pendamping korban, atau tenaga kesehatan.
+
 ---
 
 ### 5. Representasi Matematis dalam Kredibilitas Wacana
