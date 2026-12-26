@@ -1,0 +1,1589 @@
+{
+  "book": "quarter-life-crisis",
+  "chapters": {
+    "content/01_memahami-quarter-life-crisis.html": [
+      {
+        "question": "Krisis paruh baya biasanya berkisar pada rasa menua atau takut akan kematian. Pada quarter-life crisis, pengalaman apa yang menjadi pusatnya?",
+        "options": [
+          "Memulai hidup dewasa yang belum tertata",
+          "Kehilangan peran yang lama dijalani",
+          "Menyesali pilihan yang telah lama diambil",
+          "Menyadari masa muda sudah hampir habis"
+        ],
+        "answer_index": 0,
+        "explanation": "Quarter-life crisis adalah krisis tentang awal mula. Kegelisahannya muncul saat seseorang beralih dari pendidikan yang terstruktur ke dunia dewasa yang penuh ketidakpastian. Kesan bahwa masa muda hampir habis lebih dekat dengan rasa menua pada krisis paruh baya.",
+        "evidence_quote": "QLC adalah krisis tentang **awal mula**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Memasuki usia 20-an diibaratkan seperti berkendara dengan GPS yang sinyalnya hilang di persimpangan. Dalam perumpamaan ini, apa yang membuat seseorang lumpuh?",
+        "options": [
+          "Ia tahu tujuannya, tetapi jalan ke sana tertutup",
+          "Ia boleh menuju ke mana saja, tetapi takut keliru",
+          "Ia ingin memilih sendiri, tetapi pemandunya masih mengatur",
+          "Ia melihat banyak papan arah, tetapi isinya bertentangan"
+        ],
+        "answer_index": 1,
+        "explanation": "Selama sekolah, orang tua, guru, dan sistem sekolah menunjukkan arah. Setelah itu semua jalan terbuka tanpa papan penunjuk, dan kebebasan itulah yang melumpuhkan. Jadi masalahnya tidak terletak pada jalan yang tertutup atau pemandu yang terlalu mengatur.",
+        "evidence_quote": "kebebasan itulah yang justru membuat kamu merasa lumpuh karena takut salah jalan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana buku Alexandra Robbins dan Abby Wilner (2001) menggeser cara orang memandang kegelisahan anak muda?",
+        "options": [
+          "Dari gangguan kejiwaan menjadi tahap biasa yang selesai seiring bertambahnya umur",
+          "Dari urusan sikap menjadi fenomena psikologis yang dipicu perubahan sosial",
+          "Dari akibat kesulitan ekonomi menjadi akibat pola asuh di dalam keluarga",
+          "Dari bagian krisis paruh baya menjadi krisis serupa yang datang lebih awal"
+        ],
+        "answer_index": 1,
+        "explanation": "Sebelumnya kegelisahan ini sering dianggap drama remaja yang terlambat atau sikap kurang bersyukur. Robbins dan Wilner menunjukkan bahwa ini fenomena psikologis nyata. Pemicunya ada pada perubahan struktur sosial, jadi pola asuh keluarga tidak menjadi pokoknya.",
+        "evidence_quote": "fenomena psikologis nyata yang dipicu oleh perubahan struktur sosial dunia modern",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa sumbangan Jeffrey Arnett bagi pembahasan quarter-life crisis?",
+        "options": [
+          "Rumus krisis sebagai selisih harapan dan kenyataan",
+          "Istilah untuk fase hidup yang menaungi krisis ini",
+          "Buku yang membuat istilah krisis ini populer",
+          "Gagasan bahwa banyaknya pilihan memicu kecemasan"
+        ],
+        "answer_index": 1,
+        "explanation": "Arnett memperkenalkan istilah emerging adulthood (masa beranjak dewasa), dan para psikolog mulai melihat krisis ini sebagai bagian dari fase itu. Buku yang memopulerkan istilah quarter-life crisis ditulis oleh Robbins dan Wilner.",
+        "evidence_quote": "Para psikolog mulai melihat ini sebagai bagian dari fase **Emerging Adulthood**",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang ayah heran karena anaknya yang berumur 25 tahun gelisah soal arah hidup, padahal dulu ia sendiri tidak begitu. Penjelasan mana yang paling sesuai?",
+        "options": [
+          "Harapan anak muda pada masanya lebih beragam",
+          "Daya tahan generasinya lebih terlatih oleh kesulitan",
+          "Kemandirian finansial pada masanya lebih lambat dicapai",
+          "Jalur hidup pada masa mudanya lebih sedikit cabangnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Dulu jalurnya cenderung linier: sekolah, bekerja di satu perusahaan sampai pensiun, menikah, lalu punya anak. Yang berbeda adalah konteks zamannya. Perbedaan itu tidak ada kaitannya dengan siapa yang lebih tangguh.",
+        "evidence_quote": "Dulu, jalur hidup cenderung linier",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Krisis dapat digambarkan sebagai ekspektasi dikurangi realitas. Gaji seseorang baru saja naik, tetapi rasa krisisnya malah bertambah. Keadaan mana yang cocok dengan gambaran itu?",
+        "options": [
+          "Harapannya naik sebesar kenaikan gajinya",
+          "Harapannya turun sementara gajinya terus naik",
+          "Harapannya naik melebihi kenaikan gajinya",
+          "Harapannya tetap sama seperti sebelum gajinya naik"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang menentukan besar krisis adalah selisih antara harapan dan kenyataan. Kalau kenyataan membaik tetapi harapan melaju lebih jauh, selisihnya melebar. Harapan yang naik sama besar hanya membuat selisihnya tetap.",
+        "evidence_quote": "\\text{Krisis} = \\text{Ekspektasi} - \\text{Realitas}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang berumur 29 tahun menyukai pekerjaannya dan yakin dengan bidangnya. Ia tetap merasa tertinggal karena orang tuanya sudah punya rumah pada umur 25. Alasan mana yang paling menjelaskan perasaannya?",
+        "options": [
+          "Pergeseran garis waktu kedewasaan",
+          "Narasi bahwa kita bisa jadi apa saja",
+          "Hilangnya panduan dari sekolah",
+          "Paradoks pilihan dalam berkarier"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang dewasa muda kini butuh waktu lebih lama untuk mandiri secara finansial, punya rumah, atau menikah. Kalau diukur dengan standar tradisional, mereka merasa terlambat. Orang ini sudah yakin dengan bidangnya, jadi banyaknya pilihan karier tidak menjelaskan perasaannya.",
+        "evidence_quote": "menciptakan perasaan \"terlambat\" atau \"tertinggal\" dibandingkan standar kesuksesan tradisional",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Maya, akuntan 26 tahun di perusahaan ternama, merasa terjebak dan gagal. Seandainya ia dipromosikan bulan depan, mengapa kegelisahannya mungkin tetap ada?",
+        "options": [
+          "Akar masalahnya ada pada perusahaan tempat ia bekerja sekarang",
+          "Pencapaiannya belum menyamai teman-teman kuliahnya yang lain",
+          "Pilihan karier yang terbuka baginya menjadi terlalu banyak",
+          "Pertanyaan tentang siapa dirinya di luar kerja belum terjawab"
+        ],
+        "answer_index": 3,
+        "explanation": "Maya sedang mencari makna dan mengalami krisis identitas, sedangkan pencapaiannya tidak kurang. Promosi menambah pencapaian, jadi bagian yang sebenarnya ia cari belum tersentuh. Unggahan teman memang membuatnya merasa gagal, tetapi akarnya ada pada makna dan identitas.",
+        "evidence_quote": "Yang Maya alami adalah **pencarian makna** dan **krisis identitas**.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Quarter-life crisis disamakan dengan masa kepompong sebelum ulat menjadi kupu-kupu. Sisi mana dari krisis ini yang ditonjolkan perumpamaan itu?",
+        "options": [
+          "Masa peralihan yang perlu, meski tidak nyaman",
+          "Masa menutup diri supaya lebih mengenal diri sendiri",
+          "Masa menunggu yang berakhir sendiri kalau umur bertambah",
+          "Masa jeda dari tuntutan sampai tenaga pulih kembali"
+        ],
+        "answer_index": 0,
+        "explanation": "Kepompong menggambarkan transisi dan pematangan: tidak nyaman, namun perlu. Perumpamaan ini tidak menyuruhmu menutup diri atau sekadar menunggu. Kalau rasanya berat atau berlangsung lama, bicarakan dengan psikolog atau tenaga profesional lain.",
+        "evidence_quote": "QLC adalah masa \"kepompong\" yang tidak nyaman namun perlu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Salah satu langkah awal menghadapi quarter-life crisis adalah audit ekspektasi. Pertanyaan mana yang menjalankan langkah itu?",
+        "options": [
+          "Berapa banyak orang seusiaku yang juga belum mencapai target ini?",
+          "Bagian mana dari perjuangan temanku yang tidak pernah ia unggah?",
+          "Kalau keluargaku tidak pernah tahu, apakah target ini tetap kukejar?",
+          "Berapa lama lagi target ini bisa kucapai dengan gajiku sekarang?"
+        ],
+        "answer_index": 2,
+        "explanation": "Audit ekspektasi memeriksa asal sebuah tujuan: keinginan sendiri atau harapan orang tua dan lingkungan. Mengingat bahwa banyak orang merasakan hal serupa termasuk normalisasi perasaan. Memikirkan sisi yang tidak diunggah termasuk langkah berhenti membandingkan.",
+        "evidence_quote": "Apakah tujuan hidup ini adalah keinginanku sendiri, atau sekadar ekspektasi orang tua dan lingkungan?",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_mengenali-gejala-dan-tanda-tanda-utama-quarter-life-crisis.html": [
+      {
+        "question": "Seorang pekerja lepas rajin melamar posisi tetap, tetapi sudah tiga kali ia mundur begitu disodori kontrak jangka panjang. Bentuk perasaan terjebak mana yang paling menggambarkannya?",
+        "options": [
+          "Ingin menetap, sekaligus takut terkunci",
+          "Berlari kencang, tetapi tetap di tempat",
+          "Mengulang hari-hari yang terasa kosong",
+          "Melaju jauh, tetapi lupa tujuan awalnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Ini ketakutan akan komitmen: ada keinginan untuk menetap, tetapi pilihan itu dikhawatirkan mengunci hidupnya selamanya. Roda hamster berbeda, karena di sana seseorang terus berlari tanpa merasa maju.",
+        "evidence_quote": "ketakutan bahwa pilihan tersebut akan mengunci kamu selamanya dalam kehidupan yang tidak kamu sukai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keadaan mana yang sering menjadi latar munculnya perasaan terjebak dalam quarter-life crisis?",
+        "options": [
+          "Ada banyak pilihan, dan semuanya terasa kurang pas",
+          "Ada sedikit pilihan karena kesempatan sudah lewat",
+          "Ada satu pilihan yang pas, tetapi sulit dijangkau",
+          "Ada banyak pilihan, dan semuanya terasa sama bagusnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Perasaan terjebak sering muncul di tengah pilihan yang melimpah, ketika tidak satu pun terasa benar-benar tepat. Pilihan yang semuanya terasa bagus belum cocok dengan gambaran itu, karena di sana masih ada yang terasa tepat.",
+        "evidence_quote": "dihadapkan pada terlalu banyak pilihan yang tidak satu pun terasa benar-benar tepat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pikiran mana yang paling menggambarkan jenis kecemasan khas quarter-life crisis?",
+        "options": [
+          "\"Bagaimana kalau wawancaraku di kantor itu berjalan buruk?\"",
+          "\"Bagaimana kalau bidang yang kupilih tahun lalu keliru?\"",
+          "\"Bagaimana kalau laporan triwulanku ditolak atasan?\"",
+          "\"Bagaimana kalau aku lupa materi di tengah presentasi?\""
+        ],
+        "answer_index": 1,
+        "explanation": "Kecemasan di sini bersifat eksistensial dan menyangkut masa depan, misalnya takut salah mengambil jurusan atau pekerjaan. Gugup menjelang presentasi atau wawancara terikat pada satu peristiwa yang segera lewat.",
+        "evidence_quote": "Kecemasan dalam QLC adalah kecemasan eksistensial tentang masa depan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebagai ilustrasi, kecemasan ≈ ketidakpastian × harapan ÷ kesiapan mental. Kalau ketiga unsur itu sama-sama menjadi dua kali lipat, apa yang terjadi pada kecemasan?",
+        "options": [
+          "Tetap seperti semula",
+          "Menjadi empat kali lipat",
+          "Menjadi setengahnya",
+          "Menjadi dua kali lipat"
+        ],
+        "answer_index": 3,
+        "explanation": "Bagian atas menjadi 2 × 2 = 4 kali lipat, lalu dibagi kesiapan mental yang menjadi 2 kali lipat, sehingga hasilnya 2 kali lipat. Kesiapan mental menahan sebagian kenaikan, tetapi dua unsur lain saling mengalikan. Rumus ini ilustrasi sederhana, jadi jangan dipakai untuk menilai kondisi seseorang.",
+        "evidence_quote": "\\text{Kecemasan} \\approx \\frac{\\text{Ketidakpastian} \\times \\text{Harapan}}{\\text{Kesiapan Mental}}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua tahun lalu seorang karyawan mengincar promosi dengan penuh semangat. Kini promosi itu ditawarkan dan ia menanggapinya dengan datar. Penjelasan mana yang paling sesuai dengan gejala hilangnya motivasi?",
+        "options": [
+          "Rasa takut gagal membuatnya menahan diri untuk menerima",
+          "Alasan yang dulu membuat promosi itu penting sudah pudar",
+          "Hidup yang sudah nyaman membuatnya makin malas berusaha",
+          "Tuntutan orang lain membuat promosi itu terasa mengikat"
+        ],
+        "answer_index": 1,
+        "explanation": "Salah satu bentuk gejala ini adalah kehilangan why, yaitu alasan kuat di balik apa yang dikerjakan. Target seperti promosi atau gaji besar lalu terasa hambar. Menyebutnya malas adalah salah tafsir terhadap gejala ini.",
+        "evidence_quote": "Kamu kehilangan alasan kuat mengapa kamu melakukan apa yang kamu lakukan sekarang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karyawan A merasa terkuras setiap malam padahal pekerjaannya ringan. Karyawan B menyerahkan tugas seadanya dan hanya menunggu jam pulang. Bagaimana keduanya paling tepat digambarkan?",
+        "options": [
+          "A apatis, B kehilangan why",
+          "A kehilangan why, B kelelahan emosional",
+          "A kelelahan emosional, B apatis",
+          "A apatis, B kelelahan emosional"
+        ],
+        "answer_index": 2,
+        "explanation": "Kelelahan emosional berarti lelah secara mental walau tidak banyak aktivitas berat. Apatis berarti tidak peduli lagi pada hasil kerja dan hanya ingin hari segera berakhir. Kalau keadaan seperti ini menetap, membicarakannya dengan dokter atau psikolog adalah langkah yang baik.",
+        "evidence_quote": "Kamu merasa lelah secara mental meskipun secara fisik kamu tidak melakukan banyak aktivitas berat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang makan siang bersama lima rekan kantornya setiap hari. Mungkinkah ia tetap mengalami isolasi sosial seperti yang dimaksud dalam quarter-life crisis?",
+        "options": [
+          "Mungkin, kalau ia merasa jauh secara batin dari mereka",
+          "Mungkin, kalau mereka lebih sering mengobrol lewat layar",
+          "Tidak, karena ia masih punya teman untuk diajak bicara",
+          "Tidak, karena isolasi dimulai dari menolak ajakan kumpul"
+        ],
+        "answer_index": 0,
+        "explanation": "Isolasi sosial di sini berarti perasaan terputus secara emosional, dan itu bisa terjadi walaupun temanmu tetap ada. Menolak ajakan kumpul memang salah satu tandanya, tetapi tidak menjadi syarat.",
+        "evidence_quote": "Kamu bisa merasakannya walaupun temanmu tetap ada.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang memberi nilai 1 sampai 10 pada empat gejala yang ia rasakan: terjebak 4, cemas 8, hilang motivasi 5, terisolasi 3. Apa kegunaan langkah ini?",
+        "options": [
+          "Membandingkan keadaannya dengan orang seusianya",
+          "Menemukan gejala yang paling mengganggunya saat ini",
+          "Memastikan apakah ia mengalami gangguan kecemasan",
+          "Menghitung jumlah nilai untuk mengukur berat krisisnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Skala ini dipakai untuk mengenali gejala yang paling dominan. Angkanya penilaian pribadi, jadi tidak dapat memastikan ada atau tidaknya gangguan. Kalau kecemasan mengganggu keseharian, bicarakan dengan psikolog atau dokter.",
+        "evidence_quote": "menilai gejala mana yang paling mengganggu kamu saat ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang yang merasa terjebak disarankan melakukan validasi, menilai gejalanya, dan menulis jurnal. Catatan mana yang paling sesuai dengan saran menulis jurnal?",
+        "options": [
+          "\"Rasa terjebak hari ini kuberi nilai 7, lebih tinggi daripada cemasku\"",
+          "\"Rasa terjebak ini datang karena pekerjaanku tidak lagi bermakna\"",
+          "\"Rasa terjebak ini paling kuat tiap Senin pagi menjelang rapat\"",
+          "\"Rasa terjebak ini nyata, dan merasakannya tidak membuatku lemah\""
+        ],
+        "answer_index": 2,
+        "explanation": "Lewat jurnal, yang dicatat adalah kapan perasaan terjebak biasanya muncul paling kuat. Memberi nilai termasuk langkah mengenali gejala yang dominan, sedangkan mengakui bahwa rasa itu nyata termasuk validasi.",
+        "evidence_quote": "Tuliskan kapan biasanya perasaan \"terjebak\" itu muncul paling kuat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gejala quarter-life crisis disamakan dengan lampu indikator bensin yang menyala di mobil. Cara membaca gejala mana yang sejalan dengan perumpamaan itu?",
+        "options": [
+          "Ada tujuan yang keliru dan perlu ditinggalkan",
+          "Ada bagian diri yang rusak dan perlu diganti",
+          "Ada beban berlebih yang perlu segera diturunkan",
+          "Ada tenaga batin yang menipis atau arah yang perlu ditinjau"
+        ],
+        "answer_index": 3,
+        "explanation": "Lampu bensin memberi peringatan dini. Begitu pula gejala ini: ada bahan bakar emosional yang perlu diisi atau rute yang perlu dikalibrasi. Mengisi ulang boleh dengan bantuan orang lain, termasuk tenaga profesional.",
+        "evidence_quote": "ada \"bahan bakar emosional\" yang perlu diisi ulang atau ada rute perjalanan yang perlu dikalibrasi ulang",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/03_penyebab-utama-di-balik-krisis-usia-20-an.html": [
+      {
+        "question": "Ekspektasi sosial datang dalam beberapa bentuk. Ucapan mana yang mencerminkan timeline yang kaku?",
+        "options": [
+          "\"Sudah kerja, kok belum beli mobil juga?\"",
+          "\"Lulusan terbaik kok kerjanya biasa saja?\"",
+          "\"Jabatanmu apa? Om susah menjelaskannya\"",
+          "\"Sudah 27, kok belum menikah juga?\""
+        ],
+        "answer_index": 3,
+        "explanation": "Timeline yang kaku mematok umur tertentu sebagai batas sebuah pencapaian, misalnya 25 untuk karier stabil dan 27 untuk menikah. Tuntutan punya mobil termasuk standar kesuksesan material, sedangkan soal nama jabatan termasuk prestise.",
+        "evidence_quote": "usia 27 adalah batas ideal untuk menikah",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang lulusan baru membandingkan usahanya yang berumur tiga bulan dengan usaha pamannya yang sudah berjalan dua puluh tahun. Ia lalu merasa tertinggal. Apa yang keliru dari cara ia menilai dirinya?",
+        "options": [
+          "Langkahnya terhenti karena terlalu banyak jalur terbuka",
+          "Lajunya diukur dengan garis akhir di jalur orang lain",
+          "Targetnya dipasang lebih rendah daripada kemampuannya",
+          "Lajunya diukur dengan garis awal di jalur yang sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Kita sering merasa tertinggal karena membandingkan kecepatan kita dengan garis akhir orang lain yang jalurnya berbeda. Langkah kita sendiri sebenarnya masih terus berjalan. Terlalu banyak jalur menjelaskan kelumpuhan saat memilih, padahal ia sudah memilih dan sudah melangkah.",
+        "evidence_quote": "membandingkan kecepatan kita dengan garis akhir orang lain yang jalurnya berbeda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan baru sudah bekerja keras selama tiga bulan. Ia cemas karena tidak tahu apakah hasilnya bagus dan apa tahap berikutnya. Aspek transisi mana yang paling menjelaskan kecemasannya?",
+        "options": [
+          "Hilangnya struktur",
+          "Kesenjangan keterampilan",
+          "Pergeseran peran",
+          "Paradoks pilihan"
+        ],
+        "answer_index": 0,
+        "explanation": "Di sekolah jalurnya jelas: belajar, ujian, naik kelas. Di dunia kerja kurikulum itu tidak ada, dan kerja keras belum tentu berbuah nilai A. Ia tidak mengeluhkan kemampuannya, jadi kesenjangan keterampilan kurang menjelaskan keadaannya.",
+        "evidence_quote": "Kamu bisa bekerja keras tetapi tidak mendapatkan \"nilai A\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lulusan A mendapat enam tawaran kerja dan sebulan kemudian belum menjawab satu pun. Lulusan B merasa tidak kompeten karena alat di kantornya tidak pernah dibahas saat kuliah. Apa yang dialami A dan B?",
+        "options": [
+          "A kesenjangan keterampilan, B analysis paralysis",
+          "A analysis paralysis, B hilangnya struktur",
+          "A analysis paralysis, B kesenjangan keterampilan",
+          "A hilangnya struktur, B kesenjangan keterampilan"
+        ],
+        "answer_index": 2,
+        "explanation": "Banyaknya pilihan membuat A lumpuh karena takut memutuskan dengan salah. B merasakan jarak antara pelajaran di bangku formal dan kebutuhan industri. Hilangnya struktur menyangkut jalur dan penilaian yang tidak lagi jelas.",
+        "evidence_quote": "Apa yang dipelajari di bangku formal sering tidak relevan dengan kebutuhan industri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang lulusan baru mengandalkan catatan kuliah, tetapi cara kerja di kantornya berubah tiap beberapa bulan. Dalam perumpamaan peta dan kompas, apa yang menjadi kompasnya?",
+        "options": [
+          "Pengetahuan dasar dari pendidikan formal",
+          "Nasihat senior yang sudah hafal jalannya",
+          "Rencana karier yang rinci untuk sepuluh tahun",
+          "Intuisi dan kemampuan menyesuaikan diri"
+        ],
+        "answer_index": 3,
+        "explanation": "Pendidikan memberi peta yang statis, sedangkan dunia kerja terus berubah seperti hutan belantara. Kompas mewakili intuisi dan adaptabilitas, yang dibutuhkan saat peta tidak lagi akurat. Pengetahuan dari pendidikan formal adalah petanya.",
+        "evidence_quote": "tidak diajarkan cara menggunakan **Kompas** (intuisi dan adaptabilitas)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siapa yang sedang mengalami kondisi sandwich generation?",
+        "options": [
+          "Orang yang membiayai ayahnya dan anaknya saat keuangannya belum stabil",
+          "Orang yang membiayai kuliah dua adiknya setelah ayahnya berhenti bekerja",
+          "Orang yang tinggal serumah dengan ayah dan anaknya untuk menghemat biaya",
+          "Orang yang masih dibiayai ayahnya saat ia sudah membesarkan anak sendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Sandwich generation berarti menanggung beban finansial dua pihak sekaligus, yaitu orang tua dan anak, saat diri sendiri belum stabil. Menanggung adik juga berat, tetapi bebannya tidak terjepit di antara generasi atas dan bawah.",
+        "evidence_quote": "harus menanggung beban finansial orang tua sekaligus anaknya saat dirinya sendiri belum stabil",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang berumur 26 tahun mengontrak rumah sendiri dan kini diajak orang tuanya berembuk soal urusan keluarga. Ia senang, tetapi merasa bersalah setiap kali tidak pulang. Pergeseran peran mana yang sedang ia jalani?",
+        "options": [
+          "Dari anak yang dilindungi menjadi penanggung nafkah keluarga",
+          "Dari anggota keluarga menjadi tamu yang sesekali berkunjung",
+          "Dari anak yang dilindungi menjadi dewasa yang setara",
+          "Dari anak yang patuh menjadi dewasa yang lepas dari kewajiban"
+        ],
+        "answer_index": 2,
+        "explanation": "Hubungan dengan orang tua bergeser dari melindungi menjadi setara. Di tengahnya muncul konflik batin antara ingin mandiri sepenuhnya dan tetap berbakti, dan rasa bersalah tadi menunjukkan bahwa kewajiban itu masih terasa. Menanggung nafkah keluarga baru muncul pada kondisi sandwich generation.",
+        "evidence_quote": "Terjadi pergeseran peran dari \"anak yang dilindungi\" menjadi \"dewasa yang setara\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua sahabat kuliah masih cocok setiap kali mengobrol dan tidak pernah bertengkar. Setelah bekerja, mereka makin jarang bertemu. Perubahan apa yang paling menjelaskannya?",
+        "options": [
+          "Persaingan karier membuat mereka canggung",
+          "Kedekatan kini perlu diusahakan",
+          "Teman kantor menggantikan teman lama",
+          "Nilai hidup mereka tidak lagi sejalan"
+        ],
+        "answer_index": 1,
+        "explanation": "Di kelas, teman ditemui setiap hari tanpa perlu direncanakan. Setelah itu persahabatan membutuhkan usaha, misalnya mencari jadwal temu. Perbedaan nilai bisa memisahkan teman, tetapi dua sahabat ini masih cocok.",
+        "evidence_quote": "Sekarang, persahabatan membutuhkan *effort*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Memilih pasangan hidup di usia 20-an terasa menegangkan karena ada pencarian lain yang berlangsung bersamaan dan belum selesai. Apa yang sedang ia cari?",
+        "options": [
+          "Kemandirian penuh dari orang tua",
+          "Jawaban tentang siapa dirinya",
+          "Pekerjaan stabil sebelum menikah",
+          "Teman baru yang lebih sejalan"
+        ],
+        "answer_index": 1,
+        "explanation": "Pencarian identitas diri yang belum selesai membuat pilihan ini berat. Dari sana muncul tarikan antara keinginan untuk bebas dan ketakutan akan kesepian. Kemandirian dari orang tua juga menimbulkan konflik batin, tetapi konflik itu menyangkut hubungan dengan orang tua.",
+        "evidence_quote": "Memilih pasangan hidup di tengah pencarian identitas diri yang belum selesai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Budi, seorang lulusan terbaik, merasa hampa setelah enam bulan bekerja. Penyebabnya ditelusuri ke ekspektasi sosial, transisi kerja, dan hubungan. Mana yang berakar pada hilangnya sesuatu yang dulu disediakan kampus?",
+        "options": [
+          "Transisi kerja dan hubungan",
+          "Ekspektasi sosial dan hubungan",
+          "Ekspektasi sosial dan transisi kerja",
+          "Transisi kerja saja"
+        ],
+        "answer_index": 0,
+        "explanation": "Kampus dulu memberi Budi struktur yang jelas dan dukungan teman. Hilangnya struktur menjelaskan sisi transisi kerja, dan hilangnya dukungan menjelaskan sisi hubungan. Ekspektasi sosial datang dari label lulusan terbaik yang justru masih menempel padanya.",
+        "evidence_quote": "kehilangan struktur dukungan sosial dari lingkungan kampusnya",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/04_psikologi-perkembangan-dewasa-muda-memahami-fase-emerging-adulthood.html": [
+      {
+        "question": "Seseorang berumur 23 tahun membayar pajaknya sendiri dan menyewa kamar sendiri. Namun, setiap bingung ia merasa seperti anak kecil yang butuh ibunya. Fitur emerging adulthood mana yang paling tampak?",
+        "options": [
+          "Eksplorasi identitas",
+          "Fokus pada diri sendiri",
+          "Ketidakstabilan",
+          "Perasaan di antara"
+        ],
+        "answer_index": 3,
+        "explanation": "Perasaan di antara berarti merasa dewasa dalam beberapa hal dan seperti anak kecil dalam hal lain. Eksplorasi identitas menyangkut mencoba kemungkinan dalam cinta dan pekerjaan, sedangkan ketidakstabilan menyangkut seringnya berpindah.",
+        "evidence_quote": "Merasa sudah dewasa dalam beberapa hal, tapi masih merasa seperti anak kecil dalam hal lain.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Arnett memasukkan fokus pada diri sendiri (self-focused) sebagai salah satu fitur emerging adulthood. Apa maksudnya?",
+        "options": [
+          "Kebutuhan akan orang lain berkurang karena mandiri",
+          "Kewajiban kepada orang lain sedang paling sedikit",
+          "Perhatian banyak tersita oleh penilaian orang lain",
+          "Kepentingan pribadi didahulukan di atas orang lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Fitur ini menggambarkan keadaan hidup: kewajiban terhadap orang lain paling sedikit dan kebebasan memutuskan paling besar. Istilahnya terdengar seperti sifat egois, padahal yang dibicarakan adalah ruang untuk menentukan keinginan sendiri.",
+        "evidence_quote": "Masa ketika kamu memiliki kewajiban paling sedikit terhadap orang lain dan kebebasan terbesar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Prefrontal cortex (PFC) diibaratkan CEO perusahaan, sedangkan amygdala adalah pusat emosi. Gambaran mana yang sesuai untuk otak di usia 20-an?",
+        "options": [
+          "Sang CEO bekerja penuh, sedangkan pusat emosi masih orientasi",
+          "Pusat emosi bekerja penuh, sedangkan sang CEO masih orientasi",
+          "Keduanya masih orientasi, sehingga keputusan serba lambat",
+          "Keduanya bekerja penuh, sehingga sering saling berebut kendali"
+        ],
+        "answer_index": 1,
+        "explanation": "PFC mengurus perencanaan, pengendalian impuls, dan keputusan logis, tetapi pada usia ini belum matang penuh. Amygdala sudah bekerja dengan kekuatan penuh. Karena itulah emosi bisa terasa lebih kuat daripada pengendalinya.",
+        "evidence_quote": "pusat emosi dan respons fight-or-flight, sudah bekerja dengan kekuatan penuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Usia 20-an disamakan dengan tinggal di rumah yang sedang direnovasi besar-besaran. Kesimpulan mana yang ditarik dari perumpamaan itu?",
+        "options": [
+          "Kegelisahan akan hilang sendiri begitu renovasinya selesai",
+          "Kerusakan dari masa remaja perlu ditambal lebih dahulu",
+          "Kebiasaan lama perlu dibongkar sebelum yang baru bisa dipasang",
+          "Fungsi yang belum sempurna itu wajar selama penguatan berjalan"
+        ],
+        "answer_index": 3,
+        "explanation": "Selama tukang masih bekerja, rumah tidak bisa diharapkan berfungsi sempurna. Begitu pula otak yang struktur utamanya sedang diperkuat. Perumpamaan ini mengatur harapanmu pada diri sendiri, dan tidak menjanjikan bahwa semua kegelisahan hilang begitu otak matang.",
+        "evidence_quote": "Kamu tidak bisa mengharapkan rumah tersebut berfungsi sempurna",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebagai gambaran sederhana, respons emosi ≈ stimulus dari luar ÷ kematangan PFC. Dua orang menerima kritik yang sama, dan kematangan PFC orang pertama dua kali orang kedua. Bagaimana respons emosi orang pertama?",
+        "options": [
+          "Seperempat dari orang kedua",
+          "Separuh dari orang kedua",
+          "Dua kali orang kedua",
+          "Setara dengan orang kedua"
+        ],
+        "answer_index": 1,
+        "explanation": "Kematangan PFC menjadi pembagi, jadi pembagi dua kali lebih besar menghasilkan respons separuhnya. Kritiknya memang sama, tetapi rem yang menahannya berbeda. Rumus ini ilustrasi, jadi tidak dipakai untuk mengukur emosi seseorang.",
+        "evidence_quote": "(respons emosional atau kecemasan) akan melonjak tinggi terhadap stimulus yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap berganti pacar, seseorang ikut mengganti minat, gaya hidup, dan cita-citanya. Hubungannya selalu berakhir cepat. Mengikuti Erik Erikson, apa yang perlu terbentuk lebih dulu?",
+        "options": [
+          "Identitas yang stabil",
+          "Kemandirian finansial",
+          "Karier yang sudah jelas",
+          "Pengalaman berpasangan yang cukup"
+        ],
+        "answer_index": 0,
+        "explanation": "Tugas utama dewasa awal memang membangun hubungan yang intim, tetapi identitas yang stabil perlu ada sebelum hubungan yang sehat. Karier dan keuangan yang tidak pasti sering menghambat proses ini, namun keduanya tidak disebut sebagai syarat pertamanya.",
+        "evidence_quote": "sebelum bisa membangun hubungan yang sehat dengan orang lain, kamu harus memiliki identitas yang stabil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana karier dan keuangan yang belum pasti dapat memunculkan perasaan isolasi pada dewasa muda?",
+        "options": [
+          "Orang menutup diri supaya bisa memusatkan perhatian",
+          "Orang pindah kota demi kerja dan jauh dari teman lamanya",
+          "Orang merasa kurang layak dibandingkan teman sebayanya",
+          "Orang kehabisan waktu untuk teman karena mengejar uang"
+        ],
+        "answer_index": 2,
+        "explanation": "Ketidakpastian itu menghambat pembentukan hubungan yang intim karena kita merasa tidak layak atau tertinggal. Jadi jaraknya lahir dari cara memandang diri. Kalau perasaan ini terus menekan, bercerita kepada psikolog dapat menjadi pilihan.",
+        "evidence_quote": "menciptakan perasaan **isolasi** karena kita merasa \"tidak layak\" atau \"tertinggal\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang bingung memilih satu dari tiga program magister. Tindakan mana yang menerapkan teknik micro-decisions?",
+        "options": [
+          "Hari ini cukup membaca silabus program pertama",
+          "Minggu ini mencoret dua program dan menutup pilihan",
+          "Bulan ini menyusun rencana lima tahun untuk tiap program",
+          "Hari ini membandingkan ketiganya sampai ada pemenang"
+        ],
+        "answer_index": 0,
+        "explanation": "Micro-decisions memecah keputusan besar menjadi langkah kecil 24 jam, karena otak sulit memproses ketidakpastian jangka panjang. Membandingkan semuanya dalam sehari juga selesai dalam 24 jam, tetapi keputusannya tetap sebesar semula.",
+        "evidence_quote": "pecahlah keputusan besar menjadi langkah-langkah kecil 24 jam",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan berumur 23 tahun baru saja dimarahi atasannya. Dengan perasaan meluap, ia ingin mengirim surat pengunduran diri malam ini. Langkah mana yang paling sesuai dengan cara kerja otak pada saat seperti itu?",
+        "options": [
+          "Menimbang dampak jangka panjangnya sendiri malam itu juga",
+          "Menunda semua keputusan karier sampai otaknya matang penuh",
+          "Menulis jurnal atau bicara dengan mentor sebelum memutuskan",
+          "Mengirimnya malam ini, lalu meminta pendapat mentor besok pagi"
+        ],
+        "answer_index": 2,
+        "explanation": "Saat emosi tinggi, kendali PFC sedang lemah, jadi bantuan dari luar perlu dicari sebelum mengambil keputusan permanen. Meminta pendapat mentor sesudah surat terkirim sudah terlambat untuk itu. Analisis jangka panjang sendirian juga terdengar masuk akal, tetapi berjalan lebih stabil kalau PFC sudah lebih matang.",
+        "evidence_quote": "gunakan bantuan dari luar, seperti berdiskusi dengan mentor atau menulis jurnal",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang temanmu yang berumur 22 tahun berkata, \"Otakku belum matang, jadi pengendalian diriku ya begini dulu.\" Tanggapan mana yang paling sesuai dengan pembahasan tentang otak dewasa muda?",
+        "options": [
+          "Otak baru bisa dilatih setelah PFC selesai berkembang",
+          "Otak akan matang sendiri, jadi cukup bersabar sampai waktunya",
+          "Otak yang belum matang tetap bisa dilatih dari sekarang",
+          "Otak akan matang lebih cepat kalau emosinya ditekan"
+        ],
+        "answer_index": 2,
+        "explanation": "PFC memang belum sepenuhnya matang sampai pertengahan 20-an, dan ini alasan untuk berhenti menyalahkan diri sendiri. Meski begitu, otak bisa dilatih lewat meditasi, refleksi, dan aksi nyata. Jadi otak yang belum matang tidak menghalangi latihan dari sekarang.",
+        "evidence_quote": "Meskipun otak belum matang sempurna, kamu bisa melatihnya melalui meditasi, refleksi, dan aksi nyata.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_kecemasan-karier-dan-tekanan-pekerjaan-impian.html": [
+      {
+        "question": "Seorang desainer sudah tiga kali pindah bidang dalam lima tahun. Ia membawa sebagian kemampuan lamanya ke setiap tempat baru. Kalau karier lebih mirip LEGO daripada patung marmer, bagaimana perjalanannya dinilai?",
+        "options": [
+          "Kurang tepat, karena tiap pindah berarti kembali ke nol",
+          "Kurang tepat, karena fondasinya perlu selesai lebih dahulu",
+          "Wajar, karena bentuk akhirnya sudah dirancang dari awal",
+          "Wajar, karena karier disusun sambil dibongkar pasang"
+        ],
+        "answer_index": 3,
+        "explanation": "Patung marmer sekali jadi, sedangkan LEGO disusun balok demi balok dan sering dibongkar pasang. Perpindahan termasuk bagian dari proses menyusun. LEGO di sini juga tidak menuntut rancangan akhir yang sudah pasti.",
+        "evidence_quote": "Karier dibangun balok demi balok, sering kali dengan bongkar pasang yang berantakan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sindrom imposter tampak lewat beberapa gejala di tempat kerja. Perilaku mana yang termasuk over-preparing?",
+        "options": [
+          "Menyebut proyeknya berhasil karena kliennya kebetulan mudah",
+          "Melewatkan sesi evaluasi karena takut dinilai tidak mampu",
+          "Memeriksa ulang laporan rutin tujuh kali karena takut salah",
+          "Membaca bahan rapat semalam sebelumnya supaya bisa berdiskusi"
+        ],
+        "answer_index": 2,
+        "explanation": "Over-preparing berarti bekerja jauh lebih keras dari yang dibutuhkan untuk memastikan tidak ada kesalahan. Menghindari evaluasi termasuk takut akan umpan balik, dan menyebut hasil sebagai kebetulan termasuk meremehkan pencapaian. Membaca bahan rapat masih sebatas persiapan biasa.",
+        "evidence_quote": "Bekerja jauh lebih keras dari yang dibutuhkan untuk memastikan tidak ada kesalahan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa sindrom imposter cenderung menguat pada awal masa dewasa?",
+        "options": [
+          "Rekan kerja lebih senior sehingga menilai lebih keras",
+          "Lingkungan bernilai jelas berganti dengan dunia yang ambigu",
+          "Tugas di kantor jauh lebih sulit daripada ujian di kampus",
+          "Ilmu dari kampus banyak yang tidak terpakai di tempat kerja"
+        ],
+        "answer_index": 1,
+        "explanation": "Lingkungan akademis terstruktur dengan nilai, sedangkan dunia profesional penuh ambiguitas. Peralihan itulah yang disebut menguatkan rasa menjadi penipu. Tugas yang sulit atau rekan senior bisa ikut terasa, tetapi tidak disebut sebagai alasannya.",
+        "evidence_quote": "bertransisi dari lingkungan akademis (yang terstruktur dengan nilai) ke dunia profesional (yang penuh ambiguitas)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kecemasan karier digambarkan sebagai ekspektasi × perbandingan sosial ÷ realitas saat ini. Seseorang membandingkan diri separuh dari biasanya, tetapi ekspektasinya menjadi dua kali lipat. Realitasnya tidak berubah. Apa yang terjadi pada kecemasannya?",
+        "options": [
+          "Tetap, karena kedua perubahan saling meniadakan",
+          "Turun, karena realitasnya terasa lebih baik",
+          "Naik, karena ekspektasi lebih berpengaruh",
+          "Turun, karena perbandingan sosial lebih berpengaruh"
+        ],
+        "answer_index": 0,
+        "explanation": "Setengah dikali dua sama dengan satu, jadi hasilnya kembali seperti semula. Dalam rumus ini ekspektasi dan perbandingan sosial punya bobot yang sama. Mengurangi salah satunya kurang terasa kalau yang lain ikut melonjak.",
+        "evidence_quote": "\\frac{\\text{Ekspektasi} \\times \\text{Perbandingan Sosial}}{\\text{Realitas Saat Ini}}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pekerjaan pertama sebaiknya dianggap sebagai Versi Beta. Kapan pekerjaan seperti itu bisa dibilang sudah menjalankan tugasnya?",
+        "options": [
+          "Saat jabatanmu naik dan orang lain mengakui kemampuanmu",
+          "Saat kamu jadi tahu apa yang kamu sukai dan kuasai",
+          "Saat kesalahanmu sudah berkurang dan hasil kerjamu rapi",
+          "Saat kamu yakin betah menjalaninya untuk jangka panjang"
+        ],
+        "answer_index": 1,
+        "explanation": "Versi Beta belum perlu sempurna, karena tugasnya mengumpulkan data tentang minat dan keahlianmu. Betah untuk jangka panjang memang menyenangkan, tetapi itu kembali ke tuntutan menemukan pekerjaan yang langsung pas.",
+        "evidence_quote": "Tugasnya mengumpulkan data tentang apa yang kamu sukai dan apa yang kamu kuasai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat karyawan ingin lebih siap menghadapi otomatisasi dan perubahan pasar. Rencana siapa yang paling sejalan dengan saran untuk jalur karier yang tidak pasti?",
+        "options": [
+          "Pindah ke perusahaan besar yang namanya dikenal",
+          "Melatih komunikasi lewat proyek lintas tim",
+          "Mengejar posisi manajer di kantor yang sekarang",
+          "Menambah masa kerja supaya menjadi paling senior"
+        ],
+        "answer_index": 1,
+        "explanation": "Keahlian seperti komunikasi, pemecahan masalah, atau koding akan selalu relevan. Jabatan manajer terasa aman, padahal jabatan bisa hilang karena otomatisasi atau perubahan pasar.",
+        "evidence_quote": "Jabatan bisa hilang karena otomatisasi atau perubahan pasar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa fungsi good enough job (pekerjaan yang cukup baik) dalam perjalanan karier yang belum pasti?",
+        "options": [
+          "Menopang keuangan dan kesehatan mental sampai siap melompat",
+          "Memberi nama besar di riwayat hidup sebelum melamar ke tempat lain",
+          "Mengganti cita-cita lama dengan target yang lebih mudah diraih",
+          "Memberi jeda dari persaingan sampai minatmu muncul dengan sendirinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Pekerjaan seperti ini berperan sebagai jembatan sebelum menuju sesuatu yang lebih besar. Mengambilnya tidak berarti cita-citamu diganti. Selama menyeberang, stabilitas finansial dan kesehatan mentalmu terjaga.",
+        "evidence_quote": "jembatan yang diperlukan untuk menjaga kesehatan mental dan stabilitas finansial",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang lulusan komunikasi bekerja sebagai staf administrasi dan merasa keahliannya sia-sia. Tindakan mana yang paling mencerminkan job crafting?",
+        "options": [
+          "Meminta kenaikan gaji sesuai standar lulusan komunikasi",
+          "Menyelesaikan urusan administrasi lebih cepat dari tenggatnya",
+          "Menulis ulang surat edaran kantor supaya lebih enak dibaca",
+          "Melamar posisi humas di perusahaan lain sambil tetap bekerja"
+        ],
+        "answer_index": 2,
+        "explanation": "Job crafting berarti menyisipkan keahlianmu ke dalam tugas yang sudah ada. Surat edaran tetap tugas administratif, tetapi dikerjakan dengan keahlian komunikasi. Bekerja lebih cepat memang baik, hanya saja keahlian itu belum ikut terpakai.",
+        "evidence_quote": "mencari cara untuk menyisipkan keahlian komunikasinya dalam tugas administratifnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pegawai takut tidak sanggup menyelesaikan tugasnya. Dalam pemetaan sumber kecemasan karier, langkah kecil apa yang dipasangkan dengan rasa takut seperti ini?",
+        "options": [
+          "Meminta sesi umpan balik berdua dengan atasan",
+          "Meriset standar gaji di industri yang sama",
+          "Mencari satu proyek sampingan yang berdampak",
+          "Mengambil kursus tambahan di luar jam kerja"
+        ],
+        "answer_index": 0,
+        "explanation": "Ketakutan ini termasuk sumber kompetensi, dan langkahnya adalah mencari kejelasan langsung dari atasan. Proyek sampingan dipasangkan dengan kecemasan soal makna, sedangkan riset standar gaji dipasangkan dengan kecemasan soal gaji.",
+        "evidence_quote": "Minta sesi *feedback* 1-on-1 dengan atasan untuk kejelasan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bayangkan besok semua gelar dan jabatanmu dihapus. Kalimat mana yang menunjukkan bahwa nilai dirimu tidak bergantung pada pencapaian?",
+        "options": [
+          "\"Aku orang yang paling muda di jajaran pimpinan\"",
+          "\"Aku orang yang dihormati di bidangku\"",
+          "\"Aku orang yang lulus paling cepat\"",
+          "\"Aku orang yang sabar mendengarkan\""
+        ],
+        "answer_index": 3,
+        "explanation": "Pertanyaan ini mencari kualitas yang tetap ada ketika gelar dan jabatan hilang. Kesabaran melekat pada dirimu. Dihormati di bidangmu atau lulus paling cepat tetap menyangkut pencapaian, dan pekerjaan tidak menentukan siapa kamu sebagai manusia.",
+        "evidence_quote": "Memisahkan identitas diri dari pencapaian karier membantu kamu melewati",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/06_dampak-media-sosial-dan-perbandingan-sosial-perangkap-highlight-reel-di-usia-20-an.html": [
+      {
+        "question": "Orang sudah membandingkan diri dengan orang lain jauh sebelum ada media sosial. Menurut teori Leon Festinger, untuk apa kita melakukannya?",
+        "options": [
+          "Menentukan siapa yang layak ditiru",
+          "Mencari pengakuan dari kelompok sendiri",
+          "Memacu diri supaya lebih unggul",
+          "Menilai kemampuan dan pendapat sendiri"
+        ],
+        "answer_index": 3,
+        "explanation": "Festinger (1954) menjelaskan bahwa manusia cenderung mengevaluasi dirinya lewat perbandingan. Dorongan ini alami. Di era media sosial perbandingannya menjadi tidak seimbang, dan pencapaian orang lain berubah menjadi tolok ukur yang sering tidak realistis.",
+        "evidence_quote": "kita melakukan ini untuk menilai kemampuan dan pendapat kita sendiri",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setiap kali kecewa pada dirinya, seseorang mengingat teman yang nasibnya lebih buruk, lalu merasa lega. Bagaimana kebiasaan ini dinilai?",
+        "options": [
+          "Penilaiannya pada diri menjadi seimbang, karena melengkapi perbandingan ke atas",
+          "Syukurnya bisa bertambah sesaat, tetapi rapuh sebagai dasar harga diri",
+          "Harga dirinya terbangun baik, karena ukurannya lebih dekat dengan kenyataan",
+          "Rasa rendah dirinya justru terpicu, seperti saat membandingkan diri ke atas"
+        ],
+        "answer_index": 1,
+        "explanation": "Ini downward social comparison, yaitu membandingkan diri dengan orang yang dianggap kurang beruntung. Rasa syukur bisa naik sebentar, tetapi harga diri yang bertumpu pada nasib orang lain tidak sehat. Rasa rendah diri lebih terkait dengan perbandingan ke atas.",
+        "evidence_quote": "Meski bisa meningkatkan rasa syukur sesaat, perbandingan ini tidak sehat untuk dijadikan fondasi harga diri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hidup dapat diibaratkan teater dengan backstage (belakang panggung) dan on-stage (di atas panggung). Perbandingan mana yang paling adil menurut perumpamaan ini?",
+        "options": [
+          "Buku terbitmu dengan draf kasar temanmu",
+          "Draf kasarmu dengan draf kasar temanmu",
+          "Harimu yang sibuk dengan foto liburan temanmu",
+          "Draf kasarmu dengan buku temanmu yang terbit"
+        ],
+        "answer_index": 1,
+        "explanation": "Perbandingan menjadi tidak adil ketika sisi yang berantakan disandingkan dengan sisi yang sudah dipoles. Dua draf kasar sama-sama backstage. Media sosial biasanya hanya memperlihatkan on-stage milik orang lain.",
+        "evidence_quote": "Menilai backstage-mu dengan pertunjukan on-stage orang lain adalah perbandingan yang tidak adil.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam quarter-life crisis, FOMO sering berwujud existential FOMO. Pikiran mana yang termasuk di dalamnya?",
+        "options": [
+          "\"Jangan-jangan mereka kumpul semalam tanpa mengajakku\"",
+          "\"Jangan-jangan cuma aku yang belum mencoba kafe baru itu\"",
+          "\"Jangan-jangan cuma aku yang belum tahu mau jadi apa\"",
+          "\"Jangan-jangan aku ketinggalan obrolan seru di grup\""
+        ],
+        "answer_index": 2,
+        "explanation": "Existential FOMO menyangkut arah hidup, seperti karier, tabungan, atau tujuan hidup. Takut melewatkan acara, tempat baru, atau obrolan adalah FOMO yang lebih sederhana. Keduanya sama-sama rasa tertinggal, tetapi yang dirasa terlewat berbeda bobotnya.",
+        "evidence_quote": "Mengapa semua orang sepertinya sudah menemukan 'tujuan hidup' mereka?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kebahagiaan yang dirasakan digambarkan sebagai realitas diri ÷ ekspektasi dari mengamati orang lain. Keadaan seseorang sama saja selama sebulan, tetapi ia makin tidak bahagia. Bagian mana yang berubah?",
+        "options": [
+          "Pembaginya membesar",
+          "Angka yang dibagi mengecil",
+          "Angka yang dibagi membesar",
+          "Pembaginya mengecil"
+        ],
+        "answer_index": 0,
+        "explanation": "Realitasnya tetap, jadi yang berubah adalah ekspektasi yang menjadi pembagi. Makin tinggi ekspektasi dari kurasi hidup orang lain, makin kecil hasilnya. Rumus ini hanya gambaran sederhana, jadi rasa tidak bahagia yang menetap tetap perlu dibicarakan dengan psikolog atau dokter.",
+        "evidence_quote": "Semakin tinggi ekspektasi yang kita bangun dari melihat kurasi kehidupan orang lain, semakin rendah rasa bahagia",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah melihat puluhan foto liburan di linimasanya, seseorang menyimpulkan bahwa kebanyakan orang seusianya hidup makmur. Cara berpikir apa yang bekerja di sini?",
+        "options": [
+          "Yang cocok dengan keyakinannya dianggap lebih benar",
+          "Yang banyak disukai orang dianggap lebih bisa dipercaya",
+          "Yang dimiliki orang lain dianggap lebih bernilai",
+          "Yang gampang teringat dianggap mewakili keadaan umum"
+        ],
+        "answer_index": 3,
+        "explanation": "Ini availability bias, kecenderungan otak menganggap informasi yang paling mudah diingat sebagai gambaran umum. Pengguna memilih momen terbaik untuk ditampilkan dan kegagalan jarang diunggah, jadi yang teringat pun condong ke sisi indah.",
+        "evidence_quote": "menganggap informasi yang paling mudah diingat (foto liburan mewah, berita sukses) sebagai gambaran umum dari realitas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengikuti puluhan akun: petani kota, pekerja lepas keliling dunia, PNS, dan pemilik kafe. Semuanya terlihat menarik, dan ia makin sulit menentukan mau ke mana. Dampak apa yang paling menggambarkan keadaannya?",
+        "options": [
+          "Decision paralysis",
+          "Social isolation",
+          "Validation algorithm",
+          "Emotional burnout"
+        ],
+        "answer_index": 0,
+        "explanation": "Decision paralysis muncul ketika terlalu banyak melihat pilihan hidup orang lain membuat kita sulit menentukan jalan sendiri. Emotional burnout berbeda: itu kelelahan karena terus mencoba mengejar standar orang lain.",
+        "evidence_quote": "Terlalu banyak melihat pilihan hidup orang lain membuat kita sulit menentukan jalan sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Unggahan sahabatmu sering membuatmu minder, padahal hubungan kalian baik. Apa yang sejalan dengan digital hygiene?",
+        "options": [
+          "Tetap mengikutinya, karena mute cocok untuk akun orang asing",
+          "Menjauhinya, karena unggahannya membuatmu minder",
+          "Tetap mengikutinya, sambil mengunggah pencapaianmu sendiri",
+          "Memakai mute, meski ia teman dekatmu"
+        ],
+        "answer_index": 3,
+        "explanation": "Fitur mute boleh dipakai untuk akun yang membuatmu merasa buruk tentang dirimu, termasuk milik teman. Tujuannya melindungi dirimu, dan tidak perlu ada rasa benci. Jadi kamu tidak harus menjauhi sahabatmu untuk mengurangi rasa minder dari unggahannya.",
+        "evidence_quote": "Langkah ini untuk melindungi dirimu, tanpa perlu ada rasa benci.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Teman seangkatanmu membeli rumah pada umur 25. Kalimat mana yang menerapkan teknik reframing (membingkai ulang)?",
+        "options": [
+          "\"Masih banyak orang lain yang lebih tertinggal daripada aku\"",
+          "\"Kalau dia bisa di umur 25, berarti aku juga bisa sebelum umur 27\"",
+          "\"Ternyata itu mungkin, dan jalanku punya tantangannya sendiri\"",
+          "\"Umur 25 terlalu dini untuk punya rumah, jadi jalanku lebih tepat\""
+        ],
+        "answer_index": 2,
+        "explanation": "Reframing mengakui pencapaian orang lain sebagai bukti bahwa hal itu mungkin, lalu mengingat bahwa garis waktumu berbeda. Mencari yang lebih tertinggal adalah perbandingan ke bawah. Memasang tenggat dari umur temanmu tetap memakai garis waktunya.",
+        "evidence_quote": "Pencapaiannya membuktikan bahwa itu mungkin dilakukan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang sama-sama tidak ikut menonton konser yang ramai dibicarakan. Siapa yang sedang mempraktikkan JOMO (joy of missing out)?",
+        "options": [
+          "Ia membeli tiket konser berikutnya supaya tidak terlewat lagi",
+          "Ia menonton semua cuplikan konser itu di rumah malam itu juga",
+          "Ia berkebun sore itu dan menikmati waktunya sendiri",
+          "Ia berkebun sore itu dan mengunggahnya supaya terlihat santai"
+        ],
+        "answer_index": 2,
+        "explanation": "JOMO berarti menikmati momen ketika tidak terlibat dalam segala hal, termasuk menekuni hobi tanpa perlu mengunggahnya. Berkebun demi terlihat santai masih bergantung pada pandangan orang lain.",
+        "evidence_quote": "Belajarlah untuk menikmati momen ketika kamu *tidak* terlibat dalam segala hal.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/07_kemandirian-finansial-dan-tekanan-ekonomi.html": [
+      {
+        "question": "Dua rekan bergaji sama, tinggal di kota yang sama, dan membayar biaya hidup yang sama. Salah satunya jauh lebih tertekan soal uang. Apa penjelasan yang paling masuk akal?",
+        "options": [
+          "Daya belinya lebih rendah daripada daya beli rekannya",
+          "Tingkat harga yang ia hadapi naik lebih cepat dari gajinya",
+          "Inflasi ekonomi riil hanya menaikkan biaya hidupnya",
+          "Gaya hidup yang ia harapkan lebih jauh di atas daya belinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Gaji dan harga yang mereka hadapi sama, jadi daya beli keduanya juga sama. Yang bisa berbeda adalah ekspektasi gaya hidup, dan jarak antara ekspektasi dan daya beli itulah salah satu pemicu utama stres di usia dewasa muda.",
+        "evidence_quote": "kesenjangan antara ekspektasi gaya hidup dan kenyataan daya beli",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam setahun gajimu naik 20%, sedangkan tingkat harga naik 25%. Apa yang terjadi pada daya belimu?",
+        "options": [
+          "Turun 4%",
+          "Turun 25%",
+          "Turun 5%",
+          "Naik 20%"
+        ],
+        "answer_index": 0,
+        "explanation": "Daya beli adalah pendapatan dibagi tingkat harga, jadi 1,20 ÷ 1,25 = 0,96, atau turun 4%. Angka 5% muncul kalau kedua persentase dikurangkan, padahal hubungannya pembagian.",
+        "evidence_quote": "\\frac{\\text{Pendapatan} \\ (I)}{\\text{Tingkat Harga} \\ (P)}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dari empat pengeluaran bulanan ini, mana yang paling tepat disebut pajak sosial?",
+        "options": [
+          "Langganan penyimpanan cloud karena memori ponsel penuh",
+          "Iuran keamanan yang ditarik pengurus lingkungan tiap bulan",
+          "Tambahan uang sewa kamar kos sejak harga properti naik",
+          "Biaya nongkrong mingguan supaya tetap nyambung dengan teman"
+        ],
+        "answer_index": 3,
+        "explanation": "Pajak sosial adalah biaya untuk tetap relevan dalam pergaulan, misalnya nongkrong di kafe atau menonton konser. Penyimpanan cloud termasuk gaya hidup digital, sedangkan iuran keamanan dibayar demi lingkungan tempat tinggal.",
+        "evidence_quote": "Keinginan untuk tetap relevan dalam pergaulan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang punya tagihan paylater Rp2.000.000 dengan bunga majemuk 10% per bulan. Berapa tagihannya setelah dua bulan tanpa pembayaran apa pun?",
+        "options": [
+          "Rp2.400.000",
+          "Rp2.420.000",
+          "Rp2.200.000",
+          "Rp2.440.000"
+        ],
+        "answer_index": 1,
+        "explanation": "Dengan A = P(1 + r)ⁿ, tagihannya 2.000.000 × 1,1 × 1,1 = Rp2.420.000. Angka Rp2.400.000 menghitung bunga dari pokok saja, padahal pada bulan kedua bunga bulan pertama ikut berbunga.",
+        "evidence_quote": "jika kamu menunda pembayaran, utangmu tumbuh secara eksponensial",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Berita resesi dan krisis iklim bisa memicu sikap apatis dalam urusan uang. Kalimat batin mana yang paling mencerminkan sikap itu?",
+        "options": [
+          "\"Seharusnya sepatu kerja itu tadi tidak usah kubeli\"",
+          "\"Menabung sekeras apa pun, hasilnya tetap akan kurang\"",
+          "\"Jangan belanja dulu, siapa tahu besok ada keadaan darurat\"",
+          "\"Saldoku tadi pagi berapa, ya? Coba kucek sekali lagi\""
+        ],
+        "answer_index": 1,
+        "explanation": "Apatis tumbuh dari perasaan bahwa berusaha keras pun tidak akan cukup. Tiga kalimat lain adalah tanda stres ekonomi yang berbeda: paralisis keputusan, vigilansi finansial, dan rasa bersalah berlebih.",
+        "evidence_quote": "menciptakan perasaan bahwa \"berusaha keras pun tidak akan cukup\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penghasilanmu Rp6.000.000 sebulan dan kamu memakai aturan 50/30/20. Cicilan utangmu Rp800.000 sebulan. Berapa yang tersisa untuk dana darurat di dalam pos yang sesuai?",
+        "options": [
+          "Rp2.200.000",
+          "Rp1.000.000",
+          "Rp400.000",
+          "Rp1.200.000"
+        ],
+        "answer_index": 2,
+        "explanation": "Cicilan dan dana darurat berbagi pos yang sama, yaitu 20% atau Rp1.200.000. Setelah dikurangi cicilan Rp800.000, sisanya Rp400.000. Angka Rp1.200.000 muncul kalau cicilan dikira masuk pos kebutuhan.",
+        "evidence_quote": "- **20% untuk Tabungan & Utang (Savings/Debt):** Dana darurat atau cicilan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memakai aturan 50/30/20, tetapi kebutuhan pokokmu ternyata menyerap 60% gaji. Dua jalan keluar mana yang ditawarkan untuk dipertimbangkan?",
+        "options": [
+          "Menekan pos keinginan sementara, atau berhenti mencicil utang dulu",
+          "Menekan pos keinginan sementara, atau mencari tambahan pendapatan",
+          "Menekan pos tabungan sementara, atau menutup selisih dengan paylater",
+          "Menekan pos tabungan sementara, atau mencari tambahan pendapatan"
+        ],
+        "answer_index": 1,
+        "explanation": "Saat pos kebutuhan tidak cukup, yang ditimbang adalah menekan bagian keinginan untuk sementara atau menambah pendapatan. Mengurangi tabungan terasa praktis, tetapi pos itu menampung dana darurat dan cicilanmu.",
+        "evidence_quote": "mampukah kamu menekan bagian 'Wants' untuk sementara, atau apakah kamu perlu mencari tambahan pendapatan?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan bergaji Rp8.000.000 dan biaya hidupnya Rp5.000.000 sebulan. Berapa dana darurat yang setara dengan patokan tiga bulan?",
+        "options": [
+          "Rp15.000.000",
+          "Rp24.000.000",
+          "Rp9.000.000",
+          "Rp5.000.000"
+        ],
+        "answer_index": 0,
+        "explanation": "Patokannya tiga bulan biaya hidup, jadi 3 × Rp5.000.000. Angka Rp24.000.000 memakai gaji sebagai dasar, sedangkan Rp9.000.000 menghitung sisa gaji selama tiga bulan.",
+        "evidence_quote": "setara 3 bulan biaya hidup dapat menurunkan tingkat stres secara nyata",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pekerja berusia 24 tahun punya uang sisa. Menurut bab ini, pemakaian mana yang menjadi investasi terbaik di usia 20-an?",
+        "options": [
+          "Kursus analisis data yang dipakai di bidang kerjanya",
+          "Uang muka properti selagi harganya belum naik lagi",
+          "Reksa dana yang dibeli rutin setiap awal bulan",
+          "Emas batangan yang disimpan untuk jangka panjang"
+        ],
+        "answer_index": 0,
+        "explanation": "Investasi terbaik di usia 20-an adalah keahlian diri sendiri, karena meningkatkan daya tawarmu di pasar kerja. Reksa dana dan emas disebut sebagai instrumen yang melawan inflasi dan layak dipelajari.",
+        "evidence_quote": "untuk meningkatkan daya tawar di pasar kerja",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu bilang ia rutin menjalankan financial fasting. Kebiasaan mana yang cocok dengan istilah itu?",
+        "options": [
+          "Seminggu tiap bulan ia tidak mengeluarkan uang sepeser pun",
+          "Sehari tiap minggu ia memindahkan uang jajan ke tabungan",
+          "Seminggu tiap bulan ia hanya membayar hal yang esensial",
+          "Tiap tiga bulan ia menghapus langganan yang tidak dipakai"
+        ],
+        "answer_index": 2,
+        "explanation": "Financial fasting berarti menetapkan satu minggu dalam sebulan ketika uangmu hanya keluar untuk hal yang benar-benar esensial, jadi makan dan tagihan wajib tetap dibayar. Menghapus langganan yang menganggur termasuk langkah lain, yaitu audit langganan.",
+        "evidence_quote": "Tetapkan satu minggu dalam sebulan ketika kamu hanya mengeluarkan uang untuk hal-hal yang benar-benar esensial.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/08_krisis-identitas-dan-pencarian-makna-hidup-menemukan-kompas-di-tengah-badai-pilihan.html": [
+      {
+        "question": "Dua lulusan mendapat pekerjaan yang sama-sama belum membuat mereka bahagia. Yang satu memilih dari 3 tawaran, yang lain dari 30. Menurut Paradox of Choice, siapa yang cenderung lebih menyesal?",
+        "options": [
+          "Yang memilih dari 3, karena peluangnya menemukan yang cocok lebih kecil",
+          "Yang memilih dari 3, karena ia merasa dipaksa oleh keadaan",
+          "Yang memilih dari 30, karena ia kurang teliti membandingkan semuanya",
+          "Yang memilih dari 30, karena lebih banyak kemungkinan yang ia lepas"
+        ],
+        "answer_index": 3,
+        "explanation": "Makin banyak pilihan, makin besar beban untuk memilih yang sempurna dan makin besar penyesalan jika hasilnya tidak langsung membahagiakan. Tiga tawaran memang lebih sempit, tetapi bayangan tentang yang terlewat juga lebih sedikit.",
+        "evidence_quote": "semakin besar pula rasa penyesalan jika pilihan tersebut tidak langsung memberikan kebahagiaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di pesta prasmanan raksasa, seorang tamu akhirnya berdiri dengan piring kosong. Perilaku mencari kursus mana yang paling mirip dengan keadaan itu?",
+        "options": [
+          "Mendaftar kelas pertama yang muncul, lalu menyesalinya",
+          "Mendaftar lima kelas, lalu tidak menamatkan satu pun",
+          "Menyimpan 40 kelas, lalu tidak mendaftar satu pun",
+          "Mendaftar kelas pilihan temannya, lalu cepat bosan"
+        ],
+        "answer_index": 2,
+        "explanation": "Piring kosong menggambarkan kelumpuhan analisis: takut melewatkan yang terbaik sampai tidak mengambil apa pun. Mendaftar lima kelas lalu tidak tamat juga berakhir tanpa hasil, tetapi orang itu tetap sudah mengambil sesuatu dari meja.",
+        "evidence_quote": "Akhirnya, kamu berdiri di depan meja dengan piring kosong",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siapa yang paling menunjukkan jarak lebar antara Identitas Proyeksi dan Identitas Otentik?",
+        "options": [
+          "Guru yang rajin memamerkan kegiatan kelasnya dan memang bangga mengajar",
+          "Perawat yang ingin pindah kerja dan mengatakannya, tetapi ditolak keluarganya",
+          "Mahasiswa yang bingung memilih jurusan dan bertanya ke banyak orang",
+          "Pengacara yang rutin memamerkan kariernya, tetapi ingin lepas darinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Identitas Proyeksi adalah apa yang kamu tunjukkan pada dunia, sedangkan Identitas Otentik adalah apa yang benar-benar kamu rasakan. Perawat itu berselisih dengan keluarganya, tetapi yang ia tunjukkan sama dengan yang ia rasakan. Begitu pula mahasiswa yang terbuka soal kebingungannya.",
+        "evidence_quote": "(apa yang kamu tunjukkan pada dunia) dan **Identitas Otentik** (apa yang benar-benar kamu rasakan)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sejak kecil kamu bisa menirukan lagu hanya dengan sekali dengar, tetapi bermain musik cepat membuatmu bosan. Bagi pembentukan identitasmu, kemampuan itu termasuk komponen apa?",
+        "options": [
+          "Minat",
+          "Kekuatan",
+          "Tujuan",
+          "Nilai"
+        ],
+        "answer_index": 1,
+        "explanation": "Kekuatan adalah apa yang secara alami kamu kuasai. Minat ditandai dengan lupa waktu saat melakukannya, dan rasa cepat bosan menunjukkan tanda itu tidak muncul di sini.",
+        "evidence_quote": "- **Kekuatan (Strengths):** Apa yang secara alami kamu kuasai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang duduk lama memandangi matahari terbit di puncak gunung dan merasa hidupnya berarti. Dalam kerangka Viktor Frankl, bagaimana momen itu paling tepat dipahami?",
+        "options": [
+          "Makna yang ditemukan lewat pengalaman",
+          "Makna yang ditemukan lewat sikap atas kesulitan",
+          "Kebahagiaan sesaat yang berada di luar jalan makna",
+          "Makna yang ditemukan lewat pencapaian"
+        ],
+        "answer_index": 0,
+        "explanation": "Merasakan keindahan seni atau alam termasuk jalan kedua Frankl, yaitu pengalaman atau pertemuan. Mendaki memang bisa menjadi pencapaian, tetapi rasa berarti di sini datang dari keindahan yang ia rasakan.",
+        "evidence_quote": "Melalui mencintai seseorang atau merasakan keindahan (seni, alam).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kegiatan relawanmu berada di irisan yang disebut Misi dalam diagram empat lingkaran. Dua hal apa yang masih perlu terpenuhi supaya kegiatan itu menjadi ikigai?",
+        "options": [
+          "Kamu mencintainya dan kegiatan itu bisa menghasilkan uang",
+          "Kamu mencintainya dan dunia membutuhkan kegiatan itu",
+          "Kamu menguasainya dan kegiatan itu bisa menghasilkan uang",
+          "Kamu menguasainya dan dunia membutuhkan kegiatan itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Misi adalah gabungan apa yang kamu cintai dan apa yang dibutuhkan dunia. Ikigai berada di tengah keempat lingkaran, jadi yang belum terisi adalah kemampuan dan penghasilan.",
+        "evidence_quote": "- **Ikigai** berada tepat di tengah-tengah keempatnya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang guru matematika yang gemar bermusik merasa harus menentukan siapa dirinya. Kesimpulan mana yang sejalan dengan langkah validasi identitas pada kisah Maya?",
+        "options": [
+          "Ia pemusik yang sementara ini bekerja di sekolah",
+          "Ia guru sekaligus pemusik, dan keduanya sah",
+          "Ia masih harus mencari satu peran yang paling pas",
+          "Ia guru, dan musik cukup menjadi hiburannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Maya menyadari bahwa identitasnya tidak harus tunggal: ia bisa menjadi akuntan yang kreatif atau beralih perlahan menjadi edukator seni. Pandangan bahwa satu peran harus menang masih memakai anggapan identitas tunggal.",
+        "evidence_quote": "Dia menyadari bahwa identitasnya tidak harus tunggal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Maya, seorang akuntan, merasa tidak menjadi dirinya sendiri lalu mulai mengajar melukis di akhir pekan. Krisisnya mereda walaupun masalahnya belum hilang. Perubahan apa yang membuatnya mereda?",
+        "options": [
+          "Ia berhasil membagi waktu antara kantor dan mengajar",
+          "Ia tahu alasan di balik hal-hal yang ia jalani",
+          "Ia menemukan pekerjaan yang cocok dengan seluruh nilainya",
+          "Ia tahu kapan ia akan meninggalkan pekerjaan lamanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Krisis Maya mereda karena ia memiliki narasi hidup yang jelas dan tahu mengapa ia melakukan apa yang ia lakukan. Pekerjaan yang cocok sepenuhnya terdengar seperti jawabannya, tetapi masalahnya memang belum serta-merta hilang.",
+        "evidence_quote": "Krisisnya mereda karena dia memiliki **narasi hidup** yang jelas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu ingin menjadi dokter spesialis dan memakai teknik The 5 Whys. Jawaban mana yang paling mungkin muncul pada \"kenapa\" yang kelima?",
+        "options": [
+          "\"Aku ingin merasa berguna\"",
+          "\"Penghasilannya lebih besar\"",
+          "\"Jenjang kariernya lebih jelas\"",
+          "\"Di daerahku masih jarang ada\""
+        ],
+        "answer_index": 0,
+        "explanation": "Pertanyaan kenapa yang diulang lima kali biasanya mengungkap kebutuhan identitas, seperti ingin merasa dihargai. Penghasilan, jenjang karier, dan kelangkaan masih berupa alasan luar yang bisa ditanya lagi: kenapa itu penting bagimu?",
+        "evidence_quote": "Biasanya, jawaban kelima akan mengungkap kebutuhan identitas yang sebenarnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah setahun bekerja di bidang hukum, seseorang sadar bidang itu tidak cocok untuknya. Pandangan mana yang sejalan dengan saran untuk menerima ketidakpastian?",
+        "options": [
+          "Setahun itu menunjukkan ia perlu riset lebih lama dulu",
+          "Setahun itu menandakan ia memilih tanpa pertimbangan",
+          "Setahun itu memberinya data tentang siapa dirinya",
+          "Setahun itu masih terlalu singkat untuk menilai kecocokan"
+        ],
+        "answer_index": 2,
+        "explanation": "Pilihan yang salah sering kali memberi data paling akurat tentang siapa kamu sebenarnya. Riset lebih lama terdengar hati-hati, tetapi saran ini justru mengajakmu tidak takut salah pilih.",
+        "evidence_quote": "Pilihan yang \"salah\" sering kali memberikan data yang paling akurat tentang siapa kamu sebenarnya.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_strategi-koping-dan-manajemen-stres-navigasi-di-tengah-badai-quarter-life-crisis.html": [
+      {
+        "question": "Kamu berhenti mengikuti akun yang membuatmu terus membandingkan diri dengan teman sebaya. Dalam rumus stres, yaitu tekanan dibagi sumber daya, bagian mana yang langsung berubah?",
+        "options": [
+          "Penyebutnya membesar, sebab dukungan bertambah",
+          "Penyebutnya mengecil, sebab sumber daya terpakai",
+          "Pembilangnya membesar, sebab ekspektasi bertambah",
+          "Pembilangnya mengecil, sebab tekanan berkurang"
+        ],
+        "answer_index": 3,
+        "explanation": "Perbandingan adalah bagian dari tekanan, bersama ekspektasi, dan tekanan berada di pembilang. Penyebut berisi coping dan dukungan. Bagian itu membesar kalau kamu melatih teknik koping atau punya lebih banyak dukungan.",
+        "evidence_quote": "\\text{Tekanan} \\ (\\text{Ekspektasi} + \\text{Perbandingan})",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kecemasan di usia 20-an sering bersifat antisipatoris. Pikiran mana yang paling menggambarkan sifat itu?",
+        "options": [
+          "\"Temanku lebih cepat naik jabatan daripada aku\"",
+          "\"Atasanku tadi kelihatan kesal dengan laporanku\"",
+          "\"Di usia 35 nanti, mungkin aku masih mengontrak\"",
+          "\"Tawaran kerja yang dulu itu mestinya kuterima\""
+        ],
+        "answer_index": 2,
+        "explanation": "Antisipatoris berarti yang ditakutkan adalah masa depan yang belum terjadi. Menyesali tawaran lama atau menebak perasaan atasan tetap bisa mencemaskan, tetapi arahnya ke hal yang sudah lewat atau sedang berlangsung.",
+        "evidence_quote": "karena yang kita takutkan adalah masa depan yang belum terjadi",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Saat cemas, seseorang mencoba grounding 5-4-3-2-1. Ia mulai dengan menyebut lima kota yang ingin ia tinggali. Apa yang meleset dari latihannya?",
+        "options": [
+          "Yang disebut seharusnya hal yang menenangkan perasaannya",
+          "Matanya seharusnya terpejam supaya pikirannya tenang",
+          "Hitungannya seharusnya naik dari satu sampai lima",
+          "Yang disebut seharusnya hal yang tertangkap indra saat itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Grounding menarik kesadaran ke saat ini lewat indra: melihat, menyentuh, mendengar, mencium, dan merasakan. Benda biasa seperti retakan dinding pun cukup, tidak perlu yang menenangkan. Cemas yang terus mengganggu keseharianmu tetap perlu dibicarakan dengan profesional.",
+        "evidence_quote": "Mindfulness adalah teknik untuk menarik kesadaran kembali ke saat ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tengah latihan mindfulness, muncul pikiran \"aku pasti akan gagal\". Tanggapan mana yang paling sesuai dengan latihan ini?",
+        "options": [
+          "Menelusuri asal pikiran itu sampai ketemu penyebabnya",
+          "Mengganti pikiran itu dengan kalimat yang lebih positif",
+          "Mengulang latihan sampai pikiran itu berhenti muncul",
+          "Mengamati pikiran itu dengan tenang tanpa ikut hanyut"
+        ],
+        "answer_index": 3,
+        "explanation": "Mindfulness melatihmu mengamati pikiran buruk tanpa tenggelam di dalamnya, dan pikiran itu tidak perlu dilenyapkan. Mengganti kalimat batin adalah teknik lain, yaitu cognitive reframing.",
+        "evidence_quote": "mengamati pikiran buruk dengan tenang tanpa harus tenggelam di dalamnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin membangun tiga jenis batasan diri. Tindakan mana yang termasuk batasan emosional?",
+        "options": [
+          "Tidak menghadiri acara keluarga yang selesai larut malam",
+          "Tidak memikul kekecewaan paman atas jurusan pilihanmu",
+          "Tidak membuka aplikasi LinkedIn sepanjang akhir pekan",
+          "Tidak membalas pesan pekerjaan sesudah makan malam"
+        ],
+        "answer_index": 1,
+        "explanation": "Batasan emosional berarti tidak memikul tanggung jawab atas perasaan orang lain, seperti orang tua yang menuntutmu segera menikah. Pesan kerja sesudah makan malam menyangkut batasan waktu, dan LinkedIn menyangkut batasan digital.",
+        "evidence_quote": "Tidak memikul tanggung jawab atas kebahagiaan orang tua",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang senior mengajakmu menjadi panitia acara, padahal kamu sedang fokus skripsi. Jawaban mana yang mengikuti rumus mengatakan \"tidak\"?",
+        "options": [
+          "\"Terima kasih ajakannya, tapi saat ini kapasitasku penuh untuk skripsi\"",
+          "\"Terima kasih ajakannya, nanti kukabari lagi kalau skripsiku sudah longgar\"",
+          "\"Maaf sekali, aku takut kerjaku mengecewakan kalau sambil skripsi\"",
+          "\"Terima kasih ajakannya, tapi sepertinya aku kurang cocok jadi panitia\""
+        ],
+        "answer_index": 0,
+        "explanation": "Rumusnya berisi terima kasih, kapasitas yang sudah penuh, dan prioritas saat ini. Janji untuk mengabari lagi terdengar sopan, tetapi penolakannya belum disampaikan.",
+        "evidence_quote": "tapi saat ini kapasitas saya sudah penuh untuk [prioritas saat ini]",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jadwal harianmu sudah diatur per 15 menit, tetapi kamu tetap kehabisan tenaga. Mengapa energi juga layak dikelola, di samping waktu?",
+        "options": [
+          "Energi bisa dipulihkan, sedangkan jumlah jam sehari tetap",
+          "Energi yang tertata membuat tiap jam menghasilkan uang",
+          "Energi lebih mudah diukur daripada lamanya kegiatan",
+          "Energi sehari jumlahnya tetap, jadi perlu dijatah ketat"
+        ],
+        "answer_index": 0,
+        "explanation": "Waktu terbatas pada 24 jam, sedangkan energi bisa diperbarui lewat tidur, fokus, dukungan orang lain, dan kegiatan yang sesuai nilai. Mengejar uang dari setiap detik adalah ciri productivity porn.",
+        "evidence_quote": "waktu bersifat terbatas (24 jam), sedangkan energi bisa diperbarui",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memegang nilai berbagi ilmu, lalu menyisihkan satu sore seminggu untuk mengajar anak tetangga. Kuadran energi mana yang paling langsung kamu rawat?",
+        "options": [
+          "Energi spiritual",
+          "Energi mental",
+          "Energi emosional",
+          "Energi fisik"
+        ],
+        "answer_index": 0,
+        "explanation": "Energi spiritual dirawat dengan melakukan hal yang sesuai dengan nilai-nilai pribadi. Energi emosional juga melibatkan orang lain, tetapi kuncinya berada bersama orang yang memberimu dukungan.",
+        "evidence_quote": "- **Energi Spiritual:** Melakukan hal yang sesuai dengan nilai-nilai pribadi (*values*).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu cemas melihat teman-temanmu fasih berbahasa Jepang. Kamu lalu memasang jadwal belajar 20 menit setiap Selasa dan Kamis. Langkah koping mana yang kamu pakai?",
+        "options": [
+          "Teknik grounding",
+          "Digital detox",
+          "Aksi terukur",
+          "Cognitive reframing"
+        ],
+        "answer_index": 2,
+        "explanation": "Aksi terukur mengubah kecemasan menjadi tindakan nyata yang jelas takarannya, seperti menyisihkan persentase gaji secara otomatis. Cognitive reframing akan mengubah kalimat batinmu tentang keadaan itu, dan jadwal belajar belum menyentuh kalimatnya.",
+        "evidence_quote": "(mengubah kecemasan menjadi aksi nyata)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jurnal refleksi malam memakai tiga pertanyaan panduan. Catatan mana yang menjawab ketiganya?",
+        "options": [
+          "\"Rapat berjalan lancar; aku bersyukur punya tim ini; besok aku siapkan bahan lagi\"",
+          "\"Rapat menyedot energiku; jadwalnya di luar kendaliku; besok aku jalan pagi sebentar\"",
+          "\"Rapat menyedot energiku; ketuanya kurang siap; besok aku minta rapatnya dipersingkat\"",
+          "\"Rapat menyedot energiku; aku terlalu banyak diam; besok aku harus lebih berani bicara\""
+        ],
+        "answer_index": 1,
+        "explanation": "Tiga pertanyaannya: apa yang menyedot energi, apakah itu dalam kendalimu, dan satu hal kecil untuk merawat diri besok. Catatan lain memuat penilaian atau rencana kerja, tetapi belum memilah soal kendali atau merawat diri.",
+        "evidence_quote": "Apakah hal itu berada di bawah kendaliku atau di luar kendaliku?",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/10_membangun-resiliensi-dan-ketangguhan-mental-menjadi-baja-yang-melentur.html": [
+      {
+        "question": "Empat orang gagal dalam seleksi beasiswa yang sama. Siapa yang paling menunjukkan resiliensi?",
+        "options": [
+          "Yang sempat terpuruk, lalu pulih dan mengubah cara belajarnya",
+          "Yang langsung menyibukkan diri supaya tidak sempat merasa sedih",
+          "Yang tidak kecewa karena sejak awal tidak berharap lolos",
+          "Yang tetap tegar dan tidak mengeluh sedikit pun kepada siapa pun"
+        ],
+        "answer_index": 0,
+        "explanation": "Resiliensi adalah kemampuan beradaptasi dan pulih setelah kegagalan, jadi terpuruk dulu tidak membatalkannya. Menahan beban tanpa mengeluh terlihat tangguh, padahal cakupan resiliensi lebih luas dari itu.",
+        "evidence_quote": "Resiliensi adalah kemampuan untuk beradaptasi dan pulih setelah mengalami kegagalan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kantormu sedang memangkas staf dan tekanan kerjamu naik. Dalam rumus resiliensi, langkah mana yang memperkuat pembilangnya?",
+        "options": [
+          "Meminta atasan menunda tenggat laporan bulanan",
+          "Menyerahkan sebagian tugasmu kepada tim lain",
+          "Mengambil cuti tiga hari untuk menjauh dari kantor",
+          "Rutin bertukar cerita dengan dua rekan yang suportif"
+        ],
+        "answer_index": 3,
+        "explanation": "Pembilangnya berisi pola pikir adaptif dan dukungan sosial, dan di sanalah ruang gerakmu cukup besar. Tiga langkah lain bisa saja berguna, tetapi yang disentuh adalah tingkat tekanan, yaitu penyebutnya.",
+        "evidence_quote": "kita punya ruang yang cukup besar untuk memperkuat pembilang (Pola Pikir dan Dukungan)",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Presentasimu kacau minggu lalu. Meski masih takut, kamu mendaftar sebagai pembicara di rapat berikutnya. Jenis resiliensi mana yang paling tampak?",
+        "options": [
+          "Resiliensi sosial",
+          "Resiliensi perilaku",
+          "Resiliensi kognitif",
+          "Resiliensi emosional"
+        ],
+        "answer_index": 1,
+        "explanation": "Resiliensi perilaku adalah langkah nyata untuk bangkit meskipun kamu takut atau lelah. Resiliensi emosional menyangkut kemampuan tetap tenang saat perasaan bergejolak, sedangkan di sini rasa takutnya masih ada dan yang terlihat adalah tindakannya.",
+        "evidence_quote": "Langkah nyata yang kita ambil untuk bangkit, meskipun kita merasa takut atau lelah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua tim kehilangan klien terbesarnya. Setahun kemudian omzet tim A kembali seperti semula, sedangkan tim B membuka layanan baru dan omzetnya melampaui masa sebelum krisis. Istilah Taleb mana yang tepat?",
+        "options": [
+          "Tim A resilient, tim B antifragile",
+          "Tim A fragile, tim B resilient",
+          "Tim A fragile, tim B antifragile",
+          "Tim A antifragile, tim B resilient"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang resilient mampu bertahan dari tekanan, sedangkan yang antifragile menjadi lebih baik akibat tekanan itu. Tim A sempat turun, tetapi ia tidak hancur, jadi sebutan fragile tidak cocok.",
+        "evidence_quote": "**bertumbuh dan menjadi lebih baik** akibat tekanan tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Adikmu baru menang lomba pidato bahasa Inggris. Pujian mana yang paling bertentangan dengan growth mindset?",
+        "options": [
+          "\"Pelafalanmu maju sejak rutin berlatih\"",
+          "\"Kamu belum fasih, tapi sudah jauh maju\"",
+          "\"Kamu memang terlahir berbakat bahasa\"",
+          "\"Kamu berani memakai kata yang sulit\""
+        ],
+        "answer_index": 2,
+        "explanation": "Growth mindset menekankan bahwa kemampuan tidak bersifat tetap sejak lahir, sedangkan pujian tentang bakat lahir menyiratkan sebaliknya. Kata \"belum\" terdengar seperti kritik, padahal kata itu memberi ruang untuk bertumbuh.",
+        "evidence_quote": "kecerdasan dan kemampuan tidak bersifat tetap sejak lahir",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pegawai memaki dirinya setiap kali berbuat salah, dengan alasan supaya cepat bangkit. Mengapa cara ini justru menghambat resiliensinya?",
+        "options": [
+          "Kesalahan kecil jadi lebih lama tersimpan di ingatan",
+          "Energi yang ia perlukan untuk pulih ikut terkuras",
+          "Ia jadi kebal sehingga kritik tidak lagi berguna",
+          "Rekan kerjanya jadi ikut menilai rendah dirinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Resiliensi membutuhkan energi, dan kritik diri yang berlebihan menguras energi itu. Karena itulah welas asih diri menjadi bagian dari strategi, dengan memperlakukan diri seperti sahabat yang sedang terpuruk.",
+        "evidence_quote": "resiliensi membutuhkan energi, dan kritik diri yang berlebihan menguras energi itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sedang mencari kerja dan ingin mencurahkan tenaga pada hal yang termasuk kendali internal. Hal mana yang kamu pilih?",
+        "options": [
+          "Jumlah lowongan di bidangmu tahun ini",
+          "Penilaian rekruter seusai wawancara",
+          "Caramu menanggapi surat penolakan",
+          "Komentar orang di profil LinkedIn-mu"
+        ],
+        "answer_index": 2,
+        "explanation": "Upaya, respons, dan rutinitasmu termasuk kendali internal. Persiapan wawancaramu juga termasuk upaya, sedangkan penilaian rekruter sesudahnya berada di luar kendalimu.",
+        "evidence_quote": "- **Internal (bisa dikendalikan):** Upayamu, responsmu, rutinitas pagimu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Usaha kateringmu tutup setelah setahun. Kalimat mana yang mencerminkan langkah analisis objektif, seperti yang dilakukan Raka saat startup-nya gagal?",
+        "options": [
+          "\"Wajar aku sedih, usaha ini berarti bagiku\"",
+          "\"Bulan depan aku ikut kursus pembukuan\"",
+          "\"Sepertinya aku memang tidak berbakat dagang\"",
+          "\"Harga jualku ternyata di bawah biaya bahan\""
+        ],
+        "answer_index": 3,
+        "explanation": "Analisis objektif mencari penyebab yang bisa diperiksa, tanpa menyalahkan bakat. Mengakui rasa sedih adalah langkah penerimaan, dan ikut kursus adalah tindakan kecil.",
+        "evidence_quote": "ia menganalisis secara objektif penyebab proyeknya berhenti",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah startup-nya gagal, Raka malu bertemu teman-temannya. Ia lalu berdiskusi dengan mentor. Apa yang ia peroleh dari diskusi itu?",
+        "options": [
+          "Kesadaran bahwa banyak orang sukses pernah gagal juga",
+          "Keyakinan bahwa ia perlu segera membangun bisnis baru",
+          "Kesadaran bahwa riset pasarnya dulu kurang matang",
+          "Rekomendasi untuk jabatan manajerial di perusahaan besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Dari diskusi itu, Raka menyadari bahwa hampir semua orang sukses pernah melewati fase serupa. Penyebab seperti riset pasar yang kurang matang ia periksa lewat langkah lain, yaitu analisis objektif. Jabatan manajerial datang enam bulan kemudian dan tidak diceritakan berasal dari mentornya.",
+        "evidence_quote": "ia menyadari bahwa hampir semua orang sukses pernah melewati fase serupa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu menyusun tas darurat mental. Isinya tiga pencapaian sulit yang pernah ia selesaikan dan satu kalimat penenang. Apa yang masih kurang?",
+        "options": [
+          "Catatan penyebab kegagalannya yang terakhir",
+          "Satu langkah kecil yang akan ia ambil besok",
+          "Daftar hal yang ia syukuri setiap harinya",
+          "Nama orang yang bisa dihubungi untuk mendengarkan"
+        ],
+        "answer_index": 3,
+        "explanation": "Tas ini berisi kemenangan kecil, pikiran jangkar, dan dukungan sosial berupa tiga nama orang terdekat. Langkah kecil dan analisis kegagalan membantu Raka bangkit, tetapi keduanya tidak termasuk isi tas ini. Kalau bebanmu terasa tidak tertahankan, hubungi juga tenaga profesional.",
+        "evidence_quote": "Catat 3 nama orang terdekat yang bisa kamu hubungi",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/11_kapan-harus-mencari-bantuan-profesional.html": [
+      {
+        "question": "Dalam gambaran dasbor mobil, kecemasan transisi diibaratkan lampu bensin, sedangkan gangguan kesehatan mental diibaratkan lampu mesin yang berkedip merah dengan asap. Apa yang membedakan arti kedua lampu itu?",
+        "options": [
+          "Sudah mengganggu perjalanan atau belum terasa mengganggu",
+          "Berasal dari tekanan luar atau berasal dari dalam diri",
+          "Baru sekali menyala atau sudah pernah menyala sebelumnya",
+          "Masih bisa mengisi ulang sendiri atau sudah perlu ahli"
+        ],
+        "answer_index": 3,
+        "explanation": "Lampu bensin mengganggu, tetapi kamu masih bisa menyetir ke pom bensin untuk mengisi energi atau menata arah. Lampu mesin berasap membutuhkan montir ahli, dan memaksa jalan bisa merusak mesin. Kalau kamu ragu sedang berada di keadaan yang mana, bicarakan dengan psikolog.",
+        "evidence_quote": "Pada titik ini, yang kamu butuhkan adalah bantuan montir ahli (profesional).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu murung berminggu-minggu dan berkata, \"Tenang, ini cuma quarter-life crisis.\" Hal apa yang luput dari pandangannya?",
+        "options": [
+          "Fase ini ditandai oleh rasa murung tanpa pemicu",
+          "Fase ini sendiri sudah termasuk diagnosis medis",
+          "Fase ini pada akhirnya berubah menjadi depresi",
+          "Fase ini dapat menutupi gangguan yang perlu ditangani"
+        ],
+        "answer_index": 3,
+        "explanation": "Quarter-life crisis adalah fase perkembangan dan tidak termasuk diagnosis, tetapi ia dapat memicu atau menutupi gangguan seperti depresi mayor. Murung yang menetap berminggu-minggu layak dibicarakan dengan psikolog atau psikiater.",
+        "evidence_quote": "QLC dapat memicu atau menutupi gangguan klinis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang bercerita tentang kecemasannya. Keterangan mana yang paling mengarah ke kebutuhan akan bantuan profesional?",
+        "options": [
+          "Mengganggu kenyamanan, tetapi tugas harian tetap beres",
+          "Terasa berat sejak putus cinta, lalu reda saat ada kabar baik",
+          "Memuncak menjelang wawancara, lalu surut setelah curhat",
+          "Tetap datang tiap hari walau masalahnya sudah selesai"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada gangguan klinis, perasaan itu sering muncul tanpa pemicu jelas atau menetap meski masalah selesai. Pemicu yang jelas, naik turun mengikuti kabar, dan masih bisa ditenangkan adalah ciri kecemasan transisi.",
+        "evidence_quote": "Sering kali muncul tanpa pemicu jelas atau menetap meski masalah selesai.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dulu menulis jurnal, olahraga, dan curhat selalu menenangkan seseorang. Beberapa minggu ini semuanya tidak lagi mempan. Bagaimana sebaiknya ia membaca keadaan ini?",
+        "options": [
+          "Sebagai tanda untuk mencari bantuan profesional",
+          "Sebagai tanda untuk melakukannya lebih rutin lagi",
+          "Sebagai tanda untuk mencari teknik mandiri yang baru",
+          "Sebagai tanda untuk beristirahat dari semua teknik itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Ketika perasaan terasa di luar kendali dan teknik self-help tidak lagi mempan, itu mengarah ke gangguan yang perlu bantuan. Mencari teknik baru terasa wajar, tetapi bisa menunda pertolongan yang dibutuhkan.",
+        "evidence_quote": "Terasa di luar kendali; teknik *self-help* tidak lagi mempan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang sama-sama murung selama tiga minggu. Yang pertama menilai sedihnya 8 dari 10, tetapi tetap bekerja dan bertemu teman. Yang kedua menilai 6 dari 10, tetapi berhenti mandi dan sering absen. Siapa yang kebutuhannya lebih mendesak?",
+        "options": [
+          "Yang pertama, karena beban emosinya lebih berat",
+          "Yang pertama, karena ia terbiasa menutupi sedihnya",
+          "Yang kedua, karena fungsi hariannya sudah lumpuh",
+          "Keduanya setara, karena lamanya persis sama"
+        ],
+        "answer_index": 2,
+        "explanation": "Dari durasi, intensitas, dan fungsi, yang terpenting adalah fungsi. Kalau fungsi sudah sangat terganggu, bantuan profesional menjadi kebutuhan mendesak. Orang pertama pun sudah melewati dua minggu, jadi ia juga layak menemui profesional.",
+        "evidence_quote": "Jika \"Fungsi\" kamu sudah sangat terganggu, bantuan profesional menjadi kebutuhan mendesak.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang baru tiga hari murung, lalu muncul pikiran untuk menyakiti dirinya. Temannya menyarankan menunggu genap dua minggu sebelum mencari bantuan. Apa yang keliru dari saran itu?",
+        "options": [
+          "Dua minggu itu dihitung sejak pertemuan pertama dengan ahli",
+          "Patokan yang umum dipakai sebenarnya satu bulan penuh",
+          "Tanda bahaya ini perlu ditangani segera, berapa pun lamanya",
+          "Dua minggu itu berlaku untuk rasa cemas, sedangkan ia murung"
+        ],
+        "answer_index": 2,
+        "explanation": "Pikiran menyakiti diri termasuk red flag: segera temui psikolog atau psikiater, tanpa menghitung hari. Kalau keselamatan terasa terancam, langsung hubungi layanan darurat atau datang ke IGD terdekat.",
+        "evidence_quote": "Jika kamu mengalami salah satu dari hal berikut, segera jadwalkan pertemuan dengan profesional kesehatan mental",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sudah punya jadwal psikolog minggu depan. Malam ini pikirannya membuat ia merasa keselamatannya terancam. Langkah mana yang tepat?",
+        "options": [
+          "Ditemani teman sampai hari konsultasinya tiba",
+          "Meminta jadwalnya dimajukan ke besok pagi",
+          "Pergi ke IGD terdekat malam ini juga",
+          "Membuat janji dengan psikiater untuk besok"
+        ],
+        "answer_index": 2,
+        "explanation": "Saat keselamatan terasa terancam, yang dituju adalah layanan darurat atau IGD rumah sakit terdekat tanpa menunggu jadwal. Janji besok pagi terdengar cepat, tetapi bahayanya ada malam ini. Teman bisa ikut mengantar ke IGD.",
+        "evidence_quote": "segera hubungi layanan darurat atau datang ke IGD rumah sakit terdekat tanpa menunggu jadwal konsultasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang dulu tidak pernah melewatkan latihan basket dan selalu memutar musik. Kini keduanya tidak menarik lagi baginya, padahal tidurnya cukup dan badannya segar. Red flag mana yang paling cocok dengan keadaan ini?",
+        "options": [
+          "Penyalahgunaan zat",
+          "Anhedonia total",
+          "Gejala psikotik",
+          "Kelelahan ekstrem"
+        ],
+        "answer_index": 1,
+        "explanation": "Anhedonia total berarti kehilangan minat sepenuhnya pada hal yang dulu sangat dicintai. Kelelahan ekstrem ditandai rasa lelah fisik meski tidur cukup, padahal badan orang ini segar. Keduanya alasan untuk segera menjadwalkan pertemuan dengan psikolog atau psikiater.",
+        "evidence_quote": "Kehilangan minat sepenuhnya pada hal-hal yang dulunya sangat kamu cintai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin mencari bantuan, tetapi bingung harus mulai dari siapa dan belum tahu apakah perlu obat. Langkah awal mana yang disarankan?",
+        "options": [
+          "Psikiater, karena hanya dokter yang bisa menilai kondisimu",
+          "Psikolog klinis, yang akan merujukmu ke psikiater bila perlu",
+          "Psikolog klinis, yang bisa meresepkan obat bila perlu",
+          "Konselor, yang akan menilai apakah kamu perlu obat"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalau bingung, mulailah dari psikolog klinis. Jika ia menilai kamu memerlukan obat, ia akan merujukmu ke psikiater, yaitu dokter spesialis jiwa yang dapat meresepkannya. Dalam keadaan darurat, langsung datang ke IGD.",
+        "evidence_quote": "Jika mereka menilai kamu memerlukan bantuan medis (obat-obatan), mereka akan merujukmu ke Psikiater.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kalau kakimu patah, kamu tentu tidak mencoba menyembuhkannya sendiri. Perbandingan dengan kesehatan mental itu paling langsung membantah anggapan yang mana?",
+        "options": [
+          "Masalah mental akan beres asal kamu berpikir positif",
+          "Masalah mental hanya menimpa orang yang lemah",
+          "Orang yang menemui psikolog pasti dianggap gila",
+          "Biaya terapi terlalu mahal untuk anak muda"
+        ],
+        "answer_index": 0,
+        "explanation": "Tulang yang patah tidak pulih dengan sekadar berpikir positif, begitu juga kesehatan mental. Takut dianggap gila atau lemah juga dibahas, tetapi jawabannya lain: mengenali batasan diri adalah tanda kecerdasan emosional yang tinggi.",
+        "evidence_quote": "apakah kamu akan mencoba menyembuhkannya sendiri dengan sekadar \"berpikir positif\"?",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_mengubah-krisis-menjadi-transformasi-positif-menemukan-versi-terbaik-dirimu.html": [
+      {
+        "question": "Hidupmu diibaratkan bangunan tua yang desainnya dibuat orang lain. Seseorang mengecat ulang dindingnya dengan warna lama supaya tampak segar, lalu selesai. Apa padanannya dalam hidup?",
+        "options": [
+          "Memulai transformasi dari langkah yang paling ringan dulu",
+          "Mengubah tampilan, tetapi tetap memakai rancangan orang lain",
+          "Membangun struktur baru sambil menjaga bagian yang kokoh",
+          "Menerima ketidaksempurnaan rumah yang ia tinggali sekarang"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang tidak nyaman adalah tata letak buatan orang tua, guru, dan tren media sosial, dan cat baru tidak menyentuhnya. Langkah kecil tetap berharga, tetapi ruang untuk struktur baru datang dari pembongkaran.",
+        "evidence_quote": "desainnya dibuat oleh orang tua, guru, dan tren media sosial",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kalimat batin \"Aku tertinggal dari teman-temanku\" ingin kamu ubah menjadi narasi baru dengan reframing. Versi mana yang paling tepat?",
+        "options": [
+          "\"Aku sedang beristirahat dan menunggu sampai arah hidupku terasa jelas\"",
+          "\"Aku memang tertinggal, tetapi aku berani bekerja keras untuk menyusul\"",
+          "\"Aku sebenarnya lebih maju daripada mereka kalau dilihat dari hal lain\"",
+          "\"Aku sedang bertransisi dan berani mempertanyakan jalan yang tidak cocok\""
+        ],
+        "answer_index": 3,
+        "explanation": "Narasi baru memandang krisis sebagai sinyal kalibrasi ulang: kamu sedang bertransisi dan mencari jalan yang tepat. Tekad untuk menyusul terdengar bersemangat, tetapi masih memakai teman sebagai ukuran.",
+        "evidence_quote": "Aku sedang dalam masa transisi aktif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Krisis di usia 20-an digambarkan lewat \"wadah lama\" yang selama ini menampungmu. Apa yang ingin disampaikan gambaran itu?",
+        "options": [
+          "Cara hidup yang lama sudah terlalu sempit untukmu",
+          "Tuntutan yang baru sudah melebihi kemampuanmu",
+          "Cara hidup yang lama telah merusak dirimu",
+          "Cara hidup yang lama terlalu rapuh menahan bebanmu"
+        ],
+        "answer_index": 0,
+        "explanation": "Kamu sedang tumbuh lebih besar dari wadah lama, jadi yang tidak pas lagi adalah wadahnya. Kewalahan karena tuntutan baru memang bisa terjadi, tetapi gambaran ini berbicara tentang pertumbuhanmu.",
+        "evidence_quote": "Krisis berarti kamu sedang tumbuh lebih besar dari wadah lama yang selama ini menampungmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dengan skala 1 sampai 5, orang A punya kesadaran diri 5, strategi aksi 5, dan keberanian 1. Orang B punya nilai 3 untuk ketiganya. Siapa yang lebih besar nilainya dalam rumus transformasi positif?",
+        "options": [
+          "A, dengan 11 berbanding 9",
+          "A, dengan 10 berbanding 6",
+          "B, dengan 18 berbanding 10",
+          "B, dengan 27 berbanding 25"
+        ],
+        "answer_index": 2,
+        "explanation": "Rumusnya T = (K + S) × B, jadi A mendapat (5 + 5) × 1 = 10 dan B mendapat (3 + 3) × 3 = 18. Keberanian menjadi pengali, sehingga nilainya yang kecil menahan kesadaran diri dan strategi yang tinggi.",
+        "evidence_quote": "T = (K + S) \\times B",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Temanmu menunda semua kegiatan baru karena belum yakin apa panggilan jiwanya. Saran mana yang sejalan dengan prinsip Curiosity over Passion?",
+        "options": [
+          "Pilih kegiatan yang paling dekat dengan bakat alaminya",
+          "Ikut tes minat supaya panggilan jiwanya cepat ketemu",
+          "Ikut kursus singkat tentang hal yang membuatnya penasaran",
+          "Tunggu sampai ada satu minat yang bertahan setahun"
+        ],
+        "answer_index": 2,
+        "explanation": "Prinsip ini mengajakmu tidak terbebani mencari panggilan jiwa dan memulai dari rasa ingin tahu. Tes minat terdengar masuk akal, tetapi tetap menjadikan panggilan jiwa sebagai syarat untuk memulai.",
+        "evidence_quote": "Mulailah dengan apa yang membuatmu penasaran.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu penasaran dengan fotografi, mengerjakan satu proyek kecil, dan ternyata tidak menikmatinya. Dengan prinsip Fail Fast, Learn Fast, bagaimana percobaan ini dinilai?",
+        "options": [
+          "Gagal, karena waktunya habis tanpa menambah keahlian",
+          "Berhasil, karena satu pilihan yang tidak cocok tersingkir",
+          "Belum cukup, karena rasa suka baru tumbuh setelah mahir",
+          "Belum cukup, karena satu proyek terlalu sedikit untuk menilai"
+        ],
+        "answer_index": 1,
+        "explanation": "Percobaan kecil memang dirancang supaya kamu cepat tahu cocok atau tidak, dan mencoret satu pilihan sudah termasuk hasil. Menuntut proyek yang lebih banyak menghilangkan gunanya sebagai prototipe.",
+        "evidence_quote": "kamu baru saja berhasil mengeliminasi pilihan yang tidak cocok",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang apoteker yang tidak betah di pekerjaannya sudah mendata nilai hidupnya dan mulai mencoba kegiatan akhir pekan. Namun, ia masih sering memarahi dirinya karena tidak betah. Dalam urutan proses transformasi Maya, tahap mana yang ia lompati?",
+        "options": [
+          "Peralihan karier",
+          "Langkah kecil",
+          "Audit nilai",
+          "Penerimaan diri"
+        ],
+        "answer_index": 3,
+        "explanation": "Maya memulai dengan berhenti menyalahkan dirinya dan mengakui bahwa kariernya tidak sejalan dengan dirinya. Apoteker ini sudah mengerjakan audit nilai dan langkah kecil. Peralihan karier memang belum terjadi, tetapi itu datang paling akhir sebagai hasil, jadi belum bisa disebut terlompati.",
+        "evidence_quote": "Maya berhenti menyalahkan dirinya sendiri dan mengakui bahwa karier ini tidak sejalan dengan dirinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Maya, akuntan bank yang akhirnya pindah ke NGO pendidikan, menemukan dua nilai utama lewat audit nilai. Tawaran kerja sampingan mana yang paling memenuhi keduanya?",
+        "options": [
+          "Merancang permainan belajar untuk panti asuhan",
+          "Memeriksa pembukuan yayasan yatim setiap akhir bulan",
+          "Memimpin tim audit di bank yang lebih bergengsi",
+          "Merancang iklan kartu kredit untuk nasabah kaya"
+        ],
+        "answer_index": 0,
+        "explanation": "Nilai utama Maya adalah kreativitas dan kontribusi sosial. Merancang iklan memberi ruang bagi kreativitas saja, sedangkan memeriksa pembukuan yayasan lebih menyentuh kontribusi sosial. Bank yang bergengsi menawarkan prestise finansial, yang tidak ada dalam daftar nilainya.",
+        "evidence_quote": "Ia menyadari nilai utamanya adalah *kreativitas* dan *kontribusi sosial*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menolak proyek bergaji besar karena bertentangan dengan nilaimu, lalu merasa bersalah berminggu-minggu. Karakteristik hidup autentik mana yang belum sepenuhnya kamu capai?",
+        "options": [
+          "Berani berkata tidak",
+          "Penerimaan atas ketidaksempurnaan",
+          "Koneksi yang bermakna",
+          "Kesadaran akan nilai diri"
+        ],
+        "answer_index": 0,
+        "explanation": "Ciri berani berkata tidak mencakup menolak tanpa merasa bersalah. Kamu memang sudah menolak, tetapi rasa bersalahnya masih tinggal. Penerimaan atas ketidaksempurnaan berkaitan dengan standar hidup sempurna versi orang lain.",
+        "evidence_quote": "Kamu menolak peluang atau ajakan yang tidak sesuai dengan nilai-nilaimu tanpa merasa bersalah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Salah satu poin daftar periksa transformasi adalah pernah mencoba hal baru. Pengalaman mana yang memenuhi poin itu?",
+        "options": [
+          "Ikut kelas saham bulan lalu karena diajak semua teman",
+          "Ikut kelas tari bulan lalu karena memang ingin",
+          "Ikut kelas tari tiga tahun lalu karena memang ingin",
+          "Mendaftar kelas tari tahun depan karena memang ingin"
+        ],
+        "answer_index": 1,
+        "explanation": "Poinnya punya dua syarat: dilakukan dalam tiga bulan terakhir dan benar-benar murni karena keinginan pribadi. Kelas saham itu baru, tetapi dorongannya datang dari teman.",
+        "evidence_quote": "Saya telah mencoba setidaknya satu hal baru dalam tiga bulan terakhir yang benar-benar murni karena keinginan pribadi.",
+        "difficulty": "mudah"
+      }
+    ]
+  }
+}

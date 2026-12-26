@@ -1,0 +1,1721 @@
+{
+  "book": "pelajaran-hidup-dari-harvest-moon-back-to-nature",
+  "chapters": {
+    "content/01_ladang-warisan-yang-penuh-batu.html": [
+      {
+        "question": "Petak yang kamu pilih di hari pertama tertutup rumput, dahan, batu kecil, dan satu tunggul besar. Kamu hanya punya sabit, palu, dan kapak awal. Rencana mana yang bisa berjalan?",
+        "options": [
+          "Tanami dulu tanah di bawah rumput, lalu sabit rumputnya sambil menunggu panen",
+          "Singkirkan rumput, dahan, dan batu kecil, lalu garap tanah di sekitar tunggul",
+          "Kapak tunggulnya sedikit tiap pagi sampai tumbang, sambil menyabit rumput",
+          "Tebang tunggulnya lebih dulu, lalu singkirkan sisanya setelah petak lega"
+        ],
+        "answer_index": 1,
+        "explanation": "Tunggul besar terlalu kuat untuk kapak awal, jadi mengayun berkali-kali pun tidak menumbangkannya. Tanah juga baru bisa dicangkul setelah penutupnya disingkirkan. Yang masuk akal adalah membereskan yang sanggup ditangani alatmu sekarang.",
+        "evidence_quote": "Tunggul besar dan batu besar terlalu kuat untuk alat seadanya itu, jadi keduanya dibiarkan berdiri dulu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua hari pertama kamu habiskan untuk menebang dahan di ladang sendiri. Setelah itu kamu sibuk di tempat lain selama seminggu. Apa yang kamu temukan saat kembali?",
+        "options": [
+          "Bagian yang ditebang masih bersih dan bisa diteruskan",
+          "Bagian yang ditebang masih bersih kalau sudah kamu tanami",
+          "Dahan kecil hilang, sedangkan tunggulnya tumbuh lagi",
+          "Sebagian dahan sudah tumbuh lagi di titik yang sama"
+        ],
+        "answer_index": 0,
+        "explanation": "Dahan dan tunggul yang ditebang di ladang sendiri tidak tumbuh lagi, ditanami atau tidak. Karena itu kerja yang dicicil tetap terkumpul, sekecil apa pun hasil tiap harinya.",
+        "evidence_quote": "Tunggul dan dahan yang sudah kamu tebang di ladang sendiri tidak tumbuh lagi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Petak pertama sengaja dipilih di dekat Harvest Bin. Kamu ingin rajin menulis. Kebiasaan mana yang meniru alasan pemilihan letak itu?",
+        "options": [
+          "Menulis satu halaman saja dulu sebelum mencoba tulisan panjang",
+          "Menulis pada jam yang sama setiap pagi tanpa melewatkan hari",
+          "Menyimpan semua tulisan dulu, lalu menerbitkannya sebagai satu buku",
+          "Mengirim tiap tulisan pendek ke teman yang langsung membacanya"
+        ],
+        "answer_index": 3,
+        "explanation": "Letak dekat Harvest Bin membuat setiap langkah kerja cepat bertemu hasilnya, seperti tulisan yang langsung dibaca orang. Menulis satu halaman lebih mirip dengan petak yang kecil, dan menulis setiap pagi lebih mirip dengan menyiram setiap hari.",
+        "evidence_quote": "Jarak dari tanaman ke tempat hasil panen dikumpulkan jadi pendek, dan setiap langkah kerja langsung bertemu hasilnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Panen lobak pertamamu laku, dan uangnya cukup untuk benih dua kali lipat. Alatmu masih alat awal dan kamu bekerja sendirian. Langkah mana yang sejalan dengan panduan gimnya?",
+        "options": [
+          "Gandakan luas petak, selama letaknya masih dekat Harvest Bin",
+          "Tanami lagi petak yang sama sampai alat dan bantuan bertambah",
+          "Gandakan luas petak, karena modal awalmu sudah kembali",
+          "Simpan uangnya dan berhenti menanam sampai alatmu membaik"
+        ],
+        "answer_index": 1,
+        "explanation": "Syarat memperluas ladang adalah alat yang lebih baik dan adanya bantuan, sebab tanaman yang terlalu banyak menelan seluruh hari untuk dirawat. Uang yang cukup untuk benih belum menjawab soal tenaga dan waktu itu.",
+        "evidence_quote": "Ladang baru pantas diperluas ketika alat sudah lebih baik dan ada yang ikut membantu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mencangkul area 3 x 3 dan menanami kesembilan petaknya supaya tidak ada tanah yang menganggur. Penyirammu masih alat awal dan cuaca terus cerah. Apa akibatnya?",
+        "options": [
+          "Tanaman di tengah rusak karena terinjak saat kamu menyiram",
+          "Semua tanaman tumbuh lebih lambat karena airnya terbagi",
+          "Tanaman di tengah tidak tumbuh karena tidak kebagian air",
+          "Semua tanaman tumbuh, hanya saja menyiramnya lebih lama"
+        ],
+        "answer_index": 2,
+        "explanation": "Alat awal tidak menjangkau petak tengah, dan tanaman tidak tumbuh pada hari ia tidak disiram. Petak tengah yang dikosongkan memberimu jalan untuk melompati tanaman dan menghemat tenaga.",
+        "evidence_quote": "Alat awal tidak menjangkau petak tengah itu saat menyiram",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lobak siap dipanen pada hari kelima kalau disiram setiap hari. Setelah menanam, kamu lupa menyiram selama dua hari, dan pada salah satunya hujan turun. Kapan panennya?",
+        "options": [
+          "Batal, karena lobaknya mati",
+          "Mundur dua hari",
+          "Mundur satu hari",
+          "Tetap pada hari kelima"
+        ],
+        "answer_index": 2,
+        "explanation": "Hari tanpa air tidak dihitung sebagai hari tumbuh, sedangkan hujan menggantikan siramanmu. Dari dua hari lupa itu, hanya satu yang benar-benar kering, jadi panen bergeser satu hari.",
+        "evidence_quote": "Tanaman tidak tumbuh pada hari kamu lupa menyiramnya, kecuali hujan turun dan menyirami semuanya sekaligus.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah panitia menamai tugasnya \"membereskan kemacetan kota\", lalu berbulan-bulan tidak bergerak. Penjelasan mana yang sejalan dengan tulisan Weick?",
+        "options": [
+          "Bayangan masalahnya melampaui daya pikir dan membuat tegang",
+          "Penentangnya terlalu banyak sebelum ada sekutu yang tertarik",
+          "Bayangan masalahnya terlalu kecil sehingga anggotanya kurang terdorong",
+          "Tiap anggota mengejar hasil kecil sehingga tujuan besarnya terlupakan"
+        ],
+        "answer_index": 0,
+        "explanation": "Bagi Weick, masalah yang dibayangkan sebesar raksasa bisa menghalangi tindakan inovatif karena melampaui daya pikir dan menaikkan ketegangan. Hasil kecil yang tuntas adalah obatnya, dan rangkaiannya menarik sekutu serta meredam penentang.",
+        "evidence_quote": "karena melampaui batas daya pikir dan menaikkan ketegangan sampai mengganggu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Skripsimu macet sejak semester lalu. Kegiatan mana yang paling memenuhi ciri kemenangan kecil?",
+        "options": [
+          "Berjanji kepada pembimbing bahwa seluruh naskah jadi bulan ini",
+          "Mencicil beberapa halaman dari sepuluh jurnal berbeda hari ini",
+          "Menyusun tekad dan jadwal menulis yang lebih rajin mulai besok",
+          "Merapikan daftar pustaka bab satu sampai beres hari ini"
+        ],
+        "answer_index": 3,
+        "explanation": "Kemenangan kecil adalah hasil yang konkret, tuntas, dan sungguh terlaksana dengan taruhan sedang. Mencicil sepuluh jurnal belum menuntaskan satu pun, janji satu naskah penuh bertaruh terlalu besar, dan jadwal baru berupa rencana.",
+        "evidence_quote": "Obatnya kemenangan kecil, berupa hasil yang konkret, tuntas, dan sungguh terlaksana, dengan taruhan yang sedang-sedang saja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Weick sudah membuktikan kemenangan kecil itu ampuh untuk membereskan rumah.\" Apa yang perlu diluruskan?",
+        "options": [
+          "Tulisannya berupa argumen konseptual tentang masalah sosial",
+          "Tulisannya menguji urusan kantor, sedangkan rumah belum diuji",
+          "Tulisannya menemukan kaitan tanpa memastikan sebab-akibat",
+          "Tulisannya berupa catatan harian pekerja di tim kreatif"
+        ],
+        "answer_index": 0,
+        "explanation": "Weick menulis soal kelaparan, kejahatan, dan kemacetan sebagai argumen, jadi memakainya untuk urusan rumah adalah perluasan dari kita. Catatan harian dan batas korelasi itu milik penelitian Amabile dan Kramer.",
+        "evidence_quote": "Ini argumen konseptual tentang masalah sosial, jadi membawanya ke target pribadi adalah perluasan dari kita sendiri.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Amabile dan Kramer membaca catatan harian para pekerja di tim kreatif. Pernyataan mana yang didukung temuan mereka?",
+        "options": [
+          "Kemunduran kecil hampir tidak berkaitan dengan suasana hari itu",
+          "Langkah maju yang kecil pun berkaitan dengan suasana batin yang baik",
+          "Langkah maju yang kecil terbukti menyebabkan suasana batin membaik",
+          "Suasana batin yang baik baru muncul bersama kemajuan yang besar"
+        ],
+        "answer_index": 1,
+        "explanation": "Kemajuan kecil ikut terhitung, dan kemunduran kecil berkaitan dengan hari yang terasa sangat buruk. Datanya laporan diri dengan analisis korelasional, jadi kata \"menyebabkan\" sudah melangkah terlalu jauh.",
+        "evidence_quote": "Langkah maju yang kecil ikut terhitung, sedangkan kemunduran kecil berkaitan dengan hari yang terasa sangat buruk.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_stamina-bukan-sumber-daya-tak-terbatas.html": [
+      {
+        "question": "Si petani baru saja roboh sebentar ke tanah, lalu bangkit lagi. Masih ada enam petak yang belum dicangkul. Bagaimana kamu membaca keadaan ini?",
+        "options": [
+          "Ini peringatan terakhir sebelum ia dibawa ke Clinic",
+          "Ini peringatan awal, jadi enam petak lagi masih aman",
+          "Ia sudah pingsan, jadi hari ini berakhir di Clinic",
+          "Ia sudah pulih, sebab ia sanggup bangkit sendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Roboh sebentar adalah tanda ketiga, sesudah mengusap kening dan membungkuk terengah-engah. Pingsan baru terjadi kalau ia terus dipaksa, jadi keputusanmu di titik ini masih mengubah hasilnya.",
+        "evidence_quote": "Mula-mula ia berhenti untuk mengusap kening, lalu membungkuk terengah-engah, lalu roboh sebentar ke tanah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memaksa si petani bekerja sampai pingsan pada hari Senin. Kapan paling cepat kamu bisa mulai menggarap ladang lagi?",
+        "options": [
+          "Rabu pagi",
+          "Selasa siang",
+          "Senin sore",
+          "Selasa pagi"
+        ],
+        "answer_index": 1,
+        "explanation": "Senin habis di Clinic, lalu esoknya ia baru bangun sekitar tengah hari. Sesudah bangun pun ia belum sanggup bekerja banyak sebelum benar-benar segar, jadi ongkosnya sekitar satu setengah hari.",
+        "evidence_quote": "Esoknya ia bangun di rumah dalam keadaan kesiangan hingga tengah hari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Si petani rutin berendam satu jam di Hot Spring setiap malam, tetapi baru berbaring pukul 2 dini hari. Penilaian mana yang tepat?",
+        "options": [
+          "Kebiasaannya sudah aman, sebab batas pukul 1 berlaku pada hari tanpa berendam",
+          "Kebiasaannya sudah cukup, sebab berendam menggantikan jam tidur yang hilang",
+          "Kebiasaannya belum lengkap, jadi bangun tepat waktu belum bisa diharapkan",
+          "Kebiasaannya perlu ditambah, yaitu berendam dua jam untuk menebus tidurnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Resepnya punya dua bagian, yaitu berendam satu jam dan sudah berbaring sebelum pukul 1. Satu bagian yang dijalankan dengan tekun tidak menutup bagian lain yang terlewat.",
+        "evidence_quote": "Mampirlah ke Hot Spring setiap malam, berendam satu jam, lalu pastikan si petani sudah berbaring sebelum pukul 1 dini hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Besok ada panen anggur di Aja Winery dan kamu ikut bekerja di sana. Hari ini kamu menguras tenaga si petani supaya ladang sendiri beres. Risiko apa yang terutama kamu ambil untuk besok?",
+        "options": [
+          "Ia ikut panen, tetapi pulang lebih awal",
+          "Ia datang tepat waktu, lalu pingsan di kebun",
+          "Ia kesiangan dan tidak ikut panen",
+          "Ia ikut panen dengan upah yang dipotong"
+        ],
+        "answer_index": 2,
+        "explanation": "Terlalu capek bisa membuatnya kesiangan sampai panen itu terlewat seluruhnya. Kerja yang dipaksakan hari ini dapat menghapus kesempatan esok, jadi ongkosnya tidak selalu tampak di hari yang sama.",
+        "evidence_quote": "terlalu capek bisa membuatnya kesiangan lalu melewatkan panen sama sekali",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang teman sudah sepuluh hari hanya enam jam di tempat tidur. Katanya, \"Kantukku tidak bertambah, jadi pikiranku masih setajam biasa.\" Apa yang dikatakan percobaan Van Dongen soal alasan ini?",
+        "options": [
+          "Kemampuan berpikir turun di awal, lalu mendatar seperti kantuknya",
+          "Kantuk yang mendatar menandakan tubuh sudah menyesuaikan diri",
+          "Kemampuan berpikir baru merosot bila jatah tidurnya empat jam",
+          "Kantuk bisa hampir mendatar saat kemampuan berpikir terus merosot"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada kelompok empat dan enam jam, kemampuan berpikir terus menurun selama dua minggu, sementara kantuk yang mereka nilai sendiri hanya naik sedikit setelah hari-hari awal. Rasa kantuk jadi alat ukur yang bisa meleset.",
+        "evidence_quote": "Kemampuan berpikir kelompok empat dan enam jam terus merosot, sementara rasa kantuk yang mereka nilai sendiri hanya naik sedikit setelah hari-hari awal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Adegan gim mana yang paling mirip dengan keadaan peserta percobaan Van Dongen yang jatahnya empat jam di tempat tidur setiap malam?",
+        "options": [
+          "Tenaga si petani habis tanpa ada animasi yang muncul",
+          "Si petani mengusap kening, lalu kamu tetap menekan tombol",
+          "Si petani roboh sebentar, lalu kamu menyuruhnya mencangkul",
+          "Si petani terengah-engah, padahal tenaganya masih penuh"
+        ],
+        "answer_index": 0,
+        "explanation": "Di gim, kelelahan terlihat bertahap di layar. Kemampuan berpikir peserta percobaan terus merosot dan tampaknya sebagian besar tidak mereka sadari, sedangkan pemain yang terus menekan tombol sebenarnya melihat isyarat lalu mengabaikannya.",
+        "evidence_quote": "Bayangkan si petani tanpa animasi mengusap kening.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Malam ini kamu harus mengerjakan laporan panjang dan khawatir kebablasan. Cara berhenti mana yang paling sejalan dengan temuan percobaan Van Dongen?",
+        "options": [
+          "Mencatat rasa kantukmu tiap jam, lalu berhenti saat angkanya melonjak",
+          "Menetapkan pukul 22.00 sebagai jam berhenti sebelum mulai mengetik",
+          "Mengetik sampai kalimatmu mulai terasa kacau, lalu langsung tidur",
+          "Memasang alarm tiap jam untuk menilai apakah kamu masih segar"
+        ],
+        "answer_index": 1,
+        "explanation": "Rasa kantuk peserta percobaan hanya naik sedikit, padahal kemampuan berpikir mereka terus merosot, jadi patokan dari luar lebih berguna. Alarm dan catatan kantuk terdengar terukur, tetapi yang dinilai di sana tetap perasaanmu sendiri.",
+        "evidence_quote": "Bedanya, di dunia nyata kamu sendiri yang harus menetapkan jam berhenti",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan berusia 35 tahun tidur enam jam pada lima malam kerja dan sepuluh jam pada dua malam akhir pekan. Rata-ratanya sedikit di atas tujuh jam. Bagaimana pola ini dibandingkan dengan anjuran para ahli tidur?",
+        "options": [
+          "Sudah sesuai, sebab yang dianjurkan adalah rata-rata selama seminggu",
+          "Sudah sesuai, sebab usia di bawah 40 tahun hanya butuh enam jam",
+          "Belum sesuai, sebab anjurannya paling sedikit delapan jam semalam",
+          "Belum sesuai, sebab anjurannya tujuh jam atau lebih secara teratur"
+        ],
+        "answer_index": 3,
+        "explanation": "Anjuran untuk usia 18 sampai 60 tahun memuat kata \"secara teratur\", sedangkan ia kurang tidur pada lima dari tujuh malam. Rata-rata mingguan tidak menghapus lima malam yang kurang itu, meski kebutuhan tidur tiap orang memang berbeda.",
+        "evidence_quote": "menganjurkan orang dewasa berusia 18 sampai 60 tahun tidur tujuh jam atau lebih secara teratur",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah judul berita berbunyi, \"Kerja 55 jam seminggu menyebabkan stroke pada 35 persen pekerja.\" Perbaikan mana yang sesuai dengan analisis WHO dan ILO?",
+        "options": [
+          "Sebanyak 17 persen pekerjanya terkena stroke, sedangkan 35 persen terkena penyakit jantung",
+          "Risikonya 35 persen lebih tinggi daripada kerja 35 sampai 40 jam, dan hubungan sebab-akibatnya belum terbukti",
+          "Risikonya 35 persen lebih tinggi daripada orang yang tidak bekerja, dan hubungan sebab-akibatnya belum terbukti",
+          "Risikonya 35 persen lebih tinggi daripada kerja 35 sampai 40 jam, dan hubungan sebab-akibatnya sudah terbukti"
+        ],
+        "answer_index": 1,
+        "explanation": "Angka 35 persen membandingkan risiko dua kelompok jam kerja dan tidak menyebut berapa persen pekerja yang terkena stroke. Datanya observasional, sehingga hubungan itu belum bisa disebut sebab-akibat.",
+        "evidence_quote": "Datanya observasional, sehingga hubungan itu belum bisa disebut sebab-akibat.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kapan lembur paling mirip dengan mencangkul sesudah tanda ketiga?",
+        "options": [
+          "Saat lembur gagal mengejar tenggatnya",
+          "Saat lembur berlangsung semalam demi satu tenggat",
+          "Saat lembur sudah menjadi kebiasaan",
+          "Saat lembur dilakukan untuk pekerjaan orang lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Lembur semalam demi tenggat mungkin terasa seperti kemenangan. Yang menyerupai memaksa si petani sesudah semua tandanya keluar adalah lembur yang terus diulang, berhasil atau tidak mengejar tenggat.",
+        "evidence_quote": "Kalau berubah menjadi kebiasaan, ia lebih mirip ayunan cangkul sesudah tanda ketiga.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_urutan-kerja-yang-menghemat-waktu.html": [
+      {
+        "question": "Hari biasa, tanpa festival. Kamu pulang dari tambang pukul 17.30 dengan tas penuh bijih dan langsung menyetornya. Kapan bijih itu menjadi uang?",
+        "options": [
+          "Malam itu juga, setelah bijihnya masuk Harvest Bin",
+          "Malam itu juga, kalau disetor di Harvest Bin dalam Barn",
+          "Pada penjemputan Zack yang berikutnya",
+          "Besok pagi, sebelum kamu mulai bekerja di ladang"
+        ],
+        "answer_index": 2,
+        "explanation": "Zack mengambil isi Harvest Bin pukul 17.00 dan membayar saat itu. Menyetor di dalam Barn memang menghentikan jam, tetapi jamnya sudah lewat tenggat ketika kamu masuk, jadi bijih menunggu kedatangannya yang berikut.",
+        "evidence_quote": "Telur dari kandang ayam dan bijih dari tambang harus sudah tersetor sebelum ia tiba.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Festival di desa dimulai pukul 10.00, dan perjalananmu ke sana memakan 20 menit. Paling lambat pukul berapa kamu berangkat supaya masih boleh ikut serta?",
+        "options": [
+          "Pukul 10.00",
+          "Pukul 10.40",
+          "Pukul 09.40",
+          "Pukul 11.00"
+        ],
+        "answer_index": 1,
+        "explanation": "Peserta masih diterima sampai satu jam setelah acara dimulai, yaitu pukul 11.00. Berangkat pukul 11.00 berarti tiba pukul 11.20, yaitu 20 menit melewati batas itu, sedangkan berangkat pukul 09.40 membuatmu tiba tepat saat acara mulai.",
+        "evidence_quote": "Siapa pun yang datang lebih dari satu jam setelah acara dimulai tidak bisa lagi ikut serta",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pagi ini kamu menyiram ladang 60 menit dan memanen 30 menit. Lalu di dalam Barn kamu merawat sapi 40 menit dan menyetor susunya di Harvest Bin yang ada di sana. Berapa lama jam gim berjalan karena pekerjaan itu?",
+        "options": [
+          "150 menit",
+          "130 menit",
+          "90 menit",
+          "110 menit"
+        ],
+        "answer_index": 2,
+        "explanation": "Jam hanya bergerak di luar ruangan, jadi yang terhitung cuma menyiram dan memanen. Menuang bawaan bisa memakan sampai 20 menit kalau dilakukan di luar, tetapi di dalam Barn waktunya tidak berjalan.",
+        "evidence_quote": "Barn dan kandang ayam masing-masing punya Harvest Bin sendiri, jadi setorlah di sana, di tempat jam tidak bergerak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hari ini cerah, besok diramalkan hujan. Bagaimana cara mengurus ayam yang paling hemat kerja tanpa menyalahi aturannya?",
+        "options": [
+          "Lepas hari ini dan besok, tanpa memberi pakan pada kedua hari itu",
+          "Lepas hari ini sambil tetap diberi pakan, lalu kurung besok",
+          "Kurung dan beri pakan pada kedua hari itu supaya sekali atur",
+          "Lepas hari ini tanpa diberi pakan, lalu kurung dan beri pakan besok"
+        ],
+        "answer_index": 3,
+        "explanation": "Ayam yang dilepas tidak perlu diberi pakan, jadi hari cerah menghemat satu pekerjaan. Jalan pintas ini berhenti berlaku saat hujan atau badai, sehingga besok ayam tetap di kandang dan perlu makan.",
+        "evidence_quote": "Lakukan sesering mungkin, asal tidak saat hujan atau badai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mengincar tas besar seharga 5.000 G, dan uangmu baru 3.000 G. Kamu belum pernah membeli tas. Langkah mana yang membawamu ke tas besar paling cepat?",
+        "options": [
+          "Pakai uangnya untuk ayam, lalu beli tas besar dari hasil telurnya",
+          "Beli tas sedang sekarang, lalu kumpulkan 5.000 G untuk tas besar",
+          "Tabung dulu sampai 8.000 G, lalu beli kedua tas pada hari yang sama",
+          "Tabung dulu sampai 5.000 G, lalu langsung beli tas besar"
+        ],
+        "answer_index": 1,
+        "explanation": "Tas besar baru muncul 10 hari setelah tas sedang dibeli, jadi hitungan itu harus dimulai secepatnya. Menabung dulu terdengar hemat, padahal selama itu masa tunggunya belum berjalan dan kamu masih memakai tas kecil.",
+        "evidence_quote": "yang baru muncul 10 hari setelah kamu membeli versi sedang",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu perlu mendatangi istal, kolam ikan, Barn, pohon apel, dan kandang ayam. Rute mana yang paling sedikit membuang langkah?",
+        "options": [
+          "Kandang ayam, istal, kolam ikan, Barn, pohon apel",
+          "Barn, kolam ikan, istal, kandang ayam, pohon apel",
+          "Istal, kandang ayam, Barn, kolam ikan, pohon apel",
+          "Barn, istal, kandang ayam, kolam ikan, pohon apel"
+        ],
+        "answer_index": 3,
+        "explanation": "Barn bersebelahan dengan istal, sedangkan kandang ayam, kolam, dan pohon apel membentuk kelompok lain yang berdekatan. Rute hemat menghabiskan satu kelompok dulu, sedangkan tiga rute lain memotong kelompok lalu kembali lagi.",
+        "evidence_quote": "Barn, tempat sapi dan domba, berdiri tepat di sebelah istal kuda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam eksperimen Rubinstein, Meyer, dan Evans, orang diminta berganti-ganti tugas. Pada pasangan tugas mana ongkos waktunya diperkirakan paling besar?",
+        "options": [
+          "Aturannya mudah dan gilirannya diberi petunjuk",
+          "Aturannya rumit dan gilirannya diberi petunjuk",
+          "Aturannya rumit dan gilirannya tidak diberi petunjuk",
+          "Aturannya mudah dan gilirannya tidak diberi petunjuk"
+        ],
+        "answer_index": 2,
+        "explanation": "Dua hal memengaruhi ongkos berpindah. Aturan yang rumit memperbesarnya, dan petunjuk tentang tugas berikutnya memperkecilnya, jadi ongkos terbesar muncul saat tugas rumit datang tanpa petunjuk.",
+        "evidence_quote": "Ongkosnya membesar saat aturan tugasnya rumit dan mengecil saat ada petunjuk tugas mana yang harus dikerjakan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah poster di kantor berbunyi, \"Eksperimen tahun 2001: berpindah tugas membuang 40 persen waktu kerja.\" Apa yang keliru?",
+        "options": [
+          "Angkanya perkiraan Meyer, sedangkan eksperimen itu tidak mengukurnya",
+          "Angkanya soal kesalahan yang bertambah, sedangkan waktunya tidak berubah",
+          "Angkanya hasil eksperimen, tetapi hanya untuk soal matematika",
+          "Angkanya peringatan APA, sedangkan Meyer menemukan angka yang lebih kecil"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang diukur di laboratorium adalah ongkos beberapa per sepuluh detik per pergantian. Angka hingga 40 persen datang dari perkiraan David Meyer sendiri, jadi poster itu mencampur dua sumber yang berbeda kekuatannya.",
+        "evidence_quote": "Angka itu perkiraannya sendiri, dan eksperimen tadi tidak mengukurnya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sekali berpindah tugas hanya memakan beberapa per sepuluh detik. Menurut APA, mengapa ongkos sekecil itu tetap layak diperhatikan?",
+        "options": [
+          "Karena ia baru muncul sesudah seseorang bekerja seharian penuh",
+          "Karena ia hanya hilang setelah seseorang terbiasa multitasking",
+          "Karena ia makin panjang setiap kali tugas yang sama diulang",
+          "Karena ia terjadi lagi pada tiap perpindahan sepanjang hari"
+        ],
+        "answer_index": 3,
+        "explanation": "Peringatan APA menyangkut penumpukan. Satu perpindahan memang murah, tetapi orang yang terus berpindah membayarnya berulang-ulang, mirip langkah bolak-balik di ladang yang masing-masing hanya sebentar.",
+        "evidence_quote": "ongkos sekecil itu bisa menumpuk ketika orang terus berpindah sepanjang hari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kebiasaan kerja mana yang paling dekat dengan cara jam gim berlaku setelah si petani masuk ke sebuah bangunan?",
+        "options": [
+          "Menulis laporan di ruang dan jam yang paling sepi gangguan",
+          "Menyusun urutan kerja mundur dari jam pulang kantor",
+          "Membawa semua berkas sekaligus supaya tidak bolak-balik",
+          "Membalas semua pesan sekaligus dalam satu waktu"
+        ],
+        "answer_index": 0,
+        "explanation": "Ruangan tempat jam seolah berhenti berpadanan dengan tempat dan jam yang tenang untuk kerja fokus. Kebiasaan lainnya juga berguna, hanya padanannya lain: kandang yang bertetangga, tenggat pukul 17.00, dan tas yang lebih besar.",
+        "evidence_quote": "Untuk pekerjaan yang paling butuh fokus, carilah tempat dan jam yang paling sedikit gangguannya",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_benih-yang-sesuai-dengan-musimnya.html": [
+      {
+        "question": "Mentimun butuh 10 hari untuk panen pertama, lalu bisa dipetik lagi setiap 5 hari. Kamu menanamnya ketika musim tersisa 18 hari dan menyiramnya setiap hari. Berapa kali kamu sempat memanen?",
+        "options": [
+          "Empat kali",
+          "Tiga kali",
+          "Dua kali",
+          "Satu kali"
+        ],
+        "answer_index": 2,
+        "explanation": "Panen jatuh pada hari ke-10 dan ke-15. Panen ketiga baru siap pada hari ke-20, padahal tanaman mati begitu musim berganti, jadi beberapa hari terakhirnya tidak menghasilkan apa-apa.",
+        "evidence_quote": "butuh 10 hari untuk panen pertama dan setelah itu bisa dipetik lagi setiap 5 hari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lobak butuh 5 hari yang semuanya disiram. Kamu menanamnya ketika musim semi tersisa 6 hari, lalu lupa menyiram pada dua hari yang kering. Apa yang terjadi?",
+        "options": [
+          "Lobaknya dipetik pada hari kedua musim panas",
+          "Lobaknya mati sebelum sempat dipetik",
+          "Lobaknya dipetik tepat waktu dalam ukuran kecil",
+          "Lobaknya dipetik pada hari terakhir musim semi"
+        ],
+        "answer_index": 1,
+        "explanation": "Dua hari kering membuat panen mundur ke hari ketujuh, sedangkan musimnya tinggal enam hari. Tanaman musim semi mati pada hari pertama musim panas, jadi tidak ada panen susulan.",
+        "evidence_quote": "Lupa menyiram bisa membuat panen mundur, dan di ujung musim, selisih beberapa hari itulah yang menentukan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin ladangmu langsung terisi sejak hari pertama musim panas. Persiapan mana yang bisa dijalankan?",
+        "options": [
+          "Beli benih musim panas di akhir musim semi, lalu tanam pada hari pertama musim panas",
+          "Tanam benih musim semi yang tersisa, lalu lanjutkan merawatnya di musim panas",
+          "Sisihkan uang di akhir musim semi, lalu belanja benih pada hari pertama musim panas",
+          "Tanam benih musim panas di akhir musim semi, supaya tumbuhnya lebih dulu"
+        ],
+        "answer_index": 2,
+        "explanation": "Supermarket hanya menjual benih untuk musim yang sedang berjalan, jadi benih musim panas belum ada di musim semi. Yang bisa disiapkan lebih awal adalah uang dan ladang yang bersih.",
+        "evidence_quote": "Supermarket juga hanya menjual benih untuk musim yang sedang berjalan, jadi benih musim panas tidak bisa disiapkan sejak musim semi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Musim gugur tinggal tiga hari. Terongmu berbuah lagi setiap tiga hari dan baru saja kamu petik. Apa yang sebaiknya kamu lakukan dengan ladang itu?",
+        "options": [
+          "Babat sekarang, sebab tanamannya sudah tidak berbuah",
+          "Rawat terus, lalu petik buahnya di awal musim dingin",
+          "Babat sekarang, supaya benih musim dingin segera masuk",
+          "Rawat terus, lalu babat pada hari terakhir musim"
+        ],
+        "answer_index": 3,
+        "explanation": "Di musim panas dan gugur, membabat terlalu cepat bisa membuang satu panen terakhir. Menunggu lewat musim juga merugikan, sebab tanaman mati saat musim berganti, dan musim dingin tidak punya benih sendiri.",
+        "evidence_quote": "Di musim panas dan musim gugur, tunggu sampai hari terakhir sebelum memotong, sebab mungkin masih ada satu panen lagi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mencangkul dengan rapi dan menyiram tanpa pernah lupa. Pada hari pertama musim panas, seluruh tanaman musim semimu mati sehari sebelum panen. Apa yang perlu diubah tahun depan?",
+        "options": [
+          "Ladangnya dibabat beberapa hari sebelum musim berganti",
+          "Benihnya diganti jenis yang bisa dipetik berkali-kali",
+          "Panennya dilakukan pagi-pagi pada hari pertama musim panas",
+          "Benihnya ditanam lebih awal pada musim semi"
+        ],
+        "answer_index": 3,
+        "explanation": "Tanaman yang hampir siap pun mati saat musim berganti, dan pagi itu tidak ada lagi yang bisa dipetik. Cara kerjanya sudah benar, jadi yang digeser adalah hari menanamnya. Jenis yang berbuah berkali-kali juga butuh cukup hari sampai panen pertamanya.",
+        "evidence_quote": "Sesabar apa pun kamu, tanaman yang ditanam terlambat tetap mati di hari pertama musim berikutnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu menghitung bahwa uang dari nanas bisa menutup biaya Hothouse dalam satu musim, lalu menyimpulkan keputusannya mudah. Apa yang belum masuk hitungannya?",
+        "options": [
+          "Kematian nanas di dalamnya setiap kali musim berganti",
+          "Keharusan menanam ulang nanas setelah setiap panen",
+          "Kesulitan membeli benih nanas selama musim dingin",
+          "Kemungkinan badai menghancurkan bangunan beserta isinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Hothouse mudah hancur oleh badai musim panas dan badai salju, dan seluruh biayanya ikut hilang. Di dalamnya tanaman bebas dari kalender musim, dan nanas bisa dipetik lagi tanpa ditanam ulang.",
+        "evidence_quote": "Kalau itu terjadi, seluruh biaya bangunan ikut lenyap bersama isinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hothouse membuat menunggu terasa lebih ringan, dan ada harga yang harus dibayar untuk itu. Kamu sulit bertahan belajar di rumah. Langkah mana yang meniru cara kerja Hothouse?",
+        "options": [
+          "Menyewa meja di ruang baca yang tenang",
+          "Menulis janji untuk bertahan dua jam, lalu menempelnya di meja",
+          "Menambah waktu belajar lima menit tiap malam supaya terbiasa",
+          "Memilih malam ketika semangatmu sedang tinggi"
+        ],
+        "answer_index": 0,
+        "explanation": "Hothouse bekerja dengan mengubah keadaan di sekitar petani, sementara kesabaran petaninya sama saja. Latihan, janji, dan semangat bertumpu pada dirimu sendiri, sedangkan menyewa meja mengubah lingkungannya dengan ongkos tertentu.",
+        "evidence_quote": "Hothouse mengubah keadaan di sekitarnya sehingga menunggu terasa lebih ringan, dan keadaan itu ada harganya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ayah melatih anaknya menunggu marshmallow lebih lama. Setelah membaca ulasan Mischel dan rekan (1989), ia yakin latihan itu akan membuat anaknya berhasil saat remaja. Di mana letak lemahnya?",
+        "options": [
+          "Ulasan itu menemukan anak yang lama menunggu justru lebih mudah frustrasi",
+          "Ulasan itu hanya mencatat nilai sekolah, tanpa menyinggung daya tahan terhadap stres",
+          "Ulasan itu melaporkan kaitan, belum menunjukkan menunggu sebagai penyebabnya",
+          "Ulasan itu menguji remaja usia 15 tahun, sehingga tidak berlaku bagi anak kecil"
+        ],
+        "answer_index": 2,
+        "explanation": "Ulasan itu memang mencatat daya tahan yang lebih baik terhadap stres pada anak yang menunggu lebih lama di usia 4 tahun. Namun dua hal yang berkaitan belum tentu berarti melatih yang satu akan menghasilkan yang lain.",
+        "evidence_quote": "Ulasan itu belum membuktikan bahwa menunggu menyebabkan semua itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Watts, Duncan, dan Quan menguji lagi kaitan antara lama menunggu dan prestasi belajar, lalu memperhitungkan latar keluarga, kemampuan awal, dan lingkungan rumah. Apa yang terjadi pada kaitan itu?",
+        "options": [
+          "Bertahan di separuh angka studi awal",
+          "Menyusut jauh, tetapi tetap ditemukan",
+          "Hilang seluruhnya setelah diperhitungkan",
+          "Bertahan sekuat dalam studi-studi awal"
+        ],
+        "answer_index": 1,
+        "explanation": "Kaitannya sudah separuh dari studi awal, lalu berkurang lagi sekitar dua pertiga setelah faktor-faktor itu masuk hitungan. Menyebutnya hilang juga berlebihan, sebab sisanya masih ditemukan.",
+        "evidence_quote": "Kaitan itu masih ada, hanya saja jauh lebih kecil daripada yang tampak semula.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepupumu berhenti kuliah malam di tengah jalan, dan keluarganya menyebutnya kurang sabar. Pertanyaan mana yang paling sejalan dengan pelajaran dari ladang dan studi Watts?",
+        "options": [
+          "Apakah keadaannya memberi cukup ruang untuk bertahan",
+          "Apakah ia pernah berlatih menunda kesenangan",
+          "Apakah sejak kecil ia memang sulit menunggu",
+          "Apakah teman sekelasnya bisa menyelesaikan kuliah itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Ladang menunjukkan bahwa menyiram dengan tekun pun gagal kalau waktunya tidak cukup, dan studi Watts memperhitungkan keluarga dan rumah. Pertanyaan lain hanya menilai kemauannya atau membandingkannya dengan orang lain, dan itu belum tentu adil.",
+        "evidence_quote": "Apakah keadaanmu memberi cukup ruang untuk menunggu?",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_rezeki-kecil-saat-menunggu-panen.html": [
+      {
+        "question": "Pagi yang cerah ini waktumu hanya cukup untuk satu hal, yaitu menyiram ladang atau memungut Blue Grass seharga 100 G di bukit. Pilihan dan alasan mana yang tepat?",
+        "options": [
+          "Memungut, sebab 100 G hari ini lebih penting daripada panen nanti",
+          "Menyiram, sebab tanaman langsung mati kalau kering satu hari",
+          "Memungut, sebab Blue Grass yang dilewatkan hari ini tidak tumbuh lagi",
+          "Menyiram, sebab hari tanpa air tidak menambah pertumbuhan tanaman"
+        ],
+        "answer_index": 3,
+        "explanation": "Uang besar datang dari ladang, dan sehari tanpa siraman berarti sehari tanpa pertumbuhan. Tanaman yang kering sehari hanya tidak bertumbuh pada hari itu, sedangkan tanaman liar akan ada lagi esok hari.",
+        "evidence_quote": "Karena itu, siram ladang dulu, baru naik ke bukit.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin masih ada yang bisa dipungut dari alam saat musim dingin nanti. Rencana mana yang masuk akal?",
+        "options": [
+          "Menanam bunga sebelum musim dingin, supaya ada madu dari pohon apel",
+          "Menanam bunga begitu musim dingin tiba, supaya lebah cepat datang",
+          "Menghafal letak Truffle di dekat danau, supaya bisa dipetik saat salju turun",
+          "Menghafal letak Blue Grass di bukit, sebab tempat tumbuhnya selalu sama"
+        ],
+        "answer_index": 0,
+        "explanation": "Di musim dingin yang bisa dipungut hanya Honey, dan syaratnya bunga serta sarang lebah sudah ada dari musim sebelumnya. Truffle muncul di musim gugur dan Blue Grass di musim semi, jadi hafalan letaknya tidak menolong.",
+        "evidence_quote": "itu pun kalau di musim yang lebih awal kamu sudah menanam bunga dan lebah sudah bersarang di pohon apel",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama musim semi kamu sudah hafal titik-titik tanaman liar. Hari ini musim panas dimulai. Langkah mana yang paling berguna?",
+        "options": [
+          "Berkeliling sebentar untuk melihat apa yang tumbuh sekarang",
+          "Memancing dulu, karena tanaman liar musim panas belum tumbuh di hari pertama",
+          "Mendatangi titik-titik lama, karena Blue Grass tumbuh lagi setiap hari",
+          "Menunggu beberapa hari, supaya tanaman liarnya tumbuh lebih banyak"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam satu musim, tanaman liar tumbuh lagi di tempat yang sama setiap hari. Begitu musim berganti, isinya ikut berganti, sehingga peta lamamu perlu diperbarui.",
+        "evidence_quote": "Isinya berganti mengikuti musim, jadi ada gunanya berkeliling sebentar di awal setiap musim.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Ikan di kolammu tidak pernah bertambah, padahal semuanya berukuran besar. Apa yang paling perlu kamu periksa?",
+        "options": [
+          "Apakah ikannya dilepas pada awal musim semi",
+          "Apakah satu kantong pakan diberikan setiap hari",
+          "Apakah ikannya dipancing dari dermaga pada pagi hari",
+          "Apakah kolamnya sudah berisi ketiga ukuran ikan"
+        ],
+        "answer_index": 1,
+        "explanation": "Ikan di kolam hanya berkembang biak kalau mendapat satu kantong pakan setiap hari. Ukuran ikan, musim, dan tempat memancing tidak menggantikan syarat itu.",
+        "evidence_quote": "Tanpa pakan, ikan di kolam tidak akan pernah berkembang biak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sudah sebulan kamu rajin memungut dan memancing, tetapi uangmu belum juga cukup untuk membeli tas yang lebih baik. Perubahan mana yang paling berpeluang menambah uangmu?",
+        "options": [
+          "Menambah petak tanaman di ladang dan menyiramnya setiap hari",
+          "Menukar waktu memungut dengan menambang setiap hari",
+          "Mendaki bukit dua kali sehari supaya pungutannya berlipat",
+          "Memancing lebih lama supaya mendapat ikan berukuran besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Uang besar di gim ini datang dari apa yang kamu tanam. Memungut dan menambang tidak sampai ke sana, dan tanaman liar tumbuh kembali sekali sehari, jadi mendaki dua kali pun tidak melipatgandakan hasilnya.",
+        "evidence_quote": "Panduan resmi gim ini pun terang-terangan menyebut uang besar datang dari apa yang kamu tanam.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di gim, kamu bisa menunggu dompet kosong dulu, lalu mendaki bukit untuk mencari tambahan. Mengapa pola itu rapuh kalau dipakai untuk urusan uang sehari-hari?",
+        "options": [
+          "Karena bantalan sebaiknya menunggu sampai penghasilan utama naik",
+          "Karena pemasukan kecil terlalu sedikit untuk dijadikan bantalan",
+          "Karena sumber hari ini belum tentu ada lagi besok",
+          "Karena tagihan tak terduga biasanya datang menjelang hari gajian"
+        ],
+        "answer_index": 2,
+        "explanation": "Tanaman liar kembali di titik yang sama, sedangkan kepastian seperti itu jarang ada di luar gim. Itulah alasan bantalan paling baik dikumpulkan saat keadaan masih tenang. Pemasukan kecil pun bisa menumpuk kalau terus disisihkan.",
+        "evidence_quote": "Di luar gim, kepastian semacam itu jarang ada, sehingga bantalan paling baik dikumpulkan ketika keadaan masih tenang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu punya gaji tetap dan pekerjaan sampingan yang hasilnya kecil. Pemakaian hasil sampingan mana yang paling mirip dengan peran rezeki dari Mother's Hill?",
+        "options": [
+          "Dipakai membayar kebutuhan pokok sebagai pengganti gaji",
+          "Disisihkan sedikit demi sedikit untuk keadaan mendesak",
+          "Ditunggu sampai jumlahnya besar, lalu mulai disisihkan",
+          "Diperbesar dengan mengurangi jam kerja di pekerjaan utama"
+        ],
+        "answer_index": 1,
+        "explanation": "Rezeki kecil di gim menemani masa tunggu, sedangkan ladang tetap sumber utama. Hasil sampingan yang kecil bekerja dengan cara sama kalau disisihkan terus, sedikit demi sedikit, tanpa mengorbankan panen besarnya.",
+        "evidence_quote": "Namun, kalau terus disisihkan, ia bisa menjadi bantalan yang membuatmu tidak panik ketika panen besar belum tiba.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam survei Federal Reserve, 63 persen orang dewasa di AS menjawab akan menutup pengeluaran darurat 400 dolar dengan uang tunai atau yang setara. Pembacaan mana yang tepat?",
+        "options": [
+          "Itu gambaran yang bisa langsung dipakai untuk rumah tangga di Indonesia",
+          "Itu bukti bahwa 37 persen lainnya gagal membayar tagihan darurat mereka",
+          "Itu jawaban atas situasi andaian, jadi perilaku nyatanya belum tercatat",
+          "Itu catatan tagihan darurat yang sungguh dibayar tunai pada tahun survei"
+        ],
+        "answer_index": 2,
+        "explanation": "Respondennya ditanya bagaimana mereka akan membayar seandainya pengeluaran itu muncul. Sisanya hanya tidak memilih jawaban tersebut, dan karena surveinya di negara lain, angkanya tidak bisa dipindahkan begitu saja ke sini.",
+        "evidence_quote": "Itu jawaban atas situasi andaian di negara lain, jadi angkanya tidak bisa dipindahkan begitu saja ke sini.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pegawai bergaji Rp6 juta dan pengeluarannya Rp4 juta sebulan. Ia memakai patokan dana darurat paling sedikit tiga bulan pengeluaran, dan sudah punya Rp5 juta. Berapa lagi yang perlu ia kumpulkan untuk mencapai batas bawah itu?",
+        "options": [
+          "Rp12 juta",
+          "Rp13 juta",
+          "Rp1 juta",
+          "Rp7 juta"
+        ],
+        "answer_index": 3,
+        "explanation": "Patokannya dihitung dari pengeluaran, yaitu 3 x Rp4 juta = Rp12 juta, lalu dikurangi Rp5 juta yang sudah ada. Angka Rp13 juta muncul kalau yang dikalikan adalah gajinya. Tiga bulan itu baru batas bawah.",
+        "evidence_quote": "Artikel DJKN menyarankan dana darurat paling sedikit tiga bulan pengeluaran sebagai batas bawah sebelum berinvestasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Musim semi, dan panen pertamamu masih empat hari lagi. Di rutemu tumbuh satu Blue Grass (100 G) dan satu Bamboo Shoot (50 G). Kalau keduanya kamu petik dan setor setiap hari selama empat hari itu, berapa hasilnya?",
+        "options": [
+          "300 G",
+          "400 G",
+          "150 G",
+          "600 G"
+        ],
+        "answer_index": 3,
+        "explanation": "Tanaman liar tumbuh kembali setiap hari di tempat yang sama, jadi 150 G itu terulang empat kali. Angka 150 G muncul kalau kamu mengira tanamannya habis setelah sekali dipetik. Nilainya tetap kecil, sebab uang besar datang dari ladang.",
+        "evidence_quote": "tumbuh kembali setiap hari, selalu di tempat yang sama",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/06_tiga-hari-tanpa-cangkul.html": [
+      {
+        "question": "Temanmu menyiapkan 1.000 G dan bijih Copper untuk meningkatkan cangkulnya, lalu berkata, \"Itu seluruh ongkosnya.\" Apa yang luput dari hitungannya?",
+        "options": [
+          "Pekerjaan cangkul yang tertunda tiga hari",
+          "Kayu olahan untuk mengganti gagangnya",
+          "Pengalaman cangkul yang kembali ke nol",
+          "Tenaga tambahan untuk memakai alat baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Harga di meja bengkel hanya bagian yang terlihat. Selama tiga hari cangkul ada di tangan Saibara, semua pekerjaan yang biasa diselesaikannya harus menunggu, dan bagian inilah yang lebih mudah terlewat.",
+        "evidence_quote": "dan pekerjaan yang biasa diselesaikan cangkul harus menunggu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Uang, bijih, dan pengalaman penyirammu sudah cukup untuk ditingkatkan. Kapan sebaiknya kamu membawanya ke Saibara?",
+        "options": [
+          "Awal musim semi, saat petak yang ditanami masih sedikit",
+          "Hari terakhir musim dingin, supaya langsung dipakai di musim semi",
+          "Pertengahan musim panas, saat uang hasil panen sedang banyak",
+          "Awal musim dingin, sesudah panen musim gugur habis"
+        ],
+        "answer_index": 3,
+        "explanation": "Di musim dingin penyiram menganggur, jadi tiga hari tanpanya hampir tidak terasa. Menyerahkannya pada hari terakhir musim dingin membuat alat itu belum kembali ketika musim tanam sudah mulai.",
+        "evidence_quote": "Pastikan saja semua alat sudah kembali dari Saibara sebelum musim tanam dimulai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Uang dan bijih untuk kapak Copper sudah siap, tetapi meteran pengalaman kapakmu baru 80 persen. Apa jalan yang tersedia?",
+        "options": [
+          "Terus membelah ranting dengan kapak lama",
+          "Bekerja dengan palu dulu, supaya meteran kapaknya ikut naik",
+          "Menambah bijih Copper untuk menutup kekurangan pengalamannya",
+          "Membayar sekarang, lalu mengisi sisa meteran setelah kapaknya kembali"
+        ],
+        "answer_index": 0,
+        "explanation": "Meteran terisi setiap kali alat itu sendiri dipakai, dan tingkat Copper baru terbuka setelah melewati 100 persen. Uang dan bijih tidak bisa menggantikan jam terbang, dan pengalaman satu alat tidak dihitung untuk alat lain.",
+        "evidence_quote": "Setiap alat punya meteran pengalaman yang terisi setiap kali alat itu dipakai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu berniat meningkatkan cangkul supaya penggalian di tambang lebih cepat luas. Apa yang akan kamu dapati di sana?",
+        "options": [
+          "Sekali ayun menggali beberapa petak, sama seperti di ladang",
+          "Sekali ayun hanya menggali satu petak, apa pun tingkatnya",
+          "Sekali ayun menggali lebih luas, tetapi tenaganya lebih terkuras",
+          "Sekali ayun menggali satu petak, kecuali pada tingkat Mystrile"
+        ],
+        "answer_index": 1,
+        "explanation": "Jangkauan cangkul tidak bertambah di dalam tambang, setinggi apa pun tingkatnya. Manfaat sebuah peningkatan bergantung pada tempat memakainya, jadi periksa dulu di mana kamu akan menggunakannya.",
+        "evidence_quote": "cangkul setinggi apa pun tingkatnya tetap hanya menggali satu petak sekali ayun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ladangmu 12 x 5 petak, sehingga penyiram dasar membutuhkan 60 kali siram. Kalau penyirammu sudah Mystrile, paling sedikit berapa kali siram yang diperlukan?",
+        "options": [
+          "12 kali",
+          "6 kali",
+          "20 kali",
+          "4 kali"
+        ],
+        "answer_index": 3,
+        "explanation": "Penyiram Mystrile membasahi 3 kali 5 petak atau 15 petak sekaligus, jadi 60 dibagi 15. Penghematan sebesar ini berulang setiap pagi, dan itulah imbalan dari uang, bijih, serta tiga hari yang kamu lepaskan.",
+        "evidence_quote": "Penyiram dasar hanya membasahi satu petak sekali siram, sedangkan penyiram Mystrile membasahi area 3 kali 5 petak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebagian peningkatan alat mempercepat pekerjaan lama, sebagian lagi membuka pekerjaan yang tadinya tidak bisa dilakukan. Mana contoh jenis yang kedua?",
+        "options": [
+          "Dari penyiram dasar ke penyiram Mystrile untuk ladang",
+          "Dari cangkul dasar ke cangkul Mystrile untuk tambang",
+          "Dari kapak dasar ke kapak Copper untuk tunggul",
+          "Dari kapak Copper ke kapak Mystrile untuk tunggul"
+        ],
+        "answer_index": 2,
+        "explanation": "Kapak dasar tidak sanggup membelah tunggul, sedangkan kapak Copper bisa dengan enam tebasan. Naik lagi ke Mystrile memangkas tebasan, dan penyiram yang lebih baik memangkas jumlah siraman untuk kerja yang sama.",
+        "evidence_quote": "tidak sanggup membelah tunggul (*stump*) sama sekali, kapak Copper butuh enam tebasan, dan kapak Mystrile cukup sekali",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Uangmu sudah cukup untuk memperbesar kandang ayam, tetapi kayunya masih nol. Gotz meminta 420 potong, dan kamu sanggup mengumpulkan sekitar 45 potong sehari. Kira-kira berapa hari lagi kandang besarmu paling cepat jadi?",
+        "options": [
+          "3 hari",
+          "20 hari",
+          "13 hari",
+          "10 hari"
+        ],
+        "answer_index": 2,
+        "explanation": "Mengumpulkan 420 potong butuh sekitar 10 hari menebang, lalu Gotz bekerja tiga hari. Berhenti di angka 10 berarti melupakan masa pembangunannya. Di sini kayu yang memakan waktu, sedangkan uangnya lebih mudah dicari.",
+        "evidence_quote": "Gotz mengerjakannya satu per satu dengan urutan tetap, masing-masing tiga hari",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu sudah punya kapak Copper dan butuh pasokan kayu yang terus ada sepanjang tahun. Sumber mana yang paling bisa diandalkan?",
+        "options": [
+          "Ranting di ladang sendiri yang dipungut tiap musim",
+          "Kayu dari Gotz yang harganya setara kerja menebang",
+          "Tunggul di ladang sendiri yang ditebang bergiliran",
+          "Tunggul di dekat Hot Spring dan di sekitar rumah Gotz"
+        ],
+        "answer_index": 3,
+        "explanation": "Tunggul di luar ladang muncul lagi setiap hari di musim apa pun. Di ladang sendiri, ranting dan tunggul hilang untuk selamanya begitu ditebang, sedangkan kayu yang dijual Gotz jauh lebih mahal.",
+        "evidence_quote": "muncul lagi setiap hari di musim apa pun",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Hari Sabtu bisa kamu pakai untuk kursus, lembur berbayar, atau membantu teman pindahan. Kamu memilih kursus, dan pilihan keduamu adalah lembur. Apa biaya peluang dari kursus itu?",
+        "options": [
+          "Nilai lembur ditambah nilai membantu pindahan",
+          "Nilai lembur yang kamu lepaskan",
+          "Selisih manfaat kursus dengan uang pendaftarannya",
+          "Uang pendaftaran yang kamu bayar untuk kursus"
+        ],
+        "answer_index": 1,
+        "explanation": "Biaya peluang diukur dari satu alternatif terbaik berikutnya. Menjumlahkan semua pilihan yang tersisa keliru, sebab dalam satu hari kamu hanya bisa menjalani satu di antaranya.",
+        "evidence_quote": "yakni nilai dari alternatif terbaik berikutnya yang kamu lepaskan ketika memutuskan sesuatu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepeda yang kamu pakai ke kantor perlu menginap tiga hari di bengkel. Waktu mana yang paling mirip dengan membawa penyiram ke Saibara di musim dingin?",
+        "options": [
+          "Tiga hari ketika kamu dijadwalkan bekerja dari rumah",
+          "Tiga hari pertama pekan tersibukmu, supaya sisanya lancar",
+          "Tiga hari ketika sepedamu mulai terasa berat dikayuh",
+          "Tiga hari ketika ongkos bengkelnya sedang didiskon"
+        ],
+        "answer_index": 0,
+        "explanation": "Musim dingin dipilih karena kehilangan sementaranya paling murah, dan padanannya adalah hari-hari ketika sepeda itu memang tidak kamu pakai. Diskon hanya mengurangi ongkos yang terlihat, sedangkan ongkos hidup tanpa alat itu bergantung pada waktunya.",
+        "evidence_quote": "Kapan kehilangan sementara itu paling murah?",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_ayam-dulu-sapi-kemudian.html": [
+      {
+        "question": "Pada musim semi pertama uangmu 4.500 G. Kamu belum punya hewan, dan tasmu masih bawaan awal. Belanja mana yang didahulukan panduan resmi gimnya?",
+        "options": [
+          "Dua ekor ayam, sebab telurnya bisa dijual setiap hari",
+          "Tas yang lebih besar, sebab sekali jalan muat lebih banyak",
+          "Belum ada, sebab uangnya ditabung dulu untuk sapi",
+          "Tiga ekor ayam, sebab kandangnya masih muat lima ekor"
+        ],
+        "answer_index": 1,
+        "explanation": "Panduan itu mendahulukan tas sebelum hewan apa pun. Ayam memang menghasilkan setiap hari dan harganya terjangkau, tetapi gilirannya sesudah tas. Sapi dan domba menyusul begitu tabungan cukup.",
+        "evidence_quote": "Sebelum membeli hewan apa pun, buku itu mendahulukan tas yang lebih besar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seekor ayam dibeli 1.500 G dan hanya laku 500 G saat dijual kembali. Ia bertelur setiap hari seharga 50 G dan menghabiskan pakan 10 G sehari. Setelah berapa hari kamu bisa menjualnya tanpa rugi?",
+        "options": [
+          "25 hari",
+          "20 hari",
+          "30 hari",
+          "38 hari"
+        ],
+        "answer_index": 0,
+        "explanation": "Selisih harga beli dan jualnya 1.000 G, dan hasil bersih tiap harinya 40 G, jadi butuh 25 hari. Angka 20 hari muncul kalau pakan terlupa, padahal biaya kecil yang berulang itu ikut menentukan.",
+        "evidence_quote": "ingat juga bahwa ayam seharga 1.500 G hanya laku 500 G kalau kamu menjualnya kembali ke Poultry Farm",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu ingin menambah satu ayam. Dibandingkan dengan membeli ayam lagi, apa akibatnya kalau kamu memasukkan sebutir telur ke mesin penetas?",
+        "options": [
+          "Lebih hemat uang, dengan ayam dewasa setelah tujuh hari",
+          "Lebih hemat uang, dengan ayam dewasa setelah tiga hari",
+          "Lebih hemat uang, dengan ayam dewasa setelah sepuluh hari",
+          "Lebih boros uang, dengan ayam dewasa setelah sepuluh hari"
+        ],
+        "answer_index": 2,
+        "explanation": "Telur menetas dalam tiga hari, lalu anak ayamnya butuh tujuh hari lagi untuk dewasa. Kandang bisa tumbuh tanpa membeli lagi, asalkan kamu mau menunggu kedua tahap itu.",
+        "evidence_quote": "Telur yang dimasukkan ke mesin penetas menjadi anak ayam dalam tiga hari, lalu dewasa tujuh hari kemudian.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kandang ayammu belum diperbesar dan isinya empat ekor. Pakan 10 G per ekor sehari, dan kamu sanggup menanggung 80 G sehari. Berapa ekor yang masih bisa kamu tambahkan?",
+        "options": [
+          "Enam ekor",
+          "Empat ekor",
+          "Satu ekor",
+          "Dua ekor"
+        ],
+        "answer_index": 2,
+        "explanation": "Anggaran pakan cukup untuk delapan ekor, tetapi kandang pertama hanya muat lima. Yang menentukan adalah batas yang lebih dulu tercapai, jadi menghitung uang saja memberi jawaban empat yang keliru.",
+        "evidence_quote": "Kandang pertama hanya muat lima ekor.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Wol termahal laku 600 G, sedangkan susu termahal laku 300 G. Kalau semua hasilnya bermutu terbaik dan biaya pakan belum dihitung, hewan mana yang memberi lebih banyak uang dalam seminggu?",
+        "options": [
+          "Sapi, sebab susunya bisa dijual setiap hari",
+          "Domba, sebab harga wolnya dua kali harga susu",
+          "Sapi, sebab ia bisa diperah dua kali dalam sehari",
+          "Domba, sebab bulunya bisa dicukur beberapa kali"
+        ],
+        "answer_index": 0,
+        "explanation": "Tujuh kali perah bernilai 2.100 G, sedangkan domba baru bisa dicukur lagi setelah tujuh hari, jadi seminggu hanya 600 G. Harga per hasil baru berarti setelah dikalikan dengan iramanya.",
+        "evidence_quote": "Sapi hanya bisa diperah sekali sehari, itu pun kalau suasana hatinya baik dan badannya sehat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menanam rumput di ladang pada musim semi untuk menekan biaya pakan ternak. Kerja apa yang masih menunggumu sampai musim gugur?",
+        "options": [
+          "Menanamnya ulang setelah setiap kali dipanen",
+          "Memanennya saja setiap kali sudah tumbuh",
+          "Menyiramnya tiap pagi, lalu memanennya",
+          "Menyiramnya pada hari kering, lalu memanennya"
+        ],
+        "answer_index": 1,
+        "explanation": "Rumput ladang tumbuh tanpa disiram dari musim semi sampai gugur dan tidak perlu ditanam ulang. Itu yang membuatnya cocok untuk menekan biaya rutin, sebab ia tidak menambah tugas harian seperti lobak.",
+        "evidence_quote": "tumbuh tanpa disiram dari musim semi sampai gugur dan tidak perlu ditanam ulang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tabunganmu pas untuk membeli sapi kedua, sedangkan pakan untuk sapi pertama tinggal beberapa hari. Bagaimana sapi kedua itu sebaiknya dipandang?",
+        "options": [
+          "Sebagai kebutuhan, sebab uang untuk membelinya sudah tersedia",
+          "Sebagai keinginan, sebab seekor sapi sudah cukup untuk satu Barn",
+          "Sebagai kebutuhan, sebab susunya akan membiayai pakan keduanya",
+          "Sebagai keinginan, sebab makan ternak yang ada belum terjamin"
+        ],
+        "answer_index": 3,
+        "explanation": "Selama pakan sapi pertama belum terjamin, sapi kedua bisa jadi hanya keinginan, sebab memberi makan hewan yang sudah kamu miliki datang lebih dulu. Punya uang untuk membeli belum sama dengan sanggup merawat, dan sapi hanya bisa diperah kalau badannya sehat.",
+        "evidence_quote": "Sapi kedua, selama pakan sapi pertama belum terjamin, bisa jadi hanya keinginan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu ingin menerima jahitan, tetapi modalnya masih tipis. Rencana mana yang paling mirip dengan cara panduan gim memulai peternakan?",
+        "options": [
+          "Membeli mesin sederhana sebanyak mungkin, lalu mencari orang untuk memakainya",
+          "Mulai dengan mesin sederhana, lalu membeli mesin besar begitu tabungannya cukup",
+          "Membeli mesin besar dengan uang pinjaman, lalu melunasinya dari hasil jahitan",
+          "Menahan semua belanja sampai mesin besar terbeli, lalu mulai menerima jahitan"
+        ],
+        "answer_index": 1,
+        "explanation": "Ayam terjangkau di awal dan hasil kecilnya datang setiap hari, lalu sapi menyusul begitu tabungan cukup. Menahan semua belanja demi sapi adalah godaan yang dihindari urutan itu. Perumpamaan ini datang dari gim, jadi jangan dibaca sebagai nasihat investasi.",
+        "evidence_quote": "Ayam dulu, sapi menyusul begitu tabungan cukup, domba sesudahnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang kenalan sudah menyebar uangnya ke lima jenis investasi dan yakin hartanya kini aman kalau pasar turun. Tanggapan mana yang sesuai dengan penjelasan Investor.gov?",
+        "options": [
+          "Ruginya pasti lebih kecil daripada menaruh di satu tempat",
+          "Ruginya sama saja dengan menaruh di satu tempat",
+          "Ruginya bisa dihindari asalkan jenisnya ditambah lagi",
+          "Ruginya mungkin lebih kecil, tetapi tetap bisa terjadi"
+        ],
+        "answer_index": 3,
+        "explanation": "Diversifikasi dapat memperbesar peluang tidak rugi atau membuat ruginya lebih kecil, tanpa jaminan aman saat pasar turun. Kata \"pasti\" sudah melewati batas itu, dan menambah jumlah keranjang tidak mengubahnya.",
+        "evidence_quote": "Menyebar investasi tidak menjamin hartamu aman ketika pasar turun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mempertimbangkan membeli mesin kopi untuk berjualan. Harga mesin dan harga jual secangkir kopi sudah kamu catat. Mengikuti cara menghitung hasil ternak, angka apa yang perlu dicari berikutnya?",
+        "options": [
+          "Harga mesin yang lebih mahal dan mutu kopi buatannya",
+          "Harga secangkir kopi di kedai lain dan ukuran cangkirnya",
+          "Biaya merawatnya dan jumlah cangkir yang laku tiap hari",
+          "Harga mesin yang sama di toko lain dan ongkos kirimnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Harga mudah dibaca, tetapi baru berarti setelah dikalikan dengan seberapa sering hasilnya datang dan dikurangi biaya rutin. Membandingkan harga mesin atau kopi lain hanya menambah harga, tanpa memberi tahu penghasilannya.",
+        "evidence_quote": "biaya merawatnya dan seberapa sering ia benar-benar menghasilkan, itulah yang perlu kamu cari sendiri sebelum membeli",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_sapaan-dan-sikat-setiap-hari.html": [
+      {
+        "question": "Pagi ini hujan dan persediaan pakanmu habis. Pasangan hewan mana yang ritual hariannya tetap bisa kamu tuntaskan tanpa pakan?",
+        "options": [
+          "Ayam dan sapi",
+          "Kuda dan ayam",
+          "Anjing dan kuda",
+          "Sapi dan anjing"
+        ],
+        "answer_index": 2,
+        "explanation": "Anjing dan kuda tidak perlu diberi makan. Anjing cukup diangkat dan dipeluk, sedangkan kuda ingin diajak bicara dan disikat. Ayam yang lupa diberi makan tidak bertelur, dan sapi bisa sakit kalau makannya tidak teratur.",
+        "evidence_quote": "Anjing cukup diangkat dan dipeluk, dan karena tidak perlu diberi makan, ia hanya meminta sedikit waktumu. Kuda juga bebas dari urusan pakan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pemain tidak menyikat anak sapinya kemarin. Hari ini anak sapi itu tampak sama saja, jadi ia menyimpulkan menyikat tidak ada gunanya. Apa yang luput dari penilaiannya?",
+        "options": [
+          "Anak sapi baru menunjukkan rasa sayang setelah disikat lebih lama dalam sehari",
+          "Anak sapi membalas satu perhatian besar, sedangkan perhatian harian tidak dihitung",
+          "Hasil menyikat terkumpul pelan dan baru terlihat setelah lama",
+          "Hasil menyikat langsung terlihat, asal anak sapi juga diberi pakan yang cukup"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasa sayang ditabung sedikit demi sedikit, sehingga satu hari yang bolong tampak tidak mengubah apa-apa. Di situlah jebakannya. Gim ini juga tidak punya satu tindakan besar yang membuat hewan langsung sayang.",
+        "evidence_quote": "Rasa sayang itu ditabung sedikit demi sedikit, dan hasilnya baru terlihat setelah cukup lama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua sapi mendapat pakan yang sama dan sama-sama sehat. Selama berbulan-bulan, sapi pertama juga disapa dan disikat tiap hari, sedangkan sapi kedua hanya diberi pakan dan diperah. Apa yang paling mungkin terjadi pada susunya?",
+        "options": [
+          "Keduanya memberi sama banyak, sebab jumlah susu mengikuti jumlah pakan",
+          "Sapi pertama memberi lebih banyak, sebab sapi yang disikat makan lebih lahap",
+          "Keduanya memberi sama banyak, sebab rasa sayang baru berpengaruh pada wol domba",
+          "Sapi pertama memberi lebih banyak, sebab jumlah susu mengikuti rasa sayang"
+        ],
+        "answer_index": 3,
+        "explanation": "Banyaknya susu bergantung pada rasa sayang sapi kepada pemiliknya, dan rasa sayang itu tumbuh dari rutinitas menyapa dan menyikat. Pakan yang cukup penting supaya sapi tidak sakit, tetapi itu baru sebagian dari perawatannya.",
+        "evidence_quote": "banyaknya susu dari seekor sapi bergantung pada rasa sayangnya kepadamu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kemarin ayammu lupa diberi makan. Mulai hari ini pakannya kembali teratur. Apa yang sebaiknya kamu perkirakan tentang telurnya?",
+        "options": [
+          "Telur akan muncul lagi dengan mutu yang sama seperti sebelumnya",
+          "Telur akan muncul lagi, tetapi dengan mutu yang lebih rendah",
+          "Telur tetap muncul hari ini, lalu mutunya turun pekan depan",
+          "Telur berhenti muncul sampai ayam itu diberi obat"
+        ],
+        "answer_index": 1,
+        "explanation": "Ayam yang tidak diberi makan berhenti bertelur, dan hatinya ikut merosot. Karena mutu telur mengikuti rasa sayang, telur berikutnya ikut turun mutunya. Pakan yang kembali teratur belum langsung memulihkan rasa sayang itu.",
+        "evidence_quote": "Ayam yang lupa diberi makan tidak bertelur, dan saat ia bertelur lagi, mutunya ikut turun karena hatinya sudah merosot.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin dombamu menang di festival domba. Persiapan mana yang paling sesuai dengan cara penilaiannya?",
+        "options": [
+          "Menyiapkan obat 1.000 G, sebab domba sehat dinilai paling tinggi",
+          "Menyapa dan menyikatnya sebentar setiap hari sejak sekarang",
+          "Menebalkan wolnya dulu, lalu mendekatinya menjelang festival",
+          "Menyikatnya berkali-kali setiap hari dalam sepekan terakhir"
+        ],
+        "answer_index": 1,
+        "explanation": "Penilaian festival bertumpu pada kasih sayang, dan kasih sayang butuh waktu, jadi usaha besar di pekan terakhir datang terlambat. Domba yang sakit memang tidak boleh ikut, tetapi sehat saja belum menunjukkan rasa sayang.",
+        "evidence_quote": "sebab penilaiannya bertumpu pada kasih sayang, dan kasih sayang butuh waktu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemain berkata, \"Kalau sapiku sakit, ruginya cuma 1.000 G untuk obat.\" Kerugian apa yang belum ia hitung?",
+        "options": [
+          "Selama sakit, sapi menulari domba dan ayam yang ada di dekatnya",
+          "Setelah sembuh, sapi harus diberi obat yang sama setiap musim",
+          "Setelah sembuh, sapi tidak bisa lagi memberi susu sebanyak dulu",
+          "Selama sakit, sapi tidak menghasilkan susu dan tidak bisa dibuat bunting"
+        ],
+        "answer_index": 3,
+        "explanation": "Biaya sakit lebih dari harga obat, sebab hasil dan kesempatan bunting ikut berhenti selama sapi belum pulih. Pencegahannya hanya meminta sedikit waktu tiap pagi: memberi makan teratur dan memasukkan hewan sebelum hujan turun.",
+        "evidence_quote": "dan selama sakit ia tidak menghasilkan susu. Domba yang sakit berhenti menumbuhkan wol dan tidak boleh ikut festival domba. Selama sakit, keduanya juga tidak bisa dibuat bunting.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Langit cerah pagi ini, tetapi ramalan menyebut hujan siang nanti. Kamu akan pergi sampai sore. Mana keputusan yang paling melindungi hasil kandang besok?",
+        "options": [
+          "Membiarkan sapi dan ayam di dalam sejak pagi",
+          "Melepas sapi ke padang rumput dan membiarkan ayam di dalam",
+          "Melepas sapi dan ayam pagi ini, lalu memasukkannya begitu kamu pulang sore",
+          "Membiarkan sapi di dalam dan melepas ayam ke luar"
+        ],
+        "answer_index": 0,
+        "explanation": "Sapi yang kehujanan tidak memberi susu keesokan harinya, dan ayam yang dibiarkan di luar saat hujan tidak bertelur esoknya. Memasukkan mereka sore hari sudah terlambat karena hujan turun saat kamu pergi.",
+        "evidence_quote": "Sapi yang kehujanan kehilangan sebagian rasa sayangnya dan tidak memberi susu keesokan harinya. Ayam yang dibiarkan di luar saat hujan juga tidak bertelur esok hari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Badai musim panas akan datang. Seorang pemain memasukkan semua ternaknya supaya rasa sayang mereka tidak turun. Tindakannya tepat, tetapi alasannya keliru. Alasan mana yang lebih tepat?",
+        "options": [
+          "Ternak di dalam pulih sendiri rasa sayangnya begitu badai reda",
+          "Ternak di dalam tetap sehat walau tidak ada yang memberi makan",
+          "Ternak yang tertinggal di luar bisa terluka atau tidak selamat",
+          "Ternak di dalam bisa kamu datangi dan sikat selama badai"
+        ],
+        "answer_index": 2,
+        "explanation": "Selama badai, kasih sayang hewan turun apa pun yang kamu lakukan, jadi yang dijaga adalah keselamatan mereka. Petani tidak bisa keluar rumah, tetapi Harvest Sprites bisa menembus cuaca itu. Rasa sayangnya baru naik lagi setelah kamu merawat mereka sesudah badai.",
+        "evidence_quote": "Kasih sayang hewan tetap turun apa pun yang kamu lakukan, tetapi hewan yang tertinggal di luar mungkin tidak selamat.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Temanmu sudah 70 hari minum air setiap selesai sarapan, tetapi rasanya belum otomatis. Ia menganggap dirinya gagal karena penelitian Lally menyebut 66 hari. Apa yang keliru dari kesimpulannya?",
+        "options": [
+          "Angka 66 adalah nilai tengah, dan sebagian peserta butuh waktu jauh lebih lama",
+          "Angka 66 berlaku untuk olahraga, sedangkan kebiasaan minum tidak ikut diteliti",
+          "Angka 66 adalah batas terlama, jadi ia mungkin salah menghitung harinya",
+          "Angka 66 adalah waktu tercepat, dan semua peserta lain butuh lebih lama"
+        ],
+        "answer_index": 0,
+        "explanation": "Rentang perkiraannya 18 sampai 254 hari, dan 66 hanya nilai tengahnya. Hari ke-70 yang belum otomatis masih berada di dalam rentang itu. Kebiasaan minum termasuk yang boleh dipilih relawan dalam penelitian tersebut.",
+        "evidence_quote": "Angka 66 itu hanya nilai tengah. Ada peserta yang jauh lebih cepat, ada pula yang jauh lebih lama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berhenti berlatih selama tiga minggu lalu berkata tenang, \"Penelitian Lally sudah menunjukkan bolos tidak berpengaruh.\" Mengapa penelitian itu belum cukup untuk mendukung ucapannya?",
+        "options": [
+          "Yang diteliti hanya orang yang tidak melewatkan satu hari pun",
+          "Yang diamati baru satu kesempatan yang terlewat",
+          "Yang diukur adalah lamanya orang bertahan tanpa pemicu",
+          "Yang ditemukan justru satu hari bolong merusak kebiasaan"
+        ],
+        "answer_index": 1,
+        "explanation": "Melewatkan satu kesempatan tidak mengganggu pembentukan kebiasaan secara berarti. Temuan itu tidak menjawab apa yang terjadi setelah jeda tiga minggu. Datanya pun berupa penilaian diri para peserta.",
+        "evidence_quote": "walau datanya berupa penilaian diri dan yang diamati baru satu hari terlewat",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/09_festival-yang-sayang-dilewatkan.html": [
+      {
+        "question": "Seorang pemain hanya peduli pada persentase penyelesaian gim dan menganggap datang ke festival membuang waktu. Alur mana yang menunjukkan bahwa festival tetap berguna bagi tujuannya?",
+        "options": [
+          "Setiap bahan yang dilempar ke panci menjadi resep baru, dan resep itu menaikkan persentase",
+          "Warga yang akrab membeli panen lebih mahal, dan pendapatan ladang menaikkan persentase",
+          "Setiap festival yang dihadiri memberi piala, dan jumlah piala menaikkan persentase",
+          "Warga yang akrab membagikan resep, dan resep yang berhasil dimasak menaikkan persentase"
+        ],
+        "answer_index": 3,
+        "explanation": "Datang ke kegiatan desa adalah jalan termudah untuk disukai warga. Dari keakraban itu datang resep, dan memasaknya ikut menaikkan persentase penyelesaian. Festival seperti Harvest Festival sendiri tidak memberi piala.",
+        "evidence_quote": "Yang sudah akrab juga membagikan resep, dan setiap resep yang berhasil kamu masak ikut menaikkan persentase penyelesaian gim.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Besok ada festival yang mulai pukul 10 pagi, sedangkan ladang perlu disiram dan ayam perlu diberi makan. Rencana mana yang paling cocok dengan sifat kebanyakan acara desa?",
+        "options": [
+          "Siram separuh ladang, lalu lanjutkan sisanya di sela-sela acara",
+          "Kerjakan ladang sampai pukul 11.30, lalu menyusul ke acara",
+          "Bangun lebih awal, bereskan siraman dan pakan, lalu berangkat",
+          "Berangkat dulu supaya tidak terlambat, lalu menyiram setelah acara usai siang hari"
+        ],
+        "answer_index": 2,
+        "explanation": "Kebanyakan acara berlangsung sepanjang hari, jadi sisa hari sesudah festival tidak bisa diandalkan untuk bekerja. Menyusul pukul 11.30 juga gagal, sebab yang datang lebih dari satu jam setelah acara dimulai tidak bisa ikut serta.",
+        "evidence_quote": "Kebanyakan acara berlangsung sepanjang hari, jadi pekerjaan ladang sebaiknya beres sebelum kamu berangkat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Timmu menang di Tomato Festival. Apa yang kamu bawa pulang dari kemenangan itu?",
+        "options": [
+          "Hubungan yang lebih dekat dengan dua rekan setim",
+          "Hadiah barang yang tidak bisa didapat dengan cara lain",
+          "Hubungan yang lebih dekat dengan seluruh warga yang menonton",
+          "Hadiah uang untuk dibagi rata di antara tiga anggota tim"
+        ],
+        "answer_index": 0,
+        "explanation": "Tim pemenang tidak mendapat hadiah sungguhan. Yang bertambah adalah kedekatan dengan dua orang yang baru saja melempar tomat bersamamu. Barang yang sulit didapat memang ada, tetapi datangnya dari warga yang sudah menyukaimu.",
+        "evidence_quote": "Yang bertambah adalah kedekatanmu dengan dua rekan setim, orang-orang yang barusan berbagi kekacauan yang sama denganmu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu hanya punya satu hadiah untuk seorang warga yang ulang tahunnya masih tiga hari lagi. Kapan hadiah itu memberi pengaruh paling besar pada rasa sukanya?",
+        "options": [
+          "Tiga hari lagi, dalam keadaan terbungkus",
+          "Tiga hari lagi, tanpa dibungkus supaya isinya langsung terlihat",
+          "Besok, supaya hadiahmu datang lebih dulu daripada hadiah orang lain",
+          "Hari ini, supaya ia punya waktu lebih lama untuk menyukaimu"
+        ],
+        "answer_index": 0,
+        "explanation": "Kado di hari ulang tahun disebut cara paling ampuh untuk membuat seseorang menyukaimu. Hadiahnya dibungkus dan diserahkan tepat pada hari itu. Memberi lebih awal terasa sigap, tetapi melewatkan ketepatan yang membuatnya istimewa.",
+        "evidence_quote": "Bungkus hadiahnya, serahkan tepat pada hari itu, dan rasa sayang orang tersebut naik jauh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tahun pertama, tanggal 17 musim panas. Kamu tahu Ann berulang tahun hari ini, tetapi tidak ada undangan pesta di kotak surat. Penjelasan mana yang paling masuk akal?",
+        "options": [
+          "Pesta itu dipindahkan ke tanggal saat penginapan Doug buka",
+          "Kedekatanmu dengan Ann kemungkinan belum cukup",
+          "Undangan baru dikirim setelah kamu menyerahkan kado untuknya",
+          "Undangan hanya bisa diambil langsung di penginapan Doug"
+        ],
+        "answer_index": 1,
+        "explanation": "Pesta Ann kemungkinan baru terjadi di tahun kedua, kecuali kamu sangat cepat akrab dengannya. Undangannya memang datang lewat kotak surat, dan penginapan Doug tutup pada hari pesta.",
+        "evidence_quote": "Pesta ini kemungkinan baru terjadi di tahun kedua, kecuali kamu sangat cepat akrab dengan Ann.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemain menghabiskan setiap hari untuk mengobrol. Seluruh desa menyukainya, tetapi nilai akhirnya jauh dari 100 persen. Apa penghambatnya?",
+        "options": [
+          "Ia kehilangan resep karena belum pernah memenangi festival",
+          "Ia belum mendapat resep karena ladangnya kurang luas",
+          "Ia kekurangan uang untuk alat, bangunan, dan ternak",
+          "Ia belum cukup lama mengobrol untuk membuka semua resep"
+        ],
+        "answer_index": 2,
+        "explanation": "Nilai 100 persen menuntut keseimbangan. Waktu yang habis untuk mengobrol membuat uang bagi alat, bangunan, dan ternak tidak terkumpul. Kebalikannya juga berlaku, sebab waktu yang habis di ladang membuat hubungan dengan tetangga lemah.",
+        "evidence_quote": "Habiskan seluruh waktumu untuk mengobrol, dan uang untuk meningkatkan alat dan bangunan serta membeli ternak tidak akan terkumpul.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rekening seorang petani penuh, tetapi ia nyaris tidak punya teman di desa. Bagaimana buku strategi Prima menilai kekayaannya?",
+        "options": [
+          "Sudah kaya, sebab teman baru dihitung setelah semua alat ditingkatkan",
+          "Belum kaya, sebab yang dihitung hanya banyaknya teman dan orang tersayang",
+          "Sudah kaya, sebab uang bisa ditukar menjadi hadiah untuk mencari teman",
+          "Baru kaya di satu ukuran, sebab teman ikut dihitung bersama uang"
+        ],
+        "answer_index": 3,
+        "explanation": "Buku itu mengukur kekayaan dari dua hal sekaligus, yaitu isi rekening serta banyaknya teman dan orang tersayang. Menghitung teman saja sama timpangnya dengan menghitung uang saja.",
+        "evidence_quote": "diukur dari isi rekening sekaligus dari banyaknya teman dan orang tersayang yang kamu simpan di hati",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah membaca meta-analisis Holt-Lunstad, seseorang berkata, \"Aku akan ikut semua acara kumpul supaya pasti panjang umur.\" Di mana letak kelemahan kesimpulannya?",
+        "options": [
+          "Pengamatannya hanya mencakup mahasiswa laki-laki sejak 1938",
+          "Pengaruhnya terlalu kecil dibanding berhenti merokok",
+          "Datanya menunjukkan keterkaitan, sehingga belum menjamin akibat",
+          "Pesertanya terlalu sedikit untuk membaca pola apa pun"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang dengan hubungan sosial yang lebih kuat punya peluang bertahan hidup lebih besar selama masa pengamatan. Datanya observasional, jadi rajin datang ke acara tidak otomatis memperpanjang umur. Jumlah pesertanya besar, dan efeknya disebut sebanding dengan berhenti merokok.",
+        "evidence_quote": "Datanya observasional, jadi angka itu menunjukkan keterkaitan. Rajin datang ke acara kumpul-kumpul tidak otomatis menjamin umur panjang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pria berusia 50 tahun menghitung isi kontak teleponnya untuk menebak kesehatannya di usia 80 tahun. Ia merujuk pada Harvard Study of Adult Development. Apa yang salah ia tangkap dari studi itu?",
+        "options": [
+          "Yang dikaitkan dengan hubungan adalah kesehatan di usia 50 tahun",
+          "Yang dikaitkan dengan kesehatan adalah rasa puas pada hubungan",
+          "Yang dikaitkan dengan kesehatan adalah hubungan yang dijalin di usia 80 tahun",
+          "Yang dikaitkan dengan kesehatan adalah banyaknya acara yang dihadiri"
+        ],
+        "answer_index": 1,
+        "explanation": "Mereka yang paling puas dengan hubungannya di usia 50 tahun adalah yang paling sehat di usia 80 tahun. Kontak yang banyak belum tentu berarti hubungan yang memuaskan. Temuan itu pun berupa korelasi yang belum membuktikan sebab-akibat.",
+        "evidence_quote": "mereka yang paling puas dengan hubungannya di usia 50 tahun adalah yang paling sehat di usia 80 tahun",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setiap akhir pekan kamu menolak makan malam keluarga demi pekerjaan, dan tiap kali keputusan itu terasa masuk akal. Sifat mana dari undangan itu yang membuatnya mudah kalah?",
+        "options": [
+          "Jarang mendesak, dan nilainya paling terasa pada hari itu juga",
+          "Mudah diulang, dan nilainya sama kapan pun kamu datang",
+          "Sering mendadak, dan nilainya hilang begitu acara selesai",
+          "Jarang mendesak, dan nilainya baru terasa lama kemudian"
+        ],
+        "answer_index": 3,
+        "explanation": "Undangan kecil mudah dilewatkan karena tidak menekan seperti tenggat kerja, sedangkan nilainya baru terasa lama kemudian. Acara seperti itu juga tidak menunggu urusanmu selesai. Yang bisa kamu atur adalah membereskan kewajiban lebih awal.",
+        "evidence_quote": "Keduanya mudah dilewatkan, jarang mendesak, dan nilainya baru terasa lama kemudian.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_setiap-orang-di-desa-punya-cerita.html": [
+      {
+        "question": "Pada musim gugur tahun pertama kamu ikut memanen anggur di kebun Duke sampai hari terakhir. Kamu tidak pernah menyampaikan lowongan di sana kepada Cliff. Apa yang terjadi padanya?",
+        "options": [
+          "Ia tetap di penginapan sampai panen tahun berikutnya",
+          "Ia pamit dari desa pada akhir musim dingin",
+          "Ia diterima bekerja setelah Duke sendiri menemukannya",
+          "Ia pamit dari desa begitu panen anggur selesai"
+        ],
+        "answer_index": 1,
+        "explanation": "Panen tetap berjalan tanpa Cliff, lalu pada tanggal 30 musim dingin ia pergi. Yang membuatnya bisa tinggal adalah pekerjaan di kebun anggur itu, dan kabarnya perlu datang darimu.",
+        "evidence_quote": "Panen tetap berjalan tanpa dia. Musim gugur berlalu, salju turun, dan pada tanggal 30 musim dingin Cliff pamit meninggalkan desa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Cliff sering berdiri diam di satu titik di kebun anggur, padahal anggur di titik itu masuk target harianmu. Cara mana yang membuat target tetap tercapai?",
+        "options": [
+          "Menunggu di dekatnya sampai Cliff berpindah ke tanaman lain",
+          "Memetik anggur di titik itu sebelum Cliff sampai di sana",
+          "Memetik bagian lain dulu dan menyisakan titik itu untuk akhir hari",
+          "Memetik lebih cepat di titik lain untuk menutup kekurangannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebiasaan Cliff sudah bisa ditebak, jadi kamu yang menyesuaikan urutan dengan tiba lebih dulu. Menyisakan titik itu untuk akhir hari berisiko karena Cliff sudah berdiri di sana. Bekerja dengan orang baru memang butuh sedikit penyesuaian.",
+        "evidence_quote": "jadi kamu harus tiba di titik itu lebih dulu agar target hari itu terpetik semua",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemain menemukan foto di salju tempat Cliff pingsan, lalu bercerita, \"Cliff jatuh karena patah hati, fotonya buktinya.\" Bagaimana sebaiknya cerita itu dinilai?",
+        "options": [
+          "Sebagai tebakan, sebab isi foto dan perasaan Cliff tidak pernah dijelaskan",
+          "Sebagai kesimpulan wajar, sebab orang yang bersedih biasa membawa foto",
+          "Sebagai fakta yang belum lengkap, sebab isi fotonya belum diceritakan",
+          "Sebagai fakta, sebab Cliff berterima kasih setelah foto itu dikembalikan"
+        ],
+        "answer_index": 0,
+        "explanation": "Panduan resmi tidak menjelaskan foto itu dan tidak pernah menyebut Cliff sedih atau sakit hati. Foto bisa dikembalikan tanpa menebak isi hatinya. Ucapan terima kasihnya tidak menjelaskan arti foto itu.",
+        "evidence_quote": "Panduan resmi dari Prima tidak menjelaskan foto apa itu, dan tidak pernah menyebut Cliff sedih atau sakit hati.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tetanggamu baru kehilangan pekerjaan. Seseorang mengutip angka 34 persen dari Paul dan Moser, lalu menyebut tetanggamu bermasalah secara psikologis. Apa kesalahan pemakaian angka itu?",
+        "options": [
+          "Angka dari satu survei kecil dipakai untuk masyarakat luas",
+          "Angka untuk orang yang bekerja tertukar dengan angka penganggur",
+          "Rata-rata sebuah populasi dipakai untuk menilai satu orang",
+          "Angka tentang gangguan fisik dipakai untuk menilai keadaan batin"
+        ],
+        "answer_index": 2,
+        "explanation": "Angka 34 persen menggambarkan penganggur secara rata-rata dan tidak menjelaskan siapa pun yang kamu kenal. Angka orang yang bekerja adalah 16 persen, dan datanya gabungan ratusan studi. Kalau ia bercerita bahwa ia tertekan, tenaga profesional bisa membantunya.",
+        "evidence_quote": "Itu angka rata-rata sebuah populasi. Ia tidak menjelaskan Cliff dan tidak bisa dipakai untuk menilai siapa pun yang kamu kenal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bisa jadi orang yang sudah tertekan lebih sulit mendapat kerja, sehingga selisih 34 dan 16 persen saja belum cukup. Bagian mana dari tinjauan Paul dan Moser yang mendukung dugaan bahwa pengangguran ikut menyebabkan tekanan batin?",
+        "options": [
+          "Studi jangka panjang dan eksperimen alamiah",
+          "Selisih yang lebih dari dua kali lipat antara dua kelompok",
+          "Jumlah studi gabungan yang mencapai ratusan",
+          "Rata-rata yang dihitung untuk seluruh populasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Perbandingan dua kelompok pada satu waktu belum menunjukkan mana yang datang lebih dulu. Dukungan untuk arah sebab-akibat datang dari studi jangka panjang dan eksperimen alamiah yang mereka tinjau. Selisih yang besar atau studi yang banyak belum menjawab soal arah itu.",
+        "evidence_quote": "Studi jangka panjang dan eksperimen alamiah yang mereka tinjau mendukung dugaan bahwa pengangguran ikut menyebabkan tekanan batin itu.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Adikmu merasa masakannya diremehkan keluarga. Ia minta memakai dapurmu untuk mencoba resepnya sendiri. Tanggapan mana yang paling mirip dengan bantuan si petani kepada Gray?",
+        "options": [
+          "Meyakinkan keluarga lebih dulu supaya mereka memuji masakannya",
+          "Meminjamkan dapur dan membiarkannya mencoba, juga kalau nanti gagal",
+          "Meminjamkan dapur sambil mendampinginya supaya masakannya tidak gagal",
+          "Meminjamkan dapur setelah ia menguasai resep yang sudah teruji"
+        ],
+        "answer_index": 1,
+        "explanation": "Gray hanya meminta izin memakai kincir air, dan si petani memberinya tempat untuk mencoba. Palunya hancur, tetapi hubungan Gray dengan si petani tetap membaik. Pendampingan yang mencegah gagal terdengar baik, tetapi menghilangkan ruang untuk membuktikan diri.",
+        "evidence_quote": "Kadang yang dibutuhkan orang yang merasa tidak dihargai adalah ruang untuk membuktikan diri, termasuk ruang untuk gagal tanpa dihakimi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di dalam gim, Barley datang ke ladangmu dan berkata May kabur dari rumah. Urutan langkah mana yang membuat si petani benar-benar menemukannya?",
+        "options": [
+          "Menyisir desa sejak kabar itu datang, lalu pulang sebelum sore",
+          "Langsung ke dermaga, lalu mengerjakan tugas harian setelah siang",
+          "Mengerjakan tugas harian, lalu menunggu May di Yodel Ranch",
+          "Mengerjakan tugas harian, lalu ke dermaga pada pukul 18.00"
+        ],
+        "answer_index": 3,
+        "explanation": "Di gim, May baru bisa ditemukan sore hari, jadi datang terlalu cepat tidak membuahkan hasil. Waktu dalam cerita ini sama pentingnya dengan niat baik. Aturan itu milik gim. Kalau seorang anak hilang di dunia nyata, segera cari dan minta bantuan.",
+        "evidence_quote": "Jadi kerjakan dulu tugas harianmu. Pukul 18.00, ia berdiri di dermaga, menatap ke kejauhan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat Kai menanyakan harga jagung pertamamu, kamu meminta 200 G. Apa yang sebenarnya kamu tukar dalam pilihan itu?",
+        "options": [
+          "Kepercayaan seluruh warga desa, demi 100 G di atas harga normal",
+          "Pembeli tetap sepanjang musim panas, demi 200 G di atas harga normal",
+          "Peluang berteman dengan Kai, demi 150 G di atas harga normal",
+          "Peluang berteman dengan Kai, demi 100 G di atas harga normal"
+        ],
+        "answer_index": 3,
+        "explanation": "Harga normal jagung itu 100 G, jadi permintaan 200 G menambah 100 G. Sebagai gantinya, kamu tidak mendapat teman baru. Selisih 150 G muncul kalau pembandingnya harga 50 G, yaitu harga yang membuat Kai senang.",
+        "evidence_quote": "Minta 200 G, dan kamu tidak mendapat teman baru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu membuka jasa desain dan bertemu klien pertama yang ingin kamu kenal lebih dekat. Tarifmu yang wajar 500 ribu. Langkah mana yang sejalan dengan memilih harga 50 G untuk Kai?",
+        "options": [
+          "Memasang 350 ribu dan menerima untung yang berkurang",
+          "Memasang 500 ribu, sebab tarif wajar sudah paling ramah",
+          "Memasang 350 ribu, lalu menagih selisihnya pada pesanan kedua",
+          "Memasang 900 ribu, lalu menurunkannya kalau ia keberatan"
+        ],
+        "answer_index": 0,
+        "explanation": "Harga 50 G berada di bawah harga normal, dan selisihnya direlakan supaya pertemanan terbuka. Tarif wajar memang adil, tetapi belum memuat pengorbanan itu. Menagih selisihnya belakangan berarti untungnya tidak pernah direlakan.",
+        "evidence_quote": "Namun pilihan ini adalah keputusan untuk tidak memasang harga setinggi mungkin pada setiap transaksi, apalagi pada pertemuan pertama dengan orang yang baru kamu kenal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu tiba di stasiun pukul empat setelah lama merantau dan ingin ada yang menyambutnya. Kamu berdiri di peron tepat ketika keretanya masuk. Bantuanmu paling mirip dengan peristiwa mana?",
+        "options": [
+          "Mengizinkan Gray memakai kincir air",
+          "Menjual jagung pertama kepada Kai",
+          "Menemui May yang kabur dari rumah",
+          "Mengembalikan foto milik Cliff"
+        ],
+        "answer_index": 2,
+        "explanation": "Kisah May menonjolkan kehadiran pada jam yang tepat. Bantuan kepada Gray berupa ruang untuk mencoba, sedangkan bantuan kepada Kai berupa harga yang mengalah. Tiap orang membutuhkan bentuk bantuan yang berbeda.",
+        "evidence_quote": "Bantuan kecil bisa berupa ruang untuk mencoba (Gray), kehadiran pada jam yang tepat (May), atau harga yang mau mengalah (Kai).",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/11_hati-yang-berubah-warna-perlahan.html": [
+      {
+        "question": "Rumahmu sudah dua kali diperbesar dan uangmu cukup, tetapi Blue Feather belum ada di Supermarket. Warna hati perempuan yang kamu dekati kini kuning. Apa penjelasannya?",
+        "options": [
+          "Kuning tepat satu tingkat di bawah merah, jadi barangnya muncul musim depan",
+          "Kuning sudah cukup, tetapi perhiasan Orichalc harus diberikan lebih dulu",
+          "Kuning sudah cukup, tetapi rumah masih perlu diperbesar sekali lagi",
+          "Kuning masih dua tingkat di bawah merah, jadi rasa sayangnya belum cukup dekat"
+        ],
+        "answer_index": 3,
+        "explanation": "Urutannya hitam, ungu, biru, hijau, kuning, oranye, lalu merah. Blue Feather menunggu dua hal: rumah yang dua kali diperbesar dan hati yang hampir atau sudah merah. Di sini syarat rumah sudah terpenuhi, sedangkan hatinya masih harus melewati oranye.",
+        "evidence_quote": "Ia baru muncul setelah rumahmu dua kali diperbesar dan hati perempuan yang kamu dekati sudah hampir atau benar-benar merah.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pemain berkata, \"Tinggal pilih satu dari lima perempuan di desa ini, lalu lengkapi syaratnya.\" Kenyataan mana di Mineral Village yang paling membantah cara pandangnya?",
+        "options": [
+          "Mereka baru bisa dilamar setelah rumah si petani diperbesar",
+          "Mereka menyukai hadiah yang berbeda, jadi si petani harus lebih rajin memberi",
+          "Mereka punya perasaan sendiri, seperti juga Dokter, Cliff, dan Kai",
+          "Mereka muncul satu per satu, jadi si petani tidak bisa langsung memilih"
+        ],
+        "answer_index": 2,
+        "explanation": "Dokter menyukai Elli, Cliff menyukai Ann, dan Kai menaruh hati pada Popuri. Setiap orang di desa itu, termasuk para perempuan tadi, punya perasaannya sendiri. Fakta tentang urutan bertemu, hadiah, atau rumah masih memusatkan cerita pada si petani.",
+        "evidence_quote": "Setiap orang di desa itu, termasuk para perempuan tadi, punya perasaannya sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hati Elli bergeser setelah kamu rutin memberinya bunga. Kamu lalu memberi Mary bunga dengan cara yang sama, tetapi ia tidak tampak sesenang Elli. Apa penyebab yang paling mungkin?",
+        "options": [
+          "Kamu memberinya terlalu sering, padahal hadiah harian membuat orang jenuh",
+          "Kamu belum mengenal selera Mary, yang lebih senang diberi jamur",
+          "Kamu memberinya bunga yang terlalu murah untuk mengubah warna hati",
+          "Kamu belum membawa Mary ke festival, padahal hadiah dihitung sesudahnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Selera tiap orang berbeda, sehingga hadiah yang sama tidak menyentuh semua orang. Pengulangan memang penting, tetapi yang diulang perlu sesuai dengan orangnya. Harga hadiah tidak menggantikan usaha mengenal dia.",
+        "evidence_quote": "Hadiah yang sama tidak menyentuh semua orang, jadi kamu harus benar-benar mengenal orang yang kamu dekati.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemain pertama menabung sebulan di ladang, lalu memberi satu perhiasan Orichalc. Pemain kedua menyapa setiap hari dan membawa hadiah kecil yang disukai. Siapa yang lebih mungkin melihat warna hati bergeser jauh?",
+        "options": [
+          "Pemain kedua, sebab perhiasan hanya mengisi satu hari",
+          "Pemain pertama, sebab perhiasan disukai sebagian besar perempuan",
+          "Pemain pertama, sebab perhiasan memunculkan Blue Feather lebih cepat",
+          "Pemain kedua, sebab perhiasan tidak disukai para perempuan di desa"
+        ],
+        "answer_index": 0,
+        "explanation": "Hadiah yang mahal tetap hanya satu hadiah, sedangkan warna hati bergeser sedikit demi sedikit. Perhiasan itu memang disukai sebagian besar perempuan. Daya tariknya tetap tidak menggantikan perhatian yang diulang setiap hari.",
+        "evidence_quote": "tetapi perhiasan itu hanya mengisi satu hari di antara banyak hari lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada suatu musim semi, Karen memberimu benih Moondrop. Bagaimana pemberian itu paling tepat dibaca?",
+        "options": [
+          "Ia menyukaimu, dan bunganya nanti bisa kamu bawakan untuknya",
+          "Ia menyukai bunga, dan pemberian itu tidak terkait dengan perasaannya",
+          "Ia ingin kamu menjual bunganya untuk membeli Blue Feather",
+          "Ia sedang membagi benih dagangan Supermarket kepada setiap pelanggan"
+        ],
+        "answer_index": 0,
+        "explanation": "Karen memberi benih Moondrop kalau ia menyukaimu. Kamu menanamnya, menunggunya mekar, lalu membawakan bunganya kembali kepadanya. Perhatian di sini berjalan dua arah, sebab Karen ikut memberi.",
+        "evidence_quote": "Kalau ia menyukaimu, ia memberimu benih Moondrop di musim semi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Andaikan Blue Feather dijual sejak hari pertama kepada siapa saja yang punya 1.000 G. Apa yang hilang dari benda itu?",
+        "options": [
+          "Maknanya sebagai jaminan bahwa lamaran akan diterima",
+          "Maknanya sebagai bukti kesungguhan lewat harga yang mahal",
+          "Maknanya sebagai penutup kedekatan yang sudah terbentuk",
+          "Maknanya sebagai pembuka kedekatan antara dua orang yang baru kenal"
+        ],
+        "answer_index": 2,
+        "explanation": "Blue Feather bermakna karena urutannya: kedekatan tumbuh dulu lewat sapaan dan hadiah kecil, barulah benda itu muncul. Harganya bisa tetap 1.000 G, tetapi tanpa kedekatan ia hanya sehelai bulu. Lamaran sendiri tetap menunggu rasa suka yang cukup.",
+        "evidence_quote": "Ia hanya menutup kedekatan yang sudah terbentuk lewat sapaan dan hadiah kecil yang terus diulang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu punya rumah besar, tabungan tebal, dan Blue Feather di tangan. Keadaan apa yang tetap membuat lamaranmu tidak diterima?",
+        "options": [
+          "Kamu belum memberinya perhiasan sebagai tanda ikatan",
+          "Rasa sukanya kepadamu belum cukup",
+          "Ada warga lain di desa yang juga menyukainya",
+          "Kamu belum pernah mengajaknya ke Goddess Festival"
+        ],
+        "answer_index": 1,
+        "explanation": "Lamaran diterima kalau rasa sukanya sudah cukup, jadi jawabannya bergantung pada perasaan orang yang dilamar. Rumah, uang, dan barang tidak menggantikannya. Perhiasan dan ajakan ke festival hanya beberapa cara untuk menumbuhkan rasa sayang.",
+        "evidence_quote": "Lamaran diterima kalau rasa sukanya sudah cukup, dan baru sesudah itu ia pindah ke rumahmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah menikah, seorang pemain berhenti memperhatikan pasangannya karena hatinya sudah merah. Tanggapan mana yang sesuai dengan kelanjutan cerita gim?",
+        "options": [
+          "Hati yang merah baru perlu dirawat kalau warnanya turun ke oranye",
+          "Hati yang merah perlu dirawat sampai bayi lahir, lalu bertahan sendiri",
+          "Hati yang merah tidak berubah lagi, jadi perhatian cukup untuk bayi",
+          "Hati yang merah masih perlu dirawat, juga setelah bayi lahir"
+        ],
+        "answer_index": 3,
+        "explanation": "Cerita berlanjut setelah pernikahan, dan rasa sayang keluarga tetap perlu dijaga supaya si kecil tidak terabaikan. Warna merah menandai rasa sayang yang besar. Tugas merawatnya tidak berhenti di situ.",
+        "evidence_quote": "rasa sayang keluarga tetap perlu dijaga supaya si kecil tidak terabaikan. Hati yang sudah merah masih harus dirawat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu dan seorang rekan sudah melewati lebih dari 200 jam rapat dan lembur bersama, tetapi kalian belum juga akrab. Penjelasan mana yang cocok dengan siaran pers tentang riset Hall?",
+        "options": [
+          "Jam bersama hanya berpengaruh pada mahasiswa tahun pertama",
+          "Jam bekerja bersama tidak terlalu berpengaruh pada kedekatan",
+          "Kedekatan lebih ditentukan oleh satu momen besar daripada jumlah jam",
+          "Jumlah 200 jam baru cukup untuk naik dari kenalan ke teman santai"
+        ],
+        "answer_index": 1,
+        "explanation": "Siaran pers itu menyebut jam bekerja bersama tidak terlalu berpengaruh, sedangkan waktu bersantai ikut memprediksi kedekatan. Taksiran untuk teman santai hanya sekitar 50 jam. Semua angka itu kisaran kasar dari taksiran peserta.",
+        "evidence_quote": "menambahkan bahwa jam bekerja bersama tidak terlalu berpengaruh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berencana menemani orang yang ia sukai selama 200 jam karena yakin riset Hall menjamin orang itu akan jatuh cinta. Mengapa riset itu tidak bisa dipakai begitu?",
+        "options": [
+          "Yang diteliti hanya pertemanan, dan hasilnya baru berupa keterkaitan",
+          "Yang diteliti hanya mahasiswa, dan hasilnya berbeda untuk orang dewasa lain",
+          "Yang diteliti memang cinta, tetapi waktunya harus dipakai bersantai",
+          "Yang diteliti memang cinta, tetapi jam yang dibutuhkan lebih dari 200"
+        ],
+        "answer_index": 0,
+        "explanation": "Hall meneliti pertemanan di antara orang yang baru saling kenal. Jam yang terkumpul berkaitan dengan kedekatan, tetapi tidak menjamin perasaan siapa pun. Angka 200 jam itu sendiri taksiran kasar untuk sahabat dekat.",
+        "evidence_quote": "meski studi Hall hanya soal pertemanan dan baru menunjukkan keterkaitan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_menyerahkan-pekerjaan-kepada-harvest-sprites.html": [
+      {
+        "question": "Ladangmu masih beberapa petak dan bisa kamu siram sendiri. Kamu berencana memperluasnya musim depan. Kapan sebaiknya mulai menyewa Harvest Sprites, dan apa alasannya?",
+        "options": [
+          "Sekarang, supaya siraman hari ini selesai lebih cepat daripada kalau sendiri",
+          "Musim depan, supaya tenaga mereka langsung terpakai penuh sejak hari pertama",
+          "Sekarang, supaya mereka sempat menjadi cakap sebelum pekerjaan menumpuk",
+          "Musim depan, supaya mereka belajar pada ladang yang ukurannya sebenarnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Para Sprites butuh waktu untuk menjadi cakap, dan waktu itu lebih baik dilalui saat ladang masih kecil. Di hari pertama mereka hanya mengerjakan beberapa tugas ringan. Kalau baru disewa saat ladang luas, masa lambat itu jatuh ketika pekerjaan sedang banyak.",
+        "evidence_quote": "Para Sprites butuh waktu untuk menjadi cakap, dan waktu itu lebih baik dilalui sebelum ladang tumbuh besar dan pekerjaan menumpuk.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Minggu ini kebutuhan ladangmu berubah-ubah: hari ini menyiram, besok memanen, lusa mengurus hewan. Bentuk sewa Harvest Sprites mana yang paling cocok?",
+        "options": [
+          "Sewa tiga hari, supaya setiap hari otomatis berganti ke tugas berikutnya",
+          "Sewa seminggu penuh, supaya mereka memilih sendiri tugas yang mendesak",
+          "Sewa seminggu penuh, supaya tugasnya bisa diganti setiap pagi tanpa memesan",
+          "Sewa satu hari yang dipesan ulang tiap pagi, supaya tugasnya bisa diganti"
+        ],
+        "answer_index": 3,
+        "explanation": "Pesanan hari demi hari membuatmu bisa menentukan sendiri apa yang dikerjakan setiap hari. Kontrak seminggu memang praktis, tetapi kendalimu berkurang. Makin lama pekerjaan dilepas, makin sedikit yang bisa kamu atur.",
+        "evidence_quote": "Memesan mereka hari demi hari memberi kendali lebih besar, karena kamu bisa menentukan sendiri apa yang dikerjakan setiap hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemain mempekerjakan Sprites tiap hari agar cepat terampil, tetapi menghemat 50 G sehari dengan tidak membayar mereka sama sekali. Apa yang akan ia dapati?",
+        "options": [
+          "Rasa sayang dan semangat kerja mereka sama-sama turun",
+          "Pekerjaan mereka tetap membaik karena jam kerjanya bertambah",
+          "Rasa sayang mereka turun, sedangkan semangat kerjanya bertahan",
+          "Rasa sayang mereka turun, lalu pulih setelah mereka terampil"
+        ],
+        "answer_index": 0,
+        "explanation": "Rasa sayang para Sprites terkikis sedikit setiap hari kerja, dan tanpa bayaran semangat kerja mereka ikut turun. Bekerja terus baru membuahkan hasil kalau mereka juga rutin dibayar. Hemat 50 G per hari itu dibayar dengan bantuan yang memburuk.",
+        "evidence_quote": "tanpa bayaran, rasa sayang serta semangat kerja mereka ikut turun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sprite yang kamu sewa menyiram dengan lambat. Kamu ingin ia kelak sanggup membasahi seluruh ladang sendirian. Apa yang perlu kamu lakukan?",
+        "options": [
+          "Terus memberinya pekerjaan dan membayarnya secara rutin",
+          "Mengganti upah tepungnya dengan telur sejak hari pertama",
+          "Menyewa Sprite berbeda tiap hari sampai ada yang cepat",
+          "Mengirimnya berlatih menyiram sebelum menyewanya lagi"
+        ],
+        "answer_index": 0,
+        "explanation": "Panduan tidak menyebut latihan khusus, sebab para Sprites makin terampil seiring bekerja. Bayaran rutin menjaga rasa sayang mereka tetap tumbuh. Telur baru bisa menggantikan tepung setelah hati mereka penuh.",
+        "evidence_quote": "Panduan tidak menyebut latihan khusus; para Sprites makin terampil seiring bekerja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Laporan yang biasa kamu buat dalam 30 menit memakan satu jam saat dikerjakan rekan baru. Kamu lalu memutuskan mengerjakannya sendiri seterusnya karena lebih hemat. Apa yang belum masuk hitunganmu?",
+        "options": [
+          "Waktu satu jam itu sudah termasuk pelatihan yang wajib ia cari sendiri",
+          "Waktu 30 menitmu akan memanjang kalau tugas itu terus kamu pegang",
+          "Waktu rekanmu akan tetap satu jam, tetapi hasilnya lebih rapi dari buatanmu",
+          "Waktu rekanmu akan memendek seiring ia mengenal tugasnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Hitungan satu jam berlaku untuk orang yang baru pertama kali mengerjakan. Setelah itu ia makin cepat, sama seperti Sprites yang lambat di awal. Menilai dari hari pertama membuat kerugian awal tampak permanen.",
+        "evidence_quote": "Tugas yang kamu selesaikan dalam 30 menit bisa memakan satu jam bagi orang yang baru pertama kali mengerjakannya, lalu makin cepat seiring ia mengenal tugasnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer meniru caranya bermain: ia terus memberi tugas kepada staf baru, membayar tepat waktu, dan menunggu dengan sabar. Dua bulan kemudian staf itu masih kebingungan. Kewajiban apa yang luput karena kantor berbeda dari gim?",
+        "options": [
+          "Pengambilalihan tugas sampai staf itu tampak siap",
+          "Pelatihan, sumber daya, atau kewenangan yang dibutuhkan",
+          "Kontrak yang lebih panjang supaya staf punya waktu belajar",
+          "Tugas yang lebih banyak supaya staf cepat terampil"
+        ],
+        "answer_index": 1,
+        "explanation": "Di Mineral Village cukup sabar, terus memberi pekerjaan, dan membayar. Di kantor, pemberi tugas wajib menyediakan pelatihan, sumber daya, atau kewenangan yang dibutuhkan penerima. Menambah tugas atau waktu hanya mengulang cara gim.",
+        "evidence_quote": "Kalau penerima butuh pelatihan, sumber daya, atau kewenangan, manajerlah yang wajib menyediakannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Whillans dan rekan-rekannya memakai survei dan juga eksperimen. Temuan mana yang berasal dari eksperimen mereka?",
+        "options": [
+          "Orang yang membeli terlalu banyak layanan kehilangan rasa kendali atas harinya",
+          "Akhir pekan yang uangnya dibelikan barang meninggalkan tekanan waktu lebih rendah",
+          "Akhir pekan yang uangnya menghemat waktu meninggalkan suasana hati lebih positif",
+          "Orang di empat negara yang membeli waktu melaporkan kepuasan hidup lebih tinggi"
+        ],
+        "answer_index": 2,
+        "explanation": "Eksperimen kecil dengan 60 orang di Vancouver membandingkan akhir pekan untuk menghemat waktu dengan akhir pekan untuk membeli barang. Kepuasan hidup di empat negara berasal dari survei, sehingga baru berupa keterkaitan. Soal rasa kendali, para peneliti baru menduga.",
+        "evidence_quote": "akhir pekan yang uangnya dipakai menghemat waktu meninggalkan suasana hati yang lebih positif dan tekanan waktu yang lebih rendah dibanding akhir pekan yang uangnya dibelikan barang",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang membayar orang lain untuk memasak, belanja, mencuci, dan mengatur jadwalnya. Menurut dugaan para peneliti, dampak apa yang mungkin muncul kalau layanan semacam itu terlalu banyak?",
+        "options": [
+          "Ia mulai merasa bersalah karena orang lain bekerja untuknya",
+          "Ia mulai mengisi waktu luangnya dengan pekerjaan tambahan",
+          "Ia mulai kesulitan membayar sehingga kepuasan hidupnya turun",
+          "Ia mulai merasa tidak sanggup mengurus urusan hariannya sendiri"
+        ],
+        "answer_index": 3,
+        "explanation": "Para peneliti menduga terlalu banyak layanan penghemat waktu mungkin menggerus rasa kendali. Dugaan itu mirip kontrak panjang para Sprites: makin banyak yang diserahkan, makin sedikit yang dipegang. Membeli waktu sendiri berkaitan dengan hidup yang lebih memuaskan.",
+        "evidence_quote": "membeli terlalu banyak layanan penghemat waktu mungkin menggerus rasa kendali, karena orang mulai merasa tidak sanggup mengurus urusan sehari-harinya sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepanjang musim semi kamu menggilir para Sprites: setiap hari lima bekerja dan dua libur. Kamu menunggu pesta teh mereka. Apa yang akan terjadi?",
+        "options": [
+          "Pesta terjadi di malam hari, setelah lima Sprites pulang bekerja",
+          "Pesta tidak terjadi, sebab ketujuhnya harus ada di rumah",
+          "Pesta terjadi, sebab setiap Sprite sudah mendapat giliran libur",
+          "Pesta tidak terjadi, sebab hati ketujuhnya harus penuh dulu"
+        ],
+        "answer_index": 1,
+        "explanation": "Giliran libur itu tampak adil, tetapi pesta teh menuntut ketujuh Sprites berada di rumah pada hari yang sama. Karena itu mereka semua perlu setidaknya satu hari libur, sesibuk apa pun ladangmu.",
+        "evidence_quote": "pesta itu hanya terjadi kalau ketujuhnya ada di rumah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Musim dingin tiba dan ladangmu kosong. Kamu ingin hubungan dengan para Sprites tetap terawat. Apa yang bisa kamu lakukan?",
+        "options": [
+          "Menyewa mereka untuk mengurus hewan",
+          "Meminta mereka berlatih menyiram sampai musim semi",
+          "Membayar mereka di muka untuk siraman musim semi",
+          "Menunggu mereka menawarkan diri di musim semi"
+        ],
+        "answer_index": 0,
+        "explanation": "Tanpa tanaman, hewan tetap perlu diurus, dan untuk itu Sprites masih bisa disewa. Latihan menyiram tidak ada dalam panduan, sebab mereka makin terampil seiring bekerja. Orang yang membantumu pun layak diingat ketika pekerjaannya sedikit.",
+        "evidence_quote": "Di musim dingin, saat tidak ada tanaman, mereka masih bisa disewa untuk mengurus hewan",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/13_tambang-yang-tidak-bisa-didaki-kembali.html": [
+      {
+        "question": "Sekarang musim semi dan kamu butuh Adamantite untuk mesin keju. Kamu sudah sering turun ke tambang di balik air terjun tanpa menemukannya. Langkah mana yang masuk akal?",
+        "options": [
+          "Meningkatkan cangkul dulu, supaya bijih langkanya bisa tergali",
+          "Menggali lebih banyak petak di tiap lantai tambang itu",
+          "Bersiap dari sekarang, lalu mencarinya saat danau membeku",
+          "Turun lebih dalam di tambang itu, tempat bijih makin berharga"
+        ],
+        "answer_index": 2,
+        "explanation": "Adamantite hanya ada di Winter Mine, dan jalannya baru muncul ketika danau membeku. Bijih memang makin berharga di lantai yang lebih dalam, tetapi aturan itu tidak memunculkan Adamantite di tambang air terjun. Yang bisa kamu atur adalah kesiapanmu.",
+        "evidence_quote": "Winter Mine menyimpan Orichalc dan Adamantite, dua bijih langka yang tidak akan kamu temukan di tambang satunya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di lantai 8 kamu sadar keranjangmu tertinggal di lantai 3. Bagaimana cara mengambilnya?",
+        "options": [
+          "Naik lima lantai lewat tangga, lalu turun kembali ke lantai 8",
+          "Keluar lewat tangga, masuk dari pintu, lalu turun lagi sampai lantai 3",
+          "Lanjut turun, lalu mengambilnya saat melewati lantai 3 di jalan pulang",
+          "Keluar lewat tangga, lalu masuk kembali langsung di lantai 3"
+        ],
+        "answer_index": 1,
+        "explanation": "Lubang hanya mengarah ke bawah, dan tangga langsung membawamu keluar dari tambang. Tidak ada jalan pulang yang melewati lantai demi lantai. Kelengahan kecil di atas dibayar dengan mengulang perjalanan dari pintu masuk.",
+        "evidence_quote": "Satu-satunya cara mengambilnya adalah keluar, masuk lagi dari pintu, dan turun sekali lagi sampai ke lantai tempat keranjang itu ditinggal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang pindah dari kotanya, lalu kembali lima tahun kemudian dan mendapati kehidupan lamanya tidak bisa dilanjutkan begitu saja. Ia harus membangun lagi dari awal. Aturan tambang mana yang paling menggambarkannya?",
+        "options": [
+          "Keranjang sudah penuh, dan kamu berhenti sebelum lelah",
+          "Tangga membawamu keluar, dan kamu mulai lagi dari pintu",
+          "Lubang membawamu turun, dan bijihnya makin berharga",
+          "Winter Mine tertutup, dan kamu masuk lagi tahun depan"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang yang keluar dari tambang masih bisa memulai lagi, tetapi tidak bisa naik ke lantai yang sama. Kota yang sudah ditinggalkan punya sifat serupa. Winter Mine menggambarkan kesempatan yang datang lagi menurut musim, dan itu soal yang berbeda.",
+        "evidence_quote": "Kamu masih bisa keluar dan memulai lagi, tetapi tidak bisa naik ke lantai yang sama.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Hari mana yang paling cocok untuk menambang?",
+        "options": [
+          "Hari tanpa acara, setelah menyiram, dengan keranjang dibeli belakangan",
+          "Hari tanpa acara, sebelum menyiram, selagi tenaga si petani masih penuh",
+          "Hari festival, setelah menyiram, supaya satu hari libur memberi dua hasil",
+          "Hari tanpa acara, setelah menyiram, dengan keranjang sudah di tangan"
+        ],
+        "answer_index": 3,
+        "explanation": "Tambang didatangi setelah tanaman ditanam dan disiram, pada hari tanpa acara khusus. Keranjang sebaiknya sudah dibeli, sebab tanpa keranjang atau Large Rucksack hanya dua bijih yang bisa dibawa sekaligus. Menambang selagi tenaga penuh terdengar masuk akal, tetapi pekerjaan wajib di ladang belum beres.",
+        "evidence_quote": "Tambang paling cocok didatangi setelah tanaman selesai ditanam dan disiram, pada hari ketika tidak ada acara khusus yang menunggu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Empat pemain punya cara berbeda untuk memutuskan kapan berhenti menambang. Siapa yang paling sesuai dengan cara menghadapi jalan yang tidak bisa dibalik?",
+        "options": [
+          "Yang sejak di luar menetapkan berhenti saat keranjang memuat 30 bijih atau ia terlalu lelah",
+          "Yang turun dua lantai dulu, lalu menetapkan batas dari bijih yang ditemukan",
+          "Yang di setiap lantai menilai lagi apakah semangatnya masih tinggi",
+          "Yang sejak di luar menetapkan 20 lantai dan turun sampai tercapai meski kelelahan"
+        ],
+        "answer_index": 0,
+        "explanation": "Karena turun tidak bisa dibatalkan, batas berhenti ditetapkan sebelum masuk. Batasnya mengikuti isi keranjang dan tenaga. Target jumlah lantai juga dibuat di luar, tetapi bisa memaksa si petani turun saat ia sudah terlalu lelah.",
+        "evidence_quote": "Berhentilah ketika keranjang sudah memuat 30 bijih, atau ketika si petani terlalu lelah untuk melanjutkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu yakin makalahmu selesai dalam dua hari. Menurut temuan Buehler, Griffin, dan Ross, cara mana yang paling membantu memeriksa perkiraan itu?",
+        "options": [
+          "Membayangkan rencana pengerjaannya langkah demi langkah",
+          "Mengingat berapa lama makalah serupa dulu selesai",
+          "Menetapkan tenggat yang lebih ketat untuk diri sendiri",
+          "Menilai seberapa besar semangatmu pagi ini"
+        ],
+        "answer_index": 1,
+        "explanation": "Perkiraan yang terlalu optimis dikaitkan dengan kebiasaan membayangkan skenario rencana sendiri. Bias itu hilang pada peserta yang diminta menghubungkan perkiraannya dengan pengalaman serupa. Rencana yang rinci terasa teliti, tetapi justru di situlah optimisme berlebih bisa muncul.",
+        "evidence_quote": "Bias itu hilang pada peserta yang diminta menghubungkan perkiraannya dengan pengalaman serupa di masa lalu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Buehler dan rekannya sudah membuktikan orang salah menaksir sisa tenaganya.\" Bagian mana dari ucapan itu yang tidak didukung penelitiannya?",
+        "options": [
+          "Soal tenaga, sebab yang ditaksir peserta adalah waktu selesai",
+          "Soal salah menaksir, sebab taksiran peserta umumnya tepat",
+          "Soal orang, sebab bias itu tidak muncul pada peserta mahasiswa",
+          "Soal arah kesalahannya, sebab taksiran peserta terlalu pesimis"
+        ],
+        "answer_index": 0,
+        "explanation": "Kelima studi itu meneliti perkiraan mahasiswa tentang kapan tugasnya selesai, dan perkiraannya cenderung terlalu optimis. Tenaga tidak diukur di sana. Memakainya untuk urusan tenaga berarti meminjam pelajarannya, tanpa bukti langsung.",
+        "evidence_quote": "Studi itu bicara soal perkiraan waktu tanpa mengukur tenaga, jadi yang dipinjam buku ini hanya pelajarannya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sembilan lantai sudah kamu lewati, si petani mulai lelah, dan keranjangnya hampir penuh. Pertimbangan mana yang layak menentukan apakah kamu turun ke lantai kesepuluh?",
+        "options": [
+          "Banyaknya bijih murah yang sudah dibuang di sepanjang jalan",
+          "Jumlah lantai yang terbuang percuma kalau berhenti sekarang",
+          "Lamanya waktu yang sudah dipakai untuk sampai di sini",
+          "Sisa tenaga dan sisa ruang keranjang untuk lantai itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Lantai yang sudah dilewati tetap di atas sana, apa pun keputusanmu. Karena itu yang ditimbang hanya lantai berikutnya: masih adakah tenaga dan ruang? Menghitung usaha yang sudah keluar membuat berhenti terasa seperti kerugian.",
+        "evidence_quote": "Yang layak ditimbang hanyalah lantai berikutnya. Masih adakah tenaga? Masih adakah ruang di keranjang?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang menjelaskan mengapa mereka meneruskan kursus daring. Alasan siapa yang paling menunjukkan efek sunk cost?",
+        "options": [
+          "Biayanya mahal dan sudah kubayar lunas",
+          "Biaya bulan depan masih sanggup kubayar",
+          "Waktu luangku masih cukup sampai kursus ini selesai",
+          "Materi bulan depan kubutuhkan untuk pekerjaanku"
+        ],
+        "answer_index": 0,
+        "explanation": "Sunk cost adalah kecenderungan meneruskan usaha karena uang, tenaga, atau waktu sudah telanjur ditanamkan. Uang yang sudah dibayar tidak berubah oleh keputusan sekarang. Manfaat, waktu, dan biaya ke depan adalah bahan pertimbangan yang wajar.",
+        "evidence_quote": "yaitu kecenderungan meneruskan usaha karena uang, tenaga, atau waktu sudah telanjur ditanamkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di awal, si petani memilih satu petak yang sengaja kecil. Di akhir, ia menetapkan batas sebelum masuk tambang. Prinsip apa yang menyatukan dua keputusan itu?",
+        "options": [
+          "Dahulukan pekerjaan yang hasilnya paling cepat terlihat",
+          "Mulai dari yang kecil, lalu perluas secepat mungkin",
+          "Ukur pekerjaan dengan kesanggupanmu sebelum memulainya",
+          "Selesaikan yang sudah dimulai supaya usahanya tidak hilang"
+        ],
+        "answer_index": 2,
+        "explanation": "Petak pertama dibuat sekecil yang sanggup diurus, dan batas di tambang mengikuti tenaga si petani. Keduanya diputuskan sebelum pekerjaan berjalan terlalu jauh. Menyelesaikan apa pun yang sudah dimulai malah dekat dengan godaan untuk terus turun.",
+        "evidence_quote": "Mulailah dari yang sanggup kamu bereskan, kenali batas tenagamu, dan putuskan kapan berhenti sebelum kamu masuk terlalu dalam.",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

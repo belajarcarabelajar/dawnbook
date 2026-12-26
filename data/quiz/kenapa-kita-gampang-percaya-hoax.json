@@ -1,0 +1,1457 @@
+{
+  "book": "kenapa-kita-gampang-percaya-hoax",
+  "chapters": {
+    "content/01_pengantar-fenomena-hoaks-di-era-digital.html": [
+      {
+        "question": "Situasi mana yang paling menggambarkan paradoks informasi di era digital?",
+        "options": [
+          "Arsip berita gratis terbuka di ponsel, sementara kabar palsu tetap ramai diteruskan warga",
+          "Kabar resmi terlalu sedikit, sehingga warga mengisi kekosongan dengan dugaan sendiri",
+          "Internet di sebuah desa lambat, sehingga bantahan resmi baru terbaca keesokan harinya",
+          "Arsip berita dipasang tarif, sehingga warga beralih ke kabar gratis yang belum diperiksa"
+        ],
+        "answer_index": 0,
+        "explanation": "Paradoksnya muncul justru ketika akses melimpah: jawaban ada dalam genggaman, dan kabar bohong tetap menyebar dengan mudah. Tiga situasi lain menunjukkan akses yang terbatas, sehingga tidak ada yang bertentangan di sana.",
+        "evidence_quote": "Tapi kenyataannya, justru di zaman inilah kabar bohong menyebar dengan mudah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah platform menghapus seluruh akun otomatis dan berharap kabar bohong kehilangan keunggulannya. Perkiraan mana yang paling sejalan dengan temuan Vosoughi, Roy, dan Aral (2018)?",
+        "options": [
+          "Keunggulan itu pindah ke kabar benar, karena pengguna biasa memilih yang akurat",
+          "Keunggulan itu mengecil, karena akun otomatis menyumbang sebagian besar sebaran",
+          "Keunggulan itu bertahan, karena pengguna biasa yang lebih rajin menyebarkannya",
+          "Keunggulan itu hilang, karena penguat buatan untuk kabar bohong sudah tidak ada"
+        ],
+        "answer_index": 2,
+        "explanation": "Penelitian itu menemukan bahwa robot dan akun otomatis tidak menjelaskan pola penyebarannya. Manusialah yang lebih rajin membagikan kabar bohong, jadi menghapus akun otomatis tidak menyentuh sumber utama polanya.",
+        "evidence_quote": "Robot dan akun otomatis tidak menjelaskan pola ini, karena manusialah yang lebih rajin menyebarkan yang bohong.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peneliti MIT menduga ada sifat isi yang membuat orang terdorong membagikan kabar bohong. Sifat mana yang mereka maksud?",
+        "options": [
+          "Isinya terasa baru dan mengejutkan",
+          "Isinya tampak datang dari lembaga resmi",
+          "Isinya cocok dengan dugaan lama pembaca",
+          "Isinya terasa akrab karena sering diulang"
+        ],
+        "answer_index": 0,
+        "explanation": "Dugaan mereka mengarah ke kebaruan, kejutan, dan emosi yang dipancing kabar bohong. Kabar yang cocok dengan dugaan lama atau sering diulang juga bisa memikat, tetapi penelitian ini menyorot isi yang terasa baru.",
+        "evidence_quote": "kabar bohong sering terasa lebih baru, lebih mengejutkan, dan lebih memancing emosi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kebenaran diibaratkan orang yang berjalan sambil mengecek peta, sedangkan kabar bohong orang yang berlari sambil berteriak. Dua hal apa yang dipisahkan oleh kiasan itu?",
+        "options": [
+          "Seberapa lengkap isi kabar dan seberapa mudah ia dipahami",
+          "Seberapa banyak penyebarnya dan seberapa lama ia bertahan",
+          "Seberapa baik niat penyebarnya dan seberapa besar dampaknya",
+          "Seberapa cepat kabar sampai dan seberapa tepat arahnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Si pelari sampai lebih dulu dan membuat banyak kepala menoleh, padahal arah larinya belum tentu benar. Kiasan ini juga tidak menyuruhmu menganggap setiap kabar yang ramai sebagai palsu.",
+        "evidence_quote": "Yang berlari dan berteriak tentu lebih dulu sampai, dan lebih banyak kepala yang menoleh, walaupun arah larinya belum tentu benar.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pengamat bangga dengan sikap kritisnya, tetapi termakan kabar bohong yang sebetulnya mudah dicek. Bagaimana rasa bangga itu bisa ikut berperan?",
+        "options": [
+          "Ia memeriksa terlalu banyak kabar, lalu lelah menilai",
+          "Ia merasa tidak perlu memeriksa ulang kabar itu",
+          "Ia memeriksa isi kabar itu, lalu lupa menilai pengirimnya",
+          "Ia curiga berlebihan, sehingga bantahan resmi ikut ditolak"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam beberapa kasus, orang yang merasa paling kritis justru mudah tertipu karena terlalu percaya diri untuk mengecek lagi. Merasa kritis berbeda dengan sungguh-sungguh memeriksa.",
+        "evidence_quote": "orang yang merasa dirinya paling kritis justru paling mudah tertipu, karena dia terlalu percaya diri untuk memeriksa ulang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang teman berkata, \"Orang termakan hoaks karena aplikasi di ponselnya, titik.\" Unsur mana yang paling perlu ditambahkan supaya penjelasannya utuh?",
+        "options": [
+          "Tingkat pendidikan orang yang menerima kabar itu",
+          "Kecepatan lembaga resmi menerbitkan bantahannya",
+          "Jumlah akun otomatis yang ikut menyebarkan kabar itu",
+          "Cara otak memutuskan dengan cepat dan mencari pola"
+        ],
+        "answer_index": 3,
+        "explanation": "Percaya pada kabar bohong terjadi ketika dua hal bertemu: cara kerja otak dan bentuk lingkungan digital. Temanmu baru menyebut yang kedua. Pendidikan tidak menutup kekurangannya, karena orang bergelar tinggi pun bisa terperangkap.",
+        "evidence_quote": "Otak manusia dirancang untuk cepat mengambil keputusan, hemat energi, dan mencari pola.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa hubungan antara rancangan media sosial dan suburnya kabar bohong?",
+        "options": [
+          "Rancangan itu mengejar kabar tercepat, dan kabar bohong paling cepat selesai ditulis",
+          "Rancangan itu sengaja dibuat memihak kabar bohong, karena lebih ramai dibicarakan",
+          "Rancangan itu mengejar pengguna yang betah, dan kebetulan cocok bagi kabar bohong",
+          "Rancangan itu tidak berpengaruh, dan kabar bohong tumbuh dari kebiasaan pengguna"
+        ],
+        "answer_index": 2,
+        "explanation": "Tujuan rancangannya adalah membuat kita betah, terus menggulir, dan terus membagikan. Suburnya kabar bohong menjadi akibat yang kebetulan cocok dengan rancangan itu, tanpa perlu ada niat khusus untuk memihaknya.",
+        "evidence_quote": "Rancangan ini kebetulan cocok untuk menyuburkan kabar bohong.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pedagang mengarang kabar buruk tentang warung pesaing supaya dagangannya laku. Seorang pembeli memercayainya, lalu meneruskannya untuk memperingatkan teman. Sebutan mana yang tepat?",
+        "options": [
+          "Pedagang menyebarkan misinformasi, pembeli menyebarkan disinformasi",
+          "Pedagang menyebarkan disinformasi, pembeli menyebarkan misinformasi",
+          "Keduanya menyebarkan disinformasi, karena kabarnya sama-sama karangan",
+          "Keduanya menyebarkan misinformasi, karena kabarnya sama-sama keliru"
+        ],
+        "answer_index": 1,
+        "explanation": "Kabarnya sama, niatnya berbeda. Pedagang sengaja menipu demi keuntungan, sedangkan pembeli benar-benar mengira kabar itu benar. Karena pembedanya niat penyebar, satu kabar bisa mendapat dua sebutan di tangan dua orang.",
+        "evidence_quote": "Orang yang membagikannya benar-benar mengira itu benar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ketahanan informasi diibaratkan punya rem. Kapan rem itu paling perlu kamu injak?",
+        "options": [
+          "Saat sebuah kabar datang dari pengirim yang belum kamu kenal",
+          "Saat sebuah kabar belum dimuat oleh media besar",
+          "Saat sebuah kabar membahas hal yang belum kamu pahami",
+          "Saat sebuah kabar seketika memancing reaksimu"
+        ],
+        "answer_index": 3,
+        "explanation": "Rem dipakai ketika kabar terlalu cepat memancing reaksi, siapa pun pengirimnya dan apa pun topiknya. Kamu tidak perlu mencurigai semua hal, jadi titik injaknya dibaca dari reaksimu sendiri.",
+        "evidence_quote": "Cukup punya rem yang bisa diinjak saat sebuah kabar terlalu cepat memancing reaksi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah instansi sudah membantah kabar palsu tentang air keran seminggu lalu. Malam ini kabar yang sama masih ramai di grup keluarga. Kesimpulan mana yang paling masuk akal?",
+        "options": [
+          "Kabar itu sudah beredar lebih jauh daripada bantahannya",
+          "Bantahan itu belum cukup kuat untuk dijadikan pegangan",
+          "Bantahan itu sudah kedaluwarsa dan perlu diterbitkan lagi",
+          "Kabar itu ramai lagi karena ada perkembangan yang baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Ramainya pesan menunjukkan sejauh mana ia berlari, sedangkan benar tidaknya sudah dijawab oleh bantahan. Menganggap kabar yang muncul lagi sebagai perkembangan baru berarti membaca keramaian sebagai bukti.",
+        "evidence_quote": "Tapi pesannya sudah berlari jauh, mampir ke ribuan ponsel",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_anatomi-hoaks-definisi-jenis-dan-siklus-penyebaran.html": [
+      {
+        "question": "Seseorang mengunggah alamat rumah mantan rekan kerjanya supaya orang itu diganggu. Alamatnya memang benar. Jenis kekacauan informasi apa ini?",
+        "options": [
+          "Misinformasi, karena unggahannya tersebar tanpa pemeriksaan",
+          "Malinformasi, karena isinya benar dan niatnya merugikan",
+          "Konteks keliru, karena isinya benar dan tempatnya tidak sesuai",
+          "Disinformasi, karena unggahannya sengaja dibuat untuk merugikan"
+        ],
+        "answer_index": 1,
+        "explanation": "Dua pertanyaan menentukan jenisnya: apakah isinya benar, dan apakah ada niat merugikan. Disinformasi juga lahir dari niat buruk, tetapi isinya salah. Di sini bahannya faktual dan dipakai untuk menyakiti.",
+        "evidence_quote": "adalah informasi yang sebenarnya benar, tetapi disalahgunakan untuk merugikan orang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah akun menyebarkan kabar salah tentang penutupan jalan. Keterangan tambahan mana yang membuatnya tergolong disinformasi?",
+        "options": [
+          "Kabar itu dibagikan ribuan orang hanya dalam satu malam",
+          "Pengelola akun tahu kabarnya salah dan ingin memancing keributan",
+          "Pengelola akun lupa mencantumkan asal kabar yang ia bagikan",
+          "Kabar itu membuat banyak pengendara terlambat bekerja"
+        ],
+        "answer_index": 1,
+        "explanation": "Isi misinformasi dan disinformasi sama-sama salah, jadi pembedanya ada pada niat menyesatkan. Luasnya sebaran, besarnya kerugian, atau kelalaian menulis asal kabar belum menunjukkan niat itu.",
+        "evidence_quote": "adalah informasi salah yang sengaja dibuat atau disebar untuk menyesatkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karena khawatir, bibimu meneruskan pesan bahwa air hangat bisa membunuh virus. Klaim itu keliru. Tanggapan mana yang paling berguna?",
+        "options": [
+          "Hargai kepeduliannya, lalu tunjukkan datanya",
+          "Hargai kepeduliannya, lalu bahas datanya kalau ia bertanya",
+          "Tunjukkan datanya, lalu ingatkan anggota grup soal kirimannya",
+          "Tunjukkan datanya, lalu tanyakan kenapa ia tidak memeriksanya dulu"
+        ],
+        "answer_index": 0,
+        "explanation": "Penyebar misinformasi sering merasa sedang peduli, sehingga menyorot kesalahan orangnya jarang berhasil. Niat baik itu disentuh, dan data yang meluruskan klaimnya tetap ditunjukkan tanpa menunggu ditanya.",
+        "evidence_quote": "Yang lebih berguna adalah menyentuh niat baik itu dan menunjukkan datanya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Foto kebakaran pasar tiga tahun lalu beredar dengan tulisan \"terjadi tadi pagi\". Fotonya asli dan tidak disunting. Bentuk hoaks apa ini?",
+        "options": [
+          "Konten manipulasi",
+          "Fabrikasi total",
+          "Konteks keliru",
+          "Konten tiruan"
+        ],
+        "answer_index": 2,
+        "explanation": "Isi fotonya benar, tetapi dipasangkan dengan waktu yang salah. Konten manipulasi menuntut foto atau videonya disunting, sedangkan di sini yang dibelokkan adalah keterangan waktunya.",
+        "evidence_quote": "Isi yang asli dan benar, tetapi dipasangkan dengan waktu, tempat, atau kejadian yang salah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mana yang merupakan contoh konten menyesatkan (misleading)?",
+        "options": [
+          "Grafik penjualan yang skalanya diatur supaya kenaikan kecil tampak melonjak",
+          "Video pidato yang gerak bibir dan suaranya dibuat ulang oleh mesin",
+          "Akun baru yang memakai nama dan foto kantor kelurahan untuk menyapa warga",
+          "Kutipan wawancara yang seluruhnya dikarang untuk membohongi pembaca"
+        ],
+        "answer_index": 0,
+        "explanation": "Konten menyesatkan memakai fakta yang dipilih dan dibingkai sepihak agar kamu menarik kesimpulan tertentu. Akun yang menyamar adalah konten tiruan, video buatan mesin adalah manipulasi, dan kutipan karangan adalah fabrikasi total.",
+        "evidence_quote": "Fakta yang dipilih dan dibingkai sepihak agar kamu menarik kesimpulan tertentu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Unggahan sebuah akun humor terlepas dari akunnya, lalu dibaca orang sebagai berita sungguhan. Apa yang membedakan kasus ini dari fabrikasi total?",
+        "options": [
+          "Penyebarnya tahu bahwa isinya lelucon",
+          "Pembacanya tidak sampai disesatkan",
+          "Isinya disusun dari fakta yang dipilih",
+          "Pembuatnya tidak berniat menipu pembaca"
+        ],
+        "answer_index": 3,
+        "explanation": "Satir dibuat sebagai lelucon atau sindiran, sedangkan fabrikasi total dirancang untuk membohongi. Niat pembuat yang berbeda tidak menghapus dampaknya, karena satir yang lepas dari asalnya tetap bisa menyesatkan.",
+        "evidence_quote": "Pembuatnya tidak berniat menipu, walau efeknya bisa menyesatkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pesan palsu tentang jembatan yang akan ditutup memuat nama jalan yang benar dan foto jembatan yang asli. Apa pengaruh dua detail itu pada pembaca?",
+        "options": [
+          "Pesan terasa lebih mendesak untuk dibagikan",
+          "Perhatian pembaca teralih dari klaim utamanya",
+          "Pembaca terdorong mencari sumber pertamanya",
+          "Bagian lain pesan cenderung ikut dianggap benar"
+        ],
+        "answer_index": 3,
+        "explanation": "Detail yang benar bekerja seperti umpan yang disebut butir kebenaran. Begitu satu bagian cocok dengan yang kamu tahu, otak cenderung meloloskan sisanya, padahal bagian itulah yang bisa saja ditambahkan atau dibelokkan.",
+        "evidence_quote": "Begitu satu detail terasa cocok dengan yang kamu tahu, otak cenderung menganggap sisanya juga benar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pesan palsu tentang retakan tanah sudah dibuat sebulan lalu dan sepi. Setelah gempa di kota tetangga, orang mulai membagikannya. Apa peran gempa itu dalam siklus penyebaran?",
+        "options": [
+          "Mutasi yang mengubah isi pesan itu saat diteruskan",
+          "Normalisasi yang membuat pesan itu terasa wajar",
+          "Pemicu yang memberi pesan itu momen untuk menyala",
+          "Amplifikasi yang menggandakan jangkauan pesan itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Konten yang sudah jadi masih butuh momen, misalnya ketakutan bersama atau isu hangat. Amplifikasi adalah tahap sesudahnya, saat share berulang, grup pesan, akun berpengaruh, atau bot memperbesar jangkauannya.",
+        "evidence_quote": "Konten butuh momen agar menyala, misalnya isu yang sedang hangat, ketakutan bersama, atau emosi kuat seperti marah dan kaget.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah klaim palsu soal harga sembako sudah muncul di mana-mana. Saat kamu mau mengeceknya, tetanggamu berkata, \"Buat apa? Itu kan sudah umum diketahui.\" Tahap siklus mana yang tampak dari ucapannya?",
+        "options": [
+          "Amplifikasi",
+          "Normalisasi",
+          "Pemicu",
+          "Mutasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada tahap normalisasi, klaim yang terus muncul terasa sudah umum diketahui, sehingga orang berhenti mempertanyakannya. Amplifikasi menyangkut jangkauan yang membesar, dan itu sudah terjadi sebelum klaim terasa wajar.",
+        "evidence_quote": "Begitu sesuatu terasa normal, kita berhenti mempertanyakannya, dan di sinilah hoaks paling berbahaya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menemukan bantahan resmi untuk sebuah kabar, tetapi bunyi kabar di bantahan itu berbeda dengan pesan di grupmu. Langkah mana yang paling berguna?",
+        "options": [
+          "Kirim bantahan itu ke grup, karena topiknya sudah sama",
+          "Nilai pesan di grup itu kalimat demi kalimat apa adanya",
+          "Telusuri sumber pertamanya, lalu lihat apa yang berubah",
+          "Anggap pesan itu kabar lain, lalu tunggu bantahan barunya"
+        ],
+        "answer_index": 2,
+        "explanation": "Saat diteruskan, isi hoaks bisa dipotong atau dibumbui, sehingga bantahan untuk versi asli tidak pas lagi. Menilai potongan yang sampai kepadamu saja membuat perubahan itu tidak terlihat.",
+        "evidence_quote": "Kamu bisa saja menemukan bahwa versi asli sudah dibantah, padahal versi yang tersebar sudah berubah bentuk.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/03_dua-sistem-berpikir-otak-cepat-vs-otak-lambat.html": [
+      {
+        "question": "Kegiatan mana yang paling mengandalkan Sistem 2?",
+        "options": [
+          "Membaca kata di papan toko yang kamu lewati",
+          "Mengenali suara ibumu begitu telepon diangkat",
+          "Menimbang apakah alasan dalam sebuah surat terbuka masuk akal",
+          "Merasa mual saat mencium bau susu yang basi"
+        ],
+        "answer_index": 2,
+        "explanation": "Menilai sebuah argumen butuh konsentrasi dan berjalan bertahap, ciri khas Sistem 2. Mengenali suara, membaca kata, dan rasa jijik menyala otomatis tanpa kamu minta, jadi semuanya pekerjaan Sistem 1.",
+        "evidence_quote": "mengevaluasi apakah sebuah argumen masuk akal",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah tas dan sebuah dompet harganya total Rp220.000. Tasnya lebih mahal Rp200.000 daripada dompetnya. Berapa harga dompetnya?",
+        "options": [
+          "Rp15.000",
+          "Rp20.000",
+          "Rp10.000",
+          "Rp110.000"
+        ],
+        "answer_index": 2,
+        "explanation": "Kalau dompet Rp10.000, tas menjadi Rp210.000 dan totalnya Rp220.000. Jawaban Rp20.000 muncul dari mengurangkan dua angka begitu saja; kalau dicek, tasnya menjadi Rp220.000 dan totalnya Rp240.000.",
+        "evidence_quote": "Kalau dicek, Rp500 tambah Rp10.500 sama dengan Rp11.000. Cocok.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peserta sangat lancar berhitung, tetapi skornya pada Cognitive Reflection Test rendah. Penjelasan mana yang paling cocok dengan apa yang diukur tes itu?",
+        "options": [
+          "Ia terlalu lama meragukan jawaban yang sudah tepat",
+          "Ia belum mengenal rumus yang dituntut soal-soalnya",
+          "Ia puas dengan jawaban pertama yang terasa mulus",
+          "Ia kehabisan tenaga karena menghitung terlalu teliti"
+        ],
+        "answer_index": 2,
+        "explanation": "Tes itu berisi soal dengan jawaban cepat yang salah dan jawaban lambat yang benar. Yang diukur adalah kemauan berhenti saat jawaban pertama terasa mulus, sehingga lancar berhitung saja belum cukup.",
+        "evidence_quote": "Tes itu mengukur apakah kamu **mau berhenti** saat jawaban pertama terasa terlalu mulus.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Judul palsu yang bombastis dan cocok dengan dugaanmu langsung kamu bagikan. Apa yang paling mungkin terjadi di kepalamu?",
+        "options": [
+          "Sistem 2 menyetujui judul itu, lalu Sistem 1 ikut merasa yakin",
+          "Sistem 1 memvonis judul itu, dan Sistem 2 tidak dipanggil",
+          "Sistem 1 meragukan judul itu, lalu Sistem 2 mencari pembenaran",
+          "Sistem 2 memeriksa judul itu, lalu kalah oleh emosi Sistem 1"
+        ],
+        "answer_index": 1,
+        "explanation": "Rasa benar muncul lebih cepat daripada pertanyaan tentang kebenarannya. Tidak ada pertarungan antara dua sistem di sini, karena Sistem 2 yang bertugas mengecek memang belum bangun.",
+        "evidence_quote": "Sistem 2 yang bertugas mengecek tidak pernah dipanggil ke meja kerja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Nenek moyang kita yang mendengar gemerisik semak lalu langsung lari sering terbantu oleh Sistem 1. Apa keuntungan yang dimaksud?",
+        "options": [
+          "Mereka memberi Sistem 2 waktu tambahan untuk menimbang bahaya",
+          "Mereka lebih tepat menebak ada bahaya daripada yang menganalisis",
+          "Mereka melatih Sistem 2 supaya kelak bekerja tanpa usaha",
+          "Mereka lebih sering selamat daripada yang menganalisis dulu"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang membantu mereka bertahan adalah kecepatannya. Penilaian cepat tidak dijanjikan lebih tepat, dan fitur ini dirancang untuk dunia yang berbeda dengan lini masa media sosial hari ini.",
+        "evidence_quote": "lalu langsung lari sering kali lebih selamat daripada yang berhenti menganalisis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ada dua dugaan: orang percaya berita palsu karena membela kubunya, atau karena kurang berpikir reflektif. Temuan mana yang mendukung dugaan kedua?",
+        "options": [
+          "Orang reflektif lebih teliti terhadap berita palsu yang merugikan kubunya sendiri",
+          "Orang cerdas lebih pandai mencari pembenaran bagi berita yang menguntungkan kubunya",
+          "Orang dari kubu yang sama memberi penilaian serupa terhadap berita yang sama",
+          "Orang reflektif menyaring berita palsu dengan baik, termasuk yang menguntungkan kubunya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalau pembelaan kubu yang utama, orang reflektif akan meloloskan berita palsu yang menguntungkan pihaknya. Riset Pennycook, Rand, dan Bago menunjukkan kemampuan menyaring itu berlaku lintas ideologi.",
+        "evidence_quote": "Orang reflektif lebih jago menyaring hoaks entah beritanya cocok atau bertentangan dengan pandangan politiknya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Peserta riset menilai judul palsu dengan cepat, lalu diberi waktu lebih lama untuk memikirkannya. Apa yang cenderung terjadi pada kepercayaan mereka?",
+        "options": [
+          "Menurun hanya untuk judul yang merugikan kubunya",
+          "Menurun, karena penilaian awal dikoreksi",
+          "Naik, karena mereka menemukan alasan pendukung",
+          "Tetap, karena kesan pertama sudah telanjur menempel"
+        ],
+        "answer_index": 1,
+        "explanation": "Kesempatan berpikir lebih lama cenderung mengoreksi kepercayaan pada judul palsu. Dugaan bahwa waktu tambahan dipakai untuk menguatkan keyakinan awal tidak didukung oleh riset ini.",
+        "evidence_quote": "berpikir lebih dalam justru cenderung mengoreksi kepercayaan pada hoaks",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penjual buah berpengalaman bisa menebak buah yang matang dengan sekali pegang, dan tebakannya sering tepat. Bagaimana menjelaskannya lewat teori dua proses?",
+        "options": [
+          "Sistem 1 yang terlatih bisa akurat",
+          "Sistem 1 sedang beruntung karena polanya dangkal",
+          "Sistem 2 mengoreksi Sistem 1 sebelum ia menjawab",
+          "Sistem 2 yang terlatih bisa bekerja tanpa konsentrasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Tebakannya instan dan nyaris tanpa usaha, jadi itu kerja Sistem 1. Sistem 1 yang terlatih bisa akurat, seperti pada dokter atau montir berpengalaman, sehingga intuisi tidak perlu dianggap musuh.",
+        "evidence_quote": "Sistem 1 yang terlatih bisa akurat, seperti pada dokter berpengalaman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat kabar masuk ke ponselmu. Mana yang paling rawan lolos tanpa pemeriksaan?",
+        "options": [
+          "Kabar yang membenarkan dugaanmu selama ini",
+          "Kabar yang memakai istilah asing bagimu",
+          "Kabar yang membantah pendapatmu selama ini",
+          "Kabar yang judulnya perlu kamu baca dua kali"
+        ],
+        "answer_index": 0,
+        "explanation": "Kabar yang pas dengan keyakinanmu memberi rasa benar yang meyakinkan, dan saat itulah Sistem 2 mudah tidak dibangunkan. Kabar yang asing, membantah, atau sulit dibaca tidak terasa selancar itu.",
+        "evidence_quote": "memancing emosi, terlalu pas dengan keyakinanmu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ungkapan \"lazy, not biased\" menunjuk sebab kerentanan orang terhadap berita palsu. Latihan mana yang paling langsung menyasar sebab itu?",
+        "options": [
+          "Membaca berita dari kubu lawan supaya pandangan seimbang",
+          "Menahan penilaian pertama sebelum menerima sebuah judul",
+          "Menjauhi topik politik supaya tidak terbawa fanatisme kubu",
+          "Menambah pengetahuan umum supaya lebih cepat menilai judul"
+        ],
+        "answer_index": 1,
+        "explanation": "Biang masalahnya adalah kemalasan berpikir, jadi yang dilatih adalah memanggil Sistem 2 lewat jeda. Membaca kubu lawan dan menjauhi politik menyasar fanatisme, sebab yang menurut riset itu kurang menjelaskan kerentanan.",
+        "evidence_quote": "kalau masalahnya \"malas dipanggil\", solusinya adalah belajar memanggilnya",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/04_heuristik-dan-bias-kognitif-pemicu-percaya-hoaks.html": [
+      {
+        "question": "Di supermarket kamu memilih antrean terpendek tanpa melihat isi keranjang orang di depanmu. Kenapa ini disebut heuristik?",
+        "options": [
+          "Keyakinan lamamu membuat antrean lain terabaikan",
+          "Aturan praktis menggantikan penilaian yang rumit",
+          "Pengalaman lama membuat pilihanmu hampir pasti tepat",
+          "Pilihan orang lain kamu pakai sebagai petunjuk"
+        ],
+        "answer_index": 1,
+        "explanation": "\"Pendek berarti cepat\" adalah aturan praktis: sering benar, kadang meleset. Wataknya hemat energi dan tidak akurat sempurna, jadi heuristik tidak menjanjikan pilihan yang pasti tepat.",
+        "evidence_quote": "yaitu aturan praktis yang menyederhanakan penilaian rumit menjadi keputusan cepat",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang penggemar merek ponsel membaca banyak ulasan. Perilaku mana yang menunjukkan bias konfirmasi?",
+        "options": [
+          "Ia memercayai ulasan merek itu karena sudah melihat klaimnya berkali-kali di beranda",
+          "Ia memercayai ulasan merek itu karena tulisannya datang dari akun yang tampak resmi",
+          "Ia mencari cacat ulasan buruk merek itu, sedangkan ulasan bagusnya langsung diterima",
+          "Ia memercayai ulasan merek itu karena kalimatnya ringkas dan enak dibaca sekali lewat"
+        ],
+        "answer_index": 2,
+        "explanation": "Tandanya adalah standar ganda: yang cocok dengan keyakinan diterima, yang bertentangan dicurigai. Percaya karena sumber tampak resmi, karena akrab, atau karena enak dibaca berasal dari jalan pintas lain.",
+        "evidence_quote": "sambil mengabaikan atau menolak yang bertentangan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah menonton beberapa kisah pencurian motor yang menegangkan, seseorang yakin pencurian di kotanya melonjak. Data setempat tidak menunjukkan kenaikan. Jalan pintas mana yang paling berperan?",
+        "options": [
+          "Kefasihan pemrosesan",
+          "Bias konfirmasi",
+          "Heuristik familiaritas",
+          "Heuristik ketersediaan"
+        ],
+        "answer_index": 3,
+        "explanation": "Ia menilai kemungkinan suatu kejadian dari mudahnya contoh muncul di kepala. Heuristik familiaritas bekerja lewat klaim yang sama yang dilihat berulang, sedangkan di sini yang berperan adalah contoh dramatis yang mudah teringat.",
+        "evidence_quote": "kamu akan merasa modus itu sedang marak, sekalipun datanya tidak menunjukkan begitu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pesan palsu tentang komplotan yang menyuntik korban di angkot lebih melekat daripada penjelasan medis yang benar. Apa kelebihan pesan itu di mata otak?",
+        "options": [
+          "Gambarannya tajam dan mudah dipanggil ulang",
+          "Pengirimnya tampak punya wewenang di bidangnya",
+          "Klaimnya sesuai dengan keyakinan lama pembaca",
+          "Kalimatnya lebih jelas dan mudah diucapkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Cerita yang dramatis memberi gambar yang gampang dibayangkan, dan yang mudah teringat terasa lebih nyata. Kecocokan dengan keyakinan, sumber yang tampak resmi, dan kelancaran kalimat adalah celah milik bias lain.",
+        "evidence_quote": "karena ia memberi gambar yang tajam dan mudah dipanggil ulang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah klaim yang belum terbukti lewat lima kali di berandamu, dari akun yang tidak kamu kenal dan dengan isi yang biasa saja. Pada kali kelima klaim itu terasa benar. Apa yang keliru dibaca otakmu?",
+        "options": [
+          "Rasa akrab dibaca sebagai tanda terbukti",
+          "Isi yang sesuai selera dibaca sebagai fakta",
+          "Cerita yang dramatis dibaca sebagai hal umum",
+          "Tampilan yang rapi dibaca sebagai tanda resmi"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang bertambah dari kali pertama ke kali kelima adalah keakrabanmu dengan klaim itu, sedangkan buktinya tetap tidak ada. Inilah heuristik familiaritas, yang menjadi fondasi efek kebenaran ilusi.",
+        "evidence_quote": "ia mulai terasa benar hanya karena akrab, walau belum terbukti",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pesan palsu tentang libur sekolah dibubuhi logo dinas pendidikan. Apa yang diharapkan pembuatnya dari logo itu?",
+        "options": [
+          "Pembaca lebih mudah membayangkan kejadiannya",
+          "Pembaca menurunkan kewaspadaan terhadap isinya",
+          "Pembaca lebih lancar mencerna kalimat-kalimatnya",
+          "Pembaca merasa keyakinan lamanya dibenarkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Lewat source heuristic, kebenaran pesan dinilai dari siapa yang tampak menyampaikannya. Pembaca menilai kemasannya yang terlihat sah, dan isi klaimnya terlewat. Mudah dibayangkan, sesuai keyakinan, dan lancar dicerna adalah celah bias lain.",
+        "evidence_quote": "Kalau sebuah kabar seolah datang dari lembaga resmi, dokter, atau media besar, kamu cenderung menurunkan kewaspadaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua klaim sama-sama belum terbukti. Satu ditulis dengan kalimat pendek dan huruf jelas, satu lagi panjang dan berbelit. Kesan apa yang cenderung muncul pada pembaca?",
+        "options": [
+          "Klaim yang berbelit terasa lebih benar, karena tampak lebih teliti",
+          "Klaim yang pendek terasa lebih lemah, karena minim rincian",
+          "Dua klaim itu terasa setara, karena buktinya sama-sama kurang",
+          "Klaim yang pendek terasa lebih benar, karena mudah dicerna"
+        ],
+        "answer_index": 3,
+        "explanation": "Kefasihan pemrosesan membuat otak menafsirkan kemudahan sebagai tanda kebenaran. Mengira tulisan yang rumit lebih meyakinkan adalah kebalikannya: pesan berbelit justru terasa kurang benar dibanding yang mulus.",
+        "evidence_quote": "Otak menyimpulkan bahwa kalau sesuatu gampang dicerna, berarti ia masuk akal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang lulusan pascasarjana gigih membela kabar palsu yang cocok dengan pandangannya. Apa yang membuat pendidikannya bisa memperkuat pembelaan itu?",
+        "options": [
+          "Ia terbiasa bacaan rumit sehingga meremehkan pesan sederhana",
+          "Ia punya lebih banyak bahan argumen untuk membenarkannya",
+          "Ia lebih dihormati sehingga jarang ada yang mengoreksinya",
+          "Ia menerima lebih banyak kabar sehingga lelah memeriksanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pendidikan memberi amunisi argumen, dan amunisi itu bisa dipakai untuk melayani bias konfirmasi. Karena itu kerentanan terhadap bias tidak hilang hanya karena seseorang pandai.",
+        "evidence_quote": "karena ia punya lebih banyak amunisi argumen untuk membenarkan bias konfirmasinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pesan palsu memakai logo lembaga, kalimatnya ringkas, dan klaimnya sudah sering kamu lihat. Tidak ada kisah korban atau kejadian seram di dalamnya. Jalan pintas mana yang paling kecil perannya di sini?",
+        "options": [
+          "Kefasihan pemrosesan",
+          "Heuristik familiaritas",
+          "Heuristik ketersediaan",
+          "Source heuristic"
+        ],
+        "answer_index": 2,
+        "explanation": "Logo menyasar source heuristic, kalimat ringkas menyasar kefasihan, dan klaim yang sering terlihat menyasar familiaritas. Heuristik ketersediaan butuh cerita dramatis yang mudah dibayangkan, dan unsur itu tidak ada di pesan ini.",
+        "evidence_quote": "Menyebar cerita dramatis dan gampang dibayangkan, seperti pesan berantai modus kejahatan yang seram",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah belajar tentang jalan pintas otak, empat siswa menyusun rencana. Rencana mana yang paling tepat sebagai pertahanan pertama?",
+        "options": [
+          "Melambat saat kabar terlalu pas dengan selera, karena di situ ia rawan",
+          "Memeriksa kabar tanpa logo resmi, karena yang berlogo lebih aman",
+          "Mengandalkan nilai sekolahnya, karena orang pandai lebih kebal",
+          "Melambat saat kabar terasa asing, karena yang akrab sudah teruji"
+        ],
+        "answer_index": 0,
+        "explanation": "Titik rawannya adalah saat kabar terasa terlalu pas, dramatis, akrab, resmi, atau mulus. Rasa akrab dan logo resmi justru jalan pintas yang bisa dibajak, dan kecerdasan saja tidak menghapus kerentanan ini.",
+        "evidence_quote": "lalu sengaja memperlambat diri di titik-titik yang rawan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_efek-kebenaran-ilusi-kekuatan-pengulangan.html": [
+      {
+        "question": "Seorang mahasiswa ingin mengulang percobaan Hasher, Goldstein, dan Toppino (1977). Perbandingan mana yang perlu ia buat?",
+        "options": [
+          "Penilaian terhadap pernyataan ahli dan pernyataan orang awam",
+          "Penilaian terhadap pernyataan ringkas dan pernyataan berbelit",
+          "Penilaian terhadap pernyataan netral dan pernyataan emosional",
+          "Penilaian terhadap pernyataan berulang dan pernyataan baru"
+        ],
+        "answer_index": 3,
+        "explanation": "Percobaan itu memunculkan sebagian pernyataan lagi di sesi berikutnya, lalu melihat apakah penilaian kebenarannya berbeda dari pernyataan baru. Hasilnya, yang diulang dinilai lebih benar, terlepas dari benar atau tidaknya.",
+        "evidence_quote": "Pernyataan yang diulang secara konsisten dinilai lebih benar daripada yang baru, terlepas dari benar atau tidaknya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa membaca sebuah klaim di akun lelucon. Beberapa bulan kemudian klaim itu terasa benar baginya. Apa yang paling mungkin tersisa di ingatannya?",
+        "options": [
+          "Nama akunnya, tanpa kejelasan soal isi klaimnya",
+          "Isi klaimnya, beserta alasan yang mendukungnya",
+          "Kesan lucunya, sehingga klaim itu enak diterima",
+          "Rasa pernah mendengarnya, tanpa catatan dari mana"
+        ],
+        "answer_index": 3,
+        "explanation": "Sumber sebuah klaim sering tidak ikut tersimpan, dan yang tersisa cuma rasa familiar. Rasa itu gampang tertukar dengan rasa benar, sehingga asal klaim yang tidak serius ikut terlupakan.",
+        "evidence_quote": "yang tersimpan sering cuma rasa familiar, dan itu gampang tertukar dengan rasa benar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rangkaian mana yang menjelaskan perjalanan sebuah klaim dari diulang sampai terasa benar?",
+        "options": [
+          "Pernah lewat, ringan diproses, dianggap sudah diketahui, dinilai benar",
+          "Pernah lewat, terasa membosankan, malas diperiksa, dinilai benar",
+          "Pernah lewat, dipikirkan lebih dalam, ditemukan alasannya, dinilai benar",
+          "Pernah lewat, disetujui banyak orang, terasa aman, dinilai benar"
+        ],
+        "answer_index": 0,
+        "explanation": "Kuncinya kefasihan pemrosesan: informasi yang pernah lewat jadi ringan dan cepat diproses, lalu kelancaran itu dijadikan petunjuk. Tidak ada alasan baru atau pemikiran yang lebih dalam di sepanjang rangkaian ini.",
+        "evidence_quote": "Yang terasa mudah dicerna dianggap sudah pernah diketahui, dan yang sudah pernah diketahui dianggap benar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa tahu bahwa lumba-lumba adalah mamalia. Ia berkali-kali melihat kalimat keliru \"lumba-lumba adalah ikan\", lalu diminta menilainya dengan cepat. Apa yang bisa terjadi?",
+        "options": [
+          "Kalimat keliru itu menguatkan ingatannya pada jawaban yang tepat",
+          "Kalimat keliru itu berpengaruh kalau ia sudah lupa jawabannya",
+          "Kalimat keliru itu terasa lebih benar, walau ia tahu jawabannya",
+          "Kalimat keliru itu terasa makin janggal, karena ia tahu jawabannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Fazio dan rekan (2015) menemukan efek ini muncul bahkan pada pernyataan yang bertentangan dengan pengetahuan peserta. Saat menilai cepat, orang bersandar pada rasa familiar, sehingga tahu jawabannya belum menjadi pelindung.",
+        "evidence_quote": "Orang yang sebenarnya tahu jawabannya ikut kena, karena saat menilai cepat, kamu bersandar pada rasa familiar ketimbang isi ingatan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kemarin sebuah judul berita palsu lewat sekali di layarmu. Hari ini judul itu muncul lagi. Apa yang diperkirakan dari temuan Pennycook, Cannon, dan Rand (2018)?",
+        "options": [
+          "Judul itu terasa kurang akurat karena sudah tidak baru lagi",
+          "Judul itu terasa lebih akurat kalau isi beritanya kamu baca",
+          "Judul itu sudah bisa terasa lebih akurat",
+          "Judul itu baru terasa lebih akurat setelah lewat berkali-kali"
+        ],
+        "answer_index": 2,
+        "explanation": "Satu kali paparan terhadap judul palsu sudah cukup menaikkan penilaian akurasinya saat judul itu muncul lagi. Efek ini tidak menunggu puluhan pengulangan atau pembacaan isi beritanya.",
+        "evidence_quote": "sekadar satu kali paparan terhadap judul berita palsu sudah cukup menaikkan penilaian akurasinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua klaim sama-sama belum kamu periksa. Klaim A pernah kamu lihat, klaim B baru muncul hari ini. Kalau jalur yang ditunjukkan Vellani dan rekan (2023) berlaku, mana yang lebih ingin kamu teruskan?",
+        "options": [
+          "Klaim B, karena terasa lebih mengejutkan",
+          "Klaim A, karena terasa lebih akurat",
+          "Klaim B, karena belum sempat diragukan",
+          "Klaim A, karena terasa lebih mendesak"
+        ],
+        "answer_index": 1,
+        "explanation": "Jalurnya: paparan berulang menaikkan persepsi akurasi, lalu persepsi akurasi menaikkan niat membagikan. Kejutan bisa membuat kabar menarik, tetapi jalur ini berjalan lewat rasa akurat dari klaim yang pernah dilihat.",
+        "evidence_quote": "Makin sebuah klaim terasa akurat karena pernah dilihat, makin besar dorongan meneruskannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kampanye mengulang tuduhan yang sama di setiap acara tanpa menambah bukti. Apa yang diincar dari pengulangan itu?",
+        "options": [
+          "Pendengar makin marah setiap kali tuduhan itu disebut",
+          "Tuduhan itu terasa seperti hal yang sudah disepakati bersama",
+          "Pendengar terdorong mencari sendiri bukti untuk tuduhan itu",
+          "Tuduhan itu terasa seperti kabar baru setiap kali disebut"
+        ],
+        "answer_index": 1,
+        "explanation": "Begitu sebuah klaim terasa sudah diketahui semua orang, beban pembuktian seolah menguap. Pengulangan bekerja lewat rasa familiar, jadi ia tidak bergantung pada kebaruan atau bukti tambahan.",
+        "evidence_quote": "Sebut sesuatu berulang-ulang sampai ia terasa seperti kebenaran yang disepakati bersama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dorongan efek kebenaran ilusi pada satu kali paparan tergolong kecil sampai sedang. Kenapa pengaruhnya di media sosial tetap bisa besar?",
+        "options": [
+          "Ia muncul konsisten dan paparannya terjadi jutaan kali",
+          "Ia paling kuat pada orang yang sudah percaya klaimnya",
+          "Ia menggandakan diri pada setiap paparan berikutnya",
+          "Ia mengubah orang yang yakin salah menjadi yakin benar seketika"
+        ],
+        "answer_index": 0,
+        "explanation": "Bahayanya datang dari konsistensi yang dikalikan jumlah paparan. Total dorongan cenderung bertambah, tetapi tambahan tiap paparan belum tentu sama besar, dan efek ini tidak membalik keyakinan orang dalam sekejap.",
+        "evidence_quote": "Efek kecil yang bekerja terus-menerus, dikalikan jutaan paparan di lini masa media sosial, menjadi pengaruh yang besar.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Untuk pertama kalinya kamu melihat sebuah klaim keliru tentang hobi yang kamu kuasai. Kebiasaan mana yang bisa membantu meredam efek pengulangannya nanti?",
+        "options": [
+          "Mengingat baik-baik siapa yang membagikannya",
+          "Menunggu klaim itu muncul lagi, lalu menilainya",
+          "Langsung bertanya apakah klaim itu benar",
+          "Langsung bertanya apakah klaim itu menarik"
+        ],
+        "answer_index": 2,
+        "explanation": "Bertanya soal akurasi sejak pandangan pertama memaksa otak ikut memproses isinya, dan di sini kamu punya bekal untuk menjawabnya. Bertanya apakah klaim itu menarik melewatkan soal benar-salahnya, sedangkan menunggu berarti pandangan pertama sudah lewat.",
+        "evidence_quote": "menilai akurasi sejak awal dan koreksi yang tegas terbukti bisa menekannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah klaim keliru tentang jadwal ujian terus muncul di forum sekolah. Tindakan pengelola mana yang lebih baik daripada membiarkannya tanpa bantahan?",
+        "options": [
+          "Memindahkannya ke ruang obrolan lain tanpa keterangan",
+          "Menandainya sebagai klaim yang masih diperdebatkan",
+          "Menyematkannya di atas supaya siswa bisa menilai sendiri",
+          "Menandainya dengan jelas sebagai klaim yang keliru"
+        ],
+        "answer_index": 3,
+        "explanation": "Koreksi yang tegas bekerja lebih baik daripada membiarkan klaim mengambang. Menyebutnya masih diperdebatkan, menyematkannya, atau memindahkannya tetap membuat siswa membaca klaim itu tanpa bantahan yang jelas.",
+        "evidence_quote": "Koreksi yang tegas bekerja lebih baik daripada membiarkan klaim mengambang tanpa bantahan.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/06_emosi-kemarahan-moral-dan-mesin-viralitas.html": [
+      {
+        "question": "Dua unggahan sama-sama memancing emosi kuat. Yang satu membuat pembaca marah, yang lain membuat pembaca sedih mendalam. Mana yang lebih mudah menyebar?",
+        "options": [
+          "Keduanya setara, karena sama-sama emosi negatif yang kuat",
+          "Yang membuat marah, karena mendorong pembaca bertindak",
+          "Yang membuat sedih, karena mengundang simpati banyak orang",
+          "Yang membuat marah, karena emosi negatif mengalahkan emosi positif"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang menentukan adalah arousal, seberapa besar emosi itu menggerakkan, apa pun arahnya. Sedih mendalam juga negatif, tetapi membuat orang diam dan lesu, sedangkan rasa kagum yang positif pun bisa ramai dibagikan.",
+        "evidence_quote": "Perasaan yang membuatmu ingin bertindak, seperti amarah, jauh lebih mudah menular",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perasaan mana yang paling tepat disebut kemarahan moral?",
+        "options": [
+          "Muak melihat rombongan lain menyerobot antrean warga lansia",
+          "Iba melihat keluarga yang rumahnya hanyut oleh banjir",
+          "Jijik menemukan ulat di dalam buah yang baru dibelah",
+          "Jengkel karena ponsel yang baru dibeli rusak dalam sebulan"
+        ],
+        "answer_index": 0,
+        "explanation": "Kemarahan moral adalah campuran marah dan jijik ketika aturan moral terasa dilanggar, apalagi oleh kelompok lain. Jengkel pada ponsel dan jijik pada ulat memuat salah satu rasa itu, tetapi tidak ada aturan moral yang dilanggar di sana.",
+        "evidence_quote": "campuran marah dan jijik yang muncul ketika kita merasa ada aturan moral yang dilanggar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah unggahan provokatif dibanjiri komentar kecaman dari orang yang menentangnya. Apa yang cenderung dilakukan algoritma terhadap unggahan itu?",
+        "options": [
+          "Menahan sebarannya, karena reaksinya terlalu terbelah",
+          "Mengurangi jangkauannya, karena komentarnya bernada negatif",
+          "Menampilkannya kepada pendukungnya, karena mereka lebih cocok",
+          "Menyebarkannya lebih luas, karena interaksinya tinggi"
+        ],
+        "answer_index": 3,
+        "explanation": "Algoritma menampilkan yang paling banyak disukai, dibagikan, dan dikomentari, sehingga komentar kecaman pun terhitung interaksi. Orang yang marah ikut memutar lingkaran yang membuat unggahan itu makin dilihat.",
+        "evidence_quote": "Makin banyak interaksi, makin luas algoritma menyebarkannya, makin banyak orang ikut marah dan membagikan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penelitian McLoughlin, Brady, dan rekan (2024) menemukan misinformasi cenderung memancing lebih banyak kemarahan moral daripada sumber tepercaya. Alasan mana yang masuk akal untuk temuan itu?",
+        "options": [
+          "Isinya memakai bahasa yang lebih mudah dipahami",
+          "Isinya tidak dibatasi oleh apa yang sungguh terjadi",
+          "Isinya lebih banyak dibuat oleh akun otomatis",
+          "Isinya lebih dulu sampai daripada berita tepercaya"
+        ],
+        "answer_index": 1,
+        "explanation": "Dugaan yang masuk akal: kabar palsu tidak terikat kenyataan, jadi unsur pemancing amarahnya bebas dibuat kuat. Isi yang sampai lebih dulu atau lebih mudah dipahami belum menjelaskan mengapa pembacanya lebih marah.",
+        "evidence_quote": "kabar palsu tidak terikat kenyataan sehingga bebas dibuat seprovokatif mungkin",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah situs menaruh catatan koreksi di tengah artikel pemicu amarah, tetapi artikelnya tetap dibagikan. Penjelasan mana yang paling sesuai dengan temuan riset tentang konten seperti ini?",
+        "options": [
+          "Sebagian orang membaca koreksinya, lalu menganggapnya memihak",
+          "Sebagian orang membagikannya supaya koreksinya ikut terbaca",
+          "Sebagian orang membagikannya tanpa membuka isinya",
+          "Sebagian orang membaca koreksinya, lalu lupa saat membagikan"
+        ],
+        "answer_index": 2,
+        "explanation": "Konten pemicu amarah lebih mudah dibagikan tanpa dibaca dulu, karena sebagian orang bereaksi pada judulnya saja. Catatan di tengah artikel mudah terlewat oleh mereka yang tidak membuka isinya.",
+        "evidence_quote": "orang bahkan membagikan konten pemicu amarah tanpa membacanya dulu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang membagikan kabar yang meragukan sambil menulis, \"Kalaupun ini tidak benar, tetap saja keterlaluan.\" Apa yang paling mungkin ia kejar?",
+        "options": [
+          "Mengumpulkan pendapat berbeda sebelum menentukan sikap",
+          "Memperingatkan teman-temannya tentang bahaya yang nyata",
+          "Menunjukkan sikapnya dan di pihak mana ia berdiri",
+          "Meminta teman-temannya membantu memeriksa kabar itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Kalimatnya memakai logika \"outrageous if true\", ciri motif non-epistemik. Benar atau salahnya kabar tidak sedang ditimbang, karena sikap yang diwakili kabar itu terasa lebih berbobot daripada isinya.",
+        "evidence_quote": "memberi sinyal siapa kita dan di pihak mana kita berdiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ajakan \"cek dulu akurasinya\" dipasang di sebuah aplikasi. Pengguna mana yang paling mungkin mengubah perilakunya karena ajakan itu?",
+        "options": [
+          "Yang berbagi karena mengira kabarnya memang benar",
+          "Yang berbagi supaya kecamannya diketahui teman-temannya",
+          "Yang berbagi untuk menunjukkan dukungan pada kelompoknya",
+          "Yang berbagi karena kabarnya keterlaluan kalau benar"
+        ],
+        "answer_index": 0,
+        "explanation": "Ajakan itu cukup efektif bagi motif epistemik, yaitu orang yang memang peduli benar atau tidaknya kabar. Alasan \"keterlaluan kalau benar\" terdengar peduli pada kebenaran, padahal yang dikejar adalah sikapnya, sehingga ajakan itu sering kurang mempan.",
+        "evidence_quote": "| Epistemik | Apakah ini benar? | Cukup efektif |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sudah marah pada sebuah judul sebelum sempat menimbang isinya. Penjelasan mana yang paling hati-hati dan sesuai pengetahuan yang ada?",
+        "options": [
+          "Penimbangan berjalan lebih dulu, lalu kalah kuat oleh rasa marah",
+          "Satu bagian otak mengambil alih kendali dari bagian yang menimbang",
+          "Penimbangan berhenti bekerja begitu sebuah judul terasa mengancam",
+          "Reaksi terhadap ancaman menyala lebih cepat daripada penimbangan"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang cukup aman dikatakan adalah reaksi emosional bisa datang lebih dulu, lalu penalaran menyusul, kadang untuk membenarkan perasaan itu. Cerita tentang satu bagian otak yang membajak kendali melebih-lebihkan penjelasan neurosains.",
+        "evidence_quote": "respons emosional menyala lebih dulu, sebelum kita sempat menalar",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah judul membuatmu muak dan ingin segera membagikannya. Kesimpulan mana yang paling tepat kamu tarik dari dorongan itu?",
+        "options": [
+          "Penalaranku mungkin sedang mudah dilewati, apa pun isi kabarnya",
+          "Kabarnya kemungkinan besar benar, karena reaksiku sangat kuat",
+          "Penalaranku sudah bekerja, karena aku tahu alasan kemarahanku",
+          "Kabarnya kemungkinan besar palsu, karena hoaks dirancang emosional"
+        ],
+        "answer_index": 0,
+        "explanation": "Dorongan kuat bisa jadi tanda bahwa penalaranmu sedang mudah dilewati. Ia tidak membuktikan apa pun tentang isi kabar, sehingga menyimpulkan palsu atau benar dari rasa muak sama-sama terlalu jauh.",
+        "evidence_quote": "Kontennya sendiri belum tentu palsu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat judul ini sama-sama memancing perasaan. Menurut bab ini, mana yang memakai emosi paling ampuh untuk mendorong orang ikut menyebarkan?",
+        "options": [
+          "Ngeri! Tiga Rumah Warga Hanyut Diterjang Banjir",
+          "Mengharukan! Seorang Kakek Lulus Kuliah di Usia Senja",
+          "Menakjubkan! Kucing Ini Menunggu Pemiliknya Tiga Tahun",
+          "Tega! Kelompok Itu Mengambil Jatah Makan Anak Panti"
+        ],
+        "answer_index": 3,
+        "explanation": "Judul itu membingkai kabar sebagai pelanggaran moral oleh kelompok lain, resep kemarahan moral. Kagum, haru, dan takut juga membuat orang berbagi, tetapi bab ini menempatkan kemarahan moral sebagai pendorong yang paling kuat.",
+        "evidence_quote": "kemarahan moral adalah bentuk yang paling ampuh",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/07_penalaran-termotivasi-dan-identitas-kelompok.html": [
+      {
+        "question": "Seseorang baru membeli motor. Ia membaca dua ulasan yang memakai cara uji yang sama: satu memuji motornya, satu lagi mengkritik. Apa yang paling mungkin terjadi kalau penalaran termotivasi sedang bekerja?",
+        "options": [
+          "Ia menunda menilai kedua ulasan karena kesimpulannya saling bertabrakan",
+          "Ia memegang ulasan yang dibaca lebih dulu, lalu mengabaikan yang datang belakangan",
+          "Ia tahu ulasan yang memuji itu lemah, tetapi sengaja membelanya di depan teman-temannya",
+          "Ia mencari-cari kelemahan ulasan yang mengkritik, tetapi cepat puas dengan yang memuji"
+        ],
+        "answer_index": 3,
+        "explanation": "Standar bukti ikut bergeser mengikuti keinginan: longgar untuk klaim yang disukai, ketat untuk klaim yang tidak disukai. Ini terjadi tanpa niat berbohong. Orangnya betul-betul merasa sedang berpikir jujur, jadi ia tidak sadar ulasan pujian itu ia loloskan dengan mudah.",
+        "evidence_quote": "kita menggali bukti secara selektif dan longgar menilainya; saat ingin sesuatu itu salah, standar kita tiba-tiba jadi ketat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anggota perkumpulan menolak temuan yang mencoreng perkumpulannya, padahal buktinya kuat. Bagaimana gagasan Dan Kahan menjelaskan mengapa menolak terasa lebih ringan daripada mengakui?",
+        "options": [
+          "Mengakuinya butuh bukti tambahan, sedangkan menolaknya cukup dengan satu alasan sederhana",
+          "Mengakuinya bisa membuatnya terasing, sedangkan menolaknya jarang merugikan dirinya",
+          "Memeriksanya menguras tenaga berpikir, sedangkan menolaknya bisa dilakukan dengan cepat",
+          "Menolaknya membuat ia dipuji anggota lain, sedangkan mengakuinya tidak memberi hadiah"
+        ],
+        "answer_index": 1,
+        "explanation": "Kahan menyoroti pilihan diam-diam antara akurat dan loyal. Yang menekan adalah risiko terasing kalau mengakui, sedangkan pujian karena menolak tidak menjadi inti gagasannya. Hemat tenaga berpikir adalah penjelasan lain, yaitu kurangnya refleksi.",
+        "evidence_quote": "menolak fakta yang mengancam kelompok jarang merugikan pribadi, sedangkan mengakuinya bisa membuatmu terasing",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang lulusan terbaik memegang keyakinan yang jelas keliru, dan lingkaran pertemanannya memegang keyakinan yang sama. Bagaimana model kepercayaan berbasis identitas menjelaskan hal ini?",
+        "options": [
+          "Baginya, nilai sosial keyakinan itu mengalahkan nilai akurasinya",
+          "Kecerdasannya terbatas pada bidang studinya, sehingga ia salah membaca bukti",
+          "Baginya, keyakinan itu terasa benar karena sudah terlalu sering ia dengar",
+          "Baginya, nilai akurasi keyakinan itu tinggi karena teman-temannya juga pintar"
+        ],
+        "answer_index": 0,
+        "explanation": "Keyakinan punya dua nilai: apakah ini benar, dan apakah memercayainya membuatku diterima. Saat keduanya bertabrakan, nilai sosial kerap menang, juga pada orang pintar. Rasa benar karena sering didengar adalah mekanisme lain, yaitu efek kebenaran ilusi.",
+        "evidence_quote": "Ketika keduanya bertabrakan, nilai sosial kerap menang, karena kebutuhan untuk diterima adalah dorongan yang kuat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peserta pelatihan dibagi menjadi tim biru dan tim hijau lewat undian. Mereka belum saling kenal, dan tidak ada lomba atau hadiah. Apa yang bisa diperkirakan dari eksperimen kelompok minimal Henri Tajfel?",
+        "options": [
+          "Peserta baru memihak timnya setelah punya pengalaman dan tujuan bersama",
+          "Peserta memihak timnya hanya kalau anggotanya ternyata berpandangan serupa",
+          "Peserta menilai kedua tim setara sampai ada hadiah yang diperebutkan",
+          "Peserta bisa mulai memihak timnya walau pembagiannya hanya kebetulan"
+        ],
+        "answer_index": 3,
+        "explanation": "Tajfel menunjukkan orang bisa loyal pada kelompok yang dibentuk acak. Garis antara kita dan mereka saja sudah memunculkan dorongan membela pihak sendiri. Pengalaman bersama, hadiah, atau kesamaan pandangan tidak harus ada lebih dulu.",
+        "evidence_quote": "manusia bisa loyal pada kelompok bahkan ketika kelompok itu dibentuk acak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah grup alumni beredar cerita tanpa sumber bahwa angkatan mereka paling banyak berkorban dan paling kurang dihargai sepanjang sejarah sekolah. Banyak anggota langsung meneruskannya. Resep apa yang dipakai cerita itu?",
+        "options": [
+          "Mendekatkan ingroup dan outgroup, karena penderitaan mudah mengundang simpati",
+          "Mengagungkan ingroup, karena tampak paling menderita pun bisa membanggakan",
+          "Melemahkan ingroup, karena anggotanya ditampilkan sebagai korban yang kurang dihargai",
+          "Menjelekkan outgroup, karena cerita pengorbanan menyiratkan ada pihak yang jahat"
+        ],
+        "answer_index": 1,
+        "explanation": "Mengagungkan kelompok sendiri tidak hanya lewat cerita kemenangan. Cerita bahwa kita lebih mulia, lebih benar, atau lebih menderita juga mudah ditelan dan enak dibagikan. Resep menjelekkan outgroup butuh gambaran kelompok lain sebagai jahat, bodoh, atau berbahaya, dan itu tidak ada di cerita ini.",
+        "evidence_quote": "Cerita yang membuat kelompok kita tampak lebih mulia, lebih menderita, atau lebih benar juga mudah ditelan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat warga menerima kabar yang membela pihak mereka dalam sengketa lahan parkir. Berdasarkan riset tentang myside sharing, warga mana yang paling mungkin meneruskannya?",
+        "options": [
+          "Warga yang sikapnya keras dan memandang sengketa itu sebagai soal benar-salah moral",
+          "Warga yang sikapnya lunak dan sudah memastikan kabar itu akurat dari dua sumber",
+          "Warga yang sikapnya keras dan memandang sengketa itu sebagai urusan teknis pengaturan lahan",
+          "Warga yang sikapnya lunak dan memandang sengketa itu sebagai soal benar-salah moral"
+        ],
+        "answer_index": 0,
+        "explanation": "Dua hal terutama mendorong myside sharing: isu yang dimoralkan dan sikap yang ekstrem. Warga yang punya keduanya paling terdorong. Kepastian soal akurasi tidak menjadi pendorongnya, karena kecenderungan ini berlaku untuk kabar benar maupun palsu.",
+        "evidence_quote": "Semakin kuat posisi seseorang pada suatu isu, semakin besar kemungkinan ia meneruskan konten yang mendukung sisinya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang penggemar grup musik meneruskan berita yang memojokkan fandom saingan. Saat ditanya, ia menjawab, \"Entah benar atau tidak, pokoknya bagus.\" Apa fungsi berbagi dalam kasus ini?",
+        "options": [
+          "Menunjukkan ia berada di tim mana",
+          "Menguji siapa yang mudah tertipu berita",
+          "Mengajak fandomnya memeriksa isi berita",
+          "Memberi tahu kabar penting lebih awal"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang kadang membagikan sesuatu karena isinya menyerang lawan atau membela pihaknya. Berbagi lalu berfungsi seperti bendera, dan benar-tidaknya jadi urusan nomor dua. Jadi tindakan meneruskan hoaks tidak selalu berarti orangnya tertipu.",
+        "evidence_quote": "Berbagi di sini berfungsi seperti bendera yang menandai kamu ada di tim mana.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah lembaga ingin mengurangi hoaks di kalangan warga biasa yang tidak terikat kuat pada kelompok mana pun. Kalau argumen Gordon Pennycook dan David Rand dipakai, apa yang paling perlu digarap?",
+        "options": [
+          "Kebutuhan untuk diterima oleh orang-orang terdekat",
+          "Rasa setia pada kelompok yang mengalahkan akurasi",
+          "Kebiasaan menerima kabar tanpa sempat menimbangnya",
+          "Kecurigaan pada kelompok yang berbeda pandangan"
+        ],
+        "answer_index": 2,
+        "explanation": "Pennycook dan Rand berargumen bahwa bagi kebanyakan orang penyebab utamanya adalah kurang refleksi: berpikir terlalu cepat dan malas mengecek. Kesetiaan dan kebutuhan diterima lebih menentukan pada partisan yang menyatu dengan kelompoknya.",
+        "evidence_quote": "Orang-orang ini termakan hoaks karena tidak berhenti sejenak untuk menimbang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang partisan garis keras diberi bukti kuat dari media yang ia anggap pihak luar. Setelah itu keyakinannya malah menguat. Apa penjelasan yang paling cocok?",
+        "options": [
+          "Bukti itu terlalu rumit sehingga ia berhenti menimbangnya",
+          "Bukti itu ia baca sebagai serangan terhadap jati dirinya",
+          "Bukti itu ia terima, tetapi ia lupa isinya setelah beberapa hari",
+          "Bukti itu membuat klaim lamanya terdengar makin akrab"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada partisan yang menyatu dengan kelompok, identitas menjadi dominan. Bukti dari pihak luar kadang malah memperkuat keyakinan karena terasa mengancam siapa dirinya. Klaim yang terasa makin akrab adalah mekanisme lain, yaitu pengaruh pengulangan.",
+        "evidence_quote": "Menyodorkan bukti kadang malah memperkuat keyakinan, karena bukti \"pihak luar\" dibaca sebagai serangan terhadap identitas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kabar buruk tentang kelompok yang tidak kamu sukai langsung terasa meyakinkan. Pertanyaan mana yang paling tepat untuk menguji apakah penalaran termotivasi sedang bekerja pada dirimu?",
+        "options": [
+          "Apakah teman-teman di pihakku menilai kabar ini masuk akal?",
+          "Apakah pengirim kabar ini pernah membela kelompok itu sebelumnya?",
+          "Kalau kabar ini menyerang pihakku, apakah aku semudah ini percaya?",
+          "Apakah kabar ini cocok dengan perilaku kelompok itu selama ini?"
+        ],
+        "answer_index": 2,
+        "explanation": "Menukar sasaran kabar membuatmu bisa melihat apakah standarmu sama untuk kedua pihak. Bertanya apakah kabar itu cocok dengan perilaku mereka hanya mengulang rasa pas yang justru perlu diwaspadai.",
+        "evidence_quote": "seandainya kabar ini menyerang pihakku, apakah aku semudah ini memercayainya?",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/08_ekosistem-digital-algoritma-ruang-gema-dan-filter-bubble.html": [
+      {
+        "question": "Dua unggahan muncul bersamaan. Yang satu penjelasan akurat yang jarang dibaca sampai habis, yang lain tuduhan keliru yang ramai dikomentari. Mana yang cenderung disodorkan ke lebih banyak orang, dan mengapa?",
+        "options": [
+          "Penjelasan itu, karena akurasi ditimbang lebih dulu sebelum tanggapan dihitung",
+          "Peluang keduanya sama, karena beranda disusun menurut waktu unggahan",
+          "Tuduhan itu, karena ramainya tanggapan terbaca sebagai tanda konten yang bagus",
+          "Tuduhan itu, karena algoritma dirancang agar kabar yang keliru menyebar lebih luas"
+        ],
+        "answer_index": 2,
+        "explanation": "Algoritma mengejar engagement: waktu tonton, klik, dan interaksi. Ia tidak sengaja menyebarkan hoaks, tetapi hoaks yang menyentak emosi memancarkan sinyal itu paling kuat. Hasil akhirnya menguntungkan kabar keliru tanpa ada niat ke arah sana.",
+        "evidence_quote": "Algoritma membaca kemarahan itu sebagai \"konten bagus\", lalu menyodorkannya ke lebih banyak orang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu curiga pada sebuah klaim. Kamu berhenti lama untuk membacanya, lalu menulis komentar \"ini keliru\". Bagaimana algoritma rekomendasi kemungkinan membaca tindakanmu?",
+        "options": [
+          "Sebagai sinyal kosong karena yang dihitung hanya suka dan share",
+          "Sebagai penilaian negatif yang mengurangi jangkauan unggahan itu",
+          "Sebagai laporan bahwa kebenaran unggahan itu perlu diperiksa",
+          "Sebagai perhatian dan interaksi yang menguntungkan unggahan itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Waktu tonton dan komentar sama-sama masuk hitungan. Algoritma tidak punya cara menilai akurasi, jadi ia hanya menangkap bahwa klaim itu menahan perhatian. Isi komentarmu yang membantah tidak mengubah kenyataan bahwa kamu berhenti dan berinteraksi.",
+        "evidence_quote": "Ia hanya tahu apakah klaim itu menahan perhatian.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di grup obrolan sebuah komunitas, seorang anggota terus mendengar klaim yang sama dari orang-orang yang pandangannya seragam. Grup itu hanya menampilkan pesan apa adanya, tanpa rekomendasi. Istilah dan alasan mana yang paling tepat?",
+        "options": [
+          "Filter bubble, karena perilaku lamanya ikut menentukan isi grup",
+          "Filter bubble, karena pandangan yang berbeda tidak sampai kepadanya",
+          "Ruang gema, karena pemantulnya adalah orang-orang di jaringannya",
+          "Ruang gema, karena pesannya dipilihkan menurut minat tiap anggota"
+        ],
+        "answer_index": 2,
+        "explanation": "Filter bubble menyangkut apa yang disaring platform untukmu, sedangkan ruang gema menyangkut siapa yang mengelilingimu. Tidak ada personalisasi di grup itu. Yang membuat klaim berulang adalah jaringan yang homogen.",
+        "evidence_quote": "ruang gema (**echo chamber**) soal **siapa yang mengelilingimu**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa seseorang yang hidup di dalam filter bubble sulit menyadari keadaannya?",
+        "options": [
+          "Hal yang tersaring tidak meninggalkan jejak apa pun di layarnya",
+          "Orang di sekitarnya sepakat untuk tidak membahas pandangan lain",
+          "Isi berandanya berganti terlalu cepat untuk sempat ia bandingkan",
+          "Pandangan lain tetap tampil, tetapi ditandai sebagai kurang tepercaya"
+        ],
+        "answer_index": 0,
+        "explanation": "Kamu hanya melihat hasil saringan, tanpa tahu apa yang disembunyikan. Akibatnya gelembung terasa seperti seluruh dunia, dan yang tidak muncul seolah tidak ada. Kalau pandangan lain masih tampil dengan tanda tertentu, kamu setidaknya tahu bahwa pandangan itu ada.",
+        "evidence_quote": "Yang tak pernah muncul di layar terasa seolah tidak ada.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Delapan temanmu membagikan klaim bahwa kolam renang kota akan ditutup. Setelah ditelusuri, mereka menyalin satu unggahan yang sama. Bagaimana sebaiknya kamu menghitung kekuatan buktinya?",
+        "options": [
+          "Lebih kuat dari satu klaim, karena delapan orang sudah menyaringnya",
+          "Seperti satu klaim, karena pengulangannya tidak menambah bukti baru",
+          "Seperti delapan petunjuk lemah, yang kalau digabung menjadi cukup kuat",
+          "Lebih lemah dari satu klaim, karena tiap penyalinan mengurangi ketepatannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Di ruang gema, pengulangan dari banyak akun terasa seperti banyak bukti. Padahal itu satu gaung yang memantul dari berbagai arah. Jumlah orang yang meneruskan tidak sama dengan jumlah sumber yang terpisah.",
+        "evidence_quote": "Sepuluh orang yang mengulang satu sumber terlihat seperti sepuluh bukti terpisah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Studi Facebook oleh Bakshy, Messing, dan Adamic membuktikan algoritma tidak ikut mempersempit pandangan kita.\" Apa yang perlu diluruskan?",
+        "options": [
+          "Studi itu tetap menemukan penyaringan oleh algoritma, walau porsinya sering lebih kecil",
+          "Studi itu hanya meneliti siapa yang diikuti pengguna, tanpa membahas tautan yang mereka klik",
+          "Studi itu menyimpulkan bahwa algoritma menyaring lebih banyak daripada pilihan pengguna sendiri",
+          "Studi itu menemukan peran algoritma dan pilihan pengguna sama besar dalam menyaring pandangan"
+        ],
+        "answer_index": 0,
+        "explanation": "Temuannya: siapa yang kita ikuti dan tautan mana yang kita klik sering menyaring lebih banyak daripada algoritma. Lebih kecil tidak berarti nol. Kesimpulan yang jujur adalah manusia dan algoritma saling menguatkan.",
+        "evidence_quote": "Algoritma berpengaruh, walau tidak sendirian menjebak kita.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang pindah ke aplikasi yang menampilkan unggahan menurut urutan waktu, tanpa rekomendasi. Kebiasaannya tetap: ia mengikuti akun yang menyenangkan dan melewati tautan yang membuatnya tidak nyaman. Apa yang paling mungkin terjadi?",
+        "options": [
+          "Gelembung lamanya ikut pindah lewat riwayat tontonannya",
+          "Pandangan yang menantang tetap jarang ia temui",
+          "Gelembungnya menghilang setelah ia terbiasa dengan tampilan baru",
+          "Pandangan yang menantang muncul seimbang di berandanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Membuang mesin rekomendasi hanya mengangkat satu bagian dari sistem. Penyaringan oleh tangan sendiri masih berjalan lewat akun yang diikuti dan tautan yang dilewati. Karena itu menyalahkan mesin saja tidak cukup untuk membebaskan diri.",
+        "evidence_quote": "Algoritma memang mempersempit, tapi manusia mempersempit lebih dulu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bantahan atas sebuah hoaks sudah ramai di media, tetapi di grup WhatsApp keluarga besar hoaks itu masih dipercaya berminggu-minggu. Sifat grup tertutup mana yang paling menjelaskan hal ini?",
+        "options": [
+          "Pesan yang paling ramai ditanggapi dinaikkan ke atas, sehingga bantahan tenggelam",
+          "Pesan disaring menurut riwayat tiap pembaca, sehingga bantahan tersembunyi",
+          "Akun otomatis terus mengirim ulang hoaksnya, sehingga bantahan kalah jumlah",
+          "Kabar beredar di antara orang yang saling percaya, dan bantahan jarang ikut masuk"
+        ],
+        "answer_index": 3,
+        "explanation": "Grup tertutup jauh dari mata pemeriksa fakta dan sulit dijangkau koreksi. Ramainya bantahan di luar tidak menjamin ada yang membawanya ke dalam. Pilihan lain menggambarkan cara kerja beranda berekomendasi atau bot.",
+        "evidence_quote": "Hoaks beredar di antara orang-orang yang saling percaya, jauh dari mata pemeriksa fakta, dan bantahan jarang ikut masuk.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah klaim dibagikan sembilan ratus akun dalam satu jam. Belakangan diketahui sebagian besar akun itu otomatis. Kesan keliru apa yang terutama dibentuk oleh angka tersebut?",
+        "options": [
+          "Klaim itu datang dari orang-orang yang kamu kenal",
+          "Klaim itu berasal dari satu sumber yang sama",
+          "Klaim itu sudah lolos dari pemeriksaan fakta",
+          "Klaim itu mendapat perhatian luas dari banyak orang"
+        ],
+        "answer_index": 3,
+        "explanation": "Bot dan akun palsu membesarkan jangkauan secara artifisial. Klaim jadi tampak jauh lebih populer dan luas daripada kenyataannya. Angka berbagi saja tidak memberi tahu berapa manusia di belakangnya.",
+        "evidence_quote": "Ratusan akun otomatis membuat sebuah klaim tampak jauh lebih populer dan luas daripada kenyataannya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pengelola sebuah situs bisa membuat reportase selama seminggu atau mengarang judul heboh dalam satu jam. Dari sudut ekonomi perhatian, mengapa pilihan kedua menggoda secara keuangan?",
+        "options": [
+          "Modalnya kecil, sedangkan kunjungan yang datang tetap menghasilkan uang iklan",
+          "Pemasukannya lebih awet, sedangkan hasil reportase cepat kehilangan pembaca",
+          "Pemasukannya dibayar platform, yang memberi bonus untuk judul emosional",
+          "Modalnya kecil, sedangkan pembaca cepat lupa kalau isinya ternyata keliru"
+        ],
+        "answer_index": 0,
+        "explanation": "Hoaks murah diproduksi dan menghasilkan klik, dan kunjungan berarti pemasukan iklan. Yang diperjualbelikan adalah perhatian. Selama perhatian bisa diuangkan, insentif untuk membuat kebohongan yang menarik akan selalu ada.",
+        "evidence_quote": "judul yang menyentak menarik kunjungan, dan kunjungan berarti pemasukan iklan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_efek-pengaruh-berkelanjutan-kenapa-koreksi-sering-gagal.html": [
+      {
+        "question": "Sebuah kabar keliru tentang penyebab kemacetan sudah diralat. Reaksi mana yang menunjukkan efek pengaruh berkelanjutan?",
+        "options": [
+          "Seseorang setuju dengan ralatnya, lalu tetap memakai sebab yang lama saat bercerita",
+          "Seseorang menolak ralatnya karena tidak memercayai pihak yang membuat ralat itu",
+          "Seseorang makin yakin pada sebab yang lama karena merasa diserang oleh ralatnya",
+          "Seseorang belum membaca ralatnya, lalu meneruskan sebab yang lama kepada temannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Kunci efek ini adalah koreksi yang jelas dan sudah diterima, tetapi info salahnya masih dipakai untuk menyimpulkan. Orang yang menolak atau belum membaca ralat tidak memenuhi syarat itu. Orang yang makin yakin karena dikoreksi menggambarkan backfire effect.",
+        "evidence_quote": "bahkan setelah informasi itu dikoreksi dengan jelas dan kita menerima koreksinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru yakin satu ralat yang jelas akan membersihkan info salah dari ingatan muridnya. Apa yang lebih sering terjadi?",
+        "options": [
+          "Ralat itu mengganti jejak lama pada murid yang menyetujuinya",
+          "Ralat itu mengikis jejak lama sampai akhirnya hilang",
+          "Ralat itu menumpuk di atas jejak lama yang masih ada",
+          "Ralat itu memperkuat jejak lama, sehingga murid makin yakin"
+        ],
+        "answer_index": 2,
+        "explanation": "Koreksi jarang menghapus jejak info salah sampai bersih, dan persetujuan pun tidak menjaminnya. Itu tidak membuat koreksi sia-sia. Secara umum koreksi tetap menurunkan keyakinan pada info yang salah.",
+        "evidence_quote": "Koreksi jarang menghapus jejak info salah sampai bersih.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah ralat berbunyi, \"Listrik padam semalam tidak disebabkan gardu meledak.\" Isinya jelas dan orang menerimanya. Seminggu kemudian mereka masih menyebut gardu meledak. Bagaimana gagasan model mental menjelaskannya?",
+        "options": [
+          "Ceritanya terlalu rinci, lalu bagian yang diralat tertutup oleh rincian lain",
+          "Ceritanya kehilangan sebab, lalu bagian lama dipakai lagi untuk menambalnya",
+          "Ralatnya terasa menyerang, lalu orang berpegang pada cerita yang pertama",
+          "Ralatnya menghapus seluruh cerita, lalu orang menyusunnya dari awal lagi"
+        ],
+        "answer_index": 1,
+        "explanation": "Otak menyusun cerita utuh berisi sebab dan akibat. Ralat ini mencabut sebabnya, sementara padamnya listrik masih ada, jadi tersisa lubang. Selama belum ada penjelasan pengganti, versi lama yang utuh terasa lebih nyaman.",
+        "evidence_quote": "Ia mengisi lubang yang ditinggalkan koreksi, sederhananya karena belum ada penjelasan lain yang menggantikannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Isi sebuah poster sudah tepat: vaksin tidak menyebabkan autisme. Namun kalimat itu dicetak enam kali berturut-turut. Apa kelemahan cara penyajian ini?",
+        "options": [
+          "Kalimat sangkalan membuat pembaca tersinggung lalu bertahan pada mitosnya",
+          "Pengulangan bisa mengurangi perhatian sehingga faktanya cepat dilupakan",
+          "Kalimat yang pendek membuat pembaca mengira faktanya belum diteliti",
+          "Pengulangan bisa membuat kaitan vaksin dan autisme terasa makin akrab"
+        ],
+        "answer_index": 3,
+        "explanation": "Vaksin tidak menyebabkan autisme, dan fakta itu layak disampaikan. Yang perlu diperbaiki caranya: tiap pengulangan menaruh kedua kata berdampingan, dan otak sering menyamakan terasa akrab dengan terasa benar. Kalau ragu soal vaksin, bicarakan dengan dokter.",
+        "evidence_quote": "Setiap pengulangan membuat kaitan itu terasa makin akrab, dan otak sering menyamakan \"terasa akrab\" dengan \"terasa benar\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang relawan berhenti mengoreksi hoaks karena takut orang yang dikoreksi malah makin yakin. Tanggapan mana yang sesuai dengan bukti terbaru tentang backfire effect?",
+        "options": [
+          "Akibat seperti itu jarang, dan koreksi rata-rata menurunkan keyakinan yang salah",
+          "Akibat seperti itu jarang, tetapi koreksi rata-rata tidak mengubah keyakinan siapa pun",
+          "Akibat seperti itu umum, jadi koreksi cukup ditujukan kepada orang yang masih netral",
+          "Akibat seperti itu umum, tetapi hilang kalau mitosnya disebut berulang kali"
+        ],
+        "answer_index": 0,
+        "explanation": "Backfire effect jarang terjadi dan sulit direplikasi, sedangkan koreksi secara umum membantu. Jadi ketakutannya sendiri perlu dikoreksi. Tenaga relawan itu lebih baik dipakai untuk memikirkan cara agar koreksinya menempel.",
+        "evidence_quote": "Menyajikan fakta yang benar rata-rata menurunkan keyakinan pada info salah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beredar kabar keliru bahwa pasar kota ditutup. Kamu menulis koreksi untuk warga. Kalimat pembuka mana yang paling sesuai dengan prinsip debunking?",
+        "options": [
+          "Kabar penutupan pasar kota itu keliru dan sudah dibantah pengelolanya",
+          "Pasar kota buka seperti biasa, dari pukul enam pagi sampai lima sore",
+          "Banyak yang salah mengira pasar kota ditutup, padahal kenyataannya tidak",
+          "Penyebar kabar penutupan pasar kota diduga ingin mengambil keuntungan"
+        ],
+        "answer_index": 1,
+        "explanation": "Koreksi dibuka dengan fakta, supaya hal yang benar datang lebih dulu dan mudah diingat. Frasa \"banyak yang salah mengira\" berguna sebagai peringatan, tetapi tempatnya nanti, tepat sebelum mitos disebut. Motif penyebar juga menyusul di bagian penjelasan.",
+        "evidence_quote": "Fakta inilah yang akan mengisi lubang di model mental, jadi ia harus datang lebih dulu dan mudah diingat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah koreksi, frasa \"banyak yang salah mengira bahwa\" ditaruh tepat sebelum isi mitos disebut. Apa gunanya?",
+        "options": [
+          "Menunjukkan motif penyebarnya, sehingga pembaca tahu siapa yang diuntungkan",
+          "Memberi sebab pengganti, sehingga ceritanya kembali utuh di kepala pembaca",
+          "Membuat otak bersiap, sehingga isi mitosnya tidak terserap mentah-mentah",
+          "Membuat mitosnya menonjol, sehingga pembaca lebih mudah mengingat isinya"
+        ],
+        "answer_index": 2,
+        "explanation": "Peringatan memberi tanda bahwa yang datang berikutnya keliru. Tugasnya berbeda dari penjelasan alternatif, yang mengisi lubang dalam cerita, dan dari penjelasan motif. Ketiganya dipakai bersama, masing-masing di langkahnya sendiri.",
+        "evidence_quote": "Peringatan ini membuat otak bersiap, sehingga mitosnya tidak terserap begitu saja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah akun membantah pesan undian palsu dengan menempelkan cap merah bertulisan HOAKS di atas gambarnya. Tambahan mana yang paling memperkuat bantahan itu?",
+        "options": [
+          "Penjelasan letak tipuannya dan siapa yang meraup untung",
+          "Pernyataan tegas bahwa pesan itu sudah dipastikan bohong",
+          "Jumlah orang yang sudah menerima dan meneruskan pesan itu",
+          "Beberapa tangkapan layar pesan itu dari grup yang berbeda"
+        ],
+        "answer_index": 0,
+        "explanation": "Cap saja setara dengan berkata \"itu bohong\". Memahami bagaimana kekeliruannya bekerja jauh lebih kuat daripada sekadar diberi tahu bahwa sesuatu salah. Menambah tangkapan layar malah mengulang hoaksnya, padahal mitos cukup disebut sekali.",
+        "evidence_quote": "Memahami mekanisme kekeliruan jauh lebih kuat daripada sekadar diberi tahu \"itu salah\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tim voli desa dituduh kalah karena disuap, dan tuduhan itu terbukti keliru. Keempat keterangan berikut sesuai fakta. Mana yang paling mencegah warga kembali ke cerita lama?",
+        "options": [
+          "Tim menunjukkan catatan keuangannya kepada warga yang meragukan",
+          "Tim memaafkan orang yang pertama kali menyebarkan tuduhan itu",
+          "Tim dinyatakan bersih setelah panitia memeriksa tuduhan itu dua kali",
+          "Tim kalah karena tiga pemain intinya cedera sebelum babak akhir"
+        ],
+        "answer_index": 3,
+        "explanation": "Setelah tuduhan suap dicabut, orang masih punya pertanyaan: lalu kenapa kalah? Sebab yang benar mengisi lubang itu dan membuat cerita utuh lagi. Hasil pemeriksaan memang menguatkan bantahan, tetapi kekalahannya tetap tanpa penjelasan.",
+        "evidence_quote": "Setelah mencabut sebab yang salah, sediakan sebab yang benar.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Empat kegiatan berikut dilakukan pengurus kampung untuk menghadapi hoaks tentang pembagian bantuan. Mana yang termasuk prebunking?",
+        "options": [
+          "Menaruh fakta yang benar di baris pertama setiap pengumuman ralat",
+          "Menulis \"kabar berikut ini keliru\" tepat sebelum mengutip hoaks yang beredar",
+          "Menyiapkan tim yang membalas hoaks dalam hitungan menit setelah beredar",
+          "Melatih warga mengenali kabar tipuan sebelum musim bantuan tiba"
+        ],
+        "answer_index": 3,
+        "explanation": "Prebunking membangun daya tahan sebelum orang telanjur percaya. Tiga kegiatan lain berguna, tetapi semuanya bagian dari mengoreksi hoaks yang sudah beredar, termasuk yang dilakukan sangat cepat. Koreksi seperti itu cenderung masih menyisakan jejak.",
+        "evidence_quote": "kita membangun daya tahan lebih awal, supaya hoaks tidak mudah menempel sejak awal",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_literasi-digital-dan-berpikir-kritis.html": [
+      {
+        "question": "Seorang penggemar mendapat kabar konser band favoritnya ditambah sehari. Penulis, bukti, dan motif kabar itu sudah ia periksa dan masih samar, tetapi ia tetap yakin. Pertanyaan harian mana yang belum ia ajukan?",
+        "options": [
+          "Apakah aku yakin karena kabar ini sesuai harapanku?",
+          "Apakah pengunggahnya pernah memberi kabar yang keliru?",
+          "Apakah ada surat atau saksi yang menguatkan kabar ini?",
+          "Apakah ada yang untung kalau kabar ini terus menyebar?"
+        ],
+        "answer_index": 0,
+        "explanation": "Tiga pertanyaan lain memeriksa sumber, bukti, dan motif, yaitu hal di luar dirinya. Yang tersisa adalah memeriksa alasannya sendiri untuk percaya. Pertanyaan ini paling sulit dan paling penting, karena kita paling gampang ditipu kabar yang kita harap benar.",
+        "evidence_quote": "Pertanyaan terakhir yang paling sulit dan paling penting.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang mendukung kubu politik yang berlawanan, dan keduanya terbiasa berpikir analitis. Berdasarkan penelitian Pennycook dan Rand (2019), bagaimana kemampuan mereka membedakan berita benar dari palsu?",
+        "options": [
+          "Keduanya cenderung lebih baik hanya saat menilai berita tentang kubu lawan",
+          "Keduanya setara dengan orang lain, karena keberpihakan menutup kelebihannya",
+          "Salah satunya cenderung lebih baik, tergantung kubu mana yang ia dukung",
+          "Keduanya cenderung lebih baik, apa pun kubu politik yang mereka dukung"
+        ],
+        "answer_index": 3,
+        "explanation": "Kebiasaan berpikir analitis berkaitan dengan kemampuan membedakan yang lebih baik, dan ini berlaku lintas pandangan politik. Artinya, kebiasaan berhenti dan memeriksa sering lebih menentukan daripada kubu yang dibela.",
+        "evidence_quote": "orang yang lebih terbiasa berpikir analitis lebih baik membedakan berita benar dari palsu, dan ini berlaku lintas pandangan politik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mendarat di situs sebuah lembaga riset yang belum pernah kamu dengar. Apa yang akan dilakukan pemeriksa fakta profesional lebih dulu?",
+        "options": [
+          "Membaca halaman profilnya untuk mengetahui pengurus dan pendananya",
+          "Membuka tab baru dan mencari apa kata pihak lain tentang lembaga itu",
+          "Memeriksa apakah artikelnya memuat data, grafik, dan daftar pustaka",
+          "Membaca beberapa artikel lain di situs itu untuk menilai mutunya"
+        ],
+        "answer_index": 1,
+        "explanation": "Inilah membaca lateral: keluar dulu, cari sudut pandang lain, baru kembali menilai. Halaman profil, daftar pustaka, dan artikel lain masih berada di dalam situs yang sama. Membacanya berarti menilai lembaga itu dari keterangan yang ia tulis sendiri.",
+        "evidence_quote": "Begitu mendarat di sebuah halaman, mereka langsung membuka tab baru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa memercayai sebuah situs setelah melihat desainnya rapi, logonya lengkap, dan bahasanya resmi. Apa kelemahan mendasar cara menilai ini?",
+        "options": [
+          "Situs abal-abal pun bisa menampilkan ciri-ciri itu",
+          "Ciri-ciri itu baru berarti kalau isinya dibaca tuntas",
+          "Ciri-ciri itu menandakan situsnya dibuat untuk menipu",
+          "Hanya ahli desain yang bisa menilai ciri-ciri itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Tampilan yang meyakinkan adalah bagian yang paling gampang dipalsukan. Situs abal-abal bahkan bisa terlihat lebih profesional daripada situs kampus. Membaca halaman itu sampai tuntas belum menolong, karena kamu masih membaca vertikal, terjebak di dalam halaman yang sama.",
+        "evidence_quote": "tampilan meyakinkan itulah yang paling gampang dipalsukan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah unggahan memuat satu kalimat kutipan seorang pelatih yang terdengar kasar. Tindakan mana yang menjalankan gerakan Trace dalam metode SIFT?",
+        "options": [
+          "Memeriksa siapa pemilik akun yang mengunggah kutipan itu",
+          "Mencari media tepercaya lain yang juga memberitakan ucapan itu",
+          "Mencari rekaman wawancara lengkap tempat kalimat itu diucapkan",
+          "Menahan diri dari membagikannya sampai rasa kesalmu mereda"
+        ],
+        "answer_index": 2,
+        "explanation": "Trace berarti melacak kutipan, foto, video, atau angka sampai ke konteks aslinya. Mencari media lain termasuk Find better coverage, memeriksa pemilik akun termasuk Investigate the source, dan menahan diri termasuk Stop.",
+        "evidence_quote": "Kutipan, foto, video, angka: telusuri sampai ke konteks aslinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kiriman di grup menyebut bandara kotamu ditutup total sejak pagi. Kamu mencari di berbagai media dan tidak menemukan liputannya. Kesimpulan sementara mana yang paling tepat?",
+        "options": [
+          "Kabarnya masih netral, karena sepinya liputan belum memberi petunjuk apa pun",
+          "Kabarnya tergantung pengirimnya, karena liputan media sering terlambat",
+          "Kabarnya patut diragukan, karena peristiwa sebesar itu mestinya diliput",
+          "Kabarnya bisa diteruskan dengan catatan, karena media mungkin belum sempat menulis"
+        ],
+        "answer_index": 2,
+        "explanation": "Kalau klaimnya penting, media tepercaya lain mestinya ikut memberitakan. Sepinya liputan adalah tanda tanya besar, jadi ia sudah memberi petunjuk. Meneruskan dengan catatan tetap menyebarkan kabar yang belum kamu pastikan.",
+        "evidence_quote": "Cari. Kalau sepi, itu tanda tanya besar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah melacak asal sebuah foto, temanmu kembali ragu pada akun pengunggahnya. Bagaimana ia sebaiknya memakai metode SIFT?",
+        "options": [
+          "Berhenti di situ, karena Trace menggantikan hasil sebelumnya",
+          "Mengulang dari Stop, karena keempat gerakan harus berurutan",
+          "Kembali menyelidiki akunnya, asalkan foto aslinya belum ketemu",
+          "Kembali menyelidiki akunnya, karena tiap gerakan bisa diulang"
+        ],
+        "answer_index": 3,
+        "explanation": "Urutan SIFT longgar. Setiap gerakan bisa dipakai lagi kapan saja keraguan muncul, jadi tidak ada syarat harus mulai dari awal. Menemukan foto asli pun tidak menutup pertanyaan tentang siapa yang mengunggahnya.",
+        "evidence_quote": "Urutannya longgar, dan setiap gerakan bisa kamu ulang kapan saja kamu merasa ragu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu mencari sebuah pertanyaan di internet dan hasil teratas langsung memberi jawaban tegas. Mengapa click restraint menyarankanmu menahan diri dulu?",
+        "options": [
+          "Hasil yang lebih bawah umumnya lebih akurat karena tidak mengejar pembaca",
+          "Posisi teratas bisa didapat karena banyak diklik atau pintar mengejar algoritma",
+          "Posisi teratas umumnya diisi situs baru yang isinya belum sempat diperiksa",
+          "Hasil disusun menurut waktu terbit, sehingga yang teratas belum tentu lengkap"
+        ],
+        "answer_index": 1,
+        "explanation": "Urutan hasil pencarian tidak sama dengan urutan kebenaran. Karena itu beri jeda, bandingkan beberapa hasil teratas, dan baca isinya sampai habis. Hasil yang lebih bawah juga tidak otomatis lebih akurat.",
+        "evidence_quote": "Hasil pencarian teratas belum tentu paling benar, cuma paling banyak diklik atau paling pintar mengejar algoritma.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pesan diakhiri dengan kalimat \"Sebarkan sebelum dihapus!\". Bagaimana kalimat itu paling tepat dibaca?",
+        "options": [
+          "Sebagai tanda bahaya, asalkan pengirimnya orang yang tidak kamu kenal",
+          "Sebagai sinyal berhenti, karena desakannya memotong waktu berpikir",
+          "Sebagai petunjuk penting, karena isi yang terancam dihapus biasanya sensitif",
+          "Sebagai alasan menyimpan, karena bukti aslinya bisa hilang kapan saja"
+        ],
+        "answer_index": 1,
+        "explanation": "Desakan untuk cepat menyebarkan adalah teknik menekan. Ancaman akan dihapus tidak menambah bukti bagi isinya. Pengirim yang kamu kenal pun bisa ikut menjadi korban, jadi kedekatan tidak menghapus sinyal ini.",
+        "evidence_quote": "adalah teknik menekan supaya kamu tidak sempat berpikir",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang kerabat meneruskan pesan panjang dengan banyak rincian, tetapi tanpa nama media, tanggal, atau tautan. Status mana yang paling pas untuk pesan itu?",
+        "options": [
+          "Sudah pasti palsu, karena kabar yang benar mencantumkan tautannya",
+          "Cukup tepercaya, karena kerabat biasanya memeriksa lebih dulu",
+          "Belum terverifikasi, walau rinciannya banyak dan pengirimnya dekat",
+          "Cukup tepercaya, karena rincian sebanyak itu sulit dikarang orang"
+        ],
+        "answer_index": 2,
+        "explanation": "Tanpa nama media, tanggal, atau tautan, tidak ada yang bisa dicek, jadi statusnya belum terverifikasi. Itu belum membuktikan pesannya palsu. Banyaknya rincian dan kedekatan pengirim juga tidak menggantikan sumber yang jelas.",
+        "evidence_quote": "Kalau tidak ada nama media, tanggal, atau tautan yang bisa dicek, anggap itu belum terverifikasi.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_verifikasi-fakta-dan-inokulasi-membangun-ketahanan.html": [
+      {
+        "question": "Sebuah foto tanah longsor disebut terjadi pagi ini. Kamu mengunggahnya ke reverse image search dan mendapat puluhan hasil. Keterangan mana yang paling menentukan untuk menguji klaim itu?",
+        "options": [
+          "Kemiripan suasananya dengan foto longsor yang lain",
+          "Jumlah situs yang sudah memuat gambar yang sama",
+          "Situs yang memuat gambar dengan mutu paling tajam",
+          "Tanggal kemunculan gambar itu yang paling awal"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalau foto kejadian hari ini sudah beredar bertahun-tahun lalu, klaimnya gugur. Banyaknya situs yang memuat gambar tidak memberi tahu kapan kejadiannya, karena foto lama pun bisa dicabut dari konteksnya dan dipakai ulang.",
+        "evidence_quote": "lalu cermati tanggal kemunculan paling awal",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah video membuatmu sangat marah. Gerak mulut dan tepi wajahnya tampak mulus, tetapi pengunggah pertamanya tidak bisa dilacak. Sikap mana yang paling tepat?",
+        "options": [
+          "Membagikannya dengan catatan, karena sumbernya masih dicari",
+          "Menahan diri dulu, karena sumber aslinya masih kabur",
+          "Menilainya cukup aman, karena gerak mulut dan tepi wajah sudah diperiksa",
+          "Menahan diri sampai banyak orang membagikannya, karena itu tanda asli"
+        ],
+        "answer_index": 1,
+        "explanation": "Kejanggalan wajah hanya satu dari beberapa hal yang dicek, selain tanggal, lokasi, dan sumber asli. Emosi kuat bertemu sumber yang kabur adalah alasan untuk menahan diri. Ramainya pembagian tidak menunjukkan siapa pengunggah pertamanya, dan membagikan dengan catatan tetap menyebarkannya.",
+        "evidence_quote": "Kalau sebuah video memicu emosi kuat tapi sumber aslinya kabur, itu justru alasan untuk menahan diri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Alamat sebuah tautan diawali nama media terkenal, lalu disusul rangkaian kata yang panjang dan akhiran yang asing. Tampilan halamannya persis media itu. Penilaian mana yang paling tepat?",
+        "options": [
+          "Mencurigakan kalau tautannya dipendekkan, sedangkan alamat panjang terbilang aman",
+          "Wajar, karena tampilan halamannya sudah cocok dengan media itu",
+          "Mencurigakan, karena nama media bisa ditempelkan oleh situs penyamar",
+          "Wajar, karena nama medianya tertulis jelas di bagian awal alamat"
+        ],
+        "answer_index": 2,
+        "explanation": "Banyak hoaks disebar lewat situs yang menyamar jadi media resmi. Subdomain panjang yang berpura-pura jadi merek terkenal dan akhiran aneh adalah tanda bahaya. Tautan pendek yang menyembunyikan alamat memang patut dicurigai, tetapi alamat panjang pun bisa menipu.",
+        "evidence_quote": "subdomain panjang yang berpura-pura jadi merek terkenal adalah tanda bahaya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang membagikan kabar aneh yang lucu. Ketika ditanya, ia langsung bisa menilai bahwa kabar itu mungkin palsu. Bagaimana riset Pennycook dan rekan-rekannya (2021) menjelaskan tindakannya?",
+        "options": [
+          "Ia ingin menunjukkan keberpihakan pada kelompoknya",
+          "Saat membagikan, ia percaya isinya, lalu berubah pikiran",
+          "Saat membagikan, perhatiannya tertuju ke hal selain akurasi",
+          "Ia belum mampu membedakan kabar yang benar dari yang palsu"
+        ],
+        "answer_index": 2,
+        "explanation": "Media sosial mendorong orang memikirkan apakah sesuatu lucu atau akan disukai, sehingga soal akurasi lupa ditanyakan. Orang ini mampu menilai begitu diajak memikirkannya. Itu sebabnya dorongan akurasi yang sederhana sudah bisa memperbaiki kualitas yang dibagikan.",
+        "evidence_quote": "banyak orang menyebarkan misinformasi karena perhatian mereka teralih",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah poster hanya berbunyi, \"Hati-hati, minggu ini akan ada yang mencoba memanipulasimu.\" Dilihat dari inokulasi psikologis, komponen apa yang belum ada?",
+        "options": [
+          "Koreksi atas keyakinan keliru yang sudah terbentuk",
+          "Contoh kecil teknik manipulasi beserta bantahannya",
+          "Pemberitahuan bahwa pembaca bisa menjadi sasaran",
+          "Ajakan memikirkan akurasi sebelum membagikan"
+        ],
+        "answer_index": 1,
+        "explanation": "Inokulasi punya dua komponen: peringatan dan paparan dosis lemah. Poster itu baru memberi peringatan. Ajakan memikirkan akurasi termasuk accuracy nudge, sedangkan mengoreksi keyakinan yang sudah terbentuk termasuk debunking.",
+        "evidence_quote": "Kamu ditunjukkan contoh kecil teknik manipulasi berikut bantahannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kelas A menghafal bantahan atas dua puluh hoaks. Kelas B mempelajari enam teknik manipulasi. Bulan depan muncul hoaks bertopik baru. Kelas mana yang lebih siap, dan mengapa?",
+        "options": [
+          "Keduanya setara, karena hoaks baru menuntut bantahan baru dari kedua kelas",
+          "Kelas A, karena dua puluh contoh memberi lebih banyak bahan untuk dibandingkan",
+          "Kelas B, karena tekniknya bisa dikenali di topik yang belum pernah mereka bahas",
+          "Kelas B, karena mereka sudah bisa menebak klaim apa yang akan muncul berikutnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Hoaks baru terbit tiap hari, jadi hafalan klaim tidak akan pernah selesai. Teknik di baliknya bisa berulang di topik apa pun. Bekal Kelas B adalah kemampuan mengenali pola, dan itu tidak sama dengan menebak isi hoaks berikutnya.",
+        "evidence_quote": "Sekali paham polanya, kamu bisa mengenalinya di topik apa pun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah iklan suplemen mengutip guru besar teknik bangunan yang menyatakan produk itu aman bagi segala usia. Gelarnya asli. Bagaimana kutipan itu paling tepat dinilai?",
+        "options": [
+          "Pakar palsu, karena keahliannya tidak terkait dengan suplemen",
+          "Kutipan yang sah, karena gelar guru besarnya bisa dibuktikan",
+          "Dikotomi palsu, karena pilihannya hanya aman atau berbahaya",
+          "Serangan pribadi, karena yang ditonjolkan orangnya, tanpa isinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Pakar palsu berarti sosoknya terdengar berwibawa, tetapi tak punya keahlian terkait. Gelar yang asli di bidang lain tidak mengubahnya, jadi kutipan ini tidak membuktikan suplemen itu aman. Soal keamanan suplemen, tanyakan kepada dokter atau apoteker.",
+        "evidence_quote": "Mengutip sosok yang terdengar berwibawa padahal tak punya keahlian terkait.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengklaim panitia lomba diam-diam mengatur pemenang. Saat dimintai bukti, ia menjawab, \"Kalau buktinya gampang ditemukan, berarti mereka kurang lihai.\" Ciri teknik manipulasi mana yang tampak?",
+        "options": [
+          "Ketiadaan bukti dipakai untuk menguatkan klaimnya",
+          "Kenyataan dipersempit menjadi dua pilihan ekstrem",
+          "Penanya diserang supaya permintaan buktinya terabaikan",
+          "Masalah yang rumit ditimpakan pada satu kelompok"
+        ],
+        "answer_index": 0,
+        "explanation": "Ini ciri teori konspirasi: segalanya dijelaskan sebagai rencana rahasia, dan tidak adanya bukti dianggap tanda penutupan yang rapi. Panitia memang dituduh, tetapi inti jawabannya terletak pada cara ia memperlakukan bukti yang tidak ada.",
+        "evidence_quote": "menganggap ketiadaan bukti sebagai bukti bahwa \"penutupannya rapi\"",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam gim Bad News, pemain berperan sebagai penyebar hoaks. Mengapa pengalaman itu bisa membuat pemain lebih tahan terhadap hoaks sungguhan?",
+        "options": [
+          "Ia menghafal klaim palsu di gim, lalu mengenalinya saat klaim itu muncul lagi",
+          "Ia merasa bersalah setelah bermain, lalu lebih jujur saat membagikan kabar",
+          "Ia melihat kelompok mana yang menyebar hoaks, lalu lebih waspada pada mereka",
+          "Ia merasakan cara kerja triknya, lalu lebih jeli mengenalinya di luar gim"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemain mempraktikkan teknik manipulasi dalam dosis aman, mirip versi lemah patogen dalam vaksin. Yang dilatih adalah kemampuan mengenali manipulasi, sehingga efeknya bekerja lintas ideologi. Hafalan klaim atau kecurigaan pada kelompok tertentu tidak punya jangkauan seperti itu.",
+        "evidence_quote": "Dengan merasakan cara kerjanya dari \"sisi dalam\", pemain jadi lebih jeli mengenali trik yang sama di dunia nyata.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di grup pertemanan, seseorang mengoreksi hoaks dengan fakta yang tepat, sambil mengungkit kiriman keliru pengirimnya yang dulu-dulu. Pengirimnya malah sibuk membela diri. Perbaikan mana yang paling mengena?",
+        "options": [
+          "Menyerahkan koreksinya kepada platform supaya terasa lebih netral",
+          "Menunda koreksi sampai anggota lain ikut menegur pengirimnya",
+          "Menambah bukti sampai pengirimnya kehabisan alasan untuk membantah",
+          "Menyampaikan fakta yang sama tanpa menyudutkan pengirimnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Faktanya sudah tepat, jadi menambah bukti tidak menyentuh masalahnya. Di lapis sosial, cara mengoreksi sama pentingnya dengan koreksinya, karena menyerang orang hanya membuatnya makin defensif.",
+        "evidence_quote": "cara kita mengoreksi sama pentingnya dengan koreksinya, karena menyerang orang hanya membuatnya makin defensif",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1457 @@
+{
+  "book": "elastisitas-harga-permintaan-dan-penawaran",
+  "chapters": {
+    "content/01_pengantar-konsep-elastisitas-dalam-ekonomi.html": [
+      {
+        "question": "Seorang penjual sudah tahu bahwa pembelian berkurang ketika harga naik. Informasi baru apa yang ia peroleh dari elastisitas?",
+        "options": [
+          "Seberapa jauh pembelian menyusut saat harga naik",
+          "Pada harga berapa pasar mencapai keseimbangan",
+          "Ke arah mana pembelian bergerak saat harga turun",
+          "Mengapa tiap pembeli memutuskan berhenti membeli"
+        ],
+        "answer_index": 0,
+        "explanation": "Arah perubahan sudah diketahui dari aturan bahwa harga naik membuat permintaan turun. Elastisitas menambahkan ukuran besarnya perubahan itu. Arah saat harga turun masih termasuk soal arah, jadi belum menjawab soal besaran.",
+        "evidence_quote": "kita perlu tahu **seberapa besar** penurunan tersebut",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah toko menaikkan harga payung, lalu mencatat perubahan penjualannya. Bagaimana cara menyusun elastisitas dari catatan itu?",
+        "options": [
+          "Persentase perubahan harga dibagi persentase perubahan penjualan",
+          "Persentase perubahan penjualan dibagi persentase perubahan harga",
+          "Selisih unit yang terjual dibagi selisih harga dalam rupiah",
+          "Persentase perubahan penjualan dikurangi persentase perubahan harga"
+        ],
+        "answer_index": 1,
+        "explanation": "Respons ditempatkan di atas dan stimulus di bawah. Di sini harga adalah stimulus, sedangkan penjualan adalah respons. Jika posisinya terbalik, angka itu tidak lagi menunjukkan kepekaan penjualan terhadap harga.",
+        "evidence_quote": "\\text{Elastisitas} = \\frac{\\% \\text{ Perubahan Variabel Terikat (Respons)}}{\\% \\text{ Perubahan Variabel Bebas (Stimulus)}}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga sebuah mobil naik Rp20 juta, sedangkan harga sebungkus permen naik Rp200. Bagaimana cara membandingkan kepekaan pembeli kedua barang itu?",
+        "options": [
+          "Bandingkan tambahan uang yang harus dibayar pembeli keduanya",
+          "Bandingkan jumlah unit yang batal dibeli dari masing-masing barang",
+          "Pilih kenaikan harga dalam rupiah yang sama besar untuk keduanya",
+          "Ubah kenaikan harga dan perubahan pembelian menjadi persentase"
+        ],
+        "answer_index": 3,
+        "explanation": "Persentase membuat barang dengan skala harga yang sangat berbeda bisa dibandingkan. Kenaikan rupiah yang sama besar akan berarti lain bagi permen dan bagi mobil.",
+        "evidence_quote": "Ukurannya memakai persentase agar hal yang berbeda bisa dibandingkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga barang M naik 40% dan pembeliannya turun 3%. Harga barang N naik 5% dan pembeliannya turun 20%. Mana yang mirip karet gelang?",
+        "options": [
+          "M, karena harganya ditarik jauh lebih kuat daripada harga N",
+          "M, karena pembeliannya hampir sama seperti sebelum ditarik",
+          "N, karena harganya hampir tidak bergeser dari harga semula",
+          "N, karena tarikan kecil membuat pembeliannya menyusut tajam"
+        ],
+        "answer_index": 3,
+        "explanation": "Kelenturan dilihat dari besarnya respons dibandingkan dengan tarikannya. Barang N bereaksi kuat pada kenaikan kecil. Barang M ditarik kuat tetapi hampir tidak berubah, jadi ia lebih mirip kawat besi.",
+        "evidence_quote": "Sedikit saja harga ditarik ke atas (naik), jumlah permintaan akan menyusut dengan drastis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer yakin kenaikan harga 5% akan menambah pendapatan karena setiap unit terjual lebih mahal. Apa yang belum ia perhitungkan?",
+        "options": [
+          "Banyaknya barang yang masih tersedia untuk dijual",
+          "Besarnya biaya produksi setelah harga itu dinaikkan",
+          "Banyaknya pelanggan yang pergi akibat kenaikan itu",
+          "Lamanya waktu sampai pelanggan menyadari harga baru"
+        ],
+        "answer_index": 2,
+        "explanation": "Pendapatan bisa naik karena harga lebih mahal, tetapi bisa juga turun karena pelanggan kabur. Hasil akhirnya bergantung pada kepekaan pelanggan terhadap harga. Biaya produksi tidak ikut menentukan jumlah pendapatan dari penjualan.",
+        "evidence_quote": "apakah total pendapatan saya akan naik karena harga lebih mahal, atau justru turun karena pelanggan saya kabur?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemerintah menimbang cukai untuk dua barang: satu punya banyak pengganti, satu lagi bersifat adiktif. Mana yang lebih menjanjikan bagi penerimaan negara?",
+        "options": [
+          "Barang adiktif, karena pembelinya cepat berhenti saat harganya naik",
+          "Barang adiktif, karena pembeliannya bertahan meski harganya naik",
+          "Barang yang banyak penggantinya, karena pembelinya bisa memilih harga",
+          "Barang yang banyak penggantinya, karena penjualannya cepat bereaksi"
+        ],
+        "answer_index": 1,
+        "explanation": "Cukai menghasilkan penerimaan selama barangnya tetap dibeli. Permintaan barang adiktif seperti rokok bersifat inelastis, sehingga penjualannya tidak banyak menyusut. Pada barang yang banyak penggantinya, pembeli mudah pindah ke barang lain.",
+        "evidence_quote": "Meskipun harga naik karena pajak, orang masih akan membelinya, sehingga pendapatan negara dari pajak meningkat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bencana alam mengganggu pasokan sebuah barang. Pertanyaan mana yang bisa dibantu jawabannya oleh elastisitas?",
+        "options": [
+          "Seberapa kuat pasar bergerak akibat gangguan itu",
+          "Berapa kerugian yang ditanggung produsen barang itu",
+          "Apa penyebab pasar keluar dari keseimbangannya",
+          "Kapan pasokan barang itu akan kembali seperti semula"
+        ],
+        "answer_index": 0,
+        "explanation": "Elastisitas mengukur besarnya respons, jadi ia membantu memperkirakan seberapa besar pasar bereaksi setelah guncangan. Penyebab guncangan dan waktu pemulihannya perlu dijawab dengan informasi lain.",
+        "evidence_quote": "Elastisitas membantu kita memprediksi seberapa besar pasar akan bereaksi setelah terjadi guncangan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga garam naik 50%, tetapi sebuah keluarga tetap membeli sebanyak biasa. Gabungan ciri mana yang menjelaskan hal ini?",
+        "options": [
+          "Penggantinya banyak dan porsinya besar dalam anggaran",
+          "Penggantinya banyak dan porsinya kecil dalam anggaran",
+          "Penggantinya sedikit dan porsinya kecil dalam anggaran",
+          "Penggantinya sedikit dan porsinya besar dalam anggaran"
+        ],
+        "answer_index": 2,
+        "explanation": "Keluarga itu sulit mencari pengganti garam, dan tambahan biayanya kecil dalam belanja sebulan. Dua hal ini membuat permintaan garam inelastis. Porsi anggaran yang besar justru membuat kenaikan harga lebih terasa.",
+        "evidence_quote": "Garam tidak punya banyak substitusi dan hanya menyerap sebagian kecil anggaran bulanan kamu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu merek sereal cokelat menaikkan harga 20% dan kehilangan banyak pembeli. Penjualan sereal cokelat dari semua merek hampir tetap. Apa penjelasannya?",
+        "options": [
+          "Pembeli menganggap sereal cokelat sebagai barang mewah",
+          "Pembeli memilih kemasan lebih kecil dari merek itu",
+          "Pembeli mendapatkan produk serupa dari merek lain",
+          "Pembeli menunda membeli sereal sampai harganya turun"
+        ],
+        "answer_index": 2,
+        "explanation": "Kepekaan yang tinggi di sini melekat pada satu merek. Pembeli menoleh ke merek lain yang lebih murah di rak yang sama, sehingga jumlah seluruhnya hampir tetap. Jika pembeli menunda belanja, penjualan semua merek akan ikut turun.",
+        "evidence_quote": "konsumen akan langsung menoleh ke Merek Y atau Z yang lebih murah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Permintaan barang R inelastis, sedangkan barang S elastis. Pemilik toko ingin menutup biaya operasional tanpa kehilangan pelanggan. Apa langkah yang cocok?",
+        "options": [
+          "Adakan promo untuk R dan S secara bersamaan",
+          "Naikkan harga R dan S dengan persentase sama",
+          "Naikkan harga S dan adakan promo untuk R",
+          "Naikkan harga R dan adakan promo untuk S"
+        ],
+        "answer_index": 3,
+        "explanation": "Pembeli barang R cenderung bertahan ketika harganya naik, jadi kenaikan di sana bisa menutup biaya. Barang S perlu ditangani hati-hati karena pembelinya mudah pergi. Menaikkan keduanya sama besar mengabaikan perbedaan kepekaan itu.",
+        "evidence_quote": "Mereka bisa menaikkan harga barang inelastis untuk menutupi biaya operasional",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_mekanisme-elastisitas-harga-permintaan.html": [
+      {
+        "question": "Harga daging naik. Sebuah keluarga tetap memilih daging yang sama, tetapi membeli lebih sedikit karena uang belanjanya tidak lagi cukup. Mekanisme apa yang bekerja?",
+        "options": [
+          "Efek substitusi, karena mereka mengurangi jumlah belanja",
+          "Efek substitusi, karena mereka mencari harga lebih rendah",
+          "Efek pendapatan, karena daya beli uang mereka menurun",
+          "Efek pendapatan, karena jumlah gaji mereka berkurang"
+        ],
+        "answer_index": 2,
+        "explanation": "Gaji keluarga itu tetap, tetapi uang yang sama kini mendapat barang lebih sedikit. Itulah turunnya pendapatan riil. Efek substitusi terjadi ketika orang pindah ke barang lain yang fungsinya sama, dan keluarga ini tidak pindah.",
+        "evidence_quote": "Kenaikan harga secara tidak langsung mengurangi \"daya beli\" atau pendapatan riil konsumen.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Harga suatu barang naik, tetapi efek substitusinya nyaris tidak terasa. Keadaan apa yang paling cocok dengan pengamatan ini?",
+        "options": [
+          "Barang itu dijual oleh banyak merek dengan fungsi sama",
+          "Barang itu menyita bagian besar dari gaji para pembelinya",
+          "Barang itu satu-satunya yang memenuhi kebutuhan pembelinya",
+          "Barang lain yang serupa dijual dengan harga lebih murah"
+        ],
+        "answer_index": 2,
+        "explanation": "Efek substitusi bekerja ketika konsumen menemukan barang lain dengan fungsi sama dan harga lebih rendah. Tanpa pilihan itu, tidak ada tempat untuk lari. Besarnya porsi gaji berkaitan dengan efek pendapatan.",
+        "evidence_quote": "Jika **tidak ada alternatif**, seperti bensin untuk kendaraan, maka permintaan cenderung **inelastis**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga permen di warung naik 50%, tetapi pembelinya hampir tidak bereaksi. Dilihat dari efek pendapatan, apa penjelasannya?",
+        "options": [
+          "Pengeluaran untuk permen tetap kecil dibanding gaji",
+          "Kenaikan di bawah 100% belum mengubah daya beli",
+          "Permen termasuk barang yang tidak punya alternatif",
+          "Pendapatan riil pembeli ikut naik bersama harga"
+        ],
+        "answer_index": 0,
+        "explanation": "Barang yang sangat murah hampir tidak menggerus daya beli, sehingga kenaikan persentase yang besar pun bisa tidak disadari. Kenaikan 50% pada sewa rumah akan terasa jauh lebih berat karena porsinya dalam gaji besar.",
+        "evidence_quote": "kenaikan harga 50% mungkin tidak akan disadari oleh konsumen",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga tiket bioskop naik 8% dan jumlah tiket yang dibeli turun 12%. Berapa nilai mutlak elastisitasnya, dan apa artinya?",
+        "options": [
+          "1,5, konsumen kurang sensitif",
+          "4, konsumen sangat sensitif",
+          "0,67, konsumen kurang sensitif",
+          "1,5, konsumen sangat sensitif"
+        ],
+        "answer_index": 3,
+        "explanation": "Persentase perubahan jumlah dibagi persentase perubahan harga menghasilkan 12 ÷ 8 = 1,5. Nilai di atas 1 berarti konsumen sangat sensitif. Angka 0,67 muncul jika pembagiannya terbalik, dan angka 4 muncul jika kedua persentase dikurangkan.",
+        "evidence_quote": "Jika nilai mutlak hasil hitungnya **lebih besar dari 1**, artinya konsumen sangat sensitif (Elastis).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga bensin naik 30%. Konsumsinya turun 2% pada minggu pertama, lalu turun jauh lebih banyak setelah setahun. Apa yang membedakan kedua masa itu?",
+        "options": [
+          "Orang baru merasakan daya belinya turun setelah setahun",
+          "Orang baru menyadari besarnya kenaikan harga itu",
+          "Orang sudah tidak perlu bekerja atau mengantar anak",
+          "Orang sudah sempat beralih ke cara bepergian lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada minggu pertama orang belum punya pilihan transportasi instan. Seiring waktu, mereka bisa memakai kendaraan umum, motor listrik, atau berbagi tumpangan. Kebutuhan bepergiannya tetap ada, hanya caranya yang berubah.",
+        "evidence_quote": "Ada yang mulai membeli motor listrik, ada yang beralih ke transportasi umum (MRT/Busway), atau melakukan *carpooling*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hasil hitung elastisitas permintaan sebuah barang adalah −2,5. Temanmu menyebutnya inelastis karena angkanya di bawah 1. Apa kekeliruannya?",
+        "options": [
+          "Ia membandingkan dengan 1 sebelum mengambil nilai mutlaknya",
+          "Ia salah membagi, karena hasil elastisitas harus lebih dari 0",
+          "Ia tertukar, karena nilai mutlak di atas 1 berarti inelastis",
+          "Ia memakai batas 1, padahal batas untuk angka negatif adalah 0"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang dibandingkan dengan 1 adalah nilai mutlaknya, yaitu 2,5. Karena lebih besar dari 1, permintaannya elastis. Tanda negatif tidak menunjukkan bahwa responsnya kecil.",
+        "evidence_quote": "Jika nilai mutlak hasil hitungnya **lebih kecil dari 1**, artinya konsumen kurang sensitif (Inelastis).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah merek sampo rutin beriklan untuk membangun kesetiaan pembeli. Jika tujuannya tercapai, apa yang terjadi pada nilai mutlak elastisitas permintaannya?",
+        "options": [
+          "Tetap, karena iklan tidak mengubah harga jualnya",
+          "Mengecil, karena pembeli kurang peka pada harga",
+          "Membesar, karena mereknya makin mudah dikenali",
+          "Membesar, karena pembelinya bertambah banyak"
+        ],
+        "answer_index": 1,
+        "explanation": "Pembeli yang setia tidak mudah pergi ketika harga naik, jadi permintaan bergerak ke arah inelastis dan nilai mutlaknya mengecil. Jumlah pembeli yang bertambah adalah hal lain, sebab elastisitas mengukur kepekaan terhadap harga.",
+        "evidence_quote": "Loyalitas merek membuat konsumen kurang peka terhadap kenaikan harga karena mereka sudah setia pada produk tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah merek sabun cuci memberi diskon kecil dan penjualannya langsung melonjak. Peringatan apa yang tersimpan dalam hasil ini bagi pemiliknya?",
+        "options": [
+          "Harga jual hampir tidak memengaruhi penjualannya",
+          "Diskon berikutnya akan sulit menarik pembeli lagi",
+          "Pembelinya terlalu setia untuk ditawari harga baru",
+          "Kenaikan harga bisa memangkas total pendapatannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Lonjakan karena diskon kecil menandakan permintaan yang elastis. Kepekaan itu berlaku ke dua arah, sehingga kenaikan harga bisa membuat banyak pembeli pergi dan pendapatan turun drastis.",
+        "evidence_quote": "**jangan** menaikkan harga sembarangan karena total pendapatanmu justru bisa turun drastis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pajak tinggi dikenakan pada satu jenis minuman yang mudah diganti minuman lain. Mengapa penerimaan pajaknya bisa jauh di bawah harapan?",
+        "options": [
+          "Pembeli pindah, sehingga barang yang dipajaki makin sedikit terjual",
+          "Pembeli bertahan, sehingga beban pajaknya ditanggung penjual",
+          "Harga jualnya tetap, sehingga pajaknya tidak ikut terbayar",
+          "Permintaannya kaku, sehingga jumlah yang terjual sulit bertambah"
+        ],
+        "answer_index": 0,
+        "explanation": "Penerimaan pajak stabil jika orang tetap membeli meski harga naik, seperti pada barang inelastis. Minuman yang mudah diganti bersifat elastis, sehingga kenaikan harga akibat pajak mendorong pembeli ke barang lain.",
+        "evidence_quote": "karena meskipun harganya naik akibat pajak, orang akan tetap membelinya, sehingga penerimaan pajak negara stabil",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Harga empat barang naik tajam dengan persentase yang sama. Jumlah pembelian barang mana yang diperkirakan paling sedikit berubah?",
+        "options": [
+          "Cokelat dari satu merek",
+          "Garam dapur untuk memasak",
+          "Tiket pesawat untuk liburan",
+          "Mobil baru untuk keluarga"
+        ],
+        "answer_index": 1,
+        "explanation": "Garam dapur sangat dibutuhkan sehingga pembeliannya hampir sama meski harganya naik. Liburan dan cokelat merek tertentu termasuk contoh permintaan elastis. Mobil menyita porsi gaji yang besar, sehingga pembelinya sangat reaktif terhadap harga.",
+        "evidence_quote": "konsumen membeli dalam jumlah yang hampir sama karena mereka merasa sangat membutuhkannya",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/03_metode-penghitungan-dan-rumus-elastisitas-permintaan.html": [
+      {
+        "question": "Koefisien elastisitas permintaan sebuah majalah adalah 1,8 (nilai mutlak). Apa yang dikatakan angka ini?",
+        "options": [
+          "Harga berubah 1 rupiah, jumlah diminta berubah 1,8 unit",
+          "Harga berubah 1%, total pendapatan berubah 1,8%",
+          "Harga berubah 1,8%, jumlah yang diminta berubah 1%",
+          "Harga berubah 1%, jumlah yang diminta berubah 1,8%"
+        ],
+        "answer_index": 3,
+        "explanation": "Koefisien menunjukkan besarnya perubahan jumlah permintaan untuk setiap perubahan harga 1%. Keduanya dihitung dalam persentase, dan yang diukur adalah jumlah yang diminta. Pendapatan perlu dihitung tersendiri.",
+        "evidence_quote": "Angka ini memberi tahu kita seberapa besar persentase perubahan jumlah permintaan jika harga berubah sebesar 1\\%.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Hasil hitung elastisitas permintaan biasanya bertanda negatif. Dari mana tanda itu berasal?",
+        "options": [
+          "Dari harga dan jumlah diminta yang bergerak berlawanan",
+          "Dari jumlah diminta yang mengecil setiap kali harga berubah",
+          "Dari harga baru yang dikurangkan terhadap harga awal",
+          "Dari respons pembeli yang lebih kecil daripada perubahan harga"
+        ],
+        "answer_index": 0,
+        "explanation": "Ketika harga naik, jumlah yang diminta turun, dan sebaliknya. Salah satu perubahan bernilai positif dan yang lain negatif, sehingga hasil baginya negatif. Tanda itu tidak menjelaskan besar kecilnya respons.",
+        "evidence_quote": "harga dan jumlah yang diminta bergerak ke arah yang berlawanan (jika harga naik, jumlah yang diminta turun)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga buku tulis naik dari Rp5.000 menjadi Rp6.000 dan penjualannya turun dari 200 menjadi 180. Berapa nilai mutlak elastisitasnya dengan rumus titik?",
+        "options": [
+          "0,58",
+          "0,67",
+          "0,5",
+          "2"
+        ],
+        "answer_index": 2,
+        "explanation": "Rumus titik memakai harga dan jumlah awal: (20 ÷ 1.000) × (5.000 ÷ 200) = 0,5. Angka 2 muncul jika pembagiannya terbalik. Angka 0,58 adalah hasil metode nilai tengah, dan 0,67 muncul jika yang dipakai harga dan jumlah baru.",
+        "evidence_quote": "Identifikasi harga awal ($P_1$) dan jumlah awal ($Q_1$).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga tiket museum naik dari Rp10.000 menjadi Rp15.000 dan pengunjung turun dari 500 menjadi 300. Berapa nilai mutlak elastisitasnya dengan metode nilai tengah?",
+        "options": [
+          "0,8",
+          "2",
+          "1",
+          "1,25"
+        ],
+        "answer_index": 3,
+        "explanation": "Perubahan jumlah adalah 200 ÷ 400 = 0,5 dan perubahan harga adalah 5.000 ÷ 12.500 = 0,4, jadi hasilnya 1,25. Angka 0,8 muncul dari rumus titik. Angka 1 muncul jika hanya salah satu perubahan yang dibagi dengan rata-rata.",
+        "evidence_quote": "Metode ini menghitung persentase perubahan berdasarkan rata-rata (nilai tengah) dari titik awal dan akhir.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Harga payung naik dari Rp40.000 ke Rp50.000, lalu kembali ke Rp40.000. Jika tiap perubahan dibagi harga sebelum berubah, apa yang kamu temukan?",
+        "options": [
+          "Naik 20% lalu turun 25%, karena pembaginya berbeda",
+          "Naik 25% lalu turun 25%, karena selisihnya sama",
+          "Naik 25% lalu turun 20%, karena pembaginya berbeda",
+          "Naik 20% lalu turun 20%, karena harganya kembali"
+        ],
+        "answer_index": 2,
+        "explanation": "Kenaikan dihitung sebagai 10.000 ÷ 40.000 = 25%, sedangkan penurunan sebagai 10.000 ÷ 50.000 = 20%. Selisih rupiahnya sama, tetapi titik berangkatnya berbeda. Inilah masalah arah pada rumus titik.",
+        "evidence_quote": "Hasilnya bisa berbeda tergantung apakah kita menghitung dari titik A ke B atau dari B ke A.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua analis memakai data yang sama. Satu menghitung dari harga lama ke harga baru, satu lagi sebaliknya. Mengapa hasil metode nilai tengah mereka sama?",
+        "options": [
+          "Harga yang lebih rendah dipakai sebagai pembagi oleh keduanya",
+          "Selisih harga dan jumlahnya dihitung sebagai angka positif",
+          "Rata-rata dua titik tidak bergantung pada titik awalnya",
+          "Perubahan yang diukur dianggap terlalu kecil untuk membedakan"
+        ],
+        "answer_index": 2,
+        "explanation": "Metode ini membagi setiap perubahan dengan rata-rata titik awal dan akhir. Rata-rata itu sama dari arah mana pun perhitungan dimulai. Pada rumus titik, pembaginya ikut berganti ketika titik awalnya ditukar.",
+        "evidence_quote": "Untuk menghindari kebingungan ini, para ekonom menggunakan **Metode Nilai Tengah**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga langganan koran naik dari Rp50.000 menjadi Rp90.000, dan seorang peneliti ingin hasil yang akurat. Pilihan metode mana yang alasannya tepat?",
+        "options": [
+          "Rumus titik, karena hasilnya sama dari arah mana pun",
+          "Metode nilai tengah, karena harganya bergeser cukup jauh",
+          "Metode nilai tengah, karena jumlah awal tidak diperlukan",
+          "Rumus titik, karena harganya bergeser cukup jauh dari awal"
+        ],
+        "answer_index": 1,
+        "explanation": "Metode nilai tengah lebih akurat dan konsisten untuk perubahan harga yang cukup besar. Rumus titik cocok ketika perubahannya relatif kecil. Kedua metode tetap memerlukan data jumlah awal.",
+        "evidence_quote": "jika kamu ingin hasil yang lebih akurat dan konsisten untuk perubahan harga yang cukup besar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa membagi selisih jumlah dengan selisih harga, lalu menyebut hasilnya koefisien elastisitas titik. Langkah apa yang belum ia lakukan?",
+        "options": [
+          "Mengalikan hasilnya dengan 100 agar menjadi bentuk persentase",
+          "Mengalikan hasilnya dengan harga awal dibagi jumlah awal",
+          "Mengalikan hasilnya dengan jumlah awal dibagi harga awal",
+          "Membagi hasilnya dengan rata-rata harga awal dan harga baru"
+        ],
+        "answer_index": 1,
+        "explanation": "Rumus titik terdiri dari dua bagian, yaitu ΔQ/ΔP dan P/Q. Bagian kedua memakai nilai awal, dengan harga di atas dan jumlah di bawah. Rata-rata harga hanya dipakai pada metode nilai tengah.",
+        "evidence_quote": "E_d = \\frac{\\Delta Q}{\\Delta P} \\times \\frac{P}{Q}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Elastisitas permintaan sebuah aplikasi belajar adalah 0,4. Jika biaya langganannya naik 10%, apa perkiraan hasilnya?",
+        "options": [
+          "Pelanggan turun 6%, pendapatan naik",
+          "Pelanggan turun 4%, pendapatan naik",
+          "Pelanggan turun 40%, pendapatan turun",
+          "Pelanggan turun 4%, pendapatan turun"
+        ],
+        "answer_index": 1,
+        "explanation": "Penurunan pelanggan adalah 0,4 × 10% = 4%. Karena persentase pelanggan yang pergi lebih kecil daripada kenaikan harga, total pendapatan naik. Berkurangnya pelanggan belum tentu berarti pendapatan ikut turun.",
+        "evidence_quote": "maka kenaikan harga 10\\% hanya akan menurunkan jumlah pelanggan sebesar 5%. Total pendapatan kamu akan **naik**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Layanan transportasi daring menghitung elastisitas untuk menentukan waktu promo. Hasil seperti apa yang mereka cari dari sebuah promo?",
+        "options": [
+          "Tambahan pesanan melampaui turunnya margin per pesanan",
+          "Tambahan pesanan setara dengan turunnya margin per pesanan",
+          "Jumlah pesanan tetap ketika margin per pesanan diturunkan",
+          "Margin per pesanan naik walaupun jumlah pesanannya berkurang"
+        ],
+        "answer_index": 0,
+        "explanation": "Promo mengurangi keuntungan dari setiap pesanan. Pengorbanan itu masuk akal jika lonjakan pesanannya lebih besar. Jika keduanya hanya setara atau pesanannya tetap, promo itu belum mencapai tujuannya.",
+        "evidence_quote": "untuk memicu lonjakan jumlah pesanan yang lebih besar daripada penurunan margin keuntungan per pesanan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_klasifikasi-dan-derajat-elastisitas-permintaan.html": [
+      {
+        "question": "Harga empat barang sama-sama naik 10%. Barang mana yang permintaannya berada di kelas inelastis dengan koefisien antara 0 dan 1?",
+        "options": [
+          "Barang yang pembeliannya tetap",
+          "Barang yang pembeliannya turun 10%",
+          "Barang yang pembeliannya turun 4%",
+          "Barang yang pembeliannya turun 14%"
+        ],
+        "answer_index": 2,
+        "explanation": "Penurunan 4% lebih kecil daripada kenaikan harga 10%, jadi koefisiennya 0,4. Barang yang pembeliannya tetap punya koefisien 0 dan masuk kelas inelastis sempurna, sedangkan penurunan tepat 10% masuk kelas elastisitas satuan (unitary).",
+        "evidence_quote": "Jika harga naik 10%, jumlah permintaan mungkin hanya turun 2% atau 5%.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Permintaan dengan elastisitas satuan (unitary) sulit ditemukan secara mutlak di dunia nyata. Untuk apa perusahaan tetap memakainya?",
+        "options": [
+          "Sebagai batas harga tertinggi sebelum penjualan jadi nol",
+          "Sebagai acuan harga yang menjaga jumlah penjualan tetap",
+          "Sebagai acuan harga yang menjaga pendapatan tetap stabil",
+          "Sebagai bukti bahwa pembelinya mengabaikan harga baru"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada elastisitas satuan, harga dan jumlah berubah dalam proporsi yang sama persis, sehingga kelas ini dipakai sebagai titik acuan. Jumlah penjualannya sendiri tetap berubah. Penjualan yang tidak berubah adalah ciri inelastis sempurna.",
+        "evidence_quote": "sering digunakan sebagai titik acuan bagi perusahaan dalam menentukan strategi harga yang optimal untuk menjaga pendapatan tetap stabil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada sumbu yang sama, kurva permintaan K tampak curam dan kurva L landai. Harga keduanya naik sama besar dari titik yang sama. Apa yang terjadi?",
+        "options": [
+          "Jumlah diminta K dan L berkurang sama banyak",
+          "Jumlah diminta K berkurang lebih sedikit daripada L",
+          "Jumlah diminta K berkurang lebih banyak daripada L",
+          "Jumlah diminta K bertambah, sedangkan L berkurang"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada kurva curam, gerak besar di sumbu harga hanya menggeser sumbu jumlah sedikit. Kurva yang curam bisa terkesan menandakan perubahan tajam, padahal yang tajam di sana adalah gerak harganya.",
+        "evidence_quote": "Perubahan harga yang drastis hanya menyebabkan sedikit perubahan pada jumlah barang yang diminta.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu diminta menggambar permintaan elastis sempurna, tetapi ia membuat garis tegak lurus. Keadaan apa yang sebenarnya ia gambarkan?",
+        "options": [
+          "Jumlah yang diminta turun dalam proporsi sama dengan harga",
+          "Jumlah yang diminta menjadi nol ketika harga naik sedikit",
+          "Jumlah yang diminta tak terbatas pada satu tingkat harga",
+          "Jumlah yang diminta sama pada setiap tingkat harga"
+        ],
+        "answer_index": 3,
+        "explanation": "Garis vertikal menunjukkan inelastis sempurna: harga bergerak naik turun, jumlahnya diam. Elastis sempurna digambar sebagai garis horizontal, karena pembeli mau membeli berapa pun hanya pada satu tingkat harga.",
+        "evidence_quote": "Kurva berbentuk **garis vertikal tegak lurus**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang petani menjual beras bermutu standar di pasar induk dengan ribuan penjual lain. Ia memasang harga sedikit di atas harga pasar. Apa akibatnya?",
+        "options": [
+          "Berasnya tidak laku karena petani lain menjual barang yang sama",
+          "Penjualannya turun sedikit, sebanding dengan kenaikan harganya",
+          "Berasnya tetap laku karena beras termasuk kebutuhan pokok",
+          "Berasnya tetap laku karena mutunya memenuhi standar pasar"
+        ],
+        "answer_index": 0,
+        "explanation": "Beras memang kebutuhan pokok, tetapi pembeli tidak harus membelinya dari petani ini. Mutunya sama persis dan penjualnya ribuan, sehingga permintaan bagi satu petani mendekati elastis sempurna dan jatuh ke nol saat harganya naik.",
+        "evidence_quote": "Jika satu petani menaikkan harga sendiri, pembeli akan langsung beralih ke ribuan petani lainnya yang harganya normal.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah perusahaan air minum memotong tarif 50% dan total penerimaannya menyusut. Apa penjelasan yang paling cocok?",
+        "options": [
+          "Pemakaian air melonjak sehingga biaya penyalurannya membesar",
+          "Pemakaian air hanya bertambah sedikit setelah tarif turun",
+          "Pelanggan pindah ke penyedia air lain setelah tarif turun",
+          "Pelanggan mengurangi pemakaian karena menunggu potongan lagi"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebutuhan manusia akan air terbatas, jadi tarif murah tidak membuat orang memakainya dua kali lipat. Tambahan pemakaian yang kecil tidak menutup harga yang tinggal separuh. Itulah pola permintaan inelastis.",
+        "evidence_quote": "orang mungkin tidak akan menggunakan air dua kali lebih banyak dari biasanya karena kebutuhan manusia akan air terbatas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Toko baju memberi diskon 40% dan jumlah baju yang terjual naik 90%. Bagaimana kelas permintaan dan total penerimaannya?",
+        "options": [
+          "Inelastis, total penerimaan naik",
+          "Elastis, total penerimaan naik",
+          "Inelastis, total penerimaan turun",
+          "Elastis, total penerimaan turun"
+        ],
+        "answer_index": 1,
+        "explanation": "Jumlah berubah 90% untuk perubahan harga 40%, jadi koefisiennya 2,25 dan permintaannya elastis. Penerimaan menjadi 0,6 × 1,9 = 1,14 kali semula. Volume penjualan yang besar menutup potongan harganya.",
+        "evidence_quote": "sehingga total penerimaan meningkat karena volume penjualannya naik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kedai jusmu dikelilingi sepuluh kedai lain dengan menu serupa. Jika harga jusmu naik 20%, perkiraan mana yang cocok dengan permintaan elastis?",
+        "options": [
+          "Penjualan turun kurang dari 20%, karena jus sudah jadi kebiasaan",
+          "Penjualan turun menjadi nol, karena tidak ada pembeli yang tersisa",
+          "Penjualan turun tepat 20%, karena persentase harganya juga 20%",
+          "Penjualan turun lebih dari 20%, tetapi masih ada yang membeli"
+        ],
+        "answer_index": 3,
+        "explanation": "Elastis berarti persentase penurunan jumlah lebih besar daripada persentase kenaikan harga. Penjualan yang langsung jatuh ke nol adalah ciri elastis sempurna, sedangkan penurunan yang tepat sama adalah ciri elastisitas satuan.",
+        "evidence_quote": "Jika harga naik 10%, maka jumlah permintaan akan turun lebih dari 10%.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah barang dibeli tepat 100 unit per bulan, baik ketika harganya Rp5.000 maupun Rp50.000. Berapa koefisien elastisitas permintaannya?",
+        "options": [
+          "0, karena harga tidak mengubah jumlah yang dibeli",
+          "10, karena harganya menjadi sepuluh kali lipat",
+          "Tak terhingga, karena dibeli pada harga berapa pun",
+          "1, karena jumlah yang dibeli tetap satu angka"
+        ],
+        "answer_index": 0,
+        "explanation": "Perubahan jumlahnya 0%, sehingga hasil baginya 0 berapa pun perubahan harganya. Nilai tak terhingga justru kebalikannya: pembeli bereaksi habis-habisan terhadap kenaikan harga yang sangat kecil.",
+        "evidence_quote": "Berapa pun harganya ($P_1, P_2, P_3$), jumlah yang diminta tidak berubah ($Q$).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga perhiasan jauh lebih tinggi daripada harga sabun, tetapi permintaan perhiasan dan permintaan satu merek sabun sama-sama elastis. Mengapa?",
+        "options": [
+          "Perhiasan adalah barang mewah, merek sabun itu mudah diganti",
+          "Perhiasan jarang dibeli orang, merek sabun itu sulit diganti",
+          "Perhiasan dan merek sabun itu sama-sama punya sedikit pengganti",
+          "Perhiasan menyita banyak uang, merek sabun itu kebutuhan harian"
+        ],
+        "answer_index": 0,
+        "explanation": "Permintaan bisa elastis lewat jalan yang berbeda. Perhiasan termasuk barang mewah, sedangkan pembeli satu merek sabun mudah pindah ke merek lain. Sifat kebutuhan dan sedikitnya pengganti justru mendorong permintaan ke arah inelastis.",
+        "evidence_quote": "Barang-barang mewah (mobil sport, perhiasan) atau barang yang memiliki banyak substitusi (misalnya, merek sabun tertentu).",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_determinan-yang-mempengaruhi-elastisitas-permintaan.html": [
+      {
+        "question": "Dua kedai mi menaikkan harga sama besar. Kedai di pusat jajanan kehilangan banyak pembeli, sedangkan kedai di stasiun terpencil hampir tidak. Faktor apa yang membedakan?",
+        "options": [
+          "Banyaknya makanan lain yang bisa dipilih pembeli",
+          "Kuatnya kebutuhan pembeli terhadap makanan",
+          "Besarnya porsi harga mi dalam anggaran pembeli",
+          "Lamanya waktu sejak harga mi itu dinaikkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Di pusat jajanan, pembeli bisa bergeser ke stan lain dengan mudah. Di stasiun terpencil, pilihannya sedikit sehingga pembeli bertahan. Barang dan kenaikannya sama, jadi porsi anggaran tidak menjelaskan perbedaannya.",
+        "evidence_quote": "Semakin banyak barang pengganti yang tersedia dan mirip fungsinya, permintaan akan semakin elastis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Substitusi bisa diibaratkan pintu keluar gedung: jika satu dari sepuluh pintu dihambat, orang lewat pintu lain. Kejadian mana di pasar yang paling mirip?",
+        "options": [
+          "Harga semua merek teh naik, tetapi pembelinya tetap bertahan",
+          "Penjual teh baru masuk, lalu harga semua merek ikut turun",
+          "Pendapatan warga turun, lalu belanja semua merek teh berkurang",
+          "Harga satu merek teh naik, lalu pembelinya pindah ke merek lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Pintu yang dihambat mirip barang yang harganya naik, sedangkan pintu lain mirip barang penggantinya. Makin banyak pengganti, makin mudah pembeli menghindari kenaikan harga. Jika semua merek naik bersamaan, semua pintu ikut terhambat.",
+        "evidence_quote": "Konsumen memiliki banyak pilihan untuk \"kabur\" saat harga naik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dulu seorang pekerja menganggap ponsel pintar sebagai kemewahan. Kini pekerjaannya bergantung pada ponsel. Ke mana arah elastisitas permintaannya bergeser?",
+        "options": [
+          "Lebih elastis, karena ponsel kini lebih penting baginya",
+          "Lebih inelastis, karena ponsel kini terasa sebagai kebutuhan",
+          "Tetap sama, karena jenis barangnya masih ponsel pintar",
+          "Lebih elastis, karena ponsel kini dipakai lebih sering"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebutuhan pokok cenderung inelastis, sedangkan barang mewah cenderung elastis. Ketika persepsi seseorang bergeser dari mewah ke kebutuhan, kepekaannya terhadap harga ikut berubah meskipun barangnya sama.",
+        "evidence_quote": "Pergeseran persepsi ini akan mengubah elastisitas permintaannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah keluarga membeli empat barang setiap bulan. Dilihat dari porsi pendapatan saja, permintaan barang mana yang cenderung paling elastis?",
+        "options": [
+          "Barang Rp300.000 yang dibeli 5 kali",
+          "Barang Rp900.000 yang dibeli 1 kali",
+          "Barang Rp100.000 yang dibeli 8 kali",
+          "Barang Rp20.000 yang dibeli 30 kali"
+        ],
+        "answer_index": 0,
+        "explanation": "Rasio anggaran memakai harga dikali jumlah. Barang Rp300.000 yang dibeli lima kali menghabiskan Rp1.500.000, paling besar di antara keempatnya. Barang dengan harga satuan tertinggi hanya menghabiskan Rp900.000.",
+        "evidence_quote": "Semakin besar rasio ini, semakin tinggi kecenderungan elastisitasnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seminggu setelah biaya kursus renang naik, jumlah peserta tidak berubah. Pemiliknya menyimpulkan kenaikan itu aman. Apa kelemahan kesimpulannya?",
+        "options": [
+          "Kenaikan biaya mungkin terlalu kecil untuk menambah pendapatan",
+          "Peserta yang bertahan mungkin menganggapnya barang mewah",
+          "Peserta mungkin belum sempat menyesuaikan kebiasaannya",
+          "Kursus renang mungkin tidak punya pengganti yang serupa"
+        ],
+        "answer_index": 2,
+        "explanation": "Permintaan cenderung kaku dalam jangka pendek dan lebih elastis dalam jangka panjang. Data satu minggu baru menangkap reaksi awal. Peserta masih bisa mencari pilihan lain pada bulan-bulan berikutnya.",
+        "evidence_quote": "Dalam jangka panjang, konsumen bisa menyesuaikan perilaku.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Permintaan buah secara umum kurang peka terhadap harga, tetapi permintaan mangga kemasan satu merek sangat peka. Apa penyebab perbedaannya?",
+        "options": [
+          "Mangga merek itu lebih dibutuhkan pembeli daripada buah secara umum",
+          "Mangga merek itu punya lebih banyak pengganti daripada buah secara umum",
+          "Mangga merek itu lebih mahal per kilogram daripada buah secara umum",
+          "Mangga merek itu dibeli lebih rutin daripada buah secara umum"
+        ],
+        "answer_index": 1,
+        "explanation": "Makin sempit definisi sebuah barang, makin banyak pilihan di luarnya. Pembeli mangga merek itu bisa beralih ke merek atau buah lain. Untuk kelompok barang yang luas, pengganti lebih sulit dicari.",
+        "evidence_quote": "Semakin spesifik definisi sebuah barang, maka akan semakin elastis permintaannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Permintaan dalam keadaan mana yang diperkirakan paling peka terhadap kenaikan harga?",
+        "options": [
+          "Satu merek parfum mewah, sehari setelah harganya naik",
+          "Satu merek parfum mewah, setahun setelah harganya naik",
+          "Parfum mewah dari semua merek, setahun setelah harganya naik",
+          "Beras dari semua merek, setahun setelah harganya naik"
+        ],
+        "answer_index": 1,
+        "explanation": "Tiga faktor searah di sini: barang mewah, cakupan sempit pada satu merek, dan waktu yang panjang untuk menyesuaikan diri. Sehari setelah kenaikan, permintaan masih cenderung kaku. Cakupan semua merek juga mengurangi pilihan pengganti.",
+        "evidence_quote": "| **Waktu** | Jangka pendek (mendadak) | Jangka panjang (adaptasi) |",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kedai kopi kecil diapit dua kedai besar, tetapi pelanggannya merasa rasa kopinya tidak ada di tempat lain. Mengapa permintaannya bisa lebih inelastis?",
+        "options": [
+          "Bagi pelanggannya, waktu untuk membandingkan harga masih terlalu singkat",
+          "Bagi pelanggannya, harga kopi itu menjadi porsi kecil dari pendapatan",
+          "Bagi pelanggannya, kopi berubah dari barang mewah menjadi kebutuhan",
+          "Bagi pelanggannya, dua kedai besar itu kurang bisa menjadi pengganti"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang berpengaruh adalah pengganti menurut penilaian pelanggan. Rasa yang dianggap unik mengurangi substitusi di mata mereka, walaupun kedai lain tetap ada di sebelah. Pemiliknya jadi punya ruang lebih besar untuk menaikkan harga.",
+        "evidence_quote": "(mengurangi substitusi di mata mereka), permintaan menjadi lebih **inelastis**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah merek jaket denim bersaing dengan puluhan merek yang mirip. Strategi harga mana yang cocok beserta alasannya?",
+        "options": [
+          "Harga premium, karena pembeli punya banyak pilihan",
+          "Harga premium, karena jenis produknya sangat spesifik",
+          "Diskon besar, karena pembeli mudah pindah antarmerek",
+          "Diskon besar, karena pembeli sulit pindah antarmerek"
+        ],
+        "answer_index": 2,
+        "explanation": "Banyak pengganti dan definisi barang yang sempit membuat permintaan merek ini elastis. Diskon besar cocok untuk barang elastis, sedangkan harga premium cocok untuk barang inelastis. Produk yang spesifik justru lebih peka terhadap harga.",
+        "evidence_quote": "Memahami determinan elastisitas membantu manajer pemasaran menentukan apakah strategi \"Diskon Gede-Gedean\" (cocok untuk barang elastis)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Biaya liburan ke luar negeri dan harga beras sama-sama naik 15%. Mengapa pembelian paket liburan diperkirakan turun lebih banyak?",
+        "options": [
+          "Liburan lebih sulit dicari penggantinya daripada beras",
+          "Liburan menyita porsi gaji lebih kecil daripada beras",
+          "Liburan lebih mudah ditunda daripada makan",
+          "Liburan punya cakupan pasar lebih luas daripada beras"
+        ],
+        "answer_index": 2,
+        "explanation": "Barang mewah tidak menjadi prioritas utama untuk bertahan hidup, sehingga pembeliannya bisa ditunda atau dibatalkan. Beras termasuk kebutuhan pokok yang terus dibeli meski harganya naik. Sulitnya mencari pengganti malah membuat permintaan lebih kaku.",
+        "evidence_quote": "orang bisa dengan mudah menunda pembelian atau membatalkannya karena barang tersebut bukan prioritas utama untuk bertahan hidup",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/06_hubungan-elastisitas-permintaan-dengan-total-penerimaan.html": [
+      {
+        "question": "Harga es krim naik dari Rp10.000 menjadi Rp12.000 dan penjualannya turun dari 100 menjadi 90 porsi. Apa yang terjadi pada total penerimaan?",
+        "options": [
+          "Turun Rp120.000, karena pengaruh jumlah lebih besar",
+          "Naik Rp200.000, karena tiap porsi lebih mahal Rp2.000",
+          "Turun Rp100.000, karena sepuluh porsi tidak terjual",
+          "Naik Rp80.000, karena pengaruh harga lebih besar"
+        ],
+        "answer_index": 3,
+        "explanation": "Penerimaan awal 10.000 × 100 = Rp1.000.000, lalu menjadi 12.000 × 90 = Rp1.080.000. Angka Rp200.000 hanya benar jika penjualan tetap 100 porsi. Harga dan jumlah harus dihitung bersama.",
+        "evidence_quote": "Total Penerimaan adalah seluruh uang yang diterima oleh perusahaan dari hasil penjualan barang atau jasa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko menaikkan harga tas. Setiap tas kini lebih mahal, tetapi total uang yang masuk malah berkurang. Apa yang bisa disimpulkan?",
+        "options": [
+          "Permintaannya uniter, kenaikan harga setara dengan penurunan jumlah",
+          "Permintaannya elastis, penurunan jumlah melebihi kenaikan harga",
+          "Permintaannya inelastis, kenaikan harga melebihi penurunan jumlah",
+          "Permintaannya inelastis, penurunan jumlah melebihi kenaikan harga"
+        ],
+        "answer_index": 1,
+        "explanation": "Uang yang masuk berkurang ketika persentase pembelian yang hilang lebih besar daripada persentase kenaikan harga. Itu ciri permintaan elastis. Pada permintaan inelastis, kenaikan harga justru menaikkan penerimaan.",
+        "evidence_quote": "Persentase penurunan jumlah yang diminta ($Q$) lebih besar daripada persentase kenaikan harga ($P$). Hasilnya, **Total Revenue akan turun**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga sebuah barang diubah dan jumlah yang terjual ikut berubah, tetapi total penerimaannya persis sama seperti sebelumnya. Bagaimana sifat permintaannya?",
+        "options": [
+          "Uniter, karena kedua perubahan sama besar secara persentase",
+          "Inelastis, karena penerimaan tidak peka terhadap harga",
+          "Inelastis, karena jumlah terjual berubah lebih kecil dari harga",
+          "Elastis, karena jumlah terjual langsung bereaksi pada harga"
+        ],
+        "answer_index": 0,
+        "explanation": "Penerimaan konstan muncul saat perubahan harga dan perubahan jumlah saling mengimbangi. Yang disebut peka atau tidak dalam elastisitas permintaan adalah jumlah yang diminta, jadi penerimaan yang tetap tidak menandakan permintaan inelastis.",
+        "evidence_quote": "Persentase perubahan harga ($P$) sama persis dengan persentase perubahan jumlah yang diminta ($Q$). Hasilnya, **Total Revenue tetap sama (konstan)**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah produk awalnya dijual sangat mahal, lalu harganya diturunkan sedikit demi sedikit sampai sangat murah. Bagaimana gerak total penerimaannya?",
+        "options": [
+          "Naik terus karena pembeli bertambah",
+          "Naik sampai satu titik, lalu turun",
+          "Turun sampai satu titik, lalu naik",
+          "Turun terus karena harganya mengecil"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada harga tinggi permintaan berada di wilayah elastis, sehingga penurunan harga menambah penerimaan. Setelah puncak terlewati, permintaan masuk wilayah inelastis dan penurunan berikutnya mengurangi penerimaan. Bentuk kurvanya seperti huruf U terbalik.",
+        "evidence_quote": "kurva Total Revenue biasanya berbentuk seperti huruf \"U\" terbalik (parabola)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada harga sekarang, elastisitas permintaan sebuah produk adalah 1,6. Pemiliknya ingin total penerimaan setinggi mungkin. Langkah apa yang tepat?",
+        "options": [
+          "Mempertahankan harga karena elastisitasnya sudah di atas 1",
+          "Menurunkan harga sampai elastisitasnya mendekati 0",
+          "Menurunkan harga sampai elastisitasnya mendekati 1",
+          "Menaikkan harga sampai elastisitasnya mendekati 1"
+        ],
+        "answer_index": 2,
+        "explanation": "Angka 1,6 berarti produk masih di wilayah elastis, tempat penurunan harga menambah penerimaan. Puncaknya ada pada elastisitas 1. Jika harga terus turun sampai mendekati 0, penerimaan sudah melewati puncak dan berkurang.",
+        "evidence_quote": "Total Revenue mencapai titik **maksimum** tepat ketika elastisitas permintaan sama dengan satu ($E_d = 1$).",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Satu-satunya toko di sebuah pulau terpencil menaikkan harga beras, dan warganya jadi sedikit lebih hemat. Bagaimana perkiraan penerimaan toko itu dari beras?",
+        "options": [
+          "Naik, karena jumlah beras yang dibeli warga tidak ikut berubah",
+          "Naik, karena pembelian turun lebih kecil daripada kenaikan harga",
+          "Tetap, karena harga naik sementara jumlah pembelian turun",
+          "Turun, karena warga membeli beras lebih sedikit daripada biasanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Beras adalah kebutuhan pokok dan warga tidak punya penjual lain, jadi permintaannya inelastis. Pembelian memang berkurang, tetapi persentasenya kalah besar dari kenaikan harga. Penerimaan yang tetap hanya muncul jika kedua persentasenya sama.",
+        "evidence_quote": "Persentase penurunan jumlah yang diminta ($Q$) lebih kecil daripada persentase kenaikan harga ($P$). Hasilnya, **Total Revenue akan naik**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Maskapai memasang harga tinggi di kelas bisnis dan memberi diskon pada tiket liburan. Mengapa kedua langkah itu bisa sama-sama menaikkan penerimaan?",
+        "options": [
+          "Kepekaan harga pelancong bisnis rendah, wisatawan tinggi",
+          "Kepekaan harga pelancong bisnis tinggi, wisatawan rendah",
+          "Kepekaan harga kedua kelompok sama-sama tergolong tinggi",
+          "Kepekaan harga kedua kelompok sama-sama tergolong rendah"
+        ],
+        "answer_index": 0,
+        "explanation": "Perjalanan bisnis mendesak dan dibayar kantor, sehingga harga tinggi tidak banyak mengurangi pembelian. Tiket liburan elastis, sehingga diskon membantu mengisi kursi kosong. Jika kepekaan keduanya sama, satu arah harga akan cocok untuk semua.",
+        "evidence_quote": "harga dipasang tinggi. Menaikkan harga pada segmen ini akan meningkatkan $\\text{TR}$ maskapai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah jalan tol bersebelahan dengan jalan gratis yang sama cepat dan lancar. Jika tarif tolnya naik, bagaimana perkiraan total pendapatan pengelolanya?",
+        "options": [
+          "Cenderung naik, karena setiap kendaraan membayar lebih mahal",
+          "Cenderung tetap, karena jumlah kendaraan di jalan tidak berubah",
+          "Cenderung turun, karena pengguna punya pengganti sepadan",
+          "Cenderung naik, karena permintaan jalan tol biasanya inelastis"
+        ],
+        "answer_index": 2,
+        "explanation": "Permintaan jalan tol cenderung inelastis karena sering tidak ada pengganti yang sepadan. Syarat itu hilang di sini, sehingga pengguna mudah pindah dan permintaannya lebih elastis. Pada permintaan elastis, kenaikan harga menurunkan penerimaan.",
+        "evidence_quote": "Karena jalan tol sering kali tidak memiliki substitusi yang sepadan (jalan arteri yang macet), permintaannya cenderung inelastis.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Produsen memberi potongan besar pada ponsel tepat di minggu peluncuran. Dari sisi penerimaan, kesempatan apa yang terbuang?",
+        "options": [
+          "Menjual lebih banyak unit kepada pembeli yang belum mengenal merek",
+          "Menjual dengan harga murah kepada pembeli yang sangat peka harga",
+          "Menjual paket bundling kepada pembeli yang menunggu model lama",
+          "Menjual dengan harga penuh kepada pembeli yang kurang peka harga"
+        ],
+        "answer_index": 3,
+        "explanation": "Pembeli awal (early adopters) bersifat inelastis, sehingga potongan harga untuk mereka mengurangi penerimaan. Potongan dan paket bundling lebih berguna beberapa bulan kemudian, saat produsen menyasar segmen yang elastis.",
+        "evidence_quote": "Saat sebuah model smartphone baru diluncurkan, produsen menyasar kelompok *early adopters* (inelastis).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu berjualan keripik pisang di pasar bersama 20 penjual keripik pisang lain. Perubahan harga mana yang berpeluang menaikkan total penerimaanmu?",
+        "options": [
+          "Menaikkannya sedikit, karena pembeli tidak akan menyadarinya",
+          "Menurunkannya sedikit, karena pembeli kurang peka pada harga",
+          "Menurunkannya sedikit, karena pembeli mudah berpindah penjual",
+          "Menaikkannya sedikit, karena uang per bungkus ikut bertambah"
+        ],
+        "answer_index": 2,
+        "explanation": "Dengan banyak penjual serupa, permintaan keripikmu elastis. Penurunan harga menambah jumlah terjual dengan persentase yang lebih besar, sehingga penerimaan naik. Jika pembeli kurang peka, penurunan harga justru mengurangi penerimaan.",
+        "evidence_quote": "Jika kamu menaikkan harga sedikit saja, pelanggan akan langsung pindah ke penjual sebelah.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_konsep-dasar-elastisitas-harga-penawaran.html": [
+      {
+        "question": "Harga gerabah naik. Dua pengrajin sama-sama ingin menjual lebih banyak. Apa yang perlu kamu ketahui untuk menebak penawaran siapa yang lebih elastis?",
+        "options": [
+          "Seberapa banyak pembeli yang masing-masing miliki saat ini",
+          "Seberapa tinggi harga jual masing-masing sebelum kenaikan",
+          "Seberapa mudah masing-masing menambah jumlah gerabahnya",
+          "Seberapa besar keuntungan yang masing-masing incar per buah"
+        ],
+        "answer_index": 2,
+        "explanation": "Keinginan menjual lebih banyak baru separuh cerita. Elastisitas penawaran melihat kemampuan produsen menyesuaikan jumlah produksinya, sehingga besarnya keuntungan yang diincar belum menjawab pertanyaan ini.",
+        "evidence_quote": "Elastisitas penawaran berfokus pada kemampuan produsen dalam menyesuaikan jumlah produksi ketika harga berubah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga sepeda naik 10%. Pengamatan mana yang menjadi bahan untuk mengukur elastisitas harga penawarannya?",
+        "options": [
+          "Pembeli membawa pulang 8% lebih sedikit sepeda dari toko",
+          "Penjualan sepeda listrik sebagai penggantinya naik 8%",
+          "Toko menerima 8% lebih banyak uang dari penjualan sepeda",
+          "Perakit mengirim 8% lebih banyak sepeda ke toko"
+        ],
+        "answer_index": 3,
+        "explanation": "Elastisitas harga penawaran mengukur respons produsen, jadi yang dicatat adalah perubahan jumlah barang yang ditawarkan. Jumlah yang dibeli konsumen menggambarkan reaksi di sisi permintaan.",
+        "evidence_quote": "mengukur seberapa sensitif atau responsif para produsen terhadap perubahan harga di pasar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Percetakan kaus digital biasanya cepat menambah produksi saat harga kaus naik. Perubahan mana yang membuat penawarannya lebih kaku?",
+        "options": [
+          "Harga kaus naik lebih tinggi daripada perkiraan",
+          "Kaus yang sudah jadi menumpuk di gudangnya",
+          "Kaus polos menjadi langka di semua pemasok",
+          "Mesin cetaknya hanya dipakai setengah hari"
+        ],
+        "answer_index": 2,
+        "explanation": "Percetakan itu lentur karena tinggal membeli lebih banyak kaus polos dan menjalankan mesin lebih lama. Jika bahan bakunya sulit didapat, produksi ikut tertahan. Mesin yang menganggur dan stok yang menumpuk malah membuatnya lebih responsif.",
+        "evidence_quote": "mereka hanya perlu membeli lebih banyak kaos polos dan menjalankan mesin lebih lama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga paku naik pagi ini. Pabrik mana yang paling cepat menambah kiriman ke pasar?",
+        "options": [
+          "Pabrik besar dengan semua mesin yang sudah bekerja",
+          "Pabrik modern dengan bahan baku yang baru dipesan",
+          "Pabrik kecil dengan gudang yang masih penuh paku",
+          "Pabrik lama dengan untung per paku yang paling besar"
+        ],
+        "answer_index": 2,
+        "explanation": "Produsen dengan stok melimpah bisa langsung mengirim barang begitu harga naik. Ukuran pabrik atau untung yang besar belum cukup jika tidak ada stok maupun mesin yang menganggur.",
+        "evidence_quote": "Mereka bisa langsung mengirim barang ke pasar begitu harga naik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga tas naik dan bertahan tinggi. Minggu ini sebuah bengkel hanya menjual tas yang sudah jadi. Bulan depan pekerjanya lembur. Dua tahun lagi pemiliknya membuka bengkel kedua. Apa yang ditunjukkan rangkaian ini?",
+        "options": [
+          "Elastisitasnya tetap, karena harga tas tidak berubah lagi setelah naik",
+          "Penawarannya makin elastis, karena pembeli makin terbiasa dengan harga baru",
+          "Penawarannya makin inelastis, karena tiap langkah makan waktu lebih lama",
+          "Penawarannya makin elastis, karena makin banyak hal yang bisa diubah"
+        ],
+        "answer_index": 3,
+        "explanation": "Awalnya produsen hanya menjual apa yang ada, lalu bisa menambah lembur, dan akhirnya bisa membangun fasilitas baru. Makin panjang waktunya, makin besar respons yang mungkin. Kebiasaan pembeli termasuk urusan sisi permintaan.",
+        "evidence_quote": "Produsen bisa membangun fasilitas baru atau masuk ke industri baru, membuat penawaran menjadi sangat elastis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga cabai turun 10%, lalu jumlah cabai yang ditawarkan turun 5%. Berapa koefisien elastisitas penawarannya?",
+        "options": [
+          "0,5",
+          "−0,5",
+          "2",
+          "−2"
+        ],
+        "answer_index": 0,
+        "explanation": "Perubahan jumlah dibagi perubahan harga adalah −5% ÷ −10% = 0,5. Keduanya bergerak searah, jadi hasilnya positif walaupun sama-sama turun. Angka 2 muncul jika pembagiannya terbalik.",
+        "evidence_quote": "Karena arah perubahan harga dan jumlah barang yang ditawarkan searah (keduanya naik atau keduanya turun)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga cengkih naik 30%, tetapi jumlah yang ditawarkan hanya naik 4%. Temanmu berkata bahwa petani cengkih menyimpang dari hukum penawaran. Bagaimana menilai ucapannya?",
+        "options": [
+          "Keliru, karena hukum penawaran hanya berlaku untuk barang buatan pabrik",
+          "Keliru, karena jumlahnya tetap naik bersama harga walau responsnya kecil",
+          "Tepat, karena koefisien di bawah 1 berarti jumlah bergerak melawan harga",
+          "Tepat, karena hukum penawaran menuntut kenaikan jumlah sebesar kenaikan harga"
+        ],
+        "answer_index": 1,
+        "explanation": "Hukum penawaran bicara soal arah: harga naik, jumlah yang ditawarkan ikut naik. Seberapa besar kenaikannya adalah urusan elastisitas, dan koefisien di bawah 1 berarti respons yang kurang peka.",
+        "evidence_quote": "Jika $E_s < 1$: Penawaran kurang responsif (Inelastis).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Layanan transportasi online disebut punya penawaran yang sangat elastis. Fakta mana yang menjadi alasannya?",
+        "options": [
+          "Tarif berubah dalam hitungan menit setelah permintaan naik",
+          "Penumpang berpindah aplikasi dalam hitungan menit setelah tarif naik",
+          "Permintaan melonjak dalam hitungan menit setelah hujan turun",
+          "Jumlah pengemudi bertambah dalam hitungan menit setelah tarif naik"
+        ],
+        "answer_index": 3,
+        "explanation": "Elastisitas penawaran diukur dari respons penyedia jasa terhadap harga. Tarif yang cepat berubah baru menjadi pemicunya. Yang membuat penawarannya elastis adalah pengemudi yang mudah bergerak dan cepat mulai menerima penumpang.",
+        "evidence_quote": "mereka bisa merespons perubahan harga dalam hitungan menit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah penerbit menjual novel yang sama sebagai buku cetak dan e-book. Mengapa penawaran e-book lebih elastis?",
+        "options": [
+          "Salinan tambahannya tersedia seketika dengan biaya hampir nol",
+          "Pembacanya lebih peka terhadap perubahan harga buku",
+          "Keuntungan penerbit dari tiap salinannya lebih besar",
+          "Harga jualnya lebih rendah daripada harga buku cetak"
+        ],
+        "answer_index": 0,
+        "explanation": "Elastisitas penawaran bergantung pada mudahnya menambah jumlah. Satu salinan digital lagi hampir tidak menambah biaya dan bisa ada saat itu juga. Kepekaan pembaca menggambarkan elastisitas permintaan.",
+        "evidence_quote": "Menambah satu salinan digital biayanya hampir nol dan instan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Urutan mana yang menyusun barang dari penawaran paling kaku ke paling lentur?",
+        "options": [
+          "Mangga, guci antik, kertas, aplikasi ponsel",
+          "Guci antik, mangga, kertas, aplikasi ponsel",
+          "Mangga, guci antik, aplikasi ponsel, kertas",
+          "Guci antik, kertas, mangga, aplikasi ponsel"
+        ],
+        "answer_index": 1,
+        "explanation": "Jumlah barang antik tidak bisa ditambah, sehingga paling kaku. Mangga masih bisa bertambah, tetapi menunggu masa tanam dan musim. Kertas bisa diproduksi massal dan disimpan, sedangkan aplikasi tinggal disalin.",
+        "evidence_quote": "| **Produk Pertanian (Padi, Buah)** | Cenderung Inelastis | Butuh waktu tanam dan tergantung musim. |",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_teknik-penghitungan-koefisien-elastisitas-penawaran.html": [
+      {
+        "question": "Harga kue naik dari Rp8.000 menjadi Rp10.000. Jumlah yang ditawarkan naik dari 200 menjadi 220 buah. Dengan nilai awal sebagai pembanding, berapa koefisien elastisitas penawarannya?",
+        "options": [
+          "0,4",
+          "0,01",
+          "0,43",
+          "2,5"
+        ],
+        "answer_index": 0,
+        "explanation": "Jumlah naik 20/200 = 10% dan harga naik 2.000/8.000 = 25%, jadi 10% ÷ 25% = 0,4. Angka 0,43 berasal dari metode nilai tengah, 2,5 dari pembagian terbalik, dan 0,01 dari 20 ÷ 2.000 yang belum dikali P₁/Q₁.",
+        "evidence_quote": "membagi persentase perubahan jumlah barang yang ditawarkan dengan persentase perubahan harga",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga lampu belajar naik dari Rp45.000 menjadi Rp55.000 dan jumlah yang ditawarkan naik dari 80 menjadi 120 buah. Berapa koefisien elastisitas penawarannya dengan metode nilai tengah?",
+        "options": [
+          "1,83",
+          "2",
+          "2,25",
+          "0,5"
+        ],
+        "answer_index": 1,
+        "explanation": "Rata-rata jumlah 100 dan rata-rata harga Rp50.000. Perubahannya 40/100 = 0,4 dan 10.000/50.000 = 0,2, jadi 0,4 ÷ 0,2 = 2. Angka 2,25 muncul jika pembandingnya nilai awal, dan 1,83 jika pembandingnya nilai akhir.",
+        "evidence_quote": "Metode ini menghitung perubahan relatif terhadap **rata-rata** dari nilai awal dan nilai akhir.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Koefisien elastisitas penawaran sebuah pabrik ember adalah 1,5. Jika harga ember naik 4%, berapa kira-kira perubahan jumlah yang ditawarkan?",
+        "options": [
+          "Naik 2,7%",
+          "Naik 5,5%",
+          "Naik 6%",
+          "Naik 1,5%"
+        ],
+        "answer_index": 2,
+        "explanation": "Koefisien 1,5 berarti tiap kenaikan harga 1% dibalas kenaikan jumlah 1,5%. Untuk 4%, hitungannya 4 × 1,5 = 6%. Angka 2,7 muncul jika 4 dibagi 1,5, sedangkan 5,5 muncul jika keduanya dijumlahkan.",
+        "evidence_quote": "Setiap kenaikan harga sebesar 1\\%, produsen akan merespons dengan meningkatkan penawaran sebesar 2%.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Elastisitas penawaran layanan aplikasi berlangganan biasanya terhitung sangat tinggi. Keadaan mana yang paling mungkin menurunkan angka itu pada sebuah aplikasi?",
+        "options": [
+          "Server tambahan baru bisa dipasang beberapa bulan lagi",
+          "Perusahaan makin sering mengiklankan aplikasinya",
+          "Pelanggan mulai pindah ke aplikasi lain yang lebih murah",
+          "Biaya melayani tiap pengguna baru menjadi makin kecil"
+        ],
+        "answer_index": 0,
+        "explanation": "Angkanya tinggi karena kapasitas server bisa ditambah dalam hitungan menit saat harga naik. Jika penambahan itu tertahan, jumlah layanan yang ditawarkan sulit mengikuti harga. Pelanggan yang pindah menggambarkan sisi permintaan.",
+        "evidence_quote": "perusahaan bisa menambah kapasitas server (penawaran) dalam hitungan menit untuk melayani pengguna baru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim menyusun laporan formal. Angka elastisitasnya akan dipakai untuk rencana menaikkan maupun menurunkan harga. Metode mana yang cocok, dan mengapa?",
+        "options": [
+          "Nilai tengah, karena angkanya lebih besar daripada metode lain",
+          "Persentase, karena perubahan besar perlu rumus yang ringkas",
+          "Persentase, karena nilai awalnya menyesuaikan tiap rencana",
+          "Nilai tengah, karena angkanya stabil untuk kedua rencana"
+        ],
+        "answer_index": 3,
+        "explanation": "Metode nilai tengah memakai rata-rata, sehingga angkanya sama baik harga naik maupun turun di antara dua titik itu. Metode persentase lebih cocok untuk perubahan kecil. Hasil nilai tengah juga bisa lebih kecil daripada rumus turunan.",
+        "evidence_quote": "kita sering kali membutuhkan angka yang stabil terlepas dari apakah kita sedang merencanakan kenaikan harga atau mengantisipasi penurunan harga",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari data yang sama, rumus turunan memberi koefisien 1,3 dan metode nilai tengah memberi 1,2. Apa yang bisa kamu simpulkan?",
+        "options": [
+          "Salah satunya keliru, karena data yang sama memberi satu angka",
+          "Golongannya belum jelas sampai kedua angka dirata-rata",
+          "Pembandingnya berbeda, dan penawarannya tetap elastis",
+          "Penawarannya melemah, karena angkanya turun dari 1,3 ke 1,2"
+        ],
+        "answer_index": 2,
+        "explanation": "Rumus turunan memakai nilai awal, sedangkan metode nilai tengah memakai rata-rata, jadi angkanya wajar berbeda. Keduanya di atas 1, sehingga kesimpulannya sama. Beda angka ini tidak menggambarkan perubahan pada penawarannya.",
+        "evidence_quote": "karena kedua metode memakai pembanding yang berbeda. Kesimpulannya tetap sama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menghitung elastisitas penawaran sebuah produk dan mendapat −1,6. Apa yang disampaikan tanda minus itu?",
+        "options": [
+          "Penawaran produk itu kurang peka terhadap harga",
+          "Jumlah yang ditawarkan bergerak berlawanan dengan harga",
+          "Perubahan harganya lebih besar daripada perubahan jumlah",
+          "Harga produk itu sedang turun selama masa pengamatan"
+        ],
+        "answer_index": 1,
+        "explanation": "Tanda minus muncul saat salah satu naik dan yang lain turun. Hasil seperti ini tidak lazim, karena koefisien penawaran hampir selalu positif. Harga yang turun saja belum memberi tanda minus jika jumlahnya ikut turun.",
+        "evidence_quote": "saat harga naik, produsen cenderung menawarkan lebih banyak barang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga makanan di sebuah warung naik 50%. Kokinya hanya punya satu kompor, dan porsi yang ia sediakan bertambah 30%. Bagaimana penawarannya digolongkan?",
+        "options": [
+          "Elastis, karena porsinya tetap bertambah cukup banyak",
+          "Elastis, karena 50% dibagi 30% lebih besar dari 1",
+          "Uniter, karena harga dan porsinya sama-sama bertambah",
+          "Inelastis, karena 30% lebih kecil daripada 50%"
+        ],
+        "answer_index": 3,
+        "explanation": "Koefisiennya 30% ÷ 50% = 0,6, di bawah 1, jadi inelastis. Jumlah yang bertambah tetap bisa tergolong inelastis jika kalah besar dari perubahan harga. Bergerak searah juga belum cukup untuk disebut uniter, karena koefisien uniter tepat 1.",
+        "evidence_quote": "Perubahan jumlah ($\\text{Q}$) lebih kecil daripada perubahan harga ($\\text{P}$).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seminggu setelah harga padi melonjak, elastisitas penawarannya terhitung hanya 0,1. Bagaimana membaca angka serendah itu?",
+        "options": [
+          "Harga padi masih terlalu rendah untuk menarik minat petani",
+          "Tambahan padi masih menunggu proses tumbuh sampai panen",
+          "Petani menahan hasil panennya sampai harga naik lagi",
+          "Pembeli tetap membeli beras walaupun harganya melonjak"
+        ],
+        "answer_index": 1,
+        "explanation": "Petani tidak bisa memanen lebih banyak besok pagi, karena proses biologis butuh waktu. Angka rendah dalam jangka pendek menggambarkan batas itu. Kebiasaan pembeli adalah urusan elastisitas permintaan.",
+        "evidence_quote": "Proses biologis membutuhkan waktu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Harga pasar naik. Perusahaan M punya elastisitas penawaran 0,3 dan perusahaan N 2,4. Apa arti kedua angka itu bagi manajer operasional mereka?",
+        "options": [
+          "M perlu meninjau kapasitasnya, N lebih mudah menambah produksi",
+          "M sebaiknya menunggu, karena pembelinya kurang peka terhadap harga",
+          "M dan N sama siapnya, karena kedua angkanya sama-sama positif",
+          "N perlu meninjau kapasitasnya, M lebih mudah menambah produksi"
+        ],
+        "answer_index": 0,
+        "explanation": "Makin tinggi angkanya, makin mudah perusahaan menyesuaikan produksi dengan harga pasar. Angka rendah pada M memberi alasan untuk menimbang tambahan gudang atau tenaga kerja. Kepekaan pembeli tidak terbaca dari elastisitas penawaran.",
+        "evidence_quote": "Semakin tinggi angkanya, semakin mudah perusahaan kamu menyesuaikan produksi dengan naik-turunnya harga pasar.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_variasi-derajat-elastisitas-penawaran.html": [
+      {
+        "question": "Sebuah gedung lama punya 30 kios. Harga sewanya naik 40%, tetapi jumlah kiosnya tetap 30. Berapa koefisien elastisitas penawarannya, dan seperti apa kurvanya?",
+        "options": [
+          "Tak terhingga, dengan kurva vertikal",
+          "Satu, dengan kurva diagonal",
+          "Nol, dengan kurva vertikal",
+          "Nol, dengan kurva horizontal"
+        ],
+        "answer_index": 2,
+        "explanation": "Jumlahnya berubah 0% saat harga berubah 40%, jadi koefisiennya nol atau inelastis sempurna. Kurvanya tegak karena jumlahnya sama di harga berapa pun. Kurva horizontal menggambarkan keadaan sebaliknya, yaitu elastis sempurna.",
+        "evidence_quote": "| **Inelastis Sempurna** | $E_s = 0$ | Tidak ada respons | Vertikal |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penawaran inelastis digambarkan seperti karet gelang tua: ditarik kuat, memanjangnya sedikit. Gambaran karet mana yang cocok untuk penawaran elastis?",
+        "options": [
+          "Ditarik ringan, memanjangnya jauh",
+          "Ditarik ringan, memanjangnya sebanding",
+          "Ditarik kuat, panjangnya tidak berubah",
+          "Ditarik ringan, panjangnya hampir tetap"
+        ],
+        "answer_index": 0,
+        "explanation": "Tenaga tarikan mewakili perubahan harga dan panjang karet mewakili perubahan jumlah. Pada penawaran elastis, perubahan jumlah lebih besar daripada perubahan harga. Panjang yang sebanding dengan tarikan menggambarkan elastis uniter.",
+        "evidence_quote": "Kamu menarik karet itu dengan tenaga kuat (perubahan harga besar), tetapi karet tersebut hanya memanjang sedikit (perubahan jumlah sedikit).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kurva penawaran sebuah barang berupa garis lurus yang berawal dari titik nol. Harganya naik 15%. Apa yang terjadi pada jumlah yang ditawarkan?",
+        "options": [
+          "Naik kurang dari 15%",
+          "Tidak berubah",
+          "Naik lebih dari 15%",
+          "Naik 15%"
+        ],
+        "answer_index": 3,
+        "explanation": "Garis diagonal dari titik nol adalah kurva penawaran elastis uniter. Pada kategori ini, persentase perubahan jumlah persis sama dengan persentase perubahan harga. Jumlah yang tidak berubah digambarkan dengan garis vertikal.",
+        "evidence_quote": "Kurva penawaran membentuk garis diagonal yang **dimulai dari titik pusat (origin) 0**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga buku gambar naik 10% dan jumlah yang ditawarkan naik 15%. Harga pensil warna naik 40% dan jumlah yang ditawarkan naik 30%. Bagaimana menggolongkan penawaran keduanya?",
+        "options": [
+          "Buku gambar inelastis, pensil warna inelastis",
+          "Buku gambar inelastis, pensil warna elastis",
+          "Buku gambar elastis, pensil warna inelastis",
+          "Buku gambar elastis, pensil warna elastis"
+        ],
+        "answer_index": 2,
+        "explanation": "Koefisien buku gambar adalah 15% ÷ 10% = 1,5, sedangkan pensil warna 30% ÷ 40% = 0,75. Jumlah pensil warna memang naik lebih banyak, tetapi yang menentukan golongan adalah perbandingannya dengan perubahan harga barang itu sendiri.",
+        "evidence_quote": "jika persentase perubahan jumlah barang yang ditawarkan **lebih besar** daripada persentase perubahan harganya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada harga yang sama, dua produsen masing-masing menawarkan 500 unit. Setelah harga naik Rp1.000, produsen M menawarkan 520 unit dan produsen N 900 unit. Jika digambar pada sumbu yang sama, seperti apa kurva penawarannya?",
+        "options": [
+          "Kurva M vertikal, kurva N horizontal",
+          "Kurva M dan kurva N sama-sama landai",
+          "Kurva M landai, kurva N curam",
+          "Kurva M curam, kurva N landai"
+        ],
+        "answer_index": 3,
+        "explanation": "Jumlah M hanya bergerak sedikit saat harga naik, sehingga garisnya menanjak curam. Jumlah N bergerak jauh, sehingga garisnya landai. Kurva vertikal menuntut jumlah yang tetap, padahal M masih menambah 20 unit.",
+        "evidence_quote": "Kurva penawaran cenderung **landai (flat)**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penawaran sebuah bahan bersifat elastis sempurna pada harga Rp5.000. Harga pasarnya turun menjadi Rp4.900. Apa yang terjadi pada jumlah yang ditawarkan?",
+        "options": [
+          "Turun sedikit di atas 2%",
+          "Jatuh ke nol",
+          "Tetap seperti semula",
+          "Turun sekitar 2%"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada harga itu produsen bersedia memasok berapa pun, tetapi di bawahnya mereka berhenti memasok. Penurunan 2% cocok untuk elastis uniter, sedangkan jumlah yang tetap adalah ciri inelastis sempurna.",
+        "evidence_quote": "jika harga turun sedikit saja di bawah harga tersebut, penawaran akan langsung jatuh ke angka nol",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pabrik mainan sudah berproduksi pada batas mutlak kemampuannya. Besok harga mainan naik tajam. Dalam jangka sangat pendek, penawaran pabrik itu masuk kategori apa?",
+        "options": [
+          "Elastis, karena mainan termasuk barang industri manufaktur",
+          "Inelastis sempurna, karena produksinya tidak bisa ditambah lagi",
+          "Elastis sempurna, karena pabrik bersedia menjual semua barangnya",
+          "Elastis uniter, karena produksinya setara dengan kapasitasnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Barang manufaktur seperti mainan memang contoh penawaran elastis, tetapi itu berlaku selama ada lembur atau mesin menganggur yang bisa dipakai. Saat batas mutlak tercapai, harga setinggi apa pun tidak menambah jumlahnya.",
+        "evidence_quote": "produk dengan kapasitas produksi yang sudah mencapai batas maksimal absolut dalam jangka sangat pendek",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Koefisien penawaran sebuah barang bergeser dari 0,8 menjadi 1,3. Apa yang berubah?",
+        "options": [
+          "Respons jumlahnya kini lebih besar daripada perubahan harga",
+          "Kurva penawarannya kini lebih curam daripada sebelumnya",
+          "Jumlahnya kini naik saat harga naik, padahal dulu turun",
+          "Jumlah yang ditawarkan kini 50% lebih banyak dari semula"
+        ],
+        "answer_index": 0,
+        "explanation": "Angka 1 adalah batas antara inelastis dan elastis. Di 0,8 jumlah sudah bergerak searah dengan harga, hanya persentasenya lebih kecil. Koefisien yang membesar berarti kurva cenderung makin landai, dan angkanya tidak menyebut berapa banyak barang yang ditawarkan.",
+        "evidence_quote": "elastisitas uniter sering kali menjadi titik teoretis atau transisi antara kondisi inelastis dan elastis",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pemerintah mengenakan pajak pada suatu barang. Penjualnya sulit mengurangi jumlah yang dijual, sedangkan pembelinya mudah pindah ke barang lain. Siapa yang menanggung bagian pajak lebih besar?",
+        "options": [
+          "Penjual, karena ia yang menyetor pajak ke negara",
+          "Penjual, karena paling sulit menyesuaikan diri",
+          "Pembeli, karena paling mudah menyesuaikan diri",
+          "Pembeli, karena pajak menjadi bagian dari harga jual"
+        ],
+        "answer_index": 1,
+        "explanation": "Beban pajak lebih banyak jatuh pada pihak yang kurang fleksibel. Di sini penjual tidak bisa menghindar dengan mengurangi produksi, sedangkan pembeli punya jalan keluar. Alasan soal siapa yang menyetor tidak dipakai dalam penalaran ini.",
+        "evidence_quote": "beban pajak akan lebih banyak ditanggung oleh pihak yang kurang fleksibel dalam menyesuaikan diri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penawaran sebuah pabrik sandal selama ini inelastis. Pemiliknya ingin penawarannya bergeser ke kategori elastis. Langkah mana yang paling mendukung?",
+        "options": [
+          "Menyediakan mesin cadangan dan stok bahan baku",
+          "Menaikkan harga jual lebih dulu daripada pesaing",
+          "Memasang iklan supaya permintaan sandal melonjak",
+          "Menjalankan semua mesin penuh sepanjang tahun"
+        ],
+        "answer_index": 0,
+        "explanation": "Kategori elastis datang dari fleksibilitas produksi, misalnya bahan baku dan mesin yang siap dipakai saat harga naik. Iklan dan harga menyentuh sisi pembeli. Mesin yang selalu penuh malah tidak menyisakan ruang untuk menambah produksi.",
+        "evidence_quote": "Karena mereka memiliki stok bahan baku yang melimpah dan mesin cadangan, mereka mampu meningkatkan produksi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_faktor-faktor-penentu-elastisitas-penawaran.html": [
+      {
+        "question": "Pabrik biskuit K mampu membuat 100 ton sebulan dan kini membuat 97 ton. Pabrik L mampu membuat 40 ton dan kini membuat 20 ton. Harga biskuit naik. Penawaran siapa yang cenderung lebih elastis?",
+        "options": [
+          "K, karena kemampuan produksinya jauh lebih besar",
+          "L, karena separuh kemampuannya belum terpakai",
+          "K, karena mesinnya sudah berjalan hampir penuh",
+          "Sama saja, karena harga yang dihadapi keduanya sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang menentukan adalah ruang yang tersisa untuk menambah produksi. L bisa menyalakan mesin yang menganggur, sedangkan K hampir mentok. Pabrik yang besar tetap kaku jika kapasitasnya sudah terpakai.",
+        "evidence_quote": "mereka dapat dengan mudah meningkatkan produksi dengan menyalakan mesin yang menganggur",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga sapu naik. Dalam beberapa hari, pembuat keset ikut membuat sapu. Faktor apa yang membuat respons secepat ini mungkin?",
+        "options": [
+          "Pekerjanya punya keahlian khusus membuat keset",
+          "Kapasitas pembuatan kesetnya sudah terpakai penuh",
+          "Keset dan sapu sama-sama barang yang tahan lama",
+          "Pekerja dan bahannya mudah dialihkan ke barang lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Inilah mobilitas faktor produksi yang tinggi: tenaga kerja umum dan bahan yang mudah didapat bisa dipindah ke barang yang harganya naik. Keahlian yang terlalu khusus malah menyulitkan perpindahan itu.",
+        "evidence_quote": "produsen bisa dengan cepat beralih memproduksi barang yang harganya sedang naik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siang hari harga ikan segar di pasar jatuh. Seorang nelayan masih punya satu keranjang penuh, tanpa lemari pendingin. Apa yang cenderung terjadi pada penawarannya?",
+        "options": [
+          "Ikannya dijual sebagian, jadi jumlahnya turun sebanding dengan harga",
+          "Ikannya ditahan sampai harga pulih, jadi jumlahnya turun bersama harga",
+          "Ikannya habis lebih cepat, jadi jumlahnya sangat peka terhadap harga",
+          "Ikannya tetap dijual semua, jadi jumlahnya hampir tidak mengikuti harga"
+        ],
+        "answer_index": 3,
+        "explanation": "Barang yang mudah rusak harus segera dijual berapa pun harganya sebelum membusuk, sehingga penawarannya cenderung inelastis. Menahan barang sampai harga membaik hanya bisa dilakukan pada barang yang tahan disimpan.",
+        "evidence_quote": "Produsen harus segera menjualnya berapa pun harganya di pasar sebelum membusuk.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah salon sepi pada hari Selasa dan kewalahan pada hari Sabtu. Mengapa waktu luang hari Selasa tidak membantu melayani lonjakan hari Sabtu?",
+        "options": [
+          "Jasa yang tidak terpakai tidak bisa disimpan",
+          "Kenaikan tarif jasa belum sempat direspons pekerja",
+          "Penambahan jasa menunggu pembangunan cabang baru",
+          "Tenaga kerja jasa sulit dipindahkan antarusaha"
+        ],
+        "answer_index": 0,
+        "explanation": "Pabrik baju bisa menumpuk stok saat sepi, sedangkan salon tidak bisa menyimpan layanan potong rambut. Karena itu penawaran jasa cenderung lebih kaku saat permintaan mendadak naik.",
+        "evidence_quote": "Karena jasa tidak bisa disimpan untuk masa depan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Harga cokelat batang naik. Tindakan mana yang menggambarkan penyesuaian jangka pendek?",
+        "options": [
+          "Pabrik menambah pesanan kakao untuk mesin yang ada",
+          "Toko menjual cokelat yang masih tersisa di lemarinya",
+          "Pabrik mendirikan gedung produksi di kota yang lain",
+          "Pabrik membeli mesin tambahan untuk membuka lini baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam jangka pendek, bahan baku dan jam kerja bisa ditambah, sedangkan kapasitas totalnya tetap. Mesin dan gedung baru termasuk jangka panjang. Menjual apa yang tersisa menggambarkan jangka waktu sangat pendek.",
+        "evidence_quote": "Produsen dapat mengubah beberapa faktor produksi (seperti menambah jam lembur atau menambah bahan baku)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga kacamata bertahan tinggi selama bertahun-tahun, tetapi pabrik yang ada tidak pernah memperbesar diri. Mengapa penawaran di pasar tetap bisa bertambah banyak dalam jangka panjang?",
+        "options": [
+          "Pedagang sempat mengeluarkan sisa stok dari gudang",
+          "Pekerja di pabrik yang ada sempat menambah lembur",
+          "Produsen lain sempat masuk dan ikut memasok",
+          "Pembeli sempat mencari barang pengganti kacamata"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam jangka panjang semua faktor produksi bisa berubah, termasuk siapa saja yang berproduksi. Lembur dan stok gudang adalah penyesuaian yang lebih terbatas. Barang pengganti memengaruhi permintaan.",
+        "evidence_quote": "perusahaan baru bisa masuk ke industri tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga chip melonjak, tetapi pasokannya hampir tidak bertambah. Temuan mana yang akan melemahkan penjelasan bahwa penawaran chip memang kaku dalam jangka pendek?",
+        "options": [
+          "Pabrik chip baru ternyata selesai setelah tiga tahun",
+          "Permintaan barang elektronik ternyata terus melonjak",
+          "Setengah mesin di pabrik chip ternyata menganggur",
+          "Teknologi pembuatan chip ternyata sulit dipindahkan"
+        ],
+        "answer_index": 2,
+        "explanation": "Penjelasan itu bertumpu pada pabrik yang bekerja hampir 100%, teknologi yang sulit dipindah, dan lamanya pembangunan. Jika banyak mesin menganggur, produksi semestinya bisa cepat ditambah. Temuan soal waktu dan teknologi malah mendukung penjelasannya.",
+        "evidence_quote": "Pabrik chip (Fabs) sudah beroperasi pada kapasitas hampir 100%.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Produsen tas kain dan produsen pesawat terbang sama-sama kehabisan stok. Harga barang keduanya naik 20%. Faktor apa yang paling menjelaskan mengapa produsen tas bisa merespons lebih cepat?",
+        "options": [
+          "Tahan lamanya barang yang mereka hasilkan",
+          "Mudahnya mendapatkan tenaga kerja dan bahan",
+          "Banyaknya pembeli yang menunggu barangnya",
+          "Besarnya kenaikan harga yang mereka hadapi"
+        ],
+        "answer_index": 1,
+        "explanation": "Produksi pesawat memerlukan teknisi tingkat tinggi dan sertifikasi rumit, sehingga mobilitas faktor produksinya rendah. Daya tahan barang membantu jika ada stok di gudang, padahal stok keduanya habis. Kenaikan harganya pun sama.",
+        "evidence_quote": "Jika produksi memerlukan tenaga ahli spesifik atau mesin khusus, produsen akan sulit menambah kapasitas dalam waktu singkat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah usaha menawarkan 1.000 unit. Harga naik 20% dan bertahan. Elastisitas penawarannya 0,4 dalam jangka pendek dan 1,5 dalam jangka panjang. Dihitung dari jumlah awal, berapa tambahan unitnya di jangka pendek, lalu di jangka panjang?",
+        "options": [
+          "400 unit, lalu 1.500 unit",
+          "20 unit, lalu 75 unit",
+          "80 unit, lalu 300 unit",
+          "300 unit, lalu 80 unit"
+        ],
+        "answer_index": 2,
+        "explanation": "Jangka pendek: 0,4 × 20% = 8%, atau 80 unit. Jangka panjang: 1,5 × 20% = 30%, atau 300 unit. Angka 400 dan 1.500 muncul jika koefisien langsung dikali jumlah awal tanpa memperhitungkan kenaikan harga 20%.",
+        "evidence_quote": "semakin lama waktu yang dimiliki produsen untuk beradaptasi, semakin elastis penawarannya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pemerintah memberi subsidi pada barang yang penawarannya inelastis, dengan harapan barang itu lebih banyak tersedia. Hasil mana yang paling mungkin?",
+        "options": [
+          "Jumlah barang naik banyak, lalu harganya turun tajam",
+          "Keuntungan produsen naik, jumlah barang bertambah sedikit",
+          "Jumlah barang naik banyak, keuntungan produsen tidak berubah",
+          "Jumlah barang dan keuntungan produsen sama-sama tetap"
+        ],
+        "answer_index": 1,
+        "explanation": "Penawaran yang inelastis berarti produsen sulit menambah jumlah, walaupun ada bantuan dana. Subsidi itu akhirnya lebih terasa sebagai tambahan keuangan bagi produsen, sehingga harapan soal ketersediaan barang bisa meleset.",
+        "evidence_quote": "pemberian subsidi mungkin hanya akan menguntungkan produsen secara finansial tanpa banyak menambah jumlah barang di pasar",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_aplikasi-elastisitas-dalam-kebijakan-pemerintah-dan-pasar.html": [
+      {
+        "question": "Penjual wajib menyetor pajak Rp1.000 per botol. Setelah pajak berlaku, harga yang dibayar pembeli naik Rp700. Bagaimana pembagian beban pajak yang sebenarnya?",
+        "options": [
+          "Pembeli Rp300, penjual Rp700",
+          "Pembeli Rp1.000, penjual Rp0",
+          "Pembeli Rp0, penjual Rp1.000",
+          "Pembeli Rp700, penjual Rp300"
+        ],
+        "answer_index": 3,
+        "explanation": "Insiden pajak melihat siapa yang akhirnya menanggung, terlepas dari siapa yang menyetor. Pembeli membayar Rp700 lebih mahal, dan sisa Rp300 mengurangi yang diterima penjual. Jawaban penjual Rp1.000 hanya melihat siapa yang dikenai pajak.",
+        "evidence_quote": "yaitu pembagian beban pajak yang sebenarnya antara pembeli dan penjual",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pajak Rp2.000 dikenakan pada barang dengan elastisitas penawaran 1,5 dan elastisitas permintaan 0,5 (nilai mutlak). Berapa bagian yang ditanggung pembeli?",
+        "options": [
+          "Rp1.000",
+          "Rp500",
+          "Rp1.500",
+          "Rp2.000"
+        ],
+        "answer_index": 2,
+        "explanation": "Beban pembeli dibanding beban penjual sama dengan 1,5 dibanding 0,5, atau 3 banding 1. Pembeli menanggung tiga perempat dari Rp2.000, yaitu Rp1.500. Angka Rp500 muncul jika kedua elastisitas tertukar letaknya.",
+        "evidence_quote": "\\frac{\\text{Beban Pembeli}}{\\text{Beban Penjual}} = \\frac{\\text{E}_s}{\\text{E}_d}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Suatu barang punya elastisitas permintaan 0,6 (nilai mutlak) dan elastisitas penawaran 0,2. Jika barang itu dikenai pajak, siapa yang menanggung bagian lebih besar?",
+        "options": [
+          "Pembeli, karena elastisitas permintaannya lebih besar",
+          "Pembeli, karena permintaannya inelastis atau di bawah 1",
+          "Penjual, karena penawarannya lebih kaku daripada permintaan",
+          "Sama besar, karena keduanya sama-sama inelastis"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang dibandingkan adalah elastisitas kedua pihak. Permintaan 0,6 memang inelastis, tetapi penawaran 0,2 lebih kaku lagi, jadi beban lebih banyak jatuh pada penjual. Melihat satu sisi saja bisa memberi kesimpulan terbalik.",
+        "evidence_quote": "siapa yang menanggung beban lebih besar bergantung pada **elastisitas relatif** antara permintaan dan penawaran",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah kafe dikenai pajak Rp2.000 per gelas, tetapi harga jualnya hanya naik Rp300. Keadaan mana yang paling mungkin menjelaskannya?",
+        "options": [
+          "Pelanggannya tetap datang walau harga naik",
+          "Pelanggannya punya banyak pilihan kafe lain",
+          "Pajaknya resmi dikenakan kepada pihak kafe",
+          "Kafe itu mudah mengurangi jumlah gelasnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Saat permintaan elastis, pembeli berhenti membeli jika pajak dibebankan ke harga, sehingga penjual menanggung sebagian besar. Pelanggan yang bertahan akan membuat kafe leluasa menaikkan harga. Penjual yang mudah mengurangi jumlah malah menanggung lebih sedikit.",
+        "evidence_quote": "Jika penjual mencoba membebankan pajak ke harga jual, konsumen akan berhenti membeli.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemerintah menyubsidi beras. Anggap permintaannya inelastis, sedangkan penawarannya jauh lebih lentur. Siapa yang terutama merasakan manfaatnya, dan lewat jalan apa?",
+        "options": [
+          "Konsumen, karena pengeluarannya untuk beras berkurang",
+          "Produsen, karena beras yang terjual melonjak tajam",
+          "Konsumen, karena mereka membeli beras jauh lebih banyak",
+          "Produsen, karena harga jual berasnya bertahan tinggi"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada permintaan inelastis, jumlah yang dibeli tidak banyak berubah. Manfaatnya datang dari harga pasar yang turun banyak, sehingga belanja rumah tangga lebih ringan. Produsen lebih banyak menikmati subsidi ketika penawarannya yang inelastis.",
+        "evidence_quote": "Harga pasar akan turun drastis, sehingga pengeluaran rumah tangga berkurang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat kota membatasi tarif sewa kamar di bawah harga keseimbangan. Di kota mana kekurangan kamar cenderung paling parah?",
+        "options": [
+          "Kota yang penyewanya kurang peka harga, tetapi pemilik kamarnya peka",
+          "Kota yang penyewa dan pemilik kamarnya sama-sama peka harga",
+          "Kota yang penyewanya peka harga, tetapi pemilik kamarnya kurang peka",
+          "Kota yang penyewa dan pemilik kamarnya sama-sama kurang peka harga"
+        ],
+        "answer_index": 1,
+        "explanation": "Kekurangan melebar dari dua arah. Penyewa yang peka ingin menyewa jauh lebih banyak saat tarif rendah, dan pemilik yang peka cepat menarik kamarnya. Jika hanya satu pihak yang peka, celahnya melebar dari satu arah saja.",
+        "evidence_quote": "Karena pembeli ingin membeli jauh lebih banyak, sementara penjual cepat menarik barangnya dari pasar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemerintah menetapkan harga minimum gabah di atas harga keseimbangan. Apa yang cenderung muncul di pasar?",
+        "options": [
+          "Gabah langka, karena pembeli berebut sebelum harga naik lagi",
+          "Gabah berlebih, karena pembeli menimbun lalu menjualnya kembali",
+          "Gabah berlebih, karena yang ditawarkan melampaui yang dibeli",
+          "Gabah langka, karena petani menarik hasil panennya dari pasar"
+        ],
+        "answer_index": 2,
+        "explanation": "Harga minimum di atas keseimbangan menghasilkan surplus, yaitu pasokan yang melebihi pembelian. Kelangkaan adalah akibat harga maksimum yang dipasang di bawah keseimbangan, saat penjual menarik barangnya.",
+        "evidence_quote": "Terjadi surplus (kelebihan pasokan).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah negara memajaki minuman berpemanis supaya warganya mengurangi gula. Pertanyaan mana yang paling menentukan apakah tujuan itu akan tercapai?",
+        "options": [
+          "Apakah pabriknya mampu mengurangi produksi saat pajak berlaku",
+          "Apakah pajaknya disetor oleh penjual atau langsung oleh pembeli",
+          "Apakah penerimaan pajaknya cukup besar untuk menambah kas negara",
+          "Apakah pembelinya mau beralih ke minuman lain saat harga naik"
+        ],
+        "answer_index": 3,
+        "explanation": "Konsumsi baru banyak berkurang jika permintaannya elastis, misalnya karena orang berganti ke air mineral. Penerimaan yang besar bisa menjadi tanda sebaliknya, yaitu orang tetap membeli walau harganya naik.",
+        "evidence_quote": "kenaikan harga akibat pajak akan membuat orang beralih ke air mineral (substitusi)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua daerah mengenakan pajak yang sama pada kantong plastik. Di daerah Utara pemakaiannya turun tajam. Di daerah Selatan pemakaiannya hampir tetap. Bagaimana membaca hasil ini?",
+        "options": [
+          "Utara lebih berhasil untuk kedua tujuan, karena warganya peka terhadap harga",
+          "Selatan lebih berhasil untuk kedua tujuan, karena pajaknya tetap masuk ke kas",
+          "Utara mendekati tujuan mengisi kas, Selatan mendekati tujuan mengubah perilaku",
+          "Utara mendekati tujuan mengubah perilaku, Selatan mendekati tujuan mengisi kas"
+        ],
+        "answer_index": 3,
+        "explanation": "Permintaan di Utara elastis, jadi perilaku berubah, tetapi barang yang terkena pajak menyusut. Permintaan di Selatan inelastis, jadi pajak tetap masuk sementara kebiasaannya bertahan. Kedua tujuan itu membutuhkan jenis permintaan yang berlawanan.",
+        "evidence_quote": "mereka mencari barang dengan permintaan yang **inelastis**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang menteri keuangan harus memilih memajaki garam dapur atau tiket konser. Jika ukurannya hanya kestabilan penerimaan, mana yang lebih cocok menurut konsep elastisitas?",
+        "options": [
+          "Garam, karena orang tetap membelinya walau harganya naik",
+          "Tiket konser, karena harga satuannya jauh di atas harga garam",
+          "Tiket konser, karena pembelinya mampu membayar harga lebih tinggi",
+          "Garam, karena penjualnya akan menanggung sebagian besar pajak"
+        ],
+        "answer_index": 0,
+        "explanation": "Penerimaan stabil jika jumlah yang terjual tidak banyak turun setelah pajak, dan itu ciri permintaan inelastis. Tiket yang mahal belum tentu stabil, karena pembelinya bisa batal menonton. Pada permintaan inelastis, beban utamanya ada di konsumen.",
+        "evidence_quote": "| **Pajak** | Beban utama di konsumen; Penerimaan negara tinggi. |",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}
