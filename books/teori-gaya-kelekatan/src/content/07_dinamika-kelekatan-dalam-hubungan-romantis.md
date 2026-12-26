@@ -87,6 +87,8 @@ Kedua belah pihak terus-menerus menuntut kepastian dan validasi dari pasangannya
 
 Untuk mengubah dinamika hubungan, langkah pertama yang harus dilakukan adalah berhenti menyalahkan karakter pasangan dan mulai melihat pola interaksi tersebut sebagai musuh bersama yang sebenarnya.
 
+Saran ini berlaku untuk hubungan yang aman. Kalau pasanganmu memukul, mengancam, atau mengendalikan hidupmu, tanggung jawabnya ada pada pelaku, jadi utamakan keselamatanmu dan mintalah bantuan orang yang kamu percaya atau pendamping korban kekerasan.
+
 ### Strategi untuk Si Cemas
 
 1. **Latih Self-Soothing:** Saat rasa panik mulai melanda, cobalah menenangkan diri sendiri terlebih dahulu sebelum menuntut penjelasan dari pasangan.

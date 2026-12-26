@@ -104,6 +104,8 @@ flowchart TD
    * Menunjuk figur yang stabil untuk memimpin barisan terdepan dengan ritme jalan cepat tanpa berlari.
 4. **Penyisiran Barisan Belakang (*Rear Guard Support*):** Pemimpin mengambil posisi di garis belakang guna memastikan tidak ada korban yang tertinggal, sekaligus memberikan jaminan psikologis bahwa evakuasi dilakukan menyeluruh.
 
+Jangan masuk atau kembali ke ruangan yang berasap, dan jangan menyuruh orang lain melakukannya. Kalau ada yang tertinggal, keluarlah dulu, lalu segera beri tahu petugas pemadam di mana orang itu terakhir terlihat.
+
 ---
 
 ### 5. Dinamika Pengambilan Keputusan di Bawah Tekanan

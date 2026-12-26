@@ -56,7 +56,7 @@ Saat kamu tidak sanggup membayar cicilan tepat waktu, bersiaplah menghadapi rent
 
 ### 2.3 Mengganggu Kesehatan Mental
 
-Ditagih debt collector atau sekadar mikirin saldo minus bisa bikin stres. Beban mental akibat utang sering memicu kecemasan, kurang tidur, sampai depresi yang mengganggu aktivitas sehari-hari.
+Ditagih debt collector atau sekadar mikirin saldo minus bisa bikin stres. Beban mental akibat utang sering memicu kecemasan, kurang tidur, sampai depresi yang mengganggu aktivitas sehari-hari. Kalau kamu merasa sangat tertekan, ceritakan kepada orang yang kamu percaya, psikolog, atau dokter. Kalau terpikir untuk menyakiti diri, segera cari pertolongan dan datangi IGD rumah sakit terdekat.
 
 ### 2.4 Pola "Gali Lubang Tutup Lubang"
 
@@ -109,7 +109,7 @@ Cek lagi pengeluaran harian. Potong biaya ngopi di luar atau langganan streaming
 Tidak mau terjeblos di lubang yang sama? Ikuti prinsip berikut:
 
 * **Teliti Dulu Sebelum Tanda Tangan:** Baca betul klausul soal penalti dan denda keterlambatan. Banyak jebakan tersembunyi di kontrak berhuruf kecil.
-* **Coret Pinjol Ilegal:** Pinjamlah hanya dari institusi resmi terdaftar di OJK. Jangan pernah berurusan dengan rentenir online yang gampang mencairkan uang tapi merampas data pribadimu.
+* **Coret Pinjol Ilegal:** Pinjamlah hanya dari institusi resmi terdaftar di OJK. Jangan pernah berurusan dengan rentenir online yang gampang mencairkan uang tapi merampas data pribadimu. Kalau kamu telanjur terjerat dan diancam saat ditagih, jangan hadapi sendirian. Simpan buktinya, ceritakan kepada orang yang kamu percaya, dan laporkan ancaman itu kepada pihak berwajib.
 * **Setop "Gali Lubang":** Tambal utang pakai utang baru itu ibarat minum air laut saat haus. Semakin diteguk, semakin menyiksa.
 * **Tahan Diri untuk Keinginan:** Kalau barangnya cuma "lucu" atau "sedang tren", tundalah membelinya. Belanjalah dengan uang yang sudah ada di dompet, dan biarkan limit paylater tak tersentuh.
 * **Siapkan Dana Darurat:** Punya tabungan darurat membuatmu tenang. Saat ada kondisi mendadak seperti sakit atau atap rumah bocor, kamu tidak langsung lari cari pinjaman.

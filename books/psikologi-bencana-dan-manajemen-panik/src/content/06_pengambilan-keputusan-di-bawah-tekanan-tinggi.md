@@ -100,6 +100,8 @@ Mari telaah penerapan prinsip-prinsip ini dalam simulasi kedaruratan di lantai 1
    - *Decide:* Mengalihkan jalur evakuasi menuju tangga darurat sisi timur.
    - *Act:* Merunduk rendah di bawah lapisan asap dan bergerak terarah menuju tangga darurat sisi timur.
 
+Dalam kebakaran sungguhan, jangan menunda keluar demi mengambil barang, dan jangan gunakan lift. Kalau semua jalur keluar tertutup asap tebal, masuklah ke ruangan yang bebas asap, tutup pintunya, sumbat celahnya dengan kain, lalu hubungi pemadam kebakaran dan beri tanda dari jendela.
+
 ## Melatih Kesiapan Kognitif Sebelum Krisis
 
 Membangun kesiapan kognitif memerlukan latihan berkelanjutan sebelum krisis sesungguhnya terjadi:
