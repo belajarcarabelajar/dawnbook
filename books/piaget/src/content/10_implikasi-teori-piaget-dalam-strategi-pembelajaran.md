@@ -16,7 +16,7 @@ Dalam model ini, eksplorasi fisik sangat ditonjolkan. Guru lebih sering melontar
 
 Memaksa anak belajar sesuatu di luar tahap perkembangannya sering kali berujung pada kebingungan. Ibarat menginstal *game* berat di komputer jadul, sistemnya pasti akan kewalahan. Karena itu, instruksi harus selalu disesuaikan dengan tahap kognitif anak.
 
-Untuk anak tahap Praoperasional (seperti TK atau awal SD), instruksi perlu dibuat sesingkat mungkin. Gunakan banyak alat peraga visual. Mengajar berhitung dengan tumpukan kelereng asli akan jauh lebih masuk akal bagi mereka ketimbang hanya menulis angka abstrak di kertas.
+Untuk anak tahap Praoperasional (seperti TK atau awal SD), instruksi perlu dibuat sesingkat mungkin. Gunakan banyak alat peraga visual. Mengajar berhitung dengan tumpukan kelereng asli akan jauh lebih masuk akal bagi mereka ketimbang hanya menulis angka abstrak di kertas. Untuk anak yang masih suka memasukkan benda ke mulut, ganti kelereng dengan balok besar supaya ia tidak tersedak.
 
 Ketika mereka masuk ke tahap Operasional Konkret, mereka sudah bisa mengklasifikasi objek. Berikan eksperimen sains sederhana tempat mereka bisa langsung memanipulasi variabel. Kaitkan juga materi dengan kejadian sehari-hari yang dekat dengan dunia mereka.
 

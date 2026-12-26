@@ -120,7 +120,7 @@ flowchart LR
 
 * **Dinamika Saat Terjadi Erupsi:**
   * Komunikasi komando terpusat melalui instalasi pengeras suara tunggal desa meredam kepanikan akibat rumor tak berdasar.
-  * Tim evakuasi langsung menuju titik penjemputan warga rentan tanpa menunggu komando eksternal.
+  * Tim evakuasi langsung menuju titik penjemputan warga rentan tanpa menunggu komando eksternal. Penjemputan ini hanya dilakukan di luar zona yang sudah dilarang petugas, jadi warga rentan sebaiknya dipindahkan lebih awal, saat status gunung mulai naik.
   * Di lokasi penampungan sementara, keakraban antarwarga memungkinkan ventilasi emosi dan dukungan timbal balik terjadi spontan tanpa harus menunggu intervensi konselor profesional.
 
 * **Capaian dan Dampak:** Pemulihan fungsional berlangsung lebih cepat karena kohesi sosial bertahan dari tekanan bencana dan bertransformasi menjadi modalitas kolektif yang memperkuat daya tahan jangka panjang.

@@ -65,6 +65,8 @@ Sebagai gambaran praktis, mari kita lihat bagaimana Budi, seorang pasien dewasa,
   $$
   </div>
 
+Batas itu untuk orang dewasa seperti Budi. Dosis anak mengikuti berat badan dan umurnya, jadi pakai takaran dari dokter atau yang tertulis di kemasan obat anak.
+
 ### Tips Lain agar Lebih Nyaman
 
 - Gunakan aplikasi pesan di ponsel atau papan tulis kecil selama beberapa hari pertama agar otot-otot tenggorokanmu bisa beristirahat penuh tanpa dipaksa berbicara.
