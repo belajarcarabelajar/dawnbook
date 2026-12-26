@@ -68,7 +68,7 @@ Penderitaan hanya akan menjadi keputusasaan jika ia kehilangan maknanya. Namun, 
 
 Frankl merancang metode praktis untuk membebaskan pasien dari lingkaran setan kecemasan dan obsesi:
 
-1. **Intensi Paradoks (*Paradoxical Intention*):** Teknik ini menantang seseorang untuk menginginkan hal yang paling mereka takuti. Misalnya, jika kamu tersiksa oleh insomnia, cobalah memaksa diri untuk tetap terjaga sepanjang malam. Begitu tekanan untuk harus tertidur dilepaskan, kecemasan biasanya mereda dan tidur datang dengan sendirinya.
+1. **Intensi Paradoks (*Paradoxical Intention*):** Teknik ini menantang seseorang untuk menginginkan hal yang paling mereka takuti. Misalnya, jika kamu tersiksa oleh insomnia, cobalah memaksa diri untuk tetap terjaga sepanjang malam. Begitu tekanan untuk harus tertidur dilepaskan, kecemasan biasanya mereda dan tidur datang dengan sendirinya. Jika susah tidur terus berlanjut, periksakan diri ke dokter.
 2. **Derefleksi (*Dereflection*):** Langkah ini mengalihkan perhatian yang berlebihan dari diri sendiri dan masalah pribadi menuju hal-hal atau orang lain di luar sana yang membutuhkan kontribusi nyata.
 
 ### 6. Contoh Penerapan Logoterapi
