@@ -1,0 +1,1853 @@
+{
+  "book": "teori-permainan-game-theory",
+  "chapters": {
+    "content/01_pengantar-teori-permainan.html": [
+      {
+        "question": "Kamu ingin mengebut supaya cepat sampai, lalu mengurungkan niat. Pertimbangan mana yang menunjukkan interaksi strategis?",
+        "options": [
+          "Bensin akan lebih boros bila mobil dipacu sepanjang perjalanan",
+          "Penumpang di sebelahmu mudah mual bila mobil melaju terlalu cepat",
+          "Jarak ke tujuan terlalu dekat untuk menghemat banyak waktu",
+          "Pengemudi lain mungkin ikut mengebut karena sama-sama ingin cepat"
+        ],
+        "answer_index": 3,
+        "explanation": "Interaksi strategis muncul ketika pilihanmu bergantung pada perkiraan tentang tindakan orang lain. Rasa mual penumpang juga alasan yang masuk akal, tetapi ia tidak sedang memilih tindakan yang harus kamu perkirakan.",
+        "evidence_quote": "sangat bergantung pada perkiraan kamu tentang apa yang akan dilakukan pengemudi lain",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pengelola pantai menghitung hasil dari dua masukan: keputusannya membuka lokasi dan cuaca hari itu. Perubahan mana yang menggeser analisisnya dari teori keputusan ke teori permainan?",
+        "options": [
+          "Hasilnya dihitung dalam rupiah, yang semula jumlah pengunjung",
+          "Pantai sebelah menyesuaikan tiketnya dengan keputusan itu",
+          "Cuaca dihitung dengan peluang yang jauh lebih teliti",
+          "Pilihan membuka lokasi dirinci menjadi lima jam buka"
+        ],
+        "answer_index": 1,
+        "explanation": "Teori permainan membutuhkan pihak lain yang punya tujuan dan ikut memperhitungkan langkahmu. Cuaca tetap termasuk keadaan alam, seteliti apa pun peluangnya dihitung.",
+        "evidence_quote": "adalah agen yang cerdas, memiliki tujuan, dan juga sedang menganalisis kamu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa yang ditambahkan John Nash pada teori permainan di era 1950-an?",
+        "options": [
+          "Pembuktian teorema minimax sebagai fondasi awal teori ini",
+          "Kajian awal tentang permainan kartu yang memicu lahirnya teori ini",
+          "Analisis untuk permainan yang hasilnya tidak harus menang-kalah",
+          "Buku yang resmi membawa teori ini menjadi alat analisis ekonomi"
+        ],
+        "answer_index": 2,
+        "explanation": "Nash membawa teori ini melampaui permainan menang-kalah murni lewat konsep Ekuilibrium Nash. Teorema minimax dibuktikan John von Neumann pada 1928, dan buku tahun 1944 ditulis von Neumann bersama Oskar Morgenstern.",
+        "evidence_quote": "memperluas teori ini melampaui permainan \"menang-kalah\" murni",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer bus menurunkan tarif karena hitungannya menunjukkan untung bulan ini naik. Pertanyaan mana yang paling sesuai dengan rasionalitas strategis?",
+        "options": [
+          "Apa yang akan dilakukan perusahaan bus lain sesudah tarif turun?",
+          "Seberapa teliti hitungan untung yang dibuat untuk bulan ini?",
+          "Apakah tarif lama pernah memberi untung yang lebih tinggi?",
+          "Seberapa banyak penumpang yang sudah tahu tarif barunya?"
+        ],
+        "answer_index": 0,
+        "explanation": "Rasionalitas strategis berarti memikirkan langkah lawan di masa depan, selain langkahmu saat ini. Memeriksa ketelitian hitungan juga berguna, tetapi hitungan itu masih melihat satu pihak saja.",
+        "evidence_quote": "Melatih kita memikirkan langkah lawan di masa depan selain langkah kita saat ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah panitia menyusun aturan pemungutan suara dan ingin memakai teori permainan. Untuk urusan mana alat ini paling berguna?",
+        "options": [
+          "Mencari celah aturan yang bisa diakali peserta",
+          "Menjelaskan tata cara mencoblos dengan bahasa yang mudah",
+          "Mempercepat penghitungan suara setelah semua kotak dibuka",
+          "Memperkirakan calon mana yang paling disukai oleh peserta"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam desain sistem, teori permainan dipakai untuk merancang lelang atau pemungutan suara yang tidak mudah dicurangi. Peserta diperlakukan sebagai pihak yang memilih langkah sesuai tujuannya.",
+        "evidence_quote": "merancang sistem lelang atau mekanisme pemungutan suara agar tidak mudah dicurangi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua tetangga bergantian jaga malam, dan keduanya tahu cara itu menguntungkan. Suatu malam salah satunya diam-diam memilih tidur. Alasan mana yang paling cocok dengan dilema klasik teori permainan?",
+        "options": [
+          "Ia merasa jaga malam tidak ada gunanya bagi mereka",
+          "Ia keliru membaca jadwal yang sudah mereka sepakati",
+          "Ia cemas tetangganya akan ingkar saat giliran berikutnya",
+          "Ia terlalu lelah sesudah bekerja seharian di luar kota"
+        ],
+        "answer_index": 2,
+        "explanation": "Dilema klasik muncul saat seseorang tahu kerja sama adalah jalan terbaik, lalu memilih egois karena takut dikhianati. Orang yang menganggap kerja samanya tidak berguna tidak sedang menghadapi dilema itu.",
+        "evidence_quote": "kamu takut dikhianati sehingga kamu memilih untuk egois",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua tukang cukur bersebelahan memangkas tarif pada hari yang sama. Apa yang paling mungkin terjadi?",
+        "options": [
+          "Pelanggan berkumpul di satu tempat, dan hanya satu pihak yang untung besar",
+          "Pelanggan terbagi seperti semula, dan untung tiap tukang cukur bertahan",
+          "Pelanggan tiap tukang cukur bertambah, dan untung keduanya ikut naik",
+          "Pelanggan terbagi seperti semula, dan untung tiap tukang cukur menyusut"
+        ],
+        "answer_index": 3,
+        "explanation": "Saat dua pesaing memotong harga bersamaan, pembagian pelanggannya kembali seperti semula, sedangkan marginnya mengecil. Pelanggan baru tersedot ke satu pihak ketika hanya pihak itu yang memotong harga.",
+        "evidence_quote": "mereka berdua akan mendapatkan jumlah pelanggan yang sama seperti semula",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua kios fotokopi memasang harga normal dan sama-sama untung stabil. Apa yang membuat keadaan ini mudah goyah?",
+        "options": [
+          "Kedua kios memperoleh margin lebih besar bila memotong harga bersama",
+          "Kios yang bertahan di harga normal akan rugi walau pesaingnya juga bertahan",
+          "Kedua kios membagi pelanggan secara timpang saat harganya sama-sama normal",
+          "Kios yang memotong harga sendirian bisa menyedot pelanggan kios lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Memotong harga sendirian menjanjikan untung besar, dan kedua kios bisa berpikir hal yang sama. Selama keduanya bertahan, harga normal sebenarnya memberi untung stabil bagi keduanya.",
+        "evidence_quote": "Toko A akan menyedot semua pelanggan dan mendapat untung besar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pedagang bakso bertanya, \"Jam buka mana yang paling untung untukku?\" Mengapa pertanyaan itu sulit dijawab dengan satu jam yang pasti?",
+        "options": [
+          "Jawabannya baru terlihat setelah semua jam buka dicoba",
+          "Jawabannya bergeser mengikuti jam buka pedagang lain",
+          "Jawabannya ditentukan oleh jam yang disukai pedagang itu",
+          "Jawabannya hanya bisa dihitung dari peluang hujan harian"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam interaksi antarmanusia, keputusan terbaik sering kali bersifat relatif. Hasil dari satu jam buka ikut ditentukan oleh pilihan pedagang di sekitarnya, jadi kesukaan pedagang itu sendiri belum cukup untuk menjawab.",
+        "evidence_quote": "ikut ditentukan oleh pilihan orang lain, di samping pilihan kamu sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua warung berebut lahan parkir. Catatanmu sudah memuat nama kedua warung dan dua tindakan yang bisa diambil masing-masing. Apa yang masih harus ditulis agar analisis permainannya lengkap?",
+        "options": [
+          "Peluang tiap warung memakai lahan itu pada hari yang ramai",
+          "Tindakan terbaik yang sebaiknya dipilih oleh tiap warung",
+          "Hasil yang diterima tiap warung dari tiap kombinasi tindakan",
+          "Urutan kedatangan tiap warung saat pertama menempati lahan"
+        ],
+        "answer_index": 2,
+        "explanation": "Tiga elemen dasarnya adalah pemain, strategi, dan imbalan. Catatan itu belum memuat imbalan. Tindakan terbaik adalah hal yang dicari lewat analisis, jadi belum bisa ditulis di awal.",
+        "evidence_quote": "Apa yang mereka dapatkan dari kombinasi pilihan tersebut?",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/02_elemen-dasar-dalam-permainan.html": [
+      {
+        "question": "Dalam model perdagangan saham, manakah yang paling layak diperlakukan sebagai pemain?",
+        "options": [
+          "Aturan bursa yang menentukan jam buka dan tutup pasar",
+          "Program yang memilih antara membeli, menjual, atau menunggu",
+          "Harga saham yang naik turun mengikuti jumlah transaksi",
+          "Program yang menghitung komisi dengan satu rumus tetap"
+        ],
+        "answer_index": 1,
+        "explanation": "Ciri utama pemain adalah kemampuannya memilih di antara beberapa tindakan, dan algoritma dagang pun bisa memilikinya. Program dengan satu rumus tetap tidak punya opsi, jadi ia lebih tepat dianggap bagian dari lingkungan.",
+        "evidence_quote": "kemampuan mereka untuk memilih di antara berbagai tindakan yang tersedia",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perundingan iklim diikuti tiga negara mandiri dan satu serikat berisi lima negara yang keputusannya diambil satu dewan bersama. Berapa jumlah pemain n yang paling tepat?",
+        "options": [
+          "n = 3, menghitung negara yang mandiri saja",
+          "n = 4, menghitung serikat sebagai satu pihak",
+          "n = 2, menghitung kelompok mandiri dan serikat",
+          "n = 8, menghitung tiap negara satu per satu"
+        ],
+        "answer_index": 1,
+        "explanation": "Pemain dihitung dari pengambil keputusannya. Tiga negara memutuskan sendiri, dan lima negara anggota serikat memutuskan lewat satu dewan, jadi ada empat pemain.",
+        "evidence_quote": "Pemain adalah para pengambil keputusan dalam permainan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemain memilih yang terbaik bagi dirinya, tetapi ia ragu apakah lawannya juga berpikir begitu. Asumsi klasik mana yang belum terpenuhi?",
+        "options": [
+          "Kelengkapan strategi untuk tiap situasi",
+          "Kejelasan imbalan pada akhir permainan",
+          "Pengetahuan umum tentang rasionalitas",
+          "Rasionalitas pemain yang sedang ragu itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Teori klasik memakai dua asumsi: pemain rasional, dan pemain tahu bahwa pemain lain juga rasional. Pemain ini memenuhi yang pertama, sedangkan keraguannya menyangkut yang kedua.",
+        "evidence_quote": "(*common knowledge*) bahwa pemain lain juga rasional",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menawar tas di pasar. Catatan mana yang sudah berbentuk strategi?",
+        "options": [
+          "Aku ingin membawa pulang tas ini dengan harga serendah mungkin",
+          "Aku membuka tawaran pada angka lima puluh ribu tepat pukul delapan",
+          "Kalau ia setuju, aku bayar; kalau ia menolak, aku naik lima ribu",
+          "Aku menaikkan tawaran lima ribu sesudah ia menggeleng barusan"
+        ],
+        "answer_index": 2,
+        "explanation": "Strategi memuat instruksi untuk tiap situasi yang mungkin terjadi. Membuka tawaran atau menaikkannya satu kali adalah aksi, yaitu langkah pada satu titik waktu. Keinginan mendapat harga rendah adalah tujuan.",
+        "evidence_quote": "berupa instruksi yang memberi tahu pemain apa yang harus dilakukan pada setiap situasi yang mungkin terjadi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk permainan suit, temanmu menulis ruang strategi S = {Gunting, Batu, Kertas, Menang}. Apa yang perlu diperbaiki?",
+        "options": [
+          "Batu dan Kertas dihapus, sebab satu ronde hanya memakai satu",
+          "Pilihan lawan ditambahkan, sebab ia ikut menentukan pemenang",
+          "Kalah ditambahkan, sebab kemungkinan akhirnya harus lengkap",
+          "Menang dihapus, sebab itu hasil yang muncul sesudah memilih"
+        ],
+        "answer_index": 3,
+        "explanation": "Ruang strategi berisi semua strategi yang tersedia bagi satu pemain, termasuk yang tidak dipakai pada ronde itu. Menang dan kalah termasuk hasil. Pilihan lawan memang memengaruhi hasil, sedangkan daftarnya masuk ke ruang strategi milik lawan.",
+        "evidence_quote": "Kumpulan semua strategi yang tersedia bagi pemain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti memodelkan burung yang berebut sarang sebagai permainan. Ukuran mana yang paling cocok mengisi bagian imbalan?",
+        "options": [
+          "Banyaknya burung yang ikut berebut sarang",
+          "Cara tiap burung mengusir burung lain",
+          "Peluang tiap burung untuk bertahan hidup",
+          "Urutan burung yang datang ke pohon itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam biologi, imbalan lazim diukur dengan tingkat kelangsungan hidup. Cara mengusir termasuk strategi, dan banyaknya burung menjelaskan pemainnya.",
+        "evidence_quote": "**Tingkat kelangsungan hidup** (*survival rate*)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam sebuah lomba masak, koki A memakai resep yang sama persis dengan minggu lalu, dan jurinya sama. Bintangnya turun. Penjelasan mana yang sejalan dengan fungsi utilitas dalam permainan?",
+        "options": [
+          "Koki lain kini menyajikan hidangan yang berbeda",
+          "Koki A tidak lagi berperan sebagai pengambil keputusan",
+          "Bintang berubah acak karena resepnya tidak berubah",
+          "Resep yang sama kini harus dihitung sebagai strategi baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Imbalan seorang pemain bergantung pada strateginya sendiri sekaligus strategi pemain lain. Resep yang tetap bisa memberi bintang berbeda ketika hidangan pesaing berubah.",
+        "evidence_quote": "Rating yang diterima koki A tergantung pada bumbu yang dia pakai, dan juga pada hidangan koki B.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Matriks imbalan menaruh Kedai A di baris dan Kedai B di kolom, dalam juta rupiah. Sel pada baris Buka Malam dan kolom Tutup Sore berisi (8, 3). Apa artinya?",
+        "options": [
+          "A buka malam dan mendapat 8, B tutup sore dan mendapat 3",
+          "A tutup sore dan mendapat 8, B buka malam dan mendapat 3",
+          "A buka malam dan mendapat 3, B tutup sore dan mendapat 8",
+          "A tutup sore dan mendapat 3, B buka malam dan mendapat 8"
+        ],
+        "answer_index": 0,
+        "explanation": "Baris menunjukkan pilihan A dan kolom menunjukkan pilihan B. Angka pertama milik pemain di baris, angka kedua milik pemain di kolom.",
+        "evidence_quote": "(angka pertama untuk Toko A, angka kedua untuk Toko B)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua toko mendapat Rp10 juta masing-masing bila sama-sama mahal. Bila hanya satu yang murah, ia mendapat Rp15 juta dan yang mahal Rp2 juta. Bila sama-sama murah, masing-masing Rp5 juta. Kini keduanya mahal, lalu hanya Toko B yang beralih ke murah. Bagaimana profit B berubah?",
+        "options": [
+          "Turun Rp5 juta",
+          "Naik Rp15 juta",
+          "Turun Rp8 juta",
+          "Naik Rp5 juta"
+        ],
+        "answer_index": 3,
+        "explanation": "Profit B bergerak dari Rp10 juta ke Rp15 juta, jadi naik Rp5 juta. Penurunan Rp8 juta dialami Toko A yang bertahan mahal, sedangkan penurunan Rp5 juta baru terjadi bila keduanya beralih ke murah.",
+        "evidence_quote": "giliran Toko B yang merebut pelanggan dan mendapat Rp15 juta",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum memodelkan persaingan tender, seorang konsultan bertanya, \"Yang mereka kejar itu laba atau nama baik?\" Elemen mana yang sedang ia perjelas?",
+        "options": [
+          "Aksi, yaitu langkah pertama yang diambil pihak itu",
+          "Pemain, yaitu siapa yang memutuskan di pihak itu",
+          "Strategi, yaitu rencana yang akan dipakai pihak itu",
+          "Imbalan, yaitu apa yang bernilai bagi pihak itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Pertanyaan kunci untuk imbalan adalah apa tujuan akhirnya atau apa yang didapat. Laba dan nama baik adalah hal yang ingin diperoleh, sedangkan strategi menjawab pilihan apa yang mungkin diambil.",
+        "evidence_quote": "Apa tujuan akhir atau apa yang mereka dapatkan?",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_representasi-permainan-matriks-dan-pohon.html": [
+      {
+        "question": "Dua kontraktor memasukkan tawaran dalam amplop tertutup, satu hari Senin dan satu hari Rabu. Isi amplop dirahasiakan sampai dibuka bersama. Bentuk mana yang paling cocok?",
+        "options": [
+          "Pohon, karena kedua amplop diserahkan pada hari yang berbeda",
+          "Pohon, karena pihak kedua menanggapi tawaran pihak pertama",
+          "Matriks, karena kedua amplop diserahkan pada saat yang sama",
+          "Matriks, karena tiap pihak memilih tanpa tahu tawaran lawan"
+        ],
+        "answer_index": 3,
+        "explanation": "Permainan simultan mencakup keputusan yang diambil tanpa mengetahui pilihan lawan, walau waktunya tidak persis sama. Beda hari di sini tidak memberi pihak kedua informasi apa pun.",
+        "evidence_quote": "atau setidaknya tanpa mengetahui apa yang dipilih oleh lawan mereka sebelumnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua teman memilih tempat nongkrong. Bila sama-sama ke kafe hasilnya (3, 2), bila sama-sama ke taman (2, 3), dan bila berpisah (0, 0). Apa yang bisa dibaca dari angka itu?",
+        "options": [
+          "Mereka lebih mementingkan tempat favorit daripada bertemu",
+          "Mereka ingin bersama, dan tempat favorit mereka sama",
+          "Mereka ingin bersama, dan tempat favorit mereka berbeda",
+          "Mereka saling bersaing, dan untung satu pihak merugikan yang lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Berpisah memberi 0 bagi keduanya, jadi bersama selalu lebih disukai. Pemain pertama mendapat 3 di kafe dan pemain kedua mendapat 3 di taman, sehingga favoritnya berlainan.",
+        "evidence_quote": "Mereka lebih suka bersama daripada sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat menggambar pohon permainan tawar-menawar, temanmu menulis \"terima\" dan \"tolak\" di dalam titik tempat pembeli memutuskan. Di mana kedua tulisan itu seharusnya?",
+        "options": [
+          "Pada titik akhir di ujung pohon",
+          "Pada garis yang keluar dari titik itu",
+          "Pada titik pertama di pangkal pohon",
+          "Pada garis putus-putus antartitik"
+        ],
+        "answer_index": 1,
+        "explanation": "Terima dan tolak adalah tindakan, dan tindakan digambarkan sebagai cabang. Titiknya sendiri menandai siapa yang harus memutuskan, sedangkan titik akhir memuat hasil.",
+        "evidence_quote": "Mewakili tindakan atau pilihan yang diambil.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pohon permainan dimulai dari satu simpul dengan dua cabang. Cabang kiri langsung mengakhiri permainan. Cabang kanan menuju simpul kedua yang punya tiga cabang, dan semuanya mengakhiri permainan. Di berapa tempat imbalan harus ditulis?",
+        "options": [
+          "Lima",
+          "Enam",
+          "Dua",
+          "Empat"
+        ],
+        "answer_index": 3,
+        "explanation": "Imbalan ditulis di simpul terminal. Ada satu akhir di kiri dan tiga akhir di kanan, jadi empat. Angka lima muncul bila kamu menghitung semua cabang, dan enam bila semua titik ikut dihitung.",
+        "evidence_quote": "Titik akhir permainan tempat hasil (payoff) diberikan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua pemain menaruh kartu secara bergiliran. Kartu pemain pertama ditelungkupkan sampai akhir. Bagaimana keadaan pemain kedua digambarkan dalam pohon permainan?",
+        "options": [
+          "Cabang pemain kedua digambar sebelum cabang pemain pertama",
+          "Simpul-simpul keputusannya diganti dengan simpul terminal",
+          "Simpul-simpul keputusannya dihubungkan garis putus-putus",
+          "Cabang pemain pertama dihapus karena tidak ia lihat"
+        ],
+        "answer_index": 2,
+        "explanation": "Garis putus-putus menandai bahwa pemain tidak tahu di simpul mana ia berada. Cabang pemain pertama tetap digambar, sebab langkahnya memang terjadi walau tidak terlihat.",
+        "evidence_quote": "digambarkan dengan garis putus-putus yang menghubungkan dua simpul keputusan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat bermain congklak, kamu tidak tahu apa yang sedang direncanakan lawanmu. Mengapa permainan seperti ini tetap tergolong berinformasi sempurna?",
+        "options": [
+          "Kedua pemain melangkah bergantian menurut giliran",
+          "Rencana lawan bisa dihitung dari sisa pilihan langkahnya",
+          "Semua langkah lawan yang sudah terjadi bisa kamu lihat",
+          "Aturan mainnya diketahui oleh kedua pemain sejak awal"
+        ],
+        "answer_index": 2,
+        "explanation": "Informasi sempurna menyangkut langkah yang telah dilakukan pemain sebelumnya, jadi rencana yang belum dijalankan tidak ikut dihitung. Giliran yang bergantian belum cukup, sebab permainan berurutan pun bisa berinformasi tidak sempurna bila langkah lawan tidak diketahui.",
+        "evidence_quote": "Setiap pemain tahu persis apa yang telah dilakukan pemain sebelumnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah maskapai baru menimbang masuk ke rute yang dikuasai maskapai lama. Seorang analis meringkas permainan itu dalam matriks. Hal apa yang paling mungkin hilang dari gambarannya?",
+        "options": [
+          "Maskapai baru memperoleh hasil berbeda di tiap kombinasi",
+          "Maskapai lama bergerak sesudah tahu pilihan maskapai baru",
+          "Maskapai baru punya dua tindakan yang bisa dipilih",
+          "Maskapai lama punya pilihan untuk melancarkan perang harga"
+        ],
+        "answer_index": 1,
+        "explanation": "Matriks memuat pilihan dan hasil tiap kombinasi, termasuk pilihan perang harga. Yang tidak tampak adalah urutannya, yaitu siapa yang bertindak setelah melihat langkah pihak lain.",
+        "evidence_quote": "kita akan kehilangan nuansa bahwa Perusahaan B baru bertindak *setelah* melihat langkah Perusahaan A",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah permainan antara dua bank digambar dengan tabel. Tiga bank lain lalu ikut bermain. Apa akibatnya bagi pilihan bentuk gambarnya?",
+        "options": [
+          "Tabel jadi sulit dipakai, dan pohon lebih luwes",
+          "Pohon jadi sulit dipakai, dan tabel lebih luwes",
+          "Tabel tetap mudah dipakai, cukup ditambah satu baris per bank",
+          "Pohon tetap setara dengan tabel dalam hal kemudahan"
+        ],
+        "answer_index": 0,
+        "explanation": "Bentuk normal mudah untuk dua pemain dan menjadi sulit untuk lebih dari dua. Bentuk ekstensif lebih fleksibel untuk banyak pemain. Baris hanya menampung strategi satu pemain, jadi menambah baris tidak menambah pemain.",
+        "evidence_quote": "| Mudah untuk 2 pemain, sulit untuk >2 | Lebih fleksibel untuk banyak pemain |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Permainan yang langkahnya bergantian tidak mungkin ditulis sebagai matriks.\" Tanggapan mana yang paling tepat?",
+        "options": [
+          "Mungkin saja, walau belum tentu efisien",
+          "Memang mustahil, sebab bentuk itu khusus untuk satu pemain",
+          "Mungkin saja, asalkan langkahnya dibuat serentak dulu",
+          "Memang mustahil, sebab matriks tidak memuat hasil akhir"
+        ],
+        "answer_index": 0,
+        "explanation": "Setiap permainan bentuk ekstensif dapat dikonversi menjadi bentuk normal, termasuk permainan yang langkahnya bergantian. Yang perlu ditimbang adalah apakah konversi itu efisien untuk dilakukan.",
+        "evidence_quote": "konversi itu tidak selalu efisien untuk dilakukan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tugas mana yang dikerjakan matriks dan pohon permainan sekaligus?",
+        "options": [
+          "Menandai pemain yang tidak tahu langkah lawannya",
+          "Menunjukkan pemain mana yang melangkah lebih dulu",
+          "Menyusun pilihan dua pemain dalam baris dan kolom",
+          "Menghubungkan kemungkinan pilihan dengan nilai hasilnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kedua bentuk sama-sama memetakan tiap kemungkinan pilihan ke sebuah nilai hasil. Urutan langkah dan penanda ketidaktahuan terlihat pada pohon, sedangkan baris dan kolom ada pada matriks.",
+        "evidence_quote": "keduanya sama-sama bertujuan memetakan setiap kemungkinan pilihan ke sebuah nilai hasil tertentu",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_strategi-dominan-dan-dominasi.html": [
+      {
+        "question": "Seorang siswa berkata, \"Ujian besok sulit, dan belajar memberi hasil lebih baik saat ujian sulit. Jadi belajar adalah strategi dominanku.\" Apa yang belum ia periksa?",
+        "options": [
+          "Peluang ujian sulit dibandingkan ujian mudah",
+          "Kepastian bahwa ujiannya memang akan sulit",
+          "Hasil belajar bila ujiannya ternyata mudah",
+          "Hasil belajar temannya untuk ujian yang sama"
+        ],
+        "answer_index": 2,
+        "explanation": "Strategi dominan harus unggul dalam tiap keadaan, jadi keadaan ujian mudah juga perlu diperiksa. Peluang sulit atau mudah tidak dibutuhkan, sebab strategi dominan tetap unggul di keduanya.",
+        "evidence_quote": "Jika ujiannya mudah, belajar (A) tetap memberikan hasil yang lebih baik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lawanmu bisa memilih Kiri atau Kanan. Strategi X memberimu 9 bila Kiri dan 2 bila Kanan. Strategi Y memberimu 5 bila Kiri dan 3 bila Kanan. Apa kesimpulannya?",
+        "options": [
+          "Y dominan, sebab hasil terburuknya lebih baik",
+          "X dominan, sebab jumlah dua hasilnya lebih besar",
+          "X dominan, sebab hasil tertingginya paling besar",
+          "Tidak ada yang dominan, sebab keunggulannya bergantian"
+        ],
+        "answer_index": 3,
+        "explanation": "X menang saat Kiri (9 lawan 5), Y menang saat Kanan (3 lawan 2). Dominasi menuntut keunggulan pada tiap pilihan lawan, jadi jumlah atau angka tertinggi tidak cukup untuk membuktikannya.",
+        "evidence_quote": "terlepas dari apa yang dipilih oleh pemain lawan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Bila lawan memilih Pagi, strategi P dan Q sama-sama memberimu 4. Bila lawan memilih Sore, P memberimu 7 dan Q memberimu 5. Bagaimana kedudukan P terhadap Q?",
+        "options": [
+          "P didominasi oleh Q",
+          "P dan Q setara",
+          "P dominan lemah",
+          "P dominan ketat"
+        ],
+        "answer_index": 2,
+        "explanation": "P sama baiknya dengan Q pada Pagi dan lebih baik pada Sore, dan itulah syarat dominan lemah. Dominan ketat menuntut P lebih besar di kedua keadaan, sedangkan pada Pagi hasilnya seri.",
+        "evidence_quote": "dalam setidaknya satu situasi, ia memberikan hasil yang **lebih baik**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Strategi M selalu memberi hasil di bawah strategi N. Namun, M kadang memberi hasil di atas strategi O. Apa yang dilakukan pemain rasional terhadap M?",
+        "options": [
+          "Menunda keputusan tentang M sampai strategi O dibuang dulu",
+          "Mempertahankan M, sebab ia belum kalah dari semua strategi lain",
+          "Membuang M, sebab hasilnya tidak selalu di atas strategi O",
+          "Membuang M, sebab kalah terus dari satu strategi sudah cukup"
+        ],
+        "answer_index": 3,
+        "explanation": "Sebuah strategi disebut didominasi bila selalu lebih buruk daripada setidaknya satu strategi lain. M selalu kalah dari N, jadi keunggulannya atas O tidak lagi berpengaruh. Hasil yang kadang di bawah O belum cukup menjadi alasan untuk membuangnya.",
+        "evidence_quote": "selalu memberikan hasil yang lebih buruk daripada setidaknya satu strategi lain yang tersedia",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "A memilih Atas atau Bawah, B memilih Kiri atau Kanan. Hasil (A, B): Atas-Kiri (5, 2), Atas-Kanan (4, 6), Bawah-Kiri (3, 9), Bawah-Kanan (1, 0). Hapus strategi yang didominasi secara bertahap. Kombinasi mana yang tersisa?",
+        "options": [
+          "Atas-Kanan",
+          "Atas-Kiri",
+          "Bawah-Kiri",
+          "Bawah-Kanan"
+        ],
+        "answer_index": 0,
+        "explanation": "Bagi A, Atas selalu lebih baik (5 lawan 3, 4 lawan 1), jadi Bawah dihapus. Di sisa matriks, B mendapat 6 dari Kanan dan 2 dari Kiri, jadi Kiri dihapus. Angka 9 milik B ada di baris yang sudah hilang.",
+        "evidence_quote": "tanyakan apakah di antara sisa strategi yang ada terdapat strategi yang selalu memberikan hasil lebih buruk",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah beberapa putaran eliminasi, tersisa dua baris dan dua kolom. Tiap strategi yang tersisa unggul pada setidaknya satu keadaan. Apa artinya bagi proses eliminasi?",
+        "options": [
+          "Prosesnya diteruskan dengan membuang baris berjumlah hasil terkecil",
+          "Prosesnya selesai di situ, walau tersisa lebih dari satu kombinasi",
+          "Prosesnya diulang dari matriks awal dengan pemain lain lebih dulu",
+          "Prosesnya keliru, sebab akhirnya harus tersisa satu kombinasi saja"
+        ],
+        "answer_index": 1,
+        "explanation": "Eliminasi berjalan sampai tidak ada lagi strategi yang bisa dihapus. Jumlah hasil yang kecil tidak membuat sebuah baris didominasi. Bila jawabannya belum tunggal, kita bisa beralih ke konsep seperti Ekuilibrium Nash.",
+        "evidence_quote": "Ulangi proses ini sampai tidak ada lagi strategi yang bisa dieliminasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu tahu lawanmu rasional dan punya strategi dominan ketat, sedangkan kamu tidak punya. Cara memilih mana yang paling masuk akal?",
+        "options": [
+          "Anggap lawan memakai strategi itu, lalu cari balasan terbaik untuknya",
+          "Pilih strategi dengan hasil terburuk paling ringan, sebab lawan sulit ditebak",
+          "Tiru strategi dominan lawan, sebab strategi itu juga terbaik untukmu",
+          "Siapkan pilihan yang hasil rata-ratanya baik terhadap tiap pilihan lawan"
+        ],
+        "answer_index": 0,
+        "explanation": "Pemain rasional dengan strategi dominan ketat pasti memakainya, jadi langkah lawan bisa kamu perkirakan dengan yakin. Menghitung rata-rata untuk semua pilihan lawan ikut memasukkan langkah yang tidak akan ia ambil.",
+        "evidence_quote": "kamu bisa berasumsi dengan yakin bahwa mereka akan mengambil langkah tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua desa memakai pompa besar karena itulah pilihan terbaik bagi masing-masing, apa pun yang dilakukan desa lain. Sumur keduanya lalu surut, dan keduanya lebih rugi daripada bila sama-sama memakai pompa kecil. Apa yang bisa disimpulkan?",
+        "options": [
+          "Strategi dominan tiap pihak bisa berujung buruk bagi semuanya",
+          "Pompa besar ternyata tidak dominan, sebab hasil akhirnya buruk",
+          "Salah satu desa bertindak tidak rasional saat memilih pompa besar",
+          "Pompa kecil seharusnya menjadi strategi dominan bagi kedua desa"
+        ],
+        "answer_index": 0,
+        "explanation": "Dominan berarti terbaik bagi satu pemain terhadap tiap pilihan lawan. Syarat itu bisa terpenuhi di kedua desa, sementara hasil gabungannya tetap tidak optimal.",
+        "evidence_quote": "bisa mengarah pada hasil yang tidak optimal secara kolektif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam lelang tertutup harga kedua (Vickrey), kamu tergoda menawar di atas nilai barang itu bagimu. Risiko apa yang muncul?",
+        "options": [
+          "Kamu memancing peserta lain menaikkan tawaran mereka",
+          "Kamu lebih sulit menang karena tawaranmu terlalu tinggi",
+          "Kamu harus membayar penuh sebesar angka tawaranmu sendiri",
+          "Kamu menang dan membayar lebih dari nilai barangnya bagimu"
+        ],
+        "answer_index": 3,
+        "explanation": "Tawaran yang terlalu tinggi bisa memenangkan barang dengan harga di atas nilainya untukmu. Dalam lelang harga kedua, yang dibayar tidak mengikuti tawaranmu sendiri, dan tawaran peserta lain tertutup.",
+        "evidence_quote": "menawar lebih tinggi bisa membuat kamu membayar lebih mahal dari nilai barang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu ikut lelang tertutup harga kedua. Supaya hemat, ia menulis tawaran di bawah nilai barang itu baginya. Apa akibat siasatnya?",
+        "options": [
+          "Peluang menangnya tetap, dan harga yang dibayar justru naik",
+          "Peluang menangnya mengecil, dan harga yang dibayar tidak turun",
+          "Peluang menangnya mengecil, dan harga yang dibayar ikut turun",
+          "Peluang menangnya tetap, dan harga yang dibayar ikut turun"
+        ],
+        "answer_index": 1,
+        "explanation": "Harga yang dibayar tidak ditentukan oleh tawaranmu sendiri. Menawar lebih rendah hanya mengurangi peluang menang, sehingga menawar sesuai nilai asli menjadi strategi dominan lemah.",
+        "evidence_quote": "hanya memperkecil peluang menang tanpa mengubah harga yang harus dibayar",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_ekuilibrium-nash.html": [
+      {
+        "question": "Dua kios berada dalam Ekuilibrium Nash. Salah satu pemilik protes, \"Kalau kita berdua ganti jam buka, untung kita naik. Jadi ini tidak bisa disebut ekuilibrium.\" Di mana letak kelirunya?",
+        "options": [
+          "Ia mengubah jam buka, padahal ekuilibrium hanya berlaku untuk harga",
+          "Ia menguji perubahan bersama, padahal ujiannya perubahan satu pihak",
+          "Ia menguji perubahan satu pihak, padahal ujiannya perubahan bersama",
+          "Ia menghitung untung bersama, padahal ekuilibrium pasti memaksimalkannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Ekuilibrium Nash menanyakan apakah ada pemain yang untung bila berubah sendirian sementara yang lain tetap. Hasil yang lebih baik lewat perubahan bersama boleh saja ada, sebab konsep ini berbicara tentang stabilitas.",
+        "evidence_quote": "mengubah strateginya sendirian, sementara pemain lain tetap pada pilihan mereka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu dan temanmu ingin bertemu di stasiun tanpa bisa saling menghubungi. Kamu berdiri di Pintu Timur, ia di Pintu Barat. Mengapa keadaan ini belum termasuk Ekuilibrium Nash?",
+        "options": [
+          "Pindah baru berguna bila dilakukan kalian berdua sekaligus",
+          "Pindah sendirian akan memperbaiki hasil bagi yang pindah",
+          "Hasil yang diterima kalian berdua sama buruknya",
+          "Pintu yang kalian pilih belum disepakati sebelumnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Bila salah satu pindah ke pintu yang lain, kalian bertemu, jadi masih ada alasan untuk berubah sendirian. Hasil buruk saja belum cukup, sebab sebuah ekuilibrium pun bisa memberi hasil yang mengecewakan.",
+        "evidence_quote": "kondisi stabil ketika tidak ada pemain yang untung jika mengubah strategi sendirian",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ekuilibrium Nash disebut titik \"tanpa penyesalan\". Kalimat pemain mana yang paling pas menggambarkannya?",
+        "options": [
+          "\"Melihat pilihan lawanku, pilihanku sudah yang terbaik.\"",
+          "\"Melihat hasil kami, pembagiannya sudah adil bagi berdua.\"",
+          "\"Apa pun pilihan lawanku, pilihanku akan tetap terbaik.\"",
+          "\"Melihat hasil kami, tidak ada hasil lain yang lebih baik.\""
+        ],
+        "answer_index": 0,
+        "explanation": "Ekuilibrium menilai pilihanmu terhadap pilihan lawan yang sedang berlaku. Unggul terhadap apa pun pilihan lawan adalah ciri strategi dominan, dan ekuilibrium tidak menjanjikan hasil paling adil atau paling untung.",
+        "evidence_quote": "Mengingat apa yang dilakukan lawan saya, saya sudah melakukan yang terbaik yang saya bisa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mencari respons terbaik Toko A. Bila B memilih Promo, A mendapat 8 dari Promo dan 3 dari Diam. Bila B memilih Diam, A mendapat 12 dari Promo dan 14 dari Diam. Angka A mana yang ditandai?",
+        "options": [
+          "3 dan 14",
+          "8 dan 12",
+          "12 dan 14",
+          "8 dan 14"
+        ],
+        "answer_index": 3,
+        "explanation": "Bandingkan hasil A untuk tiap pilihan B secara terpisah. Saat B Promo, 8 lebih baik daripada 3. Saat B Diam, 14 lebih baik daripada 12. Menandai 12 dan 14 berarti mengambil dua angka terbesar tanpa memisahkan pilihan B.",
+        "evidence_quote": "Gunakan *best response* untuk setiap kemungkinan pilihan lawan dalam matriks hasil.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kafe A dan B memilih buka Pagi atau Malam. Hasil (A, B): keduanya Pagi (2, 2), keduanya Malam (3, 3), A Pagi dan B Malam (6, 4), A Malam dan B Pagi (4, 6). Kapan keduanya memberi respons terbaik satu sama lain?",
+        "options": [
+          "Hanya saat A Pagi dan B Malam",
+          "Tiap kali waktu bukanya berbeda",
+          "Tiap kali waktu bukanya sama",
+          "Hanya saat keduanya buka Malam"
+        ],
+        "answer_index": 1,
+        "explanation": "Bila lawan Pagi, Malam lebih baik (4 lawan 2). Bila lawan Malam, Pagi lebih baik (6 lawan 3). Ini berlaku bagi A dan B, jadi ada dua ekuilibrium. Kombinasi A Pagi dan B Malam baru salah satunya.",
+        "evidence_quote": "sebuah permainan bisa memiliki lebih dari satu titik ekuilibrium",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sepasang kekasih ingin makan bersama. Yang satu lebih suka sate, yang lain lebih suka soto, dan makan terpisah paling tidak enak bagi keduanya. Pada keadaan mana tidak ada yang mau pindah sendirian?",
+        "options": [
+          "Saat keduanya makan sate, dan tidak saat keduanya makan soto",
+          "Saat tiap orang makan di warung kesukaan pasangannya",
+          "Saat tiap orang makan di warung yang paling ia sukai",
+          "Saat keduanya makan sate, dan juga saat keduanya makan soto"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang yang pindah sendirian akan makan terpisah, dan itu lebih buruk baginya. Hal ini berlaku di warung mana pun mereka berkumpul, jadi kedua keadaan bersama sama-sama ekuilibrium.",
+        "evidence_quote": "Jika mereka bersama-sama di bola atau bersama-sama di konser, keduanya adalah Ekuilibrium Nash.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua nelayan sepakat membatasi tangkapan supaya keduanya lebih untung. Masing-masing tetap bisa menangkap lebih banyak diam-diam dan meraih untung ekstra. Apa yang paling mungkin membuat kesepakatan itu bertahan?",
+        "options": [
+          "Bukti bahwa untung bersama lebih besar",
+          "Pembagian tangkapan yang sama rata",
+          "Kontrak yang mengikat keduanya",
+          "Keyakinan bahwa keduanya rasional"
+        ],
+        "answer_index": 2,
+        "explanation": "Hasil yang lebih baik bagi bersama tidak stabil bila tiap pihak tergoda menyimpang, sekalipun keduanya tahu untung bersamanya lebih besar. Tanpa kontrak yang mengikat, pilihan rasional tiap pihak membawa mereka kembali ke hasil yang lebih buruk.",
+        "evidence_quote": "tanpa kontrak yang mengikat, mereka terjebak pada pilihan egois yang rasional",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam suit, kamu mencoba menemukan satu pasangan pilihan yang stabil. Mengapa pencarian itu gagal?",
+        "options": [
+          "Pada tiap pasangan, ada pemain yang ingin mengganti pilihannya",
+          "Pada tiap pasangan, kedua pemain menerima hasil yang seri",
+          "Pada tiap pasangan, ada pemain yang tidak tahu aturan mainnya",
+          "Pada tiap pasangan, kedua pemain sudah memberi respons terbaik"
+        ],
+        "answer_index": 0,
+        "explanation": "Batu dijawab Kertas, Kertas dijawab Gunting, dan seterusnya, sehingga tidak ada titik diam. Bila keduanya sudah memberi respons terbaik, pasangan itu justru stabil.",
+        "evidence_quote": "Kamu lalu pindah ke Gunting. Tidak ada titik diam.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di jalan lurus yang ramai merata, satu penjual es mangkal di ujung barat dan satu lagi di tengah. Keduanya mengejar pelanggan terbanyak. Pergeseran mana yang diramalkan Hukum Hotelling?",
+        "options": [
+          "Penjual di ujung barat bergeser ke tengah",
+          "Keduanya bergeser ke ujung yang berlawanan",
+          "Penjual di tengah bergeser ke ujung timur",
+          "Keduanya bertahan di tempat masing-masing"
+        ],
+        "answer_index": 0,
+        "explanation": "Penjual di tengah mendapat lebih banyak pelanggan, jadi yang di ujung punya alasan untuk mendekat. Titik stabilnya tercapai saat keduanya berdampingan di tengah.",
+        "evidence_quote": "toko di tengah akan mendapatkan lebih banyak pelanggan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Semua pengemudi memilih jalan pintas yang sama dan terjebak macet setiap pagi. Pindah rute sendirian tidak membuat siapa pun lebih cepat. Langkah mana yang paling berpeluang memindahkan mereka ke hasil yang lebih baik?",
+        "options": [
+          "Contoh dari satu pengemudi yang pindah rute lebih dulu",
+          "Aplikasi yang membantu tiap orang mengejar rute tercepat",
+          "Aturan yang membagi kendaraan ke beberapa jalan",
+          "Penjelasan bahwa pilihan tiap pengemudi sudah rasional"
+        ],
+        "answer_index": 2,
+        "explanation": "Ekuilibrium yang buruk bertahan karena tiap orang mengejar pilihan tercepat bagi dirinya, dan berubah sendirian tidak menolong. Jalan keluarnya sering kali melibatkan komunikasi atau regulasi yang mengubah pilihan banyak orang bersama-sama.",
+        "evidence_quote": "jawabannya sering kali melibatkan komunikasi atau regulasi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_dilema-tahanan.html": [
+      {
+        "question": "Matriks Dilema Tahanan memuat sel (10, 0). Temanmu menyimpulkan Tahanan A paling untung karena angkanya besar. Apa yang ia lewatkan?",
+        "options": [
+          "Angka itu lama penjara, jadi yang kecil lebih disukai",
+          "Angka itu selisih hukuman, jadi keduanya setara",
+          "Angka pertama milik Tahanan B, jadi A mendapat 0",
+          "Angka pertama menunjukkan pilihan, jadi hasilnya belum ada"
+        ],
+        "answer_index": 0,
+        "explanation": "Angka dalam matriks ini menyatakan tahun penjara. Tahanan A yang mendapat 10 justru menanggung hukuman terberat, sedangkan B bebas.",
+        "evidence_quote": "semakin kecil angkanya, semakin baik hasilnya bagi pemain",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Jaksa mengubah tawaran. Mengaku sendirian kini dihukum 3 tahun dan rekannya yang diam 10 tahun. Sama-sama diam tetap 1 tahun, sama-sama mengaku tetap 5 tahun. Apakah mengaku masih strategi dominan?",
+        "options": [
+          "Ya, sebab mengaku tetap lebih baik di kedua keadaan",
+          "Tidak, sebab diam kini lebih baik di kedua keadaan",
+          "Tidak, sebab diam lebih baik bila rekannya diam",
+          "Ya, sebab mengaku menghindari hukuman terberat"
+        ],
+        "answer_index": 2,
+        "explanation": "Bila rekannya diam, diam memberi 1 tahun dan mengaku 3 tahun. Bila rekannya mengaku, mengaku memberi 5 tahun dan diam 10 tahun. Pilihan terbaiknya berubah mengikuti rekannya, jadi tidak ada yang dominan.",
+        "evidence_quote": "Apa pun yang dilakukan Tahanan B, pilihan terbaik bagi Tahanan A adalah **Mengaku**.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua pegawai bisa jujur atau curang soal pekerjaan sisa. Sama-sama jujur: lembur 2 jam. Sama-sama curang: 6 jam. Yang curang sendirian lembur 1 jam, dan yang jujur sendirian 9 jam. Angka mana yang berperan sebagai P (Punishment)?",
+        "options": [
+          "9 jam",
+          "6 jam",
+          "1 jam",
+          "2 jam"
+        ],
+        "answer_index": 1,
+        "explanation": "P adalah hukuman ketika keduanya berkhianat, jadi 6 jam. Angka 9 jam adalah S, yaitu nasib pihak yang ditipu. Urutannya T 1, R 2, P 6, S 9, sesuai pola Dilema Tahanan untuk angka yang makin kecil makin baik.",
+        "evidence_quote": "*Punishment* (Hukuman bagi keduanya): 5 tahun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah permainan berulang, hukumannya T = 0, R = 4, P = 5, dan S = 6 tahun. Dua pemain menimbang untuk bergiliran berkhianat. Apa yang terjadi dengan syarat tambahan Dilema Tahanan berulang?",
+        "options": [
+          "Terpenuhi, sebab bergiliran rata-rata hanya 3 tahun",
+          "Gagal, sebab bergiliran rata-rata hanya 3 tahun",
+          "Terpenuhi, sebab urutan T, R, P, S sudah sesuai",
+          "Gagal, sebab bergiliran rata-rata mencapai 6 tahun"
+        ],
+        "answer_index": 1,
+        "explanation": "Rata-rata bergiliran adalah (0 + 6) / 2 = 3 tahun, lebih ringan daripada 4 tahun bila konsisten bekerja sama. Syarat tambahannya menuntut kebalikannya. Urutan T, R, P, S memang sesuai, tetapi itu syarat yang lain.",
+        "evidence_quote": "bergiliran berkhianat tidak boleh lebih menguntungkan daripada kerja sama yang konsisten",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua tahanan sempat berjanji untuk diam sebelum dipisahkan. Penilaian mana yang tepat untuk titik (Diam, Diam)?",
+        "options": [
+          "Ekuilibrium Nash, dan stabil karena sudah dijanjikan",
+          "Ekuilibrium Nash, dan rapuh karena godaan mengaku",
+          "Pareto optimal, dan stabil karena hukumannya ringan",
+          "Pareto optimal, dan rapuh karena godaan mengaku"
+        ],
+        "answer_index": 3,
+        "explanation": "Hasil (1, 1) jauh lebih baik secara kolektif dan termasuk Pareto optimal. Tiap tahanan masih bisa memperbaiki nasibnya dengan mengaku sendirian, jadi titik itu tidak memenuhi syarat Ekuilibrium Nash.",
+        "evidence_quote": "tetapi tidak stabil secara strategis karena adanya godaan untuk berkhianat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beberapa pabrik berdiri di tepi sungai yang sama. Temuan mana yang paling kuat menunjukkan bahwa mereka terjebak pola Dilema Tahanan?",
+        "options": [
+          "Mengolah limbah bersama merugikan semua, dan sebagian pabrik tetap melakukannya",
+          "Mengolah limbah bersama menguntungkan semua, dan mangkir sendirian merugikan pelakunya",
+          "Mangkir bersama menguntungkan semua, dan aturan daerah melarangnya",
+          "Mengolah limbah bersama menguntungkan semua, dan mangkir sendirian menggoda"
+        ],
+        "answer_index": 3,
+        "explanation": "Pola ini juga tampak pada emisi karbon: semua diuntungkan bila semua menahan diri, sementara tiap pihak punya insentif untuk tidak ikut. Bila mangkir sendirian merugikan pelakunya, godaan itu hilang.",
+        "evidence_quote": "Setiap negara diuntungkan jika semua negara mengurangi emisi karbon.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua merek minuman terus menambah iklan. Pangsa pasar keduanya tidak bergerak, sedangkan untung keduanya turun. Mengapa tiap merek tetap enggan berhenti?",
+        "options": [
+          "Berhenti bersama akan memperbesar biaya kedua merek",
+          "Berhenti sendirian membuat pesaing ikut kehilangan pasar",
+          "Berhenti sendirian membuka jalan bagi pesaing merebut pasar",
+          "Berhenti bersama membuat pembagian pasar jadi timpang"
+        ],
+        "answer_index": 2,
+        "explanation": "Pihak yang beriklan sendirian akan merebut pasar, jadi tiap merek beriklan untuk bertahan. Bila keduanya berhenti, mereka menghemat biaya dan membagi pasar.",
+        "evidence_quote": "keduanya beriklan secara agresif hanya untuk mempertahankan pangsa pasar mereka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua pedagang bertahun-tahun saling jujur. Setelah tahu besok adalah transaksi terakhir mereka, salah satunya tergoda curang. Mengapa godaan itu baru muncul sekarang?",
+        "options": [
+          "Peluang untuk dibalas pada transaksi berikutnya hilang",
+          "Hukuman bagi kedua pihak menjadi lebih berat pada akhirnya",
+          "Kerja sama selama ini ternyata tidak menguntungkan keduanya",
+          "Keuntungan dari berbuat curang baru ada pada hari terakhir"
+        ],
+        "answer_index": 0,
+        "explanation": "Pengulangan menjaga kerja sama karena pemain takut pembalasan di masa depan. Saat tidak ada pertemuan berikutnya, rasa takut itu ikut hilang, padahal untung dari curang sebenarnya sudah ada sejak awal.",
+        "evidence_quote": "pemain akan takut pada pembalasan di masa depan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah kampung kecil, warga yang ingkar soal iuran bersama tidak lagi diajak dalam kegiatan apa pun. Akibatnya jarang ada yang ingkar. Mekanisme mana yang bekerja?",
+        "options": [
+          "Kontrak hukum dari pemerintah",
+          "Iterasi dengan pembalasan setimpal",
+          "Reputasi di antara warga",
+          "Strategi dominan tiap warga"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam komunitas kecil, orang yang berkhianat dikucilkan, dan itu cukup menahan godaan. Kontrak hukum bekerja lewat aturan resmi, sedangkan iterasi bekerja lewat balasan antara pemain yang sama.",
+        "evidence_quote": "Dalam komunitas kecil, pengkhianat akan dikucilkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Nilai tugas kelompok selalu dibagi rata, sehingga ada siswa yang santai dan membiarkan temannya bekerja. Perubahan mana yang bekerja paling mirip dengan kontrak hukum?",
+        "options": [
+          "Teman sekelas enggan sekelompok dengan anggota yang santai",
+          "Kelas menetapkan potongan nilai bagi anggota yang santai",
+          "Kelompok yang sama dipakai lagi untuk tugas-tugas berikutnya",
+          "Guru membagi nilai rata sambil memuji anggota yang rajin"
+        ],
+        "answer_index": 1,
+        "explanation": "Kontrak hukum mengatasi dilema lewat aturan yang menghukum pihak yang berkhianat. Kelompok yang dipakai berulang memanfaatkan iterasi, dan keengganan teman sekelas bekerja lewat reputasi.",
+        "evidence_quote": "Pemerintah menciptakan aturan yang menghukum mereka yang \"berkhianat\".",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_permainan-zero-sum-vs-non-zero-sum.html": [
+      {
+        "question": "Dalam sebuah kuis, 100 poin selalu habis dibagi untuk dua tim. Hasilnya bisa (60, 40), (30, 70), atau pembagian lain. Termasuk permainan apa ini?",
+        "options": [
+          "Non-zero-sum, sebab jumlah poinnya di atas nol",
+          "Zero-sum, sebab selisih poinnya selalu sama",
+          "Non-zero-sum, sebab kedua tim sama-sama mendapat poin",
+          "Zero-sum, sebab jumlah poinnya tetap"
+        ],
+        "answer_index": 3,
+        "explanation": "Ciri zero-sum adalah jumlah hasil yang tetap, boleh nol atau konstanta lain seperti 100. Tambahan poin bagi satu tim tetap berarti pengurangan bagi tim lain, walau keduanya membawa pulang poin.",
+        "evidence_quote": "hasilnya akan selalu nol (atau konstanta tertentu)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah permainan punya empat sel hasil: (4, -4), (-1, 1), (0, 0), dan (3, -2). Bagaimana sifat permainan ini?",
+        "options": [
+          "Zero-sum, sebab tiap sel memuat satu pihak yang tidak untung",
+          "Non-zero-sum, sebab sel (0, 0) tidak punya pemenang",
+          "Non-zero-sum, sebab sel (3, -2) jumlahnya berbeda",
+          "Zero-sum, sebab sebagian besar selnya berjumlah nol"
+        ],
+        "answer_index": 2,
+        "explanation": "Tiga sel pertama berjumlah 0, sedangkan sel terakhir berjumlah 1. Satu sel yang jumlahnya berbeda sudah cukup membuat permainan itu non-zero-sum, jadi mayoritas sel tidak menentukan.",
+        "evidence_quote": "Begitu ada satu sel saja yang jumlahnya berbeda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua juara catur diminta mencari kesepakatan yang menaikkan hasil keduanya dalam satu pertandingan. Mengapa permintaan ini tidak cocok dengan sifat permainannya?",
+        "options": [
+          "Tidak ada aturan yang mengizinkan mereka berbicara",
+          "Tidak ada hasil gabungan yang bisa diperbesar",
+          "Tidak ada kepercayaan yang cukup di antara mereka",
+          "Tidak ada langkah lawan yang bisa disembunyikan"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam permainan zero-sum, kemenangan satu pihak adalah kekalahan pihak lain dan jumlahnya tetap. Kepercayaan setinggi apa pun tidak menambah total yang bisa dibagi.",
+        "evidence_quote": "Tidak ada ruang untuk kerja sama karena tidak ada keuntungan kolektif yang bisa ditingkatkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Desa pesisir tanpa sawah menukar ikan dengan beras dari desa pegunungan yang jauh dari laut. Seorang warga pegunungan berkata, \"Beras yang keluar adalah kerugian kita.\" Apa yang ia lewatkan?",
+        "options": [
+          "Tiap desa memperoleh barang yang tidak bisa ia hasilkan",
+          "Tiap desa melepas barang dengan jumlah yang sama banyak",
+          "Beras yang keluar tercatat sebagai untung desa pesisir",
+          "Ikan yang masuk membuat desa pegunungan menang atas pesisir"
+        ],
+        "answer_index": 0,
+        "explanation": "Perdagangan bisa bersifat positive-sum karena kedua pihak mendapat barang yang tidak bisa mereka produksi sendiri, sehingga total hasilnya naik. Mencatat beras sebagai rugi satu pihak dan untung pihak lain masih memakai logika zero-sum.",
+        "evidence_quote": "kedua negara mendapatkan barang yang tidak bisa mereka produksi sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua warung saling merusak spanduk dan gerobak demi merebut pelanggan. Akhirnya biaya perbaikan keduanya melebihi nilai pelanggan yang diperebutkan. Bagaimana sifat interaksi ini?",
+        "options": [
+          "Negative-sum, sebab total hasil keduanya menyusut",
+          "Zero-sum, sebab keduanya berusaha saling mengalahkan",
+          "Zero-sum, sebab rugi satu warung jadi untung warung lain",
+          "Negative-sum, sebab hanya satu warung yang menang"
+        ],
+        "answer_index": 0,
+        "explanation": "Pertikaian ini memusnahkan nilai bagi kedua pihak, jadi totalnya menurun. Niat saling mengalahkan belum membuatnya zero-sum, sebab kerugian di sini tidak berpindah menjadi keuntungan pihak lain.",
+        "evidence_quote": "karena biaya konflik melebihi keuntungan yang diperebutkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua toko buku di kota kecil ingin hubungan mereka menjadi win-win. Langkah mana yang paling mendukung tujuan itu?",
+        "options": [
+          "Memberi potongan harga bagi pelanggan toko sebelah",
+          "Bergiliran menjadi toko termurah pada tiap akhir pekan",
+          "Mengadakan klub baca yang melahirkan pembaca baru",
+          "Membagi rata pembaca yang ada menurut wilayah kota"
+        ],
+        "answer_index": 2,
+        "explanation": "Win-win terjadi saat total hasil bertambah, misalnya karena jumlah pembelinya naik. Membagi rata pembaca yang ada terasa damai, tetapi hanya mengatur pembagian kue yang ukurannya tetap.",
+        "evidence_quote": "jumlah peminum kopi meningkat, dan kedua perusahaan mengalami kenaikan penjualan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah kota, seluruh warga sudah berlangganan pada salah satu dari dua operator internet, dan tidak ada warga baru. Lewat iklan gencar, Operator A menambah 500 pelanggan. Apa yang terjadi pada Operator B?",
+        "options": [
+          "Kehilangan 500 pelanggan",
+          "Ikut bertambah, sebab iklan A meramaikan pasar",
+          "Tetap, sebab A menjaring pelanggan baru",
+          "Kehilangan pelanggan, dan jumlahnya kurang dari 500"
+        ],
+        "answer_index": 0,
+        "explanation": "Di pasar yang sudah jenuh, pelanggan baru bagi satu pihak datang dari pihak lain. Itulah logika zero-sum. Iklan bisa menguntungkan keduanya bila masih ada orang yang belum menjadi pelanggan.",
+        "evidence_quote": "Setiap pelanggan baru bagi A adalah kehilangan bagi B.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam negosiasi dagang, seseorang menolak hasil (8, 9) dan memilih (5, 2). Angka pertama miliknya. Alasannya, ia harus mendapat lebih banyak daripada pihak lain. Bagaimana menilai pilihan itu?",
+        "options": [
+          "Ia mengejar tujuan non-zero-sum dan hasilnya sendiri naik",
+          "Ia mengoptimalkan hasilnya sendiri dengan memperlebar selisih",
+          "Ia memperbesar total hasil dengan mengalahkan pihak lain",
+          "Ia mengejar tujuan zero-sum dan hasilnya sendiri turun"
+        ],
+        "answer_index": 3,
+        "explanation": "Mengalahkan lawan adalah tujuan khas permainan zero-sum. Dalam permainan non-zero-sum, pemain mengoptimalkan hasilnya sendiri, dan di sini 8 lebih baik daripada 5. Totalnya pun turun dari 17 menjadi 7.",
+        "evidence_quote": "| Mengalahkan lawan | Mengoptimalkan hasil sendiri (bisa lewat kerja sama) |",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua negara membahas dua agenda: letak garis perbatasan dan perjanjian perdagangan bebas. Bagaimana sifat kedua agenda itu biasanya?",
+        "options": [
+          "Sama-sama non-zero-sum, sebab dibahas lewat perundingan",
+          "Perbatasan zero-sum, perdagangan non-zero-sum",
+          "Sama-sama zero-sum, sebab tiap negara membela kepentingannya",
+          "Perbatasan non-zero-sum, perdagangan zero-sum"
+        ],
+        "answer_index": 1,
+        "explanation": "Tanah yang diambil satu negara adalah tanah yang dilepas negara lain, jadi jumlahnya tetap. Perdagangan bebas memungkinkan spesialisasi yang menaikkan kemakmuran keseluruhan. Adanya perundingan tidak menentukan sifat permainannya.",
+        "evidence_quote": "Tanah yang aku ambil adalah tanah yang kamu lepaskan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Saat membagi tugas rumah, seseorang mencatat tiap kelonggaran bagi pasangannya sebagai kerugian bagi dirinya. Apa yang bermasalah dari cara pandang ini?",
+        "options": [
+          "Ia memakai logika non-zero-sum, padahal salah satu harus mengalah",
+          "Ia memakai logika zero-sum, padahal keduanya bisa sama-sama untung",
+          "Ia memakai logika non-zero-sum, padahal beban tugasnya selalu tetap",
+          "Ia memakai logika zero-sum, padahal beban rumah harus dibagi sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebanyakan hubungan sosial bersifat non-zero-sum, jadi keuntungan satu pihak tidak otomatis menjadi kerugian pihak lain. Pola pikir kompetitif yang sempit membuat peluang kerja sama ini terlewat.",
+        "evidence_quote": "meskipun sering kali kita secara keliru menganggapnya sebagai Zero-Sum",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_strategi-campuran.html": [
+      {
+        "question": "Kiper dan penendang penalti sama-sama memilih kiri atau kanan. Saat ini penendang berencana ke kiri dan kiper berencana melompat ke kiri. Jika keduanya mengetahui rencana ini, apa yang terjadi?",
+        "options": [
+          "Penendang ingin pindah ke kanan, lalu kiper puas bertahan di kiri",
+          "Keduanya puas bertahan, karena tebakan masing-masing sudah terbukti",
+          "Penendang ingin pindah ke kanan, lalu kiper ingin menyusul ke kanan",
+          "Kiper ingin pindah ke kanan, lalu penendang ingin menyusul ke kanan"
+        ],
+        "answer_index": 2,
+        "explanation": "Penendang rugi jika arahnya sama dengan kiper, jadi dia yang lebih dulu ingin pindah. Begitu dia pindah, kiper ikut berubah, dan putaran ini tidak punya titik diam selama keduanya memakai pilihan pasti.",
+        "evidence_quote": "Setiap kali satu pemain menetapkan satu pilihan pasti, pemain lain memiliki insentif untuk mengubah pilihannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemain punya tiga strategi murni. Susunan peluang mana yang sah sebagai strategi campuran?",
+        "options": [
+          "0,5 dan 0,4 dan 0,2",
+          "0,3 dan 0,3 dan 0,3",
+          "0,6 dan 0,6 dan −0,2",
+          "0,7 dan 0,3 dan 0"
+        ],
+        "answer_index": 3,
+        "explanation": "Syaratnya dua: jumlah semua peluang tepat 1, dan tiap peluang minimal nol. Peluang nol masih boleh, sedangkan susunan yang memuat −0,2 gagal walau jumlahnya 1.",
+        "evidence_quote": "\\sum_{i=1}^{n} p_i = 1 \\quad \\text{dan} \\quad p_i \\geq 0",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sudah menyusun campuran kiri dan kanan. Setelah dihitung, lawan ternyata mendapat hasil lebih besar dengan memilih kiri daripada kanan. Apa artinya bagi campuranmu?",
+        "options": [
+          "Peluangnya sudah pas, karena yang perlu mengubah peluang adalah lawan",
+          "Peluangnya sudah pas, karena lawan kini terpancing ke satu sisi saja",
+          "Peluangnya belum pas, karena lawan masih punya sisi untuk dimanfaatkan",
+          "Peluangnya belum pas, karena lawan semestinya rugi di kedua sisi"
+        ],
+        "answer_index": 2,
+        "explanation": "Prinsip Indiferensi meminta kamu memilih peluang yang membuat lawan merasa sama saja di antara pilihannya. Hasil lawan tidak harus negatif, cukup setara di kedua sisi.",
+        "evidence_quote": "Jika lawan merasa satu pilihan lebih menguntungkan daripada yang lain, mereka akan mengeksploitasi pilihan itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua pemain memilih Angka atau Gambar secara rahasia. Jika cocok, A mendapat 1 poin dari B. Jika berbeda, B mendapat 1 poin dari A. A memilih Angka dengan peluang 0,7. Apa balasan terbaik B, dan berapa rata-rata hasilnya per ronde?",
+        "options": [
+          "Gambar, rata-rata 0,4 poin",
+          "Gambar, rata-rata 0,7 poin",
+          "Angka, rata-rata 0,7 poin",
+          "Angka, rata-rata 0,4 poin"
+        ],
+        "answer_index": 0,
+        "explanation": "B menang saat koin berbeda, jadi dia memilih Gambar. Hasilnya 0,7 × 1 + 0,3 × (−1) = 0,4. Angka 0,7 baru peluang menangnya, karena kekalahan di 0,3 sisanya belum dikurangkan.",
+        "evidence_quote": "Jika koin **berbeda** (misalnya A Angka dan B Gambar), Pemain B menang (mendapat 1 poin dari A)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menyembunyikan koin di tangan kiri atau kanan, lalu lawan menebak. Tebakan benar di kiri memberinya 3 poin, benar di kanan 1 poin, dan tebakan salah 0. Berapa peluang menaruh koin di kiri agar lawan merasa sama saja menebak yang mana pun?",
+        "options": [
+          "0,25",
+          "0,33",
+          "0,5",
+          "0,75"
+        ],
+        "answer_index": 0,
+        "explanation": "Misalkan peluang kiri p. Menebak kiri memberi lawan 3p, menebak kanan memberi 1 − p. Keduanya sama saat 4p = 1, jadi p = 0,25. Bagi rata 0,5 membuat lawan lebih untung menebak kiri.",
+        "evidence_quote": "probabilitas yang kamu pilih harus membuat lawan kamu merasa **sama saja**",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam Batu-Gunting-Kertas, lawanmu ternyata mengeluarkan Kertas separuh waktu, sisanya dibagi rata. Penyesuaian mana yang memanfaatkan kebiasaan itu?",
+        "options": [
+          "Mengeluarkan Batu lebih sering daripada sepertiga waktu",
+          "Mempertahankan sepertiga waktu untuk tiap pilihan",
+          "Mengeluarkan Kertas lebih sering daripada sepertiga waktu",
+          "Mengeluarkan Gunting lebih sering daripada sepertiga waktu"
+        ],
+        "answer_index": 3,
+        "explanation": "Gunting mengalahkan Kertas, jadi porsinya layak ditambah saat lawan condong ke Kertas. Pembagian sepertiga membuatmu aman, tetapi tidak mengambil keuntungan dari kebiasaan lawan.",
+        "evidence_quote": "sesuaikan probabilitasmu supaya lebih sering mengeluarkan Kertas daripada pembagian rata",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu bermain Batu-Gunting-Kertas dengan peluang tepat sepertiga untuk tiap pilihan. Lawan mengetahui hal ini dan menyusun balasan terbaiknya. Bagaimana hasil rata-ratanya dalam jangka panjang?",
+        "options": [
+          "Unggul tipis, jika ia ikut memakai peluang sepertiga",
+          "Tetap seimbang, apa pun susunan pilihannya",
+          "Kalah tipis, jika ia selalu memakai satu pilihan",
+          "Unggul tipis, jika ia selalu memakai satu pilihan"
+        ],
+        "answer_index": 1,
+        "explanation": "Melawan peluang sepertiga, tiap pilihan lawan menang, seri, dan kalah sama seringnya. Mengetahui campuranmu tidak menolongnya, dan bertahan pada satu pilihan pun tidak merugikannya.",
+        "evidence_quote": "lawan kamu tidak bisa mendapatkan keuntungan lebih, apa pun strategi yang mereka gunakan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Tim audit hanya sanggup memeriksa dua dari sepuluh cabang tiap bulan. Jadwal mana yang menerapkan strategi campuran?",
+        "options": [
+          "Menggilir dua cabang tiap bulan sampai semuanya kebagian",
+          "Mengundi dua cabang tiap bulan dengan peluang tertentu",
+          "Memeriksa dua cabang yang paling lama belum dikunjungi",
+          "Memeriksa dua cabang terbesar tiap bulan karena uangnya banyak"
+        ],
+        "answer_index": 1,
+        "explanation": "Undian membuat cabang tidak bisa menemukan bulan yang aman. Giliran tetap dan urutan kunjungan terlama memang terasa merata, tetapi polanya bisa dibaca.",
+        "evidence_quote": "untuk menentukan jadwal inspeksi secara acak sehingga pelaku kejahatan tidak bisa menemukan celah waktu atau lokasi yang aman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam keputusan mana strategi murni lebih pas daripada strategi campuran?",
+        "options": [
+          "Memilih hari pemeriksaan kasir yang diduga curang",
+          "Memilih arah servis tenis ketika poin sedang kritis",
+          "Memilih rute ronda malam di kompleks yang rawan",
+          "Memilih toko untuk barang yang sama dengan harga berbeda"
+        ],
+        "answer_index": 3,
+        "explanation": "Saat ada satu pilihan terbaik yang stabil, yaitu toko termurah, mengacak pilihan tidak ada gunanya. Servis, rute ronda, dan hari pemeriksaan kasir menghadapi lawan yang akan memanfaatkan pola.",
+        "evidence_quote": "| **Kapan Digunakan** | Saat ada satu pilihan terbaik yang stabil |",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Polisi lalu lintas mengundi titik jaga harian karena personelnya terbatas. Seorang pejabat lalu mengusulkan agar hasil undian seminggu ke depan diumumkan. Apa dampaknya pada kepatuhan pengemudi?",
+        "options": [
+          "Bertahan, karena jumlah personelnya tidak berkurang",
+          "Bertahan, karena titik jaganya tetap hasil undian",
+          "Melemah, karena titik yang kosong bisa diketahui",
+          "Menguat, karena pengemudi diingatkan di semua titik"
+        ],
+        "answer_index": 2,
+        "explanation": "Kepatuhan di semua titik lahir dari ketidakpastian pengemudi. Undian yang hasilnya sudah dibuka memang acak saat disusun, tetapi bagi pengemudi jadwalnya sudah pasti.",
+        "evidence_quote": "Ketidakpastian ini memaksa pengemudi untuk tetap patuh di mana pun mereka berada",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_permainan-sekuensial-dan-induksi-mundur.html": [
+      {
+        "question": "Situasi mana yang tergolong permainan sekuensial?",
+        "options": [
+          "Dua toko mencetak brosur diskon tanpa tahu isi brosur pesaingnya",
+          "Dua peserta tender memasukkan amplop harga pada batas waktu yang sama",
+          "Pembeli menyebut angka tawaran setelah mendengar harga dari penjual",
+          "Dua pemain suit membuka tangan pada hitungan yang sama"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam permainan sekuensial, pemain bergerak bergantian dan yang belakangan bisa melihat langkah sebelumnya. Amplop tender dan brosur dibuat tanpa mengetahui langkah lawan, jadi sifatnya seperti permainan simultan.",
+        "evidence_quote": "mereka bisa melihat apa yang dilakukan pemain sebelumnya sebelum menentukan langkah mereka sendiri",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di tiap ujung pohon permainan, temanmu hanya mencatat hasil bagi dirinya sendiri. Mengapa catatan itu belum cukup untuk induksi mundur?",
+        "options": [
+          "Pilihan lawan di simpulnya belum bisa ditentukan",
+          "Jumlah jalur menuju akhir belum bisa dihitung",
+          "Urutan giliran kedua pemain belum bisa dibaca",
+          "Simpul terakhir dalam pohon belum bisa ditemukan"
+        ],
+        "answer_index": 0,
+        "explanation": "Di simpul milik lawan, yang dipilih adalah langkah dengan hasil terbesar bagi lawan, jadi angka miliknya juga harus tercatat. Urutan giliran, simpul terakhir, dan jalurnya sudah terlihat dari gambar pohonnya.",
+        "evidence_quote": "B akan memilih **Akomodasi** karena $5 > -1$",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menjalankan induksi mundur dan baru menemukan pilihan terbaik bagi pemain di simpul keputusan terakhir. Apa langkah berikutnya?",
+        "options": [
+          "Merata-ratakan hasil semua cabangnya, lalu mundur ke simpul sebelumnya",
+          "Menyimpan setiap cabangnya, lalu menilai langkah pemain pertama dari awal",
+          "Mengambil hasil terbesar bagi pemain pertama, lalu mundur ke simpul sebelumnya",
+          "Menjadikan hasil pilihan itu nilai simpulnya, lalu mundur ke simpul sebelumnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Cabang yang tidak dipilih pemain di simpul itu dihapus, jadi hanya satu hasil yang dibawa mundur. Yang dipakai adalah kepentingan pemain di simpul tersebut, sekalipun hasilnya kurang baik bagi pemain pertama.",
+        "evidence_quote": "Anggap hasil dari pilihan optimal tersebut sebagai hasil dari simpul itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko baru memilih buka atau batal. Jika batal, hasilnya 0 dan toko lama mendapat 8. Jika buka, toko lama bisa memberi diskon besar (toko baru −1, toko lama 4) atau diam (toko baru 3, toko lama 2). Apa keputusan toko baru yang rasional?",
+        "options": [
+          "Batal, karena toko lama akan memilih diam",
+          "Buka, karena ancaman diskon itu hanya gertakan",
+          "Buka, karena toko lama akan memilih diam",
+          "Batal, karena toko lama akan memberi diskon besar"
+        ],
+        "answer_index": 3,
+        "explanation": "Begitu toko baru buka, toko lama memilih diskon karena 4 lebih besar daripada 2. Toko baru lalu mendapat −1, kalah dari 0. Ancaman diskon di sini masuk akal bagi toko lama, jadi tidak bisa dianggap gertakan.",
+        "evidence_quote": "Tentukan tindakan mana yang akan diambil oleh pemain di simpul tersebut untuk memaksimalkan hasil (*payoff*) mereka sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memilih Kiri atau Kanan, lalu temanmu memilih Atas atau Bawah. Hasil (kamu, teman): Kiri-Atas (4, 1), Kiri-Bawah (1, 3), Kanan-Atas (2, 2), Kanan-Bawah (6, 0). Jalur mana yang ditemukan induksi mundur?",
+        "options": [
+          "Kanan lalu Atas",
+          "Kiri lalu Bawah",
+          "Kiri lalu Atas",
+          "Kanan lalu Bawah"
+        ],
+        "answer_index": 0,
+        "explanation": "Setelah Kiri, teman memilih Bawah (3 lebih besar dari 1). Setelah Kanan, ia memilih Atas (2 lebih besar dari 0). Kamu tinggal membandingkan 1 dan 2, jadi Kanan. Hasil 6 menggoda, tetapi temanmu tidak akan memilih Bawah di sana.",
+        "evidence_quote": "Bergerak mundur ke simpul keputusan sebelumnya dan ulangi proses tersebut hingga mencapai awal permainan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pemasok berkata, \"Kalau kamu pindah ke pesaing, pabrik ini saya tutup.\" Perbandingan mana yang menunjukkan apakah ancaman itu kosong?",
+        "options": [
+          "Hasil pemasok sebelum kamu pindah dan sesudah kamu pindah",
+          "Hasil pemasok jika tutup dan jika tetap buka, setelah kamu pindah",
+          "Hasilmu jika pindah dan jika bertahan, setelah pabrik ditutup",
+          "Hasilmu dan hasil pemasok, saat kalian masih bekerja sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Ancaman dinilai dari pilihan pemasok saat ia benar-benar berada di posisi itu. Jika tetap buka memberinya hasil lebih besar, ancamannya tidak kredibel. Kerugian yang ia alami karena kamu pindah belum menjawab apa yang akan ia pilih.",
+        "evidence_quote": "fokuslah pada apa yang akan dilakukan pemain secara rasional saat mereka benar-benar berada di posisi tersebut",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Apa yang membuat Subgame Perfect Nash Equilibrium (SPNE) lebih kuat daripada Ekuilibrium Nash biasa dalam permainan bergiliran?",
+        "options": [
+          "Peluang setiap langkah lawan ikut dihitung",
+          "Rencana yang bertumpu pada gertakan ikut tersaring",
+          "Langkah pemain yang emosional ikut diperhitungkan",
+          "Hasil yang terpilih menjadi tertinggi bagi semua pemain"
+        ],
+        "answer_index": 1,
+        "explanation": "SPNE diperoleh lewat induksi mundur, yang memeriksa apakah suatu langkah benar-benar akan dipilih saat gilirannya tiba. Hasilnya belum tentu tertinggi bagi semua pemain, dan pemain yang emosional malah menggugurkan asumsinya.",
+        "evidence_quote": "Induksi mundur membantu kita menyaring strategi yang hanya berupa gertakan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lewat induksi mundur, kamu yakin rekanmu akan menerima tawaran karena penolakan akan merugikannya. Ternyata ia menolak untuk membalas ucapanmu yang menyinggung. Anggapan mana yang meleset?",
+        "options": [
+          "Pemain bisa menelusuri permainan sampai akhir",
+          "Pemain memilih langkah dengan hasil terbesar baginya",
+          "Pemain mengambil langkah secara bergantian",
+          "Pemain mengetahui langkah yang sudah diambil lawannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Balas dendam yang merugikan diri sendiri adalah contoh rasionalitas terbatas, dan itu meruntuhkan asumsi SPNE. Informasi, giliran, dan akhir permainannya di sini baik-baik saja.",
+        "evidence_quote": "Kadang orang melakukan tindakan balas dendam meskipun itu merugikan diri mereka sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam catur, kedua pemain melihat seluruh papan dan semua langkah sebelumnya. Mengapa induksi mundur tetap tidak bisa dijalankan dari akhir permainan?",
+        "options": [
+          "Permainan ini tidak punya hasil yang bisa dinilai",
+          "Pemain manusia sering melangkah secara emosional",
+          "Jumlah kemungkinan langkahnya terlalu besar untuk ditelusuri",
+          "Rencana lawan membuat informasinya tidak sempurna"
+        ],
+        "answer_index": 2,
+        "explanation": "Catur berinformasi sempurna karena semua langkah terlihat, jadi hambatannya adalah kompleksitas komputasi. Komputer super pun tidak sanggup menelusuri semua kemungkinan sampai permainan berakhir.",
+        "evidence_quote": "jumlah kemungkinan langkah sangat besar sehingga tidak mungkin melakukan induksi mundur hingga ke akhir permainan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu harus menyebut angka gaji lebih dulu dalam negosiasi kerja. Cara mana yang mengikuti prinsip melihat ke depan, menalar ke belakang?",
+        "options": [
+          "Menentukan angka terendah yang diterima, lalu menyebutnya di awal",
+          "Menentukan angka pembuka, lalu memikirkan jawaban setelah ada balasan",
+          "Memperkirakan balasan untuk tiap angka, lalu menentukan angka pembuka",
+          "Memakai angka dari gaji lama, lalu menaikkannya jika disetujui"
+        ],
+        "answer_index": 2,
+        "explanation": "Langkah pertama baru bisa dipilih setelah kamu tahu bagaimana lawan bereaksi terhadap tiap pilihan. Memikirkan balasan setelah angka pembuka disebut membalik urutan itu, sehingga angkanya dipilih tanpa pertimbangan balasan.",
+        "evidence_quote": "kamu harus tahu bagaimana lawanmu akan bereaksi nanti",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_permainan-berulang.html": [
+      {
+        "question": "Pada hubungan mana bayangan masa depan paling kuat menahan orang untuk menipu?",
+        "options": [
+          "Pedagang sayur dan tetangga yang belanja tiap pagi",
+          "Sopir dan turis yang pulang keesokan harinya",
+          "Tukang renovasi dan pemilik rumah yang segera pindah",
+          "Penjual motor bekas dan pembeli dari luar pulau"
+        ],
+        "answer_index": 0,
+        "explanation": "Makin besar kemungkinan bertemu lagi, makin besar insentif bekerja sama. Pada tiga hubungan lain, kecil kemungkinan ada pertemuan berikutnya, sehingga pembalasan dan reputasi kurang berpengaruh.",
+        "evidence_quote": "Semakin besar kemungkinan kita bertemu lagi di masa depan, semakin besar insentif kita untuk bekerja sama",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu akan menerima 8 poin sekarang, 8 poin di ronde berikutnya, dan 8 poin di ronde sesudahnya. Faktor diskontomu δ = 0,5. Berapa nilai sekarang dari ketiganya?",
+        "options": [
+          "16 poin",
+          "12 poin",
+          "14 poin",
+          "24 poin"
+        ],
+        "answer_index": 2,
+        "explanation": "Poin pertama utuh, yang kedua dikali 0,5, yang ketiga dikali 0,5 dua kali: 8 + 4 + 2 = 14. Jawaban 12 muncul jika ketiga ronde sama-sama dikali 0,5, dan 16 jika ronde ketiga hanya dipotong satu kali.",
+        "evidence_quote": "\\text{PV} = \\pi_0 + \\delta \\pi_1 + \\delta^2 \\pi_2",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Curang memberimu 10 poin sekarang dan 0 di ronde berikutnya. Kerja sama memberimu 6 poin sekarang dan 6 di ronde berikutnya. Di antara pilihan berikut, berapa δ terkecil yang membuat kerja sama lebih menguntungkan?",
+        "options": [
+          "0,9",
+          "0,6",
+          "0,7",
+          "0,5"
+        ],
+        "answer_index": 2,
+        "explanation": "Nilai kerja sama adalah 6 + 6δ, dan harus melebihi 10. Dengan 0,6 hasilnya 9,6, masih kalah. Dengan 0,7 hasilnya 10,2, sudah menang. Makin kamu menghargai masa depan, makin berat godaan sesaat dikalahkan.",
+        "evidence_quote": "seberapa besar kita menghargai hasil di masa depan dibandingkan hasil saat ini",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua pemain rasional menghadapi situasi seperti Dilema Tahanan dan sama-sama tahu permainan berakhir tepat di ronde ke-5. Menurut induksi mundur, kapan mereka mulai curang?",
+        "options": [
+          "Sejak ronde keempat",
+          "Sejak ronde pertama",
+          "Hanya pada ronde kelima",
+          "Setelah ada yang curang lebih dulu"
+        ],
+        "answer_index": 1,
+        "explanation": "Di ronde kelima tidak ada masa depan, jadi keduanya curang. Karena itu sudah pasti, ronde keempat kehilangan alasan untuk membangun kepercayaan, dan penalaran yang sama merambat sampai ronde pertama.",
+        "evidence_quote": "Pola ini berlanjut hingga ke ronde pertama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua usaha katering ingin kesepakatan mereka tidak dirusak oleh godaan curang menjelang kontrak habis. Pengaturan mana yang paling mendukung kerja sama?",
+        "options": [
+          "Akhir kontrak tidak ditentukan, dan peluang lanjutnya kecil",
+          "Akhir kontrak tidak ditentukan, dan peluang lanjutnya besar",
+          "Akhir kontrak ditentukan, dan jaraknya sepuluh kali lebih jauh",
+          "Akhir kontrak ditentukan, dan tanggalnya diumumkan sejak awal"
+        ],
+        "answer_index": 1,
+        "explanation": "Kerja sama bertahan saat akhir hubungan tidak diketahui dan peluang bertemu lagi cukup tinggi. Menjauhkan tanggal akhir belum menolong, karena penalaran mundur dari ronde terakhir tetap berlaku.",
+        "evidence_quote": "Selama peluang untuk bertemu kembali cukup tinggi, rasa takut akan pembalasan di masa depan menjaga perilaku pemain tetap jujur",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memakai Tit-for-Tat. Langkah lawan di ronde 1 sampai 4 adalah kerja sama, curang, curang, kerja sama. Apa langkahmu di ronde 1 sampai 4?",
+        "options": [
+          "Kerja sama, kerja sama, curang, curang",
+          "Kerja sama, kerja sama, curang, kerja sama",
+          "Kerja sama, curang, curang, kerja sama",
+          "Curang, kerja sama, curang, curang"
+        ],
+        "answer_index": 0,
+        "explanation": "Ronde pertama selalu kerja sama, lalu kamu meniru langkah lawan dari ronde sebelumnya. Balasanmu jadi terlambat satu ronde: kecurangan lawan di ronde 3 baru dibalas di ronde 4, saat ia sudah kembali bekerja sama.",
+        "evidence_quote": "Lakukan apa pun yang dilakukan lawan pada ronde sebelumnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lawan curang hanya di ronde 2 dan bekerja sama di ronde lain. Jika keduanya bekerja sama, masing-masing mendapat 3 poin. Jika satu pihak curang, ia mendapat 5 dan korbannya 0. Kamu memakai Grim Trigger. Berapa total poinmu setelah 4 ronde?",
+        "options": [
+          "11 poin",
+          "9 poin",
+          "8 poin",
+          "13 poin"
+        ],
+        "answer_index": 3,
+        "explanation": "Kamu bekerja sama di ronde 1 dan 2 (3 + 0), lalu curang di ronde 3 dan 4 (5 + 5), jadi 13. Angka 11 adalah hasil Tit-for-Tat, yang kembali bekerja sama di ronde 4.",
+        "evidence_quote": "maka kamu akan berbuat curang selamanya sebagai hukuman",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua mitra dagang sama-sama memakai Grim Trigger. Suatu hari kiriman salah satu pihak kurang karena salah hitung, dan mitranya mengira itu kecurangan. Apa yang terjadi selanjutnya?",
+        "options": [
+          "Kerja sama berhenti sampai kiriman yang kurang itu diganti",
+          "Kerja sama berlanjut, karena kekurangan itu tidak disengaja",
+          "Kerja sama berhenti satu ronde, lalu pulih setelah dibalas",
+          "Kerja sama berhenti seterusnya, walau penyebabnya salah paham"
+        ],
+        "answer_index": 3,
+        "explanation": "Grim Trigger menghukum tanpa jalan kembali setelah satu kecurangan yang terbaca, dan itu membuatnya rapuh. Hukuman satu ronde yang lalu pulih adalah sifat Tit-for-Tat.",
+        "evidence_quote": "satu kesalahan kecil atau kesalahpahaman akan menghancurkan hubungan selamanya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua pedagang terus berurusan tanpa tahu kapan hubungan mereka berakhir. Namun, keduanya hanya peduli hasil hari ini. Apa kesimpulan dari Teorema Folk tentang kerja sama mereka?",
+        "options": [
+          "Bisa diandalkan, karena akhir hubungannya tidak diketahui",
+          "Bisa diandalkan, karena kerja sama menguntungkan keduanya",
+          "Belum bisa diandalkan, karena syarat kesabaran tidak terpenuhi",
+          "Belum bisa diandalkan, karena jumlah pemainnya hanya dua"
+        ],
+        "answer_index": 2,
+        "explanation": "Teorema Folk butuh permainan tanpa akhir yang diketahui sekaligus pemain yang cukup sabar, yaitu δ cukup tinggi. Pedagang yang hanya peduli hari ini punya δ mendekati 0, jadi satu syaratnya gagal.",
+        "evidence_quote": "dapat dicapai sebagai Ekuilibrium Nash, asalkan pemain cukup sabar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah negara tergoda melanggar perjanjian pengurangan emisi. Pertimbangan mana yang mencerminkan logika permainan berulang?",
+        "options": [
+          "Negara lain mungkin sudah melanggar tanpa ketahuan tahun ini",
+          "Biaya mematuhi perjanjian tahun ini melebihi manfaatnya tahun ini",
+          "Lembaga dunia bisa menangkap pejabat yang melanggar janji",
+          "Mitra ekonominya bisa menghentikan kerja sama di kemudian hari"
+        ],
+        "answer_index": 3,
+        "explanation": "Permainan berulang menimbang dampak langkah sekarang terhadap hasil nanti, termasuk pembalasan di bidang lain. Hitungan untung rugi tahun ini saja memperlakukan perjanjian itu seperti permainan satu kali.",
+        "evidence_quote": "negara lain akan membatalkan kerja sama di bidang ekonomi atau keamanan di masa depan",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_teori-permainan-kooperatif-dan-nilai-shapley.html": [
+      {
+        "question": "Situasi mana yang paling tepat dianalisis dengan teori permainan kooperatif?",
+        "options": [
+          "Dua kandidat menyusun janji kampanye sambil menebak janji lawannya",
+          "Tiga peternak terikat kontrak jual bersama dan merundingkan bagi hasil",
+          "Dua penjual keliling memilih kampung yang berbeda tanpa sempat berunding",
+          "Dua bengkel saling meminjamkan alat tanpa perjanjian, karena takut dibalas"
+        ],
+        "answer_index": 1,
+        "explanation": "Permainan kooperatif bertumpu pada perjanjian yang mengikat, lalu membahas cara membagi keuntungannya. Kedua bengkel itu memang saling membantu, sedangkan yang menahan mereka hanya rasa takut dibalas, tanpa kesepakatan yang mengikat.",
+        "evidence_quote": "pemain dapat berkomunikasi, membentuk kelompok yang disebut **koalisi**, dan membuat perjanjian yang berkekuatan hukum atau moral",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah proyek menghasilkan Rp30 juta. Tiga anggotanya berkontribusi sama persis, dan masing-masing menerima Rp9 juta. Aksioma Nilai Shapley mana yang dilanggar?",
+        "options": [
+          "Pemain Nol, karena sebagian hasil tidak ada penerimanya",
+          "Simetri, karena ketiga anggota menerima jumlah yang sama",
+          "Aditif, karena hasil proyek ini belum digabung dengan proyek lain",
+          "Efisiensi, karena masih ada hasil yang belum dibagikan"
+        ],
+        "answer_index": 3,
+        "explanation": "Total yang dibagikan baru Rp27 juta, padahal efisiensi menuntut seluruh keuntungan habis dibagi. Bagian yang sama besar di sini memenuhi simetri, karena kontribusi mereka memang sama.",
+        "evidence_quote": "Seluruh keuntungan harus dibagikan habis kepada para pemain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anggota tim hadir di semua rapat, tetapi hasil kelompok mana pun sama besar dengan atau tanpa dirinya. Berapa bagiannya menurut Nilai Shapley?",
+        "options": [
+          "Sama rata, karena ia termasuk anggota koalisi besar",
+          "Nol, karena ia tidak menambah nilai pada kelompok mana pun",
+          "Bagian kecil, karena waktu dan usahanya dihitung sebagai kontribusi",
+          "Sama rata, karena aksioma simetri berlaku untuk semua anggota"
+        ],
+        "answer_index": 1,
+        "explanation": "Kontribusi diukur dari tambahan nilai yang muncul saat seseorang bergabung, sehingga kehadiran saja tidak dihitung. Simetri hanya menyamakan bagian pemain yang kontribusinya sama persis.",
+        "evidence_quote": "tidak menambah nilai apa pun pada koalisi mana pun, dia mendapatkan nol",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang desainer bergabung paling akhir ke sebuah tim, tepat ketika sumbangannya tampak paling besar. Bagaimana Nilai Shapley menghitung kontribusinya?",
+        "options": [
+          "Dari tambahan nilainya pada urutan yang benar-benar terjadi",
+          "Dari rata-rata tambahan nilainya di semua urutan bergabung",
+          "Dari tambahan nilainya jika ia bergabung paling awal",
+          "Dari nilai seluruh tim dibagi jumlah anggotanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kontribusi seseorang bisa berubah tergantung siapa yang sudah hadir sebelum dia. Dengan merata-ratakan semua urutan yang mungkin, kebetulan datang terakhir atau pertama tidak lagi menentukan bagiannya.",
+        "evidence_quote": "merata-ratakan semua urutan kedatangan yang mungkin",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Usaha A sendirian menghasilkan 2 juta, usaha B sendirian 6 juta, dan jika bergabung keduanya menghasilkan 12 juta. Berapa bagian A menurut Nilai Shapley?",
+        "options": [
+          "4 juta",
+          "2 juta",
+          "3 juta",
+          "6 juta"
+        ],
+        "answer_index": 0,
+        "explanation": "Jika datang pertama, A menambah 2 juta. Jika datang setelah B, A menambah 12 − 6 = 6 juta. Rata-ratanya 4 juta, dan B mendapat 8 juta. Jawaban 3 juta muncul jika hasil dibagi sebanding dengan hasil masing-masing saat sendirian.",
+        "evidence_quote": "Kontribusi marginal adalah tambahan nilai yang muncul ketika pemain $i$ bergabung ke dalam kelompok yang sudah ada",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Tiga orang berbagi mobil sewaan, dan rumah mereka berada di satu jalur yang sama. Ongkos jika naik sendiri adalah Rp12.000 untuk P, Rp18.000 untuk Q, dan Rp30.000 untuk R. Total ongkos bersama Rp30.000. Berapa bagian Q menurut Nilai Shapley?",
+        "options": [
+          "Rp6.000",
+          "Rp9.000",
+          "Rp7.000",
+          "Rp10.000"
+        ],
+        "answer_index": 2,
+        "explanation": "Ruas pertama Rp12.000 dipakai bertiga, jadi Q menanggung Rp4.000. Ruas berikutnya Rp6.000 dipakai Q dan R, jadi Q menanggung Rp3.000. Membagi rata Rp10.000 membuat Q ikut membayar ruas yang hanya dipakai R.",
+        "evidence_quote": "lalu dia berbagi biaya $10.000$ berikutnya (dari rumah A ke rumah B) hanya dengan C",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dewan berisi partai X dengan 49 kursi, Y dengan 49 kursi, dan Z dengan 2 kursi. Kebijakan lolos dengan minimal 51 suara. Bagaimana kekuatan mereka jika diukur dari seberapa sering menjadi penentu?",
+        "options": [
+          "X dan Y jauh lebih kuat, karena kursinya hampir separuh",
+          "Z tanpa kekuatan, karena kursinya terlalu sedikit",
+          "Ketiganya setara, karena dua partai mana pun sudah cukup",
+          "Z paling kuat, karena suaranya yang memecah kebuntuan"
+        ],
+        "answer_index": 2,
+        "explanation": "Tidak ada partai yang bisa meloloskan kebijakan sendirian, dan gabungan dua partai mana pun mencapai 51. Jadi tiap partai sama seringnya menjadi penentu. X dan Y juga bisa menang tanpa Z.",
+        "evidence_quote": "jumlah kursi tidak selalu mencerminkan kekuatan sebenarnya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Tiga teman masing-masing membawa tepung, telur, dan oven. Kue hanya jadi jika ketiganya ikut, lalu laku Rp90.000. Pembagian mana yang sesuai dengan Nilai Shapley?",
+        "options": [
+          "Terbesar untuk yang datang terakhir, karena ia membuat kue jadi",
+          "Terbesar untuk pemilik oven, karena alatnya paling mahal",
+          "Rp30.000 untuk tiap orang, karena hasil koalisi harus dibagi rata",
+          "Rp30.000 untuk tiap orang, karena kontribusi mereka setara"
+        ],
+        "answer_index": 3,
+        "explanation": "Tanpa salah satu dari mereka, nilai kelompok tetap nol, jadi kontribusi ketiganya sama persis dan simetri berlaku. Nilai Shapley tidak mewajibkan bagi rata; bagian mereka sama karena perannya memang setara.",
+        "evidence_quote": "Jika dua pemain memiliki kontribusi yang sama persis di setiap situasi, mereka harus mendapatkan bagian yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "SHAP memakai Nilai Shapley untuk menjelaskan prediksi sebuah model AI. Dalam kiasan permainan, siapa pemainnya dan apa yang dibagi di antara mereka?",
+        "options": [
+          "Pemainnya variabel input, yang dibagi adalah hasil prediksi",
+          "Pemainnya para pengguna, yang dibagi adalah manfaat model",
+          "Pemainnya beberapa model, yang dibagi adalah tingkat akurasi",
+          "Pemainnya variabel input, yang dibagi adalah waktu pelatihan"
+        ],
+        "answer_index": 0,
+        "explanation": "SHAP memecah hasil akhir model menjadi kontribusi setiap variabel input, seperti membagi keuntungan koalisi kepada anggotanya. Dengan begitu terlihat fitur mana yang paling berpengaruh.",
+        "evidence_quote": "memecah kontribusi setiap variabel input terhadap hasil akhir model",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah koperasi petani menghasilkan lebih banyak daripada jumlah hasil anggotanya saat bekerja sendiri, tetapi bubar setelah dua tahun. Penyebab mana yang paling sejalan dengan teori permainan kooperatif?",
+        "options": [
+          "Sebagian anggota merasa bagiannya tidak sepadan",
+          "Kelompok itu belum mencakup semua petani di desanya",
+          "Anggotanya menyumbang dalam jumlah yang berbeda-beda",
+          "Jumlah anggotanya terlalu sedikit untuk membentuk koalisi"
+        ],
+        "answer_index": 0,
+        "explanation": "Sinergi saja tidak cukup, karena keberlanjutan kerja sama bergantung pada pembagian yang dirasakan adil. Kontribusi yang berbeda-beda masih bisa ditangani, asalkan bagiannya mencerminkan perbedaan itu.",
+        "evidence_quote": "keberlanjutan kerja sama sangat bergantung pada **mekanisme pembagian yang dirasakan adil oleh semua anggota.**",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_aplikasi-teori-permainan-dalam-ekonomi-dan-bisnis.html": [
+      {
+        "question": "Di pasar mana keputusan harga satu penjual paling memaksa penjual lain menghitung ulang langkahnya?",
+        "options": [
+          "Satu perusahaan air yang melayani semua rumah di kota",
+          "Ribuan penjual baju bekas yang berjualan di satu aplikasi",
+          "Ratusan petani cabai yang menjual hasil ke satu pasar induk",
+          "Tiga operator seluler yang menguasai hampir semua pelanggan"
+        ],
+        "answer_index": 3,
+        "explanation": "Itu ciri oligopoli: pemainnya sedikit, sehingga langkah satu perusahaan sangat memengaruhi yang lain. Ciri itu tidak ada pada pasar dengan ratusan penjual atau dengan satu penjual tunggal.",
+        "evidence_quote": "Karena pemainnya sedikit, setiap tindakan satu perusahaan akan sangat memengaruhi perusahaan lain",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua produsen garam masing-masing memutuskan berapa ton yang dipanen tahun ini. Harga lalu terbentuk dari total garam di pasar. Model mana yang cocok, dan mengapa?",
+        "options": [
+          "Bertrand, karena harga garam ikut berubah",
+          "Cournot, karena harga mereka disepakati bersama",
+          "Cournot, karena yang diputuskan adalah jumlah barang",
+          "Bertrand, karena pembeli mencari garam termurah"
+        ],
+        "answer_index": 2,
+        "explanation": "Penentunya adalah apa yang dipilih perusahaan. Harga di sini hanya akibat dari total produksi, sedangkan dalam model Bertrand perusahaan bersaing langsung lewat harga.",
+        "evidence_quote": "mereka bersaing dengan menentukan **berapa banyak (kuantitas) barang** yang akan diproduksi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga pasar mengikuti rumus 20 dikurangi total produksi dua perusahaan. Kamu memproduksi 5 unit dan pesaing 7 unit. Biaya produksimu 2 per unit. Berapa labamu?",
+        "options": [
+          "65",
+          "40",
+          "30",
+          "42"
+        ],
+        "answer_index": 2,
+        "explanation": "Total produksi 12, jadi harganya 8. Labamu (8 − 2) × 5 = 30. Angka 65 muncul jika harga dihitung dari produksimu saja, padahal produksi pesaing ikut menurunkan harga yang kamu terima.",
+        "evidence_quote": "\\pi_i = P(q_1 + q_2) \\cdot q_i - C(q_i)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua penjual air galon menawarkan barang yang identik. Biaya marjinal keduanya Rp4.000 per galon, dan harga mereka sekarang sekitar Rp7.000. Ke mana model Bertrand membawa harga itu?",
+        "options": [
+          "Turun sampai di bawah Rp4.000, dan satu penjual tersingkir",
+          "Turun sampai sekitar Rp4.000, dan labanya mendekati nol",
+          "Turun sampai sekitar Rp5.500, dan keduanya berbagi pasar",
+          "Bertahan di sekitar Rp7.000, dan keduanya untung besar"
+        ],
+        "answer_index": 1,
+        "explanation": "Selama harga masih di atas biaya marjinal, memotong sedikit saja bisa merebut seluruh pasar, jadi penurunan terus berjalan. Prosesnya berhenti di biaya marjinal, walau pemainnya hanya dua.",
+        "evidence_quote": "akan terus berlanjut hingga harga mencapai Biaya Marjinal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kedai kopi terjebak saling potong harga dengan kedai sebelah. Langkah mana yang membawanya keluar dari Paradoks Bertrand?",
+        "options": [
+          "Menyamakan harga dengan kedai sebelah setiap pagi",
+          "Menyajikan racikan khas buatan sendiri",
+          "Menambah stok supaya biaya per cangkir ikut turun",
+          "Memberi potongan harga khusus pada jam yang sepi"
+        ],
+        "answer_index": 1,
+        "explanation": "Diferensiasi produk memberi pembeli alasan memilih selain harga. Menurunkan biaya, memberi potongan, atau menyamakan harga membuat persaingannya tetap berlangsung di harga.",
+        "evidence_quote": "melakukan **diferensiasi produk** (merek, fitur, atau layanan)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua kapal penyeberangan menetapkan tarif sekali saja, tanpa tahu pilihan pesaingnya. Sama-sama normal: masing-masing untung 8. Sama-sama murah: masing-masing 4. Jika hanya satu yang murah, ia untung 11 dan pesaingnya 3. Berapa untung tiap kapal di Ekuilibrium Nash, dan mengapa?",
+        "options": [
+          "8, karena tarif normal bersama paling baik bagi keduanya",
+          "11, karena tiap kapal mengejar untung terbesar yang ada",
+          "7, karena keduanya bergantian menjadi pihak yang murah",
+          "4, karena beralih sendirian ke tarif normal hanya memberi 3"
+        ],
+        "answer_index": 3,
+        "explanation": "Apa pun pilihan pesaing, tarif murah memberi lebih banyak: 11 melawan 8, dan 4 melawan 3. Untung 8 lebih baik bagi keduanya, tetapi tidak stabil karena masing-masing tergoda memotong tarif. Menyepakati tarif tinggi dengan pesaing juga bisa melanggar hukum.",
+        "evidence_quote": "Keduanya cenderung memilih harga rendah (**Ekuilibrium Nash**) untuk melindungi diri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko elektronik mengiklankan, \"Ada yang lebih murah? Selisihnya kami ganti.\" Apa pesan strategis iklan itu bagi toko pesaing?",
+        "options": [
+          "Potongan hargamu akan kami imbangi, dan kita sama-sama rugi",
+          "Harga kami akan naik, karena selisihnya kami tanggung sendiri",
+          "Harga kami sudah paling rendah, karena biaya kami paling kecil",
+          "Potongan hargamu tidak akan kami balas, karena kami terikat janji"
+        ],
+        "answer_index": 0,
+        "explanation": "Janji kepada pembeli itu sekaligus ancaman kepada pesaing: setiap penurunan harga akan diikuti, sehingga memotong harga kehilangan daya tariknya. Isi iklannya tidak menyatakan apa pun soal biaya toko.",
+        "evidence_quote": "Jangan coba-coba turunkan harga, karena saya pasti akan mengikutinya dan kita berdua akan rugi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagimu sebuah lukisan bernilai Rp10 juta, dan kamu menulis angka itu di amplop tertutup. Dua tawaran lain Rp8 juta dan Rp6 juta. Berapa keuntunganmu di lelang harga pertama dan di lelang Vickrey?",
+        "options": [
+          "Rp2 juta di harga pertama, nol di Vickrey",
+          "Nol di harga pertama, Rp2 juta di Vickrey",
+          "Rp2 juta di harga pertama, Rp2 juta di Vickrey",
+          "Nol di harga pertama, Rp4 juta di Vickrey"
+        ],
+        "answer_index": 1,
+        "explanation": "Di lelang harga pertama kamu membayar angkamu sendiri, jadi tidak ada selisih. Itu sebabnya orang menawar di bawah nilai asli di sana. Di lelang Vickrey kamu membayar tawaran tertinggi kedua, Rp8 juta.",
+        "evidence_quote": "ia hanya perlu membayar **harga yang ditawarkan oleh penawar tertinggi kedua**",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Lima perusahaan melelang hak menambang di lahan yang isinya belum pasti, dan masing-masing menawar sesuai taksirannya sendiri. Apa yang paling mungkin dialami pemenangnya?",
+        "options": [
+          "Membayar terlalu mahal, karena taksirannya yang paling berlebihan",
+          "Untung paling besar, karena taksirannya yang paling berani",
+          "Membayar terlalu mahal, karena pesaing sengaja menaikkan harga",
+          "Untung tipis, karena taksirannya yang paling mendekati kenyataan"
+        ],
+        "answer_index": 0,
+        "explanation": "Saat nilai barang tidak pasti, tawaran tertinggi cenderung datang dari orang yang paling melebih-lebihkan nilainya. Inilah kutukan pemenang, dan ia bisa muncul tanpa ada pesaing yang berbuat curang.",
+        "evidence_quote": "pemenang sering kali adalah orang yang paling melebih-lebihkan nilai barang tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah toko sepatu menawar paling tinggi untuk satu kata kunci di Google, tetapi iklannya tampil di bawah iklan pesaing. Penjelasan mana yang sesuai dengan cara kerja lelang iklan itu?",
+        "options": [
+          "Pesaing bersedia membayar penuh sesuai angka tawarannya",
+          "Pesaing memasukkan tawarannya lebih dulu daripada toko itu",
+          "Kualitas iklan pesaing ikut dinilai dan ternyata lebih baik",
+          "Slot teratas diisi bergantian oleh para penawar tertinggi"
+        ],
+        "answer_index": 2,
+        "explanation": "Google melihat besarnya tawaran sekaligus kualitas iklan, jadi tawaran tertinggi saja belum menjamin posisi teratas. Pengiklan biasanya hanya membayar sedikit di atas tawaran pesaing di bawahnya.",
+        "evidence_quote": "Google melihat siapa yang menawar paling tinggi (bid) sekaligus kualitas iklan tersebut",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/13_teori-permainan-evolusioner.html": [
+      {
+        "question": "Seekor burung jantan selalu menyerang setiap pendatang di wilayahnya. Bagaimana teori permainan evolusioner memandang perilaku agresif itu?",
+        "options": [
+          "Sebagai sifat warisan yang ia jalankan tanpa memilih",
+          "Sebagai pilihan yang ia ambil setelah menimbang risiko",
+          "Sebagai aturan yang disepakati kawanannya",
+          "Sebagai kebiasaan yang ia pelajari dari pertarungan lama"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam teori ini strategi adalah sifat yang diwariskan secara genetis, dan pembawanya tidak perlu berpikir. Menimbang risiko sebelum bertindak adalah gambaran pemain dalam teori permainan klasik.",
+        "evidence_quote": "Sifat ini tidak dipilih secara sadar",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Ikan tipe X menguasai lebih banyak makanan, tetapi jarang punya keturunan. Ikan tipe Y makan secukupnya, dan banyak keturunannya hidup sampai dewasa. Tipe mana yang payoff-nya lebih tinggi dalam teori permainan evolusioner?",
+        "options": [
+          "Keduanya setara, karena sama-sama bertahan hidup",
+          "Tipe Y, karena sifatnya lebih banyak diteruskan",
+          "Tipe X, karena sumber daya yang dikuasainya lebih besar",
+          "Tipe X, karena ia menang dalam perebutan makanan"
+        ],
+        "answer_index": 1,
+        "explanation": "Payoff di sini adalah kebugaran, yang diukur dari keberhasilan reproduksi dan kelangsungan hidup. Makanan hanya berarti sejauh membantu dua hal itu.",
+        "evidence_quote": "yang diukur dari keberhasilan reproduksi dan kelangsungan hidup",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Strategi I mendapat 4 saat melawan I, dan mutan J juga mendapat 4 saat melawan I. Saat melawan J, strategi I mendapat 3, sedangkan J mendapat 2. Apakah I merupakan ESS terhadap J?",
+        "options": [
+          "Tidak, karena hasil I turun saat ia menghadapi J",
+          "Ya, karena I mengungguli J saat keduanya menghadapi J",
+          "Ya, karena hasil I tertinggi saat ia menghadapi I",
+          "Tidak, karena J menyamai I saat keduanya menghadapi I"
+        ],
+        "answer_index": 1,
+        "explanation": "Hasil melawan I seri, jadi syarat kedua yang menentukan: I harus lebih unggul daripada J saat melawan J, dan 3 memang lebih besar dari 2. Hasil seri di syarat pertama belum menggugurkan I.",
+        "evidence_quote": "maka satu-satunya cara agar $I$ tetap dominan adalah jika $I$ lebih unggul saat melawan si mutan $J$ itu sendiri",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam model Hawk-Dove, sebuah populasi seluruhnya berisi Merpati. Lalu muncul satu mutan Elang. Apa yang terjadi pada generasi berikutnya?",
+        "options": [
+          "Elang tetap sendirian, karena hasilnya sama dengan sesama Merpati",
+          "Elang lenyap, karena ia terluka parah sebelum sempat berkembang biak",
+          "Elang menyebar, karena Merpati mundur dan makanannya jatuh utuh kepadanya",
+          "Elang lenyap, karena strategi yang dipakai mayoritas tidak bisa disusupi"
+        ],
+        "answer_index": 2,
+        "explanation": "Melawan Merpati, Elang mendapat seluruh nilai makanan, sedangkan sesama Merpati hanya mendapat separuhnya. Jadi populasi Merpati bisa disusupi. Menjadi mayoritas saja tidak membuat sebuah strategi kebal terhadap mutan.",
+        "evidence_quote": "Menampilkan ancaman tapi akan mundur jika lawan mulai menyerang secara fisik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam model Hawk-Dove, nilai makanan yang diperebutkan 80 dan biaya cedera 60. Strategi apa yang menjadi ESS?",
+        "options": [
+          "Campuran keduanya, karena cedera membatasi jumlah Elang",
+          "Merpati, karena mundur lebih murah daripada menanggung cedera",
+          "Elang, karena Merpati mendapat hasil negatif saat mundur",
+          "Elang, karena sesama Elang pun masih mendapat hasil positif"
+        ],
+        "answer_index": 3,
+        "explanation": "Elang melawan Elang mendapat (80 − 60)/2 = 10, lebih baik daripada mundur yang bernilai 0. Merpati yang mundur mendapat nol, jadi hasilnya tidak negatif. Campuran baru muncul jika biaya cedera melebihi nilai makanan.",
+        "evidence_quote": "Menjadi Elang selalu menguntungkan. Strategi Elang adalah ESS.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hasil Elang melawan Elang −30 dan melawan Merpati 20. Hasil Merpati melawan Elang 0 dan melawan Merpati 10. Jika populasi berisi 25% Elang dan 75% Merpati, bagaimana proporsi Elang di generasi berikutnya?",
+        "options": [
+          "Tetap, karena kebugaran keduanya sama",
+          "Turun, karena Elang rugi melawan Elang",
+          "Naik, karena Merpati jauh lebih banyak",
+          "Naik, karena Elang menang atas Merpati"
+        ],
+        "answer_index": 0,
+        "explanation": "Kebugaran Elang 0,25 × (−30) + 0,75 × 20 = 7,5. Kebugaran Merpati 0,75 × 10 = 7,5. Tidak ada yang di atas rata-rata, jadi proporsinya diam. Titik seimbang tidak harus 50:50.",
+        "evidence_quote": "sehingga tidak ada strategi yang berada di atas rata-rata dan proporsinya berhenti berubah",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Strategi P dipakai 70% populasi dengan kebugaran 8, sedangkan rata-rata kebugaran seluruh populasi 10. Apa yang diramalkan dinamika replikator?",
+        "options": [
+          "Proporsi P bertahan, karena kebugarannya masih positif",
+          "Proporsi P menurun, walau saat ini mayoritas",
+          "Proporsi P meningkat, sampai kebugarannya mencapai 10",
+          "Proporsi P meningkat, karena pemakainya terbanyak"
+        ],
+        "answer_index": 1,
+        "explanation": "Arah perubahan ditentukan oleh selisih kebugaran dengan rata-rata, dan 8 berada di bawah 10. Banyaknya pemakai tidak mengubah tanda selisih itu.",
+        "evidence_quote": "jika sebuah strategi memberikan hasil di atas rata-rata populasi, proporsi pengguna strategi tersebut akan meningkat di generasi berikutnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam simulasi dengan biaya cedera lebih besar daripada nilai makanan, Elang yang semula sedikit naik pesat, lalu berhenti bertambah. Mengapa kenaikannya terhenti?",
+        "options": [
+          "Biaya cedera membesar tiap generasi, sehingga hasil Elang mengecil",
+          "Merpati makin jarang bertemu Elang, sehingga kebugarannya naik",
+          "Elang makin sering bertemu Elang, sehingga kebugarannya turun",
+          "Nilai makanan menyusut tiap generasi, sehingga hasil Elang mengecil"
+        ],
+        "answer_index": 2,
+        "explanation": "Nilai makanan dan biaya cedera tetap sama sepanjang simulasi. Yang berubah adalah susunan populasi: makin banyak Elang, makin sering terjadi pertarungan yang merugikan mereka, sampai kebugarannya setara dengan rata-rata.",
+        "evidence_quote": "Makin banyak elang, kebugaran elang turun sampai sama dengan rata-rata",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karena suatu sebab, betina menjadi langka dalam sebuah populasi mamalia. Menurut logika Fisher, induk mana yang mendapat keuntungan evolusioner?",
+        "options": [
+          "Induk yang lebih banyak menghasilkan anak betina",
+          "Induk yang menghasilkan keduanya sama banyak",
+          "Induk yang lebih banyak menghasilkan anak jantan",
+          "Induk yang menghasilkan anak paling sedikit"
+        ],
+        "answer_index": 0,
+        "explanation": "Penghasil jenis kelamin yang langka punya keuntungan besar, sehingga jumlah betina bertambah dan keuntungan itu menyusut. Rasio seimbang adalah hasil akhirnya, tercapai tanpa tiap induk harus menghasilkan keduanya sama banyak.",
+        "evidence_quote": "individu yang menghasilkan jenis kelamin langka tersebut akan memiliki keuntungan evolusioner yang besar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seekor kelelawar vampir yang kenyang didekati temannya yang kelaparan. Perilaku mana yang bisa bertahan stabil dalam populasi menurut teori permainan evolusioner?",
+        "options": [
+          "Memberi darah agar jumlah kelompoknya tidak berkurang",
+          "Memberi darah jika teman itu paling lemah di kelompoknya",
+          "Memberi darah kepada teman mana pun yang kelaparan",
+          "Memberi darah jika teman itu pernah berbagi dengannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Strategi yang bisa stabil adalah timbal balik seperti Tit-for-Tat, yaitu berbagi dengan yang pernah berbagi. Memberi kepada siapa pun menghilangkan syarat timbal balik itu, padahal berbagi merugikan si pemberi.",
+        "evidence_quote": "strategi \"Berbagi dengan yang pernah berbagi denganku\" (Tit-for-Tat) bisa bersifat stabil",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/14_teori-permainan-algoritmik-dan-ai.html": [
+      {
+        "question": "Sebagian pengemudi di aplikasi antar barang memalsukan lokasi supaya mendapat pesanan yang lebih mahal. Kendala apa yang sedang dihadapi perancang aplikasinya?",
+        "options": [
+          "Insentif, karena kepentingan pengemudi berlawanan dengan sistem",
+          "Komputasi, karena keseimbangannya terlalu lama dihitung",
+          "Insentif, karena imbalan pengemudi dibayarkan terlambat",
+          "Komputasi, karena data lokasi terlalu banyak untuk diolah"
+        ],
+        "answer_index": 0,
+        "explanation": "Pengguna bertindak demi kepentingan sendiri dan memanipulasi sistem jika itu menguntungkan. Komputer yang lebih cepat tidak menyelesaikannya, karena sumber masalahnya adalah alasan untuk berbohong.",
+        "evidence_quote": "Mereka akan memanipulasi sistem jika itu menguntungkan mereka",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Ribuan pengemudi memilih rute lewat aplikasi peta. Pertanyaan mana yang khas teori permainan algoritmik, melampaui teori permainan biasa?",
+        "options": [
+          "Rute mana yang paling cepat bagi satu pengemudi pagi ini?",
+          "Apa balasan terbaik pengemudi jika yang lain lewat jalan tol?",
+          "Di titik mana tidak ada lagi pengemudi yang mau pindah rute?",
+          "Seberapa jauh kemacetan ini dari hasil yang diatur terpusat?"
+        ],
+        "answer_index": 3,
+        "explanation": "Teori permainan biasa mencari titik keseimbangan dan balasan terbaik. Teori permainan algoritmik menilai seberapa buruk keseimbangan itu dibandingkan pengaturan terpusat, lalu merancang algoritma yang lebih baik.",
+        "evidence_quote": "Seberapa buruk kemacetan ini dibandingkan jika ada pengatur pusat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah jaringan punya kesejahteraan sosial optimal 120. Jika tiap pengguna egois, ada dua ekuilibrium yang mungkin, dengan kesejahteraan 100 dan 60. Berapa Price of Anarchy-nya?",
+        "options": [
+          "2",
+          "0,5",
+          "1,2",
+          "1,5"
+        ],
+        "answer_index": 0,
+        "explanation": "Rumusnya membagi hasil optimal dengan ekuilibrium terburuk: 120/60 = 2. Angka 1,2 memakai ekuilibrium yang lebih baik, 1,5 memakai rata-ratanya, dan 0,5 membalik pembagiannya.",
+        "evidence_quote": "\\text{PoA} = \\frac{\\text{Kesejahteraan Sosial Optimal (Ideal)}}{\\text{Kesejahteraan Sosial pada Ekuilibrium Terburuk}}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Price of Anarchy (PoA) sistem X adalah 1,05, sedangkan sistem Y adalah 4. Anggaran hanya cukup untuk memperbaiki aturan di satu sistem. Mana yang lebih layak dipilih?",
+        "options": [
+          "Y, karena kesejahteraannya empat kali lebih tinggi daripada X",
+          "X, karena perilaku egois sudah merusak hampir seluruh sistemnya",
+          "Y, karena perilaku egois membuang banyak efisiensi di sana",
+          "X, karena sistemnya paling mudah dinaikkan ke tingkat ideal"
+        ],
+        "answer_index": 2,
+        "explanation": "PoA mendekati 1 berarti perilaku individualistis nyaris tidak merugikan sistem, jadi X tidak mendesak. PoA besar menandakan jarak jauh dari hasil ideal, dan di situlah desain aturan yang lebih baik dibutuhkan.",
+        "evidence_quote": "maka kita butuh intervensi atau desain mekanisme yang lebih baik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah desa ingin warganya melaporkan kebutuhan air dengan jujur. Pekerjaan mana yang termasuk desain mekanisme?",
+        "options": [
+          "Menghitung kerugian desa akibat laporan yang tidak jujur",
+          "Menyusun aturan jatah yang membuat jujur paling menguntungkan",
+          "Mencari titik keseimbangan dari aturan jatah yang sudah ada",
+          "Meramalkan berapa warga yang akan jujur di bawah aturan sekarang"
+        ],
+        "answer_index": 1,
+        "explanation": "Desain mekanisme berangkat dari hasil yang diinginkan, lalu merancang aturannya. Meramalkan perilaku dan mencari keseimbangan dari aturan yang sudah ada adalah pekerjaan teori permainan biasa.",
+        "evidence_quote": "mendesain aturan untuk mencapai hasil yang diinginkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim ingin agen AI mereka menebak tawaran lawan sebelum ikut lelang harga kedua. Mengapa tebakan itu tidak diperlukan?",
+        "options": [
+          "Harga yang dibayar pemenang tidak bergantung pada tawaran lawan",
+          "Menawar setinggi mungkin sudah aman, sebab yang dibayar harga kedua",
+          "Agen dengan nilai asli tertinggi menang, berapa pun tawarannya",
+          "Menawar sesuai nilai asli sudah terbaik, berapa pun tawaran lawan"
+        ],
+        "answer_index": 3,
+        "explanation": "Menawar tepat sesuai nilai asli adalah strategi dominan di lelang ini, jadi pilihan itu cocok untuk tawaran lawan apa pun. Harga yang dibayar tetap berasal dari lawan, yaitu tawaran tertinggi kedua, dan pemenangnya ditentukan oleh besar tawaran.",
+        "evidence_quote": "strategi dominan bagi setiap agen adalah menawar tepat sesuai nilai asli barang tersebut. Tidak perlu menebak-nebak lawan!",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "AI dengan algoritma Minimax memilih satu langkah, lalu lawan membalas. Langkah P bisa berakhir dengan nilai 3 atau 9 bagi AI, langkah Q dengan 5 atau 6, dan langkah R dengan 1 atau 12. Langkah mana yang dipilih?",
+        "options": [
+          "R, karena hasil terbaiknya paling tinggi",
+          "P, karena hasilnya di tengah antara Q dan R",
+          "Q, karena hasil terburuknya paling tinggi",
+          "R, karena rata-rata hasilnya paling tinggi"
+        ],
+        "answer_index": 2,
+        "explanation": "AI menganggap lawan akan memilih nilai terendah, jadi P bernilai 3, Q bernilai 5, dan R bernilai 1. Nilai 12 pada R tidak akan diberikan oleh lawan, dan rata-rata tidak dipakai dalam Minimax.",
+        "evidence_quote": "AI berasumsi lawan akan memilih langkah yang paling merugikan AI",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah AI Minimax dibatasi menelusuri enam langkah ke depan. Di batas itu permainannya belum selesai. Apa yang dilakukan AI terhadap posisi-posisi di batas tersebut?",
+        "options": [
+          "Memberinya nilai seri, karena hasilnya belum pasti",
+          "Memberinya nilai, lalu membawa nilai itu mundur",
+          "Melewatinya, karena belum ada pemenang di sana",
+          "Menelusurinya terus, sampai pemenangnya diketahui"
+        ],
+        "answer_index": 1,
+        "explanation": "Penelusuran berhenti di akhir permainan atau di batas langkah, dan pada keduanya posisi langsung diberi nilai. Nilai itu lalu dibawa mundur ke posisi sekarang, seperti dalam induksi mundur.",
+        "evidence_quote": "AI sudah menelusuri sejauh batas langkah ke depan yang ditetapkan, posisi itu langsung diberi nilai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua agen AI menawar dalam lelang yang sama dan dilatih lewat uji coba. Cara yang berhasil ratusan kali bagi agen B mulai gagal, padahal aturan lelang dan barangnya tetap. Apa penjelasan yang paling mungkin?",
+        "options": [
+          "Agen A ikut belajar, sehingga situasi yang dihadapi B bergeser",
+          "Agen B kurang banyak mencoba, sehingga polanya belum terbentuk",
+          "Agen B sudah mencapai ekuilibrium, sehingga hasilnya menurun",
+          "Agen A memakai Minimax, sehingga setiap cara B pasti gagal"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam pembelajaran multi-agen, sasarannya bergerak: perubahan perilaku satu agen mengubah lingkungan agen lain. Masalah ini sering diselesaikan dengan mencari Ekuilibrium Nash dalam proses pelatihan.",
+        "evidence_quote": "Saat Agen A belajar, lingkungan Agen B berubah karena perilaku Agen A berubah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua toko online memakai algoritma harga masing-masing dan pemiliknya tidak pernah bersekongkol. Setelah beberapa bulan, harga di keduanya bertahan tinggi. Bagaimana hal itu bisa terjadi?",
+        "options": [
+          "Tiap algoritma memakai aturan harga yang disusun kedua pemilik",
+          "Tiap algoritma menyalin harga awal toko lain lalu berhenti belajar",
+          "Tiap algoritma belajar bahwa memotong harga lebih menguntungkan",
+          "Tiap algoritma belajar bahwa menahan harga lebih menguntungkan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kolusi bisa muncul tanpa sengaja saat dua algoritma belajar bahwa keduanya untung lebih besar jika harga tidak diturunkan. Konsumen lalu membayar lebih mahal, dan pengaturan harga antarpesaing bisa melanggar hukum.",
+        "evidence_quote": "belajar bahwa mereka berdua untung lebih besar jika tidak pernah menurunkan harga",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}
