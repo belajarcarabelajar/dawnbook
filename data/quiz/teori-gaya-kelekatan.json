@@ -1,0 +1,1589 @@
+{
+  "book": "teori-gaya-kelekatan",
+  "chapters": {
+    "content/01_pengantar-teori-kelekatan.html": [
+      {
+        "question": "Dalam perumpamaan kapal, kelekatan adalah rantai yang menghubungkan kapal dengan pelabuhan. Sebuah kapal punya rantai yang sangat kuat, tetapi kaku. Apa yang paling mungkin terjadi?",
+        "options": [
+          "Kapal menjelajah paling jauh, karena rantainya tidak mudah putus saat badai",
+          "Kapal berfungsi baik selama pelabuhannya aman, karena kekuatan rantai yang menentukan",
+          "Kapal aman saat badai, dan kekakuan rantai baru terasa ketika laut tenang",
+          "Kapal tetap sulit berfungsi dengan baik, sama seperti kapal yang rantainya rapuh"
+        ],
+        "answer_index": 3,
+        "explanation": "Rantai yang mendukung penjelajahan punya dua sifat sekaligus: kuat dan fleksibel. Kalau salah satunya hilang, kapal kesulitan. Kekuatan saja belum cukup, walaupun terdengar meyakinkan.",
+        "evidence_quote": "Jika rantai itu rapuh atau terlalu kaku, kapal tersebut akan kesulitan untuk berfungsi dengan baik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bayi manusia lahir sangat tidak berdaya. Dengan cara apa tangisan dan senyumannya ikut menjaga kelangsungan hidupnya?",
+        "options": [
+          "Memberi tahu pengasuh kapan bayi siap belajar tanpa ditemani",
+          "Membantu bayi menilai apakah dunia ini aman untuk dijelajahi",
+          "Membuat pengasuh mendekat lalu memberi makan, kehangatan, dan perlindungan",
+          "Melatih bayi menenangkan diri sendiri selagi pengasuh belum datang"
+        ],
+        "answer_index": 2,
+        "explanation": "Tangisan dan senyuman adalah aksi yang mengundang reaksi pengasuh, dan reaksi itulah yang memenuhi kebutuhan hidup bayi. Belajar menenangkan diri dan menilai dunia juga penting, tetapi keduanya tumbuh lewat pengalaman bersama pengasuh.",
+        "evidence_quote": "pengasuh akan datang memberi makan, kehangatan, dan perlindungan (sebagai reaksi)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang murid baru terjatuh di sekolah. Ia langsung merasa percuma mencari guru, padahal guru di sana ramah. Gagasan mana yang paling langsung menjelaskan reaksi ini?",
+        "options": [
+          "Sistem sarafnya yang belum terlatih menenangkan diri",
+          "Dorongan bawaannya untuk mencari kedekatan yang melemah",
+          "Peta mentalnya tentang apakah orang lain bisa diandalkan",
+          "Keberaniannya menjelajah tanpa memerlukan pangkalan aman"
+        ],
+        "answer_index": 2,
+        "explanation": "Internal Working Model (peta mental) memuat jawaban atas pertanyaan seperti: apakah orang lain dapat diandalkan saat aku kesulitan? Regulasi emosi menjelaskan cara seseorang menjadi tenang, sedangkan yang tampak di sini adalah dugaan tentang orang lain.",
+        "evidence_quote": "Apakah orang lain dapat diandalkan saat saya sedang kesulitan?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang bayi yang ketakutan berkali-kali ditenangkan oleh pengasuhnya. Apa kaitan pengalaman itu dengan kemampuannya mengelola emosi saat besar?",
+        "options": [
+          "Otaknya baru belajar tenang setelah pengasuh mulai membiarkannya sendiri",
+          "Otaknya belajar cara menenangkan diri dari pengalaman ditenangkan itu",
+          "Otaknya terbiasa menunggu bantuan sehingga belajar tenang lebih lambat",
+          "Otaknya matang karena usia, sedangkan bantuan itu berguna sesaat saja"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengasuh berperan sebagai regulator eksternal, yaitu penenang dari luar. Seiring waktu, pengalaman itu membantu anak belajar menenangkan diri sendiri. Dugaan bahwa bantuan memperlambat kemandirian membalik arah hubungannya.",
+        "evidence_quote": "pengalaman ditenangkan oleh orang lain membantu otak anak belajar cara menenangkan diri sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap kali seorang anak bermain di taman, pengasuhnya sering tidak terlihat. Berdasarkan gagasan pangkalan aman (secure base), apa yang cenderung terjadi pada anak itu?",
+        "options": [
+          "Ia sibuk mencari-cari pengasuhnya sehingga kesempatan belajarnya berkurang",
+          "Ia lebih cepat berani memanjat karena terbiasa mengandalkan dirinya",
+          "Ia mengalihkan perhatian ke mainan sehingga penjelajahannya bertambah",
+          "Ia bermain seperti biasa dan baru mencari pengasuhnya ketika terjatuh"
+        ],
+        "answer_index": 0,
+        "explanation": "Keberanian menjelajah bertumpu pada keyakinan bahwa ada yang siap membantu. Tanpa keyakinan itu, tenaga anak terpakai untuk mengawasi pangkalannya. Anggapan bahwa ketidakhadiran melatih keberanian berlawanan dengan gagasan ini.",
+        "evidence_quote": "sang penjelajah akan menghabiskan energinya untuk terus mengawasi pangkalan alih-alih bermain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ayah dibesarkan dengan aturan yang sangat ketat. Kini ia membebaskan anaknya hampir tanpa aturan. Bagaimana hubungan antara cara ia diasuh dan cara ia mengasuh?",
+        "options": [
+          "Pengalaman lamanya baru berpengaruh kalau ia mengulang aturan yang sama",
+          "Pengalaman lamanya sudah terputus, karena caranya kini kebalikan dari dulu",
+          "Pengalaman lamanya bisa tetap berpengaruh lewat reaksi yang berlawanan",
+          "Pengalaman lamanya terbawa ke hubungan romantis, sedangkan pola asuh terpisah"
+        ],
+        "answer_index": 2,
+        "explanation": "Cara mendidik anak sering mencerminkan cara kita diasuh, atau menjadi reaksi ekstrem terhadapnya. Jadi, melakukan kebalikannya pun masih bisa berkaitan dengan pengalaman lama.",
+        "evidence_quote": "(atau justru merupakan reaksi ekstrem terhadap) cara kita diasuh dahulu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan yang mampu berkali-kali menolak proyek menantang. Bagaimana teori kelekatan memandang hal itu?",
+        "options": [
+          "Keberanian mengambil risiko di kantor bisa turut dipengaruhi pola kelekatan",
+          "Pola kelekatan berpengaruh di kantor lewat kedekatan pribadi dengan atasan",
+          "Cara menerima kritik dipengaruhi pola kelekatan, sedangkan keberanian oleh keterampilan",
+          "Pola kelekatan berpengaruh pada masa kecil, lalu digantikan pengalaman kerja"
+        ],
+        "answer_index": 0,
+        "explanation": "Pengaruh gaya kelekatan mencakup karier, termasuk keberanian mengambil risiko profesional dan reaksi terhadap kritik. Memisahkan keduanya, atau membatasinya pada hubungan pribadi, mempersempit cakupan teori ini.",
+        "evidence_quote": "Keberanian kita dalam mengambil risiko profesional",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap kali pacarnya membahas pernikahan, seorang mahasiswa mendadak ingin menjauh. Pacarnya menyimpulkan ia sudah tidak cinta. Tafsiran lain apa yang ditawarkan teori kelekatan?",
+        "options": [
+          "Menjauh bisa menjadi cara menguji apakah pacarnya bersungguh-sungguh",
+          "Menjauh bisa menjadi cara lamanya melindungi diri dari kekecewaan",
+          "Menjauh bisa menjadi wujud rasa aman karena ia menjaga kemandirian",
+          "Menjauh bisa menjadi tanda ia mulai sadar akan pola hubungannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Keinginan melarikan diri dari pembicaraan komitmen dapat merupakan mekanisme pertahanan yang terbentuk sejak kecil. Perilaku yang terlihat dingin belum tentu berarti rasa cintanya kurang.",
+        "evidence_quote": "mekanisme pertahanan yang terbentuk sejak kecil untuk melindungi dirinya dari kekecewaan emosional",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah mengenal teori kelekatan, seseorang menyusun daftar kekurangan orang tuanya, lalu merasa sudah selesai belajar. Tujuan utama apa yang masih ia lewatkan?",
+        "options": [
+          "Meminta pengakuan orang tuanya agar polanya bisa berubah",
+          "Memahami alasan di balik cara orang tuanya mengasuh",
+          "Memastikan ia kelak mengasuh dengan cara sebaliknya",
+          "Mengenali pola dan reaksinya sendiri dalam hubungan"
+        ],
+        "answer_index": 3,
+        "explanation": "Tujuan utama teori ini adalah kesadaran diri, dan itu bisa dibangun tanpa menyalahkan orang tua. Menelusuri alasan orang tua atau menunggu pengakuan mereka belum membuatmu memahami reaksimu sendiri.",
+        "evidence_quote": "Tujuan utama memahami teori kelekatan adalah membangun **kesadaran diri (self-awareness)**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berkata: \"Peta mentalku terbentuk sejak bayi dari interaksi berulang, dan peta itu memengaruhi hubunganku sekarang. Jadi, belajar soal kelekatan tidak ada gunanya bagiku.\" Di mana letak kekeliruannya?",
+        "options": [
+          "Ia menganggap hubungan pertama ikut membentuk hubungan berikutnya",
+          "Ia menganggap pola yang terbentuk sejak awal pasti menetap",
+          "Ia menganggap pola masa bayi masih terasa saat dewasa",
+          "Ia menganggap interaksi berulang dapat membentuk peta mental"
+        ],
+        "answer_index": 1,
+        "explanation": "Tiga gagasan lain dalam ucapannya sejalan dengan teori kelekatan. Kesimpulannya baru masuk akal kalau polanya menetap, padahal peta mental tidak permanen. Gaya kelekatan bisa berubah seiring usia, kedewasaan, dan kesadaran diri.",
+        "evidence_quote": "Peta mental ini tidak bersifat permanen.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/02_sejarah-dan-tokoh-kunci.html": [
+      {
+        "question": "Kaum behavioris pada 1940-an yakin bahwa bayi menempel pada ibunya karena makanan. Pengamatan mana yang paling sulit dijelaskan oleh pandangan itu?",
+        "options": [
+          "Bayi paling dekat dengan orang yang paling sering menyuapinya",
+          "Bayi yang gelisah menjadi tenang setelah disusui ibunya",
+          "Bayi yang sudah kenyang tetap mencari pengasuhnya saat takut",
+          "Bayi menangis lebih keras ketika waktu makannya terlambat"
+        ],
+        "answer_index": 2,
+        "explanation": "Kalau makanan satu-satunya alasan, bayi yang kenyang tidak punya alasan untuk mencari pengasuh. Bowlby memandang dorongan untuk dekat sebagai insting tersendiri untuk bertahan hidup. Tiga pengamatan lain masih cocok dengan penjelasan soal makanan.",
+        "evidence_quote": "dorongan untuk dekat dengan pengasuh utama merupakan insting dasar untuk bertahan hidup",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang bayi diasuh bergantian oleh ayah, bibi, dan neneknya. Setiap kali kaget atau takut, ia hampir selalu mencari neneknya. Gagasan Bowlby mana yang paling sesuai?",
+        "options": [
+          "Ambivalensi, yaitu mencari pengasuh sambil menolak kedekatannya",
+          "Monotropi, yaitu kecenderungan lekat pada satu pelindung utama",
+          "Reuni, yaitu perilaku saat bertemu lagi dengan pengasuh yang pergi",
+          "Basis aman, yaitu keberanian menjelajah karena ada tempat kembali"
+        ],
+        "answer_index": 1,
+        "explanation": "Monotropi berarti anak punya kebutuhan instingtif untuk lekat pada satu sosok pelindung utama. Basis aman berkaitan dengan keberanian menjelajah, sedangkan yang terlihat di sini adalah siapa yang dicari ketika takut.",
+        "evidence_quote": "kebutuhan instingtif untuk lekat pada satu sosok pelindung utama (monotropi)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Apa yang ditambahkan Mary Ainsworth pada teori kelekatan yang sudah dirintis Bowlby?",
+        "options": [
+          "Pandangan bahwa dorongan untuk lekat bersifat bawaan",
+          "Pengujian gagasan itu secara terukur di laboratorium",
+          "Pengamatan pada anak yang terpisah dari orang tua saat perang",
+          "Pola keempat yang disebut disorganized atau disoriented"
+        ],
+        "answer_index": 1,
+        "explanation": "Bowlby menyusun teorinya dan mengamati anak-anak yang terpisah saat Perang Dunia II. Ainsworth mengubahnya menjadi penelitian terukur lewat Strange Situation. Pola keempat ditambahkan kemudian oleh Mary Main.",
+        "evidence_quote": "Ia membawa gagasan Bowlby dari sekadar pengamatan klinis menjadi penelitian terukur yang sistematis.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam Strange Situation, dua bayi menangis sama kerasnya ketika ibu mereka keluar. Informasi mana yang paling kamu perlukan untuk membedakan pola kelekatan mereka?",
+        "options": [
+          "Sikap tiap bayi terhadap orang asing yang menemani",
+          "Keasyikan tiap bayi bermain sebelum ibunya keluar",
+          "Lama tangisan tiap bayi selama ibunya di luar",
+          "Tingkah laku tiap bayi ketika ibunya masuk lagi"
+        ],
+        "answer_index": 3,
+        "explanation": "Ainsworth menentukan kategori terutama dari momen reuni. Lama atau kerasnya tangisan terasa seperti petunjuk kuat, tetapi bobotnya lebih kecil daripada perilaku saat bertemu kembali.",
+        "evidence_quote": "Momen inilah yang menjadi dasar Ainsworth dalam menentukan kategori kelekatan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat ibunya kembali ke ruangan, seorang bayi mengulurkan tangan minta digendong, lalu mendorong ibunya dan terus menangis. Dalam klasifikasi awal Ainsworth, perilaku ini paling dekat dengan pola mana?",
+        "options": [
+          "Cemas, karena ia mendekat sambil marah dan sulit ditenangkan",
+          "Aman, karena tangisannya menandakan ikatan yang kuat",
+          "Menghindar, karena ia menolak ketika ibunya mendekat",
+          "Aman, karena ia segera mencari kontak fisik dengan ibunya"
+        ],
+        "answer_index": 0,
+        "explanation": "Bayi berpola aman juga mendekat, tetapi cepat tenang kembali. Bayi berpola menghindar cenderung mengabaikan ibunya saat ia kembali. Gabungan mendekat, marah, dan sulit tenang khas pola cemas (anxious-ambivalent).",
+        "evidence_quote": "Mendekati ibu tetapi menunjukkan kemarahan (memukul atau menolak) dan sulit ditenangkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang bayi tetap bermain ketika ibunya pergi, dan tidak menoleh ketika ibunya kembali. Seorang pengamat menulis: \"Bayi ini paling aman karena paling tenang.\" Apa yang perlu dikoreksi?",
+        "options": [
+          "Bayi berpola aman terganggu oleh perpisahan, lalu mendekat saat ibunya kembali",
+          "Bayi berpola aman menangis histeris, lalu lama menolak saat ibunya kembali",
+          "Bayi berpola aman tenang saat perpisahan, lalu mendekat saat ibunya kembali",
+          "Bayi berpola aman sedih saat perpisahan, lalu lanjut bermain tanpa mendekat"
+        ],
+        "answer_index": 0,
+        "explanation": "Tenang di luar mudah disangka aman. Dalam pengamatan Ainsworth, bayi berpola aman bisa menangis atau terganggu, lalu mencari ibunya dan cepat tenang. Mengabaikan ibu saat reuni lebih dekat dengan pola menghindar.",
+        "evidence_quote": "Langsung mendekati ibu, mencari kontak fisik, dan cepat tenang kembali.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di acara keluarga besar pasangannya, seseorang merasa kikuk. Ia memilih duduk jauh dari pasangannya, pura-pura sibuk, dan berkata semuanya beres. Kecenderungan mana yang paling tergambar?",
+        "options": [
+          "Aman, karena ia bisa melewati acara tanpa mencari pasangannya",
+          "Menghindar, karena ia menutupi kebutuhannya akan dukungan",
+          "Cemas, karena rasa kikuknya berasal dari takut ditinggalkan",
+          "Aman, karena ia yakin pasangannya tetap siap menyambutnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang dengan kecenderungan aman juga bisa lepas dari pasangannya, tetapi ia membaur dengan tenang. Di sini jaraknya dipakai agar kebutuhan akan bantuan tidak terlihat. Satu kejadian hanya memberi gambaran, belum menentukan gaya seseorang.",
+        "evidence_quote": "Mereka berpura-pura sangat mandiri dan sibuk sendiri agar tidak terlihat membutuhkan bantuan atau perhatian.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah pameran, seseorang asyik mengobrol dengan orang baru, lalu beberapa kali mampir ke sisi pasangannya. Perilaku balita mana yang paling sejajar dengan ini?",
+        "options": [
+          "Berkeliling mencoba mainan sambil sesekali menengok orang tuanya",
+          "Bermain di pangkuan orang tuanya dan enggan turun ke lantai",
+          "Menghampiri orang tuanya, lalu lama menangis dalam pelukannya",
+          "Asyik bermain dan tidak menanggapi orang tuanya yang baru datang"
+        ],
+        "answer_index": 0,
+        "explanation": "Keduanya menjelajah karena tahu ada base camp yang siap menyambut. Balita yang tidak menanggapi orang tuanya memang tampak mandiri, tetapi hubungan dengan tempat kembalinya tidak terlihat.",
+        "evidence_quote": "sesekali menoleh ke belakang untuk memastikan orang tuanya masih ada di sana",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang kakek melarang cucunya yang masih bayi terlalu sering dipeluk supaya tumbuh tangguh. Bagaimana temuan Bowlby dan Ainsworth menanggapi larangan itu?",
+        "options": [
+          "Kedekatan membuat anak bergantung, tetapi itu perlu demi ikatan keluarga",
+          "Kedekatan memengaruhi rasa sayang, sedangkan ketangguhan bersifat bawaan",
+          "Kedekatan yang aman pada masa awal menjadi dasar kemandirian kelak",
+          "Kedekatan baik pada masa bayi, asalkan dikurangi saat anak mulai menjelajah"
+        ],
+        "answer_index": 2,
+        "explanation": "Kedekatan dan kemandirian mudah dikira berlawanan. Bowlby dan Ainsworth menunjukkan bahwa kelekatan yang erat dan aman justru menopang kekuatan serta kemandirian seseorang di masa depan.",
+        "evidence_quote": "justru menjadi fondasi kekuatan serta kemandirian individu di masa depan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa ingin memutar bagian rekaman Strange Situation saat bayi tidak didampingi siapa pun. Bagian mana yang ia cari?",
+        "options": [
+          "Sesaat setelah ibu kembali dan orang asing pergi",
+          "Sesaat setelah orang asing masuk untuk kedua kalinya",
+          "Sesaat setelah ibu keluar untuk pertama kalinya",
+          "Sesaat setelah ibu keluar untuk kedua kalinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada kepergian pertama, orang asing masih berada di ruangan. Pada kepergian kedua, bayi sendirian sampai orang asing masuk kembali. Jadi, momen tanpa pendamping baru muncul setelah ibu keluar lagi.",
+        "evidence_quote": "**Ibu meninggalkan ruangan lagi** (bayi sendirian).",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_gaya-kelekatan-aman.html": [
+      {
+        "question": "Seseorang berkata: \"Aku ini tipe aman. Buktinya, aku tidak pernah butuh siapa-siapa.\" Ciri kelekatan aman mana yang paling bertentangan dengan ucapannya?",
+        "options": [
+          "Berani menjelajahi hal baru selagi keadaan sedang baik",
+          "Nyaman menjalin kedekatan emosional dengan orang lain",
+          "Berharga di mata sendiri tanpa menunggu pujian dari luar",
+          "Nyaman melakukan kegiatan sendirian tanpa merasa cemas"
+        ],
+        "answer_index": 1,
+        "explanation": "Kelekatan aman memadukan kemandirian dengan rasa nyaman terhadap keintiman. Menikmati waktu sendiri memang salah satu cirinya, tetapi itu baru satu sisi. Tidak membutuhkan siapa pun meninggalkan sisi yang lain.",
+        "evidence_quote": "seseorang merasa nyaman dengan keintiman emosional sekaligus mandiri secara personal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang yakin dirinya layak dicintai, tetapi ia menduga kebanyakan orang pada akhirnya akan mengecewakannya. Bagaimana ini dibandingkan dengan kelekatan aman?",
+        "options": [
+          "Pandangannya sudah sesuai, karena waspada pada orang lain termasuk batasan sehat",
+          "Pandangannya tentang diri sesuai, sedangkan pandangannya tentang orang lain belum",
+          "Pandangannya sudah sesuai, karena keyakinan pada diri sendiri yang menentukan",
+          "Pandangannya tentang orang lain sesuai, sedangkan pandangannya tentang diri belum"
+        ],
+        "answer_index": 1,
+        "explanation": "Kelekatan aman bertumpu pada dua pandangan positif: tentang diri sendiri dan tentang orang lain. Batasan yang sehat berarti tahu kapan menolak atau meminta bantuan, dan itu berbeda dari menduga orang lain akan mengecewakan.",
+        "evidence_quote": "pandangan positif terhadap orang lain (\"Orang lain secara umum dapat diandalkan dan baik\")",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang remaja kalah lomba lalu pulang mencari pelukan kakaknya. Sebulan kemudian ia berani ikut lomba di kota lain karena tahu kakaknya selalu ada. Peran apa yang dijalankan sang kakak pada kejadian pertama dan kedua?",
+        "options": [
+          "Safe haven, lalu secure base",
+          "Secure base pada keduanya",
+          "Safe haven pada keduanya",
+          "Secure base, lalu safe haven"
+        ],
+        "answer_index": 0,
+        "explanation": "Safe haven adalah tempat pulang saat badai datang. Secure base adalah pelabuhan yang membuat kita berani berlayar jauh saat cuaca cerah. Orangnya bisa sama, tetapi perannya bergantung pada keadaan.",
+        "evidence_quote": "mereka berani berlayar jauh untuk bereksplorasi karena tahu pelabuhan itu akan selalu ada",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap kali bayinya menangis, seorang pengasuh segera datang dan menyodorkan susu. Kadang bayi itu tetap menangis karena popoknya basah. Langkah pengasuhan responsif mana yang masih bisa diperbaiki?",
+        "options": [
+          "Memperbaiki hubungan setelah salah paham",
+          "Merespons selagi bayi masih membutuhkan",
+          "Menafsirkan arti di balik tangisan",
+          "Menyadari bahwa bayi memberi isyarat"
+        ],
+        "answer_index": 2,
+        "explanation": "Ia sudah menyadari tangisan dan bertindak cepat. Yang masih bisa diasah adalah membaca apakah tangisan itu berarti lapar, popok basah, atau bosan. Respons yang cepat pun bisa meleset kalau artinya belum tertangkap.",
+        "evidence_quote": "Memahami apakah tangisan itu berarti lapar, popok basah, atau rasa bosan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di keluarga pertama, pengasuh jarang salah paham dengan anaknya, tetapi salah paham yang terjadi dibiarkan. Di keluarga kedua, salah paham lebih sering, tetapi pengasuh kembali memperbaiki hubungan. Apa penilaian yang paling tepat?",
+        "options": [
+          "Nilainya setara, karena miskomunikasi terjadi di dua keluarga itu",
+          "Dua-duanya belum memadai, karena keselarasan perlu terus dijaga",
+          "Keluarga pertama lebih unggul, karena keselarasan paling menentukan",
+          "Keluarga kedua lebih memenuhi syarat penting bagi kelekatan aman"
+        ],
+        "answer_index": 3,
+        "explanation": "Pengasuh tidak perlu selaras sepanjang waktu, asalkan mampu melakukan reparasi, yaitu memperbaiki hubungan setelah miskomunikasi. Jarangnya salah paham terlihat lebih baik, tetapi syarat tentang perbaikan itu belum terpenuhi.",
+        "evidence_quote": "asalkan mereka mampu melakukan reparasi (perbaikan hubungan) saat terjadi miskomunikasi",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Hari Jumat seorang karyawan menolak lembur dengan santai. Hari Senin ia meminta rekannya membantu tugas yang sulit. Seorang rekan bingung: \"Kemarin mandiri, sekarang minta tolong.\" Bagaimana kelekatan aman menjelaskannya?",
+        "options": [
+          "Permintaannya mencerminkan rasa aman, sedangkan penolakannya mencerminkan jarak emosional",
+          "Keduanya berlawanan, karena rasa aman membuat sikap seseorang tetap sama setiap hari",
+          "Keduanya sejalan, karena menolak dan meminta sama-sama bagian dari batasan sehat",
+          "Penolakannya mencerminkan rasa aman, sedangkan permintaannya mencerminkan ketergantungan"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang dengan kelekatan aman tahu kapan berkata \"tidak\" tanpa rasa bersalah dan kapan meminta bantuan tanpa merasa lemah. Menganggap permintaan bantuan sebagai ketergantungan hanya melihat separuh dari batasan yang sehat.",
+        "evidence_quote": "Tahu kapan harus berkata \"tidak\" tanpa rasa bersalah dan kapan harus meminta bantuan tanpa merasa lemah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keamanan emosional digambarkan sebagai keseimbangan antara kedekatan (K) dan kemandirian (M). Tanpa diminta siapa pun, seseorang meninggalkan hobi, kursus, dan teman-temannya agar bisa selalu bersama pasangannya. Ke arah mana keadaan ini condong?",
+        "options": [
+          "M jauh di atas K, condong ke kelekatan menghindar",
+          "K jauh di atas M, condong ke kelekatan aman",
+          "K setara dengan M, karena ia memilihnya sendiri",
+          "K jauh di atas M, condong ke kelekatan cemas"
+        ],
+        "answer_index": 3,
+        "explanation": "Kebutuhan akan orang lain di sini mendominasi kebutuhan akan otonomi. Ini menggambarkan arah kecenderungan, belum menentukan gaya seseorang. Kalau pasangan yang menuntutmu menjauhi teman dan kegiatanmu, itu persoalan lain: ceritakan kepada orang yang kamu percaya atau tenaga profesional.",
+        "evidence_quote": "Jika $K > M$ secara ekstrem, kita menuju kelekatan cemas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temannya terlambat satu jam tanpa kabar. Seseorang sempat khawatir, tetapi ia hanya berkata \"tidak apa-apa\" lalu diam sepanjang makan siang. Dibandingkan dengan gaya aman, apa yang belum ada?",
+        "options": [
+          "Penjelasan kepada temannya bahwa sikap itu keliru",
+          "Kesabaran menunggu sampai temannya meminta maaf lebih dulu",
+          "Kemampuan untuk tidak khawatir ketika harus menunggu",
+          "Pernyataan langsung tentang perasaan dan harapannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang dengan gaya aman juga bisa khawatir. Bedanya, ia menyampaikannya secara langsung dan meminta dikabari lain kali, tanpa menyerang pribadi temannya. Diam terlihat dewasa, tetapi temannya harus menebak isi hatinya.",
+        "evidence_quote": "Tidak menggunakan sandi atau manipulasi; mereka menyatakan perasaan mereka secara langsung.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Esai seorang siswa mendapat banyak coretan. Ia berkata: \"Argumenku di bagian tengah lemah. Nanti kutanyakan ke guru cara memperbaikinya.\" Apa yang paling menjelaskan ketenangannya?",
+        "options": [
+          "Ia menilai hasil kerjanya terpisah dari harga dirinya",
+          "Ia menganggap penilaian gurunya kurang penting baginya",
+          "Ia menekan rasa kecewanya supaya tetap terlihat kuat",
+          "Ia berharap nilai berikutnya akan memulihkan harga dirinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Kritik pada karya tidak ia rasakan sebagai putusan atas dirinya, jadi ia bisa menerimanya dan meminta bimbingan. Kalau harga dirinya bergantung pada nilai berikutnya, kritik yang sama akan terasa mengancam.",
+        "evidence_quote": "Mereka memisahkan performa kerja dari harga diri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang yang masa kecilnya kurang konsisten ingin menuju earned security (keamanan yang diperoleh). Dua hal apa yang menjadi jalannya?",
+        "options": [
+          "Mengenali dirinya dan menjalani hubungan sehat saat dewasa",
+          "Mengenali dirinya dan melatih diri agar tidak bergantung pada siapa pun",
+          "Menemukan pasangan yang tepat dan melupakan masa kecilnya",
+          "Memperbaiki hubungan dengan orang tua dan menata ulang ingatan masa kecil"
+        ],
+        "answer_index": 0,
+        "explanation": "Otak bersifat plastis, jadi rasa aman masih bisa dicapai lewat kesadaran diri dan hubungan yang sehat di masa dewasa. Melatih diri agar tidak bergantung pada siapa pun menghilangkan unsur hubungan itu.",
+        "evidence_quote": "Melalui kesadaran diri dan hubungan yang sehat di masa dewasa",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_gaya-kelekatan-cemas.html": [
+      {
+        "question": "Pengalaman gaya kelekatan cemas diibaratkan pengemudi yang panik karena indikator bensinnya menunjukkan kosong, padahal tangkinya baru diisi. Apa yang digambarkan oleh perumpamaan ini?",
+        "options": [
+          "Rasa kurang disayang bisa bertahan walau perhatian baru saja diterima",
+          "Rasa lelah muncul karena memberi lebih banyak daripada menerima",
+          "Kepanikan muncul karena perhatian pasangan mendadak berhenti",
+          "Perhatian pasangan cepat habis sehingga perlu diminta berulang kali"
+        ],
+        "answer_index": 0,
+        "explanation": "Kuncinya ada pada tangki yang sebenarnya terisi. Masalahnya ada pada rasa kurang yang terus muncul dan rasa takut kehilangan perhatian itu. Jumlah perhatian yang diterima belum tentu sedikit.",
+        "evidence_quote": "Mereka terus merasa kekurangan kasih sayang, selalu khawatir bahwa perhatian dari pasangan bisa hilang kapan saja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang dengan kecenderungan aman dan orang dengan kecenderungan cemas sama-sama bisa memandang pasangannya secara positif. Di mana letak perbedaan model kerja internal mereka?",
+        "options": [
+          "Penilaian tentang berarti tidaknya pasangan bagi mereka",
+          "Penilaian tentang layak tidaknya diri mereka dicintai",
+          "Penilaian tentang penting tidaknya kedekatan emosional",
+          "Penilaian tentang berharga tidaknya sebuah komitmen"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada gaya cemas, diri sendiri cenderung dipandang tidak layak dicintai, sedangkan orang lain sangat dibutuhkan. Kedekatan dan komitmen tetap mereka hargai, jadi pembedanya ada pada pandangan tentang diri.",
+        "evidence_quote": "memandang diri sendiri negatif (tidak layak dicintai)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Berdasarkan analogi mesin slot, pola perhatian mana yang paling mungkin membuat seorang anak terus-menerus berusaha mendapatkan perhatian?",
+        "options": [
+          "Hangat pada waktu tertentu yang sama setiap hari",
+          "Hangat setiap kali anak itu datang meminta",
+          "Hangat pada sebagian waktu, tanpa bisa ditebak kapan",
+          "Dingin sejak awal, dan tetap begitu setiap hari"
+        ],
+        "answer_index": 2,
+        "explanation": "Hadiah yang pasti membuat orang tenang, dan hadiah yang tidak kunjung datang membuat orang berhenti mencoba. Hadiah acak mendorong orang terus mencoba. Yang berpengaruh di sini adalah ketidakpastiannya.",
+        "evidence_quote": "kamu akan menjadi penasaran dan terus-menerus menekan tombol tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah merasa kurang diperhatikan, seseorang sengaja mendiamkan pasangannya seharian. Sepanjang hari itu ia berkali-kali memeriksa ponselnya. Bagaimana gaya kelekatan cemas menjelaskan diamnya?",
+        "options": [
+          "Sebagai cara memancing pasangan agar kembali mendekat",
+          "Sebagai cara memberi pasangan waktu untuk urusannya sendiri",
+          "Sebagai cara memulihkan ruang pribadi yang terasa sempit",
+          "Sebagai tanda bahwa sistem kelekatannya sudah kembali tenang"
+        ],
+        "answer_index": 0,
+        "explanation": "Aksi diam termasuk perilaku protes: di baliknya ada harapan untuk dicari sebagai bukti cinta. Dari luar ia tampak ingin menjauh, tetapi ponsel yang terus diperiksa menunjukkan bahwa perhatiannya masih tertuju pada pasangan.",
+        "evidence_quote": "dengan harapan pasangan akan mencari mereka demi membuktikan rasa cintanya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang sama-sama menunggu balasan pesan dari pasangannya selama tiga jam. Yang satu tetap bekerja, yang lain makin gelisah. Apa yang paling menjelaskan perbedaan itu?",
+        "options": [
+          "Arti yang mereka berikan pada pesan yang belum dibalas",
+          "Kesungguhan pasangan masing-masing dalam menjaga hubungan",
+          "Besarnya rasa sayang mereka kepada pasangan masing-masing",
+          "Banyaknya pekerjaan yang harus mereka selesaikan hari itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Kecemasan memuncak ketika \"tidak dibalas\" ditafsirkan sebagai tanda akan ditinggalkan. Kejadiannya sama, tetapi maknanya berbeda.",
+        "evidence_quote": "pikirannya menafsirkan \"tidak dibalas\" sebagai tanda bahwa Budi akan meninggalkannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pasangannya lupa menelepon malam itu. Seseorang dengan kecenderungan cemas mengirim pesan: \"Kalau sudah bosan, bilang saja!\" Apa yang paling mungkin ia harapkan dari pesan itu?",
+        "options": [
+          "Kesempatan mengakhiri hubungan lebih dulu",
+          "Pengakuan bahwa pasangannya yang bersalah",
+          "Waktu sendiri sampai emosinya mereda",
+          "Kepastian bahwa hubungan mereka masih baik"
+        ],
+        "answer_index": 3,
+        "explanation": "Pesan bernada marah seperti ini dapat lahir dari kepanikan. Yang dicari adalah respons cepat dan keyakinan bahwa hubungan masih baik-baik saja. Kata-katanya terdengar seperti ingin berpisah, padahal kebutuhannya adalah kedekatan.",
+        "evidence_quote": "meyakinkannya bahwa hubungan mereka baik-baik saja",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang dengan gaya cemas dapat cepat menangkap perubahan suasana hati pasangannya. Dalam keadaan apa kepekaan ini baru menjadi kelebihan?",
+        "options": [
+          "Ketika kepekaan itu membuatnya ikut larut dalam emosi pasangannya",
+          "Ketika pasangannya terbiasa memberi kepastian setiap kali diminta",
+          "Ketika kepekaan itu dipakai untuk mencegah pasangannya menjauh",
+          "Ketika ia sudah bisa mengelola kecemasan yang menyertainya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kepekaan yang sama bisa membuat seseorang kewalahan atau membuatnya cepat menyadari perubahan perasaan pasangan. Penentunya adalah apakah kecemasannya terkelola. Ikut larut dalam emosi orang lain terdengar seperti empati, padahal itu termasuk tantangannya.",
+        "evidence_quote": "baru menjadi kelebihan ketika kecemasan itu berhasil kamu kelola",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kecemasan dalam hubungan digambarkan sebagai persepsi ancaman dibagi keyakinan akan harga diri. Jika persepsi ancaman tetap, sedangkan keyakinan akan harga diri turun menjadi setengahnya, apa yang terjadi pada kecemasan?",
+        "options": [
+          "Turun menjadi setengahnya",
+          "Naik menjadi dua kali lipat",
+          "Tetap, karena ancamannya sama",
+          "Naik menjadi satu setengah kali"
+        ],
+        "answer_index": 1,
+        "explanation": "Membagi dengan angka yang separuhnya memberi hasil dua kali lebih besar. Rumus ini hanya gambaran: ketika keyakinan diri rendah, gangguan kecil pun bisa memicu kepanikan besar, walaupun ancamannya tidak bertambah.",
+        "evidence_quote": "Saat keyakinan diri rendah, gangguan kecil saja dalam hubungan sudah bisa memicu kepanikan besar.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang mengenali kecenderungan cemas pada dirinya dan ingin mulai berubah. Apa yang menjadi langkah awalnya?",
+        "options": [
+          "Meminta pasangannya membalas lebih cepat supaya ia tidak cemas",
+          "Memperhatikan kapan rasa cemasnya menyala tanpa bahaya nyata",
+          "Memeriksa lebih teliti apakah pasangannya mulai menjauh",
+          "Melatih diri agar tidak lagi menginginkan kedekatan emosional"
+        ],
+        "answer_index": 1,
+        "explanation": "Langkah awalnya adalah menyadari saat alarm cemas berbunyi. Meminta balasan lebih cepat atau memeriksa pasangan memang terdengar masuk akal, tetapi keduanya masih mencari kepastian dari luar.",
+        "evidence_quote": "Langkah awal untuk berubah adalah menyadari kapan alarm cemasmu mulai menyala",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang malu karena merasa gaya kelekatannya cemas. Ia bertanya dari mana pola itu datang. Penjelasan mana yang paling sesuai?",
+        "options": [
+          "Pola itu gangguan ringan yang mereda setelah ia bertemu pasangan yang tepat",
+          "Pola itu kebiasaan yang terbentuk setelah ia beberapa kali dikecewakan pasangannya",
+          "Pola itu cara bertahan yang dipelajari otaknya dalam lingkungan yang berubah-ubah",
+          "Pola itu sifat bawaan lahir yang perlu ia terima dan dipahami oleh pasangannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Gaya cemas adalah adaptasi sejak kecil terhadap lingkungan yang tidak konsisten. Ia tidak tergolong penyakit mental dan tidak menandakan cacat karakter. Kalau rasa cemas mengganggu keseharianmu, bicarakan dengan tenaga profesional seperti psikolog.",
+        "evidence_quote": "cara adaptif yang dipelajari otak sejak kecil agar bisa bertahan dalam lingkungan yang tidak konsisten",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_gaya-kelekatan-menghindar.html": [
+      {
+        "question": "Seseorang mudah akrab di tempat baru dan suka bercanda. Namun, setiap kali ditanya soal perasaannya, ia mengganti topik dengan halus. Bagaimana gaya menghindar menjelaskan perilaku ini?",
+        "options": [
+          "Ia ingin ditanya lebih jauh sebagai bukti perhatian",
+          "Ia nyaman terbuka, tetapi menunggu orang lain memulai",
+          "Ia sulit berteman, tetapi menutupinya dengan bercanda",
+          "Ia nyaman bergaul, tetapi membatasi kedalaman hubungan"
+        ],
+        "answer_index": 3,
+        "explanation": "Gaya menghindar tidak selalu tampak penyendiri. Pergaulan bisa berjalan lancar, sedangkan jarak muncul ketika obrolan menyentuh ranah pribadi. Berharap ditanya lebih jauh lebih dekat dengan kebutuhan akan kepastian pada gaya cemas.",
+        "evidence_quote": "saat obrolan menyentuh ranah pribadi, mereka akan segera mengalihkan topik atau menarik diri secara halus",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua keyakinan mana yang paling khas bagi gaya kelekatan menghindar (dismissive-avoidant)?",
+        "options": [
+          "Aku baik-baik saja, dan orang lain sulit diandalkan",
+          "Aku kurang layak, dan orang lain sulit diandalkan",
+          "Aku kurang layak, dan orang lain sangat kubutuhkan",
+          "Aku baik-baik saja, dan orang lain bisa diandalkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Gaya menghindar memadukan pandangan positif tentang diri dengan pandangan skeptis tentang bergantung pada orang lain. Kalau diri dan orang lain sama-sama dipandang positif, itu lebih dekat dengan kelekatan aman.",
+        "evidence_quote": "pandangan skeptis terhadap ketergantungan pada orang lain",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang mengenali kecenderungan menghindar pada dirinya. Ia heran karena masa kecilnya serba cukup: makanan, pakaian, semua ada. Penjelasan mana yang paling mungkin?",
+        "options": [
+          "Kebutuhan fisik bisa terpenuhi sementara kebutuhan emosional terlewat",
+          "Kebutuhan yang selalu terpenuhi membuat anak enggan mengandalkan orang lain",
+          "Kebutuhan emosional yang dipenuhi secara acak membuat anak belajar menjauh",
+          "Kebutuhan fisik yang terpenuhi menandakan kebutuhan emosional ikut terpenuhi"
+        ],
+        "answer_index": 0,
+        "explanation": "Dua jenis kebutuhan itu bisa berjalan terpisah. Perhatian emosional yang datang secara acak lebih dikaitkan dengan gaya cemas. Memahami asal pola berguna untuk mengenali diri, tanpa perlu mencari siapa yang salah.",
+        "evidence_quote": "Kebutuhan fisik seperti makanan dan pakaian biasanya terpenuhi, tetapi kebutuhan emosional anak diabaikan atau ditolak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak dipuji ketika membereskan semuanya sendiri. Ketika menangis, ia diminta segera diam. Kesimpulan mana yang cenderung ia bawa sampai besar?",
+        "options": [
+          "Perasaanku tidak akan ditanggapi, jadi aku mengandalkan diriku",
+          "Perhatian datang tak menentu, jadi aku harus terus mencarinya",
+          "Aku tidak layak disayangi, jadi aku harus menyenangkan orang lain",
+          "Orang lain akan membantu, asal aku memintanya dengan tenang"
+        ],
+        "answer_index": 0,
+        "explanation": "Anak itu belajar bahwa menunjukkan perasaan tidak mendatangkan respons yang dibutuhkan. Kemandirian lalu menjadi pilihan paling aman. Terus mencari perhatian lebih cocok untuk pengasuhan yang kadang hangat, kadang dingin.",
+        "evidence_quote": "menunjukkan perasaan tidak akan mendapatkan respons yang dibutuhkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap kali hubungannya makin serius, seseorang membandingkan pasangannya dengan mantan yang ia ingat tanpa cela. Dari sudut pandang gaya menghindar, apa fungsi perbandingan itu?",
+        "options": [
+          "Mengulur waktu sampai pasangannya terbukti setia",
+          "Menilai dengan jernih apakah pasangannya cocok untuknya",
+          "Memancing rasa cemburu supaya pasangannya lebih perhatian",
+          "Membuat jarak ketika kedekatan mulai terasa berlebihan"
+        ],
+        "answer_index": 3,
+        "explanation": "Terjebak dalam fantasi tentang mantan yang ideal termasuk strategi penonaktifan, yaitu cara menciptakan jarak ketika seseorang terasa terlalu dekat. Memancing cemburu lebih dekat dengan perilaku protes pada gaya cemas. Ragu karena pasangan memang menyakitimu adalah hal lain dan patut didengar.",
+        "evidence_quote": "Ketika merasa seseorang mulai terlalu dekat, mereka menggunakan strategi penonaktifan untuk menciptakan jarak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam Strange Situation, seorang bayi berpola menghindar terus bermain ketika ibunya pergi. Jika tubuhnya dipantau dengan sensor, apa yang cenderung terlihat?",
+        "options": [
+          "Detak jantungnya baru meningkat ketika ibunya memeluknya",
+          "Detak jantungnya meningkat selama ibunya tidak ada",
+          "Detak jantungnya stabil, sesuai dengan wajahnya yang tenang",
+          "Detak jantungnya menurun karena ia bebas bermain sendiri"
+        ],
+        "answer_index": 1,
+        "explanation": "Bayi ini tetap merasakan stres akibat perpisahan, tetapi ekspresi luarnya diredam. Wajah yang tenang belum tentu mencerminkan keadaan di dalam tubuhnya.",
+        "evidence_quote": "Mereka sebenarnya merasakan stres akibat perpisahan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan terampil dengan kecenderungan menghindar ditawari pendampingan oleh atasannya. Ia justru tersinggung. Apa yang paling mungkin ia rasakan?",
+        "options": [
+          "Tawaran itu seperti perhatian yang bisa dicabut kapan saja",
+          "Tawaran itu seperti tugas tambahan yang tidak adil",
+          "Tawaran itu seperti meragukan kemampuannya",
+          "Tawaran itu seperti jebakan agar ia terlihat gagal"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada kecenderungan ini, bantuan dapat dipandang sebagai ancaman terhadap kompetensi pribadi, sehingga dukungan terasa seperti diremehkan. Takut perhatian dicabut lebih dekat dengan gaya cemas.",
+        "evidence_quote": "memandang bantuan atau kolaborasi sebagai ancaman terhadap kompetensi individunya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu baru saja mengenalkan pasanganmu kepada keluargamu, dan acaranya hangat. Setelah itu ia mendadak sibuk dan sulit dihubungi. Jika ia punya kecenderungan menghindar, tafsiran mana yang paling sesuai?",
+        "options": [
+          "Ia mungkin menyadari bahwa perasaannya tidak sebesar dugaannya",
+          "Ia mungkin takut kamu akan lebih dulu meninggalkannya",
+          "Ia mungkin berharap kamu mengejarnya untuk membuktikan cinta",
+          "Ia mungkin tetap peduli, tetapi cemas kehilangan kebebasannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Penarikan diri pada gaya menghindar dapat dibaca sebagai kecemasan akan kehilangan otonomi, dan rasa pedulinya bisa tetap ada. Takut ditinggalkan dan berharap dikejar lebih khas bagi gaya cemas.",
+        "evidence_quote": "cobalah melihat penarikan diri mereka sebagai tanda kecemasan akan kehilangan otonomi diri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang dengan kecenderungan menghindar ingin mulai \"menurunkan jembatan gantung kastilnya\" kepada sahabat yang ia percaya. Langkah mana yang paling sesuai dengan perumpamaan itu?",
+        "options": [
+          "Menunggu rasa takutnya hilang dulu, baru mulai menceritakan perasaannya",
+          "Menceritakan satu kekhawatirannya, sambil tetap punya waktu sendiri",
+          "Menceritakan seluruh isi hatinya sekaligus, supaya bentengnya cepat runtuh",
+          "Mengurangi waktu sendirinya, supaya ia tidak lagi berlindung di benteng"
+        ],
+        "answer_index": 1,
+        "explanation": "Jembatan diturunkan perlahan, dan rasa aman di dalam kastil tetap ada. Meruntuhkan benteng sekaligus atau melepas waktu sendiri justru membuang rasa aman itu. Kepada siapa kamu terbuka tetap kamu yang menentukan.",
+        "evidence_quote": "kamu bisa menurunkan jembatan gantung kastil kamu secara perlahan, tanpa harus kehilangan rasa aman yang ada di dalamnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang sama-sama senang bepergian dan mengurus semuanya sendiri. Petunjuk mana yang paling mengarah pada kecenderungan menghindar pada salah satunya?",
+        "options": [
+          "Ia menikmati hari-hari sendirian tanpa merasa gelisah",
+          "Ia menolak ajakan bergabung ketika sedang ingin sendiri",
+          "Ia memandang bersandar pada orang lain sebagai kelemahan",
+          "Ia mampu mengatasi masalah di jalan tanpa bantuan"
+        ],
+        "answer_index": 2,
+        "explanation": "Menikmati kesendirian, cakap mengurus diri, dan sesekali menolak ajakan juga cocok dengan kelekatan aman. Pembedanya ada pada arti ketergantungan: pada gaya menghindar, mengandalkan atau diandalkan orang lain dianggap tanda ketidakberdayaan.",
+        "evidence_quote": "Mengandalkan orang lain atau membiarkan orang lain mengandalkan mereka dipandang sebagai tanda ketidakberdayaan.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/06_gaya-kelekatan-takut-menghindar.html": [
+      {
+        "question": "Orang bergaya menghindar dan orang bergaya takut-menghindar (fearful-avoidant) sama-sama bisa menarik diri. Apa yang lebih khas pada gaya takut-menghindar?",
+        "options": [
+          "Kepercayaan kepada orang lain tumbuh dengan mudah",
+          "Kemandirian menjadi sumber utama rasa amannya",
+          "Kerinduan yang mendalam akan keintiman tetap terasa kuat",
+          "Pandangan terhadap dirinya sendiri tetap positif"
+        ],
+        "answer_index": 2,
+        "explanation": "Gaya takut-menghindar memuat dua tarikan sekaligus: sangat ingin dekat dan sangat takut disakiti. Kemandirian sebagai dasar rasa aman dan pandangan diri yang positif lebih khas bagi gaya menghindar.",
+        "evidence_quote": "Mereka memiliki keinginan yang mendalam untuk koneksi emosional dan keintiman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang dengan gaya cemas dan gaya takut-menghindar sama-sama kerap merasa tidak layak dicintai. Bagaimana orang bergaya takut-menghindar cenderung memandang orang lain?",
+        "options": [
+          "Sebagai pihak yang lebih berharga darinya",
+          "Sebagai pihak yang tidak ia perlukan",
+          "Sebagai pihak yang tidak bisa diandalkan",
+          "Sebagai pihak yang umumnya baik dan setia"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada gaya takut-menghindar, pandangan negatif mengenai diri disertai rasa tidak percaya kepada orang lain. Pada saat yang sama ia tetap mendambakan kedekatan, sehingga orang lain tetap terasa penting baginya.",
+        "evidence_quote": "menganggap orang lain tidak bisa diandalkan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Bagi sebagian anak, pengasuh menjadi pelindung sekaligus sumber rasa takut. Mengapa keadaan ini menyulitkan anak membentuk strategi yang konsisten untuk merasa nyaman?",
+        "options": [
+          "Rasa takut yang besar memadamkan dorongannya untuk mencari perlindungan",
+          "Perasaan yang jarang ditanggapi membuatnya memilih mengurus diri sendiri",
+          "Dorongan mendekat dan dorongan menjauh tertuju pada orang yang sama",
+          "Perhatian yang datang sesekali membuatnya terus mencoba mendapat respons"
+        ],
+        "answer_index": 2,
+        "explanation": "Sistem kelekatan mendorongnya mendekat, sedangkan sistem pertahanan diri mendorongnya menjauh. Keduanya aktif, jadi tidak ada arah yang jelas. Kalau pengalaman masa kecil seperti ini masih terasa berat, bicarakan dengan psikolog atau tenaga profesional.",
+        "evidence_quote": "Mereka tidak memiliki strategi yang konsisten untuk mendapatkan kenyamanan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah beberapa hari yang akrab, seseorang menghilang dari pasangannya. Seminggu kemudian ia mencari pasangannya lagi. Pada pola yoyo, apa yang mendorongnya kembali?",
+        "options": [
+          "Jarak itu memuaskan kebutuhannya akan ruang pribadi",
+          "Jarak itu membuatnya merasa sepi dan takut kehilangan",
+          "Jarak itu memulihkan kepercayaannya kepada pasangannya",
+          "Jarak itu membuktikan bahwa pasangannya bersungguh-sungguh"
+        ],
+        "answer_index": 1,
+        "explanation": "Keintiman membunyikan alarm sehingga ia menarik diri. Begitu jarak tercipta, rasa sepi muncul dan ia mendekat lagi. Kepercayaannya belum tentu pulih, sehingga polanya dapat berulang.",
+        "evidence_quote": "setelah jarak tercipta, mereka merasa kesepian dan takut kehilangan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menangkap nada suara temannya sedikit datar, lalu yakin temannya marah kepadanya. Ternyata temannya hanya mengantuk. Bagian mana yang meleset?",
+        "options": [
+          "Kepeduliannya, karena ia tidak menanyakan kabar temannya",
+          "Pengamatannya, karena perubahan nada itu tidak pernah ada",
+          "Kepekaannya, karena nada sekecil itu semestinya tidak tertangkap",
+          "Penafsirannya, karena isyarat kecil dibaca sebagai penolakan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kewaspadaan berlebih dapat membuat seseorang mahir menangkap perubahan nada suara. Perubahan itu memang terjadi, tetapi arti yang diberikan kepadanya keliru. Peka pada isyarat berbeda dari tepat membaca maksudnya.",
+        "evidence_quote": "mungkin mengartikannya sebagai \"Dia sedang marah padaku dan pasti akan memutusiku.\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menjawab dengan ketus ketika teman barunya bersikap hangat. Teman itu mundur, dan ia berkata: \"Benar, kan, tidak ada yang peduli.\" Apa yang luput dari kesimpulannya?",
+        "options": [
+          "Caranya melindungi diri tanpa sengaja ikut membuat temannya mundur",
+          "Mundurnya temannya menunjukkan bahwa menjaga jarak itu perlu",
+          "Temannya sejak awal memang tidak berniat berteman lama dengannya",
+          "Keinginannya untuk dekat sebenarnya lebih kecil daripada dugaannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Perumpamaan kaktus menggambarkan lingkaran ini: duri melukai orang yang membawa air, orang itu mundur, lalu keyakinan lama terasa terbukti. Duri itu tumbuh untuk melindungi diri, tanpa niat melukai.",
+        "evidence_quote": "mereka secara tidak sengaja menusuk orang tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anggota paduan suara gembira saat ditunjuk menjadi penyanyi utama. Beberapa hari kemudian ia curiga dimanfaatkan, lalu mulai menghindari latihan. Dari sudut pandang gaya takut-menghindar, apa yang terjadi?",
+        "options": [
+          "Takut gagal dan ditolak mengalahkan keinginannya untuk terhubung",
+          "Kegembiraan awalnya hanya ditampilkan supaya diterima kelompok",
+          "Pujian awal itu terasa kurang sehingga ia menuntut perhatian lebih",
+          "Peran baru itu mengurangi kebebasan yang paling ia utamakan"
+        ],
+        "answer_index": 0,
+        "explanation": "Rasa senangnya nyata, begitu pula takutnya. Ketika takut lebih kuat, sikapnya berbalik dan orang di sekitarnya bingung. Mengutamakan kebebasan lebih khas bagi gaya menghindar.",
+        "evidence_quote": "mengalahkan keinginannya untuk sukses dan terhubung dengan timnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tingkat stres pada gaya takut-menghindar digambarkan sebagai keinginan akan kedekatan dibagi rasa percaya. Dua orang punya rasa percaya yang sama besarnya. Siapa yang digambarkan lebih tertekan?",
+        "options": [
+          "Keduanya sama, karena rasa percaya mereka setara",
+          "Orang yang lebih kecil keinginannya untuk dekat",
+          "Keduanya sama, karena keinginan untuk dekat tidak menambah stres",
+          "Orang yang lebih besar keinginannya untuk dekat"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalau pembaginya sama, hasilnya ditentukan oleh keinginan akan kedekatan. Makin besar keinginan itu, makin besar stres yang digambarkan. Rumus ini gambaran, jadi tidak dipakai untuk mengukur orang.",
+        "evidence_quote": "\\text{Tingkat Stres} = \\frac{\\text{Keinginan Kedekatan}}{\\text{Rasa Percaya}}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Hubungan seseorang sedang hangat dan pasangannya bersikap baik. Namun, ia memancing pertengkaran karena merasa semuanya akan berakhir buruk. Bagaimana tindakan ini dapat dipahami?",
+        "options": [
+          "Kebutuhannya akan ruang pribadi mulai ia perjuangkan",
+          "Ketakutan dari masa lalu ikut terbawa ke hubungannya sekarang",
+          "Kepekaannya menangkap masalah yang belum disadari pasangannya",
+          "Ketertarikannya memudar begitu hubungan terasa stabil"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang dengan gaya ini bisa tanpa sadar merusak hubungan yang berjalan baik karena menduga akhir yang buruk. Ini berlaku saat keadaannya memang aman. Kalau ada ancaman atau kekerasan nyata, utamakan keselamatan dan cari bantuan.",
+        "evidence_quote": "proyeksi dari ketakutan masa lalu yang tidak sesuai dengan kenyataan saat ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang dengan kecenderungan takut-menghindar berkata: \"Rasa takutku akan hilang kalau aku menemukan orang yang selalu ada untukku.\" Apa yang sebaiknya didahulukan?",
+        "options": [
+          "Memastikan peristiwa masa lalu yang menjadi penyebabnya",
+          "Memilih pasangan yang kehadirannya bisa dipastikan",
+          "Mengurangi kebutuhannya akan kedekatan emosional",
+          "Membangun rasa aman di dalam dirinya sendiri"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalau rasa aman bergantung pada kehadiran orang lain, ketidakhadirannya tetap terasa mengancam. Rasa aman dari dalam membuat keduanya tidak lagi menakutkan. Tenaga profesional seperti psikolog dapat mendampingi proses ini.",
+        "evidence_quote": "membangun rasa aman di dalam diri sendiri terlebih dahulu",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_dinamika-kelekatan-dalam-hubungan-romantis.html": [
+      {
+        "question": "Seseorang yang cenderung cemas berkali-kali tertarik pada orang yang sulit didekati. Apa yang menjelaskan ketertarikan itu?",
+        "options": [
+          "Hubungan itu melengkapi sifat mandiri yang belum ia miliki",
+          "Hubungan itu memberinya ruang untuk belajar menenangkan diri",
+          "Hubungan itu cocok dengan keyakinan lamanya tentang diri dan cinta",
+          "Hubungan itu terasa menantang sehingga rasa bosannya hilang"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang cenderung memilih pasangan yang mengonfirmasi pandangan terdalamnya. Rasa harus terus berjuang secara tidak sadar menguatkan keyakinan bahwa ia kurang berharga. Gagasan saling melengkapi terdengar masuk akal, padahal yang bekerja di sini adalah kecocokan dengan keyakinan lama.",
+        "evidence_quote": "Kita cenderung memilih pasangan yang mengonfirmasi pandangan terdalam kita tentang diri sendiri dan hubungan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pasangannya terasa dingin sejak pagi, lalu seseorang melontarkan kritik tajam. Dalam siklus pengejar-penghindar, apa peran kritik itu?",
+        "options": [
+          "Cara menjaga batas, karena ruang pribadinya terganggu",
+          "Cara meredakan konflik, karena keluhannya tersampaikan",
+          "Cara mengejar, karena ancaman kecil membuatnya panik",
+          "Cara menarik diri, karena kata tajam menciptakan jarak"
+        ],
+        "answer_index": 2,
+        "explanation": "Saat sistem saraf masuk mode melawan, kepanikan bisa keluar sebagai kritik atau telepon berulang. Keduanya termasuk aktivasi, yaitu dorongan mengejar kedekatan. Kritik memang bisa membuat orang menjauh, sedangkan dorongan di baliknya adalah mencari kedekatan.",
+        "evidence_quote": "Sistem sarafnya beralih ke mode melawan (*fight*), yang membuatnya mulai mengejar, melayangkan kritik, atau menelepon pasangan berulang kali.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pasangannya diam setelah berdebat kecil. Seseorang lalu menelepon lebih sering supaya mereka cepat bicara lagi. Jika keduanya berada dalam siklus pengejar-penghindar, apa yang cenderung terjadi?",
+        "options": [
+          "Pasangannya ikut panik lalu berbalik mengejar kepastian",
+          "Pasangannya merasa perlu bersembunyi lebih jauh lagi",
+          "Pasangannya tetap diam pada jarak yang sama seperti semula",
+          "Pasangannya melunak karena melihat kesungguhan usahanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam siklus ini, desakan yang lebih keras membuat pihak penghindar makin tertekan dan makin menjauh. Jarak itu lalu melipatgandakan kepanikan pengejar. Harapan bahwa usaha lebih keras akan meluluhkan pasangan justru memutar siklusnya sekali lagi.",
+        "evidence_quote": "Akibatnya, ia mengejar lebih keras, yang kemudian membuat Si Menghindar merasa harus bersembunyi lebih jauh lagi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Konflik dirumuskan sebagai kebutuhan kedekatan satu pihak dikali ketakutan akan keintiman pihak lain. Bulan ini hanya ketakutan itu yang meningkat. Apa yang biasanya terjadi pada konfliknya?",
+        "options": [
+          "Mengecil karena kedua pihak menjadi lebih jarang bertemu",
+          "Tetap sama karena kebutuhan kedekatannya tidak berubah",
+          "Baru membesar setelah kebutuhan kedekatannya ikut naik",
+          "Ikut membesar meskipun kebutuhan kedekatannya tetap"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam perkalian, naiknya satu faktor saja sudah memperbesar hasilnya. Jadi konflik biasanya membesar walau kebutuhan kedekatan pihak lain tidak bergeser. Menunggu kedua faktor naik bersama adalah salah baca atas rumus ini.",
+        "evidence_quote": "Jika kebutuhan kedekatan satu pihak atau ketakutan pihak lain meningkat, konflik biasanya akan ikut membesar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang yang cenderung cemas berpasangan dengan orang bergaya aman, dan hubungannya cenderung lebih stabil. Apa sumbangan pasangan yang aman?",
+        "options": [
+          "Ia hadir secara konsisten dan tidak mudah ikut terpicu",
+          "Ia cepat memberi kepastian setiap kali pasangannya meminta",
+          "Ia memberi jarak sampai kecemasan pasangannya mereda sendiri",
+          "Ia membantu pasangannya menemukan asal mula kecemasannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Pasangan bergaya aman berperan sebagai jangkar: kehadirannya tetap menenangkan ketika pasangannya cemas atau menjauh. Dari situ pasangannya perlahan belajar lebih tenang. Memberi kepastian tiap kali diminta terdengar mirip, sedangkan yang membantu di sini adalah kehadiran yang konsisten.",
+        "evidence_quote": "Mereka tidak mudah terpicu oleh kecemasan berlebih atau aksi penarikan diri pasangannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang yang sama-sama cenderung menghindar jarang bertengkar, dan teman-temannya menyebut mereka pasangan paling tenang. Apa risiko terbesar pada pola ini?",
+        "options": [
+          "Hubungannya perlahan mendingin karena kedekatan batin kurang tumbuh",
+          "Salah satunya berubah menjadi pengejar karena merasa terus diabaikan",
+          "Keduanya kelelahan karena emosi mereka naik turun dengan tajam",
+          "Keluhan yang dipendam menumpuk lalu meledak menjadi pertengkaran hebat"
+        ],
+        "answer_index": 0,
+        "explanation": "Keduanya menjaga jarak demi melindungi diri dari keintiman, sehingga hubungan bisa terasa hampa meski sepi pertengkaran. Ledakan karena keluhan terpendam terdengar masuk akal, sedangkan pada pola ini pertengkaran hebat jarang terjadi.",
+        "evidence_quote": "Risiko terbesar dari pola ini adalah hubungan yang perlahan mendingin karena tidak adanya kedekatan emosional yang tulus.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang yang sama-sama cenderung cemas mulai berpacaran. Gambaran mana yang khas untuk pola pasangan ini?",
+        "options": [
+          "Mula-mula hangat, lalu salah satunya menjauh untuk mencari ruang",
+          "Penuh gairah, sekaligus melelahkan karena saling menuntut kepastian",
+          "Tampak tenang, sedangkan keinginan untuk lebih dekat jarang diucapkan",
+          "Cepat akur, karena masing-masing memahami rasa takut yang serupa"
+        ],
+        "answer_index": 1,
+        "explanation": "Kedua pihak terus meminta validasi, sehingga hubungan diwarnai gairah tinggi dan pasang surut emosi yang menguras tenaga. Rasa takut yang sama belum membuat mereka mudah akur, sebab masing-masing sedang mencari kepastian dari yang lain.",
+        "evidence_quote": "Pola ini rentan memicu kelelahan mental akibat fluktuasi emosi yang ekstrem dan pasang surut konflik yang melelahkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang kekasih ingin memutus siklus kejar dan menghindar yang terus berulang. Cara pandang mana yang menjadi langkah pertamanya?",
+        "options": [
+          "Pihak yang lebih dulu memicu perlu dikenali agar bisa berubah",
+          "Perbedaan kebutuhan mereka adalah tanda kurangnya kecocokan",
+          "Luka lama pihak yang menghindar perlu dipulihkan lebih dahulu",
+          "Pola interaksi mereka adalah lawan yang dihadapi berdua"
+        ],
+        "answer_index": 3,
+        "explanation": "Selama perhatian tertuju pada siapa yang salah, siklusnya tetap berjalan. Melihat pola sebagai musuh bersama membuat keduanya bisa mengubah bagian masing-masing. Cara pandang ini tidak berlaku untuk kekerasan atau ancaman: utamakan keselamatanmu dan cari bantuan profesional.",
+        "evidence_quote": "berhenti menyalahkan karakter pasangan dan mulai melihat pola interaksi tersebut sebagai musuh bersama yang sebenarnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ingin menyampaikan perasaannya dengan I-statement karena jarang makan malam bersama pasangannya. Kalimat mana yang paling sesuai?",
+        "options": [
+          "Kita jarang makan malam bersama sejak sikapmu berubah",
+          "Aku tahu kamu sibuk, tapi mestinya kamu pulang lebih awal",
+          "Aku merasa kamu lebih mementingkan pekerjaan daripada aku",
+          "Aku merasa sepi saat kita jarang makan malam bersama"
+        ],
+        "answer_index": 3,
+        "explanation": "I-statement menyebut perasaan sendiri secara jujur tanpa menyudutkan. Kalimat yang dibuka dengan 'aku merasa' masih bisa berisi tuduhan, misalnya ketika lanjutannya menilai apa yang dipentingkan pasangan.",
+        "evidence_quote": "Sampaikan perasaanmu secara jujur tanpa menyudutkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang sama-sama butuh waktu sendiri saat berdebat. Yang satu langsung keluar rumah. Yang lain berkata, \"Aku butuh 30 menit, nanti kita lanjut bicara.\" Apa kelebihan cara orang kedua bagi pasangannya?",
+        "options": [
+          "Pasangannya tahu jarak itu ada akhirnya, jadi tidak mudah panik",
+          "Pasangannya ikut punya waktu merenung, jadi lebih siap mengalah",
+          "Pasangannya mendapat jeda lebih singkat, jadi masalah cepat selesai",
+          "Pasangannya tahu emosinya sudah mereda, jadi merasa lebih aman"
+        ],
+        "answer_index": 0,
+        "explanation": "Kebutuhan ruang tetap terpenuhi, dan pasangan mendapat kejelasan bahwa pembicaraan akan dilanjutkan. Kejelasan itulah yang membantu pasangan tidak panik. Jeda ini untuk menenangkan diri, dan belum menjamin emosi sudah reda atau masalah cepat selesai.",
+        "evidence_quote": "Jika kamu membutuhkan waktu sendiri, sampaikan dengan jelas agar pasangan tidak panik.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/08_kelekatan-di-lingkungan-sosial-dan-profesional.html": [
+      {
+        "question": "Seorang karyawan menerima tugas kelima padahal jadwalnya sudah penuh. Jika dorongannya khas kelekatan cemas, apa alasan yang paling mungkin?",
+        "options": [
+          "Ia ingin memegang kendali atas hasil tugas itu",
+          "Ia melihat tugas itu sebagai peluang bertumbuh",
+          "Ia ragu rekannya bisa mengerjakan dengan baik",
+          "Ia khawatir tidak disukai rekannya bila menolak"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada kecenderungan cemas, takut tidak disukai membuat kata 'tidak' sulit diucapkan, sehingga beban kerja menumpuk. Keinginan memegang kendali lebih dekat dengan kecenderungan menghindar.",
+        "evidence_quote": "Karena takut tidak disukai, mereka cenderung mengambil beban kerja berlebih (over-commitment).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anggota tim tahu jadwal klien berubah, tetapi baru menyebutnya ketika ditanya. Pada kecenderungan menghindar, apa fungsi kebiasaan seperti ini?",
+        "options": [
+          "Menjaga agar atasannya melihat dirinya lebih berjasa",
+          "Menjaga agar ia tidak disalahkan atas perubahan itu",
+          "Menjaga agar kendali tetap berada di tangannya",
+          "Menjaga agar rekan lain tidak ikut merasa panik"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang dengan kecenderungan menghindar sangat mengutamakan kemandirian, dan informasi yang disimpan sendiri membuatnya tetap memegang kontrol. Takut disalahkan lebih mirip kegelisahan pada kecenderungan cemas.",
+        "evidence_quote": "Sering kali menyimpan informasi penting untuk diri sendiri agar tetap memiliki kontrol.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua manajer sama-sama membebaskan timnya bekerja. Manajer pertama bisa ditemui saat tim buntu. Manajer kedua jarang memberi arahan dan sulit diajak bicara. Bagaimana membaca keduanya?",
+        "options": [
+          "Yang pertama micromanaging, yang kedua mendelegasikan dengan sehat",
+          "Yang pertama mencari persetujuan tim, yang kedua percaya penuh pada tim",
+          "Yang pertama dan kedua mendelegasikan dengan sehat, beda gaya bicara saja",
+          "Yang pertama mendelegasikan dengan sehat, yang kedua hands-off ekstrem"
+        ],
+        "answer_index": 3,
+        "explanation": "Delegasi yang sehat tetap disertai empati dan pendampingan. Hands-off ekstrem melepas tim tanpa arahan atau dukungan, sehingga tim merasa bingung. Dari luar keduanya sama-sama tampak seperti kebebasan.",
+        "evidence_quote": "| **Avoidant** | *Hands-off* yang ekstrem, dingin, dan tidak tersedia secara emosional. | Tim merasa bingung dan kurang mendapatkan arahan atau dukungan. |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tim mana yang paling jelas menunjukkan keamanan psikologis?",
+        "options": [
+          "Tim yang anggotanya akrab dan menjaga rapat bebas dari perdebatan",
+          "Tim yang anggotanya mengaku salah hitung saat rapat dengan atasan",
+          "Tim yang anggotanya menitipkan kritik lewat kotak saran tanpa nama",
+          "Tim yang anggotanya yakin kontrak kerjanya akan terus diperpanjang"
+        ],
+        "answer_index": 1,
+        "explanation": "Keamanan psikologis tampak ketika orang berani bicara tanpa takut dipermalukan atau dihukum. Rapat yang rukun belum membuktikannya, karena perbedaan pendapat mungkin saja disimpan. Kritik tanpa nama juga menyisakan pertanyaan mengapa namanya perlu ditutup.",
+        "evidence_quote": "Ini adalah kondisi ketika anggota tim merasa berani berbicara tanpa takut dipermalukan atau dihukum.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Baru sepuluh menit berkenalan di acara komunitas, seseorang menceritakan masalah keluarganya secara rinci. Jika dilihat dari batas sosial, kecenderungan apa yang tampak?",
+        "options": [
+          "Cemas, karena informasi pribadi dibagikan terlalu cepat",
+          "Aman, karena ia nyaman terbuka kepada orang yang baru dikenal",
+          "Menghindar, karena ia bercerita supaya tidak perlu ditanya lagi",
+          "Aman, karena kejujuran sejak awal menunjukkan batas yang jelas"
+        ],
+        "answer_index": 0,
+        "explanation": "Oversharing (berbagi terlalu cepat) dikaitkan dengan kecenderungan cemas. Gaya aman memang terbuka, dan ia juga tahu kapan perlu menjaga privasi. Satu kejadian baru menunjukkan kecenderungan, jadi belum cukup untuk memberi label pada seseorang.",
+        "evidence_quote": "Tipe cemas mungkin terlalu cepat berbagi informasi pribadi (*oversharing*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu kesal karena kamu lupa janji. Tanggapan mana yang paling dekat dengan gaya aman?",
+        "options": [
+          "Maaf aku lupa, ayo kita bicarakan supaya enak lagi",
+          "Maaf, aku memang teman yang buruk untukmu",
+          "Maaf, tolong bilang kalau kita masih berteman",
+          "Maaf ya, kita lupakan saja supaya tidak ribut"
+        ],
+        "answer_index": 0,
+        "explanation": "Gaya aman membuka pembicaraan demi memperbaiki hubungan. Permintaan maaf yang isinya meminta kepastian atau merendahkan diri lebih dekat dengan kecenderungan cemas, sedangkan ajakan melupakannya terdengar damai, padahal masalahnya dilewati.",
+        "evidence_quote": "*Secure:* \"Mari kita bicarakan masalah ini agar hubungan kita lebih baik.\"",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Atasan hanya membalas \"Oke\" pada laporanmu, dan kamu langsung merasa ia kecewa. Langkah mana yang paling sesuai dengan cek fakta?",
+        "options": [
+          "Meminta maaf lebih dulu supaya suasana dengannya tetap baik",
+          "Memisahkan apa yang tertulis dari tafsirmu tentang maksudnya",
+          "Mengalihkan pikiran ke tugas lain sampai rasa cemasnya turun",
+          "Mengingat balasan lamanya untuk menebak suasana hatinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Reaksi rasional didapat dengan mengurangkan asumsi emosional dari fakta objektif. Faktanya hanya satu kata, sedangkan 'ia kecewa' adalah tafsir. Mengalihkan pikiran bisa terasa lega, padahal asumsinya belum diperiksa.",
+        "evidence_quote": "Berlatihlah melakukan \"cek fakta\" sebelum bereaksi secara emosional terhadap email atau komentar rekan kerja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pekerja suka bekerja sendiri, dan timnya sering tidak tahu perkembangan tugasnya. Kebiasaan mana yang paling sesuai dengan transparansi terencana?",
+        "options": [
+          "Mengirim kabar singkat setiap sore sebelum ada yang bertanya",
+          "Menjawab dengan rinci setiap kali rekan timnya bertanya",
+          "Mengirim laporan lengkap setelah seluruh tugasnya selesai",
+          "Mengajak rekan tim mengerjakan setiap bagian tugasnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Transparansi terencana berarti membagikan pembaruan kecil secara rutin sebelum ditanya. Dengan begitu kepercayaan tumbuh dan ia tetap memegang kendali atas pekerjaannya. Menjawab dengan jujur saat ditanya memang baik, hanya saja inisiatifnya masih datang dari orang lain.",
+        "evidence_quote": "Bagikan pembaruan kecil tentang pekerjaanmu secara rutin sebelum orang lain bertanya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemimpin mendampingi semua anggota timnya dengan cara yang persis sama. Ada yang cenderung cemas, ada yang cenderung menghindar. Penyesuaian mana yang paling sesuai dengan kebutuhan mereka?",
+        "options": [
+          "Pujian dikurangi untuk yang cemas, pendampingan ditambah untuk yang menghindar",
+          "Ruang kerja sendiri untuk yang cemas, pujian ditambah untuk yang menghindar",
+          "Tugas dikurangi untuk yang cemas, kerja tim ditambah untuk yang menghindar",
+          "Pujian ditambah untuk yang cemas, ruang kerja sendiri untuk yang menghindar"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang cenderung cemas sering membutuhkan kepastian bahwa pekerjaannya cukup baik, sedangkan yang cenderung menghindar mengutamakan kemandirian. Menambah kerja tim terdengar membantu, padahal kolaborasi bisa mereka anggap sebagai gangguan terhadap otonomi.",
+        "evidence_quote": "Anggota tim yang cemas butuh lebih banyak pujian, sementara yang menghindar butuh ruang untuk bekerja sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seusai pelatihan tentang gaya kelekatan, seorang ketua tim menyebut satu anggotanya \"si menghindar\" dan berhenti mengajaknya ke rapat. Apa yang keliru dari cara ia memakai teori itu?",
+        "options": [
+          "Teorinya dipakai di kantor, padahal cocoknya untuk hubungan pribadi",
+          "Teorinya dipakai pada bawahan, padahal gaya pemimpin yang menentukan",
+          "Teorinya dijadikan cap, padahal gunanya melatih respons yang sadar",
+          "Teorinya dipakai tanpa tes, padahal gaya baru sah setelah diukur"
+        ],
+        "answer_index": 2,
+        "explanation": "Mengenali pola dimaksudkan untuk beralih dari reaksi otomatis ke respons yang konstruktif, tanpa memberi label negatif pada siapa pun. Teorinya sendiri memang berlaku di kantor, jadi masalahnya ada pada tujuan pemakaiannya.",
+        "evidence_quote": "kamu tidak perlu memakainya untuk memberi label negatif pada diri sendiri atau orang lain.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_neurobiologi-kelekatan.html": [
+      {
+        "question": "Otak bayi diibaratkan rumah yang sedang dibangun. Dua bayi membawa cetak biru genetik yang mirip dan diasuh secara berbeda. Apa peran interaksi dengan pengasuh dalam perumpamaan ini?",
+        "options": [
+          "Mempercantik bangunan yang rangkanya sudah selesai",
+          "Menjadi bahan bangunan yang ikut menentukan kuatnya fondasi",
+          "Menentukan kapan cetak birunya mulai dikerjakan",
+          "Mengubah cetak biru yang sudah dibawa bayi sejak lahir"
+        ],
+        "answer_index": 1,
+        "explanation": "Genetik menyediakan cetak biru, sedangkan interaksi dengan pengasuh menjadi bahan bangunannya. Jadi pengalaman ikut membangun strukturnya, dan cetak birunya tetap berasal dari genetik.",
+        "evidence_quote": "Genetik menyediakan cetak birunya, tetapi interaksi dengan pengasuh adalah bahan bangunannya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pasangannya mendadak diam dan seseorang langsung tegang. Semenit kemudian ia berpikir, \"Mungkin dia lelah,\" lalu tubuhnya mengendur. Kerja bagian otak mana yang tergambar?",
+        "options": [
+          "Korteks prefrontal meredakan sinyal bahaya dari amigdala",
+          "Hippocampus melepas oksitosin sehingga kepanikannya turun",
+          "Sistem limbik menghapus kenangan yang memicu ketegangan",
+          "Amigdala meredakan sinyal bahaya dari korteks prefrontal"
+        ],
+        "answer_index": 0,
+        "explanation": "Amigdala menilai ada bahaya, lalu korteks prefrontal yang mengurus logika dan regulasi emosi menenangkannya. Arah sebaliknya keliru, karena amigdala adalah pihak yang membunyikan tanda bahaya.",
+        "evidence_quote": "Bagian ini bertindak sebagai penenang amigdala saat terjadi kepanikan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aroma sabun tertentu membuat seseorang merasa hangat dan disayang, padahal ia tidak ingat kejadian apa pun yang terkait. Apa yang paling menjelaskan perasaan itu?",
+        "options": [
+          "Memori implisit yang tersimpan di sistem limbik",
+          "Kesimpulan logis yang disusun korteks prefrontal",
+          "Ekspresi hangat yang diatur oleh saraf kranial",
+          "Sinyal waspada yang dikirim oleh amigdala"
+        ],
+        "answer_index": 0,
+        "explanation": "Sistem limbik menyimpan memori bawah sadar tentang bagaimana rasanya dicintai, jadi rasa hangat bisa muncul tanpa ingatan yang jelas. Korteks prefrontal mengurus logika dan perencanaan, sedangkan di sini perasaannya datang lebih dulu tanpa alasan yang ia sadari.",
+        "evidence_quote": "Di sinilah memori implisit (memori bawah sadar) tentang bagaimana rasanya dicintai disimpan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kadar kortisol yang tinggi terus-menerus di masa kecil dapat meninggalkan pengaruh. Pengaruh mana yang dimaksud?",
+        "options": [
+          "Kepekaan amigdala menurun, bahaya yang nyata jadi sulit dikenali",
+          "Perkembangan hippocampus terganggu, tubuh jadi sulit kembali tenang",
+          "Pelepasan dopamin bertambah, senyum orang lain jadi kurang berarti",
+          "Kerja saraf kranial berhenti, wajah jadi sulit menunjukkan ekspresi"
+        ],
+        "answer_index": 1,
+        "explanation": "Kortisol adalah hormon stres. Bila tinggi terus-menerus, perkembangan hippocampus dapat terganggu dan sistem saraf sulit tenang meski stres sudah lewat. Jika kamu khawatir tentang bayi yang sulit ditenangkan, bicarakan dengan dokter.",
+        "evidence_quote": "Kadar kortisol yang tinggi secara terus-menerus di masa kecil dapat mengganggu perkembangan hippocampus (pusat memori)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Senyum hangat pengasuh melatih otak bayi memahami bahwa hubungan sosial itu menyenangkan. Zat apa yang berperan, dan lewat jalan apa?",
+        "options": [
+          "Kortisol, lewat turunnya tegang setelah menangis",
+          "Oksitosin, lewat jalur dari PFC ke amigdala",
+          "Dopamin, lewat sistem penghargaan di otak",
+          "Oksitosin, lewat pusat memori di hippocampus"
+        ],
+        "answer_index": 2,
+        "explanation": "Dopamin mengaktifkan sistem penghargaan, sehingga interaksi hangat dipelajari sebagai hal yang menyenangkan. Oksitosin juga hadir dalam kedekatan, dengan peran utama mengurangi stres, meningkatkan rasa percaya, dan memperkuat ikatan.",
+        "evidence_quote": "Saat pengasuh tersenyum dan berinteraksi secara hangat dengan bayi, otak bayi melepaskan dopamin.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tengah pertengkaran dengan orang terdekat, tubuh seseorang mendadak kaku dan lidahnya kelu. Bagaimana Teori Polivagal menjelaskan keadaan ini?",
+        "options": [
+          "Rasa malu muncul, lalu tubuh menahan kata-kata demi menjaga hubungan",
+          "Situasi mulai terasa aman, lalu tubuh berhenti menyiapkan perlawanan",
+          "Ancaman terasa terlalu besar, lalu tubuh memakai pertahanan terakhir",
+          "Saraf simpatik bekerja, lalu tubuh bersiap untuk melawan atau lari"
+        ],
+        "answer_index": 2,
+        "explanation": "Kaku dan kelu termasuk respons freeze, yaitu shutdown biologis saat ancaman terasa terlalu besar. Lawan atau lari adalah tingkat yang berbeda, ketika tubuh masih digerakkan untuk bertindak. Jika sering kamu alami, kamu bisa membicarakannya dengan psikolog.",
+        "evidence_quote": "yang terjadi saat ancaman terlalu besar, membuat tubuh melakukan *shutdown* secara biologis sebagai pertahanan terakhir.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah bertengkar, orang pertama gelisah dan terus waspada. Orang kedua merasa datar dan tidak merasakan apa-apa. Di mana posisi keduanya terhadap jendela toleransi?",
+        "options": [
+          "Yang gelisah masih di dalam jendela, yang datar melewati batas bawah",
+          "Yang gelisah melewati batas atas, yang datar melewati batas bawah",
+          "Yang gelisah melewati batas atas, yang datar masih di dalam jendela",
+          "Yang gelisah melewati batas bawah, yang datar melewati batas atas"
+        ],
+        "answer_index": 1,
+        "explanation": "Panik dan waspada berlebih menandai hiper-arousal di atas batas jendela. Rasa datar menandai hipo-arousal di bawahnya. Orang kedua mungkin terlihat tenang, padahal mati rasa berarti emosinya belum diproses.",
+        "evidence_quote": "Sementara itu, pemilik kelekatan menghindar lebih sering jatuh ke fase hipo-arousal (di bawah batas bawah jendela)",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang disebut memiliki jendela toleransi yang lebar. Apa artinya ketika ia menghadapi tekanan?",
+        "options": [
+          "Ia cepat melupakan tekanan sehingga emosinya tidak muncul",
+          "Ia mampu menunda emosinya sampai tekanan itu berlalu",
+          "Ia merasakan emosi yang lebih sedikit daripada orang lain",
+          "Ia masih merasakan emosinya dan sanggup mengolahnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Jendela toleransi adalah zona tempat emosi bisa dihadapi dan diproses tanpa kewalahan atau mati rasa. Jendela yang lebar berarti ruang untuk mengolahnya lebih luas, dan emosinya sendiri tetap terasa.",
+        "evidence_quote": "Ini adalah zona psikologis tempat kamu bisa menghadapi dan memproses emosi sehari-hari secara sehat, tanpa merasa kewalahan atau mati rasa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang suami istri sama-sama tegang setelah berselisih, lalu mereka duduk berdampingan dan bernapas pelan bersama. Bagaimana regulasi bersama bekerja di sini?",
+        "options": [
+          "Napas yang pelan membuat keduanya lupa pada pokok perselisihan",
+          "Orang yang lebih tenang menekan emosinya agar yang lain ikut tenang",
+          "Masing-masing menenangkan diri, dan kehadiran yang lain tidak berpengaruh",
+          "Ketenangan yang dibagi membantu meredakan stres satu sama lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Pelukan hangat atau napas tenang bersama dapat membantu menurunkan hormon stres pada keduanya, sehingga mereka kembali ke jendela toleransi. Yang mereda lewat cara ini adalah ketegangan tubuhnya, dan pokok perselisihannya adalah urusan lain.",
+        "evidence_quote": "pasangan dapat membantu meredakan produksi hormon stres satu sama lain dan kembali ke dalam jendela toleransi mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengira pengaruh hubungan masa kecil pada otaknya akan memudar sendiri seiring usia. Bagaimana gagasan neuroplastisitas menggambarkan perubahan itu?",
+        "options": [
+          "Jalur baru terbentuk di masa kecil, sedangkan orang dewasa tinggal menyesuaikan diri",
+          "Jalur lama berganti sendiri ketika otak selesai matang di usia dewasa",
+          "Jalur baru dibantu tumbuh oleh hubungan sehat dan pendampingan profesional",
+          "Jalur lama berhenti bekerja setelah kenangan masa kecilnya dilupakan"
+        ],
+        "answer_index": 2,
+        "explanation": "Otak bisa terus berubah sepanjang hidup. Yang membantu jalur baru yang lebih aman adalah pengalaman, yaitu hubungan yang sehat di masa dewasa dan pendampingan profesional. Menunggu usia bertambah belum menyediakan pengalaman itu.",
+        "evidence_quote": "interaksi sehat yang kamu bangun di masa dewasa serta pendampingan profesional dapat membantu menciptakan jalur baru yang lebih aman.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_mengenali-dan-mengidentifikasi-gaya-pribadi.html": [
+      {
+        "question": "Pasangannya selama ini dapat diandalkan, tetapi seseorang merasa harus \"mengerem mendadak\" setiap ada selisih pendapat kecil. Bagaimana perumpamaan peta navigasi menjelaskannya?",
+        "options": [
+          "Petanya sesuai dengan jalan sekarang, sedangkan ia melaju terlalu cepat",
+          "Petanya dibuat dari jalan masa kecil, sedangkan jalannya kini berbeda",
+          "Petanya terus diperbarui, sedangkan ia belum terbiasa membacanya",
+          "Petanya masih kosong, sedangkan ia baru kali ini melewati jalan itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Gaya kelekatan diibaratkan peta yang dibuat menurut kondisi masa kecil. Peringatannya bisa terus berbunyi walau hubungan sekarang sudah lebih mulus. Petanya berisi banyak petunjuk, hanya saja petunjuk itu berasal dari jalan yang lama.",
+        "evidence_quote": "Masalahnya, peta ini sering kali dibuat berdasarkan kondisi jalanan di kota masa kecil kamu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sudah mencatat reaksinya kini saat konflik, saat intim, dan saat butuh bantuan. Catatan apa yang perlu ditambahkan agar akar polanya ikut terlihat?",
+        "options": [
+          "Bagaimana ia dulu bergaul dengan teman sebaya di sekolahnya",
+          "Bagaimana pasangannya menilai sifatnya selama mereka bersama",
+          "Bagaimana perasaannya sekarang berubah dari hari ke hari",
+          "Bagaimana pengasuhnya dulu menanggapi saat ia takut atau sedih"
+        ],
+        "answer_index": 3,
+        "explanation": "Perilaku dewasa adalah buahnya, sedangkan akarnya dicari pada interaksi masa kecil dengan pengasuh. Pergaulan di sekolah juga bagian masa kecil, sedangkan yang dicari di sini adalah tanggapan pengasuh. Jika mengingat masa kecil terasa berat, kamu bisa melakukannya dengan pendampingan psikolog.",
+        "evidence_quote": "mulailah menghubungkan pengalaman masa kecil bersama pengasuh dengan perilakumu saat dewasa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Teleponnya tidak diangkat sahabatnya. Seseorang mengetik pesan marah, menghapusnya, lalu mengetik permohonan agar tidak ditinggalkan. Kecenderungan apa yang paling tampak?",
+        "options": [
+          "Aman, karena ia menimbang ulang sebelum mengirim pesannya",
+          "Cemas, karena ia ingin memastikan sahabatnya tidak marah",
+          "Takut-menghindar, karena marah dan takut muncul bersamaan",
+          "Menghindar, karena ia menghapus pesan dan menahan perasaannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Ingin meluapkan emosi sekaligus memohon agar tidak ditinggalkan adalah ciri kecenderungan takut-menghindar. Kecenderungan cemas juga takut ditinggalkan, sedangkan di sini amarah hadir bersama rasa takut itu.",
+        "evidence_quote": "ingin meluapkan emosi tetapi juga ingin memohon agar tidak ditinggalkan. (Kecenderungan **Takut-Menghindar**)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pesan mereka sama-sama belum dibalas, dan keduanya tidak mengirim pesan lagi. Orang pertama menunggu biasa saja. Orang kedua mematikan notifikasi sambil berkata, \"Aku tidak butuh dia.\" Apa yang membedakan orang kedua?",
+        "options": [
+          "Ia lebih percaya bahwa pesannya nanti akan dibalas oleh temannya",
+          "Ia sudah menerima keadaan sehingga pesannya tidak penting lagi",
+          "Ia memberi ruang yang lebih luas supaya temannya tidak terbebani",
+          "Ia melindungi diri dengan meyakinkan dirinya bahwa ia tak peduli"
+        ],
+        "answer_index": 3,
+        "explanation": "Dari luar keduanya sama-sama diam. Orang pertama menganggap temannya mungkin sibuk, sesuai kecenderungan aman. Orang kedua berpura-pura acuh, sesuai kecenderungan menghindar, sehingga ketenangannya berbeda dari penerimaan.",
+        "evidence_quote": "Berpura-pura acuh tak acuh, sengaja mematikan notifikasi, dan meyakinkan diri sendiri bahwa kamu tidak membutuhkan mereka.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pada dua sumbu Model Kerja Internal, seseorang mula-mula berada di kuadran takut-menghindar. Kini ia memandang orang lain secara positif, sedangkan pandangannya tentang diri sendiri masih negatif. Ke kuadran mana posisinya bergeser?",
+        "options": [
+          "Aman",
+          "Tetap takut-menghindar",
+          "Menghindar",
+          "Cemas"
+        ],
+        "answer_index": 3,
+        "explanation": "Hanya satu dari dua sumbunya yang berubah: citra orang lain menjadi positif, citra diri tetap negatif. Kombinasi itu terletak di kuadran cemas. Kuadran aman memerlukan citra diri yang positif juga.",
+        "evidence_quote": "**Citra Diri Negatif + Citra Orang Lain Positif** = **Cemas (Anxious)**",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang ingin mengenali kecenderungan kelekatannya, lalu ia hanya mengamati dirinya selama liburan yang santai bersama teman. Mengapa pengamatannya mungkin kurang lengkap?",
+        "options": [
+          "Kecenderungan itu lebih mudah tampak saat ia sedang sendirian",
+          "Kecenderungan itu lebih mudah tampak di mata orang terdekatnya",
+          "Kecenderungan itu lebih mudah tampak saat emosinya tertekan",
+          "Kecenderungan itu lebih mudah tampak di awal hubungan yang baru"
+        ],
+        "answer_index": 2,
+        "explanation": "Gaya kelekatan paling mudah terlihat di bawah tekanan emosional, misalnya ketika pesan penting lama tidak dibalas. Dalam suasana santai, respons otomatis untuk melindungi diri bisa jadi belum terpancing.",
+        "evidence_quote": "Gaya kelekatan paling mudah terlihat saat kamu berada di bawah tekanan emosional.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menulis di jurnalnya, \"Dengan sahabat lama, teman kos, dan pacarku, ujungnya aku merasa ruangku dibatasi.\" Bahan refleksi apa yang ia temukan?",
+        "options": [
+          "Gambaran hubungannya dengan orang tua dulu",
+          "Bukti bahwa ia salah memilih orang terdekat",
+          "Pola masalah yang berulang di berbagai hubungan",
+          "Caranya menenangkan diri saat merasa kewalahan"
+        ],
+        "answer_index": 2,
+        "explanation": "Orangnya berbeda-beda dan keluhannya serupa, jadi yang layak diamati adalah pola yang berulang. Jurnal ini dipakai untuk memahami diri dengan jujur, dan catatannya belum membuktikan siapa yang keliru.",
+        "evidence_quote": "Masalah apa yang terus-menerus muncul dalam hubungan romantis atau persahabatanmu?",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang desainer merasa hancur setiap kali hasilnya dikritik, lalu lembur berlebihan. Jika ini dibaca sebagai kecenderungan cemas, apa yang terjadi di baliknya?",
+        "options": [
+          "Kritik terasa sebagai bahan belajar, lalu ia berlatih keras",
+          "Kritik terasa sebagai penolakan, lalu ia mengejar pengakuan",
+          "Kritik terasa sebagai campur tangan, lalu ia menjaga jarak",
+          "Kritik terasa sebagai tantangan, lalu ia menaikkan targetnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebutuhan akan validasi luar membuat kritik terasa seperti penolakan, dan kerja berlebihan menjadi cara membuktikan diri. Dari luar lemburnya mirip semangat belajar, sedangkan rasa hancur itu menunjukkan dorongan yang berbeda.",
+        "evidence_quote": "Kritik baginya terasa seperti penolakan, memicu ketakutan mendalam akan ketidakmampuan diri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang umumnya nyaman dekat dengan orang lain, tetapi selalu ingin menyendiri setiap kali membahas soal uang. Kesimpulan mana yang paling sesuai?",
+        "options": [
+          "Ia dominan aman dengan sisi menghindar pada situasi tertentu",
+          "Ia belum memiliki gaya yang tetap sehingga sulit dikenali",
+          "Ia menghindar, dan rasa nyamannya selama ini hanya tampilan",
+          "Ia takut-menghindar karena menunjukkan dua pola berlawanan"
+        ],
+        "answer_index": 0,
+        "explanation": "Gaya kelekatan adalah spektrum dengan batas yang lentur, jadi seseorang bisa dominan aman dan tetap menarik diri dalam konflik tertentu. Dua perilaku berbeda belum berarti takut-menghindar, yang ditandai citra negatif tentang diri dan orang lain.",
+        "evidence_quote": "Kamu bisa saja merasa dominan aman, tetapi tetap memiliki kecenderungan menghindar dalam situasi konflik tertentu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah mengenali kecenderungan menghindarnya, seseorang berkata, \"Berarti aku memang orang yang dingin.\" Cara pandang mana yang lebih tepat?",
+        "options": [
+          "Pola itu dulu melindunginya, dan kini bisa ditinjau lagi manfaatnya",
+          "Pola itu sudah menjadi sifatnya, dan kini tinggal belajar menerimanya",
+          "Pola itu muncul karena pasangannya, dan kini bergantung pada sikap mereka",
+          "Pola itu berasal dari pengasuhnya, dan kini merekalah yang perlu berubah"
+        ],
+        "answer_index": 0,
+        "explanation": "Gaya kelekatan adalah strategi bertahan hidup yang dibangun saat kecil. Setelah dewasa, kamu bisa menilai apakah strategi itu masih membantu. Menerima diri memang baik, sedangkan menganggapnya sifat tetap menutup peluang untuk berubah.",
+        "evidence_quote": "kamu memiliki kendali untuk mengevaluasi apakah strategi lama ini masih membantu atau justru menghalangi kebahagiaanmu.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_proses-penyembuhan-dan-transformasi.html": [
+      {
+        "question": "Seorang teman berkata, \"Percuma memulihkan diri, masa kecilku tidak bisa diulang.\" Apa yang sebenarnya menjadi sasaran penyembuhan kelekatan?",
+        "options": [
+          "Pengaruh masa lalu itu terhadap hidupnya sekarang",
+          "Lingkungan sekarang supaya pemicunya berkurang",
+          "Pengakuan dari orang yang dulu mengasuhnya",
+          "Ingatan tentang masa lalu itu supaya lebih samar"
+        ],
+        "answer_index": 0,
+        "explanation": "Masa lalu memang tidak bisa diputar kembali, jadi yang diubah adalah cara peristiwa itu memengaruhi kehidupan saat ini. Ingatannya boleh tetap ada, dan penyembuhan tidak perlu menunggu pengakuan orang lain.",
+        "evidence_quote": "penyembuhan kelekatan berfokus mengubah cara peristiwa masa lalu tersebut memengaruhi kehidupanmu saat ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang selalu berusaha menyenangkan orang lain agar tampak baik-baik saja, lalu goyah setiap kali hubungannya bermasalah. Bagaimana perumpamaan rumah tua menggambarkannya?",
+        "options": [
+          "Gerbangnya terlalu terbuka, sedangkan pagarnya sudah kokoh",
+          "Badainya terlalu kencang, sedangkan bangunannya sudah kokoh",
+          "Fondasinya sudah diperkuat, sedangkan dindingnya masih kusam",
+          "Dindingnya dicat ulang, sedangkan fondasinya belum diperiksa"
+        ],
+        "answer_index": 3,
+        "explanation": "Selalu menyenangkan orang lain diibaratkan mengecat dinding: tampak rapi, sedangkan retakan di dasar tetap ada. Penyembuhan berarti memeriksa dan memperkuat fondasinya. Untuk luka berat seperti trauma, lakukan itu bersama psikolog.",
+        "evidence_quote": "tetapi retakan di fondasi akan tetap membuat bangunan itu goyah saat badai datang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang gugup sebelum bertemu keluarga pasangannya. Ucapan mana kepada diri sendiri yang paling mencerminkan validasi emosi dalam reparenting?",
+        "options": [
+          "Wajar kalau aku takut sekarang, aku akan menemani diriku",
+          "Tenang saja, sebenarnya tidak ada yang perlu kutakutkan",
+          "Nanti rasa takut ini hilang, aku pikirkan hal lain dulu",
+          "Aku pasti bisa kuat, orang lain juga pernah melewatinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Memvalidasi berarti mengakui rasa takut itu wajar dan tetap menemani diri sendiri. Kalimat penyemangat yang meniadakan rasa takut terdengar ramah, padahal emosinya sendiri dilewati.",
+        "evidence_quote": "Alih-alih mengabaikan rasa takut atau cemas, cobalah berbicara ramah pada diri sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pikiran otomatis seseorang: \"Temanku makan siang tanpa mengajakku, dia pasti tidak suka padaku.\" Kalimat mana yang berfungsi sebagai bukti penantang?",
+        "options": [
+          "Lain kali aku yang akan mengajaknya makan lebih dulu",
+          "Aku juga lebih nyaman makan siang sendirian hari ini",
+          "Diajak makan atau tidak, nilai diriku tidak berubah",
+          "Kemarin ia mengajakku pulang bersama dan mengobrol lama"
+        ],
+        "answer_index": 3,
+        "explanation": "Bukti penantang adalah fakta yang bertentangan dengan pikiran otomatis. Kalimat tentang nilai diri adalah narasi baru, yaitu hasil yang disusun setelah buktinya ditimbang.",
+        "evidence_quote": "**Bukti Penantang**: *\"Dia sedang sibuk bekerja siang ini.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Mengapa batasan yang sehat digambarkan sebagai pagar dengan gerbang yang bisa dikunci?",
+        "options": [
+          "Kamu bisa menjauhkan orang lain supaya tidak terluka lagi",
+          "Kamu bisa menyerahkan kuncinya kepada orang yang kamu percaya",
+          "Kamu tetap bisa menerima orang dengan aturan yang kamu tentukan",
+          "Kamu bisa membuka diri penuh kepada orang yang sudah dekat"
+        ],
+        "answer_index": 2,
+        "explanation": "Gerbang memungkinkan orang masuk, dan kuncinya ada padamu: siapa, kapan, dan perilaku apa yang boleh. Batasan menjaga dirimu tetap utuh tanpa harus menjauhkan orang lain, dan kendalinya tetap kamu pegang sekalipun kepada orang dekat.",
+        "evidence_quote": "Kamu memegang kunci tersebut untuk menentukan siapa yang boleh bertamu, kapan mereka bisa berkunjung",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang tahu ia merasa tidak dihargai saat motornya dipakai tanpa izin. Ia sudah tiga kali mengatakannya dengan jelas kepada teman kosnya, dan kejadiannya terus berulang. Prinsip batasan mana yang belum ia jalankan?",
+        "options": [
+          "Memahami alasan temannya sebelum menegur sekali lagi",
+          "Mengenali hal yang membuatnya merasa tidak dihargai",
+          "Menegakkan konsekuensi ketika batas itu dilanggar",
+          "Menyampaikan keinginannya dengan kalimat yang lugas"
+        ],
+        "answer_index": 2,
+        "explanation": "Ia sudah mengenali batasnya dan sudah menyampaikannya dengan jelas. Tanpa konsekuensi nyata, batas itu hanya menjadi saran yang mudah diabaikan. Mengulang teguran yang sama belum menambahkan bagian yang kurang.",
+        "evidence_quote": "Batasan yang tidak disertai dengan konsekuensi nyata hanyalah sebatas saran yang mudah diabaikan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah menolak menggantikan jadwal temannya, seseorang merasa bersalah sepanjang hari. Dalam pembahasan tentang batasan yang sehat, bagaimana rasa bersalah seperti ini dijelaskan?",
+        "options": [
+          "Tanda bahwa batas yang ia pasang terlalu ketat bagi temannya",
+          "Isyarat bahwa penolakannya melukai dan sebaiknya ditarik lagi",
+          "Akibat dari cara menolak yang belum cukup lugas disampaikan",
+          "Sisa kebiasaan mengalah demi menjaga hubungan tetap rukun"
+        ],
+        "answer_index": 3,
+        "explanation": "Rasa bersalah saat menolak dapat dibaca sebagai sisa pola lama, ketika kenyamanan sendiri dikesampingkan demi keharmonisan. Karena itu, munculnya rasa bersalah belum menunjukkan bahwa batasnya keliru.",
+        "evidence_quote": "ketika kamu merasa harus selalu mengalah dan mengabaikan kenyamanan pribadi demi mempertahankan keharmonisan hubungan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Teknik grounding 5-4-3-2-1 mengajakmu mengamati benda, tekstur, suara, aroma, dan rasa di sekitarmu. Bagaimana cara kerjanya saat kamu terpicu?",
+        "options": [
+          "Perhatian kembali ke saat ini, dan otak menerima sinyal aman",
+          "Perhatian menelusuri kenangan, dan sumber takutnya ditemukan",
+          "Perhatian terbagi ke banyak hal, dan emosinya bisa ditahan",
+          "Perhatian lepas dari tubuh, dan ketegangannya tidak terasa lagi"
+        ],
+        "answer_index": 0,
+        "explanation": "Kelima indra membawa kesadaran ke momen sekarang, sehingga amigdala mendapat sinyal bahwa ancaman lama tidak sedang terjadi. Teknik ini bekerja lewat tubuh, jadi perhatiannya tetap pada sensasi yang kamu rasakan. Jika kamu sering terpicu atau sulit tenang kembali, bicarakan dengan psikolog.",
+        "evidence_quote": "Latihan sederhana ini mengirimkan sinyal penenang ke amigdala (bagian otak yang memproses rasa takut)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dada seseorang berdebar saat pasangannya pamit menginap di rumah orang tuanya. Ia ingin mengusulkan telepon singkat pada malam hari. Langkah mana yang sebaiknya mendahului usulan itu?",
+        "options": [
+          "Menyibukkan diri dengan hobi sampai rasa takutnya lewat",
+          "Mengenali asal rasa takutnya, lalu menenangkan tubuhnya",
+          "Menunggu sampai pasangannya melihat bahwa ia gelisah",
+          "Menanyakan apakah pasangannya masih menyayanginya"
+        ],
+        "answer_index": 1,
+        "explanation": "Urutannya: mengambil jeda, mengenali akar rasa takut, menenangkan diri, baru berdiskusi terbuka. Hobi memang termasuk dalam prosesnya, dan tempatnya setelah perasaannya dibicarakan.",
+        "evidence_quote": "Ia menarik napas dalam-dalam beberapa kali untuk menenangkan sistem sarafnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah setahun berlatih, seseorang kembali mengirim pesan beruntun ketika panik, lalu menyadarinya sejam kemudian. Bagaimana kejadian ini sebaiknya dibaca?",
+        "options": [
+          "Tanda ia kembali ke titik awal, dan latihannya perlu diulang",
+          "Tanda kesadarannya tumbuh, walau reaksi lama masih muncul",
+          "Tanda ia belum pulih, karena orang pulih tidak lagi merasa cemas",
+          "Tanda latihannya sudah cukup, karena ia kini cepat menyadarinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Penyembuhan berliku, dan jatuh ke reaksi lama sesekali itu wajar. Orang yang sudah pulih pun masih bisa cemas, bedanya ia punya pemahaman dan alat untuk mengelolanya. Yang dibangun adalah kesadaran yang terus tumbuh, tanpa menuntut kesempurnaan.",
+        "evidence_quote": "Adakalanya kamu mungkin tidak sengaja terjatuh kembali ke pola reaksi yang lama. Hal itu wajar.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/12_mencapai-kelekatan-aman-yang-diperoleh.html": [
+      {
+        "question": "Seni kintsugi memperbaiki keramik pecah dengan pernis dan bubuk emas. Kalimat mana yang paling sejalan dengan perumpamaan itu tentang orang yang mencapai Earned Security?",
+        "options": [
+          "Lukanya tetap terlihat, dan kini menandai ketangguhannya",
+          "Lukanya tertutup rapi, dan kini tidak tampak dari luar",
+          "Lukanya sudah hilang, dan kini ia seperti belum pernah terluka",
+          "Lukanya masih rapuh, dan kini dijaga agar tidak tersentuh"
+        ],
+        "answer_index": 0,
+        "explanation": "Garis emas pada kintsugi menonjolkan retakan, jadi luka masa lalu tetap diakui dan maknanya berubah menjadi ketangguhan. Menutupi atau menghapus luka justru berlawanan dengan perumpamaan ini.",
+        "evidence_quote": "Retakan atau luka masa lalu itu tetap ada, tetapi tidak lagi mendefinisikan kerapuhan; ia justru menjadi simbol ketangguhan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Masa kecil orang pertama nyaris tanpa masalah, tetapi kisahnya saling bertentangan. Masa kecil orang kedua berat, dan ia menceritakannya dengan runtut dan jujur. Menurut temuan Mary Main, siapa yang lebih mungkin mencapai kelekatan aman?",
+        "options": [
+          "Orang kedua, karena cara ia menuturkan kisah hidupnya",
+          "Orang kedua, karena kesulitan melatih ketangguhannya",
+          "Orang pertama, karena masa kecilnya lebih mendukung",
+          "Keduanya setara, karena masa kecil sudah lama berlalu"
+        ],
+        "answer_index": 0,
+        "explanation": "Temuan itu menunjukkan bahwa kisah hidup yang koheren lebih membedakan kelekatan aman daripada seberapa sempurna masa kecilnya. Kesulitan itu sendiri tidak dianggap menguntungkan: yang menentukan adalah cara memahaminya.",
+        "evidence_quote": "lebih membedakan orang dewasa yang mencapai kelekatan aman daripada tingkat \"kesempurnaan\" masa kecil mereka.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Empat orang menceritakan masa kecil mereka. Kisah mana yang paling menunjukkan narasi koheren?",
+        "options": [
+          "Ibu bekerja jauh, aku sering sepi, tetapi masa kecilku indah tanpa kekurangan",
+          "Ibu bekerja jauh, aku sering sepi, dan aku paham itu memengaruhiku",
+          "Ibu selalu ada untukku, walau waktu kecil aku lama tinggal bersama tetangga",
+          "Ibu hebat dan kami dekat, soal ia pergi lama tidak perlu dibahas lagi"
+        ],
+        "answer_index": 1,
+        "explanation": "Narasi koheren menjelaskan pengalaman menyenangkan dan menyakitkan secara logis, jujur, dan terintegrasi. Kisah yang serba indah tetapi bertentangan dengan isinya sendiri bisa menandakan penyangkalan atau pemutusan emosi. Belum siap membahas masa kecil tidak sama dengan itu.",
+        "evidence_quote": "Ini adalah kemampuan menjelaskan pengalaman masa lalu (baik yang menyenangkan maupun yang menyakitkan) dengan cara yang logis, jujur, dan terintegrasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ajakan bertemu ditolak pasangannya. Pikiran mana yang menunjukkan metakognisi?",
+        "options": [
+          "Aku tanyakan alasannya sekarang, mungkin pikiranku berhenti berputar",
+          "Rasa terancam ini mungkin dari luka lamaku, belum tentu dari sikapnya",
+          "Dia mungkin menolak karena lelah, jadi aku tidak perlu merasa sedih",
+          "Aku diam dulu saja, mungkin dia akan sadar bahwa aku sedang terluka"
+        ],
+        "answer_index": 1,
+        "explanation": "Metakognisi berarti mengamati cara berpikirmu sendiri, termasuk menyadari bahwa pemicu lama mungkin sedang aktif. Menebak alasan pasangan masih tertuju pada pasangan. Kalau pasangan memang sering menyakiti atau mengancammu, percayai rasa takutmu, utamakan keselamatan, dan cari bantuan profesional.",
+        "evidence_quote": "Situasi ini memicu ingatan akan pengabaian di masa lalu, dan itulah yang membuat saya merasa terancam.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang yang sedang tidak punya pasangan mengira pilar hubungan korektif tertutup baginya. Apa yang ia lewatkan?",
+        "options": [
+          "Kesadaran diri yang kuat bisa menggantikan hubungan korektif",
+          "Hubungan korektif bisa menyusul setelah ia merasa sepenuhnya aman",
+          "Mengenang hubungan lama yang baik memberi pengalaman yang setara",
+          "Sahabat atau mentor yang konsisten juga bisa memberi model baru"
+        ],
+        "answer_index": 3,
+        "explanation": "Pengalaman korektif bisa datang dari pasangan bergaya aman, mentor, atau sahabat yang suportif. Kesadaran diri adalah pilar tersendiri yang berjalan bersama hubungan korektif dan terapi, jadi perannya tidak saling menggantikan.",
+        "evidence_quote": "Kehadiran sosok yang konsisten dan suportif memberikan model baru mengenai cara kerja hubungan yang sehat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap kali dipuji pasangannya, seseorang berpikir, \"Dia hanya belum tahu betapa buruknya aku.\" Bagian mana dari kerja terapi yang paling langsung menyasar pikiran itu?",
+        "options": [
+          "Melatih regulasi emosi untuk keseharian",
+          "Menantang keyakinan inti yang negatif",
+          "Menjadikan terapis pangkalan aman sementara",
+          "Merasakan kembali emosi yang ditekan"
+        ],
+        "answer_index": 1,
+        "explanation": "Pikiran itu bertumpu pada keyakinan inti yang negatif, seperti anggapan bahwa diri tidak layak dicintai, dan terapi membantu mulai menantangnya. Emosi terpendam dan regulasi emosi juga dikerjakan di sana. Jika keyakinan seperti ini mengganggumu, bicarakan dengan psikolog.",
+        "evidence_quote": "Mulai menantang keyakinan inti yang negatif, seperti anggapan bahwa diri tidak layak dicintai.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah sebulan berlatih, reaksi panik yang lama masih muncul lebih dulu daripada respons yang baru. Bagaimana perumpamaan jalan tol dan jalan setapak menjelaskannya?",
+        "options": [
+          "Jalan lama sudah lebar, jalan baru perlu lebih sering dilewati",
+          "Jalan lama perlu ditutup dulu, baru jalan baru bisa dirintis",
+          "Jalan baru sudah jadi, hanya saja letaknya jauh dari jalan lama",
+          "Jalan baru belum bisa dibuat, sebab jalan lama telanjur mengeras"
+        ],
+        "answer_index": 0,
+        "explanation": "Jalur yang terbentuk puluhan tahun seperti jalan tol yang lebar, sedangkan jalur baru dimulai sebagai jalan setapak. Jalur baru dirintis selagi yang lama masih ada, lalu menguat lewat latihan konsisten dan hubungan yang sehat.",
+        "evidence_quote": "Semakin sering dilewati, jalan setapak ini lama-kelamaan akan menjadi jalan utama yang baru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang terpicu dan ingin mendiamkan semua orang. Kalimat mana yang paling mengikuti latihan menamai perasaan?",
+        "options": [
+          "Aku kesal dan itu sah, jadi wajar kalau mereka kudiamkan hari ini",
+          "Aku kesal, tetapi perasaan ini kutunda dulu sampai pikiranku jernih",
+          "Aku kesal dan itu sah, tetapi mendiamkan mereka mungkin tidak membantu",
+          "Aku kesal, tetapi perasaan ini tidak membantu dan perlu kuganti"
+        ],
+        "answer_index": 2,
+        "explanation": "Latihan ini punya dua bagian: perasaannya diakui sah, lalu reaksi otomatisnya dipertanyakan. Mengganti atau menunda perasaan melewatkan pengakuan itu, sedangkan membenarkan diam melewatkan bagian kedua.",
+        "evidence_quote": "dan perasaan ini valid, tetapi reaksi otomatis [Reaksi] mungkin tidak membantu untuk saat ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sahabatnya sedang sulit dan sering menelepon larut malam. Sikap mana yang paling mencerminkan ciri orang Earned Secure?",
+        "options": [
+          "Mendampingi sahabatnya dan menyimpan rasa lelahnya sendiri",
+          "Mendampingi sahabatnya lewat pesan tanpa menjelaskan alasannya",
+          "Mendampingi sahabatnya sampai masalahnya selesai seluruhnya",
+          "Mendampingi sahabatnya dan menyampaikan jam yang ia sanggupi"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang Earned Secure mampu memberi dukungan tulus tanpa mengorbankan dirinya, dan terbuka soal kebutuhan serta batasannya. Menyimpan rasa lelah tampak seperti kebaikan, padahal batasnya jadi tidak tersampaikan.",
+        "evidence_quote": "Mampu memberikan dukungan tulus bagi orang lain tanpa mengorbankan jati diri sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu gagal dalam ujian yang lama ia persiapkan. Tanggapan mana yang sudah melangkah dari simpati ke empati?",
+        "options": [
+          "Aku juga pernah gagal, waktu itu aku langsung mendaftar lagi",
+          "Aku kasihan sekali padamu, semoga nasibmu lebih baik tahun depan",
+          "Aku coba bayangkan rasanya, pasti berat setelah usaha selama itu",
+          "Aku yakin kamu akan bangkit, tahun depan kesempatannya masih ada"
+        ],
+        "answer_index": 2,
+        "explanation": "Empati berusaha ikut merasakan apa yang dialami orang lain, sedangkan simpati berhenti pada rasa kasihan. Penyemangat atau kisah tentang diri sendiri bisa bermaksud baik, hanya saja belum menyentuh apa yang sedang ia rasakan.",
+        "evidence_quote": "Simpati adalah merasa kasihan pada seseorang, sedangkan empati adalah usaha untuk ikut merasakan apa yang sedang mereka alami.",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

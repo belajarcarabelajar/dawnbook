@@ -1,0 +1,1589 @@
+{
+  "book": "arsitektur-kernel-linux",
+  "chapters": {
+    "content/01_pengantar-arsitektur-kernel-linux.html": [
+      {
+        "question": "Dua aplikasi berjalan bersamaan, lalu data yang sedang diolah salah satunya mendadak tertimpa data yang lain. Tugas kernel mana yang gagal dijalankan?",
+        "options": [
+          "Penataan struktur penyimpanan file di disk",
+          "Penerjemahan instruksi untuk komponen fisik",
+          "Pembagian waktu eksekusi CPU untuk tiap proses",
+          "Pengalokasian ruang RAM untuk tiap aplikasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Data dua aplikasi tidak saling menimpa karena kernel mengalokasikan ruang RAM dengan presisi. Pembagian waktu CPU mengatur giliran jalan, sedangkan letak data di memori adalah urusan memory management.",
+        "evidence_quote": "Mengalokasikan ruang RAM dengan presisi agar data satu aplikasi tidak menimpa data aplikasi lainnya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Semua aplikasi di laptopmu sudah ditutup, tetapi laptopnya masih menyala. Apa yang terjadi pada kernel?",
+        "options": [
+          "Tetap berjalan di memori sampai laptop dimatikan",
+          "Berhenti, lalu dimuat lagi saat ada system call berikutnya",
+          "Dikeluarkan dari memori sampai ada aplikasi yang dibuka",
+          "Berpindah ke user space karena tidak ada yang dilayani"
+        ],
+        "answer_index": 0,
+        "explanation": "Kernel dimuat ke memori saat booting dan bertahan di latar belakang hingga sistem dimatikan. Aplikasi boleh datang dan pergi, sedangkan pengelola CPU, memori, dan perangkat keras tetap diperlukan selama komputer menyala.",
+        "evidence_quote": "tetap berjalan di latar belakang hingga sistem dimatikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menjalankan cat pada file yang tidak boleh kamu baca. Di titik mana permintaan itu dihentikan?",
+        "options": [
+          "Di driver, setelah sektor fisik dibaca dan sebelum datanya disalin",
+          "Di library, saat fungsi open() baru dipanggil oleh cat",
+          "Di kernel, sebelum driver penyimpanan diminta mengambil data",
+          "Di aplikasi cat, setelah data tiba di memorinya"
+        ],
+        "answer_index": 2,
+        "explanation": "Permintaan sampai dulu ke kernel lewat system call, lalu kernel memeriksa hak akses. Driver baru diminta bekerja jika izinnya ada, jadi data di disk belum tersentuh saat permintaan ditolak.",
+        "evidence_quote": "Jika diizinkan, kernel meminta *device driver* penyimpanan untuk mengambil data dari sektor fisik hard drive atau SSD.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Isi sebuah file sudah diambil driver dari media penyimpanan, tetapi aplikasi yang memintanya belum bisa mengolahnya. Langkah apa yang masih kurang?",
+        "options": [
+          "Kernel memeriksa apakah aplikasi boleh membaca file itu",
+          "Kernel menyalin data itu ke memori milik aplikasi",
+          "Aplikasi mengambil sendiri data itu dari kernel space",
+          "Library mengirim system call kedua ke driver penyimpanan"
+        ],
+        "answer_index": 1,
+        "explanation": "Data dari driver masih berada di kernel space, wilayah yang tidak bisa dijangkau aplikasi biasa. Kernel harus menyalinnya dulu ke user space. Pemeriksaan izin sudah lewat, sebab itu terjadi sebelum driver bekerja.",
+        "evidence_quote": "Data yang diperoleh akan disalin dari kernel space ke alokasi memori milik aplikasi `cat` di user space.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemutar musikmu tiba-tiba crash, tetapi terminal dan peramban tetap berjalan normal. Apa yang membuat kerusakannya tidak menjalar ke kernel?",
+        "options": [
+          "Pemutar musik menyerahkan pekerjaannya ke glibc sebelum gagal",
+          "Pemutar musik tidak punya akses langsung ke memori inti",
+          "Pemutar musik hanya boleh membaca memori inti tanpa mengubahnya",
+          "Kernel memberi pemutar musik jatah waktu CPU yang lebih sedikit"
+        ],
+        "answer_index": 1,
+        "explanation": "Aplikasi di user space dibatasi dari memori inti dan instruksi sensitif CPU, jadi kesalahannya tertahan di wilayahnya sendiri. Pembagian waktu CPU mengatur giliran dan tidak melindungi memori kernel.",
+        "evidence_quote": "aplikasi biasa tidak diberi akses langsung ke memori inti atau instruksi sensitif CPU",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang programmer ingin membuat aplikasi biasa yang mengirim instruksi langsung ke hard disk tanpa melewati system call. Mengapa rancangan ini tidak cocok dengan arsitektur Linux?",
+        "options": [
+          "Aplikasi berjalan di Ring 3, sedangkan glibc memegang akses penuh di Ring 0",
+          "Aplikasi berjalan di Ring 0, sedangkan driver hard disk berjalan di Ring 3",
+          "Aplikasi berjalan di Ring 3, sedangkan akses penuh ke perangkat ada di Ring 0",
+          "Hard disk hanya menerima instruksi yang disusun oleh library glibc"
+        ],
+        "answer_index": 2,
+        "explanation": "Aplikasi biasa dibatasi pada mode pengguna (Ring 3), sehingga perangkat keras hanya bisa dicapai lewat system call. Mode istimewa (Ring 0) adalah tempat kernel bekerja.",
+        "evidence_quote": "Kernel berjalan dalam mode istimewa (*privileged mode* atau Ring 0), sedangkan aplikasi biasa dibatasi pada mode pengguna",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sejak 1992 kernel Linux memakai lisensi GPL. Apa artinya bagi programmer yang ingin membuat versi kernelnya sendiri?",
+        "options": [
+          "Ia boleh mengubah kodenya dan membagikan hasilnya",
+          "Ia boleh membaca kodenya, tetapi perubahan perlu izin Linus",
+          "Ia boleh membagikan kodenya selama isinya tetap asli",
+          "Ia boleh mengubah kodenya selama hasilnya dipakai sendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "GPL membebaskan siapa saja untuk membaca, memodifikasi, dan mendistribusikan ulang kode sumber. Ketiga kebebasan itu berlaku bersama, jadi mengubah lalu membagikan hasilnya termasuk di dalamnya.",
+        "evidence_quote": "Lisensi ini membebaskan siapa saja untuk membaca, memodifikasi, dan mendistribusikan ulang kode sumber.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gambaran mana yang cocok dengan kelahiran Linux?",
+        "options": [
+          "Proyek komunitas global yang kemudian dipimpin Linus",
+          "Proyek kampus untuk memperluas Minix sebagai alat ajar",
+          "Proyek profesional yang dirancang untuk menyaingi GNU",
+          "Proyek hobi mahasiswa yang kurang puas dengan Minix"
+        ],
+        "answer_index": 3,
+        "explanation": "Linus Torvalds memulainya pada 1991 karena tidak puas dengan Minix, dan ia sendiri menyebutnya sekadar hobi yang tidak akan sebesar GNU. Komunitas global tumbuh setelah proyek itu berjalan.",
+        "evidence_quote": "merasa tidak puas dengan Minix (sistem UNIX sederhana untuk pendidikan)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kejadian mana yang menunjukkan peran kernel sebagai lapisan abstraksi?",
+        "options": [
+          "Aplikasi obrolan ditolak saat membuka file yang tidak diizinkan",
+          "Aplikasi obrolan mengirim pesan tanpa mengatur sinyal di kartu jaringan",
+          "Aplikasi obrolan tertutup sendiri tanpa mengganggu aplikasi lain",
+          "Aplikasi obrolan dan pemutar video bergantian memakai CPU dengan adil"
+        ],
+        "answer_index": 1,
+        "explanation": "Abstraksi berarti kerumitan perangkat keras disembunyikan, jadi pengembang cukup mengajukan permintaan. Tiga kejadian lainnya juga melibatkan kernel, tetapi menunjukkan isolasi, pembagian waktu CPU, dan pemeriksaan hak akses.",
+        "evidence_quote": "Menyembunyikan kompleksitas perangkat keras fisik agar para pengembang aplikasi tidak perlu pusing",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi memanggil fungsi read() dari glibc. Di mana posisi glibc dalam perjalanan permintaan itu?",
+        "options": [
+          "Setelah kernel dan sebelum perangkat keras",
+          "Setelah perangkat keras dan sebelum aplikasi",
+          "Setelah aplikasi dan sebelum system call",
+          "Setelah system call dan sebelum kernel"
+        ],
+        "answer_index": 2,
+        "explanation": "Urutannya adalah aplikasi, library (glibc), system call, kernel, lalu perangkat keras. Jadi glibc menerima panggilan dari aplikasi lebih dulu, dan permintaannya baru masuk ke kernel lewat system call.",
+        "evidence_quote": "Aplikasi (user space) $\\rightarrow$ Library (glibc) $\\rightarrow$ *System Call* $\\rightarrow$ Kernel $\\rightarrow$ Perangkat Keras",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_struktur-monolitik-dan-filosofi-desain.html": [
+      {
+        "question": "Penjadwal proses di kernel Linux memerlukan data dari bagian manajemen memori. Bagaimana data itu diperoleh?",
+        "options": [
+          "Dengan memanggil fungsinya langsung di ruang alamat yang sama",
+          "Dengan mengirim pesan ke layanan memori di user space",
+          "Dengan meminta salinan data ke ruang alamatnya sendiri",
+          "Dengan mengajukan system call seperti yang dilakukan aplikasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Semua komponen kernel monolitik berbagi satu ruang alamat, jadi satu bagian bisa memanggil bagian lain tanpa perantara. Bertukar pesan antarruang adalah cara kerja mikrokernel.",
+        "evidence_quote": "Seluruh komponen kernel berbagi ruang alamat memori yang sama tanpa pemisah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Driver kartu suara mengalami kesalahan fatal di komputer Linux dan di komputer bermikrokernel. Akibat mana yang paling mungkin?",
+        "options": [
+          "Mikrokernel bisa mengalami kernel panic, sedangkan Linux umumnya tetap jalan",
+          "Keduanya bisa tumbang, sebab driver sama-sama ada di kernel space",
+          "Linux bisa mengalami kernel panic, sedangkan mikrokernel umumnya tetap jalan",
+          "Keduanya umumnya tetap jalan, sebab driver terpisah dari inti kernel"
+        ],
+        "answer_index": 2,
+        "explanation": "Di Linux, driver berada satu ruang dengan inti kernel, sehingga satu modul yang gagal dapat menjatuhkan sistem. Di mikrokernel, sebagian besar layanan ada di user space, jadi kegagalannya lebih terisolasi.",
+        "evidence_quote": "| **Stabilitas** | Satu modul yang gagal dapat memicu *kernel panic*. | Jika satu layanan gagal, sistem secara umum tetap dapat berjalan. |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mikrokernel menaruh sebagian besar layanannya di user space. Harga apa yang dibayar untuk rancangan ini?",
+        "options": [
+          "Kerja sama antarlayanan lebih lambat karena harus bertukar pesan",
+          "Kernel intinya membesar karena harus mengawasi lebih banyak layanan",
+          "Kegagalan satu layanan lebih mudah menjatuhkan layanan yang lain",
+          "Layanan berbagi satu ruang alamat sehingga datanya mudah tertimpa"
+        ],
+        "answer_index": 0,
+        "explanation": "Layanan yang terpisah tidak bisa saling memanggil secara langsung, jadi mereka memakai message passing yang menambah waktu. Kernel intinya sendiri justru sangat kecil.",
+        "evidence_quote": "Lebih lambat karena membutuhkan *message passing* antarruang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Modul usb-storage baru dimuat ketika flashdisk dicolokkan. Apa untungnya dibandingkan memasukkan semua driver ke kernel sejak awal?",
+        "options": [
+          "Driver menetap di memori sehingga perangkat lain lebih cepat dikenali",
+          "Driver berjalan di user space sehingga kesalahannya tidak menjalar",
+          "Driver tidak lagi memerlukan akses penuh ke perangkat keras",
+          "Ukuran kernel tidak membengkak oleh driver yang belum dibutuhkan"
+        ],
+        "answer_index": 3,
+        "explanation": "Tanpa modul, berkas kernel harus menyertakan semua driver yang mungkin dibutuhkan. Dengan modul, driver dimuat sesuai kebutuhan dan dapat dilepas lagi untuk menghemat RAM.",
+        "evidence_quote": "ukuran file kernelmu akan membengkak berkali-kali lipat karena harus menyertakan semua driver yang mungkin dibutuhkan!",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Driver Linux berupa modul yang bisa dipasang dan dilepas, jadi Linux itu sebenarnya mikrokernel.\" Di mana letak kelirunya?",
+        "options": [
+          "Modul harus dikompilasi ulang bersama seluruh kernel",
+          "Modul berhubungan dengan kernel lewat message passing",
+          "Modul yang dimuat tetap menjadi bagian dari kernel space",
+          "Modul hanya bisa dipasang sebelum kernel mulai berjalan"
+        ],
+        "answer_index": 2,
+        "explanation": "Modul dimasukkan ke dalam kernel, sehingga hak akses dan ruang alamatnya sama dengan bagian kernel lain. Ciri mikrokernel adalah layanan yang ditempatkan di user space, dan itu berbeda dari kemampuan memuat kode secara dinamis.",
+        "evidence_quote": "LKM merupakan potongan kode yang dapat dimasukkan ke dalam kernel secara dinamis sesuai kebutuhan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Fungsi awal sebuah modul kernel diberi penanda __init. Apa yang terjadi pada fungsi itu setelah modul selesai dimuat?",
+        "options": [
+          "Ia dipindahkan ke user space agar RAM kernel lebih hemat",
+          "Memorinya dibebaskan karena tugasnya sudah selesai",
+          "Ia dijalankan ulang setiap kali perangkatnya dipakai",
+          "Ia menetap di memori untuk dipanggil saat modul dilepas"
+        ],
+        "answer_index": 1,
+        "explanation": "Fungsi bertanda __init hanya diperlukan ketika modul dimuat, jadi memorinya bisa langsung dikembalikan. Pekerjaan saat modul dilepas ditangani fungsi lain yang didaftarkan lewat module_exit.",
+        "evidence_quote": "Setelah eksekusi selesai, memori yang digunakan oleh fungsi ini akan langsung dibebaskan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Modul buatanmu memanggil printk saat dimuat. Di mana kamu bisa membaca pesannya?",
+        "options": [
+          "Di keluaran program yang sedang memakai modul itu",
+          "Di log sistem kernel, lewat perintah dmesg",
+          "Di berkas biner modul, lewat makro MODULE_DESCRIPTION",
+          "Di layar aplikasi, karena printk memanggil printf"
+        ],
+        "answer_index": 1,
+        "explanation": "Fungsi printk mirip printf, tetapi tujuannya berbeda. Pesannya masuk ke log sistem kernel dan bisa dipantau dengan dmesg.",
+        "evidence_quote": "fungsi ini mencetak pesan ke log sistem kernel (bisa dipantau menggunakan perintah `dmesg`)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang peneliti menemukan celah keamanan pada driver kamera di Linux. Mengapa celah sekecil itu bisa membahayakan seluruh sistem?",
+        "options": [
+          "Driver dimuat lebih dulu daripada bagian kernel yang lain",
+          "Driver menyimpan salinan data milik setiap proses yang aktif",
+          "Driver bisa dipanggil langsung oleh aplikasi tanpa lewat kernel",
+          "Driver bekerja dengan hak akses penuh, sama seperti inti kernel"
+        ],
+        "answer_index": 3,
+        "explanation": "Di kernel monolitik, driver tidak dibatasi pada perangkatnya saja. Celah di satu driver dapat membuka jalan ke seluruh sistem karena hak aksesnya penuh.",
+        "evidence_quote": "Celah keamanan pada satu driver perangkat keras dapat mengekspos seluruh sistem secara langsung karena memiliki hak akses penuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim membuat router dengan ruang penyimpanan yang sempit. Langkah mana yang memanfaatkan rancangan modular Linux?",
+        "options": [
+          "Memindahkan driver jaringan ke user space agar kernel mengecil",
+          "Menyatukan semua driver ke dalam satu berkas biner kernel",
+          "Membuang modul yang tidak dipakai dari image kernel",
+          "Memuat semua modul saat router mulai menyala"
+        ],
+        "answer_index": 2,
+        "explanation": "Karena fungsinya terbagi dalam modul, pengembang bisa menyisakan yang diperlukan saja sehingga image kernel menjadi ramping. Memindahkan driver ke user space adalah pendekatan mikrokernel.",
+        "evidence_quote": "Pengembang dapat membuang modul yang tidak digunakan untuk menciptakan image kernel yang sangat ramping",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Container Docker lebih ringan daripada virtualisasi penuh. Dari mana keringanan itu berasal?",
+        "options": [
+          "Hypervisor membagi perangkat keras lebih dulu, jadi kernel tidak terbebani",
+          "Proses diisolasi oleh fitur kernel, jadi hypervisor tidak diperlukan",
+          "Setiap container memuat modul sendiri, jadi proses di dalamnya terpisah",
+          "Setiap container membawa kernel kecil sendiri, jadi mesin virtual lebih ramping"
+        ],
+        "answer_index": 1,
+        "explanation": "Docker memanfaatkan namespaces dan cgroups di kernel untuk mengisolasi proses. Virtualisasi penuh menanggung beban hypervisor, dan beban itulah yang dihindari container.",
+        "evidence_quote": "tanpa perlu menanggung beban overhead hypervisor dari virtualisasi penuh",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_manajemen-proses-dan-task-scheduling.html": [
+      {
+        "question": "Dua task di Linux memakai ruang alamat memori yang sama. Bagaimana kernel memandang keduanya?",
+        "options": [
+          "Sebagai dua proses penuh, sebab tiap task punya memori terpisah",
+          "Sebagai satu task, sebab kernel menghitung per ruang alamat",
+          "Sebagai dua task, dan berbagi memori itulah ciri thread",
+          "Sebagai satu task utama dan satu thread yang tidak dicatat"
+        ],
+        "answer_index": 2,
+        "explanation": "Linux tidak membedakan proses dan thread secara kaku, keduanya dianggap task. Yang membedakan hanyalah apakah mereka berbagi ruang alamat memori.",
+        "evidence_quote": "Perbedaannya hanya terletak pada apakah mereka berbagi ruang alamat memori atau tidak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah proses sudah siap bekerja, tetapi semua CPU sedang dipakai proses lain. Apa status proses yang menunggu giliran itu?",
+        "options": [
+          "TASK_UNINTERRUPTIBLE",
+          "EXIT_ZOMBIE",
+          "TASK_INTERRUPTIBLE",
+          "TASK_RUNNING"
+        ],
+        "answer_index": 3,
+        "explanation": "Nama TASK_RUNNING mencakup dua keadaan, yaitu proses yang sedang dieksekusi dan proses yang siap di antrean. Status tidur dipakai ketika proses menunggu suatu kejadian atau operasi I/O, sedangkan proses ini hanya menunggu CPU.",
+        "evidence_quote": "Proses sedang aktif dieksekusi oleh CPU atau berada di antrean *ready* untuk menunggu giliran.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah proses menunggu disk lambat menyelesaikan penulisan. Kamu mengiriminya sinyal, tetapi ia tidak bereaksi. Penjelasan mana yang paling cocok?",
+        "options": [
+          "Tidurnya tidak bisa diputus oleh sinyal sampai operasi itu selesai",
+          "Ia tidur menunggu input, sehingga sinyal ditahan sampai input datang",
+          "Ia sudah selesai berjalan, sehingga hanya metadatanya yang tersisa",
+          "Ia sedang di antrean siap jalan, sehingga sinyal menunggu giliran CPU"
+        ],
+        "answer_index": 0,
+        "explanation": "Menunggu I/O perangkat keras umumnya membuat proses berstatus TASK_UNINTERRUPTIBLE, yaitu tidur yang tidak dapat diinterupsi sinyal. Tidur menunggu input keyboard berbeda, sebab status itu bisa diinterupsi.",
+        "evidence_quote": "Kondisi tidur yang tidak dapat diinterupsi sinyal, umumnya terjadi ketika proses sedang menunggu operasi I/O dari perangkat keras selesai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah server, banyak proses anak sudah selesai bekerja, tetapi entrinya terus menumpuk di tabel proses. Apa yang belum terjadi?",
+        "options": [
+          "Kernel belum memberi mereka giliran CPU terakhir",
+          "Induknya belum membaca status keluar mereka",
+          "Induknya belum mengirim sinyal berhenti ke mereka",
+          "Operasi I/O yang mereka tunggu belum selesai"
+        ],
+        "answer_index": 1,
+        "explanation": "Proses yang sudah selesai menjadi zombie selama induknya belum membaca exit status. Mereka tidak lagi menunggu CPU atau I/O, dan yang tersisa hanya metadatanya.",
+        "evidence_quote": "metadatanya tetap tertinggal di tabel proses karena induk (*parent*) belum membaca status keluarnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah proses memakai 500 halaman memori, lalu memanggil fork(). Proses anak membaca 200 halaman dan menulis ke 3 di antaranya. Dengan Copy-on-Write, berapa halaman yang disalin?",
+        "options": [
+          "203 halaman",
+          "500 halaman",
+          "200 halaman",
+          "3 halaman"
+        ],
+        "answer_index": 3,
+        "explanation": "Setelah fork(), halaman memori dipakai bersama, dan salinan pribadi dibuat hanya ketika ada yang menulis. Membaca tidak memicu penyalinan, jadi hanya 3 halaman yang disalin.",
+        "evidence_quote": "jika temanmu ingin menulis sesuatu di buku itu, barulah halaman tersebut difotokopi secara instan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah program C memanggil fork() satu kali, lalu memakai if dan else berdasarkan nilai baliknya. Saat dijalankan, pesan dari kedua cabang muncul. Mengapa?",
+        "options": [
+          "Induk dan anak sama-sama melanjutkan kode, dengan nilai balik berbeda",
+          "Proses induk menjalankan cabang if, lalu kembali untuk cabang else",
+          "Proses anak mengulang program dari awal, lalu mencetak kedua pesan",
+          "Fungsi fork() mengembalikan dua nilai sekaligus ke proses induk"
+        ],
+        "answer_index": 0,
+        "explanation": "Sesudah fork() ada dua proses yang menjalankan kode yang sama. Anak menerima nilai 0, sedangkan induk menerima PID anaknya, sehingga masing-masing masuk ke cabang yang berbeda.",
+        "evidence_quote": "printf(\"Halo, saya proses induk! PID: %d. Anak saya memiliki PID: %d\\n\", getpid(), pid);",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada scheduler CFS, vruntime proses A adalah 40, B 25, dan C 60. Proses B mendapat giliran sampai vruntime-nya menjadi 45. Siapa yang berjalan berikutnya?",
+        "options": [
+          "Proses B, sebab vruntime awalnya 25",
+          "Proses B, sebab vruntime-nya baru bertambah 20",
+          "Proses A, sebab vruntime-nya 40",
+          "Proses C, sebab vruntime-nya 60"
+        ],
+        "answer_index": 2,
+        "explanation": "CFS memilih proses dengan vruntime terkecil saat itu. Setelah B naik ke 45, nilai terkecil dimiliki A. Nilai awal B tidak lagi dipakai, dan C dengan nilai terbesar justru paling akhir.",
+        "evidence_quote": "terkecil adalah yang paling \"tidak adil\" diperlakukan, sehingga ia mendapatkan giliran berikutnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada CFS, vruntime bertambah sebesar waktu jalan dibagi bobot (weight). Proses P berbobot 4 dan Q berbobot 2 mulai dari vruntime yang sama, lalu masing-masing berjalan 12 ms. Apa akibatnya?",
+        "options": [
+          "P bertambah 48 dan Q bertambah 24, jadi Q didahulukan",
+          "P bertambah 3 dan Q bertambah 6, jadi P didahulukan",
+          "P dan Q sama-sama bertambah 12, jadi keduanya setara",
+          "P bertambah 3 dan Q bertambah 6, jadi Q didahulukan"
+        ],
+        "answer_index": 1,
+        "explanation": "Hitungannya 12 dibagi 4 sama dengan 3, dan 12 dibagi 2 sama dengan 6. Yang dipilih adalah vruntime terkecil, jadi P didahulukan. Bobot besar membuat vruntime merayap lebih lambat walau waktu jalannya sama.",
+        "evidence_quote": "\\text{vruntime} = \\text{vruntime} + \\frac{\\text{actual runtime}}{\\text{weight}}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Proses render video menghabiskan CPU sehingga editor teks lambat merespons. Pengaturan nice mana yang membantu editor teks?",
+        "options": [
+          "Render video tetap 0, editor teks diberi +10",
+          "Render video diberi -5, editor teks tetap 0",
+          "Render video dan editor teks sama-sama diberi -5",
+          "Render video diberi +10, editor teks tetap 0"
+        ],
+        "answer_index": 3,
+        "explanation": "Nilai nice yang tinggi berarti prioritas rendah, jadi +10 membuat render video mengalah. Memberi +10 pada editor teks justru menurunkan prioritasnya, dan nilai yang sama pada keduanya tidak mengubah perbandingan.",
+        "evidence_quote": "Kamu memberikan nice value +10 pada proses database (merendahkan prioritas).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kernel menyela proses unduhan demi pemutar lagu yang prioritasnya lebih tinggi. Kernel lalu menyimpan status CPU milik unduhan dan memuat status pemutar lagu. Apa istilah untuk kedua tindakan itu?",
+        "options": [
+          "Context switching, lalu fork",
+          "Context switching, lalu preemption",
+          "Preemption, lalu context switching",
+          "Preemption, lalu Copy-on-Write"
+        ],
+        "answer_index": 2,
+        "explanation": "Preemption adalah kemampuan menghentikan proses yang sedang berjalan demi prioritas yang lebih tinggi. Context switching adalah penyimpanan status CPU yang lama dan pemuatan status proses lain.",
+        "evidence_quote": "Mekanisme kernel untuk menyimpan status CPU saat ini dan memuat status proses lain demi multitasking.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_sistem-manajemen-memori.html": [
+      {
+        "question": "Dua proses sama-sama menulis ke alamat 0x600000, tetapi data mereka tidak saling menimpa. Apa penjelasannya?",
+        "options": [
+          "Alamat virtual yang sama dipetakan ke lokasi fisik yang berbeda",
+          "Data proses pertama dipindahkan ke swap sebelum proses kedua menulis",
+          "Alamat itu berada di segmen data yang berbagi ruang antarproses",
+          "Kedua proses bergantian memakai satu lokasi fisik yang sama"
+        ],
+        "answer_index": 0,
+        "explanation": "Alamat yang dilihat proses adalah alamat virtual, seperti \"Rumah No. 1\" yang letaknya berbeda bagi tiap warga. Setiap proses punya ruang alamat sendiri, jadi alamat yang sama tidak berarti tempat yang sama di RAM.",
+        "evidence_quote": "Setiap proses di Linux berjalan seolah-olah memiliki seluruh rentang alamat memori untuk dirinya sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah program meminta 40 KB memori yang berurutan, padahal ruang kosong di RAM terpencar-pencar. Mengapa permintaan ini tetap bisa dipenuhi?",
+        "options": [
+          "MMU memperbesar ukuran satu page sampai mencapai 40 KB",
+          "Kernel menggeser isi RAM sampai tersedia 40 KB yang menyatu",
+          "Program membagi datanya sesuai letak ruang kosong di RAM",
+          "Page yang berurutan boleh menempati page frame yang terpisah"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang berurutan adalah alamat virtual yang dilihat program. Setiap page dipetakan sendiri ke page frame, sehingga letak fisiknya boleh di mana saja. Program tidak perlu tahu susunan sebenarnya.",
+        "evidence_quote": "Proses melihat memori sebagai satu blok alamat yang berurutan secara logis, meskipun letak fisiknya di RAM terpencar-pencar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ukuran page adalah 4.096 bita. Sebuah alamat virtual dipetakan ke frame nomor 5 dengan offset 100. Berapa alamat fisiknya?",
+        "options": [
+          "20.480",
+          "20.580",
+          "430.080",
+          "4.596"
+        ],
+        "answer_index": 1,
+        "explanation": "Nomor frame dikalikan ukuran page, lalu ditambah offset: 5 × 4.096 = 20.480, ditambah 100 menjadi 20.580. Hasil 20.480 baru menunjuk awal frame, sebab offset belum ditambahkan.",
+        "evidence_quote": "\\text{Alamat}_{\\text{Fisik}} = (\\text{Frame Number} \\times \\text{Page Size}) + \\text{Offset}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi mengakses data miliknya yang ternyata masih tersimpan di disk, belum di RAM. Apa yang terjadi berikutnya?",
+        "options": [
+          "Terjadi page fault, lalu OOM Killer menghentikan aplikasi itu",
+          "CPU membaca data langsung dari disk, lalu melewati page table",
+          "MMU membaca data dari disk, lalu kernel memperbarui offsetnya",
+          "Terjadi page fault, lalu kernel memuat data itu ke RAM"
+        ],
+        "answer_index": 3,
+        "explanation": "Page fault adalah cara sistem memberi tahu kernel bahwa data belum ada di RAM. Kernel memuatnya lebih dulu. Page fault seperti ini berbeda dari keadaan RAM habis yang ditangani OOM Killer.",
+        "evidence_quote": "sistem memicu **page fault** sehingga kernel harus memuat data tersebut ke RAM terlebih dahulu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "RAM laptop penuh, disk bekerja tanpa henti, dan semua aplikasi nyaris tidak bergerak. Apa yang sedang menghabiskan waktu sistem?",
+        "options": [
+          "Pemindahan data bolak-balik antara RAM dan disk",
+          "Penerjemahan alamat untuk data yang sudah ada di RAM",
+          "Pencarian slot kosong untuk objek kecil di dalam slab",
+          "Perhitungan oom_score untuk semua proses yang berjalan"
+        ],
+        "answer_index": 0,
+        "explanation": "Gejala ini cocok dengan thrashing, yaitu page fault yang terjadi terus-menerus karena RAM terlalu penuh. Sistem lebih sibuk memindahkan data daripada menjalankan instruksi aplikasi.",
+        "evidence_quote": "sistem menghabiskan lebih banyak waktu dan daya untuk memindahkan data secara bolak-balik antara RAM dan disk",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Linux di x86 membuat semua segmen menunjuk ke rentang alamat virtual yang sama (flat model). Apa tujuannya?",
+        "options": [
+          "Alamat virtual bisa dipakai tanpa diterjemahkan oleh MMU",
+          "Kode, data, dan stack bisa disimpan dalam satu page",
+          "Setiap proses bisa membaca segmen milik proses lain",
+          "Pengelolaan memori sepenuhnya diserahkan ke paging"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalau semua segmen dibuat rata, segmentasi praktis tidak ikut membagi memori, sehingga paging memegang kendali penuh. Alamat virtual tetap harus diterjemahkan lewat page table.",
+        "evidence_quote": "memungkinkan mekanisme paging untuk mengambil alih kendali penuh atas manajemen memori",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah fungsi terus memanggil dirinya sendiri tanpa henti. Bagian memori mana yang terisi oleh setiap panggilan baru?",
+        "options": [
+          "Data, sebab variabel tiap panggilan disimpan selama aplikasi hidup",
+          "Code, sebab instruksi fungsi ditulis ulang pada tiap panggilan",
+          "Stack, sebab alamat balik dan variabel lokal dicatat di sana",
+          "Slab, sebab tiap panggilan membutuhkan satu objek kernel baru"
+        ],
+        "answer_index": 2,
+        "explanation": "Setiap panggilan fungsi memerlukan catatan alamat balik dan tempat untuk variabel lokal, dan keduanya ada di stack segment. Data segment dipakai untuk variabel global dan data statis.",
+        "evidence_quote": "Digunakan secara dinamis untuk mengalokasikan variabel lokal dan melacak alamat balik pemanggilan fungsi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kernel terus-menerus membuat dan melepas objek task_struct. Mengapa cache khusus ala SLAB dan SLUB cocok untuk keadaan ini?",
+        "options": [
+          "Satu slot bisa dipakai bersama oleh objek berbeda jenis",
+          "Objek yang dilepas disimpan di swap sampai diminta lagi",
+          "Slot bekas bisa segera dipakai lagi oleh objek sejenis",
+          "Slot bisa melebar mengikuti ukuran objek yang datang"
+        ],
+        "answer_index": 2,
+        "explanation": "Cache itu berisi slot yang ukurannya pas untuk satu tipe objek, seperti cetakan kue. Karena ukurannya sama, slot yang ditinggalkan langsung cocok untuk objek berikutnya tanpa mencari ruang baru dari awal.",
+        "evidence_quote": "didaur ulang dengan cepat tanpa perlu mencari ruang kosong baru dari awal setiap kali objek dibuat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah driver memanggil kmalloc() setiap kali perangkatnya dibuka, tetapi penulisnya lupa memanggil kfree(). Apa yang terjadi setelah perangkat dibuka ribuan kali?",
+        "options": [
+          "SLUB menarik kembali objek yang sudah tidak dirujuk",
+          "Memori kernel yang terpakai terus bertambah",
+          "Memori lama dilepas otomatis ketika fungsi driver selesai",
+          "Alokasi baru menimpa alokasi lama di alamat yang sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Memori dari kmalloc() harus dibebaskan sendiri dengan kfree() setelah selesai dipakai. Kalau terlewat, terjadi kebocoran memori. SLUB mendaur ulang objek yang sudah dilepas, sedangkan objek ini belum pernah dilepas.",
+        "evidence_quote": "Bebaskan memori setelah selesai untuk mencegah kebocoran memori (memory leak)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "RAM benar-benar habis tepat saat editor teks meminta memori, dan paging tidak lagi menolong. Keempat proses berikut adalah aplikasi biasa. Mana yang paling mungkin dihentikan OOM Killer?",
+        "options": [
+          "Pemutar musik 200 MB yang paling lama menganggur",
+          "Editor teks 50 MB yang permintaannya memicu keadaan ini",
+          "Peramban 6 GB yang sedang kamu pakai",
+          "Pencadangan data 900 MB yang berjalan di latar belakang"
+        ],
+        "answer_index": 2,
+        "explanation": "Di antara aplikasi biasa, skor oom_score lebih tinggi untuk proses yang memakai banyak memori, dan di sini peramban yang terbesar. Proses yang memicu keadaan ini atau lama menganggur tetap mendapat skor rendah kalau memorinya kecil. Proses dengan skor tertinggi menerima SIGKILL.",
+        "evidence_quote": "Proses dengan konsumsi memori besar yang tidak termasuk proses sistem kritis akan mendapatkan skor lebih tinggi.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_system-calls-antarmuka-user-kernel.html": [
+      {
+        "question": "Seandainya beberapa aplikasi boleh menulis ke disk tanpa melalui kernel, masalah apa yang paling dikhawatirkan?",
+        "options": [
+          "Nomor system call tertukar karena tabelnya dipakai bersama",
+          "Data rusak karena tulisan antarproses tidak terkoordinasi",
+          "Memori penuh karena data harus dikumpulkan lebih dulu",
+          "Penulisan melambat karena mode CPU harus sering berganti"
+        ],
+        "answer_index": 1,
+        "explanation": "Kernel menjadi titik koordinasi bagi semua proses yang memakai disk. Tanpa koordinasi itu, risiko data corruption sangat tinggi. Pergantian mode justru biaya yang muncul ketika kernel dilibatkan.",
+        "evidence_quote": "risiko kerusakan data (data corruption) akan sangat tinggi karena tidak ada koordinasi antarproses",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi ingin menulis, tetapi nomor ID yang ditaruhnya di register adalah nomor untuk membaca. Langkah lainnya benar. Apa yang terjadi?",
+        "options": [
+          "Kernel menjalankan fungsi baca sesuai nomor itu",
+          "Kernel menjalankan fungsi tulis sesuai argumennya",
+          "CPU menolak beralih mode sampai nomornya diperbaiki",
+          "Kernel mencari fungsi tulis lewat namanya di tabel"
+        ],
+        "answer_index": 0,
+        "explanation": "Di System Call Table, kernel mencari alamat fungsi berdasarkan nomor ID di register. Kernel tidak menebak maksud aplikasi dari nama fungsi atau argumennya, jadi nomor yang keliru membawa ke fungsi yang keliru.",
+        "evidence_quote": "Kernel menggunakan nomor ID yang diberikan di register untuk mencari alamat memori dari fungsi yang sesuai di dalam tabel ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa aplikasi harus mengeksekusi instruksi khusus seperti syscall, dan tidak cukup memanggil fungsi kernel seperti fungsi biasa?",
+        "options": [
+          "Argumen fungsi harus dipindahkan dulu dari register ke disk",
+          "Kode aplikasi harus diterjemahkan dulu ke bahasa Assembly",
+          "Alamat fungsi kernel harus dicari dulu oleh aplikasi di tabel",
+          "CPU harus dialihkan dulu ke mode dengan hak akses penuh"
+        ],
+        "answer_index": 3,
+        "explanation": "Aplikasi berjalan di User Mode dengan hak terbatas, sedangkan layanan kernel berjalan di Kernel Mode. Instruksi khusus itulah yang membuat CPU beralih secara terkontrol. Pencarian di tabel dilakukan kernel setelah peralihan.",
+        "evidence_quote": "Aplikasi mengeksekusi instruksi khusus yang memaksa CPU beralih mode.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kernel sudah selesai menjalankan permintaan sebuah aplikasi. Bagaimana hasilnya sampai ke aplikasi itu?",
+        "options": [
+          "Kernel menulis hasil di System Call Table, lalu aplikasi membacanya",
+          "Kernel mengirim nomor ID baru, lalu aplikasi memanggil kernel sekali lagi",
+          "Aplikasi membaca hasil di Kernel Mode, lalu CPU kembali ke User Mode",
+          "Kernel menaruh nilai kembalian di register, lalu CPU kembali ke User Mode"
+        ],
+        "answer_index": 3,
+        "explanation": "Register dipakai dua arah: argumen dan nomor ID saat berangkat, nilai kembalian saat pulang. System Call Table hanya memuat daftar fungsi, dan kode aplikasi sendiri berjalan di User Mode.",
+        "evidence_quote": "kernel menempatkan nilai kembalian (return value) ke register, lalu mengeksekusi instruksi untuk kembali ke User Mode",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Program memanggil printf, yang meneruskan teksnya ke write di glibc, lalu sys_write bekerja di kernel. Di bagian mana peralihan ke Kernel Mode terjadi?",
+        "options": [
+          "Di dalam printf, saat teks disusun",
+          "Antara printf dan write",
+          "Antara write dan sys_write",
+          "Setelah sys_write, saat layar menerima teks"
+        ],
+        "answer_index": 2,
+        "explanation": "Fungsi write di glibc adalah wrapper yang menyiapkan register dan memicu system call, jadi batas mode dilewati tepat setelahnya. Printf dan write sama-sama masih berjalan di user space.",
+        "evidence_quote": "| **Library (glibc)** | `write()` | Wrapper yang menyiapkan register dan memicu syscall. |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah program memanggil pipe() untuk menyiapkan jalur data, lalu fork() untuk membuat proses kedua. Kategori system call mana yang dipakai secara berurutan?",
+        "options": [
+          "Komunikasi, lalu informasi sistem",
+          "Komunikasi, lalu kontrol proses",
+          "Manajemen perangkat, lalu komunikasi",
+          "Manajemen file, lalu kontrol proses"
+        ],
+        "answer_index": 1,
+        "explanation": "Saluran pipa dibuat untuk pertukaran data antarproses, jadi termasuk komunikasi. Membuat proses baru dengan fork() termasuk kontrol proses. Manajemen file berisi operasi berkas seperti open() dan close().",
+        "evidence_quote": "Digunakan untuk komunikasi antarproses (IPC), misalnya membuat saluran pipa data (`pipe()`)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi gagal dibuka, dan kamu curiga ia mencari berkas konfigurasi di lokasi yang salah. Apa yang bisa ditunjukkan strace?",
+        "options": [
+          "Panggilan openat beserta jalur berkas yang dimintanya",
+          "Nilai variabel lokal yang menyimpan nama berkas itu",
+          "Fungsi internal driver yang membaca berkas dari disk",
+          "Baris kode C yang menentukan lokasi berkas konfigurasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Alat strace memantau setiap system call yang dieksekusi proses. Karena membuka berkas dilakukan lewat system call, jalurnya terlihat di sana. Kode sumber dan variabel lokal berada di dalam program.",
+        "evidence_quote": "Linux menyediakan utilitas bernama `strace` untuk memantau setiap system call yang dieksekusi oleh suatu proses.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di keluaran strace muncul baris write(1, \"halo\", 4). Apa yang ditunjukkan oleh angka 1?",
+        "options": [
+          "System call yang dipakai bernomor 1",
+          "Teks dikirim satu kali",
+          "Teks dikirim ke stdout",
+          "Penulisan berhasil dilakukan"
+        ],
+        "answer_index": 2,
+        "explanation": "Argumen pertama write adalah file descriptor, dan 1 berarti stdout. Nomor ID write di x86_64 kebetulan juga 1, tetapi di keluaran strace system call itu sudah ditunjukkan oleh namanya, yaitu write.",
+        "evidence_quote": "// 1 adalah file descriptor untuk stdout",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Program A menulis 1.000 baris log dengan satu write per baris. Program B mengumpulkannya dulu di memori, lalu memanggil write sekali. Mengapa B lebih cepat?",
+        "options": [
+          "Biaya peralihan mode hanya dibayar satu kali",
+          "Logika program dijalankan di Kernel Mode",
+          "Kernel tidak perlu lagi memvalidasi parameter",
+          "Data ditulis ke disk tanpa melalui kernel"
+        ],
+        "answer_index": 0,
+        "explanation": "Setiap system call membawa overhead untuk menyimpan status register dan memvalidasi parameter. Buffering mengurangi jumlah panggilan. Kernel tetap terlibat dan parameter tetap divalidasi, hanya saja satu kali.",
+        "evidence_quote": "Transisi mode dari User Mode ke Kernel Mode memerlukan siklus CPU tambahan untuk menyimpan status register dan memvalidasi parameter.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah program memakai 40 ms untuk logikanya, 30 ms untuk overhead 300 system call, dan 10 ms untuk kerja kernel. Buffering memangkas jumlahnya menjadi 30 panggilan, sedangkan kerja kernel tetap. Berapa waktu totalnya?",
+        "options": [
+          "50 ms",
+          "77 ms",
+          "44 ms",
+          "53 ms"
+        ],
+        "answer_index": 3,
+        "explanation": "Jumlah panggilannya tinggal sepersepuluh, jadi overhead-nya juga tinggal sepersepuluh, yaitu 3 ms. Totalnya 40 + 3 + 10 = 53 ms. Hasil 44 ms muncul kalau kerja kernel ikut dibagi sepuluh, dan 50 ms kalau overhead dianggap hilang.",
+        "evidence_quote": "\\text{T}_{\\text{total}} = \\text{T}_{\\text{user-logic}} + \\text{T}_{\\text{syscall-overhead}} + \\text{T}_{\\text{kernel-execution}}",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/06_penanganan-interupsi-dan-exception.html": [
+      {
+        "question": "Mouse di sebuah komputer jarang digerakkan. Mengapa memantaunya dengan polling memboroskan CPU?",
+        "options": [
+          "CPU harus menyimpan register setiap kali mouse digerakkan",
+          "CPU terus memeriksa mouse meski tidak ada data baru",
+          "CPU harus menjalankan ISR mouse sampai gerakannya selesai",
+          "CPU berhenti bekerja sampai mouse mengirim data"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada polling, CPU yang bertanya berulang-ulang, dan sebagian besar pemeriksaannya sia-sia. Dengan interupsi, perangkat yang memberi tahu, seperti bel pintu yang berbunyi saat ada tamu.",
+        "evidence_quote": "terus-menerus memeriksa setiap perangkat keras (seperti mouse, keyboard, atau kartu jaringan) untuk melihat apakah ada data baru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di komputer x86, sebuah program dijalankan berkali-kali dengan data yang sama. Kejadian mana yang akan muncul tepat di instruksi yang sama setiap kali?",
+        "options": [
+          "Program membagi bilangan bulat dengan nol",
+          "Pengguna menekan tombol di keyboard",
+          "Hard drive selesai menulis dokumen",
+          "Kartu jaringan menerima paket data"
+        ],
+        "answer_index": 0,
+        "explanation": "Pembagian bilangan bulat dengan nol adalah exception yang sinkron, jadi terikat pada instruksi yang memicunya. Tiga kejadian lain datang dari perangkat luar secara asinkron, sehingga waktunya tidak bergantung pada instruksi program.",
+        "evidence_quote": "terjadi langsung akibat eksekusi instruksi oleh CPU itu sendiri (sering disebut interupsi internal)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peramban sedang berjalan saat interupsi datang. Setelah interupsi ditangani, peramban melanjutkan tepat dari titik semula. Apa yang memungkinkannya?",
+        "options": [
+          "ISR mencatat posisi peramban sebelum mengakhiri tugasnya",
+          "CPU menyimpan register penting sebelum handler dijalankan",
+          "Bottom half memuat ulang peramban saat CPU lebih santai",
+          "IDT menyimpan alamat instruksi terakhir dari setiap aplikasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Penyimpanan konteks terjadi lebih dulu dan otomatis, seperti menandai halaman buku sebelum membuka pintu. IDT berisi alamat fungsi penangan interupsi dan tidak menyimpan posisi aplikasi.",
+        "evidence_quote": "CPU secara otomatis menyimpan register penting (seperti EIP/RIP dan stack pointer) agar bisa kembali lagi nanti.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sinyal dari kartu jaringan dan dari keyboard sama-sama sampai ke CPU, tetapi fungsi yang dijalankan berbeda. Bagaimana CPU memilih fungsinya?",
+        "options": [
+          "Perangkat mengirim alamat fungsi penangannya bersama sinyal",
+          "Interrupt controller menjalankan fungsinya, lalu memberi tahu CPU",
+          "CPU memeriksa setiap perangkat untuk menemukan asal sinyalnya",
+          "Nomor vektor sinyal itu dipakai untuk mencari alamat di IDT"
+        ],
+        "answer_index": 3,
+        "explanation": "Setiap jenis interupsi punya nomor vektor, dan IDT bekerja seperti buku alamat dari nomor ke handler. Memeriksa perangkat satu per satu adalah cara polling, dan itulah yang ingin dihindari.",
+        "evidence_quote": "CPU mencari alamat fungsi penangan (handler) yang sesuai di dalam IDT.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengembang memanggil fungsi yang mengunci mutex di dalam ISR. Mengapa ini dilarang?",
+        "options": [
+          "Mutex membuat handler untuk IRQ yang sama berjalan dua kali bersamaan",
+          "Mutex menghapus register yang sudah disimpan CPU sebelum ISR berjalan",
+          "Fungsi itu bisa tidur, padahal scheduler tidak bisa bekerja di sana",
+          "Fungsi itu memindahkan ISR ke process context, padahal ISR harus cepat"
+        ],
+        "answer_index": 2,
+        "explanation": "Mengunci mutex dapat membuat pemanggilnya tidur sambil menunggu. Di interrupt context tidak ada scheduler yang bisa memindahkan tugas, jadi ISR tidak boleh memanggil fungsi yang memicu sleep.",
+        "evidence_quote": "Berada di interrupt context berarti tidak ada scheduler yang bisa memindahkan tugas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Linux tidak menjalankan handler untuk IRQ yang sama secara bertumpuk. Seorang pengembang lalu menyimpulkan bahwa handler-nya tidak butuh spinlock. Apa yang ia lewatkan?",
+        "options": [
+          "Handler tanpa spinlock akan dijadwalkan sebagai workqueue",
+          "Data handler itu bisa saja dipakai bersama oleh kode lain",
+          "Handler itu masih bisa disela oleh IRQ yang sama saat berjalan",
+          "CPU baru menyimpan register setelah spinlock dipasang"
+        ],
+        "answer_index": 1,
+        "explanation": "Jaminan itu hanya berlaku untuk handler IRQ yang sama, sehingga ISR tidak perlu reentrant. Data yang dipakai bersama tetap harus dilindungi dengan spinlock.",
+        "evidence_quote": "ISR tidak perlu reentrant, tetapi data yang dipakai bersama tetap harus dilindungi dengan spinlock",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pembaca kartu akses mengirim interupsi setiap kali ada kartu yang ditempelkan. Pekerjaan mana yang sebaiknya diserahkan ke bottom half?",
+        "options": [
+          "Mendelegasikan sisa pekerjaan yang belum dikerjakan ISR",
+          "Mengirim pengakuan ke alat bahwa sinyalnya sudah diterima",
+          "Menganalisis data kartu dan mengirimkannya ke aplikasi",
+          "Menyalin data mentah dari alat ke dalam kernel buffer"
+        ],
+        "answer_index": 2,
+        "explanation": "Top half hanya melakukan pekerjaan minimal: memberi pengakuan, menyalin data mentah, dan mendelegasikan sisanya. Pekerjaan berat ditunda agar CPU cepat bebas dari ISR.",
+        "evidence_quote": "Melakukan pekerjaan berat (analisis data, pengiriman ke aplikasi).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pekerjaan lanjutan sebuah driver perlu membaca berkas dari disk dan mungkin harus menunggu. Mekanisme mana yang cocok?",
+        "options": [
+          "Softirq, sebab dijalankan dengan prioritas tinggi",
+          "Tasklet, sebab hanya berjalan di satu CPU sekaligus",
+          "Top half, sebab selesai dalam hitungan mikrodetik",
+          "Workqueue, sebab berjalan di process context"
+        ],
+        "answer_index": 3,
+        "explanation": "Menunggu disk berarti pekerjaan itu bisa masuk ke mode sleep, dan workqueue mengizinkannya karena berjalan di process context. Softirq unggul dalam prioritas dan tasklet lebih mudah dipakai, tetapi pekerjaan yang perlu menunggu tempatnya di workqueue.",
+        "evidence_quote": "Menjalankan tugas berat di dalam *process context*, sehingga diizinkan untuk melakukan operasi blocking",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu instruksi memicu page fault karena datanya ada di swap. Instruksi lain memicu trap untuk system call. Setelah handler selesai, dari mana eksekusi dilanjutkan?",
+        "options": [
+          "Page fault mengulang instruksinya, trap lanjut ke instruksi berikutnya",
+          "Page fault lanjut ke instruksi berikutnya, trap mengulang instruksinya",
+          "Keduanya mengulang instruksi yang memicu penanganan itu",
+          "Keduanya lanjut ke instruksi setelah pemicunya"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada page fault, instruksinya belum berhasil karena data belum ada, jadi harus diulang setelah data dimuat. Pada trap, permintaannya sudah dilayani handler, sehingga program tinggal melanjutkan.",
+        "evidence_quote": "kernel akan mengambil data tersebut ke memori fisik dan mengulangi instruksi tanpa membuat aplikasi crash",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu menekan tombol \"A\". ISR keyboard sudah selesai, dan scancode-nya ada di buffer, tetapi huruf itu belum sampai ke aplikasi. Apa yang masih harus dikerjakan?",
+        "options": [
+          "Mencari alamat fungsi penangan keyboard di tabel IDT",
+          "Mengirim sinyal IRQ kedua dari kontroler keyboard",
+          "Menerjemahkan scancode dan memasukkannya ke antrean input",
+          "Membaca scancode dari port fisik keyboard sekali lagi"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada alur ini, ISR hanya membaca scancode dan menaruhnya di buffer. Penerjemahan menjadi karakter dan pengiriman ke antrean input dikerjakan sesudahnya di bottom half. Pencarian di IDT terjadi lebih awal, sebelum ISR keyboard berjalan.",
+        "evidence_quote": "menjadi karakter 'A' dan memasukkannya ke antrean input terminal atau aplikasi yang sedang fokus",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_virtual-file-system-vfs.html": [
+      {
+        "question": "Perintah cp yang sama bisa menyalin file dari disk ext4 ke flashdisk FAT32. Di mana pengetahuan khusus tentang cara membaca ext4 dan menulis FAT32 berada?",
+        "options": [
+          "Di dalam cp, yang memilih kode sesuai jenis disknya",
+          "Di system call, yang berbeda untuk tiap jenis disk",
+          "Di dalam VFS, yang menyatukan cara kerja semua format",
+          "Di kode tiap file system, yang dipanggil lewat VFS"
+        ],
+        "answer_index": 3,
+        "explanation": "VFS menyediakan antarmuka seragam, lalu meneruskan permintaan ke fungsi milik file system yang bersangkutan. Jadi, VFS sendiri tidak perlu memuat cara kerja setiap format, dan cp cukup mengenal satu antarmuka.",
+        "evidence_quote": "Setiap file system harus memetakan fungsi-fungsi spesifik mereka ke dalam struktur ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah flashdisk baru di-mount dan belum ada file yang dibuka. Kernel perlu mengetahui ukuran bloknya dan letak root directory-nya. Objek VFS mana yang memuat keterangan itu?",
+        "options": [
+          "Superblock",
+          "Inode",
+          "File object",
+          "Dentry"
+        ],
+        "answer_index": 0,
+        "explanation": "Superblock menyimpan metadata tentang file system secara keseluruhan, mirip kartu identitas sebuah partisi. Inode juga berisi metadata, tetapi cakupannya hanya satu file.",
+        "evidence_quote": "Ukuran blok, tipe file system, status mount, serta pointer ke root directory",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah file diganti namanya di folder yang sama, sedangkan isi dan pemiliknya tetap. Objek VFS mana yang mewakili kaitan yang berubah itu?",
+        "options": [
+          "Superblock, sebab daftar file dalam partisi tercatat di sini",
+          "Dentry, sebab nama file dan nomor inode dihubungkan di sini",
+          "Inode, sebab identitas dan metadata file tersimpan di sini",
+          "File object, sebab file yang sedang dipakai diwakili di sini"
+        ],
+        "answer_index": 1,
+        "explanation": "Dentry menghubungkan nama file dengan nomor inode. Inode memang menyimpan ukuran, pemilik, dan hak akses, tetapi nama file tidak termasuk di dalamnya.",
+        "evidence_quote": "Dentry bertindak sebagai penghubung antara nama file dan nomor inode terkait.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Path yang panjang ditelusuri dua kali dalam waktu berdekatan. Pada kali kedua, kernel menemukan file-nya tanpa mengakses disk untuk penelusuran itu. Apa yang membantunya?",
+        "options": [
+          "Superblock menyimpan path yang terakhir ditelusuri",
+          "Dentry dari penelusuran sebelumnya tersimpan di RAM",
+          "File object dari pembukaan sebelumnya dipakai kembali",
+          "Path lengkapnya sudah dicatat di dalam inode file itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Kernel menyimpan dentry cache di RAM, sehingga pencarian path yang sama tidak perlu kembali ke disk fisik. File object tidak bisa berperan di sini karena hanya hidup selama file dibuka oleh aplikasi.",
+        "evidence_quote": "agar pencarian path yang sama berikutnya tidak perlu mengakses disk fisik kembali",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua program membuka file yang sama secara terpisah. Program pertama sudah membaca sampai tengah, tetapi program kedua tetap mulai dari awal. Apa penjelasannya?",
+        "options": [
+          "Inode mencatat offset terpisah untuk setiap program",
+          "Tiap program mendapat inode tersendiri untuk file itu",
+          "Dentry menyimpan offset menurut program pemanggilnya",
+          "Tiap pembukaan punya file object dengan offset sendiri"
+        ],
+        "answer_index": 3,
+        "explanation": "Posisi baca disimpan di file object, yaitu objek yang mewakili file yang sedang dibuka oleh suatu proses. Inode menggambarkan file itu sendiri, seperti ukuran dan hak aksesnya, sehingga posisi baca tidak dicatat di sana.",
+        "evidence_quote": "Menjaga posisi kursor pembacaan saat ini (*offset*)",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah program memanggil read() dengan file descriptor 3 pada file di partisi ext4. Apa yang dikerjakan VFS sebelum fungsi baca milik ext4 berjalan?",
+        "options": [
+          "Membaca superblock untuk mencari blok ketiga",
+          "Mencocokkan angka 3 dengan file object di memori",
+          "Mencari inode bernomor 3 pada partisi ext4 itu",
+          "Menelusuri ulang path file itu lewat dentry"
+        ],
+        "answer_index": 1,
+        "explanation": "File descriptor adalah angka yang dicocokkan VFS dengan file object. Dari file object itulah VFS menemukan tabel operasi dan fungsi baca yang harus dipanggil. Nomor inode adalah hal lain, yaitu pengenal file di dalam file system.",
+        "evidence_quote": "VFS memeriksa file descriptor (`fd`) untuk mencocokkannya dengan **File Object** yang sesuai di memori.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua aplikasi sama-sama memanggil read(). Yang satu membaca file di ext4, yang lain di NFS, dan kernel menjalankan fungsi yang berbeda untuk keduanya. Apa yang menentukan fungsi mana yang dijalankan?",
+        "options": [
+          "Panjang data yang diminta lewat read()",
+          "Nomor system call yang dipakai aplikasi",
+          "Tabel file_operations yang dirujuk VFS",
+          "Ukuran blok yang tercatat di superblock"
+        ],
+        "answer_index": 2,
+        "explanation": "VFS melihat tabel file_operations, lalu memanggil fungsi baca yang terpasang di sana. System call-nya tetap satu, yaitu read(), sehingga aplikasi tidak perlu tahu perbedaan ini.",
+        "evidence_quote": "VFS merujuk pada tabel operasi file (`file_operations`) di dalam File Object",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim sudah menulis dan memasang fungsi baca, tulis, dan buka untuk file system buatannya, tetapi VFS belum juga dapat memakainya. Langkah apa yang masih kurang?",
+        "options": [
+          "Mendaftarkan file system itu lewat register_filesystem()",
+          "Mengompilasi ulang aplikasi agar mengenal file system itu",
+          "Menaruh fungsi-fungsinya di dentry cache agar ditemukan",
+          "Membuat system call baru untuk masing-masing fungsinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Selain fungsi yang terpasang dengan benar, file system itu harus didaftarkan lewat register_filesystem() supaya dapat digunakan VFS. Aplikasi dan system call tidak perlu diubah, sebab keduanya hanya berhadapan dengan antarmuka standar.",
+        "evidence_quote": "setelah file system itu didaftarkan lewat `register_filesystem()`",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah file di /proc menampilkan isi yang berbeda setiap kali dibuka, padahal tidak ada program yang menulis ke file itu. Dari mana isinya berasal?",
+        "options": [
+          "Dari salinan file yang dibuat kernel saat sistem menyala",
+          "Dari dentry cache yang menyimpan hasil bacaan terakhir",
+          "Dari fungsi kernel yang membaca status sistem saat itu",
+          "Dari blok disk yang diperbarui kernel di latar belakang"
+        ],
+        "answer_index": 2,
+        "explanation": "File di /proc hanya tampak seperti file di disk. Saat dibaca, VFS memanggil fungsi internal kernel yang melaporkan keadaan terkini, tanpa membaca blok data di media penyimpanan.",
+        "evidence_quote": "padahal file tersebut hanyalah representasi dinamis dari status kernel di memori RAM",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang admin menggabungkan dua disk dengan LVM. Aplikasi yang menyimpan file di sana tetap berjalan tanpa diubah. Sifat susunan mana yang membuat ini mungkin?",
+        "options": [
+          "LVM mengubah file_operations, jadi read() punya bentuk baru",
+          "LVM berada di atas VFS, jadi system call ikut disesuaikan",
+          "LVM berada di bawah VFS, jadi antarmuka aplikasi tetap",
+          "LVM menggantikan VFS, jadi aplikasi bicara langsung ke disk"
+        ],
+        "answer_index": 2,
+        "explanation": "LVM dan RAID bekerja di bawah lapisan VFS. Aplikasi hanya melihat antarmuka VFS, sehingga penggabungan disk berlangsung transparan baginya.",
+        "evidence_quote": "dilakukan secara transparan tanpa perlu mengubah cara kerja aplikasi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_arsitektur-device-driver.html": [
+      {
+        "question": "Pabrik mengganti chip sebuah sensor dengan model baru yang perintah elektriknya berbeda. Aplikasi tetap membaca nilainya dengan cara lama. Bagian mana yang perlu disesuaikan?",
+        "options": [
+          "System call, sebab read() harus mengenal perintah chip yang baru",
+          "VFS, sebab ia mengenali jenis perangkat di balik setiap file",
+          "Driver, sebab ia menerjemahkan permintaan kernel ke bahasa perangkat",
+          "Minor number, sebab ia menentukan perintah elektrik untuk tiap unit"
+        ],
+        "answer_index": 2,
+        "explanation": "Driver adalah kode spesifik yang menjembatani kernel dengan perangkat keras tertentu. Karena rincian perangkat terkurung di dalam driver, aplikasi dan system call dapat tetap sama.",
+        "evidence_quote": "menerjemahkan bahasa tingkat tinggi kernel ke bahasa elektrik yang rumit dari perangkat keras",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dongle Wi-Fi dan flashdisk sama-sama dicolokkan ke port USB, tetapi drivernya masuk kategori yang berbeda. Apa yang membedakan keduanya?",
+        "options": [
+          "Dongle dikenali dari major number, flashdisk dari minor number",
+          "Dongle diakses per blok, flashdisk bertukar paket",
+          "Dongle bertukar paket, flashdisk diakses per blok",
+          "Driver dongle ada di user space, driver flashdisk di kernel space"
+        ],
+        "answer_index": 2,
+        "explanation": "Linux mengelompokkan driver menurut cara data dikirim dan diterima. Driver jaringan bekerja dengan paket, sedangkan block driver menangani data dalam satuan blok yang bisa diakses acak. Port USB yang sama tidak menentukan kategorinya.",
+        "evidence_quote": "Menangani transmisi paket data nirkabel menggunakan protokol 802.11.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Webcam mengirim data video dalam jumlah besar, tetapi drivernya digolongkan sebagai character driver. Apa yang membedakannya dari SSD, yang memakai block driver?",
+        "options": [
+          "Frame video tidak melewati kernel, sedangkan isi SSD melewatinya",
+          "Webcam tidak punya file di /dev, sedangkan SSD punya file di sana",
+          "Webcam mengirim paket beralamat, sedangkan SSD mengirim aliran byte",
+          "Frame video datang berurutan, sedangkan isi SSD bisa diakses acak"
+        ],
+        "answer_index": 3,
+        "explanation": "Penggolongan driver mengikuti cara data dikirim dan diakses. Webcam menghasilkan aliran frame secara berurutan, sedangkan SSD harus siap membaca lokasi mana pun. Jumlah data yang besar saja tidak menjadikan sebuah perangkat block device.",
+        "evidence_quote": "Mengirimkan aliran (*stream*) frame video secara berurutan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beberapa aplikasi meminta data dari lokasi yang berjauhan di sebuah HDD. Kernel tidak harus melayani semuanya persis menurut waktu datangnya. Bagian mana yang mengatur hal ini?",
+        "options": [
+          "I/O scheduler, yang mengoptimalkan urutan akses ke media",
+          "VFS, yang mengelompokkan permintaan menurut file system",
+          "Major number, yang memberi peringkat pada tiap permintaan",
+          "Fungsi .open, yang menentukan giliran tiap aplikasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Block device diatur oleh I/O scheduler, yang mengoptimalkan urutan pergerakan data ke media penyimpanan. Major number hanya menunjukkan driver yang bertanggung jawab dan tidak berurusan dengan giliran.",
+        "evidence_quote": "Diatur oleh *I/O scheduler* untuk mengoptimalkan urutan pergerakan data",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu menemukan disknya di /dev, lalu mencari kartu Wi-Fi di tempat yang sama dan tidak menemukannya. Padahal internetnya lancar. Apa penjelasannya?",
+        "options": [
+          "Driver Wi-Fi berjalan di user space sebagai aplikasi",
+          "Driver jaringan dikelola langsung oleh networking stack",
+          "Kartu Wi-Fi berbagi file perangkat dengan port USB",
+          "File perangkatnya baru muncul saat kartu tidak dipakai"
+        ],
+        "answer_index": 1,
+        "explanation": "Berbeda dengan character driver dan block driver, driver jaringan tidak tampil sebagai file di /dev. Ketiadaan file itu wajar dan tidak menandakan driver yang rusak.",
+        "evidence_quote": "Mereka dikelola langsung oleh *networking stack* milik kernel.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Driver jaringan diibaratkan kantor pos, sedangkan character driver diibaratkan sedotan. Sifat data jaringan apa yang tidak tergambar oleh sedotan?",
+        "options": [
+          "Potongan data masuk pertama lalu keluar pertama",
+          "Potongan data berupa byte tunggal tanpa pembungkus",
+          "Potongan data tersimpan di rak dan bisa dilompati",
+          "Potongan data punya alamat dan bisa tiba tidak berurutan"
+        ],
+        "answer_index": 3,
+        "explanation": "Data jaringan dibagi menjadi paket yang memuat alamat tujuan dan pengirim, dan urutan tibanya bisa berubah. Pada sedotan, yang masuk pertama pasti keluar pertama. Rak yang bisa dilompati menggambarkan block driver.",
+        "evidence_quote": "Setiap paket memiliki alamat tujuan serta pengirim",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menulis character driver untuk sensor kelembapan. Aplikasi akan mengambil nilainya dengan read() biasa pada file perangkatnya. Di mana logika pengambilan data dari pin sensor ditempatkan?",
+        "options": [
+          "Di minor number yang dipakai sensor tersebut",
+          "Di VFS, pada bagian yang memeriksa jenis file",
+          "Di fungsi milik driver yang dipasangkan ke .read",
+          "Di aplikasi, tepat sebelum read() dipanggil"
+        ],
+        "answer_index": 2,
+        "explanation": "Struktur file_operations memetakan system call standar ke fungsi buatanmu. Saat aplikasi memanggil read(), fungsi yang terpasang di .read itulah yang mengambil data dari pin.",
+        "evidence_quote": "memetakan *system calls* standar ke fungsi kustom yang kamu buat di dalam driver",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah file perangkat dibuat dengan minor number yang benar, tetapi major number-nya tertukar dengan nomor untuk perangkat jenis lain. Apa yang terjadi ketika aplikasi membuka file itu?",
+        "options": [
+          "Permintaannya dilayani VFS sendiri tanpa memanggil driver",
+          "Driver yang tepat terpanggil, tetapi untuk unit yang keliru",
+          "Kernel memakai nama file untuk menemukan driver yang tepat",
+          "Permintaannya diarahkan ke driver yang keliru"
+        ],
+        "answer_index": 3,
+        "explanation": "Major number menunjukkan driver yang bertanggung jawab, jadi kesalahan di sana membawa permintaan ke driver lain. Keliru unit adalah akibat dari minor number yang salah, sebab angka itulah yang dipakai driver untuk membedakan perangkatnya.",
+        "evidence_quote": "Mengidentifikasi driver mana yang bertanggung jawab atas perangkat tersebut",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu menyimpan dokumen ke flashdisk. Setelah aplikasi memanggil write(), lewat urutan mana permintaan itu berjalan sampai ke perangkat?",
+        "options": [
+          "Block layer, VFS, driver USB storage, pengontrol flashdisk",
+          "VFS, block layer, driver USB storage, pengontrol flashdisk",
+          "Driver USB storage, VFS, block layer, pengontrol flashdisk",
+          "VFS, driver USB storage, block layer, pengontrol flashdisk"
+        ],
+        "answer_index": 1,
+        "explanation": "VFS lebih dulu mengenali file system tempat file itu berada. Block layer lalu mengatur antrean penulisan, dan driver menerima perintah menulis ke sektor tertentu sebelum mengirim sinyal ke pengontrol. Antrean harus diatur sebelum perintah sampai ke driver.",
+        "evidence_quote": "block layer mengatur antrean penulisan, lalu driver USB storage menerima perintah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah berkas di HDD dibuka, ditutup, lalu dibuka lagi sesaat kemudian. Pembukaan kedua jauh lebih cepat. Ciri penanganan block device mana yang menjelaskan perbedaan ini?",
+        "options": [
+          "Data ditampung di cache dan buffer secara agresif",
+          "Data dikirim berurutan byte demi byte ke aplikasi",
+          "Data bisa dibaca dari lokasi mana pun di piringan",
+          "Data dibungkus menjadi paket sebelum dikirim"
+        ],
+        "answer_index": 0,
+        "explanation": "Block device memanfaatkan cache dan buffer untuk meningkatkan performa, sehingga data yang baru saja dibaca bisa tersedia lagi tanpa menunggu disk. Akses acak juga ciri block device, tetapi ciri itu berlaku sama pada pembukaan pertama dan kedua.",
+        "evidence_quote": "Memanfaatkan *cache* dan *buffer* secara agresif untuk meningkatkan performa.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_networking-stack-di-dalam-kernel.html": [
+      {
+        "question": "Sebuah paket besar naik dari driver ke lapisan IP, lalu ke lapisan TCP di dalam kernel. Apa yang diserahkan dari satu lapisan ke lapisan berikutnya?",
+        "options": [
+          "Salinan baru dari seluruh paket",
+          "Header saja, payload menunggu di NIC",
+          "Salinan payload tanpa header lama",
+          "Pointer ke objek skb yang sama"
+        ],
+        "answer_index": 3,
+        "explanation": "Kernel membungkus paket dalam satu skb, lalu cukup menggeser pointer di dalamnya untuk menampilkan header yang relevan bagi tiap lapisan. Menyalin paket berkali-kali akan sangat lambat.",
+        "evidence_quote": "kernel hanya memberikan pointer (petunjuk) ke `skb` ini dari satu lapisan ke lapisan berikutnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat paket membanjir, driver mematikan interupsi kartu jaringan untuk sementara. Bagaimana paket yang terus berdatangan tetap terambil?",
+        "options": [
+          "CPU menerima satu interupsi lunak untuk setiap paket",
+          "NIC menahannya sampai interupsi dinyalakan kembali",
+          "Aplikasi mengambilnya langsung dari NIC lewat recv()",
+          "Driver menjemputnya sekaligus banyak dari ring buffer di RAM"
+        ],
+        "answer_index": 3,
+        "explanation": "Ini cara kerja NAPI. NIC tetap menulis paket ke ring buffer lewat DMA, dan driver memeriksanya dengan polling. CPU pun tidak kewalahan melayani interupsi fisik yang terlalu banyak.",
+        "evidence_quote": "beralih ke mode **polling** untuk mengambil paket secara kolektif dari ring buffer di RAM",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemrosesan IP dan TCP bisa saja dikerjakan langsung di dalam interrupt handler kartu jaringan. Linux menyerahkannya ke SoftIRQ. Apa yang dihindari dengan cara ini?",
+        "options": [
+          "Paket disalin dua kali di antara driver dan lapisan IP",
+          "Paket diproses sebelum NIC selesai memeriksa port-nya",
+          "CPU tertahan terlalu lama di penanganan perangkat keras",
+          "Aplikasi terbangun sebelum paket lolos aturan firewall"
+        ],
+        "answer_index": 2,
+        "explanation": "SoftIRQ membuat pemrosesan lanjutan berjalan secara asinkron di latar belakang. Interrupt handler dapat segera selesai, sedangkan pekerjaan protokol yang lebih panjang dilakukan kemudian.",
+        "evidence_quote": "membebaskan CPU agar tidak tertahan terlalu lama pada level penanganan perangkat keras",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah paket lolos pemeriksaan checksum pada tahap ip_rcv(). Kesimpulan mana yang didukung oleh pemeriksaan itu?",
+        "options": [
+          "Seluruh isi datanya utuh sampai byte terakhir",
+          "Alamat pengirimnya diizinkan oleh firewall",
+          "Port tujuannya memiliki socket yang aktif",
+          "Header IP-nya tidak rusak selama transmisi"
+        ],
+        "answer_index": 3,
+        "explanation": "Checksum pada tahap ini hanya mencakup header IP. Isi data tidak ikut diperiksa di sini, sedangkan pencarian port dan aturan firewall adalah langkah tersendiri.",
+        "evidence_quote": "Kernel memvalidasi *checksum* header IP untuk memastikan header paket",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah komputer Linux dipakai sebagai router. Alamat tujuan sebuah paket yang masuk ternyata milik mesin lain. Apa yang dilakukan kernel setelah keputusan routing?",
+        "options": [
+          "Mengalihkannya ke jalur forwarding",
+          "Menyerahkannya ke ip_local_deliver()",
+          "Menaruhnya di receive buffer sampai diminta",
+          "Mencari socket lokal dengan port yang sama"
+        ],
+        "answer_index": 0,
+        "explanation": "Keputusan routing membandingkan alamat tujuan paket dengan mesin ini. Hanya paket untuk sistem lokal yang diteruskan ke ip_local_deliver(), lalu naik ke lapisan transport dan socket.",
+        "evidence_quote": "Jika paket ditujukan untuk mesin lain, aliran data dialihkan ke jalur pemrosesan *forwarding*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu server dengan satu alamat IP menjalankan layanan web dan layanan surel. Paket sudah sampai di lapisan transport. Bagaimana kernel menentukan layanan penerimanya?",
+        "options": [
+          "Mencocokkan nomor urut TCP dengan nama aplikasi",
+          "Mencocokkan ukuran jendela dengan jenis layanan",
+          "Mencocokkan port tujuan dengan socket yang aktif",
+          "Mencocokkan alamat IP tujuan dengan tabel routing"
+        ],
+        "answer_index": 2,
+        "explanation": "Alamat IP hanya mengantar paket sampai ke mesin yang tepat. Setelah itu, nomor port dipakai untuk menemukan socket yang dituju. Nomor urut dan ukuran jendela berguna untuk mengelola koneksi TCP.",
+        "evidence_quote": "menemukan socket aktif yang terasosiasi dengan nomor port tujuan paket tersebut",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Perjalanan sebuah paket masuk diikuti dari driver sampai ke aplikasi. Pada langkah mana isi datanya disalin ke tempat lain di memori?",
+        "options": [
+          "Dari lapisan IP ke lapisan TCP saat port dicari",
+          "Dari kernel space ke user space saat recv() dilayani",
+          "Dari PREROUTING ke INPUT saat tujuan paket ditentukan",
+          "Dari driver ke lapisan IP saat SoftIRQ berjalan"
+        ],
+        "answer_index": 1,
+        "explanation": "Antarlapisan di dalam kernel, yang diserahkan hanya pointer ke skb. Aplikasi hidup di user space, jadi data dari receive buffer disalin melewati batas itu ketika read() atau recv() dilayani.",
+        "evidence_quote": "akan dibangunkan (*woken up*) guna menyalin data dari *kernel space* ke *user space*",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang admin menambahkan ribuan aturan firewall. Jumlah trafiknya tetap, tetapi latensi server naik. Mengapa ini bisa terjadi?",
+        "options": [
+          "Tiap paket dievaluasi terhadap aturan di hook yang dilewatinya",
+          "Tiap aturan memicu interupsi fisik tambahan dari NIC",
+          "Tiap aturan menambah satu salinan paket di receive buffer",
+          "Tiap hook menahan paket sampai antrean koneksi kosong"
+        ],
+        "answer_index": 0,
+        "explanation": "Netfilter hooks adalah titik pemeriksaan di sepanjang jalur paket. Makin banyak atau makin rumit aturannya, makin besar pekerjaan untuk setiap paket, sehingga latensinya bertambah.",
+        "evidence_quote": "Karena setiap paket harus dievaluasi di setiap *hook*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Panggilan suara dari sebuah mesin tersendat setiap kali mesin itu juga mengunggah berkas besar. Di bagian mana jalur keluar kernel paket suara dapat didahulukan?",
+        "options": [
+          "Di QDisc, saat paket mengantre sebelum ke driver",
+          "Di socket, saat payload disalin dari user space",
+          "Di lapisan transport, saat header UDP ditambahkan",
+          "Di lapisan IP, saat antarmuka keluar ditentukan"
+        ],
+        "answer_index": 0,
+        "explanation": "QDisc adalah antrean penjadwalan tempat kernel mengatur lalu lintas, misalnya mendahulukan VoIP yang sensitif terhadap latensi. Lapisan IP memilih antarmuka yang dilewati, sedangkan giliran berangkatnya diatur di QDisc.",
+        "evidence_quote": "memprioritaskan paket VoIP yang sensitif terhadap latensi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah server web menolak sebagian koneksi baru hanya ketika pengunjung melonjak tiba-tiba. Pengaturan mana yang paling sesuai untuk masalah ini?",
+        "options": [
+          "Menaikkan tcp_fin_timeout agar antrean koneksi masuk lebih panjang",
+          "Menaikkan somaxconn agar antrean koneksi masuk lebih panjang",
+          "Menurunkan tcp_fin_timeout agar koneksi baru lebih lama ditunggu",
+          "Menaikkan somaxconn agar socket yang selesai lebih lama dibuka"
+        ],
+        "answer_index": 1,
+        "explanation": "Parameter somaxconn menentukan batas antrean koneksi masuk, jadi nilai yang lebih besar membantu saat lonjakan. Parameter tcp_fin_timeout mengatur lama socket menunggu dalam status FIN-WAIT-2, yang terkait dengan pembersihan koneksi lama.",
+        "evidence_quote": "kita dapat mencegah penolakan koneksi baru ketika server menerima lonjakan beban trafik",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_mekanisme-sinkronisasi-kernel.html": [
+      {
+        "question": "Stok barang tercatat 50. Proses A akan mengurangi 8 dan proses B akan menambah 20. Tanpa penguncian, keduanya membaca angka 50, lalu B menyimpan hasilnya dan A menyimpan paling akhir. Berapa stok yang tercatat?",
+        "options": [
+          "70",
+          "58",
+          "62",
+          "42"
+        ],
+        "answer_index": 3,
+        "explanation": "A menghitung 50 − 8 = 42 dari nilai lama, lalu menimpa angka 70 yang sudah disimpan B. Hasil yang seharusnya adalah 62, tetapi penambahan oleh B hilang dari catatan.",
+        "evidence_quote": "\"hilang\" dari catatan karena tertimpa oleh hasil Proses B",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah tim memasang kunci hanya pada langkah menyimpan saldo. Langkah membaca saldo lama dibiarkan tanpa kunci. Apakah race condition-nya sudah teratasi?",
+        "options": [
+          "Belum, langkah menghitung juga perlu memakai semaphore tersendiri",
+          "Sudah, dua penyimpanan tidak lagi terjadi pada saat yang bersamaan",
+          "Belum, dua proses masih bisa berangkat dari saldo lama yang sama",
+          "Sudah, membaca saldo tidak mengubah data sehingga aman dilakukan"
+        ],
+        "answer_index": 2,
+        "explanation": "Masalahnya bermula ketika dua proses membaca nilai yang sama sebelum salah satunya menyimpan. Walaupun penyimpanan bergiliran, proses terakhir tetap menimpa hasil proses sebelumnya. Seluruh rangkaian baca, hitung, dan simpan perlu dikerjakan satu proses pada satu waktu.",
+        "evidence_quote": "cara memastikan hanya satu \"koki\" yang bisa mengakses \"talenan\" pada satu waktu",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah bagian kode hanya menaikkan satu penghitung bersama, lalu selesai. Mengapa penunggu kunci lebih baik berputar daripada ditidurkan?",
+        "options": [
+          "Ditidurkan membuat penghitung bisa diubah tanpa memegang kunci",
+          "Berputar membebaskan CPU untuk tugas lain selama kunci ditunggu",
+          "Berpindah tugas menambah overhead untuk waktu tunggu yang singkat",
+          "Berputar membuat pemegang kunci menyelesaikan tugasnya lebih cepat"
+        ],
+        "answer_index": 2,
+        "explanation": "Menidurkan thread memerlukan context switching, yang menjadi overhead tersendiri. Untuk bagian kode yang sangat pendek, berputar sebentar lebih murah, walaupun selama itu CPU tidak mengerjakan hal lain.",
+        "evidence_quote": "Cocok untuk penguncian durasi singkat karena tidak ada overhead *context switching*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu core memegang spinlock selama pekerjaan yang panjang, sedangkan tiga core lain menunggu kunci yang sama. Apa yang terjadi pada ketiga core itu?",
+        "options": [
+          "Ketiganya memakai salinan data sampai kunci lepas",
+          "Ketiganya sibuk memeriksa kunci tanpa kemajuan",
+          "Ketiganya masuk antrean tunggu lalu dibangunkan",
+          "Ketiganya beralih mengerjakan tugas lain dahulu"
+        ],
+        "answer_index": 1,
+        "explanation": "Spinlock memakai busy waiting, jadi CPU tetap aktif selama menunggu. Beralih ke tugas lain dan masuk antrean tunggu adalah perilaku mutex, yang lebih efisien untuk waktu tunggu yang lama.",
+        "evidence_quote": "CPU tetap aktif bekerja (berputar) saat menunggu kunci.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah penghitung diubah oleh kode proses biasa dan oleh interrupt handler. Keduanya memakai spinlock yang sama. Apa yang perlu dilakukan sisi proses saat mengambil kunci itu?",
+        "options": [
+          "Melepas kunci setiap kali ada interupsi yang masuk",
+          "Menonaktifkan interupsi lokal selama kunci dipegang",
+          "Menidurkan interrupt handler selama kunci dipegang",
+          "Mengganti kunci menjadi mutex saat berada di sisi proses"
+        ],
+        "answer_index": 1,
+        "explanation": "Untuk data yang juga disentuh interrupt handler, sisi proses memakai varian seperti spin_lock_irqsave(). Varian ini menonaktifkan interupsi lokal. Interrupt handler sendiri tidak boleh tidur, dan kedua sisi harus tetap memakai kunci yang sama.",
+        "evidence_quote": "sisi itu perlu varian seperti `spin_lock_irqsave()` agar interupsi lokal dinonaktifkan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah kantor punya tiga printer yang setara, dan tiap proses boleh memakai printer mana saja. Pengembang melindungi ketiganya dengan satu mutex. Apa akibatnya?",
+        "options": [
+          "Hanya satu proses bisa mencetak walau dua printer kosong",
+          "Proses yang menunggu terus berputar dan membebani CPU",
+          "Tiga proses bisa mencetak karena printernya ada tiga",
+          "Dua proses bisa memakai printer yang sama bersamaan"
+        ],
+        "answer_index": 0,
+        "explanation": "Mutex hanya mengizinkan satu pemegang pada satu waktu, berapa pun printer yang tersedia. Counting semaphore dengan nilai awal 3 lebih sesuai, sebab beberapa proses bisa masuk sekaligus sampai batas itu tercapai.",
+        "evidence_quote": "Jika mutex hanya mengizinkan satu akses (biner), semaphore bisa mengizinkan beberapa akses sekaligus",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah semaphore bernilai awal 4. Enam proses masing-masing menjalankan operasi P, dan belum ada yang menjalankan operasi V. Bagaimana keadaannya sekarang?",
+        "options": [
+          "Nilainya 4 dan dua proses menunggu",
+          "Nilainya 0 dan empat proses menunggu",
+          "Nilainya 0 dan dua proses menunggu",
+          "Nilainya 0 dan enam proses berjalan"
+        ],
+        "answer_index": 2,
+        "explanation": "Setiap P mengurangi nilai selama nilainya masih di atas 0, jadi empat proses pertama lolos dan nilainya menjadi 0. Dua proses sisanya menunggu tanpa mengurangi nilai lagi, sehingga nilainya tetap 0.",
+        "evidence_quote": "maka $S = S - 1$. Jika $S = 0$, tunggu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Data mana yang paling diuntungkan jika dilindungi dengan RCU?",
+        "options": [
+          "Penghitung yang dinaikkan semua CPU sepanjang waktu",
+          "Daftar aturan yang dibaca terus dan sesekali diganti",
+          "Catatan kejadian yang terus ditulis dan jarang dibuka",
+          "Antrean tugas yang terus diisi dan terus dikosongkan"
+        ],
+        "answer_index": 1,
+        "explanation": "RCU membuat pembacaan sangat ringan, sedangkan setiap perubahan mengharuskan writer menyalin data. Karena itu RCU cocok untuk data yang sering dibaca dan jarang diubah. Tiga contoh lain didominasi oleh perubahan.",
+        "evidence_quote": "RCU sangat efektif untuk struktur data yang sering dibaca tetapi jarang dimodifikasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengembang ingin menghemat memori. Begitu writer RCU mengalihkan pointer ke data baru, memori lama langsung dibebaskannya. Siapa yang bisa terkena masalah?",
+        "options": [
+          "Writer berikutnya yang akan menyalin data yang baru",
+          "Reader yang mulai membaca setelah pointer dialihkan",
+          "Writer itu sendiri, sebab salinannya ikut terhapus",
+          "Reader yang sudah mulai membaca sebelum pointer dialihkan"
+        ],
+        "answer_index": 3,
+        "explanation": "Reader yang datang lebih dulu masih memegang data lama. Grace period ada supaya kernel menunggu mereka selesai sebelum memori lama dibebaskan. Reader yang datang belakangan sudah diarahkan ke data baru.",
+        "evidence_quote": "Kernel menunggu sampai semua reader yang sedang mengakses data lama selesai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah interrupt handler perlu membaca data yang dilindungi RCU. Apakah ini diperbolehkan?",
+        "options": [
+          "Boleh, sebab reader RCU tidak perlu menunggu",
+          "Boleh, sebab interupsi mengakhiri grace period",
+          "Tidak, sebab reader RCU harus menyalin data dahulu",
+          "Tidak, sebab reader RCU tidur selama grace period"
+        ],
+        "answer_index": 0,
+        "explanation": "Larangan di interrupt handler berkaitan dengan tidur, dan reader RCU membaca tanpa menunggu kunci. Yang menyalin data adalah writer, sedangkan grace period menentukan kapan data lama boleh dibebaskan.",
+        "evidence_quote": "| **Konteks Interupsi** | Boleh | Tidak boleh | Boleh (untuk reader) |",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_keamanan-kernel-namespaces-dan-cgroups.html": [
+      {
+        "question": "Aplikasi di container A tidak dapat melihat satu pun proses di container B. Meski begitu, container B melambat karena A memakai hampir seluruh RAM mesin. Pengaturan apa yang kurang?",
+        "options": [
+          "Cgroups dengan batas CPU untuk container A",
+          "PID namespace terpisah untuk container A",
+          "Mount namespace terpisah untuk container B",
+          "Cgroups dengan batas memori untuk container A"
+        ],
+        "answer_index": 3,
+        "explanation": "Namespaces menentukan apa yang bisa dilihat sebuah proses, sehingga container yang tidak saling melihat pun masih bisa berebut RAM. Jatah RAM dibatasi lewat memory controller pada cgroups. Batas CPU hanya mengatur pembagian waktu CPU.",
+        "evidence_quote": "**Memory Controller:** Membatasi alokasi RAM.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari dalam container, sebuah aplikasi terlihat sebagai PID 1. Dari host, aplikasi itu terlihat sebagai PID 7310. Bagaimana memahaminya?",
+        "options": [
+          "Dua proses berjalan, satu di host dan satu di container",
+          "Container memakai kernel sendiri yang memulai nomor dari 1",
+          "Nomor 7310 adalah nomor lama sebelum container dimulai",
+          "Satu proses diberi nomor yang berbeda di tiap namespace"
+        ],
+        "answer_index": 3,
+        "explanation": "PID namespace memberi proses di dalamnya penomoran tersendiri, sehingga aplikasi merasa menjadi proses pertama. Host tetap melihat proses yang sama dengan nomor miliknya sendiri.",
+        "evidence_quote": "sebuah aplikasi merasa menjadi proses nomor 1 (PID 1 atau `init`), padahal di host system",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah mount namespace baru saja dibuat dan belum ada mount yang diubah di dalamnya. Apa yang dilihat proses di dalam namespace itu?",
+        "options": [
+          "Daftar mount yang sama dengan milik induknya",
+          "Daftar mount gabungan dari semua namespace",
+          "Daftar mount kosong yang harus diisi sendiri",
+          "Daftar mount yang hanya memuat /proc dan /sys"
+        ],
+        "answer_index": 0,
+        "explanation": "Namespace baru berangkat dari salinan peta mount milik induknya. Pemisahannya baru terasa ketika ada mount yang diubah di dalam, sebab perubahan itu tidak terlihat oleh namespace lain.",
+        "evidence_quote": "isinya awalnya sama dengan milik induknya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah proses berjalan sebagai root di dalam container yang memakai user namespace. Hak apa yang dimiliki proses itu di host?",
+        "options": [
+          "Hak pengguna biasa tanpa keistimewaan",
+          "Hak root, sebab kernelnya dipakai bersama",
+          "Hak root, tetapi hanya untuk membaca file",
+          "Hak pengguna biasa yang boleh memakai sudo"
+        ],
+        "answer_index": 0,
+        "explanation": "User namespace membuat status root hanya berlaku di dalam namespace, sedangkan di host proses itu dipandang sebagai pengguna tanpa keistimewaan. Kernel memang dipakai bersama, tetapi status root di container tidak otomatis ikut terbawa ke host.",
+        "evidence_quote": "tetapi hanya menjadi non-privileged user di host system",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah proses berada di cgroup dengan batas memori 100 MB. Proses itu terus meminta memori sampai melewati batasnya, padahal RAM di host masih longgar. Apa yang dapat terjadi?",
+        "options": [
+          "Kernel memindahkan proses itu ke namespace yang longgar",
+          "Proses berjalan terus sebab RAM host belum habis",
+          "Kernel menghentikan proses itu lewat OOM killer",
+          "Kernel menaikkan batas grup mengikuti RAM yang kosong"
+        ],
+        "answer_index": 2,
+        "explanation": "Memory controller menilai pemakaian terhadap batas grup, sehingga longgarnya RAM di host tidak menolong. Dengan menghentikan proses yang melewati batas, kernel menjaga kestabilan sistem.",
+        "evidence_quote": "kernel akan menghentikannya (lewat OOM killer) demi menjaga kestabilan sistem",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Skrip yang keliru di dalam container terus menggandakan dirinya menjadi proses baru. Pengaturan mana yang langsung membatasi jumlah proses tersebut?",
+        "options": [
+          "IO controller pada cgroups",
+          "PIDs controller pada cgroups",
+          "PID namespace pada container",
+          "CPU controller pada cgroups"
+        ],
+        "answer_index": 1,
+        "explanation": "PIDs controller membatasi jumlah maksimal proses baru untuk mencegah fork bomb. PID namespace namanya mirip, tetapi tugasnya memisahkan nomor dan pandangan proses, tanpa membatasi jumlahnya.",
+        "evidence_quote": "Membatasi jumlah maksimal proses baru yang bisa dibuat untuk mencegah *fork bomb*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Grup A berbobot CPU 200 dan grup B berbobot 600. Keduanya terus sibuk sehingga CPU selalu penuh. Berapa porsi waktu CPU untuk grup A?",
+        "options": [
+          "20%",
+          "33%",
+          "75%",
+          "25%"
+        ],
+        "answer_index": 3,
+        "explanation": "Porsi A adalah bobotnya dibagi jumlah kedua bobot, yaitu 200 / (200 + 600) = 25%. Angka 33% muncul jika kamu membagi 200 dengan bobot B saja, sedangkan 75% adalah porsi milik B.",
+        "evidence_quote": "kernel membagi waktu CPU secara proporsional sesuai bobot tersebut",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah grup cgroups berbobot CPU kecil bersebelahan dengan grup berbobot besar. Malam hari, grup besar menganggur dan grup kecil ternyata bisa memakai CPU jauh di atas porsi bobotnya. Mengapa?",
+        "options": [
+          "Bobot grup kecil dinaikkan kernel ketika mesin sedang sepi",
+          "Porsi menurut bobot hanya berlaku pada awal grup dibuat",
+          "Porsi menurut bobot baru berlaku saat CPU diperebutkan",
+          "Bobot grup besar dipindahkan kernel ke grup yang sibuk"
+        ],
+        "answer_index": 2,
+        "explanation": "Bobot dipakai untuk membagi CPU ketika beberapa grup membutuhkannya bersamaan. Saat pesaingnya menganggur, tidak ada yang perlu dibagi. Angka bobotnya sendiri tidak berubah.",
+        "evidence_quote": "ketika terjadi perebutan CPU",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pada cgroups v1, satu aplikasi bisa ditempatkan di pengelompokan yang berbeda untuk CPU dan untuk memori, sehingga pengaturannya kerap tidak konsisten. Apa yang diubah pada v2?",
+        "options": [
+          "Tiap controller diberi tree tersendiri yang lebih rapi",
+          "Batas CPU dan memori dilebur menjadi satu angka kuota",
+          "Semua controller memakai satu tree yang sama",
+          "Pengelompokan proses dipindahkan ke PID namespace"
+        ],
+        "answer_index": 2,
+        "explanation": "Cgroups v2 memakai unified hierarchy, sehingga koordinasi antara pembatasan memori dan I/O menjadi lebih baik. Tree yang terpisah untuk tiap controller adalah susunan v1.",
+        "evidence_quote": "Semua controller berada dalam satu struktur tree yang sama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim merasa container-nya sudah aman karena semua namespace aktif dan cgroups sudah membatasi resource. Ancaman mana yang masih bisa menembus kedua lapisan itu?",
+        "options": [
+          "Pemakaian seluruh RAM oleh salah satu container",
+          "Eksploitasi bug kernel dari dalam container",
+          "Pengiriman sinyal kill ke proses container lain",
+          "Pembuatan proses baru tanpa henti di container"
+        ],
+        "answer_index": 1,
+        "explanation": "Namespaces tidak selalu dapat melindungi host ketika sebuah proses berhasil mengeksploitasi bug kernel. Karena itu, keamanan kernel dirancang berlapis bersama fitur lain seperti seccomp dan AppArmor. Tiga ancaman lainnya sudah ditangani PID namespace atau cgroups.",
+        "evidence_quote": "berhasil mengeksploitasi kernel bug, Namespaces tidak selalu dapat melindungi host system",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_proses-booting-dan-inisialisasi-sistem.html": [
+      {
+        "question": "Menu GRUB tampil di layar. Setelah sebuah kernel dipilih, muncul pesan bahwa file vmlinuz tidak ditemukan. Tahap mana yang terhenti?",
+        "options": [
+          "PID 1 menjalankan layanan sistem",
+          "BIOS atau UEFI menjalankan POST",
+          "Kernel mengekstrak dirinya di RAM",
+          "Bootloader memuat kernel ke RAM"
+        ],
+        "answer_index": 3,
+        "explanation": "Memuat vmlinuz dan initramfs ke RAM adalah tugas bootloader seperti GRUB. POST sudah selesai karena GRUB sempat tampil, sedangkan ekstraksi baru bisa dimulai setelah file kernel berada di memori.",
+        "evidence_quote": "Bootloader memuat file kernel (biasanya bernama `vmlinuz`)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum start_kernel() berjalan, kernel lebih dulu membongkar dirinya di RAM. Apa alasan langkah ini diperlukan?",
+        "options": [
+          "File kernel digabung dengan driver dari initramfs",
+          "File kernel dikompresi untuk menghemat ruang",
+          "File kernel dienkripsi agar tidak bisa diubah",
+          "File kernel dipecah agar muat di memori bootloader"
+        ],
+        "answer_index": 1,
+        "explanation": "File vmlinuz biasanya disimpan dalam keadaan terkompresi, sehingga image yang sebenarnya harus diekstrak dahulu ke memori. Setelah itu, barulah eksekusi beralih ke start_kernel().",
+        "evidence_quote": "biasanya disimpan dalam keadaan terkompresi untuk menghemat ruang penyimpanan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Temanmu ingin memasang aplikasi pencatat untuk merekam kegagalan inisialisasi memory management di start_kernel(). Mengapa rencana itu tidak akan berhasil?",
+        "options": [
+          "Kegagalan itu terjadi di bootloader, di luar kernel",
+          "Sistem sudah gagal sebelum aplikasi apa pun berjalan",
+          "Aplikasi hanya bisa mencatat kegagalan di dalam initramfs",
+          "Kegagalan itu baru terasa setelah layanan jaringan aktif"
+        ],
+        "answer_index": 1,
+        "explanation": "start_kernel() menyiapkan subsistem dasar kernel, jauh sebelum user space ada. Jika memory management gagal disiapkan, sistem berhenti seketika, sehingga pencatat di user space tidak sempat hidup.",
+        "evidence_quote": "kegagalan sistem terjadi secara instan, bahkan sebelum aplikasi apa pun sempat dijalankan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Root file system sebuah komputer berada di SSD NVMe. Masalah apa yang membuat kernel memerlukan bantuan initramfs untuk mencapainya?",
+        "options": [
+          "File init di SSD harus berjalan sebelum kernel dimuat",
+          "Kernel di SSD terkompresi dan butuh alat ekstrak dari luar",
+          "Driver untuk membaca SSD bisa tersimpan di SSD itu juga",
+          "SSD harus diformat ulang ke ext4 sebelum dapat dibaca"
+        ],
+        "answer_index": 2,
+        "explanation": "Kernel butuh driver untuk membuka media penyimpanan, padahal driver itu sering kali berada di dalam media yang sama. Initramfs sudah dimuat ke RAM oleh bootloader, sehingga driver bisa diambil dari sana lebih dulu.",
+        "evidence_quote": "driver untuk membaca media penyimpanan sering kali disimpan di dalam media penyimpanan itu sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah disk dipindahkan ke mesin dengan pengontrol RAID yang berbeda. GRUB tampil dan log kernel sempat berjalan, lalu sistem berhenti karena root partition tidak terdeteksi. Dugaan mana yang paling masuk akal?",
+        "options": [
+          "Kernel gagal mengekstrak dirinya sesudah dimuat",
+          "Driver untuk pengontrol itu tidak ada di initramfs",
+          "Bootloader gagal memuat kernel dan initramfs ke RAM",
+          "PID 1 gagal menyalakan layanan RAID di user space"
+        ],
+        "answer_index": 1,
+        "explanation": "Log kernel menandakan kernel sudah dimuat dan diekstrak. Langkah berikutnya adalah memuat driver penyimpanan dari initramfs, lalu beralih ke root di disk. Tanpa driver yang cocok, partisinya tidak terlihat. Layanan user space baru menyusul sesudahnya.",
+        "evidence_quote": "Lingkungan sementara ini dipakai untuk memuat driver esensial, seperti driver NVMe atau RAID.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Apa yang berubah ketika switch root dijalankan dalam proses booting?",
+        "options": [
+          "Direktori / berpindah dari initramfs ke partisi di disk",
+          "Hak root berpindah dari kernel ke pengguna pertama",
+          "Kernel berpindah dari RAM ke partisi utama di disk",
+          "Isi partisi di disk disalin ke dalam initramfs di RAM"
+        ],
+        "answer_index": 0,
+        "explanation": "Initramfs hanya menjadi file system sementara di RAM. Setelah driver penyimpanan aktif, letak direktori root dialihkan ke file system utama. Kata root di sini berarti direktori /, tanpa kaitan dengan akun root.",
+        "evidence_quote": "untuk memindahkan direktori root (`/`) ke partisi *file system* utama di hard disk",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kernel mencari program init di beberapa lokasi. File /sbin/init, /etc/init, dan /bin/init tidak ada, sedangkan /bin/sh tersedia dan berfungsi. Apa yang terjadi?",
+        "options": [
+          "Kernel panic karena init utama tidak ditemukan",
+          "Kernel mengulang pencarian dari /sbin/init",
+          "Kernel menjalankan shell itu sebagai anak PID 1",
+          "Kernel menjalankan shell itu sebagai PID 1"
+        ],
+        "answer_index": 3,
+        "explanation": "Lokasi dicoba satu per satu, dan /bin/sh menjadi cadangan terakhir. Program yang berhasil dijalankan dari daftar itu menjadi PID 1, termasuk shell. Pada tahap ini, kernel panic terjadi jika semua kandidat init gagal dieksekusi.",
+        "evidence_quote": "`/bin/sh` (digunakan sebagai cadangan terakhir)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sistem sudah menyala normal, lalu proses PID 1 berakhir karena suatu kesalahan. Apa akibatnya?",
+        "options": [
+          "Seluruh sistem mengalami kernel panic",
+          "Sistem kembali ke initramfs dan mencari init lagi",
+          "Layanan baru gagal, tetapi aplikasi lama tetap jalan",
+          "Kernel mengangkat proses lain menjadi PID 1"
+        ],
+        "answer_index": 0,
+        "explanation": "PID 1 adalah induk dari proses-proses lain, jadi berakhirnya PID 1 jauh lebih serius daripada berhentinya satu layanan. Keadaan ini langsung berujung pada kernel panic. Pencarian program init di beberapa lokasi adalah bagian dari proses booting.",
+        "evidence_quote": "Jika PID 1 terhenti atau gagal dieksekusi, sistem akan langsung mengalami **kernel panic**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam keluaran dmesg, sebuah baris bertanda 0.540000 dan baris tepat di bawahnya bertanda 6.840000. Apa yang bisa kamu baca dari kedua angka itu?",
+        "options": [
+          "Ada jeda sekitar 6,3 detik di antara kedua catatan",
+          "Peristiwa kedua terjadi 6,84 detik setelah yang pertama",
+          "Catatan kedua dibuat 6,84 detik sebelum dmesg dibuka",
+          "Peristiwa kedua berlangsung selama 6,84 detik penuh"
+        ],
+        "answer_index": 0,
+        "explanation": "Angka di awal baris adalah detik sejak booting dimulai, jadi jeda didapat dari selisihnya: 6,84 − 0,54 = 6,3 detik. Angka 6,84 sendiri menunjukkan jarak dari awal booting, sedangkan jarak dari catatan sebelumnya lebih pendek.",
+        "evidence_quote": "menampilkan catatan waktu (dalam detik) terhitung sejak booting dimulai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kernel sudah selesai menyiapkan subsistemnya dan root file system sudah di-mount. Jaringan dan tampilan grafis belum menyala. Siapa yang kemudian menjalankannya?",
+        "options": [
+          "rest_init(), dengan membuat thread untuk tiap layanan",
+          "Bootloader, setelah kernel mengembalikan kendali",
+          "PID 1, misalnya systemd, di tingkat user space",
+          "start_kernel(), lewat daftar subsistem berikutnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Layanan seperti jaringan, GUI, dan daemon dijalankan oleh PID 1 di user space. Tugas rest_init() adalah membuat thread yang menjadi PID 1, sedangkan bootloader sudah menyerahkan kendali sepenuhnya di awal.",
+        "evidence_quote": "mulai dijalankan oleh PID 1 di tingkat user space",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

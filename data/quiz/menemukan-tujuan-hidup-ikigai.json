@@ -1,0 +1,1457 @@
+{
+  "book": "menemukan-tujuan-hidup-ikigai",
+  "chapters": {
+    "content/01_pendahuluan-memahami-konsep-ikigai.html": [
+      {
+        "question": "Empat penjual bekal di pasar bercerita tentang pekerjaan mereka. Cerita siapa yang sekaligus memuat dua hal yang paling erat dengan ikigai?",
+        "options": [
+          "Aku kenal semua pembeli, dan tiap pagi kami bertukar kabar",
+          "Aku berjualan supaya terbukti bahwa aku bisa hidup mandiri",
+          "Aku hafal resepnya sejak kecil, dan hasilnya jarang gagal",
+          "Aku berjualan supaya anak-anak di gang ini sempat sarapan"
+        ],
+        "answer_index": 3,
+        "explanation": "Ikigai erat dengan mengapa kamu melakukan sesuatu dan bagaimana hal itu menghubungkanmu dengan dunia di sekitar. Keinginan hidup mandiri sudah berupa alasan, tetapi belum menyebut hubungan dengan sekitar. Bertukar kabar dengan pembeli sudah berupa hubungan, tetapi alasannya belum terdengar.",
+        "evidence_quote": "Ikigai sangat erat kaitannya dengan *mengapa* kamu melakukan suatu hal, serta bagaimana hal tersebut menghubungkanmu dengan dunia di sekitar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pelajar bahasa Jepang iseng menempelkan unsur \"gai\" dari kata ikigai pada kata yang berarti belajar. Kalau yang dipakai adalah arti unsur \"gai\" itu sendiri, gabungan itu paling dekat dengan makna apa?",
+        "options": [
+          "Alasan yang membuat orang belajar",
+          "Semangat yang mendorong untuk belajar",
+          "Nilai yang terkandung dalam belajar",
+          "Kebiasaan belajar sepanjang kehidupan"
+        ],
+        "answer_index": 2,
+        "explanation": "\"Iki\" berarti kehidupan dan \"gai\" bermakna nilai atau hasil, sehingga ikigai merujuk pada nilai sebuah kehidupan. Kata \"alasan\" menggoda karena ikigai sering diartikan sebagai alasan keberadaan, padahal unsur \"gai\" sendiri berbicara tentang nilai.",
+        "evidence_quote": "yang bermakna \"nilai\" atau \"hasil\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana urutan yang menghubungkan ikigai dengan kesehatan warga lanjut usia di Okinawa?",
+        "options": [
+          "Tubuh yang sehat membuat mereka terus bergerak, lalu alasan hidup terbentuk",
+          "Alasan hidup membuat mereka terus bergerak, lalu kesehatan ikut tertopang",
+          "Alasan hidup membuat mereka rajin berkumpul, lalu kesehatan ikut tertopang",
+          "Alasan hidup membuat pikiran mereka tenang, lalu tidur dan kesehatan membaik"
+        ],
+        "answer_index": 1,
+        "explanation": "Warga Okinawa digambarkan punya alasan kuat untuk terus bergerak, dan pada akhirnya hal itu ikut menopang kesehatan fisik serta kebahagiaan mereka. Urutan yang berangkat dari tubuh sehat membalik sebab dan akibatnya.",
+        "evidence_quote": "Mereka punya alasan kuat untuk terus bergerak, yang pada akhirnya ikut menopang kesehatan fisik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer penjualan mencapai semua target, tetapi merasa hampa dan lelah secara emosional. Perubahan mana yang paling mencerminkan peran ikigai dalam menghadapi keadaan itu?",
+        "options": [
+          "Mengambil cuti panjang supaya tenaganya pulih kembali",
+          "Membagi tugas ke anggota tim agar jam kerjanya lebih ringan",
+          "Beralih menjual produk yang bonusnya lebih besar baginya",
+          "Beralih menjual produk yang memang ia percayai manfaatnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Ikigai bekerja lewat penyelarasan pekerjaan dengan hasrat dan prinsip pribadi, yang dapat membantu menekan lelah emosional. Cuti dan pembagian tugas mengurangi beban, sedangkan isi pekerjaannya tetap sama. Kelelahan yang berlarut tetap perlu dibicarakan dengan tenaga profesional.",
+        "evidence_quote": "Menyelaraskan pekerjaan dengan hasrat dan prinsip pribadi dapat membantu menekan rasa lelah emosional.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua kepala toko menangani beban kerja yang sama berat. Yang memiliki pegangan tujuan tampak lebih stabil secara mental. Kaitan mana antara tujuan dan stres yang menjelaskannya?",
+        "options": [
+          "Arah langkahnya jelas, jadi stresnya lebih terkendali",
+          "Tujuannya cepat tercapai, jadi stresnya lebih terkendali",
+          "Stresnya ringan, jadi arah langkahnya mudah terlihat",
+          "Tujuannya tinggi, jadi stres ia terima sebagai hal wajar"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang yang punya pegangan tujuan biasanya lebih stabil karena tahu persis ke mana akan melangkah, sehingga stresnya lebih terkendali. Yang disebut adalah kejelasan arah, jadi tujuannya tidak perlu tercapai dulu. Penjelasan yang berangkat dari stres ringan membalik urutannya, padahal beban kedua kepala toko itu sama berat.",
+        "evidence_quote": "Tingkat stres lebih terkendali karena mereka tahu persis ke mana akan melangkah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Warung makan pertama seseorang tutup setelah setahun. Ia paham betul mengapa ia ingin memberi makan orang. Tanggapan mana yang paling sesuai dengan cara ikigai memandang kegagalan?",
+        "options": [
+          "Hasilnya di luar kendaliku, jadi kuterima dengan lapang",
+          "Pengalamannya sudah berharga, jadi aku cukup puas",
+          "Tujuanku perlu diganti dengan yang lebih terjangkau",
+          "Jalanku jadi lebih panjang, dan arahku masih sama"
+        ],
+        "answer_index": 3,
+        "explanation": "Bagi orang yang paham alasan dasarnya, kegagalan terasa sebagai jalan memutar sementara, sehingga tujuannya tetap dikejar. Menerima dengan lapang terdengar bijak, tetapi tanggapan itu belum memuat rencana untuk kembali ke tujuan.",
+        "evidence_quote": "Kegagalan terasa sebagai jalan memutar sementara.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pegawai ditawari jabatan baru yang akan menyita sore harinya, waktu yang biasa ia pakai untuk mengajar anak-anak tetangga. Ia diminta memberi jawaban pekan ini. Manfaat ikigai mana yang paling ia perlukan?",
+        "options": [
+          "Menyortir hal yang lebih diutamakan",
+          "Menekan rasa lelah secara emosional",
+          "Menjaga semangat dalam rutinitas",
+          "Mempererat hubungan dengan komunitas"
+        ],
+        "answer_index": 0,
+        "explanation": "Ikigai membantu menyortir prioritas sehingga keputusan karier dan pembagian waktu lebih jelas. Hubungan dengan komunitas yang membaik juga termasuk manfaat ikigai, tetapi yang ia hadapi sekarang adalah dua hal yang berebut waktu.",
+        "evidence_quote": "Ikigai membantumu menyortir prioritas, membuat keputusan karier dan alokasi waktu bebas menjadi lebih jelas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang warga yang menjunjung keterbukaan menjadi bendahara RT dan rajin menempel laporan kas. Lama-lama hubungannya dengan warga membaik. Bagaimana ikigai menjelaskan perubahan itu?",
+        "options": [
+          "Perannya memberinya kedudukan yang dihormati",
+          "Perannya memakai kemampuan yang ia kuasai",
+          "Perannya sejalan dengan nilai yang ia pegang",
+          "Perannya membuatnya lebih sering bertemu warga"
+        ],
+        "answer_index": 2,
+        "explanation": "Hubungan dengan komunitas ikut membaik saat seseorang menjalani peran yang sejalan dengan nilai yang ia pegang, di sini keterbukaan. Sering bertemu warga terdengar masuk akal, tetapi penjelasan itu berlaku untuk peran apa saja dan belum menyentuh nilainya.",
+        "evidence_quote": "Saat kita menghidupi peran yang sejalan dengan nilai yang kita pegang, hubungan dengan komunitas di sekitar ikut membaik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah musibah besar, seorang penyintas ditanya apa yang membuatnya tetap teguh. Jawaban mana yang menggambarkan peran ikigai?",
+        "options": [
+          "Aku yakin keadaan sesulit apa pun akan berlalu",
+          "Tetangga dan kerabatku datang membantu setiap hari",
+          "Murid-muridku masih menunggu, dan mengajar itu hidupku",
+          "Aku pernah melewati masa yang lebih berat dari ini"
+        ],
+        "answer_index": 2,
+        "explanation": "Saat masalah berat datang, hal yang kamu anggap bernilai, di sini mengajar, menjadi pegangan agar tidak goyah. Bantuan kerabat, pengalaman, dan keyakinan bahwa keadaan akan berlalu berasal dari sumber lain. Siapa pun yang merasa sangat tertekan tetap layak mencari bantuan profesional.",
+        "evidence_quote": "nilai hidup inilah yang menjadi pegangan agar kamu tidak goyah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di usia 20-an seseorang bersemangat bangun pagi untuk melatih tim basket. Di usia 45 semangat itu berpindah ke kebun komunitas. Temannya menyimpulkan bahwa ikigai yang dulu keliru. Sifat ikigai mana yang ia lupakan?",
+        "options": [
+          "Ikigai muncul pada saat orang merasa benar-benar hidup",
+          "Ikigai menyesuaikan diri dengan minat dan keadaan hidup",
+          "Ikigai menghubungkan orang dengan dunia di sekitarnya",
+          "Ikigai menuntun orang kepada kepuasan batin yang dalam"
+        ],
+        "answer_index": 1,
+        "explanation": "Ikigai adalah proses adaptasi seumur hidup yang mengikuti pergeseran minat, kedewasaan, dan lingkungan, jadi keduanya bisa sama-sama ikigai. Sifat lain seperti rasa benar-benar hidup memang melekat pada ikigai, tetapi tidak menjelaskan mengapa isinya berpindah.",
+        "evidence_quote": "Ini merupakan proses adaptasi seumur hidup seiring pergeseran minat",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/02_empat-pilar-utama-ikigai.html": [
+      {
+        "question": "Kamu ragu apakah berkebun termasuk hal yang kamu cintai atau sekadar hal yang kamu kuasai. Pertanyaan mana yang paling membantu memastikan bahwa kamu mencintainya?",
+        "options": [
+          "Apakah tanamanku tumbuh lebih subur tiap musim?",
+          "Apakah aku merasa lebih segar setelah berkebun?",
+          "Apakah aku ingin terus menambah ilmu berkebun?",
+          "Apakah tetangga sering meminta saran soal tanaman?"
+        ],
+        "answer_index": 1,
+        "explanation": "Kegiatan yang dicintai menjadi sumber energi, sehingga kamu lebih segar setelah melakukannya. Dimintai saran, ingin terus belajar, dan hasil yang makin bagus lebih menunjuk ke pilar 'Apa yang Kamu Kuasai'.",
+        "evidence_quote": "Kegiatan ini menjadi sumber energi, sehingga setelah melakukannya kamu merasa lebih segar dan bersemangat.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang remaja rajin mengunggah video memasak. Begitu penontonnya sepi, ia berhenti memasak, di dapurnya sendiri pun tidak lagi. Keputusan berhenti memasak itu paling membuat kita meragukan pilar mana?",
+        "options": [
+          "Apa yang Kamu Cintai",
+          "Apa yang Dapat Menghasilkan Uang",
+          "Apa yang Dibutuhkan Dunia",
+          "Apa yang Kamu Kuasai"
+        ],
+        "answer_index": 0,
+        "explanation": "Gairah yang autentik akan terus dikerjakan meskipun tidak ada yang memperhatikan. Penonton yang sepi menggoda kita untuk menunjuk pilar uang, padahal yang terhenti adalah kegiatan memasaknya sendiri, termasuk saat tidak direkam.",
+        "evidence_quote": "sesuatu yang akan terus kamu kerjakan meskipun tidak ada orang lain yang memperhatikan atau menghargainya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penjahit ragu menulis \"menjahit\" di pilar 'Apa yang Kamu Kuasai'. Pertanyaan mana yang paling tepat ia pakai untuk memutuskan?",
+        "options": [
+          "Apakah aku sudah menjahit cukup lama dan rutin setiap hari?",
+          "Apakah jahitanku lebih rapi daripada penjahit lain di kota ini?",
+          "Apakah penjahit senior sudah menganggapku setara dengan mereka?",
+          "Apakah aku yakin pada hasilku dan pelanggan terbantu?"
+        ],
+        "answer_index": 3,
+        "explanation": "Menguasai sesuatu berarti cukup kompeten untuk percaya diri dan memberi nilai bagi orang lain. Membandingkan diri dengan penjahit lain memasang syarat yang terlalu tinggi, karena kamu tidak harus menjadi yang terbaik.",
+        "evidence_quote": "Menguasai sesuatu berarti memiliki tingkat kompetensi yang membuatmu percaya diri dan mampu memberikan nilai bagi orang lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu merasa tidak punya apa pun untuk pilar 'Apa yang Kamu Kuasai'. Alasannya, ia tidak berbakat sejak kecil. Tanggapan mana yang paling tepat?",
+        "options": [
+          "Kegiatan yang membuatmu lupa waktu juga masuk pilar itu",
+          "Keinginan untuk terus belajar sudah cukup untuk pilar itu",
+          "Keahlian yang tumbuh dari praktik juga masuk pilar itu",
+          "Bakat alami sering baru tampak setelah seseorang dewasa"
+        ],
+        "answer_index": 2,
+        "explanation": "Pilar ini memadukan bakat alami dengan keahlian yang dikembangkan lewat pendidikan, pelatihan, pengalaman, dan praktik langsung. Keinginan terus belajar termasuk cirinya, tetapi pilar ini juga menuntut tingkat keahlian. Lupa waktu lebih menunjuk ke pilar cinta.",
+        "evidence_quote": "merupakan perpaduan antara bakat alami dan keahlian yang telah kamu kembangkan melalui pendidikan, pelatihan, pengalaman, maupun praktik langsung",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pembuat sepatu bercerita tentang usahanya. Kalimat mana yang paling menunjuk ke pilar 'Apa yang Dibutuhkan Dunia'?",
+        "options": [
+          "Banyak buruh di sini kakinya lecet karena sepatunya buruk",
+          "Toko-toko di kota rutin memesan sepatu dari bengkelku",
+          "Aku lupa waktu kalau sudah mulai memotong kulit",
+          "Perajin lain sering bertanya kepadaku soal teknik jahit"
+        ],
+        "answer_index": 0,
+        "explanation": "Pilar ketiga berangkat dari masalah atau kesulitan orang di sekitar yang ingin dan mampu kamu bantu. Pesanan rutin dari toko juga terdengar seperti kebutuhan, tetapi itu menandai permintaan pasar, ciri pilar penghasilan.",
+        "evidence_quote": "adalah tentang menemukan celah, masalah, atau kebutuhan mendesak di sekitarmu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang warga rutin menambal lubang di jalan depan gangnya. Ia merasa itu belum termasuk pilar 'Apa yang Dibutuhkan Dunia'. Alasan mana yang paling tepat untuk meluruskan anggapannya?",
+        "options": [
+          "Menambal jalan sudah menjadi keahlian yang ia miliki",
+          "Kebutuhan di tingkat gang pun termasuk pilar ini",
+          "Lubang jalan juga menjadi masalah di banyak kota",
+          "Kebutuhan lokal lebih penting daripada isu global"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebutuhan dunia bisa berada di tingkat lokal, global, maupun komunitas tertentu, asalkan yang dilakukan berdampak nyata. Alasan bahwa banyak kota mengalaminya masih mengandaikan kebutuhan itu harus luas. Skala lokal dan global sama-sama terhitung, tanpa urutan mana yang lebih penting.",
+        "evidence_quote": "baik di tingkat lokal, global, maupun dalam komunitas tertentu, yang ingin dan mampu kamu bantu selesaikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu ragu ikut memasak di dapur umum karena merasa belum mengenal dirinya. Pandangan mana yang paling sesuai dengan inti pilar 'Apa yang Dibutuhkan Dunia'?",
+        "options": [
+          "Melayani dan mengenal diri perlu waktu masing-masing",
+          "Orang kerap mengenal dirinya ketika sibuk melayani",
+          "Orang yang sudah mengenal dirinya melayani lebih tepat",
+          "Melayani orang lain lebih penting daripada mengenal diri"
+        ],
+        "answer_index": 1,
+        "explanation": "Inti pilar ketiga adalah bahwa kamu sering menemukan dirimu justru saat melayani orang lain, jadi ia bisa mulai sekarang. Pandangan bahwa diri perlu dikenal lebih dulu membalik urutan itu.",
+        "evidence_quote": "Sering kali kamu justru menemukan dirimu saat sibuk melayani orang lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karangan bunga buatanmu dicari orang dan laku dengan harga bagus setiap Hari Ibu. Di bulan lain kamu hidup dari tabungan. Ciri mana dari pilar 'Apa yang Dapat Menghasilkan Uang' yang belum terpenuhi?",
+        "options": [
+          "Pembeli yang mampu dan bersedia membayar karyamu",
+          "Pihak yang meminta produk yang kamu tawarkan",
+          "Karya yang dianggap bernilai tinggi oleh pembelinya",
+          "Pendapatan yang menopang hidup secara berkelanjutan"
+        ],
+        "answer_index": 3,
+        "explanation": "Bunga yang dicari dan laku dengan harga bagus menunjukkan adanya permintaan, kesediaan membayar, dan nilai di mata pembeli. Yang belum ada adalah pemasukan yang cukup untuk menopang hidupmu sepanjang tahun.",
+        "evidence_quote": "Pendapatan tersebut mampu menjadi sumber yang dapat menopang gaya hidupmu secara berkelanjutan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang teman bertanya untuk apa uang dijadikan salah satu pilar dalam pencarian makna hidup. Jawaban mana yang paling sesuai dengan peran pilar itu?",
+        "options": [
+          "Supaya kebutuhan hidupmu tercukupi dalam jangka panjang",
+          "Supaya terbukti bahwa dunia membutuhkan karyamu",
+          "Supaya gairahmu tetap ada saat kegiatannya terasa berat",
+          "Supaya kamu tahu seberapa besar bakatmu dihargai"
+        ],
+        "answer_index": 0,
+        "explanation": "Pilar keempat adalah sisi praktis ikigai yang menjaga keberlanjutan hidup dengan memenuhi kebutuhan finansial. Gairah menjadi urusan pilar pertama, sedangkan kebutuhan dunia menjadi urusan pilar ketiga.",
+        "evidence_quote": "merupakan aspek praktis dari Ikigai yang berfokus pada keberlanjutan hidup",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang lulusan baru langsung mencari satu pekerjaan yang memenuhi keempat pilar, lalu kebingungan. Urutan mana yang dianjurkan untuk memulai?",
+        "options": [
+          "Lihat pertemuannya dulu, lalu kenali tiap pilar",
+          "Kuatkan satu pilar dulu, lalu tambahkan yang lain",
+          "Kenali tiap pilar dulu, lalu lihat pertemuannya",
+          "Amankan pilar uang dulu, lalu kenali yang lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Memahami keempat pilar secara terpisah disebut langkah pertama yang kuat, dan setelah itu barulah dilihat bagaimana pilar-pilar itu bersinggungan. Mengamankan uang dulu terdengar aman, tetapi tiga sisi lain dibiarkan belum dikenali.",
+        "evidence_quote": "Memahami keempat pilar ini secara terpisah adalah langkah pertama yang kuat.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_zona-persimpangan-mengurai-makna-ikigai.html": [
+      {
+        "question": "Apa yang membedakan zona Passion dari zona Misi, padahal keduanya sama-sama memuat hal yang kamu cintai?",
+        "options": [
+          "Passion bertemu kebutuhan dunia, Misi bertemu keahlian",
+          "Passion bertemu keahlian, Misi bertemu sumber penghasilan",
+          "Passion bertemu penghasilan, Misi bertemu kebutuhan dunia",
+          "Passion bertemu keahlian, Misi bertemu kebutuhan dunia"
+        ],
+        "answer_index": 3,
+        "explanation": "Keduanya berbagi pilar cinta, dan pilar keduanya yang berbeda: Passion ditambah hal yang kamu kuasai, Misi ditambah hal yang dibutuhkan dunia. Penghasilan belum masuk ke kedua zona ini.",
+        "evidence_quote": "yang merupakan perpaduan antara apa yang kamu cintai dan apa yang dibutuhkan dunia",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah banjir, warga butuh orang untuk mengelola posko dan tersedia honornya. Seseorang mengambil tugas itu walau belum mahir dan kurang menyukainya. Ia berada di zona mana?",
+        "options": [
+          "Vokasi",
+          "Misi",
+          "Profesi",
+          "Profesi yang Memuaskan"
+        ],
+        "answer_index": 0,
+        "explanation": "Vokasi mempertemukan kebutuhan dunia dengan penghasilan, dan hanya dua pilar itu yang ada di sini. Misi menuntut rasa cinta, sedangkan Profesi dan Profesi yang Memuaskan menuntut keahlian yang belum ia miliki.",
+        "evidence_quote": "adalah titik temu antara apa yang dibutuhkan dunia dan apa yang bisa menghasilkan pendapatan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemain biola menikmati setiap latihan dan permainannya bagus. Sampai sekarang ia hanya bermain untuk dirinya sendiri di kamar. Keterbatasan apa yang paling mungkin ia rasakan kalau berhenti di zona ini?",
+        "options": [
+          "Kegiatannya lama-lama menjadi beban",
+          "Kegiatannya sulit menghidupinya",
+          "Kegiatannya cepat membuatnya kelelahan",
+          "Kegiatannya terasa monoton dan hampa"
+        ],
+        "answer_index": 1,
+        "explanation": "Ia berada di zona Passion, yang menyenangkan tetapi kurang berkelanjutan secara finansial tanpa Misi atau Vokasi. Monoton dan hampa adalah risiko Profesi, beban adalah risiko Vokasi, dan kelelahan adalah risiko Misi.",
+        "evidence_quote": "Memiliki *Passion* tanpa Misi atau Vokasi bisa terasa menyenangkan tapi kurang berkelanjutan secara finansial.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang analis data sangat ahli dan bergaji tinggi, tetapi hari-harinya terasa monoton dan hampa. Proyek sampingan mana yang mengisi semua bagian yang masih kosong?",
+        "options": [
+          "Mengolah data koleksi lagu, kegemarannya, untuk disimpan sendiri di rumah",
+          "Mengolah data penjualan yang sangat rumit untuk klien dengan tarif tinggi",
+          "Mengolah data cuaca, kegemarannya, untuk petani yang sering gagal panen",
+          "Mengolah data puskesmas yang dibutuhkan warga, meski baginya membosankan"
+        ],
+        "answer_index": 2,
+        "explanation": "Profesi tanpa Passion dan Misi terasa monoton dan hampa, jadi yang kurang adalah rasa cinta dan manfaat bagi dunia. Data koleksi lagu baru mengisi rasa cinta, data puskesmas baru mengisi kebutuhan dunia, dan data penjualan hanya menambah yang sudah ia punya.",
+        "evidence_quote": "Sebaliknya, Profesi tanpa *Passion* dan Misi akan terasa monoton dan hampa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kelompok teater mahir, mencintai panggung, dan pesan sosialnya ditunggu warga. Para anggotanya hidup dari kerja serabutan di siang hari. Langkah mana yang mendekatkan kegiatan teater mereka ke titik tengah ikigai?",
+        "options": [
+          "Menjual tiket dan mencari sponsor pentas",
+          "Memainkan lagi naskah yang paling mereka sukai",
+          "Mengikuti lokakarya bersama aktor senior",
+          "Mengangkat isu yang lebih mendesak bagi warga"
+        ],
+        "answer_index": 0,
+        "explanation": "Cinta, keahlian, dan kebutuhan dunia sudah terpenuhi, sehingga mereka ada di zona Misi yang Menginspirasi. Yang belum terisi adalah penghasilan. Lokakarya, isu baru, dan naskah favorit memperkuat pilar yang sudah ada.",
+        "evidence_quote": "tetapi aktivitas tersebut mungkin belum cukup menghidupi secara finansial",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemandu wisata desa menyukai pekerjaannya, dibayar layak, dan kehadirannya membantu ekonomi warga. Bakat terbaiknya di bidang bahasa jarang terpakai karena tamunya rombongan lokal. Zona mana yang paling cocok?",
+        "options": [
+          "Titik tengah Ikigai",
+          "Misi yang Menginspirasi",
+          "Panggilan Hidup yang Bergairah",
+          "Profesi yang Memuaskan"
+        ],
+        "answer_index": 2,
+        "explanation": "Cinta, kebutuhan dunia, dan uang sudah bertemu, sedangkan keahlian terbaiknya belum dimanfaatkan. Titik tengah menuntut keempat pilar sekaligus, sehingga bakat yang menganggur membuatnya belum sampai di sana.",
+        "evidence_quote": "tetapi ada potensi atau keahlian terbaikmu yang masih terpendam dan tidak dimanfaatkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keluhan mana yang paling mungkin datang dari seseorang di zona Profesi yang Memuaskan?",
+        "options": [
+          "Kerjaku dibayar mahal, tapi aku tidak tahu siapa yang terbantu",
+          "Kerjaku kusukai dan dibayar, tapi keahlianku tidak terpakai",
+          "Kerjaku kusukai dan berguna, tapi uangnya selalu kurang",
+          "Kerjaku berguna dan dibayar, tapi rasanya cuma kewajiban"
+        ],
+        "answer_index": 3,
+        "explanation": "Zona ini memuat keahlian, kebutuhan dunia, dan penghasilan, sedangkan rasa cinta belum ada, sehingga hari terasa seperti rutinitas wajib. Keluhan tentang uang atau keahlian lebih cocok untuk zona lain yang belum memuat pilar tersebut.",
+        "evidence_quote": "keseharian akan terasa seperti rutinitas wajib alih-alih sesuatu yang menyenangkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sejak remaja seseorang senang merekam kicau burung dan rekamannya makin bagus. Lalu para peneliti konservasi memerlukan rekaman itu. Belakangan ia dibayar. Tepat sebelum bayaran pertama datang, ia berada di zona mana?",
+        "options": [
+          "Profesi yang Memuaskan",
+          "Misi",
+          "Misi yang Menginspirasi",
+          "Passion"
+        ],
+        "answer_index": 2,
+        "explanation": "Sebelum dibayar, ia sudah punya tiga pilar: cinta, keahlian, dan kebutuhan dunia. Passion hanya tepat sampai para peneliti memerlukan rekamannya, dan Misi melewatkan keahlian yang telah ia asah.",
+        "evidence_quote": "Jika pekerjaan itu kamu cintai, kamu kuasai, dan dunia membutuhkannya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pembuat kue sudah merasakan keempat pilar dalam usahanya. Kini ia menerima pesanan apa saja demi omzet setinggi mungkin. Dilihat dari keseimbangan keempat pilar, perubahan mana yang paling perlu ia waspadai?",
+        "options": [
+          "Pelanggannya bosan karena kuenya mudah didapat",
+          "Usahanya merugi karena pesanannya terlalu banyak",
+          "Kemahirannya membuat kue pelan-pelan menurun",
+          "Kegembiraannya membuat kue pelan-pelan berkurang"
+        ],
+        "answer_index": 3,
+        "explanation": "Ikigai bergantung pada keseimbangan, dan fokus berlebihan pada uang dapat mengikis gairah atau menghilangkan makna pekerjaan. Kemahiran juga sebuah pilar, tetapi peringatan itu tertuju pada gairah dan makna. Kerugian dan pelanggan yang bosan adalah urusan usaha.",
+        "evidence_quote": "terlalu berfokus pada mencari uang dapat mengikis gairah atau menghilangkan makna pekerjaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang bekerja sebagai akuntan yang andal di siang hari. Malamnya ia melatih gamelan untuk anak kampung secara gratis, dan ia sangat menikmatinya. Mungkinkah ini disebut ikigai?",
+        "options": [
+          "Belum, karena keempat pilar perlu bertemu dalam satu pekerjaan",
+          "Mungkin, karena gabungannya bisa memenuhi keempat pilar",
+          "Mungkin, karena salah satu kegiatannya sudah sangat ia nikmati",
+          "Belum, karena kegiatan yang paling ia nikmati tidak dibayar"
+        ],
+        "answer_index": 1,
+        "explanation": "Ikigai bisa berwujud satu pekerjaan, bisa juga kombinasi kegiatan yang bersama-sama memenuhi keempat pilar. Pekerjaan siang memberi penghasilan dan memakai keahliannya, sedangkan latihan malam memuat rasa cinta dan manfaat bagi orang lain.",
+        "evidence_quote": "bisa juga terbentuk dari kombinasi berbagai kegiatan atau ragam proyek yang secara kolektif memenuhi keempat pilar tersebut",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/04_eksplorasi-diri.html": [
+      {
+        "question": "Saat mendaftar hal baru yang ingin ia coba, seseorang mencoret \"naik gunung\" karena biayanya mahal. Bagaimana kamu menilai coretan itu?",
+        "options": [
+          "Sudah tepat, asalkan daftarnya masih cukup panjang",
+          "Terlalu dini, sebab biayanya masih bisa ditutup dengan menabung",
+          "Sudah tepat, sebab daftar minat perlu realistis sejak awal",
+          "Terlalu dini, sebab hambatan biaya dikesampingkan di tahap ini"
+        ],
+        "answer_index": 3,
+        "explanation": "Saat menggali minat baru, kamu membayangkan uang, waktu, dan rasa takut sebagai hal yang tidak menghambat. Alasan menabung masih memakai biaya sebagai saringan, padahal kelayakan sebuah minat baru dibahas di pilar lain.",
+        "evidence_quote": "Bayangkan sebuah kondisi ketika uang, waktu, dan rasa takut sama sekali bukan hambatan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Daftar kegiatan masa kecilmu sudah jadi, dan \"ikut pramuka\" termasuk yang paling membekas. Pertanyaan mana yang menjadi langkah berikutnya untuk mengenali minatmu?",
+        "options": [
+          "Mana yang lebih kunikmati, pramuka atau membaca?",
+          "Apakah ada kegiatan serupa untuk orang dewasa?",
+          "Apa yang kunikmati, alamnya atau kerja kelompoknya?",
+          "Apa saja prestasi yang pernah kuraih di pramuka?"
+        ],
+        "answer_index": 2,
+        "explanation": "Setelah daftar jadi, langkah berikutnya adalah membedah unsur spesifik yang paling kamu nikmati dari kegiatan itu. Membandingkan dua kegiatan baru menunjukkan mana yang kamu sukai, belum menunjukkan alasannya. Mencari kegiatan serupa terasa praktis, tetapi kamu belum tahu unsur mana yang perlu dicari.",
+        "evidence_quote": "Tanyakan pada dirimu sendiri apa elemen spesifik yang paling kamu nikmati.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam catatan seminggumu tertulis \"Selasa memasak, asyik\" dan \"Jumat memasak, biasa saja\". Keterangan mana yang paling perlu kamu tambahkan pada catatan seperti ini?",
+        "options": [
+          "Seberapa enak hasilnya menurut keluarga",
+          "Berapa lama waktu memasak pada tiap hari",
+          "Berapa biaya bahan untuk setiap masakan",
+          "Ada siapa dan seperti apa suasana saat itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Catatan mingguan sebaiknya memuat konteks, seperti dengan siapa kamu saat itu dan bagaimana suasananya. Lama waktu, biaya, dan penilaian rasa mengukur kegiatan memasaknya, sedangkan yang dicari adalah keadaan yang membuatmu antusias.",
+        "evidence_quote": "Tulis juga konteks detailnya, seperti dengan siapa kamu menghabiskan waktu dan seperti apa suasana saat itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keempat kegiatan ini tidak menghasilkan uang. Mana yang paling layak masuk daftar \"hal yang rela kukerjakan cuma-cuma\" untuk mengenali apa yang kamu cintai?",
+        "options": [
+          "Membantu bos pindah rumah menjelang penilaian kerja",
+          "Menata ulang rak buku teman tiap kali berkunjung",
+          "Menulis artikel gratis untuk mengisi portofolio",
+          "Menjaga warung keluarga saat dapat giliran"
+        ],
+        "answer_index": 1,
+        "explanation": "Daftar ini mencari kegiatan yang rela kamu kerjakan tanpa paksaan dan tanpa menunggu imbalan. Menulis artikel dan membantu bos memang tidak dibayar, tetapi keduanya dijalani dengan harapan akan keuntungan lain, sedangkan giliran jaga adalah kewajiban.",
+        "evidence_quote": "membuat daftar berisi beberapa hal yang rela kamu kerjakan secara cuma-cuma",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pegawai merasa minat alaminya terkubur sejak ia sibuk bekerja dan mengurus rumah. Latihan mana yang paling langsung ditujukan untuk keadaan seperti ini?",
+        "options": [
+          "Mengingat kegiatan yang membekas saat usia sekolah",
+          "Mendaftar kegiatan yang rela ia kerjakan gratis",
+          "Melacak kegiatan sehari-hari selama satu pekan penuh",
+          "Menulis skenario satu hari yang sempurna baginya"
+        ],
+        "answer_index": 0,
+        "explanation": "Minat alami sering tertutup tuntutan hidup setelah dewasa, sehingga kamu diajak menggali masa kecil dan remaja. Melacak kegiatan sepekan juga berguna, tetapi yang terekam adalah keseharian sekarang, justru masa ketika minat itu tertutup.",
+        "evidence_quote": "Sering kali minat alami kita tertutup oleh berbagai tuntutan hidup setelah dewasa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin tahu topik apa yang terus muncul dalam pikiranmu selama dua bulan ke depan. Alat eksplorasi mana yang paling cocok?",
+        "options": [
+          "Tabel suka dan tidak suka",
+          "Mind mapping",
+          "Jurnal pribadi",
+          "Skenario hari yang sempurna"
+        ],
+        "answer_index": 2,
+        "explanation": "Jurnal menampung isi pikiran secara jujur dan memudahkanmu melihat pola dari hal yang sering ditulis. Mind mapping lebih cocok untuk memunculkan hubungan antaride secara visual.",
+        "evidence_quote": "yang nantinya akan memudahkanmu melihat pola dari apa yang sering kamu tulis",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di kolom \"Tidak Suka\", seseorang menulis \"ruang kerja yang bising\". Bagaimana sebaiknya catatan itu diperlakukan?",
+        "options": [
+          "Disimpan, karena ketidaksukaan pun membantu mengenali diri",
+          "Dihapus, karena suasana kerja masuk ke pilar penghasilan",
+          "Disimpan, karena menunjukkan kebiasaan yang perlu ia latih",
+          "Dihapus, karena kolom itu untuk kegiatan yang ia hindari"
+        ],
+        "answer_index": 0,
+        "explanation": "Hal remeh seperti suasana lingkungan kerja boleh masuk tabel, dan mengetahui yang tidak kamu sukai terkadang sama pentingnya dengan mengetahui yang membuatmu antusias. Catatan itu dipakai untuk mengenali diri, jadi belum menuntutmu berubah.",
+        "evidence_quote": "Mengidentifikasi apa yang tidak kamu sukai terkadang sama pentingnya dengan mengetahui apa yang memicu antusiasmemu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada pertemuan ketiga kelas keramik yang lama ia impikan, seseorang merasa bosan. Bagaimana rasa bosan itu sebaiknya dimaknai dalam proses mencari hal yang ia cintai?",
+        "options": [
+          "Tanda kelasnya terlalu mudah, dan ia perlu naik tingkat",
+          "Tanda daftarnya keliru, dan ia perlu menyusun ulang",
+          "Ujian ketekunan, dan kursusnya perlu ia tuntaskan",
+          "Bagian dari mencoba, dan keramik boleh ia coret"
+        ],
+        "answer_index": 3,
+        "explanation": "Rasa bosan di tengah jalan itu wajar karena inti proses ini adalah percobaan dan eliminasi. Menuntaskan kursus melatih ketekunan, sedangkan yang sedang dicari adalah kegiatan yang membuatmu antusias.",
+        "evidence_quote": "karena esensi dari proses ini memang terletak pada percobaan dan eliminasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang senang merakit miniatur kereta, lalu muncul suara dalam dirinya: \"Ini hobi anak kecil.\" Tanggapan mana yang paling cocok pada tahap mencari hal yang dicintai?",
+        "options": [
+          "Biar dulu, aku mau lihat seberapa larut aku saat merakit",
+          "Tidak apa-apa, miniatur yang bagus bisa laku dijual",
+          "Tidak apa-apa, merakit melatih ketelitian dan kesabaran",
+          "Coba kutanya dulu pendapat keluarga soal hobi ini"
+        ],
+        "answer_index": 0,
+        "explanation": "Kritik dari dalam diredam sementara, dan perhatian diarahkan pada antusiasme serta keterlibatan penuh. Membela hobi dengan nilai jual atau manfaatnya masih menuruti tuntutan bahwa minat harus berguna, padahal kelayakannya dibahas di pilar lain.",
+        "evidence_quote": "Sekarang, fokusmu murni pada perasaan antusiasme dan keterlibatan penuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kebun seseorang subur dan sering dipuji tetangga. Permainan caturnya biasa saja, tetapi ia sering lupa menengok jam saat bermain. Mana calon yang lebih kuat untuk pilar 'Apa yang Kamu Cintai'?",
+        "options": [
+          "Berkebun, karena hasilnya sudah diakui banyak orang",
+          "Catur, karena di sana ia paling tenggelam",
+          "Berkebun, karena manfaatnya lebih nyata bagi sekitar",
+          "Catur, karena di sana ia masih punya ruang berkembang"
+        ],
+        "answer_index": 1,
+        "explanation": "Tolok ukur utamanya adalah rasa puas dan keterikatan batin saat kamu tenggelam dalam kegiatan. Pujian dan hasil yang subur lebih menunjuk ke keahlian, sedangkan ruang berkembang belum menunjukkan rasa cinta.",
+        "evidence_quote": "seberapa besar rasa puas dan keterikatan batin yang muncul ketika kamu sedang tenggelam di dalamnya",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_mengidentifikasi-kekuatan.html": [
+      {
+        "question": "Seorang ibu tanpa gelar apa pun selalu dipercaya mengatur konsumsi hajatan ratusan tamu. Ia membiarkan kolom 'Apa yang Kamu Kuasai' kosong. Saran mana yang paling tepat?",
+        "options": [
+          "Isi nanti, setelah ia tahu bakat bawaannya",
+          "Isi sekarang, karena kemampuannya sudah nyata",
+          "Isi nanti, setelah ia ikut pelatihan tata boga",
+          "Isi sekarang, karena ia senang membantu tetangga"
+        ],
+        "answer_index": 1,
+        "explanation": "Pilar ini membahas kompetensi nyata, terlepas dari gelar atau sertifikat. Senang membantu tetangga adalah alasan yang lebih dekat dengan pilar 'Apa yang Kamu Cintai'.",
+        "evidence_quote": "kemampuan dan kompetensi nyata yang kamu miliki, terlepas dari gelar akademik atau selembar sertifikat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu lucu sejak kecil, sepuluh tahun bekerja sebagai perawat, lalu tekun berlatih menulis. Kini tulisannya tentang kesehatan khas karena jenaka. Kekhasan itu paling tepat digolongkan sebagai apa?",
+        "options": [
+          "Area keahlian unik",
+          "Keterampilan hasil belajar",
+          "Hobi yang menjadi pekerjaan",
+          "Bakat alami"
+        ],
+        "answer_index": 0,
+        "explanation": "Area keahlian unik adalah irisan bakat bawaan, keterampilan yang dilatih, dan riwayat pengalaman hidup. Bakat melucu atau latihan menulis masing-masing hanya menjelaskan satu bagian dari kekhasannya.",
+        "evidence_quote": "Irisan antara bakat bawaan, keterampilan yang terus dilatih, serta riwayat pengalaman hidupmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah memetakan kekuatannya, seorang staf harus memilih satu dari tiga pelatihan. Apa sumbangan peta itu bagi keputusannya?",
+        "options": [
+          "Menunjukkan pelatihan mana yang paling dicari pasar",
+          "Menunjukkan kemampuan mana yang tidak perlu dilatih lagi",
+          "Menunjukkan kelemahan mana yang perlu ia tutup dulu",
+          "Menunjukkan bidang mana yang layak ia perdalam"
+        ],
+        "answer_index": 3,
+        "explanation": "Mengetahui kekuatanmu membuatmu tahu ke mana fokus pengembangan diri diarahkan, jadi bidang yang sudah kuat pun layak dilatih. Kebutuhan pasar perlu dicari dari luar, dan peta kekuatan saja belum memuatnya.",
+        "evidence_quote": "Saat tahu persis apa kekuatanmu, kamu jadi tahu ke mana harus mengarahkan fokus pengembangan diri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mencatat \"berhasil mengadakan reuni sekolah\" sebagai salah satu pencapaian. Pertanyaan mana yang paling membantu menemukan kekuatanmu dari peristiwa itu?",
+        "options": [
+          "Apa yang perlu kuperbaiki di reuni berikutnya?",
+          "Bagian mana yang paling menguras tenagaku?",
+          "Bagian mana yang paling mudah kukerjakan?",
+          "Seberapa puas teman-teman dengan acaranya?"
+        ],
+        "answer_index": 2,
+        "explanation": "Membedah proses berarti mencari keterampilan yang kamu pakai, bagian yang terasa mudah, dan cara khasmu. Pertanyaan tentang perbaikan atau bagian yang menguras tenaga juga berguna, tetapi arahnya ke kekurangan.",
+        "evidence_quote": "Keterampilan apa yang kamu pakai? Bagian mana yang terasa paling mudah dikerjakan?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu curiga ada bakatmu yang luput dari perhatianmu sendiri. Pertanyaan mana yang paling tepat kamu ajukan kepada rekan kerja?",
+        "options": [
+          "Apa yang kukerjakan dengan enteng, padahal berat buatmu?",
+          "Apa yang sebaiknya kuperbaiki dari caraku bekerja?",
+          "Apa yang paling kamu sukai dari sifatku selama ini?",
+          "Apa pekerjaan yang menurutmu cocok untukku nanti?"
+        ],
+        "answer_index": 0,
+        "explanation": "Bakat alami dilakukan tanpa susah payah, sehingga orang lain terkadang lebih dulu menyadarinya. Pertanyaan tentang sifat atau pekerjaan yang cocok mengundang kesan dan saran, belum menunjuk kemampuan tertentu.",
+        "evidence_quote": "\"Apa yang terlihat mudah kulakukan tapi sulit bagi orang lain?\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mengumpulkan pujian yang pernah kamu terima. Petunjuk mana yang paling kuat tentang letak keahlianmu?",
+        "options": [
+          "Sahabatmu memuji masakanmu setiap kali ia berkunjung",
+          "Guru, tetangga, dan atasan memuji caramu menjelaskan",
+          "Teman-teman sekelas memuji satu gambarmu di pameran",
+          "Atasan memuji panjang lebar satu presentasimu bulan lalu"
+        ],
+        "answer_index": 1,
+        "explanation": "Petunjuk kuat datang dari pujian yang berulang dan berasal dari orang yang berbeda. Pujian sahabat memang berulang, tetapi sumbernya satu orang. Teman sekelas memang banyak, tetapi yang mereka puji baru satu gambar.",
+        "evidence_quote": "Cermati komentar positif yang berulang kali datang dari orang berbeda.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pekerja bengkel mulai mengisi jurnal kekuatan. Catatan mana yang paling cocok masuk ke sana?",
+        "options": [
+          "Hari ini lasanku bocor, besok harus lebih rapi",
+          "Hari ini rekanku mengelas pipa dengan sangat cepat",
+          "Hari ini aku mendaftar kelas mengelas pipa",
+          "Hari ini aku akhirnya bisa mengelas pipa sendiri"
+        ],
+        "answer_index": 3,
+        "explanation": "Jurnal kekuatan memuat tugas yang tuntas dengan lancar, momen fokus menikmati pekerjaan, dan keterampilan baru yang berhasil dipelajari. Mendaftar kelas baru berupa rencana, sedangkan kecepatan rekan berbicara tentang kekuatan orang lain.",
+        "evidence_quote": "saat kamu sukses mempelajari keterampilan baru",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kekuatan utamamu adalah mengetik cepat, sementara makin banyak kantor memakai dikte suara. Dalam analisis SWOT pribadi, perkembangan dikte suara itu masuk ke mana?",
+        "options": [
+          "Strengths, karena ketikanmu masih lebih cepat dari orang lain",
+          "Opportunities, karena ada tren luar yang bisa kamu ikuti",
+          "Weaknesses, karena kamu belum menguasai alat yang baru",
+          "Threats, karena perubahan luar menggerus keterampilanmu"
+        ],
+        "answer_index": 3,
+        "explanation": "Threats memuat kondisi atau perubahan di luar sana yang bisa mengancam relevansi keterampilanmu. Opportunities juga berasal dari luar, tetapi isinya tren yang selaras dengan kekuatanmu, padahal dikte suara mengurangi kebutuhan akan ketikan cepat.",
+        "evidence_quote": "Kondisi atau perubahan apa di luar sana yang bisa mengancam relevansi keterampilanmu saat ini?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hasil tes kepribadian menyebut seseorang cenderung pendiam, lalu ia menolak tawaran menjadi pemandu acara. Saran mana yang paling sesuai dengan fungsi tes seperti itu?",
+        "options": [
+          "Ulangi tesnya beberapa kali supaya hasilnya lebih pasti",
+          "Terima hasilnya, lalu cari peran penting di belakang panggung",
+          "Terima hasilnya sebagai dugaan, lalu coba dulu memandu sekali",
+          "Bandingkan dengan tes jenis lain supaya gambarannya lengkap"
+        ],
+        "answer_index": 2,
+        "explanation": "Hasil tes hanya panduan dan titik mula untuk bereksplorasi, jadi jangan dijadikan label kaku. Mengulang atau menambah tes masih menyerahkan keputusan kepada hasil tes, sedangkan pengalamannya sendiri belum dicoba.",
+        "evidence_quote": "Gunakan wawasan ini sebatas sebagai titik mula untuk bereksplorasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mahir mengolah angka dan mencintai sepak bola. Kegiatan mana yang paling tepat menjadi titik temu kekuatan dan kecintaanmu?",
+        "options": [
+          "Menyusun statistik pertandingan klub kampung",
+          "Melatih anak-anak kampung bermain bola",
+          "Mengajar matematika di bimbingan belajar",
+          "Mengelola pembukuan toko milik saudara"
+        ],
+        "answer_index": 0,
+        "explanation": "Kekuatan yang sejalan dengan hal yang kamu cintai adalah awal yang bagus, dan statistik pertandingan memakai keduanya. Melatih anak-anak memuat kecintaanmu pada bola, tetapi kemahiran mengolah angka tidak terpakai.",
+        "evidence_quote": "Jika kekuatan utamamu sejalan dengan sesuatu yang kamu cintai, itu adalah awal yang bagus.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/06_berperan-bagi-dunia.html": [
+      {
+        "question": "Perpustakaan desa selalu sepi. Temuan mana yang paling menunjuk ke akar masalahnya?",
+        "options": [
+          "Jam bukanya sama dengan jam sekolah dan jam kerja",
+          "Warga menyayangkan gedung bagus yang tidak terpakai",
+          "Pengunjungnya rata-rata hanya dua orang sehari",
+          "Sebagian besar bukunya masih terlihat seperti baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Hal yang tampak jelas di permukaan sering kali belum menunjukkan akar masalah. Jumlah pengunjung, buku yang masih baru, dan keluhan warga adalah wujud sepinya perpustakaan, sedangkan jam buka menjelaskan mengapa orang sulit datang.",
+        "evidence_quote": "apa yang tampak jelas di permukaan bukanlah akar masalah yang paling mendesak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin memahami kehidupan lansia yang tinggal sendirian. Kegiatan mana yang termasuk riset sekunder?",
+        "options": [
+          "Mengobrol dengan lansia di teras rumah mereka",
+          "Membantu petugas di posyandu lansia tiap bulan",
+          "Membaca percakapan para lansia di forum daring",
+          "Mengamati lansia yang mengantre di puskesmas"
+        ],
+        "answer_index": 2,
+        "explanation": "Riset sekunder mengolah data yang sudah ada, dan diskusi di forum komunitas termasuk di dalamnya. Mengamati, membantu, dan mengobrol di tempat menghasilkan bahan baru dari lapangan, walaupun caranya santai.",
+        "evidence_quote": "hingga diskusi di media sosial dan forum komunitas juga menyimpan informasi penting",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Data menunjukkan hampir setiap rumah di sebuah desa punya tempat sampah, padahal selokannya terus tersumbat sampah. Kamu memerlukan konteks yang tidak tertangkap oleh data itu. Langkah mana yang paling cocok?",
+        "options": [
+          "Membaca laporan program sampah desa itu tahun lalu",
+          "Membandingkan angka itu dengan angka desa tetangga",
+          "Menyebar angket tentang kebiasaan warga membuang sampah",
+          "Berjalan keliling desa pada jam yang berbeda-beda"
+        ],
+        "answer_index": 3,
+        "explanation": "Observasi langsung memberi konteks kehidupan nyata yang sering luput dari tabulasi statistik. Angket dan perbandingan antardesa tetap berakhir sebagai tabulasi, sedangkan laporan lama berguna sebagai titik awal dan belum memperlihatkan keadaan di lapangan.",
+        "evidence_quote": "Cara ini akan memberikan konteks kehidupan nyata yang sering luput dari tabulasi data statistik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari trotoar, kamu mencatat perilaku penumpang angkot. Perubahan mana yang menjadikannya observasi partisipatif?",
+        "options": [
+          "Merekam video setelah mendapat izin sopir",
+          "Bekerja sebagai kernet selama beberapa hari",
+          "Menggambar sketsa titik naik dan turunnya",
+          "Datang pada jam yang berbeda setiap hari"
+        ],
+        "answer_index": 1,
+        "explanation": "Observasi partisipatif berarti kamu terlibat penuh dalam kegiatan yang diamati. Jam yang bervariasi, sketsa, dan video membuat catatanmu lebih rinci, tetapi posisimu masih pengamat dari luar.",
+        "evidence_quote": "kamu bisa memilih untuk terlibat penuh dengan melakukan *observasi partisipatif*",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang ibu bercerita bahwa sumurnya kering sejak dua bulan lalu. Tanggapan mana yang paling mencerminkan empati, berbeda dari simpati?",
+        "options": [
+          "Sedih sekali mendengarnya, semoga sumur Ibu cepat terisi lagi",
+          "Ibu kuat sekali, bisa bertahan dua bulan dengan sumur kering",
+          "Ibu tenang saja, kami akan carikan jalan keluar secepatnya",
+          "Kalau tiap subuh harus mencari air dulu, aku pun akan cemas"
+        ],
+        "answer_index": 3,
+        "explanation": "Empati menempatkan dirimu pada posisi orang yang terdampak dan ikut merasakan kesulitannya. Ucapan sedih dan doa terdengar hangat, tetapi lebih dekat dengan simpati yang cenderung berupa rasa kasihan.",
+        "evidence_quote": "Empati mengharuskan kamu menempatkan diri pada posisi orang yang terdampak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pasar akan ditata ulang. Kamu ingin mendengar pandangan pedagang, sopir, dan pembeli yang saling menanggapi, sambil memancing persoalan yang belum terpikirkan. Cara mana yang paling cocok?",
+        "options": [
+          "Riset sekunder",
+          "Peta empati",
+          "Focus Group Discussion",
+          "Wawancara mendalam"
+        ],
+        "answer_index": 2,
+        "explanation": "FGD menangkap ragam perspektif sekaligus memancing dinamika kelompok dan isu baru yang tersembunyi. Wawancara mendalam lebih tepat untuk menggali kisah pribadi satu orang.",
+        "evidence_quote": "dapat memancing berbagai dinamika kelompok dan isu baru yang sering kali tersembunyi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam peta empati seorang pengemudi ojek, kamu mencatat: \"Ingin sudah di rumah sebelum anaknya tidur.\" Catatan itu paling tepat ditaruh di bagian mana?",
+        "options": [
+          "Hears",
+          "Pains",
+          "Does",
+          "Gains"
+        ],
+        "answer_index": 3,
+        "explanation": "Gains memuat harapan yang ingin dicapai seseorang, sedangkan pains memuat rasa frustrasinya. Di balik harapan ini mungkin ada kesulitan, tetapi yang tertulis adalah keadaan yang ia inginkan.",
+        "evidence_quote": "hingga harapan yang ingin mereka capai (*gains*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kuesionermu dijawab pendek dan kaku oleh para nelayan. Empat cara berikut sama-sama bisa menajamkan empati. Mana yang disebut paling mendalam?",
+        "options": [
+          "Menggambar peta empati dari keseharian mereka",
+          "Ikut melaut dan menarik jaring bersama mereka",
+          "Mewawancarai nelayan satu per satu tanpa menghakimi",
+          "Mengajak beberapa nelayan berdiskusi dalam kelompok"
+        ],
+        "answer_index": 1,
+        "explanation": "Immersion, yaitu terjun ke rutinitas mereka, disebut langkah yang paling mendalam karena kehadiran fisikmu mendekatkan hubungan. Wawancara mendalam menggali kisah pribadi, tetapi kamu masih datang sebagai penanya.",
+        "evidence_quote": "Langkah yang paling mendalam adalah metode *immersion* atau terjun ke dalam rutinitas keseharian mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menelusuri kerugian petani sayur lewat analisis harga dan rantai pasok, kunjungan ke lahan, dan obrolan santai dengan petani. Temuan mana yang paling mengandalkan obrolan itu?",
+        "options": [
+          "Petani menerima harga rendah asalkan panennya cepat laku",
+          "Penjualan ke pasar yang lebih luas melewati tengkulak",
+          "Banyak sayur membusuk karena fasilitas simpannya kurang",
+          "Harga sayur turun tajam setiap kali musim panen tiba"
+        ],
+        "answer_index": 0,
+        "explanation": "Pertimbangan petani, seperti menerima harga rendah karena panennya segera terjual tanpa repot, baru muncul saat ia diajak berbincang. Turunnya harga dan peran tengkulak bisa terbaca dari analisis, sedangkan sayur yang membusuk terlihat saat kamu mendatangi lahan.",
+        "evidence_quote": "tetapi hasil jerih payahnya bisa segera terjual tanpa repot",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga sayur anjlok tiap panen. Penelusuranmu menemukan bahwa petani bergantung pada tengkulak dan banyak hasil panen terbuang. Bantuan mana yang paling sesuai dengan akar masalahnya?",
+        "options": [
+          "Tempat penyimpanan dingin dan angkutan ke pasar kota",
+          "Bantuan uang tunai setiap kali harga sayur anjlok",
+          "Harga jual terendah yang ditetapkan oleh pemerintah",
+          "Pinjaman modal supaya petani lepas dari tengkulak"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang lebih dibutuhkan petani di sini adalah jalur distribusi, keterbukaan informasi, dan fasilitas pengawetan daripada intervensi harga. Pinjaman modal terdengar membebaskan, tetapi ketergantungan pada tengkulak berasal dari tidak adanya akses ke pasar.",
+        "evidence_quote": "mereka lebih membutuhkan akses pendistribusian panen yang memadai",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_menciptakan-nilai.html": [
+      {
+        "question": "Kamu membuat daftar 'Masalah & Solusi' untuk mencari nilai ekonomi dari keahlianmu. Pasangan catatan mana yang paling tepat disebut titik temu?",
+        "options": [
+          "Aku sulit mencari klien, dan aku bisa memasang iklan di media sosial",
+          "Aku mahir membuat tabel sederhana, dan aku senang melihat data yang rapi",
+          "Toko kecil sulit mencatat stok, dan ada aplikasi mahal yang bisa mereka beli",
+          "Toko kecil sulit mencatat stok, dan aku mahir membuat tabel sederhana"
+        ],
+        "answer_index": 3,
+        "explanation": "Satu sisi daftar memuat masalah yang bisa kamu selesaikan, dan sisi lain memuat solusi berdasarkan keahlianmu. Aplikasi mahal memang menjawab masalah toko, tetapi solusinya tidak datang darimu. Mahir dan senang mengolah data belum menyebut masalah siapa pun.",
+        "evidence_quote": "Di sisi lain, tuliskan solusi yang bisa ditawarkan berdasarkan keahlianmu, lalu temukan titik temunya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Audit atas minat dan keahlianmu sudah selesai, dan sekarang kamu masuk ke riset pasar awal. Pertanyaan mana yang menjadi bagian dari tahap baru ini?",
+        "options": [
+          "Siapa yang paling diuntungkan oleh keahlianku?",
+          "Hal apa yang mudah bagiku tetapi sulit bagi orang lain?",
+          "Keahlian mana yang sudah kuasah selama bertahun-tahun?",
+          "Bantuan apa yang paling sering diminta orang dariku?"
+        ],
+        "answer_index": 0,
+        "explanation": "Riset pasar awal melihat siapa yang terbantu, apakah ada permintaan, dan siapa yang sudah menawarkan hal serupa. Bantuan yang sering diminta orang memang menyebut orang lain, tetapi pertanyaan itu masih mengaudit apa yang kamu miliki.",
+        "evidence_quote": "Cari tahu siapa yang paling diuntungkan dari keahlianmu, dan amati apakah ada pihak lain yang sudah menawarkan layanan serupa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pencari kerja menyukai biologi dan pandai menggambar. Semua lowongan yang ia temukan hanya memakai salah satunya. Cara mencari mana yang dianjurkan agar pekerjaannya lebih selaras dengan Ikigai?",
+        "options": [
+          "Melirik peran campuran atau profesi yang baru muncul",
+          "Mengambil jabatan yang paling stabil dan menggambar di waktu luang",
+          "Memperluas pencarian jabatan biologi ke kota-kota lain",
+          "Mengejar sertifikasi biologi sampai memenuhi syarat satu jabatan"
+        ],
+        "answer_index": 0,
+        "explanation": "Pencarian sebaiknya tidak terpaku pada jabatan konvensional, karena peran hibrida atau profesi baru terkadang lebih sesuai. Sertifikasi berguna untuk mengikuti perubahan pasar kerja, tetapi di sini sertifikasi itu tetap mengarah ke jabatan yang memakai satu kekuatan saja.",
+        "evidence_quote": "Jangan terlalu terpaku pada jabatan konvensional, karena terkadang peran hibrida atau profesi yang baru muncul lebih sesuai dengan Ikigaimu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jalur wirausaha sering kali menjadi cara paling langsung untuk memonetisasi Ikigai. Apa alasan utamanya?",
+        "options": [
+          "Umpan balik pelanggan sampai kepadamu tanpa melewati atasan",
+          "Cara menciptakan nilai dan mendapat uang ada di tanganmu sendiri",
+          "Versi dasar sebuah produk bisa dibuat dengan investasi kecil",
+          "Masalah yang perlu dipecahkan mudah ditemukan di sekitarmu"
+        ],
+        "answer_index": 1,
+        "explanation": "Alasan yang diberikan adalah kendali penuh: kamu sendiri yang menentukan cara menciptakan nilai dan menghasilkan pendapatan. Umpan balik, investasi minimal, dan pengamatan masalah adalah bagian dari langkah menjalankannya.",
+        "evidence_quote": "sebab kamu memegang kendali penuh atas cara menciptakan nilai dan menghasilkan pendapatan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penjahit ingin membuka usaha dan mengumpulkan empat hasil pengamatan di kotanya. Pengamatan mana yang menunjukkan celah pasar?",
+        "options": [
+          "Harga kain di pasar grosir turun sehingga biaya menjahit lebih ringan",
+          "Gaya rancangannya khas dan belum pernah ditiru oleh penjahit lain",
+          "Lansia sulit menemukan penjahit yang paham baju mudah pakai",
+          "Jasa jahit seragam sekolah ramai dan sudah dilayani banyak penjahit"
+        ],
+        "answer_index": 2,
+        "explanation": "Celah pasar adalah kekosongan yang belum terisi oleh solusi yang memadai. Pasar seragam memang ramai, tetapi kebutuhannya sudah terlayani. Gaya yang khas baru menjadi modal merumuskan solusi setelah ada masalah yang dijawab.",
+        "evidence_quote": "Cari kekosongan yang belum terisi oleh solusi yang memadai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ingin membuka usaha katering bekal untuk pekerja kantor. Langkah mana yang paling cocok disebut Produk Minimum yang Layak (MVP)?",
+        "options": [
+          "Meminta keluarga mencicipi resep sampai rasanya benar-benar pas",
+          "Menawarkan dua puluh macam bekal bermutu tinggi sejak hari pertama",
+          "Menyebar brosur sepuluh menu untuk melihat siapa yang tertarik",
+          "Menjual dua macam bekal ke satu kantor mulai pekan depan"
+        ],
+        "answer_index": 3,
+        "explanation": "MVP adalah versi paling dasar yang sudah memberi nilai inti kepada pelanggan, dengan investasi minimal. Brosur memang murah, tetapi belum ada bekal yang bisa dimakan. Uji rasa di keluarga menunggu kesempurnaan, dan dua puluh macam bekal menuntut investasi besar sebelum idenya teruji.",
+        "evidence_quote": "Versi paling dasar ini sudah harus memberikan nilai inti.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang guru gitar memungut iuran bulanan untuk akses ke kumpulan videonya. Untuk setiap les tatap muka, ia memasang tarif terpisah. Dua cara menghasilkan uang mana yang ia pakai?",
+        "options": [
+          "Langganan dan biaya layanan",
+          "Penjualan langsung dan iklan",
+          "Biaya layanan dan iklan",
+          "Langganan dan penjualan langsung"
+        ],
+        "answer_index": 0,
+        "explanation": "Iuran rutin untuk akses adalah langganan, sedangkan tarif per les adalah biaya atas layanan yang diberikan. Penjualan langsung tidak muncul di sini karena ia memungut iuran akses dan tarif les, tanpa menjual produk.",
+        "evidence_quote": "apakah lewat penjualan langsung, biaya layanan, langganan, atau iklan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang punya dana lebih dan peduli pada energi bersih. Penggunaan dana mana yang sesuai dengan pengertian investasi berdampak (impact investing)?",
+        "options": [
+          "Menyumbang panel surya untuk sekolah yang belum punya listrik stabil",
+          "Memasang panel surya di rumah sendiri supaya tagihan listriknya turun",
+          "Menanam modal di usaha paling untung lalu mendonasikan sebagian hasilnya",
+          "Menanam modal di usaha panel surya dengan harapan memperoleh untung"
+        ],
+        "answer_index": 3,
+        "explanation": "Pengertiannya memuat dua hal sekaligus: proyek yang didanai sejalan dengan nilai pribadi, dan ada keuntungan finansial. Sumbangan memenuhi syarat pertama saja. Pada usaha yang dipilih karena paling untung, dampaknya baru datang dari donasi sesudahnya.",
+        "evidence_quote": "memungkinkan kamu menanamkan uang pada proyek yang sejalan dengan nilai-nilai pribadimu sekaligus memberikan keuntungan finansial",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang penerjemah bekerja lancar, hasilnya bermutu, bayarannya tinggi, dan kliennya sangat terbantu. Setelah setahun ia mengalami burnout. Hubungan mana antara penghasilan dan elemen Ikigai lain yang paling patut ia periksa?",
+        "options": [
+          "Apakah kualitas kerjanya dihargai pantas",
+          "Apakah pekerjaan itu memakai bakatnya",
+          "Apakah ia menikmati pekerjaan itu",
+          "Apakah pekerjaan itu menjawab masalah nyata"
+        ],
+        "answer_index": 2,
+        "explanation": "Pendapatan dari kegiatan yang dinikmati dikaitkan dengan pencegahan burnout dan energi jangka panjang. Bakat dikaitkan dengan kerja yang mengalir dan mutu, dan keduanya sudah ia miliki. Kelelahan yang menetap tetap perlu dibicarakan dengan tenaga profesional.",
+        "evidence_quote": "Pendapatanmu sebaiknya datang dari kegiatan yang memang dinikmati. Hal ini mencegah *burnout* dan menjaga energi jangka panjang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat gagasan usaha ini sama-sama kamu nikmati dan kuasai. Kamu mencari yang pendapatannya cenderung lebih stabil. Gagasan mana yang paling patut didahulukan?",
+        "options": [
+          "Menjual lukisan bergaya khas kepada kolektor yang jeli",
+          "Memperbaiki kursi roda di kota yang belum punya bengkelnya",
+          "Membuat aksesori dari model yang sedang ramai di media sosial",
+          "Menawarkan jasa hias meja dengan tarif di bawah pesaing"
+        ],
+        "answer_index": 1,
+        "explanation": "Usaha yang menyelesaikan masalah nyata cenderung lebih stabil karena permintaannya memang ada di masyarakat. Model yang sedang ramai, gaya yang khas, dan tarif murah belum menunjukkan masalah siapa yang diselesaikan.",
+        "evidence_quote": "Ini juga cenderung melahirkan bisnis atau karier yang lebih stabil karena ada permintaan yang nyata di masyarakat.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_menyusun-peta-ikigai-pribadi.html": [
+      {
+        "question": "Kamu sedang meninjau catatan lama untuk mengisi pilar Contribution (kontribusi). Catatan mana yang paling tepat dimasukkan ke sana?",
+        "options": [
+          "Aku rela mendampingi adikku belajar tanpa dibayar",
+          "Ada kantor yang mau membayar pelatihan komunikasi dariku",
+          "Aku ingin ada lebih banyak kejujuran di ruang publik",
+          "Aku sering diminta menengahi pertengkaran teman-temanku"
+        ],
+        "answer_index": 2,
+        "explanation": "Pilar ini memuat masalah yang menarik perhatianmu dan nilai yang ingin kamu lihat lebih banyak di dunia. Mendampingi adik tanpa imbalan memang membantu orang, tetapi kerelaan seperti itu adalah petunjuk untuk pilar Love.",
+        "evidence_quote": "Tentukan nilai-nilai yang ingin kamu lihat lebih banyak di dunia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sudah mengisi keempat lingkaran dengan frasa kunci. Ia lalu langsung menatap bagian pusat diagram dan bingung mencari intinya. Langkah mana yang ia lompati?",
+        "options": [
+          "Meringkas catatan tiap pilar",
+          "Merancang proyek sampingan kecil",
+          "Menulis pernyataan dalam satu kalimat",
+          "Mencari titik temu tiap dua lingkaran"
+        ],
+        "answer_index": 3,
+        "explanation": "Sebelum masuk ke pusat, petakan dulu irisan dua lingkaran: Passion, Mission, Vocation, dan Profession. Meringkas catatan sudah ia lakukan saat membuat frasa kunci, sedangkan pernyataan dan proyek kecil datang setelah inti ditemukan.",
+        "evidence_quote": "Setelah memetakan persimpangan dua lingkaran, arahkan perhatian ke pusat Diagram Venn",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ingin memilih dua irisan yang, kalau disatukan, sudah menyentuh keempat lingkaran pada petanya. Pasangan mana yang tepat?",
+        "options": [
+          "Mission dan Vocation",
+          "Passion dan Mission",
+          "Passion dan Profession",
+          "Passion dan Vocation"
+        ],
+        "answer_index": 3,
+        "explanation": "Passion memuat cinta dan keahlian, sedangkan Vocation memuat kebutuhan dunia dan uang, jadi keempatnya tersentuh. Passion dan Mission sama-sama memuat cinta sehingga uang tertinggal. Mission dan Vocation sama-sama memuat kebutuhan dunia sehingga keahlian tertinggal.",
+        "evidence_quote": "*Passion* adalah gabungan antara hal yang kamu cintai dan kuasai.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di irisan Vocation, seseorang menulis: \"Aku mahir memangkas rambut, dan orang mau membayar jasaku.\" Perubahan mana yang membuat catatan itu cocok dengan irisan tersebut?",
+        "options": [
+          "Mengganti bayarannya dengan rasa senang saat memangkas rambut",
+          "Mengganti kemahirannya dengan kebutuhan warga yang ia jawab",
+          "Menambahkan alasan mengapa pekerjaan itu terasa sebagai panggilan",
+          "Menambahkan bukti bahwa kemahirannya sudah diakui pelanggan"
+        ],
+        "answer_index": 1,
+        "explanation": "Vocation adalah titik temu kebutuhan dunia dan cara menghasilkan uang, sedangkan catatan semula berisi keahlian dan uang, isi irisan Profession. Terjemahan \"panggilan hidup\" bisa membuatmu mencari rasa terpanggil, padahal unsur itu tidak termasuk.",
+        "evidence_quote": "Untuk menemukan *Vocation* (panggilan hidup), temukan titik temu antara kebutuhan dunia dan cara menghasilkan uang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang suka merawat tanaman dan jago menjelaskan. Kotanya kekurangan ruang hijau, dan orang di sana mau membayar kursus singkat. Rumusan mana yang merangkul keempat isi petanya?",
+        "options": [
+          "Menjual tanaman hias langka sambil menjelaskan cara merawatnya",
+          "Melatih warga menghijaukan gang mereka lewat kelas berbayar",
+          "Merawat taman kota sambil mengajari para relawan setiap pekan",
+          "Membuka kelas berbayar tentang cara bicara yang mudah dipahami"
+        ],
+        "answer_index": 1,
+        "explanation": "Inti Ikigai perlu memuat keempat unsur sekaligus. Mengajari relawan di taman kota tidak mendatangkan penghasilan, penjualan tanaman langka tidak menjawab kekurangan ruang hijau, dan kelas bicara kehilangan unsur tanaman.",
+        "evidence_quote": "Temukan kegiatan, peran, atau tujuan yang mampu merangkul semua elemen ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang suka memotret, sedangkan keahlian terkuatnya adalah mengelola data. Ia menyimpulkan bahwa inti Ikigai-nya tidak akan ketemu karena keduanya berbeda. Langkah mana yang paling sesuai dengan cara mencari inti Ikigai dari isi petanya sekarang?",
+        "options": [
+          "Mencari kegiatan memotret yang memerlukan pengelolaan data",
+          "Mengutamakan data dan menyimpan fotografi sebagai kegiatan santai",
+          "Mengambil inti dari irisan dua lingkaran yang isinya paling kuat",
+          "Melatih kemampuan memotret sampai menjadi keahlian terkuatnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Hal yang dicintai dan yang dikuasai boleh berbeda, jadi isi peta tidak perlu diubah dulu. Contohnya, orang yang suka menulis dan jago memecahkan masalah bisa menggunakan tulisan untuk memecahkan masalah. Setelah foto dan data bertemu dalam satu kegiatan, kegiatan itu masih perlu disambungkan dengan kebutuhan dunia dan penghasilan. Irisan dua lingkaran saja belum menjadi inti.",
+        "evidence_quote": "Jika kamu suka menulis, jago memecahkan masalah, dunia butuh inspirasi, dan konten tulisan bisa mendatangkan penghasilan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Periksa pernyataan ini dengan format dasar pernyataan Ikigai: \"Ikigai saya adalah merancang perabot kayu sederhana sambil menjual hasilnya lewat toko daring.\" Bagian mana yang belum ada?",
+        "options": [
+          "Kata kerja yang menunjukkan tindakan",
+          "Cara memperoleh penghasilan",
+          "Kebutuhan dunia yang dijawab",
+          "Hal yang dicintai atau dikuasai"
+        ],
+        "answer_index": 2,
+        "explanation": "Format dasarnya memuat tindakan, hal yang dicintai atau dikuasai, kebutuhan dunia setelah kata \"untuk\", dan cara menghasilkan uang setelah kata \"sambil\". Penjualan lewat toko daring sudah mengisi bagian terakhir, tetapi tidak menjelaskan untuk apa atau siapa perabot itu dibuat.",
+        "evidence_quote": "\"Ikigai saya adalah [kata kerja tindakan] [apa yang dicintai/dikuasai] untuk [apa yang dibutuhkan dunia] sambil [cara menghasilkan uang].\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keempat lingkaranmu sudah penuh, tetapi isinya terasa terpencar dan sulit dipadukan. Cara mana yang disarankan sebagai alat bantu?",
+        "options": [
+          "Menandai kegiatan yang berulang di banyak daftar",
+          "Memilih kegiatan yang peluang penghasilannya terbesar",
+          "Meminta orang terdekat memilihkan kegiatan yang cocok",
+          "Mendahulukan kegiatan yang paling membuatmu bersemangat"
+        ],
+        "answer_index": 0,
+        "explanation": "Kegiatan yang sering muncul di berbagai daftar menyentuh lebih dari satu pilar, jadi ia bisa menjadi benang merah. Memilih yang paling menguntungkan atau paling menyenangkan hanya menuruti satu lingkaran.",
+        "evidence_quote": "Lihat kembali kegiatan atau bidang apa yang paling sering muncul di berbagai daftar yang telah dibuat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Passion seseorang adalah mendongeng. Mission-nya adalah menumbuhkan minat baca anak. Ia memakai alat tambahan yang menghubungkan kedua irisan itu. Pertanyaan mana yang ia ajukan?",
+        "options": [
+          "Mana yang lebih kusukai, mendongeng atau mengajak membaca?",
+          "Buku anak mana yang bisa membuat dongengku lebih memikat?",
+          "Bagaimana dongengku bisa mendapat bayaran yang layak?",
+          "Bagaimana dongengku bisa membuat anak ingin membaca?"
+        ],
+        "answer_index": 3,
+        "explanation": "Alat ini menanyakan bagaimana Passion dapat melayani Mission, jadi mendongeng dipakai untuk menumbuhkan minat baca. Pertanyaan tentang buku yang membuat dongeng lebih memikat membalik arahnya, sedangkan soal bayaran membawa masuk pilar uang.",
+        "evidence_quote": "cobalah memikirkan bagaimana *Passion* dapat melayani *Mission* kamu",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pernyataan Ikigai-mu tentang memandu wisata sejarah sudah jadi, dan kamu mulai membuat peta aksi awal. Kegiatan mana yang sebetulnya milik langkah peninjauan di awal?",
+        "options": [
+          "Mencatat pujian orang atas caramu bercerita sejarah",
+          "Mempelajari dasar memandu lewat kursus singkat",
+          "Memandu tur percobaan untuk tiga orang teman",
+          "Bertukar pikiran dengan dua pemandu wisata"
+        ],
+        "answer_index": 0,
+        "explanation": "Mencatat pujian orang adalah bahan untuk mengenali Strength pada langkah peninjauan. Peta aksi awal berisi keterampilan yang perlu dipelajari, orang yang bisa diajak bertukar pikiran, dan eksperimen sederhana untuk menguji ide.",
+        "evidence_quote": "Ini biasanya tercermin dari hal-hal yang membuat orang lain sering meminta bantuan atau memujimu.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_hidup-dengan-ikigai.html": [
+      {
+        "question": "Seorang pegawai bagian penggajian memegang nilai inti menolong orang. Ia merasa rutinitasnya tidak bersambung dengan nilai itu, dan ia belum bisa pindah kerja. Kemungkinan mana yang paling perlu ia telusuri lebih dulu?",
+        "options": [
+          "Nilai itu bisa disesuaikan dengan tugas yang ada",
+          "Rutinitasnya mendukung nilai itu secara tidak langsung",
+          "Rutinitasnya baru bermakna setelah ia naik jabatan",
+          "Nilai itu lebih pas diwujudkan di luar jam kerja"
+        ],
+        "answer_index": 1,
+        "explanation": "Langkah awalnya adalah memeriksa apakah rutinitas harian mendukung nilai inti, meski lewat jalan memutar. Contohnya akuntan yang menolong orang dengan merapikan keuangan klien. Kegiatan di luar jam kerja juga berguna, tetapi makna di pekerjaan sekarang belum tentu tertutup.",
+        "evidence_quote": "Coba telusuri apakah rutinitas harianmu mendukung nilai-nilai tersebut, meski secara tidak langsung.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang petugas memasukkan data pasien di rumah sakit. Kalimat mana dalam catatannya yang menunjukkan bahwa ia sudah menggeser cara pandangnya, seperti yang dianjurkan?",
+        "options": [
+          "Atasanku puas karena targetku tercapai tiga bulan beruntun",
+          "Dokter memuji ketelitianku sejak aku memakai cara kerja baru",
+          "Data yang rapi membantu dokter cepat membaca riwayat pasien",
+          "Data yang rapi membuat berkasku jarang dikembalikan"
+        ],
+        "answer_index": 2,
+        "explanation": "Pergeseran yang dianjurkan adalah dari daftar tugas ke dampak akhir, yaitu sumbangan hasil kerja bagi perusahaan, pelanggan, atau masyarakat. Berkas yang jarang dikembalikan dan pujian dokter memang kabar baik, tetapi keduanya masih menilai pelaksanaan tugas.",
+        "evidence_quote": "Pahami bagaimana hasil kerjamu berkontribusi pada gambaran besar perusahaan, pelanggan, maupun masyarakat luas.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pekerjaanmu sekarang ingin kamu jadikan batu loncatan menuju pekerjaan impian sebagai ilustrator buku medis. Pasangan langkah mana yang sesuai dengan dua dukungan yang dianjurkan?",
+        "options": [
+          "Berkenalan dengan ilustrator medis dan mengurangi jam kerja",
+          "Membaca buku anatomi dan menabung untuk biaya masa peralihan",
+          "Membaca buku anatomi dan berkenalan dengan para ilustrator medis",
+          "Menabung untuk masa peralihan dan menyusun lamaran sejak dini"
+        ],
+        "answer_index": 2,
+        "explanation": "Dua dukungan yang disebut adalah pembelajaran berkelanjutan dan jaringan dengan orang bervisi serupa, yang sering menjadi sumber inspirasi atau pembuka peluang. Menabung terdengar bijak, tetapi tidak termasuk dua dukungan itu.",
+        "evidence_quote": "Jangan ragu membangun jaringan profesional dengan orang-orang bervisi serupa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu suka merajut dan sudah mahir. Kamu ingin hobi ini menyentuh pilar \"Apa yang Dibutuhkan Dunia\" tanpa menjadikannya sumber uang. Perubahan mana yang paling cocok?",
+        "options": [
+          "Menjual topi hangat dengan harga murah di daerah dingin",
+          "Mengikuti lomba merajut dengan pola yang lebih sulit",
+          "Merajut bersama dua teman setiap Sabtu supaya rutin",
+          "Mengajari warga sekitar yang ingin bisa merajut"
+        ],
+        "answer_index": 3,
+        "explanation": "Hobi bisa diarahkan untuk donasi atau berbagi pengetahuan agar menyentuh kebutuhan dunia. Menjual topi hangat memang menjawab kebutuhan orang, tetapi langkah itu tetap mendatangkan uang. Lomba menambah penguasaan, dan jadwal rutin bersama teman menjaga hal yang kamu cintai.",
+        "evidence_quote": "Kegiatan seperti membuat kerajinan, berkebun, atau menulis bisa diarahkan untuk donasi atau berbagi pengetahuan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menekuni hobi, mengikuti pelatihan, berjejaring dengan rekan seprofesi, dan menjadi sukarelawan sama-sama mendukung Ikigai. Manfaat mana yang secara khusus dikaitkan dengan menjadi sukarelawan?",
+        "options": [
+          "Pintu menuju peluang karier baru bisa terbuka",
+          "Hasil usahamu terasa langsung di masyarakat",
+          "Kemampuan kerjamu yang relevan makin tajam",
+          "Energimu terisi kembali setelah sibuk bekerja"
+        ],
+        "answer_index": 1,
+        "explanation": "Kegiatan sukarela disebut sebagai cara langsung untuk merasakan dampak usahamu di tengah masyarakat. Energi yang terisi kembali dikaitkan dengan hobi, kemampuan yang makin tajam dengan pelatihan, dan peluang baru dengan jaringan profesional.",
+        "evidence_quote": "menjadi sukarelawan merupakan cara langsung untuk merasakan dampak dari usahamu di tengah masyarakat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang wartawan dulu merasa terpanggil meliput daerah konflik, dan hasil liputannya diakui. Setelah punya anak, liputan itu tidak lagi terasa penting baginya, meskipun keluarganya tetap mendukung. Tantangan mana yang sedang ia alami?",
+        "options": [
+          "Prioritas hidupnya bergeser",
+          "Waktu dan energinya terkuras",
+          "Harapan keluarganya menekan",
+          "Hasil pilihannya belum terlihat"
+        ],
+        "answer_index": 0,
+        "explanation": "Seiring waktu, prioritas bisa bergeser sehingga Ikigai lama terasa kurang relevan. Kehadiran anak bisa memberi kesan bahwa sumbernya tekanan keluarga, padahal keluarganya mendukung dan yang berubah adalah hal yang ia anggap penting.",
+        "evidence_quote": "prioritas hidup juga bisa bergeser dan membuat Ikigai lamamu terasa kurang relevan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Akhir kuartal tiba dan kamu membuka jurnal untuk evaluasi berkala. Pertanyaan mana yang menjadi inti peninjauan itu?",
+        "options": [
+          "Apakah orang terdekatku menyetujui arah yang kuambil?",
+          "Apakah aku sudah menulis jurnal dengan cukup teratur?",
+          "Apakah langkahku masih cocok dengan pernyataan Ikigai-ku?",
+          "Apakah pencapaian Ikigai-ku bertambah sejak kuartal lalu?"
+        ],
+        "answer_index": 2,
+        "explanation": "Evaluasi bulanan atau kuartalan meninjau kecocokan langkah dengan pernyataan Ikigai awal. Jurnal juga membantu merayakan pencapaian, tetapi pencapaian yang bertambah belum tentu mengarah ke pernyataan itu.",
+        "evidence_quote": "Tetapkan siklus evaluasi bulanan atau kuartalan untuk meninjau kembali kecocokan langkahmu dengan pernyataan Ikigai awal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sudah menulis \"melukis\" di kalender setiap Sabtu pagi. Setiap kali ada ajakan lain, acara itulah yang kamu geser. Bagian mana dari saran mengatur waktu yang belum kamu jalankan?",
+        "options": [
+          "Memperlakukan jadwal itu seperti janji penting",
+          "Menyerahkan tugas pendukung kepada orang lain",
+          "Meninjau jadwal itu pada setiap akhir bulan",
+          "Memblokir waktu yang spesifik untuk kegiatan itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Waktunya sudah diblokir, tetapi agendanya belum diperlakukan layaknya janji penting. Delegasi berguna untuk membebaskan waktu, padahal di sini waktunya sudah tersedia dan selalu mengalah.",
+        "evidence_quote": "perlakukan agenda tersebut layaknya janji penting",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ingin mendirikan perpustakaan desa berisi lima ribu buku. Setiap memikirkan angka itu, ia merasa terbebani dan tidak mulai. Strategi mana yang paling langsung ditujukan untuk keadaan ini?",
+        "options": [
+          "Menulis jurnal lalu menilai langkahnya tiap kuartal",
+          "Mencari mentor yang pernah mendirikan perpustakaan",
+          "Memblokir satu hari di kalender untuk mencari buku",
+          "Mengumpulkan beberapa buku hari ini, lalu lanjut besok"
+        ],
+        "answer_index": 3,
+        "explanation": "Saat gambaran akhir terlalu besar, perhatian dipusatkan pada langkah kecil yang konsisten setiap hari. Mentor, waktu yang diblokir, dan jurnal juga strategi yang dianjurkan, masing-masing untuk panduan terarah, urusan jadwal, dan refleksi berkala.",
+        "evidence_quote": "Pusatkan perhatian pada langkah-langkah kecil yang konsisten setiap hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu punya keluarga dan komunitas yang selalu menguatkannya. Ia tetap bingung menyusun rencana untuk melewati hambatan dalam usahanya. Dukungan tambahan mana yang paling sesuai?",
+        "options": [
+          "Teman lama yang paling memahami visinya",
+          "Komunitas lain dengan minat yang sama",
+          "Rekan yang bisa menerima limpahan tugasnya",
+          "Orang yang pernah menempuh jalan serupa"
+        ],
+        "answer_index": 3,
+        "explanation": "Mentor yang pernah melewati jalan serupa dapat memberi panduan terarah dan membantu menyusun rencana tindakan. Komunitas dan teman yang memahami visi dikaitkan dengan rasa aman dan rasa lega, dan itu sudah dimiliki temanmu.",
+        "evidence_quote": "dapat menawarkan panduan terarah untuk mengatasi hambatan dan menyusun rencana tindakan yang lebih tajam",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_kisah-inspiratif-dan-contoh-nyata.html": [
+      {
+        "question": "Seorang pembuat tempe ingin meniru pola yang tampak pada kisah Jiro Ono. Langkah mana yang paling sesuai?",
+        "options": [
+          "Mengulang satu resep bertahun-tahun sampai rasanya makin baik",
+          "Mendirikan lembaga yang menjaga tempe tradisional tetap lestari",
+          "Membuka lapangan kerja bagi warga yang sulit diterima bekerja",
+          "Mencoba beberapa profesi lain dulu, lalu memilih yang paling cocok"
+        ],
+        "answer_index": 0,
+        "explanation": "Kisah Jiro Ono mengajarkan kesabaran, latihan berulang, dan keinginan terus berkembang pada satu keahlian. Mendirikan lembaga, membuka lapangan kerja, dan berpindah profesi adalah pola dari kisah tokoh lain.",
+        "evidence_quote": "lahir dari kesabaran, latihan berulang-ulang, dan keinginan untuk terus berkembang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memetakan kisah Jane Goodall ke empat pilar Ikigai. Fakta mana yang mengisi pilar penghasilan?",
+        "options": [
+          "Ia bekerja saat dunia memerlukan pelestarian habitat satwa liar",
+          "Ia melakukan penelitian, menerbitkan karya, dan mendirikan lembaga",
+          "Ia terampil mengamati sampai menghasilkan temuan baru di etologi",
+          "Ia sejak awal ingin tahu dan peduli pada kehidupan simpanse"
+        ],
+        "answer_index": 1,
+        "explanation": "Penelitian, publikasi, dan lembaga konservasi memberinya dukungan finansial sehingga misinya terus berjalan. Keterampilan mengamati mengisi pilar keahlian, rasa ingin tahu mengisi pilar kecintaan, dan pelestarian mengisi pilar kebutuhan dunia.",
+        "evidence_quote": "Melalui penelitian, publikasi, dan pendirian lembaga konservasi, ia mendapatkan dukungan finansial",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pembaca berkata, \"Harry Potter cuma cerita khayalan, jadi pilar kebutuhan dunia pada kisah J.K. Rowling kosong.\" Fakta mana yang paling langsung menjawab keberatan itu?",
+        "options": [
+          "Minatnya pada dunia imajinatif sudah tumbuh lama",
+          "Bakat menulisnya menjadi andalan di masa sulit",
+          "Pembacanya mendapat hiburan dan nilai persahabatan",
+          "Penjualan bukunya mendatangkan stabilitas materi"
+        ],
+        "answer_index": 2,
+        "explanation": "Pilar kebutuhan dunia bertanya apa yang diterima orang lain. Di kisah ini jawabannya adalah hiburan dan nilai persahabatan bagi jutaan pembaca. Penjualan buku memang membuktikan peminatnya banyak, tetapi stabilitas materi mengisi pilar penghasilan.",
+        "evidence_quote": "Tulisan tersebut ternyata disukai jutaan pembaca di seluruh dunia karena menawarkan hiburan sekaligus nilai persahabatan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pendiri perusahaan sangat menyukai strategi, menekuni bisnisnya lima belas tahun, dan meraup untung besar. Langkah mana yang melengkapi polanya sehingga mirip dengan kisah Tadashi Yanai, pendiri UNIQLO?",
+        "options": [
+          "Memperluas usaha ke negara lain supaya keuntungannya bertahan",
+          "Membuka lowongan bagi warga yang sulit diterima di tempat lain",
+          "Menghidupkan lagi minat awalnya pada inovasi lewat produk baru",
+          "Membagikan kisah jatuh bangunnya supaya perusahaannya makin dikenal"
+        ],
+        "answer_index": 1,
+        "explanation": "Minat, ketekunan, dan keuntungan sudah ia miliki, jadi yang kurang adalah unsur mission. Dalam kisah Yanai, unsur itu tampak pada upaya membuka lapangan kerja bagi penyandang disabilitas. Perluasan usaha mengejar keuntungan yang sebenarnya sudah ada.",
+        "evidence_quote": "Lebih jauh lagi, mereka memasukkan unsur *mission* dalam kepemimpinannya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pegawai arsip yakin bahwa kepuasan mendalam baru mungkin ia rasakan setelah pindah ke bidang lain. Jalan mana yang luput dari pertimbangannya?",
+        "options": [
+          "Mengejar jabatan yang lebih tinggi di kantor yang sama",
+          "Mengurangi jam kerja supaya punya lebih banyak waktu luang",
+          "Menyempurnakan pekerjaan arsip yang ia jalani sekarang",
+          "Meminta tugas tambahan supaya pengalamannya makin beragam"
+        ],
+        "answer_index": 2,
+        "explanation": "Menyempurnakan dan menekuni pekerjaan yang sudah dijalani juga bisa membawa kepuasan mendalam, jadi arah hidup tidak perlu diputar tiba-tiba. Mengejar jabatan juga bertahan di kantor yang sama, tetapi yang dikejar adalah posisinya, sedangkan mutu kerjanya tidak disentuh.",
+        "evidence_quote": "Menyempurnakan dan menekuni pekerjaan yang sudah kamu jalani saat ini juga bisa membawa kepuasan mendalam",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa yang sama dari titik mula perjalanan Jane Goodall dan J.K. Rowling?",
+        "options": [
+          "Keahlian yang sudah diakui orang",
+          "Kebutuhan masyarakat yang mendesak",
+          "Dorongan mencari penghasilan tetap",
+          "Ketertarikan kuat pada suatu hal"
+        ],
+        "answer_index": 3,
+        "explanation": "Minat yang kuat, pada hewan maupun pada cerita fiksi, menjadi pendorong awal keduanya. Rowling memang menulis Harry Potter saat ekonominya terbatas, tetapi minatnya pada cerita sudah ada sejak lama.",
+        "evidence_quote": "Minat yang kuat, entah itu pada penelitian hewan atau penulisan fiksi, kerap menjadi pendorong awal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menimbang empat pekerjaan yang sama-sama kamu sukai dan gajinya setara. Pekerjaan mana yang cenderung membuat waktumu terasa lebih berharga?",
+        "options": [
+          "Yang paling cepat membuat namamu dikenal",
+          "Yang menyisakan waktu luang paling banyak",
+          "Yang paling banyak memakai keahlian terbaikmu",
+          "Yang hasilnya paling terasa bagi orang lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Waktu akan terasa lebih berharga ketika pekerjaanmu berdampak positif bagi orang lain. Keahlian, ketenaran, dan waktu luang tidak disebut sebagai sumber rasa berharga itu.",
+        "evidence_quote": "Waktu akan terasa lebih berharga jika apa yang kamu kerjakan bisa berdampak positif bagi orang lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karyamu lahir dari minat yang kuat dan niat membantu. Sudah banyak orang melihatnya, tetapi belum ada yang mau membeli atau memakainya. Fondasi mana yang perlu kamu periksa lebih dulu?",
+        "options": [
+          "Keahlianmu dalam mengerjakan karya itu",
+          "Modal yang kamu siapkan untuk karya itu",
+          "Besarnya rasa cintamu pada bidang itu",
+          "Kejelasan pesan sosial di balik karya itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Keahlian disebut sebagai fondasi utama supaya karya punya nilai jual atau manfaat yang dihargai masyarakat. Minat berperan sebagai pendorong awal, dan di sini minat itu sudah kuat.",
+        "evidence_quote": "Keahlian adalah fondasi utama supaya karyamu memiliki nilai jual atau manfaat yang dihargai masyarakat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Aku sudah empat kali ganti profesi, berarti Ikigai memang tidak akan kutemukan.\" Kisah mana yang paling tepat membantah kesimpulannya?",
+        "options": [
+          "Kegagalan yang dilewati Masayoshi Son dalam bisnis",
+          "Keadaan J.K. Rowling saat menulis di masa sulit",
+          "Ketekunan Jiro Ono mengasah teknik membuat sushi",
+          "Perjalanan Fellexandro Ruby sebagai creative entrepreneur"
+        ],
+        "answer_index": 3,
+        "explanation": "Fellexandro Ruby berpindah sembilan profesi sebelum menemukan ritme Ikigai-nya, jadi berganti profesi tidak menutup jalan. Kisah Masayoshi Son juga memuat kegagalan, tetapi ia melewatinya sambil menekuni bidang yang sama.",
+        "evidence_quote": "pernah berpindah sembilan profesi sebelum benar-benar menemukan ritme *Ikigai*-nya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Merawat kucing, menikmati makanan favorit, atau berolahraga tidak mendatangkan uang. Mengapa hal sesederhana itu tetap dipandang memuat Ikigai?",
+        "options": [
+          "Karena bisa melatih ketekunan harian",
+          "Karena bisa tumbuh menjadi keahlian",
+          "Karena bisa menghadirkan rasa damai",
+          "Karena bisa bermanfaat bagi pihak lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Kedamaian disebut sebagai inti filosofi ini, dan hal-hal sederhana bisa menghadirkannya. Ketekunan, keahlian, dan manfaat bagi orang lain memang muncul dalam kisah para tokoh, tetapi alasan untuk kegiatan kecil di rumah adalah rasa damainya.",
+        "evidence_quote": "merawat kucing peliharaan di rumah bisa menghadirkan kedamaian yang menjadi inti dari filosofi ini",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_refleksi-berkelanjutan.html": [
+      {
+        "question": "Seseorang menulis pernyataan Ikigai beberapa tahun lalu, lalu menjalaninya tanpa pernah meninjaunya lagi. Risiko mana yang paling berkaitan dengan kebiasaan ini?",
+        "options": [
+          "Bertahan di jalur yang sudah tidak cocok dengannya",
+          "Merasa tujuan hidupnya terlalu berat untuk dicapai",
+          "Kehilangan keahlian yang dulu pernah ia kuasai",
+          "Lupa alasan yang dulu membuatnya memilih tujuan itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Minat, keahlian, tuntutan zaman, dan peluang ekonomi bisa bergeser. Tanpa peninjauan, kamu berisiko terjebak di jalur yang tidak lagi selaras dengan jati diri atau kebutuhan dunia. Keahlian bisa saja tetap utuh, sementara arahnya yang sudah meleset.",
+        "evidence_quote": "ada risiko kita terjebak dalam jalur yang sudah tidak selaras dengan jati diri atau kebutuhan dunia saat ini",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Empat catatan ini dibuat pada akhir pekan. Catatan mana yang paling sesuai dengan isi jurnal refleksi Ikigai?",
+        "options": [
+          "Pekan depan aku harus lebih semangat agar semua tugas terselesaikan",
+          "Pujian dari atasan pekan ini lebih banyak daripada pekan sebelumnya",
+          "Tiga laporan selesai tepat waktu, dan satu laporan masih tertunda",
+          "Rapat membuatku lesu, sedangkan melatih anak magang membuatku segar"
+        ],
+        "answer_index": 3,
+        "explanation": "Jurnal refleksi menanyakan apa yang memberi energi, apa yang mengurasnya, dan kapan kamu merasa paling hidup. Tekad untuk lebih semangat memang menyebut perasaan, tetapi isinya rencana menyelesaikan tugas dan belum mencatat sumber energimu.",
+        "evidence_quote": "hal-hal apa saja yang memberikan energi minggu ini, dan sebaliknya, apa yang menguras energi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam evaluasi rutin, seseorang menanyakan tiga hal: apakah ia masih melakukan hal yang dicintai, apakah keahliannya berkembang, dan apakah sumber uangnya masih relevan. Pertanyaan mana yang melengkapi daftar itu?",
+        "options": [
+          "Apakah target yang kubuat tahun ini sudah tercapai?",
+          "Apakah orang terdekat mendukung pilihan hidupku?",
+          "Apakah hatiku terasa lebih tenang daripada dulu?",
+          "Apakah ada kebutuhan baru di masyarakat sekitarku?"
+        ],
+        "answer_index": 3,
+        "explanation": "Pertanyaan pemandu mengikuti keempat pilar, dan yang belum tersentuh adalah kebutuhan dunia. Dukungan orang terdekat ikut berguna, tetapi pandangan mereka digali lewat lingkaran umpan balik.",
+        "evidence_quote": "Tinjau kembali lingkungan sekitar untuk melihat apakah ada kebutuhan baru dari masyarakat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu rajin menulis jurnal dan menjawab pertanyaan pemandu. Kamu merasa masih ada perubahan dalam dirimu yang luput dari catatan. Cara mana yang paling sesuai untuk menutup kekurangan itu?",
+        "options": [
+          "Bermeditasi supaya arah hidup terlihat lebih jelas",
+          "Menulis jurnal setiap hari dengan catatan lebih rinci",
+          "Bertanya kepada mentor tentang perubahan yang ia lihat",
+          "Berdiskusi dengan kenalan baru tentang hal yang ia minati"
+        ],
+        "answer_index": 2,
+        "explanation": "Sebagian hal sulit dilihat dari sudut pandang sendiri, dan di situlah masukan dari orang terdekat atau mentor berperan. Diskusi dengan kenalan baru memperkaya wawasan, tetapi yang dibahas adalah minatnya, sedangkan perubahan dalam dirimu tetap tidak terlihat.",
+        "evidence_quote": "Perspektif dari luar sering kali memperkaya pemahaman tentang hal-hal yang sulit dilihat dari sudut pandang sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang baru pindah kota karena pasangannya sakit, dan pekerjaannya ikut berganti. Langkah mana yang paling membantu menyesuaikan Ikigai-nya dengan keadaan baru ini?",
+        "options": [
+          "Menilai ulang hal yang perlu ia dahulukan",
+          "Mencoba kegiatan baru yang belum pernah ia jelajahi",
+          "Menjaga semua kegiatan lamanya tetap berjalan",
+          "Menunggu keadaannya tenang sebelum berubah arah"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada titik perubahan besar, mengevaluasi kembali prioritas membantu menyesuaikan Ikigai dengan arah kehidupan yang baru. Kegiatan baru bisa membuka minat yang belum dieksplorasi, tetapi belum menjawab mana yang kini paling penting baginya.",
+        "evidence_quote": "mengevaluasi kembali prioritas akan membantu menyesuaikan Ikigai dengan arah kehidupan yang baru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kelas menari yang kamu buka sepi peminat dan akhirnya tutup. Sikap mana yang paling sesuai dengan cara memandang kegagalan yang dianjurkan?",
+        "options": [
+          "Kembali ke bidang lama yang hasilnya sudah terbukti baik",
+          "Mencari bagian yang perlu digeser untuk langkah berikutnya",
+          "Mengulang rencana yang sama dengan usaha yang lebih besar",
+          "Beristirahat dulu sampai semangatmu kembali seperti semula"
+        ],
+        "answer_index": 1,
+        "explanation": "Kegagalan diposisikan sebagai proses belajar untuk menyesuaikan arah kemudi. Mengulang dengan tenaga lebih besar menunjukkan kegigihan, tetapi arahnya tidak ikut disesuaikan.",
+        "evidence_quote": "posisikan hal tersebut sebagai proses pembelajaran untuk menyesuaikan arah kemudi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penenun belajar memotret produk. Berkat foto itu, ia lebih mudah menjangkau pembeli dan memahami motif yang mereka perlukan. Pilar mana yang paling dulu diperluas oleh kegiatan belajarnya?",
+        "options": [
+          "Hal yang mendatangkan uang",
+          "Hal yang ia cintai",
+          "Hal yang ia kuasai",
+          "Hal yang dibutuhkan dunia"
+        ],
+        "answer_index": 2,
+        "explanation": "Mempelajari keahlian baru secara langsung memperluas pilar keterampilan. Dari sana barulah terbuka peluang yang lebih luas, termasuk menjangkau orang dan merespons kebutuhan mereka dengan lebih tepat.",
+        "evidence_quote": "Mengembangkan keahlian baru secara langsung memperluas pilar keterampilan dan membuka peluang yang lebih luas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang merasa sudah mengenal dirinya dan mahir di bidangnya. Ia belum tahu masalah mana di sekitarnya yang bisa ia bantu. Bentuk pertumbuhan mana yang paling berkaitan dengan kebuntuan ini?",
+        "options": [
+          "Bermeditasi setiap pagi supaya pikirannya lebih terhubung",
+          "Mendalami nilai dan keinginan yang paling ia pegang",
+          "Mengikuti kursus lanjutan di bidang yang ia kuasai",
+          "Memperluas pergaulan dengan orang dari berbagai kalangan"
+        ],
+        "answer_index": 3,
+        "explanation": "Jaringan dan hubungan yang luas memperjelas cara berkontribusi, dan interaksinya sering menyingkap masalah yang sebelumnya tidak disadari. Mendalami diri membuat gambaran Ikigai lebih utuh, tetapi bagian itu sudah ia miliki.",
+        "evidence_quote": "Interaksi ini sering kali menyingkap masalah-masalah baru yang sebelumnya tidak disadari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang desainer grafis dulu membuat visual indah untuk klien korporat. Kini ia merancang platform pendidikan digital bagi anak kurang beruntung. Unsur Ikigai mana yang tetap sama di kedua masa itu?",
+        "options": [
+          "Kebutuhan yang ia jawab",
+          "Kecintaannya pada desain",
+          "Keahlian UX/UI yang ia pakai",
+          "Dampak sosial yang ia kejar"
+        ],
+        "answer_index": 1,
+        "explanation": "Kecintaan pada desain bertahan, sedangkan keahliannya bertambah ke UX/UI, kebutuhan yang dijawab beralih dari industri ke pendidikan anak, dan dampaknya menjadi sosial. Ikigai bisa berevolusi tanpa mengganti semua unsurnya.",
+        "evidence_quote": "Ayu berhasil menyelaraskan kecintaannya pada desain, keahlian UX/UI yang dimiliki, kepedulian terhadap pendidikan anak, dengan penghasilan yang memadai",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang koki hotel yang sukses mulai merasa hampa. Ia ingin meniru cara seorang desainer grafis keluar dari kehampaan serupa sampai menemukan fokus baru. Langkah mana yang paling mirip?",
+        "options": [
+          "Ikut lokakarya gizi sambil membantu dapur panti asuhan",
+          "Menulis ulang pernyataan Ikigai sampai terasa pas",
+          "Keluar dari hotel lalu memikirkan arah barunya",
+          "Meminta jabatan yang memberinya kuasa atas menu"
+        ],
+        "answer_index": 0,
+        "explanation": "Desainer itu mempelajari keterampilan baru dan menjadi sukarelawan, lalu menemukan kepuasan di sana sebelum fokusnya berubah. Arah barunya muncul dari mencoba. Rasa hampa yang menetap tetap perlu dibicarakan dengan tenaga profesional.",
+        "evidence_quote": "Ayu mengambil inisiatif untuk mengikuti lokakarya desain UX/UI dan menjadi sukarelawan di organisasi nirlaba",
+        "difficulty": "sulit"
+      }
+    ]
+  }
+}
