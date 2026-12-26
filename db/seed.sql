@@ -63,7 +63,7 @@ Ini adalah fondasi. Sebelum bertindak, manajer harus menentukan tujuan dan cara 
 
 ### O - Organizing (Pengorganisasian)
 
-Setelah rencana dibuat, langkah berikutnya adalah mengatur orang dan sumber daya yang ada. Pertanyaan utamanya adalah "Siapa mengerjakan apa?" dan "Bagaimana pembagian tanggung jawabnya?". Hasil dari tahap ini berupa struktur organisasi, deskripsi pekerjaan, serta alokasi sumber daya.
+Setelah rencana dibuat, langkah berikutnya adalah mengatur orang dan sumber daya yang ada. Pertanyaan utamanya adalah "Siapa mengerjakan apa?" dan "Bagaimana pembagian tanggung jawabnya?". Hasil dari tahap ini berupa [struktur organisasi](/books/struktur-dan-desain-organisasi/), deskripsi pekerjaan, serta alokasi sumber daya.
 
 ### A - Actuating (Penggerakan)
 
@@ -643,7 +643,7 @@ Komunikasi menjadi penghubung utama dalam pelaksanaan rencana. Tanpa penyampaian
 
 Beberapa strategi komunikasi yang dapat diterapkan oleh manajer meliputi:
 
-- **Mendengarkan Aktif (Active Listening):** Hindari kebiasaan hanya menunggu giliran bicara. Berikan perhatian penuh, tunjukkan sikap terbuka, dan konfirmasikan kembali poin utama dari lawan bicara untuk menyamakan persepsi.
+- **[Mendengarkan Aktif](/books/kecerdasan-interpersonal/) (Active Listening):** Hindari kebiasaan hanya menunggu giliran bicara. Berikan perhatian penuh, tunjukkan sikap terbuka, dan konfirmasikan kembali poin utama dari lawan bicara untuk menyamakan persepsi.
 - **Kejelasan dan Keringkasan (Clarity & Conciseness):** Sampaikan pesan secara lugas tanpa jargon yang berlebihan. Pendekatan sederhana seperti prinsip **KISS** (*Keep It Short and Simple*) akan lebih mudah dipahami.
 - **Umpan Balik Dua Arah (Feedback Loop):** Pastikan komunikasi berjalan dua arah, baik dari atas ke bawah maupun sebaliknya, agar aspirasi karyawan tetap terdengar.
 - **Memahami Komunikasi Nonverbal:** Sadari bahwa sebagian pesan yang diterima manusia tersampaikan lewat ekspresi wajah, nada suara, dan sikap tubuh.
@@ -1298,8 +1298,8 @@ Nurhikmah, N. (2024). Educational management functions: Planning, organizing, ac
 Robbins, S. P., & Coulter, M. (2021). *Management* (edisi ke-15). Pearson. [https://www.pearson.com/nl/en_NL/higher-education/subject-catalogue/business-and-management/Management-15e-Robbins-Coulter.html](https://www.pearson.com/nl/en_NL/higher-education/subject-catalogue/business-and-management/Management-15e-Robbins-Coulter.html)
 
 Terry, G. R. (1972). *Principles of management* (edisi ke-6). Richard D. Irwin. [https://openlibrary.org/books/OL13797349M](https://openlibrary.org/books/OL13797349M)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -1715,7 +1715,7 @@ Di samping kata *oknum* dan *gerombolan*, beberapa leksikon lain dalam bahasa In
 Pemahaman mengenai pergeseran pejoratif berfungsi sebagai panduan penting dalam etika berbahasa dan analisis teks sosial:
 
 1. **Etika Komunikasi Formal**: Penutur dapat memilih padanan kata yang tepat dan menghindari leksikon terpejorasi (seperti *gerombolan*) agar tidak menyinggung mitra tutur dalam forum resmi.
-2. **Analisis Wacana Kritis**: Pembaca mampu menelaah secara kritis strategi bahasa media ketika membingkai suatu berita melalui leksikon pelindung (seperti *oknum*).
+2. **[Analisis Wacana Kritis](/books/analisis-wacana-kritis-awk-dalam-kriminologi/)**: Pembaca mampu menelaah secara kritis strategi bahasa media ketika membingkai suatu berita melalui leksikon pelindung (seperti *oknum*).
 3. **Penulisan Kreatif**: Penulis dapat memanfaatkan leksikon pejoratif secara terukur untuk mempertegas karakter tokoh yang antagonis atau membangun suasana narasi yang tegang.
 
 ### Analogi Perubahan Nilai Rasa
@@ -1804,9 +1804,11 @@ Bandingkan dampak psikologis dan sosial dari dua rumusan pengumuman internal per
 * **Pendekatan Kasar (Pejoratif):**  
   *"Perusahaan memutuskan untuk memecat sejumlah pembantu operasional gudang."*  
   Diksi *memecat* dan *pembantu* memicu stigma negatif serta menurunkan moral kerja.
-* **Pendekatan Santun (Eufemistis):**  
-  *"Perusahaan melakukan penyesuaian alokasi terhadap staf pendukung operasional gudang."*  
-  Diksi *penyesuaian alokasi* dan *staf pendukung* menyampaikan informasi manajerial secara lebih halus tanpa merendahkan martabat personel terkait.
+* **Pendekatan Santun dan Jelas:**  
+  *"Dengan berat hati, perusahaan mengakhiri hubungan kerja dengan sejumlah staf pendukung operasional gudang."*  
+  Diksi *staf pendukung* menjaga martabat personel terkait, sedangkan *mengakhiri hubungan kerja* menyebut kejadiannya dengan terang.
+
+Kehalusan ada batasnya. Bila pengumuman itu hanya berbunyi *"penyesuaian alokasi staf"*, karyawan bisa tidak menyadari bahwa ada yang kehilangan pekerjaan.
 
 #### Model Relasi Faktor dalam Pergeseran Makna
 
@@ -1872,9 +1874,11 @@ Dalam wacana kekuasaan, ameliorasi diterapkan untuk membungkus kenyataan sosioek
 | Istilah Asli | Istilah Amelioratif | Efek Persepsi Publik |
 | :--- | :--- | :--- |
 | **Kenaikan Harga** | Penyesuaian Harga | Memberi impresi prosedur teknis yang wajar, terukur, dan berimbang. |
-| **Pemutusan Hubungan Kerja (PHK)** | Dirumahkan | Mengurangi beban psikologis kehilangan mata pencaharian menjadi status jeda sementara. |
+| **Pemutusan Hubungan Kerja (PHK)** | Dirumahkan | Memberi kesan jeda sementara, padahal PHK mengakhiri hubungan kerja. |
 | **Keluarga Miskin** | Keluarga Prasejahtera | Mengalihkan fokus dari kegagalan struktural menuju fase persiapan kesejahteraan. |
 | **Penggusuran** | Penataan Permukiman | Menghapus konotasi kekerasan ruang dan menampilkan kesan perbaikan tata kota. |
+
+Dalam dunia kerja, *dirumahkan* punya arti sendiri. Orang yang dirumahkan berhenti bekerja untuk sementara, masih berstatus karyawan, dan umumnya masih berhak atas upah. Kalau kata itu dipakai untuk PHK, orang yang terdampak bisa keliru memahami keadaan dan haknya.
 
 Perubahan sebutan dari kata ''miskin'' menjadi ''prasejahtera'' terutama menata kenyamanan psikologis penutur dan audiens ketika mendiskusikan ketimpangan ekonomi. Daya beli masyarakat tidak serta-merta ikut naik.
 
@@ -1938,7 +1942,7 @@ Sebelum membandingkan kedua pasangan konsep tersebut, penting untuk memahami bat
 Eufemisme adalah pemanfaatan kata atau ungkapan yang lebih halus, sopan, atau berkonotasi netral guna menggantikan bentuk leksikal yang dirasa kasar, menyinggung, tabu, atau menimbulkan ketidaknyamanan psikologis.
 
 - **Tujuan Pemanfaatan:** Menjaga keharmonisan sosial, menghormati mitra tutur, serta meredam ketegangan emosional akibat topik pembicaraan yang sensitif.
-- **Contoh Kasus:** Pemakaian kata *dirumahkan* untuk menghaluskan istilah *dipecat*.
+- **Contoh Kasus:** Pemakaian kata *dirumahkan* untuk menghaluskan istilah *dipecat*. Arti keduanya berbeda, karena orang yang benar-benar dirumahkan masih berstatus karyawan.
 
 #### Disfemisme
 
@@ -2101,7 +2105,9 @@ Dalam komunikasi profesional dan strategis, pemahaman atas psikologi perubahan s
 **Skenario Penjenamaan Produk:**
 Sebuah perusahaan pangan akan memilih label "Daging Olahan Pilihan" atau "Daging Olahan Premium" (berkonotasi positif) guna mengaktifkan asosiasi mutu tinggi dan eksklusivitas. Label "Sisa Olahan Daging" dihindari karena kata *sisa* memicu skema mental terkait limbah dan kualitas rendah (berkonotasi pejoratif).
 
-Pilihan kata dalam konteks formal mengikuti logika yang sama. Dari setiap pasangan berikut, kata yang cenderung dipilih adalah yang bernilai rasa lebih positif (*betina* lazim dipakai untuk hewan, sehingga terasa merendahkan bila dipakai untuk manusia):
+Label positif itu baru boleh dipakai bila mutu dagingnya memang sesuai. Pasal 8 Undang-Undang Nomor 8 Tahun 1999 tentang Perlindungan Konsumen melarang pelaku usaha memperdagangkan barang yang mutu atau komposisinya tidak sesuai dengan yang dinyatakan dalam label. Produk yang dibuat dari sisa olahan perlu dinamai dengan jujur.
+
+Dalam konteks formal, kata juga dipilih menurut nilai rasanya. Dari setiap pasangan berikut, kata yang cenderung dipilih adalah yang bernilai rasa lebih positif (*betina* lazim dipakai untuk hewan, sehingga terasa merendahkan bila dipakai untuk manusia):
 
 | Cenderung Pejoratif (Dihindari) | Cenderung Amelioratif (Dipilih) |
 | :--- | :--- |
@@ -2439,8 +2445,8 @@ Sudaryat, Y., & Kuswari, U. (2021). Dinamika Perubahan Nilai Rasa Bahasa: Analis
 Traugott, E. C., & Dasher, R. B. (2001). *Regularity in Semantic Change*. Cambridge University Press. [https://doi.org/10.1017/CBO9780511486500](https://doi.org/10.1017/CBO9780511486500)
 
 Ullmann, S. (1962). *Semantics: An Introduction to the Science of Meaning*. Basil Blackwell. [https://books.google.com/books/about/Semantics.html?id=VcWkO7XZ250C](https://books.google.com/books/about/Semantics.html?id=VcWkO7XZ250C)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -2832,7 +2838,7 @@ Eksperimen sederhana dapat dilakukan menggunakan selembar kertas tipis:
 
 Ketika seseorang bergerak di dalam air kolam renang, tubuh merasakan resistansi fluida yang menahan laju pergerakan. Di dalam dinamika penerbangan, fenomena serupa terjadi ketika pesawat udara bergerak membelah massa udara. Gaya perlawanan fluida terhadap pergerakan benda ini didefinisikan sebagai **Gaya Hambat** (*Drag*).
 
-Gaya hambat merupakan komponen gaya aerodinamika total yang bekerja sejajar dan berlawanan arah dengan arah vektor kecepatan relatif aliran udara (*relative wind*). Jika gaya angkat (*lift*) berfungsi menopang bobot wahana di udara, maka gaya hambat adalah konsekuensi aerodinamika yang harus diatasi oleh gaya dorong (*thrust*) melalui konsumsi energi atau bahan bakar.
+Gaya hambat merupakan komponen gaya aerodinamika total yang bekerja searah dengan aliran udara relatif (*relative wind*), sehingga melawan arah gerak pesawat. Jika gaya angkat (*lift*) berfungsi menopang bobot wahana di udara, maka gaya hambat adalah konsekuensi aerodinamika yang harus diatasi oleh gaya dorong (*thrust*) melalui konsumsi energi atau bahan bakar.
 
 ### 1. Persamaan Dasar Gaya Hambat
 
@@ -3429,17 +3435,19 @@ Permukaan ekor horizontal dirancang menghasilkan **gaya dorong ke bawah (*tail d
 
 <div>
 $$
-M_{\text{CG}} = L \cdot (x_{\text{cg}} - x_{\text{ac}}) + M_{\text{ac}} + L_{\text{tail}} \cdot l_t = 0
+M_{\text{CG}} = L \cdot (x_{\text{cg}} - x_{\text{ac}}) + M_{\text{ac}} - L_{\text{tail}} \cdot l_t = 0
 $$
 </div>
 
-Keterangan variabel:
+Keterangan variabel, dengan momen yang menaikkan hidung bernilai positif:
 
 - $L$: Gaya angkat utama sayap
-- $(x_{\text{cg}} - x_{\text{ac}})$: Jarak posisi antara $\text{CG}$ dan $\text{AC}$
+- $(x_{\text{cg}} - x_{\text{ac}})$: Jarak posisi antara $\text{CG}$ dan $\text{AC}$, bernilai negatif saat $\text{CG}$ berada di depan $\text{AC}$
 - $M_{\text{ac}}$: Momen aerodinamika pada pusat aerodinamika sayap
-- $L_{\text{tail}}$: Gaya aerodinamika yang dihasilkan penyeimbang ekor
+- $L_{\text{tail}}$: Gaya aerodinamika yang dihasilkan penyeimbang ekor, bernilai negatif saat mengarah ke bawah
 - $l_t$: Lengan momen jarak horizontal dari $\text{CG}$ ke titik tangkap ekor
+
+Dua suku pertama bernilai negatif karena membuat hidung menunduk. Gaya ekor yang juga negatif menjadi suku positif setelah dikurangkan, sehingga ketiganya dapat berjumlah nol.
 
 ### 5. Distribusi Beban dan Manuver
 
@@ -4098,8 +4106,8 @@ Daftar pustaka berikut memuat buku teks kanonikal, monograf ilmiah, laporan tekn
 - Jacobs, E. N., Ward, K. E., & Pinkerton, R. M. (1933). [The Characteristics of 78 Related Airfoil Sections from Tests in the Variable-Density Wind Tunnel](https://ntrs.nasa.gov/citations/19930091108) (NACA Report No. 460). National Advisory Committee for Aeronautics.
 - Theodorsen, T. (1932). [Theory of Wing Sections of Arbitrary Shape](https://ntrs.nasa.gov/citations/19930091485) (NACA Report No. 411). National Advisory Committee for Aeronautics.
 - Whitcomb, R. T. (1976). [A Design Approach and Selected Wind-Tunnel Results at High Subsonic Speeds for Wing-Tip Mounted Winglets](https://ntrs.nasa.gov/citations/19760019075) (NASA Technical Note No. D-8260). National Aeronautics and Space Administration.',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -4428,7 +4436,7 @@ Will Durant memadatkan pembagian ini menjadi satu gagasan saat menulis tentang A
 
 Bayangkan kamu ingin menjadi seorang pianis ulung. Apakah kamu bisa mencapainya hanya dengan membaca buku teori musik selama sepuluh tahun tanpa pernah menyentuh tuts piano? Tentu tidak. Kamu harus duduk, berlatih tangga nada berulang kali, membuat kesalahan, memperbaikinya, dan melakukannya lagi setiap hari sampai jari-jarimu bergerak secara otomatis dengan tepat.
 
-Begitu pula dengan moralitas dalam Etika Kebajikan. Menjadi orang baik itu layaknya sebuah keterampilan yang diperoleh lewat **habituasi**. Hal ini berbeda jauh dengan menghafal peraturan atau sekadar menang berdebat soal etika.
+Begitu pula dengan moralitas dalam Etika Kebajikan. Menjadi orang baik itu layaknya sebuah keterampilan yang diperoleh lewat **[habituasi](/books/kenapa-kebiasaan-susah-diubah/)**. Hal ini berbeda jauh dengan menghafal peraturan atau sekadar menang berdebat soal etika.
 
 ## 1\. Apa itu Habituasi?
 
@@ -4882,6 +4890,8 @@ Pendekatan Deontologi akan merujuk langsung pada kewajiban moral untuk tidak men
 
 Sementara itu, penganut Etika Kebajikan akan mempertanyakan apakah seorang pemimpin berintegritas pantas menyembunyikan informasi tersebut. Keputusan akhirnya akan lahir dari komitmen kuat untuk menjaga keutamaan kejujuran dan tanggung jawab profesional.
 
+Di Indonesia, pilihan untuk diam juga bisa melanggar hukum. Pasal 8 UU Nomor 8 Tahun 1999 tentang Perlindungan Konsumen melarang pelaku usaha menjual barang cacat tanpa memberi tahu pembeli secara lengkap dan benar.
+
 ### 7. Kritik terhadap Etika Kebajikan
 
 Para pendukung teori modern sering mengkritik Etika Kebajikan karena dianggap kurang memberikan pedoman teknis yang tajam dalam kasus etis yang rumit. Pendekatan yang hanya bertumpu pada pembangunan karakter dinilai masih terlalu samar. Selain itu, definisi kebajikan bisa berbeda di setiap kebudayaan, sebuah kelemahan yang justru coba diselesaikan oleh Deontologi lewat pencarian aturan universal.
@@ -5060,8 +5070,8 @@ Kraut, R. (2018). Aristotle''s ethics. Dalam E. N. Zalta (Ed.), *The Stanford En
 MacIntyre, A. (2007). *After virtue: A study in moral theory* (3rd ed.). University of Notre Dame Press. <https://undpress.nd.edu/9780268035044/after-virtue/>
 
 Nussbaum, M. C. (1988). Non-relative virtues: An Aristotelian approach. *Midwest Studies in Philosophy*, 13, 32-53. [https://doi.org/10.1111/j.1475-4975.1988.tb00111.x](https://doi.org/10.1111/j.1475-4975.1988.tb00111.x)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -5230,7 +5240,7 @@ Mari mulai dengan eksperimen pikiran. Ini murni latihan membayangkan, dan tidak 
 
 Pada tawaran pertama, kamu boleh menerima seratus ribu rupiah hari ini, atau seratus sepuluh ribu rupiah seminggu lagi. Pilih satu. Tawaran kedua menyodorkan seratus ribu rupiah setahun lagi, atau seratus sepuluh ribu rupiah setahun lebih seminggu. Pilih lagi. Di kedua tawaran, selisihnya sama persis, sepuluh ribu rupiah untuk menunggu tujuh hari tambahan.
 
-Kalau kamu memilih "hari ini" di tawaran pertama tetapi memilih "yang lebih besar" di tawaran kedua, kamu tidak sendirian, dan tidak ada yang salah dengan kepalamu. Kamu baru saja merasakan sesuatu yang oleh para ekonom perilaku disebut **bias masa kini** (*present bias*). Bab ini membahas apa itu, kenapa ia cocok dengan kebiasaan menunda, dan apa yang bisa dilakukan tentangnya.
+Kalau kamu memilih "hari ini" di tawaran pertama tetapi memilih "yang lebih besar" di tawaran kedua, kamu tidak sendirian, dan tidak ada yang salah dengan kepalamu. Kamu baru saja merasakan sesuatu yang oleh para ekonom perilaku disebut **[bias masa kini](/books/psikologi-di-balik-keputusan-finansial-kita/)** (*present bias*). Bab ini membahas apa itu, kenapa ia cocok dengan kebiasaan menunda, dan apa yang bisa dilakukan tentangnya.
 
 ### Diskon untuk menunggu
 
@@ -5385,6 +5395,8 @@ Tabel berikut hanya ilustrasi buatan penulis untuk memperlihatkan bagaimana ling
 
 > Untuk mengenali lingkaran ini dengan cepat, amati apa yang tubuhmu rasakan beberapa detik sebelum tanganmu berpindah ke ponsel. Biasanya ada sesuatu di sana.
 
+Dada sesak dan perut mulas juga bisa datang dari penyakit. Periksakan ke dokter kalau keluhannya sering kembali atau muncul saat kamu tidak sedang menghadapi tugas, dan segera cari pertolongan medis kalau dadamu nyeri atau sesaknya berat.
+
 ### Perasaan tidak enak bisa dilatih
 
 Kabar baiknya datang dari Eckert dan rekan (2016), yang melaporkan tiga studi. Pada studi pertama (potong lintang), keterampilan regulasi emosi berkaitan dengan penundaan, dengan kemampuan menoleransi emosi aversif sebagai penengah. Studi kedua (*cross-lagged*) menunjukkan bahwa kemampuan mengubah emosi aversif mengurangi penundaan berikutnya, sedangkan penundaan juga memengaruhi kemampuan menoleransi emosi aversif berikutnya. Jadi arah pengaruhnya tampak berputar, selaras dengan lingkaran tadi.
@@ -5393,7 +5405,7 @@ Studi ketiga berupa uji acak terkontrol (RCT) dua lengan, dan hasilnya menunjukk
 
 ### Saat stres menumpuk
 
-Sirois (2023), dalam tinjauan konseptual, mengajukan *stress context vulnerability model*. Menurut model ini, konteks yang penuh stres menguras sumber daya koping dan menurunkan toleransi terhadap emosi negatif, sehingga risiko menunda naik. Dalam keadaan lelah, menunda menjadi cara yang hemat tenaga untuk menghindari emosi aversif dari sebuah tugas. Penulisnya menerapkan model ini pada stresor masa pandemi COVID-19.
+Sirois (2023), dalam tinjauan konseptual, mengajukan *stress context vulnerability model*. Menurut model ini, konteks yang penuh stres menguras [sumber daya koping](/books/mekanisme-koping-dan-manajemen-stres/) dan menurunkan toleransi terhadap emosi negatif, sehingga risiko menunda naik. Dalam keadaan lelah, menunda menjadi cara yang hemat tenaga untuk menghindari emosi aversif dari sebuah tugas. Penulisnya menerapkan model ini pada stresor masa pandemi COVID-19.
 
 Implikasinya menyentuh cara kita menilai diri. Kalau menunda sebagian dipengaruhi oleh isi tangki koping yang sedang menipis, label malas tidak menjelaskannya dengan akurat. Sirois mendorong pandangan yang lebih penuh welas asih terhadap orang yang menunda, dan itu layak kamu terapkan pada dirimu sendiri tanpa mengurangi tanggung jawab atas tugasmu.
 
@@ -5596,7 +5608,7 @@ Penulisnya menyebut ini pola yang merugikan diri sendiri, berupa keuntungan jang
 
 Sirois, Melia-Gordon, dan Pychyl (2003) menyoroti sisi kesehatannya. Mereka meneliti mahasiswa (n = 122) pada periode yang penuh stres. Penundaan berkaitan dengan kesehatan yang lebih buruk, kecenderungan menunda berobat, stres terpersepsi yang lebih tinggi, dan perilaku sehat yang lebih sedikit. Analisis prosesnya mendukung dua mediator, yaitu *stres* dan *penundaan berobat*. Perilaku sehat tidak terbukti menjadi jalur penghubungnya.
 
-Artinya, selain lewat jalur "gelisah lalu jatuh sakit", orang yang terbiasa menunda juga cenderung menunda hal-hal yang mengurus tubuhnya, termasuk periksa ke dokter. Buku suntingan Sirois dan Pychyl (2016) memuat bagian khusus tentang kesehatan fisik, perilaku kesehatan, dan kesejahteraan psikologis. Kerangkanya cocok dengan temuan di atas, bahwa kebiasaan menghindari rasa tidak nyaman hari ini ikut merembes ke urusan tubuh.
+Artinya, selain lewat jalur "gelisah lalu jatuh sakit", orang yang terbiasa menunda juga cenderung menunda hal-hal yang mengurus tubuhnya, termasuk periksa ke dokter. Buku suntingan Sirois dan Pychyl (2016) memuat bagian khusus tentang kesehatan fisik, perilaku kesehatan, dan kesejahteraan psikologis. Kerangkanya cocok dengan temuan di atas, bahwa kebiasaan menghindari rasa tidak nyaman hari ini ikut merembes ke urusan tubuh. Kalau ada keluhan tubuh yang tidak kunjung hilang, atau kamu sulit terlelap selama berminggu-minggu walaupun sudah berbaring tepat waktu, jadikan periksa ke dokter tugas yang kamu dahulukan.
 
 ### Tidur yang digeser sendiri
 
@@ -5708,7 +5720,7 @@ Bab-bab sebelumnya memberi alasan untuk meragukan hitungan itu. Menunda digerakk
 
 ### Kaitan welas diri dengan stres
 
-Sirois (2014) meneliti empat sampel, tiga dari mahasiswa dan satu dari orang dewasa di komunitas. Di semuanya, penundaan sebagai sifat berkaitan dengan **welas diri** (*self-compassion*) yang lebih rendah dan stres yang lebih tinggi. Welas diri juga menjadi mediator hubungan penundaan dan stres di keempat sampel. Penulisnya melihat welas diri sebagai target intervensi yang menjanjikan. Ini temuan korelasional, jadi belum dipastikan bahwa memarahi diri sendiri menyebabkan stres.
+Sirois (2014) meneliti empat sampel, tiga dari mahasiswa dan satu dari orang dewasa di komunitas. Di semuanya, penundaan sebagai sifat berkaitan dengan **[welas diri](/books/resiliensi-dan-ketangguhan/)** (*self-compassion*) yang lebih rendah dan stres yang lebih tinggi. Welas diri juga menjadi mediator hubungan penundaan dan stres di keempat sampel. Penulisnya melihat welas diri sebagai target intervensi yang menjanjikan. Ini temuan korelasional, jadi belum dipastikan bahwa memarahi diri sendiri menyebabkan stres.
 
 Studi yang lebih dekat dengan kehidupan nyata datang dari Wohl, Pychyl, dan Bennett (2010). Mahasiswa tahun pertama (119 menurut abstrak) mengisi ukuran penundaan dan **memaafkan diri** sebelum dua ujian tengah semester. Mereka yang lebih memaafkan diri atas penundaannya sebelum ujian pertama menunda lebih sedikit sebelum ujian kedua, dan afek negatif menjadi mediatornya. Dengan kata lain, rasa bersalah yang lebih ringan berjalan bersama penundaan yang lebih sedikit.
 
@@ -5781,8 +5793,8 @@ Setiap entri di bawah ini tertaut ke DOI atau halaman penerbitnya, jadi kamu bis
 
 - Pychyl, T. A. (2013). [*Solving the procrastination puzzle: A concise guide to strategies for change*](https://www.penguinrandomhouse.com/books/315695/solving-the-procrastination-puzzle-by-timothy-a-pychyl/). Tarcher/Penguin.
 - Sirois, F. M., & Pychyl, T. A. (Eds.). (2016). [*Procrastination, health, and well-being*](https://shop.elsevier.com/books/procrastination-health-and-well-being/sirois/978-0-12-802862-9). Elsevier.',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -5904,7 +5916,7 @@ Istilah ini berasal dari bahasa Yunani *heuriskein* yang berarti "menemukan". Da
 Untuk memahami bagaimana heuristik bekerja, kita perlu melihat model **Sistem 1 dan Sistem 2** yang dipopulerkan oleh Daniel Kahneman:
 
 - **Sistem 1 (Cepat & Intuitif):** Beroperasi secara otomatis, sangat cepat, tanpa usaha sadar, dan emosional. Heuristik tinggal di sini.
-- **Sistem 2 (Lambat & Analitis):** Membutuhkan perhatian penuh, usaha mental yang berat, dan logika. Ini adalah mode "berpikir kritis".
+- **Sistem 2 (Lambat & Analitis):** Membutuhkan perhatian penuh, usaha mental yang berat, dan logika. Ini adalah mode "[berpikir kritis](/books/logika-dan-penalaran-kritis/)".
 
 Karena Sistem 2 menuntut banyak usaha mental, otak cenderung mendelegasikan sebanyak mungkin tugas ke Sistem 1.
 
@@ -5934,7 +5946,7 @@ Jika heuristik adalah "alat", maka bias adalah "cacat produksi" yang muncul akib
 
 1. **Akurasi vs. Kecepatan:** Kita sering kali lebih memprioritaskan "selesai" daripada "tepat".
 2. **Keterbatasan Data:** Heuristik hanya bekerja berdasarkan informasi yang mudah diingat atau yang paling mencolok secara emosional.
-3. **Konteks yang Tidak Relevan:** Menggunakan insting "lawan atau lari" dari zaman purba untuk mengambil keputusan finansial modern di pasar saham.
+3. **Konteks yang Tidak Relevan:** Menggunakan insting "lawan atau lari" dari zaman purba untuk mengambil [keputusan finansial](/books/psikologi-di-balik-keputusan-finansial-kita/) modern di pasar saham.
 
 ## 5\. Heuristik dalam Dunia Teknik & Bisnis
 
@@ -6035,7 +6047,7 @@ Seorang investor yang sudah terlanjur membeli saham perusahaan X cenderung hanya
 
 ### 2\. Media Sosial dan "Echo Chambers"
 
-Algoritma media sosial dirancang untuk menunjukkan konten yang kamu sukai. Jika kamu sering berinteraksi dengan konten politik tertentu, algoritma akan terus menyuapimu dengan pandangan serupa.
+[Algoritma media sosial](/books/memahami-algoritma-x-untuk-pembaca/) dirancang untuk menunjukkan konten yang kamu sukai. Jika kamu sering berinteraksi dengan konten politik tertentu, algoritma akan terus menyuapimu dengan pandangan serupa.
 
 > **Wawasan Penting:** Media sosial mencerminkan bias kita sekaligus memperkuatnya dengan menciptakan "ruang gema" tempat suara-suara yang berbeda diredam.
 
@@ -6213,7 +6225,7 @@ Mari kita bandingkan persepsi manusia akibat bias ini dengan fakta lapangan:
 | --- | --- | --- |
 | **Penyebab Kematian** | Banyak yang takut terorisme atau serangan hiu. | Penyakit jantung dan stroke jauh lebih mematikan. |
 | **Lotere** | Kita merasa punya peluang menang karena sering melihat pemenang di TV. | Peluang menang sangat kecil (1 banding jutaan), tapi kita tidak pernah melihat jutaan orang yang kalah di TV. |
-| **Investasi** | Investor takut pasar saham *crash* setelah melihat satu berita negatif. | Secara historis, pasar saham cenderung naik dalam jangka panjang. |
+| **Investasi** | Investor takut pasar saham *crash* setelah melihat satu berita negatif. | Secara historis, pasar saham cenderung naik dalam jangka panjang, tetapi harganya bisa jatuh sewaktu-waktu dan untungnya tidak dijamin. |
 
 *Kapan terakhir kali kamu mengubah keputusan besar hanya karena satu cerita menakutkan yang kamu dengar dari teman, meskipun data menunjukkan hal yang berbeda?*
 
@@ -6465,6 +6477,8 @@ Banyak perusahaan mempertahankan lini produk yang merugi karena mereka telah men
 ### Dalam Hubungan Personal
 
 Banyak orang bertahan dalam hubungan yang beracun (*toxic*) hanya karena mereka "sudah pacaran selama 5 tahun". Mereka menganggap 5 tahun itu sebagai alasan untuk bertahan, tanpa menyadari bahwa dengan bertahan, mereka mungkin akan membuang 50 tahun sisa hidup mereka dalam ketidakbahagiaan.
+
+Ada juga yang bertahan karena takut, diancam, atau tidak punya tempat tujuan. Kalau pasanganmu menyakiti atau mengancammu, ceritakan kepada orang yang kamu percaya dan susun rencana pergi yang aman bersama mereka.
 
 ### Dalam Pendidikan dan Karier
 
@@ -6941,7 +6955,7 @@ Untuk melatih aspek **kinestetik** (belajar dengan melakukan), cobalah latihan b
 1. **Cari Satu Berita:** Pilih berita yang sangat kamu setujui (politik, sosial, atau teknologi).
 2. **Lakukan Pencarian Terbalik:** Cari artikel dari sumber kredibel yang memiliki argumen 180 derajat berbeda dengan kamu.
 3. **Tuliskan Tiga Poin Kuat Mereka:** Tanpa membela diri, tuliskan tiga alasan mengapa argumen lawan tersebut masuk akal secara logika.
-4. **Rasakan Sensasinya:** Amati rasa tidak nyaman di dada atau kepala kamu saat melakukan ini. Itu bisa menjadi tanda System 2 kamu sedang bekerja keras melawan bias.
+4. **Rasakan Sensasinya:** Amati rasa tidak nyaman di dada atau kepala kamu saat melakukan ini. Itu bisa menjadi tanda System 2 kamu sedang bekerja keras melawan bias. Kalau dada terasa nyeri, tertekan, atau sesak, hentikan latihannya dan jangan menganggapnya tanda berpikir keras. Segera cari pertolongan medis kalau keluhan itu berat, berlangsung lebih dari beberapa menit, atau disertai keringat dingin.
 
 ## Kesimpulan Mitigasi
 
@@ -7056,8 +7070,8 @@ Berikut adalah daftar literatur ilmiah dan buku referensi yang menjadi landasan 
 * Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one''s own incompetence lead to inflated self-assessments. *Journal of Personality and Social Psychology*, 77(6), 1121–1134. [https://doi.org/10.1037/0022-3514.77.6.1121](https://doi.org/10.1037/0022-3514.77.6.1121)
 * Nickerson, R. S. (1998). Confirmation bias: A ubiquitous phenomenon in many guises. *Review of General Psychology*, 2(2), 175–220. [https://doi.org/10.1037/1089-2680.2.2.175](https://doi.org/10.1037/1089-2680.2.2.175)
 * Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science*, 185(4157), 1124–1131. [https://doi.org/10.1126/science.185.4157.1124](https://doi.org/10.1126/science.185.4157.1124)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -7628,7 +7642,7 @@ Tagar di media sosial berfungsi layaknya daya tarik instan yang memicu rasa pena
 
 Dampak kesuksesan era 2010-an merambah ke sektor riil perekonomian Korea Selatan.
 
-Dampak pariwisata terasa ketika lokasi syuting seperti Pantai Navagio di Pulau Zakynthos, Yunani (Descendants of the Sun) dan Petite France di Korea Selatan (My Love from the Star) mendadak ramai dikunjungi turis asing. Selain itu, ekspor produk kecantikan (*K-beauty*) melonjak pesat karena penonton global berambisi memiliki kulit sehat bersinar (*glowing*) layaknya para pemeran drama. Dari sudut pandang geopolitik, drama-drama ini bahkan menjadi instrumen diplomasi budaya (*soft power*) yang jauh lebih efektif dibandingkan kampanye formal pemerintah.
+Dampak pariwisata terasa ketika lokasi syuting seperti Pantai Navagio di Pulau Zakynthos, Yunani (Descendants of the Sun) dan Petite France di Korea Selatan (My Love from the Star) mendadak ramai dikunjungi turis asing. Pantai Navagio sendiri ditutup pada beberapa musim wisata terakhir karena bahaya longsor, jadi periksa aturan masuk terbarunya sebelum berencana ke sana. Selain itu, ekspor produk kecantikan (*K-beauty*) melonjak pesat karena penonton global berambisi memiliki kulit sehat bersinar (*glowing*) layaknya para pemeran drama. Dari sudut pandang geopolitik, drama-drama ini bahkan menjadi instrumen diplomasi budaya (*soft power*) yang jauh lebih efektif dibandingkan kampanye formal pemerintah.
 
 > "Di era 2010-an, K-Drama telah berkembang dari hiburan layar kaca menjadi bagian dari identitas global bagi para penggemarnya."
 
@@ -7923,7 +7937,7 @@ Kita akan melihat bagaimana sebuah serial televisi bisa menjadi alat pengaruh po
 
 ## 1. K-Drama sebagai Instrumen Soft Power
 
-Pernahkah kamu bertanya-tanya mengapa tiba-tiba banyak orang di seluruh dunia ingin belajar bahasa Korea, memakai produk kecantikan Korea, atau mencicipi *tteokbokki*? Inilah yang disebut dengan *soft power*.
+Pernahkah kamu bertanya-tanya mengapa tiba-tiba banyak orang di seluruh dunia ingin belajar bahasa Korea, memakai produk kecantikan Korea, atau mencicipi *tteokbokki*? Inilah yang disebut dengan [*soft power*](/books/soft-power-jepang-lewat-manga-dan-anime/).
 
 > **Definisi:** *Soft power* adalah kemampuan suatu negara untuk memengaruhi pihak lain melalui daya tarik budaya, nilai-nilai politik, dan kebijakan luar negeri, tanpa menggunakan paksaan militer atau ekonomi (*hard power*).
 
@@ -8003,8 +8017,8 @@ Kim, Y. (Ed.). (2013). *The Korean wave: Korean media go global*. Routledge. [ht
 Ryoo, W. (2009). Globalization, or transnationalization? A critical approach to the Korean wave. *Asian Journal of Communication*, 19(2), 137-151. [https://doi.org/10.1080/01292980902826427](https://doi.org/10.1080/01292980902826427)
 
 Shim, D. (2006). Hybridity and the rise of Korean popular culture in Asia. *Media, Culture & Society*, 28(1), 25-44. [https://doi.org/10.1177/0163443706059278](https://doi.org/10.1177/0163443706059278)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -8072,7 +8086,7 @@ Buku ini tidak akan menceramahi kamu supaya "lebih pintar". Sebaliknya, buku ini
 Perjalanannya kira-kira begini:
 
 - Kita mulai dari **cara kerja otak**, tentang kenapa ada mode berpikir cepat (Sistem 1) dan mode berpikir lambat (Sistem 2), dan kenapa yang cepat sering menang.
-- Lalu masuk ke **bias kognitif**, jalan pintas berpikir yang bikin kita melihat apa yang ingin kita lihat.
+- Lalu masuk ke **[bias kognitif](/books/bias-kognitif/)**, jalan pintas berpikir yang bikin kita melihat apa yang ingin kita lihat.
 - Kita lihat **efek pengulangan** yang membuat sesuatu yang sering kita dengar terasa makin benar, walau tidak ada bukti baru.
 - Kita bahas peran **emosi dan identitas**, yang menjelaskan kenapa kabar yang bikin marah atau yang sesuai keyakinan kelompok kita jadi paling susah ditolak.
 - Kita bongkar peran **algoritma** dan melihat bagaimana lini masa yang kamu lihat sebenarnya sudah disaring dan dibentuk.
@@ -8559,7 +8573,7 @@ Bab ini tidak sedang menuduh teknologi jahat. Yang berbahaya adalah cara pikiran
 
 ### Algoritma yang membuatmu bertahan lebih lama
 
-Beranda media sosial kamu tidak tampil menurut urutan waktu. Ia disusun oleh algoritma rekomendasi dengan satu misi utama, yaitu membuat kamu bertahan lebih lama. Metriknya konkret dan bisa diukur:
+Beranda media sosial kamu tidak tampil menurut urutan waktu. Ia disusun oleh [algoritma rekomendasi](/books/memahami-algoritma-x-untuk-pembaca/) dengan satu misi utama, yaitu membuat kamu bertahan lebih lama. Metriknya konkret dan bisa diukur:
 
 - **Waktu tonton**: berapa lama kamu berhenti di sebuah unggahan.
 - **Klik**: apakah kamu membuka, memperbesar, membaca.
@@ -8614,7 +8628,7 @@ Kombinasi kecepatan dan ruang tertutup ini berarti hoaks sering menang dalam soa
 
 ### Hoaks yang murah dan menguntungkan dalam ekonomi perhatian
 
-Ada alasan ekonomi di balik semua ini. Dalam ekonomi perhatian, perhatian manusia adalah komoditas yang diperjualbelikan. Siapa yang bisa menahan mata, dia yang untung.
+Ada alasan ekonomi di balik semua ini. Dalam [ekonomi perhatian](/books/digital-minimalisme/), perhatian manusia adalah komoditas yang diperjualbelikan. Siapa yang bisa menahan mata, dia yang untung.
 
 Hoaks unggul secara ekonomi karena:
 
@@ -8711,7 +8725,7 @@ Kabar baiknya, cara kerja bawaan bisa dilatih ulang. Bab ini adalah bab pertahan
 
 Ingat dua sistem berpikir dari Bab 3. System 1 itu otomatis dan cepat. System 2 itu lambat, teliti, dan mahal energi. Hoax dirancang, sengaja atau tidak, untuk memuaskan System 1 lewat judul yang bikin kaget, gambar yang bikin emosi, dan klaim yang langsung cocok dengan apa yang sudah kamu percaya.
 
-Berpikir kritis pada dasarnya adalah **memanggil System 2 dengan sengaja**. Kamu berhenti sebentar, lalu bertanya. Empat pertanyaan ini cukup jadi bekal harian:
+[Berpikir kritis](/books/logika-dan-penalaran-kritis/) pada dasarnya adalah **memanggil System 2 dengan sengaja**. Kamu berhenti sebentar, lalu bertanya. Empat pertanyaan ini cukup jadi bekal harian:
 
 - **Siapa sumbernya?** Siapa yang menulis atau memotret ini, dan dari mana asalnya?
 - **Apa buktinya?** Apakah ada data, dokumen, atau saksi, atau cuma "katanya"?
@@ -8750,7 +8764,7 @@ Contoh nyata. Kamu dapat kiriman foto banjir besar dengan keterangan "banjir tad
 - **Find better coverage.** Kalau kotamu benar banjir besar tadi malam, pasti ada beritanya di banyak tempat. Cari. Kalau sepi, itu tanda tanya besar.
 - **Trace.** Klik kanan fotonya, cari gambar serupa. Sering ternyata foto banjir dari kota lain, bahkan dari beberapa tahun lalu.
 
-Empat langkah, mungkin dua menit. Jauh lebih murah daripada malu karena menyebarkan kabar palsu ke seluruh keluarga.
+Empat langkah, mungkin dua menit. Jauh lebih murah daripada malu karena menyebarkan kabar palsu ke seluruh keluarga. Kalau pesannya memperingatkan bahaya yang sedang terjadi di dekatmu, misalnya banjir yang terus naik, selamatkan diri dulu dan cek kanal resmi. Beritanya bisa datang belakangan.
 
 ### Tahan Dulu Jarimu (Click Restraint)
 
@@ -8814,7 +8828,7 @@ Banyak hoaks disebar lewat situs yang menyamar jadi media resmi. Periksa alamat 
 
 Ada temuan yang melegakan. Pennycook dan rekan-rekannya (2021), dalam riset di jurnal *Nature*, menunjukkan bahwa banyak orang menyebarkan misinformasi karena perhatian mereka teralih. Penyebabnya tidak terletak pada rasa percaya terhadap isinya. Media sosial mendorong kita memikirkan apakah ini lucu, apakah akan disukai, apakah bikin aku terlihat pintar. Soal akurasi malah lupa ditanyakan.
 
-Intervensinya sederhana. Cukup mengingatkan orang untuk memikirkan akurasi sebelum membagikan, dan kualitas apa yang mereka bagikan pun membaik. Ini disebut *accuracy nudge* atau dorongan akurasi.
+Intervensinya sederhana. Cukup mengingatkan orang untuk memikirkan akurasi sebelum membagikan, dan kualitas apa yang mereka bagikan pun membaik. Ini disebut [*accuracy nudge*](/books/nudge-theory/) atau dorongan akurasi.
 
 > Sebelum menekan tombol bagikan, tanyakan satu hal: "Apakah aku cukup yakin ini akurat?" Jeda beberapa detik itu sudah cukup untuk mengaktifkan bagian pikiran yang lebih hati-hati.
 
@@ -8918,8 +8932,8 @@ Wineburg, S., & McGrew, S. (2019). Lateral reading and the nature of expertise: 
 Lewandowsky, S., Cook, J., Ecker, U. K. H., Albarracín, D., Amazeen, M. A., Kendeou, P., Lombardi, D., Newman, E. J., Pennycook, G., Porter, E., Rand, D. G., Rapp, D. N., Reifler, J., Roozenbeek, J., Schmid, P., Seifert, C. M., Sinatra, G. M., Swire-Thompson, B., van der Linden, S., ... Zaragoza, M. S. (2020). [*The debunking handbook 2020*](https://doi.org/10.17910/b7.1182). [https://doi.org/10.17910/b7.1182](https://doi.org/10.17910/b7.1182)
 
 Wardle, C., & Derakhshan, H. (2017). [*Information disorder: Toward an interdisciplinary framework for research and policy making*](https://www.coe.int/en/web/freedom-expression/information-disorder) (Report No. DGI(2017)09). Council of Europe.',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -9515,7 +9529,7 @@ Meskipun prinsip "biarkan terjadi" (Laissez-faire) menawarkan kebebasan, para kr
 
 ## 1. Risiko Monopoli
 
-Salah satu ironi dari Laissez-faire adalah bahwa persaingan bebas cenderung menghancurkan dirinya sendiri. Tanpa regulasi antimonopoli, perusahaan yang paling efisien atau paling agresif dapat menyingkirkan pesaingnya hingga tidak ada lagi pilihan bagi konsumen.
+Salah satu ironi dari Laissez-faire adalah bahwa persaingan bebas cenderung menghancurkan dirinya sendiri. Tanpa [regulasi antimonopoli](/books/struktur-pasar-dan-persaingan/), perusahaan yang paling efisien atau paling agresif dapat menyingkirkan pesaingnya hingga tidak ada lagi pilihan bagi konsumen.
 
 ### Permainan Papan Monopoly
 
@@ -10204,8 +10218,8 @@ Thoreau, H. D. (1849). *On the duty of civil disobedience*. Project Gutenberg. [
 Turgot, A. R. J. (1766). *Réflexions sur la formation et la distribution des richesses*. Éphémérides du citoyen. Ditulis pada 1766, lalu dimuat bersambung dalam Éphémérides du citoyen pada 1769 sampai 1770. [https://oll.libertyfund.org/titles/turgot-reflections-on-the-formation-and-distribution-of-riches](https://oll.libertyfund.org/titles/turgot-reflections-on-the-formation-and-distribution-of-riches)
 
 Viner, J. (1927). Adam Smith and laissez faire. *Journal of Political Economy*, 35(2), 198–232. [https://doi.org/10.1086/253837](https://doi.org/10.1086/253837)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -10464,6 +10478,8 @@ Ketika seseorang menyadari bahwa hidup ini absurd, Camus berpendapat ada tiga ja
 
 Seseorang memutuskan bahwa hidup tidak layak dijalani karena tidak memiliki makna. Camus menolak ini. Baginya, bunuh diri adalah kekalahan total dalam menghadapi absurditas.
 
+Kalau pikiran seperti ini pernah datang kepadamu, kamu tidak harus menanggungnya sendirian. Ceritakan kepada orang terdekat, psikolog, atau dokter, atau hubungi layanan krisis Healing119.id dari Kementerian Kesehatan, dan dalam keadaan darurat segera datangi IGD rumah sakit terdekat.
+
 ### B. Bunuh Diri Filosofis (Philosophical Suicide)
 
 Ini adalah kondisi ketika seseorang mencoba "melarikan diri" dari absurditas dengan melakukan **Loncatan Keyakinan (Leap of Faith)**. Mereka memaksakan adanya makna melalui dogma agama atau ideologi optimisme buta tanpa bukti. Camus menyebutnya "bunuh diri" karena orang tersebut berhenti menggunakan akal sehatnya untuk menghadapi kenyataan pahit dunia.
@@ -10529,7 +10545,7 @@ Ketika menyadari bahwa tidak ada naskah kosmik yang mengatur jalan hidupmu, pera
 
 ## Kebebasan Radikal dan Beban Tanggung Jawab
 
-Kebebasan radikal berarti kamu memikul sendiri tanggung jawab atas setiap pilihan, karena tidak ada buku petunjuk yang menentukan siapa kamu. Jika sebelumnya kita telah memahami bahwa kita lahir tanpa "buku petunjuk" (eksistensi mendahului esensi), sekarang saatnya menghadapi **kebebasan radikal**, konsekuensi yang logis sekaligus menakutkan dari kenyataan tersebut.
+[Kebebasan radikal](/books/eksistensialisme-dan-kehendak-bebas/) berarti kamu memikul sendiri tanggung jawab atas setiap pilihan, karena tidak ada buku petunjuk yang menentukan siapa kamu. Jika sebelumnya kita telah memahami bahwa kita lahir tanpa "buku petunjuk" (eksistensi mendahului esensi), sekarang saatnya menghadapi **kebebasan radikal**, konsekuensi yang logis sekaligus menakutkan dari kenyataan tersebut.
 
 Pernahkah kamu merasa lumpuh saat harus mengambil keputusan besar? Atau merasa bersalah saat menyadari bahwa hidupmu saat ini adalah hasil dari pilihan-pilihanmu sendiri? Itulah rasanya berhadapan dengan kebebasan radikal.
 
@@ -10921,7 +10937,7 @@ Penderitaan hanya akan menjadi keputusasaan jika ia kehilangan maknanya. Namun, 
 
 Frankl merancang metode praktis untuk membebaskan pasien dari lingkaran setan kecemasan dan obsesi:
 
-1. **Intensi Paradoks (*Paradoxical Intention*):** Teknik ini menantang seseorang untuk menginginkan hal yang paling mereka takuti. Misalnya, jika kamu tersiksa oleh insomnia, cobalah memaksa diri untuk tetap terjaga sepanjang malam. Begitu tekanan untuk harus tertidur dilepaskan, kecemasan biasanya mereda dan tidur datang dengan sendirinya.
+1. **Intensi Paradoks (*Paradoxical Intention*):** Teknik ini menantang seseorang untuk menginginkan hal yang paling mereka takuti. Misalnya, jika kamu tersiksa oleh insomnia, cobalah berbaring santai dengan mata terbuka, tanpa berusaha tidur. Begitu tekanan untuk harus tertidur dilepaskan, kecemasan biasanya mereda dan tidur datang dengan sendirinya. Jika susah tidur terus berlanjut, periksakan diri ke dokter.
 2. **Derefleksi (*Dereflection*):** Langkah ini mengalihkan perhatian yang berlebihan dari diri sendiri dan masalah pribadi menuju hal-hal atau orang lain di luar sana yang membutuhkan kontribusi nyata.
 
 ### 6. Contoh Penerapan Logoterapi
@@ -11136,7 +11152,7 @@ Viktor Frankl, mengutip Nietzsche, mengajarkan bahwa kita sanggup melewati masa-
 Menjaga autentisitas di tengah derasnya arus informasi membutuhkan prinsip yang kokoh. Tiga langkah berikut dapat membantu menavigasi keseharianmu:
 
 1. **Redefinisikan Kebebasan:** Kebebasan sejati adalah kekuatan untuk menolak tekanan luar demi memeluk nilai-nilai yang kamu yakini sendiri. Ia berbeda dari kebebasan melakukan apa saja tanpa batas.
-2. **Mengingat Batas Waktu Hidup (Memento Mori):** Menyadari batas akhir kehidupan membantu kita memilah informasi. Saat terjebak dalam riuh media sosial, tanyakan pada dirimu, "Jika ini tahun terakhirku di bumi, apakah opini netizen ini masih penting?"
+2. **Mengingat Batas Waktu Hidup ([Memento Mori](/books/filosofi-stoikisme/)):** Menyadari batas akhir kehidupan membantu kita memilah informasi. Saat terjebak dalam riuh media sosial, tanyakan pada dirimu, "Jika ini tahun terakhirku di bumi, apakah opini netizen ini masih penting?"
 3. **Tindakan Menentukan Jati Diri:** Sartre menekankan bahwa dirimu adalah akumulasi dari apa yang kamu lakukan secara nyata. Rencana dan lamunan untuk menjadi sosok yang baik atau sukses belum membentuk siapa dirimu.
 
 ## 4. Karier dan Hubungan
@@ -11286,8 +11302,8 @@ Webber, J. (2006). Sartre on character. *Philosophical Papers*, 35(1), 101-116. 
 Wong, P. T. P. (2010). Meaning therapy: An integrative and positive existential psychotherapy. *Journal of Contemporary Psychotherapy*, 40(2), 85-93. <https://doi.org/10.1007/s10879-009-9132-0>
 
 Yalom, I. D. (1980). *Existential psychotherapy*. Basic Books. <https://openlibrary.org/works/OL2680414W>',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -11973,14 +11989,18 @@ Dalam pengembangan game, kerapian organisasi kode menjadi penting. Lihat bagaima
 
 ```text
 src/
+├── engine.rs            # Mendaftarkan graphics, physics, dan input
 ├── engine/
+│   ├── graphics.rs      # Mendaftarkan renderer, shader, dan texture
 │   ├── graphics/
 │   │   ├── renderer.rs
 │   │   ├── shader.rs
 │   │   └── texture.rs
+│   ├── physics.rs
 │   ├── physics/
 │   │   ├── collision.rs
 │   │   └── gravity.rs
+│   ├── input.rs
 │   └── input/
 │       ├── keyboard.rs
 │       └── mouse.rs
@@ -12142,7 +12162,9 @@ pub mod api {
     }
 }
 
+#[cfg(test)]
 mod tests {
+    #[test]
     fn test_koneksi() {
         // Menggunakan Relative Path ''super'' karena test module 
         // biasanya berada di bawah module yang di-test
@@ -12886,6 +12908,7 @@ src/
 │   ├── mod.rs     # atau auth.rs di level src/
 │   └── crypto.rs
 └── database/      # Logika database
+    ├── mod.rs
     └── connection.rs
 ```
 
@@ -12901,13 +12924,16 @@ Jika kamu terbiasa dengan bahasa pemrograman lain, kamu mungkin sering mengelomp
 ```
 src/
 ├── orders/        # Semua tentang pesanan
+│   ├── mod.rs
 │   ├── models.rs
 │   ├── logic.rs
 │   └── tests.rs
 ├── users/         # Semua tentang pengguna
+│   ├── mod.rs
 │   ├── profile.rs
 │   └── permissions.rs
 └── api/           # Entry point untuk transport layer (HTTP/gRPC)
+    ├── mod.rs
     ├── handlers.rs
     └── routes.rs
 ```
@@ -12929,7 +12955,7 @@ struct Private;             // Hanya terlihat di dalam modul ini saja
 
 Kamu mungkin membuat struktur folder yang cukup dalam, misalnya `src/shipping/international/dhl/provider.rs`. Namun, kamu tentu tidak ingin pengguna library menulis jalur impor yang panjang:
 
-`use crate::shipping::international::dhl::provider::DHLProvider;`
+`use nama_library::shipping::international::dhl::provider::DHLProvider;`
 
 Kamu bisa memanfaatkan teknik **re-exporting** pada `lib.rs` atau modul induk untuk memotong jalur akses tersebut.
 
@@ -12939,10 +12965,10 @@ mod international;
 pub use self::international::dhl::provider::DHLProvider;
 ```
 
-Dengan begitu, pengguna luar cukup memanggilnya seperti ini:
+Dengan begitu, pengguna luar cukup memanggilnya seperti ini, dengan `nama_library` diganti nama library milikmu:
 
 ```rust
-use crate::shipping::DHLProvider;
+use nama_library::shipping::DHLProvider;
 ```
 
 ## 5. Menangani Unit Test dan Uji Integrasi
@@ -13056,6 +13082,7 @@ src/
 │   ├── mod.rs
 │   └── auth_service.rs
 └── utils/           # Helper fungsi yang umum
+    ├── mod.rs
     └── hash.rs
 ```
 
@@ -13161,8 +13188,8 @@ Blandy, J., Orendorff, J., & Tindall, L. F. S. (2021). *Programming Rust: Fast, 
 Jung, R., Jourdan, J.-H., Krebbers, R., & Dreyer, D. (2021). Safe systems programming in Rust. *Communications of the ACM*, *64*(4), 144-152. <https://doi.org/10.1145/3418295>
 
 Klabnik, S., & Nichols, C. (2023). *The Rust programming language* (2nd ed.). No Starch Press. <https://doc.rust-lang.org/book/>',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -13461,6 +13488,8 @@ Sudut $u$ bergerak dari $0$ sampai $2\pi$, sedangkan sudut $v$ bergerak dari $0$
 
 Bayangkan seorang peneliti terjebak di hutan lebat tanpa bantuan sistem navigasi digital. Pada tahap awal, ia memperhatikan pola lumut di pepohonan serta mengevaluasi kemiringan tanah. Selanjutnya, proses transformasi mental terjadi ketika ia membayangkan peta topografi yang sempat dibacanya di kamp, lalu memadukan situasi aktual di depannya dengan peta di dalam ingatannya. Berdasarkan perhitungan visual tersebut, ia merancang jalur alternatif melingkari bukit untuk mencapai sumber air terdekat.
 
+Contoh ini hanya menggambarkan cara pikiran mengolah ruang. Kalau kamu sendiri tersesat di hutan, berhentilah, tenangkan diri, dan tinggallah di tempat sambil meminta pertolongan.
+
 ## 7\. Mengasah Kapasitas Spasial
 
 Kecerdasan Spasial menunjukkan bahwa kemampuan kognitif memiliki dimensi bentuk dan ruang. Kemampuan ini bisa diubah dan mirip dengan otot yang dapat dilatih. Semakin sering kamu membayangkan objek dari berbagai sudut, merotasi susunan furnitur kamar di dalam bayangan, atau menumpahkan ide ke dalam sketsa, semakin terlatih pula kapasitas spasialmu.
@@ -13516,7 +13545,7 @@ Penguasaan kecerdasan kinestetik sering kali menjadi penentu utama di berbagai p
 
 Bagi dokter bedah saraf, kontrol *fine motor skills* mutlak diperlukan. Geseran instrumen bedah yang meleset satu milimeter saja bisa berakibat fatal, sehingga mereka sangat bergantung pada kepekaan taktil untuk menakar resistensi jaringan organ. Begitu juga dengan perajin arloji mekanik yang mengamankan komponen seukuran butiran pasir ke dalam mesin jam; koordinasi presisi tangan mereka adalah pusat dari keahlian teknis tersebut.
 
-Di ranah seni pertunjukan, aktor fisik dan pemain pantomim mengeksploitasi kontrol otot untuk mendefinisikan objek yang wujudnya sama sekali tidak ada di panggung. Sementara di sektor industri, teknisi mesin senior kerap mampu melacak sumber kerusakan komponen hanya dari merasakan pola getaran atau menyentuh poros mesin yang berputar tidak seimbang.
+Di ranah seni pertunjukan, aktor fisik dan pemain pantomim mengeksploitasi kontrol otot untuk mendefinisikan objek yang wujudnya sama sekali tidak ada di panggung. Sementara di sektor industri, teknisi mesin senior kerap mampu melacak sumber kerusakan komponen hanya dari merasakan pola getaran atau menyentuh poros mesin yang berputar tidak seimbang. Jangan meniru cara ini, karena poros yang sedang berputar bisa menarik jari, lengan baju, atau rambut. Matikan mesin dulu sebelum menyentuh bagiannya.
 
 ## Mengembangkan Kecerdasan Kinestetik
 
@@ -13655,7 +13684,7 @@ Kecerdasan musikal mempertemukan unsur matematis frekuensi dengan persepsi indra
 
 Bayangkan kamu berada dalam sebuah ruangan yang penuh dengan orang-orang yang sedang berdebat panas. Di tengah kekacauan itu, ada satu orang yang mampu masuk, mendengarkan tanpa memotong, membaca bahasa tubuh setiap individu, dan dalam beberapa menit berhasil meredakan ketegangan serta membuat semua orang setuju pada sebuah solusi. Orang tersebut sedang mempraktikkan kecerdasan interpersonal yang tinggi.
 
-Howard Gardner menempatkan kecerdasan interpersonal sebagai kapasitas untuk memahami dan menjalin hubungan yang efektif dengan orang lain. Ini mencakup kemampuan merasakan perbedaan dalam suasana hati, temperamen, motivasi, hingga niat tersembunyi.
+Howard Gardner menempatkan [kecerdasan interpersonal](/books/kecerdasan-interpersonal/) sebagai kapasitas untuk memahami dan menjalin hubungan yang efektif dengan orang lain. Ini mencakup kemampuan merasakan perbedaan dalam suasana hati, temperamen, motivasi, hingga niat tersembunyi.
 
 ## Radar Sosial di Dalam Dirimu
 
@@ -13901,7 +13930,7 @@ Pertanyaan-pertanyaan ini merupakan bentuk dorongan dari apa yang Howard Gardner
 
 ## Kemampuan Melihat "Mengapa"
 
-Kecerdasan eksistensial bertumpu pada kemampuan menempatkan diri di tengah alam semesta yang luas serta merenungkan kondisi-kondisi manusia seperti makna hidup, kematian, hingga nasib akhir dunia fisik maupun batin.
+Kecerdasan eksistensial bertumpu pada kemampuan menempatkan diri di tengah alam semesta yang luas serta merenungkan kondisi-kondisi manusia seperti [makna hidup](/books/eksistensialisme-dan-makna-hidup/), kematian, hingga nasib akhir dunia fisik maupun batin.
 
 Kecerdasan lain mungkin lebih sibuk memecahkan masalah "bagaimana" sesuatu bekerja, entah itu membangun jembatan yang kokoh atau merangkai nada menjadi lagu. Sebaliknya, kecerdasan eksistensial terus menuntut jawaban atas "mengapa".
 
@@ -14090,7 +14119,7 @@ Rumus sederhana yang sering diperdebatkan dalam psikometri adalah $I = g + s$, d
 
 ### C. Overlap dengan Kepribadian
 
-Beberapa ahli berpendapat bahwa kecerdasan interpersonal dan intrapersonal lebih tepat dikategorikan sebagai ciri kepribadian, seperti *extraversion* atau *agreeableness* dalam model Big Five, dibandingkan kemampuan kognitif murni. Tantangan utama terhadap MI adalah mempertanyakan apakah label "kecerdasan" secara saintifik tepat untuk menggambarkan kemampuan-kemampuan tersebut, meski kemampuan itu sendiri memang ada.
+Beberapa ahli berpendapat bahwa kecerdasan interpersonal dan intrapersonal lebih tepat dikategorikan sebagai ciri kepribadian, seperti *extraversion* atau *agreeableness* dalam model [Big Five](/books/teori-teori-kepribadian/), dibandingkan kemampuan kognitif murni. Tantangan utama terhadap MI adalah mempertanyakan apakah label "kecerdasan" secara saintifik tepat untuk menggambarkan kemampuan-kemampuan tersebut, meski kemampuan itu sendiri memang ada.
 
 ## 2\. Tantangan dalam Pengukuran dan Penilaian
 
@@ -14225,7 +14254,7 @@ Catat aktivitas harian kamu selama seminggu dan berikan skor 1 sampai 10 berdasa
 
 ## Strategi Menstimulasi Kecerdasan yang Masih Lemah
 
-Jangan patah semangat jika merasa kurang di satu atau dua bidang. Otak manusia memiliki **neuroplastisitas**, yakni kemampuan untuk membentuk koneksi saraf baru berdasarkan pengalaman dan latihan berulang. 
+Jangan patah semangat jika merasa kurang di satu atau dua bidang. Otak manusia memiliki **[neuroplastisitas](/books/neuroplastisitas-dalam-belajar/)**, yakni kemampuan untuk membentuk koneksi saraf baru berdasarkan pengalaman dan latihan berulang. 
 
 ### 1\. Kecerdasan Linguistik (Bahasa)
 
@@ -14311,8 +14340,8 @@ Gardner, H., & Hatch, T. (1989). Educational implications of the theory of multi
 Gardner, H., & Moran, S. (2006). The science of multiple intelligences theory: A response to Lynn Waterhouse. *Educational Psychologist*, *41*(4), 227–232. https://doi.org/10.1207/s15326985ep4104_2
 
 Kornhaber, M. L. (2019). The theory of multiple intelligences. In R. J. Sternberg (Ed.), *The Cambridge handbook of intelligence* (2nd ed., pp. 659–678). Cambridge University Press. https://doi.org/10.1017/9781108770422.028',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -14427,7 +14456,7 @@ Mari kita lihat bagaimana transisi ini membantu sebuah bisnis kecil bernama *Ked
 Memahami era periklanan digital penting bagi praktisi pemasaran, dan sama pentingnya bagi kita sebagai pengguna internet.
 
 - **Bagi Bisnis:** Ini adalah alat untuk efisiensi dan pertumbuhan.
-- **Bagi Konsumen:** Ini adalah alasan mengapa layanan seperti Google, YouTube, dan Facebook bisa kita gunakan secara gratis (kita "membayar" dengan perhatian kita terhadap iklan).
+- **Bagi Konsumen:** Ini adalah alasan mengapa layanan seperti Google, YouTube, dan Facebook bisa kita gunakan secara gratis (kita ["membayar" dengan perhatian kita](/books/digital-minimalisme/) terhadap iklan).
 
 > **Poin Utama:** Periklanan digital telah mengubah pemasaran dari seni menebak menjadi sains yang berbasis data. Transisi dari media tradisional ke digital membawa efisiensi, personalisasi, dan transparansi.
 
@@ -14704,7 +14733,7 @@ Dalam hitungan ini, meskipun iklan "Luxury Watch" memiliki bayaran (bid) terting
 **Penargetan Prediktif pada E-commerce:** Seorang pengguna memasukkan botol susu bayi ke dalam keranjang belanja tetapi tidak membelinya (*abandoned cart*).
 
 - **Aksi Algoritma:** Algoritma segera memperbarui vektor pengguna dengan tag "Parenting" dan "High Intent".
-- **Prediksi Real-Time:** Dalam hitungan detik, saat pengguna tersebut membuka portal berita, algoritma penargetan bekerja sama dengan jaringan iklan untuk menampilkan iklan diskon popok atau susu formula dari merek kompetitor.
+- **Prediksi Real-Time:** Dalam hitungan detik, saat pengguna tersebut membuka portal berita, algoritma penargetan bekerja sama dengan jaringan iklan untuk menampilkan iklan diskon popok dari merek lain.
 - **Hasil:** Konversi terjadi karena iklan muncul saat relevansi emosional dan kebutuhan fungsional sedang tinggi.
 
 ### Ringkasan Cara Kerja Algoritma
@@ -14842,7 +14871,7 @@ Dalam dunia digital, setiap klik, durasi tontonan, dan pencarian adalah sinyal p
 
 ## 2. Memanfaatkan Bias Kognitif
 
-Otak manusia berevolusi untuk mengambil keputusan cepat menggunakan "jalan pintas" mental yang disebut **Bias Kognitif**. Pengiklan menggunakan algoritma untuk memicu bias ini secara sistematis.
+Otak manusia berevolusi untuk mengambil keputusan cepat menggunakan "jalan pintas" mental yang disebut **[Bias Kognitif](/books/bias-kognitif/)**. Pengiklan menggunakan algoritma untuk memicu bias ini secara sistematis.
 
 ### A. Efek Paparan Semata (Mere Exposure Effect)
 
@@ -15308,7 +15337,7 @@ Indonesia telah resmi memiliki **Undang-Undang Nomor 27 Tahun 2022 tentang Pelin
 
 ### Kewajiban Pengendali Data (Platform Iklan/Brand)
 
-1. **Memperoleh Persetujuan Eksplisit:** Tidak boleh lagi ada kotak centang yang sudah terisi otomatis (*pre-ticked boxes*).
+1. **Memperoleh Persetujuan Eksplisit:** Persetujuan yang menjadi dasar pengolahan data harus sah secara eksplisit. Cara yang aman adalah membiarkan kotak centang kosong sampai pengguna sendiri yang mengisinya. GDPR sudah menegaskan bahwa kotak yang terisi otomatis (*pre-ticked boxes*) tidak dihitung sebagai persetujuan.
 2. **Menunjukkan Bukti Persetujuan:** Perusahaan harus bisa membuktikan bahwa pengguna memang setuju datanya diolah.
 3. **Melakukan Data Protection Impact Assessment (DPIA):** Terutama jika pengolahan data menggunakan teknologi baru (seperti AI penargetan) yang berisiko tinggi terhadap privasi.
 
@@ -15332,7 +15361,7 @@ Mari kita lihat bagaimana sebuah perusahaan *e-commerce* lokal harus bertindak a
 2. **Persetujuan (Consent):** Saat pengguna mendaftar, harus ada pilihan terpisah yang berbunyi "Saya setuju menerima iklan yang dipersonalisasi berdasarkan aktivitas saya". Jika pengguna menolak, TokoCepat tetap harus mengizinkan mereka berbelanja, meski tanpa iklan yang dipersonalisasi.
 3. **Keamanan Data:** Jika TokoCepat menggunakan pihak ketiga (misalnya Google Ads) untuk retargeting, mereka harus memastikan pihak ketiga tersebut juga patuh pada UU PDP melalui kontrak hukum yang kuat.
 
-**Logika Persetujuan Sederhana:** Di balik layar, pilihan iklan yang dipersonalisasi itu dalam keadaan mati sejak awal (*Privacy by Default*), sejalan dengan larangan kotak centang yang sudah terisi otomatis. Pilihan itulah yang menentukan iklan apa yang dilihat pengguna:
+**Logika Persetujuan Sederhana:** Di balik layar, pilihan iklan yang dipersonalisasi itu dalam keadaan mati sejak awal (*Privacy by Default*), sejalan dengan GDPR yang menolak kotak centang terisi otomatis. Pilihan itulah yang menentukan iklan apa yang dilihat pengguna:
 
 | Pilihan iklan yang dipersonalisasi | Iklan yang tampil | Dasar pemilihan iklan |
 | --- | --- | --- |
@@ -15392,8 +15421,8 @@ Berikut adalah daftar referensi akademis, regulasi hukum, standar industri, sert
 1. **Google Ads Documentation.** (2024). [*About Smart Bidding and Algorithmic Targeting*](https://support.google.com/google-ads/answer/6167120). Google Help Center.
 2. **Meta Ads Manager Documentation.** (2024). [*Core Audiences, Custom Audiences, and Lookalike Audiences Mechanics*](https://www.facebook.com/business/help/343784079040060). Meta Business Help Center.
 3. **TikTok for Business.** (2023). [*Recommendation Algorithm and Ad Delivery System Overview*](https://www.tiktok.com/business/). TikTok Engineering Insights.',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -15410,8 +15439,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -15901,7 +15930,7 @@ Mari mulai memetakan kekuatanmu secara mandiri. Cobalah membuat tabel sederhana 
 
 Pernahkah kamu tenggelam dalam suatu aktivitas, lalu tiba-tiba menyadari bahwa beberapa jam telah berlalu tanpa terasa? Aktivitas itu bisa berupa menulis, bermain musik, atau menyusun kode program. Rasa lapar tidak lagi dihiraukan, suara bising di sekitar seakan memudar, dan jemarimu bergerak sendiri menyelesaikan tugas dengan tepat.
 
-Dalam psikologi positif, pengalaman optimal ini dikenal dengan istilah **Flow** (Aliran).
+Dalam psikologi positif, pengalaman optimal ini dikenal dengan istilah **[Flow](/books/state-of-flow/)** (Aliran).
 
 Konsep ini dipelopori oleh **Mihaly Csikszentmihalyi** (diucapkan: *me-high chick-sent-me-high*). Ia mendefinisikannya sebagai kondisi ketika seseorang begitu menyatu dengan aktivitasnya hingga segala hal di luar itu tampak tidak relevan. Pengalaman tersebut mendatangkan kepuasan yang besar, sehingga pelakunya rela mencurahkan banyak energi hanya demi bisa terus melakukannya.
 
@@ -16047,7 +16076,7 @@ Sebaliknya, individu dengan *growth mindset* percaya bahwa kemampuan dasar selal
 
 ### Landasan Ilmiah Neuroplastisitas
 
-Mengapa *growth mindset* secara ilmiah masuk akal? Jawabannya ada pada neuroplastisitas. Otak kita merupakan jaringan yang dinamis dan adaptif.
+Mengapa *growth mindset* secara ilmiah masuk akal? Jawabannya ada pada [neuroplastisitas](/books/neuroplastisitas-dalam-belajar/). Otak kita merupakan jaringan yang dinamis dan adaptif.
 
 Setiap kali kita mempelajari hal baru atau memaksakan diri keluar dari zona nyaman, neuron-neuron di otak kita membentuk koneksi baru. Secara matematis, kita bisa menggambarkan pertumbuhan kapasitas ini sebagai fungsi dari usaha, strategi, dan konsistensi:
 
@@ -16168,7 +16197,7 @@ Metode yang dikembangkan oleh James Pennebaker ini mengajakmu meluangkan waktu 1
 
 #### C. Mencari Dukungan Sosial
 
-Hindari kecenderungan menarik diri dari pergaulan. Sebagai makhluk sosial, berbagi cerita dengan orang tepercaya dapat meringankan beban emosional yang menyumbat pikiran.
+Hindari kecenderungan menarik diri dari pergaulan. Sebagai makhluk sosial, berbagi cerita dengan orang tepercaya dapat meringankan beban emosional yang menyumbat pikiran. Kalau kenangan buruk, kesedihan, atau kecemasan terus mengganggu keseharianmu, temui psikolog atau dokter. Kalau muncul keinginan untuk menyakiti diri, segera cari pertolongan dan minta seseorang menemanimu.
 
 ### 5. Studi Kasus Real-World
 
@@ -16245,7 +16274,7 @@ Penelitian selama puluhan tahun menunjukkan bahwa kebiasaan bersyukur secara rut
 - **Kesehatan Mental:** Membantu mengurangi gejala kecemasan dan depresi serta menurunkan kadar kortisol (hormon stres).
 - **Koneksi Sosial:** Membangun empati yang membuat seseorang lebih mudah memaafkan dan menjalin hubungan interpersonal yang lebih hangat.
 
-> **Penting:** Syukur adalah keputusan sadar untuk menghargai sisi baik kehidupan di tengah kesulitan. Masalahnya tetap terlihat, dan kamu tidak perlu berpura-pura bahwa semuanya berjalan sempurna.
+> **Penting:** Syukur adalah keputusan sadar untuk menghargai sisi baik kehidupan di tengah kesulitan. Masalahnya tetap terlihat, dan kamu tidak perlu berpura-pura bahwa semuanya berjalan sempurna. Kalau kamu sedang menjalani pengobatan atau terapi, latihan syukur bisa mendampinginya, tetapi jangan menghentikan perawatanmu tanpa bicara dengan dokter atau psikolog yang menanganimu.
 
 ### 4. Teknik Praktis Menerapkan Syukur
 
@@ -16273,7 +16302,7 @@ Siapkan sebuah wadah atau toples kosong. Setiap kali mendapati momen kecil yang 
 
 ### 5. Hambatan Adaptasi Hedonik
 
-Salah satu rintangan terbesar dalam mempertahankan rasa syukur adalah *Hedonic Adaptation* (Adaptasi Hedonik). Ini merupakan kecenderungan alami manusia untuk cepat terbiasa dengan kenyamanan atau pencapaian baru, sehingga hal-hal tersebut segera terasa biasa saja.
+Salah satu rintangan terbesar dalam mempertahankan rasa syukur adalah *Hedonic Adaptation* ([Adaptasi Hedonik](/books/pengaruh-uang-terhadap-kebahagiaan/)). Ini merupakan kecenderungan alami manusia untuk cepat terbiasa dengan kenyamanan atau pencapaian baru, sehingga hal-hal tersebut segera terasa biasa saja.
 
 Sebagai ilustrasi, ingat kembali saat pertama kali kamu mendapatkan ponsel baru atau diterima di pekerjaanmu saat ini. Betapa gembiranya kamu saat itu! Mengapa seiring berjalannya waktu, antusiasme tersebut memudar?
 
@@ -16546,7 +16575,7 @@ Transendensi diri merupakan kondisi saat perhatian kita teralihkan dari ego prib
 
 #### Menemukan Ikigai
 
-Salah satu metode visual yang membantu untuk memetakan tujuan hidup adalah diagram yang memakai nama konsep Jepang **Ikigai** (alasan untuk bangun di pagi hari). Cobalah renungkan dan jawab empat pertanyaan dasar berikut:
+Salah satu metode visual yang membantu untuk memetakan tujuan hidup adalah diagram yang memakai nama konsep Jepang **[Ikigai](/books/menemukan-tujuan-hidup-ikigai/)** (alasan untuk bangun di pagi hari). Cobalah renungkan dan jawab empat pertanyaan dasar berikut:
 
 1. Apa hal yang benar-benar kamu **cintai**?
 2. Bidang apa saja yang paling kamu **kuasai**?
@@ -16712,8 +16741,8 @@ Berikut adalah daftar literatur ilmiah dan buku acuan akademis yang mendasari ma
 *   Seligman, M. E. P. (2011). *Flourish: A visionary new understanding of happiness and well-being*. Free Press. <https://lccn.loc.gov/2010033642>
 *   Seligman, M. E. P., & Csikszentmihalyi, M. (2000). Positive psychology: An introduction. *American Psychologist*, *55*(1), 5–14. <https://doi.org/10.1037/0003-066X.55.1.5>
 *   Steger, M. F., Frazier, P., Oishi, S., & Kaler, M. (2006). The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. *Journal of Counseling Psychology*, *53*(1), 80–93. <https://doi.org/10.1037/0022-0167.53.1.80>',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -16931,7 +16960,7 @@ Bayangkan kamu menulis tentang Pak Darmo, seorang kepala desa rekaan yang jatuh 
 
 ### Pisau Berkilat di Pantai Meursault
 
-Dalam L''Étranger (1942) karya Albert Camus, matahari ikut hadir pada detik yang menentukan. Di sebuah pantai, panas dan silau membuat Meursault kehilangan pegangan. Cahaya matahari memantul dari bilah pisau seorang lelaki Arab dan menusuk matanya seperti pedang. Meursault lalu menembak lelaki itu dengan revolver. Di persidangan, ia mengatakan bahwa ia membunuh karena matahari. Lelaki Arab itu sendiri tidak pernah diberi nama di sepanjang novel.
+Dalam L''Étranger (1942) karya [Albert Camus](/books/eksistensialisme-dan-makna-hidup/), matahari ikut hadir pada detik yang menentukan. Di sebuah pantai, panas dan silau membuat Meursault kehilangan pegangan. Cahaya matahari memantul dari bilah pisau seorang lelaki Arab dan menusuk matanya seperti pedang. Meursault lalu menembak lelaki itu dengan revolver. Di persidangan, ia mengatakan bahwa ia membunuh karena matahari. Lelaki Arab itu sendiri tidak pernah diberi nama di sepanjang novel.
 
 Bagi banyak pembaca, matahari dalam adegan itu terasa memusuhi, menekan tokoh dari segala arah dan tidak peduli pada pertimbangan moral siapa pun. Alasan bahwa matahari yang membuatnya membunuh tetaplah pembingkaian Meursault sendiri di ruang sidang. Pembaca bisa menimbang sendiri apakah alasan itu jujur, absurd, atau sekadar dalih. Teknik meminjamkan ketegangan batin kepada cuaca seperti ini dekat dengan pathetic fallacy yang dibahas di bab 2.
 
@@ -17040,6 +17069,8 @@ Ada pula hujan yang menyuburkan. Hujan yang turun di tanah kerontang bisa melamb
 Ketika seorang tokoh jatuh ke air lalu berhasil keluar, pembaca sastra jarang menganggapnya kebetulan. Adegan itu sering dibaca sebagai kelahiran kembali. Air menjadi ujian, semacam kematian kecil, dan orang yang keluar darinya tidak lagi sama dengan orang yang tadi masuk. Tenggelam melambangkan kekalahan oleh perasaan atau beban hidup. Muncul kembali ke permukaan bisa berarti pencerahan, kemenangan atas murung yang panjang, atau diri yang baru.
 
 Satu adegan bahkan bisa memikul dua bacaan sekaligus. Bayangkan seorang tokoh perempuan yang lama tertekan lalu menceburkan diri ke danau. Ia mungkin sedang menyerah pada tekanan yang menghimpitnya. Ia mungkin juga sedang membasuh dirinya yang lama supaya bisa menjadi orang lain. Cerita di sekitarnya yang menentukan bacaan mana yang lebih kuat.
+
+Bacaan seperti ini hanya berlaku di dalam cerita. Kalau kamu sendiri sedang tertekan sampai terpikir untuk menyakiti diri atau mengakhiri hidup, jangan sendirian, ceritakan kepada orang yang kamu percaya, dan segera temui psikolog atau psikiater, atau datang ke IGD rumah sakit terdekat.
 
 ### Dingin, Hangat, Tenang, Bergolak
 
@@ -17247,7 +17278,7 @@ Adegan rekaan itu memakai cara menunjukkan alih-alih memberi tahu yang sudah kit
 
 ### Mekar di Ambang Layu
 
-Sekuntum bunga mencapai puncak kecantikannya tepat ketika ia mulai bergerak menuju layu. Paradoks kecil ini membuka dua jalan bagi penulis. Jalan pertama bernama memento mori, ungkapan Latin yang mengingatkan setiap orang bahwa ia akan mati. Jalan kedua bernama carpe diem, ajakan untuk memetik hari ini, yang menutup ode Horace kepada Leuconoe (Odes 1.11) bersama nasihat agar ia menaruh kepercayaan sesedikit mungkin pada hari esok. Keduanya lahir dari kesadaran yang sama. Yang satu mengajak berhenti dan merenung, yang lain mengajak bergegas selagi kelopak masih segar.
+Sekuntum bunga mencapai puncak kecantikannya tepat ketika ia mulai bergerak menuju layu. Paradoks kecil ini membuka dua jalan bagi penulis. Jalan pertama bernama [memento mori](/books/filosofi-stoikisme/), ungkapan Latin yang mengingatkan setiap orang bahwa ia akan mati. Jalan kedua bernama carpe diem, ajakan untuk memetik hari ini, yang menutup ode Horace kepada Leuconoe (Odes 1.11) bersama nasihat agar ia menaruh kepercayaan sesedikit mungkin pada hari esok. Keduanya lahir dari kesadaran yang sama. Yang satu mengajak berhenti dan merenung, yang lain mengajak bergegas selagi kelopak masih segar.
 
 Perasaan itu sudah lama punya bentuk yang padat. Mazmur 103:15-16 menyamakan hari-hari manusia dengan rumput dan dengan bunga di padang yang sedang berkembang, lalu lenyap begitu angin lewat di atasnya. Dua ayat itu tidak memerlukan badai. Cukup embusan angin biasa, dan seluruh kemekaran tadi tinggal kenangan. Jarak antara mekar dan hilang bisa sependek satu tarikan napas.
 
@@ -17574,8 +17605,8 @@ Tolkien, J. R. R. (2020). *The two towers*. Clarion Books. [https://www.harperst
 Watson, C. (t.t.). *The lotus flower: Sacred symbol of transcendence*. Rubin Museum of Himalayan Art. [https://rubinmuseum.org/the-lotus-flower-sacred-symbol-of-transcendence/](https://rubinmuseum.org/the-lotus-flower-sacred-symbol-of-transcendence/)
 
 Wordsworth, W. (t.t.). *Lines composed a few miles above Tintern Abbey, on revisiting the banks of the Wye during a tour. July 13, 1798*. Poetry Foundation. [https://www.poetryfoundation.org/poems/45527/lines-composed-a-few-miles-above-tintern-abbey-on-revisiting-the-banks-of-the-wye-during-a-tour-july-13-1798](https://www.poetryfoundation.org/poems/45527/lines-composed-a-few-miles-above-tintern-abbey-on-revisiting-the-banks-of-the-wye-during-a-tour-july-13-1798)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -18098,6 +18129,8 @@ Repositori xai-org/x-algorithm memakai urutan yang berbeda. Akun yang kamu block
 
 Kalau kamu ingin menjaga jarak dari satu akun dalam waktu lama, mute atau unfollow lebih langsung daripada mengandalkan satu umpan balik lama. Untuk kata yang ramai sesaat, misalnya istilah dari satu peristiwa, durasi 24 jam, 7 hari, atau 30 hari membuat mute itu berakhir sendiri. Sesekali, buka juga daftar mute-mu, karena akun atau kata yang dulu mengganggu bisa saja kini menjadi sumber berguna yang ikut tertutup.
 
+Lain halnya kalau sebuah akun mengancam, memeras, atau terus menerormu. Simpan dulu tangkapan layar dan tautannya, lalu block dan laporkan akun itu, dan ceritakan kepada orang yang kamu percaya supaya kamu tidak menghadapinya sendirian.
+
 ## Kesimpulan Bab
 
 - Pakai Not interested untuk satu rekomendasi, mute atau unfollow untuk akun, muted words untuk frasa, dan report hanya untuk pelanggaran.
@@ -18455,8 +18488,8 @@ Halaman Bantuan X tidak mencantumkan tanggal terbit. Semuanya dibaca pada 12 Okt
 ### Cakupan pemeriksaan
 
 Pemeriksaan untuk buku ini berupa pembacaan statis atas salinan pembaruan September 2025 dari twitter/the-algorithm (arsip dengan SHA-256 berawalan `92fa7db2`), ditambah repositori xai-org/x-algorithm dan halaman Bantuan X dalam kondisi 12 Oktober 2026. Konfigurasi produksi di luar nilai bawaan yang disalin ke `param.rs`, model yang sudah dilatih, data pengguna, dan eksperimen yang tidak dipublikasikan di repositori tidak tercakup. Tautan ke cabang `main` di GitHub bisa berubah isinya setelah tanggal itu, dan nama menu di aplikasi bisa berbeda menurut perangkat, wilayah, dan versi.',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -19066,7 +19099,7 @@ int main() {
     const char *pesan = "Memanggil kernel secara langsung!\n";
     // SYS_write adalah ID untuk system call write (ID 1 pada x86_64)
     // 1 adalah file descriptor untuk stdout
-    syscall(SYS_write, 1, pesan, 35);
+    syscall(SYS_write, 1, pesan, 34);
     return 0;
 }
 ```
@@ -19494,16 +19527,18 @@ Mari kita lihat skenario dunia nyata saat kamu **menyimpan dokumen ke USB Drive.
 
 1. **Aplikasi (User Space):** Kamu menekan tombol "Save". Aplikasi memanggil fungsi `write()` pada file di `/media/usb/data.txt`.
 2. **VFS (Kernel Space):** Virtual File System menerima permintaan tersebut dan mendeteksi bahwa file ini berada di *file system* FAT32 pada sebuah *block device*.
-3. **Block Layer:** Kernel mengatur antrean penulisan agar efisien.
+3. **Block Layer:** Setelah data ditampung di memori (*page cache*), kernel mengatur antrean penulisan agar efisien.
 4. **Block Driver:** Driver *USB storage* menerima perintah untuk menulis data sejumlah 4096 byte ke sektor tertentu.
 5. **Hardware:** Driver mengirimkan sinyal elektrik melalui bus USB ke pengontrol fisik di flash drive hingga data berhasil disimpan.
 
 Satu perintah simpan itu melintasi tiga wilayah, dari aplikasi di user space sampai pengontrol di flash drive.
 
+Karena data ditampung dulu di memori, `write()` bisa selesai sebelum data benar-benar tertulis di flash drive. Sebelum mencabutnya, pilih **Eject** di pengelola file atau jalankan `umount`. Perintah `sync` juga meminta kernel segera menuliskan data yang masih tertampung.
+
 ```mermaid
 flowchart TD
     accTitle: Perjalanan write() dari aplikasi ke USB drive
-    accDescr: Di user space, aplikasi memanggil write() pada file di USB drive. Di kernel space, VFS mendeteksi bahwa file berada di file system FAT32 pada block device, block layer mengatur antrean penulisan, lalu driver USB storage menerima perintah menulis 4096 byte ke sektor tertentu. Driver mengirim sinyal elektrik melalui bus USB ke pengontrol fisik di flash drive hingga data tersimpan.
+    accDescr: Di user space, aplikasi memanggil write() pada file di USB drive. Di kernel space, VFS mendeteksi bahwa file berada di file system FAT32 pada block device, data ditampung dulu di memori, block layer mengatur antrean penulisan, lalu driver USB storage menerima perintah menulis 4096 byte ke sektor tertentu. Driver mengirim sinyal elektrik melalui bus USB ke pengontrol fisik di flash drive hingga data tersimpan.
     subgraph us["User Space"]
         A["Aplikasi memanggil write() pada file di USB drive"]
     end
@@ -19516,7 +19551,7 @@ flowchart TD
         E["Pengontrol fisik di flash drive menyimpan data"]
     end
     A --> B
-    B --> C
+    B -->|"data ditampung dulu di memori"| C
     C --> D
     D -->|"sinyal elektrik lewat bus USB"| E
 ```
@@ -19854,6 +19889,7 @@ Mengisolasi mount point dari file system. Setiap namespace punya daftar mount se
 Jenis yang paling penting untuk keamanan. Ini memungkinkan sebuah proses memiliki hak akses `root` di dalam namespace, tetapi hanya menjadi non-privileged user di host system.
 
 - Sebagai ilustrasi, bayangkan jika aplikasimu diretas. Dengan User Namespace, peretas yang mendapatkan akses "root" di dalam container tidak otomatis memiliki hak root di host system.
+- Di Docker, perlindungan ini tersedia tetapi tidak aktif dari awal. Kamu perlu menyalakannya sendiri, misalnya lewat opsi `userns-remap` atau mode *rootless*.
 
 ### E. UTS Namespace
 
@@ -20143,8 +20179,8 @@ Rosen, R. (2013). *Linux kernel networking: Implementation and theory*. Apress. 
 Vahalia, U. (1996). *UNIX internals: The new frontiers*. Prentice Hall. [https://openlibrary.org/books/OL792642M](https://openlibrary.org/books/OL792642M)
 
 Wright, C., Cowan, C., Smalley, S., Morris, J., & Kroah-Hartman, G. (2002). Linux security modules: General security support for the Linux kernel. *Proceedings of the 11th USENIX Security Symposium*, 17-31. [https://www.usenix.org/conference/11th-usenix-security-symposium/linux-security-modules-general-security-support-linux](https://www.usenix.org/conference/11th-usenix-security-symposium/linux-security-modules-general-security-support-linux)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -20500,7 +20536,7 @@ Langkah-langkah praktisnya:
 5. **Pasang target kecil-kecilan.** Bikin target simpel, misalnya "Sore ini aku harus dapet 5 sumber jurnal utama yang bisa dipakai."
 6. **Mulai eksekusi.** Langsung kerjain dari langkah paling pertama. Nggak usah kepikiran bagian akhirnya dulu.
 
-Memecah tugas kayak gini ampuh buat ngurangin kebiasaan menunda. Otak kita nggak ngerasa terlalu terbebani karena yang dilihat cuma langkah kecil yang masuk akal diselesaikan hari itu juga.
+Memecah tugas kayak gini ampuh buat ngurangin [kebiasaan menunda](/books/kenapa-kita-suka-menunda-nunda/). Otak kita nggak ngerasa terlalu terbebani karena yang dilihat cuma langkah kecil yang masuk akal diselesaikan hari itu juga.
 
 <!-- Chapter: 05_dampak-metakognisi-meningkatkan-pemahaman-dan-prestasi-akademik -->
 
@@ -20967,7 +21003,7 @@ Kebiasaan belajar yang pasif dan kurang efektif sering jadi penghalang. Metakogn
 
 ### 3. Bias Kognitif (Cognitive Biases)
 
-Bias kognitif adalah pola pikir yang kadang membuat kita mengambil kesimpulan keliru atau kurang logis. Beberapa bias ini bisa mengganggu cara kerja metakognisi.
+[Bias kognitif](/books/bias-kognitif/) adalah pola pikir yang kadang membuat kita mengambil kesimpulan keliru atau kurang logis. Beberapa bias ini bisa mengganggu cara kerja metakognisi.
 
 - **Bias yang sering muncul:**
     - **Efek Dunning-Kruger:** Orang yang belum terlalu ahli di suatu bidang sering merasa kemampuannya tinggi, sementara yang aslinya jago cenderung meremehkan posisinya dibandingkan orang lain. Ini membuat penilaian diri jadi tidak akurat.
@@ -21210,7 +21246,7 @@ Mari kita lihat beberapa contoh praktis saat pola pikir ini diterapkan dalam ber
 
 ## 3. Mempelajari Bahasa Pemrograman Baru
 
-**Tujuan Pembelajaran:** Budi, seorang programmer senior, ingin menguasai bahasa pemrograman Rust. Meski sudah terbiasa dengan Python, ia butuh memperbarui keterampilannya agar selaras dengan tren industri terkini.
+**Tujuan Pembelajaran:** Budi, seorang programmer senior, ingin menguasai [bahasa pemrograman Rust](/books/sistem-modul-rust/). Meski sudah terbiasa dengan Python, ia butuh memperbarui keterampilannya agar selaras dengan tren industri terkini.
 
 **Strategi yang Digunakan:**
 
@@ -21278,8 +21314,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Schraw, G., & Dennison, R. S. (1994). Assessing metacognitive awareness. *Contemporary Educational Psychology, 19*(4), 460-475. [https://doi.org/10.1006/ceps.1994.1033](https://doi.org/10.1006/ceps.1994.1033)
 - Schraw, G., & Moshman, D. (1995). Metacognitive theories. *Educational Psychology Review, 7*(4), 351-371. [https://doi.org/10.1007/BF02212307](https://doi.org/10.1007/BF02212307)
 - Zimmerman, B. J. (2002). Becoming a self-regulated learner: An overview. *Theory Into Practice, 41*(2), 64-70. [https://doi.org/10.1207/s15430421tip4102_2](https://doi.org/10.1207/s15430421tip4102_2)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -21593,7 +21629,7 @@ Ketika tubuh berada di bawah pengaruh obat bius total, refleks alami seperti men
 
 Demi menekan risiko komplikasi medis, terdapat instruksi pemakaian obat yang harus kamu jalankan beberapa hari sebelum jadwal operasi:
 
-- **Hentikan Obat Pengencer Darah:** Kamu harus menghindari obat sejenis Aspirin, Ibuprofen, serta suplemen minyak ikan atau Vitamin E selama 7 hingga 10 hari sebelum operasi. Jenis obat ini berpotensi memicu perdarahan berlebih.
+- **Hentikan Obat Pengencer Darah:** Kamu harus menghindari obat sejenis Aspirin, Ibuprofen, serta suplemen minyak ikan atau Vitamin E selama 7 hingga 10 hari sebelum operasi. Jenis obat ini berpotensi memicu perdarahan berlebih. Kalau obat itu diresepkan untukmu, misalnya karena penyakit jantung, stroke, atau pemasangan ring, jangan menghentikannya sendiri. Tanyakan dulu kepada dokter bedah dan dokter yang meresepkannya.
 - **Waspadai Gejala Flu atau Demam:** Apabila tiba-tiba terserang batuk berdahak, demam tinggi, atau pilek menjelang hari H, segera hubungi pihak rumah sakit. Operasi terkadang perlu dijadwalkan ulang demi menjaga keselamatan jalan napasmu.
 
 ## 5. Persiapan Mental
@@ -21935,6 +21971,8 @@ Sebagai gambaran praktis, mari kita lihat bagaimana Budi, seorang pasien dewasa,
   $$
   </div>
 
+Batas itu untuk orang dewasa seperti Budi. Dosis anak mengikuti berat badan dan umurnya, jadi pakai takaran dari dokter atau yang tertulis di kemasan obat anak.
+
 ### Tips Lain agar Lebih Nyaman
 
 - Gunakan aplikasi pesan di ponsel atau papan tulis kecil selama beberapa hari pertama agar otot-otot tenggorokanmu bisa beristirahat penuh tanpa dipaksa berbicara.
@@ -22265,7 +22303,7 @@ Suhu tubuh yang sedikit meningkat (sekitar $37{,}5^\circ\text{C} - 38^\circ\text
 
 Berikut adalah contoh perbedaan penanganan medis yang cepat dibandingkan dengan penundaan tindakan:
 
-**Skenario A (Tindakan Cepat dan Tepat):** Rudi (8 tahun) terbangun pada hari keenam pascaoperasi dengan bercak darah segar di bantal, lalu meludahkan sedikit darah merah. Ibunya segera meminta Rudi berkumur dengan air es. Karena perdarahan tidak berhenti setelah lima menit, ibunya langsung membawa Rudi ke UGD. *Berkat itu, dokter dapat menghentikan perdarahan kecil tersebut dengan prosedur sederhana sebelum berkembang menjadi perdarahan serius.*
+**Skenario A (Tindakan Cepat dan Tepat):** Rudi (8 tahun) terbangun pada hari keenam pascaoperasi dengan bercak darah segar di bantal, lalu meludahkan sedikit darah merah. Meski darahnya tampak sedikit, ibunya langsung membawa Rudi ke UGD tanpa menunggu perdarahan itu berhenti sendiri. *Berkat itu, dokter dapat menghentikan perdarahan kecil tersebut dengan prosedur sederhana sebelum berkembang menjadi perdarahan serius.*
 
 **Skenario B (Tindakan Terlambat):** Santi merasa sangat lemas dan tidak buang air kecil sejak pagi karena takut merasakan nyeri saat menelan. Ia mengira kondisi lemas ini wajar setelah operasi. Sore harinya, Santi pingsan akibat dehidrasi berat. *Akibatnya, Santi harus menjalani rawat inap kembali untuk mendapatkan infus cairan intravena, yang sebenarnya bisa dicegah jika tanda dehidrasi diantisipasi lebih awal.*
 
@@ -22383,8 +22421,8 @@ Sebagai pasien atau orang tua yang sedang mempelajari tindakan ini, kamu bisa me
 9. Pynnonen, M., Brinkmeier, J. V., Thorne, M. C., Chong, L. Y., & Burton, M. J. (2017). Coblation versus other surgical techniques for tonsillectomy. *Cochrane Database of Systematic Reviews*, 2017(8), CD004619. [https://doi.org/10.1002/14651858.CD004619.pub3](https://doi.org/10.1002/14651858.CD004619.pub3)
 
 10. Seshamani, M., Vogtmann, E., Gatwood, J., Gibson, T. B., & Scanlon, D. (2014). Prevalence of complications from adult tonsillectomy and impact on health care expenditures. *Otolaryngology - Head and Neck Surgery*, 150(4), 574-581. [https://doi.org/10.1177/0194599813519972](https://doi.org/10.1177/0194599813519972)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -22496,7 +22534,7 @@ Setiap bab ditutup dengan tindakan kecil untuk kamu coba minggu ini.
 
 **Mengapa peringatan terkadang meleset?** Karena ketidakpastian data, ambang batas sensitif, dan gangguan komunikasi. Sistem yang baik mengurangi peluang meleset lewat kalibrasi dan evaluasi.
 
-**Apa yang dapat kamu lakukan hari ini?** Kenali sumber resmi di wilayah kamu, simpan dua saluran cadangan, hafalkan rute evakuasi terdekat, dan ajak satu anggota keluarga untuk gladi sepuluh menit.
+**Apa yang dapat kamu lakukan hari ini?** Kenali sumber resmi di wilayah kamu, simpan dua saluran cadangan, hafalkan rute evakuasi terdekat, dan ajak satu anggota keluarga untuk gladi sepuluh menit. Kalau kamu tinggal di pesisir, sepakati juga bahwa gempa yang kuat atau lama adalah tanda untuk langsung pergi ke tempat tinggi, tanpa menunggu sirene atau pesan.
 
 Dengan bekal ini, kamu punya peta jalan yang membuat peringatan terasa konkret dan terhubung dengan keputusan kamu.
 
@@ -22739,14 +22777,14 @@ Peringatan dini berada di tahap prabencana. Pasal 44 menyebutnya bersama kesiaps
 
 **Undang-Undang Nomor 31 Tahun 2009 tentang Meteorologi, Klimatologi, dan Geofisika** memberi mandat eksklusif kepada Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) untuk observasi, pengolahan, dan diseminasi informasi meteorologi, klimatologi, dan geofisika, termasuk peringatan dini cuaca ekstrem, gempa bumi, dan tsunami.
 
-**Peraturan Presiden Nomor 8 Tahun 2008 tentang Badan Nasional Penanggulangan Bencana (BNPB)** membentuk BNPB sebagai koordinator operasional penanggulangan bencana, sementara BPBD di tingkat provinsi dan kabupaten/kota menjadi ujung pelaksana di daerah.
+**Peraturan Presiden Nomor 1 Tahun 2019 tentang Badan Nasional Penanggulangan Bencana (BNPB)**, yang diubah dengan Peraturan Presiden Nomor 29 Tahun 2021, mengatur BNPB sebagai koordinator operasional penanggulangan bencana. Peraturan ini menggantikan Peraturan Presiden Nomor 8 Tahun 2008, yang mengatur BNPB pada masa awalnya. Sementara itu, BPBD di tingkat provinsi dan kabupaten/kota menjadi ujung pelaksana di daerah.
 
 #### Tabel Peran Lembaga Kunci
 
 | Lembaga | Mandat Hukum | Peran dalam EWS | Output |
 | --- | --- | --- | --- |
 | BMKG | UU 31/2009 | Pemantauan, analisis, dan penerbitan peringatan dini geofisika dan hidrometeorologi | Info gempa, tsunami, cuaca ekstrem |
-| BNPB | Perpres 8/2008 | Koordinasi nasional, pusat pengendalian operasi, dan diseminasi ke daerah | Perintah siaga dan mobilisasi |
+| BNPB | Perpres 1/2019 | Koordinasi nasional, pusat pengendalian operasi, dan diseminasi ke daerah | Perintah siaga dan mobilisasi |
 | BPBD | UU 24/2007 Pasal 18 | Pelaksana EWS di daerah, pengelolaan sirene lokal dan jalur evakuasi | Aksi evakuasi komunitas |
 | PVMBG | Kepmen ESDM | Pengamatan gunung api dan gerakan tanah | Level aktivitas gunung api |
 | Basarnas, TNI, Polri | UU terkait | Pencarian, pertolongan, dan pengamanan saat peringatan | Respons cepat |
@@ -22784,7 +22822,7 @@ Untuk mengatasi ini, BNPB mendorong program Desa Tangguh Bencana dan integrasi I
 
 ### 4. Apa yang Bisa Kamu Pelajari
 
-Sebagai warga, kamu cukup tahu ke mana harus merujuk. Simpan nomor BPBD setempat, unduh aplikasi InfoBMKG dan InaRISK, dan kenali sirene di lingkungan kamu. Ketika pesan peringatan datang, rantai hukum sudah bekerja; tugas kamu melengkapi rantai terakhir dengan bertindak cepat dan tertib.
+Sebagai warga, kamu cukup tahu ke mana harus merujuk. Simpan nomor BPBD setempat, unduh aplikasi InfoBMKG dan InaRISK, dan kenali sirene di lingkungan kamu. Ketika pesan peringatan datang, rantai hukum sudah bekerja; tugas kamu melengkapi rantai terakhir dengan bertindak cepat dan tertib. Ada satu keadaan ketika kamu tidak perlu menunggu pesan: kalau kamu berada di pantai atau dekat muara dan merasakan gempa yang kuat atau lama, segera pergi ke tempat tinggi begitu kamu bisa bergerak. Tetaplah di sana sampai ada pernyataan resmi bahwa keadaan sudah aman.
 
 
 <!-- Chapter: 05_empat-pilar-utama-early-warning-system -->
@@ -23011,13 +23049,15 @@ flowchart TD
 
 Dalam kalender bencana Indonesia, sistem peringatan dini hidrometeorologi banjir menjadi sistem yang paling sering diaktifkan. Penyebabnya adalah curah hujan tinggi, topografi beragam, serta interaksi monsun dan sirkulasi ekuator yang memicu awan konvektif. Berbeda dengan gempa bumi yang hampir tanpa jeda, ancaman hidrometeorologi memberi jendela beberapa jam hingga beberapa hari yang dapat dimanfaatkan untuk evakuasi apabila observasi, pemodelan, dan diseminasi terhubung tanpa putus. Bab ini membahas Flood Early Warning System dan Multi Hazard Early Warning System secara terpadu.
 
+Banjir bandang dan longsor bisa datang dalam hitungan menit, jadi jangan selalu mengandalkan jeda berjam-jam itu. Segera menjauh dari sungai dan lereng kalau air sungai mendadak keruh atau berubah tinggi, muncul retakan baru di tanah, pohon atau tiang mulai miring, atau terdengar gemuruh dari atas.
+
 Flood Early Warning System atau FEWS mengintegrasikan data hujan, tinggi muka air, dan prakiraan cuaca untuk proyeksi debit dan waktu tiba banjir di titik pantau. FEWS menghubungkan pos hujan telemetri, pos duga air otomatis, data satelit, dan keluaran model cuaca ke model hidrologi daerah aliran sungai. Di Indonesia FEWS dikelola Balai Besar Wilayah Sungai untuk daerah aliran sungai prioritas seperti Ciliwung, Bengawan Solo, Brantas, dan Kapuas. Kenaikan hujan di hulu diterjemahkan menjadi prakiraan muka air di hilir.
 
 Multi Hazard Early Warning System atau MEWS memperluas FEWS dengan menggabungkan beberapa ancaman yang dipicu hujan yang sama. Hujan ekstrem sering memicu banjir, banjir bandang, longsor, dan angin kencang bersamaan sehingga peringatan terpisah per sektor membingungkan pemerintah daerah. MEWS menyatukan keluaran BMKG, Pusat Vulkanologi dan Mitigasi Bencana Geologi, dan instansi sumber daya air dalam satu kerangka ambang dan pesan. Dengan MEWS, peringatan banjir untuk suatu kecamatan dapat dirilis bersamaan dengan peringatan longsor dan cuaca ekstrem.
 
 Radar cuaca memberi keunggulan waktu untuk prakiraan sangat pendek. Konsep radar cuaca berbasis Doppler mendeteksi reflektivitas hujan dan struktur sel konvektif dengan resolusi sekitar satu kilometer dan pembaruan setiap enam hingga sepuluh menit. Produk radar memungkinkan nowcasting dua sampai tiga jam ke depan, penting untuk hujan lokal yang tumbuh cepat dan sering luput dari model kasar. BMKG mengoperasikan lebih dari tiga puluh unit radar di Sumatera, Jawa, Kalimantan, Sulawesi, dan Papua untuk layanan radar cuaca operasional.
 
-Model Weather Research and Forecasting atau WRF mengubah kondisi awal atmosfer menjadi proyeksi beberapa hari ke depan. WRF yang dijalankan BMKG mengasimilasi data satelit Himawari, radiosonde, dan stasiun permukaan untuk menghasilkan prakiraan akumulasi hujan, tekanan permukaan, profil angin, dan indeks ketidakstabilan terkait pembentukan cumulonimbus. Resolusi beberapa kilometer memungkinkan WRF menangkap pengaruh orografi dan konvergensi angin di wilayah kepulauan. Keluaran WRF dipakai sebagai panduan. Untuk satu titik tertentu, angkanya belum tentu tepat.
+Model Weather Research and Forecasting atau WRF mengubah kondisi awal atmosfer menjadi proyeksi beberapa hari ke depan. WRF yang dijalankan BMKG mengasimilasi data satelit Himawari, radiosonde, dan stasiun permukaan untuk menghasilkan prakiraan akumulasi hujan, tekanan permukaan, profil angin, dan indeks ketidakstabilan terkait pembentukan [cumulonimbus](/books/siklus-hidrologi-mikrofisika-awan/). Resolusi beberapa kilometer memungkinkan WRF menangkap pengaruh orografi dan konvergensi angin di wilayah kepulauan. Keluaran WRF dipakai sebagai panduan. Untuk satu titik tertentu, angkanya belum tentu tepat.
 
 Skala banjir diperlukan agar peringatan memiliki bahasa seragam antara petugas dan warga. Konsep skala banjir pada pos duga air mengacu pada tinggi muka air yang dikaitkan dengan status siaga. Siaga empat menandakan kondisi normal tanpa potensi luapan. Siaga tiga menunjukkan kenaikan yang perlu diwaspadai dengan debit yang mulai memenuhi bantaran. Siaga dua menandakan potensi banjir yang memerlukan kesiapan evakuasi bagi permukiman rendah. Siaga satu berarti banjir dipastikan terjadi dan memerlukan evakuasi segera.
 
@@ -23031,7 +23071,7 @@ Kasus Jakarta 2020 menggambarkan bagaimana rantai peringatan dan tindak lanjut d
 
 Kasus Banjarnegara pada Desember 2014 memberi pelajaran untuk dimensi longsor. Longsor di Dusun Jemblung Desa Sampang menimbun permukiman setelah hujan intensitas tinggi berlangsung beberapa hari pada lereng dengan kerentanan menengah hingga tinggi dan perubahan tata guna lahan yang mengurangi resapan. Peta kerentanan sebelumnya telah menandai wilayah tersebut sebagai rawan, tetapi peringatan berbasis ambang hujan belum diterjemahkan menjadi pengosongan sementara atau relokasi musiman. Kejadian ini menegaskan bahwa peringatan longsor tidak cukup tanpa penegakan tata ruang dan pemantauan lereng.
 
-Penerjemahan hujan menjadi keputusan siaga mengacu pada ambang batas yang disepakati secara lokal. Hujan harian di bawah dua puluh milimeter umumnya masih aman untuk sebagian besar daerah aliran sungai. Rentang dua puluh hingga lima puluh milimeter masuk waspada karena drainase mulai terbebani dan lereng dengan kerentanan menengah perlu dipantau. Rentang lima puluh hingga seratus milimeter masuk siaga karena potensi banjir lokal dan longsor pada zona kerentanan tinggi meningkat. Hujan di atas seratus milimeter per hari masuk kategori awas.
+Penerjemahan hujan menjadi keputusan siaga mengacu pada ambang batas yang disepakati secara lokal. Hujan harian di bawah dua puluh milimeter umumnya masih aman untuk sebagian besar daerah aliran sungai. Rentang dua puluh hingga lima puluh milimeter masuk waspada karena drainase mulai terbebani dan lereng dengan kerentanan menengah perlu dipantau. Rentang lima puluh hingga seratus milimeter masuk siaga karena potensi banjir lokal dan longsor pada zona kerentanan tinggi meningkat. Hujan di atas seratus milimeter per hari masuk kategori awas. Angka-angka ini tidak bisa dipegang sendirian: longsor bisa terjadi saat hujan sudah ringan kalau tanahnya jenuh oleh hujan hari-hari sebelumnya, dan hujan singkat yang sangat deras bisa memicu banjir bandang.
 
 Contoh narasi peringatan dini BMKG yang sering dirilis pada musim hujan menyebutkan potensi hujan intensitas sedang hingga lebat yang dapat disertai kilat dan angin kencang di wilayah Jawa Barat, Jawa Tengah, dan Jawa Timur pada dua hingga tiga hari ke depan, disertai imbauan agar masyarakat di daerah aliran sungai dan lereng perbukitan meningkatkan kewaspadaan terhadap banjir dan longsor serta agar nelayan memperhatikan gelombang tinggi di perairan selatan. Struktur pesan yang konsisten memudahkan tindak lanjut di daerah.
 
@@ -23148,7 +23188,7 @@ Kesiapan komunitas dapat dinyatakan secara sederhana melalui hubungan pengetahua
 
 \\[ K_{\text{siap}} = \frac{P_{\text{pengetahuan}} + P_{\text{latihan}} + P_{\text{sumberdaya}}}{3} \\]
 
-Nilai \\( K_{\text{siap}} \\) tinggi hanya bila ketiga komponen berkembang seimbang. Pengetahuan tanpa latihan menimbulkan kepanikan, latihan tanpa sumber daya menimbulkan kelelahan, dan sumber daya tanpa pengetahuan menimbulkan salah respons.
+Nilai \\( K_{\text{siap}} \\) tinggi hanya bila ketiga komponen berkembang seimbang. [Pengetahuan tanpa latihan menimbulkan kepanikan](/books/psikologi-bencana-dan-manajemen-panik/), latihan tanpa sumber daya menimbulkan kelelahan, dan sumber daya tanpa pengetahuan menimbulkan salah respons.
 
 ### Struktur Formal di Tingkat Desa dan Kelurahan
 
@@ -23164,7 +23204,7 @@ Ketiga model saling melengkapi. Destana bergerak di tata kelola, Sibat di relawa
 
 ### Kearifan Lokal sebagai Penguat Peringatan
 
-Teknologi modern optimal bila selaras dengan pengetahuan lokal. Contoh paling terdokumentasi adalah ***smong*** dari Pulau Simeulue, Aceh. Kosakata smong merangkum gempa kuat, surut mendadak, dan dentuman yang diikuti perintah lari ke bukit. Pengetahuan yang ditransmisikan melalui *nandong* menyelamatkan ribuan jiwa pada tsunami 2004, sementara wilayah tanpa narasi serupa mengalami korban lebih besar.
+Teknologi modern optimal bila selaras dengan pengetahuan lokal. Contoh paling terdokumentasi adalah ***smong*** dari Pulau Simeulue, Aceh. Kosakata smong merangkum gempa kuat, surut mendadak, dan dentuman yang diikuti perintah lari ke bukit. Pengetahuan yang ditransmisikan melalui *nandong* menyelamatkan ribuan jiwa pada tsunami 2004, sementara wilayah tanpa narasi serupa mengalami korban lebih besar. Kalau kamu berada di pantai, jangan menunggu ketiga tanda itu muncul semuanya, karena laut tidak selalu surut sebelum tsunami datang. Gempa yang kuat atau lama saja sudah cukup menjadi alasan untuk segera lari ke tempat tinggi.
 
 Di Jawa, **kentongan** menunjukkan adaptasi alat sederhana menjadi kode peringatan. Pola pukulan membedakan jenis ancaman dan tingkat urgensi, misalnya pukulan *titir* berulang untuk banjir atau pukulan cepat bertalu untuk kebakaran. Kentongan berada di pos ronda dan masjid sehingga jangkauannya merata dan tidak bergantung pada listrik atau sinyal seluler. Ketika kentongan dipadukan dengan pengeras suara dan grup WhatsApp warga, redundansi saluran justru meningkatkan kepercayaan.
 
@@ -23294,6 +23334,8 @@ Bab ini merangkum **_referensi sistem peringatan dini_** yang kamu butuhkan untu
 
 - Indonesia. (2008). *Peraturan Pemerintah Nomor 21 Tahun 2008 tentang Penyelenggaraan Penanggulangan Bencana*. Sekretariat Negara. [Peraturan Pemerintah Nomor 21 Tahun 2008](https://peraturan.bpk.go.id/Details/15899/pp-no-21-tahun-2008)
 
+- Indonesia. (2019). *Peraturan Presiden Nomor 1 Tahun 2019 tentang Badan Nasional Penanggulangan Bencana*. Sekretariat Negara. [Peraturan Presiden Nomor 1 Tahun 2019](https://peraturan.go.id/files/ps1-2019.pdf)
+
 - Badan Nasional Penanggulangan Bencana. (2008). *Peraturan Kepala BNPB Nomor 3 Tahun 2008 tentang Pedoman Pembentukan Badan Penanggulangan Bencana Daerah*. BNPB. [Perka BNPB No. 3 Tahun 2008](https://jdih.bnpb.go.id/dokumen/Peraturan/perka-nomor-3-tahun-2008)
 
 ### B. Sendai dan Early Warnings for All
@@ -23348,8 +23390,1089 @@ Bab ini merangkum **_referensi sistem peringatan dini_** yang kamu butuhkan untu
 - Untuk dokumen global, UNDRR dan WMO rutin memperbarui laporan *Global Status of MHEWS*; unduh versi terbaru lewat tautan yang sama.
 - Untuk sitasi jurnal, gunakan DOI sebagai URL permanen agar tautan tidak mati. Jika kamu butuh kutipan BibTeX, buka halaman DOI lalu pilih *Export citation*.
 - Saat menyusun *literature review*, mulai dari **Sendai Framework** sebagai payung kebijakan, turun ke **UU 24/2007** dan **UU 31/2009** sebagai konteks nasional, lalu dukung dengan bukti empiris dari **jurnal InaTEWS** di atas.',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
+)
+ON CONFLICT(slug) DO UPDATE SET
+  title = excluded.title,
+  status = excluded.status,
+  subject_label = excluded.subject_label,
+  content_md = excluded.content_md,
+  updated_at = excluded.updated_at;
+
+INSERT INTO books (id, slug, title, status, subject_label, content_md, created_at, updated_at)
+VALUES (
+  'tes-tes-satu-dua-aku-suka-kamu',
+  'tes-tes-satu-dua-aku-suka-kamu',
+  'Tes, Tes, Satu Dua, Aku Suka Kamu',
+  'published',
+  'J-Pop',
+  '<!-- Chapter: 01_lagu-tentang-jalan-yang-berpisah -->
+
+## Lagu tentang Jalan yang Berpisah
+
+*Hatsukoi no Ehon* adalah lagu Jepang tahun 2011 tentang gadis SMA yang menyukai temannya, tidak pernah mengatakannya, lalu mengenangnya saat sudah dewasa.
+
+Judulnya berarti "buku bergambar cinta pertama". Lagu ini diunggah sebagai video musik animasi, dengan gambar yang mirip halaman komik. Pembuatnya HoneyWorks, kelompok tiga orang dari Jepang, dan merekalah yang akan kita ikuti sepanjang buku ini.
+
+Banyak lagu HoneyWorks punya tokoh, dan tokoh dari satu lagu bisa muncul lagi di lagu lain, seperti pemain dalam serial. Kumpulan lagu semacam itu mereka namai Confession Executive Committee, dalam bahasa Jepang Kokuhaku Jikkou Iinkai, kira-kira "panitia pelaksana pengakuan cinta". Dari sana kemudian lahir novel, film animasi untuk bioskop, dan serial TV animasi. Kita mulai dari *Hatsukoi no Ehon* karena inilah lagu pertama dalam kumpulan itu yang tokohnya tampil jelas.
+
+## Kisah Miou dan Haruki dalam Hatsukoi no Ehon
+
+Gadis dalam lagu ini bernama Miou Aida. Ia pemalu dan ikut klub seni rupa. Orang yang ia sukai adalah Haruki Serizawa, anak klub film yang ramai dan gampang menonjol. Mereka satu sekolah, tetapi berbeda kelas.
+
+Videonya dibuka dengan sebuah buku bersampul merah pudar. Buku itu terbuka, dan kita masuk ke halaman-halamannya, satu kenangan demi satu kenangan.
+
+Kenangan pertama terjadi di lorong sekolah. Haruki sedang merangkul temannya rapat-rapat sambil menyuruhnya diam, karena omongan mereka bisa terdengar orang. Di belakang mereka seorang guru menegur sambil mengangkat kertas. Miou lewat, dan begitulah ia mulai mengenal Haruki, sebagai anak yang dimarahi gara-gara ribut di lorong.
+
+Lalu mereka mulai mengobrol, tentang hal-hal yang tidak penting, sampai teman-teman menggoda. Suatu hari papan tulis penuh coretan hati. Di tengahnya ada gambar payung dengan nama Haruki dan Miou di bawahnya, cara anak sekolah di Jepang menjodoh-jodohkan dua orang. Haruki menghapusnya dan bilang jangan dipikirkan. Miou menunduk dengan pipi merah. Sejak digoda, mereka jadi kikuk satu sama lain.
+
+Adegan terpentingnya terjadi di anak tangga di luar ruangan. Mereka duduk bersebelahan dengan tas di samping. Miou bertanya apakah Haruki punya orang yang ia suka. Haruki menjawab ada, lalu balik bertanya. Miou menjawab ada juga. Haruki cuma bilang, "Oh, begitu." Tidak ada yang bertanya siapa orangnya. Tangan mereka bertumpu di anak tangga yang sama, dekat sekali, tanpa bersentuhan. Di bagian inilah Miou bertanya dalam lagunya, apakah masa depan akan berubah seandainya waktu itu ia punya keberanian sepuluh sentimeter lagi. Serial TV-nya kelak menggambarkan sepuluh sentimeter itu sebagai jarak antara tangan Miou dan tangan Haruki.
+
+Di kamarnya, Miou memeluk bantal dan mengaku kepada dirinya sendiri bahwa ia suka. Ia bahkan menduga Haruki juga menyukainya. Tetap saja ia tidak berani bicara.
+
+Setelah itu lagunya melompat ke masa ketika Miou sudah dewasa. Ia dan Haruki sudah menempuh jalan masing-masing, dan lagu ini tidak menceritakan bagaimana mereka berpisah. Miou hanya bertanya-tanya apakah ia pernah punya tempat, sedikit saja, dalam cerita hidup Haruki. Gambar mereka di anak tangga berubah menjadi halaman buku, dan buku itu ditutup. Miou ingin menguncinya. Namun pertanyaan tentang sepuluh sentimeter tadi terdengar sekali lagi di ujung lagu, jadi rupanya ia belum selesai dengan penyesalan itu.
+
+Di bawah ini video aslinya. Gambarnya hampir tidak bergerak, dan ceritanya berjalan lewat pergantian halaman serta balon percakapan. Liriknya muncul di layar dalam bahasa Jepang.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/0ciRrkoK5PA" title="Video musik Hatsukoi no Ehon dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Hatsukoi no Ehon ("buku bergambar cinta pertama"), kanal resmi HoneyWorks. Tunggu adegan anak tangga, lalu lihat jarak di antara tangan Miou dan tangan Haruki.</figcaption>
+</figure>
+
+Di keterangan video itu, HoneyWorks bertanya kepada penonton apakah mereka punya penyesalan tentang cinta pertama. Mereka menambahkan bahwa indah atau tidak gambarnya, itulah buku bergambar cinta pertamamu. Dari situ judul lagunya jadi jelas. Buku yang ditutup Miou berisi kenangannya tentang Haruki, dan kamu diajak mengingat bukumu sendiri.
+
+Bagiku yang paling menyakitkan adalah obrolan di anak tangga itu. Keduanya sudah mengaku sedang menyukai seseorang. Satu pertanyaan lagi mungkin cukup untuk mengubah semuanya, dan pertanyaan itu tidak pernah keluar.
+
+## Tiga Orang di Balik HoneyWorks
+
+Kisah Miou dibuat oleh tiga orang yang semula berkarya sendiri-sendiri di internet. Gom mengunggah nyanyiannya di Niconico, situs berbagi video Jepang. shito, yang namanya memang ditulis dengan huruf kecil, mengunggah permainan basnya di situs yang sama. Seorang teman mempertemukan mereka. Keduanya cocok, tampil bersama di panggung, dan lama-lama ingin punya lagu sendiri.
+
+Lagu itu perlu suara dan gambar. Untuk suaranya, mereka memakai Vocaloid, perangkat lunak yang bisa bernyanyi setelah diberi nada dan kata-kata. Vocaloid punya beberapa suara dengan nama masing-masing, dan suara yang kamu dengar di *Hatsukoi no Ehon* bernama GUMI. Untuk gambar, Gom menghubungi Yamako, seorang ilustrator yang rajin mengunggah karyanya di internet. Yamako bergabung sekitar Mei 2010, dan jadilah HoneyWorks. Sampai sekarang pembagian kerjanya sama. Gom dan shito menulis lagu, Yamako menggambar.
+
+Waktu itu shito sedang ketagihan [shojo manga](/books/soft-power-jepang-lewat-manga-dan-anime/), komik Jepang yang banyak bercerita tentang cinta remaja, dan gambar Yamako mirip dengan komik semacam itu. Tidak heran kisah Miou terlihat seperti komik yang dinyanyikan, lengkap dengan balon percakapan. Lagunya mereka unggah ke Niconico pada 18 November 2011.
+
+## Lagu Lanjutan Tahun 2017 untuk Miou
+
+Cerita Miou mestinya selesai saat buku itu ditutup. Dalam wawancara tahun 2023, Gom bercerita bahwa *Hatsukoi no Ehon* mula-mula memang lagu sedih tentang jalan yang berpisah. Lama-kelamaan ia dan teman-temannya jadi sayang kepada tokohnya dan ingin Miou dan Haruki bahagia. Dari keinginan itu lahir *Re: Hatsukoi no Ehon*, semacam balasan untuk lagu pertama, yang dirilis pada 6 Desember 2017.
+
+Kali ini penyanyinya manusia. Aki Toyosaki, aktor yang mengisi suara Miou dalam film dan serial animasinya, bernyanyi sebagai Miou. Pada 2014 ia sudah menyanyikan lagu pertama dengan cara yang sama. Cara ini akan sering kamu temui nanti.
+
+Awal lagunya hampir sama, dengan Miou yang mencoba mengingat kapan mereka bertemu. Bedanya, Haruki sekarang ia kenang sebagai orang yang bersinar saat mengejar mimpinya. Miou sudah dewasa, dan kali ini ia berani bilang suka. Buku yang dulu ditutup terbuka lagi, dan halaman berikutnya mereka isi berdua. Di lagu pertama, sepuluh sentimeter itu adalah penyesalan. Di lagu kedua, Miou berterima kasih atas keberanian sepuluh sentimeter itu.
+
+Kamu bisa mendengar *Re: Hatsukoi no Ehon* di bab 9, setelah kisah lengkap tentang bagaimana Miou dan Haruki bertemu lagi. Sebelum sampai ke sana, ada teman Miou yang mengambil jalan sebaliknya. Namanya Natsuki. Ia berani mengucapkan perasaannya, lalu panik dan bilang bahwa itu cuma latihan.
+
+
+<!-- Chapter: 02_pengakuan-yang-disebut-latihan -->
+
+## Pengakuan yang Disebut Latihan
+
+*Kokuhaku Yokou Renshuu* adalah lagu tentang gadis SMA yang menyatakan cinta kepada teman masa kecilnya, lalu buru-buru bilang bahwa itu cuma latihan.
+
+Judulnya berarti "latihan pengakuan cinta". Seperti lagu di bab 1, ini video musik animasi buatan HoneyWorks, diunggah hampir setahun kemudian, dan suara GUMI kembali menjadi penyanyinya. Judul buku ini juga berangkat dari sini. Sebelum acara dimulai, orang biasa mengetuk mikrofon dan berkata "tes, tes, satu dua". Semua yang mendengar tahu bahwa ucapan itu belum dihitung. Gadis dalam lagu ini ingin kalimat "aku suka kamu" diperlakukan seperti itu juga, sebagai tes suara yang boleh dilupakan.
+
+## Natsuki Berbohong kepada Yuu di Pintu Sekolah
+
+Gadis itu Natsuki Enomoto, teman Miou di klub seni rupa. Ia periang, makannya banyak, suka menggambar komik, dan selalu memakai celana olahraga di balik roknya. Rambutnya dikonde tinggi, jadi ia gampang dikenali di video ini. Anak laki-laki yang ia sukai adalah Yuu Setoguchi, ketua klub film tempat Haruki bergabung. Yuu ramah kepada semua orang dan tidak sadar bahwa banyak yang menyukainya. Natsuki dan Yuu berteman sejak kecil. Sekarang mereka duduk di kelas tiga SMA, tahun terakhir sebelum lulus.
+
+Lagunya langsung mulai dengan pengakuan. Di pintu sekolah, di antara loker sepatu, Natsuki memejamkan mata, mukanya merah padam, dan ia bilang bahwa sudah lama ia menyukai Yuu. Yuu berdiri diam. Matanya tertutup rambut, jadi kita tidak bisa membaca wajahnya.
+
+Natsuki tidak tahan dengan diam itu. Sebentar kemudian ia pura-pura bersiul dan bilang bahwa tadi hanya latihan. Ia malah menggoda Yuu, bertanya apakah Yuu sempat kaget dan mengira itu serius. Yuu membalas bahwa kalau begini terus ia bisa jadi serius sungguhan. Natsuki salah tingkah dan mengibas-ngibaskan tangan di belakang punggung Yuu.
+
+Natsuki lalu mengajak Yuu pulang sambil mampir dulu di jalan, seolah tidak ada apa-apa. Namun kebohongannya butuh cerita tambahan. Kalau tadi latihan, harus ada orang lain yang akan menerima pengakuan aslinya. Maka Natsuki berjanji besok akan menyatakan cinta kepada orang yang ia suka, dan meminta Yuu mendukungnya.
+
+Aku paham kenapa kata "latihan" menggoda Natsuki. Pengakuan menunggu jawaban, sedangkan latihan tidak perlu dijawab. Natsuki jadi aman dari penolakan. Sayangnya, dengan kata yang sama ia juga menutup kesempatan Yuu untuk bilang ya.
+
+## Latihan Terakhir Natsuki Keesokan Harinya
+
+Malamnya Natsuki gelisah. Ia berendam di bak mandi sambil menekan kedua pipinya, lalu membenamkan muka sampai mulutnya di bawah air. Di ponsel lipatnya ia mengetik sebuah permintaan untuk besok, tanpa mengisi nama penerimanya. Diam-diam ia berharap Yuu menebak sendiri bahwa latihan itu bohong. Kemudian muncul gambar-gambar masa kecilnya, disusun seperti lembar komik. Natsuki kecil belajar meniup suling, Natsuki memakai seragam SMP, lalu Natsuki yang sekarang berdiri lagi di pintu sekolah tadi. Ia berteman dengan Yuu selama masa itu, dan semuanya ia pertaruhkan dengan satu kalimat.
+
+Paginya, ramalan bintang di TV menyebut bintangnya paling beruntung hari itu dan menyarankan sebuah gantungan kecil sebagai pembawa untung. Biasanya Natsuki tidak peduli pada ramalan. Hari ini tangannya penuh dengan gantungan semacam itu. Ia juga memakai lipstik dan merapikan rambut.
+
+Di sekolah ia menahan lengan Yuu dan minta latihan satu kali lagi, yang terakhir. Ia mengucapkan kata suka berulang-ulang. Yuu tersenyum dan memberinya semangat untuk menghadapi orang yang ia suka.
+
+Saat itulah Natsuki berhenti pura-pura. Dengan mata terpejam dan suara gemetar, ia minta maaf karena sudah berbohong dan mengaku bahwa sejak dulu orang yang ia sukai adalah Yuu. Yuu tertawa lebar dan menjawab bahwa perasaannya sama.
+
+Lagunya ditutup dengan mereka berboncengan sepeda di bawah langit jingga. Natsuki bertanya-tanya apakah Yuu bisa mendengar degup jantungnya, lalu ia malah ingin Yuu mendengarnya. Seluruh kebohongannya hanya berumur satu malam. Dalam lagu, novel, dan film sesudahnya, mereka memang menjadi pasangan. Film animasinya, yang akan kita bahas di bab 7, memperpanjang kebohongan itu dan melibatkan teman seangkatan yang juga menyukai Natsuki.
+
+Sekarang kamu bisa menontonnya sendiri, selama dua menit empat puluh detik, dari pengakuan pertama sampai mereka pulang naik sepeda.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/YNkL6A1WRY8" title="Video musik Kokuhaku Yokou Renshuu dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Kokuhaku Yokou Renshuu ("latihan pengakuan cinta"), kanal resmi HoneyWorks. Lihat warnanya, yang hilang ketika Natsuki mulai berbohong dan kembali ketika ia akhirnya jujur.</figcaption>
+</figure>
+
+Warna itu mudah terlewat pada tontonan pertama. Pengakuan pertama digambar dengan warna jingga yang hangat. Begitu Natsuki menyebut kata latihan, gambarnya menjadi hampir hitam putih, terus begitu sepanjang malam dan pagi. Warnanya baru kembali di pengakuan kedua. Sejak awal video ini sudah memberi tahu mana ucapan Natsuki yang benar.
+
+## Penonton Niconico Ikut Menyatakan Cinta
+
+*Kokuhaku Yokou Renshuu* diunggah ke situs video Niconico pada 27 Oktober 2012. shito, salah satu penulis lagu HoneyWorks, membuat lagu dan liriknya. Yamako membuat gambarnya. Waktu itu mereka mengejar target satu lagu baru setiap bulan supaya makin banyak orang mengenal karya mereka. Ketika ditanya lagu mana yang paling berkesan, shito memilih yang ini, dan yang ia ceritakan adalah komentar penontonnya. Mereka ingin tahu lanjutan kisah itu dan meminta versi dari sisi anak laki-lakinya.
+
+Sebagian penonton melangkah lebih jauh. Di Niconico, orang biasa mengunggah video "mencoba menyanyikan" atau "mencoba menarikan" lagu kesukaan mereka, dan video seperti itu bermunculan untuk lagu ini. Lalu ada jenis baru yang ikut ramai, yaitu "mencoba menyatakan cinta". Setahun setelah lagunya terbit, pengelola Niconico menyebutnya lagu yang mewakili HoneyWorks. Aku suka bagian ini. Lagu tentang gadis yang takut jujur malah diikuti orang-orang yang mencoba menyatakan cinta.
+
+## Arti Tes, Tes, Satu Dua pada Judul Buku
+
+Sekarang kita kembali ke judul buku ini. Di dalam lagu Natsuki tidak ada mikrofon. Adegan berikut ini murni gambaranku sendiri.
+
+Aku membayangkan Natsuki berdiri di panggung aula sekolah yang masih sepi. Ia mengetuk mikrofon, berkata "tes, tes, satu dua", lalu kelepasan menambahkan "aku suka kamu". Ia mengira mikrofonnya belum menyala. Padahal suaranya sudah keluar dari pengeras, dan di salah satu kursi ada Yuu yang mendengar semuanya. Natsuki boleh saja menyebutnya tes suara. Kalimatnya sudah telanjur sampai.
+
+Kembali ke cerita aslinya, Yuu mendengar pengakuan itu dan percaya bahwa itu cuma latihan. Apa yang ia pikirkan selama satu malam itu? HoneyWorks menjawabnya dengan satu lagu lagi, kali ini dari sisi Yuu.
+
+
+<!-- Chapter: 03_satu-kejadian-dari-dua-sisi -->
+
+## Satu Kejadian dari Dua Sisi
+
+Bab ini bercerita tentang dua anak laki-laki SMA, Yuu dan Sota, yang sama-sama salah menebak isi hati gadis yang mereka sukai.
+
+Yuu adalah teman masa kecil Natsuki, orang yang mendengar pengakuan cinta lalu diberi tahu bahwa itu cuma latihan. HoneyWorks membuatkannya lagu sendiri, lengkap dengan video musik animasi yang sederhana. Kejadiannya sama, dan kali ini kamu melihatnya dari tempat Yuu berdiri. Sesudah itu mereka memakai cara yang sama untuk dua murid lain, Sota Mochizuki dan Akari Hayasaka. Sota bercerita di satu lagu, lalu Akari menceritakan kejadian yang sama di lagu berikutnya.
+
+## Yuu Mengira Natsuki Menyukai Orang Lain
+
+Yuu Setoguchi dan Natsuki Enomoto berteman sejak kecil dan sekarang sama-sama duduk di kelas tiga SMA. Di pintu sekolah, dalam cahaya jingga, Natsuki tiba-tiba bilang bahwa ia suka kepada Yuu. Wajah Yuu memerah. Ia sendiri sudah lama menyukai Natsuki, dan ia cemas detak jantungnya terdengar. Lalu Natsuki bersiul-siul dan berkata bahwa yang barusan hanya latihan.
+
+Yuu percaya. Kalau itu latihan, pikirnya, berarti ada orang lain yang akan menerima pengakuan aslinya. Ia tidak berani bertanya siapa orangnya. Ia malah menggoda Natsuki, bilang bahwa kalau begini ia bisa saja menganggapnya serius, sampai Natsuki merengut dengan wajah merah. Yuu minta maaf, lalu mereka pulang bersama dan sempat membahas mau mampir makan ramen.
+
+Malamnya ia duduk di kamar sambil memandangi ponsel. Besok ia akan tahu siapa yang disukai Natsuki. Ia ingin tahu, dan ia juga tidak mau mendengarnya.
+
+Keesokan harinya Natsuki meminta satu latihan terakhir. Yuu memasang senyum terbaiknya dan bilang bahwa ia mendukung Natsuki. Baru sesudah itu Natsuki minta maaf karena sudah berbohong. Dengan suara gemetar ia mengaku bahwa orang yang ia sukai sejak lama adalah Yuu. Yuu tertawa, lalu berusaha terdengar tenang waktu menjawab bahwa ia merasakan hal yang sama. Saingan yang ia takuti sejak kemarin ternyata dirinya sendiri.
+
+Judul lagu Yuu adalah *Kokuhaku Yokou Renshuu -another story-* ("latihan pengakuan cinta, cerita yang lain"). Videonya memakai cara yang sama dengan video Natsuki, pucat selama kebohongan berlangsung dan berwarna ketika Natsuki jujur. Gambar penutupnya juga sama. Keduanya pulang naik satu sepeda di bawah langit senja.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/yzAw3E4UIJ4" title="Video musik Kokuhaku Yokou Renshuu -another story- dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Kokuhaku Yokou Renshuu -another story- ("latihan pengakuan cinta, cerita yang lain"), kanal resmi HoneyWorks. Lihat wajah Yuu saat ia menyemangati Natsuki, lalu saat warna kembali ke layar.</figcaption>
+</figure>
+
+Di awal lagu Yuu takut detak jantungnya terdengar. Di akhir lagu, dengan Natsuki di boncengan sepedanya, ia malah ingin Natsuki mendengarnya. Kalau sekarang kamu kembali ke lagu Natsuki, kamu tahu seberapa besar usaha di balik senyum Yuu.
+
+## Penonton Meminta Versi Yuu
+
+Lagu Yuu diunggah pada 17 November 2012, tiga minggu setelah lagu Natsuki. Penonton yang meminta versi anak laki-laki di kolom komentar jadi tidak perlu menunggu lama. shito menulis liriknya bersama Gom, rekannya di HoneyWorks. Penyanyinya Kagamine Len, suara anak laki-laki dalam Vocaloid, perangkat lunak yang juga punya suara GUMI.
+
+Beberapa bulan kemudian mereka mengulang cara itu dengan dua tokoh baru, dan kali ini si anak laki-laki yang bernyanyi lebih dulu.
+
+## Sota Cemburu karena Akari
+
+Sota diam-diam menyukai Akari, teman sekelasnya, sejak upacara penerimaan murid baru. Akari disukai banyak anak laki-laki, padahal ia pemalu di depan orang yang belum akrab. Sota belum pernah berani menyapanya.
+
+Suatu hari di kelas, Akari mengobrol dengan dua temannya tentang orang yang disukai. Sota duduk tidak jauh dari sana dengan syal bergaris menutupi mulutnya. Ia tidak mau mendengar, tetapi ia tetap menyimak, dan ia makin kesal. Dalam bayangannya, Akari pasti sedang menyukai seseorang. Yuu masih sanggup menyemangati Natsuki. Sota tidak bisa. Ia berharap cinta Akari gagal, bahkan berharap orang yang disukai Akari ternyata menyukai gadis lain, lalu merasa dirinya jahat.
+
+Suatu pagi ia akhirnya berani menyapa. Setelah mengucapkan selamat pagi, ia memberi tahu bahwa rambut Akari masih berantakan bekas tidur. Akari tersipu, menempelkan telunjuk ke bibir, dan memintanya merahasiakan itu. Sejak saat itu hari-hari Sota terasa melayang, dan ia makin ingin Akari hanya untuk dirinya.
+
+Maka ia berlari menyusuri koridor sekolah dan menemukan Akari di depan ruang kelas. Ia minta bertemu sepulang sekolah, pukul empat lewat sepuluh, di kelas itu. Akari mengangguk. Lima menit sebelum waktunya, Sota meringkuk dengan tangan terkepal di dada. Kalau mereka jadian, janjinya dalam hati, ia akan membuat Akari tertawa setiap hari. Di depan pintu kelas ia menguatkan diri, dan muncullah pertanyaannya, "Tidak bisakah aku saja?" Maksudnya, tidak bisakah Akari memilih dia saja.
+
+Layar berubah putih, hanya berisi pertanyaan itu, dan lagunya selesai tanpa jawaban. Judulnya *Yakimochi no Kotae*, artinya "jawaban atas rasa cemburu", dinyanyikan GUMI dan diunggah pada 14 Maret 2013.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/-b8h94sHfuQ" title="Video musik Yakimochi no Kotae dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Yakimochi no Kotae ("jawaban atas rasa cemburu"), kanal resmi HoneyWorks. Setelah judulnya lewat, gambarnya pucat, dan warnanya baru kembali ketika Sota menemukan Akari di depan ruang kelas.</figcaption>
+</figure>
+
+## Akari Belum Pernah Jatuh Cinta
+
+Kurang dari sebulan kemudian, pada 9 April 2013, giliran Akari. *Yakimochi no Kotae -another story-* dinyanyikan Hatsune Miku, suara Vocaloid yang lain, dan memutar ulang kelas, pagi, serta janji bertemu yang sama.
+
+Ternyata orang yang dicemburui Sota tidak ada. Waktu teman-temannya membicarakan cinta, Akari merasa itu urusan orang lain, walaupun ia penasaran dan ikut berdebar. Ia pernah senang membayangkan jatuh cinta, tetapi belum pernah benar-benar menyukai siapa pun. Kalau suatu hari punya pacar, ia ingin pulang sekolah sambil bergandengan tangan. Itu saja, dan ia malu sendiri memikirkannya.
+
+Sapaan pagi itu pun terasa lain baginya. Seorang anak laki-laki di kelasnya mengajaknya bicara untuk pertama kali, dan ia kaget. Ketika Sota mengajaknya bertemu sepulang sekolah, itu baru percakapan mereka yang kedua. Jantung Akari berdebar, ia tidak sanggup menatap wajah Sota, dan ia bingung kenapa. Kalau nanti itu pengakuan cinta, apa yang harus ia jawab? Lagunya berhenti di sana, saat Sota mulai memenuhi pikirannya.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/Qlkezcz3tt4" title="Video musik Yakimochi no Kotae -another story- dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Yakimochi no Kotae -another story- ("jawaban atas rasa cemburu, cerita yang lain"), kanal resmi HoneyWorks. Banyak adegannya sama dengan video Sota, dan yang berganti adalah siapa yang bercerita.</figcaption>
+</figure>
+
+## Jawaban Akari untuk Sota
+
+Kedua lagu itu selesai sebelum Akari menjawab. Jawabannya ada di novel tahun 2014 yang juga berjudul *Yakimochi no Kotae*. Di luar dugaan Sota, Akari menerimanya. Masalahnya, Akari sendiri belum tahu seperti apa rasanya jatuh cinta, jadi Sota masih harus menunggu sampai Akari benar-benar menyukainya.
+
+Pertanyaan Sota juga dipakai lagi. Bunyi aslinya, *Boku ja Dame desu ka?* ("tidak bisakah aku saja?"), menjadi judul album HoneyWorks pada November 2014. Di album itu lagu-lagunya dinyanyikan para pengisi suara, yaitu aktor yang bernyanyi sebagai tokohnya. Lagu Sota ditaruh paling depan dan lagu Akari paling belakang, sehingga album itu dibuka dengan pertanyaan Sota.
+
+Video Sota masih menyimpan satu gambar setelah pertanyaannya hilang dari layar. Enam murid berdesakan untuk difoto di bawah langit biru. Sota dan Akari ada di tengah, dan di dekat mereka ada Natsuki dengan konde tingginya, serta Yuu. Dua yang lain adalah Miou dan Haruki dari lagu pertama. Keenamnya ternyata satu sekolah, dan di masa SMA ini jalan Miou dan Haruki belum berpisah.
+
+
+<!-- Chapter: 04_tokoh-yang-disusun-belakangan -->
+
+## Tiga Pasangan yang Ternyata Satu Sekolah
+
+Enam murid berfoto bersama di akhir video Sota, padahal mereka berasal dari tiga lagu yang masing-masing menceritakan pasangan berbeda.
+
+Ketiga lagu itu sudah kamu temui. Ada *Hatsukoi no Ehon* ("buku bergambar cinta pertama") tentang Miou dan Haruki, *Kokuhaku Yokou Renshuu* ("latihan pengakuan cinta") tentang Natsuki dan Yuu, serta *Yakimochi no Kotae* ("jawaban atas rasa cemburu") tentang Sota dan Akari. Dua lagu pertama mulanya cerita yang terpisah. Di video lagu ketiga, tokoh-tokohnya sudah berada di sekolah yang sama, yang dalam seri ini bernama SMA Sakuragaoka. Di sekolah inilah sebagian besar cerita berikutnya berlangsung.
+
+## Enam Murid SMA Sakuragaoka
+
+Keenamnya duduk di kelas tiga, dan yang mengikat mereka adalah dua klub sekolah. Ketiga gadis ikut klub seni rupa. Ketiga anak laki-laki ikut klub film.
+
+| Tokoh | Klub | Lagu asalnya |
+|---|---|---|
+| Natsuki Enomoto | Seni rupa | *Kokuhaku Yokou Renshuu* |
+| Akari Hayasaka | Seni rupa, ketua | *Yakimochi no Kotae* |
+| Miou Aida | Seni rupa, wakil ketua | *Hatsukoi no Ehon* |
+| Yuu Setoguchi | Film, ketua | *Kokuhaku Yokou Renshuu* |
+| Sota Mochizuki | Film, wakil ketua | *Yakimochi no Kotae* |
+| Haruki Serizawa | Film, sutradara | *Hatsukoi no Ehon* |
+
+Jadi Natsuki, Akari, dan Miou bertemu di ruang seni rupa, sedangkan Yuu, Sota, dan Haruki membuat film bersama. Ada juga ikatan yang lebih lama. Natsuki sudah berteman dengan ketiga anak laki-laki itu sejak kecil. Miou yang pemalu jarang mengobrol dengan anak laki-laki, kecuali dengan Haruki, teman pulangnya.
+
+Dengan daftar ini, coba putar lagi video Sota di bab 3. Dua gadis yang mengobrol tentang cinta bersama Akari adalah Natsuki, yang gampang dikenali dari kondenya, dan Miou, yang berdiri di seberangnya. Ketika Sota terkapar di lapangan olahraga dengan hidung berdarah, dua teman yang memapahnya adalah Yuu dan Haruki. Setiap lagu tetap punya pasangannya sendiri, sementara tokoh dari lagu lain ikut lewat sebagai teman.
+
+## Tiga Pasangan Menonton Kembang Api
+
+Dua tahun setelah lagu Sota, pada Juli 2015, ketiga pasangan mendapat satu lagu bersama. Judulnya *Tokyo Summer Session* ("sesi musim panas di Tokyo"), dan isinya obrolan mereka di sekitar pesta kembang api.
+
+Natsuki memancing Yuu dengan bilang bahwa minggu depan ada pesta kembang api. Yuu mengeluh tidak suka keramaian. Natsuki kesal dan mengancam akan mengajak orang lain, dan Yuu buru-buru berubah pikiran. Pada malam pestanya Natsuki merajuk lagi karena Yuu tidak sadar ada yang berbeda dari dirinya. Yuu menebak bahwa berat badannya naik. Padahal Natsuki baru memotong rambutnya lima belas sentimeter.
+
+Sota menyodorkan minumannya kepada Akari yang kehausan, lalu keduanya salah tingkah karena sadar akan minum dari kaleng yang sama. Akari membalas dengan kue kering buatan sendiri. Miou dan Haruki paling banyak diam. Mereka berjalan berdampingan dengan tangan yang hampir bersentuhan, dan masing-masing menyembunyikan tangannya, sampai Miou memberanikan diri menarik ujung lengan baju Haruki. Ketika kembang api meledak di langit, Sota menggenggam tangan Akari dan Akari membalas genggamannya.
+
+Video berikut digambar oleh tujuh ilustrator, termasuk Yamako dari HoneyWorks, jadi wajah tokohnya sedikit berubah dari adegan ke adegan. Dalam video ini yang bernyanyi GUMI dan flower, dua suara Vocaloid, perangkat lunak penyanyi yang kita temui di bab 1. Pada hari video ini diunggah, HoneyWorks juga mengunggah versi yang dinyanyikan dua penyanyi manusia.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/q0T7Ex7MkLM" title="Video musik Tokyo Summer Session dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Tokyo Summer Session ("sesi musim panas di Tokyo"), kanal resmi HoneyWorks. Kenali Natsuki dari kondenya, yang masih ada walaupun rambutnya sudah dipotong, Akari dari rambut ungunya, dan Miou dari baju putihnya yang bermotif bulat, lalu tunggu gambar terakhir saat keenamnya berdiri bersama.</figcaption>
+</figure>
+
+Lagu seperti ini lebih lucu kalau kamu sudah tahu siapa mereka. Orang yang pernah mendengar Yuu berpura-pura tenang akan tersenyum melihatnya gugup dimarahi Natsuki.
+
+## Penonton Ingin Para Tokohnya Bertemu
+
+Mari mundur ke awal. Gagasan mempertemukan tokoh datang dari kolom komentar. Penonton lagu Natsuki meminta kelanjutan ceritanya, dan menurut shito, salah satu dari dua komponis HoneyWorks, permintaan itulah yang memunculkan ide agar tokoh dari video yang berbeda bisa saling mengenal.
+
+Menurutku, sejak itu pekerjaan mereka bertambah. Selama sebuah lagu berdiri sendiri, dua orang dan satu perasaan sudah cukup. Begitu tokohnya berteman, harus jelas siapa ikut klub apa dan siapa kenal dengan siapa. Keterangan semacam itu mulai mereka susun pada 2013, sekitar dua tahun setelah lagu pertama.
+
+## Buku Gratis tentang Para Tokoh
+
+Hasilnya dibagikan sebagai buku tipis. Pada 12 Agustus 2013, di Comic Market, bazar besar di Tokyo untuk komik buatan penggemar dan kelompok kecil, pengunjung bisa mengambil buku 32 halaman dari HoneyWorks tanpa membayar. Isinya keterangan tentang para tokoh dan komik pendek baru untuk ketiga lagu.
+
+Buku itu diberi judul *Kokuhaku Yokou Renshuu* volume 0, meminjam judul lagu Natsuki. Miou, Natsuki, dan Akari, yang lagunya terpisah-pisah, kini berada dalam satu jilid. Setengah tahun kemudian judul yang sama muncul lagi di sampul sebuah novel.
+
+## Cara Yamako Menggambar Pengakuan Cinta
+
+Keterangan tertulis belum cukup, sebab tokohnya juga harus dikenali dari wajah dan geraknya. Itu bagian Yamako, ilustrator HoneyWorks. Gom dan shito menetapkan hubungan antartokoh ketika menulis lagu, dan bagi shito, Yamako yang kemudian mengembangkan hubungan itu.
+
+Untuk sebuah video, ketiganya berkumpul, membahas arti liriknya, lalu merancang gambar untuk setiap bagian lagu. Kadang Gom dan shito berpose di depan Yamako supaya ia bisa menggambar sikap tubuhnya. Jadi, di balik gerak anak SMA yang sedang jatuh cinta kadang ada seorang komponis yang berpose.
+
+Adegan yang paling ia utamakan adalah pengakuan cinta. Suasananya selalu tegang, kata Yamako pada 2020, seolah detak jantung tokohnya ikut terdengar. Ketegangan serupa bisa kamu lihat pada Sota yang meringkuk dengan tangan terkepal, lima menit sebelum menemui Akari.
+
+## Adik Yuu dan Adik Natsuki Ikut Masuk
+
+Setelah sekolahnya ada, tokoh baru lebih mudah diperkenalkan lewat tokoh lama. Yuu punya adik perempuan bernama Hina. Natsuki punya adik laki-laki bernama Kotaro. Di angkatan Natsuki ada Koyuki Ayase, anak laki-laki pendiam yang senang membicarakan manga dengannya. Ketiganya nanti mendapat lagu dan cerita sendiri. Hina akan menyukai Koyuki, Koyuki menyukai Natsuki, dan Kotaro menyukai Hina.
+
+shito ingin orang yang selesai mendengarkan satu lagu HoneyWorks merasa seperti habis membaca satu jilid shojo manga, komik cinta remaja. Lalu datang tawaran untuk membuat novel sungguhan. Enam murid SMA Sakuragaoka pun berpindah ke halaman buku, dan judulnya kembali *Kokuhaku Yokou Renshuu*.
+
+
+<!-- Chapter: 05_lagu-yang-menjadi-novel -->
+
+## Lagu yang Menjadi Novel
+
+Novel *Kokuhaku Yokou Renshuu* menceritakan lagi pengakuan Natsuki kepada Yuu, kali ini dalam 264 halaman dan bersama teman-temannya.
+
+Judulnya sama dengan judul lagunya, yang berarti "latihan pengakuan cinta". Buku saku ini terbit di Jepang pada 1 Februari 2014. Penulisnya seorang novelis bernama Toko Fujitani, yang mengembangkan ide HoneyWorks, dan Yamako membuat gambarnya. Lagunya hanya punya beberapa menit, cukup untuk Natsuki dan Yuu. Novelnya punya ruang untuk tokoh dari dua lagu lain, yaitu Sota dan Akari dari *Yakimochi no Kotae* ("jawaban atas rasa cemburu") serta Haruki dan Miou dari *Hatsukoi no Ehon* ("buku bergambar cinta pertama"). Keenamnya duduk di tahun terakhir SMA yang sama. Aku akan menceritakan kisah Natsuki di dalamnya sampai akhir.
+
+## Natsuki Mengaku di Depan Loker Sepatu
+
+Ceritanya dimulai dari surat cinta di loker sepatu Yuu Setoguchi. Pengirimnya seorang adik kelas, dan Yuu menolaknya karena ujian masuk kuliah sudah dekat. Natsuki Enomoto, teman masa kecil yang tinggal di sebelah rumahnya, lega mendengar kabar itu. Lalu ia melihat wajah Yuu memerah saat bercerita. Selama ini ia mengira Yuu tidak tertarik pada urusan cinta. Kalau ada surat lagi, belum tentu jawabannya sama.
+
+Sore itu juga, di depan loker sepatu dekat pintu sekolah yang sudah sepi, Natsuki berkata bahwa ia sudah lama menyukai Yuu. Yuu terpaku dengan wajah merah. Natsuki panik, lalu bilang bahwa yang barusan cuma latihan. Yuu percaya. Ia menepuk dahi Natsuki, bertanya siapa orang yang sebenarnya dituju, dan bersedia menjadi teman latihan asalkan ditraktir ramen.
+
+Di dalam lagu, kebohongan itu berakhir keesokan harinya. Di novel, Natsuki meneruskannya. Setiap kali mereka berpisah, ucapan "sampai besok" ia ganti dengan "aku suka kamu", dan Yuu menerimanya sebagai latihan. Yuu, yang sebenarnya juga menyukai Natsuki, makin yakin bahwa Natsuki menyukai laki-laki lain.
+
+## Akari Melukis untuk Film Haruki
+
+Haruki Serizawa dan Sota Mochizuki juga teman masa kecil Natsuki. Bersama Yuu, mereka menjalankan klub film di sekolah. Natsuki sendiri ikut klub seni rupa dengan dua sahabatnya, Miou Aida dan Akari Hayasaka. Kedua klub itu bertemu karena Haruki, sang sutradara, ingin membuat film kelulusan tentang gadis yang lukisannya berubah setelah ia jatuh cinta. Ia butuh orang yang bisa melukis.
+
+Haruki meminta ketiga gadis itu menyebutkan warna cinta. Natsuki menjawab merah muda. Miou memilih biru dan hitam, sebab cinta bisa terasa pahit. Akari menjawab emas, karena warnanya indah dan menyilaukan, tetapi bisa kusam kalau terlalu lama dibiarkan. Haruki girang, sebab ia merasa bertemu orang yang berpikir seperti dirinya.
+
+Lalu ia melihat karya mereka satu per satu. Ia memuji gambar Natsuki dan mengacak rambutnya sambil bercanda. Yuu melihat itu dan bergumam, ternyata Haruki orangnya. Mulai saat itu ia mengira Haruki yang ditunggu Natsuki. Kepada Miou, yang hampir setiap hari pulang bersamanya, Haruki malah berkata bahwa gambarnya kaku. Miou tetap tersenyum dan menyembunyikan tangannya yang gemetar. Akari akhirnya terpilih. Dalam satu pertemuan klub, tokoh dari tiga lagu itu sudah saling melukai tanpa sengaja.
+
+## Koyuki Mengajak Natsuki Pergi
+
+Pada libur musim panas, Natsuki pergi dengan Koyuki Ayase, anak laki-laki seangkatannya yang sering bertukar manga dengannya. Koyuki mengajaknya ke acara tanda tangan seorang komikus. Natsuki menganggapnya jalan-jalan biasa antara dua teman. Di taman dekat rumah, Koyuki tiba-tiba memeluknya dan mulai berkata bahwa ia tidak akan membuat Natsuki sedih seperti yang dilakukan Yuu. Kalimatnya terpotong. Yuu sudah berdiri di belakang mereka.
+
+Kedua anak laki-laki itu beradu mulut, Natsuki menangis, dan Yuu membawanya pulang. Sejak hari itu latihan mereka berhenti. Mengobrol pun terasa kaku.
+
+Koyuki punya lagunya sendiri, *Kokuhaku Rival Sengen* ("deklarasi saingan cinta"), yang diunggah pada 14 Februari 2014, hampir dua minggu setelah novelnya terbit. Penyanyinya masih GUMI, perangkat lunak yang juga menyanyikan lagu Natsuki. Videonya menceritakan bagaimana Koyuki mulai menyukai Natsuki. Mula-mula ia anak berkacamata yang diejek karena mirip anak perempuan. Natsuki, dengan konde tingginya, menyapanya untuk berterima kasih soal manga. Koyuki jatuh hati, memotong rambutnya di salon, dan melepas kacamatanya, walaupun ia tahu peluangnya nol.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/9zlh7h76tK8" title="Video musik Kokuhaku Rival Sengen dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><em>Kokuhaku Rival Sengen</em> ("deklarasi saingan cinta"), kanal resmi HoneyWorks. Menjelang akhir, lihat Natsuki mengaku di pintu sekolah, adegan yang sama dengan video lagunya sendiri.</figcaption>
+</figure>
+
+Pada bagian penutup, Koyuki mengangkat kedua tangan dan berseru. Ia sudah kalah, dan ia menyemangati Natsuki dan Yuu.
+
+## Latihan Haruki yang Disangka Sungguhan
+
+Pada musim gugur, Haruki memergoki Natsuki duduk di kursi Yuu di kelas yang kosong. Dalam obrolan itu Haruki mengaku bahwa ia juga menyukai seseorang. Katanya ia mau menyelesaikan filmnya dulu, tetapi Natsuki merasa ada yang ia sembunyikan. Siapa orangnya, kita akan tahu di bab 9. Natsuki menawarkan diri menjadi teman latihannya. Haruki berdiri di depannya dengan wajah merah dan mengucapkan pengakuannya. Tepat setelah itu pintu kelas berbunyi. Mereka mengira itu angin.
+
+Sota ada di balik pintu. Ia berlari ke ruang klub dan memberi tahu Yuu bahwa Haruki baru saja menyatakan cinta kepada Natsuki. Yuu marah, lalu memilih menjauh dari Natsuki. Kebohongan Natsuki di depan loker kini berbalik kepadanya. Dulu pengakuan sungguhan disebut latihan, dan sekarang sebuah latihan dianggap sungguhan.
+
+Keesokan harinya keluar hasil lomba seni rupa yang juga diikuti Natsuki. Akari meraih hadiah utama, Miou mendapat penghargaan, dan nama Natsuki tidak ada. Natsuki lari dari sekolah. Akari menyusulnya dan bertanya kapan ia akan mengaku kepada Yuu, dan mengapa ia pergi dengan Koyuki. Mereka bertengkar sampai Akari menangis, lalu berpelukan di pinggir jalan.
+
+## Natsuki Mengaku Tanpa Alasan Latihan
+
+Kekalahan itu membuat Natsuki bertanya apa yang sungguh ingin ia kerjakan. Jawabannya menggambar manga. Ia berjanji akan mengaku kepada Yuu begitu satu manganya selesai, dan pada akhir Oktober manga itu rampung. Sepulang sekolah ia menyerahkannya kepada Yuu di ruang kelas. Yuu berkata, kalau ini pun latihan, ia tidak mau membacanya.
+
+Mereka hampir berpisah dalam keadaan marah. Natsuki menahan pergelangan tangan Yuu dan berkata kepada punggungnya bahwa semua latihan itu bohong, dan bahwa orang yang ia sukai adalah Yuu. Yuu berbalik dengan wajah antara tertawa dan menangis, lalu memeluknya. Hari itu mereka bergandengan tangan sebagai sepasang kekasih.
+
+Masih ada yang ditunggu Natsuki. Pada bagian penutup, Natsuki datang ke kamar Yuu dan menarik selimutnya. Sejak mereka berpacaran, Yuu hanya pernah bilang bahwa perasaannya sama. Kata "suka" belum pernah keluar dari mulutnya. Yuu akhirnya mengucapkannya. Ia juga bercerita mengapa dulu diam saja. Ia mengira Natsuki menyukai orang lain. Lagi pula, Haruki pandai membuat film, Sota pandai menulis naskah, dan ia merasa tidak bisa apa-apa. Di lagunya yang kita dengar di bab 3, Yuu menutupi perasaannya dengan senyum. Novel ini memberi tahu kita rasa minder di balik senyum itu.
+
+## Novel Berikutnya tentang Akari dan Miou
+
+HoneyWorks tidak menulis novelnya sendiri. Gom dan shito, dua komponisnya, mengawasi cerita, dan penulis profesional mengerjakan kalimatnya. Fujitani memulai, lalu Mari Kousaka ikut menulis sejak jilid kelima pada 2016.
+
+Dua jilid berikutnya berpindah ke pasangan lain. Jilid kedua adalah *Yakimochi no Kotae*, novel yang kusebut di bab 3, tempat Akari menjawab pertanyaan Sota. Jilid ketiga mengikuti Miou, yang setiap hari pulang bersama Haruki dan menyimpan perasaannya. Di sana latihan Haruki di depan Natsuki muncul lagi, sekarang dari sisi Miou, yang menyukai Haruki.
+
+Banyak pembacanya lebih muda daripada para tokohnya. Surat kabar Mainichi dan perhimpunan perpustakaan sekolah Jepang setiap tahun menanyai murid tentang buku yang mereka baca. Dalam survei 2019, seri ini masuk daftar buku yang paling banyak dibaca murid perempuan selama bulan Mei, di setiap tingkat dari kelas satu SMP sampai kelas satu SMA. Pada Desember 2021, penerbitnya, KADOKAWA, menyebut seri ini dan judul-judul terkaitnya sudah melewati 3 juta eksemplar.
+
+Para pembaca itu bisa mengikuti Natsuki dari loker sepatu sampai kamar Yuu tanpa pernah mendengar suaranya. Suara itu sebenarnya sudah disiapkan. Beberapa minggu sebelum novel pertama terbit, HoneyWorks mengumumkan siapa yang akan berbicara sebagai Natsuki.
+
+
+<!-- Chapter: 06_ketika-tokohnya-punya-suara -->
+
+## Ketika Tokohnya Punya Suara
+
+Pada akhir 2013, HoneyWorks mengumumkan enam aktor yang akan mengisi suara Natsuki, Yuu, Sota, Akari, Haruki, dan Miou.
+
+Aktor semacam ini disebut pengisi suara. Pekerjaannya memerankan tokoh dengan suara saja, misalnya dalam film animasi. Bagi HoneyWorks, kedatangan mereka mengubah banyak hal. Sebelumnya lagu-lagu para tokoh ini kebanyakan dinyanyikan Vocaloid, program komputer yang menyanyikan nada dan kata yang diketik pembuat lagunya. GUMI, misalnya, menyanyikan lagu Natsuki, lalu menyanyikan lagu Sota juga. Dengan pengisi suara, setiap tokoh punya suara yang hanya miliknya. Vocaloid juga masih dipakai. *Tokyo Summer Session* di bab 4, misalnya, terbit dalam versi Vocaloid dan versi penyanyi manusia.
+
+## Penggemar Mengisi Suara Natsuki dan Yuu
+
+Para aktor itu mula-mula diminta berbicara. Album pertama HoneyWorks di perusahaan rekaman besar, *Zutto Mae kara Suki deshita* ("sudah lama aku menyukaimu"), terbit pada 29 Januari 2014. Semua lagunya masih dinyanyikan Vocaloid. Edisi terbatasnya membawa bonus DVD berisi cerita pendek animasi dari tiga lagu yang sudah kamu kenal, dan di sanalah tokohnya bercakap-cakap.
+
+Pembagian perannya mengikuti tiga pasangan. Haruka Tomatsu menjadi Natsuki dan Hiroshi Kamiya menjadi Yuu. Yuki Kaji menjadi Sota, yang cemburu, dan Kana Asumi menjadi Akari. Kenichi Suzumura menjadi Haruki, sedangkan Aki Toyosaki menjadi Miou, pasangan dari *Hatsukoi no Ehon*.
+
+Sebelum albumnya terbit, HoneyWorks memasang potongan cerita Natsuki di Niconico, situs video tempat lagu-lagu mereka pertama kali diunggah. Penggemar diajak mengisi sendiri suara pada adegan pengakuannya. Lebih dari 700 video masuk, dan semuanya diputar sekitar 3 juta kali. Karya terbaiknya disiarkan sebagai iklan televisi. Aku senang membayangkan ratusan orang bergantian mengucapkan pengakuan Natsuki ke mikrofon masing-masing. Mereka benar-benar sedang berlatih mengaku cinta.
+
+## Natsuki Bernyanyi dengan Suara Haruka Tomatsu
+
+Sepuluh bulan kemudian para aktor itu bernyanyi. Album kedua, *Boku ja Dame desu ka?* ("tidak bisakah aku saja?"), terbit pada 26 November 2014 dan mengambil judulnya dari pertanyaan Sota kepada Akari. Isinya lagu tokoh, artinya lagu yang dinyanyikan aktor sambil tetap menjadi tokohnya. Kaji menyanyikan rasa cemburu Sota di lagu pembuka, dan Asumi membawakan sisi Akari di lagu penutup. Di antara keduanya, Tomatsu menyanyikan pengakuan Natsuki, dan Kamiya menyanyikan kejadian yang sama dari sisi Yuu. Album itu juga memuat drama suara pendek, yaitu cerita yang hanya bisa didengar. Para anak laki-laki mengobrol sepulang sekolah, lalu giliran para gadis.
+
+Di bawah ini kamu bisa mendengar Tomatsu bernyanyi sebagai Natsuki. Lagunya *Kokuhaku Yokou Renshuu* ("latihan pengakuan cinta"), lagu yang sama dengan yang dinyanyikan GUMI, dan gambarnya pun sama. Natsuki berdiri di pintu sekolah dengan wajah merah, mengaku kepada Yuu, lalu menyebutnya latihan. Malamnya ia menutup muka di bak mandi. Keesokan harinya ia berdandan dan menemui Yuu sekali lagi, sampai akhirnya mengaku sungguhan. Pada gambar terakhir ia duduk di boncengan sepeda Yuu di bawah langit senja.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/RxIeyXLba8k" title="Video musik Kokuhaku Yokou Renshuu dari HoneyWorks, dinyanyikan sebagai Natsuki" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><em>Kokuhaku Yokou Renshuu</em> ("latihan pengakuan cinta"), dinyanyikan Haruka Tomatsu sebagai Natsuki, kanal resmi Sony Music (Japan). Bandingkan kalimat pengakuannya di awal dan di akhir dengan versi GUMI.</figcaption>
+</figure>
+
+Kalau kamu sempat, putar lagi versi GUMI di bab 2, lalu kembali ke sini. Adegannya tetap, dan pengakuannya kini diucapkan oleh manusia.
+
+shito merasakan perbedaan itu saat menulis lagu. Baginya, pengisi suara membawa emosi yang tidak dimiliki Vocaloid. Kalau ia sudah tahu siapa yang akan bernyanyi, ia menulis untuk orang itu. Pada bagian ketika perasaan tokohnya tumpah, ia mengurangi musik pengiringnya supaya nuansa halus dalam suara terdengar lewat earphone. Kadang suara yang bergetar sengaja ia biarkan.
+
+## Yuki Kaji Mengubah Nyanyian Menjadi Percakapan
+
+Seorang aktor juga bisa mengusulkan cara lain untuk membawakan lagu. Itu terjadi pada *Konyaku Sensou* ("perang pertunangan"), lagu tahun 2020 untuk Yuu, Sota, dan Haruki. Kali ini ketiganya keluar dari cerita sekolah. Videonya berupa sandiwara panggung yang kocak, lengkap dengan tirai merah dan penonton.
+
+Haruki menjadi pencuri, Sota menjadi detektif, dan Yuu menjadi raja. Si pencuri menggondol cincin berlian. Siapa yang memegang cincin itu bisa bertunangan dengan sang putri. Detektif melapor kepada raja dan menawarkan diri untuk menangkap pencurinya. Lalu ia bertanya, untuk bertunangan dengan sang putri, tidak bisakah ia saja. Itu pertanyaan Sota kepada Akari dulu, yang menjadi judul album kedua tadi, dan sekarang ia mengajukannya kepada seorang raja. Raja menyuruhnya membuktikan ucapannya. Mereka terus berkejaran, sementara sang putri tampak tidak peduli, dan sampai lagunya habis perang itu belum selesai.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/dKyjWeyeWDE" title="Video musik Konyaku Sensou dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><em>Konyaku Sensou</em> ("perang pertunangan"), kanal resmi HoneyWorks. Lihat balon kata yang muncul di layar, tandanya tokoh itu sedang berbicara.</figcaption>
+</figure>
+
+Gom, yang menulis musiknya, menyerahkan contoh rekaman yang dinyanyikan biasa saja. Kaji, pemeran Sota, lalu bertanya. Kalau Sota merasa begini, bolehkah barisnya diucapkan sebagai dialog? Gom mempersilakannya. Suzumura, pemeran Haruki, dan Kamiya, pemeran Yuu, merekam sesudahnya dan membalas dialog Kaji, sehingga lagunya menjadi percakapan bertiga.
+
+Gom juga ingat kejadian serupa dalam rekaman lagu yang dibawakan beberapa tokoh. Kaji merekam paling dulu dan mengucapkan bagiannya sebagai percakapan. Rekan-rekannya harus ikut berbicara, sebab dialog tidak akan jalan kalau lawan bicaranya terus bernyanyi. Vocaloid tidak akan pernah mengajukan usul seperti itu.
+
+## Yamako Menggambar Sambil Mengingat Suara Mereka
+
+Suara para aktor sampai juga ke meja gambar Yamako. Dalam wawancara pada Desember 2020, ia berkata bahwa suara itu membuat watak para tokoh lebih kuat dan bayangannya tentang mereka lebih mantap. Baginya, akting Tomatsu adalah Natsuki itu sendiri. Bayangannya tentang Yuu sedikit berubah. Setelah mendengar Kamiya, Yamako membayangkannya sebagai pemuda yang lebih kalem dan lebih mirip kakak laki-laki. Setiap kali menggambar mereka, ia mendengar suara para aktor di kepalanya.
+
+Jadi pengaruhnya berjalan dua arah. Yamako memberi wajah kepada lagu, dan suara para aktor memantapkan bayangannya tentang tokoh yang ia gambar.
+
+Pada musim semi 2016, enam aktor yang sama kembali memerankan mereka. Natsuki akan mengaku kepada Yuu sekali lagi, kali ini di layar bioskop.
+
+
+<!-- Chapter: 07_film-untuk-penonton-belasan-tahun -->
+
+## Film Natsuki untuk Penonton Belasan Tahun
+
+Pada April 2016, Natsuki dan Yuu dari lagu tentang latihan mengaku cinta muncul di bioskop Jepang dalam sebuah film animasi. Judulnya *Zutto Mae kara Suki deshita*, artinya "sudah lama aku menyukaimu", sama dengan judul album HoneyWorks tahun 2014. Album itu kumpulan lagu, sedangkan filmnya bercerita selama 63 menit. Ceritanya dikembangkan terutama dari *Kokuhaku Yokou Renshuu* ("latihan pengakuan"), lagu tentang gadis yang menyatakan suka lalu berkata bahwa ucapannya cuma latihan.
+
+Aku akan menceritakan filmnya sampai adegan terakhir, jadi berhentilah dulu di sini kalau kamu ingin menonton tanpa bocoran. Sesudah itu baru kita lihat mengapa film ini diiklankan hanya kepada remaja, padahal pembeli album HoneyWorks rata-rata berumur 30 tahun.
+
+## Natsuki Berlatih Mengaku kepada Yuu
+
+Natsuki Enomoto dan Yuu Setoguchi duduk di kelas tiga SMA Sakuragaoka. Rumah mereka bersebelahan dan mereka berteman sejak kecil. Natsuki periang, suka menggambar manga, dan diam-diam menyukai Yuu. Yuu adalah ketua klub film yang ramah kepada siapa saja, sampai murid dari kelas lain pun menyukainya. Ia juga menyukai Natsuki, tetapi tidak pernah mengatakannya.
+
+Suatu sore sepulang sekolah, Natsuki memberanikan diri dan menyatakan perasaannya. Yuu tampak bingung. Natsuki langsung panik, lalu berkata bahwa yang barusan hanya latihan sebelum ia mengaku kepada orang lain. Yuu percaya dan tidak memperpanjangnya.
+
+Trailer berikut memperlihatkan keduanya berhadapan di antara deretan loker, dengan cahaya sore di belakang mereka. Natsuki mengepalkan tangan, lalu mengucapkan kalimat yang menjadi judul film. Dialognya berbahasa Jepang dengan teks bahasa Inggris.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/EQbOQJx2ZWE" title="Trailer film Zutto Mae kara Suki deshita dari Aniplex USA" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Trailer <em>Zutto Mae kara Suki deshita</em> ("sudah lama aku menyukaimu"), kanal resmi Aniplex USA. Lihat wajah Natsuki sesaat sesudah kalimatnya keluar.</figcaption>
+</figure>
+
+Di lagunya, kebohongan Natsuki selesai keesokan harinya. Film membuatnya jauh lebih panjang. Natsuki memakai alasan yang sama berulang kali. Ia menyatakan suka kepada Yuu, menyebutnya latihan, lalu mencoba lagi pada kesempatan lain. Yuu, yang mengira ada laki-laki lain di hati Natsuki, terus menemaninya berlatih.
+
+## Natsuki Pergi Menonton Konser bersama Koyuki
+
+Lalu ada Koyuki Ayase, anak laki-laki seangkatan mereka yang juga menyukai Natsuki. Ia pendiam dan ikut klub berkebun. Rambutnya panjang, ia berkacamata, dan ia sering diejek karena penampilannya. Di novel ia akrab dengan Natsuki terutama lewat manga, sedangkan di film juga lewat selera musik yang sama. Seusai libur musim panas, Koyuki datang tanpa kacamata dan dengan rambut pendek, dan para murid perempuan mendadak mengerumuninya. Ia mengubah diri supaya dilihat Natsuki.
+
+Koyuki kemudian memberi Natsuki tiket konser. Grup yang mereka tonton adalah HoneyWorks sendiri, jadi para pembuat lagunya ikut diselipkan ke dalam film. Teman-teman Natsuki menduga ajakan ini sebuah kencan. Natsuki hanya senang karena bisa menonton grup kesukaannya.
+
+Pada hari konser, Yuu datang ke rumah Natsuki dan baru tahu bahwa Natsuki akan pergi dengan Koyuki. Yuu cemburu, ucapannya jadi ketus, dan mereka bertengkar. Sepulang konser, Koyuki mengantar Natsuki sampai ke dekat rumahnya. Di sana Koyuki memeluknya, Yuu datang, dan kedua laki-laki itu bertengkar seperti di bab 5. Yuu lalu membawa Natsuki pulang.
+
+Koyuki sadar bahwa Natsuki menyukai Yuu. Ia lalu menyemangati Sota Mochizuki, teman sekelasnya yang juga lama memendam rasa, supaya jangan menunggu sampai terlambat. Sota adalah anak pencemburu dari lagu *Yakimochi no Kotae* ("jawaban atas rasa cemburu"). Ia menurut, menyatakan perasaannya kepada Akari Hayasaka, gadis dari lagu yang sama, dan Akari mengajaknya pergi ke toko kue sepulang sekolah.
+
+## Natsuki Mengaku Lagi Sambil Menangis
+
+Giliran Natsuki tiba. Ia meminta Yuu menunggunya sepulang sekolah untuk latihan yang terakhir. Di ruang kelas ia menyatakan suka dengan sungguh-sungguh, dan Yuu tetap mendengarnya sebagai latihan. Yuu bilang Natsuki sudah lulus latihan, mendoakannya berhasil dengan orang yang sebenarnya, lalu berbalik pergi.
+
+Natsuki pun menangis. Ia berkata bahwa latihan itu bohong, dan semua pengakuannya selama ini memang untuk Yuu. Baru saat itu Yuu mengerti. Ia tersenyum lega, lalu memeluk Natsuki.
+
+Kata "latihan" menyelamatkan Natsuki dari penolakan pada hari pertama. Pada hari terakhir, kata yang sama membuat kalimatnya yang paling jujur tidak dipercaya. Ia harus membongkar kebohongannya dulu supaya bisa didengar.
+
+Di sela kredit penutup terlihat Hina, adik Yuu, berdiri di dekat loker sepatu dengan sepucuk surat di tangan. Film tidak memberi tahu surat itu untuk siapa. Sesudah kredit habis masih ada satu adegan ringan. Natsuki sadar Yuu belum pernah bilang bahwa ia juga menyukainya, lalu mendesaknya sampai kata itu keluar.
+
+## Alasan Film Natsuki Diiklankan kepada Remaja
+
+Cerita seperti ini paling mengena bagi orang yang besok pagi masih akan bertemu teman sekelas yang disukainya. Kazuya Aikawa, yang bertugas mempromosikannya di Aniplex, perusahaan pengedar film ini, ingin memastikan siapa penontonnya. Ia sendiri belum pernah mendengarkan lagu HoneyWorks sebelum mendapat tugas itu. Ketika ia memeriksa data pembeli album, muncullah rata-rata umur 30 tahun, dan ia kaget.
+
+Rata-rata itu menyesatkan, sebab pembeli berumur 30-an justru hampir tidak ada. Kelompok intinya berumur 15 sampai 20 tahun. Kelompok lain berumur 40 sampai 50 tahun, yaitu orang tua yang membelikan album untuk anaknya. Pembaca novel HoneyWorks, yang kita temui di bab 5, lebih muda lagi, kebanyakan 10 sampai 15 tahun. Aikawa lalu memusatkan seluruh promosi pada murid SMP dan SMA. Iklannya di ponsel diatur supaya tidak muncul bagi orang yang berumur lebih dari 24 tahun.
+
+Akibatnya, banyak orang dewasa tidak tahu film ini ada. Mihoko Aoyagi, wartawan berumur 25 tahun yang mewawancarai Aikawa pada 2016, menontonnya di tengah kerumunan murid sekolah. Sepanjang film ia mendengar isak dan helaan napas dari segala arah.
+
+## Penonton Film Natsuki Datang Beramai-ramai
+
+Uang jajan juga diperhitungkan. Tiket yang dijual sebelum film tayang dipatok paling mahal 1.100 yen supaya murid sekolah mampu menonton setidaknya sekali. Hampir tidak ada yang datang sendirian. Mereka datang bersama teman atau pacar, dan tampaknya sebagian penggemar ikut mengenalkan HoneyWorks kepada temannya.
+
+Film ini mulai diputar di 60 bioskop dan ditonton sekitar 50 ribu orang dalam dua hari pertama. Sebulan kemudian 20 bioskop menyusul, dan akhirnya lebih dari 250 ribu orang menontonnya. Untuk film yang hampir tidak dikenal orang dewasa, hasilnya cukup besar sampai media bisnis Jepang membahas mengapa ia laris. Pembuatan film kedua sudah diputuskan ketika yang pertama masih diputar.
+
+Ada pula pemutaran khusus yang dijadwalkan di sebuah gedung pertunjukan di Tokyo pada 19 Juni 2016. Penonton boleh membawa *lightstick*, tongkat bercahaya yang biasa diayunkan di konser, dan berteriak menyemangati Natsuki saat ia mengaku. Panitianya mengajak lima ribu orang datang untuk bersorak. Gadis yang sepanjang film takut mengucapkan satu kalimat akan disoraki orang satu gedung.
+
+Natsuki sudah mendapat jawabannya. Hina, di dekat loker sepatu, masih memegang suratnya.
+
+
+<!-- Chapter: 08_cinta-yang-saling-membelakangi -->
+
+## Cinta Hina yang Bertepuk Sebelah Tangan
+
+Film animasi kedua dari lagu-lagu HoneyWorks bercerita tentang Hina Setoguchi, gadis yang memegang surat di akhir film pertama. Ia adik Yuu, laki-laki yang akhirnya menerima pengakuan Natsuki. Judul filmnya *Suki ni Naru Sono Shunkan o*, kira-kira "saat ketika seseorang jatuh cinta", dan film ini tayang di Jepang mulai 17 Desember 2016.
+
+Di film ini hampir setiap orang menyukai orang yang hatinya tertuju kepada orang lain. Hina menyukai Koyuki Ayase, anak laki-laki yang di film pertama mengajak Natsuki ke konser. Koyuki masih menyukai Natsuki. Sementara itu, seorang anak bernama Kotaro menyukai Hina. Bab ini memuat bocoran sampai adegan terakhir, jadi berhentilah dulu di sini kalau kamu tidak mau kena bocoran.
+
+## Pertemuan Hina dan Koyuki di Lorong SMP
+
+Cerita dimulai beberapa tahun lebih awal, ketika Hina masih kelas satu SMP. Ia baru selesai menyapu lorong dan terburu-buru ingin pergi ke latihan klub. Sapunya menjegal seorang anak laki-laki yang membawa tempat sampah, dan isinya berhamburan ke lantai. Hina malah memarahinya. Anak itu lalu keceplosan mengatakan sesuatu yang membuat Hina sangat malu, dan Hina mengejarnya sepanjang lorong sampai memojokkannya ke dinding.
+
+Natsuki kebetulan lewat dan mengenali anak itu. Namanya Koyuki, dan ia dua tingkat di atas Hina. Hina buru-buru minta maaf. Koyuki menjawab dengan sopan dan lembut, tanpa marah sedikit pun, dan sejak hari itu Hina selalu ingin bertemu dengannya.
+
+Waktu itu Koyuki masih berambut panjang dan berkacamata merah. Pada hari Koyuki lulus SMP, Hina menangis, lalu mereka berfoto berdua. Hina pun belajar mati-matian supaya bisa masuk SMA yang sama.
+
+Trailer berikut merangkum perjalanan itu, dari kejar-kejaran di lorong sampai Hina menunggu di dekat loker. Dialognya berbahasa Jepang, tetapi gambarnya sudah cukup bercerita.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/hl9RMAbrkY0" title="Trailer film Suki ni Naru Sono Shunkan o dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Trailer <em>Suki ni Naru Sono Shunkan o</em> ("saat ketika seseorang jatuh cinta"), kanal resmi HoneyWorks. Bandingkan Koyuki di foto kelulusan dengan Koyuki sesudah rambutnya dipotong.</figcaption>
+</figure>
+
+## Kotaro Menyusul Hina ke SMA
+
+Kotaro Enomoto ikut belajar keras. Ia adik Natsuki, bertetangga dengan Hina, dan berteman dengannya sejak kecil. Mereka sering bertengkar soal hal sepele. Kotaro sudah lama menyukai Hina dan tahu Hina menyukai orang lain, tetapi ia tetap memilih SMA yang sama agar bisa berada di dekatnya. Setelah mereka diterima di SMA Sakuragaoka, ia melihat Hina menemani Koyuki menyiram bunga di halaman. Ia pergi tanpa menyapa.
+
+Aku membayangkan mereka berdiri dalam satu antrean. Gambaran ini karanganku sendiri dan tidak ada di filmnya. Kotaro berdiri paling belakang dan menatap punggung Hina. Hina menatap punggung Koyuki, Koyuki menatap Natsuki, dan Natsuki menatap Yuu. Dalam gambar di bawah, setiap panah berarti "menyukai".
+
+```mermaid
+flowchart TD
+  accTitle: Siapa menyukai siapa di sekitar Hina
+  accDescr: Kotaro menyukai Hina, Hina menyukai Koyuki, Koyuki menyukai Natsuki, dan Natsuki menyukai Yuu.
+  K["Kotaro"] --> H["Hina"]
+  H --> O["Koyuki"]
+  O --> N["Natsuki"]
+  N --> Y["Yuu"]
+```
+
+Di film pertama, Yuu akhirnya berbalik kepada Natsuki. Koyuki yang pertama merasakan akibatnya, dan sesudah itu Hina.
+
+## Koyuki Memotong Rambut demi Natsuki
+
+Peristiwa di SMA berlangsung bersamaan dengan film pertama, kali ini dilihat dari mata Hina yang baru kelas satu. Seusai libur musim panas, ia mulai berdandan dan bertekad mendekati Koyuki. Di sekolah ia menemukan Koyuki dengan rambut pendek, tanpa kacamata, dan dikelilingi murid perempuan. Hina kesal karena ia sudah menyukai Koyuki jauh sebelum mereka semua. Lalu ia mengerti bahwa Koyuki berubah demi Natsuki, dan ia lari sambil menangis.
+
+Orang yang mendorongnya untuk bicara adalah Miou Aida, teman Natsuki dan gadis dari lagu pertama di buku ini. Miou sendiri masih memendam perasaannya kepada Haruki, sutradara klub film. Ia mengingatkan Hina bahwa waktu bersama orang yang disukai bisa saja tinggal sedikit. Malam itu Hina menulis surat cinta untuk Koyuki.
+
+## Hina Mengaku di Dekat Loker Sepatu
+
+Sepulang sekolah, Hina menunggu Koyuki di dekat loker sepatu. Inilah adegan yang sempat terlihat di akhir film pertama. Pada hari yang sama, Natsuki mengaku kepada Yuu di ruang kelas dan Yuu memeluknya. Koyuki datang dengan mata basah.
+
+Hina tahu Koyuki baru saja patah hati. Ia tetap mengatakan dengan suara keras bahwa ia menyukainya. Koyuki mengira adik kelasnya itu hanya ingin menghibur, lalu pergi. Surat Hina tidak jadi diserahkan, dan ia menangis sendirian.
+
+Dua gadis mengaku pada sore yang sama, dan keduanya disalahpahami. Ucapan Natsuki dikira latihan, ucapan Hina dikira kata-kata penghibur. Natsuki sempat menjelaskan. Hina tidak.
+
+Kotaro marah melihat Hina menangis. Ia mendatangi Koyuki dan menuntut penjelasan. Koyuki balik bertanya apakah Kotaro menyukai Hina, lalu memintanya menjaga gadis itu. Kotaro kembali, mengantar Hina pulang, dan mengajaknya datang menonton seleksi pemain inti di tim sepak bolanya. Hina mau.
+
+## Hina Mulai Menyukai Kotaro
+
+Bagaimana hati Hina berpindah hanya ditunjukkan sekilas selama kredit penutup, diiringi lagu *Daikirai na Hazu datta* ("mestinya aku benci kamu"). Judulnya cocok untuk dua orang yang sejak kecil selalu bertengkar. Pada 2019 HoneyWorks merilis versi yang dinyanyikan sebagai Kotaro dan Hina. Artinya, para pengisi suara mereka menyanyi sambil memerankan tokohnya. Videonya menceritakan tahun kedua mereka di SMA dengan lebih lengkap.
+
+Hina bersorak dari balik pagar ketika Kotaro bertanding. Di festival sekolah mereka memakai kostum, Hina sebagai peri bersayap, lalu Kotaro menggandeng tangannya. Puncaknya terjadi pada satu malam karyawisata, di penginapan. Kotaro memanggil Hina untuk menyatakan cinta, tetapi Hina lebih dulu berkata bahwa ada orang yang sudah lama ia sukai. Ia sendiri bingung, sebab perasaannya kepada Kotaro sudah berubah. Belakangan, di sekolah, Hina menghindar dengan wajah kikuk. Kotaro mengejarnya dan berseru bahwa ia menyukai Hina, siapa pun yang Hina sukai. Di akhir video mereka duduk bersebelahan. Kotaro membisikkan sesuatu yang tidak kita dengar, dan wajah Hina memerah. Kisah yang sama juga terbit sebagai novel pada 2019.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/zARhHJNrpnU" title="Video musik Daikirai na Hazu datta dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><em>Daikirai na Hazu datta</em> ("mestinya aku benci kamu"), kanal resmi HoneyWorks. Gambarnya berubah dari hitam putih menjadi berwarna pada saat-saat yang penting bagi mereka.</figcaption>
+</figure>
+
+Filmnya keluar tiga tahun sebelum video itu, dan menutup kisah mereka dengan satu adegan pendek sesudah kredit. Hina, Kotaro, dan kedua kakak mereka pergi menonton film berempat. Di jalan, Kotaro bilang bahwa ia menyukai Hina. Hina tersenyum dan menjawab bahwa ia sudah tahu.
+
+Film berhenti di jawaban itu, dan lagu-lagu berikutnya yang meneruskan. Dalam *Erande Kurete Arigatou* ("terima kasih sudah memilihku"), dengan video dari tahun 2022, keduanya sudah menjadi pasangan dan mengenang masa ketika mereka masih sering bertengkar. Orang yang dulu berdiri paling belakang akhirnya dilihat juga.
+
+Miou, yang menyuruh Hina cepat bicara, ternyata belum mengikuti nasihatnya sendiri.
+
+
+<!-- Chapter: 09_jarak-sepuluh-sentimeter -->
+
+## Jarak Sepuluh Sentimeter antara Miou dan Haruki
+
+*Itsudatte Bokura no Koi wa 10 cm datta* adalah anime televisi enam episode tentang Miou Aida dan Haruki Serizawa, pasangan dari lagu pembuka buku ini. Judulnya berarti "cinta kita selalu berjarak sepuluh sentimeter". Serial animasi ini tayang pada akhir 2017, setelah dua film bioskop tentang Natsuki dan Hina, dan kini giliran Miou dan Haruki menjadi tokoh utama.
+
+Kamu sudah bertemu mereka dalam video *Hatsukoi no Ehon* ("buku bergambar cinta pertama"). Dua murid duduk bersebelahan di anak tangga tanpa bersentuhan, dan si gadis bertanya-tanya apakah masa depan akan berubah seandainya ia punya keberanian sepuluh sentimeter lagi. Lagu itu selesai dengan jalan yang berpisah. Serialnya kembali ke dua orang di tangga itu, menjelaskan apa yang menahan mereka, lalu memberi kisah itu akhir yang lain. Aku akan menceritakannya sampai adegan terakhir, jadi simpan dulu bab ini kalau kamu ingin menonton tanpa bocoran.
+
+## Miou yang Melukis dan Haruki yang Membuat Film
+
+Serial ini memberi mereka pertemuan pertama yang lain dari video lagunya. Mereka bertemu di bawah pohon sakura pada hari penerimaan siswa baru SMA Sakuragaoka. Miou masuk klub seni. Ia pendiam dan sering meremehkan dirinya sendiri. Haruki masuk klub film, ramai, dan selalu dikelilingi teman. Suatu hari ada yang menggambar payung dengan nama mereka berdua di papan tulis, cara anak sekolah di Jepang menggoda dua orang yang dikira berpacaran. Miou kaku karena malu, dan Haruki menegur teman-temannya. Sejak itu mata Miou makin sering mencarinya.
+
+Keduanya lalu terbiasa pulang bersama dan singgah di sebuah tangga untuk mengobrol. Di sana pula, pada tahun terakhir SMA, terjadi percakapan yang sudah kamu baca di bab 1. Keduanya mengaku menyukai seseorang tanpa menyebut nama. Tangan mereka terpisah sepuluh sentimeter, dan tidak ada yang berani menggesernya.
+
+Cuplikan resmi berikut memperlihatkan percakapan itu, dalam bahasa Jepang dengan teks bahasa Inggris.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/ZGoG763vXMA" title="Cuplikan resmi anime Itsudatte Bokura no Koi wa 10 cm datta" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Our love has always been 10 centimeters apart, judul bahasa Inggris serial ini, kanal resmi Aniplex USA. Lihat dua tangan di anak tangga, lalu dua sosok yang duduk membelakangi kita saat matahari terbenam.</figcaption>
+</figure>
+
+## Malam Kembang Api dan Penolong Miou
+
+Klub film sedang menyiapkan film terakhir sebelum lulus, kisah seorang murid klub seni yang jatuh cinta. Untuk itu mereka memerlukan lukisan tentang cinta. Haruki, sutradaranya, meminta tiga gadis klub seni membuatnya, yaitu Miou, Natsuki dari film pertama, dan Akari, gadis dalam lagu tentang cemburu. Permintaan ini sudah kamu temui dalam novel di bab 5, dan serialnya menceritakannya dengan jalan yang lain. Dari tiga lukisan itu Haruki akan memilih satu. Miou sangat ingin terpilih, tetapi kanvasnya tetap kosong.
+
+Pada festival kembang api musim panas, teman-teman sengaja membiarkan mereka berdua. Miou bercerita bahwa waktu kecil ia hampir tenggelam, seseorang menyelamatkannya, dan ia akan segera diajak menemui penolong itu. Ia belum tahu apa yang menunggunya. Ketika Haruki hendak beranjak, Miou menarik bajunya. Untuk sekali ini, ia yang mendekat. Wajah mereka hampir bersentuhan ketika gonggongan anjing membuyarkan semuanya.
+
+Keesokan harinya ibu Miou mengantarnya menemui sang penolong, dan mereka tiba di pemakaman. Nama di batu nisannya Serizawa, nama keluarga Haruki. Akechi, guru Haruki, kebetulan sedang berziarah ke makam yang sama, dan dari dialah Miou tahu bahwa penolongnya adalah Chiaki, kakak laki-laki Haruki. Chiaki meninggal karena sakit. Meski begitu, Miou curiga bahwa pertolongan itu mempercepat kematiannya, dan ia merasa telah merampas kakak dari orang yang ia sukai.
+
+Maka ia menjauh. Lukisannya ia tinggalkan. Saat Haruki menghadangnya di atap sekolah untuk bertanya ada apa, Miou hanya berkata bahwa dirinya tidak pantas dan meminta Haruki berhenti mengajaknya bicara. Haruki marah karena tidak tahu apa salahnya. Rahasia itu disimpan Miou karena takut dibenci, dan diamnya itulah yang melukai Haruki.
+
+## Haruki Meragukan Mimpinya Menjadi Sutradara
+
+Di tengah kekacauan itu datang kabar yang seharusnya menggembirakan. Haruki memenangkan hadiah utama lomba film dan mendapat kesempatan belajar di Amerika. Namun ia sedang bertengkar dengan Miou dan bimbang soal jalannya. Dalam kebimbangan itu ia teringat Chiaki, orang yang dulu mengajarinya membuat film. Haruki mulai curiga bahwa menjadi sutradara adalah mimpi kakaknya, dan ia sendiri selama ini cuma meniru. Ia berhenti masuk sekolah dan berniat menolak tawaran ke Amerika.
+
+Masa kecil kedua bersaudara itu ada dalam video *Kikoemasu ka* ("apakah kamu mendengarku"), lagu yang diputar di dalam serial. Penyanyinya Koinu, pengisi suara Haruki kecil. Kenangan digambar dengan warna cokelat, sedangkan Haruki yang sudah SMA berdiri sendirian di kamar gelap yang kebiruan.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/RIqGiYjEJWo" title="Video musik Kikoemasu ka dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Kikoemasu ka ("apakah kamu mendengarku"), kanal resmi Sony Music (Japan). Bandingkan gambar pertama dan terakhir. Mula-mula Haruki kecil berbaring berhadapan dengan kakaknya, lalu Haruki yang sudah besar berbaring di depan sebuah kamera.</figcaption>
+</figure>
+
+## Tamparan Miou di Tangga Bersalju
+
+Miou lebih dulu bangkit. Natsuki dan Akari terus menemaninya sampai ia bercerita, lalu meyakinkannya bahwa kematian Chiaki bukan kesalahannya. Ia melukis lagi, kali ini supaya Haruki melihatnya. Akechi, yang khawatir melihat Haruki, mendatangi rumahnya dan memberi tahu bahwa ia pernah bertemu Miou di makam Chiaki. Kepada Miou, guru itu menitipkan sebuah DVD untuk ditonton berdua.
+
+Miou mengirim pesan bahwa ia akan menunggu di tangga tempat mereka biasa mengobrol sampai Haruki datang. Salju turun makin lebat. Haruki masih marah, tetapi ia cemas membayangkan Miou kedinginan, lalu pergi ke sana. Di tangga itu Miou mengaku bahwa dialah anak yang dulu diselamatkan Chiaki. Haruki meledak. Ia berkata bahwa film adalah mimpi kakaknya dan semua penghargaannya milik Chiaki.
+
+Miou menamparnya. Ia sudah lama memperhatikan Haruki, dan ia tahu betapa gembiranya Haruki setiap kali membuat film. Kakak beradik boleh punya mimpi yang sama. Sesudah itu ia memperlihatkan lukisannya yang sudah jadi, gambar mereka berdua. Bagiku inilah adegan paling berani dalam serial ini. Gadis yang selalu meremehkan dirinya sendiri menjadi paling galak ketika mimpi orang lain yang harus ia bela.
+
+Mereka berteduh di rumah Haruki dan memutar DVD tadi. Haruki kecil sedang merekam Chiaki, yang dengan bangga bercerita bahwa ia baru saja menyelamatkan seorang anak perempuan. Ketika ditanya soal mimpinya, si adik menjawab penuh semangat bahwa ia akan menjadi sutradara. Satu rekaman itu mengobati dua luka. Miou melihat Chiaki bahagia karena menolongnya, dan Haruki mendengar mimpinya dari mulutnya sendiri.
+
+## Tujuh Tahun Menunggu Haruki Pulang
+
+Haruki jadi berangkat. Setelah upacara kelulusan, sehari sebelum terbang, ia dan Miou tinggal berdua di kelas dan memenuhi papan tulis dengan mimpi masing-masing. Mereka sama-sama menyembunyikan bahwa mereka tidak ingin berpisah. Miou sempat menulis kata suka dengan tulisan mungil di tempat yang tidak dilihat Haruki. Tidak ada yang mengucapkannya, dan sepuluh sentimeter itu masih ada.
+
+Setelah itu Miou menonton DVD lain, titipan Yuu, teman Haruki di klub film. Di dalamnya Haruki meminta maaf kepada klubnya karena film kelulusan mereka, yang semula akan memakai lukisan cinta itu, tidak jadi diselesaikan. Ia belum menemukan akhir cerita yang bisa membuat Miou tersenyum dari hati. Miou terharu, lalu bertekad menunggunya.
+
+Tujuh tahun berlalu. Miou sudah menjadi guru seni di sekolah lamanya, dan Natsuki bertunangan dengan Yuu. Suatu hari Natsuki mengabarkan bahwa Haruki meraih penghargaan sutradara pendatang baru di Amerika. Tak lama kemudian Miou mendengar suara yang ia kenal. Haruki langsung pulang ke Jepang untuk memberitahunya sendiri. Di tangga tempat mereka dulu duduk, ia menggenggam tangan Miou. Keduanya akhirnya mengaku saling suka, lalu berciuman. Orang yang dulu tidak disebut namanya oleh Haruki ternyata Miou.
+
+## Lagu Penutup yang Menjawab Hatsukoi no Ehon
+
+Episode terakhir ditutup dengan *Re: Hatsukoi no Ehon*, versi baru dari lagu pertama mereka. Aki Toyosaki, pengisi suara Miou, menyanyikannya dalam peran Miou. Isinya sudah kuceritakan di bab 1, jadi sekarang kamu bisa mendengar sendiri lagu tempat Miou mengucapkan kata yang dulu ia tahan. Video di bawah ini hanya berisi suara dengan gambar sampul yang diam, jadi cukup dengarkan.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/NnvtqapOu6g" title="Audio lagu Re: Hatsukoi no Ehon dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Re: Hatsukoi no Ehon (versi baru "buku bergambar cinta pertama"), kanal resmi HoneyWorks, hanya audio. Kalau sempat, putar lagu lamanya dulu supaya terdengar bagian yang berubah.</figcaption>
+</figure>
+
+Lagu itu dirilis pada 6 Desember 2017, enam tahun setelah versi pertamanya. Dulu sepuluh sentimeter adalah penyesalan seorang gadis di anak tangga. Di akhir serial ini, jarak yang sama menjadi sesuatu yang berhasil ia lewati.
+
+Lagu pembuka serialnya, *Non-Fantasy*, dibawakan oleh LIP×LIP, duo idol yang terdiri atas Yujiro Someya dan Aizo Shibasaki. Mereka juga tokoh ciptaan HoneyWorks, dan kisah mereka berlangsung di atas panggung, di hadapan para penggemar.
+
+
+<!-- Chapter: 10_dua-idol-yang-lahir-dari-lagu -->
+
+## Dua Idol yang Lahir dari Lagu
+
+LIP×LIP adalah duo idol berisi dua pemuda bernama Yujiro Someya dan Aizo Shibasaki, dan keduanya hanya ada sebagai tokoh gambar. Idol adalah sebutan di Jepang untuk bintang muda yang bernyanyi, menari, dan menjaga kedekatan dengan penggemarnya. Namanya dibaca "lip lip", dan *lip* berarti bibir dalam bahasa Inggris. Penciptanya HoneyWorks, kelompok musik yang kita ikuti di buku ini. Gom dan shito membuat lagunya, dan Yamako menggambar wajah mereka. Yang terdengar bernyanyi adalah dua pengisi suara, Koki Uchiyama sebagai Yujiro dan Nobunaga Shimazaki sebagai Aizo.
+
+Lagu pertama LIP×LIP diputar pada Desember 2016 dalam film animasi tentang Hina, gadis yang suratnya tidak jadi diserahkan. Di film itu mereka hanya terdengar sebagai penyanyi. Kelak Yujiro dan Aizo masuk ke SMA Hina juga, satu tingkat di bawahnya. Sekarang giliran mereka yang diceritakan, mulai dari lagu yang memperkenalkan mereka itu.
+
+## Dua Pangeran dalam Lagu Romeo
+
+Judulnya *Romeo*, dari nama pemuda dalam kisah Romeo dan Juliet. Di lagu ini ada dua Romeo dan satu putri. Seorang pangeran datang dari negeri di barat dan meminta sang putri menjadi miliknya. Pangeran satunya mengajak putri itu meninggalkan semuanya dan lari ke negeri di timur. Mereka berjanji akan menjaganya, mengajaknya berdansa, lalu memintanya memilih salah satu.
+
+Putri itu dipanggil Juliet, dan pendengar diajak membayangkan diri sebagai dia. HoneyWorks ingin membuat lagu yang terasa idol sekali, dengan dua pangeran yang bisa dipilih penggemar. Orang yang menyukai LIP×LIP jadi punya bahan obrolan, yaitu kamu memihak siapa. Yujiro bernyanyi dengan suara manis, Aizo dengan gaya berdesah yang agak narsis. Penggemar mereka juga disebut Jurietta, cara orang Jepang mengucapkan Juliet.
+
+Video berikut dimulai seperti dongeng. Yujiro, yang berambut biru tua, menghampiri putri di istana sampai dikepung pengawal. Aizo, yang berambut pirang, mendekapnya di taman, lalu berlutut menyodorkan setangkai mawar di bawah langit malam.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/00DPgfp7j3Y" title="Video musik Romeo dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><em>Romeo</em> (nama tokoh dalam kisah Romeo dan Juliet), kanal resmi Sony Music Japan. Tunggu bagian tengahnya, ketika warna memudar dan istana itu ternyata lokasi syuting.</figcaption>
+</figure>
+
+Di lokasi syuting itu kita tahu bahwa sang putri diperankan Sena Narumi, model remaja yang juga tokoh HoneyWorks. Kedua pangeran saling melirik, lalu membuang muka. Di depan penggemar mereka berkilau, sedangkan di balik panggung Aizo tidak nyaman menghadapi perempuan, Yujiro gampang cemberut, dan keduanya tidak akur.
+
+## Pertemuan Yujiro dan Aizo di Audisi
+
+Asal pertengkaran itu baru diceritakan empat tahun kemudian, dalam film animasi *LIP×LIP FILM×LIVE* yang tayang pada 25 Desember 2020. Bagian ceritanya berjudul *Kono Sekai no Tanoshimikata* ("Cara Menikmati Dunia Ini") dan mundur ke masa keduanya kelas tiga SMP. Aku akan menceritakannya sampai selesai, jadi tontonlah dulu kalau kamu tidak suka bocoran.
+
+Yujiro dibesarkan dalam keluarga pemain kabuki, teater tradisional Jepang yang biasanya diteruskan dari ayah kepada anak. Ia ingin berdiri di panggung itu. Kepala keluarga Someya, ayah tirinya, menilai ia tidak punya pesona seorang pemain. Yang dipilih menjadi penerus adalah Koichiro, anak kandung sang ayah.
+
+Aizo tinggal bersama ibunya dan kakaknya, Ken. Dulu ia bernyanyi diiringi piano ibunya. Setelah orang tuanya bercerai, ia tidak bernyanyi lagi. Ibunya sering tidak pulang, dan ketika pulang dalam keadaan mabuk, Aizo yang mengurusnya. Ken menyembunyikan perasaannya dan sibuk pergi dengan banyak gadis. Aizo marah kepada mereka berdua karena merasa keduanya hanya memikirkan diri sendiri. Kalau kamu juga harus mengurus orang tua yang sering mabuk, itu bukan salahmu. Ceritakan kepada orang dewasa yang kamu percaya, misalnya guru atau saudara, supaya kamu tidak menanggungnya sendirian.
+
+Yujiro dan Aizo mendaftar ke audisi idol yang sama tanpa banyak pertimbangan. Yujiro berharap menemukan sesuatu untuk dirinya, dan Aizo ingin ada yang berubah dalam hidupnya. Di tempat audisi mereka langsung bertengkar karena soal sepele. Keduanya lolos. Rei Tamura, perempuan yang memimpin agensi itu, melihat bakat pada mereka berdua, tetapi memberi satu syarat. Mereka harus debut sebagai satu duo.
+
+## Aizo Membela Latihan Kabuki Yujiro
+
+Pada latihan menari pertama, gerakan mereka tidak serempak, sementara pasangan lain dari audisi yang sama menari tanpa salah. Aizo kuat dan lincah. Yujiro cepat kehabisan tenaga, tetapi terus berlatih sesudah pelajaran usai.
+
+Suatu kali Yujiro terkapar di lantai karena kelelahan. Ia berkata bahwa semua latihan kabuki yang pernah ia jalani ternyata sia-sia. Aizo menjawab terus terang bahwa latihan itu tidak sia-sia. Yujiro menerima kata-kata itu, dan air matanya menetes sedikit.
+
+Buatku inilah adegan terpenting dalam cerita mereka. Ayah tirinya sudah menilai Yujiro tidak cukup baik untuk panggung kabuki. Orang yang menghargai latihannya adalah orang yang bertengkar terus dengannya sejak audisi. Sejak saat itu jarak di antara mereka mengecil dan masing-masing mengakui kemampuan yang lain. Mereka masih sering bertengkar dan masih bersaing. Bedanya, kini ada satu tujuan yang mereka kejar bersama.
+
+Ayah tirinya tak kunjung mengakuinya, tetapi Yujiro tidak menyerah. Cerita berakhir dengan keduanya naik ke panggung sebagai LIP×LIP, dengan tanda bibir merah di leher yang menjadi lambang duo itu. Sesudahnya film berganti menjadi konser animasi berisi empat lagu. Dua di antaranya berganti tiap minggu, dan penutupnya selalu *Romeo*.
+
+## Lagu Juliet untuk Penggemar LIP×LIP
+
+Pada Juni 2022, kedua pangeran itu muncul lagi dalam *Jurietta* ("Juliet"). Kali ini mereka berterima kasih kepada sang putri, yang di sini berarti penggemar mereka, karena ia datang, ikut bernyanyi, menangis, bersorak, dan menulis surat. Kalau suatu hari ia jatuh hati kepada orang lain, mereka akan tetap mendukungnya, lalu berusaha merebut hatinya sekali lagi.
+
+Dalam videonya, janji itu diuji. Seorang pangeran lain datang menunggang kuda, dan tangan putri disatukan dengan tangannya di depan mata Yujiro dan Aizo.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/8rMHu72DttM" title="Video musik Jurietta dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption><em>Jurietta</em> ("Juliet"), kanal resmi HoneyWorks. Lihat wajah kedua pangeran ketika putri bersama orang lain, lalu surat-surat yang mereka baca.</figcaption>
+</figure>
+
+Yamako pun sudah lebih mengenal Yujiro dan Aizo. Ketika menggambar *Romeo*, ia belum tahu cara menampilkan dunia pangeran dan putri, dan bingung harus mencari contoh di mana. Saat mengerjakan *Jurietta*, ia sudah paham sifat keduanya serta pangeran seperti apa yang disukai penggemar.
+
+## Yujiro dan Aizo di Panggung Konser
+
+Idol seperti mereka disebut idol virtual, artinya sosok yang tampil berupa gambar. Gagasannya datang dari shito. HoneyWorks pernah menulis lagu untuk idol sungguhan, dan dengan idol buatan sendiri ia bebas menulis lagu yang ia suka sekaligus menentukan jalan hidup tokohnya. Sejak awal ia sudah membayangkan dua orang yang sama-sama berwatak sulit dan tidak akur.
+
+Konser tunggal pertama mereka digelar pada Februari 2019 di Osaka dan Tokyo. Musiknya dimainkan band di tempat, sedangkan kedua pengisi suaranya tidak naik panggung. Pada 1 Maret 2025 mereka kembali di Tokyo dengan konser *Jurietta to no Keiyaku* ("Kontrak dengan Juliet"). Yujiro dan Aizo menari di layar dengan gerakan yang direkam dari orang sungguhan. Penonton mengayunkan *lightstick*, bersorak, dan menjerit setiap kali keduanya saling mendekat. Dua orang yang dulu bertengkar di audisi kini berdiri sedekat itu di depan mereka, jadi aku bisa mengerti jeritannya.
+
+Sena, pemeran putri dalam video *Romeo*, punya adik perempuan yang suka idol dan belum percaya diri. Adiknya itulah yang kemudian naik panggung juga, dengan nama mona.
+
+
+<!-- Chapter: 11_dari-mona-sampai-kawaikute-gomen -->
+
+## Tiga Gadis di Sekitar LIP×LIP
+
+Bab ini bercerita tentang tiga gadis SMA yang hidupnya dekat dengan idol, yaitu mona si penyanyi, Hiyori si manajer magang, dan Chutan si penggemar. Ketiganya tokoh gambar buatan HoneyWorks, grup musik yang lagu-lagunya kita ikuti sejak awal buku ini. Cerita mereka bertemu di satu titik, yaitu LIP×LIP, duo idol Yujiro Someya dan Aizo Shibasaki dari bab sebelumnya.
+
+Cerita mona dan Chutan terutama hidup dalam lagu dan video musik, sedangkan cerita Hiyori tayang sebagai serial animasi di televisi. Akhir serial itu kuceritakan di bawah, termasuk pelaku di balik masalah terbesarnya. Kalau kamu ingin menontonnya tanpa bocoran, berhentilah dulu setelah bagian mona.
+
+## Mona Narumi Menjadi Idol dengan Nama mona
+
+Mona Narumi adalah murid SMA yang sangat menyukai idol. Kakaknya, Sena, seorang model terkenal yang pernah menjadi sang putri dalam video *Romeo* milik LIP×LIP. Hubungan kakak beradik ini baik, dan mereka suka berbelanja bersama. Yang menyulitkan Mona adalah orang lain. Begitu tahu ia adik Sena, mereka membandingkan keduanya, lalu kecewa sendiri.
+
+Mona ingin dikenal karena usahanya. Kesempatan itu datang ketika ia bernyanyi di tempat kerja paruh waktunya dan ada yang tertarik. Ia menjadi idol dengan nama panggung mona, ditulis dengan huruf kecil, dan merahasiakan siapa kakaknya.
+
+Lagu perkenalannya berjudul *Watashi, Idol Sengen*, kira-kira berarti "Aku Menyatakan Diri sebagai Idol". Di dalamnya mona menyapa penonton dan, setengah bercanda, meminta mereka setidaknya mengingat namanya. Ia merasa ketinggalan soal baju dan sempat ragu apakah ia pantas menjadi idol. Setelah itu ia bertekad membuktikan diri, sampai menjadi nomor satu di Jepang.
+
+Video musiknya berupa animasi. Kamu akan melihat mona berlatih sampai terkapar, lalu tampil di panggung, di depan penonton yang salah satunya malah membawa kipas bertuliskan nama Aizo.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/m7ddbml_vkY" title="Video musik Watashi, Idol Sengen dari CHiCO with HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Watashi, Idol Sengen ("Aku Menyatakan Diri sebagai Idol"), kanal resmi CHiCO with HoneyWorks. Bandingkan penonton di tengah video dengan penonton di bagian akhir.</figcaption>
+</figure>
+
+Di tengah video, mona menangis sendirian di jalan, di dekat poster LIP×LIP. Ia menghapus air matanya dan kembali berlatih. Pada akhirnya ia kembali ke panggung, dan kini di antara penonton ada yang memakai kaus bertuliskan namanya. Rahasia tentang Sena masih ia simpan, juga ketika ia muncul lagi dalam serial animasi Hiyori.
+
+Suara dalam video itu milik CHiCO, penyanyi yang membentuk unit CHiCO with HoneyWorks bersama grup ini. Tokoh mona dibuat dengan CHiCO sebagai modelnya. Di serial animasi, mona diisi suaranya oleh Shiina Natsukawa, jadi jangan heran kalau suaranya berbeda.
+
+## Hiyori Suzumi, Manajer Magang LIP×LIP
+
+Serial itu berjudul *Heroine Tarumono!*, kira-kira "Beginilah Seharusnya Seorang Tokoh Utama Perempuan", dan tayang dari April sampai Juni 2022. Hiyori Suzumi murid kelas satu dan pelari gawang. Ia pindah sendirian dari desa ke Tokyo supaya bisa terus berlari, lalu masuk SMA Sakuragaoka, sekolah lama Natsuki dan Yuu, pasangan dari lagu tentang latihan pengakuan cinta. Di sana ia berteman dengan Juri Hattori dan Chizuru Nakamura, gadis pendiam berkacamata yang di luar sekolah adalah Chutan.
+
+Tidak lama kemudian, keluarganya tidak bisa lagi mengirim uang. Hiyori mencari pekerjaan, dan yang ia dapat ternyata pekerjaan sebagai manajer magang untuk dua teman sekelasnya, Yujiro dan Aizo. Hiyori sendiri tidak tertarik pada idol. Syarat kerjanya juga berat, sebab tidak seorang pun di sekolah boleh tahu.
+
+Awalnya banyak yang berantakan. Nilai Hiyori turun, dan ia membuat masalah di lokasi syuting. Suatu hari ia berlari mengantar barang khusus untuk para penggemar di konser LIP×LIP sampai kakinya cedera, lalu ia kalah di babak penyisihan lomba. Yujiro dan Aizo membantunya belajar dan memperlihatkan konser mereka kepadanya. Ia juga berkenalan dengan mona, yang ia tolong dari laki-laki yang mengganggunya.
+
+Ketika lari dan pekerjaannya mulai membaik, seseorang diam-diam memotret Hiyori bersama Yujiro dan Aizo. Di foto itu mereka tampak akrab. Fotonya menyebar sampai dibahas di acara televisi. Hiyori tidak mau mencurigai penggemar LIP×LIP. Ia merasa bertanggung jawab atas keributan itu, lalu memilih berhenti bekerja.
+
+Padahal Hiyori tidak bersalah. Kalau seseorang diam-diam memotretmu lalu menyebarkan fotonya, simpan buktinya, minta foto itu dihapus, dan ceritakan kepada orang dewasa yang kamu percaya.
+
+## Foto yang Merusak Pertemanan Hiyori
+
+Pelakunya Chizuru, teman sekelasnya sendiri. Di luar sekolah, Chizuru adalah penggemar berat Aizo. Ia selalu menjaga jarak seperti penggemar pada umumnya, sehingga ia marah melihat Hiyori bisa sedekat itu dengan Aizo. Ia tidak tahu bahwa Hiyori sedang bekerja.
+
+Keduanya bertengkar hebat, dan Chizuru menolak berbaikan. Hiyori tidak mau kehilangan teman, dan ia juga tidak mau LIP×LIP kehilangan penggemar seperti Chizuru. Ia berusaha keras mengajak Chizuru ke konser pergantian tahun LIP×LIP. Di akhir cerita, Hiyori mengaku bahwa ia manajer magang mereka. Chizuru datang ke konser, keduanya berbaikan, dan Hiyori kembali bekerja. Serial yang ramai oleh urusan idol ini ditutup dengan dua gadis yang berteman lagi.
+
+## Chutan Menyanyikan Kawaikute Gomen
+
+Di luar sekolah, Chizuru memakai nama lain, Chutan. Sebagai Chutan, ia melepas kacamata, menguncir rambutnya di kiri dan kanan, dan memakai baju merah muda berenda. Ia bekerja di *maid cafe*, kafe yang pelayannya memakai kostum pelayan berenda, supaya punya uang untuk mendukung Aizo.
+
+Lagunya, *Kawaikute Gomen*, berarti "Maaf ya, Aku Imut". Permintaan maaf itu hanya pura-pura. Chutan sedang senang dengan dirinya, dengan baju dan riasan yang ia pilih, juga dengan jalan-jalan sendirian memakai payung. Ia tahu ada yang mengejek seleranya dan bergosip tentangnya. Jawabannya kurang lebih, urus saja urusan kalian. Ia mau membela dirinya sendiri.
+
+Videonya, juga animasi, memperlihatkan Chizuru yang berkacamata dan Chutan yang berdandan sebagai satu orang yang sama. Kamu akan melihatnya di sekolah, di tempat kerja, lalu di konser LIP×LIP.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/K4xLi8IF1FM" title="Video musik Kawaikute Gomen dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Kawaikute Gomen ("Maaf ya, Aku Imut"), kanal resmi HoneyWorks. Lihat gambar terakhir, foto Chutan bersama dua temannya.</figcaption>
+</figure>
+
+Dua teman di foto terakhir itu adalah Hiyori dan Juri. Sebuah foto pernah merusak pertemanan Chizuru dan Hiyori, dan di sini mereka tertawa dalam satu foto.
+
+Lagu di video ini dinyanyikan sebagai Chutan, artinya pengisi suaranya, Saori Hayami, bernyanyi dalam peran itu. Video itu dirilis pada November 2022. Beberapa bulan sebelumnya, pada Agustus, sudah ada rekaman lain. HoneyWorks membuat album berisi lagu para tokoh yang dibawakan penyanyi tamu, dan *Kawaikute Gomen* dipercayakan kepada penyanyi bernama Kapi.
+
+## Kawaikute Gomen Ramai di TikTok
+
+Rekaman Kapi itulah yang lebih dulu ramai di TikTok. Orang menirukan gerakan mengirim ciuman, merekam wajah mereka dari sebelum sampai sesudah berdandan, atau memperlihatkan dukungan untuk idol kesayangan. Ketiganya juga dilakukan Chutan dalam videonya. Ia mengirim ciuman, berdandan untuk dirinya sendiri, dan rajin mendukung Aizo. Orang bisa ikut bergaya tanpa tahu cerita tentang foto Hiyori dan pertengkaran sesudahnya.
+
+Video yang baru kamu lihat sudah diputar lebih dari 190 juta kali sampai Desember 2026. Menurut cerita shito, salah satu penulis lagu HoneyWorks, orang sampai bercanda bahwa si penggemar kini lebih terkenal daripada LIP×LIP, idol yang ia dukung. Di dalam ceritanya, nasib Chutan tidak ikut berubah. Ia tetap penggemar biasa yang bekerja keras di kafe yang tidak terkenal, supaya bisa terus mendukung Aizo.
+
+
+<!-- Chapter: 12_game-yang-tutup-dan-generasi-baru -->
+
+## Anak-anak Natsuki dan Teman-temannya Masuk SMA
+
+Bab ini bercerita tentang anak-anak dari pasangan yang sudah kita kenal, yang kini bersekolah di SMA yang sama dengan orang tua mereka dulu. HoneyWorks memperkenalkan mereka pada 29 Agustus 2025 lewat acara khusus di YouTube, walaupun empat di antaranya sudah muncul dalam sebuah gambar pada Januari. Lagu pertama mereka, *Ima, Koi ga Hajimare*, kira-kira berarti "Sekarang, Mulailah, Cinta", dan ceritanya digambar dalam video animasi.
+
+Dua tahun sebelumnya, sebuah game ponsel yang menampilkan orang tua mereka ditutup. Kita mulai dari anak-anaknya, lalu mundur sebentar ke game itu.
+
+## Anak-anak Natsuki, Akari, dan Miou
+
+Dalam bab-bab awal, orang tua mereka masih remaja yang sulit mengaku suka. Natsuki menyebut pengakuannya kepada Yuu sebagai latihan. Sota gugup mendekati Akari. Miou dan Haruki berjalan pulang berdua tanpa berani jujur, lalu Haruki pergi belajar film ke Amerika dan baru pulang bertahun-tahun kemudian. Pada 2021, video *Tokyo Spring Session* ("Sesi Musim Semi Tokyo") memperlihatkan ketiga pasangan itu menikah.
+
+Cerita barunya melompat jauh ke depan, ketika anak-anak mereka sudah remaja dan masuk SMA Sakuragaoka.
+
+- Azuki Mochizuki, kelas satu, putri sulung Sota dan Akari. Ia pemalu.
+- Ruka Setoguchi, kelas tiga, putra sulung Yuu dan Natsuki. Orang mengira ia anak nakal.
+- Kiyotake Setoguchi, kelas satu, adik Ruka. Ia ceria seperti ibunya.
+- Reo Serizawa, kelas satu, putra Miou dan Haruki. Ia tertarik membuat film seperti ayahnya.
+
+Koyuki, yang dulu mengubah penampilannya demi Natsuki, juga punya anak kembar, Kuroe dan Raito. Dua murid lain, Koma dan Maria, melengkapi kelompok ini menjadi delapan orang.
+
+## Azuki Mochizuki Jatuh Cinta kepada Ruka Setoguchi
+
+Karena orang tua mereka bersahabat, Azuki dan Ruka sering bermain bersama waktu kecil. Anak-anak itu menyimpan harta karun dalam sebuah kotak, dan Ruka menitipkan kuncinya kepada Azuki. Setelah itu mereka lama tidak saling bicara.
+
+Kini Azuki berpapasan dengan Ruka di koridor sekolah. Ruka sudah tinggi, suaranya berat, dan ia tampak agak menakutkan. Ia bahkan tidak menoleh, dan Azuki kesal sendiri karenanya. Pada papasan ketujuh, mata mereka bertemu. Ruka menahan Azuki, menyibak poninya, dan melihat dahinya untuk memastikan bahwa gadis itu memang Azuki. Dahi itu akan muncul lagi dalam cerita dari sisi Ruka. Teman-teman Ruka menggoda mereka, dan Ruka membentak supaya tidak ada yang mengganggu Azuki.
+
+Wajah Azuki memerah. Namun orang-orang di sekitarnya mengira Ruka sudah punya pacar, dan Azuki percaya. Ia menyapa Ruka dengan sopan seperti adik kelas biasa, lalu menangis di mejanya.
+
+Video di bawah menceritakan semua itu dari sisi Azuki. Lagunya dinyanyikan sebagai Azuki, artinya pengisi suaranya, Rie Takahashi, bernyanyi dalam peran itu.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/xQcGY251rbw" title="Video musik Ima, Koi ga Hajimare dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Ima, Koi ga Hajimare ("Sekarang, Mulailah, Cinta"), kanal resmi HoneyWorks. Ikuti ke mana perginya kunci pemberian Ruka.</figcaption>
+</figure>
+
+Menjelang akhir, Azuki menganggap cinta pertamanya selesai dan melepaskan kunci itu ke dalam air. Kunci itu kemudian ditemukan lagi dan diangkat ke arah langit. Judulnya berharap cinta dimulai, padahal Azuki baru saja mencoba mengakhirinya.
+
+## Ruka Mengira Azuki Membencinya
+
+Tiga minggu kemudian, HoneyWorks merilis lagu yang sama dari sisi Ruka, dengan tambahan judul *another story* ("cerita yang lain"). Cara ini sudah kita lihat pada Natsuki dan Yuu, ketika satu kejadian diceritakan oleh dua orang.
+
+Ruka ternyata tidak pernah lupa. Waktu kecil, Azuki berjanji mau menjadi pacarnya kalau mereka sudah besar. Ia juga ingat hari ketika keluarga mereka memanggang makanan di tepi sungai. Panggangan roboh, arang yang menyala beterbangan, dan dahi Azuki terkena luka bakar yang berbekas walaupun Ruka berusaha melindunginya. Ruka menyalahkan dirinya sejak hari itu. Ketika Azuki menghindar, ia mengira Azuki membencinya.
+
+Ruka juga tidak punya pacar. Azuki salah paham. Kamu bisa menonton versi Ruka sampai habis untuk melihat bagaimana Azuki mulai mengetahuinya.
+
+<figure class="dawnbook-video">
+<div class="embed-responsive">
+<iframe src="https://www.youtube-nocookie.com/embed/HPO5c7jC4N8" title="Video musik Ima, Koi ga Hajimare another story dari HoneyWorks" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</div>
+<figcaption>Ima, Koi ga Hajimare -another story-, kanal resmi HoneyWorks. Tunggu adegan Azuki di depan toko pada detik-detik terakhir.</figcaption>
+</figure>
+
+Di adegan terakhir itu, Azuki mendengar dua siswi dari sekolah lain membicarakan Ruka. Salah satunya berkata bahwa ia tidak berpacaran dengan Ruka. Kabar tentang pacar Ruka ternyata keliru. Azuki memanggil mereka, dan videonya berhenti di situ.
+
+## Kiyotake Juga Berlatih Menyatakan Cinta
+
+Azuki disukai satu orang lagi, yaitu Kiyotake, adik Ruka. Lagunya keluar pada Oktober 2025 dengan judul *Mukatsuku* ("Menyebalkan"). Kiyotake ingin menyatakan cinta kepada Azuki dan terus berlatih di depan temannya, Koma. Dulu Natsuki, ibunya, memakai kata latihan untuk menutupi pengakuan yang sungguhan. Kiyotake benar-benar berlatih, sedangkan Koma, temannya sejak SMP, mendengarkan sambil menyimpan rasa suka kepada Kiyotake.
+
+Orang tua mereka ikut muncul dalam drama suara, cerita yang hanya bisa didengar, di acara khusus tadi. Mereka makan bersama menjelang anak-anak masuk sekolah. Miou tidak bisa datang karena ia guru seni di SMA itu dan sedang menyiapkan upacara penerimaan murid. Natsuki berharap anak-anak itu menikmati cinta dan kegiatan klub. Sota langsung panik membayangkan ada anak laki-laki yang diam-diam mengintip Azuki. Teman-temannya mengingatkan bahwa anak seperti itu adalah Sota sendiri waktu SMA.
+
+## Game HoneyWorks Premium Live Tutup pada 2023
+
+Sebelum bertemu anak-anak ini, penggemar bisa bermain bersama orang tua mereka dalam *HoneyWorks Premium Live*. Game ponsel itu dibuka pada November 2020. Pemain mengetuk layar mengikuti irama lagu dan membaca cerita para tokohnya.
+
+Game itu ditutup pada 31 Maret 2023, pukul tiga sore, karena pengelolanya merasa akan sulit memberi layanan yang memuaskan. Beberapa menit sebelumnya, masih ada pemain yang masuk ke ruang bermain bersama. Tokoh-tokohnya kehilangan satu tempat, lalu dua tahun kemudian mereka kembali sebagai orang tua.
+
+## Perjalanan Lagu HoneyWorks dari 2011 sampai 2025
+
+Perjalanan seri ini bisa dibagi menjadi empat masa. Masa pertama berisi lagu, mulai dari *Hatsukoi no Ehon* ("Buku Bergambar Cinta Pertama") pada 2011 dan lagu latihan Natsuki pada 2012. Masa kedua membawa tokohnya ke novel pada 2014, dua film pada 2016, dan serial televisi pada 2017. Masa ketiga diramaikan para idol, dengan film LIP×LIP dan game pada 2020 serta *Kawaikute Gomen* ("Maaf ya, Aku Imut") pada 2022, sampai game tutup pada 2023. Masa keempat dimulai oleh anak-anak pada 2025.
+
+```mermaid
+timeline
+    accTitle: Linimasa seri dari lagu pertama sampai generasi anak-anak
+    accDescr: Lagu pertama pada 2011 dan lagu latihan pada 2012, novel pada 2014, dua film pada 2016 dan serial televisi pada 2017, film LIP×LIP dan game pada 2020, Kawaikute Gomen pada 2022, game tutup pada 2023, dan generasi anak-anak pada 2025.
+    2011-2012 : 2011, lagu pertama : 2012, lagu latihan
+    2014-2017 : 2014, novel : 2016, dua film : 2017, serial televisi
+    2020-2023 : 2020, film LIP×LIP dan game : 2022, Kawaikute Gomen : 2023, game tutup
+    2025 : Generasi anak-anak diumumkan
+```
+
+Lagu pertama pada 2011 bercerita tentang Miou, yang bertanya-tanya apa jadinya kalau dulu ia lebih berani mendekati Haruki. Pada 2025, Azuki berada di sekolah yang sama, satu angkatan dengan putra Miou. Ia juga belum berani bertanya langsung kepada orang yang ia sukai. Dari lagu Ruka, kita sudah tahu bahwa perasaannya berbalas. Azuki masih harus mencari tahu sendiri.
+
+
+<!-- Chapter: 13_referensi -->
+
+## Referensi
+
+Buku ini adalah karya penggemar yang tidak resmi. HoneyWorks, KADOKAWA, Aniplex, dan pemegang hak lain tidak terlibat dalam penulisannya. Lagu, tokoh, dan judul yang dibahas di sini milik pemegang haknya masing-masing. Cerita lagu, film, dan novelnya kuringkas dengan kata-kata sendiri, tanpa mengutip lirik.
+
+Hampir semua sumbernya berbahasa Jepang, dan judul halamannya ditulis seperti aslinya supaya mudah kamu cari. Semua halaman dibuka pada 24 Desember 2026. Singkatan t.t. berarti tanpa tahun.
+
+Tidak semua sumber sama kuat. Jalan cerita novel pertama di bab 5 kubaca lewat terjemahan penggemar yang tidak resmi, jadi terjemahannya tidak kutautkan. Akhir cerita kedua film, beberapa episode serial TV, dan sebagian hubungan antartokoh hanya kutemukan di Wikipedia, wiki penggemar, dan blog penonton. Periksa lagi kalau kamu ingin mengutipnya.
+
+Animate Times. (2020, 24 Desember). [*映画『HoneyWorks 10th Anniversary “LIP×LIP FILM×LIVE”』Gom、shito、ヤマコインタビュー*](https://animatetimes.com/news/details.php?id=1608787986).
+
+Animate Times. (2022, 15 April). [*春アニメ『ヒロインたるもの』HoneyWorks公式インタビューが到着*](https://animatetimes.com/news/details.php?id=1650001600).
+
+Animate Times. (2026, 18 Juli). [*夏樹たちのまっすぐな"好き"が眩しすぎる『告白実行委員会』完全ガイド｜桜丘高校で紡がれる恋愛シリーズ＆アイドルシリーズのキャラクターを徹底解説！*](https://article.yahoo.co.jp/detail/a7c2264c1efe1b3499a91dff634a9e02456329e8).
+
+Animate Times. (2026, 11 Agustus). [*『告白実行委員会』完全ガイド｜新シリーズのキャラ＆楽曲を総まとめ*](https://www.animatetimes.com/news/details.php?id=1786361770).
+
+Aniplex. (t.t.). [*CHARACTER*](https://honeyworks-movie.jp/1st/sp/character).
+
+Aniplex. (t.t.). [*いつだって僕らの恋は10センチだった。*](https://www.honeyworks-movie.jp/).
+
+Aniplex. (2016, 22 November). [*本編劇中歌、HoneyWorks meets まふまふが歌う「好きと好きの方程式」、LIP×LIP（勇次郎・愛蔵／CV：内山昂輝・島﨑信長）が歌う「ロメオ」の2曲を解禁！*](https://www.aniplex.co.jp/lineup/honeyworks/news/detail/?id=40851).
+
+Aniplex USA. (2016, 19 September). [*I''ve Always Liked You Trailer*](https://www.youtube.com/watch?v=EQbOQJx2ZWE) [Video]. YouTube.
+
+Aniplex USA. (2017, 2 November). [*Our love has always been 10 centimeters apart Trailer*](https://www.youtube.com/watch?v=ZGoG763vXMA) [Video]. YouTube.
+
+Aoyagi, M. (2016, 14 Juni). [*中高生をターゲットにした映画『ずっと前から好きでした。』はなぜヒットしたのか*](https://www.itmedia.co.jp/business/articles/1606/14/news033.html). ITmedia.
+
+Billboard JAPAN. (2023, 8 Desember). [*【ビルボード 2023年 年間TikTok Songs Chart】HoneyWorks「可愛くてごめん (feat. かぴ)」が首位獲得*](https://www.billboard-japan.com/d_news/detail/132539/2).
+
+Billboard JAPAN. (2024, 13 Maret). [*＜インタビュー＞HoneyWorksのキャラクターの中にある音楽――“王子様”として完成したLIP×LIPと、バズよりも大切なものを語る*](https://billboard-japan.com/special/detail/4317).
+
+Billboard JAPAN. (2025, 29 Agustus). [*HoneyWorks、『告白実行委員会』新シリーズ発表　望月あずき（CV:高橋李依）が歌う新作MVも公開*](https://billboard-japan.com/d_news/detail/153067/2).
+
+CHiCO with HoneyWorks. (2018, 7 Maret). [*私、アイドル宣言*](https://www.youtube.com/watch?v=m7ddbml_vkY) [Video]. YouTube.
+
+chico workshop. (2025, 2 Maret). [*レポ・セトリ｜LIP×LIP LIVE “ジュリエッタとの契約” ～永遠に解けないkissの魔法～*](https://note.com/chico_ws/n/n02e11c0f27ca). note.
+
+chuatekming. (2018, 7 April). [*Itsudatte Bokura No Koi Wa 10 cm Datta*](https://chuatekming.wordpress.com/2018/04/07/itsudatte-bokura-no-koi-wa-10-cm-datta).
+
+Confession Executive Committee Wiki. (t.t.). [*Suki ni Naru Sono Shunkan wo. \~Kokuhaku Jikkou Iinkai\~*](https://lovecommittee.fandom.com/wiki/Suki_ni_Naru_Sono_Shunkan_wo._~Kokuhaku_Jikkou_Iinkai~). Fandom.
+
+eiga.com. (2016). [*ずっと前から好きでした。　告白実行委員会*](https://eiga.com/movie/82531/).
+
+eiga.com. (2016). [*好きになるその瞬間を。　告白実行委員会*](https://eiga.com/movie/84637/).
+
+Fanplus Music. (2014, 29 September). [*ハニワことHoneyWorksのデビューアルバムに続編の発売が決定！*](https://music.fanplus.co.jp/news/2014090442112ced2.html).
+
+Futabasha. (2025, 21 Januari). [*楽曲再生数1.4億回を突破の『可愛くてごめん』ちゅーたんの推し活を漫画化 第2弾！*](https://prtimes.jp/main/html/rd/p/000000650.000014531.html). PR TIMES.
+
+gamebiz. (2023, 10 April). [*【サービス終了、その瞬間】flaggs『HoneyWorks Premium Live（ハニプレ）』…終了間際、他のプレイヤーとのマルチライブで有終の美を飾る*](https://gamebiz.jp/news/366798).
+
+HoneyWorks. (t.t.). [*PROFILE*](https://honeyworks.jp/profile/). Situs resmi HoneyWorks.
+
+HoneyWorks. (2011, 18 November). [*初恋の絵本／HoneyWorks feat.GUMI*](https://www.nicovideo.jp/watch/sm16205143) [Video]. Niconico.
+
+HoneyWorks. (2012, 17 Mei). [*【96猫】初恋の絵本 男女視点で歌って合わせてみた【halyosy】*](https://www.nicovideo.jp/watch/sm17846438) [Video]. Niconico.
+
+HoneyWorks. (2012, 1 Agustus). [*初恋の絵本／HoneyWorks feat.GUMI*](https://www.youtube.com/watch?v=0ciRrkoK5PA) [Video]. YouTube.
+
+HoneyWorks. (2012, 27 Oktober). [*告白予行練習／HoneyWorks feat.GUMI*](https://www.nicovideo.jp/watch/sm19218102) [Video]. Niconico.
+
+HoneyWorks. (2012, 28 Oktober). [*告白予行練習／HoneyWorks feat.GUMI*](https://www.youtube.com/watch?v=YNkL6A1WRY8) [Video]. YouTube.
+
+HoneyWorks. (2012, 17 November). [*告白予行練習-another story-／HoneyWorks feat.鏡音レン*](https://www.nicovideo.jp/watch/sm19372291) [Video]. Niconico.
+
+HoneyWorks. (2012, 17 November). [*告白予行練習-another story-／HoneyWorks feat.鏡音レン*](https://www.youtube.com/watch?v=yzAw3E4UIJ4) [Video]. YouTube.
+
+HoneyWorks. (2013, 14 Maret). [*ヤキモチの答え／HoneyWorks feat.GUMI*](https://www.nicovideo.jp/watch/sm20332495) [Video]. Niconico.
+
+HoneyWorks. (2013, 14 Maret). [*ヤキモチの答え／HoneyWorks feat.GUMI*](https://www.youtube.com/watch?v=-b8h94sHfuQ) [Video]. YouTube.
+
+HoneyWorks. (2013, 9 April). [*ヤキモチの答え-another story-／HoneyWorks feat.初音ミク*](https://www.nicovideo.jp/watch/sm20565926) [Video]. Niconico.
+
+HoneyWorks. (2013, 10 April). [*ヤキモチの答え-another story-／HoneyWorks feat.初音ミク*](https://www.youtube.com/watch?v=Qlkezcz3tt4) [Video]. YouTube.
+
+HoneyWorks. (2013, 8 Agustus). [*HoneyWorks『夏コミ頒布物』*](https://ameblo.jp/honeyworks828/entry-11588663007.html). Ameba Blog.
+
+HoneyWorks. (2013, 12 Desember). [*「告白予行練習ショートストーリー」豪華キャスト発表！*](https://honeyworks.jp/news/118/). Situs resmi HoneyWorks.
+
+HoneyWorks. (2013, 13 Desember). [*「ずっと前から好きでした。」アフレコ企画スタート！*](https://ameblo.jp/honeyworks828/entry-11728269422.html). Ameba Blog.
+
+HoneyWorks. (2014, 29 Januari). [*ずっと前から好きでした。*](https://honeyworks.jp/release/hw_bestalbum/). Situs resmi HoneyWorks.
+
+HoneyWorks. (2014, 14 Februari). [*告白ライバル宣言／HoneyWorks feat.GUMI*](https://www.youtube.com/watch?v=9zlh7h76tK8) [Video]. YouTube.
+
+HoneyWorks. (2014, 1 Juni). [*告白予行練習 ヤキモチの答え*](https://honeyworks.jp/release/novel_kokuhaku_series2/). Situs resmi HoneyWorks.
+
+HoneyWorks. (2014, 26 November). [*僕じゃダメですか？ 〜「告白実行委員会」キャラクターソング集〜*](https://honeyworks.jp/release/charasong_2ndal). Situs resmi HoneyWorks.
+
+HoneyWorks. (2015, 24 Juli). [*東京サマーセッション／HoneyWorks feat.GUMI×flower*](https://www.youtube.com/watch?v=q0T7Ex7MkLM) [Video]. YouTube.
+
+HoneyWorks. (2015, 24 Juli). [*東京サマーセッション ／ HoneyWorks （sana×CHiCO）*](https://www.nicovideo.jp/watch/sm26776262) [Video]. Niconico.
+
+HoneyWorks. (2016, 13 Desember). [*映画『好きになるその瞬間を。～告白実行委員会～』第2弾本予告 HoneyWorks meets まふまふVer.*](https://www.youtube.com/watch?v=hl9RMAbrkY0) [Video]. YouTube.
+
+HoneyWorks. (2017). [*HoneyWorks Newシングル！『東京ウインターセッション feat. 瀬戸口優・榎本夏樹・望月蒼太・早坂あかり・芹沢春輝・合田美桜(CV:神谷浩史・戸松遥・梶裕貴・阿澄佳奈・鈴村健一・豊崎愛生)』*](https://honeyworks.jp/honeyworks-sg_ed). Situs resmi HoneyWorks.
+
+HoneyWorks. (2017, 28 Agustus). [*2017年11月24日 毎週金曜夜24:00～「いつだって僕らの恋は１０センチだった。」放送決定！*](https://honeyworks.jp/news/2298/). Situs resmi HoneyWorks.
+
+HoneyWorks. (2018, 30 Januari). [*CHiCO with HoneyWorks セカンド・フル・アルバム「私を染める i の歌」2月28日に発売決定！*](https://honeyworks.jp/news/4215). Situs resmi HoneyWorks.
+
+HoneyWorks. (2018, 26 November). [*明日11月27日(火)より「LIP×LIP LIVE “first kiss” ～どっちのkissか、選べよ。～」オフィシャルホームページ先行スタート！*](https://honeyworks.jp/news/4762). Situs resmi HoneyWorks.
+
+HoneyWorks. (2019, 1 Juni). [*告白予行練習 大嫌いなはずだった。*](https://honeyworks.jp/release/novel_daikirai). Situs resmi HoneyWorks.
+
+HoneyWorks. (2019, 22 November). [*大嫌いなはずだった。 feat. 榎本虎太朗・瀬戸口雛（CV：花江夏樹・麻倉もも）／HoneyWorks*](https://www.nicovideo.jp/watch/sm35983045) [Video]. Niconico.
+
+HoneyWorks. (2019, 23 November). [*大嫌いなはずだった。 feat. 榎本虎太朗・瀬戸口雛（CV：花江夏樹・麻倉もも）／HoneyWorks*](https://www.youtube.com/watch?v=zARhHJNrpnU) [Video]. YouTube.
+
+HoneyWorks. (2020, 15 Oktober). [*LIP×LIP映画『HoneyWorks 10th Anniversary “LIP×LIP FILM×LIVE”』 2020年12月25日公開決定！アニメパートに加えて、バーチャルライブも同時上映！！*](https://honeyworks.jp/news/6755). Situs resmi HoneyWorks.
+
+HoneyWorks. (2020, 6 November). [*【MV】婚約戦争 feat. 瀬戸口優×望月蒼太×芹沢春輝（CV：神谷浩史・梶裕貴・鈴村健一）／HoneyWorks*](https://www.youtube.com/watch?v=dKyjWeyeWDE) [Video]. YouTube.
+
+HoneyWorks. (2021, 4 Agustus). [*Re: Hatsukoi No Ehon*](https://www.youtube.com/watch?v=NnvtqapOu6g) [Video]. YouTube.
+
+HoneyWorks. (2021, 10 November). [*東京スプリングセッション feat. 瀬戸口優・榎本夏樹・望月蒼太・早坂あかり・芹沢春輝・合田美桜（CV：神谷浩史・戸松遥・梶裕貴・阿澄佳奈・鈴村健一・豊崎愛生） を投稿しました。*](https://honeyworks.jp/news/7776/). Situs resmi HoneyWorks.
+
+HoneyWorks. (2022, 24 Maret). [*TVアニメ「ヒロインたるもの！～嫌われヒロインと内緒のお仕事～」4月7日（木）より放送開始決定！新キービジュアル＆エンディング主題歌＆第2弾PV＆配信情報も公開！*](https://honeyworks.jp/news/8080). Situs resmi HoneyWorks.
+
+HoneyWorks. (2022, 28 April). [*選んでくれてありがとう。 feat. 榎本虎太朗・瀬戸口雛（CV：花江夏樹・麻倉もも）／HoneyWorks*](https://www.nicovideo.jp/watch/sm40383456) [Video]. Niconico.
+
+HoneyWorks. (2022, 23 Juni). [*【MV】ジュリエッタ／LIP×LIP（勇次郎・愛蔵／CV：内山昂輝・島﨑信長）【HoneyWorks】*](https://www.youtube.com/watch?v=8rMHu72DttM) [Video]. YouTube.
+
+HoneyWorks. (2022, 13 Agustus). [*告白実行委員会 -FLYING SONGS- 恋してる*](https://honeyworks.jp/release/cd_al2022). Situs resmi HoneyWorks.
+
+HoneyWorks. (2022, 18 November). [*可愛くてごめん feat. ちゅーたん（CV：早見沙織）／HoneyWorks*](https://www.youtube.com/watch?v=K4xLi8IF1FM) [Video]. YouTube.
+
+HoneyWorks. (2023, 31 Januari). [*「HoneyWorks Premium Live」運営サービス終了のお知らせ*](https://honeyworks.jp/news/8957). Situs resmi HoneyWorks.
+
+HoneyWorks. (2025, 29 Agustus). [*HoneyWorks & CHiCO with HoneyWorksスペシャル特番① スタジオライブ／ボイスドラマ／キャラクター発表／キャスト映像など*](https://www.youtube.com/watch?v=BFgPlzIjCRw) [Video]. YouTube.
+
+HoneyWorks. (2025, 29 Agustus). [*今、恋がはじまれ。 feat. 望月あずき（CV：高橋李依）／HoneyWorks*](https://www.youtube.com/watch?v=xQcGY251rbw) [Video]. YouTube.
+
+HoneyWorks. (2025, 29 Agustus). [*告白実行委員会の新シリーズを発表！新作ＭＶと新キャラクター＆キャストを公開！子供世代による新たな恋の物語が始まる―！*](https://honeyworks.jp/news/10971). Situs resmi HoneyWorks.
+
+HoneyWorks. (2025, 19 September). [*今、恋がはじまれ。 -another story- feat. 瀬戸口流歌（CV：大塚剛央）／HoneyWorks*](https://www.youtube.com/watch?v=HPO5c7jC4N8) [Video]. YouTube.
+
+HoneyWorks. (2025, 17 Oktober). [*10/18(土)より『ムカつく』楽曲配信スタート！*](https://honeyworks.jp/news/11058). Situs resmi HoneyWorks.
+
+HoneyWorks. (2025, 17 Oktober). [*ムカつく feat. 瀬戸口清武（CV：岡本信彦）／HoneyWorks*](https://www.youtube.com/watch?v=5bAknWIXS3M) [Video]. YouTube.
+
+Hosokawa, Y. (2016, 27 April). [*映画「ずっと前から好きでした。～告白実行委員会～」原作・音楽／HoneyWorksインタビュー「大事に描いてくださいました」*](https://animeanime.jp/article/2016/04/27/28270.html). Anime! Anime!.
+
+Iida, I. (2020, 15 Januari). [*中高生女子に支持され続けるボカロ小説　HoneyWorks『告白予行練習』シリーズの魅力とは*](https://news.yahoo.co.jp/expert/articles/4289322640aa9b0135702c0d43db00913dcf4d67). Yahoo! News.
+
+KADOKAWA. (t.t.). [*「告白予行練習」シリーズ特設サイト｜角川ビーンズ文庫*](https://promo.kadokawa.co.jp/kokuhakuyokorenshu/).
+
+KADOKAWA. (2014, 1 Februari). [*告白予行練習*](https://www.kadokawa.co.jp/product/321308000024/).
+
+KADOKAWA. (2018, 15 Januari). [*いつだって僕らの恋は１０センチだった。*](https://www.kadokawa.co.jp/product/321708000445/).
+
+KADOKAWA. (2021, 1 Desember). [*シリーズ関連累計300万部突破！　HoneyWorks原案・大人気「告白」シリーズ最新刊、『告白予行練習　乙女どもよ。』が2021年12月1日（水）発売！*](https://group.kadokawa.co.jp/information/promotional_topics/article-3987.html).
+
+Kakao Japan. (2019, 27 Desember). [*【ピッコマ】HoneyWorksのアイドルキャラクターmonaが主人公のオールカラー縦読みマンガ『私、アイドル宣言』を3話先行無料配信！*](https://excite.co.jp/news/article/Prtimes_2019-12-27-3707-202). Excite News.
+
+LIP×LIP Movie Project. (2020). [*CHARACTER, HoneyWorks 10th Anniversary “LIP×LIP FILM×LIVE”*](https://www.honeyworks-anime.jp/character/).
+
+LIP×LIP Movie Project. (2020). [*SETLIST, HoneyWorks 10th Anniversary “LIP×LIP FILM×LIVE”*](https://honeyworks-anime.jp/setlist/).
+
+LIP×LIP Movie Project. (2020). [*STORY, HoneyWorks 10th Anniversary “LIP×LIP FILM×LIVE”*](https://honeyworks-anime.jp/story/).
+
+LisAni! (2014, 24 Oktober). [*HoneyWorks、メジャー2ndアルバム『僕じゃダメですか？』の発売を記念して前作に続きアフレコ企画がスタート！*](https://www.lisani.jp/0000007386/).
+
+LisAni! (2016, 22 Mei). [*HoneyWorks原案のアニメ映画大ヒットを記念して『5000人の声援で告白を応援しよう！』国内最大級の「告白応援上映」開催決定！*](https://www.lisani.jp/0000013744/).
+
+LisAni! (2021, 30 Juni). [*HoneyWorksプロデュースの女性アイドルmona（CV：夏川椎菜）、待望の1stアルバムリリース決定！*](https://lisani.jp/0000177975).
+
+Martin, T. (2018, 5 Januari). [*Our love has always been 10 centimeters apart. Episodes 1-6 streaming*](https://animenewsnetwork.com/review/our-love-has-always-been-10-centimeters-apart./episodes-1-6/.125979). Anime News Network.
+
+MIHOシネマ. (2019, 21 Oktober). [*映画『ずっと前から好きでした。～告白実行委員会～』のネタバレあらすじ結末と感想*](https://mihocinema.com/zuttomaekara-suki-70764).
+
+Niconico Info. (2013, 27 November). [*ハニーワークス、恋愛ソングベスト集リリース*](https://blog.nicovideo.jp/niconews/ni043044.html).
+
+NTT QONOQ. (2024, 9 Desember). [*HoneyWorksの大人気バーチャルアイドルユニット「LIP×LIP」3Dバーチャルワンマンライブの開催が決定！*](https://prtimes.jp/main/html/rd/p/000000123.000110582.html). PR TIMES.
+
+ORICON NEWS. (2015, 15 Juli). [*HoneyWorksの『告白実行委員会』劇場アニメ化　声優に神谷、梶、鈴村ら*](https://oricon.co.jp/news/2056030/full).
+
+ORICON NEWS. (2023, 1 November). [*TikTokで人気の「可愛くてごめん （feat. かぴ）」が、1億回再生を突破【オリコンランキング】*](https://www.oricon.co.jp/news/2300830/full/).
+
+PASH! PLUS. (2020, 24 Desember). [*「10周年の集大成的な映画ができた」HoneyWorks結成10周年インタビュー！活動する中で一番大切にしてきたこととは…*](https://pashplus.jp/interview/200871).
+
+RABUJOI. (2017). [*Itsudatte Bokura no Koi wa 10 cm Datta.*](https://rabujoi.wordpress.com/category/anime-reviews/fall-2017/itsudatte-bokura-no-koi-wa-10-cm-datta).
+
+Shigenobu, A. (2020, 20 Februari). [*“青春と胸キュン”に定評あり！　結成10周年・HoneyWorksの魅力*](https://ananweb.jp/categories/entertainment/15124). anan.
+
+Sony Music (Japan). (2014, 10 November). [*HoneyWorks　『初恋の絵本 feat.合田美桜(CV：豊崎愛生)』*](https://www.youtube.com/watch?v=bSUBiMCZAoo) [Video]. YouTube.
+
+Sony Music (Japan). (2014, 14 November). [*HoneyWorks 『告白予行練習 feat.榎本夏樹(CV：戸松遥)』*](https://www.youtube.com/watch?v=RxIeyXLba8k) [Video]. YouTube.
+
+Sony Music (Japan). (2017, 22 Februari). [*HoneyWorks 『ロメオ -N.Edit-／LIP×LIP(勇次郎・愛蔵／CV.内山昂輝・島﨑信長)』*](https://www.youtube.com/watch?v=00DPgfp7j3Y) [Video]. YouTube.
+
+Sony Music (Japan). (2017, 20 Desember). [*HoneyWorks 『聞こえますか feat. 春輝＜幼少期＞ (CV：こいぬ) -N.Edit-』*](https://www.youtube.com/watch?v=RIqGiYjEJWo) [Video]. YouTube.
+
+Sugie, Y. (2020, 20 Desember). [*HoneyWorks　愛してやまないLIP×LIPを語る「一緒に成長していきたいし、どんどん大きくなっていってほしい」*](https://spice.eplus.jp/articles/280268). SPICE.
+
+Sugiyama, H. (2023, 29 Maret). [*HoneyWorksならではの楽曲制作の工夫　Gom・shito・ヤマコが語る、J-POPシーンへの広がり*](https://realsound.jp/2023/03/post-1291608.html). Real Sound.
+
+Toyosu PIT. (2025). [*LIP×LIP LIVE “ジュリエッタとの契約” ～永遠に解けないkissの魔法～*](https://toyosu.pia-pit.jp/schedule/202502/7693.html).
+
+Uta-Net. (2017, 6 Desember). [*Re:初恋の絵本 feat. 合田美桜(豊崎愛生) 歌詞*](https://www.uta-net.com/song/241018/).
+
+UtaTen. (t.t.). [*初恋の絵本 歌詞 HoneyWorks feat. GUMI*](https://utaten.com/lyric/xa17021501/).
+
+UtaTen. (t.t.). [*告白予行練習 歌詞 榎本夏樹(戸松遥)*](https://utaten.com/lyric/mo15090407).
+
+Wikipedia. (t.t.). [*LIP×LIP FILM×LIVE〜この世界の楽しみ方〜*](https://ja.wikipedia.org/wiki/LIP%C3%97LIP_FILM%C3%97LIVE%E3%80%9C%E3%81%93%E3%81%AE%E4%B8%96%E7%95%8C%E3%81%AE%E6%A5%BD%E3%81%97%E3%81%BF%E6%96%B9%E3%80%9C).
+
+Wikipedia. (t.t.). [*Suki ni Naru Sono Shunkan o*](https://en.wikipedia.org/wiki/Suki_ni_Naru_Sono_Shunkan_o).
+
+Wikipedia. (t.t.). [*Zutto Mae Kara Suki Deshita*](https://en.wikipedia.org/wiki/Zutto_Mae_Kara_Suki_Deshita).
+
+Wikipedia. (t.t.). [*ヒロインたるもの!〜嫌われヒロインと内緒のお仕事〜*](https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%AD%E3%82%A4%E3%83%B3%E3%81%9F%E3%82%8B%E3%82%82%E3%81%AE!%E3%80%9C%E5%AB%8C%E3%82%8F%E3%82%8C%E3%83%92%E3%83%AD%E3%82%A4%E3%83%B3%E3%81%A8%E5%86%85%E7%B7%92%E3%81%AE%E3%81%8A%E4%BB%95%E4%BA%8B%E3%80%9C).
+
+Wikipedia. (t.t.). [*告白実行委員会〜恋愛シリーズ〜*](https://ja.wikipedia.org/wiki/%E5%91%8A%E7%99%BD%E5%AE%9F%E8%A1%8C%E5%A7%94%E5%93%A1%E4%BC%9A%E3%80%9C%E6%81%8B%E6%84%9B%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%80%9C).
+
+ヒロインたるもの製作委員会. (2022). [*STORY, TVアニメ『ヒロインたるもの』公式サイト*](https://honeyworks-tvanime.com/story/).
+
+ヒロインたるもの製作委員会. (2022, 3 Februari). [*成海聖奈、成海萌奈のキャラクタービジュアル＆キャスト発表*](https://honeyworks-tvanime.com/article/post87/).',
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -23401,7 +24524,7 @@ Setiap tahun, jutaan orang melintasi batas negara untuk bekerja, belajar, atau b
 
 ### 2. Kesehatan Mental (*Mental Health Awareness*)
 
-Banyak orang yang merasa "gagal" atau "depresi" saat berada di luar negeri tanpa menyadari bahwa mereka sebenarnya sedang mengalami fase gegar budaya yang normal. Mengetahui hal ini dapat mengurangi rasa bersalah dan kecemasan berlebih.
+Banyak orang yang merasa "gagal" atau "depresi" saat berada di luar negeri tanpa menyadari bahwa mereka sebenarnya sedang mengalami fase gegar budaya yang normal. Mengetahui hal ini dapat mengurangi rasa bersalah dan kecemasan berlebih. Namun, kalau perasaan itu bertahan lebih dari dua minggu atau mengganggu keseharianmu, temui psikolog atau dokter, dan segera cari bantuan jika muncul pikiran untuk menyakiti diri.
 
 ### 3. Pengembangan Diri (*Personal Growth*)
 
@@ -23654,7 +24777,7 @@ Muncul pikiran seperti, *"Tidak ada yang mengerti saya di sini,"* atau *"Saya ti
 
 ## 2. Gejala Fisik
 
-Ketika pikiran stres, tubuh akan mengirimkan sinyal peringatan. Gejala fisik ini nyata dan sering kali disalahartikan sebagai penyakit medis biasa.
+Ketika pikiran stres, tubuh akan mengirimkan sinyal peringatan. Gejala fisik ini nyata, tetapi keluhan yang sama bisa juga berasal dari penyakit. Kalau keluhanmu berat, sering berulang, atau berlangsung berhari-hari, periksakan dulu ke dokter sebelum menyimpulkan bahwa penyebabnya gegar budaya.
 
 ### Gangguan Tidur (Insomnia atau Hipersomnia)
 
@@ -23676,7 +24799,7 @@ Ini bisa bermanifestasi dalam dua cara:
 
 ### Keluhan Psikosomatis
 
-Terkadang, stres bermanifestasi dalam bentuk nyeri fisik yang tidak memiliki penyebab medis yang jelas, seperti:
+Terkadang dokter tidak menemukan penyebab medis yang jelas, dan keluhan di tubuh itu berkaitan dengan stres, seperti:
 
 - Sakit kepala atau migrain yang sering muncul.
 - Gangguan pencernaan (sakit perut atau diare).
@@ -23714,7 +24837,7 @@ Dalam kondisi itu, $E\_{\text{sisa}}$ menjadi negatif. Inilah titik ketika gejal
 
 ## Kisah Budi di Jerman
 
-Budi baru pindah ke Berlin untuk bekerja. Pada bulan kedua, ia mulai sering mengalami sakit kepala hebat setiap sore. Ia juga merasa marah ketika kasir supermarket menegurnya karena tidak menyusun belanjaan dengan cepat. Budi mengira ia sakit fisik, tetapi setelah berkonsultasi, ia menyadari bahwa ia mengalami gejala gegar budaya. Tubuhnya bereaksi terhadap stres karena terus-menerus harus menerjemahkan bahasa Jerman dan memahami etika antrean yang ketat.
+Budi baru pindah ke Berlin untuk bekerja. Pada bulan kedua, ia mulai sering mengalami sakit kepala hebat setiap sore. Ia juga merasa marah ketika kasir supermarket menegurnya karena tidak menyusun belanjaan dengan cepat. Budi mengira ia sakit fisik, tetapi setelah berkonsultasi dengan dokter, ia menyadari bahwa ia mengalami gejala gegar budaya. Tubuhnya bereaksi terhadap stres karena terus-menerus harus menerjemahkan bahasa Jerman dan memahami etika antrean yang ketat.
 
 **Apa yang dialami Budi?**
 
@@ -23730,7 +24853,7 @@ Budi baru pindah ke Berlin untuk bekerja. Pada bulan kedua, ia mulai sering meng
 - *Apakah saya merasa enggan untuk berinteraksi dengan orang lokal karena takut salah bicara?*
 - *Apakah pola tidur saya berubah drastis sejak pindah ke sini?*
 
-Jika kamu menjawab "Ya" pada sebagian besar pertanyaan di atas, kemungkinan besar kamu sedang mengalami fase intens dari gejala gegar budaya.
+Jika kamu menjawab "Ya" pada sebagian besar pertanyaan di atas, mungkin kamu sedang mengalami gejala gegar budaya. Kelelahan dan perubahan tidur bisa juga punya penyebab lain, jadi periksakan ke dokter kalau keduanya tidak kunjung membaik.
 
 ## Ringkasan Gejala
 
@@ -24023,7 +25146,7 @@ Jika mayoritas jawaban kamu adalah **Ya**, selamat! Kamu telah berhasil melewati
 
 Berada di lingkungan baru sering kali terasa seperti mencoba menjalankan perangkat lunak terbaru pada perangkat keras lama. Ada jeda, kesalahan sistem, dan terkadang sistem mati total (crash). Dalam konteks budaya, "crash" ini dikenal sebagai stres akulturatif.
 
-Strategi koping adalah kumpulan teknik dan mekanisme yang kita gunakan untuk mengelola tuntutan internal maupun eksternal yang dianggap membebani sumber daya pribadi kita. Di bagian ini, kita akan mempelajari bagaimana mengubah tekanan budaya menjadi proses pertumbuhan yang terstruktur.
+[Strategi koping](/books/mekanisme-koping-dan-manajemen-stres/) adalah kumpulan teknik dan mekanisme yang kita gunakan untuk mengelola tuntutan internal maupun eksternal yang dianggap membebani sumber daya pribadi kita. Di bagian ini, kita akan mempelajari bagaimana mengubah tekanan budaya menjadi proses pertumbuhan yang terstruktur.
 
 ### 1. Memahami Persamaan Stres Budaya
 
@@ -24061,7 +25184,7 @@ Koping kognitif melibatkan perubahan cara kamu memproses informasi tentang buday
 Menghadapi gegar budaya membutuhkan ketahanan emosional. Berikut adalah teknik praktis untuk menjaga kesehatan mental:
 
 - **Penerimaan (Radical Acceptance):** Terimalah bahwa merasa bingung, sedih, atau marah adalah bagian normal dari proses. Jangan menekan emosi tersebut.
-- **Self-Compassion (Welas Asih Diri):** Berbicaralah kepada diri sendiri seperti kamu berbicara kepada sahabat yang sedang kesulitan.
+- **[Self-Compassion](/books/resiliensi-dan-ketangguhan/) (Welas Asih Diri):** Berbicaralah kepada diri sendiri seperti kamu berbicara kepada sahabat yang sedang kesulitan.
 - **Teknik Grounding 5-4-3-2-1:** Saat merasa kewalahan oleh hiruk-pikuk lingkungan asing, fokuslah pada:
   1. 5 benda yang bisa kamu **lihat**.
   2. 4 benda yang bisa kamu **sentuh**.
@@ -24126,7 +25249,7 @@ Dalam 4 bulan, tingkat stres akulturatif Sari menurun, dan dia mulai menikmati d
 
 ## Pentingnya Komunikasi Nonverbal dalam Integrasi
 
-Pernahkah kamu merasa bingung ketika seseorang mengangguk tetapi sebenarnya ia bermaksud mengatakan "tidak" kepadamu? Atau mungkin kamu merasa tidak nyaman karena seseorang berdiri terlalu dekat dengan kamu saat berbicara? Keduanya adalah contoh **komunikasi nonverbal**.
+Pernahkah kamu merasa bingung ketika seseorang mengangguk tetapi sebenarnya ia bermaksud mengatakan "tidak" kepadamu? Atau mungkin kamu merasa tidak nyaman karena seseorang berdiri terlalu dekat dengan kamu saat berbicara? Keduanya adalah contoh **[komunikasi nonverbal](/books/kecerdasan-interpersonal/)**.
 
 Dalam proses integrasi budaya, kata-kata hanyalah puncak dari gunung es. Di bawah permukaan air, terdapat massa besar berupa bahasa tubuh, kontak mata, dan penggunaan ruang yang menentukan apakah kamu akan "tenggelam" atau "berenang" di lingkungan baru.
 
@@ -24556,8 +25679,8 @@ Thomas, D. C., & Inkson, K. (2017). *Cultural intelligence: Surviving and thrivi
 Triandis, H. C. (1995). *Individualism & collectivism*. Westview Press. [https://openlibrary.org/works/OL3525788W](https://openlibrary.org/works/OL3525788W)
 
 Ward, C., Bochner, S., & Furnham, A. (2001). *The psychology of culture shock* (2nd ed.). Routledge. [https://doi.org/10.4324/9780203992258](https://doi.org/10.4324/9780203992258)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -24590,7 +25713,7 @@ Secara etimologis, kata **Neuroplastisitas** berasal dari dua kata:
 
 > **Definisi:** Neuroplastisitas adalah kemampuan otak untuk mengorganisasi ulang dirinya sendiri dengan membentuk koneksi saraf baru sepanjang hidup. Proses ini memungkinkan sel-sel saraf (neuron) di otak untuk merespons situasi baru atau perubahan di lingkungan.
 
-Sederhananya, neuroplastisitas adalah alasan mengapa kita bisa belajar keterampilan baru, melupakan kebiasaan lama, dan pulih dari cedera otak. Otak kamu hari ini secara fisik berbeda dengan otak kamu kemarin, karena pengalaman yang kamu lalui telah "memahat" sirkuit saraf yang baru.
+Sederhananya, neuroplastisitas adalah alasan mengapa kita bisa belajar keterampilan baru, melupakan [kebiasaan lama](/books/kenapa-kebiasaan-susah-diubah/), dan pulih dari cedera otak. Otak kamu hari ini secara fisik berbeda dengan otak kamu kemarin, karena pengalaman yang kamu lalui telah "memahat" sirkuit saraf yang baru.
 
 ## 2\. Pergeseran Paradigma dari Statis ke Dinamis
 
@@ -24647,7 +25770,7 @@ Artinya, perubahan struktur otak ($\Delta$) adalah fungsi ($f$) dari seberapa be
 
 Di luar laboratorium, neuroplastisitas memiliki dampak nyata dalam kehidupan manusia, misalnya pada tiga kelompok berikut.
 
-- **Pemulihan Stroke**: Dulu, penderita stroke yang lumpuh dianggap tidak akan bisa sembuh. Sekarang, dengan terapi fisik yang intensif, pasien dapat "mengajar" bagian otak yang sehat untuk mengambil alih fungsi bagian yang rusak, sehingga mereka bisa berjalan atau berbicara kembali.
+- **Pemulihan Stroke**: Dulu, penderita stroke yang lumpuh dianggap tidak akan bisa sembuh. Sekarang, dengan terapi yang intensif, sebagian pasien dapat "mengajar" bagian otak yang sehat untuk mengambil alih fungsi bagian yang rusak, sehingga mereka bisa berjalan atau berbicara kembali. Hasilnya berbeda pada tiap orang, dan sebagian masih hidup dengan keterbatasan. Latihannya dipandu dokter dan terapis.
 - **Belajar Bahasa Saat Dewasa**: Penelitian menemukan penebalan pada *Cerebral Cortex* orang dewasa yang belajar bahasa baru, petunjuk bahwa "plastisitas" masih bekerja.
 - **Musisi Profesional**: Pemindaian otak pada pemain biola menunjukkan bahwa area korteks somatosensorik yang mewakili jari tangan kiri mereka lebih besar dibandingkan orang yang bukan musisi.
 
@@ -24714,7 +25837,7 @@ Tidak semua pesan kimiawi itu sama. Dalam konteks pembelajaran, ada beberapa akt
 
 - **Glutamat:** Neurotransmitter "gas" atau eksitatori yang paling utama. Ia bertanggung jawab atas penguatan koneksi antarsaraf. Rumus kimianya adalah $C\_5H\_9NO\_4$.
 - **GABA:** Neurotransmitter "rem" atau inhibitori. Berfungsi menenangkan otak agar tidak terjadi kelebihan informasi (*overload*).
-- **Dopamin:** Neurotransmitter "hadiah" (*reward*). Saat kamu berhasil memecahkan soal sulit, dopamin dilepaskan, membuat otak menandai aktivitas tersebut sebagai sesuatu yang penting untuk diingat.
+- **[Dopamin](/books/neurobiologi-motivasi-dopamin/):** Neurotransmitter "hadiah" (*reward*). Saat kamu berhasil memecahkan soal sulit, dopamin dilepaskan, membuat otak menandai aktivitas tersebut sebagai sesuatu yang penting untuk diingat.
 
 ## 5\. Mengapa Belajar Itu Melelahkan?
 
@@ -24896,7 +26019,7 @@ Prinsip Hebbian menjelaskan mengapa teknik *Habit Stacking* efektif. Jika kamu i
 
 ### B. Terapi Rehabilitasi
 
-Pasien stroke sering menggunakan prinsip ini untuk memulihkan fungsi gerak. Dengan mencoba menggerakkan anggota tubuh secara berulang sambil memvisualisasikannya, mereka berusaha memaksa neuron-neuron yang tersisa untuk "menyala bersama" dan membentuk jalur baru guna menggantikan jalur yang rusak.
+Pasien stroke sering menggunakan prinsip ini untuk memulihkan fungsi gerak. Dengan mencoba menggerakkan anggota tubuh secara berulang sambil memvisualisasikannya, mereka berusaha memaksa neuron-neuron yang tersisa untuk "menyala bersama" dan membentuk jalur baru guna menggantikan jalur yang rusak. Latihan ini dipandu dokter dan terapis. Hasilnya berbeda pada tiap orang, dan sebagian pasien masih punya keterbatasan gerak setelahnya.
 
 ### C. Pembelajaran Skill Kompleks (Video Game atau Mengetik)
 
@@ -25654,7 +26777,7 @@ Pendidikan masa depan akan beralih dari penguasaan materi statis menuju pengemba
 
 1. **Fleksibilitas Kognitif:** Melatih otak untuk beralih antarkonsep dengan cepat.
 2. **Regulasi Emosi:** Memahami bahwa sistem limbik (emosi) yang tenang sangat membantu prefrontal cortex (logika) bekerja optimal.
-3. **Metakognisi:** Mengajarkan siswa untuk memahami bagaimana otak mereka belajar, sehingga mereka bisa menjadi arsitek bagi pertumbuhan saraf mereka sendiri.
+3. **[Metakognisi](/books/metakognisi/):** Mengajarkan siswa untuk memahami bagaimana otak mereka belajar, sehingga mereka bisa menjadi arsitek bagi pertumbuhan saraf mereka sendiri.
 
 ## 2\. Personalisasi Pembelajaran Melalui Kecerdasan Buatan (AI)
 
@@ -25747,8 +26870,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 ### Pedoman Kesehatan
 
 - World Health Organization. (2020). *WHO guidelines on physical activity and sedentary behaviour*. World Health Organization. [Pedoman WHO tentang aktivitas fisik](https://www.who.int/publications/i/item/9789240015128)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -25815,7 +26938,7 @@ Di abad ke-21, yang ditandai dengan perkembangan ilmu pengetahuan dan teknologi 
 1. **Menangani Masalah Kompleks Global:** Permasalahan di dunia nyata jarang bersifat monodisiplin. Perubahan iklim, misalnya, memerlukan pemahaman dari klimatologi, ekonomi, sosiologi, dan politik. Pendekatan multidisiplin memberikan kerangka yang efektif untuk menghadapi kompleksitas tantangan global dengan melibatkan berbagai bidang.
 2. **Membangun Pemahaman Holistik dan Mendalam:** Dengan melihat fenomena atau masalah dari berbagai sudut pandang, peserta didik dapat mengembangkan pemahaman yang lebih menyeluruh, holistik, serta menggabungkan pengetahuan dari berbagai sumber. Ini memungkinkan mereka untuk melihat hubungan antara berbagai bidang studi dan bagaimana mereka saling berinteraksi di dunia nyata.
 3. **Mendorong Inovasi dan Kreativitas:** Menggabungkan ide-ide dan pendekatan dari berbagai disiplin ilmu dapat menciptakan solusi yang baru dan lebih baik. Penggabungan berbagai bidang keilmuan sering menghasilkan solusi yang lebih kreatif dan inovatif yang mungkin tidak muncul jika hanya menggunakan pendekatan tunggal.
-4. **Mengembangkan Keterampilan Abad ke-21:** Pembelajaran multidisiplin memfasilitasi pengembangan keterampilan berpikir kritis, analitis, dan kreatif pada peserta didik. Ini juga membantu mereka mengidentifikasi masalah, mengumpulkan data, merumuskan solusi, dan mempertimbangkan hasil secara multidisiplin.
+4. **Mengembangkan Keterampilan Abad ke-21:** Pembelajaran multidisiplin memfasilitasi pengembangan keterampilan [berpikir kritis](/books/logika-dan-penalaran-kritis/), analitis, dan kreatif pada peserta didik. Ini juga membantu mereka mengidentifikasi masalah, mengumpulkan data, merumuskan solusi, dan mempertimbangkan hasil secara multidisiplin.
 5. **Meningkatkan Adaptabilitas:** Perkembangan teknologi dan tren industri yang cepat menuntut kemampuan adaptasi. Pendidikan multidisiplin membantu individu mengembangkan kemampuan untuk belajar dan beradaptasi dengan hal-hal baru, karena mereka memiliki berbagai perspektif dan alat yang dapat diterapkan di banyak situasi.
 6. **Mempersiapkan untuk Dunia Kerja Modern:** Dunia kerja modern semakin dinamis dan kompleks, membutuhkan kompetensi yang melampaui satu disiplin ilmu. Kemampuan untuk berpikir lintas disiplin, beradaptasi dengan cepat, dan bekerja sama dalam tim yang beragam adalah aset berharga.
 
@@ -26149,7 +27272,7 @@ Untuk mengasah pemikiran kritis, ada beberapa langkah praktis yang bisa kamu ter
 - Cari tahu asumsi di balik sebuah teori, lalu uji apakah asumsi tersebut tetap berlaku jika dilihat dari kacamata disiplin ilmu lain.
 - Biasakan memisahkan antara opini pribadi dan fakta keras, serta periksa kualitas bukti yang mendukung sebuah klaim.
 - Secara aktif cari dan pelajari sudut pandang dari bidang atau orang lain, terutama yang berseberangan dengan pemikiranmu sendiri.
-- **Latih metakognisi (*metacognition*):** Luangkan waktu untuk merenungkan kembali proses berpikirmu. Bagaimana kamu bisa sampai pada kesimpulan tersebut? Adakah bias pribadi yang memengaruhi keputusanmu?
+- **Latih [metakognisi](/books/metakognisi/) (*metacognition*):** Luangkan waktu untuk merenungkan kembali proses berpikirmu. Bagaimana kamu bisa sampai pada kesimpulan tersebut? Adakah bias pribadi yang memengaruhi keputusanmu?
 
 > **Penting:** Pemikiran kritis melatih diri agar lebih jeli dan berhati-hati dalam menilai kebenaran serta kegunaan suatu informasi, tanpa harus menjadi skeptis terhadap segala informasi.
 
@@ -26560,7 +27683,9 @@ Langkah inovatif ini terbukti berhasil melahirkan lulusan yang tidak terkurung d
 
 Pada tahun 2023, kolaborasi lintas ilmu di UMB menghasilkan program pelatihan terjangkau tentang terapi psikedelik. Tiga fakultas (Pekerjaan Sosial, Farmasi, dan Keperawatan) bekerja sama menyusun rangkaian edukasi interprofesional bertajuk *"Multidisciplinary Perspectives on Psychedelic Science and Medicine"*. Pembahasan di dalamnya membentang dari aspek psikofarmakologi, uji klinis, etika profesi, aksesibilitas, hingga strategi meminimalkan risiko (*harm reduction*).
 
-Inisiatif tersebut mendapat sambutan hangat dengan partisipasi lebih dari 200 mahasiswa serta praktisi berlisensi. Angka ini menegaskan besarnya kebutuhan edukasi lintas disiplin pada sektor yang sedang berkembang pesat ini. Dalam jangka panjang, keberhasilan program awal tersebut mengamankan pendanaan hibah untuk membangun infrastruktur kurikulum interprofesional yang mapan di bidang terapi psikedelik.
+Inisiatif tersebut mendapat sambutan hangat dengan partisipasi lebih dari 200 mahasiswa serta praktisi berlisensi. Angka ini menegaskan besarnya kebutuhan edukasi lintas disiplin pada bidang yang masih diteliti ini. Dalam jangka panjang, keberhasilan program awal tersebut mengamankan pendanaan hibah untuk membangun infrastruktur kurikulum interprofesional yang mapan di bidang terapi psikedelik.
+
+Terapi dengan psilosibina dan MDMA masih diuji di luar negeri dan hanya diberikan di bawah pengawasan ketat. Di Indonesia, kedua zat itu dan LSD termasuk Narkotika Golongan I, golongan yang dilarang dipakai untuk pelayanan kesehatan. Jangan mencobanya sendiri.
 
 #### c. Kebijakan Pendidikan Nasional (NEP) 2020 di India
 
@@ -26760,8 +27885,8 @@ Repko, A. F., & Szostak, R. (2020). *Interdisciplinary research: Process and the
 Spelt, E. J. H., Biemans, H. J. A., Tobi, H., Luning, P. A., & Mulder, M. (2009). Teaching and learning in interdisciplinary higher education: A systematic review. *Educational Psychology Review*, *21*(4), 365–378. [https://doi.org/10.1007/s10648-009-9113-z](https://doi.org/10.1007/s10648-009-9113-z)
 
 Trisdiono, H., Siswandari, S., Suryani, N., & Joyoatmojo, S. (2019). Multidisciplinary integrated project-based learning to improve critical thinking skills and collaboration. *International Journal of Learning, Teaching and Educational Research*, *18*(1), 16–30. [https://doi.org/10.26803/ijlter.18.1.2](https://doi.org/10.26803/ijlter.18.1.2)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -27231,7 +28356,7 @@ Kepercayaan (*Trust*) dibangun melalui konsistensi dan empati. Siswa perlu meras
 
 1. **Konsistensi**: Bersikaplah dapat diprediksi. Jika kamu berkata akan membantu mereka di jam istirahat, hadirlah.
 2. **Kerentanan Terukur**: Jangan takut mengakui kesalahan. Jika kamu salah menulis rumus di papan tulis, akui dengan santai. Ini menunjukkan bahwa belajar adalah proses yang boleh diwarnai kesalahan.
-3. **Mendengarkan Aktif**: Saat siswa berbicara, berikan perhatian penuh. Gunakan teknik *mirroring* (mengulang kembali inti pembicaraan mereka) untuk menunjukkan pemahaman.
+3. **[Mendengarkan Aktif](/books/kecerdasan-interpersonal/)**: Saat siswa berbicara, berikan perhatian penuh. Gunakan teknik *mirroring* (mengulang kembali inti pembicaraan mereka) untuk menunjukkan pemahaman.
 
 *Apakah kamu lebih sering berbicara "kepada" siswa atau berbicara "dengan" siswa? Pergeseran preposisi ini mengubah seluruh dinamika kekuasaan di kelas.*
 
@@ -27280,6 +28405,8 @@ Hubungan positif adalah "pelumas" bagi disiplin kelas. Saat hubungan sudah kuat,
 	2. Gunakan sentuhan ringan di bahu (jika sesuai budaya).
 	3. Tanyakan, *"Budi, kamu tidak seperti biasanya hari ini. Ada yang bisa Ibu bantu supaya kamu merasa lebih siap belajar?"*
 	4. Berikan pilihan, misalnya *"Mau istirahat 2 menit dulu atau kita kerjakan satu soal pertama bersama-sama?"*
+
+Lewati sentuhan di bahu kalau siswa tampak tidak nyaman atau aturan sekolahmu melarangnya. Kalau perubahan seperti ini berulang, libatkan guru BK, karena penyebabnya bisa sakit, perundungan, atau masalah di rumah.
 
 ## Lembar Profil Interaksi
 
@@ -27667,7 +28794,7 @@ Pertemuan seluruh atau sebagian kelas untuk membahas masalah yang berdampak luas
 
 #### D. Konferensi Formal
 
-Pertemuan terstruktur yang melibatkan siswa, guru, dan kadang orang tua untuk masalah yang lebih serius (seperti perundungan).
+Pertemuan terstruktur yang melibatkan siswa, guru, dan kadang orang tua untuk masalah yang lebih serius (seperti perundungan). Untuk perundungan atau kekerasan, lindungi korbannya dulu dan libatkan pihak sekolah yang bertanggung jawab. Pertemukan korban dengan pelaku hanya kalau ia merasa aman dan bersedia, dan jangan memaksanya memaafkan.
 
 ### 4. Implementasi Langkah demi Langkah
 
@@ -27951,8 +29078,8 @@ Berikut adalah daftar literatur ilmiah, buku teks utama, dan artikel jurnal bere
 * Oliver, R. M., Wehby, J. H., & Reschly, D. J. (2011). Teacher classroom management practices: Effects on disruptive or aggressive student behavior. *Campbell Systematic Reviews*, 7(1), 1–55. [https://doi.org/10.4073/csr.2011.4](https://doi.org/10.4073/csr.2011.4)
 * Pashler, H., McDaniel, M., Rohrer, D., & Bjork, R. (2008). Learning styles: Concepts and evidence. *Psychological Science in the Public Interest*, 9(3), 105-119. [https://doi.org/10.1111/j.1539-6053.2009.01038.x](https://doi.org/10.1111/j.1539-6053.2009.01038.x)
 * Simonsen, B., Fairbanks, S., Briesch, A., Myers, D., & Sugai, G. (2008). Evidence-based practices in classroom management: Considerations for research to practice. *Education and Treatment of Children*, 31(3), 351–380. [https://doi.org/10.1353/etc.0.0007](https://doi.org/10.1353/etc.0.0007)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -28184,7 +29311,7 @@ Kehendak bebas adalah fondasi kedaulatan eksistensial manusia. Tanpa kehendak be
 
 ## Dunia yang Absurd dan Pemberontakan Manusia
 
-Konsep absurdisme Albert Camus menelaah ketegangan eksistensial saat hasrat manusia akan makna berbenturan dengan kesunyian alam semesta yang irasional. Jika Jean-Paul Sartre menekankan bahwa kebebasan merupakan kondisi ontologis niscaya, Camus mengajak kita menelaah realitas yang lebih mendasar, yakni disonansi antara kerinduan rasional manusia akan kejelasan dan realitas kosmik yang sepenuhnya membisu.
+Konsep [absurdisme Albert Camus](/books/eksistensialisme-dan-makna-hidup/) menelaah ketegangan eksistensial saat hasrat manusia akan makna berbenturan dengan kesunyian alam semesta yang irasional. Jika Jean-Paul Sartre menekankan bahwa kebebasan merupakan kondisi ontologis niscaya, Camus mengajak kita menelaah realitas yang lebih mendasar, yakni disonansi antara kerinduan rasional manusia akan kejelasan dan realitas kosmik yang sepenuhnya membisu.
 
 ### 1. Apa yang Dimaksud Absurd
 
@@ -28218,7 +29345,7 @@ Camus menegaskan bahwa momen paling krusial terletak pada saat Sisifus melangkah
 Dalam menghadapi realitas absurd, Camus memetakan tiga kemungkinan sikap yang dapat diambil oleh manusia:
 
 #### a. Bunuh Diri Fisik (*Physical Suicide*)
-Upaya mengakhiri hidup jasmani setelah menyimpulkan ketiadaan makna hidup. Camus menolak opsi ini secara tegas karena tindakan bunuh diri tidak memecahkan absurditas. Baginya, tindakan itu adalah bentuk penyerahan diri dan kekalahan total di hadapan ketiadaan makna.
+Upaya mengakhiri hidup jasmani setelah menyimpulkan ketiadaan makna hidup. Camus menolak opsi ini secara tegas karena tindakan bunuh diri tidak memecahkan absurditas. Baginya, tindakan itu adalah bentuk penyerahan diri dan kekalahan total di hadapan ketiadaan makna. Kalau pikiran untuk mengakhiri hidup pernah datang kepadamu, kamu tidak harus menanggungnya sendirian. Ceritakan kepada orang yang kamu percaya, psikolog, atau dokter, dan segera datangi IGD rumah sakit terdekat dalam keadaan darurat.
 
 #### b. Bunuh Diri Filosofis (*Philosophical Suicide / Leap of Faith*)
 Tindakan melarikan diri dari ketegangan absurd dengan cara memaksakan makna transenden buatan melalui dogma keagamaan atau ilusi metafisik. Camus mengklasifikasikannya sebagai bunuh diri filosofis karena subjek mengorbankan integritas nalar rasional demi ilusi kepastian mental.
@@ -28313,7 +29440,7 @@ Dalam dinamika masyarakat kontemporer yang menyediakan multiplisitas opsi profes
 
 ### 5. Memaknai Ulang Rasa Cemas
 
-Bagi eksistensialisme, kecemasan adalah indikator otentisitas kesadaran. Aliran ini tidak memperlakukannya sebagai kondisi disfungsional yang harus dieliminasi melalui medikalisasi.
+Bagi eksistensialisme, kecemasan adalah indikator otentisitas kesadaran. Aliran ini tidak memperlakukannya sebagai kondisi disfungsional yang harus dieliminasi melalui medikalisasi. Kalau rasa cemas terus datang, mengganggu keseharianmu, atau disertai dorongan untuk menyakiti diri, bicarakan segera dengan psikolog atau dokter.
 
 1. **Kompas Eksistensial:** Kehadiran rasa cemas menandakan bahwa subjek menyadari bobot signifikansi dari keputusan yang sedang dihadapi.
 2. **Katalis Komitmen (*Engagement*):** Penanggulangan rasa pusing akibat kebebasan dicapai melalui tindakan nyata dan komitmen praksis.
@@ -28531,7 +29658,7 @@ flowchart TD
 
 ### 4. *Übermensch* dan Model Pertumbuhan Diri
 
-Puncak dari proyek filosofis Nietzsche adalah figur **Übermensch** (Manusia Unggul / *Overman*). Übermensch adalah idealitas pencapaian eksistensial manusia yang berhasil melampaui nihilisme melalui penegasan hidup total (*Amor Fati*). Istilah ini tidak merujuk pada spesies mutan biologis.
+Puncak dari proyek filosofis Nietzsche adalah figur **Übermensch** (Manusia Unggul / *Overman*). Übermensch adalah idealitas pencapaian eksistensial manusia yang berhasil melampaui nihilisme melalui penegasan hidup total ([*Amor Fati*](/books/filosofi-stoikisme/)). Istilah ini tidak merujuk pada spesies mutan biologis.
 
 Secara konseptual, pertumbuhan potensi eksistensial teraktualisasi dapat dimodelkan sebagai fungsi atas intensitas penaklukan diri:
 
@@ -28860,8 +29987,8 @@ Flynn, T. (2013). Jean-Paul Sartre. Dalam E. N. Zalta (Ed.), *[Stanford Encyclop
 McDonald, W. (2017). Søren Kierkegaard. Dalam E. N. Zalta (Ed.), *[Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/kierkegaard/)* (Edisi Musim Dingin 2017). Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/entries/kierkegaard/
 
 O''Connor, T., & Franklin, C. (2021). Free Will. Dalam E. N. Zalta (Ed.), *[Stanford Encyclopedia of Philosophy](https://plato.stanford.edu/entries/freewill/)* (Edisi Musim Panas 2021). Metaphysics Research Lab, Stanford University. https://plato.stanford.edu/entries/freewill/',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -30109,7 +31236,7 @@ Dalam bagian ini, kita akan melihat bagaimana Teori Permainan membantu memahami 
 
 ## 1. Persaingan di Pasar Oligopoli
 
-Oligopoli adalah struktur pasar tempat hanya ada sedikit perusahaan yang mendominasi. Karena pemainnya sedikit, setiap tindakan satu perusahaan akan sangat memengaruhi perusahaan lain. Ini adalah bentuk nyata dari **interdependensi strategis**.
+[Oligopoli](/books/struktur-pasar-dan-persaingan/) adalah struktur pasar tempat hanya ada sedikit perusahaan yang mendominasi. Karena pemainnya sedikit, setiap tindakan satu perusahaan akan sangat memengaruhi perusahaan lain. Ini adalah bentuk nyata dari **interdependensi strategis**.
 
 Ada dua model klasik dalam Teori Permainan yang menjelaskan perilaku ini:
 
@@ -30151,13 +31278,13 @@ Bayangkan dua maskapai penerbangan, *Lestari Air* dan *Mega Flight*, yang melaya
 | **Lestari Air (Tinggi)** | (10, 10) | (2, 15) |
 | **Lestari Air (Rendah)** | (15, 2) | **(5, 5)** |
 
-*Hasilnya?* Keduanya cenderung memilih harga rendah (**Ekuilibrium Nash**) untuk melindungi diri agar tidak "dihancurkan" oleh lawan, meskipun jika mereka bekerja sama, mereka bisa mendapatkan hasil yang lebih baik.
+*Hasilnya?* Keduanya cenderung memilih harga rendah (**Ekuilibrium Nash**) untuk melindungi diri agar tidak "dihancurkan" oleh lawan, meskipun jika mereka bekerja sama, mereka bisa mendapatkan hasil yang lebih baik. Kerja sama itu berarti sepakat menjaga harga tinggi, dan di Indonesia perjanjian harga dengan pesaing dilarang oleh Undang-Undang Nomor 5 Tahun 1999.
 
 *Pernahkah kamu melihat iklan "Kami memberikan jaminan harga termurah, jika ada yang lebih murah kami ganti selisihnya"? Secara strategis, janji ke konsumen itu juga mengirim sinyal kepada pesaing, "Jangan coba-coba turunkan harga, karena saya pasti akan mengikutinya dan kita berdua akan rugi."*
 
 ## 3. Penentuan Harga lewat Lelang
 
-Lelang adalah salah satu aplikasi Teori Permainan, digunakan mulai dari menjual lukisan kuno hingga mengalokasikan frekuensi 5G dan iklan digital (Google Ads).
+Lelang adalah salah satu aplikasi Teori Permainan, digunakan mulai dari menjual lukisan kuno hingga mengalokasikan frekuensi 5G dan [iklan digital](/books/iklan-digital-dan-penargetan-algoritma/) (Google Ads).
 
 ### Jenis-Jenis Lelang Utama
 
@@ -30276,7 +31403,7 @@ Mengapa kelelawar vampir berbagi darah dengan temannya yang kelaparan? Secara in
 
 #### C. Resistensi Antibiotik
 
-Dalam bidang medis, dokter menggunakan EGT untuk memahami bagaimana bakteri "bertarung" melawan antibiotik. Bakteri yang memiliki mutasi resistensi memiliki biaya energi lebih tinggi untuk bereproduksi. Jika penggunaan antibiotik dikurangi secara strategis, bakteri normal yang lebih cepat bereproduksi dapat "mengalahkan" bakteri resisten dalam kompetisi populasi.
+Dalam bidang medis, dokter menggunakan EGT untuk memahami bagaimana bakteri "bertarung" melawan antibiotik. Bakteri yang memiliki mutasi resistensi memiliki biaya energi lebih tinggi untuk bereproduksi. Jika penggunaan antibiotik dikurangi secara strategis, bakteri normal yang lebih cepat bereproduksi dapat "mengalahkan" bakteri resisten dalam kompetisi populasi. Strategi semacam ini hanya boleh diputuskan oleh dokter. Kalau kamu mendapat resep antibiotik, ikuti petunjuk dokter dan jangan mengurangi atau menghentikannya sendiri.
 
 ### 6. Populasi Elang dan Merpati dari Generasi ke Generasi
 
@@ -30455,8 +31582,8 @@ Berikut adalah daftar referensi dan karya ilmiah utama yang dapat kamu pelajari 
 13. **Selten, R.** (1965). [*Spieltheoretische Behandlung eines Oligopolmodells mit Nachfrageträgheit*](https://www.jstor.org/stable/40748834). *Zeitschrift für die gesamte Staatswissenschaft*, 121(2), 301-324.
 14. **Shapley, L. S.** (1953). [*A Value for N-Person Games*](https://doi.org/10.1515/9781400881970-018). In H. W. Kuhn & A. W. Tucker (Eds.), *Contributions to the Theory of Games* (Vol. 2, pp. 307-317). Princeton: Princeton University Press.
 15. **von Neumann, J., & Morgenstern, O.** (1944). [*Theory of Games and Economic Behavior*](https://press.princeton.edu/books/paperback/9780691130293/theory-of-games-and-economic-behavior). Princeton: Princeton University Press.',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -30588,7 +31715,7 @@ Jika ketidakpastian tentang masa depan tinggi dan harapan (dari diri sendiri ata
 
 - **Overthinking Kronis:** Menghabiskan waktu berjam-jam memikirkan "Bagaimana jika saya gagal?" atau "Bagaimana jika saya salah mengambil jurusan/pekerjaan?".
 - **Gangguan Tidur:** Kesulitan tidur karena otak terus memutar skenario-skenario buruk tentang masa depan yang belum terjadi.
-- **Gejala Fisik:** Jantung berdebar, keringat dingin, atau sesak napas ringan saat memikirkan jenjang karier atau status sosial.
+- **Gejala Fisik:** Jantung berdebar, keringat dingin, atau sesak napas ringan saat memikirkan jenjang karier atau status sosial. Kalau keluhan ini berulang, periksakan ke dokter karena penyebabnya bisa penyakit tubuh. Kalau dada terasa nyeri atau sesaknya berat dan datang mendadak, segera ke IGD rumah sakit terdekat.
 
 ### 3. Hilangnya Motivasi (Loss of Motivation)
 
@@ -31095,11 +32222,11 @@ Jika kamu merasa 50% tidak cukup untuk kebutuhan, mampukah kamu menekan bagian '
 
 ### B. Membangun Dana Darurat (Emergency Fund)
 
-Target awalnya adalah **ketenangan pikiran**. Memiliki dana darurat setara 3 bulan biaya hidup dapat menurunkan tingkat stres secara nyata saat menghadapi ketidakpastian ekonomi global.
+Target awalnya adalah **ketenangan pikiran**. Memiliki [dana darurat](/books/literasi-keuangan/) setara 3 bulan biaya hidup dapat menurunkan tingkat stres secara nyata saat menghadapi ketidakpastian ekonomi global.
 
 ### C. Literasi Investasi
 
-Mulailah belajar tentang instrumen yang melawan inflasi, seperti reksa dana atau emas. Ingat, investasi terbaik saat kamu berusia 20-an adalah **investasi pada keahlian diri sendiri** (human capital) untuk meningkatkan daya tawar di pasar kerja.
+Mulailah belajar tentang instrumen yang sering dipakai untuk melawan inflasi, seperti reksa dana atau emas. Nilai keduanya bisa turun, jadi jangan memakai dana darurat atau uang yang akan segera kamu perlukan. Ingat, investasi terbaik saat kamu berusia 20-an adalah **investasi pada keahlian diri sendiri** ([human capital](/books/human-capital-theory/)) untuk meningkatkan daya tawar di pasar kerja.
 
 ## Menghadapi Kenaikan Biaya Hidup
 
@@ -31163,7 +32290,7 @@ Jika pembaginya (ekspektasi sosial) terlalu besar, maka nilai kepuasan hidupmu a
 
 ### 3. Mencari Makna di Tengah Kekosongan (Logotherapy)
 
-Viktor Frankl, seorang psikiater dan penyintas Holocaust, menyatakan dalam bukunya *Man''s Search for Meaning* bahwa motivasi utama manusia adalah **pencarian makna**.
+[Viktor Frankl](/books/eksistensialisme-dan-makna-hidup/), seorang psikiater dan penyintas Holocaust, menyatakan dalam bukunya *Man''s Search for Meaning* bahwa motivasi utama manusia adalah **pencarian makna**.
 
 Dalam konteks *Quarter-Life Crisis*, kita sering terjebak mencari "kebahagiaan" (yang bersifat sementara) daripada "makna" (yang bersifat jangka panjang). Menurut Frankl, makna hidup itu **ditemukan**, dan jalannya ada tiga:
 
@@ -31173,7 +32300,7 @@ Dalam konteks *Quarter-Life Crisis*, kita sering terjebak mencari "kebahagiaan" 
 
 ### 4. Menemukan "Ikigai" Kamu
 
-Salah satu cara untuk menjawab pertanyaan eksistensial adalah dengan memetakan irisan antara kebutuhan dunia dan kapasitas diri. Konsep Jepang **Ikigai** (Alasan untuk Bangun di Pagi Hari), yang di luar Jepang sering digambarkan dengan diagram empat lingkaran, adalah alat yang berguna.
+Salah satu cara untuk menjawab pertanyaan eksistensial adalah dengan memetakan irisan antara kebutuhan dunia dan kapasitas diri. Konsep Jepang **[Ikigai](/books/menemukan-tujuan-hidup-ikigai/)** (Alasan untuk Bangun di Pagi Hari), yang di luar Jepang sering digambarkan dengan diagram empat lingkaran, adalah alat yang berguna.
 
 | Lingkaran | Pertanyaan Kunci |
 | --- | --- |
@@ -31226,7 +32353,7 @@ Jika kamu merasa tersesat, cobalah langkah-langkah berikut:
 
 Bayangkan kamu sedang berada di tengah laut yang sedang dilanda badai. Gelombang tinggi adalah ekspektasi karier, angin kencang adalah tekanan sosial, dan kompasmu tampak berputar tanpa arah. Dalam psikologi, kemampuan untuk tetap mengapung dan akhirnya mengarahkan kapalmu menuju ketenangan disebut dengan **Coping Strategy**.
 
-Quarter-Life Crisis (QLC) adalah masa saat tuntutan hidup melonjak tajam sementara sumber daya internal kita masih berkembang. Tanpa manajemen stres yang tepat, kita berisiko mengalami kelelahan mental (*burnout*) sebelum perjalanan yang sesungguhnya dimulai.
+Quarter-Life Crisis (QLC) adalah masa saat tuntutan hidup melonjak tajam sementara sumber daya internal kita masih berkembang. Tanpa [manajemen stres](/books/mekanisme-koping-dan-manajemen-stres/) yang tepat, kita berisiko mengalami kelelahan mental (*burnout*) sebelum perjalanan yang sesungguhnya dimulai.
 
 ## 1. Memahami "Stress Circuit" Kita
 
@@ -31303,7 +32430,7 @@ Banyak anak muda terjebak dalam *productivity porn*, yaitu berusaha mengatur wak
 **Penerapan Coping Strategy:**
 
 1. **Cognitive Reframing:** Andi mengubah kalimat "Aku gagal" menjadi "Aku sedang membangun fondasi finansialku sendiri, dan perjalananku berbeda dengan mereka."
-2. **Digital Detox:** Andi menonaktifkan notifikasi media sosial selama 2 jam setelah bangun tidur untuk fokus pada rutinitas paginya.
+2. **[Digital Detox](/books/digital-minimalisme/):** Andi menonaktifkan notifikasi media sosial selama 2 jam setelah bangun tidur untuk fokus pada rutinitas paginya.
 3. **Aksi Terukur:** Alih-alih meratapi nasib, Andi mengalokasikan $X\text{\%}$ dari gajinya untuk dana darurat secara otomatis (mengubah kecemasan menjadi aksi nyata).
 
 ## 6. Jurnal Refleksi
@@ -31325,7 +32452,7 @@ Menulis membantu kita melihat pola pikir kita dari perspektif luar. Cobalah menj
 
 Pernahkah kamu memperhatikan sebuah bola tenis dan sebuah telur yang dijatuhkan ke lantai? Telur akan hancur berkeping-keping saat menghadapi benturan, sementara bola tenis akan memantul kembali.
 
-Dalam menghadapi **Quarter-Life Crisis**, kita sering kali merasa seperti telur, rapuh dan mudah retak di bawah tekanan ekspektasi dan ketidakpastian. Namun, kapasitas mental manusia sebenarnya dirancang untuk menjadi seperti bola tenis. Inilah yang kita sebut sebagai **Resiliensi**.
+Dalam menghadapi **Quarter-Life Crisis**, kita sering kali merasa seperti telur, rapuh dan mudah retak di bawah tekanan ekspektasi dan ketidakpastian. Namun, kapasitas mental manusia sebenarnya dirancang untuk menjadi seperti bola tenis. Inilah yang kita sebut sebagai **[Resiliensi](/books/resiliensi-dan-ketangguhan/)**.
 
 Resiliensi adalah kemampuan untuk beradaptasi dan pulih setelah mengalami kegagalan, kesulitan, atau stres yang berat. Cakupannya lebih luas daripada sikap "tahan banting" atau menahan beban tanpa mengeluh.
 
@@ -31398,7 +32525,7 @@ Sebagai langkah praktis, buatlah daftar (digital atau fisik) yang berisi hal-hal
 
 1. **Daftar Kemenangan Kecil:** Tuliskan 3 pencapaian yang pernah kamu selesaikan meskipun sulit (misalnya menyelesaikan skripsi atau berani berbicara di depan umum).
 2. **Pikiran Jangkar (Anchor Thought):** Satu kalimat yang bisa menenangkanmu (misalnya *"Ini juga akan berlalu"* atau *"Aku memiliki kemampuan untuk belajar dari situasi ini"*).
-3. **Dukungan Sosial (Social Support):** Catat 3 nama orang terdekat yang bisa kamu hubungi untuk sekadar didengarkan tanpa dihakimi.
+3. **Dukungan Sosial (Social Support):** Catat 3 nama orang terdekat yang bisa kamu hubungi untuk sekadar didengarkan tanpa dihakimi. Kalau kamu sampai berpikir untuk menyakiti diri atau mengakhiri hidup, tas ini tidak cukup. Segera hubungi salah satu dari mereka dan minta ditemani ke IGD rumah sakit terdekat.
 
 > **Pesan Utama:** Ketangguhan mental adalah kemampuan untuk bangkit kembali setiap kali kamu terjatuh.
 
@@ -31467,7 +32594,7 @@ Ini adalah indikator terpenting. Apakah kondisi mentalmu menghambatmu dalam:
 
 Jika kamu mengalami salah satu dari hal berikut, segera jadwalkan pertemuan dengan profesional kesehatan mental (Psikolog atau Psikiater):
 
-- **Pikiran untuk Menyakiti Diri Sendiri:** Munculnya ide atau rencana untuk mengakhiri hidup atau menyakiti diri sendiri (*self-harm*). Jika keselamatanmu terasa terancam, segera hubungi layanan darurat atau datang ke IGD rumah sakit terdekat tanpa menunggu jadwal konsultasi.
+- **Pikiran untuk Menyakiti Diri Sendiri:** Munculnya ide atau rencana untuk mengakhiri hidup atau menyakiti diri sendiri (*self-harm*). Jika keselamatanmu terasa terancam, segera hubungi layanan darurat atau datang ke IGD rumah sakit terdekat tanpa menunggu jadwal konsultasi. Kalau pikiran untuk mengakhiri hidup muncul, jangan sendirian dan ceritakan hari itu juga kepada orang yang kamu percaya. Kalau kamu sudah punya rencana, itu keadaan darurat: pergilah ke IGD sekarang juga dan minta seseorang menemanimu.
 - **Anhedonia Total:** Kehilangan minat sepenuhnya pada hal-hal yang dulunya sangat kamu cintai (misalnya hobi yang dulu sangat menyenangkan kini terasa hambar).
 - **Gejala Psikotik:** Mendengar suara-suara atau melihat hal yang tidak dilihat orang lain, atau merasa sangat paranoid tanpa alasan yang jelas.
 - **Penyalahgunaan Zat:** Menggunakan alkohol atau obat-obatan sebagai satu-satunya cara untuk "mematikan" rasa sakit emosional.
@@ -31623,8 +32750,8 @@ Daftar pustaka di bawah ini mencakup berbagai literatur ilmiah, buku akademik, d
 *   Robinson, O. C., Wright, G. R. T., & Smith, J. A. (2013). The Holistic Phase Model of Early Adult Crisis. *Journal of Adult Development*, *20*(1), 27–37. [https://doi.org/10.1007/s10804-013-9161-1](https://doi.org/10.1007/s10804-013-9161-1)
 *   Taleb, N. N. (2012). *Antifragile: Things that gain from disorder*. Random House. [https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/](https://www.penguinrandomhouse.com/books/176227/antifragile-by-nassim-nicholas-taleb/)
 *   Valentino, K., & Hendrawan, D. (2025). Tinjauan sistematis: Gambaran quarter-life crisis, dampak, serta faktor-faktor yang memengaruhinya. *Buletin Psikologi*, *33*(1). [https://doi.org/10.22146/buletinpsikologi.98848](https://doi.org/10.22146/buletinpsikologi.98848)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -31652,7 +32779,7 @@ Kemampuan kamu dalam mengatur keuangan akan memengaruhi kualitas hidupmu di masa
 
 Secara sederhana, **literasi keuangan** (*financial literacy*) adalah kemampuan individu untuk memahami sekaligus menerapkan berbagai keterampilan finansial. Ini meliputi manajemen keuangan pribadi, cara penganggaran, hingga investasi.
 
-Kamu perlu tahu konsep dasar seperti menabung, berutang, bunga, serta mengelola pengeluaran. Dari situ, kamu bisa mengambil keputusan finansial yang tepat berdasarkan informasi yang jelas.
+Kamu perlu tahu konsep dasar seperti menabung, berutang, bunga, serta mengelola pengeluaran. Dari situ, kamu bisa mengambil [keputusan finansial](/books/psikologi-di-balik-keputusan-finansial-kita/) yang tepat berdasarkan informasi yang jelas.
 
 > Literasi keuangan baru terasa manfaatnya ketika keterampilan tersebut kamu praktikkan setiap hari.
 
@@ -31831,7 +32958,7 @@ Mempraktikkan konsep dasar ini secara rutin akan melatih kebiasaan finansialmu. 
 
 Anggaran bulanan membantu kamu tahu ke mana uang pergi dan berapa yang bisa disisihkan untuk tabungan, investasi, dan pelunasan utang. Di sini, kamu akan belajar tentang anggaran dan perencanaan keuangan untuk mengelola uang secara efektif.
 
-Bagian ini adalah panduan langkah demi langkah untuk membangun kebiasaan finansial yang sehat. Lewat panduan ini, kamu bisa menyusun rencana yang jelas menuju tujuan keuanganmu.
+Bagian ini adalah panduan langkah demi langkah untuk [membangun kebiasaan](/books/kenapa-kebiasaan-susah-diubah/) finansial yang sehat. Lewat panduan ini, kamu bisa menyusun rencana yang jelas menuju tujuan keuanganmu.
 
 ## Apa Itu Anggaran dan Mengapa Ini Penting?
 
@@ -32109,7 +33236,7 @@ Saat kamu tidak sanggup membayar cicilan tepat waktu, bersiaplah menghadapi rent
 
 ### 2.3 Mengganggu Kesehatan Mental
 
-Ditagih debt collector atau sekadar mikirin saldo minus bisa bikin stres. Beban mental akibat utang sering memicu kecemasan, kurang tidur, sampai depresi yang mengganggu aktivitas sehari-hari.
+Ditagih debt collector atau sekadar mikirin saldo minus bisa bikin stres. Beban mental akibat utang sering memicu kecemasan, kurang tidur, sampai depresi yang mengganggu aktivitas sehari-hari. Kalau kamu merasa sangat tertekan, ceritakan kepada orang yang kamu percaya, psikolog, atau dokter. Kalau terpikir untuk menyakiti diri, segera cari pertolongan dan datangi IGD rumah sakit terdekat.
 
 ### 2.4 Pola "Gali Lubang Tutup Lubang"
 
@@ -32162,7 +33289,7 @@ Cek lagi pengeluaran harian. Potong biaya ngopi di luar atau langganan streaming
 Tidak mau terjeblos di lubang yang sama? Ikuti prinsip berikut:
 
 * **Teliti Dulu Sebelum Tanda Tangan:** Baca betul klausul soal penalti dan denda keterlambatan. Banyak jebakan tersembunyi di kontrak berhuruf kecil.
-* **Coret Pinjol Ilegal:** Pinjamlah hanya dari institusi resmi terdaftar di OJK. Jangan pernah berurusan dengan rentenir online yang gampang mencairkan uang tapi merampas data pribadimu.
+* **Coret Pinjol Ilegal:** Pinjamlah hanya dari institusi resmi terdaftar di OJK. Jangan pernah berurusan dengan rentenir online yang gampang mencairkan uang tapi merampas data pribadimu. Kalau kamu telanjur terjerat dan diancam saat ditagih, jangan hadapi sendirian. Simpan buktinya, ceritakan kepada orang yang kamu percaya, dan laporkan ancaman itu kepada pihak berwajib.
 * **Setop "Gali Lubang":** Tambal utang pakai utang baru itu ibarat minum air laut saat haus. Semakin diteguk, semakin menyiksa.
 * **Tahan Diri untuk Keinginan:** Kalau barangnya cuma "lucu" atau "sedang tren", tundalah membelinya. Belanjalah dengan uang yang sudah ada di dompet, dan biarkan limit paylater tak tersentuh.
 * **Siapkan Dana Darurat:** Punya tabungan darurat membuatmu tenang. Saat ada kondisi mendadak seperti sakit atau atap rumah bocor, kamu tidak langsung lari cari pinjaman.
@@ -32678,7 +33805,7 @@ Berikut beberapa contoh nyata cara merancang target SMART.
 "Saya butuh dana darurat Rp30.000.000. Saya akan menyisihkan Rp2.500.000 per bulan selama 12 bulan (target selesai November 2026)."
 
 **2. Pendidikan Anak**
-"Saya ingin menyiapkan Rp200.000.000 untuk uang pangkal kuliah anak 15 tahun lagi. Saya akan investasi rutin Rp1.000.000 per bulan di instrumen berpotensi imbal hasil 8%."
+"Saya ingin menyiapkan Rp200.000.000 untuk uang pangkal kuliah anak 15 tahun lagi. Saya akan investasi rutin sekitar Rp600.000 per bulan di instrumen berpotensi imbal hasil 8% per tahun."
 
 **3. Liburan ke Luar Negeri**
 "Saya butuh Rp25.000.000 untuk liburan ke Jepang pada Oktober 2027. Saya akan menabung Rp1.000.000 tiap bulan selama 25 bulan."
@@ -32760,17 +33887,19 @@ Kamu memegang kendali atas data pribadimu. Lakukan kebiasaan ini untuk menutup c
 Kalau kamu sadar sudah tertipu, jangan panik. Semakin cepat kamu bertindak, semakin besar peluang memblokir penyalahgunaan.
 
 - **Hubungi Bank Secepatnya:** Minta bank untuk memblokir kartu debit, kartu kredit, atau rekening kamu. Jangan tunda langkah ini.
+- **Laporkan Rekening Penerima:** Kalau uangmu sudah terkirim, laporkan rekening tujuannya ke bank kamu dan ke Indonesia Anti-Scam Centre (IASC) lewat iasc.ojk.go.id. Transaksi pelaku bisa ditunda dan rekeningnya diblokir. Makin cepat kamu melapor, makin besar peluang sisa uangmu terselamatkan, walau pengembaliannya tidak dijamin.
 - **Kumpulkan Bukti Valid:** *Screenshot* semua percakapan, riwayat telepon, bukti transfer, dan simpan profil pelaku. Bukti ini berguna saat membuat laporan.
 - **Ubah Semua Password:** Ganti kata sandi email dan aplikasi keuangan kamu. Aktifkan autentikasi dua faktor sekarang juga.
 
 **Ke Mana Harus Melapor?**
+- **IASC (iasc.ojk.go.id):** Untuk penipuan transaksi keuangan. Siapkan bukti transfer karena wajib dilampirkan. Buat juga laporan polisi di kantor polisi terdekat, karena laporan ke IASC tidak menggantikannya dan laporan polisi diperlukan dalam proses pengembalian dana.
 - **Kontak OJK 157:** Untuk melaporkan modus investasi bodong atau pinjaman *online* ilegal.
 - **CekRekening.id:** Situs dari Kementerian Komunikasi dan Digital (Komdigi) untuk mengecek sekaligus melaporkan nomor rekening pelaku agar diblokir.
 - **Patroli Siber:** Buat laporan kejadian lewat situs patrolisiber.id atau datang langsung ke polsek terdekat.
 
 ## Laporan Penipuan di Indonesia
 
-Kasus penipuan adalah ancaman nyata di sekitar kita. Sejak mulai beroperasi pada 22 November 2024 hingga 30 September 2026, Indonesia Anti-Scam Centre (IASC) menerima 702.342 laporan. Sampai 28 Desember 2025 saja, total kerugian yang dilaporkan ke IASC sudah mencapai Rp9 triliun.
+Kasus penipuan adalah ancaman nyata di sekitar kita. Sejak mulai beroperasi pada 22 November 2024 hingga 30 September 2026, IASC menerima 702.342 laporan. Sampai 28 Desember 2025 saja, total kerugian yang dilaporkan ke IASC sudah mencapai Rp9 triliun.
 
 Bahkan orang yang bekerja di sektor keuangan sekalipun pernah tertipu ratusan juta rupiah karena pelaku memakai skema yang meyakinkan. Ini membuktikan bahwa tidak ada yang kebal dari ancaman penipuan.
 
@@ -32807,7 +33936,7 @@ Tapi tenang, ada pengecualian. Sumbangan, zakat, atau harta hibah tidak termasuk
 
 Tarif PPh orang pribadi diatur dalam UU HPP (Harmonisasi Peraturan Perpajakan) tahun 2021. Sifatnya progresif, artinya makin tinggi penghasilanmu, persentase pajaknya juga makin besar.
 
-Berikut rincian tarif PPh yang berlaku:
+Berikut rincian tarif PPh untuk Penghasilan Kena Pajak (PKP) setahun:
 
 - Sampai dengan Rp60 juta: 5%
 - Di atas Rp60 juta – Rp250 juta: 15%
@@ -32815,12 +33944,14 @@ Berikut rincian tarif PPh yang berlaku:
 - Di atas Rp500 juta – Rp5 miliar: 30%
 - Di atas Rp5 miliar: 35%
 
+Tarif ini berlaku per lapisan, jadi tarif yang lebih tinggi hanya mengenai bagian penghasilan yang masuk ke lapisan itu. Misalnya, PKP Rp126 juta dikenai 5% untuk Rp60 juta pertama (Rp3 juta) dan 15% untuk Rp66 juta sisanya (Rp9,9 juta). Total pajaknya Rp12,9 juta setahun.
+
 **Contoh Hitung PPh 21 (disederhanakan):** 
 Katakanlah kamu masih lajang dan bergaji Rp5 juta sebulan.
 
 1. Penghasilan setahun: $5.000.000 \times 12 = 60.000.000$ rupiah.
 2. PTKP (Penghasilan Tidak Kena Pajak) buat yang lajang itu Rp54.000.000.
-3. PKP (Penghasilan Kena Pajak) kamu:
+3. PKP kamu:
 
    <div>
    $$
@@ -32914,8 +34045,8 @@ Daftar ini menghimpun sumber resmi dan bacaan lanjutan seputar gagasan, aturan, 
 - Otoritas Jasa Keuangan. (2026). *OJK dan Bareskrim Polri sepakat perkuat kolaborasi penanganan pengaduan pada Indonesia Anti-Scam Centre* [Siaran pers]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-Bareskrim-Polri-Sepakat-Perkuat-Kolaborasi-Penanganan-Pengaduan-Pada-Indonesia-Anti-Scam-Centre.aspx)
 - Otoritas Jasa Keuangan. (2026). *Stabilitas sektor jasa keuangan terjaga di tengah meningkatnya tekanan perekonomian global* [Siaran pers RDK September 2026]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-September-2026.aspx)
 - Otoritas Jasa Keuangan, & Badan Pusat Statistik. (2025). *Indeks literasi dan inklusi keuangan masyarakat meningkat, OJK dan BPS umumkan hasil Survei Nasional Literasi dan Inklusi Keuangan (SNLIK) tahun 2025* [Siaran pers]. [Siaran pers OJK](https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-dan-BPS-Umumkan-Hasil-Survei-Nasional-Literasi-Dan-Inklusi-Keuangan-SNLIK-Tahun-2025.aspx)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -33463,15 +34594,17 @@ Coba cari arti namamu sendiri, atau nama orang-orang terdekatmu. Bisa jadi ada s
 
 ### Satu Nama di Tanah Air
 
-Permendagri Nomor 73 Tahun 2022 meminta nama sekurang-kurangnya dua kata, sementara beberapa suku bangsa di Indonesia terbiasa memakai satu nama. Nama tunggal Jawa misalnya Respati, Tumpak, dan Gludug untuk laki-laki, serta Bawon, Demirah, dan Desimah untuk perempuan.
+Permendagri Nomor 73 Tahun 2022 mencantumkan syarat nama sekurang-kurangnya dua kata, sementara beberapa suku bangsa di Indonesia terbiasa memakai satu nama. Nama tunggal Jawa misalnya Respati, Tumpak, dan Gludug untuk laki-laki, serta Bawon, Demirah, dan Desimah untuk perempuan.
 
-Bagi pemiliknya, satu kata itu sudah lengkap. Nama satu kata dan nama dua kata yang diminta aturan tadi sama-sama nama yang utuh, hanya lahir dari kebiasaan yang berbeda.
+Ketika aturan itu terbit, Direktorat Jenderal Dukcapil menjelaskan bahwa syarat dua kata bersifat imbauan. Pemohon yang memilih satu kata boleh mencatatkannya, dan dokumen yang sudah terbit sebelumnya masih berlaku. Pada 2025 Dukcapil kembali menegaskan syarat minimal dua kata, jadi orang tua yang ingin memberi nama satu kata kepada bayinya sebaiknya bertanya dulu ke kantor Dukcapil setempat.
+
+Bagi pemiliknya, satu kata itu sudah lengkap. Nama satu kata dan nama dua kata yang disebut aturan tadi sama-sama nama yang utuh, hanya lahir dari kebiasaan yang berbeda.
 
 ### Gagasan Utama
 
 - Antroponimi, dari *anthrōpos* dan *onoma*, mengkaji nama diri manusia, dan istilah Inggrisnya baru tercatat pada 1955.
 - Asal nama keluarga bisa dipetakan ke dalam empat golongan (pekerjaan, julukan, tempat tinggal, dan nama ayah), sedangkan Islandia masih menurunkan nama belakang dari nama ayah, dalam sebagian kasus ibu.
-- Teknonimi memanggil orang tua lewat nama anaknya, Yohanan dan Robert masih membawa arti lamanya, dan beberapa suku bangsa di Indonesia memakai satu nama walau aturan meminta dua kata.
+- Teknonimi memanggil orang tua lewat nama anaknya, Yohanan dan Robert masih membawa arti lamanya, dan beberapa suku bangsa di Indonesia memakai satu nama. Dokumen yang terbit sebelum ada syarat dua kata masih berlaku.
 
 Lewat nama, bahasa menyapa manusia dengan ramah. Namun akar yang sama juga melekat pada kata yang jauh lebih kelam, kata tentang manusia yang menjadi santapan sesamanya.
 
@@ -33567,7 +34700,7 @@ Sajak dalam film *The Wolf Man* (1941) ditulis oleh penulis skenario Curt Siodma
 
 Makna kedua likantropi membawa kita keluar dari dongeng. Bagi penonton film, berubah menjadi serigala adalah tontonan yang selesai saat lampu bioskop menyala. Bagi sebagian kecil orang, perubahan itu terasa sedang terjadi pada tubuhnya sendiri.
 
-Likantropi klinis adalah delusi langka, yaitu keyakinan bahwa diri sedang berubah menjadi hewan. Tinjauan sistematis Guessoum dan rekan-rekannya (2021) mengumpulkan 43 kasus, dengan hewan antara lain serigala atau anjing. Kasus-kasus itu berkaitan dengan skizofrenia, depresi psikotik, gangguan bipolar, dan psikosis lain, dan obat antipsikotik mungkin membantu. Di titik ini likantropi berpindah dari cerita seram ke ruang periksa psikiater. Kalau suatu hari kamu menemukan istilah ini dalam tulisan kedokteran, makna kedua inilah yang dimaksud.
+Likantropi klinis adalah delusi langka, yaitu keyakinan bahwa diri sedang berubah menjadi hewan. Tinjauan sistematis Guessoum dan rekan-rekannya (2021) mengumpulkan 43 kasus, dengan hewan antara lain serigala atau anjing. Kasus-kasus itu berkaitan dengan skizofrenia, depresi psikotik, gangguan bipolar, dan psikosis lain, dan obat antipsikotik mungkin membantu. Di titik ini likantropi berpindah dari cerita seram ke ruang periksa psikiater. Orang yang mengalaminya perlu segera dibawa ke dokter atau psikiater, dan langsung ke IGD kalau ada yang terancam bahaya. Kalau suatu hari kamu menemukan istilah ini dalam tulisan kedokteran, makna kedua inilah yang dimaksud.
 
 ### Key Takeaways
 
@@ -33850,8 +34983,8 @@ Wilke, C. (2020). *Microplastics are showing up in places as remote as Mount Eve
 Windhager, S., Slice, D. E., Schaefer, K., Oberzaucher, E., Thorstensen, T., & Grammer, K. (2008). Face to face: The perception of automotive designs. *Human Nature, 19*(4), 331-346. [https://link.springer.com/article/10.1007/s12110-008-9047-z](https://link.springer.com/article/10.1007/s12110-008-9047-z)
 
 World Health Organization Regional Office for Africa. (t.t.). *Encouraging safe and dignified burial of people who have died from Ebola*. World Health Organization. [https://www.afro.who.int/countries/democratic-republic-of-congo/multimedia/encouraging-safe-and-dignified-burial-people-who-have-died-ebola](https://www.afro.who.int/countries/democratic-republic-of-congo/multimedia/encouraging-safe-and-dignified-burial-people-who-have-died-ebola)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -33889,7 +35022,7 @@ Bayangkan seorang dirigen orkestra di tengah pertunjukan. Dia tidak lagi memikir
 
 ## Peran Flow dalam Psikologi Positif
 
-Selama puluhan tahun, psikologi lebih banyak berfokus pada cara menyembuhkan penyakit mental (depresi, kecemasan, trauma). Namun, pada akhir abad ke-20, muncul pergerakan **Psikologi Positif** yang dipelopori oleh tokoh-tokoh seperti Martin Seligman dan Mihaly Csikszentmihalyi.
+Selama puluhan tahun, psikologi lebih banyak berfokus pada cara menyembuhkan penyakit mental (depresi, kecemasan, trauma). Namun, pada akhir abad ke-20, muncul pergerakan **[Psikologi Positif](/books/psikologi-positif/)** yang dipelopori oleh tokoh-tokoh seperti Martin Seligman dan Mihaly Csikszentmihalyi.
 
 Psikologi Positif mengajukan pertanyaan *"Apa yang membuat hidup layak dijalani?"*
 
@@ -33926,7 +35059,7 @@ Kondisi ini tidak eksklusif untuk seniman atau atlet elit. *Flow* adalah kemampu
 
 ## Mengapa Kita Membutuhkan Flow Sekarang?
 
-Di era *attention economy* saat ini, kemampuan untuk mencapai *state of flow* menjadi keunggulan. Kita dikelilingi oleh notifikasi, gangguan media sosial, dan tuntutan untuk selalu cepat.
+Di era [*attention economy*](/books/digital-minimalisme/) saat ini, kemampuan untuk mencapai *state of flow* menjadi keunggulan. Kita dikelilingi oleh notifikasi, gangguan media sosial, dan tuntutan untuk selalu cepat.
 
 Memahami dan melatih diri untuk masuk ke dalam kondisi *flow* membuat kita lebih produktif sekaligus membantu kita **merebut kembali kendali atas perhatian kita**. Dengan menguasai *flow*, kita beralih dari sekadar "bertahan hidup" (surviving) menjadi benar-benar "berkembang" (thriving).
 
@@ -34226,7 +35359,7 @@ Namun, bagaimana kita bisa sampai ke sana tanpa harus selalu mempertaruhkan nyaw
 
 ## Memahami Mekanisme Pemicu
 
-Secara biologis, pemicu flow bekerja dengan cara membanjiri sistem saraf kita dengan neurokimia seperti **Dopamin** dan **Norepinefrin**. Kedua zat ini berfungsi untuk meningkatkan fokus, mempercepat pemrosesan informasi, dan menyaring gangguan.
+Secara biologis, pemicu flow bekerja dengan cara membanjiri sistem saraf kita dengan neurokimia seperti **[Dopamin](/books/neurobiologi-motivasi-dopamin/)** dan **Norepinefrin**. Kedua zat ini berfungsi untuk meningkatkan fokus, mempercepat pemrosesan informasi, dan menyaring gangguan.
 
 > **Analogi:** Jika Kondisi Flow adalah sebuah stasiun radio, maka Pemicu adalah tombol "tuning" yang membantu kamu menemukan frekuensi yang tepat sehingga suara musik terdengar jernih tanpa statis/gangguan.
 
@@ -34545,7 +35678,7 @@ Semakin banyak gangguan ($d$), semakin kecil peluang kamu untuk "hanyut" dalam p
 
 Banyak orang bangga bisa melakukan *multitasking*, tetapi secara neurobiologis, otak manusia tidak dirancang untuk memproses dua tugas kognitif berat secara bersamaan. Yang sebenarnya terjadi adalah **Task Switching** (berpindah tugas dengan cepat).
 
-Dalam konteks rekayasa perangkat lunak atau sistem operasi, bayangkan otak kamu seperti CPU yang melakukan *context switching*. Setiap kali berpindah, ada data yang harus disimpan (RAM) dan data baru yang harus dimuat. Kalau kamu hanya menulis kode dalam satu sesi, konteksnya cukup dimuat sekali. Kalau kamu menulis kode, membalas chat WhatsApp, kembali ke kode, lalu mengecek email, konteks itu dimuat dan disimpan berulang kali, dan setiap kalinya menghabiskan energi serta waktu.
+Dalam konteks rekayasa perangkat lunak atau sistem operasi, bayangkan otak kamu seperti [CPU yang melakukan *context switching*](/books/arsitektur-kernel-linux/). Setiap kali berpindah, ada data yang harus disimpan (RAM) dan data baru yang harus dimuat. Kalau kamu hanya menulis kode dalam satu sesi, konteksnya cukup dimuat sekali. Kalau kamu menulis kode, membalas chat WhatsApp, kembali ke kode, lalu mengecek email, konteks itu dimuat dan disimpan berulang kali, dan setiap kalinya menghabiskan energi serta waktu.
 
 Setiap kali kamu berpindah tugas, ada sisa perhatian (**Attention Residue**) yang tertinggal di tugas sebelumnya, sehingga performa kamu pada tugas baru tidak akan pernah mencapai 100%.
 
@@ -34859,6 +35992,8 @@ Bagaimana cara kita menikmati manfaat flow tanpa jatuh ke dalam risikonya? Berik
 
 *Adiksi terhadap flow adalah perangkap nyata yang bisa membuat kamu melupakan janji penting, mengabaikan orang-orang terdekat, dan pada akhirnya kehilangan kendali atas aktivitas yang seharusnya kamu kendalikan.*
 
+Kalau judi, gim, atau pekerjaan sudah sulit kamu hentikan, atau suasana hatimu terus muram, bicarakan dengan psikolog atau dokter.
+
 > **Insight Memorable:** Flow adalah pelayan yang baik, tetapi tuan yang kejam. Biarkan ia meningkatkan kualitas hidup kamu tanpa menggantikan kehidupan itu sendiri.
 
 
@@ -34882,7 +36017,7 @@ Teknologi BCI masa depan memungkinkan komputer untuk membaca aktivitas elektrik 
 
 ### B. Stimulasi Otak Non-Invasif
 
-Penggunaan **tDCS (transcranial Direct Current Stimulation)** atau **tACS (transcranial Alternating Current Stimulation)** sedang diteliti untuk menginduksi *Transient Hypofrontality* - kondisi ketika bagian korteks prefrontal "beristirahat" sejenak agar kreativitas dan insting mengambil alih.
+Penggunaan **tDCS (transcranial Direct Current Stimulation)** atau **tACS (transcranial Alternating Current Stimulation)** sedang diteliti untuk menginduksi *Transient Hypofrontality* - kondisi ketika bagian korteks prefrontal "beristirahat" sejenak agar kreativitas dan insting mengambil alih. Jangan mencoba mengalirkan listrik ke kepalamu sendiri, dan bicarakan dulu dengan dokter kalau kamu tertarik pada alat semacam ini.
 
 - *Analogi:* Bayangkan otak kamu seperti sebuah orkestra. tDCS bertindak seperti konduktor yang meminta bagian "analisis kritis" (yang sering membuat kita ragu) untuk bermain lebih pelan, sehingga melodi "intuisi" bisa terdengar lebih nyaring.
 
@@ -35031,8 +36166,8 @@ Liu, C., Agrawal, P., Sarkar, N., & Chen, S. (2009). Dynamic difficulty adjustme
 ---
 
 *Semua tautan DOI diverifikasi aktif pada Juni 2026.*',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -35681,7 +36816,7 @@ Ibaratnya seperti beralih dari melihat dengan mata telanjang ke memakai teleskop
 
 Mulai dari usia 11 atau 12 tahun sampai dewasa, otak mengalami transisi. Selain memproses informasi konkret ("apa yang ada di depan mata"), remaja mulai memikirkan "apa yang mungkin terjadi". Mereka bisa mengutak-atik ide murni di dalam pikiran tanpa butuh alat peraga lagi.
 
-> **Wawasan Penting:** Di fase ini, remaja juga mengembangkan kemampuan metakognisi, yaitu "berpikir tentang cara mereka berpikir".
+> **Wawasan Penting:** Di fase ini, remaja juga mengembangkan kemampuan [metakognisi](/books/metakognisi/), yaitu "berpikir tentang cara mereka berpikir".
 
 ## 2\. Karakteristik Utama Pemikiran Formal
 
@@ -35847,7 +36982,7 @@ $$
 
 Lingkungan fisik harus menyediakan tantangan yang sesuai dengan tingkat perkembangan anak. Berikut adalah bagaimana interaksi fisik berperan dalam setiap fase:
 
-- **Masa Bayi (Sensorimotor):** Objek yang memiliki tekstur, bunyi, dan warna kontras membantu bayi memahami konsep **Objek Permanen**. Permainan "cilukba" atau benda yang bisa digenggam adalah alat belajar utama.
+- **Masa Bayi (Sensorimotor):** Objek yang memiliki tekstur, bunyi, dan warna kontras membantu bayi memahami konsep **Objek Permanen**. Permainan "cilukba" atau benda yang bisa digenggam adalah alat belajar utama. Pilih benda yang terlalu besar untuk masuk ke mulut bayi, dan dampingi ia selama bermain.
 - **Masa Kanak-kanak Awal (Praoperasional):** Alat-alat permainan simbolik (seperti telepon mainan atau balok kayu yang dianggap sebagai mobil) membantu perkembangan kemampuan representasi mental.
 - **Masa Sekolah Dasar (Operasional Konkret):** Alat peraga seperti sempoa, timbangan, atau eksperimen sains sederhana (mencampur warna) sangat penting karena mereka belum bisa berpikir sepenuhnya abstrak tanpa bantuan benda nyata.
 
@@ -35902,7 +37037,7 @@ Jean Piaget punya pandangan yang agak berbeda dari pendidik pada zamannya. Ia me
 
 Konsep Discovery Learning sangat kental dengan pengaruh Piaget. Ceramah satu arah dari guru tidak lagi mendominasi kelas. Siswa harus mengonstruksi sendiri pengetahuannya melalui pengalaman, karena pengetahuan tidak bisa ditransfer begitu saja.
 
-Sebagai contoh, daripada sekadar menuliskan rumus $\text{Air} + \text{Panas} = \text{Uap}$ di papan tulis, guru bisa memfasilitasi eksperimen. Sediakan kompor, air, dan termometer. Biarkan siswa mengamati prosesnya, mencatat suhu yang berubah, lalu menarik kesimpulan dari apa yang mereka lihat.
+Sebagai contoh, daripada sekadar menuliskan rumus $\text{Air} + \text{Panas} = \text{Uap}$ di papan tulis, guru bisa memfasilitasi eksperimen. Sediakan kompor, air, dan termometer. Guru sendiri yang menyalakan dan mengawasi kompor, sementara siswa berdiri pada jarak aman. Biarkan siswa mengamati prosesnya, mencatat suhu yang berubah, lalu menarik kesimpulan dari apa yang mereka lihat.
 
 Dalam model ini, eksplorasi fisik sangat ditonjolkan. Guru lebih sering melontarkan pertanyaan pemantik untuk memancing pemikiran siswa. Kesalahan siswa diakui sebagai langkah krusial dalam proses ekuilibrasi.
 
@@ -35910,11 +37045,11 @@ Dalam model ini, eksplorasi fisik sangat ditonjolkan. Guru lebih sering melontar
 
 Memaksa anak belajar sesuatu di luar tahap perkembangannya sering kali berujung pada kebingungan. Ibarat menginstal *game* berat di komputer jadul, sistemnya pasti akan kewalahan. Karena itu, instruksi harus selalu disesuaikan dengan tahap kognitif anak.
 
-Untuk anak tahap Praoperasional (seperti TK atau awal SD), instruksi perlu dibuat sesingkat mungkin. Gunakan banyak alat peraga visual. Mengajar berhitung dengan tumpukan kelereng asli akan jauh lebih masuk akal bagi mereka ketimbang hanya menulis angka abstrak di kertas.
+Untuk anak tahap Praoperasional (seperti TK atau awal SD), instruksi perlu dibuat sesingkat mungkin. Gunakan banyak alat peraga visual. Mengajar berhitung dengan tumpukan kelereng asli akan jauh lebih masuk akal bagi mereka ketimbang hanya menulis angka abstrak di kertas. Untuk anak yang masih suka memasukkan benda ke mulut, ganti kelereng dengan balok besar supaya ia tidak tersedak.
 
 Ketika mereka masuk ke tahap Operasional Konkret, mereka sudah bisa mengklasifikasi objek. Berikan eksperimen sains sederhana tempat mereka bisa langsung memanipulasi variabel. Kaitkan juga materi dengan kejadian sehari-hari yang dekat dengan dunia mereka.
 
-Barulah pada tahap Operasional Formal (sekitar usia 11 atau 12 tahun ke atas), siswa siap diberi pertanyaan hipotesis. *"Apa yang akan terjadi jika...?"* menjadi alat utama guru. Di fase ini, mereka sudah mampu mendiskusikan konsep abstrak seperti etika, politik, atau teori sains tingkat lanjut menggunakan penalaran deduktif.
+Barulah pada tahap Operasional Formal (sekitar usia 11 atau 12 tahun ke atas), siswa siap diberi pertanyaan hipotesis. *"Apa yang akan terjadi jika...?"* menjadi alat utama guru. Di fase ini, mereka sudah mampu mendiskusikan konsep abstrak seperti etika, politik, atau teori sains tingkat lanjut menggunakan [penalaran deduktif](/books/logika-dan-penalaran-kritis/).
 
 ### Memicu Konflik Kognitif
 
@@ -35945,7 +37080,7 @@ Selain itu, guru bertugas mengobservasi tingkat pemahaman siswa secara intens. T
 
 ### Penerapan pada Konsep Siklus Air
 
-Mari kita lihat perbedaan strategi mengajar untuk satu topik yang sama, yaitu siklus air.
+Mari kita lihat perbedaan strategi mengajar untuk satu topik yang sama, yaitu [siklus air](/books/siklus-hidrologi-mikrofisika-awan/).
 
 - **Praoperasional:** Anak-anak mewarnai gambar awan. Bisa juga dengan membiarkan mereka mengamati genangan air yang pelan-pelan mengering di bawah terik matahari.
 - **Operasional Konkret:** Praktik langsung membuat miniatur siklus air. Siswa memasukkan air ke dalam botol tertutup, menjemurnya, lalu mengamati titik-titik air hasil kondensasi uap air yang menempel di dinding botol.
@@ -36153,8 +37288,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Elkind, D. (1967). Egocentrism in adolescence. *Child Development, 38*(4), 1025-1034. [https://doi.org/10.2307/1127100](https://doi.org/10.2307/1127100)
 - Fischer, K. W. (1980). A theory of cognitive development: The control and construction of hierarchies of skills. *Psychological Review, 87*(6), 477-531. [https://doi.org/10.1037/0033-295X.87.6.477](https://doi.org/10.1037/0033-295X.87.6.477)
 - Pascual-Leone, J. (1970). A mathematical model for the transition rule in Piaget''s developmental stages. *Acta Psychologica, 32*, 301-345. [https://doi.org/10.1016/0001-6918(70)90108-3](https://doi.org/10.1016/0001-6918(70)90108-3)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -36202,7 +37337,7 @@ Pada praktiknya, guru sekolah dasar memegang posisi sentral dalam mengendalikan 
 
 ### Struktur Hierarki Wacana Pedagogi
 
-Interaksi di dalam kelas memiliki tingkatan atau hierarki yang teratur. Berdasarkan kajian analisis wacana pedagogi, struktur komunikasi guru dan siswa di sekolah dasar terbagi ke dalam lima tingkatan berjenjang:
+Interaksi di dalam kelas memiliki tingkatan atau hierarki yang teratur. Berdasarkan kajian [analisis wacana](/books/analisis-wacana-kritis-awk-dalam-kriminologi/) pedagogi, struktur komunikasi guru dan siswa di sekolah dasar terbagi ke dalam lima tingkatan berjenjang:
 
 | Tingkatan Wacana | Istilah Teknis | Deskripsi dan Fungsi dalam Kelas |
 | :--- | :--- | :--- |
@@ -37157,8 +38292,8 @@ Berikut adalah daftar sumber pustaka dan referensi akademik yang dirujuk dalam k
 - Sinclair, J. M., & Coulthard, R. M. (1975). *Towards an analysis of discourse: The English used by teachers and pupils*. Oxford University Press. [https://catalog.hathitrust.org/Record/000032140](https://catalog.hathitrust.org/Record/000032140)
 - Stubbs, M. (1983). *Discourse analysis: The sociolinguistic analysis of natural language*. University of Chicago Press. [https://press.uchicago.edu/ucp/books/book/chicago/D/bo50778907.html](https://press.uchicago.edu/ucp/books/book/chicago/D/bo50778907.html)
 - van Lier, L. (1996). *Interaction in the language curriculum: Awareness, autonomy and authenticity*. Longman. [https://doi.org/10.4324/9781315843223](https://doi.org/10.4324/9781315843223)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -37510,13 +38645,26 @@ Panduan kencan aman dari RAINN bisa kamu sesuaikan menjadi beberapa kebiasaan se
 - Saat bertemu, beri tahu teman atau keluarga ke mana kamu pergi, siapa yang kamu temui, dan kapan kamu pulang. Bagikan lokasimu.
 - Pilih tempat umum yang terang dan ramai, jangan saling berkunjung ke rumah sebelum kepercayaan terbangun, atur transportasimu sendiri, dan siapkan rencana untuk pergi.
 
-Kalau ada yang membuatmu tidak nyaman, panduan itu menyarankan agar kamu mendengarkan firasatmu, lalu berhenti berkomunikasi, memblokir orangnya, dan melaporkan perilaku yang mengganggu. Panduan itu juga menegaskan bahwa kamu tidak berutang waktu atau sopan santun kepada siapa pun saat keamanan atau kenyamananmu terancam. Buku ini berpandangan bahwa orang yang tulus semestinya mau menunggu sampai kamu siap.
+Kalau ada yang membuatmu tidak nyaman, panduan itu menyarankan agar kamu mendengarkan firasatmu, lalu berhenti berkomunikasi, memblokir orangnya, dan melaporkan perilaku yang mengganggu. Panduan itu juga menegaskan bahwa kamu tidak berutang waktu atau sopan santun kepada siapa pun saat keamanan atau kenyamananmu terancam. Buku ini berpandangan bahwa orang yang tulus semestinya mau menunggu sampai kamu siap. Kalau kamu belum dewasa, jangan bertemu kenalan daring tanpa ditemani orang tua atau orang dewasa yang kamu percaya.
+
+### Kalau Kamu Telanjur Mengirim Uang atau Diancam
+
+Kalau kamu sudah mengirim uang, atau ada yang mengancam akan menyebarkan fotomu, kesalahannya ada pada pelaku. Rasa takut dan malu itu wajar, dan kamu tidak perlu menanggungnya sendirian. Lakukan satu per satu. Kalau kamu sedang dalam bahaya, telepon polisi di 110 sekarang juga. Kalau uangmu baru saja terkirim, hubungi bank atau dompet digitalmu lebih dulu, karena makin cepat dilaporkan, makin besar peluang uangnya bisa diselamatkan.
+
+1. **Jangan kirim apa-apa lagi.** Berhentilah mengirim uang dan foto. Membayar belum tentu menghentikan ancaman, dan permintaan berikutnya sering menyusul.
+2. **Simpan buktinya, lalu blokir.** Ambil tangkapan layar obrolan, nama akun, nomor rekening, dan bukti transfer. Laporkan juga akun pelaku lewat fitur lapor di aplikasinya. Jangan hapus obrolan atau akunmu.
+3. **Ceritakan hari ini juga** kepada orang tua, guru, atau orang dewasa lain yang kamu percaya, dan minta ditemani mengurus langkah selanjutnya.
+4. **Kalau uang sudah terkirim,** segera hubungi bank atau dompet digital yang kamu pakai, lalu buat laporan di iasc.ojk.go.id. Itu situs Indonesia Anti-Scam Centre (IASC), pusat penanganan penipuan yang dibentuk Otoritas Jasa Keuangan (OJK) bersama lembaga lain. Formulirnya meminta kartu identitas, jadi kalau umurmu belum 18 tahun, mintalah orang tua atau wali yang mengurusnya bersamamu. Buat juga laporan di kantor polisi terdekat.
+5. **Kalau kamu diancam atau dipaksa,** hubungi SAPA 129, layanan Kementerian Pemberdayaan Perempuan dan Perlindungan Anak untuk perempuan dan anak, termasuk anak laki-laki, lewat telepon 129 atau WhatsApp 08111-129-129. Siapa pun kamu, pemerasan juga bisa dilaporkan ke kantor polisi terdekat.
+
+Kalau semua ini terasa terlalu berat sampai kamu terpikir menyakiti diri sendiri, jangan sendirian. Ceritakan sekarang juga kepada orang di dekatmu, atau hubungi Healing119.id, layanan krisis Kementerian Kesehatan, lewat telepon 119 ekstensi 8. Dalam keadaan darurat, segera datangi IGD rumah sakit terdekat.
 
 ### Inti Pembahasan
 
 - Model Whitty menggambarkan tiga tahap awal penipuan asmara daring, mulai dari motivasi mencari pasangan ideal dan profil yang tampak ideal sampai *grooming* lewat obrolan pagi dan malam yang membuat hubungan sulit ditinggalkan.
 - Dalam survei McAfee, hanya 24% yang yakin bisa mengenali pesan tulisan AI, jadi kata-kata manis perlu dibaca bersama tindakan.
 - Kenalan daring tidak perlu dicurigai semuanya. Cukup atur kecepatan percayamu.
+- Kalau telanjur tertipu atau diancam, berhenti mengirim, simpan bukti, ceritakan kepada orang dewasa yang kamu percaya, lalu laporkan. Kamu tidak salah.
 
 Setelah melihat dengan jernih, kadang kamu sampai pada keputusan untuk tidak melanjutkan, entah karena ada yang janggal atau sekadar karena perasaanmu tidak sama. Lalu kenapa mengatakan tidak terasa begitu berat?
 
@@ -37651,7 +38799,7 @@ Ada kalanya penolakan yang sudah jelas tetap tidak dihormati. Cupach dan Spitzbe
 
 Dalam penelitian itu, perempuan menilai perilaku semacam ini lebih mengganggu dan mengancam dibanding laki-laki.
 
-Kalau orang itu terus mendesak setelah kamu bilang tidak, bersikap lebih tegas itu wajar, sesuai saran panduan Verywell Mind yang tadi disebut. Kamu juga boleh memblokirnya di berbagai platform bila perlu.
+Kalau orang itu terus mendesak setelah kamu bilang tidak, bersikap lebih tegas itu wajar, sesuai saran panduan Verywell Mind yang tadi disebut. Kamu juga boleh memblokirnya di berbagai platform bila perlu. Kalau ia mengancam, menguntit, atau membuatmu takut, kamu tidak perlu menghadapinya sendiri. Simpan buktinya, ceritakan kepada orang yang kamu percaya, dan laporkan kepada pihak berwajib.
 
 ### Kesimpulan Bab
 
@@ -37949,7 +39097,7 @@ Tidak ada satu reaksi yang paling benar. Apa pun yang kamu lakukan saat itu, kes
 - **Utamakan keselamatanmu.** Kamu tidak wajib menegur. Menjauh sama sahnya dengan bersuara.
 - **Pahami temuan tentang cara aktif.** Jika situasinya aman dan kamu mau, menegur adalah contoh cara aktif dalam studi tadi. Ingat, studi itu hanya menunjukkan kaitan tanpa menjamin hasil, dan menegur tidak selalu aman.
 - **Ceritakan kepada orang yang kamu percaya.** Teman, orang tua, atau orang dewasa lain bisa menemanimu supaya kamu tidak menanggungnya sendirian.
-- **Kenali jalur pengaduan.** Untuk pelecehan nonfisik, UU TPKS mensyaratkan pengaduan, kecuali korbannya anak atau penyandang disabilitas.
+- **Kenali jalur pengaduan.** Untuk pelecehan nonfisik, UU TPKS mensyaratkan pengaduan, kecuali korbannya anak atau penyandang disabilitas. Kamu bisa melapor ke kantor polisi, ditemani orang dewasa yang kamu percaya. Perempuan dan anak juga bisa menghubungi SAPA 129, layanan Kementerian Pemberdayaan Perempuan dan Perlindungan Anak, lewat telepon 129 atau WhatsApp 08111-129-129. Kalau kamu sedang dalam bahaya, telepon polisi di 110.
 
 Kalau kamu melihat teman mengalaminya, jangan ikut bilang itu hanya bercanda. Tanyakan apakah ia baik-baik saja.
 
@@ -38138,8 +39286,8 @@ Williams, K. D. (2009). Ostracism. *Advances in Experimental Social Psychology, 
 Williams, K. D., & Nida, S. A. (2011). Ostracism: Consequences and coping. *Current Directions in Psychological Science, 20*(2), 71-75. [https://doi.org/10.1177/0963721411402480](https://doi.org/10.1177/0963721411402480)
 
 Zhao, X., & Epley, N. (2021). Insufficiently complimentary?: Underestimating the positive impact of compliments creates a barrier to expressing them. *Journal of Personality and Social Psychology, 121*(2), 239-256. [https://doi.org/10.1037/pspa0000277](https://doi.org/10.1037/pspa0000277)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -38177,7 +39325,7 @@ Supaya kamu tidak salah mengutip, ingat bahwa istilah bounded rationality dan sa
 
 Contoh favorit Simon datang dari papan catur. Mesin catur yang mencoba mempertimbangkan semua kemungkinan langkah akan kewalahan sebelum giliran kedua, karena jumlah variasi permainan yang harus dihitung meledak melebihi kapasitas komputasi apa pun. Solusi pemain manusia, dan juga program catur yang ia bahas, adalah menyederhanakan dengan mengurangi variasi yang diperiksa di tiap posisi menjadi kurang dari seratus. Ia menyebut hasilnya penyederhanaan yang spektakuler terhadap masalah pilihan.
 
-Pesannya berlaku untuk catur sekaligus untuk uang. Pemain cukup mencari langkah yang baik. Untuk gajimu, alokasi yang cukup baik, bisa dijalankan, dan tidak membuatmu kelelahan berpikir setiap tanggal satu sudah memadai, meski secara matematis belum sempurna. Masalahnya, cara berpikir hemat energi ini tidak berhenti di momen-momen besar. Ia dipakai untuk semua keputusan, termasuk keputusan uang yang sebenarnya mudah dihitung. Di sinilah jalan pintas berpikir, yang disebut heuristik, mulai memainkan perannya.
+Pesannya berlaku untuk catur sekaligus untuk uang. Pemain cukup mencari langkah yang baik. Untuk gajimu, alokasi yang cukup baik, bisa dijalankan, dan tidak membuatmu kelelahan berpikir setiap tanggal satu sudah memadai, meski secara matematis belum sempurna. Masalahnya, cara berpikir hemat energi ini tidak berhenti di momen-momen besar. Ia dipakai untuk semua keputusan, termasuk keputusan uang yang sebenarnya mudah dihitung. Di sinilah [jalan pintas berpikir, yang disebut heuristik](/books/bias-kognitif/), mulai memainkan perannya.
 
 ### Jalan pintas yang bernama heuristik
 
@@ -38375,7 +39523,7 @@ Selain itu, aktivitas relatif kedua wilayah itu berkorelasi dengan pilihan yang 
 
 ### Tahu masalahnya belum menyembuhkan
 
-Temuan O''Donoghue dan Rabin berikut perlu kamu cerna pelan-pelan. Kesadaran tidak otomatis menyembuhkan. Mereka membagi orang menjadi dua jenis. Naif (naifs), yang tidak menyadari bias dirinya, dan sofistikat (sophisticates), yang menyadarinya dengan akurat. Naif menunda aktivitas yang mahal hari ini karena yakin besok akan mengerjakannya; sofistikat tahu dirinya akan menunda, lalu merancang cara agar penundaan itu mahal. Namun kesadaran ini punya harga. Dalam model mereka, kesadaran itu mengurangi kecenderungan menunda, tapi justru memperparah kecenderungan berbuat terlalu cepat untuk hal-hal yang nikmat sekarang, karena sofistikat tahu dirinya tak akan tahan, jadi ia menyerah lebih dulu. Menyadari bias ini adalah langkah pertama yang penting. Langkah keduanya merancang situasi agar bias ini tidak lagi berkuasa penuh, dan itu butuh lebih dari sekadar "lebih tekun".
+Temuan O''Donoghue dan Rabin berikut perlu kamu cerna pelan-pelan. Kesadaran tidak otomatis menyembuhkan. Mereka membagi orang menjadi dua jenis. Naif (naifs), yang tidak menyadari bias dirinya, dan sofistikat (sophisticates), yang menyadarinya dengan akurat. Naif menunda aktivitas yang mahal hari ini karena yakin besok akan mengerjakannya; sofistikat tahu [dirinya akan menunda](/books/kenapa-kita-suka-menunda-nunda/), lalu merancang cara agar penundaan itu mahal. Namun kesadaran ini punya harga. Dalam model mereka, kesadaran itu mengurangi kecenderungan menunda, tapi justru memperparah kecenderungan berbuat terlalu cepat untuk hal-hal yang nikmat sekarang, karena sofistikat tahu dirinya tak akan tahan, jadi ia menyerah lebih dulu. Menyadari bias ini adalah langkah pertama yang penting. Langkah keduanya merancang situasi agar bias ini tidak lagi berkuasa penuh, dan itu butuh lebih dari sekadar "lebih tekun".
 
 Rancangan semacam itu, dari tabungan otomatis sampai komitmen yang mengikat, akan kita bahas di bab penutup buku ini.
 
@@ -38436,6 +39584,8 @@ Di sini perlu kejujuran ilmiah. Riset modern yang mengulang pengukuran dan meran
 
 Pengetahuan bahwa kepalamu memakai timbangan yang miring bisa kamu pakai sebagai peralatan. Pertama, kenali momen condongnya. Setiap kali kata "rugi" muncul di meja keputusan, anggap itu alarm untuk memperlambat diri. Rasa panikmu lebih keras dari yang seharusnya, jadi jangan biarkan volumenya menentukan keputusanmu. Kedua, awasi dua sisi magnet kepastian sekaligus. Saat menang, kamu cenderung lari dari risiko yang sebenarnya layak diambil; saat kalah, kamu tergoda menggandakan taruhan hanya agar tidak perlu mengakui rugi. Keduanya lahir dari akar yang sama, jadi keduanya layak dijaga dengan curiga yang sama. Ketiga, ubah satuan pengukuranmu. Sakit kerugian paling keras ketika kamu menatap satu transaksi dalam isolasi; taruh keputusan itu dalam gambaran kekayaan total hidupmu, dan pertanyaannya berubah dari "apakah aku rugi di sini" menjadi "apakah langkah ini baik untuk keseluruhan hidup keuanganku".
 
+Kalau kamu berjudi dan terus menaikkan taruhan untuk mengejar kekalahan, berhentilah menambah uang dan ceritakan kepada orang yang kamu percaya. Kalau berhenti terasa sulit, mintalah bantuan psikolog atau psikiater.
+
 ## Kesimpulan Bab
 
 - Fungsi nilai Kahneman dan Tversky (1979) lebih curam di sisi kerugian daripada di sisi keuntungan; Tversky dan Kahneman (1992) mengestimasi koefisiennya 2,25, riset modern menemukan rata-rata sekitar 1,96, dan arahnya sama.
@@ -38473,7 +39623,9 @@ Cara mengukurnya sederhana. Setiap akun hampir selalu memegang beberapa saham se
 
 Untuk satu tahun penuh, rasio PGR terhadap PLR sedikit di atas 1,5. Artinya, peluang saham yang sedang naik nilai untuk dijual lebih dari 50 persen lebih besar daripada peluang saham yang sedang turun. Pola sebesar itu sulit dijelaskan tanpa mengakui bahwa warna posisi hari ini ikut menentukan keputusan, sehingga yang hijau dilepas dan yang merah ditahan. Investor dalam data itu memang enggan mengakui kerugian, persis seperti Danu.
 
-Bagian yang paling merugikan ada di perpajakan. Kerugian yang direalisasikan biasanya bisa dipakai menekan tagihan pajak atas keuntungan, sehingga strategi yang optimal secara pajak justru kebalikan dari yang dilakukan investor. Realisasi kerugian itu berguna, sedangkan menahan yang merah bertahun-tahun tidak memberi apa pun selain penundaan. Odean menemukan investor dalam datanya cenderung kurang memperhatikan konsekuensi pajak, dan tax-loss selling yang optimal tidak banyak dijalankan. Yang mereka pertahankan adalah rasa tidak pernah mengaku salah.
+Bagi investor di Amerika Serikat, bagian yang paling merugikan ada di perpajakan. Di sana, kerugian yang direalisasikan bisa dipakai menekan tagihan pajak atas keuntungan, sehingga strategi yang optimal secara pajak justru kebalikan dari yang dilakukan investor. Dengan aturan seperti itu, realisasi kerugian berguna, sedangkan menahan yang merah bertahun-tahun tidak memberi apa pun selain penundaan. Odean menemukan investor dalam datanya cenderung kurang memperhatikan konsekuensi pajak, dan tax-loss selling yang optimal tidak banyak dijalankan. Yang mereka pertahankan adalah rasa tidak pernah mengaku salah.
+
+Aturan di Indonesia berbeda. Setiap penjualan saham di bursa dipungut pajak final 0,1 persen dari nilai jualnya, untung atau rugi, jadi kerugianmu tidak mengurangi pajak.
 
 ### Terlalu sering memeriksa portofolio
 
@@ -38489,7 +39641,7 @@ Hubungannya dengan kilah "masih diproses" ada di kalender. Disposition effect hi
 
 ## Gagasan Utama
 
-- Disposition effect (Shefrin dan Statman, 1985) adalah kecenderungan menahan yang kalah terlalu lama dan menjual yang menang terlalu cepat; dalam data Odean (1998) dari 10.000 akun, rasio realisasi untung terhadap rugi sedikit di atas 1,5, jadi saham yang untung lebih mungkin dijual daripada yang rugi, berlawanan dengan strategi pajak yang optimal.
+- Disposition effect (Shefrin dan Statman, 1985) adalah kecenderungan menahan yang kalah terlalu lama dan menjual yang menang terlalu cepat; dalam data Odean (1998) dari 10.000 akun, rasio realisasi untung terhadap rugi sedikit di atas 1,5, jadi saham yang untung lebih mungkin dijual daripada yang rugi, berlawanan dengan strategi yang optimal menurut aturan pajak Amerika Serikat.
 - Menjual yang hijau memberi struk atas keputusan yang benar, sedangkan menjual yang merah berarti menandatangani pengakuan kesalahan.
 - Myopic loss aversion (Benartzi dan Thaler, 1995) membuat setiap evaluasi portofolio menjadi sidang kecil, jadi tentukan lebih dulu kapan sidang berhak diadakan.
 
@@ -38526,7 +39678,7 @@ Jadi, logikanya justru terbalik dari yang kita duga. Banyak orang mengira mencan
 
 ### Melawan efek jangkar
 
-Kabar baiknya, jangkar bisa dilawan dengan dua kebiasaan kecil. Pertama, hasilkan angka sendiri lebih dulu. Sebelum melihat harga promosi, tentukan berapa yang kamu anggap wajar untuk barang itu, supaya angka dari luar masuk sebagai pembanding bagi angkamu. Kedua, setiap kali melihat angka, tanyakan satu kalimat, "angka ini relevan untuk keputusan saya, atau sekadar yang tampil lebih dulu?" Harga di toko lain untuk barang yang sama, harga total setelah semua cicilan per bulan dijumlahkan, dan nilai barang bagimu secara pribadi adalah pertimbangan yang relevan. Harga lama yang dicoret dan minimum payment adalah angka yang sekadar tampil lebih dulu.
+Kabar baiknya, jangkar bisa dilawan dengan dua kebiasaan kecil. Pertama, hasilkan angka sendiri lebih dulu. Sebelum melihat harga promosi, tentukan berapa yang kamu anggap wajar untuk barang itu, supaya angka dari luar masuk sebagai pembanding bagi angkamu. Kedua, setiap kali melihat angka, tanyakan satu kalimat, "angka ini relevan untuk keputusan saya, atau sekadar yang tampil lebih dulu?" Harga di toko lain untuk barang yang sama, harga total setelah semua cicilan per bulan dijumlahkan, dan nilai barang bagimu secara pribadi adalah pertimbangan yang relevan. Harga lama yang dicoret adalah angka yang sekadar tampil lebih dulu. Minimum payment wajib kamu bayar sebelum jatuh tempo supaya tidak kena denda dan catatan kreditmu tidak memburuk, tetapi jangan jadikan angka itu patokan. Bayarlah lebih besar semampumu, dan lunasi penuh kalau bisa.
 
 ## Benang Merah
 
@@ -38659,7 +39811,7 @@ Kenapa begitu? Bias status quo dirawat oleh beberapa rasa sekaligus. Ada rasa ta
 
 Kekuatan status quo ini punya konsekuensi yang jauh lebih besar daripada rekening bank yang malas dipindah, karena orang yang merancang sistem tahu tentang kekuatan itu. Brigitte Madrian dan Dennis Shea (2001) menguji hal ini pada satu perusahaan besar yang mengubah aturan 401(k), rekening pensiun di Amerika, dari sistem tempat karyawan harus mendaftar sendiri menjadi sistem tempat semua karyawan baru otomatis didaftarkan dan harus keluar sendiri kalau tidak mau.
 
-Di bawah sistem pendaftaran otomatis, sekitar 86 persen karyawan baru berpartisipasi, dibanding sekitar 49 persen pada kohort lama dengan masa kerja serupa. Satu perubahan arah pintu, naik hampir dua kali lipat. Efek default tidak berhenti di situ. Mayoritas karyawan yang didaftarkan otomatis juga tidak pernah mengubah tingkat kontribusi bawaan maupun alokasi investasi bawaan, dan 61 persen dari mereka tidak melakukan perubahan apa pun. Default juga menentukan isi pilihan mereka bertahun-tahun kemudian. Karyawan itu mewarisi rencana mereka dari pintu masuk.
+Di bawah sistem pendaftaran otomatis, sekitar 86 persen karyawan baru berpartisipasi, dibanding sekitar 49 persen pada kohort lama dengan masa kerja serupa. Satu perubahan arah pintu, naik hampir dua kali lipat. [Efek default](/books/nudge-theory/) tidak berhenti di situ. Mayoritas karyawan yang didaftarkan otomatis juga tidak pernah mengubah tingkat kontribusi bawaan maupun alokasi investasi bawaan, dan 61 persen dari mereka tidak melakukan perubahan apa pun. Default juga menentukan isi pilihan mereka bertahun-tahun kemudian. Karyawan itu mewarisi rencana mereka dari pintu masuk.
 
 Lonjakan partisipasi dari studi Madrian dan Shea itu bisa kamu lihat pada dua batang berikut.
 
@@ -38720,7 +39872,7 @@ Hasilnya sejalan dengan bab-bab sebelumnya. Setelah dua belas bulan, saldo tabun
 
 > Alat ini tua umurnya. Dalam mitologi Yunani, Odysseus memerintahkan anak buahnya untuk mengikat tubuhnya ke tiang kapal sebelum kapal melewati laut tempat suara siren memanggil, dan menutup telinga mereka agar tidak mendengar nyanyian siren. Ia memasang ikatan saat kepalanya masih jernih, jauh sebelum siren bernyanyi.
 
-Cara modernnya ada di mana-mana, mulai dari deposito yang tidak bisa dicairkan sebelum jatuh tempo, transfer otomatis yang berjalan sehari setelah gajian, aplikasi investasi tanpa tombol tarik cepat, sampai sekadar rekening tabungan di bank berbeda tanpa kartu di dompet. Semuanya memasang jarak antara dirimu dan godaanmu, dan jarak itu dipasang oleh dirimu yang sedang jernih.
+Cara modernnya ada di mana-mana, mulai dari deposito yang tidak bisa dicairkan sebelum jatuh tempo, transfer otomatis yang berjalan sehari setelah gajian, aplikasi investasi berizin tanpa tombol tarik cepat, sampai sekadar rekening tabungan di bank berbeda tanpa kartu di dompet. Semuanya memasang jarak antara dirimu dan godaanmu, dan jarak itu dipasang oleh dirimu yang sedang jernih. Khusus aplikasi investasi, periksa dulu izinnya lewat Kontak OJK 157 dan baca aturan pencairannya. Dana yang tidak bisa ditarik juga bisa menjadi tanda penipuan investasi.
 
 ### Tiga prinsip merancang pertahananmu
 
@@ -38747,7 +39899,7 @@ Selamat jalan, dan semoga setiap keputusan uangmu mulai hari ini lebih sering di
 
 ## Referensi
 
-Seluruh gagasan, eksperimen, dan angka dalam buku ini bersandar pada sumber di bawah. Setiap entri disertai tautan langsung, biasanya berupa penanda DOI yang membawa kamu ke halaman resmi penerbitnya, jadi kamu bisa memeriksa ulang setiap klaim sendiri. Sebagian besar adalah artikel ilmiah yang telah melewati proses peer-review; dua sisanya adalah buku yang menjadi pintu masuk populer bagi bidang ini. Kalau kamu baru mulai menelusuri, bacaan awal yang paling sering dikutip adalah Kahneman dan Tversky (1979) tentang teori prospek serta Thaler (1999) tentang akuntansi mental.
+Seluruh gagasan, eksperimen, dan angka dalam buku ini bersandar pada sumber di bawah. Setiap entri disertai tautan langsung, biasanya berupa penanda DOI yang membawa kamu ke halaman resmi penerbitnya, jadi kamu bisa memeriksa ulang setiap klaim sendiri. Sebagian besar adalah artikel ilmiah yang telah melewati proses peer-review; sisanya dua buku yang menjadi pintu masuk populer bagi bidang ini dan dua peraturan pajak yang disinggung di bab tujuh. Kalau kamu baru mulai menelusuri, bacaan awal yang paling sering dikutip adalah Kahneman dan Tversky (1979) tentang teori prospek serta Thaler (1999) tentang akuntansi mental.
 
 ### Artikel Ilmiah
 
@@ -38783,11 +39935,16 @@ Seluruh gagasan, eksperimen, dan angka dalam buku ini bersandar pada sumber di b
 - Kahneman, D. (2011). Thinking, Fast and Slow. New York: Farrar, Straus and Giroux. [https://us.macmillan.com/books/9780374533557/thinkingfastandslow](https://us.macmillan.com/books/9780374533557/thinkingfastandslow)
 - Thaler, R. H., & Sunstein, C. R. (2008). Nudge: Improving Decisions About Health, Wealth, and Happiness. New Haven: Yale University Press. [https://yalebooks.co.uk/book/9780300146813/nudge/](https://yalebooks.co.uk/book/9780300146813/nudge/)
 
+### Peraturan
+
+- Pemerintah Republik Indonesia. (1994). Peraturan Pemerintah Nomor 41 Tahun 1994 tentang Pajak Penghasilan atas Penghasilan dari Transaksi Penjualan Saham di Bursa Efek. [https://peraturan.go.id/files/pp0411994.pdf](https://peraturan.go.id/files/pp0411994.pdf)
+- Pemerintah Republik Indonesia. (1997). Peraturan Pemerintah Nomor 14 Tahun 1997 tentang Perubahan atas Peraturan Pemerintah Nomor 41 Tahun 1994. [https://peraturan.bpk.go.id/Download/45728/PP%20No.%2014%20Th%201997.pdf](https://peraturan.bpk.go.id/Download/45728/PP%20No.%2014%20Th%201997.pdf)
+
 ### Catatan Integritas Riset
 
 Ada satu kejujuran yang perlu kamu tahu tentang cara buku ini disusun. Sumber dipilih dengan pedoman ketat bahwa setiap klaim harus bisa dilacak ke sumber primer yang masih berdiri sebagai ilmu yang valid. Studi yang terkenal tapi kemudian ditarik oleh penulisnya sendiri, seperti kasus satu studi klasik tentang tenggat waktu yang diretraksi pada 2026 setelah investigasi integritas data, tidak dipakai sebagai fondasi argumen mana pun di buku ini. Angka-angka besar juga diperiksa silang ke sumber sekundernya. Misalnya, estimasi koefisien loss aversion 2,25 dari Tversky dan Kahneman (1992) disertai catatan bahwa meta-analisis modern cenderung menemukan nilai sekitar 1,5, dan klaim promosi di luar publikasi ilmiah sengaja dikeluarkan dari seluruh bab.',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -38813,7 +39970,7 @@ Bagian ini membahas esensi kecerdasan interpersonal dan urgensi perannya sebagai
 
 ## Apa Itu Kecerdasan Interpersonal?
 
-Dalam teori *Multiple Intelligences* yang dirumuskan oleh psikolog **Howard Gardner**, kecerdasan interpersonal ditempatkan sebagai salah satu kemampuan fundamental manusia. Secara sederhana, ini adalah kapasitas untuk memahami dan berinteraksi secara efektif dengan orang lain.
+Dalam teori [*Multiple Intelligences*](/books/multiple-intelligences/) yang dirumuskan oleh psikolog **Howard Gardner**, kecerdasan interpersonal ditempatkan sebagai salah satu kemampuan fundamental manusia. Secara sederhana, ini adalah kapasitas untuk memahami dan berinteraksi secara efektif dengan orang lain.
 
 > **Definisi:** Kecerdasan interpersonal melibatkan kemampuan untuk membaca perbedaan suasana hati, temperamen, motivasi, hingga niat orang lain, kemudian bertindak secara tepat berdasarkan pemahaman tersebut.
 
@@ -38943,7 +40100,7 @@ Hindari pertanyaan tertutup yang hanya membutuhkan jawaban "Ya/Tidak". Gunakan p
 
 ## 3. Membangun Empati Lintas Departemen
 
-Dalam struktur organisasi, setiap departemen memiliki "bahasa" dan "prioritas" yang berbeda. Tim Engineering fokus pada stabilitas, Marketing fokus pada kecepatan pasar, dan Finance fokus pada efisiensi biaya. Tanpa empati, perbedaan ini menjadi sumber konflik.
+Dalam [struktur organisasi](/books/struktur-dan-desain-organisasi/), setiap departemen memiliki "bahasa" dan "prioritas" yang berbeda. Tim Engineering fokus pada stabilitas, Marketing fokus pada kecepatan pasar, dan Finance fokus pada efisiensi biaya. Tanpa empati, perbedaan ini menjadi sumber konflik.
 
 **Analogi Gajah dan Orang Buta:** Ingatkah kamu cerita tentang beberapa orang buta yang menyentuh bagian berbeda dari seekor gajah? Satu memegang belalai dan mengira itu ular, yang lain memegang kaki dan mengira itu pohon. Empati dalam konteks profesional adalah kemampuan untuk melangkah mundur dan melihat "seluruh gajah" tersebut melalui mata departemen lain.
 
@@ -39084,7 +40241,7 @@ Ketiga, lakukan observasi aktif terhadap orang lain. Saat menghadiri rapat, amat
 
 Pernahkah kamu merasa mudah berbicara dengan rekan setim divisi desain, tetapi mendadak seperti memakai bahasa asing saat berdiskusi dengan tim finance? Atau mungkin kamu merasa frustrasi saat atasan hanya ingin melihat angka-angka mentah, sementara kamu ingin menjabarkan visi kreatif di balik proyek tersebut?
 
-Perbedaan ini murni bersumber dari **gaya kerja dan kepribadian** yang berbeda. Ia tidak menunjukkan bahwa salah satu pihak kurang kompeten. Di dalam profil *T-Shaped Professional*, kemampuan teknis spesifik kamu merupakan garis vertikal, sementara keluwesan beradaptasi dengan beragam kepribadian adalah garis horizontal yang memungkinkan kolaborasi.
+Perbedaan ini murni bersumber dari **[gaya kerja dan kepribadian](/books/teori-teori-kepribadian/)** yang berbeda. Ia tidak menunjukkan bahwa salah satu pihak kurang kompeten. Di dalam profil *T-Shaped Professional*, kemampuan teknis spesifik kamu merupakan garis vertikal, sementara keluwesan beradaptasi dengan beragam kepribadian adalah garis horizontal yang memungkinkan kolaborasi.
 
 ## Mengapa Kita Perlu Memahami Gaya Kerja?
 
@@ -39332,7 +40489,7 @@ $$
 4. **Compromising (Kompromi):** Bertemu di titik tengah dengan saling mengorbankan sebagian keinginan. Biasanya digunakan sebagai jalan keluar sementara sebelum menemukan solusi permanen.
 5. **Collaborating (Kolaborasi):** Merumuskan solusi baru yang memuaskan kebutuhan semua pihak. Pendekatan ini adalah standar terbaik untuk mendorong inovasi dalam tim.
 
-Ada kalanya mengalah atau berkompromi secara sadar menjadi langkah taktis yang tepat demi menjaga stabilitas tim, asalkan tidak mengorbankan integritas sistem atau hasil akhir proyek.
+Ada kalanya mengalah atau berkompromi secara sadar menjadi langkah taktis yang tepat demi menjaga stabilitas tim, asalkan tidak mengorbankan integritas sistem atau hasil akhir proyek. Kalau yang kamu alami adalah perundungan, pelecehan, atau ancaman, kamu tidak perlu mengalah atau menyelesaikannya berdua saja. Catat kejadiannya, ceritakan kepada orang yang kamu percaya, dan laporkan kepada pihak di kantormu yang berwenang menanganinya.
 
 ## 3. Metode Interest-Based Relational (IBR)
 
@@ -40095,8 +41252,8 @@ Thomas, K. W., & Kilmann, R. H. (1976). Thomas-Kilmann Conflict Mode Instrument.
 Uhl-Bien, M. (2006). Relational leadership theory: Exploring the social processes of leadership and organizing. *The Leadership Quarterly*, *17*(6), 654–676. [https://doi.org/10.1016/j.leaqua.2006.10.007](https://doi.org/10.1016/j.leaqua.2006.10.007)
 
 Weger, H., Jr., Castle Bell, G., Minei, E. M., & Robinson, M. C. (2014). The relative effectiveness of active listening in initial interactions. *International Journal of Listening*, *28*(1), 13–31. [https://doi.org/10.1080/10904018.2013.813234](https://doi.org/10.1080/10904018.2013.813234)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -40360,7 +41517,7 @@ Ada lima anak tangga dalam piramida tersebut:
 - **Safety Needs:** Sesudah ancaman fisik teratasi, fokus bergeser pada stabilitas dan rasa aman. Ini mencakup perlindungan dari marabahaya, stabilitas pekerjaan, jaminan masa tua, hingga kebutuhan akan tata tertib. 
 - **Love and Belonging Needs:** Selesai urusan perut dan keamanan, insting sosial manusia mulai bekerja. Ada hasrat kuat untuk berafiliasi, menjalin hubungan asmara, hingga menemukan kelompok sosial. Lubang pada level ini kerap memancing rasa terasing dan depresi.
 - **Esteem Needs:** Kebutuhan untuk merengkuh apresiasi dari dalam maupun luar diri. Secara internal, orang mengejar *self-esteem*, kemandirian, dan perasaan kompeten. Dari luar, mereka membutuhkan pengakuan status, reputasi, atau apresiasi rekan sejawat. Terpenuhinya hal ini melahirkan rasa percaya diri.
-- **Self-Actualization Needs:** Puncak dari piramida kebutuhan Maslow adalah dorongan menyadari dan mengejawantahkan kapasitas maksimal diri. Ruang lingkupnya mencakup upaya pencarian makna hidup, kreativitas, dan aktualisasi bakat. Maslow mengamati bahwa tidak banyak orang yang bisa bersandar secara menetap di lapisan tertinggi ini.
+- **Self-Actualization Needs:** Puncak dari piramida kebutuhan Maslow adalah dorongan menyadari dan mengejawantahkan kapasitas maksimal diri. Ruang lingkupnya mencakup upaya [pencarian makna hidup](/books/eksistensialisme-dan-makna-hidup/), kreativitas, dan aktualisasi bakat. Maslow mengamati bahwa tidak banyak orang yang bisa bersandar secara menetap di lapisan tertinggi ini.
 
 Bagan di bawah menyusun kelima lapisan itu dari dasar hingga puncak, mengikuti urutan yang dijelaskan Maslow.
 
@@ -40635,7 +41792,7 @@ Kelly maupun Mischel menempatkan proses kognitif di pusat pemahaman kepribadian.
 Eksplorasi di ranah kognitif semacam ini menelurkan sederet penerapan teknis:
 
 - **Cognitive Behavioral Therapy (CBT):** Gagasan kognitif ini menjadi pijakan bagi para praktisi dalam menelusuri pikiran otomatis. Kerangka ini menjelaskan bagaimana interpretasi keliru bisa merongrong suasana emosional pasien kecemasan kronis.
-- **Membongkar Bias Kognitif:** Paradigma kognitif menjelaskan mengapa lima saksi kecelakaan dari titik pantau yang sama berpeluang memberikan lima narasi yang jauh berbeda tanpa satu pun berniat mengarang.
+- **Membongkar [Bias Kognitif](/books/bias-kognitif/):** Paradigma kognitif menjelaskan mengapa lima saksi kecelakaan dari titik pantau yang sama berpeluang memberikan lima narasi yang jauh berbeda tanpa satu pun berniat mengarang.
 - **Lingkungan Akademik dan Manajerial:** Sudut pandang ini relevan diterapkan sewaktu merancang buku panduan budaya perusahaan atau taktik edukasi tenaga pendidik. Fakta teknis mengenai sebuah peristiwa sering kali tidak lagi sepenting interpretasi yang terbentuk di kepala para pendengarnya.
 
 
@@ -40668,7 +41825,7 @@ Korteks prefrontal mengelola fungsi tingkat tinggi seperti kendali impuls, penga
 
 Bersama hipokampus dan hipotalamus, amigdala menyusun sistem limbik untuk mengarahkan emosi dan memori. Sementara itu, keinginan mengejar kenikmatan bergerak dari *reward circuit* yang mencakup *nucleus accumbens* serta *ventral tegmental area* (VTA). Area ini melepaskan dopamin setiap kali terjadi hal yang menggembirakan, dan siklus ini beroperasi jauh lebih intens pada individu dengan tingkat *extraversion* tinggi.
 
-Zat kimia otak ikut mewarnai keseharian. Perbedaan dalam sistem dopamin dikaitkan dengan tingkah impulsif dan gairah mengeksplorasi pengalaman baru. Serotonin bertugas menjaga keseimbangan suasana hati; defisit zat ini dikaitkan dengan kemurungan dan kecemasan kronis. Norepinefrin lebih terfokus pada pengerahan energi fisik dan level agresi ketika seseorang berada di bawah ancaman.
+Zat kimia otak ikut mewarnai keseharian. Perbedaan dalam sistem [dopamin](/books/neurobiologi-motivasi-dopamin/) dikaitkan dengan tingkah impulsif dan gairah mengeksplorasi pengalaman baru. Serotonin bertugas menjaga keseimbangan suasana hati; defisit zat ini dikaitkan dengan kemurungan dan kecemasan kronis. Norepinefrin lebih terfokus pada pengerahan energi fisik dan level agresi ketika seseorang berada di bawah ancaman.
 
 **Teori Neurobiologis Kepribadian**
 Hans Eysenck lewat teori aktivasi kortikal berpendapat bahwa individu ekstravert pada dasarnya memiliki tingkat *arousal* otak yang rendah. Mereka lantas mengompensasinya dengan berburu stimulasi di luar. Orang-orang introvert, sebaliknya, sudah membawa tingkat *arousal* yang tinggi, membuat mereka memilih menarik diri dari keriuhan.
@@ -41058,8 +42215,8 @@ Ryckman, R. M. (2012). *Theories of personality* (10th ed.). Cengage Learning. <
 Schultz, D. P., & Schultz, S. E. (2017). *Theories of personality* (11th ed.). Cengage Learning. <https://www.cengage.com/c/theories-of-personality-11e-schultz-schultz/9781305652958/>
 
 Suryabrata, S. (2011). *Psikologi kepribadian*. Rajawali Pers. <https://opac.ikbis.ac.id/index.php?p=show_detail&id=2550>',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -41140,7 +42297,7 @@ Memiliki "kotak peralatan" koping yang sehat penting karena:
 
 1. **Mencegah Akumulasi:** Stres yang tidak dikelola akan menumpuk seperti bunga utang di bank. Koping yang sehat membantu kita mencicil tekanan tersebut setiap hari.
 2. **Menjaga Kesehatan Fisik:** Stres kronis melepaskan hormon kortisol secara berlebihan. Koping membantu menenangkan sistem hormonal kita.
-3. **Meningkatkan Resiliensi (*Resilience*):** Semakin baik kemampuan koping kamu, semakin cepat kamu bangkit kembali (*bounce back*) setelah mengalami kegagalan atau kesulitan.
+3. **[Meningkatkan Resiliensi](/books/resiliensi-dan-ketangguhan/) (*Resilience*):** Semakin baik kemampuan koping kamu, semakin cepat kamu bangkit kembali (*bounce back*) setelah mengalami kegagalan atau kesulitan.
 
 ### Perbandingan Koping Andi dan Budi
 
@@ -41825,7 +42982,7 @@ Aktivitas fisik adalah salah satu cara tercepat untuk memetabolisme kelebihan ho
 
 1. **Pelepasan Endorfin:** Olahraga memicu produksi *neurotransmitter* yang membuat kita merasa nyaman.
 2. **Penurunan Kortisol:** Setelah lonjakan singkat saat latihan, kadar kortisol biasanya turun di bawah level sebelum latihan, menciptakan efek relaksasi jangka panjang.
-3. **Neuroplastisitas:** Olahraga meningkatkan *Brain-Derived Neurotrophic Factor* (BDNF), protein yang membantu otak memperbaiki diri dari kerusakan akibat stres kronis.
+3. **[Neuroplastisitas](/books/neuroplastisitas-dalam-belajar/):** Olahraga meningkatkan *Brain-Derived Neurotrophic Factor* (BDNF), protein yang membantu otak memperbaiki diri dari kerusakan akibat stres kronis.
 
 **Pilihan Jenis Latihan:**
 
@@ -42284,8 +43441,8 @@ Uchino, B. N. (2006). Social support and health: A review of physiological proce
 American Psychological Association. (2020). *Publication manual of the American Psychological Association* (7th ed.). [https://doi.org/10.1037/0000165-000](https://doi.org/10.1037/0000165-000)
 
 World Health Organization. (2020). *Doing what matters in times of stress: An illustrated guide*. World Health Organization. [https://apps.who.int/iris/handle/10665/331901](https://apps.who.int/iris/handle/10665/331901)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -42488,7 +43645,7 @@ Pendekatan Nudge Theory bertumpu pada kenyataan bahwa kita tidak selalu bertinda
 Dalam merancang pilihan, para arsitek pilihan menggunakan asumsi dasar berikut:
 
 1. Manusia lebih sering dikendalikan oleh Sistem 1 saat lelah, terburu-buru, atau malas berpikir.
-2. Keputusan yang diambil Sistem 1 sangat rentan terhadap berbagai bias kognitif.
+2. Keputusan yang diambil Sistem 1 sangat rentan terhadap berbagai [bias kognitif](/books/bias-kognitif/).
 3. Perubahan perilaku lebih efektif jika kita membuat pilihan terbaik menjadi sangat mudah diakses oleh Sistem 1, ketimbang menyodorkan argumen logis yang panjang kepada Sistem 2.
 
 > **Pesan Penting:** Intervensi pilihan yang efektif biasanya membidik Sistem 1 dengan cara menyederhanakan informasi atau menyajikan isyarat visual, sehingga Sistem 2 tidak perlu memeras tenaga untuk mengambil keputusan yang benar.
@@ -42578,7 +43735,7 @@ Untuk dikategorikan sebagai tindakan Libertarian Paternalisme, sebuah intervensi
 
 Mari kita lihat bagaimana prinsip ini bekerja dalam skenario pendaftaran dana pensiun karyawan.
 
-**Pendekatan Tradisional (Laissez-faire)**  
+**Pendekatan Tradisional ([Laissez-faire](/books/ekonomi-laissez-faire/))**  
 Perusahaan memberikan formulir kosong. Karyawan harus proaktif mengisi data untuk menabung. Hasilnya, banyak orang menunda karena malas berurusan dengan dokumen, meskipun mereka tahu menabung itu penting. Pendekatan ini menghargai kebebasan, tetapi gagal mendorong kesejahteraan.
 
 **Pendekatan Otoriter (Mandat)**  
@@ -42830,26 +43987,28 @@ Umpan balik harus menyajikan petunjuk konkret yang bisa langsung dikerjakan. Mis
 
 ## 3\. Efek Cermin
 
-Bayangkan kamu sedang berusaha menurunkan berat badan.
+Bayangkan kamu ingin lebih banyak berjalan kaki.
 
-Dalam skenario pertama, kamu menimbang badan sebulan sekali di puskesmas setempat. Dalam skenario kedua, kamu menaruh cermin besar di ruang makan serta menggunakan timbangan digital yang terhubung ke ponsel untuk memantau grafik berat badan harian.
+Dalam skenario pertama, kamu hanya mengira-ngira di akhir bulan apakah kamu sudah cukup banyak berjalan. Dalam skenario kedua, kamu memakai penghitung langkah dan menetapkan target harian, sehingga jumlah langkahmu terlihat setiap kali kamu melirik layarnya.
 
-Skenario kedua tentu jauh lebih berhasil. Pantulan diri di cermin saat makan menjadi umpan balik visual instan atas pilihan menumu, sedangkan grafik harian menyajikan data perkembangan yang memotivasimu untuk tetap konsisten.
+Skenario kedua lebih mungkin berhasil. Dalam penelitian, pemakai penghitung langkah rata-rata berjalan lebih banyak, terutama kalau mereka punya target. Angka di layar bekerja seperti cermin yang langsung memantulkan apa yang baru saja kamu lakukan.
 
 ## 4\. Feedback dalam Desain Digital
 
 Dalam rekayasa perangkat lunak dan desain UI/UX, umpan balik berperan mencegah kesalahan atau meningkatkan keamanan. Salah satu contoh klasiknya adalah indikator kekuatan kata sandi (*password strength meter*).
 
-Tanpa umpan balik ini, pengguna cenderung memilih kata sandi sederhana seperti `123456`. Keberadaan indikator visual langsung mendorong mereka untuk merancang kombinasi karakter yang lebih aman.
+Tanpa umpan balik ini, pengguna cenderung memilih kata sandi sederhana seperti `123456`. Keberadaan indikator visual langsung mendorong mereka untuk merancang kata sandi yang lebih aman.
 
 ### Cara Indikator Menilai Kata Sandi
 
-Indikator sederhana bisa memberi satu poin untuk setiap syarat yang dipenuhi kata sandi:
+Indikator sederhana lebih dulu mencocokkan kata sandi dengan daftar kata sandi umum, yaitu kata sandi yang sering dipakai orang atau pernah bocor, tanpa membedakan huruf besar dan kecil. Kalau kata sandinya ada di daftar itu, poinnya 0. Kalau tidak ada, indikator memberi satu poin untuk setiap batas panjang yang dicapai:
 
-1. Panjangnya lebih dari 8 karakter.
-2. Memuat huruf besar.
-3. Memuat angka.
-4. Memuat simbol (karakter selain huruf dan angka).
+1. Minimal 8 karakter.
+2. Minimal 12 karakter.
+3. Minimal 15 karakter.
+4. Minimal 20 karakter.
+
+Huruf besar, angka, dan simbol tidak menambah poin, karena banyak orang memenuhinya dengan pola yang mudah ditebak seperti `Password1`.
 
 Setiap kali pengguna mengetik satu karakter, total poinnya (0 sampai 4) langsung diterjemahkan menjadi label dan warna:
 
@@ -42861,9 +44020,9 @@ Setiap kali pengguna mengetik satu karakter, total poinnya (0 sampai 4) langsung
 | 3 | Kuat | Hijau muda |
 | 4 | Sangat Kuat | Hijau |
 
-Sebagai *nudge*, pesan petunjuk ikut muncul. Jika poinnya kurang dari 3, pengguna melihat "Tips: Tambahkan simbol atau angka agar lebih aman." Jika 3 atau lebih, muncul "Kerja bagus! Kata sandi kamu sulit ditebak."
+Sebagai *nudge*, pesan petunjuk ikut muncul. Jika poinnya kurang dari 3, pengguna melihat "Tips: Gabungkan beberapa kata acak agar kata sandimu lebih panjang." Jika 3 atau lebih, muncul "Kerja bagus! Kata sandi kamu panjang dan tidak umum."
 
-Kata sandi `123456`, misalnya, hanya mendapat 1 poin (dari angka), sehingga pengguna langsung melihat label "Lemah" berwarna jingga beserta petunjuk untuk memperbaikinya.
+Kata sandi `123456` dan `Password1`, misalnya, sama-sama ada di daftar kata sandi umum sehingga mendapat 0 poin. Pengguna langsung melihat label "Sangat Lemah" berwarna merah beserta petunjuk untuk memperbaikinya.
 
 ## 5\. Penerapan di Dunia Nyata
 
@@ -42959,7 +44118,7 @@ Bayangkan seorang karyawan harus memilih antara tiga paket asuransi:
 
 Banyak orang kebingungan mengambil keputusan karena tidak bisa memprediksi seberapa sering mereka akan sakit di tahun depan. Akibat pemetaan yang kabur ini, mereka kerap terjebak memilih opsi paling murah yang berisiko memicu kebangkrutan saat jatuh sakit, atau malah mengambil opsi termahal yang membuang-buang uang ketika tubuh mereka tetap sehat.
 
-**Solusi Nudge (Mapping):** Perusahaan menyediakan alat bantu berupa "Kalkulator Riwayat Medis". Sistem ini secara otomatis memproyeksikan pengeluaran kesehatan dari rekam medis tahun lalu ke dalam ketiga paket yang tersedia, lalu menampilkan estimasi konkret, misalnya *"Berdasarkan pola pengobatanmu tahun lalu, kamu akan menghemat Rp2.500.000 jika memilih Paket B."*
+**Solusi Nudge (Mapping):** Perusahaan menyediakan alat bantu berupa "Kalkulator Riwayat Medis". Alat ini baru membaca rekam medis setelah karyawan menyetujuinya, dan perusahaan tidak bisa melihat rinciannya, karena data kesehatan termasuk data pribadi spesifik dalam UU Pelindungan Data Pribadi. Sistem ini secara otomatis memproyeksikan pengeluaran kesehatan dari rekam medis tahun lalu ke dalam ketiga paket yang tersedia, lalu menampilkan estimasi konkret, misalnya *"Berdasarkan pola pengobatanmu tahun lalu, kamu akan menghemat Rp2.500.000 jika memilih Paket B."*
 
 ### Dashboard Kendaraan Listrik
 
@@ -43156,7 +44315,7 @@ Dalam kebijakan publik, cara pajak atau biaya dikenakan sangat memengaruhi peril
 
 **Biaya Kantong Plastik.** Di banyak negara, menetapkan harga kecil (misalnya Rp200 atau USD 0,05) untuk kantong plastik ternyata jauh lebih efektif daripada memberikan diskon yang sama jika pelanggan membawa tas sendiri. Mengapa?
 
-1. **Loss Aversion.** Otak kita memproses kerugian secara berbeda. Kehilangan Rp200 rasanya jauh lebih menyakitkan ketimbang melewatkan diskon dengan nilai yang sama.
+1. **[Loss Aversion](/books/psikologi-di-balik-keputusan-finansial-kita/).** Otak kita memproses kerugian secara berbeda. Kehilangan Rp200 rasanya jauh lebih menyakitkan ketimbang melewatkan diskon dengan nilai yang sama.
 2. **Kehadiran Salience di Kasir.** Pertanyaan kasir, "Mau pakai plastik seharga Rp200?", memicu kesadaran saat transaksi. Biaya kecil ini terasa nyata tepat sebelum tindakan dilakukan.
 
 ### Contoh Implementasi dalam Desain Antarmuka (UI/UX)
@@ -43280,7 +44439,7 @@ Di beberapa negara, formulir *financial aid* mahasiswa sangat rumit sehingga ban
 
 ### Sludge vs Nudge dalam Privasi Data
 
-Penerapan *sludge* biasanya terlihat saat tombol "Terima Semua Cookies" dibuat sangat mencolok, sementara opsi menolak disembunyikan di balik berlapis-lapis menu. Sebaliknya, *nudge* yang etis akan menyajikan pilihan "Terima Semua" dan "Atur Preferensi Saya" dengan bobot visual yang seimbang sejak awal.
+Penerapan *sludge* biasanya terlihat saat tombol ["Terima Semua Cookies"](/books/iklan-digital-dan-penargetan-algoritma/) dibuat sangat mencolok, sementara opsi menolak disembunyikan di balik berlapis-lapis menu. Sebaliknya, *nudge* yang etis akan menyajikan pilihan "Terima Semua" dan "Atur Preferensi Saya" dengan bobot visual yang seimbang sejak awal.
 
 ## Inti Perbedaan Nudge dan Sludge
 
@@ -43527,8 +44686,8 @@ Thaler, R. H., & Sunstein, C. R. (2003). Libertarian paternalism. *American Econ
 Thaler, R. H., & Sunstein, C. R. (2008). *Nudge: Improving decisions about health, wealth, and happiness*. Yale University Press. <https://lccn.loc.gov/2007047528>
 
 Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. *Science*, *185*(4157), 1124-1131. <https://doi.org/10.1126/science.185.4157.1124>',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -43575,7 +44734,7 @@ Keterangan:
 
 Manusia secara alami adalah makhluk emosional. Saat mengambil keputusan, kita sering kali dipengaruhi oleh:
 
-1. **Confirmation Bias (Bias Konfirmasi):** Kecenderungan alami kita untuk hanya mencari informasi yang mendukung pilihan favorit saat ini, sembari mengabaikan fakta yang bertentangan.
+1. **Confirmation Bias ([Bias Konfirmasi](/books/bias-kognitif/)):** Kecenderungan alami kita untuk hanya mencari informasi yang mendukung pilihan favorit saat ini, sembari mengabaikan fakta yang bertentangan.
 2. **Recency Effect (Efek Kebaruan):** Hal ini terjadi ketika kita cenderung mengagungkan informasi terbaru yang masuk ke ingatan, terlepas dari relevansi jangka panjangnya.
 3. **Decision Fatigue (Kelelahan Keputusan):** Kapasitas mental kita terus tergerus ketika harus mengambil banyak keputusan secara beruntun.
 
@@ -44771,7 +45930,7 @@ Berdasarkan hasil penilaian, Citra memperoleh skor tertinggi. Pada posisi kepemi
 
 ### 3. Memilih Apartemen untuk Investasi
 
-Kamu memiliki dana simpanan dan berencana membeli apartemen pertama untuk disewakan kembali. Langkah ini merupakan keputusan finansial besar yang rentan dipengaruhi emosi. Di sinilah matriks keputusan membantu menjaga penilaian tetap objektif dan logis.
+Kamu memiliki dana simpanan dan berencana membeli apartemen pertama untuk disewakan kembali. Langkah ini merupakan [keputusan finansial](/books/psikologi-di-balik-keputusan-finansial-kita/) besar yang rentan dipengaruhi emosi. Di sinilah matriks keputusan membantu menjaga penilaian tetap objektif dan logis.
 
 **Kriteria:**
 
@@ -44818,8 +45977,8 @@ Pugh, S. (1990). *Total design: Integrated methods for successful product engine
 Saaty, T. L. (1980). *The analytic hierarchy process: Planning, priority setting, resource allocation*. McGraw-Hill. [https://lccn.loc.gov/79041060](https://lccn.loc.gov/79041060)
 
 Triantaphyllou, E. (2000). *Multi-criteria decision making methods: A comparative study*. Kluwer Academic Publishers. [https://doi.org/10.1007/978-1-4757-3157-6](https://doi.org/10.1007/978-1-4757-3157-6)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -45444,8 +46603,8 @@ Sihombing, E. L. (2026). Analisis Novel “Satu Per Tiga” Karya Ryandi Rachman
 Supriyanto, A., Astuti, C. W., & Munifah, S. (2023). Analisis Struktural Novel Tempat Paling Sunyi Karya Arafat Nur. LEKSIS: Jurnal Pendidikan Bahasa Dan Sastra Indonesia, 3(1). [https://jurnal.stkippgriponorogo.ac.id/index.php/Leksis/article/view/240](https://jurnal.stkippgriponorogo.ac.id/index.php/Leksis/article/view/240)
 
 Thene, R. M., Robot, M., & Djokaho, M. P. E. (2025). Analisis Sturktur Alur dalam Novel “Sang Guru” Karya Gerson Poyk. Optimisme: Jurnal Bahasa, Sastra, Dan Budaya, 6(1). [https://ejurnal.undana.ac.id/index.php/optimisme/article/view/22275](https://ejurnal.undana.ac.id/index.php/optimisme/article/view/22275)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -45594,7 +46753,7 @@ Kita dapat menyatakan kondisi ini dengan persamaan sederhana. Misalkan sebuah in
 
 Ketidakstabilan terjadi jika $\frac{A - Z}{Z} \neq \text{Rasio Stabil}$
 
-Untuk isotop berat, energi ikat rata-rata per nukleon ($\text{BE}/A$) juga memainkan peran. Jika perubahan melalui peluruhan beta menghasilkan inti baru dengan energi ikat yang lebih tinggi (lebih stabil), maka proses tersebut secara termodinamika akan terjadi secara spontan.
+Untuk isotop berat, energi ikat rata-rata per nukleon ($\text{BE}/A$) juga memainkan peran. Di antara inti yang nomor massanya sama, energi ikat yang jauh lebih tinggi menandakan inti yang lebih stabil. Peluruhan beta sendiri dapat terjadi secara spontan jika massa total sesudah peluruhan lebih kecil daripada massa sebelumnya. Selisih massa itu dilepas sebagai energi.
 
 ### 5. Karbon-14 dalam Arkeologi
 
@@ -45877,7 +47036,7 @@ Mungkin kamu bertanya, *"Jika tujuannya sama-sama mengubah proton menjadi neutro
 
 Ada faktor **Energi Ambang (Threshold Energy)**:
 
-1. **Peluruhan Beta Plus ($\beta^+$):** Membutuhkan energi cadangan setidaknya $1.022 \text{ MeV}$. Jika perbedaan massa antara inti induk dan anak kurang dari ini, peluruhan $\beta^+$ **mustahil** terjadi secara spontan.
+1. **Peluruhan Beta Plus ($\beta^+$):** Membutuhkan energi cadangan setidaknya $1.022 \text{ MeV}$. Jika perbedaan massa antara atom induk dan atom anaknya kurang dari ini, peluruhan $\beta^+$ **mustahil** terjadi secara spontan.
 2. **Penangkapan Elektron (EC):** Tidak memerlukan ambang energi sebesar itu. Oleh karena itu, bagi isotop yang miskin energi tapi ingin menjadi stabil, penangkapan elektron adalah satu-satunya jalan keluar.
 
 *Catatan Fisika Nuklir: Tanpa mekanisme penangkapan elektron, sejumlah isotop radioaktif akan terperangkap dalam status tidak stabil secara permanen karena energi peluruhannya tidak mencapai ambang yang diperlukan untuk peluruhan beta plus.*
@@ -45897,7 +47056,7 @@ Proses perpindahan elektron ini menghasilkan dua fenomena deteksi yang sangat pe
 
 Fenomena ini juga terpakai dalam sains dan dunia medis, seperti pada dua contoh berikut:
 
-- **Diagnostik Medis (Isotop Iodium-123):** Isotop ${}^{123}\text{I}$ meluruh melalui penangkapan elektron menjadi ${}^{123}\text{Te}$. Proses ini memancarkan Sinar-X dan sinar gamma yang berguna dalam pemindaian kelenjar tiroid tanpa memberikan dosis radiasi partikel (beta) yang merusak jaringan tubuh pasien.
+- **Diagnostik Medis (Isotop Iodium-123):** Isotop ${}^{123}\text{I}$ meluruh melalui penangkapan elektron menjadi ${}^{123}\text{Te}$. Proses ini memancarkan Sinar-X dan sinar gamma yang berguna dalam pemindaian kelenjar tiroid tanpa memberikan dosis radiasi partikel (beta) yang merusak jaringan tubuh pasien. Pemindaian ini tetap memberi dosis radiasi, jadi beri tahu dokter sebelum pemeriksaan kalau kamu hamil, mungkin hamil, atau sedang menyusui.
 
   **Persamaan:**
   <div>
@@ -46615,6 +47774,8 @@ Sama seperti jenis radiasi lainnya, keselamatan terhadap radiasi beta bergantung
    - *Tips:* Gunakan penjepit (forceps) atau alat kendali jarak jauh saat menangani isotop beta.
 3. **Perisai (Shielding):** Gunakan perisai plastik atau akrilik yang sesuai antara pekerja dan sumber radiasi.
 
+Sumber radiasi hanya boleh ditangani orang yang terlatih dan diawasi petugas proteksi radiasi, jadi kalau kamu menemukan benda yang diduga sumber radiasi, jangan menyentuhnya, menjauhlah, lalu laporkan. Untuk sumber positron, perisai plastik saja tidak cukup, karena anihilasi positron menghasilkan sinar gamma yang menembus plastik dan memerlukan perisai yang jauh lebih padat, seperti timbal.
+
 ### 5. Keselamatan di Laboratorium dan Industri
 
 #### 1. Laboratorium Medis (Isotop ${}^{32}\text{P}$)
@@ -46659,8 +47820,8 @@ Dalam pabrik kertas, sumber beta digunakan untuk mengukur ketebalan kertas secar
 7. Pauli, W. (1930). [Surat terbuka kepada peserta pertemuan fisika di Tübingen, Zürich, 4 Desember 1930 (terjemahan Inggris dikutip dalam bahan kuliah PHYS 5380, Southern Methodist University)](https://www.physics.smu.edu/ryszard/5380fa20/lecture-4.pdf).
 
 8. Wu, C. S., Ambler, E., Hayward, R. W., Hoppes, D. D., & Hudson, R. P. (1957). [Experimental Test of Parity Conservation in Beta Decay](https://doi.org/10.1103/PhysRev.105.1413). *Physical Review*, 105(4), 1413-1415. https://doi.org/10.1103/PhysRev.105.1413',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -46686,7 +47847,7 @@ Sejak peluit pertama dibunyikan di Uruguay pada tahun 1930, Piala Dunia FIFA ber
 
 ## Kekuatan Lunak Piala Dunia
 
-Dalam esai "The Sporting Spirit" (1945), George Orwell menyebut olahraga yang dipertandingkan dengan serius sebagai "perang tanpa tembakan". Sudut pandang ini sangat relevan dalam geopolitik, tempat Piala Dunia menjadi instrumen kekuatan lunak (*soft power*) yang efektif. Berbeda dari kekuatan militer atau ekonomi (*hard power*) yang sifatnya memaksa, *soft power* bekerja dengan cara memikat dan memengaruhi masyarakat global lewat budaya, nilai, serta olahraga.
+Dalam esai "The Sporting Spirit" (1945), George Orwell menyebut olahraga yang dipertandingkan dengan serius sebagai "perang tanpa tembakan". Sudut pandang ini sangat relevan dalam geopolitik, tempat Piala Dunia menjadi instrumen kekuatan lunak ([*soft power*](/books/soft-power-jepang-lewat-manga-dan-anime/)) yang efektif. Berbeda dari kekuatan militer atau ekonomi (*hard power*) yang sifatnya memaksa, *soft power* bekerja dengan cara memikat dan memengaruhi masyarakat global lewat budaya, nilai, serta olahraga.
 
 ### Mengapa Geopolitik Melekat pada Piala Dunia?
 
@@ -47761,8 +48922,8 @@ Daftar pustaka berikut memuat buku, artikel jurnal akademik, dan satu esai Georg
 7. **Sbetti, N. (2020).** Was football fascist? The 1934 World Cup in the postwar memory. *Soccer & Society*, *21*(7), 819-833. [https://doi.org/10.1080/14660970.2020.1793624](https://doi.org/10.1080/14660970.2020.1793624)
 
 8. **Scharpf, A., Gläßel, C., & Edwards, P. (2023).** International sports events and repression in autocracies: Evidence from the 1978 FIFA World Cup. *American Political Science Review*, *117*(3), 909-926. [https://doi.org/10.1017/S0003055422000958](https://doi.org/10.1017/S0003055422000958)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -47779,8 +48940,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -47934,13 +49095,13 @@ Begitu pula dengan kebiasaanmu, seperti menyeduh kopi pagi, memasang sabuk penga
 
 Sekarang bagian yang paling menjelaskan kesulitanmu selama ini. Otak punya sisi yang menangani hal-hal sadar, misalnya merencanakan, menimbang, dan menahan diri. Sisi ini mahal operasionalnya. Ia butuh perhatian penuh, cepat lelah, dan tidak bisa mengerjakan banyak hal sekaligus. Sisi inilah yang kerap diasosiasikan dengan kerja korteks prefrontal, sang pengendali sadar di bagian depan otak.
 
-Kebiasaan yang sudah matang bekerja di jalur yang lain. Wood dan Rünger (2016) merumuskan kebiasaan sebagai respons otomatis yang dipicu konteks, lahir dari pengulangan yang diberi imbalan. Sekali kebiasaan terbentuk dan konteks pemicunya muncul, basal ganglia bisa menjalankan chunk-nya dari awal sampai akhir tanpa menunggu giliran meja kendali sadar. Hasilnya, karena kebiasaan berjalan sendiri, sistem sadar boleh libur, dan energi mental bisa dialihkan ke hal lain. Itulah kenapa kamu bisa menyetir sambil merencanakan pekan, dan tetap sampai.
+Kebiasaan yang sudah matang bekerja di jalur yang lain. Wood dan Rünger (2016) merumuskan kebiasaan sebagai respons otomatis yang dipicu konteks, lahir dari pengulangan yang diberi imbalan. Sekali kebiasaan terbentuk dan konteks pemicunya muncul, basal ganglia bisa menjalankan chunk-nya dari awal sampai akhir tanpa menunggu giliran meja kendali sadar. Hasilnya, karena kebiasaan berjalan sendiri, sistem sadar boleh libur, dan energi mental bisa dialihkan ke hal lain. Itulah kenapa kamu bisa menyetir sambil merencanakan pekan, dan tetap sampai. Di jalan, kembalikan perhatianmu ke kemudi setiap kali pikiranmu melayang, karena kebiasaan tidak siap menghadapi hal mendadak seperti orang yang tiba-tiba menyeberang.
 
 Tapi sifat hemat ini punya sisi lain yang langsung menjelaskan masalah kita. Niat untuk berubah itu lahir di sistem sadar, di meja sang pengendali. Sementara kebiasaan yang hendak kamu lawan tinggal di gudang otomatis, siap dieksekusi lebih cepat daripada kamu menyusun kalimat "jangan". Niat yang duduk di sistem yang lambat dan mudah lelah harus menyaingi paket aksi yang berjalan instan dan tanpa biaya. Tiap kali kamu lelah, stres, atau lengah, meja kendali sadar justru yang paling dulu kosong, sementara gudang pengotomat tidak pernah tutup. Sekuat apa pun niatmu, ia kalah karena dua sistem ini tidak pernah bertanding di ring yang sama.
 
 ### Dopamin mengkode selisih prediksi hadiah
 
-Beralih ke tokoh kedua. Selama ini dopamin dikenal sebagai "molekul kenikmatan", seolah tugasnya hanya membuat senang. Penelitian Schultz, Dayan, dan Montague (1997) menunjukkan bahwa ceritanya berbeda. Neuron dopamin di midbrain mengkode **reward prediction error**, selisih antara hadiah yang datang dan hadiah yang kamu prediksi. Polanya tiga arah. Ketika hasil lebih baik dari prediksi, aktivitas neuron dopamin naik. Ketika hasil persis sesuai prediksi, aktivitasnya tidak berubah dari garis dasar. Ketika hasil lebih buruk dari prediksi, aktivitasnya turun di bawah garis dasar.
+Beralih ke tokoh kedua. Selama ini [dopamin](/books/neurobiologi-motivasi-dopamin/) dikenal sebagai "molekul kenikmatan", seolah tugasnya hanya membuat senang. Penelitian Schultz, Dayan, dan Montague (1997) menunjukkan bahwa ceritanya berbeda. Neuron dopamin di midbrain mengkode **reward prediction error**, selisih antara hadiah yang datang dan hadiah yang kamu prediksi. Polanya tiga arah. Ketika hasil lebih baik dari prediksi, aktivitas neuron dopamin naik. Ketika hasil persis sesuai prediksi, aktivitasnya tidak berubah dari garis dasar. Ketika hasil lebih buruk dari prediksi, aktivitasnya turun di bawah garis dasar.
 
 > Anggap dopamin itu sistem notifikasi yang hanya berbunyi untuk kejutan. Toko langgananmu memberi bonus tak terduga, bunyi nyaring. Pesanan datang persis seperti biasa, hening. Pesanan datang rusak, bunyinya justru nada menurun. Sistem ini tidak peduli kamu senang atau tidak, ia hanya melapor apakah kenyataan lebih baik, pas, atau lebih buruk dari perkiraan.
 
@@ -48089,6 +49250,8 @@ Dan panggilan itu bisa datang lagi. Gambaran berikut sering muncul dalam kisah n
 
 Sifat kebiasaan yang tidur ini perlu kamu cermati sebagai bahan perencanaan. Ia mengajarkan dua hal. Pertama, jangan uji dirimu dengan sengaja berkunjung ke konteks lama sembari mengandalkan kemauan; itu mengundang kebiasaan tidur untuk bangun. Kedua, kambuh adalah konsekuensi wajar dari jejak yang tidak pernah hilang. Kambuh tidak membuktikan kamu orang yang gagal atau munafik. Membaca kambuh sebagai kegagalan moral hanya membuat kamu berhenti lebih awal, padahal yang perlu dilakukan tinggal memperbaiki pengelolaan pemicunya.
 
+Rokok, alkohol, dan obat-obatan bisa menimbulkan ketergantungan, jadi mengatur pemicu saja sering tidak cukup dan dokter bisa membantumu berhenti. Kalau kamu sudah lama rutin minum alkohol atau memakai obat penenang, jangan berhenti mendadak sendirian, karena gejala putusnya bisa berbahaya.
+
 ### Mengelola konteks, imbalan, dan rencana
 
 Kalau kamu merasa kabar bab ini berat, tahan dulu. Karena kebiasaan tidak bisa dihapus, strategi yang pintar adalah mengelola arena tempat ia muncul. Tiga tuas yang disebut Wood dan Rünger (2016), yaitu konteks, imbalan, dan perencanaan, bisa langsung menjadi daftar kerja yang konkret. Jauhi konteks yang memanggil, pastikan kebiasaan pengganti memberi imbalan yang layak, dan rencanakan responsmu sebelum pemicu datang.
@@ -48175,7 +49338,7 @@ Tapi ingat catatan bab lalu bahwa jendela itu sempit dan efeknya memudar. Prinsi
 
 ### Aturan memakai momen fresh start
 
-Aturan pertama adalah memilih landmark yang terdekat. Banyak orang menunda perubahan sampai 1 Januari karena merasa momen itu paling "sah", padahal Senin depan atau tanggal 1 bulan depan bekerja dengan mekanisme yang sama. Menunggu landmark besar sering kali hanya penundaan yang menyamar jadi persiapan. Karena garis pemisahnya datang tiap minggu, kamu tidak kekurangan kesempatan; yang kamu butuhkan hanya mau memakai yang terdekat.
+Aturan pertama adalah memilih landmark yang terdekat. Banyak orang menunda perubahan sampai 1 Januari karena merasa momen itu paling "sah", padahal Senin depan atau tanggal 1 bulan depan bekerja dengan mekanisme yang sama. Menunggu landmark besar sering kali hanya [penundaan yang menyamar jadi persiapan](/books/kenapa-kita-suka-menunda-nunda/). Karena garis pemisahnya datang tiap minggu, kamu tidak kekurangan kesempatan; yang kamu butuhkan hanya mau memakai yang terdekat.
 
 Aturan kedua menyangkut persiapan. Siapkan desain konteks sebelum landmark tiba. Ini pelajaran langsung dari bab sebelumnya. Jendela perubahan itu sempit, jadi membuang hari-hari pertamanya untuk merapikan lingkungan sama saja dengan membiarkan pintu terbuka tanpa masuk. Susun ulang meja, ganti rute, jauhkan pemicu lama sebelum garis pemisah digores. Begitu momen tiba, kamu tinggal berlari di lintasan yang sudah rapi tanpa harus menyapunya sambil berlari.
 
@@ -48314,6 +49477,8 @@ Fakta-fakta di bab ini mudah dibaca berlebihan, jadi mari tarik garis batasnya. 
 
 Kebiasaan lain tidak semudah itu. Makan emosional, misalnya, tidak punya satu gerakan yang bisa dilawan dengan satu gerakan kompetitif, karena dorongannya menyelip di antara banyak momen dan reward-nya menyentuh pengaturan suasana hati. Untuk kebiasaan semacam itu, metode di bab ini tetap berguna sebagai kerangka, petakan cue dan reward, pasang pengganti, tulis rencana, tapi biasanya tidak cukup berdiri sendiri dan sering butuh pendampingan. Jangan menganggap satu sesi adalah janji untuk semua kasus.
 
+Gerakan yang muncul sendiri juga bisa berasal dari sebab medis. Kalau kelopak mata atau ototmu berkedut lebih dari dua minggu, atau di beberapa bagian tubuh, periksakan dulu ke dokter.
+
 ## Gagasan Utama
 
 - Golden rule of habit change: pertahankan cue dan reward, lalu ganti routine, karena loop kebiasaan bisa disambung ulang walau tidak bisa dihapus.
@@ -48401,8 +49566,8 @@ Semua sumber yang menjadi fondasi buku ini tercantum di halaman berikut dan bisa
 - Clear, J. (2018). Atomic Habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones. Avery. [https://jamesclear.com/atomic-habits](https://jamesclear.com/atomic-habits)
 - Duhigg, C. (2012). The Power of Habit: Why We Do What We Do in Life and Business. Random House. [https://www.penguinrandomhouse.com/books/302638/the-power-of-habit-by-charles-duhigg/](https://www.penguinrandomhouse.com/books/302638/the-power-of-habit-by-charles-duhigg/)
 - Maltz, M. (1960). Psycho-Cybernetics. Prentice-Hall. [https://jamesclear.com/new-habit](https://jamesclear.com/new-habit) (dokumentasi asal-usul mitos 21 hari)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -48902,7 +50067,7 @@ Tujuan utamanya adalah **Maksimisasi Keuntungan**. Dalam skema harga tunggal, te
 Tidak semua perusahaan bisa melakukan strategi ini. Agar diskriminasi harga berhasil, tiga syarat utama harus dipenuhi:
 
 1. **Memiliki Kekuatan Pasar:** Perusahaan haruslah penentu harga (*price maker*), yang merupakan karakteristik utama monopoli.
-2. **Segmentasi Pasar:** Perusahaan harus mampu membedakan konsumen berdasarkan **Elastisitas Permintaan** mereka (seberapa sensitif mereka terhadap perubahan harga).
+2. **Segmentasi Pasar:** Perusahaan harus mampu membedakan konsumen berdasarkan **[Elastisitas Permintaan](/books/elastisitas-harga-permintaan-dan-penawaran/)** mereka (seberapa sensitif mereka terhadap perubahan harga).
 3. **Mencegah Resale (Arbitrase):** Perusahaan harus memastikan konsumen yang membeli dengan harga murah tidak menjual kembali produk tersebut kepada konsumen yang seharusnya membayar harga mahal.
    - *Contoh:* Kamu tidak bisa menjual kembali tiket bioskop "tarif pelajar" kepada pembeli lain di lokasi.
 
@@ -49164,7 +50329,7 @@ Inilah alasan mengapa maskapai lebih suka bersaing lewat layanan, ketepatan wakt
 
 Dalam pasar oligopoli, perusahaan tidak bisa cuma menentukan harga lalu duduk tenang. Setiap langkah yang mereka ambil, seperti meluncurkan iklan baru atau memotong harga, akan memicu reaksi dari pesaing. Inilah yang disebut dengan **interdependensi strategis**.
 
-Untuk memahami bagaimana perusahaan-perusahaan besar ini bersaing dan berinteraksi satu sama lain, para ekonom menggunakan alat analisis yang disebut **Teori Permainan (Game Theory)**.
+Untuk memahami bagaimana perusahaan-perusahaan besar ini bersaing dan berinteraksi satu sama lain, para ekonom menggunakan alat analisis yang disebut **[Teori Permainan](/books/teori-permainan-game-theory/) (Game Theory)**.
 
 ### 1. Apa Itu Teori Permainan?
 
@@ -49216,7 +50381,7 @@ Asumsikan estimasi keuntungan dihitung dalam miliaran rupiah:
 2. **Insentif untuk Berkhianat:** Jika Perusahaan A secara diam-diam memotong harga sementara Perusahaan B tetap bertahan pada harga tinggi, Perusahaan A akan merebut mayoritas pelanggan dan keuntungannya melonjak ke $\text{Keuntungan}\_{\text{A}} = 150$.
 3. **Keseimbangan Nash (Nash Equilibrium):** Karena dorongan menghindari risiko dikhianati atau keinginan mengejar untung sepihak, kedua perusahaan akhirnya sama-sama menurunkan harga. Mereka sampai pada titik $(50, 50)$.
 
-> **Pesan Penting:** Dalam oligopoli, perusahaan sering kali terjebak dalam hasil yang suboptimal (keuntungan lebih rendah) karena tidak saling percaya, padahal kolusi dapat memberikan hasil yang jauh lebih menguntungkan.
+> **Pesan Penting:** Dalam oligopoli, perusahaan sering kali terjebak dalam hasil yang suboptimal (keuntungan lebih rendah) karena tidak saling percaya, padahal kolusi dapat memberikan hasil yang jauh lebih menguntungkan bagi mereka, dengan harga yang lebih mahal bagi konsumen.
 
 Sebagai contoh di sekitar kita, dua minimarket yang lokasinya berdekatan sering kali memberikan promo diskon serupa secara terus-menerus. Kondisi persaingan diskon tersebut mencerminkan bagaimana mereka terjebak dalam dilema narapidana di dunia nyata.
 
@@ -49230,24 +50395,24 @@ Ketika perusahaan-perusahaan di pasar oligopoli menyadari bahwa kerja sama memba
 **Mengapa Kolusi Sering Kali Gagal?**
 
 1. **Kecurangan Internal:** Selalu ada insentif bagi salah satu anggota untuk memotong harga sedikit di bawah kesepakatan demi meraih pangsa pasar yang lebih besar.
-2. **Hukum Antimonopoli:** Di banyak negara, kesepakatan penetapan harga (*price fixing*) secara tegas dilarang oleh hukum.
+2. **Hukum Antimonopoli:** Di banyak negara, termasuk Indonesia, kesepakatan penetapan harga (*price fixing*) secara tegas dilarang oleh hukum.
 3. **Masuknya Pesaing Baru:** Keuntungan kartel yang terlampau tinggi akan memicu perusahaan baru untuk menerobos masuk ke pasar.
 
 ### 5. Strategi "Tit-for-Tat" (Balas Dendam Setimpal)
 
-Interaksi dalam pasar oligopoli nyata berlangsung secara berulang dari waktu ke waktu. Dalam **Permainan Berulang (Repeated Games)**, perusahaan dapat menerapkan strategi **Tit-for-Tat**:
+Interaksi dalam pasar oligopoli nyata berlangsung secara berulang dari waktu ke waktu. Model **Permainan Berulang (Repeated Games)** menggambarkan perusahaan yang memakai strategi **Tit-for-Tat**:
 
-1. Mulai interaksi dengan bekerja sama (menetapkan harga tinggi).
-2. Pada periode berikutnya, tiru langkah yang diambil pesaing pada periode sebelumnya.
-3. Jika pesaing berkhianat dengan memotong harga, kamu membalas dengan memotong harga di periode berikutnya sebagai bentuk penalti.
-4. Jika pesaing kembali bekerja sama, kamu memaafkannya dan kembali menetapkan harga tinggi.
+1. Perusahaan dalam model memulai interaksi dengan bekerja sama (menetapkan harga tinggi).
+2. Pada periode berikutnya, perusahaan itu meniru langkah yang diambil pesaing pada periode sebelumnya.
+3. Jika pesaing berkhianat dengan memotong harga, perusahaan itu membalas dengan memotong harga di periode berikutnya sebagai bentuk penalti.
+4. Jika pesaing kembali bekerja sama, perusahaan itu memaafkannya dan kembali menetapkan harga tinggi.
 
 Empat aturan tadi dapat diringkas menjadi dua keadaan harga yang berganti mengikuti langkah pesaing pada periode sebelumnya.
 
 ```mermaid
 stateDiagram-v2
     accTitle: Strategi Tit-for-Tat dalam permainan berulang
-    accDescr: Interaksi dimulai dengan bekerja sama menetapkan harga tinggi. Pada setiap periode berikutnya kamu meniru langkah pesaing pada periode sebelumnya, yaitu memotong harga bila pesaing berkhianat dan kembali ke harga tinggi bila pesaing kembali bekerja sama.
+    accDescr: Interaksi dimulai dengan bekerja sama menetapkan harga tinggi. Pada setiap periode berikutnya perusahaan dalam model meniru langkah pesaing pada periode sebelumnya, yaitu memotong harga bila pesaing berkhianat dan kembali ke harga tinggi bila pesaing kembali bekerja sama.
     HT : Harga tinggi (bekerja sama)
     PH : Potong harga (penalti)
     [*] --> HT : mulai interaksi
@@ -49257,7 +50422,7 @@ stateDiagram-v2
     PH --> HT : pesaing kembali bekerja sama
 ```
 
-Strategi ini terbukti efektif dalam memelihara stabilitas pasar serta mencegah **Perang Harga** yang merugikan semua pihak.
+Di dalam model, strategi ini membuat harga tinggi bertahan dan mencegah **Perang Harga** yang menggerus laba para pemain. Di pasar nyata, kesepakatan untuk menjaga harga seperti itu melanggar hukum. Pasal 5 Undang-Undang Nomor 5 Tahun 1999 melarang pelaku usaha membuat perjanjian dengan pesaingnya untuk menetapkan harga yang harus dibayar konsumen.
 
 ### 6. Perang Tarif Operator Seluler
 
@@ -49481,7 +50646,7 @@ Dalam dunia ekonomi, pemerintah berperan sebagai "wasit" yang memastikan bahwa "
 
 ### 1. Mengapa Pemerintah Harus Campur Tangan?
 
-Secara teoretis, pasar sering kali gagal mencapai alokasi sumber daya yang optimal. Fenomena ini disebut dengan **Kegagalan Pasar (Market Failure)**. Dalam konteks struktur pasar, intervensi pemerintah diperlukan karena:
+Secara teoretis, pasar sering kali gagal mencapai alokasi sumber daya yang optimal. Fenomena ini disebut dengan **[Kegagalan Pasar](/books/ekonomi-laissez-faire/) (Market Failure)**. Dalam konteks struktur pasar, intervensi pemerintah diperlukan karena:
 
 - **Mencegah Eksploitasi Konsumen:** Tanpa persaingan, perusahaan monopoli dapat menetapkan harga di atas biaya marginal $P > \text{MC}$ karena konsumen tidak memiliki pilihan lain.
 - **Mendorong Inovasi:** Persaingan memaksa perusahaan untuk terus berinovasi. Jika sebuah perusahaan merasa aman tanpa pesaing, mereka cenderung malas untuk meningkatkan kualitas produk.
@@ -49519,11 +50684,15 @@ Menjual produk dengan harga sangat rendah (bahkan di bawah biaya produksi) untuk
 
 Perusahaan yang sudah besar dilarang menggunakan kekuatannya untuk menghalangi pemain baru masuk ke pasar. Misalnya, memaksa distributor untuk hanya menjual produk mereka dan melarang produk pesaing.
 
-#### D. Perjanjian Tertutup (Tying Agreement)
+#### D. Perjanjian Tertutup
 
-Mewajibkan konsumen membeli produk yang tidak mereka inginkan sebagai syarat untuk membeli produk utama yang dituju.
+Perjanjian yang mengikat pembeli atau penyalur dengan syarat yang membatasi pilihannya. Pasal 15 UU No. 5 Tahun 1999 mengatur tiga bentuknya.
 
-- *Contoh:* Kamu ingin membeli printer merek X, tapi toko mewajibkan kamu juga harus membeli kertas khusus dari mereka yang harganya mahal.
+- **Pembatasan penjualan kembali:** Penerima barang hanya boleh, atau tidak boleh, memasok lagi barang itu kepada pihak tertentu atau di tempat tertentu.
+- **Tying agreement:** Mewajibkan konsumen membeli produk yang tidak mereka inginkan sebagai syarat untuk membeli produk utama yang dituju.
+- **Syarat harga atau diskon:** Harga atau potongan tertentu diberikan asalkan pembeli mau membeli barang lain dari pemasok itu, atau tidak membeli barang sejenis dari pesaingnya.
+
+*Contoh tying agreement:* Kamu ingin membeli printer merek X, tapi toko mewajibkan kamu juga harus membeli kertas khusus dari mereka yang harganya mahal.
 
 ### 4. Indeks Herfindahl-Hirschman (HHI)
 
@@ -49537,13 +50706,15 @@ $$
 $$
 </div>
 
-**Ketentuan Umum:**
+Batas angkanya bergantung pada pedoman tiap negara. Pembagian berikut adalah patokan yang dipakai lembaga persaingan usaha Amerika Serikat sejak pedoman merger tahun 2023.
 
-- **HHI < 1.500:** Pasar kompetitif (tidak perlu intervensi).
-- **1.500 ≤ HHI ≤ 2.500:** Pasar terkonsentrasi moderat.
-- **HHI > 2.500:** Pasar sangat terkonsentrasi (pemerintah akan sangat waspada terhadap aksi merger/akuisisi di sini).
+- **HHI < 1.000:** Tingkat konsentrasi pasar rendah.
+- **1.000 ≤ HHI ≤ 1.800:** Pasar terkonsentrasi moderat.
+- **HHI > 1.800:** Pasar sangat terkonsentrasi (pemerintah akan sangat waspada terhadap aksi merger/akuisisi di sini).
 
-*Contoh Perhitungan: Jika ada 4 perusahaan di sebuah pasar dengan pangsa masing-masing 25%, berapa nilai HHI-nya? Apakah pasar tersebut tergolong sehat menurut kriteria di atas?*
+Di Indonesia, KPPU juga dapat memakai HHI saat menilai penggabungan usaha. Nilai yang rendah tidak membebaskan perusahaan dari aturan lain, sebab larangan kartel berlaku pada semua tingkat HHI.
+
+*Contoh Perhitungan: Jika ada 4 perusahaan di sebuah pasar dengan pangsa masing-masing 25%, berapa nilai HHI-nya? Masuk kelompok mana pasar tersebut menurut pembagian di atas?*
 
 ### 5. Kasus-Kasus Besar
 
@@ -49730,9 +50901,13 @@ Sweezy, P. M. (1939). Demand under conditions of oligopoly. *Journal of Politica
 
 Tirole, J. (1988). *The theory of industrial organization*. MIT Press. [https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/](https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/)
 
+U.S. Department of Justice. (2024). *Herfindahl-Hirschman index*. [https://www.justice.gov/atr/herfindahl-hirschman-index](https://www.justice.gov/atr/herfindahl-hirschman-index)
+
+Undang-Undang Republik Indonesia Nomor 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat. [https://jdih.kemenkeu.go.id/api/download/fullText/1999/5TAHUN~1999UU.HTM](https://jdih.kemenkeu.go.id/api/download/fullText/1999/5TAHUN~1999UU.HTM)
+
 Varian, H. R. (2014). *Intermediate microeconomics: A modern approach* (9th ed.). W. W. Norton & Company. [https://lccn.loc.gov/2015414032](https://lccn.loc.gov/2015414032)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -49774,7 +50949,7 @@ Hubungan kita dengan teknologi berubah melalui pergeseran yang halus tetapi luas
 
 Pada era sebelum 2007, ponsel umumnya hanya dipakai untuk menelepon dan SMS. Internet adalah tujuan yang kita kunjungi melalui komputer desktop, dan sama sekali tidak mengikuti kita di dalam saku. Ketika iPhone pertama kali diluncurkan, tujuannya sederhana, yaitu iPod yang bisa menelepon. Seiring berjalannya waktu, jumlah aplikasi bertambah pesat.
 
-Perusahaan teknologi menyadari bahwa semakin lama kita menatap layar, semakin banyak iklan yang bisa mereka jual. Mereka pun merancang fitur seperti *infinite scroll* dan *push notifications* untuk memanipulasi psikologi agar kita kecanduan. Kini, kita sampai pada titik jenuh. Teknologi mulai mendikte cara kita berpikir, merasa, dan menghabiskan waktu luang.
+Perusahaan teknologi menyadari bahwa semakin lama kita menatap layar, [semakin banyak iklan](/books/iklan-digital-dan-penargetan-algoritma/) yang bisa mereka jual. Mereka pun merancang fitur seperti *infinite scroll* dan *push notifications* untuk memanipulasi psikologi agar kita kecanduan. Kini, kita sampai pada titik jenuh. Teknologi mulai mendikte cara kita berpikir, merasa, dan menghabiskan waktu luang.
 
 ## Mengapa Kita Perlu Mengevaluasi Hubungan dengan Layar?
 
@@ -49831,7 +51006,7 @@ Bayangkan perhatianmu seperti sebidang tanah yang subur. Perusahaan teknologi ad
 
 ## 2\. Peran Dopamin
 
-Banyak orang salah mengira bahwa **Dopamin** adalah hormon "kebahagiaan". Secara teknis, dopamin lebih tepat disebut sebagai neurotransmiter "pencarian" atau "antisipasi".
+Banyak orang salah mengira bahwa **[Dopamin](/books/neurobiologi-motivasi-dopamin/)** adalah hormon "kebahagiaan". Secara teknis, dopamin lebih tepat disebut sebagai neurotransmiter "pencarian" atau "antisipasi".
 
 ### Siklus Dopamin
 
@@ -50238,6 +51413,8 @@ Tentukan waktu atau tempat tertentu yang tidak boleh dimasuki input digital sama
 
 **Skenario B (Dengan Prinsip Solitude):** Sari merasakan stres yang sama. Namun, setiap sore ia meluangkan waktu 15 menit untuk duduk di teras tanpa ponsel. Dalam kesendirian itu, ia menyadari stresnya bersumber dari ketidakmampuan berkata "tidak" pada tugas tambahan. Dengan kejernihan ini, Sari berdiskusi dengan atasannya dan berhasil mengatur beban kerja.
 
+Kalau stres atau cemas tidak kunjung reda, atau mulai mengganggu tidur dan pekerjaanmu, bicarakan dengan psikolog atau dokter.
+
 > **Penting:** Kesendirian menopang ketahanan mental. Tanpa itu, arah pikiran kita mudah ditentukan oleh arus informasi dari orang lain.
 
 ## Latihan Mandiri
@@ -50274,7 +51451,7 @@ Semakin tinggi keterampilan ($\text{Skill}$) dan usaha ($\text{Effort}$) yang di
 
 Mengejar hobi yang menghasilkan karya fisik adalah salah satu cara terbaik mempraktikkan rekreasi berkualitas. Saat ini kita terlalu sering berkutat dengan bit dan piksel, sehingga kembali ke dunia analog bisa menjadi semacam jangkar bagi pikiran. 
 
-Aktivitas analog memberikan umpan balik secara instan. Saat kamu memperbaiki sepeda atau merawat tanaman, hasil tindakanmu langsung terlihat. Keterlibatan fisik ini juga mempermudah munculnya kondisi *flow*, ketika kamu begitu larut dalam pekerjaan sampai lupa waktu. Belajar membuat atau memperbaiki sesuatu secara mandiri memunculkan rasa berdaya yang sulit didapat hanya dari mengonsumsi konten.
+Aktivitas analog memberikan umpan balik secara instan. Saat kamu memperbaiki sepeda atau merawat tanaman, hasil tindakanmu langsung terlihat. Keterlibatan fisik ini juga mempermudah munculnya [kondisi *flow*](/books/state-of-flow/), ketika kamu begitu larut dalam pekerjaan sampai lupa waktu. Belajar membuat atau memperbaiki sesuatu secara mandiri memunculkan rasa berdaya yang sulit didapat hanya dari mengonsumsi konten.
 
 Kamu bisa mulai mengeksplorasi kegiatan seperti pertukangan kayu, merestorasi barang lama, atau bahkan fotografi film. Tidak perlu sesuatu yang rumit; menjahit pakaian yang robek atau melukis di akhir pekan juga bisa menjadi awal yang baik.
 
@@ -50335,11 +51512,11 @@ Langkah pertama digital minimalisme adalah mengatur jalur masuk informasi.
 
 #### A. Prinsip "Mute by Default"
 
-Aplikasi baru tidak boleh memiliki hak istimewa mengganggumu secara otomatis. Sebagai aturan awal, bisukan total segala pembaruan yang digerakkan oleh sistem, seperti pemberitahuan *game*, promo toko *online*, dan jumlah *like* media sosial. Berikan pengecualian nada dering atau getaran khusus hanya untuk interaksi langsung, misalnya panggilan telepon dari keluarga atau atasan.
+Aplikasi baru tidak boleh memiliki hak istimewa mengganggumu secara otomatis. Sebagai aturan awal, bisukan total segala pembaruan yang digerakkan oleh sistem, seperti pemberitahuan *game*, promo toko *online*, dan jumlah *like* media sosial. Berikan pengecualian nada dering atau getaran khusus untuk interaksi langsung, misalnya panggilan telepon dari keluarga atau atasan. Biarkan juga peringatan bencana, peringatan dari bank, dan pengingat obat berbunyi.
 
 #### B. Mengatur "Do Not Disturb" Secara Agresif
 
-Manfaatkan fitur *Do Not Disturb* (DND) atau *Focus Mode* di ponsel. Atur jadwal diam secara otomatis, misalnya dari pukul 21.00 hingga 08.00. Agar tidak melewatkan kabar darurat, masukkan kontak orang tua atau pasangan ke daftar pengecualian sehingga mereka tetap bisa menghubungimu.
+Manfaatkan fitur *Do Not Disturb* (DND) atau *Focus Mode* di ponsel. Atur jadwal diam secara otomatis, misalnya dari pukul 21.00 hingga 08.00. Agar tidak melewatkan kabar darurat, masukkan kontak orang tua atau pasangan ke daftar pengecualian sehingga mereka tetap bisa menghubungimu. Izinkan pula aplikasi peringatan bencana dan pengingat obat menembus jadwal diam ini.
 
 ### 3\. Manajemen Pesan Instan dan Email
 
@@ -50373,8 +51550,8 @@ Bagi kamu yang ingin melangkah lebih jauh, penyaringan notifikasi bisa diotomati
 
 | Mode kerja fokus | Pengirim | Yang terjadi pada notifikasi |
 | --- | --- | --- |
-| Aktif | Kontak penting (VIP) | Tetap muncul, lengkap dengan nada khusus tanda urusan mendesak |
-| Aktif | Selain kontak penting | Dibisukan, lalu dikumpulkan dalam ringkasan untuk dibaca nanti |
+| Aktif | Kontak penting (VIP), peringatan bencana, dan pengingat obat | Tetap muncul, lengkap dengan nada khusus tanda urusan mendesak |
+| Aktif | Selain itu | Dibisukan, lalu dikumpulkan dalam ringkasan untuk dibaca nanti |
 | Tidak aktif | Siapa saja | Semua notifikasi masuk seperti biasa |
 
 ### Tugas Refleksi
@@ -50471,7 +51648,9 @@ Sama seperti pemeriksaan kesehatan yang berguna mendeteksi penyakit sedini mungk
 
 Luangkan waktu setiap bulan untuk mengevaluasi isi perangkat kamu. Tanyakan pada diri sendiri apakah sebuah aplikasi masih relevan dengan nilai-nilai yang kamu anut. Cermati pula apakah kehadirannya lebih banyak memberi manfaat atau justru menyedot perhatian. Jika memang masih dibutuhkan, cari format akses yang paling efisien, misalnya membiasakan diri membuka layanan tersebut hanya lewat komputer dan menghapusnya dari ponsel.
 
-> **Penting:** Aplikasi yang tidak pernah disentuh dalam 30 hari terakhir layak langsung dihapus. Menahan aplikasi dengan dalih "siapa tahu nanti butuh" hanya menumpuk kekacauan. Kamu selalu bisa mengunduhnya lagi ketika situasinya benar-benar mendesak.
+> **Penting:** Aplikasi yang tidak pernah disentuh dalam 30 hari terakhir umumnya layak dihapus. Menahan aplikasi dengan dalih "siapa tahu nanti butuh" hanya menumpuk kekacauan. Kamu selalu bisa mengunduhnya lagi ketika situasinya benar-benar mendesak.
+>
+> Beberapa aplikasi memang jarang dibuka dan perlu dibiarkan terpasang, misalnya aplikasi bank, peringatan bencana, dan pengingat obat. Aplikasi pembuat kode masuk (autentikator) juga jangan dihapus sebelum kodenya kamu pindahkan ke perangkat atau aplikasi lain, karena kamu bisa terkunci dari akunmu sendiri.
 
 ## 2. Menghadapi Tekanan Sosial agar Selalu ''Online''
 
@@ -50515,7 +51694,7 @@ Tabel ini merangkum langkah praktis untuk menjaga ritme digital minimalisme:
 
 | Frekuensi | Aktivitas | Tujuan |
 | --- | --- | --- |
-| **Harian** | Matikan semua notifikasi, kecuali pesan atau telepon penting dari manusia nyata. | Memutus gangguan mikro. |
+| **Harian** | Matikan semua notifikasi, kecuali pesan atau telepon penting dari manusia nyata, peringatan bencana, peringatan dari bank, dan pengingat obat. | Memutus gangguan mikro. |
 | **Mingguan** | Sabat Digital (24 jam absen dari layar dan internet). | Memulihkan kejernihan mental dan kembali ke dunia nyata. |
 | **Bulanan** | Cek *Screen Time* dan hapus aplikasi yang menyita fokus. | Menghentikan *digital creep* di tahap awal. |
 | **Tahunan** | *Mini-Declutter* selama satu minggu penuh. | Menegaskan kembali kendali atas teknologi. |
@@ -50528,7 +51707,7 @@ Setiap kali merasa kewalahan menghadapi gawai, ajukan dua pertanyaan untuk tiap 
 | --- | --- | --- |
 | Ya | Kurang dari 30 menit | Pertahankan dengan batasan waktu. |
 | Ya | 30 menit atau lebih | Cari cara akses lain, misalnya matikan notifikasinya atau buka lewat laptop. |
-| Tidak | Berapa pun | Hapus tanpa ragu. |
+| Tidak | Berapa pun | Hapus, kecuali aplikasi yang disebut di bagian 1. |
 
 Sesekali kamu mungkin masih berselancar tanpa arah di internet, dan itu wajar. Kunci digital minimalisme terletak pada kecepatan menyadari kapan teknologi mulai mengambil alih setir, lalu segera merebut kembali kendali tersebut. Kamu sendiri yang menentukan ke mana perhatianmu pergi.
 
@@ -50539,7 +51718,7 @@ Sesekali kamu mungkin masih berselancar tanpa arah di internet, dan itu wajar. K
 
 Setelah melewati proses *digital declutter* dan menata ulang perangkat kamu, tantangan sebenarnya adalah **menjaganya agar bertahan lama**.
 
-Banyak orang terjebak dalam siklus "diet digital". Mereka membuang banyak aplikasi dan merasa bebas selama dua minggu. Sayangnya, perlahan-lahan desain algoritma dan tekanan lingkungan sekitar menarik mereka kembali ke kebiasaan lama. Agar gaya hidup ini bertahan, kamu butuh sebuah **sistem** yang bekerja secara otomatis untuk melindungi fokusmu. Kemauan (*willpower*) saja tidak cukup.
+Banyak orang terjebak dalam siklus "diet digital". Mereka membuang banyak aplikasi dan merasa bebas selama dua minggu. Sayangnya, perlahan-lahan desain algoritma dan tekanan lingkungan sekitar menarik mereka [kembali ke kebiasaan lama](/books/kenapa-kebiasaan-susah-diubah/). Agar gaya hidup ini bertahan, kamu butuh sebuah **sistem** yang bekerja secara otomatis untuk melindungi fokusmu. Kemauan (*willpower*) saja tidak cukup.
 
 ## 1\. Mengapa Disiplin Saja Akan Gagal
 
@@ -50643,8 +51822,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan penelitian yang dibahas
 - Apple. (2007, 9 Januari). *Apple Reinvents the Phone with iPhone*. Apple Newsroom. [Siaran pers peluncuran iPhone](https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/)
 - Lewis, A. [blue_beetle]. (2010, 26 Agustus). Komentar pada utas *User-driven discontent*. MetaFilter. [Komentar blue_beetle di MetaFilter](https://www.metafilter.com/95152/Userdriven-discontent#3256046)
 - Robison, J. (2006, 8 Juni). *Too Many Interruptions at Work?* Wawancara dengan Gloria Mark. Gallup Business Journal. [Wawancara Gloria Mark di Gallup](https://news.gallup.com/businessjournal/23146/too-many-interruptions-work.aspx)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -50891,6 +52070,8 @@ timeline
 ```
 
 Pelajaran terpentingnya ada di luar angka-angka. Uang tidak bisa memperbaiki kesedihan yang akarnya bukan uang, seperti kehilangan orang tersayang, depresi klinis, atau kesepian yang dalam. Untuk luka-luka seperti ini tambahan gaji tidak punya khasiat menyembuhkan, karena solusinya memang tidak bisa dibeli.
+
+Depresi bisa diobati, jadi temui dokter atau psikolog kalau kamu murung hampir setiap hari selama dua minggu atau lebih, atau kalau kegiatan sehari-harimu mulai terganggu. Kalau muncul pikiran untuk mengakhiri hidup, jangan sendirian dan segera ke IGD rumah sakit terdekat.
 
 ### Kenapa dua studi bisa berpisah sejauh itu
 
@@ -51185,7 +52366,7 @@ Jika kamu sendiri yang sedang di lorong itu, nasihat klasik seperti "bersabarlah
 - **Otomatisasi keputusan kecil.** Tagihan dan transfer rutin dijadwalkan otomatis sehingga tidak perlu diputuskan ulang setiap bulan.
 - **Sederhanakan struktur.** Lebih sedikit akun, tempat menyimpan uang, dan langganan yang harus dipantau. Setiap kesederhanaan mengembalikan sedikit bandwidth.
 - **Kelompokkan jatuh tempo.** Kalkulator di kepala tidak perlu jalan setiap hari kalau semua tagihan dikumpulkan di satu-dua tanggal yang sama.
-- **Bangun bantalan sekecil apa pun.** Dana darurat bernominal kecil berguna karena menurunkan intensitas alarm yang berbunyi di kepala. Angkanya sendiri tidak terlalu penting.
+- **Bangun bantalan sekecil apa pun.** [Dana darurat](/books/literasi-keuangan/) bernominal kecil berguna karena menurunkan intensitas alarm yang berbunyi di kepala. Angkanya sendiri tidak terlalu penting.
 
 Langkah-langkah ini tidak dirancang untuk menyelesaikan persoalan struktural yang lebih besar. Gunanya memberi kepalamu sedikit ruang, karena keputusan yang diambil di ruang yang lebih longgar biasanya lebih baik.
 
@@ -51436,8 +52617,8 @@ Bagian literatur ini paling praktis untuk pembaca. Isinya menunjukkan pengalaman
 Untuk potret kebahagiaan lintas negara yang diperbarui setiap tahun, laporan berikut menjadi sumber data komparatif paling lengkap sekaligus pengingat bahwa kebahagiaan bukan semata soal PDB.
 
 - Helliwell, J. F., dkk. (2025). [World Happiness Report 2025](https://worldhappiness.report).',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -52534,8 +53715,8 @@ Berikut daftar referensi akademis, arkeologis, filologis, dan sejarah yang menja
 
 11. **Thittila, Sayadaw U. (1996).** [*What Kamma Is*](https://www.wisdomlib.org/buddhism/book/what-kamma-is/d/doc3398.html). Penang: Sukhi Hotu.
     Uraian ringkas tentang karma sebagai hukum sebab-akibat, memuat terjemahan Inggris syair benih dan buah dari *Samyutta Nikaya* (jilid I, hlm. 227) yang dikutip pada bab filosofi karma.',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -52994,7 +54175,7 @@ Gary Becker, ekonom peraih Hadiah Nobel, memformulasikan perbedaan mendasar inve
 > Pelatihan Umum ibarat memberikan sebuah pisau lipat serbaguna kepada seorang pekerja. Pisau tersebut sama bermanfaatnya di mana pun pekerja itu berada. Karena alat ini berguna di tempat lain, pekerja memiliki fleksibilitas untuk berpindah ke organisasi lain yang bersedia menawarkan kompensasi lebih tinggi.
 
 #### Implikasi terhadap Upah dan Pembiayaan
-Dalam pasar persaingan sempurna, **perusahaan tidak memiliki insentif untuk menanggung biaya pelatihan umum**. Jika perusahaan membiayai pelatihan umum dan tetap membayar gaji lama, pekerja akan segera menerima tawaran dari perusahaan pesaing yang bersedia membayar upah setara nilai produktivitas barunya. Apabila perusahaan menaikkan gaji pekerja sekaligus menanggung biaya pelatihan, perusahaan akan mengalami kerugian bersih (*net loss*).
+Dalam [pasar persaingan sempurna](/books/struktur-pasar-dan-persaingan/), **perusahaan tidak memiliki insentif untuk menanggung biaya pelatihan umum**. Jika perusahaan membiayai pelatihan umum dan tetap membayar gaji lama, pekerja akan segera menerima tawaran dari perusahaan pesaing yang bersedia membayar upah setara nilai produktivitas barunya. Apabila perusahaan menaikkan gaji pekerja sekaligus menanggung biaya pelatihan, perusahaan akan mengalami kerugian bersih (*net loss*).
 
 - **Pihak yang Menanggung Biaya:** Pekerja menanggung biaya pelatihan, biasanya secara tidak langsung melalui penerimaan upah yang lebih rendah selama masa pelatihan berlangsung.
 - **Dampak terhadap Pola Upah:** Setelah masa pelatihan selesai, upah pekerja akan naik menyesuaikan dengan nilai produktivitas marginal pasar (*Value of Marginal Product* / $\text{VMP}$) yang baru.
@@ -53725,7 +54906,7 @@ Dalam persamaan tersebut, $r$ merupakan tingkat diskonto (*discount rate*) masa 
 
 Mengapa pemerintah perlu terlibat dalam urusan pendidikan dan pelatihan? Jika individu menikmati manfaat berupa kenaikan gaji dan peningkatan karier, bukankah wajar jika mereka sendiri yang menanggung biaya pengembangannya?
 
-Dalam pasar hipotetis yang sempurna, argumen tersebut mungkin berlaku. Namun, pada realitas perekonomian, pasar bebas kerap gagal mengalokasikan sumber daya secara efisien untuk pembentukan **Human Capital**. Di sinilah **Public Policy** berperan menghubungkan kebutuhan industri, potensi individu, dan peningkatan kesejahteraan masyarakat secara luas.
+Dalam pasar hipotetis yang sempurna, argumen tersebut mungkin berlaku. Namun, pada realitas perekonomian, [pasar bebas](/books/ekonomi-laissez-faire/) kerap gagal mengalokasikan sumber daya secara efisien untuk pembentukan **Human Capital**. Di sinilah **Public Policy** berperan menghubungkan kebutuhan industri, potensi individu, dan peningkatan kesejahteraan masyarakat secara luas.
 
 ---
 
@@ -54011,8 +55192,8 @@ Schultz, T. W. (1961). Investment in human capital. *The American Economic Revie
 Schultz, T. W. (1971). *Investment in human capital: The role of education and of research*. Free Press. [https://lccn.loc.gov/77122273](https://lccn.loc.gov/77122273)
 
 Spence, M. (1973). Job market signaling. *The Quarterly Journal of Economics*, 87(3), 355-374. [https://doi.org/10.2307/1882010](https://doi.org/10.2307/1882010)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -54057,7 +55238,7 @@ Jika sistem operasi mengalami kegagalan kognitif (*crash* atau *freezing*) akiba
 Psikologi bencana beroperasi secara berkesinambungan di seluruh tahapan krisis melalui spektrum **Siklus Manajemen Bencana**:
 
 1. **Fase Prabencana (Mitigasi dan Kesiapsiagaan):**
-   - Menganalisis alasan psikologis mengapa masyarakat kerap mengabaikan peringatan dini (*normalcy bias* atau penyangkalan).
+   - Menganalisis alasan psikologis mengapa masyarakat kerap mengabaikan [peringatan dini](/books/sistem-peringatan-dini-early-warning-system/) (*normalcy bias* atau penyangkalan).
    - Membangun kesiapsiagaan mental terstruktur agar masyarakat tidak mengalami disorientasi ketika ancaman tiba.
 
 2. **Fase Saat Bencana (Respons dan Evakuasi):**
@@ -54193,7 +55374,7 @@ Reaksi fisiologis tubuh terhadap bencana dimediasi oleh Sistem Saraf Otonom (*Au
 
 #### Sistem Saraf Simpatik
 
-Aktivasi amigdala memicu kaskade simpatoadrenal yang mempersiapkan organisme untuk menghadapi ancaman (*fight-or-flight*). Pelepasan hormon katekolamin memicu sejumlah perubahan fisiologis:
+Aktivasi amigdala memicu kaskade simpatoadrenal yang mempersiapkan organisme untuk menghadapi ancaman ([*fight-or-flight*](/books/mekanisme-koping-dan-manajemen-stres/)). Pelepasan hormon katekolamin memicu sejumlah perubahan fisiologis:
 
 - **Epinefrin (Adrenalin) dan Norepinefrin:** Mempercepat frekuensi denyut jantung (*tachycardia*), meningkatkan kontraktilitas miokardium, dan menaikkan tekanan darah guna mempercepat pasokan oksigen ke organ vital.
 - **Pelepasan Glukosa:** Memobilisasi glikogen dari hati menjadi glukosa darah sebagai sumber energi siap pakai.
@@ -54619,6 +55800,8 @@ flowchart TD
 2. **Stabilisasi Sensorik:** Memindai lima objek konkret di jalur evakuasi (pintu darurat, meja pelindung, lampu penunjuk arah, pegangan tangga, tas darurat). Langkah ini mengunci kesadaran pada realitas fisik dan mencegah tindakan gegabah seperti melompat ke area berbahaya.
 3. **Instruksi Kognitif Bertahap:** Mengarahkan diri dengan mengucapkan komando verbal tegas *"Struktur bangunan telah stabil. Langkah utama adalah mencapai tangga darurat dengan tenang dan teratur."*
 
+Dalam gempa sungguhan, jauhi dulu api, asap, dan benda yang bisa runtuh sebelum mengatur napas, karena kamu tidak bisa memastikan sendiri bahwa gedung sudah aman. Keluarlah lewat tangga begitu guncangan berhenti, waspadai gempa susulan, dan jangan masuk lagi sebelum petugas menyatakan gedung itu aman.
+
 ---
 
 ### 5. Regulasi Saraf Seperti Termostat
@@ -54672,7 +55855,7 @@ Penyempitan atensi ini terjadi secara fisik maupun kognitif. Atensi seseorang me
 
 ### Bias Informasi dalam Krisis
 
-Terdapat tiga bias kognitif yang paling sering melumpuhkan pertimbangan saat menghadapi bencana:
+Terdapat tiga [bias kognitif](/books/bias-kognitif/) yang paling sering melumpuhkan pertimbangan saat menghadapi bencana:
 
 1. **Bias Normalitas (*Normalcy Bias*):** Kecenderungan psikologis untuk meremehkan potensi bahaya atau menafsirkan tanda-tanda ancaman sebagai peristiwa rutin yang tidak berbahaya. Contohnya, menganggap aroma asap pekat sekadar latihan kebakaran biasa.
 2. **Bias Konfirmasi (*Confirmation Bias*):** Kecenderungan selektif untuk hanya menyerap informasi yang selaras dengan harapan pribadi, seperti terus mencari kabar bahwa debit air banjir akan segera surut, kendati fakta lapangan menunjukkan air kian meninggi.
@@ -54756,6 +55939,8 @@ Mari telaah penerapan prinsip-prinsip ini dalam simulasi kedaruratan di lantai 1
    - *Decide:* Mengalihkan jalur evakuasi menuju tangga darurat sisi timur.
    - *Act:* Merunduk rendah di bawah lapisan asap dan bergerak terarah menuju tangga darurat sisi timur.
 
+Dalam kebakaran sungguhan, jangan menunda keluar demi mengambil barang, dan jangan gunakan lift. Kalau semua jalur keluar tertutup asap tebal, masuklah ke ruangan yang bebas asap, tutup pintunya, sumbat celahnya dengan kain, lalu hubungi pemadam kebakaran dan beri tanda dari jendela.
+
 ## Melatih Kesiapan Kognitif Sebelum Krisis
 
 Membangun kesiapan kognitif memerlukan latihan berkelanjutan sebelum krisis sesungguhnya terjadi:
@@ -54831,7 +56016,7 @@ Keberhasilan formula ini ditopang oleh tiga pilar komunikasi darurat (Prinsip 3C
 
 ### 4. Manajemen Informasi dan Meredam Rumor Digital
 
-Di era keterhubungan digital, kepanikan dan misinformasi menyebar lebih cepat daripada kobaran fisik bencana. Ketiadaan informasi resmi menciptakan ruang hampa yang segera diisi oleh spekulasi liar dan rumor yang memperburuk histeria massal.
+Di era keterhubungan digital, kepanikan dan [misinformasi](/books/kenapa-kita-gampang-percaya-hoax/) menyebar lebih cepat daripada kobaran fisik bencana. Ketiadaan informasi resmi menciptakan ruang hampa yang segera diisi oleh spekulasi liar dan rumor yang memperburuk histeria massal.
 
 Protokol pengendalian misinformasi terdiri atas tiga langkah:
 
@@ -54951,7 +56136,7 @@ Organisasi Kesehatan Dunia (*World Health Organization* / WHO) merumuskan tiga p
 
 2. **Dengar (*Listen*):**
    - **Pendekatan Hangat:** Dekati individu secara santun dan tanyakan kebutuhan mendesak yang dirasakan.
-   - **Mendengar Aktif:** Berikan ruang bagi penyintas untuk mengekspresikan perasaannya tanpa memotong pembicaraan atau memaksanya bercerita.
+   - **[Mendengar Aktif](/books/kecerdasan-interpersonal/):** Berikan ruang bagi penyintas untuk mengekspresikan perasaannya tanpa memotong pembicaraan atau memaksanya bercerita.
    - **Stabilisasi Emosi:** Dampingi individu agar pernapasan dan detak jantungnya kembali tenang melalui kehadiran yang menenangkan.
 
 3. **Hubungkan (*Link*):**
@@ -55170,6 +56355,8 @@ flowchart TD
    * Menunjuk figur yang stabil untuk memimpin barisan terdepan dengan ritme jalan cepat tanpa berlari.
 4. **Penyisiran Barisan Belakang (*Rear Guard Support*):** Pemimpin mengambil posisi di garis belakang guna memastikan tidak ada korban yang tertinggal, sekaligus memberikan jaminan psikologis bahwa evakuasi dilakukan menyeluruh.
 
+Jangan masuk atau kembali ke ruangan yang berasap, dan jangan menyuruh orang lain melakukannya. Kalau ada yang tertinggal, keluarlah dulu, lalu segera beri tahu petugas pemadam di mana orang itu terakhir terlihat.
+
 ---
 
 ### 5. Dinamika Pengambilan Keputusan di Bawah Tekanan
@@ -55317,6 +56504,8 @@ Intervensi klinis mendesak wajib dicari apabila seorang penyintas atau individu 
 3. Episode disosiasi atau kilas balik intens yang menghilangkan kontak dengan orientasi realitas saat ini.
 4. Ketergantungan terhadap zat psikoaktif, alkohol, atau medikasi penenang tanpa pengawasan medis untuk meredakan kecemasan.
 
+Kalau kamu atau orang di dekatmu tidak mampu merawat diri, kehilangan kontak dengan kenyataan, atau bergantung pada alkohol atau obat penenang, segera cari bantuan dokter tanpa menunggu empat minggu. Jangan menghentikan obat penenang secara mendadak tanpa arahan dokter, dan datangi IGD rumah sakit terdekat kalau ada bahaya bagi nyawa.
+
 > Pemulihan menandakan bahwa memori traumatik tidak lagi mendikte dan mengendalikan setiap detik jalannya kehidupan, meski peristiwa yang telah terjadi masih diingat.
 
 
@@ -55444,7 +56633,7 @@ flowchart LR
 
 * **Dinamika Saat Terjadi Erupsi:**
   * Komunikasi komando terpusat melalui instalasi pengeras suara tunggal desa meredam kepanikan akibat rumor tak berdasar.
-  * Tim evakuasi langsung menuju titik penjemputan warga rentan tanpa menunggu komando eksternal.
+  * Tim evakuasi langsung menuju titik penjemputan warga rentan tanpa menunggu komando eksternal. Penjemputan ini hanya dilakukan di luar zona yang sudah dilarang petugas, jadi warga rentan sebaiknya dipindahkan lebih awal, saat status gunung mulai naik.
   * Di lokasi penampungan sementara, keakraban antarwarga memungkinkan ventilasi emosi dan dukungan timbal balik terjadi spontan tanpa harus menunggu intervensi konselor profesional.
 
 * **Capaian dan Dampak:** Pemulihan fungsional berlangsung lebih cepat karena kohesi sosial bertahan dari tekanan bencana dan bertransformasi menjadi modalitas kolektif yang memperkuat daya tahan jangka panjang.
@@ -55655,8 +56844,8 @@ Republik Indonesia. (2007). *Undang-Undang Republik Indonesia Nomor 24 Tahun 200
 Shatz, C. J. (1992). The developing brain. *Scientific American*, 267(3), 60-67. [https://doi.org/10.1038/scientificamerican0992-60](https://doi.org/10.1038/scientificamerican0992-60)
 
 World Health Organization, War Trauma Foundation, & World Vision International. (2011). *Psychological first aid: Guide for field workers*. World Health Organization. [https://iris.who.int/handle/10665/44615](https://iris.who.int/handle/10665/44615)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -56170,7 +57359,7 @@ Ketika hubungan mulai terasa intim, alarm internal mereka berbunyi. Keintiman di
 
 ### B. Kesulitan Mengatur Emosi
 
-Karena latar belakang mereka, mereka sering kesulitan menenangkan diri sendiri (*self-soothing*). Emosi bisa terasa intens dan meluap-luap, sering kali berujung pada rasa cemas yang hebat atau depresi.
+Karena latar belakang mereka, mereka sering kesulitan menenangkan diri sendiri (*self-soothing*). Emosi bisa terasa intens dan meluap-luap, sering kali berujung pada rasa cemas yang hebat atau depresi. Kalau ini terjadi padamu, atau kenangan kekerasan di masa kecil kembali mengganggu, kamu tidak harus menanggungnya sendirian. Bicarakan dengan psikolog atau dokter, dan segera cari pertolongan kalau muncul dorongan untuk menyakiti diri.
 
 ### C. Kewaspadaan Berlebih (Hyper-attunement)
 
@@ -56308,6 +57497,8 @@ Kedua belah pihak terus-menerus menuntut kepastian dan validasi dari pasangannya
 
 Untuk mengubah dinamika hubungan, langkah pertama yang harus dilakukan adalah berhenti menyalahkan karakter pasangan dan mulai melihat pola interaksi tersebut sebagai musuh bersama yang sebenarnya.
 
+Saran ini berlaku untuk hubungan yang aman. Kalau pasanganmu memukul, mengancam, atau mengendalikan hidupmu, tanggung jawabnya ada pada pelaku, jadi utamakan keselamatanmu dan mintalah bantuan orang yang kamu percaya atau pendamping korban kekerasan.
+
 ### Strategi untuk Si Cemas
 
 1. **Latih Self-Soothing:** Saat rasa panik mulai melanda, cobalah menenangkan diri sendiri terlebih dahulu sebelum menuntut penjelasan dari pasangan.
@@ -56373,7 +57564,7 @@ Gaya kelekatan seorang pemimpin dapat memengaruhi iklim psikologis bagi seluruh 
 | **Anxious** | *Micromanaging* dan butuh persetujuan terus-menerus. | Tim merasa tercekik dan kurang percaya diri. |
 | **Avoidant** | *Hands-off* yang ekstrem, dingin, dan tidak tersedia secara emosional. | Tim merasa bingung dan kurang mendapatkan arahan atau dukungan. |
 
-Seorang pemimpin yang aman mampu menciptakan **Keamanan Psikologis (Psychological Safety)**. Ini adalah kondisi ketika anggota tim merasa berani berbicara tanpa takut dipermalukan atau dihukum.
+Seorang pemimpin yang aman mampu menciptakan **[Keamanan Psikologis](/books/kecerdasan-interpersonal/) (Psychological Safety)**. Ini adalah kondisi ketika anggota tim merasa berani berbicara tanpa takut dipermalukan atau dihukum.
 
 ## 3. Interaksi dengan Teman Sebaya dan Networking
 
@@ -56383,7 +57574,7 @@ Di luar pekerjaan teknis, gaya kelekatan memengaruhi bagaimana kita membangun je
 * **Resolusi Konflik:**
   + *Secure:* "Mari kita bicarakan masalah ini agar hubungan kita lebih baik."
   + *Anxious:* "Apakah kamu marah padaku? Maafkan aku jika aku salah (meski tidak tahu salahnya di mana)."
-  + *Avoidant:* "Aku tidak punya waktu untuk drama ini," lalu menghilang (*ghosting*).
+  + *Avoidant:* "Aku tidak punya waktu untuk drama ini," lalu menghilang ([*ghosting*](/books/saat-dia-suka-tapi-kamu-tidak/)).
 
 ## Skenario Rapat Proyek
 
@@ -56684,7 +57875,7 @@ Banyak orang merasa bersalah saat menolak permintaan orang lain atau berkata tid
 
 ## 4. Regulasi Emosi
 
-Karena gaya kelekatan juga melibatkan aspek neurobiologis, pemulihannya perlu melibatkan tubuh secara langsung. Ketika kamu merasa terpicu (*triggered*), sistem sarafmu otomatis masuk ke mode *fight-or-flight* (lawan atau lari).
+Karena gaya kelekatan juga melibatkan aspek neurobiologis, pemulihannya perlu melibatkan tubuh secara langsung. Ketika kamu merasa terpicu (*triggered*), sistem sarafmu otomatis masuk ke mode [*fight-or-flight*](/books/mekanisme-koping-dan-manajemen-stres/) (lawan atau lari).
 
 ### Teknik "Grounding" 5-4-3-2-1
 
@@ -56759,7 +57950,7 @@ Penelitian oleh Mary Main menemukan bahwa kemampuan menceritakan kisah hidup sec
 
 ### 1. Kesadaran Diri dan Metakognisi
 
-Metakognisi adalah kemampuan untuk "berpikir tentang cara kita berpikir." Langkah ini melibatkan pengenalan yang mendalam terhadap pemicu (*triggers*) yang kamu miliki.
+[Metakognisi](/books/metakognisi/) adalah kemampuan untuk "berpikir tentang cara kita berpikir." Langkah ini melibatkan pengenalan yang mendalam terhadap pemicu (*triggers*) yang kamu miliki.
 
 * **Contoh:** Saat pasangan tidak membalas pesan, alih-alih langsung panik (gaya Cemas) atau menarik diri (gaya Menghindar), kamu menyadari: *"Ini adalah luka lama saya yang sedang aktif. Situasi ini memicu ingatan akan pengabaian di masa lalu, dan itulah yang membuat saya merasa terancam. Rasa terancam ini tidak berarti dia tidak peduli."*
 
@@ -56872,8 +58063,8 @@ Fraley, R. C., Waller, N. G., & Brennan, K. A. (2000). An item response theory a
 Hazan, C., & Shaver, P. R. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology, 52*(3), 511-524. [https://doi.org/10.1037/0022-3514.52.3.511](https://doi.org/10.1037/0022-3514.52.3.511)
 
 Mikulincer, M., Shaver, P. R., & Pereg, D. (2003). Attachment theory and affect regulation: The dynamics, development, and cognitive consequences of attachment-related strategies. *Motivation and Emotion, 27*(2), 77-102. [https://doi.org/10.1023/A:1024515519160](https://doi.org/10.1023/A:1024515519160)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -56920,7 +58111,7 @@ Bayangkan jiwa kita sedang "sakit" karena terus-menerus merasa cemas, marah, dan
 
 ## Mencapai Ketenangan Batin
 
-Dua konsep utama yang sering dibahas dalam perjalanan seorang Stoik adalah **Eudaimonia** dan **Ataraxia**, meski kaum Stoik klasik sendiri lebih memilih istilah *apatheia* untuk ketenangan batin ini.
+Dua konsep utama yang sering dibahas dalam perjalanan seorang Stoik adalah **[Eudaimonia](/books/virtue-ethics-aristoteles/)** dan **Ataraxia**, meski kaum Stoik klasik sendiri lebih memilih istilah *apatheia* untuk ketenangan batin ini.
 
 ### 1\. Eudaimonia (Kemakmuran Jiwa)
 
@@ -57563,7 +58754,7 @@ Secara etimologi, *Premeditatio Malorum* berasal dari bahasa Latin yang berarti 
 
 > Mengapa gedung-gedung melakukan latihan evakuasi kebakaran padahal tidak ada api? Karena ketika api benar-benar muncul, kepanikan adalah musuh terbesar. Latihan memungkinkan tubuh dan pikiran bergerak secara otomatis dan tenang. *Premeditatio Malorum* adalah latihan evakuasi kebakaran untuk jiwa kamu.
 
-Latihan ini adalah alat untuk membangun **resiliensi psikologis** dan menghargai apa yang kita miliki saat ini sebelum hal itu hilang. Kamu tidak sedang melatih diri menjadi pesimis atau menyebarkan aura negatif.
+Latihan ini adalah alat untuk membangun **[resiliensi psikologis](/books/resiliensi-dan-ketangguhan/)** dan menghargai apa yang kita miliki saat ini sebelum hal itu hilang. Kamu tidak sedang melatih diri menjadi pesimis atau menyebarkan aura negatif.
 
 ## Mengapa Kita Melakukannya?
 
@@ -57579,7 +58770,7 @@ Penderitaan manusia sering kali berasal dari **kesenjangan antara ekspektasi kit
 
 ### 2\. Melawan Adaptasi Hedonik (Hedonic Adaptation)
 
-Sebagai manusia, kita sangat cepat terbiasa dengan hal-hal baik. Mobil baru, promosi jabatan, atau pasangan yang mencintai kita akan terasa "biasa saja" setelah beberapa bulan. Ini disebut adaptasi hedonik. *Premeditatio Malorum* memaksa kita membayangkan hidup *tanpa* hal-hal tersebut, yang memicu rasa syukur atas apa yang masih kita miliki saat ini.
+Sebagai manusia, kita sangat cepat terbiasa dengan hal-hal baik. Mobil baru, promosi jabatan, atau pasangan yang mencintai kita akan terasa "biasa saja" setelah beberapa bulan. Ini disebut [adaptasi hedonik](/books/pengaruh-uang-terhadap-kebahagiaan/). *Premeditatio Malorum* memaksa kita membayangkan hidup *tanpa* hal-hal tersebut, yang memicu rasa syukur atas apa yang masih kita miliki saat ini.
 
 ## Panduan Langkah-Demi-Langkah Latihan
 
@@ -57610,7 +58801,7 @@ Ini adalah bagian terpenting. Saat skenario buruk terjadi dalam pikiran kamu, ta
 
 ### 4\. Buat Rencana Cadangan Mental
 
-Jika kamu membayangkan ban bocor di tengah jalan tol, bayangkan kamu keluar dari mobil dengan tenang, menghubungi bantuan, dan menggunakan waktu menunggu untuk membaca buku atau mendengarkan podcast bermanfaat, alih-alih memukul kemudi dengan marah.
+Jika kamu membayangkan ban bocor di tengah jalan tol, bayangkan kamu keluar dari mobil dengan tenang, menghubungi bantuan, dan menggunakan waktu menunggu untuk membaca buku atau mendengarkan podcast bermanfaat, alih-alih memukul kemudi dengan marah. Kalau ini benar-benar terjadi, menepilah ke bahu jalan, nyalakan lampu hazard, lalu keluar lewat sisi yang jauh dari lalu lintas dan tunggu di balik pagar pembatas. Membaca atau mendengarkan sesuatu baru boleh dilakukan di tempat aman itu, dan jangan lengah.
 
 Keempat langkah tersebut bisa kamu jalankan berurutan mengikuti alur di bawah.
 
@@ -57676,7 +58867,7 @@ Namun, para Stoik menawarkan perspektif lain, dan perspektif itu dikenal sebagai
 
 ## Apa Itu Amor Fati?
 
-Secara etimologis, **Amor Fati** berasal dari bahasa Latin yang berarti **"Cinta pada Takdir"**. Meskipun istilah ini dipopulerkan oleh filsuf Friedrich Nietzsche di kemudian hari, akarnya tertanam kuat dalam praktik Stoikisme kuno.
+Secara etimologis, **Amor Fati** berasal dari bahasa Latin yang berarti **"Cinta pada Takdir"**. Meskipun istilah ini dipopulerkan oleh filsuf [Friedrich Nietzsche](/books/eksistensialisme-dan-makna-hidup/) di kemudian hari, akarnya tertanam kuat dalam praktik Stoikisme kuno.
 
 Amor Fati adalah sikap aktif untuk **mencintai** setiap momen dalam hidup, baik itu kesuksesan maupun kegagalan, sukacita maupun penderitaan, dan menganggapnya sebagai sesuatu yang diperlukan dan bermanfaat. Sikap ini melangkah lebih jauh daripada sekadar "menerima" apa yang terjadi dengan pasrah (resignasi).
 
@@ -57711,6 +58902,8 @@ $$
 </div>
 
 Jika $\text{Perlawanan} = 0$ (melalui Amor Fati), maka berapa pun besarnya $\text{Kejadian}$ yang menimpa, $\text{Penderitaan}$ akan tetap nol. Sebaliknya, semakin besar kita melawan kenyataan, semakin besar rasa sakit yang kita rasakan.
+
+Menerima berarti mengakui apa yang sudah terjadi, dan kamu boleh menghentikan hal buruk yang masih berlangsung. Kalau ada yang menyakiti atau mengancammu, carilah tempat aman dan mintalah bantuan, dan kalau kamu sakit, tetaplah berobat.
 
 ## Membalikkan Perspektif
 
@@ -57814,6 +59007,8 @@ Untuk mengintegrasikan konsep ini, Stoikisme menyarankan latihan rutin:
 1. **Pagi Hari:** Saat bangun, katakan pada diri sendiri, *"Aku mungkin tidak akan melihat malam hari."* Tujuannya membuat hari itu menjadi berharga.
 2. **Malam Hari:** Saat akan tidur, ucapkan *"Aku telah hidup, dan aku telah menyelesaikan perjalanan yang diberikan takdir kepadaku."* (Seneca mengutip kalimat ini dari Vergilius dalam Surat 12). Jika kamu bangun besok pagi, itu adalah bonus.
 3. **Interaksi Sosial:** Saat berpisah dengan orang yang dicintai, sadarilah dalam hati bahwa ini *bisa jadi* pertemuan terakhir. Kesadaran ini akan menghilangkan keinginan untuk bertengkar dan meningkatkan rasa kasih sayang.
+
+Kalau latihan ini membuatmu makin cemas atau sedih, hentikan dulu dan ceritakan kepada orang yang kamu percaya, psikolog, atau dokter. Kalau muncul pikiran untuk mengakhiri hidup, jangan sendirian dan segera ke IGD rumah sakit terdekat.
 
 ## 6\. Manfaat Psikologis
 
@@ -57929,8 +59124,8 @@ Daftar ini mengumpulkan sumber untuk gagasan, tokoh, dan kutipan yang dibahas di
 ### Ensiklopedia Filsafat
 
 - Durand, M., Shogry, S., & Baltzly, D. (2023). Stoicism. Dalam *The Stanford Encyclopedia of Philosophy*. Ulasan tentang Stoa Poikile, para tokoh dari Zeno sampai Marcus Aurelius, serta logika, fisika, dan etika Stoik. [Stoicism (Stanford Encyclopedia of Philosophy)](https://plato.stanford.edu/entries/stoicism/)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -58036,7 +59231,7 @@ Bayangkan kamu menghadapi tugas berat seperti menulis esai atau laporan. Otak ka
 - **Motivasi adalah proses biologis** yang berjalan lewat mekanisme saraf, dan keteguhan mental hanya salah satu bagiannya.
 - **Otak berfungsi sebagai mesin prediksi** yang terus-menerus menghitung kelayakan suatu tindakan berdasarkan pertimbangan imbalan dan usaha.
 - **Dopamin** adalah molekul utama yang mendorong tindakan.
-- Memahami formulasi motivasi biologis membantu kamu mengubah kebiasaan sendiri untuk mengatasi penundaan pekerjaan.
+- Memahami formulasi motivasi biologis membantu kamu mengubah kebiasaan sendiri untuk mengatasi [penundaan pekerjaan](/books/kenapa-kita-suka-menunda-nunda/).
 
 > **Pelajaran Utama:** Perasaan tidak selalu bisa kita kendalikan. Lingkungan dan cara kita menyajikan tugas kepada otak bisa kita kelola untuk memicu dorongan bertindak yang tepat.
 
@@ -58222,7 +59417,7 @@ Sering kali penundaan berawal dari **antisipasi** terhadap rasa lelah atau kebos
 **Solusi Praktis:** Pecah tugas besar menjadi langkah-langkah mikro. Setiap kali kamu menyelesaikan satu langkah kecil, otak menerima sinyal kemajuan (*progress signal*) yang melepaskan dopamin dalam jumlah pas, memberikan energi untuk menyelesaikan langkah berikutnya.
 
 ### 3. Olahraga dan Kondisi Aliran (*Flow State*)
-Saat kamu mulai melangkah untuk berolahraga, dopamin dilepaskan sebagai antisipasi terhadap rasa bugar serta pencapaian target. Lonjakan awal ini membantu kamu menembus hambatan awal hingga mencapai *flow state* ketika tindakan terasa mengalir alami.
+Saat kamu mulai melangkah untuk berolahraga, dopamin dilepaskan sebagai antisipasi terhadap rasa bugar serta pencapaian target. Lonjakan awal ini membantu kamu menembus hambatan awal hingga mencapai [*flow state*](/books/state-of-flow/) ketika tindakan terasa mengalir alami.
 
 ---
 
@@ -58388,7 +59583,7 @@ Scrolling TikTok atau Instagram memberikan rentetan dopamin fasik yang cepat. Ha
 Kebahagiaan jangka panjang bertumpu pada **baseline tonik yang tinggi dan stabil**, dan lonjakan fasik tidak memberikannya. Berikut cara membangun baseline itu:
 
 1. **Paparan Cahaya Matahari Pagi:** Memicu pelepasan dopamin secara alami yang membantu mengatur ritme sirkadian dan baseline siang hari.
-2. **Paparan Dingin (Cold Plunge):** Satu penelitian menunjukkan berendam satu jam di air dingin (sekitar 14°C) dapat meningkatkan kadar dopamin dalam darah hingga $250\text{\%}$.
+2. **Paparan Dingin (Cold Plunge):** Satu penelitian menunjukkan berendam satu jam di air dingin (sekitar 14°C) dapat meningkatkan kadar dopamin dalam darah hingga $250\text{\%}$. Jangan meniru lamanya, karena berendam selama itu bisa menurunkan suhu tubuhmu sampai berbahaya. Jangan mencoba air dingin sendirian, dan tanyakan dulu kepada dokter kalau kamu punya penyakit jantung atau tekanan darah tinggi.
 3. **Asupan Tirosin:** Konsumsi makanan kaya asam amino tirosin (seperti telur, daging tanpa lemak, dan kacang-kacangan) sebagai bahan baku pembuat dopamin.
 4. **Menghindari Stimulasi Berlebih:** Membatasi penggunaan "dopamin murah" (junk food, pornografi, judi, scrolling tanpa henti) agar reseptor dopamin tetap sensitif.
 
@@ -58670,6 +59865,8 @@ Kondisi ini dikenal sebagai **Anhedonia ringan**, suatu keadaan ketika spektrum 
 
 > **Catatan Penting:** Pada tahap ini, seseorang sering kali melakukan aktivitas berdopamin tinggi hanya untuk merasa "normal" atau sekadar menghindari perasaan hampa. Mengejar rasa senang (*high*) sudah tidak lagi menjadi alasannya.
 
+Kalau rasa datar atau hilang minat ini bertahan lebih dari dua minggu, temui dokter atau psikolog, karena itu juga bisa menjadi tanda depresi. Kalau muncul pikiran untuk mengakhiri hidup, jangan sendirian dan segera ke IGD rumah sakit terdekat.
+
 ---
 
 ### 5. Fenomena "Binge-Watching"
@@ -58787,6 +59984,8 @@ Memahami perbedaan ini adalah kunci untuk mendapatkan kembali kendali atas peril
 
 4. **Lakukan Interupsi Pola (*Pattern Interrupt*)**  
    Gunakan jeda fisik. Jika terjebak dalam siklus terus membuka aplikasi, letakkan ponsel di ruangan lain dan berjalan kaki selama 2 menit. Perubahan lingkungan fisik dapat membantu menurunkan intensitas aktivitas di *Nucleus Accumbens*.
+
+Kalau yang ingin kamu hentikan adalah alkohol, obat penenang, atau narkotika, jangan berhenti mendadak sendirian, karena putus zat bisa berbahaya bagi tubuh. Temui dokter dulu, dan mintalah bantuan psikolog atau psikiater juga kalau judi atau kebiasaan lain tetap sulit kamu hentikan.
 
 ---
 
@@ -58999,9 +60198,11 @@ Mari kita lihat bagaimana prinsip ini diterapkan dalam berbagai skenario kehidup
 
 | Skenario | Kesenangan Instan (Limbik) | Kepuasan Tertunda (PFC) | Hasil Jangka Panjang |
 | --- | --- | --- | --- |
-| **Keuangan** | Belanja barang mewah saat diskon. | Menabung & investasi saham/reksadana. | Kebebasan finansial & ketenangan di hari tua. |
+| **Keuangan** | Belanja barang mewah saat diskon. | Menabung & investasi saham/reksadana. | Peluang kebebasan finansial & ketenangan di hari tua. |
 | **Kesehatan** | Tidur larut malam menonton serial. | Tidur tepat waktu & bangun pagi untuk olahraga. | Energi tinggi, fokus tajam, dan umur panjang. |
 | **Karier/Studi** | Menunda tugas dengan *scrolling* TikTok. | Mengerjakan tugas tersulit di pagi hari. | Reputasi profesional & penguasaan *skill* baru. |
+
+Pada baris keuangan, menunggu lebih lama tidak menjamin untung. Nilai saham dan reksa dana bisa naik dan bisa turun, jadi pelajari risikonya sebelum menaruh uang di sana.
 
 ## Hadiah Kecil di Tengah Jalan
 
@@ -59098,10 +60299,10 @@ Sebaliknya, paparan cahaya terang (terutama cahaya biru dari layar HP atau lampu
 
 Bagaimana kita menerapkan sains ini dalam kehidupan sehari-hari? Berikut adalah rutinitas yang dirancang untuk memaksimalkan sistem dopamin kamu secara alami:
 
-1. **The Morning Sun:** Dalam 30 menit setelah bangun tidur, keluar dari rumah tanpa kacamata hitam (lensa kontak atau kacamata biasa diperbolehkan). Biarkan cahaya matahari mengenai mata kamu selama 10–20 menit. Ini adalah pemicu dopamin alami yang tersedia secara gratis.
+1. **The Morning Sun:** Dalam 30 menit setelah bangun tidur, keluar dari rumah tanpa kacamata hitam (lensa kontak atau kacamata biasa diperbolehkan). Biarkan cahaya matahari mengenai mata kamu selama 10–20 menit. Ini adalah pemicu dopamin alami yang tersedia secara gratis. Jangan menatap matahari secara langsung karena bisa merusak mata; cukup berada di tempat terbuka yang terang. Kalau kamu punya penyakit mata atau minum obat yang membuatmu peka cahaya, tanyakan dulu kepada dokter.
 2. **High-Tyrosine Breakfast:** Mulailah hari dengan sarapan tinggi protein (seperti telur atau *protein shake*) daripada sarapan tinggi gula (sereal atau roti manis) untuk memastikan bahan baku dopamin tersedia sejak pagi.
 3. **The "No-Screen" Buffer:** Matikan atau redupkan lampu di rumah kamu 1 jam sebelum tidur. Hindari layar HP atau gunakan filter cahaya biru jika terpaksa. Ini melindungi sensitivitas reseptor dopamin kamu untuk keesokan harinya.
-4. **Hidrasi & Garam:** Dopamin membutuhkan lingkungan elektrolit yang stabil. Dehidrasi ringan sering kali disalahartikan sebagai kekurangan motivasi atau kelelahan mental.
+4. **Hidrasi:** Minumlah air secukupnya sepanjang hari. Dehidrasi ringan sering kali disalahartikan sebagai kekurangan motivasi atau kelelahan mental.
 
 ## Perbandingan Dua Pagi
 
@@ -59127,7 +60328,7 @@ Kamu sudah mempelajari cara kerja dopamin, bagaimana sistem *reward* bisa "rusak
 
 Jawabannya adalah **tidak**.
 
-Alasannya adalah **neuroplastisitas**, kemampuan otak manusia untuk berubah, beradaptasi, dan menyusun ulang dirinya sendiri sebagai respons terhadap pengalaman, perilaku, dan lingkungan. Bab penutup ini menunjukkan bahwa kamu bisa ikut membentuk otakmu sendiri.
+Alasannya adalah **[neuroplastisitas](/books/neuroplastisitas-dalam-belajar/)**, kemampuan otak manusia untuk berubah, beradaptasi, dan menyusun ulang dirinya sendiri sebagai respons terhadap pengalaman, perilaku, dan lingkungan. Bab penutup ini menunjukkan bahwa kamu bisa ikut membentuk otakmu sendiri.
 
 ### Apa Itu Neuroplastisitas?
 
@@ -59177,7 +60378,7 @@ Berikut adalah langkah-langkah untuk melatih ulang otak kamu menggunakan prinsip
 
 #### 1. Kesadaran akan *The Peak of Discomfort*
 
-Saat kamu mencoba membangun kebiasaan baru (misalnya membaca buku alih-alih bermain HP), otak kamu akan merasa tidak nyaman. Ini adalah tanda bahwa otak sedang mencoba memaksa kamu kembali ke jalur saraf yang lama (jalur dopamin murah).
+Saat kamu mencoba [membangun kebiasaan](/books/kenapa-kebiasaan-susah-diubah/) baru (misalnya membaca buku alih-alih bermain HP), otak kamu akan merasa tidak nyaman. Ini adalah tanda bahwa otak sedang mencoba memaksa kamu kembali ke jalur saraf yang lama (jalur dopamin murah).
 
 > **Penting:** Rasa tidak nyaman adalah tanda bahwa neuroplastisitas sedang terjadi. Kamu sedang "mencangkul" jalan baru di otak kamu.
 
@@ -59291,8 +60492,8 @@ Keysers, C., & Gazzola, V. (2014). Hebbian learning and predictive mirror neuron
 Mischel, W., Shoda, Y., & Rodriguez, M. I. (1989). Delay of gratification in children. *Science*, *244*(4907), 933–938. [https://doi.org/10.1126/science.2658056](https://doi.org/10.1126/science.2658056)
 
 Shatz, C. J. (1992). The developing brain. *Scientific American*, *267*(3), 60–67. [https://doi.org/10.1038/scientificamerican0992-60](https://doi.org/10.1038/scientificamerican0992-60)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -59434,7 +60635,7 @@ Pembelajaran mikro adalah sebuah desain instruksional yang sengaja diperkecil sk
 Dalam kelas normal, kamu mungkin menghadapi 30 hingga 40 siswa dengan berbagai karakter. Dalam *microteaching*, jumlah ini dipangkas secara drastis.
 
 - **Skala:** Biasanya hanya terdiri dari **5 hingga 10 orang** siswa (sering kali diperankan oleh teman sejawat atau *peer teaching*).
-- **Tujuan:** Mengurangi beban pengelolaan kelas (*classroom management*). Dengan jumlah siswa yang sedikit, kamu bisa mencurahkan perhatian pada cara kamu mengajar karena beban menertibkan kelas ikut mengecil.
+- **Tujuan:** Mengurangi beban [pengelolaan kelas](/books/strategi-manajemen-kelas-proaktif/) (*classroom management*). Dengan jumlah siswa yang sedikit, kamu bisa mencurahkan perhatian pada cara kamu mengajar karena beban menertibkan kelas ikut mengecil.
 
 #### B. Pembatasan Durasi Waktu
 
@@ -60126,7 +61327,8 @@ Gunakan format nama yang konsisten seperti `TANGGAL_NAMA_KDM_SESI.mp4` agar file
 
 Penting untuk diingat bahwa rekaman video melibatkan privasi orang lain (siswa model atau rekan).
 
-- **Izin (Consent):** Pastikan semua orang yang terekam memberikan izin bahwa video ini hanya untuk kepentingan akademik.
+- **Izin (Consent):** Pastikan semua orang yang terekam memberikan izin bahwa video ini hanya untuk kepentingan akademik. Kalau siswa modelnya belum berusia 18 tahun, mintalah izin orang tua atau walinya juga, seperti diwajibkan Pasal 25 UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.
+- **Izin Tampil di Ruang Publik:** Izin untuk kepentingan akademik belum mencakup website, LinkedIn, atau media sosial. Kalau kamu ingin memasang rekamannya di sana, mintalah izin terpisah.
 - **Penyimpanan Aman:** Gunakan layanan *cloud storage* (seperti Google Drive atau OneDrive) dengan akses terbatas (Private/Restricted) untuk mencegah kebocoran data.
 
 ## Ringkasan Persiapan (Checklist)
@@ -60240,7 +61442,7 @@ Pengamat yang baik bersikap jujur tanpa menjadi kritikus yang kejam, dan ia tida
 
 - **Fokus pada Indikator:** Jangan menilai kepribadian, nilailah perilaku mengajar yang tampak.
 - **Catat Waktu:** Menghubungkan kejadian dengan durasi (misalnya "Guru berbicara sendiri selama 5 menit tanpa interaksi") efektif untuk refleksi.
-- **Hindari "Halo Effect":** Jangan memberikan nilai tinggi pada semua aspek hanya karena guru tersebut sangat menguasai materi, padahal manajemen kelasnya buruk.
+- **Hindari "[Halo Effect](/books/bias-kognitif/)":** Jangan memberikan nilai tinggi pada semua aspek hanya karena guru tersebut sangat menguasai materi, padahal manajemen kelasnya buruk.
 
 > **Pesan Penting:** Instrumen observasi adalah alat bantu pertumbuhan. Data yang jujur dan akurat membantu rekan sejawat kamu menjadi pendidik yang lebih baik.
 
@@ -60586,7 +61788,7 @@ Bagaimana evaluasi akhir ini berguna di dunia nyata? Selain memenuhi syarat kelu
 
 ### Skenario Penggunaan Portofolio
 
-- **Rekrutmen Guru**: Saat melamar di sekolah berkualitas, membawa portofolio digital (seperti website pribadi atau LinkedIn yang tertaut hasil microteaching) akan memberi nilai plus dibandingkan kandidat yang hanya membawa ijazah.
+- **Rekrutmen Guru**: Saat melamar di sekolah berkualitas, membawa portofolio digital (seperti website pribadi atau LinkedIn yang tertaut hasil microteaching) akan memberi nilai plus dibandingkan kandidat yang hanya membawa ijazah. Sebelum memasang rekaman yang menampilkan orang lain di sana, mintalah izin khusus dari mereka, dan dari orang tua atau wali kalau yang terekam belum berusia 18 tahun. Tanpa izin itu, tampilkan RPP, media, dan refleksimu saja.
 - **Sertifikasi Pendidik**: Dokumentasi sistematis sejak masa kuliah memudahkan kamu saat harus menempuh Pendidikan Profesi Guru (PPG) atau kenaikan pangkat di masa depan.
 - **Komunitas Praktisi**: Kamu bisa membagikan RPP dan media yang telah "teruji" di laboratorium microteaching kepada rekan sejawat sebagai bahan kolaborasi.
 
@@ -60640,8 +61842,8 @@ Berikut adalah daftar literatur ilmiah, buku teks utama, dan artikel jurnal bere
 ### Sumber Daring
 
 * Blanchard, K. (2022, 8 Maret). I''ve always said "Feedback is the Breakfast of Champions," a quote from my friend Rick Tate [Unggahan LinkedIn]. [https://www.linkedin.com/posts/kenblanchard1_ive-always-said-feedback-is-the-breakfast-activity-6907015178240577536-VIuJ](https://www.linkedin.com/posts/kenblanchard1_ive-always-said-feedback-is-the-breakfast-activity-6907015178240577536-VIuJ)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -60658,8 +61860,8 @@ VALUES (
   'published',
   'Pendidikan',
   '',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -60942,7 +62144,7 @@ Hidup di luar gim juga berjalan dari panen ke panen, entah gaji bulanan, honor p
 
 Federal Reserve bertanya kepada orang dewasa di Amerika Serikat bagaimana mereka akan menutup pengeluaran darurat sebesar 400 dolar AS yang muncul tiba-tiba. Dalam laporan SHED yang dirilis tahun 2025 (survei tahun 2024), 63 persen menjawab dengan uang tunai atau yang setara, sama seperti tahun sebelumnya. Itu jawaban atas situasi andaian di negara lain, jadi angkanya tidak bisa dipindahkan begitu saja ke sini. Lebih dari sepertiga responden tidak memilih jawaban itu, dan bagian inilah yang terasa dekat.
 
-Seberapa tebal bantalan yang wajar? Sebuah artikel KPKNL Lahat di situs DJKN Kemenkeu menyarankan orang dengan penghasilan tetap menyiapkan dana darurat paling sedikit tiga bulan pengeluaran, ditambah asuransi dasar, sebelum mulai berinvestasi. Tiga bulan itu baru batas bawahnya.
+Seberapa tebal bantalan yang wajar? Sebuah artikel KPKNL Lahat di situs DJKN Kemenkeu menyarankan orang dengan penghasilan tetap menyiapkan [dana darurat](/books/literasi-keuangan/) paling sedikit tiga bulan pengeluaran, ditambah asuransi dasar, sebelum mulai berinvestasi. Tiga bulan itu baru batas bawahnya.
 
 Cara mengumpulkannya bisa meniru pagi di Mother''s Hill, sedikit demi sedikit dan diulang setiap hari. Pemasukan sampingan yang kecil tidak menggantikan gaji, sama seperti Truffle tidak menggantikan ladang. Namun, kalau terus disisihkan, ia bisa menjadi bantalan yang membuatmu tidak panik ketika panen besar belum tiba.
 
@@ -61091,7 +62293,7 @@ Setelah badai reda, pulihkan keadaannya dengan merawat hewan sebaik-baiknya samp
 
 ### Kembali Setelah Hari yang Bolong
 
-Berapa lama kebiasaan kecil terasa otomatis? Lally dan rekan-rekannya (2010) meminta relawan, kebanyakan mahasiswa pascasarjana, memilih satu kebiasaan makan, minum, atau olahraga, menjalankannya setiap hari setelah pemicu tertentu selama 84 hari, lalu menilai sendiri seberapa otomatis rasanya. Pada 39 peserta yang kurvanya cocok, median waktu yang diperkirakan model untuk mencapai 95 persen dari batas otomatisasi masing-masing adalah 66 hari, dengan rentang 18 sampai 254. Angka 66 itu hanya nilai tengah. Ada peserta yang jauh lebih cepat, ada pula yang jauh lebih lama.
+[Berapa lama kebiasaan kecil terasa otomatis?](/books/kenapa-kebiasaan-susah-diubah/) Lally dan rekan-rekannya (2010) meminta relawan, kebanyakan mahasiswa pascasarjana, memilih satu kebiasaan makan, minum, atau olahraga, menjalankannya setiap hari setelah pemicu tertentu selama 84 hari, lalu menilai sendiri seberapa otomatis rasanya. Pada 39 peserta yang kurvanya cocok, median waktu yang diperkirakan model untuk mencapai 95 persen dari batas otomatisasi masing-masing adalah 66 hari, dengan rentang 18 sampai 254. Angka 66 itu hanya nilai tengah. Ada peserta yang jauh lebih cepat, ada pula yang jauh lebih lama.
 
 Temuan yang paling melegakan menyangkut hari yang bolong. Melewatkan satu kesempatan tidak mengganggu pembentukan kebiasaan secara berarti, walau datanya berupa penilaian diri dan yang diamati baru satu hari terlewat. Kandang setelah badai bekerja dengan cara yang sama. Rasa sayang turun, lalu kembali naik karena kamu datang lagi dengan sikat di tangan.
 
@@ -61197,7 +62399,7 @@ May tinggal bersama kakeknya, Barley, di Yodel Ranch. Ibunya pernah pergi, kemba
 
 Suatu hari Barley datang ke ladangmu membawa kabar bahwa May kabur dari rumah. Dorongan pertamamu mungkin langsung berlari mencarinya, padahal May baru bisa ditemukan sore hari. Jadi kerjakan dulu tugas harianmu. Pukul 18.00, ia berdiri di dermaga, menatap ke kejauhan. Ajak ia bicara, dan ia mau pulang. Menemukannya membuat Barley, Wali Kota Thomas, Zack, dan May sendiri lebih dekat denganmu.
 
-Dalam cerita ini, waktu sama pentingnya dengan niat baik. Datang terlalu pagi, dan kamu tidak akan menemukannya.
+Dalam cerita ini, waktu sama pentingnya dengan niat baik. Datang terlalu pagi, dan kamu tidak akan menemukannya. Urutan ini hanya berlaku di gim. Di dunia nyata, anak yang hilang harus dicari saat itu juga, dan orang sekitar serta pihak berwajib perlu segera diberi tahu.
 
 ### Jagung Pertama untuk Kai
 
@@ -61366,7 +62568,7 @@ Aturan itu sebaiknya ditetapkan di luar, karena perkiraan tentang kemampuan send
 
 Menambang di HM BTN adalah kerja yang sabar. Satu-satunya alatnya cangkul, yang menggali satu petak setiap kali, bahkan setelah ditingkatkan. Kebanyakan yang muncul juga hanya bijih murah yang boleh langsung dibuang. Kamu mengayun, membuang, mengayun lagi, sambil berharap petak berikutnya menyimpan sesuatu yang berkilau.
 
-Dari situ godaan berikutnya tumbuh. Tenaga sudah banyak terpakai, beberapa lantai sudah dilewati, dan berhenti terasa seperti membuang semuanya. Arkes dan Blumer (1985) menyebut dorongan ini efek *sunk cost*, yaitu kecenderungan meneruskan usaha karena uang, tenaga, atau waktu sudah telanjur ditanamkan. Dalam studi lapangan mereka, pemegang tiket langganan teater yang membayar lebih mahal ternyata lebih sering datang menonton, dan para penulis mengaitkannya dengan keinginan agar tidak terlihat boros.
+Dari situ godaan berikutnya tumbuh. Tenaga sudah banyak terpakai, beberapa lantai sudah dilewati, dan berhenti terasa seperti membuang semuanya. Arkes dan Blumer (1985) menyebut dorongan ini efek [*sunk cost*](/books/bias-kognitif/), yaitu kecenderungan meneruskan usaha karena uang, tenaga, atau waktu sudah telanjur ditanamkan. Dalam studi lapangan mereka, pemegang tiket langganan teater yang membayar lebih mahal ternyata lebih sering datang menonton, dan para penulis mengaitkannya dengan keinginan agar tidak terlihat boros.
 
 Kedua studi itu tidak meneliti tambang ataupun pilihan yang tidak bisa diulang; menyandingkannya dengan lubang satu arah adalah analogi buku ini. Meski begitu, pelajarannya masih terpakai. Lantai yang sudah kamu lewati tetap di atas sana, apa pun keputusanmu sekarang. Yang layak ditimbang hanyalah lantai berikutnya. Masih adakah tenaga? Masih adakah ruang di keranjang?
 
@@ -61444,8 +62646,8 @@ Whillans, A. V., Dunn, E. W., Smeets, P., Bekkers, R., & Norton, M. I. (2017). B
 Wikipedia. (t.t.). *Harvest Moon: Back to Nature*. Wikipedia. [https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature](https://en.wikipedia.org/wiki/Harvest_Moon:_Back_to_Nature)
 
 World Health Organization. (2021, 17 Mei). *Long working hours increasing deaths from heart disease and stroke: WHO, ILO* [Siaran pers]. [https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo](https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -61651,11 +62853,13 @@ Kanalis semisirkularis terdiri atas tiga saluran berbentuk setengah lingkaran ya
 
 Ketiga saluran tersebut adalah:
 
-1. **Kanalis Anterior (Superior):** Mendeteksi gerakan seperti mengangguk ("Ya").
-2. **Kanalis Posterior:** Mendeteksi gerakan memiringkan kepala ke arah bahu.
+1. **Kanalis Anterior (Superior):** Paling peka saat kepala bergerak menunduk, seperti pada awal anggukan ("Ya").
+2. **Kanalis Posterior:** Paling peka saat kepala bergerak mendongak.
 3. **Kanalis Horizontal (Lateral):** Mendeteksi gerakan menggelengkan kepala ("Tidak").
 
-> **Analogi:** Bayangkan terdapat tiga buah *hula hoop* kecil yang diletakkan di dalam kepala. Satu berdiri tegak menghadap depan, satu berdiri tegak menghadap samping, dan satu lagi tidur mendatar. Ke mana pun kepala berputar, setidaknya satu dari lingkaran ini akan merasakan gerakannya.
+Saat kepala dimiringkan ke arah bahu, kanalis anterior dan posterior di sisi bahu itu aktif bersama.
+
+> **Analogi:** Bayangkan terdapat tiga buah *hula hoop* kecil yang diletakkan di dalam kepala. Dua berdiri tegak menghadap serong ke arah yang berbeda, dan satu lagi tidur mendatar. Ke mana pun kepala berputar, setidaknya satu dari lingkaran ini akan merasakan gerakannya.
 
 ### 2. Ampula dan Kupula
 
@@ -62471,7 +63675,7 @@ flowchart TD
 
 Pernahkah terbayangkan apa yang terjadi jika salah satu "sensor keseimbangan" di telinga dalam tiba-tiba berhenti mengirimkan sinyal? Dunia akan terasa berputar (vertigo), mual melanda, dan berdiri tegak terasa mustahil. Namun, dalam beberapa minggu, sebagian besar orang dapat kembali berjalan normal.
 
-Organ yang rusak itu tidak sembuh dengan sendirinya. Kemampuan pulih ini datang dari otak kita yang melakukan **reprogramming**. Inilah yang kita sebut sebagai **Kompensasi Vestibular**, sebuah wujud dari **Neuroplastisitas**.
+Organ yang rusak itu tidak sembuh dengan sendirinya. Kemampuan pulih ini datang dari otak kita yang melakukan **reprogramming**. Inilah yang kita sebut sebagai **Kompensasi Vestibular**, sebuah wujud dari **[Neuroplastisitas](/books/neuroplastisitas-dalam-belajar/)**.
 
 ### 1. Apa Itu Kompensasi Vestibular?
 
@@ -62567,6 +63771,8 @@ Tidak semua orang pulih dengan kecepatan yang sama. Beberapa faktor kuncinya ada
 
 *Pertanyaan reflektif: Ketika terjadi gangguan keseimbangan, mana yang lebih optimal, beristirahat total atau mencoba melakukan gerakan-gerakan ringan yang terarah? Mengapa?*
 
+Kalau kamu sendiri sedang mengalami gangguan keseimbangan, lakukan latihan gerak dengan arahan dokter atau fisioterapis dan di tempat yang aman supaya kamu tidak jatuh. Jangan menghentikan obat dari dokter sebelum membicarakannya dengan dokter itu.
+
 > **Kesimpulan:** Neuroplastisitas adalah bukti bahwa otak kita lentur dan bisa berubah. Dalam sistem vestibular, otak bertindak sebagai insinyur yang mampu membangun kembali fondasi keseimbangan, memastikan bahwa meskipun salah satu sensor mengalami gangguan, keseimbangan tetap dapat dipertahankan untuk menavigasi lingkungan sekitar dengan stabil.
 
 
@@ -62593,6 +63799,8 @@ Pada kondisi patologis, terjadi **asimetri tonik**:
 - **Hasilnya:** Otak menafsirkan perbedaan sinyal ini sebagai rotasi kepala yang hebat.
 
 > **Analogi:** Kondisi ini serupa dengan mengendarai mobil saat roda kiri berputar lebih cepat dibandingkan roda kanan; meskipun kemudi dipegang lurus, kendaraan akan tetap membelok dengan sendirinya.
+
+Kalau pusing berputar muncul mendadak bersama wajah mencong, bicara pelo, lengan atau kaki lemah, pandangan ganda, sulit berdiri, atau sakit kepala hebat, segera ke IGD rumah sakit terdekat karena itu bisa menjadi tanda stroke. Pendengaran yang turun mendadak pun perlu diperiksa dokter hari itu juga.
 
 ### 2. Benign Paroxysmal Positional Vertigo (BPPV)
 
@@ -62637,7 +63845,7 @@ Pemahaman mendalam mengenai patofisiologi BPPV memungkinkan klinisi melakukan ko
 
 **Manuver Epley** adalah serangkaian reposisi kepala yang dirancang secara anatomis untuk mengarahkan partikel kristal $\text{CaCO}_3$ keluar dari kanalis semisirkularis posterior menuju utrikulus, tempat fisiologis asalnya.
 
-**Skenario Klinis:** Seorang pasien datang dengan keluhan pusing berputar hebat setiap kali menoleh ke kanan saat berbaring. Klinisi melakukan tes **Dix-Hallpike** dan mengidentifikasi adanya **nistagmus** (osilasi ritmik bola mata) yang terpicu oleh posisi tersebut. Mengetahui etiologi mekanis pelepasan otoconia, klinisi segera melaksanakan manuver Epley. Dalam waktu sekitar 10 menit, gejala pasien membaik tanpa memerlukan intervensi farmakologis. Kasus ini menggambarkan bagaimana pemahaman neurobiologi sistem vestibular secara langsung meningkatkan kualitas hidup pasien.
+**Skenario Klinis:** Seorang pasien datang dengan keluhan pusing berputar hebat setiap kali menoleh ke kanan saat berbaring. Klinisi melakukan tes **Dix-Hallpike** dan mengidentifikasi adanya **nistagmus** (osilasi ritmik bola mata) yang terpicu oleh posisi tersebut. Mengetahui etiologi mekanis pelepasan otoconia, klinisi segera melaksanakan manuver Epley. Dalam waktu sekitar 10 menit, gejala pasien membaik tanpa memerlukan intervensi farmakologis. Kasus ini menggambarkan bagaimana pemahaman neurobiologi sistem vestibular secara langsung meningkatkan kualitas hidup pasien. Jangan mencoba manuver ini sendiri sebelum dokter memeriksa penyebab pusingmu.
 
 ### Dari Mekanisme ke Diagnosis
 
@@ -62688,8 +63896,8 @@ Daftar pustaka berikut memuat buku teks seminal, monograf ilmiah, dan artikel ju
 16. Lopez, C., & Blanke, O. (2011). [The thalamocortical vestibular system in animals and humans](https://doi.org/10.1016/j.brainresrev.2010.12.002). *Brain Research Reviews*, 67(1-2), 119–146. https://doi.org/10.1016/j.brainresrev.2010.12.002
 
 17. Straka, H., Vibert, N., Vidal, P. P., Moore, L. E., & Dutia, M. B. (2005). [Intrinsic membrane properties of vertebrate vestibular neurons: function, development and plasticity](https://doi.org/10.1016/j.pneurobio.2005.10.002). *Progress in Neurobiology*, 76(6), 349–392. https://doi.org/10.1016/j.pneurobio.2005.10.002',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -62717,7 +63925,7 @@ Sering kali, orang salah mengira bahwa "berpikir kritis" berarti "suka mengkriti
 
 Berpikir kritis adalah proses intelektual yang aktif dan disiplin untuk mengonseptualisasikan, menerapkan, menganalisis, menyintesis, serta mengevaluasi informasi. Informasi ini bisa diperoleh dari pengamatan, pengalaman, refleksi, penalaran, atau komunikasi, yang kemudian menjadi panduan untuk menentukan keyakinan dan tindakan.
 
-> **Esensi:** Berpikir kritis adalah kegiatan "berpikir tentang cara kita berpikir" (*metakognisi*). Tujuannya adalah memperbaiki kualitas pemikiran agar lebih jernih, akurat, dan berlandaskan bukti.
+> **Esensi:** Berpikir kritis adalah kegiatan "berpikir tentang cara kita berpikir" (*[metakognisi](/books/metakognisi/)*). Tujuannya adalah memperbaiki kualitas pemikiran agar lebih jernih, akurat, dan berlandaskan bukti.
 
 ### Ayakan Penambang Emas
 
@@ -62730,7 +63938,7 @@ Bayangkan pikiran kamu adalah seorang penambang emas. Setiap hari, arus informas
 
 Dahulu, tantangan utama kita adalah mencari **akses** informasi. Sekarang, tantangannya justru **kelebihan** informasi (*information overload*). Berikut beberapa alasan mengapa kemampuan ini penting bagi kita sekarang:
 
-1. **Menyaring Berita Palsu:** Di era pasca-kebenaran (*post-truth*), emosi sering kali mengalahkan fakta. Berpikir kritis membantu kita mengenali manipulasi emosional dalam hoaks.
+1. **Menyaring Berita Palsu:** Di era pasca-kebenaran (*post-truth*), emosi sering kali mengalahkan fakta. Berpikir kritis membantu kita mengenali [manipulasi emosional dalam hoaks](/books/kenapa-kita-gampang-percaya-hoax/).
 2. **Kemandirian Berpikir:** Tanpa berpikir kritis, kita hanya menjadi pemantul opini orang lain. Kemampuan ini melatih kita untuk membentuk sudut pandang yang mandiri.
 3. **Keputusan yang Lebih Bijak:** Baik dalam memilih karier, investasi, atau keputusan harian lainnya, berpikir kritis meminimalkan keputusan impulsif yang memicu penyesalan.
 4. **Kebutuhan Dunia Modern:** Mesin dan algoritma bisa melakukan tugas rutin, tetapi kemampuan menganalisis masalah rumit serta merumuskan solusi kreatif tetap menjadi keunggulan manusia.
@@ -63137,7 +64345,7 @@ Gejala seperti ini disebut **bias kognitif**. Jika *logical fallacies* (sesat pi
 
 ### Apa Itu Bias Kognitif?
 
-**Bias kognitif** adalah kecenderungan psikologis yang menyebabkan penyimpangan dalam pertimbangan dan pengambilan keputusan. Bias ini bisa muncul dari jalan pintas mental (*heuristik*) yang digunakan otak untuk memproses informasi dengan cepat.
+**[Bias kognitif](/books/bias-kognitif/)** adalah kecenderungan psikologis yang menyebabkan penyimpangan dalam pertimbangan dan pengambilan keputusan. Bias ini bisa muncul dari jalan pintas mental (*heuristik*) yang digunakan otak untuk memproses informasi dengan cepat.
 
 > **Ilusi Optik Mental** Bayangkan bias kognitif seperti ilusi optik. Meskipun matamu melihat dua garis memiliki panjang yang berbeda, penggaris membuktikan keduanya sama. Bias kognitif bekerja dengan cara yang sama. Meskipun logika berkata A, "perasaan" atau insting kita bersikeras memilih B.
 
@@ -63484,7 +64692,7 @@ Salah satu teknik paling umum dalam retorika adalah mengubah label suatu peristi
 
 ### A. Eufemisme (Penghalusan)
 
-Eufemisme adalah penggunaan kata-kata yang lebih halus atau kurang ofensif untuk menggantikan kata yang dianggap kasar, menakutkan, atau tidak menyenangkan.
+[Eufemisme](/books/pejorasi-dan-ameliorasi/) adalah penggunaan kata-kata yang lebih halus atau kurang ofensif untuk menggantikan kata yang dianggap kasar, menakutkan, atau tidak menyenangkan.
 
 - **Tujuan:** Mengurangi resistensi emosional atau menyembunyikan fakta yang pahit.
 - **Contoh:**
@@ -63621,7 +64829,7 @@ Pada tahap ini, tujuannya adalah memproduksi gagasan sebanyak-banyaknya terlebih
 
 ### 4. Memilih Solusi yang Paling Rasional
 
-Setelah memiliki daftar alternatif, saatnya menggunakan cara berpikir konvergen. Kita memerlukan kriteria yang objektif untuk memilih. Salah satu alatnya adalah **Matriks Keputusan (Decision Matrix)**.
+Setelah memiliki daftar alternatif, saatnya menggunakan cara berpikir konvergen. Kita memerlukan kriteria yang objektif untuk memilih. Salah satu alatnya adalah **[Matriks Keputusan (Decision Matrix)](/books/matriks-keputusan-decision-matrix/)**.
 
 Misalkan kamu harus memilih antara 2 solusi perangkat lunak (A dan B) dengan kriteria biaya, kemudahan penggunaan, dan fitur.
 
@@ -63816,7 +65024,7 @@ Sebelum kita menyaring informasi, kita harus tahu apa yang sedang kita hadapi. T
 
 ## 2. Algoritma dan Arsitektur Pilihan
 
-Media sosial dikembangkan agar kamu **bertahan lama di aplikasi**. Inilah yang disebut dengan *Attention Economy* (Ekonomi Perhatian).
+Media sosial dikembangkan agar kamu **bertahan lama di aplikasi**. Inilah yang disebut dengan [*Attention Economy*](/books/digital-minimalisme/) (Ekonomi Perhatian).
 
 ### Ruang Gema (Echo Chambers)
 
@@ -63907,8 +65115,8 @@ Berikut adalah daftar referensi ilmiah dan buku rujukan yang digunakan untuk men
 
 *   Vartiak, L., Jaseckova, G., & Konvit, M. (2023). Logic as a tool for developing critical thinking. *Rupkatha Journal on Interdisciplinary Studies in Humanities, 15*(2), 1-12. [https://doi.org/10.21659/rupkatha.v15n2.15](https://doi.org/10.21659/rupkatha.v15n2.15)
 *   Wechsler, S. M., Saiz, C., Rivas, S. F., Vendramini, C. M. M., Almeida, L. S., Mundim, M. C., & Franco, A. (2018). Creative and critical thinking: Independent or overlapping components? *Thinking Skills and Creativity, 27*, 114-122. [https://doi.org/10.1016/j.tsc.2017.12.003](https://doi.org/10.1016/j.tsc.2017.12.003)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -63934,7 +65142,7 @@ Kata-kata dalam formulasi hukum, pemberitaan kriminal di media massa, dan argume
 
 ## Apa itu Analisis Wacana Kritis (AWK)?
 
-Secara konseptual, AWK adalah pendekatan interdisipliner yang mempelajari cara kekuasaan sosial, dominasi, dan ketimpangan diproduksi, direproduksi, serta dilawan melalui teks dan ucapan dalam konteks sosial maupun politik.
+Secara konseptual, AWK adalah [pendekatan interdisipliner](/books/pembelajaran-multidisiplin/) yang mempelajari cara kekuasaan sosial, dominasi, dan ketimpangan diproduksi, direproduksi, serta dilawan melalui teks dan ucapan dalam konteks sosial maupun politik.
 
 > **Analogi Kaca Pembesar dan Filter Warna**
 > 
@@ -64768,6 +65976,8 @@ Mari melihat bagaimana manipulasi bahasa terjadi dalam skenario persidangan keke
 2. **Metafora "Lampu Hijau":** Penggunaan metafora ini menyederhanakan interaksi manusia yang kompleks menjadi aturan lalu lintas yang mekanis, mengabaikan hak agensi korban.
 3. **Normalisasi:** Kata "wajar" digunakan untuk membangun ideologi bahwa perilaku predator adalah reaksi biologis yang tidak terelakkan terhadap stimulus tertentu.
 
+Kalau kamu pernah mengalami kekerasan seksual, kesalahannya ada pada pelaku. Kamu tidak harus menghadapinya sendirian, jadi mintalah dukungan dari orang yang kamu percaya, pendamping korban, atau tenaga kesehatan.
+
 ---
 
 ### 5. Representasi Matematis dalam Kredibilitas Wacana
@@ -64886,7 +66096,7 @@ Dalam dokumen kebijakan, sering kali tindakan keras atau kegagalan sistem disama
 
 #### B. Penggunaan Eufemisme
 
-Eufemisme digunakan untuk memperhalus tindakan negara yang bersifat koersif (memaksa).
+[Eufemisme](/books/pejorasi-dan-ameliorasi/) digunakan untuk memperhalus tindakan negara yang bersifat koersif (memaksa).
 
 - **Contoh:** Istilah *"stabilisasi wilayah"* sering digunakan dalam dokumen kebijakan keamanan untuk menutupi praktik militerisme atau pengawasan ketat terhadap kelompok oposisi.
 
@@ -65138,12 +66348,12 @@ Pengadilan merupakan lembaga dengan wacana yang paling formal. Di ruang sidang, 
 
 #### Mekanisme Kekuasaan Wacana Sidang
 
-1. **Monopoli Interpretasi:** Hanya hakim dan jaksa yang memiliki hak otoritatif untuk menentukan interpretasi undang-undang. Keterangan terdakwa sering kali "diterjemahkan" ulang oleh penasihat hukum agar sesuai dengan format perundang-undangan, yang terkadang mengeliminasi konteks kemanusiaan yang sebenarnya.
+1. **Monopoli Interpretasi:** Penafsiran undang-undang di ruang sidang dikuasai oleh para ahli hukum. Jaksa mengajukan tafsirnya lewat dakwaan, penasihat hukum dapat membantahnya, lalu hakim memutuskan tafsir yang dipakai dalam perkara itu. Keterangan terdakwa sering kali "diterjemahkan" ulang oleh penasihat hukum agar sesuai dengan format perundang-undangan, yang terkadang mengeliminasi konteks kemanusiaan yang sebenarnya.
 2. **Ritual Komunikasi:** Aturan ketat mengenai tata cara dan alokasi waktu bicara memperkuat struktur hierarki. Pelanggaran terhadap tata cara wacana sidang dapat dikategorikan sebagai *Contempt of Court* (penghinaan terhadap pengadilan).
 3. **Spasialisasi dan Otoritas Bahasa:** Posisi fisik meja hakim yang lebih tinggi diperkuat oleh konstruksi bahasa yang otoritatif.
 
 **Aplikasi Dunia Nyata (Skenario Hukum):**  
-Dalam persidangan kasus pencurian kecil, Jaksa Penuntut Umum secara konsisten merujuk pada ketetapan Pasal 362 KUHP. Ketika terdakwa berusaha menjelaskan latar belakang ekonomi dan kelaparan yang dialaminya, penjelasan tersebut sering dihentikan karena dinilai "tidak relevan dengan unsur pidana." Dalam situasi ini, wacana formal hukum mengalahkan wacana kemanusiaan demi menjaga status quo hukum.
+Dalam persidangan kasus pencurian, Jaksa Penuntut Umum secara konsisten merujuk pada ketetapan Pasal 476 KUHP, yang menggantikan Pasal 362 KUHP lama sejak 2 Januari 2026. Ketika terdakwa berusaha menjelaskan latar belakang ekonomi dan kelaparan yang dialaminya, penjelasan tersebut sering dihentikan karena dinilai "tidak relevan dengan unsur pidana." Dalam situasi ini, wacana formal hukum mengalahkan wacana kemanusiaan demi menjaga status quo hukum.
 
 ### 4. Eufemisme dan Kontrol Total di Penjara
 
@@ -65471,6 +66681,8 @@ Sebagai latihan metode AWK, cermati potongan kutipan berita berikut:
 1. **Pilihan Kata (Diksi):** Penggunaan kata *"nekat"* memberikan konotasi negatif dan impulsif, seolah-olah seluruh sumber masalah berakar pada keputusan emosional individu korban.
 2. **Representasi Karakter:** Keterangan *"jarang bersosialisasi"* mengonstruksi stereotipe bahwa korban adalah sosok antisosial. Narasi ini secara halus merenggangkan kedekatan emosional pembaca sehingga menurunkan tingkat empati publik.
 3. **Penyembunyian Struktur Kekuasaan:** Teks tersebut tidak memberikan ruang kritik terhadap praktik bisnis pinjaman online (pinjol) yang berkarakteristik predatoris. Wacana secara sistematis melokalisasi masalah pada kegagalan psikologis individu, sementara ketimpangan regulasi ekonomi luput dari sorotan.
+
+Berita seperti ini bisa terasa berat. Kalau kamu sedang tertekan atau terpikir untuk mengakhiri hidup, segera ceritakan kepada orang yang kamu percaya, psikolog, atau dokter, dan datangi IGD rumah sakit terdekat dalam keadaan darurat.
 
 ---
 
@@ -65808,7 +67020,7 @@ Dalam kriminologi, penting untuk membedakan antara **ancaman nyata** dan sekadar
 
 Untuk menerapkan AWK di era digital, peneliti harus memperhatikan tiga elemen kunci:
 
-- **Arsitektur Platform:** Memahami bagaimana desain media sosial (seperti tombol *like* atau algoritma rekomendasi) memengaruhi cara pesan kriminalitas disampaikan.
+- **Arsitektur Platform:** Memahami bagaimana desain media sosial (seperti tombol *like* atau [algoritma rekomendasi](/books/memahami-algoritma-x-untuk-pembaca/)) memengaruhi cara pesan kriminalitas disampaikan.
 - **Aktor Non-Manusia:** Mengakui dan menganalisis peran *bot* serta kecerdasan buatan dalam memproduksi wacana.
 - **Resistensi Digital:** Mencari narasi tandingan dari kelompok-kelompok yang terpinggirkan melalui tagar atau gerakan bawah tanah digital.
 
@@ -65892,8 +67104,8 @@ Undang-Undang Republik Indonesia Nomor 1 Tahun 2023 tentang Kitab Undang-Undang 
 Undang-Undang Republik Indonesia Nomor 8 Tahun 1981 tentang Hukum Acara Pidana (KUHAP). Sekretariat Negara. [https://peraturan.bpk.go.id/Details/47229/uu-no-8-tahun-1981](https://peraturan.bpk.go.id/Details/47229/uu-no-8-tahun-1981)
 
 van Dijk, T. A. (n.d.). *Discourse studies*. Discourses.org. [https://www.discourses.org](https://www.discourses.org)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -65940,7 +67152,7 @@ Seorang manajer harus bisa menjawab *"Jika saya menaikkan harga produk saya sebe
 - Jika barang **inelastis**, perusahaan memiliki kekuatan pasar untuk menyesuaikan harga.
 ### 2. Kebijakan Publik dan Pajak
 Pemerintah menggunakan konsep elastisitas untuk menentukan barang mana yang akan dikenakan pajak tambahan (cukai).
-- **Kasus Rokok:** Pemerintah mengenakan pajak tinggi pada rokok karena rokok bersifat adiktif (inelastis). Meskipun harga naik karena pajak, orang masih akan membelinya, sehingga pendapatan negara dari pajak meningkat tanpa mematikan industri tersebut secara mendadak.
+- **Kasus Rokok:** Pemerintah mengenakan pajak tinggi pada rokok karena rokok bersifat adiktif (inelastis). Meskipun harga naik karena pajak, orang masih akan membelinya, sehingga pendapatan negara dari pajak meningkat tanpa mematikan industri tersebut secara mendadak. Inelastis berarti pembelian turun dengan persentase yang lebih kecil daripada kenaikan harganya, dan konsumsi rokok memang ikut berkurang. Dalam perkiraan WHO (2021) untuk negara berpendapatan rendah dan menengah, kenaikan harga 10% menurunkan konsumsi sekitar 5%.
 ### 3. Prediksi Keseimbangan Pasar
 Dalam mikroekonomi, kita mempelajari bagaimana pasar mencapai keseimbangan. Elastisitas membantu kita memprediksi seberapa besar pasar akan bereaksi setelah terjadi guncangan (seperti bencana alam atau perubahan teknologi).
 ## Garam dan Sereal di Rak Supermarket
@@ -66001,7 +67213,7 @@ Mari kita lihat bagaimana mekanisme ini bekerja dalam praktik nyata melalui sken
 ## Mengapa Memahami Mekanisme Ini Penting? (Aplikasi Praktis)
 Di luar ruang kuliah, elastisitas berguna bagi bisnis dan kebijakan publik:
 - **Bagi Perusahaan (Strategi Harga):** Jika produkmu elastis, **jangan** menaikkan harga sembarangan karena total pendapatanmu justru bisa turun drastis. Sebaliknya, diskon kecil bisa memicu lonjakan penjualan.
-- **Bagi Pemerintah (Kebijakan Pajak):** Pemerintah biasanya mengenakan pajak tinggi pada barang yang inelastis (seperti rokok atau alkohol). Mengapa? Karena meskipun harganya naik akibat pajak, orang akan tetap membelinya, sehingga penerimaan pajak negara stabil.
+- **Bagi Pemerintah (Kebijakan Pajak):** Pemerintah biasanya mengenakan pajak tinggi pada barang yang inelastis (seperti rokok atau alkohol). Mengapa? Karena meskipun harganya naik akibat pajak, orang akan tetap membelinya, sehingga penerimaan pajak negara stabil. Jumlah yang dibeli ikut turun, dengan persentase yang lebih kecil daripada kenaikan harganya.
 - **Bagi Pemasaran (Branding):** Tujuan utama dari *branding* dan iklan sebenarnya adalah untuk membuat permintaan produk menjadi **inelastis**. Loyalitas merek membuat konsumen kurang peka terhadap kenaikan harga karena mereka sudah setia pada produk tersebut.
 > **Insight Penutup:** Mekanisme elastisitas menghubungkan angka-angka ekonomi dengan perilaku manusia. Memahaminya berarti memahami seberapa jauh kita bisa mengubah harga sebelum jumlah penjualan berubah secara berarti.
 
@@ -66150,7 +67362,7 @@ Permintaan inelastis terjadi ketika persentase perubahan jumlah yang diminta **l
 - **Karakteristik:** Jika harga naik 10%, jumlah permintaan mungkin hanya turun 2% atau 5%.
 - **Representasi Grafis:** Kurva cenderung **curam**. Perubahan harga yang drastis hanya menyebabkan sedikit perubahan pada jumlah barang yang diminta.
 - **Contoh:** Barang kebutuhan pokok (beras, garam) atau kebutuhan mendesak (obat-obatan). Meskipun harga beras naik, orang tetap harus makan nasi.
-Sebagai contoh penerapan, pemerintah sering mengenakan pajak tinggi pada rokok atau bahan bakar karena barang-barang tersebut cenderung inelastis. Meskipun harga naik akibat pajak, konsumen terus membelinya.
+Sebagai contoh penerapan, pemerintah sering mengenakan pajak tinggi pada rokok atau bahan bakar karena barang-barang tersebut cenderung inelastis. Meskipun harga naik akibat pajak, banyak konsumen terus membelinya, dan jumlah pembelian turun dengan persentase yang lebih kecil daripada kenaikan harganya.
 ### 3. Permintaan Unitary / Elastisitas Satuan
 Ini adalah kondisi ketika persentase perubahan harga diikuti oleh persentase perubahan jumlah permintaan dalam proporsi yang **sama persis**.
 - **Karakteristik:** Harga naik 10%, permintaan turun tepat 10%.
@@ -66165,7 +67377,7 @@ Ini adalah kondisi ekstrem ketika perubahan harga **sama sekali tidak berpengaru
 Kondisi ekstrem lainnya ketika pada tingkat harga tertentu, konsumen bersedia membeli **berapa pun** jumlah barang. Namun, jika harga naik sedikit saja (hanya satu rupiah), permintaan akan langsung jatuh ke angka nol.
 - **Karakteristik:** Penjual dapat menjual semua barangnya pada harga pasar, tetapi tidak ada yang mau membeli jika harga dinaikkan di atas harga tersebut.
 - **Representasi Grafis:** Kurva berbentuk **garis horizontal mendatar**.
-- **Contoh:** Barang dalam pasar persaingan sempurna, seperti hasil pertanian (gandum atau beras) di pasar induk yang standar mutunya sama persis. Jika satu petani menaikkan harga sendiri, pembeli akan langsung beralih ke ribuan petani lainnya yang harganya normal.
+- **Contoh:** Barang dalam [pasar persaingan sempurna](/books/struktur-pasar-dan-persaingan/), seperti hasil pertanian (gandum atau beras) di pasar induk yang standar mutunya sama persis. Jika satu petani menaikkan harga sendiri, pembeli akan langsung beralih ke ribuan petani lainnya yang harganya normal.
 ### Lima Derajat Elastisitas Permintaan
 | Jenis Elastisitas | Nilai Koefisien ($\lvert \text{E}_d \rvert$) | Deskripsi | Bentuk Kurva |
 | :--- | :--- | :--- | :--- |
@@ -66614,7 +67826,7 @@ Banyak orang mengira jika pemerintah membebankan pajak Rp1.000 kepada penjual, m
 ### A. Permintaan Inelastis (Rokok atau Bahan Bakar)
 Jika permintaan suatu barang inelastis (konsumen sangat butuh dan sulit beralih), maka ketika pajak dikenakan:
 - Penjual dapat menaikkan harga dengan mudah tanpa takut kehilangan banyak pelanggan.
-- **Hasilnya:** Konsumen menanggung sebagian besar beban pajak tersebut. Inilah alasan mengapa pajak rokok (cukai) efektif untuk meningkatkan pendapatan negara.
+- **Hasilnya:** Konsumen menanggung sebagian besar beban pajak tersebut. Inilah alasan mengapa pajak rokok (cukai) efektif untuk meningkatkan pendapatan negara. Konsumsi rokok ikut turun, tetapi dengan persentase yang lebih kecil daripada kenaikan harganya.
 ### B. Permintaan Elastis (Barang Mewah atau Hiburan)
 Jika permintaan elastis (konsumen sensitif terhadap harga dan punya banyak pilihan lain):
 - Jika penjual mencoba membebankan pajak ke harga jual, konsumen akan berhenti membeli.
@@ -66646,9 +67858,9 @@ Pemerintah menetapkan harga minimum di atas harga keseimbangan untuk melindungi 
 ## Pajak Minuman Berpemanis
 Banyak negara kini menerapkan "Sugar Tax" atau pajak pada minuman berpemanis dalam kemasan (MBDK) untuk menekan angka obesitas.
 1. **Tujuan:** Mengurangi konsumsi gula masyarakat.
-2. **Analisis Elastisitas:** Agar kebijakan ini efektif mengurangi konsumsi, permintaan terhadap MBDK harus bersifat **elastis**. Jika elastis, kenaikan harga akibat pajak akan membuat orang beralih ke air mineral (substitusi).
+2. **Analisis Elastisitas:** Kebijakan ini paling kuat mengurangi konsumsi bila permintaan terhadap MBDK bersifat **elastis**. Jika elastis, kenaikan harga akibat pajak akan membuat orang beralih ke air mineral (substitusi).
 3. **Realita:** Jika ternyata masyarakat sudah "kecanduan" dan permintaannya **inelastis**, maka konsumsi gula tidak akan banyak berkurang, dan pemerintah akan mendapatkan **penerimaan pajak yang besar**.
-> **Insight Penting:** Pemerintah sering kali dihadapkan pada dilema. Jika tujuannya **mengubah perilaku** (misalnya berhenti merokok), mereka butuh permintaan yang **elastis**. Jika tujuannya **menambah kas negara**, mereka mencari barang dengan permintaan yang **inelastis**.
+> **Insight Penting:** Pemerintah sering kali dihadapkan pada dilema. Jika tujuannya **mengubah perilaku**, pajak bekerja paling kuat pada permintaan yang **elastis**. Jika tujuannya **menambah kas negara**, mereka mencari barang dengan permintaan yang **inelastis**. Cukai rokok bisa melayani keduanya. Saat harga naik 10%, konsumsi di negara berpendapatan rendah dan menengah turun sekitar 5%, sementara penerimaan pajaknya umumnya bertambah.
 ## Pajak, Subsidi, dan Kontrol Harga
 | Kebijakan | Jika Permintaan Inelastis | Jika Permintaan Elastis |
 | --- | --- | --- |
@@ -66671,6 +67883,7 @@ Marshall, A. (1890). *Principles of economics*. Macmillan and Co. [https://openl
 Pindyck, R. S., & Rubinfeld, D. L. (2018). *Microeconomics* (9th ed.). Pearson. [https://www.pearson.com/en-us/subject-catalog/p/microeconomics/P200000006021/9780136879572](https://www.pearson.com/en-us/subject-catalog/p/microeconomics/P200000006021/9780136879572)
 Samuelson, P. A., & Nordhaus, W. D. (2010). *Economics* (19th ed.). McGraw-Hill Education. [https://openlibrary.org/works/OL20101917W](https://openlibrary.org/works/OL20101917W)
 Varian, H. R. (2014). *Intermediate microeconomics: A modern approach* (9th ed.). W. W. Norton & Company. [https://openlibrary.org/works/OL15484449W](https://openlibrary.org/works/OL15484449W)
+World Health Organization. (2021). *WHO technical manual on tobacco tax policy and administration*. [https://www.who.int/publications/i/item/9789240019188](https://www.who.int/publications/i/item/9789240019188)
 ### Artikel Jurnal Ilmiah
 Andreyeva, T., Long, M. W., & Brownell, K. D. (2010). The impact of food prices on consumption: A systematic review of research on the price elasticity of demand for food. *American Journal of Public Health*, 100(2), 216-222. [https://doi.org/10.2105/AJPH.2008.151415](https://doi.org/10.2105/AJPH.2008.151415)
 Deaton, A., & Muellbauer, J. (1980). An almost ideal demand system. *The American Economic Review*, 70(3), 312-326. [https://www.jstor.org/stable/1805222](https://www.jstor.org/stable/1805222)
@@ -66681,8 +67894,8 @@ Hughes, J. E., Knittel, C. R., & Sperling, D. (2008). Evidence of a shift in the
 Labandeira, X., Labeaga, J. M., & López-Otero, X. (2017). A meta-analysis on the price elasticity of energy demand. *Energy Policy*, 102, 549-568. [https://doi.org/10.1016/j.enpol.2017.01.002](https://doi.org/10.1016/j.enpol.2017.01.002)
 Urbanchuk, J. M. (1997). Price elasticity of supply for major agricultural commodities. *Journal of Agricultural and Applied Economics*, 29(1), 101-115. [https://doi.org/10.1017/S107407080000760X](https://doi.org/10.1017/S107407080000760X)
 Working, E. J. (1927). What do statistical "demand curves" show? *The Quarterly Journal of Economics*, 41(2), 212-235. [https://doi.org/10.2307/1884483](https://doi.org/10.2307/1884483)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -67197,7 +68410,7 @@ Bedanya, taman dan museum dirancang untuk menampung pengunjung. Ada tiket, jalur
 
 Kembali ke Kamakura. Kerumunan di perlintasan itu makin besar setelah film *Slam Dunk* dirilis pada Desember 2022. Padahal tempat itu jalur kereta dan jalan yang dipakai warga setiap hari. Inilah wajah lain wisata anime yang sering disebut *overtourism*. Kota menerima tamu sekaligus menanggung beban yang tidak tercatat dalam angka belanja.
 
-Kamakura memilih mengatur arus tanpa melarang, supaya daya tarik sebuah cerita tidak berubah menjadi gangguan. *Asahi Shimbun* melaporkan bahwa pada pertengahan Desember 2025 kota itu memasang 12 kamera berbasis AI di dekat Stasiun Kamakura-Koko-mae, bagian dari uji coba Badan Pariwisata Jepang dengan anggaran hingga 6 juta yen. Kota juga menyediakan area foto khusus di Taman Koshigoe Rakko, supaya penggemar tetap bisa memotret tanpa memenuhi perlintasan.
+Kamakura memilih mengatur arus tanpa melarang, supaya daya tarik sebuah cerita tidak berubah menjadi gangguan. *Asahi Shimbun* melaporkan bahwa pada pertengahan Desember 2025 kota itu memasang 12 kamera berbasis AI di dekat Stasiun Kamakura-Koko-mae, bagian dari uji coba Badan Pariwisata Jepang dengan anggaran hingga 6 juta yen. Kota juga menyediakan area foto khusus di Taman Koshigoe Rakko, supaya penggemar tetap bisa memotret tanpa memenuhi perlintasan. Kalau kamu ke sana, jangan berdiri di rel atau di badan jalan demi sebuah foto, dan tunggu di belakang palang begitu tanda peringatan berbunyi.
 
 ### Gagasan Utama
 
@@ -67458,8 +68671,8 @@ Walsh, J. (2018, 16 Juli). *30 years of Akira: Teenage kicks, anime-style*. BFI.
 読売新聞オンライン. (2026, 23 Juni). ゲームやアニメなどコンテンツ産業の海外展開支援、司令塔の法人設立へ…日本の「勝ち筋」に官民の叡智結集. *読売新聞*. [https://www.yomiuri.co.jp/politics/20260623-GYT1T00156/](https://www.yomiuri.co.jp/politics/20260623-GYT1T00156/)
 
 トラベルボイス. (2017, 26 Agustus). 訪れてみたい「アニメ聖地」を選出、「君の名は。」や「釣りキチ三平」などで全国88か所: アニメツーリズム協会. *トラベルボイス*. [https://www.travelvoice.jp/20170826-95799](https://www.travelvoice.jp/20170826-95799)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -68665,7 +69878,7 @@ Tidak semua kristal es yang bertabrakan akan menyatu. Keberhasilan agregasi sang
 
 ### Keselamatan Penerbangan (Aircraft Icing)
 
-Proses **akresi** adalah faktor pembatas utama dalam penerbangan. Ketika pesawat melewati awan yang mengandung tetesan air superdingin, air tersebut dapat melakukan akresi pada sayap pesawat (mirip proses pembentukan graupel).
+Proses **akresi** adalah faktor pembatas utama dalam penerbangan. Ketika pesawat melewati awan yang mengandung tetesan air superdingin, air tersebut dapat melakukan akresi pada [sayap pesawat](/books/aerodinamika-dan-desain-airfoil/) (mirip proses pembentukan graupel).
 
 - **Dampaknya:** Mengubah profil aerodinamis sayap, menambah berat, dan dapat menyebabkan kehilangan daya angkat (*stall*).
 - **Solusi:** Pilot menggunakan sistem *anti-icing* (pemanas sayap) untuk mencegah air superdingin membeku saat bersentuhan dengan badan pesawat.
@@ -68827,8 +70040,8 @@ Wallace, J. M., & Hobbs, P. V. (2006). [*Atmospheric Science: An Introductory Su
 World Meteorological Organization. (2017). [*International Cloud Atlas: Manual on the Observation of Clouds and Other Meteors*](https://www.wmocloudatlas.org/) (WMO-No. 407). World Meteorological Organization. https://www.wmocloudatlas.org/
 
 World Meteorological Organization. (2018). [*Guide to Instruments and Methods of Observation*](https://community.wmo.int/en/activity-areas/imop/cimo-guide) (WMO-No. 8). World Meteorological Organization. https://community.wmo.int/en/activity-areas/imop/cimo-guide',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -68893,7 +70106,7 @@ Pilar pertama ini adalah tentang hal-hal yang membangkitkan gairah, kegembiraan,
 **Definisi:** ''Apa yang Kamu Cintai'' merujuk pada minat, hobi, dan kegiatan yang memberikanmu energi, inspirasi, dan rasa bahagia yang tulus. Ini adalah area tempat kamu merasa paling hidup dan termotivasi.
 
 **Karakteristik:**
-Aktivitas yang kamu cintai biasanya memiliki beberapa tanda. Kamu melakukannya murni untuk kesenangan (motivasi intrinsik), tanpa memikirkan kewajiban atau imbalan. Sering kali, kamu masuk ke dalam keadaan mengalir (*flow state*), kehilangan jejak waktu karena sepenuhnya tenggelam dalam prosesnya. Kegiatan ini menjadi sumber energi, sehingga setelah melakukannya kamu merasa lebih segar dan bersemangat. Gairah ini autentik, sesuatu yang akan terus kamu kerjakan meskipun tidak ada orang lain yang memperhatikan atau menghargainya.
+Aktivitas yang kamu cintai biasanya memiliki beberapa tanda. Kamu melakukannya murni untuk kesenangan (motivasi intrinsik), tanpa memikirkan kewajiban atau imbalan. Sering kali, kamu masuk ke dalam keadaan mengalir ([*flow state*](/books/state-of-flow/)), kehilangan jejak waktu karena sepenuhnya tenggelam dalam prosesnya. Kegiatan ini menjadi sumber energi, sehingga setelah melakukannya kamu merasa lebih segar dan bersemangat. Gairah ini autentik, sesuatu yang akan terus kamu kerjakan meskipun tidak ada orang lain yang memperhatikan atau menghargainya.
 
 **Contoh:**
 Sebagai contoh, seseorang yang mencintai musik bisa menghabiskan berjam-jam bermain gitar, menulis lagu, atau mendengarkan berbagai genre tanpa merasa bosan. Musik adalah sumber kegembiraan dan ekspresi diri baginya. Bagi pecinta alam, ketenangan mungkin ditemukan saat mendaki gunung, berkebun, atau sekadar menghabiskan waktu di taman. Sementara itu, seorang penulis amatir mungkin senang menulis cerita pendek, puisi, atau jurnal pribadi, meskipun tulisannya tidak pernah diterbitkan atau dibaca orang lain. Proses menulis itu sendiri sudah menjadi kebahagiaan baginya.
@@ -69267,7 +70480,7 @@ Kamu bisa menjajal *freelancing* dan masuk ke *gig economy* dengan menawarkan ke
 
 Pilihan lain adalah membuat konten digital. Berbagi pengetahuan atau perspektif unik melalui blog, *podcast*, atau YouTube bisa membuka sumber pendapatan dari iklan, sponsor, penjualan produk digital, atau donasi audiens.
 
-Jika kamu mahir dalam suatu bidang, cobalah mengajar, memberikan *workshop*, atau menjadi mentor. Mengajar secara daring menghasilkan uang dan memberi ruang untuk membentuk orang lain. Selain itu, bagi yang memiliki modal lebih, investasi berdampak (*impact investing*) memungkinkan kamu menanamkan uang pada proyek yang sejalan dengan nilai-nilai pribadimu sekaligus memberikan keuntungan finansial.
+Jika kamu mahir dalam suatu bidang, cobalah mengajar, memberikan *workshop*, atau menjadi mentor. Mengajar secara daring menghasilkan uang dan memberi ruang untuk membentuk orang lain. Selain itu, bagi yang memiliki modal lebih, investasi berdampak (*impact investing*) memungkinkan kamu menanamkan uang pada proyek yang sejalan dengan nilai-nilai pribadimu sekaligus mengejar keuntungan finansial. Keuntungannya tidak dijamin dan modalmu bisa berkurang, jadi pelajari dulu proyek dan pengelolanya.
 
 ## 5. Penyelarasan dengan Elemen Lainnya
 
@@ -69580,8 +70793,8 @@ Sone, T., Nakaya, N., Ohmori, K., Shimazu, T., Higashiguchi, M., Kakizaki, M., K
 Steger, M. F., Frazier, P., Oishi, S., & Kaler, M. (2006). The Meaning in Life Questionnaire: Assessing the presence of and search for meaning in life. *Journal of Counseling Psychology, 53*(1), 80–93. [https://doi.org/10.1037/0022-0167.53.1.80](https://doi.org/10.1037/0022-0167.53.1.80)
 
 Winn, M. (2014, May 14). What is your ikigai? *The View Inside Me*. [https://web.archive.org/web/20141207231700/http://theviewinside.me/what-is-your-ikigai/](https://web.archive.org/web/20141207231700/http://theviewinside.me/what-is-your-ikigai/)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -69728,7 +70941,7 @@ Kata "belum" memberi ruang bagi masa depan. Ia mengubah kegagalan dari sebuah ko
 
 ### 4. Dasar Ilmiah Neuroplastisitas
 
-Mengapa kita yakin otak bisa berubah? Jawabannya adalah **Neuroplastisitas**. Otak manusia bisa beradaptasi. Setiap kali kita mempelajari sesuatu yang baru atau memecahkan masalah sulit, koneksi antarneuron (sinapsis) di otak kita menjadi lebih kuat.
+Mengapa kita yakin otak bisa berubah? Jawabannya adalah **[Neuroplastisitas](/books/neuroplastisitas-dalam-belajar/)**. Otak manusia bisa beradaptasi. Setiap kali kita mempelajari sesuatu yang baru atau memecahkan masalah sulit, koneksi antarneuron (sinapsis) di otak kita menjadi lebih kuat.
 
 Ilustrasi berikut sederhana saja dan tidak mengikuti model ilmiah yang baku. Pertumbuhan kemampuan kita tidak selalu berjalan lurus (linear). Jika kita konsisten, ia bisa melonjak secara eksponensial. Jika $\text{P}$ adalah potensi dan $\text{t}$ adalah waktu dengan usaha yang tepat, maka:
 
@@ -69882,7 +71095,7 @@ Itulah inti dari **Cognitive Reframing** atau Membingkai Ulang Kognitif. Teknik 
 
 Secara teknis, membingkai ulang adalah teknik psikologis yang membantu kita mengidentifikasi dan mengubah cara kita memandang suatu peristiwa, ide, atau emosi. Dalam konteks resiliensi, fokus utama kita adalah mengubah narasi tentang **kegagalan**.
 
-Filsuf Stoik Epiktetos sudah merumuskan gagasan ini hampir dua ribu tahun lalu dalam *Enchiridion* (bagian 5). Menurutnya, yang mengganggu manusia adalah pandangan yang mereka bentuk tentang sebuah peristiwa. Peristiwa itu sendiri tidak.
+[Filsuf Stoik Epiktetos](/books/filosofi-stoikisme/) sudah merumuskan gagasan ini hampir dua ribu tahun lalu dalam *Enchiridion* (bagian 5). Menurutnya, yang mengganggu manusia adalah pandangan yang mereka bentuk tentang sebuah peristiwa. Peristiwa itu sendiri tidak.
 
 ### Mengubah Kegagalan dari Vonis Menjadi Data
 
@@ -70394,7 +71607,7 @@ Dalam dosis kecil, ini disebut sebagai **Eustress** (stres positif) yang membant
 
 ### 2. Teknik "Grounding" dan Pernapasan
 
-Untuk mengelola stres secara instan, kita perlu menginterupsi respons fisiologis tubuh. Berikut adalah dua teknik berbasis sains yang bisa kamu gunakan di mana saja:
+Untuk [mengelola stres](/books/mekanisme-koping-dan-manajemen-stres/) secara instan, kita perlu menginterupsi respons fisiologis tubuh. Berikut adalah dua teknik berbasis sains yang bisa kamu gunakan di mana saja:
 
 #### A. Teknik Pernapasan Kotak (Box Breathing)
 
@@ -70524,7 +71737,7 @@ flowchart LR
 
 ## 4. Logoterapi Viktor Frankl
 
-Viktor Frankl, seorang psikiater dan penyintas kamp konsentrasi Nazi, dalam bukunya *Man’s Search for Meaning*, merumuskan bahwa motivasi utama manusia adalah **pencarian makna**.
+[Viktor Frankl](/books/eksistensialisme-dan-makna-hidup/), seorang psikiater dan penyintas kamp konsentrasi Nazi, dalam bukunya *Man’s Search for Meaning*, merumuskan bahwa motivasi utama manusia adalah **pencarian makna**.
 
 Ia menggunakan konsep matematika sederhana untuk menjelaskan keputusasaan:
 
@@ -70838,8 +72051,8 @@ Masten, A. S. (2001). Ordinary magic: Resilience processes in development. *Amer
 
 Rutter, M. (1985). Resilience in the face of adversity: Protective factors and resistance to psychiatric disorder. *The British Journal of Psychiatry*, *147*(6), 598–611. [https://doi.org/10.1192/bjp.147.6.598](https://doi.org/10.1192/bjp.147.6.598)
 > Salah satu penelitian perintis yang meneliti faktor pelindung (*protective factors*) dan mekanisme individu dalam menangkal dampak negatif stresor ekstrem terhadap kesehatan jiwa.',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
@@ -71569,8 +72782,8 @@ Treacy, M., & Wiersema, F. (1993). Customer intimacy and other value disciplines
 Wikipedia. (t.t.). *Return on investment*. Wikipedia. [https://en.wikipedia.org/wiki/Return_on_investment](https://en.wikipedia.org/wiki/Return_on_investment)
 
 William Bridges Associates. (t.t.). *Bridges transition model*. William Bridges Associates. [https://wmbridges.com/about/what-is-transition](https://wmbridges.com/about/what-is-transition)',
-  '2026-12-09T11:46:49.210Z',
-  '2026-12-09T11:46:49.210Z'
+  '2026-12-26T09:02:32.097Z',
+  '2026-12-26T09:02:32.097Z'
 )
 ON CONFLICT(slug) DO UPDATE SET
   title = excluded.title,
