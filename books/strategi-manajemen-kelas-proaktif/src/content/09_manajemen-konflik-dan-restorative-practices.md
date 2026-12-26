@@ -63,7 +63,7 @@ Pertemuan seluruh atau sebagian kelas untuk membahas masalah yang berdampak luas
 
 #### D. Konferensi Formal
 
-Pertemuan terstruktur yang melibatkan siswa, guru, dan kadang orang tua untuk masalah yang lebih serius (seperti perundungan).
+Pertemuan terstruktur yang melibatkan siswa, guru, dan kadang orang tua untuk masalah yang lebih serius (seperti perundungan). Untuk perundungan atau kekerasan, lindungi korbannya dulu dan libatkan pihak sekolah yang bertanggung jawab. Pertemukan korban dengan pelaku hanya kalau ia merasa aman dan bersedia, dan jangan memaksanya memaafkan.
 
 ### 4. Implementasi Langkah demi Langkah
 

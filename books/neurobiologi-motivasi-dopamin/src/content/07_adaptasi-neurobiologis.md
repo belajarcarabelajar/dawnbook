@@ -68,6 +68,8 @@ Kondisi ini dikenal sebagai **Anhedonia ringan**, suatu keadaan ketika spektrum 
 
 > **Catatan Penting:** Pada tahap ini, seseorang sering kali melakukan aktivitas berdopamin tinggi hanya untuk merasa "normal" atau sekadar menghindari perasaan hampa. Mengejar rasa senang (*high*) sudah tidak lagi menjadi alasannya.
 
+Kalau rasa datar atau hilang minat ini bertahan lebih dari dua minggu, temui dokter atau psikolog, karena itu juga bisa menjadi tanda depresi. Kalau muncul pikiran untuk mengakhiri hidup, jangan sendirian dan segera ke IGD rumah sakit terdekat.
+
 ---
 
 ### 5. Fenomena "Binge-Watching"
