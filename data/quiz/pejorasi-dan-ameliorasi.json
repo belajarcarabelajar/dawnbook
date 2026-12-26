@@ -1,0 +1,1589 @@
+{
+  "book": "pejorasi-dan-ameliorasi",
+  "chapters": {
+    "content/01_pengantar-perubahan-makna-kata.html": [
+      {
+        "question": "Seorang tamu dari Inggris berkata 'cat' dan kamu berkata 'kucing' saat melihat hewan yang sama di halaman, dan kalian saling mengerti. Dalam segitiga semiotik, unsur mana yang berbeda?",
+        "options": [
+          "Simbol dan referennya, sedangkan konsepnya sama",
+          "Simbolnya, sedangkan konsep dan referennya sama",
+          "Referennya, sedangkan simbol dan konsepnya sama",
+          "Konsepnya, sedangkan simbol dan referennya sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Simbol adalah bentuk bunyi atau tulisan, dan bentuk itulah yang berlainan antara 'cat' dan 'kucing'. Referennya adalah hewan nyata di halaman, jadi tetap satu. Konsepnya juga sama karena kalian memahami hewan yang sama.",
+        "evidence_quote": "**Simbol (*Symbol*):** Bentuk bunyi, fonem, atau grafem tertulis",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Hubungan antara kata dan benda yang ditunjuknya bersifat manasuka. Apa akibatnya bagi sejarah sebuah kata?",
+        "options": [
+          "Maknanya terikat pada ciri benda yang dinamai sejak awal",
+          "Konotasinya menghilang sehingga yang tersisa hanya makna kamus",
+          "Simbolnya menyesuaikan diri setiap kali wujud bendanya berubah",
+          "Maknanya leluasa meluas, menyempit, atau berganti nilai rasa"
+        ],
+        "answer_index": 3,
+        "explanation": "Tidak ada hukum alam yang mengikat sebuah nama pada bendanya, sehingga makna punya ruang untuk bergerak sepanjang pemakaian. Kalau makna terikat pada ciri benda, justru tidak ada sifat manasuka.",
+        "evidence_quote": "Sifat arbitrer inilah yang membuka ruang luas bagi makna sebuah kata untuk bergeser, menyempit, meluas, atau bertukar nilai rasa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Nilai sebuah kata bisa diumpamakan nilai tukar mata uang. Kejadian mana yang paling setara dengan mata uang yang melemah?",
+        "options": [
+          "Nama sebuah sayur kini dipakai juga untuk menyebut warna",
+          "Istilah dapur lama kini jarang diucapkan oleh anak muda",
+          "Sapaan untuk bangsawan kini terdengar mengejek dalam obrolan",
+          "Julukan untuk orang miskin kini dipakai sebagai gelar hormat"
+        ],
+        "answer_index": 2,
+        "explanation": "Nilai kata melemah ketika derajatnya turun, misalnya dari terhormat menjadi peyoratif. Kata yang jarang diucapkan berkurang pemakaiannya, tetapi hal itu belum menunjukkan nilai rasanya turun. Julukan yang menjadi gelar hormat justru menguat.",
+        "evidence_quote": "dapat mengalami penurunan derajat hingga dinilai kasar atau peyoratif dalam percakapan sehari-hari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah bahasa rekaan, 'lomar' berarti pedagang keliling. Orang masih memakainya untuk pedagang keliling, tetapi kini dengan nada mencemooh. Apa yang terjadi pada kata itu?",
+        "options": [
+          "Konotasinya turun, sedangkan denotasinya tetap",
+          "Denotasi dan konotasinya bergeser bersamaan",
+          "Denotasinya turun, sedangkan konotasinya tetap",
+          "Referennya berganti, sedangkan konotasinya tetap"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang yang ditunjuk masih pedagang keliling, jadi makna literalnya belum berubah. Yang bergerak turun adalah muatan emosional dan sosialnya, dan penurunan nilai rasa seperti ini disebut pejorasi.",
+        "evidence_quote": "muatan afektif tambahan yang menyertai kata tersebut (**konotasi** atau nilai rasa)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Urutan mana yang paling sesuai dengan cara pergeseran makna kata umumnya berlangsung?",
+        "options": [
+          "Denotasi diubah di kamus, dipakai konsisten, lalu memunculkan konotasi baru",
+          "Referen berubah wujud, diberi nama ulang, lalu memunculkan konotasi baru",
+          "Konotasi berubah secara luas, denotasi lama hilang, lalu simbolnya diganti",
+          "Konotasi berubah secara luas, dipakai konsisten, lalu menjadi denotasi baru"
+        ],
+        "answer_index": 3,
+        "explanation": "Pergeseran umumnya bermula dari nilai rasa yang berubah di tengah masyarakat. Setelah melembaga secara konsisten, nilai rasa itu menjadi makna denotatif baru. Kamus dengan demikian mencatat hasil akhirnya.",
+        "evidence_quote": "Ketika konotasi baru tersebut terinstitusionalisasi secara konsisten, ia akan menjadi makna denotatif yang baru dalam leksikon bahasa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah gudang memakai robot kecil pengangkut barang dan semua orang menyebutnya 'semut'. Faktor pendorong mana yang paling menjelaskan makna baru kata itu?",
+        "options": [
+          "Kontak bahasa dan serapan budaya",
+          "Kebutuhan eufemisme dan penghalusan bahasa",
+          "Perubahan norma sosial dan budaya",
+          "Perkembangan ilmu pengetahuan dan teknologi"
+        ],
+        "answer_index": 3,
+        "explanation": "Inovasi baru menuntut nama, dan salah satu caranya adalah meminjam kata lama. Kata 'tetikus' untuk peranti penunjuk komputer mengikuti jalan yang sama. Di sini tidak ada hal tabu yang perlu dihaluskan dan tidak ada kata yang diserap dari bahasa lain.",
+        "evidence_quote": "Kehadiran inovasi baru menuntut penamaan baru, sering kali dengan meminjam kata lama atau membentuk istilah baru",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Makna kata bisa bergeser karena beberapa pemicu. Kasus mana yang dipicu oleh perubahan norma sosial dan budaya?",
+        "options": [
+          "Kata dari bahasa daerah masuk ke obrolan kota dan membawa kesan akrab",
+          "Sebutan halus dibuat supaya orang tidak perlu mengucapkan kata yang vulgar",
+          "Nama suatu kebiasaan menjadi tabu karena warga kini memandangnya lain",
+          "Istilah baru dibentuk untuk menamai fitur telepon yang baru diluncurkan"
+        ],
+        "answer_index": 2,
+        "explanation": "Norma yang bergeser dapat membuat kata yang mulanya biasa menjadi tabu. Membuat sebutan halus adalah langkah lain, yaitu eufemisme, karena di situ orang mencari kata pengganti yang lebih santun.",
+        "evidence_quote": "Pergeseran pandangan kolektif dapat mengubah kata yang mulanya biasa menjadi tabu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah pulau, kata untuk 'kakak kandung' lama-lama dipakai juga untuk menyapa pemimpin perahu yang tidak sekerabat. Perubahan kata mana dalam bahasa Indonesia yang polanya paling mirip?",
+        "options": [
+          "'Bapak' yang juga dipakai untuk pria berkedudukan tinggi",
+          "'Tetikus' yang dipakai untuk peranti penunjuk komputer",
+          "'Babi' yang juga dipakai sebagai umpatan bernada kasar",
+          "'Pelayan toko' yang digantikan oleh sebutan 'pramuniaga'"
+        ],
+        "answer_index": 0,
+        "explanation": "Kedua kata berangkat dari hubungan darah, lalu meluas menjadi sebutan hormat bagi orang di luar keluarga. Pada 'pramuniaga' yang terjadi adalah penggantian istilah demi kesan lebih profesional, sehingga polanya berbeda.",
+        "evidence_quote": "yang mulanya bermakna hubungan kekerabatan biologis, meluas menjadi sebutan penghormatan bagi pria yang lebih tua atau berkedudukan tinggi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa yang membedakan pendorong nilai kata pada periode kolonial dari periode kemerdekaan dan modern di Indonesia?",
+        "options": [
+          "Kolonial: gengsi serapan Eropa; modern: aturan ketat kebangsawanan",
+          "Kolonial: gengsi serapan Eropa; modern: pendidikan massal dan media",
+          "Kolonial: pendidikan massal dan media; modern: gengsi serapan Eropa",
+          "Kolonial: hierarki istana; modern: gengsi serapan bahasa Eropa"
+        ],
+        "answer_index": 1,
+        "explanation": "Kata serapan dari bahasa Belanda dan Portugis membawa kesan bergengsi dan modern pada lapisan masyarakat tertentu. Setelah kemerdekaan, administrasi negara, pendidikan massal, dan media mendorong demokratisasi bahasa. Aturan menurut hierarki istana berasal dari periode tradisional dan feodal.",
+        "evidence_quote": "Penyerapan kosakata dari bahasa Eropa (Belanda dan Portugis) membawa asosiasi prestise dan modernitas pada lapisan masyarakat tertentu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua lowongan menawarkan tugas yang hampir sama, tetapi menyebut tenaga kerjanya dengan istilah berbeda. Pelamar merasa lebih dihargai oleh salah satunya. Penjelasan mana yang paling tepat?",
+        "options": [
+          "Kedua istilah sedang bertukar denotasi, sehingga kesan pelamar terbelah",
+          "Konotasi kedua istilah beririsan, tetapi rujukan orangnya berlainan",
+          "Rujukan kedua istilah beririsan, tetapi gema konotasinya berlainan",
+          "Kedua istilah bersifat manasuka, sehingga kesan pelamar cuma kebetulan"
+        ],
+        "answer_index": 2,
+        "explanation": "Istilah untuk tenaga kerja punya titik berat denotatif yang beririsan, sedangkan kesan hormat yang ditimbulkannya bisa berbeda. Sifat manasuka hanya menjelaskan hubungan kata dengan referennya. Kesan pelamar lahir dari nilai rasa.",
+        "evidence_quote": "memiliki titik berat denotatif yang beririsan, tetapi menghasilkan resonansi konotatif yang berlainan",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/02_konsep-dasar-ameliorasi.html": [
+      {
+        "question": "Nilai rasa empat kata diukur dengan skala −5 (hina) sampai 5 (terhormat), sekali di masa lampau dan sekali di masa kini. Kata mana yang mengalami ameliorasi?",
+        "options": [
+          "Kata yang nilainya −2 lalu menjadi 1",
+          "Kata yang nilainya 5 lalu menjadi 3",
+          "Kata yang nilainya 4 dan tetap 4",
+          "Kata yang nilainya 1 lalu menjadi −2"
+        ],
+        "answer_index": 0,
+        "explanation": "Ameliorasi dilihat dari perbandingan, yaitu nilai rasa baru lebih tinggi daripada nilai rasa lama. Kata bernilai 3 memang masih terdengar positif, tetapi nilainya turun dari 5. Kata yang tetap 4 terhormat tanpa mengalami kenaikan.",
+        "evidence_quote": "nilai rasa lebih positif, halus, atau bernilai sosial lebih tinggi dibandingkan dengan makna terdahulu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ameliorasi punya beberapa faktor pendorong. Kasus mana yang paling menggambarkan perkembangan norma sosial sebagai pendorongnya?",
+        "options": [
+          "Rekan kerja memilih kata yang menghargai lawan bicara agar rapat tetap rukun",
+          "Suatu profesi makin dihargai, lalu muncul sebutan yang lebih bermartabat",
+          "Penulis surat memilih kata yang lunak agar tidak menyebut hal yang tabu",
+          "Sebutan santun yang lama beredar dibakukan untuk menggantikan kata lama"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada faktor norma sosial, penghargaan masyarakat terhadap suatu kelompok atau profesi naik lebih dulu, lalu istilah baru muncul. Memilih kata demi hubungan yang rukun termasuk tuntutan kesantunan. Membakukan sebutan santun termasuk institusionalisasi bentuk halus.",
+        "evidence_quote": "Masyarakat memberikan apresiasi yang lebih tinggi terhadap kelompok atau profesi tertentu, sehingga memunculkan istilah baru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sebutan mula-mula dipakai hanya supaya terdengar sopan. Kini sebutan itu tercantum di semua formulir negara, dan kata lamanya ditinggalkan. Faktor mana yang paling tampak bekerja?",
+        "options": [
+          "Institusionalisasi bentuk halus",
+          "Strategi tuturan situasional",
+          "Tuntutan kesantunan berbahasa",
+          "Perkembangan norma sosial"
+        ],
+        "answer_index": 0,
+        "explanation": "Bentuk penghalus yang perlahan menjadi istilah standar dan menggeser kata lama adalah institusionalisasi. Tuntutan kesantunan menjelaskan mengapa sebutan itu dipilih pada awalnya, sedangkan langkah akhirnya ada pada pembakuan.",
+        "evidence_quote": "Bentuk penghalus yang awalnya digunakan sebagai ragam santun perlahan dibakukan menjadi istilah standar menggantikan leksem lama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat bertamu, temanmu berkata 'numpang ke kamar kecil'. Di rumah sendiri ia menyebutnya 'WC' seperti biasa. Bagaimana pilihan katanya sebaiknya digolongkan?",
+        "options": [
+          "Eufemisme, sebab kata 'WC' sudah tersingkir dari leksikon",
+          "Ameliorasi, sebab kata yang dipilih terdengar lebih santun",
+          "Ameliorasi, sebab nilai rasa kata 'WC' ikut terangkat",
+          "Eufemisme, sebab pilihannya menyesuaikan satu situasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Eufemisme adalah strategi tuturan untuk melunakkan sesuatu dalam konteks tertentu. Kesantunan saja belum cukup untuk menyebutnya ameliorasi, karena ameliorasi menetap dalam sistem kosakata dan berlangsung sepanjang waktu.",
+        "evidence_quote": "Bersifat situasional sebagai strategi tuturan dalam konteks tertentu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Warga mulai merasa sebutan untuk suatu pekerjaan kurang menghormati orangnya. Mereka ramai membicarakannya, tetapi belum ada istilah lain yang diusulkan. Proses ini berada di fase apa?",
+        "options": [
+          "Fase pemantapan",
+          "Fase substitusi",
+          "Fase tuntutan etis",
+          "Fase penggunaan awal"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada fase tuntutan etis, muncul kesadaran sosial untuk memberi rasa hormat yang lebih proporsional. Fase substitusi baru dimulai saat bentuk pengganti diperkenalkan ke publik, dan langkah itu belum terjadi di sini.",
+        "evidence_quote": "Muncul kesadaran sosial atau pertimbangan kemanusiaan untuk menyematkan rasa hormat yang lebih proporsional.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Koran dan pejabat sudah memakai istilah baru untuk sebuah profesi karena yang lama dirasa kurang hormat. Setahun kemudian, warga dan surat-surat dinas tetap memakai istilah lama. Apa yang belum terjadi?",
+        "options": [
+          "Pengenalan istilah baru ke dalam wacana publik",
+          "Kesepakatan masyarakat atas standar yang baru",
+          "Kesadaran bahwa profesi itu perlu lebih dihormati",
+          "Pemakaian luas istilah lama dalam makna dasarnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Tiga fase sudah lewat: istilah lama dipakai luas, muncul tuntutan etis, dan bentuk baru diperkenalkan. Yang tersisa adalah pemantapan, yaitu saat masyarakat menyepakati bentuk baru sebagai standar baku yang santun.",
+        "evidence_quote": "Masyarakat menyepakati penggunaan bentuk baru tersebut sebagai standar baku yang santun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada masa lampau, himpunan kata santun S berisi {a, b, d}. Kini S berisi {b, c, d}. Semua kata itu sudah ada sejak masa lampau. Kesimpulan mana yang sesuai dengan model himpunan untuk ameliorasi?",
+        "options": [
+          "Kata b dan d mengalami ameliorasi, sebab keduanya bertahan di S",
+          "Kata b, c, dan d mengalami ameliorasi, sebab kini semuanya di S",
+          "Kata a mengalami ameliorasi, sebab ia lebih dulu masuk ke S",
+          "Kata c mengalami ameliorasi, sebab semula ia berada di luar S"
+        ],
+        "answer_index": 3,
+        "explanation": "Syaratnya ada dua, yaitu kata itu dahulu di luar himpunan santun dan sekarang menjadi anggotanya. Hanya c yang memenuhi keduanya. Kata b dan d sudah santun sejak awal, jadi keberadaannya di S sekarang tidak menandakan kenaikan.",
+        "evidence_quote": "Apabila leksem $x \\notin S$ pada periode awal, maka melalui proses ameliorasi berlaku $x \\in S$ pada periode mutakhir",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah kantor mengubah iklan 'mencari pelayan kafetaria' menjadi 'membuka formasi pramusaji'. Seorang pelamar bertanya apa bedanya. Jawaban mana yang paling tepat?",
+        "options": [
+          "Tugasnya serupa, dan kedua sebutan itu punya nilai rasa yang setara",
+          "Tugasnya berganti, sehingga sebutan lamanya tidak lagi cocok",
+          "Tugasnya bertambah, sehingga nilai rasa sebutannya ikut naik",
+          "Tugasnya serupa, tetapi profesinya kini disebut dengan lebih hormat"
+        ],
+        "answer_index": 3,
+        "explanation": "Kedua sebutan merujuk pada deskripsi tugas yang serupa. Bentuk amelioratif menambahkan penghargaan terhadap profesinya dan memperkuat citra lembaga. Kenaikan nilai rasa tidak mensyaratkan pekerjaan yang lebih berat.",
+        "evidence_quote": "Meskipun merujuk pada deskripsi tugas yang serupa, bentuk amelioratif menghadirkan penghargaan terhadap profesi yang bersangkutan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menemukan surat keluarga yang sangat tua. Penulisnya memakai kata 'bini' untuk pasangan hidupnya. Tafsiran mana yang paling cocok dengan perkembangan kata itu?",
+        "options": [
+          "Penulisnya memakai kata yang pada masanya lazim dan netral",
+          "Penulisnya memakai eufemisme agar terdengar lebih sopan",
+          "Penulisnya sengaja merendahkan, sebab kata itu kasar sejak dulu",
+          "Penulisnya memilih kata yang dulu lebih resmi daripada 'istri'"
+        ],
+        "answer_index": 0,
+        "explanation": "Dahulu 'bini' lazim dipakai secara netral, dan baru dalam bahasa Indonesia modern 'istri' menempati kedudukan yang lebih terhormat. Menilai surat tua dengan nilai rasa masa kini membuat penulisnya tampak kasar tanpa dasar.",
+        "evidence_quote": "Dahulu kata *bini* lazim dipakai secara netral.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu bilang bentuk 'tuna-' termasuk contoh ameliorasi karena bunyinya klasik. Alasan mana yang lebih kuat untuk menggolongkannya begitu?",
+        "options": [
+          "Bentuk itu dipakai sesaat untuk melunakkan hal yang tabu",
+          "Bentuk itu menjaga makna dasar tanpa muatan penghormatan",
+          "Bentuk itu menggantikan kata yang dirasakan merendahkan",
+          "Bentuk itu merujuk pada orang yang berbeda dari kata lamanya"
+        ],
+        "answer_index": 2,
+        "explanation": "Ukurannya adalah nilai rasa, dan bentuk 'tuna-' hadir untuk menggantikan kata yang dirasakan bernada peyoratif atau diskriminatif. Pemakaian sesaat adalah ciri eufemisme, sedangkan ameliorasi menetap dalam kosakata.",
+        "evidence_quote": "menggantikan kata-kata yang dirasakan bernada peyoratif atau diskriminatif",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_studi-kasus-ameliorasi-dalam-bahasa-indonesia.html": [
+      {
+        "question": "Seseorang menolak menyebut perubahan sebuah kata sebagai ameliorasi dengan alasan 'kata itu dulu netral, tidak pernah hina'. Bagaimana menilai alasannya?",
+        "options": [
+          "Tepat, sebab kata netral belum punya nilai rasa untuk digeser",
+          "Keliru, sebab titik awalnya boleh netral maupun rendah",
+          "Keliru, sebab ameliorasi berangkat dari kata yang terhormat",
+          "Tepat, sebab ameliorasi berangkat dari kata yang hina"
+        ],
+        "answer_index": 1,
+        "explanation": "Ameliorasi dapat berangkat dari bentuk yang netral atau dari bentuk yang berkonotasi rendah. Yang menentukan adalah kenaikannya sampai kata itu diterima di ruang formal dan terhormat.",
+        "evidence_quote": "dari bentuk yang awalnya bernilai netral atau bahkan berkonotasi rendah menjadi kosakata yang diterima di ruang-ruang formal dan terhormat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kata 'perempuan' berakar pada 'empu' yang bermakna tuan atau orang pandai. Meski begitu, pada masa Orde Baru justru 'wanita' yang menjadi pilihan resmi. Apa penjelasannya?",
+        "options": [
+          "Kata 'wanita' lebih menonjolkan aspek biologis yang dirujuknya",
+          "Kata 'perempuan' dinilai terlalu tinggi untuk percakapan umum",
+          "Asal kata 'wanita' bermakna kepala atau pemilik rumah tangga",
+          "Dinamika sosial politik memberi 'wanita' kesan lebih halus"
+        ],
+        "answer_index": 3,
+        "explanation": "Asal kata yang kuat tidak otomatis menentukan nilai rasa. Pada masa itu 'perempuan' diasosiasikan dengan gerakan politik tertentu, sedangkan 'wanita' diangkat sebagai kata yang dinilai halus dan anggun. Aspek biologis justru dilekatkan pada 'perempuan'.",
+        "evidence_quote": "diangkat sebagai kosakata resmi yang dinilai lebih halus, anggun, dan berkelas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada masa ketika 'wanita' diutamakan, kata itu muncul dalam surat resmi, forum kenegaraan, dan nama organisasi besar. Pelajaran apa yang paling tepat diambil dari hal itu?",
+        "options": [
+          "Lembaga memilih kata yang nilai rasanya sudah tinggi sejak asalnya",
+          "Lembaga dan kebijakannya dapat mengokohkan nilai rasa sebuah kata",
+          "Pemakaian resmi berjalan terpisah dari kebiasaan sopan pada zamannya",
+          "Pemakaian resmi mengembalikan sebuah kata pada arti asalnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Ameliorasi kerap digerakkan oleh kebijakan politik dan konvensi kesopanan pada zamannya. Organisasi seperti KOWANI ikut memperkokoh kedudukan kata 'wanita'. Arti asalnya dalam bahasa Sanskerta tidak disebut sebagai penggerak pilihan resmi itu.",
+        "evidence_quote": "Ameliorasi kerap digerakkan oleh kebijakan politik institusional dan konvensi kesopanan pada zamannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah jaringan toko mengganti sebutan 'pelayan toko' dengan 'pramuniaga'. Kesan apa pada kata 'pelayan' yang mendorong penggantian semacam itu?",
+        "options": [
+          "Kesan bahwa pekerjanya bertugas sementara dan mudah berpindah toko",
+          "Kesan bahwa pekerjanya mengurus toko dan jarang menemui pembeli",
+          "Kesan bahwa pekerjanya kurang menguasai barang yang dijual di toko",
+          "Kesan bahwa pekerjanya orang bawahan yang sekadar menuruti perintah"
+        ],
+        "answer_index": 3,
+        "explanation": "Kata 'pelayan' kerap memicu konotasi subordinatif, yaitu pihak di strata bawah yang semata-mata menjalankan perintah. Istilah baru disusun untuk mengangkat harkat profesinya, sedangkan keahlian dan masa kerjanya tidak dipersoalkan.",
+        "evidence_quote": "kerap memicu konotasi subordinatif sebagai pihak yang semata-mata menjalankan perintah pada strata sosial bawah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin tahu apakah 'pramuniaga' sudah melembaga atau masih sekadar penghalus sesaat. Bukti mana yang paling membantu?",
+        "options": [
+          "Unsur-unsur katanya bermakna pelayan profesional dan dagang",
+          "Iklan lowongan kini hampir selalu memakai sebutan itu",
+          "Pekerja toko mengaku kurang nyaman dengan sebutan lamanya",
+          "Seorang manajer memakainya saat memuji bawahannya di rapat"
+        ],
+        "answer_index": 1,
+        "explanation": "Kata yang melembaga tampak dari pemakaiannya yang ajek di ruang resmi, misalnya pada lowongan kerja. Makna unsur katanya menjelaskan maksud pembentukannya, tetapi belum menunjukkan bahwa masyarakat benar-benar memakainya.",
+        "evidence_quote": "Tulisan lowongan kerja kini hampir selalu mencantumkan sebutan \"Dibutuhkan Pramuniaga\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perpustakaan menciptakan sebutan 'pramubaca' untuk petugas yang membantu pengunjung. Jika polanya mengikuti 'pramuniaga', apa yang disampaikan unsur 'pramu-'?",
+        "options": [
+          "Petugas itu melayani secara profesional",
+          "Petugas itu kekurangan bahan bacaan",
+          "Petugas itu ahli dan menjadi pemilik",
+          "Petugas itu memimpin para pembaca"
+        ],
+        "answer_index": 0,
+        "explanation": "Unsur 'pramu-' berarti pelayan profesional, seperti pada pramusaji dan pramugari. Makna kekurangan dibawa oleh awalan 'tuna-', sedangkan makna orang pandai atau pemilik ada pada 'empu', akar kata 'perempuan'.",
+        "evidence_quote": "(dari unsur *pramu-* yang berarti pelayan profesional dan *niaga* yang berarti perdagangan)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Istilah 'tunakarya' hadir untuk menggantikan 'pengangguran'. Bagaimana perubahan istilah berawalan 'tuna-' seperti ini terjadi?",
+        "options": [
+          "Lembaga bahasa dan pembuat kebijakan menetapkannya secara terencana",
+          "Media massa menyebarkannya sebagai sindiran sampai menjadi lazim",
+          "Penutur menggesernya sedikit demi sedikit dalam obrolan sehari-hari",
+          "Dunia usaha menciptakannya agar lowongan kerja lebih menarik pelamar"
+        ],
+        "answer_index": 0,
+        "explanation": "Istilah berawalan 'tuna-' ditetapkan dengan sengaja oleh lembaga bahasa dan pembuat kebijakan publik, dengan tujuan menempatkan warga secara setara. Ini menunjukkan bahwa ameliorasi bisa direncanakan.",
+        "evidence_quote": "ditetapkan secara terencana oleh lembaga bahasa dan pembuat kebijakan publik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang panitia menulis 'bini' dalam undangan acara kenegaraan. Orang yang dimaksud sudah tepat, tetapi atasannya meminta kata itu diganti. Di mana letak masalahnya?",
+        "options": [
+          "Arti rujukannya sudah bergeser dari makna pasangan",
+          "Kesannya terlalu anggun untuk acara yang bersifat umum",
+          "Tingkat kesantunannya kurang sesuai dengan laras resmi",
+          "Pemakaiannya sudah hilang dari percakapan yang akrab"
+        ],
+        "answer_index": 2,
+        "explanation": "Arti yang sama belum menjamin sebuah kata cocok di semua tempat. 'Bini' masih hidup dalam obrolan akrab, tetapi terasa kurang pantas dalam forum resmi kenegaraan. Pilihan kata perlu disesuaikan dengan laras tempat tuturan berlangsung.",
+        "evidence_quote": "pemilihan kosakata menuntut kesesuaian derajat kesantunan dengan laras sosial tempat tuturan berlangsung",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Istilah 'Warga Binaan Pemasyarakatan' dipakai menggantikan 'orang hukuman'. Perubahan cara pandang apa yang tercermin di dalamnya?",
+        "options": [
+          "Dari menahan pelaku menuju membebaskannya lebih awal",
+          "Dari menangani pelaku menuju melindungi korbannya",
+          "Dari membalas kesalahan menuju memulihkan pelakunya",
+          "Dari membuka nama pelaku menuju merahasiakan kasusnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Istilah itu mencerminkan pergeseran dari hukuman yang bersifat membalas menuju pembinaan dan rehabilitasi. Penggantian sebutannya tidak menyatakan apa pun tentang lamanya hukuman, perlindungan korban, atau kerahasiaan perkara.",
+        "evidence_quote": "mencerminkan pergeseran paradigma dari penghukuman retributif menuju pembinaan dan rehabilitasi kemanusiaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ameliorasi dapat diringkas sebagai 'kata baru = makna dasar + nilai rasa positif'. Sebuah hotel mengubah sebutan 'tukang kebun'. Perubahan mana yang paling pas dengan ringkasan itu?",
+        "options": [
+          "Menjadi 'tukang rumput', dengan tugas yang sama dan kesan diremehkan",
+          "Menjadi 'petugas kebun', dengan tugas dan kesan yang sama seperti semula",
+          "Menjadi 'penata taman', dengan tugas yang sama dan kesan lebih dihargai",
+          "Menjadi 'pengawas taman', dengan tugas baru memimpin pekerja lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Dua syaratnya perlu hadir bersama, yaitu makna dasar yang bertahan dan nilai rasa yang naik. Sebutan 'pengawas taman' terdengar lebih tinggi, tetapi tugasnya sudah berganti, sehingga makna dasarnya tidak lagi sama.",
+        "evidence_quote": "\\text{Kata Baru} = \\text{Makna Dasar} + \\text{Nilai Rasa Positif}",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_konsep-dasar-pejorasi.html": [
+      {
+        "question": "Dahulu sebuah sebutan jabatan terdengar bergengsi. Kini orang merasakannya agak merendahkan, walau belum ada yang memakainya sebagai umpatan. Bagaimana perubahan itu dinilai?",
+        "options": [
+          "Belum pejorasi, sebab kata itu belum menjadi bahan umpatan",
+          "Pejorasi, sebab nilai rasanya lebih rendah daripada dahulu",
+          "Pejorasi, sebab orang yang dirujuknya sekarang sudah berbeda",
+          "Belum pejorasi, sebab titik awalnya terhormat dan tidak netral"
+        ],
+        "answer_index": 1,
+        "explanation": "Patokannya adalah perbandingan nilai rasa awal dengan nilai rasa akhir. Menjadi umpatan hanya salah satu petunjuk pejorasi. Titik awalnya boleh netral atau terhormat, dan rujukannya kerap tetap sama.",
+        "evidence_quote": "nilai rasa baru dirasakan lebih rendah, lebih kasar, atau memiliki konotasi negatif jika dibandingkan dengan nilai rasa pada masa lampau",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pejorasi bisa diumpamakan mobil baru yang terus dipakai mengangkut limbah sampai berkarat. Apa padanan 'terus mengangkut limbah' pada sebuah kata?",
+        "options": [
+          "Masuknya arti tambahan yang netral dari bahasa lain",
+          "Hilangnya kata itu dari pidato resmi dan naskah akademik",
+          "Seringnya kata itu dipakai dalam konteks yang merendahkan",
+          "Lamanya kata itu berhenti dipakai oleh para penuturnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Karat pada kata terbentuk karena asosiasi sosial menumpuk lewat pemakaian yang sering dalam konteks merendahkan. Hilangnya kata dari forum resmi adalah akibat yang tampak setelah nilai rasanya merosot.",
+        "evidence_quote": "kata dapat berkarat akibat akumulasi asosiasi sosial dan frekuensi pemakaian dalam konteks yang merendahkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah kantor, kata 'rajin' berbulan-bulan dilontarkan sambil tertawa kepada rekan yang jarang bekerja. Kini ucapan 'kamu rajin' membuat orang tersinggung. Faktor pejorasi mana yang bekerja?",
+        "options": [
+          "Pergeseran standar etika",
+          "Asosiasi kontekstual negatif",
+          "Penggunaan sarkasme dan ironi",
+          "Penyusutan ranah formal"
+        ],
+        "answer_index": 2,
+        "explanation": "Kata bernada positif yang berulang kali dipakai untuk mengejek lambat laun kehilangan makna aslinya. Asosiasi kontekstual negatif bekerja lain, yaitu lewat kata yang terus dilekatkan pada kondisi buruk atau pelaku kriminal. Penyusutan ranah formal adalah ciri kata yang sudah merosot.",
+        "evidence_quote": "Pemakaian kata-kata bernada positif secara berulang untuk menyindir atau mengejek lambat laun melunturkan makna aslinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat sebutan sama-sama mengalami perubahan nilai rasa. Mana yang penyebabnya paling tepat disebut pergeseran standar etika dan nilai sosial?",
+        "options": [
+          "Dahulu lumrah di buku pelajaran, kini sebutan itu dinilai terlalu vulgar",
+          "Lama-kelamaan sebutan itu melekat pada kelompok yang disingkirkan warga",
+          "Bertahun-tahun sebutan itu menempel pada berita tentang pelaku kejahatan",
+          "Berulang kali sebutan itu dilontarkan sebagai pujian palsu kepada yang gagal"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada faktor ini ukuran kesopanan masyarakat yang bergerak, sehingga kata yang dahulu biasa kini terasa melanggar kesantunan. Kata yang menempel pada penjahat atau kelompok tersisih merosot karena menyerap stigma lingkungannya.",
+        "evidence_quote": "membuat istilah-istilah yang dahulu lumrah dinilai terlalu vulgar atau melanggar kesantunan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu membuka kamus dan melihat arti sebuah kata tidak berubah selama puluhan tahun. Ia menyimpulkan kata itu tidak mengalami pejorasi. Bagaimana kesimpulannya?",
+        "options": [
+          "Kuat, sebab muatan emotif sebuah kata mengikuti definisi kamusnya",
+          "Kuat, sebab pejorasi mengganti rujukan kata sebelum nilai rasanya",
+          "Lemah, sebab kata yang merosot kerap dihapus dari daftar kamus",
+          "Lemah, sebab konotasi bisa memburuk saat arti dasarnya bertahan"
+        ],
+        "answer_index": 3,
+        "explanation": "Definisi objektif kerap masih merujuk pada hal yang sama walaupun muatan emotifnya sudah negatif. Karena itu, kamu perlu melihat juga bagaimana kata itu dirasakan dan di ranah apa ia dipakai.",
+        "evidence_quote": "Definisi objektif dalam kamus kerap masih merujuk pada referen yang sama, tetapi muatan emotif yang menyertainya telah berubah menjadi negatif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu meneliti sebuah kata dan mengumpulkan empat temuan. Temuan mana yang paling layak dijadikan petunjuk pejorasi?",
+        "options": [
+          "Kata itu mulai disingkat dalam percakapan informal anak muda",
+          "Kata itu ditinggalkan pidato resmi karena terasa kurang sopan",
+          "Kata itu lebih sering muncul di naskah akademik daripada dahulu",
+          "Kata itu makin jarang terdengar karena bendanya tidak dibuat lagi"
+        ],
+        "answer_index": 1,
+        "explanation": "Penyusutan ranah formal menjadi petunjuk ketika sebabnya adalah kesantunan yang dirasa tercederai. Kata yang jarang terdengar karena bendanya hilang juga menyusut pemakaiannya, tetapi nilai rasanya belum tentu berubah.",
+        "evidence_quote": "perlahan ditinggalkan dalam forum resmi, naskah akademik, dan pidato kenegaraan karena dinilai mencederai asas kesantunan berbahasa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam ucapan ulang tahun, seseorang menulis 'untuk kroni terbaikku' dengan maksud sahabat karib. Kesan keliru apa yang paling mungkin ditangkap pembaca masa kini?",
+        "options": [
+          "Sahabat itu anggota kelompok perusuh atau pengacau",
+          "Sahabat itu pelaku pelanggaran di dalam institusi",
+          "Sahabat itu rekan dalam persekongkolan korupsi",
+          "Sahabat itu pengikut yang kedudukannya lebih rendah"
+        ],
+        "answer_index": 2,
+        "explanation": "Secara historis 'kroni' berarti sahabat karib atau kawan dekat. Kini kata itu lekat dengan persekongkolan korupsi dan muncul dalam pembicaraan politik serta hukum. Kelompok perusuh adalah asosiasi 'gerombolan', sedangkan pelanggar di institusi adalah asosiasi 'oknum'.",
+        "evidence_quote": "| **Kroni** | Netral (sahabat karib atau kawan dekat) | Negatif (rekanan dalam persekongkolan korupsi) |",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang peternak menulis 'sapi itu bunting' dan tidak ada yang keberatan. Ketika ia memakai kata yang sama untuk rekan kerjanya yang hamil, orang-orang tersinggung. Penjelasan mana yang paling tepat?",
+        "options": [
+          "Kondisi yang dirujuk sama, tetapi nilai rasanya turun untuk manusia",
+          "Kondisi yang dirujuk berbeda, sehingga ada dua kata yang kebetulan mirip",
+          "Kondisi yang dirujuk berbeda, sehingga kata itu salah arti untuk manusia",
+          "Kondisi yang dirujuk sama, tetapi nilai rasanya naik untuk hewan ternak"
+        ],
+        "answer_index": 0,
+        "explanation": "Kata 'bunting' dahulu netral bagi makhluk hidup dan menunjuk kondisi mengandung. Kini pemakaiannya terbatas untuk fauna atau ragam kasar. Arti dasarnya bertahan, sedangkan nilai rasanya merosot ketika ditujukan pada manusia.",
+        "evidence_quote": "| **Bunting** | Netral (kondisi mengandung bagi makhluk hidup) | Kasar/Pejoratif jika ditujukan pada manusia |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebutan 'pembantu' makin terasa merendahkan, dan kini orang mengenal sebutan 'asisten rumah tangga'. Bagaimana hubungan keduanya?",
+        "options": [
+          "Munculnya sebutan baru memulihkan nilai rasa sebutan lama",
+          "Merosotnya sebutan lama ikut menurunkan nilai sebutan baru",
+          "Munculnya sebutan baru membuat sebutan lama mulai merosot",
+          "Merosotnya sebutan lama mendorong lahirnya sebutan baru"
+        ],
+        "answer_index": 3,
+        "explanation": "Nilai rasa sebutan lama turun lebih dulu, lalu muncul kebutuhan akan istilah yang melindungi martabat pekerjanya. Di sini pejorasi menjadi pemicu bagi eufemisme atau ameliorasi.",
+        "evidence_quote": "Degradasi nilai rasa pada sebutan profesi kerap mendorong lahirnya istilah baru melalui proses eufemisme atau ameliorasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memakai kata yang bagimu biasa saja, tetapi lawan bicaramu tampak tersinggung. Pemahaman mana yang paling membantu kamu menyikapinya?",
+        "options": [
+          "Nilai rasa mengikuti laras formal, jadi obrolan santai perlu dibuat lebih resmi",
+          "Nilai rasa mengikuti konvensi pemakai, jadi kesan pendengar perlu dipertimbangkan",
+          "Nilai rasa mengikuti niat penutur, jadi maksud awalmu perlu dijelaskan dahulu",
+          "Nilai rasa mengikuti arti kamus, jadi definisi kata itu perlu diperiksa dahulu"
+        ],
+        "answer_index": 1,
+        "explanation": "Sebuah kata bisa saja sudah mengalami pejorasi di telinga mitra tutur walaupun kamu meyakininya netral. Niat baik tidak menghapus nilai rasa yang sudah terbentuk di masyarakat pemakainya.",
+        "evidence_quote": "kata yang diyakini netral oleh diri sendiri mungkin telah mengalami pejorasi di telinga mitra tutur",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_studi-kasus-pejorasi-dalam-bahasa-indonesia.html": [
+      {
+        "question": "Kalimat mana yang memakai kata 'oknum' dalam makna dasarnya yang netral?",
+        "options": [
+          "Setiap oknum berhak didengar pendapatnya dalam musyawarah",
+          "Warga melaporkan oknum berseragam yang meminta uang parkir",
+          "Pimpinan dinas menyebut pungutan liar itu ulah satu oknum",
+          "Koran memberitakan oknum pegawai yang memalsukan dokumen"
+        ],
+        "answer_index": 0,
+        "explanation": "Makna dasarnya adalah orang seorang atau pribadi, tanpa prasangka buruk. Pada kalimat lainnya, kata itu melekat pada pelanggaran atau penyalahgunaan wewenang, dan makna itulah yang kini langsung terbayang.",
+        "evidence_quote": "Orang seorang; perseorangan; pribadi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pegawai lembaga terbukti menipu nasabah. Siaran pers lembaga itu menyebutnya 'oknum'. Pesan apa yang ingin dibangun lewat pilihan kata tersebut?",
+        "options": [
+          "Kesalahan ini dilakukan orang luar yang mengaku pegawai",
+          "Kesalahan ini masih dugaan sampai ada putusan hakim",
+          "Kesalahan ini milik pribadi, terpisah dari lembaga",
+          "Kesalahan ini berakar pada pengawasan lembaga yang longgar"
+        ],
+        "answer_index": 2,
+        "explanation": "Label 'oknum' memisahkan perbuatan individu dari integritas organisasinya, supaya pelanggaran tidak dibaca sebagai kegagalan sistemik. Pembaca yang kritis dapat mengenali strategi bahasa ini saat membaca berita.",
+        "evidence_quote": "Tujuannya adalah melokalisasi kesalahan personal agar tidak dipersepsikan sebagai kegagalan sistemik institusi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kata 'oknum' dan 'gerombolan' merosot nilai rasanya lewat peristiwa yang berbeda. Apa kesamaan cara keduanya merosot?",
+        "options": [
+          "Keduanya berganti rujukan dari satu orang menjadi kumpulan orang",
+          "Keduanya berulang kali dipakai sebagai pujian yang bernada menyindir",
+          "Keduanya digantikan istilah halus sehingga bentuk lamanya terasa kasar",
+          "Keduanya berulang kali dipakai dalam kabar tentang peristiwa buruk"
+        ],
+        "answer_index": 3,
+        "explanation": "'Oknum' terus muncul dalam berita pelanggaran oleh anggota institusi, sedangkan 'gerombolan' dalam narasi tentang pemberontak bersenjata. Pada keduanya, pengulangan dalam konteks buruk mengikis nilai rasa netralnya.",
+        "evidence_quote": "Akibat penggunaan berulang dalam konteks berita kriminal, asosiasi masyarakat terhadap kata *oknum* bergeser secara permanen.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin menunjukkan bahwa sejarah politik ikut memicu pejorasi kata 'gerombolan'. Temuan mana yang paling mendukung?",
+        "options": [
+          "Berita politik masa kini memilih kata 'kelompok' supaya terkesan lebih tertata",
+          "Narasi negara setelah kemerdekaan melabeli pemberontak bersenjata dengan kata itu",
+          "Panitia reuni tersinggung ketika acaranya disebut dengan kata itu",
+          "Politikus masa kini tersinggung ketika partainya disebut dengan kata itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Pemicu perlu ditunjukkan lewat pemakaian yang mengubah nilai rasanya, yaitu pelabelan kelompok bersenjata setelah kemerdekaan. Rasa tersinggung dan perbandingan dengan 'kelompok' hanya menunjukkan hasil pergeserannya di masa kini.",
+        "evidence_quote": "narasi resmi negara dan pemberitaan surat kabar secara konsisten menggunakan istilah \"gerombolan\" untuk melabeli kelompok pemberontak bersenjata",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah judul berita berbunyi 'Gerombolan warga mendatangi kantor bupati'. Judul lain memakai kata 'kelompok' untuk peristiwa yang sama. Kesan apa yang ditambahkan judul berkata 'gerombolan'?",
+        "options": [
+          "Warga itu datang dalam jumlah yang jauh lebih banyak",
+          "Warga itu datang sebagai kumpulan yang kacau dan tidak sah",
+          "Warga itu datang dengan susunan pengurus yang tertata",
+          "Warga itu datang karena saling kenal dan berteman akrab"
+        ],
+        "answer_index": 1,
+        "explanation": "Kini 'gerombolan' mencerminkan kawanan yang kacau, berbahaya, atau tidak sah, sehingga dapat mendelegitimasi kelompok yang disebut. Jumlah orang tidak termasuk dalam muatan itu, dan kesan tertata justru dibawa oleh kata 'kelompok'.",
+        "evidence_quote": "Bermakna pejoratif, mencerminkan kawanan kacau, berbahaya, liar, atau tidak sah.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang penulis profil ingin memuji asisten yang sangat diandalkan direktur. Ia menulis 'kaki tangan direktur'. Apa yang paling mungkin dibaca orang sekarang?",
+        "options": [
+          "Asisten itu membantu direktur berbuat kejahatan",
+          "Asisten itu memimpin kawanan yang membuat kacau",
+          "Asisten itu mewakili kepentingan pihak asing",
+          "Asisten itu menyalahgunakan seragam dinasnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Dahulu 'kaki tangan' berarti pembantu tepercaya, tetapi kini merujuk pada orang yang membantu kejahatan. Kepanjangan tangan pihak musuh atau asing adalah makna 'antek', dan penyalahgunaan seragam dinas lekat pada 'oknum'.",
+        "evidence_quote": "Orang yang membantu pihak lain melakukan kejahatan (komplotan kriminal).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Nilai rasa 'kaki tangan', 'antek', dan 'bini' sama-sama turun. Dari titik awal seperti apa ketiganya berangkat?",
+        "options": [
+          "Sebutan akrab antaranggota keluarga",
+          "Istilah politik untuk kawan sehaluan",
+          "Gelar yang tinggi dan terhormat",
+          "Sebutan yang netral atau wajar"
+        ],
+        "answer_index": 3,
+        "explanation": "Dahulu 'kaki tangan' berarti pembantu tepercaya, 'antek' berarti pengikut setia, dan 'bini' menjadi sebutan wajar untuk istri. Kaitan dengan keluarga hanya cocok untuk 'bini', sedangkan kaitan 'antek' dengan pihak musuh atau asing adalah makna masa kini.",
+        "evidence_quote": "Pengikut setia atau anak buah (netral).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam bahasa rekaan, 'sembaya' berarti rombongan pedagang. Selama belasan tahun koran di sana memakai kata itu untuk komplotan penipu. Dugaan mana yang paling sesuai dengan pola pejorasi?",
+        "options": [
+          "Para pedagang akan keberatan bila rombongannya disebut 'sembaya'",
+          "Nilai rasanya akan tetap netral karena arti asalnya sudah dikenal",
+          "Arti asalnya akan menguat karena koran makin sering memakainya",
+          "Komplotan penipu akan terdengar lebih sopan bila disebut 'sembaya'"
+        ],
+        "answer_index": 0,
+        "explanation": "Pemakaian yang sering dalam konteks buruk mengikis nilai rasa netral sebuah kata, seperti pada 'gerombolan'. Akibatnya, orang yang dahulu wajar disebut dengan kata itu dapat tersinggung. Arti asal yang dikenal tidak melindungi nilai rasanya.",
+        "evidence_quote": "mengikis nilai rasa netralnya hingga menyisakan konotasi kekerasan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang novelis memakai kata 'antek' dalam dialog tokoh jahatnya. Temannya menyarankan semua kata pejoratif dibuang. Tanggapan mana yang paling tepat?",
+        "options": [
+          "Kata itu perlu dibuang karena tempatnya hanya di berita dan forum resmi",
+          "Kata itu boleh dipakai secara terukur untuk mempertegas watak tokoh",
+          "Kata itu boleh dipakai karena cerita fiksi mengembalikan makna netralnya",
+          "Kata itu perlu diganti karena pembaca akan mengira novelisnya memihak"
+        ],
+        "answer_index": 1,
+        "explanation": "Nilai rasa negatif justru berguna untuk mempertegas tokoh antagonis atau membangun suasana tegang, asalkan dipakai secara terukur. Kata itu bekerja di sana karena makna pejoratifnya masih terasa. Dalam forum resmi, pertimbangannya lain karena mitra tutur bisa tersinggung.",
+        "evidence_quote": "Penulis dapat memanfaatkan leksikon pejoratif secara terukur untuk mempertegas karakter tokoh yang antagonis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pejorasi bisa diumpamakan buah segar yang jatuh ke kubangan kotor: secara biologis masih buah, tetapi orang enggan memakannya. Bagian 'masih buah' mewakili apa pada sebuah kata?",
+        "options": [
+          "Nilai rasa asli kata itu, yang tetap dipercaya orang",
+          "Ingatan buruk pada kata itu, yang terus dibawa penutur",
+          "Hal dasar yang dirujuk kata itu, yang belum berganti",
+          "Bentuk halus dari kata itu, yang siap menggantikannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Benda yang ditunjuk masih sama, seperti buah yang secara biologis tetap buah. Yang berubah adalah penerimaan masyarakat, karena ada ingatan buruk yang melekat. Ingatan itu diwakili oleh kotoran dan bau dari kubangan.",
+        "evidence_quote": "Kendati secara biologis objek tersebut tetaplah buah, masyarakat tutur enggan mengategorikannya lagi sebagai santapan lezat",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_faktor-sosial-dan-budaya-dalam-pergeseran-makna.html": [
+      {
+        "question": "Sebuah istilah tentang kondisi tubuh masih akurat secara biologis, tetapi makin dihindari ketika orang membicarakan sesamanya. Apa yang paling mungkin menurunkan nilai rasanya?",
+        "options": [
+          "Pengetahuan baru kini membuktikan bahwa rujukan biologisnya keliru",
+          "Etika masyarakat kini menilainya terlalu menonjolkan keterbatasan",
+          "Perangkat modern kini meminjam istilah itu untuk menamai fiturnya",
+          "Kalangan medis kini memakainya untuk kondisi tubuh yang berbeda"
+        ],
+        "answer_index": 1,
+        "explanation": "Ketepatan biologis dan nilai rasa adalah dua hal yang terpisah. Etika kontemporer yang menekankan inklusivitas dapat membuat istilah yang akurat terasa mereduksi martabat orang, sehingga masyarakat mengutamakan bentuk lain.",
+        "evidence_quote": "menilai istilah tersebut terlalu menonjolkan keterbatasan fisik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Masyarakat beralih dari kata 'bisu' ke bentuk 'tunawicara'. Pergeseran nilai rasa apa yang terjadi dalam peralihan ini?",
+        "options": [
+          "Keduanya turun karena kondisinya tidak berubah",
+          "Istilah lama turun, sedangkan bentuk baru naik",
+          "Istilah lama tetap, sedangkan bentuk baru naik",
+          "Keduanya naik karena merujuk kondisi yang sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Satu peralihan memuat dua arah sekaligus, yaitu pejorasi pada istilah lama dan ameliorasi pada bentuk baru. Istilah lama mulanya hanya bersifat denotatif, lalu nilai rasanya bergeser setelah etika sosial berubah.",
+        "evidence_quote": "| **Bisu** | Denotatif wicara | **Tunawicara** | Pejorasi istilah lama, ameliorasi bentuk baru |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pakaian yang lazim pada dekade 1920-an terasa janggal bila dipakai berbelanja santai sekarang. Apa yang diterangkan perumpamaan ini tentang kata?",
+        "options": [
+          "Kepantasan kata bergantung pada kesepakatan di zamannya",
+          "Kata lama sudah kurang pantas sejak pertama kali dipakai",
+          "Kepantasan kata makin kuat bila kata itu makin tua usianya",
+          "Kata lama terasa janggal karena yang dirujuknya telah berganti"
+        ],
+        "answer_index": 0,
+        "explanation": "Pakaian itu wajar pada masanya, dan yang bergerak adalah ukuran kepantasannya. Nilai rasa kata pun dapat menjadi usang menurut konvensi masa kini, walaupun rujukannya masih sama.",
+        "evidence_quote": "nilai rasa kata dapat menjadi usang atau berganti muatan emosional sesuai konvensi masa kini",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Empat kata lama sedang berubah cara pemakaiannya. Kata mana yang paling mungkin mengalami ameliorasi dengan cepat?",
+        "options": [
+          "Kata yang menandai jenjang atasan dan bawahan",
+          "Kata yang mulai dipakai untuk pencapaian modern",
+          "Kata yang maknanya akurat sebagai istilah biologis",
+          "Kata yang sudah lama tercatat dalam naskah kuno"
+        ],
+        "answer_index": 1,
+        "explanation": "Kecenderungan ameliorasi berlangsung lebih cepat bila istilah terhubung erat dengan kemajuan. Ketepatan biologis tidak mencegah sebuah kata turun nilainya, dan kata yang menandai subordinasi justru cenderung ditinjau ulang demi kesetaraan.",
+        "evidence_quote": "Apabila sebuah istilah terhubung erat dengan kemajuan dan pencapaian modern, kecenderungan ameliorasi akan berlangsung lebih cepat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebagian kalangan memandang nilai rasa 'buruh' menurun, sedangkan 'karyawan' dinilai naik. Kedua kata itu merujuk orang yang bekerja. Apa yang paling menjelaskan perbedaan pandangan itu?",
+        "options": [
+          "Jumlah orang yang masih memakai tiap kata sehari-hari",
+          "Lamanya tiap kata dipakai dalam sejarah bahasa Indonesia",
+          "Jenis pekerjaan yang diasosiasikan orang dengan tiap kata",
+          "Asal bahasa tiap kata dan cara kata itu dahulu diserap"
+        ],
+        "answer_index": 2,
+        "explanation": "Sebagian kalangan mengaitkan 'buruh' dengan pekerjaan fisik tingkat bawah, sedangkan 'karyawan' diasosiasikan dengan kerja kantor, tata kelola formal, dan keamanan status. Secara historis 'buruh' merujuk pada penyedia tenaga kerja, jadi kesan rendah itu datang dari asosiasi.",
+        "evidence_quote": "Sebagian kalangan memandangnya mengalami pejorasi karena diasosiasikan dengan pekerjaan fisik tingkat bawah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan berhenti memakai kata 'bawahan' dan menggantinya dengan 'rekan kerja'. Perubahan sosial mana yang paling sejalan dengan langkah itu?",
+        "options": [
+          "Tatanan berjenjang bergeser menuju kesetaraan",
+          "Pandangan soal peran gender di kantor bergeser",
+          "Gaya hidup bergeser mengikuti kemajuan perangkat",
+          "Kerja fisik bergeser menuju kerja perkantoran"
+        ],
+        "answer_index": 0,
+        "explanation": "Istilah yang mencerminkan subordinasi diganti ketika masyarakat bergerak dari tatanan feodal ke tatanan yang lebih terbuka. Sebutan 'rekan kerja' diperkenalkan untuk menciptakan relasi yang lebih kolaboratif dan setara.",
+        "evidence_quote": "menciptakan atmosfer relasi kerja yang lebih kolaboratif dan setara",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kata 'wanita' pernah dipromosikan sebagai bentuk yang anggun. Kini dalam diskusi akademik dan gerakan hak sosial, orang sering memilih 'perempuan'. Apa yang ditunjukkan perubahan ini?",
+        "options": [
+          "Kedua kata kini merujuk pada kelompok orang yang berlainan",
+          "Kata yang lebih anggun lebih cocok untuk menegaskan kesetaraan",
+          "Kata yang lama dipromosikan akhirnya terasa kasar bagi penuturnya",
+          "Nilai rasa bisa ditinjau ulang saat pandangan soal gender berubah"
+        ],
+        "answer_index": 3,
+        "explanation": "Ketika kesetaraan gender makin diperhatikan, istilah lama ditinjau ulang, direklamasi, atau diganti. 'Perempuan' dipilih karena menegaskan kedudukan yang setara dan berdaya. Kesan anggun tidak dengan sendirinya berarti setara.",
+        "evidence_quote": "kini ditinjau ulang, direklamasi, atau digantikan dengan padanan yang lebih berbobot etis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Etimologi rakyat mengurai 'wanita' menjadi 'wani ditata' atau berani diatur, sedangkan 'perempuan' punya pertalian dengan kata 'empu'. Kesan apa yang dibawa kedua kaitan itu?",
+        "options": [
+          "'Wanita' dan 'perempuan' sama-sama terkesan anggun",
+          "'Wanita' terkesan rapi, 'perempuan' terkesan domestik",
+          "'Wanita' terkesan berani, 'perempuan' terkesan patuh",
+          "'Wanita' terkesan dibatasi, 'perempuan' terkesan mandiri"
+        ],
+        "answer_index": 3,
+        "explanation": "Tafsir 'berani diatur' bernada membatasi peran walaupun memuat kata berani. Kata 'empu' melambangkan keutamaan, kehormatan, dan kemandirian. Asosiasi domestikasi justru dilekatkan sebagian pemerhati bahasa pada kata 'wanita'.",
+        "evidence_quote": "(*wani ditata* atau berani diatur) yang bernada membatasi peran",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam model N baru = N lama + F sosial + F budaya, ada dua pengaruh. Kata P dihindari karena dianggap melanggar kesetaraan hak. Kata Q naik karena tren gaya hidup digital. Di bagian mana tiap pengaruh itu dicatat?",
+        "options": [
+          "P pada F budaya, sedangkan Q pada F sosial",
+          "P dan Q pada F sosial, sebab keduanya menyangkut masyarakat",
+          "P pada F sosial, sedangkan Q pada F budaya",
+          "P pada N lama, sedangkan Q pada F budaya"
+        ],
+        "answer_index": 2,
+        "explanation": "F sosial memuat kesepakatan norma, etika, dan kesetaraan hak. F budaya memuat tren teknologi, modernisasi, dan gaya hidup. N lama hanya mencatat nilai rasa asal sebelum pengaruh baru ditambahkan.",
+        "evidence_quote": "Variabel pengaruh kesepakatan norma, etika, dan kesetaraan hak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Nilai rasa sebuah kata dihitung dengan N baru = N lama + F sosial + F budaya. Diketahui N lama = −2, F sosial = −1, dan F budaya = 4. Apa kesimpulannya?",
+        "options": [
+          "N baru = 1, jadi nilai rasanya turun",
+          "N baru = 3, jadi nilai rasanya naik",
+          "N baru = 1, jadi nilai rasanya naik",
+          "N baru = −3, jadi nilai rasanya turun"
+        ],
+        "answer_index": 2,
+        "explanation": "Hitungannya −2 + (−1) + 4 = 1. Nilai 1 lebih tinggi daripada nilai asal −2, jadi arahnya ameliorasi walaupun faktor sosial menekan ke bawah. Hasil 3 muncul bila N lama terlupa, dan −3 muncul bila F budaya terlupa.",
+        "evidence_quote": "N_{\\text{baru}} = N_{\\text{lama}} + F_{\\text{sosial}} + F_{\\text{budaya}}",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_peran-politik-dan-rekayasa-bahasa.html": [
+      {
+        "question": "Nilai rasa sebuah kata naik dalam dua tahun. Temuan mana yang paling kuat menunjukkan bahwa kenaikan itu hasil rekayasa bahasa?",
+        "options": [
+          "Nilai rasa kata itu naik lebih tinggi daripada kata lain yang artinya mirip",
+          "Kata itu sudah masuk kamus dengan keterangan sebagai ragam hormat",
+          "Pedoman siaran sebuah lembaga mewajibkan kata itu demi dukungan bagi programnya",
+          "Kata itu makin sering terdengar dalam percakapan warga dari berbagai kelompok usia"
+        ],
+        "answer_index": 2,
+        "explanation": "Rekayasa bahasa ditandai oleh upaya yang sadar dan terstruktur demi suatu kepentingan. Pemakaian yang meluas atau masuknya kata ke kamus hanya menunjukkan bahwa pergeseran terjadi, sedangkan perancangnya belum terlihat.",
+        "evidence_quote": "rekayasa bahasa membuktikan bahwa perubahan nilai rasa dapat diproduksi secara sadar dan terstruktur",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kota mengganti sebutan \"larangan keluar malam\" menjadi \"jam istirahat kota\" di semua papan dan siarannya. Apa yang diperkirakan oleh analogi lensa penyaring?",
+        "options": [
+          "Kesan warga akan tetap, sebab isi aturannya tidak berubah",
+          "Kesan warga dapat berubah, sedangkan isi aturannya tetap",
+          "Kesan warga dan isi aturannya bergeser bersama ke arah yang lebih ramah",
+          "Isi aturannya ikut melunak, mengikuti kesan warga yang membaik"
+        ],
+        "answer_index": 1,
+        "explanation": "Lensa mengubah cara sesuatu terlihat, sementara benda yang dilihat tetap sama. Begitu pula sebutan baru dapat membuat aturan lebih mudah diterima tanpa menyentuh fakta di baliknya.",
+        "evidence_quote": "tanpa mengubah fakta material yang mendasarinya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua kelompok ingin menaikkan nilai rasa kata yang sama. Kelompok A punya kepentingan politik 5 dan jangkauan narasi 1. Kelompok B punya kepentingan 2 dan jangkauan 4. Dengan model N akhir = N awal + (I × K), siapa yang menggeser kata itu lebih jauh?",
+        "options": [
+          "Belum bisa ditentukan, sebab nilai rasa awal kata itu belum diketahui",
+          "Kelompok B, sebab hasil kali kedua faktornya lebih besar",
+          "Kelompok A, sebab kepentingan politiknya jauh lebih kuat",
+          "Keduanya setara, sebab jumlah kedua faktornya sama besar"
+        ],
+        "answer_index": 1,
+        "explanation": "Kelompok A menghasilkan 5 × 1 = 5, sedangkan kelompok B menghasilkan 2 × 4 = 8. Nilai awal katanya sama bagi kedua kelompok, jadi selisih gesernya cukup dilihat dari hasil kali kepentingan dan jangkauan.",
+        "evidence_quote": "N_{\\text{akhir}} = N_{\\text{awal}} + (I \\times K)",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pemerintah daerah memangkas subsidi angkutan dan menamainya \"kalibrasi subsidi\". Kesan apa yang paling mungkin dibentuk oleh istilah itu?",
+        "options": [
+          "Pemangkasan itu prosedur teknis yang wajar dan terukur",
+          "Pemangkasan itu tahap persiapan menuju keluarga yang lebih sejahtera",
+          "Pemangkasan itu perbaikan tata kota yang menguntungkan penumpang",
+          "Pemangkasan itu jeda sementara sebelum subsidi kembali seperti semula"
+        ],
+        "answer_index": 0,
+        "explanation": "Istilah teknokratis seperti ini bekerja mirip \"penyesuaian harga\", yang memberi kesan urusan teknis yang berimbang. Kesan jeda sementara adalah efek yang dikaitkan dengan sebutan lain, yaitu \"dirumahkan\".",
+        "evidence_quote": "Memberi impresi prosedur teknis yang wajar, terukur, dan berimbang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sejak kata \"miskin\" diganti \"prasejahtera\" dalam rapat, para peserta membahas ketimpangan dengan lebih santai. Kesimpulan mana yang didukung oleh pengamatan itu?",
+        "options": [
+          "Sebutan baru mulai menaikkan daya beli, sebab keluarga itu dipandang lebih mampu",
+          "Sebutan baru memperjelas penyebab ketimpangan, sehingga pembahasannya terasa lebih ringan",
+          "Sebutan baru menandai keluarga itu memasuki fase persiapan, sedangkan ketimpangannya mulai menyempit",
+          "Sebutan baru menata kenyamanan pembicara, sedangkan daya beli keluarga perlu dilihat tersendiri"
+        ],
+        "answer_index": 3,
+        "explanation": "Suasana rapat yang santai menunjukkan efek pada penutur dan audiens. Kondisi ekonomi keluarga yang dibicarakan tidak serta-merta ikut naik hanya karena sebutannya diganti.",
+        "evidence_quote": "terutama menata kenyamanan psikologis penutur dan audiens ketika mendiskusikan ketimpangan ekonomi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga orang merusak pagar balai kota dan disebut \"perusuh\" dalam siaran resmi. Sebulan kemudian, siaran itu memakai sebutan yang sama untuk seluruh serikat mereka, juga anggota yang tidak hadir. Mekanisme pejorasi apa yang terlihat pada bulan kedua?",
+        "options": [
+          "Pelabelan kata netral",
+          "Desensitisasi empati",
+          "Dehumanisasi",
+          "Generalisasi semantik"
+        ],
+        "answer_index": 3,
+        "explanation": "Istilah yang sudah buruk diperluas ke seluruh anggota tanpa pembedaan. Pelabelan lain lagi: di sana sebuah kata netral ditautkan dengan penyimpangan atau ancaman, padahal \"perusuh\" sejak awal sudah bernada negatif.",
+        "evidence_quote": "Memperluas cakupan istilah pejoratif ke seluruh anggota kelompok tanpa pembedaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam periode politik tertentu, kata \"aktivis\" pernah diberi muatan negatif. Apa keuntungan pemaknaan ulang itu bagi aparatur negara?",
+        "options": [
+          "Warga lebih mudah membedakan pengkritik yang tertib dari yang merusak",
+          "Pengkritik terdorong menyampaikan pendapat lewat jalur yang lebih resmi",
+          "Kata itu memperoleh batas hukum yang jelas sehingga pelanggaran mudah dibuktikan",
+          "Tindakan terhadap pengkritik tampak seperti upaya menjaga ketertiban"
+        ],
+        "answer_index": 3,
+        "explanation": "Setelah \"aktivis\" dimaknai sebagai pengacau ketertiban, meredam kritik dapat dibenarkan atas nama ketertiban umum. Pemaknaan ulang ini menggeser nilai rasa kata, dan hal itu berbeda dari menetapkan batas hukum yang jelas.",
+        "evidence_quote": "mempermudah aparatur negara meredam kritik publik atas dasar pemeliharaan ketertiban umum",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah berita menulis: \"Para penjaga sungai membawa harapan kampung ke depan gerbang pabrik.\" Berita lain menulis tentang massa yang berkerumun di gerbang yang sama. Apa kerja diksi pada berita pertama?",
+        "options": [
+          "Memberi aksi itu legitimasi moral lewat ameliorasi",
+          "Menyampaikan aksi itu secara netral karena faktanya sesuai",
+          "Meredam penolakan warga dengan menghaluskan dampak pabrik",
+          "Membingkai aksi itu sebagai gangguan lewat pejorasi halus"
+        ],
+        "answer_index": 0,
+        "explanation": "\"Penjaga sungai\" dan \"harapan kampung\" mengangkat nilai rasa para peserta aksi, seperti halnya \"pejuang keadilan\" dan \"aspirasi\". Fakta yang benar tetap dapat dibingkai lewat pilihan kata, jadi kesesuaian fakta belum berarti netral.",
+        "evidence_quote": "memberikan legitimasi moral dan etis terhadap gerakan protes",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebutan \"pengkhianat\" ditempelkan pada pedagang yang memprotes sewa, lalu klub sepeda, lalu panitia lomba, tanpa alasan yang serupa. Dampak mana yang paling langsung mengenai kata itu sendiri?",
+        "options": [
+          "Erosi makna",
+          "Polarisasi wacana",
+          "Desensitisasi empati",
+          "Ameliorasi strategis"
+        ],
+        "answer_index": 0,
+        "explanation": "Kata yang dilekatkan serampangan ke berbagai kelompok kehilangan ketajaman artinya. Polarisasi menggambarkan akibat pada masyarakat, yaitu warga yang terkotak-kotak karena stigma.",
+        "evidence_quote": "Kata kehilangan ketajaman semantis ketika sebuah label dilekatkan secara serampangan ke berbagai kelompok berbeda.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu menemukan istilah \"penataan permukiman\" dalam siaran resmi dan sudah memahami arti harfiahnya. Langkah apa yang membuat bacaanmu menjadi analisis kritis?",
+        "options": [
+          "Mencari padanan asing yang maknanya paling dekat dengan istilah itu",
+          "Membandingkan arti istilah itu di beberapa kamus rujukan",
+          "Menelusuri kepentingan siapa yang dilayani oleh istilah itu",
+          "Mencocokkan bentuk istilah itu dengan kaidah pembentukan kata"
+        ],
+        "answer_index": 2,
+        "explanation": "Arti harfiah hanyalah pijakan awal. Analisis kritis melangkah ke pertanyaan tentang kepentingan sosial politik di balik terpilihnya istilah itu, sedangkan membuka lebih banyak kamus masih berhenti pada arti harfiah.",
+        "evidence_quote": "analisis kritis meneliti kepentingan sosial politik di balik pemilihan istilah tersebut",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_hubungan-dengan-eufemisme-dan-disfemisme.html": [
+      {
+        "question": "Empat petugas sekolah ditanya mengapa mereka memakai sebuah sebutan yang terdengar halus. Jawaban mana yang paling menandakan eufemisme?",
+        "options": [
+          "\"Kupilih supaya orang tua murid yang mendengarnya tidak tersinggung\"",
+          "\"Sebutan itu sudah puluhan tahun dipakai semua orang di mana pun\"",
+          "\"Sejak kecil aku mendengarnya sebagai sebutan yang biasa dipakai\"",
+          "\"Aku baru tahu dari kalian bahwa dahulu sebutan itu bernada rendah\""
+        ],
+        "answer_index": 0,
+        "explanation": "Eufemisme digunakan secara sadar sebagai alat retorika, misalnya untuk menjaga perasaan mitra tutur. Kata yang dipakai semua orang tanpa pertimbangan khusus lebih cocok dengan ameliorasi, yang berlangsung kolektif dan sering kali tanpa disadari.",
+        "evidence_quote": "Digunakan secara sadar dan sengaja sebagai alat retorika.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tengah debat, seorang pengulas menyebut novel lawannya \"tumpukan kertas\". Di luar debat itu, orang tetap memakai kata \"novel\" dan \"tumpukan kertas\" dengan rasa seperti biasa. Bagaimana gejala ini digolongkan?",
+        "options": [
+          "Eufemisme, sebab sebutan baru itu menghindari kata yang sebenarnya",
+          "Disfemisme, sebab seorang penutur sengaja memilih sebutan yang merendahkan",
+          "Pejorasi, sebab kata yang netral digantikan oleh sebutan yang merendahkan",
+          "Pejorasi, sebab kata \"novel\" turun nilai rasanya bagi peserta debat"
+        ],
+        "answer_index": 1,
+        "explanation": "Sebutan itu dipilih secara sadar untuk mendelegitimasi karya lawan pada satu peristiwa tutur. Pejorasi baru tepat bila nilai rasa sebuah kata menurun secara menetap di masyarakat, padahal kedua kata ini tetap seperti biasa.",
+        "evidence_quote": "Penutur secara sadar memanfaatkan leksem bernilai rasa rendah guna mendelegitimasi bobot intelektual dan kredibilitas lawan bicara.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebutan sebuah profesi telah dipakai tiga generasi oleh semua kalangan. Kini sebutan itu terasa terhormat di situasi apa pun, padahal dulu terdengar rendah. Gambaran bangunan mana yang paling cocok?",
+        "options": [
+          "Hunian megah yang dibiarkan runtuh menjadi puing",
+          "Ruangan sama yang diberi lampu sorot dingin",
+          "Gudang kumuh yang dirombak menjadi paviliun",
+          "Ruangan sama yang diberi lampu bernuansa hangat"
+        ],
+        "answer_index": 2,
+        "explanation": "Kenaikan yang menetap digambarkan sebagai renovasi struktur. Lampu hangat memang memberi kesan ramah, tetapi dapat diganti seketika, sehingga lebih cocok untuk eufemisme.",
+        "evidence_quote": "Ketika gudang kumuh dirombak total menjadi paviliun elegan, terjadi perubahan fisik yang permanen (ameliorasi).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah sebutan halus sudah dikenalkan ke publik, dan warga mulai membatasi kata lama yang dinilai kurang empatik. Apa yang masih harus terjadi sebelum gejala ini layak disebut ameliorasi?",
+        "options": [
+          "Sebutan halus itu mendapat kedudukan terhormat yang menetap",
+          "Kata lama makin dihindari karena dinilai terlalu lugas",
+          "Sebutan halus itu dikenalkan lagi pada lebih banyak acara publik",
+          "Kata lama dipakai kembali dengan maksud yang lebih halus"
+        ],
+        "answer_index": 0,
+        "explanation": "Pengenalan sebutan adalah fase eufemisme, dan pembatasan kata lama adalah fase konsolidasi. Fase ameliorasi baru tercapai ketika kata baru resmi dan permanen berkedudukan lebih tinggi daripada kata yang digantikannya.",
+        "evidence_quote": "resmi memperoleh kedudukan yang lebih tinggi dan terhormat secara permanen",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perusahaan air mengumumkan \"penyesuaian tarif\". Seorang mahasiswa menyimpulkan bahwa kata \"naik\" telah mengalami pejorasi, sebab perusahaan menghindarinya. Apa yang keliru dalam penalarannya?",
+        "options": [
+          "Ia melewatkan bahwa \"penyesuaian\" adalah bentuk disfemisme dari \"kenaikan\"",
+          "Ia menilai terlalu dini, sebab pejorasi kata \"naik\" baru sampai fase konsolidasi",
+          "Ia melewatkan bahwa kata \"naik\" sedang mengalami ameliorasi di bidang ekonomi",
+          "Ia membaca strategi penghalusan sebagai perubahan nilai pada kata yang dihindari"
+        ],
+        "answer_index": 3,
+        "explanation": "Penutur memilih \"penyesuaian\" untuk meredam gejolak dan penolakan publik, dan itu termasuk eufemisme. Makna leksikal \"naik\" sendiri tidak ikut turun hanya karena kata itu dihindari dalam satu pengumuman.",
+        "evidence_quote": "Makna leksikal kata *naik* sendiri tidak mengalami pejorasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kata \"oknum\" dinilai sudah melewati tahap disfemisme dan masuk pejorasi. Pengamatan mana yang paling mendukung penilaian itu?",
+        "options": [
+          "Akar teologis kata itu dahulu bermakna pribadi atau perseorangan",
+          "Masyarakat spontan menangkapnya sebagai pelaku pelanggaran",
+          "Penulis berita memilihnya untuk menambah nada sinis pada satu laporan",
+          "Kata itu lebih kasar daripada sebutan resmi bagi tersangka"
+        ],
+        "answer_index": 1,
+        "explanation": "Tanggapan spontan dari masyarakat menunjukkan bahwa konotasi buruknya sudah melekat pada kata itu. Makna lamanya yang netral hanya memberi tahu titik awal, sedangkan pilihan seorang penulis demi nada sinis masih merupakan ciri disfemisme.",
+        "evidence_quote": "masyarakat secara spontan memahaminya sebagai perujuk pelaku kejahatan atau pelanggar aturan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dengan rumus CS = V + K, sebuah kata punya nilai leksikal V = 2. Dalam satu debat, skor konotasinya menjadi −3, padahal V kata itu tidak berubah. Berapa nilai K dan gejala apa yang terjadi?",
+        "options": [
+          "K = −5, dan gejalanya pejorasi",
+          "K = −1, dan gejalanya disfemisme",
+          "K = −5, dan gejalanya disfemisme",
+          "K = −1, dan gejalanya pejorasi"
+        ],
+        "answer_index": 2,
+        "explanation": "Dari −3 = 2 + K diperoleh K = −5. Karena V tetap dan yang diolah penutur adalah konteksnya, gejala ini tergolong disfemisme. Pejorasi terjadi bila V itu sendiri yang turun secara permanen.",
+        "evidence_quote": "relatif konstan, sementara penutur mengolah variabel",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah tim merekam percakapan petugas loket selama satu hari kerja. Pertanyaan mana yang dapat dijawab langsung dengan rekaman itu?",
+        "options": [
+          "Sejak kapan sebutan lama untuk petugas mulai terasa rendah",
+          "Seberapa mantap sebuah penghalus mengendap menjadi ameliorasi",
+          "Penghalus apa yang dipilih petugas saat menolak permohonan",
+          "Apakah kata \"pemohon\" sudah naik nilai rasanya di masyarakat"
+        ],
+        "answer_index": 2,
+        "explanation": "Rekaman sehari memotret peristiwa tutur sesaat, sehingga cocok untuk kajian eufemisme yang bersifat sinkronis. Tiga pertanyaan lain menyangkut naik turunnya nilai kata dan menuntut data dari rentang waktu yang panjang.",
+        "evidence_quote": "**Sinkronis** (terjadi sesaat pada konteks peristiwa komunikasi).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah akun memakai istilah netral untuk pekerja lepas sebagai ejekan. Perkembangan mana yang akan mengubah kasus ini dari disfemisme menjadi pejorasi?",
+        "options": [
+          "Pemilik akun mengakui bahwa istilah itu sengaja ia pilih",
+          "Para pekerja lepas membalas dengan ejekan untuk pemilik akun",
+          "Akun itu mengganti istilahnya dengan sebutan yang jauh lebih kasar",
+          "Ejekan itu dipakai luas sampai rasa buruknya menetap pada istilahnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemakaian masif untuk melabeli suatu kelompok dapat mengubah kata netral menjadi berkonotasi buruk secara permanen. Pengakuan bahwa istilah itu sengaja dipilih justru menegaskan sifat disfemisme, yaitu alat retorika yang dipakai secara sadar.",
+        "evidence_quote": "dapat mengubah leksem yang semula netral menjadi berkonotasi peyoratif secara permanen",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penggantian kata \"wafat\" dengan \"koit\" bergerak ke arah tertentu. Penggantian mana yang bergerak ke arah yang sama?",
+        "options": [
+          "\"Kakus\" diganti \"kamar kecil\"",
+          "\"Bodoh\" diganti \"kurang teliti\"",
+          "\"Gagal\" diganti \"belum berhasil\"",
+          "\"Rumah\" diganti \"kandang\""
+        ],
+        "answer_index": 3,
+        "explanation": "\"Koit\" menggantikan kata netral dengan bentuk yang lebih kasar, dan itulah disfemisme. Menyebut rumah seseorang \"kandang\" bergerak ke arah serupa, sedangkan tiga penggantian lain melunakkan kata yang terasa lebih keras.",
+        "evidence_quote": "guna menggantikan kata netral *meninggal dunia* atau *wafat*",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/09_proses-psikologis-di-balik-perubahan-makna.html": [
+      {
+        "question": "Seorang temanmu kesal setiap mendengar kata \"piknik\" karena pernah kehujanan seharian. Mengapa hal ini belum dapat disebut pejorasi?",
+        "options": [
+          "Kata itu belum digantikan oleh sebutan lain yang lebih halus",
+          "Catatan buruk itu baru menempel di benak satu penutur",
+          "Kata itu termasuk kosakata teknis yang sulit bergeser nilainya",
+          "Definisi kamus kata itu belum disesuaikan dengan pengalamannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam analogi catatan tempel, sebuah kata bergeser ketika ribuan penutur menempelkan catatan merah serupa secara konsisten. Rasa kesal seorang temanmu memang mengandung emosi, tetapi belum menjadi asosiasi bersama.",
+        "evidence_quote": "Ketika ribuan penutur menempelkan catatan merah serupa secara konsisten, representasi kata tersebut secara kolektif bergeser menjadi buruk.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kata P adalah nama jenis sekrup dan muncul di ribuan buku manual. Kata Q adalah sebutan jabatan yang dikagumi dan muncul lebih jarang. Kata mana yang maknanya diperkirakan bergeser lebih cepat?",
+        "options": [
+          "Kata P, sebab kata teknis belum terikat pada nilai rasa tertentu",
+          "Kata Q, sebab muatan prestisenya diproses lebih intensif",
+          "Kata P, sebab kemunculannya jauh lebih sering",
+          "Kata Q, sebab kata yang jarang muncul mudah dilupakan artinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Informasi bermuatan emosi, termasuk prestise, diproses lebih intensif, sehingga katanya bergeser lebih cepat daripada kosakata teknis yang netral. Frekuensi tinggi nama sekrup tidak membawa muatan emosi seperti itu.",
+        "evidence_quote": "mengalami pergeseran makna jauh lebih cepat dibandingkan kosakata teknis yang netral",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer kerap memakai kata \"evaluasi\". Dengan logika pengondisian klasik, pola pemakaian mana yang paling mungkin membuat kata itu sendiri memicu rasa tegang?",
+        "options": [
+          "Diucapkan secara ajek menjelang pemotongan bonus",
+          "Diucapkan bergantian pada acara syukuran dan acara teguran",
+          "Diucapkan bersama definisi lengkap dari buku panduan",
+          "Diucapkan setiap hari dalam laporan rutin yang datar"
+        ],
+        "answer_index": 0,
+        "explanation": "Kata memicu kesan negatif setelah terus-menerus dipasangkan dengan situasi tidak menyenangkan. Sering diucapkan saja belum cukup, sebab laporan yang datar tidak memberi pasangan pengalaman buruk.",
+        "evidence_quote": "secara ajek dipasangkan dengan situasi yang tidak menyenangkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Koruptor\" dan \"maling\" sama-sama merujuk pada pengambil hak orang lain, tetapi \"koruptor\" kerap terasa lebih berjarak. Apa penjelasannya menurut teori skema?",
+        "options": [
+          "Skemanya memuat kerugian yang lebih kecil, sedangkan skema \"maling\" memuat kerugian besar",
+          "Skemanya masih kosong karena kata itu lebih baru, sedangkan skema \"maling\" sudah lama terisi",
+          "Skemanya memuat definisi teknis saja, sedangkan skema \"maling\" memuat rekaman emosi",
+          "Skemanya terisi figur berdasi dan kantor, sedangkan skema \"maling\" terisi kejahatan jalanan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kedua sebutan mengaktifkan gambaran yang berbeda di benak, dan gambaran itu dipengaruhi persepsi visual serta status sosial. Besar kerugian tidak dipakai sebagai penjelas, sebab substansi kedua tindakan dinilai sama.",
+        "evidence_quote": "skema mental mengaitkan *koruptor* dengan figur berdasi, birokrasi, dan ruang kantor",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pegawai baru merasa sebutan lama untuk petugas kebersihan biasa saja. Setelah melihat rekan-rekannya menghindari sebutan itu, ia ikut memakai sebutan baru supaya tidak dicap kasar. Proses psikologis apa yang paling menjelaskan perubahannya?",
+        "options": [
+          "Pengondisian klasik",
+          "Bias negativitas",
+          "Konformitas sosial",
+          "Skema kognitif"
+        ],
+        "answer_index": 2,
+        "explanation": "Ia menyelaraskan pilihan kata dengan kelompoknya karena tekanan sosial, yaitu agar tidak dicap kasar. Pada pengondisian klasik, kata itu sendiri yang lambat laun memicu kesan negatif padanya.",
+        "evidence_quote": "penutur lain akan menghindari kata tersebut agar tidak dicap tidak beradab",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua kemasan berisi keripik yang sama persis. Yang satu berlabel \"Potongan Pilihan\", yang lain \"Sisa Potongan\". Apa yang membuat calon pembeli menilai keduanya berbeda?",
+        "options": [
+          "Bias negativitas terhadap makanan ringan kemasan",
+          "Konformitas dengan pilihan pembeli sebelumnya",
+          "Denotasi bahan yang dijelaskan oleh label",
+          "Asosiasi yang diaktifkan oleh kata pada label"
+        ],
+        "answer_index": 3,
+        "explanation": "Kata \"sisa\" memicu skema tentang limbah dan mutu rendah, sedangkan \"pilihan\" mengaktifkan asosiasi mutu tinggi. Isinya sama, jadi perbedaan penilaian datang dari muatan konotasi katanya.",
+        "evidence_quote": "kata *sisa* memicu skema mental terkait limbah dan kualitas rendah",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pada minggu yang sama, nama sebuah festival muncul dalam satu kabar baik dan satu kabar buruk yang sama besarnya. Kesan publik seperti apa yang diperkirakan terbentuk terhadap nama itu?",
+        "options": [
+          "Kesan dari kabar yang datang terakhir menghapus yang pertama",
+          "Kesan dari kabar baik bertahan karena festival identik dengan hiburan",
+          "Kesan dari kabar buruk cenderung lebih kuat melekat",
+          "Kedua kesan saling meniadakan sehingga nilainya tetap"
+        ],
+        "answer_index": 2,
+        "explanation": "Manusia cenderung memproses, mengingat, dan merespons rangsangan negatif lebih kuat daripada yang positif, dan ini disebut negativity bias (bias negativitas). Karena itu dua kabar yang sama besar tidak otomatis berimbang di benak publik.",
+        "evidence_quote": "memproses, mengingat, dan merespons stimulus negatif secara lebih kuat daripada stimulus positif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kata tercemar oleh satu skandal dalam seminggu. Panitia lalu menjadwalkan kampanye positif, juga seminggu, dan yakin nilai rasanya akan pulih. Anggapan mana yang menjadi titik lemah rencana mereka?",
+        "options": [
+          "Nilai rasa kata naik secepat ia turun",
+          "Nilai rasa kata bergantung pada persepsi banyak orang",
+          "Nilai rasa kata dapat dipulihkan lewat wacana",
+          "Nilai rasa kata dapat turun akibat satu peristiwa"
+        ],
+        "answer_index": 0,
+        "explanation": "Pencemaran bisa berlangsung cepat akibat satu peristiwa, sedangkan pemulihan memerlukan wacana berkesinambungan selama bertahun-tahun. Memakai wacana untuk memulihkan kata itu masuk akal, tetapi jadwal seminggunya yang bermasalah.",
+        "evidence_quote": "pemulihan kata yang berkonotasi buruk memerlukan waktu bertahun-tahun melalui rekayasa wacana yang berkesinambungan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kata \"stok\" lazim dipakai untuk barang dan terdengar netral di gudang. Seorang manajer menyebut calon karyawan \"stok baru\", dan mereka merasa direndahkan. Penjelasan mana yang paling sesuai?",
+        "options": [
+          "Kebiasaan memakainya untuk barang ikut terbawa saat mengenai orang",
+          "Kata itu memiliki definisi kamus yang bernada menghina manusia",
+          "Kata itu terlalu teknis sehingga maksud manajer salah ditangkap",
+          "Kata itu sudah mengalami pejorasi, juga ketika dipakai untuk barang"
+        ],
+        "answer_index": 0,
+        "explanation": "Rasa merendahkan dapat muncul ketika kata yang lazim untuk satu golongan dipindahkan ke manusia, seperti kata yang lazim dipakai untuk hewan. Di gudang kata itu tetap netral, jadi nilai rasanya belum turun secara umum.",
+        "evidence_quote": "lazim dipakai untuk hewan, sehingga terasa merendahkan bila dipakai untuk manusia",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sebutan yang dulu biasa saja kini rutin dipakai dalam pidato penghargaan dan acara kenegaraan. Apa yang diperkirakan oleh pola \"kata ditambah konteks sosial\"?",
+        "options": [
+          "Nilai rasanya tetap karena definisi kamusnya belum berubah",
+          "Nilai rasanya naik karena terus bersanding dengan penghormatan",
+          "Nilai rasanya turun karena pemakaian rutin membuatnya terasa klise",
+          "Nilai rasanya naik karena artinya menyempit ke urusan negara"
+        ],
+        "answer_index": 1,
+        "explanation": "Konteks yang berulang membentuk makna baru, dan konteks penghormatan mendorong ameliorasi seperti pada kata \"wanita\". Nilai rasa itu dapat bergeser walaupun definisi kamusnya belum berubah.",
+        "evidence_quote": "Digunakan dalam wacana penghormatan dan ranah publik",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/10_analisis-diakronis.html": [
+      {
+        "question": "Sebuah tim mengumpulkan sepuluh juta kalimat dari satu bulan yang sama, lalu menyatakan sebuah kata telah mengalami ameliorasi. Data apa yang paling mereka perlukan agar pernyataan itu bisa diuji?",
+        "options": [
+          "Latar belakang penulis setiap kalimat",
+          "Pemakaian kata itu pada kurun waktu lain",
+          "Pemakaian sinonim kata itu pada bulan tersebut",
+          "Tambahan kalimat dari bulan yang sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Data satu bulan hanya memotret keadaan statis, atau sinkronis. Pernyataan tentang naiknya nilai rasa bersifat diakronis, sehingga memerlukan pembanding dari masa yang berbeda, sebesar apa pun data satu bulannya.",
+        "evidence_quote": "analisis diakronis menelusuri alur perubahan semantik secara kronologis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang kolektor menyerahkan lembaran lontar yang memuat kata yang sedang kamu teliti. Pekerjaan mana yang menjadi inti tahap heuristik dan filologi terhadap lontar itu?",
+        "options": [
+          "Membandingkan arti katanya dengan surat dari abad lain",
+          "Menghitung porsi kemunculan katanya dalam pangkalan data",
+          "Memeriksa keaslian lontar itu sebagai bukti tertulis",
+          "Menetapkan arti bakunya untuk dimuat dalam kamus"
+        ],
+        "answer_index": 2,
+        "explanation": "Tahap ini berurusan dengan penemuan dan autentikasi dokumen. Membandingkan arti lintas abad baru dikerjakan sesudahnya, pada tahap kontekstualisasi, ketika datanya sudah teridentifikasi.",
+        "evidence_quote": "Penemuan dan autentikasi dokumen teks tertua",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam korpus 1950 yang berisi 1 juta kata, sebuah kata muncul 300 kali. Dalam korpus 2000 yang berisi 4 juta kata, kata itu muncul 600 kali. Dengan F = n/T, bagaimana frekuensi relatifnya berubah?",
+        "options": [
+          "Turun dari 0,0003 menjadi 0,00015",
+          "Naik dari 0,0003 menjadi 0,0006",
+          "Tetap di 0,0003 karena korpusnya ikut membesar",
+          "Naik dari 0,00015 menjadi 0,0003"
+        ],
+        "answer_index": 0,
+        "explanation": "300 dibagi 1 juta adalah 0,0003, sedangkan 600 dibagi 4 juta adalah 0,00015. Jumlah kemunculannya memang berlipat dua, tetapi pembaginya harus total kata pada periode yang sama, dan total itu berlipat empat.",
+        "evidence_quote": "melambangkan total keseluruhan kata dalam korpus pada periode yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Alat digital baru membuat orang memakai kata lama dengan arti baru. Arti itu masih bersaing dengan arti lama dan belum dicatat kamus rujukan. Kata itu sedang berada pada tahap apa?",
+        "options": [
+          "Rekristalisasi",
+          "Kodifikasi",
+          "Etimon",
+          "Pergeseran primer"
+        ],
+        "answer_index": 3,
+        "explanation": "Perjumpaan dengan teknologi baru memicu perubahan makna, dan itulah pergeseran primer. Rekristalisasi menunggu makna baru terstandar dan diakui kamus seperti KBBI, padahal pengakuan itu belum terjadi di sini.",
+        "evidence_quote": "Transformasi semantik akibat kontak budaya, perjumpaan teknologi baru, atau pergantian struktur sosial.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru menilai arti baru sebuah kata di kalangan remaja sebagai penyimpangan yang akan tetap salah. Tanggapan mana yang sejalan dengan temuan kajian diakronis?",
+        "options": [
+          "Arti itu tetap menyimpang selama naskah tertua mencatat arti yang berbeda",
+          "Arti itu menjadi baku begitu frekuensinya melampaui arti lama dalam korpus",
+          "Arti itu dapat menjadi baku bila masyarakat menerimanya secara konsisten",
+          "Arti itu sudah baku sekarang karena remaja menentukan arah perubahan bahasa"
+        ],
+        "answer_index": 2,
+        "explanation": "Variasi pada satu masa dapat menjadi kaidah pada masa berikutnya ketika diterima secara konsisten oleh masyarakat tutur. Naskah tertua merekam makna asal, dan angka frekuensi mengukur pemakaian, tetapi keduanya tidak menetapkan bakunya sebuah arti.",
+        "evidence_quote": "dapat menjadi kaidah baku di masa depan saat diterima secara konsisten oleh masyarakat tutur",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam naskah Melayu abad ke-19, seorang tokoh menyebut tetangganya \"canggih\". Seorang pembaca masa kini menafsirkannya sebagai pujian atas kecerdasan. Apa kekeliruannya?",
+        "options": [
+          "Ia memilih arti kecerdasan, padahal saat itu artinya berkemampuan teknis tinggi",
+          "Ia mengira kata itu bernilai positif, padahal saat itu nilainya masih netral",
+          "Ia mengabaikan asal bahasa Inggris, padahal saat itu katanya baru diserap",
+          "Ia memakai nilai rasa yang lebih muda, padahal saat itu kata tersebut berupa teguran"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada masa itu \"canggih\" bernada negatif, seperti cerewet atau suka membantah. Asosiasi kecerdasan baru hadir pada pertengahan abad ke-20, jadi pembaca itu membawa nilai rasa yang datang belakangan ke teks lama.",
+        "evidence_quote": "ungkapan tersebut akan dianggap sebagai teguran atas sikap yang menjengkelkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa peran kata Inggris \"sophisticated\" dalam perjalanan kata \"canggih\"?",
+        "options": [
+          "Padanan yang membawa asosiasi kecerdasan berpikir",
+          "Istilah saingan yang menggeser kata itu dari sastra",
+          "Sebutan sinis yang menguatkan arti cerewet",
+          "Etimon yang ejaannya disesuaikan menjadi \"canggih\""
+        ],
+        "answer_index": 0,
+        "explanation": "Saat istilah asing diterjemahkan pada pertengahan abad ke-20, \"canggih\" dipilih sebagai padanannya dan nilai rasanya mulai naik. Kata itu sudah hidup dalam sastra Melayu sebelumnya, sehingga ia tidak berasal dari kata Inggris tersebut.",
+        "evidence_quote": "dipadankan dengan kata bahasa Inggris *sophisticated* karena asosiasi kecerdasan berpikir",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pasal undang-undang lama memuat kata yang artinya kini sudah bergeser. Praktisi hukum ingin menerapkan kajian diakronis untuk memahami pasal itu. Pendekatan mana yang sesuai?",
+        "options": [
+          "Memakai arti paling awal yang tercatat dalam prasasti",
+          "Menelusuri arti kata itu pada masa pasal dirumuskan",
+          "Memilih arti yang paling sering muncul dalam korpus terkini",
+          "Memakai arti dari kamus terbaru yang sudah diakui resmi"
+        ],
+        "answer_index": 1,
+        "explanation": "Kajian ini mencari maksud asli perumus pasal lewat makna yang berlaku pada era pembentukannya. Arti paling awal pun bisa meleset, karena kata itu mungkin sudah bergeser sebelum pasal ditulis.",
+        "evidence_quote": "berdasarkan makna leksikal pada era pembentukannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kata \"sarjana\" dahulu menyebut kaum cerdik pandai secara umum, lalu menjadi gelar resmi lulusan strata satu. Jenis perubahan makna apa yang paling jelas dari dua tahap itu?",
+        "options": [
+          "Ameliorasi, sebab gelar resmi menaikkan nilai rasa kata yang semula rendah",
+          "Penyempitan, sebab cakupannya menjadi lulusan jenjang tertentu",
+          "Pejorasi, sebab gelar strata satu berada di bawah derajat kaum cerdik pandai",
+          "Perluasan, sebab pemakainya kini mencakup lulusan dari segala bidang ilmu"
+        ],
+        "answer_index": 1,
+        "explanation": "Sebutan yang semula umum mengalami spesialisasi menjadi satu gelar akademik. Ameliorasi menuntut nilai rasa awal yang lebih rendah, padahal \"cerdik pandai\" sudah merupakan sebutan yang baik.",
+        "evidence_quote": "Mengalami spesialisasi makna menjadi gelar akademik resmi",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah jenama teh akan dijual ke daerah dengan bahasa setempat yang berbeda. Pemeriksaan apa yang menjadi sumbangan khas analisis diakronis bagi tim penamaannya?",
+        "options": [
+          "Riwayat konotasi buruk nama itu di daerah tujuan",
+          "Riwayat perubahan ejaan nama itu dalam bahasa nasional",
+          "Lama pemakaian nama serupa oleh jenama teh pesaing",
+          "Kemudahan nama itu diucapkan oleh pembeli setempat"
+        ],
+        "answer_index": 0,
+        "explanation": "Kajian riwayat makna membantu memastikan nama merek tidak membawa jejak konotasi pejoratif di kawasan tertentu. Riwayat ejaan dan lama pemakaian oleh pesaing juga menyangkut waktu, tetapi keduanya tidak menunjukkan nilai rasa nama itu.",
+        "evidence_quote": "memastikan nama merek tidak memuat riwayat konotasi pejoratif di kawasan tertentu",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/11_dampak-pergeseran-makna-pada-etika-berbahasa.html": [
+      {
+        "question": "Seorang paman yang lama merantau memakai sebutan yang netral di masa mudanya saat acara keluarga. Beberapa sepupu tersinggung, dan ia heran karena belum tahu rasa kata itu sudah berubah. Kondisi apa yang ia alami?",
+        "options": [
+          "Egosentrisme linguistik, sebab ia memakai makna kata dari masa mudanya sendiri",
+          "Kebutaan semantik, sebab ia tidak menyadari pergeseran nilai rasa kata itu",
+          "Disfemisme, sebab ia mengganti kata netral dengan sebutan yang merendahkan",
+          "Kesenjangan profesionalisme, sebab ia belum mengadopsi kosakata yang lebih baru"
+        ],
+        "answer_index": 1,
+        "explanation": "Ketidaktahuan tentang pergeseran makna adalah inti kebutaan semantik, dan akibatnya berupa pelanggaran tak disengaja. Egosentrisme linguistik baru tepat bila ia sudah tahu, lalu tetap membela pemakaiannya dengan alasan sejarah.",
+        "evidence_quote": "Ketidaktahuan terhadap pergeseran makna kata melahirkan kondisi kebutaan semantik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anggota grup sudah diberi tahu bahwa sebuah sebutan kini terasa menghina. Ia mengirim foto kamus lama yang mencatat arti netral, lalu terus memakainya. Bagaimana alasan kamus lama itu dinilai dalam etika berbahasa?",
+        "options": [
+          "Alasan itu belum kuat, sebab ia perlu bukti yang lebih tua daripada kamus",
+          "Alasan itu belum membenarkan, sebab orang lain tetap direndahkan sekarang",
+          "Alasan itu cukup, asalkan ia menjelaskan arti lamanya lebih dahulu kepada grup",
+          "Alasan itu cukup di obrolan santai, tetapi belum cukup untuk forum resmi"
+        ],
+        "answer_index": 1,
+        "explanation": "Makna historis tidak dapat membenarkan pemakaian kata yang kini merendahkan martabat orang lain. Menjelaskan arti lama atau mencari bukti yang lebih tua tetap berpijak pada masa lalu, sedangkan dampaknya diterima orang sekarang.",
+        "evidence_quote": "tidak dapat membenarkan penggunaannya apabila kata tersebut kini merendahkan martabat orang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Misalkan model Etika = (Pilihan Kata × Konteks) + Nilai Rasa Saat Ini diisi angka: pilihan kata 2, konteks 3. Nilai rasa kata itu dahulu 4, kini −8. Berapa hasilnya?",
+        "options": [
+          "−2",
+          "2",
+          "10",
+          "−10"
+        ],
+        "answer_index": 0,
+        "explanation": "Hitungannya (2 × 3) + (−8) = −2. Nilai lama sebesar 4 tidak masuk ke rumus, karena yang dihitung adalah nilai rasa saat ini. Hasil 10 muncul bila orang berlindung pada makna historis kata itu.",
+        "evidence_quote": "nilai rasa saat ini bernilai negatif sehingga merusak hasil akhir etika komunikasi",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pengumuman kantor memuat jadwal dan data yang akurat, tetapi menyebut petugas kebersihan dengan kata yang kini bernilai rasa rendah. Bagaimana pengumuman itu dinilai dari dasar etika berbahasa?",
+        "options": [
+          "Belum etis, sebab penerimaan rasa masyarakat terhadap kata itu terabaikan",
+          "Sudah etis, sebab nilai rasa hanya berlaku dalam percakapan langsung",
+          "Belum etis, sebab kata yang merendahkan membuat datanya ikut diragukan",
+          "Sudah etis, sebab ketepatan informasi menjadi tumpuan etika berbahasa"
+        ],
+        "answer_index": 0,
+        "explanation": "Etika berbahasa punya dua tumpuan, yaitu ketepatan informasi dan penerimaan rasa kolektif. Datanya tepat, jadi yang kurang ada pada tumpuan kedua, sedangkan akurasi saja baru memenuhi satu tumpuan.",
+        "evidence_quote": "bertumpu pada ketepatan informasi faktual dan pada penerimaan rasa kolektif masyarakat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kelompok warga menyebut diri dengan istilah tertentu dan meminta orang lain memakainya. Panitia acara punya istilah lain yang menurut mereka sama sopannya. Istilah mana yang sebaiknya dicetak di undangan?",
+        "options": [
+          "Istilah yang paling halus menurut penilaian panitia",
+          "Istilah yang dipilih oleh kelompok warga itu",
+          "Istilah yang paling lama tercatat dalam kamus",
+          "Istilah yang paling dikenal oleh tamu undangan"
+        ],
+        "answer_index": 1,
+        "explanation": "Menghormati pilihan komunitas berarti mengikuti identifikasi diri yang mereka tetapkan. Niat panitia mencari istilah halus itu baik, tetapi keputusan tentang sebutan masih diambil dari sudut pandang orang luar.",
+        "evidence_quote": "Hormati identifikasi diri yang dipilih oleh kelompok masyarakat tertentu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kartu nama staf sebuah hotel masih memuat sebutan jabatan lama yang berkonotasi rendah. Para tamu tidak tersinggung, tetapi menilai hotel itu kurang peka dan kurang takzim. Risiko mana yang paling tepat menggambarkan kasus ini?",
+        "options": [
+          "Egosentrisme linguistik",
+          "Pelanggaran tak disengaja",
+          "Kesenjangan profesionalisme",
+          "Penyusutan ranah formal"
+        ],
+        "answer_index": 2,
+        "explanation": "Lembaga yang belum mengadopsi kosakata hasil ameliorasi dapat menampilkan kesan kurang takzim di ranah kerja formal. Pelanggaran tak disengaja ditandai oleh ketersinggungan lawan bicara, dan hal itu tidak terjadi di sini.",
+        "evidence_quote": "kegagalan mengadopsi kosakata yang telah mengalami ameliorasi dapat menampilkan kesan kurang takzim atau minim kepekaan budaya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam rapat warga, ketua hendak berkata, \"Waspadai para pengekor yang menolak jadwal ronda.\" Revisi mana yang paling membuka ruang dialog?",
+        "options": [
+          "\"Mari maklumi rekan-rekan yang belum paham gunanya jadwal ronda\"",
+          "\"Mari lanjutkan saja tanpa menyinggung penolakan jadwal ronda\"",
+          "\"Mari catat rekan-rekan yang belum mendukung jadwal ronda\"",
+          "\"Mari ajak bicara rekan-rekan yang masih menimbang jadwal ronda\""
+        ],
+        "answer_index": 3,
+        "explanation": "Revisi yang konstruktif merangkul orang yang berbeda pendapat dan mengakui bahwa mereka punya pertimbangan. Kata \"maklumi\" terdengar lunak, tetapi menempatkan mereka sebagai pihak yang belum paham.",
+        "evidence_quote": "merangkul rekan-rekan yang masih memiliki pertimbangan mendalam terhadap rancangan perubahan ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menemukan naskah sambutan dari empat puluh tahun lalu dan ingin membacakannya lagi. Pemeriksaan mana yang paling sesuai dengan prinsip peka konteks temporal?",
+        "options": [
+          "Apakah penulisnya dahulu berniat menghormati hadirin",
+          "Apakah naskah itu dahulu diterima baik oleh hadirin",
+          "Apakah sebutan di dalamnya masih tercatat dalam kamus terbaru",
+          "Apakah sebutan di dalamnya masih terasa wajar kini"
+        ],
+        "answer_index": 3,
+        "explanation": "Tuturan yang wajar beberapa dekade lalu mungkin sudah punya bobot rasa berbeda. Tercatat di kamus pun belum menjamin rasanya masih wajar, sedangkan niat penulis dan sambutan hadirin menjelaskan keadaan dahulu.",
+        "evidence_quote": "Bentuk tuturan yang wajar beberapa dekade lalu mungkin telah memiliki bobot rasa yang berbeda pada masa kini.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Berbahasa di tengah pergeseran makna diibaratkan melintasi bentang alam yang bentuknya terus berubah. Tindakan mana yang setara dengan memperbarui peta?",
+        "options": [
+          "Mengikuti bagaimana sebuah kata dirasakan orang sekarang",
+          "Menghindari topik yang pernah memicu salah paham",
+          "Menetapkan satu arti kata untuk dipakai di semua zaman",
+          "Mempelajari arti asal sebuah kata dari naskah tertua"
+        ],
+        "answer_index": 0,
+        "explanation": "Peta yang diperbarui adalah pemahamanmu tentang nilai rasa kata pada masa kini. Arti asal dari naskah tertua ibarat peta lama, karena menunjukkan keadaan sebelum bentang alamnya berubah.",
+        "evidence_quote": "Tanpa pembaruan peta pemahaman kebahasaan, penutur berisiko terjatuh dalam kesalahpahaman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim sepakat berhenti memakai sebutan yang merendahkan di rapat resmi, tetapi masih memakainya sebagai candaan di grup obrolan. Bagaimana kesepakatan itu dinilai menurut prinsip humanisme?",
+        "options": [
+          "Sudah cukup, sebab candaan sesama rekan memulihkan nilai rasa kata itu",
+          "Kurang luas, sebab kata semacam itu perlu dihapus juga dari catatan kamus",
+          "Kurang luas, sebab kata semacam itu perlu ditinggalkan juga dalam pergaulan harian",
+          "Sudah cukup, sebab pelecehan martabat hanya timbul di forum yang resmi"
+        ],
+        "answer_index": 2,
+        "explanation": "Prinsip humanisme meminta kata yang merendahkan harkat manusia ditinggalkan dari pergaulan sehari-hari, termasuk obrolan santai. Prinsip ini mengatur pemakaian oleh penutur, sedangkan isi kamus tidak disinggung.",
+        "evidence_quote": "merendahkan harkat kemanusiaan perlu ditinggalkan dari pergaulan sehari-hari",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_kesimpulan.html": [
+      {
+        "question": "Dua daerah mewarisi satu kata dengan arti dan nilai rasa asal yang sama, lalu memakainya selama seratus tahun. Kini kata itu terhormat di daerah pertama dan kasar di daerah kedua. Dalam model makna baru = f(makna asal, konteks sosial, waktu), apa yang menjelaskan selisihnya?",
+        "options": [
+          "Makna asal dan waktu, sebab keduanya menentukan arah pergeseran",
+          "Waktu, sebab seratus tahun cukup lama untuk mengubah nilai rasa",
+          "Makna asal, sebab setiap makna baru berangkat dari makna lamanya",
+          "Konteks sosial, sebab hanya masukan itu yang dapat berlainan"
+        ],
+        "answer_index": 3,
+        "explanation": "Makna asal dan lama pemakaiannya sama di kedua daerah, jadi selisih hasilnya datang dari konteks sosial. Waktu memang memberi ruang bagi perubahan, tetapi lamanya di sini sama sehingga tidak menjelaskan mengapa arahnya berbeda.",
+        "evidence_quote": "pergeseran makna leksikal dapat dimodelkan sebagai fungsi dari makna asal, matriks sosiokultural, dan dimensi temporal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pembaca surat kabar mengeluh, \"Kata-kata sudah berubah rasa, bahasa kita makin rusak.\" Tanggapan mana yang paling sesuai dengan kajian pejorasi dan ameliorasi?",
+        "options": [
+          "Perubahan rasa itu mencerminkan pergeseran nilai dan kuasa di masyarakat",
+          "Perubahan rasa itu menandai lemahnya kamus dalam membakukan makna",
+          "Perubahan rasa itu merusak bila pejorasi, dan memperbaiki bila ameliorasi",
+          "Perubahan rasa itu wajar di media sosial, tetapi merusak ragam resmi"
+        ],
+        "answer_index": 0,
+        "explanation": "Pejorasi dan ameliorasi sama-sama dibaca sebagai cermin nilai sosial, kebudayaan, dan kekuasaan. Menilai pejorasi sebagai kerusakan mencampuradukkan turunnya nilai rasa sebuah kata dengan turunnya mutu bahasa.",
+        "evidence_quote": "Gejala ini tidak menandakan kerusakan bahasa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di media sosial, seorang pengguna menulis kata \"perang\" dengan angka di sela hurufnya. Dalam obrolan langsung, ia mengucapkan kata itu seperti biasa. Apa pendorong yang paling mungkin?",
+        "options": [
+          "Menghindari pembatasan otomatis oleh platform",
+          "Mengambil alih kata itu sebagai lambang kelompok",
+          "Menjaga perasaan pembaca yang mudah tersinggung",
+          "Menaikkan nilai rasa kata itu di mata pengikutnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Mengubah tampilan huruf agar lolos dari filter teks adalah kamuflase leksikal, bagian dari algospeak. Bila tujuannya menjaga perasaan orang, wajar bila kata itu juga ia haluskan saat berbicara langsung.",
+        "evidence_quote": "menetralkan kata bermuatan tabu agar tetap lolos dari filter teks otomatis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang yang mentraktir satu kelas dijuluki \"sultan\" dengan nada kagum, padahal ia tidak punya gelar kerajaan. Perubahan makna apa yang terlihat pada pemakaian populer ini?",
+        "options": [
+          "Perluasan makna disertai ameliorasi",
+          "Penyempitan makna disertai pejorasi",
+          "Penyempitan makna disertai ameliorasi",
+          "Perluasan makna disertai pejorasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Acuan kata itu melebar dari gelar monarki ke figur yang dermawan atau berkecukupan, jadi maknanya meluas. Dalam pemakaian populer itu ia menjadi sebutan yang memuji, sehingga pergeserannya digolongkan sebagai ameliorasi.",
+        "evidence_quote": "perluasan makna sekaligus ameliorasi populer sebagai metafora figur yang dermawan atau berkecukupan materi",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Anggota komunitas penggemar budaya pop Jepang menyebut diri \"wibu\" dengan bangga. Seorang pengamat menyimpulkan bahwa kata itu kini positif di mana pun dipakai. Apa yang ia lewatkan?",
+        "options": [
+          "Reklamasi baru terjadi bila orang luar berhenti memakai kata itu",
+          "Pergeseran itu baru sah setelah dicatat oleh kamus formal",
+          "Kata itu sejak awal diciptakan komunitasnya sebagai sapaan akrab",
+          "Pergeseran itu berlangsung di ruang internal komunitasnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Komunitas mengambil alih istilah yang semula merendahkan, lalu nilai rasanya bergeser netral hingga positif di antara mereka sendiri. Rasa bangga itu memang menggeser konotasi, tetapi jangkauannya belum tentu sampai ke luar komunitas.",
+        "evidence_quote": "bergeser menuju konotasi netral hingga positif di ruang internal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah lembaga hendak memantau nilai rasa istilah media sosial dengan survei setiap sepuluh tahun. Bagaimana jadwal itu dinilai?",
+        "options": [
+          "Sudah memadai, sebab istilah daring baru bergeser setelah masuk kamus",
+          "Terlalu jarang, sebab kamus resmi mencatat istilah daring setiap beberapa pekan",
+          "Terlalu jarang, sebab pergeseran daring bisa terjadi dalam hitungan pekan",
+          "Sudah memadai, sebab evolusi makna memerlukan puluhan hingga ratusan tahun"
+        ],
+        "answer_index": 2,
+        "explanation": "Rentang puluhan hingga ratusan tahun menggambarkan era prainternet. Di ekosistem digital, pergeseran dapat berlangsung dalam hitungan bulan atau pekan, sehingga survei sepuluh tahunan bisa melewatkan prosesnya.",
+        "evidence_quote": "ekosistem digital mempercepat pergeseran semantik hingga dapat berlangsung dalam hitungan bulan atau pekan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Nama sebuah kampung bernilai netral. Setelah sistem pendeteksi ujaran kebencian dipasang di sebuah platform, nama itu lambat laun terasa kasar. Mekanisme mana yang dapat menjelaskan peran sistem tersebut?",
+        "options": [
+          "Modelnya mencatat nama itu lebih cepat daripada kamus formal",
+          "Modelnya meniru cara warga kampung mereklamasi nama mereka",
+          "Modelnya terus mengaitkan nama itu dengan teks bernada permusuhan",
+          "Modelnya mengganti nama itu dengan frasa metaforis yang lebih halus"
+        ],
+        "answer_index": 2,
+        "explanation": "Sistem yang bertugas menyaring kebencian dapat tanpa sengaja mempercepat pejorasi bila sebuah kata terus dikaitkan dengan korpus permusuhan. Reklamasi bergerak ke arah sebaliknya, yaitu mengangkat istilah yang semula merendahkan.",
+        "evidence_quote": "apabila model bahasa terus mengaitkan lema tersebut dengan korpus bernada permusuhan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sistem sederhana menilai kata \"anjay\" dari kata kunci di kalimat yang sama, seperti \"keren\" atau \"kesal\". Label apa yang diberikan pada kalimat \"Anjay, sore ini hujan lagi\"?",
+        "options": [
+          "Amelioratif, karena kata itu mengungkapkan kekaguman",
+          "Netral atau ambigu, karena petunjuk arahnya belum cukup",
+          "Pejoratif, karena kata itu berfungsi sebagai umpatan",
+          "Pejoratif, karena hujan yang berulang mengecewakan"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalimat itu tidak memuat kata kunci kagum ataupun kesal, sehingga sistem belum punya dasar untuk memilih arah. Menebak kekecewaan dari kata \"hujan\" berarti menambahkan petunjuk yang tidak ada dalam daftar kata kuncinya.",
+        "evidence_quote": "Netral atau ambigu | Membutuhkan analisis konteks diskursus lanjutan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Moderasi otomatis sebuah forum menghapus setiap komentar yang memuat satu kata kasar. Akibatnya, sapaan akrab antaranggota ikut terhapus bersama komentar perundungan. Penilaian apa yang perlu ditambahkan pada sistem itu?",
+        "options": [
+          "Variasi ejaan yang menyamarkan kata itu",
+          "Jumlah anggota yang memakai kata itu",
+          "Nilai rasa kata itu menurut kamus resmi",
+          "Konteks percakapan tempat kata itu dipakai"
+        ],
+        "answer_index": 3,
+        "explanation": "Kata yang sama dapat menandai keakraban atau perundungan, dan pembedanya adalah konteks. Mengenali variasi ejaan hanya membuat lebih banyak kata terjaring, sedangkan kedua fungsi itu tetap tercampur.",
+        "evidence_quote": "Membedakan ekspresi keakraban antaranggota komunitas dari ujaran perundungan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebutan \"warga peduli\" semula netral. Lalu dua kubu politik memakainya untuk saling menyindir dalam debat daring, dan beberapa bulan kemudian orang enggan memakainya untuk diri sendiri. Penjelasan mana yang paling cocok?",
+        "options": [
+          "Reklamasi akibat dipakai sebagai lambang kelompok",
+          "Pejorasi cepat akibat terikat pada wacana kelompok",
+          "Eufemisme algoritmik akibat tekanan filter platform",
+          "Kamuflase leksikal akibat variasi ejaan warganet"
+        ],
+        "answer_index": 1,
+        "explanation": "Kata netral rentan mengalami pejorasi cepat ketika terikat pada wacana kelompok politik tertentu, seperti pada \"kritis\" dan \"aktivis\". Reklamasi berjalan terbalik, karena kelompok sasaran mengubah istilah yang merendahkan menjadi lambang solidaritas.",
+        "evidence_quote": "semakin rentan mengalami pejorasi cepat ketika terikat pada wacana kelompok politik tertentu",
+        "difficulty": "mudah"
+      }
+    ]
+  }
+}
