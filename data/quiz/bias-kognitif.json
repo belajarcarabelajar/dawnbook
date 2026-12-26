@@ -1,0 +1,1721 @@
+{
+  "book": "bias-kognitif",
+  "chapters": {
+    "content/01_pengantar-bias-kognitif.html": [
+      {
+        "question": "Seorang juru masak keliru menaksir kebutuhan beras untuk katering. Keterangan mana yang membuat kekeliruannya layak disebut cognitive bias?",
+        "options": [
+          "Taksirannya hampir tiap kali kurang dari kebutuhan",
+          "Taksirannya dibuat dalam sekejap tanpa menghitung dulu",
+          "Taksirannya meleset jauh sampai separuh tamu tidak kebagian",
+          "Taksirannya kadang lebih, kadang kurang, dan ia tidak sadar"
+        ],
+        "answer_index": 0,
+        "explanation": "Kata kunci cognitive bias adalah sistematis: melesetnya berulang dan arahnya bisa ditebak. Meleset jauh, menaksir dalam sekejap, atau tidak sadar sudah keliru belum menunjukkan pola seperti itu.",
+        "evidence_quote": "Kesalahan ini membentuk pola penyimpangan dari rasionalitas yang terjadi secara berulang dan dapat diprediksi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Banyak warga terus memilih paket listrik yang merugikan mereka. Seorang ekonom yang berpegang pada gambaran Homo Economicus diminta memberi saran. Saran mana yang paling mencerminkan pandangannya?",
+        "options": [
+          "Latih warga mengenali jalan pintas berpikirnya",
+          "Kurangi jumlah paket supaya warga tidak kewalahan",
+          "Beri warga waktu supaya emosinya reda dulu",
+          "Beri warga data tarif dan pemakaian yang lengkap"
+        ],
+        "answer_index": 3,
+        "explanation": "Homo Economicus digambarkan akan memilih yang paling menguntungkan asalkan datanya cukup. Dari sudut itu, pilihan yang merugikan berarti datanya kurang. Mengenali jalan pintas berpikir baru masuk akal kalau kita mengakui bahwa otak punya bias.",
+        "evidence_quote": "Diasumsikan bahwa jika diberikan data yang cukup, manusia akan selalu mengambil keputusan yang paling menguntungkan secara logis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Orang salah menilai peluang karena terbawa perasaan. Begitu tenang, penilaiannya pasti logis.\" Tanggapan mana yang sejalan dengan karya Kahneman dan Tversky?",
+        "options": [
+          "Orang tenang pun bisa keliru, karena cara otak bekerja sudah membuka jalannya",
+          "Orang tenang memang akan logis, asalkan ia sudah terlatih mengelola perasaannya",
+          "Orang tenang memang akan logis, asalkan ia menerima informasi yang memadai",
+          "Orang tenang pun bisa keliru, kalau kecerdasannya di bawah rata-rata orang lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Kahneman dan Tversky menunjukkan bahwa kesalahan lahir dari mekanisme kognitif itu sendiri. Gangguan emosi tidak diperlukan. Kurangnya informasi atau kecerdasan juga tidak menjelaskannya.",
+        "evidence_quote": "Karya mereka menunjukkan bahwa kesalahan manusia lahir dari mekanisme kognitif itu sendiri, tanpa perlu gangguan emosi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pencari kayu langsung menyingkir setiap kali dahan berderak di atas kepalanya, padahal hampir selalu itu cuma angin. Mengapa kebiasaan yang sering salah ini tetap menguntungkan?",
+        "options": [
+          "Sekali terlambat menyingkir jauh lebih mahal daripada menyingkir percuma",
+          "Sering menyingkir membuatnya pandai membedakan derak dahan dari suara angin",
+          "Naluri warisan leluhur lebih sering benar daripada pengamatan yang tenang",
+          "Menyingkir lebih dulu memberi System 2 waktu untuk menghitung peluangnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Pola yang sama melindungi nenek moyang kita: yang langsung lari saat semak berdesir selamat dari singa, walau hampir selalu itu hanya angin. Keuntungannya adalah keselamatan. Dugaannya sendiri justru lebih sering salah.",
+        "evidence_quote": "Langsung berasumsi itu bahaya dan lari. Kamu selamat, meskipun 99% kemungkinan itu hanya angin.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di situasi mana keputusan yang cukup baik dan cepat paling jelas mengalahkan keputusan sempurna yang datang belakangan?",
+        "options": [
+          "Menebak hasil hitungan panjang sebelum mengambil kalkulator",
+          "Memilih kontrakan pertama yang terasa nyaman hari ini",
+          "Menilai pelamar kerja dari kesan pada menit pertama",
+          "Memilih arah menghindar saat sepeda di depanmu jatuh"
+        ],
+        "answer_index": 3,
+        "explanation": "Bertindak cepat berharga ketika keputusan yang terlambat tidak ada gunanya lagi. Menilai pelamar, menghitung, dan memilih kontrakan masih memberi ruang untuk menimbang data.",
+        "evidence_quote": "mengambil keputusan yang \"cukup baik\" secara cepat jauh lebih berharga daripada mengambil keputusan \"sempurna\" namun terlambat",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di pasar yang bising kamu hanya menangkap suara penjual di depanmu. Puluhan percakapan lain lewat begitu saja. Alasan mana yang paling menjelaskan mengapa otak bekerja seperti ini?",
+        "options": [
+          "Otak membenarkan pilihan lama supaya hati tetap nyaman",
+          "Otak menebak bahaya supaya tubuh sempat menyelamatkan diri",
+          "Otak membatasi yang masuk supaya tidak kewalahan",
+          "Otak mempercepat keputusan supaya kamu tidak terlambat bertindak"
+        ],
+        "answer_index": 2,
+        "explanation": "Informasi yang tersedia jauh lebih banyak daripada yang sanggup diolah, jadi otak memilih yang tampak penting dan mengabaikan sisanya. Menebak bahaya dan bertindak cepat adalah alasan lain, dan keduanya tidak tampak pada kejadian di pasar ini.",
+        "evidence_quote": "Bias membantu kita memilih apa yang penting dan mengabaikan sisanya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kasir menyebut total belanja. Seorang pembeli sempat berpikir untuk menjumlahkannya sendiri, lalu bergumam, \"Ah, rasanya pas,\" dan membayar. Apa yang terjadi antara kedua sistem berpikirnya?",
+        "options": [
+          "System 2 memberi jawaban, lalu System 1 menolaknya karena lelah",
+          "System 2 memberi jawaban, lalu System 1 menerimanya karena terasa pas",
+          "System 1 memberi jawaban, lalu System 2 menghitung dan setuju",
+          "System 1 memberi jawaban, lalu System 2 menerimanya tanpa memeriksa"
+        ],
+        "answer_index": 3,
+        "explanation": "Rasa pas yang muncul seketika adalah kerja System 1. System 2 mampu menghitung, tetapi ia malas dan menyetujui begitu saja. Tidak ada hitungan yang sungguh dilakukan di sini.",
+        "evidence_quote": "System 1 menyodorkan jawaban cepat yang kemudian disetujui begitu saja oleh System 2 yang malas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam wawancara, seorang manajer segera menyukai pelamar yang ramah dan sehobi dengannya. Sesudah itu ia berkata, \"Karakternya kuat.\" Catatan kerja pelamar lain jauh lebih baik. Apa peran kalimat manajer itu?",
+        "options": [
+          "Koreksi dari System 2 terhadap kesan pertamanya",
+          "Pembenaran yang disusun untuk rasa suka yang sudah ada",
+          "Kesimpulan yang ditarik dari perbandingan catatan kerja",
+          "Bukti yang mula-mula memunculkan rasa sukanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Rasa suka datang lebih dulu lewat System 1, lalu alasan dicari tanpa sadar supaya pilihan itu tampak masuk akal. Kalau System 2 sungguh mengoreksi, catatan kerja pelamar lain akan ikut ditimbang.",
+        "evidence_quote": "Manajer tersebut kemudian tanpa sadar mencari-cari alasan untuk membenarkan pilihannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang juri lomba berkata, \"Penilaianku objektif. Aku tidak merasakan bias apa pun saat menilai.\" Apa kelemahan alasannya?",
+        "options": [
+          "Bias juri muncul karena data lombanya belum lengkap",
+          "Rasa objektif baru bisa dipercaya pada juri yang cerdas",
+          "Bias bekerja tanpa terasa oleh pemiliknya",
+          "Bias tetap terasa, tetapi baru setelah penilaian selesai"
+        ],
+        "answer_index": 2,
+        "explanation": "Pikiran diibaratkan lensa yang sedikit retak: gambarnya terdistorsi tanpa kita sadari. Karena itu, tidak merasakan bias belum menunjukkan bahwa penilaiannya bersih. Kurangnya data atau kecerdasan tidak menjelaskan bias.",
+        "evidence_quote": "tanpa kita sadari bahwa distorsi itu ada",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang biasa memilih warung yang paling ramai, dan makanannya memang sering enak. Di terminal ia melakukan hal yang sama lalu kecewa. Warung itu ramai karena hanya di sana ada kipas angin. Apa yang terjadi?",
+        "options": [
+          "Rasa laparnya mengganggu, sehingga patokan yang tepat salah dibaca",
+          "Patokan yang biasanya berguna dipakai di keadaan yang tidak cocok",
+          "Informasi di terminal terlalu banyak untuk disaring oleh otaknya",
+          "Patokan itu sejak awal keliru dan keberhasilannya cuma kebetulan"
+        ],
+        "answer_index": 1,
+        "explanation": "Patokan praktis (rule of thumb) bisa membantu di banyak tempat, lalu menyesatkan ketika diterapkan secara tidak tepat. Di terminal, ramai tidak lagi berkaitan dengan enak. Kekeliruan seperti ini tidak memerlukan gangguan perasaan.",
+        "evidence_quote": "Cognitive bias sering kali muncul dari *rule of thumb* yang diterapkan secara tidak tepat.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_heuristik-akar-dari-bias.html": [
+      {
+        "question": "Kamu mencari kacamata yang hilang di rumah. Cara mana yang tergolong heuristik?",
+        "options": [
+          "Memeriksa tiap ruangan berurutan dari depan ke belakang",
+          "Mendaftar semua tempat lalu mencoretnya satu per satu",
+          "Langsung memeriksa meja tempat kamu biasa membaca",
+          "Mengosongkan setiap laci sampai kacamatanya ketemu"
+        ],
+        "answer_index": 2,
+        "explanation": "Heuristik adalah jalan pintas: cepat, hemat tenaga, dan bisa meleset. Memeriksa semua tempat secara berurutan adalah cara algoritma yang teliti tetapi melelahkan.",
+        "evidence_quote": "\"jalan pintas\" (shortcut) yang digunakan otak untuk memproses informasi dan mengambil keputusan dengan cepat",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Temanmu bertekad menganalisis mendalam setiap pilihan hariannya, termasuk warna kaus kaki dan menu makan siang. Saran mana yang paling sesuai dengan cara kerja otak?",
+        "options": [
+          "Pakai cara itu untuk menghapus heuristik sedikit demi sedikit",
+          "Simpan analisis mendalam untuk pilihan yang dampaknya besar",
+          "Pakai checklist supaya pilihan harian pun bisa dianalisis mendalam",
+          "Teruskan sampai Sistem 2 bekerja secepat dan seotomatis Sistem 1"
+        ],
+        "answer_index": 1,
+        "explanation": "Sistem 2 menuntut usaha mental yang berat, jadi lebih baik dipakai untuk urusan seperti karier, keuangan, atau hubungan. Checklist memang menarik otak ke mode analitis, tetapi memilih menu makan siang tidak perlu menghabiskan energi itu.",
+        "evidence_quote": "Gunakan Sistem 2 hanya pada keputusan yang memiliki dampak besar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang warga ditanya apakah calon ketua RT mampu mengurus anggaran. Ia langsung menjawab, \"Pasti mampu, orangnya enak diajak mengobrol.\" Apa yang terjadi di pikirannya?",
+        "options": [
+          "Ia menjawab pertanyaan lain yang lebih gampang",
+          "Ia menaksir kemampuan itu dari kinerja yang lama",
+          "Ia menyimpulkan dari data, hanya saja terlalu ringkas",
+          "Ia menyamakan calon itu dengan ketua sebelumnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Kemampuan mengurus anggaran sulit dinilai, jadi otak menukarnya dengan soal keramahan. Inilah attribute substitution. Pertukaran itu terjadi tanpa disadari, sehingga ia merasa sudah menjawab pertanyaan aslinya.",
+        "evidence_quote": "otak kita secara tidak sadar menggantinya dengan pertanyaan yang lebih mudah dijawab (Atribut Heuristik)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin tahu seberapa berisiko naik kereta gantung. Pertanyaan mana yang paling mungkin menjadi Atribut Heuristik, yaitu pengganti yang dipakai otak?",
+        "options": [
+          "Berapa kecelakaan yang terjadi per sejuta penumpang?",
+          "Berapa beban yang sanggup ditahan oleh kabelnya?",
+          "Kapan terakhir kali kabel dan remnya diperiksa?",
+          "Seberapa ngeri rasanya membayangkan kabinnya jatuh?"
+        ],
+        "answer_index": 3,
+        "explanation": "Pengganti yang disukai otak bisa dijawab seketika dari perasaan atau ingatan. Angka kecelakaan, jadwal pemeriksaan, dan kekuatan kabel harus dicari dulu, jadi ketiganya masih termasuk kerja menilai risiko yang sebenarnya.",
+        "evidence_quote": "\"Bagaimana perasaan saya saat mendengar nama perusahaan X?\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pembeli membaca ratusan ulasan sebuah toko selama satu jam. Saat memutuskan, ia hanya teringat satu ulasan yang sangat marah, lalu batal membeli. Apa yang paling menjelaskan mengapa jalan pintasnya bisa menyesatkan?",
+        "options": [
+          "Ia memakai pengalaman di toko lama untuk menilai toko baru",
+          "Ia memakai insting zaman purba untuk urusan jual beli modern",
+          "Penilaiannya bertumpu pada informasi yang mencolok saja",
+          "Ia mengutamakan cepat selesai daripada penilaian yang tepat"
+        ],
+        "answer_index": 2,
+        "explanation": "Heuristik hanya bekerja dengan informasi yang mudah diingat atau paling mencolok secara emosional, jadi ratusan ulasan lain tidak ikut terhitung. Ia sudah membaca selama satu jam, sehingga ketergesaan tidak menjelaskan kekeliruannya.",
+        "evidence_quote": "Heuristik hanya bekerja berdasarkan informasi yang mudah diingat atau yang paling mencolok secara emosional.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Heuristik dan bias kognitif berkaitan, tetapi tidak sama. Pada titik mana sebuah heuristik menjadi bias kognitif?",
+        "options": [
+          "Saat ia mengorbankan sedikit ketepatan demi kecepatan",
+          "Saat ia bekerja otomatis tanpa disadari oleh pemakainya",
+          "Saat ia menghasilkan sebuah jawaban yang ternyata meleset",
+          "Saat ia menimbulkan kekeliruan berpola di situasi tertentu"
+        ],
+        "answer_index": 3,
+        "explanation": "Heuristik adalah alatnya, bias adalah cacat yang muncul ketika alat itu dipakai di situasi yang salah. Bekerja otomatis dan kurang akurat sudah menjadi sifat heuristik sejak awal. Satu jawaban yang meleset belum membentuk pola.",
+        "evidence_quote": "ketika jalan pintas tersebut menyebabkan kesalahan sistematis yang dapat diprediksi dalam situasi tertentu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan menerima email kritik dari klien. Jantungnya berdebar dan ia langsung membalas dengan ketus, seperti orang yang sedang diserang. Alasan mana yang paling menjelaskan mengapa jalan pintasnya menyesatkan?",
+        "options": [
+          "Pengalaman mengerjakan tugas serupa dipakai menaksir tugas baru",
+          "Pertanyaan yang rumit diganti dengan pertanyaan yang sederhana",
+          "Insting untuk konteks lama dipakai di situasi yang jauh berbeda",
+          "Kejadian yang mudah diingat menggantikan data yang lengkap"
+        ],
+        "answer_index": 2,
+        "explanation": "Reaksi lawan atau lari berasal dari zaman purba, saat ancamannya menyangkut nyawa. Email kritik butuh tanggapan yang lain. Kesalahannya terletak pada konteks yang tidak relevan.",
+        "evidence_quote": "Menggunakan insting \"lawan atau lari\" dari zaman purba",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Panitia menaksir persiapan kemah tiga hari karena tahun lalu juga tiga hari. Kali ini lokasinya di pulau yang belum pernah mereka datangi. Langkah mana yang paling memperbaiki taksiran itu?",
+        "options": [
+          "Mengingat lagi urutan kerja tahun lalu dengan lebih teliti",
+          "Merinci pekerjaan yang tahun lalu belum ada, lalu menaksirnya",
+          "Menambah satu hari cadangan pada angka tahun lalu",
+          "Menugaskan orang yang sama supaya kecepatannya terulang"
+        ],
+        "answer_index": 1,
+        "explanation": "Panitia menjawab \"berapa lama kegiatan serupa dulu?\", padahal yang ditanyakan adalah kegiatan yang sekarang. Menambah satu hari masih bertolak dari ingatan yang sama, dan kerumitan barunya tetap belum diperiksa. Kekeliruan ini disebut planning fallacy.",
+        "evidence_quote": "Proyek molor karena ia menggunakan jalan pintas ingatan alih-alih melakukan analisis teknis mendalam.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang teknisi yang sudah hafal pekerjaannya tetap diwajibkan mencentang dua belas langkah setiap kali memeriksa mesin. Apa guna kewajiban itu bagi cara berpikirnya?",
+        "options": [
+          "Memaksa pikirannya masuk ke mode analitis",
+          "Menghapus heuristik dari pekerjaannya",
+          "Memberi Sistem 2 kesempatan untuk beristirahat",
+          "Membuat kedua belas langkah itu makin otomatis"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang yang sudah hafal mudah mengandalkan Sistem 1. Checklist menarik perhatiannya kembali ke Sistem 2, langkah demi langkah. Heuristiknya tetap ada dan hanya ditahan untuk sementara.",
+        "evidence_quote": "Checklist adalah cara paksa untuk menarik otak dari mode heuristik (Sistem 1) ke mode analitis (Sistem 2).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat kelompok bersiap membuka kedai jus. Kelompok mana yang melakukan pre-mortem?",
+        "options": [
+          "Yang menyisihkan dana cadangan untuk bulan-bulan yang sepi",
+          "Yang menganggap kedainya sudah bangkrut, lalu menulis sebabnya",
+          "Yang menunggu kedainya tutup, lalu mencatat semua kesalahannya",
+          "Yang menghitung peluang untung dari data kedai yang serupa"
+        ],
+        "answer_index": 1,
+        "explanation": "Pre-mortem dilakukan sebelum keputusan diambil: bayangkan kegagalannya sudah terjadi, lalu cari penyebabnya. Mencatat kesalahan setelah kedai tutup sudah terlambat untuk mengubah keputusan.",
+        "evidence_quote": "Sebelum mengambil keputusan, bayangkan di masa depan keputusan itu gagal total.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_bias-konfirmasi-confirmation-bias.html": [
+      {
+        "question": "Seseorang yakin bekerja dari rumah membuat orang malas. Kata kunci pencarian mana yang menunjukkan pencarian informasi yang berpihak?",
+        "options": [
+          "untung rugi kerja dari rumah",
+          "cara mengukur hasil kerja dari rumah",
+          "bukti kerja dari rumah bikin malas",
+          "hasil kerja di rumah dan di kantor"
+        ],
+        "answer_index": 2,
+        "explanation": "Kata kunci itu sudah memuat jawabannya, sehingga hasil yang muncul cenderung mendukung keyakinan awalnya. Tiga kata kunci lain masih memberi ruang bagi temuan yang berlawanan.",
+        "evidence_quote": "Kita cenderung mencari bukti yang mendukung apa yang sudah kita percayai.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah survei menulis, \"Sebagian warga puas dengan taman baru.\" Pendukung lurah menyebutnya pujian, penentang lurah menyebutnya teguran. Cara kerja bias konfirmasi mana yang tampak?",
+        "options": [
+          "Penafsiran yang berpihak",
+          "Pencarian yang berpihak",
+          "Penyaringan oleh algoritma",
+          "Ingatan yang berpihak"
+        ],
+        "answer_index": 0,
+        "explanation": "Kedua pihak membaca kalimat yang sama dan maknanya memang bisa ditarik ke dua arah. Yang berbeda adalah tafsirnya. Tidak ada yang memilih sumber lain atau melupakan sesuatu.",
+        "evidence_quote": "Saat dihadapkan pada bukti yang ambigu, kita akan menafsirkannya sedemikian rupa agar sesuai dengan pandangan kita.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang percaya hari Senin membawa sial. Ia lancar menceritakan lima Senin yang buruk, tetapi tidak ingat satu pun Senin yang mulus. Padahal buku hariannya mencatat puluhan Senin yang mulus. Apa yang paling menjelaskan selisih itu?",
+        "options": [
+          "Kenangan yang baru menutupi kenangan yang lama",
+          "Kenangan yang cocok dengan keyakinannya lebih awet",
+          "Ia menafsirkan Senin yang mulus sebagai Senin yang buruk",
+          "Ia sengaja menutupi catatan yang membantahnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Bias konfirmasi juga bekerja pada ingatan: yang mendukung keyakinan mudah diingat, yang menantang cepat hilang. Buku hariannya mencatat Senin yang mulus sebagai mulus, jadi yang bergeser adalah ingatannya. Semua ini terjadi tanpa niat berbohong.",
+        "evidence_quote": "Kita lebih mudah mengingat informasi yang mendukung keyakinan kita dan lebih cepat melupakan informasi yang menantangnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti muda membuang tiga data yang \"tampak aneh\" dan berlawanan dengan dugaannya. Data lain yang sama anehnya, tetapi cocok, ia simpan. Ia tulus merasa sudah bekerja jujur. Penjelasan mana yang paling sesuai?",
+        "options": [
+          "Ia memakai ukuran keanehan yang sama untuk semua data",
+          "Ia paham arti data itu, lalu menutupinya demi nama baiknya",
+          "Ia lebih percaya pada data yang paling baru ia kumpulkan",
+          "Otaknya menyisihkan data yang mengusik tanpa ia niatkan"
+        ],
+        "answer_index": 3,
+        "explanation": "Bias konfirmasi menyaring informasi yang menimbulkan ketidaknyamanan mental secara otomatis. Karena itu, orang yang jujur pun bisa mengalaminya. Ukurannya sendiri tidak sama, sebab data aneh yang cocok tetap disimpan.",
+        "evidence_quote": "Otak kita secara otomatis menyaring informasi yang menyebabkan ketidaknyamanan mental.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu baru selesai membuat aplikasi kalkulator dan ingin mengujinya. Pengujian mana yang paling melawan bias konfirmasi?",
+        "options": [
+          "Memasukkan huruf dan membagi angka dengan nol",
+          "Menjumlahkan angka yang hasilnya sudah kamu hafal",
+          "Mengulang contoh di panduan dengan angka lebih besar",
+          "Meminta teman mengikuti langkah yang tadi berhasil"
+        ],
+        "answer_index": 0,
+        "explanation": "Menguji hal yang kamu tahu akan berhasil disebut happy path, dan hasilnya hanya membenarkan keyakinanmu. Pengujian yang berusaha merusak aplikasi memberi kesempatan bagi kesalahan untuk muncul.",
+        "evidence_quote": "hanya menguji skenario yang mereka tahu akan berhasil (*Happy Path*), alih-alih mencoba mencari cara untuk merusaknya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang montir yakin motor mogok karena aki. Ia sudah tiga kali mengukur aki, dan hasilnya wajar. Langkah berikut mana yang paling melawan bias konfirmasi?",
+        "options": [
+          "Mencari kisah motor lain yang mogok karena aki lemah",
+          "Mengumpulkan gejala lain yang biasa muncul saat aki lemah",
+          "Bertanya kepada pemiliknya kapan aki terakhir diganti",
+          "Memasang aki sehat, lalu melihat apakah motor tetap mogok"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalau motor tetap mogok dengan aki sehat, dugaan awalnya gugur. Mencari diskonfirmasi berarti mencoba membuktikan bahwa diri sendiri salah. Mengumpulkan gejala aki lemah atau kisah serupa masih mencari dukungan bagi dugaan itu.",
+        "evidence_quote": "Alih-alih mencari bukti yang mendukung, cobalah untuk membuktikan bahwa dirimu **salah**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beranda seorang penggemar sepeda listrik merek A penuh dengan kabar baik tentang merek itu, dan setiap beritanya akurat. Apa yang tetap bermasalah bagi penilaiannya?",
+        "options": [
+          "Kabar yang tampil perlu dicek lagi karena isinya bisa keliru",
+          "Kabar yang menantang pandangannya tidak ikut tampil",
+          "Kabar itu dipilih tanpa memperhatikan kesukaannya",
+          "Kabar yang akurat tetap tidak berguna untuk menilai sebuah merek"
+        ],
+        "answer_index": 1,
+        "explanation": "Setiap berita bisa benar, sementara kumpulannya tetap berat sebelah. Rekomendasi yang hanya mengikuti kesukaan pengguna menyembunyikan kegagalan merek A dan kabar baik merek lain.",
+        "evidence_quote": "berita itu justru memperkuat keyakinannya tanpa memberi sudut pandang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana hubungan antara kesukaan seorang pengguna dan isi beranda media sosialnya, kalau dilihat dari bias konfirmasi?",
+        "options": [
+          "Kesukaannya membentuk isi beranda, lalu isi beranda menguatkannya",
+          "Isi beranda membentuk kesukaannya, sedangkan arah sebaliknya tidak ada",
+          "Isi beranda sama bagi tiap orang, lalu ditafsirkan sesuai kesukaan",
+          "Kesukaannya membentuk isi beranda, sedangkan arah sebaliknya tidak ada"
+        ],
+        "answer_index": 0,
+        "explanation": "Media sosial menjadi cermin sekaligus penguat: interaksimu menentukan konten berikutnya, dan konten itu mengukuhkan pandanganmu. Melihat satu arah saja melewatkan terbentuknya ruang gema.",
+        "evidence_quote": "Media sosial mencerminkan bias kita sekaligus memperkuatnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang memiliki mesin cuci dengan merek yang sama. Siapa yang paling jelas menunjukkan bias konfirmasi?",
+        "options": [
+          "Yang takut mesinnya terbakar karena kisah kebakaran yang baru ia tonton",
+          "Yang menyimpan ulasan bagus dan melewati keluhan soal kebocoran",
+          "Yang tetap memakainya karena biaya servisnya sudah terlalu banyak",
+          "Yang merasa harganya murah karena angka yang dicoret jauh lebih tinggi"
+        ],
+        "answer_index": 1,
+        "explanation": "Bias konfirmasi tampak pada cara memilih informasi: yang mendukung diambil, yang mengancam diabaikan. Tiga orang lain digerakkan oleh biaya yang sudah keluar, angka pertama, dan kisah yang mudah diingat.",
+        "evidence_quote": "cenderung hanya membaca berita positif tentang perusahaan tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat warga mendukung pembangunan jembatan baru. Siapa yang paling sungguh-sungguh melawan bias konfirmasinya?",
+        "options": [
+          "Yang membaca alasan pendukung sambil memeriksa tiap sumbernya",
+          "Yang membaca alasan penolak untuk menyiapkan bantahan yang kuat",
+          "Yang membaca alasan penolak untuk memahami kekhawatiran mereka",
+          "Yang membaca alasan pendukung dari sebanyak mungkin media"
+        ],
+        "answer_index": 2,
+        "explanation": "Membaca pihak seberang bisa punya dua tujuan: memahami, atau sekadar mencari celah untuk membantah. Kalau yang dicari hanya celah, keyakinan lama bisa tetap tidak tersentuh. Menambah alasan pendukung, seteliti apa pun, masih mencari bukti yang searah.",
+        "evidence_quote": "*Apakah kamu membaca argumen tersebut untuk memahaminya, atau hanya untuk mencari celah agar bisa membantahnya?*",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_efek-jangkar-anchoring-effect-pesona-informasi-pertama.html": [
+      {
+        "question": "Peserta melihat roda berhenti di 10 atau 65, lalu menaksir persentase negara Afrika di PBB. Mediannya sekitar 25% dan 45%. Seseorang berkata, \"Mereka pasti mengira roda itu memberi petunjuk.\" Fakta mana yang membantahnya?",
+        "options": [
+          "Kedua kelompok mendapat pertanyaan yang sama",
+          "Peserta tahu bahwa angka roda itu acak",
+          "Median kedua kelompok sama-sama di bawah 50%",
+          "Roda itu sudah diatur untuk berhenti di dua angka"
+        ],
+        "answer_index": 1,
+        "explanation": "Peserta sadar angka itu acak dan tidak ada hubungannya dengan pertanyaan, tetapi taksiran mereka tetap tertarik ke arahnya. Tiga fakta lain memang benar, hanya saja tidak memberi tahu apa yang peserta pikirkan tentang roda itu.",
+        "evidence_quote": "Meskipun partisipan tahu bahwa angka dari roda tersebut sepenuhnya acak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tukang pertama menyebut Rp30 juta untuk memperbaiki dapur. Setelah berpikir, kamu menaksir Rp25 juta. Belakangan kamu tahu biaya yang wajar Rp15 juta. Bagaimana perumpamaan kapal dan jangkar menjelaskan taksiranmu?",
+        "options": [
+          "Taksiranmu bergerak, tetapi hanya di sekitar angka awal",
+          "Taksiranmu bergerak bebas karena kamu sudah berpikir sendiri",
+          "Taksiranmu bergerak ke titik tengah antara dua harga",
+          "Taksiranmu diam di angka awal sampai ada data baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Kapal yang berjangkar masih bisa bergeser, hanya dalam radius tertentu. Turun Rp5 juta terasa seperti berpikir mandiri, padahal kamu masih berada di dekat angka tukang pertama.",
+        "evidence_quote": "pergerakannya akan terbatas pada radius tertentu di sekitar titik tempat jangkar tersebut dijatuhkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ditanya apakah sebuah menara lebih rendah dari 200 meter. Kamu mulai dari 200, turun ke 180, lalu berhenti di 150 karena terasa masuk akal. Tinggi aslinya 90 meter. Mekanisme mana yang tergambar?",
+        "options": [
+          "Kemudahan memanggil ingatan",
+          "Penafsiran yang berpihak",
+          "Aksesibilitas selektif",
+          "Penyesuaian yang tidak memadai"
+        ],
+        "answer_index": 3,
+        "explanation": "Kamu bergerak dari jangkar dan berhenti begitu mencapai tepi wilayah yang terasa wajar. Aksesibilitas selektif berjalan lain: otak mencari alasan mengapa angka jangkar itu bisa jadi benar.",
+        "evidence_quote": "kita biasanya berhenti menyesuaikan diri segera setelah kita mencapai batas bawah atau batas atas dari area yang masuk akal tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sepeda bekas dipasangi harga Rp9 juta. Reaksi mana yang menggambarkan aksesibilitas selektif?",
+        "options": [
+          "Kamu bertanya kepada penjualnya dari mana angka itu berasal",
+          "Kamu menurunkan taksiran sedikit demi sedikit sampai terasa wajar",
+          "Kamu teringat rangkanya ringan dan mereknya terkenal",
+          "Kamu teringat sepeda serupa yang dijual lebih murah"
+        ],
+        "answer_index": 2,
+        "explanation": "Begitu melihat jangkar, otak mencari informasi yang mendukung angka itu, dan pengaruhnya jadi makin kuat. Menurunkan taksiran sedikit demi sedikit adalah mekanisme penyesuaian. Teringat harga yang lebih murah justru melawan jangkarnya.",
+        "evidence_quote": "otak kamu secara otomatis mencari informasi atau memori yang mendukung mengapa angka tersebut bisa jadi benar",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua kelompok diberi lima detik untuk menaksir hasil perkalian. Kelompok pertama membaca 9 × 8 × 7 sampai × 1, kelompok kedua membaca 1 × 2 × 3 sampai × 9. Kalau polanya sama dengan studi perkalian delapan angka, apa yang cenderung terjadi?",
+        "options": [
+          "Taksiran kelompok pertama lebih tinggi",
+          "Taksiran keduanya hampir sama",
+          "Taksiran keduanya melebihi hasil aslinya",
+          "Taksiran kelompok kedua lebih tinggi"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam waktu sesingkat itu, angka-angka awal cenderung menjadi titik tolak. Pada studi dengan delapan angka, median taksirannya 2.250 untuk urutan dari besar dan 512 untuk urutan dari kecil, padahal hasil keduanya sama, yaitu 40.320.",
+        "evidence_quote": "**Kelompok B** (dimulai dengan angka besar) memberikan estimasi median **2.250**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah salon memajang paket Rp2 juta yang hampir tak pernah dibeli. Paket Rp600 ribu di bawahnya laris. Pemiliknya mau menghapus paket mahal itu. Akibat apa yang perlu ia perhitungkan?",
+        "options": [
+          "Kesan harga tetap sama karena paket itu memang tidak laku",
+          "Paket Rp600 ribu bisa mulai terasa mahal",
+          "Paket Rp600 ribu bisa terasa makin murah",
+          "Pelanggan paket Rp600 ribu beralih ke layanan termahal"
+        ],
+        "answer_index": 1,
+        "explanation": "Harga tinggi yang tidak laku tetap punya fungsi: ia menjadi jangkar yang membuat pilihan kedua terasa masuk akal. Tanpa pembanding itu, Rp600 ribu dinilai dari titik acuan yang lain.",
+        "evidence_quote": "padahal tanpa jangkar pertama, Rp800.000 mungkin terasa sangat mahal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Stok mi di sebuah toko melimpah, tetapi pemiliknya memasang tulisan \"Maksimal 10 bungkus per orang\". Pengaruh apa yang paling mungkin ia harapkan?",
+        "options": [
+          "Pembeli mengambil lebih sedikit karena merasa dibatasi",
+          "Pembeli mengambil sesuai kebutuhan karena stoknya terlihat",
+          "Pembeli mengambil lebih banyak daripada tanpa tulisan itu",
+          "Pembeli membandingkan harga mi itu dengan harga di toko lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Angka 10 menjadi titik awal ketika pembeli memikirkan jumlah. Orang yang tadinya mau membeli dua bisa menaikkan jumlahnya. Tulisan yang tampak membatasi ini bekerja sebagai jangkar.",
+        "evidence_quote": "membuat konsumen secara tidak sadar berpikir untuk membeli lebih banyak daripada jika tanda tersebut tidak ada",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sudah meriset kisaran gaji untuk sebuah posisi. Perusahaan membuka dengan angka yang jauh di bawahnya. Tanggapan mana yang menerapkan counter-anchoring?",
+        "options": [
+          "Ajukan titik tengah antara angka mereka dan angkamu",
+          "Tawar sedikit di atas angka itu supaya suasana tetap baik",
+          "Tanyakan dasar angkanya, lalu ajukan angka dari risetmu",
+          "Sebut kisaran yang dimulai dari angka mereka"
+        ],
+        "answer_index": 2,
+        "explanation": "Menjawab dengan angka yang dekat berarti menerima jangkar mereka. Titik tengah pun masih ditarik oleh angka ekstrem itu. Meminta alasan lebih dulu memberi ruang untuk tawaran yang bertumpu pada risetmu.",
+        "evidence_quote": "minta mereka menjustifikasi angka tersebut sebelum kamu memberikan tawaran balik yang didasarkan pada riset kamu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamera bekas ditawarkan Rp6 juta. Kamu menawar sampai Rp5,2 juta dan pulang dengan bangga. Harga pasarnya Rp4,5 juta. Bagaimana hasil tawar-menawar itu kalau dinilai tanpa jangkar?",
+        "options": [
+          "Kamu membayar Rp100 ribu lebih murah",
+          "Kamu membayar Rp800 ribu lebih murah",
+          "Kamu membayar Rp1,5 juta lebih mahal",
+          "Kamu membayar Rp700 ribu lebih mahal"
+        ],
+        "answer_index": 3,
+        "explanation": "Tanpa jangkar, pembandingnya adalah harga pasar: Rp5,2 juta dikurangi Rp4,5 juta. Angka hemat Rp800 ribu hanya muncul kalau kamu membandingkan dengan harga pembuka milik penjual.",
+        "evidence_quote": "Penjual sengaja memasang harga tinggi (jangkar tinggi) agar saat kamu menawar, kamu merasa menang, padahal kamu tetap membayar di atas harga pasar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang menaksir biaya katering per porsi. Siapa yang taksirannya paling jelas dipengaruhi efek jangkar?",
+        "options": [
+          "Yang menyebut angka rendah karena hanya membaca kabar yang ia sukai",
+          "Yang menyebut angka tinggi karena teringat berita beras langka",
+          "Yang memilih katering lama karena uang mukanya sudah masuk",
+          "Yang menyebut Rp45 ribu sesudah tamu lain berseloroh \"Rp50 ribu\""
+        ],
+        "answer_index": 3,
+        "explanation": "Efek jangkar tampak ketika taksiran menempel pada angka yang lebih dulu terdengar. Tiga orang lain dipengaruhi berita yang mudah diingat, informasi yang dipilih sesuai selera, dan uang yang sudah keluar.",
+        "evidence_quote": "terlalu bergantung pada potongan informasi pertama yang ditawarkan",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/05_bias-ketersediaan-availability-heuristic.html": [
+      {
+        "question": "Kamu ingin tahu seberapa besar peluang koper hilang di bandara. Perbandingan mana yang paling mendekati peluang sebenarnya?",
+        "options": [
+          "Koper hilang yang diberitakan dibanding seluruh berita bandara",
+          "Koper yang hilang tahun ini dibanding koper yang hilang tahun lalu",
+          "Kenalanmu yang kehilangan koper dibanding seluruh kenalanmu",
+          "Koper yang hilang dibanding seluruh koper yang diangkut"
+        ],
+        "answer_index": 3,
+        "explanation": "Peluang dihitung dari jumlah kejadian dibagi total kesempatan terjadinya. Berita dan cerita kenalan hanya menunjukkan apa yang mudah kamu ingat. Perbandingan antartahun menunjukkan naik turunnya, tanpa memberi tahu besar peluangnya.",
+        "evidence_quote": "dihitung dengan $P(\\text{peristiwa}) = \\frac{\\text{Jumlah Kejadian}}{\\text{Total Peluang}}$",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ingatan diibaratkan perpustakaan yang menaruh sebagian buku di meja depan dan sebagian lagi di gudang. Informasi mana yang paling mungkin ada di meja depan?",
+        "options": [
+          "Laporan tahunan dari dinas pemadam",
+          "Kebakaran kecil di kampung sebelah lima tahun lalu",
+          "Foto kebakaran gudang yang ramai sejak kemarin",
+          "Angka kebakaran rumah selama sepuluh tahun"
+        ],
+        "answer_index": 2,
+        "explanation": "Meja depan diisi oleh yang baru dan yang mencolok, jadi itulah yang terambil lebih dulu. Angka dan laporan bisa jauh lebih mewakili keadaan, tetapi ia tersimpan di tempat yang sulit dijangkau.",
+        "evidence_quote": "yang baru saja dikembalikan atau yang memiliki sampul sangat mencolok (emosional/vivid) diletakkan di meja paling depan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Belasan tahun lalu kamu melihat sendiri balon gas meledak di pasar malam. Kejadian itu tidak pernah masuk berita, tetapi masih mudah kamu bayangkan. Faktor mana yang paling membuatnya gampang diingat?",
+        "options": [
+          "Kejadiannya masih baru",
+          "Kejadiannya sering berulang",
+          "Kejadiannya dramatis dan visual",
+          "Kejadiannya terus diberitakan"
+        ],
+        "answer_index": 2,
+        "explanation": "Peristiwa yang traumatis atau sangat visual lebih membekas daripada angka yang kering. Kebaruan dan paparan media juga memudahkan ingatan, tetapi keduanya tidak ada dalam cerita ini.",
+        "evidence_quote": "Kejadian yang traumatis, dramatis, atau sangat visual (seperti ledakan) lebih membekas daripada statistik angka yang kering.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah acara televisi menampilkan pemenang undian setiap minggu, dan penontonnya merasa peluang menang cukup besar. Tayangan tambahan mana yang paling meluruskan kesan itu?",
+        "options": [
+          "Wawancara dengan pemenang dari lebih banyak kota",
+          "Barisan semua peserta yang pulang tanpa hadiah",
+          "Kisah pemenang yang uangnya habis dalam setahun",
+          "Rincian cara panitia mengundi nomor pemenangnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kesan itu lahir karena pemenang selalu terlihat, sedangkan jutaan yang kalah tidak pernah muncul. Menambah kisah pemenang, yang sedih sekalipun, tetap tidak memperlihatkan seberapa banyak yang kalah.",
+        "evidence_quote": "tapi kita tidak pernah melihat jutaan orang yang kalah di TV",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah kota rekaan, 300 orang celaka karena lantai licin dan 2 orang karena petir. Koran memuat 3 berita lantai licin dan 90 berita petir. Kesimpulan apa yang cenderung diambil warga yang mengandalkan ingatan?",
+        "options": [
+          "Keduanya kira-kira sama seringnya",
+          "Lantai licin lebih sering mencelakai orang",
+          "Petir lebih sering mencelakai orang",
+          "Petir jarang terjadi, sehingga ramai diberitakan"
+        ],
+        "answer_index": 2,
+        "explanation": "Ingatan warga mengikuti jumlah berita, jadi urutannya terbalik dari kenyataan. Menyadari bahwa hal langka justru ramai diberitakan membutuhkan langkah tambahan, yaitu melihat data.",
+        "evidence_quote": "gambaran tentang mana yang paling sering terjadi pun ikut terbalik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi pengenal suara dilatih hanya dengan rekaman orang yang rajin mengunggah video. Apa persamaannya dengan bias ketersediaan pada manusia?",
+        "options": [
+          "Penilaiannya bertumpu pada contoh yang paling mudah dijangkau",
+          "Penilaiannya bertumpu pada contoh yang datang paling pertama",
+          "Penilaiannya bertumpu pada contoh yang cocok dengan keyakinan lama",
+          "Penilaiannya bertumpu pada contoh yang paling menakutkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Rekaman itu dipakai karena gampang didapat, padahal banyak orang tidak ikut terwakili. Pada manusia, contoh yang gampang diingat berperan serupa. Memilih yang cocok dengan keyakinan adalah ciri bias konfirmasi.",
+        "evidence_quote": "Jika sebuah model AI dilatih hanya dengan data yang \"mudah tersedia\"",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang karyawan bekerja baik selama sepuluh bulan, lalu keliru dalam proyek terakhirnya. Manajer memberinya nilai rendah untuk setahun penuh. Kebiasaan mana yang paling mencegah kekeliruan ini?",
+        "options": [
+          "Memajukan jadwal penilaian satu bulan lebih awal",
+          "Membandingkan proyek terakhir semua karyawan",
+          "Mewawancarai karyawan sehari sebelum penilaian",
+          "Mencatat hasil kerja karyawan sepanjang tahun"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang paling baru paling mudah muncul di ingatan, sehingga sepuluh bulan sebelumnya tenggelam. Memajukan jadwal hanya mengganti proyek mana yang kebetulan paling baru.",
+        "evidence_quote": "berdasarkan proyek **paling akhir** yang mereka kerjakan (efek kebaruan) dan mengabaikan keseluruhan kinerja selama setahun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang dokter sedang memeriksa pasien dengan keluhan yang umum. Pikiran mana yang menandakan bias ketersediaan sedang bekerja?",
+        "options": [
+          "Pasti penyakit langka itu lagi, minggu ini aku menemukannya tiga kali",
+          "Perawat tadi menyebut angka 40 derajat, jadi taksiranku di sekitar itu",
+          "Dugaanku flu, jadi keluhan yang tidak cocok dengan flu kulewati saja",
+          "Aku sudah lama menelusuri dugaan ini, sayang kalau diulang dari awal"
+        ],
+        "answer_index": 0,
+        "explanation": "Tiga kasus yang baru saja ditemui bisa membuat penyakit langka terasa lebih mungkin, padahal pasien ini perlu dinilai dari gejalanya sendiri. Pikiran yang lain digerakkan oleh dugaan awal, usaha yang sudah keluar, dan angka yang lebih dulu terdengar.",
+        "evidence_quote": "akan cenderung mendiagnosis pasien keempat dengan penyakit yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Video tawon masuk kelas menjadi viral. Sebuah sekolah lalu ingin memindahkan dana perbaikan tangga untuk membeli jaring serangga. Pertanyaan mana yang paling menguji pengaruh bias ketersediaan?",
+        "options": [
+          "Kalau tawon masuk lagi, siapa yang bertugas mengeluarkannya dari kelas?",
+          "Kalau tawon itu tidak pernah terekam, apakah dana tangga tetap kita pindahkan?",
+          "Kalau jaringnya batal dibeli, apa kata orang tua yang sudah menonton video itu?",
+          "Kalau dananya cukup, apakah jaring dan tangga bisa dikerjakan bersamaan?"
+        ],
+        "answer_index": 1,
+        "explanation": "Pertanyaan itu memisahkan pentingnya masalah dari ramainya cerita. Tiga pertanyaan lain membahas petugas, tanggapan orang tua, dan dana, jadi kesan dari video itu sendiri tidak ikut diperiksa.",
+        "evidence_quote": "**\"Jika kejadian ini tidak dramatis/viral, apakah saya akan tetap menganggapnya sepenting ini?\"**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Aku sudah paham bias ketersediaan, jadi sekarang kesan pertamaku soal risiko bisa dipercaya.\" Apa yang perlu diluruskan?",
+        "options": [
+          "Paham saja belum cukup, ia perlu mengikuti lebih banyak berita",
+          "Paham saja belum cukup, ia tetap perlu berhenti dan mencari data",
+          "Pahamnya sudah cukup, asalkan ia menunggu sampai kesannya mereda",
+          "Pahamnya sudah cukup, asalkan ia menghindari kabar yang dramatis"
+        ],
+        "answer_index": 1,
+        "explanation": "Menyadari bias tidak menghapusnya sepenuhnya. Yang bisa dilatih adalah berhenti sejenak sebelum keputusan besar, lalu memeriksa data objektif. Menambah berita belum tentu menolong, karena berita yang dramatis mendapat porsi lebih.",
+        "evidence_quote": "Menyadari keberadaannya belum cukup untuk menghilangkannya sepenuhnya.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_efek-dunning-kruger-paradoks-ketidaktahuan.html": [
+      {
+        "question": "Empat orang bermain gitar. Siapa yang paling cocok dengan gambaran Dunning-Kruger Effect pada orang berkemampuan rendah?",
+        "options": [
+          "Yang sudah lama tampil dan merasa mainnya biasa saja",
+          "Yang baru dua kali kursus dan yakin sudah pantas mengajar",
+          "Yang sudah lama tampil dan tahu lagu mana yang ia kuasai",
+          "Yang baru dua kali kursus dan mengeluh jarinya masih kaku"
+        ],
+        "answer_index": 1,
+        "explanation": "Cirinya adalah kemampuan rendah yang disertai penilaian diri terlalu tinggi. Pemain lama yang merasa biasa saja menunjukkan sisi sebaliknya, yaitu orang kompeten yang meremehkan kemampuannya.",
+        "evidence_quote": "orang yang kemampuannya rendah di suatu bidang cenderung menilai dirinya lebih ahli daripada kenyataannya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang penulis pemula salah menempatkan tanda baca di hampir setiap paragraf, tetapi yakin naskahnya rapi. Mengapa ia tidak melihat kesalahannya?",
+        "options": [
+          "Pengetahuannya cukup, tetapi ia malu mengakui kesalahannya",
+          "Pengetahuan untuk mengenali kesalahan itu juga belum ia miliki",
+          "Kritik pembaca atas naskahnya ia anggap sebagai serangan",
+          "Ia mengira menulis rapi sama mudahnya bagi orang lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang yang belum kompeten sering kali kekurangan dua hal sekaligus: pengetahuan tentang cara yang benar, dan pengetahuan untuk menyadari bahwa caranya keliru. Karena itu, rasa yakinnya bisa tulus. Mengira tugas itu mudah bagi semua orang adalah ciri orang yang sangat kompeten.",
+        "evidence_quote": "Pengetahuan untuk menyadari bahwa mereka melakukan kesalahan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kegiatan belajar mana yang paling jelas memakai metacognition?",
+        "options": [
+          "Berhenti sejenak untuk menilai bagian mana yang belum kamu pahami",
+          "Menyalin rumus dan definisi ke kartu supaya mudah dihafal",
+          "Membaca ulang satu bab sampai kalimatnya terasa lancar",
+          "Mencatat berapa jam kamu belajar setiap hari dalam sebuah tabel"
+        ],
+        "answer_index": 0,
+        "explanation": "Metacognition berarti memantau proses berpikirmu sendiri. Mencatat jam memang memantau sesuatu, tetapi yang terpantau hanya waktunya. Membaca ulang dan menyalin bisa dilakukan tanpa bertanya apakah kamu sungguh paham.",
+        "evidence_quote": "kemampuan seseorang untuk berpikir tentang cara mereka berpikir atau memantau proses kognitif mereka sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penerjemah mahir menyelesaikan satu halaman sulit dalam sejam. Ia merasa kemampuannya biasa saja dan heran rekannya butuh seharian. Penjelasan mana yang paling sesuai?",
+        "options": [
+          "Ia belum cukup mampu untuk menilai hasil kerjanya sendiri",
+          "Ia sengaja merendah supaya rekannya tidak tersinggung",
+          "Ia mengira pekerjaan itu sama mudahnya bagi orang lain",
+          "Ia baru sadar betapa luas bidang yang sedang ia pelajari"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang yang sangat kompeten bisa meremehkan dirinya karena tugas itu terasa mudah, lalu menganggap semua orang merasakan hal yang sama. Belum mampu menilai diri adalah masalah orang yang kemampuannya masih rendah.",
+        "evidence_quote": "cenderung **meremehkan** kemampuan mereka karena menganggap tugas tersebut mudah bagi orang lain juga",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada bulan pertama belajar fotografi, seseorang merasa sehebat profesional. Kini, setelah mengenal cahaya dan komposisi, ia merasa payah. Bagaimana membaca perubahan itu lewat gambaran empat tahap yang populer?",
+        "options": [
+          "Kemampuannya menurun, dan rasa percaya dirinya ikut menurun",
+          "Ia sudah menjadi ahli yang mengenal batas pengetahuannya",
+          "Ia berhenti belajar, lalu melupakan yang sudah dikuasainya",
+          "Ia belajar lebih banyak, lalu melihat betapa rumitnya bidang itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Turunnya kepercayaan diri di Lembah Keputusasaan datang bersama bertambahnya pengetahuan. Merasa payah di tahap ini tidak menandakan kemampuan yang memburuk. Ahli di tahap terakhir tetap percaya diri pada kemampuan intinya.",
+        "evidence_quote": "Saat mereka belajar lebih banyak, mereka mulai menyadari betapa rumitnya bidang tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam gambaran populer, pemula di Puncak Gunung Kebodohan dan ahli di Dataran Tinggi Keberlanjutan sama-sama percaya diri. Apa yang membedakan keyakinan keduanya?",
+        "options": [
+          "Sang ahli tidak lagi perlu meragukan kesimpulannya",
+          "Sang ahli tahu sampai mana pengetahuannya berlaku",
+          "Sang ahli yakin pada kemampuannya di segala bidang",
+          "Sang ahli yakin karena orang lain sudah mengakuinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Keyakinan sang ahli tertuju pada kemampuan intinya dan disertai kesadaran akan batasnya. Pemula di puncak belum tahu betapa luasnya bidang itu, padahal kepercayaan dirinya sedang di titik tertinggi.",
+        "evidence_quote": "Mereka sadar akan batas-batas pengetahuan mereka namun tetap percaya diri pada kemampuan inti mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "McArthur Wheeler tahu jus lemon bisa menjadi tinta tak terlihat, lalu yakin jus lemon membuat wajahnya tak terlihat kamera. Siapa yang mengulangi pola pikir yang sama?",
+        "options": [
+          "Yang tidak tahu cara merawat ponsel, lalu menebak sambil ragu",
+          "Yang tahu banyak soal ponsel, lalu merasa keahliannya biasa saja",
+          "Yang tahu ponselnya tidak tahan air, lalu tetap membawanya berenang",
+          "Yang tahu garam mengawetkan ikan, lalu yakin garam mengawetkan ponsel"
+        ],
+        "answer_index": 3,
+        "explanation": "Wheeler memegang secuil pengetahuan yang benar, menariknya ke tempat yang salah, lalu yakin sepenuhnya. Menebak sambil ragu tidak memuat keyakinan mutlak itu, dan nekat meski tahu risikonya adalah pola yang lain.",
+        "evidence_quote": "Dia berasumsi bahwa dengan membasuh wajahnya dengan jus lemon, wajahnya akan menjadi tidak terlihat oleh kamera.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua tukang kayu melihat pesanan tangga melingkar. Yang baru belajar berkata, \"Sehari selesai.\" Yang sudah dua puluh tahun bekerja berkata, \"Saya perlu menghitung sudut dan bebannya dulu.\" Apa arti jawaban tukang kedua?",
+        "options": [
+          "Ia kalah terampil dalam jenis pekerjaan yang satu ini",
+          "Ia meremehkan kemampuannya karena mengira tugas itu mudah",
+          "Ia menangkap kerumitan yang luput dari tukang pertama",
+          "Ia merosot percaya dirinya setelah mulai belajar lebih banyak"
+        ],
+        "answer_index": 2,
+        "explanation": "Pemula melihat hutan sebagai kumpulan pohon, sedangkan ahli melihat ekosistem yang rumit. Jawaban yang hati-hati bisa lahir dari pengetahuan yang lebih luas, dan jawaban yang cepat bisa lahir dari ketidaktahuan.",
+        "evidence_quote": "Seorang ahli melihat hutan dan melihat ekosistem yang terdiri dari ribuan spesies, pola tanah, dan interaksi biologis yang rumit.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang koki baru yang merasa sudah sangat jago diberi saran oleh koki kepala. Tanggapan mana yang paling sesuai dengan bahaya Dunning-Kruger Effect?",
+        "options": [
+          "Sarannya bagus semua, aku bingung harus mulai dari yang mana",
+          "Sarannya benar, tapi aku ragu bisa memasak sebaik itu",
+          "Seleranya sudah kuno, dia tidak paham masakan zaman sekarang",
+          "Sarannya masuk akal, tapi aku telanjur membeli semua bahannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang yang merasa sudah tahu segalanya membaca masukan sebagai serangan, atau sebagai tanda bahwa pemberi sarannya yang tidak kompeten. Pada tiga tanggapan lain, saran itu masih diakui ada gunanya.",
+        "evidence_quote": "masukan dari orang lain dianggap sebagai serangan atau tanda bahwa orang lain yang tidak kompeten",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu merasa pandai berpresentasi dan ingin mengaudit dirimu. Bahan mana yang paling layak menjadi bukti?",
+        "options": [
+          "Catatan kritik dari dua pembicara yang lebih ahli",
+          "Rasa lancar yang kamu alami setiap kali tampil",
+          "Ingatan bahwa kamu belum pernah gagal di panggung",
+          "Perbandinganmu sendiri dengan pembicara lain di kelas"
+        ],
+        "answer_index": 0,
+        "explanation": "Audit diri meminta bukti objektif. Perbandingan, rasa lancar, dan ingatan itu semuanya datang dari penilaianmu sendiri. Kalau buktinya hanya perasaan, kamu mungkin masih di Puncak Gunung Kebodohan.",
+        "evidence_quote": "Jika buktinya hanya perasaanmu sendiri, kamu mungkin sedang berada di Puncak Gunung Kebodohan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_kekeliruan-biaya-tertanam-sunk-cost-fallacy.html": [
+      {
+        "question": "Sebuah band sedang mempertimbangkan apakah album mereka diteruskan. Pos mana yang termasuk sunk cost?",
+        "options": [
+          "Pendapatan konser yang hilang kalau album diteruskan",
+          "Sewa studio yang sudah dibayar dan hangus",
+          "Ongkos cetak yang akan dibayar bulan depan",
+          "Uang jaminan alat yang masih bisa diambil kembali"
+        ],
+        "answer_index": 1,
+        "explanation": "Sunk cost harus memenuhi dua syarat: sudah terjadi dan tidak bisa dipulihkan. Uang jaminan sudah keluar, tetapi masih bisa kembali, jadi ia tidak termasuk.",
+        "evidence_quote": "biaya yang sudah terjadi dan tidak dapat dipulihkan kembali",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Empat orang tetap membaca novel tebal yang membosankan sampai habis. Alasan siapa yang menunjukkan sunk cost fallacy?",
+        "options": [
+          "Aku belum menemukan bacaan lain malam ini",
+          "Aku harus membahas isinya di kelas besok",
+          "Aku dengar bagian akhirnya bagus dan menjawab teka-tekinya",
+          "Aku sayang enam ratus halaman yang sudah kubaca"
+        ],
+        "answer_index": 3,
+        "explanation": "Alasan itu hanya menunjuk usaha yang sudah lewat, dan usaha itu tidak kembali meski bukunya tamat. Kebutuhan untuk kelas atau akhir cerita yang bagus adalah manfaat yang masih akan datang.",
+        "evidence_quote": "karena mereka telah menginvestasikan sumber daya ke dalamnya (waktu, uang, atau tenaga)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pembangunan kolam pancing sudah menghabiskan Rp80 juta. Untuk selesai perlu Rp40 juta lagi, dan setelah itu kolamnya bernilai Rp55 juta. Keputusan dan alasan mana yang rasional?",
+        "options": [
+          "Teruskan, karena hasil bersih ke depan Rp15 juta",
+          "Hentikan, karena biaya tambahannya memperbesar kerugian",
+          "Hentikan, karena total biaya Rp120 juta melebihi nilainya",
+          "Teruskan, karena Rp80 juta tidak boleh terbuang"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang dihitung hanya masa depan: Rp55 juta dikurangi Rp40 juta, hasilnya positif. Rp80 juta sudah hilang di pilihan mana pun. Memasukkannya ke hitungan bisa menyesatkan ke dua arah, termasuk berhenti terlalu cepat.",
+        "evidence_quote": "Bila keuntungan bersihnya positif, proyek layak dilanjutkan karena keuntungan masa depan menutupi biaya masa depan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang ketua panitia tahu pawai tahun ini pasti merugi. Ia tetap jalan terus dan berkata, \"Nanti warga menganggap kita plin-plan.\" Pendorong mana yang paling menonjol?",
+        "options": [
+          "Biaya peluang",
+          "Reputasi sosial",
+          "Harapan untuk impas",
+          "Keengganan merugi"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang ia takutkan adalah pandangan orang, yaitu dianggap gampang menyerah. Keengganan merugi akan terdengar lain, misalnya rasa berat membuang uang atau harapan bahwa modalnya masih bisa kembali.",
+        "evidence_quote": "Tidak ada orang yang ingin terlihat sebagai \"orang yang mudah menyerah\" atau plin-plan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menghentikan usaha yang gagal bisa menghemat uang, tetapi pemiliknya tetap merasa berat. Bagaimana keengganan merugi (loss aversion) menjelaskan rasa berat itu?",
+        "options": [
+          "Berhenti terasa seperti menerima bahwa ia kalah",
+          "Berhenti membuatnya tampak plin-plan di mata orang lain",
+          "Berhenti membuat biaya lama muncul lagi sebagai tagihan baru",
+          "Berhenti memaksanya menghitung peluang usaha yang lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Kerugian dirasakan lebih kuat daripada keuntungan yang nilainya sama. Selama usahanya berjalan, masih ada harapan palsu untuk impas, sedangkan berhenti terasa seperti mengakui kekalahan. Takut tampak plin-plan adalah pendorong lain, yaitu reputasi sosial.",
+        "evidence_quote": "Berhenti dari proyek yang gagal terasa seperti \"mengakui kekalahan\" atau \"membuang uang\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tengah proyek, pemerintah Inggris dan Prancis sadar bahwa Concorde tidak akan menguntungkan. Kalau mereka memutuskan secara rasional, apa yang perlu ditimbang saat itu?",
+        "options": [
+          "Dana yang masih harus keluar dan gengsi kedua negara",
+          "Dana yang sudah terpakai dan hasil yang masih mungkin diraih",
+          "Dana yang masih harus keluar dan hasil yang masih mungkin diraih",
+          "Dana yang sudah terpakai dan lamanya kerja sama berjalan"
+        ],
+        "answer_index": 2,
+        "explanation": "Keputusan rasional hanya melihat biaya dan manfaat di masa depan. Dana yang sudah terpakai dan rasa takut kehilangan muka justru menjadi alasan proyek itu terus didanai, dan akhirnya mereka rugi jauh lebih besar.",
+        "evidence_quote": "Keputusan yang rasional seharusnya hanya didasarkan pada biaya dan manfaat di masa depan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Meneruskan mesin cetak lama butuh Rp90 juta, menggantinya butuh Rp60 juta. Seorang pengurus berkata, \"Mesin lama dulu kita beli Rp30 juta, jadi mengganti sama saja Rp90 juta.\" Di mana kekeliruannya?",
+        "options": [
+          "Rp30 juta itu sudah keluar, apa pun yang dipilih sekarang",
+          "Rp30 juta itu terlalu kecil untuk mengubah hasil hitungan",
+          "Rp30 juta itu mestinya dikurangkan dari biaya mengganti",
+          "Rp30 juta itu mestinya ditambahkan ke biaya meneruskan saja"
+        ],
+        "answer_index": 0,
+        "explanation": "Biaya lama tidak ikut dihitung karena tidak bisa dipulihkan lewat pilihan mana pun. Yang dibandingkan hanya Rp90 juta dan Rp60 juta, jadi mengganti lebih hemat. Besar kecilnya biaya lama tidak menjadi soal.",
+        "evidence_quote": "Secara objektif, opsi 2 lebih baik meskipun investasi 6 bulan sebelumnya \"hilang\".",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah klub catur bertahan dengan format turnamen yang makin sepi. Pertanyaan mana yang paling membantu pengurus lepas dari sunk cost fallacy?",
+        "options": [
+          "Bagaimana supaya kerja keras kita selama ini tidak sia-sia?",
+          "Apa kata klub lain kalau format itu kita tinggalkan begitu saja?",
+          "Kalau klub ini baru berdiri hari ini, apakah format itu yang kita pilih?",
+          "Sudah berapa tahun format itu kita jalankan dan kita sempurnakan?"
+        ],
+        "answer_index": 2,
+        "explanation": "Membayangkan mulai dari nol menyingkirkan beban masa lalu, sehingga format itu dinilai dari gunanya sekarang. Pertanyaan supaya kerja keras tidak sia-sia terdengar bijak, tetapi ia justru menghitung lagi yang sudah lewat.",
+        "evidence_quote": "*\"Jika saya baru memulai hari ini tanpa ada beban masa lalu, apakah saya akan memilih jalan ini?\"*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap Sabtu kamu memperbaiki perahu tua yang tidak kunjung layak pakai. Pernyataan mana yang menyebut biaya peluangnya?",
+        "options": [
+          "Puluhan Sabtu yang kupakai dulu tidak akan kembali",
+          "Catnya masih harus kubeli lagi seharga Rp300 ribu",
+          "Tetanggaku akan heran kalau perahu ini kutinggalkan",
+          "Sabtu ini bisa kupakai membuat kursi yang ada pembelinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Biaya peluang adalah manfaat lain yang kamu lepas ketika waktu atau uang terpakai di sini. Sabtu yang sudah lewat adalah sunk cost, sedangkan cat adalah biaya tambahan yang harus dibayar.",
+        "evidence_quote": "sumber daya yang bisa kamu gunakan untuk proyek lain yang lebih menjanjikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang membuat siniar (podcast). Siapa yang menerapkan batas berhenti (stop-loss)?",
+        "options": [
+          "Yang menambah enam bulan lagi ketika pendengarnya belum mencapai 100",
+          "Yang menulis sebelum mulai: di bawah 100 pendengar dalam enam bulan, selesai",
+          "Yang menunggu hasil enam bulan, lalu memikirkan angka batas yang pantas",
+          "Yang berhenti pada minggu ketiga karena rekamannya terasa melelahkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Batas berhenti ditentukan sebelum mulai, saat belum ada usaha yang disayangkan. Kalau batasnya baru dipikirkan belakangan, waktu yang sudah terpakai bisa ikut memengaruhi angkanya.",
+        "evidence_quote": "Sebelum memulai sesuatu, tentukan di titik mana kamu akan berhenti jika target tidak tercapai.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_efek-halo-dan-efek-tanduk-ketika-satu-kesan-mengubah-segalanya.html": [
+      {
+        "question": "Thorndike menemukan bahwa perwira yang tegap cenderung dinilai tinggi juga dalam kepemimpinan dan loyalitas. Keterangan mana yang membuat penilaian itu tergolong Efek Halo?",
+        "options": [
+          "Postur tegapnya dianggap syarat resmi untuk memimpin",
+          "Nilai loyalitasnya diberikan oleh atasan yang sekampung",
+          "Nilai kepemimpinannya diberikan tanpa bukti nyata",
+          "Postur tegapnya dinilai lebih tinggi dari kenyataan"
+        ],
+        "answer_index": 2,
+        "explanation": "Efek Halo terjadi saat satu kualitas yang menonjol mengangkat nilai kualitas lain yang belum terbukti. Postur tegapnya sendiri memang terlihat. Yang bermasalah adalah lompatan dari postur ke kepemimpinan dan loyalitas.",
+        "evidence_quote": "meskipun tidak ada bukti nyata untuk itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang menonton konser seorang pemain biola yang memukau. Siapa yang menunjukkan Efek Halo?",
+        "options": [
+          "Yang mendengar satu nada sumbang lalu menyebutnya pemalas",
+          "Yang yakin pemain itu sudah berlatih bertahun-tahun",
+          "Yang yakin pemain itu pasti jujur mengurus uang",
+          "Yang mengira orang lain bisa bermain sebaik itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Permainan yang indah tidak memberi keterangan soal kejujuran mengurus uang. Kesan baiknya meluap ke sifat lain. Menyebut orang pemalas karena satu nada sumbang adalah arah sebaliknya, yaitu Efek Tanduk.",
+        "evidence_quote": "memengaruhi perasaan dan pemikiran kita tentang karakter spesifik mereka",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Panitia harus memilih 20 relawan dari 200 pelamar dalam satu jam. Mengapa keadaan ini menggoda mereka untuk menilai pelamar dari satu ciri saja?",
+        "options": [
+          "Menilai tiap sifat satu per satu menuntut tenaga besar",
+          "Panitia merasa lebih dekat dengan pelamar yang mirip mereka",
+          "Satu ciri yang menonjol biasanya mewakili sifat lainnya",
+          "Kesan umum baru terbentuk setelah semua sifat dinilai"
+        ],
+        "answer_index": 0,
+        "explanation": "Otak menyukai efisiensi. Daripada memeriksa setiap sifat, ia mengambil satu informasi yang tersedia dan membangun profil lengkap di sekitarnya supaya bisa memutuskan dengan cepat. Satu ciri itu sendiri belum menjadi bukti bagi sifat yang lain.",
+        "evidence_quote": "Menilai setiap sifat seseorang secara mendalam membutuhkan energi mental yang besar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada latihan pertama, seorang anggota teater baru lupa membawa naskah. Ketua langsung menganggapnya tidak sanggup mengurus kostum, tiket, dan konsumsi. Di mana letak kekeliruan ketua?",
+        "options": [
+          "Satu kejadian dipakai untuk menilai banyak kemampuan",
+          "Satu tebakan lama diingat seolah-olah sudah tepat sejak awal",
+          "Satu kelemahan ditutupi oleh kesan baik yang lebih dulu ada",
+          "Satu kelalaian dinilai lebih berat daripada kelalaian anggota lama"
+        ],
+        "answer_index": 0,
+        "explanation": "Lupa naskah hanya memberi tahu bahwa ia lupa naskah hari itu. Efek Tanduk melebarkan satu kesan buruk menjadi gambaran buruk tentang seluruh dirinya, termasuk hal yang belum pernah dilihat ketua.",
+        "evidence_quote": "satu kesan negatif atau sifat buruk yang terlihat menyebabkan kita memandang seluruh karakter seseorang secara negatif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mengagumi seorang pelatih renang. Suatu hari ia menyerobot antrean, dan kamu langsung berpikir, \"Pasti ada urusan darurat.\" Kebutuhan apa yang paling jelas dilayani oleh pikiran itu?",
+        "options": [
+          "Menjaga dirimu dari orang yang mungkin berbahaya",
+          "Menjaga harga dirimu sebagai anggota timnya",
+          "Menjaga keyakinan bahwa kamu pandai meramal kejadian",
+          "Menjaga gambaranmu tentang dia tetap selaras"
+        ],
+        "answer_index": 3,
+        "explanation": "Rasanya janggal kalau orang yang kita sukai punya sifat buruk. Demi konsistensi kognitif, otak menghaluskan hal yang tidak cocok, misalnya dengan mencarikan alasan.",
+        "evidence_quote": "Jadi, otak kita \"menghaluskan\" ketidakkonsistenan tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah merek cat tembok memasang aktor yang sangat disukai penonton di iklannya. Kalau merek itu mengandalkan Efek Halo, apa yang diharapkan terjadi?",
+        "options": [
+          "Penonton mengira aktor itu sudah menguji catnya",
+          "Perasaan hangat pada aktor menular ke penilaian mutu cat",
+          "Nama cat makin sering terdengar sampai terasa akrab",
+          "Penonton membeli karena melihat tetangganya membeli"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam Efek Halo, perasaan positif berpindah dari orang ke barang yang ia promosikan. Barang itu lalu dianggap bermutu, padahal mutunya belum diperiksa. Aktornya tidak perlu pernah menguji cat itu.",
+        "evidence_quote": "Otak kita mentransfer perasaan positif dari selebritas ke jam tangan tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada malam yang sama ramainya, dua pramusaji sama-sama baru sekali salah mencatat satu pesanan minuman. Yang murah senyum dimaafkan, \"Restoran sedang ramai.\" Yang sering gugup dicap, \"Memang ceroboh.\" Apa yang paling menjelaskan perbedaan itu?",
+        "options": [
+          "Ramainya restoran saat kesalahan terjadi",
+          "Banyaknya kesalahan yang pernah mereka buat",
+          "Besarnya akibat kesalahan itu bagi pelanggan",
+          "Kesan yang terbentuk sebelum kesalahan terjadi"
+        ],
+        "answer_index": 3,
+        "explanation": "Kesalahannya sama, jadi perbedaannya datang dari kesan awal. Kesan baik membuat kesalahan tampak manusiawi, sedangkan kesan buruk membuat kesalahan yang sama tampak seperti bukti watak.",
+        "evidence_quote": "interpretasi tim terhadap mereka sangat berbeda berdasarkan kesan awal yang mereka bangun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kepala dapur biasa memberi satu nilai umum untuk setiap koki, dan koki yang ramah hampir selalu unggul. Cara menilai mana yang paling membantu menahan Efek Halo?",
+        "options": [
+          "Memberi nilai terpisah untuk senyum, sapaan, dan penampilan",
+          "Memberi nilai terpisah untuk kehadiran, rasa, dan kerja sama",
+          "Memberi nilai umum setelah mengamati koki lebih lama",
+          "Memberi nilai umum dari rata-rata pendapat dua orang"
+        ],
+        "answer_index": 1,
+        "explanation": "Dengan ukuran yang jelas dan terpisah, keramahan tidak leluasa mengangkat nilai rasa atau kehadiran. Nilai umum tetap memberi jalan bagi satu kesan untuk mewarnai semuanya, walau penilainya dua orang.",
+        "evidence_quote": "nilai kinerja karyawan berdasarkan metrik yang jelas dan terpisah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pembicara yang memikat membuatmu setuju dengan rencananya. Pertanyaan mana yang menerapkan aturan \"Kesan Kedua\"?",
+        "options": [
+          "Kalau orang yang biasa saja menyampaikannya, apa aku masih setuju?",
+          "Kalau rencana ini berhasil, apa aku akan merasa sudah menduganya?",
+          "Kalau rencana ini diterima, berapa orang lain yang ikut mendukung?",
+          "Kalau rencana ini gagal tahun depan, apa penyebab yang paling mungkin?"
+        ],
+        "answer_index": 0,
+        "explanation": "Aturan ini memisahkan isi argumen dari daya tarik orangnya. Membayangkan rencana gagal memang berguna untuk mencari risiko, tetapi tidak menguji apakah persetujuanmu lahir dari pesona pembicaranya.",
+        "evidence_quote": "Jika orang ini tidak semenarik ini, apakah saya akan tetap setuju dengan argumennya?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu diminta menulis tiga sifat baik dari rekan yang tidak kamu sukai, padahal kalian bertemu tiap hari. Lima menit berlalu dan kertasmu masih kosong. Apa yang paling ditunjukkan oleh kesulitan itu?",
+        "options": [
+          "Perkenalanmu dengan orang itu terlalu singkat",
+          "Penilaianmu tentang orang itu selama ini akurat",
+          "Ingatanmu lebih mudah menyimpan kejadian baru",
+          "Kesan umummu menahan informasi yang berlawanan"
+        ],
+        "answer_index": 3,
+        "explanation": "Latihan ini membuat Efek Tanduk terasa langsung: otak kesulitan mencari hal yang bertentangan dengan kesan umumnya. Kertas yang kosong belum membuktikan bahwa orang itu tidak punya sifat baik.",
+        "evidence_quote": "Rasakan betapa sulitnya otak kamu mencari informasi yang berlawanan dengan kesan umum kamu.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_bias-kelompok-in-group-bias-dinamika-kita-vs-mereka.html": [
+      {
+        "question": "Empat juri menilai lomba masak antarkelas. Juri mana yang menunjukkan bias kelompok?",
+        "options": [
+          "Yang yakin masakan kelasnya paling enak sebelum mencicipi yang lain",
+          "Yang merasa sudah menduga pemenangnya setelah hasil diumumkan",
+          "Yang memberi nilai di sekitar angka yang disebut juri pertama",
+          "Yang menilai rasa masakan tinggi karena juru masaknya berpenampilan rapi"
+        ],
+        "answer_index": 0,
+        "explanation": "Bias kelompok memberi penilaian lebih positif kepada anggota kelompok sendiri. Penampilan rapi yang mengangkat nilai rasa adalah Efek Halo, sedangkan nilai yang menempel pada angka pertama adalah efek jangkar.",
+        "evidence_quote": "memberikan perlakuan istimewa, penilaian lebih positif, dan dukungan lebih besar kepada anggota kelompoknya sendiri",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang berkata, \"Orang memihak kelompoknya karena benci orang luar.\" Pandangan mana yang lebih sesuai dengan akar bias kelompok?",
+        "options": [
+          "Keberpihakan berakar pada persaingan memperebutkan barang yang langka",
+          "Keberpihakan berakar pada pengalaman buruk dengan orang dari luar kelompok",
+          "Keberpihakan berakar pada dorongan bertahan hidup dan mencari identitas",
+          "Keberpihakan berakar pada kebiasaan meniru pendapat orang terbanyak"
+        ],
+        "answer_index": 2,
+        "explanation": "Memercayai sesama anggota suku dulu menolong orang bertahan hidup, dan kelompok juga memberi kita identitas. Rasa benci tidak cukup untuk menjelaskan mengapa kita memihak.",
+        "evidence_quote": "Rasa benci kepada pihak luar tidak cukup untuk menjelaskannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Regu dayung sebuah kota menang lomba. Seorang warga yang tidak bisa mendayung berjalan lebih tegak seharian. Bagaimana Teori Identitas Sosial menjelaskannya?",
+        "options": [
+          "Kesan baik tentang satu pendayung menular ke pendayung lain",
+          "Ia menganggap warga kotanya lebih layak dibantu",
+          "Ingatannya berubah seolah ia sudah menduga hasilnya",
+          "Sebagian harga dirinya bersumber dari kelompoknya"
+        ],
+        "answer_index": 3,
+        "explanation": "Menurut Tajfel dan Turner, saat kelompok kita terlihat hebat, kita ikut merasa hebat. Warga itu tidak perlu ikut mendayung untuk ikut bangga. Menganggap sesama warga lebih layak dibantu adalah favoritisme, dan itu tidak tampak dalam cerita ini.",
+        "evidence_quote": "sebagian dari harga diri kita berasal dari kelompok tempat kita bergabung",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pedagang di lorong timur sebuah pasar sangat kompak. Perilaku mana yang tergolong favoritisme kelompok dalam?",
+        "options": [
+          "Menganggap pedagang lorong barat sebagai ancaman bagi mereka",
+          "Menganggap pedagang lorong barat semuanya bertabiat sama",
+          "Menganggap pedagang lorong barat kurang cakap berdagang",
+          "Menganggap sesama pedagang lorong timur lebih pantas ditolong"
+        ],
+        "answer_index": 3,
+        "explanation": "Favoritisme mengangkat orang dalam, misalnya dengan menganggap mereka lebih jujur atau lebih layak dibantu. Melihat orang luar sebagai ancaman, kurang cakap, atau seragam termasuk peremehan kelompok luar.",
+        "evidence_quote": "Kita cenderung melihat anggota kelompok kita sebagai individu yang lebih cerdas, lebih jujur, dan lebih layak dibantu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anggota klub tari berbicara tentang klub robotik. Ucapan mana yang menunjukkan out-group homogeneity effect?",
+        "options": [
+          "Anak robotik wataknya sama semua, kalau kami beragam",
+          "Anak robotik wataknya beragam, kalau kami sama semua",
+          "Anak robotik dan kami sama-sama susah diatur",
+          "Anak robotik mengancam jatah latihan kami di aula"
+        ],
+        "answer_index": 0,
+        "explanation": "Kelompok luar tampak seragam, sedangkan kelompok sendiri tampak beragam. Kalau arahnya dibalik, efeknya juga terbalik. Melihat kelompok luar sebagai ancaman memang termasuk peremehan, tetapi tidak menyangkut keseragaman.",
+        "evidence_quote": "Kita cenderung menganggap semua orang di luar kelompok kita adalah sama (stereotip)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Warga dua kompleks sama bangganya pada kompleks masing-masing. Kompleks A tiap pekan bekerja bakti dengan kompleks tetangga, kompleks B hampir tidak pernah bertemu tetangganya. Berdasarkan gambaran Loyalitas = Identitas Kelompok ÷ Interaksi Antar-Kelompok, apa perkiraannya?",
+        "options": [
+          "Bias keduanya sama kuat",
+          "Bias warga kompleks B lebih kuat",
+          "Bias warga kompleks B lebih lemah karena jarang bergesekan",
+          "Bias keduanya belum bisa dibandingkan tanpa angka yang pasti"
+        ],
+        "answer_index": 1,
+        "explanation": "Rasa bangganya sama, jadi yang membedakan adalah pembaginya. Makin sedikit interaksi dengan orang luar, makin kuat bias terhadap mereka. Rumus ini hanya gambaran konseptual, jadi dipakai untuk membaca arahnya saja.",
+        "evidence_quote": "Semakin sedikit interaksi kita dengan \"orang luar\", semakin kuat bias kita terhadap mereka.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah pabrik menolak alat ukur bagus yang tersedia di pasaran, lalu membuat sendiri. Alasan mana yang menandakan bahwa penolakan itu lahir dari bias kelompok?",
+        "options": [
+          "Alat itu melebihi anggaran tahun ini",
+          "Pembuatan versi sendiri sudah telanjur dibiayai",
+          "Alat itu tidak muat di mesin mereka",
+          "Alat itu dibuat oleh pihak lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Menolak sesuatu yang bagus hanya karena asalnya dari luar disebut Not Invented Here. Alasan ukuran mesin dan anggaran menyangkut kebutuhan nyata, sedangkan biaya yang telanjur keluar lebih dekat ke sunk cost.",
+        "evidence_quote": "hanya karena \"bukan kita yang membuatnya\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap kali pesanan undangan terlambat, bagian desain menyalahkan bagian cetak, dan bagian cetak menyalahkan desain. Pemilik percetakan ingin meniru gagasan di balik DevOps. Langkah mana yang paling sesuai?",
+        "options": [
+          "Membentuk dua tim terpisah yang jarang perlu bersinggungan",
+          "Memberi hadiah bagi bagian yang paling sedikit bersalah",
+          "Membentuk satu tim bersama dengan tenggat yang sama",
+          "Menunjuk penengah yang memutuskan bagian mana yang salah"
+        ],
+        "answer_index": 2,
+        "explanation": "DevOps meredam bias kelompok dengan menyatukan dua kubu dalam satu kelompok besar yang tujuannya sama. Hadiah antarbagian dan pemisahan tugas malah mempertahankan garis kita dan mereka.",
+        "evidence_quote": "menyatukan mereka ke dalam satu kelompok besar dengan tujuan yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di pikiranmu, seorang rekan kerja hanyalah \"si anak gudang\". Cara mana yang paling sesuai dengan dekategorisasi?",
+        "options": [
+          "Mengingatnya sebagai anak gudang yang paling rajin",
+          "Mengingatnya sebagai orang yang tenang dan suka berkebun",
+          "Mengingatnya sebagai bagian dari keluarga besar kantor",
+          "Mengingatnya dengan sebutan resmi, staf logistik"
+        ],
+        "answer_index": 1,
+        "explanation": "Dekategorisasi melepas label kelompok dan melihat orangnya sebagai individu. Sebutan staf logistik dan keluarga besar kantor hanya mengganti label lama dengan label kelompok yang lain.",
+        "evidence_quote": "Cobalah melihat orang sebagai individu dan lepaskan labelnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Panitia menolak usul dari organisasi lain dengan alasan \"perlu ditinjau ulang\". Kamu ingin tahu apakah bias kelompok ikut bermain. Cara mana yang paling mengujinya?",
+        "options": [
+          "Membayangkan usul yang sama datang dari teman sendiri",
+          "Menghitung berapa anggota panitia yang ikut menolak",
+          "Meminta organisasi itu menulis usulnya lebih rinci",
+          "Mencari kelemahan lain yang belum disebut panitia"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalau penolakan gugur begitu pengusulnya diganti, berarti yang ditolak adalah asalnya. Jumlah penolak tidak membantu, karena satu kelompok bisa berbagi bias yang sama.",
+        "evidence_quote": "Jika ide ini diusulkan oleh sahabat saya, apakah saya akan tetap menolaknya?",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_bias-retrospeksi-hindsight-bias-fenomena-aku-sudah-tahu-itu-bakal-terjadi.html": [
+      {
+        "question": "Pemenang pemilihan ketua klub baru diumumkan. Siapa yang menunjukkan bias retrospeksi?",
+        "options": [
+          "Yang kemarin menjagokan calon lain, lalu hari ini mengaku meleset",
+          "Yang kemarin hanya membaca kabar baik tentang calon jagoannya",
+          "Yang kemarin ragu, lalu hari ini bercerita bahwa ia sudah menduganya",
+          "Yang kemarin menulis tebakannya, lalu hari ini menunjukkan catatannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Bias retrospeksi membuat hasil terasa lebih mudah ditebak daripada saat belum terjadi. Orang yang punya catatan memang menebak lebih dulu. Membaca kabar baik saja lebih dekat ke bias konfirmasi.",
+        "evidence_quote": "melihat suatu peristiwa yang telah terjadi sebagai sesuatu yang jauh lebih mudah diprediksi daripada kenyataan yang sebenarnya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pesan lama temanmu berbunyi, \"Kayaknya toko itu bakal ramai.\" Toko itu kini tutup, dan ia bersikeras dulu meramalkan kegagalannya. Dilihat dari bias retrospeksi, apa yang paling mungkin terjadi?",
+        "options": [
+          "Ia kini lebih pandai membaca tanda toko yang gagal",
+          "Ia ingin membuatmu ragu pada ingatanmu",
+          "Ia ingat pesannya, lalu malu mengakuinya",
+          "Ingatannya berubah tanpa ia sadari"
+        ],
+        "answer_index": 3,
+        "explanation": "Begitu hasilnya diketahui, otak cenderung menulis ulang ingatan tentang dugaan lama. Orang yang mengalaminya percaya pada ingatan barunya, jadi ia tidak sedang berbohong.",
+        "evidence_quote": "Orang yang mengalaminya tidak sedang berbohong kepada orang lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah warung baru saja tutup. Ucapan mana yang menunjukkan tingkatan Keniscayaan (Inevitability) dalam bias retrospeksi?",
+        "options": [
+          "Nasib warung berikutnya pun akan kutebak dengan tepat",
+          "Dengan sewa semahal itu, akhirnya memang pasti tutup",
+          "Seharusnya aku bisa membaca tanda-tandanya",
+          "Dulu aku sudah bilang warung itu akan tutup"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada Keniscayaan, peristiwanya sendiri terasa tak bisa berakhir lain. \"Dulu aku sudah bilang\" menyangkut ingatan yang bergeser, sedangkan \"seharusnya aku bisa\" menyangkut kemampuan pribadi untuk meramal.",
+        "evidence_quote": "Kita percaya bahwa peristiwa itu *pasti* terjadi karena urutan kejadiannya terlihat sangat logis setelah semua fakta terungkap.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah kalah, seorang pelatih futsal berkata, \"Dari awal aku sudah tahu susunan pemain ini akan gagal.\" Padahal ia sendiri yang memilihnya dengan yakin. Kerugian mana yang paling mungkin menyusul?",
+        "options": [
+          "Ia jadi terlalu takut mencoba susunan yang berisiko",
+          "Ia terus memakai susunan itu karena sudah lama dilatih",
+          "Ia tidak memeriksa mengapa pilihannya keliru",
+          "Ia menilai pemainnya buruk karena satu gerakan yang salah"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang yang merasa sudah tahu tidak punya alasan untuk mengevaluasi keputusan awalnya, jadi pelajarannya hilang. Bias ini dapat menambah rasa percaya diri, dan itu berlawanan dengan rasa takut.",
+        "evidence_quote": "Jika kita merasa sudah tahu segalanya, kita tidak akan mengevaluasi mengapa keputusan awal kita mungkin salah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah pasar saham jatuh, seorang pengamat menerangkan bahwa tandanya sejak dulu jelas. Fakta mana yang paling membuat ucapan itu patut diragukan?",
+        "options": [
+          "Sebelum jatuh, sedikit sekali orang yang menarik uangnya",
+          "Kejatuhan itu merugikan banyak orang dalam waktu singkat",
+          "Sesudah jatuh, banyak pengamat memberi penjelasan serupa",
+          "Penjelasannya sangat rinci dan urutannya masuk akal"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalau tandanya memang jelas, lebih banyak orang akan bertindak lebih dulu. Penjelasan yang rinci mudah disusun sesudah hasilnya diketahui, jadi kerapiannya tidak membuktikan bahwa kejadian itu dulu bisa ditebak.",
+        "evidence_quote": "mengapa sangat sedikit orang yang menarik uang mereka sebelum crash terjadi?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang dokter dituntut karena melewatkan penyakit langka. Juri ingin menilai keputusannya tanpa bias retrospeksi. Keterangan mana yang paling perlu mereka pegang?",
+        "options": [
+          "Pendapat ahli yang sudah tahu diagnosis akhirnya",
+          "Hasil tes yang keluar saat pasien sudah sakit parah",
+          "Beratnya kerugian yang ditanggung pasien sekarang",
+          "Gejala yang tampak saat pasien pertama kali datang"
+        ],
+        "answer_index": 3,
+        "explanation": "Penilaian yang adil memakai informasi yang ada saat keputusan dibuat. Pada tahap awal, gejalanya bisa berarti banyak penyakit. Hasil tes belakangan membuat diagnosisnya terasa jelas, padahal dokter belum memilikinya waktu itu.",
+        "evidence_quote": "pada tahap awal, gejala pasien tersebut sangat umum dan bisa berarti ratusan penyakit lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum lomba kamu memberi timmu peluang menang 40%. Tim itu menang, dan kini kamu yakin dulu memberi peluang 80%. Di mana letak biasnya?",
+        "options": [
+          "Pada angka 40% yang terbukti terlalu rendah",
+          "Pada ingatanmu tentang angka yang dulu kamu berikan",
+          "Pada keyakinan bahwa timmu punya kemampuan",
+          "Pada angka 80% yang seharusnya menjadi 100%"
+        ],
+        "answer_index": 1,
+        "explanation": "Bias retrospeksi adalah kegagalan mengingat peluang awal sesudah hasil diketahui. Angka 40% belum tentu salah, karena kejadian dengan peluang 40% memang bisa terjadi.",
+        "evidence_quote": "kegagalan mengingat probabilitas awal dengan benar setelah hasil akhir diketahui",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu akan pindah ke kota lain dan ingin membuat jurnal keputusan. Catatan mana yang paling berguna untuk melawan bias retrospeksi?",
+        "options": [
+          "Alasan, pengetahuan, dan dugaanmu, ditulis sebelum pindah",
+          "Suasana hati dan pengeluaranmu, ditulis sejak hari pertama di sana",
+          "Alasan dan dugaanmu, ditulis begitu hasilnya mulai terlihat",
+          "Alasan, hasil, dan pelajaranmu, ditulis setahun sesudah pindah"
+        ],
+        "answer_index": 0,
+        "explanation": "Catatan yang dibuat sebelum hasilnya ada tidak bisa ditulis ulang oleh ingatan. Kalau dugaan baru dicatat setelah hasilnya terlihat, isinya sudah bisa tercampur dengan apa yang kini kamu ketahui.",
+        "evidence_quote": "tuliskan alasan kamu, apa yang kamu ketahui saat itu, dan apa ekspektasi kamu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tim debatmu menang, dan semua orang berkata, \"Memang sudah pasti.\" Pertanyaan mana yang paling membantu menguji kesan itu?",
+        "options": [
+          "Apa yang harus diulang supaya kita menang lagi?",
+          "Siapa di antara kita yang paling awal merasa yakin?",
+          "Andai kita kalah, alasan apa yang akan kita sebut?",
+          "Dari semua alasan kita menang, mana yang paling kuat?"
+        ],
+        "answer_index": 2,
+        "explanation": "Kalau alasan untuk kalah juga gampang disusun, berarti kemenangan itu tidak sepasti rasanya. Mencari alasan menang yang paling kuat malah membuat ceritanya terasa makin tak terelakkan.",
+        "evidence_quote": "Secara aktif bayangkan hasil yang *tidak* terjadi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat nelayan memutuskan melaut atau tidak pada pagi yang sama. Kalau yang dinilai adalah kualitas keputusannya, siapa yang paling baik?",
+        "options": [
+          "Yang tinggal karena malas bangun, lalu mendengar kabar ombak tinggi",
+          "Yang tinggal karena ada ramalan badai, lalu langit ternyata cerah",
+          "Yang berangkat tanpa melihat ramalan, lalu pulang dengan selamat",
+          "Yang berangkat walau tahu ada ramalan badai, lalu pulang membawa banyak ikan"
+        ],
+        "answer_index": 1,
+        "explanation": "Keputusan dinilai dari informasi yang tersedia saat diambil. Tinggal di darat adalah pilihan masuk akal ketika ada ramalan badai, walau badainya tidak datang. Pulang selamat atau membawa ikan tidak membuat keputusan yang nekat menjadi baik.",
+        "evidence_quote": "Nilailah kualitas sebuah keputusan berdasarkan informasi yang tersedia pada saat keputusan itu dibuat.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/11_dampak-bias-dalam-pengambilan-keputusan.html": [
+      {
+        "question": "Saat menolak membeli Netflix, pimpinan Blockbuster berpegang pada data pelanggan yang masih datang ke toko. Data mana yang paling bisa menantang keyakinannya?",
+        "options": [
+          "Tingkat kepuasan pelanggan di toko",
+          "Daftar toko yang paling ramai pengunjung",
+          "Pertumbuhan minat pada layanan digital",
+          "Jumlah film yang disewa per kunjungan"
+        ],
+        "answer_index": 2,
+        "explanation": "Bias konfirmasi membuat orang hanya melihat data yang searah dengan keyakinannya. Kepuasan, jumlah sewa, dan keramaian semuanya diambil dari dalam toko, jadi arah perubahan di luar toko tetap tidak terlihat.",
+        "evidence_quote": "tanpa memedulikan tren digital yang mulai tumbuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemilik bioskop menolak menjual tiket secara daring. Alasan mana yang paling mencerminkan status quo bias?",
+        "options": [
+          "Tiga ulasan yang kupilih semuanya memuji loket",
+          "Loket ini sudah kita bangun dengan biaya besar",
+          "Rapat condong ke loket, jadi aku ikut saja",
+          "Loket yang sekarang masih kuat, jadi biarkan saja"
+        ],
+        "answer_index": 3,
+        "explanation": "Status quo bias berpegang pada cara yang sedang berjalan karena merasa cara itu masih kuat. Biaya yang sudah keluar mengarah ke sunk cost, ulasan pilihan ke bias konfirmasi, dan ikut rapat ke groupthink.",
+        "evidence_quote": "Ia merasa model bisnis penyewaan fisik masih sangat kuat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Warga terbelah soal rute bus baru, dan tiap kubu menganggap kubu lain tidak masuk akal. Mereka mendapat kabar dari media sosial yang mengikuti kesukaan masing-masing. Apa yang paling menjelaskan anggapan itu?",
+        "options": [
+          "Mereka menilai watak orang dari kesalahan kecilnya",
+          "Kabar yang mereka baca sebagian besar tidak akurat",
+          "Alasan kubu lain tidak pernah sampai kepada mereka",
+          "Mereka terlalu sering berdebat langsung dengan kubu lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Algoritma menyodorkan informasi yang serupa dengan kesukaan pengguna. Kabarnya boleh jadi akurat, tetapi argumen dari sisi seberang tidak terdengar, lalu kubu lain tampak tidak logis atau bahkan jahat.",
+        "evidence_quote": "hanya karena tidak pernah mendengar argumen dari sisi mereka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah eksperimen, hakim berpengalaman melempar dadu yang diatur sebelum menetapkan hukuman. Yang mendapat angka tinggi cenderung memberi hukuman lebih lama. Anggapan mana yang paling digoyahkan oleh temuan ini?",
+        "options": [
+          "Pengalaman kerja cukup untuk menangkal jangkar",
+          "Angka tuntutan jaksa bisa ikut membentuk vonis",
+          "Angka yang tidak relevan bisa menjadi jangkar",
+          "Hukuman untuk kasus yang sama bisa berbeda"
+        ],
+        "answer_index": 0,
+        "explanation": "Para hakim itu berpengalaman, tetapi hukumannya tetap condong ke angka dadu. Temuan ini justru sejalan dengan tiga anggapan lain: angka awal bisa menarik vonis ke dekatnya, bahkan ketika angka itu tidak masuk akal.",
+        "evidence_quote": "Hakim yang mendapatkan angka dadu tinggi cenderung memberikan hukuman yang lebih lama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam model jangkar, vonis akhir = jangkar awal + penyesuaian. Dua perkara serupa dituntut 9 tahun dan 4 tahun. Hakim menurunkan masing-masing 2 tahun. Apa yang terlihat dari kedua vonisnya?",
+        "options": [
+          "Selisihnya tetap 5 tahun, sama dengan selisih tuntutannya",
+          "Selisihnya menjadi 2 tahun, sama dengan besar penyesuaiannya",
+          "Selisihnya hilang, karena kedua perkara itu serupa",
+          "Selisihnya tinggal 3 tahun, karena sudah dikurangi penyesuaian"
+        ],
+        "answer_index": 0,
+        "explanation": "Vonisnya 7 tahun dan 2 tahun. Hakim sudah menyesuaikan, tetapi hasilnya tetap berpusat di sekitar angka tuntutan. Penyesuaian yang sama besar tidak menghapus beda jangkarnya.",
+        "evidence_quote": "maka vonis hakim cenderung berpusat di sekitar $X$",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Piknik sebuah keluarga kehujanan. Pagi tadi langit cerah dan ramalan tidak menyebut hujan. Di mobil, seorang anggota mengomel, \"Harusnya kalian tahu, dari pagi sudah jelas bakal hujan!\" Apa yang membuat omelan itu tidak adil?",
+        "options": [
+          "Ia meramal hujan dari kejadian yang paling mudah diingat",
+          "Ia menyalahkan orang atas hal yang pagi tadi belum pasti",
+          "Ia hanya memperhatikan ramalan yang cocok dengan pendapatnya",
+          "Ia menilai watak orang dari satu kesalahan kecil"
+        ],
+        "answer_index": 1,
+        "explanation": "Setelah hujan turun, hujan itu terasa mudah ditebak. Inilah hindsight bias. Akibatnya orang disalahkan atas ketidakpastian yang waktu itu tidak bisa dihindari. Omelan tadi tidak menyebut watak siapa pun.",
+        "evidence_quote": "membuat kita menyalahkan orang lain atas ketidakpastian yang sebenarnya tidak bisa dihindari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu dan adikmu masing-masing menjatuhkan piring. Penjelasan mana yang menunjukkan actor-observer bias pada dirimu?",
+        "options": [
+          "Aku karena lantai licin, adikku juga karena lantai licin",
+          "Aku karena lantai licin, adikku karena ia ceroboh",
+          "Aku karena aku ceroboh, adikku juga karena ia ceroboh",
+          "Aku karena aku ceroboh, adikku karena lantai licin"
+        ],
+        "answer_index": 1,
+        "explanation": "Kita condong menjelaskan kesalahan sendiri lewat situasi dan kesalahan orang lain lewat karakter. Kalau ukurannya sama untuk keduanya, atau arahnya terbalik, selisih cara menilai itu tidak tampak.",
+        "evidence_quote": "Kita cenderung menilai kesalahan orang lain berdasarkan **karakter** mereka. Saat menilai diri sendiri, kita lebih condong ke **situasi**",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah penyakit langka sedang viral. Warga sangat cemas, tetapi hampir tidak memikirkan risiko penyakit jantung. Pesan kesehatan mana yang paling meluruskan penilaian risiko mereka?",
+        "options": [
+          "Jumlah orang yang membicarakan penyakit langka itu",
+          "Perbandingan seberapa umum kedua penyakit itu",
+          "Kisah pasien penyakit langka yang berhasil pulih",
+          "Daftar lengkap gejala penyakit langka yang viral"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang viral mudah muncul di kepala, sehingga risikonya terasa besar. Data yang membandingkan keduanya memperlihatkan bahwa penyakit jantung jauh lebih umum, sedangkan kisah dan daftar gejala menambah ingatan tentang yang langka. Kalau kamu punya keluhan, bicarakan dengan dokter.",
+        "evidence_quote": "Takut berlebihan pada penyakit langka yang viral, tetapi mengabaikan risiko penyakit jantung yang jauh lebih umum.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pasangan kejadian dan bias mana yang cocok?",
+        "options": [
+          "Menahan saham yang anjlok karena sudah rugi banyak: anchoring effect",
+          "Membawa ke rapat hanya data yang mendukung satu proyek: hindsight bias",
+          "Menganggap lulusan kampus ternama pasti pandai memimpin: sunk cost fallacy",
+          "Meluncurkan produk tanpa riset karena merasa paling tahu: overconfidence bias"
+        ],
+        "answer_index": 3,
+        "explanation": "Merasa paling tahu kebutuhan pengguna sampai melewatkan riset adalah kepercayaan diri yang berlebihan. Pasangan yang tepat untuk tiga kejadian lain berturut-turut adalah sunk cost fallacy, bias konfirmasi, dan halo effect.",
+        "evidence_quote": "Meluncurkan produk yang gagal di pasar karena merasa paling tahu kebutuhan pengguna tanpa riset.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam rapat panitia, seorang anggota menemukan kesalahan di hitungan anggaran. Semua orang sudah setuju, jadi ia memilih diam. Bias mana yang paling tampak pada sikapnya?",
+        "options": [
+          "Status quo bias",
+          "Overconfidence bias",
+          "Groupthink",
+          "Confirmation bias"
+        ],
+        "answer_index": 2,
+        "explanation": "Ia melihat masalahnya, tetapi menahan diri supaya tidak bertentangan dengan kelompok. Pada bias konfirmasi, kesalahan itu cenderung luput dari perhatiannya karena ia hanya mencari data yang mendukung.",
+        "evidence_quote": "memilih diam karena tidak ingin bertentangan dengan kelompok",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/12_teknik-mitigasi-dan-debiasing-melawan-arus-insting-untuk-keputusan-lebih-jernih.html": [
+      {
+        "question": "Temanmu mengeluh, \"Aku sudah belajar debiasing, tetapi kesan pertamaku masih saja condong.\" Tanggapan mana yang sesuai dengan perumpamaan ilusi optik dan penggaris?",
+        "options": [
+          "Itu wajar, periksa kesanmu lalu bertindaklah menurut hasilnya",
+          "Itu tanda bahwa kamu perlu berhenti memakai System 1",
+          "Itu wajar, kesanmu akan lurus sendiri kalau latihannya cukup lama",
+          "Itu tanda bahwa kesan pertamamu sebenarnya akurat"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada ilusi optik, garisnya tetap tampak berbeda walau kamu sudah tahu keduanya sama panjang. Penggaris menolongmu bertindak menurut ukuran sebenarnya. Bias pun tidak hilang sepenuhnya, tetapi pengaruhnya bisa dikurangi.",
+        "evidence_quote": "kamu bisa tahu kenyataan yang sebenarnya dan bertindak berdasarkan data tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu yakin belajar malam lebih efektif daripada belajar pagi. Kegiatan mana yang benar-benar menjalankan teknik Consider the Opposite?",
+        "options": [
+          "Menulis tiga alasan tambahan mengapa belajar malam efektif",
+          "Menulis tiga alasan orang membela belajar pagi, lalu membantah semuanya",
+          "Menulis tiga alasan mengapa belajar pagi bisa lebih efektif",
+          "Menulis tiga cara supaya belajar malam tidak terasa mengantuk"
+        ],
+        "answer_index": 2,
+        "explanation": "Tekniknya memaksa otak mencari hal yang bertentangan dengan dugaan awal. Kalau setiap alasan lawan langsung dibantah, tenagamu kembali dipakai untuk membela keyakinan lama.",
+        "evidence_quote": "Memaksa otak mencari informasi yang bertentangan dengan hipotesis awal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Fasilitator pertama bertanya, \"Seberapa siap festival kita?\" Fasilitator kedua berkata, \"Festivalnya sudah gagal total. Apa sebabnya?\" Keunggulan apa yang diharapkan dari cara kedua?",
+        "options": [
+          "Anggota lebih berani menentang ketuanya",
+          "Risiko yang tadinya terlewat lebih mudah muncul",
+          "Anggota lebih yakin bahwa festivalnya akan berhasil",
+          "Peluang gagalnya bisa dihitung lebih tepat"
+        ],
+        "answer_index": 1,
+        "explanation": "Pre-mortem menganggap kegagalan sudah terjadi, lalu mencari penyebabnya. Cara itu membuat otak lebih kreatif menemukan risiko. Tujuannya melawan optimism bias, jadi menambah keyakinan akan berhasil adalah arah sebaliknya.",
+        "evidence_quote": "otak kita menjadi lebih kreatif dalam mengidentifikasi risiko yang sebelumnya terabaikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sedang kesal dan ingin keluar dari band. Cara mana yang memakai self-distancing sebelum memutuskan?",
+        "options": [
+          "Membayangkan band itu bubar, lalu mencari penyebabnya",
+          "Mengingat lagi semua kejadian yang membuatmu kesal",
+          "Meminta sahabatmu yang memutuskan, lalu mengikuti pilihannya",
+          "Membayangkan sahabatmu di posisimu, lalu memberinya saran"
+        ],
+        "answer_index": 3,
+        "explanation": "Self-distancing menjauhkanmu dari emosi dengan mengganti sudut pandang, sedangkan keputusannya tetap di tanganmu. Membayangkan kegagalan lalu mencari sebabnya adalah pre-mortem.",
+        "evidence_quote": "Bayangkan jika sahabat kamu berada dalam situasi yang sama persis dengan kamu sekarang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gudang sebuah toko sering salah kirim karena petugas terburu-buru. Langkah mana yang paling berfungsi sebagai \"pagar\" dalam sistem kerja?",
+        "options": [
+          "Formulir pemeriksaan yang wajib diisi sebelum barang keluar",
+          "Papan besar di dinding gudang yang mengajak petugas teliti",
+          "Teguran bagi petugas setiap kali ada barang yang salah kirim",
+          "Janji tiap petugas untuk lebih teliti mulai minggu depan"
+        ],
+        "answer_index": 0,
+        "explanation": "Checklist memaksa orang menjalani langkah yang ingin dilompati System 1. Janji, ajakan di papan, dan teguran masih bergantung pada kemauan tiap petugas saat mereka sedang terburu-buru.",
+        "evidence_quote": "Checklist memaksa kita menjalani langkah-langkah yang mungkin ingin dilompati oleh System 1 yang terburu-buru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah organisasi relawan sangat kompak, dan usul ketua hampir selalu lolos tanpa pertanyaan. Pengaturan mana yang termasuk red teaming?",
+        "options": [
+          "Dua anggota ditugasi menyempurnakan usul ketua",
+          "Dua anggota ditugasi mencari celah dalam usul ketua",
+          "Ketua mempersilakan siapa saja yang keberatan untuk bicara",
+          "Ketua meminta semua anggota memilih lewat suara terbanyak"
+        ],
+        "answer_index": 1,
+        "explanation": "Red teaming memberi peran resmi sebagai penentang, sehingga kritik menjadi tugas. Sekadar mempersilakan orang bicara belum menunjuk siapa pun untuk menantang usulnya.",
+        "evidence_quote": "tunjuk satu orang atau kelompok kecil yang tugas utamanya adalah **menjadi penentang**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mengirim dua rancangan poster kepada rekan dan menulis, \"Aku condong ke yang biru. Tolong periksa, ya.\" Perubahan mana yang paling memperbaiki pemeriksaan titik buta ini?",
+        "options": [
+          "Meminta pendapat dua rekan dengan keterangan yang sama",
+          "Memilih rekan yang seleranya mirip denganmu",
+          "Menghapus keterangan tentang poster yang kamu sukai",
+          "Menambah alasan mengapa kamu condong ke yang biru"
+        ],
+        "answer_index": 2,
+        "explanation": "Bias diri sendiri sulit dilihat, jadi mata orang lain berguna. Rekanmu sebaiknya memeriksa tanpa tahu apa yang kamu inginkan. Menambah rekan belum memperbaiki hal itu kalau keduanya tetap membaca pilihanmu.",
+        "evidence_quote": "tanpa memberi tahu mereka apa preferensi kamu di awal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemilik toko kue langsung menyukai pelamar satu almamater begitu membaca berkasnya, jauh sebelum wawancara. Langkah mana yang paling tepat menyasar titik munculnya bias itu?",
+        "options": [
+          "Menambah kolom nilai untuk kecocokan dengan budaya toko",
+          "Menutup nama dan sekolah pelamar sebelum berkas ditinjau",
+          "Meminta tiap pelamar menghias kue sebagai tugas percobaan",
+          "Memberi pertanyaan wawancara yang sama kepada semua pelamar"
+        ],
+        "answer_index": 1,
+        "explanation": "Similarity bias di sini muncul saat berkas dibaca, jadi pemicunya yang perlu ditutup. Wawancara terstruktur dan tugas nyata memang berguna, tetapi keduanya bekerja pada tahap yang lebih akhir.",
+        "evidence_quote": "Menghapus nama, foto, dan nama universitas dari CV sebelum ditinjau.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua pelamar diwawancarai secara bebas. Yang pertama ditanya soal hobi, yang kedua soal menghadapi pembeli marah. Pewawancara merasa yang pertama lebih baik. Apa kelemahan utama perbandingan itu?",
+        "options": [
+          "Keduanya ditanya hal yang tidak tertulis di berkas lamaran",
+          "Keduanya diwawancarai sebelum latar pendidikannya diketahui",
+          "Keduanya dibandingkan sebelum pewawancara merasa akrab",
+          "Keduanya diukur dengan pertanyaan dan bobot yang berlainan"
+        ],
+        "answer_index": 3,
+        "explanation": "Wawancara terstruktur memberi pertanyaan yang sama persis dengan bobot nilai yang ditetapkan lebih dulu. Tanpa itu, kesan baik dari obrolan hobi mudah mengambil alih penilaian.",
+        "evidence_quote": "Memberikan pertanyaan yang sama persis dengan bobot nilai yang sudah ditentukan sebelumnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mau membuka usaha cuci sepatu. Kamu sudah mencari bukti yang berlawanan dan melakukan pre-mortem. Kegiatan mana yang termasuk langkah berikutnya, yaitu Outside View?",
+        "options": [
+          "Mencari orang luar yang mau menanam modal di usahamu",
+          "Menanyai teman apakah mereka menyukai rencana usahamu",
+          "Mencari berapa persen usaha serupa yang bertahan tiga tahun",
+          "Menyebut hal yang membuat usahamu berbeda dari yang lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Outside View mencari data base rate, dan data statistik itu ikut menjadi dasar keputusan akhir. Pendapat teman memang datang dari luar dirimu, tetapi isinya hanya kesukaan mereka pada rencanamu dan tidak memberi data seperti itu.",
+        "evidence_quote": "Keempat, lakukan konsultasi luar (*Outside View*) dengan mencari data *base rate*.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/13_membangun-objektivitas-berkelanjutan-seni-melihat-dunia-tanpa-filter.html": [
+      {
+        "question": "Objektivitas digambarkan sebagai kebersihan mental. Kegiatan mana yang polanya paling mirip?",
+        "options": [
+          "Lulus ujian lalu menyimpan ijazahnya",
+          "Mengecat pagar sekali untuk sepuluh tahun",
+          "Mengganti gitar lama dengan yang lebih mahal",
+          "Menyetel gitar tiap kali hendak dimainkan"
+        ],
+        "answer_index": 3,
+        "explanation": "Lensa pikiran terus ditempeli prasangka dan emosi, jadi perlu dibersihkan berulang kali. Ijazah atau cat yang tahan lama memberi kesan bahwa urusannya selesai, padahal kalibrasi ini berjalan terus.",
+        "evidence_quote": "sebuah proses kalibrasi ulang terus-menerus terhadap lensa yang kamu gunakan untuk melihat dunia",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang teman melewatimu di koridor tanpa menyapa. Catatan mana yang berisi fakta saja, tanpa cerita buatan otak?",
+        "options": [
+          "Ia lewat dua langkah dariku dan tidak menyapa",
+          "Ia lewat dua langkah dariku dan pura-pura sibuk",
+          "Ia sedang banyak pikiran sampai tidak melihatku",
+          "Ia menghindariku sejak kita berbeda pendapat"
+        ],
+        "answer_index": 0,
+        "explanation": "Pura-pura, menghindar, dan banyak pikiran adalah dugaan tentang isi kepala orang lain. Tafsir yang ramah pun tetap cerita. Yang teramati hanya bahwa ia lewat dan tidak menyapa.",
+        "evidence_quote": "memisahkan fakta yang ada di depan mata dari cerita yang dikonstruksi oleh otak kamu tentang fakta tersebut",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang rekan mengkritik jadwal piket yang kamu susun. Tanggapan batin mana yang paling mencerminkan Intellectual Humility?",
+        "options": [
+          "Lebih baik kuikuti semua sarannya supaya tidak ribut",
+          "Jadwal ini kususun dari pengalaman, jadi mestinya aman",
+          "Aku menghargai pendapatnya, tetapi jadwalnya sudah final",
+          "Bagian mana yang mungkin luput dari hitunganku?"
+        ],
+        "answer_index": 3,
+        "explanation": "Intellectual Humility mengakui bahwa pengetahuan kita terbatas dan melihat kritik sebagai peluang memperbaiki cara pandang. Menuruti semua saran demi menghindari ribut tidak memeriksa apakah kritiknya tepat.",
+        "evidence_quote": "mereka justru melihatnya sebagai peluang untuk memperbaiki model mental mereka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari puluhan perjalanan, kamu menyimpulkan bus jalur 3 sering terlambat. Minggu ini bus itu dua kali tepat waktu. Bagaimana keyakinanmu bergerak kalau kamu memakai Bayesian updating?",
+        "options": [
+          "Berbalik, karena bukti terbaru yang paling menentukan",
+          "Tetap, karena dua kejadian terlalu sedikit untuk dihitung",
+          "Turun sedikit, sesuai bobot bukti barunya",
+          "Naik, karena pengecualian menegaskan pola umumnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Keyakinan bergeser mengikuti bobot bukti. Dua kejadian adalah bukti kecil, jadi geserannya kecil. Mengabaikannya sama sekali berarti memegang keyakinan dengan tangan mengepal.",
+        "evidence_quote": "bukti berbobot kecil juga memperbarui keyakinan dengan pergeseran yang kecil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keyakinan baru = keyakinan lama × (1 − bobot) + bukti × bobot. Keyakinan lamamu 0,8. Bukti baru bernilai 0,3 dengan bobot 0,4. Berapa keyakinan barumu?",
+        "options": [
+          "0,55",
+          "0,50",
+          "0,60",
+          "0,48"
+        ],
+        "answer_index": 2,
+        "explanation": "Porsi lama 0,8 × 0,6 = 0,48 dan porsi bukti 0,3 × 0,4 = 0,12, jadi jumlahnya 0,60. Hasil 0,50 muncul kalau bobotnya tertukar, 0,55 kalau keduanya dirata-rata biasa, dan 0,48 kalau porsi buktinya lupa ditambahkan.",
+        "evidence_quote": "Hitungan ini hanyalah rata-rata berbobot antara keyakinan lama dan bukti baru.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu sudah lama menyiapkan naskah untuk sebuah lomba menulis. Email panitia yang isinya samar kamu baca sebagai kabar baik. Pertanyaan mana yang mencerminkan Radical Self-Transparency?",
+        "options": [
+          "Kalau aku gagal, apa penyebab yang paling mungkin?",
+          "Apa yang akan kukatakan kalau temanku yang menerimanya?",
+          "Apakah peserta lain juga menerima email seperti ini?",
+          "Apakah isinya memang begitu, atau aku yang ingin begitu?"
+        ],
+        "answer_index": 3,
+        "explanation": "Pertanyaan ini memeriksa apakah keinginanmu ikut membentuk kesimpulan. Membayangkan temanmu yang menerima email bisa memberi jarak, tetapi tidak menanyakan langsung keinginanmu sendiri.",
+        "evidence_quote": "Apakah saya menginginkan hal ini menjadi benar, atau apakah ini memang benar?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat guru yakin sekolah tanpa pekerjaan rumah lebih baik. Siapa yang lolos Uji Falsifikasi?",
+        "options": [
+          "Yang berkata, \"Kalau nilai murid turun, cara mengajarnya yang salah\"",
+          "Yang berkata, \"Kalau nilai murid turun, aku berubah pikiran\"",
+          "Yang berkata, \"Aku terbuka pada bukti apa pun, tetapi belum terpikir contohnya\"",
+          "Yang berkata, \"Aku punya lima contoh sekolah yang berhasil\""
+        ],
+        "answer_index": 1,
+        "explanation": "Uji Falsifikasi menanyakan bukti apa yang bisa membuatmu berubah pikiran. Mengaku terbuka tanpa bisa menyebut satu bukti pun belum lolos. Guru yang langsung menyalahkan cara mengajar menolak nilai yang turun sebagai bukti.",
+        "evidence_quote": "Bukti apa yang jika muncul, akan membuat saya berubah pikiran?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pesan di grup membuatmu sangat marah, dan jarimu sudah siap membalas. Apa gunanya memberi jeda 10 detik?",
+        "options": [
+          "Memberi kesempatan bagi pertimbangan yang lebih reflektif",
+          "Memberi waktu untuk menyusun balasan yang lebih tajam",
+          "Memberi kesempatan bagi anggota lain untuk membalas dulu",
+          "Memberi waktu sampai rasa marahnya hilang seluruhnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Emosi kuat dapat menandakan bahwa respons otomatis sedang mendominasi. Jeda membuka ruang untuk berpikir. Marahnya boleh saja masih ada, karena objektivitas tidak menuntutmu bebas dari emosi.",
+        "evidence_quote": "Emosi kuat dapat menandakan bahwa respons otomatis sedang mendominasi pertimbangan yang lebih reflektif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setahun kamu merancang layanan malam perpustakaan, tetapi datanya menunjukkan pengunjung tidak berminat. Pikiran mana yang paling mencerminkan objektivitas berkelanjutan?",
+        "options": [
+          "Rancangannya sudah matang setahun, jadi sayang kalau dihentikan sekarang",
+          "Promosinya kurang gencar, jadi bagian humas yang harus memperbaiki diri",
+          "Aku defensif karena sudah lama mengerjakannya, mungkin dugaanku keliru",
+          "Pengunjung belum paham manfaatnya, jadi layanannya perlu diteruskan dulu"
+        ],
+        "answer_index": 2,
+        "explanation": "Menyadari rasa defensif adalah metacognition, dan mengakui dugaan bisa keliru adalah Intellectual Humility. Menyalahkan promosi atau pengunjung melindungi rancangan dari data, sedangkan rasa sayang mengarah ke sunk cost.",
+        "evidence_quote": "Saya merasa defensif karena saya menginvestasikan banyak waktu di sini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tengah rapat, kamu merasa paling benar di antara semua orang. Bagaimana perasaan itu sebaiknya kamu perlakukan?",
+        "options": [
+          "Sebagai tanda bahwa pendapatmu sudah teruji",
+          "Sebagai isyarat untuk mencari hal yang terlewat",
+          "Sebagai isyarat untuk meyakinkan peserta lain",
+          "Sebagai bukti bahwa pendapatmu pasti keliru"
+        ],
+        "answer_index": 1,
+        "explanation": "Perasaan paling benar dijadikan tanda untuk berhenti sejenak dan bertanya apa yang terlewat. Perasaan itu belum membuktikan apa-apa: pendapatmu bisa tepat, bisa juga keliru.",
+        "evidence_quote": "Jadikan perasaan itu sebagai alarm untuk berhenti sejenak, menarik napas, dan bertanya pada diri sendiri",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1457 @@
+{
+  "book": "kenapa-kita-suka-menunda-nunda",
+  "chapters": {
+    "content/01_menunda-itu-bukan-malas.html": [
+      {
+        "question": "Empat orang belum mengurus perpanjangan SIM. Kasus mana yang memenuhi ketiga unsur definisi menunda dari Steel (2007)?",
+        "options": [
+          "Ia ingin mengurusnya, tetapi sengaja menunggu loket daring yang prosesnya lebih cepat",
+          "Ia ingin mengurusnya, tetapi menggesernya demi menjaga adiknya yang butuh ditemani",
+          "Ia belum berniat mengurusnya, walau tahu antrean akan makin panjang",
+          "Ia ingin mengurusnya, tahu antrean akan makin panjang, dan tetap menggesernya"
+        ],
+        "answer_index": 3,
+        "explanation": "Ada niat, ada pilihan sadar untuk menggeser, dan ada perkiraan bahwa menggeser itu merugikan. Orang yang menjaga adiknya sedang memprioritaskan, sedangkan yang menunggu loket daring memperkirakan hasil yang lebih baik. Tanpa niat, tidak ada tindakan yang ditangguhkan.",
+        "evidence_quote": "tindakan yang sebenarnya sudah kamu niatkan, padahal kamu memperkirakan dirimu akan lebih buruk keadaannya akibat penangguhan itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berniat mengirim kado pada hari Sabtu dan tahu kado itu akan terlambat kalau mundur. Sabtu itu jalan ke kantor pos ditutup banjir seharian, jadi kadonya baru terkirim Senin. Unsur mana dari definisi menunda yang tidak terpenuhi?",
+        "options": [
+          "Sukarela, karena yang menahannya keadaan di luar dirinya",
+          "Mengharapkan rugi, karena kadonya akhirnya tetap terkirim",
+          "Semuanya terpenuhi, karena pengirimannya tetap mundur dua hari",
+          "Diniatkan, karena rencananya belum sempat dijalankan"
+        ],
+        "answer_index": 0,
+        "explanation": "Definisi Steel mensyaratkan penangguhan yang tidak dipaksa keadaan. Niatnya ada sejak awal, dan ia juga sudah memperkirakan kerugiannya. Mundurnya sebuah rencana saja belum cukup untuk disebut menunda.",
+        "evidence_quote": "Penundaannya **sukarela**, artinya tidak dipaksa keadaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang sama-sama belum mendaftar kursus menyetir. Orang pertama gelisah setiap kali mengingatnya, orang kedua biasa saja. Apa yang paling menjelaskan kegelisahan orang pertama?",
+        "options": [
+          "Ia belum yakin kursus itu berguna baginya",
+          "Ia punya niat yang belum juga dijalankan",
+          "Ia punya urusan lain yang jauh lebih mendesak",
+          "Ia sudah lebih lama membiarkan pendaftarannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada orang yang menunda, niatnya ada, dan dari niat itulah rasa bersalahnya datang. Tanpa niat, tidak ada yang bergejolak di dalam diri. Kalau ada urusan yang lebih mendesak, penyesalan justru tidak diantisipasi.",
+        "evidence_quote": "Pada penunda, niatnya ada, dan niat itulah sumber rasa bersalahnya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua anggota tim sama-sama sadar menunda membalas kritik di grup kerja, dan sama-sama berniat membalasnya. Keterangan apa yang paling kamu perlukan untuk tahu siapa yang melakukan strategic delay?",
+        "options": [
+          "Akibat yang mereka perkirakan dari menunggu itu",
+          "Seberapa berat rasanya menulis balasan itu",
+          "Seberapa penting kritik itu bagi pekerjaan tim",
+          "Lamanya kritik itu dibiarkan tanpa jawaban"
+        ],
+        "answer_index": 0,
+        "explanation": "Klingsieck (2013) memisahkan penundaan fungsional dari penundaan sejati lewat arah akibatnya. Menunggu bisa membantu, misalnya sampai emosi reda, atau bisa berdampak buruk. Lamanya menunggu tidak menentukan golongannya.",
+        "evidence_quote": "Ciri yang membedakannya adalah arah akibatnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah tugas yang ingin ia selesaikan mandek berhari-hari, seorang mahasiswa menyimpulkan bahwa ia malas. Solusi apa yang cenderung lahir dari label itu, dan apa kelemahannya?",
+        "options": [
+          "Menunggu dorongan datang, padahal tenggatnya sudah dekat",
+          "Memaksa diri, padahal tenaganya perlu disimpan untuk tugas lain",
+          "Memaksa diri, padahal sumber macetnya belum tersentuh",
+          "Menata ulang jadwal, padahal niatnya yang belum terbentuk"
+        ],
+        "answer_index": 2,
+        "explanation": "Label yang keliru cenderung melahirkan solusi yang keliru. Kalau macetnya dianggap kemalasan, jawabannya terdengar seperti paksaan pada diri sendiri, dan itu jarang menyentuh apa yang sebenarnya terjadi di kepala. Niatnya sendiri sudah ada, sebab ia ingin menyelesaikan tugas itu.",
+        "evidence_quote": "Kalau masalahnya dianggap kemalasan, jawabannya terdengar seperti \"paksa dirimu\"",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Temanmu sudah menyusun jadwal rapi di aplikasi baru. Namun, setiap duduk di depan laporannya, ia tetap beralih ke ponsel. Penjelasan mana yang paling sejalan dengan prediktor penundaan temuan Steel (2007)?",
+        "options": [
+          "Laporannya bersaing dengan terlalu banyak tugas lain di jadwal yang sama",
+          "Niatnya belum terbentuk, sehingga jadwal serapi apa pun tidak ia jalankan",
+          "Tugasnya terasa tidak enak, dan godaan yang lebih ringan ada di dekatnya",
+          "Jadwalnya terlalu longgar, sehingga tiap blok waktunya tidak terasa mengikat"
+        ],
+        "answer_index": 2,
+        "explanation": "Prediktor yang kuat dalam temuan Steel banyak menyangkut perasaan terhadap tugas dan pengendalian diri. Alat penjadwalan tidak tampak di dalam daftar itu. Merapikan jadwal lagi tidak banyak menolong saat tugasnya terasa tidak enak.",
+        "evidence_quote": "daftar itu penuh soal perasaan terhadap tugas dan kemampuan mengendalikan diri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin menebak mahasiswa mana yang lebih sering menunda, dan hanya boleh melihat satu skor tes. Berdasarkan meta-analisis Steel (2007), skor mana yang paling sedikit membantu tebakanmu?",
+        "options": [
+          "Self-efficacy, yaitu keyakinan bahwa ia sanggup mengerjakan",
+          "Conscientiousness, yang mencakup kontrol diri dan keteraturan",
+          "Impulsiveness, yaitu kecenderungan mengikuti dorongan sesaat",
+          "Neuroticism, yaitu kecenderungan mengalami emosi negatif"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam meta-analisis Steel, neuroticism hanya berkaitan lemah dengan penundaan. Tiga skor lainnya termasuk prediktor yang kuat dan konsisten. Semua temuan ini korelasional, jadi skor mana pun hanya membantu menebak.",
+        "evidence_quote": "Sebaliknya, *neuroticism* hanya berkaitan lemah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Steel (2007) menemukan bahwa keyakinan diri yang rendah berkaitan kuat dengan penundaan. Seorang teman menyimpulkan, \"Berarti rasa ragu membuat orang menunda.\" Bagaimana kesimpulan itu sebaiknya dinilai?",
+        "options": [
+          "Belum pasti, karena keyakinan diri termasuk prediktor yang lemah",
+          "Belum pasti, karena datanya baru menunjukkan keduanya berkaitan",
+          "Sudah pasti, karena ratusan korelasi menunjuk ke arah yang sama",
+          "Sudah pasti, karena kaitannya kuat dan muncul secara konsisten"
+        ],
+        "answer_index": 1,
+        "explanation": "Temuan Steel bersifat korelasional, sehingga belum membuktikan sebab-akibat. Kaitan yang kuat, konsisten, dan didukung ratusan korelasi tetap berupa kaitan. Keyakinan diri sendiri termasuk prediktor yang kuat.",
+        "evidence_quote": "Semua itu temuan korelasional, sehingga belum membuktikan sebab-akibat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rozental dan Carlbring (2014) menyebut penundaan memengaruhi sekitar seperlima orang dewasa dan separuh mahasiswa. Seorang dosen dengan 40 mahasiswa berkata, \"Jadi ada 20 penunda di kelas ini.\" Apa kelemahan ucapannya?",
+        "options": [
+          "Angka untuk orang dewasa tertukar dengan angka mahasiswa",
+          "Angka tentang kaitan dipakai seperti bukti sebab-akibat",
+          "Angka dari sebuah tinjauan dipakai seperti hitungan pasti",
+          "Angka tentang menunda berobat dipakai untuk urusan kuliah"
+        ],
+        "answer_index": 2,
+        "explanation": "Separuh dari 40 memang 20, dan angka separuh itu memang tentang mahasiswa. Namun, asalnya sebuah tinjauan naratif, sehingga lebih pantas dibaca sebagai gambaran kasar. Ia tidak menghitung isi satu kelas tertentu. Ucapan dosen itu juga tidak menyebut sebab apa pun.",
+        "evidence_quote": "Angka itu berasal dari sebuah tinjauan, jadi anggap saja sebagai gambaran kasar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang terus menutup formulir beasiswa yang ingin ia kirim. Pertanyaan mana yang paling sejalan dengan cara Sirois dan Pychyl (2016) memandang penundaan?",
+        "options": [
+          "Kerugian apa yang menungguku kalau formulir ini tidak terkirim?",
+          "Apakah beasiswa ini memang urusan terpentingku pekan ini?",
+          "Pengingat seperti apa yang paling ampuh untuk formulir ini?",
+          "Perasaan apa yang muncul setiap kali aku membuka formulir ini?"
+        ],
+        "answer_index": 3,
+        "explanation": "Mereka memandang penundaan sebagai kegagalan regulasi diri, terutama dalam mengatur emosi. Karena itu, perasaan saat menghadapi tugas menjadi tempat pertama untuk dilihat. Pertanyaan tentang pengingat memakai kerangka manajemen waktu, dan kerugiannya sendiri sudah diperkirakan oleh orang yang menunda.",
+        "evidence_quote": "memandang penundaan sebagai kegagalan regulasi diri, terutama regulasi keadaan emosi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_rumus-penundaan-motivasi-harapan-dan-waktu.html": [
+      {
+        "question": "Di mejamu ada formulir lima menit yang manfaatnya kecil dan rancangan usaha yang manfaatnya besar, tetapi baru terasa setengah tahun lagi. Kamu tertarik mengisi formulir dulu. Bagaimana temporal motivation theory menjelaskannya?",
+        "options": [
+          "Gamma mengecil setiap kali seseorang berhadapan dengan tugas singkat",
+          "Jeda formulir hampir nol, sehingga nilai kecil pun terasa kuat",
+          "Harapan pada formulir tinggi, dan harapan berbobot lebih dari nilai",
+          "Nilai formulir naik, karena tugas singkat terasa lebih penting"
+        ],
+        "answer_index": 1,
+        "explanation": "Penyebut yang kecil membuat hasil baginya besar, walaupun nilai di pembilangnya kecil. Rancangan usaha punya jeda lebar, sehingga tarikannya menipis. Nilai formulir sendiri tidak perlu berubah untuk menghasilkan pola ini.",
+        "evidence_quote": "Tugas remeh yang selesai dalam lima menit punya jeda hampir nol, jadi tarikannya terasa kuat meski nilainya kecil.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk latihan, pakai angka karangan: harapan × nilai = 60, Z = 1, dan Gamma = 1 per hari. Kalau tarikan = harapan × nilai ÷ (Z + Gamma × jeda), bagaimana tarikan tugas berubah saat jeda menyusut dari 9 hari menjadi 2 hari?",
+        "options": [
+          "Dari 20 menjadi 6",
+          "Dari 6 menjadi 20",
+          "Dari 6,7 menjadi 30",
+          "Dari 540 menjadi 120"
+        ],
+        "answer_index": 1,
+        "explanation": "Penyebutnya 1 + 9 = 10, lalu 1 + 2 = 3, sehingga hasilnya 60 ÷ 10 = 6 dan 60 ÷ 3 = 20. Angka 6,7 dan 30 muncul kalau Z terlupa. Angka 540 dan 120 muncul kalau jeda dikalikan, padahal letaknya di penyebut.",
+        "evidence_quote": "Ketika tenggat mendekat, T - t mengecil, penyebut menyusut ke arah Z, dan hasil bagi membesar.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Jeda sebuah tugas berkurang lima hari dua kali: dari 60 ke 55 hari, lalu berminggu-minggu kemudian dari 6 ke 1 hari. Unsur lainnya tetap. Bagaimana tarikan tugas itu berubah pada kedua waktu tersebut?",
+        "options": [
+          "Tarikannya naik lebih banyak pada yang pertama, karena jedanya masih lebar",
+          "Tarikannya turun pada keduanya, karena waktu untuk bekerja makin sedikit",
+          "Tarikannya naik sama besar, karena jedanya sama-sama berkurang lima hari",
+          "Tarikannya nyaris tetap pada yang pertama, lalu melonjak pada yang kedua"
+        ],
+        "answer_index": 3,
+        "explanation": "Lima hari hanya sebagian kecil dari penyebut yang gemuk, tetapi hampir seluruh isi penyebut yang sudah tipis. Karena jeda berada di penyebut, pengurangan yang sama besar tidak memberi kenaikan yang sama besar.",
+        "evidence_quote": "Selama jeda masih lebar, perubahan tarikannya nyaris tak terasa, lalu melonjak di ujung.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sangat menginginkan sebuah beasiswa, dan tenggatnya lusa. Namun, ia sama sekali tidak percaya lamarannya akan dibaca. Seberapa kuat tarikan untuk menulis lamaran itu menurut temporal motivation theory?",
+        "options": [
+          "Kuat, karena harapan yang rendah memperkecil penyebutnya",
+          "Sedang, karena nilai yang tinggi menutup harapan yang rendah",
+          "Lemah, karena harapan yang nyaris nol mengalikan nilainya",
+          "Kuat, karena tenggat yang dekat menutupi harapan yang rendah"
+        ],
+        "answer_index": 2,
+        "explanation": "Harapan dan nilai dikalikan di pembilang, jadi satu unsur yang jatuh ke nol meruntuhkan seluruh hasil. Penyebut yang kecil tidak menolong kalau yang dibagi hampir nol. Nilai yang tinggi juga tidak bisa menambalnya.",
+        "evidence_quote": "Satu tuas di pembilang yang jatuh ke nol bisa meruntuhkan seluruh hasil.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang menghadapi tugas yang sama dengan harapan, nilai, dan jeda yang sama. Meski begitu, tarikan tugas itu jauh lebih lemah pada orang kedua. Apa yang paling mungkin berbeda padanya?",
+        "options": [
+          "Sensitivitasnya terhadap penundaan lebih rendah",
+          "Konstanta Z dalam persamaannya lebih kecil",
+          "Sensitivitasnya terhadap penundaan lebih tinggi",
+          "Anggapannya tentang manfaat tugas lebih tinggi"
+        ],
+        "answer_index": 2,
+        "explanation": "Gamma yang besar membuat jeda yang sama terasa lebih berat, sehingga penyebut membesar dan tarikan melemah. Gamma yang rendah atau Z yang lebih kecil justru menguatkan tarikan. Penyusun teorinya menyamakan Gamma dengan impulsivitas.",
+        "evidence_quote": "sensitivitas terhadap penundaan, yang oleh penulisnya disamakan dengan impulsivitas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Versi populer rumus motivasi memakai penyebut impulsivitas × jeda, sedangkan Steel dan König memakai Z + Gamma × jeda. Apa yang terjadi pada versi populer ketika jeda mendekati nol?",
+        "options": [
+          "Hasilnya sama dengan versi asli, karena Z hanya mengubah satuan",
+          "Hasilnya berhenti di harapan × nilai, karena penyebutnya jadi satu",
+          "Hasilnya mengecil ke nol, karena jeda ikut mengalikan pembilang",
+          "Hasilnya membesar tanpa kendali, karena tidak ada Z di penyebut"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalau jeda mendekati nol, penyebut versi populer ikut mendekati nol dan hasil baginya meledak. Dalam rumus asli, penyebut hanya bisa menyusut sampai Z. Karena itu perbedaan kedua versi tidak sepele.",
+        "evidence_quote": "konstanta agar hasil hitungan tidak meledak ketika jeda mendekati nol",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang yakin bisa membersihkan gudang dalam satu sore, dan hasilnya langsung terlihat. Namun, ia membenci bau apak dan debunya. Prediktor mana yang bekerja di sini, dan unsur persamaan mana yang ia tekan?",
+        "options": [
+          "Task delay, yang memperlebar jeda",
+          "Task aversiveness, yang menekan nilai",
+          "Self-efficacy, yang menekan harapan",
+          "Impulsiveness, yang memperbesar Gamma"
+        ],
+        "answer_index": 1,
+        "explanation": "Tugas yang dibenci kehilangan daya tarik, sehingga nilainya terasa turun. Keyakinannya untuk mampu masih utuh, dan hasilnya pun dekat. Pemetaan ini sebagian merupakan tafsir kasar, jadi cocok dipakai sebagai peta.",
+        "evidence_quote": "Task aversiveness menekan **nilai**, karena tugas yang dibenci kehilangan daya tarik.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Temanmu memberi harapannya angka 7 dan nilainya angka 9, lalu memasukkannya ke rumus untuk menghitung hari apa ia akan mulai menulis skripsi. Apa keberatan yang paling tepat?",
+        "options": [
+          "Angkanya perlu diambil dari rata-rata mahasiswa lain supaya tepat",
+          "Rumusnya baru berlaku ketika tenggat tinggal beberapa hari",
+          "Harapan dan nilai tidak punya skala pasti untuk diisi angka",
+          "Rumusnya dibuat untuk tugas remeh yang jedanya hampir nol"
+        ],
+        "answer_index": 2,
+        "explanation": "Persamaan ini berguna sebagai peta yang menunjuk empat hal untuk dikutak-katik. Perasaan juga berubah dari jam ke jam, sehingga hitungan hari mulainya tidak bisa dipegang. Mengambil angka dari orang lain tidak menghilangkan masalah itu.",
+        "evidence_quote": "Kamu tidak punya skala yang pasti untuk \"nilai\" atau \"harapan\", dan perasaanmu berubah dari jam ke jam.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Laporan sebuah tim dinilai sekali di akhir semester. Ketuanya mengubah aturan: tiap bab dinilai begitu selesai, setiap dua minggu. Isi dan pembagian kerjanya tetap. Unsur mana yang paling langsung digeser aturan baru ini?",
+        "options": [
+          "Jeda, karena hasil kerjanya diterima lebih cepat",
+          "Nilai, karena penilaian yang sering membuat laporan lebih berharga",
+          "Z, karena jadwal tetap menahan hasil hitungan di ujungnya",
+          "Gamma, karena anggota menjadi lebih peka terhadap penundaan"
+        ],
+        "answer_index": 0,
+        "explanation": "T - t adalah jarak waktu sampai hasil benar-benar diterima, dan jarak itu kini jauh lebih pendek. Gamma yang naik justru akan melemahkan dorongan. Z hanya konstanta yang menjaga hitungan.",
+        "evidence_quote": "jeda waktu sampai hadiah atau hasilnya benar-benar kamu terima",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam temporal motivation theory, dari mana datangnya kesimpulan bahwa dorongan bekerja melonjak menjelang tenggat?",
+        "options": [
+          "Dari bentuk persamaannya, yang menaruh jeda di penyebut",
+          "Dari dugaan bahwa nilai sebuah tugas bertambah menjelang tenggat",
+          "Dari eksperimen yang mengukur dorongan orang menjelang tenggat",
+          "Dari meta-analisis yang membandingkan awal dan akhir masa tugas"
+        ],
+        "answer_index": 0,
+        "explanation": "Lonjakan itu diturunkan secara logis dari persamaannya, tanpa sandaran eksperimen khusus. Meta-analisis Steel (2007) sejalan dengan teori ini, tetapi isinya korelasi antara penundaan dan berbagai prediktor.",
+        "evidence_quote": "Kenaikan ini murni akibat logis dari bentuk persamaannya.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_sekarang-selalu-menang-bias-masa-kini.html": [
+      {
+        "question": "Seandainya tiap tambahan satu minggu menunggu memotong nilai hadiah dengan persentase yang sama, apa yang terjadi pada pilihan antara dua hadiah kalau keduanya digeser setahun ke depan?",
+        "options": [
+          "Pilihannya berbalik ke hadiah yang lebih kecil",
+          "Pilihannya bisa berbalik, tergantung besar potongannya",
+          "Pilihannya berbalik ke hadiah yang lebih besar",
+          "Pilihannya tetap sama seperti sebelum digeser"
+        ],
+        "answer_index": 3,
+        "explanation": "Dengan diskonto yang rata, kedua hadiah terpotong dengan cara yang sama, sehingga urutannya tidak berubah. Pilihan yang berbalik ke hadiah lebih besar saat keduanya jauh adalah ciri diskonto hiperbolik.",
+        "evidence_quote": "maka pilihanmu di tawaran pertama dan kedua akan selalu searah",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah gim menawarkan 70 poin hari ini atau 120 poin dua hari lagi. Dengan rumus hiperbolik nilai sekarang = hadiah ÷ (1 + k × lama menunggu) dan k = 0,5 per hari, tawaran mana yang terasa lebih menarik?",
+        "options": [
+          "120 poin lusa, karena nilainya masih 120",
+          "70 poin hari ini, karena 120 poin itu bernilai 60",
+          "70 poin hari ini, karena 120 poin itu bernilai 34",
+          "120 poin lusa, karena nilainya masih 80"
+        ],
+        "answer_index": 1,
+        "explanation": "Penyebutnya 1 + 0,5 × 2 = 2, sehingga 120 ÷ 2 = 60, lebih kecil daripada 70. Nilai 80 muncul kalau lamanya menunggu terlupa (120 ÷ 1,5). Nilai 34 muncul kalau 0,5 dan 2 dijumlahkan (120 ÷ 3,5, dibulatkan). Nilai 120 muncul kalau angka 1 di penyebut terlupa.",
+        "evidence_quote": "\\text{nilai sekarang} = \\frac{\\text{hadiah}}{1 + k \\times \\text{lama menunggu}}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Toko mengabari bahwa dua pesananmu masing-masing mundur dua hari. Pesanan pertama seharusnya tiba hari ini, pesanan kedua tiga bulan lagi. Menurut diskonto hiperbolik, kemunduran mana yang terasa lebih berat?",
+        "options": [
+          "Pesanan pertama, karena potongan nilai paling curam di waktu dekat",
+          "Pesanan kedua, karena total waktu menunggunya paling lama",
+          "Sama berat, karena keduanya hanya mundur dua hari tambahan",
+          "Pesanan kedua, karena masa depan yang jauh paling tidak pasti"
+        ],
+        "answer_index": 0,
+        "explanation": "Potongan nilai hiperbolik curam di dekat hari ini, lalu melandai untuk masa depan yang jauh. Karena itu dua hari yang sama panjangnya tidak terasa sama. Kemunduran akan terasa sama berat hanya kalau diskontonya rata.",
+        "evidence_quote": "Potongan nilainya paling curam untuk masa depan yang dekat, lalu melandai untuk masa depan yang jauh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua pekan lalu seseorang mantap mendaftar jadi relawan bersih pantai pukul enam pagi. Pagi ini ia enggan bangkit, padahal tidak ada kabar baru tentang acaranya. Apa yang paling berubah sejak ia mendaftar?",
+        "options": [
+          "Keyakinannya bahwa ia sanggup mengikuti acara itu sampai selesai",
+          "Kepeduliannya pada kebersihan pantai yang dulu mendorongnya",
+          "Jaraknya dengan kasur yang nyaman dan dengan repotnya berangkat",
+          "Kejujurannya saat menimbang manfaat acara itu dua pekan lalu"
+        ],
+        "answer_index": 2,
+        "explanation": "Diri yang merencanakan menimbang dari jarak aman, sedangkan diri yang mengeksekusi berhadapan langsung dengan kenyamanan dan biayanya. Kedua versi itu sama-sama jujur. Keengganan pagi ini tidak membuktikan bahwa niat dua pekan lalu palsu.",
+        "evidence_quote": "Yang berubah adalah jarak ke hadiah dan biaya, dan jarak itulah yang memutar timbangan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua mahasiswa sama kuatnya terkena bias masa kini. Dalam pembagian O'Donoghue dan Rabin (1999), yang satu naif dan yang lain canggih. Di mana letak perbedaan mereka?",
+        "options": [
+          "Pada besarnya manfaat yang mereka harapkan kelak",
+          "Pada dugaan mereka tentang tindakan mereka sendiri kelak",
+          "Pada kuatnya godaan yang mereka rasakan nanti",
+          "Pada kemampuan mereka menahan diri saat tergoda"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang naif mengira kelak ia akan bertindak persis seperti rencananya hari ini. Orang canggih tahu bahwa ia akan tergoda dan memperhitungkannya sejak sekarang. Canggih di sini berarti sadar, dan kesadaran itu tidak otomatis membuatnya kebal.",
+        "evidence_quote": "ia mengira kelak ia akan bertindak persis seperti yang direncanakannya hari ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bias masa kini seseorang kecil saja, tetapi ia tergolong naif. Pada kegiatan mana bias kecil itu bisa paling merugikannya, menurut temuan O'Donoghue dan Rabin (1999)?",
+        "options": [
+          "Menonton film baru pada hari pertama tayang",
+          "Membuka kado sebelum hari ulang tahunnya",
+          "Menyusun portofolio untuk melamar pekerjaan",
+          "Menikmati camilan yang disimpan untuk pesta"
+        ],
+        "answer_index": 2,
+        "explanation": "Menyusun portofolio berbiaya segera: capeknya sekarang, manfaatnya nanti. Orang naif bisa menggesernya setiap hari karena yakin besok pasti dikerjakan, dan kekeliruan kecil itu menumpuk. Tiga kegiatan lain memberi hadiah segera.",
+        "evidence_quote": "bias masa kini yang kecil pun bisa sangat merugikan orang naif untuk aktivitas berbiaya segera",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam satu hari seseorang menggeser lagi penulisan proposalnya, lalu tergesa membeli sepatu yang belum ia butuhkan. \"Aneh, aku terlalu lambat sekaligus terlalu cepat,\" katanya. Bagaimana kedua kejadian itu bisa dijelaskan bersama?",
+        "options": [
+          "Keduanya memberi bobot lebih pada hasil yang masih jauh",
+          "Keduanya memberi bobot lebih pada yang terasa saat ini",
+          "Keduanya menunjukkan potongan nilai yang rata sepanjang waktu",
+          "Keduanya lahir dari keyakinan diri yang sedang turun"
+        ],
+        "answer_index": 1,
+        "explanation": "Bias masa kini membuat biaya yang segera terasa berat, sehingga proposal digeser. Bias yang sama membuat hadiah yang segera terasa besar, sehingga belanja dilakukan terlalu cepat. Arahnya berlawanan, mesinnya satu.",
+        "evidence_quote": "bisa membuat kita menunda hal yang berat sekaligus tergesa pada hal yang enak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang tahu ia akan tergoda menonton pertandingan pada malam sebelum ujian. Rencana mana yang paling sesuai dengan gagasan Laibson (1997) tentang preferensi yang tidak konsisten?",
+        "options": [
+          "Menitipkan kabel televisinya di rumah teman sejak sore",
+          "Membayangkan nilai ujiannya setiap kali godaan itu muncul",
+          "Menulis alasan pentingnya ujian, lalu menempelnya di televisi",
+          "Merekam pertandingannya supaya bisa ditonton seusai ujian"
+        ],
+        "answer_index": 0,
+        "explanation": "Preferensi yang berubah-ubah memberi motif untuk membatasi pilihan diri di masa depan. Tanpa kabel, pilihan menonton di rumah sudah tertutup sebelum godaannya datang. Rekaman membiarkan pilihan menonton malam itu tetap terbuka, dan dua rencana lain mengandalkan tekad pada saat tergoda.",
+        "evidence_quote": "memberi motif untuk **membatasi pilihan diri di masa depan**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi menulis, \"Tingkat diskonto manusia adalah 20% per tahun, dan ini juga angkamu.\" Apa keberatan yang sesuai dengan tinjauan Frederick, Loewenstein, dan O'Donoghue (2002)?",
+        "options": [
+          "Perkiraan tingkat diskonto seragam antarstudi, tetapi jauh di atas 20%",
+          "Tingkat diskonto baru terlihat pada hadiah yang jaraknya di atas setahun",
+          "Tingkat diskonto hanya bisa dihitung untuk orang yang tergolong naif",
+          "Perkiraan tingkat diskonto sangat berbeda dari satu studi ke studi lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Tinjauan tiga dekade riset itu mencatat variasi yang sangat besar antarstudi. Kekuatan bias pada seseorang bergantung pada orang, situasi, dan cara mengukurnya. Mengganti 20% dengan angka tunggal lain tidak menyelesaikan masalah ini.",
+        "evidence_quote": "tingkat diskonto implisit yang diperkirakan antarstudi bervariasi sangat besar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Orang yang lebih suka dibayar hari ini daripada bulan depan pasti sedang keliru berpikir,\" kata temanmu. Tanggapan mana yang paling tepat?",
+        "options": [
+          "Pilihan itu memang keliru, karena membuktikan rencananya kelak akan berbalik",
+          "Pilihan itu bisa wajar, karena setiap orang punya tingkat diskonto yang sama",
+          "Pilihan itu bisa wajar, karena uang bisa dipakai dan masa depan tidak pasti",
+          "Pilihan itu memang keliru, karena jumlah yang sama seharusnya dinilai sama"
+        ],
+        "answer_index": 2,
+        "explanation": "Menilai hadiah yang tertunda lebih rendah disebut diskonto, dan hampir semua orang melakukannya. Masalah muncul dari bentuk potongannya yang curam di waktu dekat. Lebih suka dibayar hari ini belum membuktikan bentuk itu.",
+        "evidence_quote": "Itu wajar dan sering masuk akal, karena uang bisa dipakai dan masa depan tidak pasti.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/04_diri-masa-depan-yang-terasa-asing.html": [
+      {
+        "question": "Seorang mahasiswa diminta menentukan berapa jam ia akan mengajari teman pada pekan ujian semester depan. Kalau mengikuti pola temuan Pronin, Olivola, dan Kennedy (2008), jumlah jam itu akan paling mirip dengan apa?",
+        "options": [
+          "Jam yang akan ia tetapkan untuk mahasiswa lain",
+          "Jam yang nanti benar-benar akan ia jalani",
+          "Jam di tengah antara jatahnya kini dan jatah orang lain",
+          "Jam yang akan ia sanggupi untuk pekan ini"
+        ],
+        "answer_index": 0,
+        "explanation": "Keputusan untuk diri di masa depan ternyata menyerupai keputusan untuk orang lain. Keputusan itu berbeda dari yang diambil untuk diri sekarang. Berapa jam yang akhirnya dijalani tidak termasuk dalam perbandingan ini.",
+        "evidence_quote": "keputusan untuk diri di masa depan ternyata lebih mirip keputusan untuk orang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hari ini seseorang menyerahkan revisi poster kepada \"aku yang hari Jumat\". Isi revisinya sama saja, tetapi menyerahkannya terasa ringan. Kalau pola temuan Pronin dan rekan-rekannya berlaku di sini, apa penjelasannya?",
+        "options": [
+          "Imbalan revisinya terasa mengecil dari jauh",
+          "Dirinya di hari Jumat terasa makin dekat",
+          "Penerima bebannya terasa seperti orang lain",
+          "Rasa cemasnya mereda begitu revisi ditutup"
+        ],
+        "answer_index": 2,
+        "explanation": "Kalau diri di masa depan diperlakukan seperti rekan kerja yang pasti mau membantu, membebaninya terasa mudah. Saat Jumat tiba, orang yang sama tetap harus menanggungnya. Imbalan yang mengecil dan mood yang mereda adalah gagasan lain, dan keduanya tidak menyangkut siapa penerima bebannya.",
+        "evidence_quote": "Menyerahkan pekerjaan berat kepada \"orang lain\" terasa ringan, bahkan menyenangkan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah artikel menulis, \"Pronin dan rekan-rekannya (2008) membuktikan bahwa orang menunda karena diri masa depan terasa asing.\" Koreksi mana yang paling tepat?",
+        "options": [
+          "Percobaannya hanya memakai skenario di atas kertas, jadi polanya belum tentu nyata",
+          "Percobaannya hanya dilakukan satu kali, jadi polanya mungkin muncul karena kebetulan",
+          "Tugas yang diuji tidak menyangkut menunda pekerjaan, jadi kaitannya baru dugaan",
+          "Keputusan untuk diri nanti serupa dengan diri sekarang, jadi kesimpulannya terbalik"
+        ],
+        "answer_index": 2,
+        "explanation": "Tugasnya antara lain meminum cairan menjijikkan, mengajar teman, dan menerima email amal. Polanya sendiri muncul dalam empat percobaan, juga pada keputusan nyata. Yang belum teruji adalah lompatannya ke penundaan.",
+        "evidence_quote": "Hubungannya dengan penundaan masih sebatas dugaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam studi fMRI Ersner-Hershfield, Wimmer, dan Knutson (2009), selisih aktivasi rACC antara menilai diri kini dan diri nanti berkorelasi dengan diskonto waktu (r = 0,47). Peserta dengan selisih aktivasi lebih besar cenderung bagaimana?",
+        "options": [
+          "Menilai imbalan yang tertunda lebih rendah",
+          "Menilai imbalan yang tertunda lebih tinggi",
+          "Menilai dirinya yang sekarang lebih buruk",
+          "Menunda lebih banyak tugas sehari-harinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Korelasinya positif, jadi selisih yang besar berjalan bersama diskonto yang lebih tajam. Penundaan tugas sehari-hari tidak diukur di sini. Temuan ini juga masih awal, karena sampelnya kecil.",
+        "evidence_quote": "berjalan bersama kecenderungan seseorang menilai imbalan yang tertunda lebih rendah",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah studi otak dengan 18 peserta melaporkan korelasi r = 0,47. Setelah satu pencilan dibuang, korelasi parametriknya tidak lagi bertahan. Cara membaca mana yang paling masuk akal?",
+        "options": [
+          "Temuannya sudah terbantah, jadi kaitan itu pasti tidak ada",
+          "Temuannya tetap kokoh, karena 0,47 termasuk kaitan yang cukup besar",
+          "Temuannya banyak ditopang satu orang, jadi perlu diulang dulu",
+          "Temuannya berlaku untuk 17 peserta lain, karena hanya satu yang menyimpang"
+        ],
+        "answer_index": 2,
+        "explanation": "Hasil yang hilang begitu satu orang dikeluarkan belum bisa menopang klaim besar. Statusnya temuan awal yang menarik dan menunggu replikasi. Sampel kecil juga belum cukup untuk menyatakan bahwa kaitannya pasti nihil.",
+        "evidence_quote": "tanpa pencilan itu korelasi parametriknya tidak lagi bertahan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam Studi 1 Hershfield dan rekan-rekannya (2011), peserta membagi 1.000 dolar. Kelompok yang melihat wajah tuanya menaruh rata-rata 172 dolar untuk pensiun, kelompok lain 80 dolar. Laporan mana yang benar?",
+        "options": [
+          "Porsi pensiunnya 17,2% dibanding 8%, dengan uang yang ditabung sungguhan",
+          "Porsi pensiunnya 92% lebih besar, dengan uang yang dibayangkan",
+          "Porsi pensiunnya 92% lebih besar, dengan uang yang ditabung sungguhan",
+          "Porsi pensiunnya 17,2% dibanding 8%, dengan uang yang dibayangkan"
+        ],
+        "answer_index": 3,
+        "explanation": "172 dari 1.000 adalah 17,2%, dan 80 dari 1.000 adalah 8%. Angka 92 adalah selisihnya dalam dolar, dan 172 dolar itu sekitar 2,15 kali 80 dolar. Tugasnya hipotetis, sehingga perilaku menabung yang nyata belum terlihat.",
+        "evidence_quote": "Namun tugasnya hipotetis. Uang itu tidak pernah ada",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang ingin lebih rela belajar tiap malam untuk ujian sertifikasi tahun depan. Cara mana yang paling dekat dengan prinsip di balik studi wajah menua Hershfield?",
+        "options": [
+          "Meminta teman menagih catatan belajarnya tiap pekan",
+          "Membayangkan dengan rinci hari-harinya setelah lulus",
+          "Menyiapkan camilan kecil setiap selesai belajar",
+          "Menghitung mundur sisa malam sampai hari ujian"
+        ],
+        "answer_index": 1,
+        "explanation": "Studi itu mencoba membuat diri masa depan terasa lebih dekat, lalu melihat apakah imbalan yang datang belakangan lebih dipilih. Camilan menambah imbalan sekarang dan tagihan teman menambah tekanan, tanpa mendekatkan diri masa depannya.",
+        "evidence_quote": "Kalau diri masa depan terasa asing, bisakah ia dibuat terasa lebih dekat?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu ingin mengutip Sirois dan Pychyl (2013) dalam makalahnya. Untuk pernyataan mana kutipan itu paling pantas dipakai?",
+        "options": [
+          "Ada eksperimen yang mengukur kelegaan orang setelah menghindari tugas",
+          "Ada kerangka yang mengaitkan kelegaan sesaat dengan diri masa depan",
+          "Ada pemindaian otak yang memperlihatkan diri masa depan sebagai orang lain",
+          "Ada data baru yang membandingkan kesehatan penunda dan bukan penunda"
+        ],
+        "answer_index": 1,
+        "explanation": "Makalah itu tinjauan teoretis, jadi sumbangannya berupa argumen yang menyambungkan mood, regulasi diri, dan diri masa depan. Ia menyebut dampak pada kesehatan, tetapi tidak membawa data empiris baru.",
+        "evidence_quote": "Tinjauan Sirois dan Pychyl merangkai gagasannya tanpa membawa data baru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menutup draf permintaan maaf yang membuatnya canggung, lalu bermain gim. Dalam pandangan Sirois dan Pychyl (2013), bagaimana untung dan biaya keputusan itu terbagi?",
+        "options": [
+          "Leganya dan biayanya sama-sama jatuh pada dirinya sekarang",
+          "Leganya ia rasakan sekarang, biayanya jatuh pada dirinya nanti",
+          "Leganya ia rasakan sekarang, biayanya hilang begitu mood membaik",
+          "Biayanya ia bayar sekarang, leganya dinikmati dirinya nanti"
+        ],
+        "answer_index": 1,
+        "explanation": "Menghindari tugas yang tidak menyenangkan memberi kelegaan saat itu juga. Biayanya tidak hilang, hanya berpindah kepada diri di masa depan. Pembagian ini terasa mudah ketika si penanggung terasa seperti orang lain.",
+        "evidence_quote": "memberi kelegaan sekarang, sedangkan biayanya ditanggung diri masa depan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beberapa penelitian menduga jarak ke diri masa depan ikut membuat orang menunda. Penelitian lanjutan mana yang paling langsung menguji dugaan itu?",
+        "options": [
+          "Memindai otak lebih banyak orang saat menilai diri sekarang dan diri nanti",
+          "Menyusun tinjauan baru tentang mood, penundaan, dan diri di masa depan",
+          "Meminta para penunda membagi uang khayalan yang lebih besar untuk masa tuanya",
+          "Mencatat tugas harian yang ditunda dan kedekatan orang dengan dirinya nanti"
+        ],
+        "answer_index": 3,
+        "explanation": "Studi yang ada memakai tugas spesifik, uang hipotetis, atau pemikiran teoretis. Tidak satu pun mengukur penundaan sehari-hari secara langsung. Mengulang bahan yang sama dalam jumlah lebih besar membiarkan celah itu terbuka.",
+        "evidence_quote": "Tidak satu pun dari keempatnya mengukur penundaan sehari-hari secara langsung.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_menunda-untuk-menenangkan-perasaan.html": [
+      {
+        "question": "Empat orang belum menulis draf pidato yang sudah mereka sanggupi. Siapa yang paling menggambarkan perbaikan mood jangka pendek?",
+        "options": [
+          "Yang menutup drafnya begitu gugup datang, lalu menyiram tanaman",
+          "Yang menganggap acaranya masih terlalu jauh untuk dipikirkan",
+          "Yang merasa pidato itu tidak memberi manfaat apa pun baginya",
+          "Yang menunggu panitia menetapkan tema supaya drafnya tepat"
+        ],
+        "answer_index": 0,
+        "explanation": "Perbaikan mood berarti mendahulukan rasa lebih baik sekarang saat tugas mengundang rasa tidak enak. Acara yang jauh menyangkut jeda, dan manfaat yang kecil menyangkut nilai. Menunggu tema adalah penundaan dengan perhitungan.",
+        "evidence_quote": "Saat sebuah tugas mengundang rasa tidak enak, kita mengutamakan merasa lebih baik sekarang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap kali surat lamaran membuatnya cemas, seseorang beranjak menyetrika baju. Makin hari, pola itu makin sering terjadi. Apa yang paling berperan membuatnya berulang?",
+        "options": [
+          "Kecemasan yang sudah tuntas sehingga surat itu terlupakan",
+          "Kepuasan karena bajunya selesai sehingga harinya produktif",
+          "Kesadaran bahwa surat itu kurang penting daripada bajunya",
+          "Kelegaan yang langsung menyusul setiap kali ia beranjak"
+        ],
+        "answer_index": 3,
+        "explanation": "Lega yang datang seketika terasa seperti ganjaran, sehingga menghindar lebih mungkin diulang. Menyetrika bisa diganti kegiatan apa pun dengan hasil serupa. Kecemasannya hanya mereda sebentar, karena suratnya tetap menunggu.",
+        "evidence_quote": "Lega yang datang terasa seperti ganjaran, sehingga menghindar jadi lebih mungkin diulang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sudah lima hari seseorang menghindari telepon ke pemilik kos soal atap bocor. Setiap kali menghindar, ia merasa lebih tenang. Menurut lingkaran penghindaran, bagaimana telepon itu cenderung terasa pada hari keenam?",
+        "options": [
+          "Sama berat, karena isi pembicaraannya tidak berubah",
+          "Lebih berat, karena makin lama tidak ia sentuh",
+          "Lebih ringan, karena ia punya waktu untuk bersiap",
+          "Lebih ringan, karena cemasnya sudah berkali-kali reda"
+        ],
+        "answer_index": 1,
+        "explanation": "Menghindar meredakan perasaannya, sedangkan tugasnya tetap menunggu dan cenderung terasa makin berat. Tenang yang berulang itu tidak menumpuk menjadi keberanian. Isi teleponnya boleh sama, tetapi rasanya tidak.",
+        "evidence_quote": "karena kita makin lama tidak menyentuhnya, ia cenderung terasa makin berat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu ingin memasang diagram lingkaran penghindaran (tugas tidak enak, menghindar, lega, terulang) di presentasinya. Keterangan sumber mana yang jujur?",
+        "options": [
+          "Ringkasan penalaran dari sudut pandang perbaikan mood",
+          "Hasil pengukuran dalam tinjauan Sirois dan Pychyl (2013)",
+          "Hasil pengamatan pada pekerja selama pandemi COVID-19",
+          "Hasil uji acak terkontrol Eckert dan rekan (2016)"
+        ],
+        "answer_index": 0,
+        "explanation": "Lingkaran itu disusun dari pandangan perbaikan mood, tanpa merujuk eksperimen tertentu. Uji acak Eckert menguji pelatihan regulasi emosi. Tinjauan Sirois dan Pychyl berisi kerangka berpikir tanpa angka.",
+        "evidence_quote": "dari pandangan tersebut, tanpa merujuk eksperimen dari studi tertentu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ingin mengenali lingkaran penghindarannya secepat mungkin. Catatan mana yang paling membantunya?",
+        "options": [
+          "Aplikasi apa yang paling sering ia buka saat menghindar",
+          "Berapa lama ia bertahan di depan tugas sebelum berpindah",
+          "Berapa menit ia memakai ponsel setelah meninggalkan tugas",
+          "Apa yang dirasakan tubuhnya sesaat sebelum meraih ponsel"
+        ],
+        "answer_index": 3,
+        "explanation": "Lingkaran ini berawal dari perasaan tidak enak, dan tubuh biasanya memberi tanda beberapa detik sebelum tangan berpindah. Tiga catatan lain baru terisi setelah tugasnya ditinggalkan, termasuk lamanya ia bertahan.",
+        "evidence_quote": "amati apa yang tubuhmu rasakan beberapa detik sebelum tanganmu berpindah ke ponsel",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Studi kedua Eckert dan rekan (2016) memakai rancangan cross-lagged. Hubungan seperti apa yang terlihat antara keterampilan menghadapi emosi aversif dan penundaan?",
+        "options": [
+          "Hanya penundaan yang memengaruhi keterampilan berikutnya",
+          "Keduanya tampak berkaitan hanya pada saat yang bersamaan",
+          "Keduanya saling memengaruhi pada waktu berikutnya",
+          "Hanya keterampilan itu yang memengaruhi penundaan berikutnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Kemampuan mengubah emosi aversif mengurangi penundaan berikutnya, dan penundaan memengaruhi kemampuan menoleransi emosi itu berikutnya. Jadi arahnya berputar, selaras dengan gambaran lingkaran. Kaitan pada satu waktu adalah wilayah studi pertama.",
+        "evidence_quote": "sedangkan penundaan juga memengaruhi kemampuan menoleransi emosi aversif berikutnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Studi pertama Eckert dan rekan (2016) bersifat potong lintang, sedangkan studi ketiganya uji acak terkontrol. Apa yang ditambahkan studi ketiga?",
+        "options": [
+          "Jumlah pesertanya jauh lebih banyak, sehingga hasilnya lebih teliti",
+          "Penundaan berkurang ketika keterampilan emosinya benar-benar dilatih",
+          "Efek pelatihannya tergolong besar, sehingga perubahannya mudah terasa",
+          "Kaitan antara keterampilan emosi dan penundaan terlihat pertama kali"
+        ],
+        "answer_index": 1,
+        "explanation": "Studi pertama hanya melihat kaitan, sedangkan uji acak memberi pelatihan lalu melihat hasilnya. Ukuran sampel dan ukuran efeknya tidak disebut di abstrak. Karena itu, besarnya manfaat sebaiknya tidak ditebak.",
+        "evidence_quote": "pelatihan sistematis keterampilan *menoleransi* dan *mengubah* emosi aversif mengurangi penundaan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Membuka naskah presentasi membuat seseorang gugup. Pelatihan dalam studi Eckert menyasar dua keterampilan: menoleransi dan mengubah emosi aversif. Tindakan mana yang memakai keterampilan menoleransi?",
+        "options": [
+          "Menarik napas sampai gugupnya reda, lalu mengetik satu paragraf",
+          "Tetap mengetik satu paragraf sambil membiarkan gugupnya ada",
+          "Memandang presentasi itu sebagai obrolan supaya gugupnya turun",
+          "Menutup naskahnya dulu dan kembali setelah gugupnya hilang"
+        ],
+        "answer_index": 1,
+        "explanation": "Menoleransi berarti sanggup tinggal bersama rasa tidak enak tanpa harus menyingkirkannya. Memandang ulang presentasi dan menarik napas sampai reda bertujuan mengubah emosinya. Menutup naskah sampai gugup hilang mengikuti pola menghindar.",
+        "evidence_quote": "dengan kemampuan menoleransi emosi aversif sebagai penengah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bulan ini rumah seseorang direnovasi, pekerjaannya bertambah, dan ia kurang istirahat. Laporan mingguan yang biasanya lancar kini terus tertunda, padahal isinya sama. Penjelasan mana yang sesuai dengan model Sirois (2023)?",
+        "options": [
+          "Tekanan menguras daya kopingnya, sehingga rasa tidak enak lebih sulit ditahan",
+          "Tekanan memperjauh hasil laporannya, sehingga tarikannya hari ini melemah",
+          "Tekanan membuatnya lebih selektif, sehingga laporan itu sengaja dikesampingkan",
+          "Tekanan menurunkan keahliannya, sehingga laporan itu menjadi lebih sulit"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam stress context vulnerability model, konteks penuh stres menguras sumber daya koping dan menurunkan toleransi terhadap emosi negatif. Menunda lalu menjadi jalan yang hemat tenaga. Laporan dan kemampuannya sendiri tidak perlu berubah.",
+        "evidence_quote": "dan menurunkan toleransi terhadap emosi negatif, sehingga risiko menunda naik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sehabis pekan yang menguras tenaga, laporanmu masih tertunda. Sikap mana yang paling sejalan dengan pandangan welas asih yang didorong Sirois?",
+        "options": [
+          "Menilai dirimu kurang tangguh, lalu memasang target yang lebih ketat",
+          "Menahan rasa kasihan pada diri dulu sampai laporannya selesai",
+          "Mengakui bahwa tenagamu menipis, dan laporannya tetap urusanmu",
+          "Memaklumi dirimu, lalu melepas laporan itu ke rekan yang lebih segar"
+        ],
+        "answer_index": 2,
+        "explanation": "Melihat menunda sebagai akibat tangki koping yang menipis membuat penilaian pada diri lebih akurat daripada sebuah label. Tanggung jawab atas tugasnya tidak ikut berkurang, jadi memaklumi diri tidak berarti melepas laporannya. Welas asih juga tidak perlu menunggu sampai laporannya beres.",
+        "evidence_quote": "layak kamu terapkan pada dirimu sendiri tanpa mengurangi tanggung jawab atas tugasmu",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_tugas-yang-bikin-ogah.html": [
+      {
+        "question": "Seseorang selalu cepat membalas undangan, tetapi sudah berbulan-bulan belum menyusun silsilah keluarga yang ia janjikan. Pengamatan ini paling menyulitkan pendapat yang mana?",
+        "options": [
+          "Menunda dipengaruhi oleh besarnya tugas",
+          "Menunda muncul saat orang bertemu tugas tertentu",
+          "Menunda dipengaruhi oleh jarak ke hasilnya",
+          "Menunda itu murni soal watak seseorang"
+        ],
+        "answer_index": 3,
+        "explanation": "Orangnya satu, tetapi gesit di satu tugas dan macet di tugas lain. Kalau semuanya soal watak, ia seharusnya sama lambatnya di keduanya. Pendapat yang melibatkan sifat tugas justru cocok dengan pengamatan ini.",
+        "evidence_quote": "Kalau penundaan murni urusan watak, pola seperti ini sulit dijelaskan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Temanmu ingin sekali mengurus izin usaha rumahan dan izinnya bisa langsung dipakai. Namun, ia tidak tahu kantor mana yang harus didatangi lebih dulu. Suku mana dalam rumus motivasi yang paling terganggu?",
+        "options": [
+          "Ekspektansi, karena ia jadi kurang yakin bisa",
+          "Nilai, karena izin itu tidak lagi terasa berharga",
+          "Impulsivitas, karena ia mudah tergoda urusan lain",
+          "Jeda, karena manfaat izin itu baru terasa kelak"
+        ],
+        "answer_index": 0,
+        "explanation": "Langkah yang kabur membuat orang tidak tahu harus mulai dari mana, sehingga keyakinan bahwa ia bisa ikut turun. Ia masih menginginkan izinnya, dan manfaatnya pun dekat. Jadi nilai dan jeda tidak bermasalah.",
+        "evidence_quote": "sehingga kamu tidak tahu harus mulai dari mana dan keyakinan bahwa kamu bisa ikut turun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang harus menyalin daftar tamu ke lembar kerja. Langkahnya jelas, ia yakin selesai dalam sejam, dan hasilnya dipakai sore ini. Ia tetap enggan karena pekerjaannya hambar. Pertanyaan diagnosis mana yang paling cocok?",
+        "options": [
+          "Potongan sekecil apa yang kuyakini rampung hari ini?",
+          "Akibat apa yang bisa kubuat terasa lebih dekat?",
+          "Bagian mana yang paling hambar, dan apa gunanya bagiku?",
+          "Gerakan apa yang harus kulakukan paling pertama?"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasa hambar menyangkut suku nilai, jadi yang ditelusuri adalah bagian yang tidak enak dan alasan mengerjakannya. Pertanyaan tentang potongan dan gerakan pertama menyasar ekspektansi. Pertanyaan tentang akibat menyasar jeda.",
+        "evidence_quote": "Bagian mana yang paling tidak enak, dan apakah ada alasan mengerjakannya selain tenggat?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa merasa topik skripsinya hambar, jumlah halamannya menakutkan, dan sidangnya masih tujuh bulan lagi. Ke arah mana suku-suku dalam rumus motivasinya bergerak?",
+        "options": [
+          "Nilai turun, ekspektansi turun, jeda besar",
+          "Nilai naik, ekspektansi turun, jeda besar",
+          "Nilai turun, ekspektansi turun, jeda kecil",
+          "Nilai turun, ekspektansi naik, jeda besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Topik yang hambar menipiskan nilai, dan tugas yang terasa terlalu besar menurunkan keyakinan akan berhasil. Sidang yang jauh membesarkan T - t di penyebut. Ketiganya melemahkan tarikan pada saat yang sama.",
+        "evidence_quote": "Tiga suku bergerak ke arah yang salah bersamaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah unggahan berbunyi, \"Steel (2007) menemukan bahwa tugas yang langkahnya kabur lebih sering ditunda.\" Apa yang perlu dikoreksi?",
+        "options": [
+          "Steel menemukan bahwa sifat tugas berkaitan lemah dengan penundaan",
+          "Steel menemukan bahwa tugas besar lebih sering ditunda daripada tugas kabur",
+          "Rincian seperti kabur itu tebakan terdidik, di luar temuan Steel",
+          "Steel meneliti watak orang saja, tanpa memasukkan sifat tugasnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Meta-analisis Steel menyebut task aversiveness sebagai satu kategori besar yang berkaitan kuat dengan penundaan. Pembagian menjadi membosankan, kabur, terlalu besar, dan jauh adalah pembacaan praktis atas kehidupan sehari-hari.",
+        "evidence_quote": "Meta-analisis Steel hanya menyebut aversiveness sebagai satu kategori besar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pakai versi sederhana rumus motivasi, yaitu ekspektansi × nilai ÷ jeda, dengan angka karangan untuk latihan. Semua tugas dihadapi orang yang sama, jadi impulsivitasnya tidak dihitung. Tugas mana yang paling mudah dimulai?",
+        "options": [
+          "Ekspektansi 0,6, nilai 40, jeda 4 hari",
+          "Ekspektansi 0,9, nilai 20, jeda 2 hari",
+          "Ekspektansi 0,2, nilai 80, jeda 2 hari",
+          "Ekspektansi 0,5, nilai 60, jeda 10 hari"
+        ],
+        "answer_index": 1,
+        "explanation": "Hasilnya 0,9 × 20 ÷ 2 = 9, sedangkan yang lain 8, 6, dan 3. Tugas bernilai 80 kalah tipis karena peluang berhasilnya terasa kecil. Nilai tertinggi saja tidak menentukan, sebab ketiga suku bekerja bersama.",
+        "evidence_quote": "Tugas yang kamu yakini bisa, kamu hargai, dan hasilnya dekat akan lebih mudah dimulai.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di atas kertas, seseorang menilai dua tugas sama berharga, sama mungkin ia selesaikan, dan sama tenggatnya. Begitu duduk, tugas kedua jauh lebih sering ia tinggalkan. Apa yang paling mungkin membedakannya?",
+        "options": [
+          "Keyakinannya menyelesaikan tugas kedua lebih rendah sejak awal",
+          "Tugas kedua memberi imbalan yang lebih cepat diterima",
+          "Tugas kedua sebenarnya lebih berguna bagi masa depannya",
+          "Meninggalkan tugas kedua memberi kelegaan yang lebih terasa"
+        ],
+        "answer_index": 3,
+        "explanation": "Tugas yang aversif memunculkan rasa tidak enak saat dihadapi, dan menjauh darinya memberi kelegaan sekarang. Karena itu dua tugas dengan nilai sama di atas kertas bisa terasa berbeda. Imbalan yang lebih cepat justru akan menguatkan tarikannya.",
+        "evidence_quote": "dua tugas dengan \"nilai\" yang sama di atas kertas bisa terasa berbeda ketika kamu benar-benar duduk di depannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat tugas ini sama-sama terus ditunda. Pada tugas mana suku (T - t) paling mungkin menjadi sumber beratnya?",
+        "options": [
+          "Menerjemahkan buku tebal yang harus selesai akhir pekan ini",
+          "Merawat kebun alpukat yang baru berbuah empat tahun lagi",
+          "Menyortir ribuan kancing menurut ukuran untuk dijual sore ini",
+          "Mengurus surat pindah yang syaratnya berbeda di tiap loket"
+        ],
+        "answer_index": 1,
+        "explanation": "T - t adalah selisih waktu sampai imbalan atau tenggat, dan panen alpukat berjarak bertahun-tahun. Menyortir kancing membosankan, surat pindah kabur langkahnya, dan buku tebal terasa terlalu besar.",
+        "evidence_quote": "Makin jauh imbalan atau tenggat, makin lemah daya tariknya hari ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tugas yang kabur dan tugas yang terlalu besar sama-sama menurunkan ekspektansi. Mengapa pertanyaan diagnosis untuk keduanya tetap berbeda?",
+        "options": [
+          "Yang satu tentang alasan mengerjakan, yang lain tentang imbalan yang didekatkan",
+          "Yang satu sudah diukur dalam riset Steel, yang lain masih berupa tebakan terdidik",
+          "Yang satu mengecilkan nilai tugasnya, yang lain memperlebar jarak ke hasilnya",
+          "Yang satu kehilangan titik mulai, yang lain perlu ukuran yang sanggup dikerjakan"
+        ],
+        "answer_index": 3,
+        "explanation": "Untuk tugas kabur, yang dicari adalah tindakan fisik pertama. Untuk tugas terlalu besar, yang dicari adalah potongan terkecil yang diyakini bisa selesai hari ini. Suku yang turun sama, tetapi asal turunnya berlainan.",
+        "evidence_quote": "Potongan terkecil mana yang kuyakini bisa kuselesaikan hari ini?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Laporan magang temanmu macet, dan ia berkata, \"Aku memang penunda.\" Kalimat pengganti mana yang paling berguna baginya?",
+        "options": [
+          "\"Laporan ini pasti beres kalau aku lebih menghargai waktu\"",
+          "\"Aku penunda karena terbiasa bekerja saat tenggat sudah dekat\"",
+          "\"Laporan ini hambar, dan hasilnya baru dilihat bulan depan\"",
+          "\"Aku penunda, tetapi mulai besok aku akan lebih disiplin\""
+        ],
+        "answer_index": 2,
+        "explanation": "Kalimat yang menyebut sifat tugasnya memberi sesuatu yang bisa diperiksa dan diubah, di sini nilai dan jeda. Label tetap pada diri, walau disertai janji atau alasan, menyembunyikan informasi itu. Menyebut laporannya tanpa menyebut apa yang membuatnya berat juga belum memberi petunjuk.",
+        "evidence_quote": "memberi sesuatu yang bisa diperiksa dan diubah",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_takut-gagal-dan-jebakan-perfeksionisme.html": [
+      {
+        "question": "Seorang desainer terus membayangkan klien mencibir sketsanya, dan membaca setiap permintaan revisi sebagai tanda ia tidak berbakat. Dimensi mana yang paling cocok, dan bagaimana kaitannya dengan penundaan?",
+        "options": [
+          "Perfectionistic strivings, dengan korelasi positif",
+          "Perfectionistic strivings, dengan korelasi negatif",
+          "Perfectionistic concerns, dengan korelasi positif",
+          "Perfectionistic concerns, dengan korelasi negatif"
+        ],
+        "answer_index": 2,
+        "explanation": "Takut dinilai dan merasa hasil kerja menguji nilai diri adalah isi perfectionistic concerns. Semakin tinggi kekhawatiran ini, semakin cenderung seseorang menunda. Perfectionistic strivings berisi dorongan dari dalam untuk bekerja sebaik-baiknya, dan arah kaitannya berlawanan.",
+        "evidence_quote": "Semakin tinggi kekhawatiran ini, semakin cenderung seseorang menunda.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Empat penulis sama-sama ingin bukunya bagus. Penulis mana yang paling menunjukkan perfectionistic strivings?",
+        "options": [
+          "Ia memeriksa naskah berulang kali karena takut pembaca menemukan kesalahan",
+          "Ia menulis ulang bab pertama karena ingin ceritanya enak dibaca",
+          "Ia menetapkan target tinggi karena khawatir dianggap kurang oleh editor",
+          "Ia mengejar naskah tanpa cela karena kritik terasa seperti vonis atas dirinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Keempatnya bekerja keras, jadi yang membedakan adalah alasannya. Strivings berangkat dari standar yang penting bagi diri sendiri. Target tinggi yang digerakkan rasa khawatir terhadap penilaian editor tetap termasuk concerns.",
+        "evidence_quote": "Sisi yang satu lagi berisi dorongan menetapkan standar tinggi dan ingin bekerja sebaik-baiknya karena itu penting bagimu sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah survei menggabungkan semua butir perfeksionisme menjadi satu skor, lalu menemukan korelasi mendekati nol dengan penundaan. Penjelasan mana yang masuk akal?",
+        "options": [
+          "Dua hubungan yang berlawanan tanda saling meniadakan dalam skor gabungan",
+          "Satu dimensi berhubungan kuat, tetapi tertutup dimensi lain yang tidak berhubungan",
+          "Setiap dimensi perfeksionisme memang tidak punya hubungan dengan penundaan",
+          "Hubungan tiap dimensi berubah-ubah menurut alat ukur dan jenis kelamin peserta"
+        ],
+        "answer_index": 0,
+        "explanation": "Concerns berkorelasi 0,23 dan strivings -0,22, hampir sama besar dengan arah berlawanan. Kalau dicampur, keduanya bisa tampak kosong. Penjelasan ini penalaran yang masuk akal dan tidak diklaim oleh makalahnya. Polanya sendiri tidak bervariasi menurut alat ukur atau jenis kelamin.",
+        "evidence_quote": "Dua arus yang saling berlawanan bisa meniadakan satu sama lain ketika dicampur.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Korelasi penundaan dengan perfectionistic strivings adalah -0,22. Seorang pembaca lalu berkata, \"Kalau standar pribadiku kunaikkan, penundaanku akan turun.\" Apa yang lemah dari kesimpulannya?",
+        "options": [
+          "Angka itu menunjukkan bahwa penundaan yang rendah membuat standar seseorang naik",
+          "Angka itu negatif, jadi menaikkan standar malah akan menambah penundaannya",
+          "Angka itu di bawah 0,5, jadi kaitan antara standar dan penundaan dianggap tidak ada",
+          "Angka itu menunjukkan kaitan, sedangkan akibat menaikkan standar belum diketahui"
+        ],
+        "answer_index": 3,
+        "explanation": "Korelasi memberi tahu bahwa dua hal berjalan berlawanan arah, tanpa menunjukkan mana yang memengaruhi mana. Karena itu, membalik arahnya menjadi penundaan rendah menaikkan standar juga melompat terlalu jauh.",
+        "evidence_quote": "Dua korelasi ini hanya menunjukkan keterkaitan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penunda kronis berlatih sama banyak dengan peserta lain saat soal matematika disebut permainan, tetapi lebih sedikit saat soal yang sama disebut evaluasi kemampuan. Dugaan mana yang dilemahkan temuan ini?",
+        "options": [
+          "Penunda kronis peka terhadap apa yang dipertaruhkan oleh sebuah tugas",
+          "Kurang bersiap dapat berfungsi sebagai pelindung citra diri penunda kronis",
+          "Cara sebuah tugas diperkenalkan dapat mengubah cara orang mengisi waktu jeda",
+          "Penunda kronis kurang bersiap karena soal matematika memang tidak mereka sukai"
+        ],
+        "answer_index": 3,
+        "explanation": "Soalnya sama di kedua kondisi, jadi rasa tidak suka pada matematika tidak bisa menjelaskan kenapa latihannya berbeda. Yang berubah hanya taruhannya terhadap citra diri. Tiga dugaan lain justru cocok dengan pola itu.",
+        "evidence_quote": "Perbedaannya hanya pada taruhan terhadap citra diri, sedangkan tugasnya sama.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Empat orang kalah dalam lomba debat. Siapa yang paling cocok disebut melakukan self-handicapping?",
+        "options": [
+          "Ia menunda latihan karena materinya membosankan, lalu mengakui argumennya memang lemah",
+          "Ia melewatkan latihan karena harus menjaga adiknya, lalu menceritakan hal itu ke pelatih",
+          "Ia berlatih setiap malam, lalu menyebut tema lombanya di luar bahan latihannya",
+          "Ia memilih menonton film di malam latihan, lalu menyebut kurang latihan sebagai sebabnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Self-handicapping berarti sengaja menyiapkan diri kurang baik sehingga alasannya tersedia sebelum hasil keluar. Orang yang berlatih setiap malam baru punya alasan setelah kalah. Orang yang menjaga adiknya tidak memilih keadaan itu, dan yang mengakui argumennya lemah tidak memakai persiapan sebagai pelindung.",
+        "evidence_quote": "Dengan sengaja menyiapkan diri kurang baik, seseorang menyiapkan alasan sebelum hasil keluar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Nilaiku jelek karena baru belajar semalam\" terasa lebih ringan daripada \"Nilaiku jelek padahal sudah belajar sebulan\". Mengapa?",
+        "options": [
+          "Kemampuan yang sebenarnya tinggi jadi terbukti lewat kalimat itu",
+          "Pertanyaan tentang kemampuan dibiarkan tidak terjawab",
+          "Pengakuan salah membuat rasa bersalah lebih cepat selesai",
+          "Penyebab kegagalannya jadi berada di luar kendali pengucapnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalimat pertama menaruh sebabnya pada waktu dan persiapan, hal yang masih bisa dibenahi, sehingga kemampuan tidak ikut diperiksa. Kalimat itu tidak membuktikan apa pun tentang kemampuan, tinggi atau rendah. Pertanyaannya hanya ditinggalkan terbuka.",
+        "evidence_quote": "Ia menaruh sebabnya pada waktu dan persiapan, hal yang masih bisa dibenahi, dan membiarkan pertanyaan tentang kemampuan tak terjawab.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pelamar mengisi sore sebelum wawancara pentingnya dengan bermain gim. Kalau tafsir self-handicapping berlaku padanya, apa yang sedang ia tukar?",
+        "options": [
+          "Penilaian baik dari pewawancara, demi standar pribadi yang lebih tinggi",
+          "Waktu istirahat malam ini, demi tenaga yang lebih besar saat wawancara",
+          "Peluang hasil yang lebih baik, demi rasa aman bagi citra dirinya",
+          "Rasa aman bagi citra dirinya, demi peluang hasil yang lebih baik"
+        ],
+        "answer_index": 2,
+        "explanation": "Tameng itu ada ongkosnya. Kelegaan karena punya alasan dibayar dengan hasil yang lebih buruk. Pasangan yang dibalik menggambarkan orang yang bersiap penuh: hasilnya berpeluang lebih baik, tetapi tidak ada alasan yang tersisa kalau gagal.",
+        "evidence_quote": "kelegaan jenis pertama itulah yang dibeli penundaan, dengan harga hasil yang lebih buruk lagi",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang manajer membaca eksperimen Ferrari dan Tice, lalu menyimpulkan bahwa semua stafnya yang terlambat menyetor laporan sedang melindungi harga diri. Alasan mana yang paling tepat untuk meragukannya?",
+        "options": [
+          "Pesertanya mahasiswa di laboratorium dengan satu jenis tugas",
+          "Polanya hanya muncul ketika tugas disebut sebagai permainan",
+          "Datanya berasal dari laporan diri tentang kebiasaan sehari-hari",
+          "Hasilnya menunjukkan penunda kronis lebih rajin berlatih saat dinilai"
+        ],
+        "answer_index": 0,
+        "explanation": "Temuan dari satu jenis tugas di laboratorium tidak otomatis berlaku di kantor. Studinya juga tidak mengatakan semua penunda melindungi diri. Pola itu terlihat di antara penunda kronis ketika tugasnya dibingkai sebagai evaluasi penting.",
+        "evidence_quote": "Ini studi laboratorium dengan mahasiswa dan satu jenis tugas, dan temuannya tidak otomatis berlaku pada setiap penundaan di kantor atau di rumah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu tak kunjung mengirim cerpennya. Katanya, \"Kalau ditolak, berarti aku memang payah.\" Tanggapan mana yang paling mengena pada sumber beratnya?",
+        "options": [
+          "\"Kalau ditolak, yang dinilai kurang adalah cerpen ini, dan kamu lebih dari satu cerpen\"",
+          "\"Cerpenmu bagus, aku yakin diterima, jadi kamu tidak punya alasan untuk takut\"",
+          "\"Kirim malam ini juga sebelum pukul sembilan, supaya kamu tidak sempat ragu\"",
+          "\"Perbaiki dulu beberapa kali lagi, supaya redaksi tidak punya alasan menolaknya\""
+        ],
+        "answer_index": 0,
+        "explanation": "Beratnya datang dari menyamakan mutu hasil dengan nilai diri. Memisahkan \"hasil ini jelek\" dari \"aku ini jelek\" menurunkan taruhannya. Pujian, tenggat, dan perbaikan tambahan tidak menyentuh penyamaan itu, jadi penolakan tetap terasa seperti vonis.",
+        "evidence_quote": "cobalah langkah kecil dengan memisahkan \"hasil ini jelek\" dari \"aku ini jelek\"",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_impulsif-fokus-dan-warisan-genetik.html": [
+      {
+        "question": "Sebuah kantor bisa membayar bonus yang sama besok atau tiga bulan lagi. Menurut temporal motivation theory, siapa yang kehilangan porsi terbesar dari tarikan bonusnya kalau pembayarannya mundur?",
+        "options": [
+          "Karyawan yang ragu akan kemampuannya, karena keraguan itu memperbesar jeda",
+          "Semua karyawan sama saja, karena jumlah bonusnya tidak berubah",
+          "Karyawan yang pencemas, karena neuroticism termasuk prediktor yang kuat",
+          "Karyawan yang impulsif, karena nilai hadiah yang jauh cepat mengecil baginya"
+        ],
+        "answer_index": 3,
+        "explanation": "Impulsivitas disamakan dengan Gamma, sensitivitas terhadap penundaan. Gamma yang besar membuat hadiah yang jauh cepat mengecil nilainya, jadi mundurnya waktu bayar memangkas porsi tarikan paling besar baginya. Neuroticism hanya berkaitan lemah dengan penundaan, dan keraguan akan kemampuan tidak mengubah lamanya menunggu.",
+        "evidence_quote": "Orang dengan Gamma besar merasakan nilai hadiah yang jauh itu cepat mengecil.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang kembar identik tumbuh serumah. Yang satu sering menunda, yang lain jarang. Apa yang paling tepat dikatakan tentang mereka?",
+        "options": [
+          "Keterwarisan 0,46 keliru karena kembar identik mestinya sama persis",
+          "Pengaruh selain gen ikut membentuk kebiasaan menunda",
+          "Gen ternyata tidak berkaitan dengan perbedaan penundaan antarorang",
+          "Impulsivitas mereka mestinya setara karena gennya hampir seluruhnya sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Keterwarisan 0,46 jauh dari mutlak, jadi dua orang dengan gen yang hampir sama tetap bisa berbeda. Perbedaan pada satu pasang juga tidak membatalkan angka itu, karena yang digambarkannya adalah pola di seluruh sampel.",
+        "evidence_quote": "angka 0,46 jauh dari mutlak, sehingga pengaruh selain gen tetap ada dan ikut berperan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah studi kembar menemukan bahwa kembar identik sama miripnya dengan kembar tidak identik dalam kebiasaan minum teh. Petunjuk apa yang diberikan hasil itu?",
+        "options": [
+          "Gen tampaknya tidak banyak menjelaskan perbedaan kebiasaan itu",
+          "Lingkungan rumah tampaknya tidak berperan karena hasilnya seragam",
+          "Desainnya tidak terpakai karena kembar identik mestinya lebih mirip",
+          "Gen tampaknya menjelaskan kemiripan di kedua jenis kembar itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Petunjuk tentang gen datang dari selisih: kembar identik berbagi lebih banyak gen, jadi mestinya lebih mirip kalau gen berperan besar. Kalau selisihnya tidak ada, petunjuk itu juga tidak ada. Hasil seperti ini tetap sah dan tidak menandakan desainnya gagal.",
+        "evidence_quote": "kalau kembar identik ternyata lebih mirip dalam suatu ciri daripada kembar tidak identik, selisih kemiripan itu memberi petunjuk tentang peran gen",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Studi Gustavson dan rekan melaporkan keterwarisan penundaan sebesar 0,46. Pembacaan mana yang sesuai dengan arti angka itu?",
+        "options": [
+          "Sekitar 46% peluang menunda diteruskan orang tua kepada masing-masing anaknya",
+          "Sekitar 46% peserta menunda karena faktor keturunan, sisanya karena lingkungan",
+          "Sekitar 46% kebiasaan menunda pada tiap peserta berasal dari gen mereka",
+          "Sekitar 46% perbedaan antarpeserta selaras dengan perbedaan genetik mereka"
+        ],
+        "answer_index": 3,
+        "explanation": "Keterwarisan menggambarkan perbedaan antarorang di dalam sebuah sampel. Membaginya menjadi porsi gen dan porsi lingkungan pada tiap orang adalah salah baca yang perlu diwaspadai.",
+        "evidence_quote": "Artinya, di sampel ini, sebagian perbedaan antarorang dalam kedua ciri tersebut selaras dengan perbedaan genetik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah membaca bahwa keterwarisan penundaan 0,46, seseorang berkata, \"Berarti hampir separuh kebiasaanku ini sudah tidak bisa diubah.\" Tanggapan mana yang tepat?",
+        "options": [
+          "Angka itu berlaku baginya kalau usianya mendekati usia rata-rata peserta",
+          "Angka itu memang batasnya, tetapi lingkungan yang baik bisa menggesernya",
+          "Angka itu tidak memberi tahu seberapa besar peluang satu orang untuk berubah",
+          "Angka itu menunjukkan ruang geraknya lebih besar daripada orang impulsif"
+        ],
+        "answer_index": 2,
+        "explanation": "Statistik populasi tidak bisa diterjemahkan menjadi batas pribadi, berapa pun usiamu. Mood, konteks stres, dan cara menangani emosi ikut membentuk penundaan. Semua itu tetap bisa digarap, apa pun latar genetiknya.",
+        "evidence_quote": "Untuk satu individu, angka itu tidak mengatakan apa-apa tentang berapa besar peluangmu berubah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Korelasi genetik antara penundaan dan impulsivitas dalam studi kembar itu adalah 1,0. Kesimpulan mana yang didukung angka ini?",
+        "options": [
+          "Ada satu gen tunggal yang memunculkan kedua ciri itu sekaligus",
+          "Orang yang impulsif dapat dipastikan juga menjadi seorang penunda",
+          "Pengaruh genetik pada kedua ciri itu tampak tumpang tindih penuh",
+          "Kedua ciri itu ditentukan seluruhnya oleh gen, tanpa peran lingkungan"
+        ],
+        "answer_index": 2,
+        "explanation": "Korelasi genetik berbicara tentang pengaruh yang dibagi dua ciri, sedangkan besarnya peran gen dibaca dari keterwarisan yang di sini hanya sekitar separuh. Korelasi antarcirinya sendiri 0,65, jadi impulsif dan menunda tidak berjalan satu banding satu.",
+        "evidence_quote": "korelasi genetik menunjukkan dua ciri berbagi pengaruh yang sama",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah pelatihan beriklan, \"Studi kembar membuktikan: turunkan impulsivitasmu, penundaanmu ikut turun.\" Mengapa studi Gustavson dan rekan tidak bisa dipakai untuk klaim ini?",
+        "options": [
+          "Studinya menemukan kaitan yang lemah antara impulsivitas dan penundaan",
+          "Studinya menunjukkan impulsivitas muncul sebagai akibat dari penundaan",
+          "Studinya menunjukkan ciri yang diwariskan tidak dapat diubah oleh latihan",
+          "Studinya mengamati saja, tanpa mengubah impulsivitas peserta"
+        ],
+        "answer_index": 3,
+        "explanation": "Untuk tahu akibat dari menurunkan impulsivitas, impulsivitas itu harus diubah lebih dulu, dan studi ini tidak melakukannya. Kaitan keduanya cukup jelas (korelasi 0,65), tetapi arah sebab-akibatnya tidak dapat disimpulkan.",
+        "evidence_quote": "desainnya hanya mengamati tanpa intervensi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kegagalan mengelola tujuan menjelaskan 68% varians genetik bersama antara penundaan dan impulsivitas. Bagaimana sebaiknya temuan ini dibaca?",
+        "options": [
+          "Pengelolaan tujuan tampak penting dalam irisan genetik kedua ciri itu",
+          "Pengelolaan tujuan yang dilatih akan memangkas penundaan sebesar 68%",
+          "Pengelolaan tujuan yang buruk dialami 68% orang yang impulsif dan menunda",
+          "Pengelolaan tujuan yang buruk menyebabkan 68% dari semua kasus penundaan"
+        ],
+        "answer_index": 0,
+        "explanation": "Angka 68% hanya menyangkut bagian genetik yang dibagi dua ciri itu. Ia tidak menghitung jumlah kasus, jumlah orang, atau besarnya hasil latihan. Studinya juga tidak menyatakan bahwa semua penundaan berakar pada urusan tujuan.",
+        "evidence_quote": "jadi kemampuan mengelola tujuan tampaknya jadi bagian penting dari tumpang tindih itu",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang peneliti ingin memakai angka keterwarisan 0,46 untuk para pensiunan di negara lain. Keberatan mana yang paling tepat?",
+        "options": [
+          "Angka itu mengukur impulsivitas, sehingga tidak bisa dipakai untuk penundaan",
+          "Angka itu melekat pada sampel, waktu, dan lingkungan tempat ia dihitung",
+          "Angka itu hanya sah untuk pensiunan yang juga punya saudara kembar",
+          "Angka itu perlu dinaikkan dulu karena pengaruh gen menguat seiring usia"
+        ],
+        "answer_index": 1,
+        "explanation": "Pesertanya dewasa muda dengan usia rata-rata 22,66 tahun. Pada kelompok dengan usia dan lingkungan lain, besarnya bisa saja berbeda, dan tidak ada dasar di sini untuk menebak arah perubahannya.",
+        "evidence_quote": "Angka itu menggambarkan seberapa banyak perbedaan antarorang di sebuah sampel tertentu, pada waktu dan lingkungan tertentu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang bertekad belajar bahasa Korea tiap malam, tetapi tekad itu lenyap begitu grup obrolan ramai. Kalau akarnya ada pada urusan mengelola tujuan, bantuan mana yang paling masuk akal?",
+        "options": [
+          "Mengulang alasan belajarnya dalam hati setiap kali obrolan mulai ramai",
+          "Memilih bahan belajar yang lebih seru supaya kemauannya bertahan lama",
+          "Menaruh buku latihan terbuka di meja dan ponsel di kamar lain",
+          "Mengingat baik-baik target mingguannya sebelum membuka grup obrolan"
+        ],
+        "answer_index": 2,
+        "explanation": "Struktur di luar kepala memegang tujuan saat godaan mendekat, sedangkan tiga cara lain masih bertumpu pada ingatan atau kemauan sesaat. Saran ini tafsiran praktis, dan studi kembarnya sendiri tidak menyimpulkan hal itu.",
+        "evidence_quote": "bantuan terbaik datang dari struktur yang memegang tujuan itu di luar kepalamu",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_harga-yang-dibayar-stres-kesehatan-dan-tidur.html": [
+      {
+        "question": "Seorang mahasiswa berkata, \"Menunda itu impas. Tenang dulu, repot belakangan, jumlahnya sama.\" Temuan mana yang paling langsung membantahnya?",
+        "options": [
+          "Regulasi diri yang rendah berkaitan dengan jam tidur yang makin mundur",
+          "Para penunda secara keseluruhan lebih sering sakit dan nilainya lebih rendah",
+          "Para penunda melaporkan stres yang lebih rendah pada awal semester",
+          "Konteks yang penuh stres ikut menaikkan risiko seseorang untuk menunda"
+        ],
+        "answer_index": 1,
+        "explanation": "Klaim impas menyangkut jumlah akhirnya, jadi yang perlu dilihat adalah totalnya. Dalam studi Tice dan Baumeister, total itu merugikan penunda. Stres rendah di awal semester memang ditemukan, tetapi itu baru setengah dari ceritanya.",
+        "evidence_quote": "Stres dan keluhan sakit mereka **lebih tinggi**, dan secara keseluruhan mereka lebih sering sakit.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Klinik kampus ingin membantu mahasiswa yang suka menunda dan sering sakit. Program mana yang menyasar jalur penghubung yang didukung analisis Sirois dan rekan (2003)?",
+        "options": [
+          "Kelas memasak menu sehat dan jadwal olahraga bersama tiap pekan",
+          "Lokakarya menyusun jadwal belajar dan pembagian tugas kelompok",
+          "Penyuluhan jam tidur dan pembatasan kegiatan asrama di malam hari",
+          "Pelatihan meredakan stres dan janji periksa yang mudah dibuat"
+        ],
+        "answer_index": 3,
+        "explanation": "Dua mediator yang didukung adalah stres dan penundaan berobat. Perilaku sehat memang lebih sedikit pada penunda, tetapi tidak terbukti menjadi jalur penghubungnya. Data ini tetap korelasional.",
+        "evidence_quote": "Analisis prosesnya mendukung dua mediator, yaitu *stres* dan *penundaan berobat*.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sudah tiga minggu seseorang batuk. Setiap hari ia berkata \"besok saja ke dokter\", lalu sibuk dengan hal yang sebenarnya bisa menunggu. Kerangka tentang penundaan dan kesehatan membaca perilaku ini sebagai apa?",
+        "options": [
+          "Prioritas yang wajar karena urusan lain sedang lebih mendesak",
+          "Penghindaran rasa tidak nyaman yang merembes ke urusan tubuh",
+          "Dampak stres menumpuk yang membuat tubuh lebih mudah jatuh sakit",
+          "Kurang tidur yang mengurangi kemampuan mengenali gejala penyakit"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang yang terbiasa menunda juga cenderung menunda hal-hal yang mengurus tubuhnya. Jalur lewat stres menjelaskan jatuh sakitnya, sedangkan di sini yang ditunda adalah periksanya. Kesibukannya pun bisa menunggu, jadi ini tidak termasuk memprioritaskan. Batuk yang berlangsung lama perlu diperiksakan ke dokter.",
+        "evidence_quote": "kebiasaan menghindari rasa tidak nyaman hari ini ikut merembes ke urusan tubuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang berikut baru terlelap pukul satu pagi. Siapa yang paling cocok disebut melakukan bedtime procrastination?",
+        "options": [
+          "Ia berencana tidur pukul sebelas, lalu terus menonton ulasan ponsel",
+          "Ia berencana tidur pukul sebelas, lalu anaknya demam dan minta ditemani",
+          "Ia berbaring sejak pukul sebelas, lalu tidak kunjung bisa terlelap",
+          "Ia berencana tidur pukul satu karena besok libur, lalu menonton film"
+        ],
+        "answer_index": 0,
+        "explanation": "Ada dua syarat: tidur lebih larut daripada rencana, dan tidak ada alasan dari luar. Anak yang demam adalah alasan eksternal, dan tidur pukul satu sesuai rencana tidak menggeser apa pun. Sulit terlelap adalah keluhan lain. Kalau menetap, bicarakan dengan dokter.",
+        "evidence_quote": "Bedtime procrastination, yaitu tidur lebih larut dari rencana tanpa alasan eksternal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam studi Kroese dan rekan (2016), bedtime procrastination berperan sebagai mediator. Rangkaian kaitan mana yang digambarkan?",
+        "options": [
+          "Tidur tertunda, lalu regulasi diri rendah, lalu kurang tidur",
+          "Regulasi diri rendah, lalu kurang tidur, lalu tidur tertunda",
+          "Kurang tidur, lalu regulasi diri rendah, lalu tidur tertunda",
+          "Regulasi diri rendah, lalu tidur tertunda, lalu kurang tidur"
+        ],
+        "answer_index": 3,
+        "explanation": "Mediator duduk di tengah: kaitan antara regulasi diri dan kurang tidur berjalan lewat jam tidur yang ditunda. Urutan yang menaruh regulasi diri atau kurang tidur di tengah memberi peran mediator kepada hal yang keliru.",
+        "evidence_quote": "Regulasi diri berkaitan dengan kurang tidur, dengan bedtime procrastination sebagai mediatornya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kaitan antara menunda tidur dan laporan kurang tidur tetap ada setelah faktor demografi dan regulasi diri diperhitungkan. Apa artinya?",
+        "options": [
+          "Faktor demografi peserta lebih menentukan daripada jam tidurnya",
+          "Regulasi diri peserta ternyata tidak berkaitan dengan jam tidurnya",
+          "Kaitan itu tidak habis dijelaskan oleh regulasi diri peserta",
+          "Menunda tidur kini terbukti menjadi penyebab kurang tidur peserta"
+        ],
+        "answer_index": 2,
+        "explanation": "Memperhitungkan faktor lain berarti memeriksa apakah kaitannya masih tersisa, dan ternyata masih. Itu memperkuat kaitannya tanpa membuktikan sebab-akibat, karena datanya tetap survei. Regulasi diri itu pun tetap berkaitan dengan penundaan jam tidur.",
+        "evidence_quote": "penundaan itu berkaitan dengan laporan kurang tidur, bahkan setelah faktor demografi dan regulasi diri diperhitungkan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang editor harus memilih judul berita tentang studi penundaan dan kesehatan mahasiswa. Judul mana yang masih dalam batas buktinya?",
+        "options": [
+          "Keluhan sakit mendorong mahasiswa menunda tugas-tugas kuliahnya",
+          "Kebiasaan mengerjakan tugas mepet menurunkan kesehatan mahasiswa",
+          "Mahasiswa yang suka menunda lebih banyak melaporkan keluhan sakit",
+          "Mahasiswa yang berhenti menunda tugas akan lebih jarang jatuh sakit"
+        ],
+        "answer_index": 2,
+        "explanation": "Sebagian besar temuannya korelasional dan bersandar pada laporan diri, jadi yang bisa ditulis hanya kaitan dan apa yang dilaporkan. Tiga judul lain menyelipkan sebab-akibat, termasuk yang menjanjikan hasil bila kebiasaan itu berhenti.",
+        "evidence_quote": "Sebagian besar temuan di atas bersifat korelasional dan bersandar pada laporan diri, dan beberapa memakai sampel mahasiswa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kantor ingin mengurangi penundaan. Kalau hubungan stres dan penundaan memang dua arah, langkah mana yang paling mengikuti gagasan itu?",
+        "options": [
+          "Mengurus penundaannya dulu, sebab stres hanya menyusul",
+          "Membagikan aplikasi jadwal agar tugas lebih teratur",
+          "Meringankan tumpukan beban di pekan-pekan yang paling padat",
+          "Mengingatkan karyawan soal dampak menunda bagi tubuh"
+        ],
+        "answer_index": 2,
+        "explanation": "Kalau stres ikut mendorong orang menunda, mengurangi sumber stres adalah titik masuk yang masuk akal. Menganggap stres hanya menyusul berarti memakai satu arah saja. Aplikasi jadwal dan peringatan soal dampaknya membiarkan tumpukan bebannya tetap sama.",
+        "evidence_quote": "konteks penuh stres ikut menaikkan risiko menunda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bulan ini seseorang banyak menunda, kurang tidur, lalu pilek. Catatan mana yang membaca \"tagihan\" itu sebagai informasi dan tetap dalam batas bukti penelitiannya?",
+        "options": [
+          "\"Paling berat di pekan ketiga, saat dua tugas lama baru mulai kukerjakan\"",
+          "\"Pantas aku pilek begini, semoga kapok dan tidak kuulang lagi\"",
+          "\"Dua tugas itu kutunda, dan itulah yang membuat tubuhku tumbang\"",
+          "\"Pekan ketiga berantakan, jadi bulan depan aku tidak boleh santai\""
+        ],
+        "answer_index": 0,
+        "explanation": "Informasi berarti mencatat kapan dan di mana bebannya menumpuk supaya bisa dipakai. Catatan bahwa tubuhnya tumbang karena menunda terdengar seperti informasi, padahal mengklaim sebab yang tidak diketahui. Dua catatan lain menghukum diri, termasuk yang sempat menyebut pekan ketiga.",
+        "evidence_quote": "tagihan tadi cukup dibaca sebagai informasi dan tidak perlu jadi alasan untuk menghukum diri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa menetapkan jam tidur pada sore hari bisa lebih menolong daripada memutuskannya pukul sebelas malam di depan layar?",
+        "options": [
+          "Keputusannya menyingkirkan alasan dari luar yang menahan orang terjaga",
+          "Keputusannya diambil sebelum godaan datang dan sebelum energi menurun",
+          "Keputusannya diketahui orang lain sehingga ada yang ikut mengingatkan",
+          "Keputusannya membuat tubuh mengantuk lebih awal daripada malam biasanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Tagihan akibat menunda bisa datang dari keputusan kecil yang dibuat saat energi rendah. Memutuskan lebih awal memindahkan keputusan itu ke waktu sebelum godaan tiba. Alasan dari luar, seperti lembur atau bayi yang rewel, tetap bisa muncul walaupun jam tidurnya sudah ditetapkan.",
+        "evidence_quote": "salah satu jalan keluarnya adalah memutuskan lebih awal, sebelum godaan tiba",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/10_mengikat-diri-deadline-dan-rencana-jika-maka.html": [
+      {
+        "question": "\"Aku paling lancar kalau sudah mepet, jadi tunggu saja dorongannya datang,\" kata temanmu. Dilihat dari persamaan motivasi temporal, apa kelemahan rencananya?",
+        "options": [
+          "Dorongan itu baru terasa setelah nilai tugasnya ikut dinaikkan",
+          "Dorongan itu memuncak ketika waktu mengerjakannya hampir habis",
+          "Dorongan itu datang dari penagihnya, sehingga tugas tanpa penagih tetap macet",
+          "Dorongan itu naik sedikit demi sedikit, sehingga kenaikannya sulit terasa"
+        ],
+        "answer_index": 1,
+        "explanation": "Jeda yang mengecil memang menaikkan dorongan, jadi pengamatan temanmu cocok dengan persamaannya. Soalnya ada pada waktunya: saat dorongan paling kuat, ruang untuk bekerja tinggal sedikit. Karena itu dorongan perlu ditarik ke depan.",
+        "evidence_quote": "dorongan terbesar datang justru ketika waktu sudah hampir habis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang punya banyak urusan kecil tanpa tenggat dan tanpa penagih, seperti merapikan foto dan menelepon paman. Mengapa rencana jika-maka cocok untuk urusan seperti ini?",
+        "options": [
+          "Pemicunya bisa berupa kejadian harian, tanpa pengikat dari luar",
+          "Pemicunya menaikkan nilai urusan itu di mata orang yang menjalankannya",
+          "Pemicunya memberi harga sosial pada urusan yang tidak pernah ditagih",
+          "Pemicunya memendekkan jeda T - t sampai hasil urusan itu terasa"
+        ],
+        "answer_index": 0,
+        "explanation": "Tenggat hanya menolong tugas yang sempat dipasangi tenggat. Rencana jika-maka bekerja dari dalam, dengan situasi yang sudah kamu tentukan sebagai isyarat. Jeda T - t yang pendek adalah kerja tenggat bertahap, dan harga sosial adalah kerja janji pada orang lain.",
+        "evidence_quote": "Pengikat luar hanya menolong pada tugas yang sempat kamu pasangi tenggat.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Malam sebelum menulis, seseorang menutup aplikasi gim dan membiarkan naskahnya terbuka di layar. Cara mana yang ia pakai untuk membantu dirinya besok?",
+        "options": [
+          "Merumuskan rencana jika-maka, karena tindakan untuk besok sudah ia tentukan",
+          "Menambah harga sosial, karena naskah yang terbuka bisa terlihat orang lain",
+          "Membagi tenggat, karena malam itu menjadi tahap pertama naskahnya",
+          "Menyiapkan lingkungan, karena keadaan di layarnya sudah ia atur"
+        ],
+        "answer_index": 3,
+        "explanation": "Dokumen yang sudah terbuka dan aplikasi pengganggu yang sudah ditutup mengubah keadaan sebelum waktu menulis tiba. Rencana jika-maka butuh rumusan \"jika situasi ini, maka tindakan itu\", dan di sini rumusan seperti itu tidak ada. Tenggat dan orang yang menagih juga tidak disebut.",
+        "evidence_quote": "Buka dokumennya, taruh sepatu lari di dekat pintu, tutup aplikasi pengganggu malam sebelumnya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua mahasiswa sama mudahnya tergoda ponsel dan sama sulitnya menahan diri. Yang satu menitipkan ponselnya saat belajar, yang lain merasa tidak perlu. Dalam logika model O'Donoghue dan Rabin (1999), apa yang menjelaskan perbedaan itu?",
+        "options": [
+          "Yang menitipkan ponsel punya bias masa kini yang lebih kuat",
+          "Yang merasa tidak perlu lebih mampu bertahan saat tergoda",
+          "Yang menitipkan ponsel sadar bahwa ia bisa tergoda nanti",
+          "Yang merasa tidak perlu sudah terbebas dari bias masa kini"
+        ],
+        "answer_index": 2,
+        "explanation": "Keduanya sama mudah tergoda dan sama sulit bertahan, jadi kuatnya bias tidak menjelaskan bedanya. Dalam model ini, hanya orang yang sadar akan biasnya yang punya alasan memasang pengaman. Orang naif merasa tidak perlu karena yakin akan konsisten besok. Ini penalaran dari model dan belum diukur pada orang sungguhan.",
+        "evidence_quote": "hanya yang sadar yang punya alasan untuk memasang pengaman bagi dirinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penulis memasang tenggat \"draf hari Jumat\" di kalender pribadinya, lalu menggesernya setiap pekan. Perubahan mana yang paling menguatkan tenggat itu?",
+        "options": [
+          "Tenggatnya ia majukan ke hari Rabu supaya ada cadangan dua hari",
+          "Kalendernya ia beri warna merah dan tiga pengingat di hari Jumat",
+          "Temannya ia beri tahu, lalu teman itu membiarkannya bekerja tanpa bertanya",
+          "Editornya menagih tiap Jumat, dan ia wajib mentraktir editor itu bila meleset"
+        ],
+        "answer_index": 3,
+        "explanation": "Tenggat buatan sendiri hanya sekuat penegakannya. Pengingat dan tanggal yang dimajukan masih bisa digeser tanpa akibat. Janji pada teman pun melemah bila teman itu tidak pernah menanyakannya.",
+        "evidence_quote": "Kalau kamu bisa menggesernya tanpa konsekuensi apa pun, ia cepat berubah menjadi hiasan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ingin rutin berlatih gitar. Kalimat mana yang paling memenuhi bentuk implementation intention?",
+        "options": [
+          "Jika ada waktu luang, maka aku akan berlatih gitar lebih sungguh-sungguh",
+          "Jika aku sudah mahir, maka aku akan mendaftar ke pentas kampus",
+          "Jika selesai mandi sore, maka aku memainkan satu lagu di kamar",
+          "Mulai pekan ini, aku berlatih gitar dua puluh menit setiap hari"
+        ],
+        "answer_index": 2,
+        "explanation": "Bentuk ini butuh situasi yang jelas dan tindakan yang jelas. \"Jika ada waktu luang\" memakai kata yang sama, tetapi isyaratnya kabur seperti kata \"nanti\". Target dua puluh menit sehari menyebut takaran tanpa isyarat yang memicunya.",
+        "evidence_quote": "Rencana di kolom kanan menetapkan isyarat dan responsnya sebelumnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di hari yang sibuk, rencana jika-maka dapat tetap berjalan ketika niat biasa terlupakan. Apa penjelasannya?",
+        "options": [
+          "Kemauan yang ditulis menjadi lebih kuat di tengah kesibukan",
+          "Rencana yang dilanggar menimbulkan rasa malu pada orang lain",
+          "Situasi yang sudah ditentukan memicu tindakannya",
+          "Jeda menuju hadiahnya menjadi lebih pendek"
+        ],
+        "answer_index": 2,
+        "explanation": "Kendalinya didelegasikan kepada isyarat, sehingga kamu tidak perlu mengingat dan memutuskan lagi di tengah kesibukan. Rasa malu pada orang lain termasuk harga sosial, dan jeda yang memendek adalah kerja tenggat bertahap.",
+        "evidence_quote": "Rencana jika-maka mendelegasikan kendali itu kepada isyarat situasi yang sudah kamu antisipasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi beriklan, \"Rencana jika-maka terbukti mengurangi penundaan, d = 0,65 dari 94 pengujian.\" Apa yang perlu dikoreksi?",
+        "options": [
+          "Yang diuji adalah tenggat buatan sendiri dan janji pada teman",
+          "Yang dilaporkan tergolong efek kecil pada pencapaian tujuan",
+          "Yang dihitung adalah 94 peserta dari satu pengujian",
+          "Yang diukur adalah pencapaian berbagai tujuan secara umum"
+        ],
+        "answer_index": 3,
+        "explanation": "Angkanya benar dan efeknya tergolong sedang ke besar, tetapi klaimnya bergeser ke hal yang belum khusus diuji, yaitu penundaan. Rencana jika-maka tetap layak dicoba dengan harapan yang wajar.",
+        "evidence_quote": "bukti ini menyangkut pencapaian tujuan secara umum dan belum khusus menguji penundaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Jika rekan mengajak mengobrol saat aku menulis laporan, maka aku bilang akan menyusul pukul tiga.\" Fungsi rencana jika-maka mana yang paling terlihat di sini?",
+        "options": [
+          "Menaikkan biaya sosial supaya laporan itu tidak ditinggalkan",
+          "Menjaga tujuan yang sedang berjalan dari gangguan",
+          "Memicu langkah pertama sebuah tugas",
+          "Melepaskan diri dari cara kerja yang terbukti tidak berhasil"
+        ],
+        "answer_index": 1,
+        "explanation": "Isyaratnya berupa godaan di tengah pekerjaan, dan responsnya mempertahankan pekerjaan itu. Rencana untuk memulai akan memakai isyarat sebelum tugas disentuh, misalnya jam tertentu atau selesainya kegiatan lain.",
+        "evidence_quote": "Contoh ketiga memperlihatkan fungsi pelindung dari gangguan, sedangkan dua yang pertama membantu memulai.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dosen pembimbing sudah menagih kemajuan setiap Jumat. Namun, tiap sore seorang mahasiswa duduk di depan laptop tanpa mengetik apa pun. Bagian mana yang paling perlu ditambal?",
+        "options": [
+          "Detik memulainya, dengan rencana jika-maka untuk sore hari",
+          "Tekadnya, dengan tulisan besar di dinding kamar",
+          "Harga sosialnya, dengan janji kepada teman seangkatan",
+          "Tekanannya, dengan tenggat tambahan di hari Rabu"
+        ],
+        "answer_index": 0,
+        "explanation": "Tenggat dan penagihnya sudah ada, jadi arah dan tekanan sudah terurus. Yang macet adalah saat mulai, dan itu bagian rencana jika-maka. Menambah tenggat atau janji menebalkan bagian yang sudah berjalan.",
+        "evidence_quote": "Tenggat memberi arah dan tekanan, rencana jika-maka mengurus detik pertama yang paling sering macet.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_berdamai-dengan-diri-dan-memulai-dari-kecil.html": [
+      {
+        "question": "Setelah seminggu menunda, seseorang memarahi dirinya habis-habisan supaya besok bergerak. Dilihat dari cara penundaan bekerja, mengapa hitungan ini meragukan?",
+        "options": [
+          "Tugas itu jadi terasa punya tenggat yang makin jauh",
+          "Kemarahannya cepat reda sehingga dorongannya habis sebelum besok",
+          "Tugas itu jadi membawa lebih banyak rasa tidak enak",
+          "Standar pribadinya jadi turun karena ia terlalu fokus pada salahnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Menunda digerakkan oleh rasa tidak enak dan upaya meredakannya sekarang. Rasa bersalah menambah tumpukan yang sama yang ingin dihindari. Soalnya ada pada jenis perasaan yang ditambahkan, jadi amarah yang bertahan sampai besok pun tidak menyelesaikannya.",
+        "evidence_quote": "setiap lapis rasa bersalah yang kamu tumpuk justru menambah hal tidak enak yang ingin dihindari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Welas diri menjadi mediator hubungan penundaan dan stres di empat sampel Sirois (2014). Pembacaan mana yang tetap setia pada data itu?",
+        "options": [
+          "Welas diri yang rendah sudah dipastikan menimbulkan stres pada penunda",
+          "Penundaan dan stres sama-sama rendah ketika welas diri seseorang rendah",
+          "Kaitan welas diri dengan stres berjalan lewat penundaan yang tinggi",
+          "Kaitan penundaan dengan stres berjalan lewat welas diri yang rendah"
+        ],
+        "answer_index": 3,
+        "explanation": "Mediator berada di antara dua hal yang berkaitan, dan di sini posisi itu ditempati welas diri. Menaruh penundaan di tengah menukar perannya. Datanya korelasional, jadi belum bisa dipastikan bahwa welas diri yang rendah menimbulkan stres.",
+        "evidence_quote": "Welas diri juga menjadi mediator hubungan penundaan dan stres di keempat sampel.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua mahasiswa sama-sama menunda belajar sebelum ujian tengah semester pertama. Yang satu memaafkan dirinya, yang lain terus menyalahkan diri. Pola mana yang sejalan dengan temuan Wohl dan rekan?",
+        "options": [
+          "Yang menyalahkan diri menunda lebih sedikit sebelum ujian kedua",
+          "Yang memaafkan diri menunda lebih sedikit sebelum ujian kedua",
+          "Keduanya menunda sama banyak, tetapi yang memaafkan diri lebih tenang",
+          "Keduanya menunda lebih sedikit, karena sama-sama menyesal"
+        ],
+        "answer_index": 1,
+        "explanation": "Memaafkan diri sebelum ujian pertama berjalan bersama penundaan yang lebih sedikit menjelang ujian kedua, dan afek negatif menjadi mediatornya. Rasa bersalah yang lebih berat terdengar seperti pendorong, padahal polanya di sini berlawanan.",
+        "evidence_quote": "Mereka yang lebih memaafkan diri atas penundaannya sebelum ujian pertama menunda lebih sedikit sebelum ujian kedua",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Laporan yang dijanjikan kemarin belum jadi. Kalimat mana yang paling mencerminkan memaafkan diri?",
+        "options": [
+          "\"Kemarin aku menunda. Hari ini kukerjakan tanpa istirahat sebagai gantinya\"",
+          "\"Kemarin aku menunda. Tidak apa-apa, laporannya cukup kubuat seadanya\"",
+          "\"Kemarin aku menunda. Sudah terjadi, dan laporannya tetap kukerjakan\"",
+          "\"Kemarin aku menunda. Wajar, permintaannya memang terlalu mendadak\""
+        ],
+        "answer_index": 2,
+        "explanation": "Memaafkan diri mengakui penundaannya sekaligus tetap peduli pada tugasnya. Membuat laporan seadanya berarti menurunkan standar, meniadakan istirahat berarti menghukum diri, dan menunjuk permintaan yang mendadak mengalihkan sebabnya.",
+        "evidence_quote": "Memaafkan diri tidak sama dengan menurunkan standar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah unggahan menulis, \"Welas diri menjamin hidup sehat,\" dengan rujukan ke 15 sampel dan rata-rata r = 0,25. Koreksi mana yang tepat?",
+        "options": [
+          "Kaitannya kecil, jadi boleh dianggap tidak ada",
+          "Kaitannya kuat, tetapi terbatas pada makan dan olahraga",
+          "Kaitannya berlawanan, jadi welas diri disertai perilaku sehat yang lebih sedikit",
+          "Kaitannya ada tetapi kecil, jadi cukup dianggap bukti pendukung"
+        ],
+        "answer_index": 3,
+        "explanation": "Efek kecil tetap berarti ada kaitan, hanya saja tidak cukup untuk dijadikan jaminan. Mengubah \"kecil\" menjadi \"tidak ada\" sama kelirunya dengan mengubahnya menjadi \"pasti\". Perilaku yang tercakup juga meliputi tidur dan manajemen stres.",
+        "evidence_quote": "Efeknya kecil, jadi anggap saja satu bukti pendukung yang belum bisa dijadikan jaminan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Menunda itu sudah watakku, percuma diapa-apakan,\" kata seorang teman. Temuan mana yang paling langsung menjawabnya?",
+        "options": [
+          "Welas diri berkaitan dengan perilaku sehat dalam lima belas sampel",
+          "Penundaan berkaitan dengan stres yang lebih tinggi",
+          "Penundaan berkurang banyak dalam gabungan 24 studi intervensi",
+          "Penundaan berkaitan dengan welas diri yang rendah di empat sampel"
+        ],
+        "answer_index": 2,
+        "explanation": "Pertanyaan apakah penundaan bisa diubah dijawab oleh studi yang mencoba mengubahnya. Van Eerde dan Klingsieck menggabungkan studi semacam itu, dan pengurangannya bertahan saat tindak lanjut. Hasil pada satu orang tetap bisa berbeda. Tiga temuan lain hanya menunjukkan kaitan.",
+        "evidence_quote": "Hasilnya, ada pengurangan penundaan yang besar, dan pengurangan itu bertahan saat tindak lanjut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sudah sebulan seseorang menunda membereskan lemari pakaian. Langkah pertama mana yang paling sesuai dengan protokol memulai dari kecil?",
+        "options": [
+          "Membereskan separuh lemari dulu, sisanya besok pagi",
+          "Menyusun jadwal beres-beres lemari untuk sebulan ke depan",
+          "Mencari cara menata lemari yang paling rapi di internet",
+          "Membuka pintu lemari dan mengeluarkan satu baju ke kasur"
+        ],
+        "answer_index": 3,
+        "explanation": "Langkahnya dikecilkan sampai rasa tidak enaknya nyaris nol, dan tetap menyentuh tugasnya. Separuh lemari masih terasa berat. Jadwal dan pencarian memang ringan, tetapi lemarinya sendiri belum tersentuh.",
+        "evidence_quote": "\"Kerjakan bab dua\" dikecilkan jadi \"buka berkasnya dan tulis satu kalimat jelek\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum membuka surat hasil penilaian kerja, seseorang berkata pelan, \"Aku takut isinya mengecewakan.\" Alasan mana yang mendasari langkah menyebut perasaan seperti ini?",
+        "options": [
+          "Menunda sering menjadi pelarian dari emosi yang tidak enak",
+          "Isyarat yang jelas memicu tindakan tanpa perlu diputuskan lagi",
+          "Tugas yang besar terasa ringan setelah dipecah",
+          "Diri di masa depan sering terasa seperti orang yang berbeda"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalau yang dihindari adalah perasaannya, menamai perasaan itu langsung menghadapi pemicunya. Tiga alasan lain juga dipakai dalam protokol yang sama, masing-masing untuk catatan esok hari, rencana jika-maka, dan langkah yang dikecilkan.",
+        "evidence_quote": "| Sebut perasaanmu sebelum mulai | Bab 5: menunda sering berupa pelarian dari emosi aversif |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Malam ini seseorang menulis catatan untuk dirinya besok pagi. Catatan mana yang paling meringankan dirinya saat masih mengantuk?",
+        "options": [
+          "\"07.30, buka map pajak, salin satu angka\"",
+          "\"Pukul 07.30, mulai mengerjakan urusan pajak\"",
+          "\"Pagi: urus pajak, balas surel, rapikan berkas\"",
+          "\"Begitu bangun, pilih tugas yang paling mendesak\""
+        ],
+        "answer_index": 0,
+        "explanation": "Catatan yang konkret menyisakan perintah untuk dijalankan, karena keputusannya sudah diambil semalam. Memilih tugas saat bangun masih meminta keputusan. Catatan \"mulai mengerjakan urusan pajak\" dan daftar tiga tugas belum menentukan tindakan apa yang memulainya.",
+        "evidence_quote": "Tidak ada keputusan yang harus diambil di pagi yang masih mengantuk, hanya perintah yang sudah kamu siapkan semalam.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rencana membaca sepuluh halaman setelah makan malam gagal dua hari berturut-turut. Langkah mana yang mengikuti prinsip untuk hari yang gagal?",
+        "options": [
+          "Mencatatnya, lalu membaca dua puluh halaman besok sebagai penebus",
+          "Mencatatnya, berdamai dengan diri, lalu mencoba satu halaman",
+          "Mencatatnya, berdamai dengan diri, lalu menunggu suasana hati membaik",
+          "Mencatatnya, berdamai dengan diri, lalu mengulang sepuluh halaman"
+        ],
+        "answer_index": 1,
+        "explanation": "Urutannya mencatat, memaafkan, lalu mengecilkan langkah. Berdamai dengan diri tanpa mengecilkan langkah baru menjalankan sebagian urutannya, dan porsi ganda menambah beban. Kalau menunda terus disertai tekanan batin yang menetap, bicaralah dengan psikolog atau konselor.",
+        "evidence_quote": "kembalilah ke prinsip bab ini dengan mencatat, memaafkan, lalu mengecilkan langkahnya lagi",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}
