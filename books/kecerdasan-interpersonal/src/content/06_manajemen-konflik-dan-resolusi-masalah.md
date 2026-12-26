@@ -29,7 +29,7 @@ $$
 4. **Compromising (Kompromi):** Bertemu di titik tengah dengan saling mengorbankan sebagian keinginan. Biasanya digunakan sebagai jalan keluar sementara sebelum menemukan solusi permanen.
 5. **Collaborating (Kolaborasi):** Merumuskan solusi baru yang memuaskan kebutuhan semua pihak. Pendekatan ini adalah standar terbaik untuk mendorong inovasi dalam tim.
 
-Ada kalanya mengalah atau berkompromi secara sadar menjadi langkah taktis yang tepat demi menjaga stabilitas tim, asalkan tidak mengorbankan integritas sistem atau hasil akhir proyek.
+Ada kalanya mengalah atau berkompromi secara sadar menjadi langkah taktis yang tepat demi menjaga stabilitas tim, asalkan tidak mengorbankan integritas sistem atau hasil akhir proyek. Kalau yang kamu alami adalah perundungan, pelecehan, atau ancaman, kamu tidak perlu mengalah atau menyelesaikannya berdua saja. Catat kejadiannya, ceritakan kepada orang yang kamu percaya, dan laporkan kepada pihak di kantormu yang berwenang menanganinya.
 
 ## 3. Metode Interest-Based Relational (IBR)
 

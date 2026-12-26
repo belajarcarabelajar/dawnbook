@@ -46,7 +46,7 @@ Penguasaan kecerdasan kinestetik sering kali menjadi penentu utama di berbagai p
 
 Bagi dokter bedah saraf, kontrol *fine motor skills* mutlak diperlukan. Geseran instrumen bedah yang meleset satu milimeter saja bisa berakibat fatal, sehingga mereka sangat bergantung pada kepekaan taktil untuk menakar resistensi jaringan organ. Begitu juga dengan perajin arloji mekanik yang mengamankan komponen seukuran butiran pasir ke dalam mesin jam; koordinasi presisi tangan mereka adalah pusat dari keahlian teknis tersebut.
 
-Di ranah seni pertunjukan, aktor fisik dan pemain pantomim mengeksploitasi kontrol otot untuk mendefinisikan objek yang wujudnya sama sekali tidak ada di panggung. Sementara di sektor industri, teknisi mesin senior kerap mampu melacak sumber kerusakan komponen hanya dari merasakan pola getaran atau menyentuh poros mesin yang berputar tidak seimbang.
+Di ranah seni pertunjukan, aktor fisik dan pemain pantomim mengeksploitasi kontrol otot untuk mendefinisikan objek yang wujudnya sama sekali tidak ada di panggung. Sementara di sektor industri, teknisi mesin senior kerap mampu melacak sumber kerusakan komponen hanya dari merasakan pola getaran atau menyentuh poros mesin yang berputar tidak seimbang. Jangan meniru cara ini, karena poros yang sedang berputar bisa menarik jari, lengan baju, atau rambut. Matikan mesin dulu sebelum menyentuh bagiannya.
 
 ## Mengembangkan Kecerdasan Kinestetik
 

@@ -63,7 +63,7 @@ Ada kalanya penolakan yang sudah jelas tetap tidak dihormati. Cupach dan Spitzbe
 
 Dalam penelitian itu, perempuan menilai perilaku semacam ini lebih mengganggu dan mengancam dibanding laki-laki.
 
-Kalau orang itu terus mendesak setelah kamu bilang tidak, bersikap lebih tegas itu wajar, sesuai saran panduan Verywell Mind yang tadi disebut. Kamu juga boleh memblokirnya di berbagai platform bila perlu.
+Kalau orang itu terus mendesak setelah kamu bilang tidak, bersikap lebih tegas itu wajar, sesuai saran panduan Verywell Mind yang tadi disebut. Kamu juga boleh memblokirnya di berbagai platform bila perlu. Kalau ia mengancam, menguntit, atau membuatmu takut, kamu tidak perlu menghadapinya sendiri. Simpan buktinya, ceritakan kepada orang yang kamu percaya, dan laporkan kepada pihak berwajib.
 
 ### Kesimpulan Bab
 
