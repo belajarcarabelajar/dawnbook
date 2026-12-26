@@ -59,7 +59,7 @@ Ini adalah bagian terpenting. Saat skenario buruk terjadi dalam pikiran kamu, ta
 
 ### 4\. Buat Rencana Cadangan Mental
 
-Jika kamu membayangkan ban bocor di tengah jalan tol, bayangkan kamu keluar dari mobil dengan tenang, menghubungi bantuan, dan menggunakan waktu menunggu untuk membaca buku atau mendengarkan podcast bermanfaat, alih-alih memukul kemudi dengan marah.
+Jika kamu membayangkan ban bocor di tengah jalan tol, bayangkan kamu keluar dari mobil dengan tenang, menghubungi bantuan, dan menggunakan waktu menunggu untuk membaca buku atau mendengarkan podcast bermanfaat, alih-alih memukul kemudi dengan marah. Kalau ini benar-benar terjadi, menepilah ke bahu jalan, nyalakan lampu hazard, lalu keluar lewat sisi yang jauh dari lalu lintas dan tunggu di balik pagar pembatas. Membaca atau mendengarkan sesuatu baru boleh dilakukan di tempat aman itu, dan jangan lengah.
 
 Keempat langkah tersebut bisa kamu jalankan berurutan mengikuti alur di bawah.
 

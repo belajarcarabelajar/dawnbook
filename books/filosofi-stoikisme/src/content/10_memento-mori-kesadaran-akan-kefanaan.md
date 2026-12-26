@@ -69,6 +69,8 @@ Untuk mengintegrasikan konsep ini, Stoikisme menyarankan latihan rutin:
 2. **Malam Hari:** Saat akan tidur, ucapkan *"Aku telah hidup, dan aku telah menyelesaikan perjalanan yang diberikan takdir kepadaku."* (Seneca mengutip kalimat ini dari Vergilius dalam Surat 12). Jika kamu bangun besok pagi, itu adalah bonus.
 3. **Interaksi Sosial:** Saat berpisah dengan orang yang dicintai, sadarilah dalam hati bahwa ini *bisa jadi* pertemuan terakhir. Kesadaran ini akan menghilangkan keinginan untuk bertengkar dan meningkatkan rasa kasih sayang.
 
+Kalau latihan ini membuatmu makin cemas atau sedih, hentikan dulu dan ceritakan kepada orang yang kamu percaya, psikolog, atau dokter. Kalau muncul pikiran untuk mengakhiri hidup, jangan sendirian dan segera ke IGD rumah sakit terdekat.
+
 ## 6\. Manfaat Psikologis
 
 Banyak orang menghindari topik kematian karena **Death Anxiety** (Kecemasan akan Kematian). Ironisnya, Stoikisme mengajarkan bahwa kecemasan muncul karena kita mencoba memegang teguh sesuatu yang tidak bisa kita kendalikan (durasi hidup).

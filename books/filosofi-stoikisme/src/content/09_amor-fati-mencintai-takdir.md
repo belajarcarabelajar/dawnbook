@@ -42,6 +42,8 @@ $$
 
 Jika $\text{Perlawanan} = 0$ (melalui Amor Fati), maka berapa pun besarnya $\text{Kejadian}$ yang menimpa, $\text{Penderitaan}$ akan tetap nol. Sebaliknya, semakin besar kita melawan kenyataan, semakin besar rasa sakit yang kita rasakan.
 
+Menerima berarti mengakui apa yang sudah terjadi, dan kamu boleh menghentikan hal buruk yang masih berlangsung. Kalau ada yang menyakiti atau mengancammu, carilah tempat aman dan mintalah bantuan, dan kalau kamu sakit, tetaplah berobat.
+
 ## Membalikkan Perspektif
 
 Bagaimana cara menerapkan Amor Fati dalam keseharian? Gunakan teknik **"Reverse the Perspective"** (Membalikkan Perspektif).

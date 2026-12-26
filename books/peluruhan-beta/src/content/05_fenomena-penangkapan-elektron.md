@@ -61,7 +61,7 @@ Proses perpindahan elektron ini menghasilkan dua fenomena deteksi yang sangat pe
 
 Fenomena ini juga terpakai dalam sains dan dunia medis, seperti pada dua contoh berikut:
 
-- **Diagnostik Medis (Isotop Iodium-123):** Isotop ${}^{123}\text{I}$ meluruh melalui penangkapan elektron menjadi ${}^{123}\text{Te}$. Proses ini memancarkan Sinar-X dan sinar gamma yang berguna dalam pemindaian kelenjar tiroid tanpa memberikan dosis radiasi partikel (beta) yang merusak jaringan tubuh pasien.
+- **Diagnostik Medis (Isotop Iodium-123):** Isotop ${}^{123}\text{I}$ meluruh melalui penangkapan elektron menjadi ${}^{123}\text{Te}$. Proses ini memancarkan Sinar-X dan sinar gamma yang berguna dalam pemindaian kelenjar tiroid tanpa memberikan dosis radiasi partikel (beta) yang merusak jaringan tubuh pasien. Pemindaian ini tetap memberi dosis radiasi, jadi beri tahu dokter sebelum pemeriksaan kalau kamu hamil, mungkin hamil, atau sedang menyusui.
 
   **Persamaan:**
   <div>

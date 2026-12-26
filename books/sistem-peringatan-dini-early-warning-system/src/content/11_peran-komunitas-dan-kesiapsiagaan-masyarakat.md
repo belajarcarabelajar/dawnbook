@@ -28,7 +28,7 @@ Ketiga model saling melengkapi. Destana bergerak di tata kelola, Sibat di relawa
 
 ### Kearifan Lokal sebagai Penguat Peringatan
 
-Teknologi modern optimal bila selaras dengan pengetahuan lokal. Contoh paling terdokumentasi adalah ***smong*** dari Pulau Simeulue, Aceh. Kosakata smong merangkum gempa kuat, surut mendadak, dan dentuman yang diikuti perintah lari ke bukit. Pengetahuan yang ditransmisikan melalui *nandong* menyelamatkan ribuan jiwa pada tsunami 2004, sementara wilayah tanpa narasi serupa mengalami korban lebih besar.
+Teknologi modern optimal bila selaras dengan pengetahuan lokal. Contoh paling terdokumentasi adalah ***smong*** dari Pulau Simeulue, Aceh. Kosakata smong merangkum gempa kuat, surut mendadak, dan dentuman yang diikuti perintah lari ke bukit. Pengetahuan yang ditransmisikan melalui *nandong* menyelamatkan ribuan jiwa pada tsunami 2004, sementara wilayah tanpa narasi serupa mengalami korban lebih besar. Kalau kamu berada di pantai, jangan menunggu ketiga tanda itu muncul semuanya, karena laut tidak selalu surut sebelum tsunami datang. Gempa yang kuat atau lama saja sudah cukup menjadi alasan untuk segera lari ke tempat tinggi.
 
 Di Jawa, **kentongan** menunjukkan adaptasi alat sederhana menjadi kode peringatan. Pola pukulan membedakan jenis ancaman dan tingkat urgensi, misalnya pukulan *titir* berulang untuk banjir atau pukulan cepat bertalu untuk kebakaran. Kentongan berada di pos ronda dan masjid sehingga jangkauannya merata dan tidak bergantung pada listrik atau sinyal seluler. Ketika kentongan dipadukan dengan pengeras suara dan grup WhatsApp warga, redundansi saluran justru meningkatkan kepercayaan.
 
