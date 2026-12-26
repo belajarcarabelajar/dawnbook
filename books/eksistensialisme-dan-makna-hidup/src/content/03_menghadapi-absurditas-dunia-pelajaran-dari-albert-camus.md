@@ -46,6 +46,8 @@ Ketika seseorang menyadari bahwa hidup ini absurd, Camus berpendapat ada tiga ja
 
 Seseorang memutuskan bahwa hidup tidak layak dijalani karena tidak memiliki makna. Camus menolak ini. Baginya, bunuh diri adalah kekalahan total dalam menghadapi absurditas.
 
+Kalau pikiran seperti ini pernah datang kepadamu, kamu tidak harus menanggungnya sendirian. Ceritakan kepada orang terdekat, psikolog, atau dokter, atau hubungi layanan krisis Healing119.id dari Kementerian Kesehatan, dan dalam keadaan darurat segera datangi IGD rumah sakit terdekat.
+
 ### B. Bunuh Diri Filosofis (Philosophical Suicide)
 
 Ini adalah kondisi ketika seseorang mencoba "melarikan diri" dari absurditas dengan melakukan **Loncatan Keyakinan (Leap of Faith)**. Mereka memaksakan adanya makna melalui dogma agama atau ideologi optimisme buta tanpa bukti. Camus menyebutnya "bunuh diri" karena orang tersebut berhenti menggunakan akal sehatnya untuk menghadapi kenyataan pahit dunia.
