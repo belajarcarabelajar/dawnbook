@@ -1,0 +1,1457 @@
+{
+  "book": "sistem-pengendalian-topik-dalam-wacana-pedagogi-di-sekolah-dasar",
+  "chapters": {
+    "content/01_konsep-dasar-dan-wacana-pedagogi.html": [
+      {
+        "question": "Seorang peneliti hanya merekam suara di kelas. Bahan mana yang termasuk wacana pedagogi, tetapi luput dari rekamannya?",
+        "options": [
+          "Petunjuk lisan guru sebelum siswa mengerjakan soal latihan",
+          "Catatan di agenda guru tentang jadwal piket minggu depan",
+          "Komentar guru di buku tugas yang dibalas siswa dengan tulisan",
+          "Daftar belanja yang ditulis siswa di halaman belakang bukunya"
+        ],
+        "answer_index": 2,
+        "explanation": "Wacana pedagogi mencakup interaksi lisan dan tulis antara guru dan siswa untuk mencapai tujuan belajar, jadi balasan tertulis di buku tugas ikut terhitung. Catatan jadwal piket dan daftar belanja juga tertulis, tetapi keduanya tidak memuat interaksi guru dan siswa untuk tujuan belajar.",
+        "evidence_quote": "Wacana pedagogi adalah seluruh rangkaian interaksi kebahasaan (lisan maupun tulis) yang berlangsung dalam konteks pendidikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru bertanya tentang akar. Dua siswa menyahut bersamaan, 'Menyerap air, Bu!' dan 'Akar itu kotor, Bu!' Guru berkata, 'Menyerap air, bagus,' lalu melanjutkan. Aspek pengendalian topik apa yang paling tampak pada ucapan guru itu?",
+        "options": [
+          "Pengalihan dan transisi",
+          "Inisiasi topik",
+          "Penyeleksian respons",
+          "Pengarahan alur"
+        ],
+        "answer_index": 2,
+        "explanation": "Guru memilih satu tanggapan untuk dikuatkan dan melewatkan yang lain, dan itulah penyeleksian respons. Pengarahan alur lebih tepat untuk pertanyaan dan penjelasan yang menjaga fokus siswa.",
+        "evidence_quote": "Keputusan untuk menerima, menguatkan, atau mengabaikan tanggapan yang diberikan oleh siswa.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pengamat memotong rekaman satu sesi belajar menjadi tiga bagian, yaitu pembukaan, materi inti, dan penutup. Setiap potongan itu berada di tingkat wacana apa?",
+        "options": [
+          "Transaksi",
+          "Gerakan",
+          "Pertukaran",
+          "Pelajaran"
+        ],
+        "answer_index": 0,
+        "explanation": "Transaksi adalah tahapan atau episode di dalam sesi, misalnya pembukaan atau penutup. Pelajaran menunjuk pada keseluruhan sesi, jadi tingkatnya satu di atas potongan-potongan tadi.",
+        "evidence_quote": "Tahapan atau episode pembelajaran tertentu (misalnya: kegiatan pembukaan, penyampaian materi utama, atau penutup).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru berkata, 'Baiklah, sebutkan tiga alat musik pukul.' Di tingkat mana kata 'Baiklah' dan ujaran itu secara utuh berada dalam hierarki wacana?",
+        "options": [
+          "'Baiklah' adalah gerakan, ujaran utuhnya transaksi",
+          "'Baiklah' adalah gerakan, ujaran utuhnya tindak",
+          "'Baiklah' adalah tindak, ujaran utuhnya gerakan",
+          "'Baiklah' adalah tindak, ujaran utuhnya pertukaran"
+        ],
+        "answer_index": 2,
+        "explanation": "Penanda transisi seperti 'Baiklah' termasuk tindak, unit terkecil. Memberi instruksi adalah tindakan komunikatif tunggal seorang pembicara, jadi disebut gerakan. Untuk menjadi pertukaran, perlu ada interaksi dengan siswa.",
+        "evidence_quote": "Tindakan komunikatif tunggal yang dilakukan oleh pembicara (misalnya: mengajukan pertanyaan, memberikan jawaban, atau memberi instruksi).",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Obrolan di sebuah kelas bergerak dari laut, ke ikan, lalu ke nelayan, dengan batas yang jelas di setiap perpindahan. Bagaimana keteraturan seperti itu terbentuk di kelas?",
+        "options": [
+          "Guru dan siswa bergantian mengusulkan topik yang berikutnya",
+          "Ada mekanisme yang menetapkan kapan topik dibuka dan ditutup",
+          "Siswa mengikuti urutan topik yang sudah mereka hafal dari buku",
+          "Topik yang berdekatan mengalir sendiri dari percakapan siswa"
+        ],
+        "answer_index": 1,
+        "explanation": "Topik di kelas tidak berkembang secara acak. Sistem pengendalian topik menentukan kapan bahasan dimulai, ke mana fokus diarahkan, dan kapan diakhiri. Usulan yang bergantian kurang cocok, karena pada praktiknya guru memegang posisi sentral.",
+        "evidence_quote": "menentukan kapan suatu pokok bahasan dimulai, di mana fokus diarahkan, serta kapan topik tersebut harus diakhiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru berkata, 'Jadi, begitulah cara kerja kincir air.' Ia diam sebentar, lalu melanjutkan, 'Nah, kalau kincir angin?' Apa kerja kata 'Jadi' dan 'Nah' di sini?",
+        "options": [
+          "Menunjuk penjawab soal kincir air, lalu menunjuk penjawab soal kincir angin",
+          "Menilai pemahaman soal kincir air, lalu menilai pemahaman soal kincir angin",
+          "Menguatkan jawaban soal kincir air, lalu meminta jawaban soal kincir angin",
+          "Menyudahi bahasan kincir air, lalu memulai bahasan kincir angin"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemarkah transisi seperti 'Jadi' dan 'Nah' dipakai guru untuk mengunci topik lama dan membuka topik baru. Menunjuk penjawab adalah kerja kata sapaan, dan di sini tidak ada siswa yang disapa.",
+        "evidence_quote": "digunakan guru sebagai pemarkah untuk mengunci topik lama dan membuka topik baru dalam transaksi wacana.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa: 'Apel jatuh karena gravitasi.' Guru: 'Betul, gravitasi. Nah, bagaimana dengan bola yang dilempar ke atas?' Mekanisme pengendalian topik apa saja yang muncul berurutan dalam ucapan guru itu?",
+        "options": [
+          "Penguatan respons, pemarkah transisi, pertanyaan",
+          "Kata sapaan, pemarkah transisi, pertanyaan",
+          "Pertanyaan, pemarkah transisi, penguatan respons",
+          "Penguatan respons, kata sapaan, pertanyaan"
+        ],
+        "answer_index": 0,
+        "explanation": "'Betul, gravitasi' mengesahkan jawaban siswa, 'Nah' menandai perpindahan, lalu pertanyaan mengarahkan apa yang dipikirkan berikutnya. Kata sapaan tidak muncul karena tidak ada siswa atau kelompok yang dipanggil.",
+        "evidence_quote": "Guru mengendalikan topik melalui pertanyaan, kata sapaan, pemarkah transisi, pengabaian respons, dan penguatan respons.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah kelas, siswa menjawab cepat dan tertib setiap kali guru bertanya. Simpulan mana yang paling aman ditarik dari pengamatan itu saja?",
+        "options": [
+          "Siswa dan guru sudah berbagi kendali atas topik pelajaran",
+          "Siswa sudah memahami materi pelajaran itu secara mendalam",
+          "Siswa sedang membangun pengetahuan bersama teman-temannya",
+          "Siswa sudah terbiasa mengikuti aturan bicara yang dibuat guru"
+        ],
+        "answer_index": 3,
+        "explanation": "Kepatuhan mengikuti alur pertanyaan tidak selalu menandakan pemahaman yang mendalam. Bisa jadi siswa hanya lancar bermain dalam aturan yang dikendalikan guru. Membangun pengetahuan bersama adalah ciri wacana dialogis, yang belum terlihat dari jawaban cepat saja.",
+        "evidence_quote": "hal tersebut hanya menunjukkan bahwa siswa telah terbiasa bermain dalam aturan wacana yang sepenuhnya dikendalikan oleh guru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah kelas, setiap jawaban siswa langsung dinilai guru, lalu guru bertanya lagi. Guru ingin polanya lebih dialogis. Perubahan mana yang paling mengubah pola pertukaran itu?",
+        "options": [
+          "Guru memuji setiap jawaban supaya siswa lebih bersemangat",
+          "Siswa menanggapi jawaban temannya sebelum guru berbicara",
+          "Guru menambah jumlah pertanyaan dalam satu sesi belajar",
+          "Guru menunjuk siswa yang lebih beragam untuk menjawab"
+        ],
+        "answer_index": 1,
+        "explanation": "Wacana dialogis mengembangkan diskusi multiarah antarsiswa, jadi giliran tidak terus kembali ke guru. Pujian dan penunjukan yang lebih merata tetap memakai urutan inisiasi, respons, lalu evaluasi oleh guru.",
+        "evidence_quote": "Mengembangkan diskusi multiarah antarsiswa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru bertanya, 'Apa yang turun saat hujan?' dan menunggu jawaban 'air'. Seorang siswa menjawab, 'Pelangi!' Tanggapan mana yang mencerminkan wacana dialogis?",
+        "options": [
+          "'Pelangi nanti saja, ya. Sekarang kita selesaikan soal air'",
+          "'Pelangi? Menurut kalian, apa hubungannya dengan hujan?'",
+          "'Bagus, kamu sudah berani. Siapa yang bisa membetulkan?'",
+          "'Pelangi memang indah, tetapi yang Ibu cari jawabannya air'"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam wacana dialogis, jawaban tak terduga dijadikan bahan eksplorasi bersama. Tanggapan yang memuji keberanian terdengar ramah, tetapi isinya tetap memperlakukan jawaban di luar kunci sebagai kesalahan.",
+        "evidence_quote": "Jawaban tak terduga dijadikan bahan eksplorasi bersama.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_pendahuluan-dan-latar-belakang-penelitian.html": [
+      {
+        "question": "Sebuah sekolah menilai mutu mengajar dari nilai tes, kelengkapan media, dan kesesuaian bahan ajar. Hasilnya bagus, tetapi satu dimensi mendasar yang kerap terlewat dalam kajian pendidikan belum tersentuh. Apa itu?",
+        "options": [
+          "Kecocokan metode mengajar dengan isi kurikulum",
+          "Kemampuan guru memakai media digital di kelas",
+          "Kerapian guru menyusun rencana dan laporan belajar",
+          "Cara guru dan siswa saling bertutur setiap hari"
+        ],
+        "answer_index": 3,
+        "explanation": "Kajian wacana kelas mengisi hal yang kerap terlewat, yaitu wujud belajar-mengajar dalam tindak tutur sehari-hari. Metode, kurikulum, dan media justru sudah mendominasi kajian akademis.",
+        "evidence_quote": "cara proses belajar-mengajar tersebut sesungguhnya mewujud dalam tindak tutur sehari-hari di dalam kelas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru hendak melatih siswa bercakap-cakap dan langsung memilih metode bermain peran. Kalau mengikuti McCarthy, langkah apa yang ia lewati?",
+        "options": [
+          "Mengukur kemampuan awal siswa lewat tes berbicara",
+          "Menyiapkan media yang menampilkan contoh percakapan",
+          "Mencermati ragam tuturan yang dipakai dalam interaksi",
+          "Menyusun kriteria penilaian untuk penampilan siswa"
+        ],
+        "answer_index": 2,
+        "explanation": "McCarthy menekankan pentingnya memahami cara bahasa bekerja sebelum merancang materi. Karena itu, ragam tuturan dicermati lebih dulu, baru strategi dipilih. Tes, media, dan kriteria nilai tidak ia sebut sebagai landasan awal.",
+        "evidence_quote": "Pendidik perlu mencermati ragam tuturan yang digunakan dalam interaksi sebelum memilih strategi pembelajaran yang tepat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru: 'Apa bunyi hewan sapi?' Siswa: 'Moo!' Guru: 'Iya, pintar.' Dalam kerangka Sinclair dan Coulthard, percakapan ini terdiri atas apa?",
+        "options": [
+          "Satu pertukaran dengan tiga langkah",
+          "Satu pertukaran dengan dua langkah",
+          "Tiga pertukaran dengan satu langkah",
+          "Tiga transaksi dengan satu pertukaran"
+        ],
+        "answer_index": 0,
+        "explanation": "Tanya, jawab, dan balasan guru membentuk satu pertukaran berpola IRF. Setiap kontribusi penutur di dalamnya dihitung satu langkah, jadi jumlahnya tiga. Balasan 'Iya, pintar' ikut dihitung karena menjadi umpan baliknya.",
+        "evidence_quote": "Kontribusi tunggal seorang penutur dalam satu pertukaran.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru berkata, 'Hari ini ceritanya bebas, boleh tentang apa saja. Kamu dulu, dua kalimat, lalu teman di sebelahmu.' Kendali apa yang ia pegang dan apa yang ia longgarkan?",
+        "options": [
+          "Melonggarkan giliran bicara, juga melonggarkan pilihan topik",
+          "Memegang giliran bicara, melonggarkan pilihan topik",
+          "Memegang giliran bicara, juga memegang pilihan topik",
+          "Memegang pilihan topik, melonggarkan giliran bicara"
+        ],
+        "answer_index": 1,
+        "explanation": "Menentukan siapa yang bicara, kapan, dan berapa lama termasuk wewenang atas giliran bertutur. Pengendalian topik adalah hal lain, dan di sini siswa bebas memilih isi ceritanya.",
+        "evidence_quote": "Guru memiliki wewenang penuh untuk menentukan siapa yang boleh berbicara, kapan boleh berbicara, dan berapa lama tuturan berlangsung.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Guru: 'Berapa tujuh kali delapan?' Siswa: 'Lima puluh enam. Bu, ditulis di buku atau di lembar?' Hak bertanya seperti apa yang tampak dari percakapan ini?",
+        "options": [
+          "Guru bertanya untuk memberi giliran, siswa menilai soalnya",
+          "Guru bertanya untuk menguji, siswa bertanya soal instruksi",
+          "Guru bertanya untuk mencari informasi, siswa membuka topik",
+          "Guru bertanya untuk memancing diskusi, siswa menyanggahnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pertanyaan guru biasanya menguji, karena yang dinilai adalah jawaban siswa. Pertanyaan siswa sebatas klarifikasi cara mengerjakan, jadi topik pelajaran tetap di tangan guru.",
+        "evidence_quote": "Pertanyaan guru biasanya bersifat menguji (*evaluative questions*), sedangkan pertanyaan siswa terbatas pada klarifikasi instruksi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di kelas konvensional, guru berbicara rata-rata 70 sampai 80 persen dari waktu kelas. Dalam sesi 2 x 35 menit, kira-kira berapa menit yang tersisa di luar tuturan guru?",
+        "options": [
+          "Sekitar 7 sampai 11 menit",
+          "Sekitar 14 sampai 21 menit",
+          "Sekitar 20 sampai 30 menit",
+          "Sekitar 49 sampai 56 menit"
+        ],
+        "answer_index": 1,
+        "explanation": "Sesi itu berlangsung 70 menit, dan sisanya 20 sampai 30 persen, yaitu 14 sampai 21 menit. Angka 49 sampai 56 menit adalah waktu bicara guru. Angka 7 sampai 11 menit muncul kalau yang dihitung baru satu jam pelajaran.",
+        "evidence_quote": "Guru berbicara rata-rata 70-80% dari waktu kelas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru merasa kelasnya terbuka. Dari transkrip pelajarannya, ia menghitung bahwa ia menyela sembilan dari dua belas jawaban siswa. Pembacaan mana yang paling sesuai dengan manfaat analisis wacana kelas?",
+        "options": [
+          "Siswanya mungkin belum siap memberikan jawaban yang panjang",
+          "Pertanyaannya mungkin terlalu sulit untuk tingkat kelas itu",
+          "Kebiasaan tuturnya sendiri mungkin menghambat siswa ikut serta",
+          "Materinya mungkin terlalu padat untuk satu sesi pelajaran"
+        ],
+        "answer_index": 2,
+        "explanation": "Analisis wacana kelas membantu guru menyadari pola tuturannya sendiri yang mungkin menghambat partisipasi siswa. Hitungan itu mencatat apa yang dilakukan guru, sedangkan kesiapan siswa, tingkat kesulitan soal, dan kepadatan materi tidak terlihat dari sana.",
+        "evidence_quote": "Membantu pendidik menyadari pola tuturan mereka sendiri yang mungkin tanpa disadari menghambat partisipasi siswa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru ingin beralih dari kelas konvensional ke kelas interaktif. Pembagian peran mana yang paling sesuai dengan kelas interaktif?",
+        "options": [
+          "Siswa menentukan seluruh topik, guru mengamati tanpa ikut bicara",
+          "Guru menentukan topik, siswa menjawab panjang lalu dinilai guru",
+          "Siswa mengusulkan topik yang relevan, guru memfasilitasi dialognya",
+          "Guru menentukan topik, siswa bergantian membacakan jawabannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Kelas interaktif memberi ruang bagi topik dari siswa dan dialog antarsiswa yang tetap difasilitasi guru. Melepas semua kendali melewatkan peran fasilitator itu. Jawaban yang lebih panjang juga belum mengubah pola IRF kalau ujungnya tetap penilaian guru.",
+        "evidence_quote": "Guru memberi ruang bagi siswa untuk mengajukan topik relevan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa di sebuah kelas hanya menjawab dengan satu-dua kata. Salah satu pertanyaan gurunya, 'Semut itu serangga atau laba-laba?' Pengganti mana yang paling membuka ruang diskusi?",
+        "options": [
+          "'Semut itu termasuk serangga, betul atau keliru?'",
+          "'Apa nama satu serangga lain selain semut?'",
+          "'Berapa pasang kaki yang dimiliki seekor semut?'",
+          "'Bagaimana kamu tahu semut itu termasuk serangga?'"
+        ],
+        "answer_index": 3,
+        "explanation": "Analisis wacana kelas memberi petunjuk untuk menyusun pertanyaan yang membuka diskusi. Meminta siswa menjelaskan cara ia tahu memberi ruang itu. Pertanyaan tentang jumlah kaki atau contoh lain masih selesai dengan satu-dua kata.",
+        "evidence_quote": "menyusun pertanyaan yang membuka ruang diskusi daripada pertanyaan tertutup yang tidak memberi ruang bagi inisiatif siswa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru menilai dialog contoh dalam buku teks dengan kacamata analisis wacana kelas. Pertanyaan apa yang paling pas ia ajukan?",
+        "options": [
+          "Apakah dialognya wajar dan menuntun siswa aktif berbahasa?",
+          "Apakah dialognya cukup pendek untuk dihafal lalu dipentaskan?",
+          "Apakah dialognya memuat semua istilah penting dalam bab itu?",
+          "Apakah dialognya memakai kalimat baku dari awal sampai akhir?"
+        ],
+        "answer_index": 0,
+        "explanation": "Manfaat analisis ini bagi penilaian buku adalah memastikan contoh dialog dan instruksinya mencerminkan komunikasi autentik yang membimbing siswa berbahasa aktif. Kelengkapan istilah, kemudahan dihafal, dan bentuk baku belum menjawab soal itu.",
+        "evidence_quote": "Memastikan bahwa contoh dialog dan instruksi dalam buku teks mencerminkan komunikasi autentik yang membimbing siswa berbahasa aktif.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_metodologi-penelitian-dan-pengumpulan-data.html": [
+      {
+        "question": "Sebelum merekam, seorang peneliti yang meniru rancangan Marliana meminta guru bertanya lebih sering dari biasanya supaya datanya banyak. Apa akibatnya bagi rancangan itu?",
+        "options": [
+          "Fokusnya bergeser ke kemampuan menjawab siswa",
+          "Kelas tidak lagi diamati sebagaimana adanya",
+          "Jumlah kasusnya terlalu besar untuk studi kasus",
+          "Tuturan guru tidak lagi bisa ditranskripsikan"
+        ],
+        "answer_index": 1,
+        "explanation": "Penelitian ini mengamati praktik wacana pada latar alamiah, tanpa memanipulasi situasi kelas. Begitu guru diminta mengubah kebiasaannya, pola yang terekam menjadi buatan. Tuturannya sendiri tetap bisa direkam dan ditranskripsikan.",
+        "evidence_quote": "dapat diamati, direkam, serta dianalisis tanpa memanipulasi situasi kelas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pertanyaan penelitian mana yang cocok dijawab dengan pendekatan kualitatif deskriptif berbasis studi kasus seperti milik Marliana?",
+        "options": [
+          "Seperti apa pola guru mengarahkan pembicaraan di kelas?",
+          "Metode bertanya mana yang paling cepat menuntaskan materi?",
+          "Apakah pujian guru menaikkan nilai tes dibanding tanpa pujian?",
+          "Berapa persen guru SD se-Indonesia yang memakai kata 'nah'?"
+        ],
+        "answer_index": 0,
+        "explanation": "Pendekatan deskriptif membantu menggambarkan pola tuturan secara rinci. Membandingkan kelas dengan dan tanpa pujian membutuhkan variabel buatan, padahal penelitian ini tidak memakainya. Persentase nasional juga tidak bisa dibaca dari tiga sekolah di Bogor Timur.",
+        "evidence_quote": "Pendekatan deskriptif membantu menggambarkan pola tuturan tersebut secara rinci dan terstruktur.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti punya empat potongan catatan kelas. Potongan mana yang paling langsung menyentuh fokus utama penelitian Marliana?",
+        "options": [
+          "Siswa membaca puisi dengan intonasi yang kurang tepat",
+          "Guru memberi nilai delapan puluh untuk puisi karya siswa",
+          "Siswa keliru menyebut jumlah baris dalam satu bait pantun",
+          "Guru berkata, 'Cukup soal pantun, kita pindah ke puisi'"
+        ],
+        "answer_index": 3,
+        "explanation": "Fokusnya adalah cara guru memulai, mengarahkan, mengalihkan, atau menutup topik. Ucapan guru itu menutup satu topik dan membuka topik lain. Potongan lain bercerita tentang hasil atau kemampuan siswa.",
+        "evidence_quote": "yaitu bagaimana guru memulai, mengarahkan, mengalihkan, atau menutup topik pembicaraan di dalam kelas.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Ketiga guru yang diteliti sudah mengajar lebih dari lima tahun. Apa arti pengalaman itu bagi pembacaan data penelitian?",
+        "options": [
+          "Penguasaan materi mereka diduga sudah setara",
+          "Pola komunikasi mereka diduga lebih dialogis",
+          "Pola komunikasi mereka diduga sudah relatif stabil",
+          "Siswa mereka diduga lebih berani membuka topik"
+        ],
+        "answer_index": 2,
+        "explanation": "Pengalaman di atas lima tahun mengisyaratkan bahwa pola bicara yang terekam adalah praktik yang sudah terbentuk. Stabil tidak sama dengan dialogis, sebab pola yang mapan bisa saja didominasi guru.",
+        "evidence_quote": "merupakan bentuk praktik pedagogi yang telah terbentuk relatif stabil.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu ingin memakai rancangan Marliana di kelas 1 SD. Kalau melihat alasan di balik usia siswa yang diteliti, hal apa yang perlu ia pikirkan ulang?",
+        "options": [
+          "Kebiasaan siswa mencatat penjelasan guru di buku",
+          "Kesiapan bahasa siswa untuk menanggapi dan berdiskusi",
+          "Kesediaan siswa untuk direkam selama jam pelajaran",
+          "Keseragaman nilai siswa pada pelajaran bahasa"
+        ],
+        "answer_index": 1,
+        "explanation": "Siswa berusia 10 sampai 12 tahun dipandang sudah punya pemahaman bahasa yang matang untuk merespons, bertanya, dan ikut berdiskusi. Pada siswa yang jauh lebih muda, anggapan itu perlu ditimbang lagi.",
+        "evidence_quote": "anak-anak sudah memiliki pemahaman berbahasa yang matang untuk merespons instruksi guru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di transkrip, guru hanya tertulis berkata 'Iya'. Seorang peneliti membacanya sebagai pujian, yang lain membacanya sebagai tanda ragu. Ke mana sebaiknya mereka kembali?",
+        "options": [
+          "Ke rekaman, untuk mendengar nada dan jedanya",
+          "Ke catatan lapangan, untuk membaca tulisan di papan",
+          "Ke transkrip, untuk menghitung giliran bicaranya",
+          "Ke kerangka teori, untuk mencari arti kata itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Rekaman mendokumentasikan artikulasi, jeda, dan nada suara, dan hal-hal itulah yang membedakan dua tafsiran tadi. Jumlah giliran di transkrip tidak memberi tahu bagaimana kata itu diucapkan.",
+        "evidence_quote": "Rekaman ini berfungsi mendokumentasikan seluruh percakapan, artikulasi tuturan, jeda bicara, serta nada suara yang muncul selama interaksi kelas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru: 'Sudah jelas?' Alat perekam suara hanya menangkap hening, padahal beberapa siswa menggeleng. Bagian mana dari pengumpulan data yang disiapkan untuk menangkap hal seperti ini?",
+        "options": [
+          "Catatan pengamatan peneliti di kelas",
+          "Analisis bentuk kalimat tanya guru",
+          "Pemutaran ulang rekaman suara kelas",
+          "Pengodean giliran bicara di transkrip"
+        ],
+        "answer_index": 0,
+        "explanation": "Teknik catat dipakai untuk konteks nonverbal yang tidak sepenuhnya tertangkap alat perekam, termasuk reaksi fisik siswa. Memutar ulang rekaman suara tetap hanya memperdengarkan hening, dan pengodean bekerja pada tuturan yang sudah menjadi teks.",
+        "evidence_quote": "Peneliti mencatat konteks nonverbal yang tidak sepenuhnya tertangkap oleh alat perekam",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam satu transkrip, guru mengucapkan 'Iya, terus?' sebanyak enam kali. Dua peneliti ingin memastikan mereka sedang membahas ucapan yang sama. Apa yang paling membantu?",
+        "options": [
+          "Label jenis kalimat pada tiap tuturan",
+          "Keterangan nama sekolah pada tiap teks",
+          "Nomor unik pada tiap baris tuturan",
+          "Nama penutur pada tiap baris tuturan"
+        ],
+        "answer_index": 2,
+        "explanation": "Nomor urut yang unik membuat setiap baris bisa dirujuk dengan tepat saat verifikasi dan analisis. Nama penutur dan jenis kalimat tidak membedakan keenam ucapan tadi, karena semuanya kalimat tanya dari guru yang sama.",
+        "evidence_quote": "Setiap baris tuturan dalam transkrip diberi nomor urut unik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru berkata, 'Ada yang mau menambahkan?' lalu kelas diam. Apa yang diperiksa peneliti kalau ia bekerja pada dimensi interpretasi praktik wacana?",
+        "options": [
+          "Bagaimana aturan sosial membentuk hubungan guru dan siswa",
+          "Bagaimana kalimat tanya dan kosakata tawaran itu disusun",
+          "Bagaimana nilai budaya di sekolah membuat siswa segan",
+          "Bagaimana siswa menerima dan menanggapi tawaran itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Dimensi ini mengkaji cara wacana diproduksi guru lalu dikonsumsi dan direspons siswa. Bentuk kalimat dan kosakata masuk deskripsi ciri teks. Nilai budaya dan struktur sosial masuk penjelasan praktik sosiobudaya.",
+        "evidence_quote": "Mengkaji bagaimana wacana tersebut diproduksi oleh guru dan dikonsumsi serta direspons oleh siswa dalam ruang kelas.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Marliana membatasi analisisnya pada dua dari tiga dimensi Fairclough. Simpulan mana yang berada di luar batas analisis itu?",
+        "options": [
+          "Guru sering mengawali pertanyaan dengan kata penanda 'nah'",
+          "Guru mengulang pertanyaan yang belum ditanggapi oleh siswa",
+          "Siswa menanggapi sebagian besar pertanyaan dengan satu kata saja",
+          "Siswa jarang menyanggah karena nilai kesopanan di lingkungannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Mengaitkan pola bicara dengan nilai budaya adalah tugas dimensi ketiga, penjelasan praktik sosiobudaya, yang tidak menjadi fokus penelitian ini. Pilihan kata guru dan cara siswa menanggapi masih termasuk dua dimensi pertama.",
+        "evidence_quote": "fokus analisis dibatasi pada dua dimensi pertama, yaitu deskripsi ciri teks dan interpretasi praktik wacana.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/04_hirarki-dan-pengorganisasian-struktur-wacana.html": [
+      {
+        "question": "Kamu memotong satu transaksi tentang daur hidup kupu-kupu menjadi unit yang persis satu tingkat di bawahnya. Potongan seperti apa yang kamu dapat?",
+        "options": [
+          "Satu giliran guru mengajukan pertanyaan tentang ulat",
+          "Seluruh jam tatap muka sejak pembukaan sampai penutupan",
+          "Tanya jawab utuh guru dan siswa tentang makanan ulat",
+          "Satu kalimat pujian guru untuk jawaban seorang siswa"
+        ],
+        "answer_index": 2,
+        "explanation": "Di bawah transaksi ada pertukaran, yaitu interaksi timbal balik antara penutur dan mitra tutur. Satu giliran bertanya baru merupakan gerakan, dan satu kalimat pujian adalah tindak tutur, jadi keduanya terlalu kecil.",
+        "evidence_quote": "Unit dasar interaksi timbal balik antara penutur (biasanya guru) dan mitra tutur (siswa).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru: 'Katak bertelur di mana?' Siswa: 'Di air.' Guru: 'Betul. Kecebong bernapas dengan apa?' Siswa: 'Insang.' Guru: 'Pintar! Sekarang, burung bertelur di mana?' Di titik mana transaksi baru dimulai?",
+        "options": [
+          "Saat guru bertanya tentang kecebong",
+          "Saat siswa menjawab 'Insang'",
+          "Saat guru bertanya tentang burung",
+          "Saat guru memuji dengan kata 'Pintar'"
+        ],
+        "answer_index": 2,
+        "explanation": "Transaksi biasanya ditandai pergeseran topik, dan topiknya baru bergeser ketika pembicaraan pindah dari katak ke burung. Pertanyaan tentang kecebong memang membuka pertukaran baru, tetapi pokok bahasannya masih katak.",
+        "evidence_quote": "Suatu transaksi biasanya ditandai oleh pergeseran topik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah siswa menjawab, guru berkata, 'Ya, tepat. Rajin sekali kamu. Itu namanya metamorfosis.' Bagaimana ucapan guru itu digambarkan dalam hierarki wacana?",
+        "options": [
+          "Satu pertukaran yang tersusun dari beberapa gerakan",
+          "Satu tindak tutur yang tersusun dari beberapa gerakan",
+          "Satu gerakan yang tersusun dari beberapa tindak tutur",
+          "Satu transaksi yang tersusun dari beberapa pertukaran"
+        ],
+        "answer_index": 2,
+        "explanation": "Ucapan itu satu kontribusi guru dalam pertukaran, jadi satu gerakan. Di dalamnya ada tindak menegaskan dan memuji, sebab setiap tingkat dibentuk oleh unit di bawahnya. Pertukaran membutuhkan kontribusi siswa juga.",
+        "evidence_quote": "Setiap tingkatan yang lebih tinggi dibentuk oleh unit-unit di tingkat bawahnya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Guru: 'Siapa tokoh ceritanya?' Siswa: 'Timun Mas.' Guru: 'Iya, gadis yang dikejar raksasa itu.' Temanmu berkata pertukaran ini belum punya langkah komentar karena guru tidak memuji. Apa yang keliru dari alasannya?",
+        "options": [
+          "Ucapan terakhir guru sebetulnya termasuk respons",
+          "Pujian termasuk pemulai, jadi tidak perlu dicari",
+          "Komentar baru muncul di pertukaran yang berikutnya",
+          "Penegasan dan ulasan juga termasuk komentar"
+        ],
+        "answer_index": 3,
+        "explanation": "Langkah komentar dapat berupa ulasan, penegasan, atau pujian terhadap respons siswa. 'Iya' menegaskan jawabannya dan lanjutannya mengulas tokoh itu. Langkah respons adalah milik siswa yang menanggapi pertanyaan guru.",
+        "evidence_quote": "Ulasan, penegasan, atau pujian dari guru terhadap respons siswa sebelum beralih ke pertukaran berikutnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru: 'Petani mencangkul dengan alat apa?' Siswa: 'Cang...' (suara pelan). Guru: 'Alat apa?' Siswa: 'Cangkul.' Guru: 'Ya, cangkul.' Apa peran ucapan 'Alat apa?' dalam pertukaran ini?",
+        "options": [
+          "Komentar yang menilai jawaban siswa keliru",
+          "Pemulai ulang yang meminta jawaban diperjelas",
+          "Pemulai yang membawa kelas ke topik berikutnya",
+          "Respons yang menjawab kebingungan siswa"
+        ],
+        "answer_index": 1,
+        "explanation": "Ketika jawaban kurang terdengar jelas, guru melakukan gerakan pemulai ulang untuk mengarahkan siswa sampai jawabannya jelas. Topiknya tetap alat petani, dan penilaian baru datang pada ucapan 'Ya, cangkul'.",
+        "evidence_quote": "guru langsung melakukan gerakan pemulai ulang untuk mengarahkan siswa hingga memperoleh jawaban yang tepat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru baru selesai menegaskan bahwa bulan mengelilingi bumi. Seorang siswa menyambung, 'Kalau begitu, kenapa bulan kadang kelihatan siang-siang?' Apa yang berbeda dari pola IRF yang biasa?",
+        "options": [
+          "Siswa mengisi posisi pemulai, yang lazimnya didominasi guru",
+          "Siswa mengisi posisi komentar, yang lazimnya untuk menilai",
+          "Siswa mengulang posisi respons karena jawabannya belum lengkap",
+          "Siswa menutup pertukaran sebelum guru sempat menguatkannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Langkah pembuka biasanya dipakai guru untuk mengenalkan topik atau bertanya. Di sini siswalah yang mengajukan pertanyaan baru. Ucapannya tidak menjawab maupun menilai sesuatu, jadi tidak termasuk respons atau komentar.",
+        "evidence_quote": "Langkah pembuka yang didominasi guru untuk mengenalkan topik baru atau mengajukan pertanyaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru ingin siswanya punya ruang mengambil inisiatif, sementara arah pelajaran tetap ia jaga. Kejadian mana yang menandakan ruang itu mulai terpakai?",
+        "options": [
+          "Siswa bergantian membacakan petunjuk tugas di buku",
+          "Siswa maju menulis jawaban saat namanya dipanggil",
+          "Siswa menjawab pertanyaan guru dengan kalimat panjang",
+          "Siswa menyanggah contoh yang disampaikan guru"
+        ],
+        "answer_index": 3,
+        "explanation": "Inisiatif siswa terlihat ketika ia mengemukakan pertanyaan, memberi tanggapan balik, atau menyampaikan sanggahan. Jawaban panjang dan maju ke papan tulis membuat siswa tampak aktif, tetapi keduanya masih memenuhi permintaan guru.",
+        "evidence_quote": "baik dalam mengemukakan pertanyaan, memberikan tanggapan balik, maupun menyampaikan sanggahan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru: 'Apa manfaat hutan?' Siswa: 'Ada kayunya.' Guru: 'Nah, apa lagi?' Siswa: 'Udaranya segar.' Guru: 'Masih ada yang lain?' Apa yang dilakukan dua pertanyaan terakhir guru terhadap arah pembicaraan?",
+        "options": [
+          "Menjaga pembicaraan tetap pada pokok yang sama",
+          "Membuka pokok bahasan baru lewat kata 'nah'",
+          "Menutup pokok bahasan supaya kelas bisa beralih",
+          "Menyerahkan pilihan pokok bahasan kepada siswa"
+        ],
+        "answer_index": 0,
+        "explanation": "Mengendalikan topik bisa berarti menentukan, mempertahankan, atau mengubah arah pembicaraan. Kedua pertanyaan itu masih meminta manfaat hutan, jadi topiknya dipertahankan. Kata 'nah' menandai gerakan baru, sedangkan pokok bahasannya belum berganti.",
+        "evidence_quote": "Sistem pengendalian topik merujuk pada cara para pelaku wacana menentukan, mempertahankan, atau mengubah arah pembicaraan di kelas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru mengucapkan 'Baik, kita mulai membaca' dan kemudian 'Tokoh ini baik kepada temannya'. Kata 'baik' mana yang bekerja sebagai pemarkah wacana, dan mengapa?",
+        "options": [
+          "Pada ajakan membaca, karena memuji kesiapan para siswa",
+          "Pada ajakan membaca, karena menandai awal gerakan baru",
+          "Pada gambaran tokoh, karena menegaskan jawaban siswa",
+          "Pada gambaran tokoh, karena memberi umpan balik positif"
+        ],
+        "answer_index": 1,
+        "explanation": "Pemarkah wacana adalah kata transisi yang menandai awal gerakan baru, jadi yang dilihat adalah kerjanya dalam percakapan. Pada gambaran tokoh, 'baik' menjelaskan sifat. Ajakan membaca juga tidak menanggapi jawaban siapa pun, jadi tidak ada yang sedang dipuji.",
+        "evidence_quote": "Kata-kata transisi yang digunakan guru untuk menandai awal gerakan baru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa menjawab, 'Paus bernapas dengan paru-paru.' Empat guru menanggapi dengan mengulang sesuatu dari percakapan itu. Ulangan mana yang tergolong penguatan respons?",
+        "options": [
+          "'Jadi, paus bernapas dengan apa?'",
+          "'Ya, dengan paru-paru'",
+          "'Dengan apa? Coba lebih keras'",
+          "'Paru-paru atau insang?'"
+        ],
+        "answer_index": 1,
+        "explanation": "Penguatan mengonfirmasi bahwa informasi siswa benar, lewat pujian atau pengulangan jawabannya. Ulangan yang lain mengajukan pertanyaan lagi atau meminta jawaban diperdengarkan ulang, jadi kebenaran jawabannya belum dipastikan.",
+        "evidence_quote": "Pemberian umpan balik positif berupa pujian atau pengulangan jawaban siswa untuk mengonfirmasi kebenaran informasi.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/05_pengendalian-topik-melalui-pertanyaan-guru.html": [
+      {
+        "question": "Seorang guru jarang memerintah atau melarang, ia hanya terus bertanya. Temanmu menyimpulkan bahwa guru itu tidak mengendalikan topik. Bantahan mana yang paling kuat?",
+        "options": [
+          "Pertanyaannya baru mengendalikan kalau jawabannya diberi nilai",
+          "Pertanyaannya menentukan kapan siswa bicara dan tentang apa",
+          "Pertanyaannya mengikuti buku, jadi buku yang memegang kendali",
+          "Pertanyaannya baru mengendalikan kalau dijawab secara serempak"
+        ],
+        "answer_index": 1,
+        "explanation": "Pertanyaan guru menjadi mekanisme pengendalian topik paling dominan karena mengatur giliran bicara siswa dan materi yang dibahas. Kendali itu sudah bekerja sejak pertanyaan diajukan, sebelum ada jawaban atau penilaian.",
+        "evidence_quote": "mekanisme pengendalian topik paling dominan yang menentukan kapan siswa boleh berbicara dan materi apa yang harus dibahas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kelas membahas pasar. Seorang siswa bercerita panjang tentang kucing di kios ibunya. Guru bertanya, 'Kalau orang belanja di pasar, bayarnya pakai apa?' Apa fungsi utama pertanyaan itu?",
+        "options": [
+          "Memberi siswa waktu untuk melengkapi ceritanya sendiri",
+          "Menguatkan cerita siswa dengan bahasa yang lebih baku",
+          "Membelokkan pembicaraan ke bahasan yang dituju guru",
+          "Menguji apakah siswa lain menyimak cerita temannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Pertanyaan guru bisa membuka topik, membelokkan arah pembahasan, atau menguji pemahaman. Di sini isinya meninggalkan cerita kucing dan menggiring kelas ke alat bayar, jadi arah bicaralah yang diubah.",
+        "evidence_quote": "guru kerap melontarkan pertanyaan pada awal gerakan wacana untuk membuka topik baru, membelokkan arah pembahasan, atau menguji pemahaman siswa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru: 'Apa amanat cerita ini?' (hening) Guru: 'Si Kancil boleh menipu, tidak?' (hening) Guru: 'Tidak boleh, ya.' Apa yang dilakukan guru untuk mengatasi keheningan itu?",
+        "options": [
+          "Mengulang pertanyaan, lalu menguatkan jawaban siswa",
+          "Menyederhanakan pertanyaan, lalu menjawabnya sendiri",
+          "Membuka topik baru, lalu mengesahkan ucapan siswa",
+          "Mengajukan pertanyaan terbuka, lalu memancing alasan"
+        ],
+        "answer_index": 1,
+        "explanation": "Pertanyaan kedua memakai bentuk yang lebih mudah untuk hal yang sama, dan akhirnya guru sendiri yang memberi jawabannya. Belum ada siswa yang bicara, jadi tidak ada ucapan yang bisa dikuatkan atau disahkan.",
+        "evidence_quote": "Guru sering kali harus mengulang pertanyaan, menyederhanakan kalimat, atau bahkan menjawab pertanyaannya sendiri karena ruang kelas yang hening.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam data Marliana, 28% pertanyaan guru langsung dijawab siswa dan 31% tidak langsung dijawab. Di Teks 1 angkanya 11% dan 51%. Bagaimana Teks 1 dibandingkan dengan keseluruhan?",
+        "options": [
+          "Kecenderungannya sama, jaraknya jauh lebih lebar",
+          "Kecenderungannya terbalik, jaraknya kurang lebih sama",
+          "Kecenderungannya sama, jaraknya sedikit lebih sempit",
+          "Kecenderungannya terbalik, jaraknya jauh lebih lebar"
+        ],
+        "answer_index": 0,
+        "explanation": "Di keduanya, pertanyaan yang tidak langsung dijawab lebih banyak daripada yang langsung dijawab. Selisihnya 3 poin secara keseluruhan dan 40 poin di Teks 1, jadi satu teks dapat memperlihatkan kecenderungan itu jauh lebih tajam.",
+        "evidence_quote": "pertanyaan guru yang tidak langsung direspons siswa mencapai 51%, sedangkan yang langsung direspons hanya 11%.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru bercerita, 'Kelas saya aktif. Setiap saya bertanya, jawabannya ramai bersahutan. Di sela-selanya mereka tertib menunggu.' Apa yang masih terlihat dari cerita itu?",
+        "options": [
+          "Siswa sudah berbagi kendali topik secara seimbang",
+          "Pertanyaan guru terlalu terbuka untuk ditanggapi siswa",
+          "Suara siswa masih bergantung pada pemicu dari guru",
+          "Guru memberi waktu berpikir yang terlalu panjang"
+        ],
+        "answer_index": 2,
+        "explanation": "Siswa yang baru bersuara ketika ada pertanyaan spesifik dari guru masih memosisikan diri sebagai penerima pasif. Kelas yang ramai menjawab belum tentu berbagi kendali, karena topiknya tetap datang dari guru.",
+        "evidence_quote": "yang baru akan bersuara jika pemicunya adalah pertanyaan spesifik dari guru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada pelajaran alat komunikasi, guru bertanya, 'Apanya yang diangkat?' Siswa menjawab, 'Gagang teleponnya.' Guru langsung bertanya lagi, 'Ditaruh di mana?' Apa yang tampak dari pertanyaan kedua itu?",
+        "options": [
+          "Guru menawari siswa kesempatan memilih langkah yang dibahas",
+          "Guru mengganti istilah siswa dengan bentuk yang lebih baku",
+          "Guru mengulang pertanyaan karena jawaban siswa kurang jelas",
+          "Guru memegang kendali lagi sebelum siswa mengembangkan topik"
+        ],
+        "answer_index": 3,
+        "explanation": "Begitu siswa menjawab, guru menyambung dengan pertanyaan tentang langkah berikutnya, sehingga siswa tidak sempat membawa topik ke arah lain. Isi pertanyaannya baru, jadi guru tidak sedang mengulang.",
+        "evidence_quote": "guru tidak membiarkan siswa mengembangkan topik secara bebas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa: 'Pencet nomernya.' Guru: 'Iya, ditekan nomer teleponnya.' Lalu guru menambahkan, 'Iya, dipencet, iya.' Apa yang dilakukan guru lewat dua ucapan itu?",
+        "options": [
+          "Memberi kata baku, lalu menerima kata siswa",
+          "Menyalahkan kata siswa, lalu memberi kata baku",
+          "Menerima kata siswa, lalu membuka topik baru",
+          "Memberi kata baku, lalu meminta siswa menirukan"
+        ],
+        "answer_index": 0,
+        "explanation": "Guru lebih dulu memakai 'ditekan', kemudian mengesahkan 'dipencet' yang dipakai siswa. Kedua ucapan sama-sama diawali 'iya', jadi jawaban siswa dikuatkan sejak awal dan tidak dianggap keliru.",
+        "evidence_quote": "Mula-mula ia memakai bentuk baku (\"ditekan\"), lalu mengesahkan istilah yang dipakai siswa (\"dipencet\").",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru mengeluh, 'Pertanyaan saya cuma punya satu jawaban pasti, tetapi siswa malah diam.' Apa kaitan antara pertanyaan tertutup yang kaku dan diamnya siswa?",
+        "options": [
+          "Siswa mengira guru meminta pengalaman pribadi mereka",
+          "Siswa merasa jawabannya terlalu panjang untuk disampaikan",
+          "Siswa khawatir jawabannya keliru, jadi memilih diam",
+          "Siswa bingung memilih satu dari banyak jawaban yang mungkin"
+        ],
+        "answer_index": 2,
+        "explanation": "Jika seluruh topik dikendalikan lewat pertanyaan tertutup yang kaku, siswa akan merasa takut salah dan memilih diam. Cerita pengalaman justru diminta oleh pertanyaan terbuka.",
+        "evidence_quote": "siswa akan merasa takut salah dan memilih diam.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru: 'Kenapa kapal bisa mengapung?' Belum sedetik, ia menyambung, 'Ayo, siapa? Kamu? Tidak tahu? Kamu?' Perbaikan mana yang paling mengena pada masalah di percakapan ini?",
+        "options": [
+          "Menunjuk satu siswa dulu sebelum pertanyaan diajukan",
+          "Memuji siswa yang ditunjuk sebelum mereka menjawab",
+          "Memecah pertanyaan itu menjadi rangkaian tanya cepat",
+          "Diam beberapa detik sebelum meminta siswa menjawab"
+        ],
+        "answer_index": 3,
+        "explanation": "Siswa butuh waktu tunggu untuk memproses pertanyaan, dan jeda yang disarankan adalah 3 sampai 5 detik. Rangkaian tanya yang cepat membuat siswa merasa diinterogasi, padahal kesan itulah yang perlu dihindari.",
+        "evidence_quote": "Berikan jeda 3 hingga 5 detik setelah melontarkan pertanyaan sebelum meminta siswa menjawab.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Guru ingin mengganti pertanyaan 'Setelah gagang diangkat, lalu apa?' dengan pertanyaan terbuka tentang topik yang sama. Pilihan mana yang cocok?",
+        "options": [
+          "'Tombol mana yang ditekan setelah nomornya lengkap?'",
+          "'Apa saja tiga langkah pertama saat memakai telepon?'",
+          "'Siapa yang bisa mengulang urutan menelepon dari awal?'",
+          "'Kapan kamu lebih suka menelepon, dan apa alasannya?'"
+        ],
+        "answer_index": 3,
+        "explanation": "Pertanyaan terbuka mendorong siswa menjelaskan alasan atau pengalaman mereka. Meminta tiga langkah sekaligus memang menghasilkan jawaban lebih panjang, tetapi yang diuji tetap hafalan langkah.",
+        "evidence_quote": "Alih-alih bertanya tentang hafalan langkah, dorong siswa menjelaskan alasan atau pengalaman mereka.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_respons-siswa-dan-inisiatif-topik-terbatas.html": [
+      {
+        "question": "Marliana menemukan siswa membuka topik pada Teks 5, 7, dan 9. Temanmu menyimpulkan bahwa siswa dan guru berbagi kendali dengan seimbang. Fakta mana yang paling melemahkan simpulannya?",
+        "options": [
+          "Di luar tiga teks itu, siswa tidak ditemukan membuka topik",
+          "Di luar tiga teks itu, siswa membuka topik tanpa kata sapaan",
+          "Di tiga teks itu, siswa memakai sapaan yang tidak seragam",
+          "Di tiga teks itu, guru mengabaikan setiap pertanyaan siswa"
+        ],
+        "answer_index": 0,
+        "explanation": "Pengendalian topik oleh siswa hanya ditemukan pada tiga teks dari seluruh rekaman yang dianalisis, jadi tingkatnya rendah. Guru juga tidak mengabaikan semuanya, misalnya izin memakai judul yang sama tetap dijawab.",
+        "evidence_quote": "pengendalian topik oleh siswa hanya ditemukan pada Teks 5, Teks 7, dan Teks 9.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru sedang menjelaskan. Seorang siswa menyela, 'Bu, ini nanti dibawa pulang?' Apa yang dicapai siswa dengan menaruh 'Bu' di depan pertanyaannya?",
+        "options": [
+          "Menandai bahwa ia menerima penjelasan guru barusan",
+          "Mengalihkan giliran bicara kepada teman sekelasnya",
+          "Menyela alur guru dengan cara yang ia anggap sopan",
+          "Mengakhiri bahasan guru dan merangkum isi pokoknya"
+        ],
+        "answer_index": 2,
+        "explanation": "Kata sapaan menjadi sarana utama yang dianggap sopan oleh siswa untuk memutus alur wacana guru, sebelum pertanyaan atau gagasan disampaikan. Merangkum lalu beralih adalah kerja penanda seperti 'jadi' yang dipakai guru.",
+        "evidence_quote": "merupakan sarana formal utama yang dianggap sopan oleh siswa untuk memutus alur wacana guru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di kelas drama, guru baru saja menolak permintaan seorang siswa. Siswa lain memanggil, 'Pak, pak, bapak, kelompoknya yang ini?' Bagaimana sapaan yang berulang itu paling tepat dibaca?",
+        "options": [
+          "Sebagai tanda bahwa ia ragu pada pertanyaannya",
+          "Sebagai usaha agar panggilannya tidak terlewat",
+          "Sebagai ajakan agar kelompoknya ikut menjawab",
+          "Sebagai protes atas penolakan yang baru terjadi"
+        ],
+        "answer_index": 1,
+        "explanation": "Siswa sering harus mengulang sapaan supaya didengar atau direspons, misalnya karena perhatian guru terbagi. Penolakan tadi ditujukan kepada siswa lain, dan pertanyaan ini mengenai hal yang berbeda, yaitu kelompok.",
+        "evidence_quote": "pemanggilan berulang ini menunjukkan upaya siswa agar tidak diabaikan oleh guru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat menulis, seorang siswa bertanya, 'Bu, ga usah dihapal bu?' Guru diam. Lima belas menit kemudian guru berkata, 'Ya, kumpulkan!' Bagaimana kata 'Ya' itu sebaiknya dipahami?",
+        "options": [
+          "Mengundang siswa untuk mengulang pertanyaannya yang tadi",
+          "Menjawab pertanyaan tadi setelah guru selesai menimbangnya",
+          "Membuka kegiatan baru, pertanyaan tadi tetap tak terjawab",
+          "Menguatkan siswa karena berani bertanya di tengah tugas"
+        ],
+        "answer_index": 2,
+        "explanation": "Guru beralih ke pengumpulan tugas tanpa membahas pertanyaan siswa. Kata 'ya' di awal ujaran guru dapat membuka topik baru, jadi bentuknya mirip persetujuan, tetapi isinya sudah menyangkut kegiatan lain.",
+        "evidence_quote": "lima belas menit kemudian langsung memerintahkan pengumpulan tugas tanpa membahas pertanyaan siswa.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam satu kegiatan menulis, 'Ibu, ibu, judulnya boleh sama bu?' dijawab guru, sedangkan 'Bu, ga usah dihapal bu?' dibiarkan. Apa yang diperlihatkan kedua nasib pertanyaan itu?",
+        "options": [
+          "Siswa yang bertanya lebih dulu memegang kendali atas topik",
+          "Siswa yang mengulang sapaannya dijamin mendapat jawaban guru",
+          "Siswa yang bertanya soal tugas lebih mungkin didiamkan guru",
+          "Siswa bisa membuka topik, guru yang memutuskan kelanjutannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kedua siswa sama-sama membuka topik dengan sapaan dan bertanya soal tugas, tetapi hanya satu yang ditanggapi. Ini mempertegas posisi guru sebagai pemegang kendali. Satu contoh tidak cukup untuk menjamin bahwa sapaan yang diulang pasti dijawab.",
+        "evidence_quote": "Tidak semua inisiatif topik yang dibuka oleh siswa mendapatkan tanggapan dari guru.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Guru baru menerangkan panjang karangan. Seorang siswa bertanya, 'Bu, harus berapa kalimat?' Guru mendengarnya dan sedang tidak melayani siapa pun, tetapi ia berlalu. Sebab pengabaian mana yang paling cocok?",
+        "options": [
+          "Guru merasa penjelasannya tadi sudah cukup",
+          "Guru terpecah perhatiannya oleh siswa lain",
+          "Guru tidak menangkap suara siswa itu",
+          "Guru menilai pertanyaan itu di luar bahasan"
+        ],
+        "answer_index": 0,
+        "explanation": "Salah satu sebab yang dicatat Marliana adalah anggapan bahwa penjelasan sebelumnya sudah menjawab pertanyaan. Pertanyaan ini menyangkut hal yang baru saja diterangkan, jadi masih dalam bahasan, dan guru pun mendengarnya.",
+        "evidence_quote": "Guru mengasumsikan bahwa penjelasan sebelumnya sudah cukup menjawab pertanyaan tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru berkata, 'Pertanyaan anak itu terlewat karena kelas berisik. Saya tidak sengaja, jadi tidak ada pengaruhnya.' Apa yang perlu dikoreksi dari ucapannya?",
+        "options": [
+          "Pengabaian tak sengaja tetap dapat menurunkan inisiatif siswa",
+          "Pengabaian karena berisik sebetulnya tergolong disengaja",
+          "Pengabaian berpengaruh pada nilai tugas, minatnya tetap utuh",
+          "Pengabaian baru berpengaruh kalau siswa tahu itu disengaja"
+        ],
+        "answer_index": 0,
+        "explanation": "Disengaja atau tidak, pertanyaan yang dibiarkan dapat membuat siswa kurang berminat berinisiatif dan cenderung kembali menjadi pendengar pasif. Bagi siswa, hasilnya sama, yaitu pertanyaannya tidak terjawab.",
+        "evidence_quote": "Pengabaian respons, baik disengaja maupun tidak, dapat menurunkan minat siswa untuk berinisiatif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tengah pelajaran tentang tanaman pangan, kamu mendengar guru memulai kalimat dengan 'Jadi, ...'. Berdasarkan fungsi pemarkah itu, apa yang paling mungkin menyusul?",
+        "options": [
+          "Ajakan untuk memulai kegiatan baru",
+          "Ringkasan dari hal yang baru dibahas",
+          "Perintah untuk membuka buku tulis",
+          "Pertanyaan tentang tanaman berikutnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kata 'jadi' dipakai untuk menyimpulkan informasi sebelum guru beralih. Pertanyaan pembuka topik lebih cocok didahului 'nah', ajakan kegiatan baru dengan 'kalau begitu', dan instruksi tindakan dengan 'baik' atau 'coba'.",
+        "evidence_quote": "Menyimpulkan informasi materi sebelum beralih",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru memandang empat kelompok yang siap tampil, lalu berkata, 'Eh... kelompok dua dulu.' Apa yang ditandai kata 'Eh' di sini?",
+        "options": [
+          "Guru menyimpulkan penampilan kelompok sebelumnya",
+          "Guru menegur kelompok yang belum siap tampil",
+          "Guru mengesahkan usul yang datang dari kelompok dua",
+          "Guru menimbang sejenak sebelum memberi arahan"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam daftar pemarkah guru, 'eh' menjadi jeda untuk berpikir dahulu sebelum memberi arahan. Kata 'ya' membuka topik baru atau mengonfirmasi transisi, sedangkan 'jadi' menyimpulkan bahasan.",
+        "evidence_quote": "Jeda ketika guru berpikir dahulu sebelum memberi arahan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Guru: 'Nah, sekarang kita ke puisi.' Di hari lain, siswa: 'Pak... Pak, boleh bahas puisi?' Keduanya ingin pindah ke puisi. Perbedaan kedudukan apa yang terlihat?",
+        "options": [
+          "Guru memakai penanda resmi, siswa memakai penanda santai",
+          "Guru meminta persetujuan kelas, siswa langsung menentukan",
+          "Guru menutup bahasan, siswa menguatkan bahasan yang ada",
+          "Guru langsung beralih, siswa perlu meminta perhatian dulu"
+        ],
+        "answer_index": 3,
+        "explanation": "Kedudukan guru yang lebih tinggi memungkinkannya memakai kata penanda tanpa hambatan untuk mengalihkan topik. Siswa terbatas pada kata sapaan dan masih menunggu tanggapan. Perbedaan itu menyangkut siapa yang bebas mengatur topik.",
+        "evidence_quote": "Kedudukan guru yang lebih tinggi memungkinkan penggunaan kata penanda di awal gerakan wacana tanpa hambatan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_penggunaan-kata-sapaan-dalam-interaksi.html": [
+      {
+        "question": "Guru: \"Siapa yang tahu arti kata gotong royong?\" Siswa serentak: \"Saya, Pak! Saya!\" Guru: \"Ya, coba Rian.\" Apa yang berubah begitu nama itu disebut?",
+        "options": [
+          "Kesiapan Rian menjawab kini mendapat pujian",
+          "Pertanyaan guru kini beralih ke topik baru",
+          "Hak menjawab kini dipegang satu siswa",
+          "Jarak sosial guru dan Rian kini mengecil"
+        ],
+        "answer_index": 2,
+        "explanation": "Saat banyak siswa berebut, sapaan nama memilih satu penutur sehingga percakapan tetap teratur. Pertanyaannya sendiri tidak berganti. Pemendekan jarak sosial adalah dampak sapaan kolektif yang hangat.",
+        "evidence_quote": "Teknik ini bertujuan memastikan bahwa hanya siswa yang ditunjuk yang mengambil giliran bicara",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Guru pertama berkata, \"Siti, menurutmu mengapa tokoh itu marah?\" Guru kedua berkata, \"Siti, duduk yang rapi.\" Apa kesamaan kerja sapaan nama pada kedua ujaran itu?",
+        "options": [
+          "Keduanya membagikan giliran menjawab kepada seorang siswa",
+          "Keduanya memperkecil jarak sosial dengan seorang siswa",
+          "Keduanya menegaskan otoritas guru terhadap seorang siswa",
+          "Keduanya membenahi disiplin seorang siswa di depan kelas"
+        ],
+        "answer_index": 2,
+        "explanation": "Nama diri termasuk sapaan instruktif, yang dipakai dalam penalaran formal maupun pembenahan disiplin. Giliran menjawab hanya dibagikan guru pertama dan disiplin hanya dibenahi guru kedua, sedangkan penegasan kendali ada pada keduanya.",
+        "evidence_quote": "Sapaan ini menegaskan otoritas guru sebagai pemegang kendali utama topik wacana.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang guru mengganti \"Kamu, bacakan paragraf ini\" menjadi \"Anakku, bacakan paragraf ini\". Siswa yang dituju dan tugasnya sama. Apa yang paling bergeser?",
+        "options": [
+          "Jarak sosial antara guru dan siswa itu",
+          "Topik yang sedang dibahas bersama di kelas",
+          "Hak tutur siswa itu untuk membaca paragraf",
+          "Posisi ujaran guru dalam pola pertukaran IRF"
+        ],
+        "answer_index": 0,
+        "explanation": "\"Kamu\" tergolong sapaan yang tegas, sedangkan \"Anakku\" tergolong hangat dan memperkecil jarak sosial. Siswa itu tetap mendapat giliran membaca, dan ujaran guru tetap menjadi pemulai.",
+        "evidence_quote": "Sapaan kolektif dan hangat, misalnya Anak-anak dan Anakku, memperkecil jarak sosial",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru: \"Budi, apa pesan cerita ini?\" Budi: \"Kita harus jujur, Bu.\" Guru: \"Bagus. Anak-anak sekalian, mari kita tulis pesan dari Budi.\" Untuk apa guru beralih ke \"anak-anak sekalian\"?",
+        "options": [
+          "Memberi seluruh kelas giliran menilai jawaban Budi",
+          "Membawa topik kembali ke forum seluruh kelas",
+          "Memindahkan giliran bicara dari Budi ke siswa lain",
+          "Menutup topik pesan cerita dan membuka topik lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Sapaan nama memberi seorang siswa ruang bernalar, lalu sapaan kolektif mengembalikan gagasannya menjadi urusan bersama. Topiknya masih pesan cerita, dan belum ada siswa lain yang diminta berbicara.",
+        "evidence_quote": "sebelum mengembalikan topik ke forum umum pada pertukaran 05 dengan kata sapaan kolektif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama satu pelajaran, seorang guru hanya memakai sapaan \"anak-anak\" dan \"kalian\". Kebutuhan mana yang belum terlayani oleh pilihan sapaan itu?",
+        "options": [
+          "Mengumumkan pergantian topik",
+          "Membangun rasa kebersamaan kelas",
+          "Memeriksa pemahaman siswa tertentu",
+          "Menarik perhatian semua siswa"
+        ],
+        "answer_index": 2,
+        "explanation": "Sapaan kolektif menyapa semua siswa sekaligus, jadi cocok untuk membuka pelajaran, menandai topik baru, dan membangun kebersamaan. Untuk mengetahui apakah seorang siswa paham, guru perlu menunjuknya dengan nama atau \"kamu\".",
+        "evidence_quote": "Digunakan guru untuk menunjuk siswa tertentu secara spesifik, baik untuk memverifikasi pemahaman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru: \"Kamu sudah selesai, Rian?\" Rian: \"Sudah, Pak.\" Pertukaran pendek ini memperlihatkan susunan sapaan yang asimetris. Di mana letak ketidakseimbangannya?",
+        "options": [
+          "Guru menyapa lebih dulu, siswa hanya boleh membalas",
+          "Guru bebas memilih sapaan, siswa terikat sapaan hormat",
+          "Guru menyapa secara kolektif, siswa menyapa perorangan",
+          "Guru memakai sapaan hangat, siswa memakai sapaan dingin"
+        ],
+        "answer_index": 1,
+        "explanation": "Guru dapat memakai nama atau \"kamu\", sedangkan siswa wajib memakai \"Pak\" atau \"Bu\". Urutan menyapa tidak menjadi ukurannya, sebab siswa pun dapat menyapa lebih dulu untuk membuka topik.",
+        "evidence_quote": "Guru bebas menyapa siswa dengan nama panggilan atau kata ganti *kamu*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru sedang menerangkan ciri-ciri puisi. Seorang siswa mengangkat tangan: \"Bu, boleh puisinya dikerjakan berdua?\" Ke mana siswa itu mencoba membawa percakapan?",
+        "options": [
+          "Ke penilaian hasil belajar",
+          "Ke pendalaman isi materi",
+          "Ke pengulangan penjelasan guru",
+          "Ke negosiasi aturan belajar"
+        ],
+        "answer_index": 3,
+        "explanation": "Pertanyaan itu meninggalkan ciri-ciri puisi dan menawar cara mengerjakan tugas. Kata puisi memang masih disebut, tetapi isi materinya tidak ditanyakan.",
+        "evidence_quote": "siswa memohon izin untuk mengalihkan topik dari penjelasan materi menuju negosiasi aturan pembelajaran",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru sedang menerangkan isi cerita. Ia berhenti sejenak, berkata, \"Rian...\", lalu langsung meneruskan penjelasannya. Apa fungsi sapaan nama yang paling cocok di sini?",
+        "options": [
+          "Mengembalikan fokus Rian ke pelajaran",
+          "Mempererat keakraban guru dengan Rian",
+          "Memeriksa pemahaman Rian soal cerita",
+          "Memberi Rian giliran untuk menjawab"
+        ],
+        "answer_index": 0,
+        "explanation": "Sapaan nama bisa dipakai untuk memeriksa pemahaman, membagi giliran, atau mengembalikan fokus siswa yang kehilangan konsentrasi. Guru tidak bertanya dan tidak menunggu jawaban, jadi dua fungsi pertama tidak cocok. Kedekatan lebih terkait dengan sapaan kolektif yang hangat.",
+        "evidence_quote": "maupun mengembalikan fokus siswa yang kehilangan konsentrasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru menimbang, \"Kalau saya memakai 'kamu' dan nama, kendali saya terasa. Kalau saya memakai 'anak-anakku', kami terasa satu kelompok.\" Dalam sosiolinguistik, dua variabel apa yang sedang ia timbang?",
+        "options": [
+          "Inisiatif dan kebakuan bahasa",
+          "Kesantunan dan giliran bicara",
+          "Penghormatan dan pemahaman",
+          "Kekuasaan dan solidaritas"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemilihan kata sapaan dipengaruhi oleh kekuasaan (power) dan solidaritas (solidarity). Sapaan nama dan \"kamu\" menegaskan otoritas, sedangkan sapaan hangat memperkecil jarak sosial. Giliran bicara memang ikut diatur sapaan, tetapi guru ini sedang membandingkan kendali dengan kebersamaan.",
+        "evidence_quote": "pemilihan kata sapaan dipengaruhi oleh dua variabel utama, yaitu kekuasaan (*power*) dan solidaritas (*solidarity*)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang siswa menjawab, \"Tokohnya mengajak warga bekerja bakti, Bu Guru.\" Selain memberi hormat, apa yang ikut dikerjakan oleh sapaan di ujung jawaban itu?",
+        "options": [
+          "Meminta guru mengganti topik bahasan",
+          "Mengukuhkan batas hierarki di kelas",
+          "Mengalihkan giliran bicara ke teman",
+          "Memperkecil jarak sosial dengan guru"
+        ],
+        "answer_index": 1,
+        "explanation": "\"Bu Guru\" menandai penghormatan sekaligus menegaskan posisi guru dan siswa. Sapaan ini memang bisa mengawali usulan topik, tetapi di sini siswa hanya menjawab pertanyaan.",
+        "evidence_quote": "Sapaan ini menandai penghormatan sekaligus mengukuhkan batas hierarki sosial di kelas.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_kata-penanda-dan-pemarkah-transisi-wacana.html": [
+      {
+        "question": "Guru: \"Nah, sekarang kita hitung luas mejanya.\" Kalau \"nah\" dihapus, apa akibatnya bagi ujaran itu?",
+        "options": [
+          "Isi kalimat berkurang, kaitan dengan topik lama tetap terlihat",
+          "Isi kalimat berubah, isyarat untuk memusatkan perhatian tetap",
+          "Isi kalimat tetap, isyarat untuk memusatkan perhatian berkurang",
+          "Isi kalimat tetap, giliran bicara berpindah kepada siswa"
+        ],
+        "answer_index": 2,
+        "explanation": "Pemarkah wacana mengatur alur dan perhatian, dan tidak selalu menambah isi proposisional (informasi pokok) kalimat. Perintah menghitung luas masih utuh tanpa \"nah\", hanya petunjuk arahnya yang berkurang.",
+        "evidence_quote": "Kata atau frasa itu tidak selalu menambah isi proposisional kalimat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di antara dua perintah, seorang guru menyelipkan \"Baik...\" yang diucapkan agak panjang. Apa untungnya bagi siswa?",
+        "options": [
+          "Mereka tahu hasil perintah pertama sudah benar",
+          "Mereka sempat mencerna perintah yang pertama",
+          "Mereka mendapat rangkuman dari kedua perintah itu",
+          "Mereka tahu perintah kedua mengulang yang pertama"
+        ],
+        "answer_index": 1,
+        "explanation": "Pemarkah seperti \"baik\" memberi jeda sehingga siswa dapat memproses informasi sebelum menerima perintah berikutnya. Kata ini terdengar seperti pujian, padahal di sini guru sedang mengatur ritme. Merangkum adalah kerja \"jadi\".",
+        "evidence_quote": "memungkinkan siswa memproses informasi sebelum menerima perintah berikutnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seusai membahas arti komunikasi, seorang guru bertanya, \"Kemudian biasanya kalau kita berkomunikasi, menggunakan apa?\" Kalau \"kemudian\" diganti \"sekarang\", isyarat apa yang berubah?",
+        "options": [
+          "Dari menyambung bahasan menjadi memberi jeda berpikir",
+          "Dari menyimpulkan bahasan menjadi memindahkan fokus",
+          "Dari memindahkan fokus menjadi menyambung bahasan",
+          "Dari menyambung bahasan menjadi memindahkan fokus"
+        ],
+        "answer_index": 3,
+        "explanation": "\"Kemudian\" memberi tahu bahwa pertanyaan alat komunikasi masih terkait dengan bahasan sebelumnya. \"Sekarang\" menandai perpindahan, sehingga pertanyaan yang sama akan terasa seperti babak baru.",
+        "evidence_quote": "kalimat berikutnya merupakan sambungan yang tidak terpisahkan dari bahasan sebelumnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam transkrip yang dikutip dari Marliana (2017), guru yang sedang menjelaskan berhenti lalu berkata, \"Eh... Ibu akan memberikan lembaran. Lihat dulu di sini.\" Bagaimana \"eh...\" itu dibaca?",
+        "options": [
+          "Penjelasan sedang dirangkum dan subtopik lama ditutup",
+          "Kegiatan sedang dialihkan dan perhatian siswa dipusatkan",
+          "Penjelasan sedang disambung dan topik lama diperluas",
+          "Ucapan guru sedang diralat dan penjelasan lama diulang"
+        ],
+        "answer_index": 1,
+        "explanation": "Jeda pada \"eh...\" menandai pergeseran dari penjelasan lisan ke pembagian lembar kerja, sambil menarik mata siswa ke guru. Merangkum adalah kerja \"jadi\", sedangkan menyambung ide adalah kerja \"kemudian\".",
+        "evidence_quote": "Pengalihan kegiatan dari penjelasan lisan menuju pembagian lembar kerja siswa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam latihan kalimat tanya yang dikutip dari Marliana (2017), guru membuka dengan, \"Baik, baik sekarang Bapak akan buat satu kalimat.\" Pesan apa yang dibawa \"baik\" yang diulang itu?",
+        "options": [
+          "Jawaban siswa bagus, giliran kembali ke guru",
+          "Latihan selesai, hasilnya siap disimpulkan",
+          "Kelas masih ribut, instruksi awal perlu diulang",
+          "Instruksi awal selesai, latihan siap dimulai"
+        ],
+        "answer_index": 3,
+        "explanation": "Di awal instruksi, \"baik\" menandai batas antara dua fase kegiatan. Kata ini mirip pujian, padahal di sini belum ada jawaban siswa yang dinilai.",
+        "evidence_quote": "mengisyaratkan kepada siswa bahwa fase instruksi awal telah selesai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sesudah kegiatan mendongeng, seorang guru berkata, \"Kalo gitu kita nyanyi yuk!\" Bagaimana pembagian kerja dua pemarkah dalam ujaran itu?",
+        "options": [
+          "\"Kalo gitu\" mengajak bertindak, \"yuk\" menghubungkan kegiatan",
+          "\"Kalo gitu\" merangkum isi dongeng, \"yuk\" menutup subtopik",
+          "\"Kalo gitu\" menghubungkan kegiatan, \"yuk\" mengajak bertindak",
+          "\"Kalo gitu\" memberi jeda berpikir, \"yuk\" mengawali penjelasan"
+        ],
+        "answer_index": 2,
+        "explanation": "\"Kalau begitu\" menautkan kegiatan lama dengan yang baru sehingga perubahan suasana terasa halus, dan \"yuk\" mendorong siswa ikut melakukannya. Merangkum isi sebelum pindah topik adalah kerja \"jadi\".",
+        "evidence_quote": "menghubungkan kegiatan sebelumnya dengan aktivitas bernyanyi bersama",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu menandai semua \"nah\", \"jadi\", dan \"sekarang\" dalam rekaman satu pelajaran. Hampir semuanya diucapkan guru. Apa yang bisa kamu baca dari pola ini?",
+        "options": [
+          "Guru memastikan siswa paham sebelum topik berganti",
+          "Siswa belum mengenal kata-kata penanda perpindahan",
+          "Guru memberi siswa jeda yang cukup untuk berpikir",
+          "Guru mengendalikan kapan dan ke mana topik berganti"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemarkah transisi adalah alat untuk memindahkan topik, jadi siapa yang memakainya menunjukkan siapa yang mengarahkan pembicaraan. Pola ini tidak mengukur kosakata siswa atau seberapa paham mereka.",
+        "evidence_quote": "guru memegang kendali dominan atas kapan topik harus berganti",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tengah pelajaran, siswa berkali-kali bertanya, \"Ini masih soal yang tadi, Bu?\" Perbaikan mana yang paling langsung menyentuh masalah mereka?",
+        "options": [
+          "Memakai kata penanda yang konsisten saat topik berganti",
+          "Menambah jeda sebelum bertanya supaya siswa sempat berpikir",
+          "Memanggil nama siswa sebelum mengajukan pertanyaan",
+          "Mengulang jawaban siswa supaya terdengar seluruh kelas"
+        ],
+        "answer_index": 0,
+        "explanation": "Siswa kesulitan mengenali batas topik. Kata penanda yang konsisten membantu mereka tahu kapan topik dimulai, dikembangkan, dan diakhiri, sedangkan sapaan nama mengatur siapa yang berbicara.",
+        "evidence_quote": "membantu siswa mengidentifikasi kapan sebuah topik dimulai, dikembangkan, dan diakhiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru membuka kelas dengan, \"Anak-anakku sekalian, hari ini kita belajar tentang komunikasi.\" Dua hal apa yang dikerjakan sapaan itu bersamaan?",
+        "options": [
+          "Membuka topik baru dan menyimpulkan topik yang lama",
+          "Membangun kehangatan dan membagikan giliran menjawab",
+          "Membangun kehangatan dan mengunci fokus pada topik",
+          "Memberi jeda berpikir dan mengajak siswa bertindak"
+        ],
+        "answer_index": 2,
+        "explanation": "Sapaan emosional di awal interaksi mendekatkan guru dengan siswa sambil menegaskan batas topik hari itu. Belum ada siswa yang ditunjuk, jadi giliran menjawab belum dibagikan.",
+        "evidence_quote": "membangun kehangatan dan menegaskan kembali batasan topik utama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru hendak merangkum ciri surat resmi, lalu memindahkan kelas ke sesi latihan, lalu mengajak siswa menulis. Urutan pemarkah mana yang paling cocok?",
+        "options": [
+          "Jadi, sekarang, coba",
+          "Nah, kemudian, jadi",
+          "Jadi, coba, kemudian",
+          "Kemudian, sekarang, eh"
+        ],
+        "answer_index": 0,
+        "explanation": "\"Jadi\" menutup subtopik dengan rangkuman, \"sekarang\" menandai perpindahan ke latihan, dan \"coba\" mendorong siswa beraksi. \"Kemudian\" kurang cocok karena menyambung ide dalam topik yang masih berlangsung.",
+        "evidence_quote": "Menandai perpindahan dari diskusi umum ke latihan spesifik.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_pengabaian-respons-siswa-oleh-guru.html": [
+      {
+        "question": "Guru: \"Apa warna daunnya?\" Siswa: \"Hijau.\" Guru: \"Berapa helai daun di gambar ini?\" Bagaimana urutan gerakan dalam pertukaran itu?",
+        "options": [
+          "Respons, umpan balik, pemulaan",
+          "Pemulaan, respons, umpan balik",
+          "Pemulaan, umpan balik, pemulaan",
+          "Pemulaan, respons, pemulaan"
+        ],
+        "answer_index": 3,
+        "explanation": "Ujaran ketiga langsung membuka pertanyaan lain, sehingga alur IRF bergeser menjadi IRI. Ujaran itu terlihat seperti umpan balik karena posisinya setelah jawaban, padahal isinya tidak menanggapi \"hijau\".",
+        "evidence_quote": "Guru langsung melompat ke pertanyaan atau perintah baru segera setelah siswa selesai mengujarkan jawaban.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Guru bertanya cara menanam ubi kayu. Siswa menjawab, \"Dengan cara yang cukup sederhana.\" Ujaran lanjutan mana yang masih mengolah jawaban siswa itu?",
+        "options": [
+          "\"Maksudnya bagaimana?\"",
+          "\"Cara memanennya bagaimana?\"",
+          "\"Alat apa yang dipakai?\"",
+          "\"Siapa yang menanamnya?\""
+        ],
+        "answer_index": 0,
+        "explanation": "Meminta klarifikasi membuat jawaban siswa tetap menjadi bahan pembicaraan. Pertanyaan lain memang masih seputar ubi kayu, tetapi jawaban \"cukup sederhana\" dibiarkan lewat tanpa tanggapan.",
+        "evidence_quote": "Guru meminta klarifikasi atas jawaban siswa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam transkrip pelajaran membaca dari Marliana (2017), siswa berkata, \"Masih, dengan cara...\" dan guru menyahut, \"Jaraknya berapa?\" Bagaimana sahutan guru itu dianalisis?",
+        "options": [
+          "Penjelasan siswa dikoreksi lewat pertanyaan balik",
+          "Penjelasan siswa terpotong pertanyaan teknis baru",
+          "Penjelasan siswa digali lewat pertanyaan lanjutan",
+          "Penjelasan siswa diteruskan ke teman sekelasnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Siswa baru mulai menerangkan ketika guru melompat ke soal jarak. Penggalian (probing) akan menyambung jalan pikiran siswa, misalnya dengan menanyakan alasannya.",
+        "evidence_quote": "Sebelum penjelasan siswa tuntas atau diulas, guru memotong dengan pertanyaan teknis baru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa menjawab \"Delapan\", lalu guru langsung membacakan soal lain. Siswa itu berbisik ke temannya, \"Jadi tadi delapan atau tidak?\" Apa yang paling ia butuhkan dari guru?",
+        "options": [
+          "Giliran tambahan",
+          "Pujian",
+          "Konfirmasi",
+          "Waktu tunggu"
+        ],
+        "answer_index": 2,
+        "explanation": "Siswa itu tidak tahu apakah jawabannya benar atau salah, dan jawaban yang terus dilewati dapat membuatnya ragu pada pemahamannya. Pujian memberi apresiasi, sedangkan yang ia tanyakan adalah kepastian.",
+        "evidence_quote": "Guru tidak menyatakan apakah jawaban siswa benar atau salah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rekaman satu pelajaran memuat puluhan pertanyaan guru, dan tiap pertanyaan dijawab siswa dengan satu atau dua kata sebelum guru beralih ke soal lain. Bagaimana kelas yang ramai ini sebaiknya dibaca?",
+        "options": [
+          "Diskusi kelas yang masih kekurangan waktu",
+          "Tanya jawab yang arahnya ditentukan bersama",
+          "Monolog guru yang disela jawaban singkat",
+          "Dialog seimbang karena gilirannya sama banyak"
+        ],
+        "answer_index": 2,
+        "explanation": "Jumlah giliran tidak menunjukkan siapa yang mengarahkan pembicaraan. Ketika jawaban siswa hanya mengantar guru ke pertanyaan berikutnya, kelas tampak seperti dialog padahal agendanya satu.",
+        "evidence_quote": "merupakan monolog guru yang dipotong-potong oleh respons singkat anak didik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa bercerita panjang tentang kebun kakeknya saat istirahat. Di kelas yang jawabannya selalu dilewati, ia hanya menjawab \"di sawah\" atau \"ada\". Penjelasan mana yang paling sesuai?",
+        "options": [
+          "Ia tahu guru tidak akan mengajaknya berdiskusi",
+          "Ia menunggu temannya melengkapi jawaban itu",
+          "Ia belum paham istilah pertanian dalam bacaan",
+          "Ia ingin guru segera mengganti pertanyaannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Siswa menyesuaikan panjang jawaban dengan apa yang biasa terjadi sesudahnya. Ceritanya saat istirahat menunjukkan bahwa ia mampu menjelaskan, jadi soal istilah kurang cocok sebagai penyebab.",
+        "evidence_quote": "karena mereka tahu guru tidak akan mengajak mereka berdiskusi lebih jauh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah lama jawabannya dilewati, siswa di sebuah kelas berubah dalam empat hal. Perubahan mana yang tergolong dampak psikologis, terpisah dari dampak komunikatif?",
+        "options": [
+          "Mereka tidak lagi mengajukan pertanyaan balik kepada guru",
+          "Mereka memandang belajar sebatas menuntaskan soal guru",
+          "Mereka jarang membagikan gagasan spontan saat pelajaran",
+          "Mereka memendekkan jawaban menjadi satu atau dua kata"
+        ],
+        "answer_index": 1,
+        "explanation": "Dampak psikologis menyangkut perasaan dan cara pandang siswa, misalnya rasa percaya diri, motivasi, dan anggapan tentang belajar. Jawaban yang memendek dan hilangnya pertanyaan balik terlihat pada percakapannya, jadi tergolong dampak komunikatif.",
+        "evidence_quote": "Aktivitas belajar dipersepsikan sebatas menyelesaikan pertanyaan guru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru sudah menggali alasan seorang siswa yang mengusulkan jarak tanam rapat. Teman-temannya hanya menonton. Ujaran mana yang mengubah jawaban itu menjadi bahan bicara sekelas?",
+        "options": [
+          "\"Anak-anak, jarak rapat itu kurang tepat, catat yang benar.\"",
+          "\"Bagaimana kalau jarak rapat itu kamu lebarkan sedikit?\"",
+          "\"Mengapa kamu yakin jarak rapat itu yang paling baik?\"",
+          "\"Teman kalian memilih jarak rapat. Siapa punya pendapat lain?\""
+        ],
+        "answer_index": 3,
+        "explanation": "Melempar jawaban kepada teman sekelas membuat siswa lain ikut menanggapi. Pertanyaan \"mengapa\" dan \"bagaimana kalau\" termasuk probing, yang masih berpusat pada siswa yang sama.",
+        "evidence_quote": "Lemparkan jawaban seorang siswa kepada teman-temannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah seorang siswa selesai menjawab, guru sengaja diam sekitar empat detik. Apa manfaat jeda yang ditempatkan di titik itu?",
+        "options": [
+          "Siswa lain mendapat tanda bahwa topik sudah tuntas",
+          "Siswa lain mendapat ruang untuk menanggapi",
+          "Siswa itu mendapat waktu memahami pertanyaan",
+          "Siswa itu mendapat tanda bahwa jawabannya keliru"
+        ],
+        "answer_index": 1,
+        "explanation": "Jeda setelah jawaban membuat guru sempat mencerna isinya dan memberi teman sekelas ruang untuk ikut bicara. Waktu untuk memahami pertanyaan letaknya sebelum siswa menjawab.",
+        "evidence_quote": "memberi ruang bagi siswa lain untuk menanggapi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa: \"Jalannya licin karena hujan.\" Guru: \"Betul, licin karena hujan. Lalu apa akibatnya bagi petani yang lewat?\" Apa yang dilakukan guru pada tahap umpan balik ini?",
+        "options": [
+          "Memvalidasi jawaban lalu memperluas gagasannya",
+          "Memvalidasi jawaban lalu menutup topiknya",
+          "Memuji jawaban lalu mengganti topiknya",
+          "Melewati jawaban lalu mengajukan soal baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Guru menyatakan jawabannya benar, lalu memakai isi jawaban itu sebagai pijakan pertanyaan berikutnya. Ada pertanyaan baru di ujungnya, tetapi berbeda dari pengabaian karena jawaban siswa ditanggapi lebih dulu.",
+        "evidence_quote": "memvalidasi kebenaran informasi, atau memperluas gagasan yang disampaikan oleh siswa",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_perlakuan-dan-penguatan-respons-siswa.html": [
+      {
+        "question": "Siswa: \"Dia sedih karena rumahnya kebanjiran.\" Guru: \"Pintar!\" Dua siswa yang tadi mengacungkan tangan menurunkannya lagi. Sinyal apa yang mereka tangkap dari pujian itu?",
+        "options": [
+          "Bahasan pada poin itu sudah tuntas",
+          "Pertanyaan yang sama akan diulang",
+          "Giliran menanggapi dibuka untuk kelas",
+          "Jawaban itu masih perlu dilengkapi"
+        ],
+        "answer_index": 0,
+        "explanation": "Pujian memvalidasi siswa yang menjawab dan sekaligus bisa menutup pertukaran topik. Karena itu, siswa lain dapat menangkap bahwa kelas siap pindah meski mereka masih punya gagasan.",
+        "evidence_quote": "Kata itu juga menjadi sinyal bahwa bahasan pada poin tersebut telah tuntas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru menunjuk gambar dan bertanya nama hewannya. Seorang siswa menjawab lantang, \"Kura-kura!\" Seisi kelas mendengarnya. Guru tetap berkata, \"Kura-kura. Lalu, ia hidup di mana?\" Fungsi pengulangan mana yang masih bekerja?",
+        "options": [
+          "Memastikan jawaban terdengar jelas oleh seluruh siswa",
+          "Menandai jawaban diterima dan kelas siap berpindah",
+          "Memberi siswa kesempatan untuk meralat jawabannya",
+          "Menunjukkan bahwa jawaban siswa masih kurang lengkap"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengulangan punya fungsi ganda. Fungsi audibilitas (keterdengaran) tidak terlalu dibutuhkan di sini, sedangkan fungsinya sebagai penanda batas (boundary marker) tetap berjalan sebelum pertanyaan berikutnya.",
+        "evidence_quote": "menegaskan bahwa respons siswa telah diterima secara resmi oleh guru",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang siswa menjawab hampir berbisik. Guru: \"Bagus! Sekarang nomor tiga.\" Andai \"Bagus!\" diganti dengan mengulang jawaban siswa itu, manfaat tambahan apa yang muncul?",
+        "options": [
+          "Kontribusi siswa itu jadi diakui guru",
+          "Pertukaran itu jadi punya penutup",
+          "Kebenaran jawaban jadi terkonfirmasi",
+          "Isi jawaban sampai ke seluruh kelas"
+        ],
+        "answer_index": 3,
+        "explanation": "\"Bagus\" sudah memberi pengakuan, membenarkan jawaban, dan menutup pertukaran. Yang belum terjadi adalah siswa lain mendengar isi jawabannya, dan di situlah fungsi audibilitas (keterdengaran) dari pengulangan bekerja.",
+        "evidence_quote": "Memastikan jawaban siswa yang mungkin terdengar pelan dapat didengar oleh seluruh siswa di kelas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam temuan Marliana (2017), pujian hanya sekitar 2% dari total alur percakapan. Penafsiran mana yang sejalan dengan pembahasan tentang penguatan?",
+        "options": [
+          "Pujian jarang muncul sehingga pengaruhnya bisa diabaikan",
+          "Pujian jarang muncul karena jawaban siswa jarang tepat",
+          "Pujian jarang muncul, tetapi bobot pedagogisnya besar",
+          "Pujian jarang muncul, tetapi masih melampaui pengulangan"
+        ],
+        "answer_index": 2,
+        "explanation": "Frekuensi dan bobot adalah dua hal terpisah: ujaran yang jarang tetap dapat memvalidasi siswa. Dalam temuan yang sama, pengulangan jawaban sekitar 6%, jadi lebih sering daripada pujian.",
+        "evidence_quote": "kehadiran pujian memiliki bobot pedagogis yang besar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa yang jarang bicara akhirnya menjawab tepat, dan seisi kelas mendengarnya. Guru ingin membuatnya lebih percaya diri. Penguatan mana yang paling pas, dan mengapa?",
+        "options": [
+          "Pengulangan, karena memperjelas jawabannya bagi kelas",
+          "Pujian, karena mengakui kontribusi siswa itu",
+          "Pujian, karena membuat jawabannya terdengar jelas",
+          "Pengulangan, karena menandai perpindahan ke soal lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Pujian memberi pengakuan, memvalidasi kontribusi siswa, dan meningkatkan rasa percaya dirinya. Memperjelas jawaban dan menandai perpindahan memang fungsi pengulangan, tetapi keduanya tidak menyasar kebutuhan siswa ini.",
+        "evidence_quote": "Meningkatkan rasa percaya diri siswa dan memvalidasi kontribusi mereka dalam diskusi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru memuji hampir setiap jawaban dengan \"Bagus\" yang sama sambil terus menulis di papan. Suasana kelasnya tetap terasa kaku. Saran mana yang paling mengena?",
+        "options": [
+          "Menyertai pujiannya dengan senyuman atau anggukan",
+          "Memuji lebih sering supaya semua siswa mendapat bagian",
+          "Mengulang setiap jawaban siswa dengan suara lebih lantang",
+          "Menyimpan semua pujiannya sampai pelajaran hampir selesai"
+        ],
+        "answer_index": 0,
+        "explanation": "Memadukan pujian verbal dengan penguatan nonverbal dianjurkan untuk menciptakan suasana kelas yang hangat. Pujian guru ini sudah sering terdengar, jadi menambah jumlahnya belum mengubah bentuknya yang seragam.",
+        "evidence_quote": "Kombinasikan pujian verbal dengan penguatan nonverbal (seperti senyuman atau anggukan) untuk menciptakan suasana kelas yang hangat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kelas mempelajari penguapan lewat percobaan merebus air. Guru hanya akan mengulang satu jawaban siswa supaya repetisinya efektif. Jawaban mana yang paling layak diulang?",
+        "options": [
+          "\"Airnya direbus oleh kelompok yang di depan\"",
+          "\"Airnya tadi diambil dari keran di halaman\"",
+          "\"Airnya berkurang karena berubah jadi uap\"",
+          "\"Airnya dituang sampai setengah tinggi panci\""
+        ],
+        "answer_index": 2,
+        "explanation": "Repetisi dianjurkan untuk menegaskan konsep kunci, dan konsep kunci pelajaran ini adalah air yang berubah menjadi uap. Asal air, takarannya, dan siapa yang merebus adalah rincian kegiatan, walaupun jawabannya mungkin benar.",
+        "evidence_quote": "Ulangi jawaban siswa untuk menegaskan konsep kunci",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guru: \"Mengapa esnya mencair?\" Siswa: \"Karena kena panas, Bu.\" Guru: \"Tepat sekali!\" Kalau alur yang lazim sesudah pujian berlaku di sini, ujaran mana yang paling mungkin menyusul?",
+        "options": [
+          "Siswa tadi: \"Saya mau menambahkan, Bu.\"",
+          "Guru: \"Coba ulangi, mengapa esnya mencair?\"",
+          "Siswa lain: \"Kalau di kulkas bagaimana, Bu?\"",
+          "Guru: \"Nah, perubahan itu disebut apa?\""
+        ],
+        "answer_index": 3,
+        "explanation": "Begitu penguatan diberikan, guru mengambil alih giliran bicara dan memulai topik turunan. Tambahan atau pertanyaan dari siswa menuntut giliran yang dalam pola ini sudah kembali ke tangan guru.",
+        "evidence_quote": "guru langsung mengambil alih giliran bicara (*turn-taking*) untuk memulai topik turunan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Usai seorang siswa membacakan puisinya, guru bertepuk tangan tanpa berkata apa-apa. Dalam pembagian bentuk penguatan dari penelitian Marliana (2017), tindakan ini tergolong apa?",
+        "options": [
+          "Pujian, dalam wujud nonverbal",
+          "Pengabaian, karena tanpa ujaran",
+          "Pengulangan, dalam wujud nonverbal",
+          "Pemulai, karena mendahului ujaran baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Pujian mencakup ujaran seperti \"Bagus\" dan juga tindakan tepuk tangan. Diamnya guru di sini berbeda dari pengabaian, karena tepuk tangan sudah memberi pengakuan.",
+        "evidence_quote": "atau tindakan tepuk tangan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Siswa: \"Lima belas, Pak.\" Guru: \"Lima belas, betul. Kalau dibagi tiga, berapa?\" Bagaimana ujaran guru itu dipilah dalam alur IRF?",
+        "options": [
+          "Pemulai, lalu follow-up pertukaran lama",
+          "Follow-up, lalu pemulai pertukaran baru",
+          "Respons, lalu pemulai pertukaran baru",
+          "Follow-up, lalu respons atas jawaban siswa"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengulangan \"lima belas, betul\" menutup pertukaran pertama. Pertanyaan pembagian membuka pertukaran berikutnya, jadi satu ujaran guru dapat memuat dua gerakan. Gerakan respons adalah milik siswa.",
+        "evidence_quote": "Pengulangan tersebut menutup pertukaran pertama dan membuka kesempatan untuk pertanyaan berikutnya.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_implikasi-pedagogis-dan-dominasi-wacana-kelas.html": [
+      {
+        "question": "Penelitian Marliana (2017) mencatat kendali topik guru hingga 99% dan siswa 1%. Pembacaan mana yang tepat atas angka itu?",
+        "options": [
+          "Siswa hanya berbicara 1% dari waktu pelajaran",
+          "Siswa hanya menjawab 1% dari pertanyaan guru",
+          "Siswa hampir tidak ikut mengarahkan pembicaraan",
+          "Siswa hampir tidak pernah mendapat umpan balik"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang diukur adalah siapa yang mengarahkan topik. Siswa bisa saja sering menjawab, tetapi jawaban itu belum tentu ikut menentukan ke mana pembicaraan bergerak.",
+        "evidence_quote": "siswa hanya memiliki porsi 1% dalam mengarahkan pembicaraan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa 1: \"Tokohnya menyesal, Bu.\" Siswa 2: \"Menurut saya tidak menyesal.\" Guru: \"Ya, betul semua. Lanjut halaman enam.\" Kendala komunikasi mana yang tampak?",
+        "options": [
+          "Umpan balik ambigu",
+          "Pengulangan mekanis",
+          "Inisiasi topik tertutup",
+          "Minimnya penguatan positif"
+        ],
+        "answer_index": 0,
+        "explanation": "Dua jawaban yang bertolak belakang sama-sama dibenarkan, sehingga siswa bisa bingung mana yang tepat. Kata \"betul\" terdengar positif, tetapi tidak memberi kejelasan konsep.",
+        "evidence_quote": "membenarkan semua opsi yang saling bertolak belakang",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Untuk soal hitung yang sama, satu siswa menjawab 12 dan siswa lain menjawab 15. Langkah guru mana yang paling sesuai dengan anjuran memberi konfirmasi konsep yang jelas?",
+        "options": [
+          "Memuji keberanian keduanya lalu menunjuk siswa ketiga untuk menjawab",
+          "Mengajak siswa membandingkan keduanya sampai menemukan bukti",
+          "Menyebut jawaban yang benar lalu melanjutkan ke soal berikutnya",
+          "Mengulang 12 dan 15 dengan suara jelas supaya seluruh kelas mendengar"
+        ],
+        "answer_index": 1,
+        "explanation": "Kejelasan dicapai lewat perbandingan yang difasilitasi guru, sampai siswa menemukan bukti yang tepat. Langsung menyebut jawaban benar memang memberi kepastian, tetapi perbedaannya lewat tanpa dialog.",
+        "evidence_quote": "Fasilitasi siswa untuk membandingkan jawaban-jawaban tersebut hingga menemukan bukti yang tepat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa: \"Tanamannya layu karena kurang air.\" Selama ini guru cukup membalas, \"Kurang air.\" Balasan mana yang mengubahnya menjadi umpan balik elaboratif?",
+        "options": [
+          "\"Betul, kurang air. Tolong catat di buku kalian.\"",
+          "\"Kurang air, ya. Tanaman apa yang tahan kering?\"",
+          "\"Dari mana kamu tahu penyebabnya kurang air?\"",
+          "\"Bagus sekali. Siapa lagi yang menjawab kurang air?\""
+        ],
+        "answer_index": 2,
+        "explanation": "Umpan balik elaboratif membuat siswa mengurai jalan pikirannya. Pertanyaan tentang tanaman tahan kering juga berupa pertanyaan susulan, tetapi alasan di balik jawaban \"kurang air\" tetap belum terungkap.",
+        "evidence_quote": "Cara ini memaksa anak untuk mengurai jalan pikirannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa menemukan perbedaan kecil antara dua gambar setelah mengamatinya lama. Ucapan mana yang paling sesuai dengan anjuran tentang pujian?",
+        "options": [
+          "\"Kamu memang anak yang paling pintar di sini!\"",
+          "\"Hebat sekali, tepuk tangan yang meriah semuanya!\"",
+          "\"Jawabanmu benar, kamu dapat nilai seratus!\"",
+          "\"Kamu teliti membandingkan bagian demi bagian!\""
+        ],
+        "answer_index": 3,
+        "explanation": "Pujian dianjurkan tertuju pada usaha dan penalaran, jadi menyebut cara siswa mengamati lebih mengena. Memuji kepintaran, hasil, atau sekadar memeriahkan suasana tidak memberi tahu proses mana yang dihargai.",
+        "evidence_quote": "Buat pujian itu wajar dan spesifik pada usaha serta penalaran anak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kelas sedang membahas hujan. Seorang siswa bertanya, \"Kalau awannya hitam, apa pasti hujan, Bu?\" Tanggapan mana yang paling menggeser rasio pengendalian topik?",
+        "options": [
+          "Mencatat pertanyaannya untuk dijawab seusai kelas",
+          "Menjawabnya singkat lalu kembali ke urutan materi",
+          "Memuji pertanyaannya lalu meneruskan penjelasan",
+          "Menjadikan pertanyaannya subtopik untuk dibahas kelas"
+        ],
+        "answer_index": 3,
+        "explanation": "Rasio kendali bergeser ketika rasa ingin tahu siswa ikut menentukan apa yang dibahas, selama masih relevan dengan materi. Menjawab singkat atau memuji memang ramah, tetapi arah topiknya tetap mengikuti guru.",
+        "evidence_quote": "Biarkan rasa ingin tahu mereka membuka subtopik baru yang relevan dengan materi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa: \"Semua hewan yang terbang itu burung.\" Tanggapan guru mana yang mencerminkan penanganan kesalahan dalam pola dialogis?",
+        "options": [
+          "\"Semua hewan terbang itu burung. Baik, siapa mau menjawab berikutnya?\"",
+          "\"Yuk, kita periksa bersama. Hewan terbang apa saja yang kalian tahu?\"",
+          "\"Kurang tepat. Kelelawar juga terbang. Kita lanjut ke hewan air, ya.\"",
+          "\"Terima kasih sudah berani menjawab. Sekarang kita buka halaman baru.\""
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam pola dialogis, kesalahan menjadi bahan diskusi bersama. Koreksi langsung memberi tahu letak salahnya tanpa dialog, sedangkan mengulang atau berterima kasih lalu pindah membiarkannya menggantung.",
+        "evidence_quote": "Dijadikan bahan diskusi bersama untuk menemukan pemahaman yang tepat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa menjawab, \"Karena tanahnya subur.\" Guru pertama: \"Tanahnya subur. Nomor lima?\" Guru kedua: \"Tanahnya subur. Seperti apa tanah yang subur itu?\" Mengapa hanya ulangan guru pertama yang tergolong mekanis?",
+        "options": [
+          "Ulangannya tidak disertai pujian atas jawaban siswa",
+          "Ulangannya membenarkan dua jawaban yang bertentangan",
+          "Ulangannya sekadar menjembatani pergantian bahasan",
+          "Ulangannya memakai kata yang sama persis dengan siswa"
+        ],
+        "answer_index": 2,
+        "explanation": "Pengulangan disebut mekanis ketika hanya mengisi transisi, sehingga pemahaman tidak ikut diperdalam. Kedua guru memakai kata siswa dan sama-sama tidak memuji, jadi dua hal itu tidak membedakan mereka.",
+        "evidence_quote": "Guru kerap mengulang ucapan siswa sekadar untuk mengisi transisi antartopik, sehingga pemahaman tidak ikut diperdalam.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang guru khawatir: \"Kalau saya masih mengarahkan topik, berarti saya mendominasi.\" Tanggapan mana yang paling tepat?",
+        "options": [
+          "Arahan guru bisa dipertahankan asal siswa lebih sering dipuji",
+          "Arahan guru perlu dilepas supaya siswa belajar bernalar mandiri",
+          "Arahan guru perlu dibatasi pada awal dan akhir pelajaran saja",
+          "Arahan guru bisa menuntun nalar asal siswa tetap leluasa bicara"
+        ],
+        "answer_index": 3,
+        "explanation": "Pengendalian topik masih punya tempat bila dipakai untuk menuntun siswa berpikir tanpa mempersempit ruang bicaranya. Pujian membantu rasa percaya diri, tetapi belum dengan sendirinya membuka ruang itu.",
+        "evidence_quote": "menjadi cara untuk menuntun siswa bernalar secara mandiri, tanpa membatasi ruang bicara anak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah kelas, topik dibuka dengan pertanyaan pemantik, alasan siswa diuji, dan kekeliruan dibahas. Namun setiap siswa selesai bicara, guru menanggapi lalu memilih pembicara berikutnya. Aspek mana yang masih konvensional?",
+        "options": [
+          "Pola pertukaran",
+          "Penanganan kesalahan",
+          "Inisiasi topik",
+          "Respons atas jawaban"
+        ],
+        "answer_index": 0,
+        "explanation": "Pola pertukaran yang dialogis berupa diskusi multiarah antarsiswa, padahal di sini giliran terus kembali ke guru. Respons atas jawaban sudah bergeser karena alasan siswa diuji, tidak sekadar diulang.",
+        "evidence_quote": "Diskusi terbuka multiarah antarsiswa.",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

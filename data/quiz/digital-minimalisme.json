@@ -1,0 +1,1457 @@
+{
+  "book": "digital-minimalisme",
+  "chapters": {
+    "content/01_pendahuluan-digital-minimalisme-mengambil-kendali-.html": [
+      {
+        "question": "Empat orang baru saja merapikan ponselnya. Siapa yang paling dekat dengan digital minimalisme?",
+        "options": [
+          "Yang menyimpan aplikasi lari karena dulu ia sempat rajin memakainya",
+          "Yang menyimpan enam aplikasi berita karena semuanya bermutu dan tepercaya",
+          "Yang menyimpan sebuah gim karena lewat gim itu ia dekat dengan keponakannya",
+          "Yang menukar ponselnya dengan ponsel lama agar hidupnya lepas dari internet"
+        ],
+        "answer_index": 2,
+        "explanation": "Ukurannya adalah dukungan terhadap nilai inti, dan sebuah gim pun bisa memenuhinya. Mutu berita atau kebiasaan yang sudah lewat belum menjawab hal itu. Kembali ke ponsel lama juga tidak wajib, karena gerakan ini tidak anti-teknologi.",
+        "evidence_quote": "Aktivitas ini dioptimalkan untuk mendukung nilai-nilai inti kamu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pikiran diibaratkan ruang tamu yang bising. Temanmu sudah menghapus semua gim dan aplikasi belanja, lalu memasang satu kamus yang ia perlukan. Puluhan grup dan nomor asing tetap bisa menyapanya kapan saja. Bagian mana dari perumpamaan itu yang belum ia kerjakan?",
+        "options": [
+          "Menata ulang letak perabot di dalamnya",
+          "Membawa masuk barang yang bermanfaat",
+          "Mengunci pintu dan memilih siapa yang masuk",
+          "Membuang barang yang tidak berguna"
+        ],
+        "answer_index": 2,
+        "explanation": "Menghapus gim setara dengan membuang barang, dan memasang kamus setara dengan membawa masuk barang yang bermanfaat. Grup dan nomor asing ibarat orang asing yang bebas masuk, jadi pintunya masih terbuka. Menata perabot tidak ada dalam perumpamaan ini.",
+        "evidence_quote": "undang hanya orang-orang yang kamu cintai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi gratis mengirim push notification tiap beberapa jam agar penggunanya kembali. Lewat jalan apa fitur itu mendatangkan uang?",
+        "options": [
+          "Pengguna makin terbiasa, sehingga kelak mau membayar versi premium",
+          "Waktu menatap layar bertambah, sehingga lebih banyak iklan yang terjual",
+          "Aplikasi tampak lebih aktif, sehingga peringkatnya di toko aplikasi naik",
+          "Pengguna merasa diperhatikan, sehingga mengajak temannya ikut memasang"
+        ],
+        "answer_index": 1,
+        "explanation": "Perusahaan teknologi menyadari bahwa lamanya kita menatap layar menentukan banyaknya iklan yang bisa dijual. Karena itu fitur seperti push notification dirancang agar kita terus kembali.",
+        "evidence_quote": "Perusahaan teknologi menyadari bahwa semakin lama kita menatap layar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memangkas waktu media sosial dari 3 jam menjadi 1 jam sehari. Kira-kira berapa hari penuh yang kamu dapatkan kembali dalam setahun?",
+        "options": [
+          "Sekitar 15 hari",
+          "Sekitar 90 hari",
+          "Sekitar 30 hari",
+          "Sekitar 45 hari"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang dihemat adalah 2 jam sehari. Dalam setahun jumlahnya 730 jam, dan dibagi 24 jam menjadi sekitar 30 hari penuh. Angka 45 hari adalah waktu yang habis pada pemakaian 3 jam, sedangkan 15 hari adalah waktu yang masih terpakai.",
+        "evidence_quote": "Menghabiskan 3 jam sehari di media sosial berarti menghabiskan sekitar 45 hari penuh dalam setahun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa merasa segar dan tidak cemas. Namun, saat membaca satu artikel panjang, ia berhenti tiap dua menit untuk mencari hal lain. Masalah mana yang paling cocok dengan keadaannya?",
+        "options": [
+          "Phubbing karena terbiasa menatap layar saat bersama orang lain",
+          "Deep Work yang luntur karena terbiasa dengan informasi singkat",
+          "Stres kronis karena mengikuti kabar dari seluruh dunia",
+          "Digital Burnout karena menerima terlalu banyak rangsangan sekaligus"
+        ],
+        "answer_index": 1,
+        "explanation": "Ia kehilangan kemampuan bertahan pada satu bacaan, dan itu menyangkut Deep Work. Digital Burnout juga berasal dari paparan digital, tetapi berkaitan dengan stres kronis dan kecemasan, sedangkan ia tidak merasakan keduanya.",
+        "evidence_quote": "Kemampuan otak untuk melakukan *Deep Work* semakin luntur akibat paparan terus-menerus pada informasi singkat",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Temanmu memasang 80 aplikasi. Katanya, \"Semuanya gratis, jadi aku tidak rugi.\" Kerugian apa yang ditunjuk oleh pilar Clutter is Costly?",
+        "options": [
+          "Rasa takut tertinggalnya bertambah",
+          "Rasa puasnya menumpul",
+          "Ikatan keluarganya melemah",
+          "Energi mentalnya terkuras"
+        ],
+        "answer_index": 3,
+        "explanation": "Kata mahal dalam pilar ini merujuk pada tenaga pikiran. Terlalu banyak aplikasi dan langganan digital menguras energi mental, termasuk ketika semuanya gratis. Soal rasa puas dibahas oleh pilar lain, yaitu tentang kesengajaan.",
+        "evidence_quote": "Memiliki terlalu banyak aplikasi dan langganan digital akan menguras energi mental kamu",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu sudah memilih satu aplikasi belajar bahasa yang cocok. Apa yang masih diminta oleh pilar Optimization is Important?",
+        "options": [
+          "Mengaktifkan semua fiturnya supaya manfaatnya penuh",
+          "Menghapus aplikasi lain yang menguras energi mental",
+          "Memastikan setiap sesi belajarnya terasa memuaskan",
+          "Menetapkan jam dan cara memakai aplikasi itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Pilar optimasi punya dua bagian: memilih aplikasi yang tepat, lalu tahu persis cara dan waktu memakainya. Menghapus aplikasi yang menguras energi mental lebih dekat ke pilar tentang kekacauan digital.",
+        "evidence_quote": "lalu pastikan kamu tahu persis cara dan waktu untuk menggunakannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang menonton selama satu jam. Yang pertama sejak pagi sudah memilih sebuah komedi ringan. Yang kedua membuka beranda tanpa rencana dan berakhir pada film dokumenter yang bermutu. Siapa yang diperkirakan lebih puas menurut pilar digital minimalisme?",
+        "options": [
+          "Orang pertama, sebab ia menonton sesuai niatnya",
+          "Orang kedua, sebab tontonannya menambah pengetahuan",
+          "Orang pertama, sebab komedi lebih ampuh melepas penat",
+          "Orang kedua, sebab tontonan tak terduga lebih berkesan"
+        ],
+        "answer_index": 0,
+        "explanation": "Salah satu pilarnya berkata bahwa rasa puas datang dari tindakan yang disengaja. Pilar itu tidak mengukur jenis atau mutu tontonan, jadi film dokumenter yang ditemukan tanpa rencana tidak otomatis lebih memuaskan.",
+        "evidence_quote": "Rasa puas datang dari tindakan yang disengaja",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang menunggu giliran di apotek. Yang satu berpindah-pindah aplikasi di ponselnya, yang lain membiarkan ponselnya di saku. Apa keuntungan orang kedua ketika namanya dipanggil?",
+        "options": [
+          "Pikirannya masih jernih dan awas",
+          "Satu gagasan kerjanya sudah selesai",
+          "Waktu menunggunya terasa lebih singkat",
+          "Rasa sabarnya lebih terlatih"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang yang berpindah-pindah aplikasi tiba di gilirannya dengan pikiran terdistraksi dan kurang awas. Orang kedua boleh saja memikirkan ide kerja selama menunggu, tetapi ide itu tidak harus selesai. Yang dijaga adalah pikiran yang tidak terpecah.",
+        "evidence_quote": "Begitu tiba di meja teller, pikirannya bersih",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu akan menyetir ke tempat yang belum pernah kamu datangi. Persiapan mana yang paling mirip dengan cara seorang digital minimalis memakai GPS?",
+        "options": [
+          "Do Not Disturb dinyalakan, lalu rute diatur setelah mobil berjalan",
+          "Rute diatur sebelum berangkat, lalu Do Not Disturb dinyalakan",
+          "Rute diatur sebelum berangkat, lalu suara notifikasi dikecilkan",
+          "Rute dihafal dari peta, lalu ponsel dimatikan selama perjalanan"
+        ],
+        "answer_index": 1,
+        "explanation": "GPS tetap dipakai karena bermanfaat, dan rutenya diatur sebelum mesin menyala. Setelah itu pesan dan berita dicegah muncul. Dengan suara yang dikecilkan, notifikasi masih tampil di layar dan bisa memecah fokus.",
+        "evidence_quote": "Setelah itu mode *Do Not Disturb* diaktifkan, dan layar murni berfungsi sebagai pemandu jalan tanpa interupsi komunikasi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_psikologi-di-balik-ekonomi-perhatian-mengapa-layar.html": [
+      {
+        "question": "Seseorang berniat membuka Instagram lima menit, lalu satu jam berlalu. Hal yang sama terulang hampir setiap malam. Apa akar kejadian itu?",
+        "options": [
+          "Kemampuannya menahan diri yang masih lemah",
+          "Rancangan aplikasi yang ia buka",
+          "Tenaganya yang terkuras seharian",
+          "Kadar dopaminnya yang rendah"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebiasaan menatap layar lebih lama dari niat awal berakar pada cara aplikasi dirancang untuk menahan perhatian. Insinyur dan psikolog perilaku bekerja agar kamu terus menatap layar, jadi pengalaman itu tidak menandakan karakter yang lemah.",
+        "evidence_quote": "berakar pada cara aplikasi dirancang untuk menahan perhatianmu selama mungkin",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi edit foto bisa dipakai gratis dan penuh iklan. Dalam ekonomi perhatian, siapa pelanggannya dan apa barang yang dijual?",
+        "options": [
+          "Pelanggannya pengiklan, barangnya perhatian pengguna",
+          "Pelanggannya pengiklan, barangnya fitur edit foto",
+          "Pelanggannya pengguna, barangnya tayangan iklan",
+          "Pelanggannya pengguna, barangnya fitur edit foto"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada layanan gratis, yang membayar adalah pengiklan. Mereka membeli perhatian pengguna, sedangkan fitur edit foto diberikan kepada pengguna secara gratis.",
+        "evidence_quote": "Perhatianmu adalah komoditas yang dijual kepada pengiklan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ponselmu bergetar di dalam tas. Kamu baru bisa membukanya lima menit kemudian, dan isinya ternyata kabar baik. Kapan dopamin mulai dilepaskan?",
+        "options": [
+          "Saat kamu menyimpan ponsel dengan lega",
+          "Saat kamu membaca kabar baik di layar",
+          "Saat kamu menebak-nebak siapa pengirimnya",
+          "Saat kamu selesai membalas pesan itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Dopamin berkaitan dengan pencarian dan antisipasi, jadi pelepasannya terjadi ketika kamu mengharapkan hadiah. Anggapan bahwa dopamin baru muncul saat kabar baik terbaca berasal dari salah kira bahwa dopamin adalah hormon kebahagiaan.",
+        "evidence_quote": "Dopamin dilepaskan saat kita **mengharapkan** hadiah, sebelum hadiah itu benar-benar didapat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang sama-sama mendapat 50 likes. Yang pertama berharap 20, yang kedua berharap 200. Apa yang diperkirakan oleh rumus kepuasan?",
+        "options": [
+          "Orang kedua lebih puas, sebab ia menunggu hasil lebih lama",
+          "Orang pertama lebih puas, sebab hasilnya di atas harapan",
+          "Keduanya sama puas, sebab jumlah likes yang diterima setara",
+          "Orang kedua lebih puas, sebab harapan tinggi memicu dopamin"
+        ],
+        "answer_index": 1,
+        "explanation": "Kepuasan dihitung dari realitas dikurangi ekspektasi, sehingga hasil yang sama bisa terasa berbeda. Harapan tinggi memang terkait dopamin, tetapi dalam rumus ini harapan mengurangi kepuasan.",
+        "evidence_quote": "\\text{Kepuasan} = \\text{Realitas} - \\text{Ekspektasi}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim mengusulkan beranda yang hanya memuat konten bagus setiap kali dibuka. Apa akibat yang diperkirakan dari gagasan Variable Rewards?",
+        "options": [
+          "Pengguna tetap terikat karena gerakan tarik layarnya sama",
+          "Pengguna makin lama menggulir karena tiap konten memuaskan",
+          "Pengguna lebih cepat bosan karena hasilnya bisa ditebak",
+          "Pengguna lebih sering membuka beranda karena percaya mutunya"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang mengikat adalah ketidakteraturan. Karena sebagian konten biasa saja, otak terus mencari yang menarik, seperti orang yang menarik tuas mesin judi lagi dan lagi. Bila semuanya bagus, tidak ada lagi yang perlu dicari dan rasa bosan datang.",
+        "evidence_quote": "Jika setiap kali membuka aplikasi kamu mendapatkan konten yang sama atau selalu bagus, kamu akan cepat bosan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sudah lama tidak membuka sebuah aplikasi. Lalu muncul kabar bahwa seorang teman menandaimu di sebuah foto. Dorongan apa yang dipakai fitur itu?",
+        "options": [
+          "Kesopananmu diuji karena pesan sudah terbaca",
+          "Status sosialmu terlihat dalam bentuk angka",
+          "Prestasimu terancam hilang bila kamu absen",
+          "Identitasmu ikut terlibat karena disebut"
+        ],
+        "answer_index": 3,
+        "explanation": "Tags dan mentions menarikmu kembali karena namamu disebut. Angka status sosial adalah cara kerja likes, sedangkan tekanan soal kesopanan datang dari centang biru.",
+        "evidence_quote": "Memaksa kita untuk kembali ke aplikasi karena nama kita disebut (identitas kita terlibat)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin membantu temanmu mendapatkan lagi hal yang dihilangkan oleh infinite scroll. Perubahan mana pada aplikasinya yang paling mengena?",
+        "options": [
+          "Beranda dibagi per halaman dengan tombol untuk lanjut",
+          "Titik merah dihapus dari ikon di layar utamanya",
+          "Beranda disaring sehingga hanya memuat teman dekat",
+          "Jumlah likes disembunyikan dari setiap unggahan"
+        ],
+        "answer_index": 0,
+        "explanation": "Infinite scroll menghilangkan sinyal berhenti, seperti halaman terakhir pada koran atau bab penutup pada buku. Halaman yang berujung mengembalikan sinyal itu. Beranda berisi teman dekat tetap bisa digulir tanpa dasar.",
+        "evidence_quote": "Menghilangkan \"sinyal berhenti\". Di masa lalu, koran memiliki halaman terakhir dan buku memiliki bab penutup",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu berniat menonton satu episode saja. Begitu tamat, episode kedua langsung terputar dan kamu ikut menontonnya. Apa yang dimanfaatkan oleh Autoplay?",
+        "options": [
+          "Rangkaian tontonan terasa sayang untuk diputus",
+          "Meneruskan terasa lebih ringan daripada bertindak",
+          "Daftar episode terasa seperti tidak berujung",
+          "Kelanjutan cerita terasa sulit untuk ditebak"
+        ],
+        "answer_index": 1,
+        "explanation": "Autoplay memanfaatkan inersia kognitif: berhenti menuntut tindakan, sedangkan menonton tidak. Tontonan tanpa ujung lebih menggambarkan infinite scroll, yang bekerja dengan menghilangkan sinyal berhenti.",
+        "evidence_quote": "karena terus menonton lebih mudah daripada mengambil tindakan untuk berhenti",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah menulis komentar di foto seorang teman, kamu membuka aplikasi itu empat kali dalam satu jam. Tahap mana dari sesi media sosial yang paling menjelaskannya?",
+        "options": [
+          "Tindakan, sebab tanganmu merogoh saku secara otomatis",
+          "Hadiah variabel, sebab isi beranda berubah setiap kali dibuka",
+          "Pemicu, sebab rasa bosanmu muncul lagi setiap kali selesai",
+          "Investasi, sebab kamu sudah menanam sesuatu di aplikasi itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Komentar yang kamu tulis ibarat menanam saham di aplikasi itu, sehingga kamu kembali untuk melihat balasannya. Tahap lain juga ada dalam sebuah sesi, tetapi keempat kunjungan ini bermula dari komentarmu.",
+        "evidence_quote": "Sekarang kamu telah \"menanam saham\" dan akan terus kembali",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap malam seseorang mengirim foto dinding kamar kepada temannya lewat aplikasi, karena hitungan harinya sudah mencapai 200. Mekanisme psikologi mana yang bekerja?",
+        "options": [
+          "Classical Conditioning",
+          "Variable Rewards",
+          "Loss Aversion",
+          "Lack of Stopping Cues"
+        ],
+        "answer_index": 2,
+        "explanation": "Ia berkirim foto karena takut kehilangan prestasi yang sudah dibangun, seperti pada Snapstreaks. Classical Conditioning menjelaskan refleks mengecek ponsel akibat notifikasi, sedangkan di sini yang mendorongnya adalah angka 200 itu.",
+        "evidence_quote": "Takut kehilangan \"prestasi\" yang sudah dibangun",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/03_menentukan-nilai-nilai-inti-kehidupan.html": [
+      {
+        "question": "Malam ini juga temanmu menghapus semua media sosial. Sebulan kemudian semuanya terpasang lagi. Langkah apa yang ia lewatkan di awal?",
+        "options": [
+          "Menjawab mengapa ia ingin melakukannya",
+          "Mengukur lama pemakaian tiap aplikasinya",
+          "Memilah aplikasi yang dihapus lebih dulu",
+          "Mencari teman yang menjalani hal serupa"
+        ],
+        "answer_index": 0,
+        "explanation": "Diet digital gagal ketika dimulai dengan menghapus aplikasi tanpa tahu alasannya. Tanpa kompas internal, godaan untuk mengunduh lagi akan menang. Memilah urutan atau mengukur pemakaian hanya mengatur caranya, sedangkan alasannya tetap kosong.",
+        "evidence_quote": "Mereka langsung menghapus aplikasi tanpa tahu **mengapa** mereka melakukannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengikuti lima kursus daring, tiga tantangan viral, dan dua komunitas yang direkomendasikan aplikasi. Ia lelah dan merasa tidak ke mana-mana. Bagaimana perumpamaan kompas dan peta membaca keadaannya?",
+        "options": [
+          "Kompasnya terlalu banyak, sehingga arahnya bertabrakan",
+          "Petanya banyak, sedangkan kompasnya belum ada",
+          "Petanya keliru, sehingga perlu diganti yang baru",
+          "Kompasnya ada, sedangkan petanya kurang lengkap"
+        ],
+        "answer_index": 1,
+        "explanation": "Peta melambangkan teknologi yang menawarkan ribuan jalan, sedangkan kompas melambangkan nilai inti. Tanpa kompas, orang berputar-putar mengikuti rute dari algoritma. Mengganti peta hanya menambah pilihan jalan.",
+        "evidence_quote": "kamu hanya akan berputar-putar tanpa arah, kelelahan mengikuti rute yang ditentukan oleh algoritma orang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga momen paling membanggakan bagi seseorang adalah memasak untuk tetangga saat banjir, mengajar anak-anak membaca tanpa bayaran, dan mengumpulkan buku untuk taman baca. Nilai inti mana yang paling tampak dari ketiganya?",
+        "options": [
+          "Otonomi",
+          "Kreativitas",
+          "Kontribusi",
+          "Pembelajaran"
+        ],
+        "answer_index": 2,
+        "explanation": "Pengalaman puncak dibaca untuk mencari kualitas yang hadir di dalamnya. Ketiga momen itu sama-sama memberi sesuatu bagi lingkungan sekitar. Pembelajaran memang tersirat saat ia mengajar dan mengumpulkan buku, tetapi tidak ada dalam momen memasak.",
+        "evidence_quote": "kualitas apa yang hadir dalam momen tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari daftar nilai, seseorang menandai \"pembelajaran\" karena menurutnya orang dewasa semestinya terus belajar. Ia sendiri kurang tergerak oleh nilai itu. Apa yang sebaiknya ia lakukan?",
+        "options": [
+          "Melewatinya, sebab daftar awal hanya memuat tiga nilai",
+          "Melewatinya, walau nilai itu terdengar baik",
+          "Menyimpannya, sebab minat bisa tumbuh kemudian",
+          "Menaruhnya di urutan ketiga sebagai penyeimbang"
+        ],
+        "answer_index": 1,
+        "explanation": "Nilai yang hanya terasa seharusnya penting sebaiknya dilewati, sebaik apa pun kedengarannya. Jumlah tidak menjadi alasannya, karena daftar awal boleh memuat 5 sampai 10 nilai. Menaruhnya di urutan ketiga tetap menjadikannya patokan untuk menilai setiap aplikasi.",
+        "evidence_quote": "Pilih yang *benar-benar* penting bagimu, dan lewati nilai yang hanya terasa *seharusnya* penting",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat alat diberi skor kegunaan untuk nilai inti dan skor gangguan. Alat mana yang bernilai paling tinggi menurut rumus Nilai Alat?",
+        "options": [
+          "Kegunaan 3 dan gangguan 1",
+          "Kegunaan 9 dan gangguan 5",
+          "Kegunaan 6 dan gangguan 3",
+          "Kegunaan 8 dan gangguan 4"
+        ],
+        "answer_index": 0,
+        "explanation": "Nilai alat adalah kegunaan dibagi gangguan, jadi 3 dibagi 1 menghasilkan 3, sedangkan yang lain paling tinggi 2. Alat dengan kegunaan 9 tampak unggul, tetapi gangguannya menekan nilainya menjadi 1,8.",
+        "evidence_quote": "\\text{Nilai Alat} = \\frac{\\text{Kegunaan untuk Nilai Inti}}{\\text{Gangguan yang Dihasilkan}}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua aplikasi dipasang demi nilai Koneksi. Yang satu dipakai menelepon ibu di kota lain, yang lain untuk melihat kabar kenalan lama yang jarang ditemui. Mengapa yang kedua lebih pantas dihapus?",
+        "options": [
+          "Kenalan lama berada di luar nilai Koneksi",
+          "Nilai Koneksi cukup diwakili satu alat",
+          "Hubungan yang ditopangnya dangkal",
+          "Jumlah orang yang dijangkaunya sedikit"
+        ],
+        "answer_index": 2,
+        "explanation": "Alat dinilai dari sumbangan nyatanya pada nilai inti. Melihat kabar kenalan secara dangkal menyumbang sedikit, sedangkan menelepon keluarga jauh sungguh menopang Koneksi. Kenalan lama tetap termasuk urusan Koneksi, jadi yang membedakan adalah mutu hubungannya.",
+        "evidence_quote": "Melihat update dari orang yang jarang ditemui secara dangkal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Nilai inti Maya, seorang desainer grafis, adalah Keahlian, Keluarga, dan Keheningan. Ia menghapus Twitter yang biasa dipakai memantau tren desain, lalu berlangganan satu majalah desain cetak. Apa peran majalah itu?",
+        "options": [
+          "Memberi waktu tenang demi nilai Keheningan",
+          "Tetap memenuhi nilai Keahlian lewat jalan lain",
+          "Mengurangi waktu layar tanpa terkait nilai tertentu",
+          "Menyajikan tren yang lebih pasti untuk diikuti"
+        ],
+        "answer_index": 1,
+        "explanation": "Maya masih ingin mengasah keahliannya, sedangkan Twitter membuatnya insecure dan kehilangan fokus berkarya. Majalah melayani nilai yang sama. Keheningan ia penuhi dengan cara lain, dan hasil akhirnya ia lebih kreatif tanpa sekadar menjiplak tren.",
+        "evidence_quote": "menggantinya dengan langganan satu majalah desain fisik berkualitas untuk memenuhi nilai **Keahlian**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Maya menghapus aplikasi podcast yang sering menemaninya berjalan kaki. Salah satu nilai intinya adalah Keheningan. Apa yang ia cari dari waktu berjalan itu?",
+        "options": [
+          "Suasana yang cukup tenang untuk mendengar alam",
+          "Perhatian penuh pada gerak kaki dan napasnya",
+          "Istirahat bagi telinga setelah seharian bekerja",
+          "Ruang berpikir yang bebas dari gagasan orang lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Podcast mengisi kepala Maya dengan pemikiran orang lain. Yang ia hindari adalah pikiran luar yang terus masuk itu, jadi istirahat bagi telinga tidak menjadi alasannya.",
+        "evidence_quote": "memberinya ruang berpikir tanpa intervensi pemikiran orang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memakai aplikasi panggilan video agar dekat dengan adikmu, dan kedekatan itu salah satu nilai intimu. Adikmu tinggal dua rumah dari rumahmu. Pertanyaan mana yang paling mungkin mengubah keputusanmu tentang aplikasi itu?",
+        "options": [
+          "Adakah cara tanpa layar yang lebih baik?",
+          "Berapa menit sehari aplikasi ini kupakai?",
+          "Apakah adikku juga suka memakai aplikasi ini?",
+          "Apakah aplikasi ini mendukung nilai intiku?"
+        ],
+        "answer_index": 0,
+        "explanation": "Aplikasi itu memang mendukung nilaimu, jadi pertanyaan tentang nilai akan meloloskannya. Saringan berikutnya menanyakan apakah ia cara terbaik. Untuk adik yang tinggal sedekat itu, alternatif non-digital bisa lebih baik.",
+        "evidence_quote": "Atau adakah alternatif non-digital yang lebih baik?",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Temanmu mengeluh, \"Digital minimalisme cuma soal menahan diri dari hal yang menyenangkan.\" Gambaran mana yang lebih tepat?",
+        "options": [
+          "Menghemat waktu supaya tujuan karier lebih cepat tercapai",
+          "Mengistirahatkan pikiran supaya hiburan bisa dinikmati lagi",
+          "Melatih kemauan supaya hidup menjadi lebih kuat dan disiplin",
+          "Melepas hiburan dangkal supaya mendapat pengalaman bermakna"
+        ],
+        "answer_index": 3,
+        "explanation": "Digital minimalisme digambarkan sebagai pertukaran yang menguntungkan: ada yang dilepas dan ada yang didapat kembali. Melatih kemauan masih memandangnya sebagai usaha menahan diri, persis seperti keluhan temanmu.",
+        "evidence_quote": "Kamu menukar hiburan dangkal demi mendapatkan kembali pengalaman hidup yang lebih bermakna",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/04_metode-digital-declutter-pembersihan-total.html": [
+      {
+        "question": "Temanmu bertahan 30 hari tanpa media sosial. Pada hari ke-31 ia memasang semuanya lagi dan berkata, \"Aku lulus.\" Tujuan digital declutter mana yang belum ia capai?",
+        "options": [
+          "Menghilangkan keinginannya membuka media sosial",
+          "Memilah aplikasi mana yang memberi nilai nyata",
+          "Menurunkan waktu layarnya sampai batas yang tetap",
+          "Mengenali keadaan yang memicunya membuka ponsel"
+        ],
+        "answer_index": 1,
+        "explanation": "Jeda 30 hari dipakai untuk mencari tahu teknologi mana yang berguna dan mana yang sekadar mencuri perhatian. Bertahan sampai akhir baru menyediakan kesempatan itu. Memasang semuanya sekaligus melewatkan pemilahannya.",
+        "evidence_quote": "Lewat jeda itu kamu mencari tahu teknologi mana yang memberi nilai nyata untuk hidupmu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sedang menyusun aturan main sebelum masa 30 hari. Mana yang masuk kategori opsional?",
+        "options": [
+          "Aplikasi berita yang kamu baca setiap pagi",
+          "Aplikasi peta yang kamu andalkan mencari alamat",
+          "Aplikasi chat yang dipakai kantormu membagi tugas",
+          "Aplikasi bank yang kamu pakai membayar tagihan"
+        ],
+        "answer_index": 0,
+        "explanation": "Rutin dibaca belum membuat sebuah aplikasi wajib dipertahankan, dan takut ketinggalan berita juga tidak berlaku sebagai alasan. Ketiga aplikasi lain tetap digunakan karena menghentikannya mengganggu pekerjaan harian atau fungsi dasar kehidupan pribadi.",
+        "evidence_quote": "Alasan seperti \"takut ketinggalan berita terkini\" atau sekadar pelarian saat bosan tidak berlaku",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang penjual kue menerima seluruh pesanan lewat pesan Instagram, aplikasi yang biasanya dianggap opsional. Bagaimana ia sebaiknya menggolongkan pemakaian untuk pesanan itu?",
+        "options": [
+          "Tetap digunakan, sebab ia bisa tertinggal tren kue terbaru",
+          "Opsional, sebab jeda 30 hari berlaku untuk tiap aplikasi",
+          "Opsional, sebab media sosial tergolong sarana hiburan",
+          "Tetap digunakan, sebab usahanya terganggu tanpa itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Penentunya adalah akibat bila alat itu dihentikan. Bagi penjual ini, pesan Instagram menopang operasional kerja harian. Contoh klasifikasi yang menaruh Instagram sebagai hiburan tidak mengubah ukuran itu, dan takut tertinggal tren tetap alasan yang tidak sah.",
+        "evidence_quote": "Mengganggu jalannya operasional utama pekerjaan harian",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pada hari kelima puasa digital, seseorang gelisah dan tangannya terus merogoh saku. Ia menyimpulkan bahwa ia memang membutuhkan aplikasi yang dihapus. Apa yang membuat kesimpulan itu lemah?",
+        "options": [
+          "Kegelisahan itu lazim di awal dan baru reda setelah hari ke-30 lewat",
+          "Kegelisahan itu timbul karena aturannya terlalu ketat",
+          "Kegelisahan itu hanya muncul bila persiapannya kurang",
+          "Kegelisahan itu lazim di awal dan perlahan reda sejak minggu kedua"
+        ],
+        "answer_index": 3,
+        "explanation": "Gelisah, refleks merogoh saku, dan bosan parah adalah ciri minggu pertama. Rasa itu perlahan reda pada minggu kedua dan ketiga, jadi kemunculannya pada hari kelima belum membuktikan kebutuhan.",
+        "evidence_quote": "Perlahan rasa gelisah itu reda",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada hari ke-10 kamu merasa yakin harus memasang lagi sebuah game. Apa untungnya menunda keputusan itu sampai minggu keempat?",
+        "options": [
+          "Kamu sudah punya kegiatan lain yang menggantikan game itu",
+          "Kamu baru mulai sadar berapa banyak waktu luang yang tersisa",
+          "Kamu lebih bisa mengenali kebiasaan yang sungguh dirindukan",
+          "Kamu sudah terbiasa sehingga game itu tidak menarik lagi"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada minggu keempat pikiran lebih jernih, sehingga kerinduan yang sungguhan bisa dibedakan dari yang lain. Kesadaran tentang banyaknya waktu luang muncul lebih awal, yaitu pada minggu kedua dan ketiga.",
+        "evidence_quote": "Di titik ini kamu bisa membedakan mana kebiasaan yang benar-benar dirindukan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah aplikasi belajar piano mendapat skor manfaat 9 dan gangguan 4. Relevansinya 0, karena kamu tidak bermain piano. Berapa nilainya menurut rumus penyaringan digital declutter?",
+        "options": [
+          "−4",
+          "5",
+          "9",
+          "0"
+        ],
+        "answer_index": 0,
+        "explanation": "Manfaat dikalikan relevansi, lalu dikurangi gangguan: 9 × 0 − 4 = −4. Jawaban 5 muncul bila relevansi dilupakan, padahal aplikasi sebagus apa pun tidak menolongmu bila tidak relevan dan gangguannya tetap ada.",
+        "evidence_quote": "\\text{Nilai} = (\\text{Manfaat} \\times \\text{Relevansi}) - \\text{Gangguan}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Demi persahabatan yang sangat ia hargai, seseorang ingin memasang lagi Instagram untuk melihat foto sahabat lamanya. Aturannya sudah persis: sepuluh menit tiap Minggu lewat laptop. Mengapa aplikasi itu tetap bisa gagal di tahap penyaringan?",
+        "options": [
+          "Instagram sudah digolongkan opsional sejak awal",
+          "Sepuluh menit pun masih membuka peluang distraksi",
+          "Menelepon sahabatnya lebih optimal untuk tujuan itu",
+          "Melihat foto sahabat termasuk hiburan semata"
+        ],
+        "answer_index": 2,
+        "explanation": "Syarat pertama dan ketiga sudah ia penuhi, yaitu hal yang dihargai dan aturan main. Yang belum terpenuhi adalah syarat kedua: alat itu harus menjadi cara paling optimal. Status opsional hanya menentukan apa yang dihentikan selama 30 hari.",
+        "evidence_quote": "menelepon langsung kawan lama lebih berharga daripada sekadar melihat *update* fotonya di Instagram",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah masa puasa, kamu memasang lagi LinkedIn. Kariermu sangat penting bagimu, dan setelah dibandingkan, aplikasi itu memang cara terbaik untuk mendukungnya. Syarat penyaringan mana yang masih harus kamu penuhi?",
+        "options": [
+          "Memastikan kamu merindukannya sampai minggu keempat",
+          "Memastikan aplikasi itu relevan dengan hal yang kamu hargai",
+          "Memastikan pemakaiannya kurang dari 30 menit sehari",
+          "Mengetahui persis kapan dan lewat apa kamu membukanya"
+        ],
+        "answer_index": 3,
+        "explanation": "Dua syarat pertama sudah lolos: aplikasi itu mendukung hal yang kamu hargai dan menjadi cara paling optimal. Sisanya adalah aturan main yang persis, misalnya hanya lewat browser laptop. Tanpa itu, aplikasi yang berguna pun bisa menjadi sumber distraksi baru.",
+        "evidence_quote": "kamu harus tahu persis aturan main dalam menggunakannya agar tidak menjadi sumber distraksi baru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang memulai declutter dengan alasan yang kuat. Semua aplikasi hiburan sudah dihapus dan aturannya jelas. Namun, pada malam kedua semuanya terpasang lagi. Persiapan apa yang paling mungkin ia lewatkan?",
+        "options": [
+          "Teman yang ikut mengawasi puasanya",
+          "Rencana kegiatan untuk waktu luangnya",
+          "Masa percobaan beberapa hari sebelum mulai",
+          "Pemblokir yang mencegah pemasangan ulang"
+        ],
+        "answer_index": 1,
+        "explanation": "Banyak orang gagal menuntaskan declutter karena tidak punya rencana untuk mengisi waktu yang kosong. Pemblokir bisa menahan pemasangan ulang, tetapi malamnya tetap kosong dan tangan akan kembali mencari ponsel.",
+        "evidence_quote": "karena absennya rencana untuk mengisi kekosongan waktu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah sebulan berpuasa, Andi, seorang desainer grafis, memasang lagi Instagram. Aturan mana yang menunjukkan bahwa aplikasi itu layak kembali?",
+        "options": [
+          "Kapan saja terasa perlu, lewat ponsel atau desktop, untuk riset desain",
+          "Tiap malam 30 menit lewat desktop, supaya tidak tertinggal kabar",
+          "Tiap Jumat 30 menit lewat desktop, untuk riset desain",
+          "Tiap malam 30 menit lewat desktop, sebagai hiburan seusai kerja"
+        ],
+        "answer_index": 2,
+        "explanation": "Instagram kembali karena dua hal hadir bersama: keperluan yang ia hargai dan aturan main yang persis. Takut tertinggal kabar tidak berlaku sebagai alasan. Riset yang boleh dibuka kapan saja lewat perangkat apa saja punya tujuan, tetapi aturan mainnya belum ada.",
+        "evidence_quote": "dibatasi hanya lewat desktop setiap hari Jumat selama 30 menit demi keperluan riset desain",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_prinsip-optimalisasi-penggunaan-alat-seni-menajamk.html": [
+      {
+        "question": "Setelah declutter, ponselmu tinggal berisi enam aplikasi yang memang kamu perlukan. Namun, perhatianmu masih mudah terpecah. Apa langkah yang paling sesuai?",
+        "options": [
+          "Mengulang puasa 30 hari sampai pikiranmu jernih",
+          "Mengelompokkannya dalam folder menurut kegunaan",
+          "Mengatur ulang fitur dan akses tiap aplikasi",
+          "Memangkasnya sampai tersisa dua atau tiga saja"
+        ],
+        "answer_index": 2,
+        "explanation": "Declutter memilih alat, sedangkan optimalisasi mengasah alat yang lolos supaya melayani nilai intimu. Memiliki sedikit aplikasi tidak otomatis membuatmu tenang, jadi memangkasnya lagi belum menyentuh cara pakainya.",
+        "evidence_quote": "Memiliki sedikit alat tidak otomatis membuat kamu menjadi produktif atau tenang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang koki andal mengandalkan satu pisau berkualitas. Keputusan mana tentang aplikasi pengelola tugas yang paling sejalan dengan kebiasaan koki itu?",
+        "options": [
+          "Berpindah ke aplikasi baru setiap kali fiturnya lebih lengkap",
+          "Memakai aplikasi berbeda yang khusus untuk tiap jenis tugas",
+          "Mendalami satu aplikasi sampai kamu mahir memakainya",
+          "Memakai satu aplikasi seperlunya tanpa mempelajari fiturnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang membuat satu alat efektif adalah penguasaan yang mendalam. Memakai satu aplikasi tanpa mempelajarinya baru memenuhi separuhnya. Aplikasi khusus untuk tiap jenis tugas mirip gadget dapur satu fungsi: masing-masing membawa biaya perawatan mental.",
+        "evidence_quote": "Menguasai satu alat secara mendalam jauh lebih efektif daripada sekadar tahu sedikit-sedikit tentang sepuluh alat berbeda",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu memakai tablet untuk berlatih menggambar. Langkah mana yang menerapkan aturan satu fungsi utama?",
+        "options": [
+          "Memasang beragam aplikasi seni di tablet itu",
+          "Menjadwalkan jam khusus menggambar di tablet itu",
+          "Menaruh aplikasi gambar di halaman depan tablet itu",
+          "Menghapus game dan browser dari tablet itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Aturan ini mengkhususkan perangkat pada satu tujuan dengan menghapus atau membatasi hal lain di dalamnya. Jadwal menggambar mengatur waktumu, sedangkan tabletnya tetap bisa menyedot perhatian ke mana-mana.",
+        "evidence_quote": "hapus atau batasi semua browser dan aplikasi hiburan dari dalamnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin lebih sering mencatat ide. Pengaturan ponsel mana yang menghilangkan friksi pada kegiatan itu?",
+        "options": [
+          "Jumlah catatan harianmu tampil dalam bentuk grafik",
+          "Aplikasi catatan terbuka lewat satu perintah suara",
+          "Media sosial terkunci sampai kamu mencatat satu ide",
+          "Ponsel mengingatkanmu mencatat setiap dua jam"
+        ],
+        "answer_index": 1,
+        "explanation": "Friksi adalah hambatan antara kamu dan kegiatan itu, jadi menghilangkannya berarti mempersingkat jalan masuk. Pengingat berkala mendorongmu mencatat, tetapi langkah untuk membuka aplikasinya tetap sama panjang.",
+        "evidence_quote": "Atur agar aplikasi meditasi atau pencatat ide langsung terbuka lewat satu klik atau perintah suara",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu masih butuh aplikasi belanja untuk keperluan bulanan, tetapi sering membukanya tanpa rencana. Langkah mana yang menambah friksi tanpa menutup aksesmu?",
+        "options": [
+          "Menghapus akun dan berbelanja di toko terdekat",
+          "Keluar dari akun setiap kali selesai berbelanja",
+          "Mencatat jumlah belanja di setiap akhir bulan",
+          "Mematikan notifikasi promo dari aplikasi itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Keharusan mengetik ulang sandi memberi jeda untuk bertanya apakah kamu sungguh ingin melakukannya sekarang. Mematikan promo mengurangi pemicunya, tetapi jalan masuk ke aplikasi tetap mulus. Menghapus akun menutup alat yang masih kamu butuhkan.",
+        "evidence_quote": "Tuntutan untuk selalu mengetik ulang sandi memberi jeda bagi otak kamu untuk merenung sejenak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang membersihkan layar utama ponselnya dan membuka aplikasi hanya lewat kolom pencarian. Apa yang paling langsung berubah karena kebiasaan itu?",
+        "options": [
+          "Keinginannya menggulir setelah aplikasi terbuka",
+          "Lamanya ia bertahan di tiap aplikasi",
+          "Kesadarannya saat membuka aplikasi",
+          "Banyaknya notifikasi yang ia terima"
+        ],
+        "answer_index": 2,
+        "explanation": "Mengetik nama aplikasi memaksa otak menyadari pilihannya, sehingga refleks menyentuh ikon berwarna-warni terhenti. Aplikasi dan notifikasinya tetap seperti semula, hanya jalan masuknya yang berubah.",
+        "evidence_quote": "Pendekatan ini memaksa otak mengetik nama aplikasi secara sadar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah alat punya nilai V = 8 dan gangguan D = 4. Setelah kamu mengatur ulang notifikasinya, D turun menjadi 1, sedangkan V tetap. Apa yang terjadi pada kegunaan alat itu?",
+        "options": [
+          "Tetap, karena nilai V tidak berubah",
+          "Naik menjadi delapan kali lipat",
+          "Naik menjadi dua kali lipat",
+          "Naik menjadi empat kali lipat"
+        ],
+        "answer_index": 3,
+        "explanation": "Kegunaan dihitung dengan U = V / D, jadi angkanya berubah dari 2 menjadi 8, yaitu empat kali lipat. Angka 8 adalah hasil akhirnya, sedangkan kelipatannya dihitung dari angka awal. Menekan gangguan saja sudah menaikkan kegunaan alat.",
+        "evidence_quote": "dirumuskan sebagai perbandingan antara Nilai yang dihasilkan ($V$) dengan Gangguan yang ditimbulkan ($D$)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa ingin laptopnya berperan seperti mesin tik selama mengerjakan skripsi. Pengaturan mana yang paling mendekati tujuan itu?",
+        "options": [
+          "Aplikasi tulis layar penuh dengan internet diblokir selama sesi",
+          "Aplikasi tulis daring yang menyimpan naskah secara otomatis",
+          "Aplikasi tulis di kiri dan halaman pencarian sumber di kanan",
+          "Aplikasi tulis layar penuh dengan semua notifikasi dimatikan"
+        ],
+        "answer_index": 0,
+        "explanation": "Mesin tik hanya bisa dipakai menulis. Laptop mendekatinya bila tampilannya penuh oleh tulisan dan internetnya diblokir selama sesi. Mematikan notifikasi menahan gangguan yang datang, tetapi laptop itu masih bisa dipakai berselancar.",
+        "evidence_quote": "laptop tersebut beralih fungsi dari alat berselancar di internet menjadi mesin tik modern yang hanya dipakai untuk menulis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Aplikasi catatan yang kamu andalkan untuk bekerja kini menampilkan feed berita di halaman depannya, dan kamu sering terseret membacanya. Apa yang sebaiknya kamu coba lebih dahulu?",
+        "options": [
+          "Mencari cara mematikan atau membatasi feed itu",
+          "Berlatih mengabaikan feed itu selama jam kerja",
+          "Pindah ke aplikasi catatan lain yang lebih bersih",
+          "Memilih topik feed yang berguna untuk pekerjaanmu"
+        ],
+        "answer_index": 0,
+        "explanation": "Optimalisasi memilah fitur yang membantu dan fitur yang mengganggu di dalam satu alat, lalu mencari cara mematikan yang mengganggu. Aplikasi baru membawa biaya perawatan mental sendiri, termasuk waktu untuk mempelajarinya.",
+        "evidence_quote": "Adakah cara untuk mematikan fitur pengganggu tersebut atau membatasi aksesnya?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pembaruan aplikasi kalendermu membawa lima fitur baru sekaligus. Sikap mana yang paling sesuai dengan prinsip optimalisasi?",
+        "options": [
+          "Menunda semuanya sampai banyak pengguna lain memujinya",
+          "Menyaringnya lewat nilai intimu tanpa mencoba semuanya",
+          "Menolak semuanya supaya aplikasinya tetap sederhana",
+          "Mencoba semuanya sekali, lalu menyimpan yang sesuai nilai intimu"
+        ],
+        "answer_index": 1,
+        "explanation": "Setiap fitur baru disaring dengan nilai inti, karena optimalisasi terus berjalan. Mencoba semuanya sekali adalah godaan yang perlu ditahan. Menolak semuanya juga melewatkan fitur yang mungkin melayani nilaimu.",
+        "evidence_quote": "tolak opsi yang tidak melayani nilai-nilai inti dan tahan godaan untuk mencoba semuanya",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_pentingnya-kesendirian-dan-refleksi-menemukan-kemb.html": [
+      {
+        "question": "Dua orang sama-sama sendirian pada malam Minggu. Yang satu tersiksa karena merasa tersisih dari teman-temannya. Yang lain mengolah pikirannya tanpa layar dan bacaan. Bagaimana keadaan mereka disebut?",
+        "options": [
+          "Keduanya kesepian dengan cara menghadapi yang berbeda",
+          "Yang satu kekurangan solitude, yang lain kesepian",
+          "Yang satu kesepian, yang lain mengalami solitude",
+          "Keduanya mengalami solitude dengan suasana hati berbeda"
+        ],
+        "answer_index": 2,
+        "explanation": "Kesepian adalah penderitaan karena merasa terisolasi, sedangkan solitude adalah keadaan pikiran yang bebas dari input orang lain. Sama-sama sendirian secara fisik tidak membuat keadaan keduanya sama.",
+        "evidence_quote": "Suatu kondisi penderitaan karena merasa terisolasi secara sosial",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Situasi mana yang paling tepat disebut solitude?",
+        "options": [
+          "Berkemah sendirian di gunung sambil membaca kumpulan esai",
+          "Duduk di halte yang ramai sambil merenungkan rencana hidup",
+          "Berjalan di taman sepi sambil mendengarkan siaran radio",
+          "Menyepi di kamar terkunci sambil menonton video ceramah"
+        ],
+        "answer_index": 1,
+        "explanation": "Solitude ditentukan oleh isi pikiran, sedangkan lokasi tidak menentukan. Esai, ceramah, dan siaran radio memasukkan pikiran orang lain, sehingga tempat yang sepi pun belum menghasilkan solitude.",
+        "evidence_quote": "Yang terpenting adalah apa yang terjadi di dalam pikiranmu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengikuti banyak podcast bermutu setiap hari. Saat ditanya pendapatnya sendiri, ia bingung menjawab. Bagaimana perumpamaan gelas menjelaskannya?",
+        "options": [
+          "Gelasnya terlalu kecil sehingga perlu dilatih membesar",
+          "Air yang dituang kurang jernih sehingga perlu dipilih",
+          "Gelasnya bocor sehingga air yang masuk cepat hilang",
+          "Air yang terus dituang menimbun air miliknya sendiri"
+        ],
+        "answer_index": 3,
+        "explanation": "Air melambangkan input dari luar, dan pemikiran asli bisa tumpah atau tertimbun bila penuangan tidak pernah berhenti. Memilih podcast yang lebih bagus tidak menolong, karena yang kurang adalah jedanya.",
+        "evidence_quote": "air yang sudah ada di dalam (pemikiran aslimu) akan tumpah atau tertimbun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang membaca dua puluh artikel tentang sejarah kotanya. Ia hafal banyak fakta, tetapi tidak bisa menjelaskan apa artinya bagi kota itu sekarang. Apa yang paling kurang?",
+        "options": [
+          "Jadwal membaca yang lebih teratur setiap hari",
+          "Waktu untuk merenungkan yang sudah dibaca",
+          "Catatan rapi dari setiap artikel yang dibaca",
+          "Artikel tambahan dari sudut pandang berbeda"
+        ],
+        "answer_index": 1,
+        "explanation": "Otak membutuhkan waktu untuk mengonsolidasikan informasi. Tanpa refleksi, fakta hanya menumpuk dan gagal menjadi pemahaman mendalam. Artikel tambahan menambah tumpukan yang sama.",
+        "evidence_quote": "Tanpa waktu refleksi, informasi hanya akan menumpuk menjadi tumpukan fakta yang tidak terorganisir",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu buntu mencari nama untuk usaha barumu. Kegiatan mana yang paling memberi kesempatan bagi Default Mode Network untuk bekerja?",
+        "options": [
+          "Membaca buku tentang sejarah nama merek di teras",
+          "Menyusun daftar kata lalu memasangkannya satu per satu",
+          "Mencuci piring sambil membiarkan pikiran melantur",
+          "Membahas pilihan nama dengan teman sambil minum kopi"
+        ],
+        "answer_index": 2,
+        "explanation": "Jaringan ini aktif saat kita melamun, dan kreativitas sering muncul dari kondisi itu. Obrolan, buku, dan daftar kata bisa memberi bahan, tetapi ketiganya belum memberi waktu bagi pikiran untuk melamun.",
+        "evidence_quote": "sebuah jaringan yang aktif justru saat kita sedang melamun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap kali cemas soal tugas akhir, seorang mahasiswa menonton video lucu sampai merasa ringan. Apa yang terjadi pada kecemasannya selama ia menonton?",
+        "options": [
+          "Tertutup tanpa sempat diproses",
+          "Bertambah karena tugasnya makin tertunda",
+          "Terolah pelan-pelan sambil ia tertawa",
+          "Mereda karena tekanannya tersalurkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Distraksi digital menutupi emosi tanpa memprosesnya, sehingga emosi itu terpendam dan bisa muncul kembali sebagai stres kronis atau burnout. Rasa ringan itu hanya sementara. Kecemasan yang terus mengganggu tetap perlu dibicarakan dengan tenaga profesional.",
+        "evidence_quote": "emosi tersebut hanya terpendam dan bisa muncul kembali",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang rutin berlatih menyendiri selama beberapa bulan. Menurut manfaat solitude, apa yang diperkirakan terjadi pada pertemuannya dengan teman-teman?",
+        "options": [
+          "Lebih bermutu, karena ia berhenti mencari validasi",
+          "Lebih jarang, karena ia makin nyaman menyendiri",
+          "Lebih bermutu, karena rasa rindunya sempat menumpuk",
+          "Lebih akrab, karena ia punya lebih banyak bahan cerita"
+        ],
+        "answer_index": 0,
+        "explanation": "Kemampuan menikmati kesendirian meningkatkan kualitas interaksi, karena kita berhenti mencari validasi instan dan lebih menghargai kehadiran. Rasa rindu tidak menjadi penyebabnya, dan pertemanan juga tidak perlu dikurangi.",
+        "evidence_quote": "kemampuan menikmati kesendirian justru meningkatkan kualitas interaksi dengan orang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu biasa berjalan kaki 20 menit sambil mendengarkan musik tenang. Apa yang perlu diubah agar kegiatan itu menjadi The Solitude Walk?",
+        "options": [
+          "Ponsel ditinggal di rumah dan musiknya pindah ke pemutar kecil",
+          "Ponsel dan earphone ditinggal di rumah",
+          "Musiknya diganti dengan rekaman suara alam",
+          "Earphone dilepas dan ponsel disenyapkan di saku"
+        ],
+        "answer_index": 1,
+        "explanation": "Jalan ini bertujuan mengamati lingkungan dan membiarkan pikiran berkelana, sehingga ponsel dan earphone wajib ditinggal. Menyenyapkan ponsel di saku baru memenuhi sebagian syaratnya. Mengganti ponsel dengan pemutar musik juga belum cukup, karena telingamu tetap terisi.",
+        "evidence_quote": "Ponsel wajib ditinggal di rumah, begitu juga earphone",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah keluarga ingin membuat Zona Bebas Input di rumah. Aturan mana yang paling tepat?",
+        "options": [
+          "Ponsel di meja makan harus diletakkan terbalik",
+          "Ponsel di kamar tidur hanya untuk membaca buku digital",
+          "Ponsel dan tablet tidak boleh masuk kamar tidur",
+          "Waktu layar tiap anggota keluarga dibatasi dua jam sehari"
+        ],
+        "answer_index": 2,
+        "explanation": "Zona bebas input adalah tempat atau waktu yang tidak dimasuki input digital, termasuk input yang bermutu. Ponsel yang diletakkan terbalik tetap ada di dalam zona. Batas dua jam mengurangi jumlahnya, tetapi tidak menyediakan ruang yang benar-benar bebas.",
+        "evidence_quote": "Tentukan waktu atau tempat tertentu yang tidak boleh dimasuki input digital sama sekali",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat mencoba diam sepuluh menit tanpa ponsel, kamu terus ingin meraihnya. Bagaimana rasa itu sebaiknya kamu baca?",
+        "options": [
+          "Petunjuk bahwa suasananya kurang tenang untuk latihan",
+          "Petunjuk bahwa kamu sedang lelah dan perlu tidur lebih dulu",
+          "Petunjuk bahwa kamu kurang cocok dengan latihan menyendiri",
+          "Petunjuk seberapa besar kamu bergantung pada input luar"
+        ],
+        "answer_index": 3,
+        "explanation": "Kegelisahan itu layak diamati, karena menunjukkan besarnya ketergantunganmu pada input luar. Menyimpulkan bahwa latihan ini tidak cocok untukmu melewatkan petunjuk tersebut. Cukup diam sepuluh menit dan biarkan pikiranmu berbicara.",
+        "evidence_quote": "Jika ada kegelisahan untuk meraih ponsel, itu menunjukkan seberapa besar ketergantunganmu pada input eksternal",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_membangun-rekreasi-berkualitas-tinggi-menemukan-ke.html": [
+      {
+        "question": "Seseorang mengganti kebiasaan menonton video pendek dengan membaca ulasan alat pertukangan di forum setiap malam. Setelah sebulan, rasa puasnya tetap tipis. Apa penjelasan yang paling sesuai?",
+        "options": [
+          "Kegiatan barunya masih minim keterampilan dan usaha",
+          "Kegiatan barunya terlalu jauh dari minat pribadinya",
+          "Kegiatan barunya belum cukup lama untuk jadi kebiasaan",
+          "Kegiatan barunya belum diberi jam tetap di kalender"
+        ],
+        "answer_index": 0,
+        "explanation": "Membaca forum berada di dekat kutub pasif, sama seperti mengecek linimasa. Rekreasi berkualitas tinggi menuntut gerak, keterampilan, atau interaksi langsung. Jam tetap di kalender membantu menjaga waktunya, tetapi sifat kegiatannya tidak berubah.",
+        "evidence_quote": "rekreasi berkualitas tinggi menuntut kita bergerak, mengasah keterampilan, atau berinteraksi langsung dengan orang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kepuasan digambarkan dengan S = ∫(Skill × Effort) dt. Kegiatan A bernilai Skill 2 dan Effort 3 selama 2 jam. Kegiatan B bernilai Skill 4 dan Effort 3 selama 1 jam. Jika semua nilai tetap sepanjang kegiatan, bagaimana perbandingan S keduanya?",
+        "options": [
+          "S kegiatan B dua kali lebih besar daripada S kegiatan A",
+          "S kegiatan A sedikit lebih besar daripada S kegiatan B",
+          "S kegiatan A sama besar dengan S kegiatan B",
+          "S kegiatan A dua kali lebih besar daripada S kegiatan B"
+        ],
+        "answer_index": 2,
+        "explanation": "Untuk A, 2 × 3 × 2 = 12. Untuk B, 4 × 3 × 1 = 12. B tampak dua kali lebih besar kalau lama kegiatannya lupa dihitung, padahal kepuasan dijumlahkan sepanjang waktu.",
+        "evidence_quote": "yang digunakan sepanjang waktu ($t$), semakin besar total kepuasan ($S$) yang akan kamu rasakan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di sela pekerjaan kantor, seseorang menjahit kancing kemejanya yang lepas dan merasa puas. Ciri kegiatan analog mana yang paling menjelaskan rasa itu?",
+        "options": [
+          "Hasilnya bertahan lama sehingga manfaatnya terus terasa",
+          "Gerakannya berulang sehingga pikirannya bisa beristirahat",
+          "Caranya sederhana sehingga kemungkinan gagalnya kecil",
+          "Akibat dari tindakannya segera tampak di depan mata"
+        ],
+        "answer_index": 3,
+        "explanation": "Kegiatan analog memberi umpan balik seketika: kancing yang tadinya lepas kini terpasang. Kesederhanaan memang membuat kegiatan mudah dimulai, tetapi rasa puasnya dikaitkan dengan hasil yang langsung terlihat.",
+        "evidence_quote": "Aktivitas analog memberikan umpan balik secara instan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penyunting foto bekerja di depan komputer sepanjang hari. Ia mencari hobi yang menjadi jangkar bagi pikirannya sekaligus menumbuhkan rasa berdaya. Mana yang paling sesuai?",
+        "options": [
+          "Mendengarkan piringan hitam di ruang tamu",
+          "Mengumpulkan kartu pos lama dari pasar loak",
+          "Menambal sendiri tas kanvas lama yang sobek",
+          "Belajar ilustrasi lewat aplikasi gambar"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasa berdaya muncul dari membuat atau memperbaiki sesuatu sendiri di dunia analog. Mengumpulkan kartu pos memang jauh dari layar, tetapi belum menghasilkan karya. Ilustrasi lewat aplikasi menuntut keterampilan, tetapi masih berkutat dengan bit dan piksel.",
+        "evidence_quote": "kembali ke dunia analog bisa menjadi semacam jangkar bagi pikiran",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua sahabat yang tinggal sekota berkirim pesan setiap hari, tetapi hubungannya terasa hambar. Perubahan mana yang paling memulihkan kehadiran penuh di antara mereka?",
+        "options": [
+          "Panggilan video panjang setiap akhir pekan",
+          "Menonton film berdua di bioskop dekat rumah",
+          "Makan siang bersama sambil mengurus pesan kerja",
+          "Bermain catur papan di rumah salah satu dari mereka"
+        ],
+        "answer_index": 3,
+        "explanation": "Bermain di ruangan yang sama menuntut keduanya merespons lawan bicara secara langsung. Panggilan video membawa suara dan wajah tanpa kehadiran fisik. Mengurus pesan atau menonton di bioskop mempertemukan mereka, tetapi perhatiannya tertuju ke layar.",
+        "evidence_quote": "kamu harus berada di ruangan yang sama dan merespons lawan bicara secara langsung",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tangan seseorang otomatis meraih ponsel setiap kali bosan. Kebiasaan mana yang disarankan untuk menghadapinya?",
+        "options": [
+          "Menulis daftar kegiatan pengganti sebelum waktu luang datang",
+          "Memasang pengingat agar ponsel ditutup setelah lima menit",
+          "Memikirkan kegiatan pengganti begitu rasa bosan mulai terasa",
+          "Mencatat lama pemakaian ponsel setelah waktu luang berakhir"
+        ],
+        "answer_index": 0,
+        "explanation": "Otak sudah nyaman dengan dopamin instan dari layar, jadi daftar pilihan disiapkan sebelum waktu luang tiba. Pengingat lima menit baru bekerja setelah ponsel terbuka. Mencari ide saat bosan juga datang terlambat, karena tangan sudah bergerak otomatis.",
+        "evidence_quote": "siapkan daftar kegiatan alternatif sebelum waktu luang itu tiba",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Daftar kegiatan pengganti milik seorang karyawan berisi mendaki bukit, berkemah, dan memasak hidangan besar. Pada jeda setengah jam di antara dua rapat, ia tetap membuka media sosial. Apa yang paling perlu ditambahkan?",
+        "options": [
+          "Ajakan kepada teman untuk ikut dalam kegiatannya",
+          "Jadwal tetap di kalender untuk ketiga kegiatan itu",
+          "Resep baru yang selesai dimasak dalam satu jam",
+          "Peregangan ringan atau beberapa halaman buku"
+        ],
+        "answer_index": 3,
+        "explanation": "Daftar yang baik memuat pilihan untuk berbagai panjang waktu: jeda 30 menit, satu jam, dan akhir pekan. Resep satu jam mengisi ukuran sedang, sementara jeda di antara rapat tetap kosong.",
+        "evidence_quote": "Pikirkan beberapa aktivitas singkat untuk jeda 30 menit, seperti membaca beberapa halaman buku atau peregangan ringan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menulis \"membaca, pukul 19.00 sampai 20.00\" di kalender, seperti menulis janji dengan dokter gigi. Apa peran utama catatan itu?",
+        "options": [
+          "Mengukur kemajuan membaca dari minggu ke minggu",
+          "Memagari satu jam itu dari gangguan layar digital",
+          "Membuat membaca terasa ringan sejak hari pertama",
+          "Mengingatkan bahwa sisa malam boleh dipakai bebas"
+        ],
+        "answer_index": 1,
+        "explanation": "Waktu khusus menciptakan batas yang tegas, sehingga gangguan digital sulit menyusup. Jadwal tidak menghapus rasa berat di awal, karena beralih dari kebiasaan lama tetap butuh usaha.",
+        "evidence_quote": "kamu menciptakan batasan tegas agar gangguan digital tidak mudah menyusup",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mulai melukis setiap malam sebagai ganti menonton video. Perubahan rasa seperti apa yang bisa ia perkirakan?",
+        "options": [
+          "Berat pada awalnya, lalu tubuh dan pikirannya lebih segar",
+          "Ringan sejak awal, karena melukis lebih menarik daripada layar",
+          "Berat pada awalnya, lalu biasa saja begitu menjadi rutinitas",
+          "Segar pada awalnya, lalu makin berat ketika bosan datang"
+        ],
+        "answer_index": 0,
+        "explanation": "Rekreasi yang menuntut usaha terasa seperti hendak mulai berolahraga: awalnya berat, kemudian menyegarkan. Usaha itu pula yang membedakannya dari hiburan layar, yang menguras energi mental tanpa memulihkan.",
+        "evidence_quote": "Meski awalnya terasa berat layaknya hendak mulai berolahraga, rekreasi yang menuntut usaha ini akan membuat tubuh dan pikiranmu terasa jauh lebih segar.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu ingin mengulang satu kegiatan tanpa layar minggu ini sebagai langkah awal. Kegiatan mana yang paling tepat dipilih?",
+        "options": [
+          "Kegiatan yang dulu pernah membuatmu menang lomba",
+          "Kegiatan yang bulan ini sempat membuatmu lupa waktu",
+          "Kegiatan yang paling banyak ditekuni teman dekatmu",
+          "Kegiatan yang sudah paling lama kamu tinggalkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Lupa waktu dan lupa memeriksa ponsel menandakan kamu pernah larut dalam kegiatan itu, jadi kegiatan itulah yang dicari cara mengulangnya. Prestasi lama belum menunjukkan bahwa kamu masih larut di dalamnya.",
+        "evidence_quote": "saat kamu benar-benar lupa waktu dan sama sekali tidak teringat untuk memeriksa ponsel",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/08_menjinakkan-gangguan-manajemen-komunikasi-dan-noti.html": [
+      {
+        "question": "\"Aku sendiri yang memutuskan mau membuka notifikasi atau tidak, jadi kendali waktuku tetap utuh.\" Apa yang luput dari alasan ini?",
+        "options": [
+          "Jumlah notifikasinya tetap bertambah kalau tidak dibuka",
+          "Saat munculnya interupsi tetap ditentukan pihak lain",
+          "Isi pesannya tetap harus dibaca sampai selesai suatu saat",
+          "Pengirimnya tetap mengharapkan jawaban pada hari yang sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Notifikasi adalah interupsi yang dijadwalkan pihak lain, seperti orang yang masuk dan menepuk bahumu saat membaca. Kamu memang bebas menolak isinya, tetapi perhatianmu sudah terpotong pada saat yang tidak kamu pilih.",
+        "evidence_quote": "Notifikasi adalah interupsi terjadwal oleh pihak lain terhadap waktumu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penelitian Gloria Mark menemukan jarak rata-rata sekitar 23 menit antara terputusnya pekerjaan dan saat pekerjaan itu dilanjutkan. Apa yang biasanya mengisi jarak tersebut?",
+        "options": [
+          "Upaya mengumpulkan kembali konsentrasi yang buyar",
+          "Sekitar dua tugas lain yang dikerjakan lebih dulu",
+          "Pengulangan bagian pekerjaan yang sudah terlupakan",
+          "Percakapan dengan orang yang memotong pekerjaan itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang yang terputus biasanya mampir ke sekitar dua tugas lain sebelum kembali. Angka 23 menit itu mengukur kapan pekerjaan dilanjutkan, jadi angka itu belum menjelaskan berapa lama konsentrasi pulih.",
+        "evidence_quote": "biasanya setelah ada sekitar dua tugas lain yang dikerjakan lebih dulu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Efektivitas kerja diilustrasikan dengan E = T × F², dengan T waktu dan F tingkat fokus. Fokusmu turun menjadi setengahnya. Berapa kali lipat waktu yang diperlukan agar E tetap sama?",
+        "options": [
+          "Empat kali lipat",
+          "Dua kali lipat",
+          "Delapan kali lipat",
+          "Tiga kali lipat"
+        ],
+        "answer_index": 0,
+        "explanation": "Jika F menjadi ½, maka F² menjadi ¼. T harus menjadi empat kali lipat agar hasil kalinya kembali seperti semula. Jawaban dua kali lipat muncul kalau pangkat dua pada F terlewat.",
+        "evidence_quote": "Saat fokus terganggu ($F$ mengecil), efektivitasmu anjlok secara kuadratik.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Ponselmu menampilkan \"Kakak menelepon\" dan \"Kakak menyukai fotomu\". Prinsip Mute by Default membisukan yang kedua saja. Apa dasar pembedanya?",
+        "options": [
+          "Telepon berasal dari fitur bawaan, tanda suka dari aplikasi tambahan",
+          "Telepon datang dari keluarga, tanda suka datang dari kenalan",
+          "Telepon jarang masuk, tanda suka datang berkali-kali sehari",
+          "Telepon adalah interaksi langsung, tanda suka digerakkan sistem"
+        ],
+        "answer_index": 3,
+        "explanation": "Pengecualian dering atau getar disediakan untuk interaksi langsung dengan orang. Tanda suka dikirim oleh sistem, meski nama yang tertera adalah kakakmu sendiri. Jadi, hubungan keluarga saja belum cukup untuk membuat sebuah notifikasi lolos.",
+        "evidence_quote": "Berikan pengecualian nada dering atau getaran khusus hanya untuk interaksi langsung",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ingin menjadwalkan Do Not Disturb pukul 21.00 sampai 08.00, tetapi khawatir melewatkan kabar darurat dari orang tuanya. Penyesuaian mana yang disarankan?",
+        "options": [
+          "Memasukkan kontak tertentu ke daftar pengecualian",
+          "Mengaktifkan getar untuk semua panggilan malam",
+          "Mengakhiri jadwal diam lebih awal menjelang subuh",
+          "Memeriksa panggilan masuk sekali pada tengah malam"
+        ],
+        "answer_index": 0,
+        "explanation": "Daftar pengecualian menjaga jalur darurat dari orang terdekat tetap terbuka, sementara jadwal diam berjalan penuh. Getar untuk semua panggilan juga menangkap kabar darurat, tetapi sekaligus membuka pintu bagi semua gangguan lain.",
+        "evidence_quote": "masukkan kontak orang tua atau pasangan ke daftar pengecualian",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu mulai memeriksa pesan dalam tumpukan (batching). Kapan sebaiknya pemeriksaan pertama dilakukan?",
+        "options": [
+          "Sesudah tugas terberat hari itu selesai",
+          "Di tengah tugas terberat, sebagai jeda singkat",
+          "Sebelum mulai bekerja, agar tidak ada tunggakan",
+          "Menjelang pulang, agar semua terjawab sekaligus"
+        ],
+        "answer_index": 0,
+        "explanation": "Contoh jadwalnya menaruh pemeriksaan pertama pukul 10.00, setelah tugas terberat beres. Menjelang pulang adalah waktu untuk sisa balasan, dan sebelum itu masih ada sesi singkat di siang hari untuk koordinasi.",
+        "evidence_quote": "jadwalkan pemeriksaan pertama pukul 10.00 setelah menyelesaikan tugas terberat hari itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sedang membalas pertanyaan rekan kerja lewat chat. Drafnya sudah tujuh kalimat, semuanya diperlukan, dan penjelasannya belum selesai. Langkah mana yang disarankan?",
+        "options": [
+          "Meringkas draf menjadi tiga kalimat saja",
+          "Menelepon rekan itu atau mengatur pertemuan",
+          "Memindahkan draf ke email agar lebih leluasa",
+          "Memecah draf menjadi beberapa pesan pendek"
+        ],
+        "answer_index": 1,
+        "explanation": "Balasan dianjurkan paling banyak tiga kalimat. Kalau penjelasannya butuh lebih, bicara langsung menghemat waktu kedua pihak. Meringkas paksa membuang bagian yang diperlukan, sedangkan memecah draf hanya mengubah bentuknya.",
+        "evidence_quote": "Jika penjelasan yang dibutuhkan terlalu panjang, segera telepon atau atur pertemuan langsung",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kebiasaan mana yang paling mungkin berkurang ketika layar ponsel diatur ke mode hitam putih?",
+        "options": [
+          "Terlalu cepat membalas pesan yang masuk",
+          "Memasang aplikasi baru yang belum perlu",
+          "Terus menggeser linimasa tanpa tujuan",
+          "Mengangkat ponsel setiap kali ada bunyi"
+        ],
+        "answer_index": 2,
+        "explanation": "Mode hitam putih menyasar dorongan untuk terus menggeser layar, karena warna cerahnya hilang. Kebiasaan yang dipicu bunyi atau pesan masuk ditangani lewat pengaturan notifikasi dan jadwal memeriksa pesan.",
+        "evidence_quote": "Ketiadaan warna cerah akan menekan dorongan alamiah otak untuk terus menggeser layar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang desainer membisukan grup kerja dan membukanya sendiri tiap dua jam. Apa yang perlu ia tambahkan agar urusan genting tetap sampai kepadanya?",
+        "options": [
+          "Kesepakatan bahwa pesan genting ditandai kata \"penting\" di grup",
+          "Jadwal membuka grup yang dirapatkan menjadi tiap 15 menit",
+          "Nada khusus yang berbunyi untuk setiap pesan dari grup kerja",
+          "Status profil yang menyarankan telepon untuk urusan genting"
+        ],
+        "answer_index": 3,
+        "explanation": "Status itu memberi tahu jam balasan sekaligus menyediakan jalur lain yang bisa langsung menembus. Tanda \"penting\" di grup tidak menolong, karena grupnya bisu dan pesannya baru terbaca pada pemeriksaan berikutnya.",
+        "evidence_quote": "sambil menyarankan panggilan telepon untuk urusan mendesak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ponselmu menyaring notifikasi secara otomatis berdasarkan mode kerja fokus dan daftar kontak VIP. Saat mode fokus aktif, rekan di luar daftar VIP menulis \"penting, tolong cek\". Apa yang terjadi?",
+        "options": [
+          "Pesannya muncul dengan nada khusus karena berisi kata penting",
+          "Pesannya masuk seperti biasa karena ditulis oleh rekan kerja",
+          "Pesannya dibisukan dan masuk ringkasan untuk dibaca nanti",
+          "Pesannya muncul tanpa nada karena pengirimnya di luar daftar"
+        ],
+        "answer_index": 2,
+        "explanation": "Aturan ini hanya melihat dua hal: apakah mode fokus aktif dan siapa pengirimnya. Isi pesan tidak ikut dinilai, jadi kata \"penting\" tidak mengubah hasilnya. Hanya pesan dari kontak VIP yang tetap muncul dengan nada khusus.",
+        "evidence_quote": "Dibisukan, lalu dikumpulkan dalam ringkasan untuk dibaca nanti",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_digital-minimalisme-dalam-lingkungan-kerja-menguba.html": [
+      {
+        "question": "Empat karyawan menceritakan harinya. Siapa yang paling dekat dengan ilusi produktivitas?",
+        "options": [
+          "Yang kecewa karena seharian satu masalah rumit belum tuntas",
+          "Yang puas karena sepanjang hari tiap pesan ia jawab seketika",
+          "Yang lega karena semua surel beres dalam satu sesi sore hari",
+          "Yang cemas karena obrolan kantor ia tutup sepanjang pagi"
+        ],
+        "answer_index": 1,
+        "explanation": "Ilusi produktivitas adalah rasa sibuk, misalnya karena terus membalas pesan, tanpa jelas apa yang sebenarnya selesai. Mengumpulkan surel dalam satu sesi sore justru menyisakan waktu untuk kerja mendalam. Menekuni satu masalah rumit juga termasuk kerja mendalam, meski hari itu terasa mengecewakan karena belum tuntas.",
+        "evidence_quote": "Kita merasa sibuk karena membalas ratusan pesan Slack, memeriksa email setiap lima menit, dan menghadiri rapat virtual berturut-turut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Manakah kegiatan yang memenuhi kedua syarat Deep Work?",
+        "options": [
+          "Menyusun strategi produk baru sambil memantau obrolan tim",
+          "Menyortir surel pelanggan di ruang sunyi tanpa jeda dua jam",
+          "Mengisi timesheet sebulan penuh dengan semua notifikasi mati",
+          "Melacak penyebab selisih anggaran dengan semua notifikasi mati"
+        ],
+        "answer_index": 3,
+        "explanation": "Deep Work butuh dua hal: tugas yang menuntut secara kognitif dan fokus tanpa gangguan. Mengisi timesheet tetap pekerjaan administratif walau suasananya sunyi. Menyusun strategi memang berat, tetapi fokusnya terbagi ke obrolan.",
+        "evidence_quote": "kemampuan untuk fokus tanpa gangguan pada tugas yang menuntut secara kognitif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hasil kerja berkualitas digambarkan sebagai waktu dikali intensitas fokus. Orang pertama bekerja 4 jam dengan intensitas 0,2. Orang kedua bekerja 1,5 jam dengan intensitas 0,8. Bagaimana perbandingan hasilnya?",
+        "options": [
+          "Orang pertama unggul, 0,8 banding 0,3",
+          "Orang kedua unggul, 0,96 banding 0,16",
+          "Orang kedua unggul, 1,2 banding 0,8",
+          "Orang pertama unggul, 4,2 banding 2,3"
+        ],
+        "answer_index": 2,
+        "explanation": "Hasil orang pertama 4 × 0,2 = 0,8 dan orang kedua 1,5 × 0,8 = 1,2. Duduk lebih lama tidak menutupi fokus yang rendah. Angka 4,2 dan 2,3 muncul kalau waktu dan fokus dijumlahkan, padahal keduanya dikalikan.",
+        "evidence_quote": "maka hasil kerja kamu juga akan mendekati nol, tidak peduli berapa lama kamu duduk di depan laptop",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "\"Aku cuma melirik notifikasi beberapa detik, jadi waktu kerjaku nyaris utuh.\" Apa jawaban terbaik jika kerja mendalam diibaratkan menyelam mencari mutiara?",
+        "options": [
+          "Tiap lirikan menghabiskan udara sehingga penyelaman lebih singkat",
+          "Tiap lirikan memberimu napas sehingga penyelaman lebih panjang",
+          "Tiap lirikan menarikmu ke permukaan sebelum sampai ke dasar",
+          "Tiap lirikan hanya menunda waktu sampai ke dasar beberapa detik"
+        ],
+        "answer_index": 2,
+        "explanation": "Kerugiannya terletak pada kedalaman fokus yang tidak pernah tercapai, meski detik yang terpakai sedikit. Kalau terus ditarik ke permukaan, kamu hanya melihat riak air dan tidak pernah sampai ke dasar.",
+        "evidence_quote": "Jika kamu terus-menerus ditarik ke permukaan oleh bunyi notifikasi, kamu tidak akan pernah sampai ke dasar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penulis sudah mematikan semua notifikasi. Di layarnya masih terbuka 40 tab dari tulisan-tulisan lama. Bagaimana kondisi ruang kerja digitalnya?",
+        "options": [
+          "Masih melelahkan, setara dengan meja penuh kertas",
+          "Sudah cukup baik, sebab tab lama hanya diam di belakang",
+          "Sudah tertata, sebab tidak ada lagi yang menyela",
+          "Masih kurang, sebab tab lama bisa mengirim notifikasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Selain menahan interupsi, mengurangi gangguan juga berarti membersihkan layar dari tab yang tidak relevan. Tab yang diam tetap membuat lingkungan digital berantakan dan melelahkan, walau tidak berbunyi.",
+        "evidence_quote": "Lingkungan digital yang berantakan sama melelahkannya dengan meja fisik yang penuh tumpukan kertas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah alat merapikan berkas unduhan secara otomatis dan menghemat 15 menit sehari. Dalam pekerjaan seorang minimalis digital, waktu itu terutama disisihkan untuk apa?",
+        "options": [
+          "Mempelajari alat otomatisasi lain untuk pekerjaannya",
+          "Beristirahat dari layar sampai pikirannya segar lagi",
+          "Membereskan surel lebih awal supaya sore lebih longgar",
+          "Mengerjakan tugas yang butuh pikiran penuh"
+        ],
+        "answer_index": 3,
+        "explanation": "Otomatisasi dipakai agar tersisa lebih banyak waktu untuk Deep Work. Kalau waktu yang dihemat habis untuk surel atau alat baru, waktu untuk kerja mendalam tidak bertambah.",
+        "evidence_quote": "memanfaatkan alat bantu digital untuk mempercepat tugas-tugas repetitif sehingga tersisa lebih banyak waktu untuk *Deep Work*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah laporan penting ada di daftar tugasmu, tetapi belum punya tempat di kalender. Apa yang paling mungkin terjadi menurut cara pikir time-blocking?",
+        "options": [
+          "Laporan itu selesai cepat karena waktunya lentur",
+          "Laporan itu sulit dikerjakan dengan fokus penuh",
+          "Laporan itu terlupa karena tidak ada pengingatnya",
+          "Laporan itu perlu dipecah menjadi tugas-tugas kecil"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalender dianggap sebagai ruang fisik. Tugas yang tidak masuk ke dalamnya kemungkinan besar tidak diselesaikan dengan fokus penuh. Daftar tugas sudah mengingatkanmu, tetapi belum menyediakan ruang waktu untuk mengerjakannya.",
+        "evidence_quote": "jika sebuah tugas tidak masuk ke dalamnya, kemungkinan besar tugas itu tidak akan diselesaikan dengan fokus penuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jadwal seorang analis: pukul 08.00 sampai 10.00 surel dan timesheet, pukul 15.00 sampai 17.00 analisis data yang rumit. Perubahan mana yang paling sesuai dengan time-blocking?",
+        "options": [
+          "Menyelipkan surel di sela analisis supaya pikirannya segar",
+          "Mempertahankan urutannya, supaya analisis bebas dari beban surel",
+          "Membagi analisis menjadi beberapa sesi pendek sepanjang hari",
+          "Menukar waktunya, analisis di pagi hari dan surel di sore hari"
+        ],
+        "answer_index": 3,
+        "explanation": "Blok 90 sampai 120 menit untuk kerja mendalam ditaruh di pagi hari, ketika energi otak sedang maksimal. Membereskan surel lebih dulu terasa melegakan, tetapi memakai waktu terbaik untuk pekerjaan administratif.",
+        "evidence_quote": "menjadwalkan blok *deep work* selama 90-120 menit di pagi hari ketika energi otak sedang maksimal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim menetapkan Quiet Hours pukul 09.00 sampai 12.00. Pukul 10.00, seorang anggota menemukan salah ketik di halaman bantuan. Tindakan mana yang paling sesuai?",
+        "options": [
+          "Mencatatnya di Jira tanpa meminta jawaban cepat",
+          "Menghubungi satu rekan agar yang lain tetap fokus",
+          "Mencatatnya di Jira, lalu meminta rekan memeriksanya segera",
+          "Menandai semua anggota di obrolan tim agar cepat beres"
+        ],
+        "answer_index": 0,
+        "explanation": "Selama Quiet Hours tidak ada rapat dan tidak ada tuntutan membalas cepat, sedangkan diskusi berjalan di platform terstruktur. Menghubungi satu orang tampak hemat, tetapi fokus orang itu tetap terpotong untuk hal yang tidak darurat.",
+        "evidence_quote": "Diskusi harian dialihkan ke platform terstruktur seperti Notion atau Jira",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim pengembang menyaring notifikasi sistem: sebagian boleh langsung menyela, sisanya masuk saluran yang dicek sekali sehari. Mana yang boleh langsung menyela?",
+        "options": [
+          "Hasil uji otomatis yang gagal di dua bagian",
+          "Laporan bug pada fitur utama yang belum dirilis",
+          "Layanan mati sehingga pengguna tidak bisa masuk",
+          "Rekap galat harian yang jumlahnya agak naik"
+        ],
+        "answer_index": 2,
+        "explanation": "Hanya insiden darurat yang boleh mengganggu. Laporan tentang fitur utama terdengar layak didahulukan, tetapi selama tidak darurat laporan itu bisa menunggu pemeriksaan harian.",
+        "evidence_quote": "hanya insiden darurat yang boleh mengganggu, sementara laporan lainnya dikirim ke saluran terpisah",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/10_menjaga-keberlanjutan-gaya-hidup-menanam-akar-digi.html": [
+      {
+        "question": "Aplikasi A tidak mendukung nilai hidupmu dan mengganggu 5 menit sehari. Aplikasi B mendukung nilai hidupmu, tetapi mengganggu 45 menit sehari. Dengan patokan 30 menit, keputusan mana yang tepat?",
+        "options": [
+          "A dipertahankan, B dicarikan cara akses lain",
+          "A dihapus, B dicarikan cara akses lain",
+          "A dihapus, B dipertahankan dengan batas waktu",
+          "A dipertahankan dengan batas waktu, B dihapus"
+        ],
+        "answer_index": 1,
+        "explanation": "Pertanyaan tentang nilai hidup dijawab lebih dulu. A gagal di situ, jadi dihapus berapa pun gangguannya. B lolos, tetapi melewati 30 menit, sehingga caranya diubah, misalnya notifikasinya dimatikan atau dibuka lewat laptop.",
+        "evidence_quote": "| Ya | 30 menit atau lebih | Cari cara akses lain, misalnya matikan notifikasinya atau buka lewat laptop. |",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Selama ini kamu membalas setiap pesan dalam hitungan detik. Sekarang kamu rutin membalas lebih lambat. Apa yang diharapkan terjadi pada orang-orang di sekitarmu?",
+        "options": [
+          "Mereka perlahan berhenti menunggu balasan seketika",
+          "Mereka perlahan mengirim pesan yang lebih ringkas",
+          "Mereka perlahan ikut membatasi jam ponselnya",
+          "Mereka perlahan mengalihkan obrolan ke telepon"
+        ],
+        "answer_index": 0,
+        "explanation": "Slow communication bekerja dengan mengubah harapan orang lain terhadap kecepatan balasanmu. Telepon tetap disarankan untuk keadaan darurat, jadi obrolan sehari-hari tidak perlu berpindah ke sana.",
+        "evidence_quote": "perlahan akan melatih orang-orang di sekitarmu untuk tidak mengharapkan respons instan dari kamu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Teman-temanmu ramai membahas drama daring yang kamu lewatkan. Apa keuntungan meminta mereka bercerita dibanding mencarinya sendiri di media sosial?",
+        "options": [
+          "Kamu tahu akun mana yang perlu diikuti nanti",
+          "Kamu mendapat rincian lengkap dalam waktu singkat",
+          "Kamu mendengar cerita dari sumber yang lebih akurat",
+          "Kamu menangkap intinya sambil tetap akrab dengan mereka"
+        ],
+        "answer_index": 3,
+        "explanation": "Bertanya langsung memberimu intisari, menghindarkanmu dari jebakan algoritma berjam-jam, dan menjaga interaksi tetap hangat. Yang kamu dapat adalah inti cerita, jadi rincian lengkap dan akun untuk diikuti tidak menjadi tujuannya.",
+        "evidence_quote": "Pendekatan santai ini memberimu intisari cerita langsung dari teman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menilai sebuah aplikasi baru dengan rumus Nilai Baru = Manfaat Utama − (Biaya Perhatian + Gangguan). Skornya: manfaat 7, biaya perhatian 4, gangguan 3. Apa kesimpulannya?",
+        "options": [
+          "Nilainya 3, jadi layak dipakai",
+          "Nilainya 6, jadi layak dipakai",
+          "Nilainya 0, jadi layak dicoba sebentar",
+          "Nilainya 0, jadi belum layak dipakai"
+        ],
+        "answer_index": 3,
+        "explanation": "Hitungannya 7 − (4 + 3) = 0. Batasnya adalah Nilai Baru ≤ 0, sehingga nol pun belum lolos: manfaatnya habis dimakan biaya. Angka 6 muncul kalau tanda kurung diabaikan dan gangguan malah ditambahkan.",
+        "evidence_quote": "berarti inovasi tersebut belum layak mendapat ruang di ekosistem digital kamu",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebelum mencoba aplikasi baru, seorang minimalis digital menunggu dua minggu. Perubahan apa yang diandalkan oleh aturan ini?",
+        "options": [
+          "Kemampuannya menahan diri makin terlatih",
+          "Pengetahuannya tentang aplikasi itu bertambah",
+          "Kebutuhannya akan aplikasi itu makin terasa",
+          "Rasa penasaran sesaatnya memudar"
+        ],
+        "answer_index": 3,
+        "explanation": "Rasa penasaran impulsif biasanya memudar sendiri setelah dua minggu. Menahan diri memang terjadi selama menunggu, tetapi yang ditunggu adalah redanya dorongan sesaat untuk mencoba.",
+        "evidence_quote": "Rasa penasaran impulsif biasanya akan memudar dengan sendirinya setelah periode tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penulis lepas tertarik pada alat AI yang sedang ramai. Langkah awal mana yang sesuai dengan peran penjaga gerbang?",
+        "options": [
+          "Menetapkan pekerjaan apa yang akan dibantu alat itu",
+          "Memakainya untuk hal-hal ringan supaya terbiasa lebih dulu",
+          "Mencoba semua fiturnya supaya bisa menilai dari pengalaman",
+          "Mengikuti cara pakai yang sedang populer di antara penulis lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Penjaga gerbang menimbang teknologi sebelum mengizinkannya masuk, jadi niatnya harus jelas sejak awal. Mencoba semua fitur dulu terasa adil, tetapi alat itu sudah telanjur masuk sebelum kamu tahu gunanya.",
+        "evidence_quote": "pastikan kamu menetapkan niat awal yang jelas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang bercerita tentang hari Minggunya. Siapa yang menjalani Sabat Digital dengan tepat?",
+        "options": [
+          "Yang memperbaiki pagar seharian seorang diri",
+          "Yang membaca novel seharian lewat tablet",
+          "Yang berkebun sampai sore, lalu memeriksa email sebentar",
+          "Yang menonton film di televisi bersama keluarga"
+        ],
+        "answer_index": 0,
+        "explanation": "Sabat Digital berarti menjauh dari segala bentuk layar selama satu hari, termasuk televisi dan tablet, sehingga memeriksa email sebentar pun belum sesuai. Harinya diisi dengan kegiatan fisik atau interaksi langsung, jadi kegiatan fisik seorang diri pun sudah sesuai.",
+        "evidence_quote": "untuk sepenuhnya menjauh dari segala bentuk layar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat menunggu pesanan kopi, kamu membiarkan rasa bosan datang tanpa membuka ponsel. Manfaat apa yang dikaitkan dengan rasa bosan itu?",
+        "options": [
+          "Hubungan dengan orang di sekitar menghangat",
+          "Kelelahan mata dan pikiran berangsur pulih",
+          "Gagasan segar lebih mungkin muncul",
+          "Keinginan membuka ponsel hilang sendiri"
+        ],
+        "answer_index": 2,
+        "explanation": "Kebosanan kerap memicu gagasan segar, asalkan pikiran dibiarkan mengembara. Dorongan membuka ponsel tidak hilang sendiri dan tetap perlu ditahan, karena tangan sering meraihnya secara otomatis.",
+        "evidence_quote": "Padahal, kebosanan kerap memicu gagasan segar.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah pembersihan besar, aplikasi penyita fokus bisa kembali sedikit demi sedikit. Kebiasaan mana yang dirancang untuk menghentikannya sejak tahap awal?",
+        "options": [
+          "Mematikan notifikasi yang tidak penting tiap hari",
+          "Absen dari layar selama 24 jam tiap minggu",
+          "Mengecek Screen Time dan isi ponsel tiap bulan",
+          "Mengulang pembersihan selama seminggu tiap tahun"
+        ],
+        "answer_index": 2,
+        "explanation": "Pemeriksaan bulanan bertujuan menghentikan digital creep di tahap awal. Absen mingguan ditujukan untuk memulihkan kejernihan mental, sedangkan pembersihan tahunan menegaskan kembali kendali atas teknologi.",
+        "evidence_quote": "| **Bulanan** | Cek *Screen Time* dan hapus aplikasi yang menyita fokus. | Menghentikan *digital creep* di tahap awal. |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang sudah setahun menjalani digital minimalisme. Keduanya sesekali masih berselancar tanpa arah. Apa tanda bahwa salah satunya lebih terampil?",
+        "options": [
+          "Ia lebih jarang membuka internet setiap hari",
+          "Ia lebih cepat menyadari dirinya terseret",
+          "Ia lebih tenang menerima dirinya terseret",
+          "Ia menebusnya dengan puasa layar yang lebih lama"
+        ],
+        "answer_index": 1,
+        "explanation": "Terseret sesekali itu wajar, tetapi menerimanya dengan tenang belum cukup. Kuncinya adalah seberapa cepat kamu menyadari bahwa teknologi mengambil alih setir, lalu merebut kendali kembali. Jarangnya membuka internet belum menunjukkan kemampuan itu.",
+        "evidence_quote": "Kunci digital minimalisme terletak pada kecepatan menyadari kapan teknologi mulai mengambil alih setir",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_keberlanjutan-gaya-hidup-minimalis-menjaga-api-tet.html": [
+      {
+        "question": "Seseorang membuang banyak aplikasi dan merasa bebas selama dua minggu. Perlahan ia kembali ke kebiasaan lama. Apa yang paling kurang dari usahanya?",
+        "options": [
+          "Waktu lebih dari dua minggu agar terbiasa",
+          "Dukungan dari teman yang menjalani hal serupa",
+          "Tahapan yang lebih pelan dalam membuang aplikasi",
+          "Sistem yang bekerja tanpa menunggu kemauannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Desain algoritma dan tekanan lingkungan terus menariknya kembali, sehingga perlu sistem yang bekerja otomatis melindungi fokus. Tahapan yang lebih pelan atau waktu yang lebih lama tetap mengandalkan kemauan semata.",
+        "evidence_quote": "Kemauan (*willpower*) saja tidak cukup.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mendengar ada satu aplikasi baru yang mungkin bisa menggantikan tiga aplikasi lamamu. Dalam sistem audit berkala, kapan kamu menimbangnya?",
+        "options": [
+          "Pada hari pertama setelah aplikasinya dirilis",
+          "Pada saat salah satu aplikasi lama bermasalah",
+          "Pada evaluasi seluruh alat digital tiap tiga bulan",
+          "Pada pengecekan sepuluh menit tiap akhir pekan"
+        ],
+        "answer_index": 2,
+        "explanation": "Tinjauan kuartalan melihat seluruh ekosistem alat, termasuk teknologi baru yang bisa meringkas beberapa fungsi. Tinjauan akhir pekan lebih sempit: mengecek laporan Screen Time dan aplikasi yang pemakaiannya melonjak.",
+        "evidence_quote": "Cek juga ketersediaan teknologi baru yang mungkin bisa meringkas fungsi beberapa aplikasi lama sekaligus.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Laporan Screen Time akhir pekan menunjukkan sebuah aplikasi video naik dari 20 menjadi 90 menit sehari, dan kamu tidak tahu sebabnya. Apa tindak lanjut yang disarankan?",
+        "options": [
+          "Menunggu seminggu lagi untuk melihat polanya",
+          "Menguatkan niat agar lebih jarang membukanya",
+          "Mencatatnya untuk evaluasi tiga bulanan",
+          "Menyetel ulang batas waktu aplikasi itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Tinjauan mingguan dibuat untuk menangkap lonjakan tanpa alasan jelas dan langsung menindaknya, lewat batas waktu baru atau penghapusan. Menunggu data tambahan memberi waktu bagi kebiasaan itu untuk menumpuk.",
+        "evidence_quote": "Jika ya, atur kembali batas waktunya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Nilai sebuah alat dihitung dengan V = (U × N) / C. Alat baru mendapat U = 6, N = 4, dan C = 4. Sistem yang sudah kamu pakai juga bernilai 6 pada skala yang sama. Apa keputusannya?",
+        "options": [
+          "V = 6, jadi alat baru diabaikan",
+          "V = 6, jadi alat baru layak dicoba",
+          "V = 20, jadi alat baru layak dipakai",
+          "V = 2,5, jadi alat baru diabaikan"
+        ],
+        "answer_index": 0,
+        "explanation": "Hitungannya (6 × 4) / 4 = 6, sama dengan sistem lama. Alat baru perlu melampaui sistem yang berjalan secara signifikan, jadi nilai yang seimbang belum cukup. Angka 2,5 muncul kalau U dan N dijumlahkan.",
+        "evidence_quote": "tidak secara signifikan melampaui efisiensi sistem yang sudah berjalan, perangkat atau aplikasi baru tersebut lebih baik diabaikan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam V = (U × N) / C, U adalah fungsi, N tingkat kepentingan, dan C biaya. Kamu tertarik pada aplikasi meditasi berpemandu, padahal ada kelompok meditasi di dekat rumah. Fakta itu mengubah unsur mana?",
+        "options": [
+          "N turun, sebab ada pilihan lain tanpa layar",
+          "C turun, sebab kelompok itu menghemat energi",
+          "C naik, sebab waktumu terbagi dua kegiatan",
+          "U turun, sebab tujuanmu bermeditasi berubah"
+        ],
+        "answer_index": 0,
+        "explanation": "Tingkat kepentingan ikut menimbang apakah ada alternatif di dunia nyata yang tidak melibatkan layar. Fungsi aplikasi untuk tujuanmu tetap sama, tetapi kebutuhan akan aplikasi itu mengecil.",
+        "evidence_quote": "termasuk pertimbangan ketersediaan alternatif di dunia nyata tanpa melibatkan layar",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah tiga jam menonton video pendek, seseorang memarahi dirinya supaya jera. Mengapa cara ini tidak disarankan?",
+        "options": [
+          "Rasa bersalah bisa mendorongnya kembali ke layar",
+          "Rasa bersalah menguras tenaga untuk pekerjaan lain",
+          "Rasa bersalah cepat hilang sehingga efeknya pendek",
+          "Rasa bersalah membuatnya memilih jeda yang terlalu keras"
+        ],
+        "answer_index": 0,
+        "explanation": "Rasa bersalah kerap memancing lebih banyak konsumsi digital sebagai pelarian emosional. Karena itu, langkah pertama saat kambuh adalah berhenti menyalahkan diri, lalu mencari pemicunya.",
+        "evidence_quote": "Rasa bersalah justru kerap memancing lebih banyak konsumsi digital sebagai bentuk pelarian emosional.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang tidak menyalahkan diri saat kambuh dan langsung menjalani jeda total 24 jam. Namun, ia kambuh lagi tiga kali dalam sebulan. Langkah mana yang ia lewati?",
+        "options": [
+          "Memperpanjang jedanya menjadi tiga hari",
+          "Mencari tahu keadaan yang memicunya",
+          "Mengevaluasi semua alat digital miliknya",
+          "Meminta teman mengawasi pemakaiannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Di antara berhenti menyalahkan diri dan jeda 24 jam ada satu langkah: mengenali pemicu, seperti stres, bosan, atau kesepian. Jeda yang lebih panjang memutus kebiasaan sementara, tetapi pemicunya tetap belum dikenali.",
+        "evidence_quote": "Kemudian, cari tahu pemicunya. Apakah kamu sedang stres, bosan, atau kesepian?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang ingin akhir pekan bebas dari obrolan kantor. Cara siapa yang bekerja sebagai guard rail?",
+        "options": [
+          "Yang keluar dari akun WhatsApp tiap Jumat malam",
+          "Yang berjanji kepada keluarga untuk menyimpan ponsel",
+          "Yang ponselnya memblokir WhatsApp sendiri tiap Sabtu",
+          "Yang menempel catatan pengingat di belakang ponselnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Guard rail memakai otomatisasi, jadi pembatas tetap menyala tanpa menunggu keputusanmu. Keluar secara manual tiap Jumat hasilnya mirip, tetapi masih bergantung pada niat dan ingatan setiap minggu.",
+        "evidence_quote": "Kamu bisa memanfaatkan otomatisasi dasar untuk memastikan sistem berjalan lancar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer sudah mengumumkan tiga jam tetap untuk membalas pesan tim. Setelah itu ia ikut kelas pertukangan kayu pada malam hari. Masalah mana yang ditangani kelas tersebut?",
+        "options": [
+          "Kejenuhan karena pekerjaannya serba di layar",
+          "Kecemasan tim karena balasannya makin jarang",
+          "Pesan tim yang tetap masuk di luar jadwalnya",
+          "Keinginan mengecek ponsel di luar jam kerja"
+        ],
+        "answer_index": 3,
+        "explanation": "Jadwal balasan mengatur harapan tim, sedangkan kelas kayu mengalihkan dorongan dari dalam dirinya sendiri pada malam hari. Dua masalah ini butuh dua penanganan yang berbeda.",
+        "evidence_quote": "Untuk mengalihkan dorongan mengecek ponsel di malam hari, Budi mengambil kelas pertukangan kayu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Saat membayangkan semua gawainya rusak, seseorang langsung merindukan panggilan video dengan neneknya dan lega bebas dari grup alumni. Apa yang sebaiknya ia lakukan dengan jawaban itu?",
+        "options": [
+          "Membagi waktunya sama rata antara nenek dan grup alumni",
+          "Memberi lebih banyak waktu untuk panggilan video",
+          "Mengosongkan akhir pekan dari gawai, termasuk panggilan video",
+          "Merapikan grup alumni supaya tidak lagi membebani"
+        ],
+        "answer_index": 1,
+        "explanation": "Kegiatan yang dirindukan menjadi petunjuk ke mana waktumu sebaiknya diarahkan, walaupun kegiatan itu memakai layar. Merapikan grup alumni mengarahkan waktunya ke hal yang tidak ia rindukan.",
+        "evidence_quote": "Habiskan waktumu lebih banyak untuk yang pertama.",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

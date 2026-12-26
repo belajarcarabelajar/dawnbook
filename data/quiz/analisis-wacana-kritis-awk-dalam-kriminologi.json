@@ -1,0 +1,1721 @@
+{
+  "book": "analisis-wacana-kritis-awk-dalam-kriminologi",
+  "chapters": {
+    "content/01_pengantar-analisis-wacana-kritis-dalam-kriminologi.html": [
+      {
+        "question": "Empat mahasiswa meneliti aksi corat-coret tembok di sebuah kota. Pertanyaan mana yang paling khas Analisis Wacana Kritis (AWK)?",
+        "options": [
+          "Kelompok mana yang paling sering mencoret tembok di kota itu?",
+          "Mengapa remaja di kota itu terdorong mencoret tembok umum?",
+          "Bagaimana berita dan peraturan menjadikan coretan itu kejahatan?",
+          "Berapa banyak kata sifat dalam berita tentang coretan itu?"
+        ],
+        "answer_index": 2,
+        "explanation": "AWK mundur selangkah dan menanyakan bagaimana suatu perbuatan didefinisikan sebagai kejahatan lewat bahasa. Menghitung kata sifat memang menyentuh bahasa, tetapi baru memetakan permukaan teks. Siapa dan mengapa adalah pertanyaan kriminologi konvensional.",
+        "evidence_quote": "**bagaimana suatu perbuatan didefinisikan sebagai kejahatan melalui struktur bahasa.**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti memeriksa laporan yang berkali-kali menulis 'warga dipukul' tanpa menyebut siapa yang memukul. Pemikiran siapa yang paling langsung mendasari cara kerjanya?",
+        "options": [
+          "Metodologi multidimensi Fairclough, Van Dijk, dan Wodak",
+          "Linguistik Kritis Roger Fowler dan rekan-rekannya",
+          "Hubungan kuasa dan pengetahuan dari Michel Foucault",
+          "Teori Kritis Horkheimer dan Adorno di Frankfurt"
+        ],
+        "answer_index": 1,
+        "explanation": "Linguistik Kritis pada 1970-an mengidentifikasi fungsi ideologis tata bahasa, termasuk kalimat pasif yang mengaburkan pelaku kekerasan. Foucault juga membahas wacana sebagai kontrol sosial, tetapi sorotannya ada pada kuasa dan pengetahuan. Konsolidasi AWK baru menyusul pada 1990-an.",
+        "evidence_quote": "seperti konstruksi kalimat pasif untuk mengaburkan agen atau pelaku kekerasan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, 'Kalau kejahatan itu konstruksi sosial, berarti pencurian di pasar kemarin cuma karangan.' Dua hal apa yang ia campuradukkan?",
+        "options": [
+          "Niat seorang pelaku dan kerugian yang dialami korbannya",
+          "Beratnya hukuman dan pandangan masyarakat tentang pelakunya",
+          "Terjadinya perbuatan dan penetapannya sebagai tindak pidana",
+          "Isi berita tentang perbuatan dan kesaksian orang yang melihatnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Istilah konstruksi sosial menunjuk pada label yuridis yang diberikan institusi lewat teks hukum dan wacana publik. Tindakan fisiknya tetap nyata. Yang dibentuk secara sosial adalah statusnya sebagai kejahatan.",
+        "evidence_quote": "Suatu tindakan ditetapkan sebagai tindak pidana karena institusi sosial, melalui teks hukum dan konsensus wacana publik, memberikan pelabelan yuridis atas tindakan tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah yayasan menulis profil peserta pelatihan menjahit yang pernah dipenjara. Kalimat mana yang memakai konstruksi perilaku?",
+        "options": [
+          "Ia seorang penggelap uang yang kini rajin menjahit",
+          "Ia mantan narapidana dengan bakat menjahit yang besar",
+          "Ia pernah menjalani hukuman karena menggelapkan uang",
+          "Ia termasuk penggelap yang sudah insaf dan mau belajar"
+        ],
+        "answer_index": 2,
+        "explanation": "Konstruksi perilaku menyebut apa yang pernah dilakukan seseorang, lalu berhenti di situ. Tiga kalimat lain terdengar ramah, tetapi tetap menjadikan 'narapidana' atau 'penggelap' sebagai sebutan bagi dirinya. Label semacam itu cenderung membentuk identitas yang melekat.",
+        "evidence_quote": "Menyebut seseorang sebagai *\"individu yang pernah melakukan kekhilafan hukum\"*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah kampanye 'Kota Darurat Kejahatan' berjalan berbulan-bulan, survei menunjukkan warga setuju anggaran penjara dinaikkan. Wali kota berkata, 'Ini murni kehendak rakyat.' Apa yang pertama kali dipersoalkan AWK?",
+        "options": [
+          "Kecocokan hasil survei itu dengan catatan kejahatan di kota",
+          "Kemampuan kas kota menanggung biaya penjara yang lebih besar",
+          "Keterwakilan warga yang dipilih menjadi responden survei itu",
+          "Cara persetujuan warga itu dibentuk lewat istilah kampanye"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam pandangan AWK, wacana publik dapat dipakai untuk memobilisasi persetujuan rakyat (manufacturing consent). Kata seperti 'darurat' memandu opini untuk membenarkan pengetatan kontrol. Mutu survei dan anggaran juga bisa diperiksa, tetapi keduanya tidak menyentuh asal persetujuan itu.",
+        "evidence_quote": "Wacana publik menjadi sarana pemerintah dalam memobilisasi persetujuan rakyat (*manufacturing consent*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jaksa dan seorang terdakwa mendapat waktu bicara yang sama panjang. Terdakwa yang hanya lulus SD itu lebih banyak menjawab 'iya, Pak'. Apa yang timpang di antara mereka menurut gagasan kapital linguistik?",
+        "options": [
+          "Penguasaan istilah dan gaya bicara lembaga hukum",
+          "Keberanian berbicara di depan orang banyak",
+          "Kemampuan mengingat kejadian secara runtut",
+          "Kesempatan menyampaikan keterangan di depan hakim"
+        ],
+        "answer_index": 0,
+        "explanation": "Kapital linguistik mencakup tata bahasa formal, istilah hukum teknis, dan retorika institusional. Karena itu waktu bicara yang setara belum membuat posisi mereka setara. Terdakwa tidak menguasai bahasa itu, jadi ia sulit menanggapi alur persidangan.",
+        "evidence_quote": "yakni penguasaan terhadap tata bahasa formal, istilah hukum teknis, dan retorika institusional.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Para sopir angkot berhenti beroperasi selama sehari. Judul mana yang paling dekat dengan bingkai reformis?",
+        "options": [
+          "Sopir Angkot Mogok Sehari, Polisi Berjaga di Terminal dan Halte",
+          "Mogok Sopir Angkot Usai, Terminal dan Halte Kembali Tertib",
+          "Sopir Angkot Nekat Mogok, Ribuan Penumpang Telantar Sejak Subuh",
+          "Setoran Naik Tiga Kali Setahun, Sopir Angkot Berhenti Narik"
+        ],
+        "answer_index": 3,
+        "explanation": "Bingkai reformis mengedepankan akar masalah struktural dan kebijakan, dan di sini akarnya adalah setoran yang terus naik. Judul yang memakai kata 'nekat' menyorot sifat pelaku. Judul tentang penjagaan dan ketertiban menempatkan mogok sebagai gangguan.",
+        "evidence_quote": "Mengedepankan akar masalah struktural dan kebijakan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pertimbangan sebuah putusan memuat kalimat, 'Sebagai seorang ibu, terdakwa semestinya lebih sabar.' Peneliti AWK menandai kalimat ini. Apa yang sedang ia petakan?",
+        "options": [
+          "Asumsi sosial yang ikut membentuk alasan hakim",
+          "Pelabelan terdakwa sebagai pelaku kejahatan kambuhan",
+          "Rumusan pasal yang maknanya terlalu luas dan lentur",
+          "Pertanyaan mengarahkan yang diajukan oleh penyidik"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada putusan hakim, AWK memetakan asumsi moral, gender, atau kelas di balik pertimbangan hukum. Harapan khusus kepada 'seorang ibu' adalah contoh asumsi gender. Pertanyaan mengarahkan dicari pada berita acara pemeriksaan, sedangkan pasal karet dicari pada teks undang-undang.",
+        "evidence_quote": "Memetakan asumsi moral, gender, atau kelas yang tersembunyi di balik pertimbangan hukum sebelum vonis dijatuhkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kasus pencurian toko emas belum disidangkan. Judul mana yang paling menggiring pembaca untuk menghakimi?",
+        "options": [
+          "Polisi Menahan Seorang Pria Terkait Kasus Toko Emas",
+          "Pencuri Toko Emas Dibekuk di Rumah Kontrakannya",
+          "Tersangka Kasus Toko Emas Menunggu Jadwal Sidang Perdana",
+          "Warga Kaget Tetangganya Ditahan dalam Kasus Toko Emas"
+        ],
+        "answer_index": 1,
+        "explanation": "Kata 'pencuri' menetapkan kesalahan seseorang sebelum ada putusan yang berkekuatan hukum tetap. Judul tentang tetangga yang kaget memang emosional, tetapi hanya menyebut bahwa orang itu ditahan.",
+        "evidence_quote": "menggiring pembaca untuk menghakimi salah satu pihak sebelum terdapat putusan pengadilan yang berkekuatan hukum tetap.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pemilik gudang menerima empat pesan dari orang tak dikenal. Kalau yang dilihat adalah kejelasan niat, pesan mana yang paling mendekati ancaman nyata?",
+        "options": [
+          "Orang selicik kamu memang pantas kehilangan gudang itu",
+          "Aku muak sekali, rasanya ingin kubakar semua yang kulihat",
+          "Semoga gudangmu itu habis terbakar pada suatu hari nanti",
+          "Kalau hari Jumat uangnya belum ada, gudangmu kubakar"
+        ],
+        "answer_index": 3,
+        "explanation": "Linguistik forensik memeriksa apakah ada klausa syarat atau komitmen untuk bertindak, dan pesan ini memuat keduanya. Tiga pesan lain menyatakan kemarahan, harapan, atau penilaian. Pesan yang membuatmu merasa terancam tetap layak dilaporkan kepada pihak berwenang.",
+        "evidence_quote": "Keberadaan klausa syarat atau komitmen tindakan kejahatan dalam teks.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_fondasi-teoretis-bahasa-kekuasaan-dan-ideologi.html": [
+      {
+        "question": "Sebuah koran mengganti kata 'gelandangan' dengan 'tunawisma'. Pendapat redaktur mana yang memandang bahasa sebagai praktik sosial?",
+        "options": [
+          "Orangnya tetap sama, jadi istilah apa pun hasilnya serupa",
+          "Sebutan lama sudah jarang dipakai pembaca masa kini",
+          "Sebutan baru bisa menggeser cara warga memperlakukan mereka",
+          "Sebutan baru lebih tepat menggambarkan keadaan mereka"
+        ],
+        "answer_index": 2,
+        "explanation": "Sebagai praktik sosial, bahasa aktif membentuk kenyataan, termasuk cara orang diperlakukan. Mencari sebutan yang lebih tepat menggambarkan keadaan masih menganggap bahasa sebagai cermin yang memantulkan apa yang sudah ada.",
+        "evidence_quote": "bahasa dipahami sebagai **praktik sosial** (*social practice*) yang aktif membentuk kenyataan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Laporan sekolah menulis, 'Bolos meningkat karena anak-anak ini malas.' Kalimat mana yang mengganti lensanya menjadi wide-angle?",
+        "options": [
+          "Bolos meningkat karena banyak siswa sulit menahan godaan",
+          "Bolos meningkat merata di hampir seluruh kelas dan jurusan",
+          "Bolos meningkat setelah angkutan ke desa mereka dihapus",
+          "Bolos meningkat karena orang tua mereka kurang tegas"
+        ],
+        "answer_index": 2,
+        "explanation": "Lensa wide-angle menyorot struktur sosial dan ketidakadilan ekonomi di balik peristiwa, seperti hilangnya angkutan. Kata 'seluruh kelas' memang luas, tetapi hanya menyebut sebaran. Menyalahkan siswa atau orang tuanya tetap memakai lensa macro, yang fokusnya kesalahan perseorangan.",
+        "evidence_quote": "(Fokus pada struktur sosial dan ketidakadilan ekonomi).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk mencari siapa yang berkuasa menentukan arti 'remaja bermasalah', seorang mahasiswa hanya memeriksa keputusan pemerintah pusat. Apa yang ia lewatkan menurut Foucault?",
+        "options": [
+          "Kepentingan ekonomi kelas penguasa yang membiayai keputusan itu",
+          "Persetujuan spontan warga yang menganggap keputusan itu wajar",
+          "Polisi dan tentara yang memaksa warga mematuhi keputusan itu",
+          "Sekolah, klinik, dan lembaga lain yang ikut memberi batasan"
+        ],
+        "answer_index": 3,
+        "explanation": "Bagi Foucault, kekuasaan dari pusat hanyalah sebagian cerita. Kekuasaan menyebar seperti jaringan kapiler di seluruh institusi dan praktik masyarakat. Persetujuan spontan juga soal kuasa, tetapi itu gagasan hegemoni dari Gramsci.",
+        "evidence_quote": "Kekuasaan menyebar seperti jaringan kapiler di seluruh institusi dan praktik masyarakat.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah lembaga resmi diberi wewenang menyusun ukuran 'warga berisiko'. Kelanjutan mana yang melengkapi hubungan timbal balik antara kuasa dan pengetahuan?",
+        "options": [
+          "Ukuran itu diperbaiki karena datanya ternyata kurang lengkap",
+          "Warga menaati lembaga itu karena takut dijatuhi sanksi",
+          "Wewenangnya dipindahkan ke lembaga lain yang lebih ahli",
+          "Ukuran itu dijadikan alasan untuk memperluas wewenangnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Setengah pertama sudah ada, yaitu kuasa melahirkan pengetahuan tentang siapa yang berisiko. Setengah berikutnya adalah pengetahuan yang memperkuat kuasa pembuatnya. Kepatuhan karena takut sanksi hanya memperlihatkan kuasa, tanpa peran pengetahuan.",
+        "evidence_quote": "kekuasaan menciptakan pengetahuan, dan sebaliknya pengetahuan memperkuat kekuasaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kota memberlakukan jam malam bagi remaja. Keadaan mana yang paling menunjukkan hegemoni menurut Gramsci?",
+        "options": [
+          "Warga patuh karena patroli menahan remaja yang masih di luar",
+          "Warga berdebat, lalu menyetujui aturan itu lewat pemungutan suara",
+          "Warga patuh sambil diam-diam menganggap aturan itu keliru",
+          "Warga heran ketika ada yang bertanya mengapa aturan itu perlu"
+        ],
+        "answer_index": 3,
+        "explanation": "Hegemoni mencapai puncaknya ketika suatu gagasan sudah menjadi akal sehat dan berhenti dipertanyakan. Pemungutan suara memang berisi persetujuan, tetapi aturannya masih diperdebatkan. Patuh karena patroli lebih dekat dengan pemaksaan fisik.",
+        "evidence_quote": "Ketika suatu gagasan telah menjelma menjadi \"akal sehat\", gagasan tersebut berhenti dipertanyakan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pejabat berkata, 'Kesenjangan itu seperti pasang surut laut, dari dulu ada dan akan terus ada.' Mekanisme ideologi apa yang bekerja?",
+        "options": [
+          "Naturalisasi",
+          "Legitimasi",
+          "Dehumanisasi",
+          "Marginalisasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Kesenjangan adalah hal yang historis dan politis, tetapi di sini disajikan seperti gejala alam yang tidak bisa diubah. Legitimasi bekerja dengan cara lain, yaitu membenarkan tindakan represif atas nama ketertiban atau keamanan. Kalimat ini tidak membela tindakan apa pun.",
+        "evidence_quote": "seolah-olah merupakan hukum alam yang tidak dapat diubah.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang wali kota berpidato, 'Kota ini milik warga yang tertib. Sampah jalanan akan kita bersihkan dan kita hukum seberat-beratnya.' Apa yang paling disorot bila pidato ini dibaca lewat perspektif Foucault?",
+        "options": [
+          "Jabatan dipakai untuk menetapkan siapa 'kita' dan siapa yang di luar",
+          "Hukuman berat disajikan sebagai jalan keluar yang paling rasional",
+          "Pendengar menerima pidato itu tanpa bertanya tentang akar masalahnya",
+          "Kata-kata kasar dipakai untuk menyamakan manusia dengan sampah"
+        ],
+        "answer_index": 0,
+        "explanation": "Dari sudut Foucault, yang menonjol adalah pejabat memakai otoritas institusionalnya untuk membelah masyarakat menjadi 'kita' dan 'bukan kita'. Sebutan sampah dibahas sebagai dehumanisasi lewat bahasa. Pembenaran hukuman berat termasuk pembacaan ideologi.",
+        "evidence_quote": "Pejabat publik menggunakan otoritas institusionalnya untuk menetapkan dikotomi tegas",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang hakim mulai membacakan putusan dalam bahasa sehari-hari yang mudah dipahami terdakwa. Menurut pembacaan AWK, apa yang terjadi pada sumber kekuasaannya?",
+        "options": [
+          "Kuasa dari jabatan dan istilah hukum sama-sama menghilang",
+          "Kuasa dari jabatan tetap, kuasa dari istilah hukum berkurang",
+          "Kuasa dari jabatan berkurang, kuasa dari istilah hukum tetap",
+          "Kuasa dari jabatan dan istilah hukum sama-sama tetap utuh"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam pembacaan ini, kekuasaan hakim di ruang sidang bersumber dari posisi resmi dan dari penguasaan bahasa hukum yang asing bagi orang awam. Bahasa sehari-hari mengurangi keasingan itu, sedangkan posisi resminya tidak berubah.",
+        "evidence_quote": "kekuasaan seorang hakim bersumber dari posisi resminya dan juga dari penguasaannya atas \"bahasa hukum\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah bengkel mendapat empat ulasan buruk. Ulasan mana yang paling berpotensi menjadi pencemaran nama baik?",
+        "options": [
+          "Harganya keterlaluan untuk hasil kerja yang mengecewakan",
+          "Montirnya sengaja menukar onderdil saya untuk dijual lagi",
+          "Montirnya ceroboh, motor saya malah makin rewel sejak itu",
+          "Ini bengkel terburuk yang pernah saya datangi seumur hidup"
+        ],
+        "answer_index": 1,
+        "explanation": "Ulasan itu menuduhkan perbuatan pidana yang spesifik tanpa pembuktian hukum, sehingga berpotensi menjadi pencemaran nama baik. Sebutan 'terburuk' atau 'keterlaluan' terdengar lebih pedas, tetapi isinya penilaian atas pengalaman. Untuk kasus nyata, mintalah pendapat ahli hukum.",
+        "evidence_quote": "(Menuduhkan perbuatan pidana spesifik tanpa pembuktian hukum).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah surat ancaman memakai istilah kelistrikan yang sangat tepat, tetapi tata bahasa dasarnya kacau. Sikap mana yang sesuai dengan cara kerja profiler?",
+        "options": [
+          "Menduga ada latar belakang yang ditutupi atau penyamaran",
+          "Membagi surat itu menjadi tulisan dua orang yang berbeda",
+          "Menetapkan penulisnya sebagai teknisi yang kurang sekolah",
+          "Menyisihkan istilah teknisnya karena tata bahasanya buruk"
+        ],
+        "answer_index": 0,
+        "explanation": "Kontradiksi dalam teks dapat menjadi bahan untuk menyusun hipotesis tentang latar belakang pendidikan terselubung atau upaya menyamar. Menetapkan pekerjaan penulis dari surat itu berarti memperlakukan dugaan sebagai kepastian.",
+        "evidence_quote": "profiler kriminologi dapat menyusun hipotesis mengenai latar belakang pendidikan terselubung atau upaya disimulasi yang dilakukan tersangka.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_konstruksi-sosial-tentang-kejahatan-dan-penjahat.html": [
+      {
+        "question": "Sebuah tumbuhan baru disebut gulma setelah pemilik taman memutuskan ia tumbuh di tempat yang salah. Kalau perumpamaan ini dipakai untuk kejahatan, apa yang sepadan dengan keputusan pemilik taman?",
+        "options": [
+          "Niat buruk pelaku ketika melakukan tindakan itu",
+          "Laporan korban tentang kejadian yang dialaminya",
+          "Kerugian yang ditimbulkan oleh suatu tindakan",
+          "Penerapan aturan oleh pihak yang berwenang"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam pandangan ini, status kejahatan lahir ketika pihak berwenang menerapkan aturan dan sanksi pada orang yang dilabeli pelaku. Kerugian dan niat melekat pada peristiwanya, seperti bentuk daun melekat pada tumbuhan. Keduanya belum menjadi label.",
+        "evidence_quote": "Kejahatan adalah hasil dari penerapan aturan dan sanksi oleh pihak berwenang kepada pihak yang dilabeli sebagai pelaku.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dulu orang bebas merokok di dalam bus, sekarang perbuatan yang sama bisa kena denda. Bagaimana AWK membaca perubahan ini?",
+        "options": [
+          "Perokok masa kini lebih berniat merugikan penumpang lain",
+          "Perbuatan itu sejak dulu pelanggaran yang baru terungkap",
+          "Aturan dan narasi dominan tentang perbuatan itu bergeser",
+          "Penegak hukum masa kini lebih rajin daripada pendahulunya"
+        ],
+        "answer_index": 2,
+        "explanation": "Tindakannya sama, sedangkan definisinya berubah mengikuti pihak yang memegang kendali atas narasi. Anggapan bahwa pelanggarannya sudah ada sejak dulu menganggap sifat itu melekat pada tindakan, dan asumsi inilah yang dibongkar AWK.",
+        "evidence_quote": "tergantung pada siapa yang memegang kendali atas narasi tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah berita menyebut pelaku perusakan taman 'mengalami kelainan' dan warga meminta ia dijauhkan dari lingkungan. Pertanyaan mana yang cenderung hilang karena cara penggambaran ini?",
+        "options": [
+          "Siapa yang berwenang memeriksa keadaan jiwa orang itu?",
+          "Seberapa berat kelainan yang dialami oleh orang itu?",
+          "Ketimpangan apa yang melatarbelakangi perbuatannya?",
+          "Di mana sebaiknya orang itu dirawat atau ditempatkan?"
+        ],
+        "answer_index": 2,
+        "explanation": "Patologisasi menggambarkan pelaku sebagai orang sakit, sehingga pengasingan terasa wajar dan ketidakadilan sosial di baliknya tidak dipertanyakan. Tiga pertanyaan lain justru lahir dari gambaran 'orang sakit' itu.",
+        "evidence_quote": "tanpa perlu mempertanyakan ketidakadilan sosial di baliknya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat judul berikut membahas pelaku kejahatan jalanan. Judul mana yang memakai dehumanisasi?",
+        "options": [
+          "Si Penjambret Kembali Terlihat di Pasar",
+          "Kota Bersiap Membasmi Kutu Jalanan",
+          "Aksi Jambret Bikin Warga Takut Keluar",
+          "Pelaku Penjambretan Dinilai Tidak Waras"
+        ],
+        "answer_index": 1,
+        "explanation": "Dehumanisasi memakai metafora yang menyamakan manusia dengan binatang atau wabah. Sebutan 'Si Penjambret' adalah esensialisasi, karena seluruh diri orang itu diringkas menjadi satu perbuatan. Penilaian 'tidak waras' termasuk patologisasi.",
+        "evidence_quote": "Penggunaan metafora yang menyamakan penjahat dengan binatang atau wabah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan mengumumkan, 'Terdapat kekhilafan prosedur dalam pengelolaan dana nasabah. Sistem akan kami benahi.' Menurut AWK, apa efek bahasa seperti ini?",
+        "options": [
+          "Sorotan berpindah dari orang ke sistem sehingga stigmanya rendah",
+          "Pelaku tampak sebagai korban sehingga pembaca merasa iba padanya",
+          "Sorotan tertuju pada satu orang sehingga perusahaannya terhindar",
+          "Ancamannya terasa mendesak sehingga publik menuntut hukuman berat"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam perbandingan narasi menurut AWK, kejahatan kerah putih dituturkan dengan bahasa teknis dan administratif. Fokusnya dialihkan dari individu ke sistem, sehingga stigma 'penjahat' berkurang. Bahasa yang mendesak dan penuh ancaman dikaitkan dengan narasi kejahatan jalanan.",
+        "evidence_quote": "Dialihkan dari individu ke sistem.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua pemuda sama-sama merusak halte. Anak pejabat ditulis 'sedang tertekan menghadapi ujian', anak buruh ditulis 'perusuh yang meresahkan'. Kalau pola ini terus berulang, dampak apa yang diperkirakan AWK?",
+        "options": [
+          "Publik meminta media berhenti memberitakan keduanya karena masih muda",
+          "Publik condong mendukung pembinaan bagi satu pihak dan hukuman bagi yang lain",
+          "Publik lebih keras kepada anak pejabat karena ia dianggap punya keistimewaan",
+          "Publik menuntut hukuman yang setara karena perbuatan keduanya memang sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Bahasa empati membuat pelaku tampak sebagai korban, sedangkan bahasa kriminalisasi membuatnya tampak sebagai musuh masyarakat. Menurut AWK, perbedaan ini berdampak pada dukungan kebijakan, walaupun tindakannya sama.",
+        "evidence_quote": "Konstruksi sosial ini berdampak langsung pada kebijakan publik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Warga desa menyebut penggundulan bukit sebagai kejahatan, sementara dokumen resmi dan koran menyebutnya 'kegiatan usaha'. Sebutan kedua yang dipakai luas. Bagaimana AWK menjelaskannya?",
+        "options": [
+          "Definisi dalam dokumen resmi lebih cermat karena disusun oleh para ahli",
+          "Definisi yang dipakai luas mencerminkan kesepakatan warga dan pemerintah",
+          "Definisi warga desa kalah karena jumlah penuturnya memang lebih sedikit",
+          "Kelompok yang menguasai hukum dan media dapat memaksakan definisinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam perspektif AWK, elite politik, pemilik media, dan penegak hukum mampu menyebarkan definisi mereka ke seluruh masyarakat. Pemakaian yang luas menunjukkan siapa yang berkuasa. Hal itu belum membuktikan ketepatan atau kesepakatan.",
+        "evidence_quote": "memiliki kemampuan untuk memaksakan definisi mereka tentang kejahatan ke seluruh masyarakat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Berita tertulis, 'Polisi menyebut pelaku nekat dan memastikan motifnya ekonomi.' Kamu sedang mengerjakan langkah mencari 'suara yang hilang'. Catatan mana yang tepat?",
+        "options": [
+          "Kata 'nekat' memberi penilaian pada diri pelaku",
+          "Motif pelaku hanya diceritakan oleh kepolisian",
+          "Kata 'pelaku' bisa diganti dengan sebutan lain",
+          "Koran lain memilih istilah yang berbeda untuk kasus ini"
+        ],
+        "answer_index": 1,
+        "explanation": "Langkah ini memeriksa apakah pelaku diberi kesempatan menjelaskan konteks sosialnya, atau narasinya dikendalikan pihak kepolisian. Menandai kata 'nekat' juga berguna, tetapi itu bagian dari langkah mencari kata sifat.",
+        "evidence_quote": "Apakah pelaku diberi kesempatan berbicara untuk menjelaskan konteks sosialnya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu menulis ulang berita dengan mengganti 'kriminal' menjadi 'warga yang gagal mendapat akses kesejahteraan'. Pembaca jadi lebih bersimpati. Simpulan mana yang didukung latihan ini?",
+        "options": [
+          "Kasusnya tetap sama, persepsi terhadap orangnya yang bergeser",
+          "Pembaca mendapat fakta baru, lalu memperbaiki penilaiannya",
+          "Perbuatannya menjadi lebih ringan karena alasannya dimengerti",
+          "Berita semula keliru, versi yang baru lebih sesuai dengan fakta"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang diganti hanya pilihan katanya, dan itu sudah cukup untuk mengubah cara orang dipandang. Latihan ini tidak menguji versi mana yang lebih akurat. Bobot perbuatannya juga tidak ikut berubah.",
+        "evidence_quote": "Rasakan bagaimana persepsi masyarakat terhadap orang tersebut berubah hanya karena perubahan pilihan kata.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah surel penipuan ditulis dengan meniru gaya seorang karyawan supaya ia yang dituduh. Bagian mana yang sebaiknya paling dicermati ahli untuk menguji tiruan itu?",
+        "options": [
+          "Topik kerja dan nama rekan dalam surel itu",
+          "Sapaan pembuka dan salam penutup dalam surel itu",
+          "Penempatan koma dan kata hubung dalam surel itu",
+          "Istilah kantor dan sebutan jabatan dalam surel itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Kebiasaan bawah sadar seperti penempatan koma, struktur klausa, dan kata hubung cenderung sulit dipalsukan secara konsisten. Pilihan istilah memang termasuk idiolek, tetapi yang digolongkan cenderung sulit dipalsukan adalah kebiasaan bawah sadar itu.",
+        "evidence_quote": "kebiasaan bawah sadar seperti penempatan koma, struktur klausa, dan kata hubung merupakan elemen yang cenderung sulit dipalsukan secara konsisten.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_kerangka-metodologis-model-tiga-dimensi-norman-fairclough.html": [
+      {
+        "question": "Model Fairclough diumpamakan sebagai cara membedah bangunan penjara. Memeriksa cetak biru dan cara pekerja membangunnya sepadan dengan menanyakan apa tentang sebuah berita?",
+        "options": [
+          "Dari siapa bahannya diperoleh dan bagaimana ia disusun",
+          "Siapa yang ditempatkan sebagai pelaku dalam kalimatnya",
+          "Kata kerja apa yang dipilih untuk menyebut tindakan aparat",
+          "Pandangan apa tentang hukuman yang dicerminkan isinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Cetak biru dan kerja para pembangun melambangkan praktik diskursif, yaitu proses teks diproduksi. Pilihan kata dan susunan kalimat ibarat batu bata pada dimensi teks. Pandangan masyarakat tentang hukuman ada pada dimensi sosial-budaya.",
+        "evidence_quote": "Pembaca melihat cetak biru bangunannya dan bagaimana para pekerja membangunnya berdasarkan instruksi arsitek.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pedagang dilukai petugas dalam penertiban pasar. Judul beritanya berbunyi, 'Seorang Pedagang Terluka saat Penertiban Pasar'. Perubahan mana yang mengembalikan pelaku ke dalam kalimat?",
+        "options": [
+          "Petugas Melukai Seorang Pedagang di Pasar",
+          "Seorang Pedagang Dilukai saat Pasar Ditertibkan",
+          "Penertiban Pasar Melukai Seorang Pedagang Kecil",
+          "Luka Seorang Pedagang Terjadi saat Pasar Ditertibkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Transitivitas menanyakan siapa melakukan apa kepada siapa, dan hanya kalimat ini yang menyebut orang yang bertindak. Judul 'Penertiban Pasar Melukai' memang aktif, tetapi subjeknya sebuah kegiatan, sehingga pelakunya tetap tersamar.",
+        "evidence_quote": "Fokus pada **transitivitas** (siapa melakukan apa kepada siapa).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Wartawan semula menulis, 'Bendahara itu diduga mengambil uang kas.' Redaktur menghapus kata 'diduga'. Fitur teks apa yang berubah?",
+        "options": [
+          "Intertekstualitas",
+          "Interdiskursivitas",
+          "Modalitas",
+          "Transitivitas"
+        ],
+        "answer_index": 2,
+        "explanation": "Kata seperti 'pasti', 'mungkin', dan 'diduga' menunjukkan sejauh mana penulis berkomitmen pada kebenaran pernyataannya. Susunan pelaku dan sasarannya tidak berubah, karena bendahara tetap menjadi pihak yang mengambil.",
+        "evidence_quote": "Sejauh mana penulis berkomitmen pada kebenaran pernyataannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat temuan berikut berasal dari satu naskah dakwaan. Temuan mana yang menunjukkan intertekstualitas?",
+        "options": [
+          "Naskah itu disusun terburu-buru di bawah tekanan atasan",
+          "Naskah itu memilih kata 'gerombolan' untuk menyebut para warga",
+          "Naskah itu memakai istilah kedokteran untuk menerangkan motif",
+          "Naskah itu mengutip pidato menteri yang sedang ramai dibahas"
+        ],
+        "answer_index": 3,
+        "explanation": "Intertekstualitas adalah rujukan sebuah teks pada teks lain, misalnya pidato atau berita. Istilah kedokteran dalam naskah hukum menunjukkan pencampuran jenis wacana, yang disebut interdiskursivitas. Tekanan atasan termasuk proses produksi.",
+        "evidence_quote": "Bagaimana sebuah teks merujuk pada teks lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lima portal berita memuat kasus yang sama dengan pilihan kata yang nyaris serupa. Dugaan mana yang paling layak diperiksa lebih dulu pada dimensi praktik diskursif?",
+        "options": [
+          "Kelimanya menyalin satu siaran pers yang sama",
+          "Kelimanya sudah memverifikasi kasus itu di lapangan",
+          "Kelimanya menulis untuk pembaca dengan selera serupa",
+          "Kelimanya mengikuti kaidah bahasa berita yang baku"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada dimensi ini, keseragaman berita ditelusuri lewat proses produksinya, misalnya ketika jurnalis hanya mengandalkan satu sumber tanpa verifikasi independen. Versi sumber itu lalu menjadi dominan. Kesamaan kata belum membuktikan bahwa kasusnya sudah diperiksa.",
+        "evidence_quote": "Hal ini terjadi karena jurnalis sering hanya mengandalkan satu sumber (misalnya, rilis pers kepolisian) tanpa verifikasi independen",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kota memasang slogan 'Bebas Pengemis 100 Hari'. Temuan mana yang termasuk analisis makro?",
+        "options": [
+          "Slogan itu dirancang tim humas setelah rapat dengan wali kota",
+          "Slogan itu membenarkan pengawasan ketat di kampung miskin",
+          "Slogan itu dibagikan warga di grup percakapan dengan nada setuju",
+          "Slogan itu menaruh 'pengemis' sejajar dengan hal yang dibersihkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Dimensi makro menghubungkan teks dengan kekuasaan dan ideologi, misalnya tindakan apa yang dilegitimasi oleh sebuah retorika. Perancangan oleh humas dan penyebaran oleh warga adalah produksi dan konsumsi, jadi termasuk dimensi meso.",
+        "evidence_quote": "melegitimasi peningkatan anggaran kepolisian, pengawasan ketat di wilayah miskin",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Berita begal yang penuh kata 'sadis' memancing banyak komentar yang meminta pelaku ditembak di tempat. Apa yang terancam menurut pembacaan pada dimensi praktik sosial?",
+        "options": [
+          "Kelengkapan rincian kekerasan dalam pemberitaan",
+          "Wibawa aparat yang dituntut bertindak tegas",
+          "Akses media pada keterangan resmi kepolisian",
+          "Hak tersangka atas proses hukum yang adil"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam pembacaan ini, wacana begal menciptakan kepanikan moral yang membuat tindakan di luar hukum tampak dapat dibenarkan. Prinsip due process of law pun terkikis. Tuntutan pada aparat dan akses media berkaitan dengan produksi dan konsumsi berita.",
+        "evidence_quote": "yang pada hakikatnya mengikis prinsip *due process of law* (proses hukum yang adil).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menganalisis sebuah putusan pengadilan dengan model Fairclough. Pertanyaan mana yang termasuk dimensi praktik diskursif?",
+        "options": [
+          "Apakah putusannya lebih melindungi elite atau rakyat kecil?",
+          "Apakah frasa 'memberatkan' dipakai berulang di naskahnya?",
+          "Apakah pertimbangannya merujuk pada adat atau agama?",
+          "Apakah saksi diberi ruang bicara yang cukup di naskahnya?"
+        ],
+        "answer_index": 2,
+        "explanation": "Praktik diskursif memeriksa rujukan yang dipakai putusan, entah norma agama, adat, atau murni hukum. Pilihan frasa dan siapa yang diberi panggung bicara diperiksa pada dimensi teks. Siapa yang dilindungi menjadi urusan praktik sosial.",
+        "evidence_quote": "Apakah putusan merujuk pada norma agama, adat, atau murni hukum?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa menulis, 'Berita ini memuat tujuh kata hiperbolis dan tiga kalimat tanpa pelaku.' Lalu ia menganggap analisis Fairclough-nya selesai. Sampai tahap mana sebenarnya pekerjaannya?",
+        "options": [
+          "Interpretasi, karena ia sudah memilah dan menghitung kata",
+          "Deskripsi, karena ia baru mencatat ciri bahasa teksnya",
+          "Eksplanasi, karena ia sudah menerangkan isi beritanya",
+          "Interpretasi, karena ia menemukan pelaku yang disembunyikan"
+        ],
+        "answer_index": 1,
+        "explanation": "Kosakata dan tata bahasa dianalisis lewat deskripsi pada dimensi teks. Interpretasi baru dimulai ketika ia menelusuri bagaimana berita itu diproduksi dan dikonsumsi. Eksplanasi menghubungkannya dengan kekuasaan dan ideologi.",
+        "evidence_quote": "Kosakata, tata bahasa, modalitas, dianalisis lewat deskripsi",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Untuk memeriksa surat kaleng, penyidik memakai tulisan di blog atas nama tersangka. Belakangan diketahui blog itu dikelola beberapa admin. Mengapa pembandingan ini bermasalah?",
+        "options": [
+          "Jumlah tulisan di blog terlalu banyak untuk diperiksa",
+          "Teks pembandingnya belum pasti ditulis oleh tersangka",
+          "Pembahasan di blog tidak menyinggung isi surat itu",
+          "Tulisan di blog terlalu berbeda jenisnya dari surat"
+        ],
+        "answer_index": 1,
+        "explanation": "Atribusi kepenulisan membandingkan teks bukti dengan teks yang penulisnya sudah terverifikasi. Kalau penulis pembandingnya sendiri diragukan, kemiripan gaya tidak mengarah pada siapa pun. Kesamaan topik tidak menjadi syarat pembandingan ini.",
+        "evidence_quote": "Ahli bahasa membandingkan teks bukti dengan teks pembanding yang sudah terverifikasi penulisnya.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_kognisi-sosial-dan-struktur-wacana-pendekatan-teun-van-dijk.html": [
+      {
+        "question": "Dua tetangga membaca berita pencurian yang sama. Yang satu langsung mendukung penjagaan ketat, yang lain bertanya tentang penyebabnya. Unsur apa dalam teori Van Dijk yang menjelaskan perbedaan ini?",
+        "options": [
+          "Model mental yang mereka pakai untuk memahami berita",
+          "Superstruktur yang mengatur urutan bagian berita itu",
+          "Akses diskursif yang mereka miliki terhadap medianya",
+          "Mikrostruktur yang tampak pada pilihan kata beritanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Teksnya sama, jadi susunan dan pilihan katanya tidak bisa menjelaskan perbedaan mereka. Van Dijk menempatkan kognisi di antara wacana dan masyarakat. Kata-kata berita dicocokkan dengan pengalaman masa lalu dan nilai kelompok masing-masing.",
+        "evidence_quote": "otak menyerap kata-kata lalu mencocokkannya dengan pengalaman masa lalu dan nilai-nilai kelompok.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kampanye 'Waspada Pendatang' berjalan selama sebulan. Catatan mana yang menggambarkan kognisi sosial?",
+        "options": [
+          "Kelurahan mewajibkan pendatang melapor tiap pekan",
+          "Warga membayangkan pendatang sebagai calon pencuri",
+          "Radio kota mewawancarai lurah tentang para pendatang",
+          "Poster kampanye memakai gambar bayangan bertopeng"
+        ],
+        "answer_index": 1,
+        "explanation": "Kognisi sosial adalah representasi mental, skema, dan prasangka yang dimiliki anggota kelompok. Poster dan siaran radio adalah wacana. Kewajiban melapor datang dari institusi, sehingga berada di sisi masyarakat.",
+        "evidence_quote": "Representasi mental, skema, dan prasangka yang dimiliki oleh anggota kelompok",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penulis pidato mengubah naskah tentang jam malam. Perubahan mana yang terjadi pada tingkat superstruktur?",
+        "options": [
+          "Kalimat 'kami menangkap mereka' diubah menjadi 'mereka ditangkap'",
+          "Kata 'pelaku' diganti dengan kata 'hama' di seluruh naskah",
+          "Kisah pencurian dipindah ke depan, sebelum usulan jam malam",
+          "Topik utamanya diganti dari taman kota ke 'kota dalam bahaya'"
+        ],
+        "answer_index": 2,
+        "explanation": "Superstruktur mengatur susunan bagian wacana, biasanya dari masalah menuju solusi yang diinginkan. Mengganti topik utama adalah perubahan makrostruktur. Mengganti kata atau bentuk kalimat terjadi pada mikrostruktur.",
+        "evidence_quote": "Bagaimana bagian-bagian wacana disusun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah seorang penghuni rumah tahanan terluka, juru bicaranya berkata, 'Seluruh tahapan sudah dijalankan sesuai aturan.' Luka itu tidak ia singgung. Strategi mana dalam ideological square yang paling tepat?",
+        "options": [
+          "Menyamarkan hal positif tentang pihak lain",
+          "Menyamarkan hal negatif tentang pihak sendiri",
+          "Menonjolkan hal negatif tentang pihak lain",
+          "Menonjolkan hal positif tentang pihak sendiri"
+        ],
+        "answer_index": 1,
+        "explanation": "Pernyataan itu menutupi kejadian yang merugikan citra lembaganya dengan menyebut prosedur saja. Menonjolkan hal positif berarti menampilkan pihak sendiri sebagai pelindung atau pahlawan, dan pujian semacam itu tidak ada di sini.",
+        "evidence_quote": "Menyembunyikan kegagalan sistem atau pelanggaran prosedur.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah acara bincang-bincang berjudul 'Cara Mengembalikan Rasa Aman di Kampung Melati'. Praanggapan apa yang diselipkan judul itu?",
+        "options": [
+          "Warga kampung itu enggan melapor ke polisi",
+          "Patroli di kampung itu masih kurang sering",
+          "Pelaku kejahatannya datang dari luar kampung",
+          "Rasa aman di kampung itu sudah hilang"
+        ],
+        "answer_index": 3,
+        "explanation": "Kata 'mengembalikan' menyisipkan asumsi bahwa rasa aman memang sudah hilang, seolah-olah hal itu tidak perlu diperdebatkan. Penonton langsung diajak memikirkan caranya, padahal buktinya belum disajikan. Soal patroli, pelaporan, dan asal pelaku tidak diandaikan oleh judul itu.",
+        "evidence_quote": "Menyisipkan asumsi seolah-olah tidak perlu diperdebatkan lagi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang warga mempertanyakan biaya kamera pengawas. Pejabat menjawab, 'Yang keberatan biasanya orang yang senang melindungi maling.' Cara manipulasi apa yang dipakai?",
+        "options": [
+          "Praanggapan bahwa pencurian sedang meningkat",
+          "Eufemisme untuk menghaluskan tindakan aparat",
+          "Generalisasi dari satu kasus ke satu kelompok",
+          "Delegitimasi terhadap orang yang mengkritik"
+        ],
+        "answer_index": 3,
+        "explanation": "Delegitimasi meruntuhkan kredibilitas pengkritik dengan label seperti 'simpatisan penjahat', sehingga soal biaya tidak pernah dijawab. Generalisasi berbeda, karena bermula dari satu kasus kriminal yang dijadikan gambaran seluruh kelompok.",
+        "evidence_quote": "Meruntuhkan kredibilitas pihak-pihak yang mengkritik kebijakan keamanan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah kerusuhan, keterangan juru bicara pemerintah kota tayang dalam satu jam. Bantahan tertulis dari warga yang lengkap dan sopan tidak dimuat di mana pun. Konsep apa yang paling pas menjelaskan perbedaan ini?",
+        "options": [
+          "Skema kelompok",
+          "Makrostruktur",
+          "Akses diskursif",
+          "Model mental"
+        ],
+        "answer_index": 2,
+        "explanation": "Van Dijk memakai istilah akses diskursif untuk akses istimewa elite terhadap wacana, dan di sini keterangan juru bicara langsung mendapat tempat. Model mental dan skema kelompok berada di pikiran pembaca, sedangkan perbedaan ini terjadi sebelum ada yang membaca.",
+        "evidence_quote": "memiliki akses istimewa terhadap wacana.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Catatan resmi menunjukkan pencurian menurun. Namun, setelah berminggu-minggu membaca judul 'Kota Mencekam', warga makin mendukung patroli bersenjata. Penjelasan mana yang sejalan dengan Van Dijk?",
+        "options": [
+          "Cara pesan dibangun di pikiran warga lebih menentukan daripada angka",
+          "Pencurian menurun justru karena patroli bersenjata sudah didukung warga",
+          "Catatan resmi belum sampai ke warga sehingga mereka salah menghitung",
+          "Warga menghitung bahwa patroli lebih murah daripada kerugian pencurian"
+        ],
+        "answer_index": 0,
+        "explanation": "Menurut pendekatan ini, statistik kejahatan jarang menjadi penentu penerimaan kebijakan keamanan yang ketat. Judul tentang bahaya yang diulang dapat membentuk gambaran di pikiran publik. Karena itu, dukungan bisa naik walaupun angkanya turun.",
+        "evidence_quote": "Jawabannya sering kali terletak pada cara pesan tersebut dikonstruksi dalam pikiran publik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rekaman memperlihatkan petugas memukuli beberapa remaja. Beritanya berbunyi, 'Aparat mengambil tindakan terukur terhadap gerombolan liar di taman.' Perubahan mana yang menghilangkan label negatif sekaligus eufemismenya?",
+        "options": [
+          "Aparat menindak tegas sekelompok anak muda di taman",
+          "Aparat memukuli sekelompok anak muda di taman",
+          "Aparat memukuli gerombolan liar yang ada di taman",
+          "Aparat mengamankan taman dari gangguan gerombolan itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Label 'gerombolan liar' perlu diganti dengan sebutan netral, dan 'tindakan terukur' perlu diganti dengan tindakan yang terlihat di rekaman. 'Menindak tegas' masih menyamarkan apa yang dilakukan aparat. Versi yang memakai 'gerombolan' masih membawa label negatifnya.",
+        "evidence_quote": "Alasan penggunaan \"gerombolan liar\" alih-alih \"kelompok anak muda\".",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Rekanmu ragu bahwa pesan instan dari seorang pemeras bisa diteliti karena isinya hanya beberapa kata. Bagian mana dari pesan itu yang masih bisa dimanfaatkan ahli linguistik forensik?",
+        "options": [
+          "Ragam tanda baca dan kebiasaan pengetikannya",
+          "Jumlah uang yang diminta dalam pesannya",
+          "Nama bank yang disebut dalam pesannya",
+          "Jam pengiriman yang tercatat pada pesannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Teks digital yang singkat dan kaya simbol tetap membawa variasi tanda baca dan pola pengetikan, dan keduanya dimanfaatkan untuk mengidentifikasi pelaku. Jumlah uang, jam pengiriman, atau nama bank tidak menggambarkan gaya bahasa penulisnya.",
+        "evidence_quote": "memanfaatkan variasi penggunaan tanda baca dan pola pengetikan untuk mengidentifikasi pelaku.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_analisis-kesaksian-saksi-dan-dinamika-ruang-sidang.html": [
+      {
+        "question": "Setiap kali tersangka mulai bercerita bahwa ia sedang di rumah saudaranya, penyidik langsung memotong. Menurut AWK, apa fungsi tindakan ini dalam kontrol wacana interogasi?",
+        "options": [
+          "Memecah cerita yang mungkin menguntungkan tersangka",
+          "Menciptakan jarak psikologis lewat bahasa formal",
+          "Memaksa tersangka memilih antara ya dan tidak",
+          "Menyelipkan asumsi bahwa tersangka memang bersalah"
+        ],
+        "answer_index": 0,
+        "explanation": "AWK membaca interupsi sebagai cara memecah narasi yang mungkin menguntungkan tersangka, dan cerita tentang keberadaannya adalah narasi semacam itu. Jarak psikologis lahir dari bahasa formal yang dingin. Memaksa jawaban ya atau tidak adalah ciri pertanyaan tertutup.",
+        "evidence_quote": "Digunakan untuk memecah narasi tersangka yang mungkin menguntungkan dirinya sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang saksi berada di dekat toko saat kejadian. Pertanyaan mana yang paling memberinya ruang untuk bercerita dengan kata-katanya sendiri?",
+        "options": [
+          "Ke mana motor merah itu pergi dari depan toko?",
+          "Kamu melihat motor merah di depan toko, kan?",
+          "Apa yang kamu lihat di depan toko?",
+          "Apakah kamu melihat motor di depan toko?"
+        ],
+        "answer_index": 2,
+        "explanation": "Pertanyaan ini tidak menyodorkan jawaban dan tidak membatasi bentuknya. Pertanyaan berakhiran 'kan' sudah mengandung jawaban yang diinginkan. 'Apakah kamu melihat motor' meminta ya atau tidak, dan 'ke mana motor merah itu' menganggap motornya memang ada.",
+        "evidence_quote": "(Bandingkan dengan \"Apa yang terlihat di atas meja?\")",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pegawai yang jujur ditanya penyidik, 'Sejak kapan kamu memalsukan nota?' Mengapa pertanyaan ini sulit ia jawab?",
+        "options": [
+          "Pilihan jawabannya hanya ya atau tidak tanpa ruang penjelasan",
+          "Tanggal mana pun yang ia sebut berarti mengakui pemalsuan",
+          "Ingatan tentang tanggal mudah kabur dalam suasana tertekan",
+          "Bahasa formal penyidik membuatnya segan membalas pertanyaan"
+        ],
+        "answer_index": 1,
+        "explanation": "Pertanyaan itu membawa presuposisi bahwa pemalsuan memang terjadi. Soal 'apakah' sudah dilewati dan ia langsung digiring ke 'sejak kapan'. Pertanyaan tertutup juga menyudutkan, tetapi bentuknya meminta jawaban ya atau tidak.",
+        "evidence_quote": "Asumsi yang terselip di dalam pertanyaan yang tidak bisa dibantah dengan jawaban sederhana.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jaksa bertanya, 'Kalau memang tidak tahu apa-apa, mengapa wajah terdakwa pucat?' Ia langsung melanjutkan tanpa menunggu jawaban. Apa yang dikerjakan kalimat itu di depan hakim?",
+        "options": [
+          "Meminta saksi menilai keadaan wajah terdakwa saat itu",
+          "Memberi terdakwa kesempatan menjelaskan ketakutannya",
+          "Menyodorkan kesimpulan dan menutup tafsir lain",
+          "Menguji apakah ingatan terdakwa tetap konsisten"
+        ],
+        "answer_index": 2,
+        "explanation": "Pertanyaan retoris adalah argumen yang menyamar sebagai pertanyaan. Kemungkinan lain, seperti takut atau panik, tersingkir sebelum sempat dibahas. Menguji konsistensi dilakukan dengan cara lain, yaitu repetisi.",
+        "evidence_quote": "Secara diskursif, hal ini menutup kemungkinan interpretasi lain (seperti rasa takut atau panik).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sidang kecelakaan, kalimat 'mobil itu bersentuhan dengan gerobak' diganti menjadi 'mobil itu menghancurkan gerobak'. Kejadiannya tetap sama. Kesan apa yang paling mungkin muncul pada pendengar?",
+        "options": [
+          "Keterangan itu lebih teliti dan lengkap",
+          "Mobil itu melaju lebih kencang",
+          "Gerobak itu lebih rapuh dari biasanya",
+          "Saksi itu melihat dari jarak lebih dekat"
+        ],
+        "answer_index": 1,
+        "explanation": "Kata kerja membawa implikasi kecepatan dan kekerasan. 'Bersentuhan' memberi kesan pelan dengan dampak minimal, sedangkan 'menghancurkan' memberi kesan kencang dan fatal. Fakta yang sama pun ditafsirkan berbeda.",
+        "evidence_quote": "Pilihan kata dapat mengubah interpretasi fakta yang sama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saksi berkata, 'Sepertinya jaketnya hitam.' Pengacara mendesak sampai saksi menjawab, 'Ya, hitam.' Rekaman lalu menunjukkan jaket biru tua. Menurut pola kontrol modalitas, apa yang bisa dilakukan pengacara itu setelahnya?",
+        "options": [
+          "Menyebut saksi berbohong, padahal semula ia hanya memperkirakan",
+          "Menerima kesaksian itu, karena selisih warnanya masih dianggap wajar",
+          "Mengganti topiknya, karena rekaman sudah menjawab soal warna jaket",
+          "Mengulang pertanyaan itu, karena saksi belum memberi jawaban pasti"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam pembacaan AWK, kontrol modalitas memaksa saksi beralih dari kemungkinan ke kepastian. Kalau ragu, kredibilitasnya jatuh. Kalau pasti lalu meleset sedikit saja, ia dianggap berbohong. Kata 'sepertinya' yang tadi melindunginya sudah hilang.",
+        "evidence_quote": "Jika saksi pasti, tetapi ternyata salah sedikit saja, saksi dianggap berbohong.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam sidang kekerasan seksual, pengacara terdakwa berkata, 'Korban membalas pesan klien saya dengan ramah selama berminggu-minggu. Tidakkah itu sebuah undangan?' Langkah bahasa apa yang menggeser tanggung jawab ke korban?",
+        "options": [
+          "Keramahan disambungkan langsung dengan persetujuan",
+          "Istilah hukum dipakai supaya korban sulit memahaminya",
+          "Kata yang keras dipilih untuk membangkitkan emosi hakim",
+          "Pesan korban diulang-ulang untuk mencari celah jawaban"
+        ],
+        "answer_index": 0,
+        "explanation": "AWK menyebutnya konstruksi kausalitas: perilaku biasa diperlakukan sebagai tanda setuju, lalu beban berpindah dari pelaku ke korban. Repetisi bekerja lain, yaitu mencari inkonsistensi. Siapa pun yang mengalami kekerasan seksual layak didengar dan didampingi.",
+        "evidence_quote": "ini adalah konstruksi narasi yang menggeser tanggung jawab dari pelaku ke korban.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam perkara pelecehan, pembela berkata, 'Wajar kalau klien saya terbawa suasana.' Menurut AWK, kesan apa yang dibangun oleh kata 'wajar'?",
+        "options": [
+          "Korban telah memberi persetujuan sejak pertemuan pertama",
+          "Peristiwa itu hanya kecelakaan yang tidak melibatkan pelaku",
+          "Hubungan keduanya mengikuti aturan sederhana seperti lalu lintas",
+          "Perbuatan pelaku seolah-olah reaksi alami yang sulit dihindari"
+        ],
+        "answer_index": 3,
+        "explanation": "Menurut pembacaan AWK, kata 'wajar' menormalkan perilaku predator seolah-olah itu respons biologis terhadap suatu rangsangan. Kesan bahwa korban setuju dibangun lewat cara lain, misalnya menghubungkan pakaian korban dengan persetujuan.",
+        "evidence_quote": "digunakan untuk membangun ideologi bahwa perilaku predator adalah reaksi biologis yang tidak terelakkan terhadap stimulus tertentu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kredibilitas kesaksian dimodelkan sebagai konsistensi narasi dibagi tekanan diskursif. Seorang saksi tetap konsisten, tetapi pertanyaan lawan makin mengintimidasi. Apa yang diperkirakan model ini?",
+        "options": [
+          "Kepercayaan pendengar tetap karena ceritanya masih konsisten",
+          "Kepercayaan pendengar menurun karena ceritanya jadi berubah",
+          "Kepercayaan pendengar naik karena ia terbukti tahan tekanan",
+          "Kepercayaan pendengar menurun meski faktanya tidak berubah"
+        ],
+        "answer_index": 3,
+        "explanation": "Tekanan berada di posisi pembagi, jadi ketika tekanan naik dan konsistensi tetap, hasil baginya mengecil. Yang turun adalah kredibilitas menurut pendengar. Isi cerita dan fakta objektifnya tidak ikut berubah.",
+        "evidence_quote": "yang dirasakan oleh pendengar (hakim/juri) akan cenderung menurun, terlepas dari fakta objektif yang ada.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang ahli mencatat empat kebiasaan dari surat tanpa nama. Catatan mana yang termasuk unsur sintaksis?",
+        "options": [
+          "Penulisnya menaruh tiga tanda seru berturut-turut",
+          "Penulisnya cenderung memakai kalimat pasif",
+          "Penulisnya memilih 'gawai' daripada 'ponsel'",
+          "Penulisnya menyingkat 'dengan' menjadi 'dg'"
+        ],
+        "answer_index": 1,
+        "explanation": "Sintaksis menyangkut struktur kalimat, misalnya kecenderungan pasif atau aktif. Pilihan 'gawai' termasuk leksikal. Singkatan dan tanda seru termasuk ortografi.",
+        "evidence_quote": "Bagaimana struktur kalimatnya? Apakah cenderung menggunakan kalimat pasif atau aktif?",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_dekonstruksi-dokumen-kebijakan-kriminal-dan-produk-hukum.html": [
+      {
+        "question": "Seorang warga membaca aturan bantuan hukum, tidak mengerti istilahnya, lalu batal mengajukan keberatan. Dalam analogi bahasa hukum sebagai pilar gedung pengadilan, peran apa yang terlihat di sini?",
+        "options": [
+          "Membuat jarak sehingga aturan sulit digugat orang awam",
+          "Meringkas isi sehingga aturan cepat dipahami ahlinya",
+          "Menyaring perkara sehingga pengadilan tidak kewalahan",
+          "Menjaga ketepatan sehingga aturan adil bagi setiap orang"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam analogi ini, pilar yang megah membuat orang merasa kecil dan patuh. Kata yang formal dan rumit bekerja serupa, sehingga hukum sulit digugat oleh mereka yang tidak memahami istilahnya. Pandangan bahwa hukum itu instrumen netral justru dipertanyakan lewat AWK.",
+        "evidence_quote": "sehingga hukum sulit digugat oleh mereka yang tidak memahami terminologinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah laporan menulis, 'Bulan ini telah terjadi pemindahan paksa 200 pedagang.' Pertanyaan mana yang tidak bisa dijawab dari kalimat itu?",
+        "options": [
+          "Berapa banyak pedagang yang dipindahkan?",
+          "Apakah pemindahan itu atas kemauan pedagang?",
+          "Siapa yang memindahkan para pedagang?",
+          "Kapan pemindahan pedagang itu terjadi?"
+        ],
+        "answer_index": 2,
+        "explanation": "Kata kerja 'memindahkan' diubah menjadi kata benda 'pemindahan', dan pelakunya ikut lenyap. Peristiwanya tampak terjadi sendiri, tanpa pihak yang bertanggung jawab. Jumlah, waktu, dan unsur paksaan masih tertulis di kalimatnya.",
+        "evidence_quote": "seolah-olah penangkapan terjadi secara otomatis tanpa aktor yang bertanggung jawab",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dokumen keamanan menulis, 'Kami melakukan pendampingan intensif terhadap kelompok oposisi.' Ternyata maksudnya pengawasan sepanjang hari. Teknik apa yang paling menonjol?",
+        "options": [
+          "Presuposisi, karena bahaya kelompok itu dianggap sudah terbukti",
+          "Eufemisme, karena pengawasan ketat diberi nama yang lembut",
+          "Pasal karet, karena batas waktu pendampingannya tidak ditulis",
+          "Nominalisasi, karena pihak yang bertindak hilang dari kalimat"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam dokumen kebijakan, eufemisme dapat dipakai untuk memperhalus tindakan negara yang bersifat memaksa. Nominalisasi memang ikut tampak pada kata 'pendampingan', tetapi pelakunya masih disebut lewat kata 'kami'. Karena itu, penghilangan agen tidak terjadi di sini.",
+        "evidence_quote": "digunakan untuk memperhalus tindakan negara yang bersifat koersif (memaksa).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Surat edaran berbunyi, 'Mengingat kenakalan siswa yang kian parah, setiap sekolah perlu memasang pemindai tas.' Pembaca yang peka terhadap presuposisi akan meminta apa lebih dulu?",
+        "options": [
+          "Rincian biaya pemasangan pemindai di setiap sekolah",
+          "Contoh sekolah yang berhasil memakai pemindai tas",
+          "Persetujuan orang tua sebelum tas siswa diperiksa",
+          "Data yang menunjukkan bahwa kenakalan memang meningkat"
+        ],
+        "answer_index": 3,
+        "explanation": "Frasa 'kian parah' diselipkan seperti fakta yang sudah disepakati, lalu pemindai tampak sebagai solusi yang perlu. Membahas biaya atau contoh sekolah berarti sudah menerima asumsi itu.",
+        "evidence_quote": "tanpa memberikan data empiris terlebih dahulu dalam teks tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah rancangan aturan mengganti sebutan 'manusia ilegal' menjadi 'orang yang masuk tanpa dokumen'. Apa yang berubah menurut AWK?",
+        "options": [
+          "Status administratif orang itu menjadi lebih kuat",
+          "Pelanggarannya tidak lagi menjadi sebutan bagi dirinya",
+          "Perbedaan antara warga negara dan pendatang dihapus",
+          "Pelanggarannya dinyatakan sah oleh rancangan aturan itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Menurut AWK, kata 'ilegal' yang ditempelkan pada manusia menurunkan martabatnya menjadi sekadar status yang patut dihukum. Sebutan baru memisahkan orang dari masalah dokumennya. Kedudukan hukum atas pelanggarannya sendiri tidak diubah oleh pergantian kata.",
+        "evidence_quote": "mendegradasi martabat manusia menjadi sekadar status administratif yang patut dihukum.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah rancangan mengatur pencurian buah dalam dua belas ayat rinci. Pencemaran sungai oleh pabrik hanya satu ayat: 'ditindak sebagaimana mestinya'. Pertanyaan mana yang paling khas AWK?",
+        "options": [
+          "Apakah hukuman bagi pencuri buah sudah cukup berat?",
+          "Mengapa pencurian buah lebih sering dilaporkan warga?",
+          "Siapa yang diuntungkan oleh perbedaan kerincian ini?",
+          "Apakah dua belas ayat itu mudah dipahami oleh hakim?"
+        ],
+        "answer_index": 2,
+        "explanation": "AWK mempertanyakan prioritas kriminalisasi, misalnya ketika sebuah aturan merinci pencurian kecil tetapi memakai bahasa longgar untuk perusakan lingkungan. Pertanyaan tentang siapa yang diuntungkan membantu menelusuri kepentingan di balik aturan itu. Beratnya hukuman tidak menyentuh soal tersebut.",
+        "evidence_quote": "tetapi longgar atau menggunakan bahasa yang ambigu dalam mengatur kejahatan korporasi atau perusakan lingkungan?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pemerintah daerah menamai programnya 'Perang Melawan Narkoba'. Menurut pembacaan AWK, hal apa yang paling mudah luput dari perhatian karena nama itu?",
+        "options": [
+          "Anggaran lembaga penegak hukum",
+          "Bahaya narkoba bagi lingkungan",
+          "Kerja petugas dalam penindakan",
+          "Kebutuhan pecandu akan pengobatan"
+        ],
+        "answer_index": 3,
+        "explanation": "Menurut AWK, kata 'perang' membangun logika 'hancurkan musuh'. Pecandu lalu dilihat sebagai musuh, sehingga statusnya sebagai pasien yang membutuhkan pengobatan tidak lagi terlihat. Penindakan dan anggaran penegak hukum justru menonjol dalam logika itu.",
+        "evidence_quote": "Status mereka sebagai pasien yang membutuhkan pengobatan tidak lagi terlihat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memeriksa empat larangan dalam rancangan aturan kota. Larangan mana yang paling berisiko menjadi pasal karet?",
+        "options": [
+          "Dilarang berperilaku kurang pantas di tempat umum",
+          "Dilarang tidur di bangku taman setelah pukul 22.00",
+          "Dilarang berkumpul lebih dari sepuluh orang tanpa izin tertulis",
+          "Dilarang berjualan di trotoar jalan utama kota"
+        ],
+        "answer_index": 0,
+        "explanation": "Ukuran 'kurang pantas' bersifat subjektif, sehingga aparat yang menafsirkannya di lapangan. Ambiguitas membuka diskresi, dan diskresi yang luas berpotensi disalahgunakan. Tiga larangan lain bisa terasa ketat, tetapi ukurannya jelas dan dapat diperiksa.",
+        "evidence_quote": "Cermati penggunaan kata sifat yang subjektif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mendekonstruksi rancangan aturan penataan bantaran sungai. Temuan mana yang dihasilkan oleh langkah 'analisis apa yang hilang'?",
+        "options": [
+          "Penghuni bantaran tidak disebut dalam bagian pertimbangan",
+          "Kata 'ketertiban' jauh lebih sering muncul daripada kata 'hak'",
+          "Frasa 'mengganggu keindahan' dipakai tanpa ukuran yang jelas",
+          "Kalimat 'terjadi pengosongan' tidak menyebut siapa pelakunya"
+        ],
+        "answer_index": 0,
+        "explanation": "Langkah ini mencari kelompok terdampak yang tidak disebut atau dilibatkan dalam konsiderans. Pelaku yang lenyap dari kalimat juga sesuatu yang hilang, tetapi itu temuan nominalisasi. Menghitung kata dan memeriksa frasa subjektif adalah dua langkah lain.",
+        "evidence_quote": "Siapa kelompok yang terdampak oleh undang-undang ini tetapi tidak pernah disebut atau dilibatkan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Rancangan aturan siber memberi pemerintah wewenang memutus akses ke 'konten yang dianggap berbahaya'. Perubahan mana yang paling menjawab kritik AWK terhadap frasa itu?",
+        "options": [
+          "Menambahkan alasan 'demi kedaulatan digital' di depannya",
+          "Mengganti kata 'berbahaya' dengan 'mengancam stabilitas'",
+          "Menegaskan bahwa wewenang itu dipakai dengan niat baik",
+          "Merinci jenis konten dan pihak yang berhak menilainya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kritiknya tertuju pada ketidakjelasan: siapa yang menentukan apa yang berbahaya. 'Mengancam stabilitas' sama subjektifnya, jadi hanya menukar satu istilah kabur dengan istilah kabur lain. AWK juga memandang 'kedaulatan digital' sebagai konsep abstrak yang sering dipakai untuk melegitimasi sensor.",
+        "evidence_quote": "Ketidakjelasan ini memberikan kekuasaan absolut kepada eksekutif untuk membungkam kritik politik",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/08_media-massa-dan-konstruksi-ketakutan-akan-kejahatan.html": [
+      {
+        "question": "Sebuah kanal berita memutar rekaman perampokan toko berkali-kali. Penggelapan dana koperasi yang merugikan ribuan anggota hanya mendapat satu paragraf. Apa yang paling menjelaskan perbedaan porsi itu?",
+        "options": [
+          "Perampokan lebih sering tercatat dalam statistik resmi kepolisian",
+          "Perampokan lebih memenuhi nilai berita karena dramatis dan visual",
+          "Perampokan menimbulkan kerugian sistemik yang jauh lebih luas",
+          "Penggelapan dana sudah terlalu sering tampil di layar televisi"
+        ],
+        "answer_index": 1,
+        "explanation": "Menurut penjelasan nilai berita, kejahatan yang dramatis serta mudah divisualkan punya nilai jual tinggi. Dampak sistemik justru melekat pada kejahatan kerah putih seperti penggelapan, yang porsinya di layar sering tampak kecil.",
+        "evidence_quote": "Kejahatan yang bersifat dramatis, visual, dan melibatkan kekerasan fisik memiliki nilai jual yang tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua kelurahan punya angka kejahatan yang sama rendah dan terus turun. Namun, warga kelurahan pertama jauh lebih takut keluar malam. Dalam kajian fear of crime, hal apa yang paling perlu kamu periksa untuk memahami selisih itu?",
+        "options": [
+          "Seberapa sering dan dramatis berita kriminal yang mereka ikuti",
+          "Seberapa banyak warga yang memahami pasal hukum pidana",
+          "Seberapa beragam jenis kejahatan yang tercatat di sana",
+          "Seberapa besar penurunan kejahatan yang tercatat di sana"
+        ],
+        "answer_index": 0,
+        "explanation": "Rasa takut sering tidak sejalan dengan tingkat kejahatan aktual, dan pemberitaan yang intens serta dramatis dapat membuat orang merasa terancam di tempat yang makin aman. Tingkat kejahatan kedua kelurahan itu sama, jadi selisih rasa takutnya perlu dicari di luar angka tersebut.",
+        "evidence_quote": "Seseorang bisa merasa terancam di lingkungan yang tingkat kejahatannya menurun, semata-mata karena intensitas pemberitaan yang tinggi dan dramatis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kota baru menerima dua laporan pencopetan, lalu empat kalimat muncul di media. Kalimat mana yang paling mewakili tahap eksagerasi dan distorsi dalam kepanikan moral?",
+        "options": [
+          "Gelombang serangan copet melumpuhkan pusat kota",
+          "Jika dibiarkan, kota ini sebentar lagi tanpa hukum",
+          "Jaket hitam kini menjadi tanda khas para pencopet",
+          "Pengamen jalanan adalah musuh utama warga kota ini"
+        ],
+        "answer_index": 0,
+        "explanation": "Eksagerasi memakai kata hiperbolis seperti serangan, padahal laporannya baru dua. Menunjuk satu kelompok sebagai musuh adalah identifikasi folk devils, ramalan runtuhnya tatanan adalah prediksi eskalatif, dan jaket hitam sebagai tanda kejahatan adalah simbolisasi.",
+        "evidence_quote": "**Eksagerasi dan Distorsi**: Penggunaan kata-kata hiperbolis seperti \"serangan\", \"wabah kejahatan\", atau \"krisis nasional\".",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah liputan berjudul \"Si Maling Serakah Akhirnya Takluk oleh Warga Jujur\". Penutupan pabrik yang membuat satu kampung kehilangan pekerjaan tidak disebut. Kecenderungan media apa yang paling tampak di sini?",
+        "options": [
+          "Over-representasi",
+          "Simbolisasi",
+          "Prediksi eskalatif",
+          "Simplifikasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Masalah sosial yang kompleks diringkas menjadi cerita orang jahat melawan orang baik, dan itulah simplifikasi. Over-representasi menyangkut seberapa sering suatu jenis kejahatan muncul dibandingkan dengan angka riilnya, dan hal itu tidak terlihat dari satu judul.",
+        "evidence_quote": "disederhanakan menjadi cerita dikotomis antara \"orang jahat\" melawan \"orang baik\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tajuk berbunyi \"Wali Kota Gelar Operasi Tempur Hadapi Penjual Miras Ilegal\". Apa fungsi utama istilah \"operasi tempur\" dalam analisis wacana kritis?",
+        "options": [
+          "Menempelkan kata benda yang menghakimi pada diri penjual",
+          "Menyamarkan aparat sebagai pihak yang bertindak",
+          "Mengubah barang dagangan menjadi simbol kejahatan",
+          "Membuat tindakan represif aparat terasa sah"
+        ],
+        "answer_index": 3,
+        "explanation": "Istilah militeristik termasuk metafora perang, dan tujuannya melegitimasi tindakan represif aparat. Kata benda yang menghakimi seseorang, misalnya predator, adalah strategi lain yang disebut pelabelan.",
+        "evidence_quote": "| **Metafora Perang** | Istilah militeristik untuk melegitimasi tindakan represif aparat. |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah beberapa pencurian motor, sebuah portal menulis tajuk \"Polisi Belum Bergerak, Warga Siap Menyelesaikannya!\". Pesan tersirat apa yang paling perlu kamu waspadai?",
+        "options": [
+          "Main hakim sendiri terasa dapat dibenarkan",
+          "Ronda malam warga sudah cukup untuk mencegah pencurian",
+          "Pencuri motor bekerja dalam komplotan yang rapi",
+          "Pencuri motor terdesak oleh keadaan ekonomi mereka"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalimat yang menempatkan warga sebagai pengganti polisi secara implisit melegitimasi vigilantisme. Kesan komplotan yang terstruktur lahir dari frasa seperti \"komplotan bandit\", yang tidak dipakai dalam tajuk ini.",
+        "evidence_quote": "Frasa *\"Rakyat yang bertindak\"* secara implisit melegitimasi aksi main hakim sendiri (*vigilantism*).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa membaca lima tajuk berita dan menemukan kata \"darurat\", \"teror\", dan \"brutal\" masing-masing sekali. Ia menyimpulkan bahwa media di kotanya sedang gemar menebar rasa takut. Apa kelemahan utama kesimpulannya?",
+        "options": [
+          "Ketiga kata itu tidak tergolong diksi yang bernada ancaman",
+          "Ketiga kata itu belum dikonfirmasi maksudnya kepada redaktur",
+          "Tren diksi sebaiknya dibaca dari isi berita, tanpa melihat tajuk",
+          "Kumpulan tajuknya terlalu kecil untuk membaca tren"
+        ],
+        "answer_index": 3,
+        "explanation": "Menghitung kata bernada ancaman adalah cara yang sah untuk memetakan tren, dan ketiga kata itu memang termasuk di dalamnya. Hitungan itu baru berguna jika dipakai pada kumpulan tajuk yang jauh lebih besar.",
+        "evidence_quote": "Hitungan seperti ini baru berguna bila diterapkan pada kumpulan tajuk yang jauh lebih besar.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sepekan setelah berita tawuran memenuhi televisi, dewan kota mengesahkan hukuman kurungan bagi pelajar yang berkumpul malam. Setahun kemudian angka tawuran tetap sama. Istilah mana yang paling tepat untuk langkah dewan itu?",
+        "options": [
+          "Kejahatan kerah putih",
+          "Identifikasi folk devils",
+          "Populisme punitif",
+          "Stigmatisasi permanen"
+        ],
+        "answer_index": 2,
+        "explanation": "Populisme punitif terjadi ketika pembuat kebijakan menjawab ketakutan publik dengan aturan yang lebih represif, meskipun kejahatan tidak berkurang secara berarti. Folk devils menamai kelompok yang ditunjuk media sebagai musuh bersama, sedangkan yang ditanyakan di sini adalah respons kebijakannya.",
+        "evidence_quote": "Pembuat kebijakan sering merespons ketakutan publik yang diciptakan media dengan mengesahkan regulasi yang lebih represif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mengkritik cara media memberitakan begal. Temanmu protes, \"Jadi menurutmu begal itu tidak ada?\" Jawaban mana yang paling sesuai dengan tugas analisis wacana kritis?",
+        "options": [
+          "Begal itu ada, jadi cara media memberitakannya sudah sewajarnya",
+          "Begal itu ada, dan aku memeriksa mengapa beritanya dibentuk begitu",
+          "Begal itu ada, dan aku memeriksa apakah polisi cepat menanganinya",
+          "Begal itu lebih banyak hidup di layar televisi daripada di jalanan"
+        ],
+        "answer_index": 1,
+        "explanation": "AWK mempertanyakan mengapa suatu kejahatan diberitakan dengan cara tertentu dan siapa yang diuntungkan dari kepanikannya. Kritik itu berjalan bersama pengakuan bahwa kejahatannya nyata, dan bingkai medianya tetap perlu diperiksa.",
+        "evidence_quote": "mempertanyakan *mengapa* kejahatan tertentu diberitakan dengan cara tertentu, dan *siapa* yang diuntungkan dari kepanikan moral yang muncul",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemuda bertato tanpa catatan pidana berkali-kali ditolak menyewa kamar. Penjelasan mana yang paling sejalan dengan analisis wacana kritis?",
+        "options": [
+          "Catatan kepolisian memuat banyak pelaku yang bertato",
+          "Pemuda itu kurang terbuka tentang latar belakangnya",
+          "Tato kerap dipasangkan dengan kejahatan dalam berita",
+          "Pemilik kamar pernah dirugikan oleh penyewa bertato"
+        ],
+        "answer_index": 2,
+        "explanation": "Menurut AWK, kelompok marginal dapat didiskriminasi berulang karena penampilannya kerap diasosiasikan dengan stereotip kriminal di media. Catatan polisi atau pengalaman pemilik kamar terdengar masuk akal, tetapi keduanya melewatkan peran pemberitaan.",
+        "evidence_quote": "mengalami diskriminasi berulang karena penampilan visual mereka kerap diasosiasikan dengan \"stereotip kriminal\" di media massa.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_wacana-institusional-polisi-pengadilan-dan-penjara.html": [
+      {
+        "question": "Seorang warga menerima surat panggilan penuh istilah teknis hukum dan nomor pasal. Ia datang tanpa memahami apa yang bisa ia bantah. Menurut kajian wacana institusional, apa peran bahasa seperti itu?",
+        "options": [
+          "Menyetarakan pengetahuan semua pihak sebelum sidang dimulai",
+          "Menjaga rahasia perkara supaya tidak bocor ke pihak luar",
+          "Memisahkan penguasa aturan dari orang yang diproses",
+          "Memperhalus kabar buruk agar warga tidak terlalu cemas"
+        ],
+        "answer_index": 2,
+        "explanation": "Kajian ini memandang bahasa lembaga hukum sebagai benteng antara pemegang otoritas dan subjek hukum. Analogi bahasa sandi di klub eksklusif menunjuk pada sulitnya orang luar masuk dan membela diri, sehingga menjaga rahasia perkara berada di luar maksudnya.",
+        "evidence_quote": "bahasa berfungsi sebagai \"benteng\" yang memisahkan antara **pemegang otoritas**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Laporan pertama menulis, \"Kerumunan berhasil diurai.\" Laporan kedua menulis, \"Petugas mendorong warga sampai jatuh.\" Kejadiannya sama. Menurut pembacaan AWK, kesan apa yang dibangun kalimat pertama?",
+        "options": [
+          "Tindakan itu terdengar netral seperti urusan prosedur",
+          "Tindakan itu terdengar sebagai balasan atas ulah warga",
+          "Tindakan itu terdengar gagal sehingga perlu dilanjutkan",
+          "Tindakan itu terdengar seperti pilihan pribadi petugas"
+        ],
+        "answer_index": 0,
+        "explanation": "AWK membaca kalimat pasif seperti itu sebagai cara membuat tindakan terdengar objektif dan impersonal. Tanggung jawab pribadi petugas malah memudar, karena sosoknya tidak disebut. Kalimat itu juga tidak menyatakan apa pun tentang ulah warga.",
+        "evidence_quote": "\"Tersangka berhasil dilumpuhkan\" terdengar lebih objektif dan impersonal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perkelahian yang melukai tujuh warga dicatat dalam laporan sebagai \"gangguan kamtibmas skala sedang\". Dalam kacamata AWK, apa yang paling terhapus oleh rumusan itu?",
+        "options": [
+          "Kategori yang dipakai lembaga untuk mengolah kasus",
+          "Kemanusiaan orang-orang yang terluka dalam kejadian itu",
+          "Kesan netral dan objektif dari laporan tersebut",
+          "Jarak emosional antara petugas dan kejadian itu"
+        ],
+        "answer_index": 1,
+        "explanation": "AWK membaca jargon semacam ini sebagai dehumanisasi, karena tragedi manusia berubah menjadi kode birokrasi. Kesan netral serta jarak emosional justru menguat lewat bahasa yang teknis dan dingin.",
+        "evidence_quote": "Mengubah tragedi kemanusiaan menjadi kode-kode birokrasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang terdakwa pencurian mulai bercerita bahwa upahnya tiga bulan tidak dibayar. Ceritanya dihentikan karena \"tidak menyangkut unsur pasal\". Bagaimana AWK membaca momen ini?",
+        "options": [
+          "Bahasa halus ruang sidang menyamarkan perampasan kebebasan",
+          "Terdakwa dianggap menghina pengadilan dengan ceritanya",
+          "Penasihat hukum gagal menyesuaikan cerita dengan format sidang",
+          "Wacana hukum formal menyisihkan wacana kemanusiaan terdakwa"
+        ],
+        "answer_index": 3,
+        "explanation": "Latar ekonomi terdakwa dinilai tidak relevan dengan unsur pidana, sehingga ukuran formal yang menentukan apa yang boleh didengar. Penghinaan terhadap pengadilan berkaitan dengan pelanggaran tata cara, dan di sini yang ditolak adalah isi ceritanya.",
+        "evidence_quote": "wacana formal hukum mengalahkan wacana kemanusiaan demi menjaga status quo hukum",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengamat sidang mencatat siapa yang boleh membuka pembicaraan, berapa lama tiap pihak diberi waktu, dan apa akibatnya jika urutan itu dilanggar. Mekanisme kekuasaan mana yang sedang ia amati?",
+        "options": [
+          "Spasialisasi otoritas",
+          "Kategorisasi dan labeling",
+          "Monopoli interpretasi",
+          "Ritual komunikasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Aturan tata cara dan pembagian waktu bicara termasuk ritual komunikasi, yang dibaca AWK sebagai penguat hierarki di ruang sidang. Monopoli interpretasi menyangkut siapa yang berhak menafsirkan undang-undang, sedangkan spasialisasi menyangkut posisi fisik seperti tingginya meja hakim.",
+        "evidence_quote": "Aturan ketat mengenai tata cara dan alokasi waktu bicara memperkuat struktur hierarki.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah lembaga pemasyarakatan mengganti sebutan \"sel hukuman\" menjadi \"ruang perenungan\". Informasi mana yang paling kamu perlukan untuk menilai apakah itu sekadar eufemisme?",
+        "options": [
+          "Perlakuan terhadap penghuni sebelum dan sesudah sebutan itu diganti",
+          "Pendapat masyarakat tentang sebutan mana yang lebih manusiawi",
+          "Alasan resmi yang ditulis lembaga ketika mengumumkan nama baru",
+          "Seberapa konsisten petugas memakai sebutan baru dalam laporan"
+        ],
+        "answer_index": 0,
+        "explanation": "AWK menanyakan apakah perubahan istilah sebanding dengan perubahan perlakuan. Alasan resmi, pendapat masyarakat, dan kerapian pemakaian istilah masih berbicara tentang kata, sehingga belum menunjukkan apakah substansinya ikut berubah.",
+        "evidence_quote": "mempertanyakan apakah perubahan peristilahan ini berbanding lurus dengan perubahan substansi perlakuan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu kalimat yang kurang tepat dalam Berita Acara Pemeriksaan (BAP) dibiarkan. Menurut gagasan rantai diskursif, mengapa kalimat itu dapat berpengaruh jauh melampaui kantor polisi?",
+        "options": [
+          "Teks BAP berlaku sebagai putusan begitu penyidik menandatanganinya",
+          "Teks BAP menjadi fondasi dakwaan, lalu ikut memengaruhi status di lapas",
+          "Teks BAP disebarkan ke media, lalu dakwaan disusun dari beritanya",
+          "Teks BAP ditulis ulang di lapas, lalu dikirim kembali ke pengadilan"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam gagasan rantai diskursif, BAP menjadi fondasi surat dakwaan, yang kemudian ikut menentukan status seseorang di lembaga pemasyarakatan. BAP sendiri belum merupakan putusan, dan pengaruhnya datang dari posisinya di awal rantai.",
+        "evidence_quote": "Teks yang diproduksi di kepolisian (BAP) menjadi fondasi wacana di pengadilan (Surat Dakwaan)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kelompok bertahun-tahun mengusulkan agar putusan pidana ditulis dengan bahasa sehari-hari. Usulannya selalu kandas dengan alasan \"redaksinya sudah baku\". Mekanisme pemeliharaan kekuasaan mana yang paling tampak?",
+        "options": [
+          "Legitimasi tindakan",
+          "Marginalisasi diskursif",
+          "Inersia institusional",
+          "Objektivitas semu"
+        ],
+        "answer_index": 2,
+        "explanation": "Inersia institusional menunjuk pada keadaan ketika narasi baru dan pembaruan sulit menembus benteng lembaga. Marginalisasi memang berdekatan, tetapi ia menunjuk pada posisi rentan orang yang tidak menguasai bahasa hukum, sedangkan kasus ini tentang lembaga yang menolak berubah.",
+        "evidence_quote": "Sifat bahasa hukum menjadikan narasi baru dan pembaruan sosial sulit menembus benteng institusional.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang redaktur memuat rilis polisi kata demi kata karena menurutnya itu cara paling netral. Keberatan mana yang paling sejalan dengan analisis wacana kritis?",
+        "options": [
+          "Bahasa resminya terlalu menonjolkan petugas secara perorangan",
+          "Bahasa sensasionalnya memancing kemarahan pembaca kepada pelaku",
+          "Bahasa teknisnya terlalu sulit sehingga tidak memengaruhi pembaca",
+          "Bahasa dinginnya membuat penghukuman terasa wajar bagi publik"
+        ],
+        "answer_index": 3,
+        "explanation": "Menurut AWK, bahasa administratif yang disalin media secara bertahap membentuk cara berpikir publik, sehingga penghukuman terasa wajar dan tak terbantahkan. Nada teknis itu tetap berpengaruh, meskipun terdengar dingin.",
+        "evidence_quote": "Bahasa yang dingin dan teknis tersebut secara bertahap membentuk konstruksi berpikir publik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di bagian atas sebuah berkas pemeriksaan, seorang tersangka dicatat sebagai \"residivis\". Menurut kajian wacana kepolisian, apa fungsi label teknis seperti itu?",
+        "options": [
+          "Mengaburkan petugas yang melakukan pemeriksaan",
+          "Menunda penilaian sampai hakim membacakan putusan",
+          "Menentukan perlakuan yang akan ia terima dari sistem",
+          "Menampilkan lembaga sebagai tempat yang mendidik"
+        ],
+        "answer_index": 2,
+        "explanation": "Label teknis dibaca sebagai mekanisme yang menentukan tindakan apa yang akan diterapkan sistem. Petugas dikaburkan lewat kalimat pasif, sedangkan citra lembaga yang mendidik dikaitkan dengan sebutan seperti Lembaga Pemasyarakatan.",
+        "evidence_quote": "Label ini berfungsi sebagai mekanisme untuk menentukan tindakan yang akan diterapkan oleh sistem.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_stigmatisasi-dan-marginalisasi-melalui-bahasa.html": [
+      {
+        "question": "Dua remaja sama-sama disebut \"biang onar\". Yang satu oleh teman sekelas saat bertengkar, yang lain oleh koran dan polisi sepanjang tahun. Menurut AWK, mengapa remaja kedua lebih berisiko tersingkir dari masyarakat?",
+        "options": [
+          "Labelnya konsisten dan datang dari pihak yang berkuasa",
+          "Labelnya menggambarkan perbuatan, sedangkan ejekan teman menyerang pribadi",
+          "Labelnya lebih mungkin sesuai kenyataan karena berasal dari sumber resmi",
+          "Labelnya langsung menyingkirkannya tanpa melalui stigma lebih dulu"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam pandangan ini, peluang eksklusi meningkat ketika label diberikan terus-menerus oleh lembaga yang punya kuasa. Sumber resmi menambah daya singkir sebuah label, dan hal itu tidak menjadikannya lebih sesuai dengan kenyataan.",
+        "evidence_quote": "diberikan secara konsisten oleh otoritas (hukum/media), maka peluang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setahun setelah bebas, seseorang berhenti melamar kerja. Katanya, \"Orang seperti saya memang tidak pantas diterima.\" Dalam alur dari label ke marginalisasi, apa yang sedang terjadi?",
+        "options": [
+          "Ia baru menerima label negatif yang pertama dari masyarakat",
+          "Ia menciptakan stigma kolektif bagi para pelamar kerja",
+          "Ia menginternalisasi stigma yang dilekatkan kepadanya",
+          "Ia memakai eufemisme untuk menutupi masa lalunya"
+        ],
+        "answer_index": 2,
+        "explanation": "Internalisasi adalah langkah yang menghubungkan stigma dengan marginalisasi: penilaian dari luar kini ia pakai untuk menilai dirinya sendiri. Label negatif berada lebih awal dalam alur itu, dan stigma kolektif mengenai satu kelompok lewat identitasnya.",
+        "evidence_quote": "\\text{Individu} \\xrightarrow{\\text{Label Negatif}} \\text{Stigma} \\xrightarrow{\\text{Internalisasi}} \\text{Marginalisasi}",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di koran yang sama, pemukulan warga oleh aparat ditulis sebagai \"tindakan kurang terukur\", sedangkan pencuri ayam disebut \"benalu kampung\". Pola apa yang paling tepat menjelaskan pasangan ini?",
+        "options": [
+          "Kasus yang ringan diberi kata halus, kasus yang berat diberi kata kasar",
+          "Kata resmi dipakai untuk lembaga, kata sehari-hari dipakai untuk warga",
+          "Yang dominan dilindungi kata halus, yang lemah disudutkan kata kasar",
+          "Kedua istilah sama-sama membesar-besarkan kejadian demi menarik pembaca"
+        ],
+        "answer_index": 2,
+        "explanation": "Eufemisme memperhalus kata untuk melindungi kelompok dominan, dan disfemisme mengasarkannya untuk menyudutkan kelompok marginal. Berat ringannya perbuatan tidak menjelaskan pola ini, sebab pemukulan justru mendapat kata yang lebih halus daripada pencurian ayam.",
+        "evidence_quote": "**Disfemisme:** Pengasaran kata untuk menyudutkan kelompok marginal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang editor mencoret kata \"perantau\" dari tajuk \"Perantau Tertangkap Mencuri Sepeda di Stasiun\". Alasan mana yang paling kuat menurut kajian tentang stigma kolektif?",
+        "options": [
+          "Status itu membuat pembaca terlalu iba pada pelaku",
+          "Status itu belum dipastikan oleh pihak kepolisian",
+          "Status itu kurang rinci untuk mengenali pelakunya",
+          "Status itu tidak berkaitan dengan pencuriannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Menyebut identitas kelompok yang tidak relevan membuat pembaca mengaitkan seluruh kelompok itu dengan kejahatan. Status yang sudah dipastikan kebenarannya pun tetap dapat menimbulkan stigma kolektif, karena masalahnya ada pada relevansi.",
+        "evidence_quote": "Media sering kali menyematkan identitas kelompok pada tindakan kriminal, padahal identitas tersebut tidak relevan dengan kejahatannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tajuk menulis, \"Gelombang Pengemis Menerjang Pusat Kota Jelang Hari Raya\". Gambaran apa yang disusupkan metafora itu tentang para pengemis?",
+        "options": [
+          "Kekuatan tak terkendali yang mengancam warga",
+          "Sumber penularan yang perlu diisolasi dari warga",
+          "Kotoran yang perlu disapu agar kota tampak suci",
+          "Pasukan musuh yang perlu ditaklukkan oleh kota"
+        ],
+        "answer_index": 0,
+        "explanation": "Kata gelombang dan menerjang termasuk metafora bencana alam, yang menampilkan manusia sebagai objek tak terkendali. Gambaran penularan muncul dari metafora penyakit seperti wabah, dan gambaran kotoran dari metafora kebersihan seperti pembersihan.",
+        "evidence_quote": "Menggambarkan manusia sebagai objek tak terkendali yang mengancam keselamatan warga \"asli\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pejabat terus menyebut preman pasar sebagai \"kotoran kota\". Ia yakin rasa malu akan membuat mereka kembali peduli pada lingkungan. Keberatan mana yang paling sejalan dengan AWK?",
+        "options": [
+          "Sebutan itu baru berpengaruh setelah ada vonis pengadilan",
+          "Sebutan itu bekerja secara sadar sehingga mudah ditolak",
+          "Sebutan itu terlalu halus untuk menggambarkan perbuatannya",
+          "Sebutan itu mengikis keterikatan mereka pada masyarakat"
+        ],
+        "answer_index": 3,
+        "explanation": "Menurut AWK, pelabelan sebagai kotoran secara terus-menerus merusak keterikatan dan rasa tanggung jawab sosial, jadi hasilnya berlawanan dengan harapan pejabat itu. Metafora dipandang bekerja di level bawah sadar, dan bahasa dapat mengucilkan seseorang bahkan sebelum vonis dijatuhkan.",
+        "evidence_quote": "hal tersebut secara sistematis merusak keterikatan dan rasa tanggung jawab sosial individu terhadap masyarakat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah peraturan kota melarang pengamen di alun-alun demi menjaga estetika ruang publik. Apa yang disorot bedah AWK dari kata estetika itu?",
+        "options": [
+          "Keindahan kota ditempatkan di atas hak para pengamen",
+          "Pengamen digambarkan sebagai pembawa penyakit menular",
+          "Keamanan pengunjung ditempatkan di atas keindahan kota",
+          "Pengamen diubah menjadi kategori administratif yang netral"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam bedah AWK, kata estetika menempatkan keindahan kota di atas hak asasi manusia, dan orang yang hidup di jalan terbaca sebagai noda visual. Perubahan menjadi kategori administratif adalah kerja istilah birokratis seperti PMKS.",
+        "evidence_quote": "Menempatkan keindahan kota di atas hak asasi manusia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah surat edaran berbunyi, \"Akan dilakukan penertiban terhadap warga yang tinggal di kolong jembatan.\" Anggapan apa yang sudah diselipkan oleh kata \"penertiban\" sebelum ada bukti apa pun?",
+        "options": [
+          "Warga di sana korban kemiskinan sehingga perlu didampingi",
+          "Warga di sana sudah sepakat pindah sehingga cukup diatur",
+          "Warga di sana belum terdata sehingga perlu dicatat ulang",
+          "Warga di sana memang kacau sehingga paksaan terasa wajar"
+        ],
+        "answer_index": 3,
+        "explanation": "Kata penertiban mengandaikan bahwa subjeknya tidak tertib, dan dari sana penggunaan paksaan memperoleh pembenaran. Dalam contoh anak jalanan yang dibedah AWK, kenyataan bahwa mereka korban kemiskinan ikut hilang dari pandangan.",
+        "evidence_quote": "Kata ini mengasumsikan bahwa subjek (anak jalanan) adalah entitas yang \"tidak tertib\" atau \"kacau\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang petugas pembimbing biasa membuka pertemuan dengan, \"Residivis sepertimu jangan bikin masalah lagi.\" Perubahan mana yang paling mendukung reintegrasi sosial orang yang ia bimbing?",
+        "options": [
+          "Mengganti kata residivis dengan mantan napi yang lebih halus",
+          "Mengajaknya menyusun rencana untuk masa depannya",
+          "Menyampaikan peringatan itu dengan nada yang lebih ramah",
+          "Menyebut kesalahan lamanya secara rinci supaya ia sadar"
+        ],
+        "answer_index": 1,
+        "explanation": "Bahasa inklusif seperti ajakan menyusun rencana bersama dapat meningkatkan peluang keberhasilan reintegrasi. Kata mantan napi terdengar lebih halus, tetapi tetap mencap orangnya dengan identitas permanen. Nada ramah pun tidak mengubah isi peringatan yang stigmatif.",
+        "evidence_quote": "bahasa inklusif (\"Mari kita susun rencana masa depan bersama\")",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah lembaga pendamping mengganti sebutan \"korban\" menjadi \"penyintas\" di seluruh buletinnya. Apa yang ingin ditegaskan oleh pergantian itu?",
+        "options": [
+          "Orangnya tidak ikut bersalah dalam kejadian itu",
+          "Orangnya punya kekuatan untuk bertindak",
+          "Kejadian yang dialaminya tergolong cukup ringan",
+          "Kejadian yang dialaminya sudah selesai diproses"
+        ],
+        "answer_index": 1,
+        "explanation": "Sebutan korban sebagai label tetap diganti dengan penyintas untuk memberi agensi dan kekuatan kepada orangnya. Pergantian kata itu tidak menyatakan apa pun tentang jalannya perkara atau beratnya kejadian.",
+        "evidence_quote": "Memberikan agensi dan kekuatan kepada individu tersebut.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/11_awk-dalam-viktimologi-narasi-dan-representasi-korban.html": [
+      {
+        "question": "Empat orang melaporkan perampokan pada malam yang sama. Menurut konsep korban ideal dari Nils Christie, laporan siapa yang paling mudah mendapat simpati publik?",
+        "options": [
+          "Pelatih bela diri yang dirampok orang asing sepulang kerja",
+          "Nenek yang dirampok keponakannya sendiri di ruang tamu",
+          "Mahasiswi yang dirampok orang asing di depan kelab malam",
+          "Nenek yang dirampok orang tak dikenal sepulang dari pasar"
+        ],
+        "answer_index": 3,
+        "explanation": "Kasus itu memenuhi semua kriteria: dianggap lemah, kegiatannya terhormat, tempatnya lazim, dan pelakunya orang asing. Setiap kasus lain gagal pada setidaknya satu kriteria. Konsep ini menyingkap empati publik yang tidak merata, dan keempatnya sama-sama mengalami kejahatan.",
+        "evidence_quote": "empati publik dan pengakuan hukum sering kali didistribusikan secara tidak merata berdasarkan pemenuhan kriteria stereotipikal tertentu",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang dirampas dompetnya di halte. Kejadian lanjutan mana yang paling tepat disebut viktimisasi sekunder?",
+        "options": [
+          "Ia menjadi waspada setiap kali menunggu bus sendirian",
+          "Petugas terus menanyakan mengapa ia pulang selarut itu",
+          "Pelaku yang sama merampas tasnya pada bulan berikutnya",
+          "Tabungannya terkuras karena kartu di dompetnya dipakai"
+        ],
+        "answer_index": 1,
+        "explanation": "Viktimisasi sekunder datang dari respons lembaga, media, atau masyarakat yang kembali melukai korban, termasuk lewat bahasa. Perampasan kedua oleh pelaku adalah kejahatan baru, sedangkan tabungan yang terkuras adalah dampak dari kejahatan pertama.",
+        "evidence_quote": "kembali menimbulkan dampak psikologis negatif pada korban melalui sikap, prosedur formal, atau (terutama) penggunaan struktur bahasa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah buletin mengganti kalimat \"Perampok memukul kurir di lorong pasar\" dengan \"Seorang kurir dipukul di lorong pasar\". Pergeseran sorotan apa yang terjadi?",
+        "options": [
+          "Dari perbuatan jahat ke gaya hidup korban",
+          "Dari orang yang terlibat ke peristiwa tanpa korban",
+          "Dari tanggung jawab pelaku ke keadaan korban",
+          "Dari keadaan korban ke tanggung jawab pelaku"
+        ],
+        "answer_index": 2,
+        "explanation": "Kalimat aktif mempertegas agensi pelaku, sedangkan kalimat pasif mengalihkan perhatian pada kondisi korban. Peristiwa tanpa orang muncul lewat nominalisasi seperti \"telah terjadi pemukulan\", padahal di sini kurirnya masih disebut.",
+        "evidence_quote": "Mengalihkan perhatian utama pada kondisi atau keberadaan korban.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sidang kekerasan seksual, pembela bertanya mengapa korban hanya diam saat kejadian. Anggapan keliru apa yang diselipkan lewat pertanyaan itu?",
+        "options": [
+          "Tidak melawan sama dengan menyetujui",
+          "Ingatan korban tentang kejadian kabur",
+          "Penampilan korban mengundang pelaku",
+          "Korban sedang melindungi seseorang"
+        ],
+        "answer_index": 0,
+        "explanation": "Pertanyaan semacam itu membuat ketiadaan perlawanan dibaca sebagai persetujuan implisit, dan AWK melihatnya sebagai strategi interogasi yang bias. Anggapan bahwa korban mengundang kejahatan dibangun lewat pertanyaan lain, misalnya tentang pakaian.",
+        "evidence_quote": "Ketiadaan perlawanan fisik atau verbal langsung dipersepsikan sebagai persetujuan implisit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peneliti menghitung isi sebuah transkrip sidang: 31 pertanyaan menyoal kebiasaan hidup korban, 9 pertanyaan menyoal perbuatan terdakwa. Dalam pembacaan AWK, temuan apa yang paling didukung oleh pola ini?",
+        "options": [
+          "Agensi terdakwa dipertegas oleh susunan pertanyaannya",
+          "Keterangan korban dinilai lebih tepercaya daripada terdakwa",
+          "Perbuatan terdakwa sudah terbukti sehingga jarang ditanyakan",
+          "Korban memikul beban pembuktian moral yang lebih berat"
+        ],
+        "answer_index": 3,
+        "explanation": "AWK membaca transkrip untuk melihat siapa yang lebih banyak diuji secara moral. Pertanyaan tentang kebiasaan hidup korban jauh lebih banyak daripada pertanyaan tentang perbuatan terdakwa, dan pola itu sejalan dengan beban moral yang lebih berat.",
+        "evidence_quote": "memberikan beban pembuktian moral yang lebih berat kepada korban dibandingkan kepada pelaku",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tajuk berbunyi, \"Karyawati yang Kerap Pulang Dini Hari Jadi Korban Penjambretan\". Bingkai apa yang bekerja, dan apa tandanya?",
+        "options": [
+          "Skeptisisme, sebab sorotan pindah ke gaya hidup korban",
+          "Skeptisisme, sebab kejadian penjambretannya diragukan",
+          "Empati, sebab korban disebut sebagai orang yang bekerja",
+          "Empati, sebab penjambretan disebut sebagai kejahatan"
+        ],
+        "answer_index": 0,
+        "explanation": "Keterangan kerap pulang dini hari memindahkan perhatian dari kejahatan ke kebiasaan korban dan memicu prasangka. Kata karyawati memang bisa terdengar positif, tetapi keterangan sesudahnya yang mengarahkan penilaian pembaca. Kejadiannya sendiri tidak diragukan oleh tajuk itu.",
+        "evidence_quote": "Memicu prasangka sosial, memindahkan fokus analisis dari kejahatan ke gaya hidup korban.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang redaktur menyebut korban penipuan sebagai \"Gadis Lugu\" dan merasa aman karena nadanya simpatik. Apa yang akan dipersoalkan oleh analisis wacana kritis?",
+        "options": [
+          "Label itu menghapus pelaku penipuan dari susunan kalimat",
+          "Label itu membawa norma tentang sikap korban yang semestinya",
+          "Label itu terlalu datar untuk menarik perhatian pembaca",
+          "Label itu menuduh korban telah mengarang cerita penipuan"
+        ],
+        "answer_index": 1,
+        "explanation": "Sebutan bernuansa emosional memuat norma budaya tentang bagaimana korban seharusnya berperilaku, sekalipun terdengar ramah. Hilangnya pelaku dari kalimat adalah persoalan lain, yang muncul lewat nominalisasi.",
+        "evidence_quote": "Label ini membawa muatan norma budaya tentang bagaimana seorang korban seharusnya berperilaku.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah berita menulis, \"Pedagang Kehilangan Kios Setelah Terjerat Pinjol, Tetangga Menyebutnya Boros\". Jika kamu membedahnya dengan AWK, apa yang paling penting dicatat sebagai bagian yang tidak tampak?",
+        "options": [
+          "Pertimbangan pribadi pedagang itu saat memilih pinjaman",
+          "Jumlah kios lain di pasar itu yang tutup pada tahun yang sama",
+          "Cara kerja pemberi pinjaman dan aturan yang mengatur usahanya",
+          "Kebiasaan belanja pedagang itu sebelum ia mulai berutang"
+        ],
+        "answer_index": 2,
+        "explanation": "AWK akan mencatat bahwa berita itu meletakkan masalah pada sifat individu, sementara cara kerja pemberi pinjaman dan regulasinya luput dari sorotan. Rincian kios lain, kebiasaan, atau pertimbangan pedagang belum menyentuh kedua hal itu.",
+        "evidence_quote": "sementara ketimpangan regulasi ekonomi luput dari sorotan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti menghitung kata \"lalai\", \"jam malam\", dan \"risiko sendiri\" dalam ribuan komentar tentang korban. Data pembanding apa yang ia perlukan untuk menilai seberapa dominan sikap menyalahkan korban?",
+        "options": [
+          "Porsi komentar yang memuji penanganan oleh polisi",
+          "Porsi komentar yang membahas akuntabilitas pelaku",
+          "Jumlah kejahatan yang dilaporkan pada bulan itu",
+          "Jumlah pengikut tiap akun yang menulis komentar"
+        ],
+        "answer_index": 1,
+        "explanation": "Dominan atau tidaknya victim blaming dinilai dengan membandingkannya dengan pembahasan tentang tanggung jawab pelaku. Jumlah laporan kejahatan menggambarkan kejadian di lapangan, sehingga tidak menunjukkan ke mana wacana menimpakan kesalahan.",
+        "evidence_quote": "menilai seberapa dominan *victim blaming* dibandingkan dengan porsi pembahasan mengenai akuntabilitas pelaku",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua utas menyalahkan korban penipuan dengan kata yang sama kerasnya. Utas pertama dihapus setelah sehari, utas kedua beredar setahun. Menurut rumusan risiko viktimisasi sekunder, perkiraan mana yang tepat?",
+        "options": [
+          "Utas kedua memberi korban dampak yang lebih besar",
+          "Keduanya berdampak setara karena tingkat biasnya sama",
+          "Utas pertama lebih berdampak karena muncul mendadak",
+          "Utas kedua kurang berdampak karena pembaca mulai terbiasa"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam rumusan ini, dampak bias bahasa dan prasangka menumpuk selama narasinya dibiarkan beredar. Tingkat bias yang sama belum membuat dampaknya setara, karena lamanya waktu ikut diperhitungkan.",
+        "evidence_quote": "semakin besar dampak akumulasi trauma sekunder yang ditanggung oleh korban.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/12_etika-penelitian-dan-implementasi-analisis-wacana-kritis.html": [
+      {
+        "question": "Di halaman pertama laporannya, seorang peneliti AWK menulis bahwa ia berpihak pada warga yang digusur. Seorang pembaca langsung menilai laporan itu tidak objektif. Apa yang seharusnya diperiksa pembaca itu menurut ukuran AWK?",
+        "options": [
+          "Kesediaan peneliti melepaskan posisinya saat menafsir",
+          "Ketulusan niat peneliti dalam membela warga itu",
+          "Kejelasan posisi peneliti dan ketatnya bukti dari teks",
+          "Keseimbangan jumlah kutipan warga dan kutipan pemerintah"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam AWK, objektif berarti terbuka tentang posisi teoretis dan politis serta bertumpu pada bukti tekstual yang ketat. Menuntut peneliti melepaskan posisinya adalah ukuran riset konvensional, dan niat baik saja belum menggantikan bukti.",
+        "evidence_quote": "menjadi \"objektif\" berarti transparan mengenai posisi teoretis dan politis peneliti",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum menafsirkan wawancara buruh harian, seorang peneliti mencatat bahwa ia tumbuh di keluarga mapan dan bisa salah menangkap maksud mereka. Prinsip etika mana yang sedang ia jalankan?",
+        "options": [
+          "Keadilan representasi",
+          "Menghindari reviktimisasi",
+          "Refleksivitas",
+          "Akuntabilitas"
+        ],
+        "answer_index": 2,
+        "explanation": "Refleksivitas berarti menanyakan bagaimana latar belakang peneliti sendiri, misalnya kelas atau gender, memengaruhi tafsirannya. Keadilan representasi berkaitan dengan ruang bagi narasi tandingan, sedangkan catatan ini menyoroti si penafsir.",
+        "evidence_quote": "\"Bagaimana latar belakang peneliti (kelas, gender, ras) memengaruhi cara menafsirkan teks ini?\"",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Naskah artikel tentang perundungan daring mengutip utuh ejekan kepada korban, lengkap dengan rincian yang membuatnya mudah dikenali. Tujuannya mengkritik para pengejek. Apa yang paling perlu diperbaiki?",
+        "options": [
+          "Kutipannya belum diimbangi pembelaan dari para pengejek",
+          "Penyajiannya bisa mengulang luka dan stigma pada korban",
+          "Tujuannya terlalu memihak sehingga analisisnya gugur",
+          "Kritiknya belum menyertakan usulan istilah pengganti"
+        ],
+        "answer_index": 1,
+        "explanation": "Niat mengkritik pengejek tidak otomatis melindungi korban, karena analisis itu sendiri dapat memperkuat stigma atau trauma. Keberpihakan pada korban sejalan dengan AWK, jadi yang perlu diubah adalah cara menampilkannya.",
+        "evidence_quote": "peneliti harus memastikan bahwa analisis tidak memperkuat stigma atau trauma korban",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah esai menyatakan, \"Peraturan ini jelas memusuhi warga miskin, saya bisa merasakannya sejak kalimat pertama.\" Sisa esainya berlanjut dengan nada yang sama. Pertimbangan etika kritik mana yang paling gagal dipenuhi?",
+        "options": [
+          "Dampak publik, sebab warga miskin menjadi sorotan pembaca",
+          "Emansipasi, sebab penulis memihak kelompok yang lemah",
+          "Refleksivitas, sebab penulis menyebut perasaannya sendiri",
+          "Akuntabilitas, sebab dasar tekstualnya tidak ditunjukkan"
+        ],
+        "answer_index": 3,
+        "explanation": "Akuntabilitas menanyakan apakah kritik bertumpu pada data tekstual yang valid atau sekadar opini pribadi. Memihak kelompok yang tertindas diterima dalam AWK, asalkan klaimnya dapat dilacak pada kata dan kalimat dalam dokumen.",
+        "evidence_quote": "Apakah kritik didasarkan pada data tekstual yang valid atau sekadar opini pribadi?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peneliti menemukan bahasa yang bias dalam BAP sebuah perkara yang masih berjalan. Ia ingin temuannya ikut dipertimbangkan dalam perkara itu. Jalur advokasi mana yang paling cocok?",
+        "options": [
+          "Publikasi akademik",
+          "Litigasi strategis",
+          "Edukasi publik",
+          "Perubahan kebijakan"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam litigasi strategis, peneliti hadir sebagai saksi ahli di persidangan dan menunjukkan bias bahasa pada BAP. Perubahan kebijakan menyasar istilah dalam undang-undang, dan edukasi publik menyasar cara media membingkai kejahatan.",
+        "evidence_quote": "Menyampaikan temuan AWK sebagai saksi ahli di persidangan untuk menunjukkan adanya bias bahasa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Draf aturan sebuah asrama menyebut pemukulan oleh senior sebagai \"kontak fisik berlebihan\". Seorang peneliti AWK meminta istilah itu diganti. Apa alasan terkuatnya?",
+        "options": [
+          "Istilah itu menggambarkan korban sebagai pemicu",
+          "Istilah itu memberi pelaku cap yang permanen",
+          "Istilah itu terlalu emosional untuk naskah aturan",
+          "Istilah itu menormalkan perbuatan pelaku"
+        ],
+        "answer_index": 3,
+        "explanation": "Pilihan kata yang terdengar netral dapat menormalisasi tindakan pelaku, karena unsur paksaan atau kekerasannya tidak lagi tampak. Istilah ini tidak menyebut perilaku korban, dan nadanya datar.",
+        "evidence_quote": "menemukan bahwa pilihan kata tertentu menormalisasi tindakan pelaku",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dokumen daerah menyebut anak yang putus sekolah demi bekerja sebagai \"anak kurang disiplin\". Jika sebutan itu menjadi dasar program, arah kebijakan apa yang paling mungkin muncul?",
+        "options": [
+          "Bantuan ekonomi keluarga, sementara sikap anaknya terlewat",
+          "Pembinaan sikap anak, sementara kemiskinan keluarganya terlewat",
+          "Penundaan program, sementara penyebab ekonominya diteliti dulu",
+          "Perbaikan mutu sekolah, sementara kedisiplinan anaknya terlewat"
+        ],
+        "answer_index": 1,
+        "explanation": "Istilah yang menunjuk moral individu berisiko mempersempit pilihan solusi negara, karena persoalan sistemik terbaca sebagai kegagalan pribadi. Bantuan ekonomi atau perbaikan sekolah lebih sulit terpikirkan ketika dokumen hanya menyoroti kedisiplinan anak.",
+        "evidence_quote": "karena mereduksi persoalan sistemik menjadi sekadar kegagalan moral individu",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Laporan seorang peneliti muda sudah menemukan istilah diskriminatif dalam sebuah perda dan menunjukkan siapa yang diuntungkan. Lembaga bantuan hukum yang menerimanya setuju dengan kritik itu, tetapi belum bisa mengajukan apa pun ke DPRD. Langkah apa yang terlewat?",
+        "options": [
+          "Menawarkan alternatif",
+          "Membangun kolaborasi",
+          "Mengidentifikasi bahasa berbahaya",
+          "Melakukan dekonstruksi"
+        ],
+        "answer_index": 0,
+        "explanation": "Kritik perlu dilengkapi usulan istilah baru yang lebih adil, supaya pihak lain punya sesuatu untuk diajukan. Dekonstruksi sudah dilakukan saat peneliti menunjukkan siapa yang diuntungkan, dan kolaborasi sudah dimulai ketika laporan sampai ke lembaga bantuan hukum.",
+        "evidence_quote": "Lengkapi kritik dengan usulan glosarium atau terminologi baru yang lebih adil secara sosial.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Analisis menemukan bias kekuasaan yang jelas dalam sebuah dokumen. Setelah ditimbang, kepentingan publiknya tidak lebih besar daripada risiko pribadi. Langkah apa yang disarankan alur penilaian etis?",
+        "options": [
+          "Menerbitkannya secara akademik dengan anonimitas ketat",
+          "Merevisi kerangka analisis sebelum menafsirkan ulang teksnya",
+          "Mengirimkannya sebagai policy brief dengan nama disamarkan",
+          "Menyimpannya sampai kepentingan publiknya menjadi lebih besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Temuan tetap dibagikan, tetapi lewat publikasi akademik yang menjaga anonimitas dengan ketat. Policy brief dipilih jika kepentingan publik lebih besar, dan revisi kerangka diperlukan jika bias kekuasaan memang tidak ditemukan.",
+        "evidence_quote": "bila tidak, temuan diterbitkan sebagai publikasi akademik dengan anonimitas ketat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seluruh arsip yang dipakai seorang peneliti tentang penertiban pasar berasal dari kepolisian dan pengadilan. Langkah mana yang paling menjalankan keadilan representasi?",
+        "options": [
+          "Menuliskan latar belakang kelasnya di awal laporan",
+          "Memeriksa keaslian setiap arsip sebelum menafsirkannya",
+          "Mencari cerita pedagang yang tidak masuk ke arsip itu",
+          "Menyamarkan nama pedagang yang disebut dalam arsip itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Keadilan representasi memberi ruang bagi narasi tandingan, yang menurut AWK sering dihapus dari dokumen resmi. Menuliskan latar belakang sendiri termasuk refleksivitas. Memeriksa keaslian arsip berguna, tetapi suara pedagang tetap belum terdengar.",
+        "evidence_quote": "Memberikan ruang bagi narasi tandingan (*counter-narratives*) yang sering kali dihapus dari dokumen resmi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/13_masa-depan-awk-dalam-kriminologi-digital.html": [
+      {
+        "question": "Setelah sebuah kelompok dituduh mencuri lewat unggahan viral, seseorang membela diri, \"Aku cuma menekan tombol bagikan, tidak menulis apa-apa.\" Bagaimana AWK digital menilai tindakannya?",
+        "options": [
+          "Ia baru terlibat dalam wacana jika unggahan itu terbukti salah",
+          "Ia memengaruhi kecepatan sebaran, sedangkan maknanya tetap netral",
+          "Ia ikut serta dalam wacana yang dapat menguatkan stigma",
+          "Ia berada di luar wacana karena tidak menambah kalimat baru"
+        ],
+        "answer_index": 2,
+        "explanation": "Wacana digital berjalan dua arah, dan membagikan unggahan termasuk partisipasi diskursif yang bisa memperkuat atau meruntuhkan stigma. Benar tidaknya tuduhan adalah urusan lain, sebab partisipasi itu sudah terjadi sejak tombol ditekan.",
+        "evidence_quote": "adalah bentuk partisipasi diskursif yang memperkuat atau meruntuhkan stigma terhadap kelompok tertentu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti mengumpulkan ribuan unggahan tentang satu kasus dan membedah setiap katanya dengan teliti. Mengapa pekerjaannya belum cukup untuk membaca wacana digital?",
+        "options": [
+          "Ia belum memeriksa algoritma dan moderasi yang mengarahkan unggahan",
+          "Ia belum membandingkannya dengan pidato dan berita cetak lama",
+          "Ia belum memisahkan unggahan warganet dari unggahan pejabat",
+          "Ia belum menunggu arus unggahan berhenti agar teksnya statis"
+        ],
+        "answer_index": 0,
+        "explanation": "Wacana digital diibaratkan arus sungai: selain airnya, kamu perlu memahami arus dan penghalang yang menentukan arahnya, yaitu algoritma serta sensor atau moderasi. Teks yang statis adalah ciri objek AWK tradisional.",
+        "evidence_quote": "memahami bagaimana arus (algoritma) dan penghalang (sensor/moderasi) menentukan ke mana arah air tersebut mengalir",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Skor risiko sebuah kawasan adalah jumlah dari setiap bobot dikali datanya. Kawasan A dan B sama-sama punya 4 laporan dengan bobot 2. Kawasan B juga punya variabel \"ekonomi rendah\" bernilai 1 dengan bobot 6. Kesimpulan mana yang tepat?",
+        "options": [
+          "Skor A 8 dan B 14, selisihnya berasal dari bobot kemiskinan",
+          "Skor A 8 dan B 48, selisihnya berasal dari bobot kemiskinan",
+          "Skor A 8 dan B 8, sebab jumlah laporan keduanya sama",
+          "Skor A 8 dan B 14, selisihnya berasal dari jumlah laporan"
+        ],
+        "answer_index": 0,
+        "explanation": "A mendapat 4 × 2 = 8, dan B mendapat 8 + (1 × 6) = 14. Laporannya sama, jadi B tampak lebih berisiko semata-mata karena variabel ekonomi rendah. Menurut AWK, di situlah algoritma mereproduksi narasi bahwa kemiskinan identik dengan kriminalitas.",
+        "evidence_quote": "jika variabel \"lokasi ekonomi rendah\" diberi bobot tinggi dalam algoritma, maka secara diskursif, algoritma tersebut sedang mereproduksi narasi",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pengembang aplikasi kepolisian prediktif berkata, \"Sistem ini hanya membaca data penangkapan sepuluh tahun terakhir, jadi tidak mungkin berprasangka.\" Tanggapan mana yang paling tepat?",
+        "options": [
+          "Data lamanya terlalu sedikit untuk membuat prediksi",
+          "Data lamanya perlu dicampur komentar warga di media sosial",
+          "Data lamanya objektif, tetapi bobotnya perlu dinaikkan",
+          "Data lamanya bisa bias, lalu sistem mengulang bias itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Data historis yang bias dapat membuat etnis atau wilayah tertentu mendapat bobot lebih tinggi. AWK menyebut akibatnya stigmatisasi digital, karena sistem mengulang bias itu secara otomatis. Menambah jumlah data atau menaikkan bobot tidak menyentuh sumber persoalannya.",
+        "evidence_quote": "lebih tinggi karena data historis yang bias, maka sistem tersebut secara otomatis melakukan \"stigmatisasi digital\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Program \"Kota Peduli\" memasang kamera pengenal wajah, dan semuanya ditempatkan di permukiman miskin. Apa yang akan disorot AWK dari nama program itu?",
+        "options": [
+          "Nama itu menandakan warga sudah rela untuk dipantau",
+          "Nama itu dapat menutupi pengawasan yang tidak adil",
+          "Nama itu memberi cap jahat pada penghuni permukiman",
+          "Nama itu membesar-besarkan bahaya agar warga takut"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam pandangan AWK, istilah yang terdengar ramah dapat menjadi eufemisme keamanan, yaitu wacana yang menutupi praktik pengawasan massal yang diskriminatif. Kata peduli bekerja dengan memperhalus, sehingga nama ini tidak menebar rasa takut ataupun memberi cap buruk.",
+        "evidence_quote": "sering kali merupakan wacana untuk menutupi praktik pengawasan massal yang diskriminatif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Warga sebuah perumahan dengan santai mengizinkan aplikasi melacak lokasi mereka sepanjang hari. \"Semua orang juga begitu, dan kami tidak punya salah,\" kata mereka. Konsep mana yang paling cocok untuk gejala ini?",
+        "options": [
+          "Pengadilan massa digital",
+          "Normalisasi pengawasan",
+          "Ruang gema",
+          "Eufemisme keamanan"
+        ],
+        "answer_index": 1,
+        "explanation": "Warga merasa dipantau itu biasa dan menerimanya dengan sukarela, dan itulah normalisasi pengawasan. Eufemisme keamanan menunjuk pada istilah halus yang menutupi praktik pengawasan, padahal di sini tidak ada istilah yang memperhalus apa pun.",
+        "evidence_quote": "membuat masyarakat merasa \"biasa\" dan \"sukarela\" untuk dipantau",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari dua juta cuitan, sebuah tim mendapati kata \"rawan\" sangat sering muncul bersama nama satu kelurahan. Langkah lanjutan mana yang paling sesuai dengan tujuan AWK komputasional?",
+        "options": [
+          "Menyimpulkan bahwa kelurahan itu memang punya kejahatan tertinggi",
+          "Mengusulkan tambahan patroli sesuai besarnya jumlah kemunculan kata",
+          "Mengulang hitungan dengan kata lain yang searti, seperti bahaya dan gawat",
+          "Menelusuri opini siapa yang dominan dan suara siapa yang tenggelam"
+        ],
+        "answer_index": 3,
+        "explanation": "Hitungan berskala besar dipakai untuk memetakan hegemoni digital: opini mana yang mendominasi dan suara mana yang dibungkam. Seringnya kata rawan muncul menggambarkan cara orang membicarakan kelurahan itu, dan belum menunjukkan tingkat kejahatannya.",
+        "evidence_quote": "bagaimana opini tertentu mendominasi ruang publik digital dan membungkam suara-suara alternatif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah video pengakuan seorang pejabat beredar, dan ada dugaan itu hasil deepfake. Pertanyaan apa yang menjadi khas bagi AWK di era pasca-kebenaran?",
+        "options": [
+          "Kata apa yang paling sering ia ulang selama pengakuan itu",
+          "Seberapa cepat video itu menyebar dibandingkan berita cetak",
+          "Siapa sumbernya dan mengapa ia dianggap layak dipercaya",
+          "Gerak tubuh apa yang menandakan bahwa ia berbohong"
+        ],
+        "answer_index": 2,
+        "explanation": "Ketika bukti visual dapat dimanipulasi, AWK perlu melampaui teks dan gambar lalu mempertanyakan otoritas sumbernya. Menghitung kata dan membaca gerak tubuh masih bertumpu pada isi video yang keasliannya sendiri belum pasti.",
+        "evidence_quote": "AWK harus melampaui teks dan gambar untuk mempertanyakan otoritas dari sumber informasi itu sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ratusan akun bot memuat kalimat kebencian yang sama setiap lima menit. Seorang peneliti ingin membuang semuanya dari data karena \"mesin tidak punya pendapat\". Apa keberatan yang paling tepat?",
+        "options": [
+          "Bot cukup dihitung jumlahnya, sedangkan isi pesannya boleh diabaikan",
+          "Bot perlu dihitung sebagai warganet biasa agar datanya utuh",
+          "Bot ikut memproduksi wacana sehingga perannya perlu dianalisis",
+          "Bot boleh dibuang asalkan kalimat kebenciannya dicatat sekali"
+        ],
+        "answer_index": 2,
+        "explanation": "Aktor non-manusia seperti bot dan kecerdasan buatan diakui sebagai pembuat wacana, jadi perannya perlu ditelaah. Menghitungnya sebagai warganet biasa mengabaikan statusnya sebagai aktor non-manusia.",
+        "evidence_quote": "Mengakui dan menganalisis peran *bot* serta kecerdasan buatan dalam memproduksi wacana.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Berita begal yang sama dimuat di dua aplikasi. Aplikasi pertama menampilkan tombol suka dan jumlah penyukanya, aplikasi kedua tidak. Tanggapan pembacanya ternyata sangat berbeda. Unsur mana yang paling dulu perlu ditelaah peneliti AWK?",
+        "options": [
+          "Anonimitas akun",
+          "Kecepatan penyebaran",
+          "Resistensi digital",
+          "Arsitektur platform"
+        ],
+        "answer_index": 3,
+        "explanation": "Arsitektur platform mencakup desain seperti tombol suka, yang memengaruhi cara pesan kriminalitas disampaikan. Kecepatan penyebaran juga ciri wacana digital, tetapi perbedaan yang diketahui di sini terletak pada rancangan aplikasinya.",
+        "evidence_quote": "**Arsitektur Platform:** Memahami bagaimana desain media sosial (seperti tombol *like*",
+        "difficulty": "mudah"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1589 @@
+{
+  "book": "state-of-flow",
+  "chapters": {
+    "content/01_pengantar-state-of-flow.html": [
+      {
+        "question": "Seorang seniman menjelaskan pengalamannya di tengah pertunjukan. Ucapan mana yang paling dekat dengan esensi flow?",
+        "options": [
+          "Saya sadar penuh akan setiap gerak tangan dan kaki",
+          "Saya dan penonton rasanya terhubung sepanjang tarian",
+          "Saya tenang karena seluruh gerak sudah saya hafal",
+          "Saya dan tarian itu rasanya sudah tidak terpisah"
+        ],
+        "answer_index": 3,
+        "explanation": "Flow terasa ketika batas antara diri dan aktivitas lenyap, seperti dirigen yang menyatu dengan pertunjukannya. Sadar akan setiap gerak tangan dan kaki berarti gerakan itu masih dipikirkan secara mekanis.",
+        "evidence_quote": "ketika pemisahan antara \"diri\" dan \"aktivitas\" hilang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Flow digambarkan seperti sungai yang mengalir deras tetapi tenang. Sisi flow mana yang ingin ditunjukkan gambaran ini?",
+        "options": [
+          "Pikiran dan tindakan bergerak bersama ke satu titik",
+          "Pikiran lentur mengikuti setiap hal baru yang muncul",
+          "Pikiran terus menambah tenaga supaya lajunya tetap deras",
+          "Pikiran beristirahat, sedangkan tindakan berjalan sendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Air sungai mengikuti gravitasi dan bentuk tanah tanpa dipaksa. Begitu pula energi mental dalam flow: terarah penuh pada satu titik, sehingga pikiran tetap bekerja seiring dengan tindakan.",
+        "evidence_quote": "Energi mental kita terarah sepenuhnya pada satu titik, sehingga pikiran dan tindakan berjalan seiring.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat pemain bola menceritakan laga mereka. Siapa yang paling sesuai dengan definisi inti flow?",
+        "options": [
+          "Yang sangat menikmati laga walaupun permainannya biasa saja",
+          "Yang bermain di tingkat terbaiknya sambil menahan rasa tertekan",
+          "Yang bermain di tingkat terbaiknya dan baru senang setelah peluit akhir",
+          "Yang menikmati laga sambil bermain di tingkat terbaiknya"
+        ],
+        "answer_index": 3,
+        "explanation": "Definisi inti flow memuat dua hal sekaligus, yaitu merasakan yang terbaik dan memberikan performa terbaik. Performa puncak yang disertai tekanan, atau yang rasa senangnya baru datang belakangan, baru memenuhi satu sisinya.",
+        "evidence_quote": "kondisi kesadaran yang optimal ketika kita merasakan yang terbaik dan memberikan performa terbaik kita",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang psikolog bekerja pada pertengahan abad ke-20 dan mengikuti arus utama bidangnya. Topik mana yang paling mungkin ia teliti?",
+        "options": [
+          "Cara menumbuhkan kepuasan hidup",
+          "Cara memulihkan orang dari trauma",
+          "Cara orang hanyut dalam kegiatannya",
+          "Cara orang menemukan makna hidupnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Selama puluhan tahun psikologi lebih banyak berfokus pada penyembuhan, misalnya untuk depresi, kecemasan, dan trauma. Pertanyaan tentang hidup yang layak dijalani diajukan oleh Psikologi Positif, yang muncul pada akhir abad ke-20.",
+        "evidence_quote": "psikologi lebih banyak berfokus pada cara menyembuhkan penyakit mental",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Lagu yang sudah ia kuasai tidak lagi menghanyutkan seorang pianis, jadi ia terus beralih ke lagu baru. Alasan pentingnya flow mana yang paling tampak di sini?",
+        "options": [
+          "Pertumbuhan diri (mastery)",
+          "Kesejahteraan mental",
+          "Kepuasan intrinsik",
+          "Transformasi fokus"
+        ],
+        "answer_index": 0,
+        "explanation": "Flow terjadi di ambang batas kemampuan, sehingga pianis itu terdorong mengasah keterampilan agar tetap berada dalam zonanya. Kepuasan intrinsik menyoroti hal lain, yaitu bermain karena bermain itu sendiri terasa memuaskan.",
+        "evidence_quote": "kondisi ini memaksa kita untuk terus mengasah keterampilan agar tetap berada dalam \"zona\" tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum mulai menyusun maket, seseorang cemas soal ujian besok. Setelah hanyut dalam pekerjaannya, kecemasan itu tidak terasa. Apa penjelasan yang diajukan tentang hal ini?",
+        "options": [
+          "Otaknya mengolah kecemasan itu di sela-sela pekerjaan",
+          "Kapasitas otaknya sudah habis terpakai oleh maket",
+          "Otaknya sudah selesai mengolah kecemasan itu lebih dulu",
+          "Kapasitas otaknya bertambah sehingga cemas terasa kecil"
+        ],
+        "answer_index": 1,
+        "explanation": "Penjelasan ini bertumpu pada gagasan bahwa kapasitas informasi otak terbatas. Ketika flow memakai seluruhnya untuk tugas di depan mata, tidak ada ruang tersisa bagi kekhawatiran. Kapasitas itu sendiri tidak digambarkan bertambah.",
+        "evidence_quote": "saat *flow* mengambil seluruh kapasitas itu untuk tugas yang sedang dikerjakan, tidak ada ruang lagi untuk kekhawatiran atau distraksi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pembawa acara biasanya mengoreksi tiap kalimatnya dalam hati. Hari ini kalimatnya keluar begitu saja dan terasa pas. Perubahan mana yang paling menonjol?",
+        "options": [
+          "Transformasi fokus",
+          "Kepuasan intrinsik",
+          "Hilangnya kesadaran diri",
+          "Distorsi waktu"
+        ],
+        "answer_index": 2,
+        "explanation": "Koreksi dalam hati itu adalah suara batin yang menilai diri. Dalam flow suara ini berhenti dan orang bertindak secara intuitif. Transformasi fokus menyangkut hal lain, yaitu pikiran yang tadinya terpecah ke masa lalu atau masa depan.",
+        "evidence_quote": "Kita berhenti menilai diri sendiri dan mulai bertindak secara intuitif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menyortir foto dan kaget karena satu jam terasa seperti lima menit. Bagaimana pengalaman ini dijelaskan?",
+        "options": [
+          "Perhatiannya melekat pada irama kegiatan",
+          "Perhatiannya terbagi ke banyak foto sekaligus",
+          "Kegiatannya terlalu ringan untuk membekas di ingatan",
+          "Otaknya mengolah tiap foto lebih cepat daripada biasanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Perhatian yang tertambat pada ritme aktivitas terlepas dari jam dinding, sehingga lamanya waktu tidak terpantau. Penjelasan ini menyangkut letak perhatian, sedangkan kecepatan otak mengolah foto tidak disebut.",
+        "evidence_quote": "karena perhatian kita tertambat pada ritme aktivitas, lepas dari jam dinding",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemula yang suka mencoba resep di dapur bertanya apakah ia bisa mengalami flow dari kegiatan itu. Jawaban mana yang paling tepat?",
+        "options": [
+          "Bisa, kalau resepnya semudah mungkin supaya ia rileks",
+          "Bisa, kalau hasil masakannya dihargai orang lain",
+          "Bisa, kalau keterampilannya sudah setingkat koki andal",
+          "Bisa, kalau resepnya menantang dan ia cukup mampu"
+        ],
+        "answer_index": 3,
+        "explanation": "Flow adalah kemampuan universal manusia, dan memasak resep baru bisa menjadi pintu masuknya. Kamu tidak harus setingkat ahli, selama tantangan dan keterampilanmu tepat. Pujian pun tidak diperlukan, karena kegiatannya sendiri yang terasa memuaskan.",
+        "evidence_quote": "Siapa pun bisa mencapai *state of flow* dengan **tantangan dan keterampilan** yang tepat",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kita hidup di tengah notifikasi dan tuntutan serba cepat. Selain lebih produktif, apa yang diperoleh orang yang melatih diri masuk ke flow?",
+        "options": [
+          "Ia lebih cepat berpindah dari satu tugas ke tugas lain",
+          "Ia lebih tahan bekerja lama tanpa jeda",
+          "Ia kembali menentukan sendiri arah perhatiannya",
+          "Ia lebih sanggup mengimbangi arus notifikasi"
+        ],
+        "answer_index": 2,
+        "explanation": "Melatih flow membantu kita merebut kembali kendali atas perhatian. Berpindah-pindah tugas dan mengikuti notifikasi memecah perhatian, padahal flow memusatkannya.",
+        "evidence_quote": "membantu kita **merebut kembali kendali atas perhatian kita**",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_mihaly-csikszentmihalyi-dan-sejarah-flow.html": [
+      {
+        "question": "Pengamatan apa semasa perang yang membuat Csikszentmihalyi mempertanyakan sumber kebahagiaan?",
+        "options": [
+          "Para pelukis terus berkarya walaupun lapar dan lelah",
+          "Orang yang hartanya selamat tetap hidup dalam kecemasan",
+          "Segelintir orang tetap tangguh dan gembira di tengah kekacauan",
+          "Orang yang kehilangan harta pulih begitu keadaan aman kembali"
+        ],
+        "answer_index": 2,
+        "explanation": "Ia melihat orang dewasa yang hancur setelah kehilangan harta dan status, sedangkan sebagian kecil tetap kuat di tengah kekacauan. Dari situ muncul pertanyaan tentang kebahagiaan yang tidak bergantung pada materi. Penelitian terhadap pelukis baru ia lakukan pada tahun 1960-an.",
+        "evidence_quote": "sebagian kecil orang yang tetap tangguh dan mampu mempertahankan integritas serta kegembiraan mereka",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andaikan yang dikejar para pelukis adalah lukisan yang jadi. Perilaku mana yang akan sulit dijelaskan oleh andaian itu?",
+        "options": [
+          "Mereka memilih cat terbaik agar warna karyanya awet",
+          "Minat mereka pada lukisan itu turun begitu kanvasnya penuh",
+          "Mereka bekerja lebih lama saat lukisan hampir rampung",
+          "Mereka memajang lukisan yang selesai di ruang tamu"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalau hasil adalah hadiahnya, minat seharusnya memuncak ketika lukisan selesai. Kenyataannya para pelukis sering beralih ke proyek berikutnya, sehingga daya tariknya tampak berada pada proses melukis.",
+        "evidence_quote": "pelukis tersebut sering kali kehilangan minat pada hasil karyanya dan segera memikirkan proyek berikutnya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pendaki yang mengalami flow di jalur terjal ditawari naik helikopter langsung ke puncak. Apa arti tawaran itu baginya?",
+        "options": [
+          "Mempercepat datangnya hadiah yang ia cari",
+          "Membuat puncaknya kurang pantas ia rayakan",
+          "Menghilangkan hadiah yang sebenarnya ia cari",
+          "Menghemat tenaganya untuk menikmati puncak"
+        ],
+        "answer_index": 2,
+        "explanation": "Bagi pendaki yang mengalami flow, hadiahnya ada pada setiap langkah sulit, dan puncak hanya menjadi alasan untuk mendaki. Merasa puncaknya kurang pantas dirayakan masih menempatkan hadiah di atas sana, seperti cara pandang orang luar.",
+        "evidence_quote": "hadiah sebenarnya adalah **setiap langkah sulit saat mendaki**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang sama-sama rajin merajut. Siapa yang motivasinya paling autotelik?",
+        "options": [
+          "Yang merajut cepat agar pesanan pelanggan terpenuhi",
+          "Yang merajut tiap malam agar menang lomba tahun depan",
+          "Yang merajut rapi agar layak dihadiahkan",
+          "Yang membongkar syal jadi agar bisa merajut lagi"
+        ],
+        "answer_index": 3,
+        "explanation": "Autotelik berarti aktivitas menjadi tujuannya sendiri. Orang yang rela membongkar hasilnya mencari kegiatan merajut itu, sedangkan tiga yang lain mengarah ke sesuatu di luar kegiatan, entah kemenangan, hadiah, atau pesanan.",
+        "evidence_quote": "aktivitas tersebut sudah menjadi tujuannya sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah meneliti pelukis, Csikszentmihalyi mewawancarai atlet, ahli bedah, sampai buruh pabrik. Pertanyaan apa yang ingin ia jawab?",
+        "options": [
+          "Apakah pelukis lebih mudah masuk ke flow daripada profesi lain",
+          "Apakah pengalaman para pelukis juga muncul di bidang lain",
+          "Apakah kegiatan berisiko memberi pengalaman yang lebih kuat",
+          "Apakah profesi yang bergaji tinggi lebih jarang mengalami flow"
+        ],
+        "answer_index": 1,
+        "explanation": "Temuan pada pelukis bisa saja hanya berlaku bagi seniman, jadi ia memperluas studinya ke latar yang sangat kontras. Tujuannya memeriksa keluasan gejala itu, sedangkan peringkat antarprofesi tidak menjadi pokoknya.",
+        "evidence_quote": "Untuk memastikan apakah fenomena ini juga muncul di luar kalangan seniman",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ribuan wawancara dilakukan pada orang dengan kegiatan yang sangat berlainan. Pola apa yang muncul dari cerita mereka?",
+        "options": [
+          "Tiap profesi punya gambaran rasa yang khas",
+          "Rasa waktu melambat muncul pada semua profesi",
+          "Seniman menggambarkan rasanya paling mendalam",
+          "Gambaran rasanya nyaris sama di semua kelompok"
+        ],
+        "answer_index": 3,
+        "explanation": "Kegiatannya berlainan, tetapi deskripsi pengalamannya hampir identik. Rasa waktu sendiri bisa berbeda arah: pemain catur merasa waktu melambat, sedangkan ahli bedah merasa waktu lewat sekejap.",
+        "evidence_quote": "deskripsi mereka tentang pengalaman tersebut secara mengejutkan hampir identik",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dari mana Csikszentmihalyi mengambil kata \"flow\" sebagai nama temuannya?",
+        "options": [
+          "Dari kiasan yang dipakai orang-orang yang ia wawancarai",
+          "Dari rumus yang menghubungkan tantangan dan keterampilan",
+          "Dari istilah yang dipakai para atlet, being in the zone",
+          "Dari kata Yunani yang berarti tujuan bagi diri sendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Banyak orang yang ia wawancarai merasa seperti terbawa aliran, lalu kiasan itu ia jadikan istilah resmi. Kata Yunani auto dan telos melahirkan istilah lain, yaitu autotelik.",
+        "evidence_quote": "berasal dari metafora yang digunakan oleh para subjek penelitian itu sendiri",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Berjemur di pantai terasa nyaman dan menenangkan. Mengapa kegiatan ini tidak digolongkan sebagai pengalaman optimal?",
+        "options": [
+          "Pelakunya melakukannya demi kesenangan semata",
+          "Pelakunya merasa nyaman hanya sebentar",
+          "Pelakunya tidak dituntut terlibat aktif",
+          "Pelakunya tidak menghasilkan karya yang nyata"
+        ],
+        "answer_index": 2,
+        "explanation": "Pengalaman optimal menuntut keterlibatan aktif, dan di situlah bedanya dari relaksasi seperti berjemur atau menonton TV. Melakukan sesuatu demi kegiatan itu sendiri malah menjadi ciri autotelik, jadi hal itu tidak menggugurkannya.",
+        "evidence_quote": "Pengalaman ini menuntut keterlibatan aktif, dan karena itu berbeda dari relaksasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Flow disebut sebagai cara menciptakan keteraturan di tengah kekacauan mental. Siapa yang paling menggambarkan gagasan ini?",
+        "options": [
+          "Yang pikirannya kalut lalu tertata saat ia larut mengukir kayu",
+          "Yang memilih ukiran mudah supaya pikirannya tidak terbebani",
+          "Yang menunggu masalahnya beres supaya bisa mengukir dengan tenang",
+          "Yang mengatur jadwalnya ketat supaya hasil ukirannya bertambah"
+        ],
+        "answer_index": 0,
+        "explanation": "Keteraturan yang dimaksud ada di dalam pikiran dan muncul lewat keterlibatan dalam kegiatan. Jadwal yang rapi hanya menata waktu, sedangkan menunggu masalah beres berarti menggantungkan ketenangan pada keadaan luar.",
+        "evidence_quote": "*Flow* adalah cara kita menciptakan keteraturan di tengah kekacauan (entropi) mental",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua peserta gagal di lomba yang sama. Yang satu terpuruk, yang lain tetap gembira. Dengan memakai pandangan Csikszentmihalyi tentang kebahagiaan, di mana letak pembedanya?",
+        "options": [
+          "Seberapa banyak dukungan yang mereka terima",
+          "Bagaimana mereka menafsirkan kegagalan itu",
+          "Seberapa sering mereka gagal sebelumnya",
+          "Seberapa besar mereka menginginkan kemenangan"
+        ],
+        "answer_index": 1,
+        "explanation": "Csikszentmihalyi menyebut kebahagiaan bergantung pada tafsir kita atas peristiwa. Dukungan orang lain dan riwayat kegagalan adalah peristiwa di luar, padahal menurutnya kebahagiaan tidak bergantung ke sana.",
+        "evidence_quote": "melainkan pada bagaimana kita menafsirkannya",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_sembilan-karakteristik-kondisi-flow.html": [
+      {
+        "question": "Kamu mencari lawan bulu tangkis yang paling mungkin memancing flow. Siapa yang sebaiknya kamu pilih?",
+        "options": [
+          "Pemain yang sedikit lebih kuat darimu",
+          "Pemain yang jauh lebih kuat darimu",
+          "Pemain yang sedikit lebih lemah darimu",
+          "Pemain yang jauh lebih lemah darimu"
+        ],
+        "answer_index": 0,
+        "explanation": "Tantangan yang kurang lebih setara dengan keterampilan, dengan sedikit dorongan ke atas, membuatmu terpacu. Lawan yang lebih lemah menggeser permainan ke arah bosan, sedangkan lawan yang jauh lebih hebat membuat stres.",
+        "evidence_quote": "bermain melawan teman yang sedikit lebih hebat dari kamu akan membuat kamu \"terpacu\"",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pemain drum tidak lagi memikirkan kapan tangan dan kakinya harus bergerak. Pukulannya muncul spontan mengikuti lagu. Karakteristik flow mana yang ditunjukkan?",
+        "options": [
+          "Umpan balik yang langsung",
+          "Pengalaman yang autotelik",
+          "Hilangnya kesadaran diri",
+          "Penyatuan aksi dan kesadaran"
+        ],
+        "answer_index": 3,
+        "explanation": "Tidak ada jarak lagi antara pikiran dan gerakan, sehingga gerakan terasa otomatis. Hilangnya kesadaran diri menyangkut hal lain, yaitu diamnya suara yang mengkritik atau mencemaskan penilaian orang.",
+        "evidence_quote": "tidak ada jarak antara pikiran dan gerakan tubuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penulis novel belum tahu bagaimana ceritanya akan berakhir. Bagaimana karakteristik tujuan yang jelas berlaku baginya?",
+        "options": [
+          "Belum terpenuhi sebelum seluruh alur ceritanya selesai dirancang",
+          "Terpenuhi bila ia sudah menetapkan kapan novelnya selesai",
+          "Terpenuhi bila ia tahu kalimat yang harus ditulis berikutnya",
+          "Belum terpenuhi karena kerja kreatif memang bergerak tanpa tujuan"
+        ],
+        "answer_index": 2,
+        "explanation": "Kejelasan yang dibutuhkan flow ada pada langkah saat ini, dari satu momen ke momen berikutnya. Dalam kerja kreatif hasil akhirnya boleh saja belum terbayang, dan tanggal selesai belum memberi tahu langkah berikutnya.",
+        "evidence_quote": "Langkah saat ini sudah jelas bagimu, misalnya \"menulis kalimat berikutnya\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siapa yang paling kekurangan umpan balik seperti yang dibutuhkan dalam flow?",
+        "options": [
+          "Pemain dart yang berlatih tanpa pelatih",
+          "Penulis laporan yang menunggu komentar pekan depan",
+          "Juru masak yang mencicipi kuah tanpa bertanya pada tamu",
+          "Pemanjat tebing yang mengandalkan rasa cengkeraman jarinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Flow membutuhkan sinyal yang terus-menerus dan langsung. Berlatih tanpa pelatih tidak menjadi masalah, karena aktivitas itu sendiri sudah memberi tahu berhasil atau tidaknya suatu tindakan.",
+        "evidence_quote": "Umpan balik ini bisa datang dari aktivitas itu sendiri, tanpa perlu menunggu orang lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang bekerja di kantor yang sama. Siapa yang paling sesuai dengan konsentrasi penuh dalam flow?",
+        "options": [
+          "Yang bekerja cepat sambil memikirkan tenggat besok",
+          "Yang duduk di ruang senyap sambil menyesali rapat kemarin",
+          "Yang larut dalam hitungannya di tengah obrolan rekan",
+          "Yang lancar mengerjakan surel dan laporan secara bergantian"
+        ],
+        "answer_index": 2,
+        "explanation": "Konsentrasi penuh berarti perhatian terpusat pada satu titik, sehingga gangguan dari luar dan dari dalam tersaring. Ruang senyap hanya menghilangkan gangguan luar, padahal penyesalan dan kekhawatiran masih menarik pikiran.",
+        "evidence_quote": "Gangguan dari luar maupun gangguan internal (pikiran yang melantur) seolah terfilter secara otomatis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peselancar dalam kondisi flow merasa memegang kendali di tengah ombak besar. Apa isi perasaan itu?",
+        "options": [
+          "Ia merasa hasil akhirnya akan persis seperti rencananya",
+          "Ia merasa sanggup menghadapi apa pun yang datang",
+          "Ia merasa ombak itu tidak lagi berisiko",
+          "Ia merasa harus bekerja keras mengatur tiap gerakannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Rasa kendali dalam flow adalah rasa mampu menghadapi yang muncul, meski aktivitasnya berisiko dan hasil akhirnya tidak dikuasai secara mutlak. Rasa itu hadir tanpa usaha keras untuk mengendalikan (effortless control).",
+        "evidence_quote": "Mereka merasa mampu menghadapi apa pun yang muncul.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama flow, ego yang suka mengkritik menjadi diam. Apa yang biasanya terjadi padanya setelah flow berakhir?",
+        "options": [
+          "Ia hadir lagi dalam keadaan lebih lemah",
+          "Ia tetap senyap sampai flow berikutnya",
+          "Ia hadir lagi persis seperti sebelumnya",
+          "Ia hadir lagi dengan rasa yang lebih utuh"
+        ],
+        "answer_index": 3,
+        "explanation": "Hilangnya kesadaran diri dalam flow bersifat sementara. Sesudahnya, diri biasanya muncul kembali dengan perasaan yang lebih kuat atau lebih terintegrasi.",
+        "evidence_quote": "biasanya diri (ego) akan muncul kembali dengan perasaan yang lebih kuat atau lebih terintegrasi",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pesenam merasa putaran tersulitnya di udara berlangsung sangat lama, padahal hanya sedetik. Bagaimana pengalaman ini digolongkan?",
+        "options": [
+          "Akselerasi, yang paling umum dilaporkan dalam flow",
+          "Akselerasi, yang khas pada gerakan teknis berisiko",
+          "Deselerasi, yang menandai tantangan terlalu mudah",
+          "Deselerasi, yang dikenal pada gerakan teknis rumit"
+        ],
+        "answer_index": 3,
+        "explanation": "Saat detik terasa melar, waktu mengalami deselerasi. Pengalaman ini sering dilaporkan atlet atau penari pada gerakan yang rumit. Akselerasi adalah kebalikannya, yaitu jam yang terasa seperti menit.",
+        "evidence_quote": "Detik-detik terasa melambat, sering dilaporkan oleh atlet atau penari saat melakukan gerakan teknis yang rumit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang analis digaji kantornya untuk membongkar pola data. Ia betah berjam-jam mengejar pola itu dan jarang memikirkan upahnya. Bisakah pengalamannya disebut autotelik?",
+        "options": [
+          "Bisa, karena kegiatan itu sudah menjadi hadiahnya",
+          "Tidak bisa, karena tugasnya ditentukan oleh kantor",
+          "Bisa, karena gajinya sepadan dengan kesulitan tugasnya",
+          "Tidak bisa, karena ia tetap digaji"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang menentukan adalah dari mana kepuasannya datang. Tugas kantor pun bisa terasa autotelik ketika pengerjaannya memberi kepuasan batin, walaupun gajinya tetap ia terima.",
+        "evidence_quote": "Meskipun ini adalah tugas kantor, Budi merasa sangat puas secara intelektual",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Orang pertama merasakan enam karakteristik flow dengan kekuatan yang merata. Orang kedua merasakan sembilan, sebagian kuat dan sebagian samar. Flow siapa yang lebih dalam?",
+        "options": [
+          "Belum ada, karena ciri harus sama kuat",
+          "Orang pertama, karena kekuatan cirinya lebih merata",
+          "Orang kedua, karena lebih banyak ciri yang hadir",
+          "Setara, karena keduanya melewati separuh dari ciri flow"
+        ],
+        "answer_index": 2,
+        "explanation": "Semakin banyak elemen yang hadir, semakin dalam flow yang dialami. Intensitasnya boleh berbeda-beda, jadi kekuatan yang tidak merata tidak menggugurkan pengalaman orang kedua.",
+        "evidence_quote": "Semakin banyak elemen yang hadir, semakin dalam (*deep flow*) kondisi tersebut dialami.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/04_neurobiologi-di-balik-kondisi-alir.html": [
+      {
+        "question": "Menurut gagasan transient hypofrontality, ke mana sumber daya otak dialihkan ketika kegiatan korteks prefrontal (PFC) berkurang?",
+        "options": [
+          "Ke area sensorik dan motorik",
+          "Ke area bahasa dan ingatan",
+          "Ke area penilaian diri dan waktu",
+          "Ke seluruh area secara merata"
+        ],
+        "answer_index": 0,
+        "explanation": "Menurut gagasan ini, kegiatan PFC berkurang untuk sementara demi efisiensi energi, lalu sumber dayanya dialihkan ke area sensorik dan motorik. Kritik terhadap diri dan pengolahan waktu justru ikut mereda.",
+        "evidence_quote": "agar sumber daya dapat dialokasikan ke area sensorik dan motorik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah analogi, PFC adalah manajer kantor yang pulang lebih awal saat flow. Siapa pekerja lapangan yang akhirnya bisa bergerak dengan kecepatan penuh?",
+        "options": [
+          "Insting dan keterampilan teknis",
+          "Kesadaran diri dan kritik internal",
+          "Kewaspadaan dan rasa cemas",
+          "Perencanaan dan pemikiran logis"
+        ],
+        "answer_index": 0,
+        "explanation": "Keterampilan yang sudah dimiliki berjalan tanpa pengawasan yang cerewet. Perencanaan, logika, dan kesadaran diri adalah tugas sang manajer, yaitu PFC, yang sedang tidak di tempat.",
+        "evidence_quote": "para pekerja di lapangan (insting dan keterampilan teknis) bisa bekerja dengan kecepatan penuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andaikan PFC seseorang memang melambat saat flow. Kegiatan mana yang paling mungkin ikut melemah pada saat itu?",
+        "options": [
+          "Mengulang gerakan yang sudah mahir",
+          "Menangkis bola yang datang mendadak",
+          "Menyusun rencana kerja yang rumit",
+          "Merasakan tekstur bahan di tangan"
+        ],
+        "answer_index": 2,
+        "explanation": "Perencanaan kompleks dan pemikiran logis adalah tanggung jawab PFC. Tiga kegiatan lainnya bertumpu pada indra dan gerak, padahal ke sanalah sumber daya otak dialihkan menurut gagasan ini.",
+        "evidence_quote": "bagian yang bertanggung jawab atas fungsi eksekutif, perencanaan kompleks, pemikiran logis",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua jam merakit model kapal terasa seperti dua menit. Bagaimana gagasan tentang PFC menjelaskannya?",
+        "options": [
+          "PFC memusatkan sumber dayanya pada jam di sekitar",
+          "Pengolahan waktu di PFC ikut melambat",
+          "Pengolahan waktu di PFC berjalan lebih cepat",
+          "PFC memicu serotonin yang memperpendek ingatan"
+        ],
+        "answer_index": 1,
+        "explanation": "PFC disebut ikut memproses integrasi waktu. Ketika kerjanya melambat, rasa akan lamanya waktu ikut terganggu. Dugaan bahwa pengolahannya makin cepat membalik arah penjelasan ini.",
+        "evidence_quote": "Karena PFC yang memproses integrasi waktu melambat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemain futsal yang sedang flow memutuskan umpan dalam sekejap. Menurut penjelasan yang memakai PFC, mengapa keputusannya bisa secepat itu?",
+        "options": [
+          "Kritik internal mengoreksi pilihan lebih awal",
+          "Pertimbangan logis berlangsung lebih gesit",
+          "Lebih banyak area otak menyala bersamaan",
+          "Penyaringan logika yang panjang terlewati"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam penjelasan ini tindakan menjadi instingtif karena tidak melewati filter logika yang panjang. Kritik internal justru senyap, dan otak tidak digambarkan menyalakan lebih banyak area.",
+        "evidence_quote": "Keputusan diambil lebih cepat karena tidak perlu melewati proses filter logika yang panjang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang arsitek yang sedang flow tiba-tiba mengaitkan bentuk kerang dengan atap stasiun. Dalam pembagian peran versi Steven Kotler, zat mana yang paling terkait dengan lompatan ide ini?",
+        "options": [
+          "Norepinefrin",
+          "Serotonin",
+          "Anandamide",
+          "Dopamin"
+        ],
+        "answer_index": 2,
+        "explanation": "Kotler mengaitkan anandamide dengan pemikiran lateral, yaitu menghubungkan ide yang sebelumnya tidak terkait. Dopamin ia kaitkan dengan fokus, pengenalan pola, dan rasa mendapat hadiah saat menemukan solusi.",
+        "evidence_quote": "Membantu menghubungkan ide-ide yang sebelumnya tidak terkait.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah tampil sepenuh hati, seorang aktor teater duduk di belakang panggung dengan rasa tenang dan puas. Dalam model empat tahap flow, tahap dan zat apa yang cocok?",
+        "options": [
+          "Pemulihan, dengan norepinefrin",
+          "Puncak, dengan anandamide",
+          "Transisi, dengan dopamin",
+          "Pemulihan, dengan serotonin"
+        ],
+        "answer_index": 3,
+        "explanation": "Model ini menempatkan serotonin di akhir, saat sistem saraf ditenangkan dan muncul rasa afterglow. Norepinefrin berperan di tahap pemicu dengan kewaspadaan tinggi.",
+        "evidence_quote": "**Serotonin** dilepaskan untuk menenangkan sistem saraf setelah aktivitas selesai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gelombang otak dibagi menjadi beta (12–30 Hz), alpha (8–12 Hz), dan theta (4–8 Hz). Di sekitar frekuensi berapa model gelombang otak menempatkan puncak flow?",
+        "options": [
+          "12 Hz",
+          "8 Hz",
+          "4 Hz",
+          "20 Hz"
+        ],
+        "answer_index": 1,
+        "explanation": "Model ini menempatkan flow di perbatasan alpha dan theta, dan kedua rentang itu bertemu di 8 Hz. Angka 12 Hz adalah batas beta dan alpha, yang dilewati lebih dulu pada tahap transisi.",
+        "evidence_quote": "gelombang otak berada di batas alpha-theta",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Mula-mula seorang ilustrator tidak lagi terganggu obrolan di sekitarnya. Setelah makin dalam, ia kurang menyadari rasa laparnya. Mekanisme mana yang dipakai untuk menjelaskan keduanya secara berurutan?",
+        "options": [
+          "Norepinefrin, lalu pelepasan serotonin",
+          "Transient hypofrontality, lalu norepinefrin",
+          "Norepinefrin, lalu transient hypofrontality",
+          "Endorfin, lalu transient hypofrontality"
+        ],
+        "answer_index": 2,
+        "explanation": "Norepinefrin dikaitkan dengan perhatian dan pemblokiran suara di awal, sedangkan melambatnya PFC dikaitkan dengan berkurangnya kesadaran akan lapar dan lelah. Endorfin dalam model ini berperan menutupi rasa sakit.",
+        "evidence_quote": "**Norepinefrin** membantunya memblokir gangguan suara sekitar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Urutan mana yang sesuai dengan model empat tahap neurobiologi flow?",
+        "options": [
+          "Dopamin naik, PFC melambat, serotonin dilepas, beta ke alpha",
+          "Dopamin naik, beta ke alpha, PFC melambat, serotonin dilepas",
+          "PFC melambat, dopamin naik, beta ke alpha, serotonin dilepas",
+          "Serotonin dilepas, beta ke alpha, PFC melambat, dopamin naik"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam model ini, tugas yang menantang memicu dopamin, otak lalu beralih ke alpha, PFC melambat di puncak, dan serotonin menutupnya. Melambatnya PFC menjadi ciri puncak, sehingga tempatnya sesudah transisi gelombang.",
+        "evidence_quote": "berlanjut ke tahap transisi dari gelombang beta ke alpha, lalu ke tahap puncak saat PFC melambat",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_pemicu-masuk-ke-kondisi-flow.html": [
+      {
+        "question": "Kalau flow diibaratkan stasiun radio, pemicu flow paling pas disamakan dengan apa?",
+        "options": [
+          "Musik yang terdengar jernih",
+          "Menara pemancar siaran",
+          "Tombol pengeras suara",
+          "Tombol pencari frekuensi"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemicu membantu kamu menemukan frekuensi yang tepat sampai siarannya jernih. Musik yang jernih menggambarkan keadaan setelah frekuensinya ketemu.",
+        "evidence_quote": "maka Pemicu adalah tombol \"tuning\" yang membantu kamu menemukan frekuensi yang tepat",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Menurut penjelasan biologis tentang pemicu flow, apa yang terjadi ketika sebuah pemicu bekerja?",
+        "options": [
+          "Serotonin meningkat lalu sistem saraf menjadi lebih tenang",
+          "Dopamin dan norepinefrin meningkat lalu gangguan tersaring",
+          "Dopamin menurun lalu dorongan mencari hal baru mereda",
+          "Endorfin meningkat lalu rasa sakit dan lelah berkurang"
+        ],
+        "answer_index": 1,
+        "explanation": "Pemicu dijelaskan bekerja dengan membanjiri sistem saraf dengan dopamin dan norepinefrin. Keduanya dikaitkan dengan fokus, pemrosesan informasi yang lebih cepat, dan penyaringan gangguan.",
+        "evidence_quote": "Kedua zat ini berfungsi untuk meningkatkan fokus, mempercepat pemrosesan informasi, dan menyaring gangguan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang perancang mengganti catatan \"lanjutkan desain\" dengan \"gambar lima ikon untuk menu utama\", lalu lebih cepat hanyut. Penjelasan mana yang paling cocok?",
+        "options": [
+          "Kesalahannya langsung terlihat sehingga ia cepat menyesuaikan",
+          "Otaknya tidak perlu lagi menebak apa yang harus dikerjakan",
+          "Tugasnya terasa baru sehingga perhatiannya tertarik",
+          "Pertaruhannya naik sehingga ia bekerja lebih waspada"
+        ],
+        "answer_index": 1,
+        "explanation": "Tujuan yang jelas menghemat energi yang biasanya habis untuk merencanakan atau menebak langkah, jadi perhatian tetap pada pengerjaan. Pertaruhan, koreksi langsung, dan kebaruan adalah pemicu lain yang tidak ditambahkan oleh catatan itu.",
+        "evidence_quote": "otak tidak perlu membuang energi untuk merencanakan atau menebak-nebak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa umpan balik langsung lebih mendukung flow daripada penilaian lengkap yang datang setelah pekerjaan selesai?",
+        "options": [
+          "Tindakan bisa dikoreksi selagi pekerjaan masih berjalan",
+          "Penilaian yang lengkap terlalu banyak untuk diingat sekaligus",
+          "Semangat lebih terjaga kalau pujian datang lebih sering",
+          "Orang bekerja lebih waspada kalau merasa diawasi"
+        ],
+        "answer_index": 0,
+        "explanation": "Flow membutuhkan koreksi real-time, supaya tindakan bisa disesuaikan tanpa kehilangan momentum. Umpan balik itu tidak harus datang dari pengawas atau berupa pujian, seperti pemain gitar yang mendengar sendiri nadanya salah.",
+        "evidence_quote": "kamu dapat segera menyesuaikan tanpa kehilangan momentum",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang musisi mengumumkan ke publik bahwa albumnya akan terbit bulan depan. Sejak itu ia lebih mudah tenggelam dalam rekaman. Pemicu mana yang paling jelas bekerja?",
+        "options": [
+          "Risiko tinggi, lewat reputasi yang dipertaruhkan",
+          "Umpan balik segera, lewat komentar para pendengar",
+          "Konsentrasi kelompok, lewat dukungan para penggemar",
+          "Lingkungan yang kaya, lewat perhatian banyak orang"
+        ],
+        "answer_index": 0,
+        "explanation": "Komitmen publik termasuk risiko sosial, dan risiko tidak harus membahayakan nyawa. Komentar pendengar baru datang setelah album terbit, jadi belum bisa mengoreksi permainannya saat rekaman.",
+        "evidence_quote": "\"Risiko\" bisa berupa komitmen publik atau mempertaruhkan reputasi pada sebuah proyek besar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang juru gambar ingin menambahkan pemicu \"lingkungan yang kaya\" ke sesi menggambarnya. Langkah mana yang paling sesuai?",
+        "options": [
+          "Menggambar di pasar yang belum pernah ia datangi",
+          "Memakai headphone agar ruangan terasa benar-benar senyap",
+          "Merapikan meja sampai hanya tersisa alat gambarnya",
+          "Membeli alat gambar terlengkap untuk studio lamanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Kaya di sini berarti mengandung kebaruan, kompleksitas, dan ketidakpastian, tiga unsur yang dijelaskan bisa menarik perhatian dengan sendirinya. Meja rapi dan headphone termasuk ritual menyiapkan ruang, tetapi tidak menambahkan ketiga unsur itu.",
+        "evidence_quote": "**Kebaruan (Novelty)**, **Kompleksitas**, dan **Ketidakpastian** akan menarik perhatian otak secara otomatis",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pelatih voli ingin memanfaatkan pemicu keterlibatan tubuh secara mendalam. Latihan mana yang paling cocok?",
+        "options": [
+          "Menonton rekaman laga untuk mempelajari gerak tubuh lawan",
+          "Mengangkat beban bertahap sampai kekuatan otot lengan bertambah",
+          "Mengulang servis ratusan kali sambil mendengarkan siniar favorit",
+          "Menyelaraskan pandangan, sentuhan, dan gerak saat menerima bola"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemicu ini menyangkut sinkronisasi antara yang dilihat mata, dirasakan kulit, dan dilakukan otot. Latihan beban memang melibatkan tubuh, tetapi sasarannya kekuatan otot saja.",
+        "evidence_quote": "Ini adalah sinkronisasi antara apa yang dilihat mata, dirasakan kulit, dan dilakukan otot.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap anggota sebuah tim cakap, punya peran nyata, dan bebas mengatur tugasnya demi satu sasaran. Kesalahan rekan baru mereka sampaikan di rapat akhir proyek. Unsur group flow mana yang paling perlu dibenahi?",
+        "options": [
+          "Rasa kontrol",
+          "Partisipasi yang setara",
+          "Komunikasi terbuka",
+          "Konsentrasi kelompok"
+        ],
+        "answer_index": 2,
+        "explanation": "Komunikasi terbuka dalam group flow berarti umpan balik antaranggota yang jujur dan juga cepat. Masukan mereka disimpan sampai proyek berakhir, padahal sasaran, peran, dan otonominya sudah ada.",
+        "evidence_quote": "Umpan balik yang jujur dan cepat antaranggota.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penulis memasang timer yang ketat, seperti pada teknik Pomodoro, sebelum mulai menulis. Dalam rancangan ritual pemicu flow, apa peran timer itu?",
+        "options": [
+          "Memecah tulisan menjadi beberapa target kecil",
+          "Menjauhkan penulis dari gangguan di sekitarnya",
+          "Mengingatkan penulis untuk beristirahat teratur",
+          "Menaikkan pertaruhan lewat waktu yang sempit"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam ritual ini waktu yang ketat dipakai untuk menaikkan pertaruhan, sama seperti janji menunjukkan hasil dalam satu jam. Target kecil datang dari catatan yang spesifik, sedangkan gangguan dijauhkan dengan menaruh ponsel di ruangan lain.",
+        "evidence_quote": "**Tingkatkan Pertaruhan (Risiko):** Gunakan teknik seperti *Pomodoro* dengan waktu yang ketat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sudah menyiapkan beberapa pemicu dengan baik, tetapi hari itu flow tidak muncul. Bagaimana hal ini paling tepat dipahami?",
+        "options": [
+          "Pemicunya perlu ditambah tekad kuat supaya flow datang",
+          "Pemicunya belum cukup banyak untuk mendatangkan flow",
+          "Pemicunya membuka peluang, tanpa menjamin flow datang",
+          "Pemicunya keliru, sebab yang cocok akan mendatangkan flow"
+        ],
+        "answer_index": 2,
+        "explanation": "Flow bisa diundang dengan menyiapkan pemicu, tetapi tidak bisa dipaksa datang, termasuk dengan tekad. Pemicu yang disiapkan dengan baik membuat pikiran lebih mudah masuk ke flow, dan hanya sampai di situ perannya.",
+        "evidence_quote": "Kamu tidak bisa memaksa flow datang.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_model-tantangan-vs-keterampilan.html": [
+      {
+        "question": "Enam bulan lalu sebuah teka-teki membuat seseorang hanyut. Kini teka-teki setingkat itu membuatnya menguap. Apa yang berubah pada grafik tantangan dan keterampilannya?",
+        "options": [
+          "Keterampilannya naik, tantangannya tetap",
+          "Keterampilannya turun, tantangannya tetap",
+          "Keduanya naik dengan laju yang sama",
+          "Tantangannya naik, keterampilannya tetap"
+        ],
+        "answer_index": 0,
+        "explanation": "Flow bergeser seiring kemampuan. Tantangan yang sama menjadi membosankan ketika keterampilan meningkat. Kalau keduanya naik bersama, ia masih berada di dalam saluran flow.",
+        "evidence_quote": "Jika keterampilan kamu meningkat, tantangan yang sama akan menjadi membosankan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tantangan yang rendah bertemu keterampilan yang juga rendah. Keduanya seimbang, tetapi flow tidak muncul. Mengapa?",
+        "options": [
+          "Flow perlu keduanya di tingkat menengah",
+          "Flow perlu keterampilan di atas tantangan",
+          "Flow perlu keduanya cukup tinggi",
+          "Flow perlu tantangan jauh di atas keterampilan"
+        ],
+        "answer_index": 2,
+        "explanation": "Keseimbangan saja belum memadai, karena saluran flow juga menuntut keduanya cukup tinggi. Pada tingkat serba rendah yang muncul adalah apathy, yaitu tidak peduli dan tidak bergairah.",
+        "evidence_quote": "dan keduanya cukup tinggi. Tugas tersebut cukup sulit untuk membuat kamu tetap waspada",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang barista mahir melayani pesanan yang tingkat kesulitannya sedang. Ia merasa nyaman, tetapi tidak sampai hanyut. Kondisi mana yang paling cocok dalam model delapan kondisi?",
+        "options": [
+          "Relaxation",
+          "Control",
+          "Arousal",
+          "Boredom"
+        ],
+        "answer_index": 1,
+        "explanation": "Keterampilan tinggi dengan tantangan menengah menghasilkan control, yang nyaman tetapi kurang unsur risiko untuk memicu flow. Relaxation muncul kalau tantangannya rendah.",
+        "evidence_quote": "Merasa nyaman, tetapi kurang ada elemen risiko untuk memicu *flow*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemula diberi tugas yang agak sulit, lalu ragu apakah ia mampu. Tekanannya belum sampai stres berat. Kondisi mana yang paling cocok dalam model delapan kondisi?",
+        "options": [
+          "Worry",
+          "Arousal",
+          "Anxiety",
+          "Apathy"
+        ],
+        "answer_index": 0,
+        "explanation": "Worry muncul ketika keterampilan rendah bertemu tantangan menengah. Anxiety memakai keterampilan yang sama rendahnya, tetapi tantangannya tinggi sehingga timbul stres berat.",
+        "evidence_quote": "Merasa tidak mampu menghadapi situasi yang agak sulit.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berada dalam kondisi arousal. Ia tertarik dan fokus pada proyek yang sangat menantang, tetapi belum mencapai flow. Pergeseran apa yang membawanya ke sana?",
+        "options": [
+          "Keterampilan dan tantangan sama-sama turun",
+          "Tantangan turun ke rendah, keterampilan tetap menengah",
+          "Tantangan naik lagi, keterampilan tetap",
+          "Keterampilan naik, tantangan tetap tinggi"
+        ],
+        "answer_index": 3,
+        "explanation": "Arousal berarti tantangannya sudah tinggi, sedangkan keterampilannya baru menengah, jadi yang perlu tumbuh adalah keterampilan. Menurunkan tantangan sampai rendah malah membawanya ke boredom.",
+        "evidence_quote": "Tertarik dan fokus, tetapi masih butuh peningkatan skill untuk mencapai *flow*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penerjemah pemula kewalahan dengan naskah hukum, lalu mengerjakannya berdampingan dengan penerjemah senior. Dalam model ini, apa yang terutama berubah?",
+        "options": [
+          "Ekspektasinya terhadap hasil menurun",
+          "Tantangan naskahnya ikut bertambah",
+          "Tugasnya terpecah menjadi bagian kecil",
+          "Keterampilan efektifnya meningkat"
+        ],
+        "answer_index": 3,
+        "explanation": "Bekerja berpasangan dengan orang yang lebih ahli menaikkan keterampilan efektif, sehingga jarak ke tantangan mengecil. Memecah tugas dan menurunkan ekspektasi adalah jalan lain untuk keluar dari kecemasan.",
+        "evidence_quote": "lakukan *pair programming* dengan senior (meningkatkan keterampilan efektif)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemain sebuah gim berhenti di level 40. Senjata baru mereka terlalu mudah mengalahkan semua musuh. Perbaikan mana yang paling sesuai dengan model tantangan dan keterampilan?",
+        "options": [
+          "Level awal dibuat lebih sulit agar pemain lebih terlatih",
+          "Jumlah level ditambah dengan musuh setara level 40",
+          "Hadiah tiap level diperbesar agar pemain tetap tertarik",
+          "Musuh dibuat makin kuat seiring kemampuan karakter"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemain bosan karena kemampuan karakternya melampaui tantangan, jadi kesulitan musuh perlu ikut tumbuh. Hadiah yang lebih besar tidak mengubah ketimpangan itu, sedangkan level awal yang terlalu sulit bisa membuat pemain cemas dan berhenti.",
+        "evidence_quote": "Tingkatkan kesulitan musuh seiring dengan bertambahnya senjata/kemampuan karakter pemain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang petugas memasukkan data yang sangat ia kuasai, dan ia mengantuk. Langkah mana yang mendekatkannya ke flow?",
+        "options": [
+          "Menargetkan selesai dalam separuh waktu biasanya",
+          "Meminta seorang mentor mendampingi pekerjaannya",
+          "Memecah pekerjaan itu menjadi langkah yang lebih kecil",
+          "Mengejar asal selesai dan melepas tuntutan kesempurnaan"
+        ],
+        "answer_index": 0,
+        "explanation": "Kebosanan muncul saat tantangan terlalu rendah, jadi tantangannya perlu ditambah, misalnya dengan kendala waktu. Tiga langkah lainnya adalah jalan keluar dari kecemasan, ketika tantangan terlalu tinggi.",
+        "evidence_quote": "coba selesaikan dalam waktu separuh dari biasanya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa kewalahan menulis skripsi, lalu memutuskan menyelesaikan draf kasar dulu tanpa menuntut tiap kalimat bagus. Strategi keluar dari kecemasan mana yang ia pakai?",
+        "options": [
+          "Meningkatkan resource",
+          "Dekomposisi tugas",
+          "Menurunkan ekspektasi",
+          "Menambahkan kendala"
+        ],
+        "answer_index": 2,
+        "explanation": "Ia mengejar selesai (done) dan melepas tuntutan sempurna (perfect). Dekomposisi akan tampak kalau ia membagi skripsinya menjadi langkah-langkah kecil, padahal yang ia ubah adalah standar hasilnya.",
+        "evidence_quote": "Kejar penyelesaian (*done*) dan lepaskan tuntutan kesempurnaan (*perfect*).",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah menaklukkan lagu-lagu sulit, seorang gitaris kembali memainkan lagu pertamanya yang sederhana. Apa yang diperkirakan model ini?",
+        "options": [
+          "Kecemasannya muncul karena lagu itu sudah lama ditinggalkan",
+          "Kepuasannya tidak lagi sebesar dulu",
+          "Flow-nya makin dalam karena keterampilannya jauh lebih tinggi",
+          "Kepuasannya kembali seperti saat pertama belajar"
+        ],
+        "answer_index": 1,
+        "explanation": "Gerakan dalam grafik ini berbentuk spiral ke atas, sehingga tantangan rendah tidak lagi memberi kepuasan yang sama. Keterampilan tinggi saja tidak memperdalam flow kalau tantangannya tertinggal.",
+        "evidence_quote": "kamu tidak akan pernah kembali ke level tantangan yang rendah dengan kepuasan yang sama",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_flow-dan-peningkatan-produktivitas.html": [
+      {
+        "question": "Seorang manajer ingin timnya lebih produktif, lalu menambah jam kerja dua jam sehari. Temuan penelitian mana yang paling meragukan rencananya?",
+        "options": [
+          "Keadaan mental saat bekerja lebih menentukan daripada lamanya",
+          "Keahlian yang dimiliki tim lebih menentukan daripada lamanya",
+          "Banyaknya tugas per jam lebih menentukan daripada lamanya",
+          "Kerasnya usaha tiap orang lebih menentukan daripada lamanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Penelitian yang dikutip menunjukkan kualitas kondisi mental saat bekerja lebih menentukan daripada jumlah jam. Bekerja lebih keras atau lebih lama adalah anggapan umum yang dikoreksi oleh temuan itu.",
+        "evidence_quote": "*kualitas* kondisi mental saat bekerja jauh lebih menentukan daripada jumlah jam yang dihabiskan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"McKinsey mengukur hasil kerja karyawan dan menemukan flow membuat mereka 500% lebih produktif.\" Apa yang perlu diluruskan?",
+        "options": [
+          "Angka itu pengakuan para eksekutif puncak tentang diri mereka sendiri",
+          "Angka itu selisih hasil kerja eksekutif puncak dan karyawan biasa",
+          "Angka itu penilaian eksekutif puncak terhadap karyawan yang sedang flow",
+          "Angka itu catatan jam kerja eksekutif puncak selama sepuluh tahun"
+        ],
+        "answer_index": 0,
+        "explanation": "Riset itu berlangsung sepuluh tahun pada para eksekutif puncak, dan merekalah yang mengaku 500% lebih produktif saat flow. Karena berupa pengakuan, angka itu berbeda dengan hasil kerja yang diukur langsung.",
+        "evidence_quote": "terhadap para eksekutif puncak, ditemukan bahwa mereka yang berada dalam kondisi flow mengaku **500% lebih produktif**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pakai penyederhanaan ini: produktivitas dalam flow = 5 × produktivitas normal. Hari ini kamu bekerja 1 jam dalam flow dan 3 jam dalam kondisi biasa. Setara berapa jam kerja biasa?",
+        "options": [
+          "16 jam",
+          "8 jam",
+          "5 jam",
+          "20 jam"
+        ],
+        "answer_index": 1,
+        "explanation": "Satu jam flow setara 5 jam biasa, lalu ditambah 3 jam biasa sehingga menjadi 8 jam. Jawaban 20 jam muncul kalau keempat jam itu dianggap flow semua.",
+        "evidence_quote": "jika kamu bisa masuk ke kondisi flow selama dua jam setiap hari Senin, kamu secara teknis telah menyelesaikan beban kerja setara satu hari penuh (10 jam)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat flow, keraguan diri dan kekhawatiran kecil mereda. Bagaimana hal itu bisa membuat pekerjaan lebih cepat selesai?",
+        "options": [
+          "Korteks prefrontal bekerja lebih aktif sehingga tugas cepat terurai",
+          "Standar hasil ikut turun sehingga tugas lebih cepat dianggap selesai",
+          "Tenaga pikiran yang tadinya tersita kini tersedia untuk tugas",
+          "Otak menambah cadangan tenaga baru yang khusus dipakai untuk tugas"
+        ],
+        "answer_index": 2,
+        "explanation": "Gesekan mental memakan sumber daya yang seharusnya dipakai bekerja. Begitu gesekan itu hilang, sumber daya yang sama bisa diarahkan ke tugas. Aktivitas korteks prefrontal sendiri digambarkan menurun sementara.",
+        "evidence_quote": "Flow menghilangkan hambatan internal, sehingga lebih banyak sumber daya mental dapat difokuskan pada penyelesaian tugas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah dua jam bekerja intens dalam flow, seseorang masih merasa segar. Ia langsung menjadwalkan tugas berat berikutnya tanpa jeda. Apa yang belum ia perhitungkan?",
+        "options": [
+          "Tugas berat perlu didahului tugas ringan sebagai pemanasan",
+          "Rasa segar selama flow menandakan tugasnya terlalu mudah",
+          "Rasa lelahnya bisa baru muncul setelah flow berakhir",
+          "Flow kedua dalam sehari lebih lama terbentuk"
+        ],
+        "answer_index": 2,
+        "explanation": "Kerja intens dalam flow terasa tanpa usaha, dan ini dijelaskan lewat pelepasan dopamin serta norepinefrin. Lelahnya baru terasa setelah keluar dari flow, jadi rasa segar di akhir sesi belum bisa dijadikan ukuran sisa tenaga.",
+        "evidence_quote": "Kamu baru merasakan lelah setelah keluar dari kondisi tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penulis lagu tiba-tiba memadukan irama mesin jahit dengan cerita rakyat, lalu lahirlah lagu baru. Ciri pikiran dalam flow mana yang paling menjelaskan lahirnya ide itu?",
+        "options": [
+          "Jalur pikir yang sudah biasa ditempuh lebih cepat",
+          "Perhatian tertuju penuh pada satu gagasan saja",
+          "Waktu terasa berlalu lebih cepat daripada biasanya",
+          "Sekat antara gagasan yang berlainan mengabur"
+        ],
+        "answer_index": 3,
+        "explanation": "Sintesis kreatif muncul karena batas antara ide yang berbeda menjadi kabur, sehingga hal yang jauh bisa bertemu. Menempuh jalur pikir yang sudah biasa adalah ciri pemikiran linier dalam kondisi mental biasa.",
+        "evidence_quote": "dalam flow, batas-batas antara ide-ide yang berbeda menjadi kabur",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ilustrator sering membuang sketsa anehnya karena membayangkan komentar orang. Kalau ia masuk ke kondisi flow, perubahan apa yang paling mungkin terjadi?",
+        "options": [
+          "Ia makin peka pada selera orang, dan sketsanya jadi lebih disukai",
+          "Kritik pada diri tetap tajam, dan sketsa aneh itu selesai lebih cepat",
+          "Ia makin yakin pada kebiasaan lamanya, dan gayanya jadi lebih rapi",
+          "Takut dinilai mereda, dan ia berani melanjutkan sketsa aneh itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam flow, ego dan rasa takut dinilai menghilang sehingga orang lebih berani mengambil risiko kreatif. Keaslian karya datang dari keberanian itu, sedangkan kritik diri yang tinggi adalah ciri kondisi mental biasa.",
+        "evidence_quote": "kamu lebih berani mengambil risiko kreatif yang menghasilkan karya orisinal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Catatan harian mana yang paling menggambarkan kerja dalam kondisi mental biasa?",
+        "options": [
+          "Mataku hanya pada naskah, dan jalan ceritanya muncul begitu saja",
+          "Sejam terasa lama, dan aku terus menimbang apakah tulisanku bagus",
+          "Sore datang tanpa terasa, dan aku lupa menilai apakah tulisanku bagus",
+          "Kalimat berikutnya langsung terasa, dan aku lupa ada orang di sekitarku"
+        ],
+        "answer_index": 1,
+        "explanation": "Waktu yang terasa lambat dan kebiasaan mengkritik diri menandai kondisi biasa. Tiga catatan lain memuat ciri flow, yaitu waktu yang cepat berlalu, kesadaran diri yang hilang, dan keputusan yang intuitif.",
+        "evidence_quote": "| **Kesadaran Diri** | Tinggi (Sering mengkritik diri sendiri) | Hilang (Melebur dengan tugas) |",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang karyawan memaksa diri bekerja lebih keras saat pikirannya penuh keraguan. Kalau ia diibaratkan mobil yang rem tangannya setengah tertarik, apa yang akan ia alami?",
+        "options": [
+          "Kemajuannya pesat setelah gasnya diinjak lebih dalam",
+          "Tenaga pikirannya cepat habis dan kemajuannya sedikit",
+          "Tenaga pikirannya cepat habis, tetapi kemajuannya pesat",
+          "Tenaga pikirannya awet karena kemajuannya pelan"
+        ],
+        "answer_index": 1,
+        "explanation": "Menginjak gas saat rem masih tertarik membuat mobil bergetar dan melaju lambat, sementara bahan bakarnya boros. Laju yang pelan di sini datang dari hambatan, jadi tidak berarti tenaganya hemat.",
+        "evidence_quote": "hanya melaju lambat. Bahan bakar (energi mental) habis dengan cepat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama dua jam bekerja, ponsel temanmu berbunyi tiap 10 menit dan setiap kali ia melirik sebentar. Apa yang paling mungkin terjadi pada flow-nya?",
+        "options": [
+          "Terbentuk di sekitar menit ke-20, lalu bertahan sampai akhir",
+          "Terbentuk lebih cepat, sebab ada selingan yang teratur",
+          "Sulit terbentuk, sebab jeda antarbunyi terlalu pendek",
+          "Tetap terbentuk, sebab satu lirikan hanya beberapa detik"
+        ],
+        "answer_index": 2,
+        "explanation": "Flow rata-rata perlu 15-20 menit untuk terbentuk, sedangkan ia terputus tiap 10 menit. Lirikan yang singkat pun berpengaruh, karena satu detik gangguan disebut cukup untuk menghancurkannya.",
+        "evidence_quote": "Flow membutuhkan waktu rata-rata 15-20 menit untuk terbentuk, tetapi hanya butuh 1 detik gangguan untuk menghancurkannya.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/08_penghambat-utama-kondisi-flow.html": [
+      {
+        "question": "Kamu melirik pesan masuk selama lima detik, lalu kembali ke laporan. Mengapa kerugiannya lebih besar daripada lima detik itu?",
+        "options": [
+          "Pesan singkat pun membuat pusat emosi mengambil kendali",
+          "Pikiran masih membayar ongkos untuk berpindah tugas",
+          "Laporan yang sudah ditulis perlu diperiksa dari awal lagi",
+          "Otak sempat mengerjakan dua tugas berat secara bersamaan"
+        ],
+        "answer_index": 1,
+        "explanation": "Waktu melihat ponsel hanyalah awal, sedangkan sisanya adalah switching cost, yaitu biaya peralihan kognitif. Otak tidak dirancang memproses dua tugas berat bersamaan, jadi yang terjadi adalah perpindahan yang cepat.",
+        "evidence_quote": "Sisanya ada pada **Switching Cost** (biaya peralihan kognitif).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gloria Mark menyebut pekerjaan yang terputus rata-rata baru dilanjutkan 23 menit 15 detik kemudian. Apa yang biasanya mengisi jeda itu?",
+        "options": [
+          "Usaha memusatkan pikiran lagi pada tugas semula",
+          "Gangguan yang sama, yang berlangsung selama itu",
+          "Istirahat pendek sebelum tugas semula dibuka lagi",
+          "Beberapa tugas lain yang dikerjakan lebih dulu"
+        ],
+        "answer_index": 3,
+        "explanation": "Sebelum kembali, orang biasanya mengerjakan sekitar dua tugas lain lebih dulu. Jadi angka 23 menit itu menghitung kapan pekerjaan dilanjutkan, dan tidak sama dengan lamanya otak memulihkan fokus.",
+        "evidence_quote": "biasanya setelah sekitar dua tugas lain dikerjakan lebih dulu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Secara konseptual, peluang masuk flow digambarkan berbanding terbalik dengan jumlah gangguan. Jika gangguanmu berkurang dari 12 menjadi 4 kali per jam, apa yang terjadi pada peluang itu dalam gambaran ini?",
+        "options": [
+          "Naik menjadi delapan kali semula",
+          "Naik menjadi tiga kali semula",
+          "Turun menjadi sepertiga semula",
+          "Tetap, sebab gangguan masih ada"
+        ],
+        "answer_index": 1,
+        "explanation": "Berbanding terbalik artinya gangguan yang menyusut jadi sepertiga membuat peluangnya tiga kali lipat. Angka delapan berasal dari selisih 12 dan 4, padahal yang dipakai adalah perbandingannya.",
+        "evidence_quote": "semakin kecil peluang kamu untuk \"hanyut\" dalam pekerjaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Otak yang berpindah tugas diibaratkan CPU yang harus menyimpan dan memuat konteks. Jadwal mana yang paling sedikit memuat ulang konteks?",
+        "options": [
+          "Menulis sambil membalas tiap pesan begitu masuk",
+          "Menulis dan membalas pesan bergantian tiap 15 menit",
+          "Menulis dua jam, lalu membalas semua pesan sekaligus",
+          "Menulis satu jam, membalas pesan, lalu menulis lagi"
+        ],
+        "answer_index": 2,
+        "explanation": "Jadwal menulis lalu membalas pesan hanya berpindah satu kali. Bergantian tiap 15 menit memang terasa rapi, tetapi konteks tulisan dan pesan harus dimuat berulang kali, dan setiap kalinya menghabiskan energi serta waktu.",
+        "evidence_quote": "Kalau kamu hanya menulis kode dalam satu sesi, konteksnya cukup dimuat sekali.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu baru menutup email berisi keluhan, lalu mulai menyusun anggaran. Tidak ada notifikasi baru, tetapi keluhan tadi masih menempel di pikiran. Istilah mana yang tepat?",
+        "options": [
+          "Orienting response",
+          "Amygdala hijack",
+          "Attention residue",
+          "Cognitive friction"
+        ],
+        "answer_index": 2,
+        "explanation": "Attention residue adalah sisa perhatian yang tertinggal pada tugas sebelumnya. Orienting response menggambarkan perhatian yang tertarik ke stimulus baru, padahal di sini tidak ada notifikasi yang masuk.",
+        "evidence_quote": "ada sisa perhatian (**Attention Residue**) yang tertinggal di tugas sebelumnya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Menjelang tenggat yang mustahil dikejar, seorang pegawai hanya terpaku di depan layar dan tidak sanggup memulai apa pun. Apa yang digambarkan terjadi di otaknya?",
+        "options": [
+          "Pusat emosi memegang kendali, dan pusat logika kurang aktif",
+          "Pusat emosi dan pusat logika sama-sama bekerja lebih aktif",
+          "Pusat emosi dan pusat logika sama-sama kurang aktif",
+          "Pusat logika memegang kendali, dan pusat emosi kurang aktif"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam penjelasan ini, saat stres tinggi amigdala sebagai pusat emosi mengambil alih, sedangkan korteks prefrontal sebagai pusat logika dan fokus menjadi kurang aktif. Tumpukan tugas yang terasa terlalu berat juga dapat memicu mode freeze.",
+        "evidence_quote": "**Amigdala** (pusat emosi) mengambil alih kendali otak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Meja kerja temanmu penuh barang. \"Aku tidak pernah memikirkannya, jadi tidak ada pengaruhnya,\" katanya. Tanggapan mana yang sesuai dengan penjelasan tentang kekacauan visual?",
+        "options": [
+          "Pikirannya terbebani hanya saat ia mencari barang di sana",
+          "Pikirannya bisa terbebani walaupun ia tidak menyadarinya",
+          "Pengaruhnya muncul kalau barang itu memicu ingatan tertentu",
+          "Pengaruhnya memudar kalau ia sudah terbiasa melihatnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kekacauan visual dapat menambah beban kognitif secara tidak sadar, jadi tidak memikirkannya belum berarti bebas dari pengaruhnya. Beban itu tidak digambarkan menunggu saat kamu mencari barang.",
+        "evidence_quote": "Meja yang berantakan dapat memberikan beban kognitif tambahan secara tidak sadar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di ruang sunyi tanpa ponsel, seorang mahasiswa yang cakap dan tidak tertekan berniat \"mengerjakan skripsi\". Pikirannya terus melantur dan ia sering terhenti di tengah jalan. Penghambat mana yang paling mungkin bekerja?",
+        "options": [
+          "Ruang kerjanya terlalu miskin rangsangan",
+          "Perhatiannya terbagi ke beberapa tugas",
+          "Hasil akhir sesinya tidak ia tentukan",
+          "Tugasnya jauh melampaui kemampuannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Niat \"mengerjakan skripsi\" tidak menyebut hasil yang diinginkan, sehingga otak terus bertanya langkah selanjutnya dan pikiran cenderung melantur. Kemampuannya memadai dan tidak ada tugas lain yang menyela.",
+        "evidence_quote": "Tanpa struktur yang jelas, pikiran akan cenderung melantur (*mind-wandering*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang editor bekerja di kantor terbuka. Ponselnya sudah dalam mode pesawat dan ia mengerjakan satu naskah saja, tetapi rekannya berkali-kali mampir untuk bertanya. Langkah mana yang paling tepat sasaran?",
+        "options": [
+          "Memecah naskahnya menjadi bagian yang lebih kecil",
+          "Memasang aplikasi pemblokir gangguan di laptopnya",
+          "Melatih pernapasan sebelum membuka naskahnya",
+          "Memakai headphone sebagai tanda sedang tak bisa disela"
+        ],
+        "answer_index": 3,
+        "explanation": "Masalahnya adalah interupsi sosial, dan jawabannya batasan fisik yang terbaca oleh orang lain. Aplikasi pemblokir menangani gangguan digital, sedangkan memecah tugas dan latihan napas ditujukan untuk stres tinggi.",
+        "evidence_quote": "Mengatur batasan fisik (misalnya: memakai headphone sebagai tanda jangan diganggu).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gangguan yang memutus flow diibaratkan paku di lintasan balap. Temanmu terus gagal fokus di meja kerjanya. Saran mana yang paling sesuai dengan perumpamaan itu?",
+        "options": [
+          "Kurangi dulu sumber gangguan di sekitarmu",
+          "Perkuat dulu tekadmu sampai gangguan tak terasa",
+          "Biasakan dirimu bekerja di tengah gangguan",
+          "Percepat kerjamu supaya gangguan tak sempat masuk"
+        ],
+        "answer_index": 0,
+        "explanation": "Membersihkan paku di lintasan lebih andal daripada mengandalkan kekuatan kehendak semata. Kalau hanya tekad yang ditambah, pakunya masih ada di jalan.",
+        "evidence_quote": "Menyingkirkan rintangan adalah strategi yang jauh lebih andal daripada mengandalkan kekuatan kehendak semata",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_teknik-praktis-memasuki-state-of-flow.html": [
+      {
+        "question": "Kamu ingin memakai musik sebagai isyarat yang memberi tahu otak bahwa waktunya flow. Cara mana yang paling membangun isyarat itu?",
+        "options": [
+          "Satu daftar putar favorit yang menemani semua kegiatan harian",
+          "Satu daftar putar yang dipilih menurut suasana hati tiap sesi",
+          "Satu daftar putar yang diputar khusus saat kerja mendalam",
+          "Satu daftar putar baru tiap sesi supaya otak tetap tertarik"
+        ],
+        "answer_index": 2,
+        "explanation": "Sauh bekerja lewat asosiasi, jadi musiknya perlu terikat hanya dengan kerja mendalam. Musik favorit yang diputar sepanjang hari ikut terhubung dengan banyak kegiatan lain.",
+        "evidence_quote": "jenis musik tertentu yang hanya kamu dengarkan saat bekerja mendalam",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ritual sebelum bekerja disamakan dengan pemanasan atlet sebelum bertanding. Dalam perbandingan ini, apa fungsi utama ritual itu?",
+        "options": [
+          "Mengisi tenaga supaya fokus bertahan lama",
+          "Melatih keterampilan yang dipakai dalam tugas",
+          "Memeriksa apakah hari itu kamu siap bekerja",
+          "Memudahkan peralihan ke kondisi fokus"
+        ],
+        "answer_index": 3,
+        "explanation": "Seperti pemanasan, ritual memberi tahu otak bahwa kerja akan segera dimulai dan menurunkan hambatan masuk. Kemampuan bertahan fokus lebih lama dibangun dengan cara lain, yaitu latihan rutin.",
+        "evidence_quote": "Ritual ini membantu menurunkan hambatan masuk (*barrier to entry*) ke kondisi fokus.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang akan menulis naskah selama satu sesi. Rumusan mana yang paling memenuhi syarat sebagai micro-goal?",
+        "options": [
+          "Menulis lanjutan subbab kedua sebelum makan siang",
+          "Menulis tiga contoh kasus untuk subbab kedua",
+          "Menulis naskah selama 60 menit tanpa berhenti",
+          "Menulis bagian naskah yang paling mendesak hari ini"
+        ],
+        "answer_index": 1,
+        "explanation": "Micro-goal menyebut satu hasil akhir yang sangat spesifik, sehingga kamu tahu persis kapan sesi itu berhasil. Target 60 menit memang terukur, tetapi yang ditetapkan adalah lamanya kerja, sedangkan hasilnya masih kabur.",
+        "evidence_quote": "Tuliskan satu hasil akhir yang sangat spesifik untuk sesi ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu berjanji mengerjakan laporan selama 5 menit saja dan boleh berhenti sesudahnya. Kesulitan mana yang terutama diatasi oleh cara ini?",
+        "options": [
+          "Beratnya mengambil langkah awal",
+          "Sulitnya isi tugas yang dihadapi",
+          "Banyaknya gangguan di sekitarmu",
+          "Lelahnya otak setelah lama fokus"
+        ],
+        "answer_index": 0,
+        "explanation": "Aturan 5 menit mengecilkan hambatan inisiasi, dan begitu momentum terbentuk otak cenderung ingin melanjutkan. Kesulitan tugas diatur dengan cara lain, yaitu mencari tantangan yang sedikit di atas kemampuan.",
+        "evidence_quote": "Karena *Flow* sering kali muncul segera setelah kita melampaui hambatan inisiasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang koki rumahan bosan menggoreng telur dan cemas saat menyiapkan jamuan sepuluh hidangan. Tugas mana yang paling dekat dengan zona Goldilocks baginya?",
+        "options": [
+          "Hidangan dengan teknik yang semuanya sudah lancar ia kuasai",
+          "Hidangan dengan teknik yang sedikit lebih sulit dari biasanya",
+          "Telur goreng dengan jumlah dua kali lebih banyak dari biasanya",
+          "Jamuan sepuluh hidangan dengan waktu yang sedikit lebih longgar"
+        ],
+        "answer_index": 1,
+        "explanation": "Zona Goldilocks ada sedikit di atas kemampuan saat ini, tempat ia tertantang dan masih memegang kendali. Menggoreng telur lebih banyak tetap terlalu mudah, sedangkan sepuluh hidangan masih jauh di atas kemampuannya.",
+        "evidence_quote": "Carilah tugas yang sedikit di atas kemampuan kamu saat ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat meditasi napas 10 menit, pikiran seseorang melantur belasan kali dan ia merasa gagal. Penilaian mana yang paling tepat?",
+        "options": [
+          "Ia perlu mengosongkan pikiran dulu, baru memperhatikan napas",
+          "Ia perlu memilih objek yang lebih menarik daripada napas",
+          "Ia perlu membawa perhatian ke napas lagi, dan itulah latihannya",
+          "Ia perlu memendekkan sesinya sampai pikirannya tidak melantur"
+        ],
+        "answer_index": 2,
+        "explanation": "Pikiran pasti melantur, dan intinya adalah menangkap perhatian yang lepas lalu membawanya kembali dengan lembut. Pikiran yang kosong tidak diminta oleh latihan ini.",
+        "evidence_quote": "Ini adalah latihan \"menangkap\" perhatian yang terdistraksi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tengah sesi menulis, kamu teringat harus membalas undangan. Tindakan mana yang paling menjaga sesi itu?",
+        "options": [
+          "Membalasnya saat itu juga supaya tidak terus terpikir",
+          "Mengambil ponsel untuk memasang pengingat, lalu menulis lagi",
+          "Mencatatnya di kertas di samping meja, lalu menulis lagi",
+          "Mengingat-ingatnya sampai sesi menulis selesai"
+        ],
+        "answer_index": 2,
+        "explanation": "Distraction list menampung ide yang muncul tanpa membuatmu meninggalkan tugas. Membalas saat itu juga memang cepat beres, tetapi sesi terputus, dan ponsel sebaiknya berada di ruangan lain.",
+        "evidence_quote": "Tulis ide tersebut di selembar kertas \"Distraction List\" di samping kamu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum belajar, seorang pelajar sudah minum, menaruh ponsel di kamar lain, dan menetapkan satu soal yang agak menantang sebagai target sejam ke depan. Butir persiapan flow mana yang belum ia lakukan?",
+        "options": [
+          "Kejelasan",
+          "Sauh",
+          "Tantangan",
+          "Digital"
+        ],
+        "answer_index": 1,
+        "explanation": "Sauh berarti ritual pembuka seperti musik atau pernapasan, dan itu belum ia jalankan. Ponsel di kamar lain memenuhi butir digital, sedangkan satu soal yang agak menantang untuk sejam memenuhi tantangan dan kejelasan.",
+        "evidence_quote": "**Sauh:** Apakah ritual pembuka (musik/pernapasan) sudah dilakukan?",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pemula hanya sanggup fokus sekitar 15 menit setiap mencoba masuk ke flow. Kesimpulan mana yang paling tepat?",
+        "options": [
+          "Ritmenya memang 15 menit, jadi kerjanya cukup dibagi pendek",
+          "Lama fokusnya mengikuti minat, jadi ia perlu tugas lain",
+          "Fokusnya baru terlatih kalau sesi awalnya mencapai 90 menit",
+          "Jendela fokusnya bisa melebar kalau ia rutin berlatih"
+        ],
+        "answer_index": 3,
+        "explanation": "Flow adalah keterampilan yang terbentuk lewat latihan, sehingga jendela fokus bisa melebar seiring waktu. Bertahan 15 menit termasuk wajar di awal, jadi belum bisa dibaca sebagai ritme tetap atau kegagalan.",
+        "evidence_quote": "Dengan latihan rutin, \"jendela\" fokus kamu akan melebar secara alami.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Makan siang tanpa ponsel dianjurkan sebagai salah satu latihan mental harian. Bagaimana kebiasaan ini membantu fokus saat bekerja?",
+        "options": [
+          "Makan tanpa ponsel membiasakan diri mengerjakan satu hal saja",
+          "Makan tanpa ponsel memicu flow yang terbawa ke jam kerja",
+          "Makan tanpa ponsel memperpendek istirahat sehingga jam kerja bertambah",
+          "Makan tanpa ponsel mengurangi lelah mata akibat layar"
+        ],
+        "answer_index": 0,
+        "explanation": "Makan sambil hanya makan adalah latihan single-tasking, dan yang dilatih adalah otot fokus. Fokus yang tajam sulit diharapkan kalau sepanjang hari perhatian dibiarkan terpecah.",
+        "evidence_quote": "Berlatihlah melakukan satu hal pada satu waktu, bahkan untuk hal sepele seperti makan atau berjalan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_flow-dalam-konteks-tim-dan-organisasi.html": [
+      {
+        "question": "Keadaan tim mana yang paling menunjukkan group flow?",
+        "options": [
+          "Semua anggota larut secara bergiliran pada hari yang berbeda",
+          "Semua anggota larut dalam tugas masing-masing di satu ruangan",
+          "Satu anggota larut dan yang lain mengikuti semua arahannya",
+          "Semua anggota larut bersama dan saling menyahut seketika"
+        ],
+        "answer_index": 3,
+        "explanation": "Group flow adalah pengalaman kolektif, ketika seluruh anggota berada di zona yang sama pada saat bersamaan. Beberapa orang yang tenggelam dalam tugas sendiri-sendiri masih mengalami flow secara individual.",
+        "evidence_quote": "pengalaman kolektif saat seluruh anggota tim berada dalam \"zona\" yang sama secara bersamaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tim dayung dipakai untuk menggambarkan group flow, sedangkan tarik tambang untuk kerja tim jenis lain. Kegiatan mana yang lebih mirip tarik tambang?",
+        "options": [
+          "Bernyanyi bersama: satu suara terlambat, iramanya langsung kacau",
+          "Memindahkan kursi: satu orang berhenti, yang lain mengangkut lebih banyak",
+          "Mengangkat kaca lebar: satu orang salah langkah, kacanya langsung miring",
+          "Bermain drama: satu orang lupa giliran, adegannya langsung terhenti"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada tarik tambang, kekurangan satu orang bisa ditutup dengan tenaga orang lain. Pada tiga kegiatan lain, satu orang yang kehilangan ritme langsung mengganggu semuanya, seperti perahu dayung.",
+        "evidence_quote": "Jika satu orang berhenti, yang lain bisa menarik lebih keras.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam rapat yang targetnya jelas dan disepakati, satu orang bicara hampir sepanjang waktu, sementara enam orang lain mengangguk. Pemicu group flow mana yang paling kurang?",
+        "options": [
+          "Equal Participation",
+          "Familiarity",
+          "Shared Goals",
+          "Shared Risk"
+        ],
+        "answer_index": 0,
+        "explanation": "Flow jarang terjadi kalau satu orang mendominasi pembicaraan dan yang lain pasif. Shared goals sudah terpenuhi karena targetnya jelas dan disepakati.",
+        "evidence_quote": "Flow jarang terjadi jika satu orang mendominasi pembicaraan sementara yang lain pasif.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang rekan mengusulkan, \"Bagaimana kalau modul ini kita buat versi audionya?\" Tanggapan mana yang mengikuti aturan \"Yes, And\"?",
+        "options": [
+          "\"Boleh, silakan kamu kerjakan sendiri sampai selesai.\"",
+          "\"Boleh, dan tiap audionya kita beri ringkasan satu menit.\"",
+          "\"Menarik, nanti kita nilai dulu apakah idenya layak.\"",
+          "\"Menarik, tetapi versi videonya kita bahas lebih dulu.\""
+        ],
+        "answer_index": 1,
+        "explanation": "\"Yes, And\" punya dua langkah, yaitu menerima ide rekan lalu membangunnya lebih lanjut. Menyuruh pengusul bekerja sendiri memang terdengar setuju, tetapi idenya tidak ikut dikembangkan.",
+        "evidence_quote": "Menerima ide rekan lebih dulu, lalu membangunnya lebih lanjut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer menetapkan sasaran mingguan yang jelas, lalu mengatur tiap langkah anggotanya. Perubahan mana yang paling menumbuhkan sense of control dalam tim?",
+        "options": [
+          "Langkahnya tetap, dan alasannya dijelaskan lebih rinci",
+          "Sasarannya tetap, dan caranya dipilih oleh anggota tim",
+          "Sasarannya dihapus, dan tiap anggota memilih sasaran sendiri",
+          "Langkahnya tetap, dan tenggatnya dibuat lebih longgar"
+        ],
+        "answer_index": 1,
+        "explanation": "Sense of control berarti anggota punya otonomi atas cara bekerja, sementara tujuannya tetap milik bersama. Kalau tiap orang memilih sasaran sendiri, tujuan bersama malah hilang.",
+        "evidence_quote": "Anggota tim merasa memiliki otonomi atas cara mereka bekerja untuk mencapai tujuan bersama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Notifikasi terus-menerus mengganggu konsentrasi tim, tetapi pesan otomatis bahwa satu tahap sudah selesai dianggap menjaga flow. Apa yang terutama membuat pesan otomatis itu berbeda?",
+        "options": [
+          "Isinya singkat sehingga hanya menyita beberapa detik",
+          "Isinya kabar baik sehingga semangat tim ikut terjaga",
+          "Isinya umpan balik yang ditunggu tim untuk melangkah",
+          "Isinya dari mesin sehingga tidak ada yang perlu dibalas"
+        ],
+        "answer_index": 2,
+        "explanation": "Pesan itu langsung memberi tahu bahwa tugas berhasil dan tahap berikutnya bisa dimulai, jadi tidak ada yang perlu bertanya. Yang menjaga flow adalah umpan baliknya, sedangkan singkatnya pesan tidak disebut sebagai alasan.",
+        "evidence_quote": "Umpan balik instan seperti ini menjaga tim tetap dalam kondisi flow",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Potensi sinergi tim digambarkan sebagai Keahlian × Komunikasi − Gesekan. Sebuah tim sudah ahli dan lancar berkomunikasi, tetapi sinerginya masih rendah. Langkah mana yang paling menyasar masalahnya?",
+        "options": [
+          "Memangkas jalur persetujuan yang panjang",
+          "Merekrut anggota yang lebih berpengalaman",
+          "Mengadakan pelatihan keahlian lanjutan",
+          "Menambah rapat koordinasi mingguan"
+        ],
+        "answer_index": 0,
+        "explanation": "Keahlian dan komunikasi sudah baik, jadi yang perlu dikurangi adalah gesekan. Jalur persetujuan yang panjang termasuk birokrasi, salah satu bentuk gesekan. Pelatihan, perekrutan, dan rapat menyasar keahlian atau komunikasi.",
+        "evidence_quote": "**Gesekan** mencakup birokrasi, politik kantor, dan alat yang tidak memadai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah tim yang cakap, ide segar makin jarang muncul. Setiap kali ada kesalahan, rapatnya membahas siapa penyebabnya. Penjelasan mana yang paling cocok?",
+        "options": [
+          "Umpan balik terlalu sering, dan anggota lelah menanggapinya",
+          "Proyeknya kurang menantang, dan anggota kehilangan gairah",
+          "Anggota terlalu akrab, dan sudut pandang mereka jadi seragam",
+          "Anggota bersikap defensif, dan rasa takut menekan kreativitas"
+        ],
+        "answer_index": 3,
+        "explanation": "Tanpa rasa aman untuk berbuat salah, anggota bersikap defensif. Kondisi itu digambarkan mengaktifkan amygdala, yang dapat menekan fungsi kreatif di prefrontal cortex. Keakraban dan umpan balik yang sering malah termasuk pemicu group flow.",
+        "evidence_quote": "Tanpa rasa aman untuk berbuat salah, anggota tim akan bersikap defensif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tim terdiri dari satu ahli dan empat pemula. Proyek dengan tingkat kesulitan mana yang lebih mungkin memunculkan group flow?",
+        "options": [
+          "Jauh di atas kemampuan gabungan tim",
+          "Sedikit di atas kemampuan si ahli sendiri",
+          "Sedikit di atas kemampuan gabungan tim",
+          "Setara dengan kemampuan para pemula"
+        ],
+        "answer_index": 2,
+        "explanation": "Patokannya adalah keterampilan kolektif, dan tantangannya sedikit melampaui itu. Proyek yang diukur dari si ahli bisa terlalu sulit bagi tim ini dan memicu kepanikan.",
+        "evidence_quote": "tim menghadapi tantangan yang sedikit di atas tingkat keterampilan kolektif mereka saat ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di dapur restoran, kepala koki berkata, \"Meja empat, tanpa kacang.\" Jawaban juru masak mana yang mengikuti closed-loop communication seperti di unit gawat darurat?",
+        "options": [
+          "\"Meja empat tadi pesan makanan apa, Chef?\"",
+          "\"Siap, Chef, segera saya kerjakan sekarang.\"",
+          "\"Meja empat, tanpa kacang, dikonfirmasi.\"",
+          "\"Baik, nanti saya cocokkan dengan pelayan.\""
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam contoh unit gawat darurat, penerima mengulang isi pesan lalu mengonfirmasinya, dengan kalimat singkat dan jelas. Jawaban \"siap\" terdengar sigap, tetapi tidak menunjukkan pesan mana yang diterima.",
+        "evidence_quote": "Dokter menjawab, \"1 mg epinefrin masuk, dikonfirmasi\"",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_sisi-gelap-dan-risiko-kondisi-flow.html": [
+      {
+        "question": "Empat orang sama-sama gemar melukis sampai flow. Siapa yang paling menunjukkan tanda pecandu flow?",
+        "options": [
+          "Yang sekali terlambat makan karena dua jam terasa sebentar",
+          "Yang berkali-kali menunda kewajiban di rumah demi melukis",
+          "Yang tidak membalas pesan teman selama satu sore melukis",
+          "Yang melukis hampir tiap malam setelah pekerjaannya beres"
+        ],
+        "answer_index": 1,
+        "explanation": "Tanda bahayanya adalah tanggung jawab dasar yang mulai diabaikan demi mengejar sensasi itu. Waktu yang terasa singkat atau lapar yang sekali terlewat bisa terjadi dalam flow biasa, walaupun makan dan istirahat tetap perlu dijaga.",
+        "evidence_quote": "Mereka mungkin mulai mengabaikan tanggung jawab dasar hanya untuk mengejar sensasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pesepeda gunung terus berpindah ke jalur yang jauh lebih berbahaya demi merasakan flow yang sama. Risiko flow apa yang tampak di sini?",
+        "options": [
+          "Pergaulannya membuat ia mengejar pengakuan",
+          "Fokusnya membuat ia lupa waktu dan rasa lelah",
+          "Keterampilannya membuat ia meremehkan bahaya",
+          "Tantangan lama tidak lagi cukup merangsangnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Saat tantangan lama tidak lagi memberi stimulasi yang cukup, orang yang mengejar flow mungkin mencari yang lebih berbahaya. Pola ini termasuk risiko adiksi terhadap flow, dan menambah bahaya demi sensasi bisa mengancam keselamatan.",
+        "evidence_quote": "karena tantangan lama tidak lagi memberikan stimulasi yang cukup",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Aku bisa flow saat melakukannya, berarti kegiatan ini baik untukku.\" Di mana letak kelemahan alasan ini?",
+        "options": [
+          "Flow baru menandakan kebaikan kalau kegiatannya menantang",
+          "Flow baru menandakan kebaikan kalau pelakunya bahagia",
+          "Kegiatan yang merugikan pun bisa menimbulkan flow",
+          "Kegiatan yang terlalu mudah pun bisa menimbulkan flow"
+        ],
+        "answer_index": 2,
+        "explanation": "Flow bersifat bebas nilai, sehingga otak tidak membedakan kegiatan yang bermanfaat dan yang merugikan. Bermain mesin slot dan meretas pun bisa menimbulkan flow, jadi kesesuaian kegiatan dengan nilai dan tujuan hidupmu perlu diperiksa tersendiri.",
+        "evidence_quote": "otak tidak membedakan apakah kamu sedang menulis novel yang menginspirasi atau sedang melakukan aktivitas yang merugikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam pembahasan sisi gelap flow, keadaan apa yang dituju oleh rancangan mesin slot di kasino modern?",
+        "options": [
+          "Pemain bosan dan menaikkan taruhannya sendiri",
+          "Pemain hanyut dan lupa menghitung waktu serta uangnya",
+          "Pemain bangga dan yakin keterampilannya menentukan hasil",
+          "Pemain cemas dan ingin segera mengejar kemenangan"
+        ],
+        "answer_index": 1,
+        "explanation": "Mesin slot dirancang agar pemain masuk ke machine zone, bentuk flow yang membuatnya kehilangan kesadaran akan waktu dan uang. Kalau judi terasa sulit dihentikan, bicarakan dengan tenaga profesional.",
+        "evidence_quote": "agar pemain masuk ke dalam kondisi \"machine zone\" (sebuah bentuk flow yang menghipnotis)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peretas bisa berjam-jam berada dalam flow saat membobol sistem keamanan. Apa dampak keadaan itu pada pertimbangannya soal hukum dan etika?",
+        "options": [
+          "Pertimbangan itu tersisih selama fokusnya setajam itu",
+          "Pertimbangan itu muncul di awal, lalu ia anggap selesai",
+          "Pertimbangan itu menajam karena pikirannya lebih jernih",
+          "Pertimbangan itu tetap ada, tetapi kalah oleh rasa bangga"
+        ],
+        "answer_index": 0,
+        "explanation": "Fokus tajam dan hilangnya kesadaran diri membuat pelaku tidak mempertimbangkan akibat etis atau hukum. Audit etika dan nilai termasuk langkah yang disarankan untuk mencegah sisi gelap flow.",
+        "evidence_quote": "Fokus yang tajam dan hilangnya kesadaran diri membuat mereka tidak mempertimbangkan konsekuensi etis atau hukum",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang programmer berkata, \"Aku tidak butuh alarm. Kalau lapar atau capek, aku pasti berhenti.\" Mengapa rencana ini rapuh saat ia flow?",
+        "options": [
+          "Ia lebih cepat lapar dan lelah karena bekerja keras",
+          "Ia akan terlalu sering berhenti tiap tubuhnya memberi sinyal",
+          "Ia mudah melewatkan sinyal tubuh dan jalannya waktu",
+          "Ia sulit memulai lagi setelah berhenti tanpa jadwal"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang yang sedang flow sering mengabaikan lapar, haus, dan lelah, sementara waktu terasa terdistorsi. Pengingat dari luar membantunya berhenti untuk makan dan beristirahat.",
+        "evidence_quote": "Karena flow mendistorsi waktu, kamu butuh intervensi luar untuk mengingatkan kamu makan atau beristirahat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keberlanjutan digambarkan sebagai S = F × R / C, dengan F intensitas flow, R pemulihan, dan C beban. Bulan ini F naik dua kali lipat, R turun jadi seperempat, dan C tetap. Apa yang terjadi pada S?",
+        "options": [
+          "Tetap seperti semula",
+          "Turun menjadi seperdelapan",
+          "Turun menjadi separuh",
+          "Naik menjadi dua kali lipat"
+        ],
+        "answer_index": 2,
+        "explanation": "Dua kali lipat dikalikan seperempat menghasilkan setengah, jadi S turun separuh. Flow yang lebih intens tidak menutup pemulihan yang buruk, dan S makin merosot kalau pemulihan mendekati nol.",
+        "evidence_quote": "(keberlanjutan) juga akan merosot, tidak peduli seberapa tinggi intensitas flow kamu.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang atasan berkata, \"Tim ini mencintai pekerjaannya dan hasilnya bagus, jadi lembur berbulan-bulan aman.\" Bantahan mana yang paling sesuai dengan kisah crunch di industri kreatif?",
+        "options": [
+          "Hasil bagus saat ini belum memperlihatkan akibat kurangnya pemulihan",
+          "Hasil bagus itu datang dari keahlian, jadi lembur tidak banyak menambah",
+          "Kecintaan pada pekerjaan akan pudar kalau upah lemburnya tidak sepadan",
+          "Lembur bersama yang terlalu lama memicu perselisihan di dalam tim"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam kisah crunch, hasil kerja tinggi dalam jangka pendek, lalu desainer yang mencintai pekerjaannya mengalami depresi dan penurunan kreativitas. Keluhan depresi perlu dibicarakan dengan tenaga profesional.",
+        "evidence_quote": "Meskipun output-nya tinggi dalam jangka pendek, desainer tersebut akhirnya mengalami depresi dan penurunan kreativitas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang perakit robot kesal tiap kali keluarganya mengajak bicara saat ia flow, dan hubungan mereka mulai renggang. Langkah mana yang paling menjawab masalah ini?",
+        "options": [
+          "Memasang alarm supaya ia ingat makan dan beristirahat",
+          "Mengobrol dengan keluarga sambil tetap merakit robotnya",
+          "Menggeser waktu merakit ke jam tidur supaya tidak disela",
+          "Menetapkan waktu keluarga yang bebas dari kegiatan merakit"
+        ],
+        "answer_index": 3,
+        "explanation": "Sosialisasi terjadwal melindungi hubungan karena waktunya tidak boleh diganggu kegiatan flow. Memakai jam tidur memang menghindari gangguan, tetapi waktu tidur tidak boleh dicuri untuk memperpanjang flow karena tubuh perlu pulih.",
+        "evidence_quote": "Jadwalkan waktu khusus untuk interaksi sosial yang tidak boleh diganggu oleh kegiatan flow tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin melakukan check-in kesadaran di tengah kegiatan yang membuatmu flow. Pertanyaan mana yang paling sesuai dengan tujuannya?",
+        "options": [
+          "\"Berapa banyak hasil yang sudah kudapat hari ini?\"",
+          "\"Tantangan apa yang bisa kunaikkan setelah ini?\"",
+          "\"Apa yang membuatku bisa bertahan lebih lama?\"",
+          "\"Kalau mau berhenti sekarang, apakah aku bisa?\""
+        ],
+        "answer_index": 3,
+        "explanation": "Check-in memeriksa siapa yang memegang kendali, kamu atau kegiatan itu. Menghitung hasil terasa seperti evaluasi, tetapi hasil yang banyak tidak menunjukkan apakah kamu masih memegang kendali.",
+        "evidence_quote": "Apakah saya masih mengendalikan aktivitas ini, atau aktivitas ini yang mengendalikan saya?",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_masa-depan-riset-state-of-flow.html": [
+      {
+        "question": "Arah riset flow digambarkan bergeser menuju era \"Flow on Demand\". Judul penelitian mana yang paling mewakili arah baru itu?",
+        "options": [
+          "Cara memunculkan flow dalam sesi latihan singkat",
+          "Perbedaan flow dan rasa senang pada mahasiswa",
+          "Riwayat pemakaian istilah flow dalam psikologi",
+          "Ciri pengalaman flow menurut para pemain catur"
+        ],
+        "answer_index": 0,
+        "explanation": "Pertanyaannya bergeser dari apa itu flow ke bagaimana flow bisa dipicu dan dirancang. Menggali ciri, perbedaan, atau riwayat istilah masih menjawab pertanyaan yang pertama.",
+        "evidence_quote": "Pertanyaan riset masa depan bergeser dari \"Apa itu *flow*?\" ke",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Neurofeedback dan tDCS sama-sama dikembangkan untuk membantu orang masuk ke flow. Apa perbedaan cara kerjanya?",
+        "options": [
+          "Neurofeedback membaca otak lalu memberi isyarat, tDCS merangsang otak",
+          "Neurofeedback mengatur lampu ruangan, tDCS mengatur musik ruangan",
+          "Neurofeedback merangsang otak, tDCS membaca otak lalu memberi isyarat",
+          "Neurofeedback membaca detak jantung, tDCS membaca gelombang otak"
+        ],
+        "answer_index": 0,
+        "explanation": "Neurofeedback memakai sensor EEG untuk mengenali turunnya fokus, lalu memandu lewat suara atau gambar halus. Kata stimulasi pada tDCS menandakan alat itu memberi rangsangan ke otak.",
+        "evidence_quote": "ia akan memberikan sinyal audio atau visual halus untuk memandu otak kamu kembali",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Riset stimulasi otak seperti tDCS memakai perumpamaan orkestra. Kalau rangsangannya bekerja seperti yang diharapkan, perubahan apa yang dituju?",
+        "options": [
+          "Seluruh bagian bermain sama nyaringnya",
+          "Bagian yang mengkritik bermain lebih pelan",
+          "Bagian yang berintuisi bermain lebih pelan",
+          "Bagian yang menganalisis bermain lebih nyaring"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang dituju adalah meredam analisis kritis untuk sementara supaya intuisi lebih terdengar. Teknologi ini masih diteliti, jadi jangan mencobanya sendiri tanpa pengawasan tenaga ahli.",
+        "evidence_quote": "meminta bagian \"analisis kritis\" (yang sering membuat kita ragu) untuk bermain lebih pelan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat kamu bekerja di meja, jam tanganmu membaca dari HRV bahwa kamu terlalu tegang untuk flow. Menurut gambaran tentang wearable yang terintegrasi, apa yang berubah secara otomatis?",
+        "options": [
+          "Target harianmu, supaya bebanmu terasa lebih ringan",
+          "Tingkat kesulitan tugas, supaya kamu tidak kewalahan",
+          "Arus listrik ke kepala, supaya kritik diri mereda",
+          "Lampu atau musik di sekitarmu, supaya kecemasanmu turun"
+        ],
+        "answer_index": 3,
+        "explanation": "Data dari jam tangan digambarkan tersambung ke suasana di sekitarmu, yang berubah untuk menurunkan kecemasan. Mengatur tingkat kesulitan adalah kerja DDA dalam game, sedangkan arus listrik ke kepala adalah kerja tDCS.",
+        "evidence_quote": "lampu ruangan atau musik di sekitar kamu akan berubah secara otomatis untuk menurunkan tingkat kecemasan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beberapa game sudah menyesuaikan jalannya permainan lewat AI. Kemampuan apa yang diharapkan hadir pada penyesuaian kesulitan generasi berikutnya?",
+        "options": [
+          "Mengingat pola bermain pemain dari game sebelumnya",
+          "Menyesuaikan tingkat kesulitan dengan usia pemain",
+          "Menawarkan pilihan tingkat kesulitan di awal permainan",
+          "Mengenali emosi pemain dari wajah atau detak jantung"
+        ],
+        "answer_index": 3,
+        "explanation": "Arahnya hiperpersonalisasi, yaitu tantangan yang mengikuti keadaan tiap pemain secara dinamis. Kamera wajah atau sensor detak jantung dipakai untuk mengenali emosi saat bermain, sedangkan pilihan di awal tidak ikut berubah bersama keadaan pemain.",
+        "evidence_quote": "masa depan akan melibatkan pengenalan emosi melalui kamera wajah atau sensor detak jantung pemain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah game menjaga rasio tantangan dibagi keterampilan tetap mendekati 1. Pada seorang pemain, rasionya terbaca 0,5. Apa yang paling mungkin ia rasakan, dan apa yang perlu dilakukan game itu?",
+        "options": [
+          "Ia cemas, jadi tantangannya dinaikkan",
+          "Ia bosan, jadi tantangannya dinaikkan",
+          "Ia cemas, jadi tantangannya diturunkan",
+          "Ia bosan, jadi tantangannya diturunkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Rasio 0,5 berarti tantangannya hanya separuh keterampilan, sehingga game terasa membosankan. Menaikkan tantangan mendekatkan rasio ke 1, sedangkan menurunkannya dipakai saat rasio di atas 1.",
+        "evidence_quote": "Jika rasio ini menjauh dari angka 1, pengalaman *flow* akan hilang.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang guru ingin menerapkan pembelajaran berbasis mikrogaming. Rancangan mana yang paling sesuai?",
+        "options": [
+          "Materi dibagi jadi bab kecil yang diuji serentak akhir semester",
+          "Materi dibagi jadi misi kecil yang nilainya keluar akhir bulan",
+          "Materi dibagi jadi misi kecil yang hasilnya langsung terlihat",
+          "Materi disajikan utuh, lalu ditutup dengan permainan kelompok"
+        ],
+        "answer_index": 2,
+        "explanation": "Ada dua unsur yang perlu hadir, yaitu unit kecil berstruktur misi dan umpan balik instan. Misi kecil yang nilainya baru keluar akhir bulan kehilangan umpan balik instan itu.",
+        "evidence_quote": "Setiap unit memiliki **umpan balik instan (instant feedback)**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua siswa mempelajari kota kuno yang sama, satu lewat video di laptop dan satu lewat VR. Mengapa siswa dengan VR diperkirakan lebih mudah masuk ke flow?",
+        "options": [
+          "Tubuhnya lebih banyak bergerak sehingga ia tidak mengantuk",
+          "Gelombang otaknya dibaca dan dipandu oleh perangkatnya",
+          "Penglihatan dan pendengarannya terkunci pada satu hal",
+          "Materinya lebih mudah diingat karena tampak nyata"
+        ],
+        "answer_index": 2,
+        "explanation": "Imersi total meminimalkan gangguan dari luar, sehingga ambang untuk masuk ke flow menjadi lebih rendah. Perangkat yang membaca gelombang otak adalah BCI, teknologi yang berbeda dari VR.",
+        "evidence_quote": "Imersi total dalam VR meminimalkan gangguan eksternal (distraksi)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah \"Flow Hub\", seorang pekerja masih ingin lanjut, tetapi sensor menangkap efisiensinya mulai menurun. Apa yang dilakukan sistem?",
+        "options": [
+          "Mewajibkannya beristirahat dengan panduan napas",
+          "Memperpanjang blokir notifikasi sampai tugasnya tuntas",
+          "Menanyakan apakah ia mau lanjut atau berhenti",
+          "Memutar binaural beats lagi supaya fokusnya kembali"
+        ],
+        "answer_index": 0,
+        "explanation": "Setelah fase eksekusi ada fase pemulihan, dan turunnya efisiensi menjadi pemicunya. Sistem digambarkan memaksa istirahat aktif, sedangkan binaural beats dipakai pada fase induksi, sebelum flow terbentuk.",
+        "evidence_quote": "sistem memaksa kamu melakukan istirahat aktif dengan panduan pernapasan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kantor membagikan alat pemicu flow secara gratis kepada semua karyawan, lalu menyimpan rekaman gelombang otak mereka untuk penilaian kinerja. Persoalan etis mana yang paling menonjol?",
+        "options": [
+          "Kecanduan flow",
+          "Ketimpangan kognitif",
+          "Hiperpersonalisasi",
+          "Privasi mental"
+        ],
+        "answer_index": 3,
+        "explanation": "Kantor membaca gelombang otak demi produktivitas, dan batas itulah yang dipersoalkan dalam privasi mental. Ketimpangan kognitif menyangkut siapa yang mampu membeli, padahal di sini semua karyawan mendapat alatnya.",
+        "evidence_quote": "Sejauh mana kita mengizinkan perusahaan atau institusi membaca gelombang otak kita",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}
