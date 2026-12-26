@@ -1,0 +1,1589 @@
+{
+  "book": "struktur-dan-desain-organisasi",
+  "chapters": {
+    "content/01_struktur-organisasi-dan-desainnya.html": [
+      {
+        "question": "Sebuah usaha katering sudah punya unit dapur, unit pengantaran, dan unit penjualan, lengkap dengan tugas tiap orang. Pekan ini unit penjualan menawarkan menu yang sudah berhenti dimasak dapur. Bagian mana dari pekerjaan menyusun struktur yang belum beres?",
+        "options": [
+          "Mengoordinasikan unit-unit yang sudah ada",
+          "Meresmikan nama dan pimpinan setiap unit",
+          "Mengelompokkan tugas yang berdekatan ke satu unit",
+          "Membagi pekerjaan menjadi tugas per orang"
+        ],
+        "answer_index": 0,
+        "explanation": "Tugas sudah dibagi dan unitnya sudah terbentuk. Yang kurang adalah memastikan unit yang terpisah bergerak ke arah yang sama. Mengelompokkan ulang tidak menyentuh masalah ini, karena menu dan penawaran tetap perlu disambungkan.",
+        "evidence_quote": "Mengoordinasikan berarti memastikan wadah-wadah yang terpisah itu tetap bergerak ke arah yang sama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah studio animasi, karyawan lama hafal siapa mengurus apa karena sudah terbiasa. Karyawan baru sering salah alamat saat meminta persetujuan. Unsur struktur organisasi mana yang belum dimiliki studio ini?",
+        "options": [
+          "Pimpinan yang berwenang memberi persetujuan",
+          "Susunan yang diumumkan dan bisa dirujuk",
+          "Pembagian tugas di antara para karyawan",
+          "Pengelompokan karyawan menurut keahliannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Struktur bersifat formal: ia sengaja ditetapkan dan diumumkan, sehingga orang bisa memeriksanya ketika ragu. Di studio ini tugas sudah terbagi dan pemberi persetujuannya ada, hanya saja semua itu tersimpan di kepala karyawan lama.",
+        "evidence_quote": "Struktur adalah susunan yang sengaja ditetapkan dan diumumkan, sehingga setiap orang bisa merujuknya ketika ragu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang analis tahu persis tugasnya dan tahu siapa atasannya. Laporannya tetap macet setiap bulan karena ia tidak tahu siapa di bagian lain yang memegang data yang ia butuhkan. Bagian struktur mana yang kabur baginya?",
+        "options": [
+          "Alur komunikasi ke samping",
+          "Letak pengambilan keputusan",
+          "Garis wewenang ke atas",
+          "Pembagian tanggung jawab"
+        ],
+        "answer_index": 0,
+        "explanation": "Struktur menjawab tiga pertanyaan: apa tugasku, kepada siapa aku melapor, dan dengan siapa aku perlu bekerja sama. Dua yang pertama sudah terjawab. Yang tersisa menyangkut orang di bagian lain yang tidak saling membawahi tetapi pekerjaannya bersinggungan.",
+        "evidence_quote": "Pertanyaan ketiga menyangkut alur komunikasi ke samping, antara orang-orang yang tidak saling membawahi tetapi pekerjaannya bersinggungan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat kalimat ini diambil dari catatan rapat sebuah hotel. Kalimat mana yang menggambarkan desain organisasi, sedangkan tiga lainnya menggambarkan struktur yang berlaku?",
+        "options": [
+          "Kepala dapur dan kepala kebersihan melapor kepada manajer operasional hotel",
+          "Resepsionis dan petugas pemesanan kamar berada dalam satu departemen",
+          "Staf acara berkoordinasi dengan bagian penjualan lewat rapat tiap Senin pagi",
+          "Satu lapis jabatan dilepas agar cocok dengan rencana mengejar tamu konferensi"
+        ],
+        "answer_index": 3,
+        "explanation": "Struktur adalah susunan yang sedang berlaku, seperti siapa melapor kepada siapa dan siapa berada di departemen mana. Desain adalah proses menyusunnya, termasuk menyelaraskannya dengan strategi. Mengubah jumlah lapis demi sasaran baru adalah kerja merancang.",
+        "evidence_quote": "Kalau struktur adalah susunan yang sedang berlaku, desain organisasi adalah proses menyusunnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Merancang organisasi mirip merancang gedung: ada lantai, lorong, dan ruang. Pemilik klinik hewan memakai perumpamaan ini untuk menata kliniknya. Di sisi mana perumpamaan itu tidak lagi pas?",
+        "options": [
+          "Departemen tidak bisa dibagi seperti ruang kerja",
+          "Susunan kerja tidak bisa dibiarkan seawet gedung",
+          "Arus informasi tidak bisa ditata seperti lorong",
+          "Lapis jabatan tidak bisa ditetapkan seperti jumlah lantai"
+        ],
+        "answer_index": 1,
+        "explanation": "Lapis jabatan, arus informasi, dan pembagian departemen punya padanan pada lantai, lorong, dan ruang, jadi semuanya bisa dirancang. Perbedaannya ada pada umur rancangan: gedung jarang dibongkar, sedangkan susunan organisasi mengikuti perubahan keadaan.",
+        "evidence_quote": "Bedanya, gedung jarang dibongkar, sedangkan struktur organisasi perlu ditinjau ulang setiap kali keadaan berubah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah jaringan toko bangunan, permintaan mengganti lampu cabang mengantre bersama rencana membeli gudang baru. Direktur menandatangani semuanya sampai larut malam. Perbaikan mana yang menyentuh asal antrean itu?",
+        "options": [
+          "Meminta cabang mengirim permintaan lebih awal",
+          "Menambah asisten yang meringkas berkas untuk direktur",
+          "Memberi kepala cabang hak memutuskan belanja kecil",
+          "Menetapkan batas waktu tanda tangan tiap permintaan"
+        ],
+        "answer_index": 2,
+        "explanation": "Antrean terjadi karena semua persetujuan naik ke satu meja, jadi yang perlu dilihat adalah tempat keputusan diambil. Ringkasan, batas waktu, dan kiriman lebih awal hanya merapikan antrean, sementara urusan kecil tetap menunggu direktur.",
+        "evidence_quote": "Kalau hampir semua persetujuan harus naik ke kantor pusat, keputusan kecil ikut mengantre bersama keputusan besar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sebuah toko daring, dua tim menulis deskripsi untuk produk yang sama. Pada pekan yang sama, keluhan garansi tidak dijawab siapa pun. Penyebab tunggal mana yang bisa menjelaskan kedua kejadian itu?",
+        "options": [
+          "Batas tanggung jawab antartim yang tidak jelas",
+          "Semangat kerja yang sudah menurun sejak lama",
+          "Persetujuan yang terlalu banyak naik ke pimpinan",
+          "Beban kerja yang melebihi tenaga kedua tim"
+        ],
+        "answer_index": 0,
+        "explanation": "Pembagian yang kabur bisa memunculkan dua masalah berlawanan: pekerjaan yang diambil dua tim dan pekerjaan yang dikira milik tim lain. Kekurangan tenaga tidak menjelaskan mengapa satu tugas malah dikerjakan dua kali. Semangat kerja yang turun lebih tepat dibaca sebagai akibat yang bisa menyusul.",
+        "evidence_quote": "Pembagian yang kabur melahirkan dua masalah yang bertolak belakang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua gerai roti punya petugas pembukuan masing-masing. Keduanya menghabiskan total 80 jam sepekan untuk 400 nota. Setelah digabung menjadi satu bagian, 400 nota selesai dalam 50 jam. Bagaimana efisiensinya berubah?",
+        "options": [
+          "Naik, dari 5 menjadi 13 nota per jam",
+          "Tetap, karena nota yang selesai sama banyak",
+          "Naik, dari 5 menjadi 8 nota per jam",
+          "Turun, karena jam yang terpakai berkurang"
+        ],
+        "answer_index": 2,
+        "explanation": "Efisiensi membandingkan hasil dengan masukan. Semula 400 nota dibagi 80 jam sama dengan 5, lalu 400 dibagi 50 sama dengan 8. Melihat hasil saja menyesatkan, karena hasil yang sama kini dicapai dengan masukan lebih sedikit.",
+        "evidence_quote": "Cara paling sederhana menilai efisiensi adalah membandingkan hasil (*output*) dengan masukan (*input*) berupa waktu, biaya, dan tenaga.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer menemukan dua tim desain grafis di gedung yang berbeda, lalu hendak menyebutnya pemborosan. Apa yang paling dulu perlu ia ketahui supaya sebutan itu punya dasar?",
+        "options": [
+          "Apakah anggaran keduanya sama besar",
+          "Apakah salah satunya lebih murah dijalankan",
+          "Apakah keduanya bisa dilebur di satu gedung",
+          "Apakah kegandaan itu dulu disengaja"
+        ],
+        "answer_index": 3,
+        "explanation": "Fungsi yang ada di dua tempat bisa merupakan pilihan sadar, bisa pula sisa pertumbuhan yang tidak direncanakan. Kegandaan menjadi pemborosan ketika tidak ada alasan di baliknya. Selisih biaya dan peluang melebur belum menjawab apakah alasan itu ada.",
+        "evidence_quote": "Desain yang rapi mencari duplikasi semacam itu dan memutuskan apakah duplikasi tersebut memang disengaja",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada bagan sebuah perusahaan, garis utuh menghubungkan seorang ilustrator dengan kepala pemasaran. Garis putus-putus menghubungkannya dengan kepala produk. Bagaimana garis kedua itu biasanya dibaca?",
+        "options": [
+          "Ia dan kepala produk memegang jabatan yang sejajar",
+          "Ia berkoordinasi dengan kepala produk di luar jalur atasan",
+          "Kepala produk menjadi atasan kedua dengan kuasa yang setara",
+          "Kepala produk menggantikan atasannya bila ia berhalangan"
+        ],
+        "answer_index": 1,
+        "explanation": "Garis putus-putus biasanya menandai hubungan koordinasi, terpisah dari hubungan atasan dan bawahan yang digambar dengan garis utuh. Posisi sejajar terbaca dari letak kotak, jadi garis ini tidak menyatakan kesetaraan jabatan ataupun atasan baru.",
+        "evidence_quote": "garis putus-putus juga patut diperhatikan, karena garis itu biasanya menandai hubungan koordinasi",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/02_enam-elemen-desain-organisasi.html": [
+      {
+        "question": "Sebuah konveksi memecah jahitan kemeja menjadi dua belas langkah, satu orang satu langkah. Hasilnya cepat, tetapi setahun kemudian banyak penjahit absen dan keluar. Langkah mana yang sejalan dengan jawaban banyak perusahaan pada 1960-an?",
+        "options": [
+          "Menaikkan upah penjahit yang paling cepat menyelesaikan langkahnya",
+          "Memberi tiap penjahit beberapa langkah yang berkaitan",
+          "Memindahkan penjahit ke regu lain dengan langkah serupa",
+          "Memecah lagi tiap langkah supaya lebih ringan dikerjakan"
+        ],
+        "answer_index": 1,
+        "explanation": "Pembagian kerja yang kebablasan membawa kebosanan, stres, dan perputaran karyawan. Banyak perusahaan menjawabnya dengan memperluas cakupan pekerjaan. Pindah regu dengan langkah yang sama hanya mengganti rekan kerja, dan upah yang naik tetap menyisakan gerakan yang berulang.",
+        "evidence_quote": "banyak perusahaan menjawabnya dengan memperluas cakupan pekerjaan, sehingga satu orang kembali memegang beberapa tugas yang saling terkait",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Usaha binatu untuk hotel membentuk unit pencucian, unit pengeringan, dan unit penyetrikaan. Setiap kain melewati ketiganya berurutan. Dasar departementalisasi mana yang dipakai?",
+        "options": [
+          "Fungsi",
+          "Pelanggan",
+          "Proses",
+          "Produk"
+        ],
+        "answer_index": 2,
+        "explanation": "Unitnya mengikuti tahap yang dilalui kain, jadi dasarnya proses. Pengelompokan menurut fungsi akan memunculkan bagian seperti pemasaran, keuangan, dan sumber daya manusia. Semua kain di sini milik jenis pelanggan yang sama, yaitu hotel.",
+        "evidence_quote": "Dasar pengelompokannya bisa berupa fungsi (pemasaran, keuangan, sumber daya manusia), produk, wilayah geografis, proses, atau jenis pelanggan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Perusahaan mebel besar punya satu bagian keuangan dan satu bagian SDM untuk semua orang, sedangkan tim penjualannya dibagi menjadi Jawa, Sumatra, dan Sulawesi. Seorang auditor muda menganggap susunan ini tidak konsisten. Bagaimana menanggapinya?",
+        "options": [
+          "Wajar, dua dasar pengelompokan bisa dipakai bersamaan",
+          "Keliru, satu dasar perlu berlaku di seluruh perusahaan",
+          "Wajar, wilayah dan fungsi adalah dasar yang sebenarnya sama",
+          "Keliru, tiap wilayah semestinya punya keuangan sendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Keuangan dan SDM dikelompokkan menurut fungsi, penjualan menurut wilayah. Perusahaan besar biasanya memang mencampur beberapa dasar sekaligus. Kedua dasar itu tetap berbeda, dan tidak ada keharusan memakai satu dasar untuk semuanya.",
+        "evidence_quote": "Mereka biasanya mencampur beberapa dasar pengelompokan sekaligus.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang kepala gudang yang disegani pindah ke bagian pengadaan. Penggantinya sudah dilantik, tetapi para staf gudang masih meminta perintah kepada kepala yang lama. Siapa yang kini berhak memerintah staf gudang?",
+        "options": [
+          "Pimpinan puncak, sebab hak itu kembali ke atas dulu",
+          "Keduanya, sebab garis komando tidak boleh terputus",
+          "Kepala lama, sebab hak itu lahir dari rasa hormat staf",
+          "Penggantinya, sebab hak itu menempel pada jabatan"
+        ],
+        "answer_index": 3,
+        "explanation": "Wewenang adalah hak yang melekat pada jabatan manajerial, jadi ia tinggal di gudang ketika orangnya pindah. Rasa hormat staf bisa bertahan, namun itu hal lain. Garis komando juga tidak terputus, karena jabatannya sudah terisi.",
+        "evidence_quote": "Di dalamnya ada wewenang, yaitu hak yang melekat pada jabatan manajerial untuk memberi perintah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah usaha punya 64 pekerja. Tiap manajer membawahi jumlah orang yang sama di setiap lapis, sampai tersisa satu pimpinan yang ikut dihitung sebagai manajer. Bila rentang kendali diubah dari 4 menjadi 8, berapa jabatan manajer yang berkurang?",
+        "options": [
+          "8 jabatan",
+          "12 jabatan",
+          "9 jabatan",
+          "16 jabatan"
+        ],
+        "answer_index": 1,
+        "explanation": "Dengan rentang 4 dibutuhkan 16 + 4 + 1 = 21 manajer. Dengan rentang 8 cukup 8 + 1 = 9, jadi selisihnya 12. Angka 8 muncul bila hanya lapis terbawah yang dihitung, sedangkan 9 adalah jumlah manajer yang tersisa.",
+        "evidence_quote": "Yang memakai rentang empat orang per manajer membutuhkan 1.365 manajer, sedangkan yang memakai rentang delapan cukup dengan 585 manajer.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pusat layanan telepon mengubah regu dari dua belas agen per penyelia menjadi lima, dengan jumlah agen tetap. Apa yang didapat perusahaan, dan apa yang dibayarnya?",
+        "options": [
+          "Pengawasan lebih ketat, biaya manajer lebih ringan",
+          "Jalur pesan lebih pendek, pengawasan lebih longgar",
+          "Pengawasan lebih ketat, jalur pesan lebih panjang",
+          "Jalur pesan lebih pendek, biaya manajer lebih besar"
+        ],
+        "answer_index": 2,
+        "explanation": "Rentang yang sempit memungkinkan pengawasan ketat, tetapi menambah lapisan sehingga pesan menempuh jalan lebih panjang. Biaya manajer tidak menjadi ringan, karena penghematan itu datang dari rentang yang lebar.",
+        "evidence_quote": "Rentang yang sempit memungkinkan pengawasan yang ketat, tetapi menambah lapisan sehingga pesan harus menempuh jalan yang lebih panjang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Manajer sebuah swalayan membawahi 20 orang, sedangkan cabang pesaing membatasi 5 orang per manajer. Namun untuk memberi potongan harga pada buah yang hampir layu, ia perlu izin direksi. Bagaimana susunan swalayan ini dibandingkan pesaingnya?",
+        "options": [
+          "Rentangnya sempit dan keputusannya tersebar",
+          "Rentangnya lebar dan keputusannya terpusat",
+          "Rentangnya sempit dan keputusannya terpusat",
+          "Rentangnya lebar dan keputusannya tersebar"
+        ],
+        "answer_index": 1,
+        "explanation": "Jumlah bawahan menunjukkan rentang kendali, sedangkan tempat izin diberikan menunjukkan sentralisasi. Keduanya terpisah, sehingga manajer dengan banyak bawahan tetap bisa bekerja di organisasi yang keputusannya dipegang puncak.",
+        "evidence_quote": "Rentang kendali bicara tentang jumlah orang di bawah seorang manajer, sedangkan sentralisasi bicara tentang letak keputusan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tenaga penjual sebuah penerbit bekerja dengan panduan tebal yang mengatur jam kunjungan, kalimat pembuka, dan urutan buku yang ditawarkan. Pemiliknya ingin mereka menyesuaikan cara dengan tiap sekolah. Elemen mana yang paling langsung perlu digeser?",
+        "options": [
+          "Departementalisasi, ke arah pelanggan",
+          "Spesialisasi kerja, ke arah lebih tinggi",
+          "Rentang kendali, ke arah lebih sempit",
+          "Formalisasi, ke arah lebih rendah"
+        ],
+        "answer_index": 3,
+        "explanation": "Panduan yang mengatur tiap langkah adalah tanda pekerjaan yang sangat dibakukan. Menurunkan kadar pembakuan memberi orang ruang memakai pertimbangannya. Mengelompokkan tim menurut jenis sekolah belum mengubah isi panduan yang mengikat mereka.",
+        "evidence_quote": "Di organisasi dengan formalisasi rendah, perilaku kerja tidak banyak diprogram.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang staf hotel menerima perintah yang berlawanan dari manajer restoran dan manajer pesta pada malam yang sama. Keduanya resmi menjadi atasannya. Perbaikan mana yang sejalan dengan prinsip kesatuan komando?",
+        "options": [
+          "Membolehkan staf itu memilih perintah yang diikuti",
+          "Meminta kedua manajer menyamakan perintah setiap sore",
+          "Memindahkan garis pelaporannya ke satu manajer saja",
+          "Menulis prosedur rinci untuk pekerjaan malam pesta"
+        ],
+        "answer_index": 2,
+        "explanation": "Kesatuan komando menghendaki setiap bawahan punya satu atasan, supaya ia tidak terjepit di antara perintah yang bertentangan. Menyamakan perintah setiap sore terdengar masuk akal, tetapi staf itu tetap melapor kepada dua orang. Prosedur rinci menyentuh elemen lain, yaitu formalisasi.",
+        "evidence_quote": "yang menghendaki setiap bawahan hanya punya satu atasan agar ia tidak terjepit di antara perintah yang saling bertentangan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pendiri sebuah perusahaan rintisan berkata, \"Rantai komando sudah tidak seberat dulu, jadi kami tidak perlu menetapkan siapa melapor kepada siapa.\" Penilaian mana yang paling tepat?",
+        "options": [
+          "Alasannya benar, kesimpulannya terlalu jauh",
+          "Alasannya keliru, kesimpulannya kebetulan benar",
+          "Alasannya keliru, kesimpulannya ikut keliru",
+          "Alasannya benar, kesimpulannya ikut benar"
+        ],
+        "answer_index": 0,
+        "explanation": "Bobot rantai komando memang lebih ringan daripada saat gagasannya dirumuskan. Namun pertanyaan tentang siapa melapor kepada siapa tetap perlu punya jawaban. Jadi alasannya benar, sedangkan kesimpulannya melompat lebih jauh daripada yang didukung alasan itu.",
+        "evidence_quote": "meski pertanyaan tentang siapa melapor kepada siapa tetap perlu punya jawaban",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/03_model-mekanistik-dan-organik.html": [
+      {
+        "question": "Percetakan undangan bertahun-tahun berjalan lancar dengan tugas yang dirinci dan perintah dari atas. Kini pembeli meminta undangan digital, dan setiap pekan muncul persoalan yang belum pernah ada. Ke arah mana susunannya sebaiknya bergerak?",
+        "options": [
+          "Tetap di tempat, sebab susunan ini terbukti berhasil",
+          "Ke arah mekanistik, sebab keadaan kacau butuh kendali",
+          "Ke arah organik, sebab persoalannya terus berganti",
+          "Ke arah mekanistik, sebab produk baru butuh prosedur"
+        ],
+        "answer_index": 2,
+        "explanation": "Burns dan Stalker menekankan kecocokan. Bentuk mekanistik sesuai ketika teknologi dan pasar stabil, sedangkan keadaan yang terus berubah lebih cocok dengan bentuk organik. Keberhasilan dulu terjadi dalam keadaan yang berbeda.",
+        "evidence_quote": "Ketika keadaan terus berubah dan masalah baru muncul tanpa bisa diduga, bentuk organik yang lebih cocok.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Bentuk mekanistik itu ketinggalan zaman dan sebaiknya ditinggalkan.\" Perusahaan mana yang paling melemahkan pendapatnya?",
+        "options": [
+          "Biro iklan dengan permintaan klien yang sulit ditebak",
+          "Studio gim dengan selera pemain yang berganti tiap bulan",
+          "Agen perjalanan dengan aturan tujuan yang sering berubah",
+          "Pabrik tutup botol dengan mesin dan pembeli yang tetap"
+        ],
+        "answer_index": 3,
+        "explanation": "Tidak ada bentuk yang lebih maju untuk semua keadaan. Teknologi dan pasar yang stabil, seperti pada pabrik itu, sesuai dengan bentuk mekanistik. Tiga usaha lainnya menghadapi keadaan yang terus bergerak, sehingga malah mendukung bentuk organik.",
+        "evidence_quote": "Bentuk mekanistik sesuai untuk perusahaan yang teknologi dan pasarnya stabil.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Operator di pabrik kancing yang sangat mekanistik mendapati bahan yang ukurannya meleset. Bagaimana kabar itu paling mungkin bergerak?",
+        "options": [
+          "Berhenti di operator, yang lalu merumuskan ulang tugasnya",
+          "Menyebar ke rekan yang paling paham soal bahan itu",
+          "Menyamping ke bagian pembelian, lalu dicatat atasannya",
+          "Naik ke atasannya, lalu keputusan turun lewat jalur itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam sistem mekanistik komunikasi bergerak vertikal: laporan naik dan perintah turun. Menghubungi bagian lain secara langsung, atau merumuskan ulang tugas di tengah jalan, adalah ciri sistem organik.",
+        "evidence_quote": "Komunikasi bergerak vertikal, dengan perintah yang turun dan laporan yang naik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah laboratorium ingin hasil uji air dibaca sama oleh petugas mana pun, hari ini maupun bulan depan. Pilihan mana yang paling mendukung keinginan itu?",
+        "options": [
+          "Merinci batas tugas dan langkah baca tiap petugas",
+          "Membagi ulang tugas petugas sesuai sampel hari itu",
+          "Memberi tiap petugas wewenang menafsirkan hasilnya",
+          "Mempertemukan petugas untuk merundingkan tafsir tiap sampel"
+        ],
+        "answer_index": 0,
+        "explanation": "Laboratorium ini mengutamakan keandalan, yaitu hasil yang sama dari waktu ke waktu. Kebutuhan itu cenderung mendorong organisasi ke arah mekanistik, dengan tugas yang batasnya jelas. Tiga pilihan lain melonggarkan susunan ke arah organik.",
+        "evidence_quote": "Organisasi yang mengutamakan keandalan, yang ingin hasil hari ini sama dengan hasil kemarin, cenderung perlu bergerak ke arah mekanistik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat perusahaan mainan sama-sama menyebut dirinya organik. Kebiasaan mana yang paling mendukung sebutan itu?",
+        "options": [
+          "Perancang menerima target inovasi dari direktur setiap awal tahun",
+          "Perancang memegang tugas yang dirinci dan memakai perangkat terbaru",
+          "Perancang mengirim laporan harian dan atasannya membalas dalam satu jam",
+          "Perancang dan bagian produksi saling bertanya, lalu mengatur ulang tugas"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam sistem organik orang banyak berkonsultasi ke samping dan tugas dirumuskan ulang seiring pekerjaan. Atasan yang cepat membalas tetap berarti jalur vertikal. Alat baru dan target inovasi tidak mengubah cara wewenang dan tugas diatur.",
+        "evidence_quote": "Orang lebih banyak berkonsultasi ke samping dengan rekan dari bagian lain daripada menunggu perintah dari atas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat koperasi ditempatkan pada satu garis dari ujung mekanistik ke ujung organik. Koperasi mana yang paling dekat ke ujung organik?",
+        "options": [
+          "Prosedur rinci, peran sempit, keputusan di ketua",
+          "Prosedur longgar, peran luas, keputusan di tiap tim",
+          "Prosedur rinci, peran luas, keputusan di tiap tim",
+          "Prosedur longgar, peran sempit, keputusan di ketua"
+        ],
+        "answer_index": 1,
+        "explanation": "Letak pada garis itu dibaca dari standardisasi, spesialisasi, sentralisasi, dan departementalisasi. Makin rendah semuanya, makin dekat ke ujung organik. Prosedur longgar saja belum cukup bila peran masih sempit dan keputusan masih dipegang ketua.",
+        "evidence_quote": "Semakin tinggi keempatnya, semakin dekat organisasi ke ujung mekanistik, dan semakin rendah keempatnya, semakin dekat ia ke ujung organik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemilik toko alat musik ingin timnya lebih lentur. Dengan memandang mekanistik dan organik sebagai satu rentang, langkah pertama mana yang paling masuk akal?",
+        "options": [
+          "Mencari satu elemen yang paling perlu dilonggarkan",
+          "Meniru susunan toko lain yang sudah dikenal organik",
+          "Melonggarkan semua elemen agar perubahannya seimbang",
+          "Memilih label yang dituju lalu menyusun bagan baru"
+        ],
+        "answer_index": 0,
+        "explanation": "Pandangan sebagai rentang mengajak kita bertanya seberapa jauh tim perlu digeser dan elemen mana yang paling perlu diubah. Perubahan pun bisa berjalan setahap demi setahap. Memilih label, meniru, atau mengubah semuanya sekaligus melewatkan pertanyaan itu.",
+        "evidence_quote": "Kamu bisa bertanya seberapa jauh sebuah tim perlu digeser, dan elemen mana yang paling perlu dilonggarkan atau diperketat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pabrik sepatu memangkas biaya, mempercepat jalur jahit, dan memperhalus model lamanya. Labanya naik. Bila ia ingin menjadi organisasi ambidextrous, kegiatan mana yang masih perlu ditambahkan?",
+        "options": [
+          "Menjual model lamanya ke kota yang belum terjangkau",
+          "Membuka jalur jahit kedua untuk model yang paling laku",
+          "Mencoba bahan dan bentuk yang belum pernah dijualnya",
+          "Memperketat pemeriksaan mutu di akhir jalur jahit"
+        ],
+        "answer_index": 2,
+        "explanation": "Semua yang sudah dilakukan pabrik ini adalah eksploitasi, yaitu memeras efisiensi dari bisnis yang ada. Organisasi ambidextrous juga menjalankan eksplorasi. Menjual model lama ke kota lain tetap bertumpu pada produk yang sudah ada.",
+        "evidence_quote": "*exploration*, yaitu bereksperimen dengan keleluasaan untuk menemukan hal baru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap tahun, dana percobaan di sebuah perusahaan teh menyusut sedikit, sedangkan dana pabrik lama bertambah. Tidak ada yang sengaja merencanakannya. Penjelasan James March mana yang cocok?",
+        "options": [
+          "Percobaan terbukti lebih merugi daripada usaha lama",
+          "Pimpinan sengaja melindungi pabrik dari risiko percobaan",
+          "Hasil dari usaha yang sudah berjalan lebih pasti",
+          "Usaha lama terlalu kaku untuk menampung percobaan"
+        ],
+        "answer_index": 2,
+        "explanation": "March melihat perusahaan cenderung hanyut ke arah eksploitasi. Usaha yang sudah berjalan memberi imbalan yang terlihat, sementara eksplorasi menjanjikan sesuatu yang belum tentu datang. Belum tentu datang berbeda dari terbukti merugi, dan di sini tidak ada yang sengaja merencanakan pergeserannya.",
+        "evidence_quote": "March melihat bahwa perusahaan cenderung hanyut ke arah eksploitasi karena hasilnya lebih pasti.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer menempelkan kalimat ini di dinding: \"Operasi harian dibuat mekanistik, unit riset dibuat organik.\" Bagaimana sebaiknya kalimat itu diperlakukan?",
+        "options": [
+          "Sebagai pembagian baku bagi perusahaan yang berinovasi",
+          "Sebagai titik awal yang menyederhanakan keadaan",
+          "Sebagai kekeliruan, sebab riset juga butuh efisiensi",
+          "Sebagai temuan utama Burns dan Stalker"
+        ],
+        "answer_index": 1,
+        "explanation": "Ringkasan itu memudahkan orang memulai, walau tetap sebuah penyederhanaan. Intinya, efisiensi dan eksperimen sama-sama perlu ruang dalam satu organisasi. Penelitian Burns dan Stalker di perusahaan elektronik membahas hal lain, yaitu kecocokan bentuk dengan keadaan.",
+        "evidence_quote": "Ringkasan itu memudahkan sebagai titik awal, walau tetap sebuah penyederhanaan.",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/04_struktur-fungsional.html": [
+      {
+        "question": "Sebuah produsen sabun, losion, dan sampo mempertimbangkan empat susunan. Susunan mana yang fungsional?",
+        "options": [
+          "Kepala Jawa, Bali, dan Kalimantan melapor ke direktur",
+          "Kepala sabun, losion, dan sampo melapor ke direktur",
+          "Kepala pasar hotel, salon, dan toko melapor ke direktur",
+          "Kepala pemasaran, keuangan, dan produksi melapor ke direktur"
+        ],
+        "answer_index": 3,
+        "explanation": "Struktur fungsional menyatukan orang yang pekerjaannya sejenis, dan kepala tiap fungsi melapor ke satu manajer puncak. Tiga susunan lain juga melapor ke direktur, tetapi dasar pengelompokannya produk, wilayah, dan pelanggan.",
+        "evidence_quote": "Struktur fungsional menyatukan orang yang menjalankan pekerjaan sejenis.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Direktur pabrik kue menolak usul agar tiap lini kue punya teknisi mesin sendiri. Ia mempertahankan satu bagian teknik untuk semua lini. Keuntungan skala ekonomi mana yang ia jaga?",
+        "options": [
+          "Teknisi lebih dekat dengan masalah tiap lini",
+          "Teknisi dan alat tidak perlu digandakan",
+          "Kinerja tiap lini bisa dinilai terpisah",
+          "Keputusan antarbagian lebih cepat selesai"
+        ],
+        "answer_index": 1,
+        "explanation": "Satu departemen yang melayani seluruh kegiatan menghemat alat dan tenaga ahli. Penilaian terpisah dan kedekatan dengan lini akan lebih kuat bila tiap lini punya tim sendiri. Keputusan antarbagian malah menjadi titik lemah susunan fungsional.",
+        "evidence_quote": "sehingga peralatan dan tenaga ahli tidak perlu digandakan di banyak tempat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga juru gambar di sebuah kantor arsitek semula duduk di tim klien yang berbeda-beda. Kini mereka disatukan di satu bagian gambar. Manfaat mana yang paling langsung bisa diharapkan?",
+        "options": [
+          "Juru gambar lebih cepat menangkap keinginan tiap klien",
+          "Juru gambar lebih jelas sumbangannya pada laba tiap proyek",
+          "Juru gambar baru bisa belajar dari yang lebih senior",
+          "Juru gambar lebih mudah menyamakan jadwal dengan bagian lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Berkumpulnya orang sebidang memperdalam keahlian, karena mereka bisa belajar dari rekan yang lebih berpengalaman. Kedekatan dengan klien dan kelancaran dengan bagian lain tidak datang dari pengelompokan ini, dan urusan lintas bagian bisa melambat.",
+        "evidence_quote": "cenderung terus mengasah bidang yang sama dan belajar dari rekan yang lebih berpengalaman di bidang itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat perusahaan mengeluhkan masalah yang berbeda. Keluhan mana yang paling khas bagi kelemahan utama struktur fungsional?",
+        "options": [
+          "Dua unit produk membeli mesin cetak yang sama persis",
+          "Seorang staf dipanggil dua atasan pada jam yang sama",
+          "Ganti label botol tertahan tujuh pekan di antara tiga bagian",
+          "Staf keuangan tidak tahu siapa yang menilai pekerjaannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Kelemahan utamanya adalah silo: urusan yang melintasi batas departemen berjalan lambat. Pelaporan dan penghematan alat malah menjadi kekuatan bentuk ini. Staf dengan dua atasan juga tidak cocok, karena tiap orang di sini melapor ke satu kepala fungsi.",
+        "evidence_quote": "Keputusan yang menyangkut dua atau tiga fungsi berjalan lambat, koordinasi butuh waktu lebih lama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Direktur pabrik tas melihat bagan fungsionalnya yang rapi dan baru diperbarui pekan ini. Ia menyimpulkan bahwa kerja sama antarbagian berjalan baik. Mengapa bagan itu tidak cukup untuk mendukung kesimpulannya?",
+        "options": [
+          "Garisnya hanya menghubungkan tiap bagian ke atas",
+          "Kotaknya hanya menyebut nama bagian, tanpa keahliannya",
+          "Lapisannya hanya memuat jabatan kepala, tanpa staf",
+          "Susunannya mungkin sudah berubah sejak bagan digambar"
+        ],
+        "answer_index": 0,
+        "explanation": "Urusan yang berpindah dari satu fungsi ke fungsi lain tidak punya garis sendiri di bagan. Gejala silo karena itu perlu dicari di lapangan, misalnya dengan menelusuri lamanya keputusan berpindah tangan. Bagan yang mutakhir atau memuat nama staf pun tidak memunculkannya.",
+        "evidence_quote": "sedangkan urusan yang perlu berpindah dari satu fungsi ke fungsi lain tidak punya garis sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemilik jaringan ritel besar berkata, \"Apple raksasa dan tetap fungsional, jadi kami juga pasti cocok.\" Apa kelemahan terbesar alasannya?",
+        "options": [
+          "Apple memakai bentuk itu sementara, sebelum beralih ke multidivisi",
+          "Apple tumbuh berkat manajer umum yang memimpin tiap unit bisnisnya",
+          "Apple memakai bentuk itu di bagian risetnya saja, tidak di seluruh perusahaan",
+          "Apple hanya satu contoh, dengan sejarah dan pimpinan yang khas"
+        ],
+        "answer_index": 3,
+        "explanation": "Kasus Apple menunjukkan bahwa jalan itu mungkin, tanpa membuktikan kecocokannya bagi semua perusahaan besar. Teori yang lazim menganjurkan peralihan ke multidivisi, tetapi Apple tetap fungsional sambil terus membesar. Para manajer umum unit bisnisnya malah dihapus pada 1997.",
+        "evidence_quote": "Tetap saja, ini satu perusahaan dengan sejarah dan kepemimpinan yang khas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Produsen pengeras suara mencari kepala bagian akustik. Bila ia mengikuti prinsip kepemimpinan yang dipakai Apple, calon mana yang dipilih?",
+        "options": [
+          "Insinyur yang lama merancang bunyi pengeras suara",
+          "Kepala penjualan yang paling mengenal selera pembeli",
+          "Manajer umum yang sukses membesarkan tiga unit bisnis",
+          "Manajer pabrik yang lama memimpin insinyur berbagai bidang"
+        ],
+        "answer_index": 0,
+        "explanation": "Prinsipnya adalah ahli memimpin ahli, jadi pemimpin sebuah bidang menguasai bidang itu sendiri. Manajer umum dan manajer pabrik tampak meyakinkan karena berpengalaman memimpin orang, tetapi keahlian mereka ada di luar akustik.",
+        "evidence_quote": "Yang memimpin sebuah bidang adalah ahli di bidang itu sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perusahaan alat dapur punya tiga unit produk, masing-masing dengan manajer umum dan laporan laba rugi sendiri. Bila pemiliknya meniru langkah Steve Jobs pada 1997, apa yang terjadi pada ketiga unit itu?",
+        "options": [
+          "Dipertahankan, dengan laporan laba rugi yang digabung",
+          "Dibagi menurut wilayah, dengan manajer umum yang baru",
+          "Dilebur menurut keahlian, dengan satu laporan laba rugi",
+          "Dilebur menurut keahlian, dengan tiga laporan laba rugi"
+        ],
+        "answer_index": 2,
+        "explanation": "Jobs menghapus jabatan manajer umum unit bisnis, menyatukan orang menurut bidang keahlian, dan memakai satu laporan laba rugi untuk seluruh perusahaan. Menggabungkan laporan saja, sementara unitnya bertahan, baru separuh dari langkah itu.",
+        "evidence_quote": "ia menyatukan seluruh perusahaan ke dalam satu organisasi fungsional dengan satu laporan laba rugi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari empat organisasi ini, mana yang keadaannya paling sesuai dengan anjuran umum untuk memakai struktur fungsional?",
+        "options": [
+          "Kontraktor yang tiap proyeknya melibatkan semua bagian",
+          "Grup usaha besar dengan lini makanan, pakaian, dan mainan",
+          "Perusahaan gawai besar di pasar yang cepat berubah",
+          "Pembuat kecap kecil dengan satu produk dan pembeli tetap"
+        ],
+        "answer_index": 3,
+        "explanation": "Bentuk fungsional umumnya sesuai untuk perusahaan kecil dan lingkungan yang sederhana serta stabil. Perusahaan gawai besar mengingatkan pada Apple, padahal Apple adalah pengecualian. Proyek yang selalu melintasi bagian memberi tempat bagi silo.",
+        "evidence_quote": "Struktur fungsional umumnya sesuai untuk perusahaan kecil, perusahaan rintisan, dan organisasi yang hidup di lingkungan sederhana serta stabil.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penerbit buku menyusun orangnya menjadi bagian naskah, bagian sampul, dan bagian penjualan. Setiap judul bolak-balik di antara ketiganya. Penilaian mana yang paling adil atas pilihan ini?",
+        "options": [
+          "Tiap judul punya tim sendiri, tetapi biaya ahlinya berlipat",
+          "Keahlian terkumpul, tetapi judul bisa tertahan di batas bagian",
+          "Tiap judul diawasi dua kepala, tetapi pelaporannya rumit",
+          "Judul cepat selesai, tetapi keahlian tersebar di banyak tim"
+        ],
+        "answer_index": 1,
+        "explanation": "Bagian menurut keahlian berarti susunannya fungsional. Manfaatnya keahlian yang terkumpul, dan harganya muncul ketika pekerjaan sering melintasi batas departemen. Tim per judul dengan biaya berlipat adalah gambaran susunan yang berbeda.",
+        "evidence_quote": "seberapa sering pekerjaannya harus melintasi batas departemen, tempat silo biasa tumbuh",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/05_struktur-divisional.html": [
+      {
+        "question": "Empat perusahaan minuman sama-sama punya \"unit teh\". Di perusahaan mana unit itu benar-benar sebuah divisi?",
+        "options": [
+          "Unit teh punya merek sendiri, tetapi penjualannya diurus bagian pusat",
+          "Unit teh punya penjualan dan keuangan sendiri serta rapor sendiri",
+          "Unit teh diisi para ahli teh yang melapor ke kepala produksi bersama",
+          "Unit teh dibentuk dari pinjaman tiap bagian sampai produknya terbit"
+        ],
+        "answer_index": 1,
+        "explanation": "Divisi memegang fungsinya sendiri, dari penjualan sampai keuangan, dan dinilai dari kinerjanya sendiri. Nama atau merek terpisah belum cukup bila fungsinya masih dipegang pusat. Ahli yang melapor ke kepala produksi bersama masih berada dalam susunan fungsional.",
+        "evidence_quote": "Setiap unit lalu memegang fungsinya sendiri, dari penjualan sampai keuangan, dan dinilai dari kinerjanya sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Produsen cat dengan susunan fungsional mulai menjual lem, pelapis kapal, dan alat pertukangan. Kepala tiap bagian kewalahan. Langkah mana yang searah dengan pola temuan Alfred Chandler?",
+        "options": [
+          "Membentuk unit per lini dengan fungsinya sendiri",
+          "Menarik urusan harian tiap lini ke pimpinan puncak",
+          "Menambah ahli di tiap bagian yang sudah ada",
+          "Menyatukan semua lini di bawah kepala produksi"
+        ],
+        "answer_index": 0,
+        "explanation": "Chandler menemukan bahwa perusahaan yang usahanya makin luas beralih dari susunan fungsional ke bentuk multidivisi. Menambah ahli di bagian lama mempertahankan susunan yang sudah kewalahan. Menarik urusan harian ke puncak berlawanan dengan manfaat yang dicari.",
+        "evidence_quote": "susunan fungsional yang dulu rapi mulai kewalahan, dan perusahaan-perusahaan itu beralih ke bentuk multidivisi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setahun setelah beralih ke bentuk multidivisi, seorang direktur utama memeriksa agendanya. Perubahan agenda mana yang paling sesuai dengan manfaat utama yang dilihat Chandler?",
+        "options": [
+          "Lebih banyak waktu untuk menyusun arah sepuluh tahun",
+          "Lebih banyak waktu untuk mendamaikan jadwal antarunit",
+          "Lebih banyak waktu untuk menyetujui belanja tiap unit",
+          "Lebih banyak waktu untuk membenahi operasi unit yang tertinggal"
+        ],
+        "answer_index": 0,
+        "explanation": "Manfaat utamanya adalah pimpinan puncak yang terbebas dari urusan operasional harian, sehingga punya waktu untuk perencanaan jangka panjang. Persetujuan belanja, operasi unit, dan jadwal termasuk urusan sehari-hari yang pindah ke tangan pemimpin divisi.",
+        "evidence_quote": "terbebas dari urusan operasional harian sehingga punya waktu untuk perencanaan jangka panjang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perusahaan perangkat lunak menjual satu aplikasi kasir yang sama. Warung ingin yang murah dan siap pakai, rumah sakit ingin kontrak dan penyesuaian khusus. Keduanya ada di kota-kota yang sama. Pembagian divisi mana yang paling menjawab keadaan ini?",
+        "options": [
+          "Menurut wilayah: unit kota besar dan unit kota kecil",
+          "Menurut keahlian: unit penjualan dan unit pengembangan",
+          "Menurut produk: unit aplikasi kasir dan unit perangkat kasir",
+          "Menurut pelanggan: unit warung dan unit rumah sakit"
+        ],
+        "answer_index": 3,
+        "explanation": "Produknya satu dan kotanya sama, jadi perbedaan terbesar terletak pada kebutuhan pembeli. Situasinya mirip bank yang memisahkan nasabah perorangan dan korporasi. Unit penjualan dan pengembangan adalah pengelompokan fungsional, sehingga tidak membentuk divisi.",
+        "evidence_quote": "Sebuah bank dapat melayani nasabah perorangan lewat satu unit dan nasabah korporasi lewat unit lain, karena kebutuhan keduanya jauh berbeda.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa membaca laporan perusahaan minuman yang memerinci pendapatan per wilayah. Ia langsung menggambar bagan organisasi dengan satu kepala untuk tiap wilayah. Apa yang lemah dari langkahnya?",
+        "options": [
+          "Wilayah sulit dijadikan divisi bila produknya sejenis",
+          "Potongan laporan belum tentu sama dengan garis pelaporan",
+          "Pendapatan wilayah baru bermakna setelah dibagi investasinya",
+          "Laporan per wilayah menandakan susunannya fungsional"
+        ],
+        "answer_index": 1,
+        "explanation": "Laporan segmen membantu pimpinan membaca kinerja tiap wilayah lengkap dengan bobotnya, tetapi isinya belum tentu mencerminkan siapa melapor kepada siapa. Membagi pendapatan dengan investasi pun tidak memperlihatkan garis itu. Wilayah sendiri adalah salah satu dasar pembentukan divisi.",
+        "evidence_quote": "meski laporan segmen belum tentu sama dengan bagan organisasinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Divisi biskuit meraih laba 6 miliar rupiah dari investasi 40 miliar. Divisi sirop meraih laba 4 miliar dari investasi 20 miliar. Bagaimana perbandingan keduanya bila dinilai dengan return on investment?",
+        "options": [
+          "Keduanya setara, modal besar diimbangi laba besar",
+          "Biskuit lebih tinggi, 6,7 persen banding 5 persen",
+          "Sirop lebih tinggi, 20 persen banding 15 persen",
+          "Biskuit lebih tinggi, 6 miliar banding 4 miliar"
+        ],
+        "answer_index": 2,
+        "explanation": "Tingkat pengembalian adalah laba dibagi investasi: 6 dibagi 40 sama dengan 15 persen, dan 4 dibagi 20 sama dengan 20 persen. Laba biskuit memang lebih besar, tetapi modal yang ditanam di sana dua kali lipat.",
+        "evidence_quote": "yakni laba yang dihasilkan dibagi dengan investasi yang ditanamkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kantor pusat hendak memotong anggaran divisi yang tingkat pengembalian investasinya paling rendah. Angkanya sudah diaudit, dan semua divisi memegang fungsi yang sama lengkap. Apa yang masih perlu dibaca bersama angka itu?",
+        "options": [
+          "Ketepatan hitungan laba dan investasinya",
+          "Penilaian divisi lain tentang kinerjanya",
+          "Kelengkapan fungsi yang dipegang divisi itu",
+          "Keadaan pasar yang dihadapi divisi tersebut"
+        ],
+        "answer_index": 3,
+        "explanation": "Isi tiap divisi bisa sangat berlainan, jadi angka yang rendah perlu dibaca bersama konteks pasarnya. Hitungannya sudah diaudit dan fungsinya sama lengkap, sehingga keduanya tidak menyisakan penjelasan. Penilaian divisi lain tidak menerangkan pasar itu, dan mereka ikut memperjuangkan porsi anggarannya sendiri.",
+        "evidence_quote": "angkanya tetap perlu dibaca bersama konteks pasar tiap divisi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kepala divisi payung menolak meminjamkan dua perancangnya kepada divisi jas hujan karena peluncurannya sendiri bisa mundur. Direktur kesal. Penjelasan mana yang paling tepat atas sikap kepala divisi itu?",
+        "options": [
+          "Kewenangannya terlalu kecil untuk mengatur orangnya",
+          "Kantor pusat terlalu jauh mencampuri urusan divisinya",
+          "Penilaian per divisi mendorongnya mengutamakan unitnya",
+          "Pengelompokan menurut keahlian membuatnya tertutup"
+        ],
+        "answer_index": 2,
+        "explanation": "Rapor kepala divisi adalah angka divisinya, sehingga perhatiannya wajar tertuju ke sana. Pembagian yang membuatnya fokus juga membuatnya menatap ke dalam. Kewenangannya malah besar, karena ia bekerja hampir seperti direktur perusahaan kecil.",
+        "evidence_quote": "Rapormu adalah angka divisi itu, sehingga perhatianmu wajar tertuju pada pelanggan, biaya, dan peluncuran milik divisimu sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Toko perlengkapan bayi punya satu tim hukum untuk semua produk. Ia akan berubah menjadi tiga divisi yang memegang fungsinya masing-masing. Pos biaya mana yang paling mungkin berubah, dan mengapa?",
+        "options": [
+          "Biaya rapat naik, karena ahli hukum kini melapor ke dua atasan",
+          "Biaya ahli hukum turun, karena tiap divisi butuh tim lebih kecil",
+          "Biaya ahli hukum naik, karena tiap divisi butuh timnya sendiri",
+          "Biaya rapat turun, karena ketiga divisi saling bertukar kabar"
+        ],
+        "answer_index": 2,
+        "explanation": "Pekerjaan yang semula ditangani satu bagian bersama kini dikerjakan beberapa kali di beberapa tempat. Tim yang lebih kecil per divisi terdengar hemat, padahal tugas pendukungnya terulang tiga kali. Divisi juga bisa terkurung dalam silo, jadi pertukaran kabar tidak bertambah dengan sendirinya.",
+        "evidence_quote": "pekerjaan yang di struktur fungsional ditangani satu bagian bersama kini dikerjakan beberapa kali di beberapa tempat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemilik lembaga kursus menimbang bentuk fungsional dan bentuk divisional. Dalam keadaan mana harga bentuk divisional paling layak dibayar?",
+        "options": [
+          "Ketika hemat tenaga ahli lebih penting daripada fokus tiap unit",
+          "Ketika bertukar ilmu antarunit lebih penting daripada fokus unit",
+          "Ketika kendali harian dari puncak lebih penting daripada arah jauh",
+          "Ketika kedekatan dengan tiap pasar lebih penting daripada hemat"
+        ],
+        "answer_index": 3,
+        "explanation": "Memilih divisi berarti rela membayar pengulangan demi kedekatan dengan produk, wilayah, atau pelanggan. Bila yang dikejar adalah penghematan ahli, bentuk fungsional lebih sesuai. Pertukaran ilmu antarunit malah berisiko melemah karena divisi bisa terkurung dalam silo.",
+        "evidence_quote": "rela membayar lebih untuk pengulangan demi kedekatan dengan produk, wilayah, atau pelanggannya",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/06_struktur-matriks-dan-pelaporan-ganda.html": [
+      {
+        "question": "Seorang juru kamera bekerja di rumah produksi. Susunan mana yang menempatkannya dalam struktur matriks?",
+        "options": [
+          "Ia melapor ke kepala bagian kamera dan ke manajer film sekaligus",
+          "Ia melapor ke kepala bagian kamera dan sesekali membantu bagian suara",
+          "Ia melapor ke kepala bagian kamera, yang melapor ke direktur",
+          "Ia dilepas dari bagian kamera dan melapor penuh ke manajer film"
+        ],
+        "answer_index": 0,
+        "explanation": "Matriks memberi satu orang dua atasan dari dua rantai komando yang berjalan bersamaan. Rantai yang bertingkat tetap satu garis. Membantu bagian lain sesekali tidak menambah atasan, dan pindah penuh hanya mengganti atasannya.",
+        "evidence_quote": "Hasilnya, orang yang berada di dalamnya benar-benar punya dua atasan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang insinyur dari departemen teknik ditempatkan delapan bulan di proyek jembatan dalam susunan matriks. Proyek itu selesai. Apa yang terjadi pada hubungan pelaporannya?",
+        "options": [
+          "Garis ke proyek menggantikan garis ke departemen teknik",
+          "Garis ke proyek tetap sampai ada proyek berikutnya",
+          "Garis ke departemen teknik tetap, garis ke proyek berakhir",
+          "Kedua garis berakhir dan ia menunggu penempatan baru"
+        ],
+        "answer_index": 2,
+        "explanation": "Matriks sejak awal dimaksudkan sementara, sedangkan fungsi bersifat permanen. Selama proyek pun ia tetap tercatat di departemennya. Karena itu ia tidak kehilangan tempat ketika timnya bubar, dan proyek tidak menjadi rumah barunya.",
+        "evidence_quote": "Ia hidup selama proyeknya berjalan, sedangkan fungsi bersifat permanen.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Brosur sebuah perusahaan menyebut tim proyeknya \"berkuasa penuh\". Kenyataannya, rapor anggota tim ditandatangani kepala departemen, meja mereka di departemen, dan hanya satu hari sepekan dipakai untuk proyek. Matriks macam apa ini?",
+        "options": [
+          "Matriks kuat, condong ke sisi proyek",
+          "Matriks lemah, condong ke sisi fungsi",
+          "Matriks seimbang, tanpa sisi dominan",
+          "Matriks kuat, condong ke sisi fungsi"
+        ],
+        "answer_index": 1,
+        "explanation": "Hubungan pelaporan, jarak fisik, dan waktu sama-sama menunjuk ke departemen, jadi timbangan condong ke fungsi. Susunan begini disebut matriks lemah. Sebutan kuat dipakai ketika sisi proyek yang lebih berkuasa, dan isi brosur tidak mengubah ketiga faktor tadi.",
+        "evidence_quote": "Pada matriks lemah, timbangan condong ke sisi fungsi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Direksi ingin suara manajer proyek lebih didengar, tetapi penilaian kinerja anggota tetap ditandatangani kepala departemen. Langkah mana yang masih bisa menggeser timbangan ke sisi proyek?",
+        "options": [
+          "Mengganti nama susunan itu menjadi matriks kuat pada bagan",
+          "Menempatkan anggota di ruang proyek dengan jam lebih banyak",
+          "Meminta kepala departemen membaca laporan kemajuan proyek",
+          "Menambah jumlah departemen yang mengirim anggota ke proyek"
+        ],
+        "answer_index": 1,
+        "explanation": "Tiga hal menggeser timbangan: hubungan pelaporan, jarak fisik, dan waktu. Karena yang pertama tetap, dua sisanya bisa dipakai. Laporan yang dibaca kepala departemen tidak mengubah tempat duduk atau jam kerja anggota, begitu pula nama baru pada bagan.",
+        "evidence_quote": "Yang kedua adalah jarak fisik, seberapa dekat ia duduk dengan tim proyeknya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang konsultan menawarkan susunan dengan kuasa manajer proyek dan manajer fungsional yang persis sama besar. Catatan apa yang paling pantas kamu sampaikan kepada direksi?",
+        "options": [
+          "Susunan itu bagus sebagai gagasan, tetapi jarang terwujud",
+          "Susunan itu menghapus benturan, tetapi mahal dijalankan",
+          "Susunan itu membuat fungsi bersifat sementara seperti proyek",
+          "Susunan itu lazim terwujud, tetapi hanya di proyek pendek"
+        ],
+        "answer_index": 0,
+        "explanation": "Matriks seimbang ideal di atas kertas, namun dalam praktik jarang ditemukan. Hubungan pelaporan, jarak fisik, dan waktu bisa menggeser timbangannya. Kuasa yang sama besar juga tetap menyisakan dua atasan, jadi benturan tidak hilang karenanya.",
+        "evidence_quote": "Matriks seimbang, dengan kuasa yang terbagi rata, ideal di atas kertas tetapi jarang ditemukan dalam praktik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tim aplikasi parkir perlu menetapkan dua hal: fitur yang harus ada bulan depan dan cara menguji programnya. Dengan pegangan awal tentang pembagian kerja di matriks, siapa menetapkan apa?",
+        "options": [
+          "Keduanya oleh manajer fungsional, sebab ia atasan tetapnya",
+          "Keduanya oleh manajer proyek, sebab ia yang memimpin tim",
+          "Fitur oleh manajer fungsional, cara uji oleh manajer proyek",
+          "Fitur oleh manajer proyek, cara uji oleh manajer fungsional"
+        ],
+        "answer_index": 3,
+        "explanation": "Pegangan singkatnya: manajer proyek menentukan apa, manajer fungsional menentukan bagaimana. Fitur menjawab apa yang dibuat, sedangkan cara uji menjawab bagaimana pekerjaan dilakukan. Pegangan ini penyederhanaan, karena letak kuasa yang nyata bisa bergeser.",
+        "evidence_quote": "\"manajer proyek menentukan apa, manajer fungsional menentukan bagaimana\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Enam bulan setelah memakai matriks, sebuah biro desain melihat benturan jadwal antara dua atasan muncul hampir tiap pekan. Direktur menyimpulkan bahwa matriksnya gagal. Tanggapan mana yang paling tepat?",
+        "options": [
+          "Benturan perlu diselesaikan staf sendiri dengan merundingkan jadwalnya",
+          "Benturan akan hilang setelah semua orang terbiasa dengan dua atasan",
+          "Benturan melekat pada bentuk ini dan perlu dihitung sejak awal",
+          "Benturan muncul karena kuasa belum dibagi rata di antara atasan"
+        ],
+        "answer_index": 2,
+        "explanation": "Tekanan semacam ini tidak selalu berarti matriksnya gagal, karena ia bagian dari harga dua garis komando. Membagi kuasa sama rata tetap menyisakan dua atasan. Staf yang terus menjadi perunding malah menanggung keputusan yang semestinya sudah diambil sebelum sampai ke mejanya.",
+        "evidence_quote": "Ia bagian dari harga yang memang melekat pada dua garis komando",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan matriks memilih manajer baru dari empat calon yang sama cakapnya. Sifat mana yang cenderung dicari organisasi semacam ini?",
+        "options": [
+          "Cepat memutuskan sendiri tanpa banyak berunding",
+          "Teliti menjaga agar tiap orang punya satu atasan",
+          "Setia membela kepentingan departemen asalnya",
+          "Tahan bekerja di tengah tarik-menarik kepentingan"
+        ],
+        "answer_index": 3,
+        "explanation": "Matriks membawa stres akibat konflik, sehingga organisasi yang memakainya cenderung memilih manajer yang tahan terhadap konflik. Menjaga satu atasan untuk tiap orang bertentangan dengan bentuk ini, yang memang memasang dua garis komando.",
+        "evidence_quote": "Karena itu organisasi yang memakai matriks cenderung memilih manajer yang tahan terhadap konflik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada peluncuran katalog, bagian hukum diminta menilai naskah sebelum dicetak. Kepala pemasaran yang akan ditagih bila hasilnya buruk, sedangkan penulis yang menyusun teksnya. Bagaimana peran bagian hukum dan kepala pemasaran dalam RACI?",
+        "options": [
+          "Hukum Consulted, kepala pemasaran Responsible",
+          "Hukum Consulted, kepala pemasaran Accountable",
+          "Hukum Informed, kepala pemasaran Accountable",
+          "Hukum Responsible, kepala pemasaran Accountable"
+        ],
+        "answer_index": 1,
+        "explanation": "Bagian hukum dimintai pendapat, jadi perannya Consulted. Informed hanya diberi kabar. Kepala pemasaran bertanggung gugat atas hasil, yaitu Accountable, sedangkan Responsible adalah pihak yang mengerjakan, di sini si penulis.",
+        "evidence_quote": "Ada pihak yang mengerjakan, ada yang bertanggung gugat atas hasilnya, ada yang dimintai pendapat, dan ada yang cukup diberi kabar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan survei bermatriks baru saja memasang peta RACI untuk semua pekerjaannya. Keadaan mana yang paling masuk akal diharapkan sesudahnya?",
+        "options": [
+          "Satu atasan tersisa, dengan pekerjaan yang lebih ringan",
+          "Dua atasan tetap ada, dengan kuasa yang menjadi setara",
+          "Dua atasan tetap ada, dengan pemutus yang lebih jelas",
+          "Satu atasan tersisa, dengan garis proyek yang dihapus"
+        ],
+        "answer_index": 2,
+        "explanation": "RACI dapat meredam sebagian benturan karena pertanyaan siapa yang memutus terjawab lebih dulu. Alat ini tidak menghapus dua garis komando. Ia juga membagi peran per pekerjaan, sehingga kuasa kedua atasan tidak otomatis menjadi sama besar.",
+        "evidence_quote": "Pertanyaan tentang siapa yang memutus sudah terjawab sebelum dua manajer memperebutkan jam yang sama.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_struktur-tim-dan-jaringan.html": [
+      {
+        "question": "Sebuah perusahaan kosmetik ingin memakai struktur berbasis tim untuk produk tabir suryanya. Susunan mana yang paling sesuai dengan bentuk itu?",
+        "options": [
+          "Peneliti senior dari tiap laboratorium digabung dalam satu kelompok yang memberi saran kepada direksi",
+          "Pemasar, peneliti, dan staf keuangan digabung dalam satu kelompok yang berwenang atas produk itu",
+          "Pemasar, peneliti, dan staf keuangan bertemu tiap pekan untuk menyiapkan bahan putusan direksi",
+          "Semua pemasar digabung dalam satu departemen yang berwenang atas promosi seluruh produk"
+        ],
+        "answer_index": 1,
+        "explanation": "Dua ciri harus hadir bersama: keahliannya beragam dan kelompok itu memegang wewenang atas satu tugas inti. Pertemuan pekanan lintas keahlian baru memenuhi ciri yang satu, sebab putusannya masih di tangan direksi.",
+        "evidence_quote": "satuan kerja utamanya adalah kelompok kecil yang diberi wewenang atas satu tugas inti",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah agensi iklan menghapus jabatan kepala regu dan membiarkan setiap tim mengatur dirinya sendiri. Kejadian mana yang paling mencerminkan harga dari bentuk ini?",
+        "options": [
+          "Revisi kecil tertahan karena perlu disetujui tiga lapis manajer",
+          "Naskah iklan menunggu giliran karena dioper dari satu departemen ke departemen lain",
+          "Perancang kurang merasa memiliki hasilnya karena putusan diambil direksi",
+          "Dua anggota berselisih soal pembagian kerja dan perselisihannya lama menggantung"
+        ],
+        "answer_index": 3,
+        "explanation": "Tanpa atasan yang menengahi, gesekan antarpribadi lebih mudah muncul. Tiga kejadian lain berlawanan dengan janji struktur tim, yaitu pekerjaan yang tidak dioper, rasa memiliki yang lebih besar, dan putusan yang lebih cepat.",
+        "evidence_quote": "gesekan antarpribadi lebih mudah muncul ketika tidak ada atasan yang menengahi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan aplikasi meminjam istilah Spotify untuk menata tim tekniknya. Kelompok mana yang sepadan dengan chapter?",
+        "options": [
+          "Beberapa tim fitur yang digabung, dengan anggota total delapan puluh orang",
+          "Perwakilan setiap tribe yang menyusun anggaran tahunan bersama",
+          "Penguji, perancang, dan pengembang yang menggarap satu fitur bersama",
+          "Para penguji perangkat lunak dari berbagai squad di tribe yang sama"
+        ],
+        "answer_index": 3,
+        "explanation": "Chapter mengumpulkan orang dengan keahlian sejenis di seluruh tribe. Kelompok yang menggarap satu fitur sepadan dengan squad, dan gabungan beberapa squad dengan anggota di bawah sekitar seratus orang sepadan dengan tribe.",
+        "evidence_quote": "Orang dengan keahlian sejenis di seluruh tribe berkumpul dalam *chapter*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang direktur ingin menyalin bagan squad dan tribe karena menurutnya bagan itu merekam cara kerja harian di Spotify. Keberatan mana yang sejalan dengan tulisan Jeremiah Lee?",
+        "options": [
+          "Bagan itu melukiskan keinginan Spotify yang pelaksanaannya tidak pernah penuh",
+          "Bagan itu dirancang untuk perusahaan yang seluruh karyawannya di bawah seratus",
+          "Bagan itu berjalan penuh di Spotify, lalu gagal saat disalin perusahaan lain",
+          "Bagan itu berjalan penuh sampai 2017, lalu ditinggalkan setelah Lee bergabung"
+        ],
+        "answer_index": 0,
+        "explanation": "Lee menulis bahwa model squad lebih merupakan cita-cita. Batas sekitar seratus orang berlaku untuk satu tribe, dan 2017 adalah tahun Lee bergabung dengan Spotify.",
+        "evidence_quote": "model squad itu lebih merupakan cita-cita yang tidak pernah sepenuhnya dijalankan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah merek sepeda merakit rangka dan rem buatan pemasok, jadi bentuknya organisasi modular. Langkah mana yang menggesernya ke arah organisasi tanpa batas (boundaryless)?",
+        "options": [
+          "Pembuatan rangka ditarik kembali ke bengkel milik merek itu",
+          "Pembuatan roda ikut diserahkan kepada pabrik di negara lain",
+          "Insinyur pemasok ikut merancang sepeda setiap hari di meja tim merek itu",
+          "Jumlah pemasok rem ditambah dari satu menjadi empat perusahaan"
+        ],
+        "answer_index": 2,
+        "explanation": "Organisasi tanpa batas sengaja membuat garis antara orang dalam dan orang luar menjadi kabur. Menambah pemasok atau menyerahkan komponen lain tetap menyisakan garis yang jelas antara pembeli dan pemasok.",
+        "evidence_quote": "sengaja mengaburkan garis antara orang dalam dan orang luar",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah merek keripik hanya menyimpan resep dan pemasaran. Penggorengan, pengemasan, dan pengiriman diserahkan kepada mitra yang memakai mesin sendiri, dengan kontrak yang boleh diakhiri kapan saja. Akibat mana yang paling perlu diantisipasi?",
+        "options": [
+          "Kerenyahan dan kerapian kemasan ditentukan ketelitian pabrik mitra",
+          "Uang perusahaan tertanam pada mesin goreng yang jarang terpakai",
+          "Kantor pusat membengkak karena fungsi yang diurusnya bertambah",
+          "Perusahaan terikat pada satu mitra walau harganya terus naik"
+        ],
+        "answer_index": 0,
+        "explanation": "Saat fungsi diserahkan, kendali atas mutunya ikut berpindah. Mesinnya milik mitra dan kontraknya mudah diakhiri, jadi modal yang tertanam dan keterikatan pada satu mitra tidak sesuai dengan keadaan ini. Aset tetap yang kecil dan kebebasan berganti pemasok termasuk keuntungan struktur jaringan.",
+        "evidence_quote": "Risikonya adalah kendali atas mutu ikut berpindah ke tangan orang lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gary Hamel melihat bentuk federasi dan virtual sebagai kelanjutan sejarah perusahaan berdivisi. Apa dasar pendapatnya?",
+        "options": [
+          "Dorongan yang dulu melahirkan divisi sudah melemah dan berbalik arah",
+          "Dorongan yang dulu melahirkan divisi masih bekerja sampai sekarang",
+          "Perusahaan berdivisi perlu mengecil dulu sebelum bisa bekerja sama",
+          "Komunikasi yang memburuk memaksa divisi berdiri sendiri-sendiri"
+        ],
+        "answer_index": 1,
+        "explanation": "Hamel menunjuk ukuran, kerumitan, dan komunikasi yang makin baik. Menurutnya, ketiganya dulu melahirkan perusahaan berdivisi dan kini mendorong organisasi ke bentuk federasi dan virtual.",
+        "evidence_quote": "kini mendorong organisasi ke arah bentuk federasi dan virtual",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer berkata, \"Tiru Boeing 787: serahkan sebagian besar produksi, lalu kantor pusat cukup membaca laporan.\" Fakta mana dari proyek itu yang paling melemahkan ucapannya?",
+        "options": [
+          "Bagian kerja Jepang mencapai sekitar 35 persen dari pesawat",
+          "Lebih dari 50 pemasok di beberapa negara ikut dilibatkan",
+          "Pabrik seorang mitra di Charleston akhirnya dikelola Boeing",
+          "Kotak sayap tengah dan kotak sayap komposit dibuat dua mitra berbeda"
+        ],
+        "answer_index": 2,
+        "explanation": "Pengambilalihan pabrik di Charleston memperlihatkan inti yang ramping tetap harus turun tangan sendiri. Banyaknya pemasok dan besarnya bagian Jepang hanya menunjukkan luasnya jaringan.",
+        "evidence_quote": "Boeing akhirnya mengambil alih pabrik milik seorang mitra di Charleston",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Delapan orang yang semuanya saling berbicara dipecah menjadi dua tim berisi empat orang. Sesudah itu, percakapan hanya terjadi di dalam tiap tim, ditambah satu jalur penghubung antartim. Bagaimana jumlah jalurnya berubah?",
+        "options": [
+          "Dari 28 menjadi 14",
+          "Dari 28 menjadi 13",
+          "Dari 36 menjadi 21",
+          "Dari 56 menjadi 25"
+        ],
+        "answer_index": 1,
+        "explanation": "Delapan orang punya 8 × 7 ÷ 2 = 28 jalur. Tiap tim berempat punya 4 × 3 ÷ 2 = 6 jalur, jadi dua tim ditambah satu penghubung menghasilkan 13. Angka 14 muncul bila 28 langsung dibagi dua, padahal jalur mengikuti kuadrat ukuran tim.",
+        "evidence_quote": "jumlah jalurnya adalah n dikali (n dikurangi satu), lalu dibagi dua",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Proyek perangkat lunak sebuah bank terlambat dua bulan. Lima programer mahir ditambahkan, dan proyeknya malah makin terlambat. Penjelasan mana yang sejalan dengan Fred Brooks?",
+        "options": [
+          "Putusan tim tertahan karena lapisan manajer di atasnya ikut bertambah",
+          "Kendali mutu berpindah karena sebagian kerja dipegang orang luar",
+          "Waktu tim tersita untuk merawat hubungan dengan tiap pendatang",
+          "Rasa memiliki tim luntur karena hasilnya dibagi ke lebih banyak orang"
+        ],
+        "answer_index": 2,
+        "explanation": "Brooks memakai hitungan jalur komunikasi: setiap orang baru membawa jalur baru yang harus dirawat. Kendali mutu yang berpindah adalah risiko struktur jaringan, saat fungsi diserahkan kepada mitra.",
+        "evidence_quote": "Setiap orang baru membawa jalur baru yang harus dirawat.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_faktor-kontinjensi-dalam-desain-organisasi.html": [
+      {
+        "question": "Sebuah jaringan toko roti hendak menata ulang bagannya, dan direksi berdebat harus mulai dari mana. Langkah pertama mana yang sejalan dengan tesis Chandler?",
+        "options": [
+          "Memisahkan urusan dapur dan toko agar pimpinan sempat memikirkan arah",
+          "Menetapkan apakah pertumbuhan dikejar lewat kota baru atau produk baru",
+          "Mempelajari bagan jaringan roti lain yang pertumbuhannya paling cepat",
+          "Mengelompokkan toko per kota agar arah pertumbuhannya mudah terlihat"
+        ],
+        "answer_index": 1,
+        "explanation": "Chandler menempatkan keputusan arah tumbuh di depan, lalu bagian-bagian ditata supaya arah itu bisa dijalankan. Mengelompokkan toko atau memisahkan dapur sudah termasuk mengubah struktur sebelum arahnya diputuskan.",
+        "evidence_quote": "Perusahaan lebih dulu memutuskan ke mana ia akan tumbuh, lalu menata ulang bagian-bagiannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Divisi ekspor sebuah produsen mebel sangat kuat, sehingga usul strateginya sering menang. Strategi yang menang itu lalu membuat divisi ekspor makin besar. Kejadian ini paling cocok menjadi contoh bagi siapa?",
+        "options": [
+          "Hamel yang mengamati bahwa tantangan baru melahirkan struktur baru",
+          "Burns dan Stalker yang mencocokkan pengelolaan dengan kestabilan pasar",
+          "Pengkritik Chandler yang melihat strategi dan struktur saling menjalin",
+          "Chandler yang menempatkan struktur sesudah keputusan arah tumbuh"
+        ],
+        "answer_index": 2,
+        "explanation": "Di sini struktur memengaruhi strategi, dan strategi memengaruhi struktur, sehingga sulit menunjuk mana yang lebih dulu. Tesis Chandler hanya menerangkan separuh kejadian, yaitu divisi yang membesar setelah strategi dipilih.",
+        "evidence_quote": "melihat strategi dan struktur saling menjalin, sehingga sulit menunjuk mana yang datang lebih dulu",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua percetakan memakai struktur yang sangat berbeda. Seorang konsultan diminta menilai apakah struktur masing-masing sudah baik. Dari kacamata teori kontinjensi, pertanyaan mana yang paling membantunya?",
+        "options": [
+          "Percetakan mana yang lebih lama bertahan dengan strukturnya?",
+          "Struktur mana yang membutuhkan lebih sedikit manajer?",
+          "Seberapa mudah pesanan harian tiap percetakan ditebak?",
+          "Struktur mana yang lebih banyak dipakai percetakan sukses?"
+        ],
+        "answer_index": 2,
+        "explanation": "Teori kontinjensi menilai struktur dari kecocokannya dengan keadaan, termasuk teknologi, pasar, dan seberapa bisa ditebak tugasnya. Struktur yang dipakai percetakan sukses, yang hemat manajer, atau yang bertahan lama belum menerangkan kecocokan itu.",
+        "evidence_quote": "seberapa bisa ditebak tugas-tugas yang dikerjakan setiap hari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pasar sebuah perusahaan camilan makin sulit ditebak. Bagian riset, produksi, dan penjualannya kini punya cara kerja yang makin berlainan. Bila polanya seperti perusahaan yang diteliti Lawrence dan Lorsch, apa yang menyertai perubahan ini?",
+        "options": [
+          "Kebutuhan merangkai kerja ketiga bagian itu ikut membesar",
+          "Kebutuhan merangkai menyusut karena tiap bagian makin mandiri",
+          "Aturan tertulis menggantikan kebutuhan untuk merangkai kerja",
+          "Kebutuhan merangkai tetap karena jumlah bagiannya tidak bertambah"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada perusahaan yang diteliti, diferensiasi dan integrasi naik bersama ketika lingkungan makin sulit ditebak. Anggapan bahwa bagian yang makin khas makin sedikit perlu disatukan berlawanan dengan temuan itu.",
+        "evidence_quote": "keduanya naik bersama ketika lingkungan makin sulit ditebak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah produsen tas punya bagian desain, gudang, dan penjualan. Tindakan mana yang tergolong integrasi?",
+        "options": [
+          "Bagian desain memakai jam kerja longgar, gudang memakai jam ketat",
+          "Gudang menyusun ukuran keberhasilan yang khas untuk bagiannya",
+          "Bagian penjualan dipecah menjadi tim grosir dan tim toko daring",
+          "Seorang penghubung menyamakan jadwal bagian desain dan gudang"
+        ],
+        "answer_index": 3,
+        "explanation": "Integrasi adalah upaya menyatukan kembali kerja bagian-bagian organisasi. Jam kerja yang berbeda, tim yang dipecah, dan ukuran yang khas membuat bagian-bagian makin beragam, jadi semuanya tergolong diferensiasi.",
+        "evidence_quote": "Sisi kedua mereka sebut integrasi, yaitu upaya menyatukan kembali kerja bagian-bagian itu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang manajer menulis di laporannya, \"Lawrence dan Lorsch membuktikan bahwa di setiap perusahaan, pasar yang berubah membuat bagian-bagiannya makin berbeda.\" Koreksi mana yang tepat?",
+        "options": [
+          "Temuannya berupa keterkaitan pada sepuluh perusahaan, jadi bacalah sebagai petunjuk arah",
+          "Temuannya menyebut bagian-bagian makin mirip, jadi arah kalimatnya perlu dibalik",
+          "Temuannya hanya berasal dari industri plastik, jadi batasi pada pabrik plastik",
+          "Temuannya menyangkut teknologi produksi, jadi ganti kata pasar dengan mesin"
+        ],
+        "answer_index": 0,
+        "explanation": "Arah kalimat manajer itu sudah sesuai, sedangkan jangkauannya terlalu luas. Penelitian itu mencakup sepuluh perusahaan di industri plastik, makanan, dan kemasan. Teknologi produksi adalah pokok penelitian Woodward.",
+        "evidence_quote": "Hasil ini menggambarkan keterkaitan pada sepuluh perusahaan tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua pabrik masing-masing punya sekitar tiga ratus karyawan. Pesanan di kedua pabrik stabil dari bulan ke bulan, dan keduanya mengejar pembeli baru di lebih banyak kota dengan harga murah. Struktur keduanya tetap berbeda jauh. Pertanyaan mana yang paling layak diajukan berikutnya?",
+        "options": [
+          "Apakah salah satunya organisasi yang jauh lebih besar?",
+          "Apakah pasar salah satunya lebih sulit ditebak?",
+          "Apakah strategi pertumbuhan keduanya berlainan?",
+          "Apakah produksinya satuan, massal, atau mengalir terus?"
+        ],
+        "answer_index": 3,
+        "explanation": "Ukuran, kestabilan pasar, dan arah tumbuh sudah diketahui sama, sehingga faktor yang tersisa adalah teknologi. Menurut temuan Woodward, perbedaan teknologi produksi menjelaskan banyak perbedaan struktur perusahaan.",
+        "evidence_quote": "Cara sebuah organisasi mengubah bahan menjadi produk ikut membentuk cara orang-orangnya diatur.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua pabrik cat memakai teknologi proses yang sama, tetapi jumlah lapis manajernya berbeda. Bagaimana temuan ini dibaca di samping hasil Joan Woodward?",
+        "options": [
+          "Bertentangan, sebab Woodward meletakkan produksi proses di tengah skalanya",
+          "Masih sejalan, sebab Woodward hanya meneliti pabrik dengan produksi satuan",
+          "Bertentangan, sebab teknologi yang sama semestinya memberi lapis yang sama",
+          "Masih sejalan, sebab sebagian perbedaan struktur memang belum terjelaskan"
+        ],
+        "answer_index": 3,
+        "explanation": "Woodward menemukan bahwa teknologi menjelaskan banyak perbedaan struktur, dan kata banyak berarti ada yang belum terjelaskan. Skalanya memuat produksi satuan, massal, dan proses, dengan produksi proses di salah satu ujung.",
+        "evidence_quote": "Kata kuncinya adalah banyak, dan sisanya tetap terbuka.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah studio gim berlima biasa menyepakati segala hal saat makan siang. Beberapa tahun kemudian anggotanya hampir tiga ratus orang. Perubahan mana yang mengikuti kecenderungan umum organisasi yang membesar?",
+        "options": [
+          "Tugas tiap orang menyempit, dan cara kerja makin banyak ditulis",
+          "Tugas tiap orang meluas, dan cara kerja makin banyak ditulis",
+          "Tugas tiap orang meluas, dan kesepakatan lisan makin diandalkan",
+          "Tugas tiap orang menyempit, dan kesepakatan lisan makin diandalkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Dua hal cenderung bergerak bersama saat organisasi membesar: pekerjaan dipecah lebih sempit dan aturan tertulis bertambah. Kesepakatan lisan masih memadai untuk tim berlima, sedangkan ratusan orang perlu prosedur agar pekerjaannya konsisten.",
+        "evidence_quote": "pekerjaan cenderung dipecah menjadi tugas-tugas yang lebih sempit, dan aturan tertulis cenderung bertambah",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah koperasi memilih struktur yang berbeda dari semua koperasi sejenis. Pembelaan mana yang paling kuat di mata teori kontinjensi?",
+        "options": [
+          "\"Koperasi di kota sebelah maju dengan bentuk ini, jadi manfaatnya sudah teruji\"",
+          "\"Permintaan pembeli kami berganti tiap pekan, jadi putusan ditaruh di tangan penjual\"",
+          "\"Bentuk ini lebih datar daripada koperasi lain, jadi lebih cocok untuk masa sekarang\"",
+          "\"Pembeli kami tetap dan pesanannya sama, jadi tiap tim bebas menyusun ulang tugasnya\""
+        ],
+        "answer_index": 1,
+        "explanation": "Bentuk yang berbeda boleh dipilih asalkan bisa dijelaskan dari keadaan sendiri, misalnya permintaan yang sering berubah. Pembeli dan pesanan yang tetap menunjuk ke keadaan stabil, yang lebih cocok dengan pengelolaan mekanistik. Kemajuan koperasi lain belum menerangkan keadaan koperasi ini.",
+        "evidence_quote": "kondisi yang berubah-ubah cocok dengan pengelolaan organik",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_dampak-struktur-pada-perilaku-karyawan.html": [
+      {
+        "question": "Seorang staf dikenal gesit di cabang lama, lalu tampak lamban setelah dipindah ke cabang baru. Atasannya memakai rumus B = f(P, E) untuk mencari sebabnya. Data mana yang mengisi bagian E?",
+        "options": [
+          "Penilaian rekan lama tentang ketekunan dan disiplinnya",
+          "Lamanya pengalaman kerja sebelum ia masuk perusahaan",
+          "Hasil tes kepribadiannya ketika dulu melamar pekerjaan",
+          "Banyaknya persetujuan yang harus ia minta di tiap cabang"
+        ],
+        "answer_index": 3,
+        "explanation": "E adalah lingkungan (environment), dan alur keputusan termasuk di dalamnya. Tes kepribadian, ketekunan, dan pengalaman menerangkan P, yaitu pribadi yang ia bawa ke cabang mana pun.",
+        "evidence_quote": "yang kedua pada aturan pelaporan, pembagian wewenang, dan alur keputusan yang ia rancang sendiri",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Rekan satu tim dan tata ruang juga termasuk lingkungan kerja. Apa alasan struktur organisasi diduga lebih menentukan perilaku daripada lapisan lain?",
+        "options": [
+          "Struktur lebih sulit diubah daripada rekan kerja dan tata ruang",
+          "Struktur lebih dulu ditetapkan sebelum rekan dan ruang dipilih",
+          "Struktur lambat laun mengubah kepribadian orang di dalamnya",
+          "Struktur mengatur letak keputusan dan batas kebebasan bertindak"
+        ],
+        "answer_index": 3,
+        "explanation": "Dugaan itu bertumpu pada isi struktur: siapa memutuskan apa, kepada siapa melapor, dan seberapa jauh orang boleh keluar dari prosedur. Dalam rumus Lewin, pribadi dan lingkungan adalah dua masukan yang terpisah.",
+        "evidence_quote": "karena struktur menetapkan siapa memutuskan apa, kepada siapa kamu melapor, dan seberapa jauh kamu boleh keluar dari prosedur",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah layanan telepon pelanggan mulai memakai naskah tertulis lengkap untuk hampir semua percakapan. Tanggapan staf mana yang paling mencerminkan dampak elemen yang berubah itu?",
+        "options": [
+          "\"Aku jarang diperiksa atasan, tetapi sering rindu arahan darinya\"",
+          "\"Aku tahu persis harus bilang apa, tetapi caraku sendiri tak terpakai\"",
+          "\"Aku bebas memakai caraku sendiri, tetapi sering bingung harus bilang apa\"",
+          "\"Aku merasa memiliki pekerjaan ini, tetapi tanggung jawabnya terasa berat\""
+        ],
+        "answer_index": 1,
+        "explanation": "Naskah lengkap berarti formalisasi naik, dan formalisasi yang tinggi memberi kepastian sekaligus mempersempit ruang untuk menentukan cara kerja sendiri. Rasa memiliki sering dikaitkan dengan desentralisasi, sedangkan staf yang jarang diperiksa dan rindu arahan lebih cocok dengan rentang kendali yang lebar.",
+        "evidence_quote": "Formalisasi yang tinggi memberi kepastian, dan sekaligus mempersempit ruang untuk menentukan cara kerja sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beberapa staf merasa gerak-geriknya terus diamati dan makin jarang mencoba hal baru. Padahal aturan tertulis di kantor itu sedikit, dan mereka boleh memutuskan urusannya sendiri. Elemen struktur mana yang paling layak diperiksa lebih dulu?",
+        "options": [
+          "Formalisasi yang tinggi",
+          "Rentang kendali yang sempit",
+          "Sentralisasi yang ketat",
+          "Rentang kendali yang lebar"
+        ],
+        "answer_index": 1,
+        "explanation": "Rentang yang sempit memungkinkan pengawasan dekat, yang sering dikaitkan dengan rasa diawasi berlebihan serta inisiatif yang menurun. Sedikitnya aturan tertulis tidak cocok dengan formalisasi tinggi, dan hak memutuskan sendiri tidak cocok dengan sentralisasi yang ketat.",
+        "evidence_quote": "pengawasan dekat sering dikaitkan dengan rasa diawasi berlebihan serta inisiatif yang menurun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang kepala gudang yang tadinya membawahi empat orang kini membawahi delapan belas. Staf seniornya senang, sedangkan dua staf baru sering tampak kebingungan. Penjelasan mana yang paling sesuai?",
+        "options": [
+          "Ruang gerak bertambah, tetapi kebutuhan akan arahan berbeda-beda",
+          "Pengawasan mengetat, tetapi staf senior sudah terbiasa diawasi dari dekat",
+          "Keputusan ditarik ke puncak, tetapi staf senior masih didengar kepala gudang",
+          "Aturan tertulis bertambah, tetapi staf senior sudah menghafalnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Membawahi lebih banyak orang berarti rentang kendali melebar, dan rentang yang lebar memberi ruang gerak. Ruang yang sama menyenangkan bagi sebagian orang dan membingungkan bagi yang masih butuh banyak arahan.",
+        "evidence_quote": "yang menyenangkan bagi sebagian orang dan membingungkan bagi orang yang masih butuh banyak arahan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah jaringan bioskop membuang buku prosedurnya yang tebal. Pada saat yang sama, semua keputusan harga ditarik dari cabang ke kantor pusat. Keluhan mana yang paling mungkin datang dari staf cabang?",
+        "options": [
+          "\"Kami bingung karena harus menetapkan harga sendiri\"",
+          "\"Tugas kami tiap hari terlalu sempit dan berulang\"",
+          "\"Masukan kami soal harga seperti tidak pernah terdengar\"",
+          "\"Cara kami menyambut penonton sudah diatur sampai rinci\""
+        ],
+        "answer_index": 2,
+        "explanation": "Yang berubah adalah dua elemen: formalisasi turun dan sentralisasi naik. Sentralisasi yang ketat bisa membuat orang di lapisan bawah merasa suaranya tak sampai ke atas. Keluhan soal aturan rinci akan cocok bila formalisasinya yang naik.",
+        "evidence_quote": "sentralisasi yang ketat bisa membuat orang di lapisan bawah merasa suaranya tak sampai ke atas",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pegawai perpustakaan dulu rajin memberi usul, dan semua usulnya mengendap di antrean persetujuan. Kini ia diam. Atasannya menduga lingkungan kerjanyalah yang membuatnya diam. Cara mana yang paling tepat untuk menguji dugaan itu?",
+        "options": [
+          "Menyemangatinya secara pribadi, lalu memantau perubahan sikapnya",
+          "Memberinya tes kepribadian, lalu membandingkannya dengan rekan lain",
+          "Memendekkan jalur persetujuan, lalu melihat apakah ia mengusul lagi",
+          "Memberinya pelatihan kreativitas, lalu menghitung usulnya tiap bulan"
+        ],
+        "answer_index": 2,
+        "explanation": "Dugaan tentang lingkungan diuji dengan mengubah lingkungannya sementara orangnya tetap sama. Pelatihan, tes kepribadian, dan ajakan bersemangat semuanya mengarah pada pribadi pegawai itu, sedangkan antrean persetujuannya tetap panjang.",
+        "evidence_quote": "yaitu pribadimu tetap sama dan lingkunganlah yang pelan-pelan mengajarimu diam",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang akuntan menikmati pekerjaan menghitung dan mahir melakukannya. Ia gelisah karena pidato pimpinan, aturan bonus, dan kebiasaan kantornya mengutamakan kecepatan, sedangkan ia menjunjung ketelitian. Kecocokan dengan apa yang bermasalah?",
+        "options": [
+          "Dengan organisasi",
+          "Dengan kelompok",
+          "Dengan pekerjaan",
+          "Dengan atasan"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang berbenturan adalah nilainya dengan nilai dan cara kerja kantor secara keseluruhan, dan itulah kecocokan orang dengan organisasi. Pekerjaannya sendiri ia nikmati, dan benturannya meluas melampaui satu tim atau satu atasan.",
+        "evidence_quote": "kecocokan itu berarti seberapa sejalan nilai dan kebutuhanmu dengan nilai dan cara kerja organisasi tempatmu bekerja",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kantor yang sangat terpusat menolak seorang pelamar karena ia sangat membutuhkan otonomi. \"Orang seperti ini tidak akan betah di sini,\" kata manajernya. Di mana letak kelemahan alasan itu?",
+        "options": [
+          "Pola umum dipakai untuk memastikan nasib satu orang",
+          "Pola umumnya menyangkut atasan, sedangkan yang dinilai adalah kantor",
+          "Pola umumnya berlaku bagi orang yang sulit menerima ketidakjelasan",
+          "Pola umumnya terbalik, sebab orang seperti itu betah di kantor terpusat"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang yang sangat membutuhkan otonomi biasanya digambarkan lebih betah di struktur terdesentralisasi, jadi arah dugaan manajer itu sesuai. Pasangan semacam ini tetap kecenderungan umum, dan satu orang bisa saja menyimpang darinya.",
+        "evidence_quote": "tetap kecenderungan umum, dan satu orang bisa saja menyimpang darinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah jaringan kedai kopi menyusun bagan baru supaya tiap kedai berani mencoba menu sendiri. Pembagian wewenang, lapis jabatan, dan aturan uji menunya sudah ditetapkan. Apa yang masih perlu dijawab sebelum bagan itu disahkan?",
+        "options": [
+          "Siapa yang boleh menghentikan menu yang kurang laku",
+          "Langkah apa yang wajib diikuti saat menguji menu",
+          "Berapa lapis atasan yang dilewati usulan menu",
+          "Apakah para penjaga kedai cocok dengan kebebasan itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Rancangan perlu menjawab dua pertanyaan bersama: perilaku yang didorong dan orang yang akan menjalaninya setiap hari. Wewenang, lapis jabatan, dan aturan uji termasuk sisi desain yang di sini sudah selesai. Sisi manusianya belum dijawab.",
+        "evidence_quote": "Lalu, orang seperti apa yang akan menjalaninya setiap hari?",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_mengukur-efektivitas-struktur.html": [
+      {
+        "question": "Pendapatan sebuah perusahaan naik dari 24 miliar rupiah dengan 60 karyawan penuh waktu menjadi 27 miliar rupiah dengan 75 karyawan penuh waktu. Pembacaan mana yang tepat atas pendapatan per karyawannya?",
+        "options": [
+          "Turun dari 400 juta menjadi 360 juta, jadi struktur ini sudah di bawah ambang baik",
+          "Turun dari 400 juta menjadi 360 juta, jadi hasil tambahan tenaga layak ditelusuri",
+          "Naik dari 360 juta menjadi 400 juta, jadi tiap orang kini lebih produktif",
+          "Naik sebesar 3 miliar, jadi tambahan lima belas orang sudah menghasilkan"
+        ],
+        "answer_index": 1,
+        "explanation": "24 miliar dibagi 60 adalah 400 juta, dan 27 miliar dibagi 75 adalah 360 juta. Penurunan itu mengundang pertanyaan tentang tenaga tambahan. Rumusnya tidak membawa ambang baik yang berlaku umum, jadi vonis buruk belum punya dasar.",
+        "evidence_quote": "wajar untuk bertanya ke mana tenaga tambahan itu terserap",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam setahun sebuah pabrik sabun memperoleh pendapatan 10 miliar rupiah. Biaya produksinya 6 miliar, dan biaya operasional di luar produksi 1,5 miliar. Berapa rasio biaya administrasinya?",
+        "options": [
+          "75 persen",
+          "25 persen",
+          "15 persen",
+          "20 persen"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasio ini membagi biaya operasional di luar produksi dengan total pendapatan: 1,5 ÷ 10 = 15 persen. Angka 25 persen muncul bila pembaginya biaya produksi, dan 20 persen muncul bila pembaginya seluruh biaya.",
+        "evidence_quote": "yaitu biaya operasional di luar produksi dibagi total pendapatan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan distribusi memangkas separuh manajernya. Rasio biaya administrasi turun dari 18 menjadi 12 persen, dan direksi menyebutnya berhasil. Angka mana yang paling perlu dicocokkan dulu?",
+        "options": [
+          "Jumlah biaya produksi yang tercatat pada tahun itu",
+          "Jumlah bawahan langsung yang kini dipegang tiap manajer",
+          "Jumlah tanda tangan untuk satu jenis pengeluaran",
+          "Jumlah produk baru yang diluncurkan lima tahun terakhir"
+        ],
+        "answer_index": 1,
+        "explanation": "Rasio yang turun belum tentu kabar baik bila tiap manajer kini memegang bawahan jauh lebih banyak daripada yang sanggup didampinginya. Karena itu rasio biaya dibaca bersama rentang kendali.",
+        "evidence_quote": "rasio biaya yang turun belum tentu kabar baik jika para manajer kini memegang bawahan jauh lebih banyak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kerusakan mesin kemas dikenali pada 3 Maret. Rapat membahasnya 10 Maret, formulir pembelian diajukan 12 Maret, keputusan final keluar 24 Maret, dan mesin baru tiba 2 April. Berapa lama waktu siklus keputusannya?",
+        "options": [
+          "14 hari",
+          "21 hari",
+          "12 hari",
+          "30 hari"
+        ],
+        "answer_index": 1,
+        "explanation": "Waktu siklus keputusan berjalan dari saat masalah dikenali (3 Maret) sampai keputusan final keluar (24 Maret). Menghitung sejak formulir diajukan memberi 12 hari dan menghilangkan waktu tunggu di awal.",
+        "evidence_quote": "dihitung dari saat sebuah masalah dikenali sampai keputusan finalnya keluar",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Izin perjalanan dinas di sebuah yayasan butuh lima tanda tangan. Hampir semua permohonan disetujui, dan rata-rata izinnya keluar setelah dua belas hari. Penyelidikan mana yang paling berguna?",
+        "options": [
+          "Mencari sebab para penanda tangan berbeda pendapat",
+          "Menghitung berapa biaya perjalanan tiap pemohon",
+          "Memeriksa apakah dua belas hari melewati batas baku",
+          "Mencatat di meja siapa berkas paling lama menunggu"
+        ],
+        "answer_index": 3,
+        "explanation": "Karena hampir semua permohonan disetujui, waktunya habis di sela persetujuan. Catatan dari banyak permintaan memperlihatkan simpul yang menahannya. Batas aman yang baku untuk ukuran ini tidak ada.",
+        "evidence_quote": "memperlihatkan simpul yang paling sering menahan arus",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat perusahaan sama-sama mencatat waktu siklus keputusan. Perusahaan mana yang paling layak memantau ukuran itu lebih sering?",
+        "options": [
+          "Perusahaan yang belanja cabangnya diputuskan direktur utama",
+          "Perusahaan yang belanjanya diputuskan tiap kepala cabang",
+          "Perusahaan yang belanjanya diputuskan tim proyek setempat",
+          "Perusahaan yang belanja cabangnya tumbuh paling cepat"
+        ],
+        "answer_index": 0,
+        "explanation": "Ketika wewenang ditaruh di puncak, lebih banyak keputusan harus naik ke atas. Cabang dan tim proyek yang memutuskan sendiri tidak perlu menaikkan permintaan belanjanya sejauh itu. Belanja yang tumbuh cepat belum memberi tahu di mana keputusannya diambil.",
+        "evidence_quote": "Dalam struktur yang menaruh banyak wewenang di puncak, lebih banyak keputusan harus naik ke atas",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam lima tahun terakhir, perusahaan X meluncurkan 40 produk yang kini menyumbang 6 dari 80 miliar rupiah pendapatannya. Perusahaan Y meluncurkan 5 produk yang menyumbang 20 dari 80 miliar. Mana yang indeks vitalitasnya lebih tinggi?",
+        "options": [
+          "Y, karena seperempat penjualannya berasal dari produk muda",
+          "X, karena sebagian besar penjualannya ditopang produk lama",
+          "X, karena jumlah produk mudanya delapan kali lebih banyak",
+          "Keduanya setara, karena total pendapatan mereka sama besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Indeks ini membandingkan pendapatan dari produk muda dengan total pendapatan: Y mencapai 25 persen dan X hanya 7,5 persen. Banyaknya peluncuran tidak masuk ke dalam rumusnya.",
+        "evidence_quote": "yaitu bagian penjualan yang berasal dari produk yang diluncurkan dalam lima tahun sebelumnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Indeks vitalitas sebuah produsen alat tulis turun dari 22 menjadi 9 persen. Direksi langsung menyimpulkan bahwa tim risetnya kurang kreatif. Apa yang luput dari kesimpulan itu?",
+        "options": [
+          "Indeks itu mencatat hasil penjualan, dan sebabnya masih harus ditelusuri",
+          "Indeks itu mencatat kinerja lima tahun, dan penurunannya belum bisa dinilai",
+          "Indeks itu mencatat banyaknya peluncuran, dan penjualannya belum terlihat",
+          "Indeks itu mencatat biaya riset, dan hasil risetnya belum terlihat"
+        ],
+        "answer_index": 0,
+        "explanation": "Angka yang rendah memberi tahu kecilnya penjualan dari produk muda tanpa menjelaskan sebabnya. Idenya bisa saja tertahan di perjalanan, jadi langkah berikutnya adalah melihat siapa yang harus menyetujuinya dan berapa tim yang perlu diajak bicara.",
+        "evidence_quote": "Ia memberi tahu berapa besar penjualan yang ditopang produk muda, tanpa menjelaskan sebabnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menurut bagan, urusan stok berada di tangan manajer logistik. Peta jaringan informal menunjukkan staf pemasaran hampir selalu menghubungi seorang admin gudang untuk urusan itu. Bacaan awal mana yang paling masuk akal?",
+        "options": [
+          "Peta itu mungkin keliru karena berbeda dari garis resmi",
+          "Admin gudang itu mungkin pemegang resmi wewenang stok",
+          "Pemasaran dan gudang mungkin mengerjakan tugas yang sama",
+          "Jalur resmi untuk urusan stok mungkin sedang disiasati"
+        ],
+        "answer_index": 3,
+        "explanation": "Peta jaringan informal memang bisa berbeda jauh dari garis pelaporan, dan perbedaan itulah yang memberi petunjuk. Peta ini menunjukkan siapa yang dihubungi ketika pekerjaan harus selesai, sedangkan wewenang resmi atas stok menurut bagan tetap di manajer logistik.",
+        "evidence_quote": "perbedaannya dapat menunjukkan di mana struktur formal disiasati orang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan sudah rutin membaca pendapatan per karyawan, rasio biaya administrasi, waktu keputusan, jumlah lapisan persetujuan, dan indeks vitalitas. Tambahan mana yang membuka jenis persoalan yang belum terjangkau?",
+        "options": [
+          "Menelusuri indeks vitalitas untuk tiap lini produk",
+          "Membandingkan lapisan persetujuan untuk tiap jenis belanja",
+          "Menanyai staf tentang prosedur yang paling menghambat mereka",
+          "Memecah rasio biaya administrasi menurut departemen"
+        ],
+        "answer_index": 2,
+        "explanation": "Semua ukuran itu diambil dari laporan, sedangkan sebagian persoalan struktur bersembunyi di jalur informal. Merinci ukuran yang sama per bagian memberi angka lebih banyak dari sumber yang sejenis.",
+        "evidence_quote": "Tanyakan kepada karyawan prosedur mana yang paling memperlambat pekerjaan mereka",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_memilih-model-struktur-yang-tepat.html": [
+      {
+        "question": "Rapat ketiga tentang struktur baru kembali buntu. Satu pihak menyukai matriks, pihak lain menyukai fungsional, dan alasan keduanya terdengar masuk akal. Apa yang perlu disepakati lebih dulu?",
+        "options": [
+          "Unit yang akan dipakai untuk mencoba kedua model secara bergantian",
+          "Hal yang paling menentukan keberhasilan satu atau dua tahun ke depan",
+          "Daftar kelebihan dan kekurangan kedua model secara lebih lengkap",
+          "Jumlah lapis jabatan yang dianggap wajar oleh kedua belah pihak"
+        ],
+        "answer_index": 1,
+        "explanation": "Tujuan menjadi patokan untuk semua langkah sesudahnya, dan tanpa patokan rapat mudah menjadi perdebatan selera. Daftar kelebihan dan hasil percobaan sulit dinilai sebelum jelas apa yang dikejar.",
+        "evidence_quote": "Tanpa patokan, rapat tentang struktur mudah berubah menjadi perdebatan selera tentang kotak dan garis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat perusahaan menuliskan satu kalimat sebagai patokan sebelum memilih struktur. Kalimat mana yang paling bisa dipakai untuk menimbang berbagai model?",
+        "options": [
+          "\"Setiap wilayah kami harus punya kepala sendiri dalam dua tahun\"",
+          "\"Produk baru kami harus lebih cepat sampai ke toko dalam dua tahun\"",
+          "\"Lapis manajer kami harus berkurang menjadi tiga dalam dua tahun\"",
+          "\"Semua produk kami harus dikelola dengan matriks dalam dua tahun\""
+        ],
+        "answer_index": 1,
+        "explanation": "Patokan berisi hal yang menentukan keberhasilan, misalnya biaya, hubungan dengan pelanggan, atau kecepatan produk. Matriks, jumlah lapis, dan kepala wilayah sudah berupa pilihan struktur, padahal itulah yang hendak ditimbang.",
+        "evidence_quote": "produk baru yang lebih cepat sampai ke pasar",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di perusahaan A, draf kontrak terus menumpuk di meja direktur utama. Di perusahaan B, bagian produksi dan penjualan saling menyalahkan setiap kali pesanan terlambat. Dugaan awal mana yang paling sesuai?",
+        "options": [
+          "A terlalu menyebar wewenang, B terlalu sempit membagi tugasnya",
+          "A kekurangan aturan tertulis, B terlalu banyak lapis manajernya",
+          "A lemah menyelaraskan bagiannya, B terlalu memusatkan wewenang",
+          "A terlalu memusatkan wewenang, B lemah menyelaraskan bagiannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Berkas yang menumpuk di puncak bisa menandakan wewenang yang terlalu terpusat. Kebiasaan saling melempar kesalahan bisa menandakan koordinasi antarbagian yang lemah. Keduanya baru dugaan awal dari penelusuran jalur kerja.",
+        "evidence_quote": "Berkas yang terus menumpuk di meja pimpinan puncak bisa menandakan wewenang yang terlalu terpusat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah usulan produk butuh 2 hari untuk dikenali, 15 hari untuk dianalisis, 4 hari untuk disetujui, dan 6 hari untuk dijalankan. Direksi ingin alurnya lebih cepat. Langkah mana yang paling tepat sasaran?",
+        "options": [
+          "Menambah orang untuk tahap pelaksanaan usulan",
+          "Memindahkan persetujuan ke kepala tim pengusul",
+          "Menelusuri apa yang ditunggu selama masa analisis",
+          "Memangkas satu lapis dari tahap persetujuan"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang dicari adalah tahap yang paling rakus waktu, dan di sini tahap itu adalah analisis. Memangkas persetujuan masuk akal bila sebagian besar waktu habis untuk menunggu tanda tangan, padahal di sini hanya 4 dari 27 hari.",
+        "evidence_quote": "Yang kamu cari adalah tahap yang paling rakus waktu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Staf sebuah laboratorium uji sudah lama bekerja dengan prosedur rapi dan pembagian tugas yang jelas. Direksi hendak memindahkan mereka ke struktur tim. Pertimbangan budaya mana yang paling sesuai?",
+        "options": [
+          "Kebiasaan mereka lebih dekat dengan matriks daripada dengan tim",
+          "Kebiasaan mereka akan berganti begitu susunan tim diresmikan",
+          "Kebiasaan mereka biasanya lebih dekat dengan susunan fungsional",
+          "Kebiasaan mereka memudahkan kerja lintas keahlian di dalam tim"
+        ],
+        "answer_index": 2,
+        "explanation": "Tim yang terbiasa dengan prosedur rapi biasanya lebih nyaman dalam susunan fungsional atau mekanistik. Matriks dan tim sama-sama cenderung lebih hidup pada orang yang terbiasa bereksperimen. Pemetaan ini tetap perlu dicocokkan dengan pengamatan sendiri.",
+        "evidence_quote": "Tim yang terbiasa dengan prosedur rapi dan pembagian tugas yang jelas biasanya lebih nyaman dalam susunan fungsional atau mekanistik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pemasok bahan kue ingin unggul lewat paket yang disesuaikan untuk tiap hotel dan tiap kafe, dengan putusan yang diambil di tempat. Model mana yang paling layak dipertimbangkan lebih dulu?",
+        "options": [
+          "Fungsional, dengan staf yang dikelompokkan menurut keahlian",
+          "Divisional, dengan kepala unit untuk tiap jenis pembeli",
+          "Matriks, dengan staf ahli yang melapor kepada dua manajer",
+          "Mekanistik, dengan aturan tertulis dan perintah yang terang"
+        ],
+        "answer_index": 1,
+        "explanation": "Tujuannya adalah keintiman dengan pelanggan, dan kebutuhannya berupa keputusan yang dekat dengan pelanggan. Matriks lebih sepadan dengan kepemimpinan produk, sedangkan fungsional dan mekanistik sepadan dengan keunggulan operasional.",
+        "evidence_quote": "Keputusan yang diambil dekat dengan pelanggan atau wilayah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pabrik mi instan bersaing lewat harga termurah dan rasa yang selalu sama. Sebagai titik awal diskusi, model mana yang paling sepadan dengan disiplin nilai itu?",
+        "options": [
+          "Tim, sebab lapisan manajer yang tipis menekan biaya",
+          "Divisional, sebab tiap wilayah menjaga biayanya sendiri",
+          "Matriks, sebab satu staf bisa dipakai dua manajer",
+          "Fungsional, sebab kerja yang diulang mudah distandarkan"
+        ],
+        "answer_index": 3,
+        "explanation": "Harga murah dan hasil yang seragam mengarah ke keunggulan operasional, yang membutuhkan standar kerja, kendali biaya, dan proses yang bisa diulang. Tim dan matriks dicocokkan dengan kepemimpinan produk, divisional dengan keintiman pelanggan.",
+        "evidence_quote": "Standar kerja, kendali biaya, proses yang bisa diulang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah merek sepatu ingin menjadi yang termurah sekaligus yang paling sering mengeluarkan desain baru. Apa yang terlihat bila keinginan ini dicocokkan dengan tiga disiplin nilai dan model yang sepadan?",
+        "options": [
+          "Tarikan ke arah susunan fungsional dan organik pada saat yang sama",
+          "Petunjuk ke arah matriks karena model itu sepadan dengan kedua tujuannya",
+          "Tarikan ke arah susunan divisional dan mekanistik pada saat yang sama",
+          "Petunjuk ke arah divisional karena unit per pembeli menekan biaya"
+        ],
+        "answer_index": 0,
+        "explanation": "Harga termurah sepadan dengan keunggulan operasional, dan desain baru dengan kepemimpinan produk. Matriks hanya dicocokkan dengan kepemimpinan produk, sedangkan divisional dengan keintiman pelanggan. Pencocokan ini memperlihatkan tarik-menarik tanpa memilihkan jalan keluarnya.",
+        "evidence_quote": "tabel ini membantumu melihat tarik-menarik di antara keduanya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah perusahaan konstruksi hampir meresmikan struktur matriks. Pertanyaan mana yang paling tepat untuk menguji kesiapan orang-orangnya terhadap bentuk itu?",
+        "options": [
+          "Cukupkah prosedur tertulis untuk menjaga hasil tetap seragam?",
+          "Sanggupkah para anggota memutuskan tanpa menunggu atasan?",
+          "Relakah para manajer mengatur orang yang sama bersama-sama?",
+          "Sukakah para pembeli dilayani oleh unit di wilayahnya sendiri?"
+        ],
+        "answer_index": 2,
+        "explanation": "Matriks memakai pelaporan ganda, jadi kesiapan yang diuji adalah kesediaan berbagi wewenang. Kesanggupan memutuskan tanpa menunggu atasan lebih tepat ditanyakan sebelum memakai struktur tim.",
+        "evidence_quote": "tanyakan apakah para manajermu siap berbagi wewenang atas orang yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah jaringan bengkel mencoba struktur baru di satu cabang. Bulan pertama, tidak jelas siapa yang boleh menyetujui belanja suku cadang. Bagaimana temuan ini sebaiknya dipakai?",
+        "options": [
+          "Rancangannya dibenahi dulu di cabang itu sebelum dipakai cabang lain",
+          "Rancangannya dibenahi sambil dipakai semua cabang, sebab masalahnya hanya satu",
+          "Rancangannya diganti model lain, sebab percobaan menunjukkan ketidakcocokan",
+          "Rancangannya dipertahankan, sebab kebingungan bulan pertama akan hilang sendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Percobaan di satu unit dimaksudkan untuk memunculkan masalah selagi taruhannya kecil, lalu memperbaikinya. Membenahi sambil dipakai semua cabang membawa masalah yang sama ke seluruh organisasi, padahal wewenang belanjanya belum jelas.",
+        "evidence_quote": "Masalah yang muncul di sana bisa diperbaiki selagi taruhannya masih kecil",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_mengelola-transisi-antarstruktur.html": [
+      {
+        "question": "Sebuah stasiun televisi hendak berpindah dari struktur fungsional ke struktur tim. Tindakan mana yang termasuk langkah mencairkan (unfreezing)?",
+        "options": [
+          "Meminta para produser mulai melapor kepada ketua tim barunya",
+          "Mengubah penilaian kinerja supaya menghargai hasil tim",
+          "Menyusun ulang jadwal rapat supaya mengikuti pembagian tim",
+          "Memperlihatkan catatan usulan acara yang lama tertahan"
+        ],
+        "answer_index": 3,
+        "explanation": "Mencairkan berarti membuat orang melihat sendiri bahwa susunan lama sudah tidak melayani pekerjaan. Melapor kepada atasan baru termasuk bergerak, sedangkan menyelaraskan penilaian dan rapat termasuk membekukan kembali.",
+        "evidence_quote": "Mencairkan berarti membuat orang melihat sendiri bahwa susunan lama sudah tidak melayani pekerjaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Garis pelaporan baru sudah berjalan enam bulan. Bonus staf masih dihitung kepala departemen lama, dan staf diam-diam tetap meminta arahan darinya. Langkah Lewin mana yang belum tuntas?",
+        "options": [
+          "Bergerak, karena garis pelaporan yang baru belum mulai dijalankan",
+          "Mencairkan, karena staf belum melihat masalah pada susunan lama",
+          "Membekukan, karena penilaian kinerja masih mengikuti jalur lama",
+          "Mencairkan, karena kepala departemen yang lama belum diganti orangnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Membekukan kembali berarti menyelaraskan penilaian kinerja, aturan, dan kebiasaan rapat dengan struktur baru. Selama bonus mengikuti jalur lama, orang punya alasan untuk kembali ke sana walau garis barunya sudah berjalan.",
+        "evidence_quote": "supaya orang tidak diam-diam kembali ke jalur lama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang rekan menyebut model tiga langkah Lewin terlalu sederhana untuk urusan restrukturisasi. Tanggapan mana yang memakai temuan Burnes (2019)?",
+        "options": [
+          "Model itu bertumpu pada gagasan bahwa lingkungan ikut membentuk tindakan",
+          "Model itu lahir dari kajian tentang penolakan karyawan terhadap perubahan",
+          "Model itu sengaja dibatasi pada bagan, aturan, dan garis pelaporan",
+          "Model itu disarikan dari pengamatan pada lebih dari seratus perusahaan"
+        ],
+        "answer_index": 0,
+        "explanation": "Burnes menunjukkan tiga langkah itu berdiri di atas teori medan, gagasan yang sama dengan rumus perilaku sebagai fungsi orang dan lingkungan. Pengamatan pada lebih dari 100 perusahaan adalah milik Kotter, dan kajian penolakan dikaitkan dengan Coch dan French.",
+        "evidence_quote": "menunjukkan bahwa tiga langkah itu berdiri di atas teori medan Lewin",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam bagan baru, anggaran yang dulu dipegang seorang kepala gudang dibagi ke unit lain. Sejak itu ia menentang setiap rapat perubahan. Sikap mana yang paling sesuai untuk pemimpinnya?",
+        "options": [
+          "Menunggu ia terbiasa, sebab penolakan itu reaksi yang wajar",
+          "Mengulang data efisiensi sampai keberatannya berkurang",
+          "Mencari tahu apa yang ia rasa hilang, lalu menanggapinya",
+          "Mengembalikan anggarannya, sebab rasa kehilangan itu nyata"
+        ],
+        "answer_index": 2,
+        "explanation": "Penolakan diperlakukan sebagai informasi tentang apa yang dirasa hilang, lalu dijawab. Reaksi itu memang wajar, tetapi menunggu saja meninggalkan bagian menjawabnya, dan mengembalikan anggaran membatalkan rancangan sebelum masalahnya dipahami.",
+        "evidence_quote": "memperlakukan penolakan sebagai informasi tentang apa yang dirasa hilang, lalu menjawabnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "William Bridges memisahkan perubahan dari transisi. Peristiwa mana yang tergolong transisi?",
+        "options": [
+          "Seorang staf diminta berhenti memakai nama tim lamanya",
+          "Seorang staf mulai dinilai oleh atasan yang baru ditunjuk",
+          "Seorang staf dipindahkan ke lantai tempat tim barunya bekerja",
+          "Seorang staf perlahan berhenti merasa milik tim lamanya"
+        ],
+        "answer_index": 3,
+        "explanation": "Transisi adalah proses di dalam diri orang yang mengalaminya. Permintaan soal nama tim, perpindahan lantai, dan penilai yang baru terjadi di luar diri, sehingga tergolong perubahan meskipun menyentuh orang yang sama.",
+        "evidence_quote": "dari transisi, yaitu proses di dalam diri orang yang mengalaminya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua bulan setelah bagan baru berlaku, staf sebuah kantor sudah berhenti memakai prosedur lama. Mereka bekerja ragu-ragu dan sering menanyakan hal yang sama. Bacaan mana yang sejalan dengan model Bridges?",
+        "options": [
+          "Mereka di zona netral, sebab cara baru masih terasa asing",
+          "Mereka di tahap akhir, sebab cara lama belum dilepaskan",
+          "Mereka di zona netral, sebab bagan barunya belum berlaku",
+          "Mereka di awal yang baru, sebab bagannya sudah resmi"
+        ],
+        "answer_index": 0,
+        "explanation": "Zona netral adalah masa ketika cara lama sudah ditinggalkan dan cara baru belum terasa milik sendiri. Bagannya di sini sudah berlaku dua bulan, tetapi tanggal resmi tidak menentukan tahap batin orang.",
+        "evidence_quote": "masa ketika cara lama sudah ditinggalkan tetapi cara baru belum terasa milik sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pabrik furnitur menjadwalkan perpindahan struktur selama tiga tahun. Rencana mana yang paling memenuhi saran tentang kemenangan jangka pendek?",
+        "options": [
+          "Semua lini berpindah serentak, lalu target tiga tahunnya dipajang di setiap ruangan",
+          "Satu lini berpindah dulu, lalu hasil terukurnya dibagikan luas pada akhir tahun pertama",
+          "Semua lini berpindah serentak, lalu hasil terukurnya dibagikan luas pada akhir tahun ketiga",
+          "Satu lini berpindah dulu, lalu hasil terukurnya dibagikan luas pada akhir tahun ketiga"
+        ],
+        "answer_index": 1,
+        "explanation": "Menurut pengamatan Kotter, orang ingin melihat bukti meyakinkan dalam 12 sampai 24 bulan, jadi menunggu akhir tahun ketiga terlalu lama. Target yang dipajang baru berupa janji, sedangkan yang dicari adalah hasil.",
+        "evidence_quote": "orang ingin melihat bukti meyakinkan dalam 12 sampai 24 bulan bahwa usaha itu membuahkan hasil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah perusahaan memperkirakan keterampilan yang kelak dibutuhkan saat beralih ke bentuk jaringan. Keterampilan mana yang paling patut disiapkan untuk staf intinya?",
+        "options": [
+          "Merundingkan mutu dan jadwal dengan perusahaan luar",
+          "Berbagi wewenang atas satu staf dengan manajer lain",
+          "Mengawasi dari dekat sejumlah kecil bawahan langsung",
+          "Menyusun prosedur rinci untuk pabrik milik sendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam bentuk jaringan, sebagian fungsi dipegang mitra, sehingga kemampuan bernegosiasi menjadi penting. Berbagi wewenang atas satu staf adalah tuntutan struktur matriks.",
+        "evidence_quote": "misalnya kemampuan bernegosiasi dengan mitra ketika organisasi beralih ke bentuk jaringan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Beberapa staf dari tiap departemen diajak merancang alur kerja baru. Direktur menaruh banyak harapan pada cara ini. Harapan mana yang dasarnya paling kuat?",
+        "options": [
+          "Mereka akan berhenti menolak begitu sarannya dimasukkan",
+          "Mereka akan meyakinkan rekan lain supaya ikut setuju",
+          "Mereka akan melewati zona netral lebih cepat dari rekannya",
+          "Mereka akan mengerti mengapa alurnya disusun seperti itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang yang ikut merancang tahu alasan di balik setiap garis. Apakah partisipasi selalu meredam penolakan masih perlu dibuktikan di organisasi sendiri, dan tiap orang melewati zona netral dengan kecepatan masing-masing.",
+        "evidence_quote": "Yang jelas, orang yang ikut merancang tahu alasan di balik setiap garis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Delapan bulan setelah restrukturisasi, semua staf bisa menyebut atasan dan tugas barunya. Jarak dari ide sampai eksekusi masih 40 hari, sama seperti dulu. Penilaian mana yang paling adil?",
+        "options": [
+          "Struktur barunya sudah membeku dengan baik, sebab tugas tiap orang jelas",
+          "Garis lapornya sudah dikenal, tetapi alurnya belum lebih cepat",
+          "Struktur barunya ditolak staf, sebab jalur birokrasi lama masih dipakai",
+          "Struktur barunya belum dijalankan, sebab jarak idenya tidak berubah"
+        ],
+        "answer_index": 1,
+        "explanation": "Penilaian memakai beberapa pertanyaan, dan di sini jawabannya terbelah: tugas dan pelaporan sudah jelas, sedangkan jarak ide sampai eksekusi belum memendek. Data ini tidak menyebut apakah orang masih menempuh jalur lama.",
+        "evidence_quote": "Apakah jarak dari ide sampai eksekusi menjadi lebih pendek?",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

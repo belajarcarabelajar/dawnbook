@@ -1,0 +1,1457 @@
+{
+  "book": "filosofi-stoikisme",
+  "chapters": {
+    "content/01_pengenalan-stoikisme-seni-menavigasi-badai-kehidupan.html": [
+      {
+        "question": "Temanmu sudah membaca lima buku Stoik dan hafal banyak kutipannya. Saat rencananya gagal, ia tetap meledak seperti dulu. Kalau Stoikisme diibaratkan dokter jiwa, bagaimana keadaannya digambarkan?",
+        "options": [
+          "Ia memegang resep untuk penyakit yang berbeda",
+          "Ia memegang resep yang isinya belum lengkap",
+          "Ia memegang resep yang obatnya belum diminum",
+          "Ia meminum obat yang takarannya masih terlalu kecil"
+        ],
+        "answer_index": 2,
+        "explanation": "Obat dari kaum Stoik berupa cara berpikir, dan obat itu baru bekerja saat dipraktikkan. Membaca dan menghafal setara dengan memegang resep. Menganggap resepnya belum lengkap akan membuatnya menambah bacaan, padahal yang kurang adalah praktiknya.",
+        "evidence_quote": "Belajar Stoikisme tanpa mempraktikkannya sama seperti membaca resep dokter tanpa meminum obatnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Usaha seorang pedagang sedang laris dan namanya dikenal di seluruh kota. Kalau kaum Stoik ingin tahu apakah ia sungguh bahagia, apa yang akan mereka periksa?",
+        "options": [
+          "Besarnya manfaat usahanya bagi warga kota",
+          "Kepuasannya setiap kali melihat hasil usahanya",
+          "Mutu wataknya dan caranya memaknai kejadian",
+          "Keseimbangan antara kerja, keluarga, dan istirahatnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Menurut kaum Stoik, kebahagiaan sejati bertumpu pada karakter dan cara seseorang mengolah apa yang terjadi. Usaha yang laris dan nama yang dikenal termasuk keadaan eksternal, sehingga keduanya tidak menentukan kebahagiaan itu.",
+        "evidence_quote": "kebahagiaan sejati bergantung pada **kualitas karakter kita** dan cara kita memproses setiap kejadian di dunia ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat peserta diskusi mengajukan pertanyaan tentang kesetiaan. Pertanyaan mana yang paling khas bagi filsafat kaum Stoik?",
+        "options": [
+          "Apakah orang yang setia karena takut masih bisa disebut setia?",
+          "Apa yang membuat sebuah janji mengikat orang yang mengucapkannya?",
+          "Bagaimana aku tahu bahwa kesetiaan itu baik pada dirinya sendiri?",
+          "Bagaimana aku menepati janji saat tawaran lain lebih menguntungkan?"
+        ],
+        "answer_index": 3,
+        "explanation": "Kaum Stoik memperlakukan filsafat sebagai cara hidup, jadi mereka bertanya bagaimana sebuah kebajikan dijalankan dalam situasi nyata. Pertanyaan tentang hakikat dan batas arti kesetiaan terdengar dalam, tetapi termasuk jenis teoretis.",
+        "evidence_quote": "**Stoikisme (Praktis):** Membahas \"Bagaimana saya tetap bersikap adil saat rekan kerja mengkhianati saya?\"",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Empat orang menceritakan rasa puas yang sedang mereka alami. Rasa puas siapa yang paling dekat dengan eudaimonia?",
+        "options": [
+          "Ia puas karena menjalani hidup dengan akal dan watak terbaiknya",
+          "Ia puas karena masalah besar dalam hidupnya sudah terselesaikan",
+          "Ia puas karena keluarga dan pekerjaannya berjalan sesuai harapan",
+          "Ia puas karena bisa menikmati hal kecil dengan sepenuh hati"
+        ],
+        "answer_index": 0,
+        "explanation": "Eudaimonia adalah kepuasan mendalam dari hidup yang sesuai dengan potensi terbaik manusia sebagai makhluk rasional. Menikmati hal kecil memang menyenangkan, tetapi rasa senang yang sesaat belum sampai ke sana.",
+        "evidence_quote": "kepuasan mendalam karena kita hidup sesuai dengan potensi terbaik kita sebagai manusia rasional",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang yang mencapai ataraxia diibaratkan sebagai gunung. Apa yang terjadi pada gunung itu ketika badai datang?",
+        "options": [
+          "Puncaknya diterpa, sedangkan dasarnya tidak goyah",
+          "Puncaknya diterpa, lalu gunung itu tumbuh lebih tinggi",
+          "Puncaknya tetap cerah karena badai menjauh darinya",
+          "Tubuhnya terkikis perlahan, dan ia merelakannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Badai melambangkan masalah hidup, dan masalah itu tetap datang kepada orang yang tenteram. Yang terjaga adalah fondasi batinnya, sehingga ketenteraman tidak bergantung pada hilangnya masalah.",
+        "evidence_quote": "cuaca di puncak mungkin badai (masalah hidup), tetapi fondasi kamu tetap kokoh dan tidak tergoyahkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah gagal panen, seorang petani menilai keadaannya dengan jernih dan merelakan hasilnya. Sejak itu ia merenung setiap hari. Ketenangan Stoik dirumuskan dari tiga unsur. Apa yang masih kurang padanya?",
+        "options": [
+          "Perenungan yang lebih terarah pada karakternya",
+          "Langkah baik yang masih bisa ia ambil",
+          "Kerelaan yang lebih dalam atas nasibnya",
+          "Penilaian yang lebih jernih atas sebab gagalnya panen"
+        ],
+        "answer_index": 1,
+        "explanation": "Tiga unsurnya adalah persepsi yang tepat, tindakan yang benar, dan penerimaan terhadap takdir. Petani itu sudah melihat dengan jernih dan sudah menerima. Menambah renungan memperkuat unsur yang sudah ada, sedangkan urusan dalam kendalinya masih menunggu tindakan.",
+        "evidence_quote": "**Jika berada di bawah kendali kamu:** ambil tindakan terbaik dengan kebajikan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kue pesananmu hancur di jalan beberapa jam sebelum acara dimulai. Pertanyaan mana yang dipakai seorang Stoik untuk menyaring kejadian ini?",
+        "options": [
+          "Apakah kejadian ini masih akan kuingat tahun depan?",
+          "Pelajaran apa yang tersembunyi di balik kejadian ini?",
+          "Siapa yang seharusnya memperbaiki keadaan ini?",
+          "Bagian mana dari urusan ini yang ada di tanganku?"
+        ],
+        "answer_index": 3,
+        "explanation": "Saringan kaum Stoik memilah kejadian menurut kendali. Setelah tahu mana yang bisa kamu atur, kamu bertindak sebaik mungkin di sana dan menerima sisanya dengan tenang. Mencari pelajaran memang berguna, tetapi belum memilah apa pun.",
+        "evidence_quote": "Seorang Stoik belajar menyaring setiap kejadian yang datang dengan bertanya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin bernyanyi di acara kampung, tetapi terus memikirkan apa kata orang nanti. Bagaimana gagasan indifferent menanggapi kekhawatiran itu?",
+        "options": [
+          "Nama baik adalah kebajikan yang tumbuh dari keberanian",
+          "Nama baik di mata orang tidak menentukan mutu moralmu",
+          "Nama baik akan mengikuti orang yang niatnya sudah tulus",
+          "Nama baik cukup dijaga di mata orang yang terdekat"
+        ],
+        "answer_index": 1,
+        "explanation": "Kaum Stoik menggolongkan reputasi sebagai indifferent, yaitu hal yang tidak penting secara moral. Niat yang tulus pun tidak menjanjikan nama baik, karena pendapat orang berada di luar diri kita.",
+        "evidence_quote": "Stoikisme mengajarkan bahwa reputasi adalah \"hal yang tidak penting secara moral\" (*indifferent*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah tertarik pada Stoikisme, seorang pengusaha berencana menjual asetnya dan menyepi di pegunungan. Tanggapan mana yang sesuai dengan ajaran itu?",
+        "options": [
+          "Ia perlu menyepi dulu sampai karakternya cukup kuat",
+          "Ia cukup tinggal di kota dengan harta seperlunya",
+          "Ia boleh menyimpan hartanya asal tidak lagi menambahnya",
+          "Ia bisa menjalankannya sambil tetap berusaha dan bergaul"
+        ],
+        "answer_index": 3,
+        "explanation": "Stoikisme tidak menuntut orang membuang harta atau menjadi pertapa. Membatasi harta atau menyepi sebentar tetap berupa syarat yang tidak diminta. Yang dilatih adalah stabilitas dari dalam, dan latihan itu berlangsung di tengah kehidupan biasa.",
+        "evidence_quote": "Stoikisme tidak meminta kamu untuk membuang harta atau menjadi pertapa.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam sebulan, empat hal ini terjadi. Mana yang menurut ukuran kaum Stoik merusak karaktermu, lebih dari sekadar mengganggu rencanamu?",
+        "options": [
+          "Kamu diam saat orang lain disalahkan atas kelalaianmu",
+          "Kamu kalah dalam lomba yang disiapkan selama setahun",
+          "Kamu dituduh curang di depan teman-teman dekatmu",
+          "Kamu bangkrut dan menjadi bahan omongan sekampung"
+        ],
+        "answer_index": 0,
+        "explanation": "Kebangkrutan, tuduhan, dan kekalahan terasa berat, tetapi semuanya datang dari luar, jadi yang terganggu adalah rencanamu. Membiarkan orang lain menanggung kelalaianmu adalah tindakanmu sendiri, dan di situlah karakter dipertaruhkan.",
+        "evidence_quote": "Apakah kejadian itu sebenarnya merusak karakter diri, atau hanya mengganggu rencana?",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_sejarah-dan-evolusi-stoikisme-dari-teras-athena-ke-istana-romawi.html": [
+      {
+        "question": "Empat orang baru saja kehilangan usahanya. Siapa yang menanggapinya seperti Zeno menanggapi kapalnya yang karam?",
+        "options": [
+          "Ia memakai kejadian itu untuk pindah ke bidang yang lebih ia cintai",
+          "Ia menghibur diri bahwa harta memang kurang penting baginya",
+          "Ia membangun usaha yang sama dari awal supaya hidupnya cepat pulih",
+          "Ia menerima kejadian itu dan menunggu nasib baik menggantinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Zeno memakai kecelakaan itu sebagai peluang untuk beralih ke filsafat, bidang yang lebih ia cintai. Menerima lalu menunggu ganti melewatkan sisi itu, karena hasil baiknya datang dari langkah yang ia ambil sendiri.",
+        "evidence_quote": "Zeno melihatnya sebagai peluang untuk beralih profesi ke bidang yang lebih ia cintai (filsafat)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah komunitas ingin membuka kelas filsafat dengan semangat yang sama seperti kelas Zeno di Stoa Poikile. Tempat mana yang paling mewakili semangat itu?",
+        "options": [
+          "Perpustakaan kota yang ramah kepada anggotanya",
+          "Pojok alun-alun yang ramai dilewati warga",
+          "Rumah pengajar yang hangat bagi murid pilihannya",
+          "Aula kampus yang gratis bagi seluruh mahasiswa"
+        ],
+        "answer_index": 1,
+        "explanation": "Zeno mengajar di teras umum, dan pilihan tempat itu menandakan bahwa ajarannya ditujukan bagi semua orang. Aula yang gratis pun tetap membatasi siapa yang boleh datang, sehingga lebih mirip sekolah filsafat lain yang tertutup.",
+        "evidence_quote": "Ini menunjukkan bahwa filsafat ini adalah untuk **semua orang**.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah naskah Stoik memuat aturan penalaran yang ketat dan uraian lengkap tentang susunan alam semesta. Dilihat dari pusat perhatian tiap masa, dari mana naskah itu paling mungkin berasal?",
+        "options": [
+          "Stoa Madya, saat ajarannya masuk ke kalangan elit Romawi",
+          "Stoa Akhir, saat ajarannya dipegang negarawan dan kaisar",
+          "Stoa Awal, saat sistem ajarannya masih dibangun dari dasar",
+          "Masa Renaisans, saat ajarannya muncul kembali"
+        ],
+        "answer_index": 2,
+        "explanation": "Stoa Awal memusatkan perhatian pada sistem logika, fisika, dan etika yang ketat. Pada masa Romawi akhir, pembahasan logika dan fisika justru berkurang karena perhatian beralih ke etika dan karakter.",
+        "evidence_quote": "Pada fase ini, Stoikisme fokus pada pengembangan sistem logika, fisika (pemahaman alam semesta), dan etika yang sangat ketat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Logika Stoik mengenal bentuk penalaran yang berawal dari kalimat \"jika\". Diketahui: jika alarm berbunyi, gerbang ditutup. Penalaran mana yang mengikuti bentuk itu?",
+        "options": [
+          "Gerbang terbuka, maka alarm rusak",
+          "Alarm diam, maka gerbang terbuka",
+          "Gerbang ditutup, maka alarm berbunyi",
+          "Alarm berbunyi, maka gerbang ditutup"
+        ],
+        "answer_index": 3,
+        "explanation": "Bentuknya adalah: jika P maka Q, P terjadi, maka Q terjadi. Penalarannya bergerak dari syarat ke akibat. Menyimpulkan bunyi alarm dari gerbang yang tertutup membalik arahnya, dari Q ke P.",
+        "evidence_quote": "*Logika Stoik:* Jika $P$ maka $Q$; dan $P$ terjadi; maka $Q$ terjadi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Panaetius dan Posidonius hidup pada masa ketika sebagian doktrin Stoik diubah. Apa yang mendorong perubahan itu?",
+        "options": [
+          "Dasar logikanya dipatahkan oleh kaum Sinis di Athena",
+          "Isinya dianggap terlalu dekat dengan ajaran agama",
+          "Uraian fisikanya kalah oleh temuan astronomi yang baru",
+          "Kekakuannya sulit diterima orang Romawi yang serba praktis"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada masa Stoa Madya, ajaran ini mulai menyebar ke Roma, dan beberapa doktrin yang kaku dilunakkan agar bisa diterima di sana. Posidonius memang dekat dengan astronomi, tetapi ia justru menghubungkannya dengan Stoikisme.",
+        "evidence_quote": "melunakkan beberapa doktrin yang dianggap terlalu kaku agar lebih bisa diterima oleh masyarakat Romawi yang praktis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa Stoikisme begitu disukai orang Romawi?",
+        "options": [
+          "Ajarannya melengkapi pengetahuan mereka tentang semesta",
+          "Ajarannya dibawa oleh guru yang dekat dengan kaum elit",
+          "Ajarannya memberi mereka ketenangan di luar urusan tugas",
+          "Ajarannya sejalan dengan rasa tugas dan disiplin mereka"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang Romawi menghargai tugas, disiplin, dan keteguhan hati, dan Stoikisme sejalan dengan watak itu. Panaetius memang mengenalkannya kepada elit politik, tetapi itu menjelaskan jalan masuknya. Teori tentang semesta justru berubah menjadi seni untuk hidup di tangan mereka.",
+        "evidence_quote": "Mereka adalah orang-orang yang menghargai tugas (*duty*), disiplin, dan keteguhan hati.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pejabat Romawi bertanya, \"Bagaimana aku tetap teguh kalau jabatanku dicabut?\" Bila Stoikisme digambarkan sebagai pohon buah, bagian mana yang sedang ia cari?",
+        "options": [
+          "Akar, karena ia menanyakan alasan yang kokoh",
+          "Batang, karena ia menanyakan jalannya nasib",
+          "Buah, karena ia menanyakan cara bersikap",
+          "Akar, karena ia menanyakan sumber kekuatan"
+        ],
+        "answer_index": 2,
+        "explanation": "Pertanyaannya menyangkut cara hidup, dan itu wilayah Etika, yaitu buah dari pohon tersebut. Kata teguh mengingatkan pada akar, tetapi akar di sini melambangkan Logika yang memberi struktur.",
+        "evidence_quote": "mereka langsung ingin memetik dan memakan **buahnya**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pewaris bertanya bagaimana memiliki banyak uang tanpa dikuasai olehnya. Pemikiran tokoh mana yang paling langsung membahas pertanyaannya?",
+        "options": [
+          "Zeno, pendiri aliran yang dulu berdagang kain ungu",
+          "Seneca, negarawan yang menjadi penasihat kaisar",
+          "Marcus Aurelius, kaisar yang memimpin Romawi",
+          "Epictetus, mantan budak yang fisiknya cacat"
+        ],
+        "answer_index": 1,
+        "explanation": "Seneca termasuk orang terkaya di Roma, dan pemikirannya membahas cara memakai kekayaan tanpa menjadi budaknya. Marcus Aurelius menghadapi godaan yang mirip, tetapi yang ia jaga adalah kerendahan hati di tengah kekuasaan.",
+        "evidence_quote": "Bagaimana menggunakan kekayaan tanpa menjadi budaknya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Toko buku sebuah keluarga sepi karena pembeli pindah ke internet. Pegangan mereka sejak dulu adalah jujur soal kondisi buku. Langkah mana yang paling mirip dengan cara Stoikisme bertahan dari Yunani ke Romawi?",
+        "options": [
+          "Berjualan daring dan menulis keterangan seperti penjual lain",
+          "Menutup toko dan mencari usaha yang lebih sesuai zaman",
+          "Berjualan daring dan tetap menyebut cacat setiap buku",
+          "Bertahan di toko dan tetap menyebut cacat setiap buku"
+        ],
+        "answer_index": 2,
+        "explanation": "Stoikisme menyesuaikan diri dengan zamannya sambil memegang prinsip intinya. Bertahan di toko menjaga prinsip tanpa menyesuaikan diri, sedangkan meniru keterangan penjual lain menyesuaikan diri tanpa menjaga prinsip.",
+        "evidence_quote": "kita juga harus mampu beradaptasi tanpa kehilangan prinsip inti kita",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang yang menjalani Stoikisme menangis saat sahabatnya pindah ke negara lain. Temannya berkata, \"Berarti ajaranmu gagal.\" Tanggapan mana yang sesuai dengan Stoikisme?",
+        "options": [
+          "Ajaran ini berhasil selama sedih itu tidak menghancurkannya",
+          "Ajaran ini belum tuntas, karena perpisahan adalah hal yang netral",
+          "Ajaran ini berhasil selama sedih itu tidak terlihat orang lain",
+          "Ajaran ini belum tuntas, karena akalnya belum menghapus sedih itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Stoikisme membangun ketangguhan batin agar seseorang tidak hancur oleh kesulitan, dan orang yang menjalaninya tetap punya perasaan. Rasa sedih yang disembunyikan atau dihapus tidak menjadi ukurannya.",
+        "evidence_quote": "Orang yang menjalaninya tetap punya perasaan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_konsep-utama-dikotomi-kendali.html": [
+      {
+        "question": "Seorang pelamar mendaftar hal-hal yang memengaruhi wawancara kerjanya besok. Mana yang menurut Epictetus termasuk wilayah di bawah kendalinya?",
+        "options": [
+          "Kebugaran tubuhnya setelah tidur yang cukup",
+          "Kesan pewawancara terhadap kejujurannya",
+          "Caranya menanggapi pertanyaan yang sulit",
+          "Persiapan yang ia lakukan minggu lalu"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang sepenuhnya kita kuasai hanya penilaian, niat, dan respons kita saat ini. Tubuh bisa tiba-tiba sakit walau sudah dijaga, kesan orang adalah hak mereka, dan persiapan minggu lalu termasuk masa lalu yang tidak bisa diubah.",
+        "evidence_quote": "**Tindakan/Respons kita:** Bagaimana kita memilih untuk bersikap saat ini.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang rutin berolahraga dan menjaga makannya. Mengapa kaum Stoik tetap menaruh kesehatan di wilayah luar kendali?",
+        "options": [
+          "Usaha sebaik itu belum menjamin tubuhnya bebas sakit",
+          "Kesehatan sudah ditetapkan takdir, apa pun usahanya",
+          "Sehat atau sakit tidak menentukan mutu karakternya",
+          "Pilihan makannya banyak dipengaruhi orang di sekitarnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Ukuran luar kendali adalah hasil yang tidak bisa dijamin penuh, sekeras apa pun usahanya. Kaitannya dengan karakter tidak dipakai untuk memilah kendali. Merawat tubuh dan memeriksakan diri ke dokter tetap termasuk tindakan yang bisa kamu pilih.",
+        "evidence_quote": "Kita bisa berolahraga, tapi penyakit atau penuaan tetap bisa datang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peserta lomba masak sudah mengerahkan kemampuannya, lalu kalah karena juri lebih menyukai rasa pedas. Kalau ia berpikir seperti pemanah Stoik, dari mana rasa puasnya berasal?",
+        "options": [
+          "Dari kenyataan bahwa ia kalah oleh hal di luar dirinya",
+          "Dari pelajaran yang ia petik tentang selera juri",
+          "Dari caranya mengerjakan masakan hari itu",
+          "Dari keyakinan bahwa masakannya tetap paling lezat"
+        ],
+        "answer_index": 2,
+        "explanation": "Pemanah Stoik puas bila ia sudah membidik sebaik mungkin, entah anak panahnya mengenai target atau tidak. Selera juri mirip embusan angin. Mengetahui hal itu mencegah frustrasi, sedangkan rasa puasnya lahir dari usaha yang ia curahkan.",
+        "evidence_quote": "Seorang pemanah Stoik akan merasa puas jika ia telah memanah dengan sebaik-baiknya (*internal*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menulis cerita anak dan ingin menerbitkannya. Bila proses itu dibaca lewat perumpamaan pemanah, saat mana yang setara dengan lepasnya anak panah?",
+        "options": [
+          "Saat kamu memutuskan naskahmu selesai",
+          "Saat naskahmu masuk ke meja penerbit",
+          "Saat kamu mulai menulis kalimat pertama",
+          "Saat kamu memilih penerbit yang cocok"
+        ],
+        "answer_index": 1,
+        "explanation": "Begitu anak panah lepas, pemanah tidak lagi memegang kendali. Memilih penerbit dan memutuskan naskah selesai masih termasuk persiapan dan bidikan, sedangkan penilaian penerbit sudah di luar tanganmu.",
+        "evidence_quote": "Begitu anak panah terlepas dari busurnya, ia tidak lagi memiliki kendali.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Empat orang menyebutkan syarat ketenangan mereka. Siapa yang menurut kaum Stoik menyerahkan kunci kebahagiaannya kepada pihak lain?",
+        "options": [
+          "\"Aku tenang kalau aku menepati janjiku kepada atasan\"",
+          "\"Aku tenang kalau aku berhasil membuat keluargaku bahagia\"",
+          "\"Aku tenang kalau aku menolak ajakan yang kuanggap salah\"",
+          "\"Aku tenang kalau aku sudah berusaha sabar kepada keluargaku\""
+        ],
+        "answer_index": 1,
+        "explanation": "Kebahagiaan keluarga terdengar mulia sebagai tujuan, tetapi hasil itu bergantung pada perasaan mereka, jadi ketenangannya ikut berada di tangan mereka. Tiga syarat lainnya bertumpu pada tindakan sendiri, sehingga bisa dipenuhi apa pun hasil akhirnya.",
+        "evidence_quote": "kamu sedang memberikan kunci kebahagiaan kamu kepada bos kamu atau situasi kantor",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Malam sebelum pengumuman beasiswa, seorang siswa menyegarkan laman pengumuman puluhan kali dengan hati gelisah. Menurut kaum Stoik, apa sumber konflik batinnya?",
+        "options": [
+          "Ia mencampur urusan panitia dengan urusannya sendiri",
+          "Ia belum menyiapkan rencana kalau hasilnya buruk",
+          "Ia belum yakin bahwa usahanya sudah cukup baik",
+          "Ia menginginkan sesuatu yang bersifat duniawi"
+        ],
+        "answer_index": 0,
+        "explanation": "Kaum Stoik menunjuk satu kesalahan, yaitu mencampuradukkan hal yang bisa dikendalikan dengan yang tidak. Putusan ada di tangan panitia, sedangkan bagiannya selesai ketika berkas dikirim. Kegelisahan yang berat tetap baik dibicarakan dengan orang tepercaya atau tenaga profesional.",
+        "evidence_quote": "**mencampuradukkan apa yang bisa kamu kendalikan dengan apa yang tidak.**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pendengar menulis bahwa suara siniarmu (podcast) terlalu kecil. Langkah mana yang bekerja di wilayah kendalimu sendiri?",
+        "options": [
+          "Membuatnya percaya bahwa siniarmu digarap serius",
+          "Menimbang benar tidaknya keluhan itu",
+          "Memastikan ia kembali pada episode berikutnya",
+          "Menjaga agar pendengar lain tetap puas"
+        ],
+        "answer_index": 1,
+        "explanation": "Penilaian dan responsmu berada dalam kendalimu, termasuk memeriksa apakah sebuah kritik berguna untuk perbaikan. Kepercayaan si penulis, kepuasan pendengar lain, dan keputusannya untuk kembali berada di tangan mereka.",
+        "evidence_quote": "Menentukan apakah kritik itu benar (untuk perbaikan diri)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah bertengkar dengan saudaramu, kamu membuat dua kolom: A untuk hal yang bisa kamu lakukan, B untuk hal yang tidak bisa kamu ubah. Catatan mana yang salah tempat?",
+        "options": [
+          "Kolom A: caraku menilai kemarahannya",
+          "Kolom B: ucapan kasarku kemarin sore",
+          "Kolom B: ceritanya kepada ibu tentang aku",
+          "Kolom A: ia memaafkanku minggu ini"
+        ],
+        "answer_index": 3,
+        "explanation": "Memaafkan adalah keputusan saudaramu, jadi tempatnya di kolom B. Ucapanmu kemarin memang berasal dari dirimu, tetapi sudah menjadi masa lalu. Yang masih bisa kamu kerjakan adalah penilaian dan sikapmu mulai sekarang.",
+        "evidence_quote": "Kolom A untuk hal-hal yang bisa kamu ubah/lakukan (Internal). Kolom B untuk hal-hal yang tidak bisa kamu ubah (Eksternal).",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sungai di kampungmu kotor. Seorang warga berkata, \"Itu di luar kendali kita, jadi lepaskan saja.\" Tanggapan mana yang sesuai dengan dikotomi kendali?",
+        "options": [
+          "Sungai bersih ada dalam kendali kita, asal seluruh warga bergerak",
+          "Sungainya di luar kendali, jadi cukup batin kita yang dijaga jernih",
+          "Hasilnya di luar kendali, tetapi kita tetap bisa ikut merawatnya",
+          "Hasilnya di luar kendali, jadi tunggu sampai yang berwenang bergerak"
+        ],
+        "answer_index": 2,
+        "explanation": "Dikotomi kendali tidak mengajarkan sikap pasif. Berhenti mencemaskan hal yang sia-sia menyisakan lebih banyak tenaga untuk hal yang bisa kita pengaruhi. Gerak seluruh warga pun belum menjamin hasil akhirnya.",
+        "evidence_quote": "Dengan berhenti mencemaskan hal yang sia-sia, kita memiliki energi yang jauh lebih besar untuk mengerjakan hal-hal yang benar-benar bisa kita pengaruhi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mendaftar lomba lari dan ingin memasang target yang sejalan dengan dikotomi kendali. Target mana yang paling cocok?",
+        "options": [
+          "Memperbaiki catatan waktu sedikit demi sedikit",
+          "Menjadi contoh yang menyemangati teman-teman",
+          "Berlari dengan tenang dan finis tanpa cedera",
+          "Menjalani jadwal latihan sesuai rencana"
+        ],
+        "answer_index": 3,
+        "explanation": "Fokusnya diarahkan pada proses, sedangkan hasil dilepaskan. Catatan waktu tampak seperti urusan pribadi, tetapi tetap berupa hasil akhir. Kondisi tubuh saat finis dan semangat teman-teman juga tidak bisa dijamin.",
+        "evidence_quote": "Arahkan fokus kamu pada *proses*, dan lepaskan *hasil*.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_tiga-pilar-stoikisme-logika-fisika-dan-etika.html": [
+      {
+        "question": "Seseorang berniat baik dan paham keteraturan alam, tetapi mudah mengiyakan alasan apa pun yang terdengar meyakinkan. Dalam analogi taman kaum Stoik, bagian mana yang perlu ia benahi?",
+        "options": [
+          "Buah yang dipanen dari taman",
+          "Tanah yang menopang taman",
+          "Pagar yang mengelilingi taman",
+          "Pohon yang tumbuh di taman"
+        ],
+        "answer_index": 2,
+        "explanation": "Pagar melambangkan Logika, pelindung dari argumen palsu dan emosi yang menyesatkan. Tanah dan pohon melambangkan Fisika, sedangkan buah melambangkan Etika. Orang ini sudah punya keduanya, tetapi taman tanpa pagar akan hancur.",
+        "evidence_quote": "Ia melindungi taman dari penyusup (argumen palsu dan emosi yang menyesatkan)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang ahli menguasai aturan penalaran dan susunan alam semesta versi kaum Stoik, tetapi perilakunya sehari-hari belum tersentuh. Bila ia diibaratkan taman, bagaimana keadaannya?",
+        "options": [
+          "Berbuah lebat, tetapi belum ada yang memetik",
+          "Terpagar dan subur, tetapi belum berbuah",
+          "Subur dan berbuah, tetapi belum berpagar",
+          "Terpagar dan berbuah, tetapi tanahnya gersang"
+        ],
+        "answer_index": 1,
+        "explanation": "Penalaran adalah pagarnya dan pemahaman alam adalah tanah serta pohonnya. Buahnya adalah Etika, yaitu cara bertindak, dan bagian itulah yang membuat kedua usaha lainnya tidak sia-sia.",
+        "evidence_quote": "tanpa buah (Etika), seluruh usaha tersebut menjadi sia-sia",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pesanmu belum dibalas sejak pagi, lalu terlintas pikiran, \"Dia menjauhiku.\" Apa yang dianjurkan Logika Stoik pada saat itu?",
+        "options": [
+          "Menerima pikiran itu dengan tenang sebagai bagian takdir",
+          "Membiarkan pikiran itu lewat tanpa dinilai",
+          "Memeriksa pikiran itu sebelum menyetujuinya",
+          "Mengganti pikiran itu dengan dugaan yang lebih baik"
+        ],
+        "answer_index": 2,
+        "explanation": "Pikiran yang terlintas adalah kesan, dan kesan belum tentu benar. Logika memberi persetujuan hanya pada hal yang benar secara objektif, jadi dugaan yang menyenangkan pun perlu diperiksa dulu. Menerimanya sebagai takdir berarti sudah menganggapnya benar.",
+        "evidence_quote": "Stoikisme mengajarkan kita untuk tidak langsung menerima kesan tersebut sebagai kebenaran.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Nilai ujianmu turun. Dengan prohairesis, kamu memisahkan fakta objektif dari penilaian. Kalimat mana yang masih berupa fakta objektif?",
+        "options": [
+          "\"Nilaiku turun, dan ini teguran yang baik\"",
+          "\"Nilaiku turun terlalu jauh untuk dikejar\"",
+          "\"Nilaiku lebih rendah daripada semester lalu\"",
+          "\"Nilaiku turun sedikit, jadi belum apa-apa\""
+        ],
+        "answer_index": 2,
+        "explanation": "Fakta objektif hanya menyebut apa yang terjadi. Sebutan \"teguran yang baik\" dan \"belum apa-apa\" terdengar bijak, tetapi tetap penilaian yang ditempelkan pada fakta, sama seperti menyebut hujan merusak hari.",
+        "evidence_quote": "**Fakta Objektif:** \"Hujan turun.\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat topik dibahas dalam sekolah Stoik. Topik mana yang termasuk Fisika menurut pengertian mereka?",
+        "options": [
+          "Tempat manusia dalam keseluruhan kosmos",
+          "Cara bersikap adil saat berbeda pendapat",
+          "Cara menguji kebenaran sebuah pernyataan",
+          "Cara menyusun pidato yang meyakinkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Fisika Stoik mempelajari alam secara luas, termasuk posisi manusia di dalamnya. Menguji kebenaran dan menyusun pidato masuk Logika, karena Logika mencakup teori pengetahuan dan retorika. Bersikap adil termasuk Etika.",
+        "evidence_quote": "Ini adalah upaya untuk memahami struktur alam semesta dan posisi manusia di dalamnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pohon tua tumbang dan menimpa pagar rumahmu. Bagaimana Fisika Stoik memandang kejadian seperti ini?",
+        "options": [
+          "Balasan alam atas perbuatan pemilik rumah",
+          "Mata rantai dari sebab-akibat di alam yang tertata",
+          "Kebetulan yang maknanya diberikan oleh tiap orang",
+          "Gangguan sesaat pada keteraturan alam yang tertata"
+        ],
+        "answer_index": 1,
+        "explanation": "Kaum Stoik percaya alam semesta diatur oleh Logos, dan segala sesuatu terjadi karena sebab-akibat. Kejadian yang tidak kita harapkan pun termasuk di dalam tatanan itu, sehingga tidak dianggap sebagai gangguan.",
+        "evidence_quote": "Segala sesuatu terjadi karena sebab-akibat (determinisme).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam Fisika Stoik, setiap manusia adalah bagian kecil dari alam semesta. Apa yang terjadi bila satu bagian bersikeras melawan hukum alam?",
+        "options": [
+          "Ia sendiri terluka, sedangkan hukumnya tetap",
+          "Ia bertambah kuat, sedangkan hukumnya tetap",
+          "Ia terluka dulu, lalu hukumnya menyesuaikan diri",
+          "Ia terlepas dari hukum itu, lalu hidup terasing"
+        ],
+        "answer_index": 0,
+        "explanation": "Bagi kaum Stoik, hukum alam tidak berubah karena perlawanan satu bagian. Kegigihan melawannya terdengar seperti latihan yang menguatkan, tetapi yang kembali adalah luka bagi pelakunya. Maka tiap bagian diharapkan berfungsi sesuai perannya.",
+        "evidence_quote": "ia hanya akan menyakiti dirinya sendiri tanpa bisa mengubah hukum tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang pulih setelah sakit panjang. Dalam Etika Stoik, bagaimana nilai moral dari kesehatan yang kini ia miliki?",
+        "options": [
+          "Baik, karena kesehatan itu buah dari kesabarannya",
+          "Baik, karena tubuh yang sehat memudahkan perbuatan bajik",
+          "Netral, karena sehat atau sakit sudah diatur takdir",
+          "Netral, karena yang bernilai baik hanya kebajikannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kaum Stoik hanya menyebut kebajikan sebagai kebaikan sejati, sedangkan kesehatan termasuk indifferents. Kesabarannya bernilai moral, tubuhnya netral. Sebutan ini hanya soal nilai moral, dan keluhan kesehatan tetap perlu diperiksakan ke dokter.",
+        "evidence_quote": "Hal-hal lain seperti kekayaan, kesehatan, atau reputasi disebut sebagai *indifferents*",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu menjadi panitia konser sekolah, dan tiketnya hanya terjual separuh. Di rapat, kamu mengakui bahwa promosimu terlambat dan mengusulkan perbaikan. Pilar mana yang sedang kamu pakai?",
+        "options": [
+          "Logika, karena kamu memisahkan kejadian dari penilaian",
+          "Etika, karena kamu memilih tindakan yang jujur",
+          "Fisika, karena kamu melihat jalinan sebab di sekitarmu",
+          "Fisika, karena kamu menerima hasil yang sudah terjadi"
+        ],
+        "answer_index": 1,
+        "explanation": "Etika mengurus tindakan, yaitu mengakui kesalahan, mempelajari yang bisa diperbaiki, lalu tetap bekerja tekun. Logika akan menguji kalimat seperti \"kami panitia yang payah\", sedangkan Fisika akan melihat sebab yang lebih besar, seperti keadaan ekonomi.",
+        "evidence_quote": "Akui kesalahan, pelajari apa yang bisa diperbaiki, dan tetap bekerja dengan tekun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu hanya mempelajari Etika Stoik. Ia tulus ingin berbuat baik, tetapi mudah ragu begitu niatnya dipertanyakan. Apa yang paling ia perlukan?",
+        "options": [
+          "Keberanian untuk membela niat baiknya di depan orang lain",
+          "Latihan berbuat baik yang lebih sering dan lebih berat",
+          "Pergaulan dengan orang-orang yang juga berniat baik",
+          "Kemampuan menalar dan pemahaman tentang cara kerja dunia"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang yang belajar Etika tanpa dasar yang kuat digambarkan sebagai orang baik yang mudah goyah. Dasarnya adalah Logika dan Fisika. Menambah latihan berbuat baik memperkuat bagian yang sudah ada, sedangkan ketangguhan lahir dari gabungan ketiga pilar.",
+        "evidence_quote": "Seseorang yang hanya belajar Etika tanpa dasar yang kuat akan menjadi orang baik yang mudah goyah.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_empat-kebajikan-utama-cardinal-virtues-kompas-moral-kaum-stoik.html": [
+      {
+        "question": "Empat warga disebut bijaksana oleh tetangganya. Siapa yang paling sesuai dengan arti kebijaksanaan praktis kaum Stoik?",
+        "options": [
+          "Ia mampu menjelaskan teori yang rumit dengan bahasa sederhana",
+          "Ia tahu bahwa pujian itu netral dan kecurangan itu buruk",
+          "Ia menunda pendapatnya sampai setiap orang selesai bicara",
+          "Ia pandai menenangkan siapa pun yang sedang gelisah"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebijaksanaan praktis adalah kemampuan membedakan yang baik, yang buruk, dan yang netral. Menguasai teori saja belum cukup, dan kepandaian menenangkan orang belum menunjukkan bahwa ia bisa memilah ketiganya.",
+        "evidence_quote": "Kemampuan untuk membedakan antara apa yang baik, apa yang buruk, dan apa yang netral (indifferent).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kontrak kos memperbolehkan kenaikan sewa kapan saja. Pemiliknya menaikkan sewa tepat ketika para penyewa kehilangan pekerjaan. Bagaimana keadilan Stoik memandang langkah itu?",
+        "options": [
+          "Sudah adil, karena kedua pihak menyepakati kontraknya",
+          "Belum tentu adil, karena kepentingan bersama ikut ditimbang",
+          "Di luar soal adil, karena uang termasuk hal yang netral",
+          "Belum tentu adil, karena kontraknya mungkin melanggar hukum"
+        ],
+        "answer_index": 1,
+        "explanation": "Keadilan Stoik melampaui hukum legal dan mencakup cara kita memperlakukan orang lain, jadi sah tidaknya kontrak belum menjawab soalnya. Uang memang netral bagi kaum Stoik, tetapi perlakuan kepada sesama tetap urusan kebajikan.",
+        "evidence_quote": "Kehendak untuk memberikan kepada setiap orang apa yang menjadi haknya dan bertindak demi kepentingan bersama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang warga membuang sampah ke selokan bersama, karena rumahnya sendiri berada di tempat tinggi. Bagaimana perumpamaan sarang lebah Marcus Aurelius memandang perbuatannya?",
+        "options": [
+          "Ia ikut rugi, karena ia bagian dari kesatuan itu",
+          "Ia merugikan warga lain, sedangkan dirinya tetap utuh",
+          "Ia akan menerima balasan yang setimpal dari warga",
+          "Ia aman, tetapi berutang budi kepada warga lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Lebah hidup sebagai bagian dari sarangnya, jadi yang merugikan sarang juga merugikan lebah itu. Kerugiannya datang dari keterikatan pada kesatuan, dan tidak menunggu pembalasan siapa pun.",
+        "evidence_quote": "Jika sesuatu merugikan sarang lebah, maka itu juga merugikan lebah tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siapa yang paling menunjukkan keberanian menurut pengertian kaum Stoik?",
+        "options": [
+          "Saksi yang gemetar, lalu menuturkan yang sebenarnya",
+          "Aktivis yang lantang karena didukung semua pendengarnya",
+          "Pendaki yang tenang di tebing karena sudah terlatih",
+          "Pembalap yang menahan nyeri demi memecahkan rekornya"
+        ],
+        "answer_index": 0,
+        "explanation": "Keberanian Stoik berarti teguh menghadapi takut, sakit, atau kesulitan demi prinsip moral. Tidak adanya rasa takut belum cukup, dan menahan nyeri demi rekor belum menyangkut prinsip moral. Aktivis itu belum diuji oleh tekanan.",
+        "evidence_quote": "Keteguhan mental untuk menghadapi ketakutan, rasa sakit, dan kesulitan demi mempertahankan prinsip moral.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah candaan di grup merendahkan seseorang. Kamu tahu itu salah dan tahu cara menegur yang sopan, tetapi menutup ponsel sambil berpikir, \"Nanti aku dijauhi.\" Kebajikan mana yang paling kurang di sini?",
+        "options": [
+          "Keadilan, yang peduli pada hak orang yang direndahkan",
+          "Kebijaksanaan, yang menunjukkan tindakan yang paling tepat",
+          "Menahan diri, yang menjaga ucapan tetap terkendali",
+          "Keberanian, yang meneguhkan orang di hadapan kesulitan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kamu sudah tahu apa yang benar, jadi kebijaksanaanmu bekerja. Yang menghentikanmu adalah tekanan, dan kebajikan yang membuat orang tetap bertindak di bawah tekanan adalah keberanian.",
+        "evidence_quote": "Kamu mungkin tahu apa yang benar (Kebijaksanaan), tetapi tanpa Keberanian, kamu tidak akan melakukannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang tidur di lantai dan menolak semua hiburan, lalu berkata bahwa ia sudah menguasai kebajikan menahan diri (sophrosyne). Apa yang keliru dari anggapannya?",
+        "options": [
+          "Ia menyamakan kendali dengan hidup menderita",
+          "Ia lupa bahwa kesenangan termasuk kebaikan sejati",
+          "Ia melatih tubuhnya sebelum melatih pikirannya",
+          "Ia belum memastikan bahwa keinginannya sudah padam"
+        ],
+        "answer_index": 0,
+        "explanation": "Menahan diri berarti kamu yang memegang kendali atas keinginanmu. Kesenangan boleh dinikmati secukupnya, jadi keinginan tidak harus padam, dan hidup menderita (asketisme ekstrem) tidak dituntut kaum Stoik.",
+        "evidence_quote": "Ini soal kontrol, dan tidak menuntut hidup menderita (asketisme ekstrem).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peretas bekerja sabar berbulan-bulan dan tidak gentar demi mencuri data ribuan orang. Penilaian mana yang sesuai dengan kesatuan kebajikan?",
+        "options": [
+          "Ia sudah memiliki dua kebajikan dan tinggal menambah sisanya",
+          "Keberaniannya nyata, tetapi arah pemakaiannya keliru",
+          "Kesabarannya tetap kebajikan, sedangkan keberaniannya gugur",
+          "Nyali dan kesabarannya belum bisa disebut kebajikan"
+        ],
+        "answer_index": 3,
+        "explanation": "Menurut kaum Stoik, satu kebajikan tidak bisa sungguh dimiliki tanpa yang lain. Mencuri data merugikan banyak orang, jadi keadilannya tidak ada, dan sebutan \"berani tetapi salah arah\" pun belum tepat.",
+        "evidence_quote": "kamu tidak bisa benar-benar memiliki satu kebajikan tanpa memiliki yang lainnya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu diminta memoles hasil uji air sumur warga supaya tampak aman. Pikiran mana yang paling mewakili kebajikan keadilan?",
+        "options": [
+          "\"Permintaan itu di luar kendaliku, keputusanku tidak\"",
+          "\"Aku akan menolaknya dengan suara tenang dan sopan\"",
+          "\"Para keluarga di sini memercayakan diri pada laporanku\"",
+          "\"Aku mungkin dimusuhi, dan aku tetap akan menolak\""
+        ],
+        "answer_index": 2,
+        "explanation": "Keadilan memandang orang lain dan apa yang menjadi hak mereka, di sini informasi yang jujur. Memilah kendali adalah kebijaksanaan, menolak walau berisiko adalah keberanian, dan menjaga nada adalah menahan diri.",
+        "evidence_quote": "Kamu tahu bahwa mereka berhak mendapatkan informasi yang jujur.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu tergoda membeli sepatu ketiga bulan ini, lalu bertanya kepada dirimu, \"Benarkah diskonnya berakhir malam ini?\" Kebajikan mana yang bekerja lewat pertanyaan itu?",
+        "options": [
+          "Keadilan, karena yang diperiksa adalah dampaknya bagi penjual",
+          "Menahan diri, karena yang diperiksa adalah godaannya",
+          "Kebijaksanaan, karena yang diperiksa adalah faktanya",
+          "Menahan diri, karena yang diperiksa adalah pengeluarannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Kebijaksanaan bertanya apakah sebuah tindakan rasional dan sesuai fakta, dan batas waktu diskon adalah soal fakta. Situasinya memang penuh godaan, tetapi menahan diri akan bertanya apakah kamu memilih dengan sadar atau menuruti impuls.",
+        "evidence_quote": "Apakah tindakan ini rasional dan sesuai fakta?",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum tidur, kamu teringat sore tadi berkata ketus kepada penjaga toko. Bagaimana latihan meninjau hari ala empat kebajikan memperlakukan ingatan ini?",
+        "options": [
+          "Menegur diri dengan keras supaya tidak terulang",
+          "Melepaskannya karena sore tadi sudah berlalu",
+          "Mencari alasan yang membuat sikapmu tadi wajar",
+          "Mengamatinya sebagai bahan untuk esok hari"
+        ],
+        "answer_index": 3,
+        "explanation": "Latihannya meminta kamu melihat kapan berhasil dan kapan gagal, tanpa menghakimi diri. Menegur diri dengan keras termasuk menghakimi, sedangkan mencari alasan atau langsung melepaskannya membuat momen itu lewat tanpa diamati.",
+        "evidence_quote": "Jangan menghakimi diri sendiri, cukup amati agar besok kamu bisa menjadi sedikit lebih baik.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_hidup-selaras-dengan-alam-living-in-accordance-with-nature.html": [
+      {
+        "question": "Empat orang mengubah hidupnya setelah membaca semboyan \"hiduplah selaras dengan alam\". Siapa yang paling tepat menangkap maksud kaum Stoik?",
+        "options": [
+          "Ia meninggalkan gawai dan lebih sering berjalan di hutan",
+          "Ia menanam makanannya sendiri dan hidup sederhana",
+          "Ia mengikuti dorongan hati yang terasa paling alami",
+          "Ia lebih banyak memakai nalar dan membantu tetangganya"
+        ],
+        "answer_index": 3,
+        "explanation": "Selaras dengan alam berarti memakai nalar untuk memahami dan menerima hukum semesta, serta bertindak demi kebaikan bersama. Pindah ke hutan atau meninggalkan teknologi tidak termasuk tuntutannya.",
+        "evidence_quote": "hidup selaras dengan alam berarti menggunakan nalar kita untuk memahami dan menerima hukum alam semesta, serta bertindak demi kebaikan bersama sebagai makhluk sosial",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kaum Stoik membayangkan semesta sebagai sebuah orkestra. Apa kedudukan Logos di dalamnya?",
+        "options": [
+          "Partitur sekaligus pemimpin seluruh permainan",
+          "Instrumen utama yang diikuti pemain lain",
+          "Pendengar yang menilai keindahan permainan",
+          "Penggubah yang pergi setelah lagunya jadi"
+        ],
+        "answer_index": 0,
+        "explanation": "Logos adalah tatanan yang diikuti dan sekaligus penggerak yang menuntun jalannya permainan. Gambaran penggubah yang pergi hanya memuat sisi tatanannya, sedangkan bintang, hewan, dan manusia adalah instrumennya.",
+        "evidence_quote": "*Logos* adalah skor musik sekaligus konduktornya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sapi didesain untuk merumput dan singa untuk berburu. Dengan cara berpikir yang sama, kegiatan mana yang paling sesuai dengan desain manusia menurut kaum Stoik?",
+        "options": [
+          "Mengikuti naluri untuk melindungi anak sendiri",
+          "Merundingkan jadwal ronda bersama warga lain",
+          "Merenungkan makna hidup sendirian di bukit",
+          "Ikut bergotong royong karena terbawa keramaian"
+        ],
+        "answer_index": 1,
+        "explanation": "Desain manusia menurut kaum Stoik punya dua sisi, yaitu nalar dan hidup bersama. Merenung sendirian hanya memakai nalar. Ikut bergotong royong karena terbawa keramaian sudah bersama orang lain, tetapi belum memakai pikiran kritis.",
+        "evidence_quote": "Jawaban kaum Stoik adalah **Nalar (Reason) dan Sosialisabilitas.**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Atap pasar roboh diterpa angin. Seorang pedagang cekatan memimpin gotong royong, tetapi berhari-hari berkata bahwa angin itu tidak seharusnya datang. Sisi mana dari keselarasan dengan alam yang belum ia jalankan?",
+        "options": [
+          "Alam semesta, karena kenyataannya belum ia terima",
+          "Alam manusia, karena perannya bagi sesama terlewat",
+          "Alam semesta, karena sebab robohnya belum ia pahami",
+          "Alam manusia, karena ucapannya melemahkan sesama"
+        ],
+        "answer_index": 0,
+        "explanation": "Ia sudah menjalankan sisi sosial manusia dengan memimpin gotong royong. Selaras dengan alam semesta berarti menerima realitas apa adanya tanpa mengeluh, dan bagian itulah yang masih kurang.",
+        "evidence_quote": "Kita hidup selaras dengan alam semesta ketika kita menerima realitas apa adanya, tanpa mengeluh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bunga yang kamu rawat mekar putih, padahal kamu berharap merah. Sikap mana yang paling dekat dengan nasihat Epictetus tentang keinginan?",
+        "options": [
+          "Menurunkan keinginanmu supaya mudah terpenuhi",
+          "Menyimpan keinginanmu sambil bersabar menunggu",
+          "Mengarahkan keinginanmu pada bunga putih yang ada",
+          "Memadamkan keinginanmu supaya terbebas dari kecewa"
+        ],
+        "answer_index": 2,
+        "explanation": "Epictetus menyarankan agar kita menginginkan hal-hal terjadi sebagaimana adanya. Keinginan tetap ada, dan arahnya yang diselaraskan dengan kenyataan, jadi ia tidak menyuruh kita memadamkan atau mengecilkannya.",
+        "evidence_quote": "tetapi inginkanlah agar hal-hal itu terjadi sebagaimana adanya, maka kamu akan sejahtera",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah proyeknya dihentikan kantor, seseorang terus bertanya, \"Mengapa harus aku?\" Kalau ia ingin hidup selaras dengan alam, kenyataan apa yang perlu ia sadari?",
+        "options": [
+          "Kegagalan menandakan usahanya belum cukup sungguh-sungguh",
+          "Kegagalan adalah teguran semesta atas keinginannya sendiri",
+          "Kegagalan bisa terjadi secara wajar dalam sistem yang besar",
+          "Kegagalan akan diimbangi keberhasilan yang setara nanti"
+        ],
+        "answer_index": 2,
+        "explanation": "Terus bertanya seperti itu termasuk melawan alam, karena semesta dianggap tidak adil kepadanya. Dalam ekonomi atau dinamika kantor, kegagalan adalah kemungkinan yang logis. Setelah itu nalar dipakai untuk memetik pelajaran dan bergerak maju.",
+        "evidence_quote": "kegagalan adalah kemungkinan yang logis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jadwal kereta langgananmu diubah secara tetap. Sikap mana yang setara dengan anjing yang berlari mengikuti gerobak?",
+        "options": [
+          "Bersabar sampai jadwal yang lama dikembalikan",
+          "Menata ulang pagimu menurut jadwal yang baru",
+          "Tetap datang pada jam lama sambil melatih sabar",
+          "Menaiki kereta itu sambil terus menggerutu"
+        ],
+        "answer_index": 1,
+        "explanation": "Anjing itu bergerak dengan sukarela karena gerobaknya memang berjalan. Naik kereta sambil menggerutu lebih mirip anjing yang terseret. Bersabar dengan jadwal lama terdengar tenang, tetapi masih mencoba diam di tempat.",
+        "evidence_quote": "Berlari mengikuti gerobak dengan sukarela.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemain bulu tangkis senior merasa staminanya berkurang seiring usia. Tanggapan mana yang selaras dengan alam menurut kaum Stoik?",
+        "options": [
+          "Menerima siklusnya dan menarik diri dari klubnya",
+          "Menganggap usia hanya angka dan menambah latihannya",
+          "Mengenang masa jayanya supaya semangatnya terjaga",
+          "Menerima siklusnya dan membagikan kebijaksanaannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Pertumbuhan dan peluruhan dipandang sebagai siklus alami, sehingga perhatian diarahkan pada kebijaksanaan yang datang bersama usia. Menyangkal usia berarti melawan hukum biologis. Penurunan stamina yang mengganggu tetap perlu diperiksakan ke dokter.",
+        "evidence_quote": "Fokus pada kebijaksanaan yang datang seiring usia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rekan satu timmu memutuskan pindah ke tim lain. Dalam peta respons Stoik ada kategori universal dan kategori manusiawi. Pembacaan mana yang tepat atas keputusan rekanmu?",
+        "options": [
+          "Universal, jadi biarkan semesta mengatur sisanya",
+          "Manusiawi, jadi ubah keputusannya dengan nalar",
+          "Universal, jadi terima dan sesuaikan rencanamu",
+          "Manusiawi, jadi terima karena ia makhluk sosial"
+        ],
+        "answer_index": 2,
+        "explanation": "Kategori manusiawi hanya memuat pikiran dan tindakanmu sendiri, sedangkan tindakan orang lain masuk kategori universal. Responsnya menerima sekaligus beradaptasi, dan rencanamu tetap kamu tentukan sendiri.",
+        "evidence_quote": "Hukum alam, takdir, tindakan orang lain | Terima dan beradaptasi",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kemarau panjang melanda desa. Sikap kepala desa mana yang paling mencerminkan hidup selaras dengan alam?",
+        "options": [
+          "Membagi air dengan hemat, lalu terus menyesali kemarau itu",
+          "Mengakui kemarau itu, lalu percaya bahwa semesta punya rencana",
+          "Mengakui kemarau itu, lalu mengajak warga menguatkan hati",
+          "Mengakui kemarau itu, lalu membuat aturan air yang adil"
+        ],
+        "answer_index": 3,
+        "explanation": "Hidup selaras dengan alam punya dua sisi: menerima yang terjadi di luar, lalu memakai nalar untuk bertindak bijak, adil, dan berani. Menguatkan hati dan percaya pada rencana semesta baru memuat sisi pertama, sedangkan bertindak sambil menyesali kemarau baru memuat sisi kedua.",
+        "evidence_quote": "kita tetap aktif menggunakan nalar kita untuk bertindak dengan bijak, adil, dan berani di dalam dunia tersebut",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_memahami-pathe-ketika-emosi-menjadi-penyakit-jiwa.html": [
+      {
+        "question": "Kamu mengirim pesan panjang, lalu temanmu membalas dengan satu kata, \"Oke\". Dalam model emosi kaum Stoik, mana yang masih berupa data mentah, sebelum ada penilaian apa pun?",
+        "options": [
+          "Layar menampilkan balasan berisi satu kata",
+          "Keinginan membalas muncul begitu balasan itu terbaca",
+          "Balasan sesingkat itu pantas dijawab dengan dingin",
+          "Balasan sesingkat itu menandakan ia tidak peduli"
+        ],
+        "answer_index": 0,
+        "explanation": "Data mentah hanya berisi apa yang ditangkap pancaindra, di sini tulisan di layar. Dugaan bahwa temanmu tidak peduli dan anggapan bahwa ia pantas dijawab dingin sudah memuat penilaian. Keinginan membalas baru muncul setelah penilaian itu disetujui.",
+        "evidence_quote": "Ini adalah data mentah yang masuk ke pancaindra kita",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang turis dimaki dalam bahasa yang tidak ia mengerti, dan ia tetap santai. Menurut model emosi kaum Stoik, apa yang perlu terjadi agar ia sampai marah?",
+        "options": [
+          "Ia paham artinya, sebab makna kasar itu sendiri memicu marah",
+          "Ia paham artinya, lalu setuju bahwa itu menghinanya",
+          "Ia paham artinya, lalu memeriksa apakah itu benar",
+          "Ia melihat orang lain di sekitarnya mendengar makian itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam rumus Stoik, emosi muncul dari kesan ditambah persetujuan. Paham artinya baru memperjelas kesannya. Selama ia masih menimbang dan belum setuju bahwa itu menghinanya, marah belum muncul.",
+        "evidence_quote": "Kita memberikan \"stempel setuju\" pada penilaian bahwa kejadian tersebut \"buruk\" atau \"menghina\".",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Hasil seleksi baru diumumkan minggu depan, tetapi hari ini kamu sudah tersiksa membayangkan kabar jelek. Dalam pembagian empat nafsu kaum Stoik, perasaan itu masuk ke mana?",
+        "options": [
+          "Lust, karena yang diinginkan belum juga tercapai",
+          "Distress, karena rasa sakitnya sudah terasa hari ini",
+          "Fear, karena yang dianggap buruk masih di depan",
+          "Fear, karena hasilnya ditentukan oleh orang lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang menentukan kategorinya adalah kapan hal yang dianggap buruk itu berada. Distress menyangkut keburukan saat ini, padahal pengumumannya belum tiba. Siapa yang menentukan hasil tidak dipakai untuk membedakan kategori ini.",
+        "evidence_quote": "Kecemasan terhadap apa yang dianggap buruk di masa depan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu yakin hidupnya akan lengkap kalau punya jaket edisi terbatas. Begitu jaket itu terbeli, ia kegirangan berhari-hari. Bagaimana kaum Stoik membaca perubahan ini?",
+        "options": [
+          "Fear berganti menjadi Delight, karena kecemasannya kini sudah reda",
+          "Delight berganti menjadi Lust, karena kegembiraannya kini makin kuat",
+          "Lust berganti menjadi Delight, karena yang diincar kini sudah ada",
+          "Lust berganti menjadi Eupatheia, karena keinginannya kini terpenuhi"
+        ],
+        "answer_index": 2,
+        "explanation": "Lust mengarah pada hal yang dianggap baik di masa depan, sedangkan Delight adalah kegembiraan berlebihan atas hal dangkal di masa kini. Eupatheia berlandaskan akal budi, jadi terpenuhinya keinginan saja belum membuatnya hadir.",
+        "evidence_quote": "Kegembiraan yang berlebihan atas hal yang dangkal/fana.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang ingin hidup sebagai Stoik, lalu berjanji tidak akan merasakan apa pun lagi. Apa yang perlu diluruskan dari janjinya?",
+        "options": [
+          "Kaum Stoik menerima setiap perasaan apa adanya tanpa memeriksanya",
+          "Kaum Stoik hanya menghapus perasaan yang menyakitkan",
+          "Kaum Stoik membiarkan perasaan asal tidak diperlihatkan",
+          "Kaum Stoik menuju perasaan sehat yang berpijak pada akal budi"
+        ],
+        "answer_index": 3,
+        "explanation": "Pathe hendak diganti dengan Eupatheia, misalnya kegembiraan yang tenang dan kehendak baik, jadi seorang Stoik tetap berperasaan. Kegembiraan berlebihan atas hal dangkal pun termasuk Pathe, jadi yang diganti mencakup perasaan yang menyenangkan.",
+        "evidence_quote": "perasaan baik/sehat) yang berlandaskan pada akal budi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat emosi memuncak, kaum Stoik menyarankan kita berkata kepadanya, \"Tunggu sebentar, biarkan aku memeriksa siapa kamu.\" Apa guna kalimat itu?",
+        "options": [
+          "Mengganti kesan buruk dengan kesan baik",
+          "Memindahkan pikiran ke hal yang netral",
+          "Menahan emosi sampai reda sendiri",
+          "Membuka jarak antara kesan dan respons kita"
+        ],
+        "answer_index": 3,
+        "explanation": "Teknik menunda respons memberi ruang untuk memeriksa sebelum bertindak. Emosinya tetap dihadapi dan diperiksa, jadi teknik ini berbeda dari menunggu reda, mengganti kesan, atau mengalihkan pikiran.",
+        "evidence_quote": "Stoik menyarankan untuk memberi jarak antara kesan dan respons.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu tergoda membeli sepatu lari edisi khusus. Kalimat mana yang memakai teknik dekonstruksi objektif ala Marcus Aurelius?",
+        "options": [
+          "\"Ini sepatu biasa yang dibeli orang demi gengsi\"",
+          "\"Benarkah penilaianku bahwa aku butuh ini?\"",
+          "\"Tunggu, biar kuperiksa dulu dorongan ini\"",
+          "\"Ini karet dan kain yang solnya akan aus\""
+        ],
+        "answer_index": 3,
+        "explanation": "Dekonstruksi objektif menyebut benda apa adanya, seperti Marcus Aurelius menyebut anggur mahal sebagai sedikit sari buah. Menyebut soal gengsi masih menempelkan label nilai. Dua kalimat lain memakai teknik menunda respons dan menguji persetujuan.",
+        "evidence_quote": "Lihatlah hal-hal sebagaimana adanya, tanpa label nilai yang kita tempelkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ikut menyebarkan gosip tentang teman sekelas, dan ceritanya kini sudah beredar luas. Kalau dua pertanyaan Stoik diajukan berurutan, ke mana arahnya?",
+        "options": [
+          "Memperbaiki perbuatanmu, karena ini menyangkut karakter",
+          "Bersikap netral, karena penyebarannya sudah di luar kendali",
+          "Memberi respons yang rasional, karena ini masalah eksternal",
+          "Bersikap netral, karena kejadiannya sudah berlalu"
+        ],
+        "answer_index": 0,
+        "explanation": "Pertanyaan pertama memeriksa apakah hal itu merusak karakter. Kalau jawabannya ya, langkahnya adalah tindakan perbaikan. Pertanyaan tentang kendali baru diajukan untuk masalah eksternal.",
+        "evidence_quote": "Pertama, apakah peristiwa ini secara moral buruk, yaitu merusak karakter? Kalau ya, ambil tindakan perbaikan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Uang belanjamu tertinggal di warung dekat rumah yang masih buka. Bagaimana kaum Stoik menanggapinya kalau dua pertanyaan sebelum bereaksi dijawab berurutan?",
+        "options": [
+          "Bersikap netral, karena uang termasuk hal eksternal",
+          "Kembali ke warung, karena hal eksternal ini masih bisa diurus",
+          "Merelakannya, karena ketenangan batin lebih berharga",
+          "Memetik pelajaran, karena yang hilang sudah berlalu"
+        ],
+        "answer_index": 1,
+        "explanation": "Kehilangan uang termasuk masalah eksternal, tetapi pemeriksaannya belum selesai di situ. Sikap netral berlaku kalau hal itu di luar kendali. Selama masih bisa diurus, jawabannya adalah respons yang rasional.",
+        "evidence_quote": "Kalau masih dalam kendali kamu, berikan respons yang rasional.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang kasir dibentak pembeli. Ia tersenyum, memendam kesalnya sampai pulang, dan merasa sudah bersikap Stoik. Apa yang menurut kaum Stoik masih perlu ia kerjakan?",
+        "options": [
+          "Menyalurkan kesalnya dengan cara yang sopan",
+          "Melatih diri supaya bentakan tidak lagi terasa",
+          "Memeriksa penilaiannya sendiri tentang kejadian itu",
+          "Memaafkan pembeli itu sebelum sampai di rumah"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam Stoikisme, perasaan dididik lewat penilaian, sehingga menekan, memendam, atau berusaha kebal belum menyentuh sumbernya. Kalau perasaan berat terus menetap, tetap baik untuk membicarakannya dengan tenaga profesional.",
+        "evidence_quote": "Dengan mengubah cara kita menilai sebuah peristiwa, kita secara otomatis mengubah perasaan yang muncul dari peristiwa tersebut.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_latihan-praktis-premeditatio-malorum.html": [
+      {
+        "question": "Premeditatio Malorum disamakan dengan latihan evakuasi kebakaran. Kesamaan apa yang hendak ditunjukkan?",
+        "options": [
+          "Keduanya melatih kita memperkirakan kapan bahaya akan datang",
+          "Keduanya membiasakan respons tenang sebelum keadaan genting",
+          "Keduanya menumbuhkan kesiagaan yang bertahan sepanjang hari",
+          "Keduanya menghilangkan sumber bahaya sebelum sempat muncul"
+        ],
+        "answer_index": 1,
+        "explanation": "Gedung berlatih evakuasi karena kepanikan menjadi musuh terbesar saat api sungguh muncul. Latihan itu menyiapkan respons dan tidak mencegah apinya. Premeditatio Malorum menyiapkan jiwa dengan cara yang sama, lewat latihan yang singkat dan terjadwal.",
+        "evidence_quote": "Latihan memungkinkan tubuh dan pikiran bergerak secara otomatis dan tenang.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua pelamar beasiswa sama-sama gagal. Yang satu pernah membayangkan kemungkinan gagal, yang lain yakin pasti lolos. Mengapa menurut kaum Stoik pukulan bagi pelamar pertama lebih ringan?",
+        "options": [
+          "Keinginannya terhadap beasiswa itu memang lebih kecil",
+          "Rasa sedihnya sudah ia habiskan sebelum pengumuman",
+          "Pikirannya sudah menyiapkan alasan atas kegagalan itu",
+          "Jarak antara harapan dan kenyataannya lebih sempit"
+        ],
+        "answer_index": 3,
+        "explanation": "Penderitaan sering lahir dari celah antara ekspektasi dan realitas, dan membayangkan kemungkinan buruk menutup celah itu. Yang berkurang adalah efek kejutnya. Pelamar yang yakin lolos masih menanggung celah itu saat kabar buruk datang.",
+        "evidence_quote": "Penderitaan manusia sering kali berasal dari **kesenjangan antara ekspektasi kita dan realitas**.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Beberapa bulan setelah pindah ke rumah idaman, seseorang merasa rumah itu biasa saja. Bagaimana Premeditatio Malorum menanggapi keadaan ini?",
+        "options": [
+          "Dengan mengingat orang lain yang belum punya rumah",
+          "Dengan membayangkan rumah berikutnya yang lebih baik",
+          "Dengan membayangkan hidupnya seandainya rumah itu tidak ada",
+          "Dengan mengenang hari pertama menempati rumah itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasa biasa itu disebut adaptasi hedonik. Latihan ini melawannya dengan membayangkan hal baik itu tidak ada, sehingga muncul syukur atas yang masih dimiliki. Mengenang masa awal menengok ke belakang, sedangkan latihan ini membayangkan kehilangan.",
+        "evidence_quote": "memaksa kita membayangkan hidup *tanpa* hal-hal tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pedagang berlatih Premeditatio Malorum dengan berkata, \"Mungkin daganganku nanti sepi,\" lalu merasa selesai. Apa yang perlu ia lakukan segera setelah memilih skenario itu?",
+        "options": [
+          "Mengulang kalimat itu sampai tidak lagi menakutkan",
+          "Memperkirakan seberapa besar peluang itu terjadi",
+          "Membayangkan rincian suasana saat itu terjadi",
+          "Menimbang apakah skenario itu cukup berat untuk dilatih"
+        ],
+        "answer_index": 2,
+        "explanation": "Setelah memilih skenario, langkahnya adalah visualisasi yang rinci, misalnya apa yang akan ia katakan kepada keluarga. Dugaan umum bahwa sesuatu mungkin gagal belum cukup. Peluang kejadiannya tidak menjadi bagian dari langkah latihan.",
+        "evidence_quote": "Jangan hanya berpikir \"mungkin saya akan gagal.\" Bayangkan detailnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sudah memilih skenario ketinggalan kereta dan membayangkan peron yang kosong sampai rinci. Langkah berikutnya disebut bagian terpenting dari Premeditatio Malorum. Apa isinya?",
+        "options": [
+          "Mencari cara agar kejadian itu bisa dicegah",
+          "Memilah apa yang masih ada dalam kendalinya",
+          "Menyusun rencana cadangan untuk sampai ke tujuan",
+          "Memilih skenario lain yang lebih menantang"
+        ],
+        "answer_index": 1,
+        "explanation": "Setelah visualisasi, latihan masuk ke dikotomi kendali, termasuk bertanya bagaimana merespons dengan kebajikan. Rencana cadangan mental memang ada, tetapi letaknya sesudah langkah ini.",
+        "evidence_quote": "\"Apa yang tetap berada di bawah kendali saya dalam situasi ini?\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kunci rumahmu patah di dalam lubangnya, kejadian yang belum pernah kamu bayangkan. Respons mana yang sesuai dengan ajaran Stoik untuk keadaan ini?",
+        "options": [
+          "Menerima kerusakannya, sebab persiapannya sudah terlambat",
+          "Menenangkan diri, sebab pikiran sudah terlatih untuk ini",
+          "Menikmati momennya, sebab keadaan ini tidak akan abadi",
+          "Memakai akal sehat, lalu menjadikannya bahan latihan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kejadian negatif yang belum diantisipasi dianggap sebagai pelajaran dan pengingat untuk berlatih. Tenang karena pikiran sudah berlatih berlaku untuk kejadian yang sudah diantisipasi, sedangkan menikmati momen berlaku untuk kejadian yang tidak negatif.",
+        "evidence_quote": "Kejadian ini sekaligus menjadi pengingat untuk berlatih di masa depan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu baru menerima kabar lolos magang. Seorang Stoik yang rutin berlatih Premeditatio Malorum akan menyambut kabar seperti ini dengan cara apa?",
+        "options": [
+          "Menikmatinya sambil sadar bahwa keadaan ini tidak abadi",
+          "Menahan rasa gembira supaya tidak kecewa di kemudian hari",
+          "Memeriksa dulu apakah kabar ini pernah ia antisipasi",
+          "Membayangkan kabar buruk yang mungkin segera menyusul"
+        ],
+        "answer_index": 0,
+        "explanation": "Untuk kejadian yang tidak negatif, soal antisipasi tidak perlu ditanyakan. Kesadaran bahwa keadaan ini tidak abadi mengajak kita hadir sepenuhnya, jadi rasa gembira tidak perlu ditahan.",
+        "evidence_quote": "Nikmati dengan penuh kesadaran, karena ini tidak abadi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu mengira Premeditatio Malorum cuma mengatur perasaan. Pada seorang pembicara yang berlatih sebelum presentasi, hasil mana yang membantah anggapan itu?",
+        "options": [
+          "Ia membawa salinan cetak materi untuk berjaga-jaga",
+          "Ia tetap stabil saat mendapat pertanyaan yang sulit",
+          "Ia tidak terpukul saat melihat audiensnya bosan",
+          "Ia tersenyum saat proyektor di ruangan itu mati"
+        ],
+        "answer_index": 0,
+        "explanation": "Setelah membayangkan proyektor rusak, pembicara menyiapkan salinan cetak, dan itu disebut solusi praktis. Tetap stabil saat ditanya hal sulit juga hasil latihan, tetapi hasil itu masih menyangkut mental.",
+        "evidence_quote": "Kamu akan menyiapkan salinan cetak materi (solusi praktis)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sesekali membayangkan bahwa suatu saat ia akan berpisah dengan sahabatnya. Kalau latihan Stoik ini berjalan sesuai tujuan, apa yang berubah pada dirinya?",
+        "options": [
+          "Ia lebih peka membaca tanda bahwa sahabatnya akan menjauh",
+          "Ia lebih sering menaruh HP saat sedang bersama sahabatnya",
+          "Ia lebih rajin meminta sahabatnya berjanji untuk tetap dekat",
+          "Ia lebih pandai menjaga jarak supaya tidak terlalu terikat"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam hubungan, membayangkan kehilangan membuat kita berhenti bermain HP dan menghargai kehadiran orang yang kita sayangi malam itu juga. Menjaga jarak akan mengurangi hal yang hendak dihargai itu.",
+        "evidence_quote": "benar-benar menghargai kehadiran mereka malam ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat karyawan sama-sama memikirkan kemungkinan kehilangan pekerjaan. Siapa yang benar-benar menjalankan Premeditatio Malorum?",
+        "options": [
+          "Karyawan yang membiarkan pikiran itu datang tiap malam sampai reda sendiri",
+          "Karyawan yang menjaga pikiran itu sepanjang hari supaya tetap siaga",
+          "Karyawan yang meluangkan sepuluh menit tiap Senin, lalu menyusun langkah",
+          "Karyawan yang meluangkan sepuluh menit tiap Senin, lalu mengusir bayangannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Latihan ini disengaja, terjadwal, singkat, dan berujung pada ketenangan serta rencana aksi. Pikiran yang terus-menerus dan menguras energi lebih dekat dengan kecemasan. Kalau kamu mengalaminya, bicarakan dengan tenaga profesional.",
+        "evidence_quote": "| **Waktu** | Terus-menerus dan menguras energi. | Terjadwal, singkat, dan terarah. |",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_amor-fati-mencintai-takdir.html": [
+      {
+        "question": "Kepada momen seperti apa sikap Amor Fati ditujukan?",
+        "options": [
+          "Momen yang akhirnya terbukti membawa kebaikan",
+          "Momen di sepanjang hidup, yang senang maupun yang susah",
+          "Momen yang masih bisa diubah lewat usaha keras",
+          "Momen sulit yang sudah telanjur menimpa seseorang"
+        ],
+        "answer_index": 1,
+        "explanation": "Amor Fati mencakup kesuksesan dan kegagalan, sukacita dan penderitaan. Mengira sikap ini hanya untuk masa sulit membuat separuh cakupannya hilang. Sikap ini juga tidak menunggu bukti bahwa kejadiannya berakhir baik.",
+        "evidence_quote": "baik itu kesuksesan maupun kegagalan, sukacita maupun penderitaan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang penjahit kehilangan pesanan besar dan berkata, \"Ya sudah, namanya juga nasib.\" Dalam tangga menyikapi takdir, apa yang masih kurang untuk sampai ke Amor Fati?",
+        "options": [
+          "Mengakui bahwa pesanannya memang sudah hilang",
+          "Merelakan pesanan itu dengan hati yang lebih tenang",
+          "Meredam sisa harapannya terhadap pesanan berikutnya",
+          "Menjadikan kehilangan itu sebagai bahan untuk bertumbuh"
+        ],
+        "answer_index": 3,
+        "explanation": "Ucapannya ada di tahap penerimaan pasif. Ia sudah mengakui kenyataan dan merelakannya, jadi kerelaan yang lebih tenang masih berada di tahap yang sama. Amor Fati menambahkan sisi aktif, yaitu memakai kejadian itu sebagai bahan bakar.",
+        "evidence_quote": "Saya akan menggunakan ini sebagai bahan bakar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang berkata, \"Amor Fati itu gagasan Nietzsche, jadi tidak ada kaitannya dengan Stoikisme.\" Apa yang perlu diluruskan?",
+        "options": [
+          "Nietzsche meletakkan akarnya, sedangkan kaum Stoik memopulerkannya",
+          "Nietzsche memulai gagasannya, lalu kaum Stoik mempraktikkannya",
+          "Nietzsche menolak gagasannya, sedangkan kaum Stoik membelanya",
+          "Nietzsche memopulerkan istilahnya, sedangkan akarnya praktik Stoik"
+        ],
+        "answer_index": 3,
+        "explanation": "Istilahnya memang dipopulerkan oleh Nietzsche, tetapi itu terjadi di kemudian hari. Akarnya tertanam dalam praktik Stoikisme kuno, jadi mengaitkan sikap ini dengan kaum Stoik tetap beralasan.",
+        "evidence_quote": "akarnya tertanam kuat dalam praktik Stoikisme kuno",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua atlet gagal masuk tim. Yang satu kehilangan semangat, yang lain makin giat. Kalau memakai analogi api dari Marcus Aurelius, apa yang membedakan keduanya?",
+        "options": [
+          "Beratnya rintangan yang dilemparkan kepadanya",
+          "Tepatnya waktu saat rintangan itu datang kepadanya",
+          "Kekuatan mental yang menyambut rintangan itu",
+          "Cepatnya rintangan disingkirkan dari hadapannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Benda yang memadamkan api kecil justru dilahap api yang berkobar dan menjadi bahan bakarnya. Rintangan kedua atlet sama, jadi bedanya terletak pada mental yang menerimanya.",
+        "evidence_quote": "Jika mental kita lemah, rintangan memadamkan semangat kita.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penumpang yang tertinggal kapal terus menggerutu di dermaga selama satu jam. Alasan logis apa yang dipakai kaum Stoik untuk menilai sikap itu merugikan dirinya?",
+        "options": [
+          "Kapal tetap pergi, sedangkan tenaganya terkuras",
+          "Kesalahannya sendiri jadi luput dari perhatiannya",
+          "Keluhannya mengundang nasib buruk yang berikutnya",
+          "Kemarahannya menunjukkan bahwa wataknya lemah"
+        ],
+        "answer_index": 0,
+        "explanation": "Menentang kenyataan yang sudah terjadi disebut sia-sia dan melelahkan. Alasannya menyangkut kenyataan yang tidak berubah dan tenaga orang itu sendiri. Penilaian atas wataknya dan soal siapa yang salah tidak masuk ke alasan ini.",
+        "evidence_quote": "Secara logis, menentang kenyataan adalah tindakan yang sia-sia dan melelahkan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Amor Fati punya rumus kiasan tentang penderitaan. Acaramu kehujanan, dan kejadian itu bernilai 6. Perlawanan batinmu turun dari 3 menjadi 1. Apa yang terjadi pada penderitaannya menurut rumus itu?",
+        "options": [
+          "Turun dari 9 menjadi 7",
+          "Turun dari 18 menjadi 6",
+          "Turun dari 18 menjadi 0",
+          "Tetap 18, karena hujannya sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Rumusnya Penderitaan = Kejadian × Perlawanan. Awalnya 6 × 3 = 18, lalu 6 × 1 = 6. Hujannya sama, tetapi penderitaan ikut turun bersama perlawanan. Hasilnya baru nol kalau perlawanannya nol. Angka 9 dan 7 muncul kalau kedua faktor dijumlahkan.",
+        "evidence_quote": "semakin besar kita melawan kenyataan, semakin besar rasa sakit yang kita rasakan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu tidak terpilih menjadi ketua panitia dan ingin memakai teknik Membalikkan Perspektif. Kalimat mana yang mewakili langkah Validasi Realitas?",
+        "options": [
+          "\"Pemilihan sudah selesai, dan aku tidak terpilih\"",
+          "\"Aku bersyukur, karena ini melatih ketangguhanku\"",
+          "\"Aku tidak terpilih, dan memang belum waktuku\"",
+          "\"Sekarang ada waktu untuk memperbaiki cara bicaraku\""
+        ],
+        "answer_index": 0,
+        "explanation": "Validasi Realitas hanya menyatakan apa yang sudah terjadi dan tidak bisa diubah. Ungkapan \"belum waktuku\" sudah memuat tafsiran. Memperbaiki cara bicara termasuk Mencari Kegunaan, sedangkan bersyukur termasuk Mencintai Takdir.",
+        "evidence_quote": "\"Kenyataannya adalah saya tidak mendapatkan promosi tersebut. Ini sudah terjadi dan tidak bisa diubah.\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Senar gitar seorang penyanyi putus sesaat sebelum ia tampil. Ucapan mana yang sudah sampai ke tahap menyerap kejadian menjadi kekuatan, seperti dalam Amor Fati?",
+        "options": [
+          "\"Senarnya sudah putus, jadi kuterima dan kulanjutkan dengan tenang\"",
+          "\"Mungkin ini kesempatan memeriksa caraku merawat gitar\"",
+          "\"Berkat senar putus ini, aku belajar mengandalkan suaraku sendiri\"",
+          "\"Untung cuma senar, penyanyi lain pernah lebih parah\""
+        ],
+        "answer_index": 2,
+        "explanation": "Pada tahap terakhir, kejadian itu sendiri berubah menjadi pelajaran, seperti kamera pecah yang membuat orang melihat dunia dengan mata sendiri. Menerima dengan tenang baru mengakui kenyataan, dan kata \"mungkin\" menandakan ia masih mencari kegunaannya.",
+        "evidence_quote": "Kamu mengakui kenyataan itu, mencari peluang untuk tumbuh darinya, lalu menyerapnya menjadi kekuatan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Produk baru sebuah tim tidak laku. Bagi seorang praktisi Amor Fati, apa yang membuat kegagalan seperti ini layak dicintai?",
+        "options": [
+          "Isinya, yaitu pelajaran yang tidak diberikan kesuksesan",
+          "Waktunya, yaitu tanda bahwa kesuksesan sudah dekat",
+          "Pahitnya, yaitu pembanding agar kesuksesan terasa manis",
+          "Ukurannya, yaitu kerugian kecil yang mencegah kerugian besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Praktisi Amor Fati menghargai data yang hanya muncul dari kegagalan, karena data itu membuatnya lebih cerdas untuk proyek berikutnya. Kegagalan itu tidak menjanjikan bahwa kesuksesan sudah dekat.",
+        "evidence_quote": "Kegagalan ini memberi saya data yang tidak akan saya dapatkan dari kesuksesan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Klub teater sekolah makin kekurangan anggota. Ketuanya berkata, \"Aku mencintai takdir kami, jadi biar begini saja.\" Bagian mana dari Amor Fati yang ia lewatkan?",
+        "options": [
+          "Keadaan perlu disyukuri dulu sampai membaik dengan sendirinya",
+          "Keadaan tetap diperbaiki sekuat tenaga, lalu hasilnya dipeluk",
+          "Keadaan baru pantas dicintai setelah hasilnya terbukti baik",
+          "Keadaan perlu diterima tanpa menaruh harapan untuk berubah"
+        ],
+        "answer_index": 1,
+        "explanation": "Amor Fati berjalan bersama dikotomi kendali: usaha maksimal dulu, lalu hasil apa pun dipeluk. Jadi sikap ini tidak meminta siapa pun berhenti berusaha. Kalau kamu sakit atau disakiti orang, mencari pertolongan tetap perlu.",
+        "evidence_quote": "Dalam Amor Fati, kamu tetap berusaha maksimal memperbaiki keadaan (sesuai dikotomi kendali).",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_memento-mori-kesadaran-akan-kefanaan.html": [
+      {
+        "question": "Seorang mahasiswa mengeluh, \"Andai sehari ada tiga puluh jam.\" Kalau mengikuti pandangan Seneca tentang waktu, apa yang sebaiknya ia lakukan?",
+        "options": [
+          "Merelakan waktunya karena itu di luar kendali",
+          "Mendahulukan tugas yang tenggatnya paling dekat",
+          "Memeriksa dulu ke mana saja waktunya selama ini terbuang",
+          "Mengecilkan cita-citanya supaya waktunya cukup"
+        ],
+        "answer_index": 2,
+        "explanation": "Bagi Seneca, waktu terasa kurang karena banyak yang kita sia-siakan. Mendahulukan tenggat terdekat hanya mengatur urutan tugas, sedangkan waktu yang terbuang belum tersentuh.",
+        "evidence_quote": "melainkan kita menyia-nyiakan banyak darinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana kaum Stoik menempatkan kematian dan kesadaran akan kematian?",
+        "options": [
+          "Kematian netral secara moral, kesadarannya mendorong kebajikan",
+          "Kematian buruk secara moral, kesadarannya mengajarkan kepasrahan",
+          "Kematian netral secara moral, kesadarannya membuat hati kebal",
+          "Kematian buruk secara moral, kesadarannya melatih kewaspadaan"
+        ],
+        "answer_index": 0,
+        "explanation": "Kematian digolongkan sebagai indifferent (netral), sedangkan kesadaran akan batas hidup menjadi katalisator kebajikan. Memento Mori juga dikaitkan dengan hidup yang penuh kasih, jadi arahnya berbeda dari hati yang kebal.",
+        "evidence_quote": "kesadaran akan kematian adalah katalisator untuk kebajikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andaikan hidup tidak punya batas akhir. Menurut penalaran kaum Stoik tentang Memento Mori, apa yang akan hilang?",
+        "options": [
+          "Dorongan untuk berbuat baik hari ini juga",
+          "Kemampuan membedakan hal baik dan hal buruk",
+          "Kesempatan untuk memperbaiki kesalahan lama",
+          "Kebebasan untuk menentukan pilihan sendiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Batas akhir memberi bobot pada pilihan. Tanpa batas itu, kebaikan bisa terus ditunda sehingga urgensinya hilang. Kemampuan memilih dan menilai baik buruk tidak disebut ikut lenyap.",
+        "evidence_quote": "tidak ada urgensi untuk menjadi orang baik *hari ini*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam hitungan sederhana Memento Mori, umur diandaikan 80 tahun dan waktu tidur dikeluarkan dari sisa hidup. Berapa kira-kira waktu efektif yang tersisa bagi orang berusia 20 tahun?",
+        "options": [
+          "20 tahun",
+          "60 tahun",
+          "40 tahun",
+          "33 tahun"
+        ],
+        "answer_index": 2,
+        "explanation": "Sisa umurnya 80 − 20 = 60 tahun. Sepertiganya dipakai tidur, jadi tersisa 60 × ⅔ = 40 tahun. Berhenti di angka 60 berarti lupa mengeluarkan waktu tidur, sedangkan 20 tahun adalah waktu tidurnya.",
+        "evidence_quote": "Waktu yang dihabiskan untuk tidur (sekitar $1/3$ hidup)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu gelisah karena teman-teman seangkatanmu sudah punya rumah, sedangkan kamu masih menabung. Kalau hidup diibaratkan perjamuan seperti kata Epictetus, bagaimana membacanya?",
+        "options": [
+          "Hidangan itu sudah lewat, jadi jangan disesali terus-menerus",
+          "Hidangan itu belum tiba, jadi jangan dikejar dengan rakus",
+          "Hidangan itu ada di depanmu, jadi ambil saja secukupnya",
+          "Hidangan itu jatah tamu lain, jadi jangan lagi diinginkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Perjamuan Epictetus punya tiga keadaan: hidangan ada di depan, belum sampai, atau sudah lewat. Rumah yang masih kamu upayakan belum sampai. Menyebutnya sudah lewat berarti menganggap kesempatannya habis.",
+        "evidence_quote": "Jika hidangan itu belum sampai kepadamu, jangan mengejarnya dengan rakus.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Memento Mori bisa dipakai sebagai filter keputusan. Ukuran apa yang menentukan bahwa sebuah kejadian layak mendapat perhatian penuh?",
+        "options": [
+          "Dekatnya tenggat yang menyertai kejadian itu",
+          "Besarnya emosi yang ditimbulkan saat itu",
+          "Luasnya dampak kejadian itu bagi nama baikmu",
+          "Kaitannya dengan prinsip atau kasih sayang"
+        ],
+        "answer_index": 3,
+        "explanation": "Kejadian yang menyangkut karakter, prinsip, atau kasih sayang diberi perhatian penuh, dan sisanya boleh diabaikan karena waktu terlalu berharga. Besarnya emosi tidak menjadi ukuran, sebab orang bisa sangat marah hanya karena jalurnya dipotong di jalan.",
+        "evidence_quote": "Kalau kejadian itu menyangkut prinsip atau kasih sayang, berikan perhatian penuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat mengantar ibunya ke stasiun, seorang anak sadar bahwa pertemuan mana pun bisa jadi yang terakhir. Dalam latihan Memento Mori, kesadaran ini ditujukan untuk apa?",
+        "options": [
+          "Menyiapkan hati supaya perpisahan terasa biasa saja",
+          "Mendorongnya supaya lebih sering mengatur waktu bertemu",
+          "Mengingatkannya agar segera menyampaikan pesan penting",
+          "Meredam pertengkaran dan menambah rasa sayang"
+        ],
+        "answer_index": 3,
+        "explanation": "Latihan saat berpisah ini menghilangkan keinginan untuk bertengkar dan meningkatkan kasih sayang. Arahnya mendekatkan hubungan, sedangkan membuat perpisahan terasa biasa akan mengurangi kehangatannya.",
+        "evidence_quote": "Kesadaran ini akan menghilangkan keinginan untuk bertengkar dan meningkatkan rasa kasih sayang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Stoikisme punya penjelasan tentang asal kecemasan akan kematian (death anxiety). Dari mana kecemasan itu muncul?",
+        "options": [
+          "Dari ketidaktahuan tentang apa yang ada sesudahnya",
+          "Dari banyaknya urusan yang belum selesai",
+          "Dari rasa sayang yang terlalu kuat kepada keluarga",
+          "Dari upaya menggenggam lamanya hidup"
+        ],
+        "answer_index": 3,
+        "explanation": "Lamanya hidup berada di luar kendali kita, dan kecemasan lahir saat kita mencoba memegangnya erat-erat. Kalau pikiran tentang kematian terasa berat atau terus mengganggu, bicarakan dengan orang yang kamu percaya atau tenaga profesional.",
+        "evidence_quote": "kecemasan muncul karena kita mencoba memegang teguh sesuatu yang tidak bisa kita kendalikan (durasi hidup)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penulis takut naskahnya ditolak penerbit. Salah satu manfaat Memento Mori adalah keberanian. Penalaran mana yang sesuai dengan manfaat itu?",
+        "options": [
+          "Penolakan itu justru ia butuhkan supaya tulisannya makin matang",
+          "Penolakan itu kecil di samping batas hidup yang sudah ia terima",
+          "Penolakan itu terasa ringan kalau sudah ia bayangkan sejak awal",
+          "Penolakan itu urusan penerbit, jadi berada di luar kendalinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Keberanian dari Memento Mori lahir dari perbandingan: orang yang sudah menerima batas hidup melihat risiko lain sebagai kecil. Membayangkan penolakan sejak awal, memakainya untuk tumbuh, dan memilah kendali adalah penalaran Stoik dari latihan lain.",
+        "evidence_quote": "risiko-risiko kecil lainnya (seperti gagal dalam bisnis atau ditolak) menjadi tidak terlalu menakutkan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang siswa berkata, \"Hidup ini terbatas, jadi jalani saja santai tanpa rencana.\" Bagaimana Memento Mori menanggapi kesimpulan itu?",
+        "options": [
+          "Waktu yang terbatas memanggil kita bertindak pada hal bermakna",
+          "Waktu yang terbatas meminta kita menerima apa pun yang datang",
+          "Waktu yang terbatas menuntut kita mengisi setiap jam dengan kerja",
+          "Waktu yang terbatas mengajak kita mencoba sebanyak mungkin hal"
+        ],
+        "answer_index": 0,
+        "explanation": "Memento Mori adalah panggilan untuk aksi yang intens, tetapi terarah pada hal yang benar-benar bermakna. Mencoba segalanya atau bekerja setiap jam memang aktif, hanya saja keduanya melewatkan pemilahan itu.",
+        "evidence_quote": "Memento Mori adalah panggilan untuk **aksi yang intens** pada hal-hal yang benar-benar bermakna.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_tiga-tokoh-besar-stoikisme-romawi-dari-budak-hingga-kaisar.html": [
+      {
+        "question": "Seneca kaya raya, tetapi menyarankan agar kita sesekali makan sederhana dan berpakaian kasar. Apa yang ingin ia capai dengan latihan itu?",
+        "options": [
+          "Menumbuhkan rasa iba kepada orang yang kekurangan",
+          "Menunjukkan bahwa kekayaan merusak karakter seseorang",
+          "Melepaskan diri dari rasa suka terhadap kemewahan",
+          "Membuktikan sendiri bahwa hidup miskin tidak perlu ditakuti"
+        ],
+        "answer_index": 3,
+        "explanation": "Dengan mengalaminya sesekali, kita melihat sendiri bahwa kemiskinan tidak perlu ditakuti. Rasa suka pada kemewahan tidak harus hilang, karena seorang Stoik seperti Seneca tetap menikmati hidangan mewah jika tersedia.",
+        "evidence_quote": "untuk membuktikan bahwa kemiskinan bukanlah hal yang perlu ditakuti",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berpendapat bahwa marah itu tenaga yang bagus asal diarahkan. Bagaimana Seneca menanggapinya?",
+        "options": [
+          "Marah itu tanda peduli, asal disampaikan dengan sopan",
+          "Marah itu kegilaan sesaat, jadi hindari dengan logika",
+          "Marah itu netral, jadi nilainya bergantung pada pemakaiannya",
+          "Marah itu wajar, asal sasarannya orang yang bersalah"
+        ],
+        "answer_index": 1,
+        "explanation": "Seneca menulis esai khusus tentang amarah dan menganggapnya kegilaan sesaat. Menyebutnya netral atau memilih sasaran yang tepat masih memberi tempat bagi amarah, sedangkan ia menyarankan menghindarinya lewat logika.",
+        "evidence_quote": "menganggapnya sebagai \"kegilaan sesaat\" yang harus dihindari dengan logika",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang yang belajar Stoikisme baru membeli rumah bagus dan ragu apakah ia masih pantas disebut Stoik. Kalau mencontoh sikap Seneca, apa jawabannya?",
+        "options": [
+          "Pertahankan, karena menjaga harta termasuk tugas seorang Stoik",
+          "Lepaskan, karena batin baru merdeka tanpa harta berlebih",
+          "Miliki, tetapi jangan biarkan dirimu ikut menikmatinya",
+          "Nikmati, dan ingat bahwa rumah itu tidak selamanya milikmu"
+        ],
+        "answer_index": 3,
+        "explanation": "Seorang Stoik seperti Seneca menikmati hal mewah kalau tersedia, dan tidak menangis saat itu diambil. Yang ia jaga adalah kesadaran bahwa semua itu tidak menjadi miliknya selamanya. Menikmatinya tidak dilarang.",
+        "evidence_quote": "akan menikmati hidangan mewah jika tersedia",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pejabat bebas pergi ke mana saja, tetapi belum bisa menolak satu pun pesta dan pujian. Bawahannya terikat banyak aturan, tetapi memilih dengan tenang apa yang ia setujui. Siapa yang lebih merdeka menurut Epictetus?",
+        "options": [
+          "Pejabat itu, karena pilihannya jauh lebih banyak",
+          "Bawahannya, karena kemerdekaan itu soal batin",
+          "Belum ada, karena keduanya masih terikat keadaan masing-masing",
+          "Keduanya setara, karena kehendak bebas dimiliki semua orang"
+        ],
+        "answer_index": 1,
+        "explanation": "Bagi Epictetus, seorang kaisar bisa menjadi budak nafsunya, sementara seorang budak bisa menjadi orang paling merdeka jika menguasai pikirannya. Banyaknya pilihan di luar diri tidak menolong pejabat yang belum bisa menolak pesta dan pujian.",
+        "evidence_quote": "sementara seorang budak bisa menjadi orang paling merdeka di dunia jika ia menguasai pikirannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Epictetus membandingkan hidup dengan sebuah drama. Dalam perbandingan itu, apa yang menjadi bagian tugas kita?",
+        "options": [
+          "Mutu permainan kita dalam peran apa pun yang diterima",
+          "Kesan penonton terhadap peran yang kita bawakan",
+          "Alur cerita yang mengantar peran kita ke akhir baik",
+          "Pemilihan peran yang paling sesuai dengan bakat"
+        ],
+        "answer_index": 0,
+        "explanation": "Peran seperti menjadi orang kaya atau pemimpin tidak kita pilih. Tugas kita adalah memainkannya sebaik mungkin. Kesan penonton mirip dengan reputasi, yang menurut Epictetus berada di luar kontrol kita.",
+        "evidence_quote": "tugas kita hanyalah memainkan peran tersebut sebaik mungkin",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Surat-surat Seneca ditulis untuk dibaca orang lain. Untuk apa Marcus Aurelius menulis Meditations?",
+        "options": [
+          "Untuk mendisiplinkan dirinya sendiri",
+          "Untuk membimbing calon penerus takhtanya",
+          "Untuk menjelaskan keputusannya di medan perang",
+          "Untuk menguatkan rakyatnya di masa wabah"
+        ],
+        "answer_index": 0,
+        "explanation": "Meditations berawal sebagai catatan harian untuk dirinya sendiri di tengah wabah, perang, dan pengkhianatan. Masa sulit itu menjadi latar penulisannya, sedangkan pembaca yang ia tuju adalah dirinya.",
+        "evidence_quote": "Marcus menulis untuk mendisiplinkan dirinya sendiri",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Ketua sebuah organisasi menjadi sombong saat dipuji, lalu sangat tertekan saat urusan organisasinya kacau. Kebiasaan Marcus Aurelius mana yang menjawab kedua hal itu sekaligus?",
+        "options": [
+          "Memainkan peran yang diterima sebaik mungkin",
+          "Menjalani hidup serba kekurangan sesekali waktu",
+          "Mengingat kecilnya manusia dalam ukuran alam semesta",
+          "Menulis surat yang penuh empati kepada sahabat"
+        ],
+        "answer_index": 2,
+        "explanation": "Perspektif dari atas membantu Marcus supaya tidak sombong dan tidak terlalu tertekan oleh masalah politik. Hidup kekurangan sesekali dan menulis surat adalah ciri Seneca, sedangkan perumpamaan tentang peran datang dari Epictetus.",
+        "evidence_quote": "Marcus sering mengingatkan dirinya betapa kecilnya manusia dalam skala alam semesta.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu tidak terpilih mewakili sekolah dalam lomba. Nasihat mana yang paling bergaya Marcus Aurelius?",
+        "options": [
+          "\"Mungkin kamu lebih dibutuhkan di tempat lain, tetaplah berbuat baik\"",
+          "\"Kecewamu lahir dari opinimu, jadi periksa lagi opinimu itu\"",
+          "\"Keputusan juri di luar kendalimu, usahamu tetap milikmu sendiri\"",
+          "\"Posisi itu pinjaman nasib, pakailah waktu luangmu untuk belajar\""
+        ],
+        "answer_index": 0,
+        "explanation": "Marcus menekankan tugas, tanggung jawab, dan takdir, sehingga ia melihat tempat yang lebih dibutuhkan masyarakat. Menyebut posisi sebagai pinjaman nasib adalah gaya Seneca, sedangkan memilah kendali dan memeriksa opini adalah gaya Epictetus.",
+        "evidence_quote": "Mungkin ini adalah cara alam semesta menempatkanmu di posisi lain yang lebih dibutuhkan masyarakat.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang manajer muda cemas karena jadwalnya padat dan ambisinya besar. Ia ingin mulai dari tokoh yang fokus utamanya paling dekat dengan masalah itu. Siapa yang cocok?",
+        "options": [
+          "Epictetus, yang banyak membahas kerja keras dan karier",
+          "Epictetus, yang banyak membahas kehendak dan kendali",
+          "Seneca, yang banyak membahas waktu dan emosi",
+          "Marcus Aurelius, yang banyak membahas tugas dan takdir"
+        ],
+        "answer_index": 2,
+        "explanation": "Fokus utama Seneca adalah penggunaan waktu dan emosi, dan ia dikaitkan dengan orang yang mengelola kecemasan di tengah kesibukan. Marcus lebih dekat dengan orang yang tertekan oleh tanggung jawab besar.",
+        "evidence_quote": "mengelola kecemasan di tengah kesibukan dan ambisi (seperti Seneca)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Rekan satu panitia terus menunda bagiannya sehingga rencanamu terhambat. Menurut Marcus Aurelius, halangan seperti ini bisa kamu pakai untuk apa?",
+        "options": [
+          "Menguji apakah rekan itu layak dipercaya",
+          "Membuktikan bahwa kamu mampu bekerja sendiri",
+          "Mengajari rekan itu arti tanggung jawab",
+          "Melatih kesabaranmu di tengah pekerjaan itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Marcus percaya setiap rintangan memberi kesempatan untuk mempraktikkan kebajikan, dan yang dilatih adalah dirimu sendiri. Mengajari atau menguji rekan itu mengarahkan perhatian kepada orang lain.",
+        "evidence_quote": "Jika seseorang menghalangi rencanamu, gunakan halangan itu untuk melatih kesabaran.",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

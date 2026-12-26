@@ -1,0 +1,1721 @@
+{
+  "book": "simbolisme-alam-dalam-sastra",
+  "chapters": {
+    "content/01_ketika-alam-menjadi-bahasa-batin.html": [
+      {
+        "question": "Seorang pembaca menafsirkan batu kali yang tetap diam diterjang arus sebagai lambang kesetiaan seorang istri. Bagaimana gerak tafsirnya jika mengikuti rantai makna simbol?",
+        "options": [
+          "Kesetiaan, lalu kesan teguh, lalu batu yang diam",
+          "Batu yang diam, lalu kesetiaan, lalu kesan teguh",
+          "Batu yang diam, lalu kesan teguh, lalu kesetiaan",
+          "Kesan teguh, lalu batu yang diam, lalu kesetiaan"
+        ],
+        "answer_index": 2,
+        "explanation": "Pembaca biasanya berangkat dari benda, singgah pada rasa yang melekat padanya, lalu tiba di makna abstrak. Langsung melompat dari batu ke kesetiaan melewatkan kesan teguh yang menyambungkan keduanya.",
+        "evidence_quote": "Biasanya pembaca bergerak dari benda ke rasa yang melekat padanya, lalu dari rasa itu ke sebuah makna.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penulis ingin memperlihatkan kecemasan seorang ayah lewat unsur alam, sejalan dengan prinsip show, don't tell. Kalimat mana yang paling memenuhi keinginannya?",
+        "options": [
+          "Ia berdiri di beranda, dan telepon di tangannya ia periksa berulang kali",
+          "Ia berdiri di beranda, dan ranting di atasnya bergetar meski udara nyaris diam",
+          "Ia berdiri di beranda dengan cemas, dan ranting di atasnya bergetar perlahan",
+          "Ia berdiri di beranda, dan hatinya risau seperti ranting yang diterpa angin"
+        ],
+        "answer_index": 1,
+        "explanation": "Ranting yang bergetar menampung kecemasan itu tanpa satu kata pun yang menamainya. Kalimat dengan kata cemas atau risau masih menyebut perasaannya, sedangkan telepon yang diperiksa memang menunjukkan sesuatu, tetapi tanpa meminjam alam.",
+        "evidence_quote": "Teknik ini memungkinkan penulis menunjukkan perasaan tanpa menyebut namanya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah poster kelas menulis memuat kalimat pendek tentang cahaya bulan pada pecahan kaca, lengkap dengan nama Chekhov. Catatan kaki mana yang tepat untuk poster itu?",
+        "options": [
+          "Kalimat ini ringkasan yang muncul belakangan atas nasihat dalam suratnya",
+          "Kalimat ini saran Alexander yang kemudian ia salin ke dalam surat",
+          "Kalimat ini petikan dari salah satu cerita pendek yang ia terbitkan",
+          "Kalimat ini kutipan langsung dari surat kepada saudaranya, Alexander"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam surat kepada Alexander pada Mei 1886, Chekhov menyarankan detail kecil untuk mengisyaratkan cahaya bulan. Nasihatnya memang ada di surat itu, tetapi kalimat pendek yang kerap dikutip adalah ringkasannya.",
+        "evidence_quote": "Kalimat pendek tentang bulan dan pecahan kaca yang kerap dikutip atas namanya adalah ringkasan nasihat itu yang muncul belakangan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang penulis mencoret beberapa definisi tentang harapan yang terasa kaku. Akhirnya ia melukiskan setangkai tunas di tanah retak. Keuntungan memakai alam mana yang paling ia manfaatkan?",
+        "options": [
+          "Satu gambar memadatkan banyak makna yang berlainan sekaligus",
+          "Naluri dasar pembaca tersentuh sehingga ia tenang atau gelisah",
+          "Hal yang sukar dirumuskan memperoleh bentuk yang bisa dilihat",
+          "Makna gambar menjadi seragam bagi pembaca dari berbagai budaya"
+        ],
+        "answer_index": 2,
+        "explanation": "Harapan susah ditangkap dengan definisi, dan tunas itu memberinya wujud. Memadatkan banyak makna juga sebuah keuntungan, tetapi masalah penulis ini terletak pada satu gagasan yang sulit dirumuskan.",
+        "evidence_quote": "Harapan, keputusasaan, dan pencerahan susah ditangkap dengan definisi, dan alam menyediakan bentuk yang bisa dilihat untuk ketiganya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seekor gagak dalam cerita ditangkap sebagai pembawa duka oleh pembaca dari satu tradisi, dan sebagai lambang kecerdikan oleh pembaca dari tradisi lain. Apa yang tetap serupa di balik dua bacaan itu?",
+        "options": [
+          "Sifat alami burung itu menetapkan satu makna dasarnya",
+          "Alam dipakai untuk menyelami kerumitan batin manusia",
+          "Pengulangan burung itu membuat maknanya makin seragam",
+          "Penulis cerita menjadi penentu akhir makna burung itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Makna simbol dipengaruhi budaya, sehingga hasil bacaannya bisa berlainan. Yang bertahan adalah daya dasarnya, yaitu memakai alam untuk membedah jiwa. Pengulangan membantu kamu mengenali sebuah simbol, sedangkan maknanya tetap diwarnai budaya dan pengalaman pembaca.",
+        "evidence_quote": "Daya dasarnya tetap serupa, yaitu memakai keindahan dan kekuatan alam untuk membedah kerumitan jiwa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah mata air disebut di enam bab novel, masing-masing satu kalimat, ketika warga mengambil air untuk memasak. Mengapa pengulangan ini belum cukup kuat untuk membacanya sebagai simbol?",
+        "options": [
+          "Kemunculannya tidak jatuh pada saat genting dalam cerita",
+          "Kemunculannya belum disertai keterangan penulis tentang artinya",
+          "Kemunculannya melibatkan banyak warga, tanpa satu tokoh tetap",
+          "Kemunculannya tersebar dan tidak berkumpul dalam satu bab"
+        ],
+        "answer_index": 0,
+        "explanation": "Pertanyaan tentang pengulangan menanyakan apakah benda itu kembali pada saat-saat genting. Jumlah saja belum menjawabnya, dan simbol juga bekerja tanpa keterangan dari penulis.",
+        "evidence_quote": "Apakah benda itu muncul lagi dan lagi pada saat-saat genting dalam cerita?",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Empat petikan menampilkan bukit gundul yang sama. Petikan mana yang paling kuat alasannya untuk dibaca sebagai simbol?",
+        "options": [
+          "Bukit itu disebut sekilas sebagai batas desa, pada hari ia menerima kabar lamarannya ditolak",
+          "Bukit itu disebut sekilas ketika ia berangkat ke pasar, lalu disebut lagi ketika ia pulang",
+          "Bukit itu dilukiskan sampai ke warna tanahnya, sebagai penunjuk arah bagi rombongan pedagang",
+          "Bukit itu dilukiskan melengkung seperti punggung orang letih, tepat ketika ia hampir menyerah"
+        ],
+        "answer_index": 3,
+        "explanation": "Petikan terkuat memberi bukit itu penekanan sekaligus menaruhnya pada momen batin tokoh. Petikan tentang warna tanah punya penekanan saja, sedangkan petikan pada hari penolakan punya konteks tanpa perhatian khusus pada bukitnya.",
+        "evidence_quote": "Hutan kedua mendapat penekanan dan jatuh pada momen batin, sehingga wajar dibaca sebagai lambang",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang penulis percaya dunia luar memantulkan dunia di dalam diri. Tokohnya menyimpan dua keinginan yang sama kuat dan saling meniadakan. Gambaran alam mana yang paling lazim untuk keadaan itu?",
+        "options": [
+          "Arus sungai beradu dengan air pasang di muara",
+          "Pohon pisang bertunas lagi sesudah ditebang",
+          "Sawah mengering, lalu hijau lagi oleh hujan",
+          "Anak sungai melebar perlahan menuju hilir"
+        ],
+        "answer_index": 0,
+        "explanation": "Pergulatan batin kerap tampil sebagai benturan unsur alam. Pohon yang bertunas dan aliran sungai lebih dekat dengan pertumbuhan dan perubahan. Sawah yang kering lalu hijau memuat dua keadaan yang datang bergiliran, dan pergantian musim seperti itu lebih dekat dengan kematian dan kelahiran kembali.",
+        "evidence_quote": "Pergulatan batin muncul sebagai benturan unsur alam, misalnya badai yang menghantam pantai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah cerita, kebun yang meranggas menggemakan batin pemiliknya yang kelelahan. Bagaimana istilah makrokosmos dan mikrokosmos dipasangkan di sini?",
+        "options": [
+          "Kebun dan pemiliknya sebagai makrokosmos, pembaca sebagai mikrokosmos",
+          "Batin pemiliknya sebagai makrokosmos, kebun sebagai mikrokosmos",
+          "Kebun di dunia nyata sebagai makrokosmos, kebun cerita sebagai mikrokosmos",
+          "Kebun sebagai makrokosmos, batin pemiliknya sebagai mikrokosmos"
+        ],
+        "answer_index": 3,
+        "explanation": "Makrokosmos adalah dunia luar, dan mikrokosmos adalah dunia di dalam diri manusia. Kebun berada di luar tokoh, jadi pasangan yang terbalik menukar arah pantulannya.",
+        "evidence_quote": "Di balik teknik ini ada gagasan bahwa dunia luar, makrokosmos, memantulkan dunia di dalam diri manusia, mikrokosmos.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah klub baca mencari contoh simbolisme alam. Catatan mana yang paling cocok dengan pengertiannya?",
+        "options": [
+          "Benalu di pohon mangga dipangkas tokoh karena buahnya makin berkurang tiap tahun",
+          "Benalu di pohon mangga mewakili kerabat yang hidup dari jerih payah tuan rumah",
+          "Benalu di pohon mangga digambarkan teliti agar pembaca mengenali tanaman itu",
+          "Cincin pusaka di laci mewakili janji keluarga yang diwariskan turun-temurun"
+        ],
+        "answer_index": 1,
+        "explanation": "Simbolisme alam meminjam unsur dunia fisik dari alam untuk mewakili gagasan atau perasaan. Cincin pusaka memang mewakili sesuatu, tetapi ia benda buatan, sedangkan dua catatan benalu lainnya berhenti pada tanamannya sendiri.",
+        "evidence_quote": "Simbolisme alam adalah teknik sastra yang meminjam unsur dunia fisik, seperti tumbuhan, hewan, cuaca, atau bentang alam, untuk mewakili gagasan abstrak",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_pathetic-fallacy-dan-langit-yang-ikut-berduka.html": [
+      {
+        "question": "Ungkapan \"laut yang kejam\" keliru secara logis karena laut tidak punya niat apa pun. Keterangan apa yang tetap bisa dipetik pembaca dari ungkapan itu?",
+        "options": [
+          "Watak laut dalam kepercayaan warga setempat",
+          "Besarnya bahaya yang nyata tersimpan di laut",
+          "Perasaan yang umum dimiliki orang tentang laut",
+          "Keadaan hati orang yang sedang memandang laut"
+        ],
+        "answer_index": 3,
+        "explanation": "Titik berat pathetic fallacy ada pada pertalian antara batin seseorang dan apa yang ia lihat. Kata kejam berbicara tentang hati penatapnya saat itu. Bahaya laut yang nyata dan perasaan orang banyak tidak dijelaskan oleh dua kata itu.",
+        "evidence_quote": "Dua kata itu sudah memberi tahu kita bagaimana hati orang yang sedang menatapnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang mahasiswa menulis bahwa John Ruskin memakai istilah pathetic fallacy untuk memuji penyair yang peka. Perbaikan mana yang paling sesuai dengan sikap Ruskin?",
+        "options": [
+          "Ia menerima kebiasaan itu, tetapi membatasinya pada penyair tingkat pertama",
+          "Ia menamai kebiasaan itu tanpa menilai, seperti glosarium sastra masa kini",
+          "Ia mencurigai kebiasaan itu, tetapi mengakui tenaganya bila perasaannya tulus",
+          "Ia mencurigai kebiasaan itu, dan menolaknya juga ketika perasaannya tulus"
+        ],
+        "answer_index": 2,
+        "explanation": "Bagi Ruskin, melihat alam lewat perasaan yang meluap menandakan pikiran yang lemah, tetapi ia mengakui teknik ini bisa bertenaga bila perasaannya tulus. Pemakaian sebagai nama teknik justru datang dari glosarium masa kini.",
+        "evidence_quote": "Meski curiga, Ruskin mengakui bahwa teknik ini bisa bertenaga bila perasaan di baliknya tulus.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ruskin menempatkan Dante di tingkat pertama, sedangkan Keats dan Tennyson di tingkat kedua. Apa yang membedakan kedua tingkat penyair itu dalam pembagiannya?",
+        "options": [
+          "Tipisnya perasaan, yang membuat pandangan lebih jernih",
+          "Kekuatan berpikir, karena keduanya sama-sama merasa kuat",
+          "Besarnya ilham, yang datang dari luar diri penyair",
+          "Kekuatan perasaan, karena keduanya sama-sama berpikir kuat"
+        ],
+        "answer_index": 1,
+        "explanation": "Penyair tingkat pertama merasa kuat sekaligus berpikir kuat, sehingga pandangannya jernih. Penyair tingkat kedua juga merasa kuat, tetapi berpikir lemah. Orang yang perasaannya tipis malah tidak Ruskin hitung sebagai penyair.",
+        "evidence_quote": "Penyair tingkat pertama merasa kuat sekaligus berpikir kuat, sehingga pandangannya jernih",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kalimat mana yang paling jelas condong ke pathetic fallacy dibandingkan personifikasi biasa?",
+        "options": [
+          "Angin mengetuk pintu warung dengan sopan pada siang yang biasa saja",
+          "Kursi goyang mengeluh setiap kali sang kakek duduk membaca koran",
+          "Lonceng tua terbatuk-batuk di menara pada hari pemakaman seorang guru",
+          "Mendung merunduk pilu di atas rumah perempuan yang baru kehilangan ayahnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Pathetic fallacy menaruh tekanannya pada alam dan cuaca, dan yang dipinjamkan adalah suasana hati yang sudah ada pada tokohnya. Lonceng hadir pada hari duka, tetapi ia benda buatan. Angin memang unsur alam, tetapi tidak membawa suasana hati tokoh.",
+        "evidence_quote": "*Pathetic fallacy* menaruh tekanannya pada alam dan cuaca, dan yang dipinjamkan adalah suasana hati.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak pulang dengan riang setelah menang lomba. Penulis menambahkan, \"Pintu pagar tua itu menggerutu ketika dibuka.\" Satu pembaca menyebutnya personifikasi, yang lain pathetic fallacy. Penilaian mana yang paling kuat?",
+        "options": [
+          "Keduanya sama kuat, sebab semua kalimat semacam ini ada di wilayah tengah",
+          "Pathetic fallacy, sebab gerutu itu mewakili suasana hati si anak",
+          "Personifikasi, sebab gerutu itu lepas dari hati tokohnya",
+          "Personifikasi, sebab gaya bahasa ini khusus untuk benda buatan manusia"
+        ],
+        "answer_index": 2,
+        "explanation": "Personifikasi bisa menyentuh benda apa saja, termasuk pagar. Pathetic fallacy menekankan alam dan cuaca yang dipinjami suasana hati, padahal pagar itu benda buatan dan anaknya sedang riang. Banyak kalimat memang berada di wilayah tengah, tetapi di sini kedua petunjuknya searah.",
+        "evidence_quote": "Personifikasi adalah gaya bahasa yang bisa menyentuh benda apa saja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pesta kampung berlangsung di bawah langit biru. Mendadak awan hitam menutup matahari, sementara para tamu tetap gembira sampai bab itu selesai. Fungsi apa yang paling masuk akal kamu duga dari awan itu?",
+        "options": [
+          "Personifikasi yang memberi awan watak seorang tamu",
+          "Isyarat bahwa alur sedang menuju kejadian besar",
+          "Cermin suasana hati para tamu di tengah pesta itu",
+          "Pembasuhan yang menutup masa sulit kampung itu"
+        ],
+        "answer_index": 1,
+        "explanation": "Langit yang berubah mendadak kerap memberi isyarat bahwa sesuatu yang besar mendekat dalam alur. Awan itu sulit disebut cermin suasana hati, sebab para tamu tetap gembira ketika langit menggelap.",
+        "evidence_quote": "karena langit yang berubah mendadak kerap memberi isyarat bahwa sesuatu yang besar sedang mendekat dalam alur",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kelompok teater ingin setia pada cara Macbeth babak 2 adegan 4 menghadirkan alam yang kacau. Pilihan pementasan mana yang paling sesuai?",
+        "options": [
+          "Dua tokoh saling menceritakan keanehan alam yang mereka ketahui",
+          "Badai mengguncang panggung tepat pada saat Raja Duncan dibunuh",
+          "Kuda-kuda liar menerobos panggung ketika Ross sedang berbicara",
+          "Macbeth sendirian melukiskan mimpinya tentang burung dan langit"
+        ],
+        "answer_index": 0,
+        "explanation": "Keganjilan itu sampai kepada penonton lewat percakapan Ross dan seorang lelaki tua. Kuda yang mendobrak kandang memang bagian dari kisahnya, tetapi penonton hanya mendengarnya dan tidak menyaksikannya di panggung.",
+        "evidence_quote": "Semuanya sampai lewat percakapan dua orang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam Macbeth, seekor elang dikabarkan tewas oleh burung hantu yang biasanya memburu tikus. Bagaimana detail ini mendukung bacaan yang sering diberikan pada adegan sesudah Raja Duncan dibunuh?",
+        "options": [
+          "Alam tampak terguncang tatanannya karena seorang raja dibunuh",
+          "Alam tampak berjalan biasa, sebab burung hantu memang pemburu",
+          "Alam tampak meratapi raja yang semasa hidupnya dicintai",
+          "Alam tampak membalas pembunuh raja lewat burung malam"
+        ],
+        "answer_index": 0,
+        "explanation": "Adegan itu sering dibaca sebagai tanda bahwa pembunuhan seorang raja ikut mengguncang tatanan alam. Pemburu tikus yang membunuh elang cocok dengan guncangan itu. Pembalasan kurang pas, sebab yang tewas adalah elang, sedangkan pembunuh raja tidak tersentuh oleh peristiwa itu.",
+        "evidence_quote": "Adegan ini sering dibaca sebagai tanda bahwa pembunuhan seorang raja ikut mengguncang tatanan alam.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Bagi banyak penonton, hujan di akhir The Lion King terasa melegakan, sedangkan hujan dalam adegan pemakaman terasa seperti tangis. Apa yang paling menentukan perbedaan bacaan itu?",
+        "options": [
+          "Sifat dasar air yang membersihkan segala sesuatu",
+          "Derasnya hujan yang ditampilkan dalam adegan itu",
+          "Jenis karya yang memuatnya, film atau cerita tulis",
+          "Letak adegan hujan tersebut di dalam jalan cerita"
+        ],
+        "answer_index": 3,
+        "explanation": "Hujan dalam The Lion King datang sesudah duka panjang dan memadamkan api, sehingga terasa seperti pembasuhan. Sifat air saja belum menjelaskannya, sebab air yang sama bisa menangisi atau memulihkan.",
+        "evidence_quote": "Air yang sama bisa menangisi atau memulihkan, dan maknanya bergantung pada tempat adegan itu berdiri dalam cerita.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin menulis tokoh yang diam-diam iri kepada adiknya dan memakai pathetic fallacy untuk memperlihatkannya. Langkah awal mana yang disarankan?",
+        "options": [
+          "Mulai dari rasa irinya, lalu cari unsur alam yang mampu memikulnya",
+          "Mulai dari cuaca pada hari itu, lalu tentukan perasaan yang mengikutinya",
+          "Mulai dari lambang yang sudah lazim, lalu pasangkan dengan rasa irinya",
+          "Mulai dari unsur alam yang indah, lalu cari tokoh yang cocok dengannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Teknik ini bekerja karena perasaan tokohnya sudah ada lebih dulu, lalu dipinjamkan kepada alam. Berangkat dari lambang yang lazim berisiko membuat pembaca cepat mencium klise.",
+        "evidence_quote": "mulailah dari perasaan tokoh, lalu cari bagian alam yang sanggup memikulnya",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/03_empat-musim-sebagai-perjalanan-usia.html": [
+      {
+        "question": "Larik pembuka The Waste Land menyebut April bulan terkejam. Menurut salah satu cara membacanya, mengapa datangnya musim semi terasa menyakitkan?",
+        "options": [
+          "Tunasnya mengingatkan orang pada usia yang menua",
+          "Hujannya merusak tunas yang baru bermunculan",
+          "Kenangan dan hasrat ikut terbangun bersama tunas",
+          "Dinginnya salju masih membekas sebagai ancaman"
+        ],
+        "answer_index": 2,
+        "explanation": "Bangun berarti merasakan lagi, dan kenangan hidup kembali bersama tunas. Hujan musim semi dalam puisi itu mengusik akar yang lesu serta membangunkan kenangan dan hasrat. Musim dinginnya malah dikenang sebagai masa yang menghangatkan, jadi sakitnya datang dari kebangkitan itu.",
+        "evidence_quote": "Bangun berarti merasakan lagi, dan kenangan ikut hidup bersama tunas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang membaca larik Eliot tentang April tanpa mengenal kebiasaan sastra yang memandang musim semi dengan ramah. Apa yang paling mungkin luput darinya?",
+        "options": [
+          "Kesan akrabnya, karena Eliot meneruskan gambaran April milik Chaucer",
+          "Suasana muramnya, karena musim dingin dalam puisi itu terasa mengancam",
+          "Tajamnya paradoks, karena ia belum mengenal pola yang dilanggar",
+          "Hubungan antarmusimnya, karena Frye menyusun petanya lebih dahulu"
+        ],
+        "answer_index": 2,
+        "explanation": "April milik Chaucer memulihkan, dan larik Eliot dibaca sebagai pembalikannya. Tanpa pola yang dilanggar, pembalikan itu kehilangan tajamnya. Puisi Eliot terbit pada 1922, jauh sebelum buku Frye pada 1957.",
+        "evidence_quote": "Paradoks semacam ini hanya terasa tajam kalau ada pola yang dilanggar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah cerita berjenis komedi berlatar kota yang tertimbun salju dari awal sampai akhir. Di musim mana skema Northrop Frye menempatkannya, dan apa alasannya?",
+        "options": [
+          "Musim dingin, sebab yang dipasangkan adalah latar waktunya",
+          "Musim semi, sebab yang dipasangkan adalah jenis alurnya",
+          "Musim dingin, sebab salju membuat akhir ceritanya terasa muram",
+          "Musim semi, sebab salju pada akhirnya akan mencair juga"
+        ],
+        "answer_index": 1,
+        "explanation": "Frye memasangkan jenis alur dengan musim, dan komedi mendapat musim semi. Salju dalam cerita itu termasuk latar. Penulis bebas menaruh kisah gembira di tengah salju tanpa mengubah pasangan alurnya.",
+        "evidence_quote": "memasangkan empat jenis alur cerita yang ia sebut mythoi dengan empat musim",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang penari tua menerima penghormatan dari murid-murid yang ia didik puluhan tahun, sementara geraknya yang memukau makin melemah. Musim mana yang paling selaras dengan adegan ini?",
+        "options": [
+          "Musim semi, saat banyak hal masih terasa mungkin",
+          "Musim gugur, saat hasil dituai dan keindahan mulai pudar",
+          "Musim panas, saat tenaga dan karya berada di puncaknya",
+          "Musim dingin, saat dunia hening dan orang merenung"
+        ],
+        "answer_index": 1,
+        "explanation": "Musim gugur melambangkan masa menuai apa yang dulu ditanam, sekaligus keindahan yang rapuh. Musim panas menggoda karena ada penghormatan, tetapi tenaga penari itu sudah melewati puncaknya.",
+        "evidence_quote": "Bagi banyak pembaca, musim ini melambangkan usia tua, masa menuai apa yang dulu ditanam.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah novel menggambarkan pengusaha muda yang sedang jaya. Makin besar taruhannya, makin menyengat siang yang dilukiskan, sampai aspal di depan kantornya melunak. Bacaan mana yang paling dekat?",
+        "options": [
+          "Puncak yang menyimpan risiko terbakar oleh ambisi",
+          "Berakhirnya sebuah zaman yang disusul keheningan",
+          "Kebangkitan batin setelah masa beku yang panjang",
+          "Masa menuai sebelum segala yang indah memudar"
+        ],
+        "answer_index": 0,
+        "explanation": "Musim panas dekat dengan puncak tenaga dan karya, tetapi terik yang sama juga bisa menyengat. Kebangkitan batin dekat dengan musim semi, masa menuai dengan musim gugur, dan akhir zaman dengan musim dingin.",
+        "evidence_quote": "Puncak membawa risiko terbakar oleh ambisinya sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah cerita ditutup di tengah musim dingin, tetapi sebagian pembaca menangkap akhir itu sebagai jeda. Unsur apa yang menopang bacaan mereka?",
+        "options": [
+          "Ladang yang sudah selesai dipanen",
+          "Pohon yang berdiri gundul dalam hening",
+          "Hujan yang membasuh tanah beku",
+          "Benih yang masih menunggu di bawah salju"
+        ],
+        "answer_index": 3,
+        "explanation": "Benih di bawah salju menandakan bahwa siklus akan berputar lagi sampai musim semi kembali. Pohon gundul membangun suasana hening, sedangkan panen milik musim gugur dan hujan yang membasuh milik musim semi.",
+        "evidence_quote": "Sebagian pembaca melihat musim dingin sebagai jeda, karena benih masih menunggu di bawah salju sampai musim semi kembali.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam cerpen berlatar desa di Jawa, seorang kakek melemah sepanjang kemarau. Seorang pengulas menyamakan kemarau dengan musim panas dalam peta Frye, lalu menyimpulkan bahwa sang kakek berada di puncak tenaganya. Di mana letak kesalahannya?",
+        "options": [
+          "Kemarau sepadan dengan musim dingin, sehingga ia dibaca sebagai kematian",
+          "Peta itu pinjaman, sedangkan kemarau di sana punya gemanya sendiri",
+          "Peta itu sudah tepat, hanya saja musim panas di sana seharusnya berarti amarah",
+          "Puncak tenaga milik musim semi, sehingga kemarau menandai usia tua"
+        ],
+        "answer_index": 1,
+        "explanation": "Kerangka empat musim adalah kacamata yang dipinjam dari khazanah sastra tertentu. Cerita dari negeri dua musim bisa punya gema sendiri, misalnya kemarau yang panjang. Mengganti pasangan atau makna musimnya di dalam peta yang sama mengulang kesalahan itu.",
+        "evidence_quote": "Kalau ceritanya lahir di negeri sendiri, mungkin yang bergema adalah hujan pertama atau kemarau yang panjang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah novel menertawakan para pejabat kota dengan sindiran tajam dari halaman pertama sampai akhir. Di musim mana skema Northrop Frye menempatkan jenis alur seperti ini?",
+        "options": [
+          "Musim semi, sebab pembacanya terus dibuat tertawa",
+          "Musim gugur, sebab wibawa para pejabat itu memudar",
+          "Musim panas, sebab amarahnya menyengat seperti terik",
+          "Musim dingin, sebab alurnya tergolong satire"
+        ],
+        "answer_index": 3,
+        "explanation": "Sindiran tajam adalah ciri satire, dan Frye menempatkan satire bersama ironi di musim dingin. Unsur tawanya bisa mengarahkan tebakan ke komedi yang berpasangan dengan musim semi. Terik sebagai amarah adalah tafsir suasana, sedangkan skema ini menggolongkan jenis alur.",
+        "evidence_quote": "sedangkan ironi dan satire menempati musim dingin",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menulis tentang pemilik kapal yang berjaya dan disegani, lalu bangkrut, lalu menyepi untuk menimbang hidupnya. Urutan latar mana yang paling menggemakan perjalanan itu?",
+        "options": [
+          "Siang yang terik, daun mengering, lalu salju",
+          "Salju, tunas bermunculan, lalu siang yang terik",
+          "Tunas bermunculan, siang yang terik, lalu daun mengering",
+          "Daun mengering, salju, lalu tunas bermunculan"
+        ],
+        "answer_index": 0,
+        "explanation": "Terik cocok untuk puncak tenaga, daun kering untuk kehilangan, dan salju untuk perenungan yang sunyi. Urutan yang dibuka dengan tunas menggambarkan awal yang masih muda, padahal tokoh ini sudah berjaya sejak halaman pertama.",
+        "evidence_quote": "Kalender di latar, yang bergeser dari terik ke daun kering lalu ke salju, sudah membisikkan perubahan Wiraga.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang kakek yang lama murung mulai belajar melukis, dan penulis menempatkan adegan itu pada awal musim semi. Apakah pilihan ini selaras dengan cara musim semi biasa dibaca dalam sastra?",
+        "options": [
+          "Kurang selaras, karena usia lanjut menuntut musim gugur",
+          "Kurang selaras, karena musim semi khusus untuk tokoh muda",
+          "Selaras, karena musim semi juga menandai kebangkitan batin",
+          "Selaras, karena musim semi menandai puncak tenaga dan karya"
+        ],
+        "answer_index": 2,
+        "explanation": "Tokoh pada musim semi sering dibaca sedang di masa muda atau sedang mengalami kebangkitan batin. Kakek itu cocok dengan kemungkinan kedua, sementara puncak tenaga lebih dekat dengan musim panas.",
+        "evidence_quote": "ketika banyak hal masih terasa mungkin, atau sedang mengalami kebangkitan batin",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_matahari-kesadaran-dan-bahaya-terlalu-dekat.html": [
+      {
+        "question": "Dalam sebuah novel keluarga, obrolan mereda setiap kali sang nenek masuk, dan rencana semua orang disusun mengikuti kehendaknya. Penulis menyamakannya dengan matahari. Bacaan mana yang paling dekat?",
+        "options": [
+          "Ia menjadi cermin yang memantulkan batin keluarganya",
+          "Ia menjadi teka-teki yang sulit ditebak keluarganya",
+          "Ia menjadi pusat yang dikelilingi anggota keluarga lain",
+          "Ia menjadi terang yang menyembuhkan luka keluarganya"
+        ],
+        "answer_index": 2,
+        "explanation": "Tokoh yang dilukis seperti matahari sering dibaca sebagai pusat bagi tokoh lain. Sifat memantulkan dan penuh misteri lebih lazim disandingkan dengan bulan.",
+        "evidence_quote": "tokoh yang dilukis seperti matahari sering dibaca sebagai pusat yang membuat tokoh lain berputar di sekelilingnya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang tokoh menemukan surat yang membongkar kebenaran tentang ayahnya. Adegan mana yang paling memakai pelajaran dari tahanan gua Plato tentang cara orang menerima pencerahan?",
+        "options": [
+          "Ia membaca surat sampai habis, lalu lega karena semua dugaannya terbukti",
+          "Ia membaca surat sampai habis, lalu seketika memahami masa lalu ayahnya",
+          "Ia membaca separuh surat, membakarnya, lalu menjalani hari seperti biasa",
+          "Ia membaca separuh surat, menutupnya, lalu kembali membacanya esok pagi"
+        ],
+        "answer_index": 3,
+        "explanation": "Pengetahuan yang lebih tinggi datang sebagai silau, dan mata perlu belajar menatapnya pelan-pelan. Pencerahan yang tiba seketika tanpa perih bisa terasa kurang meyakinkan, sedangkan tokoh yang mundur lalu mencoba lagi terasa manusiawi.",
+        "evidence_quote": "tokoh yang menyipitkan mata, mundur sebentar, lalu mencoba lagi terasa seperti manusia sungguhan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Matahari muncul dalam alegori gua Plato dan dalam simbolisme alkimia yang dibaca Jung. Apa yang biasanya diwakilinya di masing-masing tempat?",
+        "options": [
+          "Kebaikan pada Plato, ketidaksadaran pada Jung",
+          "Kebaikan pada Plato, kesadaran pada Jung",
+          "Kekuasaan pada Plato, kesadaran pada Jung",
+          "Kesadaran pada Plato, Kebaikan pada Jung"
+        ],
+        "answer_index": 1,
+        "explanation": "Matahari di luar gua biasa dibaca sebagai Kebaikan, kebenaran tertinggi bagi Plato. Dalam bacaan Jung atas alkimia, Sol mewakili kesadaran, sedangkan ketidaksadaran diwakili Luna.",
+        "evidence_quote": "Sol mewakili kesadaran dan Luna mewakili ketidaksadaran",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang calon bupati berpidato penuh keyakinan di lapangan. Penulis berkali-kali menyorot bayangannya yang makin tegas di tanah. Menurut tafsir yang lebih muram tentang cahaya kesadaran, apa yang diisyaratkan bayangan itu?",
+        "options": [
+          "Sisi diri yang ia sembunyikan, mungkin juga dari dirinya",
+          "Lawan yang diam-diam mengincar kedudukannya",
+          "Rasa ragu yang mulai menggerus keyakinannya sendiri",
+          "Kejayaan yang akan segera ia tinggalkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam tafsir itu, makin terang kesadaran seorang tokoh, makin tegas pula bayangan yang ia tinggalkan. Bayangan itu bagian dari dirinya sendiri, jadi ia berbeda dari lawan di luar atau keyakinan yang berkurang.",
+        "evidence_quote": "makin tegas pula bayangan yang ia tinggalkan, yaitu sisi diri yang ia sembunyikan, kadang dari dirinya sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pembaca menyebut sebuah cerpen salah kaprah karena tokoh ibunya disamakan dengan matahari, yang menurutnya bersifat maskulin. Tuduhan itu lemah. Dari mana sebenarnya pasangan sifat itu berasal?",
+        "options": [
+          "Dari pilihan Louis XIV memakai matahari sebagai lambangnya",
+          "Dari kebiasaan tradisi tertentu dalam memandang langit",
+          "Dari peran Sol sebagai lambang kesadaran dalam alkimia",
+          "Dari sifat matahari sendiri yang panas, terang, dan aktif"
+        ],
+        "answer_index": 1,
+        "explanation": "Banyak tradisi memasangkan matahari dengan sifat maskulin, dan pasangan itu lahir dari tradisi tertentu. Karena itu ia menjadi satu kemungkinan bacaan saja. Panas dan terang adalah kesan yang ditimbulkan matahari, sedangkan Sol dalam alkimia mewakili kesadaran.",
+        "evidence_quote": "Pasangan itu lahir dari tradisi tertentu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Nasihat mana yang sesuai dengan pesan Daedalus kepada Icarus dalam Metamorphoses karya Ovid?",
+        "options": [
+          "Tahan keinginanmu, sebab tempat tinggi itulah yang berbahaya",
+          "Kejar tempat tertinggi, asalkan perlengkapanmu cukup kuat",
+          "Tetaplah di tengah, sebab batasnya ada di atas dan di bawah",
+          "Naiklah pelan-pelan, sampai matamu terbiasa dengan terang"
+        ],
+        "answer_index": 2,
+        "explanation": "Daedalus meminta anaknya terbang tidak terlalu rendah dan tidak terlalu tinggi. Nasihat yang hanya melarang tempat tinggi memotong separuh pesannya, sedangkan mata yang terbiasa dengan terang milik kisah tahanan Plato.",
+        "evidence_quote": "Ia meminta Icarus terbang di jalur tengah, tidak terlalu rendah dan tidak terlalu tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam bacaan psikologis, tahanan Plato dan Icarus sama-sama berhadapan dengan terang yang terlalu besar bagi mereka. Apa yang membuat nasib keduanya berlainan?",
+        "options": [
+          "Tahanan bertemu terang palsu, sedangkan Icarus bertemu terang sejati",
+          "Tahanan sudah siap sejak awal, sedangkan Icarus perlu waktu lebih lama",
+          "Tahanan sempat menyesuaikan diri, sedangkan Icarus terus mendekat",
+          "Tahanan menolak terang itu, sedangkan Icarus menyambutnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Tahanan itu diberi waktu sampai matanya terbiasa. Ia sendiri belum siap ketika pertama dibawa ke luar, sebab matanya perih dan silau, sehingga kesiapan sejak awal tidak menjelaskan perbedaannya.",
+        "evidence_quote": "Bedanya, tahanan itu diberi waktu sampai matanya terbiasa, sedangkan Icarus terus naik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah cerita memperlihatkan pelukis yang duduk di depan kanvas kosong berbulan-bulan, sementara kemarau di luar tak kunjung selesai. Bacaan mana atas kemarau itu yang paling pas?",
+        "options": [
+          "Hukuman atas kesalahan orang di sekitarnya",
+          "Hilangnya empati karena hidup dengan logika",
+          "Kuasa yang mengaburkan pandangan tokohnya",
+          "Kemandulan kreatif yang dialami tokohnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Terik panjang bisa dibaca sebagai keadaan ketika tidak ada lagi yang tumbuh dari tangan seseorang, dan kanvas kosong menunjuk ke sana. Batin yang kehilangan empati juga bacaan yang ada, tetapi cerita ini tidak menyinggung sikapnya kepada orang lain.",
+        "evidence_quote": "Ia juga bisa dibaca sebagai kemandulan kreatif, ketika tidak ada lagi yang tumbuh dari tangan seseorang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang direktur sudah dipecat, tetapi ia masih yakin semua orang memujanya. Pemecatannya sudah diceritakan, dan penulis kini ingin menyorot keyakinan itu. Matahari mana yang paling pas?",
+        "options": [
+          "Matahari terbenam yang memerahkan atap kantornya",
+          "Siang terik yang memunculkan genangan semu di jalan",
+          "Gerhana yang menggelapkan halaman rumahnya",
+          "Matahari terbit yang menerangi meja kerjanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Fatamorgana di siang terik bisa menunjukkan betapa kuasa telah mengaburkan pandangan seseorang. Matahari terbenam menandai berakhirnya sebuah masa, sedangkan gerhana memberi kesan padamnya cahaya yang dulu menopang tokoh.",
+        "evidence_quote": "Siang terik yang memunculkan fatamorgana bisa menunjukkan betapa kuasa telah mengaburkan pandangannya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pembaca L'Étranger menyimpulkan bahwa novel itu menetapkan matahari sebagai penyebab penembakan di pantai. Apa yang ia lewatkan tentang alasan matahari itu?",
+        "options": [
+          "Alasan itu bingkai Meursault sendiri, dan kejujurannya masih bisa ditimbang",
+          "Alasan itu datang dari jaksa, dan Meursault menolaknya di ruang sidang",
+          "Alasan itu dipikirkannya di pantai, dan ia mencabutnya di ruang sidang",
+          "Alasan itu dusta yang disengaja, dan novelnya membongkarnya di ruang sidang"
+        ],
+        "answer_index": 0,
+        "explanation": "Meursault sendiri yang mengatakan di persidangan bahwa ia membunuh karena matahari. Pembaca bisa menimbang apakah alasan itu jujur, absurd, atau sekadar dalih. Menyebutnya dusta yang terbukti sama terburu-burunya dengan menerimanya sebagai ketetapan novel.",
+        "evidence_quote": "Alasan bahwa matahari yang membuatnya membunuh tetaplah pembingkaian Meursault sendiri di ruang sidang.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_bulan-dan-sisi-batin-yang-tersembunyi.html": [
+      {
+        "question": "Seorang tokoh yang gelisah menatap bulan yang tenang dan seakan melihat kegelisahannya sendiri di sana. Apa bedanya dengan langit yang menjadi muram dalam pathetic fallacy?",
+        "options": [
+          "Bulan itu memberi pertanda sebelum tokoh merasakan apa pun",
+          "Bulan itu menyimpan suasana hati yang menentang batin tokoh",
+          "Bulan itu merasakan batin tokoh lebih dalam daripada langit",
+          "Bulan itu memantulkan batin tokoh tanpa ikut merasakannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Langit dalam pathetic fallacy ikut berduka bersama tokoh. Bulan sering bekerja lebih diam, seperti cermin bagi orang yang menatapnya, sehingga kegelisahan itu tetap milik tokohnya.",
+        "evidence_quote": "sedangkan bulan sering bekerja lebih diam dan sekadar memantulkan batin orang yang menatapnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bulan mudah dibaca sebagai lambang perenungan yang menimbang ulang peristiwa siang hari. Sifat fisik mana yang menjadi dasar bacaan ini?",
+        "options": [
+          "Tarikannya mengangkat dan menurunkan air laut",
+          "Sinarnya berasal dari cahaya yang dipantulkan",
+          "Wajahnya berganti rupa dari malam ke malam",
+          "Cahayanya mengaburkan garis benda di bawahnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Sifat memantul membuat bulan terasa seperti cermin. Wajahnya yang berganti lebih dekat dengan perasaan yang naik turun, dan cahayanya yang mengaburkan benda lebih dekat dengan pengetahuan lewat firasat.",
+        "evidence_quote": "Sifat memantul ini membuat bulan mudah dibaca sebagai lambang perenungan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penulis memakai malam berbulan untuk menggambarkan pengetahuan intuitif. Tindakan tokoh mana yang paling cocok ditaruh di bawah cahaya itu?",
+        "options": [
+          "Ia menghitung jejak kaki di halaman, lalu menyimpulkan jumlah tamunya",
+          "Ia mencocokkan nomor rumah dengan catatan, lalu mengetuk pintunya",
+          "Ia mengingat ulang pertengkaran siang tadi, lalu menyesali ucapannya",
+          "Ia merasa rumah itu ditinggalkan terburu-buru sebelum menemukan buktinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Pengetahuan intuitif datang dari firasat lebih dulu daripada dari hitungan. Mengingat ulang pertengkaran juga cocok dengan bulan, tetapi sebagai perenungan atas apa yang sudah terjadi.",
+        "evidence_quote": "jenis tahu yang datang dari firasat lebih dulu daripada dari hitungan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah bertahun-tahun tanpa kabar, seorang anak menerima sepucuk surat dari ibunya. Ia mulai berani menunggu kepulangannya, meski kabar itu belum pasti. Fase bulan mana yang paling pas?",
+        "options": [
+          "Sabit tipis yang baru terlihat",
+          "Purnama yang terang penuh",
+          "Bulan baru yang belum tampak",
+          "Bulan yang mulai memudar"
+        ],
+        "answer_index": 0,
+        "explanation": "Sabit tipis bisa menandai harapan yang masih rapuh. Bulan baru lebih dekat dengan awal yang belum tampak, padahal suratnya sudah tiba, sedangkan purnama menandai puncak ketegangan dan bulan memudar menandai pelepasan.",
+        "evidence_quote": "Sabit tipis bisa menandai harapan yang masih rapuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penulis menyusun kisah tentang rahasia warisan: mula-mula disimpan, lalu terbongkar, lalu keluarga itu perlahan merelakannya. Susunan fase bulan mana yang searah dengan alurnya?",
+        "options": [
+          "Sabit tipis, bulan baru, lalu purnama",
+          "Bulan baru, bulan yang memudar, lalu purnama",
+          "Bulan baru, purnama, lalu bulan yang memudar",
+          "Purnama, bulan yang memudar, lalu bulan baru"
+        ],
+        "answer_index": 2,
+        "explanation": "Bulan baru dekat dengan benih rahasia yang belum tampak, purnama dengan rahasia yang terbuka, dan bulan memudar dengan pelepasan. Susunan yang menaruh purnama di akhir membuat puncak ketegangan jatuh saat keluarga itu sudah merelakan.",
+        "evidence_quote": "Purnama sering dibaca sebagai puncak ketegangan, saat rahasia akhirnya terbuka.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di bawah bulan yang tersaput awan, seorang pemuda melihat pamannya mengubur sebuah kotak, tetapi ia gagal melihat isinya. Mengapa cahaya seperti ini pas untuk posisi si pemuda dalam cerita?",
+        "options": [
+          "Ia melihat sisi gelapnya sendiri pada gerak-gerik pamannya",
+          "Ia sudah memegang kepastian, tetapi belum berani mengatakannya",
+          "Ia tahu lewat firasat, sehingga bukti tidak lagi ia perlukan",
+          "Ia punya cukup alasan untuk curiga, tetapi belum bisa memastikan"
+        ],
+        "answer_index": 3,
+        "explanation": "Cahaya samar cocok untuk kebenaran yang baru terlihat sebagian. Kotak itu terlihat dan isinya tidak, jadi si pemuda baru punya bahan untuk curiga. Bulan memang dekat dengan firasat, tetapi di sini yang ditekankan adalah apa yang gagal ia lihat.",
+        "evidence_quote": "Cahaya yang samar juga cocok untuk kebenaran yang baru terlihat sebagian.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam Frankenstein, bulan terbit di atas laut, lalu Victor mendongak dan melihat makhluk ciptaannya di jendela. Apa yang ditangkap banyak pembaca dari cahaya bulan itu?",
+        "options": [
+          "Terang yang redup itu menyembunyikan makhluknya dari pandangan",
+          "Terang yang memantul itu mengajaknya merenung setelah kerja usai",
+          "Terang yang menemani kerjanya kini memperlihatkan hasilnya",
+          "Terang yang lembut itu menandakan ia berdamai dengan makhluknya"
+        ],
+        "answer_index": 2,
+        "explanation": "Bagi banyak pembaca, cahaya yang sama hadir dalam dua peran, menemani kerja Victor dan memperlihatkan akibatnya. Makhluk itu terlihat dalam terang bulan, jadi cahaya tersebut tidak menutupinya. Bulan memang sering menjadi lambang perenungan, tetapi saat itu Victor masih bekerja.",
+        "evidence_quote": "cahaya yang menemani kerjanya kini memperlihatkan akibat kerja itu sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam Dracula, Jonathan Harker mencatat tiga perempuan yang ia lihat dalam cahaya bulan di sebuah ruangan kastel. Bagaimana peran cahaya itu dapat dibaca?",
+        "options": [
+          "Cukup terang untuk membuat hal mustahil tampak nyata",
+          "Cukup lembut untuk membuat ruangan itu terasa aman",
+          "Cukup terang untuk membuktikan bahwa ia bermimpi",
+          "Cukup samar untuk menyisakan mereka sebagai tebakan"
+        ],
+        "answer_index": 0,
+        "explanation": "Bulan di situ dapat dibaca sebagai terang yang cukup untuk menampakkan sesuatu yang mustahil. Cahaya bulan memang sering mengaburkan benda, tetapi di sini ketiga sosok itu terlihat. Suasana adegan Gotik ini akrab sekaligus mengerikan, jauh dari rasa aman.",
+        "evidence_quote": "terang yang cukup untuk membuat sesuatu yang mustahil terlihat nyata",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kata Inggris \"lunatic\" berakar pada kata Latin untuk bulan. Anggapan lama apa yang masih tersimpan di dalam kata itu?",
+        "options": [
+          "Umur seseorang dapat dihitung dari putaran bulan",
+          "Gangguan pada diri seseorang mengikuti fase bulan",
+          "Kepekaan seseorang ditentukan fase bulan saat lahir",
+          "Wujud seseorang berubah ketika bulan purnama tiba"
+        ],
+        "answer_index": 1,
+        "explanation": "Mula-mula kata itu menunjuk orang yang gangguannya dianggap mengikuti fase bulan. Ini kepercayaan lama yang tersisa dalam bahasa dan dimanfaatkan sastra. Perubahan wujud saat purnama milik kisah manusia serigala, yang ikut memperkuat kaitan bulan dan gangguan jiwa.",
+        "evidence_quote": "Mula-mula kata itu menunjuk orang yang gangguannya dianggap mengikuti fase bulan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang penulis cerita horor memberi catatan bahwa manusia serigala yang selalu berubah saat purnama diambil utuh dari legenda tua. Koreksi mana yang tepat?",
+        "options": [
+          "Aturan yang tetap itu sebagian besar lahir dari film abad ke-20",
+          "Aturan yang tetap itu sebagian besar lahir dari kata Latin untuk bulan",
+          "Aturan yang tetap itu sebagian besar lahir dari puisi Romantik Inggris",
+          "Aturan yang tetap itu sebagian besar lahir dari novel Gotik abad ke-19"
+        ],
+        "answer_index": 0,
+        "explanation": "Legenda yang lebih tua hanya sesekali menyebut bulan. Purnama sebagai aturan tetap adalah citra populer modern, meskipun kisah Gotik seperti Dracula juga memakai cahaya bulan untuk sosok yang mengerikan.",
+        "evidence_quote": "Aturan purnama yang tetap itu sebagian besar lahir dari film abad ke-20",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_air-yang-membasuh-dan-menenggelamkan.html": [
+      {
+        "question": "Seorang menantu makan, berbicara, dan berpakaian persis seperti keluarga barunya, sampai ia tak ingat lagi lagu kesukaannya sendiri. Penulis menyamakannya dengan air. Arah bacaan mana yang paling sesuai?",
+        "options": [
+          "Orang yang lentur dan pandai menempatkan diri di lingkungan baru",
+          "Orang yang perlahan kehilangan diri karena meniru orang lain",
+          "Orang yang melawan arus keluarga demi menjaga kebiasaannya sendiri",
+          "Orang yang memendam luka lama di balik permukaan yang tenang"
+        ],
+        "answer_index": 1,
+        "explanation": "Sifat air yang tak berbentuk bisa dibaca sebagai kelenturan atau sebagai hilangnya diri. Nada cerita memberi tahu arahnya, dan lagu kesukaan yang terlupa menunjuk pada diri yang memudar.",
+        "evidence_quote": "seseorang yang perlahan kehilangan dirinya karena terus mengikuti bentuk yang disiapkan orang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang remaja menitipkan mainannya kepada adiknya, lalu naik perahu ke seberang sungai untuk mulai bekerja. Bagaimana adegan penyeberangan seperti ini sering dibaca?",
+        "options": [
+          "Perlawanan terhadap keadaan yang menekan dirinya",
+          "Peralihan dari satu masa hidup ke masa berikutnya",
+          "Perjumpaan dengan keinginan yang lama dirahasiakan",
+          "Kepasrahan pada takdir yang menghanyutkan dirinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Menyeberangi sungai sering dibaca sebagai pindahnya seseorang dari satu masa hidup ke masa lain, dan mainan yang ditinggalkan menguatkannya. Kepasrahan lebih lazim digambarkan lewat tokoh yang membiarkan diri hanyut, dan perlawanan lewat tokoh yang menentang arus.",
+        "evidence_quote": "Menyeberangi sungai sering dibaca sebagai peralihan dari satu masa hidup ke masa berikutnya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam kisah Styx, sungai berperan sebagai ambang. Adegan mana yang memakai peran sungai yang sama?",
+        "options": [
+          "Begitu air surut, ia menemukan cincin yang lama ia sembunyikan",
+          "Begitu hujan reda, ia merasa kesalahannya kemarin sudah luruh",
+          "Begitu arus melambat, ia mendayung pulang ke rumah lamanya",
+          "Begitu rakit menepi, ia sadar dunia lamanya sudah tertutup baginya"
+        ],
+        "answer_index": 3,
+        "explanation": "Siapa yang sudah menyeberangi sungai ambang tidak lagi berada di dunia yang sama. Tokoh yang bisa mendayung pulang belum melewati ambang seperti itu, dan hujan yang meluruhkan kesalahan bekerja sebagai pembersihan.",
+        "evidence_quote": "Siapa yang sudah menyeberang tidak lagi berada di dunia yang sama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penulis ingin memperlihatkan tokoh yang memberontak terhadap aturan keluarganya, hanya lewat sikapnya di sungai. Gambaran mana yang paling tepat?",
+        "options": [
+          "Ia meletakkan dayung dan membiarkan perahunya hanyut",
+          "Ia berdiri lama di tepi sambil memandangi arus",
+          "Ia mendayung ke hulu ketika perahu lain mengikuti arus",
+          "Ia menunggu air surut sebelum mendorong perahunya"
+        ],
+        "answer_index": 2,
+        "explanation": "Melawan arus sering dibaca sebagai pemberontakan. Membiarkan diri hanyut bisa dibaca sebagai kepasrahan pada takdir, sedangkan berdiri di tepi mirip orang yang sedang menimbang keputusan besar.",
+        "evidence_quote": "Melawan arus sering dibaca sebagai pemberontakan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru dikenal ramah dan tenang, tetapi ia menyimpan rahasia yang tak pernah ia ceritakan. Jika pikirannya dibayangkan sebagai samudra, gambaran mana yang paling cocok?",
+        "options": [
+          "Permukaan yang rata dengan arus kuat di bawahnya",
+          "Ombak yang berulang memukul karang di tepi pantai",
+          "Permukaan yang bergolak dengan dasar yang dangkal",
+          "Cakrawala yang luas dengan satu perahu di tengahnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam bacaan ini permukaan disamakan dengan kesadaran, sedangkan kedalaman mewakili sisi batin yang terpendam. Permukaan yang bergolak akan menampakkan gejolaknya, padahal guru itu terlihat tenang.",
+        "evidence_quote": "kedalaman yang gelap mewakili sisi batin yang terpendam, seperti luka lama, keinginan yang dirahasiakan, dan naluri purba",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang petani lama kehilangan semangat. Pada bab terakhir, hujan pertama jatuh di sawahnya yang retak, dan ia mulai bersiul lagi. Bacaan mana atas hujan itu yang paling dekat?",
+        "options": [
+          "Tenaga hidup yang kembali setelah batin lama kering",
+          "Beban kesalahan masa lalu yang akhirnya tercuci",
+          "Emosi yang meluap sampai tak bisa ia kendalikan",
+          "Langit yang turut menangis bersama kesedihannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Hujan di tanah kerontang bisa melambangkan harapan yang kembali atau tenaga hidup yang pulih. Hujan sebagai pencucian lazim muncul sesudah tokoh berbuat salah, dan cerita ini tidak menyebut kesalahan apa pun.",
+        "evidence_quote": "Hujan yang turun di tanah kerontang bisa melambangkan harapan yang kembali, atau tenaga hidup yang pulih",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang tokoh akhirnya membaca tumpukan surat tagihan yang selama ini ia hindari. Ia melihat keadaannya dengan jernih, betapa pun menyakitkan. Air mana yang paling pas untuk menemani momen itu?",
+        "options": [
+          "Air hangat yang merendam kakinya di baskom",
+          "Air kolam yang diam di depan jendelanya",
+          "Air jeram yang bergemuruh di belakang rumah",
+          "Air keran yang membuat wajahnya menggigil"
+        ],
+        "answer_index": 3,
+        "explanation": "Air dingin sering membawa kenyataan pahit dan pikiran yang jernih tetapi kejam. Air hangat dekat dengan perlindungan, air kolam yang diam dengan kebuntuan, dan air jeram dengan amarah atau konflik yang meledak.",
+        "evidence_quote": "Air dingin sering membawa kenyataan pahit, pikiran yang jernih tetapi kejam, atau gairah yang padam.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setiap sore seorang aktor memandangi wajahnya di kolam yang tak beriak dan menolak setiap tamu. Bacaan mana yang paling sesuai dengan air yang diam itu?",
+        "options": [
+          "Perenungan diri yang berlebihan sampai mendekati narsisme",
+          "Kerinduan pada rasa nyaman dan kasih sayang orang terdekat",
+          "Kesiapan untuk meninggalkan masa lalu dan memulai hal baru",
+          "Ketenangan batin yang datang setelah konflik panjang selesai"
+        ],
+        "answer_index": 0,
+        "explanation": "Air kolam yang diam dapat menggambarkan kebuntuan, rasa bosan, atau perenungan diri yang berlebihan. Rasa nyaman dan kasih sayang lebih dekat dengan air hangat, dan perubahan lebih dekat dengan sungai yang mengalir.",
+        "evidence_quote": "Air kolam yang diam dapat menggambarkan kebuntuan, rasa bosan, atau perenungan diri yang berlebihan sampai mendekati narsisme.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua saudara masih tinggal serumah, tetapi jawaban mereka pendek dan datar, dan tak ada lagi yang merasa marah atau rindu. Bentuk air mana yang paling sering dipakai untuk keadaan seperti ini?",
+        "options": [
+          "Sungai, karena keduanya takut pada perubahan",
+          "Laut, karena keduanya kewalahan oleh emosi",
+          "Es, karena perasaannya mati dan pembicaraannya buntu",
+          "Rawa, karena keduanya terus mengungkit masa lalu"
+        ],
+        "answer_index": 2,
+        "explanation": "Es dekat dengan kekakuan, perasaan yang mati rasa, dan komunikasi yang buntu. Rawa juga tidak bergerak, tetapi bacaannya lebih dekat dengan orang yang terjebak di masa lalu. Laut kurang cocok, sebab kedua saudara ini sudah tidak merasakan luapan apa pun.",
+        "evidence_quote": "| Es | Kekakuan | Perasaan yang mati rasa, komunikasi yang buntu |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pensiunan pejabat masih menikmati uang suap lama, dan setiap obrolan ia tarik kembali ke tahun-tahun kekuasaannya. Penulis ingin air di belakang rumahnya ikut berbicara. Pilihan mana yang paling sesuai?",
+        "options": [
+          "Hujan yang membilas halaman sampai bersih",
+          "Rawa yang ditumbuhi ilalang tinggi",
+          "Sungai yang terus mengalir ke arah kota",
+          "Selokan yang membeku sepanjang malam"
+        ],
+        "answer_index": 1,
+        "explanation": "Rawa adalah genangan yang tidak bergerak, dan bacaannya dekat dengan keadaan terjebak di masa lalu serta kebusukan moral. Hujan yang membilas dekat dengan pembersihan, padahal ia masih menikmati uang suap itu. Air yang membeku lebih dekat dengan perasaan yang mati rasa.",
+        "evidence_quote": "| Rawa | Genangan yang tidak bergerak | Terjebak di masa lalu, kebusukan moral |",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_pohon-hutan-dan-labirin-batin.html": [
+      {
+        "question": "Seorang penulis punya dua bahan: silsilah tokohnya yang arahnya jelas, dan masa ketika tokoh itu tidak lagi mengenali dirinya. Penempatan mana yang paling sejalan dengan cara sastra sering memakai pohon dan hutan?",
+        "options": [
+          "Silsilah lewat tepi hutan yang terang, hilangnya diri lewat pohon di tengahnya",
+          "Silsilah lewat akar pohon tunggal, hilangnya diri lewat dahan pohon yang sama",
+          "Silsilah lewat pohon tunggal di padang, hilangnya diri lewat hutan lebat",
+          "Silsilah lewat hutan lebat, hilangnya diri lewat pohon tunggal di padang"
+        ],
+        "answer_index": 2,
+        "explanation": "Pohon yang berdiri sendirian kerap dibaca sebagai individu dengan silsilah dan arah yang jelas. Hutan lebat lebih sering menjadi tempat tokoh kehilangan dirinya. Dahan biasanya membawa keturunan dan segala kemungkinannya, sehingga kurang cocok untuk kebingungan batin.",
+        "evidence_quote": "Sebatang pohon yang berdiri sendirian di padang kerap dibaca sebagai individu yang tumbuh ke atas, dengan silsilah dan arah yang jelas.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Lewat satu pohon di halaman, seorang penulis ingin memberi isyarat bahwa anak cucu sebuah keluarga mudah terguncang nasib, sementara watak kepala keluarganya tetap teguh. Gambaran mana yang paling cocok dengan pembacaan yang lazim?",
+        "options": [
+          "Daunnya rontok saat musim berganti, batangnya tetap kokoh",
+          "Batangnya retak dimakan usia, akarnya tetap mencengkeram tanah",
+          "Akarnya mengering saat kemarau, dahannya tetap rimbun menggapai langit",
+          "Dahannya terus memanjang ke langit, batangnya mulai keropos"
+        ],
+        "answer_index": 0,
+        "explanation": "Dahan dan daun membawa keturunan serta kerentanannya pada pergantian musim, yang dalam bahasa simbol berarti nasib. Batang yang kokoh biasanya dibaca sebagai kekuatan watak. Akar lebih dekat dengan leluhur dan rahasia lama, jadi ia menunjuk ke masa lalu keluarga itu.",
+        "evidence_quote": "Dahan dan daun membawa keturunan beserta segala kemungkinannya, sekaligus kerentanannya pada pergantian musim",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di depan rumah tokoh pertama tumbuh pohon yang batangnya bengkok tetapi tegak. Di depan rumah tokoh kedua, pohon sejenis meranggas. Perbedaan nasib apa yang paling mungkin sedang disiapkan penulis?",
+        "options": [
+          "Tokoh pertama terikat pada rahasia leluhurnya, tokoh kedua terputus dari adat keluarganya",
+          "Tokoh pertama tumbuh tanpa arah yang jelas, tokoh kedua tersesat dalam pikirannya sendiri",
+          "Tokoh pertama menyimpan watak yang menyimpang, tokoh kedua kehilangan garis keturunannya",
+          "Tokoh pertama melewati derita dengan integritas utuh, tokoh kedua gagal tumbuh secara moral"
+        ],
+        "answer_index": 3,
+        "explanation": "Pohon bengkok yang tetap tegak kerap dibaca sebagai tokoh yang bertahan melewati penderitaan berat. Pohon yang meranggas menjadi pertanda sebaliknya, misalnya kegagalan moral atau runtuhnya garis keturunan. Bentuk bengkok di sini menandai ketahanan, jadi membacanya sebagai watak menyimpang meleset.",
+        "evidence_quote": "Pohon yang tumbuh bengkok tetapi tetap tegak kerap dibaca sebagai tokoh yang bertahan melewati penderitaan berat dengan integritas yang masih utuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah cerita, seorang hakim yang terkenal taat tiba di hutan bersama rombongannya. Malam itu ia mencuri bekal temannya tanpa merasa bersalah. Fungsi hutan yang mana paling menjelaskan perubahan ini?",
+        "options": [
+          "Lambang ingatan sejarah yang lamban bergerak namun kuat",
+          "Penghubung antara dunia bawah, masa kini, dan alam spiritual",
+          "Suaka yang melindungi tokoh dari tekanan orang banyak",
+          "Wilayah ambang tempat tatanan masyarakat kehilangan dayanya"
+        ],
+        "answer_index": 3,
+        "explanation": "Hutan sering berfungsi sebagai ruang liminal, wilayah ambang tempat aturan masyarakat tidak lagi berlaku. Hutan memang bisa menjadi suaka, tetapi rasa terlindung belum menjelaskan mengapa seorang yang taat tiba-tiba melanggar. Penghubung tiga lapis dunia adalah tugas yang lazim diberikan kepada pohon.",
+        "evidence_quote": "Hutan dalam sastra sering berfungsi sebagai ruang liminal, wilayah ambang tempat aturan masyarakat tidak lagi berlaku.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebagian pembaca meminjam kerangka Jung untuk membaca gelapnya hutan. Adegan mana yang paling cocok dibaca dengan kerangka itu?",
+        "options": [
+          "Tokoh merasa aman karena gelapnya hutan menutup jejaknya dari pengejar",
+          "Tokoh menemukan nama kakek buyutnya terukir di batang pohon beringin",
+          "Tokoh bertemu sosok mirip dirinya yang menyuarakan keinginan terlarangnya",
+          "Tokoh memanjat pohon tertinggi untuk mencari arah dari letak matahari"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam kerangka itu, gelapnya hutan dibaca sebagai ketidaksadaran, tempat tokoh berhadapan dengan ketakutan, hasrat yang ditekan, dan bayangan dirinya. Gelap yang menyembunyikan tokoh dari pengejar lebih dekat dengan hutan sebagai suaka. Mencari arah lewat matahari bersandar pada logika.",
+        "evidence_quote": "tempat tokoh dipaksa berhadapan dengan ketakutan, hasrat yang ditekan, dan bayangan dirinya sendiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari hutan gelap, Dante melihat bukit yang diterangi matahari dan mulai mendaki, lalu tiga binatang buas memaksanya mundur. Dalam tafsir banyak pembaca, apa hubungan hutan itu dengan pendakiannya?",
+        "options": [
+          "Hutan menjadi hukuman karena Dante mendaki sebelum hatinya cukup berani",
+          "Kegagalan mendaki bukit itulah yang membuat Dante kehilangan jalan lurusnya",
+          "Hutan memberi Dante tempat berlindung dari bahaya yang mengintai di lereng",
+          "Kekacauan jiwa di hutan harus dilalui dulu sebelum pendakian bisa dimulai"
+        ],
+        "answer_index": 3,
+        "explanation": "Hutan gelap banyak ditafsirkan sebagai krisis eksistensial dan kebingungan jiwa karena dosa, yang harus dilewati sebelum pendakian menuju pencerahan. Jalan lurus sudah hilang sejak awal, sebelum Dante melihat bukit. Karena itu, urutan yang menaruh kegagalan mendaki sebagai penyebabnya terbalik.",
+        "evidence_quote": "yang harus dilewati sebelum pendakian menuju pencerahan bisa dimulai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menulis bahwa hutan dalam karya Tolkien selalu melambangkan kesesatan. Fakta mana yang paling melemahkan pernyataan itu?",
+        "options": [
+          "Penjaga Fangorn sering dibaca sebagai lambang kebijaksanaan kuno",
+          "Pepohonan Mirkwood seakan tidak berujung bagi rombongan Thorin",
+          "Mirkwood muncul di The Hobbit, sedangkan Fangorn di The Two Towers",
+          "Rombongan Thorin tetap tergolong tangguh saat memasuki Mirkwood"
+        ],
+        "answer_index": 0,
+        "explanation": "Treebeard, Ent tertua yang menjaga Hutan Fangorn, sering dibaca sebagai lambang kebijaksanaan kuno dan ingatan sejarah. Itu wajah hutan yang lain dari Mirkwood. Ketangguhan rombongan Thorin malah mempertegas daya menyesatkan Mirkwood, karena mereka tetap tersesat.",
+        "evidence_quote": "Sosok pohon yang berjalan ini sering dibaca sebagai lambang kebijaksanaan kuno dan ingatan sejarah, lamban bergerak namun kuat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hutan dalam dongeng kadang diibaratkan sebagai kepompong raksasa. Ringkasan cerita mana yang paling sulit dimasukkan ke dalam ibarat itu?",
+        "options": [
+          "Seorang putri memasuki hutan dan ujian di dalamnya menghancurkan dirinya",
+          "Seorang pemburu bermalam di hutan lalu pulang dengan watak yang sama",
+          "Seorang pedagang tersesat, diuji, lalu keluar sebagai pelindung kaum lemah",
+          "Seorang penakut diuji di dalam hutan lalu pulang memimpin desanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Inti ibarat kepompong adalah perubahan: seseorang masuk sebagai orang biasa, diuji, lalu keluar sebagai pahlawan. Kemungkinan hancur juga termasuk di dalamnya, sehingga kisah sang putri tetap cocok. Yang lepas dari ibarat itu adalah orang yang keluar tanpa berubah.",
+        "evidence_quote": "Seseorang masuk sebagai orang biasa, menjalani ujian di dalamnya, lalu keluar sebagai pahlawan, atau malah hancur sama sekali.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang penulis ingin pembaca mencemaskan kewarasan tokohnya. Kalau ia mengikuti kecenderungan tafsir yang umum tentang pohon dan hutan, adegan mana yang paling tepat?",
+        "options": [
+          "Batang di halaman rumahnya mengering sedikit demi sedikit dari pucuk ke akar",
+          "Ia berputar di antara batang yang rapat dan terus kembali ke titik semula",
+          "Dahan tempat ia duduk sejak kecil patah tepat saat ia menyentuhnya",
+          "Pohon tua di samping kamarnya tumbang ketika seluruh rumah masih terlelap"
+        ],
+        "answer_index": 1,
+        "explanation": "Ancaman khas hutan adalah tersesat atau dimangsa, yang dekat dengan kegilaan. Ancaman pada pohon adalah patah atau tumbang, yang lebih dekat dengan kematian. Pohon tumbang memang mencekam, tetapi arah maknanya berbeda dari hilangnya kewarasan.",
+        "evidence_quote": "| Ancaman | Patah atau tumbang, dekat dengan kematian | Tersesat atau dimangsa, dekat dengan kegilaan |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pelarian merayap ke hutan yang begitu rapat sampai cahaya obor pengejarnya tidak tembus. Di sana ia tidur nyenyak untuk pertama kalinya dalam sebulan. Bacaan mana yang paling setia pada adegan ini?",
+        "options": [
+          "Hutan sebagai suaka, karena kerapatannya menjaga tokoh",
+          "Hutan sebagai jebakan, karena kerapatannya menutup jalan keluar tokoh",
+          "Hutan sebagai krisis, karena tokoh meninggalkan kehidupan lamanya",
+          "Hutan sebagai ketidaksadaran, karena tokoh terlelap di dalam gelapnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Hutan yang rapat bisa terasa melindungi dan bisa juga terasa mencekik, jadi yang menentukan adalah apa yang terjadi pada tokohnya. Di sini kegelapan menahan cahaya obor dan membuat tokoh bisa beristirahat. Makna umum seperti kebingungan hanya pegangan awal, sebab sebuah karya bisa memutarbalikkannya.",
+        "evidence_quote": "Hutan bisa terasa sebagai suaka yang melindungi, bisa juga terasa mencekik.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_badai-petir-dan-angin-dalam-dada-tokoh.html": [
+      {
+        "question": "Dalam cerita, badai kerap muncul di dekat titik balik seorang tokoh. Kemiripan apa dalam cara keduanya datang yang membuatnya pas dipasangkan?",
+        "options": [
+          "Badai terbentuk pelan, seperti duka lama yang akhirnya keluar dalam satu tindakan",
+          "Badai membasuh tanah, seperti tangis panjang yang membuat hati tokoh kembali ringan",
+          "Badai mencabut pohon, seperti diri lama yang harus tersapu agar tokoh bisa berganti rupa",
+          "Badai menyala sekejap, seperti kebenaran yang tiba-tiba tampak di depan mata tokoh"
+        ],
+        "answer_index": 0,
+        "explanation": "Awan menebal dulu, udara terasa berat, baru langit pecah. Pola itu mirip tokoh yang menyimpan duka atau dendam sampai semuanya keluar dalam satu tindakan yang tak bisa ditarik kembali. Terang yang datang sekejap adalah tugas kilat, sedangkan diri lama yang tersapu lebih dekat dengan angin.",
+        "evidence_quote": "Polanya mirip cara banyak tokoh menyimpan duka atau dendam sampai suatu hari semuanya keluar dalam satu tindakan yang tak bisa ditarik kembali.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lear keluar ke tengah badai setelah kedua putrinya mendesaknya membubarkan para kesatria pengiringnya, lalu pintu kastel ditutup di belakangnya. Banyak pembaca melihat badai itu sebagai gambaran apa?",
+        "options": [
+          "Keteguhannya sebagai raja yang tetap tegak walau ditinggalkan",
+          "Akal sehatnya yang goyah dan kuasanya sebagai raja yang runtuh",
+          "Kelegaannya setelah lepas dari beban para pengiring dan istana",
+          "Penyesalannya yang dalam dan keinginannya untuk dibersihkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Banyak pembaca melihat badai itu sebagai gambaran kewarasan Lear yang mulai goyah dan wibawanya yang runtuh. Di tengah hujan ia memaki-maki badai dan tampak kehilangan pegangan, sehingga bacaan tentang keteguhan atau kelegaan sulit dipertahankan. Keinginan dibersihkan lebih lazim dititipkan pada hujan lebat yang tak henti.",
+        "evidence_quote": "Banyak pembaca melihat badai tersebut sebagai gambaran kewarasan Lear yang mulai goyah dan wibawanya sebagai raja yang runtuh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Petir bisa dibaca sebagai amarah, bisa juga sebagai terang yang datang tiba-tiba. Adegan mana yang memakai makna kedua?",
+        "options": [
+          "Kilat menyambar saat seorang kakak membentak adiknya di hadapan para tamu",
+          "Kilat menyambar saat seorang ibu mengenali tanda tangan palsu di sebuah surat",
+          "Kilat menyambar saat seorang pemuda melempar piring ke dinding dapur rumahnya",
+          "Kilat menyambar saat seorang ayah mengusir anaknya, lalu ia menyesal esok hari"
+        ],
+        "answer_index": 1,
+        "explanation": "Sebagai terang, kilat membuat tokoh melihat sesuatu yang selama ini luput dari matanya, sering kali kebenaran yang menyakitkan. Ayah yang mengusir anaknya baru menyesal keesokan hari, jadi kilat itu menyertai kata-kata yang terlontar sebelum ditimbang. Bentakan dan piring yang dilempar juga termasuk amarah.",
+        "evidence_quote": "Selama sekejap kilat menyinari ruangan yang gelap, dan tokoh melihat sesuatu yang selama ini luput dari matanya, sering kali kebenaran yang menyakitkan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah keluarga saling mendiamkan selama tiga minggu. Pada suatu makan malam, si bungsu mengucapkan satu kalimat dan semua sendok berhenti. Pembagian cuaca mana yang paling sejalan dengan dua bagian cerita itu?",
+        "options": [
+          "Hujan panjang untuk tiga minggu itu, angin kencang untuk kalimat si bungsu",
+          "Petir untuk tiga minggu itu, mendung badai untuk kalimat si bungsu",
+          "Mendung badai untuk tiga minggu itu, petir untuk kalimat si bungsu",
+          "Angin kencang untuk tiga minggu itu, hujan panjang untuk kalimat si bungsu"
+        ],
+        "answer_index": 2,
+        "explanation": "Badai diibaratkan suasana hati yang mendung berhari-hari, sedangkan petir lebih mirip satu tindakan atau satu kalimat yang memecahkan suasana itu. Angin kencang bekerja dengan mendorong dan menarik terus-menerus, sehingga kurang cocok untuk satu ucapan singkat.",
+        "evidence_quote": "petir lebih mirip satu tindakan atau satu kalimat yang memecahkan suasana itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penyidik rekaan menemukan bahwa orang yang ia penjarakan ternyata tidak bersalah. Tepat saat itu kilat menyambar jendelanya, lalu guntur menyusul. Bagaimana keduanya berbagi tugas dalam adegan itu?",
+        "options": [
+          "Kilat menyiapkan rasa gelisahnya, guntur menyingkap kekeliruan yang ia buat",
+          "Kilat menuntut pertanggungjawabannya, guntur menandai tangis penyesalannya",
+          "Kilat menyingkap kekeliruannya, guntur berbunyi seperti tuntutan kepadanya",
+          "Kilat menyingkap kekeliruannya, guntur melepas beban yang menekan dadanya"
+        ],
+        "answer_index": 2,
+        "explanation": "Cahaya kilat membuka kesalahan yang ia buat, dan gunturnya terdengar seperti dakwaan, seolah ada yang menagih jawabannya. Kelegaan belum datang di sini. Rasa gelisah lebih dulu disiapkan oleh angin yang mengguncang jendela.",
+        "evidence_quote": "Cahayanya membuka kesalahan yang ia buat, dan gunturnya terdengar seperti dakwaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang perantau pulang ke kampungnya dan mendapati ia tidak lagi tahu siapa dirinya. Perasaan itu menetap sepanjang cerita. Cuaca mana yang paling sejalan dengan keadaannya?",
+        "options": [
+          "Angin kencang yang berhari-hari menerpa rumah dan melepas genting",
+          "Hujan deras yang semalaman membersihkan lumpur di jalan desa",
+          "Mendung tebal yang pecah menjadi badai tepat di puncak cerita",
+          "Sambaran kilat yang sekali saja membelah pohon tua di halaman"
+        ],
+        "answer_index": 0,
+        "explanation": "Angin kencang kerap dibaca sebagai lambang hilangnya pijakan, dan tokoh yang asing dengan dirinya sering ditaruh di tempat yang terus diterpa angin. Kilat menyambar sekali lalu pergi, sedangkan perasaan perantau ini menetap.",
+        "evidence_quote": "Tokoh yang merasa asing dengan dirinya sendiri, atau yang kehilangan arah hidup, sering digambarkan berdiri di tempat yang terus diterpa angin.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Angin besar menerbangkan atap rumah seorang tokoh. Beberapa bab kemudian ia hidup dengan pekerjaan dan nama yang baru. Seorang pembaca menafsirkan angin itu sebagai awal yang membangun. Apakah tafsirnya bisa dipertahankan?",
+        "options": [
+          "Sulit, sebab angin kencang lazimnya menandai pijakan yang hilang",
+          "Sulit, sebab perubahan tokoh lebih lazim dititipkan pada petir",
+          "Bisa, sebab angin kencang menandai amarah yang akhirnya terlepas",
+          "Bisa, sebab diri yang baru mungkin menuntut diri lama tersapu dulu"
+        ],
+        "answer_index": 3,
+        "explanation": "Angin memang kerap dibaca sebagai hilangnya pijakan, tetapi ia juga dekat dengan makna perubahan. Untuk menjadi seseorang yang baru, identitas lama mungkin harus lebih dulu diterbangkan. Amarah yang meledak lebih sering dititipkan pada petir.",
+        "evidence_quote": "Untuk menjadi seseorang yang baru, identitas lama mungkin harus lebih dulu diterbangkan sampai habis.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu akan menulis satu adegan dengan cuaca ekstrem. Urutan kerja mana yang sejalan dengan saran memilih cuaca secara sengaja?",
+        "options": [
+          "Perasaan inti tokoh, dialog yang menjelaskannya, lalu cuaca sebagai latar akhir",
+          "Suara batin tokoh, unsur cuaca yang mengejutkan, lalu perasaan yang menyusul",
+          "Unsur cuaca yang dramatis, perasaan yang cocok dengannya, lalu jahitan ke dialog",
+          "Perasaan inti tokoh, unsur cuaca yang searah, lalu jahitan ke suara batin"
+        ],
+        "answer_index": 3,
+        "explanation": "Saran dasarnya adalah berangkat dari perasaan inti tokoh, lalu mencari unsur cuaca yang sejalan. Langkah terakhir menjahit cuaca itu ke dalam dialog atau suara batin supaya keduanya bergerak bersama. Memulai dari cuaca yang dramatis membalik titik berangkatnya.",
+        "evidence_quote": "Mulailah dari perasaan inti tokoh di adegan itu, lalu cari unsur cuaca yang sejalan dengannya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Untuk tokoh yang menyesal karena menuduh sahabatnya, seorang penulis memilih hujan deras yang tak kunjung reda dan membuang petir dari drafnya. Alasan mana yang paling mendukung pilihan itu?",
+        "options": [
+          "Curahan yang tak putus memberi kesan ada noda yang ingin dibersihkan",
+          "Curahan yang tak putus memberi kesan kebenaran yang mendadak terlihat",
+          "Curahan yang tak putus memberi kesan pijakan yang perlahan tercabut",
+          "Curahan yang tak putus memberi kesan amarah yang terlontar tanpa ditimbang"
+        ],
+        "answer_index": 0,
+        "explanation": "Hujan yang tak kunjung reda terasa seolah hendak membasuh sesuatu yang kotor, sehingga cocok untuk penyesalan yang dalam. Amarah dan kesadaran mendadak adalah wilayah petir. Pijakan yang tercabut lebih sering dititipkan pada angin kencang.",
+        "evidence_quote": "hujan deras yang tak kunjung reda barangkali lebih pas daripada petir, sebab hujan seperti itu terasa seolah hendak membasuh sesuatu yang kotor",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat kalimat berikut menggambarkan badai pada malam seorang tokoh merasa sendirian. Kalimat mana yang paling memenuhi saran tentang keterlibatan indra dalam deskripsi badai?",
+        "options": [
+          "Bayangan pohon menari di dinding, dan genangan memantulkan cahaya kilat ungu",
+          "Guntur berdentum seirama dadanya, dan dingin merayap dari lantai ke tulang",
+          "Langit menghitam sampai ke ujung sawah, dan lampu desa padam satu demi satu",
+          "Awan hitam bergulung di atas atap, dan kilat putih membelah langit yang kelam"
+        ],
+        "answer_index": 1,
+        "explanation": "Deskripsi badai yang baik menyentuh lebih dari satu indra. Kalimat tentang guntur dan dingin mengajak pembaca mendengar sekaligus merasakan suhu. Tiga kalimat lain kaya gambar, tetapi semuanya hanya bisa dilihat.",
+        "evidence_quote": "Deskripsi badai yang baik juga menyentuh lebih dari satu indra.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_puncak-gunung-dan-dasar-lembah.html": [
+      {
+        "question": "Seorang tokoh yang baru gagal ujian berjalan bersama adiknya ke bukit kecil di belakang kampung sambil membawa bekal. Dari sana rumah-rumah tampak sebesar kotak korek. Bacaan mana yang paling sejalan dengan cara gerak naik bekerja dalam adegan semacam ini?",
+        "options": [
+          "Ambisinya sedang tumbuh, dan ketinggian menandai niatnya menundukkan alam",
+          "Kegagalannya sudah terbayar, dan ketinggian menandai kemenangan yang ia raih",
+          "Batinnya sudah tercerahkan, dan ketinggian menandai kedekatannya dengan yang ilahi",
+          "Masalahnya masih ada, dan ketinggian memberinya jarak untuk memandangnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Gerak naik ditangkap sebagai usaha, dan pemandangan dari atas memberi jarak dari kekalahan. Masalahnya sendiri belum beres, hanya ukurannya yang tampak berubah. Kemenangan, ambisi, dan pencerahan juga dekat dengan ketinggian, tetapi adegan sederhana ini belum menunjuk ke sana.",
+        "evidence_quote": "Pemandangan di atas memberinya jarak dari kekalahan siang tadi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pensiunan dalam cerita menuruni jalan bukit dari kota menuju rumah masa kecilnya. Temanmu langsung menyimpulkan bahwa ia kalah, semata karena ia bergerak turun. Apa yang luput dari kesimpulan itu?",
+        "options": [
+          "Gerak turun bisa juga dibaca sebagai pulang",
+          "Gerak turun baru berarti kalah setelah mencapai puncak",
+          "Gerak turun lazim dibaca sebagai usaha bangkit",
+          "Gerak turun berarti bersembunyi kalau tujuannya lembah"
+        ],
+        "answer_index": 0,
+        "explanation": "Tokoh yang turun bisa sedang kalah, bersembunyi, atau pulang. Rumah masa kecil di ujung jalan memberi alasan untuk mempertimbangkan kemungkinan yang terakhir. Usaha dan harapan lebih lazim dilekatkan pada tokoh yang naik.",
+        "evidence_quote": "Tokoh yang turun bisa sedang kalah, bersembunyi, atau pulang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ilmuwan dalam novel terobsesi pada puncak gunung, dan penulis ingin ketinggian itu menguntungkan sekaligus mengancamnya. Pasangan akibat mana yang paling sesuai?",
+        "options": [
+          "Pijakannya makin rawan, pandangannya makin menyempit",
+          "Pijakannya makin kokoh, udaranya makin tipis untuk bernapas",
+          "Pandangannya makin luas, udaranya makin lega untuk bernapas",
+          "Pandangannya makin luas, jarak jatuhnya makin panjang"
+        ],
+        "answer_index": 3,
+        "explanation": "Makin tinggi tokoh naik, makin jauh yang bisa ia lihat, sementara udara menipis dan pijakan makin rawan. Tokoh yang terobsesi pada puncak kerap ditulis dengan dua sisi itu sekaligus. Pasangan lain salah pada satu sisi, misalnya menyebut udara makin lega atau pijakan makin kokoh.",
+        "evidence_quote": "Ia melihat lebih luas daripada orang di bawah, dan ia juga punya jarak jatuh yang lebih panjang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga orang mendaki gunung. Pendaki pertama menancapkan bendera sambil bersorak. Pendaki kedua hening dan merasa doanya dijawab. Pendaki ketiga menetap bertahun-tahun sampai canggung bicara dengan orang desa. Tafsir puncak apa yang mereka wakili secara berurutan?",
+        "options": [
+          "Kesucian, ambisi, keterasingan",
+          "Keterasingan, kesucian, ambisi",
+          "Ambisi, keterasingan, kesucian",
+          "Ambisi, kesucian, keterasingan"
+        ],
+        "answer_index": 3,
+        "explanation": "Puncak punya beberapa tafsir yang sering bertumpuk: ambisi yang ingin menundukkan alam, tempat suci yang dekat dengan yang ilahi, dan keterasingan dari sesama. Pendaki kedua dan ketiga sama-sama jauh dari keramaian. Yang membedakan, bagi yang satu jarak itu membawa kejernihan, bagi yang lain hubungan dengan orang di bawah terputus.",
+        "evidence_quote": "Gunung adalah tempat bumi seolah menyentuh langit, dan dari situ tumbuh beberapa tafsir yang sering bertumpuk.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Zarathustra menikmati sepuluh tahun kesendirian di pegunungan, lalu memutuskan turun ke tengah manusia. Salah satu cara membaca urutan ini menekankan hal apa?",
+        "options": [
+          "Kesendirian di puncak adalah kekeliruan yang ia tebus dengan turun gunung",
+          "Kesendirian di puncak adalah tujuan akhir, dan turunnya sekadar singgah",
+          "Kejernihan dari puncak baru berarti setelah sampai kepada orang lain",
+          "Kejernihan dari puncak memudar begitu ia kembali ke tengah keramaian"
+        ],
+        "answer_index": 2,
+        "explanation": "Satu cara membacanya, puncak memberi Zarathustra kejernihan, dan kejernihan itu baru bermakna ketika dibawa turun kepada orang lain. Ia menikmati kesendiriannya dan turun untuk membagikan kebijaksanaan. Karena itu, masa di puncak lebih tepat dilihat sebagai bekal daripada kekeliruan.",
+        "evidence_quote": "puncak memberi Zarathustra kejernihan, dan kejernihan itu baru bermakna ketika dibawa turun kepada orang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penasihat raja lama tinggal di menara di atas gunung. Gosip istana tak lagi mengganggunya. Ketika desa di kaki gunung terendam banjir, ia menyebut warganya \"titik-titik kecil di peta\". Bacaan mana yang paling menangkap keadaannya?",
+        "options": [
+          "Jarak yang melindunginya dari angin juga menjadikan menara itu rumahnya",
+          "Jarak yang meluaskan pandangannya juga membuat pijakannya makin rawan",
+          "Jarak yang membebaskannya dari hal remeh juga menipiskan empatinya",
+          "Jarak yang menjauhkannya dari bising juga mendekatkannya pada yang ilahi"
+        ],
+        "answer_index": 2,
+        "explanation": "Orang yang terlalu lama di atas bisa melihat dunia di bawahnya makin kecil. Jarak itu bisa melepaskannya dari urusan remeh dan bisa pula mengikis empatinya. Pijakan yang rawan juga bagian dari makna puncak, tetapi adegan ini bicara tentang sikapnya kepada warga.",
+        "evidence_quote": "Jarak itu bisa melepaskannya dari urusan remeh, dan bisa pula mengikis empatinya kepada orang-orang di dataran.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua saudara tinggal di lembah hijau yang sama. Sang kakak, yang baru pulang dari perang, merasa damai. Sang adik, yang belum pernah keluar dari sana, menatap lereng di kiri dan kanan lalu merasa sesak. Apa yang paling menentukan perbedaan rasa itu?",
+        "options": [
+          "Hal yang sedang mereka cari dalam hidupnya",
+          "Kesalahan yang dulu membawa mereka ke sana",
+          "Seberapa dekat mereka dengan urusan dunia",
+          "Tinggi lereng yang mengapit rumah mereka berdua"
+        ],
+        "answer_index": 0,
+        "explanation": "Lembah yang sama dapat terasa seperti pelukan bagi satu tokoh dan seperti kurungan bagi tokoh lain, tergantung apa yang sedang ia cari. Sang kakak wajar mencari keteduhan sesudah perang, sedangkan sang adik wajar ingin melihat dunia yang lebih luas. Lerengnya sama bagi keduanya, jadi tempat itu sendiri belum menjelaskan bedanya.",
+        "evidence_quote": "Lembah yang sama dapat terasa seperti pelukan bagi satu tokoh dan seperti kurungan bagi tokoh lain, tergantung apa yang sedang ia cari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam Mazmur 23:4, pembicara berjalan di lembah yang gelap dan menyatakan diri tidak takut. Adegan mana yang memakai tempat gelap dengan cara paling mirip?",
+        "options": [
+          "Seorang perawat memilih jalan memutar agar terhindar dari lorong yang gelap",
+          "Seorang perawat menunggu di mulut lorong sampai lampunya menyala kembali",
+          "Seorang perawat menyusuri lorong yang padam lampunya dengan langkah tenang",
+          "Seorang perawat menetap di lorong gelap itu karena merasa terlindung di sana"
+        ],
+        "answer_index": 2,
+        "explanation": "Lembah dalam ayat itu adalah tempat gelap yang tetap dilalui, dan pembicaranya menyatakan diri tidak takut di tengahnya. Menunggu atau memutar berarti tidak melewatinya. Menetap karena merasa terlindung lebih dekat dengan lembah sebagai rumah.",
+        "evidence_quote": "Lembah di ayat itu adalah tempat gelap yang tetap dilalui, dan pembicaranya menyatakan diri tidak takut di tengah gelap itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang tokoh kehilangan sawahnya karena banjir, dan penulis menempatkannya di lembah gelap. Seorang pembaca menyimpulkan bahwa tokoh itu sedang menanggung akibat kesalahannya. Keberatan mana yang paling kuat terhadap kesimpulan itu?",
+        "options": [
+          "Lembah bisa saja muncul karena ia terlalu lama berada di puncak",
+          "Lembah bisa saja bagian dari jalan yang memang harus ia lewati",
+          "Lembah bisa saja menandai bahwa ia salah memilih tujuan sejak awal",
+          "Lembah bisa saja menjadi tempat ia bersembunyi dari hukuman lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Tokoh di lembah gelap belum tentu jatuh ke sana karena kesalahannya sendiri. Kadang jalan menuju tempat yang ia tuju memang melewati lembah itu. Dugaan bahwa ia salah memilih tujuan tetap menaruh kesalahan pada tokoh, jadi belum membantah kesimpulan tadi.",
+        "evidence_quote": "Kadang jalan menuju tempat yang ia tuju memang melewati lembah itu.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam The Pilgrim's Progress, Christian lebih dulu melewati dua lembah, dan jauh sesudahnya tiba di pegunungan. Bagaimana banyak pembaca menafsirkan urutan itu?",
+        "options": [
+          "Jiwanya dihukum di lembah atas dosanya, lalu terasing di pegunungan yang sunyi",
+          "Jiwanya diuji sampai kesombongannya luruh, lalu tiba di tempat yang menyenangkan",
+          "Jiwanya berlindung dari ujian di lembah, lalu dipaksa bertarung di pegunungan",
+          "Jiwanya mengejar ambisi sampai puncak, lalu dijatuhkan karena mendaki terlalu tinggi"
+        ],
+        "answer_index": 1,
+        "explanation": "Lembah-lembah dalam kisah Bunyan banyak dilihat sebagai ujian batin yang mengikis kesombongan, dan pegunungan sebagai tempat yang menyenangkan menjelang tujuan akhir. Lembahnya adalah tempat ujian, karena di sana Christian bertarung dengan Apollyon. Puncak memang bisa berarti keterasingan, tetapi tafsir itu tidak dipakai untuk pegunungan ini.",
+        "evidence_quote": "Banyak pembaca melihat lembah-lembah dalam kisah ini sebagai ujian batin yang mengikis kesombongan, dan pegunungan sebagai tempat yang menyenangkan menjelang tujuan akhir.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_bunga-kecantikan-dan-kerapuhan.html": [
+      {
+        "question": "Seorang penulis ingin memakai bunga untuk menunjukkan bahwa seorang remaja sangat dipengaruhi rumah dan pergaulannya. Sifat bunga mana yang paling tepat ia sorot?",
+        "options": [
+          "Kelopaknya yang tipis dan mudah sobek oleh sentuhan",
+          "Kebutuhannya akan air, cahaya, dan tanah yang pas",
+          "Keindahannya yang memuncak tepat di ambang layu",
+          "Masa mekarnya yang singkat sebelum ia mulai layu"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebergantungan bunga pada air, cahaya, dan tanah mudah dibaca sebagai cermin ketergantungan manusia pada lingkungannya. Kelopak tipis lebih dekat dengan perasaan yang gampang terluka, dan masa mekar yang singkat dengan masa muda yang pendek.",
+        "evidence_quote": "Ia mekar sebentar, bergantung pada air, cahaya, dan tanah yang pas, dan kelopaknya cukup tipis untuk sobek oleh sentuhan kecil.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua puisi menatap mawar yang sedang mekar. Puisi pertama mengajak pembaca duduk hening memikirkan umur yang terbatas. Puisi kedua mengajak pembaca segera menari sebelum kelopaknya gugur. Bagaimana keduanya paling tepat digolongkan?",
+        "options": [
+          "Memento mori lalu carpe diem, dari kesadaran yang sama",
+          "Carpe diem lalu memento mori, dari kesadaran yang sama",
+          "Carpe diem lalu memento mori, dari kesadaran yang berlawanan",
+          "Memento mori lalu carpe diem, dari kesadaran yang berlawanan"
+        ],
+        "answer_index": 0,
+        "explanation": "Memento mori mengajak berhenti dan merenung, sedangkan carpe diem mengajak bergegas selagi kelopak masih segar. Ajakannya memang berlainan. Meski begitu, keduanya lahir dari kesadaran yang sama bahwa keindahan bergerak menuju layu.",
+        "evidence_quote": "Keduanya lahir dari kesadaran yang sama. Yang satu mengajak berhenti dan merenung, yang lain mengajak bergegas selagi kelopak masih segar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mazmur 103:15-16 menyamakan hari-hari manusia dengan bunga di padang yang lenyap begitu angin lewat. Seandainya angin biasa itu diganti topan yang dahsyat, kesan apa yang paling berkurang?",
+        "options": [
+          "Bahwa manusia bergantung pada lingkungan yang memberinya kehidupan",
+          "Bahwa hal sekecil itu saja sudah cukup untuk mengakhiri kemekaran",
+          "Bahwa bunga di padang itu sempat berkembang sebelum akhirnya hilang",
+          "Bahwa umur manusia sama singkatnya dengan umur bunga di padang"
+        ],
+        "answer_index": 1,
+        "explanation": "Dua ayat itu tidak memerlukan badai, karena embusan angin biasa sudah membuat seluruh kemekaran tinggal kenangan. Kerapuhannya terasa karena penyebabnya begitu ringan. Dengan topan, umur bunga itu tetap singkat, tetapi hilangnya akan tampak wajar karena kekuatan yang luar biasa.",
+        "evidence_quote": "Cukup embusan angin biasa, dan seluruh kemekaran tadi tinggal kenangan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Tokohmu besar di tengah keluarga penipu, tetapi kejujurannya bertahan sampai halaman terakhir. Kamu ingin satu bunga yang memuat asal-usul sekaligus wataknya. Pilihan mana yang paling pas?",
+        "options": [
+          "Teratai, yang mekar di atas air keruh",
+          "Mawar, yang kelopaknya hidup bersama duri",
+          "Bakung putih, yang dikaitkan dengan kemurnian",
+          "Bunga matahari, yang menetap pada satu arah"
+        ],
+        "answer_index": 0,
+        "explanation": "Teratai tumbuh dari air yang keruh lalu mekar di atas permukaannya, sehingga cocok untuk tokoh yang besar di lingkungan beracun tetapi menjaga kebaikan hatinya. Bakung putih memang dekat dengan kemurnian. Hanya saja, ia tidak membawa gambaran tentang asal yang keruh.",
+        "evidence_quote": "bunga ini pas menemani tokoh yang besar di lingkungan beracun tetapi tetap menjaga kebaikan hatinya sampai halaman terakhir",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penelitian Atamian dan kolega (2016) mengamati gerak bunga matahari dari tanaman muda sampai dewasa. Kalau seorang penulis meminjam pola itu untuk riwayat hidup tokohnya, alur mana yang paling setia?",
+        "options": [
+          "Muda menekuni satu jalan, lalu di usia matang berganti-ganti guru",
+          "Muda menolak setiap guru, lalu di usia matang mulai mencari cahaya",
+          "Muda berganti-ganti guru, lalu di usia matang menekuni satu jalan",
+          "Muda mengikuti seorang guru, lalu di usia matang tetap mengejarnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Tanaman muda mengikuti matahari dari timur ke barat, sedangkan tanaman dewasa berhenti bergerak dan menetap menghadap timur. Pola itu cocok untuk tokoh yang dulu mengejar setiap cahaya lalu memilih satu arah. Gambaran bunga yang seumur hidup mengejar matahari tidak sesuai dengan temuan tersebut.",
+        "evidence_quote": "Setelah dewasa, tanaman itu berhenti bergerak, dan kepala bunganya menetap menghadap timur.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap kali seorang suami dalam cerita menyembunyikan sesuatu dari istrinya, narator menyebut vas di ruang tamu yang bunganya makin tertunduk. Apa kerja vas itu bagi pembaca?",
+        "options": [
+          "Mengingatkan pembaca bahwa umur suami istri itu terbatas",
+          "Menerangkan kepada pembaca apa yang ia sembunyikan",
+          "Menandai cinta mereka yang memikat sekaligus melukai",
+          "Memberi isyarat pelan bahwa ada yang rusak di batin tokoh"
+        ],
+        "answer_index": 3,
+        "explanation": "Bunga yang tertunduk bekerja seperti alarm pelan yang memberi tahu pembaca bahwa ada yang tidak beres di dalam batin tokoh. Ia muncul setiap kali suami itu menyembunyikan sesuatu, jadi arahnya lebih ke sana daripada ke renungan tentang umur. Memikat sekaligus melukai adalah bacaan atas mawar dan durinya.",
+        "evidence_quote": "gambaran semacam itu berbunyi seperti alarm pelan yang memberi tahu pembaca bahwa ada yang tidak beres di dalam batin tokoh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam cerita berlatar pesisir yang gersang, penulis menaruh pohon sakura lebat di halaman rumah nelayan untuk melambangkan perpisahan. Pembaca merasa simbolnya dipaksakan. Perbaikan mana yang paling mengena?",
+        "options": [
+          "Buat sakuranya gugur perlahan supaya sedihnya lebih terasa",
+          "Tambahkan kalimat yang menerangkan arti sakura bagi tokoh",
+          "Ganti dengan tanaman yang wajar tumbuh di halaman itu",
+          "Pilih bunga lain yang lambangnya lebih dikenal pembaca"
+        ],
+        "answer_index": 2,
+        "explanation": "Simbol bunga terasa wajar selama bunganya masuk akal untuk latar dan musim cerita. Bunga yang tidak mungkin tumbuh di suatu tempat akan terasa ditempelkan dari luar. Memilih lambang yang lebih terkenal belum menolong kalau tanamannya tetap janggal di tempat itu.",
+        "evidence_quote": "Simbol semacam ini terasa wajar selama bunganya memang masuk akal untuk latar dan musim cerita.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Catatan kaki sebuah edisi Hamlet menerangkan arti adas dan columbine yang dibagikan Ophelia di babak 4 adegan 5. Bagaimana kamu sebaiknya memperlakukan keterangan itu?",
+        "options": [
+          "Sebagai kekeliruan penyunting, sebab teksnya memberi arti yang berlainan",
+          "Sebagai petunjuk panggung, sebab arti bunga ditulis Shakespeare di luar dialog",
+          "Sebagai ucapan Ophelia, sebab ia mengartikan setiap bunga yang ia bagikan",
+          "Sebagai tradisi penafsiran, sebab teksnya diam tentang arti keduanya"
+        ],
+        "answer_index": 3,
+        "explanation": "Ophelia menyerahkan adas, columbine, dan daisy tanpa menyebut maknanya. Teksnya sendiri hanya menjelaskan rosemary, pansy, dan rue. Arti bunga lain dalam catatan sebuah edisi datang dari tradisi para penafsir, jadi letakkan sebagai tafsir di samping teks.",
+        "evidence_quote": "Arti untuk adas, columbine, atau daisy yang kamu temukan dalam catatan sebuah edisi Hamlet datang dari tradisi para penafsir.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang tokoh menata meja perayaan keluarga. Ia hanya berkata, \"Melati kesukaan Ibu tahun ini tak ada yang mekar,\" lalu kembali melipat serbet. Cara apa yang dipakai adegan ini, yang mirip dengan kalimat Ophelia tentang violet?",
+        "options": [
+          "Menitipkan duka pada bunga yang layu di tangan",
+          "Menitipkan duka pada bunga yang tidak hadir",
+          "Menitipkan duka pada warna bunga yang cerah",
+          "Menitipkan duka pada arti bunga yang dijelaskan"
+        ],
+        "answer_index": 1,
+        "explanation": "Duka Ophelia yang tak terucap bisa dibaca menemukan wadahnya pada bunga yang tidak ada, yaitu violet yang katanya sudah layu semua. Tokoh di meja perayaan melakukan hal serupa lewat melati yang tak mekar. Ia tidak memegang bunga apa pun dan tidak menerangkan artinya.",
+        "evidence_quote": "Duka yang tak sanggup Ophelia ucapkan secara langsung bisa dibaca menemukan wadahnya pada bunga yang tidak ada",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah artikel menulis bahwa bahasa bunga atau floriografi lahir di Inggris pada era Victoria. Koreksi mana yang paling tepat?",
+        "options": [
+          "Era itu masa surutnya, sedangkan puncaknya terjadi pada masa Hamlet",
+          "Era itu memang awalnya, tetapi tempat lahirnya adalah Amerika Serikat",
+          "Era itu puncak modenya, sedangkan praktiknya sudah lebih tua",
+          "Era itu memang awalnya, tetapi penggeraknya kaum bangsawan Prancis"
+        ],
+        "answer_index": 2,
+        "explanation": "Floriografi mencapai puncaknya sebagai mode pada era Victoria di kalangan kelas menengah baru, walaupun praktiknya lebih tua. Banyak tradisi Inggris juga berasal dari buku-buku bunga Prancis. Masa paling ramai dan masa kelahiran adalah dua hal yang berbeda.",
+        "evidence_quote": "mencapai puncaknya sebagai mode pada era Victoria di kalangan kelas menengah baru di Inggris, Prancis, dan Amerika Serikat, walaupun praktiknya lebih tua",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/11_lanskap-batin-dan-korelatif-objektif.html": [
+      {
+        "question": "Seorang tokoh yang patah hati memandang pantai ramai sebagai tempat yang asing dan dingin. Kalau lanskap batin diibaratkan pemutaran film dengan proyektor tua, pantai itu berperan sebagai apa?",
+        "options": [
+          "Penonton yang menerima cerita dari kejauhan",
+          "Gulungan film yang menyimpan semua gambarnya",
+          "Mesin yang memancarkan cahaya ke seluruh ruangan",
+          "Layar kosong yang menerima gambar dari tempat lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam ibarat itu, pikiran tokoh menjadi proyektornya dan alam di sekitarnya menjadi layarnya. Kesan asing dan dingin itu datang dari luka di dalam diri tokoh. Pantainya sendiri tidak menyimpan rasa dingin itu.",
+        "evidence_quote": "Pikiran tokoh menjadi proyektornya, alam di sekitarnya menjadi layarnya, dan yang diputar adalah ketakutan, kegembiraan, atau luka lama tokoh itu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Empat potongan cerita ini sama-sama menghubungkan alam dengan perasaan. Potongan mana yang sudah bekerja dalam skala lanskap batin?",
+        "options": [
+          "Angin mengetuk jendela dengan marah, lalu keluarga itu meneruskan makan malam",
+          "Bulan tersenyum iri kepada pengantin, lalu pesta berlanjut sampai larut malam",
+          "Jalan berlubang, kabut menebal, dan derak ranting membuat arah pulang kabur",
+          "Awan di atas rumah itu ikut menangis, sementara pasar di seberangnya tetap riang"
+        ],
+        "answer_index": 2,
+        "explanation": "Lanskap batin membuat banyak unsur dalam satu adegan berjalan searah, seperti jalan, kabut, bunyi, dan cahaya. Awan yang menangis, bulan yang iri, dan angin yang marah masing-masing memberi perasaan kepada satu benda alam saja. Itu ciri pathetic fallacy.",
+        "evidence_quote": "Jalan setapak, kabut, bunyi ranting, dan warna langit dalam satu adegan berjalan searah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "T.S. Eliot berpendapat bahwa emosi dalam karya seni membutuhkan sebuah \"formula\". Kalimat mana yang paling mendekati gagasannya untuk rasa kehilangan?",
+        "options": [
+          "Ia bercerita kepada tetangga bahwa rumahnya kini terasa sangat hampa",
+          "Kehilangan itu begitu dalam sampai ia merasa sulit mengangkat kepalanya",
+          "Rumah itu terasa hampa, seperti lemari yang lama dikosongkan isinya",
+          "Dua cangkir berjajar di rak, dan yang satu berdebu sejak musim lalu"
+        ],
+        "answer_index": 3,
+        "explanation": "Formula yang dimaksud Eliot berupa sekumpulan benda, sebuah situasi, atau serangkaian peristiwa yang mewakili emosi tertentu. Cangkir berdebu bekerja sebagai benda semacam itu tanpa penjelasan. Lemari kosong juga sebuah benda, tetapi kalimatnya sudah lebih dulu mengumumkan rasa hampa.",
+        "evidence_quote": "emosi dalam karya seni hanya bisa diungkapkan dengan menemukan sekumpulan benda, sebuah situasi, atau serangkaian peristiwa yang menjadi formula bagi emosi tertentu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang tokoh baru lolos dari kecelakaan. Taman kota sama persis seperti kemarin, tetapi baginya deretan bunga merah di sana tampak seperti luka terbuka. Teknik apa yang dipakai, dan apa alasannya?",
+        "options": [
+          "Spasialisasi emosi, sebab rasa takutnya menjadi ruang yang dijelajahi",
+          "Korelatif objektif, sebab penulis memilih benda tanpa penjelasan",
+          "Distorsi persepsi, sebab yang berubah adalah cara tokoh melihat",
+          "Distorsi persepsi, sebab bunganya memang rusak sejak kecelakaan"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada distorsi persepsi, bendanya sama saja, sedangkan lensa yang dipakai tokoh berubah karena jiwanya terguncang. Taman itu disebut sama persis, jadi perubahan ada pada tokoh. Spasialisasi emosi mengubah perasaan abstrak menjadi tempat, dan hal itu tidak terjadi di sini.",
+        "evidence_quote": "Lensa yang dipakai tokoh untuk melihatnya yang berubah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat kalimat menyampaikan rasa cemas dengan cara berbeda. Kalimat mana yang memakai spasialisasi emosi?",
+        "options": [
+          "Cemasnya tersirat dari surat yang ia lipat dan buka berulang kali",
+          "Cemasnya adalah lorong yang bercabang lagi setiap kali ia melangkah",
+          "Cemasnya ia akui kepada adiknya sambil menatap keluar jendela",
+          "Cemasnya membuat lukisan di dinding tampak meneteskan darah segar"
+        ],
+        "answer_index": 1,
+        "explanation": "Spasialisasi emosi mengubah perasaan abstrak menjadi ruang yang bisa dijelajahi, seperti lorong yang terus bercabang. Lukisan yang tampak berdarah adalah distorsi persepsi. Surat yang dilipat berulang kali bekerja sebagai benda pembawa emosi, jadi lebih dekat dengan korelatif objektif.",
+        "evidence_quote": "Jalan ketiga adalah spasialisasi emosi, yaitu mengubah perasaan abstrak menjadi ruang yang bisa dijelajahi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sudah sepuluh tahun seorang tokoh tersenyum ramah kepada saudara yang mengkhianatinya, sambil diam-diam menyusun pembalasan. Lanskap mana yang paling mewakili batinnya?",
+        "options": [
+          "Danau berpermukaan rata yang airnya mendidih di dasar",
+          "Padang luas tanpa pohon di bawah langit yang tak bertepi",
+          "Semak setinggi kepala yang jalannya bercabang dalam kabut",
+          "Es yang mulai retak dengan rumput muda di sela-selanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Dendam yang dipendam bisa diwakili oleh tempat yang tenang di luar dan bergolak di dalam, seperti gunung api yang tampak tenang dengan tanah bergetar di kakinya. Danau yang mendidih di dasar memakai pola yang sama. Semak berkabut lebih cocok untuk kebingungan jati diri, es yang retak untuk harapan yang pulih.",
+        "evidence_quote": "Gunung api yang tampak tenang, sementara tanah di kakinya hangat dan bergetar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Draf sebuah adegan hanya menggambarkan ayunan kosong yang berderit dan pasir tanpa jejak kaki. Penulisnya lalu menambahkan kalimat \"Ia memang sedang kesepian.\" Apa akibat yang paling mungkin bagi banyak pembaca?",
+        "options": [
+          "Rasanya tetap sama, karena gambar dan kalimat itu memuat perasaan serupa",
+          "Rasanya melemah, karena kini diberitahukan dan tak lagi ditemukan sendiri",
+          "Rasanya menguat, karena pembaca mendapat kepastian tentang isi hati tokoh",
+          "Rasanya makin jujur, karena tokoh berani mengakui apa yang ia sembunyikan"
+        ],
+        "answer_index": 1,
+        "explanation": "Bagi banyak pembaca, perasaan yang ditemukan sendiri terasa lebih kuat daripada perasaan yang diberitahukan. Ayunan dan pasir sudah membawa kesepian itu. Kejujuran emosi diukur dari pas tidaknya pemandangan dengan batin tokoh, dan penyebutan nama perasaan tidak menambahnya.",
+        "evidence_quote": "perasaan yang ditemukan sendiri seperti itu terasa lebih kuat daripada perasaan yang diberitahukan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Editor mencoret satu paragraf senja keemasan yang penuh metafora dari adegan seorang buronan yang ketakutan. Setelah dicoret, adegannya tidak kehilangan apa pun. Apa kelemahan utama paragraf itu?",
+        "options": [
+          "Pemandangannya diam soal rasa takut sehingga pembaca kehilangan petunjuk",
+          "Pemandangannya lepas dari batin tokoh sehingga hanya menghias",
+          "Pemandangannya memakai banyak unsur, padahal satu benda sudah cukup",
+          "Pemandangannya terlalu rinci sehingga rasa takut tokoh jadi gamblang"
+        ],
+        "answer_index": 1,
+        "explanation": "Ukuran keberhasilan lanskap adalah kejujuran emosi, yaitu terasa benar bagi perasaan tokoh. Deskripsi yang indah tetapi lepas dari batin tokoh hanya menjadi hiasan. Diam tentang nama perasaan sendiri tidak salah, karena korelatif objektif memang menahan diri untuk tidak menjelaskan.",
+        "evidence_quote": "Deskripsi yang indah tetapi lepas dari batin tokoh hanya menjadi hiasan yang cantik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu melihat gambar pohon tanpa akar buatan adiknya, lalu yakin bahwa adiknya rendah diri, dengan alasan ada tes House-Tree-Person. Tanggapan mana yang paling tepat?",
+        "options": [
+          "Menafsirkan satu ciri gambar secara terpisah masih lemah dasar ilmiahnya",
+          "Kesimpulan itu sudah kuat asalkan yang membacanya seorang klinisi",
+          "Pohon tanpa akar baru bisa dipastikan artinya kalau warnanya ikut diperiksa",
+          "Gambar pohon menunjukkan pandangan tentang keluarga, terpisah dari pembuatnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Sebagian klinisi membaca tes itu sebagai jendela menuju cara seseorang memandang dirinya. Meski begitu, dukungan ilmiah untuk menafsirkan satu ciri gambar secara terpisah masih lemah, termasuk ketika klinisi yang membacanya. Keyakinan temanmu bersandar pada satu ciri saja, yaitu akar yang tidak digambar.",
+        "evidence_quote": "meski dukungan ilmiah untuk menafsirkan satu ciri gambar secara terpisah masih lemah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Iklan jam tangan mahal menaruh produknya di puncak gunung yang sunyi. Kalau pemandangan itu bekerja mirip lanskap batin, apa yang sedang ia kerjakan?",
+        "options": [
+          "Menitipkan kesan pencapaian agar ditangkap calon pembeli",
+          "Memperlihatkan daya tahan jam di tempat yang tinggi dan dingin",
+          "Mencerminkan isi pikiran pembuat iklan yang sedang terobsesi",
+          "Menghadirkan rasa sepi yang sedang dialami calon pembeli"
+        ],
+        "answer_index": 0,
+        "explanation": "Barang mewah sering ditampilkan di puncak gunung yang sunyi supaya calon pembeli menangkap kesan pencapaian dan keistimewaan. Tempat membawa makna tanpa pengumuman, mirip lanskap batin. Sunyinya puncak di sini diarahkan ke kesan istimewa, sedangkan pikiran yang terobsesi adalah contoh untuk kamar berantakan dalam film.",
+        "evidence_quote": "Barang mewah sering ditampilkan di puncak gunung yang sunyi supaya calon pembeli menangkap kesan pencapaian dan keistimewaan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_membaca-alam-dalam-tiga-novel.html": [
+      {
+        "question": "Banyak pembaca melihat Wuthering Heights dan Thrushcross Grange sebagai lambang dua dunia. Latar mana yang membedakan dua dunia dengan cara yang paling mirip?",
+        "options": [
+          "Dua rumah di tebing yang sama, satu milik juragan dan satu milik buruhnya",
+          "Dua rumah di tebing dan di teluk, keduanya sama-sama dihantam ombak",
+          "Dua rumah di teluk yang sama, satu dicat terang dan satu dibiarkan kusam",
+          "Satu rumah di tebing yang dihantam ombak, satu lagi di teluk yang tenang"
+        ],
+        "answer_index": 3,
+        "explanation": "Satu rumah diterpa angin di ketinggian, satu lagi terlindung di lembah, padahal keduanya berada di padang moor yang sama. Kontrasnya lahir dari alam yang mengelilingi masing-masing rumah. Beda pemilik atau warna cat tidak melibatkan alam, dan letak yang berlainan kehilangan daya kalau ombaknya sama.",
+        "evidence_quote": "Emily Brontë menaruh dua rumah yang bertolak belakang, satu diterpa angin di ketinggian dan satu terlindung di lembah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Catherine menyamakan cintanya kepada Linton dengan dedaunan di hutan, dan cintanya kepada Heathcliff dengan batu di bawahnya. Lewat pilihan benda itu, perbedaan apa yang terutama ia tunjukkan?",
+        "options": [
+          "Apakah cinta itu membawa rasa bersalah",
+          "Apakah cinta itu tahan menghadapi waktu",
+          "Apakah cinta itu direstui oleh keluarga",
+          "Apakah cinta itu dibalas oleh orangnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Dedaunan kelak diubah oleh waktu, sedangkan batu-batu di bawahnya disebut abadi. Benda yang ia pilih membedakan cinta yang berubah dari cinta yang menetap. Restu keluarga dan balasan cinta tidak terkandung dalam sifat daun maupun batu.",
+        "evidence_quote": "Cintanya kepada Linton ia samakan dengan dedaunan di hutan, yang kelak akan diubah oleh waktu.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Catherine membedakan jiwa Linton dan Heathcliff seperti cahaya bulan dan kilat, atau embun beku dan api. Kalau kamu menambah satu pasangan dengan pola yang sama, mana yang paling cocok?",
+        "options": [
+          "Kabut pagi untuk Linton, ombak badai untuk Heathcliff",
+          "Arus deras untuk Linton, ombak badai untuk Heathcliff",
+          "Ombak badai untuk Linton, kabut pagi untuk Heathcliff",
+          "Kabut pagi untuk Linton, embun malam untuk Heathcliff"
+        ],
+        "answer_index": 0,
+        "explanation": "Satu tokoh dipasangkan dengan sesuatu yang lembut dan berubah, tokoh lain dengan sesuatu yang keras, liar, dan bertahan. Kabut dan ombak badai mengikuti pembagian itu. Kabut dengan embun, atau arus deras dengan ombak badai, menghilangkan kontras yang ingin Catherine tunjukkan.",
+        "evidence_quote": "Satu tokoh dipasangkan dengan sesuatu yang lembut dan berubah, tokoh lain dengan sesuatu yang keras, liar, dan bertahan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Badai pada malam Heathcliff pergi bisa dibaca sebagai cermin kekacauan hati, bisa juga sebagai penanda waktu. Rincian mana yang paling mendukung bacaan kedua?",
+        "options": [
+          "Heathcliff hanya mendengar sebagian dari ucapan Catherine",
+          "Dahan yang patah merobohkan sebagian cerobong asap rumah",
+          "Catherine bertahan di bawah hujan untuk mencari Heathcliff",
+          "Nelly kelak mengingat hilangnya Heathcliff lewat malam itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Nelly menandai hilangnya Heathcliff dengan malam badai itu, sehingga badainya menjadi garis antara hidup sebelum dan sesudah ia pergi. Catherine yang bertahan di bawah hujan lebih mendukung bacaan tentang kekacauan hati. Ucapan yang terdengar sebagian menjelaskan kepergian Heathcliff, tanpa menyangkut badainya.",
+        "evidence_quote": "Nelly kelak menandai hilangnya Heathcliff dengan malam badai itu.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Ronggeng Dukuh Paruk dibuka dengan sawah yang sudah tujuh bulan kering. Keadaan apa yang sering dibaca pembaca di balik gambaran pembuka itu?",
+        "options": [
+          "Duka warga atas korban keracunan yang baru dimakamkan",
+          "Kerinduan Srintil pada kehidupan di luar dukuhnya",
+          "Kemiskinan dukuh itu dalam arti lahir dan batin",
+          "Kemarahan leluhur karena makamnya mulai ditinggalkan"
+        ],
+        "answer_index": 2,
+        "explanation": "Kemarau di awal cerita sering dibaca sebagai gambaran kemiskinan dukuh itu, lahir maupun batin. Musibah keracunan punya pertandanya sendiri, yaitu daun puring, kamboja, dan burung kedasih. Makam leluhur juga masih menjadi pusat kehidupan batin dukuh, jadi gagasan bahwa ia ditinggalkan tidak cocok.",
+        "evidence_quote": "Kemarau di awal cerita sering dibaca sebagai gambaran kemiskinan dukuh itu, lahir maupun batin.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di Dukuh Paruk, daun puring layu, kamboja berbunga di luar musimnya, dan kedasih berbunyi dari malam sampai fajar. Bagi banyak pembaca, apa yang dikerjakan rangkaian ini dalam cerita?",
+        "options": [
+          "Menguji ketahanan seorang tokoh yang menghadapinya sendirian",
+          "Memantulkan gairah seorang tokoh yang sedang meluap-luap",
+          "Menumbuhkan cemas sedikit demi sedikit sebelum petaka datang",
+          "Memberi harapan bahwa kemarau panjang akan segera berakhir"
+        ],
+        "answer_index": 2,
+        "explanation": "Tanda-tanda itu muncul menjelang musibah keracunan bongkrek, sehingga rasa cemas pembaca tumbuh pelan sebelum petaka tiba. Alam di sini membawa firasat bagi satu dukuh. Cermin gairah lebih dekat dengan Wuthering Heights, dan ujian seorang diri lebih dekat dengan kisah Santiago.",
+        "evidence_quote": "Firasat itu datang dari tanaman dan seekor burung, dan bagi banyak pembaca rasa cemasnya tumbuh pelan sebelum petaka tiba.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah film, perajin tua merampungkan perahu impiannya, lalu rayap memakannya sedikit demi sedikit sebelum sempat berlayar. Kalau perahu dan rayap disandingkan dengan lambang yang sering dibaca dalam The Old Man and the Sea, padanannya apa?",
+        "options": [
+          "Perahu sepadan dengan hiu, rayap dengan marlin",
+          "Perahu sepadan dengan marlin, rayap dengan hiu",
+          "Perahu sepadan dengan marlin, rayap dengan laut",
+          "Perahu sepadan dengan laut, rayap dengan hiu"
+        ],
+        "answer_index": 1,
+        "explanation": "Marlin sering dibaca sebagai lambang martabat dan cita-cita, sedangkan hiu sebagai kenyataan pahit yang menggerogoti hasil jerih payah. Perahu impian dan rayap mengulang pasangan itu. Laut lebih sering ditangkap sebagai kehidupan itu sendiri, luas dan tidak peduli.",
+        "evidence_quote": "Marlin sering dibaca sebagai lambang martabat dan cita-cita, sedangkan hiu sebagai kenyataan pahit yang menggerogoti hasil jerih payah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Santiago tiba di pelabuhan hanya dengan kerangka marlin. Kalau akhir ini dibaca lewat keyakinannya sendiri di tengah laut, kesimpulan mana yang paling sejalan?",
+        "options": [
+          "Ia kalah secara terhormat karena laut terbukti lebih kuat darinya",
+          "Ia menang karena alam akhirnya tunduk pada kegigihannya di laut",
+          "Ia gagal karena menganggap ikan buruannya sebagai saudara sendiri",
+          "Ia bisa remuk dan kehilangan hasil tanpa menjadi orang yang kalah"
+        ],
+        "answer_index": 3,
+        "explanation": "Santiago memegang keyakinan bahwa seseorang boleh saja dihancurkan, tetapi ia tidak bisa dikalahkan. Hancur dan kalah menjadi dua hal terpisah. Karena itu, sebutan kalah secara terhormat tetap bertabrakan dengan keyakinannya, dan alam pun tidak digambarkan tunduk kepadanya.",
+        "evidence_quote": "seseorang boleh saja dihancurkan, tetapi ia tidak bisa dikalahkan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah membaca ketiga novel, temanmu menulis, \"Sastra abad ke-20 memandang alam sebagai lawan.\" Ia bersandar pada kisah Santiago. Kritik mana yang paling kuat?",
+        "options": [
+          "Bahannya terlalu sedikit untuk menyimpulkan watak satu zaman",
+          "Laut dalam kisah Santiago lebih pas dibaca sebagai latar tanpa makna",
+          "Perbandingan novel baru sah kalau latarnya berada di satu negeri",
+          "Alam dalam kisah Santiago lebih pas dibaca sebagai saudara saja"
+        ],
+        "answer_index": 0,
+        "explanation": "Kesan dari ketiga novel adalah tafsir, dan tiga novel saja terlalu sedikit untuk menyimpulkan watak satu zaman. Kisah Santiago sendiri juga lebih rumit, karena alamnya sering dibaca sebagai lawan sekaligus saudara. Laut di sana banyak ditangkap sebagai kehidupan, jadi ia membawa makna.",
+        "evidence_quote": "Isinya tafsir, dan tiga novel terlalu sedikit untuk menyimpulkan watak satu zaman.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu membayangkan cerita favoritmu pindah dari hutan ke jalanan beton, dan getar emosinya ikut lenyap. Petunjuk apa yang kamu dapat dari uji kecil ini?",
+        "options": [
+          "Alam di cerita itu barangkali sedang memikul makna",
+          "Kota barangkali kurang cocok untuk cerita yang emosional",
+          "Emosi cerita itu barangkali lahir dari alurnya saja",
+          "Alam di cerita itu barangkali hanya hiasan bagi alurnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Uji pindah latar memeriksa apakah emosi cerita ikut bergantung pada alamnya. Kalau getarnya hilang bersama hutan, alam di sana lebih dari sekadar hiasan. Uji ini tidak menilai kota sebagai latar, karena yang diperiksa adalah peran hutan yang dilepas dari cerita itu.",
+        "evidence_quote": "Kalau getar emosinya ikut hilang, barangkali alam di cerita itu sedang memikul makna.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/13_dari-keagungan-ke-kecemasan-ekologis.html": [
+      {
+        "question": "Orang abad ke-18 menatap gunung bersalju dengan dada bergetar. Orang masa kini berdiri di tempat yang sama dan memperhatikan gletsernya yang memendek. Perubahan apa yang diwakili kedua orang ini?",
+        "options": [
+          "Pengetahuan tentang alam bertambah, sedangkan pembacaannya tetap",
+          "Pembacaan atas alam bergeser dari kecemasan ke penaklukan",
+          "Pembacaan atas alam bergeser dari pemujaan ke kecemasan",
+          "Kepekaan terhadap alam menumpul, sedangkan rasa takjubnya tetap"
+        ],
+        "answer_index": 2,
+        "explanation": "Gunungnya tidak berpindah, dan yang berubah adalah cara manusia membacanya. Orang pertama merasa berhadapan dengan sesuatu yang ilahi, orang kedua melihat sesuatu yang sedang menyusut. Tidak ada tanda bahwa ia ingin menaklukkan gunung itu.",
+        "evidence_quote": "Perjalanan simbol alam dari masa Romantik ke masa kini dapat diringkas sebagai perjalanan dari pemujaan menuju kecemasan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Edmund Burke memakai kata sublime untuk rasa senang yang ganjil. Pengalaman mana yang paling dekat dengan maksudnya?",
+        "options": [
+          "Terseret ombak raksasa sambil berusaha meraih karang terdekat",
+          "Menyaksikan ombak raksasa menghantam karang dari puncak tebing",
+          "Mencatat tinggi ombak harian dari papan pengumuman pelabuhan",
+          "Merendam kaki di kolam bening sambil mendengarkan suara burung"
+        ],
+        "answer_index": 1,
+        "explanation": "Menurut Burke, bahaya terasa mengerikan ketika menekan kita dari dekat, tetapi dari jarak tertentu bisa memberi rasa senang yang ganjil. Orang yang terseret ombak kehilangan jarak itu. Kolam bening memang menyenangkan, hanya saja tanpa unsur bahaya yang menggetarkan.",
+        "evidence_quote": "Dari jarak tertentu, keduanya malah bisa memberi rasa senang yang ganjil, dan rasa senang itulah yang ia sebut *sublime*",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Wordsworth menyatakan bahwa alam tidak pernah mengkhianati hati yang mencintainya. Cerita mana yang paling mencerminkan sikap Romantik yang sering dibaca dari keyakinan itu?",
+        "options": [
+          "Seorang pemuda gelisah mengotori sungai, lalu banjir datang menghukumnya",
+          "Seorang pemuda gelisah menyusuri sungai, lalu pulang dengan batin jernih",
+          "Seorang pemuda gelisah merenangi sungai, lalu merasa menaklukkannya",
+          "Seorang pemuda gelisah menanami tepi sungai, lalu merasa menyelamatkannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Sikap Romantik memandang alam sebagai guru dan penyembuh. Orang pergi ke bukit atau tepi sungai untuk menemukan dirinya kembali. Menyelamatkan sungai menempatkan manusia sebagai pelindung alam yang rentan, sedangkan merasa menaklukkannya bertentangan dengan sikap murid yang takjub.",
+        "evidence_quote": "orang pergi ke bukit dan tepi sungai untuk menemukan dirinya kembali, lalu pulang dengan batin yang lebih jernih",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah puisi menggambarkan sungai kota yang hitam di samping tokoh yang murung. Pertanyaan mana yang paling khas diajukan pembaca ekokritik?",
+        "options": [
+          "Kejernihan apa yang dibawa tokoh pulang dari sungai itu?",
+          "Hukuman apa yang disiapkan sungai itu bagi tokohnya?",
+          "Perasaan apa yang dititipkan tokoh kepada sungai itu?",
+          "Apa yang dialami sungai itu akibat perbuatan manusia?"
+        ],
+        "answer_index": 3,
+        "explanation": "Ekokritik melihat alam dalam teks sebagai pihak yang bisa menderita akibat ulah manusia. Pertanyaan tentang perasaan yang dititipkan memperlakukan sungai sebagai cermin tokoh, seperti pada pathetic fallacy. Sungai yang memberi kejernihan lebih dekat dengan sikap Romantik.",
+        "evidence_quote": "Pathetic fallacy di bab 2 menjadikan langit cermin perasaan tokoh, sedangkan ekokritik kurang lebih bertanya apa yang dialami langit itu sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu menulis novel tentang kota yang tenggelam karena perubahan iklim, lalu menyebut novelnya \"sebuah ekokritik\". Koreksi istilah mana yang paling tepat?",
+        "options": [
+          "Novelnya termasuk cli-fi, sedangkan ekokritik adalah cara membaca teks",
+          "Novelnya di luar keduanya, sebab cli-fi dipakai untuk liputan jurnalis",
+          "Novelnya termasuk keduanya, sebab cli-fi adalah nama baru bagi ekokritik",
+          "Novelnya termasuk ekokritik, sedangkan cli-fi adalah cara membaca teks"
+        ],
+        "answer_index": 0,
+        "explanation": "Cli-fi, kependekan dari climate fiction, adalah sebutan untuk cerita yang menaruh perubahan iklim di pusatnya. Ekokritik adalah cara baca yang disiapkan para kritikus untuk melihat alam di dalam teks. Istilah cli-fi memang dikreditkan kepada seorang jurnalis, tetapi yang dinamai tetap cerita.",
+        "evidence_quote": "Untuk cerita yang menaruh perubahan iklim di pusatnya, kini ada sebutan *cli-fi*, kependekan dari *climate fiction*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah pelaut dalam sajak Coleridge menembak albatros, angin mati dan kapalnya terdiam di bawah langit sepanas tembaga. Banyak pembaca melihat hukuman tatanan moral di sini. Kedudukan alam seperti apa yang tersirat dalam bacaan itu?",
+        "options": [
+          "Alam berada di bawah manusia dan menunggu diselamatkan",
+          "Alam berada di atas manusia dan berwenang mengadilinya",
+          "Alam terpisah dari manusia dan acuh pada perbuatannya",
+          "Alam sejajar dengan manusia dan ikut menjadi korban"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam bacaan itu, satu tindakan terhadap seekor burung dijawab oleh langit dan laut sekaligus. Alam masih berwibawa dan sanggup menjatuhkan vonis. Albatros memang mati ditembak, tetapi tanggapan langit dan laut menunjukkan kuasa, dan itu berbeda dari alam sebagai korban yang menunggu ditolong.",
+        "evidence_quote": "alam masih berdiri di atas manusia, berwibawa, dan sanggup menjatuhkan vonis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah cerpen, kakak beradik menyusuri kota berdebu. Sang adik berteriak ke langit kelabu, abu terus turun, dan mereka melanjutkan langkah. Karya mana yang paling dekat semangatnya, dan mengapa?",
+        "options": [
+          "The Road, sebab alamnya membalas satu kesalahan yang jelas",
+          "The Ancient Mariner, sebab langitnya menuntut penebusan",
+          "The Road, sebab alamnya sudah tak bersuara lagi bagi manusia",
+          "The Ancient Mariner, sebab alamnya masih agung dan berwibawa"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada The Road karya McCarthy, langit yang gelap tak lagi berkata apa-apa, dan yang tampak hanyalah ayah dan anak yang terus berjalan. Pada sajak Coleridge, langit dan laut masih punya suara untuk menuntut balas. Karena itu, menyebut alam The Road sebagai pembalas mencampur kedua karya.",
+        "evidence_quote": "Pada McCarthy, langit yang gelap tak lagi berkata apa-apa, dan yang tampak hanyalah ayah dan anak yang terus berjalan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam sebuah novel, warga pesisir menandai tinggi air laut di dinding balai desa, dan tandanya naik setiap tahun. Kecenderungan masa mana yang paling tampak, dan dari mana terlihatnya?",
+        "options": [
+          "Kontemporer, sebab laut menyoroti krisis yang ditanggung bersama",
+          "Romantik, sebab laut hadir sebagai guru yang sabar bagi warga",
+          "Kontemporer, sebab laut hadir sebagai takdir ilahi yang luas",
+          "Romantik, sebab laut memantulkan isi batin tokoh utamanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Laut dalam kecenderungan kontemporer kerap muncul sebagai ekosistem yang tercemar atau air yang terus naik, dan fungsinya menyoroti krisis bersama. Laut sebagai misteri ilahi atau takdir yang luas termasuk kecenderungan Romantik, jadi alasan itu tidak cocok dengan label kontemporer.",
+        "evidence_quote": "| Fungsi dalam cerita | Memantulkan batin tokoh | Menyoroti krisis bersama |",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menemukan puisi terbitan tahun ini yang memuja gunung sebagai guru, padahal tabel perbandingan menaruh gambaran itu di kolom Romantik. Kesimpulan mana yang paling masuk akal?",
+        "options": [
+          "Tabel itu gugur, sebab satu contoh tandingan sudah membatalkannya",
+          "Puisi itu perlu dibaca sebagai sindiran atas krisis lingkungan",
+          "Puisi itu perlu digolongkan ke masa Romantik sesuai gambarannya",
+          "Tabel itu memuat kecenderungan, dan satu karya bisa melintasinya"
+        ],
+        "answer_index": 3,
+        "explanation": "Perbandingan Romantik dan kontemporer hanya peta kasar, karena banyak karya melintasi garis-garisnya. Tidak setiap penulis modern memandang alam dengan cemas. Karena itu, puisi tadi tidak perlu dipindahkan ke masa lain dan juga tidak membatalkan kecenderungan umumnya.",
+        "evidence_quote": "Anggap ia peta kasar, karena banyak karya melintasi garis-garisnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di akhir sebuah film, para pahlawan menembakkan senjata raksasa ke pusat badai sampai badainya bubar, lalu seluruh kota berpesta. Gambaran alam mana yang dipakai film itu?",
+        "options": [
+          "Monster yang harus ditaklukkan",
+          "Rumah yang sedang runtuh",
+          "Pasien yang perlu dirawat",
+          "Hakim yang menjatuhkan vonis"
+        ],
+        "answer_index": 0,
+        "explanation": "Film bencana atau berita banjir bisa menggambarkan alam sebagai monster yang harus ditaklukkan atau sebagai rumah yang sedang runtuh. Senjata dan pesta kemenangan menempatkan badai sebagai musuh. Alam yang menjatuhkan vonis lebih dekat dengan bacaan atas sajak Coleridge tentang albatros.",
+        "evidence_quote": "kamu bisa bertanya apakah alam digambarkan sebagai monster yang harus ditaklukkan atau sebagai rumah yang sedang runtuh",
+        "difficulty": "mudah"
+      }
+    ]
+  }
+}
