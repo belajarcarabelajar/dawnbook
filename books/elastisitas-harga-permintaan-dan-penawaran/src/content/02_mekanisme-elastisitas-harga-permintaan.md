@@ -39,6 +39,6 @@ Mari kita lihat bagaimana mekanisme ini bekerja dalam praktik nyata melalui sken
 ## Mengapa Memahami Mekanisme Ini Penting? (Aplikasi Praktis)
 Di luar ruang kuliah, elastisitas berguna bagi bisnis dan kebijakan publik:
 - **Bagi Perusahaan (Strategi Harga):** Jika produkmu elastis, **jangan** menaikkan harga sembarangan karena total pendapatanmu justru bisa turun drastis. Sebaliknya, diskon kecil bisa memicu lonjakan penjualan.
-- **Bagi Pemerintah (Kebijakan Pajak):** Pemerintah biasanya mengenakan pajak tinggi pada barang yang inelastis (seperti rokok atau alkohol). Mengapa? Karena meskipun harganya naik akibat pajak, orang akan tetap membelinya, sehingga penerimaan pajak negara stabil.
+- **Bagi Pemerintah (Kebijakan Pajak):** Pemerintah biasanya mengenakan pajak tinggi pada barang yang inelastis (seperti rokok atau alkohol). Mengapa? Karena meskipun harganya naik akibat pajak, orang akan tetap membelinya, sehingga penerimaan pajak negara stabil. Jumlah yang dibeli ikut turun, dengan persentase yang lebih kecil daripada kenaikan harganya.
 - **Bagi Pemasaran (Branding):** Tujuan utama dari *branding* dan iklan sebenarnya adalah untuk membuat permintaan produk menjadi **inelastis**. Loyalitas merek membuat konsumen kurang peka terhadap kenaikan harga karena mereka sudah setia pada produk tersebut.
 > **Insight Penutup:** Mekanisme elastisitas menghubungkan angka-angka ekonomi dengan perilaku manusia. Memahaminya berarti memahami seberapa jauh kita bisa mengubah harga sebelum jumlah penjualan berubah secara berarti.

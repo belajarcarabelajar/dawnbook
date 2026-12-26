@@ -16,7 +16,9 @@ Langkah inovatif ini terbukti berhasil melahirkan lulusan yang tidak terkurung d
 
 Pada tahun 2023, kolaborasi lintas ilmu di UMB menghasilkan program pelatihan terjangkau tentang terapi psikedelik. Tiga fakultas (Pekerjaan Sosial, Farmasi, dan Keperawatan) bekerja sama menyusun rangkaian edukasi interprofesional bertajuk *"Multidisciplinary Perspectives on Psychedelic Science and Medicine"*. Pembahasan di dalamnya membentang dari aspek psikofarmakologi, uji klinis, etika profesi, aksesibilitas, hingga strategi meminimalkan risiko (*harm reduction*).
 
-Inisiatif tersebut mendapat sambutan hangat dengan partisipasi lebih dari 200 mahasiswa serta praktisi berlisensi. Angka ini menegaskan besarnya kebutuhan edukasi lintas disiplin pada sektor yang sedang berkembang pesat ini. Dalam jangka panjang, keberhasilan program awal tersebut mengamankan pendanaan hibah untuk membangun infrastruktur kurikulum interprofesional yang mapan di bidang terapi psikedelik.
+Inisiatif tersebut mendapat sambutan hangat dengan partisipasi lebih dari 200 mahasiswa serta praktisi berlisensi. Angka ini menegaskan besarnya kebutuhan edukasi lintas disiplin pada bidang yang masih diteliti ini. Dalam jangka panjang, keberhasilan program awal tersebut mengamankan pendanaan hibah untuk membangun infrastruktur kurikulum interprofesional yang mapan di bidang terapi psikedelik.
+
+Terapi dengan psilosibina dan MDMA masih diuji di luar negeri dan hanya diberikan di bawah pengawasan ketat. Di Indonesia, kedua zat itu dan LSD termasuk Narkotika Golongan I, golongan yang dilarang dipakai untuk pelayanan kesehatan. Jangan mencobanya sendiri.
 
 #### c. Kebijakan Pendidikan Nasional (NEP) 2020 di India
 

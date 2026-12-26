@@ -9,7 +9,7 @@ Banyak orang mengira jika pemerintah membebankan pajak Rp1.000 kepada penjual, m
 ### A. Permintaan Inelastis (Rokok atau Bahan Bakar)
 Jika permintaan suatu barang inelastis (konsumen sangat butuh dan sulit beralih), maka ketika pajak dikenakan:
 - Penjual dapat menaikkan harga dengan mudah tanpa takut kehilangan banyak pelanggan.
-- **Hasilnya:** Konsumen menanggung sebagian besar beban pajak tersebut. Inilah alasan mengapa pajak rokok (cukai) efektif untuk meningkatkan pendapatan negara.
+- **Hasilnya:** Konsumen menanggung sebagian besar beban pajak tersebut. Inilah alasan mengapa pajak rokok (cukai) efektif untuk meningkatkan pendapatan negara. Konsumsi rokok ikut turun, tetapi dengan persentase yang lebih kecil daripada kenaikan harganya.
 ### B. Permintaan Elastis (Barang Mewah atau Hiburan)
 Jika permintaan elastis (konsumen sensitif terhadap harga dan punya banyak pilihan lain):
 - Jika penjual mencoba membebankan pajak ke harga jual, konsumen akan berhenti membeli.
@@ -41,9 +41,9 @@ Pemerintah menetapkan harga minimum di atas harga keseimbangan untuk melindungi 
 ## Pajak Minuman Berpemanis
 Banyak negara kini menerapkan "Sugar Tax" atau pajak pada minuman berpemanis dalam kemasan (MBDK) untuk menekan angka obesitas.
 1. **Tujuan:** Mengurangi konsumsi gula masyarakat.
-2. **Analisis Elastisitas:** Agar kebijakan ini efektif mengurangi konsumsi, permintaan terhadap MBDK harus bersifat **elastis**. Jika elastis, kenaikan harga akibat pajak akan membuat orang beralih ke air mineral (substitusi).
+2. **Analisis Elastisitas:** Kebijakan ini paling kuat mengurangi konsumsi bila permintaan terhadap MBDK bersifat **elastis**. Jika elastis, kenaikan harga akibat pajak akan membuat orang beralih ke air mineral (substitusi).
 3. **Realita:** Jika ternyata masyarakat sudah "kecanduan" dan permintaannya **inelastis**, maka konsumsi gula tidak akan banyak berkurang, dan pemerintah akan mendapatkan **penerimaan pajak yang besar**.
-> **Insight Penting:** Pemerintah sering kali dihadapkan pada dilema. Jika tujuannya **mengubah perilaku** (misalnya berhenti merokok), mereka butuh permintaan yang **elastis**. Jika tujuannya **menambah kas negara**, mereka mencari barang dengan permintaan yang **inelastis**.
+> **Insight Penting:** Pemerintah sering kali dihadapkan pada dilema. Jika tujuannya **mengubah perilaku**, pajak bekerja paling kuat pada permintaan yang **elastis**. Jika tujuannya **menambah kas negara**, mereka mencari barang dengan permintaan yang **inelastis**. Cukai rokok bisa melayani keduanya. Saat harga naik 10%, konsumsi di negara berpendapatan rendah dan menengah turun sekitar 5%, sementara penerimaan pajaknya umumnya bertambah.
 ## Pajak, Subsidi, dan Kontrol Harga
 | Kebijakan | Jika Permintaan Inelastis | Jika Permintaan Elastis |
 | --- | --- | --- |

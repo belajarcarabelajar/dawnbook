@@ -10,7 +10,9 @@ Sama seperti pemeriksaan kesehatan yang berguna mendeteksi penyakit sedini mungk
 
 Luangkan waktu setiap bulan untuk mengevaluasi isi perangkat kamu. Tanyakan pada diri sendiri apakah sebuah aplikasi masih relevan dengan nilai-nilai yang kamu anut. Cermati pula apakah kehadirannya lebih banyak memberi manfaat atau justru menyedot perhatian. Jika memang masih dibutuhkan, cari format akses yang paling efisien, misalnya membiasakan diri membuka layanan tersebut hanya lewat komputer dan menghapusnya dari ponsel.
 
-> **Penting:** Aplikasi yang tidak pernah disentuh dalam 30 hari terakhir layak langsung dihapus. Menahan aplikasi dengan dalih "siapa tahu nanti butuh" hanya menumpuk kekacauan. Kamu selalu bisa mengunduhnya lagi ketika situasinya benar-benar mendesak.
+> **Penting:** Aplikasi yang tidak pernah disentuh dalam 30 hari terakhir umumnya layak dihapus. Menahan aplikasi dengan dalih "siapa tahu nanti butuh" hanya menumpuk kekacauan. Kamu selalu bisa mengunduhnya lagi ketika situasinya benar-benar mendesak.
+>
+> Beberapa aplikasi memang jarang dibuka dan perlu dibiarkan terpasang, misalnya aplikasi bank, peringatan bencana, dan pengingat obat. Aplikasi pembuat kode masuk (autentikator) juga jangan dihapus sebelum kodenya kamu pindahkan ke perangkat atau aplikasi lain, karena kamu bisa terkunci dari akunmu sendiri.
 
 ## 2. Menghadapi Tekanan Sosial agar Selalu 'Online'
 
@@ -54,7 +56,7 @@ Tabel ini merangkum langkah praktis untuk menjaga ritme digital minimalisme:
 
 | Frekuensi | Aktivitas | Tujuan |
 | --- | --- | --- |
-| **Harian** | Matikan semua notifikasi, kecuali pesan atau telepon penting dari manusia nyata. | Memutus gangguan mikro. |
+| **Harian** | Matikan semua notifikasi, kecuali pesan atau telepon penting dari manusia nyata, peringatan bencana, peringatan dari bank, dan pengingat obat. | Memutus gangguan mikro. |
 | **Mingguan** | Sabat Digital (24 jam absen dari layar dan internet). | Memulihkan kejernihan mental dan kembali ke dunia nyata. |
 | **Bulanan** | Cek *Screen Time* dan hapus aplikasi yang menyita fokus. | Menghentikan *digital creep* di tahap awal. |
 | **Tahunan** | *Mini-Declutter* selama satu minggu penuh. | Menegaskan kembali kendali atas teknologi. |
@@ -67,6 +69,6 @@ Setiap kali merasa kewalahan menghadapi gawai, ajukan dua pertanyaan untuk tiap 
 | --- | --- | --- |
 | Ya | Kurang dari 30 menit | Pertahankan dengan batasan waktu. |
 | Ya | 30 menit atau lebih | Cari cara akses lain, misalnya matikan notifikasinya atau buka lewat laptop. |
-| Tidak | Berapa pun | Hapus tanpa ragu. |
+| Tidak | Berapa pun | Hapus, kecuali aplikasi yang disebut di bagian 1. |
 
 Sesekali kamu mungkin masih berselancar tanpa arah di internet, dan itu wajar. Kunci digital minimalisme terletak pada kecepatan menyadari kapan teknologi mulai mengambil alih setir, lalu segera merebut kembali kendali tersebut. Kamu sendiri yang menentukan ke mana perhatianmu pergi.

@@ -29,6 +29,7 @@ src/
 │   ├── mod.rs     # atau auth.rs di level src/
 │   └── crypto.rs
 └── database/      # Logika database
+    ├── mod.rs
     └── connection.rs
 ```
 
@@ -44,13 +45,16 @@ Jika kamu terbiasa dengan bahasa pemrograman lain, kamu mungkin sering mengelomp
 ```
 src/
 ├── orders/        # Semua tentang pesanan
+│   ├── mod.rs
 │   ├── models.rs
 │   ├── logic.rs
 │   └── tests.rs
 ├── users/         # Semua tentang pengguna
+│   ├── mod.rs
 │   ├── profile.rs
 │   └── permissions.rs
 └── api/           # Entry point untuk transport layer (HTTP/gRPC)
+    ├── mod.rs
     ├── handlers.rs
     └── routes.rs
 ```
@@ -72,7 +76,7 @@ struct Private;             // Hanya terlihat di dalam modul ini saja
 
 Kamu mungkin membuat struktur folder yang cukup dalam, misalnya `src/shipping/international/dhl/provider.rs`. Namun, kamu tentu tidak ingin pengguna library menulis jalur impor yang panjang:
 
-`use crate::shipping::international::dhl::provider::DHLProvider;`
+`use nama_library::shipping::international::dhl::provider::DHLProvider;`
 
 Kamu bisa memanfaatkan teknik **re-exporting** pada `lib.rs` atau modul induk untuk memotong jalur akses tersebut.
 
@@ -82,10 +86,10 @@ mod international;
 pub use self::international::dhl::provider::DHLProvider;
 ```
 
-Dengan begitu, pengguna luar cukup memanggilnya seperti ini:
+Dengan begitu, pengguna luar cukup memanggilnya seperti ini, dengan `nama_library` diganti nama library milikmu:
 
 ```rust
-use crate::shipping::DHLProvider;
+use nama_library::shipping::DHLProvider;
 ```
 
 ## 5. Menangani Unit Test dan Uji Integrasi

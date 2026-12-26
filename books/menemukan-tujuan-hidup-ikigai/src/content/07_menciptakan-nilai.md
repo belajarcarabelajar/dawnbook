@@ -44,7 +44,7 @@ Kamu bisa menjajal *freelancing* dan masuk ke *gig economy* dengan menawarkan ke
 
 Pilihan lain adalah membuat konten digital. Berbagi pengetahuan atau perspektif unik melalui blog, *podcast*, atau YouTube bisa membuka sumber pendapatan dari iklan, sponsor, penjualan produk digital, atau donasi audiens.
 
-Jika kamu mahir dalam suatu bidang, cobalah mengajar, memberikan *workshop*, atau menjadi mentor. Mengajar secara daring menghasilkan uang dan memberi ruang untuk membentuk orang lain. Selain itu, bagi yang memiliki modal lebih, investasi berdampak (*impact investing*) memungkinkan kamu menanamkan uang pada proyek yang sejalan dengan nilai-nilai pribadimu sekaligus memberikan keuntungan finansial.
+Jika kamu mahir dalam suatu bidang, cobalah mengajar, memberikan *workshop*, atau menjadi mentor. Mengajar secara daring menghasilkan uang dan memberi ruang untuk membentuk orang lain. Selain itu, bagi yang memiliki modal lebih, investasi berdampak (*impact investing*) memungkinkan kamu menanamkan uang pada proyek yang sejalan dengan nilai-nilai pribadimu sekaligus mengejar keuntungan finansial. Keuntungannya tidak dijamin dan modalmu bisa berkurang, jadi pelajari dulu proyek dan pengelolanya.
 
 ## 5. Penyelarasan dengan Elemen Lainnya
 

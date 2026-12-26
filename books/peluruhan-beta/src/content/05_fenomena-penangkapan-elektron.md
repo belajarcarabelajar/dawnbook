@@ -41,7 +41,7 @@ Mungkin kamu bertanya, *"Jika tujuannya sama-sama mengubah proton menjadi neutro
 
 Ada faktor **Energi Ambang (Threshold Energy)**:
 
-1. **Peluruhan Beta Plus ($\beta^+$):** Membutuhkan energi cadangan setidaknya $1.022 \text{ MeV}$. Jika perbedaan massa antara inti induk dan anak kurang dari ini, peluruhan $\beta^+$ **mustahil** terjadi secara spontan.
+1. **Peluruhan Beta Plus ($\beta^+$):** Membutuhkan energi cadangan setidaknya $1.022 \text{ MeV}$. Jika perbedaan massa antara atom induk dan atom anaknya kurang dari ini, peluruhan $\beta^+$ **mustahil** terjadi secara spontan.
 2. **Penangkapan Elektron (EC):** Tidak memerlukan ambang energi sebesar itu. Oleh karena itu, bagi isotop yang miskin energi tapi ingin menjadi stabil, penangkapan elektron adalah satu-satunya jalan keluar.
 
 *Catatan Fisika Nuklir: Tanpa mekanisme penangkapan elektron, sejumlah isotop radioaktif akan terperangkap dalam status tidak stabil secara permanen karena energi peluruhannya tidak mencapai ambang yang diperlukan untuk peluruhan beta plus.*

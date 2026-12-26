@@ -26,7 +26,7 @@ Jadi, logikanya justru terbalik dari yang kita duga. Banyak orang mengira mencan
 
 ### Melawan efek jangkar
 
-Kabar baiknya, jangkar bisa dilawan dengan dua kebiasaan kecil. Pertama, hasilkan angka sendiri lebih dulu. Sebelum melihat harga promosi, tentukan berapa yang kamu anggap wajar untuk barang itu, supaya angka dari luar masuk sebagai pembanding bagi angkamu. Kedua, setiap kali melihat angka, tanyakan satu kalimat, "angka ini relevan untuk keputusan saya, atau sekadar yang tampil lebih dulu?" Harga di toko lain untuk barang yang sama, harga total setelah semua cicilan per bulan dijumlahkan, dan nilai barang bagimu secara pribadi adalah pertimbangan yang relevan. Harga lama yang dicoret dan minimum payment adalah angka yang sekadar tampil lebih dulu.
+Kabar baiknya, jangkar bisa dilawan dengan dua kebiasaan kecil. Pertama, hasilkan angka sendiri lebih dulu. Sebelum melihat harga promosi, tentukan berapa yang kamu anggap wajar untuk barang itu, supaya angka dari luar masuk sebagai pembanding bagi angkamu. Kedua, setiap kali melihat angka, tanyakan satu kalimat, "angka ini relevan untuk keputusan saya, atau sekadar yang tampil lebih dulu?" Harga di toko lain untuk barang yang sama, harga total setelah semua cicilan per bulan dijumlahkan, dan nilai barang bagimu secara pribadi adalah pertimbangan yang relevan. Harga lama yang dicoret adalah angka yang sekadar tampil lebih dulu. Minimum payment wajib kamu bayar sebelum jatuh tempo supaya tidak kena denda dan catatan kreditmu tidak memburuk, tetapi jangan jadikan angka itu patokan. Bayarlah lebih besar semampumu, dan lunasi penuh kalau bisa.
 
 ## Benang Merah
 

@@ -44,14 +44,16 @@ Coba cari arti namamu sendiri, atau nama orang-orang terdekatmu. Bisa jadi ada s
 
 ### Satu Nama di Tanah Air
 
-Permendagri Nomor 73 Tahun 2022 meminta nama sekurang-kurangnya dua kata, sementara beberapa suku bangsa di Indonesia terbiasa memakai satu nama. Nama tunggal Jawa misalnya Respati, Tumpak, dan Gludug untuk laki-laki, serta Bawon, Demirah, dan Desimah untuk perempuan.
+Permendagri Nomor 73 Tahun 2022 mencantumkan syarat nama sekurang-kurangnya dua kata, sementara beberapa suku bangsa di Indonesia terbiasa memakai satu nama. Nama tunggal Jawa misalnya Respati, Tumpak, dan Gludug untuk laki-laki, serta Bawon, Demirah, dan Desimah untuk perempuan.
 
-Bagi pemiliknya, satu kata itu sudah lengkap. Nama satu kata dan nama dua kata yang diminta aturan tadi sama-sama nama yang utuh, hanya lahir dari kebiasaan yang berbeda.
+Ketika aturan itu terbit, Direktorat Jenderal Dukcapil menjelaskan bahwa syarat dua kata bersifat imbauan. Pemohon yang memilih satu kata boleh mencatatkannya, dan dokumen yang sudah terbit sebelumnya masih berlaku. Pada 2025 Dukcapil kembali menegaskan syarat minimal dua kata, jadi orang tua yang ingin memberi nama satu kata kepada bayinya sebaiknya bertanya dulu ke kantor Dukcapil setempat.
+
+Bagi pemiliknya, satu kata itu sudah lengkap. Nama satu kata dan nama dua kata yang disebut aturan tadi sama-sama nama yang utuh, hanya lahir dari kebiasaan yang berbeda.
 
 ### Gagasan Utama
 
 - Antroponimi, dari *anthrōpos* dan *onoma*, mengkaji nama diri manusia, dan istilah Inggrisnya baru tercatat pada 1955.
 - Asal nama keluarga bisa dipetakan ke dalam empat golongan (pekerjaan, julukan, tempat tinggal, dan nama ayah), sedangkan Islandia masih menurunkan nama belakang dari nama ayah, dalam sebagian kasus ibu.
-- Teknonimi memanggil orang tua lewat nama anaknya, Yohanan dan Robert masih membawa arti lamanya, dan beberapa suku bangsa di Indonesia memakai satu nama walau aturan meminta dua kata.
+- Teknonimi memanggil orang tua lewat nama anaknya, Yohanan dan Robert masih membawa arti lamanya, dan beberapa suku bangsa di Indonesia memakai satu nama. Dokumen yang terbit sebelum ada syarat dua kata masih berlaku.
 
 Lewat nama, bahasa menyapa manusia dengan ramah. Namun akar yang sama juga melekat pada kata yang jauh lebih kelam, kata tentang manusia yang menjadi santapan sesamanya.

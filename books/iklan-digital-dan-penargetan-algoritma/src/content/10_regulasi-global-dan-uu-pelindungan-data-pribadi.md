@@ -50,7 +50,7 @@ Indonesia telah resmi memiliki **Undang-Undang Nomor 27 Tahun 2022 tentang Pelin
 
 ### Kewajiban Pengendali Data (Platform Iklan/Brand)
 
-1. **Memperoleh Persetujuan Eksplisit:** Tidak boleh lagi ada kotak centang yang sudah terisi otomatis (*pre-ticked boxes*).
+1. **Memperoleh Persetujuan Eksplisit:** Persetujuan yang menjadi dasar pengolahan data harus sah secara eksplisit. Cara yang aman adalah membiarkan kotak centang kosong sampai pengguna sendiri yang mengisinya. GDPR sudah menegaskan bahwa kotak yang terisi otomatis (*pre-ticked boxes*) tidak dihitung sebagai persetujuan.
 2. **Menunjukkan Bukti Persetujuan:** Perusahaan harus bisa membuktikan bahwa pengguna memang setuju datanya diolah.
 3. **Melakukan Data Protection Impact Assessment (DPIA):** Terutama jika pengolahan data menggunakan teknologi baru (seperti AI penargetan) yang berisiko tinggi terhadap privasi.
 
@@ -74,7 +74,7 @@ Mari kita lihat bagaimana sebuah perusahaan *e-commerce* lokal harus bertindak a
 2. **Persetujuan (Consent):** Saat pengguna mendaftar, harus ada pilihan terpisah yang berbunyi "Saya setuju menerima iklan yang dipersonalisasi berdasarkan aktivitas saya". Jika pengguna menolak, TokoCepat tetap harus mengizinkan mereka berbelanja, meski tanpa iklan yang dipersonalisasi.
 3. **Keamanan Data:** Jika TokoCepat menggunakan pihak ketiga (misalnya Google Ads) untuk retargeting, mereka harus memastikan pihak ketiga tersebut juga patuh pada UU PDP melalui kontrak hukum yang kuat.
 
-**Logika Persetujuan Sederhana:** Di balik layar, pilihan iklan yang dipersonalisasi itu dalam keadaan mati sejak awal (*Privacy by Default*), sejalan dengan larangan kotak centang yang sudah terisi otomatis. Pilihan itulah yang menentukan iklan apa yang dilihat pengguna:
+**Logika Persetujuan Sederhana:** Di balik layar, pilihan iklan yang dipersonalisasi itu dalam keadaan mati sejak awal (*Privacy by Default*), sejalan dengan GDPR yang menolak kotak centang terisi otomatis. Pilihan itulah yang menentukan iklan apa yang dilihat pengguna:
 
 | Pilihan iklan yang dipersonalisasi | Iklan yang tampil | Dasar pemilihan iklan |
 | --- | --- | --- |

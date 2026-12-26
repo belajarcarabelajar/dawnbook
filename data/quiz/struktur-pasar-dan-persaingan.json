@@ -1040,7 +1040,7 @@
         ],
         "answer_index": 1,
         "explanation": "Tit-for-Tat meniru langkah lawan pada periode sebelumnya: ingkar dibalas pada giliran berikutnya, dan kerja sama yang pulih langsung dimaafkan. Balasannya setimpal, jadi tidak permanen dan tidak dilipatgandakan.",
-        "evidence_quote": "Jika pesaing kembali bekerja sama, kamu memaafkannya",
+        "evidence_quote": "Jika pesaing kembali bekerja sama, perusahaan itu memaafkannya",
         "difficulty": "sedang"
       },
       {
@@ -1379,24 +1379,24 @@
         "options": [
           "Pembeli proyektor hanya mendapat garansi bila ia menyimpan nota pembeliannya",
           "Pembeli proyektor wajib mengambil layar, meski ia sudah punya layar di rumah",
-          "Pembeli proyektor mendapat potongan bila ia memilih mengambil layar sekaligus",
+          "Pembeli proyektor ditawari layar oleh pelayan toko, dan ia boleh menolaknya",
           "Pembeli proyektor wajib melunasi pembayaran sebelum barangnya dikirim ke rumah"
         ],
         "answer_index": 1,
-        "explanation": "Cirinya adalah kewajiban membeli barang yang tidak diinginkan sebagai syarat mendapat barang utama. Potongan untuk paket masih memberi pilihan karena proyektornya tetap bisa dibeli sendiri. Syarat bayar dan garansi tidak menyangkut barang kedua.",
+        "explanation": "Cirinya adalah kewajiban membeli barang yang tidak diinginkan sebagai syarat mendapat barang utama. Tawaran yang boleh ditolak masih memberi pilihan, sebab proyektornya bisa dibeli sendiri. Syarat bayar dan garansi tidak menyangkut barang kedua.",
         "evidence_quote": "Mewajibkan konsumen membeli produk yang tidak mereka inginkan sebagai syarat untuk membeli produk utama yang dituju.",
         "difficulty": "mudah"
       },
       {
-        "question": "Pangsa lima perusahaan di sebuah pasar adalah 30%, 25%, 20%, 15%, dan 10%. Dua yang terkecil berencana bergabung. Dengan patokan umum bahwa HHI di atas 2.500 berarti sangat terkonsentrasi, apa akibat penggabungan itu?",
+        "question": "Pangsa enam perusahaan di sebuah pasar adalah 20%, 20%, 20%, 15%, 15%, dan 10%. Dua perusahaan berpangsa 15% berencana bergabung. Dengan patokan Amerika Serikat bahwa HHI di atas 1.800 berarti sangat terkonsentrasi, apa akibat penggabungan itu?",
         "options": [
-          "HHI turun dari 2.250 menjadi 1.925, sebab dua perusahaan hilang",
-          "HHI naik dari 2.250 menjadi 2.550, sehingga melewati patokan",
-          "HHI turun dari 2.250 menjadi 2.150, sebab pemainnya berkurang satu",
-          "HHI tetap 2.250, sebab jumlah seluruh pangsa tidak berubah"
+          "HHI turun dari 1.750 menjadi 1.300, sebab dua perusahaan hilang",
+          "HHI naik dari 1.750 menjadi 2.200, sehingga melewati patokan",
+          "HHI turun dari 1.750 menjadi 1.525, sebab pemainnya berkurang satu",
+          "HHI tetap 1.750, sebab jumlah seluruh pangsa tidak berubah"
         ],
         "answer_index": 1,
-        "explanation": "Mula-mula 900 + 625 + 400 + 225 + 100 = 2.250. Setelah bergabung, pangsa 25% menyumbang 625 menggantikan 225 + 100, sehingga totalnya 2.550. Perusahaan gabungan tetap harus dihitung dengan pangsa barunya.",
+        "explanation": "Mula-mula 3 × 400 + 2 × 225 + 100 = 1.750. Setelah bergabung, pangsa 30% menyumbang 900 menggantikan 225 + 225, sehingga totalnya 2.200. Perusahaan gabungan tetap harus dihitung dengan pangsa barunya.",
         "evidence_quote": "Pasar sangat terkonsentrasi (pemerintah akan sangat waspada terhadap aksi merger/akuisisi di sini).",
         "difficulty": "sulit"
       },

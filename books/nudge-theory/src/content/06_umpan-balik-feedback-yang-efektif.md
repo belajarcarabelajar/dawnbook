@@ -32,26 +32,28 @@ Umpan balik harus menyajikan petunjuk konkret yang bisa langsung dikerjakan. Mis
 
 ## 3\. Efek Cermin
 
-Bayangkan kamu sedang berusaha menurunkan berat badan.
+Bayangkan kamu ingin lebih banyak berjalan kaki.
 
-Dalam skenario pertama, kamu menimbang badan sebulan sekali di puskesmas setempat. Dalam skenario kedua, kamu menaruh cermin besar di ruang makan serta menggunakan timbangan digital yang terhubung ke ponsel untuk memantau grafik berat badan harian.
+Dalam skenario pertama, kamu hanya mengira-ngira di akhir bulan apakah kamu sudah cukup banyak berjalan. Dalam skenario kedua, kamu memakai penghitung langkah dan menetapkan target harian, sehingga jumlah langkahmu terlihat setiap kali kamu melirik layarnya.
 
-Skenario kedua tentu jauh lebih berhasil. Pantulan diri di cermin saat makan menjadi umpan balik visual instan atas pilihan menumu, sedangkan grafik harian menyajikan data perkembangan yang memotivasimu untuk tetap konsisten.
+Skenario kedua lebih mungkin berhasil. Dalam penelitian, pemakai penghitung langkah rata-rata berjalan lebih banyak, terutama kalau mereka punya target. Angka di layar bekerja seperti cermin yang langsung memantulkan apa yang baru saja kamu lakukan.
 
 ## 4\. Feedback dalam Desain Digital
 
 Dalam rekayasa perangkat lunak dan desain UI/UX, umpan balik berperan mencegah kesalahan atau meningkatkan keamanan. Salah satu contoh klasiknya adalah indikator kekuatan kata sandi (*password strength meter*).
 
-Tanpa umpan balik ini, pengguna cenderung memilih kata sandi sederhana seperti `123456`. Keberadaan indikator visual langsung mendorong mereka untuk merancang kombinasi karakter yang lebih aman.
+Tanpa umpan balik ini, pengguna cenderung memilih kata sandi sederhana seperti `123456`. Keberadaan indikator visual langsung mendorong mereka untuk merancang kata sandi yang lebih aman.
 
 ### Cara Indikator Menilai Kata Sandi
 
-Indikator sederhana bisa memberi satu poin untuk setiap syarat yang dipenuhi kata sandi:
+Indikator sederhana lebih dulu mencocokkan kata sandi dengan daftar kata sandi umum, yaitu kata sandi yang sering dipakai orang atau pernah bocor, tanpa membedakan huruf besar dan kecil. Kalau kata sandinya ada di daftar itu, poinnya 0. Kalau tidak ada, indikator memberi satu poin untuk setiap batas panjang yang dicapai:
 
-1. Panjangnya lebih dari 8 karakter.
-2. Memuat huruf besar.
-3. Memuat angka.
-4. Memuat simbol (karakter selain huruf dan angka).
+1. Minimal 8 karakter.
+2. Minimal 12 karakter.
+3. Minimal 15 karakter.
+4. Minimal 20 karakter.
+
+Huruf besar, angka, dan simbol tidak menambah poin, karena banyak orang memenuhinya dengan pola yang mudah ditebak seperti `Password1`.
 
 Setiap kali pengguna mengetik satu karakter, total poinnya (0 sampai 4) langsung diterjemahkan menjadi label dan warna:
 
@@ -63,9 +65,9 @@ Setiap kali pengguna mengetik satu karakter, total poinnya (0 sampai 4) langsung
 | 3 | Kuat | Hijau muda |
 | 4 | Sangat Kuat | Hijau |
 
-Sebagai *nudge*, pesan petunjuk ikut muncul. Jika poinnya kurang dari 3, pengguna melihat "Tips: Tambahkan simbol atau angka agar lebih aman." Jika 3 atau lebih, muncul "Kerja bagus! Kata sandi kamu sulit ditebak."
+Sebagai *nudge*, pesan petunjuk ikut muncul. Jika poinnya kurang dari 3, pengguna melihat "Tips: Gabungkan beberapa kata acak agar kata sandimu lebih panjang." Jika 3 atau lebih, muncul "Kerja bagus! Kata sandi kamu panjang dan tidak umum."
 
-Kata sandi `123456`, misalnya, hanya mendapat 1 poin (dari angka), sehingga pengguna langsung melihat label "Lemah" berwarna jingga beserta petunjuk untuk memperbaikinya.
+Kata sandi `123456` dan `Password1`, misalnya, sama-sama ada di daftar kata sandi umum sehingga mendapat 0 poin. Pengguna langsung melihat label "Sangat Lemah" berwarna merah beserta petunjuk untuk memperbaikinya.
 
 ## 5\. Penerapan di Dunia Nyata
 

@@ -107,7 +107,7 @@ int main() {
     const char *pesan = "Memanggil kernel secara langsung!\n";
     // SYS_write adalah ID untuk system call write (ID 1 pada x86_64)
     // 1 adalah file descriptor untuk stdout
-    syscall(SYS_write, 1, pesan, 35);
+    syscall(SYS_write, 1, pesan, 34);
     return 0;
 }
 ```

@@ -18,14 +18,14 @@ Peringatan dini berada di tahap prabencana. Pasal 44 menyebutnya bersama kesiaps
 
 **Undang-Undang Nomor 31 Tahun 2009 tentang Meteorologi, Klimatologi, dan Geofisika** memberi mandat eksklusif kepada Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) untuk observasi, pengolahan, dan diseminasi informasi meteorologi, klimatologi, dan geofisika, termasuk peringatan dini cuaca ekstrem, gempa bumi, dan tsunami.
 
-**Peraturan Presiden Nomor 8 Tahun 2008 tentang Badan Nasional Penanggulangan Bencana (BNPB)** membentuk BNPB sebagai koordinator operasional penanggulangan bencana, sementara BPBD di tingkat provinsi dan kabupaten/kota menjadi ujung pelaksana di daerah.
+**Peraturan Presiden Nomor 1 Tahun 2019 tentang Badan Nasional Penanggulangan Bencana (BNPB)**, yang diubah dengan Peraturan Presiden Nomor 29 Tahun 2021, mengatur BNPB sebagai koordinator operasional penanggulangan bencana. Peraturan ini menggantikan Peraturan Presiden Nomor 8 Tahun 2008, yang mengatur BNPB pada masa awalnya. Sementara itu, BPBD di tingkat provinsi dan kabupaten/kota menjadi ujung pelaksana di daerah.
 
 #### Tabel Peran Lembaga Kunci
 
 | Lembaga | Mandat Hukum | Peran dalam EWS | Output |
 | --- | --- | --- | --- |
 | BMKG | UU 31/2009 | Pemantauan, analisis, dan penerbitan peringatan dini geofisika dan hidrometeorologi | Info gempa, tsunami, cuaca ekstrem |
-| BNPB | Perpres 8/2008 | Koordinasi nasional, pusat pengendalian operasi, dan diseminasi ke daerah | Perintah siaga dan mobilisasi |
+| BNPB | Perpres 1/2019 | Koordinasi nasional, pusat pengendalian operasi, dan diseminasi ke daerah | Perintah siaga dan mobilisasi |
 | BPBD | UU 24/2007 Pasal 18 | Pelaksana EWS di daerah, pengelolaan sirene lokal dan jalur evakuasi | Aksi evakuasi komunitas |
 | PVMBG | Kepmen ESDM | Pengamatan gunung api dan gerakan tanah | Level aktivitas gunung api |
 | Basarnas, TNI, Polri | UU terkait | Pencarian, pertolongan, dan pengamanan saat peringatan | Respons cepat |

@@ -1238,8 +1238,8 @@
           "Persetujuan iklan perlu digabung dengan syarat umum"
         ],
         "answer_index": 0,
-        "explanation": "Persetujuan harus eksplisit, jadi kotak yang sudah terisi otomatis tidak boleh dipakai. Iklan yang dipersonalisasi sendiri tetap boleh, asalkan pengguna yang menyalakan pilihannya.",
-        "evidence_quote": "Tidak boleh lagi ada kotak centang yang sudah terisi otomatis (*pre-ticked boxes*).",
+        "explanation": "Persetujuan harus sah secara eksplisit, sedangkan centang yang terisi otomatis muncul tanpa tindakan pengguna. GDPR tidak menghitungnya sebagai persetujuan, dan cara yang aman adalah membiarkan kotaknya kosong. Iklan yang dipersonalisasi sendiri tetap boleh, asalkan pengguna yang menyalakan pilihannya.",
+        "evidence_quote": "GDPR sudah menegaskan bahwa kotak yang terisi otomatis (*pre-ticked boxes*) tidak dihitung sebagai persetujuan.",
         "difficulty": "sedang"
       },
       {

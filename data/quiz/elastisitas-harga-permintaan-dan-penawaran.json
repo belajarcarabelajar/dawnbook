@@ -71,12 +71,12 @@
         "question": "Pemerintah menimbang cukai untuk dua barang: satu punya banyak pengganti, satu lagi bersifat adiktif. Mana yang lebih menjanjikan bagi penerimaan negara?",
         "options": [
           "Barang adiktif, karena pembelinya cepat berhenti saat harganya naik",
-          "Barang adiktif, karena pembeliannya bertahan meski harganya naik",
+          "Barang adiktif, karena pembeliannya turun sedikit saat harganya naik",
           "Barang yang banyak penggantinya, karena pembelinya bisa memilih harga",
           "Barang yang banyak penggantinya, karena penjualannya cepat bereaksi"
         ],
         "answer_index": 1,
-        "explanation": "Cukai menghasilkan penerimaan selama barangnya tetap dibeli. Permintaan barang adiktif seperti rokok bersifat inelastis, sehingga penjualannya tidak banyak menyusut. Pada barang yang banyak penggantinya, pembeli mudah pindah ke barang lain.",
+        "explanation": "Cukai menghasilkan penerimaan selama barangnya tetap dibeli. Permintaan barang adiktif seperti rokok bersifat inelastis, sehingga penjualannya turun lebih sedikit daripada kenaikan harganya. Pada barang yang banyak penggantinya, pembeli mudah pindah ke barang lain.",
         "evidence_quote": "Meskipun harga naik karena pajak, orang masih akan membelinya, sehingga pendapatan negara dari pajak meningkat",
         "difficulty": "sedang"
       },
@@ -1435,7 +1435,7 @@
           "Utara mendekati tujuan mengubah perilaku, Selatan mendekati tujuan mengisi kas"
         ],
         "answer_index": 3,
-        "explanation": "Permintaan di Utara elastis, jadi perilaku berubah, tetapi barang yang terkena pajak menyusut. Permintaan di Selatan inelastis, jadi pajak tetap masuk sementara kebiasaannya bertahan. Kedua tujuan itu membutuhkan jenis permintaan yang berlawanan.",
+        "explanation": "Permintaan di Utara elastis, jadi perilaku berubah, tetapi barang yang terkena pajak menyusut. Permintaan di Selatan inelastis, jadi pajak tetap masuk sementara kebiasaannya bertahan. Kedua tujuan itu paling mudah dicapai pada jenis permintaan yang berlawanan.",
         "evidence_quote": "mereka mencari barang dengan permintaan yang **inelastis**",
         "difficulty": "sedang"
       },

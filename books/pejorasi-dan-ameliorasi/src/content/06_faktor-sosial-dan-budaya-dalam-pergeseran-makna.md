@@ -69,9 +69,11 @@ Bandingkan dampak psikologis dan sosial dari dua rumusan pengumuman internal per
 * **Pendekatan Kasar (Pejoratif):**  
   *"Perusahaan memutuskan untuk memecat sejumlah pembantu operasional gudang."*  
   Diksi *memecat* dan *pembantu* memicu stigma negatif serta menurunkan moral kerja.
-* **Pendekatan Santun (Eufemistis):**  
-  *"Perusahaan melakukan penyesuaian alokasi terhadap staf pendukung operasional gudang."*  
-  Diksi *penyesuaian alokasi* dan *staf pendukung* menyampaikan informasi manajerial secara lebih halus tanpa merendahkan martabat personel terkait.
+* **Pendekatan Santun dan Jelas:**  
+  *"Dengan berat hati, perusahaan mengakhiri hubungan kerja dengan sejumlah staf pendukung operasional gudang."*  
+  Diksi *staf pendukung* menjaga martabat personel terkait, sedangkan *mengakhiri hubungan kerja* menyebut kejadiannya dengan terang.
+
+Kehalusan ada batasnya. Bila pengumuman itu hanya berbunyi *"penyesuaian alokasi staf"*, karyawan bisa tidak menyadari bahwa ada yang kehilangan pekerjaan.
 
 #### Model Relasi Faktor dalam Pergeseran Makna
 

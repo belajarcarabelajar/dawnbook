@@ -48,7 +48,7 @@ Bayangkan dua maskapai penerbangan, *Lestari Air* dan *Mega Flight*, yang melaya
 | **Lestari Air (Tinggi)** | (10, 10) | (2, 15) |
 | **Lestari Air (Rendah)** | (15, 2) | **(5, 5)** |
 
-*Hasilnya?* Keduanya cenderung memilih harga rendah (**Ekuilibrium Nash**) untuk melindungi diri agar tidak "dihancurkan" oleh lawan, meskipun jika mereka bekerja sama, mereka bisa mendapatkan hasil yang lebih baik.
+*Hasilnya?* Keduanya cenderung memilih harga rendah (**Ekuilibrium Nash**) untuk melindungi diri agar tidak "dihancurkan" oleh lawan, meskipun jika mereka bekerja sama, mereka bisa mendapatkan hasil yang lebih baik. Kerja sama itu berarti sepakat menjaga harga tinggi, dan di Indonesia perjanjian harga dengan pesaing dilarang oleh Undang-Undang Nomor 5 Tahun 1999.
 
 *Pernahkah kamu melihat iklan "Kami memberikan jaminan harga termurah, jika ada yang lebih murah kami ganti selisihnya"? Secara strategis, janji ke konsumen itu juga mengirim sinyal kepada pesaing, "Jangan coba-coba turunkan harga, karena saya pasti akan mengikutinya dan kita berdua akan rugi."*
 

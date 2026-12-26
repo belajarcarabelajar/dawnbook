@@ -136,7 +136,9 @@ pub mod api {
     }
 }
 
+#[cfg(test)]
 mod tests {
+    #[test]
     fn test_koneksi() {
         // Menggunakan Relative Path 'super' karena test module 
         // biasanya berada di bawah module yang di-test

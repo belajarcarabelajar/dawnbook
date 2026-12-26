@@ -2,7 +2,7 @@
 
 Ketika seseorang bergerak di dalam air kolam renang, tubuh merasakan resistansi fluida yang menahan laju pergerakan. Di dalam dinamika penerbangan, fenomena serupa terjadi ketika pesawat udara bergerak membelah massa udara. Gaya perlawanan fluida terhadap pergerakan benda ini didefinisikan sebagai **Gaya Hambat** (*Drag*).
 
-Gaya hambat merupakan komponen gaya aerodinamika total yang bekerja sejajar dan berlawanan arah dengan arah vektor kecepatan relatif aliran udara (*relative wind*). Jika gaya angkat (*lift*) berfungsi menopang bobot wahana di udara, maka gaya hambat adalah konsekuensi aerodinamika yang harus diatasi oleh gaya dorong (*thrust*) melalui konsumsi energi atau bahan bakar.
+Gaya hambat merupakan komponen gaya aerodinamika total yang bekerja searah dengan aliran udara relatif (*relative wind*), sehingga melawan arah gerak pesawat. Jika gaya angkat (*lift*) berfungsi menopang bobot wahana di udara, maka gaya hambat adalah konsekuensi aerodinamika yang harus diatasi oleh gaya dorong (*thrust*) melalui konsumsi energi atau bahan bakar.
 
 ### 1. Persamaan Dasar Gaya Hambat
 

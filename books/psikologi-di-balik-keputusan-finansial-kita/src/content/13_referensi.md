@@ -1,6 +1,6 @@
 ## Referensi
 
-Seluruh gagasan, eksperimen, dan angka dalam buku ini bersandar pada sumber di bawah. Setiap entri disertai tautan langsung, biasanya berupa penanda DOI yang membawa kamu ke halaman resmi penerbitnya, jadi kamu bisa memeriksa ulang setiap klaim sendiri. Sebagian besar adalah artikel ilmiah yang telah melewati proses peer-review; dua sisanya adalah buku yang menjadi pintu masuk populer bagi bidang ini. Kalau kamu baru mulai menelusuri, bacaan awal yang paling sering dikutip adalah Kahneman dan Tversky (1979) tentang teori prospek serta Thaler (1999) tentang akuntansi mental.
+Seluruh gagasan, eksperimen, dan angka dalam buku ini bersandar pada sumber di bawah. Setiap entri disertai tautan langsung, biasanya berupa penanda DOI yang membawa kamu ke halaman resmi penerbitnya, jadi kamu bisa memeriksa ulang setiap klaim sendiri. Sebagian besar adalah artikel ilmiah yang telah melewati proses peer-review; sisanya dua buku yang menjadi pintu masuk populer bagi bidang ini dan dua peraturan pajak yang disinggung di bab tujuh. Kalau kamu baru mulai menelusuri, bacaan awal yang paling sering dikutip adalah Kahneman dan Tversky (1979) tentang teori prospek serta Thaler (1999) tentang akuntansi mental.
 
 ### Artikel Ilmiah
 
@@ -35,6 +35,11 @@ Seluruh gagasan, eksperimen, dan angka dalam buku ini bersandar pada sumber di b
 
 - Kahneman, D. (2011). Thinking, Fast and Slow. New York: Farrar, Straus and Giroux. [https://us.macmillan.com/books/9780374533557/thinkingfastandslow](https://us.macmillan.com/books/9780374533557/thinkingfastandslow)
 - Thaler, R. H., & Sunstein, C. R. (2008). Nudge: Improving Decisions About Health, Wealth, and Happiness. New Haven: Yale University Press. [https://yalebooks.co.uk/book/9780300146813/nudge/](https://yalebooks.co.uk/book/9780300146813/nudge/)
+
+### Peraturan
+
+- Pemerintah Republik Indonesia. (1994). Peraturan Pemerintah Nomor 41 Tahun 1994 tentang Pajak Penghasilan atas Penghasilan dari Transaksi Penjualan Saham di Bursa Efek. [https://peraturan.go.id/files/pp0411994.pdf](https://peraturan.go.id/files/pp0411994.pdf)
+- Pemerintah Republik Indonesia. (1997). Peraturan Pemerintah Nomor 14 Tahun 1997 tentang Perubahan atas Peraturan Pemerintah Nomor 41 Tahun 1994. [https://peraturan.bpk.go.id/Download/45728/PP%20No.%2014%20Th%201997.pdf](https://peraturan.bpk.go.id/Download/45728/PP%20No.%2014%20Th%201997.pdf)
 
 ### Catatan Integritas Riset
 

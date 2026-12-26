@@ -53,10 +53,23 @@ Panduan kencan aman dari RAINN bisa kamu sesuaikan menjadi beberapa kebiasaan se
 
 Kalau ada yang membuatmu tidak nyaman, panduan itu menyarankan agar kamu mendengarkan firasatmu, lalu berhenti berkomunikasi, memblokir orangnya, dan melaporkan perilaku yang mengganggu. Panduan itu juga menegaskan bahwa kamu tidak berutang waktu atau sopan santun kepada siapa pun saat keamanan atau kenyamananmu terancam. Buku ini berpandangan bahwa orang yang tulus semestinya mau menunggu sampai kamu siap. Kalau kamu belum dewasa, jangan bertemu kenalan daring tanpa ditemani orang tua atau orang dewasa yang kamu percaya.
 
+### Kalau Kamu Telanjur Mengirim Uang atau Diancam
+
+Kalau kamu sudah mengirim uang, atau ada yang mengancam akan menyebarkan fotomu, kesalahannya ada pada pelaku. Rasa takut dan malu itu wajar, dan kamu tidak perlu menanggungnya sendirian. Lakukan satu per satu. Kalau kamu sedang dalam bahaya, telepon polisi di 110 sekarang juga. Kalau uangmu baru saja terkirim, hubungi bank atau dompet digitalmu lebih dulu, karena makin cepat dilaporkan, makin besar peluang uangnya bisa diselamatkan.
+
+1. **Jangan kirim apa-apa lagi.** Berhentilah mengirim uang dan foto. Membayar belum tentu menghentikan ancaman, dan permintaan berikutnya sering menyusul.
+2. **Simpan buktinya, lalu blokir.** Ambil tangkapan layar obrolan, nama akun, nomor rekening, dan bukti transfer. Laporkan juga akun pelaku lewat fitur lapor di aplikasinya. Jangan hapus obrolan atau akunmu.
+3. **Ceritakan hari ini juga** kepada orang tua, guru, atau orang dewasa lain yang kamu percaya, dan minta ditemani mengurus langkah selanjutnya.
+4. **Kalau uang sudah terkirim,** segera hubungi bank atau dompet digital yang kamu pakai, lalu buat laporan di iasc.ojk.go.id. Itu situs Indonesia Anti-Scam Centre (IASC), pusat penanganan penipuan yang dibentuk Otoritas Jasa Keuangan (OJK) bersama lembaga lain. Formulirnya meminta kartu identitas, jadi kalau umurmu belum 18 tahun, mintalah orang tua atau wali yang mengurusnya bersamamu. Buat juga laporan di kantor polisi terdekat.
+5. **Kalau kamu diancam atau dipaksa,** hubungi SAPA 129, layanan Kementerian Pemberdayaan Perempuan dan Perlindungan Anak untuk perempuan dan anak, termasuk anak laki-laki, lewat telepon 129 atau WhatsApp 08111-129-129. Siapa pun kamu, pemerasan juga bisa dilaporkan ke kantor polisi terdekat.
+
+Kalau semua ini terasa terlalu berat sampai kamu terpikir menyakiti diri sendiri, jangan sendirian. Ceritakan sekarang juga kepada orang di dekatmu, atau hubungi Healing119.id, layanan krisis Kementerian Kesehatan, lewat telepon 119 ekstensi 8. Dalam keadaan darurat, segera datangi IGD rumah sakit terdekat.
+
 ### Inti Pembahasan
 
 - Model Whitty menggambarkan tiga tahap awal penipuan asmara daring, mulai dari motivasi mencari pasangan ideal dan profil yang tampak ideal sampai *grooming* lewat obrolan pagi dan malam yang membuat hubungan sulit ditinggalkan.
 - Dalam survei McAfee, hanya 24% yang yakin bisa mengenali pesan tulisan AI, jadi kata-kata manis perlu dibaca bersama tindakan.
 - Kenalan daring tidak perlu dicurigai semuanya. Cukup atur kecepatan percayamu.
+- Kalau telanjur tertipu atau diancam, berhenti mengirim, simpan bukti, ceritakan kepada orang dewasa yang kamu percaya, lalu laporkan. Kamu tidak salah.
 
 Setelah melihat dengan jernih, kadang kamu sampai pada keputusan untuk tidak melanjutkan, entah karena ada yang janggal atau sekadar karena perasaanmu tidak sama. Lalu kenapa mengatakan tidak terasa begitu berat?

@@ -18,7 +18,7 @@ Hasilnya sejalan dengan bab-bab sebelumnya. Setelah dua belas bulan, saldo tabun
 
 > Alat ini tua umurnya. Dalam mitologi Yunani, Odysseus memerintahkan anak buahnya untuk mengikat tubuhnya ke tiang kapal sebelum kapal melewati laut tempat suara siren memanggil, dan menutup telinga mereka agar tidak mendengar nyanyian siren. Ia memasang ikatan saat kepalanya masih jernih, jauh sebelum siren bernyanyi.
 
-Cara modernnya ada di mana-mana, mulai dari deposito yang tidak bisa dicairkan sebelum jatuh tempo, transfer otomatis yang berjalan sehari setelah gajian, aplikasi investasi tanpa tombol tarik cepat, sampai sekadar rekening tabungan di bank berbeda tanpa kartu di dompet. Semuanya memasang jarak antara dirimu dan godaanmu, dan jarak itu dipasang oleh dirimu yang sedang jernih.
+Cara modernnya ada di mana-mana, mulai dari deposito yang tidak bisa dicairkan sebelum jatuh tempo, transfer otomatis yang berjalan sehari setelah gajian, aplikasi investasi berizin tanpa tombol tarik cepat, sampai sekadar rekening tabungan di bank berbeda tanpa kartu di dompet. Semuanya memasang jarak antara dirimu dan godaanmu, dan jarak itu dipasang oleh dirimu yang sedang jernih. Khusus aplikasi investasi, periksa dulu izinnya lewat Kontak OJK 157 dan baca aturan pencairannya. Dana yang tidak bisa ditarik juga bisa menjadi tanda penipuan investasi.
 
 ### Tiga prinsip merancang pertahananmu
 

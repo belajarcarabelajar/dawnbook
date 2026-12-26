@@ -10,11 +10,13 @@ Kanalis semisirkularis terdiri atas tiga saluran berbentuk setengah lingkaran ya
 
 Ketiga saluran tersebut adalah:
 
-1. **Kanalis Anterior (Superior):** Mendeteksi gerakan seperti mengangguk ("Ya").
-2. **Kanalis Posterior:** Mendeteksi gerakan memiringkan kepala ke arah bahu.
+1. **Kanalis Anterior (Superior):** Paling peka saat kepala bergerak menunduk, seperti pada awal anggukan ("Ya").
+2. **Kanalis Posterior:** Paling peka saat kepala bergerak mendongak.
 3. **Kanalis Horizontal (Lateral):** Mendeteksi gerakan menggelengkan kepala ("Tidak").
 
-> **Analogi:** Bayangkan terdapat tiga buah *hula hoop* kecil yang diletakkan di dalam kepala. Satu berdiri tegak menghadap depan, satu berdiri tegak menghadap samping, dan satu lagi tidur mendatar. Ke mana pun kepala berputar, setidaknya satu dari lingkaran ini akan merasakan gerakannya.
+Saat kepala dimiringkan ke arah bahu, kanalis anterior dan posterior di sisi bahu itu aktif bersama.
+
+> **Analogi:** Bayangkan terdapat tiga buah *hula hoop* kecil yang diletakkan di dalam kepala. Dua berdiri tegak menghadap serong ke arah yang berbeda, dan satu lagi tidur mendatar. Ke mana pun kepala berputar, setidaknya satu dari lingkaran ini akan merasakan gerakannya.
 
 ### 2. Ampula dan Kupula
 
