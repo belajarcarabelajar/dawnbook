@@ -78,17 +78,19 @@ Permukaan ekor horizontal dirancang menghasilkan **gaya dorong ke bawah (*tail d
 
 <div>
 $$
-M_{\text{CG}} = L \cdot (x_{\text{cg}} - x_{\text{ac}}) + M_{\text{ac}} + L_{\text{tail}} \cdot l_t = 0
+M_{\text{CG}} = L \cdot (x_{\text{cg}} - x_{\text{ac}}) + M_{\text{ac}} - L_{\text{tail}} \cdot l_t = 0
 $$
 </div>
 
-Keterangan variabel:
+Keterangan variabel, dengan momen yang menaikkan hidung bernilai positif:
 
 - $L$: Gaya angkat utama sayap
-- $(x_{\text{cg}} - x_{\text{ac}})$: Jarak posisi antara $\text{CG}$ dan $\text{AC}$
+- $(x_{\text{cg}} - x_{\text{ac}})$: Jarak posisi antara $\text{CG}$ dan $\text{AC}$, bernilai negatif saat $\text{CG}$ berada di depan $\text{AC}$
 - $M_{\text{ac}}$: Momen aerodinamika pada pusat aerodinamika sayap
-- $L_{\text{tail}}$: Gaya aerodinamika yang dihasilkan penyeimbang ekor
+- $L_{\text{tail}}$: Gaya aerodinamika yang dihasilkan penyeimbang ekor, bernilai negatif saat mengarah ke bawah
 - $l_t$: Lengan momen jarak horizontal dari $\text{CG}$ ke titik tangkap ekor
+
+Dua suku pertama bernilai negatif karena membuat hidung menunduk. Gaya ekor yang juga negatif menjadi suku positif setelah dikurangkan, sehingga ketiganya dapat berjumlah nol.
 
 ### 5. Distribusi Beban dan Manuver
 

@@ -74,9 +74,11 @@ Mari kita lihat bagaimana prinsip ini diterapkan dalam berbagai skenario kehidup
 
 | Skenario | Kesenangan Instan (Limbik) | Kepuasan Tertunda (PFC) | Hasil Jangka Panjang |
 | --- | --- | --- | --- |
-| **Keuangan** | Belanja barang mewah saat diskon. | Menabung & investasi saham/reksadana. | Kebebasan finansial & ketenangan di hari tua. |
+| **Keuangan** | Belanja barang mewah saat diskon. | Menabung & investasi saham/reksadana. | Peluang kebebasan finansial & ketenangan di hari tua. |
 | **Kesehatan** | Tidur larut malam menonton serial. | Tidur tepat waktu & bangun pagi untuk olahraga. | Energi tinggi, fokus tajam, dan umur panjang. |
 | **Karier/Studi** | Menunda tugas dengan *scrolling* TikTok. | Mengerjakan tugas tersulit di pagi hari. | Reputasi profesional & penguasaan *skill* baru. |
+
+Pada baris keuangan, menunggu lebih lama tidak menjamin untung. Nilai saham dan reksa dana bisa naik dan bisa turun, jadi pelajari risikonya sebelum menaruh uang di sana.
 
 ## Hadiah Kecil di Tengah Jalan
 

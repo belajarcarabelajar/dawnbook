@@ -113,14 +113,18 @@ Dalam pengembangan game, kerapian organisasi kode menjadi penting. Lihat bagaima
 
 ```text
 src/
+├── engine.rs            # Mendaftarkan graphics, physics, dan input
 ├── engine/
+│   ├── graphics.rs      # Mendaftarkan renderer, shader, dan texture
 │   ├── graphics/
 │   │   ├── renderer.rs
 │   │   ├── shader.rs
 │   │   └── texture.rs
+│   ├── physics.rs
 │   ├── physics/
 │   │   ├── collision.rs
 │   │   └── gravity.rs
+│   ├── input.rs
 │   └── input/
 │       ├── keyboard.rs
 │       └── mouse.rs

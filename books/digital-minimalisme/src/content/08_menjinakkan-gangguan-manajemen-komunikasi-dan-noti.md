@@ -26,11 +26,11 @@ Langkah pertama digital minimalisme adalah mengatur jalur masuk informasi.
 
 #### A. Prinsip "Mute by Default"
 
-Aplikasi baru tidak boleh memiliki hak istimewa mengganggumu secara otomatis. Sebagai aturan awal, bisukan total segala pembaruan yang digerakkan oleh sistem, seperti pemberitahuan *game*, promo toko *online*, dan jumlah *like* media sosial. Berikan pengecualian nada dering atau getaran khusus hanya untuk interaksi langsung, misalnya panggilan telepon dari keluarga atau atasan.
+Aplikasi baru tidak boleh memiliki hak istimewa mengganggumu secara otomatis. Sebagai aturan awal, bisukan total segala pembaruan yang digerakkan oleh sistem, seperti pemberitahuan *game*, promo toko *online*, dan jumlah *like* media sosial. Berikan pengecualian nada dering atau getaran khusus untuk interaksi langsung, misalnya panggilan telepon dari keluarga atau atasan. Biarkan juga peringatan bencana, peringatan dari bank, dan pengingat obat berbunyi.
 
 #### B. Mengatur "Do Not Disturb" Secara Agresif
 
-Manfaatkan fitur *Do Not Disturb* (DND) atau *Focus Mode* di ponsel. Atur jadwal diam secara otomatis, misalnya dari pukul 21.00 hingga 08.00. Agar tidak melewatkan kabar darurat, masukkan kontak orang tua atau pasangan ke daftar pengecualian sehingga mereka tetap bisa menghubungimu.
+Manfaatkan fitur *Do Not Disturb* (DND) atau *Focus Mode* di ponsel. Atur jadwal diam secara otomatis, misalnya dari pukul 21.00 hingga 08.00. Agar tidak melewatkan kabar darurat, masukkan kontak orang tua atau pasangan ke daftar pengecualian sehingga mereka tetap bisa menghubungimu. Izinkan pula aplikasi peringatan bencana dan pengingat obat menembus jadwal diam ini.
 
 ### 3\. Manajemen Pesan Instan dan Email
 
@@ -64,8 +64,8 @@ Bagi kamu yang ingin melangkah lebih jauh, penyaringan notifikasi bisa diotomati
 
 | Mode kerja fokus | Pengirim | Yang terjadi pada notifikasi |
 | --- | --- | --- |
-| Aktif | Kontak penting (VIP) | Tetap muncul, lengkap dengan nada khusus tanda urusan mendesak |
-| Aktif | Selain kontak penting | Dibisukan, lalu dikumpulkan dalam ringkasan untuk dibaca nanti |
+| Aktif | Kontak penting (VIP), peringatan bencana, dan pengingat obat | Tetap muncul, lengkap dengan nada khusus tanda urusan mendesak |
+| Aktif | Selain itu | Dibisukan, lalu dikumpulkan dalam ringkasan untuk dibaca nanti |
 | Tidak aktif | Siapa saja | Semua notifikasi masuk seperti biasa |
 
 ### Tugas Refleksi

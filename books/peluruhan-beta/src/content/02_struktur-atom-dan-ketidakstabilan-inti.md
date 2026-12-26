@@ -55,7 +55,7 @@ Kita dapat menyatakan kondisi ini dengan persamaan sederhana. Misalkan sebuah in
 
 Ketidakstabilan terjadi jika $\frac{A - Z}{Z} \neq \text{Rasio Stabil}$
 
-Untuk isotop berat, energi ikat rata-rata per nukleon ($\text{BE}/A$) juga memainkan peran. Jika perubahan melalui peluruhan beta menghasilkan inti baru dengan energi ikat yang lebih tinggi (lebih stabil), maka proses tersebut secara termodinamika akan terjadi secara spontan.
+Untuk isotop berat, energi ikat rata-rata per nukleon ($\text{BE}/A$) juga memainkan peran. Di antara inti yang nomor massanya sama, energi ikat yang jauh lebih tinggi menandakan inti yang lebih stabil. Peluruhan beta sendiri dapat terjadi secara spontan jika massa total sesudah peluruhan lebih kecil daripada massa sebelumnya. Selisih massa itu dilepas sebagai energi.
 
 ### 5. Karbon-14 dalam Arkeologi
 

@@ -975,7 +975,7 @@
         ],
         "answer_index": 3,
         "explanation": "Pengecualian dering atau getar disediakan untuk interaksi langsung dengan orang. Tanda suka dikirim oleh sistem, meski nama yang tertera adalah kakakmu sendiri. Jadi, hubungan keluarga saja belum cukup untuk membuat sebuah notifikasi lolos.",
-        "evidence_quote": "Berikan pengecualian nada dering atau getaran khusus hanya untuk interaksi langsung",
+        "evidence_quote": "Berikan pengecualian nada dering atau getaran khusus untuk interaksi langsung",
         "difficulty": "sedang"
       },
       {

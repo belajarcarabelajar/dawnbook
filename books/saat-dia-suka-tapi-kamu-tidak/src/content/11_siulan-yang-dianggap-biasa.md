@@ -59,7 +59,7 @@ Tidak ada satu reaksi yang paling benar. Apa pun yang kamu lakukan saat itu, kes
 - **Utamakan keselamatanmu.** Kamu tidak wajib menegur. Menjauh sama sahnya dengan bersuara.
 - **Pahami temuan tentang cara aktif.** Jika situasinya aman dan kamu mau, menegur adalah contoh cara aktif dalam studi tadi. Ingat, studi itu hanya menunjukkan kaitan tanpa menjamin hasil, dan menegur tidak selalu aman.
 - **Ceritakan kepada orang yang kamu percaya.** Teman, orang tua, atau orang dewasa lain bisa menemanimu supaya kamu tidak menanggungnya sendirian.
-- **Kenali jalur pengaduan.** Untuk pelecehan nonfisik, UU TPKS mensyaratkan pengaduan, kecuali korbannya anak atau penyandang disabilitas.
+- **Kenali jalur pengaduan.** Untuk pelecehan nonfisik, UU TPKS mensyaratkan pengaduan, kecuali korbannya anak atau penyandang disabilitas. Kamu bisa melapor ke kantor polisi, ditemani orang dewasa yang kamu percaya. Perempuan dan anak juga bisa menghubungi SAPA 129, layanan Kementerian Pemberdayaan Perempuan dan Perlindungan Anak, lewat telepon 129 atau WhatsApp 08111-129-129. Kalau kamu sedang dalam bahaya, telepon polisi di 110.
 
 Kalau kamu melihat teman mengalaminya, jangan ikut bilang itu hanya bercanda. Tanyakan apakah ia baik-baik saja.
 

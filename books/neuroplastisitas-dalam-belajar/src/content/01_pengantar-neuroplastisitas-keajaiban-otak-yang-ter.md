@@ -70,7 +70,7 @@ Artinya, perubahan struktur otak ($\Delta$) adalah fungsi ($f$) dari seberapa be
 
 Di luar laboratorium, neuroplastisitas memiliki dampak nyata dalam kehidupan manusia, misalnya pada tiga kelompok berikut.
 
-- **Pemulihan Stroke**: Dulu, penderita stroke yang lumpuh dianggap tidak akan bisa sembuh. Sekarang, dengan terapi fisik yang intensif, pasien dapat "mengajar" bagian otak yang sehat untuk mengambil alih fungsi bagian yang rusak, sehingga mereka bisa berjalan atau berbicara kembali.
+- **Pemulihan Stroke**: Dulu, penderita stroke yang lumpuh dianggap tidak akan bisa sembuh. Sekarang, dengan terapi yang intensif, sebagian pasien dapat "mengajar" bagian otak yang sehat untuk mengambil alih fungsi bagian yang rusak, sehingga mereka bisa berjalan atau berbicara kembali. Hasilnya berbeda pada tiap orang, dan sebagian masih hidup dengan keterbatasan. Latihannya dipandu dokter dan terapis.
 - **Belajar Bahasa Saat Dewasa**: Penelitian menemukan penebalan pada *Cerebral Cortex* orang dewasa yang belajar bahasa baru, petunjuk bahwa "plastisitas" masih bekerja.
 - **Musisi Profesional**: Pemindaian otak pada pemain biola menunjukkan bahwa area korteks somatosensorik yang mewakili jari tangan kiri mereka lebih besar dibandingkan orang yang bukan musisi.
 

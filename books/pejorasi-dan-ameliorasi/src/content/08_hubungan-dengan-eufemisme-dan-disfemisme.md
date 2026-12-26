@@ -13,7 +13,7 @@ Sebelum membandingkan kedua pasangan konsep tersebut, penting untuk memahami bat
 Eufemisme adalah pemanfaatan kata atau ungkapan yang lebih halus, sopan, atau berkonotasi netral guna menggantikan bentuk leksikal yang dirasa kasar, menyinggung, tabu, atau menimbulkan ketidaknyamanan psikologis.
 
 - **Tujuan Pemanfaatan:** Menjaga keharmonisan sosial, menghormati mitra tutur, serta meredam ketegangan emosional akibat topik pembicaraan yang sensitif.
-- **Contoh Kasus:** Pemakaian kata *dirumahkan* untuk menghaluskan istilah *dipecat*.
+- **Contoh Kasus:** Pemakaian kata *dirumahkan* untuk menghaluskan istilah *dipecat*. Arti keduanya berbeda, karena orang yang benar-benar dirumahkan masih berstatus karyawan.
 
 #### Disfemisme
 

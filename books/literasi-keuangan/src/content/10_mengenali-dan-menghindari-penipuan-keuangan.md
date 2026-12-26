@@ -70,17 +70,19 @@ Kamu memegang kendali atas data pribadimu. Lakukan kebiasaan ini untuk menutup c
 Kalau kamu sadar sudah tertipu, jangan panik. Semakin cepat kamu bertindak, semakin besar peluang memblokir penyalahgunaan.
 
 - **Hubungi Bank Secepatnya:** Minta bank untuk memblokir kartu debit, kartu kredit, atau rekening kamu. Jangan tunda langkah ini.
+- **Laporkan Rekening Penerima:** Kalau uangmu sudah terkirim, laporkan rekening tujuannya ke bank kamu dan ke Indonesia Anti-Scam Centre (IASC) lewat iasc.ojk.go.id. Transaksi pelaku bisa ditunda dan rekeningnya diblokir. Makin cepat kamu melapor, makin besar peluang sisa uangmu terselamatkan, walau pengembaliannya tidak dijamin.
 - **Kumpulkan Bukti Valid:** *Screenshot* semua percakapan, riwayat telepon, bukti transfer, dan simpan profil pelaku. Bukti ini berguna saat membuat laporan.
 - **Ubah Semua Password:** Ganti kata sandi email dan aplikasi keuangan kamu. Aktifkan autentikasi dua faktor sekarang juga.
 
 **Ke Mana Harus Melapor?**
+- **IASC (iasc.ojk.go.id):** Untuk penipuan transaksi keuangan. Siapkan bukti transfer karena wajib dilampirkan. Buat juga laporan polisi di kantor polisi terdekat, karena laporan ke IASC tidak menggantikannya dan laporan polisi diperlukan dalam proses pengembalian dana.
 - **Kontak OJK 157:** Untuk melaporkan modus investasi bodong atau pinjaman *online* ilegal.
 - **CekRekening.id:** Situs dari Kementerian Komunikasi dan Digital (Komdigi) untuk mengecek sekaligus melaporkan nomor rekening pelaku agar diblokir.
 - **Patroli Siber:** Buat laporan kejadian lewat situs patrolisiber.id atau datang langsung ke polsek terdekat.
 
 ## Laporan Penipuan di Indonesia
 
-Kasus penipuan adalah ancaman nyata di sekitar kita. Sejak mulai beroperasi pada 22 November 2024 hingga 30 September 2026, Indonesia Anti-Scam Centre (IASC) menerima 702.342 laporan. Sampai 28 Desember 2025 saja, total kerugian yang dilaporkan ke IASC sudah mencapai Rp9 triliun.
+Kasus penipuan adalah ancaman nyata di sekitar kita. Sejak mulai beroperasi pada 22 November 2024 hingga 30 September 2026, IASC menerima 702.342 laporan. Sampai 28 Desember 2025 saja, total kerugian yang dilaporkan ke IASC sudah mencapai Rp9 triliun.
 
 Bahkan orang yang bekerja di sektor keuangan sekalipun pernah tertipu ratusan juta rupiah karena pelaku memakai skema yang meyakinkan. Ini membuktikan bahwa tidak ada yang kebal dari ancaman penipuan.
 

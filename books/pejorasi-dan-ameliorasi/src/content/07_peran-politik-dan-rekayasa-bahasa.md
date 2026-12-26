@@ -35,9 +35,11 @@ Dalam wacana kekuasaan, ameliorasi diterapkan untuk membungkus kenyataan sosioek
 | Istilah Asli | Istilah Amelioratif | Efek Persepsi Publik |
 | :--- | :--- | :--- |
 | **Kenaikan Harga** | Penyesuaian Harga | Memberi impresi prosedur teknis yang wajar, terukur, dan berimbang. |
-| **Pemutusan Hubungan Kerja (PHK)** | Dirumahkan | Mengurangi beban psikologis kehilangan mata pencaharian menjadi status jeda sementara. |
+| **Pemutusan Hubungan Kerja (PHK)** | Dirumahkan | Memberi kesan jeda sementara, padahal PHK mengakhiri hubungan kerja. |
 | **Keluarga Miskin** | Keluarga Prasejahtera | Mengalihkan fokus dari kegagalan struktural menuju fase persiapan kesejahteraan. |
 | **Penggusuran** | Penataan Permukiman | Menghapus konotasi kekerasan ruang dan menampilkan kesan perbaikan tata kota. |
+
+Dalam dunia kerja, *dirumahkan* punya arti sendiri. Orang yang dirumahkan berhenti bekerja untuk sementara, masih berstatus karyawan, dan umumnya masih berhak atas upah. Kalau kata itu dipakai untuk PHK, orang yang terdampak bisa keliru memahami keadaan dan haknya.
 
 Perubahan sebutan dari kata 'miskin' menjadi 'prasejahtera' terutama menata kenyamanan psikologis penutur dan audiens ketika mendiskusikan ketimpangan ekonomi. Daya beli masyarakat tidak serta-merta ikut naik.
 

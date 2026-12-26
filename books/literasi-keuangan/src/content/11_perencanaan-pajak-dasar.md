@@ -26,7 +26,7 @@ Tapi tenang, ada pengecualian. Sumbangan, zakat, atau harta hibah tidak termasuk
 
 Tarif PPh orang pribadi diatur dalam UU HPP (Harmonisasi Peraturan Perpajakan) tahun 2021. Sifatnya progresif, artinya makin tinggi penghasilanmu, persentase pajaknya juga makin besar.
 
-Berikut rincian tarif PPh yang berlaku:
+Berikut rincian tarif PPh untuk Penghasilan Kena Pajak (PKP) setahun:
 
 - Sampai dengan Rp60 juta: 5%
 - Di atas Rp60 juta – Rp250 juta: 15%
@@ -34,12 +34,14 @@ Berikut rincian tarif PPh yang berlaku:
 - Di atas Rp500 juta – Rp5 miliar: 30%
 - Di atas Rp5 miliar: 35%
 
+Tarif ini berlaku per lapisan, jadi tarif yang lebih tinggi hanya mengenai bagian penghasilan yang masuk ke lapisan itu. Misalnya, PKP Rp126 juta dikenai 5% untuk Rp60 juta pertama (Rp3 juta) dan 15% untuk Rp66 juta sisanya (Rp9,9 juta). Total pajaknya Rp12,9 juta setahun.
+
 **Contoh Hitung PPh 21 (disederhanakan):** 
 Katakanlah kamu masih lajang dan bergaji Rp5 juta sebulan.
 
 1. Penghasilan setahun: $5.000.000 \times 12 = 60.000.000$ rupiah.
 2. PTKP (Penghasilan Tidak Kena Pajak) buat yang lajang itu Rp54.000.000.
-3. PKP (Penghasilan Kena Pajak) kamu:
+3. PKP kamu:
 
    <div>
    $$

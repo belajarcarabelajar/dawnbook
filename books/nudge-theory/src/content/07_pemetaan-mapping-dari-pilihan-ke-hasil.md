@@ -57,7 +57,7 @@ Bayangkan seorang karyawan harus memilih antara tiga paket asuransi:
 
 Banyak orang kebingungan mengambil keputusan karena tidak bisa memprediksi seberapa sering mereka akan sakit di tahun depan. Akibat pemetaan yang kabur ini, mereka kerap terjebak memilih opsi paling murah yang berisiko memicu kebangkrutan saat jatuh sakit, atau malah mengambil opsi termahal yang membuang-buang uang ketika tubuh mereka tetap sehat.
 
-**Solusi Nudge (Mapping):** Perusahaan menyediakan alat bantu berupa "Kalkulator Riwayat Medis". Sistem ini secara otomatis memproyeksikan pengeluaran kesehatan dari rekam medis tahun lalu ke dalam ketiga paket yang tersedia, lalu menampilkan estimasi konkret, misalnya *"Berdasarkan pola pengobatanmu tahun lalu, kamu akan menghemat Rp2.500.000 jika memilih Paket B."*
+**Solusi Nudge (Mapping):** Perusahaan menyediakan alat bantu berupa "Kalkulator Riwayat Medis". Alat ini baru membaca rekam medis setelah karyawan menyetujuinya, dan perusahaan tidak bisa melihat rinciannya, karena data kesehatan termasuk data pribadi spesifik dalam UU Pelindungan Data Pribadi. Sistem ini secara otomatis memproyeksikan pengeluaran kesehatan dari rekam medis tahun lalu ke dalam ketiga paket yang tersedia, lalu menampilkan estimasi konkret, misalnya *"Berdasarkan pola pengobatanmu tahun lalu, kamu akan menghemat Rp2.500.000 jika memilih Paket B."*
 
 ### Dashboard Kendaraan Listrik
 

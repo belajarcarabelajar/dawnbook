@@ -97,16 +97,18 @@ Mari kita lihat skenario dunia nyata saat kamu **menyimpan dokumen ke USB Drive.
 
 1. **Aplikasi (User Space):** Kamu menekan tombol "Save". Aplikasi memanggil fungsi `write()` pada file di `/media/usb/data.txt`.
 2. **VFS (Kernel Space):** Virtual File System menerima permintaan tersebut dan mendeteksi bahwa file ini berada di *file system* FAT32 pada sebuah *block device*.
-3. **Block Layer:** Kernel mengatur antrean penulisan agar efisien.
+3. **Block Layer:** Setelah data ditampung di memori (*page cache*), kernel mengatur antrean penulisan agar efisien.
 4. **Block Driver:** Driver *USB storage* menerima perintah untuk menulis data sejumlah 4096 byte ke sektor tertentu.
 5. **Hardware:** Driver mengirimkan sinyal elektrik melalui bus USB ke pengontrol fisik di flash drive hingga data berhasil disimpan.
 
 Satu perintah simpan itu melintasi tiga wilayah, dari aplikasi di user space sampai pengontrol di flash drive.
 
+Karena data ditampung dulu di memori, `write()` bisa selesai sebelum data benar-benar tertulis di flash drive. Sebelum mencabutnya, pilih **Eject** di pengelola file atau jalankan `umount`. Perintah `sync` juga meminta kernel segera menuliskan data yang masih tertampung.
+
 ```mermaid
 flowchart TD
     accTitle: Perjalanan write() dari aplikasi ke USB drive
-    accDescr: Di user space, aplikasi memanggil write() pada file di USB drive. Di kernel space, VFS mendeteksi bahwa file berada di file system FAT32 pada block device, block layer mengatur antrean penulisan, lalu driver USB storage menerima perintah menulis 4096 byte ke sektor tertentu. Driver mengirim sinyal elektrik melalui bus USB ke pengontrol fisik di flash drive hingga data tersimpan.
+    accDescr: Di user space, aplikasi memanggil write() pada file di USB drive. Di kernel space, VFS mendeteksi bahwa file berada di file system FAT32 pada block device, data ditampung dulu di memori, block layer mengatur antrean penulisan, lalu driver USB storage menerima perintah menulis 4096 byte ke sektor tertentu. Driver mengirim sinyal elektrik melalui bus USB ke pengontrol fisik di flash drive hingga data tersimpan.
     subgraph us["User Space"]
         A["Aplikasi memanggil write() pada file di USB drive"]
     end
@@ -119,7 +121,7 @@ flowchart TD
         E["Pengontrol fisik di flash drive menyimpan data"]
     end
     A --> B
-    B --> C
+    B -->|"data ditampung dulu di memori"| C
     C --> D
     D -->|"sinyal elektrik lewat bus USB"| E
 ```

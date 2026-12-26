@@ -12,6 +12,8 @@ Bab ini merangkum **_referensi sistem peringatan dini_** yang kamu butuhkan untu
 
 - Indonesia. (2008). *Peraturan Pemerintah Nomor 21 Tahun 2008 tentang Penyelenggaraan Penanggulangan Bencana*. Sekretariat Negara. [Peraturan Pemerintah Nomor 21 Tahun 2008](https://peraturan.bpk.go.id/Details/15899/pp-no-21-tahun-2008)
 
+- Indonesia. (2019). *Peraturan Presiden Nomor 1 Tahun 2019 tentang Badan Nasional Penanggulangan Bencana*. Sekretariat Negara. [Peraturan Presiden Nomor 1 Tahun 2019](https://peraturan.go.id/files/ps1-2019.pdf)
+
 - Badan Nasional Penanggulangan Bencana. (2008). *Peraturan Kepala BNPB Nomor 3 Tahun 2008 tentang Pedoman Pembentukan Badan Penanggulangan Bencana Daerah*. BNPB. [Perka BNPB No. 3 Tahun 2008](https://jdih.bnpb.go.id/dokumen/Peraturan/perka-nomor-3-tahun-2008)
 
 ### B. Sendai dan Early Warnings for All

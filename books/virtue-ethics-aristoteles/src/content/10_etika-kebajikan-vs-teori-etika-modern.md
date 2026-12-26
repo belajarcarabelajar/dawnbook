@@ -62,6 +62,8 @@ Pendekatan Deontologi akan merujuk langsung pada kewajiban moral untuk tidak men
 
 Sementara itu, penganut Etika Kebajikan akan mempertanyakan apakah seorang pemimpin berintegritas pantas menyembunyikan informasi tersebut. Keputusan akhirnya akan lahir dari komitmen kuat untuk menjaga keutamaan kejujuran dan tanggung jawab profesional.
 
+Di Indonesia, pilihan untuk diam juga bisa melanggar hukum. Pasal 8 UU Nomor 8 Tahun 1999 tentang Perlindungan Konsumen melarang pelaku usaha menjual barang cacat tanpa memberi tahu pembeli secara lengkap dan benar.
+
 ### 7. Kritik terhadap Etika Kebajikan
 
 Para pendukung teori modern sering mengkritik Etika Kebajikan karena dianggap kurang memberikan pedoman teknis yang tajam dalam kasus etis yang rumit. Pendekatan yang hanya bertumpu pada pembangunan karakter dinilai masih terlalu samar. Selain itu, definisi kebajikan bisa berbeda di setiap kebudayaan, sebuah kelemahan yang justru coba diselesaikan oleh Deontologi lewat pencarian aturan universal.

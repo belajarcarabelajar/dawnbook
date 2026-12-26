@@ -76,7 +76,7 @@ Prinsip Hebbian menjelaskan mengapa teknik *Habit Stacking* efektif. Jika kamu i
 
 ### B. Terapi Rehabilitasi
 
-Pasien stroke sering menggunakan prinsip ini untuk memulihkan fungsi gerak. Dengan mencoba menggerakkan anggota tubuh secara berulang sambil memvisualisasikannya, mereka berusaha memaksa neuron-neuron yang tersisa untuk "menyala bersama" dan membentuk jalur baru guna menggantikan jalur yang rusak.
+Pasien stroke sering menggunakan prinsip ini untuk memulihkan fungsi gerak. Dengan mencoba menggerakkan anggota tubuh secara berulang sambil memvisualisasikannya, mereka berusaha memaksa neuron-neuron yang tersisa untuk "menyala bersama" dan membentuk jalur baru guna menggantikan jalur yang rusak. Latihan ini dipandu dokter dan terapis. Hasilnya berbeda pada tiap orang, dan sebagian pasien masih punya keterbatasan gerak setelahnya.
 
 ### C. Pembelajaran Skill Kompleks (Video Game atau Mengetik)
 

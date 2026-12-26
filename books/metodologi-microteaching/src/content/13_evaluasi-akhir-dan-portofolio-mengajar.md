@@ -69,7 +69,7 @@ Bagaimana evaluasi akhir ini berguna di dunia nyata? Selain memenuhi syarat kelu
 
 ### Skenario Penggunaan Portofolio
 
-- **Rekrutmen Guru**: Saat melamar di sekolah berkualitas, membawa portofolio digital (seperti website pribadi atau LinkedIn yang tertaut hasil microteaching) akan memberi nilai plus dibandingkan kandidat yang hanya membawa ijazah.
+- **Rekrutmen Guru**: Saat melamar di sekolah berkualitas, membawa portofolio digital (seperti website pribadi atau LinkedIn yang tertaut hasil microteaching) akan memberi nilai plus dibandingkan kandidat yang hanya membawa ijazah. Sebelum memasang rekaman yang menampilkan orang lain di sana, mintalah izin khusus dari mereka, dan dari orang tua atau wali kalau yang terekam belum berusia 18 tahun. Tanpa izin itu, tampilkan RPP, media, dan refleksimu saja.
 - **Sertifikasi Pendidik**: Dokumentasi sistematis sejak masa kuliah memudahkan kamu saat harus menempuh Pendidikan Profesi Guru (PPG) atau kenaikan pangkat di masa depan.
 - **Komunitas Praktisi**: Kamu bisa membagikan RPP dan media yang telah "teruji" di laboratorium microteaching kepada rekan sejawat sebagai bahan kolaborasi.
 

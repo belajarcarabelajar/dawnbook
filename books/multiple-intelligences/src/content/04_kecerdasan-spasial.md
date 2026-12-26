@@ -68,6 +68,8 @@ Sudut $u$ bergerak dari $0$ sampai $2\pi$, sedangkan sudut $v$ bergerak dari $0$
 
 Bayangkan seorang peneliti terjebak di hutan lebat tanpa bantuan sistem navigasi digital. Pada tahap awal, ia memperhatikan pola lumut di pepohonan serta mengevaluasi kemiringan tanah. Selanjutnya, proses transformasi mental terjadi ketika ia membayangkan peta topografi yang sempat dibacanya di kamp, lalu memadukan situasi aktual di depannya dengan peta di dalam ingatannya. Berdasarkan perhitungan visual tersebut, ia merancang jalur alternatif melingkari bukit untuk mencapai sumber air terdekat.
 
+Contoh ini hanya menggambarkan cara pikiran mengolah ruang. Kalau kamu sendiri tersesat di hutan, berhentilah, tenangkan diri, dan tinggallah di tempat sambil meminta pertolongan.
+
 ## 7\. Mengasah Kapasitas Spasial
 
 Kecerdasan Spasial menunjukkan bahwa kemampuan kognitif memiliki dimensi bentuk dan ruang. Kemampuan ini bisa diubah dan mirip dengan otot yang dapat dilatih. Semakin sering kamu membayangkan objek dari berbagai sudut, merotasi susunan furnitur kamar di dalam bayangan, atau menumpahkan ide ke dalam sketsa, semakin terlatih pula kapasitas spasialmu.

@@ -67,7 +67,9 @@ Dalam komunikasi profesional dan strategis, pemahaman atas psikologi perubahan s
 **Skenario Penjenamaan Produk:**
 Sebuah perusahaan pangan akan memilih label "Daging Olahan Pilihan" atau "Daging Olahan Premium" (berkonotasi positif) guna mengaktifkan asosiasi mutu tinggi dan eksklusivitas. Label "Sisa Olahan Daging" dihindari karena kata *sisa* memicu skema mental terkait limbah dan kualitas rendah (berkonotasi pejoratif).
 
-Pilihan kata dalam konteks formal mengikuti logika yang sama. Dari setiap pasangan berikut, kata yang cenderung dipilih adalah yang bernilai rasa lebih positif (*betina* lazim dipakai untuk hewan, sehingga terasa merendahkan bila dipakai untuk manusia):
+Label positif itu baru boleh dipakai bila mutu dagingnya memang sesuai. Pasal 8 Undang-Undang Nomor 8 Tahun 1999 tentang Perlindungan Konsumen melarang pelaku usaha memperdagangkan barang yang mutu atau komposisinya tidak sesuai dengan yang dinyatakan dalam label. Produk yang dibuat dari sisa olahan perlu dinamai dengan jujur.
+
+Dalam konteks formal, kata juga dipilih menurut nilai rasanya. Dari setiap pasangan berikut, kata yang cenderung dipilih adalah yang bernilai rasa lebih positif (*betina* lazim dipakai untuk hewan, sehingga terasa merendahkan bila dipakai untuk manusia):
 
 | Cenderung Pejoratif (Dihindari) | Cenderung Amelioratif (Dipilih) |
 | :--- | :--- |

@@ -27,7 +27,7 @@ Seorang manajer harus bisa menjawab *"Jika saya menaikkan harga produk saya sebe
 - Jika barang **inelastis**, perusahaan memiliki kekuatan pasar untuk menyesuaikan harga.
 ### 2. Kebijakan Publik dan Pajak
 Pemerintah menggunakan konsep elastisitas untuk menentukan barang mana yang akan dikenakan pajak tambahan (cukai).
-- **Kasus Rokok:** Pemerintah mengenakan pajak tinggi pada rokok karena rokok bersifat adiktif (inelastis). Meskipun harga naik karena pajak, orang masih akan membelinya, sehingga pendapatan negara dari pajak meningkat tanpa mematikan industri tersebut secara mendadak.
+- **Kasus Rokok:** Pemerintah mengenakan pajak tinggi pada rokok karena rokok bersifat adiktif (inelastis). Meskipun harga naik karena pajak, orang masih akan membelinya, sehingga pendapatan negara dari pajak meningkat tanpa mematikan industri tersebut secara mendadak. Inelastis berarti pembelian turun dengan persentase yang lebih kecil daripada kenaikan harganya, dan konsumsi rokok memang ikut berkurang. Dalam perkiraan WHO (2021) untuk negara berpendapatan rendah dan menengah, kenaikan harga 10% menurunkan konsumsi sekitar 5%.
 ### 3. Prediksi Keseimbangan Pasar
 Dalam mikroekonomi, kita mempelajari bagaimana pasar mencapai keseimbangan. Elastisitas membantu kita memprediksi seberapa besar pasar akan bereaksi setelah terjadi guncangan (seperti bencana alam atau perubahan teknologi).
 ## Garam dan Sereal di Rak Supermarket

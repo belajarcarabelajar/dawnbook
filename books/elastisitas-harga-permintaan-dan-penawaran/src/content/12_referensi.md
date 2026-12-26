@@ -7,6 +7,7 @@ Marshall, A. (1890). *Principles of economics*. Macmillan and Co. [https://openl
 Pindyck, R. S., & Rubinfeld, D. L. (2018). *Microeconomics* (9th ed.). Pearson. [https://www.pearson.com/en-us/subject-catalog/p/microeconomics/P200000006021/9780136879572](https://www.pearson.com/en-us/subject-catalog/p/microeconomics/P200000006021/9780136879572)
 Samuelson, P. A., & Nordhaus, W. D. (2010). *Economics* (19th ed.). McGraw-Hill Education. [https://openlibrary.org/works/OL20101917W](https://openlibrary.org/works/OL20101917W)
 Varian, H. R. (2014). *Intermediate microeconomics: A modern approach* (9th ed.). W. W. Norton & Company. [https://openlibrary.org/works/OL15484449W](https://openlibrary.org/works/OL15484449W)
+World Health Organization. (2021). *WHO technical manual on tobacco tax policy and administration*. [https://www.who.int/publications/i/item/9789240019188](https://www.who.int/publications/i/item/9789240019188)
 ### Artikel Jurnal Ilmiah
 Andreyeva, T., Long, M. W., & Brownell, K. D. (2010). The impact of food prices on consumption: A systematic review of research on the price elasticity of demand for food. *American Journal of Public Health*, 100(2), 216-222. [https://doi.org/10.2105/AJPH.2008.151415](https://doi.org/10.2105/AJPH.2008.151415)
 Deaton, A., & Muellbauer, J. (1980). An almost ideal demand system. *The American Economic Review*, 70(3), 312-326. [https://www.jstor.org/stable/1805222](https://www.jstor.org/stable/1805222)

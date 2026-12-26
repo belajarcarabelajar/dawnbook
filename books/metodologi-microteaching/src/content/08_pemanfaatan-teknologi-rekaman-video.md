@@ -75,7 +75,8 @@ Gunakan format nama yang konsisten seperti `TANGGAL_NAMA_KDM_SESI.mp4` agar file
 
 Penting untuk diingat bahwa rekaman video melibatkan privasi orang lain (siswa model atau rekan).
 
-- **Izin (Consent):** Pastikan semua orang yang terekam memberikan izin bahwa video ini hanya untuk kepentingan akademik.
+- **Izin (Consent):** Pastikan semua orang yang terekam memberikan izin bahwa video ini hanya untuk kepentingan akademik. Kalau siswa modelnya belum berusia 18 tahun, mintalah izin orang tua atau walinya juga, seperti diwajibkan Pasal 25 UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi.
+- **Izin Tampil di Ruang Publik:** Izin untuk kepentingan akademik belum mencakup website, LinkedIn, atau media sosial. Kalau kamu ingin memasang rekamannya di sana, mintalah izin terpisah.
 - **Penyimpanan Aman:** Gunakan layanan *cloud storage* (seperti Google Drive atau OneDrive) dengan akses terbatas (Private/Restricted) untuk mencegah kebocoran data.
 
 ## Ringkasan Persiapan (Checklist)

@@ -44,11 +44,15 @@ Menjual produk dengan harga sangat rendah (bahkan di bawah biaya produksi) untuk
 
 Perusahaan yang sudah besar dilarang menggunakan kekuatannya untuk menghalangi pemain baru masuk ke pasar. Misalnya, memaksa distributor untuk hanya menjual produk mereka dan melarang produk pesaing.
 
-#### D. Perjanjian Tertutup (Tying Agreement)
+#### D. Perjanjian Tertutup
 
-Mewajibkan konsumen membeli produk yang tidak mereka inginkan sebagai syarat untuk membeli produk utama yang dituju.
+Perjanjian yang mengikat pembeli atau penyalur dengan syarat yang membatasi pilihannya. Pasal 15 UU No. 5 Tahun 1999 mengatur tiga bentuknya.
 
-- *Contoh:* Kamu ingin membeli printer merek X, tapi toko mewajibkan kamu juga harus membeli kertas khusus dari mereka yang harganya mahal.
+- **Pembatasan penjualan kembali:** Penerima barang hanya boleh, atau tidak boleh, memasok lagi barang itu kepada pihak tertentu atau di tempat tertentu.
+- **Tying agreement:** Mewajibkan konsumen membeli produk yang tidak mereka inginkan sebagai syarat untuk membeli produk utama yang dituju.
+- **Syarat harga atau diskon:** Harga atau potongan tertentu diberikan asalkan pembeli mau membeli barang lain dari pemasok itu, atau tidak membeli barang sejenis dari pesaingnya.
+
+*Contoh tying agreement:* Kamu ingin membeli printer merek X, tapi toko mewajibkan kamu juga harus membeli kertas khusus dari mereka yang harganya mahal.
 
 ### 4. Indeks Herfindahl-Hirschman (HHI)
 
@@ -62,13 +66,15 @@ $$
 $$
 </div>
 
-**Ketentuan Umum:**
+Batas angkanya bergantung pada pedoman tiap negara. Pembagian berikut adalah patokan yang dipakai lembaga persaingan usaha Amerika Serikat sejak pedoman merger tahun 2023.
 
-- **HHI < 1.500:** Pasar kompetitif (tidak perlu intervensi).
-- **1.500 ≤ HHI ≤ 2.500:** Pasar terkonsentrasi moderat.
-- **HHI > 2.500:** Pasar sangat terkonsentrasi (pemerintah akan sangat waspada terhadap aksi merger/akuisisi di sini).
+- **HHI < 1.000:** Tingkat konsentrasi pasar rendah.
+- **1.000 ≤ HHI ≤ 1.800:** Pasar terkonsentrasi moderat.
+- **HHI > 1.800:** Pasar sangat terkonsentrasi (pemerintah akan sangat waspada terhadap aksi merger/akuisisi di sini).
 
-*Contoh Perhitungan: Jika ada 4 perusahaan di sebuah pasar dengan pangsa masing-masing 25%, berapa nilai HHI-nya? Apakah pasar tersebut tergolong sehat menurut kriteria di atas?*
+Di Indonesia, KPPU juga dapat memakai HHI saat menilai penggabungan usaha. Nilai yang rendah tidak membebaskan perusahaan dari aturan lain, sebab larangan kartel berlaku pada semua tingkat HHI.
+
+*Contoh Perhitungan: Jika ada 4 perusahaan di sebuah pasar dengan pangsa masing-masing 25%, berapa nilai HHI-nya? Masuk kelompok mana pasar tersebut menurut pembagian di atas?*
 
 ### 5. Kasus-Kasus Besar
 

@@ -81,7 +81,7 @@ Bagaimana kita menerapkan sains ini dalam kehidupan sehari-hari? Berikut adalah 
 1. **The Morning Sun:** Dalam 30 menit setelah bangun tidur, keluar dari rumah tanpa kacamata hitam (lensa kontak atau kacamata biasa diperbolehkan). Biarkan cahaya matahari mengenai mata kamu selama 10–20 menit. Ini adalah pemicu dopamin alami yang tersedia secara gratis. Jangan menatap matahari secara langsung karena bisa merusak mata; cukup berada di tempat terbuka yang terang. Kalau kamu punya penyakit mata atau minum obat yang membuatmu peka cahaya, tanyakan dulu kepada dokter.
 2. **High-Tyrosine Breakfast:** Mulailah hari dengan sarapan tinggi protein (seperti telur atau *protein shake*) daripada sarapan tinggi gula (sereal atau roti manis) untuk memastikan bahan baku dopamin tersedia sejak pagi.
 3. **The "No-Screen" Buffer:** Matikan atau redupkan lampu di rumah kamu 1 jam sebelum tidur. Hindari layar HP atau gunakan filter cahaya biru jika terpaksa. Ini melindungi sensitivitas reseptor dopamin kamu untuk keesokan harinya.
-4. **Hidrasi & Garam:** Dopamin membutuhkan lingkungan elektrolit yang stabil. Dehidrasi ringan sering kali disalahartikan sebagai kekurangan motivasi atau kelelahan mental.
+4. **Hidrasi:** Minumlah air secukupnya sepanjang hari. Dehidrasi ringan sering kali disalahartikan sebagai kekurangan motivasi atau kelelahan mental.
 
 ## Perbandingan Dua Pagi
 

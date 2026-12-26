@@ -58,7 +58,7 @@ Tagar di media sosial berfungsi layaknya daya tarik instan yang memicu rasa pena
 
 Dampak kesuksesan era 2010-an merambah ke sektor riil perekonomian Korea Selatan.
 
-Dampak pariwisata terasa ketika lokasi syuting seperti Pantai Navagio di Pulau Zakynthos, Yunani (Descendants of the Sun) dan Petite France di Korea Selatan (My Love from the Star) mendadak ramai dikunjungi turis asing. Selain itu, ekspor produk kecantikan (*K-beauty*) melonjak pesat karena penonton global berambisi memiliki kulit sehat bersinar (*glowing*) layaknya para pemeran drama. Dari sudut pandang geopolitik, drama-drama ini bahkan menjadi instrumen diplomasi budaya (*soft power*) yang jauh lebih efektif dibandingkan kampanye formal pemerintah.
+Dampak pariwisata terasa ketika lokasi syuting seperti Pantai Navagio di Pulau Zakynthos, Yunani (Descendants of the Sun) dan Petite France di Korea Selatan (My Love from the Star) mendadak ramai dikunjungi turis asing. Pantai Navagio sendiri ditutup pada beberapa musim wisata terakhir karena bahaya longsor, jadi periksa aturan masuk terbarunya sebelum berencana ke sana. Selain itu, ekspor produk kecantikan (*K-beauty*) melonjak pesat karena penonton global berambisi memiliki kulit sehat bersinar (*glowing*) layaknya para pemeran drama. Dari sudut pandang geopolitik, drama-drama ini bahkan menjadi instrumen diplomasi budaya (*soft power*) yang jauh lebih efektif dibandingkan kampanye formal pemerintah.
 
 > "Di era 2010-an, K-Drama telah berkembang dari hiburan layar kaca menjadi bagian dari identitas global bagi para penggemarnya."
 

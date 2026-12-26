@@ -27,12 +27,12 @@ Pengadilan merupakan lembaga dengan wacana yang paling formal. Di ruang sidang, 
 
 #### Mekanisme Kekuasaan Wacana Sidang
 
-1. **Monopoli Interpretasi:** Hanya hakim dan jaksa yang memiliki hak otoritatif untuk menentukan interpretasi undang-undang. Keterangan terdakwa sering kali "diterjemahkan" ulang oleh penasihat hukum agar sesuai dengan format perundang-undangan, yang terkadang mengeliminasi konteks kemanusiaan yang sebenarnya.
+1. **Monopoli Interpretasi:** Penafsiran undang-undang di ruang sidang dikuasai oleh para ahli hukum. Jaksa mengajukan tafsirnya lewat dakwaan, penasihat hukum dapat membantahnya, lalu hakim memutuskan tafsir yang dipakai dalam perkara itu. Keterangan terdakwa sering kali "diterjemahkan" ulang oleh penasihat hukum agar sesuai dengan format perundang-undangan, yang terkadang mengeliminasi konteks kemanusiaan yang sebenarnya.
 2. **Ritual Komunikasi:** Aturan ketat mengenai tata cara dan alokasi waktu bicara memperkuat struktur hierarki. Pelanggaran terhadap tata cara wacana sidang dapat dikategorikan sebagai *Contempt of Court* (penghinaan terhadap pengadilan).
 3. **Spasialisasi dan Otoritas Bahasa:** Posisi fisik meja hakim yang lebih tinggi diperkuat oleh konstruksi bahasa yang otoritatif.
 
 **Aplikasi Dunia Nyata (Skenario Hukum):**  
-Dalam persidangan kasus pencurian kecil, Jaksa Penuntut Umum secara konsisten merujuk pada ketetapan Pasal 362 KUHP. Ketika terdakwa berusaha menjelaskan latar belakang ekonomi dan kelaparan yang dialaminya, penjelasan tersebut sering dihentikan karena dinilai "tidak relevan dengan unsur pidana." Dalam situasi ini, wacana formal hukum mengalahkan wacana kemanusiaan demi menjaga status quo hukum.
+Dalam persidangan kasus pencurian, Jaksa Penuntut Umum secara konsisten merujuk pada ketetapan Pasal 476 KUHP, yang menggantikan Pasal 362 KUHP lama sejak 2 Januari 2026. Ketika terdakwa berusaha menjelaskan latar belakang ekonomi dan kelaparan yang dialaminya, penjelasan tersebut sering dihentikan karena dinilai "tidak relevan dengan unsur pidana." Dalam situasi ini, wacana formal hukum mengalahkan wacana kemanusiaan demi menjaga status quo hukum.
 
 ### 4. Eufemisme dan Kontrol Total di Penjara
 

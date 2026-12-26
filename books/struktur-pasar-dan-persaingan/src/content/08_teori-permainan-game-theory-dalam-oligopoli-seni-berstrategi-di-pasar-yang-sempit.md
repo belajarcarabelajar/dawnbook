@@ -54,7 +54,7 @@ Asumsikan estimasi keuntungan dihitung dalam miliaran rupiah:
 2. **Insentif untuk Berkhianat:** Jika Perusahaan A secara diam-diam memotong harga sementara Perusahaan B tetap bertahan pada harga tinggi, Perusahaan A akan merebut mayoritas pelanggan dan keuntungannya melonjak ke $\text{Keuntungan}\_{\text{A}} = 150$.
 3. **Keseimbangan Nash (Nash Equilibrium):** Karena dorongan menghindari risiko dikhianati atau keinginan mengejar untung sepihak, kedua perusahaan akhirnya sama-sama menurunkan harga. Mereka sampai pada titik $(50, 50)$.
 
-> **Pesan Penting:** Dalam oligopoli, perusahaan sering kali terjebak dalam hasil yang suboptimal (keuntungan lebih rendah) karena tidak saling percaya, padahal kolusi dapat memberikan hasil yang jauh lebih menguntungkan.
+> **Pesan Penting:** Dalam oligopoli, perusahaan sering kali terjebak dalam hasil yang suboptimal (keuntungan lebih rendah) karena tidak saling percaya, padahal kolusi dapat memberikan hasil yang jauh lebih menguntungkan bagi mereka, dengan harga yang lebih mahal bagi konsumen.
 
 Sebagai contoh di sekitar kita, dua minimarket yang lokasinya berdekatan sering kali memberikan promo diskon serupa secara terus-menerus. Kondisi persaingan diskon tersebut mencerminkan bagaimana mereka terjebak dalam dilema narapidana di dunia nyata.
 
@@ -68,24 +68,24 @@ Ketika perusahaan-perusahaan di pasar oligopoli menyadari bahwa kerja sama memba
 **Mengapa Kolusi Sering Kali Gagal?**
 
 1. **Kecurangan Internal:** Selalu ada insentif bagi salah satu anggota untuk memotong harga sedikit di bawah kesepakatan demi meraih pangsa pasar yang lebih besar.
-2. **Hukum Antimonopoli:** Di banyak negara, kesepakatan penetapan harga (*price fixing*) secara tegas dilarang oleh hukum.
+2. **Hukum Antimonopoli:** Di banyak negara, termasuk Indonesia, kesepakatan penetapan harga (*price fixing*) secara tegas dilarang oleh hukum.
 3. **Masuknya Pesaing Baru:** Keuntungan kartel yang terlampau tinggi akan memicu perusahaan baru untuk menerobos masuk ke pasar.
 
 ### 5. Strategi "Tit-for-Tat" (Balas Dendam Setimpal)
 
-Interaksi dalam pasar oligopoli nyata berlangsung secara berulang dari waktu ke waktu. Dalam **Permainan Berulang (Repeated Games)**, perusahaan dapat menerapkan strategi **Tit-for-Tat**:
+Interaksi dalam pasar oligopoli nyata berlangsung secara berulang dari waktu ke waktu. Model **Permainan Berulang (Repeated Games)** menggambarkan perusahaan yang memakai strategi **Tit-for-Tat**:
 
-1. Mulai interaksi dengan bekerja sama (menetapkan harga tinggi).
-2. Pada periode berikutnya, tiru langkah yang diambil pesaing pada periode sebelumnya.
-3. Jika pesaing berkhianat dengan memotong harga, kamu membalas dengan memotong harga di periode berikutnya sebagai bentuk penalti.
-4. Jika pesaing kembali bekerja sama, kamu memaafkannya dan kembali menetapkan harga tinggi.
+1. Perusahaan dalam model memulai interaksi dengan bekerja sama (menetapkan harga tinggi).
+2. Pada periode berikutnya, perusahaan itu meniru langkah yang diambil pesaing pada periode sebelumnya.
+3. Jika pesaing berkhianat dengan memotong harga, perusahaan itu membalas dengan memotong harga di periode berikutnya sebagai bentuk penalti.
+4. Jika pesaing kembali bekerja sama, perusahaan itu memaafkannya dan kembali menetapkan harga tinggi.
 
 Empat aturan tadi dapat diringkas menjadi dua keadaan harga yang berganti mengikuti langkah pesaing pada periode sebelumnya.
 
 ```mermaid
 stateDiagram-v2
     accTitle: Strategi Tit-for-Tat dalam permainan berulang
-    accDescr: Interaksi dimulai dengan bekerja sama menetapkan harga tinggi. Pada setiap periode berikutnya kamu meniru langkah pesaing pada periode sebelumnya, yaitu memotong harga bila pesaing berkhianat dan kembali ke harga tinggi bila pesaing kembali bekerja sama.
+    accDescr: Interaksi dimulai dengan bekerja sama menetapkan harga tinggi. Pada setiap periode berikutnya perusahaan dalam model meniru langkah pesaing pada periode sebelumnya, yaitu memotong harga bila pesaing berkhianat dan kembali ke harga tinggi bila pesaing kembali bekerja sama.
     HT : Harga tinggi (bekerja sama)
     PH : Potong harga (penalti)
     [*] --> HT : mulai interaksi
@@ -95,7 +95,7 @@ stateDiagram-v2
     PH --> HT : pesaing kembali bekerja sama
 ```
 
-Strategi ini terbukti efektif dalam memelihara stabilitas pasar serta mencegah **Perang Harga** yang merugikan semua pihak.
+Di dalam model, strategi ini membuat harga tinggi bertahan dan mencegah **Perang Harga** yang menggerus laba para pemain. Di pasar nyata, kesepakatan untuk menjaga harga seperti itu melanggar hukum. Pasal 5 Undang-Undang Nomor 5 Tahun 1999 melarang pelaku usaha membuat perjanjian dengan pesaingnya untuk menetapkan harga yang harus dibayar konsumen.
 
 ### 6. Perang Tarif Operator Seluler
 

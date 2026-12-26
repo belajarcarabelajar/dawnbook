@@ -40,6 +40,7 @@ Mengisolasi mount point dari file system. Setiap namespace punya daftar mount se
 Jenis yang paling penting untuk keamanan. Ini memungkinkan sebuah proses memiliki hak akses `root` di dalam namespace, tetapi hanya menjadi non-privileged user di host system.
 
 - Sebagai ilustrasi, bayangkan jika aplikasimu diretas. Dengan User Namespace, peretas yang mendapatkan akses "root" di dalam container tidak otomatis memiliki hak root di host system.
+- Di Docker, perlindungan ini tersedia tetapi tidak aktif dari awal. Kamu perlu menyalakannya sendiri, misalnya lewat opsi `userns-remap` atau mode *rootless*.
 
 ### E. UTS Namespace
 

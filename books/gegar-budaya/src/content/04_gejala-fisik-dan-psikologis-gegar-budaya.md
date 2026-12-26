@@ -24,7 +24,7 @@ Muncul pikiran seperti, *"Tidak ada yang mengerti saya di sini,"* atau *"Saya ti
 
 ## 2. Gejala Fisik
 
-Ketika pikiran stres, tubuh akan mengirimkan sinyal peringatan. Gejala fisik ini nyata dan sering kali disalahartikan sebagai penyakit medis biasa.
+Ketika pikiran stres, tubuh akan mengirimkan sinyal peringatan. Gejala fisik ini nyata, tetapi keluhan yang sama bisa juga berasal dari penyakit. Kalau keluhanmu berat, sering berulang, atau berlangsung berhari-hari, periksakan dulu ke dokter sebelum menyimpulkan bahwa penyebabnya gegar budaya.
 
 ### Gangguan Tidur (Insomnia atau Hipersomnia)
 
@@ -46,7 +46,7 @@ Ini bisa bermanifestasi dalam dua cara:
 
 ### Keluhan Psikosomatis
 
-Terkadang, stres bermanifestasi dalam bentuk nyeri fisik yang tidak memiliki penyebab medis yang jelas, seperti:
+Terkadang dokter tidak menemukan penyebab medis yang jelas, dan keluhan di tubuh itu berkaitan dengan stres, seperti:
 
 - Sakit kepala atau migrain yang sering muncul.
 - Gangguan pencernaan (sakit perut atau diare).
@@ -84,7 +84,7 @@ Dalam kondisi itu, $E\_{\text{sisa}}$ menjadi negatif. Inilah titik ketika gejal
 
 ## Kisah Budi di Jerman
 
-Budi baru pindah ke Berlin untuk bekerja. Pada bulan kedua, ia mulai sering mengalami sakit kepala hebat setiap sore. Ia juga merasa marah ketika kasir supermarket menegurnya karena tidak menyusun belanjaan dengan cepat. Budi mengira ia sakit fisik, tetapi setelah berkonsultasi, ia menyadari bahwa ia mengalami gejala gegar budaya. Tubuhnya bereaksi terhadap stres karena terus-menerus harus menerjemahkan bahasa Jerman dan memahami etika antrean yang ketat.
+Budi baru pindah ke Berlin untuk bekerja. Pada bulan kedua, ia mulai sering mengalami sakit kepala hebat setiap sore. Ia juga merasa marah ketika kasir supermarket menegurnya karena tidak menyusun belanjaan dengan cepat. Budi mengira ia sakit fisik, tetapi setelah berkonsultasi dengan dokter, ia menyadari bahwa ia mengalami gejala gegar budaya. Tubuhnya bereaksi terhadap stres karena terus-menerus harus menerjemahkan bahasa Jerman dan memahami etika antrean yang ketat.
 
 **Apa yang dialami Budi?**
 
@@ -100,7 +100,7 @@ Budi baru pindah ke Berlin untuk bekerja. Pada bulan kedua, ia mulai sering meng
 - *Apakah saya merasa enggan untuk berinteraksi dengan orang lokal karena takut salah bicara?*
 - *Apakah pola tidur saya berubah drastis sejak pindah ke sini?*
 
-Jika kamu menjawab "Ya" pada sebagian besar pertanyaan di atas, kemungkinan besar kamu sedang mengalami fase intens dari gejala gegar budaya.
+Jika kamu menjawab "Ya" pada sebagian besar pertanyaan di atas, mungkin kamu sedang mengalami gejala gegar budaya. Kelelahan dan perubahan tidur bisa juga punya penyebab lain, jadi periksakan ke dokter kalau keduanya tidak kunjung membaik.
 
 ## Ringkasan Gejala
 

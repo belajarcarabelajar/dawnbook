@@ -89,7 +89,7 @@
           "Bagian yang sehat mengambil alih tugas bagian yang rusak"
         ],
         "answer_index": 3,
-        "explanation": "Ini contoh perubahan fungsional: tugas berpindah dari area yang rusak ke area yang tidak rusak. Lewat terapi yang intensif, pasien dapat mengajar bagian yang sehat untuk mengambil alih, jadi yang berubah adalah pembagian tugasnya.",
+        "explanation": "Ini contoh perubahan fungsional: tugas berpindah dari area yang rusak ke area yang tidak rusak. Lewat terapi yang intensif, sebagian pasien dapat mengajar bagian yang sehat untuk mengambil alih, jadi yang berubah adalah pembagian tugasnya. Hasilnya berbeda pada tiap orang.",
         "evidence_quote": "pasien dapat \"mengajar\" bagian otak yang sehat untuk mengambil alih fungsi bagian yang rusak",
         "difficulty": "sedang"
       },

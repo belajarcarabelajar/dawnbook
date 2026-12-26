@@ -46,4 +46,8 @@ Sweezy, P. M. (1939). Demand under conditions of oligopoly. *Journal of Politica
 
 Tirole, J. (1988). *The theory of industrial organization*. MIT Press. [https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/](https://mitpress.mit.edu/9780262200714/the-theory-of-industrial-organization/)
 
+U.S. Department of Justice. (2024). *Herfindahl-Hirschman index*. [https://www.justice.gov/atr/herfindahl-hirschman-index](https://www.justice.gov/atr/herfindahl-hirschman-index)
+
+Undang-Undang Republik Indonesia Nomor 5 Tahun 1999 tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat. [https://jdih.kemenkeu.go.id/api/download/fullText/1999/5TAHUN~1999UU.HTM](https://jdih.kemenkeu.go.id/api/download/fullText/1999/5TAHUN~1999UU.HTM)
+
 Varian, H. R. (2014). *Intermediate microeconomics: A modern approach* (9th ed.). W. W. Norton & Company. [https://lccn.loc.gov/2015414032](https://lccn.loc.gov/2015414032)

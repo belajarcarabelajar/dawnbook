@@ -84,7 +84,7 @@ Target awalnya adalah **ketenangan pikiran**. Memiliki [dana darurat](/books/lit
 
 ### C. Literasi Investasi
 
-Mulailah belajar tentang instrumen yang melawan inflasi, seperti reksa dana atau emas. Ingat, investasi terbaik saat kamu berusia 20-an adalah **investasi pada keahlian diri sendiri** ([human capital](/books/human-capital-theory/)) untuk meningkatkan daya tawar di pasar kerja.
+Mulailah belajar tentang instrumen yang sering dipakai untuk melawan inflasi, seperti reksa dana atau emas. Nilai keduanya bisa turun, jadi jangan memakai dana darurat atau uang yang akan segera kamu perlukan. Ingat, investasi terbaik saat kamu berusia 20-an adalah **investasi pada keahlian diri sendiri** ([human capital](/books/human-capital-theory/)) untuk meningkatkan daya tawar di pasar kerja.
 
 ## Menghadapi Kenaikan Biaya Hidup
 

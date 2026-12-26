@@ -47,7 +47,7 @@ Mari kita bandingkan persepsi manusia akibat bias ini dengan fakta lapangan:
 | --- | --- | --- |
 | **Penyebab Kematian** | Banyak yang takut terorisme atau serangan hiu. | Penyakit jantung dan stroke jauh lebih mematikan. |
 | **Lotere** | Kita merasa punya peluang menang karena sering melihat pemenang di TV. | Peluang menang sangat kecil (1 banding jutaan), tapi kita tidak pernah melihat jutaan orang yang kalah di TV. |
-| **Investasi** | Investor takut pasar saham *crash* setelah melihat satu berita negatif. | Secara historis, pasar saham cenderung naik dalam jangka panjang. |
+| **Investasi** | Investor takut pasar saham *crash* setelah melihat satu berita negatif. | Secara historis, pasar saham cenderung naik dalam jangka panjang, tetapi harganya bisa jatuh sewaktu-waktu dan untungnya tidak dijamin. |
 
 *Kapan terakhir kali kamu mengubah keputusan besar hanya karena satu cerita menakutkan yang kamu dengar dari teman, meskipun data menunjukkan hal yang berbeda?*
 

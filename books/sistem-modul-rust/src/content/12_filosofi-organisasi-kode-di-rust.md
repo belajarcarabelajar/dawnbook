@@ -48,6 +48,7 @@ src/
 │   ├── mod.rs
 │   └── auth_service.rs
 └── utils/           # Helper fungsi yang umum
+    ├── mod.rs
     └── hash.rs
 ```
 
