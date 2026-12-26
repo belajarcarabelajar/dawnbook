@@ -70,6 +70,8 @@ Sama seperti jenis radiasi lainnya, keselamatan terhadap radiasi beta bergantung
    - *Tips:* Gunakan penjepit (forceps) atau alat kendali jarak jauh saat menangani isotop beta.
 3. **Perisai (Shielding):** Gunakan perisai plastik atau akrilik yang sesuai antara pekerja dan sumber radiasi.
 
+Sumber radiasi hanya boleh ditangani orang yang terlatih dan diawasi petugas proteksi radiasi, jadi kalau kamu menemukan benda yang diduga sumber radiasi, jangan menyentuhnya, menjauhlah, lalu laporkan. Untuk sumber positron, perisai plastik saja tidak cukup, karena anihilasi positron menghasilkan sinar gamma yang menembus plastik dan memerlukan perisai yang jauh lebih padat, seperti timbal.
+
 ### 5. Keselamatan di Laboratorium dan Industri
 
 #### 1. Laboratorium Medis (Isotop ${}^{32}\text{P}$)

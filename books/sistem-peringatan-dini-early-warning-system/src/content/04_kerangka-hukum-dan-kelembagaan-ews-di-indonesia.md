@@ -63,4 +63,4 @@ Untuk mengatasi ini, BNPB mendorong program Desa Tangguh Bencana dan integrasi I
 
 ### 4. Apa yang Bisa Kamu Pelajari
 
-Sebagai warga, kamu cukup tahu ke mana harus merujuk. Simpan nomor BPBD setempat, unduh aplikasi InfoBMKG dan InaRISK, dan kenali sirene di lingkungan kamu. Ketika pesan peringatan datang, rantai hukum sudah bekerja; tugas kamu melengkapi rantai terakhir dengan bertindak cepat dan tertib.
+Sebagai warga, kamu cukup tahu ke mana harus merujuk. Simpan nomor BPBD setempat, unduh aplikasi InfoBMKG dan InaRISK, dan kenali sirene di lingkungan kamu. Ketika pesan peringatan datang, rantai hukum sudah bekerja; tugas kamu melengkapi rantai terakhir dengan bertindak cepat dan tertib. Ada satu keadaan ketika kamu tidak perlu menunggu pesan: kalau kamu berada di pantai atau dekat muara dan merasakan gempa yang kuat atau lama, segera pergi ke tempat tinggi begitu kamu bisa bergerak. Tetaplah di sana sampai ada pernyataan resmi bahwa keadaan sudah aman.

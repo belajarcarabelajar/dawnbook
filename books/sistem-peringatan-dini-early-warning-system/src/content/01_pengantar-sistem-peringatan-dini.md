@@ -92,6 +92,6 @@ Setiap bab ditutup dengan tindakan kecil untuk kamu coba minggu ini.
 
 **Mengapa peringatan terkadang meleset?** Karena ketidakpastian data, ambang batas sensitif, dan gangguan komunikasi. Sistem yang baik mengurangi peluang meleset lewat kalibrasi dan evaluasi.
 
-**Apa yang dapat kamu lakukan hari ini?** Kenali sumber resmi di wilayah kamu, simpan dua saluran cadangan, hafalkan rute evakuasi terdekat, dan ajak satu anggota keluarga untuk gladi sepuluh menit.
+**Apa yang dapat kamu lakukan hari ini?** Kenali sumber resmi di wilayah kamu, simpan dua saluran cadangan, hafalkan rute evakuasi terdekat, dan ajak satu anggota keluarga untuk gladi sepuluh menit. Kalau kamu tinggal di pesisir, sepakati juga bahwa gempa yang kuat atau lama adalah tanda untuk langsung pergi ke tempat tinggi, tanpa menunggu sirene atau pesan.
 
 Dengan bekal ini, kamu punya peta jalan yang membuat peringatan terasa konkret dan terhubung dengan keputusan kamu.

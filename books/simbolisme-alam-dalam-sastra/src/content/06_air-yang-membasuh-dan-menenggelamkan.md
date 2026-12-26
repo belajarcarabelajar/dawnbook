@@ -38,6 +38,8 @@ Ketika seorang tokoh jatuh ke air lalu berhasil keluar, pembaca sastra jarang me
 
 Satu adegan bahkan bisa memikul dua bacaan sekaligus. Bayangkan seorang tokoh perempuan yang lama tertekan lalu menceburkan diri ke danau. Ia mungkin sedang menyerah pada tekanan yang menghimpitnya. Ia mungkin juga sedang membasuh dirinya yang lama supaya bisa menjadi orang lain. Cerita di sekitarnya yang menentukan bacaan mana yang lebih kuat.
 
+Bacaan seperti ini hanya berlaku di dalam cerita. Kalau kamu sendiri sedang tertekan sampai terpikir untuk menyakiti diri atau mengakhiri hidup, jangan sendirian, ceritakan kepada orang yang kamu percaya, dan segera temui psikolog atau psikiater, atau datang ke IGD rumah sakit terdekat.
+
 ### Dingin, Hangat, Tenang, Bergolak
 
 Tekstur dan suhu air memberi penulis alat yang halus. Air kolam yang diam dapat menggambarkan kebuntuan, rasa bosan, atau perenungan diri yang berlebihan sampai mendekati narsisme. Air jeram dan air badai dapat menggambarkan amarah atau konflik batin yang meledak. Air dingin sering membawa kenyataan pahit, pikiran yang jernih tetapi kejam, atau gairah yang padam. Air hangat lebih dekat dengan rasa nyaman, perlindungan seperti di dalam rahim, dan kasih sayang.
