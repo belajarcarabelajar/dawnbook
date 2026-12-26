@@ -1,0 +1,1457 @@
+{
+  "book": "literasi-keuangan",
+  "chapters": {
+    "content/01_pengantar-literasi-keuangan.html": [
+      {
+        "question": "Seorang lulusan kelas keuangan paham cara kerja anggaran dan pernah menyusunnya dengan rapi. Namun, ia menyerahkan semua urusan uangnya kepada kakaknya karena takut salah mengambil langkah. Unsur literasi keuangan versi OJK mana yang masih kurang?",
+        "options": [
+          "Keterampilan",
+          "Keyakinan",
+          "Perencanaan",
+          "Pengetahuan"
+        ],
+        "answer_index": 1,
+        "explanation": "OJK menyebut tiga unsur: pengetahuan, keterampilan, dan keyakinan. Orang ini sudah paham dan sudah bisa menyusun anggaran, jadi dua unsur lainnya terpenuhi. Perencanaan adalah hal yang ikut membaik saat literasi naik.",
+        "evidence_quote": "literasi keuangan adalah pengetahuan, keterampilan, dan keyakinan yang memengaruhi sikap dan perilaku",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Empat orang baru menamatkan kursus keuangan yang sama. Siapa yang paling mungkin merasakan manfaat literasi keuangannya?",
+        "options": [
+          "Orang yang belanja mengikuti anggaran buatannya",
+          "Orang yang membahas isi kursus dengan teman sekantornya",
+          "Orang yang merangkum materi kursus menjadi catatan rapi",
+          "Orang yang melanjutkan ke kursus investasi yang lebih dalam"
+        ],
+        "answer_index": 0,
+        "explanation": "Manfaat literasi keuangan baru terasa saat keterampilannya dipraktikkan setiap hari. Kursus lanjutan, rangkuman, dan obrolan menambah pemahaman, sedangkan belanja sesuai anggaran sudah berupa penerapan.",
+        "evidence_quote": "Literasi keuangan baru terasa manfaatnya ketika keterampilan tersebut kamu praktikkan setiap hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan sudah mengenal macam-macam instrumen investasi, tetapi ia bingung berapa rupiah yang bisa ia sisihkan untuk investasi tiap bulan. Hal mana yang paling langsung membantunya?",
+        "options": [
+          "Pelacakan pengeluaran hariannya",
+          "Pemahaman tentang diversifikasi",
+          "Kemampuan membaca tren pasar",
+          "Perencanaan persiapan pensiunnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang belum ia ketahui adalah posisi keuangannya sendiri. Dengan melacak pengeluaran harian, peluang yang bisa diinvestasikan lebih mudah terlihat. Diversifikasi dan tren berguna untuk memilih instrumen, padahal ia sudah mengenal pilihannya.",
+        "evidence_quote": "Melacak pengeluaran harian dan melihat peluang mana saja yang bisa diinvestasikan jadi lebih mudah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pekerja mulai memahami arus uang masuk dan keluarnya. Rangkaian akibat mana yang diharapkan muncul setelah itu?",
+        "options": [
+          "Anggaran tersusun baik, lalu pendapatan naik",
+          "Anggaran tersusun baik, lalu utang berkurang",
+          "Pendapatan naik, lalu tujuan keuangan tercapai",
+          "Utang berkurang, lalu anggaran tersusun baik"
+        ],
+        "answer_index": 1,
+        "explanation": "Paham arus kas menjadi bekal untuk merancang anggaran. Dari anggaran yang baik itulah utang berkurang dan tujuan keuangan lebih cepat tercapai. Pendapatan sendiri tidak disebut ikut naik.",
+        "evidence_quote": "Kalau sudah paham arus kas pendapatan dan pengeluaran, kamu bisa merancang anggaran dengan baik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang pertama menolak pinjol yang tidak berizin. Orang kedua menolak instrumen legal yang risikonya terlalu tinggi baginya. Manfaat literasi keuangan apa yang masing-masing mereka rasakan?",
+        "options": [
+          "Orang pertama mengurangi risiko, orang kedua aman dari penipuan",
+          "Orang pertama pintar berinvestasi, orang kedua mengurangi risiko",
+          "Orang pertama aman dari penipuan, orang kedua juga aman dari penipuan",
+          "Orang pertama aman dari penipuan, orang kedua mengurangi risiko"
+        ],
+        "answer_index": 3,
+        "explanation": "Pinjol ilegal dan investasi bodong termasuk urusan penipuan. Instrumen legal pun punya risiko, dan orang yang paham bisa menghindari yang risikonya tinggi. Jadi produk yang sah belum tentu cocok untukmu.",
+        "evidence_quote": "Orang yang melek finansial jarang termakan tawaran investasi bodong atau pinjol ilegal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata, \"Literasi keuangan itu urusan orang yang sudah berinvestasi.\" Kejadian mana yang paling jelas menunjukkan bahwa cakupannya lebih luas?",
+        "options": [
+          "Seorang pensiunan mempelajari tren harga emas sebelum membelinya",
+          "Seorang manajer menimbang obligasi mana yang cocok untuk dana pensiun",
+          "Seorang pelajar menimbang apakah sepatu baru itu kebutuhan atau keinginan",
+          "Seorang pedagang membagi modalnya ke saham, emas, dan reksa dana"
+        ],
+        "answer_index": 2,
+        "explanation": "Membedakan kebutuhan dan keinginan termasuk ruang lingkup literasi keuangan, dan siapa pun bisa melakukannya tanpa berinvestasi. Tiga kejadian lainnya masih seputar praktik investasi, sehingga justru cocok dengan ucapan temanmu.",
+        "evidence_quote": "Tahu bedanya kebutuhan dengan keinginan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pekerja rutin menabung untuk beberapa tujuan, berinvestasi, dan membayar pajak. Kalau ia dirawat lama di rumah sakit, seluruh biayanya harus keluar dari tabungannya sendiri. Bagian literasi keuangan mana yang paling perlu ia pelajari berikutnya?",
+        "options": [
+          "Menyiapkan beragam tabungan",
+          "Mengenali sumber pemasukan",
+          "Mengerti peran asuransi",
+          "Memahami cara kerja utang"
+        ],
+        "answer_index": 2,
+        "explanation": "Asuransi masuk ruang lingkup literasi keuangan karena perannya sebagai proteksi diri. Tabungannya sudah berjalan, sedangkan pemasukan dan utang menyangkut hal lain di luar perlindungan.",
+        "evidence_quote": "Mengerti peran asuransi untuk proteksi diri.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di sebuah daerah, pengguna paylater dan dompet digital melonjak dalam setahun. Pemahaman keuangan warganya masih rendah dan belum berubah. Apa yang paling mungkin terjadi?",
+        "options": [
+          "Warga makin tertinggal karena akses keuangannya menyempit",
+          "Warga ikut melek finansial karena makin sering bertransaksi",
+          "Warga lebih mudah menyusun anggaran karena transaksinya tercatat",
+          "Warga lebih gampang tertipu atau terbawa belanja konsumtif"
+        ],
+        "answer_index": 3,
+        "explanation": "Akses yang mudah tanpa literasi yang cukup membuat orang gampang tertipu atau terjerat gaya hidup konsumtif. Sering memakai aplikasi dan paham mengelola uang adalah dua hal yang berbeda.",
+        "evidence_quote": "Kalau literasi kamu rendah, kamu bisa gampang tertipu atau terjerat gaya hidup konsumtif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Indeks literasi keuangan nasional naik. Seorang pejabat lalu mengusulkan agar edukasi keuangan di pelosok dikurangi. Apa yang luput dari usulannya?",
+        "options": [
+          "Indeks nasional bisa naik meski pelosok masih tertinggal",
+          "Indeks nasional masih tergolong rendah meski sudah naik",
+          "Indeks nasional bisa turun lagi bila layanan digital bertambah",
+          "Indeks nasional hanya dihitung dari warga yang tinggal di kota"
+        ],
+        "answer_index": 0,
+        "explanation": "Capaian nasional tergolong baik, tetapi penyebarannya belum merata dan masih ada kesenjangan antara kota dan pelosok. Karena teknologi perbankan terus berkembang, edukasi justru dituntut lebih merata.",
+        "evidence_quote": "Masih ada kesenjangan antara masyarakat kota dan pelosok daerah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang sama-sama melek finansial. Yang satu mendahulukan dana untuk membeli rumah, yang lain mendahulukan dana pensiun. Bagaimana memahami perbedaan ini?",
+        "options": [
+          "Janggal, sebab orang yang melek finansial akan mendahulukan pensiun",
+          "Wajar, sebab literasi membekali orang memilih sendiri arah uangnya",
+          "Wajar, sebab literasi berhenti pada urusan belanja dan tagihan harian",
+          "Janggal, sebab literasi menuntun orang ke urutan tujuan yang seragam"
+        ],
+        "answer_index": 1,
+        "explanation": "Inti literasi keuangan adalah bekal untuk menentukan apa yang mau kamu lakukan dengan uangmu. Rumah dan pensiun sama-sama contoh tujuan yang perencanaannya jadi lebih terarah.",
+        "evidence_quote": "literasi keuangan membekali kamu untuk menentukan apa yang mau kamu lakukan dengan uangmu",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_konsep-dasar-keuangan-pribadi.html": [
+      {
+        "question": "Seorang perajin pernah membuat satu pola rajut, dan pola itu terus terjual di toko digital tanpa ia kerjakan lagi. Tiap akhir pekan ia mengajar merajut dengan bayaran per jam. Bagaimana menggolongkan kedua pemasukannya?",
+        "options": [
+          "Penjualan pola aktif, mengajar pasif",
+          "Penjualan pola aktif, mengajar juga aktif",
+          "Penjualan pola pasif, mengajar aktif",
+          "Penjualan pola portofolio, mengajar aktif"
+        ],
+        "answer_index": 2,
+        "explanation": "Pola itu aset yang sudah dibangun sebelumnya, mirip royalti buku, sehingga hasilnya pasif. Mengajar menukar waktu dan tenaga dengan uang. Golongan portofolio berlaku untuk selisih harga jual dan beli investasi.",
+        "evidence_quote": "Hasil dari sistem atau aset yang sudah kamu bangun sebelumnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menerima dividen dari saham yang ia pegang. Setahun kemudian ia menjual saham itu di atas harga belinya. Bagaimana menggolongkan kedua hasil tersebut?",
+        "options": [
+          "Dividennya pasif, selisih jualnya juga pasif",
+          "Dividennya portofolio, selisih jualnya juga portofolio",
+          "Dividennya pasif, selisih jualnya portofolio",
+          "Dividennya portofolio, selisih jualnya pasif"
+        ],
+        "answer_index": 2,
+        "explanation": "Satu aset bisa memberi dua jenis pendapatan. Dividen datang selama saham dipegang, sehingga termasuk pasif. Selisih harga jual dan beli disebut capital gain, dan itulah pendapatan portofolio.",
+        "evidence_quote": "Keuntungan dari selisih harga jual dan beli investasi (capital gain).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tagihan listrik dan biaya internet sama-sama datang setiap bulan. Mengapa listrik digolongkan sebagai pengeluaran variabel, sedangkan internet pengeluaran tetap?",
+        "options": [
+          "Kebutuhan listrik kurang mendesak",
+          "Biaya listrik lebih kecil jumlahnya",
+          "Tagihan listrik lebih mudah ditunda",
+          "Nominal listrik mengikuti pemakaian"
+        ],
+        "answer_index": 3,
+        "explanation": "Penentunya adalah apakah nominalnya nyaris sama setiap bulan. Datangnya tagihan secara rutin belum cukup, sebab angka listrik naik turun mengikuti kebiasaanmu. Karena itu, kamu punya kendali lebih besar untuk menghematnya.",
+        "evidence_quote": "tagihan listrik yang mengikuti pemakaian",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pengeluaran tetap seorang karyawan Rp4 juta dan pengeluaran variabelnya Rp2 juta sebulan. Bulan ini pendapatannya mendadak turun menjadi Rp5 juta. Penghematan minimum apa yang paling realistis agar arus kasnya tidak negatif?",
+        "options": [
+          "Memotong Rp1 juta dari pengeluaran tetap",
+          "Memotong Rp2 juta dari pengeluaran tetap",
+          "Memotong Rp1 juta dari pengeluaran variabel",
+          "Memotong Rp2 juta dari pengeluaran variabel"
+        ],
+        "answer_index": 2,
+        "explanation": "Total pengeluarannya Rp6 juta, jadi selisihnya dengan pendapatan Rp1 juta. Pengeluaran tetap sulit diubah mendadak karena terikat kontrak atau kewajiban. Ruang gerak yang lebih besar ada di pengeluaran variabel.",
+        "evidence_quote": "Pengeluaran tetap cukup sulit diubah mendadak karena terikat kontrak atau kewajiban.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang menyebut tanahnya aset lancar karena ada pembeli yang siap membayar tunai minggu ini, dengan harga separuh dari nilai pasar. Apa yang ia lupakan tentang aset lancar?",
+        "options": [
+          "Nilainya cukup kecil untuk kebutuhan sehari-hari",
+          "Hasilnya masuk secara rutin selama aset itu dimiliki",
+          "Bentuknya berupa uang yang tersimpan di rekening",
+          "Pencairannya cepat dengan nilai yang tetap terjaga"
+        ],
+        "answer_index": 3,
+        "explanation": "Kecepatan saja belum cukup, sebab aset lancar juga harus bisa dicairkan tanpa merusak nilainya. Tanah yang dilepas separuh harga gagal pada syarat itu. Reksa dana pasar uang menunjukkan bahwa aset lancar tidak harus berupa saldo rekening.",
+        "evidence_quote": "Harta yang cepat dicairkan dalam kurun waktu kurang dari setahun tanpa merusak nilainya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mencicil belanja PayLater setiap bulan selama enam bulan. Ia juga mencicil mobil setiap bulan selama empat tahun. Apa yang membuat keduanya masuk golongan liabilitas yang berbeda?",
+        "options": [
+          "Rentang waktu sampai utangnya lunas",
+          "Besarnya cicilan yang dibayar tiap bulan",
+          "Seberapa sering cicilannya jatuh tempo",
+          "Jenis barang yang dibeli dengan utang itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Liabilitas dibagi menurut waktu jatuh temponya: lunas dalam setahun termasuk jangka pendek, lebih dari setahun termasuk jangka panjang. Keduanya sama-sama dicicil bulanan, jadi jadwal cicilan tidak membedakan apa pun.",
+        "evidence_quote": "Kewajiban yang tenornya lebih dari setahun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pegawai bergaji Rp6 juta sebulan. Ia punya tabungan Rp20 juta, motor senilai Rp15 juta, dan emas Rp10 juta. Sisa utangnya Rp5 juta di kartu kredit dan Rp25 juta pinjaman pendidikan. Berapa kekayaan bersihnya?",
+        "options": [
+          "Rp45 juta",
+          "Rp21 juta",
+          "Rp40 juta",
+          "Rp15 juta"
+        ],
+        "answer_index": 3,
+        "explanation": "Asetnya Rp45 juta dan seluruh utangnya Rp30 juta, sehingga tersisa Rp15 juta. Gaji termasuk arus kas, jadi tidak ikut dijumlahkan. Utang jangka panjang tetap mengurangi kekayaan bersih meski lunasnya masih lama.",
+        "evidence_quote": "ukuran kekayaanmu adalah besar harta yang tersisa setelah dipotong semua utang yang mengikutinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang memakai Rp10 juta dari tabungannya untuk melunasi utang Rp10 juta. Apa yang terjadi pada kekayaan bersihnya tepat setelah pelunasan itu?",
+        "options": [
+          "Naik, karena beban utangnya berkurang Rp10 juta",
+          "Tetap, karena aset dan utangnya turun sama besar",
+          "Naik, karena uangnya kini bebas dari cicilan bulanan",
+          "Turun, karena saldo tabungannya berkurang Rp10 juta"
+        ],
+        "answer_index": 1,
+        "explanation": "Kekayaan bersih adalah aset dikurangi utang. Tabungan turun Rp10 juta dan utang juga turun Rp10 juta, sehingga selisihnya sama seperti sebelumnya. Melihat satu sisi saja membuat angkanya tampak naik atau turun.",
+        "evidence_quote": "Angka ini didapat dari total semua aset dikurangi total semua utang.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pensiunan memiliki rumah dan tanah bernilai besar dengan sedikit utang. Namun, tiap bulan ia meminjam uang supaya bisa menutup biaya makan dan listrik. Bagaimana membaca kondisinya?",
+        "options": [
+          "Kekayaan bersihnya negatif, arus kasnya positif",
+          "Kekayaan bersihnya besar, arus kasnya negatif",
+          "Kekayaan bersihnya negatif, arus kasnya negatif",
+          "Kekayaan bersihnya besar, arus kasnya positif"
+        ],
+        "answer_index": 1,
+        "explanation": "Kekayaan bersih memotret harta dikurangi utang, sedangkan arus kas menelusuri uang masuk dan keluar. Harta yang besar tidak menjamin uang bulanan cukup. Perlu meminjam untuk kebutuhan adalah tanda arus kas negatif.",
+        "evidence_quote": "Ini adalah lampu merah yang memaksa kamu mencari pinjaman sekadar untuk menutupi kebutuhan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pendapatan seseorang naik dari Rp8 juta menjadi Rp10 juta sebulan. Pada saat yang sama, pengeluarannya naik dari Rp7 juta menjadi Rp9,5 juta. Apa yang terjadi pada arus kasnya?",
+        "options": [
+          "Masih positif dengan sisa yang mengecil",
+          "Masih positif dengan sisa yang sama besar",
+          "Berubah negatif karena pengeluarannya naik",
+          "Masih positif dengan sisa yang membesar"
+        ],
+        "answer_index": 0,
+        "explanation": "Sebelumnya tersisa Rp1 juta, sekarang Rp500 ribu. Arus kas dihitung dari pendapatan dikurangi pengeluaran, sehingga kenaikan pendapatan bisa tertutup oleh pengeluaran yang naik lebih besar.",
+        "evidence_quote": "Pendapatan mengalahkan pengeluaran. Ada sisa uang yang aman untuk ditabung",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_anggaran-dan-perencanaan-keuangan.html": [
+      {
+        "question": "Gaji kotor seorang karyawan Rp10 juta sebulan, dan pajaknya Rp500 ribu. Ia juga menerima hasil freelance bersih Rp1 juta dan tunjangan bersih Rp500 ribu. Angka mana yang menjadi dasar anggaran bulanannya?",
+        "options": [
+          "Rp11 juta",
+          "Rp10,5 juta",
+          "Rp11,5 juta",
+          "Rp9,5 juta"
+        ],
+        "answer_index": 0,
+        "explanation": "Dasar anggaran adalah semua uang yang masuk setelah pajak: Rp9,5 juta dari gaji, ditambah Rp1 juta dan Rp500 ribu. Memakai gaji kotor membuat anggaran terlalu besar, sedangkan melupakan freelance atau tunjangan membuatnya terlalu kecil.",
+        "evidence_quote": "Langkah pertama adalah menghitung semua uang yang masuk setelah pajak (pendapatan bersih).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang membayar langganan streaming film dengan harga yang sama setiap bulan. Bagaimana pos ini dicatat dalam anggarannya?",
+        "options": [
+          "Biaya tetap yang tergolong keinginan",
+          "Biaya tetap yang tergolong kebutuhan",
+          "Biaya variabel yang tergolong keinginan",
+          "Biaya variabel yang tergolong kebutuhan"
+        ],
+        "answer_index": 0,
+        "explanation": "Ada dua pertanyaan yang terpisah. Jumlahnya sama tiap bulan, jadi biayanya tetap. Fungsinya menambah kenyamanan, jadi termasuk keinginan. Tagihan yang rutin tidak otomatis menjadi kebutuhan.",
+        "evidence_quote": "Biaya tetap adalah pengeluaran yang jumlahnya sama setiap bulan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pendapatan bersih seseorang Rp6 juta sebulan, dan ia memakai aturan 50/30/20. Cicilan utangnya Rp700 ribu sebulan. Menurut aturan ini, berapa yang tersisa untuk tabungan bulan itu?",
+        "options": [
+          "Rp1,2 juta",
+          "Rp500 ribu",
+          "Rp2,3 juta",
+          "Rp1,1 juta"
+        ],
+        "answer_index": 1,
+        "explanation": "Tabungan dan pembayaran utang berbagi kelompok yang sama, yaitu 20% atau Rp1,2 juta. Setelah cicilan Rp700 ribu, tersisa Rp500 ribu. Menganggap Rp1,2 juta seluruhnya untuk tabungan berarti lupa bahwa cicilan ikut mengambil jatahnya.",
+        "evidence_quote": "20% untuk tabungan dan bayar utang.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang memakai anggaran berbasis nol. Setelah semua pos terisi, masih ada Rp600 ribu yang belum tercatat di pos mana pun. Langkah mana yang sesuai dengan metode ini?",
+        "options": [
+          "Membelanjakannya sampai saldo rekeningnya nol",
+          "Mencatatnya sebagai pendapatan bulan depan",
+          "Memberinya pos, misalnya tambahan tabungan",
+          "Membiarkannya di rekening untuk berjaga-jaga"
+        ],
+        "answer_index": 2,
+        "explanation": "Nol di sini berarti setiap rupiah sudah punya tugas, termasuk tugas menjadi tabungan. Uang yang dibiarkan tanpa pos belum memenuhi aturan itu. Menghabiskannya untuk belanja juga keliru, sebab tabungan pun dihitung sebagai alokasi.",
+        "evidence_quote": "Di sini, setiap rupiah ditugaskan ke pos masing-masing sampai saldo menjadi nol.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengguna sistem amplop mendapati amplop ngopinya kosong pada tanggal 20. Amplop bukunya masih berisi Rp150 ribu. Apa yang diminta aturan sistem ini?",
+        "options": [
+          "Membayar kopi lewat rekening sampai gajian",
+          "Meminjam isi amplop buku lalu mencatatnya",
+          "Memotong isi amplop ngopi bulan depan",
+          "Berhenti ngopi di kafe sampai bulan depan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kekuatan sistem amplop ada pada batas langsung di tiap kategori: kalau habis, belanja di kategori itu berhenti dulu. Mengambil dari amplop atau sumber lain membuat batas itu tidak bekerja.",
+        "evidence_quote": "kamu tak boleh berbelanja untuk kategori itu lagi sampai bulan depan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pendapatan seseorang Rp8 juta. Rencananya: kebutuhan Rp4,5 juta, keinginan Rp2,5 juta, dan tabungan Rp1,5 juta. Perbaikan mana yang sebaiknya ia lakukan?",
+        "options": [
+          "Mengurangi pos kebutuhan sebesar Rp500 ribu",
+          "Mengurangi pos tabungan sebesar Rp500 ribu",
+          "Mengurangi pos keinginan sebesar Rp500 ribu",
+          "Mengurangi pos keinginan sebesar Rp2 juta"
+        ],
+        "answer_index": 2,
+        "explanation": "Total rencananya Rp8,5 juta, jadi lebih Rp500 ribu dari pendapatan. Saat rencana melebihi pendapatan, porsi yang dikurangi adalah keinginan. Angka Rp2 juta adalah jatah keinginan setelah dipotong.",
+        "evidence_quote": "Jika lebih, kurangi porsi pengeluaran pada bagian \"keinginan\".",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Belanja makan di luar seseorang bulan ini melewati rencana sebesar Rp300 ribu. Ia ingin target tabungannya bertahan. Penyesuaian mana yang paling cocok untuk bulan depan?",
+        "options": [
+          "Menambah jatah makan di luar tanpa mengubah pos lain",
+          "Memotong jatah hiburan untuk menutup selisihnya",
+          "Memotong setoran tabungan untuk menutup selisihnya",
+          "Memakai angka rencana yang sama tanpa perubahan"
+        ],
+        "answer_index": 1,
+        "explanation": "Anggaran dipakai sebagai panduan yang fleksibel, dan selisihnya ditutup dengan mengurangi hiburan atau membawa bekal. Menambah satu pos tanpa mengurangi pos lain membuat total rencana ikut membengkak.",
+        "evidence_quote": "kamu bisa kurangi anggaran hiburan bulan depan untuk menutupi selisihnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepasang suami istri ingin mengumpulkan uang muka rumah dalam empat tahun. Mereka menyebutnya tujuan jangka panjang. Bagaimana menggolongkan tujuan itu?",
+        "options": [
+          "Jangka panjang, karena rumahnya dihuni puluhan tahun",
+          "Jangka panjang, karena dana yang dibutuhkan besar",
+          "Jangka pendek, karena uangnya disisihkan tiap bulan",
+          "Jangka menengah, karena targetnya empat tahun lagi"
+        ],
+        "answer_index": 3,
+        "explanation": "Golongan tujuan ditentukan oleh kapan dananya ditargetkan siap. Empat tahun berada di rentang 1 sampai 5 tahun. Lama rumah dihuni dan cara menyetor tidak mengubah golongannya.",
+        "evidence_quote": "**Tujuan Jangka Menengah (1-5 tahun)**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah keluarga menargetkan Rp100 juta dalam lima tahun dan sanggup menyisihkan Rp1,5 juta per bulan. Bila hasil investasi tidak dihitung, apa kesimpulannya?",
+        "options": [
+          "Terkumpul Rp90 juta, target belum tercapai",
+          "Terkumpul Rp108 juta, target sudah terlewati",
+          "Terkumpul Rp100 juta, target pas tercapai",
+          "Terkumpul Rp75 juta, target belum tercapai"
+        ],
+        "answer_index": 0,
+        "explanation": "Lima tahun sama dengan 60 bulan, dan 60 kali Rp1,5 juta adalah Rp90 juta. Hasil investasi bisa menambah angka ini, tetapi di sini belum dihitung.",
+        "evidence_quote": "Jika rutin menabung Rp2.000.000 per bulan, dalam 5 tahun mereka bakal mengumpulkan Rp120.000.000.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang rajin mencatat pengeluarannya tiap hari dan menyimpan semua struknya. Di akhir bulan ia tetap tidak tahu apakah anggarannya berjalan baik. Langkah mana yang masih kurang?",
+        "options": [
+          "Memisahkan biaya tetap dari biaya variabelnya",
+          "Membandingkan rencana dengan pengeluaran aslinya",
+          "Menghubungkan catatannya dengan rekening bank",
+          "Menghitung ulang pendapatan bersih bulanannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Catatan harian baru menyediakan datanya. Saat meninjau anggaran minimal sebulan sekali, kamu menyandingkan angka rencana dengan pengeluaran asli, lalu menyesuaikan pos yang meleset. Aplikasi yang terhubung ke bank hanya mempermudah pencatatannya.",
+        "evidence_quote": "Bandingkan angka rencana dengan pengeluaran asli.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_menabung-dan-berinvestasi.html": [
+      {
+        "question": "Sebuah tabungan memberi bunga 1% setahun, sementara harga barang naik 4% pada tahun yang sama. Tidak ada setoran, penarikan, atau biaya. Bagaimana keadaan uang itu setelah setahun?",
+        "options": [
+          "Saldonya berkurang, daya belinya ikut turun",
+          "Saldonya bertambah, daya belinya tetap sama",
+          "Saldonya bertambah, daya belinya ikut naik",
+          "Saldonya bertambah, daya belinya turun"
+        ],
+        "answer_index": 3,
+        "explanation": "Angka di rekening memang naik 1%, tetapi harga barang naik lebih cepat. Itulah yang dimaksud tabungan kalah oleh inflasi. Karena saldonya tetap bertambah, penurunan daya beli ini tidak terlihat dari buku tabungan.",
+        "evidence_quote": "imbal hasilnya juga kecil sehingga uang tabungan sering kali kalah oleh laju inflasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menaruh seluruh dana daruratnya di saham karena potensi hasilnya lebih tinggi. Risiko apa yang paling mengganggu fungsi dana darurat itu?",
+        "options": [
+          "Nilainya bisa sedang turun saat uangnya dibutuhkan",
+          "Pencairannya dikenai denda sebelum tanggal jatuh tempo",
+          "Nilainya hampir pasti kalah oleh inflasi jangka panjang",
+          "Dividennya terlalu kecil untuk dijadikan penghasilan rutin"
+        ],
+        "answer_index": 0,
+        "explanation": "Dana darurat harus siap dipakai kapan saja, sedangkan nilai investasi bisa naik turun. Kalah oleh inflasi adalah kelemahan tabungan, dan denda sebelum jatuh tempo adalah ciri deposito.",
+        "evidence_quote": "investasi umumnya membawa risiko fluktuasi nilai aset",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menaruh uang kuliah yang harus dibayar empat bulan lagi ke deposito bertenor 12 bulan. Masalah apa yang akan ia hadapi?",
+        "options": [
+          "Bunganya lebih kecil daripada bunga tabungan biasa",
+          "Nilai pokoknya turun mengikuti pergerakan pasar",
+          "Terkena sanksi denda saat mencairkannya lebih awal",
+          "Bunganya berubah mengikuti kinerja pengelolanya"
+        ],
+        "answer_index": 2,
+        "explanation": "Deposito menawarkan bunga pasti yang lebih tinggi daripada tabungan biasa, dengan syarat uangnya ditahan sampai jatuh tempo. Karena itu, tenornya perlu cocok dengan kapan uangnya dipakai.",
+        "evidence_quote": "Terdapat sanksi denda kalau kamu memaksa mencairkan dana sebelum tanggal jatuh temponya tiba.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu ingin memastikan depositonya masuk jaminan Lembaga Penjamin Simpanan (LPS). Hal mana yang perlu ia cocokkan dengan ketentuan LPS?",
+        "options": [
+          "Tujuan simpanan dan toleransi risikonya",
+          "Besar denda dan cara pencairannya",
+          "Nominal simpanan dan tingkat bunganya",
+          "Lama tenor dan tanggal jatuh temponya"
+        ],
+        "answer_index": 2,
+        "explanation": "Jaminan LPS berlaku selama nominal dan tingkat bunga deposito memenuhi syarat. Bunga yang tinggi memang menarik, tetapi tingkat bunga itu juga ikut menentukan apakah simpananmu dijamin. Cek ketentuan yang sedang berlaku.",
+        "evidence_quote": "selama nominal dan tingkat bunganya memenuhi syarat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Obligasi sebuah perusahaan menawarkan kupon lebih tinggi daripada obligasi negara. Hal apa yang paling menentukan besar risiko obligasi perusahaan itu?",
+        "options": [
+          "Jadwal kuponnya, bulanan atau per kuartal",
+          "Besarnya dividen yang dibagikan perusahaan",
+          "Kondisi keuangan perusahaan yang menerbitkannya",
+          "Keahlian manajer investasi yang mengelolanya"
+        ],
+        "answer_index": 2,
+        "explanation": "Membeli obligasi berarti meminjamkan modal, jadi risikonya bergantung pada kondisi keuangan pihak yang berutang kepadamu. Obligasi negara tergolong minim risiko karena dijamin undang-undang. Manajer investasi berperan di reksa dana.",
+        "evidence_quote": "risiko obligasi korporasi bergantung pada kondisi keuangan perusahaannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Harga saham satu perusahaan ambruk, dan saham itu termasuk isi sebuah reksa dana. Mengapa kerugian investor reksa dana cenderung lebih tertahan daripada orang yang seluruh uangnya ada di saham tersebut?",
+        "options": [
+          "Dananya dijamin lembaga simpanan",
+          "Dananya tersebar di banyak aset lain",
+          "Dananya dipinjamkan dengan bunga pasti",
+          "Dananya diganti manajer investasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Diversifikasi membuat satu aset yang jatuh hanya memengaruhi sebagian modal. Risikonya tertahan, dan nilainya tetap bisa turun. Jaminan LPS dan bunga pasti adalah ciri deposito.",
+        "evidence_quote": "Modalnya disebar ke puluhan atau ratusan aset berbeda sehingga risikonya tertahan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang karyawan berniat menabung dari uang yang masih ada di akhir bulan. Sudah tiga bulan tabungannya kosong. Perubahan mana yang paling langsung menyentuh penyebabnya?",
+        "options": [
+          "Mengecek saldo lebih sering menjelang akhir bulan",
+          "Mencari rekening dengan bunga lebih tinggi",
+          "Menulis tujuan tabungannya dengan lebih jelas",
+          "Memindahkan uang tabungan begitu gaji diterima"
+        ],
+        "answer_index": 3,
+        "explanation": "Masalahnya terletak pada urutan: tabungan menunggu sisa, sedangkan sisanya habis lebih dulu. Menyisihkan di awal membalik urutan itu. Tujuan yang jelas menambah motivasi, tetapi uangnya masih bisa terpakai duluan.",
+        "evidence_quote": "Jangan pernah menunggu sisa uang di akhir bulan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menyiapkan uang pernikahan yang akan dipakai dua tahun lagi. Ia tenang saja melihat harga aset naik turun, dan ingin menaruh semuanya di saham. Bagaimana menilai rencananya?",
+        "options": [
+          "Cocok, karena tujuan dan tenggatnya sudah jelas",
+          "Kurang cocok, karena toleransi risikonya rendah",
+          "Cocok, karena mentalnya tahan terhadap gejolak",
+          "Kurang cocok, karena waktu pemakaiannya dekat"
+        ],
+        "answer_index": 3,
+        "explanation": "Jangka waktu dan toleransi risiko adalah dua ukuran yang terpisah, dan keduanya perlu dipenuhi. Toleransinya baik, tetapi dua tahun terlalu dekat untuk instrumen yang bergejolak seperti saham.",
+        "evidence_quote": "Kalau uang akan dipakai 2 tahun lagi, hindari masuk ke instrumen bergejolak seperti saham.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pekerja menaruh dana renovasi rumah untuk 6 tahun lagi di deposito, dan dana pensiun untuk 30 tahun lagi di reksa dana saham. Pertimbangan apa yang paling masuk akal di balik pembagian itu?",
+        "options": [
+          "Dana yang lebih dekat dijaga pokoknya, dana yang jauh diberi ruang tumbuh",
+          "Dana yang lebih dekat dikejar pertumbuhannya, dana yang jauh dijaga pokoknya",
+          "Dana yang lebih dekat dilindungi dari inflasi, dana yang jauh dibuat bebas risiko",
+          "Dana yang lebih dekat dibuat bebas dicairkan, dana yang jauh dibuat pasti hasilnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Deposito dipilih supaya nilai pokok lebih terjaga dari risiko pasar. Reksa dana saham dirancang untuk bertumbuh dalam jangka panjang, dengan nilai yang bisa naik turun dan hasil yang tidak pasti.",
+        "evidence_quote": "supaya nilai pokoknya lebih terjaga dari risiko pasar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap kali motornya rusak, seseorang masih harus meminjam uang kepada temannya. Ia tertarik langsung membeli reksa dana karena bisa mulai dari nominal kecil. Hal mana yang sebaiknya ia dahulukan?",
+        "options": [
+          "Mencari aplikasi resmi",
+          "Mengumpulkan dana darurat",
+          "Mengukur toleransi risiko",
+          "Menentukan jangka investasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Mencoba instrumen investasi disarankan setelah dana darurat beres. Mengukur toleransi, memeriksa izin, dan menentukan jangka waktu tetap penting, dan ketiganya dilakukan saat mulai memilih investasi.",
+        "evidence_quote": "Jika dana daruratmu sudah beres, saatnya mencoba instrumen investasi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_manajemen-utang-yang-sehat.html": [
+      {
+        "question": "Dua orang mencicil laptop yang sama, dengan bunga dan tenor yang sama. Orang pertama memakainya untuk mengerjakan pesanan desain, orang kedua untuk menonton film. Utang orang pertama lebih dekat ke utang produktif. Apa dasarnya?",
+        "options": [
+          "Harga barangnya cenderung naik",
+          "Barangnya membuka sumber pendapatan",
+          "Bunganya lebih ringan dibayar",
+          "Barangnya lebih lama bertahan"
+        ],
+        "answer_index": 1,
+        "explanation": "Laptop dan syarat cicilannya sama, jadi pembedanya adalah apa yang dihasilkan dari utang itu. Utang yang membuka keran pendapatan baru punya ciri produktif, sedangkan yang memenuhi keinginan tanpa penghasilan tambahan bersifat konsumtif.",
+        "evidence_quote": "Bisa menjadi alat buat membuka keran pendapatan baru.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pedagang ingin meminjam Rp50 juta dengan bunga 12% setahun. Ia memperkirakan modal itu memberi keuntungan 8% setahun sebelum bunga dibayar. Bagaimana menilai rencana ini dari gagasan utang produktif?",
+        "options": [
+          "Sejalan, karena uangnya dipakai sebagai modal usaha",
+          "Sejalan, karena usahanya tetap mencetak keuntungan",
+          "Belum sejalan, karena nominal pinjamannya terlalu besar",
+          "Belum sejalan, karena hasilnya kalah dari bunganya"
+        ],
+        "answer_index": 3,
+        "explanation": "Utang produktif diharapkan memberi imbal hasil yang lebih tinggi daripada bunganya. Dengan perkiraan ini, bunganya Rp6 juta setahun dan keuntungannya hanya Rp4 juta. Label modal usaha saja belum membuat utang itu menguntungkan.",
+        "evidence_quote": "Pinjaman jenis ini berpotensi memberikan imbal hasil yang lebih tinggi ketimbang bunga yang dibebankan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah pinjaman Rp10 juta dikenai bunga majemuk 5% per bulan. Peminjam tidak membayar apa pun selama dua bulan. Tanpa menghitung denda, berapa total utangnya?",
+        "options": [
+          "Rp11.000.000",
+          "Rp10.500.000",
+          "Rp11.025.000",
+          "Rp11.250.000"
+        ],
+        "answer_index": 2,
+        "explanation": "Setelah bulan pertama utangnya Rp10.500.000. Bunga bulan kedua dihitung dari angka itu, yaitu Rp525.000, sehingga totalnya Rp11.025.000. Hasil Rp11.000.000 muncul bila bunga kedua keliru dihitung dari pokok awal.",
+        "evidence_quote": "bunganya akan dihitung lagi dari total utang plus tunggakan bunga sebelumnya",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang pernah menunggak cicilan dan datanya tercatat di SLIK OJK. Apa arti catatan itu saat ia mengajukan KPR di bank lain?",
+        "options": [
+          "Bank bisa memakainya untuk menilai pengajuan itu",
+          "Bank wajib menolaknya karena ada di daftar hitam",
+          "Bank baru bisa memakainya setelah ada putusan hukum",
+          "Bank tidak bisa melihatnya karena beda kreditur"
+        ],
+        "answer_index": 0,
+        "explanation": "OJK menegaskan bahwa SLIK bukan daftar hitam. Catatannya bisa dipakai lembaga keuangan saat menilai pengajuan, sehingga tunggakan bisa menyulitkan tanpa berarti penolakan otomatis.",
+        "evidence_quote": "Catatan itu bisa dipakai lembaga keuangan saat menilai pengajuanmu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang punya tiga utang: A Rp2 juta berbunga 10%, B Rp8 juta berbunga 30%, dan C Rp5 juta berbunga 18% setahun. Ia ingin menekan total bunga. Bagaimana ia membagi pembayarannya?",
+        "options": [
+          "Melunasi A secepatnya, membayar minimum B dan C",
+          "Melunasi B secepatnya, membayar minimum A dan C",
+          "Melunasi B secepatnya, menunda dulu A dan C",
+          "Membayar A, B, dan C dengan jumlah yang sama besar"
+        ],
+        "answer_index": 1,
+        "explanation": "Metode longsoran mendahulukan utang dengan bunga paling tinggi, sehingga bunga jangka panjang lebih hemat. Tagihan lain tetap dibayar minimumnya, sebab menundanya bisa menimbulkan denda dan tunggakan. Memulai dari A adalah metode bola salju.",
+        "evidence_quote": "Lunasi secepat mungkin utang berbunga paling tinggi ini. Tagihan lain cukup bayar minimumnya dulu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sudah beberapa kali menyerah melunasi utang karena merasa tidak ada kemajuan. Utangnya paylater Rp600 ribu berbunga rendah dan pinjaman bank Rp15 juta berbunga lebih tinggi. Pendekatan mana yang paling menjawab hambatannya?",
+        "options": [
+          "Longsoran, mulai dari paylater",
+          "Bola salju, mulai dari pinjaman bank",
+          "Longsoran, mulai dari pinjaman bank",
+          "Bola salju, mulai dari paylater"
+        ],
+        "answer_index": 3,
+        "explanation": "Hambatannya adalah semangat, dan bola salju memberi kemenangan kecil dengan melunasi nominal terkecil dulu. Longsoran yang dimulai dari pinjaman bank lebih hemat bunga, jadi pilihannya bergantung pada apa yang paling kamu butuhkan.",
+        "evidence_quote": "Cara ini bagus kalau kamu butuh kemenangan-kemenangan kecil biar tetap semangat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang punya tiga utang yang sama besar dengan bunga 20%, 22%, dan 24%. Ia ditawari satu pinjaman pengganti berbunga 23% dengan satu tanggal tagihan. Bagaimana menilai tawaran konsolidasi itu?",
+        "options": [
+          "Belum layak, karena utang lamanya harus lunas dulu",
+          "Layak, karena tagihannya menjadi lebih sederhana",
+          "Belum layak, karena bunganya tidak lebih ringan",
+          "Layak, karena bunganya di bawah utang termahalnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Syarat utama konsolidasi adalah bunga yang jauh lebih rendah daripada bunga gabungan utang lama. Rata-rata bunga lamanya 22%, sehingga 23% malah lebih tinggi. Satu tanggal tagihan memang praktis, tetapi tidak memenuhi syarat itu.",
+        "evidence_quote": "Pastikan bunga pinjaman baru ini jauh lebih rendah dari bunga gabungan utang lamamu",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Jam kerja seorang karyawan dipotong, dan ia tak lagi sanggup membayar cicilan bank. Bank setuju memperpanjang tenor supaya cicilan bulanannya mengecil. Penanganan apa yang ia dapatkan?",
+        "options": [
+          "Metode longsoran",
+          "Gali lubang tutup lubang",
+          "Restrukturisasi",
+          "Konsolidasi"
+        ],
+        "answer_index": 2,
+        "explanation": "Restrukturisasi adalah keringanan dari kreditur yang sama, misalnya tenor lebih longgar, denda dihapus, atau bunga diturunkan bersyarat. Konsolidasi menyatukan beberapa utang lewat pinjaman baru. Kalau kamu mentok, datangi bank atau krediturmu.",
+        "evidence_quote": "Memberikan kelonggaran tenor biar cicilan bulanan lebih kecil.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang mendapat THR saat masih punya utang kartu kredit berbunga tinggi. Ia menyimpan THR itu supaya bisa membayar tagihan minimum tepat waktu selama beberapa bulan. Apa kelemahan rencananya?",
+        "options": [
+          "Utangnya tak bisa direstrukturisasi",
+          "Catatan kreditnya langsung jadi buruk",
+          "Tagihannya tetap kena denda telat",
+          "Pokok utangnya tetap lambat berkurang"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalau ada rezeki tambahan, menyetorkannya ke pokok utang membuat utang itu lebih cepat turun. Membayar minimum tepat waktu memang menghindarkan keterlambatan, tetapi dengan bunga tinggi pokoknya jadi sulit lunas.",
+        "evidence_quote": "Kalau ada rezeki nomplok, setorkan buat menekan jumlah utang pokok.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gaji seseorang Rp5 juta. Kebutuhan pokoknya Rp3,6 juta dan cicilan lamanya Rp800 ribu sebulan. Ia ingin mengambil cicilan baru Rp900 ribu. Apa penilaian yang tepat?",
+        "options": [
+          "Belum mampu, karena kebutuhan pokoknya akan terpotong",
+          "Belum mampu, karena cicilan lamanya harus lunas lebih dulu",
+          "Mampu, karena total cicilannya masih jauh di bawah gajinya",
+          "Mampu, karena cicilan barunya di bawah seperlima gajinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Setelah kebutuhan pokok dan cicilan lama, uangnya tersisa Rp600 ribu, kurang dari Rp900 ribu. Ukurannya adalah sanggup membayar tiap bulan tanpa mengorbankan kebutuhan pokok. Perbandingan dengan gaji saja menutupi kekurangan itu.",
+        "evidence_quote": "mampukah saya bayar bulanannya tanpa mengorbankan porsi beras dan token listrik?",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_pentingnya-kredit-dan-skor-kredit.html": [
+      {
+        "question": "Seorang pedagang membeli kulkas di toko elektronik. Pembayarannya ditalangi perusahaan multifinance dan ia mencicil ke perusahaan itu. Siapa krediturnya?",
+        "options": [
+          "OJK selaku pengawas",
+          "Pedagang yang mencicil",
+          "Perusahaan multifinance",
+          "Pemilik toko elektronik"
+        ],
+        "answer_index": 2,
+        "explanation": "Kreditur adalah pihak yang menyediakan dana, dan di sini multifinance yang membayar lebih dulu. Toko hanya menjual barangnya. Pedagang adalah debitur, yaitu penerima fasilitas utang.",
+        "evidence_quote": "Pihak penyedia dana pinjaman. Bisa berupa bank umum, perusahaan *multifinance*, atau aplikasi *fintech*.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang karyawan mengajukan KTA di sebuah bank. Persetujuannya sangat bergantung pada rekam jejak finansialnya. Sifat KTA mana yang membuat rekam jejak begitu menentukan?",
+        "options": [
+          "Bank memberi limit yang dapat dipakai berulang",
+          "Bank mencairkan dananya dalam bentuk tunai",
+          "Bank tidak memegang aset sebagai jaminan",
+          "Bank menagih pelunasannya pada bulan depan"
+        ],
+        "answer_index": 2,
+        "explanation": "KTA tidak meminta jaminan aset, jadi bank bertumpu pada riwayat peminjam. Dananya memang tunai, tetapi bentuk pencairan itu tidak menjelaskan mengapa riwayatnya begitu penting. Limit berulang adalah ciri kartu kredit.",
+        "evidence_quote": "Fasilitas pinjam dana tunai yang tidak meminta jaminan aset.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Cicilan seorang nasabah bank sudah terlambat 10 hari dan belum dibayar. Ia yakin statusnya masih Lancar karena belum sampai sebulan. Bagaimana kolektibilitasnya?",
+        "options": [
+          "Lancar, karena terlambatnya masih di bawah satu bulan",
+          "Kurang Lancar, karena sudah masuk hitungan menunggak",
+          "Lancar, karena belum ada dua cicilan yang terlewat",
+          "Dalam Perhatian Khusus, karena sudah melewati jatuh tempo"
+        ],
+        "answer_index": 3,
+        "explanation": "Status Lancar berlaku untuk pembayaran tepat waktu, jadi tidak ada masa longgar sebulan. Keterlambatan sejak hari pertama sudah masuk Dalam Perhatian Khusus. Kurang Lancar berlaku untuk tunggakan yang lebih lama.",
+        "evidence_quote": "Ada catatan keterlambatan antara 1 sampai 90 hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang dengan riwayat kredit buruk akhirnya disetujui mendapat pinjaman. Ia menyimpulkan riwayatnya sudah tidak berpengaruh. Apa yang perlu ia periksa pada tawaran itu?",
+        "options": [
+          "Bunganya, yang biasanya jauh lebih mahal",
+          "Tenornya, yang biasanya jauh lebih panjang",
+          "Plafonnya, yang biasanya tetap sesuai pengajuan",
+          "Pencairannya, yang biasanya lebih cepat dari umumnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Persetujuan tidak menghapus pengaruh riwayat buruk. Bank biasanya memasang bunga lebih mahal sebagai antisipasi risiko, dan plafonnya bisa dipotong. Pencairan yang lebih cepat adalah keuntungan bagi nasabah berstatus lancar.",
+        "evidence_quote": "bank biasanya memberikan beban bunga yang jauh lebih mahal sebagai antisipasi risiko",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang sama-sama berstatus Lancar di SLIK, tetapi hasil skor kredit mereka berbeda. Penjelasan mana yang paling masuk akal?",
+        "options": [
+          "Skor juga menimbang hal lain, misalnya umur riwayat",
+          "Skor ditentukan oleh besar gaji, sedangkan SLIK oleh cicilan",
+          "SLIK memberi nilai angka yang berbeda pada tiap status",
+          "Skor hanya dihitung bagi orang yang pernah menunggak"
+        ],
+        "answer_index": 0,
+        "explanation": "SLIK mencatat status kolektibilitas, sedangkan model skor biasanya menimbang beberapa elemen sekaligus. Umur riwayat, pemakaian limit, dan pengajuan baru bisa membedakan dua orang yang sama-sama lancar.",
+        "evidence_quote": "Model penilaian skor yang umum dipakai biasanya menimbang beberapa elemen berikut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Plafon kartu kredit seseorang Rp8 juta, dan bulan ini ia sudah belanja Rp1,8 juta. Ia ingin mengikuti aturan praktis pemakaian limit 30 persen. Kira-kira berapa ruang belanja yang tersisa?",
+        "options": [
+          "Rp1,86 juta",
+          "Rp2,4 juta",
+          "Rp600 ribu",
+          "Rp6,2 juta"
+        ],
+        "answer_index": 2,
+        "explanation": "Tiga puluh persen dari Rp8 juta adalah Rp2,4 juta. Setelah dikurangi Rp1,8 juta, ruangnya tinggal Rp600 ribu. Rp6,2 juta memang masih tersedia di kartu, tetapi memakainya sampai mentok bisa dinilai sebagai terlalu mengandalkan utang.",
+        "evidence_quote": "jaga tingkat pemakaian limit kartu di bawah 30 persen",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang ingin menutup kartu kredit lamanya yang jarang dipakai dan bebas iuran tahunan. Dari sisi skor kredit, apa alasan untuk membiarkannya tetap aktif?",
+        "options": [
+          "Penutupannya tercatat sebagai macet",
+          "Limitnya siap dipakai saat darurat",
+          "Penutupannya dihitung pengajuan baru",
+          "Umur akunnya ikut dipertimbangkan"
+        ],
+        "answer_index": 3,
+        "explanation": "Makin lama akun kredit aktif dan sehat, makin gampang bank membaca konsistensi pembayaranmu. Limit cadangan mungkin terasa menenangkan, tetapi itu tidak menyangkut skor. Saran ini berlaku bila kartunya memang bebas iuran.",
+        "evidence_quote": "Usia kartu tersebut membantu menyokong skor kamu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengajukan pinjaman ke lima aplikasi dalam seminggu supaya peluang disetujuinya lebih besar. Apa akibat yang mungkin muncul pada skor kreditnya?",
+        "options": [
+          "Naik sesaat, karena riwayatnya makin panjang",
+          "Turun sesaat, karena pengajuannya berdekatan",
+          "Naik, karena variasi fasilitasnya bertambah",
+          "Tetap, karena belum ada dana yang dicairkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Banyak pengajuan dalam waktu berdekatan membuat sistem waspada, jadi pengaruhnya bisa muncul sejak tahap mengajukan. Variasi yang dinilai baik adalah campuran cicilan tetap dan fasilitas revolving yang terkelola.",
+        "evidence_quote": "Sering membuka aplikasi pinjaman baru dalam jarak waktu berdekatan akan membuat sistem waspada",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang belum pernah punya fasilitas kredit dan ingin mulai membangun riwayat yang baik. Pola pemakaian mana yang paling sesuai?",
+        "options": [
+          "Limit besar untuk belanja pokok, dilunasi bulan depannya",
+          "Limit kecil untuk belanja pokok, dilunasi bulan depannya",
+          "Limit kecil untuk barang hobi, dicicil selama setahun",
+          "Limit kecil untuk belanja pokok, dicicil sebesar minimumnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Ada tiga unsur yang perlu terpenuhi: skala kecil, kebutuhan dasar, dan kepastian lunas bulan depannya. Kalau kamu ragu bisa melunasi, unsur terakhir belum terpenuhi. Limit besar sejak awal menyalahi saran memulai dari fasilitas kecil.",
+        "evidence_quote": "Pakai limit tersebut untuk transaksi kebutuhan dasar yang pasti bisa kamu lunasi bulan depannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang selalu membayar cicilan tepat waktu, sehingga ia merasa tidak perlu mengecek laporan SLIK miliknya. Apa alasan paling kuat untuk tetap mengeceknya secara berkala?",
+        "options": [
+          "Status lancarnya hilang bila lama tidak diperiksa",
+          "Bisa ada tagihan orang lain tercatat atas namanya",
+          "Bank meminta bukti pengecekan saat ia mengajukan kredit",
+          "Laporannya baru diperbarui setelah ia mengeceknya"
+        ],
+        "answer_index": 1,
+        "explanation": "Disiplin membayar tidak mencegah data yang salah alamat. Pengecekan setidaknya setahun sekali membantumu menemukan tagihan nyasar sebelum catatan itu merugikanmu saat mengajukan pinjaman.",
+        "evidence_quote": "Pastikan tidak ada data tagihan nyasar atas nama kamu.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_asuransi-dan-manajemen-risiko.html": [
+      {
+        "question": "Pemilik warung makan khawatir dapurnya terbakar. Tindakan mana yang termasuk strategi mengurangi risiko?",
+        "options": [
+          "Beralih menjual makanan titipan tanpa memasak",
+          "Mengganti selang gas yang sudah tua secara berkala",
+          "Menyiapkan uang sendiri untuk menutup kerusakan kecil",
+          "Membeli asuransi kebakaran untuk bangunan warung"
+        ],
+        "answer_index": 1,
+        "explanation": "Mengurangi risiko berarti tetap menjalankan kegiatannya sambil melakukan pencegahan. Berhenti memasak termasuk menghindari risiko, membeli asuransi mengalihkannya, dan menutup kerusakan kecil dengan uang sendiri berarti menerimanya.",
+        "evidence_quote": "**Kurangi risiko:** Lakukan tindakan pencegahan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mencatat kebakaran sebagai ancaman bagi rumahnya, lalu menandainya aman diabaikan karena jarang terjadi di daerahnya. Apa yang belum ia kerjakan pada langkah evaluasi?",
+        "options": [
+          "Memperkirakan besarnya kerugian kalau kebakaran terjadi",
+          "Memasang alat yang menekan peluang kebakaran",
+          "Mendaftar ancaman lain yang mengintai keuangannya",
+          "Menentukan pihak yang ikut menanggung kerugiannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Evaluasi menilai dua hal, yaitu seberapa sering risiko terjadi dan seberapa besar dampaknya. Mendaftar ancaman termasuk langkah mengenali, sedangkan memasang alat dan mencari penanggung termasuk langkah mengendalikan.",
+        "evidence_quote": "Nilai seberapa sering risiko itu terjadi dan seberapa besar dampaknya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ingin membeli asuransi kebakaran untuk ruko milik temannya, dengan dirinya sendiri sebagai penerima ganti rugi. Prinsip asuransi mana yang paling awal menghalanginya?",
+        "options": [
+          "Proximate cause",
+          "Insurable interest",
+          "Contribution",
+          "Indemnity"
+        ],
+        "answer_index": 1,
+        "explanation": "Kamu harus punya kepentingan finansial atas objek yang diasuransikan, artinya kamu ikut rugi kalau objek itu rusak. Indemnity mengatur besarnya ganti rugi, sedangkan masalah di sini adalah siapa yang boleh mengasuransikan.",
+        "evidence_quote": "Kamu akan rugi jika terjadi sesuatu pada objek tersebut.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kerusakan bernilai Rp12 juta dijamin oleh dua polis dari dua perusahaan. Anggap uang pertanggungan keduanya sama besar dan masing-masing cukup untuk seluruh kerusakan, serta tidak ada biaya risiko sendiri. Bagaimana klaimnya dibayar?",
+        "options": [
+          "Total Rp6 juta, karena tiap polis hanya menjamin separuh",
+          "Total Rp24 juta, karena tiap polis membayar penuh",
+          "Total Rp12 juta, dibagi oleh kedua perusahaan",
+          "Total Rp12 juta, seluruhnya dari polis yang lebih dulu dibeli"
+        ],
+        "answer_index": 2,
+        "explanation": "Ganti rugi hanya mengembalikan keadaan finansialmu seperti sebelum kerugian, jadi totalnya berhenti di Rp12 juta. Karena ada dua polis untuk risiko yang sama, kedua perusahaan berbagi beban secara proporsional.",
+        "evidence_quote": "perusahaan asuransi akan berbagi beban kerugian secara proporsional",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Mobilmu ditabrak pengemudi lain dan asuransimu sudah membayar seluruh biaya perbaikannya. Apa yang bisa terjadi setelah itu menurut prinsip subrogasi?",
+        "options": [
+          "Asuransimu menuntut penabrak",
+          "Kamu menagih penabrak untuk ganti rugi kedua",
+          "Penabrak terbebas karena kerugianmu sudah pulih",
+          "Asuransimu menagih kembali biayanya kepadamu"
+        ],
+        "answer_index": 0,
+        "explanation": "Setelah membayar klaim, perusahaan asuransi punya hak menuntut pihak ketiga yang menyebabkan kerugian. Ganti rugi kedua untukmu akan menjadi keuntungan tambahan, padahal asuransi hanya memulihkan kondisi finansialmu.",
+        "evidence_quote": "asuransimu berhak menuntut penabrak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang membeli asuransi jiwa term life selama 20 tahun dan masih sehat saat masanya habis. Apa yang ia dapati, sesuai ciri dasar jenis ini?",
+        "options": [
+          "Perlindungannya berakhir dan nilai tunainya cair mengikuti hasil investasi",
+          "Perlindungannya berakhir dan tidak ada nilai tunai yang terkumpul",
+          "Perlindungannya berlanjut sampai usia 99 tahun dengan premi yang sama",
+          "Perlindungannya berakhir dan uang pertanggungannya cair kepadanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Term life melindungi untuk jangka waktu tertentu dengan premi murah dan tanpa nilai tunai. Nilai tunai ada pada whole life, sedangkan gabungan dengan investasi ada pada unit link. Uang pertanggungan dibayarkan kalau tertanggung meninggal dunia.",
+        "evidence_quote": "Preminya murah dan tidak ada nilai tunainya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemilik unit link mendapati nilai investasinya turun karena pasar sedang lesu. Siapa yang menanggung penurunan itu?",
+        "options": [
+          "Manajer investasi yang mengelola dananya",
+          "Perusahaan dan pemilik polis, secara proporsional",
+          "Pemilik polis, walau preminya dibayar lancar",
+          "Perusahaan asuransi, selama premi dibayar lancar"
+        ],
+        "answer_index": 2,
+        "explanation": "Unit link menggabungkan asuransi jiwa dengan investasi, dan risiko investasinya kamu tanggung sendiri. Pembayaran premi yang lancar tidak menjaga nilai investasinya saat pasar turun.",
+        "evidence_quote": "Risiko investasi kamu tanggung sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah mobil bernilai Rp200 juta dilindungi asuransi TLO (Total Loss Only). Dengan batas kerusakan yang berlaku untuk jenis ini, kejadian mana yang memenuhi syarat klaim?",
+        "options": [
+          "Satu tabrakan dengan kerusakan Rp75 juta",
+          "Satu tabrakan dengan kerusakan Rp140 juta",
+          "Satu tabrakan dengan kerusakan Rp160 juta",
+          "Dua tabrakan terpisah dengan kerusakan masing-masing Rp80 juta"
+        ],
+        "answer_index": 2,
+        "explanation": "TLO membayar kalau kerusakannya 75% atau lebih dari nilai kendaraan. Di sini batasnya Rp150 juta, dan kerusakan Rp160 juta sudah melewatinya. Kerusakan Rp75 juta baru 37,5% dari nilai mobil, dan dua tabrakan terpisah masing-masing baru 40%.",
+        "evidence_quote": "Hanya bayar kalau kendaraan rusak parah 75% atau lebih dari nilai kendaraan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pemilik rumah menaikkan nilai pertanggungan asuransi propertinya supaya kerusakan akibat gempa bumi ikut dijamin. Apa yang keliru dari cara itu?",
+        "options": [
+          "Nilai pertanggungan sebaiknya di bawah biaya membangun ulang",
+          "Nilai pertanggungan hanya berlaku untuk isi rumah",
+          "Jaminan gempa sudah termasuk dalam cakupan kebakaran",
+          "Jaminan gempa ditambahkan lewat rider perluasan"
+        ],
+        "answer_index": 3,
+        "explanation": "Nilai pertanggungan mengatur besarnya penggantian, sedangkan jenis kejadian yang dijamin ditentukan oleh cakupan polis. Gempa bumi dan banjir butuh rider perluasan. Nilai pertanggungannya sendiri tetap harus cukup untuk membangun ulang rumah.",
+        "evidence_quote": "Bencana gempa bumi dan banjir (butuh rider perluasan).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Klaim penyakit seseorang ditolak sebulan setelah polisnya dibeli. Berkasnya lengkap dan diajukan sesuai alur, preminya lancar, dan penyakitnya tercantum sebagai manfaat. Bagian polis mana yang paling perlu diperiksa dulu?",
+        "options": [
+          "Uang pertanggungan",
+          "Prosedur klaim",
+          "Deductible",
+          "Masa tunggu"
+        ],
+        "answer_index": 3,
+        "explanation": "Masa tunggu menentukan berapa lama kamu harus menunggu sampai polis aktif untuk penyakit tertentu. Deductible dan uang pertanggungan mengatur besarnya biaya yang ditanggung, jadi keduanya kurang menjelaskan penolakan di bulan pertama.",
+        "evidence_quote": "Cek berapa lama kamu harus menunggu sampai polis benar-benar aktif untuk penyakit tertentu.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_perencanaan-pensiun.html": [
+      {
+        "question": "Dua orang mengejar target dana pensiun yang sama dengan imbal hasil tahunan yang dimisalkan sama. Yang mulai di usia 25 ternyata menyetor total lebih sedikit daripada yang mulai di usia 40. Apa sebabnya?",
+        "options": [
+          "Setoran bulanannya terbagi ke lebih banyak bulan",
+          "Masa pensiunnya akan berlangsung lebih singkat",
+          "Hasil investasinya lebih lama ikut menghasilkan",
+          "Setoran awalnya terhindar dari dampak inflasi"
+        ],
+        "answer_index": 2,
+        "explanation": "Inilah efek bunga majemuk: keuntungan yang dibiarkan bekerja ikut menghasilkan keuntungan baru, dan waktu memperbesar efeknya. Jumlah bulan yang lebih banyak hanya menjelaskan setoran per bulan yang kecil, sedangkan yang turun di sini adalah totalnya.",
+        "evidence_quote": "Memulai perencanaan pensiun lebih awal memberikan keuntungan dari efek bunga majemuk.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Penghasilan terakhir seorang karyawan Rp15 juta per bulan, tanpa pemasukan lain. Dengan pendekatan rasio pendapatan 70-80%, berapa perkiraan kebutuhan dananya per tahun saat pensiun?",
+        "options": [
+          "Rp144 juta sampai Rp180 juta",
+          "Rp10,5 juta sampai Rp12 juta",
+          "Rp36 juta sampai Rp54 juta",
+          "Rp126 juta sampai Rp144 juta"
+        ],
+        "answer_index": 3,
+        "explanation": "Penghasilan setahun adalah 12 × Rp15 juta = Rp180 juta, lalu diambil 70% sampai 80%. Kisaran Rp10,5 juta sampai Rp12 juta adalah kebutuhan per bulan, sedangkan Rp36 juta sampai Rp54 juta adalah bagian yang tidak dipakai.",
+        "evidence_quote": "Targetkan 70-80% dari penghasilan terakhir kamu sebagai dana tahunan masa pensiun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengeluaranmu sekarang Rp9 juta per bulan. Saat pensiun nanti, cicilan rumah Rp3 juta sudah lunas dan biaya kesehatan bertambah Rp1 juta per bulan. Berapa kebutuhan setahun sebelum memperhitungkan inflasi?",
+        "options": [
+          "Rp60 juta",
+          "Rp72 juta",
+          "Rp84 juta",
+          "Rp120 juta"
+        ],
+        "answer_index": 2,
+        "explanation": "Kurangi pos yang hilang, lalu tambahkan pos baru: 9 - 3 + 1 = Rp7 juta per bulan, atau Rp84 juta setahun. Hasil Rp72 juta muncul kalau biaya kesehatan terlupa, dan Rp120 juta muncul kalau cicilan yang lunas masih dihitung.",
+        "evidence_quote": "Hitung rata-rata pengeluaran bulanan saat ini, lalu sesuaikan dengan proyeksi masa depan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang yang akan pensiun 25 tahun lagi mengalikan biaya hidup setahun saat ini dengan lama masa pensiunnya. Pos cicilan dan kesehatan sudah ia sesuaikan. Mengapa hasilnya masih terlalu kecil?",
+        "options": [
+          "Lama pensiun dihitung dari usia berhenti sampai harapan hidup",
+          "Harga hari ini dipakai untuk kebutuhan puluhan tahun lagi",
+          "Imbal hasil dari dana yang terkumpul belum ikut dijumlahkan",
+          "Pengeluaran dipakai sebagai dasar, sedangkan penghasilan diabaikan"
+        ],
+        "answer_index": 1,
+        "explanation": "Inflasi membuat biaya hidup masa depan lebih mahal, jadi angka ini wajib masuk perhitungan. Memakai pengeluaran sebagai dasar tetap sah karena itu salah satu dari dua pendekatan yang tersedia. Imbal hasil memengaruhi cara memenuhi kebutuhan, sedangkan besar kebutuhannya tetap.",
+        "evidence_quote": "Biaya hidup masa depan dipastikan lebih mahal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan khawatir uang pensiunnya habis lebih dulu kalau ia berumur panjang. Program mana yang bentuk manfaatnya paling langsung menjawab kekhawatiran itu, asalkan syaratnya terpenuhi?",
+        "options": [
+          "Jaminan Pensiun (JP)",
+          "Jaminan Hari Tua (JHT)",
+          "Dana Pensiun Lembaga Keuangan (DPLK)",
+          "Reksa dana yang dikelola mandiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Manfaat JP diberikan tiap bulan seumur hidup jika syarat masa iurannya terpenuhi. JHT berbentuk tabungan yang ditarik, jadi uangnya bisa habis kalau dipakai terlalu cepat. Syarat tiap program perlu kamu cek lagi sebelum mengandalkannya.",
+        "evidence_quote": "Skema pemberian manfaat bulanan seumur hidup jika memenuhi syarat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang akan pensiun dua tahun lagi dan dananya masih kurang. Ia ingin memindahkan semua dananya ke saham. Pertimbangan mana yang paling melemahkan rencana itu?",
+        "options": [
+          "Waktunya terlalu pendek untuk menghadapi gejolak harga saham",
+          "Potensi hasil saham lebih rendah daripada obligasi pemerintah",
+          "Saham hanya cocok untuk orang yang memantau pasar tiap hari",
+          "Dana pensiun sebaiknya hanya ditempatkan di program pemerintah"
+        ],
+        "answer_index": 0,
+        "explanation": "Potensi hasil saham memang tinggi, tetapi saham cocok saat jarak ke pensiun masih puluhan tahun. Waktu yang panjang memberi ruang menghadapi naik turunnya pasar, dan ruang itu hampir habis dua tahun sebelum pensiun.",
+        "evidence_quote": "Potensi imbal hasil tinggi, cocok jika jarak ke waktu pensiun masih puluhan tahun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Porsi yang kamu tetapkan adalah 60% saham dan 40% obligasi. Setahun kemudian harga saham naik dan porsinya menjadi 72% banding 28%. Langkah mana yang sesuai dengan rebalancing?",
+        "options": [
+          "Menambah saham dan obligasi dengan jumlah sama besar",
+          "Menjual sebagian saham, lalu membeli obligasi",
+          "Menjual sebagian obligasi, lalu membeli saham",
+          "Mengubah target menjadi 72% saham mengikuti pasar"
+        ],
+        "answer_index": 1,
+        "explanation": "Rebalancing mengembalikan porsi ke rencana dengan menjual aset yang terlalu besar dan membeli yang masih kurang. Mengikuti aset yang sedang naik malah memperbesar ketergantunganmu pada satu jenis aset.",
+        "evidence_quote": "Jual aset yang proporsinya terlalu besar dan beli aset yang alokasinya masih kurang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang mengaku sudah menyebar risiko dana pensiunnya. Siapa yang paling sesuai dengan maksud diversifikasi?",
+        "options": [
+          "Yang membagi modal ke saham milik lima bank berbeda",
+          "Yang membeli satu saham sedikit demi sedikit tiap bulan",
+          "Yang menyimpan satu reksa dana saham di tiga aplikasi",
+          "Yang membagi modal ke saham, obligasi, dan properti"
+        ],
+        "answer_index": 3,
+        "explanation": "Diversifikasi memecah modal ke beberapa jenis aset, sehingga penurunan satu aset bisa diimbangi aset lain. Lima saham bank masih satu jenis aset. Risikonya tetap ada, hanya saja lebih tersebar.",
+        "evidence_quote": "Pecah modal kamu ke beberapa jenis aset.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua reksa dana sejenis dimisalkan memberi hasil yang sama sebelum biaya, tetapi biaya tahunannya berbeda tipis. Kamu akan menyimpannya selama 25 tahun. Bagaimana sebaiknya selisih biaya itu dinilai?",
+        "options": [
+          "Kecil, karena setoran bulanan nanti ikut bertambah",
+          "Penting, karena potongannya menumpuk dari tahun ke tahun",
+          "Kecil, karena waktu yang panjang akan menutupinya",
+          "Penting, karena biaya tinggi menandakan pengelolaan yang baik"
+        ],
+        "answer_index": 1,
+        "explanation": "Biaya kecil yang dipotong terus-menerus akan menumpuk jadi beban besar. Jangka panjang memperbesar pengaruhnya, jadi biaya admin dan biaya manajemen perlu kamu cermati sejak awal.",
+        "evidence_quote": "Biaya kecil akan menumpuk jadi beban besar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dengan gaji Rp8 juta, kamu menyetor Rp800 ribu per bulan untuk pensiun. Gajimu lalu naik menjadi Rp10 juta. Setoran mana yang memenuhi saran menaikkan target tabungan pensiun?",
+        "options": [
+          "Rp1,2 juta",
+          "Rp800 ribu",
+          "Rp900 ribu",
+          "Rp1 juta"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang perlu bertambah adalah persentasenya. Setoran lama setara 10% dari gaji, dan Rp1,2 juta dari Rp10 juta berarti 12%. Setoran Rp1 juta memang naik nominalnya, tetapi persentasenya masih 10%.",
+        "evidence_quote": "persentase tabungan pensiun juga harus bertambah",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/09_mencapai-tujuan-keuangan.html": [
+      {
+        "question": "Seorang fotografer lepas menulis, \"Saya ingin menabung Rp18 juta untuk membeli kamera yang saya butuhkan untuk bekerja.\" Unsur SMART mana yang belum tertulis?",
+        "options": [
+          "Specific",
+          "Time-bound",
+          "Relevant",
+          "Measurable"
+        ],
+        "answer_index": 1,
+        "explanation": "Benda yang dituju, jumlah uangnya, dan alasan kebutuhannya sudah ada. Yang belum ada adalah tenggat, padahal batas waktu membantumu tetap konsisten.",
+        "evidence_quote": "Berikan tenggat waktu agar kamu tetap konsisten.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Penghasilanmu Rp6 juta per bulan dan kebutuhan pokokmu Rp4,5 juta. Kamu ingin mengumpulkan Rp36 juta dari sisanya. Berapa jangka waktu tersingkat yang masih realistis?",
+        "options": [
+          "24 bulan",
+          "6 bulan",
+          "18 bulan",
+          "8 bulan"
+        ],
+        "answer_index": 0,
+        "explanation": "Sisa uangmu paling banyak Rp1,5 juta per bulan, jadi Rp36 juta membutuhkan 24 bulan. Target 18 bulan menuntut Rp2 juta per bulan dan sudah mengambil jatah kebutuhan pokok. Hasil 6 bulan muncul kalau seluruh penghasilan dianggap bisa ditabung.",
+        "evidence_quote": "Pastikan porsi ini tidak mengganggu kebutuhan pokok.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menargetkan membeli motor. Alasan mana yang menunjukkan bahwa targetnya memenuhi unsur relevan?",
+        "options": [
+          "Merek dan tipe motornya sudah ia tentukan",
+          "Tempat kerjanya tidak dilalui angkutan umum",
+          "Harga motornya sudah ia catat sampai rupiahnya",
+          "Setoran bulanannya muat dalam gajinya sekarang"
+        ],
+        "answer_index": 1,
+        "explanation": "Relevan berarti target sejalan dengan kebutuhan hidup. Harga yang pasti memenuhi unsur terukur, merek dan tipe memenuhi unsur spesifik, dan setoran yang muat dalam gaji memenuhi unsur bisa dicapai.",
+        "evidence_quote": "Target harus sejalan dengan kebutuhan hidup kamu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah rencana berbunyi, \"Rp21 juta untuk renovasi dapur, menabung Rp1,5 juta per bulan, selesai dalam 12 bulan.\" Tanpa bunga atau pemasukan lain, perubahan mana yang membuat angkanya cocok?",
+        "options": [
+          "Setoran dinaikkan menjadi Rp1,6 juta per bulan",
+          "Target diturunkan menjadi Rp19 juta",
+          "Setoran dinaikkan menjadi Rp1,75 juta per bulan",
+          "Waktu diperpanjang menjadi 13 bulan"
+        ],
+        "answer_index": 2,
+        "explanation": "Rencana awal hanya menghasilkan 12 × Rp1,5 juta = Rp18 juta. Membagi Rp21 juta dengan 12 bulan memberi target Rp1,75 juta per bulan. Setoran Rp1,6 juta baru mencapai Rp19,2 juta, dan 13 bulan dengan setoran lama baru Rp19,5 juta.",
+        "evidence_quote": "Bagi nominal besar menjadi target bulanan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Tabungan uang muka rumahmu baru selesai tiga tahun lagi. Setorannya lancar dan hitungannya cocok, tetapi semangatmu kendur karena hasilnya terasa tidak bergerak. Langkah mana yang paling sesuai?",
+        "options": [
+          "Memindahkan dananya ke saham yang sedang naik",
+          "Menurunkan targetnya ke angka yang lebih dekat",
+          "Menggeser tenggatnya menjadi setahun lebih lama",
+          "Memantau grafik tabunganmu setiap tiga bulan"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang kendur di sini semangatnya, sedangkan setoran dan hitungannya baik. Memantau pertumbuhan tiap kuartal membuat kemajuannya terlihat. Menggeser tenggat atau menurunkan target dipakai saat kondisi keuanganmu berubah atau target awalnya terlalu berat.",
+        "evidence_quote": "Pantau grafik pertumbuhan aset kamu tiap kuartal untuk melihat kemajuan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mendapat bonus Rp5 juta. Kamu punya tagihan kartu kredit berbunga tinggi Rp5 juta dan rencana investasi untuk sepuluh tahun lagi. Penggunaan bonus mana yang sejalan dengan urutan yang disarankan?",
+        "options": [
+          "Seluruhnya untuk investasi karena waktunya panjang",
+          "Separuh untuk tagihan dan separuh untuk investasi",
+          "Seluruhnya untuk melunasi tagihan kartu kredit",
+          "Bayar tagihan minimum, lalu sisanya untuk investasi"
+        ],
+        "answer_index": 2,
+        "explanation": "Utang berbunga tinggi membebani arus kas, jadi pelunasannya didahulukan sebelum investasi besar. Membagi dua terasa adil, tetapi sebagian utang dan bunganya masih akan berjalan.",
+        "evidence_quote": "Lunasi utang ini terlebih dulu sebelum fokus pada investasi besar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang punya tiga target: laptop dua tahun lagi, uang muka mobil empat tahun lagi, dan uang kuliah anak tujuh tahun lagi. Dilihat dari jangka waktunya, untuk target mana reksa dana saham atau saham layak dipertimbangkan?",
+        "options": [
+          "Ketiga target dengan porsi yang berbeda",
+          "Uang kuliah anak saja",
+          "Uang muka mobil dan uang kuliah anak",
+          "Laptop saja supaya uangnya cepat terkumpul"
+        ],
+        "answer_index": 1,
+        "explanation": "Instrumen seperti ini dipertimbangkan kalau batas waktu targetnya di atas lima tahun, dan empat tahun masih di bawah batas itu. Hasilnya tetap berupa potensi, jadi nilainya bisa turun dan pertumbuhannya tidak dijamin.",
+        "evidence_quote": "Jika batas waktu target kamu masih panjang (di atas 5 tahun), pertimbangkan instrumen investasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah pindah kerja, kamu ingin memundurkan tenggat tabungan rumah selama setahun. Apa yang sebaiknya dikerjakan sebelum menetapkan tenggat baru itu?",
+        "options": [
+          "Memilih instrumen yang imbal hasilnya lebih tinggi",
+          "Mengatur ulang autodebet menurut tenggat baru",
+          "Membagi nominal targetnya dengan tenggat yang baru",
+          "Menghitung kemampuan menabungmu yang sekarang"
+        ],
+        "answer_index": 3,
+        "explanation": "Tenggat baru perlu bersandar pada angka: cek rencana awal, hitung kemampuan menabung saat ini, lalu geser waktunya jika memang dibutuhkan. Membagi target dengan tenggat baru membalik urutan itu, dan setoran bulanan hasil hitungannya belum tentu sanggup kamu penuhi.",
+        "evidence_quote": "Hitung kembali kemampuan menabung dengan kondisi finansial saat ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah kehilangan pekerjaan, seseorang hanya sanggup menabung sepertiga dari biasanya. Dana daruratnya belum penuh dan tabungan liburannya hampir cukup. Penyesuaian mana yang paling sesuai?",
+        "options": [
+          "Menunda liburan dan mengisi dana darurat",
+          "Menuntaskan liburan dulu karena hampir cukup",
+          "Menghentikan keduanya sampai bekerja lagi",
+          "Membagi setoran sama rata untuk keduanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Saat kemampuan menabung turun, tujuan sekunder ditunda agar tujuan primer seperti dana darurat didahulukan. Liburan yang hampir cukup memang menggoda, tetapi kedekatannya dengan target tidak mengubah prioritasnya.",
+        "evidence_quote": "Tunda tujuan sekunder dan fokus pada tujuan primer (seperti dana darurat).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah rencana menargetkan Rp75 juta dalam 10 tahun dengan investasi rutin Rp500 ribu per bulan di instrumen berpotensi imbal hasil 8% per tahun. Penilaian mana yang tepat?",
+        "options": [
+          "Setorannya Rp50 juta, sisanya bergantung pada imbal hasil",
+          "Setorannya Rp75 juta, jadi imbal hasil menjadi kelebihan",
+          "Setorannya Rp60 juta, sisanya bergantung pada imbal hasil",
+          "Setorannya Rp60 juta, jadi targetnya perlu dipangkas ke angka itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Setoran selama 120 bulan berjumlah Rp60 juta, sehingga Rp15 juta sisanya diharapkan datang dari pertumbuhan investasi. Kata \"berpotensi\" berarti hasil itu belum pasti, jadi perkembangannya perlu dipantau.",
+        "evidence_quote": "di instrumen berpotensi imbal hasil 8%",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/10_mengenali-dan-menghindari-penipuan-keuangan.html": [
+      {
+        "question": "Phishing, smishing, dan vishing sama-sama mengincar data sensitif. Apa yang membedakan ketiganya?",
+        "options": [
+          "Lembaga yang namanya dipalsukan",
+          "Besar uang yang diambil dari korban",
+          "Jenis data yang diminta dari korban",
+          "Saluran untuk menghubungi korban"
+        ],
+        "answer_index": 3,
+        "explanation": "Phishing datang lewat email, smishing lewat SMS atau WhatsApp, dan vishing lewat telepon. Ketiganya bisa memakai nama bank yang sama dan meminta data yang sama, jadi waspadalah di semua saluran itu.",
+        "evidence_quote": "Penipuan lewat telepon. Pelaku menyamar sebagai pihak bank atau OJK",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah pesan berbunyi, \"Rekeningmu diblokir dalam 30 menit kalau tidak lapor lewat tautan ini.\" Untuk apa penipu mencantumkan tenggat sesingkat itu?",
+        "options": [
+          "Agar tautannya tertutup sebelum dilacak bank",
+          "Agar korban bertindak sebelum sempat memeriksa",
+          "Agar korban percaya pesannya dari sistem otomatis bank",
+          "Agar korban membalas dan nomornya terbukti aktif"
+        ],
+        "answer_index": 1,
+        "explanation": "Penipu membuat korban panik supaya cepat mengambil keputusan, dan desakan seperti ini termasuk pertanda umum penipuan. Saat dikejar waktu, berhenti dulu dan jangan mengklik tautannya.",
+        "evidence_quote": "**Didesak Cepat Mengambil Keputusan:** Pelaku sering membuat kamu panik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu ditawari investasi. Brosurnya memuat logo OJK, testimoni, dan foto bukti transfer. Pemeriksaan mana yang paling tepat untuk menguji status resminya?",
+        "options": [
+          "Meminta salinan surat izin langsung dari penawarnya",
+          "Mencocokkan logo di brosur dengan logo resmi OJK",
+          "Mencari sendiri nama penawarnya di daftar resmi OJK",
+          "Menghubungi anggota lama yang memberi testimoni"
+        ],
+        "answer_index": 2,
+        "explanation": "Logo, testimoni, dan salinan surat datang dari penawarnya sendiri, jadi status resminya perlu dicek langsung. Kalaupun namanya terdaftar, janji untung besar tanpa risiko tetap tanda investasi bodong. Kalau janji itu muncul atau temanmu didesak cepat transfer, jangan setor.",
+        "evidence_quote": "Tidak terdaftar resmi di OJK atau BAPPEBTI.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kenalan dari aplikasi kencan rajin mengirim kabar selama tiga bulan, tetapi mengelak setiap diajak video call. Kini ia meminjam uang untuk operasi ibunya. Tanggapan mana yang paling aman?",
+        "options": [
+          "Mengirim setelah ia membagikan foto surat rumah sakit",
+          "Mengirim setelah ia menulis janji pengembalian lewat chat",
+          "Menahan uangmu karena polanya cocok dengan love scam",
+          "Mengirim sebagian kecil dulu untuk menguji kejujurannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Hubungan emosional, menghindari video call, lalu permintaan dana darurat adalah rangkaian khas love scam. Mengirim uang tetap tidak aman walau jumlahnya kecil atau disertai foto dan janji, karena identitasnya sendiri bisa palsu.",
+        "evidence_quote": "Tiba-tiba meminta bantuan dana darurat, seperti biaya operasi keluarga atau modal bisnis.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu dikabari menang mobil dan diminta mentransfer Rp2 juta sebagai pajak pemenang. Ia siap membayar karena jumlahnya kecil dibanding harga mobil. Apa kekeliruan terbesarnya?",
+        "options": [
+          "Ia belum meminta surat resmi dari panitia undiannya",
+          "Ia menganggap wajar tagihan yang muncul sebelum hadiah",
+          "Ia belum memastikan rekening tujuannya milik perusahaan",
+          "Ia belum membandingkan tagihan itu dengan tarif pajak"
+        ],
+        "answer_index": 1,
+        "explanation": "Permintaan transfer lebih dulu untuk mengklaim hadiah adalah tanda penipuan, berapa pun nilainya. Surat dan nama rekening bisa dibuat meyakinkan, jadi membayar setelah menerimanya tetap tidak aman.",
+        "evidence_quote": "Ingat, undian resmi tidak memungut biaya di depan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu membandingkan empat penjual ponsel di sebuah aplikasi belanja. Penjual mana yang menunjukkan ciri toko fiktif paling jelas?",
+        "options": [
+          "Penjual yang harganya sedikit di bawah toko lain",
+          "Penjual yang baru membalas pesan keesokan harinya",
+          "Penjual yang hanya mau dibayar lewat transfer ke rekeningnya",
+          "Penjual yang ulasan pembelinya masih sedikit"
+        ],
+        "answer_index": 2,
+        "explanation": "Meminta pembeli membayar langsung ke rekening berarti memaksa transaksi di luar aplikasi resmi. Itu ciri toko fiktif, dan mengikutinya tidak aman. Selisih harga yang tipis masih berbeda dari harga yang jauh di bawah pasaran.",
+        "evidence_quote": "memaksa transaksi di luar aplikasi resmi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kata sandi email-mu bocor, tetapi autentikasi dua faktor (2FA) sudah aktif. Kejadian mana yang membuat penipu tetap bisa masuk ke email-mu?",
+        "options": [
+          "Penipu mengetahui kata sandi itu sama dengan akun lain",
+          "Penipu mencoba kata sandi itu dari ponsel yang berbeda",
+          "Kamu menunda mengganti kata sandi itu sampai besok",
+          "Kamu menyebutkan kode masuk kepada petugas layanan yang menelepon"
+        ],
+        "answer_index": 3,
+        "explanation": "Dengan 2FA, kata sandi yang bocor belum cukup karena masih ada kode lapis kedua. Menyebutkan kode itu berarti menyerahkan lapisan terakhirnya, dan pihak resmi tidak pernah memintanya lewat telepon. Menunda mengganti kata sandi juga kurang aman, jadi lakukan secepatnya.",
+        "evidence_quote": "Kalaupun kata sandi kamu bocor, penipu tetap butuh kode lapis kedua buat masuk.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sedang di kafe dan harus mentransfer uang lewat aplikasi bank. Cara mana yang disarankan?",
+        "options": [
+          "Beralih dulu ke data seluler di ponselmu",
+          "Memakai Wi-Fi kafe setelah menyalakan 2FA",
+          "Memakai Wi-Fi kafe asalkan aplikasinya resmi",
+          "Memakai Wi-Fi kafe yang dilindungi kata sandi"
+        ],
+        "answer_index": 0,
+        "explanation": "Transaksi finansial sebaiknya dilakukan lewat jaringan seluler sendiri. Kata sandi Wi-Fi, 2FA, dan aplikasi resmi tidak mengubah jaringan kafe menjadi jaringan pribadi, jadi memakainya untuk transaksi tetap kurang aman.",
+        "evidence_quote": "Pakai jaringan seluler sendiri lebih aman.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu baru sadar telah mengisi nomor kartu dan PIN di situs bank palsu. Saldomu masih utuh. Apa yang paling mendesak dilakukan?",
+        "options": [
+          "Meminta bank memblokir kartu dan rekeningmu",
+          "Memantau mutasi sampai ada transaksi mencurigakan",
+          "Mengumpulkan tangkapan layar untuk laporan polisi",
+          "Mengirim laporan tentang situs itu lewat Patroli Siber"
+        ],
+        "answer_index": 0,
+        "explanation": "Semakin cepat kamu bertindak, semakin besar peluang memblokir penyalahgunaan. Menunggu mutasi berubah tidak aman karena penipu sudah memegang datamu. Bukti dan laporan tetap penting, dan keduanya dikerjakan setelah bank dihubungi.",
+        "evidence_quote": "Minta bank untuk memblokir kartu debit, kartu kredit, atau rekening kamu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang korban penipuan menghapus semua percakapan dengan pelaku supaya tidak teringat lagi. Apa kerugian utama dari tindakan itu?",
+        "options": [
+          "Bank jadi menolak memblokir kartunya tanpa bukti itu",
+          "Laporannya kehilangan bukti pendukung",
+          "Pelaku jadi leluasa menghubunginya lagi",
+          "Kartunya jadi tertunda diblokir bank"
+        ],
+        "answer_index": 1,
+        "explanation": "Percakapan, riwayat telepon, bukti transfer, dan profil pelaku berguna saat membuat laporan. Pemblokiran kartu dan penggantian kata sandi bisa dilakukan tanpa percakapan itu, tetapi laporanmu lebih kuat kalau percakapannya tersimpan.",
+        "evidence_quote": "Bukti ini berguna saat membuat laporan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_perencanaan-pajak-dasar.html": [
+      {
+        "question": "Apa pembeda paling mendasar antara self-assessment dan official assessment?",
+        "options": [
+          "Pihak yang menerima uang pajaknya",
+          "Tarif yang dikenakan pada penghasilannya",
+          "Media yang dipakai untuk membayarnya",
+          "Pihak yang menentukan besar pajaknya"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada self-assessment, wajib pajak sendiri yang menghitung, membayar, dan melapor. Pada official assessment, pajak baru terutang setelah petugas menerbitkan surat ketetapan. Uangnya sama-sama masuk ke negara.",
+        "evidence_quote": "Pajak baru dihitung terutang setelah ada surat ketetapan dari petugas pajak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan yang sudah menjadi Wajib Pajak berkata, \"PPh 21 saya dipotong kantor tiap bulan, jadi urusan pajak saya beres.\" Apa yang masih perlu ia lakukan?",
+        "options": [
+          "Menyetor ulang pajak yang sudah dipotong",
+          "Menunggu surat ketetapan dari petugas pajak",
+          "Meminta kantor melaporkan daftar hartanya",
+          "Melaporkan SPT Tahunan"
+        ],
+        "answer_index": 3,
+        "explanation": "Pemotongan oleh kantor mengurus pembayarannya, sedangkan pelaporan penghasilan, potongan pajak, harta, dan utang tetap tugas wajib pajak. Menunggu surat ketetapan adalah ciri official assessment.",
+        "evidence_quote": "Setiap tahun kamu harus melaporkan semua penghasilan, potongan pajak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang desainer menerima uang dari klien yang baru ia layani, dan klien itu menyebutnya \"hibah\". Mengapa sebutan itu belum cukup untuk membebaskannya dari PPh?",
+        "options": [
+          "Pemberi dan penerimanya punya hubungan usaha",
+          "Penerimanya belum mendapat surat ketetapan pajak",
+          "Hibah hanya dikecualikan kalau berbentuk barang",
+          "Pemberinya belum memotong pajak dari uang itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Pengecualian untuk hibah mensyaratkan tidak ada hubungan pekerjaan atau usaha di antara pihak yang terlibat. Nama pemberiannya tidak mengubah hubungan itu. Kalau ragu, tanyakan ke Kring Pajak atau konsultan pajak.",
+        "evidence_quote": "asalkan tidak ada hubungannya dengan pekerjaan atau usaha di antara pihak yang terlibat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andaikan di suatu negara orang berpenghasilan Rp100 juta membayar pajak Rp10 juta. Kalau sistemnya progresif, berapa pajak yang cocok untuk orang berpenghasilan Rp300 juta?",
+        "options": [
+          "Rp10 juta",
+          "Rp45 juta",
+          "Rp24 juta",
+          "Rp30 juta"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang pertama membayar 10%, dan sistem progresif menuntut persentase yang lebih besar untuk penghasilan lebih tinggi. Rp45 juta setara 15%. Rp30 juta memang lebih banyak rupiahnya, tetapi persentasenya masih 10%.",
+        "evidence_quote": "makin tinggi penghasilanmu, persentase pajaknya juga makin besar",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Gaji seseorang Rp7 juta per bulan. Misalkan penghasilan tidak kena pajaknya Rp60 juta setahun, tarifnya 10%, dan tidak ada pengurang lain. Berapa pajaknya setahun?",
+        "options": [
+          "Rp7,8 juta",
+          "Rp6 juta",
+          "Rp2,4 juta",
+          "Rp8,4 juta"
+        ],
+        "answer_index": 2,
+        "explanation": "Penghasilan setahun Rp84 juta dikurangi Rp60 juta menyisakan Rp24 juta yang kena pajak, lalu dikali 10%. Rp8,4 juta muncul kalau pengurangannya terlewat. Angka di soal ini hanya misalan, jadi cek aturan terbaru untuk pajakmu sendiri.",
+        "evidence_quote": "60.000.000 - 54.000.000 = 6.000.000",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua pekerja lepas sama-sama membayar pajak lebih sedikit. Yang satu memakai insentif pemerintah, yang lain tidak mencantumkan honor kecil-kecilnya. Apa yang memisahkan perencanaan pajak dari penggelapan di sini?",
+        "options": [
+          "Besarnya pajak yang berhasil dihemat",
+          "Kepatuhan caranya pada aturan hukum",
+          "Pemakaian uang hasil penghematannya",
+          "Keterlibatan konsultan dalam hitungannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Perencanaan pajak mengelola kewajiban secara optimal tanpa melanggar hukum, misalnya lewat insentif yang tersedia. Semua penghasilan harus dilaporkan, jadi honor kecil yang disembunyikan tetap melanggar walau hematnya sedikit.",
+        "evidence_quote": "strategi mengelola kewajiban pajak dengan optimal tanpa melanggar hukum",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pekerja lepas selalu kelabakan karena honornya sudah habis saat pajaknya jatuh tempo. Kebiasaan mana yang paling langsung memperbaiki arus kasnya?",
+        "options": [
+          "Menghitung dan menyisihkan porsi pajak saat honor masuk",
+          "Menyiapkan uang pajak dari sisa honor di akhir tahun",
+          "Menyimpan nota dan bukti honor dengan rapi selama setahun",
+          "Mencatat tanggal jatuh tempo pajak di kalender sejak awal"
+        ],
+        "answer_index": 0,
+        "explanation": "Porsi pajak yang dihitung dan disisihkan di awal masih tersedia saat jatuh tempo. Menunggu sisa di akhir tahun mengulang masalahnya, sebab honornya sudah habis lebih dulu. Catatan tenggat dan nota juga berguna, tetapi keduanya belum menyediakan uangnya.",
+        "evidence_quote": "Kalau kamu sudah menghitung porsi pajak di awal, arus kas bulanan bakal lebih sehat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang karyawan mengisi SPT Tahunan dengan gaji dan potongan pajaknya, lalu menganggap laporannya lengkap. Bagian apa yang masih kurang?",
+        "options": [
+          "Perkiraan penghasilan tahun depan",
+          "Riwayat mutasi rekening setahun",
+          "Daftar harta dan utang",
+          "Rincian belanja rumah tangga"
+        ],
+        "answer_index": 2,
+        "explanation": "SPT memuat penghasilan, potongan pajak, serta daftar harta dan utang. Gaji dan potongannya baru menutup dua bagian pertama. Rincian belanja tidak disebut sebagai bagian laporan itu.",
+        "evidence_quote": "sampai daftar harta dan utangmu di Surat Pemberitahuan (SPT)",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Saat menyusun SPT di Coretax, kamu mengeklik \"Posting\" dan beberapa kolom langsung terisi. Apa langkah berikutnya yang tepat?",
+        "options": [
+          "Mencocokkan isinya dengan bukti potong lalu melengkapinya",
+          "Menunggu petugas pajak memeriksa dan mengesahkan isinya",
+          "Memeriksa daftar hartanya saja karena gajinya diisi oleh sistem",
+          "Memilih \"Bayar dan Lapor\" karena datanya berasal dari sistem"
+        ],
+        "answer_index": 0,
+        "explanation": "Sistem hanya mengisi sebagian data, jadi kamu tetap memeriksa dan melengkapinya. Langsung mengirim berisiko membuat laporan yang salah atau kurang, padahal salah lapor bisa berujung sanksi.",
+        "evidence_quote": "Periksa data itu, lalu lengkapi sisanya sesuai bukti potong dari kantor.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Semua dokumen pajakmu sudah lengkap, tetapi kamu berencana melapor pada malam terakhir sebelum tenggat. Risiko apa yang paling perlu kamu perhitungkan?",
+        "options": [
+          "Laporannya tercatat untuk tahun pajak berikutnya",
+          "Situs pelaporannya sulit diakses karena terlalu ramai",
+          "Bukti potong dari kantor kedaluwarsa menjelang tenggat",
+          "Dendanya tetap dihitung karena melapor di hari terakhir"
+        ],
+        "answer_index": 1,
+        "explanation": "Situs DJP kadang bermasalah kalau terlalu banyak yang mengakses bersamaan. Lapor sebelum tenggat memang belum telat, tetapi kalau situsnya gagal dibuka malam itu, tenggatnya terlewat dan denda bisa menyusul. Laporlah lebih awal.",
+        "evidence_quote": "kalau terlalu banyak yang akses bersamaan",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

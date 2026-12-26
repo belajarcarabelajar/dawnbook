@@ -1,0 +1,1589 @@
+{
+  "book": "psikologi-bencana-dan-manajemen-panik",
+  "chapters": {
+    "content/01_pengantar-psikologi-bencana.html": [
+      {
+        "question": "Alarm berbunyi di sebuah kantor. Karyawan pertama bingung selama 90 detik, lalu berjalan keluar selama 120 detik. Karyawan kedua paham situasinya setelah 20 detik, lalu berjalan keluar selama 150 detik. Siapa yang lebih dulu sampai di luar?",
+        "options": [
+          "Karyawan kedua, lebih cepat 70 detik",
+          "Karyawan kedua, lebih cepat 100 detik",
+          "Karyawan pertama, lebih cepat 30 detik",
+          "Karyawan kedua, lebih cepat 40 detik"
+        ],
+        "answer_index": 3,
+        "explanation": "Waktu total evakuasi adalah waktu reaksi psikologis ditambah waktu gerak fisik: 210 detik melawan 170 detik. Kalau kamu hanya melihat waktu berjalan, karyawan pertama tampak unggul, padahal ia sudah kehilangan banyak waktu saat bingung.",
+        "evidence_quote": "akibat kepanikan atau ketidakmampuan memproses situasi, peluang bertahan hidup akan merosot drastis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pelari terlatih berdiri mematung ketika lampu padam dan sirene meraung, padahal jalan keluar di depannya terbuka. Jika tubuh diibaratkan perangkat keras dan pikiran sistem operasi, bagaimana membaca kejadian ini?",
+        "options": [
+          "Sistem operasinya macet, sehingga tubuh yang prima tidak terpakai",
+          "Perangkat kerasnya macet, sehingga perintah otak tidak terlaksana",
+          "Perangkat kerasnya kelelahan, sehingga sistem operasi ikut berhenti",
+          "Sistem operasinya lancar, sehingga tubuh sengaja diminta menunggu"
+        ],
+        "answer_index": 0,
+        "explanation": "Seluruh gerak tubuh dikendalikan oleh fungsi kognitif, emosi, dan saraf pusat. Saat bagian ini kelebihan beban, kebugaran tidak banyak menolong. Tubuh pelari itu sendiri tidak rusak dan tidak kelelahan.",
+        "evidence_quote": "maka perangkat keras yang paling prima sekalipun tidak akan mampu menjalankan tindakan penyelamatan diri secara optimal",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Psikologi bencana bekerja sebelum, saat, dan setelah kejadian. Kegiatan mana yang masuk ke fase saat bencana?",
+        "options": [
+          "Menguatkan mental warga agar tidak bingung bila ancaman tiba",
+          "Menyusun pesan krisis yang sesuai dengan daya tangkap korban",
+          "Mengkaji alasan warga kerap menyepelekan peringatan dini",
+          "Menilai penyintas yang mungkin mengalami stres pascatrauma"
+        ],
+        "answer_index": 1,
+        "explanation": "Fase saat bencana mencakup pengendalian kepanikan, penanganan pembekuan kognitif, dan komunikasi krisis. Menguatkan mental warga memang berkaitan dengan momen bencana, namun pekerjaannya dilakukan pada fase prabencana.",
+        "evidence_quote": "Menyusun strategi komunikasi krisis yang adaptif terhadap kapasitas kognitif korban.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat alarm berbunyi, petugas hotel membacakan delapan langkah evakuasi lewat pengeras suara. Para tamu ketakutan dan mendengar suaranya dengan jelas, tetapi hampir tidak ada yang bisa mengingat langkahnya. Apa penyebab yang paling sesuai?",
+        "options": [
+          "Memori kerja menyusut tajam di bawah ancaman",
+          "Penularan emosi membuat tamu saling meniru",
+          "Normalcy bias membuat alarm dianggap sepele",
+          "Memori prosedural mengambil alih gerak tamu"
+        ],
+        "answer_index": 0,
+        "explanation": "Stres akut mengurangi kapasitas memori kerja, sehingga instruksi panjang tidak dapat diproses. Normalcy bias kurang cocok karena para tamu jelas ketakutan, artinya mereka tidak menyepelekan bahaya.",
+        "evidence_quote": "kapasitas memori kerja (*working memory*) menyusut tajam, sehingga instruksi yang panjang dan berbelit-belit tidak akan dapat diproses",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah desa pesisir memilih kalimat untuk pengeras suara peringatan tsunami. Usulan mana yang paling sesuai dengan prinsip psikologi bencana?",
+        "options": [
+          "\"Gempa magnitudo 7,6 terjadi di zona subduksi\"",
+          "\"Jauhi pantai, naik ke bukit sekarang\"",
+          "\"Tetap tenang, pantau terus informasi resmi\"",
+          "\"Potensi tsunami tinggi, warga harap waspada\""
+        ],
+        "answer_index": 1,
+        "explanation": "Peringatan yang baik memakai bahasa lugas dan langsung menyebut tindakan. Bertahan di pantai sambil waspada atau memantau informasi sangat berbahaya, padahal imbauan seperti itu terdengar wajar. Jika gempa di pesisir terasa kuat atau lama, lindungi kepala dulu, lalu segera naik ke tempat tinggi begitu guncangan reda, tanpa menunggu sirene.",
+        "evidence_quote": "Menggunakan bahasa instruktif lugas dan berorientasi pada tindakan langsung",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Alarm kebakaran berbunyi di pabrik. Seorang pekerja yang belum pernah mengalami kebakaran bergerak ke titik kumpul hampir tanpa berpikir, sementara beberapa rekannya kebingungan. Faktor mana yang paling menjelaskan geraknya?",
+        "options": [
+          "Ikatan sosial yang membuat mentalnya lebih tahan",
+          "Pengalaman masa lalu yang memberi kerangka acuan",
+          "Simulasi rutin yang membentuk memori prosedural",
+          "Penilaian cermat atas setiap jalur yang tersedia"
+        ],
+        "answer_index": 2,
+        "explanation": "Gerak yang berulang kali dilatih dapat berjalan otomatis saat kepanikan melanda. Pengalaman masa lalu juga membantu, tetapi pekerja ini belum pernah mengalami kebakaran, dan geraknya muncul hampir tanpa pertimbangan.",
+        "evidence_quote": "Simulasi evakuasi rutin membangun memori prosedural yang dapat berjalan otomatis saat kepanikan melanda.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setahun setelah gempa, semua rumah dan jalan di sebuah desa sudah berdiri lagi. Namun banyak warga masih sulit menjalani kegiatan harian secara mandiri. Bagaimana menilai pemulihannya?",
+        "options": [
+          "Sudah tuntas, sebab fase pascabencana selesai saat bangunan berdiri",
+          "Belum tuntas, sebab simulasi untuk gempa berikutnya belum digelar",
+          "Belum tuntas, sebab ketahanan mental warga ikut menjadi ukuran",
+          "Sudah tuntas, sebab kondisi mental warga dinilai di luar siklus bencana"
+        ],
+        "answer_index": 2,
+        "explanation": "Keberhasilan juga diukur dari seberapa cepat ketahanan kognitif dan kesehatan mental warga pulih sampai mereka berfungsi mandiri. Simulasi berikutnya termasuk kesiapsiagaan, jadi itu tidak menjelaskan kesulitan yang dialami warga sekarang.",
+        "evidence_quote": "seberapa cepat ketahanan kognitif dan kesehatan mental masyarakat dipulihkan agar dapat berfungsi kembali secara mandiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah sekolah menyusun prosedur gempa. Rancangan mana yang paling mungkin tetap berjalan ketika beban pikiran siswa melonjak?",
+        "options": [
+          "Prosedur pendek yang baru dijelaskan ketika guncangan terasa",
+          "Prosedur rinci yang diujikan tertulis tiap semester",
+          "Prosedur rinci yang memberi pilihan sesuai analisis tiap siswa",
+          "Prosedur pendek yang gerakannya diulang sampai otomatis"
+        ],
+        "answer_index": 3,
+        "explanation": "Prosedur keselamatan perlu ringkas dan bisa dipicu lewat refleks motorik, tanpa pemikiran yang rumit. Prosedur pendek yang baru dijelaskan saat guncangan tetap menuntut siswa mencerna hal baru ketika kapasitas pikirannya sedang turun.",
+        "evidence_quote": "dapat dipicu melalui refleks motorik tanpa memerlukan pemikiran analitis yang rumit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat sirene berbunyi, seorang pengunjung museum berhenti kurang dari satu detik, melihat ke arah dua pintu, lalu berjalan ke pintu yang tidak berasap. Pola respons mana yang ia tunjukkan?",
+        "options": [
+          "Normalcy bias, karena ia tidak segera berlari ke luar",
+          "Freeze, karena tubuhnya berhenti ketika bahaya muncul",
+          "Flee, karena ia langsung menjauh dari tempatnya berdiri",
+          "Rational appraisal, karena jedanya dipakai menimbang jalur"
+        ],
+        "answer_index": 3,
+        "explanation": "Jeda sesaat untuk menimbang keputusan evakuasi adalah ciri rational appraisal. Dari luar ia sempat terlihat diam, tetapi orang yang membeku tetap tertahan di tempat, sedangkan pengunjung ini segera bergerak dengan arah yang jelas.",
+        "evidence_quote": "ada yang mengambil jeda sepersekian detik untuk menimbang keputusan evakuasi yang tepat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua warga baru pertama kali menghadapi banjir dan belum pernah ikut simulasi. Warga pertama akrab dengan tetangga dan aktif di lingkungannya. Warga kedua hampir tidak mengenal siapa pun. Dugaan mana yang paling masuk akal?",
+        "options": [
+          "Mental warga pertama cenderung lebih tahan",
+          "Mental warga pertama lebih mudah tertular panik",
+          "Mental keduanya cenderung sama-sama rapuh",
+          "Mental warga kedua cenderung lebih mandiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Pengalaman dan latihan keduanya setara, jadi pembedanya adalah kohesi sosial. Orang yang terikat kuat dengan komunitasnya menunjukkan ketahanan mental lebih tinggi daripada orang yang terisolasi. Terbiasa sendiri tidak sama dengan lebih tahan.",
+        "evidence_quote": "menunjukkan tingkat ketahanan mental yang jauh lebih tinggi dibandingkan individu yang terisolasi secara sosial",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_neurobiologi-ketakutan-dan-respons-panik.html": [
+      {
+        "question": "Sebuah balon meletus di pesta. Jantungmu langsung melonjak, lalu sesaat kemudian kamu sadar itu hanya balon dan tubuhmu mulai tenang. Urutan mana yang menjelaskannya?",
+        "options": [
+          "Jalur cepat membunyikan alarm, lalu jalur lambat meredamnya",
+          "Jalur cepat membunyikan alarm, lalu amigdala meredamnya sendiri",
+          "Jalur lambat membunyikan alarm, lalu saraf simpatik meredamnya",
+          "Jalur lambat membunyikan alarm, lalu jalur cepat meredamnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Sinyal kasar dari talamus langsung mencapai amigdala, sehingga tubuh bereaksi seketika. Setelah itu korteks menilai konteks dan mengirim umpan balik yang meredam alarm. Amigdala bertugas memicu alarm, sedangkan penilaian bahwa bunyi itu aman datang dari korteks.",
+        "evidence_quote": "mengirimkan umpan balik inhibisi ke amigdala guna meredam alarm apabila stimulus terbukti tidak berbahaya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jalur talamus ke amigdala bisa membuatmu melompat mundur sebelum sempat berpikir. Kelemahan apa yang menyertai kecepatan itu?",
+        "options": [
+          "Mudah berulang, karena korteks terus memicunya",
+          "Mudah terhenti, karena talamus menahannya",
+          "Mudah salah tafsir, karena sinyalnya kasar",
+          "Mudah melemah, karena ototnya belum siap"
+        ],
+        "answer_index": 2,
+        "explanation": "Jalur cepat melewatkan korteks sensorik, sehingga gambaran yang sampai ke amigdala belum rinci dan bisa menghasilkan alarm palsu. Dalam lintasan ini korteks tidak ikut memicu reaksi, dan talamus meneruskan sinyalnya langsung ke amigdala.",
+        "evidence_quote": "meskipun rentan menghasilkan kesalahan interpretasi (*false alarm*)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang manajer dikenal runtut dan teliti. Beberapa detik setelah ledakan besar, ia tidak mampu menyusun langkah dan hanya terdorong untuk lari. Apa yang paling mungkin terjadi di otaknya?",
+        "options": [
+          "Amigdala mendominasi dan memutus pertimbangan korteks prefrontal",
+          "Saraf parasimpatik mendominasi dan memperlambat seluruh pikirannya",
+          "Korteks prefrontal bekerja berlebihan dan menekan alarm amigdala",
+          "Korteks sensorik terlambat menerima suara ledakan dari telinganya"
+        ],
+        "answer_index": 0,
+        "explanation": "Ketika stres melewati batas kritis, luapan neurotransmiter dari amigdala dapat mengalahkan korteks prefrontal. Ini disebut pembajakan amigdala. Saraf parasimpatik justru berperan dalam pemulihan setelah fase kritis lewat.",
+        "evidence_quote": "Fenomena ini melumpuhkan pertimbangan logis dan menggantikannya dengan dorongan bertahan hidup primitif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat gempa mengejutkannya, kulit seseorang memucat dan rasa laparnya hilang. Perubahan tubuh mana yang paling menjelaskan keduanya?",
+        "options": [
+          "Aliran darah dialihkan ke saluran cerna",
+          "Aliran darah dialihkan ke otot rangka besar",
+          "Glukosa darah disimpan kembali di dalam hati",
+          "Tekanan darah diturunkan agar jantung awet"
+        ],
+        "answer_index": 1,
+        "explanation": "Sistem simpatik mengurangi aliran darah ke kulit dan saluran cerna, lalu mengarahkannya ke otot besar agar tubuh siap bergerak. Tekanan darah dan glukosa darah malah naik pada saat seperti ini.",
+        "evidence_quote": "Mengalihkan aliran darah dari saluran cerna dan kulit menuju kelompok otot rangka besar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tempat aman setelah guncangan berhenti, seorang relawan mengatur napasnya secara ritmis dan denyut nadinya melambat. Jalur mana yang bekerja?",
+        "options": [
+          "Napas ritmis mempercepat ACTH yang menenangkan kelenjar adrenal",
+          "Napas ritmis memutus kiriman sinyal dari talamus ke amigdala",
+          "Napas ritmis menambah adrenalin yang menstabilkan jantung",
+          "Napas ritmis merangsang saraf vagus yang memulihkan tubuh"
+        ],
+        "answer_index": 3,
+        "explanation": "Saraf vagus mendominasi cabang parasimpatik, yaitu rem tubuh yang menurunkan nadi dan melemaskan otot. Adrenalin bekerja ke arah sebaliknya: jantung berdenyut lebih cepat dan tekanan darah naik.",
+        "evidence_quote": "manipulasi pernapasan ritmis bertindak sebagai stimulasi langsung terhadap tonus vagal",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Andaikan kelenjar pituitari seseorang tidak menanggapi CRH ketika ia ketakutan. Mata rantai mana yang lebih dulu terganggu?",
+        "options": [
+          "Kortisol naik lebih dulu, sehingga ACTH tidak dibutuhkan",
+          "Adrenal melepas CRH, sehingga hipotalamus terangsang lagi",
+          "ACTH tidak keluar, sehingga adrenal kurang dirangsang",
+          "CRH tidak terbentuk, sehingga hipotalamus ikut berhenti"
+        ],
+        "answer_index": 2,
+        "explanation": "Rantainya berjalan dari hipotalamus dengan CRH, ke pituitari dengan ACTH, lalu ke adrenal dengan kortisol. Jika pituitari diam, ACTH yang pertama hilang. CRH sudah dilepas lebih awal oleh hipotalamus, jadi pembentukannya tidak menunggu pituitari.",
+        "evidence_quote": "yang menstimulasi kelenjar pituitari anterior untuk menyekresi hormon adrenokortikotropik",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pegawai menatap rak yang terbakar dan berjalan melewati rambu EXIT menyala yang hanya satu meter di sampingnya. Gangguan mana yang paling cocok?",
+        "options": [
+          "Cognitive freezing, instruksi lisan tidak dapat dicerna",
+          "False alarm, bahaya kecil ditafsirkan sebagai ancaman",
+          "Tunnel vision, informasi di tepi pandangan terlewat",
+          "Midriasis, cahaya yang masuk ke mata terlalu sedikit"
+        ],
+        "answer_index": 2,
+        "explanation": "Luapan hormon stres dapat membuat persepsi terpaku pada satu titik bahaya, sehingga rambu di dekatnya luput. Cognitive freezing juga muncul saat panik, namun cirinya gangguan memori kerja sehingga instruksi sederhana tidak terolah.",
+        "evidence_quote": "sehingga individu kerap melewatkan rambu jalur evakuasi yang berada di dekatnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tubuh bisa terpicu untuk melawan, lari, atau membeku. Dalam keadaan mana respons membeku paling mungkin muncul?",
+        "options": [
+          "Saat korteks prefrontal menilai diam sebagai pilihan aman",
+          "Saat ancaman dinilai masih jauh dari tempatnya berdiri",
+          "Saat cadangan glukosa habis dan otot kehilangan tenaga",
+          "Saat peluang lari dan melawan dinilai sangat kecil"
+        ],
+        "answer_index": 3,
+        "explanation": "Sistem limbik memicu imobilitas ketika melarikan diri atau melawan tampak hampir mustahil. Prosesnya otomatis, jadi orang yang membeku tidak sedang memilih diam lewat pertimbangan di korteks prefrontal.",
+        "evidence_quote": "Respons imobilitas ketika peluang melarikan diri atau melawan dinilai sangat rendah oleh sistem limbik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Diam mematung dapat menolong hewan mangsa, tetapi merugikan orang di gedung yang terbakar. Perbedaan apa yang membuat hasilnya berlawanan?",
+        "options": [
+          "Manusia membeku saat bahaya masih jauh, hewan saat terdesak",
+          "Asap dan runtuhan tetap mengenai korban yang tidak bergerak",
+          "Manusia membeku lebih lama daripada hewan yang menjadi mangsa",
+          "Manusia membeku karena memilih diam, hewan karena refleks"
+        ],
+        "answer_index": 1,
+        "explanation": "Diam menurunkan peluang mangsa terlihat oleh predator visual, sedangkan asap beracun dan runtuhan tetap mengenai orang yang mematung. Pada manusia pun reaksi ini muncul otomatis. Berlindung di bawah meja kokoh saat gempa berbeda dari membeku, karena itu tindakan melindungi diri. Dari gedung yang terbakar, segera keluar.",
+        "evidence_quote": "menjadi kendala fatal karena korban rentan terdiam tanpa perlindungan di zona bahaya runtuhan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Begitu guncangan gempa mereda, warga tanpa latihan bergerak tanpa arah, sedangkan relawan terlatih bisa memetakan rute keluar. Apa yang berbeda pada otak relawan itu?",
+        "options": [
+          "Setiap gerakannya dipertimbangkan secara sadar sebelum dilakukan",
+          "Alarm amigdalanya tetap aktif, lalu diredam lewat hasil latihan",
+          "Kortisolnya berhenti diproduksi sehingga pikirannya tetap jernih",
+          "Alarm amigdalanya sudah padam karena terbiasa dengan guncangan"
+        ],
+        "answer_index": 1,
+        "explanation": "Amigdala relawan tetap mendeteksi ancaman nyata. Memori prosedural dari latihan membantu korteks prefrontal segera meredamnya, dan geraknya tidak lagi bergantung pada pertimbangan sadar yang lambat. Selama guncangan berlangsung, lindungi kepala dan badan dulu, lalu keluar setelah guncangan berhenti.",
+        "evidence_quote": "Meskipun amigdala mendeteksi ancaman nyata, memori prosedural yang telah tertanam",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_spektrum-respons-manusia-dalam-keadaan-darurat.html": [
+      {
+        "question": "Sebuah ledakan mengejutkan 200 orang di aula. Jika model 10-80-10 John Leach dipakai sebagai perkiraan kasar, gambaran mana yang paling sesuai?",
+        "options": [
+          "Sekitar 160 orang terpaku dan menunggu arahan",
+          "Sekitar 20 orang terpaku dan 160 orang bergegas keluar",
+          "Sekitar 80 orang terpaku dan 120 orang memimpin",
+          "Sekitar 160 orang histeris dan sulit diarahkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Kelompok terbesar, sekitar 80 persen, tertegun dan pasif. Dari 200 orang, itu kira-kira 160 orang. Kelompok yang histeris dan kelompok yang mengambil inisiatif masing-masing hanya sekitar 20 orang.",
+        "evidence_quote": "Berdiri terpaku, menunggu instruksi otoritas, sekadar mengikuti arus kerumunan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah kereta berhenti mendadak dan gerbongnya mulai berasap. Tidak ada petugas atau penumpang yang memberi arahan. Risiko apa yang paling mengancam sebagian besar penumpang?",
+        "options": [
+          "Mereka terus diam atau meniru penumpang yang histeris",
+          "Mereka menyebar sendiri lewat jalur keluar yang berlainan",
+          "Mereka saling menyerang karena menganggap semua orang saingan",
+          "Mereka berebut memimpin sehingga arahannya bertabrakan"
+        ],
+        "answer_index": 0,
+        "explanation": "Mayoritas cenderung tertegun. Tanpa arahan yang jelas, mereka rentan bertahan dalam diam atau mengikuti kelompok yang disfungsional. Itulah sebabnya satu suara yang tegas dan terstruktur sangat berarti dalam keadaan darurat.",
+        "evidence_quote": "rentan terjebak dalam inersia mematikan atau meniru perilaku kelompok disfungsional",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Alarm meraung di feri. Seorang penumpang duduk kaku dengan tatapan kosong, masih memegang gelas kopi, dan tidak menyahut ketika dipanggil. Apa yang paling mungkin terjadi?",
+        "options": [
+          "Ia sedang tenang menyusun rencana sebelum mulai bergerak",
+          "Ia menilai bahayanya kecil dan memilih menghabiskan kopinya",
+          "Ia sudah pasrah pada nasib dan tidak lagi merasakan takut",
+          "Otaknya kebanjiran rangsangan dan belum mampu mengolahnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Tatapan kosong, tubuh kaku, dan benda yang terus digenggam adalah tanda pembekuan kognitif: masukan indra melampaui kapasitas memori kerja. Dari luar ia bisa disangka pasrah, padahal diamnya tidak berarti ia menolak selamat.",
+        "evidence_quote": "akibat luapan input sensorik yang melampaui kapasitas memori kerja",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu turun lewat tangga darurat saat alarm kebakaran dan melihat rekanmu mematung di tengah tangga. Cara mana yang paling sesuai untuk memutus kebekuannya?",
+        "options": [
+          "Biarkan ia menenangkan diri sampai siap turun sendiri",
+          "Pegang lengannya dan berseru, \"Turun sekarang, ikut saya!\"",
+          "Tanyakan dengan lembut tangga mana yang ingin ia lewati",
+          "Jelaskan pelan-pelan penyebab alarm dan pilihan jalurnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pembekuan kognitif perlu diputus dengan rangsangan luar yang tajam, seperti sentuhan terukur dan perintah lugas. Penjelasan atau pertanyaan menambah beban pikirannya. Menunggunya siap juga berbahaya, karena ia tertinggal di jalur evakuasi.",
+        "evidence_quote": "memerlukan stimulus eksternal yang tajam, seperti sentuhan fisik terukur atau instruksi verbal yang lugas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pejalan kaki menarik orang asing menjauh dari kaca yang berjatuhan. Setelahnya ia berkata, \"Saya tidak sempat berpikir, tahu-tahu sudah menariknya.\" Apa yang paling menjelaskan tindakannya?",
+        "options": [
+          "Rasa takut yang padam sehingga ia merasa aman mendekat",
+          "Keinginan sadar untuk dilihat sebagai penolong oleh orang lain",
+          "Perhitungan risiko kilat yang dikerjakan korteks prefrontal",
+          "Refleks menolong yang muncul sebelum sempat menimbang risiko"
+        ],
+        "answer_index": 3,
+        "explanation": "Tindakan heroik di fase awal krisis kerap digerakkan dorongan prososial yang otomatis. Karena risiko diri belum dihitung, penolong bisa ikut celaka. Masuk ke bangunan rapuh, misalnya, sebaiknya diserahkan kepada petugas penyelamat.",
+        "evidence_quote": "bersifat impulsif dan didorong oleh refleks otomatis prososial yang muncul tanpa pertimbangan deliberatif panjang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah film memperlihatkan korban gempa langsung saling menginjak begitu bumi berguncang. Kritik mana yang sejalan dengan temuan Enrico Quarantelli?",
+        "options": [
+          "Ikatan sosial hanya bertahan di antara orang yang sudah saling mengenal",
+          "Adegan itu lazim terjadi, kecuali bila ada petugas yang menertibkan",
+          "Dalam bahaya pun orang cenderung menjaga norma dan saling menolong",
+          "Orang baru mulai saling menolong setelah semuanya tiba di tempat aman"
+        ],
+        "answer_index": 2,
+        "explanation": "Kepanikan massal yang anarkis disebut sangat langka di dunia nyata. Orang lebih mungkin berhenti untuk menolong korban yang jatuh daripada menginjaknya, dan itu terjadi ketika bahaya masih berlangsung.",
+        "evidence_quote": "Manusia cenderung mempertahankan ikatan kohesif dan norma prososial bahkan dalam kondisi bahaya tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam keadaan mana seseorang paling mungkin menerobos korban yang terjatuh demi meloloskan diri?",
+        "options": [
+          "Kerumunan sangat padat dan alarm terus berbunyi keras",
+          "Jalan keluar tertutup total dan panas api mengenai tubuh",
+          "Lampu padam dan sumber bahayanya belum diketahui siapa pun",
+          "Orang di sekitarnya asing dan tidak ada petugas berwenang"
+        ],
+        "answer_index": 1,
+        "explanation": "Norma sosial bertahan bahkan dalam bahaya tinggi. Pengecualiannya sempit: akses untuk lolos terblokir total dan ancaman api atau panas langsung menyentuh tubuh. Gelap, padat, atau dikelilingi orang asing belum memenuhi syarat itu.",
+        "evidence_quote": "kecuali jika akses meloloskan diri terblokir total dan ancaman panas atau api langsung menyentuh tubuh secara fisik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bau asap mulai masuk ke sebuah kantor. Perilaku mana yang menunjukkan kepanikan pasif (negative panic)?",
+        "options": [
+          "Berhenti sebentar di koridor untuk membantu rekan berdiri",
+          "Berteriak dan meronta tanpa arah di depan pintu lift",
+          "Mengirim surel terakhir dan merapikan meja sebelum keluar",
+          "Mengantre di tangga darurat sampai mendapat giliran turun"
+        ],
+        "answer_index": 2,
+        "explanation": "Kepanikan pasif tidak terlihat seperti panik: orang meremehkan tanda bahaya dan menyelesaikan rutinitas, lalu terlambat keluar. Menunda seperti ini berbahaya, jadi segera evakuasi begitu tercium asap. Berteriak tanpa arah termasuk respons disfungsional, dan lift tidak boleh dipakai saat ada asap atau kebakaran.",
+        "evidence_quote": "menyelesaikan aktivitas rutin sebelum mengambil keputusan evakuasi yang terlambat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua satpam mengikuti latihan darurat yang sama. Satpam pertama kurang tidur selama seminggu, sedangkan satpam kedua cukup istirahat. Apa yang paling mungkin terjadi pada satpam pertama ketika krisis datang?",
+        "options": [
+          "Ia merespons setara karena latihannya sama",
+          "Ia lebih cepat jatuh ke pembekuan kognitif",
+          "Ia lebih cepat menangkap tanda bahaya kecil",
+          "Ia lebih mudah terdorong bertindak heroik"
+        ],
+        "answer_index": 1,
+        "explanation": "Kelelahan kronis dan kurang tidur menurunkan ambang batas korteks prefrontal, sehingga peralihan ke pembekuan menjadi lebih cepat. Latihan memang membantu, tetapi posisi seseorang ditentukan beberapa faktor yang saling memengaruhi.",
+        "evidence_quote": "Kelelahan kronis atau deprivasi tidur menurunkan kapasitas ambang batas korteks prefrontal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penyintas malu karena mematung saat kebakaran. Ia berkata, \"Berarti aku memang pengecut, dan lain kali pasti begitu lagi.\" Tanggapan mana yang paling tepat?",
+        "options": [
+          "Itu soal keberanian, dan responsmu bisa berubah lewat tekad",
+          "Itu soal pengalaman, jadi lain kali kebekuanmu hilang sendiri",
+          "Itu reaksi saraf, dan responsmu bisa berubah lewat latihan",
+          "Itu reaksi saraf, jadi responsmu akan tetap sama lain kali"
+        ],
+        "answer_index": 2,
+        "explanation": "Perilaku di detik awal bencana mencerminkan mekanisme tubuh terhadap bahaya akut dan tidak mengukur moral. Pola itu tidak permanen, tetapi perubahannya perlu dibangun lewat pemahaman dan simulasi. Rasa malu atau bersalah yang terus mengganggu layak dibicarakan dengan psikolog.",
+        "evidence_quote": "Distribusi perilaku ini tidak bersifat permanen.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_dinamika-panik-massal-dan-perilaku-kerumunan.html": [
+      {
+        "question": "Seorang penonton konser tidak melihat bahaya apa pun. Wajahnya ikut menegang seperti orang di sebelahnya, lalu jantungnya sendiri mulai berdebar. Mekanisme mana yang paling menjelaskan debaran itu?",
+        "options": [
+          "Umpan balik aferen, tiruan ekspresi terbaca sebagai tanda bahaya",
+          "Difusi tanggung jawab, rasa takutnya terbagi ke seluruh penonton",
+          "Fokus eksternal total, perhatiannya terserap ke sumber bahaya",
+          "Pencarian informasi sosial, arah gerak orang lain menjadi petunjuk"
+        ],
+        "answer_index": 0,
+        "explanation": "Saat seseorang meniru wajah takut, sistem sarafnya menerima sinyal bahwa ancaman sedang berlangsung dan adrenalin ikut keluar. Pencarian informasi sosial berkaitan dengan arah lari massa, padahal penonton ini belum bergerak ke mana pun.",
+        "evidence_quote": "sistem saraf pusat menerima sinyal internal bahwa ancaman nyata sedang berlangsung",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Listrik stasiun bawah tanah padam. Seorang penumpang mengikuti rombongan yang berlari karena berpikir, \"Mereka pasti tahu pintu keluarnya.\" Pendorong mana yang tampak dari pikirannya?",
+        "options": [
+          "Mimikri nonverbal",
+          "Anonimitas sosial",
+          "Pencarian informasi sosial",
+          "Keamanan dalam kuantitas"
+        ],
+        "answer_index": 2,
+        "explanation": "Ia menganggap arah lari massa sebagai petunjuk letak pintu keluar. Keamanan dalam kuantitas juga menggerakkan perilaku kawanan, tetapi isinya rasa lebih aman karena berada di tengah kelompok. Rombongan itu sendiri belum tentu tahu jalan.",
+        "evidence_quote": "Asumsi intuitif bahwa arah lari massa mengindikasikan letak pintu keluar atau arah menjauh dari bahaya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di dua koridor, masing-masing 20 orang mulai berlari. Koridor pertama terang dan lebar, koridor kedua sempit dan berasap. Dalam model P ∝ Nˣ, bagaimana peluang orang lain di sana ikut berlari?",
+        "options": [
+          "Setara di kedua koridor, karena N pada keduanya sama",
+          "Lebih besar di koridor kedua, karena x lebih tinggi",
+          "Lebih besar di koridor kedua, karena N lebih tinggi",
+          "Lebih besar di koridor pertama, karena pelari lebih terlihat"
+        ],
+        "answer_index": 1,
+        "explanation": "N adalah jumlah orang yang sudah berlari, dan nilainya sama di dua tempat itu. Pembedanya x, yaitu kerentanan lingkungan seperti asap, gelap, atau ruang sempit. Dengan N yang sama, x yang lebih tinggi menaikkan peluang ikut berlari.",
+        "evidence_quote": "melambangkan eksponen kerentanan lingkungan (seperti visibilitas rendah akibat kepulan asap, kegelapan, atau penyempitan ruang fisik)",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah lolos dari desakan di pintu stadion, seseorang yang biasanya sopan berkata, \"Aku ikut menyikut orang di depan, tapi semua orang juga begitu.\" Ciri deindividuasi mana yang paling tampak dari ucapannya?",
+        "options": [
+          "Anonimitas sosial",
+          "Umpan balik aferen",
+          "Difusi tanggung jawab",
+          "Fokus eksternal total"
+        ],
+        "answer_index": 2,
+        "explanation": "Rasa bersalahnya larut karena tindakan itu dianggap dilakukan bersama. Anonimitas sosial berdekatan, tetapi cirinya perasaan bahwa identitas pribadi tersamarkan, misalnya karena merasa tidak akan dikenali.",
+        "evidence_quote": "tidak ada rasa bersalah personal apabila terjadi insiden fisik pada orang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penonton bioskop mulai gelisah karena bau hangus. Petugas berseru, \"Jangan panik!\", tetapi kegelisahan tidak mereda. Apa kekurangan terbesar seruan itu?",
+        "options": [
+          "Penonton belum diberi jaminan bahwa bahayanya kecil",
+          "Penonton belum diberi waktu untuk menenangkan diri",
+          "Penonton belum diberi larangan yang cukup tegas",
+          "Penonton belum diberi tahu harus bergerak ke mana"
+        ],
+        "answer_index": 3,
+        "explanation": "Larangan seperti \"jangan panik\" tetap abstrak walau diucapkan lebih tegas, sedangkan orang membutuhkan tindakan dan arah yang konkret. Menunggu penonton tenang atau menjanjikan bahayanya kecil ketika tercium bau hangus itu berbahaya, karena evakuasi jadi tertunda.",
+        "evidence_quote": "Mengganti larangan abstrak seperti teriakan \"Jangan panik!\" dengan instruksi direktif yang konkret",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di lorong sempit gedung pertemuan, arus orang yang keluar bertabrakan dengan arus yang berbalik arah. Orang di belakang terus maju. Langkah teknis mana yang paling sesuai?",
+        "options": [
+          "Tahan barisan depan sampai barisan belakang berhenti",
+          "Buka semua pintu darurat dan berlakukan satu arah",
+          "Bagi lorong menjadi dua lajur yang berlawanan arah",
+          "Tutup sebagian pintu agar arus lebih mudah diawasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Massa padat bergerak mirip cairan: hambatan di titik sempit membuat tekanan di belakang cepat menumpuk. Menutup pintu atau menahan barisan depan berbahaya karena menambah hambatan. Dua lajur berlawanan masih memungkinkan tabrakan arus.",
+        "evidence_quote": "memberlakukan sistem pergerakan satu arah guna mencegah arus manusia saling bertabrakan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengeras suara bandara hanya berkata, \"Terjadi gangguan di terminal.\" Beberapa menit kemudian orang makin gelisah. Tambahan mana yang paling dibutuhkan?",
+        "options": [
+          "Apa yang terjadi, tindakan tim, dan rute yang harus diambil",
+          "Permintaan maaf, imbauan tenang, dan perkiraan waktu selesai",
+          "Peringatan bahaya, rute yang ditutup, dan sanksi bagi pelanggar",
+          "Penyebab teknis, istilah resminya, dan nama tim yang bertugas"
+        ],
+        "answer_index": 0,
+        "explanation": "Ambiguitas melipatgandakan kepanikan. Ketidakpastian berkurang ketika orang tahu kejadiannya, upaya yang sedang dilakukan, dan jalur yang harus ditempuh. Menyebut rute yang ditutup terasa membantu, tetapi orang belum tahu jalan mana yang harus diambil.",
+        "evidence_quote": "Ambiguitas situasi merupakan katalis utama yang melipatgandakan kepanikan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Asap muncul di pusat perbelanjaan dan pengunjung menumpuk di pintu utama. Petugas memecah mereka ke beberapa koridor darurat yang lengang. Dua hal apa yang sekaligus berkurang?",
+        "options": [
+          "Rasa takut tiap orang dan jumlah asap di dalam gedung",
+          "Penularan ekspresi wajah dan jarak ke pintu terdekat",
+          "Tekanan desakan dan kebutuhan akan arahan petugas",
+          "Tekanan desakan dan dorongan untuk ikut arus massa"
+        ],
+        "answer_index": 3,
+        "explanation": "Memecah aliran menurunkan tekanan mekanis dan melemahkan perilaku kawanan, karena tidak ada lagi satu massa besar yang diikuti. Arahan petugas tetap diperlukan supaya setiap aliran menuju jalur yang aman.",
+        "evidence_quote": "Pendekatan ini mereduksi tekanan mekanis massa serta melumpuhkan kekuatan pendorong perilaku kawanan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kerumunan mulai saling mendorong. Dari sisi pintu yang masih longgar, petugas menatap satu orang di dekatnya dan berkata, \"Mas berjaket merah, tolong tahan pintu ini tetap terbuka.\" Dengan menatap dan menyapa satu orang secara pribadi, masalah mana yang paling langsung ia sasar?",
+        "options": [
+          "Teriakan yang menular ke orang di sekitarnya",
+          "Kepadatan orang yang menumpuk di satu pintu",
+          "Kesadaran diri yang melebur di dalam kerumunan",
+          "Ketidakjelasan kabar tentang sumber bahayanya"
+        ],
+        "answer_index": 2,
+        "explanation": "Kontak mata dan sapaan personal adalah intervensi untuk deindividuasi: seseorang kembali diperlakukan sebagai pribadi. Penumpukan di satu pintu ditangani dengan pengalihan rute, sedangkan teriakan yang menular dihadapi dengan ketenangan suara petugas.",
+        "evidence_quote": "| **Deindividuasi** | Aksi dorong tanpa empati dan hilangnya kontrol moral. | Gunakan kontak mata langsung atau sapaan personal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Panitia konser menulis target rencana daruratnya: \"Tidak boleh ada penonton yang takut.\" Perbaikan mana yang paling sesuai dengan cara kerja kerumunan?",
+        "options": [
+          "Tunda kabar bahaya agar penonton tidak telanjur takut",
+          "Andalkan penalaran tiap penonton untuk memilih jalur",
+          "Larang teriakan supaya rasa takut tidak menyebar",
+          "Arahkan ekspresi takut dan jalur gerak penonton"
+        ],
+        "answer_index": 3,
+        "explanation": "Rasa takut tidak perlu dilarang. Yang dikelola adalah ekspresinya dan kanal evakuasi. Mengandalkan penalaran tiap orang berisiko, sebab daya analisis perorangan cenderung menurun dalam massa yang panik. Menunda kabar juga berbahaya karena evakuasi ikut tertunda, jadi sampaikan bahayanya beserta rute keluarnya.",
+        "evidence_quote": "berfokus pada tata kelola ekspresi dan kanal evakuasi kerumunan, tanpa berusaha melarang rasa takut",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_teknik-manajemen-panik-dan-regulasi-diri.html": [
+      {
+        "question": "Ketika panik, napas seseorang menjadi cepat dan dangkal, lalu rasa paniknya makin kuat. Rangkaian mana yang menjelaskan hal ini?",
+        "options": [
+          "Karbon dioksida darah menumpuk dan amigdala berhenti memberi alarm",
+          "Oksigen ke korteks melimpah dan saraf vagus terangsang terlalu kuat",
+          "Asetilkolin dilepas berlebihan dan denyut jantung menjadi makin cepat",
+          "Karbon dioksida darah turun dan amigdala menerima sinyal bahaya lagi"
+        ],
+        "answer_index": 3,
+        "explanation": "Hiperventilasi menurunkan karbon dioksida, menyempitkan pembuluh darah otak, dan mengirim sinyal bahaya lanjutan ke amigdala. Asetilkolin justru membantu menurunkan denyut jantung. Sesak yang berat atau tidak mereda tetap memerlukan pertolongan medis.",
+        "evidence_quote": "Pola ini menurunkan kadar karbon dioksida dalam darah, memicu vasokonstriksi serebral, dan mengirimkan sinyal bahaya lanjutan ke amigdala.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu berlatih box breathing di rumah dengan hitungan 4-4-4-4 dan menyelesaikan dua siklus penuh. Berapa lama waktu yang kamu perlukan?",
+        "options": [
+          "40 detik",
+          "16 detik",
+          "32 detik",
+          "24 detik"
+        ],
+        "answer_index": 2,
+        "explanation": "Satu siklus terdiri dari empat tahap: tarik, tahan saat paru penuh, buang, dan tahan saat paru kosong. Totalnya 16 detik, jadi dua siklus 32 detik. Angka 24 muncul bila tahap menahan dengan paru kosong terlupa.",
+        "evidence_quote": "Pertahankan kondisi paru-paru dalam keadaan kosong selama empat detik sebelum memulai siklus berikutnya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Regulasi diri diibaratkan sistem pemanas yang suhunya mendekati titik kritis. Seseorang yang tegang mulai mengatur napasnya dengan hitungan empat detik. Peran apa yang ia jalankan dalam perumpamaan itu?",
+        "options": [
+          "Mengurangi pasokan panas dari sumber pembakaran",
+          "Mengatur ulang panel yang membaca suhu sistem",
+          "Menaikkan batas suhu yang masih bisa ditahan",
+          "Mengalirkan cairan pendingin ke seluruh sistem"
+        ],
+        "answer_index": 0,
+        "explanation": "Pernapasan taktis mengurangi bahan bakar di sumbernya. Cairan pendingin adalah gambaran untuk grounding, dan pengaturan ulang panel untuk dialog internal. Ketiganya menjaga sistem di rentang aman lewat cara yang berbeda.",
+        "evidence_quote": "berperan mereduksi suplai panas pada sumber pembakaran",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang penyintas yang cemas menyebutkan benda, sentuhan, dan suara di sekitarnya satu per satu, lalu paniknya berkurang. Prinsip apa yang menjadi tumpuan teknik ini?",
+        "options": [
+          "Kapasitas pikiran terbatas dan sedang terisi data nyata",
+          "Indra yang lelah berhenti meneruskan sinyal bahaya ke otak",
+          "Napas melambat dengan sendirinya ketika seseorang berbicara",
+          "Rasa takut hilang begitu semua benda selesai dihitung"
+        ],
+        "answer_index": 0,
+        "explanation": "Panik yang kuat cenderung sulit dipertahankan ketika seluruh indra diarahkan mengumpulkan data nyata, karena kapasitas kognitif ada batasnya. Indra di sini bekerja aktif, jadi manfaatnya tidak datang dari indra yang lelah.",
+        "evidence_quote": "Efektivitas teknik ini bertumpu pada prinsip keterbatasan kapasitas kognitif (*cognitive load limitation*).",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di posko pengungsian, temanmu mencoba grounding dengan menyebut lima hal buruk yang mungkin terjadi besok supaya merasa siap. Apa yang keliru?",
+        "options": [
+          "Tujuannya meleset, sebab grounding dipakai mengosongkan pikiran",
+          "Urutannya terbalik, sebab kemungkinan buruk disebut paling akhir",
+          "Jumlahnya kurang, sebab setiap indra harus menyebut lima hal",
+          "Isinya dugaan, padahal yang dicari adalah hal nyata saat ini"
+        ],
+        "answer_index": 3,
+        "explanation": "Grounding mengembalikan kesadaran ke ruang dan waktu sekarang lewat hal yang bisa dilihat, disentuh, atau didengar. Membayangkan hal terburuk adalah katastrofisasi, yaitu pola pikir yang ingin dihentikan. Pikiran sengaja diisi data nyata, jadi mengosongkannya memang di luar tujuan teknik ini.",
+        "evidence_quote": "instrumen psikologis untuk mereorientasi kesadaran kembali ke titik jangkar ruang dan waktu saat ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Alarm berbunyi dan kamu mulai cemas. Kalimat batin mana yang paling memenuhi ciri perintah internal yang efektif?",
+        "options": [
+          "\"Jangan takut, jangan sampai salah langkah\"",
+          "\"Cari rambu keluar, lalu jalan\"",
+          "\"Mungkin lewat tangga, atau tunggu dulu\"",
+          "\"Aku pasti kuat, semuanya akan baik\""
+        ],
+        "answer_index": 1,
+        "explanation": "Perintah internal perlu singkat, berbentuk perintah, dan tidak ambigu. Kalimat penyemangat dan larangan seperti \"jangan takut\" tidak menyebut tindakan. Kalimat ragu seperti \"tunggu dulu\" berbahaya karena menunda evakuasi, padahal alarm menuntut tindakan segera.",
+        "evidence_quote": "Instruksi mandiri yang efektif harus memenuhi kriteria singkat, imperatif, dan bebas dari ambiguitas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tengah kepanikan, seseorang yakin, \"Semua jalan sudah tertutup.\" Mengapa keyakinan itu perlu diperiksa lagi?",
+        "options": [
+          "Pandangannya sedang menyempit, sehingga ada jalur yang bisa luput",
+          "Ingatannya sedang terhapus, sehingga denah gedung tidak dikenali",
+          "Pendengarannya sedang menurun, sehingga arahan petugas terlewat",
+          "Ototnya sedang melemah, sehingga jarak ke pintu terasa lebih jauh"
+        ],
+        "answer_index": 0,
+        "explanation": "Panik mempersempit pandangan, jadi kesan bahwa tidak ada jalan bisa berasal dari jalur yang belum terlihat. Karena itu keyakinan tadi diganti dengan satu langkah kecil, yaitu mencari jalur keluar terdekat.",
+        "evidence_quote": "\"Kepanikan mempersempit pandangan. Mulai dari satu langkah kecil: temukan jalur keluar terdekat.\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guncangan utama sudah reda dan tidak ada api, asap, atau runtuhan di dekatnya. Seorang penyintas menstabilkan napas sebentar, baru memindai pintu dan tangga. Apa keuntungan urutan itu?",
+        "options": [
+          "Memori kerja penuh dulu, sehingga jumlah objek lebih mudah diingat",
+          "Lapang pandang melebar dulu, sehingga pemindaian lebih berguna",
+          "Adrenalin naik dulu, sehingga mata bergerak lebih cepat dan luas",
+          "Rasa takut hilang dulu, sehingga pemindaian tidak diperlukan"
+        ],
+        "answer_index": 1,
+        "explanation": "Mengatur napas menurunkan denyut nadi dan membuka lagi pandangan yang menyempit, sehingga rambu, pintu, dan tangga lebih mudah tertangkap. Ini berlaku bila tidak ada bahaya langsung. Jika ada api, asap, atau runtuhan, menjauhlah lebih dulu.",
+        "evidence_quote": "memperluas kembali lapang pandang visual yang sempat menyempit",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah berlatih regulasi diri, seorang relawan mampu bekerja terarah saat banjir. Ia tetap mengeluh, \"Aku masih takut, berarti latihanku gagal.\" Bagaimana menilai ucapannya?",
+        "options": [
+          "Keliru, karena rasa takut akan padam pada bencana berikutnya",
+          "Tepat, karena ketenangan berarti rasa takut sudah padam",
+          "Keliru, karena rasa takutnya sudah terkelola dan terarah",
+          "Tepat, karena amigdala yang aktif menutup jalan bagi nalar"
+        ],
+        "answer_index": 2,
+        "explanation": "Ketenangan adalah kemampuan mengelola dan mengarahkan rasa takut supaya nalar tetap memegang kendali. Rasa takutnya sendiri boleh tetap ada. Menunggu rasa takut padam membuat latihan yang berhasil malah tampak gagal.",
+        "evidence_quote": "Rasa takutnya sendiri tidak harus hilang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua detik setelah alarm latihan, seorang peserta berkata dalam hati, \"Cek pintu, telepon rumah, cari teman, lapor petugas, lihat jendela.\" Apa yang paling perlu ia perbaiki?",
+        "options": [
+          "Melengkapi komandonya dengan alasan tiap aksi",
+          "Mengerucutkan komandonya menjadi satu aksi",
+          "Mengawali komandonya dengan mengakui rasa takut",
+          "Menunda komandonya sampai napasnya kembali normal"
+        ],
+        "answer_index": 1,
+        "explanation": "Target disiplin kognitif adalah satu rumusan aksi yang terbentuk dalam hitungan detik. Peserta ini sudah cepat, tetapi lima hal sekaligus belum menunjukkan apa yang harus dikerjakan sekarang. Menambah alasan malah memperpanjang komandonya.",
+        "evidence_quote": "Terbentuknya rumusan aksi tunggal dalam waktu",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_pengambilan-keputusan-di-bawah-tekanan-tinggi.html": [
+      {
+        "question": "Tamu hotel berkerumun di depan pintu putar yang macet. Tidak seorang pun melihat pintu kaca yang terbuka beberapa meter di sampingnya. Tindakan mana yang paling langsung membantu mengatasi hal ini?",
+        "options": [
+          "Mengarahkan pandangan ke orang yang tampak paling yakin",
+          "Menggerakkan pandangan ke kiri dan kanan dengan sengaja",
+          "Memusatkan pandangan pada pintu putar sampai bisa dibuka",
+          "Memejamkan mata sejenak sambil mengingat denah hotel"
+        ],
+        "answer_index": 1,
+        "explanation": "Tunnel vision mengunci perhatian pada satu masalah. Pemindaian lateral memperluas kesadaran ruang, sehingga jalan lain bisa terlihat. Terus menatap pintu yang macet atau memejamkan mata berbahaya, karena waktu habis sementara jalan yang terbuka tetap terlewat.",
+        "evidence_quote": "Secara sadar, arahkan pandangan mata bergerak ke kiri dan ke kanan secara lateral.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Status gunung api dinaikkan. Seorang warga hanya membaca komentar yang bilang letusan akan batal dan melewati laporan tentang hujan abu di desa sebelah. Hambatan berpikir mana yang paling cocok?",
+        "options": [
+          "Tunnel vision, pandangan terkunci pada satu benda",
+          "Kelumpuhan keputusan, setiap pilihan tampak berat",
+          "Bias normalitas, tanda bahaya dianggap rutinitas",
+          "Bias konfirmasi, kabar disaring menurut harapan"
+        ],
+        "answer_index": 3,
+        "explanation": "Warga itu memilih kabar yang selaras dengan harapannya dan melewatkan fakta yang berlawanan. Bias normalitas berdekatan karena sama-sama mengecilkan bahaya, tetapi cirinya menafsirkan tanda ancaman sebagai kejadian biasa. Ikuti arahan resmi bila status bahaya naik.",
+        "evidence_quote": "Kecenderungan selektif untuk hanya menyerap informasi yang selaras dengan harapan pribadi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Air sungai naik cepat. Pikiran mana yang menunjukkan bias kelalaian (omission bias)?",
+        "options": [
+          "\"Kata temanku akan surut, kabar yang lain pasti berlebihan\"",
+          "\"Jembatan itu tertutup, aku tidak melihat jalan yang lain\"",
+          "\"Air begini sudah biasa tiap tahun, nanti juga berhenti\"",
+          "\"Kalau aku salah menyuruh pergi bagaimana? Diam dulu saja\""
+        ],
+        "answer_index": 3,
+        "explanation": "Bias kelalaian muncul sebagai takut keliru bila bertindak, lalu berujung pada kelumpuhan keputusan. Menganggap air naik sebagai hal biasa adalah bias normalitas. Keduanya sama-sama berbahaya karena menunda evakuasi. Saat air naik cepat, segera menuju tempat yang lebih tinggi.",
+        "evidence_quote": "Ketakutan untuk mengambil tindakan aktif karena khawatir membuat keputusan keliru",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ketua regu melihat air setinggi lutut di jalan selatan. Ia membandingkannya dengan pengalaman banjir tahun lalu dan menyimpulkan jalan itu akan putus dalam sejam. Tahap OODA mana yang ia kerjakan saat menarik kesimpulan itu?",
+        "options": [
+          "Observe (observasi)",
+          "Orient (orientasi)",
+          "Decide (putuskan)",
+          "Act (bertindak)"
+        ],
+        "answer_index": 1,
+        "explanation": "Melihat air setinggi lutut termasuk observasi. Ketika data itu diolah dengan pengalaman dan risiko untuk mengetahui artinya, ia sudah masuk orientasi. Keputusan belum ada, karena ia belum memilih apa yang akan dilakukan regunya.",
+        "evidence_quote": "Mengolah data mentah berdasarkan pengalaman masa lalu, konteks, dan kalkulasi risiko.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat evakuasi, sebuah kelompok memilih tangga barat. Ternyata tangga itu penuh asap, jadi pintunya segera ditutup lagi. Langkah berikutnya mana yang paling sesuai dengan siklus OODA?",
+        "options": [
+          "Mengamati keadaan lagi, lalu menentukan jalur baru",
+          "Menunggu di pintu itu sampai informasinya lengkap",
+          "Mencari dulu penyebab asap, lalu melanjutkan rencana",
+          "Meneruskan rencana, karena keputusan harus konsisten"
+        ],
+        "answer_index": 0,
+        "explanation": "OODA berputar terus: setelah bertindak, kamu kembali mengamati, dan fakta baru mengubah keputusan. Masuk ke tangga berasap, mencari sumber asap, atau menunggu di pintu itu sangat berbahaya. Menjauhlah dari asap dan cari jalur lain. Bila semua jalur berasap, bertahan di ruangan bebas asap dengan pintu tertutup dan hubungi bantuan.",
+        "evidence_quote": "menjadi empat tahap dalam satu siklus berkelanjutan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengurus asrama menulis dua belas tugas untuk diingat saat keadaan darurat. Perbaikan mana yang sesuai dengan aturan tiga?",
+        "options": [
+          "Menetapkan tiga prioritas utama untuk dijalankan",
+          "Menghafal dua belas tugas itu tiga kali sehari",
+          "Membagi dua belas tugas itu menjadi tiga babak",
+          "Mengurutkan dua belas tugas itu dari yang termudah"
+        ],
+        "answer_index": 0,
+        "explanation": "Memori kerja menurun tajam di bawah kortisol dan adrenalin, jadi beban mental perlu dibatasi. Membagi dua belas tugas menjadi tiga babak terlihat rapi, tetapi yang harus diingat tetap dua belas hal.",
+        "evidence_quote": "tanpa menambah kerumitan daftar tindakan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang komandan pemadam berpengalaman menentukan cara masuk dalam beberapa detik, tanpa membahas pilihan lain. Bagaimana ia paling mungkin sampai pada keputusan itu?",
+        "options": [
+          "Mengikuti dorongan sesaat, lalu mencari alasannya",
+          "Menghitung peluang tiap risiko, lalu memilih yang angkanya terkecil",
+          "Mengenali pola serupa, lalu memakai solusi yang cukup memadai",
+          "Membandingkan pilihan dengan cepat, lalu mengambil yang terbaik"
+        ],
+        "answer_index": 2,
+        "explanation": "Praktisi berpengalaman mencocokkan situasi dengan skenario atau protokol yang pernah dipelajari. Kecepatannya tidak datang dari membandingkan segala pilihan secara kilat. Ini juga berbeda dari dorongan sesaat, karena ada pengetahuan di baliknya.",
+        "evidence_quote": "Mengidentifikasi kesamaan antara situasi darurat saat ini dengan skenario atau protokol yang pernah dipelajari sebelumnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam model S ≈ mutu keputusan × kecepatan bertindak², sebuah tim menaikkan mutu rencananya dua kali lipat, tetapi kecepatannya turun menjadi setengah. Apa yang terjadi pada nilai S?",
+        "options": [
+          "Naik menjadi dua kali lipat",
+          "Turun menjadi seperempatnya",
+          "Turun menjadi setengahnya",
+          "Tetap sama seperti semula"
+        ],
+        "answer_index": 2,
+        "explanation": "Kecepatan dikuadratkan, jadi setengah kecepatan memberi seperempat. Dikalikan dua untuk mutu, hasilnya setengah. Dalam model ini pengaruh kecepatan lebih besar daripada mutu, sehingga rencana cukup baik yang segera dijalankan lebih diutamakan.",
+        "evidence_quote": "jauh lebih dipengaruhi oleh kecepatan eksekusi dibandingkan pencarian data yang lengkap",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setiap masuk gedung baru, seseorang bertanya pada dirinya, \"Kalau gempa terjadi sekarang, apa tiga langkah pertamaku?\" Apa manfaat kebiasaan ini?",
+        "options": [
+          "Rasa takut berkurang sampai alarm otak tidak lagi aktif",
+          "Terbentuk rencana lengkap yang tidak perlu diubah lagi",
+          "Kapasitas memori kerja membesar selama krisis terjadi",
+          "Terbentuk jalur saraf yang mempercepat respons nanti"
+        ],
+        "answer_index": 3,
+        "explanation": "Simulasi mental menyiapkan otak sebelum krisis, sehingga respons berikutnya lebih cepat. Rencana di kepala tetap harus disesuaikan dengan keadaan nyata, dan alarm di otak tetap bisa menyala.",
+        "evidence_quote": "Latihan mental ini membangun jalur saraf (*neural pathways*) yang mempercepat respons di masa mendatang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru yang panik memberi perintah pada dirinya sambil menyebut namanya sendiri. Apa yang membuat cara ini membantu?",
+        "options": [
+          "Muncul jarak psikologis dari rasa takut yang ia alami",
+          "Muncul rasa bahwa orang lain sedang memegang kendali",
+          "Muncul dorongan untuk melupakan ancaman di sekitarnya",
+          "Muncul rasa yakin bahwa bahayanya lebih kecil dari dugaan"
+        ],
+        "answer_index": 0,
+        "explanation": "Menyapa diri dengan nama membantu seseorang mengambil jarak dari rasa takut dan memulihkan kendali eksekutif. Kendalinya tetap ada pada dirinya, dan ancaman tetap diperhatikan supaya tindakannya sesuai.",
+        "evidence_quote": "membantu menciptakan jarak psikologis dari rasa takut serta memulihkan kendali eksekutif atas respons panik",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_komunikasi-krisis-dan-instruksi-darurat.html": [
+      {
+        "question": "Alarm sekolah berbunyi. Seorang guru berseru, \"Kalau pintu depan macet ambil pintu samping, kecuali antreannya panjang, baru lewat belakang!\" Murid-muridnya terpaku. Perubahan mana yang paling menolong?",
+        "options": [
+          "Menawarkan pilihan pintu itu dengan nada bertanya",
+          "Mengulang seruan itu utuh dengan tempo lebih pelan",
+          "Menambahkan alasan di balik setiap pilihan pintu",
+          "Menyebut satu tindakan dan satu pintu yang aman"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam krisis akut, orang hanya merespons instruksi langsung satu arah, sedangkan penalaran jika-maka butuh kapasitas yang sedang menurun. Tempo pelan memang membantu, tetapi cabang pilihannya masih terlalu banyak untuk dicerna.",
+        "evidence_quote": "Melambat drastis, hanya merespons instruksi langsung satu arah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Papan petunjuk darurat di sebuah kapal feri berisi tiga paragraf rapat. Saat keadaan darurat, apa yang paling mungkin dilakukan penumpang di depan papan itu?",
+        "options": [
+          "Menyapu tulisan dengan cepat, mencari kata yang menunjuk tindakan",
+          "Membaca dari baris pertama, lalu berhenti ketika mulai panik",
+          "Melewatkan tulisan, sebab hanya suara yang masih bisa ditangkap",
+          "Membaca dengan pelan, sebab kecepatan berpikirnya sedang turun"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam krisis, cara membaca berubah dari menganalisis menjadi memindai untuk mencari kata kunci keselamatan. Pemrosesan memang melambat, tetapi akibatnya penjelasan panjang tidak lagi dibaca, sehingga kata kuncinya harus mudah ditemukan.",
+        "evidence_quote": "Memindai (*scanning*) secara cepat hanya untuk mencari kata kunci keselamatan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di terminal yang bising, seorang petugas berteriak dari tenggorokan sampai suaranya naik tinggi. Penumpang di ujung ruangan mendengarnya, tetapi mereka makin gelisah. Bagaimana sebaiknya ia mengubah suaranya?",
+        "options": [
+          "Tetap lantang, nada sama, dengan jeda yang dihilangkan",
+          "Lebih lirih, nada lebih rendah, dengan tempo yang dipercepat",
+          "Tetap lantang, nada lebih rendah, didorong dari diafragma",
+          "Lebih lantang lagi, nada sama, dengan kalimat diperhalus"
+        ],
+        "answer_index": 2,
+        "explanation": "Volumenya sudah cukup karena suaranya sampai ke ujung ruangan. Yang mengganggu adalah nadanya: suara tinggi sering ditangkap sebagai histeria yang menular. Menurunkan nada sambil melirihkan suara membuat pesan kalah oleh bising, dan temponya perlu lambat dengan jeda.",
+        "evidence_quote": "nada suara melengking atau tinggi sering kali dipersepsikan sebagai sinyal histeria yang menular ke massa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk mengarahkan pedagang ke titik kumpul, seorang petugas pasar berseru, \"Ke lapangan!\", lalu \"Menuju area terbuka!\", lalu \"Kumpul di halaman!\" Pedagang malah bergerak ke arah yang berbeda-beda. Apa yang paling perlu dibenahi dari seruannya?",
+        "options": [
+          "Panjang kalimatnya, supaya lebih hemat kata",
+          "Sebutan tempatnya, supaya sama di setiap seruan",
+          "Pilihan katanya, supaya bebas dari istilah teknis",
+          "Jumlah seruannya, supaya cukup diucapkan sekali"
+        ],
+        "answer_index": 1,
+        "explanation": "Titik kumpulnya satu, tetapi sebutannya tiga, sehingga prinsip konsisten dilanggar. Istilah pokok yang berganti-ganti dapat membingungkan massa. Ketiga seruan itu sudah pendek dan memakai kata sehari-hari. Mengulang justru dianjurkan, asalkan pesannya sama persis.",
+        "evidence_quote": "Mengulang pesan yang sama persis tanpa mengubah susunan istilah pokok agar tidak membingungkan massa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keadaan bendungan belum berubah sejak kabar terakhir seperempat jam lalu. Grup percakapan warga mulai ramai dengan cerita bahwa tanggul sudah jebol. Apa yang sebaiknya dilakukan posko?",
+        "options": [
+          "Menyampaikan perkiraan terkuat agar warga punya pegangan",
+          "Meminta tiap petugas membantah lewat grupnya sendiri",
+          "Mengumumkan lagi bahwa statusnya masih sama",
+          "Menunggu data baru agar kabarnya tidak berulang"
+        ],
+        "answer_index": 2,
+        "explanation": "Pembaruan dirilis berkala, sekitar 10 sampai 15 menit, walau belum ada perubahan. Menunggu data baru berisiko, karena kekosongan kabar resmi cepat diisi spekulasi. Perkiraan yang belum terverifikasi tidak layak diumumkan, dan membantah lewat banyak grup menyalahi prinsip satu kanal komando.",
+        "evidence_quote": "sekalipun status situasi masih belum mengalami perubahan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Warga bertanya apakah jembatan desa masih aman dilewati setelah gempa. Tim teknis belum selesai memeriksa. Pengumuman mana yang paling baik?",
+        "options": [
+          "Jembatan dipastikan putus. Sekarang semua lewat jalan utara",
+          "Jembatan masih diperiksa. Sekarang semua lewat jalan utara",
+          "Jembatan tampaknya aman. Silakan lewat satu per satu dulu",
+          "Jembatan masih diperiksa. Mohon tunggu kabar berikutnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengumuman yang baik jujur soal batas kepastian, lalu langsung memberi tindakan. Mengatakan masih diperiksa saja membuat warga menggantung, sedangkan menyebut aman atau putus sebelum ada hasil berarti menyebar dugaan. Melewati jembatan yang belum diperiksa juga berbahaya.",
+        "evidence_quote": "Fokus utama saat ini adalah pengosongan sayap barat gedung",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang relawan berkata ringkas, \"Tenang, ikuti saya.\" Tangannya gemetar dan matanya bergerak ke mana-mana. Orang-orang yang tadinya diam mulai resah. Mengapa?",
+        "options": [
+          "Kata tenang membuat orang mulai mencari-cari bahaya",
+          "Isyarat tubuhnya lebih dipercaya daripada ucapannya",
+          "Orang yang tertekan tidak lagi bisa menangkap ucapan",
+          "Ucapannya terlalu singkat untuk meyakinkan orang banyak"
+        ],
+        "answer_index": 1,
+        "explanation": "Ketika kata dan gerak tubuh bertentangan, massa mempercayai bahasa tubuh, lalu rasa panik menular. Kalimat pendek sendiri tidak keliru, sebab orang yang tertekan masih mampu mengikuti instruksi singkat.",
+        "evidence_quote": "sistem persepsi massa akan mempercayai bahasa tubuh komunikator dan memicu penularan panik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kejelasan instruksi dimodelkan sebagai C = V × S / N², dengan V volume suara, S kesederhanaan kata, dan N kebisingan. Kebisingan naik dua kali lipat, lalu petugas menaikkan volumenya dua kali lipat. S tetap. Bagaimana nilai C sekarang?",
+        "options": [
+          "Tetap sama seperti semula",
+          "Menjadi seperempat dari semula",
+          "Menjadi dua kali dari semula",
+          "Menjadi setengah dari semula"
+        ],
+        "answer_index": 3,
+        "explanation": "Pembilang naik 2 kali, sedangkan N² naik 4 kali, jadi C = 2/4 atau setengah dari semula. Mengira hasilnya tetap berarti lupa bahwa volume berpengaruh linier, sedangkan kebisingan berpengaruh kuadratik.",
+        "evidence_quote": "hanya memberikan dampak linier, yang sering kali kalah melawan kenaikan kuadratik tingkat kebisingan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di aula yang riuh, seorang koordinator lebih dulu berseru, \"Semua berhenti dan dengarkan!\", baru kemudian menyebut arah pintu keluar. Apa guna seruan pertama itu?",
+        "options": [
+          "Menekan kebisingan supaya arahan berikutnya tertangkap",
+          "Menunjukkan siapa yang berwenang memberi perintah",
+          "Menahan orang di tempat sampai bahayanya dipastikan",
+          "Memberi orang waktu untuk memilih pintu terdekat"
+        ],
+        "answer_index": 0,
+        "explanation": "Menekan kebisingan dan histeria adalah prioritas taktis pertama, supaya instruksi tidak tenggelam. Jedanya hanya sebentar dan langsung disusul arahan keluar. Menahan orang di tempat sampai ada kepastian itu berbahaya, karena mereka makin lama berada di dekat ancaman.",
+        "evidence_quote": "melalui interupsi pola (meminta perhatian dan keheningan massal) sebelum meluncurkan butir instruksi keselamatan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Air bah menuju sebuah desa dan radio hanya tersambung lima detik lagi. Draf pesannya berbunyi, \"Naik ke Bukit Sekolah sekarang, tanggul di hulu sudah jebol.\" Bagian mana yang paling layak dilepas?",
+        "options": [
+          "Kata naik, sebab nama bukit sudah menyiratkan gerakan",
+          "Kata sekarang, sebab desakan waktu menambah kepanikan",
+          "Kabar tanggul, sebab tanpa itu pun warga bisa bergerak",
+          "Nama bukit, sebab warga sudah mengenal desanya sendiri"
+        ],
+        "answer_index": 2,
+        "explanation": "Dalam waktu sesempit itu pesan perlu memuat aksi, arah yang pasti, dan urgensi, sedangkan alasan boleh dilepas. Membuang nama bukit, kata naik, atau kata sekarang berbahaya, karena warga harus menebak atau menunda. Saat air bah datang, segera naik ke tempat tinggi.",
+        "evidence_quote": "dengan komponen Alasan dari model ADR dilepas karena jendela waktu yang sangat sempit",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_pertolongan-pertama-psikologis-pfa.html": [
+      {
+        "question": "Seorang relawan terlatih menemani penyintas yang gelisah di malam pertama. Tindakan mana yang masih termasuk pertolongan pertama psikologis?",
+        "options": [
+          "Menawarkan sesi konseling untuk menggali luka batinnya",
+          "Menanyakan kebutuhan yang paling mendesak malam itu",
+          "Menjelaskan bahwa ia mengalami gangguan stres akut",
+          "Menilai seberapa parah kondisi jiwanya dari jawabannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pertolongan ini bersifat praktis dan suportif: menenangkan, memenuhi kebutuhan dasar, dan memulihkan rasa aman. Memberi label diagnosis, menilai kondisi jiwa, dan konseling mendalam adalah wilayah tenaga profesional.",
+        "evidence_quote": "Penolong tidak melakukan asesmen patologis atau melabeli kondisi penyintas dengan diagnosis medis tertentu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Demi \"melegakan hati\", seorang koordinator ingin setiap penyintas menceritakan kejadian secara runtut pada malam pertama, termasuk mereka yang enggan. Mengapa rencana ini sebaiknya ditolak?",
+        "options": [
+          "Cerita penyintas baru berguna bila dicatat sebagai bahan diagnosis",
+          "Relawan yang tidak bergelar psikolog dilarang mendengar cerita",
+          "Menyusun ulang kejadian terlalu dini dapat melukai batin lagi",
+          "Ingatan pada malam pertama belum cukup rinci untuk diceritakan"
+        ],
+        "answer_index": 2,
+        "explanation": "Memaksa orang menyusun ulang kejadian traumatis pada fase akut dapat meningkatkan risiko retraumatisasi. Mendengarkan tetap boleh dilakukan relawan terlatih, asalkan penyintas bercerita sesuai kesiapannya sendiri.",
+        "evidence_quote": "pemaksaan narasi trauma pada fase akut dapat meningkatkan risiko retraumatisasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu relawan yang baru tiba di gudang yang roboh sebagian. Di halamannya seseorang menangis tanpa henti. Apa yang kamu lakukan paling awal?",
+        "options": [
+          "Memeriksa apakah tempat itu aman dari bahaya susulan",
+          "Duduk di sampingnya sampai napasnya kembali teratur",
+          "Menanyakan siapa keluarga yang perlu ia hubungi",
+          "Mengambilkan selimut dan air minum untuknya"
+        ],
+        "answer_index": 0,
+        "explanation": "Prinsip pertama adalah Lihat, dan itu dimulai dari keamanan lokasi, misalnya struktur yang bisa runtuh, api, atau gas bocor. Menemani, bertanya, dan memberi selimut semuanya baik, tetapi kamu dan penyintas bisa sama-sama celaka bila lokasinya belum aman.",
+        "evidence_quote": "Pastikan lokasi intervensi aman dari bahaya fisik susulan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dengan suara pelan, seorang relawan menyebut nama dan organisasinya, menjelaskan maksudnya, lalu merangkul penyintas yang terisak. Bagian mana yang perlu ia ubah?",
+        "options": [
+          "Suaranya, karena nada pelan terdengar kurang tegas",
+          "Rangkulannya, karena ia belum meminta izin",
+          "Penjelasannya, karena maksud kedatangan bisa menyusul",
+          "Perkenalannya, karena penyintas belum siap diajak bicara"
+        ],
+        "answer_index": 1,
+        "explanation": "Niatnya hangat, tetapi kontak fisik tanpa persetujuan lisan perlu dihindari agar ruang pribadi penyintas tidak dilanggar. Menyebut nama, organisasi, dan tujuan di awal justru dianjurkan, begitu pula suara yang tenang.",
+        "evidence_quote": "hindari kontak fisik tanpa persetujuan verbal",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Empat orang di tenda pengungsian butuh ditemani. Siapa yang paling membutuhkan langkah stabilisasi, seperti latihan memusatkan indra pada sekitar?",
+        "options": [
+          "Bapak yang menitikkan air mata saat bercerita tentang kebunnya",
+          "Remaja yang kesal karena pembagian makanan berjalan lambat",
+          "Pemuda yang terserang panik dan merasa sekitarnya tidak nyata",
+          "Ibu yang murung dan berkali-kali bertanya kapan bisa pulang"
+        ],
+        "answer_index": 2,
+        "explanation": "Stabilisasi khusus untuk luapan emosi berlebih, serangan panik, atau disosiasi. Menangis dan kesal adalah respons yang wajar, jadi langkah awalnya mendengarkan dan membantu kebutuhannya, begitu pula untuk ibu yang murung. Siapa pun yang keluhannya berat atau tidak mereda perlu dihubungkan dengan tenaga medis atau psikolog klinis.",
+        "evidence_quote": "Diterapkan secara khusus bagi individu yang mengalami luapan emosi berlebih",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang relawan menemani penyintas lansia mendaftar di posko, lalu mencarikan stopkontak untuk ponselnya. Mengapa urusan sekecil ini punya arti psikologis?",
+        "options": [
+          "Perhatiannya teralihkan sehingga ingatan buruknya terhapus",
+          "Ketergantungannya pada relawan membuat ia merasa aman",
+          "Keadaan mentalnya dapat dinilai dari caranya mengisi data",
+          "Beban pikirannya berkurang ketika satu soal nyata selesai"
+        ],
+        "answer_index": 3,
+        "explanation": "Bantuan praktis mengurai beban kognitif dengan menyelesaikan persoalan konkret berskala kecil. Jejak trauma tidak terhapus secara instan. Pendampingan juga ditujukan untuk memulihkan kemandirian penyintas, jadi membuatnya bergantung bertentangan dengan tujuan itu.",
+        "evidence_quote": "Membantu penyintas mengurai beban kognitif dengan menyelesaikan persoalan konkret berskala kecil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga hari setelah longsor, seorang penyintas berkata, \"Saya gemetar dan mimpi buruk terus. Saya sudah tidak waras, ya?\" Tanggapan mana yang paling baik?",
+        "options": [
+          "Wajar, dan saya jamin minggu depan semuanya sudah hilang",
+          "Itu tanda trauma, tetapi untungnya masih tahap yang ringan",
+          "Coba ceritakan kejadiannya dari awal supaya mimpinya berhenti",
+          "Tubuh memang bisa bereaksi begini setelah kejadian sebesar itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Menormalkan reaksi membantu penyintas agar tidak merasa dirinya mengalami gangguan mental. Mendesaknya bercerita dari awal berbahaya karena dapat memicu retraumatisasi. Menjamin sembuh minggu depan adalah janji palsu, dan menyebut tahap trauma sudah berupa label. Bila distresnya tidak mereda, hubungkan ia dengan tenaga medis atau psikolog klinis.",
+        "evidence_quote": "merupakan reaksi normal dari tubuh dan pikiran manusia terhadap situasi yang ekstrem",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tingkat distres digambarkan sebagai D ≈ S/R, dengan S beban stresor dan R sumber daya dukungan. Hujan abu masih turun dan relawan tidak bisa menghentikannya. Lewat jalur mana pendampingan mereka menekan D?",
+        "options": [
+          "Memperbesar R lewat rasa aman dan keterhubungan",
+          "Memperkecil D langsung, sedangkan S dan R tetap",
+          "Memperkecil S lewat latihan napas bersama penyintas",
+          "Memperkecil R supaya penyintas lebih cepat mandiri"
+        ],
+        "answer_index": 0,
+        "explanation": "Hujan abu adalah stresor, dan S tidak turun selama abu masih turun. Pendampingan menambah penyebut R lewat rasa aman, hubungan sosial, dan kebutuhan dasar yang terpenuhi, sehingga nilai S/R mengecil.",
+        "evidence_quote": "dilipatgandakan melalui rasa aman, keterhubungan sosial, dan pemenuhan kebutuhan dasar",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Supaya seorang penyintas tidak capek, relawan memilihkan makanan, baju, tempat tidur, dan jadwalnya setiap hari. Risiko mana yang paling langsung muncul dari kebaikan ini?",
+        "options": [
+          "Penyintas makin merasa tidak berdaya atas hidupnya",
+          "Penyintas lambat pulih karena terlalu sering istirahat",
+          "Penyintas sulit percaya pada relawan yang lain",
+          "Penyintas menuntut bantuan yang makin banyak"
+        ],
+        "answer_index": 0,
+        "explanation": "Mengambil alih seluruh keputusan dapat memicu perasaan tidak berdaya. Pilihan kecil, seperti menentukan jenis makanan, membantu penyintas memegang kendali lagi atas hidupnya.",
+        "evidence_quote": "Mengambil alih seluruh keputusan hidup penyintas sehingga memicu perasaan tidak berdaya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada hari kelima bertugas, seorang relawan tidak merasakan apa-apa lagi saat mendengar kisah pilu, dan ia mudah marah kepada rekannya. Bagaimana keadaan ini sebaiknya dibaca?",
+        "options": [
+          "Ia sudah terbiasa dan siap menangani kasus berat",
+          "Ia kurang terlatih dalam mendengarkan secara aktif",
+          "Ia terlalu berjarak dan perlu lebih banyak mendampingi",
+          "Ia sudah di batas kemampuannya dan perlu jeda"
+        ],
+        "answer_index": 3,
+        "explanation": "Mati rasa emosional dan iritabilitas tinggi adalah tanda untuk segera menyerahkan tugas dan beristirahat. Mati rasa bisa tampak seperti ketangguhan, padahal paparan berkelanjutan pada penderitaan orang lain dapat memicu trauma sekunder. Menambah jam mendampingi atau mengambil kasus berat berbahaya bagi dirinya dan bagi penyintas.",
+        "evidence_quote": "segera delegasikan tugas dan ambil jeda istirahat",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_kepemimpinan-psikologis-dalam-krisis.html": [
+      {
+        "question": "Listrik stasiun padam setelah gempa dan petugas tidak terlihat. Orang-orang mulai mengikuti seorang penjual buah yang tidak punya jabatan apa pun. Apa yang paling menjelaskan hal ini?",
+        "options": [
+          "Hafalannya atas prosedur resmi mengalahkan pengetahuan petugas",
+          "Sikapnya yang mantap memberi kesan ada yang memegang kendali",
+          "Teriakannya yang melengking membuat perhatian orang terkunci",
+          "Kesediaannya mendorong orang yang ragu membuat mereka menurut"
+        ],
+        "answer_index": 1,
+        "explanation": "Saat struktur formal lumpuh, orang memindai sekitar untuk mencari sosok yang memperlihatkan sinyal stabilitas. Otoritas spontan seperti ini tegak lewat kehadiran, tanpa jabatan dan tanpa paksaan fisik. Teriakan bernada tinggi malah memicu kepanikan orang lain.",
+        "evidence_quote": "Individu secara bawah sadar memindai figur di lingkungan sekitar yang memperlihatkan sinyal stabilitas biologis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Air mulai masuk ke lantai dasar sekolah dan murid-murid ketakutan. Kalimat pembina mana yang paling membantu?",
+        "options": [
+          "Airnya memang naik, jadi wajar sekali kalau kalian takut",
+          "Airnya memang naik, dan sekarang kita naik ke lantai dua",
+          "Airnya cuma sedikit, jadi kita naik ke lantai dua dengan santai",
+          "Airnya naik cepat, dan belum ada yang tahu sampai setinggi apa"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalimat yang menenangkan mengakui kenyataan, lalu cepat mengalihkan perhatian ke tindakan. Mengakui rasa takut saja membiarkan murid tenggelam di dalamnya. Mengecilkan bahaya atau berhenti pada kabar yang belum pasti itu berbahaya, karena murid bisa terlambat naik menjauhi air.",
+        "evidence_quote": "Mengakui rasa cemas tanpa membiarkan massa tenggelam di dalamnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemandu gua tahu air naik di lorong timur, lorong barat aman, dan penyebab air naik masih dugaan. Penyampaian mana yang sesuai dengan prinsip transparansi terbatas?",
+        "options": [
+          "Menyebut keadaan aman supaya rombongan berjalan dengan tenang",
+          "Menyebut semua dugaan penyebab supaya tidak dianggap menutupi",
+          "Menyebut air yang naik dan jalur barat, menunda soal penyebab",
+          "Menyebut jalur barat saja, merahasiakan bahwa ada bahaya"
+        ],
+        "answer_index": 2,
+        "explanation": "Transparansi terbatas menyaring informasi sampai tersisa hal yang penting untuk keselamatan langsung, tanpa menambah beban ketidakpastian. Merahasiakan bahaya atau menyebut keadaan aman itu berbahaya, sebab rombongan tidak tahu bahwa lorong timur harus dijauhi.",
+        "evidence_quote": "Membatasi aliran informasi pada variabel yang esensial untuk keselamatan langsung",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebelum berbicara kepada rombongan yang terjebak di kereta gantung, seorang petugas lebih dulu menata napasnya sendiri. Apa pengaruhnya bagi rombongan?",
+        "options": [
+          "Ketegangan mereka cenderung ikut turun karena ketenangan menular",
+          "Kepatuhan mereka naik karena ia tampak lebih tinggi jabatannya",
+          "Harapan mereka naik karena mengira kerusakannya sudah diperbaiki",
+          "Perhatian mereka teralihkan sehingga bahayanya terlupakan sejenak"
+        ],
+        "answer_index": 0,
+        "explanation": "Pemimpin krisis berperan sebagai pengatur dari luar bagi sistem saraf kelompok. Emosi menular, sehingga ketenangan tubuhnya cenderung menurunkan detak jantung dan ketegangan orang di sekitarnya. Bahayanya tetap diakui dan ditangani.",
+        "evidence_quote": "frekuensi detak jantung dan ketegangan neurologis massa di sekitarnya cenderung menurun",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di lapangan tempat warga berkumpul setelah gempa, seorang bapak berdiri kaku dan tidak menanggapi obrolan. Permintaan mana yang paling mungkin membantunya pulih?",
+        "options": [
+          "Pak, tolong pikirkan langkah terbaik untuk kita semua",
+          "Pak, tolong jangan melamun, keadaan sedang genting",
+          "Pak, tolong hitung orang yang masuk lewat gerbang ini",
+          "Pak, tolong bantu apa saja yang menurut Bapak perlu"
+        ],
+        "answer_index": 2,
+        "explanation": "Pada pembekuan kognitif, tugas yang konkret dan terukur membantu menghidupkan lagi fungsi eksekutif otak. Tugas terbuka seperti membantu apa saja menuntut ia menimbang sendiri, padahal kemampuan itulah yang sedang macet.",
+        "evidence_quote": "Memberikan tugas konkret dengan cakupan terukur membantu mengaktifkan kembali fungsi eksekutif otak",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ketua regu yang cekatan mengerjakan semuanya sendiri sementara warga lain hanya menonton. Selain ia cepat kelelahan, apa kerugian terbesar bagi warga?",
+        "options": [
+          "Mereka kehilangan contoh tentang cara bertindak yang tenang",
+          "Mereka kehilangan waktu untuk menimbang keputusan terbaik",
+          "Mereka kehilangan alasan untuk mengakui ia sebagai ketua",
+          "Mereka kehilangan jalan untuk merasa memegang kendali lagi"
+        ],
+        "answer_index": 3,
+        "explanation": "Pembagian tugas kecil punya dua fungsi: meringankan kerja teknis dan mengembalikan kendali diri orang yang terdampak. Warga masih bisa melihat contoh darinya, tetapi dengan hanya menonton mereka tidak mendapat fungsi yang kedua.",
+        "evidence_quote": "berfungsi sebagai intervensi psikologis untuk mengembalikan kendali diri dan memulihkan fungsi rasional korban",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Jalur keluar sudah dipastikan aman. Pemimpin evakuasi perlu menunjuk orang untuk berjalan paling depan. Pilihan dan arahan mana yang paling tepat?",
+        "options": [
+          "Orang yang tenang, diminta berjalan cepat tanpa berlari",
+          "Orang yang terkuat, diminta berlari kecil membuka jalan",
+          "Orang yang terdekat, diminta melangkah sepelan mungkin",
+          "Orang yang tercemas, diminta keluar secepat ia mampu"
+        ],
+        "answer_index": 0,
+        "explanation": "Barisan depan dipimpin sosok yang stabil dengan ritme jalan cepat tanpa berlari. Orang yang berfisik prima lebih cocok mengatur pintu darurat agar tidak terjadi penumpukan. Berlari berbahaya karena orang mudah jatuh, sedangkan langkah yang terlalu pelan menahan barisan belakang di dekat bahaya.",
+        "evidence_quote": "Menunjuk figur yang stabil untuk memimpin barisan terdepan dengan ritme jalan cepat tanpa berlari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kapal wisata miring dan air mulai masuk. Satu jalur ke dek atas sudah terbukti bisa dilewati dengan cukup aman. Seorang awak ingin memeriksa tiga jalur lain dulu demi pilihan terbaik. Bagaimana sebaiknya?",
+        "options": [
+          "Minta suara penumpang, sebab keputusan bersama lebih dipatuhi",
+          "Tunda sebentar, sebab salah pilih jalur sulit diperbaiki",
+          "Pakai jalur itu sekarang, sebab pilihan memadai sudah ada",
+          "Bagi penumpang ke empat jalur, sebab risikonya jadi tersebar"
+        ],
+        "answer_index": 2,
+        "explanation": "Keputusan yang cepat dan memadai lebih menyelamatkan nyawa daripada keputusan sempurna yang terlambat. Membandingkan semua jalur terasa masuk akal, tetapi waktu yang terpakai menggerus kesempatan untuk keluar. Menunda, berunding, atau memakai jalur yang belum diperiksa sama-sama berbahaya saat air mulai masuk.",
+        "evidence_quote": "jauh lebih menyelamatkan nyawa dibandingkan keputusan sempurna yang terlambat diambil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Prioritas tindakan darurat diperkirakan dengan rumus Prioritas = Dampak / Waktu, dan Waktu adalah sisa waktu yang tersedia. Tugas pertama berdampak 8 dengan sisa 2 menit. Tugas kedua berdampak 12 dengan sisa 6 menit. Mana yang didahulukan?",
+        "options": [
+          "Keduanya setara, sebab dampak dan waktunya saling menutup",
+          "Tugas kedua, sebab sisa waktunya cukup untuk diselesaikan",
+          "Tugas kedua, sebab dampaknya bagi keselamatan lebih besar",
+          "Tugas pertama, sebab nilainya dua kali tugas kedua"
+        ],
+        "answer_index": 3,
+        "explanation": "Tugas pertama bernilai 8/2 = 4, sedangkan tugas kedua 12/6 = 2. Melihat dampak saja menyesatkan, karena sisa waktu yang sangat sempit membuat nilai prioritas melonjak.",
+        "evidence_quote": "mendekati ambang batas kritis (sangat kecil), nilai $\\text{Prioritas}$ meningkat sangat tajam",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Belasan laporan masuk sekaligus dan seorang kepala regu mulai sulit memutuskan apa pun. Cara mana yang paling sesuai untuk mencegah kelumpuhan analisis?",
+        "options": [
+          "Menangani laporan satu per satu sesuai urutan masuknya",
+          "Melengkapi data setiap laporan sebelum mulai bertindak",
+          "Menuntaskan laporan yang mudah agar jumlahnya berkurang",
+          "Menyaring laporan ke evakuasi, luka kritis, dan bantuan luar"
+        ],
+        "answer_index": 3,
+        "explanation": "Pembatasan pada tiga fokus mencegah pikiran macet: memindahkan orang dari bahaya langsung, menolong cedera kritis, dan menghubungi tim darurat profesional sedini mungkin. Mengikuti urutan masuk, melengkapi data dulu, atau mendahulukan yang mudah sama-sama berbahaya, sebab laporan yang menyangkut nyawa bisa tertahan.",
+        "evidence_quote": "pembatasan kognitif diterapkan melalui prinsip tiga fokus utama",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_dampak-psikologis-jangka-panjang-dan-ptsd.html": [
+      {
+        "question": "Dua minggu setelah gempa, seorang karyawan masih mudah kaget dan kurang tidur. Ia tetap bekerja dan mengurus anaknya. Bagaimana keadaan ini paling tepat dipahami?",
+        "options": [
+          "Respons yang masih wajar, dan perkembangannya perlu dipantau",
+          "Trauma kronis, sebab tidurnya sudah terganggu dua minggu",
+          "PTSD tahap ringan, sebab ia masih sanggup menjalankan perannya",
+          "Tanda sudah pulih, sebab ia tetap bekerja seperti biasa"
+        ],
+        "answer_index": 0,
+        "explanation": "Reaksi stres disebut bergeser ke gangguan jangka panjang bila menetap lebih dari satu bulan dan melumpuhkan fungsi sehari-hari. Kedua syarat itu belum tampak di sini. Kalau keluhannya terasa berat, ia tidak perlu menunggu sebulan untuk menemui tenaga profesional.",
+        "evidence_quote": "apabila reaksi tersebut menetap melampaui rentang waktu satu bulan dan secara signifikan melumpuhkan fungsi kehidupan sehari-hari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Berbulan-bulan setelah banjir besar, seseorang terus sakit kepala. Dokter sudah memeriksa dan tidak menemukan penyebab fisik. Ia berkata, \"Aku tidak sedih, kok.\" Kesimpulan mana yang paling masuk akal?",
+        "options": [
+          "Dampak trauma bisa muncul lewat tubuh tanpa luapan emosi",
+          "Dampak trauma dapat dicoret karena keluhannya bersifat fisik",
+          "Dampak trauma belum ada selama ia tidak histeris",
+          "Dampak trauma sudah pasti ada karena hasil pemeriksaannya bersih"
+        ],
+        "answer_index": 0,
+        "explanation": "Trauma kronis kerap tampil terselubung, termasuk sebagai keluhan fisik tanpa penyebab medis yang jelas. Itu membuka kemungkinan, dan kepastiannya tetap ditentukan psikolog klinis atau psikiater. Sakit kepala yang berlanjut juga perlu terus dibicarakan dengan dokter.",
+        "evidence_quote": "Dampak psikologis bisa muncul tanpa histeria atau ekspresi emosional yang eksplisit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setahun setelah kebakaran, seseorang selalu memilih kursi menghadap pintu, mengamati setiap gerakan, dan terlonjak ketika sendok jatuh. Gejala ini paling dekat dengan klaster mana?",
+        "options": [
+          "Kognisi negatif, sebab ia menyalahkan diri",
+          "Penghindaran, sebab ia menjauhi pengingat bencana",
+          "Hiperarousal, sebab tubuhnya terus bersiaga",
+          "Intrusi, sebab kejadian lama terasa berulang"
+        ],
+        "answer_index": 2,
+        "explanation": "Kewaspadaan berlebih yang konstan dan refleks kaget yang kuat adalah ciri hiperarousal. Intrusi ditandai pengalaman yang hadir kembali, misalnya kilas balik, dan itu tidak terlihat pada perilakunya. Diagnosis tetap urusan psikolog klinis atau psikiater.",
+        "evidence_quote": "refleks terkejut yang berlebihan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat penyintas ledakan pelabuhan bercerita tentang keadaannya. Cerita mana yang menggambarkan klaster intrusi?",
+        "options": [
+          "Aku terjaga hampir setiap malam meski rumahku sepi",
+          "Bau solar membuat jantungku berdebar seperti pada hari itu",
+          "Aku selalu memutar jauh supaya tidak melewati pelabuhan",
+          "Aku yakin tidak ada tempat yang aman dan itu salahku"
+        ],
+        "answer_index": 1,
+        "explanation": "Intrusi berarti peristiwa itu hadir kembali tanpa diinginkan, termasuk reaksi tubuh yang kuat saat bertemu pemicu. Memutar jauh juga berkaitan dengan pengingat, tetapi berupa usaha menjauh, sehingga masuk klaster penghindaran.",
+        "evidence_quote": "distres psikologis intens saat terpapar stimulus pemicu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "PTSD diibaratkan alarm kebakaran yang sirkuitnya rusak. Bagian mana dari PTSD yang dijelaskan oleh perumpamaan ini?",
+        "options": [
+          "Sinyal bahaya menyala tepat, tetapi tubuh lambat menanggapi",
+          "Sinyal bahaya melemah sehingga ancaman baru tidak terasa",
+          "Sinyal bahaya terus menyala meski ancamannya sudah lewat",
+          "Sinyal bahaya terlambat menyala ketika ancaman baru datang"
+        ],
+        "answer_index": 2,
+        "explanation": "Amigdala penyintas terus mengirim sinyal bahaya dan mengaktifkan respons melawan atau lari, walau bencana telah lama berlalu. Masalahnya terletak pada alarm yang tidak kunjung padam, padahal apinya sudah tidak ada.",
+        "evidence_quote": "Amigdala penyintas terus mengirimkan sinyal bahaya",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sepuluh bulan setelah banjir, bantuan dan liputan sudah surut. Sebuah lembaga berencana menutup layanan konseling karena \"masa sulit sudah lewat\". Bagaimana penilaianmu menurut model Zunin dan Myers?",
+        "options": [
+          "Cukup tepat, sebab optimisme bersama paling kuat di masa ini",
+          "Cukup tepat, sebab warga sudah menata ulang fondasi hidupnya",
+          "Terlalu dini, sebab warga masih berada di puncak semangat menolong",
+          "Terlalu dini, sebab gangguan berat paling banyak muncul di masa ini"
+        ],
+        "answer_index": 3,
+        "explanation": "Sepuluh bulan termasuk fase kekecewaan, antara bulan ke-6 dan tahun ke-2. Bantuan menyusut, kelelahan memuncak, dan pada fase inilah PTSD serta depresi berat paling banyak muncul. Semangat menolong dan optimisme adalah ciri dua fase sebelumnya.",
+        "evidence_quote": "pada fase inilah manifestasi PTSD serta depresi berat paling banyak meletup",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penyintas kapal karam menolak bertemu psikolog. Katanya, \"Teman-temanku tidak kembali. Mana pantas aku yang diurus?\" Apa yang paling tampak menghambatnya?",
+        "options": [
+          "Rasa malu karena takut dianggap lemah oleh orang lain",
+          "Rasa enggan mengingat kembali kecelakaan di laut itu",
+          "Rasa kecewa karena pertolongan bagi temannya terlambat",
+          "Rasa bersalah karena ia yang selamat dari kejadian itu"
+        ],
+        "answer_index": 3,
+        "explanation": "Rasa bersalah penyintas adalah beban moral karena selamat sementara orang terdekat tewas, dan sering menjadi hambatan terbesar dalam terapi. Ucapannya menyangkut rasa tidak layak ditolong, tanpa menyebut penilaian orang atau kenangan yang ingin dihindari. Beban seperti ini justru patut dibawa ke psikolog.",
+        "evidence_quote": "Fenomena ini sering menjadi hambatan terbesar dalam proses penerimaan diri dan terapi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang takut ketinggian sejak selamat dari gedung yang runtuh. Kakaknya ingin langsung membawanya ke puncak menara \"supaya cepat sembuh\". Apa keberatan terkuat terhadap rencana itu?",
+        "options": [
+          "Paparan baru berguna setelah rasa takutnya hilang",
+          "Paparan hanya bekerja bila tempat kejadiannya sama",
+          "Paparan pada pemicu akan memperdalam trauma siapa pun",
+          "Paparannya mendadak dan tanpa pengawasan ahli klinis"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam terapi, pemicu dihadirkan bertahap di lingkungan klinis yang terkontrol. Jadi paparan memang dipakai, tetapi caranya menentukan. Mengajak penyintas menghadapi pemicu secara tiba-tiba tidak aman, dan langkah ini perlu dipandu psikolog klinis.",
+        "evidence_quote": "stimulus suara dan visual dalam lingkungan klinis yang terkontrol",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam terapi paparan naratif, terapis membantu penyintas menyusun pengalamannya menurut urutan waktu. Perubahan apa yang diharapkan?",
+        "options": [
+          "Potongan ingatan diganti kisah baru yang lebih menyenangkan",
+          "Potongan ingatan memudar sampai peristiwanya tidak lagi bisa diingat",
+          "Potongan ingatan tertata menjadi kisah yang jelas tempat dan waktunya",
+          "Potongan ingatan dibiarkan, sedangkan tubuh dilatih bernapas lambat"
+        ],
+        "answer_index": 2,
+        "explanation": "Terapi ini membantu korteks prefrontal mengorganisasi fragmen memori emosional menjadi narasi utuh dengan batas ruang dan waktu. Tujuannya, peristiwa itu tetap bisa diingat tanpa terus mengendalikan hidup. Latihan napas adalah pendekatan lain, yaitu regulasi tubuh.",
+        "evidence_quote": "mengorganisasi fragmen memori emosional menjadi narasi terintegrasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang teman mencocokkan dirinya dengan daftar gejala PTSD dan berkata, \"Hampir semuanya cocok.\" Kapan ia boleh menyebut dirinya mengidap PTSD?",
+        "options": [
+          "Setelah keluarganya mengamati gejala yang sama padanya",
+          "Setelah psikolog klinis atau psikiater menegakkannya",
+          "Setelah keempat kelompok gejala ia temukan pada dirinya",
+          "Setelah gejalanya bertahan lebih dari satu bulan"
+        ],
+        "answer_index": 1,
+        "explanation": "Lamanya gejala dan kelengkapan klaster memang menjadi bahan pertimbangan, tetapi diagnosis harus ditegakkan secara formal oleh ahli berlisensi. Daftar gejala yang terasa cocok sudah cukup menjadi alasan untuk mencari bantuan, tanpa perlu menunggu.",
+        "evidence_quote": "harus ditegakkan secara formal oleh psikolog klinis atau psikiater berlisensi",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_resiliensi-komunitas-dan-mitigasi-mental.html": [
+      {
+        "question": "Sebuah lembaga ingin membantu desa rawan banjir. Pembagian peran mana yang paling mencerminkan pendekatan resiliensi adaptif?",
+        "options": [
+          "Lembaga merancang rencana banjirnya, warga menghafal perannya",
+          "Warga merancang rencana banjirnya, lembaga mendampingi",
+          "Warga menunggu banjir tiba, lembaga lalu menolong secepatnya",
+          "Lembaga mengisi gudang bantuan, warga menerima pembagiannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pendekatan adaptif menempatkan warga sebagai penggerak dan perancang mitigasi sejak sebelum kejadian. Menghafal peran tampak aktif, tetapi rancangannya tetap milik pihak luar. Menunggu banjir tiba baru bertindak termasuk pola reaktif, dan itu berbahaya karena persiapannya terlambat.",
+        "evidence_quote": "Subjek penggerak dan perancang mitigasi mandiri",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tiga bulan setelah banjir, sebuah kampung sudah dibangun kembali persis seperti dulu. Mengapa pencapaian ini belum memenuhi arti resiliensi yang adaptif?",
+        "options": [
+          "Warganya masih mengingat banjir itu",
+          "Pembangunannya berlangsung terlalu cepat",
+          "Kerentanan lamanya ikut terbangun kembali",
+          "Warganya belum teruji oleh banjir lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Memulihkan keadaan persis seperti semula berarti kembali ke kondisi rapuh yang sama. Resiliensi adaptif menuju sistem yang lebih tangguh daripada sebelumnya. Kecepatan membangun tidak menjadi ukurannya.",
+        "evidence_quote": "Pengembalian ke kondisi rapuh sebelumnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Indeks resiliensi = (Modal Sosial + Literasi Bencana) × Kepemimpinan / Stresor. Sebuah desa bernilai modal sosial 3, literasi 1, kepemimpinan 2, dan stresor 4. Bila hanya satu unsur bisa dinaikkan 1 angka, mana yang paling menaikkan indeks?",
+        "options": [
+          "Modal sosial, sebab nilainya paling tinggi di desa itu",
+          "Literasi bencana, sebab nilainya paling rendah di desa itu",
+          "Kepemimpinan, sebab ia mengalikan jumlah dua unsur lain",
+          "Ketiganya sama saja, sebab semuanya berada di pembilang"
+        ],
+        "answer_index": 2,
+        "explanation": "Nilai awalnya (3+1)×2/4 = 2. Menaikkan modal sosial atau literasi menghasilkan 5×2/4 = 2,5, sedangkan menaikkan kepemimpinan menghasilkan 4×3/4 = 3. Sama-sama di pembilang belum tentu sama pengaruhnya, karena yang satu mengalikan dan yang lain menambah.",
+        "evidence_quote": "(\\text{Modal Sosial} + \\text{Literasi Bencana}) \\times \\text{Kepemimpinan}",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kajian terbaru menunjukkan lereng di atas sebuah dusun rawan longsor. Pengurus dusun khawatir warga resah. Cara menyampaikan mana yang paling sesuai dengan mitigasi mental?",
+        "options": [
+          "Menyebut risikonya apa adanya, lalu warga mencari jalan sendiri",
+          "Menunda kabar risikonya sampai tanda longsor mulai terlihat",
+          "Menyebut risikonya secara samar, lengkap dengan rute evakuasi",
+          "Menyebut risikonya apa adanya, lengkap dengan rute evakuasi"
+        ],
+        "answer_index": 3,
+        "explanation": "Literasi risiko yang transparan memadukan fakta tanpa eufemisme berlebihan dan solusi yang konkret. Kabar yang samar menyisakan ambiguitas, padahal ketidakjelasan adalah pemicu utama kecemasan massal. Menunda kabar atau membiarkan warga mencari jalan sendiri berbahaya, karena mereka bisa terlambat atau salah arah saat longsor datang.",
+        "evidence_quote": "Penyampaian proyeksi ancaman dan kerentanan faktual tanpa eufemisme berlebihan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat latihan evakuasi, seorang warga merasa tangannya gemetar. Ia lalu cemas karena gemetar itu, dan gemetarnya makin menjadi. Bekal mana yang paling langsung mencegah lingkaran ini?",
+        "options": [
+          "Pemahaman bahwa tubuh wajar bereaksi begitu saat tegang",
+          "Kepercayaan bahwa petugas resmi akan segera memberi arahan",
+          "Keyakinan bahwa regunya mampu menjalankan evakuasi",
+          "Informasi yang jujur tentang besarnya ancaman di wilayahnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Ia mengalami kecemasan sekunder, yaitu cemas karena merasa cemas. Normalisasi reaksi stres akut mencegah lingkaran itu membesar. Informasi ancaman dan keyakinan pada regu juga bekal penting, tetapi sasarannya lain. Keluhan tubuh yang menetap perlu diperiksakan ke dokter.",
+        "evidence_quote": "Pemahaman ini mencegah munculnya eskalasi kecemasan sekunder",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat warga ditanya tentang kesiapan menghadapi gempa. Jawaban mana yang mencerminkan efikasi kolektif?",
+        "options": [
+          "Rumah-rumah di RT kami kokoh, jadi gempa tidak akan terasa berat",
+          "Regu RT kami sanggup melakukan evakuasi dan pertolongan pertama",
+          "Petugas kota selalu sigap, jadi kami tinggal menunggu mereka",
+          "Aku sudah hafal rute keluar dan bisa menyelamatkan diri sendiri"
+        ],
+        "answer_index": 1,
+        "explanation": "Efikasi kolektif adalah keyakinan bersama pada kemampuan kelompok untuk bertindak mandiri. Hafal rute itu baik, tetapi keyakinannya baru menyangkut diri sendiri. Hanya menunggu petugas atau merasa aman karena rumah kokoh itu berbahaya bila membuat warga tidak bersiap.",
+        "evidence_quote": "Keyakinan bersama terhadap kapasitas kelompok dalam melaksanakan protokol evakuasi",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Keadaan mana yang menjadi contoh modal jembatan (bridging) dalam sebuah komunitas?",
+        "options": [
+          "Warga kampung percaya pada arahan dokter puskesmas setempat",
+          "Satu keluarga besar menampung keponakan yang rumahnya terendam",
+          "Dua kampung nelayan saling meminjamkan perahu dan bertukar kabar",
+          "Pengurus kampung punya kontak langsung dengan petugas BPBD"
+        ],
+        "answer_index": 2,
+        "explanation": "Modal jembatan menghubungkan kelompok yang berbeda secara sejajar, sehingga informasi dan sumber daya bisa ditukar. Keluarga besar termasuk modal rekat, sedangkan hubungan dengan BPBD atau layanan medis adalah modal taut karena arahnya vertikal.",
+        "evidence_quote": "Modal ini memfasilitasi pertukaran informasi, mobilisasi sumber daya bersama, dan koordinasi logistik horizontal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Warga sebuah dusun akrab satu sama lain dan rutin bergotong royong dengan dusun sebelah. Ketika perintah mengungsi datang dari pemerintah daerah, mereka mengabaikannya. Unsur mana yang paling perlu diperkuat?",
+        "options": [
+          "Modal jembatan antarkelompok warga",
+          "Dukungan sosial alami antarwarga",
+          "Modal rekat antaranggota keluarga",
+          "Modal taut dengan jalur vertikal"
+        ],
+        "answer_index": 3,
+        "explanation": "Ikatan di dalam dusun dan antardusun sudah kuat. Yang lemah adalah hubungan vertikal, padahal kepercayaan pada otoritas mempercepat kepatuhan pada instruksi evakuasi resmi. Kekompakan warga saja belum menutup celah itu, dan mengabaikan perintah mengungsi membahayakan nyawa.",
+        "evidence_quote": "Kepercayaan timbal balik pada otoritas mempercepat kepatuhan terhadap instruksi evakuasi resmi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah RW punya daftar lengkap alamat lansia dan penyandang disabilitas. Saat latihan, beberapa dari mereka tertinggal karena tiap orang mengira tetangganya yang menjemput. Apa yang paling kurang?",
+        "options": [
+          "Pelatihan mendengar aktif bagi relawan",
+          "Kesepakatan siapa mendampingi siapa",
+          "Pendataan warga yang lebih rinci",
+          "Kanal kabar yang sudah terverifikasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Datanya sudah lengkap, tetapi pembagian peran pendampingannya belum jelas, sehingga setiap orang mengandalkan yang lain. Kejelasan peran juga memberi warga rasa kepastian bersama.",
+        "evidence_quote": "Kejelasan pembagian peran pendampingan memberikan rasa kepastian kolektif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu-satunya saluran kabar darurat di sebuah kampung adalah grup percakapan di ponsel. Kelemahan mana yang paling perlu dikhawatirkan saat bencana?",
+        "options": [
+          "Rumor leluasa beredar ketika jaringan telepon terganggu",
+          "Kabar resmi datang terlalu sering sehingga warga jenuh",
+          "Kabar dari pemerintah daerah jadi lebih dulu diragukan",
+          "Relawan terlalu sibuk menjawab sehingga evakuasi tertunda"
+        ],
+        "answer_index": 0,
+        "explanation": "Sistem komunikasi darurat perlu berlapis, misalnya radio warga, sirene lokal, dan grup daring. Bila satu-satunya jalur bergantung pada jaringan telekomunikasi utama, kabar terverifikasi ikut terputus dan rumor tidak terbendung.",
+        "evidence_quote": "guna membendung disinformasi dan rumor spekulatif saat jaringan telekomunikasi utama terganggu",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_simulasi-dan-pelatihan-kesiapsiagaan-mental.html": [
+      {
+        "question": "Sebuah regu desa sudah menguasai dasar gerak berlindung saat gempa. Mereka ingin sambungan saraf untuk gerak itu makin kuat. Pola latihan mana yang paling mendukung?",
+        "options": [
+          "Berlatih rutin dalam suasana yang menyerupai kejadian nyata",
+          "Membaca urutan geraknya secara rutin sampai hafal di luar kepala",
+          "Berlatih setahun sekali dalam suasana yang sangat mirip gempa",
+          "Berlatih rutin dalam suasana yang dibuat setenang mungkin"
+        ],
+        "answer_index": 0,
+        "explanation": "Koneksi antarneuron menguat ketika tindakan dipraktikkan secara konsisten dalam kondisi yang mirip kenyataan. Latihan yang realistis tetapi hanya setahun sekali kurang pengulangan. Hafalan menambah pengetahuan, tetapi geraknya sendiri tidak ikut dipraktikkan.",
+        "evidence_quote": "Ketika suatu tindakan protektif dipraktikkan secara konsisten dalam kondisi yang menyerupai realitas",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pegawai mendapat nilai sempurna dalam ujian tertulis prosedur darurat. Saat alarm sungguhan berbunyi, ia berdiri mematung. Penjelasan mana yang paling kuat?",
+        "options": [
+          "Hafalannya kurang lengkap untuk keadaan itu",
+          "Korteks prefrontalnya bekerja terlalu keras",
+          "Ujiannya tidak memuat soal tentang alarm",
+          "Hafalannya belum tersambung ke memori gerak"
+        ],
+        "answer_index": 3,
+        "explanation": "Pengetahuan deklaratif mudah runtuh saat stres melonjak bila belum terintegrasi ke memori motorik. Dalam ancaman ekstrem, fungsi korteks prefrontal justru tertekan, sehingga hafalan sulit dipanggil. Menambah hafalan tidak menyelesaikan masalahnya.",
+        "evidence_quote": "belum terintegrasi ke dalam memori motorik dan sistem respons stres fisiologis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada hari pertama pelatihan, peserta baru langsung dimasukkan ke simulasi gelap penuh asap buatan. Banyak yang keluar gemetar tanpa belajar apa pun. Menurut Stress Inoculation Training, tahap mana yang terlewat?",
+        "options": [
+          "Menghadapi tekanan yang menyerupai keadaan nyata",
+          "Mengenali reaksi tubuh dan melatih cara mengaturnya",
+          "Menguji keterampilan di bawah tekanan waktu",
+          "Memainkan peran dalam skenario lapangan"
+        ],
+        "answer_index": 1,
+        "explanation": "Seperti vaksin, stresor diberikan dalam dosis terkontrol dan bertahap. Sebelum simulasi, peserta perlu melewati edukasi tentang respons stres dan penguasaan keterampilan. Tiga hal lainnya termasuk fase penerapan, yaitu fase yang justru didahulukan pelatih itu.",
+        "evidence_quote": "Pemelajar dilatih teknik regulasi diri aktif",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah keluarga sepakat, \"Rute mengungsi kita bicarakan nanti saja kalau sirene berbunyi, supaya sesuai keadaan.\" Apa kelemahan terbesar kesepakatan ini?",
+        "options": [
+          "Rute yang belum disepakati membuat keluarga terus cemas",
+          "Rute yang belum dicatat mudah terlupa oleh anak-anak",
+          "Rute yang dipilih mendadak sering lebih jauh jaraknya",
+          "Detik awal yang menentukan habis untuk berunding"
+        ],
+        "answer_index": 3,
+        "explanation": "Ketika rencana baru disusun setelah sirene berbunyi, waktu reaksi yang krusial sudah hilang, dan itu berbahaya. Menyesuaikan diri dengan keadaan terdengar bijak, tetapi latihan bertujuan meniadakan pertimbangan yang berbelit pada detik-detik awal. Sepakati rutenya dari sekarang.",
+        "evidence_quote": "Tujuan utama simulasi adalah meniadakan kebutuhan deliberasi rasional yang berbelit-belit pada detik-detik awal bencana",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pengurus kecamatan ingin tahu apakah alur komunikasi dan rantai komando antarinstansi sudah masuk akal. Anggaran dan waktunya terbatas. Bentuk latihan mana yang paling cocok sebagai awal?",
+        "options": [
+          "Diskusi skenario di atas meja dengan peta wilayah",
+          "Latihan membayangkan bencana di rumah masing-masing",
+          "Simulasi lapangan penuh dengan korban tiruan",
+          "Evakuasi satu gedung kantor dengan bunyi alarm"
+        ],
+        "answer_index": 0,
+        "explanation": "Latihan meja menguji nalar: siapa memerintah, siapa mengabari siapa, dan bagaimana koordinasi berjalan. Evakuasi dengan alarm lebih cocok untuk menilai kecepatan rute, sedangkan simulasi penuh menguji memori prosedural dan ketahanan emosi.",
+        "evidence_quote": "Evaluasi rantai komando, alur komunikasi, dan koordinasi regulasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kantor berlatih evakuasi tiap tahun lewat tangga yang sama, dan hasilnya makin lancar. Pelatih khawatir penghuni akan bingung bila keadaannya berbeda. Perubahan mana yang paling menjawab kekhawatiran itu?",
+        "options": [
+          "Memperketat target waktu pada tangga yang biasa dipakai",
+          "Mengulang latihan yang sama dua kali dalam setahun",
+          "Menandai satu tangga sebagai terhalang di tengah latihan",
+          "Menambah pemandu di setiap belokan menuju tangga itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Skenario yang terlalu teratur meninabobokan kesiapsiagaan. Gangguan yang disisipkan, seperti akses yang terhalang, melatih orang beralih ke jalur lain. Mengulang rute lama atau mengejar waktu hanya memperlancar satu kebiasaan.",
+        "evidence_quote": "Skenario yang terlalu teratur meninabobokan kesiapsiagaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam sebuah latihan, satu regu berbelok ke lorong yang salah. Kalimat mana yang paling sesuai dengan sesi evaluasi (debriefing) yang baik?",
+        "options": [
+          "Tadi regu lain bisa benar, jadi kalian seharusnya juga bisa",
+          "Tadi ke kanan karena ketua regunya kurang serius sejak awal",
+          "Rencananya ke kiri, tadi ke kanan. Ceritakan yang kalian lihat",
+          "Tadi kalian sudah berusaha, jadi salah belok tidak usah dibahas"
+        ],
+        "answer_index": 2,
+        "explanation": "Evaluasi yang baik membandingkan prosedur dengan pelaksanaan, lalu mengoreksi kesalahan persepsi tanpa menghakimi orangnya. Meniadakan pembahasan memang terasa ramah, tetapi penyimpangannya jadi tidak pernah dipelajari.",
+        "evidence_quote": "mengoreksi kesalahan persepsi tanpa menyematkan penghakiman personal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Guncangan kuat terjadi saat kamu berada di perpustakaan lantai tiga. Di sebelahmu ada meja kokoh, dan tangga hanya beberapa langkah lagi. Tindakan mana yang paling aman selama guncangan berlangsung?",
+        "options": [
+          "Merunduk ke bawah meja dan berpegangan pada kakinya",
+          "Berlari ke tangga sebelum guncangannya makin kuat",
+          "Berjongkok di tengah ruangan yang paling lapang",
+          "Berdiri merapat ke jendela agar mudah dilihat penolong"
+        ],
+        "answer_index": 0,
+        "explanation": "Drop, Cover, and Hold On melindungi kepala, leher, dan organ vital di bawah struktur kokoh. Pilihan lain berbahaya: berlari ke tangga membuatmu mudah jatuh, jendela bisa pecah, dan di ruang lapang kepalamu tidak terlindung dari plafon yang runtuh. Keluarlah setelah guncangan berhenti.",
+        "evidence_quote": "Kepala, leher, dan organ vital terlindungi di bawah struktur kokoh",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Ketika kedua mesin pesawatnya mati di atas New York pada 2009, Kapten Sullenberger masih mampu menimbang pilihan pendaratan. Apa yang paling memberinya ruang untuk berpikir?",
+        "options": [
+          "Naluri spontan yang membuat daftar periksa tidak diperlukan",
+          "Rencana mendarat di sungai yang disusun sebelum terbang",
+          "Pengetahuan teori yang ia baca ulang selama keadaan darurat",
+          "Prosedur darurat yang sudah otomatis lewat latihan"
+        ],
+        "answer_index": 3,
+        "explanation": "Pelatihan simulator dan daftar periksa yang telah terotomatisasi membuat energi mentalnya bisa dipakai untuk mengendalikan pesawat dan menghitung opsi. Intuisi punya peran, tetapi hanya sebagian dari ceritanya.",
+        "evidence_quote": "Keberhasilan ini berakar pada pelatihan berbasis simulator",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap minggu seseorang duduk memejamkan mata dan membayangkan gempa malam hari secara rinci: suara dinding, gelap, bau debu. Tambahan mana yang paling memperkuat responsnya?",
+        "options": [
+          "Memperkaya bayangannya dengan rincian yang baru",
+          "Memeragakan urutan berlindung dengan tubuhnya",
+          "Mengganti bayangannya dengan bencana dari daerah lain",
+          "Membaca ulang pedoman gempa setelah selesai membayangkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Bayangan yang kaya indra sudah ia miliki. Latihan fisik kering, yaitu benar-benar merunduk, melindungi kepala, dan berpegangan, menjadikan urutannya respons gerak. Kalau latihan ini membangkitkan rasa takut dari pengalaman lama, bicarakan dulu dengan psikolog.",
+        "evidence_quote": "Gerakkan tubuh secara nyata mengikuti urutan perlindungan",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}
