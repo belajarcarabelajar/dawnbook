@@ -1,0 +1,1589 @@
+{
+  "book": "tes-tes-satu-dua-aku-suka-kamu",
+  "chapters": {
+    "content/01_lagu-tentang-jalan-yang-berpisah.html": [
+      {
+        "question": "Sebuah band ingin menyusun kumpulan lagu yang bekerja seperti Confession Executive Committee. Rancangan mana yang paling mendekati?",
+        "options": [
+          "Tokoh utama lagu ketiga orang baru, tetapi sekolahnya mirip lagu pertama",
+          "Lagu ketiga mengolah dongeng yang juga dipakai di lagu pertama",
+          "Penjaga kantin di lagu ketiga ternyata tokoh utama lagu pertama",
+          "Lagu ketiga dinyanyikan orang yang juga menyanyikan lagu pertama"
+        ],
+        "answer_index": 2,
+        "explanation": "Kumpulan lagu ini bekerja seperti serial: tokoh dari satu lagu bisa muncul lagi di lagu lain. Latar yang mirip, penyanyi yang sama, atau sumber cerita yang sama belum membuat lagu-lagunya berbagi tokoh.",
+        "evidence_quote": "tokoh dari satu lagu bisa muncul lagi di lagu lain, seperti pemain dalam serial",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Video Hatsukoi no Ehon dimulai dengan sebuah buku yang terbuka. Sebagai bingkai cerita, apa yang ditandai buku itu tentang adegan-adegan sekolahnya?",
+        "options": [
+          "Adegan itu dialami Miou pada saat lagunya berjalan",
+          "Adegan itu dikenang Haruki setelah semuanya berlalu",
+          "Adegan itu dikenang Miou setelah semuanya berlalu",
+          "Adegan itu dikarang Miou tentang hal yang tidak terjadi"
+        ],
+        "answer_index": 2,
+        "explanation": "Begitu buku terbuka, penonton masuk ke halaman yang berisi kenangan satu demi satu. Kenangan itu milik Miou, dan buku yang sama ditutup saat cerita sampai pada Miou dewasa.",
+        "evidence_quote": "Buku itu terbuka, dan kita masuk ke halaman-halamannya, satu kenangan demi satu kenangan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ketegangan obrolan Miou dan Haruki di anak tangga lahir dari informasi yang dibuka sebagian. Bagaimana pembagiannya?",
+        "options": [
+          "Keduanya tahu siapa yang disukai lawan bicaranya, tanpa tahu alasannya",
+          "Haruki tahu siapa yang disukai Miou, sedangkan Miou belum tahu balasannya",
+          "Miou tahu siapa yang disukai Haruki, sedangkan Haruki belum tahu balasannya",
+          "Keduanya tahu lawan bicaranya menyukai seseorang, tanpa tahu siapa"
+        ],
+        "answer_index": 3,
+        "explanation": "Masing-masing sudah menjawab ada, lalu obrolan berhenti sebelum sampai ke nama. Miou memang menduga Haruki juga menyukainya, tetapi dugaan itu tidak ia pastikan dengan bertanya.",
+        "evidence_quote": "Tidak ada yang bertanya siapa orangnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hatsukoi no Ehon melompat dari masa SMA langsung ke masa Miou dewasa. Bagian cerita mana yang akhirnya harus dibayangkan sendiri oleh pendengar?",
+        "options": [
+          "Cara Miou dan Haruki mulai saling mengenal",
+          "Sebab keduanya menjadi kikuk selama di sekolah",
+          "Perasaan Miou dewasa ketika mengenang Haruki",
+          "Proses yang membuat Miou dan Haruki berpisah"
+        ],
+        "answer_index": 3,
+        "explanation": "Lompatan waktu itu meninggalkan celah: lagunya memperlihatkan bahwa jalan mereka terpisah tanpa menceritakan prosesnya. Perkenalan di lorong, godaan di papan tulis, dan perasaan Miou setelah dewasa semuanya tampil di dalam lagu.",
+        "evidence_quote": "lagu ini tidak menceritakan bagaimana mereka berpisah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di ujung Hatsukoi no Ehon, yang terlihat dan yang terdengar menarik pendengar ke arah berlawanan. Bagaimana pertentangan itu bekerja?",
+        "options": [
+          "Gambarnya memperlihatkan Haruki dewasa, sedangkan nyanyiannya tetap tentang masa SMA",
+          "Gambarnya mengakhiri kenangan, sedangkan nyanyiannya kembali ke penyesalan lama",
+          "Gambarnya kembali ke masa sekolah, sedangkan nyanyiannya sudah merelakan semuanya",
+          "Gambarnya menjanjikan pertemuan baru, sedangkan nyanyiannya mengucapkan perpisahan"
+        ],
+        "answer_index": 1,
+        "explanation": "Buku kenangan ditutup dan ingin dikunci, tetapi pertanyaan lama Miou terdengar sekali lagi. Pertentangan itu memberi tahu pendengar bahwa Miou belum selesai, walaupun gambarnya tampak seperti akhir.",
+        "evidence_quote": "terdengar sekali lagi di ujung lagu, jadi rupanya ia belum selesai dengan penyesalan itu",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Jarak sepuluh sentimeter dipakai di lagu pertama Miou, lalu dipakai lagi di Re: Hatsukoi no Ehon. Apa yang bisa ditangkap pendengar yang mengenal keduanya?",
+        "options": [
+          "Miou kini masih menyesali hal yang sama",
+          "Miou kini menertawakan hal yang dulu ia sesali",
+          "Miou kini menyesali hal yang dulu ia syukuri",
+          "Miou kini mensyukuri hal yang dulu ia sesali"
+        ],
+        "answer_index": 3,
+        "explanation": "Di lagu pertama ukuran itu menandai penyesalan, di lagu kedua Miou justru berterima kasih atasnya. Memakai tanda yang sama membuat perubahan sang tokoh terdengar jelas.",
+        "evidence_quote": "sepuluh sentimeter itu adalah penyesalan. Di lagu kedua, Miou berterima kasih",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Keterangan video Hatsukoi no Ehon memuat pertanyaan dari HoneyWorks tentang penyesalan. Apa akibatnya bagi arti buku dalam judul lagu itu?",
+        "options": [
+          "Buku itu juga menunjuk komik yang menjadi sumber cerita lagunya",
+          "Buku itu juga menunjuk kenangan milik siapa pun yang menonton",
+          "Buku itu juga menunjuk catatan yang disimpan Haruki sejak SMA",
+          "Buku itu juga menunjuk kisah nyata yang dialami pembuat lagunya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pertanyaannya ditujukan kepada penonton, jadi mereka diajak mengingat bukunya sendiri. Isi buku di dalam video tetap kenangan Miou, dan HoneyWorks tidak menyebutnya kisah pribadi mereka.",
+        "evidence_quote": "Buku yang ditutup Miou berisi kenangannya tentang Haruki, dan kamu diajak mengingat bukumu sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu ingin mewawancarai GUMI tentang cara GUMI menghayati tokoh Miou saat rekaman tahun 2011. Mengapa rencana itu keliru?",
+        "options": [
+          "GUMI adalah nama panggung Gom ketika bernyanyi di Niconico",
+          "GUMI adalah ilustrator yang merancang wajah tokoh Miou",
+          "GUMI adalah salah satu suara dalam perangkat lunak penyanyi",
+          "GUMI adalah tokoh lagu yang suaranya diisi Aki Toyosaki"
+        ],
+        "answer_index": 2,
+        "explanation": "Vocaloid bernyanyi setelah diberi nada dan kata-kata, dan GUMI adalah nama salah satu suaranya. Aki Toyosaki, aktor manusia, baru bernyanyi sebagai Miou beberapa tahun sesudahnya.",
+        "evidence_quote": "suara yang kamu dengar di *Hatsukoi no Ehon* bernama GUMI",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kisah Miou terasa seperti komik yang dinyanyikan. Perpaduan apa yang menimbulkan kesan itu?",
+        "options": [
+          "Bacaan yang sedang digemari shito dan gaya gambar Yamako",
+          "Bacaan yang sedang digemari Gom dan cara bernyanyi GUMI",
+          "Pengalaman cinta pertama shito dan gaya gambar Yamako",
+          "Komik lama karya Yamako dan lagu yang digubah dari isinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Waktu itu shito ketagihan shojo manga, dan gambar Yamako mirip dengan komik semacam itu. Kisah Miou sendiri lahir sebagai lagu, jadi tidak ada komik lama yang diangkat.",
+        "evidence_quote": "komik Jepang yang banyak bercerita tentang cinta remaja, dan gambar Yamako mirip dengan komik semacam itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lagu pertama Miou berakhir sedih, lalu pada 2017 muncul lagu balasannya. Dari mana dorongan untuk membuka cerita itu lagi?",
+        "options": [
+          "Dari pembuatnya, yang makin sayang kepada tokohnya",
+          "Dari penyanyinya, yang mengusulkan akhir yang lain",
+          "Dari rencana awal, yang memang terdiri atas dua lagu",
+          "Dari penonton, yang mengira lagu pertama belum selesai"
+        ],
+        "answer_index": 0,
+        "explanation": "Gom bercerita bahwa ia dan teman-temannya lama-lama ingin Miou dan Haruki bahagia. Lagu pertama memang dimaksudkan sebagai lagu sedih tentang jalan yang berpisah, jadi lanjutannya tidak disiapkan sejak awal.",
+        "evidence_quote": "Lama-kelamaan ia dan teman-temannya jadi sayang kepada tokohnya dan ingin Miou dan Haruki bahagia.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_pengakuan-yang-disebut-latihan.html": [
+      {
+        "question": "Judul buku ini meminjam ucapan orang yang mengetes mikrofon sebelum acara. Sifat apa dari ucapan itu yang diinginkan Natsuki untuk kalimatnya?",
+        "options": [
+          "Terdengar orang, dan langsung membuka acara utamanya",
+          "Diucapkan sangat lirih, sehingga tidak sampai ke siapa pun",
+          "Terdengar orang, tetapi dianggap belum masuk hitungan",
+          "Diucapkan berulang, sampai nadanya terdengar pas"
+        ],
+        "answer_index": 2,
+        "explanation": "Semua yang mendengar tes suara paham bahwa ucapan itu boleh dilupakan. Natsuki sudah telanjur terdengar oleh Yuu, jadi yang bisa ia minta hanya agar kalimatnya tidak dihitung.",
+        "evidence_quote": "Semua yang mendengar tahu bahwa ucapan itu belum dihitung.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kata latihan melindungi Natsuki dari penolakan. Apa harga yang ikut ia bayar dalam ceritanya?",
+        "options": [
+          "Natsuki harus mengulang pengakuannya di depan teman-teman",
+          "Yuu kehilangan kesempatan untuk memberi jawaban ya",
+          "Yuu menjadi enggan berteman seperti biasa dengannya",
+          "Natsuki kehilangan keberanian untuk mengaku sekali lagi"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengakuan menunggu jawaban, sedangkan latihan tidak perlu dijawab. Kata itu menutup dua kemungkinan sekaligus, yang ditakuti dan yang diharapkan. Pertemanannya tetap berjalan, dan keesokan harinya Natsuki berani mengaku lagi.",
+        "evidence_quote": "dengan kata yang sama ia juga menutup kesempatan Yuu untuk bilang ya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah menyebut ucapannya latihan, Natsuki juga menjanjikan pengakuan kepada orang lain besok. Mengapa alur ceritanya memerlukan janji itu?",
+        "options": [
+          "Natsuki sudah punya pilihan lain seandainya Yuu menolak",
+          "Latihan baru masuk akal kalau ada penerima aslinya",
+          "Yuu meminta bukti bahwa Natsuki memang bersungguh-sungguh",
+          "Natsuki ingin tahu apakah Yuu bisa merasa cemburu"
+        ],
+        "answer_index": 1,
+        "explanation": "Satu kebohongan menuntut kebohongan berikutnya supaya terdengar wajar. Kalau yang tadi hanya latihan, harus ada orang yang kelak menerima pengakuan sebenarnya, jadi Natsuki terpaksa mengarangnya.",
+        "evidence_quote": "Kalau tadi latihan, harus ada orang lain yang akan menerima pengakuan aslinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pembuat video meniru kode warna video Natsuki untuk cerita siswa yang menyembunyikan nilai rapornya, lalu mengaku di meja makan. Kapan gambarnya harus hampir hitam putih?",
+        "options": [
+          "Sejak ia mengaku di meja makan sampai ceritanya selesai",
+          "Hanya pada malam hari, ketika ia sendirian di kamarnya",
+          "Hanya pada saat ia menerima rapor yang nilainya jelek",
+          "Sejak ia menyembunyikan nilainya sampai sebelum ia mengaku"
+        ],
+        "answer_index": 3,
+        "explanation": "Dalam video Natsuki, warna menghilang begitu kebohongan dimulai dan kembali ketika ia jujur. Malam ikut pucat karena berada di dalam masa berbohong, dan paginya pun masih pucat.",
+        "evidence_quote": "Begitu Natsuki menyebut kata latihan, gambarnya menjadi hampir hitam putih, terus begitu sepanjang malam dan pagi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Semalaman Natsuki berharap Yuu bisa menebak bahwa latihan itu bohong. Adegan mana yang memberi tahu penonton bahwa harapan itu tidak terwujud?",
+        "options": [
+          "Yuu menyemangati Natsuki untuk menghadapi orang yang ia suka",
+          "Yuu tertawa lebar ketika mendengar pengakuan kedua",
+          "Yuu pulang bersama Natsuki dan mampir dulu di jalan",
+          "Yuu berdiri diam dengan mata yang tertutup rambut"
+        ],
+        "answer_index": 0,
+        "explanation": "Memberi semangat hanya masuk akal kalau Yuu percaya ada orang lain. Berdiri diam dan pulang bersama terjadi sebelum malam itu, sedangkan tawanya datang setelah Natsuki sendiri yang membuka kebohongannya.",
+        "evidence_quote": "Yuu tersenyum dan memberinya semangat untuk menghadapi orang yang ia suka.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Saat Natsuki gelisah pada malam hari, video menyisipkan gambar masa kecil dan masa SMP-nya. Apa yang ditambahkan sisipan itu pada pengakuan esok hari?",
+        "options": [
+          "Kebiasaan berbohong yang terbawa sejak kecil",
+          "Janji masa kecil yang belum ditepati Yuu",
+          "Masa sekolah yang ingin ia ulangi dari awal",
+          "Pertemanan panjang yang ikut ia pertaruhkan"
+        ],
+        "answer_index": 3,
+        "explanation": "Gambar-gambar itu merangkum masa selama Natsuki berteman dengan Yuu. Penonton jadi melihat bahwa satu kalimat mempertaruhkan pertemanan bertahun-tahun, dan kegelisahannya terasa beralasan.",
+        "evidence_quote": "Ia berteman dengan Yuu selama masa itu, dan semuanya ia pertaruhkan dengan satu kalimat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kegugupan Natsuki pada pagi kedua terlihat dari tangannya yang penuh gantungan pembawa untung, padahal biasanya ia cuek pada ramalan. Adegan mana yang memakai cara bercerita serupa?",
+        "options": [
+          "Kiper yang biasanya santai mengikat ulang sepatunya enam kali",
+          "Kiper yang biasanya santai berkata bahwa ia sedang gugup",
+          "Kiper yang biasanya gugup kembali gemetar sebelum pertandingan",
+          "Kiper yang biasanya rajin berlatih datang paling awal lagi"
+        ],
+        "answer_index": 0,
+        "explanation": "Kuncinya adalah tokoh yang menyimpang dari kebiasaannya sendiri, sehingga penonton menangkap perasaannya lewat tindakan. Mengulang kebiasaan tidak memberi kejutan, dan menyebut rasa gugup secara langsung memakai cara lain.",
+        "evidence_quote": "Biasanya Natsuki tidak peduli pada ramalan. Hari ini tangannya penuh dengan gantungan semacam itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "shito mengenang lagu Natsuki terutama karena komentar penontonnya. Permintaan apa di sana yang mengarah ke lagu berikutnya?",
+        "options": [
+          "Membuat kebohongan Natsuki berlangsung lebih lama",
+          "Mengganti suara GUMI dengan penyanyi manusia",
+          "Menceritakan kejadian yang sama dari pihak Yuu",
+          "Mempertemukan Natsuki dengan Miou di satu video"
+        ],
+        "answer_index": 2,
+        "explanation": "Penonton ingin tahu kelanjutan kisahnya dan meminta versi dari sisi anak laki-lakinya. Memperpanjang kebohongan adalah hal yang kelak dilakukan film animasinya.",
+        "evidence_quote": "Mereka ingin tahu lanjutan kisah itu dan meminta versi dari sisi anak laki-lakinya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah lagu Natsuki terbit, di Niconico ramai video berjenis mencoba menyatakan cinta. Hal apa dalam lagu itu yang membuat sambutan ini terasa ironis?",
+        "options": [
+          "Tokohnya membantu teman yang mau mengaku",
+          "Tokohnya takut berterus terang",
+          "Tokohnya mengaku lewat rekaman video",
+          "Tokohnya ditolak setelah mengaku"
+        ],
+        "answer_index": 1,
+        "explanation": "Natsuki menyembunyikan pengakuannya di balik kata latihan, sedangkan sebagian penonton lagu itu malah mencoba menyatakan cinta. Natsuki sendiri tidak ditolak, sebab pada pengakuan kedua Yuu menjawab bahwa perasaannya sama.",
+        "evidence_quote": "Lagu tentang gadis yang takut jujur malah diikuti orang-orang yang mencoba menyatakan cinta.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kebohongan Natsuki di lagu selesai dalam satu malam. Apa yang dilakukan film animasinya terhadap bahan yang sesingkat itu?",
+        "options": [
+          "Menghapus kebohongannya dan memulai cerita dari pengakuan kedua",
+          "Mengulur kebohongannya dan mengubah akhir cerita menjadi perpisahan",
+          "Mengulur kebohongannya dan memberi peran kepada teman seangkatan",
+          "Mempertahankan lamanya dan menambah kisah setelah mereka lulus"
+        ],
+        "answer_index": 2,
+        "explanation": "Film memperpanjang kebohongan itu dan melibatkan teman yang juga menyukai Natsuki. Hasil akhirnya tidak berubah, sebab di lagu, novel, maupun film Natsuki dan Yuu menjadi pasangan.",
+        "evidence_quote": "memperpanjang kebohongan itu dan melibatkan teman seangkatan yang juga menyukai Natsuki",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_satu-kejadian-dari-dua-sisi.html": [
+      {
+        "question": "Dua penulis lagu sudah punya lagu tentang piala kelas yang pecah. Mereka ingin membuat lagu kedua dengan cara another story milik HoneyWorks. Rancangan mana yang cocok?",
+        "options": [
+          "Hari pecahnya piala dinyanyikan lagi oleh penyanyi yang berbeda",
+          "Hari pecahnya piala diceritakan lagi oleh murid yang dituduh",
+          "Pecahnya piala lain diceritakan oleh murid dari sekolah lain",
+          "Nasib kelas itu diceritakan setahun setelah pialanya diganti"
+        ],
+        "answer_index": 1,
+        "explanation": "Lagu another story memutar ulang kejadian yang sama, dan yang berganti adalah siapa yang bercerita. Mengganti penyanyi saja tidak mengubah sudut pandang, sedangkan cerita setahun kemudian sudah menjadi lanjutan.",
+        "evidence_quote": "Banyak adegannya sama dengan video Sota, dan yang berganti adalah siapa yang bercerita.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah mendengar lagu Yuu, kamu memutar lagi video Natsuki dan sampai pada adegan Yuu tersenyum menyemangatinya. Gambarnya sama persis. Apa yang berubah bagimu?",
+        "options": [
+          "Senyum itu kini terbaca sebagai tanda Yuu tahu ia dibohongi",
+          "Senyum itu kini terbaca sebagai usaha menutupi kecemasan",
+          "Senyum itu kini terbaca sebagai ejekan atas latihan Natsuki",
+          "Senyum itu kini terbaca sebagai rasa lega karena tetap berteman"
+        ],
+        "answer_index": 1,
+        "explanation": "Lagu Yuu memperlihatkan isi hatinya: ia menyukai Natsuki dan takut mendengar nama orang lain. Pengetahuan itu ikut terbawa ke video pertama, sehingga adegan yang sama mendapat arti baru.",
+        "evidence_quote": "kamu tahu seberapa besar usaha di balik senyum Yuu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Yuu menyimpulkan bahwa ada orang lain yang akan menerima pengakuan Natsuki. Di mana letak kekeliruan jalan pikirannya?",
+        "options": [
+          "Pada tebakannya, karena ia salah menyebut nama orang itu",
+          "Pada ingatannya, karena ia lupa apa yang diucapkan Natsuki",
+          "Pada titik awalnya, karena ia menerima kata latihan begitu saja",
+          "Pada kesimpulannya, karena latihan tidak memerlukan orang lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Dari anggapan bahwa itu latihan, adanya penerima lain memang masuk akal. Yang salah adalah anggapannya sendiri. Yuu juga tidak menebak nama, sebab ia tidak berani bertanya siapa orangnya.",
+        "evidence_quote": "Kalau itu latihan, pikirnya, berarti ada orang lain yang akan menerima pengakuan aslinya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Yuu dan Sota sama-sama yakin gadis yang mereka sukai menyukai orang lain. Apa yang membedakan watak keduanya saat menghadapi keyakinan itu?",
+        "options": [
+          "Yuu memilih mendukung, sedangkan Sota berharap cinta itu gagal",
+          "Yuu bertanya langsung, sedangkan Sota memendam sendiri",
+          "Yuu memilih menjauh, sedangkan Sota mencari tahu kebenarannya",
+          "Yuu merasa bersalah, sedangkan Sota merasa berhak marah"
+        ],
+        "answer_index": 0,
+        "explanation": "Situasi yang mirip dipakai untuk memperlihatkan dua watak. Yuu memasang senyum dan menyemangati Natsuki, sedangkan Sota mengharapkan cinta Akari gagal, lalu merasa dirinya jahat.",
+        "evidence_quote": "Yuu masih sanggup menyemangati Natsuki. Sota tidak bisa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lagu Sota membuat pendengar bertanya-tanya siapa saingannya. Apa yang baru terungkap ketika Akari bercerita?",
+        "options": [
+          "Saingan itu ternyata teman dekat Sota",
+          "Saingan itu sudah pernah ditolak Akari",
+          "Saingan itu hanya ada di kepala Sota",
+          "Saingan itu menyukai gadis yang lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Lagu Sota hanya memuat apa yang ia bayangkan, jadi pendengar terikat pada dugaannya. Dari sisi Akari ketahuan bahwa ia belum pernah menyukai siapa pun.",
+        "evidence_quote": "Ternyata orang yang dicemburui Sota tidak ada.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sapaan pagi yang sama muncul di lagu Sota dan lagu Akari. Perbedaan apa yang terbuka ketika keduanya dibandingkan?",
+        "options": [
+          "Candaan ringan bagi Sota, dan ejekan yang menyakitkan bagi Akari",
+          "Awal perkenalan bagi Sota, dan lanjutan obrolan lama mereka bagi Akari",
+          "Kejadian besar bagi Sota, dan percakapan pertama yang mengagetkan bagi Akari",
+          "Kebetulan biasa bagi Sota, dan tanda suka yang lama ditunggu bagi Akari"
+        ],
+        "answer_index": 2,
+        "explanation": "Sota sudah menyukai Akari sejak upacara penerimaan, jadi sapaan itu membuat hari-harinya melayang. Bagi Akari, anak laki-laki itu baru pertama kali mengajaknya bicara, sehingga ia kaget.",
+        "evidence_quote": "Seorang anak laki-laki di kelasnya mengajaknya bicara untuk pertama kali, dan ia kaget.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Video Natsuki dan video Sota sama-sama pucat lalu kembali berwarna. Apa pemicu kembalinya warna di masing-masing video?",
+        "options": [
+          "Datangnya pagi di video Natsuki, dan sapaan selamat pagi di video Sota",
+          "Senyum Yuu di video Natsuki, dan foto enam murid di video Sota",
+          "Kejujuran di video Natsuki, dan jawaban Akari di video Sota",
+          "Kejujuran di video Natsuki, dan perjumpaan dengan Akari di video Sota"
+        ],
+        "answer_index": 3,
+        "explanation": "Alatnya sama, tetapi yang ditandainya berbeda. Video Natsuki berwarna lagi saat ia jujur, sedangkan video Sota berwarna lagi ketika ia menemukan Akari di depan ruang kelas. Jawaban Akari sendiri tidak ada di video itu.",
+        "evidence_quote": "gambarnya pucat, dan warnanya baru kembali ketika Sota menemukan Akari di depan ruang kelas",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Yakimochi no Kotae berhenti pada layar putih yang hanya memuat pertanyaan Sota. Apa yang dilakukan penutup seperti itu terhadap pendengar?",
+        "options": [
+          "Mengembalikan mereka ke awal cerita, sebelum Sota menyapa",
+          "Menahan mereka di posisi Sota, yang belum tahu hasilnya",
+          "Memindahkan mereka ke posisi Akari, yang sudah siap menjawab",
+          "Memberi mereka isyarat bahwa Sota batal bertanya kepada Akari"
+        ],
+        "answer_index": 1,
+        "explanation": "Lagunya selesai tepat setelah pertanyaan, tanpa jawaban. Pendengar tertinggal dengan rasa menunggu yang sama, sebab sisi Akari baru diceritakan di lagu lain dan jawabannya ada di novel.",
+        "evidence_quote": "Layar berubah putih, hanya berisi pertanyaan itu, dan lagunya selesai tanpa jawaban.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Novel Yakimochi no Kotae memberi jawaban yang tidak ada di kedua lagunya. Mengapa jawaban itu belum menuntaskan cerita Sota?",
+        "options": [
+          "Akari menerima, padahal ia sendiri belum mengenal rasa suka",
+          "Akari menerima, padahal ia lebih dulu menyukai orang lain",
+          "Akari menunda, padahal Sota meminta jawaban hari itu juga",
+          "Akari menolak, padahal ia sendiri mulai memikirkan Sota"
+        ],
+        "answer_index": 0,
+        "explanation": "Penerimaan Akari di luar dugaan Sota, tetapi ia belum tahu seperti apa jatuh cinta itu. Jadi novelnya menjawab pertanyaan lama sekaligus membuka penantian baru.",
+        "evidence_quote": "Akari sendiri belum tahu seperti apa rasanya jatuh cinta, jadi Sota masih harus menunggu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di akhir video Sota, Miou dan Haruki ikut berfoto bersama teman-temannya. Padahal lagu pertama berkisah bahwa jalan mereka terpisah. Bagaimana foto itu bisa sejalan dengan lagu pertama?",
+        "options": [
+          "Foto itu hanya bayangan Sota tentang teman-temannya",
+          "Foto itu diambil saat reuni, setelah mereka bertemu lagi",
+          "Foto itu membatalkan perpisahan yang ada di lagu pertama",
+          "Foto itu berasal dari masa SMA, sebelum mereka terpisah"
+        ],
+        "answer_index": 3,
+        "explanation": "Perpisahan di lagu pertama diketahui dari masa Miou dewasa, sedangkan foto ini menunjukkan masa sekolah. Dua lagu bisa berbagi tokoh tanpa bertabrakan selama waktunya dijaga.",
+        "evidence_quote": "di masa SMA ini jalan Miou dan Haruki belum berpisah",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/04_tokoh-yang-disusun-belakangan.html": [
+      {
+        "question": "Sebelum lagu Sota terbit, seseorang sudah hafal cerita Hatsukoi no Ehon dan Kokuhaku Yokou Renshuu. Keterangan mana yang tetap baru baginya ketika menonton video Sota?",
+        "options": [
+          "Miou dan Haruki bersekolah di tempat yang sama",
+          "Natsuki dan Yuu sudah berteman sejak masih kecil",
+          "Miou dan Haruki akhirnya menempuh jalan berbeda",
+          "Miou dan Natsuki bersekolah di tempat yang sama"
+        ],
+        "answer_index": 3,
+        "explanation": "Dua lagu pertama mulanya cerita yang terpisah, jadi Miou dan Natsuki belum punya hubungan. Sekolah yang mempersatukan mereka baru tampak di video lagu ketiga. Tiga hal lainnya sudah diceritakan di dalam lagu masing-masing.",
+        "evidence_quote": "Dua lagu pertama mulanya cerita yang terpisah. Di video lagu ketiga, tokoh-tokohnya sudah berada di sekolah yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Enam tokoh dari tiga lagu dibagi ke dalam klub seni rupa dan klub film. Apa keuntungan pembagian ini bagi jalan cerita?",
+        "options": [
+          "Setiap pasangan terpisah dari teman-teman di lagu lain",
+          "Tokoh dari lagu yang sama berkumpul di satu ruang klub",
+          "Setiap lagu memperoleh satu klub sebagai latar khususnya",
+          "Tokoh dari lagu berbeda punya alasan untuk sering bertemu"
+        ],
+        "answer_index": 3,
+        "explanation": "Natsuki, Akari, dan Miou berasal dari tiga lagu, lalu bertemu di ruang seni rupa. Begitu juga tiga anak laki-laki di klub film. Pasangan dari satu lagu justru berada di klub yang berlainan.",
+        "evidence_quote": "Natsuki, Akari, dan Miou bertemu di ruang seni rupa, sedangkan Yuu, Sota, dan Haruki membuat film bersama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dengan daftar enam tokoh di tangan, kamu memutar ulang video Sota dan mengenali Yuu serta Haruki di lapangan olahraga. Peran apa yang mereka pegang di video itu?",
+        "options": [
+          "Teman yang melintas, sementara ceritanya tetap milik Sota dan Akari",
+          "Pencerita kedua, yang melihat kejadian Sota dari sisi yang lain",
+          "Saingan yang dicemburui Sota, walaupun namanya belum disebutkan",
+          "Tokoh utama bersama, sehingga video itu menceritakan tiga pasangan"
+        ],
+        "answer_index": 0,
+        "explanation": "Setiap lagu mempertahankan pasangannya sendiri, dan tokoh lain ikut lewat sebagai teman. Lagu yang membagi perhatian kepada ketiga pasangan baru hadir belakangan, yaitu Tokyo Summer Session.",
+        "evidence_quote": "Setiap lagu tetap punya pasangannya sendiri, sementara tokoh dari lagu lain ikut lewat sebagai teman.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin temanmu menangkap kelucuan Yuu yang gugup di Tokyo Summer Session. Tontonan mana yang paling membantu sebelumnya?",
+        "options": [
+          "Lagu Sota, tempat Yuu ikut memapah temannya",
+          "Lagu Yuu, tempat ia berpura-pura tenang",
+          "Versi penyanyi manusia dari lagu yang sama",
+          "Lagu Miou, tempat Haruki pertama kali tampil"
+        ],
+        "answer_index": 1,
+        "explanation": "Kelucuannya bertumpu pada perbandingan: Yuu pernah berpura-pura tenang, dan sekarang ia gugup. Tanpa mengenal Yuu dari lagu lama, penonton hanya melihat seorang anak yang salah tingkah.",
+        "evidence_quote": "Orang yang pernah mendengar Yuu berpura-pura tenang akan tersenyum melihatnya gugup dimarahi Natsuki.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tokyo Summer Session digambar tujuh ilustrator, sehingga wajah tokohnya agak berubah antaradegan. Petunjuk apa yang bisa diandalkan penonton untuk mengenali mereka?",
+        "options": [
+          "Suara penyanyi, sebab setiap tokoh punya suaranya sendiri",
+          "Ciri tetap, seperti konde Natsuki dan rambut ungu Akari",
+          "Panjang rambut, sebab rambut Natsuki tidak pernah berubah",
+          "Gaya gambar, sebab setiap pasangan digambar satu ilustrator"
+        ],
+        "answer_index": 1,
+        "explanation": "Ketika garis wajah berganti-ganti, penanda seperti konde Natsuki atau rambut ungu Akari menjaga tokohnya tetap dikenali. Suara kurang menolong, karena di video ini hanya ada dua suara Vocaloid. Rambut Natsuki sendiri baru dipotong, tetapi kondenya masih ada.",
+        "evidence_quote": "Kenali Natsuki dari kondenya, yang masih ada walaupun rambutnya sudah dipotong",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagaimana urutan sebab yang mengubah lagu-lagu terpisah HoneyWorks menjadi satu dunia cerita?",
+        "options": [
+          "Penonton meminta kelanjutan, tokoh dipertemukan, lalu keterangannya disusun",
+          "Penonton meminta kelanjutan, novel diterbitkan, lalu tokoh dipertemukan",
+          "Keterangan tokoh disusun, tokoh dipertemukan, lalu penonton meminta kelanjutan",
+          "Tokoh dipertemukan, buku gratis dibagikan, lalu keterangannya disusun"
+        ],
+        "answer_index": 0,
+        "explanation": "Komentar pada lagu Natsuki memunculkan ide agar tokoh dari video berbeda saling mengenal. Setelah tokohnya berhubungan, barulah hubungan itu perlu dicatat, dan novelnya menyusul sesudah semua itu.",
+        "evidence_quote": "permintaan itulah yang memunculkan ide agar tokoh dari video yang berbeda bisa saling mengenal",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu punya dua cerpen terpisah dan ingin tokohnya tampil bersama di cerpen ketiga. Dari pengalaman HoneyWorks, pekerjaan baru apa yang muncul?",
+        "options": [
+          "Menetapkan satu tokoh sebagai pencerita ketiga cerpen",
+          "Menetapkan siapa kenal siapa dan lewat kegiatan apa",
+          "Menetapkan pasangan baru dari tokoh kedua cerpen",
+          "Menetapkan akhir yang sama untuk kedua cerpen lama"
+        ],
+        "answer_index": 1,
+        "explanation": "Cerita yang berdiri sendiri cukup dengan dua orang dan satu perasaan. Begitu tokohnya saling mengenal, hubungan dan kegiatan mereka harus jelas supaya ceritanya cocok satu sama lain.",
+        "evidence_quote": "Begitu tokohnya berteman, harus jelas siapa ikut klub apa dan siapa kenal dengan siapa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Buku tipis volume 0 yang dibagikan di Comic Market memakai judul lagu Natsuki. Apa sumbangannya bagi seri ini, melihat isinya?",
+        "options": [
+          "Mengumpulkan tokoh dari tiga lagu terpisah dalam satu jilid",
+          "Menghimpun lirik ketiga lagu beserta cerita proses menulisnya",
+          "Mengisahkan pengakuan Natsuki secara utuh sebagai novel pertama",
+          "Memperkenalkan aktor yang akan menyuarakan keenam tokohnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Isinya keterangan tokoh dan komik pendek untuk ketiga lagu, sehingga Miou, Natsuki, dan Akari berada di satu tempat. Novel dengan judul yang sama baru muncul setengah tahun kemudian.",
+        "evidence_quote": "Miou, Natsuki, dan Akari, yang lagunya terpisah-pisah, kini berada dalam satu jilid.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gom dan shito kadang berpose di depan Yamako. Apa kegunaan kebiasaan itu?",
+        "options": [
+          "Memperjelas wajah tokoh supaya mirip pembuat lagunya",
+          "Memperjelas urutan bagian lagu yang perlu diberi gambar",
+          "Memperjelas gerak tokoh yang akan digambar Yamako",
+          "Memperjelas hubungan tokoh yang belum ada di lagunya"
+        ],
+        "answer_index": 2,
+        "explanation": "Ketiganya membahas arti lirik dan merancang gambar untuk tiap bagian, lalu kadang kedua komponis berpose agar Yamako bisa menggambar sikap tubuhnya. Hubungan antartokoh ditetapkan lebih awal, yaitu saat lagunya ditulis.",
+        "evidence_quote": "Kadang Gom dan shito berpose di depan Yamako supaya ia bisa menggambar sikap tubuhnya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Penulis serial sekolah ingin menambah seorang pemain drum tanpa membuat penonton bingung. Langkah mana yang meniru cara Hina dan Kotaro diperkenalkan?",
+        "options": [
+          "Pemain drum itu dijelaskan narator lewat riwayat hidup di awal episode",
+          "Pemain drum itu menggantikan si ketua kelas dan mengambil alih ceritanya",
+          "Pemain drum itu muncul sebagai adik si ketua kelas yang sudah dikenal",
+          "Pemain drum itu mendapat episode sendiri di sekolah yang belum pernah tampil"
+        ],
+        "answer_index": 2,
+        "explanation": "Hina masuk sebagai adik Yuu dan Kotaro sebagai adik Natsuki. Tokoh baru menumpang pada hubungan yang sudah dipahami, lalu kelak mendapat lagu dan ceritanya sendiri.",
+        "evidence_quote": "tokoh baru lebih mudah diperkenalkan lewat tokoh lama",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_lagu-yang-menjadi-novel.html": [
+      {
+        "question": "Lagu Kokuhaku Yokou Renshuu hanya berlangsung beberapa menit, sedangkan novelnya 264 halaman. Untuk apa ruang tambahan itu dipakai?",
+        "options": [
+          "Memuat tiga cerita pasangan yang berdiri sendiri-sendiri",
+          "Memasukkan pasangan dari dua lagu lain ke kisah Natsuki",
+          "Meneruskan kisah Natsuki dan Yuu sampai mereka dewasa",
+          "Menuntaskan kisah Sota dan Miou sebelum kembali ke Natsuki"
+        ],
+        "answer_index": 1,
+        "explanation": "Beberapa menit lagu cukup untuk Natsuki dan Yuu, sedangkan novelnya juga menampung Sota, Akari, Haruki, dan Miou. Mereka hadir di dalam kisah Natsuki sebagai teman satu sekolah, jadi ceritanya tidak dipecah menjadi tiga.",
+        "evidence_quote": "Novelnya punya ruang untuk tokoh dari dua lagu lain",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di novel, latihan Natsuki berlanjut setiap kali ia dan Yuu berpisah. Akibat apa yang ditimbulkan pengulangan itu pada Yuu?",
+        "options": [
+          "Dugaannya bahwa ada laki-laki lain makin kuat",
+          "Keberaniannya untuk mengaku lebih dulu bertambah",
+          "Perasaannya kepada Natsuki perlahan menghilang",
+          "Kecurigaannya bahwa Natsuki berbohong makin besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Setiap ucapan diterima Yuu sebagai latihan, jadi setiap ulangan menambah bukti bagi salah pahamnya. Yuu sendiri tetap menyukai Natsuki, tetapi ia menyimpannya karena mengira pengakuan itu untuk orang lain.",
+        "evidence_quote": "makin yakin bahwa Natsuki menyukai laki-laki lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Haruki bertanya kepada tiga gadis tentang warna cinta sebelum memilih pelukis filmnya. Mengapa jawaban Akari membuatnya girang?",
+        "options": [
+          "Ia menemukan bukti bahwa Akari sedang jatuh cinta",
+          "Ia menemukan warna yang belum pernah dipakai di film",
+          "Ia menemukan pelukis yang gambarnya paling rapi",
+          "Ia menemukan orang yang jalan pikirannya mirip dengannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Pertanyaan itu memperlihatkan cara pandang tiap gadis, dan jawaban Akari terasa sejalan dengan Haruki sebagai sutradara. Saat itu ia bahkan belum memeriksa karya mereka satu per satu.",
+        "evidence_quote": "Haruki girang, sebab ia merasa bertemu orang yang berpikir seperti dirinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Yuu melihat Haruki memuji gambar Natsuki sambil bercanda, lalu mengira Haruki yang disukai Natsuki. Mengapa adegan sekecil itu cukup untuk menyesatkannya?",
+        "options": [
+          "Ia mendengar sendiri Haruki mengaku menyukai Natsuki",
+          "Ia sudah yakin ada seseorang dan tinggal mencari namanya",
+          "Ia sudah lama bersaing dengan Haruki di dalam klub film",
+          "Ia tahu Haruki lebih memilih gambar Natsuki untuk filmnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebohongan di loker menanamkan keyakinan bahwa ada laki-laki lain. Candaan biasa lalu dibaca sebagai petunjuk. Pelukis yang akhirnya dipilih adalah Akari, dan kabar tentang pengakuan Haruki baru datang kemudian.",
+        "evidence_quote": "Yuu melihat itu dan bergumam, ternyata Haruki orangnya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Koyuki muncul di novel dan juga di lagunya sendiri, Kokuhaku Rival Sengen. Apa yang disumbangkan lagunya kepada orang yang sudah membaca novel?",
+        "options": [
+          "Nasib pertemanannya dengan Natsuki, setelah mereka sama-sama lulus",
+          "Alasan pertengkarannya dengan Yuu, dari sudut pandang Natsuki",
+          "Asal mula perasaannya, dari perkenalan sampai ia berubah penampilan",
+          "Kemenangannya atas Yuu, yang sengaja dibuat berbeda dari novelnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Videonya menceritakan bagaimana Koyuki mulai menyukai Natsuki, bagian yang terjadi sebelum ia bersaing dengan Yuu. Di lagunya pun ia kalah, lalu menyemangati Natsuki dan Yuu.",
+        "evidence_quote": "Videonya menceritakan bagaimana Koyuki mulai menyukai Natsuki.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Novel ini membalik kebohongan Natsuki ketika Sota mendengar latihan Haruki dari balik pintu. Cerita mana yang memakai pembalikan serupa?",
+        "options": [
+          "Alarm asli disebut uji coba, lalu alarm asli kembali disebut uji coba",
+          "Alarm asli membuat orang panik, lalu uji coba membuat orang tenang",
+          "Alarm asli disebut uji coba, lalu uji coba dikira alarm asli",
+          "Uji coba berjalan lancar, lalu alarm asli ternyata gagal berbunyi"
+        ],
+        "answer_index": 2,
+        "explanation": "Mula-mula hal sungguhan disamarkan sebagai latihan, kemudian latihan disangka sungguhan, dan akibatnya mengenai pembuat kebohongan pertama. Mengulang kekeliruan yang sama belum membentuk pembalikan.",
+        "evidence_quote": "Dulu pengakuan sungguhan disebut latihan, dan sekarang sebuah latihan dianggap sungguhan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Nama Natsuki tidak ada di antara pemenang lomba seni rupa. Fungsi apa yang dipegang kekalahan itu dalam alur novelnya?",
+        "options": [
+          "Mendorongnya meninggalkan gambar, lalu memusatkan diri pada ujian",
+          "Mendorongnya menerima ajakan Koyuki, lalu menjauh dari Yuu",
+          "Mendorongnya memutus persahabatan dengan Akari yang menjadi juara",
+          "Mendorongnya menemukan tujuan, lalu menetapkan waktu untuk jujur"
+        ],
+        "answer_index": 3,
+        "explanation": "Setelah kalah, Natsuki bertanya apa yang sungguh ingin ia kerjakan, dan jawabannya menggambar manga. Ia berjanji akan mengaku begitu satu manganya selesai. Dengan Akari ia memang bertengkar, tetapi keduanya berbaikan.",
+        "evidence_quote": "Ia berjanji akan mengaku kepada Yuu begitu satu manganya selesai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di lagunya, Yuu menutupi perasaannya dengan senyum. Di penutup novel, ia bercerita mengapa dulu diam saja. Keterangan baru apa yang diberikan novel?",
+        "options": [
+          "Ia minder terhadap teman-temannya yang pandai",
+          "Ia berjanji mengalah demi persahabatannya dengan Haruki",
+          "Ia merasa bersalah setelah menolak surat adik kelasnya",
+          "Ia marah karena sudah tahu dirinya dibohongi"
+        ],
+        "answer_index": 0,
+        "explanation": "Yuu bercerita bahwa Haruki pandai membuat film dan Sota pandai menulis naskah, sedangkan ia merasa tidak bisa apa-apa. Ia juga mengira Natsuki menyukai orang lain, jadi ia belum tahu bahwa latihan itu bohong.",
+        "evidence_quote": "Novel ini memberi tahu kita rasa minder di balik senyum itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pembaca memuji pilihan kata di novel pertama seri ini dan mengira Gom yang menuliskannya. Apa yang perlu diluruskan?",
+        "options": [
+          "Kalimatnya ditulis novelis, sedangkan Gom ikut mengawasi ceritanya",
+          "Kalimatnya ditulis novelis, sedangkan Gom tidak ikut mengurus ceritanya",
+          "Kalimatnya ditulis Yamako, sedangkan Gom menyusun urutan gambarnya",
+          "Kalimatnya ditulis shito, sedangkan Gom hanya mengerjakan musiknya"
+        ],
+        "answer_index": 0,
+        "explanation": "Dua komponis HoneyWorks, Gom dan shito, mengawasi cerita, sedangkan kalimatnya dikerjakan penulis profesional. Untuk novel pertama penulisnya Toko Fujitani, dan Yamako membuat gambarnya.",
+        "evidence_quote": "Gom dan shito, dua komponisnya, mengawasi cerita, dan penulis profesional mengerjakan kalimatnya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Latihan Haruki di depan Natsuki muncul lagi di jilid ketiga, kali ini dari sisi Miou. Mengapa adegan lama itu pantas diceritakan kembali?",
+        "options": [
+          "Miou lebih akrab dengan Natsuki, jadi ia bisa membela Natsuki",
+          "Miou menyukai Haruki, jadi arti adegan itu lain baginya",
+          "Miou hadir di ruang kelas itu, jadi kesaksiannya paling lengkap",
+          "Miou yang meminta latihan itu, jadi alasannya perlu dijelaskan"
+        ],
+        "answer_index": 1,
+        "explanation": "Bagi Natsuki, latihan itu bantuan untuk seorang teman. Bagi Miou, yang berbicara adalah orang yang ia sukai. Yang mendengar dari balik pintu waktu itu adalah Sota.",
+        "evidence_quote": "Di sana latihan Haruki di depan Natsuki muncul lagi, sekarang dari sisi Miou, yang menyukai Haruki.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_ketika-tokohnya-punya-suara.html": [
+      {
+        "question": "Sebelum para aktor datang, GUMI menyanyikan lagu Natsuki dan juga lagu Sota. Apa yang diperoleh pendengar ketika tokoh-tokoh itu diberi pengisi suara?",
+        "options": [
+          "Setiap tokoh bisa berganti suara menurut suasana lagunya",
+          "Setiap lagu bisa didengar dengan lirik yang baru",
+          "Setiap tokoh bisa dikenali dari suaranya",
+          "Setiap pasangan bisa berbagi satu suara yang sama"
+        ],
+        "answer_index": 2,
+        "explanation": "Satu suara Vocaloid bisa dipakai untuk beberapa tokoh, jadi suaranya tidak menandai siapa yang bernyanyi. Dengan enam aktor untuk enam tokoh, suara ikut menjadi ciri tokohnya.",
+        "evidence_quote": "Dengan pengisi suara, setiap tokoh punya suara yang hanya miliknya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang aktor memerankan kapten tim renang dalam serial animasi. Penampilan mana yang termasuk lagu tokoh?",
+        "options": [
+          "Ia menyanyikan lagu kesukaannya di acara temu penggemar",
+          "Ia menyanyikan lagu pembuka serial atas namanya sendiri",
+          "Ia menyanyikan lagu kemenangan sebagai sang kapten",
+          "Ia membacakan surat sang kapten dalam drama suara"
+        ],
+        "answer_index": 2,
+        "explanation": "Lagu tokoh menuntut dua hal sekaligus: aktornya bernyanyi, dan ia tetap menjadi tokohnya. Membacakan surat memenuhi syarat kedua saja, sedangkan bernyanyi atas nama sendiri memenuhi syarat pertama saja.",
+        "evidence_quote": "lagu yang dinyanyikan aktor sambil tetap menjadi tokohnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "HoneyWorks memasang potongan animasi Natsuki di Niconico dan mengundang penggemar ikut mengerjakannya. Peran apa yang dicoba para penggemar itu?",
+        "options": [
+          "Menyanyikan lagu Natsuki untuk menggantikan suara GUMI di album baru",
+          "Menggambar ulang adegan supaya cocok dengan suara para aktor",
+          "Menulis percakapan baru untuk adegan yang belum punya naskah",
+          "Memerankan tokoh dengan suara pada adegan yang gambarnya sudah selesai"
+        ],
+        "answer_index": 3,
+        "explanation": "Adegannya sudah tersedia, dan penggemar diajak mengisi suaranya sendiri. Itu sama dengan pekerjaan pengisi suara, yaitu memerankan tokoh hanya dengan suara.",
+        "evidence_quote": "Penggemar diajak mengisi sendiri suara pada adegan pengakuannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang membeli edisi biasa album Zutto Mae kara Suki deshita, tanpa bonus, karena ingin mendengar para aktor. Mengapa ia akan kecewa?",
+        "options": [
+          "Lagunya masih dibawakan Vocaloid, dan aktornya ada di DVD bonus",
+          "Lagunya dibawakan para aktor, tetapi mereka tidak memerankan tokoh",
+          "Lagunya masih dibawakan Vocaloid, dan aktornya baru dipilih sesudahnya",
+          "Lagunya dibawakan penggemar, dan aktornya hanya menjadi juri"
+        ],
+        "answer_index": 0,
+        "explanation": "Pada album pertama para aktor baru diminta berbicara, yaitu dalam cerita pendek animasi di edisi terbatas. Mereka sudah diumumkan sebelum albumnya terbit, tetapi baru bernyanyi pada album kedua.",
+        "evidence_quote": "Edisi terbatasnya membawa bonus DVD berisi cerita pendek animasi dari tiga lagu yang sudah kamu kenal, dan di sanalah tokohnya bercakap-cakap.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu ingin tahu apa yang diubah oleh suara manusia pada sebuah lagu. Mengapa versi GUMI dan versi Haruka Tomatsu dari lagu Natsuki cocok untuk dibandingkan?",
+        "options": [
+          "Gambarnya sama, tetapi akhir ceritanya baru, sehingga artinya bergeser",
+          "Lagunya sama, tetapi gambarnya baru, sehingga suasananya berbeda",
+          "Keduanya terbit bersamaan, sehingga selera penontonnya seragam",
+          "Lagu dan gambarnya sama, sehingga hanya penyanyinya yang berganti"
+        ],
+        "answer_index": 3,
+        "explanation": "Perbandingan menjadi jelas kalau hanya satu hal yang berganti. Di sini adegan dan lagunya tetap, dan pengakuannya diucapkan manusia. Versi Tomatsu terbit belakangan, pada album kedua.",
+        "evidence_quote": "Adegannya tetap, dan pengakuannya kini diucapkan oleh manusia.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah lagu tokoh sampai pada bagian ketika perasaan tokohnya tumpah. Pilihan mana yang paling dekat dengan cara kerja shito?",
+        "options": [
+          "Menebalkan iringan dan menyisakan bisikan di sela nadanya",
+          "Menipiskan iringan dan membiarkan suara aktor bergetar",
+          "Menipiskan iringan dan merapikan getar suara agar bersih",
+          "Menebalkan iringan dan melapisi suara aktor agar megah"
+        ],
+        "answer_index": 1,
+        "explanation": "shito mengurangi musik pengiring supaya nuansa halus dalam suara terdengar, dan getar suara kadang sengaja ia biarkan. Baginya, pengisi suara membawa emosi yang tidak dimiliki Vocaloid, jadi getar itu tidak perlu dirapikan.",
+        "evidence_quote": "ia mengurangi musik pengiringnya supaya nuansa halus dalam suara terdengar lewat earphone",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Konyaku Sensou menaruh Yuu, Sota, dan Haruki dalam sandiwara raja, detektif, dan pencuri. Bagian mana yang paling lucu bagi pendengar lama karena mereka tahu asalnya?",
+        "options": [
+          "Detektif bertanya kepada raja, tidak bisakah ia saja yang bertunangan",
+          "Putri tampak tidak peduli selama ketiganya saling berkejaran",
+          "Pencuri menggondol cincin yang diperebutkan ketiga tokohnya",
+          "Raja menyuruh detektif membuktikan bahwa ucapannya benar"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalimat yang dulu menegangkan muncul lagi dalam suasana kocak dan ditujukan kepada orang yang tidak terduga. Kejadian lainnya bisa dinikmati siapa saja, sebab tidak merujuk pada lagu lama.",
+        "evidence_quote": "Itu pertanyaan Sota kepada Akari dulu, yang menjadi judul album kedua tadi, dan sekarang ia mengajukannya kepada seorang raja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam rekaman Konyaku Sensou, Yuki Kaji mengucapkan barisnya tanpa menyanyikannya. Bagaimana pilihan satu orang ini ikut mengubah lagunya?",
+        "options": [
+          "Rekan yang merekam sesudahnya membalas dengan dialog",
+          "Gom menulis ulang musiknya menjadi drama suara penuh",
+          "Kaji mengambil alih baris yang semula milik rekannya",
+          "Rekan yang sudah merekam mengulang bagiannya dari awal"
+        ],
+        "answer_index": 0,
+        "explanation": "Contoh rekaman dari Gom dinyanyikan biasa saja, lalu ia mempersilakan usul Kaji. Suzumura dan Kamiya merekam sesudahnya dan membalas dialog itu, sehingga lagunya menjadi percakapan bertiga.",
+        "evidence_quote": "merekam sesudahnya dan membalas dialog Kaji, sehingga lagunya menjadi percakapan bertiga",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Yamako sudah menggambar Yuu sebelum Hiroshi Kamiya menyuarakannya. Bagaimana pengaruh keduanya berjalan sesudah itu?",
+        "options": [
+          "Suara dan gambar berjalan sendiri tanpa saling memengaruhi",
+          "Suara Kamiya ikut menggeser bayangan Yamako tentang Yuu",
+          "Yamako mengubah wajah Yuu supaya mirip dengan wajah Kamiya",
+          "Kamiya menyesuaikan suaranya, sedangkan bayangan Yamako tetap"
+        ],
+        "answer_index": 1,
+        "explanation": "Yamako lebih dulu memberi wajah kepada lagu, kemudian suara aktor kembali memengaruhi apa yang ia bayangkan saat menggambar. Setelah mendengar Kamiya, ia membayangkan Yuu lebih kalem, jadi bayangannya tentang Yuu masih bisa bergeser.",
+        "evidence_quote": "Bayangannya tentang Yuu sedikit berubah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pendengar menyimpulkan bahwa HoneyWorks meninggalkan Vocaloid begitu para aktor mulai bernyanyi pada akhir 2014. Fakta mana yang paling kuat membantahnya?",
+        "options": [
+          "GUMI pernah menyanyikan lagu milik Natsuki dan lagu milik Sota",
+          "Album pada Januari 2014 seluruhnya masih dinyanyikan oleh Vocaloid",
+          "Konyaku Sensou pada 2020 memuat baris yang diucapkan sebagai dialog",
+          "Tokyo Summer Session pada 2015 punya versi Vocaloid dan versi manusia"
+        ],
+        "answer_index": 3,
+        "explanation": "Bantahan harus berasal dari masa setelah para aktor bernyanyi dan harus memakai Vocaloid. Album pertama dan lagu-lagu GUMI yang awal berasal dari masa sebelumnya, sedangkan Konyaku Sensou dibawakan aktor.",
+        "evidence_quote": "terbit dalam versi Vocaloid dan versi penyanyi manusia",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/07_film-untuk-penonton-belasan-tahun.html": [
+      {
+        "question": "Di novel, Koyuki dan Natsuki akrab terutama lewat manga. Film menambahkan selera musik yang sama. Peluang apa yang dimanfaatkan film dari tambahan itu?",
+        "options": [
+          "Memunculkan Koyuki sebagai penulis lagu untuk Natsuki",
+          "Memunculkan Yuu sebagai penonton di konser yang sama",
+          "Memunculkan HoneyWorks sebagai grup yang mereka tonton",
+          "Memunculkan LIP×LIP sebagai grup yang mereka tonton"
+        ],
+        "answer_index": 2,
+        "explanation": "Karena keduanya menyukai musik yang sama, Koyuki bisa memberi tiket konser, dan grup di panggungnya adalah HoneyWorks. Dengan cara itu para pembuat lagunya ikut masuk ke dalam cerita yang lahir dari lagu mereka.",
+        "evidence_quote": "Grup yang mereka tonton adalah HoneyWorks sendiri, jadi para pembuat lagunya ikut diselipkan ke dalam film.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kata latihan muncul di awal dan di akhir film Natsuki, tetapi akibatnya bagi Natsuki berlainan. Pasangan mana yang menggambarkan perubahan itu?",
+        "options": [
+          "Mula-mula membuat Yuu curiga, lalu membantu Yuu menebak isi hatinya",
+          "Mula-mula melindunginya, lalu membuat ucapan jujurnya tidak dipercaya",
+          "Mula-mula menghiburnya, lalu memberinya keberanian untuk mengaku",
+          "Mula-mula membuatnya dijauhi, lalu membuat Yuu kembali mendekatinya"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada hari pertama kata itu menghindarkan Natsuki dari penolakan. Pada hari terakhir Yuu tetap mendengar pengakuan sungguhan sebagai latihan, sehingga Natsuki harus membongkar kebohongannya dulu.",
+        "evidence_quote": "Pada hari terakhir, kata yang sama membuat kalimatnya yang paling jujur tidak dipercaya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Koyuki akhirnya sadar bahwa Natsuki menyukai Yuu. Film tetap memberinya tugas dalam cerita sesudah itu. Tugas apa?",
+        "options": [
+          "Membantu Hina menulis surat untuk orang yang disukainya",
+          "Mendorong Sota supaya tidak menunda pengakuannya",
+          "Membujuk Natsuki supaya menghentikan latihannya",
+          "Memberi tahu Yuu bahwa latihan Natsuki itu bohong"
+        ],
+        "answer_index": 1,
+        "explanation": "Setelah tahu peluangnya hilang, Koyuki menyemangati Sota yang juga lama memendam rasa. Dorongan itu membuat kisah Sota dan Akari ikut bergerak. Yuu sendiri baru mengerti soal kebohongan itu dari mulut Natsuki.",
+        "evidence_quote": "Ia lalu menyemangati Sota Mochizuki, teman sekelasnya yang juga lama memendam rasa, supaya jangan menunggu sampai terlambat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di sela kredit penutup film Natsuki, Hina terlihat memegang surat di dekat loker sepatu. Apa yang dikerjakan adegan singkat itu bagi cerita?",
+        "options": [
+          "Meninggalkan pertanyaan baru tentang tokoh lain",
+          "Melunasi jawaban yang masih ditunggu Natsuki",
+          "Mengulang adegan pembuka dari sisi seorang adik",
+          "Menjelaskan sebab Yuu lama tidak berterus terang"
+        ],
+        "answer_index": 0,
+        "explanation": "Penonton melihat suratnya, tetapi film tidak memberi tahu siapa penerimanya, jadi cerita Hina dibiarkan terbuka. Jawaban yang ditunggu Natsuki baru muncul dalam adegan lain, sesudah kredit habis.",
+        "evidence_quote": "Film tidak memberi tahu surat itu untuk siapa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat kelompok berisi 100 pembeli album ini sama-sama berumur rata-rata 30 tahun. Kelompok mana yang susunannya paling mirip pembeli album HoneyWorks?",
+        "options": [
+          "60 orang berumur 18 tahun dan 40 orang berumur 48 tahun",
+          "60 orang berumur 28 tahun dan 40 orang berumur 33 tahun",
+          "20 orang berumur 10 tahun dan 80 orang berumur 35 tahun",
+          "50 orang berumur 25 tahun dan 50 orang berumur 35 tahun"
+        ],
+        "answer_index": 0,
+        "explanation": "Kelompok inti pembelinya berumur 15 sampai 20 tahun, lalu ada kelompok orang tua berumur 40 sampai 50 tahun. Rata-ratanya jatuh di angka 30, padahal pembeli berumur 30-an hampir tidak ada. Susunan yang didominasi umur 35 tahun bertentangan dengan data itu.",
+        "evidence_quote": "Rata-rata itu menyesatkan, sebab pembeli berumur 30-an justru hampir tidak ada. Kelompok intinya berumur 15 sampai 20 tahun.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Data penjualan album HoneyWorks memuat sekelompok pembeli berumur 40 sampai 50 tahun. Mengapa Aikawa tetap tidak mengarahkan promosi film kepada mereka?",
+        "options": [
+          "Mereka lebih tertarik pada versi novelnya",
+          "Album itu mereka beli untuk dinikmati anaknya",
+          "Jumlah mereka terlalu sedikit di dalam data itu",
+          "Mereka diperkirakan datang tanpa melihat iklan"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang yang membayar belum tentu orang yang menikmati. Pembeli berumur 40 sampai 50 tahun adalah orang tua yang membelikan album untuk anaknya, sehingga promosi dipusatkan pada murid SMP dan SMA.",
+        "evidence_quote": "Kelompok lain berumur 40 sampai 50 tahun, yaitu orang tua yang membelikan album untuk anaknya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru SMA heran. Murid-muridnya ramai membicarakan film Natsuki, tetapi iklan film itu tidak pernah lewat di ponselnya. Apa penjelasan yang cocok?",
+        "options": [
+          "Iklannya hanya tayang di bioskop kota besar",
+          "Iklannya baru disebar setelah filmnya laris",
+          "Iklannya hanya dikirim kepada pembeli album",
+          "Penayangan iklannya disaring menurut umur"
+        ],
+        "answer_index": 3,
+        "explanation": "Aikawa mengatur iklan ponsel supaya tidak muncul bagi orang berumur lebih dari 24 tahun. Akibatnya film bisa ramai di kalangan murid sekolah, sementara banyak orang dewasa tidak tahu film itu ada.",
+        "evidence_quote": "Iklannya di ponsel diatur supaya tidak muncul bagi orang yang berumur lebih dari 24 tahun.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Tiket prapenjualan film Natsuki dibatasi paling mahal 1.100 yen. Sasaran apa yang ingin dicapai dengan batas harga itu?",
+        "options": [
+          "Uang jajan murid cukup untuk menonton paling tidak satu kali",
+          "Bioskop kecil mau menambah jumlah layar sejak hari pertama",
+          "Penggemar setia terdorong untuk menonton film itu berulang kali",
+          "Orang tua tertarik ikut menonton bersama anak-anaknya"
+        ],
+        "answer_index": 0,
+        "explanation": "Harga disesuaikan dengan penonton yang dituju, yaitu murid sekolah dengan uang jajan terbatas. Sasarannya sederhana, mereka mampu datang setidaknya sekali. Menonton berulang kali tidak disebut sebagai tujuan batas harga itu.",
+        "evidence_quote": "dipatok paling mahal 1.100 yen supaya murid sekolah mampu menonton setidaknya sekali",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah film bisa dinilai dari keputusan yang diambil setelah penontonnya mulai berdatangan. Keputusan mana yang menandakan sambutan awal film Natsuki baik?",
+        "options": [
+          "Bioskop ditambah, dan film kedua diputuskan jauh sebelum yang pertama diputar",
+          "Jumlah bioskop tetap, dan iklannya diperluas sampai ke orang dewasa",
+          "Bioskop ditambah, dan film kedua diputuskan saat yang pertama masih diputar",
+          "Jumlah bioskop tetap, dan harga tiketnya dinaikkan setelah bulan pertama"
+        ],
+        "answer_index": 2,
+        "explanation": "Film ini mulai diputar di 60 bioskop, lalu 20 bioskop menyusul sebulan kemudian. Film kedua diputuskan ketika yang pertama masih diputar. Keputusan yang dibuat sebelum film tayang tidak bisa menjadi tanda sambutan penonton.",
+        "evidence_quote": "Pembuatan film kedua sudah diputuskan ketika yang pertama masih diputar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Film Natsuki pernah dijadwalkan dalam pemutaran khusus di sebuah gedung pertunjukan. Rencana mana yang menerapkan gagasan yang sama pada film tentang balap sepeda?",
+        "options": [
+          "Penonton boleh merekam ulang suara tokoh kesukaannya",
+          "Penonton boleh berbincang dengan pembuat film seusai acara",
+          "Penonton boleh memilih akhir cerita lewat pemungutan suara",
+          "Penonton boleh mengibarkan bendera dan meneriaki jagoannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada pemutaran khusus itu penonton boleh mengayunkan lightstick dan berteriak menyemangati Natsuki, seperti di konser. Ceritanya tetap sama, sedangkan yang berubah adalah cara penonton ikut serta selama film berjalan.",
+        "evidence_quote": "dan berteriak menyemangati Natsuki saat ia mengaku",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_cinta-yang-saling-membelakangi.html": [
+      {
+        "question": "Sebuah klub teater ingin meniru pola hubungan tokoh dalam film kedua HoneyWorks, tetapi tentang rasa kagum antaratlet. Rancangan mana yang polanya sama?",
+        "options": [
+          "Setiap atlet mengagumi orang yang perhatiannya tertuju ke atlet lain",
+          "Dua atlet saling mengagumi, tetapi keduanya dilarang berlatih bersama",
+          "Seorang atlet dikagumi semua orang, lalu harus memilih satu rekan",
+          "Beberapa atlet mengagumi satu juara yang sama, lalu saling bersaing"
+        ],
+        "answer_index": 0,
+        "explanation": "Kotaro tertuju kepada Hina, Hina kepada Koyuki, dan Koyuki kepada Natsuki. Hubungannya berbentuk rantai searah. Pola beberapa orang yang memperebutkan satu orang akan membuat semua perhatian menuju orang yang sama.",
+        "evidence_quote": "Di film ini hampir setiap orang menyukai orang yang hatinya tertuju kepada orang lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Film kedua HoneyWorks dibuka beberapa tahun lebih awal, ketika Hina masih SMP. Pengetahuan apa yang diperoleh penonton dari pembukaan itu?",
+        "options": [
+          "Natsuki sengaja memperkenalkan Koyuki kepada Hina",
+          "Kotaro mengenal Koyuki sebagai teman sejak kecil",
+          "Hina menyukai Koyuki sebelum penampilan Koyuki berubah",
+          "Koyuki menyukai Natsuki karena pernah dibela olehnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Di masa SMP Koyuki masih berambut panjang dan berkacamata merah, dan saat itulah Hina mulai selalu ingin bertemu dengannya. Karena sudah melihat awalnya, penonton paham mengapa Hina kesal ketika murid lain baru mengerumuni Koyuki di SMA.",
+        "evidence_quote": "Hina kesal karena ia sudah menyukai Koyuki jauh sebelum mereka semua.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kotaro, Hina, dan Koyuki berdiri dalam satu antrean, masing-masing menatap punggung orang di depannya. Dari mana gambaran ini berasal?",
+        "options": [
+          "Dari poster yang dipakai untuk mengiklankan film itu",
+          "Dari bayangan penulis buku ini tentang hubungan mereka",
+          "Dari adegan pembuka film yang terjadi di lorong SMP",
+          "Dari mimpi Kotaro yang muncul setelah ia masuk SMA"
+        ],
+        "answer_index": 1,
+        "explanation": "Antrean itu tidak ada di filmnya. Gambaran itu dikarang untuk menunjukkan siapa memandang siapa. Adegan di lorong SMP memang ada, tetapi isinya pertemuan pertama Hina dan Koyuki.",
+        "evidence_quote": "Gambaran ini karanganku sendiri dan tidak ada di filmnya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kotaro melihat Hina menemani Koyuki menyiram bunga, lalu pergi tanpa menyapa. Adegan mana yang menempatkan Hina pada posisi yang serupa?",
+        "options": [
+          "Saat ia berpisah dengan Koyuki di hari kelulusan SMP",
+          "Saat ia mengerti untuk siapa Koyuki memotong rambut",
+          "Saat ia menghindari Kotaro sepulang dari karyawisata",
+          "Saat ia mengejar Koyuki sepanjang lorong karena malu"
+        ],
+        "answer_index": 1,
+        "explanation": "Kotaro pergi setelah melihat perhatian Hina tertuju kepada Koyuki. Hina juga lari setelah sadar bahwa Koyuki berubah demi Natsuki. Pada hari kelulusan Hina memang menangis, tetapi sebabnya adalah perpisahan.",
+        "evidence_quote": "Lalu ia mengerti bahwa Koyuki berubah demi Natsuki, dan ia lari sambil menangis.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Miou mendorong Hina supaya segera bicara kepada orang yang disukainya. Keadaan Miou sendiri mana yang membuat nasihat itu terasa ironis?",
+        "options": [
+          "Ia pernah ditolak Haruki karena terlalu cepat bicara",
+          "Ia belum berterus terang kepada Haruki",
+          "Ia sudah lama berpacaran dengan Haruki",
+          "Ia malah menyuruh Natsuki menunda pengakuannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Miou mengingatkan bahwa waktu bersama orang yang disukai bisa tinggal sedikit, padahal ia sendiri masih memendam perasaannya kepada Haruki. Ironi ini juga menghubungkan film Hina dengan kisah Miou yang belum selesai.",
+        "evidence_quote": "Miou sendiri masih memendam perasaannya kepada Haruki, sutradara klub film.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagi film pertama, sore ketika Yuu akhirnya mengerti perasaan Natsuki adalah puncak yang bahagia. Apa peran kejadian yang sama dalam film kedua?",
+        "options": [
+          "Bukti bagi Koyuki bahwa ucapan Hina itu sungguhan",
+          "Alasan Kotaro mendaftar ke sekolah yang sama",
+          "Contoh yang membuat Hina berani mulai menulis surat",
+          "Penyebab Koyuki datang ke loker dalam keadaan sedih"
+        ],
+        "answer_index": 3,
+        "explanation": "Bagian SMA film kedua berlangsung bersamaan dengan film pertama. Kabar bahagia bagi Natsuki berarti patah hati bagi Koyuki, dan Hina menemuinya tepat sesudah itu. Surat Hina sudah ditulis malam sebelumnya, jadi kejadian sore itu tidak mungkin menjadi pendorongnya.",
+        "evidence_quote": "Hina tahu Koyuki baru saja patah hati.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Akhir film pertama hanya memperlihatkan Hina membawa surat. Apa yang akhirnya diketahui penonton film kedua tentang surat itu?",
+        "options": [
+          "Surat itu untuk Koyuki, dan dibalas dengan penolakan",
+          "Surat itu untuk Kotaro, dan dibaca saat karyawisata",
+          "Surat itu untuk Koyuki, dan batal diserahkan",
+          "Surat itu untuk Yuu, dan dititipkan seorang teman"
+        ],
+        "answer_index": 2,
+        "explanation": "Film kedua mengungkap penerimanya sekaligus nasib suratnya. Koyuki mengira ucapan Hina hanya hiburan lalu pergi, sehingga surat itu tetap di tangan Hina dan Koyuki tidak sempat membalasnya.",
+        "evidence_quote": "Surat Hina tidak jadi diserahkan, dan ia menangis sendirian.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Natsuki dan Hina mengaku pada sore yang sama, dan keduanya disalahpahami. Mengapa hanya kesalahpahaman Natsuki yang terselesaikan?",
+        "options": [
+          "Natsuki sempat meluruskan maksud ucapannya",
+          "Yuu menebak sendiri maksud ucapan Natsuki",
+          "Natsuki menyerahkan surat yang menjelaskan semuanya",
+          "Natsuki berbicara dengan suara yang lebih keras"
+        ],
+        "answer_index": 0,
+        "explanation": "Ucapan Natsuki dikira latihan, lalu ia menjelaskan bahwa itu sungguhan. Ucapan Hina dikira penghiburan, dan Koyuki sudah pergi sebelum ada penjelasan. Hina juga berbicara dengan suara keras, jadi kerasnya suara tidak menentukan apakah kesalahpahaman itu selesai.",
+        "evidence_quote": "Natsuki sempat menjelaskan. Hina tidak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penonton merasa hati Hina berpindah terlalu mendadak, sebab film hanya menunjukkannya sekilas saat kredit. Karya mana yang paling membantu mengisi celah itu?",
+        "options": [
+          "Video Erande Kurete Arigatou, tentang mereka yang mengenang masa lalu",
+          "Film pertama HoneyWorks, tentang musim panas sebelum Hina mengaku",
+          "Adegan sesudah kredit, tentang Hina dan Kotaro yang pergi menonton",
+          "Video Daikirai na Hazu datta, tentang tahun kedua mereka di SMA"
+        ],
+        "answer_index": 3,
+        "explanation": "Lagu itu sudah mengiringi kredit film, lalu videonya pada 2019 menceritakan tahun kedua mereka dengan lebih lengkap. Erande Kurete Arigatou berlangsung sesudah mereka berpasangan, jadi proses berubahnya sudah lewat.",
+        "evidence_quote": "Videonya menceritakan tahun kedua mereka di SMA dengan lebih lengkap.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Video Daikirai na Hazu datta kadang hitam putih dan kadang berwarna. Kalau kamu membuat video dengan aturan yang sama, kapan warnanya kamu munculkan?",
+        "options": [
+          "Saat kedua tokoh berada di luar lingkungan sekolah",
+          "Saat kedua tokoh bernyanyi pada waktu bersamaan",
+          "Saat terjadi hal yang berarti bagi kedua tokoh",
+          "Saat cerita mundur ke masa kecil kedua tokoh"
+        ],
+        "answer_index": 2,
+        "explanation": "Warna di video itu menandai saat yang penting bagi Hina dan Kotaro. Perubahan gambar dipakai untuk menunjukkan bobot sebuah kejadian, sedangkan tempat dan waktunya bisa apa saja.",
+        "evidence_quote": "Gambarnya berubah dari hitam putih menjadi berwarna pada saat-saat yang penting bagi mereka.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_jarak-sepuluh-sentimeter.html": [
+      {
+        "question": "Lagu Hatsukoi no Ehon berakhir dengan Miou dan Haruki yang berpisah jalan. Apa yang dilakukan serial televisinya terhadap cerita itu?",
+        "options": [
+          "Menerangkan penghalang mereka, lalu mengganti akhir ceritanya",
+          "Memperpanjang masa sekolah mereka, lalu mempertahankan akhirnya",
+          "Meneruskan cerita dari perpisahan itu tanpa kembali ke masa SMA",
+          "Memindahkan kisah itu ke tokoh baru, lalu mengulang akhirnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Serialnya kembali ke dua orang di anak tangga dan memberi sebab mengapa mereka diam. Setelah sebabnya jelas, kisah itu diberi akhir yang lain dari lagunya.",
+        "evidence_quote": "menjelaskan apa yang menahan mereka, lalu memberi kisah itu akhir yang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Permintaan Haruki akan lukisan tentang cinta muncul di novel dan juga di serial televisi, tetapi kelanjutannya berbeda. Apa yang tampak dari cara HoneyWorks mengadaptasi ceritanya?",
+        "options": [
+          "Satu kejadian dipertahankan, sedangkan jalannya disusun ulang",
+          "Satu kejadian disalin utuh, sedangkan tokohnya diganti baru",
+          "Serialnya membuang kejadian yang sudah dimuat di novel",
+          "Serialnya meneruskan novel mulai dari kejadian terakhir"
+        ],
+        "answer_index": 0,
+        "explanation": "Permintaan lukisan itu tetap ada, tetapi serialnya membawanya ke jalan yang lain. Cara ini berbeda dari membuat kelanjutan novel, sebab kejadian yang sama diceritakan lagi.",
+        "evidence_quote": "Permintaan ini sudah kamu temui dalam novel di bab 5, dan serialnya menceritakannya dengan jalan yang lain.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah tahu siapa penolongnya waktu kecil, Miou menjauhi Haruki karena takut dibenci. Mengapa langkah itu justru memperburuk keadaan?",
+        "options": [
+          "Haruki mengira Miou tidak mau lagi melukis untuk filmnya",
+          "Haruki sudah tahu rahasianya dan menunggu ia jujur",
+          "Haruki kehilangan orang yang bisa menemaninya ke Amerika",
+          "Haruki terluka karena tidak diberi tahu apa yang salah"
+        ],
+        "answer_index": 3,
+        "explanation": "Miou diam karena takut dibenci, tetapi diam itulah yang menyakiti Haruki. Ia marah sebab merasa ada kesalahan yang tidak disebutkan. Pengakuan bahwa Miou pernah diselamatkan Chiaki baru ia dengar kemudian, di tangga bersalju.",
+        "evidence_quote": "Rahasia itu disimpan Miou karena takut dibenci, dan diamnya itulah yang melukai Haruki.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat bimbang, Haruki hampir menolak kesempatan belajar film di Amerika. Pikiran mana yang membuatnya ragu?",
+        "options": [
+          "Hadiah lombanya mungkin diberikan karena rasa kasihan",
+          "Bakatnya mungkin tidak cukup untuk bersaing di luar negeri",
+          "Kakaknya mungkin tidak akan setuju ia pergi sejauh itu",
+          "Cita-cita itu mungkin milik kakaknya dan ia hanya meniru"
+        ],
+        "answer_index": 3,
+        "explanation": "Haruki teringat bahwa Chiaki yang mengajarinya membuat film, lalu curiga bahwa ia selama ini mengikuti mimpi orang lain. Kemampuannya sendiri baru saja diakui lewat hadiah utama, jadi keraguannya ada pada asal mimpi itu.",
+        "evidence_quote": "Haruki mulai curiga bahwa menjadi sutradara adalah mimpi kakaknya, dan ia sendiri selama ini cuma meniru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang adik berhenti bermain biola karena kakaknya lebih dulu bercita-cita menjadi pemain biola. Bantahan mana yang memakai alasan serupa dengan yang ada di serial ini?",
+        "options": [
+          "Penghargaan yang kamu terima membuktikan kamu melebihi kakakmu",
+          "Dua saudara bisa punya cita-cita serupa, dan kegembiraanmu nyata",
+          "Cita-cita yang baru akan muncul setelah kamu berhenti sebentar",
+          "Cita-cita kakakmu perlu kamu lanjutkan sebagai tanda terima kasih"
+        ],
+        "answer_index": 1,
+        "explanation": "Miou melihat sendiri betapa gembiranya Haruki setiap kali membuat film. Baginya, mimpi yang sama dengan mimpi kakak tetap bisa menjadi milik sendiri. Alasannya tidak bertumpu pada utang budi atau pada siapa yang lebih hebat.",
+        "evidence_quote": "ia tahu betapa gembiranya Haruki setiap kali membuat film. Kakak beradik boleh punya mimpi yang sama",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Miou pendiam dan sering meremehkan dirinya sendiri, tetapi di tangga bersalju ia membantah Haruki dengan tegas. Apa yang sedang ia bela?",
+        "options": [
+          "Lukisannya, yang ditolak Haruki untuk film klub",
+          "Dirinya sendiri, yang disalahkan atas kematian Chiaki",
+          "Mimpi Haruki, yang disangkal oleh Haruki sendiri",
+          "Jasa Chiaki, yang mulai dilupakan oleh adiknya"
+        ],
+        "answer_index": 2,
+        "explanation": "Miou sering meremehkan dirinya sendiri, tetapi ia angkat bicara ketika Haruki menyangkal mimpinya. Ia sudah lama melihat betapa gembiranya Haruki setiap kali membuat film. Rasa bersalah soal Chiaki datang dari Miou sendiri, tanpa tuduhan dari Haruki.",
+        "evidence_quote": "menjadi paling galak ketika mimpi orang lain yang harus ia bela",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu rekaman lama di DVD menyelesaikan masalah Miou sekaligus masalah Haruki. Apa yang ditemukan masing-masing di dalamnya?",
+        "options": [
+          "Miou melihat wajah Haruki kecil, Haruki melihat lukisan Miou",
+          "Miou mendengar pesan Chiaki untuknya, Haruki mendengar pesan perpisahan",
+          "Miou mendengar permintaan maaf Haruki, Haruki mendengar pujian kakaknya",
+          "Miou melihat Chiaki bahagia, Haruki mendengar cita-citanya sendiri"
+        ],
+        "answer_index": 3,
+        "explanation": "Miou melihat Chiaki bahagia karena sudah menolongnya. Haruki mendengar dirinya waktu kecil menyebut cita-cita menjadi sutradara. Permintaan maaf Haruki ada di DVD lain, dan itu ditujukan kepada klubnya.",
+        "evidence_quote": "Miou melihat Chiaki bahagia karena menolongnya, dan Haruki mendengar mimpinya dari mulutnya sendiri.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Haruki meminta maaf kepada klubnya karena film kelulusan mereka tidak selesai. Apa kendala yang ia akui?",
+        "options": [
+          "Ia harus terbang ke Amerika sebelum pengambilan gambar usai",
+          "Ia belum punya akhir cerita yang bisa membahagiakan Miou",
+          "Ia kehilangan minat membuat film setelah memenangkan lomba",
+          "Ia tidak menerima lukisan yang dijanjikan oleh klub seni"
+        ],
+        "answer_index": 1,
+        "explanation": "Kendalanya ada pada cerita. Haruki belum menemukan penutup yang membuat Miou tersenyum dari hati. Keberangkatannya memang dekat, dan ia pernah bimbang soal film, tetapi kedua hal itu tidak ia sebut sebagai alasan.",
+        "evidence_quote": "Ia belum menemukan akhir cerita yang bisa membuat Miou tersenyum dari hati.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sehari sebelum Haruki terbang, ia dan Miou memenuhi papan tulis dengan mimpi masing-masing. Di balik suasana akrab itu, apa yang masih mengganjal di antara mereka?",
+        "options": [
+          "Keraguan Haruki tentang pilihannya menjadi sutradara",
+          "Rahasia tentang Chiaki yang belum berani dibuka Miou",
+          "Rasa berat berpisah yang sama-sama mereka sembunyikan",
+          "Kemarahan Miou karena lukisannya tidak jadi dipakai"
+        ],
+        "answer_index": 2,
+        "explanation": "Keduanya tidak ingin berpisah, tetapi tidak ada yang mengatakannya, dan Miou menulis kata suka di tempat yang tidak dilihat Haruki. Soal Chiaki dan mimpi Haruki sudah selesai pada malam bersalju, jadi yang tersisa adalah perasaan mereka.",
+        "evidence_quote": "Mereka sama-sama menyembunyikan bahwa mereka tidak ingin berpisah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Lagu pembuka serial Miou dan Haruki dibawakan LIP×LIP. Siapa sebenarnya LIP×LIP?",
+        "options": [
+          "Duo idol yang juga tokoh ciptaan HoneyWorks",
+          "Dua penggemar yang terpilih lewat lomba menyanyi",
+          "Dua penyanyi yang membawakan lagu pertama seri ini",
+          "Dua pengisi suara yang memerankan Miou dan Haruki"
+        ],
+        "answer_index": 0,
+        "explanation": "Yujiro dan Aizo yang membentuk LIP×LIP juga tokoh buatan HoneyWorks, dengan kisah sendiri di atas panggung. Jadi lagu pembuka itu mendatangkan tokoh dari cerita lain ke serial ini.",
+        "evidence_quote": "Mereka juga tokoh ciptaan HoneyWorks, dan kisah mereka berlangsung di atas panggung",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/10_dua-idol-yang-lahir-dari-lagu.html": [
+      {
+        "question": "HoneyWorks ingin Romeo terasa idol sekali, lalu memasukkan dua pangeran yang memperebutkan satu putri. Keuntungan apa yang datang dari susunan itu bagi penggemar?",
+        "options": [
+          "Mereka bisa mengikuti kisah Romeo dan Juliet yang asli",
+          "Mereka bisa menilai siapa penyanyi dengan teknik terbaik",
+          "Mereka bisa menebak pangeran yang akhirnya menikahi putri",
+          "Mereka bisa memihak satu pangeran dan membicarakannya"
+        ],
+        "answer_index": 3,
+        "explanation": "Dua pangeran memberi penggemar pilihan, dan pilihan memberi mereka bahan obrolan, yaitu kamu memihak siapa. Pendengar juga diajak membayangkan diri sebagai sang putri, jadi pertanyaan itu terasa ditujukan kepada mereka.",
+        "evidence_quote": "Orang yang menyukai LIP×LIP jadi punya bahan obrolan, yaitu kamu memihak siapa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di tengah video Romeo, warna memudar dan istana ternyata lokasi syuting. Apa yang terungkap tentang kedua idol lewat perpindahan itu?",
+        "options": [
+          "Persaingan mereka merebut putri berlanjut di balik panggung",
+          "Kelelahan mereka berlatih disembunyikan di balik panggung",
+          "Persahabatan mereka ternyata hangat di balik panggung",
+          "Citra pangeran mereka berbeda dari watak di balik panggung"
+        ],
+        "answer_index": 3,
+        "explanation": "Sebagai pangeran mereka berkilau, tetapi di lokasi syuting keduanya saling membuang muka. Video itu memperkenalkan dua sisi tokoh sekaligus, yaitu penampilan untuk penggemar dan watak di balik panggung. Sang putri di sana hanya peran yang dimainkan Sena.",
+        "evidence_quote": "Di depan penggemar mereka berkilau, sedangkan di balik panggung Aizo tidak nyaman menghadapi perempuan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengikuti LIP×LIP sejak lagu Romeo dirilis, tetapi belum menonton film mereka tahun 2020. Hal mana yang belum ia ketahui?",
+        "options": [
+          "Perbedaan gaya bernyanyi antara Yujiro dan Aizo",
+          "Peran Sena Narumi sebagai putri dalam video mereka",
+          "Kebiasaan keduanya membuang muka di lokasi syuting",
+          "Asal mula ketidakakuran Yujiro dan Aizo"
+        ],
+        "answer_index": 3,
+        "explanation": "Video Romeo sudah memperlihatkan bahwa keduanya tidak akur, tetapi sebabnya baru diceritakan empat tahun kemudian. Film mundur ke masa SMP dan audisi, sesudah penggemar lama mengenal sifat mereka.",
+        "evidence_quote": "Asal pertengkaran itu baru diceritakan empat tahun kemudian",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Yujiro dan Aizo sudah bertengkar sejak di tempat audisi. Mengapa mereka tetap debut sebagai satu duo?",
+        "options": [
+          "Kemampuan masing-masing dinilai kurang untuk tampil sendiri",
+          "Pimpinan agensi menjadikannya syarat untuk debut",
+          "Pertengkaran mereka dianggap menarik bagi penggemar",
+          "Keduanya sepakat menutupi kelemahan satu sama lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Rei Tamura melihat bakat pada keduanya, tetapi memberi satu syarat, yaitu debut sebagai satu duo. Syarat itu mengikat dua orang yang tidak akur. Jadi mereka berpasangan tanpa lebih dulu merasa cocok.",
+        "evidence_quote": "melihat bakat pada mereka berdua, tetapi memberi satu syarat. Mereka harus debut sebagai satu duo",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Aizo berkata bahwa latihan kabuki Yujiro tidak sia-sia. Apa yang membuat ucapan itu begitu berbobot dalam cerita mereka?",
+        "options": [
+          "Ucapan itu mengakhiri semua persaingan dan pertengkaran di antara mereka",
+          "Ucapan itu membuat ayah tirinya akhirnya mau mengakui kemampuannya",
+          "Penghargaan itu datang dari orang yang terus bertengkar dengannya",
+          "Penghargaan itu datang dari orang yang juga pernah belajar kabuki"
+        ],
+        "answer_index": 2,
+        "explanation": "Ayah tirinya menilai Yujiro tidak cukup baik, sedangkan yang menghargai latihannya justru lawan bertengkarnya. Pengakuan sang ayah tiri tak kunjung datang, dan kedua pemuda itu pun masih bersaing sesudahnya.",
+        "evidence_quote": "Orang yang menghargai latihannya adalah orang yang bertengkar terus dengannya sejak audisi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagian konser dalam film LIP×LIP berisi empat lagu. Seorang penggemar menonton pada dua minggu berturut-turut. Susunan apa yang ia temui pada kunjungan kedua?",
+        "options": [
+          "Dua lagu berganti, dan penutupnya tetap Romeo",
+          "Semua lagunya sama, dan urutannya saja yang diacak",
+          "Dua lagu berganti, dan penutupnya lagu yang baru",
+          "Tiga lagu berganti, dan pembukanya tetap Romeo"
+        ],
+        "answer_index": 0,
+        "explanation": "Dua dari empat lagu diganti setiap minggu, sedangkan Romeo selalu ditempatkan di akhir. Jadi kunjungan kedua membawa sesuatu yang baru, dengan lagu perkenalan duo itu tetap menjadi penutup.",
+        "evidence_quote": "Dua di antaranya berganti tiap minggu, dan penutupnya selalu *Romeo*.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Romeo dan Jurietta sama-sama menampilkan dua pangeran dan seorang putri. Apa yang berubah dalam sikap kedua pangeran pada lagu yang lebih baru?",
+        "options": [
+          "Mereka berterima kasih dan menghormati pilihan sang putri",
+          "Mereka mengajak putri meninggalkan istana dan pergi ke negeri lain",
+          "Mereka berhenti bersaing dan menyerahkan putri kepada pangeran lain",
+          "Mereka menagih janji putri untuk memilih salah satu dari mereka"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam Romeo mereka merayu dan meminta dipilih. Dalam Jurietta mereka berterima kasih atas dukungan penggemar dan tetap mendukungnya kalau hatinya berpindah, sambil berniat merebutnya kembali. Jadi mereka belum menyerah.",
+        "evidence_quote": "Kali ini mereka berterima kasih kepada sang putri, yang di sini berarti penggemar mereka",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Yamako bingung saat menggambar Romeo, tetapi lebih yakin saat mengerjakan Jurietta. Pengetahuan apa yang ia miliki pada pekerjaan yang kedua?",
+        "options": [
+          "Watak kedua tokohnya dan selera penggemar mereka",
+          "Watak kedua tokohnya dan gerak tari dari rekaman konser",
+          "Cerita asli Romeo dan Juliet dan selera penggemar mereka",
+          "Susunan panggung konser dan kemauan pengisi suaranya"
+        ],
+        "answer_index": 0,
+        "explanation": "Awalnya ia belum tahu cara menampilkan dunia pangeran dan putri, dan bingung mencari contoh. Kemudian ia mengenal sifat Yujiro dan Aizo serta pangeran seperti apa yang disukai penggemar, sehingga tokoh dan penontonnya sama-sama membimbing gambarnya.",
+        "evidence_quote": "Saat mengerjakan *Jurietta*, ia sudah paham sifat keduanya serta pangeran seperti apa yang disukai penggemar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "HoneyWorks pernah menulis lagu untuk idol sungguhan. Mengapa shito kemudian ingin punya idol buatan sendiri?",
+        "options": [
+          "Idol buatan lebih cepat dikenal daripada penyanyi sungguhan",
+          "Idol buatan memberinya kendali atas lagu dan jalan hidup tokoh",
+          "Idol buatan bisa tampil dan bernyanyi tanpa suara manusia",
+          "Idol buatan mudah dibuat rukun sejak awal kariernya"
+        ],
+        "answer_index": 1,
+        "explanation": "Dengan tokoh ciptaannya sendiri, shito bebas menulis lagu yang ia suka sekaligus mengatur jalan hidup mereka. Suaranya tetap berasal dari dua pengisi suara, dan sejak awal ia justru membayangkan dua orang yang tidak akur.",
+        "evidence_quote": "dengan idol buatan sendiri ia bebas menulis lagu yang ia suka sekaligus menentukan jalan hidup tokohnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat panitia merancang konser idol virtual. Rancangan mana yang paling dekat dengan konser LIP×LIP?",
+        "options": [
+          "Tokoh gambar tampil diam di layar sementara lagunya diputar",
+          "Penari sungguhan tampil di panggung dengan topeng tokohnya",
+          "Tokoh gambar menari di layar dengan gerak rekaman manusia",
+          "Pengisi suara menari di panggung dengan kostum tokohnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Yujiro dan Aizo tampil sebagai gambar yang bergerak, dan gerakannya direkam dari orang sungguhan. Sejak konser tunggal pertama kedua pengisi suaranya tidak naik panggung, sedangkan musiknya dimainkan band di tempat.",
+        "evidence_quote": "Yujiro dan Aizo menari di layar dengan gerakan yang direkam dari orang sungguhan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_dari-mona-sampai-kawaikute-gomen.html": [
+      {
+        "question": "Kisah mona, Hiyori, dan Chutan sama-sama bersinggungan dengan LIP×LIP. Apa yang membedakan sudut pandang ketiganya terhadap dunia idol?",
+        "options": [
+          "Kedekatan mereka, yaitu saudara, tetangga, dan teman kecil",
+          "Pendapat mereka, yaitu memuja, membenci, dan tidak peduli",
+          "Kedudukan mereka, yaitu penampil, pekerja, dan penggemar",
+          "Masa hidup mereka, yaitu sebelum, selama, dan sesudah debut"
+        ],
+        "answer_index": 2,
+        "explanation": "Mona berdiri di panggung, Hiyori bekerja di belakang layar sebagai manajer magang, dan Chutan mendukung dari tempat penggemar. Dengan tiga kedudukan itu, dunia idol yang sama terlihat dari sisi yang berlainan.",
+        "evidence_quote": "yaitu mona si penyanyi, Hiyori si manajer magang, dan Chutan si penggemar",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Mona punya kakak yang terkenal sebagai model, tetapi ia menyembunyikan hal itu saat menjadi idol. Alasan mana yang cocok dengan ceritanya?",
+        "options": [
+          "Ia ingin dinilai dari kerja kerasnya sendiri",
+          "Kakaknya meminta namanya tidak ikut disebut",
+          "Ia ingin melindungi kakaknya dari gosip",
+          "Ia sedang berselisih dengan kakaknya itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Orang yang tahu Mona adik Sena cenderung membandingkan keduanya lalu kecewa. Hubungan kakak beradik itu sendiri baik, sehingga masalahnya terletak pada cara orang lain memandang Mona.",
+        "evidence_quote": "Mona ingin dikenal karena usahanya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam video Watashi, Idol Sengen, kemajuan mona ditunjukkan lewat gambar. Perubahan apa di antara penonton yang memberi tahu kita bahwa ia mulai diterima?",
+        "options": [
+          "Dari penonton dewasa ke penonton seumurannya",
+          "Dari kipas bertuliskan Aizo ke kaus bertuliskan mona",
+          "Dari sorakan untuk Sena ke sorakan untuk mona",
+          "Dari kursi yang kosong ke gedung yang penuh"
+        ],
+        "answer_index": 1,
+        "explanation": "Mula-mula ada penonton yang malah membawa kipas untuk idol lain. Di akhir, ada yang memakai kaus bertuliskan nama mona. Dua benda kecil itu menunjukkan dukungan yang kini tertuju kepadanya.",
+        "evidence_quote": "Pada akhirnya ia kembali ke panggung, dan kini di antara penonton ada yang memakai kaus bertuliskan namanya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang penggemar mengenal mona dari video musiknya, lalu heran karena suaranya terdengar lain di serial animasi. Apa penyebabnya?",
+        "options": [
+          "Video musik dan serialnya memakai orang yang berbeda",
+          "Suara mona di serial disamakan dengan suara Sena",
+          "Serialnya memakai rekaman lama sebelum mona debut",
+          "Suara mona di video dibuat dengan program komputer"
+        ],
+        "answer_index": 0,
+        "explanation": "Di video itu yang bernyanyi adalah CHiCO, yang juga menjadi model tokohnya. Di serial animasi mona disuarakan Shiina Natsukawa. Satu tokoh dapat dibawakan orang yang berlainan ketika berpindah media.",
+        "evidence_quote": "Di serial animasi, mona diisi suaranya oleh Shiina Natsukawa, jadi jangan heran kalau suaranya berbeda.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Chizuru marah melihat Hiyori begitu dekat dengan Aizo. Keterangan mana yang tidak ia miliki ketika kemarahan itu muncul?",
+        "options": [
+          "Hiyori dekat dengan Aizo karena diajak mona",
+          "Hiyori dekat dengan Aizo karena mengidolakannya",
+          "Hiyori dekat dengan Aizo karena tugas sekolah",
+          "Hiyori dekat dengan Aizo karena pekerjaan"
+        ],
+        "answer_index": 3,
+        "explanation": "Chizuru selalu menjaga jarak seperti penggemar pada umumnya, lalu marah melihat Hiyori sedekat itu dengan Aizo. Ia tidak tahu bahwa Hiyori berada di sana sebagai manajer magang, sebab pekerjaan itu harus dirahasiakan. Hiyori sendiri tidak tertarik pada idol.",
+        "evidence_quote": "Ia tidak tahu bahwa Hiyori sedang bekerja.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hiyori berusaha keras mengajak Chizuru ke konser pergantian tahun, padahal Chizuru menolak berbaikan. Dua hal apa yang ingin dijaga Hiyori?",
+        "options": [
+          "Nama baik sekolah dan dukungan Chizuru bagi LIP×LIP",
+          "Pertemanan mereka dan pekerjaannya sebagai manajer magang",
+          "Pertemanan mereka dan dukungan Chizuru bagi LIP×LIP",
+          "Pertemanan mereka dan rahasia tentang pengambil fotonya"
+        ],
+        "answer_index": 2,
+        "explanation": "Hiyori tidak mau kehilangan teman, dan ia juga tidak mau LIP×LIP kehilangan penggemar seperti Chizuru. Saat itu ia sudah berhenti bekerja, jadi ajakan ini tidak lahir dari usaha mempertahankan pekerjaan.",
+        "evidence_quote": "Hiyori tidak mau kehilangan teman, dan ia juga tidak mau LIP×LIP kehilangan penggemar seperti Chizuru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Judul Kawaikute Gomen terdengar seperti permintaan maaf karena imut. Kalau dibaca bersama isi lagunya, sikap apa yang sebenarnya ditunjukkan Chutan?",
+        "options": [
+          "Ia menyesal telah membuat teman-temannya merasa tersaingi",
+          "Ia menikmati seleranya dan membela dirinya dari ejekan",
+          "Ia menikmati seleranya dan mengajak pengejeknya bergaya serupa",
+          "Ia menyadari ejekan itu dan berjanji berdandan lebih sederhana"
+        ],
+        "answer_index": 1,
+        "explanation": "Permintaan maafnya hanya pura-pura. Chutan senang dengan baju dan riasan pilihannya, tahu bahwa ada yang bergosip, dan meminta mereka mengurus urusan sendiri. Judul yang sopan dipakai untuk menyampaikan pembelaan diri.",
+        "evidence_quote": "Permintaan maaf itu hanya pura-pura. Chutan sedang senang dengan dirinya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Foto muncul dua kali dalam kisah Chizuru dan Hiyori, yaitu di serial animasi dan di akhir video Kawaikute Gomen. Bagaimana kedua foto itu saling berhubungan?",
+        "options": [
+          "Yang pertama merugikan LIP×LIP, yang kedua memulihkan nama mereka",
+          "Yang pertama memecah mereka, yang kedua menunjukkan mereka akur",
+          "Yang pertama menutupi jati diri Chutan, yang kedua membukanya",
+          "Yang pertama membuka rahasia Chutan, yang kedua membuka rahasia Hiyori"
+        ],
+        "answer_index": 1,
+        "explanation": "Foto Hiyori bersama LIP×LIP yang diambil diam-diam oleh Chizuru merusak pertemanan itu. Di akhir video, Chutan tertawa bersama Hiyori dan Juri dalam satu foto. Foto dipakai untuk menandai rusaknya hubungan itu sekaligus pulihnya.",
+        "evidence_quote": "Sebuah foto pernah merusak pertemanan Chizuru dan Hiyori, dan di sini mereka tertawa dalam satu foto.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu berkata bahwa Kawaikute Gomen ramai di TikTok berkat video musik yang dinyanyikan pengisi suara Chutan. Koreksi mana yang tepat?",
+        "options": [
+          "Yang ramai lebih dulu adalah rekaman penyanyi tamu dari albumnya",
+          "Yang ramai lebih dulu adalah adegan konser dari serial animasinya",
+          "Yang ramai lebih dulu adalah versi LIP×LIP yang dinyanyikan Aizo",
+          "Yang ramai lebih dulu adalah rekaman penggemar di tempat kerja Chutan"
+        ],
+        "answer_index": 0,
+        "explanation": "Kapi membawakan lagu itu dalam album bulan Agustus 2022, dan rekaman itulah yang lebih dulu ramai. Video dengan suara Saori Hayami sebagai Chutan baru dirilis pada November, jadi urutannya terbalik dari dugaan temanmu.",
+        "evidence_quote": "Rekaman Kapi itulah yang lebih dulu ramai di TikTok.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kata shito, orang bercanda bahwa Chutan kini lebih terkenal daripada LIP×LIP. Apa yang terjadi pada Chutan di dalam ceritanya setelah lagunya meledak?",
+        "options": [
+          "Ia tetap penggemar biasa, tetapi kafe tempatnya bekerja jadi terkenal",
+          "Ia berhenti bekerja karena sudah dikenal lewat lagunya",
+          "Ia ikut debut sebagai idol di bawah agensi LIP×LIP",
+          "Ia tetap penggemar biasa yang bekerja di kafe yang tidak terkenal"
+        ],
+        "answer_index": 3,
+        "explanation": "Lagunya ramai di dunia nyata, tetapi nasib Chutan di dalam cerita tidak ikut berubah. Orang di TikTok bisa menirukan gayanya tanpa tahu ceritanya, sementara Chutan masih bekerja keras supaya bisa mendukung Aizo.",
+        "evidence_quote": "Ia tetap penggemar biasa yang bekerja keras di kafe yang tidak terkenal",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/12_game-yang-tutup-dan-generasi-baru.html": [
+      {
+        "question": "HoneyWorks memperkenalkan sekelompok tokoh remaja baru pada 2025. Apa yang menghubungkan sebagian besar dari mereka dengan cerita lama?",
+        "options": [
+          "Mereka anak tokoh lama dan bersekolah di Amerika seperti Haruki",
+          "Mereka anak tokoh lama dan bersekolah di tempat orang tuanya dulu",
+          "Mereka penggemar tokoh lama dan bertemu idolanya di sekolah",
+          "Mereka adik tokoh lama dan bersekolah di tempat kakaknya dulu"
+        ],
+        "answer_index": 1,
+        "explanation": "Generasi baru masuk SMA Sakuragaoka seperti orang tua mereka, dan sebagian mirip dengan orang tuanya. Reo tertarik membuat film seperti ayahnya, dan Kiyotake ceria seperti ibunya.",
+        "evidence_quote": "yang kini bersekolah di SMA yang sama dengan orang tua mereka dulu",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dalam video dari sisi Azuki, Ruka melihat dahinya untuk memastikan siapa dia. Arti tambahan apa yang didapat adegan itu setelah kita menonton versi Ruka?",
+        "options": [
+          "Dahi itu mengingatkan Ruka pada wajah Akari ketika masih remaja",
+          "Dahi itu menjadi tanda bahwa Azuki sudah melupakan masa kecilnya",
+          "Dahi itu tertutup poni karena Azuki ingin menghindari Ruka",
+          "Dahi itu menyimpan bekas luka yang membuat Ruka merasa bersalah"
+        ],
+        "answer_index": 3,
+        "explanation": "Versi Ruka menceritakan panggangan yang roboh dan luka bakar yang berbekas di dahi Azuki. Ruka menyalahkan diri sejak itu. Adegan yang semula tampak seperti cara mengenali orang kini membawa beban masa lalu.",
+        "evidence_quote": "dahi Azuki terkena luka bakar yang berbekas walaupun Ruka berusaha melindunginya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam video Ima, Koi ga Hajimare, Azuki melepaskan kunci pemberian Ruka ke dalam air. Mengapa adegan ini berlawanan dengan judul lagunya?",
+        "options": [
+          "Judulnya tentang perpisahan, sedangkan Azuki ingin bertemu lagi",
+          "Judulnya tentang kenangan lama, sedangkan Azuki memikirkan masa depan",
+          "Judulnya mengharapkan awal, sedangkan Azuki berusaha mengakhiri",
+          "Judulnya meminta kesabaran, sedangkan Azuki terburu-buru mengaku"
+        ],
+        "answer_index": 2,
+        "explanation": "Azuki menganggap cinta pertamanya sudah selesai, padahal judul lagunya meminta cinta dimulai. Kunci itu kemudian ditemukan lagi, sehingga usaha mengakhiri itu belum tentu berhasil.",
+        "evidence_quote": "Judulnya berharap cinta dimulai, padahal Azuki baru saja mencoba mengakhirinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Azuki dan Ruka saling menjauh padahal keduanya saling peduli. Pasangan dugaan keliru mana yang menyebabkannya?",
+        "options": [
+          "Azuki mengira dirinya dibenci, Ruka mengira Azuki sudah berpacaran",
+          "Azuki mengira Ruka sudah berpacaran, Ruka mengira dirinya dibenci",
+          "Azuki mengira Ruka anak nakal, Ruka mengira Azuki menyukai adiknya",
+          "Azuki mengira Ruka lupa padanya, Ruka mengira kuncinya sudah hilang"
+        ],
+        "answer_index": 1,
+        "explanation": "Azuki percaya pada kabar orang di sekitarnya bahwa Ruka punya pacar, lalu bersikap sopan dan berjarak. Ruka mengira Azuki membencinya karena ia masih menyalahkan dirinya. Kedua dugaan itu keliru: Ruka tidak punya pacar, dan Azuki ternyata menyukainya.",
+        "evidence_quote": "Ketika Azuki menghindar, ia mengira Azuki membencinya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Versi Ruka berhenti ketika Azuki memanggil dua siswi yang sedang membicarakan Ruka. Apa yang sudah berubah pada titik itu, dan apa yang belum?",
+        "options": [
+          "Azuki sudah mendengar penjelasan Ruka, tetapi belum percaya padanya",
+          "Ruka tahu Azuki salah paham, tetapi belum mau memaafkannya",
+          "Ruka sudah meluruskan kabar itu, tetapi Azuki belum mendengar",
+          "Azuki tahu kabarnya keliru, tetapi belum membahasnya dengan Ruka"
+        ],
+        "answer_index": 3,
+        "explanation": "Azuki mendengar salah satu siswi berkata bahwa ia tidak berpacaran dengan Ruka. Video memotong cerita tepat sesudah ia memanggil mereka, sehingga salah paham mulai terbuka sementara penyelesaiannya ditunda.",
+        "evidence_quote": "Kabar tentang pacar Ruka ternyata keliru. Azuki memanggil mereka, dan videonya berhenti di situ.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kiyotake berlatih menyatakan cinta di depan Koma, dan ibunya dulu juga memakai kata latihan. Apa beda kedua latihan itu?",
+        "options": [
+          "Kiyotake berlatih karena disuruh Koma, ibunya karena disuruh Yuu",
+          "Kiyotake berlatih sungguhan, ibunya memakai kata itu sebagai kedok",
+          "Kiyotake berlatih di depan orang yang ia tuju, ibunya di depan teman",
+          "Kiyotake memakai kata itu sebagai kedok, ibunya berlatih sungguhan"
+        ],
+        "answer_index": 1,
+        "explanation": "Natsuki menyebut pengakuan asli sebagai latihan, tepat di depan orang yang ia sukai. Kiyotake benar-benar berlatih untuk Azuki, sedangkan pendengarnya Koma. Kata yang sama kini dipakai menurut arti yang sebenarnya.",
+        "evidence_quote": "Dulu Natsuki, ibunya, memakai kata latihan untuk menutupi pengakuan yang sungguhan. Kiyotake benar-benar berlatih",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Miou menjadi tokoh lagu pertama pada 2011, dan Azuki menjadi tokoh lagu generasi baru pada 2025. Kesamaan apa yang menghubungkan kedua gadis itu?",
+        "options": [
+          "Keduanya kurang berani bersikap terbuka kepada orang yang disukai",
+          "Keduanya menyebut pengakuannya sebagai latihan karena takut ditolak",
+          "Keduanya kehilangan orang yang disukai setelah lulus dari sekolah",
+          "Keduanya menunggu orang yang disukai pulang dari luar negeri"
+        ],
+        "answer_index": 0,
+        "explanation": "Miou bertanya-tanya apa jadinya kalau dulu ia lebih berani mendekati Haruki. Di lagu tahun 2025, Azuki yang bersekolah di tempat yang sama juga belum berani bertanya langsung kepada Ruka. Menyebut pengakuan sebagai latihan adalah cara Natsuki.",
+        "evidence_quote": "Ia juga belum berani bertanya langsung kepada orang yang ia sukai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "HoneyWorks Premium Live ditutup pada 2023, padahal menit-menit terakhir masih ada pemain yang masuk. Alasan apa yang diberikan pengelolanya?",
+        "options": [
+          "Jumlah tokohnya terlalu banyak untuk satu game ponsel",
+          "Hak memakai lagu dan tokohnya habis pada tahun itu",
+          "Mutu layanannya dirasa sulit dijaga supaya memuaskan",
+          "Pemainnya sudah pindah ke game generasi anak-anak"
+        ],
+        "answer_index": 2,
+        "explanation": "Pengelola merasa akan sulit memberi layanan yang memuaskan, jadi game dihentikan walaupun masih ada yang bermain. Generasi anak-anak baru diperkenalkan dua tahun kemudian, sehingga tidak mungkin menjadi tempat pindah para pemain.",
+        "evidence_quote": "karena pengelolanya merasa akan sulit memberi layanan yang memuaskan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perjalanan seri HoneyWorks dibagi menjadi empat masa. Perubahan mana yang menandai peralihan dari masa pertama ke masa kedua?",
+        "options": [
+          "Tokoh lagu mulai diceritakan lewat novel, film, dan serial",
+          "Tokoh idol mulai tampil lewat film dan game mereka sendiri",
+          "Tokoh lagu mulai dikenal luas karena ditirukan di TikTok",
+          "Tokoh remaja mulai digantikan oleh anak-anak mereka"
+        ],
+        "answer_index": 0,
+        "explanation": "Masa pertama hanya berisi lagu, lalu sejak 2014 tokohnya masuk ke novel, dua film, dan serial televisi. Idol dan game menandai masa ketiga, sedangkan anak-anak membuka masa keempat.",
+        "evidence_quote": "Masa kedua membawa tokohnya ke novel pada 2014, dua film pada 2016, dan serial televisi pada 2017.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah menonton kedua versi Ima, Koi ga Hajimare, penonton berada pada posisi yang berbeda dari Azuki. Apa perbedaannya?",
+        "options": [
+          "Penonton sudah tahu akhir ceritanya, sedangkan Azuki belum",
+          "Penonton mengira Ruka punya pacar, sedangkan Azuki tidak",
+          "Penonton sudah tahu isi hati Ruka, sedangkan Azuki belum",
+          "Penonton belum tahu asal kunci itu, sedangkan Azuki sudah"
+        ],
+        "answer_index": 2,
+        "explanation": "Versi Ruka membuka perasaannya kepada penonton, sementara Azuki harus mencari tahu sendiri. Selisih pengetahuan ini muncul karena satu cerita dibagi ke dua lagu. Akhir ceritanya sendiri belum diperlihatkan kepada siapa pun.",
+        "evidence_quote": "Dari lagu Ruka, kita sudah tahu bahwa perasaannya berbalas.",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

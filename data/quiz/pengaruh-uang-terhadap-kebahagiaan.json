@@ -1,0 +1,1457 @@
+{
+  "book": "pengaruh-uang-terhadap-kebahagiaan",
+  "chapters": {
+    "content/01_uang-dan-pertanyaan-tua-tentang-kebahagiaan.html": [
+      {
+        "question": "Gaji seseorang naik dari 5 juta ke 7 juta, persis seperti yang lama ia impikan. Beberapa bulan kemudian ia ditanya kapan akan merasa cukup, dan ia menjawab, \"Sedikit lagi.\" Apa yang terjadi padanya?",
+        "options": [
+          "Target gajinya terlalu tinggi sejak awal",
+          "Patokan cukupnya ikut bergeser naik",
+          "Kenaikan gajinya kalah oleh kenaikan harga",
+          "Rasa puasnya baru datang lama setelah target lewat"
+        ],
+        "answer_index": 1,
+        "explanation": "Angka impiannya sudah tercapai, jadi targetnya sendiri tidak mustahil. Garis finisnya yang mundur saat ia hampir sampai, sehingga rasa cukup terus berada di depan.",
+        "evidence_quote": "garis finis yang ia kejar selalu mundur beberapa langkah tepat saat ia merasa sudah hampir sampai",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang ibu susah tidur karena menghitung sisa uang belanja di tanggal dua puluh. Jawaban populer mana yang digoyahkan oleh kasus ini, dan apa alasannya?",
+        "options": [
+          "\"Uang tidak bisa membeli kebahagiaan\", sebab kesejahteraannya jelas terkait uang",
+          "\"Satu miliar pasti bikin bahagia\", sebab kebutuhannya jauh di bawah angka itu",
+          "\"Satu miliar pasti bikin bahagia\", sebab ia sudah terbiasa hidup dengan uang terbatas",
+          "\"Uang tidak bisa membeli kebahagiaan\", sebab ia pasti bahagia begitu menjadi kaya"
+        ],
+        "answer_index": 0,
+        "explanation": "Bagi orang yang benar-benar kekurangan, uang berhubungan dengan kesejahteraan, bahkan dengan tidur nyenyak. Kasus ini tidak membuktikan bahwa kekayaan pasti membuat bahagia, karena klaim itu punya masalahnya sendiri.",
+        "evidence_quote": "Bagi mereka, uang jelas berhubungan dengan kesejahteraan, bahkan dengan tidur yang nyenyak di malam hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Uang tidak bisa membeli kebahagiaan\" dan \"kasih saya satu miliar, dalam seminggu saya bahagia\" terdengar berlawanan. Kelemahan apa yang dimiliki keduanya?",
+        "options": [
+          "Melebihkan pengaruh uang pada kebahagiaan",
+          "Mengabaikan pengalaman orang yang kekurangan",
+          "Bersandar pada riset yang hasilnya saling bentrok",
+          "Menyederhanakan hubungan yang sebenarnya berliku"
+        ],
+        "answer_index": 3,
+        "explanation": "Kedua kutub terlalu rapi untuk pertanyaan yang berantakan. Hanya kutub kedua yang melebihkan pengaruh uang, dan kutub pertamalah yang luput melihat orang yang benar-benar kekurangan.",
+        "evidence_quote": "dua kutub ini sama-sama terlalu rapi untuk pertanyaan yang sebenarnya berantakan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penghasilan seseorang naik bertahap dari 5 juta sampai 50 juta, dengan tambahan 5 juta di setiap tahap. Apa yang diperkirakan terjadi pada tambahan kebahagiaannya?",
+        "options": [
+          "Membesar karena uangnya menumpuk",
+          "Sama besar di setiap tahap",
+          "Mengecil dari tahap ke tahap",
+          "Naik di tahap awal, lalu berbalik turun"
+        ],
+        "answer_index": 2,
+        "explanation": "Tambahan rupiahnya sama, tetapi efeknya makin kecil saat penghasilan makin tinggi. Efek yang mengecil berbeda dari efek yang berbalik arah.",
+        "evidence_quote": "Semakin tinggi angkanya, semakin kecil efek tambahannya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang membeli motor yang sama. Orang pertama merasa motornya biasa saja setelah empat bulan dipakai. Orang kedua merasa motornya biasa saja setelah saudaranya membeli motor yang lebih mahal. Apa yang bekerja pada masing-masing?",
+        "options": [
+          "Pertama relativitas, kedua adaptasi",
+          "Pertama plateau, kedua relativitas",
+          "Pertama adaptasi, kedua plateau",
+          "Pertama adaptasi, kedua relativitas"
+        ],
+        "answer_index": 3,
+        "explanation": "Pada orang pertama rasa senang memudar seiring waktu tanpa pemicu dari luar, dan itu adaptasi hedonis. Pada orang kedua pemicunya milik orang lain, sehingga perbandingan sosial yang mengubah batas rasa cukupnya.",
+        "evidence_quote": "Mobil baru terasa menyenangkan di bulan pertama, lalu diam-diam berubah menjadi alat transportasi biasa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah studi tahun 2008 menunjukkan bahwa orang yang membelanjakan uang untuk orang lain melaporkan kebahagiaan lebih tinggi daripada yang membelanjakannya semata untuk diri sendiri. Bila digabung dengan bukti lain tentang penghasilan, apa artinya bagi hubungan uang dan kebahagiaan?",
+        "options": [
+          "Tujuan belanja baru berperan setelah penghasilan melewati batas tertentu",
+          "Tujuan belanja berperan, sehingga besar penghasilan tidak lagi penting",
+          "Besar penghasilan dan tujuan belanja sama-sama berperan",
+          "Besar penghasilan berperan lewat banyaknya belanja untuk diri sendiri"
+        ],
+        "answer_index": 2,
+        "explanation": "Temuan ini menambah satu lapisan, yaitu ke mana uang pergi. Lapisan itu berdiri di samping besarnya uang yang masuk dan tidak menghapus perannya. Batas penghasilan tertentu tidak disebut dalam temuan ini.",
+        "evidence_quote": "Jadi ke mana uang itu pergi ikut menentukan, sama seperti berapa yang masuk.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama puluhan tahun debat tentang uang dan kebahagiaan berputar di tempat. Apa sumber kesulitannya?",
+        "options": [
+          "Salah satu hal yang dibandingkan tidak punya ukuran yang presisi",
+          "Data penghasilan terlalu rahasia untuk dikumpulkan dalam jumlah besar",
+          "Peneliti menganggap pertanyaan ini terlalu pribadi untuk diteliti",
+          "Nilai uang terus berubah sehingga penghasilan sulit dibandingkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Penghasilan tercetak rapi di slip gaji, sedangkan kebahagiaan tidak punya slip. Ketidaksamaan itu membuat orang saling membalas dengan pengalaman pribadi tanpa ada wasit.",
+        "evidence_quote": "\"Seberapa bahagia kamu?\" tidak punya slip.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di warung kopi, dua orang saling membalas dengan cerita pribadi tentang uang dan bahagia. Apa yang berubah bila pertanyaan mereka dibawa ke ranah ilmu?",
+        "options": [
+          "Jawabannya mengikuti pengalaman yang paling sering diceritakan",
+          "Jawabannya menjadi tetap setelah datanya cukup banyak",
+          "Jawabannya ditentukan lewat kesepakatan para peneliti",
+          "Jawabannya bisa dikoreksi oleh pengukuran berikutnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Alat ukur membuat pertanyaan ini bisa dijawab, dikoreksi, lalu dijawab ulang dengan lebih baik. Data yang banyak memperkuat jawaban, tetapi tidak menutup pintu untuk perbaikan.",
+        "evidence_quote": "ia menjadi pertanyaan yang bisa dijawab, dikoreksi, lalu dijawab ulang dengan lebih baik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pembaca sedang menimbang tawaran kerja bergaji lebih tinggi dengan jam kerja lebih panjang. Apa yang bisa ia peroleh dari peta bukti ilmiah tentang uang dan kebahagiaan?",
+        "options": [
+          "Anjuran menolak, sebab rasa senang atas gaji baru akan memudar",
+          "Bahan untuk menimbang, tanpa pilihan yang sudah ditentukan",
+          "Ramalan tentang seberapa bahagia ia nanti dengan gaji barunya",
+          "Anjuran menerima, sebab uang terbukti berhubungan dengan kesejahteraan"
+        ],
+        "answer_index": 1,
+        "explanation": "Hubungan uang dengan kesejahteraan dan rasa senang yang memudar sama-sama ada di peta itu. Keduanya menjadi pijakan fakta, sedangkan posisi uang dalam hidupmu tetap kamu yang menentukan.",
+        "evidence_quote": "menyodorkan **peta bukti ilmiah** dari ekonomi dan psikologi, lalu menyerahkan keputusannya kepadamu",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua riset tentang uang dan kebahagiaan memberi hasil yang bertolak belakang. Bagaimana sebuah peta bukti ilmiah sebaiknya memperlakukannya?",
+        "options": [
+          "Memuat keduanya, termasuk bagian yang belum selaras",
+          "Menunda keduanya sampai para peneliti sepakat",
+          "Memuat riset terbaru sebagai pengganti riset yang lama",
+          "Memuat riset yang jumlah pesertanya lebih besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Bukti yang berbelit perlu diperlihatkan apa adanya, termasuk titik bentroknya. Memilih riset terbaru atau riset terbesar terdengar rapi, tetapi menyembunyikan pertentangan itu dari pembaca.",
+        "evidence_quote": "Kalau buktinya berbelit dan saling bertentangan, kamu akan dibawa melihat pertentangannya",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_bagaimana-ilmu-mengukur-kebahagiaan.html": [
+      {
+        "question": "Seorang pengusaha berpenghasilan besar, sehat, dan dikagumi tetangganya memberi nilai 4 dari 10 untuk hidupnya. Dalam riset subjective well-being, data mana yang dipakai sebagai kepuasan hidupnya?",
+        "options": [
+          "Nilai 4 yang ia berikan sendiri",
+          "Rata-rata nilai 4 dan penilaian orang terdekatnya",
+          "Nilai 4 setelah disesuaikan dengan kondisi kesehatannya",
+          "Penghasilannya dibanding penghasilan warga lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Kata \"subjektif\" berarti sumber kebenarannya adalah penilaian orang itu sendiri. Kesehatan, gaji, dan pandangan tetangga tidak menjadi patokan untuk mengoreksi nilainya.",
+        "evidence_quote": "sumber kebenarannya adalah penilaian orang itu sendiri",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang perawat menilai hidupnya 8 dari 10. Catatan perasaannya selama dua minggu penuh rasa cemas dan lelah. Kesimpulan mana yang paling sesuai dengan kedua data itu?",
+        "options": [
+          "Ia menilai hidupnya terlalu tinggi, sebab catatan hariannya lebih rinci",
+          "Ia mencatat perasaannya terlalu muram, sebab nilai 8 mencakup seluruh hidup",
+          "Ia puas dengan hari-harinya, sementara hidupnya secara keseluruhan terasa berat",
+          "Ia puas dengan hidupnya secara keseluruhan, sementara hari-harinya terasa berat"
+        ],
+        "answer_index": 3,
+        "explanation": "Nilai 8 adalah penilaian reflektif atas hidup secara keseluruhan, sedangkan catatan dua minggu menangkap emosi harian. Dua hasil itu bisa berdampingan, jadi yang satu tidak dipakai untuk mengoreksi yang lain.",
+        "evidence_quote": "Dua fakta itu hidup berdampingan tanpa saling meniadakan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti ingin mengukur komponen afektif dari kesejahteraan sekelompok mahasiswa. Informasi apa yang paling ia perlukan?",
+        "options": [
+          "Seberapa kuat momen paling bahagia yang pernah mereka alami",
+          "Seberapa sering mereka merasa senang atau cemas dalam hari biasa",
+          "Seberapa puas mereka dengan jalan hidupnya sampai sekarang",
+          "Seberapa cepat mereka pulih setelah mengalami kegagalan"
+        ],
+        "answer_index": 1,
+        "explanation": "Komponen afektif menimbang frekuensi emosi positif dan negatif dalam kehidupan sehari-hari. Kepuasan atas jalan hidup termasuk komponen kognitif.",
+        "evidence_quote": "Yang ditimbang di sini adalah frekuensinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah survei memuat dua pertanyaan: \"Apakah kamu banyak khawatir kemarin?\" dan \"Di anak tangga berapa hidupmu, dari 0 sampai 10?\" Sisi apa yang ditangkap masing-masing?",
+        "options": [
+          "Keduanya sisi kognitif karena dijawab dengan berpikir",
+          "Pertama sisi kognitif, kedua sisi afektif",
+          "Pertama sisi afektif, kedua sisi kognitif",
+          "Keduanya sisi afektif karena menyangkut perasaan"
+        ],
+        "answer_index": 2,
+        "explanation": "Pertanyaan tentang kemarin menangkap emosi harian. Tangga Cantril meminta kamu menimbang seluruh hidup lalu meringkasnya menjadi satu angka, dan itu kerja kognitif.",
+        "evidence_quote": "Pendekatan ini menangkap sisi afektif, karena hidup memang terjadi hari demi hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peneliti ingin tahu kapan saja pekerja gudang merasa murung selama jam kerja, dengan pengaruh ingatan sekecil mungkin. Alat mana yang paling cocok?",
+        "options": [
+          "Wawancara mingguan tentang suasana hati",
+          "Experience sampling lewat ponsel",
+          "Pertanyaan emosi kemarin setiap pagi",
+          "Tangga Cantril setiap akhir pekan"
+        ],
+        "answer_index": 1,
+        "explanation": "Experience sampling meminta orang mencatat perasaannya saat itu juga, ketika masih hangat. Pertanyaan emosi kemarin juga menyentuh sisi afektif, tetapi tetap bersandar pada ingatan.",
+        "evidence_quote": "Karena dicatat saat perasaan masih hangat, catatan ini jauh lebih tahan terhadap ketidakakuratan ingatan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam World Happiness Report 2025, Indonesia mendapat skor sekitar 5,6 dari skala 0 sampai 10. Apa yang digambarkan oleh angka itu?",
+        "options": [
+          "Penilaian hidup yang diberikan oleh sebagian besar warga",
+          "Penilaian para peneliti atas mutu hidup di Indonesia",
+          "Rata-rata penilaian hidup dari warga yang keadaannya beragam",
+          "Rata-rata suasana hati warga pada hari sebelum survei"
+        ],
+        "answer_index": 2,
+        "explanation": "Skor itu merangkum jawaban sampel yang mewakili jutaan orang, dan jawabannya berasal dari pertanyaan tangga tentang hidup. Banyak warga bisa menilai hidupnya jauh di atas atau di bawah 5,6, karena rata-rata tidak menunjukkan nilai orang per orang.",
+        "evidence_quote": "angka ini adalah rata-rata dari sampel yang mewakili jutaan orang dengan kondisi yang sangat beragam",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peringkat World Happiness Report 2025 menempatkan Finlandia di puncak. Pertanyaan mana yang belum bisa dijawab oleh skor itu saja?",
+        "options": [
+          "Apakah warganya rata-rata merasa dekat dengan hidup terbaik versinya",
+          "Apakah warganya rata-rata menilai hidupnya lebih tinggi dari warga Indonesia",
+          "Apakah warganya lebih jarang khawatir sehari-hari",
+          "Apakah warganya rata-rata menempatkan diri di separuh atas tangga"
+        ],
+        "answer_index": 2,
+        "explanation": "Skor itu berasal dari pertanyaan tangga, jadi isinya penilaian kognitif atas hidup. Seberapa sering orang tertawa atau khawatir butuh data lain, dan ceritanya bisa berbeda.",
+        "evidence_quote": "Ia belum memberi tahu seberapa sering warga sebuah negara tertawa atau khawatir.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah studi menemukan bahwa pemilik rumah menilai hidupnya lebih tinggi. Iklan perumahan lalu menulis, \"Terbukti ilmiah: hari-hari pemilik rumah lebih ceria.\" Di mana letak kekeliruannya?",
+        "options": [
+          "Bukti rata-rata satu negara dipakai untuk klaim perorangan",
+          "Bukti dari ingatan kemarin dipakai untuk klaim saat ini",
+          "Bukti perasaan harian dipakai untuk klaim penilaian hidup",
+          "Bukti penilaian hidup dipakai untuk klaim perasaan harian"
+        ],
+        "answer_index": 3,
+        "explanation": "Datanya bisa saja benar, tetapi klaimnya menjawab pertanyaan lain. Penilaian atas hidup bisa naik, sementara hari-hari di rumah itu tetap berisi cuci piring dan macet pulang kerja.",
+        "evidence_quote": "karena klaim itu membandingkan penilaian hidup secara keseluruhan dengan perasaan harian",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang membayangkan pindah ke rumah besar dan yakin hidupnya akan jauh lebih bahagia. Menurut konsep focusing illusion, apa yang luput dari perhatiannya?",
+        "options": [
+          "Rutinitas lama yang tetap mengisi harinya",
+          "Rasa bosan yang datang setelah terbiasa",
+          "Tetangga baru yang rumahnya lebih besar",
+          "Biaya perawatan yang ikut membesar"
+        ],
+        "answer_index": 0,
+        "explanation": "Perhatian terkunci pada hal yang akan berubah, seperti rumah yang lebih nyaman. Perjalanan ke kantor, antrean, dan malam biasa tetap menempati porsi jam terbanyak, tetapi tidak masuk ke bayangan.",
+        "evidence_quote": "Padahal hidup juga tersusun dari rutinitas yang tak berubah walau rekeningmu membesar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ditawari pekerjaan bergaji lebih tinggi dan ingin memperkirakan pengaruhnya pada kebahagiaanmu. Cara mana yang paling langsung melawan focusing illusion?",
+        "options": [
+          "Membayangkan hari pertama menerima gaji baru itu dan kabar baiknya untuk keluarga",
+          "Membayangkan satu hari kerja biasa di sana dari pagi sampai malam",
+          "Menghitung berapa persen gajimu naik dibanding yang sekarang",
+          "Menanyai teman yang baru seminggu naik jabatan seberapa senang ia sekarang"
+        ],
+        "answer_index": 1,
+        "explanation": "Focusing illusion muncul karena sorotan jatuh pada hal yang berubah. Membayangkan hari biasa memasukkan kembali perjalanan, jam kerja, dan antrean. Hari pertama gajian dan minggu pertama jabatan baru masih berada di bawah sorotan yang sama.",
+        "evidence_quote": "Karena hal yang berubah itulah yang di tengah sorotan, manfaat uang terasa lebih besar daripada yang nanti benar-benar dirasakan.",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/03_uang-dan-kesejahteraan-berjalan-beriringan.html": [
+      {
+        "question": "Killingsworth mengumpulkan sekitar 1,7 juta laporan perasaan secara real-time dari orang dewasa di Amerika Serikat. Pola apa yang muncul antara pendapatan dan perasaan sehari-hari?",
+        "options": [
+          "Perasaan makin baik, termasuk setelah melewati 75.000 dolar per tahun",
+          "Perasaan makin baik, tetapi hanya di kelompok berpendapatan rendah",
+          "Perasaan makin baik, lalu mendatar di sekitar 75.000 dolar per tahun",
+          "Perasaan tetap sama, hanya penilaian hidup yang makin tinggi"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam data ini kurvanya terus naik melewati 75.000 dolar tanpa plafon yang terlihat. Angka yang lama dikutip sebagai batas kebahagiaan tidak tampak di sini.",
+        "evidence_quote": "Kurvanya naik terus, bahkan jauh di atas 75.000 dolar per tahun, dan dalam datanya tidak terlihat plafon.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Review Diener dan Biswas-Diener (2002) melihat hubungan uang dan kesejahteraan di dua tingkat. Apa yang mereka temukan?",
+        "options": [
+          "Korelasinya negatif di dalam negara, dan antarnegara hampir tidak berbeda",
+          "Korelasinya positif di dalam negara, dan antarnegara jurangnya lebar",
+          "Korelasinya positif di dalam negara, dan antarnegara hampir tidak berbeda",
+          "Korelasinya tidak ada di dalam negara, dan antarnegara jurangnya lebar"
+        ],
+        "answer_index": 1,
+        "explanation": "Pola positif muncul saat membandingkan warga di satu negara, dan jurang kesejahteraan antara negara kaya dan miskin juga lebar. Kedua tingkat itu perlu diperiksa terpisah karena yang dibandingkan berbeda.",
+        "evidence_quote": "Di tingkat antarnegara, ada jurang kesejahteraan yang lebar antara negara kaya dan negara miskin.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Temanmu berkata, \"Aku kenal buruh yang ceria dan pengusaha yang murung. Berarti orang kaya dan orang miskin sama bahagianya.\" Bagaimana data menanggapi kesimpulan itu?",
+        "options": [
+          "Tepat di dalam satu negara, sebab jurangnya hanya muncul antarnegara",
+          "Tepat untuk lapisan atas, sebab efek uang berhenti setelah hidup layak",
+          "Keliru, sebab orang yang lebih kaya lebih bahagia di setiap perbandingan",
+          "Keliru, sebab secara umum kesejahteraan naik bersama dengan pendapatan"
+        ],
+        "answer_index": 3,
+        "explanation": "Data berbicara tentang kecenderungan umum, dan di dalam satu negara pun arahnya positif. Kecenderungan itu tidak menjanjikan apa pun tentang dua orang tertentu, jadi contoh temanmu bisa ada tanpa mengubah polanya.",
+        "evidence_quote": "data tidak mendukungnya sebagai aturan umum",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Gaji seorang kasir naik dari 4 juta menjadi 5 juta. Gaji seorang manajer naik dari 20 juta menjadi 25 juta. Menurut pola logaritmik, bagaimana lompatan kesejahteraan keduanya?",
+        "options": [
+          "Lebih kecil pada kasir, karena gaji akhirnya hanya 5 juta",
+          "Lebih besar pada kasir, karena gaji awalnya lebih rendah",
+          "Lebih besar pada manajer, karena tambahannya 5 juta",
+          "Mirip, karena keduanya naik 25%"
+        ],
+        "answer_index": 3,
+        "explanation": "Lompatan ditentukan oleh rasio kenaikan terhadap pendapatan awal: 1 dari 4 dan 5 dari 20 sama-sama 25%. Gaji awal yang rendah membuat efek lebih besar bila tambahan rupiahnya sama, sedangkan di sini tambahannya berbeda.",
+        "evidence_quote": "besar lompatan kesejahteraan ditentukan oleh rasio kenaikan terhadap pendapatan awal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kesejahteraan mengikuti K = a + b ln(P). Saat pendapatan naik dari 3 juta ke 6 juta, K bertambah 1 poin. Berapa tambahan K bila pendapatan naik dari 3 juta ke 24 juta?",
+        "options": [
+          "7 poin",
+          "4 poin",
+          "3 poin",
+          "8 poin"
+        ],
+        "answer_index": 2,
+        "explanation": "Dari 3 ke 24 ada tiga kali penggandaan: 6, 12, lalu 24. Setiap kelipatan yang sama memberi tambahan yang sama, jadi totalnya 3 poin. Jawaban 7 muncul bila kamu membagi selisih 21 juta dengan 3 juta, seolah garisnya lurus.",
+        "evidence_quote": "yang dihitung adalah kelipatan pendapatan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam persamaan K = a + b ln(P), nilai b positif. Seandainya b bernilai nol, seperti apa hubungan pendapatan (P) dan kesejahteraan (K)?",
+        "options": [
+          "K bernilai nol di semua tingkat pendapatan",
+          "K naik sebanding dengan tambahan rupiah",
+          "K turun setiap kali pendapatan naik",
+          "K sama di semua tingkat pendapatan"
+        ],
+        "answer_index": 3,
+        "explanation": "Bila b nol, bagian b ln(P) hilang dan yang tersisa hanya a, titik tolaknya. Garisnya mendatar. K baru turun saat pendapatan naik bila b bernilai negatif.",
+        "evidence_quote": "Huruf b bernilai positif, tanda garisnya selalu menanjak",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Satu temuan menyebut efek uang paling kuat di lapisan berpendapatan rendah. Temuan lain menyebut tambahan uang masih berefek pada orang yang sudah kaya. Bentuk kurva mana yang cocok dengan keduanya?",
+        "options": [
+          "Curam di awal, lalu mendatar di pendapatan tinggi",
+          "Landai di awal, lalu makin curam di pendapatan tinggi",
+          "Curam di awal, lalu melandai di pendapatan tinggi sambil tetap naik",
+          "Lurus naik dengan kemiringan yang sama sepanjang garis"
+        ],
+        "answer_index": 2,
+        "explanation": "Bagian awal yang curam menggambarkan efek kuat di pendapatan rendah. Bagian landai yang masih naik cocok dengan efek yang tersisa pada orang kaya, sedangkan kurva yang mendatar berarti uang berhenti berefek.",
+        "evidence_quote": "langkah kenaikan makin kecil di level pendapatan tinggi, tapi tidak pernah benar-benar berhenti",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temuan mana yang akan membantah pola logaritmik antara pendapatan dan kesejahteraan?",
+        "options": [
+          "Kenaikan 20% berefek di pendapatan rendah, tetapi nol di pendapatan tinggi",
+          "Kenaikan 1 juta berefek makin kecil saat pendapatan naik, tetapi masih positif",
+          "Kenaikan 1 juta berefek besar di pendapatan rendah dan kecil di pendapatan tinggi",
+          "Kenaikan 20% berefek hampir sama di pendapatan rendah dan di pendapatan tinggi"
+        ],
+        "answer_index": 0,
+        "explanation": "Pola logaritmik meramalkan bahwa persentase kenaikan yang sama memberi lompatan yang kira-kira mirip di level mana pun. Efek per rupiah yang mengecil justru sesuai dengan pola itu.",
+        "evidence_quote": "memberi lompatan kesejahteraan yang kira-kira mirip di level pendapatan mana pun",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah keluarga berpendapatan rendah menerima tambahan uang bulanan dan merasa jauh lebih lega. Apa penjelasan utama besarnya efek itu?",
+        "options": [
+          "Uang itu menghapus masalah yang selama ini menyita pikiran",
+          "Uang itu menaikkan posisi mereka dibanding para tetangga",
+          "Uang itu datang tanpa disangka sehingga terasa istimewa",
+          "Uang itu memberi barang baru yang rasanya masih segar"
+        ],
+        "answer_index": 0,
+        "explanation": "Di pendapatan rendah, uang bekerja sebagai pembebas: sewa terbayar, anak sekolah dengan tenang, dan sakit tidak otomatis berarti utang baru. Kelegaan itu berasal dari hilangnya masalah yang nyata.",
+        "evidence_quote": "Uang menghapus masalah yang nyata dan menyita pikiran, dan itulah kenapa efeknya terasa besar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bagi orang berpendapatan tinggi, peran apa yang masih dijalankan oleh tambahan uang?",
+        "options": [
+          "Menaikkan penilaian atas hidup, sedangkan perasaan sehari-harinya tetap",
+          "Memberi kelonggaran, seperti kendali atas waktu dan cadangan saat sulit",
+          "Menghapus masalah pokok, seperti ketika pendapatannya masih rendah",
+          "Memberi efek yang sama besar, asalkan tambahan rupiahnya sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Efek per rupiahnya kecil, tetapi tidak nol, dan bentuknya berupa gesekan hidup yang lebih halus. Menghapus masalah pokok adalah peran uang di pendapatan rendah. Laporan perasaan lewat ponsel juga masih naik bersama pendapatan, jadi efeknya tidak terbatas pada penilaian hidup.",
+        "evidence_quote": "Uang tetap membeli lebih banyak pilihan, kendali atas waktu, dan bantalan saat keadaan buruk datang.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_kontroversi-plateau-75-ribu-dolar.html": [
+      {
+        "question": "Dua warga Amerika berpendapatan 80.000 dan 200.000 dolar per tahun. Berdasarkan temuan Kahneman dan Deaton (2010), perbedaan apa yang diperkirakan muncul secara rata-rata?",
+        "options": [
+          "Penilaian hidup mirip, perasaan harian berbeda",
+          "Penilaian hidup berbeda, perasaan harian mirip",
+          "Penilaian hidup dan perasaan harian sama-sama mirip",
+          "Penilaian hidup dan perasaan harian sama-sama berbeda"
+        ],
+        "answer_index": 1,
+        "explanation": "Keduanya sudah melewati 75.000 dolar, titik tempat perasaan harian berhenti membaik dalam studi itu. Penilaian hidup lewat tangga Cantril tidak punya titik jenuh, jadi masih terpisah oleh pendapatan.",
+        "evidence_quote": "terus naik mengikuti pendapatan tanpa titik jenuh",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Studi 2010 diibaratkan potret memori, sedangkan studi 2021 diibaratkan film yang sedang berjalan. Apa dasar perumpamaan itu?",
+        "options": [
+          "Yang satu mendata orang sekali, yang lain mendata orang seumur hidup",
+          "Yang satu bertanya tentang kemarin, yang lain tentang saat ini",
+          "Yang satu mengukur seluruh hidup, yang lain mengukur satu hari",
+          "Yang satu memakai data zaman dulu, yang lain memakai data masa kini"
+        ],
+        "answer_index": 1,
+        "explanation": "Survei 2010 meminta orang mengingat perasaannya kemarin. Studi 2021 mengirim pertanyaan lewat aplikasi secara acak di tengah hari, sehingga perasaan terekam saat itu juga.",
+        "evidence_quote": "mengirim pertanyaan secara acak di tengah hari dan menanyakan perasaanmu saat ini juga",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Walau kesimpulannya bertabrakan, studi 2010 dan studi 2021 sejalan dalam satu hal tentang perasaan harian. Hal apa itu?",
+        "options": [
+          "Perasaan membaik bersama pendapatan di bawah 75.000 dolar",
+          "Perasaan lebih ditentukan oleh hal lain daripada pendapatan",
+          "Perasaan mendatar setelah pendapatan melewati 75.000 dolar",
+          "Perasaan membaik dengan laju tetap di semua tingkat pendapatan"
+        ],
+        "answer_index": 0,
+        "explanation": "Studi 2010 melihat perbaikan berhenti di sekitar 75.000 dolar, sedangkan studi 2021 melihatnya berlanjut. Pertentangannya terletak di atas angka itu, sementara di bawahnya keduanya melihat kenaikan.",
+        "evidence_quote": "Kesejahteraan yang dialami orang terus naik seiring pendapatan, melewati 75.000 dolar, tanpa tanda-tanda plateau.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua tim peneliti berselisih tentang manfaat pekerjaan rumah bagi siswa. Cara kerja mana yang termasuk kolaborasi adversarial?",
+        "options": [
+          "Kedua tim merancang satu analisis atas data keduanya, didampingi pihak netral",
+          "Kedua tim bertukar data, lalu masing-masing menerbitkan analisisnya sendiri",
+          "Pihak netral memeriksa data kedua tim, lalu menetapkan tim yang klaimnya lebih kuat",
+          "Pihak netral menggabungkan hasil kedua tim, lalu melaporkan rata-ratanya"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam kolaborasi adversarial, pihak yang berseberangan membuka data dan merancang analisis bersama. Penengah mengawasi prosesnya. Tujuannya menjelaskan klaim keduanya sekaligus, jadi menunjuk pemenang atau mengambil rata-rata belum mencapainya.",
+        "evidence_quote": "dua kubu yang berseberangan membuka seluruh datanya, merancang analisis bersama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pendapatan dua orang naik dari 110.000 menjadi 150.000 dolar per tahun. Orang pertama termasuk mayoritas, orang kedua termasuk kelompok yang paling tidak bahagia. Menurut pola temuan 2023, apa yang terjadi pada perasaan mereka?",
+        "options": [
+          "Orang pertama membaik, orang kedua praktis tetap",
+          "Keduanya praktis tetap karena sudah lewat 75.000 dolar",
+          "Keduanya membaik, hanya orang kedua lebih lambat",
+          "Orang pertama praktis tetap, orang kedua membaik"
+        ],
+        "answer_index": 0,
+        "explanation": "Bagi mayoritas, perasaan bahagia terus naik juga di atas 100.000 dolar. Bagi kelompok yang paling tidak bahagia, kurvanya melandai di sekitar 100.000 dolar dan uang tambahan praktis tidak lagi mengubah perasaan.",
+        "evidence_quote": "Setelah titik itu, uang tambahan praktis tidak lagi mengubah perasaan mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah judul berita berbunyi, \"Riset 2023 membuktikan plateau 75.000 dolar.\" Koreksi mana yang paling tepat?",
+        "options": [
+          "Plateau ternyata tidak tampak pada kelompok pendapatan mana pun",
+          "Plateau tampak pada sebagian kecil orang, tepat di sekitar angka itu",
+          "Plateau tampak pada sebagian kecil orang, di angka yang lebih tinggi",
+          "Plateau tampak pada orang secara umum, di angka yang lebih tinggi"
+        ],
+        "answer_index": 2,
+        "explanation": "Riset 2023 menemukan plateau yang nyata, tetapi terbatas pada sekitar 15 sampai 20 persen partisipan. Letaknya pun di sekitar 100.000 dolar, sehingga judul itu keliru pada kelompok dan pada angkanya.",
+        "evidence_quote": "garis datarnya berada di angka yang lebih tinggi daripada 75.000 dolar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Secara rata-rata, perasaan orang dalam data Killingsworth naik terus bersama pendapatan. Mengapa data itu tetap perlu dipecah per kelompok?",
+        "options": [
+          "Setiap kelompok menjawab pertanyaan dengan alat yang berbeda",
+          "Kelompok kecil perlu dikeluarkan agar pola umumnya tampak jelas",
+          "Satu rata-rata bisa menutupi kelompok yang polanya berbeda",
+          "Rata-rata menjadi kurang akurat bila pesertanya sangat banyak"
+        ],
+        "answer_index": 2,
+        "explanation": "Rata-rata itu memayungi dua kurva: satu yang terus naik dan satu yang melandai. Kelompok kecil perlu dilihat tersendiri, sebab membuangnya akan menghilangkan temuan itu.",
+        "evidence_quote": "Rata-rata keseluruhan selama ini memayungi dua kurva",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah analisis bersama tahun 2023, tafsiran awal Kahneman perlu dikoreksi sebagian. Bagian mana yang dikoreksi?",
+        "options": [
+          "Ada orang yang perasaannya tidak lagi membaik walau pendapatannya naik",
+          "Penilaian hidup dan perasaan harian merupakan dua hal yang berbeda",
+          "Penilaian hidup orang pada umumnya terus naik bersama pendapatan",
+          "Perasaan harian orang pada umumnya berhenti membaik di 75.000 dolar"
+        ],
+        "answer_index": 3,
+        "explanation": "Hasil 2023 menunjukkan bahwa bagi mayoritas perasaan masih membaik di atas 75.000 dolar. Plateau tetap ada pada kelompok yang paling tidak bahagia, jadi gagasan tentang titik jenuh tidak sepenuhnya gugur.",
+        "evidence_quote": "hasilnya menunjukkan tafsiran awal Kahneman perlu dikoreksi sebagian",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang karyawan bergaji lumayan mengutip, \"Di atas angka tertentu, gaji tidak menambah kebahagiaan.\" Apa yang lebih sesuai dengan keseluruhan bukti untuk kebanyakan orang?",
+        "options": [
+          "Tambahan gaji hanya menaikkan penilaian hidup, tanpa efek pada perasaan",
+          "Tambahan gaji berhenti berarti, tetapi baru di sekitar 100.000 dolar",
+          "Tambahan gaji masih berarti, dengan manfaat yang sama besar",
+          "Tambahan gaji masih berarti, dengan manfaat yang mengecil"
+        ],
+        "answer_index": 3,
+        "explanation": "Untuk kebanyakan orang, kesejahteraan yang dirasakan masih membaik bersama penghasilan, walau makin sedikit di tiap kenaikan. Titik di sekitar 100.000 dolar hanya terlihat pada kelompok yang paling tidak bahagia.",
+        "evidence_quote": "penghasilan tambahan tetap memperbaiki kesejahteraan yang dirasakan, walau manfaatnya makin kecil di tiap kenaikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penghasilan seseorang sudah tidak kecil, tetapi hidupnya tetap terasa berat. Langkah berpikir mana yang sejalan dengan temuan tentang uang dan kelompok yang tidak bahagia?",
+        "options": [
+          "Mengesampingkan urusan uang, sebab penghasilannya sudah tidak kecil",
+          "Mengejar penghasilan yang setara dengan orang yang tampak lebih bahagia",
+          "Menunggu penghasilannya naik lagi, lalu memeriksa bagian hidup yang lain",
+          "Memilah beban yang berakar pada uang dan beban yang akarnya lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Sebagian beban bisa diringankan oleh keuangan yang lebih baik, dan itu wajar diperjuangkan. Sebagian lain mungkin berakar di relasi, kesehatan, atau makna, tempat uang hanya bisa membantu. Bila rasa berat itu menetap, bicarakan dengan tenaga profesional.",
+        "evidence_quote": "Tapi mungkin pula akarnya ada di relasi, kesehatan, atau makna",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_paradoks-easterlin-negara-kaya-belum-tentu-bahagia.html": [
+      {
+        "question": "Pasangan pola mana yang bersama-sama membentuk paradoks Easterlin?",
+        "options": [
+          "Orang kaya lebih bahagia, tetapi selisihnya hilang saat bangsa makin kaya",
+          "Orang kaya lebih bahagia, tetapi rata-rata bangsa nyaris diam saat makin kaya",
+          "Orang kaya sama bahagianya, tetapi rata-rata bangsa naik saat makin kaya",
+          "Orang kaya lebih bahagia, tetapi hanya di bangsa yang ekonominya diam"
+        ],
+        "answer_index": 1,
+        "explanation": "Pada satu waktu, pendapatan lebih tinggi berjalan bersama rasa puas yang lebih tinggi, dan pola itu konsisten di hampir semua data Easterlin. Yang nyaris diam adalah rata-rata kebahagiaan sepanjang waktu, walau pendapatan nasional naik.",
+        "evidence_quote": "pendapatan nasional naik, kebahagiaan rata-rata nyaris diam di tempat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang membaca bahwa warga kaya lebih bahagia daripada warga miskin di negaranya. Ia menyimpulkan, \"Berarti kalau negara ini makin kaya, rata-rata warganya makin bahagia.\" Di mana loncatan logikanya?",
+        "options": [
+          "Pola perasaan harian dipakai untuk menarik kesimpulan tentang kepuasan hidup",
+          "Pola sepanjang waktu dipakai untuk membandingkan orang pada satu waktu",
+          "Pola dari satu negara dipakai untuk meramalkan keadaan di negara lain",
+          "Pola antarorang pada satu waktu dipakai untuk perubahan sepanjang waktu"
+        ],
+        "answer_index": 3,
+        "explanation": "Perbandingan antarwarga dan perubahan rata-rata dari tahun ke tahun adalah dua pertanyaan berbeda. Data Easterlin menunjukkan bahwa yang pertama bisa berlaku tanpa menjamin yang kedua.",
+        "evidence_quote": "Di dalam satu negara, pada satu waktu, orang kaya memang lebih bahagia daripada orang miskin.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di stadion, satu penonton berdiri dan melihat lebih jelas. Lalu semua penonton ikut berdiri. Apa padanan keadaan akhirnya dalam ekonomi?",
+        "options": [
+          "Pendapatan semua orang naik, harga barang ikut naik",
+          "Pendapatan sebagian orang naik, yang lain tertinggal",
+          "Pendapatan semua orang naik, posisi relatif mereka tetap",
+          "Pendapatan semua orang naik, jurang di antara mereka melebar"
+        ],
+        "answer_index": 2,
+        "explanation": "Saat semua berdiri, keunggulan orang pertama hilang karena posisi relatif kembali seperti semula. Perumpamaan ini menyoroti posisi antarorang, sedangkan harga barang tidak ikut dibahas.",
+        "evidence_quote": "Tapi begitu semua orang ikut berdiri, posisi relatif mereka kembali seperti semula.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dulu sebuah keluarga menganggap pendingin ruangan barang mewah. Setelah penghasilannya naik, pendingin ruangan terasa wajib dan mereka mulai mengincar rumah dua lantai. Mesin apa yang terlihat, dan bagaimana cara kerjanya?",
+        "options": [
+          "Kenaikan aspirasi, standar pribadi ikut terangkat",
+          "Kenaikan aspirasi, posisi di antara tetangga membaik",
+          "Perbandingan sosial, posisi di antara tetangga menurun",
+          "Perbandingan sosial, standar pribadi ikut terangkat"
+        ],
+        "answer_index": 0,
+        "explanation": "Kemewahan lama berubah menjadi kebutuhan biasa dan target baru langsung muncul. Itu gerak standar pribadi, sedangkan perbandingan sosial bekerja lewat posisi terhadap orang lain.",
+        "evidence_quote": "Standar pribadi ikut terangkat mengikuti pendapatan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Bila hanya mesin perbandingan sosial yang bekerja, kenaikan gaji mana yang paling menambah rasa puas?",
+        "options": [
+          "Gajimu naik 25%, gaji orang di sekitarmu naik 30%",
+          "Gajimu naik 20%, gaji orang di sekitarmu naik 20%",
+          "Gajimu naik 30%, gaji orang di sekitarmu naik 30%",
+          "Gajimu naik 10%, gaji orang di sekitarmu tetap"
+        ],
+        "answer_index": 3,
+        "explanation": "Perbandingan sosial menilai pendapatanmu terhadap orang di sekitar. Naik 10% sendirian mengangkat posisimu, naik 20% atau 30% bersama-sama membuatnya tetap, dan naik 25% saat orang lain naik 30% malah menurunkannya.",
+        "evidence_quote": "Ketika ekonomi tumbuh dan pendapatan semua orang naik bersamaan, posisi relatif setiap orang praktis tidak berubah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menurut penjelasan Easterlin, apa yang membuat orang kaya terlihat lebih bahagia ketika warga satu negara dibandingkan pada satu waktu?",
+        "options": [
+          "Pendapatannya sedang tumbuh paling cepat",
+          "Posisinya lebih tinggi dari sesama warga",
+          "Aspirasinya lebih dulu berhenti naik",
+          "Barang mewahnya belum terasa biasa"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang kaya unggul dalam posisi relatif saat dibandingkan dengan sesamanya. Aspirasi ikut terangkat bersama pendapatan dan barang mewah lama-lama terasa biasa, jadi keduanya justru menahan rasa puas.",
+        "evidence_quote": "orang kaya terlihat lebih bahagia karena posisi relatifnya lebih tinggi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Stevenson dan Wolfers (2008) memakai data dari lebih banyak negara dan rentang yang lebih panjang daripada Easterlin pada 1974. Apa yang mereka temukan?",
+        "options": [
+          "Pertumbuhan ekonomi berjalan searah dengan kesejahteraan rata-rata",
+          "Pertumbuhan ekonomi tidak punya hubungan yang bisa diukur dengan bahagia",
+          "Pertumbuhan ekonomi berlawanan arah dengan kesejahteraan rata-rata",
+          "Pertumbuhan ekonomi searah dengan kesejahteraan antarnegara saja"
+        ],
+        "answer_index": 0,
+        "explanation": "Mereka menemukan hubungan positif yang signifikan, baik antarnegara maupun sepanjang waktu. Bagian \"sepanjang waktu\" itulah yang menantang versi kuat paradoks Easterlin.",
+        "evidence_quote": "menemukan hubungan positif yang signifikan antara pertumbuhan ekonomi dan rata-rata kesejahteraan",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Bagaimana Easterlin dan para pendukungnya menanggapi hasil Stevenson dan Wolfers?",
+        "options": [
+          "Dalam data antarnegara, efek pertumbuhan berbalik arah",
+          "Dalam rentang pendek, efek pertumbuhan sulit dibuktikan",
+          "Dalam rentang panjang, efek pertumbuhan jauh lebih lemah",
+          "Dalam survei lama, kebahagiaan diukur dengan alat berbeda"
+        ],
+        "answer_index": 2,
+        "explanation": "Bantahan mereka bertumpu pada data beberapa dekade penuh. Mereka menilai efeknya lebih lemah dari perkiraan penantang, dan perdebatan ini belum tuntas.",
+        "evidence_quote": "dalam rentang panjang, efek pertumbuhan terhadap rata-rata kebahagiaan jauh lebih lemah dari perkiraan penantang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pembicara seminar berkata, \"Paradoks Easterlin membuktikan pertumbuhan ekonomi tidak memberi apa-apa bagi kebahagiaan warga.\" Bagaimana klaim itu dinilai setelah semua bukti dirangkai?",
+        "options": [
+          "Cukup tepat untuk rentang panjang, keliru untuk rentang pendek",
+          "Cukup tepat, manfaatnya habis dimakan perbandingan sosial",
+          "Terlalu kuat, data baru menunjukkan manfaatnya sebesar dugaan semula",
+          "Terlalu kuat, manfaatnya ada walau lebih kecil dari dugaan"
+        ],
+        "answer_index": 3,
+        "explanation": "Versi paling radikal tidak didukung data. Dalam rentang panjang pun pendukung Easterlin berbicara tentang efek yang lebih lemah. Yang bertahan adalah klaim hati-hati: pertumbuhan membeli lebih sedikit dari dugaan, dan perbandingan sosial memakan sebagian manfaatnya.",
+        "evidence_quote": "**pertumbuhan membeli lebih sedikit dari dugaan, dan sebagian manfaatnya dimakan oleh perbandingan sosial**",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang anak muda tinggal di rumah yang lebih layak dan lebih sering berlibur dibanding orang tuanya dulu, tetapi ia tetap merasa belum cukup. Bacaan mana yang sesuai dengan paradoks Easterlin?",
+        "options": [
+          "Kemajuannya nyata, rasa syukurnya yang berkurang",
+          "Kemajuannya nyata, penghasilannya belum sampai titik jenuh",
+          "Kemajuannya nyata, tolok ukurnya ikut berpindah",
+          "Kemajuannya semu, posisinya di antara sesama tetap"
+        ],
+        "answer_index": 2,
+        "explanation": "Hidupnya memang lebih makmur secara materi. Rasa cukup ikut bergerak bersama perbandingan dan aspirasi. Posisi yang tetap bisa menahan rasa puas, tetapi tidak membuat rumah dan liburannya menjadi palsu.",
+        "evidence_quote": "Kemakmurannya nyata, hanya tolok ukurnya yang ikut berpindah.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/06_uang-itu-relatif-tetangga-status-dan-perbandingan.html": [
+      {
+        "question": "Dua orang sama-sama bergaji 8 juta. Orang pertama tinggal di antara tetangga bergaji sekitar 8 juta, orang kedua di antara tetangga bergaji sekitar 20 juta. Apa yang diperkirakan oleh temuan Luttmer?",
+        "options": [
+          "Keduanya melaporkan kepuasan hidup yang setara",
+          "Orang kedua melaporkan kepuasan hidup lebih rendah",
+          "Orang kedua melaporkan kepuasan hidup lebih tinggi",
+          "Orang pertama melaporkan kepuasan hidup lebih rendah"
+        ],
+        "answer_index": 1,
+        "explanation": "Orang dengan tetangga yang lebih kaya cenderung melaporkan kepuasan hidup lebih rendah walau penghasilannya sama. Pendapatan absolut yang identik tidak menjamin laporan yang identik.",
+        "evidence_quote": "Orang yang tetangganya lebih kaya melaporkan kepuasan hidup yang lebih rendah",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Penghasilanmu naik 10%. Pada saat yang sama, penghasilan para tetanggamu juga naik 10%. Bila perkiraan Luttmer dipakai, kira-kira apa pengaruh gabungannya pada kesejahteraanmu?",
+        "options": [
+          "Naik penuh sebesar efek 10%",
+          "Turun sekitar dua kali efek 10%",
+          "Naik sekitar dua kali efek 10%",
+          "Hampir saling meniadakan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kenaikan tetangga sekitar 10% merugikan kira-kira sebesar penurunan penghasilanmu sendiri 10%. Kerugian itu bertemu dengan keuntungan dari kenaikanmu yang setara, sehingga sisanya kecil.",
+        "evidence_quote": "diperkirakan merugikan kesejahteraanmu kira-kira sebesar penurunan penghasilanmu sendiri dengan tingkat yang serupa",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang merasa bersalah karena terus membandingkan gajinya dengan gaji teman. Pemahaman mana yang paling tepat tentang kebiasaan itu?",
+        "options": [
+          "Bawaan otak, dan bisa dimatikan bila dilatih cukup lama",
+          "Bentukan media sosial, dan hilang bila akun pemicunya disembunyikan",
+          "Bawaan otak, dan pengaruhnya pada rasa cukup tidak bisa diubah",
+          "Bawaan otak, dan bahan yang masuk ke dalamnya bisa dikelola"
+        ],
+        "answer_index": 3,
+        "explanation": "Membandingkan diri adalah peralatan lama yang tidak bisa dimatikan, sehingga kemunculannya tidak membuktikan kamu gagal bersyukur. Yang bisa kamu atur adalah bahan perbandingannya. Menyembunyikan akun pemicu mengurangi bahan itu, sedangkan mesinnya tetap ada.",
+        "evidence_quote": "kamu masih bisa mengelola bahan yang masuk ke dalam mesin yang tidak bisa dimatikan itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dulu orang membandingkan diri dengan tetangga satu gang. Sekarang mereka membandingkan diri lewat aliran media sosial. Apa yang berubah?",
+        "options": [
+          "Pembandingnya lebih banyak, dan cara otak membandingkan ikut berganti",
+          "Pembandingnya lebih sejajar, dan jaraknya terasa lebih mudah dikejar",
+          "Pembandingnya lebih banyak, dan yang tampak sisi terbaiknya",
+          "Pembandingnya lebih banyak, dan hidup mereka terlihat lebih utuh"
+        ],
+        "answer_index": 2,
+        "explanation": "Cara membandingkannya masih sama. Yang berubah adalah jumlah pembanding dan isinya: liburan terbaik dan promosi jabatan tampil tanpa babak gagalnya, sedangkan di gang kecil hidup orang terlihat apa adanya.",
+        "evidence_quote": "aliran media sosial menampilkan versi paling mengilap dari ribuan hidup sekaligus",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengganti mobil yang masih bagus karena rekan-rekannya memakai merek yang lebih mahal. Nilai apa yang terutama ia beli?",
+        "options": [
+          "Nilai posisi, yang bergantung pada mobil orang lain",
+          "Nilai posisi, yang menetap begitu mobilnya terbeli",
+          "Nilai fungsi, yang bergantung pada mutu mobilnya",
+          "Nilai fungsi, yang naik seiring harga mobilnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Mobil lamanya masih berfungsi, jadi yang dikejar adalah letaknya di papan skor. Nilai posisi selalu relatif, sehingga bisa menyusut lagi saat orang di sekitarnya membeli yang lebih mahal.",
+        "evidence_quote": "Jebakannya ada pada sifat nilai posisi yang selalu relatif.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam tahun yang sama, semua keluarga di satu kompleks memperbesar rumahnya dengan tambahan ukuran dan biaya yang serupa. Apa hasilnya dari sisi posisi dan uang?",
+        "options": [
+          "Uang berkurang, posisi tiap keluarga turun",
+          "Uang berkurang, posisi tiap keluarga tetap",
+          "Uang bertambah, posisi tiap keluarga tetap",
+          "Uang berkurang, posisi tiap keluarga naik"
+        ],
+        "answer_index": 1,
+        "explanation": "Semua keluarga membelanjakan lebih banyak, tetapi jarak di antara mereka tidak berubah. Itulah rugi dua kali: dompet lebih tipis dan papan skor diam di tempat.",
+        "evidence_quote": "Semua membelanjakan lebih banyak, tapi tidak ada yang merasa lebih tinggi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam survei klasik dengan harga barang yang sama, sekitar separuh responden memilih berpenghasilan 50 juta saat orang lain 25 juta. Mereka melepas pilihan 100 juta saat orang lain 200 juta. Pertukaran apa yang mereka lakukan?",
+        "options": [
+          "Melepas daya beli demi posisi lebih tinggi",
+          "Melepas posisi demi penghasilan yang lebih pasti",
+          "Melepas posisi demi daya beli lebih tinggi",
+          "Melepas daya beli demi beban kerja lebih ringan"
+        ],
+        "answer_index": 0,
+        "explanation": "Dengan harga yang sama, 100 juta memberi daya beli dua kali lipat dari 50 juta. Mereka melepasnya agar berada di atas orang lain, jadi yang mereka beli adalah posisi.",
+        "evidence_quote": "Mereka sadar lebih miskin secara absolut, tapi lebih tinggi di papan skor",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang pertama bergaji 12 juta dan berada di peringkat 2 dari 10 dalam kelompok pembandingnya. Orang kedua bergaji 15 juta dan berada di peringkat 9 dari 10. Menurut pola data rumah tangga Inggris, siapa yang cenderung lebih puas?",
+        "options": [
+          "Orang pertama, karena peringkatnya lebih tinggi",
+          "Orang pertama, karena kebutuhannya lebih sedikit",
+          "Orang kedua, karena kelompoknya lebih makmur",
+          "Orang kedua, karena gajinya lebih besar"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam data itu, kepuasan hidup lebih erat dijelaskan oleh peringkat pendapatan di kelompok pembanding daripada oleh angka absolutnya. Ini kecenderungan, jadi orang tertentu bisa berbeda.",
+        "evidence_quote": "Kepuasan hidup seseorang di sana lebih erat dijelaskan oleh peringkat pendapatannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru baru dua tahun mengajar dan memulai kariernya tanpa modal keluarga. Ia ingin memakai pembanding yang sehat untuk menilai penghasilannya. Siapa yang paling cocok?",
+        "options": [
+          "Guru senior di sekolahnya yang dulu juga mulai tanpa modal keluarga",
+          "Guru senior di daerah lain yang penghasilannya jauh lebih kecil",
+          "Guru yang sama barunya dan juga mulai tanpa modal keluarga",
+          "Guru yang sama barunya dan mewarisi sekolah milik orang tuanya"
+        ],
+        "answer_index": 2,
+        "explanation": "Pembanding yang sehat punya konteks yang sejajar, yaitu usia karier dan titik awal yang mirip. Kedua guru senior berbeda usia karier, dan pewaris sekolah berbeda titik awal. Dengan konteks yang sejajar, jarak yang terlihat masih bisa ditempuh.",
+        "evidence_quote": "Bandingkan dirimu dengan orang yang konteksnya sejajar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat menjadikan dirimu setahun lalu sebagai pembanding, kamu disarankan mencatat tabungan, keterampilan, kesehatan, dan relasi. Apa kegunaan utama catatan itu?",
+        "options": [
+          "Membuat jarakmu dengan orang yang sejajar bisa dihitung",
+          "Membuat kemajuan yang dianggap biasa terlihat lagi",
+          "Membuat kemajuanmu diakui oleh orang di linimasa",
+          "Membuat mesin perbandingan di kepala berhenti bekerja"
+        ],
+        "answer_index": 1,
+        "explanation": "Tanpa catatan, otak menganggap semua kemajuan itu biasa dan hanya menyorot milik orang lain. Catatan memberi bukti bahwa garis hidupmu bergerak. Pembandingnya dirimu sendiri, jadi jarak dengan orang lain tidak perlu dihitung.",
+        "evidence_quote": "Tanpa catatan, otak menganggap semua kemajuan itu biasa dan hanya menyorot milik orang lain.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_adaptasi-hedonis-nikmat-yang-selalu-mengendur.html": [
+      {
+        "question": "Dalam studi 1978, pemenang lotere di Illinois dibandingkan dengan orang biasa yang tidak menang. Kesimpulan mana yang didukung hasilnya?",
+        "options": [
+          "Pemenang terbukti lebih bahagia, tetapi selisihnya tipis",
+          "Pemenang terbukti lebih murung daripada orang biasa",
+          "Pemenang terbukti kembali persis ke tingkat bahagia sebelum menang",
+          "Pemenang tidak terbukti lebih bahagia daripada orang biasa"
+        ],
+        "answer_index": 3,
+        "explanation": "Selisih kebahagiaan pemenang dan kelompok kontrol tidak signifikan, jadi keunggulan maupun kemurungan sama-sama tidak terbukti. Pembandingnya adalah orang lain yang tidak menang, jadi hasil itu tidak bisa membuktikan bahwa pemenang kembali persis ke tingkat bahagianya sebelum menang.",
+        "evidence_quote": "Dibandingkan kelompok kontrol berisi orang biasa, para pemenang tidak terbukti lebih bahagia secara signifikan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pemenang undian besar mendapati sarapan enak dan obrolan dengan teman terasa hambar. Penjelasan mana yang sejalan dengan pembacaan atas studi lotere Illinois?",
+        "options": [
+          "Kesenangan kecil terasa murah dibanding milik tetangga barunya",
+          "Kesenangan kecil terlalu sering diulang sejak ia punya banyak uang",
+          "Kesenangan kecil kalah bersaing dengan ingatan kemenangannya",
+          "Kesenangan kecil tertutup oleh rasa takut kehilangan hadiahnya"
+        ],
+        "answer_index": 2,
+        "explanation": "Para pemenang lebih sedikit menikmati hal kecil sehari-hari karena satu peristiwa yang sangat besar menjadi saingannya. Rasa takut kehilangan dan perbandingan dengan tetangga tidak dipakai untuk menjelaskan temuan ini.",
+        "evidence_quote": "Sensasi kecil yang dulu membuat senyum kini kalah bersaing dengan ingatan kemenangan besar itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Studi 1978 juga menanyai korban kecelakaan yang lumpuh. Ringkasan mana yang setia pada temuannya?",
+        "options": [
+          "Mereka sama bahagianya dengan pemenang, dan nilainya tepat di titik tengah skala",
+          "Mereka sama bahagianya dengan pemenang, dan nilainya di atas titik tengah skala",
+          "Mereka lebih tidak bahagia, dan nilainya masih di atas titik tengah skala",
+          "Mereka lebih tidak bahagia, dan nilainya jatuh di bawah titik tengah skala"
+        ],
+        "answer_index": 2,
+        "explanation": "Dua hal berlaku bersamaan: kelompok ini memang lebih tidak bahagia, dan penilaian mereka tetap berada di paruh atas skala. Mengatakan bahwa mereka sama bahagianya dengan pemenang lotere menghapus separuh temuan itu.",
+        "evidence_quote": "Yang mengejutkan, mereka menilai kebahagiaan mereka saat ini masih di atas titik tengah skala.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang baru menyadari dengung kipas angin di kamarnya ketika dengung itu berhenti. Sifat sistem saraf yang sama ikut menjelaskan meredupnya rasa senang atas barang baru. Sifat apa itu?",
+        "options": [
+          "Lebih peka terhadap perubahan daripada keadaan yang tetap",
+          "Lebih peka terhadap rangsangan kuat daripada yang lemah",
+          "Lebih peka terhadap gangguan daripada kenyamanan",
+          "Lebih peka terhadap hal yang diinginkan daripada yang dimiliki"
+        ],
+        "answer_index": 0,
+        "explanation": "Sesuatu yang konstan perlahan tidak dilaporkan lagi oleh sistem saraf, seperti jam tangan yang berhenti terasa. Barang baru yang hadir setiap hari juga menjadi keadaan tetap, sehingga sensasinya mengendur.",
+        "evidence_quote": "Sistem saraf lebih tertarik pada perubahan daripada kondisi stabil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebelum gajinya naik, seseorang menilai kesejahteraannya 5. Tepat setelah naik, nilainya 8. Bila mengikuti pola adaptasi yang kuat tetapi tidak total, bagaimana kelanjutannya?",
+        "options": [
+          "Turun ke sekitar 4, lalu naik lagi ke 5",
+          "Turun ke 5, lalu bertahan di sana",
+          "Bertahan di sekitar 8 selama gajinya tidak turun",
+          "Turun ke sekitar 6, lalu bertahan di sana"
+        ],
+        "answer_index": 3,
+        "explanation": "Polanya naik tinggi, turun sebagian, lalu berhenti di garis yang lebih tinggi dari semula. Nilai 6 memenuhi ketiganya, sedangkan kembali ke 5 berarti seluruh manfaatnya hilang.",
+        "evidence_quote": "Jadi polanya naik tinggi, turun sebagian, lalu berhenti di garis yang lebih tinggi dari sebelumnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah membaca studi pemenang lotere, temanmu berkata, \"Percuma punya uang lebih, semua rasa pasti kembali ke titik awal.\" Temuan mana yang paling melemahkan ucapannya?",
+        "options": [
+          "Hubungan pendapatan dan kesejahteraan tetap ada dalam riset modern",
+          "Orang berpenghasilan tinggi lebih lama berada di aktivitas yang menegangkan",
+          "Hadiah lotere itu jauh melampaui gaji tahunan kebanyakan orang",
+          "Pemenang lotere lebih sedikit menikmati hal kecil sehari-hari"
+        ],
+        "answer_index": 0,
+        "explanation": "Kalau semua manfaat uang lenyap, pendapatan dan kesejahteraan mestinya tidak lagi berkaitan. Kaitan itu masih terlihat, jadi sebagian manfaatnya bertahan. Besarnya hadiah lotere tidak menjawab soal bertahan atau tidaknya rasa senang.",
+        "evidence_quote": "menunjukkan korelasi antara pendapatan dan kesejahteraan tetap ada",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Artikel di jurnal Science tahun 2006 membandingkan orang berpenghasilan di atas rata-rata dengan orang lain. Mereka lebih puas saat menilai hidupnya. Apa yang ditemukan tentang waktu harian mereka?",
+        "options": [
+          "Lebih banyak dihabiskan di aktivitas yang penuh ketegangan",
+          "Lebih banyak dihabiskan di aktivitas santai yang kurang dinikmati",
+          "Terbagi kurang lebih sama dengan waktu orang lain",
+          "Lebih banyak dihabiskan dalam suasana hati yang baik"
+        ],
+        "answer_index": 0,
+        "explanation": "Penilaian hidup mereka lebih tinggi, tetapi waktu dalam suasana hati baik tidak bertambah dan waktu yang menegangkan justru lebih banyak. Menebak suasana hati harian dari rasa puas terhadap hidup akan meleset di sini.",
+        "evidence_quote": "mereka menghabiskan lebih banyak waktu di aktivitas yang penuh ketegangan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang pertama yakin naik jabatan akan membuatnya bahagia, dan yang terbayang hanya ruang kerja barunya. Orang kedua sudah setahun naik jabatan dan kini merasa biasa saja. Apa yang bekerja pada masing-masing?",
+        "options": [
+          "Pertama focusing illusion, kedua perbandingan sosial",
+          "Pertama focusing illusion, kedua adaptasi hedonis",
+          "Pertama adaptasi hedonis, kedua focusing illusion",
+          "Pertama perbandingan sosial, kedua adaptasi hedonis"
+        ],
+        "answer_index": 1,
+        "explanation": "Focusing illusion mengganggu perkiraan sebelum kejadian karena perhatian terkunci pada hal yang berubah. Adaptasi hedonis bekerja sesudahnya, ketika hal yang dulu istimewa menjadi normal. Tidak ada orang lain yang dijadikan pembanding dalam kedua cerita.",
+        "evidence_quote": "Pikiran mengunci perhatian pada hal yang berubah dan mengabaikan jam-jam rutin yang tetap sama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebulan setelah pindah ke kontrakan yang lebih luas, kegembiraan seseorang sudah jauh berkurang. Cara membaca keadaan mana yang sejalan dengan adaptasi hedonis?",
+        "options": [
+          "Pengenduran itu wajar, dan bisa dicegah dengan pindah ke tempat lebih luas lagi",
+          "Pengenduran itu wajar, dan seluruh manfaat kepindahannya ikut habis",
+          "Pengenduran itu tanda salah pilih, dan keputusan pindahnya perlu ditinjau ulang",
+          "Pengenduran itu wajar, dan kesenangan pengganti tidak perlu buru-buru dicari"
+        ],
+        "answer_index": 3,
+        "explanation": "Nikmat baru memang mengendur, dan itu tidak menandakan pilihan yang salah atau kurang syukur. Tempat yang lebih luas lagi akan ikut terasa biasa. Menyebut semua manfaatnya habis juga terlalu jauh, karena adaptasi tidak total.",
+        "evidence_quote": "kamu tidak perlu panik mencari sensasi berikutnya sesegera mungkin",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Gaji seorang karyawan naik Rp2 juta dan ia sangat gembira. Tindakan mana yang menerapkan saran menyambut bonus dengan jeda?",
+        "options": [
+          "Memilih cicilan besar hari ini, lalu mulai membayarnya bulan depan",
+          "Merayakannya hari ini, lalu menimbang cicilan besar bulan depan",
+          "Mengambil cicilan hari ini, asalkan seluruhnya tertutup oleh kenaikan itu",
+          "Menimbang cicilan besar malam ini, lalu memutuskannya besok pagi"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang diberi jarak beberapa pekan adalah komitmen besar, sebab keputusan besar paling buruk diambil saat emosi di puncak. Semalam masih terlalu dekat dengan puncak itu. Menunda pembayaran saja juga tidak menolong, karena komitmennya sudah terkunci hari itu.",
+        "evidence_quote": "Beri jarak beberapa pekan sebelum mengunci komitmen yang besarnya mengikuti kenaikan itu.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_kelangkaan-finansial-kurang-uang-menyita-pikiran.html": [
+      {
+        "question": "Peneliti menguji petani tebu yang sama sebelum dan sesudah panen. Apa keunggulan rancangan ini dibanding menguji petani kaya dan petani miskin pada satu waktu?",
+        "options": [
+          "Jumlah uang yang diterima petani bisa diatur oleh peneliti",
+          "Hasilnya bisa langsung berlaku bagi pekerja di luar pertanian",
+          "Pengaruh lahan dan pekerjaan yang berganti ikut terukur",
+          "Perbedaan bawaan antarorang tidak ikut memengaruhi hasil"
+        ],
+        "answer_index": 3,
+        "explanation": "Orang, pekerjaan, dan lahannya sama, sehingga yang berubah hanya seberapa ketat uang mereka. Peneliti tidak mengatur uang itu. Mereka memanfaatkan jadwal bayaran yang memang datang sekali setahun setelah panen.",
+        "evidence_quote": "Orangnya sama, kecerdasannya sama, pekerjaan dan lahan sama. Yang berubah hanya seberapa ketat uang mereka.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pembaca menduga skor tes petani turun sebelum panen karena kondisi tubuh mereka sedang lemah. Keterangan mana yang paling langsung melemahkan dugaan itu?",
+        "options": [
+          "Bayaran mereka datang sekali dalam setahun",
+          "Banyak dari mereka berutang sebelum panen",
+          "Penurunan skor mereka cukup berarti",
+          "Kebutuhan makan mereka terpenuhi"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalau makanan tercukupi, tubuh yang kekurangan makan menjadi penjelasan yang lemah. Yang membedakan kedua masa itu adalah beban mengatur uang dengan hati-hati. Utang dan jadwal bayaran menerangkan ketatnya uang, tetapi belum menjawab soal tubuh.",
+        "evidence_quote": "Para petani ini tidak sedang kelaparan, karena kebutuhan makan mereka terpenuhi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang bisa menyisihkan pikiran tentang rencana liburan saat bekerja, tetapi tidak bisa menyisihkan pikiran tentang tagihannya. Mengapa kekurangan uang begitu mudah memakan bandwidth (kapasitas berpikir)?",
+        "options": [
+          "Hitungannya rumit dan butuh ketelitian tinggi",
+          "Akibatnya memalukan bila diketahui orang lain",
+          "Sifatnya mendesak dan muncul tanpa diminta",
+          "Kejadiannya jarang sehingga otak belum terbiasa"
+        ],
+        "answer_index": 2,
+        "explanation": "Tagihan punya tenggat dan harga di kasir naik diam-diam, sehingga urusan uang masuk ke pikiran tanpa izin. Hitungannya sendiri bisa sederhana. Yang melelahkan adalah hitungan itu jalan terus.",
+        "evidence_quote": "Kekurangan uang sangat mudah menangkap perhatian karena sifatnya yang mendesak.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menjelang tanggal tua, seorang ayah yang biasanya tenang menjadi mudah kesal saat anaknya bertanya berulang kali. Dengan kacamata bandwidth, apa yang terjadi?",
+        "options": [
+          "Kebiasaan bersabarnya belum terbentuk sehingga hilang saat keadaan sulit",
+          "Rasa sayangnya menyusut karena perhatiannya tersedot urusan uang",
+          "Kapasitas untuk menahan diri sebagian sudah terpakai oleh urusan uang",
+          "Kekecewaan pada penghasilannya dilampiaskan kepada orang terdekat"
+        ],
+        "answer_index": 2,
+        "explanation": "Kesabaran ikut memakai bandwidth, jadi ia menipis ketika kapasitas itu tersita. Perhatian untuk anak bisa menyusut, sedangkan rasa sayangnya sama besar. Menyebutnya pelampiasan atau kurang terlatih mengubah soal kapasitas menjadi soal watak.",
+        "evidence_quote": "Kesabaran jadi tipis, karena pengendalian diri juga berbayar dengan bandwidth.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang ibu tahu beasiswa anaknya penting, tetapi berkas dengan tenggat empat bulan lagi terus tertunda sejak uang belanja mingguannya tidak pasti. Penjelasan mana yang sesuai dengan konsep lorong sempit?",
+        "options": [
+          "Berkas itu dianggap kecil peluangnya mengubah keadaan keluarganya",
+          "Berkas itu berada di luar kebutuhan hari ini yang menyedot perhatiannya",
+          "Berkas itu terasa rumit karena ia jarang mengurus dokumen resmi",
+          "Berkas itu sengaja ditahan supaya biaya pengurusannya bisa ditunda"
+        ],
+        "answer_index": 1,
+        "explanation": "Saat yang dibutuhkan makin langka, perhatian menyempit ke hal yang paling mendesak hari ini. Urusan jangka panjang tertunda walaupun pentingnya sudah diketahui, jadi tidak perlu menduga bahwa ia pesimis atau kurang mampu.",
+        "evidence_quote": "mudah tertunda karena semuanya berada di luar dinding lorong, padahal pentingnya sudah diketahui",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang yang paling butuh tabungan bisa menjadi yang paling sulit menabung. Rangkaian sebab mana yang menggambarkan lingkaran itu?",
+        "options": [
+          "Kapasitas rendah sejak awal, rencana gagal, uang tetap kurang",
+          "Uang kurang menurunkan harapan, menabung terasa percuma, uang tetap kurang",
+          "Disiplin kurang, rencana tertunda, uang kurang, kapasitas ikut tersita",
+          "Uang kurang menyita kapasitas, rencana tertunda, uang tetap kurang"
+        ],
+        "answer_index": 3,
+        "explanation": "Titik awalnya adalah kelangkaan yang menyita kapasitas untuk merencanakan, lalu keputusan yang tertunda memperpanjang kelangkaan itu. Lingkaran ini bisa berputar tanpa ada yang kurang disiplin atau kurang cerdas.",
+        "evidence_quote": "Orang yang paling butuh tabungan justru paling sulit menabung, karena kelangkaannya sendiri menyita kapasitas untuk merencanakan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tambahan uang paling menaikkan kesejahteraan di lapisan berpendapatan rendah. Seberapa kuat studi petani tebu menjelaskan pola itu?",
+        "options": [
+          "Memberi satu kemungkinan mekanisme yang masih berupa dugaan",
+          "Membuktikan mekanisme utamanya lewat orang yang diuji dua kali",
+          "Memberi satu-satunya mekanisme setelah penjelasan lain gugur",
+          "Menunjukkan pola itu hanya berlaku bagi pekerja musiman"
+        ],
+        "answer_index": 0,
+        "explanation": "Studi itu mengukur kemampuan berpikir sebelum dan sesudah panen. Menghubungkannya dengan lompatan kesejahteraan adalah langkah tambahan, sehingga pemulihan kapasitas berpikir diajukan sebagai dugaan, di samping barang yang kini bisa dibeli.",
+        "evidence_quote": "Studi petani tebu menawarkan satu kemungkinan mekanisme untuk keduanya.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Penghasilan seseorang yang lama tertekan utang naik sedikit, tetapi ia tidak merasa lebih baik. Penjelasan mana yang sejalan dengan gagasan kelangkaan?",
+        "options": [
+          "Kenaikannya membuat ia menginginkan lebih banyak barang",
+          "Kenaikannya belum mengubah rasa ketat yang menggerogotinya",
+          "Kenaikannya sudah telanjur dianggap biasa oleh pikirannya",
+          "Kenaikannya kalah besar dari kenaikan orang di sekitarnya"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang menggerogoti adalah kelangkaannya, jadi tambahan kecil yang tidak melonggarkan hidup bisa jadi tidak terasa. Adaptasi, perbandingan, dan naiknya keinginan adalah mekanisme lain yang tidak perlu dipanggil untuk kasus ini.",
+        "evidence_quote": "Kenaikan kecil yang tidak mengubah rasa ketat hidup memang bisa jadi tidak terasa",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang punya empat tagihan dengan jatuh tempo tanggal 4, 11, 19, dan 27. Setiap hari ia menghitung apakah uangnya cukup. Langkah mana yang paling meringankan beban berpikirnya?",
+        "options": [
+          "Mengumpulkan jatuh temponya di satu atau dua tanggal",
+          "Memindahkan pembayaran tagihan terbesar ke awal bulan",
+          "Mencicil setiap tagihan dua kali supaya jumlahnya terasa ringan",
+          "Membuka rekening terpisah untuk tiap tagihan"
+        ],
+        "answer_index": 0,
+        "explanation": "Tujuannya mengurangi berapa kali kepala yang sudah penuh harus berhitung. Cicilan tambahan dan rekening terpisah terlihat rapi, tetapi menambah hal yang harus dipantau. Memindahkan satu tagihan saja masih menyisakan tanggal yang tersebar.",
+        "evidence_quote": "Kalkulator di kepala tidak perlu jalan setiap hari kalau semua tagihan dikumpulkan di satu-dua tanggal yang sama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kantor mengajari karyawannya menyederhanakan rekening dan tagihan. Manajernya lalu berkata, \"Berarti soal upah yang terlalu rendah sudah teratasi.\" Apa yang luput dari ucapan itu?",
+        "options": [
+          "Langkah itu memberi ruang di kepala, sedangkan sumber kekurangannya tetap",
+          "Langkah itu baru memberi ruang di kepala setelah upahnya dinaikkan",
+          "Langkah itu baru menutup kekurangan upah setelah berjalan beberapa bulan",
+          "Langkah itu perlu dibarengi ajakan untuk lebih sabar dan rajin menabung"
+        ],
+        "answer_index": 0,
+        "explanation": "Menyederhanakan urusan uang membantu kepala bekerja lebih longgar, tetapi tidak dirancang untuk menyelesaikan persoalan struktural. Manfaatnya tidak perlu menunggu upah naik. Ajakan untuk lebih sabar sering hanya menambah beban orang yang sedang sesak.",
+        "evidence_quote": "Langkah-langkah ini tidak dirancang untuk menyelesaikan persoalan struktural yang lebih besar.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_membeli-pengalaman-bukan-barang.html": [
+      {
+        "question": "Van Boven dan Gilovich membagi pembelian menjadi pengalaman dan material. Pembelian mana yang tergolong pengalaman?",
+        "options": [
+          "Satu set panci untuk belajar memasak",
+          "Kaus bergambar dari konser musik",
+          "Kamera baru untuk dibawa berlibur",
+          "Kelas memasak selama tiga sore"
+        ],
+        "answer_index": 3,
+        "explanation": "Kelas dibeli untuk dijalani, sedangkan kamera, panci, dan kaus dibeli untuk dimiliki. Barang yang berkaitan dengan liburan atau konser tetap berwujud, jadi masuk pembelian material.",
+        "evidence_quote": "Pembelian pengalaman mencakup perjalanan, konser, makan bersama orang tersayang, serta kelas atau kursus.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Dua orang membandingkan kursus menari dan jaket. Orang pertama membayangkannya dari sudut minggu ini, orang kedua dari sudut beberapa tahun lagi. Menurut eksperimen tahun 2003, siapa yang lebih mungkin mengunggulkan kursus?",
+        "options": [
+          "Orang pertama, karena memandang dari waktu yang dekat",
+          "Orang pertama, karena jaket baru terasa manfaatnya nanti",
+          "Keduanya sama, karena pilihannya persis sama",
+          "Orang kedua, karena memandang dari waktu yang jauh"
+        ],
+        "answer_index": 3,
+        "explanation": "Peserta lebih sering memperkirakan pengalaman akan lebih membahagiakan saat membayangkannya dari sudut waktu yang jauh. Jadi, perkiraan orang bisa berbeda walaupun pilihan yang ditimbang sama.",
+        "evidence_quote": "ketika mereka membayangkannya dari sudut pandang waktu yang jauh daripada dari sudut pandang waktu yang dekat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Studi tahun 2003 memakai survei tentang pembelian lampau, eksperimen merenungkan pembelian, dan eksperimen memperkirakan kebahagiaan. Apa yang bisa disimpulkan dari ketiganya?",
+        "options": [
+          "Keunggulan pengalaman berlaku untuk semua orang dan pembelian",
+          "Keunggulan pengalaman hanya muncul saat orang mengingat masa lalu",
+          "Keunggulan pengalaman muncul searah di cara ukur yang berbeda",
+          "Keunggulan pengalaman sama besar di ketiga cara ukur"
+        ],
+        "answer_index": 2,
+        "explanation": "Tiga cara yang berbeda menunjuk ke arah yang sama, sehingga temuannya lebih kokoh daripada satu survei saja. Searah tidak berarti selisihnya sama besar, dan tetap ada pengalaman yang berakhir pahit.",
+        "evidence_quote": "searah di tiga cara pengukuran, mulai dari survei atas pembelian lampau",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perjalanan ke sebuah pulau diwarnai mabuk laut dan antrean panjang. Dua tahun kemudian, orang yang menjalaninya mengenangnya dengan senang. Apa yang terjadi pada kenangannya?",
+        "options": [
+          "Kedua bagiannya sama jelas, hanya suasana hatinya yang sudah berganti",
+          "Semua bagiannya memudar merata sehingga yang tersisa terasa ringan",
+          "Bagian yang mengganggu memudar lebih dulu daripada momen terbaiknya",
+          "Bagian yang mengganggu tetap jelas, tetapi kini dianggap wajar"
+        ],
+        "answer_index": 2,
+        "explanation": "Kenangan menyaring bagian yang menjengkelkan dan menyimpan momen terbaik. Memudarnya tidak merata, dan itu yang membuat perjalanan yang dulu merepotkan terasa menyenangkan saat diingat.",
+        "evidence_quote": "Detail mengganggu seperti pesawat tertunda memudar lebih dulu, sementara momen terbaiknya menetap.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Saat berkenalan, seseorang bercerita bahwa ia pernah bersepeda antarkota. Ia tidak terpikir menyebut lemari es barunya. Alasan keunggulan pengalaman mana yang paling tampak di sini?",
+        "options": [
+          "Pengalaman melekat pada identitas",
+          "Pengalaman mengendur lebih lambat daripada barang",
+          "Pengalaman sering dijalani bersama orang lain",
+          "Pengalaman sulit dibandingkan spesifikasinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Ia memakai pengalaman untuk menjawab pertanyaan tentang siapa dirinya, dan barang jarang punya kekuatan itu. Ceritanya tidak menyebut perbandingan, teman seperjalanan, atau lamanya rasa senang, padahal alasan lain bertumpu pada hal-hal tersebut.",
+        "evidence_quote": "semuanya menempel pada jawaban atas pertanyaan \"siapa aku\"",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ponsel baru milik seorang teman cenderung lebih mudah memicu rasa kalah daripada liburannya. Apa yang membuat barang lebih rawan dalam hal ini?",
+        "options": [
+          "Barang biasanya lebih mahal daripada pengalaman",
+          "Barang lebih lama dimiliki daripada pengalaman",
+          "Barang lebih erat dengan jati diri daripada pengalaman",
+          "Barang punya spesifikasi yang bisa langsung diadu"
+        ],
+        "answer_index": 3,
+        "explanation": "Angka spesifikasi memberi pemenang yang jelas, sehingga pihak lain merasa kalah. Dua liburan lebih mirip dua lagu favorit yang mengingatkan pada momen berbeda. Harga dan lama kepemilikan tidak menjadi alasan di sini.",
+        "evidence_quote": "Spesifikasi ponsel bisa diadu dalam hitungan detik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu ingin berlibur saat uangnya sesak dan pikirannya tertekan. Katanya, \"Riset bilang pengalaman lebih membahagiakan, jadi ini pasti menolong.\" Apa kelemahan alasannya?",
+        "options": [
+          "Ia lupa bahwa kesenangan liburan mengendur secepat barang baru",
+          "Ia menganggap jenis pembelian saja sudah cukup untuk menjamin hasilnya",
+          "Ia memakai riset tentang ingatan untuk pembelian yang belum terjadi",
+          "Ia memakai riset tentang kursus dan konser untuk sebuah perjalanan"
+        ],
+        "answer_index": 1,
+        "explanation": "Pengalaman memang unggul dalam studi, dan perjalanan termasuk di dalamnya. Namun, liburan saat dompet sesak dan kepala penuh tekanan bisa berakhir pahit. Temuan yang berlaku secara umum tidak menjamin hasil satu pembelian tertentu.",
+        "evidence_quote": "Liburan saat dompet sesak dan kepala penuh tekanan bisa berakhir pahit",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang membeli gitar yang sama. Gitar pertama dibeli karena tren lalu tersimpan di lemari. Gitar kedua mengiringi latihan bersama tetangga setiap Sabtu. Apa yang membedakan nilainya bagi kebahagiaan?",
+        "options": [
+          "Seberapa baik gitar itu tersambung dengan kebutuhan psikologis",
+          "Seberapa lama gitar itu bertahan sebelum mulai terasa biasa",
+          "Seberapa jauh gitar itu bisa digolongkan sebagai pengalaman",
+          "Seberapa cocok harga gitar itu dengan kemampuan pembelinya"
+        ],
+        "answer_index": 0,
+        "explanation": "Barangnya sama, tetapi gitar kedua menjadi pintu masuk bagi hubungan dengan orang lain. Memindahkannya ke golongan pengalaman tidak menjawab apa-apa, karena pengalaman pun bisa mengecewakan bila tidak menyentuh kebutuhan itu.",
+        "evidence_quote": "Kunci pemisahnya ada pada seberapa baik pembelian tersambung dengan kebutuhan psikologis dasar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pensiunan membeli mesin jahit atas saran cucunya, lalu menjahit sendirian di rumah. Setiap bulan ia menyandingkan hasil terbarunya dengan hasil lama sambil tersenyum. Dari mana terutama rasa senangnya datang?",
+        "options": [
+          "Perasaan mampu berkembang",
+          "Barang yang masih terasa baru",
+          "Rasa bebas memilih hidup sendiri",
+          "Hubungan dengan orang lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang ia nikmati adalah jahitan yang bisa disandingkan dari bulan ke bulan, yaitu kemajuan keterampilannya. Saran cucunya hanya mengawali cerita. Rasa baru pada barang cepat mengendur, jadi kurang cocok dengan rasa senang yang terus berulang.",
+        "evidence_quote": "yakni hubungan dengan orang lain, perasaan mampu berkembang, serta rasa bebas memilih hidup sendiri",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang menyesal telah membeli drone yang jarang ia pakai. Bila adaptasi bekerja seperti biasanya, apa yang diperkirakan terjadi pada penyesalannya?",
+        "options": [
+          "Memudar, tetapi baru setelah drone itu dijual",
+          "Memudar, karena penyesalan juga terkena adaptasi",
+          "Menguat, karena drone itu terus terlihat di rumah",
+          "Menetap, karena adaptasi hanya mengenai rasa senang"
+        ],
+        "answer_index": 1,
+        "explanation": "Mesin yang membuat barang cepat terasa biasa juga meredakan rasa sesal. Karena itu, tidak perlu mengutuk diri atau menunggu barangnya pergi. Yang masih bisa diubah adalah pembelian berikutnya.",
+        "evidence_quote": "Mesin yang sama yang membuat barang cepat terasa biasa juga membuat penyesalan cepat memudar.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_membeli-kebaikan-dan-membeli-waktu.html": [
+      {
+        "question": "Empat peserta menerima uang di pagi hari. Dua orang membelanjakannya untuk diri sendiri, masing-masing 5 dan 20 dolar. Dua orang lagi membelanjakannya untuk orang lain, juga 5 dan 20 dolar. Menurut pola eksperimen 2008, siapa yang sorenya lebih bahagia daripada paginya?",
+        "options": [
+          "Kedua orang yang menerima 20 dolar",
+          "Semua, kecuali yang memakai 5 dolar untuk diri sendiri",
+          "Hanya orang yang memakai 20 dolar untuk orang lain",
+          "Kedua orang yang belanja untuk orang lain"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang membedakan hasil adalah tujuan belanjanya, sehingga kedua orang yang memberi sama-sama membaik. Uang yang lebih besar tidak menolong orang yang belanja untuk diri sendiri, karena suasana hatinya praktis tidak berubah.",
+        "evidence_quote": "Pola ini muncul baik pada peserta yang menerima lima dolar maupun dua puluh dolar, jadi jumlah uangnya nyaris tidak berpengaruh.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Penelitian tentang memberi mencakup eksperimen uang lima dolar dan studi pada karyawan yang menerima bonus. Apa yang ditambahkan oleh studi bonus itu?",
+        "options": [
+          "Nominalnya disamakan, sehingga pengaruh jumlah uang bisa disingkirkan",
+          "Pesertanya datang dari banyak negara, sehingga budayanya beragam",
+          "Polanya diamati di luar lab, pada uang yang memang diterima dari pekerjaan",
+          "Tujuan belanjanya diacak, sehingga sebab dan akibatnya lebih jelas"
+        ],
+        "answer_index": 2,
+        "explanation": "Studi ini membawa pertanyaan yang sama ke sebuah perusahaan, saat bonus benar-benar cair. Pengacakan tujuan belanja adalah kekuatan eksperimen lima dolar, jadi kedua studi saling melengkapi.",
+        "evidence_quote": "Para peneliti datang ke dunia nyata, ke sebuah perusahaan, tepat saat karyawan menerima bonus.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kantor ingin memperkirakan suasana hati karyawan setelah bonus cair. Bila pola studi bonus berlaku di sana, data mana yang paling berguna?",
+        "options": [
+          "Berapa bagian bonus yang disimpan sebagai tabungan",
+          "Berapa bagian bonus yang dipakai untuk orang lain",
+          "Berapa besar bonus yang diterima tiap karyawan",
+          "Berapa selisih bonus dengan bonus rekan setim"
+        ],
+        "answer_index": 1,
+        "explanation": "Karyawan yang memakai sebagian bonusnya untuk orang lain atau amal tercatat lebih bahagia. Nominal bonusnya sendiri tidak bisa memprediksi kebahagiaan, jadi mengetahui besarnya saja kurang membantu.",
+        "evidence_quote": "sedangkan nominal bonus itu sendiri tidak bisa memprediksi kebahagiaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang peneliti meniru eksperimen lima dolar, tetapi membiarkan peserta memilih sendiri tujuan belanjanya. Sorenya, peserta yang memilih memberi lebih bahagia. Penjelasan lain mana yang muncul karena perubahan rancangan itu?",
+        "options": [
+          "Peserta yang sejak pagi lebih bahagia memang lebih suka memberi",
+          "Peserta yang belanja sendiri membeli barang yang cepat terasa biasa",
+          "Peserta yang memberi melihat langsung orang yang tertolong",
+          "Peserta yang memberi sudah menduga perasaannya akan ditanyai sore itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Tanpa pengacakan, pilihan peserta bisa sudah dipengaruhi suasana hatinya, sehingga arah sebab akibat menjadi kabur. Dugaan lain bisa juga diajukan ketika tujuannya diacak, jadi tidak lahir dari perubahan rancangan itu.",
+        "evidence_quote": "uang diberikan peneliti secara langsung dan tujuannya diacak, jadi arah sebab akibatnya sulit digugat",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang pengkritik berkata, \"Memberi terasa hangat karena si pemberi tidak perlu lagi memikirkan kebutuhannya sendiri.\" Temuan mana yang paling langsung menguji ucapan itu?",
+        "options": [
+          "Pola yang sama muncul pada karyawan yang menerima bonus",
+          "Pola yang sama muncul pada nominal lima dan dua puluh dolar",
+          "Pola yang sama muncul pada survei belanja sehari-hari",
+          "Pola yang sama tetap terlihat di negara berpendapatan rendah"
+        ],
+        "answer_index": 3,
+        "explanation": "Untuk menguji dugaan itu, perlu dilihat orang yang masih berjuang memenuhi kebutuhannya. Riset lanjutan melakukannya dan polanya tetap muncul. Perbedaan nominal lima dan dua puluh dolar tidak memberi tahu berapa penghasilan pesertanya.",
+        "evidence_quote": "Pola yang sama muncul di berbagai budaya, dan tetap terlihat di negara-negara berpendapatan rendah",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang memakai uang atau waktunya pada akhir pekan. Siapa yang membeli waktu seperti yang diteliti Whillans dan koleganya?",
+        "options": [
+          "Orang yang membayar kelas melukis untuk mengisi Minggu sorenya yang kosong",
+          "Orang yang membayar tetangga untuk menyiangi kebun, tugas yang tidak ia sukai",
+          "Orang yang membayar ongkos kuliah adiknya dari sisa gaji bulan ini",
+          "Orang yang mengambil kerja tambahan supaya bisa libur lebih lama tahun depan"
+        ],
+        "answer_index": 1,
+        "explanation": "Membeli waktu berarti memakai uang untuk menyingkirkan tugas yang tidak disukai. Kelas melukis adalah pembelian pengalaman, ongkos kuliah adik adalah uang untuk orang lain, dan kerja tambahan menukar waktu menjadi uang.",
+        "evidence_quote": "orang yang memakai uang untuk menyingkirkan tugas-tugas yang mereka benci",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Riset PNAS tahun 2017 mengumpulkan data dari empat negara tentang orang yang membeli waktu. Kalimat mana yang setia pada hal yang dilaporkan?",
+        "options": [
+          "Pembeli waktu melaporkan suasana hati harian yang lebih stabil",
+          "Pembeli waktu melaporkan kepuasan hidup yang lebih tinggi",
+          "Pembeli waktu lebih puas karena penghasilannya lebih tinggi",
+          "Pembeli waktu lebih puas di negara yang jam kerjanya panjang"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang ditanyakan adalah kepuasan hidup, jadi klaim tentang suasana hati harian belum didukung oleh laporan ini. Tingkat penghasilan respondennya bervariasi, dan polanya konsisten di keempat negara.",
+        "evidence_quote": "Orang yang membeli waktu ternyata melaporkan kepuasan hidup yang lebih tinggi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hampir separuh jutawan Belanda yang disurvei tidak mengeluarkan uang untuk menyerahkan tugas yang tidak mereka sukai. Apa yang diperlihatkan oleh angka ini?",
+        "options": [
+          "Jasa pengganti tugas terlalu mahal, bahkan bagi jutawan",
+          "Orang kaya tidak mendapat manfaat dari waktu yang dibebaskan",
+          "Mampu membayar belum tentu membuat orang membeli waktu",
+          "Sebagian jutawan sudah tidak punya tugas yang mereka benci"
+        ],
+        "answer_index": 2,
+        "explanation": "Mereka mampu, dan pertanyaannya memang tentang tugas yang tidak mereka sukai. Angka ini menggambarkan keengganan memakai uang untuk waktu. Tidak ada temuan bahwa waktu bebas kurang bermanfaat bagi orang kaya.",
+        "evidence_quote": "Ironisnya, banyak orang tidak memakai uangnya untuk itu, bahkan ketika mereka mampu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap bulan, sejumlah besar uang seseorang terpotong otomatis untuk donasi, tetapi ia tidak merasakan apa-apa. Perubahan mana yang paling mungkin membangkitkan kehangatan memberi?",
+        "options": [
+          "Memilih satu tujuan yang penerimanya bisa ia kenali",
+          "Menekan sendiri tombol donasinya setiap bulan tanpa potongan otomatis",
+          "Membaginya ke banyak lembaga supaya lebih banyak yang tertolong",
+          "Menaikkan jumlahnya supaya bantuannya terasa lebih berarti"
+        ],
+        "answer_index": 0,
+        "explanation": "Kehangatan memberi bergantung pada dampak yang spesifik dan bisa dibayangkan. Menekan tombol sendiri belum menolong bila sasarannya tetap kabur. Transfer besar yang mekanis pun kalah dari pemberian yang jelas siapa penerimanya.",
+        "evidence_quote": "jauh lebih membangkitkan kehangatan daripada transfer nominal besar yang mekanis",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang membayar jasa belanja mingguan agar Minggu paginya luang. Setelah dua bulan, ia tidak merasa lebih baik. Apa yang pertama-tama perlu diperiksa?",
+        "options": [
+          "Apakah ada jasa lain yang menghemat lebih banyak waktu",
+          "Apakah ia melihat sendiri hasil kerja orang yang dibayar",
+          "Apakah Minggu paginya terisi oleh pekerjaan lain",
+          "Apakah Minggu paginya dipakai untuk membantu orang lain"
+        ],
+        "answer_index": 2,
+        "explanation": "Waktu yang dibebaskan baru menolong bila diisi hal yang dihargai, dan bermain dengan anak atau tidur cukup pun termasuk. Mengisinya dengan pekerjaan lain sama saja menukar batu besar dengan batu sedang. Dampak yang terlihat adalah syarat untuk memberi.",
+        "evidence_quote": "Membeli waktu lalu mengisinya dengan pekerjaan lain sama saja menukar batu besar dengan batu sedang.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_materialisme-harga-dari-mengejar-harta.html": [
+      {
+        "question": "Siapa yang paling mirip dengan kelompok yang melaporkan kesejahteraan lebih rendah dalam studi Kasser dan Ryan (1993)?",
+        "options": [
+          "Orang berpenghasilan kecil yang mencatat setiap pengeluarannya",
+          "Orang berpenghasilan sedang yang menilai dirinya dari besar tabungannya",
+          "Orang berpenghasilan besar yang bekerja keras demi sekolah anaknya",
+          "Orang berpenghasilan besar yang rutin menabung untuk hari tuanya"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang dibandingkan adalah aspirasi pusat hidup, dan besar penghasilan tidak ikut dihitung. Mencatat, menabung, atau bekerja keras belum menandakan materialisme selama uang dipakai untuk hal lain dan tidak menjadi ukuran harga diri.",
+        "evidence_quote": "Yang diukur studi itu adalah aspirasi, dan saldo rekening tidak masuk hitungan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Judul studi 1993 menyebut \"American dream\", lalu seseorang berkata bahwa temuannya hanya cocok untuk budaya Amerika. Keterangan mana yang paling langsung menanggapinya?",
+        "options": [
+          "Studi itu membandingkan beberapa aspirasi, termasuk hubungan yang hangat",
+          "Studi lanjutan memperlihatkan pola yang serupa di tempat lain",
+          "Studi itu melihat aspirasi, sehingga saldo rekening tidak dihitung",
+          "Studi itu mengukur beberapa hal, termasuk vitalitas dan kecemasan"
+        ],
+        "answer_index": 1,
+        "explanation": "Keberatan itu soal jangkauan budaya, jadi yang dibutuhkan adalah bukti dari negara lain. Keterangan tentang aspirasi atau hal yang diukur menjelaskan isi studi, tetapi tidak menjawab apakah polanya muncul di luar satu budaya.",
+        "evidence_quote": "Pola serupa terus muncul dalam studi lanjutan di berbagai negara",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Mengukur harga diri dengan harta diibaratkan mengukur tinggi badan dengan penggaris karet. Kelemahan apa yang digambarkan?",
+        "options": [
+          "Patokannya terlalu kasar untuk menangkap kemajuan kecil",
+          "Patokannya menyusut ketika harta mulai berkurang",
+          "Patokannya ikut memanjang ketika capaian bertambah",
+          "Patokannya hanya cocok bagi orang yang sudah berhasil"
+        ],
+        "answer_index": 2,
+        "explanation": "Setiap kali kamu berdiri lebih tegak, penggarisnya melar, sehingga angkanya tidak pernah naik. Kemajuannya bisa nyata, tetapi alat ukur yang terus bergerak membuatnya tidak terbaca.",
+        "evidence_quote": "Setiap kali kamu berdiri lebih tegak, penggarisnya ikut melar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang belajar fotografi. Siapa yang tujuannya paling tergolong ekstrinsik?",
+        "options": [
+          "Orang yang ingin punya kegiatan rutin bersama adiknya",
+          "Orang yang ingin membantu warga mendokumentasikan acara kampung",
+          "Orang yang ingin fotonya lebih baik daripada fotonya tahun lalu",
+          "Orang yang ingin akunnya dikagumi banyak pengikut"
+        ],
+        "answer_index": 3,
+        "explanation": "Tujuan ekstrinsik mencakup uang, ketenaran, dan citra, yang nilainya ditentukan oleh penilaian orang lain. Memperbaiki kemampuan sendiri, bermanfaat bagi warga, dan dekat dengan adik termasuk tujuan intrinsik.",
+        "evidence_quote": "Pertama, tujuan ekstrinsik yang mencakup uang, ketenaran, dan citra.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mengejar ketenaran. Setiap kali namanya makin dikenal, rasa puasnya segera terasa kurang lagi. Mengapa tujuan jenis ini sulit tuntas?",
+        "options": [
+          "Penilainya di luar dirinya, dan selalu ada yang tampak lebih tinggi",
+          "Hasilnya baru bisa dinikmati setelah semua targetnya tercapai",
+          "Hasilnya datang terlalu lambat, dan semangatnya sudah lebih dulu habis",
+          "Penilainya adalah dirinya sendiri, dan standarnya terlalu ketat"
+        ],
+        "answer_index": 0,
+        "explanation": "Kepuasan dari tujuan ekstrinsik bergantung pada penilaian orang lain, dan selalu ada yang lebih kaya atau lebih terkenal. Tujuan intrinsik memuaskan dari dalam, seperti makan saat lapar yang punya titik kenyang.",
+        "evidence_quote": "Karena hakimnya berada di luar dirimu, kepuasan dari tujuan jenis ini tidak pernah tuntas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kebutuhan seseorang sudah tercukupi. Demi jam tangan mewah yang menaikkan citranya, ia lembur setiap akhir pekan dan berhenti ikut paduan suara bersama teman-temannya. Selain kepuasan yang tidak tuntas, kerugian apa yang ditambahkan oleh tujuan itu?",
+        "options": [
+          "Waktu untuk relasi dan pertumbuhan diri ikut terambil",
+          "Rasa senang atas jam tangannya akan cepat mengendur",
+          "Penghasilannya menjadi bergantung pada kerja lembur",
+          "Teman-temannya mulai membandingkan diri dengannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Waktu dan energi terbatas, sehingga setiap jam untuk citra adalah jam yang tidak masuk ke hal yang benar-benar memuaskan. Rasa senang yang mengendur masih soal kepuasan yang gagal, jadi belum menambah kerugian baru.",
+        "evidence_quote": "mengejar tujuan ekstrinsik merampas jam untuk hal yang benar-benar memuaskan",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setelah membaca tentang materialisme, temanmu berkata, \"Kalau begitu, lebih baik orang tidak usah memikirkan uang.\" Bagaimana menilai kesimpulannya?",
+        "options": [
+          "Tepat, sebab tujuan intrinsik memuaskan tanpa bantuan uang",
+          "Keliru, sebab materialisme hanya mengancam orang yang hartanya banyak",
+          "Tepat, sebab setiap perhatian pada uang mengurangi waktu untuk relasi",
+          "Keliru, sebab uang yang cukup menolong kesejahteraan"
+        ],
+        "answer_index": 3,
+        "explanation": "Uang memenuhi kebutuhan dan memberi rasa aman, sedangkan kekurangan uang menyita pikiran. Yang bermasalah adalah uang sebagai tujuan terakhir dan ukuran nilai diri. Itu bisa muncul pada penghasilan besar maupun kecil.",
+        "evidence_quote": "Uang yang cukup itu jelas menolong.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang menabung dengan jumlah yang sama. Orang pertama memakainya untuk biaya kursus dan keadaan darurat. Orang kedua merasa dirinya kurang berharga setiap kali angkanya tidak naik. Apa perbedaan pokoknya?",
+        "options": [
+          "Yang pertama menabung untuk kebutuhan, yang kedua untuk berjaga-jaga",
+          "Uang menjadi alat bagi yang pertama, tujuan bagi yang kedua",
+          "Yang pertama menjaga kendali hari ini, yang kedua menjaga rasa aman masa depan",
+          "Ukuran keberhasilan yang pertama datang dari luar, yang kedua dari dalam"
+        ],
+        "answer_index": 1,
+        "explanation": "Jumlah tabungannya sama, jadi pembedanya adalah posisi uang. Orang kedua menjadikan angka rekening ukuran nilai dirinya, dan di situlah jebakannya. Berjaga-jaga justru dilakukan orang pertama lewat uang untuk keadaan darurat.",
+        "evidence_quote": "ketika angka di rekening berubah menjadi ukuran nilai diri dan hidup tersusun untuk melayani angka itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang tahu ke mana uangnya pergi dan mampu mengatur belanja bulanannya. Namun, ia gelisah setiap kali membayangkan biaya hidup sepuluh tahun lagi. Bagaimana keadaan dua kaki kesehatan finansialnya?",
+        "options": [
+          "Rasa aman masa depan kokoh, kendali hari ini belum",
+          "Keduanya belum kokoh, karena ia masih merasa gelisah",
+          "Kendali hari ini kokoh, rasa aman masa depan belum",
+          "Keduanya kokoh, karena belanja bulanannya teratur"
+        ],
+        "answer_index": 2,
+        "explanation": "Mengetahui dan mengatur arus uang adalah kaki pertama. Tidak gelisah membayangkan kebutuhan mendatang adalah kaki kedua, dan itu yang belum ia miliki. Kegelisahan soal masa depan tidak membatalkan kendali yang sudah ada.",
+        "evidence_quote": "Kaki kedua, rasa aman untuk masa depan, membuatmu tidak gelisah membayangkan kebutuhan yang akan datang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah keluarga belum yakin bisa membeli makan sampai akhir bulan. Seorang penasihat menyarankan mereka membelanjakan uang untuk pengalaman agar lebih bahagia. Apa yang kurang dari sarannya?",
+        "options": [
+          "Kebutuhan yang menyita pikiran perlu dibereskan lebih dulu",
+          "Pengalaman yang dipilih sebaiknya yang murah dan dekat dari rumah",
+          "Uang mereka lebih bermanfaat bila dipakai untuk membeli waktu",
+          "Kebiasaan mencatat pengeluaran perlu dibangun lebih dulu"
+        ],
+        "answer_index": 0,
+        "explanation": "Kelangkaan yang menyita pikiran perlu dibereskan dulu, baru strategi belanja apa pun dibicarakan. Pengalaman murah dan membeli waktu tetap merupakan strategi belanja. Mencatat pengeluaran membantu rasa kendali, tetapi belum mengisi kekurangan makan keluarga itu.",
+        "evidence_quote": "kelangkaan yang menyita pikiran harus dibereskan sebelum bicara strategi apa pun",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}

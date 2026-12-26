@@ -1,0 +1,1457 @@
+{
+  "book": "memahami-algoritma-x-untuk-pembaca",
+  "chapters": {
+    "content/01_tentukan-apa-yang-ingin-kamu-baca.html": [
+      {
+        "question": "Seseorang menulis tujuan \"mengikuti teknologi\". Seminggu kemudian ia masih bingung post mana yang layak dibaca sampai habis. Perbaikan mana yang sebaiknya didahulukan?",
+        "options": [
+          "Menulis ulang tujuannya sebagai pertanyaan yang ingin ia jawab",
+          "Menyaring daftar follow ke akun teknologi yang paling ia percayai",
+          "Memberi like hanya pada post teknologi yang ia baca sampai habis",
+          "Menetapkan jumlah post teknologi yang ia baca setiap hari"
+        ],
+        "answer_index": 0,
+        "explanation": "\"Teknologi\" terlalu luas, sehingga belum memberi patokan untuk memilih post. Pertanyaan yang jelas menunjukkan mana yang dibaca habis dan mana yang dilewati. Daftar follow dan kebiasaan like dirapikan sesudah pertanyaan itu tertulis.",
+        "evidence_quote": "sebelum mengubah daftar follow atau kebiasaan like, tuliskan dulu pertanyaan yang ingin kamu jawab lewat X",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Klaim bahwa satu alat AI menggantikan seluruh pekerjaan, tangkapan layar peretasan tanpa tautan, dan debat antarmerek sama-sama masuk daftar bacaan yang perlu dibatasi. Apa alasan yang berlaku untuk ketiganya?",
+        "options": [
+          "Sulit diperiksa atau tidak menolong keputusan pembaca",
+          "Membahas topik di luar kebutuhan yang ditulis pembaca",
+          "Datang dari akun perorangan di luar sumber yang resmi",
+          "Menarik banyak tanggapan sehingga mudah direkomendasikan"
+        ],
+        "answer_index": 0,
+        "explanation": "Topik ketiganya sama dengan bacaan yang layak dicari. Yang membedakan adalah bentuknya: isinya tidak bisa kamu periksa atau tidak membantumu memutuskan sesuatu. Jadi, topik yang cocok belum cukup untuk membuat sebuah post layak dibaca.",
+        "evidence_quote": "Yang perlu dibatasi adalah bentuk bacaan yang tidak bisa kamu periksa atau tidak menolongmu mengambil keputusan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memisahkan sesi membaca meme dari sesi belajar. Manfaat apa yang bisa kamu harapkan dari pemisahan itu?",
+        "options": [
+          "Post bahan belajar mendapat giliran tampil lebih dahulu",
+          "Kamu tahu kapan sedang belajar dan kapan bersantai",
+          "Bacaan hiburan pelan-pelan terdesak bahan belajar",
+          "Rekomendasi hiburan hanya muncul pada sesi hiburan"
+        ],
+        "answer_index": 1,
+        "explanation": "Hiburan tetap boleh mengisi waktumu. Pemisahan sesi berguna untuk kesadaranmu sendiri tentang apa yang sedang kamu lakukan. Tujuannya tidak sampai menggeser hiburan atau mengatur kapan sebuah post muncul.",
+        "evidence_quote": "supaya kamu sadar kapan sedang belajar dan kapan sedang bersantai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu menaruh semua akun olahraga di sebuah List. Ia yakin like yang ia berikan saat membaca List itu terpisah dari sinyal akunnya. Apa yang luput dari perhitungannya?",
+        "options": [
+          "Aktivitas di dalam List pun masih bisa tercatat",
+          "Daftar anggota List tercatat, sedangkan like di dalamnya tidak",
+          "Sinyalnya baru terpisah setelah akun-akun itu di-unfollow",
+          "List memisahkan sinyal asalkan isinya satu bidang saja"
+        ],
+        "answer_index": 0,
+        "explanation": "List membantu memilih apa yang dibaca, jadi yang diatur adalah perhatian pembacanya. Aktivitas di bagian mana pun di X masih bisa tercatat, termasuk saat membaca dari List. Isi List yang seragam tidak mengubah hal itu.",
+        "evidence_quote": "Aktivitasmu di bagian mana pun di X masih bisa tercatat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang guru menulis: \"Aku ingin memahami aplikasi penilaian yang cocok untuk kelasku dan memeriksa sumber setiap klaimnya.\" Unsur apa yang masih perlu ia tambahkan agar tujuannya lengkap?",
+        "options": [
+          "Batas waktu untuk setiap sesi bacanya",
+          "Tab yang akan ia buka lebih dulu saat membaca",
+          "Hasil yang bisa ia cek ketika sesi berakhir",
+          "Daftar akun yang ia anggap tepercaya"
+        ],
+        "answer_index": 2,
+        "explanation": "Tujuan yang berguna memuat topik, cara memperlakukan sumber, dan hasil yang bisa diperiksa di akhir. Kalimat guru itu sudah punya dua yang pertama. Batas waktu boleh ia tetapkan sendiri, tetapi tidak menunjukkan apa yang dihasilkan sesinya.",
+        "evidence_quote": "Tujuan seperti ini sekaligus memuat topik yang dicari, cara memperlakukan sumber, dan hasil yang bisa kamu periksa di akhir sesi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin tahu apakah pembaruan sebuah aplikasi akan mengganggu pekerjaan timmu. Bacaan mana yang paling layak dicari?",
+        "options": [
+          "Tangkapan layar peringatan pembaruan tanpa tautan sumber",
+          "Utas ramai yang mengadu aplikasi itu dengan merek pesaing",
+          "Catatan rilis yang memuat perubahan kompatibilitasnya",
+          "Kesan pengguna yang memuji tampilan versi terbarunya"
+        ],
+        "answer_index": 2,
+        "explanation": "Catatan rilis bisa diperiksa dan menyentuh pertanyaanmu, yaitu apa yang berubah bagi pekerjaan tim. Adu merek dan pujian tampilan tidak membantu keputusan itu, sedangkan gambar tanpa tautan sulit diperiksa.",
+        "evidence_quote": "Catatan rilis, cerita penerapan di proyek nyata, perubahan kompatibilitas",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kemarin ada satu rekomendasi mobil yang tidak relevan buatmu. Sementara itu, post dengan sebuah kata tertentu mengganggumu hampir setiap hari. Pasangan tindakan mana yang sesuai?",
+        "options": [
+          "Membisukan akun mobil itu, lalu menolak setiap post berisi kata tersebut",
+          "Menolak rekomendasi mobil itu, lalu menolak setiap post berisi kata tersebut",
+          "Membisukan kata \"mobil\", lalu melepas akun yang memakai kata tersebut",
+          "Menolak rekomendasi mobil itu, lalu membisukan kata tersebut"
+        ],
+        "answer_index": 3,
+        "explanation": "Umpan balik Not interested dipakai untuk rekomendasi yang tidak relevan. Mute dipakai untuk gangguan yang berulang, baik dari akun maupun dari kata tertentu. Yang perlu kamu lihat adalah apakah gangguannya datang terus.",
+        "evidence_quote": "Untuk gangguan yang berulang dari akun atau kata tertentu, pakai mute yang sesuai.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu post dari akun yang belum kamu kenal ternyata sangat membantumu. Apa yang sebaiknya kamu lakukan sebelum menekan follow?",
+        "options": [
+          "Memberi like dulu supaya post lain darinya muncul",
+          "Membaca beberapa post lain dari akun tersebut",
+          "Memeriksa siapa saja yang sudah mengikuti akun itu",
+          "Memastikan post tadi mendapat banyak tanggapan"
+        ],
+        "answer_index": 1,
+        "explanation": "Follow menambah sumber ke bacaanmu, jadi nilai dulu akunnya lewat beberapa post. Satu post yang bagus belum memberi gambaran itu. Daftar pengikut dan banyaknya tanggapan tidak menggantikan pemeriksaan tersebut.",
+        "evidence_quote": "Follow sebuah akun setelah memeriksa beberapa post-nya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Setelah menata sumber bacaan selama beberapa hari, kamu ingin tahu apakah usahamu berhasil. Hal mana yang paling pantas dijadikan ukuran?",
+        "options": [
+          "Bookmark berisi lebih banyak bacaan dari sumber resmi",
+          "Kamu betah membaca lebih lama di setiap sesi",
+          "Topik di feed sudah sesuai dengan tujuan yang kamu tulis",
+          "Ada bacaan yang kamu mengerti lalu kamu pakai"
+        ],
+        "answer_index": 3,
+        "explanation": "Hasil dinilai dari bacaan yang dipahami dan digunakan. Topik yang sesuai pun belum berarti ada yang kamu pahami atau pakai. Sesi yang panjang dan simpanan yang bertambah juga belum menunjukkannya.",
+        "evidence_quote": "Nilai hasilnya dari bacaan yang kamu pahami dan gunakan, dan abaikan seberapa menarik feed terasa.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah membaca kode X yang dibuka untuk umum, seseorang mengaku tahu persis cara mengatur isi feed-nya. Apa yang membuat pengakuan itu terlalu jauh?",
+        "options": [
+          "Kode itu belum pernah diperbarui sejak pertama kali dibuka pada tahun 2023",
+          "Sebagian pengaturan dan eksperimen yang aktif tidak terlihat di kode itu",
+          "Kode itu memuat seluruh sistem, tetapi hanya pengembang yang bisa mengubahnya",
+          "Kode itu hanya memuat sistem lama, sedangkan kode yang baru masih tertutup"
+        ],
+        "answer_index": 1,
+        "explanation": "Kedua repositori publik tidak memperlihatkan seluruh konfigurasi dan eksperimen yang aktif. Kode lama memang diperbarui setelah 2023 dan ada repositori baru sejak Januari 2026, tetapi keduanya tetap belum lengkap.",
+        "evidence_quote": "Tidak satu pun dari kedua repositori itu memperlihatkan seluruh konfigurasi dan eksperimen yang aktif",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_jalur-baca-selain-for-you.html": [
+      {
+        "question": "Seorang pengguna lama merasa X hanya berisi For You, padahal ada jalur baca lain. Berdasarkan halaman bantuan X, apa yang paling menjelaskan perasaan itu?",
+        "options": [
+          "Aplikasi kembali ke For You setiap kali dibuka",
+          "Sistem menilai For You paling cocok baginya",
+          "Aplikasi membuka lagi tab yang terakhir ia pakai",
+          "Jalur lain baru terbuka setelah ia rajin memakai For You"
+        ],
+        "answer_index": 2,
+        "explanation": "Halaman bantuan X menyebut aplikasi membuka kembali tab yang terakhir dipakai. Kalau sejak awal seseorang hanya menggulir For You, kebiasaan itu terus berulang. Seandainya ia menutup aplikasi dari Following, tab itulah yang terbuka lagi.",
+        "evidence_quote": "X membuka kembali tab yang terakhir kamu pakai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mendengar sebuah layanan surel sempat mati kemarin sore dan ingin melacak kabar awalnya. Jalur mana yang paling pas untuk kebutuhan ini?",
+        "options": [
+          "Explore dan Trends",
+          "Search",
+          "Following",
+          "For You"
+        ],
+        "answer_index": 1,
+        "explanation": "Kamu sudah membawa peristiwa tertentu yang ingin ditelusuri, dan itulah kebutuhan yang dilayani Search. Explore dan Trends cocok saat kamu ingin tahu apa yang sedang ramai, sebelum punya pertanyaan sendiri.",
+        "evidence_quote": "Kamu sudah punya pertanyaan atau peristiwa yang ingin ditelusuri",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu mengikuti ratusan akun dari berbagai bidang. Malam ini kamu hanya ingin membaca sepuluh akun astronomi di antaranya. Jalur mana yang paling langsung?",
+        "options": [
+          "Search, sebab kata astronomi membatasi hasilnya ke sepuluh akun itu",
+          "Following, sebab semua akunnya sudah kamu pilih sendiri",
+          "For You, sebab sistem bisa menebak minatmu pada astronomi",
+          "List, sebab isinya post dari anggota yang kamu masukkan"
+        ],
+        "answer_index": 3,
+        "explanation": "List menampilkan post dari sekumpulan akun tertentu, sehingga cocok untuk membaca satu bidang. Following memang berisi akun pilihanmu, tetapi kesepuluh akun astronomi itu akan bercampur dengan ratusan akun lain.",
+        "evidence_quote": "Kamu ingin membaca satu bidang dari sekumpulan akun tertentu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "README dari repositori lama menyebut Following disusun dengan post terbaru di atas. Apa yang bisa kamu simpulkan tentang aplikasi di ponselmu hari ini?",
+        "options": [
+          "Susunannya mungkin begitu, tetapi README itu belum membuktikannya",
+          "Susunannya mungkin sudah berubah, sebab repositori baru menjelaskan urutan lain",
+          "Susunannya mungkin mengikuti skor, sebab Following digabung dengan For You",
+          "Susunannya masih begitu, sebab halaman bantuan X menyebut urutan yang sama"
+        ],
+        "answer_index": 0,
+        "explanation": "Keterangan itu menggambarkan implementasi lama yang belum tentu berlaku sekarang. Halaman bantuan X tidak menyebut urutan kronologis, dan repositori baru tidak menjelaskan Following, jadi keduanya tidak bisa memastikan susunan hari ini.",
+        "evidence_quote": "Perlakukan keterangan urutan ini sebagai gambaran implementasi lama yang belum tentu berlaku pada aplikasi yang kamu buka hari ini.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Temanmu berpindah ke Following karena mendengar tab itu kronologis, lalu kaget masih menemukan iklan. Berdasarkan README repositori lama, apa penjelasannya?",
+        "options": [
+          "Iklan hanya hilang bila ia membaca lewat sebuah List",
+          "Urutan waktu tidak menentukan ada atau tidaknya iklan",
+          "Iklan di sana datang dari akun yang ia ikuti",
+          "Iklan muncul karena tab itu kembali memakai urutan skor"
+        ],
+        "answer_index": 1,
+        "explanation": "Kronologis hanya menerangkan susunan post. README yang sama menyebut iklan bisa muncul di For You, Following, dan Lists. Yang tidak muncul di Lists adalah saran akun, jadi pindah ke List pun tidak menjamin bebas iklan.",
+        "evidence_quote": "Artinya, kronologis tidak sama dengan bebas iklan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mencari kabar tentang penutupan jalan dan baru melihat satu tab hasil pencarian. Post teratasnya menyebut jalan sudah dibuka. Langkah apa yang sebaiknya menyusul?",
+        "options": [
+          "Membandingkannya dengan tab hasil lain sebelum menyimpulkan",
+          "Mengecek Trends, lalu memakai kabar itu bila topiknya sedang naik",
+          "Membuka profil penulisnya, lalu memakai kabar itu bila akunnya besar",
+          "Mempersempit kata kuncinya, lalu memakai post yang tetap teratas"
+        ],
+        "answer_index": 0,
+        "explanation": "Hasil pencarian terbagi ke beberapa tab, termasuk Top dan Latest, jadi satu tab saja belum cukup untuk menarik kesimpulan. Topik yang sedang naik di Trends pun tidak membuktikan bahwa sebuah kabar benar.",
+        "evidence_quote": "jadi biasakan membuka keduanya sebelum menarik kesimpulan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Trends versi personal di akunmu memuat turnamen kriket, padahal kamu tidak pernah mengikuti olahraga itu. Penjelasan mana yang sesuai dengan halaman bantuan X tentang Trends?",
+        "options": [
+          "Trends personal mengikuti lokasi saja, tanpa melihat minatmu",
+          "Lokasi dan kelompok pengguna serupa juga ikut memengaruhinya",
+          "Trends personal mengutamakan topik yang belum kamu kenal",
+          "Trends personal disusun dari topik terpopuler di seluruh dunia"
+        ],
+        "answer_index": 1,
+        "explanation": "Halaman itu menyebut empat hal: Topics yang kamu ikuti, engagement terbaru, minat kelompok pengguna serupa, dan lokasi. Campuran seluas itu membuat Trends personal tetap bisa memuat hal di luar minatmu.",
+        "evidence_quote": "Karena campurannya seluas itu, Trends personal tetap bisa memuat hal di luar minatmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karena bosan, kamu melaporkan sebuah tren gosip sebagai Harmful or spammy. Berdasarkan halaman bantuan X, mengapa langkah itu bermasalah?",
+        "options": [
+          "Laporannya mengganti lokasi yang dipakai Trends",
+          "Laporannya hanya mengubah Trends milikmu sendiri",
+          "Laporannya menghapus Topics yang sudah kamu ikuti",
+          "Laporannya memengaruhi Trends di seluruh X"
+        ],
+        "answer_index": 3,
+        "explanation": "Harmful or spammy adalah laporan yang memengaruhi Trends di seluruh X, jadi pakai hanya bila alasannya benar. Untuk tren yang sekadar tidak kamu sukai ada Not interested, yang hanya mengubah Trends yang kamu lihat sendiri.",
+        "evidence_quote": "adalah laporan yang memengaruhi Trends di seluruh X",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah tagar tentang kebijakan baru berada di posisi atas Trends. Apa yang bisa kamu simpulkan dari posisi itu saja?",
+        "options": [
+          "Isi kebijakan itu didukung banyak pengguna",
+          "Kabar tentangnya sudah dikuatkan banyak sumber",
+          "Percakapan tentangnya sedang meningkat",
+          "Kebijakan itu penting bagi banyak orang"
+        ],
+        "answer_index": 2,
+        "explanation": "Trends menampilkan percakapan yang sedang naik. Posisi tinggi tidak membuktikan bahwa kabarnya penting atau benar. Sebelum menyebarkannya, periksa apa yang terjadi, siapa sumber pertamanya, dan kapan informasi itu muncul.",
+        "evidence_quote": "Menampilkan percakapan yang sedang naik, dalam versi personal dan versi berbasis lokasi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama sebulan seseorang hanya membaca dari List yang anggotanya ia pilih sendiri. Kesimpulan mana yang melampaui apa yang bisa diberikan List?",
+        "options": [
+          "Ia bisa mulai membaca tanpa menunggu For You membaik",
+          "Ia lebih leluasa menentukan siapa yang dibacanya",
+          "Isi bacaannya lebih benar daripada isi For You",
+          "Ia tetap perlu Search untuk pertanyaan baru"
+        ],
+        "answer_index": 2,
+        "explanation": "List dan Following memberi kendali atas kumpulan penulis. Kebenaran isi post mereka adalah urusan lain yang tetap perlu kamu periksa sendiri, termasuk ketika penulisnya kamu pilih dengan hati-hati.",
+        "evidence_quote": "Following dan List memberimu kendali lebih langsung atas kumpulan penulis, tetapi kebenaran isinya tetap perlu kamu periksa sendiri.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_perjalanan-post-menuju-for-you.html": [
+      {
+        "question": "Penyusunan feed digambarkan dalam lima tahap, dan penyaringan ada di tahap keempat, setelah prediksi. Seseorang lalu yakin tidak ada post yang disaring sebelum diberi skor. Apa yang keliru?",
+        "options": [
+          "Filter di kode hanya bekerja saat penilaian gagal",
+          "Sebagian filter di kode sudah bekerja sebelum penilaian",
+          "Filter di kode baru bekerja setelah layar selesai disusun",
+          "Filter dan penilaian di kode dikerjakan oleh satu model yang sama"
+        ],
+        "answer_index": 1,
+        "explanation": "Lima tahap itu adalah peta konsep, dan urutan eksekusi di kode tidak persis sama. Sebagian filter berjalan lebih awal. Yang dipakai saat penilaian gagal adalah jalur cadangan, misalnya pipeline kronologis terbalik.",
+        "evidence_quote": "Sebagian filter sudah berjalan sebelum penilaian, dan kode juga punya jalur cadangan serta jalur bersyarat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Andai tahap pengisian fitur (feature hydration) dilewati, apa akibat yang paling langsung?",
+        "options": [
+          "Model menebak tanpa bekal hubungan dan riwayatmu",
+          "Calon post dari luar jaringanmu tidak pernah terkumpul",
+          "Layar mudah dikuasai post dari satu penulis",
+          "Iklan dan saran akun tidak tercampur dengan post lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Tahap ini melengkapi setiap kandidat dengan informasi seperti hubungan antarpengguna, konteks post, dan riwayat aktivitas, yang lalu dipakai model. Mengumpulkan calon, menjaga keragaman, dan mencampur iklan dikerjakan pada tahap lain.",
+        "evidence_quote": "Setiap kandidat dilengkapi informasi pendukung, seperti hubungan antarpengguna, konteks post, dan riwayat aktivitas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pagi ini kamu membalas beberapa post tentang kopi. Apa kaitannya dengan feed yang kamu minta siang nanti?",
+        "options": [
+          "Balasan itu mengubah feed penulisnya, sedangkan feed-mu tetap",
+          "Balasan itu bisa ikut menjadi bahan penyusunannya",
+          "Balasan itu dipakai setelah penulisnya menanggapimu",
+          "Balasan itu menempatkan post kopi di puncak"
+        ],
+        "answer_index": 1,
+        "explanation": "Aktivitas setelah membaca bisa menjadi bahan untuk permintaan feed berikutnya, seperti tamu yang ikut menulis resep pesanan selanjutnya. Namun, menjadi bahan tidak sama dengan menjamin urutan, karena masih ada prediksi, penyaringan, dan penataan ulang.",
+        "evidence_quote": "Setelah kamu membaca atau berinteraksi dengan sebuah post, aktivitas itu bisa menjadi bahan untuk permintaan feed berikutnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Aku belum pernah menyukai apa pun dari akun ini, jadi kemunculannya di For You pasti kesalahan sistem.\" Tanggapan mana yang paling tepat?",
+        "options": [
+          "Post-nya diambil acak supaya isi layarmu lebih bervariasi",
+          "Post-nya masuk sebagai iklan, sebab akunnya tidak kamu ikuti",
+          "Post-nya bisa masuk lewat jaringan atau kemiripan perilaku",
+          "Post-nya masuk karena penulisnya lebih dulu mengikutimu"
+        ],
+        "answer_index": 2,
+        "explanation": "Kandidat datang dari akun yang kamu ikuti dan juga dari luar jaringanmu. Aktivitas orang di sekitar jaringanmu atau pola perilaku yang mirip bisa membawa post dari akun asing, tanpa kamu pernah menyukainya.",
+        "evidence_quote": "Kamu tidak perlu pernah menyukai akun tersebut, karena kandidatnya bisa masuk lewat jaringan atau kemiripan perilaku.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Model memperkirakan kamu lebih mungkin merespons post P daripada post Q. Ternyata Q tampil lebih dulu di For You. Berdasarkan gambaran di repositori lama, apa yang bisa menjelaskannya?",
+        "options": [
+          "Hasil prediksi dipakai untuk menyaring, sedangkan urutan mengikuti jam terbit",
+          "Hasil prediksi baru dihitung sesudah susunan layarnya selesai dibuat",
+          "Hasil prediksi masih disesuaikan, misalnya demi keragaman penulis",
+          "Hasil prediksi hanya dihitung untuk post yang datang dari luar jaringanmu"
+        ],
+        "answer_index": 2,
+        "explanation": "Setelah prediksi, Home Mixer masih melakukan penyesuaian seperti keragaman penulis, keseimbangan konten, dan kelelahan umpan balik. Karena itu, urutan akhir belum tentu sama dengan urutan prediksinya.",
+        "evidence_quote": "Home Mixer mencegahnya dengan beberapa penyesuaian, antara lain keragaman penulis, keseimbangan konten, kelelahan umpan balik (feedback fatigue)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah akun memasang dua tangkapan layar feed, lalu mengumumkan bahwa reply berbobot tiga kali like. Apa masalah utama dari caranya menyimpulkan?",
+        "options": [
+          "Bobot baru terbaca bila layar dua orang yang berbeda dibandingkan",
+          "Tangkapan layarnya tercampur iklan, sehingga iklannya perlu dikeluarkan dulu",
+          "Dua tangkapan layar terlalu sedikit, sehingga perlu puluhan gambar dari hari lain",
+          "Layar hanya memuat hasil akhir, sedangkan bobotnya tidak terbaca dari sana"
+        ],
+        "answer_index": 3,
+        "explanation": "Tangkapan layar memperlihatkan piring yang sudah tersaji, sementara resep dan takarannya tersimpan di dapur. Menambah gambar atau membandingkan layar orang lain tidak mengatasi hal itu, sebab isinya tetap hasil akhir.",
+        "evidence_quote": "Screenshot sebuah feed juga tidak bisa membuka bobot algoritma, karena yang terlihat hanya piring yang sudah tersaji",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Berdasarkan alur di repositori xai-org/x-algorithm, kandidat mana yang masih bisa lolos dari penyaringan sebelum penilaian?",
+        "options": [
+          "Post tadi pagi dari akun asing yang belum pernah kamu lihat",
+          "Post satu jam lalu yang memuat kata yang sudah kamu bisukan",
+          "Post semalam dari akun yang kamu ikuti dan sudah dikirim kepadamu",
+          "Post lima hari lalu dari akun yang paling sering kamu baca"
+        ],
+        "answer_index": 0,
+        "explanation": "Penyaringan awal di repositori itu membuang post yang lebih tua dari 48 jam, memuat kata yang dibisukan, atau sudah pernah dikirim kepadamu. Akun asing tidak menjadi alasan pembuangan, sebab kandidat memang diambil juga dari luar jaringanmu.",
+        "evidence_quote": "post yang memuat kata yang kamu bisukan, serta post yang sudah pernah kamu lihat atau sudah dikirim kepadamu",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu mengamati perilaku feed yang tidak dijelaskan di repositori mana pun. Kesimpulan mana yang punya dasar?",
+        "options": [
+          "Kode yang dibuka untuk umum sengaja dibuat berbeda",
+          "Aplikasimu masih menjalankan kode dari repositori lama",
+          "Akunmu sedang menjadi peserta eksperimen berskala besar",
+          "Ada bagian sistem berjalan yang tidak dimuat di repositori"
+        ],
+        "answer_index": 3,
+        "explanation": "Konfigurasi per permintaan, model terlatih, data pengguna, dan banyak eksperimen tidak terlihat oleh pembaca kode. Jadi, perilaku yang tidak tercatat di sana masih wajar. Menebak penyebab pastinya butuh bukti yang tidak kamu miliki.",
+        "evidence_quote": "Ingat bahwa tidak satu pun dari kedua repositori ini adalah salinan lengkap sistem yang berjalan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Repositori baru memakai nama komponen yang berbeda dari repositori lama. Apa artinya bagi kamu sebagai pembaca?",
+        "options": [
+          "Tahap menyaring dihapus karena prediksi sudah mewakilinya",
+          "Akun yang dulu kamu bisukan perlu dibisukan ulang satu per satu",
+          "Membisukan akun dan menolak rekomendasi tetap jadi kendalimu",
+          "Post dari akun asing baru muncul setelah kamu menyukainya"
+        ],
+        "answer_index": 2,
+        "explanation": "Alur besarnya sama, yaitu mengumpulkan, menyaring, menilai, menyaring visibilitas, lalu mencampur. Mute, blokir, kata yang dibisukan, dan not interested tetap menjadi kendali utama pembaca. Yang berganti antara lain nama komponen pengambil post dan pembuat prediksi.",
+        "evidence_quote": "Mute, blokir, kata yang dibisukan, dan \"not interested\" tetap menjadi kendali utamamu sebagai pembaca.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setahun lalu kamu rajin membaca soal sepeda, sedangkan beberapa minggu ini kamu lebih banyak membaca soal memasak. Menurut repositori baru, apa yang ikut membentuk tebakan model?",
+        "options": [
+          "Rata-rata minatmu sejak akun dibuat",
+          "Deretan aktivitasmu yang paling baru",
+          "Topik mayoritas akun yang kamu ikuti",
+          "Topik yang paling lama kamu tekuni"
+        ],
+        "answer_index": 1,
+        "explanation": "Di repositori baru, model membaca urutan aktivitas terbarumu, sehingga kebiasaan baca belakangan ini ikut menentukan tebakannya. Kebiasaan memasakmu yang baru sudah termasuk di dalamnya.",
+        "evidence_quote": "model membaca urutan aktivitas terbarumu, sehingga kebiasaan baca belakangan ini ikut menentukan apa yang ditebak",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_sinyal-saat-kamu-membaca.html": [
+      {
+        "question": "Semalam kamu mengikuti satu akun, membalas satu post, membagikan ulang satu tulisan, dan mampir ke profil penulisnya. Tindakan mana yang tergolong implisit?",
+        "options": [
+          "Mampir ke profil penulisnya",
+          "Mengikuti akun yang ditemui",
+          "Membalas post yang dibaca",
+          "Membagikan ulang tulisannya"
+        ],
+        "answer_index": 0,
+        "explanation": "Tindakan implisit muncul begitu saja selama membaca, seperti mengklik post, menonton video, dan mengunjungi profil. Repost, reply, dan follow dilakukan dengan sengaja dan terlihat, jadi ketiganya eksplisit.",
+        "evidence_quote": "Tindakan implisit muncul begitu saja selama membaca, misalnya saat kamu mengklik post, menonton video, atau mampir ke profil seseorang.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Di implementasi lama, sistem memperkirakan peluang kamu membalas sebuah post sebelum post itu tampil. Peran apa yang dipegang reply dalam perkiraan itu?",
+        "options": [
+          "Masukan untuk mencari calon post",
+          "Label umpan balik yang bernada negatif",
+          "Data yang dicatat dari kejadian",
+          "Keluaran yang diprediksi model"
+        ],
+        "answer_index": 3,
+        "explanation": "Satu tindakan bisa dicatat, dipakai sebagai masukan, atau diprediksi. Di sini kamu belum membalas apa pun, jadi belum ada yang bisa dicatat. Reply hadir sebagai perkiraan tentang apa yang mungkin kamu lakukan.",
+        "evidence_quote": "sebagian besar berupa perkiraan peluang kamu melakukan sesuatu terhadap sebuah post",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menemukan \"share\" dalam daftar tindakan yang dicatat sistem, lalu menulis bahwa share adalah penentu utama feed. Apa yang masih perlu dibuktikan sebelum kesimpulan itu bisa dibuat?",
+        "options": [
+          "Seberapa besar pengaruh share terhadap rekomendasi",
+          "Apakah share dilakukan pengguna dengan sengaja",
+          "Apakah share juga termasuk tindakan yang diprediksi",
+          "Apakah share tercatat pada setiap jenis post"
+        ],
+        "answer_index": 0,
+        "explanation": "Tercatat, dipakai sebagai masukan, dan diprediksi adalah tiga peran yang berbeda, dan tidak satu pun menunjukkan besar pengaruhnya. Menyebut sebuah tindakan sebagai faktor utama butuh bukti tentang pengaruh itu.",
+        "evidence_quote": "Tercatat tidak otomatis berarti menjadi faktor utama.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu tidak sengaja memberi like pada post tentang catur, lalu menekan unlike. Harapan mana yang masuk akal?",
+        "options": [
+          "Like-nya tetap dihitung, sebab unlike tidak tercantum sebagai sinyal",
+          "Like-nya terkoreksi, sedangkan tebakan minatnya bisa bertahan",
+          "Like-nya baru terkoreksi setelah kamu juga menolak rekomendasinya",
+          "Like-nya terkoreksi, sehingga tebakan minatnya kembali seperti semula"
+        ],
+        "answer_index": 1,
+        "explanation": "Unlike berguna untuk mengoreksi like yang keliru, dan implementasi lama mencantumkannya sebagai sinyal. Namun, jangan berharap minat yang sudah ditebak ikut terhapus. Unlike lebih tepat dipandang sebagai koreksi.",
+        "evidence_quote": "Pakai untuk mengoreksi like yang keliru, tanpa berharap minatmu ikut terhapus",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu menahan layar tepat 30 detik pada setiap post yang ia sukai, sebab ia tahu model memprediksi dwell (lama berhenti). Saran mana yang sesuai?",
+        "options": [
+          "Menahannya lebih lama pada topik yang paling ia butuhkan",
+          "Membaca sewajarnya tanpa target detik",
+          "Menggantinya dengan membuka profil penulisnya",
+          "Menetapkan target detik yang berbeda untuk tiap topik"
+        ],
+        "answer_index": 1,
+        "explanation": "Implementasi lama memang memprediksi dwell, tetapi hal itu tidak memberi patokan detik yang perlu dikejar. Mengganti targetnya dengan durasi atau tindakan lain masih mengulang masalah yang sama.",
+        "evidence_quote": "Baca sewajarnya, tidak perlu menahan layar sekian detik",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah utas tentang acara pencarian bakat membuatmu kesal dan kamu ingin topiknya berkurang di feed. Langkah mana yang paling sejalan dengan keinginan itu?",
+        "options": [
+          "Menolak rekomendasinya, lalu tetap memantau setiap balasan",
+          "Membalas sekali dengan tegas supaya penolakanmu terbaca",
+          "Menolak rekomendasinya, lalu berhenti membuka utas itu",
+          "Membaca balasannya tanpa like supaya tidak terhitung minat"
+        ],
+        "answer_index": 2,
+        "explanation": "Klik, waktu baca, dan reply tetap bisa masuk riwayat meski dilakukan karena kesal. Umpan balik Not interested sesuai untuk rekomendasi seperti ini, tetapi keterlibatan yang tidak perlu juga perlu dipangkas.",
+        "evidence_quote": "Kalau ingin topik itu berkurang, pilih umpan balik yang sesuai dan pangkas keterlibatan yang tidak perlu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang pengguna sekali menulis komentar marah di post politik. Ia lalu yakin feed-nya bakal dipenuhi politik. Penilaian mana yang paling pas?",
+        "options": [
+          "Komentarnya bisa tercatat, tetapi nada marahnya dibaca sebagai penolakan",
+          "Komentarnya bisa tercatat, dan tiap komentar terbukti menambah topik itu",
+          "Komentarnya belum tercatat, sebab ia tidak mengikuti penulis post itu",
+          "Komentarnya bisa tercatat, tetapi feed penuh politik belum tentu terjadi"
+        ],
+        "answer_index": 3,
+        "explanation": "Sistem mencatat interaksi tanpa memahami alasannya, jadi nada marah tidak otomatis terbaca sebagai penolakan. Di sisi lain, komentar marah tidak selalu berujung pada lebih banyak post bertopik sama.",
+        "evidence_quote": "Sistem mencatat interaksinya tanpa memahami alasannya, walau komentar marah tidak selalu berujung pada lebih banyak post bertopik sama.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu membuka sebuah post berisi klaim meragukan, lalu menyalin tautannya ke catatan pribadi dan tidak memakai bookmark. Apa akibat cara itu bagi jejakmu di X?",
+        "options": [
+          "Bookmark terhindar, dan klik saat membukanya ikut batal",
+          "Bookmark terbentuk sendiri begitu tautannya disalin",
+          "Bookmark terhindar, tetapi klik saat membukanya tetap ada",
+          "Klik saat membukanya dicatat sebagai tanda kamu ragu"
+        ],
+        "answer_index": 2,
+        "explanation": "Menyalin tautan menghindari tindakan bookmark, tetapi klik yang sudah terjadi tidak ikut batal. Catatan pribadimu ada di luar X, dan sistem tidak mengetahui niatmu saat membuka sebuah post.",
+        "evidence_quote": "Cara ini menghindari tindakan bookmark, tetapi klik yang sudah terjadi tidak ikut batal",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Catatanmu berisi ratusan tautan tentang keamanan akun. Saat hendak memakainya, kamu tidak ingat mana yang sudah terbukti. Kebiasaan apa yang seharusnya mencegah masalah ini?",
+        "options": [
+          "Mencatat tanggal setiap kali sebuah tautan disimpan",
+          "Menandai setiap tautan dengan tahap pemeriksaannya",
+          "Mengelompokkan tautan menurut nama penulisnya",
+          "Memindahkan semua tautan ke bookmark supaya tersimpan di X"
+        ],
+        "answer_index": 1,
+        "explanation": "Setiap tautan sebaiknya punya satu status: belum dicek, sudah dicek, atau siap digunakan. Nama penulis dan tanggal simpan merapikan catatan, tetapi tidak memberi tahu apakah klaimnya sudah kamu periksa.",
+        "evidence_quote": "Di mana pun kamu menyimpan, beri setiap tautan satu status, entah belum dicek, sudah dicek, atau siap digunakan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah komentar kode menyatakan tindakan dihitung untuk rekomendasi hanya bila terjadi pada post yang disajikan di Home. Kamu membuka post lewat tautan dari grup obrolan, lalu memberi like. Apa kesimpulan yang tepat?",
+        "options": [
+          "Like itu dihitung untuk rekomendasi, sebab like adalah tindakan eksplisit",
+          "Like itu tidak tersimpan di akunmu, sebab post-nya dibuka dari luar Home",
+          "Like itu tidak dihitung untuk rekomendasi, sejauh komentar itu berlaku",
+          "Like itu baru dihitung untuk rekomendasi setelah kamu kembali ke Home"
+        ],
+        "answer_index": 2,
+        "explanation": "Batas dalam komentar itu adalah tempat post disajikan, sehingga jenis tindakannya tidak mengubah hasil. Yang dibahas pun hanya hitungan untuk rekomendasi. Komentar kode juga belum tentu berlaku untuk seluruh sistem produksi.",
+        "evidence_quote": "Sebuah tindakan baru dihitung untuk rekomendasi bila terjadi pada post yang disajikan di timeline Home",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/05_cara-sistem-menebak-minat.html": [
+      {
+        "question": "Akun resep masakan dan akun berkebun ditempatkan SimClusters dalam satu komunitas. Apa yang paling mungkin menjadi dasarnya?",
+        "options": [
+          "Keduanya memakai kosakata yang mirip dalam post-nya",
+          "Keduanya mendaftarkan diri pada kategori yang sama",
+          "Keduanya cenderung diikuti oleh pembaca yang sama",
+          "Keduanya sering saling membalas"
+        ],
+        "answer_index": 2,
+        "explanation": "SimClusters mengelompokkan akun berdasarkan siapa yang mengikutinya. Isi post dan percakapan antarakun tidak menjadi dasar pengelompokan ini, jadi dua topik yang berbeda pun bisa berada dalam satu komunitas.",
+        "evidence_quote": "Kalau sekumpulan akun cenderung diikuti oleh pembaca yang sama, akun-akun itu dianggap satu komunitas.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu mencari cara bergabung ke komunitas fotografi di SimClusters. Mengapa pencarian itu tidak akan berhasil?",
+        "options": [
+          "Komunitas itu hanya terbuka untuk akun produsen",
+          "Komunitas itu hanya menerima pembaca satu minat",
+          "Komunitas itu hanya berisi akun yang saling mengikuti",
+          "Komunitas itu hanya pola yang terbaca dari data"
+        ],
+        "answer_index": 3,
+        "explanation": "Kata \"komunitas\" di sini berbeda dari grup yang punya pintu masuk. Ia muncul dari hitungan atas data, lalu kedekatan seorang pembaca dengannya diperkirakan dalam bentuk angka.",
+        "evidence_quote": "Komunitas di sini hanyalah pola yang muncul dari data, sehingga kamu tidak bisa bergabung ke dalamnya seperti masuk grup.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Akun yang kamu ikuti kebanyakan membahas pemrograman, ditambah beberapa akun kuliner. Bagaimana SimClusters menggambarkan minatmu?",
+        "options": [
+          "Masuk ke pemrograman saja, sebagai minat terkuat",
+          "Masuk ke satu komunitas gabungan dari keduanya",
+          "Dekat dengan keduanya, dengan kadar yang berbeda",
+          "Berpindah komunitas setiap kali bacaanmu berganti"
+        ],
+        "answer_index": 2,
+        "explanation": "Seorang pembaca bisa dekat dengan beberapa komunitas sekaligus, dan yang dihitung adalah kadar untuk masing-masing. Minat yang lebih lemah tetap mendapat angkanya sendiri.",
+        "evidence_quote": "Kamu bisa dekat dengan komunitas pemrograman, sepak bola, dan kuliner sekaligus, dengan kadar yang berbeda untuk masing-masing.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kadar minat dihitung dengan menjumlahkan angka KnownFor dari akun yang diikuti. Akun P: sains 0,8 dan musik 0. Akun Q: sains 0,3 dan musik 0,5. Akun R: sains 0 dan musik 0,9. Seorang pembaca mengikuti P dan Q saja. Berapa kadar minatnya?",
+        "options": [
+          "Sains 0,8 dan musik 0,9",
+          "Sains 1,1 dan musik 1,4",
+          "Sains 0,8 dan musik 0,5",
+          "Sains 1,1 dan musik 0,5"
+        ],
+        "answer_index": 3,
+        "explanation": "Tabel follow menentukan akun mana yang ikut dijumlahkan, jadi hanya P dan Q yang dihitung. Sains menjadi 0,8 + 0,3 = 1,1 dan musik 0 + 0,5 = 0,5. Angka musik 1,4 muncul kalau akun R ikut dijumlahkan, padahal ia tidak diikuti.",
+        "evidence_quote": "Perkalian tabel follow dengan tabel KnownFor menghasilkan tabel InterestedIn, yaitu perkiraan minatmu per komunitas.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sebuah post resep baru terbit. Para penyuka pertamanya kebanyakan orang yang minatnya condong ke sepak bola. Ke mana representasi post itu bergerak di SimClusters?",
+        "options": [
+          "Ke komunitas penulisnya, sejak post itu diterbitkan",
+          "Tidak bergerak, sampai penggemar kuliner menyukainya",
+          "Ke sepak bola, mengikuti minat para penyukanya",
+          "Ke kuliner, mengikuti topik isi post"
+        ],
+        "answer_index": 2,
+        "explanation": "Representasi post kosong saat baru terbit, lalu ditambah vektor InterestedIn milik setiap orang yang menyukainya. Jadi, yang mengarahkannya adalah minat para penyuka, walaupun isi post membahas resep.",
+        "evidence_quote": "Setiap kali seseorang menyukainya, vektor InterestedIn milik orang itu ditambahkan ke representasi post.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Vektor akun P adalah (1, 2) dan vektor akun Q adalah (10, 20). Bagaimana cosine similarity menilai keduanya?",
+        "options": [
+          "Kurang mirip, sebab selisih di kolom kedua lebih besar",
+          "Sangat mirip, sebab besar angkanya tersisihkan",
+          "Sangat berbeda, sebab angkanya terpaut jauh",
+          "Tidak bisa dinilai, sebab panjang vektornya berbeda"
+        ],
+        "answer_index": 1,
+        "explanation": "Pembagian dengan panjang masing-masing vektor menyingkirkan besar angka, sehingga yang tersisa adalah kesamaan arah. Pola 1 banding 2 sama dengan 10 banding 20. Panjang yang berbeda tidak menghalangi hitungan, asalkan tidak ada vektor nol.",
+        "evidence_quote": "Penyebut berisi panjang masing-masing vektor, sehingga besar angkanya tersisihkan dan yang tersisa hanya kesamaan arah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Hitungan sistem menyatakan dua post tentang merawat baterai laptop sangat mirip. Apa yang boleh kamu simpulkan?",
+        "options": [
+          "Manfaat kedua post itu sebanding",
+          "Pola data kedua post itu searah",
+          "Mutu sumber kedua post itu setara",
+          "Saran di kedua post itu sejalan"
+        ],
+        "answer_index": 1,
+        "explanation": "Mirip dalam hitungan ini hanya menyangkut arah pola datanya. Dua post yang mirip belum tentu mengatakan hal yang sama, sama benar, atau sama bermanfaat bagimu. Isinya tetap perlu dibaca dan diperiksa satu per satu.",
+        "evidence_quote": "Mirip dalam hitungan ini berarti pola datanya searah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu berulang kali membuka profil seorang komentator tanpa follow, like, atau reply. Di repositori lama, perkiraan apa yang bisa memakai kunjungan itu sebagai bahan?",
+        "options": [
+          "Peluang kamu berinteraksi dengan akun tersebut",
+          "Representasi post terbaru dari akun tersebut",
+          "Komunitas yang membuat akun tersebut dikenal",
+          "Kemiripan akun tersebut dengan akun produsen lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Real Graph menebak apakah satu pengguna akan berinteraksi dengan pengguna lain, dan bahannya mencakup sinyal privat seperti kunjungan profil. Komunitas dan kemiripan akun di SimClusters berangkat dari pola follow, sedangkan representasi post terisi dari like.",
+        "evidence_quote": "Kunjungan profil yang kamu lakukan diam-diam pun ikut menjadi bahan perkiraan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua tahun lalu kamu sering membalas sebuah akun komedi, tetapi sekarang jarang. Bagaimana Real Graph di repositori lama memperlakukan riwayat itu?",
+        "options": [
+          "Dihapus setelah melewati batas tanggal",
+          "Ikut dihitung setara dengan riwayat yang baru",
+          "Disimpan dan baru dihitung saat kamu kembali",
+          "Ikut dihitung dengan bobot yang makin kecil"
+        ],
+        "answer_index": 3,
+        "explanation": "Riwayat interaksi digabung sebagai jumlah yang meluruh (decayed sum). Pengaruhnya menyusut seiring waktu tanpa hilang mendadak pada satu tanggal, seperti pustakawan yang masih ingat kebiasaan pinjammu dulu.",
+        "evidence_quote": "Aktivitas lama tetap dihitung, tetapi bobotnya makin kecil seiring waktu, dan tidak lenyap begitu saja pada tanggal tertentu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua orang yang tidak saling kenal kebetulan memiliki riwayat interaksi yang sama persis. Menurut penjelasan tentang retrieval Phoenix di repositori baru, bagaimana keduanya direpresentasikan?",
+        "options": [
+          "Serupa, karena bahannya adalah apa yang mereka interaksikan",
+          "Serupa, karena yang dibandingkan adalah akun yang mereka ikuti",
+          "Berbeda, karena setiap ID pengguna memiliki embedding sendiri",
+          "Berbeda, karena keduanya berada di jaringan follow yang terpisah"
+        ],
+        "answer_index": 0,
+        "explanation": "Phoenix merepresentasikan pengguna lewat jejak interaksinya, tanpa embedding khusus untuk ID pengguna. Karena riwayat keduanya sama, tidak ada nomor akun yang membedakan representasinya.",
+        "evidence_quote": "kamu direpresentasikan oleh apa yang pernah kamu interaksikan, tanpa embedding khusus untuk ID pengguna",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/06_skor-rekomendasi-bukan-ukuran-manfaat.html": [
+      {
+        "question": "Model di implementasi lama sedang menilai sebuah tutorial merakit rak sebagai calon isi feed-mu. Pertanyaan mana yang sebenarnya dijawab model?",
+        "options": [
+          "Seberapa mungkin kamu akan membalas post ini?",
+          "Seberapa cocok post ini dengan tujuan belajarmu?",
+          "Seberapa tepat langkah-langkah di dalam post ini?",
+          "Seberapa banyak like yang sudah didapat post ini?"
+        ],
+        "answer_index": 0,
+        "explanation": "Yang diprediksi adalah responsmu terhadap sebuah kandidat, seperti like, reply, atau lama berhenti. Kebenaran isi, manfaatnya untuk belajarmu, dan jumlah like yang sudah terkumpul tidak menjadi pertanyaannya.",
+        "evidence_quote": "Pertanyaannya adalah seberapa mungkin kamu memberi respons tertentu terhadap kandidat ini.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menjumlahkan bobot kali prediksi untuk semua respons berbobot positif, lalu yakin hasilnya sama dengan urutan feed di implementasi lama. Apa yang ia lewatkan?",
+        "options": [
+          "Penanganan prediksi negatif dan pengali yang menyusul",
+          "Waktu terbit post, yang menentukan urutan akhirnya",
+          "Jumlah like yang sudah terkumpul pada masing-masing post",
+          "Bobot baku yang berlaku sama untuk seluruh pengguna"
+        ],
+        "answer_index": 0,
+        "explanation": "Penjumlahan itu hanya bagian positif dari skor lama. Sesudahnya ada prediksi negatif yang ditangani khusus dan sekitar 15 faktor penyesuaian. Bobotnya sendiri diisi lewat konfigurasi, dan sebuah optimizer memberi set bobot per pengguna.",
+        "evidence_quote": "Setelah itu, HeuristicScorer mengalikan sekitar 15 faktor penyesuaian, misalnya untuk post dari luar jaringanmu, reply, keragaman penulis, dan kelelahan umpan balik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di kode lama, parameter bobot bookmark tertulis 0,0. Seseorang menyimpulkan bookmark tidak berpengaruh pada akunnya. Mengapa kesimpulan itu lemah?",
+        "options": [
+          "Nilai itu hasil pembulatan dari angka yang sangat kecil",
+          "Nilai itu berarti pengaruhnya dialihkan ke bobot like",
+          "Nilai itu isian awal yang diganti lewat konfigurasi",
+          "Nilai itu hanya dipakai untuk akun baru"
+        ],
+        "answer_index": 2,
+        "explanation": "Sekitar 30 parameter bobot di berkas itu bernilai awal 0,0, termasuk untuk tindakan lain. Nilai sebenarnya diisi lewat konfigurasi permintaan dan sebuah optimizer, jadi besar pengaruhnya tidak bisa dibaca dari angka awal tersebut.",
+        "evidence_quote": "Nilai sebenarnya diisi lewat konfigurasi permintaan dan sebuah optimizer yang memberi set bobot per pengguna.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam potret 8 Oktober 2026, tabel bobot di repositori baru mencantumkan angka 0,5 untuk like. Temanmu mengartikannya sebagai 0,5 poin untuk setiap like yang ia berikan. Bagaimana angka itu seharusnya dibaca?",
+        "options": [
+          "Sebagai nilai tetap yang ditambahkan ke setiap post",
+          "Sebagai peluang rata-rata seorang pembaca memberi like",
+          "Sebagai pengali jumlah like yang sudah diterima post",
+          "Sebagai pengali peluang bahwa ia akan memberi like"
+        ],
+        "answer_index": 3,
+        "explanation": "Yang dikalikan bobot adalah peluang prediksi sebuah aksi. Jumlah aksi yang sudah terjadi tidak ikut dikalikan, baik like yang kamu berikan maupun yang diterima post. Angka 0,5 juga merupakan bobot, jadi ia tidak menyatakan peluang.",
+        "evidence_quote": "Yang dikalikan dengan bobot adalah peluang prediksi bahwa kamu akan melakukan sebuah aksi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Misalkan bobot like 1 dan bobot reply 4. Peluang prediksi post A: like 0,6 dan reply 0,05. Post B: like 0,2 dan reply 0,2. Post mana yang skornya lebih tinggi sebelum ada penyesuaian lain?",
+        "options": [
+          "Post B, dengan 0,8 berbanding 0,65",
+          "Post B, dengan 1,0 berbanding 0,8",
+          "Post A, dengan 2,45 berbanding 1,0",
+          "Post A, dengan 0,65 berbanding 0,4"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalikan setiap peluang dengan bobotnya, lalu jumlahkan. Post A: 0,6 × 1 + 0,05 × 4 = 0,8. Post B: 0,2 × 1 + 0,2 × 4 = 1,0. Hasil 0,65 berbanding 0,4 muncul kalau peluangnya dijumlahkan tanpa bobot.",
+        "evidence_quote": "Untuk setiap aksi, bobot dikalikan peluang prediksinya, lalu semuanya dijumlahkan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam potret 8 Oktober 2026, bobot report di repositori baru jauh lebih besar daripada bobot like, dengan tanda negatif. Apa alasan ukurannya dibuat sebesar itu?",
+        "options": [
+          "Satu report dirancang untuk membatalkan ratusan like",
+          "Report dikalikan jumlah laporan, sehingga perlu bobot besar agar tegas",
+          "Report menandai isi yang tidak benar, sehingga perlu hukuman yang berat",
+          "Peluang report sangat kecil, sehingga perlu bobot besar agar terasa"
+        ],
+        "answer_index": 3,
+        "explanation": "Komentar di kodenya menjelaskan bahwa bobot mencampur seberapa berharga sebuah aksi dan seberapa jarang aksi itu terjadi. Peluang dasar report lebih dari 1.000 kali lebih kecil daripada like. Membacanya sebagai report yang menghapus sekian like adalah salah baca.",
+        "evidence_quote": "Peluang dasar report lebih dari 1.000 kali lebih kecil daripada like, sehingga bobotnya harus besar agar prediksinya berpengaruh sama sekali.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setahun lagi kamu menemukan tabel bobot dari repositori baru di catatanmu, bertanggal 8 Oktober 2026. Cara mana yang tepat untuk memperlakukannya?",
+        "options": [
+          "Sebagai acuan yang masih berlaku, sebab disalin dari produksi",
+          "Sebagai bobot akunmu sendiri, sebab diisi per pengguna",
+          "Sebagai keadaan pada tanggal itu, yang mungkin sudah berganti",
+          "Sebagai acuan peringkatnya saja, sebab urutannya tidak berganti"
+        ],
+        "answer_index": 2,
+        "explanation": "Isinya nilai bawaan yang disalin dari konfigurasi produksi dan bisa berubah. Angka itu berguna sebagai potret satu waktu. Tidak ada jaminan bahwa nilai maupun urutan besarnya masih sama setahun kemudian.",
+        "evidence_quote": "Nilai-nilai ini disalin dari konfigurasi produksi dan bisa berubah, jadi anggap tabel di atas sebagai potret per 8 Oktober 2026.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua post asli dari penulis berbeda mendapat skor akhir yang sama di repositori baru. Satu dari akun yang kamu ikuti, satu dari luar jaringanmu. Bila faktor lain sama, apa yang terjadi berikutnya?",
+        "options": [
+          "Post dari akun yang kamu ikuti turun demi menjaga keragaman",
+          "Post dari luar jaringan naik supaya kamu menemukan hal baru",
+          "Keduanya seri karena skor akhir sudah final",
+          "Post dari luar jaringan turun karena terkena potongan"
+        ],
+        "answer_index": 3,
+        "explanation": "Skor akhir belum langsung menjadi urutan. Setelahnya masih ada potongan untuk post dari luar jaringan, di samping pengali keragaman penulis dan penataan ulang. Dorongan yang disebut di tahap ini ditujukan bagi penulis baru.",
+        "evidence_quote": "potongan untuk post dari luar jaringanmu (juga untuk reply dan repost dari akun yang kamu ikuti)",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sedang memilih mesin cuci dan mengingat kembali empat post dari kemarin. Post mana yang paling bermanfaat untuk keputusanmu?",
+        "options": [
+          "Post penjual yang menyebut mesinnya awet, yang kamu simpan di bookmark",
+          "Utas adu merek mesin cuci, yang kamu baca sampai habis",
+          "Post pendek bertautan hasil uji listriknya, yang kamu baca sekilas",
+          "Video mesin cuci tanpa keterangan, yang kamu tonton dua kali"
+        ],
+        "answer_index": 2,
+        "explanation": "Lama membaca, menonton ulang, dan bookmark adalah respons. Ukuran manfaat menanyakan hal lain: adakah pengetahuan baru, sumber yang bisa diperiksa, dan keputusan yang lebih jelas. Post yang dibaca sekilas pun bisa memenuhinya.",
+        "evidence_quote": "Apakah ada sumber yang bisa kamu periksa?",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang pembaca menetapkan target harian 20 like dan 5 reply supaya feed-nya \"terlatih\". Saran mana yang paling sesuai untuknya?",
+        "options": [
+          "Membagi target like secara merata ke semua topik minatnya",
+          "Berinteraksi hanya ketika tindakan itu ada gunanya",
+          "Menambah reply dan mengurangi like, sesuai rasio bobotnya",
+          "Mengganti target like dengan target bookmark yang setara"
+        ],
+        "answer_index": 1,
+        "explanation": "Tidak ada kuota interaksi yang perlu dikejar, dan bobot di repositori baru tidak bisa diterjemahkan menjadi rasio pengaruh di akun seseorang. Like cocok untuk isi yang dihargai, bookmark untuk yang akan dipakai lagi, dan reply saat ada yang perlu disampaikan.",
+        "evidence_quote": "Bobot di tabel tadi tidak bisa diterjemahkan menjadi rasio pengaruh yang berlaku di akunmu. Pilih interaksi karena kegunaannya.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_not-interested-mute-dan-unfollow.html": [
+      {
+        "question": "Kamu memilih Not interested pada satu rekomendasi post berkebun. Tiga hari kemudian, post berkebun dari penulis lain lewat di beranda. Berdasarkan halaman bantuan X, bagaimana membacanya?",
+        "options": [
+          "Masih wajar, sebab konten sejenis dikurangi tanpa jaminan hilang",
+          "Masih wajar, sebab penolakan itu baru berlaku bila penulisnya dibisukan",
+          "Masih wajar, sebab penolakan itu hanya berlaku untuk penulis post tadi",
+          "Ada yang rusak, sebab satu penolakan mestinya menutup topik berkebun"
+        ],
+        "answer_index": 0,
+        "explanation": "Permintaan seperti ini membuat X merekomendasikan lebih sedikit konten sejenis, tanpa jaminan seluruh topiknya hilang. Satu post berkebun yang lewat belum menunjukkan bahwa permintaanmu diabaikan.",
+        "evidence_quote": "X akan merekomendasikan lebih sedikit konten sejenis, tanpa jaminan seluruh topik hilang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu membisukan akun seorang rekan yang masih kamu ikuti. Saat membuka sebuah percakapan, kamu tetap melihat balasannya. Apa penjelasannya menurut halaman bantuan X?",
+        "options": [
+          "Mute baru menutup balasan bila percakapannya juga ikut dibisukan",
+          "Mute batal dengan sendirinya karena kamu masih mengikuti akun itu",
+          "Mute pada akun yang diikuti tidak mencakup balasan di dalam percakapan",
+          "Mute hanya menahan pesan langsung, sedangkan semua post tetap tampil"
+        ],
+        "answer_index": 2,
+        "explanation": "Mute menyembunyikan post akun itu dari Home timeline, tetapi untuk akun yang kamu ikuti, balasannya masih tampil di dalam percakapan. Pesan langsung tidak terpengaruh, dan membisukan percakapan hanya menghentikan notifikasinya.",
+        "evidence_quote": "kalau kamu mengikutinya, balasan dan mention-nya tetap masuk Notifications dan balasannya masih tampil di dalam percakapan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Karena jenuh dengan kabar liga, kamu membisukan kata \"bola\" untuk Home timeline. Apa yang paling mungkin terjadi di sana?",
+        "options": [
+          "Kabar liga hilang seluruhnya, sedangkan resep bola daging tetap tampil",
+          "Post akun asing hilang, sedangkan post serupa dari akun yang diikuti tetap tampil",
+          "Post bertagar bola hilang, sedangkan kalimat biasa berisi kata itu tetap tampil",
+          "Resep bola daging ikut hilang, sedangkan kabar liga tanpa kata itu tetap lewat"
+        ],
+        "answer_index": 3,
+        "explanation": "Pembisuan kata mencocokkan teks tanpa memahami topik. Resep yang kebetulan memuat kata itu ikut tersembunyi, sementara kabar liga yang memakai kata lain tetap lolos.",
+        "evidence_quote": "cara kerjanya mencocokkan kata tanpa memahami topik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu pernah membalas sebuah utas, dan kini ponselmu berbunyi setiap kali ada balasan baru di sana. Utasnya sendiri masih boleh lewat di timeline. Apa yang paling pas dibisukan atau dilepas?",
+        "options": [
+          "Follow ke pembuatnya, sebab utas itu datang dari Following",
+          "Percakapannya, sebab yang mengganggu adalah notifikasinya",
+          "Akun pembuatnya, sebab utas itu berasal darinya",
+          "Kata di utasnya, sebab kata itu muncul di tiap balasan"
+        ],
+        "answer_index": 1,
+        "explanation": "Membisukan percakapan menghentikan notifikasinya, sedangkan post di dalamnya masih bisa muncul di timeline. Membisukan akun atau kata menyembunyikan lebih banyak daripada yang kamu perlukan.",
+        "evidence_quote": "Notifikasinya berhenti, tetapi post di percakapan itu masih bisa muncul di timeline",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah grup mengajak anggotanya melaporkan ulasan film yang menurut mereka membosankan. Ulasan itu tidak melanggar aturan, tetapi kamu pun bosan karena terus direkomendasikan. Apa yang sesuai?",
+        "options": [
+          "Melaporkannya dengan alasan yang paling mendekati",
+          "Memblokir penulisnya supaya ulasan sejenis berkurang",
+          "Melaporkannya sendiri tanpa ikut ajakan grup",
+          "Memberi umpan balik bahwa rekomendasinya melenceng"
+        ],
+        "answer_index": 3,
+        "explanation": "Report disediakan untuk pelanggaran aturan, dengan alasan yang jujur. Untuk rekomendasi yang sekadar tidak kamu sukai, umpan balik Not interested sudah menjawab masalahnya. Block mengatur interaksi dengan satu akun, sedangkan masalahmu ada pada rekomendasinya.",
+        "evidence_quote": "Jangan memakai report massal untuk konten yang sekadar tidak kamu sukai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di kode lama, pengali untuk permintaan \"tampilkan lebih sedikit\" dimulai dari 0,2 dan naik 0,2 tiap 35 hari. Permintaanmu berusia 70 hari dan hanya satu faktor yang cocok. Berapa skor post yang skor dasarnya 50?",
+        "options": [
+          "40",
+          "30",
+          "20",
+          "10"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam 70 hari ada dua kali kenaikan, jadi pengalinya 0,2 + 0,2 + 0,2 = 0,6. Skornya 50 × 0,6 = 30. Angka 20 muncul kalau hanya satu kenaikan yang dihitung.",
+        "evidence_quote": "pengali skornya dimulai dari 0,2 lalu naik 0,2 setiap 35 hari",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di kode lama, sebuah post berskor positif terkena pengali 0,2 dari permintaan \"tampilkan lebih sedikit\". Apa arti angka itu?",
+        "options": [
+          "Seperlima post penulis itu disingkirkan dari daftar",
+          "Skornya berkurang seperlima dari skor dasar",
+          "Skornya tinggal seperlima dari skor dasar",
+          "Post itu tampil kira-kira sekali dari lima kesempatan"
+        ],
+        "answer_index": 2,
+        "explanation": "Pengali 0,2 mempertahankan 20% skor dasar, jadi potongannya 80%. Skor itu menentukan prioritas post dan tidak menyatakan peluang 20% untuk tampil.",
+        "evidence_quote": "sebesar 0,2 mempertahankan 20% skor dari faktor tersebut",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu meminta lebih sedikit post dari seorang penulis. Dua minggu ia lenyap, lalu muncul lagi dengan skor yang masih rendah. Kalau X memakai mekanisme kode lama dengan nilai bawaan, apa yang terjadi?",
+        "options": [
+          "Masa keduanya habis bersamaan, lalu skor dihitung ulang dari nol",
+          "Penyaring melemah sedikit demi sedikit, sementara pemotong skor tetap penuh",
+          "Masa pemotong skor habis lebih dulu, sementara penyaring masih berjalan",
+          "Masa penyaring habis lebih dulu, sementara pemotong skor masih berjalan"
+        ],
+        "answer_index": 3,
+        "explanation": "Penyaring menyingkirkan kandidat selama 14 hari secara bawaan. Pemotong skor punya jam sendiri dan melemah selama 140 hari, jadi sesudah penyaring selesai, post bisa kembali dengan skor terpotong. Kode lama tidak membuktikan sistem sekarang bekerja persis begitu.",
+        "evidence_quote": "Penyaring menyingkirkan kandidat, sedangkan scorer hanya menurunkan skornya, jadi keduanya mekanisme berbeda dengan jam masing-masing",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Di repositori yang lebih baru, akun P sudah kamu bisukan. Akun Q belum, tetapi model memperkirakan kamu cenderung akan membisukannya. Bagaimana post keduanya diperlakukan?",
+        "options": [
+          "Post P dan Q sama-sama dinilai, lalu mendapat bobot negatif yang setara",
+          "Post P dan Q sama-sama disaring sebelum tahap penilaian dimulai",
+          "Post P disaring sebelum dinilai, post Q dinilai dengan bobot negatif",
+          "Post P dinilai dengan bobot negatif, post Q disaring sebelum dinilai"
+        ],
+        "answer_index": 2,
+        "explanation": "Mute yang sudah kamu lakukan bekerja sebagai saringan, sehingga post P tidak ikut dinilai. Untuk Q baru ada prediksi, dan prediksi mute diberi bobot negatif di tahap penilaian.",
+        "evidence_quote": "disaring sebelum tahap penilaian, sehingga post semacam itu tidak ikut dinilai",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu membisukan judul sebuah serial di Home timeline dan notifikasi supaya tidak terkena bocoran cerita. Menurut halaman bantuan X, di mana bocoran yang memuat judul itu masih mungkin kamu temui?",
+        "options": [
+          "Di hasil pencarian yang kamu buka sendiri",
+          "Di email pemberitahuan tentang balasan untukmu",
+          "Di post akun yang kamu ikuti di Home",
+          "Di balasan yang lewat di Home timeline"
+        ],
+        "answer_index": 0,
+        "explanation": "Pembisuan kata berlaku untuk notifikasi, termasuk email, dan Home timeline. Hasil pencarian berada di luar cakupan itu, jadi judul yang dibisukan masih bisa muncul di sana.",
+        "evidence_quote": "jangan berharap kata yang kamu bisukan lenyap dari semua tempat, termasuk hasil pencarian",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_menata-ulang-pengaturan-akun.html": [
+      {
+        "question": "Kamu hendak membuat List berisi perusahaan tempat kamu ingin melamar, padahal beberapa rekan kantormu aktif di X. Berdasarkan panduan Lists dari X, langkah mana yang menjaga rencana itu tetap untukmu sendiri?",
+        "options": [
+          "Mengubah List baru itu menjadi privat",
+          "Membiarkan setelan awalnya, sebab List baru tertutup",
+          "Menyematkan List itu supaya hanya tampil di layarmu",
+          "Membisukan rekan kantormu supaya List itu tertutup"
+        ],
+        "answer_index": 0,
+        "explanation": "List baru bersifat publik secara default, jadi kurasinya bisa terlihat orang lain sampai kamu mengaktifkan Private. Menyematkan List hanya mempermudah membukanya, sedangkan mute mengatur post yang kamu lihat.",
+        "evidence_quote": "Kalau kamu tidak ingin kurasi ini terlihat orang lain, aktifkan tombol **Private** supaya List hanya terlihat olehmu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari dua belas akun di List-mu, sembilan membagikan kabar yang sama tentang baterai ponsel. Setelah ditelusuri, semuanya mengutip satu utas. Seberapa kuat dukungan untuk kabar itu?",
+        "options": [
+          "Setara dua klaim, karena utas asli dan para pengutipnya dihitung terpisah",
+          "Setara tiga perempat List, karena sembilan dari dua belas akun sepakat",
+          "Setara sembilan klaim, karena tiap akun memutuskan sendiri untuk mengutipnya",
+          "Setara satu klaim, karena semuanya memantulkan utas yang sama"
+        ],
+        "answer_index": 3,
+        "explanation": "Mengutip tidak menambah pemeriksaan baru. Banyak akun yang bersandar pada satu utas tetap membawa satu klaim, jadi isi List perlu sumber yang berbeda peran.",
+        "evidence_quote": "sepuluh akun yang memantulkan satu klaim tetap hanya satu klaim",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "List kameramu berisi akun resmi produsen dan beberapa fotografer yang memperagakan cara memakai kameranya. Tambahan mana yang paling melengkapi?",
+        "options": [
+          "Fotografer senior yang membagikan trik memakai kamera itu di lapangan",
+          "Akun pembanding yang mengutip angka dari situs produsen kamera itu",
+          "Pengulas yang mencari kelemahan kamera itu dan menunjukkan hasil ujinya",
+          "Akun toko resmi yang mengabarkan harga dan ketersediaan kamera itu"
+        ],
+        "answer_index": 2,
+        "explanation": "List itu sudah punya sumber primer dan penjelas penerapan. Yang belum ada adalah penguji kritis yang mencari celah. Fotografer lain mengisi peran yang sudah ada, dan mengutip angka produsen hanya memantulkan klaim yang sama.",
+        "evidence_quote": "Isi List dengan campuran sumber primer, orang yang menjelaskan penerapan, dan penguji kritis yang rajin mencari celah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu mengikuti 800 akun dan punya satu malam luang untuk merapikannya. Cara mana yang paling sesuai?",
+        "options": [
+          "Tunggu sampai ada waktu untuk menilai seluruh akun dalam sekali duduk",
+          "Lepas beberapa yang paling jelas melenceng, lalu lanjutkan di hari lain",
+          "Selesaikan semuanya malam ini, dimulai dari akun yang paling melenceng",
+          "Lepas akun yang paling jarang mengirim post, lalu lanjutkan di hari lain"
+        ],
+        "answer_index": 1,
+        "explanation": "Merapikan dilakukan bertahap dan dimulai dari akun yang paling jelas tidak cocok. Mengubah semuanya dalam semalam membuatmu lupa alasan di balik setiap keputusan. Jarangnya sebuah akun mengirim post belum berarti isinya melenceng.",
+        "evidence_quote": "Follow dan unfollow massal dalam satu malam hanya membuatmu lupa alasan di balik setiap keputusan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Kamu membisukan kata \"diskon\" untuk Home timeline. Berdasarkan halaman bantuan X, mana yang paling mungkin tersembunyi karenanya?",
+        "options": [
+          "Hasil pencarian yang kamu buka, berbunyi \"diskon sampai Rabu\"",
+          "Post toko yang belum kamu ikuti, berbunyi \"harga turun sampai Minggu\"",
+          "Post toko yang kamu ikuti, berbunyi \"diskon sampai Minggu\"",
+          "Post berisi gambar poster diskon, dengan keterangan \"cek sekarang\""
+        ],
+        "answer_index": 2,
+        "explanation": "Pembisuan mencocokkan teks yang memuat kata itu di tempat yang kamu pilih, termasuk pada post akun yang kamu ikuti. Tulisan di dalam gambar, istilah lain, dan hasil pencarian tetap bisa lolos.",
+        "evidence_quote": "Teks di dalam gambar, istilah lain untuk hal yang sama, dan post yang tidak memuat kata itu tetap bisa lolos.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di daftar minat hasil tebakan X, kamu menghapus centang \"Otomotif\". Keesokan harinya For You masih menampilkan mobil. Penjelasan mana yang paling tepat?",
+        "options": [
+          "Koreksi itu berlaku bagi pengunjung profil, sedangkan For You memakai daftar lain",
+          "Koreksi itu menghapus riwayat otomotifmu, sedangkan minat lain belum diperbarui",
+          "Koreksi itu mengubah tab Following lebih dulu, sedangkan For You menyusul",
+          "Koreksi itu menyampaikan preferensi, sedangkan riwayat perilakumu tetap ada"
+        ],
+        "answer_index": 3,
+        "explanation": "Menghapus centang memberi tahu sistem bahwa tebakannya meleset. Riwayat perilaku tidak ikut terhapus, dan For You tidak dijamin langsung berubah.",
+        "evidence_quote": "Mengoreksinya membantu menyampaikan preferensimu, tetapi tidak menghapus riwayat perilaku dan tidak menjamin For You langsung berubah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang mematikan pemutaran video otomatis dan memangkas notifikasi rekomendasi. Hasil apa yang realistis ia harapkan?",
+        "options": [
+          "Pencatatan aktivitas berhenti, sementara riwayat yang lama tetap tersimpan",
+          "Rekomendasi video berhenti, sementara rekomendasi teks tetap dipersonalisasi",
+          "Gangguan saat membaca berkurang, sementara sistem berhenti menebak minat",
+          "Gangguan saat membaca berkurang, sementara personalisasi tetap berjalan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kedua langkah itu mengurangi hal yang menarik perhatianmu menjauh dari bacaan. Dugaan sistem tentang minatmu tetap dipakai untuk memilih rekomendasi.",
+        "evidence_quote": "Langkah ini mengurangi gangguan saat membaca, walau personalisasi tidak ikut berhenti karenanya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kantormu menimbang sebuah aplikasi catatan, dan kamu diminta mencari tahu apakah data klien aman di sana. Pencarian mana yang paling mengarah ke jawaban?",
+        "options": [
+          "Data klien di aplikasi catatan",
+          "Bagaimana aplikasi catatan ini menyimpan data klien?",
+          "Apakah aplikasi catatan ini sedang ramai dipakai kantor?",
+          "Aplikasi catatan apa yang paling aman untuk data klien?"
+        ],
+        "answer_index": 1,
+        "explanation": "Pertanyaan yang spesifik mengarahkan pencarian ke hal yang perlu kamu putuskan, yaitu perlakuan aplikasi ini terhadap data klien. Kata yang umum mengundang apa pun yang sedang ramai, dan mencari yang \"paling aman\" beralih ke aplikasi lain.",
+        "evidence_quote": "Yang pertama mengundang apa pun yang sedang ramai, yang kedua mengarahkanmu ke jawaban.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah utas yang rapi menyimpulkan bahwa aplikasi penggajian tertentu layak dipakai kantormu, lengkap dengan tautan dokumentasinya. Sebelum memberi rekomendasi ke atasan, langkah mana yang didahulukan?",
+        "options": [
+          "Mencari utas lain yang sampai pada kesimpulan serupa, lalu membandingkannya",
+          "Membaca seluruh balasan utas itu, lalu menghitung berapa yang setuju",
+          "Membuka dokumentasinya, lalu mengecek tanggal dan batas klaimnya",
+          "Menilai rekam jejak penulis utas itu, lalu memakai ringkasannya"
+        ],
+        "answer_index": 2,
+        "explanation": "Untuk keputusan yang menyangkut biaya, keamanan, atau pekerjaan, telusuri sampai sumber primer. Utas lain atau penulis yang meyakinkan tetap hanya pintu masuk menuju dokumen itu.",
+        "evidence_quote": "untuk keputusan yang menyangkut biaya, keamanan, atau pekerjaan, teruskan langkahmu sampai ke sumber primer",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu memisahkan catatan riset menjadi fakta, klaim penulis, dan pertanyaan terbuka. Kalimat mana yang masuk kelompok klaim penulis?",
+        "options": [
+          "Pengulas itu menyebut aplikasi ini paling ringan di kelasnya",
+          "Dokumentasi resmi memuat daftar perangkat yang didukung",
+          "Catatan rilis resmi mencantumkan mode luring sejak versi 3",
+          "Belum jelas apakah mode luring tersedia di paket gratis"
+        ],
+        "answer_index": 0,
+        "explanation": "\"Paling ringan\" adalah penilaian penulis yang masih perlu diuji. Isi catatan rilis dan dokumentasi bisa dicek langsung, sedangkan soal paket gratis masih berupa pertanyaan yang belum terjawab.",
+        "evidence_quote": "Catat secara terpisah mana fakta, mana klaim penulis, dan mana pertanyaan yang belum terjawab.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_memilih-tindakan-saat-membaca.html": [
+      {
+        "question": "Kamu membaca panduan menghapus data pelanggan dari sebuah alat AI. Kamu sendiri tidak membutuhkannya, tetapi seorang rekan sedang mencari cara itu. Tombol mana yang fungsinya paling cocok?",
+        "options": [
+          "Share, sebab penerimanya sudah kamu ketahui",
+          "Bookmark, sebab isinya akan kamu perlukan sendiri nanti",
+          "Follow, sebab penulisnya membahas hal yang penting",
+          "Like, sebab isinya terbukti berguna bagi orang lain"
+        ],
+        "answer_index": 0,
+        "explanation": "Share dipakai ketika kamu sudah tahu siapa yang membutuhkan informasinya. Bookmark untuk bacaan yang akan kamu pakai lagi, dan follow menunggu sampai beberapa post penulisnya terbukti bagus.",
+        "evidence_quote": "Share ketika kamu sudah tahu siapa yang membutuhkan informasi itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah utas panas menyebut komunitasmu sudah bubar. Kamu punya bukti bahwa kabar itu keliru dan ingin meluruskannya. Pertimbangan mana yang sejalan dengan apa yang diketahui dari kode publik?",
+        "options": [
+          "Membalas dengan buktinya, sambil sadar balasan itu bisa menjadi masukan",
+          "Menahan diri, sebab setiap balasan terbukti menambah topik yang sama",
+          "Membalas dengan buktinya, sebab balasan yang meluruskan tidak ikut tercatat",
+          "Memilih Not interested, sebab pilihan itu ikut meluruskan kabarnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Meluruskan informasi boleh dilakukan dengan sadar. Reply bisa menjadi masukan bagi sistem, tetapi kode tidak membuktikan bahwa setiap komentar marah menambah topik yang sama. Not interested berguna untuk rekomendasi yang tidak kamu inginkan.",
+        "evidence_quote": "kalau harus meluruskan informasi, lakukan dengan sadar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sudah membisukan frasa \"drama kantor\". Notifikasi dengan frasa itu berhenti, tetapi post berisi frasa yang sama masih lewat di beranda. Apa yang paling layak diperiksa?",
+        "options": [
+          "Apakah penulis post itu sudah ikut dibisukan",
+          "Apakah rekomendasi serupa sudah ditolak lebih dulu",
+          "Apakah pembisuannya mencakup Home timeline",
+          "Apakah durasi pembisuannya sudah habis"
+        ],
+        "answer_index": 2,
+        "explanation": "Saat menambahkan kata, kamu memilih tempat berlakunya. Notifikasi yang berhenti menunjukkan pembisuannya masih bekerja di sana, jadi cakupan Home yang perlu dicek. Menolak rekomendasi adalah mekanisme lain dan tidak menjadi syaratnya.",
+        "evidence_quote": "pakai muted words untuk frasa yang spesifik dan pastikan opsi Home timeline dipilih saat menambahkannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ada tiga niat: mengurangi post dari akun yang masih ingin kamu ikuti, melepas akun yang bukan sumbermu lagi, dan membatasi interaksi dengan sebuah akun. Urutan tindakan mana yang cocok?",
+        "options": [
+          "Unfollow, mute, block",
+          "Mute, block, unfollow",
+          "Block, unfollow, mute",
+          "Mute, unfollow, block"
+        ],
+        "answer_index": 3,
+        "explanation": "Mute mengurangi post tanpa melepas follow, unfollow melepas sumber yang tidak lagi kamu perlukan, dan block membatasi interaksi. Cek kebijakan block terbaru untuk mengetahui batas pastinya.",
+        "evidence_quote": "Mute untuk mengurangi post-nya, unfollow kalau akun itu tidak lagi termasuk sumbermu, block untuk membatasi interaksi",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seorang mahasiswa lelah dengan rekomendasi acak dan memindahkan sesi bacanya ke Following. Perubahan apa yang wajar ia harapkan?",
+        "options": [
+          "Kabar yang keliru sudah tersaring dari urutannya",
+          "Bacaannya bertumpu pada akun yang ia pilih sendiri",
+          "Bacaannya tidak lagi disisipi iklan di antara post",
+          "Kegiatan membacanya tidak lagi masuk catatan sistem"
+        ],
+        "answer_index": 1,
+        "explanation": "Following dipakai untuk membaca akun yang kamu ikuti, jadi penemuan acak berkurang. Iklan masih bisa muncul, aktivitas tetap tercatat, dan kebenaran isinya tetap perlu diperiksa.",
+        "evidence_quote": "Following untuk akun yang kamu ikuti, atau search untuk pertanyaan yang spesifik",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu ingin memisahkan bacaan kerja dari hiburan dan menimbang untuk membuat akun kedua. Penilaian mana yang paling tepat?",
+        "options": [
+          "Perlu didahulukan, sebab List di akun lama akan ikut tercampur minat lain",
+          "Bisa membantu, sebab sistem mencatat minat tiap akun secara terpisah",
+          "Bisa membantu, tetapi pengelolaannya bertambah dan isolasinya tidak terjamin",
+          "Kurang berguna, sebab kebiasaan membaca tidak bisa dipisahkan lewat akun"
+        ],
+        "answer_index": 2,
+        "explanation": "Akun terpisah bisa membantu memisahkan kebiasaan, tetapi menambah pekerjaan dan tidak menjamin isolasi yang sempurna, jadi pemisahan sinyalnya tidak bisa dipastikan. Karena itu, menata sumber di akun yang sudah ada biasanya lebih mudah dicoba lebih dulu.",
+        "evidence_quote": "Namun akun kedua menambah pekerjaan pengelolaan dan tidak menjamin isolasi yang sempurna.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Alat AI yang dipakai timmu kabarnya punya fitur terjemahan rapat. Kamu sudah membaca pengumuman resminya. Catatan mana yang paling berguna untuk langkah berikutnya?",
+        "options": [
+          "Fitur itu memakai model apa, dan merek mana yang menyainginya",
+          "Fitur itu sudah ada di akun tim atau belum, dan berapa biayanya",
+          "Fitur itu disukai berapa pengguna, dan akun mana yang memujinya",
+          "Kabar itu pertama kali dibagikan siapa, dan seberapa ramai dibahas"
+        ],
+        "answer_index": 1,
+        "explanation": "Sesudah membuka sumber asli, catat ketersediaan fitur di akunmu, biaya atau batasannya, dan apa yang bisa dicoba. Ramainya pembahasan dan persaingan merek belum memberi tahu apakah timmu bisa memakainya.",
+        "evidence_quote": "catat apakah fitur itu sudah tersedia untuk akunmu, bagaimana biaya atau batasannya, dan apa yang bisa langsung kamu coba",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu sedang memangkas gangguan seputar aplikasi desain yang kamu pakai untuk kerja. Post mana yang sebaiknya tetap kamu biarkan lewat?",
+        "options": [
+          "Kritik bahwa aplikasinya tertinggal, ditulis akun ternama",
+          "Adu merek yang ramai, ditulis akun yang kamu ikuti",
+          "Keluhan bahwa ekspornya gagal, disertai rekaman uji",
+          "Keluhan bahwa aplikasinya payah, disertai ribuan repost"
+        ],
+        "answer_index": 2,
+        "explanation": "Kritik yang disertai bukti membantumu melihat batas alat yang kamu pakai. Jumlah repost, nama besar penulisnya, dan ramainya debat belum memberi bukti yang bisa kamu periksa.",
+        "evidence_quote": "Kritik yang disertai bukti justru membantumu melihat di mana batas alat itu.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Akunmu sudah delapan tahun dan penuh campuran hobi, teman, dan topik lama. Kini kamu ingin memakainya untuk belajar analisis data. Langkah awal mana yang paling ringan?",
+        "options": [
+          "Menolak semua post hobi sampai For You berisi analisis data",
+          "Menyusun satu List belajar dan menentukan kapan sesinya selesai",
+          "Melepas akun hobi satu per satu sebelum membuat List apa pun",
+          "Mengikuti banyak akun analisis data supaya hobi terdesak"
+        ],
+        "answer_index": 1,
+        "explanation": "Satu List dan satu aturan berhenti sudah cukup untuk memulai. Daftar follow dirapikan sesudahnya, sedikit demi sedikit, jadi sesi belajarmu tidak perlu menunggu akun itu bersih dari hobi.",
+        "evidence_quote": "Cukup mulai dari satu List untuk sesi belajar dan satu aturan berhenti",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu menemukan tutorial rumus dari penulis yang baru sekali kamu baca. Laporan yang memerlukan rumus itu baru kamu kerjakan lusa. Tindakan mana yang sesuai dengan fungsi tombolnya?",
+        "options": [
+          "Like, sebab tutorial serupa akan bertambah besok",
+          "Follow, sebab tutorialnya jadi mudah ditemukan lusa",
+          "Share ke grup kantor, sebab tutorialnya tersimpan di sana",
+          "Bookmark, sebab tutorialnya akan kamu buka lagi"
+        ],
+        "answer_index": 3,
+        "explanation": "Bookmark dipakai untuk bacaan yang akan digunakan lagi. Follow menunggu beberapa post penulisnya terbukti bagus, like untuk apresiasi, dan share untuk orang yang kamu tahu membutuhkannya.",
+        "evidence_quote": "Bookmark kalau kamu akan memakainya lagi.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_evaluasi-satu-minggu.html": [
+      {
+        "question": "Dari 24 item teratas di For You, 4 adalah iklan dan 2 modul saran akun. Dari sisanya, 9 post menjawab kebutuhan yang kamu tulis. Berapa proporsi bergunanya?",
+        "options": [
+          "37,5%",
+          "45%",
+          "41%",
+          "50%"
+        ],
+        "answer_index": 3,
+        "explanation": "Penyebutnya hanya post organik, jadi 24 − 4 − 2 = 18. Lalu 9 ÷ 18 × 100% = 50%. Hasil 45% muncul kalau hanya iklan yang dikeluarkan, sedangkan modul saran akun masih ikut dihitung.",
+        "evidence_quote": "Organik berarti iklan dilewati, begitu juga modul yang menyarankan akun untuk diikuti.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di hari pertama kamu memeriksa 20 post. Di hari ketujuh kamu hanya sempat memeriksa 16 post, dan 8 di antaranya berguna. Bagaimana hasil hari ketujuh sebaiknya dicatat?",
+        "options": [
+          "8 dari 16 post",
+          "10 dari 20 post",
+          "8 dari 20 post",
+          "8 dari 18 post"
+        ],
+        "answer_index": 0,
+        "explanation": "Penyebut yang dicatat adalah jumlah post yang benar-benar diperiksa, jadi hasilnya 50%. Menulis 10 dari 20 memang memberi persentase sama, tetapi memaksakan angka 20 pada post yang tidak pernah kamu lihat.",
+        "evidence_quote": "asalkan kamu menyimpan penyebut yang sebenarnya dan tidak memaksakan angka 20",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kebutuhan yang kamu tulis adalah memilih laptop kuliah, dan kamu juga penggemar astronomi. Post mana yang masuk kelompok \"sesuai minat tapi belum berguna\"?",
+        "options": [
+          "Gosip selebritas dari akun yang kamu ikuti",
+          "Foto galaksi dari akun yang belum kamu ikuti",
+          "Daftar harga laptop dari akun yang kamu ikuti",
+          "Uji baterai laptop dari akun yang belum kamu ikuti"
+        ],
+        "answer_index": 1,
+        "explanation": "Foto galaksi menarik bagimu, tetapi tidak menolong pemilihan laptop. Uji baterai dan daftar harga termasuk berguna, sedangkan gosip berada di luar kebutuhan dan minat. Diikuti atau tidaknya akun dicatat di kolom lain.",
+        "evidence_quote": "yaitu post yang menarik bagimu, tetapi tidak menolong kebutuhanmu saat ini",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang memeriksa 20 post, lalu mencatat 7 berguna, 8 sesuai minat, 5 di luar kebutuhan, dan 6 dari luar jaringan. Ia bingung karena jumlahnya 26. Apa yang keliru?",
+        "options": [
+          "Enam iklan ikut dihitung sebagai post organik",
+          "Enam post dimasukkan ke dua kelompok relevansi",
+          "Enam balasan percakapan ikut dihitung sebagai unit",
+          "Asal post ikut dijumlahkan dengan kelompok relevansi"
+        ],
+        "answer_index": 3,
+        "explanation": "Tiga kelompok relevansi sudah pas, 7 + 8 + 5 = 20. Enam post dari luar jaringan adalah post yang sama, dilihat dari asalnya, jadi hitungannya ditaruh di kolom terpisah.",
+        "evidence_quote": "Catatan asal post adalah hitungan terpisah, jadi jangan dijumlahkan dengan kelompok relevansi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seminggu ini kamu membuat List, membisukan tiga kata, dan melepas beberapa akun. Proporsi berguna naik dari 35% ke 55%, dan temanmu menyimpulkan bahwa mute kata adalah penyebabnya. Apa celah kesimpulan itu?",
+        "options": [
+          "Mute kata hanya mengurangi notifikasi, jadi List yang menaikkannya",
+          "Isi feed mudah bergeser, jadi penyebabnya adalah peristiwa ramai minggu itu",
+          "Beberapa hal berubah bersamaan, jadi penyebabnya belum bisa ditunjuk",
+          "Sampelnya hanya post organik, jadi pengaruh mute tidak ikut terukur"
+        ],
+        "answer_index": 2,
+        "explanation": "Kenaikan itu nyata sebagai catatan pengalamanmu, tetapi banyak pengaturan berubah dalam minggu yang sama. Isi feed juga dipengaruhi hal di luar kendalimu, jadi satu tombol belum bisa disebut penyebabnya.",
+        "evidence_quote": "Kalau proporsi berguna naik setelah kamu mengubah pengaturan, itu belum membuktikan satu tombol tertentu menjadi penyebabnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada sampel 20 post, proporsi bergunamu turun dari 45% ke 30%. Sampel kedua diambil pada malam final kejuaraan yang memenuhi linimasa. Pembacaan mana yang paling tepat?",
+        "options": [
+          "Selisihnya tiga post, dan final itu bisa ikut menggesernya",
+          "Selisihnya tiga post, dan itu cukup untuk menilai pengaturanmu gagal",
+          "Selisihnya lima belas post, dan final itu bisa ikut menggesernya",
+          "Selisihnya lima belas post, dan itu cukup untuk menilai pengaturanmu gagal"
+        ],
+        "answer_index": 0,
+        "explanation": "Empat puluh lima persen dari 20 adalah 9 post, dan 30% adalah 6 post, jadi bedanya tiga post. Sampel sekecil ini mudah bergeser oleh peristiwa besar, sehingga pengaturanmu belum bisa disalahkan.",
+        "evidence_quote": "Dua puluh post adalah sampel kecil, jadi hasilnya mudah bergeser.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Temanmu yakin percobaan bacaan ini dibuat tujuh hari karena sistem X butuh waktu selama itu untuk menyesuaikan diri. Bagaimana kedudukan angka tujuh hari yang sebenarnya?",
+        "options": [
+          "Masa minimum agar umpan balikmu mulai dihitung sistem",
+          "Syarat agar dua sampel berukuran sama bisa dibandingkan",
+          "Batas usia post yang masih dihitung di kode algoritma",
+          "Pilihan praktis untuk latihan, yang boleh kamu perpanjang"
+        ],
+        "answer_index": 3,
+        "explanation": "Tujuh hari adalah periode awal untuk mencatat perubahan pengalamanmu. Sistem tidak sedang diberi tenggat, dan angka itu tidak tertulis di kode algoritma. Kalau polanya belum terlihat, perpanjang saja.",
+        "evidence_quote": "Angka tujuh hari dan ukuran sampel di bawah dipilih karena praktis untuk latihan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah seminggu, sebagian besar post di sampelmu berguna, tetapi kamu masih sering menggulir melewati jam tidur. Langkah mana yang paling kena sasaran?",
+        "options": [
+          "Menetapkan pertanyaan sebelum membuka aplikasi",
+          "Memberi lebih banyak like supaya feed makin pas",
+          "Mengikuti lebih banyak akun yang post-nya berguna",
+          "Mengulang percobaan sampai proporsinya lebih tinggi"
+        ],
+        "answer_index": 0,
+        "explanation": "Isi feed sudah membaik, jadi yang perlu dibenahi adalah rutinitas baca. Pertanyaan yang ditetapkan sejak awal memberi sesi itu tujuan, sedangkan menambah interaksi atau sumber tidak menyentuh kesulitan berhenti.",
+        "evidence_quote": "Kurangi waktu di For You, matikan pemicu yang tidak perlu, dan tetapkan pertanyaan sebelum membuka aplikasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kamu ingin melengkapi proporsi berguna dengan ukuran yang tidak bergantung pada isi feed. Mana yang memenuhi syarat itu?",
+        "options": [
+          "Jumlah post luar jaringan pada sampel hari ketujuh",
+          "Jumlah klaim yang berhasil kamu telusuri ke sumbernya",
+          "Jumlah post berguna yang muncul di tab Following",
+          "Jumlah topik berbeda yang tampil dalam satu sesi"
+        ],
+        "answer_index": 1,
+        "explanation": "Banyaknya sumber yang kamu verifikasi berasal dari pekerjaanmu sendiri. Tiga hitungan lain tetap mengukur apa yang ditampilkan X, jadi ikut bergeser ketika isi feed berubah.",
+        "evidence_quote": "berapa catatan yang benar-benar kamu pahami, berapa sumber yang berhasil kamu verifikasi, dan keputusan apa yang terbantu oleh bacaanmu minggu ini",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tab Following-mu penuh kabar selebritas, padahal kamu tidak mengikuti satu pun akun selebritas. Apa yang paling layak diperiksa dulu?",
+        "options": [
+          "Interaksi terbarumu dengan akun asing",
+          "Rekomendasi luar jaringan di For You",
+          "Repost dari akun-akun yang kamu ikuti",
+          "Umpan balik yang belum kamu beri di Explore"
+        ],
+        "answer_index": 2,
+        "explanation": "Persoalan di Following ada pada sumber yang kamu ikuti, termasuk repost yang mereka bagikan. Karena itu, menyalahkan rekomendasi dari luar jaringan saja tidak cukup.",
+        "evidence_quote": "Periksa akun yang kamu ikuti dan repost yang mereka bagikan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/11_rencana-bacaan-pribadi.html": [
+      {
+        "question": "Temanmu pindah ke X karena yakin platform yang didominasi teks memicu respons dopamin lebih rendah daripada platform video. Bukti macam apa yang dibutuhkan untuk mendukung klaim itu?",
+        "options": [
+          "Penelitian tentang respons para penggunanya",
+          "Hitungan porsi teks dan video di berandanya",
+          "Penjelasan cara mesin rekomendasinya memilih post",
+          "Kesaksian bahwa membaca terasa lebih menenangkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Klaim tentang dopamin berbicara mengenai respons orang, jadi responsnya yang perlu diteliti. Banyaknya teks, cara kerja mesin rekomendasi, dan rasa tenang belum cukup untuk membuktikannya.",
+        "evidence_quote": "Klaim seperti itu butuh penelitian tentang respons pengguna, dan penjelasan cara kerja mesin rekomendasi saja belum cukup.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang siswa melewati 300 post sore ini. Keterangan tambahan mana yang paling membantu menilai kebiasaan membacanya?",
+        "options": [
+          "Ia menemukan lebih banyak post yang sesuai minatnya",
+          "Ia menutup aplikasi pada waktu yang direncanakan",
+          "Ia menemukan post dari belasan akun yang baru",
+          "Ia lebih sering menemui post teks daripada video"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebiasaan membaca dinilai dari pemahaman, pemeriksaan sumber, dan kemampuan berhenti sesuai rencana. Post yang sesuai minat, bentuknya, dan banyaknya akun hanya menggambarkan apa yang lewat di layar.",
+        "evidence_quote": "Apakah kamu bisa berhenti sesuai rencana? Jumlah post yang sudah lewat di layar tidak menjawab satu pun dari ketiganya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah post mengantarmu ke dokumentasi tentang enkripsi, dan kamu membacanya sampai habis. Cara mana yang paling menunjukkan bahwa bacaan itu sudah kamu pahami?",
+        "options": [
+          "Menyalin kalimat terpentingnya ke catatan bacaan",
+          "Menerangkan satu gagasannya tanpa membuka dokumen itu",
+          "Menyimpan tautannya dengan tanda sudah diperiksa",
+          "Membaca ulang sampai semua bagiannya terasa akrab"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalau kamu bisa menjelaskan tanpa melihat sumber, bacaannya benar-benar masuk. Menyalin memakai kalimat penulis, dan menyimpan tautan hanya memudahkanmu kembali ke dokumennya.",
+        "evidence_quote": "Kalau kamu bisa menjelaskannya tanpa melihat sumber, bacaan tadi benar-benar masuk.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Tanda berhentimu ada tiga: pertanyaan terjawab, sumber utama diperiksa, dan batas 30 menit habis. Pada menit ke-12 pertanyaanmu terjawab, sementara feed masih menawarkan hal menarik. Apa langkahmu?",
+        "options": [
+          "Membaca sampai feed sepi, sebab masih ada post yang menarik",
+          "Memakai 18 menit sisanya, sebab batas waktunya belum tercapai",
+          "Mengecek dua tanda lain dulu, sebab ketiganya perlu lengkap",
+          "Menutup aplikasi, sebab satu tanda saja sudah cukup"
+        ],
+        "answer_index": 3,
+        "explanation": "Ketiga tanda berlaku mana pun yang datang lebih dulu, dan pertanyaan yang terjawab adalah salah satunya. Sisa menitnya tidak perlu dihabiskan, dan post yang belum terbaca tidak hilang.",
+        "evidence_quote": "Begitu salah satunya terpenuhi, tutup aplikasinya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada lembar rencana ada baris \"Selesai membaca berarti\", yang diisi hasil yang bisa diperiksa. Untuk kebutuhan memilih layanan hosting, isian mana yang paling memenuhi?",
+        "options": [
+          "Sudah membaca List hosting selama 40 menit",
+          "Sudah yakin layanan mana yang terbaik",
+          "Punya tabel biaya tiga layanan beserta tautannya",
+          "Sudah melihat semua post baru tentang hosting"
+        ],
+        "answer_index": 2,
+        "explanation": "Tabel biaya bisa kamu buka dan cek sesudah sesi. Durasi lebih cocok untuk baris batas sesi, sedangkan rasa yakin sulit diperiksa dan aliran post baru terus berlanjut.",
+        "evidence_quote": "**Selesai membaca berarti** [hasil yang bisa diperiksa]",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Semua akun di List pendidikanmu menganjurkan metode belajar yang memang sudah lama kamu yakini. Post-nya relevan dan enak dibaca. Risiko apa yang paling perlu kamu waspadai?",
+        "options": [
+          "Topiknya makin melenceng dari kebutuhan belajarmu",
+          "Kamu makin sulit berhenti karena post-nya berulang",
+          "Keyakinanmu terasa makin kuat tanpa pernah diuji",
+          "Rekomendasi dari luar jaringanmu berhenti muncul"
+        ],
+        "answer_index": 2,
+        "explanation": "Feed yang relevan belum tentu mendukung belajar. Kalau isinya hanya mengulang keyakinan lama, rasa paham bertambah tanpa ada yang diperiksa. Sisakan tempat untuk akun yang menantang pandanganmu dengan bukti.",
+        "evidence_quote": "Kalau semua yang muncul hanya mengulang keyakinan lamamu, kamu merasa makin paham padahal tidak ada yang sedang diuji.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang menjelaskan alasan mereka berinteraksi di X. Siapa yang alasannya sejalan dengan aturan interaksi di lembar rencana?",
+        "options": [
+          "Yang memberi sepuluh like sehari supaya kebiasaan belajarnya terjaga",
+          "Yang menyimpan semua post satu topik agar sistem mengenalinya",
+          "Yang melaporkan post di luar minatnya agar For You cepat rapi",
+          "Yang membalas penulis agar tahu cara uji yang dipakainya"
+        ],
+        "answer_index": 3,
+        "explanation": "Reply dipakai ketika ada pertanyaan atau kontribusi yang jelas. Tiga orang lain mengejar kuota like atau menebar bookmark dan report demi mengubah feed, padahal setiap tindakan punya kegunaannya sendiri.",
+        "evidence_quote": "Saya tidak menebar like, reply, bookmark, atau report demi mengubah feed.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setahun lalu kamu membisukan frasa \"beasiswa\" karena jenuh dengan iklannya. Kini kamu butuh kabar beasiswa dan heran Home sepi. Isian mana di lembar rencana yang paling bisa mencegah kejadian ini?",
+        "options": [
+          "Tujuan penemuan pada baris For You",
+          "Alasan pembatasan pada baris akun pengganggu",
+          "Tanggal tinjau ulang pada baris gangguan",
+          "Batas waktu pada baris sesi membaca"
+        ],
+        "answer_index": 2,
+        "explanation": "Pembisuan yang tidak pernah ditengok lagi bisa ikut menutup bacaan yang kini berguna. Tanggal tinjau ulang mengingatkanmu untuk menilai apakah pembatasan itu masih diperlukan.",
+        "evidence_quote": "Saya memakai mute akun atau kata sesuai masalahnya dan mencatat tanggal tinjau ulang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah post menyebut baterai tablet tahan 14 jam dan menautkan uji pabrik dengan layar redup. Kamu akan memakainya di lapangan yang terang. Apa yang cocok ditulis di baris \"Yang belum pasti\"?",
+        "options": [
+          "Pemakaiannya nanti untuk pekerjaan di lapangan",
+          "Pengujian pabriknya dilakukan dengan layar redup",
+          "Ketahanan baterainya disebut mencapai 14 jam",
+          "Ketahanan baterainya saat layar dibuat terang"
+        ],
+        "answer_index": 3,
+        "explanation": "Baris itu menampung pertanyaan terbuka. Angka 14 jam adalah klaim utama, uji pabrik adalah buktinya, dan kerja lapangan adalah kegunaannya untukmu. Ketahanan dengan layar terang belum dijawab oleh ketiganya.",
+        "evidence_quote": "**Yang belum pasti** [pertanyaan terbuka]",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Kamu sudah mengambil sampel akhir dan menemukan empat hal yang masih mengganggu. Cara melanjutkan mana yang sesuai dengan daftar periksa?",
+        "options": [
+          "Memilih satu perbaikan, dengan cara sampel yang tetap sama",
+          "Memilih satu perbaikan, dengan cara sampel baru yang lebih teliti",
+          "Mengubah keempatnya sekaligus, dengan cara sampel yang tetap sama",
+          "Mengubah keempatnya sekaligus, dengan cara sampel baru yang lebih teliti"
+        ],
+        "answer_index": 0,
+        "explanation": "Hasil dibandingkan dengan cara sampel yang sama, lalu satu perbaikan dipilih untuk langkah berikutnya. Kalau cara mengukurnya diganti, angka lama dan baru tidak lagi sebanding.",
+        "evidence_quote": "Saya membandingkan hasil dengan cara sampel yang sama, lalu memilih satu perbaikan berikutnya.",
+        "difficulty": "mudah"
+      }
+    ]
+  }
+}

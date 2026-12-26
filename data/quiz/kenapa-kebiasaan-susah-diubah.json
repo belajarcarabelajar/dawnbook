@@ -1,0 +1,1457 @@
+{
+  "book": "kenapa-kebiasaan-susah-diubah",
+  "chapters": {
+    "content/01_niat-tidak-cukup.html": [
+      {
+        "question": "Tiga malam berturut-turut seseorang berniat membaca buku sebelum tidur, dan tiga malam pula ia berakhir menonton serial. Setiap sore tekadnya sama kuat. Penjelasan mana yang paling sesuai dengan riset kebiasaan?",
+        "options": [
+          "Tekad itu perlu diulang menjelang tidur, supaya menang saat ia memilih",
+          "Menjelang tidur ia menimbang lagi, lalu menonton terasa lebih menguntungkan",
+          "Manfaat membaca belum cukup ia pahami, sehingga malamnya ia berganti pilihan",
+          "Suasana malam memanggil kegiatan menonton sebelum tekad itu sempat dipakai"
+        ],
+        "answer_index": 3,
+        "explanation": "Kebiasaan adalah respons otomatis yang dipicu konteks. Ketika situasi yang biasa muncul lagi, tubuh menjalankan rangkaian lamanya lebih dulu, tanpa menunggu ia menimbang atau memilih. Mengulang tekad pun tidak mengubah urutan itu, karena niat kalah waktu di momen pemicunya.",
+        "evidence_quote": "tubuhmu tahu persis apa yang biasanya terjadi selanjutnya, dan ia menjalankannya sebelum niat sore tadi sempat bicara",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat kegiatan ini sama-sama sering diulang. Mana yang paling memenuhi pengertian kebiasaan dalam gambaran Wood dan Rünger (2016)?",
+        "options": [
+          "Berlari setiap Minggu pagi dengan memaksa diri karena sudah berjanji pada teman",
+          "Menyiram tanaman setiap sore setelah membaca pengingat yang dipasang di ponsel",
+          "Mengambil gorengan setiap lewat meja pantri, padahal tadi tidak terpikir makan",
+          "Membandingkan harga dua warung setiap siang, lalu memilih yang lebih murah"
+        ],
+        "answer_index": 2,
+        "explanation": "Ciri kebiasaan adalah respons yang muncul sendiri begitu konteksnya hadir. Sering diulang saja belum cukup. Membandingkan harga, memaksa diri, dan membaca pengingat masih memakai perhatian atau pertimbangan, yaitu bahan yang dibutuhkan niat.",
+        "evidence_quote": "Kebiasaan adalah **respons otomatis yang dipicu konteks**, terbentuk dari pengulangan yang dulu memberi imbalan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Situasi mana yang paling mungkin melahirkan perilaku yang kelak dipanggil oleh situasinya sendiri?",
+        "options": [
+          "Setiap duduk di bus pagi, seseorang memutar lagu dan merasa terhibur",
+          "Sesekali di tempat yang berganti-ganti, seseorang memutar lagu dan merasa terhibur",
+          "Sekali waktu di bus pagi, seseorang memutar lagu dan merasa sangat terhibur",
+          "Setiap duduk di bus pagi, seseorang mencoba membaca lalu merasa pusing"
+        ],
+        "answer_index": 0,
+        "explanation": "Kebiasaan tumbuh dari pengulangan yang memberi imbalan dalam situasi yang serupa. Satu kali yang sangat menyenangkan kekurangan pengulangan. Membaca sampai pusing kekurangan imbalan, dan tempat yang terus berganti kekurangan konteks yang tetap.",
+        "evidence_quote": "semua situasi ini sudah ratusan kali diikuti sensasi menyenangkan dari layar",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dalam salah satu studi diary Wood, Quinn, dan Kashy (2002) muncul angka sekitar 43%. Apa yang digambarkan angka itu?",
+        "options": [
+          "Bagian peserta yang menjalani sebagian besar harinya tanpa banyak berpikir",
+          "Bagian niat harian yang gagal karena dikalahkan oleh kebiasaan yang lebih lama",
+          "Bagian perilaku harian yang berulang hampir tiap hari, biasanya di lokasi yang sama",
+          "Bagian waktu dalam sehari yang habis untuk kebiasaan yang merugikan"
+        ],
+        "answer_index": 2,
+        "explanation": "Yang dihitung adalah perilaku harian, dan ukurannya pengulangan serta lokasi. Angka itu tidak membagi orang menjadi dua golongan. Kebiasaan yang tercatat pun tidak dipilah menjadi baik atau buruk.",
+        "evidence_quote": "sekitar 43% perilaku harian dilakukan hampir setiap hari dan biasanya di lokasi yang sama",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Peserta sebuah studi diary ternyata sering memikirkan hal lain ketika menjalankan rutinitasnya. Kesimpulan mana yang paling didukung oleh temuan itu?",
+        "options": [
+          "Rutinitas yang dijalankan sambil melamun lebih mudah dihentikan dengan tekad",
+          "Porsi besar hari diputuskan lebih cepat daripada yang disadari",
+          "Porsi besar hari berjalan tanpa benar-benar diputuskan saat itu juga",
+          "Orang yang pikirannya sering melayang lebih mudah membentuk kebiasaan"
+        ],
+        "answer_index": 2,
+        "explanation": "Kalau perilaku tetap berjalan sementara pikiran ada di tempat lain, perilaku itu tidak sedang diputuskan, secepat apa pun. Temuan ini juga hanya menggambarkan dua keadaan yang terjadi bersamaan. Ia tidak menunjukkan bahwa melamun menciptakan kebiasaan.",
+        "evidence_quote": "Artinya, porsi besar hari kita tidak benar-benar diputuskan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Hidupku ditentukan tiga keputusan saja: jurusan, pekerjaan, dan rumah,\" kata seorang teman. Apa yang luput dari hitungannya?",
+        "options": [
+          "Hal kecil yang terjadi hampir tanpa pikiran setiap hari ikut menentukan",
+          "Tiga keputusan itu sebenarnya juga dijalankan oleh mesin kebiasaan",
+          "Hal kecil lebih berbobot karena setiap kalinya dipilih dengan sengaja",
+          "Tiga keputusan itu terasa penting hanya karena jarang sekali terjadi"
+        ],
+        "answer_index": 0,
+        "explanation": "Keputusan besar memang ikut membentuk kualitas hidup. Di sampingnya ada hal harian seperti apa yang kamu buka begitu bangun tidur. Bobotnya datang dari pengulangan yang hampir tanpa pikiran, sehingga pilihan sengaja tidak banyak berperan di sana.",
+        "evidence_quote": "Hal-hal kecil yang terjadi hampir tanpa pikiran setiap hari juga menentukannya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Mulai besok aku berhenti total ngemil malam, titik.\" Anggapan mana yang menjadi titik lemah rencana seperti ini?",
+        "options": [
+          "Kebiasaan ngemil itu cukup mengganggu sehingga perlu segera ditangani",
+          "Kaitan antara suasana malam dan ngemil ikut putus saat ia memutuskan",
+          "Kebiasaan ngemil itu dulu tumbuh karena berkali-kali terasa menyenangkan",
+          "Suasana malam punya peran dalam memanggil keinginannya untuk ngemil"
+        ],
+        "answer_index": 1,
+        "explanation": "Berhenti total dengan satu keputusan bertumpu pada harapan bahwa mesin otomatis bisa dihapus seketika. Asosiasi konteks dan respons yang sudah tertanam tidak lenyap karena janji. Peran imbalan dan suasana malam justru petunjuk yang berguna untuk mengelolanya.",
+        "evidence_quote": "Asosiasi antara konteks dan respons yang sudah tertanam tidak lenyap begitu kita berjanji.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap pulang kantor seorang karyawan singgah di kios minuman manis di tepi jalan. Ia ingin mengurangi kebiasaan itu tanpa harus menguras tenaga setiap sore. Tindakan mana yang paling cocok?",
+        "options": [
+          "Berjanji kepada teman sekantor bahwa besok ia tidak singgah",
+          "Mengambil jalan pulang lain yang tidak melewati kios itu",
+          "Menyiapkan kalimat penolakan sebelum sampai di depan kios",
+          "Melewati kios itu dengan jatah singgah dua kali seminggu"
+        ],
+        "answer_index": 1,
+        "explanation": "Mengelola kebiasaan antara lain berarti membuat pemicunya jarang muncul. Jatah dan janji terdengar tertib, tetapi kiosnya tetap terlihat setiap sore dan ia harus menahan diri lagi. Kalimat yang disiapkan memang membantu, hanya saja pemicunya tetap datang setiap hari.",
+        "evidence_quote": "Kelola konteks agar pemicu jarang muncul, atur imbalannya, dan susun rencana sebelum momen pemicu datang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah lima kali gagal mengubah jam tidurnya hanya dengan membulatkan niat, seseorang merasa dirinya lemah. Tanggapan mana yang paling sesuai?",
+        "options": [
+          "Alasannya belum cukup mendesak, jadi perlu dicari yang lebih menyentuh",
+          "Niatnya sudah tepat, dan perlu diulang sampai mengalahkan kebiasaannya",
+          "Kebiasaan lamanya perlu dihapus dulu, baru niatnya bisa bekerja penuh",
+          "Niat memang alat yang kurang cocok untuk urusan ini, siapa pun orangnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Kecewa berulang kali bisa terjadi pada orang yang tidak lemah, karena alat yang dibawanya tidak cocok dengan mesin yang dihadapi. Menambah niat atau alasan berarti memakai alat yang sama lagi. Kebiasaan itu juga tidak terhapus dengan satu keputusan, tetapi bisa dikelola lewat konteks, imbalan, dan rencana.",
+        "evidence_quote": "karena dia membawa alat yang salah untuk pekerjaan itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menyimpulkan, \"Kebiasaan itu mesin otomatis, jadi hidup yang baik adalah hidup tanpa kebiasaan.\" Apa yang ia lewatkan?",
+        "options": [
+          "Kebiasaan buruk akan berubah menjadi baik kalau sering disadari",
+          "Sifat otomatis yang sama bisa bekerja untuk perilaku yang ia inginkan",
+          "Perilaku otomatis memakai tenaga yang setara dengan keputusan sadar",
+          "Sifat otomatis milik kebiasaan buruk, sedangkan yang baik digerakkan niat"
+        ],
+        "answer_index": 1,
+        "explanation": "Mesinnya satu, dan isinya bisa berbeda. Memahami cara kerjanya memberi dua keuntungan: kebiasaan buruk bisa dikelola dan kebiasaan baik bisa dipasang. Kalau yang baik harus digerakkan niat terus-menerus, ia belum menjadi kebiasaan.",
+        "evidence_quote": "kebiasaan baik bisa dipasang agar mesin yang sama bekerja untukmu",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/02_anatomi-loop-kebiasaan.html": [
+      {
+        "question": "Seorang mahasiswa hafal kandungan gula setiap minuman kemasan, tetapi tetap membelinya sehabis kuliah. Temannya mengirim satu artikel lagi tentang bahaya gula. Mengapa kiriman itu kemungkinan kecil mengubah perilakunya?",
+        "options": [
+          "Pengetahuannya sudah cukup, tetapi niatnya untuk berhenti belum dibulatkan",
+          "Pengetahuannya sudah cukup, tetapi perilakunya digerakkan loop di bawah sadar",
+          "Pemahamannya belum mendalam, sebab orang yang benar-benar paham akan berubah",
+          "Waktunya kurang tepat, sebab artikel perlu dibaca sesaat sebelum ia membeli"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalau kebiasaan semata soal informasi, semua orang yang tahu pasti langsung berubah. Mahasiswa ini sudah tahu. Perilakunya digerakkan mesin lain di bawah sadar, sehingga data lengkap yang ditambah niat bulat pun belum menyentuhnya.",
+        "evidence_quote": "Jadi pengetahuanmu sudah cukup. Masalahnya ada pada mesin lain yang bekerja di bawah sadar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Eugene Pauly mengidap amnesia berat dan tidak bisa menyimpan kejadian baru. Seandainya kebiasaan bergantung pada ingatan sadar, apa yang seharusnya terlihat pada dirinya?",
+        "options": [
+          "Ia menjelaskan letak stoples kacang, tetapi enggan mendatanginya",
+          "Ia tidak lagi menemukan stoples kacang yang biasa ia datangi",
+          "Ia menemukan stoples kacang tanpa bisa menjelaskan alasannya",
+          "Ia menemukan stoples kacang, lalu lupa bahwa ia sudah makan"
+        ],
+        "answer_index": 1,
+        "explanation": "Tanpa ingatan sadar, kebiasaan yang bergantung padanya seharusnya ikut hilang. Kenyataannya Eugene berulang kali menemukan stoples itu dan tidak bisa menjelaskan kenapa. Itulah yang membuat kisahnya menjadi petunjuk bahwa loop kebiasaan digerakkan sistem lain.",
+        "evidence_quote": "kisah Eugene menjadi petunjuk kuat bahwa loop kebiasaan tidak bergantung pada ingatan sadar",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setiap selesai rapat, seorang karyawan ke kantin membeli kopi dan mengobrol. Saat kopinya habis, ia tetap kembali dengan puas setelah mengobrol. Saat kantin sepi, ia kembali dengan rasa kurang meski kopinya ada. Unsur loop mana yang terungkap, dan apa isinya?",
+        "options": [
+          "Reward, yaitu kopi dari kantin",
+          "Routine, yaitu akhir dari rapat",
+          "Cue, yaitu obrolan dengan rekan",
+          "Reward, yaitu obrolan dengan rekan"
+        ],
+        "answer_index": 3,
+        "explanation": "Reward adalah hasil yang membuat siklus terasa layak diulang. Rasa puasnya ikut hilang saat obrolan tidak ada dan bertahan saat kopi tidak ada, jadi obrolanlah yang dikejar. Akhir rapat berperan sebagai cue, sedangkan pergi ke kantin adalah routine.",
+        "evidence_quote": "Reward adalah hasil yang membuat otak menganggap siklus ini layak diulang.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang mencatat keadaan sebelum tangannya meraih camilan. Catatan mana yang menunjukkan pemicu berupa aksi yang baru saja terjadi?",
+        "options": [
+          "Jam menunjukkan pukul empat sore",
+          "Duduk di dekat rekan yang ngemil",
+          "Selesai menutup laptop kerja",
+          "Sedang gelisah menunggu kabar"
+        ],
+        "answer_index": 2,
+        "explanation": "Cue bisa berupa waktu, tempat, keadaan emosi, kehadiran orang tertentu, atau aksi yang barusan terjadi. Menutup laptop termasuk jenis terakhir. Pukul empat adalah waktu, gelisah adalah emosi, dan rekan yang ngemil adalah kehadiran orang.",
+        "evidence_quote": "Bisa berupa waktu, tempat, keadaan emosi, kehadiran orang tertentu, atau aksi yang barusan terjadi.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "\"Aku melihat ponsel, aku membuka aplikasinya, lalu aku terhibur. Cuma itu yang terjadi,\" cerita seorang teman. Dalam model empat langkah James Clear, langkah mana yang luput dari ceritanya?",
+        "options": [
+          "Craving, dorongan yang mendahului aksinya",
+          "Response, gerakan yang ia lakukan sendiri",
+          "Cue, keadaan yang menyalakan rangkaian",
+          "Reward, hasil yang membuatnya mengulang"
+        ],
+        "answer_index": 0,
+        "explanation": "Melihat ponsel adalah cue, membuka aplikasi adalah response, dan terhibur adalah reward. Dorongan yang menjembatani pemicu dan aksi bekerja cepat dan senyap, sebelum sempat dirumuskan dalam pikiran. Karena itu ia mudah hilang dari cerita.",
+        "evidence_quote": "Craving inilah bagian yang paling sering luput dari kesadaran.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang bertekad membatalkan kebiasaannya begitu ia menyadarinya, tetapi upaya itu selalu terasa berat. Apa penjelasan yang paling sesuai dengan cara kerja loop?",
+        "options": [
+          "Dorongannya membesar karena ia menahannya sejak melihat cue",
+          "Kesadarannya hadir bersama cue, tetapi dorongannya lebih kuat",
+          "Kesadarannya baru hadir ketika aksinya sudah separuh berjalan",
+          "Dorongannya baru muncul setelah aksinya selesai dijalankan"
+        ],
+        "answer_index": 2,
+        "explanation": "Kesadaran biasanya baru datang di tengah jalan, saat aksinya sudah separuh selesai. Membatalkan pada titik itu terasa seperti melawan arus. Dorongannya sendiri muncul tepat bersama cue, lebih dulu daripada kesadaran, sehingga ia belum sempat menahan apa pun.",
+        "evidence_quote": "Kesadaranmu baru hadir di tengah jalan, saat aksi sudah separuh selesai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Untuk memutus kebiasaan, Clear menyarankan kebalikan dari empat hukumnya. Seseorang ingin mengurangi menonton serial sampai larut. Tindakan mana yang memakai kebalikan dari \"buat responsnya mudah\"?",
+        "options": [
+          "Membaca daftar hal yang terlewat, sehingga menonton tampak merugikan",
+          "Meminta adiknya menyindir sesudahnya, sehingga akhirnya terasa kecut",
+          "Mematikan pemberitahuan episode baru, sehingga tidak terpancing",
+          "Keluar dari akun setiap selesai, sehingga harus mengetik sandi lagi"
+        ],
+        "answer_index": 3,
+        "explanation": "Response adalah aksinya, jadi kebalikannya membuat aksi itu lebih repot dilakukan. Mematikan pemberitahuan menyasar cue. Daftar kerugian menyasar craving, dan sindiran sesudah menonton menyasar reward.",
+        "evidence_quote": "Buat pemicunya jelas, buat dorongannya menarik, buat responsnya mudah, dan buat imbalannya memuaskan, lalu pakai kebalikannya untuk memutus kebiasaan.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Setiap pukul tiga sore seorang pekerja membuka situs gosip demi jeda dari layar kerja yang membosankan. Perubahan mana yang mengikuti golden rule dari Duhigg?",
+        "options": [
+          "Pukul tiga ia terus bekerja sampai keinginan membuka situs reda",
+          "Pukul lima ia membuka situs yang sama, sesudah kerjanya selesai",
+          "Pukul tiga ia membuka situs itu, lalu memberi diri hadiah kecil",
+          "Pukul tiga ia berjalan sebentar di halaman untuk mendapat jeda"
+        ],
+        "answer_index": 3,
+        "explanation": "Golden rule mempertahankan cue dan reward, lalu mengganti routine. Pukul tiga dan rasa jeda tetap ada, hanya aksinya yang berbeda. Terus bekerja menghilangkan jedanya, sedangkan dua cara lain masih memakai aksi yang sama.",
+        "evidence_quote": "Pertahankan cue dan reward, lalu ganti routine-nya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama sebulan seseorang belajar bahasa di jam dan kursi yang sama. Setiap kali selesai ia merasa hampa, dan esoknya ia tetap harus memaksa diri. Dalam model tiga unsur, apa yang paling perlu ditambahkan?",
+        "options": [
+          "Hasil yang membuat sesi belajarnya terasa layak diulang",
+          "Tanda yang tetap supaya tubuhnya tahu kapan harus mulai",
+          "Urutan belajar yang lebih panjang supaya aksinya jelas",
+          "Alasan yang lebih kuat supaya niatnya masuk ke dalam loop"
+        ],
+        "answer_index": 0,
+        "explanation": "Jam dan kursi yang sama sudah menyediakan cue, dan belajar adalah routine-nya. Yang belum ada adalah reward, padahal unsur itulah yang membuat otak menganggap siklusnya layak diulang. Niat sendiri berdiri di luar loop.",
+        "evidence_quote": "Cue muncul dari konteks yang khas, routine berjalan hampir sama tiap kali, dan reward selalu hadir di ujungnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seorang teman menganggap loop kebiasaan hanya diagram rapi untuk memudahkan hafalan. Alasan mana yang paling kuat untuk menanggapinya?",
+        "options": [
+          "Model Clear punya lebih banyak langkah, jadi ia lebih mendekati kenyataan",
+          "Duhigg dan Clear menyusun urutan yang mirip, jadi keduanya saling membuktikan",
+          "Tinjauan Graybiel menunjukkan kebiasaan nyata sebagai pola kerja saraf",
+          "Orang yang tahu diagramnya langsung bisa mengubah kebiasaannya sendiri"
+        ],
+        "answer_index": 2,
+        "explanation": "Graybiel (2008) menunjukkan bahwa kebiasaan berjalan sebagai rangkaian aksi yang menyatu di dalam sistem saraf. Kemiripan dua model atau jumlah langkahnya baru menunjukkan cara merapikan gagasan. Tahu saja pun belum tentu mengubah perilaku.",
+        "evidence_quote": "Loop yang kamu jalankan tiap pagi itu nyata sebagai pola kerja saraf.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/03_otak-pengotomat-di-basal-ganglia.html": [
+      {
+        "question": "Penari pemula menghitung langkahnya satu per satu. Penari lama cukup mendengar musik, dan seluruh gerakannya mengalir. Apa yang paling mungkin berubah di antara keduanya?",
+        "options": [
+          "Langkah yang kurang penting sudah dibuang dari urutannya",
+          "Langkah yang terpisah sudah menyatu menjadi satu paket utuh",
+          "Setiap langkah tetap disusun sendiri, hanya kini jauh lebih cepat",
+          "Urutan langkahnya kini dipegang ingatan sadar yang lebih kuat"
+        ],
+        "answer_index": 1,
+        "explanation": "Lewat pengulangan, potongan aksi terkompilasi menjadi chunk yang dijalankan sebagai satu kesatuan. Isi urutannya tidak perlu disusun atau diingat lagi. Kecepatan yang tampak dari luar lahir dari penyatuan itu.",
+        "evidence_quote": "Rangkaian yang tadinya banyak perintah sudah dipadatkan menjadi satu paket siap eksekusi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Kegiatan mana yang paling mengandalkan basal ganglia?",
+        "options": [
+          "Menahan diri agar tidak memotong ucapan teman yang bertele-tele",
+          "Merancang pidato singkat untuk acara keluarga pekan depan",
+          "Mengikat tali sepatu sambil mengobrol, seperti setiap pagi",
+          "Menghitung sisa anggaran bulan ini tanpa bantuan kalkulator"
+        ],
+        "answer_index": 2,
+        "explanation": "Basal ganglia paling berperan saat kebiasaan dibentuk dan dijalankan. Merancang, menghitung, dan menahan diri membutuhkan perhatian penuh, jadi bagian otak lain yang lebih banyak bekerja di sana.",
+        "evidence_quote": "Basal ganglia paling berperan saat kebiasaan dibentuk dan dijalankan.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang melipat baju dengan rapi sambil menyusun rencana liburan di kepalanya. Mengapa dua hal itu bisa berjalan bersamaan?",
+        "options": [
+          "Kendali sadarnya terbagi rata antara melipat baju dan menyusun rencana",
+          "Lipatannya berjalan tanpa kendali sadar, jadi perhatiannya bebas dipakai",
+          "Kendali sadarnya menjadi lebih kuat karena sering melipat baju",
+          "Rencananya diurus basal ganglia, jadi kendali sadar bisa mengurus lipatan"
+        ],
+        "answer_index": 1,
+        "explanation": "Kebiasaan yang matang dijalankan dari awal sampai akhir tanpa menunggu giliran sistem sadar. Sistem sadar sendiri tidak bisa mengerjakan banyak hal sekaligus, jadi yang terjadi di sini adalah pembagian kerja. Menyusun rencana tetap menjadi tugas sisi sadar.",
+        "evidence_quote": "karena kebiasaan berjalan sendiri, sistem sadar boleh libur, dan energi mental bisa dialihkan ke hal lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang bisa menahan kebiasaan menggigit kuku di pagi hari, tetapi sering kecolongan setelah hari yang menguras tenaga. Apa yang paling menjelaskan perbedaan itu?",
+        "options": [
+          "Kendali sadarnya berpindah ke basal ganglia ketika tubuhnya mulai lelah",
+          "Rangkaian aksinya makin lancar karena berulang kali dijalankan hari itu",
+          "Dorongan menggigitnya bertambah kuat setelah ditahan sejak pagi hari",
+          "Kendali sadarnya lebih dulu kosong, sedangkan kebiasaannya tetap siap"
+        ],
+        "answer_index": 3,
+        "explanation": "Niat hidup di sistem sadar yang mahal dan cepat lelah. Saat tenaga habis, sisi itulah yang paling dulu kosong. Kebiasaannya sendiri tidak perlu bertambah kuat atau lebih lancar untuk menang, karena ia memang berjalan instan dan tanpa biaya.",
+        "evidence_quote": "meja kendali sadar justru yang paling dulu kosong, sementara gudang pengotomat tidak pernah tutup",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dopamin kerap disebut \"molekul kenikmatan\". Temuan mana dari Schultz, Dayan, dan Montague (1997) yang meralat sebutan itu?",
+        "options": [
+          "Neuronnya menanggapi jarak antara hadiah yang datang dan yang diduga",
+          "Neuronnya menanggapi besarnya hadiah, berapa pun yang sudah diduga",
+          "Neuronnya menanggapi setiap hadiah, lalu mereda setelah rasa senang habis",
+          "Neuronnya menanggapi rasa senang, lalu mencatatnya sebagai kenangan"
+        ],
+        "answer_index": 0,
+        "explanation": "Neuron dopamin di midbrain mengkode reward prediction error, selisih antara hadiah nyata dan hadiah yang diprediksi. Hadiah besar yang sudah diduga tidak menaikkan aktivitasnya. Yang dilaporkan sistem ini adalah apakah kenyataan lebih baik, pas, atau lebih buruk dari perkiraan.",
+        "evidence_quote": "selisih antara hadiah yang datang dan hadiah yang kamu prediksi",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Toko roti menjanjikan satu donat gratis setiap Jumat, dan pelanggan lamanya selalu menerimanya sesuai janji. Jumat ini donatnya datang seperti biasa. Bagaimana aktivitas neuron dopaminnya saat donat itu diterima?",
+        "options": [
+          "Turun, karena donat itu tidak lagi terasa istimewa",
+          "Naik, karena dugaannya sekali lagi terbukti tepat",
+          "Naik, karena donat gratis tetap terasa menguntungkan",
+          "Tetap di garis dasar, karena donatnya sesuai dugaan"
+        ],
+        "answer_index": 3,
+        "explanation": "Kalau hasil persis sesuai prediksi, selisihnya nol dan aktivitasnya tidak berubah dari garis dasar. Aktivitas turun hanya ketika hasilnya lebih buruk dari dugaan. Donat yang biasa saja tidak lebih buruk dari yang ia harapkan.",
+        "evidence_quote": "Ketika hasil persis sesuai prediksi, aktivitasnya tidak berubah dari garis dasar.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Siswa pertama menduga nilainya 90 dan mendapat 80. Siswa kedua menduga nilainya 60 dan mendapat 75. Jika aktivitas neuron dopamin mengikuti selisih prediksi, apa yang terjadi saat nilai dibagikan?",
+        "options": [
+          "Pada siswa pertama naik, pada siswa kedua tetap di garis dasar",
+          "Pada siswa pertama tetap di garis dasar, pada siswa kedua turun",
+          "Pada siswa pertama turun, pada siswa kedua naik",
+          "Pada siswa pertama naik lebih tinggi, pada siswa kedua naik sedikit"
+        ],
+        "answer_index": 2,
+        "explanation": "Nilai 80 lebih tinggi daripada 75, tetapi yang dihitung adalah jaraknya dari dugaan. Siswa pertama mendapat 10 lebih rendah dari dugaannya, dan siswa kedua mendapat 15 lebih tinggi. Arah aktivitasnya mengikuti selisih itu.",
+        "evidence_quote": "Ketika hasil lebih buruk dari prediksi, aktivitasnya turun di bawah garis dasar.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Bau roti dari oven saja sudah membuat pelanggan lama sebuah toko terdorong masuk, padahal ia belum mencicipi apa pun. Perubahan mana yang paling menjelaskannya?",
+        "options": [
+          "Sinyal dopaminnya turun, lalu ia mencari roti untuk memulihkannya",
+          "Sinyal dopaminnya sudah maju ke saat pemicu muncul",
+          "Sinyal dopaminnya menetap di garis dasar sejak ia hafal rasanya",
+          "Sinyal dopaminnya makin besar setiap kali roti dimakan"
+        ],
+        "answer_index": 1,
+        "explanation": "Setelah pola cue dan hadiah cukup sering berulang, respons dopamin tidak lagi menunggu hadiahnya. Ia menyala saat otak mengantisipasi hadiah, dan itulah yang terasa sebagai craving. Bau roti di sini berperan sebagai cue.",
+        "evidence_quote": "Sinyal itu bergeser maju, menyala saat cue muncul, saat otak mengantisipasi hadiah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam pembentukan kebiasaan, basal ganglia dan sinyal dopamin punya tugas berbeda. Apa sumbangan sinyal dopamin?",
+        "options": [
+          "Menandai pengulangan mana yang layak diperkuat",
+          "Menyimpan urutan aksi sebagai satu paket utuh",
+          "Menahan aksi yang belum sempat dipertimbangkan",
+          "Memadatkan banyak perintah menjadi satu perintah"
+        ],
+        "answer_index": 0,
+        "explanation": "Selisih prediksi berfungsi sebagai sinyal belajar: aksi yang hasilnya lebih baik dari dugaan dicatat dan diperkuat. Menyimpan dan memadatkan urutan aksi dikaitkan dengan basal ganglia. Menahan aksi adalah kerja sistem sadar.",
+        "evidence_quote": "sinyal yang memberi tahu otak mana pengulangan yang layak dipertaruhkan lagi dan mana yang sebaiknya dilupakan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Andai otak memikirkan semuanya secara sadar, kebiasaan buruk tidak akan terbentuk,\" kata seorang teman. Kerugian apa yang ia lupakan?",
+        "options": [
+          "Urusan rutin akan memakan tenaga yang dibutuhkan untuk urusan besar",
+          "Urusan rutin akan berhenti memberi imbalan yang terasa menyenangkan",
+          "Kebiasaan buruk akan tetap terbentuk, hanya saja di sistem yang sadar",
+          "Keputusan besar akan diambil terlalu cepat karena kurang direnungkan"
+        ],
+        "answer_index": 0,
+        "explanation": "Otak mengotomatisasi hal yang berulang karena dirancang hemat energi. Kalau menyikat gigi dan berpakaian harus disusun dari nol setiap pagi, sisa tenaga untuk hal penting tinggal sedikit. Kebiasaan buruk adalah fitur yang sama pada program yang salah.",
+        "evidence_quote": "Sistem yang boleh bekerja secara otomatis membebaskan pikiran untuk hal-hal yang benar-benar butuh renungan.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/04_jebakan-niat-kenapa-niat-gugur.html": [
+      {
+        "question": "Niat diibaratkan papan iklan baru di persimpangan kota, sedangkan kebiasaan adalah rel tua di bawah aspal. Seseorang lalu memasang iklan yang lebih besar dan lebih terang. Apa yang paling mungkin terjadi pada perjalanannya setiap pagi?",
+        "options": [
+          "Ia menuju arah baru selama iklan yang terang itu masih menyala",
+          "Ia berpindah jalur sedikit demi sedikit karena iklannya makin jelas",
+          "Ia berhenti di persimpangan sampai rel yang baru selesai dipasang",
+          "Ia masih terbawa ke tujuan lama walau iklannya makin mencolok"
+        ],
+        "answer_index": 3,
+        "explanation": "Iklan yang terang tidak mengubah rute kereta, karena rutenya ditentukan rel. Begitu juga niat: menambah semangat membuatnya lebih terlihat, sementara kebiasaan tetap membawa ke arah semula. Usaha perlu menyentuh jalurnya.",
+        "evidence_quote": "Iklan itu tetap terpasang, terang, dan tidak pernah sekalipun mengubah rute kereta.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Peneliti membagi orang secara acak, lalu menaikkan niat satu kelompok dengan informasi dan ajakan. Hasil mana yang akan mendukung gagasan bahwa niat adalah penggerak utama tindakan?",
+        "options": [
+          "Kelompok yang niatnya dinaikkan merasa lebih yakin akan bertindak bulan depan",
+          "Kelompok yang niatnya dinaikkan bertindak jauh berbeda dari kelompok lain",
+          "Kelompok yang niatnya dinaikkan melaporkan niat jauh lebih kuat dari kelompok lain",
+          "Kelompok yang niatnya dinaikkan lebih banyak mengingat isi ajakannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Gagasan itu meramalkan perubahan pada perilaku, jadi buktinya harus dicari di perilaku. Niat dan keyakinan yang naik baru menunjukkan bahwa ajakannya berhasil memengaruhi niat. Karena itulah niat dan perilaku diukur secara terpisah.",
+        "evidence_quote": "kelompok yang niatnya naik harus berubah perilakunya jauh lebih besar",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Meta-analisis Webb dan Sheeran (2006) mencatat efek d = 0,66 pada niat dan d = 0,36 pada perilaku. Bagaimana sebaiknya dua angka itu dibaca?",
+        "options": [
+          "Niat yang naik cukup besar membuat perilaku berubah sama besarnya",
+          "Niat hampir tanpa pengaruh, karena perilaku nyaris tidak bergeser",
+          "Sebanyak 66% orang bertambah niatnya, dan 36% mengubah perilakunya",
+          "Niat ada pengaruhnya, tetapi perilaku berubah lebih sedikit"
+        ],
+        "answer_index": 3,
+        "explanation": "Nilai d menyatakan ukuran efek, jadi ia tidak menghitung persentase orang. Efek pada niat berukuran sedang-besar, sedangkan pada perilaku kecil-sedang. Pengaruh niat nyata, tetapi jauh dari cukup.",
+        "evidence_quote": "perubahan perilaku yang mengikutinya hanya berukuran kecil-sedang, d = 0,36",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Manakah kegiatan yang paling jelas berlangsung di jalur reflektif?",
+        "options": [
+          "Menekan tombol lantai langganan di lift sambil menelepon",
+          "Membuka kulkas setiap masuk dapur walau tidak lapar",
+          "Menggoyangkan kaki begitu duduk lama di ruang tunggu",
+          "Menyusun jadwal belajar untuk tiga minggu ke depan"
+        ],
+        "answer_index": 3,
+        "explanation": "Jalur reflektif mengurus niat, perencanaan, dan penilaian. Tiga kegiatan lain muncul begitu situasinya hadir, tanpa ditimbang lebih dulu. Itu ciri jalur impulsif.",
+        "evidence_quote": "Di sinilah niat, perencanaan, dan penilaian bekerja.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Bagaimana dua jalur dalam model dual-process sebaiknya dibandingkan?",
+        "options": [
+          "Reflektif kuat saat lelah tetapi kaku, impulsif lemah saat lelah tetapi lentur",
+          "Reflektif hemat tetapi bergantung situasi, impulsif boros tetapi bisa merancang",
+          "Reflektif lentur tetapi mahal, impulsif murah tetapi hanya mengenali pola",
+          "Reflektif cepat tetapi sering keliru, impulsif lamban tetapi lebih teliti"
+        ],
+        "answer_index": 2,
+        "explanation": "Jalur reflektif cerdas dan fleksibel, dengan bayaran lambat dan mahal energi. Jalur impulsif cepat dan murah, tetapi yang ia kerjakan hanya mencocokkan situasi dengan respons yang sudah dipelajari.",
+        "evidence_quote": "Jalur reflektif itu cerdas dan fleksibel, tapi ia lambat dan mahal energi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dari mana jalur impulsif mendapat kemampuan bereaksi hampir seketika saat pemicu muncul?",
+        "options": [
+          "Dari kaitan situasi dan respons yang sering diulang",
+          "Dari niat lama yang tersimpan dan diputar ulang saat dibutuhkan",
+          "Dari tenaga mental yang disisihkan jalur reflektif sebelumnya",
+          "Dari penilaian singkat atas untung dan rugi tindakan itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Jalur ini tidak menilai dan tidak merancang. Ia mengenali pola \"konteks seperti ini, maka lakukan itu\" yang sudah dipelajari lewat ribuan pengulangan. Karena itu ia tidak membutuhkan perhatian atau tenaga dari jalur lain.",
+        "evidence_quote": "Asosiasi antara situasi dan respons sudah dipelajari lewat ribuan pengulangan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Percuma, niat itu tidak punya daya apa pun terhadap kebiasaan,\" keluh seorang teman. Ralat mana yang sesuai dengan catatan Gardner (2015)?",
+        "options": [
+          "Niat bisa menahan kebiasaan, karena jalur reflektif bekerja lebih cepat",
+          "Niat bisa menahan kebiasaan tanpa tenaga tambahan, asal alasannya cukup kuat",
+          "Niat bisa menahan kebiasaan, selama tenaga pengendali diri terus dipakai",
+          "Niat bisa menahan kebiasaan satu kali, dan setelah itu kebiasaannya hilang"
+        ],
+        "answer_index": 2,
+        "explanation": "Kebiasaan memang bisa dihambat oleh niat, jadi keluhan itu berlebihan. Harganya adalah sumber daya regulasi diri yang terus terpakai. Alasan yang kuat tidak menghapus biaya itu, dan jalur reflektif tetap lebih lambat.",
+        "evidence_quote": "kebiasaan memang bisa dihambat oleh niat, tapi menghambatnya butuh sumber daya regulasi diri yang terus terpakai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Selama bertahun-tahun seseorang tinggal di rumah yang sama dan bekerja di kantor yang sama. Kamu ingin meramalkan apakah ia akan bersepeda ke kantor bulan depan. Data mana yang paling berguna menurut ulasan Ouellette dan Wood (1998)?",
+        "options": [
+          "Jawabannya tentang seberapa kuat niatnya bersepeda",
+          "Catatan seberapa sering ia bersepeda selama ini",
+          "Nilai tesnya tentang manfaat bersepeda bagi tubuh",
+          "Pendapatnya tentang orang yang bersepeda ke kantor"
+        ],
+        "answer_index": 1,
+        "explanation": "Dalam kehidupan yang stabil, perilaku masa lalu memprediksi perilaku masa depan lebih kuat daripada niat. Pemicunya selalu hadir di tempat yang sama. Niat tetap memberi petunjuk, hanya daya ramalnya lebih lemah di situasi seperti ini.",
+        "evidence_quote": "perilaku masa lalu memprediksi perilaku masa depan lebih kuat daripada niat",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dulu niat seseorang untuk memasak sendiri selalu kalah oleh jajan. Dua minggu setelah pindah kota, niat yang sama kuatnya ternyata cukup menentukan makan malamnya. Apa yang paling menjelaskan perubahan itu?",
+        "options": [
+          "Situasi yang biasa memanggil kebiasaan jajannya tidak lagi hadir",
+          "Situasi baru sudah memberinya kebiasaan memasak yang otomatis",
+          "Situasi baru menambah semangatnya, sehingga niatnya kini lebih unggul",
+          "Situasi baru membuat jalur reflektifnya lebih cepat daripada impulsnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Ketika konteks hidup berubah, dominasi kebiasaan retak dan niat kembali menjadi penentu utama. Niatnya sama kuat seperti dulu, jadi semangat tidak menjelaskan perbedaannya. Jalur reflektif tetap lambat, dan dua minggu itu tidak membuktikan bahwa memasak sudah otomatis.",
+        "evidence_quote": "Dalam situasi tidak stabil, niat dan penalaran kembali menjadi penentu utama perilaku.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Empat orang ingin berhenti jajan di kantin. Rencana mana yang bertumpu pada strategi yang sudah teruji tidak memadai?",
+        "options": [
+          "\"Besok aku makan di kantin lagi, dan kali ini aku lebih tahan\"",
+          "\"Besok aku makan di taman supaya tidak melihat etalase kantin\"",
+          "\"Senin aku pindah ke kantor baru, jadi bekal kubawa sejak hari pertama\"",
+          "\"Bekal kusiapkan malam ini, jadi besok siang aku tidak perlu memilih\""
+        ],
+        "answer_index": 0,
+        "explanation": "Mengandalkan diri yang lebih kuat di konteks lama adalah pertarungan yang paling tidak seimbang. Rencana lain mengubah tempatnya, memindahkan keputusan ke waktu yang lebih tenang, atau memanfaatkan perubahan hidup. Kalau rencana pertama gagal, itu tidak mencerminkan karakternya.",
+        "evidence_quote": "berjuang melawan kebiasaan di dalam konteks lama adalah pertarungan paling tidak seimbang",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/05_mitos-21-hari-dan-waktu-sebenarnya.html": [
+      {
+        "question": "Maxwell Maltz menulis bahwa pasien bedah plastik butuh \"minimum of about 21 days\" untuk berdamai dengan wajah barunya. Slogan populernya berbunyi \"21 hari membentuk kebiasaan\". Pergeseran apa yang terjadi?",
+        "options": [
+          "Perkiraan batas bawah menjadi angka pasti untuk urusan yang berbeda",
+          "Hasil uji tentang kebiasaan pasien menjadi nasihat bagi orang sehat",
+          "Batas paling lama bagi pasien menjadi batas paling cepat bagi umum",
+          "Rata-rata dari banyak pasien menjadi target untuk setiap orang"
+        ],
+        "answer_index": 0,
+        "explanation": "Kata minimal dan kata sekitar menunjukkan perkiraan yang hati-hati, dan yang dibicarakan adalah penyesuaian atas wajah baru. Slogan itu membuang dua kata tersebut sekaligus mengganti topiknya. Maltz sendiri tidak menguji kebiasaan harian.",
+        "evidence_quote": "Ada kata minimal, ada kata sekitar, dan konteksnya penyesuaian diri atas wajah baru.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "\"Puluhan buku dan seminar menyebut 21 hari, jadi pasti ada penelitiannya.\" Di mana letak kelemahan alasan ini?",
+        "options": [
+          "Sebuah angka baru bisa dipercaya kalau penemunya ahli di bidang kesehatan",
+          "Sebuah angka perlu dikutip lebih banyak ahli sebelum bisa dianggap terbukti",
+          "Sebuah angka yang sering dikutip biasanya sudah diuji pada zaman yang berbeda",
+          "Sebuah angka bisa menyebar luas tanpa ada yang menelusuri sumbernya"
+        ],
+        "answer_index": 3,
+        "explanation": "Slogan 21 hari terus berulang karena orang mengutip kutipan orang lain. Jumlah pengutip menunjukkan seberapa populer sebuah angka, sedangkan bukti harus dicari di sumbernya. Gelar Maltz sebagai dokter pun tidak mengubahnya, karena yang ia amati adalah penyesuaian atas wajah baru.",
+        "evidence_quote": "Pengulangan yang cukup sering bisa menyamar jadi statistik.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di minggu kedua, kemajuan kebiasaan barumu terasa pesat. Di minggu kedelapan, rasanya seperti jalan di tempat walau kamu tetap rutin. Jika mengikuti pola yang ditemukan Lally dkk. (2010), apa yang paling mungkin terjadi?",
+        "options": [
+          "Otomatisitasnya mulai turun karena perilakunya terasa membosankan",
+          "Otomatisitasnya masih bertambah, dengan tambahan yang makin kecil",
+          "Otomatisitasnya baru akan melonjak setelah masa datar ini lewat",
+          "Otomatisitasnya sudah berhenti, jadi perilakunya perlu diganti"
+        ],
+        "answer_index": 1,
+        "explanation": "Kurvanya cepat di awal lalu makin melandai mendekati plafon. Tambahan yang kecil sulit dirasakan, sehingga tahap akhir terasa seperti diam. Lonjakan terbesar justru sudah terjadi di hari-hari pertama.",
+        "evidence_quote": "makin ke belakang, kenaikannya makin kecil karena kamu mendekati plafon",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dalam studi Lally dkk. (2010), median waktu untuk mencapai 95% dari plafon otomatisitas adalah 66 hari. Apa arti kata median di sini?",
+        "options": [
+          "Sekitar separuh peserta butuh waktu lebih lama dari itu",
+          "Hampir semua peserta sudah sampai sebelum hari itu",
+          "Setiap peserta naik dengan laju yang sama sampai hari itu",
+          "Kebanyakan peserta sampai di sana tepat sekitar hari itu"
+        ],
+        "answer_index": 0,
+        "explanation": "Median adalah titik tengah, jadi separuh peserta berada di bawahnya dan separuh di atasnya. Rentangnya terbentang dari 18 sampai 254 hari. Angka tengah itu tidak berarti kebanyakan orang berkumpul di sekitarnya.",
+        "evidence_quote": "Median peserta mencapai 95% dari plafon otomatisitasnya dalam 66 hari.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah tahu slogan 21 hari keliru, seorang teman membuat slogan baru: \"Kebiasaan jadi dalam 66 hari.\" Apa masalah utama slogan barunya?",
+        "options": [
+          "Lamanya baru bisa diukur kalau perilakunya sangat rumit",
+          "Lamanya sangat berbeda antarorang dan antarperilaku",
+          "Angkanya terlalu besar bagi kebanyakan orang yang tekun",
+          "Angkanya berasal dari pengamatan terhadap pasien operasi"
+        ],
+        "answer_index": 1,
+        "explanation": "Ada peserta yang cukup dalam 18 hari dan ada yang butuh sampai 254 hari. Satu angka tunggal menyembunyikan rentang selebar itu. Mengganti satu tenggat kaku dengan tenggat kaku lain mengulang kesalahan yang sama.",
+        "evidence_quote": "bergantung pada orangnya dan perilakunya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Di hari ke-22 seseorang berhenti menulis jurnal malam. Alasannya, \"Seharusnya sekarang sudah otomatis, berarti aku tidak berbakat.\" Penilaian mana yang paling sesuai dengan data Lally?",
+        "options": [
+          "Belum otomatis di titik itu berarti perilakunya kurang cocok baginya",
+          "Belum otomatis di titik itu hanya dialami peserta yang pernah terlewat",
+          "Belum otomatis di titik itu wajar, asal tuntas sebelum hari ke-30",
+          "Belum otomatis di titik itu juga dialami lebih dari separuh peserta"
+        ],
+        "answer_index": 3,
+        "explanation": "Hari ke-21 berada di bawah median 66 hari, jadi lebih dari separuh orang belum selesai di sana. Tambahan sepekan pun masih jauh di bawah median. Kesimpulan tentang bakat atau kecocokan tidak didukung oleh hitungan hari itu.",
+        "evidence_quote": "21 hari berada di bawah median, artinya lebih dari separuh orang belum selesai di titik itu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sudah sebulan seseorang merapikan meja setiap sore. Kemarin ia terlewat karena lembur. Langkah mana yang paling sesuai dengan temuan tentang kesempatan yang terlewat?",
+        "options": [
+          "Melanjutkan pekan depan, karena jeda pendek tidak mengganggu kemajuan",
+          "Merapikan dua kali lebih lama sore ini supaya hari yang hilang tertutup",
+          "Meneruskan sore ini seperti biasa, dengan hitungan yang tetap berjalan",
+          "Mengulang hitungan dari hari pertama supaya rangkaiannya utuh kembali"
+        ],
+        "answer_index": 2,
+        "explanation": "Melewatkan satu kesempatan tidak berpengaruh material, sehingga tidak ada yang perlu diulang atau ditebus. Temuan itu hanya bicara tentang satu kali terlewat, jadi ia tidak bisa dipakai sebagai alasan untuk menambah hari kosong.",
+        "evidence_quote": "melewatkan satu kesempatan tidak berpengaruh material pada proses pembentukan kebiasaan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Satu kali bolong kadang berlanjut menjadi bolong berminggu-minggu. Apa yang paling berperan mengubah yang satu menjadi yang lain?",
+        "options": [
+          "Tubuh yang harus menyesuaikan diri dari awal lagi",
+          "Kurva otomatisitas yang berbalik turun tajam",
+          "Kemajuan di otak yang luruh dalam satu hari",
+          "Rasa kecewa karena rekornya dianggap sudah rusak"
+        ],
+        "answer_index": 3,
+        "explanation": "Penyebabnya ada pada cara membaca kejadian itu, yaitu aturan diam-diam bahwa sekali bolong berarti gagal. Jalur menuju otomatisitas sendiri tahan banting. Tidak ada alasan biologis yang mengharuskan mulai dari nol.",
+        "evidence_quote": "Penyebabnya rasa kecewa, tanpa alasan biologis apa pun.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Empat orang memulai perilaku baru pada hari yang sama dan sama-sama rutin. Perilaku mana yang kemungkinan paling cepat menjadi otomatis?",
+        "options": [
+          "Menulis dan merapikan laporan kegiatan setiap sore",
+          "Memasak bekal lengkap untuk esok setiap malam",
+          "Menaruh kunci di mangkuk dekat pintu setiap pulang",
+          "Berlatih yoga tiga puluh menit setiap bangun tidur"
+        ],
+        "answer_index": 2,
+        "explanation": "Perilaku sederhana lebih cepat otomatis daripada rangkaian yang kompleks. Menaruh kunci hanya satu gerakan. Yoga, memasak, dan menulis laporan terdiri dari banyak langkah yang harus menyatu lebih dulu.",
+        "evidence_quote": "Perilaku sederhana lebih cepat otomatis daripada rangkaian yang kompleks.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Seseorang ingin rutinitas olahraga 45 menit dengan delapan gerakan menjadi otomatis dalam 21 hari. Perubahan rencana mana yang paling masuk akal?",
+        "options": [
+          "Mulai dari satu gerakan pendek, dan berhenti kalau hari ke-21 belum otomatis",
+          "Tetap delapan gerakan, dan geser tenggatnya menjadi tepat hari ke-66",
+          "Mulai dari satu gerakan pendek, dan beri waktu yang jauh lebih panjang",
+          "Tetap delapan gerakan, dan tambah sesi di akhir pekan supaya tenggatnya terkejar"
+        ],
+        "answer_index": 2,
+        "explanation": "Rencana itu perlu dibenahi di dua sisi: ukuran perilaku dan tenggatnya. Mengecilkan perilaku membuat kurvanya pendek, dan tenggat yang longgar mencegah penilaian gagal yang terlalu dini. Hari ke-66 hanyalah median, jadi ia pun tidak berlaku untuk semua orang.",
+        "evidence_quote": "Buat perilakunya semungil mungkin supaya kurvanya pendek",
+        "difficulty": "sulit"
+      }
+    ],
+    "content/06_kebiasaan-lama-tidak-bisa-dihapus.html": [
+      {
+        "question": "Jalur tanah di taman ditutup sebulan. Begitu beberapa orang melangkah di sana lagi, jalur itu cepat hidup kembali. Sifat kebiasaan apa yang digambarkan?",
+        "options": [
+          "Kebiasaan lama cepat aktif lagi ketika pemicunya kembali",
+          "Kebiasaan lama bertambah kuat selama tidak dijalankan",
+          "Kebiasaan lama hilang dulu, lalu dipelajari lagi dari awal",
+          "Kebiasaan baru tumbuh cepat kalau dilakukan beramai-ramai"
+        ],
+        "answer_index": 0,
+        "explanation": "Selama ditutup, garis cokelatnya tidak pernah lenyap. Kebiasaan yang lama tidak dijalankan juga begitu: jejaknya menetap dan menunggu dipanggil. Ia cepat kembali karena tidak perlu dibangun dari nol.",
+        "evidence_quote": "jejak yang tidur setahun itu bangun secepat jalur tanah yang kembali diinjak",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Sebuah rangkaian aksi sudah terkompilasi menjadi chunk di basal ganglia. Apa yang masih dibutuhkan supaya rangkaian itu berjalan?",
+        "options": [
+          "Niat singkat untuk memulai langkah pertamanya",
+          "Hadirnya situasi yang biasa memanggilnya",
+          "Ingatan tentang alasan kebiasaan itu dibangun",
+          "Latihan berkala supaya urutannya tidak hilang"
+        ],
+        "answer_index": 1,
+        "explanation": "Setelah terkompilasi, chunk tidak lagi membutuhkan partisipasimu. Ia cukup bertemu pemicunya. Karena itulah usaha mengubah kebiasaan lebih baik diarahkan ke pemicu daripada ke niat.",
+        "evidence_quote": "Ia hanya membutuhkan pemicunya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah unggahan menjanjikan, \"Hapus kebiasaan burukmu dalam 7 hari.\" Keberatan mana yang paling mendasar?",
+        "options": [
+          "Penghapusan perlu tekad bulat, dan unggahan tidak bisa memberikannya",
+          "Penghapusan baru terjadi kalau kebiasaannya tidak dijalankan lagi",
+          "Tujuh hari terlalu singkat, dan penghapusan butuh waktu beberapa bulan",
+          "Kaitan lamanya menetap, dan yang bisa diatur hanya sekelilingnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Masalahnya ada pada kata hapus, jadi menambah waktu, tekad, atau masa tidak aktif tidak memperbaiki janjinya. Asosiasi konteks dan respons dibiarkan di tempatnya. Yang bisa kamu kendalikan adalah konteks, imbalan, dan perencanaan.",
+        "evidence_quote": "Asosiasinya sendiri dibiarkan di tempatnya, seperti jalur tanah di taman.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ingin berhenti menyalakan televisi saat makan malam. Cara mana yang menuntut usaha paling sedikit sepanjang minggu?",
+        "options": [
+          "Menyimpan remote di laci setiap mulai makan malam",
+          "Mengingat alasannya berhenti setiap kali melihat remote",
+          "Memindahkan televisi ke ruang lain pada hari Minggu",
+          "Menetapkan batas satu acara setiap mulai makan malam"
+        ],
+        "answer_index": 2,
+        "explanation": "Memindahkan televisi cukup diputuskan sekali, dan setelah itu pemicunya jarang muncul. Batas satu acara dan remote di laci terdengar ringan, tetapi keduanya meminta keputusan baru setiap malam. Mencegah terpicu lebih murah daripada menahan setelah terpicu.",
+        "evidence_quote": "Mencegah terpicu itu jauh lebih murah daripada menahan setelah terpicu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Wood, Tam, dan Guerrero Witt (2005) mengikuti mahasiswa yang pindah universitas. Di tempat baru, daya dorong kebiasaan lama mereka merosot. Kesimpulan mana yang paling sesuai dengan temuan itu?",
+        "options": [
+          "Kebiasaan bertahan selama niat mahasiswa tidak berubah",
+          "Kebiasaan melemah karena niat mahasiswa bertambah kuat",
+          "Kebiasaan bergantung pada konteks yang biasa memanggilnya",
+          "Kebiasaan terhapus begitu seseorang pindah ke tempat baru"
+        ],
+        "answer_index": 2,
+        "explanation": "Di lingkungan baru, panggilan yang biasa tidak ada, sehingga niat lebih mengarahkan perilaku. Niat yang memegang kendali adalah akibat dari hilangnya panggilan itu. Daya dorong yang merosot juga belum berarti jejaknya terhapus.",
+        "evidence_quote": "Selama pindah kampus, kebiasaan lama itu kehilangan panggilannya karena konteks yang biasa memanggilnya tidak ada lagi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sudah delapan bulan seseorang tidak menggulir ponsel di kasur. Saat menginap di kamar lamanya, tempat kebiasaan itu dulu terbentuk, ia melakukannya sampai larut. Cara membaca mana yang paling berguna baginya?",
+        "options": [
+          "Kamar itu membawa pemicu lama, jadi kunjungan berikutnya perlu disiapkan",
+          "Jejak lamanya belum terhapus, jadi ia perlu menunggu beberapa bulan lagi",
+          "Kebiasaan lamanya sudah hilang, jadi malam itu ia membangun yang baru",
+          "Niatnya mengendur setelah delapan bulan, jadi alasannya perlu diperbarui"
+        ],
+        "answer_index": 0,
+        "explanation": "Kambuh adalah konsekuensi wajar dari jejak yang tidak pernah hilang, dan ia tidak membuktikan niatnya lemah. Menunggu lebih lama tidak menghapus jejak itu. Yang perlu diperbaiki adalah pengelolaan pemicunya.",
+        "evidence_quote": "kambuh adalah konsekuensi wajar dari jejak yang tidak pernah hilang",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Dua bulan sudah seseorang tidak berburu diskon. Ia ingin masuk ke toko favoritnya saat pesta diskon untuk membuktikan bahwa ia kuat. Bagaimana rencana itu sebaiknya dinilai?",
+        "options": [
+          "Berguna, karena tekad perlu dilatih di tempat yang paling sulit",
+          "Berisiko, karena suasana lama bisa membangunkan kebiasaannya",
+          "Terlalu dini, karena niatnya perlu dibulatkan lebih dulu",
+          "Aman, karena dua bulan cukup untuk memudarkan jejaknya"
+        ],
+        "answer_index": 1,
+        "explanation": "Sengaja datang ke konteks lama sambil mengandalkan kemauan mengundang kebiasaan yang tertidur untuk bangun. Jejaknya tidak pudar hanya karena waktu berlalu. Menunggu niat lebih bulat pun tidak mengubah pemicunya.",
+        "evidence_quote": "jangan uji dirimu dengan sengaja berkunjung ke konteks lama sembari mengandalkan kemauan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap istirahat siang seseorang membeli minuman manis dari mesin di lorong. Ia ingin memakai tuas imbalan, salah satu dari tiga hal yang bisa dikontrol. Tindakan mana yang cocok?",
+        "options": [
+          "Beristirahat di ruang yang jauh dari mesin itu",
+          "Memilih es teh tawar yang baginya sama menyegarkan",
+          "Menahan diri setiap kali melewati mesin itu",
+          "Menetapkan minuman siangnya sejak pagi hari di rumah"
+        ],
+        "answer_index": 1,
+        "explanation": "Tuas imbalan berarti memastikan kebiasaan pengganti memberi rasa puas yang layak. Pindah ruang memakai tuas konteks, dan menetapkan pilihan sejak pagi memakai tuas perencanaan. Menahan diri di depan mesin tidak memakai ketiganya.",
+        "evidence_quote": "pastikan kebiasaan pengganti memberi imbalan yang layak",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Sepulang kerja seseorang langsung rebahan di sofa untuk melepas penat, padahal ia ingin rajin meregangkan badan. Langkah mana yang memanfaatkan gagasan bahwa kebiasaan baru bisa tumbuh di samping yang lama?",
+        "options": [
+          "Menggelar matras di depan sofa, lalu meregang santai begitu pulang",
+          "Meregang pada Minggu pagi, saat keinginan rebahan tidak muncul",
+          "Menunggu keinginan rebahan hilang, lalu mulai meregang begitu pulang",
+          "Bekerja lagi begitu pulang, supaya rasa penat tidak dituruti"
+        ],
+        "answer_index": 0,
+        "explanation": "Pemicunya tetap sama, yaitu pulang kerja, dan rasa lega tetap didapat. Yang berganti hanya rutinitasnya, dan matras yang sudah tergelar membuat jalur baru lebih mudah dilalui. Menunggu keinginan lama hilang bisa sia-sia karena jejaknya menetap.",
+        "evidence_quote": "ketika keduanya terpicu di momen yang sama, kamu bisa membuat jalur baru yang lebih mudah dilalui",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ada kisah ilustrasi tentang orang yang setahun berhenti merokok, lalu kambuh saat berkumpul di tempat lama. Kisah itu tidak bersandar pada data riset. Untuk apa kisah seperti ini paling pantas dipakai?",
+        "options": [
+          "Memperkirakan berapa banyak orang yang kambuh setelah setahun",
+          "Menunjukkan bahwa niat berhenti tidak berguna setelah setahun",
+          "Membuktikan bahwa teman lama adalah penyebab utama kambuh",
+          "Memberi gambaran bagaimana pemicu lama bisa bekerja lagi"
+        ],
+        "answer_index": 3,
+        "explanation": "Ilustrasi membantu membayangkan sebuah mekanisme. Seberapa sering hal itu terjadi, atau apa penyebab utamanya, perlu data. Kambuh juga tidak membuktikan kegagalan moral, dan orang yang kesulitan berhenti merokok bisa meminta bantuan tenaga kesehatan.",
+        "evidence_quote": "ia sekadar ilustrasi tanpa data riset di belakangnya",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/07_kekuatan-konteks-lingkungan-yang-memancing.html": [
+      {
+        "question": "Seseorang terbiasa main gim di sofa sehabis makan malam. Sofanya ia pindahkan ke gudang. Malam itu, selesai makan, tangannya tetap mencari ponsel untuk main gim. Penjelasan mana yang paling tepat?",
+        "options": [
+          "Pemicu yang asli ternyata gimnya, sedangkan sofa tidak berperan",
+          "Pemicu baru langsung terbentuk begitu sofanya dipindahkan",
+          "Pemicunya hilang, tetapi tekadnya malam itu terlalu lemah",
+          "Pemicu lain masih utuh dan mengambil alih peran sofa"
+        ],
+        "answer_index": 3,
+        "explanation": "Satu kebiasaan punya beberapa lapis pemicu yang saling menguatkan. Tempatnya hilang, sedangkan waktu dan aksi sebelumnya, yaitu selesai makan, masih ada. Sofa tetap salah satu lapis, hanya saja ia punya cadangan.",
+        "evidence_quote": "Satu pemicu hilang, yang lain tetap siap mengambil alih.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap kali menutup telepon, dari siapa pun, seseorang langsung menyalakan televisi. Jam dan ruangannya berganti-ganti. Lapis pemicu mana yang paling berperan?",
+        "options": [
+          "Orang di sekitarnya",
+          "Tempat tertentu",
+          "Aksi sebelumnya",
+          "Waktu tertentu"
+        ],
+        "answer_index": 2,
+        "explanation": "Jam, ruangan, dan orang yang menelepon berubah, jadi yang tetap adalah urutannya: satu kegiatan selesai, kegiatan berikutnya menyusul. Pemicu jenis ini licin karena tidak ada jeda pikir di antara keduanya.",
+        "evidence_quote": "Begitu satu pekerjaan selesai, tanganmu otomatis membuka media sosial tanpa ada jeda pikir di antaranya.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Verplanken dan Roy memberikan program yang sama kepada orang yang baru pindah rumah dan kepada orang yang hidupnya sedang stabil. Untuk apa kelompok kedua diikutkan?",
+        "options": [
+          "Supaya terlihat apakah momen perubahan hidup memengaruhi hasilnya",
+          "Supaya terlihat siapa yang niatnya lebih kuat sebelum program dimulai",
+          "Supaya terlihat berapa lama kebiasaan terbentuk di hidup yang stabil",
+          "Supaya terlihat apakah kebiasaan lama melemah sendiri tanpa program apa pun"
+        ],
+        "answer_index": 0,
+        "explanation": "Program yang sama diberikan kepada dua kelompok yang keadaannya berbeda, jadi selisih hasilnya memberi petunjuk tentang pengaruh momen perubahan hidup. Kalau hanya orang yang baru pindah yang diikutkan, tidak ada pembandingnya. Kedua kelompok menerima program, jadi keadaan tanpa program tidak terlihat di sini.",
+        "evidence_quote": "Mereka memberikan intervensi perubahan perilaku kepada dua kelompok, yaitu mereka yang sedang berada dalam momen perubahan hidup",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah pindah rumah, seseorang sempat tidur lebih awal. Beberapa bulan kemudian jam tidurnya mundur lagi seperti dulu, dan ia tidak ingat pernah memutuskan begitu. Apa yang paling menjelaskan perubahan ini?",
+        "options": [
+          "Ia diam-diam memilih kembali karena rutinitas barunya terasa berat",
+          "Ia membawa kebiasaan yang kekuatannya tidak terpengaruh tempat",
+          "Ia menempuh lingkungan barunya dengan pola harian yang lama",
+          "Ia kehabisan tekad yang dikumpulkan sebelum pindah rumah"
+        ],
+        "answer_index": 2,
+        "explanation": "Kembalinya rutinitas lama tidak butuh momen keputusan. Lingkungan yang ditempuh ulang dengan pola lama menarik seseorang ke jalur lama. Kebiasaannya juga tidak kebal terhadap tempat, karena pindah rumah sempat melonggarkannya.",
+        "evidence_quote": "dari lingkungan yang perlahan kamu tempuh ulang dengan pola yang sama seperti dulu",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Peneliti mengikuti mahasiswa yang pindah universitas untuk menguji apakah kebiasaan digerakkan oleh konteks. Hasil mana yang akan paling melemahkan gagasan itu?",
+        "options": [
+          "Kebiasaan lama melemah meski mahasiswa tidak berniat mengubahnya",
+          "Kebiasaan lama tetap sama kuatnya meski lingkungannya berganti",
+          "Niat lebih menentukan perilaku harian setelah lingkungannya berganti",
+          "Kebiasaan lama tetap berjalan pada mahasiswa yang tidak pindah"
+        ],
+        "answer_index": 1,
+        "explanation": "Kalau konteks yang menggerakkan kebiasaan, mengganti konteks semestinya melemahkannya. Kebiasaan yang tetap sekuat dulu akan membantah dugaan itu. Pada studi yang sebenarnya, daya dorong kebiasaan lama justru hilang dan niat yang mengarahkan perilaku.",
+        "evidence_quote": "Kalau kebiasaan benar-benar digerakkan oleh konteks, mengganti konteks harus melemahkan kebiasaan lama.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Dua teman sama-sama yakin akan rutin berenang bulan depan. Hidup teman pertama setahun ini tetap sama, sedangkan teman kedua baru pindah kota. Untuk siapa catatan berenang bulan lalu lebih bisa diandalkan sebagai petunjuk?",
+        "options": [
+          "Teman pertama, karena konteks yang stabil menopang kebiasaannya",
+          "Teman kedua, karena kebiasaannya ikut terbawa ke kota yang baru",
+          "Teman pertama, karena niatnya lebih kuat daripada niat teman kedua",
+          "Keduanya setara, karena keyakinan mereka juga sama besarnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Perilaku lampau paling kuat memprediksi perilaku masa depan ketika konteks hidup stabil. Pada teman yang baru pindah, niat dan pertimbangan sadar lebih menentukan. Keyakinan keduanya sama, jadi pembedanya adalah konteks.",
+        "evidence_quote": "perilaku lampau paling kuat memprediksi perilaku masa depan ketika konteks hidup seseorang stabil",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah kota punya dana terbatas untuk program bersepeda ke kantor. Kepada siapa program itu sebaiknya diberikan dulu agar peluang berubahnya paling besar?",
+        "options": [
+          "Warga yang baru saja pindah rumah ke kota itu",
+          "Warga yang rutinitasnya sudah mapan bertahun-tahun",
+          "Warga yang paling sering menyatakan ingin bersepeda",
+          "Warga yang paling memahami manfaat bersepeda"
+        ],
+        "answer_index": 0,
+        "explanation": "Dalam eksperimen lapangan Verplanken dan Roy, intervensi lebih efektif pada orang yang sedang mengalami perubahan hidup, karena pola lamanya terputus dan belum tergantikan. Keinginan dan pengetahuan masih harus bersaing dengan rutinitas yang stabil.",
+        "evidence_quote": "karena pola lama sedang terputus dan belum tergantikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seminggu setelah pindah kos, seorang mahasiswa ingin rutin membaca sebelum tidur. Ia berencana mulai kalau sudah betah, kira-kira tiga bulan lagi. Apa kelemahan rencana ini?",
+        "options": [
+          "Saat itu pemicu dari kos lama sudah hilang dan tidak bisa dipakai",
+          "Saat itu lingkungannya berubah lagi dan rutinitasnya ikut terputus",
+          "Saat itu ia sudah terlalu nyaman sehingga niatnya tidak muncul lagi",
+          "Saat itu pemicu baru sudah menumpuk dan ruang ubahnya menyempit"
+        ],
+        "answer_index": 3,
+        "explanation": "Lingkungan baru memberi niat kesempatan mengambil kemudi, tetapi jendela itu sempit. Makin lama tinggal di sana, makin banyak pemicu yang tersusun. Merasa betah dulu terdengar masuk akal, padahal peluang terbaiknya lewat selama menunggu.",
+        "evidence_quote": "Semakin lama kamu tinggal di lingkungan baru, semakin banyak pula pemicu baru yang menumpuk",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap pagi, begitu kopinya jadi, seseorang duduk menonton video sampai terlambat berangkat. Ia ingin mengatur ulang konteksnya. Rencana mana yang paling sesuai?",
+        "options": [
+          "Menempelkan catatan jam berangkat pada cangkir kopi",
+          "Menonton satu video saja setiap kali kopinya jadi",
+          "Mencatat lama menontonnya setelah kopi habis",
+          "Menyeduh kopi paling akhir, tepat sebelum keluar rumah"
+        ],
+        "answer_index": 3,
+        "explanation": "Mengubah urutan pagi membuat aksi pemicu kehilangan posisinya dalam rantai. Janji satu video, catatan, dan pencatatan membiarkan rantai kopi lalu duduk menonton tetap utuh, sehingga ia masih harus menahan diri setiap pagi.",
+        "evidence_quote": "susun ulang urutan kegiatan pagi sehingga aksi yang memicu kebiasaan buruk kehilangan posisinya dalam rantai",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Menggeser letak meja kerja terdengar jauh lebih remeh daripada pindah kota. Mengapa keduanya bisa membantu mengubah kebiasaan lewat prinsip yang sama?",
+        "options": [
+          "Keduanya memberi suasana segar yang memperbesar tekad",
+          "Keduanya memutus kaitan lama antara pemicu dan respons",
+          "Keduanya memberi waktu lebih lama untuk menolak godaan",
+          "Keduanya menghapus kebiasaan lama dari ingatan"
+        ],
+        "answer_index": 1,
+        "explanation": "Yang menentukan adalah terputusnya asosiasi lama, berapa pun skalanya. Karena itu kamu tidak perlu menunggu pindah rumah. Tekad yang membesar bukan syaratnya, sebab yang dikelola adalah konteksnya.",
+        "evidence_quote": "kuncinya ada pada terputusnya asosiasi lama, berapa pun skala perpindahannya",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/08_fresh-start-momen-terbaik-untuk-mulai.html": [
+      {
+        "question": "Sehari setelah ulang tahunnya, seseorang berani mencoba lagi belajar gitar, padahal sudah tiga kali berhenti. Bagaimana fresh start effect menjelaskan keberanian ini?",
+        "options": [
+          "Ulang tahunnya memberi tenggat yang harus dikejar",
+          "Pemicu yang dulu membuatnya berhenti ikut terputus",
+          "Kegagalan lamanya memberi pelajaran tentang cara berlatih",
+          "Kegagalan lamanya terasa milik diri yang dulu"
+        ],
+        "answer_index": 3,
+        "explanation": "Landmark waktu bekerja seperti garis pemisah: niat yang gugur terasa tertinggal di masa lalu, sehingga percobaan baru terasa lebih bersih. Pemicu di sekitarnya belum tentu berubah hanya karena tanggalnya istimewa.",
+        "evidence_quote": "Karena masa lampau terasa terpisah dari diri sekarang, percobaan baru terasa lebih bersih",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pada hari Rabu biasa, seorang karyawan dipindahkan ke gedung lain. Ruang, rekan, dan rute makan siangnya berganti, lalu kebiasaan jajannya melemah. Mekanisme mana yang paling menjelaskannya?",
+        "options": [
+          "Fresh start effect, karena pemicu di sekitarnya terputus",
+          "Fresh start effect, karena masa lalunya terasa tertutup",
+          "Habit discontinuity, karena pemicu di sekitarnya terputus",
+          "Habit discontinuity, karena masa lalunya terasa tertutup"
+        ],
+        "answer_index": 2,
+        "explanation": "Perubahan ini datang dari luar dan terjadi pada tanggal tanpa makna khusus. Habit discontinuity memutus pemicu lingkungan. Fresh start effect bekerja dari dalam, lewat cara seseorang merasakan waktu dan dirinya.",
+        "evidence_quote": "Habit discontinuity bekerja dari luar dengan memutus pemicu lingkungan sehingga kebiasaan lama kehilangan bahan bakarnya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ingin dorongan dari dalam dan ruang dari luar datang bersamaan saat memulai kebiasaan baru. Waktu mulai mana yang paling cocok?",
+        "options": [
+          "Tanggal 1 Januari, di kamar yang sudah lama ia tempati",
+          "Hari ulang tahunnya, yang kebetulan jatuh pada hari Senin",
+          "Hari Kamis biasa, tepat ketika ia menempati kamar kos baru",
+          "Hari Senin, tepat ketika ia menempati kamar kos baru"
+        ],
+        "answer_index": 3,
+        "explanation": "Senin memberi rasa awal yang bersih, sedangkan kamar baru memutus pemicu lama. Ulang tahun yang jatuh pada Senin berisi dua landmark, tetapi keduanya sama-sama bekerja dari dalam.",
+        "evidence_quote": "dorongan dari dalam dan ruang dari luar saling menguatkan, dan jendela perubahan itu terbuka lebih lebar",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pada bulan Oktober, temanmu ingin mulai belajar bahasa Jepang, tetapi memilih menunggu 1 Januari supaya awalnya terasa sah. Tanggapan mana yang paling tepat?",
+        "options": [
+          "Tiga bulan itu berguna untuk menyiapkan jadwal dan buku yang lengkap",
+          "Garis pemisah hanya soal perasaan, jadi pilihan tanggal tidak berpengaruh",
+          "Januari memberi garis pemisah yang lebih tegas, jadi layak ditunggu",
+          "Senin depan memberi garis pemisah yang sama tanpa menunggu lama"
+        ],
+        "answer_index": 3,
+        "explanation": "Landmark kecil bekerja dengan mekanisme yang sama seperti tahun baru, dan datangnya jauh lebih sering. Menunggu yang besar sering kali hanya penundaan yang tampak seperti persiapan. Perasaannya sendiri tetap berpengaruh karena mengangkat motivasi.",
+        "evidence_quote": "padahal Senin depan atau tanggal 1 bulan depan bekerja dengan mekanisme yang sama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang memilih Senin sebagai awal belajar malam. Mejanya masih penuh barang yang memancingnya bermain. Urutan mana yang paling memanfaatkan momen mulainya?",
+        "options": [
+          "Menata meja pada akhir pekan, lalu langsung belajar pada Senin",
+          "Belajar sejak Senin, lalu menata meja setelah belajarnya lancar",
+          "Belajar sejak Senin sambil menata meja sedikit demi sedikit",
+          "Menata meja pada Senin, lalu belajar setelah semuanya rapi"
+        ],
+        "answer_index": 0,
+        "explanation": "Jendela perubahan itu sempit, jadi lingkungan sebaiknya siap sebelum landmark tiba. Mulai belajar sambil beres-beres terasa produktif, padahal hari-hari pertama yang berharga ikut terpakai untuk merapikan pemicu lama.",
+        "evidence_quote": "Siapkan desain konteks sebelum landmark tiba.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Mengapa minggu-minggu pertama setelah sebuah landmark layak dipakai sungguh-sungguh untuk mengulang kebiasaan baru?",
+        "options": [
+          "Semangat awal bertemu fase saat otomatisitas tumbuh paling cepat",
+          "Semangat awal membuat otomatisitas mencapai plafonnya lebih cepat",
+          "Semangat awal bertahan sampai otomatisitas mulai melandai",
+          "Semangat awal menutupi fase saat otomatisitas belum mulai tumbuh"
+        ],
+        "answer_index": 0,
+        "explanation": "Fresh start memberi semangat di depan, dan pada kurva Lally kemajuan paling terasa juga di depan. Aksi menghasilkan kemajuan yang terlihat, lalu kemajuan itu memberi semangat lagi. Kemajuan awal tetap belum berarti plafonnya sudah tercapai.",
+        "evidence_quote": "otomatisitas tumbuh paling cepat di hari-hari dan minggu-minggu pertama",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap Januari seseorang rajin ke pusat kebugaran, berhenti pada Februari, lalu menunggu Januari berikutnya. Rencana mana yang paling menjawab pola itu?",
+        "options": [
+          "Memindahkan waktu mulainya ke ulang tahun karena lebih bermakna",
+          "Mengatur lingkungan dan gesekan supaya latihannya tetap mudah diulang",
+          "Memakai setiap Senin untuk membangkitkan lagi semangat yang hilang",
+          "Memasang target yang lebih besar supaya semangatnya lebih awet"
+        ],
+        "answer_index": 1,
+        "explanation": "Landmark hanya membuka pintu, sedangkan sistem yang menopang perubahan. Memakai Senin memang tepat untuk memulai, tetapi mengandalkannya saja mengulang siklus yang sama dalam ukuran mingguan.",
+        "evidence_quote": "Untuk menopangnya, kamu butuh sistem, mulai dari desain konteks, pengelolaan gesekan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Orang pertama membuka buku jurnal baru setiap awal bulan, lalu berhenti setelah tiga hari. Orang kedua menulis sedikit hampir setiap hari di buku yang sama. Apa yang membedakan hasil mereka?",
+        "options": [
+          "Keduanya setara, sebab orang pertama selalu kembali menulis setiap bulan",
+          "Orang pertama lebih sering memulai, sehingga kemajuannya lebih cepat menumpuk",
+          "Pengulangan orang kedua menumpuk, sedangkan orang pertama kembali ke awal",
+          "Orang kedua lebih termotivasi, sehingga ia tidak membutuhkan awal yang bersih"
+        ],
+        "answer_index": 2,
+        "explanation": "Memulai terus-menerus berbeda dengan melanjutkan. Awal yang bersih memang menaikkan motivasi orang pertama, tetapi perubahan yang selalu diulang dari awal tidak sempat menumpuk. Orang kedua unggul karena ia melanjutkan, walau porsinya kecil.",
+        "evidence_quote": "Memulai terus-menerus berbeda dengan melanjutkan, dan perubahan yang selalu kembali ke awal tidak pernah menumpuk.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Perilaku mana yang paling mungkin mendapat dorongan dari datangnya tanggal 1 bulan baru?",
+        "options": [
+          "Memesan makan siang di warung langganan",
+          "Mendaftar kursus melukis yang lama tertunda",
+          "Membuka media sosial begitu bangun tidur",
+          "Membalas pesan rekan kerja di sela rapat"
+        ],
+        "answer_index": 1,
+        "explanation": "Landmark waktu menaikkan motivasi untuk perilaku aspiratif, yaitu yang membawa kita ke versi diri yang lebih baik. Rutinitas yang sudah berjalan sendiri tidak menunggu dorongan semacam itu.",
+        "evidence_quote": "meningkatkan motivasi untuk melakukan perilaku yang aspiratif",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Pada 1 Februari seseorang bersemangat mengurangi waktu bermain gim. Kamar, jadwal, dan teman bermainnya masih sama. Apa yang paling masuk akal ia perkirakan?",
+        "options": [
+          "Semangatnya naik, sedangkan pemicu lamanya masih utuh",
+          "Semangatnya tertahan, karena lingkungannya belum berganti",
+          "Semangatnya menetap, karena lingkungannya sudah akrab",
+          "Semangatnya naik, dan pemicu lamanya ikut melemah"
+        ],
+        "answer_index": 0,
+        "explanation": "Fresh start mengubah rasa tentang waktu dan diri, sedangkan pemicu di kamar tetap di tempatnya. Semangat bisa naik tanpa perubahan lingkungan, tetapi akan memudar. Karena itu ia tetap perlu mengatur konteksnya.",
+        "evidence_quote": "Ia mengubah cara kamu merasakan waktu dan identitas, membuat masa lalu terasa tertutup dan diri baru terasa mungkin.",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/09_friction-susah-itu-alat-bukan-musuh.html": [
+      {
+        "question": "Seseorang memindahkan ikon gim dari layar utama ke folder di halaman ketiga. Hanya bertambah beberapa ketukan, tetapi ia jadi lebih jarang bermain. Mengapa perubahan sekecil itu bisa berpengaruh?",
+        "options": [
+          "Beberapa ketukan tambahan melatih daya tahan mentalnya hari demi hari",
+          "Pertimbangan sadar jadi lebih murah setiap kali ikonnya sulit ditemukan",
+          "Respons otomatis mengandalkan biaya murah, dan biayanya kini naik",
+          "Ikon yang tersembunyi menghapus kaitan antara ponsel dan bermain gim"
+        ],
+        "answer_index": 2,
+        "explanation": "Jalur impulsif nyaris tanpa biaya, sehingga beberapa langkah tambahan sudah menahannya dan memberi niat kesempatan mengambil alih. Jalur reflektif sendiri tetap mahal. Yang berubah adalah biaya lawannya.",
+        "evidence_quote": "Karena jalur impulsif nyaris tanpa biaya, penambahan atau pengurangan beberapa langkah kecil saja sudah cukup menggeser siapa yang menang.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sering belanja online larut malam. Rencana mana yang paling sedikit bergantung pada semangatnya di malam hari?",
+        "options": [
+          "Keluar dari akun belanja sejak sore, dengan sandi tersimpan di kantor",
+          "Menutup aplikasi belanja setiap kali mulai mengantuk",
+          "Membaca lagi alasannya ingin berhemat sebelum berbaring",
+          "Menetapkan batas satu barang terakhir setiap sudah di kasur"
+        ],
+        "answer_index": 0,
+        "explanation": "Mengatur seberapa susah akun itu dibuka tetap bekerja saat motivasi kosong, asal diatur sebelum malam tiba. Menutup aplikasi ketika sudah mengantuk, membaca alasan, dan batas satu barang masih meminta keputusan melawan godaan yang ada di tangan.",
+        "evidence_quote": "kamu memegang pengungkit yang bekerja bahkan saat motivasimu kosong",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sepakat mengirim laporan waktu layarnya kepada dua teman setiap Minggu, supaya malam yang habis untuk menonton ada akibatnya. Inversi mana yang ia pakai?",
+        "options": [
+          "Make it invisible",
+          "Make it unattractive",
+          "Make it unsatisfying",
+          "Make it difficult"
+        ],
+        "answer_index": 2,
+        "explanation": "Laporan itu bekerja di sisi akibat, lewat komitmen yang terlihat orang lain. Make it unattractive juga menyentuh rasa, tetapi caranya mengubah pandangan terhadap kebiasaan itu, misalnya dengan menuliskan biaya tersembunyinya.",
+        "evidence_quote": "memastikan kebiasaan buruk tidak lagi berakhir tanpa konsekuensi yang terasa, misalnya lewat komitmen yang terlihat orang lain",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap melihat toples biskuit di meja kerja, seseorang langsung mengambil isinya. Rencana mana yang menerapkan make it invisible?",
+        "options": [
+          "Meminta rekan kerja mencatat biskuit yang ia ambil",
+          "Menukar toples itu dengan wadah bening yang susah dibuka",
+          "Menyimpan toples itu di dalam lemari dapur",
+          "Menuliskan biaya camilan sebulan pada tutup toples itu"
+        ],
+        "answer_index": 2,
+        "explanation": "Pemicunya adalah toples yang terlihat, jadi menyembunyikannya mencegah kebiasaan terpanggil. Wadah yang susah dibuka hanya menambah langkah, sehingga termasuk make it difficult. Dua rencana lain bekerja pada daya tarik dan akibatnya.",
+        "evidence_quote": "inversi yang paling ampuh biasanya adalah make it invisible, yaitu menyembunyikan pemicunya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa keuntungan khas menyimpan ponsel di ruangan lain saat bekerja, dibandingkan dengan menaruhnya di meja lalu bertekad mengabaikannya?",
+        "options": [
+          "Dorongannya melemah karena berkali-kali berhasil ditahan",
+          "Dorongannya tetap terpanggil, tetapi niatnya jadi bertambah kuat",
+          "Dorongannya tetap terpanggil, tetapi imbalannya berkurang",
+          "Dorongannya tidak terpanggil, jadi tak perlu ditahan"
+        ],
+        "answer_index": 3,
+        "explanation": "Menyembunyikan pemicu hemat tenaga karena mesin kebiasaannya tidak sempat menyala, jadi niat tidak perlu bertarung. Mengabaikan ponsel yang terlihat berarti memakai jalur reflektif, yang mahal dan mudah menipis.",
+        "evidence_quote": "Cara ini mencegah kebiasaan itu dipanggil sejak awal.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ingin lebih sering bermain gitar. Gitarnya tersimpan dalam tas di atas lemari. Perubahan mana yang paling langsung memakai hukum make it easy?",
+        "options": [
+          "Memilih lagu kesukaannya sebagai bahan latihan",
+          "Menaruh gitar pada penyangga di samping kursinya",
+          "Menempelkan jadwal latihan di pintu kamarnya",
+          "Memberi tanda centang setiap selesai berlatih"
+        ],
+        "answer_index": 1,
+        "explanation": "Mengambil gitar kini hampir tanpa langkah, sehingga biaya untuk memulai turun. Jadwal di pintu membuat latihan lebih jelas, lagu kesukaan membuatnya lebih menarik, dan tanda centang membuatnya memuaskan. Ketiganya memakai hukum lain.",
+        "evidence_quote": "Kalau menyusahkan itu efektif melucuti kebiasaan buruk, mempermudah adalah inti hukum make it easy.",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Untuk godaan mana kalimat rencana jika-maka lebih dibutuhkan daripada menyembunyikan pemicu atau menambah langkah?",
+        "options": [
+          "Remote televisi yang tergeletak di samping bantalmu",
+          "Camilan yang tersimpan di laci dekat kursi kerjamu",
+          "Aplikasi video yang terpampang di layar utama ponselmu",
+          "Tawaran kue dari tuan rumah saat makan malam"
+        ],
+        "answer_index": 3,
+        "explanation": "Tawaran tuan rumah datang sendiri dan tidak bisa kamu sembunyikan, jadi responsnya perlu disiapkan lebih dulu. Camilan, aplikasi, dan remote berada dalam kendalimu, sehingga bisa dipindahkan atau disembunyikan.",
+        "evidence_quote": "Ada situasi yang datang sendiri tanpa bisa kamu sembunyikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang menulis: \"Jika piring sarapan sudah saya cuci, maka saya akan jadi orang yang lebih rajin membaca.\" Apa yang perlu diperbaiki dari kalimat ini?",
+        "options": [
+          "Bagian maka berisi aksi yang terlalu lama untuk menyaingi impuls",
+          "Bagian jika memuat kejadian yang jarang ada dalam kesehariannya",
+          "Bagian jika masih terlalu umum sehingga sulit dikenali saat muncul",
+          "Bagian maka masih berisi harapan yang belum bisa langsung dikerjakan"
+        ],
+        "answer_index": 3,
+        "explanation": "Piring yang selesai dicuci adalah pemicu yang jelas. Menjadi lebih rajin masih berupa aspirasi, sedangkan rencana butuh aksi tertentu, misalnya membuka buku di meja makan.",
+        "evidence_quote": "X harus berupa aksi spesifik yang bisa dieksekusi, dan sebuah aspirasi belum termasuk",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sepulang kerja, seseorang biasanya langsung rebahan sampai malam, padahal ia ingin berjalan sore. Rencana mana yang paling memenuhi syarat implementation intention?",
+        "options": [
+          "Jika saya menutup pintu rumah sepulang kerja, maka saya memakai sepatu jalan",
+          "Jika saya menutup pintu rumah sepulang kerja, maka saya menyusun jadwal jalan sebulan",
+          "Jika saya menutup pintu rumah sepulang kerja, maka saya akan lebih aktif bergerak",
+          "Jika sore terasa cukup longgar, maka saya memakai sepatu jalan di teras rumah"
+        ],
+        "answer_index": 0,
+        "explanation": "Rencana yang kuat punya situasi nyata, aksi jelas, dan respons singkat yang menyaingi impuls lama. Sore yang longgar terlalu kabur, lebih aktif masih aspirasi, dan menyusun jadwal sebulan kalah cepat dari dorongan rebahan.",
+        "evidence_quote": "Pilih aksi yang menyaingi impuls lama langsung dan selesai dalam hitungan detik",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang karyawan menulis: \"Jika saya sampai di lobi, maka saya naik lewat tangga.\" Sejak itu, tangga yang dulu ia lewati begitu saja jadi langsung terlihat olehnya. Apa yang sedang bekerja?",
+        "options": [
+          "Niat yang dituliskan menjadi lebih besar daripada semula",
+          "Peluang yang sudah ditetapkan lebih mudah tertangkap perhatian",
+          "Aksi yang direncanakan berjalan hampir tanpa keputusan sadar",
+          "Langkah menuju tangga berkurang sehingga terasa lebih murah"
+        ],
+        "answer_index": 1,
+        "explanation": "Rencana jika-maka bekerja lewat dua mekanisme. Yang tampak di sini adalah peluangnya lebih mudah dikenali. Aksi yang menyala hampir tanpa keputusan adalah mekanisme kedua, dan itu baru terlihat ketika ia menaiki tangga tanpa berpikir panjang.",
+        "evidence_quote": "ia menaikkan aksesibilitas peluang, sehingga situasi Y yang sudah kamu tetapkan lebih mudah tertangkap perhatianmu",
+        "difficulty": "sedang"
+      }
+    ],
+    "content/10_mengganti-bukan-menghapus.html": [
+      {
+        "question": "Setiap pukul sembilan malam seseorang menggulir media sosial di sofa. Setelah dicatat, yang ia cari ternyata kabar dari teman-temannya. Rencana mana yang paling sesuai dengan golden rule?",
+        "options": [
+          "Pada pukul sembilan malam di sofa, menelepon seorang teman",
+          "Pada pukul sembilan malam, membuka media sosial di kamar",
+          "Pada pukul sembilan malam, membaca novel di sofa",
+          "Pada pukul tujuh pagi di dapur, menelepon seorang teman"
+        ],
+        "answer_index": 0,
+        "explanation": "Golden rule mempertahankan pemicu dan imbalan, lalu mengganti rutinitasnya. Pukul sembilan di sofa tetap menjadi pemicu, dan kabar teman tetap didapat. Novel terlihat seperti pengganti yang wajar, tetapi tidak memberi imbalan yang dicari.",
+        "evidence_quote": "Pertahankan cue dan reward, lalu ganti routine-nya.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang melarang dirinya membuka media sosial. Meski begitu, setiap kali antre, tangannya kembali mengambil ponsel. Bagaimana golden rule menjelaskan hal ini?",
+        "options": [
+          "Larangannya kurang tegas untuk menghapus loop yang lama",
+          "Pemicunya tetap muncul dan imbalannya belum ada gantinya",
+          "Imbalannya sudah hilang, tetapi pemicunya masih muncul",
+          "Rutinitasnya adalah bagian loop yang paling sulit ditukar"
+        ],
+        "answer_index": 1,
+        "explanation": "Melarang rutinitas saja membiarkan dua bagian yang membuat kebiasaan menempel. Antrean tetap memicu, dan ia tetap mencari sesuatu dari ponselnya. Rutinitas justru bagian yang paling mudah ditukar, asal ada penggantinya.",
+        "evidence_quote": "menyerang routine secara langsung sambil membiarkan cue terus muncul dan reward tak tergantikan",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ingin berhenti membunyikan buku jari. Ia sudah memilih gerakan pengganti, tetapi biasanya baru sadar setelah bunyinya terdengar. Bahan habit reversal mana yang perlu ia latih dulu?",
+        "options": [
+          "Mengenali saat tangannya mulai bergerak",
+          "Menahan gerakan penggantinya lebih lama",
+          "Memahami asal-usul kebiasaannya sejak kecil",
+          "Memilih gerakan pengganti yang lebih kuat"
+        ],
+        "answer_index": 0,
+        "explanation": "Bahan pertama adalah kesadaran akan momen kebiasaan. Gerakan pengganti sebaik apa pun terlambat kalau dorongannya baru diketahui sesudah selesai. Klien dalam studi itu juga tidak perlu memahami asal-usul kebiasaannya.",
+        "evidence_quote": "Kamu tidak bisa mengganti sesuatu yang tidak sempat kamu lihat.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sering mengetuk-ngetukkan jari ke meja saat rapat. Gerakan mana yang paling memenuhi syarat respons kompetitif?",
+        "options": [
+          "Menggoyangkan kaki pelan di bawah meja begitu dorongan muncul",
+          "Menarik napas panjang tiga kali begitu dorongan muncul",
+          "Memindahkan ketukan ke paha supaya tidak terdengar orang lain",
+          "Menggenggam pulpen dengan dua tangan begitu dorongan muncul"
+        ],
+        "answer_index": 3,
+        "explanation": "Respons kompetitif harus bertabrakan secara fisik dengan kebiasaan lama. Tangan yang menggenggam tidak bisa mengetuk dan tetap punya kesibukan. Napas panjang memang menenangkan, tetapi jari masih bisa mengetuk selama melakukannya.",
+        "evidence_quote": "Bahan kedua berupa respons kompetitif, gerakan yang bertabrakan secara fisik dengan kebiasaan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setiap bosan sehabis makan malam, seseorang melukis sebagai ganti menonton video. Ia menikmatinya, tetapi harus menggelar koran, menyiapkan air, dan mencuci kuas. Seminggu kemudian ia kembali menonton. Apa yang paling perlu diubah?",
+        "options": [
+          "Menguatkan niat melukis dengan target harian",
+          "Memilih pengganti yang imbalannya lebih menghibur",
+          "Memindahkan kegiatan melukis ke waktu yang berbeda",
+          "Memilih pengganti yang bisa dimulai semudah menonton"
+        ],
+        "answer_index": 3,
+        "explanation": "Hiburannya sudah ia dapat, jadi imbalannya tidak bermasalah. Pengganti yang lebih merepotkan akan kalah ketika dorongan muncul, sehingga yang perlu ditekan adalah kerepotannya. Kalau waktunya dipindah, rasa bosan sehabis makan malam tetap tanpa pengganti.",
+        "evidence_quote": "Routine pengganti yang lebih merepotkan dari routine lama akan kalah setiap kali dorongan muncul.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Temanmu ingin mengganti kebiasaan mengecek ponsel saat bekerja. Menurutnya, ia melakukan itu karena butuh hiburan. Apa yang sebaiknya ia lakukan lebih dulu?",
+        "options": [
+          "Memilih hiburan singkat yang mudah dilakukan di mejanya",
+          "Mencatat kapan dorongan muncul dan apa yang ia dapatkan",
+          "Menulis rencana jika-maka untuk saat ia butuh hiburan",
+          "Melatih gerakan menaruh ponsel sampai terasa cepat"
+        ],
+        "answer_index": 1,
+        "explanation": "Pemetaan pemicu dan imbalan mendahului tiga langkah lain, karena tebakan biasanya salah. Kalau yang ia cari ternyata rasa tidak ketinggalan, hiburan pengganti dan rencananya akan meleset.",
+        "evidence_quote": "Catat beberapa hari, karena tebakan biasanya salah.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Pemicunya sudah dipetakan, penggantinya memuaskan dan murah, dan kalimat jika-maka sudah tertulis. Namun, kebiasaan lamanya masih selalu keluar lebih dulu. Langkah mana yang paling tepat?",
+        "options": [
+          "Menulis ulang kalimat rencananya dengan pemicu yang berbeda",
+          "Mengulang pencatatan pemicunya selama beberapa hari lagi",
+          "Mengulang gerakan penggantinya dengan sengaja sampai cepat",
+          "Mencari pengganti baru yang imbalannya lebih besar"
+        ],
+        "answer_index": 2,
+        "explanation": "Tiga langkah pertama sudah beres, jadi yang kurang adalah kecepatan. Respons yang belum terlatih kalah lomba dari rutinitas yang sudah sering dilintasi. Mengganti rencana atau mencatat lagi hanya mengulang langkah yang sudah selesai.",
+        "evidence_quote": "Respons kompetitif yang belum terlatih kalah lomba dari routine lama yang sudah berulang kali dilintasi.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Habit reversal memberi hasil cepat pada kebiasaan menggigit kuku. Mengapa hasil serupa tidak bisa langsung diharapkan untuk makan emosional?",
+        "options": [
+          "Dorongannya tersebar di banyak momen dan terkait suasana hati",
+          "Gerakannya terlalu cepat sehingga tidak sempat disadari",
+          "Dorongannya terlalu kuat sehingga kerangka loop tidak berlaku",
+          "Dorongannya datang dari rasa lapar sehingga tidak memiliki pemicu"
+        ],
+        "answer_index": 0,
+        "explanation": "Makan emosional tidak punya satu gerakan yang bisa dilawan dengan satu gerakan pengganti. Kerangkanya tetap berguna, tetapi biasanya tidak cukup sendirian dan sering butuh pendampingan. Kalau urusan makan membuatmu tertekan, bicarakan dengan dokter atau psikolog.",
+        "evidence_quote": "karena dorongannya menyelip di antara banyak momen dan reward-nya menyentuh pengaturan suasana hati",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Sebuah unggahan menyebut: \"Satu sesi cukup untuk kebiasaan apa pun, terbukti pada sebelas dari dua belas orang.\" Kritik mana yang paling tepat terhadap unggahan itu?",
+        "options": [
+          "Keberhasilannya bergantung pada pemahaman tentang masa kecil klien",
+          "Sampelnya kecil dan kebiasaannya terbatas pada gerakan yang jelas",
+          "Kebiasaannya berkurang sedikit saja, sehingga angkanya menyesatkan",
+          "Hasilnya hanya tampak pada hari pertama, lalu tidak dipantau lagi"
+        ],
+        "answer_index": 1,
+        "explanation": "Angkanya memang tinggi, tetapi datang dari dua belas klien dengan kebiasaan saraf motorik. Memperluasnya ke kebiasaan apa pun melampaui data. Pemantauan lanjutan sendiri dilakukan, dan di sanalah angka sebelas itu berasal.",
+        "evidence_quote": "Data Azrin dan Nunn datang dari dua belas klien dengan kebiasaan saraf motorik",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seorang teman mendengar bahwa habit reversal hanya butuh satu sesi. Ia mengira setelah itu tinggal menunggu kebiasaannya hilang. Apa yang luput dari perkiraannya?",
+        "options": [
+          "Sesi itu hanya cocok bagi orang yang kemauannya kuat",
+          "Sesi itu perlu dimulai dari asal-usul kebiasaannya",
+          "Instruksi dari sesi itu masih harus ia jalankan",
+          "Sesi itu harus diulang sampai kebiasaannya hilang total"
+        ],
+        "answer_index": 2,
+        "explanation": "Hasil satu sesi bertahan pada klien yang mengikuti instruksi, jadi latihan masih diperlukan. Metodenya memasang aksi pengganti di dalam loop, sehingga tidak bertumpu pada kekuatan kehendak atau pemahaman tentang asal-usul kebiasaan.",
+        "evidence_quote": "keberhasilan bertahan justru pada mereka yang mengikuti instruksi, artinya latihan masih diperlukan",
+        "difficulty": "mudah"
+      }
+    ],
+    "content/11_identitas-satu-kemenangan-kecil.html": [
+      {
+        "question": "Seseorang merangkum pelajarannya tentang kebiasaan: \"Latih kemauanmu sampai lebih kuat daripada impulsmu.\" Ralat mana yang paling tepat?",
+        "options": [
+          "Kemauan sudah cukup kuat asal alasan berubahnya sering dipertegas",
+          "Kemauan perlu dilatih lewat hal kecil sebelum melawan impuls besar",
+          "Kemauan baru berguna setelah kebiasaan lamanya terhapus dari otak",
+          "Kemauan itu mahal, jadi yang diatur adalah hal di sekelilingnya"
+        ],
+        "answer_index": 3,
+        "explanation": "Menghambat impuls dengan kemauan itu mahal, dan niat hanya berdampak kecil hingga sedang pada perilaku. Karena itu yang dikelola adalah konteks, friction, rencana jika-maka, dan momen mulai. Kegagalan yang berulang tidak menandakan karakter yang lemah.",
+        "evidence_quote": "kamu mengelola hal-hal di sekitar kekuatan kemauan, mulai dari konteks dan lingkungan yang memancing",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Matras seseorang sudah tergelar di ruang tengah, dan ia sudah mulai sejak Senin. Namun, hari demi hari lewat karena ia menunggu waktu yang pas untuk peregangan. Alat mana yang paling menjawab masalahnya?",
+        "options": [
+          "Pengurangan friction dengan menaruh matras lebih dekat lagi",
+          "Kalimat jika-maka yang mengikat peregangan ke satu situasi",
+          "Momen mulai baru pada tanggal yang terasa lebih bermakna",
+          "Pengingat tentang orang seperti apa yang ia inginkan"
+        ],
+        "answer_index": 1,
+        "explanation": "Friction sudah rendah dan momen mulainya sudah dipakai. Yang belum ada adalah rincian kapan aksi itu dijalankan. Memilih tanggal baru hanya mengulang peluncuran, sementara waktu yang pas tetap tidak jelas.",
+        "evidence_quote": "jadwal pelaksanaan yang kamu rinci lewat rencana \"jika situasi Y, maka aku akan melakukan X\"",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Seseorang ingin rutin menulis. Pertanyaan mana yang paling menyentuh lapisan identitas dalam pandangan James Clear?",
+        "options": [
+          "Apa yang perlu kulakukan supaya tulisanku terbit?",
+          "Berapa halaman yang perlu kuselesaikan bulan ini?",
+          "Aku menjadi orang seperti apa lewat tulisan pagi ini?",
+          "Siapa yang bisa kuajak supaya aku menulis lebih rutin?"
+        ],
+        "answer_index": 2,
+        "explanation": "Jumlah halaman, langkah menuju terbit, dan teman menulis berkisar pada apa yang harus dilakukan. Lapisan yang lebih dalam menyangkut siapa orang yang diyakini sebagai dirinya.",
+        "evidence_quote": "Padahal ada lapisan yang lebih dalam, \"siapa orang yang aku yakini sebagai diriku\".",
+        "difficulty": "mudah"
+      },
+      {
+        "question": "Temanmu merasa membaca satu halaman semalam itu sia-sia. Dari sudut pandang identitas, apa nilai satu halaman itu?",
+        "options": [
+          "Menambah satu bukti yang baru bermakna setelah menumpuk",
+          "Menyiapkannya untuk menambah jumlah halaman setiap hari",
+          "Menjadikannya pembaca sejak halaman pertama selesai",
+          "Melatih kemauannya supaya godaan lain lebih mudah ditolak"
+        ],
+        "answer_index": 0,
+        "explanation": "Satu aksi kecil diibaratkan satu suara di kotak suara. Satu suara belum mengubah hasil, sedangkan suara yang menumpuk membuatnya makin jelas. Jadi satu halaman tetap dihitung sebagai bukti, walau belum mengubah siapa dirinya.",
+        "evidence_quote": "Tapi suara-suara itu menumpuk, dan identitas lahir dari bukti yang menumpuk.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang ingin menjadi orang yang rapi. Satu-satunya caranya adalah mengucapkan \"aku orang yang rapi\" di depan cermin setiap pagi. Mengapa cara ini kurang sejalan dengan gagasan identitas dari kemenangan kecil?",
+        "options": [
+          "Ucapannya belum disertai aksi yang bisa menjadi buktinya",
+          "Ucapannya belum diulang cukup lama untuk menjadi otomatis",
+          "Ucapannya belum didengar orang lain yang bisa menagihnya",
+          "Ucapannya mendahului hilangnya kebiasaan yang lama"
+        ],
+        "answer_index": 0,
+        "explanation": "Identitas tumbuh dari bukti berupa aksi, misalnya melipat satu baju atau merapikan satu sudut meja. Mengulang kalimat lebih lama hanya menambah jumlah ucapan, sedangkan kotak suaranya tetap kosong.",
+        "evidence_quote": "Identitas lahir dari akumulasi strategi yang dijalankan.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Apa hubungan antara merapikan konteks atau mengurangi friction dan terbentuknya identitas baru?",
+        "options": [
+          "Keduanya menjadi bukti tentang diri meski aksinya belum dilakukan",
+          "Keduanya membuat aksi kecil lebih andal muncul, dan aksi itu jadi bukti",
+          "Keduanya mengubah pandangan tentang diri lebih dulu, lalu aksi mengikuti",
+          "Keduanya dibutuhkan sesudah identitas terbentuk, untuk menjaganya"
+        ],
+        "answer_index": 1,
+        "explanation": "Tatanan teknis memproduksi bukti-bukti kecil setiap hari, dan bukti itulah yang membentuk identitas. Mengharapkan pandangan tentang diri berubah lebih dulu berarti membalik urutannya.",
+        "evidence_quote": "Tatanan teknis yang kita rakit di atas itulah yang memproduksi bukti-bukti kecil itu secara andal.",
+        "difficulty": "sulit"
+      },
+      {
+        "question": "Pada hari ke-75, membereskan dapur setiap malam masih terasa perlu didorong. Temanmu sudah lancar minum air tiap pagi sejak hari ke-25. Kesimpulan mana yang paling masuk akal?",
+        "options": [
+          "Temanmu lebih disiplin, jadi kecepatannya layak dijadikan patokan",
+          "Kamu sudah melewati median, jadi kebiasaan ini perlu diganti saja",
+          "Kecepatanmu masih wajar untuk kebiasaan dan konteks yang berbeda",
+          "Temanmu belum melewati median, jadi kelancarannya hanya sementara"
+        ],
+        "answer_index": 2,
+        "explanation": "Median 66 hari hanyalah titik tengah dari rentang 18 sampai 254 hari, jadi hari ke-25 dan ke-75 sama-sama berada di dalamnya. Kecepatan temanmu tidak bisa dijadikan patokan karena kebiasaan, konteks, dan kerumitannya berbeda.",
+        "evidence_quote": "Orang yang lebih cepat itu sedang membentuk kebiasaan yang berbeda, di konteks yang berbeda, dengan tingkat kerumitan yang berbeda.",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Setelah tiga minggu rutin berlatih kosakata, seseorang melewatkan satu hari. Dalam gambaran aksi sebagai suara di kotak suara, apa yang terjadi?",
+        "options": [
+          "Kotaknya dikosongkan, dan hitungannya dimulai lagi dari awal",
+          "Suara hari itu kosong, dan suara pada pekan terakhir ikut terhapus",
+          "Kotaknya ditutup, dan baru dibuka pada momen mulai berikutnya",
+          "Suara hari itu kosong, dan suara yang sudah masuk tetap terhitung"
+        ],
+        "answer_index": 3,
+        "explanation": "Melewatkan satu kesempatan tidak berpengaruh material pada pembentukan kebiasaan, jadi bukti yang sudah menumpuk tidak hilang. Yang lebih berbahaya adalah cerita buruk tentang diri sendiri setelah hari yang terlewat.",
+        "evidence_quote": "satu titik data yang hilang tidak menghapus jejak semua titik sebelumnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Ponsel seseorang sudah ditaruh di ruang lain dan terkunci sandi panjang. Namun, setiap bosan ia tetap ingin hiburan, dan akhirnya semua langkah itu ia tempuh. Potongan mana yang paling perlu ditambahkan?",
+        "options": [
+          "Penggantian, yaitu rutinitas lain dengan imbalan serupa",
+          "Momen mulai, yaitu tanggal yang terasa seperti awal baru",
+          "Pemahaman, yaitu bukti bahwa kebiasaannya berbentuk loop",
+          "Friction, yaitu satu langkah lagi sebelum mencapai ponselnya"
+        ],
+        "answer_index": 0,
+        "explanation": "Friction sudah ia pasang berlapis, tetapi imbalan yang dicari belum ada gantinya. Aturan emas mempertahankan pemicu dan imbalan, lalu mengganti rutinitasnya. Langkah tambahan atau tanggal baru tidak menyediakan pengganti itu.",
+        "evidence_quote": "yang meminta kamu mempertahankan pemicu dan imbalannya lalu mengganti rutinitasnya",
+        "difficulty": "sedang"
+      },
+      {
+        "question": "Seseorang sudah lama berlatih menggambar. Tanda mana yang paling menunjukkan bahwa kebiasaan itu mulai menjadi identitasnya?",
+        "options": [
+          "Menggambar membuatnya mencapai target yang dipasang gurunya",
+          "Menggambar tidak lagi terasa sebagai tugas yang harus ia kerjakan",
+          "Menggambar selalu ia awali dengan menyemangati dirinya sendiri lebih dulu",
+          "Menggambar menjadi rencana yang rutin ia ceritakan kepada temannya"
+        ],
+        "answer_index": 1,
+        "explanation": "Titik baliknya terjadi ketika kebiasaan tidak lagi terasa seperti tugas. Target yang tercapai menunjukkan hasil latihan, tetapi seseorang bisa mencapainya sambil tetap merasa sedang mengerjakan kewajiban.",
+        "evidence_quote": "Kebiasaan itu berhenti terasa seperti pekerjaan yang harus dikerjakan",
+        "difficulty": "sedang"
+      }
+    ]
+  }
+}
