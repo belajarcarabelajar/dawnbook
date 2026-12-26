@@ -38,7 +38,7 @@ May tinggal bersama kakeknya, Barley, di Yodel Ranch. Ibunya pernah pergi, kemba
 
 Suatu hari Barley datang ke ladangmu membawa kabar bahwa May kabur dari rumah. Dorongan pertamamu mungkin langsung berlari mencarinya, padahal May baru bisa ditemukan sore hari. Jadi kerjakan dulu tugas harianmu. Pukul 18.00, ia berdiri di dermaga, menatap ke kejauhan. Ajak ia bicara, dan ia mau pulang. Menemukannya membuat Barley, Wali Kota Thomas, Zack, dan May sendiri lebih dekat denganmu.
 
-Dalam cerita ini, waktu sama pentingnya dengan niat baik. Datang terlalu pagi, dan kamu tidak akan menemukannya.
+Dalam cerita ini, waktu sama pentingnya dengan niat baik. Datang terlalu pagi, dan kamu tidak akan menemukannya. Urutan ini hanya berlaku di gim. Di dunia nyata, anak yang hilang harus dicari saat itu juga, dan orang sekitar serta pihak berwajib perlu segera diberi tahu.
 
 ### Jagung Pertama untuk Kai
 

@@ -58,7 +58,7 @@ Ini adalah indikator terpenting. Apakah kondisi mentalmu menghambatmu dalam:
 
 Jika kamu mengalami salah satu dari hal berikut, segera jadwalkan pertemuan dengan profesional kesehatan mental (Psikolog atau Psikiater):
 
-- **Pikiran untuk Menyakiti Diri Sendiri:** Munculnya ide atau rencana untuk mengakhiri hidup atau menyakiti diri sendiri (*self-harm*). Jika keselamatanmu terasa terancam, segera hubungi layanan darurat atau datang ke IGD rumah sakit terdekat tanpa menunggu jadwal konsultasi.
+- **Pikiran untuk Menyakiti Diri Sendiri:** Munculnya ide atau rencana untuk mengakhiri hidup atau menyakiti diri sendiri (*self-harm*). Jika keselamatanmu terasa terancam, segera hubungi layanan darurat atau datang ke IGD rumah sakit terdekat tanpa menunggu jadwal konsultasi. Kalau pikiran untuk mengakhiri hidup muncul, jangan sendirian dan ceritakan hari itu juga kepada orang yang kamu percaya. Kalau kamu sudah punya rencana, itu keadaan darurat: pergilah ke IGD sekarang juga dan minta seseorang menemanimu.
 - **Anhedonia Total:** Kehilangan minat sepenuhnya pada hal-hal yang dulunya sangat kamu cintai (misalnya hobi yang dulu sangat menyenangkan kini terasa hambar).
 - **Gejala Psikotik:** Mendengar suara-suara atau melihat hal yang tidak dilihat orang lain, atau merasa sangat paranoid tanpa alasan yang jelas.
 - **Penyalahgunaan Zat:** Menggunakan alkohol atau obat-obatan sebagai satu-satunya cara untuk "mematikan" rasa sakit emosional.

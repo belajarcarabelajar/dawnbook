@@ -47,7 +47,7 @@ Contoh nyata. Kamu dapat kiriman foto banjir besar dengan keterangan "banjir tad
 - **Find better coverage.** Kalau kotamu benar banjir besar tadi malam, pasti ada beritanya di banyak tempat. Cari. Kalau sepi, itu tanda tanya besar.
 - **Trace.** Klik kanan fotonya, cari gambar serupa. Sering ternyata foto banjir dari kota lain, bahkan dari beberapa tahun lalu.
 
-Empat langkah, mungkin dua menit. Jauh lebih murah daripada malu karena menyebarkan kabar palsu ke seluruh keluarga.
+Empat langkah, mungkin dua menit. Jauh lebih murah daripada malu karena menyebarkan kabar palsu ke seluruh keluarga. Kalau pesannya memperingatkan bahaya yang sedang terjadi di dekatmu, misalnya banjir yang terus naik, selamatkan diri dulu dan cek kanal resmi. Beritanya bisa datang belakangan.
 
 ### Tahan Dulu Jarimu (Click Restraint)
 

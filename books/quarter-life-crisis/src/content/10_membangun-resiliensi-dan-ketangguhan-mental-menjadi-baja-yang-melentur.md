@@ -75,7 +75,7 @@ Sebagai langkah praktis, buatlah daftar (digital atau fisik) yang berisi hal-hal
 
 1. **Daftar Kemenangan Kecil:** Tuliskan 3 pencapaian yang pernah kamu selesaikan meskipun sulit (misalnya menyelesaikan skripsi atau berani berbicara di depan umum).
 2. **Pikiran Jangkar (Anchor Thought):** Satu kalimat yang bisa menenangkanmu (misalnya *"Ini juga akan berlalu"* atau *"Aku memiliki kemampuan untuk belajar dari situasi ini"*).
-3. **Dukungan Sosial (Social Support):** Catat 3 nama orang terdekat yang bisa kamu hubungi untuk sekadar didengarkan tanpa dihakimi.
+3. **Dukungan Sosial (Social Support):** Catat 3 nama orang terdekat yang bisa kamu hubungi untuk sekadar didengarkan tanpa dihakimi. Kalau kamu sampai berpikir untuk menyakiti diri atau mengakhiri hidup, tas ini tidak cukup. Segera hubungi salah satu dari mereka dan minta ditemani ke IGD rumah sakit terdekat.
 
 > **Pesan Utama:** Ketangguhan mental adalah kemampuan untuk bangkit kembali setiap kali kamu terjatuh.
 
