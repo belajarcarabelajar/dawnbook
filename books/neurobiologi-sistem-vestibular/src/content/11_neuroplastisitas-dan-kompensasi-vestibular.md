@@ -98,4 +98,6 @@ Tidak semua orang pulih dengan kecepatan yang sama. Beberapa faktor kuncinya ada
 
 *Pertanyaan reflektif: Ketika terjadi gangguan keseimbangan, mana yang lebih optimal, beristirahat total atau mencoba melakukan gerakan-gerakan ringan yang terarah? Mengapa?*
 
+Kalau kamu sendiri sedang mengalami gangguan keseimbangan, lakukan latihan gerak dengan arahan dokter atau fisioterapis dan di tempat yang aman supaya kamu tidak jatuh. Jangan menghentikan obat dari dokter sebelum membicarakannya dengan dokter itu.
+
 > **Kesimpulan:** Neuroplastisitas adalah bukti bahwa otak kita lentur dan bisa berubah. Dalam sistem vestibular, otak bertindak sebagai insinyur yang mampu membangun kembali fondasi keseimbangan, memastikan bahwa meskipun salah satu sensor mengalami gangguan, keseimbangan tetap dapat dipertahankan untuk menavigasi lingkungan sekitar dengan stabil.

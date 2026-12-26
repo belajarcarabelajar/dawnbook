@@ -20,6 +20,8 @@ Pada kondisi patologis, terjadi **asimetri tonik**:
 
 > **Analogi:** Kondisi ini serupa dengan mengendarai mobil saat roda kiri berputar lebih cepat dibandingkan roda kanan; meskipun kemudi dipegang lurus, kendaraan akan tetap membelok dengan sendirinya.
 
+Kalau pusing berputar muncul mendadak bersama wajah mencong, bicara pelo, lengan atau kaki lemah, pandangan ganda, sulit berdiri, atau sakit kepala hebat, segera ke IGD rumah sakit terdekat karena itu bisa menjadi tanda stroke. Pendengaran yang turun mendadak pun perlu diperiksa dokter hari itu juga.
+
 ### 2. Benign Paroxysmal Positional Vertigo (BPPV)
 
 **BPPV** merupakan penyebab paling umum dari vertigo perifer. Kondisi ini memberikan gambaran jelas mengenai bagaimana gangguan mekanis sederhana dapat mengacaukan neurobiologi yang kompleks.
@@ -63,7 +65,7 @@ Pemahaman mendalam mengenai patofisiologi BPPV memungkinkan klinisi melakukan ko
 
 **Manuver Epley** adalah serangkaian reposisi kepala yang dirancang secara anatomis untuk mengarahkan partikel kristal $\text{CaCO}_3$ keluar dari kanalis semisirkularis posterior menuju utrikulus, tempat fisiologis asalnya.
 
-**Skenario Klinis:** Seorang pasien datang dengan keluhan pusing berputar hebat setiap kali menoleh ke kanan saat berbaring. Klinisi melakukan tes **Dix-Hallpike** dan mengidentifikasi adanya **nistagmus** (osilasi ritmik bola mata) yang terpicu oleh posisi tersebut. Mengetahui etiologi mekanis pelepasan otoconia, klinisi segera melaksanakan manuver Epley. Dalam waktu sekitar 10 menit, gejala pasien membaik tanpa memerlukan intervensi farmakologis. Kasus ini menggambarkan bagaimana pemahaman neurobiologi sistem vestibular secara langsung meningkatkan kualitas hidup pasien.
+**Skenario Klinis:** Seorang pasien datang dengan keluhan pusing berputar hebat setiap kali menoleh ke kanan saat berbaring. Klinisi melakukan tes **Dix-Hallpike** dan mengidentifikasi adanya **nistagmus** (osilasi ritmik bola mata) yang terpicu oleh posisi tersebut. Mengetahui etiologi mekanis pelepasan otoconia, klinisi segera melaksanakan manuver Epley. Dalam waktu sekitar 10 menit, gejala pasien membaik tanpa memerlukan intervensi farmakologis. Kasus ini menggambarkan bagaimana pemahaman neurobiologi sistem vestibular secara langsung meningkatkan kualitas hidup pasien. Jangan mencoba manuver ini sendiri sebelum dokter memeriksa penyebab pusingmu.
 
 ### Dari Mekanisme ke Diagnosis
 

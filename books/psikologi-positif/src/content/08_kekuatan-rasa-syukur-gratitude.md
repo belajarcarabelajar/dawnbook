@@ -50,7 +50,7 @@ Penelitian selama puluhan tahun menunjukkan bahwa kebiasaan bersyukur secara rut
 - **Kesehatan Mental:** Membantu mengurangi gejala kecemasan dan depresi serta menurunkan kadar kortisol (hormon stres).
 - **Koneksi Sosial:** Membangun empati yang membuat seseorang lebih mudah memaafkan dan menjalin hubungan interpersonal yang lebih hangat.
 
-> **Penting:** Syukur adalah keputusan sadar untuk menghargai sisi baik kehidupan di tengah kesulitan. Masalahnya tetap terlihat, dan kamu tidak perlu berpura-pura bahwa semuanya berjalan sempurna.
+> **Penting:** Syukur adalah keputusan sadar untuk menghargai sisi baik kehidupan di tengah kesulitan. Masalahnya tetap terlihat, dan kamu tidak perlu berpura-pura bahwa semuanya berjalan sempurna. Kalau kamu sedang menjalani pengobatan atau terapi, latihan syukur bisa mendampinginya, tetapi jangan menghentikan perawatanmu tanpa bicara dengan dokter atau psikolog yang menanganimu.
 
 ### 4. Teknik Praktis Menerapkan Syukur
 

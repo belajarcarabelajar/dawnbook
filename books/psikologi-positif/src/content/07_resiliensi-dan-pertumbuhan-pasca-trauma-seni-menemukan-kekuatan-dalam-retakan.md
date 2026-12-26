@@ -64,7 +64,7 @@ Metode yang dikembangkan oleh James Pennebaker ini mengajakmu meluangkan waktu 1
 
 #### C. Mencari Dukungan Sosial
 
-Hindari kecenderungan menarik diri dari pergaulan. Sebagai makhluk sosial, berbagi cerita dengan orang tepercaya dapat meringankan beban emosional yang menyumbat pikiran.
+Hindari kecenderungan menarik diri dari pergaulan. Sebagai makhluk sosial, berbagi cerita dengan orang tepercaya dapat meringankan beban emosional yang menyumbat pikiran. Kalau kenangan buruk, kesedihan, atau kecemasan terus mengganggu keseharianmu, temui psikolog atau dokter. Kalau muncul keinginan untuk menyakiti diri, segera cari pertolongan dan minta seseorang menemanimu.
 
 ### 5. Studi Kasus Real-World
 

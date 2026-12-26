@@ -51,7 +51,7 @@ Panduan kencan aman dari RAINN bisa kamu sesuaikan menjadi beberapa kebiasaan se
 - Saat bertemu, beri tahu teman atau keluarga ke mana kamu pergi, siapa yang kamu temui, dan kapan kamu pulang. Bagikan lokasimu.
 - Pilih tempat umum yang terang dan ramai, jangan saling berkunjung ke rumah sebelum kepercayaan terbangun, atur transportasimu sendiri, dan siapkan rencana untuk pergi.
 
-Kalau ada yang membuatmu tidak nyaman, panduan itu menyarankan agar kamu mendengarkan firasatmu, lalu berhenti berkomunikasi, memblokir orangnya, dan melaporkan perilaku yang mengganggu. Panduan itu juga menegaskan bahwa kamu tidak berutang waktu atau sopan santun kepada siapa pun saat keamanan atau kenyamananmu terancam. Buku ini berpandangan bahwa orang yang tulus semestinya mau menunggu sampai kamu siap.
+Kalau ada yang membuatmu tidak nyaman, panduan itu menyarankan agar kamu mendengarkan firasatmu, lalu berhenti berkomunikasi, memblokir orangnya, dan melaporkan perilaku yang mengganggu. Panduan itu juga menegaskan bahwa kamu tidak berutang waktu atau sopan santun kepada siapa pun saat keamanan atau kenyamananmu terancam. Buku ini berpandangan bahwa orang yang tulus semestinya mau menunggu sampai kamu siap. Kalau kamu belum dewasa, jangan bertemu kenalan daring tanpa ditemani orang tua atau orang dewasa yang kamu percaya.
 
 ### Inti Pembahasan
 
